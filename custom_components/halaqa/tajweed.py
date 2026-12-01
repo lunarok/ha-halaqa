@@ -102,9 +102,8 @@ THEME_QURAN_COM = _theme(
 # DRAFT: Indonesian tajweed colours, sampled from the legend of an
 # Indonesian Quran app (screenshot provided by the user). Open points:
 # - "Madd 4-5 Harakat" shows a white dot: read as "not coloured" for now.
-# - Qalqalah, ghunnah, idgham mimi and ikhfa syafawi were not in the
-#   screenshot: they keep the groups described by github.com/ngekoding/quran-id
-#   (generator/tajweed-note.md), unconfirmed.
+# - The legend has no entry for ghunnah, idgham mimi (idgham_shafawi) or
+#   ikhfa syafawi: they are not coloured.
 # - Madd thabi'i (madda_normal) is not in the legend: not coloured.
 INDONESIA_GREEN_IKHFA = "#00BA4F"
 INDONESIA_PINK_GHUNNAH = "#FE5F95"
@@ -118,22 +117,18 @@ THEME_INDONESIA_DRAFT = _theme(
         "idgham_wo_ghunnah": "#EB1C22",  # Idgam Bilagunnah
         "ikhafa": INDONESIA_GREEN_IKHFA,  # Ikhfa
         "iqlab": "#00ADFD",  # Iqlab
-        # Not in the screenshot (groups from ngekoding/quran-id, unconfirmed)
-        "idgham_shafawi": INDONESIA_PINK_GHUNNAH,  # idgham mimi
-        "ghunnah": INDONESIA_PINK_GHUNNAH,
-        "ikhafa_shafawi": INDONESIA_GREEN_IKHFA,
-        "qalaqah": "#8E24AA",  # purple
+        "qalaqah": "#0060FC",  # Qalqalah
     },
     draft=True,
-    source="Indonesian Quran app legend (screenshot), completed from ngekoding/quran-id",
+    source="Indonesian Quran app legend (screenshot)",
     legend={
         "#00A64F": "Madd 2-4-6 Harakat",
         "#FE5FBC": "Madd 6 Harakat",
-        INDONESIA_PINK_GHUNNAH: "Idgam Bigunnah, Idgam Mimi, Gunnah",
+        INDONESIA_PINK_GHUNNAH: "Idgam Bigunnah",
         "#EB1C22": "Idgam Bilagunnah",
-        INDONESIA_GREEN_IKHFA: "Ikhfa, Ikhfa Syafawi",
+        INDONESIA_GREEN_IKHFA: "Ikhfa",
         "#00ADFD": "Iqlab",
-        "#8E24AA": "Qalqalah",
+        "#0060FC": "Qalqalah",
     },
 )
 
