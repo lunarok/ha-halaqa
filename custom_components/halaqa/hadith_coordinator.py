@@ -19,6 +19,7 @@ from .const import (
     DOMAIN,
     MODULE_HADITH,
     SUBENTRY_LEARNER,
+    learner_name,
     subentry_module,
 )
 from .hadith import (
@@ -147,7 +148,7 @@ class HadithCoordinator(DataUpdateCoordinator[dict[str, HadithLearner]]):
             sub_id: HadithLearner(
                 subentry_id=sub_id,
                 user_id=sub.data[CONF_USER_ID],
-                name=sub.title,
+                name=learner_name(MODULE_HADITH, sub.title),
                 language=sub.data.get(CONF_LANGUAGE, DEFAULT_LANGUAGE),
                 plan=(plan := plan_from_subentry(sub)),
                 status=compute_status(

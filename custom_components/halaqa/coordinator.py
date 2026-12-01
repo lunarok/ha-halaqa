@@ -23,6 +23,7 @@ from .const import (
     MODULE_KHATM,
     SUBENTRY_LEARNER,
     UNIT_PAGE,
+    learner_name,
     subentry_module,
 )
 from .khatm import KhatmPlan, KhatmStatus, compute_status, mark_read, start_khatm
@@ -113,7 +114,7 @@ class HalaqaCoordinator(DataUpdateCoordinator[dict[str, LearnerStatus]]):
             result[sub_id] = LearnerStatus(
                 subentry_id=sub_id,
                 user_id=user_id,
-                name=sub.title,
+                name=learner_name(MODULE_KHATM, sub.title),
                 plan=plan,
                 khatm=khatm,
                 completed_khatms=len(learner.completed_khatms),

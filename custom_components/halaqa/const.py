@@ -18,11 +18,32 @@ MODULE_KHATM: Final = "khatm"
 MODULE_HIFZ: Final = "hifz"
 MODULE_HADITH: Final = "hadith"
 MODULES: Final = [MODULE_KHATM, MODULE_HIFZ, MODULE_HADITH]
+# Name of each module in titles (« Khatm Cédric »): Arabic terms, the same
+# in every language.
+MODULE_NAMES: Final = {
+    MODULE_KHATM: "Khatm",
+    MODULE_HIFZ: "Hifz",
+    MODULE_HADITH: "Hadith",
+}
 
 
 def subentry_module(data: Mapping[str, Any]) -> str:
     """Return the module of a subentry (khatm for those made before modules)."""
     return data.get(CONF_MODULE, MODULE_KHATM)
+
+
+def subentry_title(module: str, user_name: str) -> str:
+    """Return the title of a new subentry: the module, then the user."""
+    return f"{MODULE_NAMES[module]} {user_name}"
+
+
+def learner_name(module: str, title: str) -> str:
+    """Return the learner's name from a subentry title (« Hifz Cédric » -> « Cédric »).
+
+    A title renamed by hand without the module prefix is returned as is.
+    """
+    prefix = f"{MODULE_NAMES[module]} "
+    return title[len(prefix):] if title.startswith(prefix) and len(title) > len(prefix) else title
 
 # Learner subentry data keys
 CONF_USER_ID: Final = "user_id"

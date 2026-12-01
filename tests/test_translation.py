@@ -61,7 +61,10 @@ async def test_download_and_page(
 
     await client.send_json_auto_id({"type": "halaqa/translations"})
     listed = (await client.receive_json())["result"]["translations"]
-    assert {t["key"] for t in listed} == {KEY, "en_test", "id_test"}
+    assert {t["key"] for t in listed} == {KEY, "en_test", "id_test", "french_hameedullah"}
+    hamidullah = next(t for t in listed if t["key"] == "french_hameedullah")
+    assert hamidullah["language"] == "fr"
+    assert hamidullah["version"] is None
     assert listed[0]["state"] == "missing"
 
     await client.send_json_auto_id(

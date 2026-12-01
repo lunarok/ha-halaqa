@@ -106,6 +106,10 @@ requests), keeps it in `.storage/halaqa_translation_<key>`, shows its title,
 version and source in the card, and checks once a week for a newer version.
 Without internet the stored copy keeps working.
 
+The French translation by Muhammad Hamidullah (`french_hameedullah`) is
+offered too: QuranEnc still serves it but no longer lists it, so its version
+is unknown and it is downloaded once, without update checks.
+
 A card pinned to a learner (for example on a shared tablet) records the
 reading for that learner; otherwise for the logged-in user.
 
