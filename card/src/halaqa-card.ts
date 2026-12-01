@@ -1,0 +1,611 @@
+/**
+ * Halaqa reading card: shows a page of the Madani mushaf with the tajweed
+ * colours of the learner's theme, a translated legend, and a « mark as read »
+ * button that advances the learner's khatm.
+ *
+ * The Quranic text comes verbatim from the integration (Tanzil Uthmani text);
+ * the card only wraps runs of it in coloured spans.
+ */
+import { LitElement, css, html, nothing, unsafeCSS, type PropertyValues } from "lit";
+import { customElement, property, state } from "lit/decorators.js";
+
+import "./editor";
+import { arabicNumber, language, t, type Key } from "./i18n";
+import type {
+  HalaqaCardConfig,
+  HomeAssistant,
+  PageResult,
+  PageVerse,
+  Run,
+} from "./types";
+
+const FONT_FAMILY = "Halaqa Amiri Quran";
+const DEFAULT_FONT_SIZE = 28;
+
+/** @font-face must live in the document: fonts declared in a shadow root are ignored. */
+function loadFont(): void {
+  if (document.getElementById("halaqa-font")) return;
+  const url = new URL("./fonts/amiri-quran-arabic-400-normal.woff2", import.meta.url);
+  const style = document.createElement("style");
+  style.id = "halaqa-font";
+  style.textContent = `@font-face{font-family:"${FONT_FAMILY}";src:url("${url}") format("woff2");font-display:swap;}`;
+  document.head.appendChild(style);
+}
+
+type Translations = Record<string, string>;
+
+@customElement("halaqa-card")
+export class HalaqaCard extends LitElement {
+  @property({ attribute: false }) public hass?: HomeAssistant;
+  @state() private _config?: HalaqaCardConfig;
+  @state() private _data?: PageResult;
+  @state() private _error?: Key;
+  @state() private _busy = false;
+  @state() private _showLegend = false;
+  @state() private _translations: Translations = {};
+
+  private _page?: number;
+  private _request = 0;
+  private _progressStamp?: string;
+  private _translationsLang?: string;
+
+  public static getConfigElement(): HTMLElement {
+    return document.createElement("halaqa-card-editor");
+  }
+
+  public static getStubConfig(): Partial<HalaqaCardConfig> {
+    return { show_legend: true };
+  }
+
+  public setConfig(config: HalaqaCardConfig): void {
+    if (config.font_size !== undefined && !(Number(config.font_size) > 0)) {
+      throw new Error("font_size must be a positive number");
+    }
+    const changed =
+      this._config?.learner !== config.learner || this._config?.theme !== config.theme;
+    this._config = config;
+    this._showLegend = config.show_legend !== false;
+    if (changed && this.hass) {
+      this._page = undefined;
+      void this._load();
+    }
+  }
+
+  public getCardSize(): number {
+    return 12;
+  }
+
+  public getGridOptions() {
+    return { columns: 12, min_columns: 6, rows: "auto" };
+  }
+
+  connectedCallback(): void {
+    super.connectedCallback();
+    loadFont();
+  }
+
+  protected updated(changed: PropertyValues): void {
+    if (!changed.has("hass") || !this.hass || !this._config) return;
+    const lang = this._lang;
+    if (lang !== this._translationsLang) {
+      this._translationsLang = lang;
+      void this._loadTranslations(lang);
+    }
+    if (!this._data && !this._error && !this._busy) {
+      void this._load();
+      return;
+    }
+    // Reload when the learner's progress changes (button, automation, other device).
+    const entity = this._data?.learner?.progress_entity_id;
+    const stamp = entity ? this.hass.states[entity]?.last_updated : undefined;
+    if (stamp && this._progressStamp && stamp !== this._progressStamp) {
+      void this._load(this._page);
+    }
+    this._progressStamp = stamp;
+  }
+
+  private get _lang(): string {
+    return language(this.hass?.locale?.language ?? this.hass?.language);
+  }
+
+  private _t(key: Key, vars?: Record<string, string | number>): string {
+    return t(this._lang, key, vars);
+  }
+
+  private async _loadTranslations(lang: string): Promise<void> {
+    try {
+      const res = await this.hass!.callWS<{ resources: Translations }>({
+        type: "frontend/get_translations",
+        language: lang,
+        category: "selector",
+        integration: ["halaqa"],
+      });
+      this._translations = res.resources;
+    } catch {
+      this._translations = {};
+    }
+  }
+
+  private _ruleName(rule: string): string {
+    return (
+      this._translations[`component.halaqa.selector.tajweed_rule.options.${rule}`] ??
+      rule
+    );
+  }
+
+  private async _load(page?: number): Promise<void> {
+    if (!this.hass || !this._config) return;
+    this._busy = true;
+    const request = ++this._request;
+    try {
+      const msg: Record<string, unknown> = { type: "halaqa/page" };
+      if (page) msg.page = page;
+      if (this._config.learner) msg.subentry_id = this._config.learner;
+      if (this._config.theme) msg.theme = this._config.theme;
+      const data = await this.hass.callWS<PageResult>(msg);
+      // Only the latest request wins (a progress update can trigger a reload
+      // while the user is already turning the page).
+      if (request !== this._request) return;
+      this._data = data;
+      this._page = data.page;
+      this._error = undefined;
+      const entity = data.learner?.progress_entity_id;
+      this._progressStamp = entity ? this.hass.states[entity]?.last_updated : undefined;
+    } catch (err) {
+      if (request !== this._request) return;
+      const code = (err as { code?: string })?.code;
+      this._error = code === "not_loaded" ? "not_loaded" : "error";
+    } finally {
+      this._busy = false;
+    }
+  }
+
+  private _go(page: number): void {
+    if (!this._data || page < 1 || page > this._data.page_count) return;
+    void this._load(page);
+  }
+
+  private async _markRead(): Promise<void> {
+    const data = this._data;
+    if (!this.hass || !data?.learner) return;
+    const page = data.page;
+    const service: Record<string, unknown> = { to_page: page };
+    // Without device_id the service acts on the logged-in user; a card pinned
+    // to a learner (shared tablet) targets that learner's device.
+    if (this._config?.learner && data.learner.device_id) {
+      service.device_id = data.learner.device_id;
+    }
+    // Turn to the next page of the portion once it is marked as read.
+    const portionEnd = data.learner.khatm?.portion_to_page ?? page;
+    const next = Math.min(page < portionEnd ? page + 1 : page, data.page_count);
+    this._page = next;
+    this._busy = true;
+    try {
+      await this.hass.callService("halaqa", "mark_read", service);
+      await this._load(next);
+    } finally {
+      this._busy = false;
+    }
+  }
+
+  protected render() {
+    if (!this._config || !this.hass) return nothing;
+    if (this._error) {
+      return html`<ha-card><div class="message">${this._t(this._error)}</div></ha-card>`;
+    }
+    const data = this._data;
+    if (!data) {
+      return html`<ha-card><div class="message">…</div></ha-card>`;
+    }
+    const theme = data.theme;
+    const fontSize = Number(this._config.font_size) || DEFAULT_FONT_SIZE;
+    const pageStyle = [
+      `--halaqa-font-size:${fontSize}px`,
+      theme.background ? `--halaqa-page-bg:${theme.background}` : "",
+      theme.text_color ? `--halaqa-text:${theme.text_color}` : "",
+    ].join(";");
+
+    return html`
+      <ha-card>
+        ${this._renderHeader(data)}
+        <div class="page ${theme.background ? "themed" : ""}" style=${pageStyle}>
+          ${this._renderVerses(data)}
+        </div>
+        ${this._renderNav(data)} ${this._renderActions(data)}
+        ${this._renderLegend(data)} ${this._renderFooter(data)}
+      </ha-card>
+    `;
+  }
+
+  private _renderHeader(data: PageResult) {
+    const names = data.chapters.map((c) => c.name_ar).join(" · ");
+    const latin = data.chapters.map((c) => `${c.number}. ${c.name}`).join(" · ");
+    return html`
+      <div class="header">
+        <div class="titles">
+          <div class="surah" lang="ar" dir="rtl">${names}</div>
+          <div class="sub">${latin}</div>
+        </div>
+        <div class="meta">
+          <div>${this._t("page")} ${data.page}</div>
+          <div>${this._t("juz")} ${data.juz}</div>
+        </div>
+      </div>
+    `;
+  }
+
+  private _color(run: Run): string | null {
+    return run[1] ? this._data!.theme.colors[run[1]] ?? null : null;
+  }
+
+  private _renderRuns(runs: Run[]) {
+    return runs.map((run) => {
+      const color = this._color(run);
+      return color
+        ? html`<span class="r" style="color:${color}" title=${this._ruleName(run[1]!)}
+            >${run[0]}</span
+          >`
+        : run[0];
+    });
+  }
+
+  private _renderVerses(data: PageResult) {
+    const chapters = new Map(data.chapters.map((c) => [c.number, c]));
+    const blocks: unknown[] = [];
+    let line: unknown[] = [];
+    const flush = () => {
+      if (line.length) blocks.push(html`<p class="text" lang="ar" dir="rtl">${line}</p>`);
+      line = [];
+    };
+    for (const verse of data.verses) {
+      if (verse.ayah === 1) {
+        flush();
+        blocks.push(this._renderSurahStart(verse, chapters.get(verse.surah)?.name_ar));
+      }
+      line.push(
+        html`<span class="verse">${this._renderRuns(verse.segments)}<span class="ayah-end"
+              >&nbsp;۝${arabicNumber(verse.ayah)}</span
+            ></span>
+            `,
+      );
+    }
+    flush();
+    return blocks;
+  }
+
+  private _renderSurahStart(verse: PageVerse, name?: string) {
+    return html`
+      <div class="surah-banner" lang="ar" dir="rtl">سُورَةُ ${name ?? ""}</div>
+      ${verse.basmala
+        ? html`<div class="basmala" lang="ar" dir="rtl">
+            ${this._renderRuns(verse.basmala)}
+          </div>`
+        : nothing}
+    `;
+  }
+
+  private _renderNav(data: PageResult) {
+    const next = data.learner?.khatm?.next_page;
+    return html`
+      <div class="nav" dir="rtl">
+        <button
+          class="icon"
+          title=${this._t("previous")}
+          ?disabled=${data.page <= 1 || this._busy}
+          @click=${() => this._go(data.page - 1)}
+        >
+          ›
+        </button>
+        ${next && next !== data.page
+          ? html`<button class="link" @click=${() => this._go(next)}>
+              ${this._t("my_page")} (${next})
+            </button>`
+          : html`<span></span>`}
+        <button
+          class="icon"
+          title=${this._t("next")}
+          ?disabled=${data.page >= data.page_count || this._busy}
+          @click=${() => this._go(data.page + 1)}
+        >
+          ‹
+        </button>
+      </div>
+    `;
+  }
+
+  private _renderActions(data: PageResult) {
+    const learner = data.learner;
+    if (!learner) {
+      return html`<div class="hint">${this._t("no_learner")}</div>`;
+    }
+    const k = learner.khatm;
+    if (!k) return nothing;
+    let status;
+    if (k.finished) status = this._t("khatm_done");
+    else if (k.done_today) status = `✓ ${this._t("portion_done")}`;
+    else if (k.portion_from_page === k.portion_to_page)
+      status = this._t("portion_one", { from: k.portion_from_page ?? "" });
+    else
+      status = this._t("portion", {
+        from: k.portion_from_page ?? "",
+        to: k.portion_to_page ?? "",
+      });
+    const read = data.page <= k.position;
+    return html`
+      <div class="actions">
+        <div class="status">
+          <span>${learner.name}</span>
+          <span>${status}</span>
+          <span class="pct">${k.progress.toFixed(1)} %</span>
+        </div>
+        ${read
+          ? html`<div class="read">✓ ${this._t("already_read")}</div>`
+          : html`<button
+              class="primary"
+              ?disabled=${this._busy}
+              @click=${() => this._markRead()}
+            >
+              ${data.page > k.position + 1
+                ? this._t("mark_read_to", { page: data.page })
+                : this._t("mark_read")}
+            </button>`}
+      </div>
+    `;
+  }
+
+  /** Rules found on the page, grouped by colour, in the theme's order. */
+  private _legendEntries(data: PageResult): Array<[string, string[]]> {
+    const used = new Set<string>();
+    for (const v of data.verses) {
+      for (const run of [...(v.basmala ?? []), ...v.segments]) {
+        if (run[1]) used.add(run[1]);
+      }
+    }
+    const groups = new Map<string, string[]>();
+    for (const [rule, color] of Object.entries(data.theme.colors)) {
+      if (!color || !used.has(rule)) continue;
+      const names = groups.get(color) ?? [];
+      const name = this._ruleName(rule);
+      if (!names.includes(name)) names.push(name);
+      groups.set(color, names);
+    }
+    return [...groups.entries()];
+  }
+
+  private _renderLegend(data: PageResult) {
+    const entries = this._legendEntries(data);
+    const theme = data.theme;
+    return html`
+      <details class="legend" ?open=${this._showLegend}>
+        <summary>${this._t("legend")}</summary>
+        ${theme.draft ? html`<div class="warn">${this._t("draft")}</div>` : nothing}
+        ${entries.length
+          ? html`<ul style=${theme.background ? `background:${theme.background}` : ""}>
+              ${entries.map(
+                ([color, names]) => html`<li>
+                  <span class="swatch" style="background:${color}"></span>
+                  <span
+                    class="label"
+                    style=${theme.text_color ? `color:${theme.text_color}` : ""}
+                    title=${theme.legend[color] ?? ""}
+                    >${names.join(this._lang === "ar" ? "، " : ", ")}</span
+                  >
+                </li>`,
+              )}
+            </ul>`
+          : html`<div class="hint">${this._t("no_rule")}</div>`}
+      </details>
+    `;
+  }
+
+  private _renderFooter(data: PageResult) {
+    return html`
+      <details class="footer">
+        <summary>${this._t("sources")}</summary>
+        <p>${data.attribution}</p>
+        <p>
+          <a href="https://tanzil.net" target="_blank" rel="noreferrer">tanzil.net</a> ·
+          <a href="https://github.com/cpfair/quran-tajweed" target="_blank" rel="noreferrer"
+            >cpfair/quran-tajweed</a
+          >
+          · Amiri Quran (SIL OFL 1.1)
+        </p>
+        <p class="warn">${this._t("generated")}</p>
+      </details>
+    `;
+  }
+
+  static styles = css`
+    :host {
+      --halaqa-page-bg: var(--card-background-color, #fff);
+      --halaqa-text: var(--primary-text-color);
+    }
+    ha-card {
+      overflow: hidden;
+    }
+    .message {
+      padding: 16px;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 16px 8px;
+    }
+    .surah {
+      font-family: "${unsafeCSS(FONT_FAMILY)}", "Amiri Quran", "Amiri", serif;
+      font-size: 1.5em;
+      line-height: 1.6;
+    }
+    .sub,
+    .meta {
+      color: var(--secondary-text-color);
+      font-size: 0.85em;
+    }
+    .meta {
+      text-align: end;
+      white-space: nowrap;
+    }
+    .page {
+      background: var(--halaqa-page-bg);
+      color: var(--halaqa-text);
+      padding: 8px 16px;
+      margin: 0 8px;
+      border-radius: 8px;
+    }
+    .page.themed {
+      box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.08);
+    }
+    .text,
+    .basmala,
+    .surah-banner {
+      font-family: "${unsafeCSS(FONT_FAMILY)}", "Amiri Quran", "Amiri", serif;
+      font-size: var(--halaqa-font-size);
+    }
+    .text {
+      margin: 0;
+      line-height: 2.3;
+      text-align: justify;
+      text-align-last: center;
+    }
+    .basmala {
+      text-align: center;
+      line-height: 2.2;
+    }
+    .surah-banner {
+      text-align: center;
+      font-size: calc(var(--halaqa-font-size) * 0.85);
+      margin: 12px 0 4px;
+      padding: 4px 0;
+      border-top: 1px solid currentColor;
+      border-bottom: 1px solid currentColor;
+      opacity: 0.85;
+    }
+    .ayah-end {
+      white-space: nowrap;
+    }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 16px 0;
+    }
+    button {
+      font: inherit;
+      cursor: pointer;
+      border-radius: 18px;
+      border: 1px solid var(--divider-color, #ccc);
+      background: none;
+      color: var(--primary-text-color);
+      padding: 6px 14px;
+    }
+    button:disabled {
+      opacity: 0.4;
+      cursor: default;
+    }
+    button.icon {
+      font-size: 1.4em;
+      line-height: 1;
+      padding: 4px 14px 6px;
+    }
+    button.link {
+      border: none;
+      color: var(--primary-color);
+    }
+    button.primary {
+      background: var(--primary-color);
+      border-color: var(--primary-color);
+      color: var(--text-primary-color, #fff);
+      font-weight: 500;
+      width: 100%;
+      padding: 10px 16px;
+    }
+    .actions {
+      padding: 8px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .status {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 4px 12px;
+      color: var(--secondary-text-color);
+      font-size: 0.9em;
+    }
+    .status .pct {
+      margin-inline-start: auto;
+    }
+    .read {
+      text-align: center;
+      color: var(--success-color, #43a047);
+      padding: 6px;
+    }
+    .hint {
+      color: var(--secondary-text-color);
+      font-size: 0.9em;
+      padding: 8px 16px;
+    }
+    details {
+      padding: 4px 16px 8px;
+    }
+    summary {
+      cursor: pointer;
+      color: var(--secondary-text-color);
+      font-size: 0.9em;
+      padding: 4px 0;
+    }
+    .legend ul {
+      list-style: none;
+      margin: 4px 0 0;
+      padding: 8px;
+      border-radius: 6px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 6px 12px;
+    }
+    .legend li {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.9em;
+    }
+    .swatch {
+      flex: none;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25);
+    }
+    .warn {
+      color: var(--warning-color, #b26a00);
+      font-size: 0.85em;
+    }
+    .footer p {
+      margin: 4px 0;
+      font-size: 0.8em;
+      color: var(--secondary-text-color);
+    }
+    .footer a {
+      color: var(--primary-color);
+    }
+  `;
+}
+
+declare global {
+  interface Window {
+    customCards?: Array<Record<string, unknown>>;
+  }
+}
+
+window.customCards = window.customCards || [];
+if (!window.customCards.some((c) => c.type === "halaqa-card")) {
+  window.customCards.push({
+    type: "halaqa-card",
+    name: "Halaqa",
+    description: "Read today's portion of the Quran with tajweed colours.",
+    preview: false,
+    documentationURL: "https://github.com/lunarok/ha-halaqa",
+  });
+}

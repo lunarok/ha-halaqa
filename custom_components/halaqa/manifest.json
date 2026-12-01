@@ -1,9 +1,17 @@
 {
   "domain": "halaqa",
   "name": "Halaqa",
-  "codeowners": ["@lunarok"],
+  "after_dependencies": [
+    "frontend"
+  ],
+  "codeowners": [
+    "@lunarok"
+  ],
   "config_flow": true,
-  "dependencies": [],
+  "dependencies": [
+    "http",
+    "websocket_api"
+  ],
   "documentation": "https://github.com/lunarok/ha-halaqa",
   "integration_type": "service",
   "iot_class": "calculated",

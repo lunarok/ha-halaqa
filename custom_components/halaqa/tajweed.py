@@ -1,9 +1,9 @@
-"""Tajweed colour themes.
+"""Tajweed colour themes and rendering helpers.
 
-The Quranic text keeps the provider markup untouched (Quran.com
-``text_uthmani_tajweed``: ``<tajweed class=RULE>...</tajweed>``). A theme only
-maps each rule class to a colour, or to ``None`` to leave the letters in the
-normal text colour. Schools do not only use different colours, they also
+The Quranic text is never modified: tajweed comes as annotations (rule, start,
+end) over the verbatim text (cpfair/quran-tajweed over the Tanzil text, see
+``scripts/build_quran_data.py``). A theme only maps each rule to a colour, or
+to ``None`` to leave the letters in the normal text colour. Schools do not only use different colours, they also
 colour different sets of rules (and group several rules under one colour),
 which this mapping expresses.
 
@@ -18,7 +18,11 @@ from collections.abc import Mapping
 from dataclasses import dataclass, field
 from types import MappingProxyType
 
-# Rule classes found in Quran.com ``text_uthmani_tajweed``.
+# Halaqa's rule vocabulary: the Quran.com ``text_uthmani_tajweed`` classes,
+# plus ``madda_munfasil``, which Quran.com merges into ``madda_obligatory``
+# while the annotations used by Halaqa keep it apart (muttasil is wajib,
+# munfasil is jaiz). A theme that does not colour munfasil on its own gives it
+# the colour of ``madda_obligatory``, as Quran.com does.
 TAJWEED_RULES: tuple[str, ...] = (
     "ham_wasl",
     "slnt",
@@ -27,6 +31,7 @@ TAJWEED_RULES: tuple[str, ...] = (
     "madda_permissible",
     "madda_necessary",
     "madda_obligatory",
+    "madda_munfasil",
     "qalaqah",
     "ikhafa_shafawi",
     "ikhafa",
@@ -78,6 +83,8 @@ def _theme(theme_id: str, colors: dict[str, str | None], **kwargs) -> TajweedThe
     if unknown:
         raise ValueError(f"Unknown tajweed rules in theme {theme_id}: {unknown}")
     full = {rule: colors.get(rule) for rule in TAJWEED_RULES}
+    if "madda_munfasil" not in colors:
+        full["madda_munfasil"] = colors.get("madda_obligatory")
     return TajweedTheme(id=theme_id, colors=MappingProxyType(full), **kwargs)
 
 
@@ -156,8 +163,9 @@ THEME_INDONESIA_DRAFT = _theme(
 # style). Shades were sampled from a photo of the printed legend, so they are
 # approximate. Mapping choices to check with a teacher:
 # - "تفخيم" (dark blue #3B5C6C) has no class in text_uthmani_tajweed: not shown.
-# - "مد واجب ٤ أو ٥" is mapped to madda_obligatory, which Quran.com uses for
-#   both muttasil and munfasil; the legend may put munfasil under "جوازا".
+# - "مد واجب ٤ أو ٥" is mapped to madda_obligatory (muttasil); munfasil gets
+#   the same colour for now, but the legend may put it under "جوازا"
+#   (madda_munfasil can be given its own colour).
 # - iqlab, idgham with ghunnah and idgham shafawi are shown as ghunnah sites
 #   (green); the printed mushaf may grey the merged letter and green the next.
 NURANIYAH_GREEN = "#417F71"  # إخفاء، ومواقع الغنة (حركتان)
@@ -208,3 +216,25 @@ DEFAULT_THEME = THEME_QURAN_COM.id
 def get_theme(theme_id: str | None) -> TajweedTheme:
     """Return a theme by id, falling back to the default theme."""
     return BUILTIN_THEMES.get(theme_id or DEFAULT_THEME, BUILTIN_THEMES[DEFAULT_THEME])
+
+
+def segments(
+    text: str, annotations: list[tuple[str, int, int]]
+) -> list[tuple[str, str | None]]:
+    """Split a verse into consecutive (text, rule) runs.
+
+    Joining the runs gives back the exact verse text. Where annotations
+    overlap (a few ghunnah inside an idgham or an iqlab), the one that starts
+    last wins, as it is the more specific rule.
+    """
+    owner: list[str | None] = [None] * len(text)
+    for rule, start, end in sorted(annotations, key=lambda a: (a[1], a[2])):
+        for i in range(max(0, start), min(end, len(text))):
+            owner[i] = rule
+    runs: list[tuple[str, str | None]] = []
+    start = 0
+    for i in range(1, len(text) + 1):
+        if i == len(text) or owner[i] != owner[start]:
+            runs.append((text[start:i], owner[start]))
+            start = i
+    return runs

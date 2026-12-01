@@ -13,9 +13,11 @@ from homeassistant.helpers.typing import ConfigType
 
 from .const import DOMAIN
 from .coordinator import HalaqaCoordinator
+from .frontend import async_register_frontend
 from .services import async_setup_services
 from .source import BundledMadaniSource, QuranDataSource
 from .store import HalaqaStore
+from .websocket import async_setup_websocket
 
 PLATFORMS: list[Platform] = [Platform.BINARY_SENSOR, Platform.BUTTON, Platform.SENSOR]
 
@@ -35,8 +37,10 @@ type HalaqaConfigEntry = ConfigEntry[HalaqaRuntimeData]
 
 
 async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
-    """Set up the services."""
+    """Set up the services, the card's WebSocket API and the card itself."""
     async_setup_services(hass)
+    async_setup_websocket(hass)
+    await async_register_frontend(hass)
     return True
 
 

@@ -1,0 +1,116 @@
+/** Visual editor of the Halaqa card (uses Home Assistant's ha-form). */
+import { LitElement, html, nothing } from "lit";
+import { customElement, property, state } from "lit/decorators.js";
+
+import { t } from "./i18n";
+import type { HalaqaCardConfig, HomeAssistant, Learner } from "./types";
+
+const THEMES = ["quran_com", "nuraniyah", "indonesia"];
+
+declare global {
+  interface Window {
+    loadCardHelpers?: () => Promise<{
+      createCardElement(config: Record<string, unknown>): {
+        constructor: { getConfigElement?: () => Promise<unknown> };
+      };
+    }>;
+  }
+}
+
+/** ha-form is lazy-loaded by the frontend: load a built-in editor to define it. */
+async function ensureHaForm(): Promise<void> {
+  if (customElements.get("ha-form") || !window.loadCardHelpers) return;
+  const helpers = await window.loadCardHelpers();
+  const card = helpers.createCardElement({ type: "entities", entities: [] });
+  await card.constructor.getConfigElement?.();
+}
+
+@customElement("halaqa-card-editor")
+export class HalaqaCardEditor extends LitElement {
+  @property({ attribute: false }) public hass?: HomeAssistant;
+  @state() private _config?: HalaqaCardConfig;
+  @state() private _learners: Learner[] = [];
+  @state() private _themeNames: Record<string, string> = {};
+
+  public setConfig(config: HalaqaCardConfig): void {
+    this._config = config;
+  }
+
+  async firstUpdated(): Promise<void> {
+    await ensureHaForm();
+    if (!this.hass) return;
+    try {
+      const res = await this.hass.callWS<{ learners: Learner[] }>({
+        type: "halaqa/learners",
+      });
+      this._learners = res.learners;
+    } catch {
+      this._learners = [];
+    }
+    try {
+      const res = await this.hass.callWS<{ resources: Record<string, string> }>({
+        type: "frontend/get_translations",
+        language: this.hass.language,
+        category: "selector",
+        integration: ["halaqa"],
+      });
+      const prefix = "component.halaqa.selector.tajweed_theme.options.";
+      this._themeNames = Object.fromEntries(
+        THEMES.map((id) => [id, res.resources[prefix + id] ?? id]),
+      );
+    } catch {
+      this._themeNames = {};
+    }
+  }
+
+  private get _schema() {
+    return [
+      {
+        name: "learner",
+        selector: {
+          select: {
+            mode: "dropdown",
+            options: this._learners.map((l) => ({ value: l.subentry_id, label: l.name })),
+          },
+        },
+      },
+      {
+        name: "theme",
+        selector: {
+          select: {
+            mode: "dropdown",
+            options: THEMES.map((id) => ({ value: id, label: this._themeNames[id] ?? id })),
+          },
+        },
+      },
+      { name: "font_size", selector: { number: { min: 16, max: 64, mode: "box" } } },
+      { name: "show_legend", selector: { boolean: {} } },
+    ];
+  }
+
+  private _label = (field: { name: string }): string =>
+    t(this.hass?.language, field.name as "learner" | "theme" | "font_size" | "show_legend");
+
+  private _changed(ev: CustomEvent<{ value: HalaqaCardConfig }>): void {
+    const config = { ...ev.detail.value };
+    for (const key of ["learner", "theme", "font_size"] as const) {
+      if (config[key] === "" || config[key] === undefined || config[key] === null) {
+        delete config[key];
+      }
+    }
+    this.dispatchEvent(
+      new CustomEvent("config-changed", { detail: { config }, bubbles: true, composed: true }),
+    );
+  }
+
+  protected render() {
+    if (!this.hass || !this._config) return nothing;
+    return html`<ha-form
+      .hass=${this.hass}
+      .data=${{ show_legend: true, ...this._config }}
+      .schema=${this._schema}
+      .computeLabel=${this._label}
+      @value-changed=${this._changed}
+    ></ha-form>`;
+  }
+}

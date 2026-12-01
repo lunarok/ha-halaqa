@@ -33,3 +33,19 @@ jobs:
           python-version: "3.13"
       - run: pip install -r requirements_test.txt
       - run: python -m pytest -q
+
+  card:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm ci
+        working-directory: card
+      - run: npm run typecheck
+        working-directory: card
+      - run: npm run build
+        working-directory: card
+      - name: Built card is up to date
+        run: git diff --exit-code custom_components/halaqa/www/halaqa-card.js
