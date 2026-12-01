@@ -99,24 +99,42 @@ THEME_QURAN_COM = _theme(
     source="Quran.com / Quranic Universal Library",
 )
 
-# DRAFT: colour groups commonly found in Indonesian tajweed mushafs, as
-# described by github.com/ngekoding/quran-id (generator/tajweed-note.md).
-# Only the groups come from there; the exact shades and the madd colours
-# must be checked against a printed mushaf legend.
+# DRAFT: Indonesian tajweed colours, sampled from the legend of an
+# Indonesian Quran app (screenshot provided by the user). Open points:
+# - "Madd 4-5 Harakat" shows a white dot: read as "not coloured" for now.
+# - Qalqalah, ghunnah, idgham mimi and ikhfa syafawi were not in the
+#   screenshot: they keep the groups described by github.com/ngekoding/quran-id
+#   (generator/tajweed-note.md), unconfirmed.
+# - Madd thabi'i (madda_normal) is not in the legend: not coloured.
+INDONESIA_GREEN_IKHFA = "#00BA4F"
+INDONESIA_PINK_GHUNNAH = "#FE5F95"
 THEME_INDONESIA_DRAFT = _theme(
     "indonesia",
     {
-        "idgham_wo_ghunnah": "#E53935",  # red: idgham bilaghunnah
-        "idgham_ghunnah": "#EC407A",  # pink: idgham bighunnah
-        "idgham_shafawi": "#EC407A",  # pink: idgham mimi
-        "ghunnah": "#EC407A",  # pink: ghunnah
-        "ikhafa": "#43A047",  # green: ikhfa
-        "ikhafa_shafawi": "#43A047",  # green: ikhfa syafawi
-        "iqlab": "#1E88E5",  # blue: iqlab
-        "qalaqah": "#8E24AA",  # purple: qalqalah
+        "madda_permissible": "#00A64F",  # Madd 2-4-6 Harakat
+        "madda_obligatory": None,  # Madd 4-5 Harakat (white dot, to confirm)
+        "madda_necessary": "#FE5FBC",  # Madd 6 Harakat
+        "idgham_ghunnah": INDONESIA_PINK_GHUNNAH,  # Idgam Bigunnah
+        "idgham_wo_ghunnah": "#EB1C22",  # Idgam Bilagunnah
+        "ikhafa": INDONESIA_GREEN_IKHFA,  # Ikhfa
+        "iqlab": "#00ADFD",  # Iqlab
+        # Not in the screenshot (groups from ngekoding/quran-id, unconfirmed)
+        "idgham_shafawi": INDONESIA_PINK_GHUNNAH,  # idgham mimi
+        "ghunnah": INDONESIA_PINK_GHUNNAH,
+        "ikhafa_shafawi": INDONESIA_GREEN_IKHFA,
+        "qalaqah": "#8E24AA",  # purple
     },
     draft=True,
-    source="Draft from github.com/ngekoding/quran-id, to check against a mushaf",
+    source="Indonesian Quran app legend (screenshot), completed from ngekoding/quran-id",
+    legend={
+        "#00A64F": "Madd 2-4-6 Harakat",
+        "#FE5FBC": "Madd 6 Harakat",
+        INDONESIA_PINK_GHUNNAH: "Idgam Bigunnah, Idgam Mimi, Gunnah",
+        "#EB1C22": "Idgam Bilagunnah",
+        INDONESIA_GREEN_IKHFA: "Ikhfa, Ikhfa Syafawi",
+        "#00ADFD": "Iqlab",
+        "#8E24AA": "Qalqalah",
+    },
 )
 
 # DRAFT: Qaida Nuraniyah / madrasa mushaf legend (8 colours, Dar al-Maarifa

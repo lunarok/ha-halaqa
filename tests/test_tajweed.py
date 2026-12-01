@@ -26,3 +26,11 @@ def test_nuraniyah_legend_covers_its_colours() -> None:
     used = {c for c in theme.colors.values() if c}
     assert used == set(theme.legend)
     assert theme.draft
+
+
+def test_indonesia_legend_covers_its_colours() -> None:
+    """Every colour used by the Indonesian theme has a legend entry."""
+    theme = get_theme("indonesia")
+    used = {c for c in theme.colors.values() if c}
+    assert used == set(theme.legend)
+    assert theme.color("madda_obligatory") is None
