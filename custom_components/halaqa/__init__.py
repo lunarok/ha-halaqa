@@ -14,6 +14,8 @@ from homeassistant.helpers.typing import ConfigType
 from .const import DOMAIN
 from .coordinator import HalaqaCoordinator
 from .frontend import async_register_frontend
+from .hifz_coordinator import HifzCoordinator
+from .hifz_websocket import async_setup_hifz_websocket
 from .services import async_setup_services
 from .source import BundledMadaniSource, QuranDataSource
 from .store import HalaqaStore
@@ -31,6 +33,8 @@ class HalaqaRuntimeData:
     store: HalaqaStore
     source: QuranDataSource
     coordinator: HalaqaCoordinator
+    # One coordinator per module: the khatm one above, then hifz
+    hifz: HifzCoordinator
 
 
 type HalaqaConfigEntry = ConfigEntry[HalaqaRuntimeData]
@@ -40,6 +44,7 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
     """Set up the services, the card's WebSocket API and the card itself."""
     async_setup_services(hass)
     async_setup_websocket(hass)
+    async_setup_hifz_websocket(hass)
     await async_register_frontend(hass)
     return True
 
@@ -52,10 +57,14 @@ async def async_setup_entry(hass: HomeAssistant, entry: HalaqaConfigEntry) -> bo
     coordinator = HalaqaCoordinator(hass, entry, store, source)
     await coordinator.async_ensure_khatm()
     await coordinator.async_config_entry_first_refresh()
-    entry.runtime_data = HalaqaRuntimeData(store, source, coordinator)
+    hifz = HifzCoordinator(hass, entry, store, source)
+    await hifz.async_import_known_surahs()
+    await hifz.async_config_entry_first_refresh()
+    entry.runtime_data = HalaqaRuntimeData(store, source, coordinator, hifz)
 
     async def _midnight(_now) -> None:
         await coordinator.async_refresh()
+        await hifz.async_refresh()
 
     entry.async_on_unload(
         async_track_time_change(hass, _midnight, hour=0, minute=0, second=5)

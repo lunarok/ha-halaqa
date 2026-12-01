@@ -3,16 +3,16 @@
 Home Assistant integration to **read, memorize and review** the Quran, hadith
 and fiqh at home. Display name « Halaqa », domain `halaqa`.
 
-> Status: step 1 (khatm planning and reading card) usable. Translation, audio
-> and steps 2 to 4 come in the next pull requests.
+> Status: step 1 (khatm planning and reading card) and step 2 (hifz) usable.
+> Audio, hadith and fiqh come in the next pull requests.
 
 ## Modules and devices
 
 Add the integration once, then **add a device** from its page. Halaqa first
 asks which module the device follows, then for which Home Assistant user:
 each device is one module for one user, with its own settings and progress.
-Only the **khatm** exists today; memorization (hifz), hadith and fiqh will
-join the same menu.
+Two modules exist today, **khatm** (complete reading) and **hifz**
+(memorization); hadith and fiqh will join the same menu.
 
 ## Step 1: khatm (complete reading)
 
@@ -92,6 +92,73 @@ Without internet the stored copy keeps working.
 
 A card pinned to a learner (for example on a shared tablet) records the
 reading for that learner; otherwise for the logged-in user.
+
+## Step 2: hifz (memorization)
+
+Each hifz device memorizes the Quran **passage by passage** and revises what is
+already known with **spaced repetition**:
+
+| Setting | Values |
+|---|---|
+| Passage size | a page of the Madani mushaf (the part of each surah on it), a whole surah, or a fixed number of verses. A surah shorter than a passage is one passage. |
+| Order | from An-Nas back to Al-Baqara (juz 'Amma first, then Al-Fatiha), or from Al-Fatiha to An-Nas |
+| New passages per day | 0 to only revise |
+| Longest gap between two reviews | 30 days by default: however well a passage is known, it comes back at least this often |
+| Surahs already memorized | added straight to the reviews, spread over the next two weeks |
+
+After each recitation the learner (or the teacher) grades it: **known well**,
+**hesitant** or **forgotten**. Known well: next review after 1 day, then 3,
+then the interval grows (× ease, about × 2.5). Hesitant: the interval grows
+only a little and the passage becomes « harder ». Forgotten: back to tomorrow.
+
+Nothing is stored about the plan itself: the next passages to learn are the
+first ones of the plan not memorized yet, so changing the passage size or
+the order never loses progress.
+
+### Review engine (« murāja'a »)
+
+`review.py` is shared by every module that asks the learner to remember
+something: hifz now, hadith and fiqh next. Items are stored per Home
+Assistant user in `.storage/halaqa`, with namespaced keys:
+`quran:surah:67`, `quran:range:2:255-2:257`, later `hadith:nawawi40:1`,
+`fiqh:<deck>:<card>`.
+
+### Entities (per hifz device)
+
+| Entity | State |
+|---|---|
+| `sensor.hifz_<name>_new_passages_today` | new passages left today (attribute `passages`) |
+| `sensor.hifz_<name>_reviews_due` | reviews due, most overdue first (attribute `passages`) |
+| `sensor.hifz_<name>_memorized_surahs` | surahs fully memorized |
+| `sensor.hifz_<name>_quran_memorized` | % of the verses of the Quran |
+| `sensor.hifz_<name>_next_review` | date of the next review |
+| `binary_sensor.hifz_<name>_today_s_hifz_done` | on when today's new passages and reviews are done |
+
+### Services
+
+| Service | Use |
+|---|---|
+| `halaqa.review` | grade a recitation: `grade` (`good`, `hesitant`, `forgotten`), optional `item` (passage key; by default the most overdue review, then the next new passage) |
+| `halaqa.mark_memorized` | add surahs already known: `surahs: [112, 113, 114]` |
+| `halaqa.remove_review` | remove a passage from the reviews (`item`) |
+
+All take an optional `device_id`; by default they act on the hifz of the user
+who runs them.
+
+### Hifz card
+
+```yaml
+type: custom:halaqa-hifz-card
+# all optional:
+learner: <hifz subentry id>   # default: the logged-in user
+theme: nuraniyah              # default: the learner's theme
+font_size: 28
+hide_text: true               # reviews start hidden: recite from memory
+```
+
+The card lists today's reviews and new passages. A review starts with the
+text hidden and only its first words as a cue; « Show the text » reveals it
+to check. A new passage is shown in full, with « Memorized » and « Hesitant ».
 
 ## Tajweed colours
 

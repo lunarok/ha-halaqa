@@ -50,9 +50,9 @@ async def test_add_learner(hass: HomeAssistant, hass_admin_user) -> None:
         (entry.entry_id, SUBENTRY_LEARNER),
         context={"source": config_entries.SOURCE_USER},
     )
-    # First: which module (device) to add. Only the khatm exists today.
+    # First: which module (device) to add.
     assert result["type"] is FlowResultType.MENU
-    assert result["menu_options"] == ["khatm"]
+    assert result["menu_options"] == ["khatm", "hifz"]
     result = await hass.config_entries.subentries.async_configure(
         result["flow_id"], {"next_step_id": "khatm"}
     )
@@ -84,3 +84,37 @@ async def test_add_learner(hass: HomeAssistant, hass_admin_user) -> None:
         CONF_TAJWEED_THEME: "indonesia",
         CONF_END_DATE: "2099-03-20",
     }
+
+
+async def test_add_hifz(hass: HomeAssistant, hass_admin_user) -> None:
+    """A hifz is added from the module menu, with surahs already known."""
+    entry = MockConfigEntry(domain=DOMAIN, data={})
+    entry.add_to_hass(hass)
+    result = await hass.config_entries.subentries.async_init(
+        (entry.entry_id, SUBENTRY_LEARNER),
+        context={"source": config_entries.SOURCE_USER},
+    )
+    result = await hass.config_entries.subentries.async_configure(
+        result["flow_id"], {"next_step_id": "hifz"}
+    )
+    assert result["type"] is FlowResultType.FORM
+    assert result["step_id"] == "hifz"
+    result = await hass.config_entries.subentries.async_configure(
+        result["flow_id"],
+        {
+            CONF_USER_ID: hass_admin_user.id,
+            "segment": "verses",
+            "verses_per_passage": 7,
+            "direction": "reverse",
+            "new_per_day": 2,
+            "max_interval": 30,
+            CONF_TAJWEED_THEME: "nuraniyah",
+            "known_surahs": ["114", "113"],
+        },
+    )
+    assert result["type"] is FlowResultType.CREATE_ENTRY
+    sub = next(iter(entry.subentries.values()))
+    assert sub.unique_id == f"hifz:{hass_admin_user.id}"
+    assert sub.data["module"] == "hifz"
+    assert sub.data["known_surahs"] == [114, 113]
+    assert sub.data["verses_per_passage"] == 7

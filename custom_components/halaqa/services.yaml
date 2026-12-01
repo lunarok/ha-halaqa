@@ -22,3 +22,44 @@ start_khatm:
       selector:
         device:
           integration: halaqa
+review:
+  fields:
+    device_id:
+      selector:
+        device:
+          integration: halaqa
+    grade:
+      required: true
+      selector:
+        select:
+          options:
+            - good
+            - hesitant
+            - forgotten
+          translation_key: grade
+    item:
+      example: "quran:surah:67"
+      selector:
+        text:
+mark_memorized:
+  fields:
+    device_id:
+      selector:
+        device:
+          integration: halaqa
+    surahs:
+      required: true
+      example: "[112, 113, 114]"
+      selector:
+        object:
+remove_review:
+  fields:
+    device_id:
+      selector:
+        device:
+          integration: halaqa
+    item:
+      required: true
+      example: "quran:surah:67"
+      selector:
+        text:

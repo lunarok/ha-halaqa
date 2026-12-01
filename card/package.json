@@ -6,7 +6,7 @@
   "license": "GPL-3.0-only",
   "type": "module",
   "scripts": {
-    "build": "esbuild src/khatm-card.ts --bundle --minify --format=esm --target=es2021 --legal-comments=none --outfile=../custom_components/halaqa/www/halaqa-card.js",
+    "build": "esbuild src/index.ts --bundle --minify --format=esm --target=es2021 --legal-comments=none --outfile=../custom_components/halaqa/www/halaqa-card.js",
     "watch": "npm run build -- --watch",
     "typecheck": "tsc --noEmit"
   },

@@ -1,4 +1,4 @@
-"""Binary sensor: has today's portion been read? Handy for reminders."""
+"""Binary sensors: is today's work done? Handy for reminders."""
 
 from __future__ import annotations
 
@@ -7,7 +7,7 @@ from homeassistant.core import HomeAssistant
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 
 from . import HalaqaConfigEntry
-from .entity import HalaqaLearnerEntity
+from .entity import HalaqaHifzEntity, HalaqaLearnerEntity
 
 
 async def async_setup_entry(
@@ -22,6 +22,12 @@ async def async_setup_entry(
             [PortionDoneSensor(coordinator, subentry_id, "portion_done")],
             config_subentry_id=subentry_id,
         )
+    hifz = entry.runtime_data.hifz
+    for subentry_id in hifz.module_subentries():
+        async_add_entities(
+            [HifzDoneSensor(hifz, subentry_id, "hifz_done_today")],
+            config_subentry_id=subentry_id,
+        )
 
 
 class PortionDoneSensor(HalaqaLearnerEntity, BinarySensorEntity):
@@ -32,3 +38,12 @@ class PortionDoneSensor(HalaqaLearnerEntity, BinarySensorEntity):
         """Return True if today's portion is read."""
         khatm = self.learner.khatm
         return khatm.done_today if khatm else None
+
+
+class HifzDoneSensor(HalaqaHifzEntity, BinarySensorEntity):
+    """On when today's new passages are learned and every review is done."""
+
+    @property
+    def is_on(self) -> bool:
+        """Return True if nothing is left for today."""
+        return self.learner.status.done_today
