@@ -3,23 +3,30 @@
     "step": {
       "user": {
         "title": "Halaqa",
-        "description": "اضبط حلقة، ثم أضف قارئًا لكل مستخدم في Home Assistant."
+        "description": "أعدّ حلقة، ثم أضف جهازًا (مثل ختمة) لكل مستخدم في Home Assistant."
       }
     },
     "abort": {
-      "single_instance_allowed": "حلقة مضبوطة بالفعل. أضف القرّاء من صفحتها."
+      "single_instance_allowed": "حلقة مُعدّة بالفعل. أضف الأجهزة من صفحتها."
     }
   },
   "config_subentries": {
     "learner": {
       "initiate_flow": {
-        "user": "إضافة قارئ"
+        "user": "إضافة جهاز"
       },
-      "entry_type": "القارئ",
+      "entry_type": "جهاز",
       "step": {
         "user": {
-          "title": "إضافة قارئ",
-          "description": "كل قارئ مستخدم في Home Assistant وله تقدّمه الخاص.",
+          "title": "ما الجهاز الذي تريد إضافته؟",
+          "description": "كل جهاز يتابع وحدة من حلقة لمستخدم واحد في Home Assistant، مع تقدّمه الخاص. ستُضاف الحفظ والحديث والفقه إلى هذه القائمة.",
+          "menu_options": {
+            "khatm": "ختمة (قراءة القرآن كاملًا)"
+          }
+        },
+        "khatm": {
+          "title": "إضافة ختمة",
+          "description": "خطة لقراءة القرآن كاملًا لمستخدم في Home Assistant.",
           "data": {
             "user_id": "المستخدم",
             "unit": "الوحدة",
@@ -39,7 +46,7 @@
           }
         },
         "reconfigure": {
-          "title": "تعديل القارئ",
+          "title": "تعديل الختمة",
           "data": {
             "unit": "الوحدة",
             "pace": "الخطة",
@@ -62,8 +69,8 @@
         "end_date_past": "التاريخ المختار قد مضى."
       },
       "abort": {
-        "no_user_available": "كل المستخدمين مضافون كقرّاء.",
-        "reconfigure_successful": "تم تحديث القارئ."
+        "no_user_available": "لكل مستخدمي Home Assistant ختمة بالفعل.",
+        "reconfigure_successful": "تم تحديث الختمة."
       }
     }
   },
@@ -84,8 +91,8 @@
     "tajweed_theme": {
       "options": {
         "quran_com": "Quran.com",
-        "nuraniyah": "النورانية (مسودة)",
-        "indonesia": "إندونيسيا (مسودة)"
+        "nuraniyah": "النورانية",
+        "indonesia": "إندونيسيا"
       }
     },
     "tajweed_rule": {

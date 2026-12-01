@@ -25,7 +25,7 @@ async function ensureHaForm(): Promise<void> {
   await card.constructor.getConfigElement?.();
 }
 
-@customElement("halaqa-card-editor")
+@customElement("halaqa-khatm-card-editor")
 export class HalaqaCardEditor extends LitElement {
   @property({ attribute: false }) public hass?: HomeAssistant;
   @state() private _config?: HalaqaCardConfig;
@@ -84,16 +84,20 @@ export class HalaqaCardEditor extends LitElement {
         },
       },
       { name: "font_size", selector: { number: { min: 16, max: 64, mode: "box" } } },
+      { name: "height", selector: { number: { min: 200, max: 2000, mode: "box" } } },
       { name: "show_legend", selector: { boolean: {} } },
     ];
   }
 
   private _label = (field: { name: string }): string =>
-    t(this.hass?.language, field.name as "learner" | "theme" | "font_size" | "show_legend");
+    t(
+      this.hass?.language,
+      field.name as "learner" | "theme" | "font_size" | "height" | "show_legend",
+    );
 
   private _changed(ev: CustomEvent<{ value: HalaqaCardConfig }>): void {
     const config = { ...ev.detail.value };
-    for (const key of ["learner", "theme", "font_size"] as const) {
+    for (const key of ["learner", "theme", "font_size", "height"] as const) {
       if (config[key] === "" || config[key] === undefined || config[key] === null) {
         delete config[key];
       }

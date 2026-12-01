@@ -61,6 +61,8 @@ class Chapter:
     ayahs: int
     name_ar: str
     name: str
+    # Madani page where the surah starts (0 until the text is loaded)
+    start_page: int = 0
 
 
 class QuranDataSource(Protocol):

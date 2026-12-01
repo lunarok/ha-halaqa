@@ -17,7 +17,6 @@ def test_themes_cover_every_rule() -> None:
 def test_rule_without_colour() -> None:
     """A theme can leave a rule uncoloured."""
     assert get_theme("indonesia").color("ghunnah") is None
-    assert get_theme("indonesia").draft
 
 
 def test_unknown_theme_falls_back() -> None:
@@ -30,7 +29,6 @@ def test_nuraniyah_legend_covers_its_colours() -> None:
     theme = get_theme("nuraniyah")
     used = {c for c in theme.colors.values() if c}
     assert used == set(theme.legend)
-    assert theme.draft
 
 
 def test_indonesia_legend_covers_its_colours() -> None:

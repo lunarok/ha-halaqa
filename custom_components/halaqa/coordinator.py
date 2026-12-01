@@ -20,8 +20,10 @@ from .const import (
     CONF_UNIT,
     CONF_USER_ID,
     DOMAIN,
+    MODULE_KHATM,
     SUBENTRY_LEARNER,
     UNIT_PAGE,
+    subentry_module,
 )
 from .khatm import KhatmPlan, KhatmStatus, compute_status, mark_read, start_khatm
 from .source import QuranDataSource
@@ -85,6 +87,7 @@ class HalaqaCoordinator(DataUpdateCoordinator[dict[str, LearnerStatus]]):
             sub_id: sub
             for sub_id, sub in self.config_entry.subentries.items()
             if sub.subentry_type == SUBENTRY_LEARNER
+            and subentry_module(sub.data) == MODULE_KHATM
         }
 
     def subentry_for_user(self, user_id: str) -> ConfigSubentry | None:

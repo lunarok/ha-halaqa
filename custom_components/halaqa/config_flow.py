@@ -1,7 +1,8 @@
 """Config flow for Halaqa.
 
-One Halaqa entry per Home Assistant instance; each learner (one Home
-Assistant user) is a subentry with their own khatm plan and tajweed theme.
+One Halaqa entry per Home Assistant instance. Each subentry follows one
+module (khatm today; hifz, hadith and fiqh later) for one Home Assistant user,
+with its own settings. Adding one starts with a menu: which module to add.
 """
 
 from __future__ import annotations
@@ -34,6 +35,7 @@ from .const import (
     CONF_DAILY_AMOUNT,
     CONF_DAYS,
     CONF_END_DATE,
+    CONF_MODULE,
     CONF_PACE,
     CONF_TAJWEED_THEME,
     CONF_UNIT,
@@ -41,6 +43,8 @@ from .const import (
     DEFAULT_DAILY_AMOUNT,
     DEFAULT_DAYS,
     DOMAIN,
+    MODULE_KHATM,
+    MODULES,
     PACE_DAILY,
     PACE_DAYS,
     PACE_END_DATE,
@@ -48,6 +52,7 @@ from .const import (
     SUBENTRY_LEARNER,
     UNIT_PAGE,
     UNITS,
+    subentry_module,
 )
 from .tajweed import BUILTIN_THEMES, DEFAULT_THEME
 
@@ -141,14 +146,15 @@ def _validate_plan(user_input: dict[str, Any]) -> tuple[dict[str, Any], dict[str
 
 
 class LearnerSubentryFlow(ConfigSubentryFlow):
-    """Add or change a learner (a Home Assistant user and their plan)."""
+    """Add or change a module (khatm...) for a Home Assistant user."""
 
-    async def _user_options(self) -> list[SelectOptionDict]:
-        """Return the users that are not learners yet."""
+    async def _user_options(self, module: str) -> list[SelectOptionDict]:
+        """Return the users that do not follow this module yet."""
         taken = {
             sub.data[CONF_USER_ID]
             for sub in self._get_entry().subentries.values()
             if sub.subentry_type == SUBENTRY_LEARNER
+            and subentry_module(sub.data) == module
         }
         users = await self.hass.auth.async_get_users()
         return [
@@ -160,8 +166,14 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
     async def async_step_user(
         self, user_input: dict[str, Any] | None = None
     ) -> SubentryFlowResult:
-        """Add a learner."""
-        options = await self._user_options()
+        """Ask which module to add."""
+        return self.async_show_menu(step_id="user", menu_options=MODULES)
+
+    async def async_step_khatm(
+        self, user_input: dict[str, Any] | None = None
+    ) -> SubentryFlowResult:
+        """Add a khatm (complete reading plan) for a user."""
+        options = await self._user_options(MODULE_KHATM)
         if not options:
             return self.async_abort(reason="no_user_available")
 
@@ -171,8 +183,11 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
             if not errors:
                 user_id = user_input[CONF_USER_ID]
                 label = next(o["label"] for o in options if o["value"] == user_id)
+                # unique_id stays the user id for the khatm, as before modules
                 return self.async_create_entry(
-                    title=label, data={CONF_USER_ID: user_id, **data}, unique_id=user_id
+                    title=label,
+                    data={CONF_MODULE: MODULE_KHATM, CONF_USER_ID: user_id, **data},
+                    unique_id=user_id
                 )
 
         schema = vol.Schema(
@@ -183,7 +198,7 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
                 **_plan_schema(user_input or {}),
             }
         )
-        return self.async_show_form(step_id="user", data_schema=schema, errors=errors)
+        return self.async_show_form(step_id="khatm", data_schema=schema, errors=errors)
 
     async def async_step_reconfigure(
         self, user_input: dict[str, Any] | None = None
@@ -197,7 +212,11 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
                 return self.async_update_and_abort(
                     self._get_entry(),
                     subentry,
-                    data={CONF_USER_ID: subentry.data[CONF_USER_ID], **data},
+                    data={
+                        CONF_MODULE: subentry_module(subentry.data),
+                        CONF_USER_ID: subentry.data[CONF_USER_ID],
+                        **data,
+                    },
                 )
         schema = vol.Schema(_plan_schema(user_input or dict(subentry.data)))
         return self.async_show_form(

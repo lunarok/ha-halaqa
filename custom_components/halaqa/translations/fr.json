@@ -3,23 +3,30 @@
     "step": {
       "user": {
         "title": "Halaqa",
-        "description": "Configurez Halaqa, puis ajoutez un lecteur pour chaque utilisateur Home Assistant qui lit."
+        "description": "Configurez Halaqa, puis ajoutez un équipement (par exemple un khatm) pour chaque utilisateur Home Assistant."
       }
     },
     "abort": {
-      "single_instance_allowed": "Halaqa est déjà configuré. Ajoutez les lecteurs depuis sa page."
+      "single_instance_allowed": "Halaqa est déjà configuré. Ajoutez les équipements depuis sa page."
     }
   },
   "config_subentries": {
     "learner": {
       "initiate_flow": {
-        "user": "Ajouter un lecteur"
+        "user": "Ajouter un équipement"
       },
-      "entry_type": "Lecteur",
+      "entry_type": "Équipement",
       "step": {
         "user": {
-          "title": "Ajouter un lecteur",
-          "description": "Chaque lecteur est un utilisateur Home Assistant, avec sa propre progression.",
+          "title": "Quel équipement ajouter ?",
+          "description": "Chaque équipement suit un module de Halaqa pour un utilisateur Home Assistant, avec sa propre progression. La mémorisation, les hadiths et le fiqh viendront s'ajouter à cette liste.",
+          "menu_options": {
+            "khatm": "Khatm (lecture complète du Coran)"
+          }
+        },
+        "khatm": {
+          "title": "Ajouter un khatm",
+          "description": "Plan de lecture complète du Coran pour un utilisateur Home Assistant.",
           "data": {
             "user_id": "Utilisateur",
             "unit": "Unité",
@@ -39,7 +46,7 @@
           }
         },
         "reconfigure": {
-          "title": "Modifier le lecteur",
+          "title": "Modifier le khatm",
           "data": {
             "unit": "Unité",
             "pace": "Plan",
@@ -62,8 +69,8 @@
         "end_date_past": "La date de fin est passée."
       },
       "abort": {
-        "no_user_available": "Tous les utilisateurs Home Assistant sont déjà des lecteurs.",
-        "reconfigure_successful": "Le lecteur a été mis à jour."
+        "no_user_available": "Tous les utilisateurs Home Assistant ont déjà un khatm.",
+        "reconfigure_successful": "Le khatm a été mis à jour."
       }
     }
   },
@@ -84,8 +91,8 @@
     "tajweed_theme": {
       "options": {
         "quran_com": "Quran.com",
-        "nuraniyah": "Nuraniyah (brouillon)",
-        "indonesia": "Indonésie (brouillon)"
+        "nuraniyah": "Nuraniyah",
+        "indonesia": "Indonésie"
       }
     },
     "tajweed_rule": {

@@ -2,12 +2,25 @@
 
 from __future__ import annotations
 
-from typing import Final
+from collections.abc import Mapping
+from typing import Any, Final
 
 DOMAIN: Final = "halaqa"
 
-# Config subentry type: one "learner" per Home Assistant user.
+# Config subentry type: one per (Home Assistant user, module). The type keeps
+# its first name, "learner", so existing subentries need no migration.
 SUBENTRY_LEARNER: Final = "learner"
+
+# Modules a subentry can follow. Only the khatm exists today; hifz, hadith
+# and fiqh will be added to the menu of the subentry flow.
+CONF_MODULE: Final = "module"
+MODULE_KHATM: Final = "khatm"
+MODULES: Final = [MODULE_KHATM]
+
+
+def subentry_module(data: Mapping[str, Any]) -> str:
+    """Return the module of a subentry (khatm for those made before modules)."""
+    return data.get(CONF_MODULE, MODULE_KHATM)
 
 # Learner subentry data keys
 CONF_USER_ID: Final = "user_id"
