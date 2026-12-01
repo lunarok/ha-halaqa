@@ -1,0 +1,170 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Halaqa",
+        "description": "Siapkan Halaqa, lalu tambahkan pembaca untuk setiap pengguna Home Assistant."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Halaqa sudah disiapkan. Tambahkan pembaca dari halamannya."
+    }
+  },
+  "config_subentries": {
+    "learner": {
+      "initiate_flow": {
+        "user": "Tambah pembaca"
+      },
+      "entry_type": "Pembaca",
+      "step": {
+        "user": {
+          "title": "Tambah pembaca",
+          "description": "Setiap pembaca adalah pengguna Home Assistant dengan kemajuannya sendiri.",
+          "data": {
+            "user_id": "Pengguna",
+            "unit": "Satuan",
+            "pace": "Rencana",
+            "days": "Jumlah hari",
+            "end_date": "Tanggal selesai",
+            "daily_amount": "Satuan per hari",
+            "tajweed_theme": "Warna tajwid"
+          },
+          "data_description": {
+            "user_id": "Kemajuan disimpan untuk pengguna Home Assistant ini.",
+            "pace": "Khatam dalam sejumlah hari, sebelum suatu tanggal (misalnya akhir Ramadan), atau membaca jumlah tetap setiap hari.",
+            "days": "Dipakai oleh rencana \"dalam N hari\".",
+            "end_date": "Dipakai oleh rencana \"sebelum tanggal\".",
+            "daily_amount": "Dipakai oleh rencana \"jumlah tetap per hari\", dalam halaman atau juz.",
+            "tajweed_theme": "Skema warna hukum tajwid di kartu."
+          }
+        },
+        "reconfigure": {
+          "title": "Ubah pembaca",
+          "data": {
+            "unit": "Satuan",
+            "pace": "Rencana",
+            "days": "Jumlah hari",
+            "end_date": "Tanggal selesai",
+            "daily_amount": "Satuan per hari",
+            "tajweed_theme": "Warna tajwid"
+          },
+          "data_description": {
+            "pace": "Khatam dalam sejumlah hari, sebelum suatu tanggal (misalnya akhir Ramadan), atau membaca jumlah tetap setiap hari.",
+            "days": "Dipakai oleh rencana \"dalam N hari\".",
+            "end_date": "Dipakai oleh rencana \"sebelum tanggal\".",
+            "daily_amount": "Dipakai oleh rencana \"jumlah tetap per hari\", dalam halaman atau juz.",
+            "tajweed_theme": "Skema warna hukum tajwid di kartu."
+          }
+        }
+      },
+      "error": {
+        "end_date_required": "Pilih tanggal selesai untuk rencana ini.",
+        "end_date_past": "Tanggal selesai sudah lewat."
+      },
+      "abort": {
+        "no_user_available": "Semua pengguna Home Assistant sudah menjadi pembaca.",
+        "reconfigure_successful": "Pembaca diperbarui."
+      }
+    }
+  },
+  "selector": {
+    "unit": {
+      "options": {
+        "page": "Halaman",
+        "juz": "Juz"
+      }
+    },
+    "pace": {
+      "options": {
+        "days": "Dalam N hari",
+        "end_date": "Sebelum tanggal",
+        "daily": "Jumlah tetap per hari"
+      }
+    },
+    "tajweed_theme": {
+      "options": {
+        "quran_com": "Quran.com",
+        "indonesia": "Indonesia (draf)"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "portion_today": {
+        "name": "Bacaan hari ini"
+      },
+      "progress": {
+        "name": "Kemajuan khatam"
+      },
+      "next_page": {
+        "name": "Halaman berikutnya"
+      },
+      "target_end": {
+        "name": "Target khatam"
+      },
+      "projected_end": {
+        "name": "Perkiraan khatam"
+      },
+      "schedule_delta": {
+        "name": "Lebih cepat atau tertinggal"
+      },
+      "completed_khatms": {
+        "name": "Khatam selesai"
+      }
+    },
+    "binary_sensor": {
+      "portion_done": {
+        "name": "Bacaan hari ini selesai"
+      }
+    },
+    "button": {
+      "mark_read": {
+        "name": "Tandai sudah dibaca"
+      },
+      "start_khatm": {
+        "name": "Mulai khatam baru"
+      }
+    }
+  },
+  "services": {
+    "mark_read": {
+      "name": "Tandai sudah dibaca",
+      "description": "Mencatat bacaan. Tanpa pages atau to_page, menyelesaikan bacaan hari ini.",
+      "fields": {
+        "device_id": {
+          "name": "Pembaca",
+          "description": "Pembaca yang diperbarui. Bawaan: pengguna yang menjalankan aksi."
+        },
+        "pages": {
+          "name": "Halaman",
+          "description": "Jumlah halaman yang dibaca (negatif untuk koreksi)."
+        },
+        "to_page": {
+          "name": "Sampai halaman",
+          "description": "Halaman terakhir yang dibaca."
+        }
+      }
+    },
+    "start_khatm": {
+      "name": "Mulai khatam baru",
+      "description": "Memulai khatam baru dari halaman 1. Khatam yang berjalan ditinggalkan.",
+      "fields": {
+        "device_id": {
+          "name": "Pembaca",
+          "description": "Pembaca yang diperbarui. Bawaan: pengguna yang menjalankan aksi."
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "not_loaded": {
+      "message": "Halaqa belum dimuat."
+    },
+    "unknown_learner": {
+      "message": "Perangkat ini bukan pembaca Halaqa."
+    },
+    "no_learner_for_user": {
+      "message": "Tidak ada pembaca Halaqa untuk pengguna ini. Pilih pembaca."
+    }
+  }
+}

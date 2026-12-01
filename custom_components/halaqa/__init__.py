@@ -1,0 +1,73 @@
+"""The Halaqa integration: read, memorize and review the Quran, hadith and fiqh."""
+
+from __future__ import annotations
+
+from dataclasses import dataclass
+
+from homeassistant.config_entries import ConfigEntry
+from homeassistant.const import Platform
+from homeassistant.core import HomeAssistant
+from homeassistant.helpers import config_validation as cv
+from homeassistant.helpers.event import async_track_time_change
+from homeassistant.helpers.typing import ConfigType
+
+from .const import DOMAIN
+from .coordinator import HalaqaCoordinator
+from .services import async_setup_services
+from .source import BundledMadaniSource, QuranDataSource
+from .store import HalaqaStore
+
+PLATFORMS: list[Platform] = [Platform.BINARY_SENSOR, Platform.BUTTON, Platform.SENSOR]
+
+CONFIG_SCHEMA = cv.config_entry_only_config_schema(DOMAIN)
+
+
+@dataclass(slots=True)
+class HalaqaRuntimeData:
+    """Runtime data of a Halaqa entry."""
+
+    store: HalaqaStore
+    source: QuranDataSource
+    coordinator: HalaqaCoordinator
+
+
+type HalaqaConfigEntry = ConfigEntry[HalaqaRuntimeData]
+
+
+async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
+    """Set up the services."""
+    async_setup_services(hass)
+    return True
+
+
+async def async_setup_entry(hass: HomeAssistant, entry: HalaqaConfigEntry) -> bool:
+    """Set up Halaqa from a config entry."""
+    store = HalaqaStore(hass)
+    await store.async_load()
+    source: QuranDataSource = BundledMadaniSource()
+    coordinator = HalaqaCoordinator(hass, entry, store, source)
+    await coordinator.async_ensure_khatm()
+    await coordinator.async_config_entry_first_refresh()
+    entry.runtime_data = HalaqaRuntimeData(store, source, coordinator)
+
+    async def _midnight(_now) -> None:
+        await coordinator.async_refresh()
+
+    entry.async_on_unload(
+        async_track_time_change(hass, _midnight, hour=0, minute=0, second=5)
+    )
+    entry.async_on_unload(entry.add_update_listener(_async_reload))
+
+    await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)
+    return True
+
+
+async def _async_reload(hass: HomeAssistant, entry: HalaqaConfigEntry) -> None:
+    """Reload when learners are added, changed or removed."""
+    await hass.config_entries.async_reload(entry.entry_id)
+
+
+async def async_unload_entry(hass: HomeAssistant, entry: HalaqaConfigEntry) -> bool:
+    """Unload a config entry, saving pending progress first."""
+    await entry.runtime_data.store.async_save()
+    return await hass.config_entries.async_unload_platforms(entry, PLATFORMS)

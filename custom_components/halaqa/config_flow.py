@@ -1,0 +1,205 @@
+"""Config flow for Halaqa.
+
+One Halaqa entry per Home Assistant instance; each learner (one Home
+Assistant user) is a subentry with their own khatm plan and tajweed theme.
+"""
+
+from __future__ import annotations
+
+from datetime import date
+from typing import Any
+
+import voluptuous as vol
+from homeassistant.config_entries import (
+    ConfigEntry,
+    ConfigFlow,
+    ConfigFlowResult,
+    ConfigSubentryFlow,
+    SubentryFlowResult,
+)
+from homeassistant.core import callback
+from homeassistant.helpers.selector import (
+    DateSelector,
+    NumberSelector,
+    NumberSelectorConfig,
+    NumberSelectorMode,
+    SelectOptionDict,
+    SelectSelector,
+    SelectSelectorConfig,
+    SelectSelectorMode,
+)
+from homeassistant.util import dt as dt_util
+
+from .const import (
+    CONF_DAILY_AMOUNT,
+    CONF_DAYS,
+    CONF_END_DATE,
+    CONF_PACE,
+    CONF_TAJWEED_THEME,
+    CONF_UNIT,
+    CONF_USER_ID,
+    DEFAULT_DAILY_AMOUNT,
+    DEFAULT_DAYS,
+    DOMAIN,
+    PACE_DAILY,
+    PACE_DAYS,
+    PACE_END_DATE,
+    PACES,
+    SUBENTRY_LEARNER,
+    UNIT_PAGE,
+    UNITS,
+)
+from .tajweed import BUILTIN_THEMES, DEFAULT_THEME
+
+
+class HalaqaConfigFlow(ConfigFlow, domain=DOMAIN):
+    """Create the single Halaqa entry."""
+
+    VERSION = 1
+
+    @classmethod
+    @callback
+    def async_get_supported_subentry_types(
+        cls, config_entry: ConfigEntry
+    ) -> dict[str, type[ConfigSubentryFlow]]:
+        """Return the subentry types: learners."""
+        return {SUBENTRY_LEARNER: LearnerSubentryFlow}
+
+    async def async_step_user(
+        self, user_input: dict[str, Any] | None = None
+    ) -> ConfigFlowResult:
+        """Confirm the creation. Learners are added afterwards."""
+        if user_input is not None:
+            return self.async_create_entry(title="Halaqa", data={})
+        return self.async_show_form(step_id="user")
+
+
+def _plan_schema(defaults: dict[str, Any]) -> dict:
+    return {
+        vol.Required(
+            CONF_UNIT, default=defaults.get(CONF_UNIT, UNIT_PAGE)
+        ): SelectSelector(
+            SelectSelectorConfig(options=UNITS, translation_key=CONF_UNIT)
+        ),
+        vol.Required(
+            CONF_PACE, default=defaults.get(CONF_PACE, PACE_DAYS)
+        ): SelectSelector(
+            SelectSelectorConfig(
+                options=PACES, translation_key=CONF_PACE, mode=SelectSelectorMode.LIST
+            )
+        ),
+        vol.Optional(
+            CONF_DAYS, default=defaults.get(CONF_DAYS, DEFAULT_DAYS)
+        ): NumberSelector(
+            NumberSelectorConfig(min=1, max=3650, mode=NumberSelectorMode.BOX)
+        ),
+        vol.Optional(
+            CONF_END_DATE,
+            description={"suggested_value": defaults.get(CONF_END_DATE)},
+        ): DateSelector(),
+        vol.Optional(
+            CONF_DAILY_AMOUNT,
+            default=defaults.get(CONF_DAILY_AMOUNT, DEFAULT_DAILY_AMOUNT),
+        ): NumberSelector(
+            NumberSelectorConfig(min=1, max=604, mode=NumberSelectorMode.BOX)
+        ),
+        vol.Required(
+            CONF_TAJWEED_THEME,
+            default=defaults.get(CONF_TAJWEED_THEME, DEFAULT_THEME),
+        ): SelectSelector(
+            SelectSelectorConfig(
+                options=list(BUILTIN_THEMES), translation_key=CONF_TAJWEED_THEME
+            )
+        ),
+    }
+
+
+def _validate_plan(user_input: dict[str, Any]) -> tuple[dict[str, Any], dict[str, str]]:
+    """Normalize the plan fields and return (data, errors)."""
+    errors: dict[str, str] = {}
+    data = {
+        CONF_UNIT: user_input[CONF_UNIT],
+        CONF_PACE: user_input[CONF_PACE],
+        CONF_TAJWEED_THEME: user_input[CONF_TAJWEED_THEME],
+    }
+    pace = user_input[CONF_PACE]
+    if pace == PACE_DAYS:
+        data[CONF_DAYS] = int(user_input.get(CONF_DAYS) or DEFAULT_DAYS)
+    elif pace == PACE_END_DATE:
+        end = user_input.get(CONF_END_DATE)
+        if not end:
+            errors[CONF_END_DATE] = "end_date_required"
+        elif date.fromisoformat(end) < dt_util.now().date():
+            errors[CONF_END_DATE] = "end_date_past"
+        else:
+            data[CONF_END_DATE] = end
+    elif pace == PACE_DAILY:
+        data[CONF_DAILY_AMOUNT] = int(
+            user_input.get(CONF_DAILY_AMOUNT) or DEFAULT_DAILY_AMOUNT
+        )
+    return data, errors
+
+
+class LearnerSubentryFlow(ConfigSubentryFlow):
+    """Add or change a learner (a Home Assistant user and their plan)."""
+
+    async def _user_options(self) -> list[SelectOptionDict]:
+        """Return the users that are not learners yet."""
+        taken = {
+            sub.data[CONF_USER_ID]
+            for sub in self._get_entry().subentries.values()
+            if sub.subentry_type == SUBENTRY_LEARNER
+        }
+        users = await self.hass.auth.async_get_users()
+        return [
+            SelectOptionDict(value=user.id, label=user.name or user.id)
+            for user in users
+            if not user.system_generated and user.is_active and user.id not in taken
+        ]
+
+    async def async_step_user(
+        self, user_input: dict[str, Any] | None = None
+    ) -> SubentryFlowResult:
+        """Add a learner."""
+        options = await self._user_options()
+        if not options:
+            return self.async_abort(reason="no_user_available")
+
+        errors: dict[str, str] = {}
+        if user_input is not None:
+            data, errors = _validate_plan(user_input)
+            if not errors:
+                user_id = user_input[CONF_USER_ID]
+                label = next(o["label"] for o in options if o["value"] == user_id)
+                return self.async_create_entry(
+                    title=label, data={CONF_USER_ID: user_id, **data}, unique_id=user_id
+                )
+
+        schema = vol.Schema(
+            {
+                vol.Required(CONF_USER_ID): SelectSelector(
+                    SelectSelectorConfig(options=options)
+                ),
+                **_plan_schema(user_input or {}),
+            }
+        )
+        return self.async_show_form(step_id="user", data_schema=schema, errors=errors)
+
+    async def async_step_reconfigure(
+        self, user_input: dict[str, Any] | None = None
+    ) -> SubentryFlowResult:
+        """Change a learner's plan or theme."""
+        subentry = self._get_reconfigure_subentry()
+        errors: dict[str, str] = {}
+        if user_input is not None:
+            data, errors = _validate_plan(user_input)
+            if not errors:
+                return self.async_update_and_abort(
+                    self._get_entry(),
+                    subentry,
+                    data={CONF_USER_ID: subentry.data[CONF_USER_ID], **data},
+                )
+        schema = vol.Schema(_plan_schema(user_input or dict(subentry.data)))
+        return self.async_show_form(
+            step_id="reconfigure", data_schema=schema, errors=errors
+        )
