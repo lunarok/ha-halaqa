@@ -100,11 +100,12 @@ already known with **spaced repetition**:
 
 | Setting | Values |
 |---|---|
-| Passage size | a page of the Madani mushaf (the part of each surah on it), a whole surah, or a fixed number of verses. A surah shorter than a passage is one passage. |
+| Passage size | **beginner mode by default: a few verses (5)**, or a page of the Madani mushaf (the part of each surah on it), or a whole surah. A surah shorter than a passage is one passage. |
 | Order | from An-Nas back to Al-Baqara (juz 'Amma first, then Al-Fatiha), or from Al-Fatiha to An-Nas |
 | New passages per day | 0 to only revise |
 | Longest gap between two reviews | 30 days by default: however well a passage is known, it comes back at least this often |
 | Surahs already memorized | added straight to the reviews, spread over the next two weeks |
+| Reciter, speaker, repetitions, repeat | for « Listen »: EveryAyah reciter (Al-Husary by default), default `media_player`, number of plays (3), whole passage or each verse |
 
 After each recitation the learner (or the teacher) grades it: **known well**,
 **hesitant** or **forgotten**. Known well: next review after 1 day, then 3,
@@ -141,6 +142,8 @@ Assistant user in `.storage/halaqa`, with namespaced keys:
 | `halaqa.review` | grade a recitation: `grade` (`good`, `hesitant`, `forgotten`), optional `item` (passage key; by default the most overdue review, then the next new passage) |
 | `halaqa.mark_memorized` | add surahs already known: `surahs: [112, 113, 114]` |
 | `halaqa.remove_review` | remove a passage from the reviews (`item`) |
+| `halaqa.play` | listen to a passage in a loop on a speaker: optional `item`, `media_player`, `reciter`, `repeat`, `play_mode` (`passage` or `verse`); defaults from the hifz settings |
+| `halaqa.stop` | stop the loop (optional `media_player`, otherwise every Halaqa loop) |
 
 All take an optional `device_id`; by default they act on the hifz of the user
 who runs them.
@@ -154,7 +157,19 @@ learner: <hifz subentry id>   # default: the logged-in user
 theme: nuraniyah              # default: the learner's theme
 font_size: 28
 hide_text: true               # reviews start hidden: recite from memory
+translation: <QuranEnc key>   # translation under each verse (fr, en, id)
+media_player: media_player.living_room  # default: the hifz speaker
 ```
+
+### Looped listening
+
+EveryAyah (https://everyayah.com) serves one MP3 per verse and reciter; the
+speaker fetches the files itself. Halaqa plays the verses one by one: it
+starts a verse, waits for the speaker to play it, waits for the end, and goes
+on, adding the basmala before verse 1 of a surah (but Al-Fatiha and
+At-Tawba). The loop stops when the speaker is paused, on `halaqa.stop`, or
+when another loop starts on the same speaker. Works with any `media_player`
+that reports `playing` then `idle` (Sonos, Google Cast, Music Assistant…).
 
 The card lists today's reviews and new passages. A review starts with the
 text hidden and only its first words as a cue; « Show the text » reveals it

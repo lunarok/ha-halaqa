@@ -75,16 +75,24 @@
             "new_per_day": "Bagian baru per hari",
             "max_interval": "Jarak terlama antara dua murajaah (hari)",
             "tajweed_theme": "Warna tajwid",
-            "known_surahs": "Surah yang sudah dihafal"
+            "known_surahs": "Surah yang sudah dihafal",
+            "reciter": "Qari",
+            "media_player": "Speaker",
+            "repeat": "Pengulangan",
+            "play_mode": "Ulangi"
           },
           "data_description": {
             "user_id": "Kemajuan disimpan untuk pengguna Home Assistant ini.",
-            "segment": "Satu halaman mushaf Madinah, satu surah penuh, atau sejumlah ayat tetap. Surah yang lebih pendek dari satu bagian menjadi satu bagian.",
-            "verses_per_passage": "Dipakai jika ukurannya « sejumlah ayat tetap ».",
+            "segment": "Satu halaman mushaf Madinah, satu surah penuh, atau beberapa ayat. Mode pemula, 5 ayat sekali hafal, adalah bawaan. Surah yang lebih pendek dari satu bagian menjadi satu bagian.",
+            "verses_per_passage": "Dipakai pada mode pemula (beberapa ayat).",
             "new_per_day": "0 untuk hanya murajaah hafalan yang sudah ada.",
             "max_interval": "Sebaik apa pun hafalannya, bagian ini muncul kembali paling lambat setiap sekian hari.",
             "tajweed_theme": "Skema warna hukum tajwid di kartu.",
-            "known_surahs": "Langsung masuk ke murajaah, dibagi selama dua minggu ke depan."
+            "known_surahs": "Langsung masuk ke murajaah, dibagi selama dua minggu ke depan.",
+            "reciter": "Audio per ayat dari EveryAyah.com, diputar langsung oleh speaker.",
+            "media_player": "Speaker bawaan untuk « Dengarkan » di kartu dan halaqa.play.",
+            "repeat": "Berapa kali bagian (atau setiap ayat) diputar.",
+            "play_mode": "Ulangi seluruh bagian, atau setiap ayat sebelum ayat berikutnya."
           }
         },
         "reconfigure_hifz": {
@@ -96,14 +104,22 @@
             "direction": "Urutan",
             "new_per_day": "Bagian baru per hari",
             "max_interval": "Jarak terlama antara dua murajaah (hari)",
-            "tajweed_theme": "Warna tajwid"
+            "tajweed_theme": "Warna tajwid",
+            "reciter": "Qari",
+            "media_player": "Speaker",
+            "repeat": "Pengulangan",
+            "play_mode": "Ulangi"
           },
           "data_description": {
-            "segment": "Satu halaman mushaf Madinah, satu surah penuh, atau sejumlah ayat tetap. Surah yang lebih pendek dari satu bagian menjadi satu bagian.",
-            "verses_per_passage": "Dipakai jika ukurannya « sejumlah ayat tetap ».",
+            "segment": "Satu halaman mushaf Madinah, satu surah penuh, atau beberapa ayat. Mode pemula, 5 ayat sekali hafal, adalah bawaan. Surah yang lebih pendek dari satu bagian menjadi satu bagian.",
+            "verses_per_passage": "Dipakai pada mode pemula (beberapa ayat).",
             "new_per_day": "0 untuk hanya murajaah hafalan yang sudah ada.",
             "max_interval": "Sebaik apa pun hafalannya, bagian ini muncul kembali paling lambat setiap sekian hari.",
-            "tajweed_theme": "Skema warna hukum tajwid di kartu."
+            "tajweed_theme": "Skema warna hukum tajwid di kartu.",
+            "reciter": "Audio per ayat dari EveryAyah.com, diputar langsung oleh speaker.",
+            "media_player": "Speaker bawaan untuk « Dengarkan » di kartu dan halaqa.play.",
+            "repeat": "Berapa kali bagian (atau setiap ayat) diputar.",
+            "play_mode": "Ulangi seluruh bagian, atau setiap ayat sebelum ayat berikutnya."
           }
         }
       },
@@ -166,7 +182,7 @@
       "options": {
         "page": "Satu halaman",
         "surah": "Satu surah penuh",
-        "verses": "Sejumlah ayat tetap"
+        "verses": "Pemula: beberapa ayat (bawaan 5)"
       }
     },
     "direction": {
@@ -180,6 +196,12 @@
         "good": "Lancar",
         "hesitant": "Ragu-ragu",
         "forgotten": "Lupa"
+      }
+    },
+    "play_mode": {
+      "options": {
+        "passage": "Seluruh bagian",
+        "verse": "Setiap ayat"
       }
     }
   },
@@ -313,6 +335,46 @@
           "description": "Kunci bagian, misalnya quran:surah:67."
         }
       }
+    },
+    "play": {
+      "name": "Dengarkan bagian berulang",
+      "description": "Memutar bagian ayat demi ayat di speaker, berulang, dengan audio EveryAyah. Tanpa bagian: murajaah paling terlambat, lalu bagian baru berikutnya.",
+      "fields": {
+        "device_id": {
+          "name": "Hifz",
+          "description": "Perangkat hifz untuk pengaturan bawaan. Bawaan: pengguna yang menjalankan aksi."
+        },
+        "item": {
+          "name": "Bagian",
+          "description": "Kunci bagian, misalnya quran:range:67:1-67:5."
+        },
+        "media_player": {
+          "name": "Speaker",
+          "description": "Bawaan: speaker hifz."
+        },
+        "reciter": {
+          "name": "Qari",
+          "description": "Bawaan: qari hifz."
+        },
+        "repeat": {
+          "name": "Pengulangan",
+          "description": "Bawaan: pengaturan hifz."
+        },
+        "play_mode": {
+          "name": "Ulangi",
+          "description": "Seluruh bagian, atau setiap ayat."
+        }
+      }
+    },
+    "stop": {
+      "name": "Hentikan",
+      "description": "Menghentikan pemutaran Halaqa (di satu speaker, atau semua).",
+      "fields": {
+        "media_player": {
+          "name": "Speaker",
+          "description": "Speaker yang dihentikan. Kosong: semua pemutaran Halaqa."
+        }
+      }
     }
   },
   "exceptions": {
@@ -336,6 +398,12 @@
     },
     "nothing_to_review": {
       "message": "Tidak ada yang perlu dihafal atau dimurajaah hari ini."
+    },
+    "no_passage": {
+      "message": "Tidak ada bagian untuk diputar: tentukan satu."
+    },
+    "no_media_player": {
+      "message": "Tidak ada speaker: pilih di aksi atau di pengaturan hifz."
     }
   }
 }

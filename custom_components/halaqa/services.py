@@ -11,8 +11,13 @@ from homeassistant.exceptions import ServiceValidationError
 from homeassistant.helpers import config_validation as cv
 from homeassistant.helpers import device_registry as dr
 
+from .audio import MODES, RECITERS, async_stop
 from .const import (
     ATTR_DEVICE_ID,
+    CONF_MEDIA_PLAYER,
+    CONF_PLAY_MODE,
+    CONF_RECITER,
+    CONF_REPEAT,
     ATTR_GRADE,
     ATTR_ITEM,
     ATTR_SURAHS,
@@ -21,6 +26,8 @@ from .const import (
     DOMAIN,
     SERVICE_MARK_MEMORIZED,
     SERVICE_MARK_READ,
+    SERVICE_PLAY,
+    SERVICE_STOP,
     SERVICE_REMOVE_REVIEW,
     SERVICE_REVIEW,
     SERVICE_START_KHATM,
@@ -62,6 +69,19 @@ MARK_MEMORIZED_SCHEMA = vol.Schema(
             cv.ensure_list, [vol.All(vol.Coerce(int), vol.Range(min=1, max=114))]
         ),
     }
+)
+PLAY_SCHEMA = vol.Schema(
+    {
+        **LEARNER_SCHEMA,
+        vol.Optional(ATTR_ITEM): cv.string,
+        vol.Optional(CONF_MEDIA_PLAYER): cv.entity_domain("media_player"),
+        vol.Optional(CONF_RECITER): vol.In(list(RECITERS)),
+        vol.Optional(CONF_REPEAT): vol.All(vol.Coerce(int), vol.Range(min=1, max=50)),
+        vol.Optional(CONF_PLAY_MODE): vol.In(MODES),
+    }
+)
+STOP_SCHEMA = vol.Schema(
+    {vol.Optional(CONF_MEDIA_PLAYER): cv.entity_domain("media_player")}
 )
 REMOVE_REVIEW_SCHEMA = vol.Schema(
     {**LEARNER_SCHEMA, vol.Required(ATTR_ITEM): cv.string}
@@ -181,6 +201,42 @@ def async_setup_services(hass: HomeAssistant) -> None:
                 translation_placeholders={"item": call.data[ATTR_ITEM]},
             )
 
+    async def _play(call: ServiceCall) -> None:
+        # A learner gives the defaults; with a passage and a player given,
+        # anyone can play without being a hifz learner.
+        try:
+            coordinator, subentry_id = _resolve_hifz(hass, call)
+        except ServiceValidationError:
+            if not (call.data.get(ATTR_ITEM) and call.data.get(CONF_MEDIA_PLAYER)):
+                raise
+            coordinator = _loaded_entry(hass).runtime_data.hifz
+            subentry_id = None
+        try:
+            await coordinator.async_play(
+                subentry_id,
+                call.data.get(ATTR_ITEM),
+                call.data.get(CONF_MEDIA_PLAYER),
+                call.data.get(CONF_RECITER),
+                call.data.get(CONF_REPEAT),
+                call.data.get(CONF_PLAY_MODE),
+            )
+        except ValueError as err:
+            raise ServiceValidationError(
+                translation_domain=DOMAIN,
+                translation_key=str(err),
+                translation_placeholders={"item": str(call.data.get(ATTR_ITEM))},
+            ) from err
+
+    async def _stop(call: ServiceCall) -> None:
+        player = call.data.get(CONF_MEDIA_PLAYER)
+        async_stop(hass, player)
+        if player:
+            await hass.services.async_call(
+                "media_player", "media_stop", {"entity_id": player}, blocking=True
+            )
+
+    hass.services.async_register(DOMAIN, SERVICE_PLAY, _play, schema=PLAY_SCHEMA)
+    hass.services.async_register(DOMAIN, SERVICE_STOP, _stop, schema=STOP_SCHEMA)
     hass.services.async_register(
         DOMAIN, SERVICE_REVIEW, _review, schema=REVIEW_SCHEMA
     )

@@ -12,12 +12,13 @@ from homeassistant.exceptions import HomeAssistantError
 from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers import entity_registry as er
 
-from .const import DOMAIN
+from .const import CONF_MEDIA_PLAYER, DOMAIN
 from .hifz import Passage
 from .hifz_coordinator import HifzCoordinator, HifzLearner
 from .review import GRADES
 from .tajweed import BUILTIN_THEMES, get_theme
-from .websocket import _verse_payload
+from .translation import KEY_PATTERN
+from .websocket import _verse_payload, async_translation_payload
 
 
 @callback
@@ -70,6 +71,7 @@ def _learner_payload(hass: HomeAssistant, learner: HifzLearner) -> dict[str, Any
             "sensor", DOMAIN, f"{sub_id}_hifz_reviews_due"
         ),
         "tajweed_theme": learner.tajweed_theme,
+        "media_player": learner.media_player,
         "new": [_passage(p) for p in status.new_passages],
         "learned_today": status.learned_today,
         "new_per_day": status.new_per_day,
@@ -131,13 +133,18 @@ async def ws_hifz_status(
         vol.Required("type"): "halaqa/hifz/passage",
         vol.Required("key"): str,
         vol.Optional("theme"): vol.In(list(BUILTIN_THEMES)),
+        vol.Optional("translation"): vol.All(str, vol.Match(KEY_PATTERN)),
     }
 )
 @websocket_api.async_response
 async def ws_hifz_passage(
     hass: HomeAssistant, connection: websocket_api.ActiveConnection, msg: dict
 ) -> None:
-    """Return the verses of a passage with their tajweed runs."""
+    """Return the verses of a passage with their tajweed runs.
+
+    With ``translation`` (a QuranEnc key), also its text for these verses,
+    or its download state while it is being downloaded.
+    """
     coordinator = _coordinator(hass)
     if coordinator is None:
         connection.send_error(msg["id"], "not_loaded", "Halaqa is not set up")
@@ -165,6 +172,11 @@ async def ws_hifz_passage(
             "passage": _passage(passage),
             "pages": pages,
             "verses": [_verse_payload(v) for v in verses],
+            "translation": (
+                await async_translation_payload(hass, msg["translation"], verses)
+                if msg.get("translation")
+                else None
+            ),
             "theme": theme.as_dict(),
             "attribution": coordinator.source.attribution,
         },

@@ -75,16 +75,24 @@
             "new_per_day": "Nouveaux passages par jour",
             "max_interval": "Écart maximal entre deux révisions (jours)",
             "tajweed_theme": "Couleurs du tajwid",
-            "known_surahs": "Sourates déjà mémorisées"
+            "known_surahs": "Sourates déjà mémorisées",
+            "reciter": "Récitateur",
+            "media_player": "Enceinte",
+            "repeat": "Répétitions",
+            "play_mode": "Répéter"
           },
           "data_description": {
             "user_id": "La progression est enregistrée pour cet utilisateur Home Assistant.",
-            "segment": "Une page du mushaf de Médine, une sourate entière, ou un nombre fixe de versets. Une sourate plus courte qu'un passage forme un seul passage.",
-            "verses_per_passage": "Utilisé quand la taille est « un nombre fixe de versets ».",
+            "segment": "Une page du mushaf de Médine, une sourate entière, ou quelques versets. Le mode débutant, 5 versets à la fois, est proposé par défaut. Une sourate plus courte qu'un passage forme un seul passage.",
+            "verses_per_passage": "Utilisé en mode débutant (quelques versets).",
             "new_per_day": "0 pour seulement réviser ce qui est déjà mémorisé.",
             "max_interval": "Même bien su, un passage revient au moins à ce rythme.",
             "tajweed_theme": "Code couleur des règles de tajwid dans la carte.",
-            "known_surahs": "Elles entrent directement dans les révisions, réparties sur les deux semaines suivantes."
+            "known_surahs": "Elles entrent directement dans les révisions, réparties sur les deux semaines suivantes.",
+            "reciter": "Audio verset par verset d'EveryAyah.com, lu directement par l'enceinte.",
+            "media_player": "Enceinte par défaut pour « Écouter » dans la carte et halaqa.play.",
+            "repeat": "Nombre de lectures du passage (ou de chaque verset).",
+            "play_mode": "Répéter le passage entier, ou chaque verset avant le suivant."
           }
         },
         "reconfigure_hifz": {
@@ -96,14 +104,22 @@
             "direction": "Ordre",
             "new_per_day": "Nouveaux passages par jour",
             "max_interval": "Écart maximal entre deux révisions (jours)",
-            "tajweed_theme": "Couleurs du tajwid"
+            "tajweed_theme": "Couleurs du tajwid",
+            "reciter": "Récitateur",
+            "media_player": "Enceinte",
+            "repeat": "Répétitions",
+            "play_mode": "Répéter"
           },
           "data_description": {
-            "segment": "Une page du mushaf de Médine, une sourate entière, ou un nombre fixe de versets. Une sourate plus courte qu'un passage forme un seul passage.",
-            "verses_per_passage": "Utilisé quand la taille est « un nombre fixe de versets ».",
+            "segment": "Une page du mushaf de Médine, une sourate entière, ou quelques versets. Le mode débutant, 5 versets à la fois, est proposé par défaut. Une sourate plus courte qu'un passage forme un seul passage.",
+            "verses_per_passage": "Utilisé en mode débutant (quelques versets).",
             "new_per_day": "0 pour seulement réviser ce qui est déjà mémorisé.",
             "max_interval": "Même bien su, un passage revient au moins à ce rythme.",
-            "tajweed_theme": "Code couleur des règles de tajwid dans la carte."
+            "tajweed_theme": "Code couleur des règles de tajwid dans la carte.",
+            "reciter": "Audio verset par verset d'EveryAyah.com, lu directement par l'enceinte.",
+            "media_player": "Enceinte par défaut pour « Écouter » dans la carte et halaqa.play.",
+            "repeat": "Nombre de lectures du passage (ou de chaque verset).",
+            "play_mode": "Répéter le passage entier, ou chaque verset avant le suivant."
           }
         }
       },
@@ -166,7 +182,7 @@
       "options": {
         "page": "Une page",
         "surah": "Une sourate entière",
-        "verses": "Un nombre fixe de versets"
+        "verses": "Débutant : quelques versets (5 par défaut)"
       }
     },
     "direction": {
@@ -180,6 +196,12 @@
         "good": "Bien su",
         "hesitant": "Hésitant",
         "forgotten": "Oublié"
+      }
+    },
+    "play_mode": {
+      "options": {
+        "passage": "Le passage entier",
+        "verse": "Chaque verset"
       }
     }
   },
@@ -313,6 +335,46 @@
           "description": "Clé du passage, par exemple quran:surah:67."
         }
       }
+    },
+    "play": {
+      "name": "Écouter un passage en boucle",
+      "description": "Lit un passage verset par verset sur une enceinte, en le répétant, avec l'audio d'EveryAyah. Sans passage : la révision la plus en retard, puis le prochain nouveau passage.",
+      "fields": {
+        "device_id": {
+          "name": "Hifz",
+          "description": "Hifz qui donne les réglages par défaut. Par défaut, l'utilisateur qui lance l'action."
+        },
+        "item": {
+          "name": "Passage",
+          "description": "Clé du passage, par exemple quran:range:67:1-67:5."
+        },
+        "media_player": {
+          "name": "Enceinte",
+          "description": "Par défaut : l'enceinte du hifz."
+        },
+        "reciter": {
+          "name": "Récitateur",
+          "description": "Par défaut : le récitateur du hifz."
+        },
+        "repeat": {
+          "name": "Répétitions",
+          "description": "Par défaut : le réglage du hifz."
+        },
+        "play_mode": {
+          "name": "Répéter",
+          "description": "Le passage entier, ou chaque verset."
+        }
+      }
+    },
+    "stop": {
+      "name": "Arrêter l'écoute",
+      "description": "Arrête la boucle Halaqa (sur une enceinte, ou toutes).",
+      "fields": {
+        "media_player": {
+          "name": "Enceinte",
+          "description": "Enceinte à arrêter. Vide : toutes les boucles Halaqa."
+        }
+      }
     }
   },
   "exceptions": {
@@ -336,6 +398,12 @@
     },
     "nothing_to_review": {
       "message": "Rien à apprendre ni à réviser aujourd'hui."
+    },
+    "no_passage": {
+      "message": "Aucun passage à écouter : précisez-en un."
+    },
+    "no_media_player": {
+      "message": "Aucune enceinte : choisissez-en une dans l'action ou dans les réglages du hifz."
     }
   }
 }

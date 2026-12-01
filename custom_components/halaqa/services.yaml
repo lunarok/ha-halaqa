@@ -63,3 +63,53 @@ remove_review:
       example: "quran:surah:67"
       selector:
         text:
+play:
+  fields:
+    device_id:
+      selector:
+        device:
+          integration: halaqa
+    item:
+      example: "quran:range:67:1-67:5"
+      selector:
+        text:
+    media_player:
+      selector:
+        entity:
+          domain: media_player
+    reciter:
+      selector:
+        select:
+          options:
+            - Husary_128kbps
+            - Husary_Muallim_128kbps
+            - Minshawy_Murattal_128kbps
+            - Minshawy_Teacher_128kbps
+            - Alafasy_128kbps
+            - Abdul_Basit_Murattal_192kbps
+            - Abdurrahmaan_As-Sudais_192kbps
+            - Saood_ash-Shuraym_128kbps
+            - Maher_AlMuaiqly_64kbps
+            - Hudhaify_128kbps
+            - Muhammad_Ayyoub_128kbps
+            - Abu_Bakr_Ash-Shaatree_128kbps
+            - Ghamadi_40kbps
+    repeat:
+      selector:
+        number:
+          min: 1
+          max: 50
+          mode: box
+    play_mode:
+      selector:
+        select:
+          options:
+            - passage
+            - verse
+          translation_key: play_mode
+stop:
+  fields:
+    media_player:
+      selector:
+        entity:
+          domain: media_player
