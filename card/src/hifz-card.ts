@@ -454,7 +454,7 @@ export class HalaqaHifzCard extends LitElement {
       color: var(--secondary-text-color);
     }
     .badge.new {
-      background: var(--primary-color);
+      background: var(--primary-color, #03a9f4);
       color: var(--text-primary-color, #fff);
     }
     .name {
