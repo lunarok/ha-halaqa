@@ -75,16 +75,24 @@
             "new_per_day": "New passages per day",
             "max_interval": "Longest gap between two reviews (days)",
             "tajweed_theme": "Tajweed colours",
-            "known_surahs": "Surahs already memorized"
+            "known_surahs": "Surahs already memorized",
+            "reciter": "Reciter",
+            "media_player": "Speaker",
+            "repeat": "Repetitions",
+            "play_mode": "Repeat"
           },
           "data_description": {
             "user_id": "Progress is saved for this Home Assistant user.",
-            "segment": "A page of the Madani mushaf, a whole surah, or a fixed number of verses. A surah shorter than a passage is one passage.",
-            "verses_per_passage": "Used when the passage size is « a fixed number of verses ».",
+            "segment": "A page of the Madani mushaf (the part of each surah on it), a whole surah, or a few verses. Beginner mode, 5 verses at a time, is the default. A surah shorter than a passage is one passage.",
+            "verses_per_passage": "Used in beginner mode (a few verses).",
             "new_per_day": "0 to only revise what is already memorized.",
             "max_interval": "However well a passage is known, it comes back at least this often.",
             "tajweed_theme": "Colour scheme used to show tajweed rules in the card.",
-            "known_surahs": "They go straight into the reviews, spread over the next two weeks."
+            "known_surahs": "They go straight into the reviews, spread over the next two weeks.",
+            "reciter": "Verse-by-verse audio from EveryAyah.com, played by the speaker itself.",
+            "media_player": "Default speaker for « Listen » in the card and halaqa.play.",
+            "repeat": "How many times the passage (or each verse) is played.",
+            "play_mode": "Repeat the whole passage, or each verse before the next one."
           }
         },
         "reconfigure_hifz": {
@@ -96,14 +104,22 @@
             "direction": "Order",
             "new_per_day": "New passages per day",
             "max_interval": "Longest gap between two reviews (days)",
-            "tajweed_theme": "Tajweed colours"
+            "tajweed_theme": "Tajweed colours",
+            "reciter": "Reciter",
+            "media_player": "Speaker",
+            "repeat": "Repetitions",
+            "play_mode": "Repeat"
           },
           "data_description": {
-            "segment": "A page of the Madani mushaf, a whole surah, or a fixed number of verses. A surah shorter than a passage is one passage.",
-            "verses_per_passage": "Used when the passage size is « a fixed number of verses ».",
+            "segment": "A page of the Madani mushaf (the part of each surah on it), a whole surah, or a few verses. Beginner mode, 5 verses at a time, is the default. A surah shorter than a passage is one passage.",
+            "verses_per_passage": "Used in beginner mode (a few verses).",
             "new_per_day": "0 to only revise what is already memorized.",
             "max_interval": "However well a passage is known, it comes back at least this often.",
-            "tajweed_theme": "Colour scheme used to show tajweed rules in the card."
+            "tajweed_theme": "Colour scheme used to show tajweed rules in the card.",
+            "reciter": "Verse-by-verse audio from EveryAyah.com, played by the speaker itself.",
+            "media_player": "Default speaker for « Listen » in the card and halaqa.play.",
+            "repeat": "How many times the passage (or each verse) is played.",
+            "play_mode": "Repeat the whole passage, or each verse before the next one."
           }
         }
       },
@@ -166,7 +182,7 @@
       "options": {
         "page": "A page",
         "surah": "A whole surah",
-        "verses": "A fixed number of verses"
+        "verses": "Beginner: a few verses (5 by default)"
       }
     },
     "direction": {
@@ -180,6 +196,12 @@
         "good": "Known well",
         "hesitant": "Hesitant",
         "forgotten": "Forgotten"
+      }
+    },
+    "play_mode": {
+      "options": {
+        "passage": "The whole passage",
+        "verse": "Each verse"
       }
     }
   },
@@ -313,6 +335,46 @@
           "description": "Passage key, e.g. quran:surah:67."
         }
       }
+    },
+    "play": {
+      "name": "Listen to a passage in a loop",
+      "description": "Plays a passage verse by verse on a speaker, repeated, with EveryAyah audio. Without a passage: the most overdue review, then the next new passage.",
+      "fields": {
+        "device_id": {
+          "name": "Hifz",
+          "description": "Hifz device giving the defaults. By default, the user who runs the action."
+        },
+        "item": {
+          "name": "Passage",
+          "description": "Passage key, e.g. quran:range:67:1-67:5."
+        },
+        "media_player": {
+          "name": "Speaker",
+          "description": "Default: the hifz speaker."
+        },
+        "reciter": {
+          "name": "Reciter",
+          "description": "Default: the hifz reciter."
+        },
+        "repeat": {
+          "name": "Repetitions",
+          "description": "Default: the hifz setting."
+        },
+        "play_mode": {
+          "name": "Repeat",
+          "description": "The whole passage, or each verse."
+        }
+      }
+    },
+    "stop": {
+      "name": "Stop listening",
+      "description": "Stops the Halaqa loop (on a speaker, or every loop).",
+      "fields": {
+        "media_player": {
+          "name": "Speaker",
+          "description": "Speaker to stop. Empty: every Halaqa loop."
+        }
+      }
     }
   },
   "exceptions": {
@@ -336,6 +398,12 @@
     },
     "nothing_to_review": {
       "message": "Nothing to learn or revise today."
+    },
+    "no_passage": {
+      "message": "No passage to play: give one."
+    },
+    "no_media_player": {
+      "message": "No speaker: choose one in the action or in the hifz settings."
     }
   }
 }

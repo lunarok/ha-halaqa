@@ -40,7 +40,9 @@ KIND: Final = "quran"
 SEGMENT_SURAH: Final = "surah"
 SEGMENT_PAGE: Final = "page"
 SEGMENT_VERSES: Final = "verses"
-SEGMENTS: Final = [SEGMENT_PAGE, SEGMENT_SURAH, SEGMENT_VERSES]
+# Beginner mode first: 5 verses at a time, then a page, then a whole surah
+SEGMENTS: Final = [SEGMENT_VERSES, SEGMENT_PAGE, SEGMENT_SURAH]
+DEFAULT_SEGMENT: Final = SEGMENT_VERSES
 
 DIRECTION_REVERSE: Final = "reverse"  # An-Nas -> Al-Baqara, juz 'Amma first
 DIRECTION_FORWARD: Final = "forward"  # Al-Fatiha -> An-Nas
@@ -169,7 +171,7 @@ class Mushaf:
 class HifzPlan:
     """A learner's hifz settings."""
 
-    segment: str = SEGMENT_PAGE
+    segment: str = DEFAULT_SEGMENT
     direction: str = DIRECTION_REVERSE
     verses_per_passage: int = 5
     new_per_day: int = 1

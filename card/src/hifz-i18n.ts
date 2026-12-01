@@ -2,6 +2,10 @@
 
 const STRINGS = {
   en: {
+    listen: "Listen",
+    stop: "Stop",
+    audio_credit: "Audio: EveryAyah.com, verse by verse.",
+    media_player: "Speaker for « Listen » (default: the hifz speaker)",
     description: "Memorize the Quran: today's new passages and spaced reviews.",
     today: "Today",
     new: "New",
@@ -35,6 +39,10 @@ const STRINGS = {
     hide_text_default: "Hide the text of reviews (recite from memory)",
   },
   fr: {
+    listen: "Écouter",
+    stop: "Arrêter",
+    audio_credit: "Audio : EveryAyah.com, verset par verset.",
+    media_player: "Enceinte pour « Écouter » (par défaut : celle du hifz)",
     description: "Mémoriser le Coran : les nouveaux passages du jour et les révisions espacées.",
     today: "Aujourd'hui",
     new: "Nouveau",
@@ -68,6 +76,10 @@ const STRINGS = {
     hide_text_default: "Masquer le texte des révisions (réciter de mémoire)",
   },
   id: {
+    listen: "Dengarkan",
+    stop: "Hentikan",
+    audio_credit: "Audio: EveryAyah.com, per ayat.",
+    media_player: "Speaker untuk « Dengarkan » (bawaan: speaker hifz)",
     description: "Menghafal Al-Qur'an: bagian baru hari ini dan murajaah berjarak.",
     today: "Hari ini",
     new: "Baru",
@@ -101,6 +113,10 @@ const STRINGS = {
     hide_text_default: "Sembunyikan teks murajaah (baca dari hafalan)",
   },
   ar: {
+    listen: "استماع",
+    stop: "إيقاف",
+    audio_credit: "الصوت: EveryAyah.com، آية بآية.",
+    media_player: "مكبّر الصوت لزر « استماع » (افتراضيًا: مكبّر صوت الحفظ)",
     description: "حفظ القرآن: مقاطع اليوم الجديدة والمراجعة المتباعدة.",
     today: "اليوم",
     new: "جديد",

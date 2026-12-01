@@ -9,9 +9,17 @@
 import { LitElement, css, html, nothing, unsafeCSS, type PropertyValues } from "lit";
 import { customElement, property, state } from "lit/decorators.js";
 
-import { arabicNumber } from "./i18n";
+import { arabicNumber, t } from "./i18n";
 import { ht, type HifzKey } from "./hifz-i18n";
-import type { HomeAssistant, Learner, PageVerse, Run, Theme } from "./types";
+import type {
+  HomeAssistant,
+  Learner,
+  PageTranslation,
+  PageVerse,
+  Run,
+  Theme,
+  TranslationInfo,
+} from "./types";
 
 const FONT_FAMILY = "Halaqa Amiri Quran";
 const DEFAULT_FONT_SIZE = 28;
@@ -36,6 +44,7 @@ interface HifzLearner {
   name: string;
   device_id: string | null;
   due_entity_id: string | null;
+  media_player: string | null;
   new: HifzPassage[];
   due: HifzPassage[];
   learned_today: number;
@@ -56,6 +65,7 @@ interface StatusResult {
 interface PassageResult {
   passage: HifzPassage;
   verses: PageVerse[];
+  translation: PageTranslation | null;
   theme: Theme;
   attribution: string;
 }
@@ -66,6 +76,8 @@ export interface HifzCardConfig {
   theme?: string;
   font_size?: number;
   hide_text?: boolean;
+  translation?: string;
+  media_player?: string;
 }
 
 /** @font-face must live in the document: fonts declared in a shadow root are ignored. */
@@ -88,8 +100,10 @@ export class HalaqaHifzCard extends LitElement {
   @state() private _hidden = true;
   @state() private _error?: HifzKey;
   @state() private _busy = false;
+  @state() private _playing?: string;
 
   private _stamp?: string;
+  private _poll?: number;
   private _request = 0;
 
   public static getConfigElement(): HTMLElement {
@@ -105,7 +119,9 @@ export class HalaqaHifzCard extends LitElement {
       throw new Error("font_size must be a positive number");
     }
     const changed =
-      this._config?.learner !== config.learner || this._config?.theme !== config.theme;
+      this._config?.learner !== config.learner ||
+      this._config?.theme !== config.theme ||
+      this._config?.translation !== config.translation;
     this._config = config;
     if (changed && this.hass) {
       this._selected = undefined;
@@ -124,6 +140,11 @@ export class HalaqaHifzCard extends LitElement {
   connectedCallback(): void {
     super.connectedCallback();
     loadFont();
+  }
+
+  disconnectedCallback(): void {
+    super.disconnectedCallback();
+    window.clearTimeout(this._poll);
   }
 
   protected updated(changed: PropertyValues): void {
@@ -190,14 +211,56 @@ export class HalaqaHifzCard extends LitElement {
     this._passage = undefined;
     // New passages are shown, reviews are recited from memory first.
     this._hidden = !this._isNew(key) && this._config?.hide_text !== false;
+    await this._loadPassage();
+  }
+
+  private async _loadPassage(): Promise<void> {
+    const key = this._selected;
+    window.clearTimeout(this._poll);
     if (!key || !this.hass) return;
     const msg: Record<string, unknown> = { type: "halaqa/hifz/passage", key };
     if (this._config?.theme) msg.theme = this._config.theme;
+    if (this._config?.translation) msg.translation = this._config.translation;
     try {
       const passage = await this.hass.callWS<PassageResult>(msg);
-      if (this._selected === key) this._passage = passage;
+      if (this._selected !== key) return;
+      this._passage = passage;
+      // While the translation downloads, ask again every few seconds.
+      const state = passage.translation?.state;
+      if (state === "downloading" || state === "missing") {
+        this._poll = window.setTimeout(() => {
+          if (this.isConnected) void this._loadPassage();
+        }, 3000);
+      }
     } catch {
       this._error = "error";
+    }
+  }
+
+  private get _player(): string | undefined {
+    return this._config?.media_player || this._status?.learner?.media_player || undefined;
+  }
+
+  private async _listen(): Promise<void> {
+    const key = this._selected;
+    const player = this._player;
+    if (!this.hass || !key || !player) return;
+    const data: Record<string, unknown> = { item: key, media_player: player };
+    const learner = this._status?.learner;
+    if (this._config?.learner && learner?.device_id) data.device_id = learner.device_id;
+    try {
+      await this.hass.callService("halaqa", "play", data);
+      this._playing = key;
+    } catch {
+      this._playing = undefined;
+    }
+  }
+
+  private async _stop(): Promise<void> {
+    const player = this._player;
+    this._playing = undefined;
+    if (this.hass && player) {
+      await this.hass.callService("halaqa", "stop", { media_player: player });
     }
   }
 
@@ -329,6 +392,9 @@ export class HalaqaHifzCard extends LitElement {
     ].join(";");
     const isNew = this._isNew(this._selected);
     const first = data.verses[0];
+    const tr = data.translation;
+    const lang = tr?.info?.language ?? "";
+    const trVerses = tr?.state === "ready" ? tr.verses : undefined;
     return html`
       <div class="passage">
         ${this._hidden && first
@@ -342,19 +408,58 @@ export class HalaqaHifzCard extends LitElement {
                     ${this._runs(theme, first.basmala)}
                   </div>`
                 : nothing}
-              <p class="text" lang="ar" dir="rtl">
-                ${data.verses.map(
-                  (v) =>
-                    html`<span>${this._runs(theme, v.segments)}<span class="ayah-end"
-                        >&nbsp;۝${arabicNumber(v.ayah)}</span
-                      ></span>
-                      `,
-                )}
-              </p>
-            </div>`}
-        <button class="link" @click=${() => (this._hidden = !this._hidden)}>
-          ${this._hidden ? this._t("show_text") : this._t("hide_text")}
-        </button>
+              ${trVerses
+                ? data.verses.map((v, i) => {
+                    const [text, notes] = trVerses[i] ?? ["", ""];
+                    return html`<div class="bi">
+                      <p class="text" lang="ar" dir="rtl">
+                        ${this._runs(theme, v.segments)}<span class="ayah-end"
+                          >&nbsp;۝${arabicNumber(v.ayah)}</span
+                        >
+                      </p>
+                      <p class="tr" lang=${lang} dir="ltr">
+                        <span class="tr-num">${v.surah}:${v.ayah}</span> ${text}
+                      </p>
+                      ${notes
+                        ? html`<details class="notes" lang=${lang} dir="ltr">
+                            <summary>${t(this._lang, "footnotes")}</summary>
+                            <p>${notes}</p>
+                          </details>`
+                        : nothing}
+                    </div>`;
+                  })
+                : html`<p class="text" lang="ar" dir="rtl">
+                    ${data.verses.map(
+                      (v) =>
+                        html`<span>${this._runs(theme, v.segments)}<span class="ayah-end"
+                            >&nbsp;۝${arabicNumber(v.ayah)}</span
+                          ></span>
+                          `,
+                    )}
+                  </p>`}
+            </div>
+            ${tr?.state === "downloading" || tr?.state === "missing"
+              ? html`<div class="sub">
+                  ${t(this._lang, "downloading", {
+                    progress: tr.progress ?? 0,
+                    total: tr.total ?? 114,
+                  })}
+                </div>`
+              : tr?.state === "error"
+                ? html`<div class="sub warn">${t(this._lang, "translation_error")}</div>`
+                : nothing}`}
+        <div class="tools">
+          <button class="link" @click=${() => (this._hidden = !this._hidden)}>
+            ${this._hidden ? this._t("show_text") : this._t("hide_text")}
+          </button>
+          ${this._player
+            ? this._playing === this._selected
+              ? html`<button class="link" @click=${() => this._stop()}>■ ${this._t("stop")}</button>`
+              : html`<button class="link" @click=${() => this._listen()}>
+                  ▶ ${this._t("listen")}
+                </button>`
+            : nothing}
+        </div>
         <div class="grades">
           ${isNew
             ? html`
@@ -385,6 +490,19 @@ export class HalaqaHifzCard extends LitElement {
       <details class="footer">
         <summary>${this._t("sources")}</summary>
         <p>${this._passage?.attribution ?? ""}</p>
+        ${this._passage?.translation?.info
+          ? html`<p>
+              ${t(this._lang, "translation_credit", {
+                title: this._passage.translation.info.title,
+                version: this._passage.translation.info.version ?? "?",
+                source: this._passage.translation.info.source,
+              })}
+              <a href=${this._passage.translation.info.source_url} target="_blank" rel="noreferrer"
+                >${this._passage.translation.info.source}</a
+              >
+            </p>`
+          : nothing}
+        <p>${this._t("audio_credit")}</p>
         <p>Amiri Quran (SIL OFL 1.1)</p>
       </details>
     `;
@@ -508,9 +626,41 @@ export class HalaqaHifzCard extends LitElement {
       opacity: 0.8;
     }
     button.link {
-      align-self: center;
       border: none;
-      color: var(--primary-color);
+      color: var(--primary-color, #03a9f4);
+    }
+    .tools {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .bi {
+      padding: 4px 0 8px;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+    }
+    .bi .text {
+      text-align: right;
+      text-align-last: auto;
+    }
+    .tr {
+      margin: 2px 0 0;
+      line-height: 1.5;
+      font-size: 0.95em;
+    }
+    .tr-num {
+      color: var(--secondary-text-color);
+      font-size: 0.8em;
+    }
+    .notes summary {
+      font-size: 0.8em;
+    }
+    .notes p {
+      font-size: 0.85em;
+      color: var(--secondary-text-color);
+    }
+    .warn {
+      color: var(--warning-color, #b26a00);
     }
     .grades {
       display: grid;
@@ -567,6 +717,7 @@ export class HalaqaHifzCardEditor extends LitElement {
   @property({ attribute: false }) public hass?: HomeAssistant;
   @state() private _config?: HifzCardConfig;
   @state() private _learners: Array<Pick<Learner, "subentry_id" | "name">> = [];
+  @state() private _quranTranslations: TranslationInfo[] = [];
 
   public setConfig(config: HifzCardConfig): void {
     this._config = config;
@@ -586,6 +737,14 @@ export class HalaqaHifzCardEditor extends LitElement {
     } catch {
       this._learners = [];
     }
+    try {
+      const res = await this.hass.callWS<{ translations: TranslationInfo[] }>({
+        type: "halaqa/translations",
+      });
+      this._quranTranslations = res.translations;
+    } catch {
+      this._quranTranslations = [];
+    }
   }
 
   private get _schema() {
@@ -603,19 +762,36 @@ export class HalaqaHifzCardEditor extends LitElement {
         name: "theme",
         selector: { select: { mode: "dropdown", options: THEMES } },
       },
+      {
+        name: "translation",
+        selector: {
+          select: {
+            mode: "dropdown",
+            options: [
+              { value: "", label: t(this.hass?.language, "no_translation") },
+              ...this._quranTranslations.map((q) => ({
+                value: q.key,
+                label: `${q.language.toUpperCase()} · ${q.title}${q.version ? ` (v${q.version})` : ""}`,
+              })),
+            ],
+          },
+        },
+      },
+      { name: "media_player", selector: { entity: { domain: "media_player" } } },
       { name: "font_size", selector: { number: { min: 16, max: 64, mode: "box" } } },
       { name: "hide_text", selector: { boolean: {} } },
     ];
   }
 
   private _label = (field: { name: string }): string => {
+    if (field.name === "translation") return t(this.hass?.language, "translation");
     const key = (field.name === "hide_text" ? "hide_text_default" : field.name) as HifzKey;
     return ht(this.hass?.language, key);
   };
 
   private _changed(ev: CustomEvent<{ value: HifzCardConfig }>): void {
     const config = { ...ev.detail.value };
-    for (const key of ["learner", "theme", "font_size"] as const) {
+    for (const key of ["learner", "theme", "translation", "media_player", "font_size"] as const) {
       if (config[key] === "" || config[key] === undefined || config[key] === null) {
         delete config[key];
       }

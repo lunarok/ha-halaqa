@@ -10,8 +10,13 @@ from homeassistant.core import HomeAssistant
 from homeassistant.helpers.update_coordinator import DataUpdateCoordinator
 from homeassistant.util import dt as dt_util
 
+from .audio import DEFAULT_REPEAT, DEFAULT_RECITER, MODE_PASSAGE, async_play, playlist
 from .const import (
     CONF_DIRECTION,
+    CONF_MEDIA_PLAYER,
+    CONF_PLAY_MODE,
+    CONF_RECITER,
+    CONF_REPEAT,
     CONF_KNOWN_SURAHS,
     CONF_MAX_INTERVAL,
     CONF_NEW_PER_DAY,
@@ -29,7 +34,7 @@ from .const import (
 )
 from .hifz import (
     DIRECTION_REVERSE,
-    SEGMENT_PAGE,
+    DEFAULT_SEGMENT,
     HifzPlan,
     HifzStatus,
     Mushaf,
@@ -58,13 +63,14 @@ class HifzLearner:
     plan: HifzPlan
     status: HifzStatus
     tajweed_theme: str
+    media_player: str | None = None
 
 
 def plan_from_subentry(subentry: ConfigSubentry) -> HifzPlan:
     """Build the hifz plan from a subentry."""
     data = subentry.data
     return HifzPlan(
-        segment=data.get(CONF_SEGMENT, SEGMENT_PAGE),
+        segment=data.get(CONF_SEGMENT, DEFAULT_SEGMENT),
         direction=data.get(CONF_DIRECTION, DIRECTION_REVERSE),
         verses_per_passage=int(
             data.get(CONF_VERSES_PER_PASSAGE, DEFAULT_VERSES_PER_PASSAGE)
@@ -177,6 +183,7 @@ class HifzCoordinator(DataUpdateCoordinator[dict[str, HifzLearner]]):
                     mushaf, plan, self.store.learner(sub.data[CONF_USER_ID]), today
                 ),
                 tajweed_theme=get_theme(sub.data.get(CONF_TAJWEED_THEME)).id,
+                media_player=sub.data.get(CONF_MEDIA_PLAYER),
             )
             for sub_id, sub in subs.items()
         }
@@ -230,3 +237,41 @@ class HifzCoordinator(DataUpdateCoordinator[dict[str, HifzLearner]]):
             self.store.async_schedule_save()
             await self.async_refresh()
         return removed
+
+    async def async_play(
+        self,
+        subentry_id: str | None,
+        key: str | None = None,
+        media_player: str | None = None,
+        reciter: str | None = None,
+        repeat: int | None = None,
+        mode: str | None = None,
+    ) -> tuple[str, str]:
+        """Play a passage in a loop. Return (passage key, media player).
+
+        Missing values come from the learner's hifz settings; without a
+        passage, the one a grade would apply to (most overdue review, then
+        the next new passage). Raises ValueError for what cannot be found.
+        """
+        data = (
+            self.module_subentries()[subentry_id].data if subentry_id else {}
+        )
+        if key is None and subentry_id:
+            learner = (self.data or {}).get(subentry_id)
+            key = default_key(learner.status) if learner else None
+        if key is None:
+            raise ValueError("no_passage")
+        passage = (await self.async_mushaf()).parse_key(key)
+        if passage is None:
+            raise ValueError("unknown_item")
+        player = media_player or data.get(CONF_MEDIA_PLAYER)
+        if not player:
+            raise ValueError("no_media_player")
+        urls = playlist(
+            passage,
+            reciter or data.get(CONF_RECITER, DEFAULT_RECITER),
+            repeat or int(data.get(CONF_REPEAT, DEFAULT_REPEAT)),
+            mode or data.get(CONF_PLAY_MODE, MODE_PASSAGE),
+        )
+        await async_play(self.hass, player, urls)
+        return passage.key, player

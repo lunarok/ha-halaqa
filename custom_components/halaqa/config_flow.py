@@ -21,6 +21,8 @@ from homeassistant.config_entries import (
 from homeassistant.core import callback
 from homeassistant.helpers.selector import (
     DateSelector,
+    EntitySelector,
+    EntitySelectorConfig,
     NumberSelector,
     NumberSelectorConfig,
     NumberSelectorMode,
@@ -39,7 +41,11 @@ from .const import (
     CONF_KNOWN_SURAHS,
     CONF_MAX_INTERVAL,
     CONF_MODULE,
+    CONF_MEDIA_PLAYER,
     CONF_NEW_PER_DAY,
+    CONF_PLAY_MODE,
+    CONF_RECITER,
+    CONF_REPEAT,
     CONF_SEGMENT,
     CONF_VERSES_PER_PASSAGE,
     CONF_PACE,
@@ -64,7 +70,8 @@ from .const import (
     UNITS,
     subentry_module,
 )
-from .hifz import DIRECTION_REVERSE, DIRECTIONS, SEGMENT_PAGE, SEGMENTS
+from .audio import DEFAULT_REPEAT, DEFAULT_RECITER, MODE_PASSAGE, MODES, RECITERS
+from .hifz import DIRECTION_REVERSE, DIRECTIONS, DEFAULT_SEGMENT, SEGMENTS
 from .source import BundledMadaniSource
 from .tajweed import BUILTIN_THEMES, DEFAULT_THEME
 
@@ -173,7 +180,7 @@ def _theme_field(defaults: dict[str, Any]) -> dict:
 def _hifz_schema(defaults: dict[str, Any]) -> dict:
     return {
         vol.Required(
-            CONF_SEGMENT, default=defaults.get(CONF_SEGMENT, SEGMENT_PAGE)
+            CONF_SEGMENT, default=defaults.get(CONF_SEGMENT, DEFAULT_SEGMENT)
         ): SelectSelector(
             SelectSelectorConfig(
                 options=SEGMENTS,
@@ -209,6 +216,34 @@ def _hifz_schema(defaults: dict[str, Any]) -> dict:
             NumberSelectorConfig(min=3, max=365, mode=NumberSelectorMode.BOX)
         ),
         **_theme_field(defaults),
+        vol.Required(
+            CONF_RECITER, default=defaults.get(CONF_RECITER, DEFAULT_RECITER)
+        ): SelectSelector(
+            SelectSelectorConfig(
+                options=[
+                    SelectOptionDict(value=key, label=name)
+                    for key, name in RECITERS.items()
+                ]
+            )
+        ),
+        vol.Optional(
+            CONF_MEDIA_PLAYER,
+            description={"suggested_value": defaults.get(CONF_MEDIA_PLAYER)},
+        ): EntitySelector(EntitySelectorConfig(domain="media_player")),
+        vol.Required(
+            CONF_REPEAT, default=defaults.get(CONF_REPEAT, DEFAULT_REPEAT)
+        ): NumberSelector(
+            NumberSelectorConfig(min=1, max=50, mode=NumberSelectorMode.BOX)
+        ),
+        vol.Required(
+            CONF_PLAY_MODE, default=defaults.get(CONF_PLAY_MODE, MODE_PASSAGE)
+        ): SelectSelector(
+            SelectSelectorConfig(
+                options=MODES,
+                translation_key=CONF_PLAY_MODE,
+                mode=SelectSelectorMode.LIST,
+            )
+        ),
     }
 
 
@@ -222,7 +257,14 @@ def _hifz_data(user_input: dict[str, Any]) -> dict[str, Any]:
         CONF_NEW_PER_DAY: int(user_input[CONF_NEW_PER_DAY]),
         CONF_MAX_INTERVAL: int(user_input[CONF_MAX_INTERVAL]),
         CONF_TAJWEED_THEME: user_input[CONF_TAJWEED_THEME],
-    }
+        CONF_RECITER: user_input[CONF_RECITER],
+        CONF_REPEAT: int(user_input[CONF_REPEAT]),
+        CONF_PLAY_MODE: user_input[CONF_PLAY_MODE],
+    } | (
+        {CONF_MEDIA_PLAYER: user_input[CONF_MEDIA_PLAYER]}
+        if user_input.get(CONF_MEDIA_PLAYER)
+        else {}
+    )
 
 
 class LearnerSubentryFlow(ConfigSubentryFlow):
