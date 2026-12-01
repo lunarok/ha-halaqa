@@ -11,12 +11,13 @@ DOMAIN: Final = "halaqa"
 # its first name, "learner", so existing subentries need no migration.
 SUBENTRY_LEARNER: Final = "learner"
 
-# Modules a subentry can follow. Hadith and fiqh will be added to the menu
-# of the subentry flow.
+# Modules a subentry can follow. Fiqh will be added to the menu of the
+# subentry flow.
 CONF_MODULE: Final = "module"
 MODULE_KHATM: Final = "khatm"
 MODULE_HIFZ: Final = "hifz"
-MODULES: Final = [MODULE_KHATM, MODULE_HIFZ]
+MODULE_HADITH: Final = "hadith"
+MODULES: Final = [MODULE_KHATM, MODULE_HIFZ, MODULE_HADITH]
 
 
 def subentry_module(data: Mapping[str, Any]) -> str:
@@ -43,6 +44,11 @@ CONF_RECITER: Final = "reciter"
 CONF_MEDIA_PLAYER: Final = "media_player"
 CONF_REPEAT: Final = "repeat"
 CONF_PLAY_MODE: Final = "play_mode"
+
+# Hadith subentry data keys
+CONF_LANGUAGE: Final = "language"
+CONF_DAYS_PER_HADITH: Final = "days_per_hadith"
+CONF_KNOWN_HADITHS: Final = "known_hadiths"
 
 DEFAULT_VERSES_PER_PASSAGE: Final = 5
 DEFAULT_NEW_PER_DAY: Final = 1
@@ -77,6 +83,7 @@ ATTR_DEVICE_ID: Final = "device_id"
 ATTR_ITEM: Final = "item"
 ATTR_GRADE: Final = "grade"
 ATTR_SURAHS: Final = "surahs"
+ATTR_HADITHS: Final = "hadiths"
 ATTR_PAGES: Final = "pages"
 ATTR_TO_PAGE: Final = "to_page"
 

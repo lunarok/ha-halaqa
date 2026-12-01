@@ -7,7 +7,7 @@ from homeassistant.core import HomeAssistant
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 
 from . import HalaqaConfigEntry
-from .entity import HalaqaHifzEntity, HalaqaLearnerEntity
+from .entity import HalaqaHadithEntity, HalaqaHifzEntity, HalaqaLearnerEntity
 
 
 async def async_setup_entry(
@@ -28,6 +28,12 @@ async def async_setup_entry(
             [HifzDoneSensor(hifz, subentry_id, "hifz_done_today")],
             config_subentry_id=subentry_id,
         )
+    hadith = entry.runtime_data.hadith
+    for subentry_id in hadith.module_subentries():
+        async_add_entities(
+            [HadithDoneSensor(hadith, subentry_id, "hadith_done_today")],
+            config_subentry_id=subentry_id,
+        )
 
 
 class PortionDoneSensor(HalaqaLearnerEntity, BinarySensorEntity):
@@ -42,6 +48,15 @@ class PortionDoneSensor(HalaqaLearnerEntity, BinarySensorEntity):
 
 class HifzDoneSensor(HalaqaHifzEntity, BinarySensorEntity):
     """On when today's new passages are learned and every review is done."""
+
+    @property
+    def is_on(self) -> bool:
+        """Return True if nothing is left for today."""
+        return self.learner.status.done_today
+
+
+class HadithDoneSensor(HalaqaHadithEntity, BinarySensorEntity):
+    """On when today's new hadith is learned and every review is done."""
 
     @property
     def is_on(self) -> bool:

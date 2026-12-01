@@ -22,7 +22,8 @@
           "description": "Chaque équipement suit un module de Halaqa pour un utilisateur Home Assistant, avec sa propre progression. Les hadiths et le fiqh viendront s'ajouter à cette liste.",
           "menu_options": {
             "khatm": "Khatm (lecture complète du Coran)",
-            "hifz": "Hifz (mémorisation du Coran)"
+            "hifz": "Hifz (mémorisation du Coran)",
+            "hadith": "Hadith (les 40 hadiths de Nawawi)"
           }
         },
         "khatm": {
@@ -121,6 +122,38 @@
             "repeat": "Nombre de lectures du passage (ou de chaque verset).",
             "play_mode": "Répéter le passage entier, ou chaque verset avant le suivant."
           }
+        },
+        "hadith": {
+          "title": "Ajouter les 40 hadiths",
+          "description": "Apprendre les quarante hadiths de l'imam An-Nawawi un par un, en arabe avec une traduction et une explication, puis les réviser. Les textes viennent de HadeethEnc.com et sont téléchargés une fois, dans la langue choisie.",
+          "data": {
+            "user_id": "Utilisateur",
+            "language": "Langue de la traduction",
+            "days_per_hadith": "Jours par hadith",
+            "max_interval": "Écart maximal entre deux révisions (jours)",
+            "known_hadiths": "Hadiths déjà appris"
+          },
+          "data_description": {
+            "user_id": "La progression est enregistrée pour cet utilisateur Home Assistant.",
+            "language": "Affichée sous le texte arabe, avec l'explication. « Arabe seul » n'affiche que l'arabe.",
+            "days_per_hadith": "Un nouveau hadith tous les N jours (7 : un par semaine). 0 pour seulement réviser.",
+            "max_interval": "Même bien su, un hadith revient au moins à ce rythme.",
+            "known_hadiths": "Numéros des hadiths déjà sus : ils entrent directement dans les révisions."
+          }
+        },
+        "reconfigure_hadith": {
+          "title": "Modifier les hadiths",
+          "description": "Les hadiths appris sont conservés quand le plan change.",
+          "data": {
+            "language": "Langue de la traduction",
+            "days_per_hadith": "Jours par hadith",
+            "max_interval": "Écart maximal entre deux révisions (jours)"
+          },
+          "data_description": {
+            "language": "Affichée sous le texte arabe, avec l'explication. « Arabe seul » n'affiche que l'arabe.",
+            "days_per_hadith": "Un nouveau hadith tous les N jours (7 : un par semaine). 0 pour seulement réviser.",
+            "max_interval": "Même bien su, un hadith revient au moins à ce rythme."
+          }
         }
       },
       "error": {
@@ -130,7 +163,8 @@
       "abort": {
         "no_user_available": "Tous les utilisateurs Home Assistant ont déjà un khatm.",
         "reconfigure_successful": "L'équipement a été mis à jour.",
-        "no_user_available_hifz": "Tous les utilisateurs Home Assistant ont déjà un hifz."
+        "no_user_available_hifz": "Tous les utilisateurs Home Assistant ont déjà un hifz.",
+        "no_user_available_hadith": "Tous les utilisateurs Home Assistant suivent déjà les hadiths."
       }
     }
   },
@@ -203,6 +237,14 @@
         "passage": "Le passage entier",
         "verse": "Chaque verset"
       }
+    },
+    "language": {
+      "options": {
+        "fr": "Français",
+        "en": "Anglais",
+        "id": "Indonésien",
+        "ar": "Arabe seul"
+      }
     }
   },
   "entity": {
@@ -242,6 +284,21 @@
       },
       "hifz_next_review": {
         "name": "Prochaine révision"
+      },
+      "hadith_new_today": {
+        "name": "Hadith à apprendre"
+      },
+      "hadith_reviews_due": {
+        "name": "Révisions de hadiths dues"
+      },
+      "hadith_learned": {
+        "name": "Hadiths appris"
+      },
+      "hadith_progress": {
+        "name": "40 hadiths appris"
+      },
+      "hadith_next_review": {
+        "name": "Prochaine révision de hadith"
       }
     },
     "binary_sensor": {
@@ -250,6 +307,9 @@
       },
       "hifz_done_today": {
         "name": "Hifz du jour terminé"
+      },
+      "hadith_done_today": {
+        "name": "Hadiths du jour terminés"
       }
     },
     "button": {
@@ -292,47 +352,51 @@
     },
     "review": {
       "name": "Noter une récitation",
-      "description": "Enregistre la qualité de la récitation d'un passage. Sans passage, la révision la plus en retard, puis le prochain nouveau passage.",
+      "description": "Enregistre la qualité de la récitation d'un passage du Coran ou d'un hadith. Sans élément, la révision la plus en retard, puis le prochain nouveau passage ou hadith.",
       "fields": {
         "device_id": {
-          "name": "Hifz",
-          "description": "Hifz à mettre à jour. Par défaut, l'utilisateur qui lance l'action."
+          "name": "Équipement",
+          "description": "Hifz ou Hadith à mettre à jour. Par défaut, l'utilisateur qui lance l'action."
         },
         "grade": {
           "name": "Note",
           "description": "Bien su, hésitant ou oublié. Un nouveau passage noté « oublié » reste à apprendre."
         },
         "item": {
-          "name": "Passage",
-          "description": "Clé du passage, par exemple quran:surah:67 ou quran:range:2:1-2:5."
+          "name": "Élément",
+          "description": "Clé du passage ou du hadith, par exemple quran:surah:67, quran:range:2:1-2:5 ou hadith:nawawi40:1."
         }
       }
     },
     "mark_memorized": {
-      "name": "Marquer des sourates comme mémorisées",
-      "description": "Ajoute aux révisions des sourates déjà sues.",
+      "name": "Marquer comme déjà su",
+      "description": "Ajoute aux révisions des sourates ou des hadiths déjà sus.",
       "fields": {
         "device_id": {
-          "name": "Hifz",
-          "description": "Hifz à mettre à jour. Par défaut, l'utilisateur qui lance l'action."
+          "name": "Équipement",
+          "description": "Hifz ou Hadith à mettre à jour. Par défaut, l'utilisateur qui lance l'action."
         },
         "surahs": {
           "name": "Sourates",
           "description": "Numéros des sourates, par exemple [112, 113, 114]."
+        },
+        "hadiths": {
+          "name": "Hadiths",
+          "description": "Numéros des hadiths de Nawawi, par exemple [1, 2, 3]."
         }
       }
     },
     "remove_review": {
-      "name": "Retirer un passage",
-      "description": "Retire un passage des révisions, par exemple après une erreur.",
+      "name": "Retirer des révisions",
+      "description": "Retire un passage ou un hadith des révisions, par exemple après une erreur.",
       "fields": {
         "device_id": {
-          "name": "Hifz",
-          "description": "Hifz à mettre à jour. Par défaut, l'utilisateur qui lance l'action."
+          "name": "Équipement",
+          "description": "Hifz ou Hadith à mettre à jour. Par défaut, l'utilisateur qui lance l'action."
         },
         "item": {
-          "name": "Passage",
-          "description": "Clé du passage, par exemple quran:surah:67."
+          "name": "Élément",
+          "description": "Clé du passage ou du hadith, par exemple quran:surah:67 ou hadith:nawawi40:1."
         }
       }
     },
@@ -394,7 +458,7 @@
       "message": "Aucun hifz Halaqa n'est lié à cet utilisateur. Choisissez un équipement hifz."
     },
     "unknown_item": {
-      "message": "Passage inconnu : {item}."
+      "message": "Élément inconnu : {item}."
     },
     "nothing_to_review": {
       "message": "Rien à apprendre ni à réviser aujourd'hui."
@@ -404,6 +468,12 @@
     },
     "no_media_player": {
       "message": "Aucune enceinte : choisissez-en une dans l'action ou dans les réglages du hifz."
+    },
+    "unknown_hadith_learner": {
+      "message": "Cet appareil n'est pas un équipement Hadith de Halaqa."
+    },
+    "no_hadith_for_user": {
+      "message": "Aucun équipement Hadith n'est lié à cet utilisateur. Choisissez-en un."
     }
   }
 }

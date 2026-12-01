@@ -12,8 +12,9 @@ memorize and review the Quran** at home, everyone at their own pace.
 - [5. Looped listening](#5-looped-listening)
 - [6. Tajweed colours](#6-tajweed-colours)
 - [7. Translation of the meanings](#7-translation-of-the-meanings)
-- [8. Automation examples](#8-automation-examples)
-- [9. FAQ](#9-faq)
+- [8. Hadith: An-Nawawi's 40 hadiths](#8-hadith-an-nawawis-40-hadiths)
+- [9. Automation examples](#9-automation-examples)
+- [10. FAQ](#10-faq)
 
 ---
 
@@ -38,7 +39,8 @@ integration page, click **Add a device**, then choose:
 1. the **module**:
    - **Khatm**: complete reading of the Quran;
    - **Hifz**: memorizing the Quran;
-   - (hadith and fiqh will join this list);
+   - **Hadith**: An-Nawawi's 40 hadiths;
+   - (fiqh will join this list);
 2. the Home Assistant **user**;
 3. the module's settings (see below).
 
@@ -233,7 +235,7 @@ data:
   [report it](https://github.com/lunarok/ha-halaqa/issues).
 
 To start listening every morning, see
-[§ 8](#listen-to-todays-passage-after-fajr).
+[§ 9](#listen-to-todays-passage-after-fajr).
 
 ## 6. Tajweed colours
 
@@ -258,7 +260,71 @@ under each verse, with its notes. Translations come from
 downloaded the first time (a few seconds), kept in Home Assistant, then
 checked every week. Without internet the stored copy keeps working.
 
-## 8. Automation examples
+## 8. Hadith: An-Nawawi's 40 hadiths
+
+The Hadith module teaches **Imam An-Nawawi's forty hadiths** (42 in fact: the title
+rounds the number), one by one and in order, then revises them like the hifz.
+Each hadith is shown **in Arabic with its translation** (French, English or
+Indonesian), its explanation and its benefits.
+
+### Settings
+
+| Setting | Values |
+|---|---|
+| Translation language | French, English, Indonesian, or **Arabic only** |
+| Days per hadith | 7 by default (one hadith a week); `0` to only revise |
+| Longest gap between two reviews | 60 days by default |
+| Hadiths already learned | their numbers; they go straight into the reviews |
+
+After a break, Halaqa offers **only one new hadith at a time**: missed ones
+do not pile up.
+
+### Where the texts come from
+
+Texts, translations and explanations come from
+[HadeethEnc.com](https://hadeethenc.com) (Encyclopedia of Translated Prophetic
+Hadiths). Halaqa does not ship them: it **downloads them when the device is
+added**, only in the chosen languages (42 requests, a few seconds), and keeps
+them in Home Assistant. Then everything works **offline**; an update is
+downloaded once a month. Texts are shown **without any change** and the
+source is named in the card, as HadeethEnc's terms ask.
+
+### Entities
+
+| Entity | State |
+|---|---|
+| Hadith to learn | number of today's hadith (empty when there is none) |
+| Hadith reviews due | count (attribute `hadiths`) |
+| Hadiths learned | count (attribute `hadiths`: the list) |
+| 40 hadiths learned | % of the collection |
+| Next hadith review | date |
+| Today's hadiths done | `on` when everything is done for today |
+
+### « Halaqa Hadith » card
+
+- at the top, **today's work**: the new hadith and the reviews;
+- a **review** starts with the text hidden and only the hadith's title:
+  recite from memory, then **Show the text** and grade **Known well**,
+  **Hesitant** or **Forgotten**;
+- **Explanation** opens the commentary and benefits of the hadith;
+- **Read a hadith** opens any of the 42, to read it again.
+
+```yaml
+type: custom:halaqa-hadith-card
+learner: <device subentry id>  # default: the logged-in user
+language: en                   # fr, en, id or ar (Arabic only)
+font_size: 24
+hide_text: true                # revise from memory
+```
+
+### Actions
+
+The hifz actions work for hadiths too: `halaqa.review` with
+`item: hadith:nawawi40:3` (or without `item` for someone who only follows
+the hadiths), `halaqa.mark_memorized` with `hadiths: [1, 2, 3]`,
+`halaqa.remove_review` with `item: hadith:nawawi40:3`.
+
+## 9. Automation examples
 
 Replace the IDs with yours (device page). The Fajr examples use the
 [Muslim Calendar](https://github.com/lunarok/muslim_calendar) integration.
@@ -332,7 +398,7 @@ actions:
       device_id: <khatm device>
 ```
 
-## 9. FAQ
+## 10. FAQ
 
 **The card says « You are not a Halaqa learner yet ».**
 Add a device of that module for this user (§ 2), or pick a learner in the

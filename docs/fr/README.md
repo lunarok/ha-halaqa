@@ -12,8 +12,9 @@ Halaqa (حلقة, « cercle d'étude ») est une intégration Home Assistant pou
 - [5. Écoute en boucle](#5-écoute-en-boucle)
 - [6. Couleurs du tajwid](#6-couleurs-du-tajwid)
 - [7. Traduction du sens des versets](#7-traduction-du-sens-des-versets)
-- [8. Exemples d'automatisations](#8-exemples-dautomatisations)
-- [9. Questions fréquentes](#9-questions-fréquentes)
+- [8. Hadith : les 40 hadiths de Nawawi](#8-hadith--les-40-hadiths-de-nawawi)
+- [9. Exemples d'automatisations](#9-exemples-dautomatisations)
+- [10. Questions fréquentes](#10-questions-fréquentes)
 
 ---
 
@@ -39,7 +40,8 @@ a la sienne. Sur la page de l'intégration, cliquez sur **Ajouter un
 1. le **module** :
    - **Khatm** : lecture complète du Coran ;
    - **Hifz** : mémorisation du Coran ;
-   - (les hadiths et le fiqh s'ajouteront à cette liste) ;
+   - **Hadith** : les 40 hadiths de Nawawi ;
+   - (le fiqh s'ajoutera à cette liste) ;
 2. l'**utilisateur** Home Assistant concerné ;
 3. les réglages du module (voir plus bas).
 
@@ -240,7 +242,7 @@ data:
   [signalez-le](https://github.com/lunarok/ha-halaqa/issues).
 
 Pour lancer l'écoute automatiquement chaque matin, voir
-[§ 8](#écouter-le-passage-du-jour-après-fajr).
+[§ 9](#écouter-le-passage-du-jour-après-fajr).
 
 ## 6. Couleurs du tajwid
 
@@ -267,7 +269,72 @@ est téléchargée la première fois (quelques secondes), conservée dans Home
 Assistant, puis vérifiée chaque semaine. Sans internet, la copie conservée
 continue de fonctionner.
 
-## 8. Exemples d'automatisations
+## 8. Hadith : les 40 hadiths de Nawawi
+
+Le module Hadith fait apprendre les **quarante hadiths de l'imam An-Nawawi**
+(42 en réalité : le titre arrondit le nombre), un par un et dans l'ordre, puis les fait
+réviser comme le hifz. Chaque hadith s'affiche **en arabe avec sa traduction**
+(français, anglais ou indonésien), son explication et ses enseignements.
+
+### Réglages
+
+| Réglage | Choix |
+|---|---|
+| Langue de la traduction | français, anglais, indonésien, ou **arabe seul** |
+| Jours par hadith | 7 par défaut (un hadith par semaine) ; `0` pour seulement réviser |
+| Écart maximal entre deux révisions | 60 jours par défaut |
+| Hadiths déjà appris | leurs numéros ; ils entrent directement dans les révisions |
+
+Après un retard, Halaqa ne propose **qu'un nouveau hadith à la fois** : il
+n'accumule pas les hadiths en attente.
+
+### D'où viennent les textes
+
+Les textes, traductions et explications viennent de
+[HadeethEnc.com](https://hadeethenc.com) (Encyclopédie des hadiths traduits).
+Halaqa ne les contient pas : il les **télécharge à l'ajout de l'équipement**,
+seulement dans les langues choisies (42 requêtes, quelques secondes), puis les
+garde dans Home Assistant. Ensuite tout fonctionne **hors ligne** ; une mise à
+jour est téléchargée une fois par mois. Les textes sont affichés **sans
+aucune modification** et la source est citée dans la carte, comme le demandent
+les conditions de HadeethEnc.
+
+### Entités
+
+| Entité | Rôle |
+|---|---|
+| Hadith à apprendre | numéro du hadith du jour (vide s'il n'y en a pas) |
+| Révisions de hadiths dues | nombre (attribut `hadiths`) |
+| Hadiths appris | nombre (attribut `hadiths` : la liste) |
+| 40 hadiths appris | % de la collection |
+| Prochaine révision de hadith | date |
+| Hadiths du jour terminés | `on` quand tout est fait pour aujourd'hui |
+
+### Carte « Halaqa Hadith »
+
+- en haut, le **programme du jour** : le nouveau hadith et les révisions ;
+- une **révision** commence texte masqué, avec seulement le titre du hadith :
+  récitez de mémoire, puis **Afficher le texte** et notez **Bien su**,
+  **Hésitant** ou **Oublié** ;
+- **Explication** déplie le commentaire et les enseignements du hadith ;
+- **Lire un hadith** ouvre n'importe lequel des 42, pour le relire.
+
+```yaml
+type: custom:halaqa-hadith-card
+learner: <id de l'équipement>  # par défaut : l'utilisateur connecté
+language: fr                   # fr, en, id ou ar (arabe seul)
+font_size: 24
+hide_text: true                # réviser de mémoire
+```
+
+### Actions
+
+Les actions du hifz servent aussi aux hadiths : `halaqa.review` avec
+`item: hadith:nawawi40:3` (ou sans `item` pour quelqu'un qui ne suit que les
+hadiths), `halaqa.mark_memorized` avec `hadiths: [1, 2, 3]`,
+`halaqa.remove_review` avec `item: hadith:nawawi40:3`.
+
+## 9. Exemples d'automatisations
 
 Remplacez les identifiants par les vôtres (page de l'équipement).
 Les exemples avec Fajr utilisent l'intégration
@@ -342,7 +409,7 @@ actions:
       device_id: <équipement khatm>
 ```
 
-## 9. Questions fréquentes
+## 10. Questions fréquentes
 
 **La carte dit « Vous n'êtes pas encore lecteur Halaqa ».**
 Ajoutez un équipement du module voulu pour cet utilisateur (§ 2), ou

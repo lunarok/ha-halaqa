@@ -22,7 +22,8 @@
           "description": "Setiap perangkat mengikuti satu modul Halaqa untuk satu pengguna Home Assistant, dengan kemajuannya sendiri. Hadis dan fikih akan menyusul.",
           "menu_options": {
             "khatm": "Khatam (membaca Al-Qur'an lengkap)",
-            "hifz": "Hifz (menghafal Al-Qur'an)"
+            "hifz": "Hifz (menghafal Al-Qur'an)",
+            "hadith": "Hadits (40 hadits Nawawi)"
           }
         },
         "khatm": {
@@ -121,6 +122,38 @@
             "repeat": "Berapa kali bagian (atau setiap ayat) diputar.",
             "play_mode": "Ulangi seluruh bagian, atau setiap ayat sebelum ayat berikutnya."
           }
+        },
+        "hadith": {
+          "title": "Tambah 40 hadits",
+          "description": "Menghafal empat puluh hadits Imam An-Nawawi satu per satu, dalam bahasa Arab dengan terjemahan dan penjelasan, lalu mengulangnya. Teks berasal dari HadeethEnc.com dan diunduh sekali, dalam bahasa yang dipilih.",
+          "data": {
+            "user_id": "Pengguna",
+            "language": "Bahasa terjemahan",
+            "days_per_hadith": "Hari per hadits",
+            "max_interval": "Jarak maksimal antara dua murajaah (hari)",
+            "known_hadiths": "Hadits yang sudah dihafal"
+          },
+          "data_description": {
+            "user_id": "Kemajuan disimpan untuk pengguna Home Assistant ini.",
+            "language": "Ditampilkan di bawah teks Arab, bersama penjelasannya. « Arab saja » hanya menampilkan teks Arab.",
+            "days_per_hadith": "Satu hadits baru setiap N hari (7: satu per pekan). 0 untuk murajaah saja.",
+            "max_interval": "Walaupun sudah lancar, hadits diulang setidaknya dengan jarak ini.",
+            "known_hadiths": "Nomor hadits yang sudah dihafal: langsung masuk ke murajaah."
+          }
+        },
+        "reconfigure_hadith": {
+          "title": "Ubah hadits",
+          "description": "Hadits yang sudah dihafal tetap tersimpan saat rencana diubah.",
+          "data": {
+            "language": "Bahasa terjemahan",
+            "days_per_hadith": "Hari per hadits",
+            "max_interval": "Jarak maksimal antara dua murajaah (hari)"
+          },
+          "data_description": {
+            "language": "Ditampilkan di bawah teks Arab, bersama penjelasannya. « Arab saja » hanya menampilkan teks Arab.",
+            "days_per_hadith": "Satu hadits baru setiap N hari (7: satu per pekan). 0 untuk murajaah saja.",
+            "max_interval": "Walaupun sudah lancar, hadits diulang setidaknya dengan jarak ini."
+          }
         }
       },
       "error": {
@@ -130,7 +163,8 @@
       "abort": {
         "no_user_available": "Semua pengguna Home Assistant sudah memiliki khatam.",
         "reconfigure_successful": "Perangkat telah diperbarui.",
-        "no_user_available_hifz": "Semua pengguna Home Assistant sudah memiliki hifz."
+        "no_user_available_hifz": "Semua pengguna Home Assistant sudah memiliki hifz.",
+        "no_user_available_hadith": "Semua pengguna Home Assistant sudah mengikuti hadits."
       }
     }
   },
@@ -203,6 +237,14 @@
         "passage": "Seluruh bagian",
         "verse": "Setiap ayat"
       }
+    },
+    "language": {
+      "options": {
+        "fr": "Prancis",
+        "en": "Inggris",
+        "id": "Indonesia",
+        "ar": "Arab saja"
+      }
     }
   },
   "entity": {
@@ -242,6 +284,21 @@
       },
       "hifz_next_review": {
         "name": "Murajaah berikutnya"
+      },
+      "hadith_new_today": {
+        "name": "Hadits yang dihafal"
+      },
+      "hadith_reviews_due": {
+        "name": "Murajaah hadits"
+      },
+      "hadith_learned": {
+        "name": "Hadits yang dihafal"
+      },
+      "hadith_progress": {
+        "name": "40 hadits dihafal"
+      },
+      "hadith_next_review": {
+        "name": "Murajaah hadits berikutnya"
       }
     },
     "binary_sensor": {
@@ -250,6 +307,9 @@
       },
       "hifz_done_today": {
         "name": "Hifz hari ini selesai"
+      },
+      "hadith_done_today": {
+        "name": "Hadits hari ini selesai"
       }
     },
     "button": {
@@ -292,47 +352,51 @@
     },
     "review": {
       "name": "Nilai bacaan",
-      "description": "Mencatat seberapa baik suatu bagian dibaca. Tanpa bagian, murajaah yang paling terlambat, lalu bagian baru berikutnya.",
+      "description": "Mencatat kualitas hafalan satu bagian Al-Qur'an atau satu hadits. Tanpa item: murajaah yang paling terlambat, lalu bagian atau hadits baru berikutnya.",
       "fields": {
         "device_id": {
-          "name": "Hifz",
-          "description": "Perangkat hifz yang diperbarui. Bawaan: pengguna yang menjalankan aksi."
+          "name": "Perangkat",
+          "description": "Perangkat Hifz atau Hadits yang diperbarui. Bawaan: pengguna yang menjalankan aksi."
         },
         "grade": {
           "name": "Nilai",
           "description": "Lancar, ragu-ragu atau lupa. Bagian baru yang dinilai lupa tetap belum dihafal."
         },
         "item": {
-          "name": "Bagian",
-          "description": "Kunci bagian, misalnya quran:surah:67 atau quran:range:2:1-2:5."
+          "name": "Item",
+          "description": "Kunci bagian atau hadits, misalnya quran:surah:67, quran:range:2:1-2:5 atau hadith:nawawi40:1."
         }
       }
     },
     "mark_memorized": {
-      "name": "Tandai surah sudah dihafal",
-      "description": "Menambahkan surah yang sudah dihafal ke murajaah.",
+      "name": "Tandai sudah hafal",
+      "description": "Menambahkan surah atau hadits yang sudah dihafal ke murajaah.",
       "fields": {
         "device_id": {
-          "name": "Hifz",
-          "description": "Perangkat hifz yang diperbarui. Bawaan: pengguna yang menjalankan aksi."
+          "name": "Perangkat",
+          "description": "Perangkat Hifz atau Hadits yang diperbarui. Bawaan: pengguna yang menjalankan aksi."
         },
         "surahs": {
           "name": "Surah",
           "description": "Nomor surah, misalnya [112, 113, 114]."
+        },
+        "hadiths": {
+          "name": "Hadits",
+          "description": "Nomor hadits Arbain Nawawi, misalnya [1, 2, 3]."
         }
       }
     },
     "remove_review": {
-      "name": "Hapus bagian",
-      "description": "Menghapus bagian dari murajaah, misalnya setelah salah tandai.",
+      "name": "Hapus dari murajaah",
+      "description": "Menghapus satu bagian atau hadits dari murajaah, misalnya setelah salah tandai.",
       "fields": {
         "device_id": {
-          "name": "Hifz",
-          "description": "Perangkat hifz yang diperbarui. Bawaan: pengguna yang menjalankan aksi."
+          "name": "Perangkat",
+          "description": "Perangkat Hifz atau Hadits yang diperbarui. Bawaan: pengguna yang menjalankan aksi."
         },
         "item": {
-          "name": "Bagian",
-          "description": "Kunci bagian, misalnya quran:surah:67."
+          "name": "Item",
+          "description": "Kunci bagian atau hadits, misalnya quran:surah:67 atau hadith:nawawi40:1."
         }
       }
     },
@@ -394,7 +458,7 @@
       "message": "Tidak ada hifz Halaqa untuk pengguna ini. Pilih perangkat hifz."
     },
     "unknown_item": {
-      "message": "Bagian tidak dikenal: {item}."
+      "message": "Item tidak dikenal: {item}."
     },
     "nothing_to_review": {
       "message": "Tidak ada yang perlu dihafal atau dimurajaah hari ini."
@@ -404,6 +468,12 @@
     },
     "no_media_player": {
       "message": "Tidak ada speaker: pilih di aksi atau di pengaturan hifz."
+    },
+    "unknown_hadith_learner": {
+      "message": "Perangkat ini bukan perangkat Hadits Halaqa."
+    },
+    "no_hadith_for_user": {
+      "message": "Tidak ada perangkat Hadits untuk pengguna ini. Pilih salah satu."
     }
   }
 }
