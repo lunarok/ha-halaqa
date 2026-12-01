@@ -59,6 +59,18 @@ All Quran data goes through a `QuranDataSource` interface
 and juz layout (structural data, no text). Text, translations and audio
 sources, with their licences and attributions, will be documented here.
 
+## Icon
+
+The icon shows an open mushaf on a rehal (Quran stand) inside a progress
+ring: the *halaqa* (study circle) and the khatm in progress. Colours: green
+and gold, with a lighter variant for dark mode.
+
+The PNG files are in `custom_components/halaqa/brand/` (`icon.png` 256×256,
+`icon@2x.png` 512×512, and the `dark_` variants). Home Assistant 2026.3 and
+later reads this folder directly, so no PR to `home-assistant/brands` is
+needed. The SVG sources and the script that writes them are in
+`assets/brand/`.
+
 ## Development
 
 ```bash

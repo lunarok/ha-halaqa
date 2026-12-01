@@ -21,7 +21,8 @@ jobs:
       - uses: hacs/action@main
         with:
           category: integration
-          # Brand icons are added in a later PR
+          # Icons ship in custom_components/halaqa/brand/ (HA 2026.3+),
+          # not in the home-assistant/brands repository this check looks at
           ignore: brands
 
   tests:
