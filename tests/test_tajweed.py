@@ -33,4 +33,13 @@ def test_indonesia_legend_covers_its_colours() -> None:
     theme = get_theme("indonesia")
     used = {c for c in theme.colors.values() if c}
     assert used == set(theme.legend)
-    assert theme.color("madda_obligatory") is None
+    assert theme.color("madda_obligatory") == "#FFFFFF"
+
+
+def test_light_colours_need_a_theme_background() -> None:
+    """A theme using white must bring its own page background and text colour."""
+    for theme in BUILTIN_THEMES.values():
+        if "#FFFFFF" in theme.colors.values():
+            assert theme.background
+            assert theme.text_color
+            assert theme.as_dict()["background"] == theme.background
