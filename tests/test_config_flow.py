@@ -115,6 +115,7 @@ async def test_add_hifz(hass: HomeAssistant, hass_admin_user) -> None:
     assert result["type"] is FlowResultType.CREATE_ENTRY
     sub = next(iter(entry.subentries.values()))
     assert sub.unique_id == f"hifz:{hass_admin_user.id}"
+    assert sub.title == f"Hifz {hass_admin_user.name}"
     assert sub.data["module"] == "hifz"
     assert sub.data["known_surahs"] == [114, 113]
     assert sub.data["verses_per_passage"] == 7

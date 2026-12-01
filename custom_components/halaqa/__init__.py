@@ -11,7 +11,14 @@ from homeassistant.helpers import config_validation as cv
 from homeassistant.helpers.event import async_track_time_change
 from homeassistant.helpers.typing import ConfigType
 
-from .const import DOMAIN
+from .const import (
+    CONF_USER_ID,
+    DOMAIN,
+    MODULE_NAMES,
+    SUBENTRY_LEARNER,
+    subentry_module,
+    subentry_title,
+)
 from .coordinator import HalaqaCoordinator
 from .frontend import async_register_frontend
 from .hifz_coordinator import HifzCoordinator
@@ -51,6 +58,7 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
 
 async def async_setup_entry(hass: HomeAssistant, entry: HalaqaConfigEntry) -> bool:
     """Set up Halaqa from a config entry."""
+    await _async_title_subentries(hass, entry)
     store = HalaqaStore(hass)
     await store.async_load()
     source: QuranDataSource = BundledMadaniSource()
@@ -73,6 +81,27 @@ async def async_setup_entry(hass: HomeAssistant, entry: HalaqaConfigEntry) -> bo
 
     await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)
     return True
+
+
+async def _async_title_subentries(hass: HomeAssistant, entry: ConfigEntry) -> None:
+    """Name devices made before 0.1.2 « <module> <user> » (« Hifz Cédric »).
+
+    They were titled with the user's name only, so two modules of the same
+    person looked alike. A title the person changed by hand is left alone.
+    Runs before the update listener is set up, so this does not reload.
+    """
+    for sub in list(entry.subentries.values()):
+        if sub.subentry_type != SUBENTRY_LEARNER:
+            continue
+        module = subentry_module(sub.data)
+        if module not in MODULE_NAMES or sub.title.startswith(f"{MODULE_NAMES[module]} "):
+            continue
+        user = await hass.auth.async_get_user(sub.data[CONF_USER_ID])
+        if user is None or sub.title not in (user.name, user.id):
+            continue
+        hass.config_entries.async_update_subentry(
+            entry, sub, title=subentry_title(module, sub.title)
+        )
 
 
 async def _async_reload(hass: HomeAssistant, entry: HalaqaConfigEntry) -> None:
