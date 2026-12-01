@@ -18,3 +18,11 @@ def test_rule_without_colour() -> None:
 def test_unknown_theme_falls_back() -> None:
     """An unknown theme id falls back to the default."""
     assert get_theme("nope").id == "quran_com"
+
+
+def test_nuraniyah_legend_covers_its_colours() -> None:
+    """Every colour used by the Nuraniyah theme has a legend entry."""
+    theme = get_theme("nuraniyah")
+    used = {c for c in theme.colors.values() if c}
+    assert used == set(theme.legend)
+    assert theme.draft
