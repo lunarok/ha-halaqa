@@ -30,6 +30,7 @@ from .const import (
     DOMAIN,
     MODULE_HIFZ,
     SUBENTRY_LEARNER,
+    learner_name,
     subentry_module,
 )
 from .hifz import (
@@ -177,7 +178,7 @@ class HifzCoordinator(DataUpdateCoordinator[dict[str, HifzLearner]]):
             sub_id: HifzLearner(
                 subentry_id=sub_id,
                 user_id=sub.data[CONF_USER_ID],
-                name=sub.title,
+                name=learner_name(MODULE_HIFZ, sub.title),
                 plan=(plan := plan_from_subentry(sub)),
                 status=compute_status(
                     mushaf, plan, self.store.learner(sub.data[CONF_USER_ID]), today

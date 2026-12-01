@@ -69,6 +69,7 @@ from .const import (
     UNIT_PAGE,
     UNITS,
     subentry_module,
+    subentry_title,
 )
 from .audio import DEFAULT_REPEAT, DEFAULT_RECITER, MODE_PASSAGE, MODES, RECITERS
 from .hifz import DIRECTION_REVERSE, DIRECTIONS, DEFAULT_SEGMENT, SEGMENTS
@@ -307,7 +308,7 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
                 label = next(o["label"] for o in options if o["value"] == user_id)
                 # unique_id stays the user id for the khatm, as before modules
                 return self.async_create_entry(
-                    title=label,
+                    title=subentry_title(MODULE_KHATM, label),
                     data={CONF_MODULE: MODULE_KHATM, CONF_USER_ID: user_id, **data},
                     unique_id=user_id
                 )
@@ -347,7 +348,7 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
             user_id = user_input[CONF_USER_ID]
             label = next(o["label"] for o in options if o["value"] == user_id)
             return self.async_create_entry(
-                title=label,
+                title=subentry_title(MODULE_HIFZ, label),
                 data={
                     CONF_MODULE: MODULE_HIFZ,
                     CONF_USER_ID: user_id,
