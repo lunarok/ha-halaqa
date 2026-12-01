@@ -14,16 +14,17 @@ for oneself).
 
 from __future__ import annotations
 
-from collections.abc import Mapping
+import unicodedata
+from collections.abc import Iterable, Mapping
 from dataclasses import dataclass, field
 from types import MappingProxyType
 
-# Halaqa's rule vocabulary: the Quran.com ``text_uthmani_tajweed`` classes,
+# Rules marked by the data source: the Quran.com ``text_uthmani_tajweed`` classes,
 # plus ``madda_munfasil``, which Quran.com merges into ``madda_obligatory``
 # while the annotations used by Halaqa keep it apart (muttasil is wajib,
 # munfasil is jaiz). A theme that does not colour munfasil on its own gives it
 # the colour of ``madda_obligatory``, as Quran.com does.
-TAJWEED_RULES: tuple[str, ...] = (
+PROVIDER_RULES: tuple[str, ...] = (
     "ham_wasl",
     "slnt",
     "laam_shamsiyah",
@@ -43,6 +44,54 @@ TAJWEED_RULES: tuple[str, ...] = (
     "idgham_mutaqaribayn",
     "ghunnah",
 )
+
+# Rules the provider does not mark, computed locally by ``add_derived_rules``.
+# - tafkhim: the 7 isti'la letters (خ ص ض غ ط ق ظ), which are always read
+#   heavy. Ra and the lam of the Name of Allah are heavy only in some contexts
+#   and are left out until a teacher validates test cases for them.
+DERIVED_RULES: tuple[str, ...] = ("tafkhim",)
+
+# Every rule a theme can colour.
+TAJWEED_RULES: tuple[str, ...] = PROVIDER_RULES + DERIVED_RULES
+
+ISTILA_LETTERS = frozenset("خصضغطقظ")
+
+Annotation = tuple[str, int, int]  # (rule, start, end), code point offsets
+
+
+def _is_mark(char: str) -> bool:
+    """Return True for a combining mark (harakat, shadda, sukun, small letters)."""
+    return unicodedata.category(char) == "Mn"
+
+
+def add_derived_rules(
+    text: str, annotations: Iterable[Annotation]
+) -> list[Annotation]:
+    """Return the provider annotations plus the locally computed rules.
+
+    Annotations are ``(rule, start, end)`` code point offsets into the
+    verbatim verse text, which is never modified. A derived annotation only
+    covers characters that no provider annotation covers: a letter carries one
+    colour, and the provider rule (e.g. a qalqalah on qaf) is the more
+    specific one. The result is sorted by start offset.
+    """
+    provider = list(annotations)
+    covered = [False] * len(text)
+    for _rule, start, end in provider:
+        for k in range(max(start, 0), min(end, len(text))):
+            covered[k] = True
+    derived: list[Annotation] = []
+    i = 0
+    while i < len(text):
+        if text[i] in ISTILA_LETTERS and not covered[i]:
+            end = i + 1
+            while end < len(text) and _is_mark(text[end]) and not covered[end]:
+                end += 1
+            derived.append(("tafkhim", i, end))
+            i = end
+        else:
+            i += 1
+    return sorted(provider + derived, key=lambda a: (a[1], a[2]))
 
 
 @dataclass(frozen=True, slots=True)
@@ -162,7 +211,9 @@ THEME_INDONESIA_DRAFT = _theme(
 # DRAFT: Qaida Nuraniyah / madrasa mushaf legend (8 colours, Dar al-Maarifa
 # style). Shades were sampled from a photo of the printed legend, so they are
 # approximate. Mapping choices to check with a teacher:
-# - "تفخيم" (dark blue #3B5C6C) has no class in text_uthmani_tajweed: not shown.
+# - "تفخيم" (dark blue #3B5C6C) has no class in text_uthmani_tajweed: the
+#   derived "tafkhim" rule covers the 7 isti'la letters only (no ra, no lam of
+#   Allah yet), and only outside provider rules.
 # - "مد واجب ٤ أو ٥" is mapped to madda_obligatory (muttasil); munfasil gets
 #   the same colour for now, but the legend may put it under "جوازا"
 #   (madda_munfasil can be given its own colour).
@@ -170,7 +221,7 @@ THEME_INDONESIA_DRAFT = _theme(
 #   (green); the printed mushaf may grey the merged letter and green the next.
 NURANIYAH_GREEN = "#417F71"  # إخفاء، ومواقع الغنة (حركتان)
 NURANIYAH_GREY = "#7B7E6F"  # إدغام، وما لا يلفظ
-NURANIYAH_TAFKHIM = "#3B5C6C"  # تفخيم (no data class)
+NURANIYAH_TAFKHIM = "#3B5C6C"  # تفخيم (derived rule, isti'la letters only)
 THEME_NURANIYAH_DRAFT = _theme(
     "nuraniyah",
     {
@@ -191,6 +242,7 @@ THEME_NURANIYAH_DRAFT = _theme(
         "idgham_mutajanisayn": NURANIYAH_GREY,
         "idgham_mutaqaribayn": NURANIYAH_GREY,
         "qalaqah": "#2684BD",  # قلقلة
+        "tafkhim": NURANIYAH_TAFKHIM,
     },
     draft=True,
     source="Qaida Nuraniyah legend (madrasa mushaf), colours sampled from a photo",
@@ -202,6 +254,7 @@ THEME_NURANIYAH_DRAFT = _theme(
         NURANIYAH_GREEN: "إخفاء، ومواقع الغنّة (حركتان)",
         NURANIYAH_GREY: "إدغام، وما لا يُلفظ",
         "#2684BD": "قلقلة",
+        NURANIYAH_TAFKHIM: "تفخيم",
     },
 )
 

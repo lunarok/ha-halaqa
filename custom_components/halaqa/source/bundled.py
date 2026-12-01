@@ -17,6 +17,7 @@ from pathlib import Path
 from typing import Any
 
 from ..const import UNIT_JUZ, UNIT_PAGE
+from ..tajweed import add_derived_rules
 from .base import Chapter, Verse
 
 DATA_FILE = Path(__file__).parent.parent / "data" / "quran.json.gz"
@@ -80,8 +81,13 @@ class _QuranData:
                         juz=juz_of_page(page),
                         text_uthmani=text,
                         tajweed=tuple(
-                            (rules[flat[j]], flat[j + 1], flat[j + 2])
-                            for j in range(0, len(flat), 3)
+                            add_derived_rules(
+                                text,
+                                (
+                                    (rules[flat[j]], flat[j + 1], flat[j + 2])
+                                    for j in range(0, len(flat), 3)
+                                ),
+                            )
                         ),
                     )
                 )
