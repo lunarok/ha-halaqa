@@ -59,3 +59,7 @@ sources, with their licences and attributions, will be documented here.
 pip install -r requirements_test.txt
 pytest
 ```
+
+## License
+
+GPL-3.0. See [LICENSE](LICENSE).
