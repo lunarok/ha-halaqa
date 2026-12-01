@@ -13,15 +13,23 @@ from homeassistant.helpers import device_registry as dr
 
 from .const import (
     ATTR_DEVICE_ID,
+    ATTR_GRADE,
+    ATTR_ITEM,
+    ATTR_SURAHS,
     ATTR_PAGES,
     ATTR_TO_PAGE,
     DOMAIN,
+    SERVICE_MARK_MEMORIZED,
     SERVICE_MARK_READ,
+    SERVICE_REMOVE_REVIEW,
+    SERVICE_REVIEW,
     SERVICE_START_KHATM,
 )
+from .review import GRADES
 
 if TYPE_CHECKING:
     from .coordinator import HalaqaCoordinator
+    from .hifz_coordinator import HifzCoordinator
 
 LEARNER_SCHEMA = {vol.Optional(ATTR_DEVICE_ID): cv.string}
 
@@ -40,6 +48,56 @@ MARK_READ_SCHEMA = vol.All(
     cv.has_at_most_one_key(ATTR_PAGES, ATTR_TO_PAGE),
 )
 START_KHATM_SCHEMA = vol.Schema(LEARNER_SCHEMA)
+REVIEW_SCHEMA = vol.Schema(
+    {
+        **LEARNER_SCHEMA,
+        vol.Required(ATTR_GRADE): vol.In(GRADES),
+        vol.Optional(ATTR_ITEM): cv.string,
+    }
+)
+MARK_MEMORIZED_SCHEMA = vol.Schema(
+    {
+        **LEARNER_SCHEMA,
+        vol.Required(ATTR_SURAHS): vol.All(
+            cv.ensure_list, [vol.All(vol.Coerce(int), vol.Range(min=1, max=114))]
+        ),
+    }
+)
+REMOVE_REVIEW_SCHEMA = vol.Schema(
+    {**LEARNER_SCHEMA, vol.Required(ATTR_ITEM): cv.string}
+)
+
+
+def _loaded_entry(hass: HomeAssistant):
+    for entry in hass.config_entries.async_entries(DOMAIN):
+        if entry.state is ConfigEntryState.LOADED:
+            return entry
+    raise ServiceValidationError(translation_domain=DOMAIN, translation_key="not_loaded")
+
+
+def _resolve_hifz(hass: HomeAssistant, call: ServiceCall) -> tuple[HifzCoordinator, str]:
+    """Return the hifz coordinator and the hifz subentry targeted by a call.
+
+    The device given in ``device_id`` (a « Hifz » device); without it, the
+    hifz learner of the Home Assistant user who called the service.
+    """
+    coordinator: HifzCoordinator = _loaded_entry(hass).runtime_data.hifz
+    subs = coordinator.module_subentries()
+    if device_id := call.data.get(ATTR_DEVICE_ID):
+        device = dr.async_get(hass).async_get(device_id)
+        if device:
+            for domain, identifier in device.identifiers:
+                if domain == DOMAIN and identifier in subs:
+                    return coordinator, identifier
+        raise ServiceValidationError(
+            translation_domain=DOMAIN, translation_key="unknown_hifz_learner"
+        )
+    user_id = call.context.user_id
+    if user_id and (sub := coordinator.subentry_for_user(user_id)):
+        return coordinator, sub.subentry_id
+    raise ServiceValidationError(
+        translation_domain=DOMAIN, translation_key="no_hifz_for_user"
+    )
 
 
 def _resolve(hass: HomeAssistant, call: ServiceCall) -> tuple[HalaqaCoordinator, str]:
@@ -93,6 +151,45 @@ def async_setup_services(hass: HomeAssistant) -> None:
         coordinator, subentry_id = _resolve(hass, call)
         await coordinator.async_start_khatm(subentry_id)
 
+    async def _review(call: ServiceCall) -> None:
+        coordinator, subentry_id = _resolve_hifz(hass, call)
+        try:
+            key = await coordinator.async_review(
+                subentry_id, call.data[ATTR_GRADE], call.data.get(ATTR_ITEM)
+            )
+        except ValueError as err:
+            raise ServiceValidationError(
+                translation_domain=DOMAIN,
+                translation_key="unknown_item",
+                translation_placeholders={"item": str(call.data.get(ATTR_ITEM))},
+            ) from err
+        if key is None:
+            raise ServiceValidationError(
+                translation_domain=DOMAIN, translation_key="nothing_to_review"
+            )
+
+    async def _mark_memorized(call: ServiceCall) -> None:
+        coordinator, subentry_id = _resolve_hifz(hass, call)
+        await coordinator.async_mark_memorized(subentry_id, call.data[ATTR_SURAHS])
+
+    async def _remove_review(call: ServiceCall) -> None:
+        coordinator, subentry_id = _resolve_hifz(hass, call)
+        if not await coordinator.async_remove(subentry_id, call.data[ATTR_ITEM]):
+            raise ServiceValidationError(
+                translation_domain=DOMAIN,
+                translation_key="unknown_item",
+                translation_placeholders={"item": call.data[ATTR_ITEM]},
+            )
+
+    hass.services.async_register(
+        DOMAIN, SERVICE_REVIEW, _review, schema=REVIEW_SCHEMA
+    )
+    hass.services.async_register(
+        DOMAIN, SERVICE_MARK_MEMORIZED, _mark_memorized, schema=MARK_MEMORIZED_SCHEMA
+    )
+    hass.services.async_register(
+        DOMAIN, SERVICE_REMOVE_REVIEW, _remove_review, schema=REMOVE_REVIEW_SCHEMA
+    )
     hass.services.async_register(
         DOMAIN, SERVICE_MARK_READ, _mark_read, schema=MARK_READ_SCHEMA
     )

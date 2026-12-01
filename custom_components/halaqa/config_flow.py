@@ -34,15 +34,25 @@ from homeassistant.util import dt as dt_util
 from .const import (
     CONF_DAILY_AMOUNT,
     CONF_DAYS,
+    CONF_DIRECTION,
     CONF_END_DATE,
+    CONF_KNOWN_SURAHS,
+    CONF_MAX_INTERVAL,
     CONF_MODULE,
+    CONF_NEW_PER_DAY,
+    CONF_SEGMENT,
+    CONF_VERSES_PER_PASSAGE,
     CONF_PACE,
     CONF_TAJWEED_THEME,
     CONF_UNIT,
     CONF_USER_ID,
     DEFAULT_DAILY_AMOUNT,
     DEFAULT_DAYS,
+    DEFAULT_MAX_INTERVAL,
+    DEFAULT_NEW_PER_DAY,
+    DEFAULT_VERSES_PER_PASSAGE,
     DOMAIN,
+    MODULE_HIFZ,
     MODULE_KHATM,
     MODULES,
     PACE_DAILY,
@@ -54,6 +64,8 @@ from .const import (
     UNITS,
     subentry_module,
 )
+from .hifz import DIRECTION_REVERSE, DIRECTIONS, SEGMENT_PAGE, SEGMENTS
+from .source import BundledMadaniSource
 from .tajweed import BUILTIN_THEMES, DEFAULT_THEME
 
 
@@ -145,6 +157,74 @@ def _validate_plan(user_input: dict[str, Any]) -> tuple[dict[str, Any], dict[str
     return data, errors
 
 
+def _theme_field(defaults: dict[str, Any]) -> dict:
+    return {
+        vol.Required(
+            CONF_TAJWEED_THEME,
+            default=defaults.get(CONF_TAJWEED_THEME, DEFAULT_THEME),
+        ): SelectSelector(
+            SelectSelectorConfig(
+                options=list(BUILTIN_THEMES), translation_key=CONF_TAJWEED_THEME
+            )
+        ),
+    }
+
+
+def _hifz_schema(defaults: dict[str, Any]) -> dict:
+    return {
+        vol.Required(
+            CONF_SEGMENT, default=defaults.get(CONF_SEGMENT, SEGMENT_PAGE)
+        ): SelectSelector(
+            SelectSelectorConfig(
+                options=SEGMENTS,
+                translation_key=CONF_SEGMENT,
+                mode=SelectSelectorMode.LIST,
+            )
+        ),
+        vol.Optional(
+            CONF_VERSES_PER_PASSAGE,
+            default=defaults.get(CONF_VERSES_PER_PASSAGE, DEFAULT_VERSES_PER_PASSAGE),
+        ): NumberSelector(
+            NumberSelectorConfig(min=1, max=50, mode=NumberSelectorMode.BOX)
+        ),
+        vol.Required(
+            CONF_DIRECTION, default=defaults.get(CONF_DIRECTION, DIRECTION_REVERSE)
+        ): SelectSelector(
+            SelectSelectorConfig(
+                options=DIRECTIONS,
+                translation_key=CONF_DIRECTION,
+                mode=SelectSelectorMode.LIST,
+            )
+        ),
+        vol.Required(
+            CONF_NEW_PER_DAY,
+            default=defaults.get(CONF_NEW_PER_DAY, DEFAULT_NEW_PER_DAY),
+        ): NumberSelector(
+            NumberSelectorConfig(min=0, max=20, mode=NumberSelectorMode.BOX)
+        ),
+        vol.Required(
+            CONF_MAX_INTERVAL,
+            default=defaults.get(CONF_MAX_INTERVAL, DEFAULT_MAX_INTERVAL),
+        ): NumberSelector(
+            NumberSelectorConfig(min=3, max=365, mode=NumberSelectorMode.BOX)
+        ),
+        **_theme_field(defaults),
+    }
+
+
+def _hifz_data(user_input: dict[str, Any]) -> dict[str, Any]:
+    return {
+        CONF_SEGMENT: user_input[CONF_SEGMENT],
+        CONF_VERSES_PER_PASSAGE: int(
+            user_input.get(CONF_VERSES_PER_PASSAGE) or DEFAULT_VERSES_PER_PASSAGE
+        ),
+        CONF_DIRECTION: user_input[CONF_DIRECTION],
+        CONF_NEW_PER_DAY: int(user_input[CONF_NEW_PER_DAY]),
+        CONF_MAX_INTERVAL: int(user_input[CONF_MAX_INTERVAL]),
+        CONF_TAJWEED_THEME: user_input[CONF_TAJWEED_THEME],
+    }
+
+
 class LearnerSubentryFlow(ConfigSubentryFlow):
     """Add or change a module (khatm...) for a Home Assistant user."""
 
@@ -200,11 +280,67 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
         )
         return self.async_show_form(step_id="khatm", data_schema=schema, errors=errors)
 
+    async def _surah_options(self) -> list[SelectOptionDict]:
+        """Return the 114 surahs, for the « already memorized » field."""
+        entry = self._get_entry()
+        runtime = getattr(entry, "runtime_data", None)
+        source = runtime.source if runtime else BundledMadaniSource()
+        chapters = await source.async_get_chapters()
+        return [
+            SelectOptionDict(
+                value=str(c.number), label=f"{c.number}. {c.name} ({c.name_ar})"
+            )
+            for c in chapters
+        ]
+
+    async def async_step_hifz(
+        self, user_input: dict[str, Any] | None = None
+    ) -> SubentryFlowResult:
+        """Add a hifz (memorization) plan for a user."""
+        options = await self._user_options(MODULE_HIFZ)
+        if not options:
+            return self.async_abort(reason="no_user_available_hifz")
+
+        if user_input is not None:
+            user_id = user_input[CONF_USER_ID]
+            label = next(o["label"] for o in options if o["value"] == user_id)
+            return self.async_create_entry(
+                title=label,
+                data={
+                    CONF_MODULE: MODULE_HIFZ,
+                    CONF_USER_ID: user_id,
+                    **_hifz_data(user_input),
+                    CONF_KNOWN_SURAHS: [
+                        int(s) for s in user_input.get(CONF_KNOWN_SURAHS, [])
+                    ],
+                },
+                unique_id=f"{MODULE_HIFZ}:{user_id}",
+            )
+
+        schema = vol.Schema(
+            {
+                vol.Required(CONF_USER_ID): SelectSelector(
+                    SelectSelectorConfig(options=options)
+                ),
+                **_hifz_schema({}),
+                vol.Optional(CONF_KNOWN_SURAHS, default=[]): SelectSelector(
+                    SelectSelectorConfig(
+                        options=await self._surah_options(),
+                        multiple=True,
+                        mode=SelectSelectorMode.DROPDOWN,
+                    )
+                ),
+            }
+        )
+        return self.async_show_form(step_id="hifz", data_schema=schema)
+
     async def async_step_reconfigure(
         self, user_input: dict[str, Any] | None = None
     ) -> SubentryFlowResult:
-        """Change a learner's plan or theme."""
+        """Change a learner's settings."""
         subentry = self._get_reconfigure_subentry()
+        if subentry_module(subentry.data) == MODULE_HIFZ:
+            return await self.async_step_reconfigure_hifz(user_input)
         errors: dict[str, str] = {}
         if user_input is not None:
             data, errors = _validate_plan(user_input)
@@ -221,4 +357,24 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
         schema = vol.Schema(_plan_schema(user_input or dict(subentry.data)))
         return self.async_show_form(
             step_id="reconfigure", data_schema=schema, errors=errors
+        )
+
+    async def async_step_reconfigure_hifz(
+        self, user_input: dict[str, Any] | None = None
+    ) -> SubentryFlowResult:
+        """Change a hifz plan. Memorized passages are kept as they are."""
+        subentry = self._get_reconfigure_subentry()
+        if user_input is not None:
+            return self.async_update_and_abort(
+                self._get_entry(),
+                subentry,
+                data={
+                    CONF_MODULE: MODULE_HIFZ,
+                    CONF_USER_ID: subentry.data[CONF_USER_ID],
+                    **_hifz_data(user_input),
+                },
+            )
+        return self.async_show_form(
+            step_id="reconfigure_hifz",
+            data_schema=vol.Schema(_hifz_schema(dict(subentry.data))),
         )

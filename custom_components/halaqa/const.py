@@ -11,11 +11,12 @@ DOMAIN: Final = "halaqa"
 # its first name, "learner", so existing subentries need no migration.
 SUBENTRY_LEARNER: Final = "learner"
 
-# Modules a subentry can follow. Only the khatm exists today; hifz, hadith
-# and fiqh will be added to the menu of the subentry flow.
+# Modules a subentry can follow. Hadith and fiqh will be added to the menu
+# of the subentry flow.
 CONF_MODULE: Final = "module"
 MODULE_KHATM: Final = "khatm"
-MODULES: Final = [MODULE_KHATM]
+MODULE_HIFZ: Final = "hifz"
+MODULES: Final = [MODULE_KHATM, MODULE_HIFZ]
 
 
 def subentry_module(data: Mapping[str, Any]) -> str:
@@ -30,6 +31,18 @@ CONF_DAYS: Final = "days"
 CONF_END_DATE: Final = "end_date"
 CONF_DAILY_AMOUNT: Final = "daily_amount"
 CONF_TAJWEED_THEME: Final = "tajweed_theme"
+
+# Hifz subentry data keys
+CONF_SEGMENT: Final = "segment"
+CONF_DIRECTION: Final = "direction"
+CONF_VERSES_PER_PASSAGE: Final = "verses_per_passage"
+CONF_NEW_PER_DAY: Final = "new_per_day"
+CONF_MAX_INTERVAL: Final = "max_interval"
+CONF_KNOWN_SURAHS: Final = "known_surahs"
+
+DEFAULT_VERSES_PER_PASSAGE: Final = 5
+DEFAULT_NEW_PER_DAY: Final = 1
+DEFAULT_MAX_INTERVAL: Final = 30
 
 # Entry options
 CONF_DEFAULT_TAJWEED_THEME: Final = "default_tajweed_theme"
@@ -51,7 +64,13 @@ DEFAULT_DAILY_AMOUNT: Final = 1
 # Services
 SERVICE_MARK_READ: Final = "mark_read"
 SERVICE_START_KHATM: Final = "start_khatm"
+SERVICE_REVIEW: Final = "review"
+SERVICE_MARK_MEMORIZED: Final = "mark_memorized"
+SERVICE_REMOVE_REVIEW: Final = "remove_review"
 ATTR_DEVICE_ID: Final = "device_id"
+ATTR_ITEM: Final = "item"
+ATTR_GRADE: Final = "grade"
+ATTR_SURAHS: Final = "surahs"
 ATTR_PAGES: Final = "pages"
 ATTR_TO_PAGE: Final = "to_page"
 

@@ -50,3 +50,32 @@ def learner_entry(hass: HomeAssistant, hass_admin_user) -> MockConfigEntry:
     )
     entry.add_to_hass(hass)
     return entry
+
+
+@pytest.fixture
+def hifz_entry(hass: HomeAssistant, hass_admin_user) -> MockConfigEntry:
+    """A Halaqa entry with one hifz: the admin user, whole surahs, juz 'Amma known."""
+    entry = MockConfigEntry(
+        domain=DOMAIN,
+        title="Halaqa",
+        data={},
+        subentries_data=[
+            ConfigSubentryData(
+                subentry_type=SUBENTRY_LEARNER,
+                title="Cedric",
+                unique_id=f"hifz:{hass_admin_user.id}",
+                data={
+                    "module": "hifz",
+                    CONF_USER_ID: hass_admin_user.id,
+                    "segment": "surah",
+                    "direction": "reverse",
+                    "new_per_day": 1,
+                    "max_interval": 30,
+                    CONF_TAJWEED_THEME: "quran_com",
+                    "known_surahs": [114, 113, 112],
+                },
+            )
+        ],
+    )
+    entry.add_to_hass(hass)
+    return entry

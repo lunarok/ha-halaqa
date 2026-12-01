@@ -19,9 +19,10 @@
       "step": {
         "user": {
           "title": "Which device do you want to add?",
-          "description": "Each device follows one Halaqa module for one Home Assistant user, with its own progress. Memorization, hadith and fiqh will join this list.",
+          "description": "Each device follows one Halaqa module for one Home Assistant user, with its own progress. Hadith and fiqh will join this list.",
           "menu_options": {
-            "khatm": "Khatm (complete reading of the Quran)"
+            "khatm": "Khatm (complete reading of the Quran)",
+            "hifz": "Hifz (memorizing the Quran)"
           }
         },
         "khatm": {
@@ -62,6 +63,48 @@
             "daily_amount": "Used by the \"fixed amount per day\" plan, in pages or juz.",
             "tajweed_theme": "Colour scheme used to show tajweed rules in the card."
           }
+        },
+        "hifz": {
+          "title": "Add a hifz",
+          "description": "Memorize the Quran passage by passage, with spaced reviews of what is already known.",
+          "data": {
+            "user_id": "User",
+            "segment": "Passage size",
+            "verses_per_passage": "Verses per passage",
+            "direction": "Order",
+            "new_per_day": "New passages per day",
+            "max_interval": "Longest gap between two reviews (days)",
+            "tajweed_theme": "Tajweed colours",
+            "known_surahs": "Surahs already memorized"
+          },
+          "data_description": {
+            "user_id": "Progress is saved for this Home Assistant user.",
+            "segment": "A page of the Madani mushaf, a whole surah, or a fixed number of verses. A surah shorter than a passage is one passage.",
+            "verses_per_passage": "Used when the passage size is « a fixed number of verses ».",
+            "new_per_day": "0 to only revise what is already memorized.",
+            "max_interval": "However well a passage is known, it comes back at least this often.",
+            "tajweed_theme": "Colour scheme used to show tajweed rules in the card.",
+            "known_surahs": "They go straight into the reviews, spread over the next two weeks."
+          }
+        },
+        "reconfigure_hifz": {
+          "title": "Change the hifz",
+          "description": "Memorized passages are kept when the plan changes.",
+          "data": {
+            "segment": "Passage size",
+            "verses_per_passage": "Verses per passage",
+            "direction": "Order",
+            "new_per_day": "New passages per day",
+            "max_interval": "Longest gap between two reviews (days)",
+            "tajweed_theme": "Tajweed colours"
+          },
+          "data_description": {
+            "segment": "A page of the Madani mushaf, a whole surah, or a fixed number of verses. A surah shorter than a passage is one passage.",
+            "verses_per_passage": "Used when the passage size is « a fixed number of verses ».",
+            "new_per_day": "0 to only revise what is already memorized.",
+            "max_interval": "However well a passage is known, it comes back at least this often.",
+            "tajweed_theme": "Colour scheme used to show tajweed rules in the card."
+          }
         }
       },
       "error": {
@@ -70,7 +113,8 @@
       },
       "abort": {
         "no_user_available": "Every Home Assistant user already has a khatm.",
-        "reconfigure_successful": "The khatm was updated."
+        "reconfigure_successful": "The device was updated.",
+        "no_user_available_hifz": "Every Home Assistant user already has a hifz."
       }
     }
   },
@@ -117,6 +161,26 @@
         "ghunnah": "Ghunnah",
         "tafkhim": "Tafkhim (heavy letters)"
       }
+    },
+    "segment": {
+      "options": {
+        "page": "A page",
+        "surah": "A whole surah",
+        "verses": "A fixed number of verses"
+      }
+    },
+    "direction": {
+      "options": {
+        "reverse": "From An-Nas back to Al-Baqara (juz 'Amma first)",
+        "forward": "From Al-Fatiha to An-Nas"
+      }
+    },
+    "grade": {
+      "options": {
+        "good": "Known well",
+        "hesitant": "Hesitant",
+        "forgotten": "Forgotten"
+      }
     }
   },
   "entity": {
@@ -141,11 +205,29 @@
       },
       "completed_khatms": {
         "name": "Completed khatms"
+      },
+      "hifz_new_today": {
+        "name": "New passages today"
+      },
+      "hifz_reviews_due": {
+        "name": "Reviews due"
+      },
+      "hifz_memorized_surahs": {
+        "name": "Memorized surahs"
+      },
+      "hifz_progress": {
+        "name": "Quran memorized"
+      },
+      "hifz_next_review": {
+        "name": "Next review"
       }
     },
     "binary_sensor": {
       "portion_done": {
         "name": "Today's portion read"
+      },
+      "hifz_done_today": {
+        "name": "Today's hifz done"
       }
     },
     "button": {
@@ -185,6 +267,52 @@
           "description": "Learner to update. Defaults to the user who calls the action."
         }
       }
+    },
+    "review": {
+      "name": "Grade a recitation",
+      "description": "Records how well a passage was recited. Without a passage, the most overdue review, then the next new passage.",
+      "fields": {
+        "device_id": {
+          "name": "Hifz",
+          "description": "Hifz device to update. By default, the user who runs the action."
+        },
+        "grade": {
+          "name": "Grade",
+          "description": "Known well, hesitant or forgotten. A new passage graded forgotten stays new."
+        },
+        "item": {
+          "name": "Passage",
+          "description": "Passage key, e.g. quran:surah:67 or quran:range:2:1-2:5."
+        }
+      }
+    },
+    "mark_memorized": {
+      "name": "Mark surahs as memorized",
+      "description": "Adds surahs already known to the reviews.",
+      "fields": {
+        "device_id": {
+          "name": "Hifz",
+          "description": "Hifz device to update. By default, the user who runs the action."
+        },
+        "surahs": {
+          "name": "Surahs",
+          "description": "Surah numbers, e.g. [112, 113, 114]."
+        }
+      }
+    },
+    "remove_review": {
+      "name": "Remove a passage",
+      "description": "Removes a passage from the reviews, for example after a mistake.",
+      "fields": {
+        "device_id": {
+          "name": "Hifz",
+          "description": "Hifz device to update. By default, the user who runs the action."
+        },
+        "item": {
+          "name": "Passage",
+          "description": "Passage key, e.g. quran:surah:67."
+        }
+      }
     }
   },
   "exceptions": {
@@ -196,6 +324,18 @@
     },
     "no_learner_for_user": {
       "message": "No Halaqa learner is linked to this user. Choose a learner."
+    },
+    "unknown_hifz_learner": {
+      "message": "This device is not a Halaqa hifz."
+    },
+    "no_hifz_for_user": {
+      "message": "No Halaqa hifz is linked to this user. Choose a hifz device."
+    },
+    "unknown_item": {
+      "message": "Unknown passage: {item}."
+    },
+    "nothing_to_review": {
+      "message": "Nothing to learn or revise today."
     }
   }
 }

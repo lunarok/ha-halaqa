@@ -19,9 +19,10 @@
       "step": {
         "user": {
           "title": "Perangkat apa yang ingin ditambahkan?",
-          "description": "Setiap perangkat mengikuti satu modul Halaqa untuk satu pengguna Home Assistant, dengan kemajuannya sendiri. Hafalan, hadis, dan fikih akan menyusul di daftar ini.",
+          "description": "Setiap perangkat mengikuti satu modul Halaqa untuk satu pengguna Home Assistant, dengan kemajuannya sendiri. Hadis dan fikih akan menyusul.",
           "menu_options": {
-            "khatm": "Khatam (membaca Al-Qur'an lengkap)"
+            "khatm": "Khatam (membaca Al-Qur'an lengkap)",
+            "hifz": "Hifz (menghafal Al-Qur'an)"
           }
         },
         "khatm": {
@@ -62,6 +63,48 @@
             "daily_amount": "Dipakai oleh rencana \"jumlah tetap per hari\", dalam halaman atau juz.",
             "tajweed_theme": "Skema warna hukum tajwid di kartu."
           }
+        },
+        "hifz": {
+          "title": "Tambah hifz",
+          "description": "Menghafal Al-Qur'an per bagian, dengan murajaah berjarak untuk hafalan yang sudah ada.",
+          "data": {
+            "user_id": "Pengguna",
+            "segment": "Ukuran bagian",
+            "verses_per_passage": "Ayat per bagian",
+            "direction": "Urutan",
+            "new_per_day": "Bagian baru per hari",
+            "max_interval": "Jarak terlama antara dua murajaah (hari)",
+            "tajweed_theme": "Warna tajwid",
+            "known_surahs": "Surah yang sudah dihafal"
+          },
+          "data_description": {
+            "user_id": "Kemajuan disimpan untuk pengguna Home Assistant ini.",
+            "segment": "Satu halaman mushaf Madinah, satu surah penuh, atau sejumlah ayat tetap. Surah yang lebih pendek dari satu bagian menjadi satu bagian.",
+            "verses_per_passage": "Dipakai jika ukurannya « sejumlah ayat tetap ».",
+            "new_per_day": "0 untuk hanya murajaah hafalan yang sudah ada.",
+            "max_interval": "Sebaik apa pun hafalannya, bagian ini muncul kembali paling lambat setiap sekian hari.",
+            "tajweed_theme": "Skema warna hukum tajwid di kartu.",
+            "known_surahs": "Langsung masuk ke murajaah, dibagi selama dua minggu ke depan."
+          }
+        },
+        "reconfigure_hifz": {
+          "title": "Ubah hifz",
+          "description": "Bagian yang sudah dihafal tetap tersimpan saat rencana diubah.",
+          "data": {
+            "segment": "Ukuran bagian",
+            "verses_per_passage": "Ayat per bagian",
+            "direction": "Urutan",
+            "new_per_day": "Bagian baru per hari",
+            "max_interval": "Jarak terlama antara dua murajaah (hari)",
+            "tajweed_theme": "Warna tajwid"
+          },
+          "data_description": {
+            "segment": "Satu halaman mushaf Madinah, satu surah penuh, atau sejumlah ayat tetap. Surah yang lebih pendek dari satu bagian menjadi satu bagian.",
+            "verses_per_passage": "Dipakai jika ukurannya « sejumlah ayat tetap ».",
+            "new_per_day": "0 untuk hanya murajaah hafalan yang sudah ada.",
+            "max_interval": "Sebaik apa pun hafalannya, bagian ini muncul kembali paling lambat setiap sekian hari.",
+            "tajweed_theme": "Skema warna hukum tajwid di kartu."
+          }
         }
       },
       "error": {
@@ -70,7 +113,8 @@
       },
       "abort": {
         "no_user_available": "Semua pengguna Home Assistant sudah memiliki khatam.",
-        "reconfigure_successful": "Khatam telah diperbarui."
+        "reconfigure_successful": "Perangkat telah diperbarui.",
+        "no_user_available_hifz": "Semua pengguna Home Assistant sudah memiliki hifz."
       }
     }
   },
@@ -117,6 +161,26 @@
         "ghunnah": "Ghunnah",
         "tafkhim": "Tafkhim (huruf isti'la)"
       }
+    },
+    "segment": {
+      "options": {
+        "page": "Satu halaman",
+        "surah": "Satu surah penuh",
+        "verses": "Sejumlah ayat tetap"
+      }
+    },
+    "direction": {
+      "options": {
+        "reverse": "Dari An-Nas ke Al-Baqarah (juz 'Amma dulu)",
+        "forward": "Dari Al-Fatihah ke An-Nas"
+      }
+    },
+    "grade": {
+      "options": {
+        "good": "Lancar",
+        "hesitant": "Ragu-ragu",
+        "forgotten": "Lupa"
+      }
     }
   },
   "entity": {
@@ -141,11 +205,29 @@
       },
       "completed_khatms": {
         "name": "Khatam selesai"
+      },
+      "hifz_new_today": {
+        "name": "Bagian baru hari ini"
+      },
+      "hifz_reviews_due": {
+        "name": "Murajaah jatuh tempo"
+      },
+      "hifz_memorized_surahs": {
+        "name": "Surah yang dihafal"
+      },
+      "hifz_progress": {
+        "name": "Al-Qur'an yang dihafal"
+      },
+      "hifz_next_review": {
+        "name": "Murajaah berikutnya"
       }
     },
     "binary_sensor": {
       "portion_done": {
         "name": "Bacaan hari ini selesai"
+      },
+      "hifz_done_today": {
+        "name": "Hifz hari ini selesai"
       }
     },
     "button": {
@@ -185,6 +267,52 @@
           "description": "Pembaca yang diperbarui. Bawaan: pengguna yang menjalankan aksi."
         }
       }
+    },
+    "review": {
+      "name": "Nilai bacaan",
+      "description": "Mencatat seberapa baik suatu bagian dibaca. Tanpa bagian, murajaah yang paling terlambat, lalu bagian baru berikutnya.",
+      "fields": {
+        "device_id": {
+          "name": "Hifz",
+          "description": "Perangkat hifz yang diperbarui. Bawaan: pengguna yang menjalankan aksi."
+        },
+        "grade": {
+          "name": "Nilai",
+          "description": "Lancar, ragu-ragu atau lupa. Bagian baru yang dinilai lupa tetap belum dihafal."
+        },
+        "item": {
+          "name": "Bagian",
+          "description": "Kunci bagian, misalnya quran:surah:67 atau quran:range:2:1-2:5."
+        }
+      }
+    },
+    "mark_memorized": {
+      "name": "Tandai surah sudah dihafal",
+      "description": "Menambahkan surah yang sudah dihafal ke murajaah.",
+      "fields": {
+        "device_id": {
+          "name": "Hifz",
+          "description": "Perangkat hifz yang diperbarui. Bawaan: pengguna yang menjalankan aksi."
+        },
+        "surahs": {
+          "name": "Surah",
+          "description": "Nomor surah, misalnya [112, 113, 114]."
+        }
+      }
+    },
+    "remove_review": {
+      "name": "Hapus bagian",
+      "description": "Menghapus bagian dari murajaah, misalnya setelah salah tandai.",
+      "fields": {
+        "device_id": {
+          "name": "Hifz",
+          "description": "Perangkat hifz yang diperbarui. Bawaan: pengguna yang menjalankan aksi."
+        },
+        "item": {
+          "name": "Bagian",
+          "description": "Kunci bagian, misalnya quran:surah:67."
+        }
+      }
     }
   },
   "exceptions": {
@@ -196,6 +324,18 @@
     },
     "no_learner_for_user": {
       "message": "Tidak ada pembaca Halaqa untuk pengguna ini. Pilih pembaca."
+    },
+    "unknown_hifz_learner": {
+      "message": "Perangkat ini bukan hifz Halaqa."
+    },
+    "no_hifz_for_user": {
+      "message": "Tidak ada hifz Halaqa untuk pengguna ini. Pilih perangkat hifz."
+    },
+    "unknown_item": {
+      "message": "Bagian tidak dikenal: {item}."
+    },
+    "nothing_to_review": {
+      "message": "Tidak ada yang perlu dihafal atau dimurajaah hari ini."
     }
   }
 }
