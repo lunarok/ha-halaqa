@@ -3,6 +3,12 @@
 
 const STRINGS = {
   en: {
+    translation: "Translation shown under each verse",
+    no_translation: "None (Arabic only)",
+    downloading: "Downloading the translation ({progress}/{total})…",
+    translation_error: "The translation could not be downloaded.",
+    translation_credit: "Translation: {title}, version {version}, {source}. Unchanged text.",
+    footnotes: "Notes",
     surah: "Surah",
     description: "Read today's portion of the Quran with tajweed colours.",
     height: "Page height (px, default: 15 lines)",
@@ -33,6 +39,12 @@ const STRINGS = {
     show_legend: "Show the legend",
   },
   fr: {
+    translation: "Traduction affichée sous chaque verset",
+    no_translation: "Aucune (arabe seul)",
+    downloading: "Téléchargement de la traduction ({progress}/{total})…",
+    translation_error: "La traduction n'a pas pu être téléchargée.",
+    translation_credit: "Traduction : {title}, version {version}, {source}. Texte non modifié.",
+    footnotes: "Notes",
     surah: "Sourate",
     description: "Lire la portion du jour du Coran avec les couleurs du tajwid.",
     height: "Hauteur de la page (px, par défaut : 15 lignes)",
@@ -63,6 +75,12 @@ const STRINGS = {
     show_legend: "Afficher la légende",
   },
   ar: {
+    translation: "الترجمة المعروضة تحت كل آية",
+    no_translation: "بلا ترجمة (العربية فقط)",
+    downloading: "جارٍ تنزيل الترجمة ({progress}/{total})…",
+    translation_error: "تعذّر تنزيل الترجمة.",
+    translation_credit: "الترجمة: {title}، الإصدار {version}، {source}. نص غير معدَّل.",
+    footnotes: "حواشٍ",
     surah: "سورة",
     description: "قراءة ورد اليوم من القرآن بألوان التجويد.",
     height: "ارتفاع الصفحة (px، افتراضيًا: ١٥ سطرًا)",
@@ -92,6 +110,12 @@ const STRINGS = {
     show_legend: "إظهار دليل الألوان",
   },
   id: {
+    translation: "Terjemahan di bawah setiap ayat",
+    no_translation: "Tidak ada (hanya bahasa Arab)",
+    downloading: "Mengunduh terjemahan ({progress}/{total})…",
+    translation_error: "Terjemahan tidak dapat diunduh.",
+    translation_credit: "Terjemahan: {title}, versi {version}, {source}. Teks tidak diubah.",
+    footnotes: "Catatan",
     surah: "Surah",
     description: "Baca bacaan Al-Qur'an hari ini dengan warna tajwid.",
     height: "Tinggi halaman (px, bawaan: 15 baris)",

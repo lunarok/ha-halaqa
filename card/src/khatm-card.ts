@@ -65,7 +65,9 @@ export class HalaqaKhatmCard extends LitElement {
       throw new Error("font_size must be a positive number");
     }
     const changed =
-      this._config?.learner !== config.learner || this._config?.theme !== config.theme;
+      this._config?.learner !== config.learner ||
+      this._config?.theme !== config.theme ||
+      this._config?.translation !== config.translation;
     this._config = config;
     this._showLegend = config.show_legend !== false;
     if (changed && this.hass) {
@@ -145,6 +147,7 @@ export class HalaqaKhatmCard extends LitElement {
       if (page) msg.page = page;
       if (this._config.learner) msg.subentry_id = this._config.learner;
       if (this._config.theme) msg.theme = this._config.theme;
+      if (this._config.translation) msg.translation = this._config.translation;
       if (!this._index) {
         this._index = await this.hass.callWS<IndexResult>({ type: "halaqa/index" });
       }
@@ -160,6 +163,7 @@ export class HalaqaKhatmCard extends LitElement {
         this.shadowRoot?.querySelector(".page")?.scrollTo({ top: 0 });
       }
       this._error = undefined;
+      this._pollTranslation(data);
       const entity = data.learner?.progress_entity_id;
       this._progressStamp = entity ? this.hass.states[entity]?.last_updated : undefined;
     } catch (err) {
@@ -169,6 +173,23 @@ export class HalaqaKhatmCard extends LitElement {
     } finally {
       this._busy = false;
     }
+  }
+
+  private _poll?: number;
+
+  /** While a translation downloads, ask again every few seconds. */
+  private _pollTranslation(data: PageResult): void {
+    window.clearTimeout(this._poll);
+    if (data.translation?.state === "downloading" || data.translation?.state === "missing") {
+      this._poll = window.setTimeout(() => {
+        if (this.isConnected) void this._load(this._page);
+      }, 3000);
+    }
+  }
+
+  disconnectedCallback(): void {
+    super.disconnectedCallback();
+    window.clearTimeout(this._poll);
   }
 
   private _go(page: number): void {
@@ -286,6 +307,51 @@ export class HalaqaKhatmCard extends LitElement {
   }
 
   private _renderVerses(data: PageResult) {
+    const tr = data.translation;
+    if (tr?.state === "ready" && tr.verses) return this._renderBilingual(data, tr.verses);
+    const notice =
+      tr?.state === "downloading" || tr?.state === "missing"
+        ? html`<div class="tr-notice">
+            ${this._t("downloading", { progress: tr.progress ?? 0, total: tr.total ?? 114 })}
+          </div>`
+        : tr?.state === "error"
+          ? html`<div class="tr-notice warn">${this._t("translation_error")}</div>`
+          : nothing;
+    return html`${notice}${this._renderMushaf(data)}`;
+  }
+
+  /** Verse by verse: the Arabic, then its translation and notes, unchanged. */
+  private _renderBilingual(data: PageResult, translations: Array<[string, string]>) {
+    const chapters = new Map(data.chapters.map((c) => [c.number, c]));
+    const lang = data.translation?.info?.language ?? "";
+    return data.verses.map((verse, i) => {
+      const [text, notes] = translations[i] ?? ["", ""];
+      return html`
+        ${verse.ayah === 1
+          ? this._renderSurahStart(verse, chapters.get(verse.surah)?.name_ar)
+          : nothing}
+        <div class="bi">
+          <p class="text" lang="ar" dir="rtl">
+            ${this._renderRuns(verse.segments)}<span class="ayah-end"
+              >&nbsp;۝${arabicNumber(verse.ayah)}</span
+            >
+          </p>
+          <p class="tr" lang=${lang} dir="ltr">
+            <span class="tr-num">${verse.surah}:${verse.ayah}</span> ${text}
+          </p>
+          ${notes
+            ? html`<details class="notes" lang=${lang} dir="ltr">
+                <summary>${this._t("footnotes")}</summary>
+                <p>${notes}</p>
+              </details>`
+            : nothing}
+        </div>
+      `;
+    });
+  }
+
+  /** Mushaf layout: the verses run on as in the printed page. */
+  private _renderMushaf(data: PageResult) {
     const chapters = new Map(data.chapters.map((c) => [c.number, c]));
     const blocks: unknown[] = [];
     let line: unknown[] = [];
@@ -439,6 +505,18 @@ export class HalaqaKhatmCard extends LitElement {
           >
           · Amiri Quran (SIL OFL 1.1)
         </p>
+        ${data.translation?.info
+          ? html`<p>
+              ${this._t("translation_credit", {
+                title: data.translation.info.title,
+                version: data.translation.info.version ?? "?",
+                source: data.translation.info.source,
+              })}
+              <a href=${data.translation.info.source_url} target="_blank" rel="noreferrer"
+                >${data.translation.info.source}</a
+              >
+            </p>`
+          : nothing}
         <p class="warn">${this._t("generated")}</p>
       </details>
     `;
@@ -524,6 +602,37 @@ export class HalaqaKhatmCard extends LitElement {
       border-top: 1px solid currentColor;
       border-bottom: 1px solid currentColor;
       opacity: 0.85;
+    }
+    .bi {
+      padding: 4px 0 10px;
+      border-bottom: 1px solid rgba(127, 127, 127, 0.2);
+    }
+    .bi .text {
+      text-align: right;
+      text-align-last: auto;
+    }
+    .tr {
+      margin: 2px 0 0;
+      font-size: 0.95em;
+      line-height: 1.5;
+    }
+    .tr-num {
+      opacity: 0.6;
+      font-size: 0.85em;
+    }
+    .notes {
+      padding: 2px 0 0;
+      font-size: 0.85em;
+      opacity: 0.85;
+    }
+    .notes p {
+      margin: 4px 0;
+      white-space: pre-line;
+    }
+    .tr-notice {
+      font-size: 0.9em;
+      padding: 6px 0;
+      opacity: 0.8;
     }
     .ayah-end {
       white-space: nowrap;

@@ -76,6 +76,20 @@ learner's next page, with:
   to the next page of the portion; pages already read show « already read »;
 - page navigation and a « my page » shortcut, and the sources.
 
+### Translation (optional)
+
+Pick a translation in the card editor (`translation: french_rashid`, for
+example) to show it under each verse, with its notes; the page then switches
+from the mushaf layout to verse by verse. Translations come from
+[QuranEnc.com](https://quranenc.com) in French, English and Indonesian (the
+list is read from QuranEnc, so new translations appear by themselves). Its
+terms allow re-publishing unchanged text with the publisher, the source and
+the version cited, and ask to keep translations up to date. So the
+integration downloads a translation the first time it is shown (114 small
+requests), keeps it in `.storage/halaqa_translation_<key>`, shows its title,
+version and source in the card, and checks once a week for a newer version.
+Without internet the stored copy keeps working.
+
 A card pinned to a learner (for example on a shared tablet) records the
 reading for that learner; otherwise for the logged-in user.
 
