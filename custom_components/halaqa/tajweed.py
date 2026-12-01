@@ -119,8 +119,54 @@ THEME_INDONESIA_DRAFT = _theme(
     source="Draft from github.com/ngekoding/quran-id, to check against a mushaf",
 )
 
+# DRAFT: Qaida Nuraniyah / madrasa mushaf legend (8 colours, Dar al-Maarifa
+# style). Shades were sampled from a photo of the printed legend, so they are
+# approximate. Mapping choices to check with a teacher:
+# - "تفخيم" (dark blue #3B5C6C) has no class in text_uthmani_tajweed: not shown.
+# - "مد واجب ٤ أو ٥" is mapped to madda_obligatory, which Quran.com uses for
+#   both muttasil and munfasil; the legend may put munfasil under "جوازا".
+# - iqlab, idgham with ghunnah and idgham shafawi are shown as ghunnah sites
+#   (green); the printed mushaf may grey the merged letter and green the next.
+NURANIYAH_GREEN = "#417F71"  # إخفاء، ومواقع الغنة (حركتان)
+NURANIYAH_GREY = "#7B7E6F"  # إدغام، وما لا يلفظ
+NURANIYAH_TAFKHIM = "#3B5C6C"  # تفخيم (no data class)
+THEME_NURANIYAH_DRAFT = _theme(
+    "nuraniyah",
+    {
+        "madda_necessary": "#99554B",  # مد ٦ حركات لزوما
+        "madda_permissible": "#E95C5B",  # مد ٢ أو ٤ أو ٦ جوازا
+        "madda_obligatory": "#DD4756",  # مد واجب ٤ أو ٥ حركات
+        "madda_normal": "#EF886B",  # مد حركتان
+        "ikhafa": NURANIYAH_GREEN,
+        "ikhafa_shafawi": NURANIYAH_GREEN,
+        "ghunnah": NURANIYAH_GREEN,
+        "idgham_ghunnah": NURANIYAH_GREEN,
+        "idgham_shafawi": NURANIYAH_GREEN,
+        "iqlab": NURANIYAH_GREEN,
+        "ham_wasl": NURANIYAH_GREY,
+        "slnt": NURANIYAH_GREY,
+        "laam_shamsiyah": NURANIYAH_GREY,
+        "idgham_wo_ghunnah": NURANIYAH_GREY,
+        "idgham_mutajanisayn": NURANIYAH_GREY,
+        "idgham_mutaqaribayn": NURANIYAH_GREY,
+        "qalaqah": "#2684BD",  # قلقلة
+    },
+    draft=True,
+    source="Qaida Nuraniyah legend (madrasa mushaf), colours sampled from a photo",
+    legend={
+        "#99554B": "مدّ ٦ حركات لزوماً",
+        "#E95C5B": "مدّ ٢ أو ٤ أو ٦ جوازاً",
+        "#DD4756": "مدّ واجب ٤ أو ٥ حركات",
+        "#EF886B": "مدّ حركتان",
+        NURANIYAH_GREEN: "إخفاء، ومواقع الغنّة (حركتان)",
+        NURANIYAH_GREY: "إدغام، وما لا يُلفظ",
+        "#2684BD": "قلقلة",
+    },
+)
+
 BUILTIN_THEMES: dict[str, TajweedTheme] = {
     THEME_QURAN_COM.id: THEME_QURAN_COM,
+    THEME_NURANIYAH_DRAFT.id: THEME_NURANIYAH_DRAFT,
     THEME_INDONESIA_DRAFT.id: THEME_INDONESIA_DRAFT,
 }
 DEFAULT_THEME = THEME_QURAN_COM.id
