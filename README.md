@@ -3,8 +3,22 @@
 Home Assistant integration to **read, memorize and review** the Quran, hadith
 and fiqh at home. Display name « Halaqa », domain `halaqa`.
 
-> Status: step 1 (khatm planning and reading card) and step 2 (hifz) usable.
-> Audio, hadith and fiqh come in the next pull requests.
+> Status: step 1 (khatm planning and reading card) and step 2 (hifz, with
+> looped listening) usable. Hadith and fiqh come next.
+
+📖 **User guide**: [Français](docs/fr/README.md) · [English](docs/en/README.md) ·
+[Bahasa Indonesia](docs/id/README.md) · [العربية](docs/ar/README.md)
+
+## Installation
+
+1. HACS → ⋮ → **Custom repositories** → add
+   `https://github.com/lunarok/ha-halaqa` as **Integration**.
+2. Download **Halaqa**, then restart Home Assistant (2026.11 or later).
+3. Settings → Devices & services → Add integration → **Halaqa**, then
+   **Add a device** for each person and module.
+
+The rest of this page is the technical reference; the user guide above
+explains everyday use step by step.
 
 ## Modules and devices
 
