@@ -82,6 +82,17 @@ class TranslationInfo:
         }
 
 
+# Translations QuranEnc still serves but no longer lists. Their version is
+# unknown, so they are downloaded once and not checked for updates.
+EXTRA_TRANSLATIONS = (
+    TranslationInfo(
+        key="french_hameedullah",
+        language="fr",
+        title="French Translation - Muhammad Hamidullah",
+    ),
+)
+
+
 @dataclass(slots=True)
 class Translation:
     """A downloaded translation: verse key -> (text, footnotes), verbatim."""
@@ -189,9 +200,13 @@ class TranslationManager:
                         last_update=int(last_update) if last_update else None,
                     )
                 )
-        if found:
+        # Translations QuranEnc still serves but no longer lists: offered too,
+        # at the user's request (Hamidullah, the most widespread in French).
+        listed = {info.key for info in found}
+        found += [info for info in EXTRA_TRANSLATIONS if info.key not in listed]
+        if len(found) > len(EXTRA_TRANSLATIONS):
             self._list, self._list_time = found, now
-        return found or self._list
+        return self._list if self._list_time else found
 
     async def _async_info(self, key: str) -> TranslationInfo:
         for info in await self.async_list():
