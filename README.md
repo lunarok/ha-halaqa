@@ -256,6 +256,20 @@ cd card && npm ci && npm run build
 
 The built card is committed, so HACS users get it without Node.
 
+## Releasing
+
+HACS installs Halaqa from GitHub releases. To publish one:
+
+1. Bump `version` in `custom_components/halaqa/manifest.json` (and
+   `card/package.json`) in a pull request, with the notes in
+   `docs/releases/vX.Y.Z.md`.
+2. Once it is merged: Actions → **Release** → **Run workflow**. The workflow
+   checks that the version is new, runs the full validation, then creates the
+   tag and the release (tick « draft » to review it before it goes public).
+
+A version with a suffix such as `0.2.0-beta.1` becomes a pre-release, which
+HACS only shows to users who enable beta versions.
+
 ## License
 
 GPL-3.0. See [LICENSE](LICENSE).
