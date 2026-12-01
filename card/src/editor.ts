@@ -3,7 +3,7 @@ import { LitElement, html, nothing } from "lit";
 import { customElement, property, state } from "lit/decorators.js";
 
 import { t } from "./i18n";
-import type { HalaqaCardConfig, HomeAssistant, Learner } from "./types";
+import type { HalaqaCardConfig, HomeAssistant, Learner, TranslationInfo } from "./types";
 
 const THEMES = ["quran_com", "nuraniyah", "indonesia"];
 
@@ -31,6 +31,7 @@ export class HalaqaCardEditor extends LitElement {
   @state() private _config?: HalaqaCardConfig;
   @state() private _learners: Learner[] = [];
   @state() private _themeNames: Record<string, string> = {};
+  @state() private _quranTranslations: TranslationInfo[] = [];
 
   public setConfig(config: HalaqaCardConfig): void {
     this._config = config;
@@ -46,6 +47,14 @@ export class HalaqaCardEditor extends LitElement {
       this._learners = res.learners;
     } catch {
       this._learners = [];
+    }
+    try {
+      const res = await this.hass.callWS<{ translations: TranslationInfo[] }>({
+        type: "halaqa/translations",
+      });
+      this._quranTranslations = res.translations;
+    } catch {
+      this._quranTranslations = [];
     }
     try {
       const res = await this.hass.callWS<{ resources: Record<string, string> }>({
@@ -83,6 +92,21 @@ export class HalaqaCardEditor extends LitElement {
           },
         },
       },
+      {
+        name: "translation",
+        selector: {
+          select: {
+            mode: "dropdown",
+            options: [
+              { value: "", label: t(this.hass?.language, "no_translation") },
+              ...this._quranTranslations.map((q) => ({
+                value: q.key,
+                label: `${q.language.toUpperCase()} · ${q.title}${q.version ? ` (v${q.version})` : ""}`,
+              })),
+            ],
+          },
+        },
+      },
       { name: "font_size", selector: { number: { min: 16, max: 64, mode: "box" } } },
       { name: "height", selector: { number: { min: 200, max: 2000, mode: "box" } } },
       { name: "show_legend", selector: { boolean: {} } },
@@ -92,12 +116,18 @@ export class HalaqaCardEditor extends LitElement {
   private _label = (field: { name: string }): string =>
     t(
       this.hass?.language,
-      field.name as "learner" | "theme" | "font_size" | "height" | "show_legend",
+      field.name as
+        | "learner"
+        | "theme"
+        | "translation"
+        | "font_size"
+        | "height"
+        | "show_legend",
     );
 
   private _changed(ev: CustomEvent<{ value: HalaqaCardConfig }>): void {
     const config = { ...ev.detail.value };
-    for (const key of ["learner", "theme", "font_size", "height"] as const) {
+    for (const key of ["learner", "theme", "translation", "font_size", "height"] as const) {
       if (config[key] === "" || config[key] === undefined || config[key] === null) {
         delete config[key];
       }

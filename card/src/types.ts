@@ -46,7 +46,30 @@ export interface Learner {
   is_current_user?: boolean;
 }
 
+export interface TranslationInfo {
+  key: string;
+  language: string;
+  title: string;
+  version: string | null;
+  last_update: number | null;
+  source: string;
+  source_url: string;
+  state?: string;
+}
+
+export interface PageTranslation {
+  key: string;
+  state: "ready" | "downloading" | "missing" | "error";
+  progress?: number;
+  total?: number;
+  error?: string;
+  info?: TranslationInfo;
+  /** One [text, footnotes] per verse of the page, verbatim. */
+  verses?: Array<[string, string]>;
+}
+
 export interface PageResult {
+  translation: PageTranslation | null;
   page: number;
   page_count: number;
   juz: number;
@@ -69,6 +92,7 @@ export interface HalaqaCardConfig {
   theme?: string;
   font_size?: number;
   height?: number;
+  translation?: string;
   show_legend?: boolean;
 }
 
