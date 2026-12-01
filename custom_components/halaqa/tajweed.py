@@ -107,6 +107,9 @@ THEME_QURAN_COM = _theme(
 # - Madd thabi'i (madda_normal) is not in the legend: not coloured.
 INDONESIA_GREEN_IKHFA = "#00BA4F"
 INDONESIA_PINK_GHUNNAH = "#FE5F95"
+INDONESIA_GREY_SILENT = (
+    "#B4B4B4"  # letters not read (hamzat wasl, silent, lam syamsiyah)
+)
 THEME_INDONESIA_DRAFT = _theme(
     "indonesia",
     {
@@ -118,6 +121,10 @@ THEME_INDONESIA_DRAFT = _theme(
         "ikhafa": INDONESIA_GREEN_IKHFA,  # Ikhfa
         "iqlab": "#00ADFD",  # Iqlab
         "qalaqah": "#0060FC",  # Qalqalah
+        # Letters not read: light grey
+        "ham_wasl": INDONESIA_GREY_SILENT,
+        "slnt": INDONESIA_GREY_SILENT,
+        "laam_shamsiyah": INDONESIA_GREY_SILENT,
     },
     draft=True,
     source="Indonesian Quran app legend (screenshot)",
@@ -129,6 +136,7 @@ THEME_INDONESIA_DRAFT = _theme(
         INDONESIA_GREEN_IKHFA: "Ikhfa",
         "#00ADFD": "Iqlab",
         "#0060FC": "Qalqalah",
+        INDONESIA_GREY_SILENT: "Huruf tidak dibaca",
     },
 )
 
