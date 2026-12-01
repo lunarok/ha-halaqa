@@ -19,7 +19,6 @@ export interface Chapter {
 export interface Theme {
   id: string;
   colors: Record<string, string | null>;
-  draft: boolean;
   source: string;
   legend: Record<string, string>;
   background: string | null;
@@ -58,11 +57,18 @@ export interface PageResult {
   attribution: string;
 }
 
+export interface IndexResult {
+  page_count: number;
+  surahs: Array<{ number: number; name_ar: string; name: string; start_page: number }>;
+  juz_start_pages: number[];
+}
+
 export interface HalaqaCardConfig {
   type: string;
   learner?: string;
   theme?: string;
   font_size?: number;
+  height?: number;
   show_legend?: boolean;
 }
 

@@ -47,6 +47,7 @@ type: custom:halaqa-card
 learner: <learner id>   # default: the logged-in user (pick it in the editor)
 theme: nuraniyah        # default: the learner's tajweed theme
 font_size: 28           # Arabic text size in px
+height: 700             # page height in px (default: 15 lines)
 show_legend: true
 ```
 
@@ -56,7 +57,10 @@ learner's next page, with:
 - the Uthmani text coloured with the learner's tajweed theme (the theme's own
   page background when it has one), surah headings and the basmala as in the
   printed mushaf, and verse numbers;
-- a legend of the rules found on the page, grouped by colour, in the user's
+- surah, juz and page menus that show where the page is and jump to another;
+- a fixed page height, so the card keeps its size from page to page (a
+  longer page scrolls inside);
+- a legend of every coloured rule of the theme, grouped by colour, in the user's
   language (fr, en, ar, id);
 - today's portion and progress, and a **mark as read** button that records the
   reading up to the page shown (`halaqa.mark_read` with `to_page`) and turns
@@ -69,10 +73,10 @@ reading for that learner; otherwise for the logged-in user.
 ## Tajweed colours
 
 Colours come from a **theme** (rule → colour, or no colour), chosen per
-learner. Built-in themes: `quran_com`, `nuraniyah` (draft, from the Qaida
-Nuraniyah legend) and `indonesia` (draft). Draft themes must be checked
-against the printed mushaf. Rules of a legend that have no class in the data
-(for example tafkhim) are not coloured.
+learner. Built-in themes: `quran_com`, `nuraniyah` (from the Qaida Nuraniyah
+legend) and `indonesia` (from an Indonesian mushaf app legend). Their colours
+were sampled from photos: check them against the printed mushaf before
+teaching.
 
 Rule and theme names are translated (fr, en, ar, id) in the integration's
 translation files (`selector.tajweed_rule` and `selector.tajweed_theme`), so

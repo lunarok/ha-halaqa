@@ -13,6 +13,7 @@ import "./editor";
 import { arabicNumber, language, t, type Key } from "./i18n";
 import type {
   HalaqaCardConfig,
+  IndexResult,
   HomeAssistant,
   PageResult,
   PageVerse,
@@ -43,6 +44,7 @@ export class HalaqaCard extends LitElement {
   @state() private _busy = false;
   @state() private _showLegend = false;
   @state() private _translations: Translations = {};
+  @state() private _index?: IndexResult;
 
   private _page?: number;
   private _request = 0;
@@ -142,12 +144,20 @@ export class HalaqaCard extends LitElement {
       if (page) msg.page = page;
       if (this._config.learner) msg.subentry_id = this._config.learner;
       if (this._config.theme) msg.theme = this._config.theme;
+      if (!this._index) {
+        this._index = await this.hass.callWS<IndexResult>({ type: "halaqa/index" });
+      }
       const data = await this.hass.callWS<PageResult>(msg);
       // Only the latest request wins (a progress update can trigger a reload
       // while the user is already turning the page).
       if (request !== this._request) return;
+      const turned = this._data?.page !== data.page;
       this._data = data;
       this._page = data.page;
+      if (turned) {
+        await this.updateComplete;
+        this.shadowRoot?.querySelector(".page")?.scrollTo({ top: 0 });
+      }
       this._error = undefined;
       const entity = data.learner?.progress_entity_id;
       this._progressStamp = entity ? this.hass.states[entity]?.last_updated : undefined;
@@ -199,8 +209,10 @@ export class HalaqaCard extends LitElement {
     }
     const theme = data.theme;
     const fontSize = Number(this._config.font_size) || DEFAULT_FONT_SIZE;
+    const height = Number(this._config.height) || 0;
     const pageStyle = [
       `--halaqa-font-size:${fontSize}px`,
+      height ? `--halaqa-page-height:${height}px` : "",
       theme.background ? `--halaqa-page-bg:${theme.background}` : "",
       theme.text_color ? `--halaqa-text:${theme.text_color}` : "",
     ].join(";");
@@ -217,19 +229,42 @@ export class HalaqaCard extends LitElement {
     `;
   }
 
+  /** Surah, juz and page menus: they show where the page is and jump elsewhere. */
   private _renderHeader(data: PageResult) {
-    const names = data.chapters.map((c) => c.name_ar).join(" · ");
-    const latin = data.chapters.map((c) => `${c.number}. ${c.name}`).join(" · ");
+    const index = this._index;
+    const surah = data.verses[0]?.surah ?? data.chapters[0]?.number;
+    const pages = Array.from({ length: data.page_count }, (_, i) => i + 1);
+    const go = (ev: Event) => this._go(Number((ev.target as HTMLSelectElement).value));
     return html`
       <div class="header">
-        <div class="titles">
-          <div class="surah" lang="ar" dir="rtl">${names}</div>
-          <div class="sub">${latin}</div>
-        </div>
-        <div class="meta">
-          <div>${this._t("page")} ${data.page}</div>
-          <div>${this._t("juz")} ${data.juz}</div>
-        </div>
+        <label class="menu surah-menu">
+          <span>${this._t("surah")}</span>
+          <select @change=${go} ?disabled=${!index}>
+            ${(index?.surahs ?? []).map(
+              (s) => html`<option value=${s.start_page} ?selected=${s.number === surah}>
+                ${s.number}. ${s.name_ar} · ${s.name}
+              </option>`,
+            )}
+          </select>
+        </label>
+        <label class="menu">
+          <span>${this._t("juz")}</span>
+          <select @change=${go} ?disabled=${!index}>
+            ${(index?.juz_start_pages ?? []).map(
+              (start, i) => html`<option value=${start} ?selected=${i + 1 === data.juz}>
+                ${i + 1}
+              </option>`,
+            )}
+          </select>
+        </label>
+        <label class="menu">
+          <span>${this._t("page")}</span>
+          <select @change=${go}>
+            ${pages.map(
+              (p) => html`<option value=${p} ?selected=${p === data.page}>${p}</option>`,
+            )}
+          </select>
+        </label>
       </div>
     `;
   }
@@ -353,17 +388,11 @@ export class HalaqaCard extends LitElement {
     `;
   }
 
-  /** Rules found on the page, grouped by colour, in the theme's order. */
+  /** Every coloured rule of the theme, grouped by colour: the same on every page. */
   private _legendEntries(data: PageResult): Array<[string, string[]]> {
-    const used = new Set<string>();
-    for (const v of data.verses) {
-      for (const run of [...(v.basmala ?? []), ...v.segments]) {
-        if (run[1]) used.add(run[1]);
-      }
-    }
     const groups = new Map<string, string[]>();
     for (const [rule, color] of Object.entries(data.theme.colors)) {
-      if (!color || !used.has(rule)) continue;
+      if (!color) continue;
       const names = groups.get(color) ?? [];
       const name = this._ruleName(rule);
       if (!names.includes(name)) names.push(name);
@@ -378,7 +407,6 @@ export class HalaqaCard extends LitElement {
     return html`
       <details class="legend" ?open=${this._showLegend}>
         <summary>${this._t("legend")}</summary>
-        ${theme.draft ? html`<div class="warn">${this._t("draft")}</div>` : nothing}
         ${entries.length
           ? html`<ul style=${theme.background ? `background:${theme.background}` : ""}>
               ${entries.map(
@@ -427,27 +455,41 @@ export class HalaqaCard extends LitElement {
       padding: 16px;
     }
     .header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto auto;
+      align-items: end;
+      gap: 8px;
       padding: 12px 16px 8px;
     }
-    .surah {
-      font-family: "${unsafeCSS(FONT_FAMILY)}", "Amiri Quran", "Amiri", serif;
-      font-size: 1.5em;
-      line-height: 1.6;
-    }
-    .sub,
-    .meta {
+    .menu {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
       color: var(--secondary-text-color);
-      font-size: 0.85em;
+      font-size: 0.8em;
     }
-    .meta {
-      text-align: end;
-      white-space: nowrap;
+    .menu select {
+      font: inherit;
+      font-size: 1.15em;
+      color: var(--primary-text-color);
+      background: var(--card-background-color, #fff);
+      border: 1px solid var(--divider-color, #ccc);
+      border-radius: 8px;
+      padding: 6px 8px;
+      min-width: 0;
+      max-width: 100%;
+      cursor: pointer;
     }
     .page {
+      /* Fixed height (15 lines by default) so the card does not jump from page
+         to page; a longer page scrolls inside. */
+      height: var(
+        --halaqa-page-height,
+        calc(var(--halaqa-font-size) * 2.3 * 15 + 16px)
+      );
+      overflow-y: auto;
+      box-sizing: border-box;
       background: var(--halaqa-page-bg);
       color: var(--halaqa-text);
       padding: 8px 16px;
@@ -486,6 +528,8 @@ export class HalaqaCard extends LitElement {
       white-space: nowrap;
     }
     .nav {
+      box-sizing: content-box;
+      height: 40px;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -537,8 +581,16 @@ export class HalaqaCard extends LitElement {
     .status .pct {
       margin-inline-start: auto;
     }
+    .read,
+    button.primary {
+      /* Same height read or not, so the card keeps its size. */
+      box-sizing: border-box;
+      height: 44px;
+    }
     .read {
-      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       color: var(--success-color, #43a047);
       padding: 6px;
     }
@@ -604,7 +656,12 @@ if (!window.customCards.some((c) => c.type === "halaqa-card")) {
   window.customCards.push({
     type: "halaqa-card",
     name: "Halaqa",
-    description: "Read today's portion of the Quran with tajweed colours.",
+    // A getter, so the card picker shows it in the language of Home Assistant.
+    get description() {
+      const hass = (document.querySelector("home-assistant") as { hass?: HomeAssistant } | null)
+        ?.hass;
+      return t(hass?.locale?.language ?? hass?.language ?? navigator.language, "description");
+    },
     preview: false,
     documentationURL: "https://github.com/lunarok/ha-halaqa",
   });

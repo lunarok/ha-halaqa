@@ -11,7 +11,7 @@ from homeassistant.core import HomeAssistant, callback
 from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers import entity_registry as er
 
-from .const import DOMAIN
+from .const import DOMAIN, UNIT_JUZ
 from .coordinator import HalaqaCoordinator, LearnerStatus
 from .source import Verse
 from .tajweed import BUILTIN_THEMES, get_theme, segments
@@ -26,6 +26,7 @@ def async_setup_websocket(hass: HomeAssistant) -> None:
     """Register the commands."""
     websocket_api.async_register_command(hass, ws_learners)
     websocket_api.async_register_command(hass, ws_page)
+    websocket_api.async_register_command(hass, ws_index)
 
 
 def _coordinator(hass: HomeAssistant) -> HalaqaCoordinator | None:
@@ -138,6 +139,36 @@ async def ws_learners(
         info["is_current_user"] = status.user_id == connection.user.id
         learners.append(info)
     connection.send_result(msg["id"], {"learners": learners})
+
+
+@websocket_api.websocket_command({vol.Required("type"): "halaqa/index"})
+@websocket_api.async_response
+async def ws_index(
+    hass: HomeAssistant, connection: websocket_api.ActiveConnection, msg: dict
+) -> None:
+    """Return the surahs and juz with their first page, for the card's menus."""
+    coordinator = _coordinator(hass)
+    if coordinator is None:
+        connection.send_error(msg["id"], "not_loaded", "Halaqa is not set up")
+        return
+    source = coordinator.source
+    chapters = await source.async_get_chapters()
+    connection.send_result(
+        msg["id"],
+        {
+            "page_count": source.layout.page_count,
+            "surahs": [
+                {
+                    "number": c.number,
+                    "name_ar": c.name_ar,
+                    "name": c.name,
+                    "start_page": c.start_page,
+                }
+                for c in chapters
+            ],
+            "juz_start_pages": source.layout.unit_start_pages(UNIT_JUZ),
+        },
+    )
 
 
 @websocket_api.websocket_command(

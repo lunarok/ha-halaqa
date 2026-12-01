@@ -100,8 +100,6 @@ class TajweedTheme:
 
     id: str
     colors: Mapping[str, str | None]
-    # A draft theme must be checked against a printed mushaf legend before use.
-    draft: bool = False
     source: str = ""
     legend: Mapping[str, str] = field(default_factory=dict)
     # Page background and normal text colour the theme was designed for.
@@ -119,7 +117,6 @@ class TajweedTheme:
         return {
             "id": self.id,
             "colors": dict(self.colors),
-            "draft": self.draft,
             "source": self.source,
             "legend": dict(self.legend),
             "background": self.background,
@@ -191,7 +188,6 @@ THEME_INDONESIA_DRAFT = _theme(
         "slnt": INDONESIA_GREY_SILENT,
         "laam_shamsiyah": INDONESIA_GREY_SILENT,
     },
-    draft=True,
     source="Indonesian Quran app legend (screenshot)",
     legend={
         "#00A64F": "Madd 2-4-6 Harakat",
@@ -244,7 +240,6 @@ THEME_NURANIYAH_DRAFT = _theme(
         "qalaqah": "#2684BD",  # قلقلة
         "tafkhim": NURANIYAH_TAFKHIM,
     },
-    draft=True,
     source="Qaida Nuraniyah legend (madrasa mushaf), colours sampled from a photo",
     legend={
         "#99554B": "مدّ ٦ حركات لزوماً",

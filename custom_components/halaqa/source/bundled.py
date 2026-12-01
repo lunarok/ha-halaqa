@@ -10,6 +10,7 @@ executor, the first time a page is asked for.
 from __future__ import annotations
 
 import asyncio
+import dataclasses
 import bisect
 import gzip
 import json
@@ -92,6 +93,15 @@ class _QuranData:
                     )
                 )
             self.pages.append(verses)
+        first_page = {}
+        for page, verses in enumerate(self.pages, 1):
+            for verse in verses:
+                if verse.ayah == 1:
+                    first_page[verse.surah] = page
+        self.chapters = [
+            dataclasses.replace(c, start_page=first_page[c.number])
+            for c in self.chapters
+        ]
 
 
 def _load(path: Path) -> _QuranData:

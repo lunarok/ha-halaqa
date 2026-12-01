@@ -138,3 +138,20 @@ async def test_card_is_served(
     assert "halaqa-card" in await resp.text()
     resp = await client.get("/halaqa_static/fonts/amiri-quran-arabic-400-normal.woff2")
     assert resp.status == 200
+
+
+async def test_ws_index(
+    hass: HomeAssistant, learner_entry: MockConfigEntry, hass_ws_client
+) -> None:
+    """The card's menus get every surah and juz with its first page."""
+    assert await hass.config_entries.async_setup(learner_entry.entry_id)
+    await hass.async_block_till_done()
+    client = await hass_ws_client(hass)
+    await client.send_json_auto_id({"type": "halaqa/index"})
+    result = (await client.receive_json())["result"]
+    surahs = result["surahs"]
+    assert len(surahs) == 114
+    assert [s["start_page"] for s in surahs[:3]] == [1, 2, 50]
+    assert surahs[-1]["start_page"] == 604
+    assert result["juz_start_pages"][:3] == [1, 22, 42]
+    assert result["page_count"] == 604
