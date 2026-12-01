@@ -1,4 +1,4 @@
-"""Sensors: khatm and hifz, one set per learner and module."""
+"""Sensors: khatm, hifz and hadith, one set per learner and module."""
 
 from __future__ import annotations
 
@@ -19,7 +19,9 @@ from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 
 from . import HalaqaConfigEntry
 from .coordinator import LearnerStatus
-from .entity import HalaqaHifzEntity, HalaqaLearnerEntity
+from .entity import HalaqaHadithEntity, HalaqaHifzEntity, HalaqaLearnerEntity
+from .hadith import hadith_key
+from .hadith_coordinator import HadithLearner
 from .hifz import Passage
 from .hifz_coordinator import HifzLearner
 
@@ -170,6 +172,68 @@ HIFZ_SENSORS: tuple[HifzSensorDescription, ...] = (
 )
 
 
+@dataclass(frozen=True, kw_only=True)
+class HadithSensorDescription(SensorEntityDescription):
+    """Describe a hadith sensor."""
+
+    value_fn: Callable[[HadithLearner], int | float | date | None]
+    attrs_fn: Callable[[HadithLearner], dict[str, Any]] | None = None
+
+
+HADITH_SENSORS: tuple[HadithSensorDescription, ...] = (
+    HadithSensorDescription(
+        key="hadith_new_today",
+        value_fn=lambda h: h.status.new[0] if h.status.new else None,
+        attrs_fn=lambda h: {
+            "item": hadith_key(h.status.new[0]) if h.status.new else None,
+            "learned_today": h.status.learned_today,
+            "next_new": h.status.next_new.isoformat() if h.status.next_new else None,
+            "days_per_hadith": h.plan.days_per_hadith,
+            "finished": h.status.finished,
+        },
+    ),
+    HadithSensorDescription(
+        key="hadith_reviews_due",
+        value_fn=lambda h: len(h.status.due),
+        attrs_fn=lambda h: {
+            "hadiths": [
+                {
+                    "number": d.number,
+                    "item": d.item.key,
+                    "stage": d.stage,
+                    "overdue_days": d.overdue_days,
+                }
+                for d in h.status.due[:MAX_LISTED]
+            ],
+            "reviewed_today": h.status.reviewed_today,
+        },
+    ),
+    HadithSensorDescription(
+        key="hadith_learned",
+        state_class=SensorStateClass.MEASUREMENT,
+        value_fn=lambda h: len(h.status.learned),
+        attrs_fn=lambda h: {
+            "hadiths": h.status.learned,
+            "total": h.status.total,
+            "stages": h.status.stages,
+            "language": h.language,
+        },
+    ),
+    HadithSensorDescription(
+        key="hadith_progress",
+        native_unit_of_measurement=PERCENTAGE,
+        state_class=SensorStateClass.MEASUREMENT,
+        suggested_display_precision=0,
+        value_fn=lambda h: h.status.progress,
+    ),
+    HadithSensorDescription(
+        key="hadith_next_review",
+        device_class=SensorDeviceClass.DATE,
+        value_fn=lambda h: h.status.next_review,
+    ),
+)
+
+
 async def async_setup_entry(
     hass: HomeAssistant,
     entry: HalaqaConfigEntry,
@@ -186,6 +250,12 @@ async def async_setup_entry(
     for subentry_id in hifz.module_subentries():
         async_add_entities(
             [HifzSensor(hifz, subentry_id, desc) for desc in HIFZ_SENSORS],
+            config_subentry_id=subentry_id,
+        )
+    hadith = entry.runtime_data.hadith
+    for subentry_id in hadith.module_subentries():
+        async_add_entities(
+            [HadithSensor(hadith, subentry_id, desc) for desc in HADITH_SENSORS],
             config_subentry_id=subentry_id,
         )
 
@@ -217,6 +287,29 @@ class HifzSensor(HalaqaHifzEntity, SensorEntity):
     """A hifz sensor."""
 
     entity_description: HifzSensorDescription
+
+    def __init__(self, coordinator, subentry_id: str, description) -> None:
+        """Initialize."""
+        super().__init__(coordinator, subentry_id, description.key)
+        self.entity_description = description
+
+    @property
+    def native_value(self) -> int | float | date | None:
+        """Return the state."""
+        return self.entity_description.value_fn(self.learner)
+
+    @property
+    def extra_state_attributes(self) -> dict[str, Any] | None:
+        """Return extra attributes."""
+        if self.entity_description.attrs_fn is None:
+            return None
+        return self.entity_description.attrs_fn(self.learner)
+
+
+class HadithSensor(HalaqaHadithEntity, SensorEntity):
+    """A hadith sensor."""
+
+    entity_description: HadithSensorDescription
 
     def __init__(self, coordinator, subentry_id: str, description) -> None:
         """Initialize."""

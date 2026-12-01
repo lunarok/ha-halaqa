@@ -1,3 +1,4 @@
 /** Entry point of the bundle: every Halaqa card, one per module. */
 import "./khatm-card";
 import "./hifz-card";
+import "./hadith-card";

@@ -13,8 +13,9 @@ kecepatannya.
 - [5. Mendengarkan berulang](#5-mendengarkan-berulang)
 - [6. Warna tajwid](#6-warna-tajwid)
 - [7. Terjemahan makna](#7-terjemahan-makna)
-- [8. Contoh otomasi](#8-contoh-otomasi)
-- [9. Pertanyaan umum](#9-pertanyaan-umum)
+- [8. Hadits: 40 hadits Nawawi](#8-hadits-40-hadits-nawawi)
+- [9. Contoh otomasi](#9-contoh-otomasi)
+- [10. Pertanyaan umum](#10-pertanyaan-umum)
 
 ---
 
@@ -40,7 +41,8 @@ pilih:
 1. **modul**:
    - **Khatam**: membaca Al-Qur'an lengkap;
    - **Hifz**: menghafal Al-Qur'an;
-   - (hadis dan fikih akan menyusul di daftar ini);
+   - **Hadits**: 40 hadits Nawawi;
+   - (fikih akan menyusul di daftar ini);
 2. **pengguna** Home Assistant;
 3. pengaturan modul (lihat di bawah).
 
@@ -238,7 +240,7 @@ data:
   coba speaker lain dan [laporkan](https://github.com/lunarok/ha-halaqa/issues).
 
 Untuk memutar otomatis setiap pagi, lihat
-[§ 8](#mendengarkan-bagian-hari-ini-setelah-subuh).
+[§ 9](#mendengarkan-bagian-hari-ini-setelah-subuh).
 
 ## 6. Warna tajwid
 
@@ -265,7 +267,72 @@ Terjemahan diunduh saat pertama kali (beberapa detik), disimpan di Home
 Assistant, lalu diperiksa setiap minggu. Tanpa internet, salinan tersimpan
 tetap berfungsi.
 
-## 8. Contoh otomasi
+## 8. Hadits: 40 hadits Nawawi
+
+Modul Hadits membantu menghafal **Arbain Nawawi**, empat puluh hadits Imam
+An-Nawawi (sebenarnya 42: judulnya membulatkan jumlah), satu per satu dan berurutan,
+lalu mengulangnya seperti hifz. Setiap hadits ditampilkan **dalam bahasa Arab
+beserta terjemahannya** (Prancis, Inggris atau Indonesia), penjelasan dan
+faedahnya.
+
+### Pengaturan
+
+| Pengaturan | Pilihan |
+|---|---|
+| Bahasa terjemahan | Prancis, Inggris, Indonesia, atau **Arab saja** |
+| Hari per hadits | 7 secara bawaan (satu hadits per pekan); `0` untuk murajaah saja |
+| Jarak maksimal antara dua murajaah | 60 hari secara bawaan |
+| Hadits yang sudah dihafal | nomornya; langsung masuk ke murajaah |
+
+Setelah lama tertinggal, Halaqa **hanya memberi satu hadits baru** sekali
+waktu: hadits yang terlewat tidak menumpuk.
+
+### Asal teks
+
+Teks, terjemahan dan penjelasan berasal dari
+[HadeethEnc.com](https://hadeethenc.com) (Ensiklopedia Hadits Terjemah).
+Halaqa tidak menyertakannya: teks **diunduh saat perangkat ditambahkan**,
+hanya dalam bahasa yang dipilih (42 permintaan, beberapa detik), lalu
+disimpan di Home Assistant. Setelah itu semuanya berjalan **tanpa internet**;
+pembaruan diunduh sebulan sekali. Teks ditampilkan **tanpa perubahan apa
+pun** dan sumbernya disebutkan di kartu, sesuai ketentuan HadeethEnc.
+
+### Entitas
+
+| Entitas | Fungsi |
+|---|---|
+| Hadits yang dihafal | nomor hadits hari ini (kosong jika tidak ada) |
+| Murajaah hadits | jumlah (atribut `hadiths`) |
+| Hadits yang dihafal | jumlah (atribut `hadiths`: daftarnya) |
+| 40 hadits dihafal | % dari koleksi |
+| Murajaah hadits berikutnya | tanggal |
+| Hadits hari ini selesai | `on` jika semua tugas hari ini selesai |
+
+### Kartu « Halaqa Hadith »
+
+- di atas, **program hari ini**: hadits baru dan murajaah;
+- **murajaah** dimulai dengan teks tersembunyi, hanya judul hadits yang
+  tampil: hafalkan tanpa melihat, lalu **Tampilkan teks** dan beri nilai
+  **Lancar**, **Ragu-ragu** atau **Lupa**;
+- **Penjelasan** membuka syarah dan faedah hadits;
+- **Baca hadits** membuka salah satu dari 42 hadits untuk dibaca ulang.
+
+```yaml
+type: custom:halaqa-hadith-card
+learner: <id perangkat>   # bawaan: pengguna yang masuk
+language: id              # fr, en, id atau ar (Arab saja)
+font_size: 24
+hide_text: true           # murajaah tanpa melihat
+```
+
+### Aksi
+
+Aksi hifz juga berlaku untuk hadits: `halaqa.review` dengan
+`item: hadith:nawawi40:3` (atau tanpa `item` bagi yang hanya mengikuti
+hadits), `halaqa.mark_memorized` dengan `hadiths: [1, 2, 3]`,
+`halaqa.remove_review` dengan `item: hadith:nawawi40:3`.
+
+## 9. Contoh otomasi
 
 Ganti ID dengan milik Anda (halaman perangkat). Contoh dengan Subuh memakai
 integrasi [Muslim Calendar](https://github.com/lunarok/muslim_calendar).
@@ -339,7 +406,7 @@ actions:
       device_id: <perangkat khatam>
 ```
 
-## 9. Pertanyaan umum
+## 10. Pertanyaan umum
 
 **Kartu menampilkan « Anda belum menjadi pembaca Halaqa ».**
 Tambahkan perangkat modul tersebut untuk pengguna ini (§ 2), atau pilih

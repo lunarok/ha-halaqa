@@ -19,6 +19,8 @@ def test_title_helpers() -> None:
     """Title from module and user, and back."""
     assert subentry_title("hifz", "Cédric") == "Hifz Cédric"
     assert subentry_title("khatm", "Cédric") == "Khatm Cédric"
+    assert subentry_title("hadith", "Cédric") == "Hadith Cédric"
+    assert learner_name("hadith", "Hadith Cédric") == "Cédric"
     assert learner_name("hifz", "Hifz Cédric") == "Cédric"
     assert learner_name("hifz", "Mémorisation de Naël") == "Mémorisation de Naël"
 

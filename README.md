@@ -3,8 +3,9 @@
 Home Assistant integration to **read, memorize and review** the Quran, hadith
 and fiqh at home. Display name « Halaqa », domain `halaqa`.
 
-> Status: step 1 (khatm planning and reading card) and step 2 (hifz, with
-> looped listening) usable. Hadith and fiqh come next.
+> Status: step 1 (khatm planning and reading card), step 2 (hifz, with
+> looped listening) and step 3 (An-Nawawi's 40 hadiths) usable. Fiqh comes
+> next.
 
 📖 **User guide**: [Français](docs/fr/README.md) · [English](docs/en/README.md) ·
 [Bahasa Indonesia](docs/id/README.md) · [العربية](docs/ar/README.md)
@@ -25,8 +26,9 @@ explains everyday use step by step.
 Add the integration once, then **add a device** from its page. Halaqa first
 asks which module the device follows, then for which Home Assistant user:
 each device is one module for one user, with its own settings and progress.
-Two modules exist today, **khatm** (complete reading) and **hifz**
-(memorization); hadith and fiqh will join the same menu.
+Three modules exist today, **khatm** (complete reading), **hifz**
+(memorization) and **hadith** (An-Nawawi's 40 hadiths); fiqh will join the
+same menu.
 
 ## Step 1: khatm (complete reading)
 
@@ -137,9 +139,9 @@ the order never loses progress.
 ### Review engine (« murāja'a »)
 
 `review.py` is shared by every module that asks the learner to remember
-something: hifz now, hadith and fiqh next. Items are stored per Home
+something: hifz and hadith now, fiqh next. Items are stored per Home
 Assistant user in `.storage/halaqa`, with namespaced keys:
-`quran:surah:67`, `quran:range:2:255-2:257`, later `hadith:nawawi40:1`,
+`quran:surah:67`, `quran:range:2:255-2:257`, `hadith:nawawi40:1`, later
 `fiqh:<deck>:<card>`.
 
 ### Entities (per hifz device)
@@ -157,9 +159,9 @@ Assistant user in `.storage/halaqa`, with namespaced keys:
 
 | Service | Use |
 |---|---|
-| `halaqa.review` | grade a recitation: `grade` (`good`, `hesitant`, `forgotten`), optional `item` (passage key; by default the most overdue review, then the next new passage) |
-| `halaqa.mark_memorized` | add surahs already known: `surahs: [112, 113, 114]` |
-| `halaqa.remove_review` | remove a passage from the reviews (`item`) |
+| `halaqa.review` | grade a recitation: `grade` (`good`, `hesitant`, `forgotten`), optional `item` (passage or hadith key; by default the most overdue review, then the next new passage) |
+| `halaqa.mark_memorized` | add surahs or hadiths already known: `surahs: [112, 113, 114]`, `hadiths: [1, 2]` |
+| `halaqa.remove_review` | remove a passage or a hadith from the reviews (`item`) |
 | `halaqa.play` | listen to a passage in a loop on a speaker: optional `item`, `media_player`, `reciter`, `repeat`, `play_mode` (`passage` or `verse`); defaults from the hifz settings |
 | `halaqa.stop` | stop the loop (optional `media_player`, otherwise every Halaqa loop) |
 
@@ -193,6 +195,68 @@ The card lists today's reviews and new passages. A review starts with the
 text hidden and only its first words as a cue; « Show the text » reveals it
 to check. A new passage is shown in full, with « Memorized » and « Hesitant ».
 
+## Step 3: hadith (An-Nawawi's 40 hadiths)
+
+Each hadith device learns **An-Nawawi's forty hadiths** (42 in fact: the title
+rounds the number) one by one, in order, then revises them with the same
+review engine (keys `hadith:nawawi40:<n>`).
+
+| Setting | Values |
+|---|---|
+| Translation language | `fr`, `en`, `id`, or `ar` (Arabic only) |
+| Days per hadith | 7 by default: a new hadith once a week; 0 to only revise. After a break, only one new hadith is offered at a time. |
+| Longest gap between two reviews | 60 days by default |
+| Hadiths already learned | added straight to the reviews, spread over the next days |
+
+### Texts: HadeethEnc, downloaded per language
+
+Texts, translations, explanations and benefits come from
+[HadeethEnc.com](https://hadeethenc.com) (Encyclopedia of Translated Prophetic
+Hadiths). Their terms allow offline storage and re-publication on condition
+that the texts are **not modified**, HadeethEnc.com is **named as the source**,
+and they stay free to read. So the integration ships **only the HadeethEnc ids**
+of the 42 hadiths (`data/nawawi40.json`): `hadith_library.py` downloads the
+hadiths when a hadith device is set up, only in the languages the learners
+use (each answer also carries the Arabic fields; `ar` alone uses the English
+download), stores the fields unchanged in `.storage/halaqa_hadith_nawawi40_<lang>`,
+and downloads them again once a month. Without network, the stored copy is
+used; a failed first download is shown in the card and retried at the next
+start or at midnight.
+
+HadeethEnc has no « Nawawi » category: the 42 ids were matched by hand
+(audit of December 2026), most of them in the 66510–66541 block, which holds
+Ibn Rajab's 50 hadiths.
+
+### Entities (per hadith device)
+
+| Entity | State |
+|---|---|
+| `sensor.hadith_<name>_hadith_to_learn` | number of today's new hadith (attributes `item`, `next_new`) |
+| `sensor.hadith_<name>_hadith_reviews_due` | reviews due (attribute `hadiths`) |
+| `sensor.hadith_<name>_hadiths_learned` | hadiths learned (attribute `hadiths`) |
+| `sensor.hadith_<name>_40_hadiths_learned` | % of the collection |
+| `sensor.hadith_<name>_next_hadith_review` | date of the next review |
+| `binary_sensor.hadith_<name>_today_s_hadiths_done` | on when today's hadith and reviews are done |
+
+`halaqa.review`, `halaqa.mark_memorized` (`hadiths`) and `halaqa.remove_review`
+take hadith keys. Without `item` nor `device_id`, `halaqa.review` grades the
+hifz, or the hadiths for a user who only follows them.
+
+### Hadith card
+
+```yaml
+type: custom:halaqa-hadith-card
+# all optional:
+learner: <hadith subentry id>  # default: the logged-in user
+language: fr                   # default: the learner's language (fr, en, id, ar)
+font_size: 24
+hide_text: true                # reviews start hidden: recite from memory
+```
+
+Today's new hadith and reviews, then the Arabic text with its translation,
+attribution and grade, and an « Explanation » section (explanation and
+benefits). « Read a hadith » opens any of the 42.
+
 ## Tajweed colours
 
 Colours come from a **theme** (rule → colour, or no colour), chosen per
@@ -222,6 +286,7 @@ sources (checked by SHA-256):
 | Tajweed annotations (18 rules) | [cpfair/quran-tajweed](https://github.com/cpfair/quran-tajweed), commit `496f71c` | CC BY 4.0 |
 | Pages, juz, surah names | Tanzil metadata (Madani mushaf, King Fahd Complex) | CC BY 3.0 |
 | Arabic font | [Amiri Quran](https://github.com/aliftype/amiri) | SIL OFL 1.1 |
+| Hadiths (step 3) | [HadeethEnc.com](https://hadeethenc.com), downloaded at run time, never bundled | free use, no modification, source named |
 
 The **text is never modified**: the card only wraps runs of it in coloured
 spans, and the Tanzil copyright block ships in the data file. The tajweed

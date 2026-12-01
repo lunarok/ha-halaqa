@@ -48,8 +48,11 @@ mark_memorized:
         device:
           integration: halaqa
     surahs:
-      required: true
       example: "[112, 113, 114]"
+      selector:
+        object:
+    hadiths:
+      example: "[1, 2, 3]"
       selector:
         object:
 remove_review:

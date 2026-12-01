@@ -1,7 +1,7 @@
 """Config flow for Halaqa.
 
 One Halaqa entry per Home Assistant instance. Each subentry follows one
-module (khatm today; hifz, hadith and fiqh later) for one Home Assistant user,
+module (khatm, hifz, hadith; fiqh later) for one Home Assistant user,
 with its own settings. Adding one starts with a menu: which module to add.
 """
 
@@ -36,6 +36,9 @@ from homeassistant.util import dt as dt_util
 from .const import (
     CONF_DAILY_AMOUNT,
     CONF_DAYS,
+    CONF_DAYS_PER_HADITH,
+    CONF_KNOWN_HADITHS,
+    CONF_LANGUAGE,
     CONF_DIRECTION,
     CONF_END_DATE,
     CONF_KNOWN_SURAHS,
@@ -58,6 +61,7 @@ from .const import (
     DEFAULT_NEW_PER_DAY,
     DEFAULT_VERSES_PER_PASSAGE,
     DOMAIN,
+    MODULE_HADITH,
     MODULE_HIFZ,
     MODULE_KHATM,
     MODULES,
@@ -72,6 +76,12 @@ from .const import (
     subentry_title,
 )
 from .audio import DEFAULT_REPEAT, DEFAULT_RECITER, MODE_PASSAGE, MODES, RECITERS
+from .hadith import (
+    DEFAULT_DAYS_PER_HADITH,
+    DEFAULT_MAX_INTERVAL as DEFAULT_HADITH_MAX_INTERVAL,
+    HADITH_COUNT,
+)
+from .hadith_library import DEFAULT_LANGUAGE, LANGUAGES as HADITH_LANGUAGES
 from .hifz import DIRECTION_REVERSE, DIRECTIONS, DEFAULT_SEGMENT, SEGMENTS
 from .source import BundledMadaniSource
 from .tajweed import BUILTIN_THEMES, DEFAULT_THEME
@@ -268,6 +278,40 @@ def _hifz_data(user_input: dict[str, Any]) -> dict[str, Any]:
     )
 
 
+def _hadith_schema(defaults: dict[str, Any]) -> dict:
+    return {
+        vol.Required(
+            CONF_LANGUAGE, default=defaults.get(CONF_LANGUAGE, DEFAULT_LANGUAGE)
+        ): SelectSelector(
+            SelectSelectorConfig(
+                options=list(HADITH_LANGUAGES),
+                translation_key=CONF_LANGUAGE,
+                mode=SelectSelectorMode.LIST,
+            )
+        ),
+        vol.Required(
+            CONF_DAYS_PER_HADITH,
+            default=defaults.get(CONF_DAYS_PER_HADITH, DEFAULT_DAYS_PER_HADITH),
+        ): NumberSelector(
+            NumberSelectorConfig(min=0, max=60, mode=NumberSelectorMode.BOX)
+        ),
+        vol.Required(
+            CONF_MAX_INTERVAL,
+            default=defaults.get(CONF_MAX_INTERVAL, DEFAULT_HADITH_MAX_INTERVAL),
+        ): NumberSelector(
+            NumberSelectorConfig(min=7, max=365, mode=NumberSelectorMode.BOX)
+        ),
+    }
+
+
+def _hadith_data(user_input: dict[str, Any]) -> dict[str, Any]:
+    return {
+        CONF_LANGUAGE: user_input[CONF_LANGUAGE],
+        CONF_DAYS_PER_HADITH: int(user_input[CONF_DAYS_PER_HADITH]),
+        CONF_MAX_INTERVAL: int(user_input[CONF_MAX_INTERVAL]),
+    }
+
+
 class LearnerSubentryFlow(ConfigSubentryFlow):
     """Add or change a module (khatm...) for a Home Assistant user."""
 
@@ -377,6 +421,47 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
         )
         return self.async_show_form(step_id="hifz", data_schema=schema)
 
+    async def async_step_hadith(
+        self, user_input: dict[str, Any] | None = None
+    ) -> SubentryFlowResult:
+        """Add the forty hadiths of An-Nawawi for a user."""
+        options = await self._user_options(MODULE_HADITH)
+        if not options:
+            return self.async_abort(reason="no_user_available_hadith")
+
+        if user_input is not None:
+            user_id = user_input[CONF_USER_ID]
+            label = next(o["label"] for o in options if o["value"] == user_id)
+            return self.async_create_entry(
+                title=subentry_title(MODULE_HADITH, label),
+                data={
+                    CONF_MODULE: MODULE_HADITH,
+                    CONF_USER_ID: user_id,
+                    **_hadith_data(user_input),
+                    CONF_KNOWN_HADITHS: [
+                        int(n) for n in user_input.get(CONF_KNOWN_HADITHS, [])
+                    ],
+                },
+                unique_id=f"{MODULE_HADITH}:{user_id}",
+            )
+
+        schema = vol.Schema(
+            {
+                vol.Required(CONF_USER_ID): SelectSelector(
+                    SelectSelectorConfig(options=options)
+                ),
+                **_hadith_schema({}),
+                vol.Optional(CONF_KNOWN_HADITHS, default=[]): SelectSelector(
+                    SelectSelectorConfig(
+                        options=[str(n) for n in range(1, HADITH_COUNT + 1)],
+                        multiple=True,
+                        mode=SelectSelectorMode.DROPDOWN,
+                    )
+                ),
+            }
+        )
+        return self.async_show_form(step_id="hadith", data_schema=schema)
+
     async def async_step_reconfigure(
         self, user_input: dict[str, Any] | None = None
     ) -> SubentryFlowResult:
@@ -384,6 +469,8 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
         subentry = self._get_reconfigure_subentry()
         if subentry_module(subentry.data) == MODULE_HIFZ:
             return await self.async_step_reconfigure_hifz(user_input)
+        if subentry_module(subentry.data) == MODULE_HADITH:
+            return await self.async_step_reconfigure_hadith(user_input)
         errors: dict[str, str] = {}
         if user_input is not None:
             data, errors = _validate_plan(user_input)
@@ -420,4 +507,24 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
         return self.async_show_form(
             step_id="reconfigure_hifz",
             data_schema=vol.Schema(_hifz_schema(dict(subentry.data))),
+        )
+
+    async def async_step_reconfigure_hadith(
+        self, user_input: dict[str, Any] | None = None
+    ) -> SubentryFlowResult:
+        """Change a hadith plan. Learned hadiths are kept as they are."""
+        subentry = self._get_reconfigure_subentry()
+        if user_input is not None:
+            return self.async_update_and_abort(
+                self._get_entry(),
+                subentry,
+                data={
+                    CONF_MODULE: MODULE_HADITH,
+                    CONF_USER_ID: subentry.data[CONF_USER_ID],
+                    **_hadith_data(user_input),
+                },
+            )
+        return self.async_show_form(
+            step_id="reconfigure_hadith",
+            data_schema=vol.Schema(_hadith_schema(dict(subentry.data))),
         )

@@ -52,7 +52,7 @@ async def test_add_learner(hass: HomeAssistant, hass_admin_user) -> None:
     )
     # First: which module (device) to add.
     assert result["type"] is FlowResultType.MENU
-    assert result["menu_options"] == ["khatm", "hifz"]
+    assert result["menu_options"] == ["khatm", "hifz", "hadith"]
     result = await hass.config_entries.subentries.async_configure(
         result["flow_id"], {"next_step_id": "khatm"}
     )
@@ -119,3 +119,51 @@ async def test_add_hifz(hass: HomeAssistant, hass_admin_user) -> None:
     assert sub.data["module"] == "hifz"
     assert sub.data["known_surahs"] == [114, 113]
     assert sub.data["verses_per_passage"] == 7
+
+
+async def test_add_hadith(hass: HomeAssistant, hass_admin_user) -> None:
+    """The 40 hadiths are added from the module menu, with hadiths already known."""
+    entry = MockConfigEntry(domain=DOMAIN, data={})
+    entry.add_to_hass(hass)
+    result = await hass.config_entries.subentries.async_init(
+        (entry.entry_id, SUBENTRY_LEARNER),
+        context={"source": config_entries.SOURCE_USER},
+    )
+    result = await hass.config_entries.subentries.async_configure(
+        result["flow_id"], {"next_step_id": "hadith"}
+    )
+    assert result["type"] is FlowResultType.FORM
+    assert result["step_id"] == "hadith"
+    result = await hass.config_entries.subentries.async_configure(
+        result["flow_id"],
+        {
+            CONF_USER_ID: hass_admin_user.id,
+            "language": "id",
+            "days_per_hadith": 3,
+            "max_interval": 45,
+            "known_hadiths": ["1", "2"],
+        },
+    )
+    assert result["type"] is FlowResultType.CREATE_ENTRY
+    sub = next(iter(entry.subentries.values()))
+    assert sub.unique_id == f"hadith:{hass_admin_user.id}"
+    assert sub.title == f"Hadith {hass_admin_user.name}"
+    assert sub.data == {
+        "module": "hadith",
+        CONF_USER_ID: hass_admin_user.id,
+        "language": "id",
+        "days_per_hadith": 3,
+        "max_interval": 45,
+        "known_hadiths": [1, 2],
+    }
+
+    # Only one hadith device per user
+    result = await hass.config_entries.subentries.async_init(
+        (entry.entry_id, SUBENTRY_LEARNER),
+        context={"source": config_entries.SOURCE_USER},
+    )
+    result = await hass.config_entries.subentries.async_configure(
+        result["flow_id"], {"next_step_id": "hadith"}
+    )
+    assert result["type"] is FlowResultType.ABORT
+    assert result["reason"] == "no_user_available_hadith"

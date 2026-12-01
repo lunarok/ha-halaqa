@@ -21,6 +21,9 @@ from .const import (
 )
 from .coordinator import HalaqaCoordinator
 from .frontend import async_register_frontend
+from .hadith_coordinator import HadithCoordinator
+from .hadith_library import async_get_library
+from .hadith_websocket import async_setup_hadith_websocket
 from .hifz_coordinator import HifzCoordinator
 from .hifz_websocket import async_setup_hifz_websocket
 from .services import async_setup_services
@@ -40,8 +43,9 @@ class HalaqaRuntimeData:
     store: HalaqaStore
     source: QuranDataSource
     coordinator: HalaqaCoordinator
-    # One coordinator per module: the khatm one above, then hifz
+    # One coordinator per module: the khatm one above, then hifz and hadith
     hifz: HifzCoordinator
+    hadith: HadithCoordinator
 
 
 type HalaqaConfigEntry = ConfigEntry[HalaqaRuntimeData]
@@ -52,6 +56,7 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
     async_setup_services(hass)
     async_setup_websocket(hass)
     async_setup_hifz_websocket(hass)
+    async_setup_hadith_websocket(hass)
     await async_register_frontend(hass)
     return True
 
@@ -68,11 +73,18 @@ async def async_setup_entry(hass: HomeAssistant, entry: HalaqaConfigEntry) -> bo
     hifz = HifzCoordinator(hass, entry, store, source)
     await hifz.async_import_known_surahs()
     await hifz.async_config_entry_first_refresh()
-    entry.runtime_data = HalaqaRuntimeData(store, source, coordinator, hifz)
+    hadith = HadithCoordinator(hass, entry, store, await async_get_library(hass))
+    hadith.import_known_hadiths()
+    await hadith.async_config_entry_first_refresh()
+    # Texts are downloaded in the background, only in the learners' languages
+    hadith.async_download_texts()
+    entry.runtime_data = HalaqaRuntimeData(store, source, coordinator, hifz, hadith)
 
     async def _midnight(_now) -> None:
         await coordinator.async_refresh()
         await hifz.async_refresh()
+        await hadith.async_refresh()
+        hadith.async_download_texts()  # a new download once a month
 
     entry.async_on_unload(
         async_track_time_change(hass, _midnight, hour=0, minute=0, second=5)
