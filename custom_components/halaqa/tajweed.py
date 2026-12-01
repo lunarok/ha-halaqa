@@ -50,6 +50,11 @@ class TajweedTheme:
     draft: bool = False
     source: str = ""
     legend: Mapping[str, str] = field(default_factory=dict)
+    # Page background and normal text colour the theme was designed for.
+    # When set, the card uses them instead of the Home Assistant theme, so
+    # light colours (e.g. white) stay readable.
+    background: str | None = None
+    text_color: str | None = None
 
     def color(self, rule: str) -> str | None:
         """Return the colour of a rule, None if the rule is not coloured."""
@@ -63,6 +68,8 @@ class TajweedTheme:
             "draft": self.draft,
             "source": self.source,
             "legend": dict(self.legend),
+            "background": self.background,
+            "text_color": self.text_color,
         }
 
 
@@ -99,24 +106,50 @@ THEME_QURAN_COM = _theme(
     source="Quran.com / Quranic Universal Library",
 )
 
-# DRAFT: colour groups commonly found in Indonesian tajweed mushafs, as
-# described by github.com/ngekoding/quran-id (generator/tajweed-note.md).
-# Only the groups come from there; the exact shades and the madd colours
-# must be checked against a printed mushaf legend.
+# DRAFT: Indonesian tajweed colours, sampled from the legend of an
+# Indonesian Quran app (screenshot provided by the user). Open points:
+# - "Madd 4-5 Harakat" is white: the mushaf page is cream / light brown, so the
+#   theme carries its own background (estimated from the dimmed screenshot).
+# - The legend has no entry for ghunnah, idgham mimi (idgham_shafawi) or
+#   ikhfa syafawi: they are not coloured.
+# - Madd thabi'i (madda_normal) is not in the legend: not coloured.
+INDONESIA_GREEN_IKHFA = "#00BA4F"
+INDONESIA_PINK_GHUNNAH = "#FE5F95"
+INDONESIA_WHITE = "#FFFFFF"
+INDONESIA_GREY_SILENT = (
+    "#B4B4B4"  # letters not read (hamzat wasl, silent, lam syamsiyah)
+)
 THEME_INDONESIA_DRAFT = _theme(
     "indonesia",
     {
-        "idgham_wo_ghunnah": "#E53935",  # red: idgham bilaghunnah
-        "idgham_ghunnah": "#EC407A",  # pink: idgham bighunnah
-        "idgham_shafawi": "#EC407A",  # pink: idgham mimi
-        "ghunnah": "#EC407A",  # pink: ghunnah
-        "ikhafa": "#43A047",  # green: ikhfa
-        "ikhafa_shafawi": "#43A047",  # green: ikhfa syafawi
-        "iqlab": "#1E88E5",  # blue: iqlab
-        "qalaqah": "#8E24AA",  # purple: qalqalah
+        "madda_permissible": "#00A64F",  # Madd 2-4-6 Harakat
+        "madda_obligatory": INDONESIA_WHITE,  # Madd 4-5 Harakat
+        "madda_necessary": "#FE5FBC",  # Madd 6 Harakat
+        "idgham_ghunnah": INDONESIA_PINK_GHUNNAH,  # Idgam Bigunnah
+        "idgham_wo_ghunnah": "#EB1C22",  # Idgam Bilagunnah
+        "ikhafa": INDONESIA_GREEN_IKHFA,  # Ikhfa
+        "iqlab": "#00ADFD",  # Iqlab
+        "qalaqah": "#0060FC",  # Qalqalah
+        # Letters not read: light grey
+        "ham_wasl": INDONESIA_GREY_SILENT,
+        "slnt": INDONESIA_GREY_SILENT,
+        "laam_shamsiyah": INDONESIA_GREY_SILENT,
     },
     draft=True,
-    source="Draft from github.com/ngekoding/quran-id, to check against a mushaf",
+    source="Indonesian Quran app legend (screenshot)",
+    legend={
+        "#00A64F": "Madd 2-4-6 Harakat",
+        "#FE5FBC": "Madd 6 Harakat",
+        INDONESIA_PINK_GHUNNAH: "Idgam Bigunnah",
+        "#EB1C22": "Idgam Bilagunnah",
+        INDONESIA_GREEN_IKHFA: "Ikhfa",
+        "#00ADFD": "Iqlab",
+        "#0060FC": "Qalqalah",
+        INDONESIA_GREY_SILENT: "Huruf tidak dibaca",
+        INDONESIA_WHITE: "Madd 4-5 Harakat",
+    },
+    background="#FDEFD2",
+    text_color="#1A1A1A",
 )
 
 # DRAFT: Qaida Nuraniyah / madrasa mushaf legend (8 colours, Dar al-Maarifa
