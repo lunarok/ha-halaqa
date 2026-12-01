@@ -15,6 +15,7 @@ from .const import DOMAIN, UNIT_JUZ
 from .coordinator import HalaqaCoordinator, LearnerStatus
 from .source import Verse
 from .tajweed import BUILTIN_THEMES, get_theme, segments
+from .translation import KEY_PATTERN, get_manager
 
 # Surahs whose first verse does not open with the basmala in the Tanzil text.
 NO_BASMALA = (1, 9)
@@ -27,6 +28,7 @@ def async_setup_websocket(hass: HomeAssistant) -> None:
     websocket_api.async_register_command(hass, ws_learners)
     websocket_api.async_register_command(hass, ws_page)
     websocket_api.async_register_command(hass, ws_index)
+    websocket_api.async_register_command(hass, ws_translations)
 
 
 def _coordinator(hass: HomeAssistant) -> HalaqaCoordinator | None:
@@ -177,6 +179,7 @@ async def ws_index(
         vol.Optional("page"): vol.All(int, vol.Range(min=1, max=604)),
         vol.Optional("subentry_id"): str,
         vol.Optional("theme"): vol.In(list(BUILTIN_THEMES)),
+        vol.Optional("translation"): vol.All(str, vol.Match(KEY_PATTERN)),
     }
 )
 @websocket_api.async_response
@@ -209,9 +212,16 @@ async def ws_page(
     on_page = sorted({v.surah for v in verses})
     theme = get_theme(msg.get("theme") or (status.tajweed_theme if status else None))
 
+    translation = (
+        await async_translation_payload(hass, msg["translation"], verses)
+        if msg.get("translation")
+        else None
+    )
+
     connection.send_result(
         msg["id"],
         {
+            "translation": translation,
             "page": page,
             "page_count": page_count,
             "juz": verses[0].juz,
@@ -230,4 +240,44 @@ async def ws_page(
             "learner": _learner_info(hass, coordinator, status) if status else None,
             "attribution": source.attribution,
         },
+    )
+
+
+async def async_translation_payload(
+    hass: HomeAssistant, key: str, verses: list[Verse]
+) -> dict[str, Any]:
+    """Return the translation of some verses, or its download state.
+
+    The first request for a translation starts its download in the
+    background; the card asks again until the state is ``ready``.
+    """
+    manager = get_manager(hass)
+    manager.async_ensure(key)
+    translation = await manager.async_get(key)
+    status = manager.status(key)
+    if translation is None:
+        return {"key": key, **status}
+    return {
+        "key": key,
+        **status,
+        "state": "ready",
+        "info": translation.info.as_dict(),
+        # One [text, footnotes] per verse of the page, verbatim
+        "verses": [
+            list(translation.verse(v.surah, v.ayah) or ("", "")) for v in verses
+        ],
+    }
+
+
+@websocket_api.websocket_command({vol.Required("type"): "halaqa/translations"})
+@websocket_api.async_response
+async def ws_translations(
+    hass: HomeAssistant, connection: websocket_api.ActiveConnection, msg: dict
+) -> None:
+    """List the translations the card can show (QuranEnc, fr/en/id)."""
+    manager = get_manager(hass)
+    infos = await manager.async_list()
+    connection.send_result(
+        msg["id"],
+        {"translations": [{**i.as_dict(), **manager.status(i.key)} for i in infos]},
     )
