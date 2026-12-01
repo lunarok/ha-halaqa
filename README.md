@@ -3,8 +3,8 @@
 Home Assistant integration to **read, memorize and review** the Quran, hadith
 and fiqh at home. Display name « Halaqa », domain `halaqa`.
 
-> Status: step 1 in progress (khatm planning). The Lovelace card, the Quran
-> text and tajweed rendering come in the next pull requests.
+> Status: step 1 (khatm planning and reading card) usable. Translation, audio
+> and steps 2 to 4 come in the next pull requests.
 
 ## Step 1: khatm (complete reading)
 
@@ -36,11 +36,40 @@ Progress is stored in `.storage/halaqa`, keyed by Home Assistant user, so it
 survives removing and re-adding a learner. The same file is ready for the
 spaced-repetition engine shared by hifz, hadith and fiqh (steps 2 to 4).
 
+## Reading card
+
+The integration serves and loads its own Lovelace card: no resource to add by
+hand. Add a card of type **Halaqa** (`custom:halaqa-card`) to a dashboard.
+
+```yaml
+type: custom:halaqa-card
+# all optional:
+learner: <learner id>   # default: the logged-in user (pick it in the editor)
+theme: nuraniyah        # default: the learner's tajweed theme
+font_size: 28           # Arabic text size in px
+show_legend: true
+```
+
+The card shows a page of the Madani mushaf (604 pages), opening on the
+learner's next page, with:
+
+- the Uthmani text coloured with the learner's tajweed theme (the theme's own
+  page background when it has one), surah headings and the basmala as in the
+  printed mushaf, and verse numbers;
+- a legend of the rules found on the page, grouped by colour, in the user's
+  language (fr, en, ar, id);
+- today's portion and progress, and a **mark as read** button that records the
+  reading up to the page shown (`halaqa.mark_read` with `to_page`) and turns
+  to the next page of the portion; pages already read show « already read »;
+- page navigation and a « my page » shortcut, and the sources.
+
+A card pinned to a learner (for example on a shared tablet) records the
+reading for that learner; otherwise for the logged-in user.
+
 ## Tajweed colours
 
-Tajweed colouring will use the Quran.com `text_uthmani_tajweed` markup, left
-untouched. Colours come from a **theme** (rule → colour, or no colour), chosen
-per learner. Built-in themes: `quran_com`, `nuraniyah` (draft, from the Qaida
+Colours come from a **theme** (rule → colour, or no colour), chosen per
+learner. Built-in themes: `quran_com`, `nuraniyah` (draft, from the Qaida
 Nuraniyah legend) and `indonesia` (draft). Draft themes must be checked
 against the printed mushaf. Rules of a legend that have no class in the data
 (for example tafkhim) are not coloured.
@@ -55,9 +84,30 @@ teacher should compare a few pages with the printed mushaf.
 ## Data sources
 
 All Quran data goes through a `QuranDataSource` interface
-(`custom_components/halaqa/source/`). Step 1 only uses the bundled Madani page
-and juz layout (structural data, no text). Text, translations and audio
-sources, with their licences and attributions, will be documented here.
+(`custom_components/halaqa/source/`). It is **bundled** with the integration
+(`data/quran.json.gz`, about 480 KB), so Home Assistant never needs the network
+to show the Quran. `scripts/build_quran_data.py` rebuilds it from pinned
+sources (checked by SHA-256):
+
+| Data | Source | Licence |
+|---|---|---|
+| Quran text (Uthmani) | [Tanzil.net](https://tanzil.net) Uthmani text, 2010-2017 revision | CC BY 3.0, verbatim copies only |
+| Tajweed annotations (18 rules) | [cpfair/quran-tajweed](https://github.com/cpfair/quran-tajweed), commit `496f71c` | CC BY 4.0 |
+| Pages, juz, surah names | Tanzil metadata (Madani mushaf, King Fahd Complex) | CC BY 3.0 |
+| Arabic font | [Amiri Quran](https://github.com/aliftype/amiri) | SIL OFL 1.1 |
+
+The **text is never modified**: the card only wraps runs of it in coloured
+spans, and the Tanzil copyright block ships in the data file. The tajweed
+annotations point at character offsets of the 2010-2017 Tanzil revision;
+tanzil.net now serves a newer one, so the build script takes that revision
+from the `quran-promise` npm package and refuses to write anything unless all
+15,985 hamzat al-wasl and lam shamsiyyah anchors land on the right letter.
+This revision has **no waqf (pause) signs** yet.
+
+Mushaf rules are named in Halaqa's own vocabulary (Quran.com classes plus
+`madda_munfasil`, which the annotations keep apart from muttasil). Juz 7 and 11
+start in the middle of pages 121 and 201: the khatm counts them from the next
+page.
 
 ## Icon
 
@@ -76,7 +126,12 @@ needed. The SVG sources and the script that writes them are in
 ```bash
 pip install -r requirements_test.txt
 pytest
+
+# card (TypeScript + Lit + esbuild) -> custom_components/halaqa/www/halaqa-card.js
+cd card && npm ci && npm run build
 ```
+
+The built card is committed, so HACS users get it without Node.
 
 ## License
 

@@ -10,9 +10,11 @@ from typing import Protocol
 class Verse:
     """One verse, as stored locally once downloaded.
 
-    ``text_tajweed`` keeps the provider markup untouched (for Quran.com,
-    ``<tajweed class=...>`` tags): the Quranic text is never modified, colours
-    are applied by the card from the selected tajweed theme.
+    ``text_uthmani`` is the verbatim source text (Tanzil puts the basmala at
+    the start of the first verse of each surah but Al-Fatiha and At-Tawba).
+    ``tajweed`` holds (rule, start, end) annotations over that text: the
+    Quranic text is never modified, colours are applied by the card from the
+    selected tajweed theme.
     """
 
     surah: int
@@ -20,7 +22,7 @@ class Verse:
     page: int
     juz: int
     text_uthmani: str
-    text_tajweed: str | None = None
+    tajweed: tuple[tuple[str, int, int], ...] = ()
     translation: str | None = None
 
     @property
@@ -51,8 +53,18 @@ class MushafLayout(Protocol):
         """Return the units this layout can split the mushaf into."""
 
 
+@dataclass(frozen=True, slots=True)
+class Chapter:
+    """A surah."""
+
+    number: int
+    ayahs: int
+    name_ar: str
+    name: str
+
+
 class QuranDataSource(Protocol):
-    """A provider of Quran data. Only the layout is needed for step 1."""
+    """A provider of Quran data."""
 
     @property
     def id(self) -> str:
@@ -67,4 +79,7 @@ class QuranDataSource(Protocol):
         """Return the mushaf layout used for pagination."""
 
     async def async_get_page(self, page: int) -> list[Verse]:
-        """Return the verses of a page (text download comes in a later PR)."""
+        """Return the verses of a page, in order."""
+
+    async def async_get_chapters(self) -> list[Chapter]:
+        """Return the 114 surahs."""

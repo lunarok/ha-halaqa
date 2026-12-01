@@ -1,14 +1,25 @@
-"""Bundled, offline layout of the 604-page Madani mushaf.
+"""Bundled, offline Quran data: Madani layout, Tanzil text, cpfair tajweed.
 
-This only contains structural facts (page count, first page of each juz),
-no Quranic text, so it has no licensing constraint. Text, tajweed markup and
-translations will come from a downloadable source behind the same protocol.
+``data/quran.json.gz`` is built once by ``scripts/build_quran_data.py`` from
+pinned sources (Tanzil Uthmani text, CC BY 3.0; cpfair/quran-tajweed
+annotations, CC BY 4.0) and shipped with the integration, so Home Assistant
+never needs the network to show the Quran. It is loaded lazily, in an
+executor, the first time a page is asked for.
 """
 
 from __future__ import annotations
 
+import asyncio
+import bisect
+import gzip
+import json
+from pathlib import Path
+from typing import Any
+
 from ..const import UNIT_JUZ, UNIT_PAGE
-from .base import Verse
+from .base import Chapter, Verse
+
+DATA_FILE = Path(__file__).parent.parent / "data" / "quran.json.gz"
 
 MADANI_PAGE_COUNT = 604
 
@@ -36,21 +47,92 @@ class MadaniLayout:
         raise ValueError(f"Unsupported unit for {self.name}: {unit}")
 
 
+def juz_of_page(page: int) -> int:
+    """Return the juz a Madani page belongs to (the juz it starts in)."""
+    return bisect.bisect_right(MADANI_JUZ_START_PAGES, page)
+
+
+class _QuranData:
+    """The decoded data file, indexed by page."""
+
+    def __init__(self, raw: dict[str, Any]) -> None:
+        rules: list[str] = raw["rules"]
+        self.text_notice: str = raw["text_notice"]
+        self.tajweed_source: str = raw["tajweed_source"]
+        self.chapters = [
+            Chapter(c["number"], c["ayahs"], c["name_ar"], c["name"])
+            for c in raw["chapters"]
+        ]
+        keys = [(c.number, a) for c in self.chapters for a in range(1, c.ayahs + 1)]
+        index = {key: i for i, key in enumerate(keys)}
+        starts = [index[(s, a)] for s, a in raw["page_starts"]] + [len(keys)]
+        self.pages: list[list[Verse]] = []
+        for page in range(1, MADANI_PAGE_COUNT + 1):
+            verses = []
+            for i in range(starts[page - 1], starts[page]):
+                text, flat = raw["verses"][i]
+                surah, ayah = keys[i]
+                verses.append(
+                    Verse(
+                        surah=surah,
+                        ayah=ayah,
+                        page=page,
+                        juz=juz_of_page(page),
+                        text_uthmani=text,
+                        tajweed=tuple(
+                            (rules[flat[j]], flat[j + 1], flat[j + 2])
+                            for j in range(0, len(flat), 3)
+                        ),
+                    )
+                )
+            self.pages.append(verses)
+
+
+def _load(path: Path) -> _QuranData:
+    with gzip.open(path, "rt", encoding="utf-8") as fh:
+        return _QuranData(json.load(fh))
+
+
 class BundledMadaniSource:
-    """Offline source: Madani layout only, no text yet."""
+    """Offline source: Madani layout, Tanzil Uthmani text, cpfair tajweed."""
 
     id = "bundled_madani"
-    attribution = "Madani mushaf pagination (King Fahd Glorious Quran Printing Complex)"
+    attribution = (
+        "Quran text: Tanzil.net (https://tanzil.net), Uthmani text, CC BY 3.0. "
+        "Tajweed: cpfair/quran-tajweed (https://github.com/cpfair/quran-tajweed), "
+        "CC BY 4.0. Pagination: Madani mushaf (King Fahd Glorious Quran "
+        "Printing Complex)."
+    )
 
-    def __init__(self) -> None:
+    def __init__(self, data_file: Path = DATA_FILE) -> None:
         """Initialize the source."""
         self._layout = MadaniLayout()
+        self._data_file = data_file
+        self._data: _QuranData | None = None
+        self._lock = asyncio.Lock()
 
     @property
     def layout(self) -> MadaniLayout:
         """Return the layout."""
         return self._layout
 
+    async def _async_data(self) -> _QuranData:
+        async with self._lock:
+            if self._data is None:
+                loop = asyncio.get_running_loop()
+                self._data = await loop.run_in_executor(None, _load, self._data_file)
+            return self._data
+
     async def async_get_page(self, page: int) -> list[Verse]:
-        """Text is not bundled: a downloadable source will provide it."""
-        raise NotImplementedError("Quran text is provided by a downloadable source")
+        """Return the verses of a page."""
+        if not 1 <= page <= MADANI_PAGE_COUNT:
+            raise ValueError(f"No page {page} in the Madani mushaf")
+        return (await self._async_data()).pages[page - 1]
+
+    async def async_get_chapters(self) -> list[Chapter]:
+        """Return the 114 surahs."""
+        return (await self._async_data()).chapters
+
+    async def async_get_text_notice(self) -> str:
+        """Return the Tanzil copyright block, shown in the card's about box."""
+        return (await self._async_data()).text_notice

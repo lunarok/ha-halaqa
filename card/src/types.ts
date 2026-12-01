@@ -1,0 +1,81 @@
+/** Shapes returned by the Halaqa WebSocket API (custom_components/halaqa/websocket.py). */
+
+export type Run = [text: string, rule: string | null];
+
+export interface PageVerse {
+  surah: number;
+  ayah: number;
+  basmala: Run[] | null;
+  segments: Run[];
+}
+
+export interface Chapter {
+  number: number;
+  name_ar: string;
+  name: string;
+  ayahs: number;
+}
+
+export interface Theme {
+  id: string;
+  colors: Record<string, string | null>;
+  draft: boolean;
+  source: string;
+  legend: Record<string, string>;
+  background: string | null;
+  text_color: string | null;
+}
+
+export interface Khatm {
+  position: number;
+  next_page: number | null;
+  portion_from_page: number | null;
+  portion_to_page: number | null;
+  done_today: boolean;
+  progress: number;
+  finished: string | null;
+}
+
+export interface Learner {
+  subentry_id: string;
+  name: string;
+  user_id: string;
+  device_id: string | null;
+  progress_entity_id: string | null;
+  tajweed_theme: string;
+  khatm: Khatm | null;
+  is_current_user?: boolean;
+}
+
+export interface PageResult {
+  page: number;
+  page_count: number;
+  juz: number;
+  chapters: Chapter[];
+  verses: PageVerse[];
+  theme: Theme;
+  learner: Learner | null;
+  attribution: string;
+}
+
+export interface HalaqaCardConfig {
+  type: string;
+  learner?: string;
+  theme?: string;
+  font_size?: number;
+  show_legend?: boolean;
+}
+
+/** The parts of the Home Assistant frontend object the card uses. */
+export interface HomeAssistant {
+  language: string;
+  locale?: { language: string };
+  states: Record<string, { state: string; last_updated: string }>;
+  user?: { id: string; name: string };
+  callWS<T>(msg: Record<string, unknown>): Promise<T>;
+  callService(
+    domain: string,
+    service: string,
+    data?: Record<string, unknown>,
+  ): Promise<unknown>;
+}
