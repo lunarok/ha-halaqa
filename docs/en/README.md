@@ -1,0 +1,358 @@
+# Halaqa: user guide
+
+🌐 [Français](../fr/README.md) · **English** · [Bahasa Indonesia](../id/README.md) · [العربية](../ar/README.md)
+
+Halaqa (حلقة, « study circle ») is a Home Assistant integration to **read,
+memorize and review the Quran** at home, everyone at their own pace.
+
+- [1. Installation](#1-installation)
+- [2. Add one device per person and per module](#2-add-one-device-per-person-and-per-module)
+- [3. Khatm: reading the whole Quran](#3-khatm-reading-the-whole-quran)
+- [4. Hifz: memorizing and reviewing](#4-hifz-memorizing-and-reviewing)
+- [5. Looped listening](#5-looped-listening)
+- [6. Tajweed colours](#6-tajweed-colours)
+- [7. Translation of the meanings](#7-translation-of-the-meanings)
+- [8. Automation examples](#8-automation-examples)
+- [9. FAQ](#9-faq)
+
+---
+
+## 1. Installation
+
+Halaqa needs **Home Assistant 2026.11** or later.
+
+1. Open **HACS** → ⋮ menu → **Custom repositories**.
+2. Add `https://github.com/lunarok/ha-halaqa` with the type **Integration**.
+3. Search for **Halaqa**, click **Download**, then **restart Home Assistant**.
+4. **Settings → Devices & services → Add integration → Halaqa**.
+
+Halaqa is installed once. The Quran text ships with the integration, so it
+shows without internet. The Lovelace cards load by themselves: **no resource
+to add by hand**.
+
+## 2. Add one device per person and per module
+
+All progress is **personal**: each Home Assistant user has their own. On the
+integration page, click **Add a device**, then choose:
+
+1. the **module**:
+   - **Khatm**: complete reading of the Quran;
+   - **Hifz**: memorizing the Quran;
+   - (hadith and fiqh will join this list);
+2. the Home Assistant **user**;
+3. the module's settings (see below).
+
+Each device groups the entities of one module for one person, for example
+« Khatm Aisha » or « Hifz Yusuf ». Change the settings later with **⋮ →
+Reconfigure** on the device. Progress is kept, even if the device is removed
+and added again.
+
+> 💡 Entity IDs depend on the device name and on the Home Assistant language
+> when they were created (for example `sensor.khatm_aisha_today_s_portion`).
+> Look them up on the device page before using them in an automation.
+
+## 3. Khatm: reading the whole Quran
+
+### Settings
+
+| Setting | Choices |
+|---|---|
+| Unit | **Page** (Madani mushaf, 604 pages) or **Juz** (each portion ends at the end of a juz) |
+| Plan | **In N days** (e.g. 30 days), **By a date** (e.g. the end of Ramadan) or **Fixed amount per day** |
+| Tajweed colours | colour theme of the card, see [§ 6](#6-tajweed-colours) |
+
+### Entities
+
+| Entity | Purpose |
+|---|---|
+| Today's portion | pages to read today |
+| Today's portion read | `on` once today's portion is read |
+| Khatm progress | in % |
+| Next page | where to resume |
+| Target / projected end date | from the plan / from the actual pace |
+| Ahead or behind | in pages (negative = behind) |
+| Completed khatms | counter |
+| **Mark as read** button | finishes today's portion |
+
+### « Halaqa Khatm » card
+
+Edit a dashboard → **Add card** → **By card** tab → **Halaqa Khatm**. The
+card shows a page of the mushaf, opened on your next page, with:
+
+- the text coloured with your tajweed theme, and its legend;
+- surah, juz and page menus to move around;
+- today's portion and the **Mark as read** button, which records the reading
+  up to the page shown and turns the page;
+- « My page » to go back to where you are.
+
+In YAML (everything is optional):
+
+```yaml
+type: custom:halaqa-khatm-card
+learner: <learner id>      # default: the logged-in user
+theme: nuraniyah           # default: the learner's theme
+font_size: 28              # Arabic text size (px)
+height: 700                # page height (px)
+show_legend: true
+translation: english_saheeh # translation under each verse, see § 7
+```
+
+On a shared tablet, pick the **learner** in the card editor: the reading is
+recorded for them whoever is logged in.
+
+### Actions
+
+| Action | Effect |
+|---|---|
+| `halaqa.mark_read` | no option: finishes today's portion; `pages: 2` adds 2 pages (negative to correct); `to_page: 250` sets the last page read |
+| `halaqa.start_khatm` | starts again from page 1 (the current khatm is dropped) |
+
+Both accept `device_id` (the khatm device). Without it they act on the user
+who runs them: in an automation, **always set `device_id`**.
+
+## 4. Hifz: memorizing and reviewing
+
+Hifz teaches the Quran **passage by passage** and reviews what is already
+known with **spaced repetition**: a passage known well comes back later and
+later, a forgotten one comes back the next day.
+
+### Settings
+
+| Setting | Choices |
+|---|---|
+| Passage size | **Beginner: a few verses** (5 by default), **a page** or **a whole surah** |
+| Order | from An-Nas back to Al-Baqara (juz 'Amma first) or from Al-Fatiha to An-Nas |
+| New passages per day | `0` to only review |
+| Longest gap between two reviews | 30 days by default |
+| Surahs already memorized | added to the reviews, spread over two weeks |
+| Reciter, speaker, repetitions, repeat | for [looped listening](#5-looped-listening) |
+
+Changing the passage size or the order **loses nothing**: what is memorized
+stays in the reviews.
+
+### Grading a recitation
+
+After each recitation the learner (or the teacher) grades it:
+
+- **Known well**: next review in 1 day, then 3, then the gap grows (about
+  × 2.5);
+- **Hesitant**: the gap grows only a little;
+- **Forgotten**: back tomorrow.
+
+### Entities
+
+| Entity | Purpose |
+|---|---|
+| New passages today | how many are left (attribute `passages`) |
+| Reviews due | how many, most overdue first (attribute `passages`) |
+| Memorized surahs | count |
+| Quran memorized | % of the verses |
+| Next review | date |
+| Today's hifz done | `on` once everything is done for today |
+
+### « Halaqa Hifz » card
+
+It lists today's reviews and new passages:
+
+- a **review** starts with the text hidden and only its first words as a cue:
+  recite from memory, then **Show the text** to check, and grade **Known
+  well**, **Hesitant** or **Forgotten**;
+- a **new passage** is shown in full, with **Memorized** and **Hesitant**;
+- **▶ Listen** plays the passage in a loop on the speaker (see § 5).
+
+```yaml
+type: custom:halaqa-hifz-card
+learner: <hifz id>                     # default: the logged-in user
+theme: nuraniyah
+font_size: 28
+hide_text: true                        # review from memory
+translation: english_saheeh            # translation under the passage
+media_player: media_player.living_room # speaker for « Listen »
+```
+
+### Actions
+
+| Action | Effect |
+|---|---|
+| `halaqa.review` | grades a recitation: `grade` = `good`, `hesitant` or `forgotten`; optional `item` (default: the most overdue review, then the next new passage) |
+| `halaqa.mark_memorized` | adds surahs already known: `surahs: [112, 113, 114]` |
+| `halaqa.remove_review` | removes a passage from the reviews (`item`) |
+| `halaqa.play` / `halaqa.stop` | looped listening, see § 5 |
+
+A passage is named by a key, for example `quran:surah:67` (whole surah) or
+`quran:range:67:1-67:5` (verses 1 to 5 of surah 67). The keys are in the
+`passages` attribute of the sensors.
+
+## 5. Looped listening
+
+Listening again and again is the best help to memorize. Halaqa recites a
+passage **in a loop on a speaker** of the house (Sonos, Google Cast, Music
+Assistant… any Home Assistant speaker), with the verse by verse audio of
+[EveryAyah.com](https://everyayah.com).
+
+### Setting it up
+
+1. On the **Hifz** device: **⋮ → Reconfigure**, then set:
+   - **Reciter**: Al-Husary by default; Al-Husary *muʿallim* and Al-Minshawi
+     *teaching* recite slowly, for learning;
+   - **Speaker**: the default speaker;
+   - **Repetitions**: how many times (3 by default);
+   - **Repeat**: **the whole passage** (1-2-3-4-5, 1-2-3-4-5…) or **each
+     verse** (1-1-1, 2-2-2…), better for a start.
+2. In the **Halaqa Hifz** card, press **▶ Listen** under a passage.
+   **■ Stop** ends it.
+
+Or with an action, for example from a script or a button:
+
+```yaml
+action: halaqa.play
+data:
+  device_id: <hifz device>                # optional outside automations
+  item: quran:range:67:1-67:5             # optional: most overdue review, then next new passage
+  media_player: media_player.living_room  # optional: the hifz speaker
+  reciter: Husary_Muallim_128kbps         # optional
+  repeat: 5                               # optional
+  play_mode: verse                        # passage or verse
+```
+
+```yaml
+action: halaqa.stop
+data:
+  media_player: media_player.living_room  # empty: every Halaqa loop
+```
+
+### Good to know
+
+- The basmala comes before verse 1 of each surah (but Al-Fatiha and
+  At-Tawba).
+- The loop stops when the speaker is paused, on `halaqa.stop`, or when
+  another loop starts on the same speaker.
+- The speaker fetches the files itself: it needs internet access.
+- The speaker must go through `playing` then `idle` between two verses; most
+  do. If the loop stops after the first verse, try another speaker and
+  [report it](https://github.com/lunarok/ha-halaqa/issues).
+
+To start listening every morning, see
+[§ 8](#listen-to-todays-passage-after-fajr).
+
+## 6. Tajweed colours
+
+Each learner picks a colour **theme** (a card can override it):
+
+| Theme | Origin |
+|---|---|
+| `quran_com` | the colours of Quran.com |
+| `nuraniyah` | the Qaida Nuraniyah legend, with the tafkhim of the emphatic letters |
+| `indonesia` | the legend of an Indonesian mushaf (cream page, madd 4-5 in white) |
+
+The card's legend lists the coloured rules in the language of Home Assistant.
+
+> ⚠️ **The colouring is generated by software.** Before any use in teaching,
+> a teacher should compare a few pages with the printed mushaf.
+
+## 7. Translation of the meanings
+
+In the editor of the Khatm and Hifz cards, pick a **translation** to show it
+under each verse, with its notes. Translations come from
+[QuranEnc.com](https://quranenc.com) (French, English, Indonesian…). It is
+downloaded the first time (a few seconds), kept in Home Assistant, then
+checked every week. Without internet the stored copy keeps working.
+
+## 8. Automation examples
+
+Replace the IDs with yours (device page). The Fajr examples use the
+[Muslim Calendar](https://github.com/lunarok/muslim_calendar) integration.
+
+### Evening reminder if the portion is not read
+
+```yaml
+alias: "Halaqa: reading reminder"
+triggers:
+  - trigger: time
+    at: "20:30:00"
+conditions:
+  - condition: state
+    entity_id: binary_sensor.khatm_aisha_today_s_portion_read
+    state: "off"
+actions:
+  - action: notify.mobile_app_aisha_phone
+    data:
+      message: >-
+        Today's portion: {{ states('sensor.khatm_aisha_today_s_portion') }}
+```
+
+### Listen to today's passage after Fajr
+
+```yaml
+alias: "Halaqa: listening after Fajr"
+triggers:
+  - trigger: time
+    at: sensor.muslim_calendar_fajr
+    offset: "00:20:00"
+actions:
+  - action: halaqa.play
+    data:
+      device_id: <hifz device>
+      media_player: media_player.bedroom
+      repeat: 5
+      play_mode: verse
+```
+
+Without `item`, Halaqa takes the most overdue review, then the next new
+passage.
+
+### One khatm after another
+
+A finished khatm stays finished until a new one starts. To start again
+automatically:
+
+```yaml
+alias: "Halaqa: new khatm"
+triggers:
+  - trigger: state
+    entity_id: sensor.khatm_aisha_completed_khatms
+conditions:
+  - "{{ trigger.to_state.state | int(0) > trigger.from_state.state | int(0) }}"
+actions:
+  - action: halaqa.start_khatm
+    data:
+      device_id: <khatm device>
+```
+
+### Mark the portion read with a physical button
+
+```yaml
+alias: "Halaqa: living room button"
+triggers:
+  - trigger: state
+    entity_id: event.living_room_button
+actions:
+  - action: halaqa.mark_read
+    data:
+      device_id: <khatm device>
+```
+
+## 9. FAQ
+
+**The card says « You are not a Halaqa learner yet ».**
+Add a device of that module for this user (§ 2), or pick a learner in the
+card editor.
+
+**An action fails with « No Halaqa learner is linked to this user ».**
+In an automation the action has no user: add `device_id`.
+
+**I cannot find the card.**
+It is in the **By card** tab of the picker. Clear the browser cache after an
+update.
+
+**Hizb is not offered as a unit.**
+Hizb do not always start at the top of a page; they will come with the full
+mushaf metadata.
+
+**Where is my data?**
+In Home Assistant's `.storage/halaqa`, per user: it is part of the backups.
+
+---
+
+Data sources and licences: see the [README](../../README.md#data-sources).
+A problem, an idea? [Open an issue](https://github.com/lunarok/ha-halaqa/issues).

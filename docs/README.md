@@ -1,0 +1,15 @@
+# Halaqa documentation
+
+| | |
+|---|---|
+| 🇫🇷 | [Guide d'utilisation (français)](fr/README.md) |
+| 🇬🇧 | [User guide (English)](en/README.md) |
+| 🇮🇩 | [Panduan pengguna (Bahasa Indonesia)](id/README.md) |
+| 🇸🇦 | [دليل الاستخدام (العربية)](ar/README.md) |
+
+Each guide covers installation with HACS, adding a device per person and per
+module (khatm, hifz), the Lovelace cards, the actions, looped listening,
+tajweed colours, translations of the meanings and automation examples.
+
+Technical details (data sources, licences, development) are in the
+[README](../README.md).

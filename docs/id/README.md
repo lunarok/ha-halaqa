@@ -1,0 +1,366 @@
+# Halaqa: panduan pengguna
+
+🌐 [Français](../fr/README.md) · [English](../en/README.md) · **Bahasa Indonesia** · [العربية](../ar/README.md)
+
+Halaqa (حلقة, « lingkaran belajar ») adalah integrasi Home Assistant untuk
+**membaca, menghafal, dan murajaah Al-Qur'an** di rumah, masing-masing sesuai
+kecepatannya.
+
+- [1. Instalasi](#1-instalasi)
+- [2. Satu perangkat per orang dan per modul](#2-satu-perangkat-per-orang-dan-per-modul)
+- [3. Khatam: membaca Al-Qur'an sampai selesai](#3-khatam-membaca-al-quran-sampai-selesai)
+- [4. Hifz: menghafal dan murajaah](#4-hifz-menghafal-dan-murajaah)
+- [5. Mendengarkan berulang](#5-mendengarkan-berulang)
+- [6. Warna tajwid](#6-warna-tajwid)
+- [7. Terjemahan makna](#7-terjemahan-makna)
+- [8. Contoh otomasi](#8-contoh-otomasi)
+- [9. Pertanyaan umum](#9-pertanyaan-umum)
+
+---
+
+## 1. Instalasi
+
+Halaqa memerlukan **Home Assistant 2026.11** atau lebih baru.
+
+1. Buka **HACS** → menu ⋮ → **Custom repositories** (repositori khusus).
+2. Tambahkan `https://github.com/lunarok/ha-halaqa` dengan jenis **Integration**.
+3. Cari **Halaqa**, klik **Download**, lalu **mulai ulang Home Assistant**.
+4. **Pengaturan → Perangkat & layanan → Tambahkan integrasi → Halaqa**.
+
+Halaqa cukup dipasang sekali. Teks Al-Qur'an sudah disertakan, jadi tampil
+tanpa internet. Kartu Lovelace dimuat otomatis: **tidak perlu menambahkan
+resource secara manual**.
+
+## 2. Satu perangkat per orang dan per modul
+
+Semua kemajuan bersifat **pribadi**: setiap pengguna Home Assistant punya
+kemajuannya sendiri. Di halaman integrasi, klik **Tambah perangkat**, lalu
+pilih:
+
+1. **modul**:
+   - **Khatam**: membaca Al-Qur'an lengkap;
+   - **Hifz**: menghafal Al-Qur'an;
+   - (hadis dan fikih akan menyusul di daftar ini);
+2. **pengguna** Home Assistant;
+3. pengaturan modul (lihat di bawah).
+
+Setiap perangkat mengelompokkan entitas satu modul untuk satu orang,
+misalnya « Khatm Aisyah » atau « Hifz Yusuf ». Pengaturan dapat diubah nanti
+dengan **⋮ → Konfigurasi ulang** pada perangkat. Kemajuan tetap tersimpan,
+meskipun perangkat dihapus lalu ditambahkan kembali.
+
+> 💡 ID entitas bergantung pada nama perangkat dan bahasa Home Assistant saat
+> entitas dibuat (misalnya `sensor.khatm_aisyah_bacaan_hari_ini`). Lihat di
+> halaman perangkat sebelum memakainya dalam otomasi.
+
+## 3. Khatam: membaca Al-Qur'an sampai selesai
+
+### Pengaturan
+
+| Pengaturan | Pilihan |
+|---|---|
+| Satuan | **Halaman** (mushaf Madinah, 604 halaman) atau **Juz** (setiap bacaan berakhir di akhir juz) |
+| Rencana | **Dalam N hari** (mis. 30 hari), **Sebelum tanggal** (mis. akhir Ramadan) atau **Jumlah tetap per hari** |
+| Warna tajwid | tema warna kartu, lihat [§ 6](#6-warna-tajwid) |
+
+### Entitas
+
+| Entitas | Fungsi |
+|---|---|
+| Bacaan hari ini | halaman yang dibaca hari ini |
+| Bacaan hari ini selesai | `on` jika bacaan hari ini sudah dibaca |
+| Kemajuan khatam | dalam % |
+| Halaman berikutnya | tempat melanjutkan |
+| Target khatam / Perkiraan khatam | menurut rencana / menurut kecepatan nyata |
+| Lebih cepat atau tertinggal | dalam halaman (negatif = tertinggal) |
+| Khatam selesai | penghitung |
+| Tombol **Tandai sudah dibaca** | menyelesaikan bacaan hari ini |
+
+### Kartu « Halaqa Khatm »
+
+Edit dasbor → **Tambah kartu** → tab **Berdasarkan kartu** → **Halaqa
+Khatm**. Kartu menampilkan satu halaman mushaf, terbuka di halaman
+berikutnya, dengan:
+
+- teks berwarna sesuai tema tajwid Anda, beserta keterangannya;
+- menu surah, juz, dan halaman untuk berpindah;
+- bacaan hari ini dan tombol **Tandai sudah dibaca**, yang mencatat bacaan
+  sampai halaman yang ditampilkan lalu membalik halaman;
+- « Halaman saya » untuk kembali ke posisi Anda.
+
+Dalam YAML (semuanya opsional):
+
+```yaml
+type: custom:halaqa-khatm-card
+learner: <id pembaca>          # bawaan: pengguna yang masuk
+theme: indonesia               # bawaan: tema pembaca
+font_size: 28                  # ukuran teks Arab (px)
+height: 700                    # tinggi halaman (px)
+show_legend: true
+translation: indonesian_affairs # terjemahan di bawah setiap ayat, lihat § 7
+```
+
+Di tablet bersama, pilih **pembaca** di editor kartu: bacaan dicatat untuk
+orang itu, siapa pun yang sedang masuk.
+
+### Aksi
+
+| Aksi | Efek |
+|---|---|
+| `halaqa.mark_read` | tanpa opsi: menyelesaikan bacaan hari ini; `pages: 2` menambah 2 halaman (negatif untuk koreksi); `to_page: 250` menetapkan halaman terakhir yang dibaca |
+| `halaqa.start_khatm` | mulai lagi dari halaman 1 (khatam yang sedang berjalan ditinggalkan) |
+
+Keduanya menerima `device_id` (perangkat khatam). Tanpa itu, aksi berlaku
+untuk pengguna yang menjalankannya: dalam otomasi, **selalu isi
+`device_id`**.
+
+## 4. Hifz: menghafal dan murajaah
+
+Hifz mengajarkan Al-Qur'an **bagian demi bagian** dan mengulang hafalan
+dengan **pengulangan berjarak** (*spaced repetition*): bagian yang lancar
+kembali makin lama makin jarang, bagian yang lupa kembali keesokan harinya.
+
+### Pengaturan
+
+| Pengaturan | Pilihan |
+|---|---|
+| Ukuran bagian | **Pemula: beberapa ayat** (bawaan 5), **satu halaman** atau **satu surah penuh** |
+| Urutan | dari An-Nas ke Al-Baqarah (juz 'Amma dulu) atau dari Al-Fatihah ke An-Nas |
+| Bagian baru per hari | `0` untuk murajaah saja |
+| Jarak terlama antara dua murajaah | bawaan 30 hari |
+| Surah yang sudah dihafal | langsung masuk murajaah, dibagi selama dua minggu |
+| Qari, speaker, pengulangan, ulangi | untuk [mendengarkan berulang](#5-mendengarkan-berulang) |
+
+Mengubah ukuran bagian atau urutan **tidak menghilangkan apa pun**: hafalan
+tetap ada di murajaah.
+
+### Menilai bacaan
+
+Setelah setiap setoran, santri (atau guru) memberi nilai:
+
+- **Lancar**: murajaah berikutnya 1 hari lagi, lalu 3, lalu jaraknya
+  bertambah (sekitar × 2,5);
+- **Ragu-ragu**: jaraknya hanya bertambah sedikit;
+- **Lupa**: diulang besok.
+
+### Entitas
+
+| Entitas | Fungsi |
+|---|---|
+| Bagian baru hari ini | sisa bagian (atribut `passages`) |
+| Murajaah jatuh tempo | jumlah, yang paling terlambat dulu (atribut `passages`) |
+| Surah yang dihafal | jumlah |
+| Al-Qur'an yang dihafal | % dari ayat |
+| Murajaah berikutnya | tanggal |
+| Hifz hari ini selesai | `on` jika semua sudah selesai hari ini |
+
+### Kartu « Halaqa Hifz »
+
+Kartu ini menampilkan murajaah dan bagian baru hari ini:
+
+- **murajaah** dimulai dengan teks tersembunyi, hanya kata-kata pertamanya
+  sebagai petunjuk: bacalah dari hafalan, lalu **Tampilkan teks** untuk
+  memeriksa, dan beri nilai **Lancar**, **Ragu-ragu**, atau **Lupa**;
+- **bagian baru** ditampilkan lengkap, dengan **Sudah hafal** dan
+  **Ragu-ragu**;
+- **▶ Dengarkan** memutar bagian itu berulang di speaker (lihat § 5).
+
+```yaml
+type: custom:halaqa-hifz-card
+learner: <id hifz>                     # bawaan: pengguna yang masuk
+theme: indonesia
+font_size: 28
+hide_text: true                        # murajaah dari hafalan
+translation: indonesian_affairs        # terjemahan di bawah bagian
+media_player: media_player.ruang_tamu  # speaker untuk « Dengarkan »
+```
+
+### Aksi
+
+| Aksi | Efek |
+|---|---|
+| `halaqa.review` | menilai bacaan: `grade` = `good`, `hesitant` atau `forgotten`; `item` opsional (bawaan: murajaah paling terlambat, lalu bagian baru berikutnya) |
+| `halaqa.mark_memorized` | menambahkan surah yang sudah hafal: `surahs: [112, 113, 114]` |
+| `halaqa.remove_review` | menghapus bagian dari murajaah (`item`) |
+| `halaqa.play` / `halaqa.stop` | mendengarkan berulang, lihat § 5 |
+
+Setiap bagian punya kunci, misalnya `quran:surah:67` (satu surah) atau
+`quran:range:67:1-67:5` (ayat 1 sampai 5 surah 67). Kuncinya ada di atribut
+`passages` pada sensor.
+
+## 5. Mendengarkan berulang
+
+Mendengarkan berulang-ulang sangat membantu hafalan. Halaqa memutar sebuah
+bagian **berulang di speaker** rumah (Sonos, Google Cast, Music Assistant…
+speaker apa pun di Home Assistant), dengan audio per ayat dari
+[EveryAyah.com](https://everyayah.com).
+
+### Cara mengatur
+
+1. Pada perangkat **Hifz**: **⋮ → Konfigurasi ulang**, lalu atur:
+   - **Qari**: bawaan Al-Husary; Al-Husary *muʿallim* dan Al-Minshawi
+     *pengajaran* membaca perlahan, cocok untuk belajar;
+   - **Speaker**: speaker bawaan;
+   - **Pengulangan**: berapa kali (bawaan 3);
+   - **Ulangi**: **seluruh bagian** (1-2-3-4-5, 1-2-3-4-5…) atau **setiap
+     ayat** (1-1-1, 2-2-2…), lebih cocok untuk pemula.
+2. Di kartu **Halaqa Hifz**, tekan **▶ Dengarkan** di bawah sebuah bagian.
+   **■ Hentikan** untuk berhenti.
+
+Atau dengan aksi, misalnya dari skrip atau tombol:
+
+```yaml
+action: halaqa.play
+data:
+  device_id: <perangkat hifz>             # opsional di luar otomasi
+  item: quran:range:67:1-67:5             # opsional: murajaah paling terlambat, lalu bagian baru berikutnya
+  media_player: media_player.ruang_tamu   # opsional: speaker hifz
+  reciter: Husary_Muallim_128kbps         # opsional
+  repeat: 5                               # opsional
+  play_mode: verse                        # passage atau verse
+```
+
+```yaml
+action: halaqa.stop
+data:
+  media_player: media_player.ruang_tamu   # kosong: semua putaran Halaqa
+```
+
+### Perlu diketahui
+
+- Basmalah diputar sebelum ayat 1 setiap surah (kecuali Al-Fatihah dan
+  At-Taubah).
+- Putaran berhenti jika speaker dijeda, dengan `halaqa.stop`, atau saat
+  putaran lain dimulai di speaker yang sama.
+- Speaker mengunduh file sendiri: speaker harus terhubung ke internet.
+- Speaker harus melewati status `playing` lalu `idle` di antara dua ayat;
+  kebanyakan speaker begitu. Jika putaran berhenti setelah ayat pertama,
+  coba speaker lain dan [laporkan](https://github.com/lunarok/ha-halaqa/issues).
+
+Untuk memutar otomatis setiap pagi, lihat
+[§ 8](#mendengarkan-bagian-hari-ini-setelah-subuh).
+
+## 6. Warna tajwid
+
+Setiap pembaca memilih **tema** warna (kartu dapat menggantinya):
+
+| Tema | Asal |
+|---|---|
+| `quran_com` | warna Quran.com |
+| `nuraniyah` | keterangan Qaidah Nuraniyah, dengan tafkhim huruf isti'la |
+| `indonesia` | keterangan mushaf Indonesia (halaman krem, mad 4-5 berwarna putih) |
+
+Keterangan pada kartu menampilkan hukum tajwid yang diwarnai dalam bahasa
+Home Assistant.
+
+> ⚠️ **Pewarnaan dibuat oleh program.** Sebelum dipakai untuk mengajar,
+> mintalah guru membandingkan beberapa halaman dengan mushaf cetak.
+
+## 7. Terjemahan makna
+
+Di editor kartu Khatm dan Hifz, pilih **terjemahan** untuk menampilkannya di
+bawah setiap ayat, beserta catatannya. Terjemahan berasal dari
+[QuranEnc.com](https://quranenc.com) (Indonesia, Inggris, Prancis…).
+Terjemahan diunduh saat pertama kali (beberapa detik), disimpan di Home
+Assistant, lalu diperiksa setiap minggu. Tanpa internet, salinan tersimpan
+tetap berfungsi.
+
+## 8. Contoh otomasi
+
+Ganti ID dengan milik Anda (halaman perangkat). Contoh dengan Subuh memakai
+integrasi [Muslim Calendar](https://github.com/lunarok/muslim_calendar).
+
+### Pengingat malam jika bacaan belum selesai
+
+```yaml
+alias: "Halaqa: pengingat membaca"
+triggers:
+  - trigger: time
+    at: "20:30:00"
+conditions:
+  - condition: state
+    entity_id: binary_sensor.khatm_aisyah_bacaan_hari_ini_selesai
+    state: "off"
+actions:
+  - action: notify.mobile_app_hp_aisyah
+    data:
+      message: >-
+        Bacaan hari ini: {{ states('sensor.khatm_aisyah_bacaan_hari_ini') }}
+```
+
+### Mendengarkan bagian hari ini setelah Subuh
+
+```yaml
+alias: "Halaqa: mendengarkan setelah Subuh"
+triggers:
+  - trigger: time
+    at: sensor.muslim_calendar_fajr
+    offset: "00:20:00"
+actions:
+  - action: halaqa.play
+    data:
+      device_id: <perangkat hifz>
+      media_player: media_player.kamar
+      repeat: 5
+      play_mode: verse
+```
+
+Tanpa `item`, Halaqa mengambil murajaah yang paling terlambat, lalu bagian
+baru berikutnya.
+
+### Khatam berikutnya otomatis
+
+Khatam yang selesai tetap selesai sampai khatam baru dimulai. Untuk memulai
+lagi secara otomatis:
+
+```yaml
+alias: "Halaqa: khatam baru"
+triggers:
+  - trigger: state
+    entity_id: sensor.khatm_aisyah_khatam_selesai
+conditions:
+  - "{{ trigger.to_state.state | int(0) > trigger.from_state.state | int(0) }}"
+actions:
+  - action: halaqa.start_khatm
+    data:
+      device_id: <perangkat khatam>
+```
+
+### Menandai bacaan dengan tombol fisik
+
+```yaml
+alias: "Halaqa: tombol ruang tamu"
+triggers:
+  - trigger: state
+    entity_id: event.tombol_ruang_tamu
+actions:
+  - action: halaqa.mark_read
+    data:
+      device_id: <perangkat khatam>
+```
+
+## 9. Pertanyaan umum
+
+**Kartu menampilkan « Anda belum menjadi pembaca Halaqa ».**
+Tambahkan perangkat modul tersebut untuk pengguna ini (§ 2), atau pilih
+pembaca di editor kartu.
+
+**Aksi gagal dengan « Tidak ada pembaca Halaqa untuk pengguna ini ».**
+Dalam otomasi, aksi tidak punya pengguna: tambahkan `device_id`.
+
+**Kartu tidak ditemukan.**
+Kartu ada di tab **Berdasarkan kartu** pada pemilih kartu. Bersihkan cache
+browser setelah pembaruan.
+
+**Hizb tidak tersedia sebagai satuan.**
+Hizb tidak selalu dimulai di awal halaman; akan tersedia bersama metadata
+mushaf lengkap.
+
+**Di mana data saya?**
+Di `.storage/halaqa` Home Assistant, per pengguna: termasuk dalam cadangan
+(backup).
+
+---
+
+Sumber data dan lisensi: lihat [README](../../README.md#data-sources).
+Ada masalah atau ide? [Buka issue](https://github.com/lunarok/ha-halaqa/issues).
