@@ -6,10 +6,17 @@ and fiqh at home. Display name « Halaqa », domain `halaqa`.
 > Status: step 1 (khatm planning and reading card) usable. Translation, audio
 > and steps 2 to 4 come in the next pull requests.
 
+## Modules and devices
+
+Add the integration once, then **add a device** from its page. Halaqa first
+asks which module the device follows, then for which Home Assistant user:
+each device is one module for one user, with its own settings and progress.
+Only the **khatm** exists today; memorization (hifz), hadith and fiqh will
+join the same menu.
+
 ## Step 1: khatm (complete reading)
 
-Add the integration once, then add a **learner** for each Home Assistant user
-who reads. Each learner has their own plan, progress and tajweed colours.
+Each khatm device has its own plan, progress and tajweed colours.
 
 Plans:
 
@@ -21,7 +28,7 @@ Unit: page (Madani mushaf, 604 pages) or juz. With juz, every daily portion
 ends at the end of a juz. Hizb is not offered yet: hizb do not always start at
 the top of a page, so it needs the downloaded mushaf metadata.
 
-Entities per learner: today's portion, today's portion read (binary sensor),
+Entities per khatm device: today's portion, today's portion read (binary sensor),
 khatm progress, next page, target and projected end dates, ahead or behind
 (pages), completed khatms, and a « mark as read » button.
 
@@ -39,10 +46,12 @@ spaced-repetition engine shared by hifz, hadith and fiqh (steps 2 to 4).
 ## Reading card
 
 The integration serves and loads its own Lovelace card: no resource to add by
-hand. Add a card of type **Halaqa** (`custom:halaqa-card`) to a dashboard.
+hand. Add a card of type **Halaqa Khatm** (`custom:halaqa-khatm-card`, in the
+« By card » tab of the card picker) to a dashboard. Dashboards saved with the
+card's first name, `custom:halaqa-card`, keep working.
 
 ```yaml
-type: custom:halaqa-card
+type: custom:halaqa-khatm-card
 # all optional:
 learner: <learner id>   # default: the logged-in user (pick it in the editor)
 theme: nuraniyah        # default: the learner's tajweed theme

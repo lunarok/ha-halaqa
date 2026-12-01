@@ -25,7 +25,7 @@ async function ensureHaForm(): Promise<void> {
   await card.constructor.getConfigElement?.();
 }
 
-@customElement("halaqa-card-editor")
+@customElement("halaqa-khatm-card-editor")
 export class HalaqaCardEditor extends LitElement {
   @property({ attribute: false }) public hass?: HomeAssistant;
   @state() private _config?: HalaqaCardConfig;

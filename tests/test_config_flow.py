@@ -50,7 +50,14 @@ async def test_add_learner(hass: HomeAssistant, hass_admin_user) -> None:
         (entry.entry_id, SUBENTRY_LEARNER),
         context={"source": config_entries.SOURCE_USER},
     )
+    # First: which module (device) to add. Only the khatm exists today.
+    assert result["type"] is FlowResultType.MENU
+    assert result["menu_options"] == ["khatm"]
+    result = await hass.config_entries.subentries.async_configure(
+        result["flow_id"], {"next_step_id": "khatm"}
+    )
     assert result["type"] is FlowResultType.FORM
+    assert result["step_id"] == "khatm"
 
     user_input = {
         CONF_USER_ID: hass_admin_user.id,
@@ -70,6 +77,7 @@ async def test_add_learner(hass: HomeAssistant, hass_admin_user) -> None:
     assert result["type"] is FlowResultType.CREATE_ENTRY
     sub = next(iter(entry.subentries.values()))
     assert sub.data == {
+        "module": "khatm",
         CONF_USER_ID: hass_admin_user.id,
         CONF_UNIT: UNIT_JUZ,
         CONF_PACE: PACE_END_DATE,

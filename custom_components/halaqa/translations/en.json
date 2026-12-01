@@ -3,23 +3,30 @@
     "step": {
       "user": {
         "title": "Halaqa",
-        "description": "Set up Halaqa, then add a learner for each Home Assistant user who reads."
+        "description": "Set up Halaqa, then add a device (for example a khatm) for each Home Assistant user."
       }
     },
     "abort": {
-      "single_instance_allowed": "Halaqa is already set up. Add learners from its page."
+      "single_instance_allowed": "Halaqa is already set up. Add devices from its page."
     }
   },
   "config_subentries": {
     "learner": {
       "initiate_flow": {
-        "user": "Add learner"
+        "user": "Add a device"
       },
-      "entry_type": "Learner",
+      "entry_type": "Device",
       "step": {
         "user": {
-          "title": "Add learner",
-          "description": "Each learner is a Home Assistant user with their own progress.",
+          "title": "Which device do you want to add?",
+          "description": "Each device follows one Halaqa module for one Home Assistant user, with its own progress. Memorization, hadith and fiqh will join this list.",
+          "menu_options": {
+            "khatm": "Khatm (complete reading of the Quran)"
+          }
+        },
+        "khatm": {
+          "title": "Add a khatm",
+          "description": "Plan to read the whole Quran, for one Home Assistant user.",
           "data": {
             "user_id": "User",
             "unit": "Unit",
@@ -39,7 +46,7 @@
           }
         },
         "reconfigure": {
-          "title": "Edit learner",
+          "title": "Change the khatm",
           "data": {
             "unit": "Unit",
             "pace": "Plan",
@@ -62,8 +69,8 @@
         "end_date_past": "The end date is in the past."
       },
       "abort": {
-        "no_user_available": "Every Home Assistant user is already a learner.",
-        "reconfigure_successful": "The learner was updated."
+        "no_user_available": "Every Home Assistant user already has a khatm.",
+        "reconfigure_successful": "The khatm was updated."
       }
     }
   },

@@ -24,7 +24,7 @@ class HalaqaLearnerEntity(CoordinatorEntity[HalaqaCoordinator]):
         self._attr_unique_id = f"{subentry_id}_{key}"
         self._attr_device_info = DeviceInfo(
             identifiers={(DOMAIN, subentry_id)},
-            name=f"Halaqa {coordinator.learner_subentries()[subentry_id].title}",
+            name=f"Khatm {coordinator.learner_subentries()[subentry_id].title}",
             entry_type=DeviceEntryType.SERVICE,
         )
 

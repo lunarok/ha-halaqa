@@ -3,23 +3,30 @@
     "step": {
       "user": {
         "title": "Halaqa",
-        "description": "Siapkan Halaqa, lalu tambahkan pembaca untuk setiap pengguna Home Assistant."
+        "description": "Atur Halaqa, lalu tambahkan perangkat (misalnya khatam) untuk setiap pengguna Home Assistant."
       }
     },
     "abort": {
-      "single_instance_allowed": "Halaqa sudah disiapkan. Tambahkan pembaca dari halamannya."
+      "single_instance_allowed": "Halaqa sudah diatur. Tambahkan perangkat dari halamannya."
     }
   },
   "config_subentries": {
     "learner": {
       "initiate_flow": {
-        "user": "Tambah pembaca"
+        "user": "Tambah perangkat"
       },
-      "entry_type": "Pembaca",
+      "entry_type": "Perangkat",
       "step": {
         "user": {
-          "title": "Tambah pembaca",
-          "description": "Setiap pembaca adalah pengguna Home Assistant dengan kemajuannya sendiri.",
+          "title": "Perangkat apa yang ingin ditambahkan?",
+          "description": "Setiap perangkat mengikuti satu modul Halaqa untuk satu pengguna Home Assistant, dengan kemajuannya sendiri. Hafalan, hadis, dan fikih akan menyusul di daftar ini.",
+          "menu_options": {
+            "khatm": "Khatam (membaca Al-Qur'an lengkap)"
+          }
+        },
+        "khatm": {
+          "title": "Tambah khatam",
+          "description": "Rencana membaca seluruh Al-Qur'an untuk satu pengguna Home Assistant.",
           "data": {
             "user_id": "Pengguna",
             "unit": "Satuan",
@@ -39,7 +46,7 @@
           }
         },
         "reconfigure": {
-          "title": "Ubah pembaca",
+          "title": "Ubah khatam",
           "data": {
             "unit": "Satuan",
             "pace": "Rencana",
@@ -62,8 +69,8 @@
         "end_date_past": "Tanggal selesai sudah lewat."
       },
       "abort": {
-        "no_user_available": "Semua pengguna Home Assistant sudah menjadi pembaca.",
-        "reconfigure_successful": "Pembaca diperbarui."
+        "no_user_available": "Semua pengguna Home Assistant sudah memiliki khatam.",
+        "reconfigure_successful": "Khatam telah diperbarui."
       }
     }
   },

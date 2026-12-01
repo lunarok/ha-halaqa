@@ -1,5 +1,6 @@
 /**
- * Halaqa reading card: shows a page of the Madani mushaf with the tajweed
+ * Halaqa Khatm card (custom:halaqa-khatm-card), the reading card of the khatm
+ * module: shows a page of the Madani mushaf with the tajweed
  * colours of the learner's theme, a translated legend, and a « mark as read »
  * button that advances the learner's khatm.
  *
@@ -35,8 +36,8 @@ function loadFont(): void {
 
 type Translations = Record<string, string>;
 
-@customElement("halaqa-card")
-export class HalaqaCard extends LitElement {
+@customElement("halaqa-khatm-card")
+export class HalaqaKhatmCard extends LitElement {
   @property({ attribute: false }) public hass?: HomeAssistant;
   @state() private _config?: HalaqaCardConfig;
   @state() private _data?: PageResult;
@@ -52,7 +53,7 @@ export class HalaqaCard extends LitElement {
   private _translationsLang?: string;
 
   public static getConfigElement(): HTMLElement {
-    return document.createElement("halaqa-card-editor");
+    return document.createElement("halaqa-khatm-card-editor");
   }
 
   public static getStubConfig(): Partial<HalaqaCardConfig> {
@@ -651,11 +652,14 @@ declare global {
   }
 }
 
+/** First name of the card: dashboards saved with it keep working. Not listed in the picker. */
+customElements.define("halaqa-card", class extends HalaqaKhatmCard {});
+
 window.customCards = window.customCards || [];
-if (!window.customCards.some((c) => c.type === "halaqa-card")) {
+if (!window.customCards.some((c) => c.type === "halaqa-khatm-card")) {
   window.customCards.push({
-    type: "halaqa-card",
-    name: "Halaqa",
+    type: "halaqa-khatm-card",
+    name: "Halaqa Khatm",
     // A getter, so the card picker shows it in the language of Home Assistant.
     get description() {
       const hass = (document.querySelector("home-assistant") as { hass?: HomeAssistant } | null)

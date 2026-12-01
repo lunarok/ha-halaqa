@@ -135,7 +135,9 @@ async def test_card_is_served(
     client = await hass_client()
     resp = await client.get("/halaqa_static/halaqa-card.js")
     assert resp.status == 200
-    assert "halaqa-card" in await resp.text()
+    body = await resp.text()
+    assert "halaqa-khatm-card" in body
+    assert '"halaqa-card"' in body  # first name, kept for saved dashboards
     resp = await client.get("/halaqa_static/fonts/amiri-quran-arabic-400-normal.woff2")
     assert resp.status == 200
 
