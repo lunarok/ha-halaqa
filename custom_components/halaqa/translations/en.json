@@ -1,0 +1,170 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Halaqa",
+        "description": "Set up Halaqa, then add a learner for each Home Assistant user who reads."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Halaqa is already set up. Add learners from its page."
+    }
+  },
+  "config_subentries": {
+    "learner": {
+      "initiate_flow": {
+        "user": "Add learner"
+      },
+      "entry_type": "Learner",
+      "step": {
+        "user": {
+          "title": "Add learner",
+          "description": "Each learner is a Home Assistant user with their own progress.",
+          "data": {
+            "user_id": "User",
+            "unit": "Unit",
+            "pace": "Plan",
+            "days": "Number of days",
+            "end_date": "End date",
+            "daily_amount": "Units per day",
+            "tajweed_theme": "Tajweed colours"
+          },
+          "data_description": {
+            "user_id": "Progress is saved for this Home Assistant user.",
+            "pace": "Finish in a number of days, by a date (for example the end of Ramadan), or read a fixed amount each day.",
+            "days": "Used by the \"in N days\" plan.",
+            "end_date": "Used by the \"by a date\" plan.",
+            "daily_amount": "Used by the \"fixed amount per day\" plan, in pages or juz.",
+            "tajweed_theme": "Colour scheme used to show tajweed rules in the card."
+          }
+        },
+        "reconfigure": {
+          "title": "Edit learner",
+          "data": {
+            "unit": "Unit",
+            "pace": "Plan",
+            "days": "Number of days",
+            "end_date": "End date",
+            "daily_amount": "Units per day",
+            "tajweed_theme": "Tajweed colours"
+          },
+          "data_description": {
+            "pace": "Finish in a number of days, by a date (for example the end of Ramadan), or read a fixed amount each day.",
+            "days": "Used by the \"in N days\" plan.",
+            "end_date": "Used by the \"by a date\" plan.",
+            "daily_amount": "Used by the \"fixed amount per day\" plan, in pages or juz.",
+            "tajweed_theme": "Colour scheme used to show tajweed rules in the card."
+          }
+        }
+      },
+      "error": {
+        "end_date_required": "Choose an end date for this plan.",
+        "end_date_past": "The end date is in the past."
+      },
+      "abort": {
+        "no_user_available": "Every Home Assistant user is already a learner.",
+        "reconfigure_successful": "The learner was updated."
+      }
+    }
+  },
+  "selector": {
+    "unit": {
+      "options": {
+        "page": "Page",
+        "juz": "Juz"
+      }
+    },
+    "pace": {
+      "options": {
+        "days": "In N days",
+        "end_date": "By a date",
+        "daily": "Fixed amount per day"
+      }
+    },
+    "tajweed_theme": {
+      "options": {
+        "quran_com": "Quran.com",
+        "indonesia": "Indonesia (draft)"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "portion_today": {
+        "name": "Today's portion"
+      },
+      "progress": {
+        "name": "Khatm progress"
+      },
+      "next_page": {
+        "name": "Next page"
+      },
+      "target_end": {
+        "name": "Target end date"
+      },
+      "projected_end": {
+        "name": "Projected end date"
+      },
+      "schedule_delta": {
+        "name": "Ahead or behind"
+      },
+      "completed_khatms": {
+        "name": "Completed khatms"
+      }
+    },
+    "binary_sensor": {
+      "portion_done": {
+        "name": "Today's portion read"
+      }
+    },
+    "button": {
+      "mark_read": {
+        "name": "Mark as read"
+      },
+      "start_khatm": {
+        "name": "Start a new khatm"
+      }
+    }
+  },
+  "services": {
+    "mark_read": {
+      "name": "Mark as read",
+      "description": "Records a reading. Without pages or to_page, finishes today's portion.",
+      "fields": {
+        "device_id": {
+          "name": "Learner",
+          "description": "Learner to update. Defaults to the user who calls the action."
+        },
+        "pages": {
+          "name": "Pages",
+          "description": "Number of pages read (negative to correct)."
+        },
+        "to_page": {
+          "name": "Up to page",
+          "description": "Last page read, to set the position directly."
+        }
+      }
+    },
+    "start_khatm": {
+      "name": "Start a new khatm",
+      "description": "Starts a new khatm from page 1. The khatm in progress is dropped.",
+      "fields": {
+        "device_id": {
+          "name": "Learner",
+          "description": "Learner to update. Defaults to the user who calls the action."
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "not_loaded": {
+      "message": "Halaqa is not loaded."
+    },
+    "unknown_learner": {
+      "message": "This device is not a Halaqa learner."
+    },
+    "no_learner_for_user": {
+      "message": "No Halaqa learner is linked to this user. Choose a learner."
+    }
+  }
+}

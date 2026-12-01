@@ -1,0 +1,24 @@
+mark_read:
+  fields:
+    device_id:
+      selector:
+        device:
+          integration: halaqa
+    pages:
+      selector:
+        number:
+          min: -604
+          max: 604
+          mode: box
+    to_page:
+      selector:
+        number:
+          min: 0
+          max: 604
+          mode: box
+start_khatm:
+  fields:
+    device_id:
+      selector:
+        device:
+          integration: halaqa

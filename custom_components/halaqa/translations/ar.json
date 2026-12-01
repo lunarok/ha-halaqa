@@ -1,0 +1,170 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Halaqa",
+        "description": "اضبط حلقة، ثم أضف قارئًا لكل مستخدم في Home Assistant."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "حلقة مضبوطة بالفعل. أضف القرّاء من صفحتها."
+    }
+  },
+  "config_subentries": {
+    "learner": {
+      "initiate_flow": {
+        "user": "إضافة قارئ"
+      },
+      "entry_type": "القارئ",
+      "step": {
+        "user": {
+          "title": "إضافة قارئ",
+          "description": "كل قارئ مستخدم في Home Assistant وله تقدّمه الخاص.",
+          "data": {
+            "user_id": "المستخدم",
+            "unit": "الوحدة",
+            "pace": "الخطة",
+            "days": "عدد الأيام",
+            "end_date": "تاريخ الختم",
+            "daily_amount": "الوحدات في اليوم",
+            "tajweed_theme": "ألوان التجويد"
+          },
+          "data_description": {
+            "user_id": "يُحفظ التقدّم لهذا المستخدم.",
+            "pace": "الختم في عدد من الأيام، أو قبل تاريخ (مثل نهاية رمضان)، أو قراءة مقدار ثابت كل يوم.",
+            "days": "لخطة «في عدد من الأيام».",
+            "end_date": "لخطة «قبل تاريخ».",
+            "daily_amount": "لخطة «مقدار ثابت يوميًا»، بالصفحات أو الأجزاء.",
+            "tajweed_theme": "ألوان أحكام التجويد في البطاقة."
+          }
+        },
+        "reconfigure": {
+          "title": "تعديل القارئ",
+          "data": {
+            "unit": "الوحدة",
+            "pace": "الخطة",
+            "days": "عدد الأيام",
+            "end_date": "تاريخ الختم",
+            "daily_amount": "الوحدات في اليوم",
+            "tajweed_theme": "ألوان التجويد"
+          },
+          "data_description": {
+            "pace": "الختم في عدد من الأيام، أو قبل تاريخ (مثل نهاية رمضان)، أو قراءة مقدار ثابت كل يوم.",
+            "days": "لخطة «في عدد من الأيام».",
+            "end_date": "لخطة «قبل تاريخ».",
+            "daily_amount": "لخطة «مقدار ثابت يوميًا»، بالصفحات أو الأجزاء.",
+            "tajweed_theme": "ألوان أحكام التجويد في البطاقة."
+          }
+        }
+      },
+      "error": {
+        "end_date_required": "اختر تاريخًا لهذه الخطة.",
+        "end_date_past": "التاريخ المختار قد مضى."
+      },
+      "abort": {
+        "no_user_available": "كل المستخدمين مضافون كقرّاء.",
+        "reconfigure_successful": "تم تحديث القارئ."
+      }
+    }
+  },
+  "selector": {
+    "unit": {
+      "options": {
+        "page": "صفحة",
+        "juz": "جزء"
+      }
+    },
+    "pace": {
+      "options": {
+        "days": "في عدد من الأيام",
+        "end_date": "قبل تاريخ",
+        "daily": "مقدار ثابت يوميًا"
+      }
+    },
+    "tajweed_theme": {
+      "options": {
+        "quran_com": "Quran.com",
+        "indonesia": "إندونيسيا (مسودة)"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "portion_today": {
+        "name": "ورد اليوم"
+      },
+      "progress": {
+        "name": "تقدّم الختمة"
+      },
+      "next_page": {
+        "name": "الصفحة التالية"
+      },
+      "target_end": {
+        "name": "تاريخ الختم المستهدف"
+      },
+      "projected_end": {
+        "name": "تاريخ الختم المتوقع"
+      },
+      "schedule_delta": {
+        "name": "التقدّم أو التأخّر"
+      },
+      "completed_khatms": {
+        "name": "الختمات المكتملة"
+      }
+    },
+    "binary_sensor": {
+      "portion_done": {
+        "name": "تمت قراءة ورد اليوم"
+      }
+    },
+    "button": {
+      "mark_read": {
+        "name": "تمت القراءة"
+      },
+      "start_khatm": {
+        "name": "بدء ختمة جديدة"
+      }
+    }
+  },
+  "services": {
+    "mark_read": {
+      "name": "تمت القراءة",
+      "description": "يسجّل قراءة. بدون صفحات أو to_page يُكمل ورد اليوم.",
+      "fields": {
+        "device_id": {
+          "name": "القارئ",
+          "description": "القارئ المراد تحديثه. افتراضيًا المستخدم الذي ينفّذ الإجراء."
+        },
+        "pages": {
+          "name": "الصفحات",
+          "description": "عدد الصفحات المقروءة (سالب للتصحيح)."
+        },
+        "to_page": {
+          "name": "حتى الصفحة",
+          "description": "آخر صفحة مقروءة."
+        }
+      }
+    },
+    "start_khatm": {
+      "name": "بدء ختمة جديدة",
+      "description": "يبدأ ختمة جديدة من الصفحة 1. تُترك الختمة الحالية.",
+      "fields": {
+        "device_id": {
+          "name": "القارئ",
+          "description": "القارئ المراد تحديثه. افتراضيًا المستخدم الذي ينفّذ الإجراء."
+        }
+      }
+    }
+  },
+  "exceptions": {
+    "not_loaded": {
+      "message": "حلقة غير محمّلة."
+    },
+    "unknown_learner": {
+      "message": "هذا الجهاز ليس قارئًا في حلقة."
+    },
+    "no_learner_for_user": {
+      "message": "لا يوجد قارئ مرتبط بهذا المستخدم. اختر قارئًا."
+    }
+  }
+}
