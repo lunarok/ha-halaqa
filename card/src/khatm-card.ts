@@ -12,6 +12,7 @@ import { customElement, property, state } from "lit/decorators.js";
 
 import "./editor";
 import { arabicNumber, language, t, type Key } from "./i18n";
+import { checkHeader, headerMode } from "./header";
 import type {
   HalaqaCardConfig,
   IndexResult,
@@ -64,6 +65,7 @@ export class HalaqaKhatmCard extends LitElement {
     if (config.font_size !== undefined && !(Number(config.font_size) > 0)) {
       throw new Error("font_size must be a positive number");
     }
+    checkHeader(config);
     const changed =
       this._config?.learner !== config.learner ||
       this._config?.theme !== config.theme ||
@@ -254,16 +256,18 @@ export class HalaqaKhatmCard extends LitElement {
   /** Title and progress, as on the other Halaqa cards. */
   private _renderTitle(data: PageResult) {
     const learner = data.learner;
+    const mode = headerMode(this._config);
+    if (mode === "none") return nothing;
     const k = learner?.khatm;
     const surahs = k
       ? (this._index?.surahs ?? []).filter((s) => s.end_page <= k.position).length
       : 0;
     return html`<div class="top">
-      <div class="title">
-        ${this._t("title")}${learner && this._config?.show_name !== false
-          ? html` · ${learner.name}`
-          : nothing}
-      </div>
+      ${mode === "progress"
+        ? nothing
+        : html`<div class="title">
+            ${this._t("title")}${learner && mode === "full" ? html` · ${learner.name}` : nothing}
+          </div>`}
       ${k
         ? html`<div class="sub">
             ${this._t("progress", { surahs, pct: k.progress.toFixed(1) })}
@@ -457,7 +461,7 @@ export class HalaqaKhatmCard extends LitElement {
     return html`
       <div class="actions">
         <div class="status">
-          ${this._config?.show_name !== false ? html`<span>${learner.name}</span>` : nothing}
+          ${headerMode(this._config) === "full" ? html`<span>${learner.name}</span>` : nothing}
           <span>${status}</span>
           <span class="pct">${k.progress.toFixed(1)} %</span>
         </div>

@@ -103,8 +103,12 @@ font_size: 28                  # ukuran teks Arab (px)
 height: 700                    # tinggi halaman (px)
 show_legend: true
 translation: indonesian_affairs # terjemahan di bawah setiap ayat, lihat § 7
-show_name: true            # tampilkan nama perangkat
+header: full               # full, title (tanpa nama), progress atau none
 ```
+
+**Judul kartu** (`header`) setiap kartu dapat diatur: **judul, nama dan
+kemajuan** (bawaan), **judul dan kemajuan** tanpa nama, **hanya kemajuan** atau
+**tidak ada**. Opsi lama `show_name: false` berarti « judul dan kemajuan ».
 
 Di tablet bersama, pilih **pembaca** di editor kartu: bacaan dicatat untuk
 orang itu, siapa pun yang sedang masuk.
@@ -175,7 +179,8 @@ Kartu ini menampilkan murajaah dan bagian baru hari ini:
   **■ Hentikan** menunjukkan ayat yang sedang diputar (3/12…).
 - **Baca surah**: menu surah, juz dan halaman yang sama dengan kartu Khatm
   membuka halaman mana pun untuk dibaca (✓ di depan surah yang sudah dihafal);
-  « Kembali ke program hari ini » kembali ke murajaah.
+  « Kembali ke program hari ini » kembali ke murajaah. **▶ Dengarkan** dan **🎧 Dengarkan di sini** memutar
+  ayat-ayat surah yang dipilih pada halaman itu.
 
 ```yaml
 type: custom:halaqa-hifz-card
@@ -185,7 +190,7 @@ font_size: 28
 hide_text: true                        # murajaah dari hafalan
 translation: indonesian_affairs        # terjemahan di bawah bagian
 media_player: media_player.ruang_tamu  # speaker untuk « Dengarkan »
-show_name: true            # tampilkan nama perangkat
+header: full               # full, title (tanpa nama), progress atau none
 ```
 
 ### Aksi
@@ -340,12 +345,12 @@ language: id              # fr, en, id atau ar (Arab saja)
 font_size: 24
 hide_text: true           # murajaah tanpa melihat
 display: both                 # both (Arab + terjemahan), arabic atau translation
-show_name: true            # tampilkan nama perangkat
+header: full               # full, title (tanpa nama), progress atau none
 ```
 
 « Teks yang ditampilkan » (`display`) memilih **Arab dan terjemahan**, **hanya
-Arab** atau **hanya terjemahan**; `show_name: false` menyembunyikan nama
-perangkat di bagian atas kartu.
+Arab** atau **hanya terjemahan**; judul kartu mengikuti pilihan ini (judul Arab
+untuk hanya Arab, judul terjemahan untuk hanya terjemahan).
 
 ### Aksi
 
@@ -432,12 +437,12 @@ language: id             # fr, en, id atau ar (hanya Arab)
 font_size: 22
 hide_text: true          # mengulang dari hafalan
 display: both                 # both (Arab + terjemahan), arabic atau translation
-show_name: true            # tampilkan nama perangkat
+header: full               # full, title (tanpa nama), progress atau none
 ```
 
 « Teks yang ditampilkan » (`display`) memilih **Arab dan terjemahan**, **hanya
-Arab** atau **hanya terjemahan**; `show_name: false` menyembunyikan nama
-perangkat di bagian atas kartu.
+Arab** atau **hanya terjemahan**; judul kartu mengikuti pilihan ini (judul Arab
+untuk hanya Arab, judul terjemahan untuk hanya terjemahan).
 
 ### Aksi
 

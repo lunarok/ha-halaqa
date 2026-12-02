@@ -2,7 +2,8 @@
 import { LitElement, html, nothing } from "lit";
 import { customElement, property, state } from "lit/decorators.js";
 
-import { t } from "./i18n";
+import { headerField, headerMode } from "./header";
+import { t, type Key } from "./i18n";
 import type { HalaqaCardConfig, HomeAssistant, Learner, TranslationInfo } from "./types";
 
 const THEMES = ["quran_com", "nuraniyah", "indonesia"];
@@ -110,7 +111,7 @@ export class HalaqaCardEditor extends LitElement {
       { name: "font_size", selector: { number: { min: 16, max: 64, mode: "box" } } },
       { name: "height", selector: { number: { min: 200, max: 2000, mode: "box" } } },
       { name: "show_legend", selector: { boolean: {} } },
-      { name: "show_name", selector: { boolean: {} } },
+      headerField((h) => t(this.hass?.language, `header_${h}` as Key)),
     ];
   }
 
@@ -124,7 +125,7 @@ export class HalaqaCardEditor extends LitElement {
         | "font_size"
         | "height"
         | "show_legend"
-        | "show_name",
+        | "header",
     );
 
   private _changed(ev: CustomEvent<{ value: HalaqaCardConfig }>): void {
@@ -143,7 +144,7 @@ export class HalaqaCardEditor extends LitElement {
     if (!this.hass || !this._config) return nothing;
     return html`<ha-form
       .hass=${this.hass}
-      .data=${{ show_legend: true, show_name: true, ...this._config }}
+      .data=${{ show_legend: true, header: headerMode(this._config), ...this._config }}
       .schema=${this._schema}
       .computeLabel=${this._label}
       @value-changed=${this._changed}

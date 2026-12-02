@@ -100,8 +100,12 @@ font_size: 28              # Arabic text size (px)
 height: 700                # page height (px)
 show_legend: true
 translation: english_saheeh # translation under each verse, see § 7
-show_name: true            # show the device name
+header: full               # full, title (without the name), progress or none
 ```
+
+The **header** (`header`) of each card can be set: **title, name and progress**
+(default), **title and progress** without the name, **progress only** or
+**none**. The earlier option `show_name: false` means « title and progress ».
 
 On a shared tablet, pick the **learner** in the card editor: the reading is
 recorded for them whoever is logged in.
@@ -170,7 +174,8 @@ It lists today's reviews and new passages:
   **■ Stop** shows the verse being played (3/12…).
 - **Read a surah**: the same surah, juz and page menus as the Khatm card open
   any page to read it (✓ before memorized surahs); « Back to today's work »
-  returns to the reviews.
+  returns to the reviews. **▶ Listen** and **🎧 Listen here** play the verses of
+  the chosen surah on that page.
 
 ```yaml
 type: custom:halaqa-hifz-card
@@ -180,7 +185,7 @@ font_size: 28
 hide_text: true                        # review from memory
 translation: english_saheeh            # translation under the passage
 media_player: media_player.living_room # speaker for « Listen »
-show_name: true            # show the device name
+header: full               # full, title (without the name), progress or none
 ```
 
 ### Actions
@@ -332,12 +337,12 @@ language: en                   # fr, en, id or ar (Arabic only)
 font_size: 24
 hide_text: true                # revise from memory
 display: both                 # both (Arabic + translation), arabic or translation
-show_name: true            # show the device name
+header: full               # full, title (without the name), progress or none
 ```
 
 « Text shown » (`display`) chooses **Arabic and translation**, **Arabic only**
-or **translation only**; `show_name: false` hides the device name at the top of
-the card.
+or **translation only**; the card's title follows this choice (Arabic title in
+Arabic only, translated title in translation only).
 
 ### Actions
 
@@ -423,12 +428,12 @@ language: en          # fr, en, id or ar (Arabic only)
 font_size: 22
 hide_text: true       # revise from memory
 display: both                 # both (Arabic + translation), arabic or translation
-show_name: true            # show the device name
+header: full               # full, title (without the name), progress or none
 ```
 
 « Text shown » (`display`) chooses **Arabic and translation**, **Arabic only**
-or **translation only**; `show_name: false` hides the device name at the top of
-the card.
+or **translation only**; the card's title follows this choice (Arabic title in
+Arabic only, translated title in translation only).
 
 ### Actions
 
