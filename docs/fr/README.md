@@ -356,6 +356,9 @@ Livres fournis :
 > été relue par un enseignant**. La carte l'indique sous chaque fasl, tant que
 > le fasl n'est pas marqué « validé » dans son fichier.
 
+Le texte arabe est dans le domaine public ; les traductions sont sous licence
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
 ### Réglages
 
 | Réglage | Choix |

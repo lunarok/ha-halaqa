@@ -283,7 +283,8 @@ the format). The integration ships three books in `data/fiqh/`:
 | `hadramiyya`: al-Muqaddima al-Hadramiyya | 126 | al-Maktaba al-Shamela, book 6125 | FR, EN, ID by Claude (AI), drafts |
 
 The matn are in the public domain. Corrections made to the Arabic text are
-listed per unit (`notes_ar`); the ones marked « للتحقق » are to be checked
+listed per unit (`notes_ar`); the translations are under CC BY-SA 4.0
+(`data/fiqh/LICENSE.md`). The ones marked « للتحقق » are to be checked
 against a printed copy. **Every translation is a draft (`validation: draft`)
 until a teacher checks it**: the card shows a warning for each unit whose
 Arabic text or translation is not `validated`.
@@ -354,7 +355,7 @@ sources (checked by SHA-256):
 | Arabic font | [Amiri Quran](https://github.com/aliftype/amiri) | SIL OFL 1.1 |
 | Hadiths (step 3) | [HadeethEnc.com](https://hadeethenc.com), downloaded at run time, never bundled | free use, no modification, source named |
 | Fiqh matn (step 4) | [al-Maktaba al-Shamela](https://shamela.ws) books 11370 (Abu Shuja') and 6125 (Hadramiyya); the institute's booklet (Safina) | public domain (authors died centuries ago) |
-| Fiqh translations (FR, EN, ID) | made by Claude (AI) in December 2026, drafts to be checked by a teacher | licence to be confirmed by the maintainer (`TBD` in the files) |
+| Fiqh translations (FR, EN, ID) | made by Claude (AI) in December 2026, drafts to be checked by a teacher | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (see `data/fiqh/LICENSE.md`); the code stays GPL-3.0 |
 
 The **text is never modified**: the card only wraps runs of it in coloured
 spans, and the Tanzil copyright block ships in the data file. The tajweed

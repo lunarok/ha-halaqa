@@ -346,6 +346,9 @@ Books shipped:
 > teacher yet**. The card says so under each section, until the section is
 > marked « validated » in its file.
 
+The Arabic text is in the public domain; the translations are under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
 ### Settings
 
 | Setting | Choices |

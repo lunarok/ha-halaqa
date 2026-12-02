@@ -354,6 +354,9 @@ Kitab yang disertakan:
 > guru**. Kartu menandainya di bawah setiap pasal, sampai pasal itu ditandai
 > « validated » di filenya.
 
+Teks Arab berada di domain publik; terjemahannya berlisensi
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
 ### Pengaturan
 
 | Pengaturan | Pilihan |
