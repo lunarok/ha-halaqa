@@ -155,5 +155,9 @@ async def test_ws_index(
     assert len(surahs) == 114
     assert [s["start_page"] for s in surahs[:3]] == [1, 2, 50]
     assert surahs[-1]["start_page"] == 604
+    # Last page: Al-Fatiha on page 1, Al-Baqara up to page 49, Al-Kawthar shares 602
+    assert [s["end_page"] for s in surahs[:2]] == [1, 49]
+    assert surahs[107]["end_page"] == 602
+    assert surahs[-1]["end_page"] == 604
     assert result["juz_start_pages"][:3] == [1, 22, 42]
     assert result["page_count"] == 604

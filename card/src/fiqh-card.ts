@@ -17,6 +17,8 @@ import type { HomeAssistant } from "./types";
 const FONT_FAMILY = "Halaqa Amiri Quran";
 const DEFAULT_FONT_SIZE = 22;
 const LANGUAGES = ["fr", "en", "id", "ar"] as const;
+// Text shown: Arabic and translation, Arabic only, or translation only
+const DISPLAYS = ["both", "arabic", "translation"] as const;
 const TRUSTED = ["validated", "source"];
 
 type Grade = "good" | "hesitant" | "forgotten";
@@ -96,6 +98,8 @@ export interface FiqhCardConfig {
   language?: string;
   font_size?: number;
   hide_text?: boolean;
+  display?: (typeof DISPLAYS)[number];
+  show_name?: boolean;
 }
 
 /** @font-face must live in the document: fonts declared in a shadow root are ignored. */
@@ -136,6 +140,9 @@ export class HalaqaFiqhCard extends LitElement {
     }
     if (config.language && !(LANGUAGES as readonly string[]).includes(config.language)) {
       throw new Error(`language must be one of ${LANGUAGES.join(", ")}`);
+    }
+    if (config.display && !(DISPLAYS as readonly string[]).includes(config.display)) {
+      throw new Error(`display must be one of ${DISPLAYS.join(", ")}`);
     }
     const changed =
       this._config?.learner !== config.learner || this._config?.language !== config.language;
@@ -288,7 +295,9 @@ export class HalaqaFiqhCard extends LitElement {
       <ha-card>
         <div class="header">
           <div class="title">
-            ${book ? book.title : this._t("title")}${learner ? html` · ${learner.name}` : nothing}
+            ${book ? book.title : this._t("title")}${learner && this._config.show_name !== false
+              ? html` · ${learner.name}`
+              : nothing}
           </div>
           ${book?.title_ar && status.language !== "ar"
             ? html`<div class="sub" lang="ar" dir="rtl">${book.title_ar}</div>`
@@ -379,10 +388,10 @@ export class HalaqaFiqhCard extends LitElement {
     </div>`;
   }
 
-  private _renderWarnings(u: Unit) {
+  private _renderWarnings(u: Unit, showAr = true, showTr = true) {
     const warnings: FiqhKey[] = [];
-    if (!TRUSTED.includes(u.validation_ar)) warnings.push("draft_ar");
-    if (u.validation && !TRUSTED.includes(u.validation)) {
+    if (showAr && !TRUSTED.includes(u.validation_ar)) warnings.push("draft_ar");
+    if (showTr && u.validation && !TRUSTED.includes(u.validation)) {
       warnings.push(u.validation === "reviewed" ? "reviewed_tr" : "draft_tr");
     }
     if (!warnings.length && !u.tags.length) return nothing;
@@ -409,6 +418,10 @@ export class HalaqaFiqhCard extends LitElement {
     const fontSize = Number(this._config?.font_size) || DEFAULT_FONT_SIZE;
     const isToday = this._isToday(u.id);
     const isNew = this._isNew(u.id);
+    const display = this._config?.display ?? "both";
+    // Without a translation, the Arabic is always shown
+    const showAr = ar || display !== "translation";
+    const showTr = !ar && display !== "arabic";
     return html`
       <div class="unit" style="--halaqa-font-size:${fontSize}px">
         <div class="kitab sub">${data.kitab.title ?? data.kitab.id}</div>
@@ -417,7 +430,7 @@ export class HalaqaFiqhCard extends LitElement {
             ? html` · <span lang="ar" dir="rtl">${u.title_ar}</span>`
             : nothing}
         </div>
-        ${this._renderWarnings(u)}
+        ${this._renderWarnings(u, showAr, showTr)}
         ${this._hidden
           ? html`<div class="cue">
               <div class="sub">${this._t("cue")}</div>
@@ -426,9 +439,9 @@ export class HalaqaFiqhCard extends LitElement {
               </p>
             </div>`
           : html`
-              <p class="ar" lang="ar" dir="rtl">${u.text_ar}</p>
-              ${ar ? nothing : html`<p class="tr pre" lang=${lang} dir="ltr">${u.text}</p>`}
-              ${u.items.length
+              ${showAr ? html`<p class="ar" lang="ar" dir="rtl">${u.text_ar}</p>` : nothing}
+              ${showTr ? html`<p class="tr pre" lang=${lang} dir="ltr">${u.text}</p>` : nothing}
+              ${u.items.length && (ar || showTr)
                 ? html`<div class="items" lang=${lang} dir=${ar ? "rtl" : "ltr"}>
                     <div class="sub">${this._t("list")}</div>
                     <ol>
@@ -441,7 +454,7 @@ export class HalaqaFiqhCard extends LitElement {
                     ${u.quran_refs.map((ref) => this._t("quran", { ref })).join(" · ")}
                   </div>`
                 : nothing}
-              ${u.notes_ar.length
+              ${u.notes_ar.length && showAr
                 ? html`<details class="notes">
                     <summary>${this._t("notes_ar")}</summary>
                     <ul lang="ar" dir="rtl">
@@ -756,7 +769,20 @@ export class HalaqaFiqhCardEditor extends LitElement {
         },
       },
       { name: "font_size", selector: { number: { min: 16, max: 64, mode: "box" } } },
+      {
+        name: "display",
+        selector: {
+          select: {
+            mode: "dropdown",
+            options: DISPLAYS.map((d) => ({
+              value: d,
+              label: fqt(lang, `display_${d}` as FiqhKey),
+            })),
+          },
+        },
+      },
       { name: "hide_text", selector: { boolean: {} } },
+      { name: "show_name", selector: { boolean: {} } },
     ];
   }
 
@@ -767,7 +793,7 @@ export class HalaqaFiqhCardEditor extends LitElement {
 
   private _changed(ev: CustomEvent<{ value: FiqhCardConfig }>): void {
     const config = { ...ev.detail.value };
-    for (const key of ["learner", "language", "font_size"] as const) {
+    for (const key of ["learner", "language", "font_size", "display"] as const) {
       if (config[key] === "" || config[key] === undefined || config[key] === null) {
         delete config[key];
       }
@@ -781,7 +807,7 @@ export class HalaqaFiqhCardEditor extends LitElement {
     if (!this.hass || !this._config) return nothing;
     return html`<ha-form
       .hass=${this.hass}
-      .data=${{ hide_text: true, ...this._config }}
+      .data=${{ hide_text: true, show_name: true, display: "both", ...this._config }}
       .schema=${this._schema}
       .computeLabel=${this._label}
       @value-changed=${this._changed}

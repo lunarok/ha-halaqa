@@ -37,6 +37,10 @@ const STRINGS = {
     theme: "Tajweed colours (default: the learner's theme)",
     font_size: "Arabic text size (px)",
     hide_text_default: "Hide the text of reviews (recite from memory)",
+    show_name: "Show the device name",
+    browse: "Read a surah",
+    back_today: "Back to today's work",
+    close: "Close",
   },
   fr: {
     listen: "Écouter",
@@ -74,6 +78,10 @@ const STRINGS = {
     theme: "Couleurs du tajwid (par défaut : le thème de l'apprenant)",
     font_size: "Taille du texte arabe (px)",
     hide_text_default: "Masquer le texte des révisions (réciter de mémoire)",
+    show_name: "Afficher le nom de l'équipement",
+    browse: "Lire une sourate",
+    back_today: "Revenir au programme du jour",
+    close: "Fermer",
   },
   id: {
     listen: "Dengarkan",
@@ -111,6 +119,10 @@ const STRINGS = {
     theme: "Warna tajwid (bawaan: tema santri)",
     font_size: "Ukuran teks Arab (px)",
     hide_text_default: "Sembunyikan teks murajaah (baca dari hafalan)",
+    show_name: "Tampilkan nama perangkat",
+    browse: "Baca surah",
+    back_today: "Kembali ke program hari ini",
+    close: "Tutup",
   },
   ar: {
     listen: "استماع",
@@ -147,6 +159,10 @@ const STRINGS = {
     theme: "ألوان التجويد (افتراضيًا: سمة الطالب)",
     font_size: "حجم النص العربي (px)",
     hide_text_default: "إخفاء نص المراجعات (التسميع من الحفظ)",
+    show_name: "إظهار اسم الجهاز",
+    browse: "قراءة سورة",
+    back_today: "العودة إلى برنامج اليوم",
+    close: "إغلاق",
   },
 } as const;
 

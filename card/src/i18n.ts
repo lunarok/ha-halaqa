@@ -37,6 +37,9 @@ const STRINGS = {
     theme: "Tajweed colours (default: the learner's theme)",
     font_size: "Arabic text size (px)",
     show_legend: "Show the legend",
+    show_name: "Show the device name",
+    title: "Khatm",
+    progress: "{surahs} surahs · {pct} % of the Quran",
   },
   fr: {
     translation: "Traduction affichée sous chaque verset",
@@ -73,6 +76,9 @@ const STRINGS = {
     theme: "Couleurs du tajwid (par défaut : le thème du lecteur)",
     font_size: "Taille du texte arabe (px)",
     show_legend: "Afficher la légende",
+    show_name: "Afficher le nom de l'équipement",
+    title: "Khatm",
+    progress: "{surahs} sourates · {pct} % du Coran",
   },
   ar: {
     translation: "الترجمة المعروضة تحت كل آية",
@@ -108,6 +114,9 @@ const STRINGS = {
     theme: "ألوان التجويد (افتراضيًا: ألوان القارئ)",
     font_size: "حجم النص العربي (px)",
     show_legend: "إظهار دليل الألوان",
+    show_name: "إظهار اسم الجهاز",
+    title: "الختمة",
+    progress: "{surahs} سورة · {pct} % من القرآن",
   },
   id: {
     translation: "Terjemahan di bawah setiap ayat",
@@ -144,6 +153,9 @@ const STRINGS = {
     theme: "Warna tajwid (bawaan: tema pembaca)",
     font_size: "Ukuran teks Arab (px)",
     show_legend: "Tampilkan keterangan",
+    show_name: "Tampilkan nama perangkat",
+    title: "Khatam",
+    progress: "{surahs} surah · {pct} % Al-Qur'an",
   },
 } as const;
 

@@ -13,7 +13,9 @@ import { arabicNumber, t } from "./i18n";
 import { ht, type HifzKey } from "./hifz-i18n";
 import type {
   HomeAssistant,
+  IndexResult,
   Learner,
+  PageResult,
   PageTranslation,
   PageVerse,
   Run,
@@ -45,6 +47,7 @@ interface HifzLearner {
   device_id: string | null;
   due_entity_id: string | null;
   media_player: string | null;
+  tajweed_theme?: string;
   new: HifzPassage[];
   due: HifzPassage[];
   learned_today: number;
@@ -78,6 +81,7 @@ export interface HifzCardConfig {
   hide_text?: boolean;
   translation?: string;
   media_player?: string;
+  show_name?: boolean;
 }
 
 /** @font-face must live in the document: fonts declared in a shadow root are ignored. */
@@ -101,6 +105,9 @@ export class HalaqaHifzCard extends LitElement {
   @state() private _error?: HifzKey;
   @state() private _busy = false;
   @state() private _playing?: string;
+  /** A mushaf page opened from the surah / juz / page menus, to read freely. */
+  @state() private _browse?: PageResult;
+  @state() private _index?: IndexResult;
 
   private _stamp?: string;
   private _poll?: number;
@@ -183,8 +190,11 @@ export class HalaqaHifzCard extends LitElement {
       this._error = undefined;
       const entity = status.learner?.due_entity_id;
       this._stamp = entity ? this.hass.states[entity]?.last_updated : undefined;
+      if (!this._index) {
+        this._index = await this.hass.callWS<IndexResult>({ type: "halaqa/index" });
+      }
       const items = this._items();
-      if (!items.some((p) => p.key === this._selected)) {
+      if (!this._browse && !items.some((p) => p.key === this._selected)) {
         await this._select(items[0]?.key);
       }
     } catch (err) {
@@ -207,6 +217,7 @@ export class HalaqaHifzCard extends LitElement {
   }
 
   private async _select(key?: string): Promise<void> {
+    this._browse = undefined;
     this._selected = key;
     this._passage = undefined;
     // New passages are shown, reviews are recited from memory first.
@@ -230,6 +241,30 @@ export class HalaqaHifzCard extends LitElement {
       if (state === "downloading" || state === "missing") {
         this._poll = window.setTimeout(() => {
           if (this.isConnected) void this._loadPassage();
+        }, 3000);
+      }
+    } catch {
+      this._error = "error";
+    }
+  }
+
+  /** Open a mushaf page, from the surah, juz or page menu. */
+  private async _openPage(page: number): Promise<void> {
+    if (!this.hass || !(page >= 1)) return;
+    window.clearTimeout(this._poll);
+    const msg: Record<string, unknown> = { type: "halaqa/page", page };
+    const theme = this._config?.theme ?? this._status?.learner?.tajweed_theme;
+    if (theme) msg.theme = theme;
+    if (this._config?.translation) msg.translation = this._config.translation;
+    this._selected = undefined;
+    this._passage = undefined;
+    try {
+      const data = await this.hass.callWS<PageResult>(msg);
+      this._browse = data;
+      const state = data.translation?.state;
+      if (state === "downloading" || state === "missing") {
+        this._poll = window.setTimeout(() => {
+          if (this.isConnected && this._browse?.page === page) void this._openPage(page);
         }, 3000);
       }
     } catch {
@@ -304,7 +339,9 @@ export class HalaqaHifzCard extends LitElement {
     return html`
       <ha-card>
         <div class="header">
-          <div class="title">Hifz · ${learner.name}</div>
+          <div class="title">
+            Hifz${this._config.show_name !== false ? html` · ${learner.name}` : nothing}
+          </div>
           <div class="sub">
             ${this._t("progress", {
               surahs: learner.memorized_surahs.length,
@@ -316,6 +353,8 @@ export class HalaqaHifzCard extends LitElement {
           </div>
         </div>
         ${learner.done_today ? this._renderDone(learner) : this._renderToday(learner)}
+        ${this._renderBrowse(learner)}
+        ${this._browse ? this._renderPage(this._browse) : this._renderPassage()}
         ${this._renderFooter()}
       </ha-card>
     `;
@@ -359,8 +398,126 @@ export class HalaqaHifzCard extends LitElement {
           </li>`;
         })}
       </ul>
-      ${this._renderPassage()}
     `;
+  }
+
+  /** Surah, juz and page menus, as in the Khatm card: open any page to read it. */
+  private _renderBrowse(learner: HifzLearner) {
+    const index = this._index;
+    if (!index) return nothing;
+    const page = this._browse?.page;
+    const surah = this._browse?.verses[0]?.surah;
+    const juz = this._browse?.juz;
+    const memorized = new Set(learner.memorized_surahs);
+    const go = (ev: Event) => void this._openPage(Number((ev.target as HTMLSelectElement).value));
+    const pages = Array.from({ length: index.page_count }, (_, i) => i + 1);
+    return html`<div class="browse">
+      <div class="sub">${this._t("browse")}</div>
+      <div class="menus">
+        <label class="menu surah-menu">
+          <span>${t(this._lang, "surah")}</span>
+          <select @change=${go}>
+            <option value="" ?selected=${!surah}>—</option>
+            ${index.surahs.map(
+              (s) => html`<option value=${s.start_page} ?selected=${s.number === surah}>
+                ${memorized.has(s.number) ? "✓ " : ""}${s.number}. ${s.name_ar} · ${s.name}
+              </option>`,
+            )}
+          </select>
+        </label>
+        <label class="menu">
+          <span>${t(this._lang, "juz")}</span>
+          <select @change=${go}>
+            <option value="" ?selected=${!juz}>—</option>
+            ${index.juz_start_pages.map(
+              (start, i) => html`<option value=${start} ?selected=${i + 1 === juz}>${i + 1}</option>`,
+            )}
+          </select>
+        </label>
+        <label class="menu">
+          <span>${t(this._lang, "page")}</span>
+          <select @change=${go}>
+            <option value="" ?selected=${!page}>—</option>
+            ${pages.map((p) => html`<option value=${p} ?selected=${p === page}>${p}</option>`)}
+          </select>
+        </label>
+      </div>
+    </div>`;
+  }
+
+  private _style(theme: Theme): string {
+    const fontSize = Number(this._config?.font_size) || DEFAULT_FONT_SIZE;
+    return [
+      `--halaqa-font-size:${fontSize}px`,
+      theme.background ? `--halaqa-page-bg:${theme.background}` : "",
+      theme.text_color ? `--halaqa-text:${theme.text_color}` : "",
+    ].join(";");
+  }
+
+  /** A page opened from the menus: read only, with the same colours and translation. */
+  private _renderPage(data: PageResult) {
+    const theme = data.theme;
+    const tr = data.translation;
+    const lang = tr?.info?.language ?? "";
+    const trVerses = tr?.state === "ready" ? tr.verses : undefined;
+    return html`<div class="passage">
+      <div class="page" style=${this._style(theme)}>
+        ${data.verses.map((v, i) => {
+          const start = v.ayah === 1
+            ? html`<div class="surah-banner" lang="ar" dir="rtl">
+                سُورَةُ ${this._status?.surahs[String(v.surah)]?.name_ar ?? ""}
+              </div>
+              ${v.basmala
+                ? html`<div class="basmala" lang="ar" dir="rtl">${this._runs(theme, v.basmala)}</div>`
+                : nothing}`
+            : nothing;
+          const [text, notes] = trVerses?.[i] ?? ["", ""];
+          return html`${start}
+            <div class=${trVerses ? "bi" : "flow"}>
+              <p class="text" lang="ar" dir="rtl">
+                ${this._runs(theme, v.segments)}<span class="ayah-end"
+                  >&nbsp;۝${arabicNumber(v.ayah)}</span
+                >
+              </p>
+              ${trVerses
+                ? html`<p class="tr" lang=${lang} dir="ltr">
+                      <span class="tr-num">${v.surah}:${v.ayah}</span> ${text}
+                    </p>
+                    ${notes
+                      ? html`<details class="notes" lang=${lang} dir="ltr">
+                          <summary>${t(this._lang, "footnotes")}</summary>
+                          <p>${notes}</p>
+                        </details>`
+                      : nothing}`
+                : nothing}
+            </div>`;
+        })}
+      </div>
+      ${tr?.state === "downloading" || tr?.state === "missing"
+        ? html`<div class="sub">
+            ${t(this._lang, "downloading", { progress: tr.progress ?? 0, total: tr.total ?? 114 })}
+          </div>`
+        : nothing}
+      <div class="tools">
+        ${data.page > 1
+          ? html`<button class="link" @click=${() => this._openPage(data.page - 1)}>
+              ‹ ${t(this._lang, "previous")}
+            </button>`
+          : nothing}
+        ${this._items().length
+          ? html`<button class="link" @click=${() => this._select(this._items()[0]?.key)}>
+              ${this._t("back_today")}
+            </button>`
+          : html`<button class="link" @click=${() => (this._browse = undefined)}>
+              ${this._t("close")}
+            </button>`}
+        ${data.page < data.page_count
+          ? html`<button class="link" @click=${() => this._openPage(data.page + 1)}>
+              ${t(this._lang, "next")} ›
+            </button>`
+          : nothing}
+      </div>
+    </div>`;
   }
 
   private _color(theme: Theme, run: Run): string | null {
@@ -635,6 +792,48 @@ export class HalaqaHifzCard extends LitElement {
       flex-wrap: wrap;
       gap: 8px;
     }
+    .browse {
+      padding: 8px 16px 0;
+    }
+    .menus {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto auto;
+      gap: 8px;
+      margin-top: 4px;
+    }
+    .menu {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+      color: var(--secondary-text-color);
+      font-size: 0.8em;
+    }
+    .menu select {
+      font: inherit;
+      font-size: 1.15em;
+      color: var(--primary-text-color);
+      background: var(--card-background-color, #fff);
+      border: 1px solid var(--divider-color, #ccc);
+      border-radius: 8px;
+      padding: 6px 8px;
+      min-width: 0;
+      max-width: 100%;
+    }
+    .surah-banner {
+      text-align: center;
+      font-family: "${unsafeCSS(FONT_FAMILY)}", "Amiri Quran", "Amiri", serif;
+      font-size: calc(var(--halaqa-font-size) * 0.9);
+      border: 1px solid var(--divider-color, #ccc);
+      border-radius: 8px;
+      margin: 8px 0 4px;
+    }
+    .flow {
+      display: inline;
+    }
+    .flow .text {
+      display: inline;
+    }
     .bi {
       padding: 4px 0 8px;
       border-bottom: 1px solid rgba(0, 0, 0, 0.06);
@@ -780,6 +979,7 @@ export class HalaqaHifzCardEditor extends LitElement {
       { name: "media_player", selector: { entity: { domain: "media_player" } } },
       { name: "font_size", selector: { number: { min: 16, max: 64, mode: "box" } } },
       { name: "hide_text", selector: { boolean: {} } },
+      { name: "show_name", selector: { boolean: {} } },
     ];
   }
 
@@ -805,7 +1005,7 @@ export class HalaqaHifzCardEditor extends LitElement {
     if (!this.hass || !this._config) return nothing;
     return html`<ha-form
       .hass=${this.hass}
-      .data=${{ hide_text: true, ...this._config }}
+      .data=${{ hide_text: true, show_name: true, ...this._config }}
       .schema=${this._schema}
       .computeLabel=${this._label}
       @value-changed=${this._changed}
