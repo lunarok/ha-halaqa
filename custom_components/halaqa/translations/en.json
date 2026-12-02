@@ -23,7 +23,8 @@
           "menu_options": {
             "khatm": "Khatm (complete reading of the Quran)",
             "hifz": "Hifz (memorizing the Quran)",
-            "hadith": "Hadith (An-Nawawi's 40 hadiths)"
+            "hadith": "Hadith (An-Nawawi's 40 hadiths)",
+            "fiqh": "Fiqh (Shafi'i matn)"
           }
         },
         "khatm": {
@@ -154,17 +155,80 @@
             "days_per_hadith": "A new hadith every N days (7: one a week). 0 to only revise.",
             "max_interval": "Even when known well, a hadith comes back at least this often."
           }
+        },
+        "fiqh": {
+          "title": "Add a fiqh book",
+          "description": "Study a Shafi'i fiqh matn section by section (fasl), in Arabic with a translation, then revise it. The translations are drafts to be checked by a teacher: the card says so.",
+          "data": {
+            "user_id": "User",
+            "book": "Book",
+            "language": "Translation language",
+            "days_per_unit": "Days per fasl",
+            "max_interval": "Maximum gap between two reviews (days)",
+            "exclude_tags": "Passages to leave aside"
+          },
+          "data_description": {
+            "user_id": "Progress is saved for this Home Assistant user.",
+            "book": "Books shipped with Halaqa, and the institute's own placed in the halaqa/fiqh folder of the configuration.",
+            "language": "Shown under the Arabic text. « Arabic only » shows only the Arabic.",
+            "days_per_unit": "A new fasl every N days (3 by default). 0 to only revise.",
+            "max_interval": "Even when known well, a fasl comes back at least this often.",
+            "exclude_tags": "These passages can still be read in the card, but are neither offered nor revised. Useful to study them with a teacher."
+          }
+        },
+        "fiqh_kitabs": {
+          "title": "Books (kitab) to study",
+          "description": "Choose the parts of « {book} » to study, in the book's order.",
+          "data": {
+            "kitabs": "Kitabs to study",
+            "known_kitabs": "Kitabs already studied"
+          },
+          "data_description": {
+            "kitabs": "All ticked: the whole book.",
+            "known_kitabs": "Their sections go straight into the reviews."
+          }
+        },
+        "reconfigure_fiqh": {
+          "title": "Change the fiqh plan",
+          "description": "Studied sections are kept when the plan changes, even when changing book.",
+          "data": {
+            "book": "Book",
+            "language": "Translation language",
+            "days_per_unit": "Days per fasl",
+            "max_interval": "Maximum gap between two reviews (days)",
+            "exclude_tags": "Passages to leave aside"
+          },
+          "data_description": {
+            "book": "Books shipped with Halaqa, and the institute's own placed in the halaqa/fiqh folder of the configuration.",
+            "language": "Shown under the Arabic text. « Arabic only » shows only the Arabic.",
+            "days_per_unit": "A new fasl every N days (3 by default). 0 to only revise.",
+            "max_interval": "Even when known well, a fasl comes back at least this often.",
+            "exclude_tags": "These passages can still be read in the card, but are neither offered nor revised. Useful to study them with a teacher."
+          }
+        },
+        "reconfigure_fiqh_kitabs": {
+          "title": "Kitabs to study",
+          "description": "Parts of « {book} » to study.",
+          "data": {
+            "kitabs": "Kitabs to study"
+          },
+          "data_description": {
+            "kitabs": "All ticked: the whole book."
+          }
         }
       },
       "error": {
         "end_date_required": "Choose an end date for this plan.",
-        "end_date_past": "The end date is in the past."
+        "end_date_past": "The end date is in the past.",
+        "kitabs_required": "Choose at least one kitab."
       },
       "abort": {
         "no_user_available": "Every Home Assistant user already has a khatm.",
         "reconfigure_successful": "The device was updated.",
         "no_user_available_hifz": "Every Home Assistant user already has a hifz.",
-        "no_user_available_hadith": "Every Home Assistant user already follows the hadiths."
+        "no_user_available_hadith": "Every Home Assistant user already follows the hadiths.",
+        "no_user_available_fiqh": "Every Home Assistant user already follows a fiqh book.",
+        "no_fiqh_book": "No fiqh book could be read."
       }
     }
   },
@@ -245,6 +309,12 @@
         "id": "Indonesian",
         "ar": "Arabic only"
       }
+    },
+    "fiqh_tag": {
+      "options": {
+        "historique": "Historical passages (slavery)",
+        "sensible": "Sensitive passages (to see with a teacher)"
+      }
     }
   },
   "entity": {
@@ -299,6 +369,21 @@
       },
       "hadith_next_review": {
         "name": "Next hadith review"
+      },
+      "fiqh_new_today": {
+        "name": "Fasl to study"
+      },
+      "fiqh_reviews_due": {
+        "name": "Fiqh reviews due"
+      },
+      "fiqh_learned": {
+        "name": "Fasl studied"
+      },
+      "fiqh_progress": {
+        "name": "Fiqh book studied"
+      },
+      "fiqh_next_review": {
+        "name": "Next fiqh review"
       }
     },
     "binary_sensor": {
@@ -310,6 +395,9 @@
       },
       "hadith_done_today": {
         "name": "Today's hadiths done"
+      },
+      "fiqh_done_today": {
+        "name": "Today's fiqh done"
       }
     },
     "button": {
@@ -352,11 +440,11 @@
     },
     "review": {
       "name": "Grade a recitation",
-      "description": "Records how well a Quran passage or a hadith was recited. Without an item, the most overdue review, then the next new passage or hadith.",
+      "description": "Records how well a Quran passage, a hadith or a fiqh section was recited. Without an item, the most overdue review, then the next new passage, hadith or section.",
       "fields": {
         "device_id": {
           "name": "Device",
-          "description": "Hifz or Hadith device to update. By default, the user who runs the action."
+          "description": "Hifz, Hadith or Fiqh device to update. By default, the user who runs the action."
         },
         "grade": {
           "name": "Grade",
@@ -364,13 +452,13 @@
         },
         "item": {
           "name": "Item",
-          "description": "Key of the passage or hadith, e.g. quran:surah:67, quran:range:2:1-2:5 or hadith:nawawi40:1."
+          "description": "Key of the passage, hadith or section, e.g. quran:surah:67, quran:range:2:1-2:5, hadith:nawawi40:1 or fiqh:abu_shuja.siyam.01."
         }
       }
     },
     "mark_memorized": {
       "name": "Mark as already known",
-      "description": "Adds surahs or hadiths already known to the reviews.",
+      "description": "Adds surahs, hadiths or fiqh sections already known to the reviews.",
       "fields": {
         "device_id": {
           "name": "Device",
@@ -383,6 +471,10 @@
         "hadiths": {
           "name": "Hadiths",
           "description": "Numbers of An-Nawawi's hadiths, e.g. [1, 2, 3]."
+        },
+        "fiqh_units": {
+          "name": "Fiqh sections",
+          "description": "Ids of sections (abu_shuja.siyam.01) or kitabs (siyam) of the book followed."
         }
       }
     },
@@ -392,11 +484,11 @@
       "fields": {
         "device_id": {
           "name": "Device",
-          "description": "Hifz or Hadith device to update. By default, the user who runs the action."
+          "description": "Hifz, Hadith or Fiqh device to update. By default, the user who runs the action."
         },
         "item": {
           "name": "Item",
-          "description": "Key of the passage or hadith, e.g. quran:surah:67 or hadith:nawawi40:1."
+          "description": "Key of the passage, hadith or section, e.g. quran:surah:67, hadith:nawawi40:1 or fiqh:abu_shuja.siyam.01."
         }
       }
     },
@@ -474,6 +566,15 @@
     },
     "no_hadith_for_user": {
       "message": "No Hadith device is linked to this user. Choose one."
+    },
+    "unknown_fiqh_learner": {
+      "message": "This device is not a Halaqa Fiqh device."
+    },
+    "no_fiqh_for_user": {
+      "message": "No Fiqh device is linked to this user. Choose one."
+    },
+    "fiqh_book_unavailable": {
+      "message": "The fiqh book of this device could not be read."
     }
   }
 }

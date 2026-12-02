@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from typing import TYPE_CHECKING
+from typing import TYPE_CHECKING, Any
 
 import voluptuous as vol
 from homeassistant.config_entries import ConfigEntryState
@@ -19,12 +19,16 @@ from .const import (
     CONF_RECITER,
     CONF_REPEAT,
     ATTR_GRADE,
+    ATTR_FIQH_UNITS,
     ATTR_HADITHS,
     ATTR_ITEM,
     ATTR_SURAHS,
     ATTR_PAGES,
     ATTR_TO_PAGE,
     DOMAIN,
+    MODULE_FIQH,
+    MODULE_HADITH,
+    MODULE_HIFZ,
     SERVICE_MARK_MEMORIZED,
     SERVICE_MARK_READ,
     SERVICE_PLAY,
@@ -33,14 +37,17 @@ from .const import (
     SERVICE_REVIEW,
     SERVICE_START_KHATM,
 )
+from .fiqh import PREFIX as FIQH_PREFIX
 from .hadith import HADITH_COUNT
 from .hadith import PREFIX as HADITH_PREFIX
 from .review import GRADES
 
 if TYPE_CHECKING:
     from .coordinator import HalaqaCoordinator
-    from .hadith_coordinator import HadithCoordinator
     from .hifz_coordinator import HifzCoordinator
+
+# Modules with reviews, in the order a call without item or device picks them
+REVIEW_MODULES = (MODULE_HIFZ, MODULE_HADITH, MODULE_FIQH)
 
 LEARNER_SCHEMA = {vol.Optional(ATTR_DEVICE_ID): cv.string}
 
@@ -77,9 +84,11 @@ MARK_MEMORIZED_SCHEMA = vol.All(
                 cv.ensure_list,
                 [vol.All(vol.Coerce(int), vol.Range(min=1, max=HADITH_COUNT))],
             ),
+            # Unit ids (abu_shuja.siyam.01) or kitab ids (siyam) of the fiqh book
+            vol.Optional(ATTR_FIQH_UNITS): vol.All(cv.ensure_list, [cv.string]),
         }
     ),
-    cv.has_at_least_one_key(ATTR_SURAHS, ATTR_HADITHS),
+    cv.has_at_least_one_key(ATTR_SURAHS, ATTR_HADITHS, ATTR_FIQH_UNITS),
 )
 PLAY_SCHEMA = vol.Schema(
     {
@@ -106,84 +115,66 @@ def _loaded_entry(hass: HomeAssistant):
     raise ServiceValidationError(translation_domain=DOMAIN, translation_key="not_loaded")
 
 
+def _resolve_module(
+    hass: HomeAssistant, call: ServiceCall, module: str
+) -> tuple[Any, str]:
+    """Return a module's coordinator and the subentry targeted by a call.
+
+    The device given in ``device_id`` (a « Hifz », « Hadith » or « Fiqh »
+    device); without it, the learner of that module for the Home Assistant
+    user who called the service.
+    """
+    coordinator = getattr(_loaded_entry(hass).runtime_data, module)
+    subs = coordinator.module_subentries()
+    if device_id := call.data.get(ATTR_DEVICE_ID):
+        device = dr.async_get(hass).async_get(device_id)
+        if device:
+            for domain, identifier in device.identifiers:
+                if domain == DOMAIN and identifier in subs:
+                    return coordinator, identifier
+        raise ServiceValidationError(
+            translation_domain=DOMAIN, translation_key=f"unknown_{module}_learner"
+        )
+    user_id = call.context.user_id
+    if user_id and (sub := coordinator.subentry_for_user(user_id)):
+        return coordinator, sub.subentry_id
+    raise ServiceValidationError(
+        translation_domain=DOMAIN, translation_key=f"no_{module}_for_user"
+    )
+
+
 def _resolve_hifz(hass: HomeAssistant, call: ServiceCall) -> tuple[HifzCoordinator, str]:
-    """Return the hifz coordinator and the hifz subentry targeted by a call.
+    """Return the hifz coordinator and the hifz subentry targeted by a call."""
+    return _resolve_module(hass, call, MODULE_HIFZ)
 
-    The device given in ``device_id`` (a « Hifz » device); without it, the
-    hifz learner of the Home Assistant user who called the service.
+
+def _review_module(hass: HomeAssistant, call: ServiceCall) -> str:
+    """Return the module a review call is about: hifz, hadith or fiqh.
+
+    The item's prefix (``hadith:``, ``fiqh:``) or the device says so; without
+    either, the Quran (hifz) comes first, then the hadiths, then the fiqh, for
+    someone who only follows some of them.
     """
-    coordinator: HifzCoordinator = _loaded_entry(hass).runtime_data.hifz
-    subs = coordinator.module_subentries()
+    item = str(call.data.get(ATTR_ITEM, ""))
+    if item.startswith(HADITH_PREFIX):
+        return MODULE_HADITH
+    if item.startswith(FIQH_PREFIX):
+        return MODULE_FIQH
+    runtime = _loaded_entry(hass).runtime_data
     if device_id := call.data.get(ATTR_DEVICE_ID):
         device = dr.async_get(hass).async_get(device_id)
-        if device:
-            for domain, identifier in device.identifiers:
-                if domain == DOMAIN and identifier in subs:
-                    return coordinator, identifier
-        raise ServiceValidationError(
-            translation_domain=DOMAIN, translation_key="unknown_hifz_learner"
-        )
+        for module in REVIEW_MODULES:
+            subs = getattr(runtime, module).module_subentries()
+            if device and any(d == DOMAIN and i in subs for d, i in device.identifiers):
+                return module
+        return MODULE_HIFZ
+    if item:
+        return MODULE_HIFZ
     user_id = call.context.user_id
-    if user_id and (sub := coordinator.subentry_for_user(user_id)):
-        return coordinator, sub.subentry_id
-    raise ServiceValidationError(
-        translation_domain=DOMAIN, translation_key="no_hifz_for_user"
-    )
-
-
-def _resolve_hadith(
-    hass: HomeAssistant, call: ServiceCall
-) -> tuple[HadithCoordinator, str]:
-    """Return the hadith coordinator and the hadith subentry targeted by a call.
-
-    The device given in ``device_id`` (a « Hadith » device); without it, the
-    hadith learner of the Home Assistant user who called the service.
-    """
-    coordinator: HadithCoordinator = _loaded_entry(hass).runtime_data.hadith
-    subs = coordinator.module_subentries()
-    if device_id := call.data.get(ATTR_DEVICE_ID):
-        device = dr.async_get(hass).async_get(device_id)
-        if device:
-            for domain, identifier in device.identifiers:
-                if domain == DOMAIN and identifier in subs:
-                    return coordinator, identifier
-        raise ServiceValidationError(
-            translation_domain=DOMAIN, translation_key="unknown_hadith_learner"
-        )
-    user_id = call.context.user_id
-    if user_id and (sub := coordinator.subentry_for_user(user_id)):
-        return coordinator, sub.subentry_id
-    raise ServiceValidationError(
-        translation_domain=DOMAIN, translation_key="no_hadith_for_user"
-    )
-
-
-def _is_hadith_call(hass: HomeAssistant, call: ServiceCall) -> bool:
-    """Return True if a review call is about a hadith rather than the Quran.
-
-    A hadith item (``hadith:...``) or a « Hadith » device says so; without
-    either, the Quran (hifz) comes first, then the hadiths for someone who
-    only follows them.
-    """
-    if str(call.data.get(ATTR_ITEM, "")).startswith(HADITH_PREFIX):
-        return True
-    hadith = _loaded_entry(hass).runtime_data.hadith
-    if device_id := call.data.get(ATTR_DEVICE_ID):
-        device = dr.async_get(hass).async_get(device_id)
-        subs = hadith.module_subentries()
-        return bool(
-            device
-            and any(d == DOMAIN and i in subs for d, i in device.identifiers)
-        )
-    if call.data.get(ATTR_ITEM):
-        return False
-    user_id = call.context.user_id
-    hifz = _loaded_entry(hass).runtime_data.hifz
-    return bool(
-        user_id
-        and hifz.subentry_for_user(user_id) is None
-        and hadith.subentry_for_user(user_id) is not None
-    )
+    for module in REVIEW_MODULES:
+        if user_id and getattr(runtime, module).subentry_for_user(user_id):
+            return module
+    return MODULE_HIFZ
 
 
 def _resolve(hass: HomeAssistant, call: ServiceCall) -> tuple[HalaqaCoordinator, str]:
@@ -238,11 +229,9 @@ def async_setup_services(hass: HomeAssistant) -> None:
         await coordinator.async_start_khatm(subentry_id)
 
     async def _review(call: ServiceCall) -> None:
-        coordinator: HifzCoordinator | HadithCoordinator
-        if _is_hadith_call(hass, call):
-            coordinator, subentry_id = _resolve_hadith(hass, call)
-        else:
-            coordinator, subentry_id = _resolve_hifz(hass, call)
+        coordinator, subentry_id = _resolve_module(
+            hass, call, _review_module(hass, call)
+        )
         try:
             key = await coordinator.async_review(
                 subentry_id, call.data[ATTR_GRADE], call.data.get(ATTR_ITEM)
@@ -263,15 +252,21 @@ def async_setup_services(hass: HomeAssistant) -> None:
             hifz, subentry_id = _resolve_hifz(hass, call)
             await hifz.async_mark_memorized(subentry_id, surahs)
         if hadiths := call.data.get(ATTR_HADITHS):
-            hadith, subentry_id = _resolve_hadith(hass, call)
+            hadith, subentry_id = _resolve_module(hass, call, MODULE_HADITH)
             await hadith.async_mark_known(subentry_id, hadiths)
+        if units := call.data.get(ATTR_FIQH_UNITS):
+            fiqh, subentry_id = _resolve_module(hass, call, MODULE_FIQH)
+            try:
+                await fiqh.async_mark_known(subentry_id, units)
+            except ValueError as err:
+                raise ServiceValidationError(
+                    translation_domain=DOMAIN, translation_key="fiqh_book_unavailable"
+                ) from err
 
     async def _remove_review(call: ServiceCall) -> None:
-        coordinator: HifzCoordinator | HadithCoordinator
-        if _is_hadith_call(hass, call):
-            coordinator, subentry_id = _resolve_hadith(hass, call)
-        else:
-            coordinator, subentry_id = _resolve_hifz(hass, call)
+        coordinator, subentry_id = _resolve_module(
+            hass, call, _review_module(hass, call)
+        )
         if not await coordinator.async_remove(subentry_id, call.data[ATTR_ITEM]):
             raise ServiceValidationError(
                 translation_domain=DOMAIN,

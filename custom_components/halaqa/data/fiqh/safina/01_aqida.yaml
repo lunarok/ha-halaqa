@@ -1,0 +1,30 @@
+# Halaqa : livret de fiqh chafiite, format halaqa-fiqh/1
+# Safinat an-Naja, Salim ibn Sumayr al-Hadrami (m. 1270 H), d'après le livret de l'Institut
+format: halaqa-fiqh/1
+book:
+  id: safina
+  title: {ar: "سفينة النجا فيما يجب على العبد لمولاه", fr: "Safînat an-Najâ (Le Navire du salut)", en: "The Ship of Salvation (Safinat an-Naja)", id: "Safinatun Najah"}
+  author: {ar: "سالم بن عبد الله بن سمير الحضرمي", fr: "Sâlim ibn Sumayr al-Hadramî (m. 1270 H)"}
+kitab:
+  id: aqida
+  order: 1
+  title: {ar: "مقدمة العقيدة", fr: "Préambule : les fondements de la foi", en: "Preamble: the foundations of faith", id: "Mukadimah: dasar-dasar iman"}
+provenance:
+  text_ar:
+    source: "Livret de l'Institut, édition corrigée (encadrés « Le texte de la Safîna (matn) »), chapitres 1"
+    license: public-domain
+    note: "Matn non vocalisé, repris du livret tel quel (ponctuation normalisée). Les passages abrégés dans le livret (« ... ») sont signalés dans notes_ar. Une unité = un chapitre du livret."
+  translations: {by: "Claude (IA), terminologie du livret de l'Institut", date: "2026-12-02", license: TBD}
+units:
+  - id: safina.aqida.01
+    title: {ar: "أركان الإسلام والإيمان", fr: "Les piliers de l'islam et de la foi", en: "The pillars of Islam and of faith", id: "Rukun Islam dan rukun iman"}
+    text_ar: |
+      الحمد لله رب العالمين، وبه نستعين على أمور الدنيا والدين، وصلى الله وسلم على سيدنا محمد خاتم النبيين، وآله وصحبه أجمعين، ولا حول ولا قوة إلا بالله العلي العظيم. فصل: أركان الإسلام خمسة: شهادة أن لا إله إلا الله وأن محمدا رسول الله، وإقام الصلاة، وإيتاء الزكاة، وصوم رمضان، وحج البيت من استطاع إليه سبيلا. فصل: أركان الإيمان ستة: أن تؤمن بالله، وملائكته، وكتبه، ورسله، وباليوم الآخر، وبالقدر خيره وشره من الله تعالى. فصل: ومعنى لا إله إلا الله: لا معبود بحق في الوجود إلا الله.
+    text:
+      fr: |
+        Louange à Allah, Seigneur des mondes ; c'est Lui dont nous implorons l'aide pour les affaires de ce monde et de la religion. Qu'Allah prie sur notre maître Muhammad, le sceau des prophètes, ainsi que sur sa famille et tous ses compagnons, et qu'Il les salue. Il n'y a de force ni de puissance qu'en Allah, le Très-Haut, l'Immense. Section : les piliers de l'islam sont cinq : attester qu'il n'y a de divinité qu'Allah et que Muhammad est le messager d'Allah ; accomplir la prière ; donner la zakât ; jeûner le mois de Ramadân ; et faire le pèlerinage à la Maison pour qui en a la possibilité. Section : les piliers de la foi sont six : que tu croies en Allah, en Ses anges, en Ses livres, en Ses messagers, au Jour dernier, et au destin, son bien et son mal, qui vient d'Allah le Très-Haut. Section : le sens de « lâ ilâha illa Llâh » est : rien n'est adoré à juste titre dans l'existence, si ce n'est Allah.
+      en: |
+        Praise be to Allah, Lord of the worlds; from Him we seek help in the affairs of this world and of religion. May Allah bless and grant peace to our master Muhammad, the seal of the prophets, and to all his family and companions. There is no might nor power except with Allah, the Most High, the Most Great. Section: the pillars of Islam are five: testifying that there is no god but Allah and that Muhammad is the messenger of Allah; establishing the prayer; giving zakat; fasting Ramadan; and pilgrimage to the House for whoever is able to make his way to it. Section: the pillars of faith are six: that you believe in Allah, His angels, His books, His messengers, the Last Day, and in destiny, its good and its bad, being from Allah the Exalted. Section: the meaning of "la ilaha illa Llah" is: nothing is rightfully worshipped in existence except Allah.
+      id: |
+        Segala puji bagi Allah, Tuhan semesta alam; kepada-Nya kami memohon pertolongan atas urusan dunia dan agama. Semoga Allah melimpahkan shalawat dan salam kepada junjungan kita Muhammad, penutup para nabi, beserta keluarga dan seluruh sahabatnya. Tiada daya dan kekuatan kecuali dengan Allah Yang Mahatinggi lagi Mahaagung. Pasal: rukun Islam ada lima: bersaksi bahwa tiada tuhan selain Allah dan bahwa Muhammad adalah utusan Allah, mendirikan shalat, menunaikan zakat, berpuasa Ramadhan, dan haji ke Baitullah bagi yang mampu menempuh perjalanan ke sana. Pasal: rukun iman ada enam: engkau beriman kepada Allah, malaikat-malaikat-Nya, kitab-kitab-Nya, rasul-rasul-Nya, hari akhir, dan kepada takdir, baik dan buruknya, dari Allah Ta'ala. Pasal: makna "La ilaha illallah" adalah: tidak ada yang disembah dengan hak dalam wujud ini kecuali Allah.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}

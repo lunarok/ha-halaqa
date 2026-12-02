@@ -1,0 +1,71 @@
+# Halaqa : livret de fiqh chafiite, format halaqa-fiqh/1
+# Al-Muqaddima al-Hadramiyya (Masa'il at-ta'lim), 'Abdallah ibn 'Abd ar-Rahman Bafadl al-Hadrami (m. 918 H)
+format: halaqa-fiqh/1
+book:
+  id: hadramiyya
+  title: {ar: "المقدمة الحضرمية", fr: "La Muqaddima Hadramiyya", en: "The Hadrami Primer (al-Muqaddima al-Hadramiyya)", id: "Al-Muqaddimah al-Hadhramiyyah"}
+  author: {ar: "عبد الله بن عبد الرحمن بافضل الحضرمي", fr: "'Abdallah Bafadl al-Hadrami (m. 918 H)"}
+kitab:
+  id: udhiya
+  order: 6
+  title: {ar: "باب الأضحية والعقيقة", fr: "Le sacrifice de l'Aïd et la 'aqiqa", en: "The sacrifice of Eid and the 'aqiqa", id: "Kurban dan akikah"}
+provenance:
+  text_ar:
+    source: "al-Maktaba al-Shamela, livre 6125 (tahqiq Majid al-Hamawi, ad-Dar al-Muttahida, Damas, 2e éd. 1413 H), « bab al-udhiya », « fasl fi l-'aqiqa » et dernier fasl (fin du livre)"
+    url: "https://shamela.ws/book/6125"
+    license: public-domain
+    note: "Vocalisation partielle reprise telle quelle de Shamela. Notes du muhaqqiq non reprises. Ponctuation ajoutée. Le texte du livre s'arrête sur le fasl des interdits liés aux cheveux."
+  translations: {by: "Claude (IA)", date: "2026-12-01", license: TBD}
+units:
+  - id: hadramiyya.udhiya.01
+    title: {ar: "حكم الأضحية وما يجزئ منها", fr: "Statut du sacrifice et bêtes valables", en: "Ruling of the sacrifice and valid animals", id: "Hukum kurban dan hewan yang sah"}
+    text_ar: |
+      بَاب الْأُضْحِية: هِيَ سنة مُؤَكدَة، لَا تجب إِلَّا بِالنذرِ، وَبِقَوْلِهِ: هَذِه أضْحِية، أَو جَعلتهَا أضْحِية. وَلَا يجزىء إِلَّا الْإِبِل وَالْبَقر وَالْغنم، وأفضلها بَدَنَة، ثمَّ بقرة، ثمَّ ضائنة، ثمَّ عنز، ثمَّ شرك من بَدَنَة، وَسبع شِيَاه أفضل من الْبَدنَة. وأفضلها الْبَيْضَاء، ثمَّ الصَّفْرَاء، ثمَّ الغبراء، ثمَّ البلقاء، ثمَّ السَّوْدَاء، ثمَّ الْحَمْرَاء. وَشَرطهَا من الْإِبِل أَن يكون لَهَا خمس سِنِين تَامَّة، وَمن الْبَقر والمعز سنتَيْن تامتين، وَمن الضَّأْن سنة تَامَّة، وَأَن لَا تكون جرباء وَإِن قل، وَلَا شَدِيدَة العرج، وَلَا عجفاء، وَلَا مَجْنُونَة، وَلَا عمياء، وَلَا عوراء، وَلَا مَرِيضَة مَرضا يفْسد لَحمهَا، وَأَن لَا يبين شَيْء من أذنها وَإِن قل، أَو لسانها، أَو ضرْعهَا، أَو أليتها، وَلَا شَيْء ظَاهر من فَخذهَا، وَأَن لَا تذْهب جَمِيع أسنانها.
+    text:
+      fr: |
+        Le sacrifice (udhiya) est une sunna fortement recommandée. Il ne devient obligatoire que par un vœu, ou si l'on dit : « Ceci est une udhiya » ou « J'en ai fait une udhiya ». Seuls sont valables les chameaux, les bovins et les ovins-caprins. Le meilleur est une chamelle (badana), puis une vache, puis un mouton (brebis), puis une chèvre, puis une part dans une chamelle ; sept moutons valent mieux qu'une chamelle. La meilleure couleur est le blanc, puis le jaune, puis le gris poussiéreux, puis le pie (noir et blanc), puis le noir, puis le roux. Les conditions : pour le chameau, avoir cinq ans révolus ; pour la vache et la chèvre, deux ans révolus ; pour le mouton, un an révolu. La bête ne doit pas avoir la gale, même légère, ni boiter fortement, ni être très maigre, ni être folle, ni aveugle, ni borgne, ni atteinte d'une maladie qui gâte sa viande. Aucune partie de son oreille, même petite, de sa langue, de sa mamelle ou de sa queue grasse ne doit avoir été retranchée, ni une partie visible de sa cuisse ; et elle ne doit pas avoir perdu toutes ses dents.
+      en: |
+        The sacrifice (udhiya) is an emphasised sunna. It only becomes obligatory by a vow, or by saying: "This is an udhiya" or "I have made it an udhiya". Only camels, cattle and sheep and goats are valid. The best is a camel (badana), then a cow, then a sheep (ewe), then a goat, then a share in a camel; seven sheep are better than one camel. The best colour is white, then yellow, then dusty grey, then piebald, then black, then red. The conditions: for a camel, five full years; for cattle and goats, two full years; for sheep, one full year. It must not have mange, even slight, nor a severe limp, nor be emaciated, mad, blind, one-eyed, or ill with an illness that spoils its meat. No part of its ear, however small, its tongue, udder or fat tail may have been cut off, nor any visible part of its thigh; and it must not have lost all its teeth.
+      id: |
+        Bab kurban: kurban adalah sunnah muakkadah, tidak wajib kecuali dengan nazar, dan dengan ucapannya: "Ini adalah kurban" atau "Aku jadikan ia kurban". Tidak sah kecuali unta, sapi, dan kambing. Yang paling utama adalah unta (badanah), kemudian sapi, kemudian domba betina, kemudian kambing kacang betina, kemudian bagian dari seekor unta; tujuh ekor kambing lebih utama daripada seekor unta. Yang paling utama warnanya putih, kemudian kuning, kemudian abu-abu, kemudian belang, kemudian hitam, kemudian merah. Syaratnya: unta berumur lima tahun penuh, sapi dan kambing kacang dua tahun penuh, dan domba satu tahun penuh; tidak berkudis walaupun sedikit, tidak sangat pincang, tidak sangat kurus, tidak gila, tidak buta, tidak buta sebelah, dan tidak sakit dengan penyakit yang merusak dagingnya; tidak terpotong sedikit pun dari telinganya walaupun sedikit, lidahnya, ambingnya, atau ekornya yang berlemak, dan tidak ada bagian pahanya yang tampak (terpotong); dan tidak hilang seluruh giginya.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: hadramiyya.udhiya.02
+    title: {ar: "النية والوقت والتصدق بالأضحية", fr: "Intention, moment et distribution du sacrifice", en: "Intention, time and distribution of the sacrifice", id: "Niat, waktu, dan menyedekahkan kurban"}
+    text_ar: |
+      وَأَن يَنْوِي التَّضْحِيَة بهَا عِنْد الذّبْح أَو قبله. وَوقت التَّضْحِيَة بعد طُلُوع الشَّمْس يَوْم النَّحْر، ومضي قدر رَكْعَتَيْنِ وخطبتين، ويمتد إِلَى آخر أَيَّام التَّشْرِيق. وَيجب التَّصَدُّق من لَحمهَا نيئا، وَلَا يجوز بيع شَيْء مِنْهَا، وَيتَصَدَّق بِجَمِيعِ الْمَنْذُورَة. وَيكرهُ أَن يزِيل شَيْئا من شعره أَو غَيره فِي عشر ذِي الْحجَّة حَتَّى يُضحي.
+    text:
+      fr: |
+        Il faut aussi avoir l'intention du sacrifice au moment d'égorger ou avant. Le temps du sacrifice commence après le lever du soleil le jour du Sacrifice (Yawm an-Nahr), une fois écoulé le temps de deux rak'a et de deux sermons, et se prolonge jusqu'à la fin des jours de tashriq. Il est obligatoire de donner en aumône une partie de sa viande crue. Il n'est permis de rien en vendre. La bête vouée par un vœu est donnée en aumône en totalité. Il est déconseillé (makruh) d'enlever quoi que ce soit de ses cheveux ou autre (poils, ongles) pendant les dix premiers jours de Dhu l-Hijja, jusqu'à ce qu'on ait sacrifié.
+      en: |
+        One must also intend the sacrifice at the time of slaughter or before. The time of the sacrifice begins after sunrise on the Day of Sacrifice (Yawm an-Nahr), once the time of two rak'as and two sermons has passed, and lasts until the end of the days of tashriq. It is obligatory to give some of its meat raw in charity. Selling any of it is not permitted. A vowed animal is given away in charity in full. It is disliked (makruh) to remove any of one's hair or anything else (body hair, nails) during the first ten days of Dhu l-Hijja until one has sacrificed.
+      id: |
+        Dan hendaknya ia berniat berkurban dengannya ketika menyembelih atau sebelumnya. Waktu berkurban adalah setelah terbit matahari pada hari Nahr dan berlalu kadar dua rakaat dan dua khutbah, dan berlanjut sampai akhir hari-hari tasyriq. Wajib menyedekahkan sebagian dagingnya dalam keadaan mentah, tidak boleh menjual sesuatu pun darinya, dan kurban nazar disedekahkan seluruhnya. Makruh menghilangkan sesuatu dari rambutnya atau lainnya pada sepuluh hari Dzulhijjah sampai ia berkurban.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: hadramiyya.udhiya.03
+    title: {ar: "فصل في العقيقة", fr: "La 'aqiqa (sacrifice de naissance)", en: "The 'aqiqa (birth sacrifice)", id: "Akikah"}
+    text_ar: |
+      فصل فِي الْعَقِيقَة: والعقيقة سنة كالأضحية، ووقتها من الْولادَة إِلَى الْبلُوغ، ثمَّ يعق عَن نَفسه، وَالْأَفْضَل فِي الْيَوْم السَّابِع، فَإِن لم يذبح فِيهِ فَفِي الرَّابِع عشر، وَإِلَّا فَفِي الْحَادِي وَالْعِشْرين. والأكمل شَاتَان للذّكر، وَأَن لَا يكسر عظمها، وَأَن يتَصَدَّق بِهِ مطبوخا وبحلو، والإرسال أكمل. وَيسن حلق شعره بعد الذّبْح، وَالتَّصَدُّق بزنته ذَهَبا ثمَّ فضَّة، وتحنيكه بِتَمْر ثمَّ حُلْو. وَيكرهُ تلطيخ رَأسه بِالدَّمِ، وَلَا بَأْس بالزعفران.
+    text:
+      fr: |
+        La 'aqiqa est une sunna, comme la udhiya (mêmes conditions). Son temps va de la naissance jusqu'à la puberté ; après, la personne la fait pour elle-même. Le mieux est le septième jour ; si l'on n'a pas égorgé ce jour-là, alors le quatorzième, sinon le vingt-et-unième. Le plus complet est deux moutons pour un garçon, ne pas briser les os de la bête, et en donner la viande en aumône cuite et avec quelque chose de sucré ; la faire porter (aux bénéficiaires) est plus complet. Il est recommandé de raser les cheveux de l'enfant après l'égorgement et de donner en aumône leur poids en or, sinon en argent, et de lui faire le tahnik avec une datte, sinon avec quelque chose de sucré. Il est déconseillé (makruh) de lui enduire la tête du sang de la bête ; il n'y a pas de mal à utiliser du safran.
+      en: |
+        The 'aqiqa is a sunna, like the udhiya. Its time is from birth until puberty; after that, the person performs it for himself. Best is on the seventh day; if not slaughtered then, on the fourteenth, otherwise on the twenty-first. Most complete is two sheep for a boy, not breaking its bones, and giving it in charity cooked and with something sweet; sending it (to the recipients) is more complete. It is sunna to shave the child's hair after the slaughter and give its weight in gold in charity, otherwise in silver, and to do tahnik for him with a date, otherwise with something sweet. It is disliked (makruh) to smear his head with blood; there is no harm in saffron.
+      id: |
+        Fasal tentang akikah: akikah adalah sunnah seperti kurban. Waktunya dari kelahiran sampai baligh, kemudian (setelah itu) ia mengakikahi dirinya sendiri. Yang paling utama pada hari ketujuh; jika tidak disembelih pada hari itu, maka pada hari keempat belas, dan jika tidak, maka pada hari kedua puluh satu. Yang paling sempurna adalah dua ekor kambing untuk anak laki-laki, tidak mematahkan tulangnya, dan menyedekahkannya dalam keadaan dimasak dan dengan sesuatu yang manis; mengantarkannya lebih sempurna. Disunnahkan mencukur rambut (si anak) setelah penyembelihan dan bersedekah seberat rambutnya berupa emas, kemudian perak, serta mentahniknya dengan kurma, kemudian sesuatu yang manis. Makruh melumuri kepalanya dengan darah, dan tidak mengapa dengan za'faran.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: hadramiyya.udhiya.04
+    title: {ar: "فصل في محرمات تتعلق بالشعر ونحوه", fr: "Interdits liés aux cheveux et à l'apparence", en: "Prohibitions concerning hair and the like", id: "Larangan yang berkaitan dengan rambut dan semisalnya"}
+    text_ar: |
+      فصل فِي مُحرمَات تتَعَلَّق بالشعر وَنَحْوه: وَيحرم تسويد الشيب، وَوصل الشّعْر، وتفليج الْأَسْنَان، والوشم، والحناء للرجل بِلَا حَاجَة.
+    tags: [sensible]
+    text:
+      fr: |
+        Sont interdits : teindre en noir les cheveux blancs, ajouter des cheveux (rajouts), limer les dents pour les écarter, le tatouage, et le henné pour l'homme sans nécessité.
+      en: |
+        The following are forbidden: dyeing grey hair black, attaching hair extensions, filing the teeth apart, tattooing, and henna for a man without need.
+      id: |
+        Fasal tentang hal-hal haram yang berkaitan dengan rambut dan semisalnya: haram menyemir uban dengan warna hitam, menyambung rambut, merenggangkan gigi, bertato, dan memakai inai bagi laki-laki tanpa kebutuhan.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}

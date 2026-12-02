@@ -7,7 +7,12 @@ from homeassistant.core import HomeAssistant
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 
 from . import HalaqaConfigEntry
-from .entity import HalaqaHadithEntity, HalaqaHifzEntity, HalaqaLearnerEntity
+from .entity import (
+    HalaqaFiqhEntity,
+    HalaqaHadithEntity,
+    HalaqaHifzEntity,
+    HalaqaLearnerEntity,
+)
 
 
 async def async_setup_entry(
@@ -32,6 +37,12 @@ async def async_setup_entry(
     for subentry_id in hadith.module_subentries():
         async_add_entities(
             [HadithDoneSensor(hadith, subentry_id, "hadith_done_today")],
+            config_subentry_id=subentry_id,
+        )
+    fiqh = entry.runtime_data.fiqh
+    for subentry_id in fiqh.module_subentries():
+        async_add_entities(
+            [FiqhDoneSensor(fiqh, subentry_id, "fiqh_done_today")],
             config_subentry_id=subentry_id,
         )
 
@@ -62,3 +73,13 @@ class HadithDoneSensor(HalaqaHadithEntity, BinarySensorEntity):
     def is_on(self) -> bool:
         """Return True if nothing is left for today."""
         return self.learner.status.done_today
+
+
+class FiqhDoneSensor(HalaqaFiqhEntity, BinarySensorEntity):
+    """On when today's new unit is studied and every review is done."""
+
+    @property
+    def is_on(self) -> bool | None:
+        """Return True if nothing is left for today."""
+        status = self.learner.status
+        return status.done_today if status else None

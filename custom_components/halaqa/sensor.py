@@ -1,4 +1,4 @@
-"""Sensors: khatm, hifz and hadith, one set per learner and module."""
+"""Sensors: khatm, hifz, hadith and fiqh, one set per learner and module."""
 
 from __future__ import annotations
 
@@ -19,7 +19,14 @@ from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 
 from . import HalaqaConfigEntry
 from .coordinator import LearnerStatus
-from .entity import HalaqaHadithEntity, HalaqaHifzEntity, HalaqaLearnerEntity
+from .entity import (
+    HalaqaFiqhEntity,
+    HalaqaHadithEntity,
+    HalaqaHifzEntity,
+    HalaqaLearnerEntity,
+)
+from .fiqh import unit_key
+from .fiqh_coordinator import FiqhLearner
 from .hadith import hadith_key
 from .hadith_coordinator import HadithLearner
 from .hifz import Passage
@@ -234,6 +241,87 @@ HADITH_SENSORS: tuple[HadithSensorDescription, ...] = (
 )
 
 
+def _fiqh_title(f: FiqhLearner, unit_id: str) -> str | None:
+    unit = f.book.units.get(unit_id) if f.book else None
+    return unit.title_in(f.language)[:255] if unit else None
+
+
+def _fiqh_unit(f: FiqhLearner, unit_id: str) -> dict[str, Any]:
+    unit = f.book.units.get(unit_id) if f.book else None
+    return {
+        "item": unit_key(unit_id),
+        "unit": unit_id,
+        "kitab": unit.kitab if unit else None,
+        "title": _fiqh_title(f, unit_id),
+    }
+
+
+@dataclass(frozen=True, kw_only=True)
+class FiqhSensorDescription(SensorEntityDescription):
+    """Describe a fiqh sensor. Only called when the learner's book is read."""
+
+    value_fn: Callable[[FiqhLearner], int | float | str | date | None]
+    attrs_fn: Callable[[FiqhLearner], dict[str, Any]] | None = None
+
+
+FIQH_SENSORS: tuple[FiqhSensorDescription, ...] = (
+    FiqhSensorDescription(
+        key="fiqh_new_today",
+        # The title of today's unit, in the learner's language
+        value_fn=lambda f: _fiqh_title(f, f.status.new[0]) if f.status.new else None,
+        attrs_fn=lambda f: {
+            **(
+                _fiqh_unit(f, f.status.new[0])
+                if f.status.new
+                else {"item": None, "unit": None, "kitab": None, "title": None}
+            ),
+            "learned_today": f.status.learned_today,
+            "next_new": f.status.next_new.isoformat() if f.status.next_new else None,
+            "days_per_unit": f.plan.days_per_unit,
+            "finished": f.status.finished,
+        },
+    ),
+    FiqhSensorDescription(
+        key="fiqh_reviews_due",
+        value_fn=lambda f: len(f.status.due),
+        attrs_fn=lambda f: {
+            "units": [
+                {
+                    **_fiqh_unit(f, d.unit_id),
+                    "stage": d.stage,
+                    "overdue_days": d.overdue_days,
+                }
+                for d in f.status.due[:MAX_LISTED]
+            ],
+            "reviewed_today": f.status.reviewed_today,
+        },
+    ),
+    FiqhSensorDescription(
+        key="fiqh_learned",
+        state_class=SensorStateClass.MEASUREMENT,
+        value_fn=lambda f: len(f.status.learned),
+        attrs_fn=lambda f: {
+            "book": f.plan.book,
+            "total": f.status.total,
+            "stages": f.status.stages,
+            "language": f.language,
+        },
+    ),
+    FiqhSensorDescription(
+        key="fiqh_progress",
+        native_unit_of_measurement=PERCENTAGE,
+        state_class=SensorStateClass.MEASUREMENT,
+        suggested_display_precision=0,
+        value_fn=lambda f: f.status.progress,
+    ),
+    FiqhSensorDescription(
+        key="fiqh_next_review",
+        device_class=SensorDeviceClass.DATE,
+        value_fn=lambda f: f.status.next_review,
+    ),
+)
+
+
 async def async_setup_entry(
     hass: HomeAssistant,
     entry: HalaqaConfigEntry,
@@ -256,6 +344,12 @@ async def async_setup_entry(
     for subentry_id in hadith.module_subentries():
         async_add_entities(
             [HadithSensor(hadith, subentry_id, desc) for desc in HADITH_SENSORS],
+            config_subentry_id=subentry_id,
+        )
+    fiqh = entry.runtime_data.fiqh
+    for subentry_id in fiqh.module_subentries():
+        async_add_entities(
+            [FiqhSensor(fiqh, subentry_id, desc) for desc in FIQH_SENSORS],
             config_subentry_id=subentry_id,
         )
 
@@ -325,5 +419,30 @@ class HadithSensor(HalaqaHadithEntity, SensorEntity):
     def extra_state_attributes(self) -> dict[str, Any] | None:
         """Return extra attributes."""
         if self.entity_description.attrs_fn is None:
+            return None
+        return self.entity_description.attrs_fn(self.learner)
+
+
+class FiqhSensor(HalaqaFiqhEntity, SensorEntity):
+    """A fiqh sensor."""
+
+    entity_description: FiqhSensorDescription
+
+    def __init__(self, coordinator, subentry_id: str, description) -> None:
+        """Initialize."""
+        super().__init__(coordinator, subentry_id, description.key)
+        self.entity_description = description
+
+    @property
+    def native_value(self) -> int | float | str | date | None:
+        """Return the state."""
+        if self.learner.status is None:
+            return None
+        return self.entity_description.value_fn(self.learner)
+
+    @property
+    def extra_state_attributes(self) -> dict[str, Any] | None:
+        """Return extra attributes."""
+        if self.entity_description.attrs_fn is None or self.learner.status is None:
             return None
         return self.entity_description.attrs_fn(self.learner)

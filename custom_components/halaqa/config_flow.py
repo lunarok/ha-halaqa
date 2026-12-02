@@ -1,7 +1,7 @@
 """Config flow for Halaqa.
 
 One Halaqa entry per Home Assistant instance. Each subentry follows one
-module (khatm, hifz, hadith; fiqh later) for one Home Assistant user,
+module (khatm, hifz, hadith, fiqh) for one Home Assistant user,
 with its own settings. Adding one starts with a menu: which module to add.
 """
 
@@ -34,7 +34,12 @@ from homeassistant.helpers.selector import (
 from homeassistant.util import dt as dt_util
 
 from .const import (
+    CONF_BOOK,
     CONF_DAILY_AMOUNT,
+    CONF_DAYS_PER_UNIT,
+    CONF_EXCLUDE_TAGS,
+    CONF_KITABS,
+    CONF_KNOWN_KITABS,
     CONF_DAYS,
     CONF_DAYS_PER_HADITH,
     CONF_KNOWN_HADITHS,
@@ -61,6 +66,7 @@ from .const import (
     DEFAULT_NEW_PER_DAY,
     DEFAULT_VERSES_PER_PASSAGE,
     DOMAIN,
+    MODULE_FIQH,
     MODULE_HADITH,
     MODULE_HIFZ,
     MODULE_KHATM,
@@ -76,6 +82,18 @@ from .const import (
     subentry_title,
 )
 from .audio import DEFAULT_REPEAT, DEFAULT_RECITER, MODE_PASSAGE, MODES, RECITERS
+from .fiqh import (
+    DEFAULT_DAYS_PER_UNIT,
+    DEFAULT_MAX_INTERVAL as DEFAULT_FIQH_MAX_INTERVAL,
+)
+from .fiqh_library import (
+    DEFAULT_BOOK,
+    LANGUAGES as FIQH_LANGUAGES,
+    TAGS as FIQH_TAGS,
+    FiqhBook,
+    async_get_fiqh_library,
+    localized,
+)
 from .hadith import (
     DEFAULT_DAYS_PER_HADITH,
     DEFAULT_MAX_INTERVAL as DEFAULT_HADITH_MAX_INTERVAL,
@@ -312,8 +330,79 @@ def _hadith_data(user_input: dict[str, Any]) -> dict[str, Any]:
     }
 
 
+def _fiqh_schema(defaults: dict[str, Any], books: list[SelectOptionDict]) -> dict:
+    book = defaults.get(CONF_BOOK, DEFAULT_BOOK)
+    if book not in [b["value"] for b in books] and books:
+        book = books[0]["value"]
+    return {
+        vol.Required(CONF_BOOK, default=book): SelectSelector(
+            SelectSelectorConfig(options=books, mode=SelectSelectorMode.LIST)
+        ),
+        vol.Required(
+            CONF_LANGUAGE, default=defaults.get(CONF_LANGUAGE, DEFAULT_LANGUAGE)
+        ): SelectSelector(
+            SelectSelectorConfig(
+                options=list(FIQH_LANGUAGES),
+                translation_key=CONF_LANGUAGE,
+                mode=SelectSelectorMode.LIST,
+            )
+        ),
+        vol.Required(
+            CONF_DAYS_PER_UNIT,
+            default=defaults.get(CONF_DAYS_PER_UNIT, DEFAULT_DAYS_PER_UNIT),
+        ): NumberSelector(
+            NumberSelectorConfig(min=0, max=60, mode=NumberSelectorMode.BOX)
+        ),
+        vol.Required(
+            CONF_MAX_INTERVAL,
+            default=defaults.get(CONF_MAX_INTERVAL, DEFAULT_FIQH_MAX_INTERVAL),
+        ): NumberSelector(
+            NumberSelectorConfig(min=7, max=365, mode=NumberSelectorMode.BOX)
+        ),
+        vol.Optional(
+            CONF_EXCLUDE_TAGS, default=list(defaults.get(CONF_EXCLUDE_TAGS, []))
+        ): SelectSelector(
+            SelectSelectorConfig(
+                options=list(FIQH_TAGS),
+                translation_key="fiqh_tag",
+                multiple=True,
+                mode=SelectSelectorMode.LIST,
+            )
+        ),
+    }
+
+
+def _fiqh_data(user_input: dict[str, Any]) -> dict[str, Any]:
+    return {
+        CONF_BOOK: user_input[CONF_BOOK],
+        CONF_LANGUAGE: user_input[CONF_LANGUAGE],
+        CONF_DAYS_PER_UNIT: int(user_input[CONF_DAYS_PER_UNIT]),
+        CONF_MAX_INTERVAL: int(user_input[CONF_MAX_INTERVAL]),
+        CONF_EXCLUDE_TAGS: list(user_input.get(CONF_EXCLUDE_TAGS, [])),
+    }
+
+
+def _kitab_options(book: FiqhBook, language: str) -> list[SelectOptionDict]:
+    """Return the kitabs of a book, « 1. Purification (كتاب الطهارة) »."""
+    options = []
+    for index, kitab in enumerate(book.kitabs, start=1):
+        label = localized(kitab.title, language) or kitab.id
+        if language != "ar" and kitab.title.get("ar"):
+            label = f"{label} ({kitab.title['ar']})"
+        options.append(SelectOptionDict(value=kitab.id, label=f"{index}. {label}"))
+    return options
+
+
+def _selected_kitabs(book: FiqhBook, selected: list[str]) -> list[str]:
+    """Return the kitabs to store: none means the whole book."""
+    selected = [k.id for k in book.kitabs if k.id in selected]
+    return [] if len(selected) == len(book.kitabs) else selected
+
+
 class LearnerSubentryFlow(ConfigSubentryFlow):
     """Add or change a module (khatm...) for a Home Assistant user."""
+
+    _fiqh: dict[str, Any]
 
     async def _user_options(self, module: str) -> list[SelectOptionDict]:
         """Return the users that do not follow this module yet."""
@@ -462,11 +551,176 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
         )
         return self.async_show_form(step_id="hadith", data_schema=schema)
 
+    async def _book_options(self) -> list[SelectOptionDict]:
+        """Return the fiqh books that can be read, bundled then the institute's."""
+        library = await async_get_fiqh_library(self.hass)
+        books = await library.async_load_all()
+        language = self.hass.config.language or "en"
+        return [
+            SelectOptionDict(
+                value=book.id,
+                label=book.title_in(language)
+                + (
+                    f" ({book.title['ar']})"
+                    if language != "ar" and book.title.get("ar")
+                    else ""
+                ),
+            )
+            for book in books.values()
+        ]
+
+    async def _book(self, book_id: str) -> FiqhBook | None:
+        return await (await async_get_fiqh_library(self.hass)).async_get(book_id)
+
+    async def async_step_fiqh(
+        self, user_input: dict[str, Any] | None = None
+    ) -> SubentryFlowResult:
+        """Add a fiqh book for a user: the book, language and pace."""
+        options = await self._user_options(MODULE_FIQH)
+        if not options:
+            return self.async_abort(reason="no_user_available_fiqh")
+        books = await self._book_options()
+        if not books:
+            return self.async_abort(reason="no_fiqh_book")
+
+        if user_input is not None:
+            user_id = user_input[CONF_USER_ID]
+            self._fiqh = {
+                CONF_USER_ID: user_id,
+                "label": next(o["label"] for o in options if o["value"] == user_id),
+                **_fiqh_data(user_input),
+            }
+            return await self.async_step_fiqh_kitabs()
+
+        schema = vol.Schema(
+            {
+                vol.Required(CONF_USER_ID): SelectSelector(
+                    SelectSelectorConfig(options=options)
+                ),
+                **_fiqh_schema({}, books),
+            }
+        )
+        return self.async_show_form(step_id="fiqh", data_schema=schema)
+
+    async def async_step_fiqh_kitabs(
+        self, user_input: dict[str, Any] | None = None
+    ) -> SubentryFlowResult:
+        """Choose the kitabs to study, and those already studied."""
+        book = await self._book(self._fiqh[CONF_BOOK])
+        if book is None:
+            return self.async_abort(reason="no_fiqh_book")
+        errors: dict[str, str] = {}
+        if user_input is not None and not user_input.get(CONF_KITABS):
+            errors[CONF_KITABS] = "kitabs_required"
+        elif user_input is not None:
+            data = {k: v for k, v in self._fiqh.items() if k != "label"}
+            user_id = data.pop(CONF_USER_ID)
+            return self.async_create_entry(
+                title=subentry_title(MODULE_FIQH, self._fiqh["label"]),
+                data={
+                    CONF_MODULE: MODULE_FIQH,
+                    CONF_USER_ID: user_id,
+                    **data,
+                    CONF_KITABS: _selected_kitabs(
+                        book, user_input.get(CONF_KITABS) or []
+                    ),
+                    CONF_KNOWN_KITABS: list(user_input.get(CONF_KNOWN_KITABS, [])),
+                },
+                unique_id=f"{MODULE_FIQH}:{user_id}",
+            )
+        kitabs = _kitab_options(book, self._fiqh[CONF_LANGUAGE])
+        schema = vol.Schema(
+            {
+                vol.Required(
+                    CONF_KITABS, default=[k["value"] for k in kitabs]
+                ): SelectSelector(
+                    SelectSelectorConfig(
+                        options=kitabs, multiple=True, mode=SelectSelectorMode.LIST
+                    )
+                ),
+                vol.Optional(CONF_KNOWN_KITABS, default=[]): SelectSelector(
+                    SelectSelectorConfig(
+                        options=kitabs, multiple=True, mode=SelectSelectorMode.LIST
+                    )
+                ),
+            }
+        )
+        return self.async_show_form(
+            step_id="fiqh_kitabs",
+            data_schema=schema,
+            errors=errors,
+            description_placeholders={"book": book.title_in(self._fiqh[CONF_LANGUAGE])},
+        )
+
+    async def async_step_reconfigure_fiqh(
+        self, user_input: dict[str, Any] | None = None
+    ) -> SubentryFlowResult:
+        """Change a fiqh plan. Studied units are kept, book by book."""
+        subentry = self._get_reconfigure_subentry()
+        books = await self._book_options()
+        if user_input is not None:
+            self._fiqh = _fiqh_data(user_input)
+            return await self.async_step_reconfigure_fiqh_kitabs()
+        return self.async_show_form(
+            step_id="reconfigure_fiqh",
+            data_schema=vol.Schema(_fiqh_schema(dict(subentry.data), books)),
+        )
+
+    async def async_step_reconfigure_fiqh_kitabs(
+        self, user_input: dict[str, Any] | None = None
+    ) -> SubentryFlowResult:
+        """Change the kitabs studied."""
+        subentry = self._get_reconfigure_subentry()
+        book = await self._book(self._fiqh[CONF_BOOK])
+        if book is None:
+            return self.async_abort(reason="no_fiqh_book")
+        errors: dict[str, str] = {}
+        if user_input is not None and not user_input.get(CONF_KITABS):
+            errors[CONF_KITABS] = "kitabs_required"
+        elif user_input is not None:
+            return self.async_update_and_abort(
+                self._get_entry(),
+                subentry,
+                data={
+                    CONF_MODULE: MODULE_FIQH,
+                    CONF_USER_ID: subentry.data[CONF_USER_ID],
+                    **self._fiqh,
+                    CONF_KITABS: _selected_kitabs(
+                        book, user_input.get(CONF_KITABS) or []
+                    ),
+                },
+            )
+        kitabs = _kitab_options(book, self._fiqh[CONF_LANGUAGE])
+        current = [
+            k
+            for k in subentry.data.get(CONF_KITABS) or []
+            if subentry.data.get(CONF_BOOK) == book.id
+        ]
+        schema = vol.Schema(
+            {
+                vol.Required(
+                    CONF_KITABS, default=current or [k["value"] for k in kitabs]
+                ): SelectSelector(
+                    SelectSelectorConfig(
+                        options=kitabs, multiple=True, mode=SelectSelectorMode.LIST
+                    )
+                ),
+            }
+        )
+        return self.async_show_form(
+            step_id="reconfigure_fiqh_kitabs",
+            data_schema=schema,
+            errors=errors,
+            description_placeholders={"book": book.title_in(self._fiqh[CONF_LANGUAGE])},
+        )
+
     async def async_step_reconfigure(
         self, user_input: dict[str, Any] | None = None
     ) -> SubentryFlowResult:
         """Change a learner's settings."""
         subentry = self._get_reconfigure_subentry()
+        if subentry_module(subentry.data) == MODULE_FIQH:
+            return await self.async_step_reconfigure_fiqh(user_input)
         if subentry_module(subentry.data) == MODULE_HIFZ:
             return await self.async_step_reconfigure_hifz(user_input)
         if subentry_module(subentry.data) == MODULE_HADITH:

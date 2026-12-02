@@ -13,8 +13,9 @@ Halaqa (حلقة, « cercle d'étude ») est une intégration Home Assistant pou
 - [6. Couleurs du tajwid](#6-couleurs-du-tajwid)
 - [7. Traduction du sens des versets](#7-traduction-du-sens-des-versets)
 - [8. Hadith : les 40 hadiths de Nawawi](#8-hadith--les-40-hadiths-de-nawawi)
-- [9. Exemples d'automatisations](#9-exemples-dautomatisations)
-- [10. Questions fréquentes](#10-questions-fréquentes)
+- [9. Fiqh : étudier un matn chafiite](#9-fiqh--étudier-un-matn-chafiite)
+- [10. Exemples d'automatisations](#10-exemples-dautomatisations)
+- [11. Questions fréquentes](#11-questions-fréquentes)
 
 ---
 
@@ -41,7 +42,7 @@ a la sienne. Sur la page de l'intégration, cliquez sur **Ajouter un
    - **Khatm** : lecture complète du Coran ;
    - **Hifz** : mémorisation du Coran ;
    - **Hadith** : les 40 hadiths de Nawawi ;
-   - (le fiqh s'ajoutera à cette liste) ;
+   - **Fiqh** : un matn de fiqh chafiite (Safina, Abu Shuja', Hadramiyya) ;
 2. l'**utilisateur** Home Assistant concerné ;
 3. les réglages du module (voir plus bas).
 
@@ -334,7 +335,89 @@ Les actions du hifz servent aussi aux hadiths : `halaqa.review` avec
 hadiths), `halaqa.mark_memorized` avec `hadiths: [1, 2, 3]`,
 `halaqa.remove_review` avec `item: hadith:nawawi40:3`.
 
-## 9. Exemples d'automatisations
+## 9. Fiqh : étudier un matn chafiite
+
+Le module Fiqh fait étudier un **matn de fiqh chafiite** fasl par fasl (un
+fasl est une courte section du livre), dans l'ordre du livre, puis le fait
+réviser avec le même moteur que le hifz et les hadiths. Chaque fasl s'affiche
+**en arabe avec sa traduction** (français, anglais ou indonésien).
+
+Livres fournis :
+
+| Livre | Contenu | Fasl |
+|---|---|---|
+| **Safînat an-Najâ** (par défaut) | d'après le livret de l'institut : foi, pureté, prière, funérailles, zakat, jeûne | 26 |
+| **Matn Abi Shuja'** | 'ibadat, héritage, mariage | 71 |
+| **Al-Muqaddima al-Hadramiyya** | 'ibadat, livre entier | 126 |
+
+> ⚠️ **Brouillons à faire relire.** Le texte arabe vient de sources du
+> domaine public, et certaines coquilles restent à vérifier sur la copie de
+> l'institut. Les traductions ont été faites par une IA : **aucune n'a encore
+> été relue par un enseignant**. La carte l'indique sous chaque fasl, tant que
+> le fasl n'est pas marqué « validé » dans son fichier.
+
+### Réglages
+
+| Réglage | Choix |
+|---|---|
+| Livre | un des livres ci-dessus, ou un livret de l'institut (voir plus bas) |
+| Langue de la traduction | français, anglais, indonésien, ou **arabe seul** |
+| Jours par fasl | 3 par défaut ; `0` pour seulement réviser |
+| Écart maximal entre deux révisions | 60 jours par défaut |
+| Passages à laisser de côté | « historiques » (esclavage) et/ou « sensibles » : ils restent lisibles mais ne sont ni proposés ni révisés |
+| Kitab à étudier | 2e écran : les parties du livre (pureté, prière…) ; toutes par défaut |
+| Kitab déjà étudiés | leurs fasl entrent directement dans les révisions |
+
+Changer de livre ne perd rien : chaque livre garde sa progression.
+
+### Ajouter le livret de l'institut
+
+Un livre est un dossier de fichiers YAML (format `halaqa-fiqh/1`, un fichier
+par kitab, comme dans `custom_components/halaqa/data/fiqh/`). Déposez-le dans
+`/config/halaqa/fiqh/<identifiant>/` puis redémarrez Home Assistant : il
+apparaît dans la liste des livres. Un dossier qui porte le nom d'un livre
+fourni (`safina`…) le remplace, par exemple par une version relue. Le champ
+`validation` de chaque fasl (`draft`, `reviewed`, `validated`) fait
+disparaître l'avertissement de la carte une fois le fasl validé.
+
+### Entités
+
+| Entité | Rôle |
+|---|---|
+| Fasl à étudier | titre du fasl du jour (attributs `item`, `unit`, `kitab`) |
+| Révisions de fiqh dues | nombre (attribut `units`) |
+| Fasl étudiés | nombre (attributs `book`, `total`) |
+| Livre de fiqh étudié | % du programme choisi |
+| Prochaine révision de fiqh | date |
+| Fiqh du jour terminé | `on` quand tout est fait pour aujourd'hui |
+
+### Carte « Halaqa Fiqh »
+
+- en haut, le **programme du jour** : le nouveau fasl et les révisions ;
+- une **révision** commence texte masqué, avec seulement le titre du fasl :
+  rappelez-vous son contenu, puis **Afficher le texte** et notez **Bien su**,
+  **Hésitant** ou **Oublié** ;
+- les avertissements (« texte arabe à vérifier », « traduction en
+  brouillon ») et les étiquettes du fasl s'affichent au-dessus du texte ;
+- **Lire un fasl** ouvre n'importe quel fasl du livre, classé par kitab ;
+- **Sources** donne l'origine du texte arabe et de la traduction.
+
+```yaml
+type: custom:halaqa-fiqh-card
+learner: <id de l'équipement>  # par défaut : l'utilisateur connecté
+language: fr                   # fr, en, id ou ar (arabe seul)
+font_size: 22
+hide_text: true                # réviser de mémoire
+```
+
+### Actions
+
+`halaqa.review` avec `item: fiqh:safina.tahara.01` (ou sans `item` pour
+quelqu'un qui ne suit que le fiqh), `halaqa.mark_memorized` avec
+`fiqh_units: [tahara, safina.salat.01]` (un kitab entier ou des fasl),
+`halaqa.remove_review` avec `item: fiqh:safina.tahara.01`.
+
+## 10. Exemples d'automatisations
 
 Remplacez les identifiants par les vôtres (page de l'équipement).
 Les exemples avec Fajr utilisent l'intégration
@@ -409,7 +492,7 @@ actions:
       device_id: <équipement khatm>
 ```
 
-## 10. Questions fréquentes
+## 11. Questions fréquentes
 
 **La carte dit « Vous n'êtes pas encore lecteur Halaqa ».**
 Ajoutez un équipement du module voulu pour cet utilisateur (§ 2), ou

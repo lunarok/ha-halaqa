@@ -1,0 +1,151 @@
+# Halaqa : livret de fiqh chafiite, format halaqa-fiqh/1
+format: halaqa-fiqh/1
+book: {id: abu_shuja}
+kitab:
+  id: zakat
+  order: 3
+  title: {ar: "كتاب الزكاة", fr: "Livre de la zakat", en: "Book of zakat", id: "Kitab Zakat"}
+provenance:
+  text_ar:
+    source: "al-Maktaba al-Shamela, livre 11370 (éd. 'Alam al-Kutub), pages 16 à 18"
+    url: "https://shamela.ws/book/11370"
+    license: public-domain
+    note: "Texte non vocalisé. Coquilles évidentes corrigées, listées dans notes_ar."
+  translations: {by: "Claude (IA)", date: "2026-12-01", license: TBD}
+units:
+  - id: abu_shuja.zakat.01
+    title: {ar: "ما تجب فيه الزكاة وشروطها", fr: "Les biens soumis à la zakat et leurs conditions", en: "Wealth subject to zakat and its conditions", id: "Harta yang wajib dizakati dan syaratnya"}
+    text_ar: |
+      تجب الزكاة في خمسة أشياء وهي: المواشي، والأثمان، والزروع، والثمار، وعروض التجارة. فأما المواشي فتجب الزكاة في ثلاثة أجناس منها وهي: الإبل، والبقر، والغنم. وشرائط وجوبها ستة أشياء: الإسلام، والحرية، والملك التام، والنصاب، والحول، والسوم. وأما الأثمان فشيئان: الذهب والفضة، وشرائط وجوب الزكاة فيها خمسة أشياء: الإسلام، والحرية، والملك التام، والنصاب، والحول. وأما الزروع فتجب الزكاة فيها بثلاثة شرائط: أن يكون مما يزرعه الآدميون، وأن يكون قوتا مدخرا، وأن يكون نصابا وهو خمسة أوسق لا قشر عليها. وأما الثمار فتجب الزكاة في شيئين منها: ثمرة النخل وثمرة الكرم، وشرائط وجوب الزكاة فيها أربعة أشياء: الإسلام، والحرية، والملك التام، والنصاب. وأما عروض التجارة فتجب الزكاة فيها بالشرائط المذكورة في الأثمان.
+    text:
+      fr: |
+        La zakat est due sur cinq choses : le bétail, l'or et l'argent (athman), les céréales, les fruits et les marchandises. Pour le bétail, elle est due sur trois espèces : les chameaux, les bovins et les ovins-caprins. Ses conditions sont six : l'islam, la liberté, la pleine propriété, le seuil (nisab), une année lunaire écoulée (hawl), et que les bêtes paissent librement. L'athman sont deux : l'or et l'argent ; les conditions de leur zakat sont cinq : l'islam, la liberté, la pleine propriété, le nisab et le hawl. Pour les céréales, la zakat est due à trois conditions : que ce soit une plante cultivée par les hommes ; un aliment de base qui se conserve ; et qu'elle atteigne le nisab, soit cinq wasq sans enveloppe. Pour les fruits, elle est due sur deux : les dattes et le raisin ; ses conditions sont quatre : l'islam, la liberté, la pleine propriété et le nisab. Pour les marchandises, la zakat est due aux mêmes conditions que pour l'or et l'argent.
+      en: |
+        Zakat is due on five things: livestock, gold and silver (athman), crops, fruits and trade goods. For livestock, it is due on three kinds: camels, cattle, and sheep and goats. Its conditions are six: Islam, freedom, full ownership, the minimum amount (nisab), the passing of a lunar year (hawl), and free grazing. Athman are two things: gold and silver; the conditions of zakat on them are five: Islam, freedom, full ownership, nisab and hawl. For crops, zakat is due under three conditions: that it is something people cultivate; that it is a staple food that can be stored; and that it reaches the nisab, which is five wasq without husks. For fruits, zakat is due on two: dates and grapes; its conditions are four: Islam, freedom, full ownership and nisab. For trade goods, zakat is due under the conditions mentioned for gold and silver.
+      id: |
+        Zakat wajib pada lima hal: binatang ternak, emas dan perak (atsman), tanaman, buah-buahan, dan barang dagangan. Adapun binatang ternak, zakat wajib pada tiga jenis: unta, sapi, dan kambing. Syarat wajibnya ada enam: Islam, merdeka, milik sempurna, mencapai nishab, mencapai haul, dan digembalakan (sa'imah). Adapun atsman ada dua: emas dan perak; syarat wajib zakatnya ada lima: Islam, merdeka, milik sempurna, nishab, dan haul. Adapun tanaman, wajib zakat dengan tiga syarat: termasuk yang ditanam manusia; merupakan makanan pokok yang dapat disimpan; dan mencapai nishab, yaitu lima wasaq tanpa kulit. Adapun buah-buahan, zakat wajib pada dua: kurma dan anggur; syarat wajibnya ada empat: Islam, merdeka, milik sempurna, dan nishab. Adapun barang dagangan, wajib zakat dengan syarat-syarat yang disebutkan pada atsman.
+    notes_ar: ["«الأتمان» ← «الأثمان»", "«والحربة» ← «والحرية»"]
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: abu_shuja.zakat.02
+    title: {ar: "نصاب الإبل", fr: "Le nisab des chameaux", en: "The nisab of camels", id: "Nishab unta"}
+    text_ar: |
+      فصل: وأول نصاب الإبل خمس وفيها شاة، وفي عشر شاتان، وفي خمس عشرة ثلاث شياه، وفي عشرين أربع شياه، وفي خمس وعشرين بنت مخاض، وفي ست وثلاثين بنت لبون، وفي ست وأربعين حقة، وفي إحدى وستين جذعة، وفي ست وسبعين بنتا لبون، وفي إحدى وتسعين حقتان، وفي مائة وإحدى وعشرين ثلاث بنات لبون، ثم في كل أربعين بنت لبون، وفي كل خمسين حقة.
+    text:
+      fr: |
+        Le premier nisab des chameaux est de cinq, avec une brebis à donner ; pour dix, deux brebis ; pour quinze, trois brebis ; pour vingt, quatre brebis ; pour vingt-cinq, une chamelle d'un an (bint makhad) ; pour trente-six, une chamelle de deux ans (bint labun) ; pour quarante-six, une chamelle de trois ans (hiqqa) ; pour soixante et un, une chamelle de quatre ans (jadha'a) ; pour soixante-seize, deux bint labun ; pour quatre-vingt-onze, deux hiqqa ; pour cent vingt et un, trois bint labun. Ensuite, pour chaque quarantaine une bint labun, et pour chaque cinquantaine une hiqqa.
+      en: |
+        The first nisab of camels is five, on which one sheep is due; on ten, two sheep; on fifteen, three sheep; on twenty, four sheep; on twenty-five, a one-year-old she-camel (bint makhad); on thirty-six, a two-year-old she-camel (bint labun); on forty-six, a three-year-old she-camel (hiqqa); on sixty-one, a four-year-old she-camel (jadha'a); on seventy-six, two bint labun; on ninety-one, two hiqqa; on one hundred and twenty-one, three bint labun. Then on every forty, one bint labun, and on every fifty, one hiqqa.
+      id: |
+        Nishab pertama unta adalah lima ekor, zakatnya seekor kambing; pada sepuluh ekor dua kambing; pada lima belas ekor tiga kambing; pada dua puluh ekor empat kambing; pada dua puluh lima ekor seekor bintu makhadh (unta betina umur setahun); pada tiga puluh enam ekor seekor bintu labun (umur dua tahun); pada empat puluh enam ekor seekor hiqqah (umur tiga tahun); pada enam puluh satu ekor seekor jadza'ah (umur empat tahun); pada tujuh puluh enam ekor dua bintu labun; pada sembilan puluh satu ekor dua hiqqah; pada seratus dua puluh satu ekor tiga bintu labun. Kemudian setiap empat puluh ekor seekor bintu labun, dan setiap lima puluh ekor seekor hiqqah.
+    notes_ar: ["«شياة» ← «شياه»"]
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: abu_shuja.zakat.03
+    title: {ar: "نصاب البقر", fr: "Le nisab des bovins", en: "The nisab of cattle", id: "Nishab sapi"}
+    text_ar: |
+      فصل: وأول نصاب البقر ثلاثون وفيها تبيع، وفي أربعين مسنة، وعلى هذا فقس.
+    text:
+      fr: |
+        Le premier nisab des bovins est de trente, avec un veau d'un an (tabi') à donner ; pour quarante, une génisse de deux ans (musinna). Le reste se calcule de la même façon.
+      en: |
+        The first nisab of cattle is thirty, on which a one-year-old calf (tabi') is due; on forty, a two-year-old cow (musinna). Calculate the rest on this basis.
+      id: |
+        Nishab pertama sapi adalah tiga puluh ekor, zakatnya seekor tabi' (umur setahun); pada empat puluh ekor seekor musinnah (umur dua tahun). Seterusnya dikiaskan seperti ini.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: abu_shuja.zakat.04
+    title: {ar: "نصاب الغنم", fr: "Le nisab des ovins et caprins", en: "The nisab of sheep and goats", id: "Nishab kambing"}
+    text_ar: |
+      فصل: وأول نصاب الغنم أربعون وفيها شاة جذعة من الضأن أو ثنية من المعز، وفي مائة وإحدى وعشرين شاتان، وفي مائتين وواحدة ثلاث شياه، وفي أربعمائة أربع شياه، ثم في كل مائة شاة.
+    text:
+      fr: |
+        Le premier nisab des ovins et caprins est de quarante, avec une brebis à donner : un mouton d'un an (jadha'a) ou une chèvre de deux ans (thaniyya). Pour cent vingt et un, deux brebis ; pour deux cent un, trois brebis ; pour quatre cents, quatre brebis ; ensuite une brebis pour chaque centaine.
+      en: |
+        The first nisab of sheep and goats is forty, on which one animal is due: a one-year-old sheep (jadha'a) or a two-year-old goat (thaniyya). On one hundred and twenty-one, two; on two hundred and one, three; on four hundred, four; then one for every hundred.
+      id: |
+        Nishab pertama kambing adalah empat puluh ekor, zakatnya seekor jadza'ah dari domba (umur setahun) atau tsaniyyah dari kambing kacang (umur dua tahun). Pada seratus dua puluh satu ekor dua ekor kambing; pada dua ratus satu ekor tiga ekor kambing; pada empat ratus ekor empat ekor kambing; kemudian setiap seratus ekor seekor kambing.
+    notes_ar: ["«شياة» ← «شياه»"]
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: abu_shuja.zakat.05
+    title: {ar: "زكاة الخليطين", fr: "La zakat des troupeaux associés", en: "Zakat of mixed herds", id: "Zakat dua orang yang berserikat (khulthah)"}
+    text_ar: |
+      فصل: والخليطان يزكيان زكاة الواحد بسبع شرائط: إذا كان المراح واحدا، والمسرح واحدا، والمرعى واحدا، والفحل واحدا، والمشرب واحدا، والحالب واحدا، وموضع الحلب واحدا.
+    text:
+      fr: |
+        Deux associés dont les troupeaux sont mêlés paient la zakat comme un seul propriétaire, à sept conditions : un même enclos de nuit, un même lieu de départ au pâturage, un même pâturage, un même mâle reproducteur, un même abreuvoir, un même trayeur et un même lieu de traite.
+      en: |
+        Two partners whose herds are mixed pay zakat as one owner under seven conditions: the same night enclosure, the same gathering place for grazing, the same pasture, the same stud, the same watering place, the same milker and the same milking place.
+      id: |
+        Dua orang yang mencampurkan ternaknya berzakat seperti zakat satu orang dengan tujuh syarat: kandangnya satu, tempat berkumpul sebelum digembalakan satu, tempat penggembalaan satu, pejantannya satu, tempat minumnya satu, pemerahnya satu, dan tempat memerahnya satu.
+    notes_ar: ["«بسبعة شرائط» ← «بسبع شرائط»"]
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: abu_shuja.zakat.06
+    title: {ar: "نصاب الذهب والفضة", fr: "Le nisab de l'or et de l'argent", en: "The nisab of gold and silver", id: "Nishab emas dan perak"}
+    text_ar: |
+      فصل: ونصاب الذهب عشرون مثقالا، وفيه ربع العشر وهو نصف مثقال، وفيما زاد بحسابه. ونصاب الورق مائتا درهم، وفيه ربع العشر وهو خمسة دراهم، وفيما زاد بحسابه. ولا تجب في الحلي المباح زكاة.
+    text:
+      fr: |
+        Le nisab de l'or est de vingt mithqal ; on en donne le quart du dixième (2,5 %), soit un demi-mithqal, et au-delà en proportion. Le nisab de l'argent est de deux cents dirhams ; on en donne le quart du dixième, soit cinq dirhams, et au-delà en proportion. Il n'y a pas de zakat sur les bijoux licites.
+      en: |
+        The nisab of gold is twenty mithqal, on which a quarter of a tenth (2.5%) is due, which is half a mithqal, and proportionally on any excess. The nisab of silver is two hundred dirhams, on which a quarter of a tenth is due, which is five dirhams, and proportionally on any excess. No zakat is due on permitted jewellery.
+      id: |
+        Nishab emas adalah dua puluh mitsqal, zakatnya seperempat puluh (2,5%), yaitu setengah mitsqal, dan kelebihannya dihitung sesuai kadarnya. Nishab perak adalah dua ratus dirham, zakatnya seperempat puluh, yaitu lima dirham, dan kelebihannya dihitung sesuai kadarnya. Tidak wajib zakat pada perhiasan yang mubah.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: abu_shuja.zakat.07
+    title: {ar: "نصاب الزروع والثمار", fr: "Le nisab des céréales et des fruits", en: "The nisab of crops and fruits", id: "Nishab tanaman dan buah-buahan"}
+    text_ar: |
+      فصل: ونصاب الزروع والثمار خمسة أوسق، وهي ألف وستمائة رطل بالعراقي، وفيما زاد بحسابه. وفيها إن سقيت بماء السماء أو السيح العشر، وإن سقيت بدولاب أو نضح نصف العشر.
+    text:
+      fr: |
+        Le nisab des céréales et des fruits est de cinq wasq, soit mille six cents ritl irakiens, et au-delà en proportion. On en donne le dixième s'ils sont arrosés par la pluie ou par l'eau courante, et la moitié du dixième s'ils sont arrosés par une noria ou en portant l'eau.
+      en: |
+        The nisab of crops and fruits is five wasq, which is one thousand six hundred Iraqi ritl, and proportionally on any excess. One tenth is due if they are watered by rain or running water, and half a tenth if they are watered by a water-wheel or by carrying water.
+      id: |
+        Nishab tanaman dan buah-buahan adalah lima wasaq, yaitu seribu enam ratus rithl Irak, dan kelebihannya dihitung sesuai kadarnya. Zakatnya sepersepuluh jika diairi dengan air hujan atau aliran air, dan seperdua puluh jika diairi dengan kincir atau disiram dengan tenaga.
+    notes_ar: ["«أو سق» ← «أوسق»"]
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: abu_shuja.zakat.08
+    title: {ar: "زكاة التجارة والمعدن والركاز", fr: "Zakat des marchandises, des mines et des trésors", en: "Zakat on trade goods, mines and buried treasure", id: "Zakat perdagangan, barang tambang, dan rikaz"}
+    text_ar: |
+      فصل: وتقوم عروض التجارة عند آخر الحول بما اشتريت به، ويخرج من ذلك ربع العشر. وما استخرج من معادن الذهب والفضة يخرج منه ربع العشر في الحال. وما يوجد من الركاز ففيه الخمس.
+    text:
+      fr: |
+        Les marchandises sont évaluées à la fin de l'année, dans la monnaie avec laquelle elles ont été achetées, et l'on en donne le quart du dixième. Sur l'or et l'argent extraits des mines, on donne le quart du dixième tout de suite. Sur un trésor enfoui (rikaz) trouvé, on donne le cinquième.
+      en: |
+        Trade goods are valued at the end of the year in the currency they were bought with, and a quarter of a tenth is paid. On gold and silver extracted from mines, a quarter of a tenth is paid immediately. On buried treasure (rikaz) that is found, a fifth is due.
+      id: |
+        Barang dagangan ditaksir pada akhir haul dengan mata uang yang digunakan untuk membelinya, dan dikeluarkan seperempat puluhnya. Emas dan perak yang dikeluarkan dari tambang dizakati seperempat puluh seketika itu juga. Harta rikaz (harta terpendam) yang ditemukan zakatnya seperlima.
+    notes_ar: ["«بخرج» ← «يخرج»"]
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: abu_shuja.zakat.09
+    title: {ar: "زكاة الفطر", fr: "La zakat al-fitr", en: "Zakat al-fitr", id: "Zakat fitrah"}
+    text_ar: |
+      فصل: وتجب زكاة الفطر بثلاثة أشياء: الإسلام، وبغروب الشمس من آخر يوم من شهر رمضان، ووجود الفضل عن قوته وقوت عياله في ذلك اليوم. ويزكي عن نفسه وعمن تلزمه نفقته من المسلمين صاعا من قوت بلده، وقدره خمسة أرطال وثلث بالعراقي.
+    text:
+      fr: |
+        La zakat al-fitr devient obligatoire par trois choses : l'islam, le coucher du soleil le dernier jour de Ramadan, et avoir plus que sa nourriture et celle de sa famille pour ce jour. On la donne pour soi-même et pour les musulmans dont on a la charge : un sa' de l'aliment de base du pays, soit cinq ritl irakiens et un tiers.
+      en: |
+        Zakat al-fitr becomes obligatory through three things: Islam, sunset on the last day of Ramadan, and having more than one's own food and that of one's dependants for that day. One pays it for oneself and for the Muslims one must support: one sa' of the staple food of one's land, which is five and a third Iraqi ritl.
+      id: |
+        Zakat fitrah wajib dengan tiga hal: Islam, terbenamnya matahari pada hari terakhir bulan Ramadhan, dan adanya kelebihan dari makanan pokoknya dan makanan keluarganya pada hari itu. Ia menzakati dirinya dan orang-orang Islam yang wajib ia nafkahi, satu sha' dari makanan pokok negerinya, yaitu lima rithl dan sepertiga rithl Irak.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: abu_shuja.zakat.10
+    quran_refs: ["9:60"]   # la carte peut afficher la traduction coranique configurée à la place
+    title: {ar: "مستحقو الزكاة", fr: "Les bénéficiaires de la zakat", en: "The recipients of zakat", id: "Golongan penerima zakat"}
+    text_ar: |
+      فصل: وتدفع الزكاة إلى الأصناف الثمانية الذين ذكرهم الله تعالى في كتابه العزيز في قوله تعالى: {إِنَّمَا الصَّدَقَاتُ لِلْفُقَرَاءِ وَالْمَسَاكِينِ وَالْعَامِلِينَ عَلَيْهَا وَالْمُؤَلَّفَةِ قُلُوبُهُمْ وَفِي الرِّقَابِ وَالْغَارِمِينَ وَفِي سَبِيلِ اللَّهِ وَابْنِ السَّبِيلِ}، وإلى من يوجد منهم، ولا يقتصر على أقل من ثلاثة من كل صنف إلا العامل. وخمسة لا يجوز دفعها إليهم: الغني بمال أو كسب، والعبد، وبنو هاشم وبنو المطلب، والكافر، ومن تلزم المزكي نفقته لا يدفعها إليهم باسم الفقراء والمساكين.
+    text:
+      fr: |
+        La zakat est donnée aux huit catégories qu'Allah a citées dans Son Livre, dans Sa parole : « Les aumônes sont destinées aux pauvres, aux nécessiteux, à ceux qui les collectent, à ceux dont on veut gagner les cœurs, à l'affranchissement des esclaves, aux endettés, dans le sentier d'Allah et au voyageur » (sourate at-Tawba, 60), à ceux d'entre eux qui existent. On n'en donne pas à moins de trois personnes par catégorie, sauf pour le collecteur. Il est interdit de la donner à cinq : le riche, par ses biens ou son travail ; l'esclave ; les Banu Hashim et les Banu al-Muttalib ; le mécréant ; et celui que le donateur doit entretenir, à qui il ne la donne pas au titre de pauvre ou de nécessiteux.
+      en: |
+        Zakat is given to the eight categories Allah mentions in His Book, in His words: "Alms are only for the poor, the needy, those who collect them, those whose hearts are to be reconciled, freeing slaves, those in debt, in the way of Allah, and the traveller" (Surat al-Tawba 9:60), to those of them who are present. It is not given to fewer than three of each category, except the collector. It may not be given to five: one made rich by wealth or earnings; a slave; the Banu Hashim and Banu al-Muttalib; a disbeliever; and those whom the payer must support, to whom he does not give it as poor or needy.
+      id: |
+        Zakat diberikan kepada delapan golongan yang disebutkan Allah Ta'ala dalam Kitab-Nya dalam firman-Nya: "Sesungguhnya zakat itu hanyalah untuk orang-orang fakir, orang miskin, amil zakat, orang yang dilunakkan hatinya, untuk memerdekakan hamba sahaya, orang yang berutang, untuk jalan Allah, dan orang yang sedang dalam perjalanan" (QS. at-Taubah: 60), yaitu kepada golongan yang ada di antara mereka. Tidak boleh kurang dari tiga orang dari setiap golongan kecuali amil. Ada lima golongan yang tidak boleh diberi zakat: orang kaya karena harta atau usaha, budak, Bani Hasyim dan Bani al-Muththalib, orang kafir, dan orang yang wajib dinafkahi oleh muzakki, ia tidak memberikannya kepada mereka atas nama fakir dan miskin.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}

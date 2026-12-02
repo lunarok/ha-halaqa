@@ -2,3 +2,4 @@
 import "./khatm-card";
 import "./hifz-card";
 import "./hadith-card";
+import "./fiqh-card";

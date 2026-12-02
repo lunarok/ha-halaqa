@@ -23,7 +23,8 @@
           "menu_options": {
             "khatm": "Khatam (membaca Al-Qur'an lengkap)",
             "hifz": "Hifz (menghafal Al-Qur'an)",
-            "hadith": "Hadits (40 hadits Nawawi)"
+            "hadith": "Hadits (40 hadits Nawawi)",
+            "fiqh": "Fikih (matan Syafi'i)"
           }
         },
         "khatm": {
@@ -154,17 +155,80 @@
             "days_per_hadith": "Satu hadits baru setiap N hari (7: satu per pekan). 0 untuk murajaah saja.",
             "max_interval": "Walaupun sudah lancar, hadits diulang setidaknya dengan jarak ini."
           }
+        },
+        "fiqh": {
+          "title": "Tambah kitab fikih",
+          "description": "Mempelajari matan fikih Syafi'i pasal demi pasal, dalam bahasa Arab dengan terjemahan, lalu mengulangnya. Terjemahan masih berupa draf yang perlu diperiksa oleh guru: kartu akan menandainya.",
+          "data": {
+            "user_id": "Pengguna",
+            "book": "Kitab",
+            "language": "Bahasa terjemahan",
+            "days_per_unit": "Hari per pasal",
+            "max_interval": "Jarak maksimal antara dua pengulangan (hari)",
+            "exclude_tags": "Bagian yang dilewati"
+          },
+          "data_description": {
+            "user_id": "Kemajuan disimpan untuk pengguna Home Assistant ini.",
+            "book": "Kitab yang disertakan dengan Halaqa, dan kitab lembaga yang diletakkan di folder halaqa/fiqh pada konfigurasi.",
+            "language": "Ditampilkan di bawah teks Arab. « Hanya bahasa Arab » hanya menampilkan teks Arab.",
+            "days_per_unit": "Satu pasal baru setiap N hari (bawaan 3). 0 untuk hanya mengulang.",
+            "max_interval": "Meskipun sudah hafal, sebuah pasal tetap kembali paling lambat dengan jarak ini.",
+            "exclude_tags": "Bagian ini tetap bisa dibaca di kartu, tetapi tidak ditawarkan dan tidak diulang. Berguna untuk dipelajari bersama guru."
+          }
+        },
+        "fiqh_kitabs": {
+          "title": "Kitab yang dipelajari",
+          "description": "Pilih bagian dari « {book} » yang akan dipelajari, sesuai urutan kitab.",
+          "data": {
+            "kitabs": "Bab (kitab) yang dipelajari",
+            "known_kitabs": "Bab (kitab) yang sudah dipelajari"
+          },
+          "data_description": {
+            "kitabs": "Semua dicentang: seluruh kitab.",
+            "known_kitabs": "Pasal-pasalnya langsung masuk ke pengulangan."
+          }
+        },
+        "reconfigure_fiqh": {
+          "title": "Ubah rencana fikih",
+          "description": "Pasal yang sudah dipelajari tetap tersimpan saat rencana berubah, termasuk saat mengganti kitab.",
+          "data": {
+            "book": "Kitab",
+            "language": "Bahasa terjemahan",
+            "days_per_unit": "Hari per pasal",
+            "max_interval": "Jarak maksimal antara dua pengulangan (hari)",
+            "exclude_tags": "Bagian yang dilewati"
+          },
+          "data_description": {
+            "book": "Kitab yang disertakan dengan Halaqa, dan kitab lembaga yang diletakkan di folder halaqa/fiqh pada konfigurasi.",
+            "language": "Ditampilkan di bawah teks Arab. « Hanya bahasa Arab » hanya menampilkan teks Arab.",
+            "days_per_unit": "Satu pasal baru setiap N hari (bawaan 3). 0 untuk hanya mengulang.",
+            "max_interval": "Meskipun sudah hafal, sebuah pasal tetap kembali paling lambat dengan jarak ini.",
+            "exclude_tags": "Bagian ini tetap bisa dibaca di kartu, tetapi tidak ditawarkan dan tidak diulang. Berguna untuk dipelajari bersama guru."
+          }
+        },
+        "reconfigure_fiqh_kitabs": {
+          "title": "Bab yang dipelajari",
+          "description": "Bagian dari « {book} » yang akan dipelajari.",
+          "data": {
+            "kitabs": "Bab (kitab) yang dipelajari"
+          },
+          "data_description": {
+            "kitabs": "Semua dicentang: seluruh kitab."
+          }
         }
       },
       "error": {
         "end_date_required": "Pilih tanggal selesai untuk rencana ini.",
-        "end_date_past": "Tanggal selesai sudah lewat."
+        "end_date_past": "Tanggal selesai sudah lewat.",
+        "kitabs_required": "Pilih minimal satu bab."
       },
       "abort": {
         "no_user_available": "Semua pengguna Home Assistant sudah memiliki khatam.",
         "reconfigure_successful": "Perangkat telah diperbarui.",
         "no_user_available_hifz": "Semua pengguna Home Assistant sudah memiliki hifz.",
-        "no_user_available_hadith": "Semua pengguna Home Assistant sudah mengikuti hadits."
+        "no_user_available_hadith": "Semua pengguna Home Assistant sudah mengikuti hadits.",
+        "no_user_available_fiqh": "Semua pengguna Home Assistant sudah mengikuti kitab fikih.",
+        "no_fiqh_book": "Tidak ada kitab fikih yang dapat dibaca."
       }
     }
   },
@@ -245,6 +309,12 @@
         "id": "Indonesia",
         "ar": "Arab saja"
       }
+    },
+    "fiqh_tag": {
+      "options": {
+        "historique": "Bagian sejarah (perbudakan)",
+        "sensible": "Bagian sensitif (dipelajari bersama guru)"
+      }
     }
   },
   "entity": {
@@ -299,6 +369,21 @@
       },
       "hadith_next_review": {
         "name": "Murajaah hadits berikutnya"
+      },
+      "fiqh_new_today": {
+        "name": "Pasal yang dipelajari"
+      },
+      "fiqh_reviews_due": {
+        "name": "Pengulangan fikih"
+      },
+      "fiqh_learned": {
+        "name": "Pasal yang sudah dipelajari"
+      },
+      "fiqh_progress": {
+        "name": "Kitab fikih dipelajari"
+      },
+      "fiqh_next_review": {
+        "name": "Pengulangan fikih berikutnya"
       }
     },
     "binary_sensor": {
@@ -310,6 +395,9 @@
       },
       "hadith_done_today": {
         "name": "Hadits hari ini selesai"
+      },
+      "fiqh_done_today": {
+        "name": "Fikih hari ini selesai"
       }
     },
     "button": {
@@ -352,11 +440,11 @@
     },
     "review": {
       "name": "Nilai bacaan",
-      "description": "Mencatat kualitas hafalan satu bagian Al-Qur'an atau satu hadits. Tanpa item: murajaah yang paling terlambat, lalu bagian atau hadits baru berikutnya.",
+      "description": "Mencatat kualitas bacaan sebuah bagian Al-Qur'an, hadis, atau pasal fikih. Tanpa item, pengulangan yang paling terlambat, lalu bagian, hadis, atau pasal baru berikutnya.",
       "fields": {
         "device_id": {
           "name": "Perangkat",
-          "description": "Perangkat Hifz atau Hadits yang diperbarui. Bawaan: pengguna yang menjalankan aksi."
+          "description": "Perangkat Hifz, Hadith, atau Fiqh yang diperbarui. Bawaan: pengguna yang menjalankan aksi."
         },
         "grade": {
           "name": "Nilai",
@@ -364,13 +452,13 @@
         },
         "item": {
           "name": "Item",
-          "description": "Kunci bagian atau hadits, misalnya quran:surah:67, quran:range:2:1-2:5 atau hadith:nawawi40:1."
+          "description": "Kunci bagian, hadis, atau pasal, misalnya quran:surah:67, quran:range:2:1-2:5, hadith:nawawi40:1 atau fiqh:abu_shuja.siyam.01."
         }
       }
     },
     "mark_memorized": {
       "name": "Tandai sudah hafal",
-      "description": "Menambahkan surah atau hadits yang sudah dihafal ke murajaah.",
+      "description": "Menambahkan surah, hadis, atau pasal fikih yang sudah dikuasai ke pengulangan.",
       "fields": {
         "device_id": {
           "name": "Perangkat",
@@ -383,6 +471,10 @@
         "hadiths": {
           "name": "Hadits",
           "description": "Nomor hadits Arbain Nawawi, misalnya [1, 2, 3]."
+        },
+        "fiqh_units": {
+          "name": "Pasal fikih",
+          "description": "ID pasal (abu_shuja.siyam.01) atau bab (siyam) dari kitab yang diikuti."
         }
       }
     },
@@ -392,11 +484,11 @@
       "fields": {
         "device_id": {
           "name": "Perangkat",
-          "description": "Perangkat Hifz atau Hadits yang diperbarui. Bawaan: pengguna yang menjalankan aksi."
+          "description": "Perangkat Hifz, Hadith, atau Fiqh yang diperbarui. Bawaan: pengguna yang menjalankan aksi."
         },
         "item": {
           "name": "Item",
-          "description": "Kunci bagian atau hadits, misalnya quran:surah:67 atau hadith:nawawi40:1."
+          "description": "Kunci bagian, hadis, atau pasal, misalnya quran:surah:67, hadith:nawawi40:1 atau fiqh:abu_shuja.siyam.01."
         }
       }
     },
@@ -474,6 +566,15 @@
     },
     "no_hadith_for_user": {
       "message": "Tidak ada perangkat Hadits untuk pengguna ini. Pilih salah satu."
+    },
+    "unknown_fiqh_learner": {
+      "message": "Perangkat ini bukan perangkat Fiqh Halaqa."
+    },
+    "no_fiqh_for_user": {
+      "message": "Tidak ada perangkat Fiqh yang terhubung dengan pengguna ini. Pilih salah satu."
+    },
+    "fiqh_book_unavailable": {
+      "message": "Kitab fikih perangkat ini tidak dapat dibaca."
     }
   }
 }

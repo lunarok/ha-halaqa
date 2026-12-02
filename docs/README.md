@@ -8,7 +8,7 @@
 | 🇸🇦 | [دليل الاستخدام (العربية)](ar/README.md) |
 
 Each guide covers installation with HACS, adding a device per person and per
-module (khatm, hifz), the Lovelace cards, the actions, looped listening,
+module (khatm, hifz, hadith, fiqh), the Lovelace cards, the actions, looped listening,
 tajweed colours, translations of the meanings and automation examples.
 
 Technical details (data sources, licences, development) are in the

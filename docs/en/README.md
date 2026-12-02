@@ -13,8 +13,9 @@ memorize and review the Quran** at home, everyone at their own pace.
 - [6. Tajweed colours](#6-tajweed-colours)
 - [7. Translation of the meanings](#7-translation-of-the-meanings)
 - [8. Hadith: An-Nawawi's 40 hadiths](#8-hadith-an-nawawis-40-hadiths)
-- [9. Automation examples](#9-automation-examples)
-- [10. FAQ](#10-faq)
+- [9. Fiqh: studying a Shafi'i matn](#9-fiqh-studying-a-shafii-matn)
+- [10. Automation examples](#10-automation-examples)
+- [11. FAQ](#11-faq)
 
 ---
 
@@ -40,7 +41,7 @@ integration page, click **Add a device**, then choose:
    - **Khatm**: complete reading of the Quran;
    - **Hifz**: memorizing the Quran;
    - **Hadith**: An-Nawawi's 40 hadiths;
-   - (fiqh will join this list);
+   - **Fiqh**: a Shafi'i fiqh matn (Safina, Abu Shuja', Hadramiyya);
 2. the Home Assistant **user**;
 3. the module's settings (see below).
 
@@ -324,7 +325,89 @@ The hifz actions work for hadiths too: `halaqa.review` with
 the hadiths), `halaqa.mark_memorized` with `hadiths: [1, 2, 3]`,
 `halaqa.remove_review` with `item: hadith:nawawi40:3`.
 
-## 9. Automation examples
+## 9. Fiqh: studying a Shafi'i matn
+
+The Fiqh module has you study a **Shafi'i fiqh matn** section by section (a
+fasl is a short section of the book), in the book's order, then revise it
+with the same engine as the hifz and the hadiths. Each section is shown **in
+Arabic with its translation** (French, English or Indonesian).
+
+Books shipped:
+
+| Book | Contents | Sections |
+|---|---|---|
+| **Safinat an-Naja** (default) | after the institute's booklet: faith, purification, prayer, funerals, zakat, fasting | 26 |
+| **Matn Abi Shuja'** | 'ibadat, inheritance, marriage | 71 |
+| **Al-Muqaddima al-Hadramiyya** | 'ibadat, whole book | 126 |
+
+> ⚠️ **Drafts to be checked.** The Arabic text comes from public-domain
+> sources, and a few typos remain to be checked against the institute's
+> copy. The translations were made by an AI: **none has been checked by a
+> teacher yet**. The card says so under each section, until the section is
+> marked « validated » in its file.
+
+### Settings
+
+| Setting | Choices |
+|---|---|
+| Book | one of the books above, or an institute booklet (see below) |
+| Translation language | French, English, Indonesian, or **Arabic only** |
+| Days per fasl | 3 by default; `0` to only revise |
+| Maximum gap between two reviews | 60 days by default |
+| Passages to leave aside | « historical » (slavery) and/or « sensitive »: still readable, but neither offered nor revised |
+| Kitabs to study | 2nd screen: the parts of the book (purification, prayer…); all by default |
+| Kitabs already studied | their sections go straight into the reviews |
+
+Changing book loses nothing: each book keeps its own progress.
+
+### Adding the institute's booklet
+
+A book is a folder of YAML files (format `halaqa-fiqh/1`, one file per
+kitab, as in `custom_components/halaqa/data/fiqh/`). Put it in
+`/config/halaqa/fiqh/<id>/` and restart Home Assistant: it shows up in the
+list of books. A folder named like a shipped book (`safina`…) replaces it,
+for example with a checked version. The `validation` field of each section
+(`draft`, `reviewed`, `validated`) removes the card's warning once the
+section is validated.
+
+### Entities
+
+| Entity | Role |
+|---|---|
+| Fasl to study | title of today's section (attributes `item`, `unit`, `kitab`) |
+| Fiqh reviews due | count (attribute `units`) |
+| Fasl studied | count (attributes `book`, `total`) |
+| Fiqh book studied | % of the chosen plan |
+| Next fiqh review | date |
+| Today's fiqh done | `on` when everything is done for today |
+
+### « Halaqa Fiqh » card
+
+- at the top, **today's work**: the new section and the reviews;
+- a **review** starts with the text hidden, showing only the section's
+  title: recall its contents, then **Show the text** and grade **Known
+  well**, **Hesitant** or **Forgotten**;
+- warnings (« Arabic text to check », « draft translation ») and the
+  section's tags are shown above the text;
+- **Read a section** opens any section of the book, grouped by kitab;
+- **Sources** gives where the Arabic text and the translation come from.
+
+```yaml
+type: custom:halaqa-fiqh-card
+learner: <device id>  # default: the logged-in user
+language: en          # fr, en, id or ar (Arabic only)
+font_size: 22
+hide_text: true       # revise from memory
+```
+
+### Actions
+
+`halaqa.review` with `item: fiqh:safina.tahara.01` (or without `item` for
+someone who only follows fiqh), `halaqa.mark_memorized` with
+`fiqh_units: [tahara, safina.salat.01]` (a whole kitab or sections),
+`halaqa.remove_review` with `item: fiqh:safina.tahara.01`.
+
+## 10. Automation examples
 
 Replace the IDs with yours (device page). The Fajr examples use the
 [Muslim Calendar](https://github.com/lunarok/muslim_calendar) integration.
@@ -398,7 +481,7 @@ actions:
       device_id: <khatm device>
 ```
 
-## 10. FAQ
+## 11. FAQ
 
 **The card says « You are not a Halaqa learner yet ».**
 Add a device of that module for this user (§ 2), or pick a learner in the

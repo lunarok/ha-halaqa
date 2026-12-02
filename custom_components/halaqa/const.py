@@ -11,19 +11,20 @@ DOMAIN: Final = "halaqa"
 # its first name, "learner", so existing subentries need no migration.
 SUBENTRY_LEARNER: Final = "learner"
 
-# Modules a subentry can follow. Fiqh will be added to the menu of the
-# subentry flow.
+# Modules a subentry can follow.
 CONF_MODULE: Final = "module"
 MODULE_KHATM: Final = "khatm"
 MODULE_HIFZ: Final = "hifz"
 MODULE_HADITH: Final = "hadith"
-MODULES: Final = [MODULE_KHATM, MODULE_HIFZ, MODULE_HADITH]
+MODULE_FIQH: Final = "fiqh"
+MODULES: Final = [MODULE_KHATM, MODULE_HIFZ, MODULE_HADITH, MODULE_FIQH]
 # Name of each module in titles (« Khatm Cédric »): Arabic terms, the same
 # in every language.
 MODULE_NAMES: Final = {
     MODULE_KHATM: "Khatm",
     MODULE_HIFZ: "Hifz",
     MODULE_HADITH: "Hadith",
+    MODULE_FIQH: "Fiqh",
 }
 
 
@@ -71,6 +72,13 @@ CONF_LANGUAGE: Final = "language"
 CONF_DAYS_PER_HADITH: Final = "days_per_hadith"
 CONF_KNOWN_HADITHS: Final = "known_hadiths"
 
+# Fiqh subentry data keys (language and max_interval as above)
+CONF_BOOK: Final = "book"
+CONF_DAYS_PER_UNIT: Final = "days_per_unit"
+CONF_KITABS: Final = "kitabs"
+CONF_EXCLUDE_TAGS: Final = "exclude_tags"
+CONF_KNOWN_KITABS: Final = "known_kitabs"
+
 DEFAULT_VERSES_PER_PASSAGE: Final = 5
 DEFAULT_NEW_PER_DAY: Final = 1
 DEFAULT_MAX_INTERVAL: Final = 30
@@ -105,6 +113,7 @@ ATTR_ITEM: Final = "item"
 ATTR_GRADE: Final = "grade"
 ATTR_SURAHS: Final = "surahs"
 ATTR_HADITHS: Final = "hadiths"
+ATTR_FIQH_UNITS: Final = "fiqh_units"
 ATTR_PAGES: Final = "pages"
 ATTR_TO_PAGE: Final = "to_page"
 

@@ -1,0 +1,221 @@
+# Halaqa : livret de fiqh chafiite, format halaqa-fiqh/1
+# Matn Abi Shuja' (al-Ghaya wa-t-Taqrib), Abu Shuja' al-Asfahani (m. 593 H)
+format: halaqa-fiqh/1
+book:
+  id: abu_shuja
+  title: {ar: "متن الغاية والتقريب", fr: "Le Matn d'Abu Shuja'", en: "The Matn of Abu Shuja'", id: "Matan Abu Syuja'"}
+  author: {ar: "القاضي أبو شجاع أحمد بن الحسين الأصفهاني", fr: "Abu Shuja' al-Asfahani (m. 593 H)"}
+kitab:
+  id: tahara
+  order: 1
+  title: {ar: "كتاب الطهارة", fr: "Livre de la purification", en: "Book of purification", id: "Kitab Thaharah (Bersuci)"}
+provenance:
+  text_ar:
+    source: "al-Maktaba al-Shamela, livre 11370 (éd. 'Alam al-Kutub), pages 1 à 6"
+    url: "https://shamela.ws/book/11370"
+    license: public-domain
+    note: "Texte non vocalisé. Coquilles évidentes corrigées, listées dans notes_ar."
+  translations:
+    by: "Claude (IA)"
+    date: "2026-12-01"
+    license: TBD   # à décider par Cédric (proposé : CC-BY-SA-4.0)
+# Statuts : source | draft | reviewed | validated. Le hash sera calculé par l'intégration.
+units:
+  - id: abu_shuja.muqaddima
+    title: {ar: "مقدمة المؤلف", fr: "Introduction de l'auteur", en: "Author's introduction", id: "Muqaddimah penulis"}
+    text_ar: |
+      بسم الله الرحمن الرحيم. الحمد لله رب العالمين وصلى الله على سيدنا محمد النبي وآله الطاهرين وصحابته أجمعين. قال القاضي أبو شجاع أحمد بن الحسين بن أحمد الأصفهاني رحمه الله تعالى: سألني بعض الأصدقاء حفظهم الله تعالى أن أعمل مختصرا في الفقه على مذهب الإمام الشافعي رحمة الله تعالى عليه ورضوانه في غاية الاختصار ونهاية الإيجاز ليقرب على المتعلم درسه ويسهل على المبتدئ حفظه، وأن أكثر فيه من التقسيمات وحصر الخصال، فأجبته إلى ذلك طالبا للثواب راغبا إلى الله تعالى في التوفيق للصواب إنه على ما يشاء قدير وبعباده لطيف خبير.
+    text:
+      fr: |
+        Au nom d'Allah, le Tout Miséricordieux, le Très Miséricordieux. Louange à Allah, Seigneur des mondes. Qu'Allah prie sur notre maître Muhammad, le Prophète, sur sa famille pure et sur tous ses Compagnons. Le juge Abu Shuja' Ahmad ibn al-Husayn ibn Ahmad al-Asfahani, qu'Allah lui fasse miséricorde, a dit : certains amis, qu'Allah les préserve, m'ont demandé de rédiger un abrégé de fiqh selon l'école de l'imam ash-Shafi'i, qu'Allah lui accorde Sa miséricorde et Son agrément, aussi bref et concis que possible, afin que l'étudiant l'étudie facilement et que le débutant le mémorise aisément, et d'y multiplier les divisions et les énumérations. J'ai accepté, espérant la récompense et demandant à Allah de m'accorder la justesse. Il est capable de tout ce qu'Il veut, Bienveillant envers Ses serviteurs et parfaitement informé.
+      en: |
+        In the name of Allah, the Most Merciful, the Most Compassionate. Praise be to Allah, Lord of the worlds. May Allah bless our master Muhammad, the Prophet, his pure family and all his Companions. The judge Abu Shuja' Ahmad ibn al-Husayn ibn Ahmad al-Asfahani, may Allah have mercy on him, said: some friends, may Allah protect them, asked me to write a summary of fiqh according to the school of Imam al-Shafi'i, may Allah's mercy and pleasure be upon him, as brief and concise as possible, so that the student finds it easy to study and the beginner finds it easy to memorise, and to include many divisions and enumerations. I agreed, seeking the reward and asking Allah for success in what is right. He has power over all He wills, and He is Kind to His servants and All-Aware.
+      id: |
+        Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang. Segala puji bagi Allah, Tuhan semesta alam. Semoga Allah melimpahkan shalawat kepada junjungan kita Nabi Muhammad, keluarganya yang suci, dan seluruh sahabatnya. Al-Qadhi Abu Syuja' Ahmad bin al-Husain bin Ahmad al-Ashfahani rahimahullah berkata: sebagian sahabat, semoga Allah menjaga mereka, meminta saya menyusun ringkasan fikih menurut mazhab Imam asy-Syafi'i rahmatullah 'alaih, yang sangat ringkas dan padat, agar mudah dipelajari oleh penuntut ilmu dan mudah dihafal oleh pemula, serta memperbanyak pembagian dan perincian. Saya pun memenuhinya demi mengharap pahala dan memohon taufik kepada Allah menuju kebenaran. Sesungguhnya Dia Mahakuasa atas apa yang Dia kehendaki, Maha Lembut dan Maha Mengetahui terhadap hamba-hamba-Nya.
+    notes_ar: ["الحمد الله ← الحمد لله", "رحمة الله تعالى (بعد الأصفهاني) ← رحمه الله تعالى"]
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: abu_shuja.tahara.01
+    title: {ar: "المياه", fr: "Les eaux", en: "Types of water", id: "Macam-macam air"}
+    text_ar: |
+      المياه التي يجوز التطهير بها سبع مياه: ماء السماء، وماء البحر، وماء النهر، وماء البئر، وماء العين، وماء الثلج، وماء البرد. ثم المياه على أربعة أقسام: طاهر مطهر غير مكروه وهو الماء المطلق، وطاهر مطهر مكروه وهو الماء المشمس، وطاهر غير مطهر وهو الماء المستعمل والمتغير بما خالطه من الطاهرات، وماء نجس وهو الذي حلت فيه نجاسة وهو دون القلتين أو كان قلتين فتغير. والقلتان خمسمائة رطل بغدادي تقريبا في الأصح.
+    text:
+      fr: |
+        Les eaux avec lesquelles on peut se purifier sont sept : l'eau de pluie, l'eau de mer, l'eau de rivière, l'eau de puits, l'eau de source, l'eau de neige et l'eau de grêle. Les eaux se répartissent ensuite en quatre catégories : pure, purifiante et non réprouvée, c'est l'eau absolue (mutlaq) ; pure, purifiante mais réprouvée, c'est l'eau chauffée au soleil ; pure mais non purifiante, c'est l'eau déjà utilisée et l'eau altérée par une chose pure qui s'y est mêlée ; impure, c'est l'eau dans laquelle est tombée une impureté alors qu'elle fait moins de deux qulla, ou qui fait deux qulla et a été altérée. Deux qulla font environ cinq cents ritl de Bagdad, selon l'avis le plus juste.
+      en: |
+        The waters with which purification is permitted are seven: rain water, sea water, river water, well water, spring water, snow water and hail water. Water is then of four kinds: pure, purifying and not disliked, which is unqualified water (mutlaq); pure, purifying but disliked, which is water heated by the sun; pure but not purifying, which is used water and water changed by a pure substance mixed with it; and impure water, which is water into which filth has fallen while it is less than two qulla, or which is two qulla and has changed. Two qulla are about five hundred Baghdadi ritl, according to the soundest view.
+      id: |
+        Air yang boleh dipakai untuk bersuci ada tujuh: air hujan, air laut, air sungai, air sumur, air mata air, air salju, dan air embun beku (es). Kemudian air terbagi menjadi empat macam: suci menyucikan dan tidak makruh, yaitu air mutlak; suci menyucikan tetapi makruh, yaitu air musyammas (yang dipanaskan matahari); suci tetapi tidak menyucikan, yaitu air musta'mal dan air yang berubah karena tercampur benda suci; dan air najis, yaitu air yang kemasukan najis sedangkan ia kurang dari dua qullah, atau dua qullah tetapi berubah. Dua qullah kira-kira lima ratus rithl Baghdad menurut pendapat yang paling sahih.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: abu_shuja.tahara.02
+    title: {ar: "جلود الميتة وعظمها", fr: "Peaux et os des bêtes mortes", en: "Hides and bones of carrion", id: "Kulit dan tulang bangkai"}
+    text_ar: |
+      فصل: وجلود الميتة تطهر بالدباغ إلا جلد الكلب والخنزير وما تولد منهما أو من أحدهما، وعظم الميتة وشعرها نجس إلا الآدمي.
+    text:
+      fr: |
+        Les peaux des bêtes mortes (non égorgées) deviennent pures par le tannage, sauf la peau du chien, du porc et de ce qui naît d'eux ou de l'un d'eux. Les os et les poils d'une bête morte sont impurs, sauf ceux de l'être humain.
+      en: |
+        The hides of carrion become pure by tanning, except the hide of a dog, a pig, or what is born of both or of one of them. The bones and hair of carrion are impure, except those of a human being.
+      id: |
+        Kulit bangkai menjadi suci dengan disamak, kecuali kulit anjing, babi, dan hewan yang lahir dari keduanya atau dari salah satunya. Tulang dan bulu bangkai itu najis, kecuali bangkai manusia.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: abu_shuja.tahara.03
+    title: {ar: "الآنية", fr: "Les récipients", en: "Vessels", id: "Bejana"}
+    text_ar: |
+      فصل: ولا يجوز استعمال أواني الذهب والفضة، ويجوز استعمال غيرهما من الأواني.
+    text:
+      fr: |
+        Il n'est pas permis d'utiliser des récipients en or ou en argent. Il est permis d'utiliser tous les autres récipients.
+      en: |
+        It is not permitted to use vessels of gold or silver. Other vessels may be used.
+      id: |
+        Tidak boleh menggunakan bejana dari emas dan perak, dan boleh menggunakan bejana selain keduanya.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: abu_shuja.tahara.04
+    title: {ar: "السواك", fr: "Le siwak", en: "The tooth-stick (siwak)", id: "Siwak"}
+    text_ar: |
+      فصل: والسواك مستحب في كل حال إلا بعد الزوال للصائم، وهو في ثلاثة مواضع أشد استحبابا: عند تغير الفم من أزم وغيره، وعند القيام من النوم، وعند القيام إلى الصلاة.
+    text:
+      fr: |
+        Le siwak est recommandé en tout temps, sauf pour celui qui jeûne après le zénith. Il est plus fortement recommandé dans trois cas : quand l'haleine change, par un long silence ou autre chose ; au réveil ; et au moment de se lever pour la prière.
+      en: |
+        Using the siwak is recommended at all times, except for a fasting person after the sun passes its zenith. It is more strongly recommended in three situations: when the mouth's odour changes, from long silence or otherwise; on waking from sleep; and when standing for prayer.
+      id: |
+        Bersiwak disunnahkan dalam setiap keadaan, kecuali bagi orang yang berpuasa setelah tergelincir matahari. Siwak lebih dianjurkan pada tiga keadaan: ketika bau mulut berubah karena lama diam atau sebab lain, ketika bangun tidur, dan ketika hendak shalat.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: abu_shuja.tahara.05
+    title: {ar: "فروض الوضوء وسننه", fr: "Obligations et sunna des ablutions", en: "Obligatory and recommended acts of wudu'", id: "Fardhu dan sunnah wudhu"}
+    text_ar: |
+      فصل: وفروض الوضوء ستة أشياء: النية عند غسل الوجه، وغسل الوجه، وغسل اليدين مع المرفقين، ومسح بعض الرأس، وغسل الرجلين إلى الكعبين، والترتيب على ما ذكرناه. وسننه عشرة أشياء: التسمية، وغسل الكفين قبل إدخالهما الإناء، والمضمضة، والاستنشاق، ومسح الأذنين ظاهرهما وباطنهما بماء جديد، وتخليل اللحية الكثة، وتخليل أصابع اليدين والرجلين، وتقديم اليمنى على اليسرى، والطهارة ثلاثا ثلاثا، والموالاة.
+    text:
+      fr: |
+        Les obligations (fard) des ablutions sont six : l'intention au moment de laver le visage ; laver le visage ; laver les mains et les avant-bras, coudes compris ; passer la main mouillée sur une partie de la tête ; laver les pieds, chevilles comprises ; et respecter cet ordre. Ses sunna sont dix : dire « Bismillah » ; laver les mains avant de les plonger dans le récipient ; se rincer la bouche ; aspirer de l'eau par le nez ; passer de l'eau nouvelle sur les oreilles, dehors et dedans ; faire pénétrer l'eau dans une barbe épaisse ; entre les doigts des mains et des pieds ; commencer par la droite ; laver chaque membre trois fois ; et enchaîner sans interruption.
+      en: |
+        The obligatory acts (fard) of wudu' are six: the intention when washing the face; washing the face; washing the hands and arms up to and including the elbows; wiping part of the head; washing the feet up to and including the ankles; and keeping this order. Its sunna acts are ten: saying "Bismillah"; washing the hands before putting them into the vessel; rinsing the mouth; sniffing water into the nose; wiping the ears, outside and inside, with fresh water; running the fingers through a thick beard; running water between the fingers and the toes; starting with the right before the left; washing each part three times; and doing it without interruption.
+      id: |
+        Fardhu wudhu ada enam: niat ketika membasuh wajah; membasuh wajah; membasuh kedua tangan sampai siku; mengusap sebagian kepala; membasuh kedua kaki sampai mata kaki; dan tertib sesuai urutan tersebut. Sunnahnya ada sepuluh: membaca basmalah; membasuh kedua telapak tangan sebelum memasukkannya ke dalam bejana; berkumur; menghirup air ke hidung; mengusap kedua telinga bagian luar dan dalam dengan air baru; menyela-nyela jenggot yang lebat; menyela-nyela jari tangan dan kaki; mendahulukan yang kanan atas yang kiri; bersuci tiga kali tiga kali; dan muwalat (berturut-turut tanpa jeda).
+    notes_ar: ["«وغسل. الرجلين» (فاصل صفحة) ← «وغسل الرجلين»", "بعض الطبعات تزيد «ومسح جميع الرأس» قبل مسح الأذنين: لم تضف، للتحقق مع نسخة المعهد"]
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: abu_shuja.tahara.06
+    title: {ar: "الاستنجاء وآداب قضاء الحاجة", fr: "L'istinja' et les règles des besoins naturels", en: "Istinja' and the etiquette of relieving oneself", id: "Istinja dan adab buang hajat"}
+    text_ar: |
+      فصل: والاستنجاء واجب من البول والغائط، والأفضل أن يستنجي بالأحجار ثم يتبعها بالماء، ويجوز أن يقتصر على الماء أو على ثلاثة أحجار ينقي بهن المحل، فإذا أراد الاقتصار على أحدهما فالماء أفضل. ويجتنب استقبال القبلة واستدبارها في الصحراء، ويجتنب البول والغائط في الماء الراكد، وتحت الشجرة المثمرة، وفي الطريق، والظل، والثقب، ولا يتكلم على البول والغائط، ولا يستقبل الشمس والقمر ولا يستدبرهما.
+    text:
+      fr: |
+        L'istinja' (nettoyage après les besoins) est obligatoire après l'urine et les selles. Le mieux est d'utiliser des pierres puis de compléter avec l'eau. On peut se contenter de l'eau, ou de trois pierres qui nettoient l'endroit ; si l'on se contente d'un seul des deux, l'eau est préférable. En plein air, on évite de faire face à la qibla ou de lui tourner le dos. On évite d'uriner ou de déféquer dans l'eau stagnante, sous un arbre fruitier, sur un chemin, à l'ombre (où les gens s'abritent) et dans un trou. On ne parle pas pendant ses besoins, et on ne fait pas face au soleil ou à la lune, ni ne leur tourne le dos.
+      en: |
+        Istinja' is obligatory after urine and faeces. It is best to use stones and then follow them with water. One may use water alone, or three stones that clean the area; if one uses only one of the two, water is better. In open country one avoids facing the qibla or turning one's back to it. One avoids urinating or defecating in still water, under a fruit-bearing tree, on a path, in shade, and in a hole. One does not speak while relieving oneself, and one does not face the sun or the moon, nor turn one's back to them.
+      id: |
+        Istinja wajib karena buang air kecil dan buang air besar. Yang lebih utama adalah beristinja dengan batu kemudian diikuti dengan air. Boleh mencukupkan dengan air saja, atau dengan tiga batu yang membersihkan tempat itu; jika hendak mencukupkan dengan salah satunya, maka air lebih utama. Di tanah lapang, hendaknya menghindari menghadap kiblat atau membelakanginya. Hendaknya menghindari buang air di air yang tergenang, di bawah pohon yang berbuah, di jalan, di tempat berteduh, dan di lubang. Tidak berbicara ketika buang air, dan tidak menghadap matahari dan bulan maupun membelakangi keduanya.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: abu_shuja.tahara.07
+    title: {ar: "نواقض الوضوء", fr: "Ce qui annule les ablutions", en: "What invalidates wudu'", id: "Pembatal wudhu"}
+    text_ar: |
+      فصل: والذي ينقض الوضوء ستة أشياء: ما خرج من السبيلين، والنوم على غير هيئة المتمكن، وزوال العقل بسكر أو مرض، ولمس الرجل المرأة الأجنبية من غير حائل، ومس فرج الآدمي بباطن الكف، ومس حلقة دبره على الجديد.
+    text:
+      fr: |
+        Ce qui annule les ablutions est au nombre de six : tout ce qui sort des deux voies naturelles ; le sommeil sans être bien assis ; la perte de la raison par ivresse ou maladie ; le contact de la peau d'un homme avec celle d'une femme étrangère (non mahram), sans écran ; toucher les parties intimes d'un être humain avec l'intérieur de la paume ; et toucher l'anus, selon le nouvel avis (de l'imam).
+      en: |
+        What invalidates wudu' is six things: anything that comes out of the two private passages; sleep when not firmly seated; loss of reason through intoxication or illness; a man touching the skin of a marriageable woman (not mahram) without a barrier; touching a human's private parts with the inner palm; and touching the anal ring, according to the new opinion.
+      id: |
+        Yang membatalkan wudhu ada enam: sesuatu yang keluar dari dua jalan (qubul dan dubur); tidur tidak dalam keadaan duduk yang tetap; hilang akal karena mabuk atau sakit; bersentuhan kulit laki-laki dengan perempuan ajnabiyah (bukan mahram) tanpa penghalang; menyentuh kemaluan manusia dengan telapak tangan bagian dalam; dan menyentuh lingkaran dubur menurut qaul jadid.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: abu_shuja.tahara.08
+    title: {ar: "موجبات الغسل", fr: "Ce qui rend le grand lavage obligatoire", en: "What necessitates the ritual bath", id: "Hal-hal yang mewajibkan mandi"}
+    text_ar: |
+      فصل: والذي يوجب الغسل ستة أشياء: ثلاثة تشترك فيها الرجال والنساء وهي: التقاء الختانين، وإنزال المني، والموت. وثلاثة تختص بها النساء وهي: الحيض، والنفاس، والولادة.
+    text:
+      fr: |
+        Ce qui rend le grand lavage (ghusl) obligatoire est au nombre de six. Trois concernent hommes et femmes : la rencontre des deux parties circoncises (rapport sexuel), l'émission de sperme et la mort. Trois sont propres aux femmes : les menstrues, les lochies et l'accouchement.
+      en: |
+        What makes the ritual bath (ghusl) obligatory is six things. Three are shared by men and women: the meeting of the two circumcised parts (intercourse), ejaculation, and death. Three are specific to women: menstruation, post-natal bleeding and giving birth.
+      id: |
+        Hal yang mewajibkan mandi ada enam. Tiga berlaku bagi laki-laki dan perempuan: bertemunya dua khitan (bersetubuh), keluarnya mani, dan kematian. Tiga khusus bagi perempuan: haid, nifas, dan melahirkan.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: abu_shuja.tahara.09
+    title: {ar: "فرائض الغسل وسننه", fr: "Obligations et sunna du grand lavage", en: "Obligatory and recommended acts of ghusl", id: "Fardhu dan sunnah mandi"}
+    text_ar: |
+      فصل: وفرائض الغسل ثلاثة أشياء: النية، وإزالة النجاسة إن كانت على بدنه، وإيصال الماء إلى جميع الشعر والبشرة. وسننه خمسة أشياء: التسمية، والوضوء قبله، وإمرار اليد على الجسد، والموالاة، وتقديم اليمنى على اليسرى.
+    text:
+      fr: |
+        Les obligations du grand lavage sont trois : l'intention ; enlever l'impureté s'il y en a sur le corps ; et faire parvenir l'eau à tous les cheveux et poils et à toute la peau. Ses sunna sont cinq : dire « Bismillah » ; faire les ablutions avant ; passer la main sur le corps ; enchaîner sans interruption ; et commencer par la droite.
+      en: |
+        The obligatory acts of ghusl are three: the intention; removing filth if there is any on the body; and making water reach all the hair and skin. Its sunna acts are five: saying "Bismillah"; performing wudu' before it; rubbing the hand over the body; doing it without interruption; and starting with the right before the left.
+      id: |
+        Fardhu mandi ada tiga: niat; menghilangkan najis jika ada di badan; dan meratakan air ke seluruh rambut dan kulit. Sunnahnya ada lima: membaca basmalah; berwudhu sebelumnya; menggosokkan tangan ke badan; muwalat (berturut-turut); dan mendahulukan yang kanan atas yang kiri.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: abu_shuja.tahara.10
+    title: {ar: "الأغسال المسنونة", fr: "Les grands lavages recommandés", en: "Recommended ritual baths", id: "Mandi-mandi sunnah"}
+    text_ar: |
+      فصل: والاغتسالات المسنونة سبعة عشر غسلا: غسل الجمعة، والعيدين، والاستسقاء، والخسوف، والكسوف، والغسل من غسل الميت، والكافر إذا أسلم، والمجنون والمغمى عليه إذا أفاقا، والغسل عند الإحرام، ولدخول مكة، وللوقوف بعرفة، وللمبيت بمزدلفة، ولرمي الجمار الثلاث، وللطواف، وللسعي، ولدخول مدينة رسول الله صلى الله عليه وسلم.
+    text:
+      fr: |
+        Les grands lavages recommandés sont dix-sept : pour le vendredi, pour les deux fêtes, pour la prière de demande de pluie, pour l'éclipse de lune et pour l'éclipse de soleil ; après avoir lavé un mort ; pour le mécréant qui embrasse l'islam ; pour le fou et l'évanoui quand ils reprennent conscience ; au moment de l'ihram ; pour entrer à La Mecque ; pour la station à 'Arafa ; pour la nuit à Muzdalifa ; pour la lapidation des trois stèles ; pour le tawaf ; pour le sa'y ; et pour entrer dans la ville du Messager d'Allah ﷺ.
+      en: |
+        The recommended baths are seventeen: for Friday, for the two Eids, for the rain prayer, for the lunar eclipse and for the solar eclipse; after washing a dead person; for a disbeliever who embraces Islam; for the insane and the unconscious when they recover; when entering ihram; for entering Mecca; for standing at 'Arafa; for spending the night at Muzdalifa; for stoning the three pillars; for tawaf; for sa'y; and for entering the city of the Messenger of Allah ﷺ.
+      id: |
+        Mandi-mandi sunnah ada tujuh belas: mandi Jumat, mandi dua hari raya, mandi shalat istisqa, mandi gerhana bulan, mandi gerhana matahari, mandi setelah memandikan jenazah, mandi orang kafir yang masuk Islam, mandi orang gila dan orang pingsan ketika sadar, mandi ketika ihram, untuk masuk Makkah, untuk wukuf di Arafah, untuk mabit di Muzdalifah, untuk melontar tiga jumrah, untuk thawaf, untuk sa'i, dan untuk memasuki kota Rasulullah ﷺ.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: abu_shuja.tahara.11
+    title: {ar: "المسح على الخفين", fr: "Le passage de la main sur les chaussons (khuff)", en: "Wiping over leather socks (khuff)", id: "Mengusap khuf"}
+    text_ar: |
+      فصل: والمسح على الخفين جائز بثلاثة شرائط: أن يبتدئ لبسهما بعد كمال الطهارة، وأن يكونا ساترين لمحل غسل الفرض من القدمين، وأن يكونا مما يمكن تتابع المشي عليهما. ويمسح المقيم يوما وليلة، والمسافر ثلاثة أيام بلياليهن، وابتداء المدة من حين يحدث بعد لبس الخفين، فإن مسح في الحضر ثم سافر أو مسح في السفر ثم أقام أتم مسح مقيم. ويبطل المسح بثلاثة أشياء: بخلعهما، وانقضاء المدة، وما يوجب الغسل.
+    text:
+      fr: |
+        Passer la main sur les chaussons de cuir (khuff) est permis à trois conditions : les avoir enfilés après une purification complète ; qu'ils couvrent toute la partie du pied qu'il faut laver ; et qu'on puisse marcher longtemps avec. Le résident le fait pendant un jour et une nuit, le voyageur pendant trois jours et leurs nuits. La durée commence au premier hadath (annulation des ablutions) après les avoir enfilés. Celui qui commence en étant résident puis voyage, ou en voyage puis devient résident, s'en tient à la durée du résident. Le passage sur les khuff est annulé par trois choses : les retirer, la fin de la durée, et ce qui rend le grand lavage obligatoire.
+      en: |
+        Wiping over leather socks (khuff) is permitted under three conditions: that one puts them on after complete purification; that they cover the part of the feet that must be washed; and that one can walk in them continuously. A resident wipes for a day and a night, a traveller for three days and their nights. The period starts from the first minor impurity after putting them on. If one wipes while resident and then travels, or wipes while travelling and then becomes resident, one completes the period of a resident. Wiping is invalidated by three things: taking them off, the end of the period, and whatever makes ghusl obligatory.
+      id: |
+        Mengusap khuf boleh dengan tiga syarat: memakainya setelah bersuci dengan sempurna; khuf itu menutupi bagian kaki yang wajib dibasuh; dan khuf itu dapat dipakai berjalan terus-menerus. Orang mukim mengusap selama sehari semalam, dan musafir tiga hari tiga malam. Permulaan masa dihitung sejak berhadats setelah memakai khuf. Jika ia mengusap ketika mukim lalu bepergian, atau mengusap ketika bepergian lalu bermukim, maka ia menyempurnakan masa usap orang mukim. Usapan batal karena tiga hal: melepas khuf, habisnya masa, dan hal yang mewajibkan mandi.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: abu_shuja.tahara.12
+    title: {ar: "التيمم", fr: "Le tayammum", en: "Dry purification (tayammum)", id: "Tayammum"}
+    text_ar: |
+      فصل: وشرائط التيمم خمسة أشياء: وجود العذر بسفر أو مرض، ودخول وقت الصلاة، وطلب الماء، وتعذر استعماله وإعوازه بعد الطلب، والتراب الطاهر له غبار، فإن خالطه جص أو رمل لم يجز. وفرائضه أربعة أشياء: النية، ومسح الوجه، ومسح اليدين مع المرفقين، والترتيب. وسننه ثلاثة أشياء: التسمية، وتقديم اليمنى على اليسرى، والموالاة. والذي يبطل التيمم ثلاثة أشياء: ما أبطل الوضوء، ورؤية الماء في غير وقت الصلاة، والردة. وصاحب الجبائر يمسح عليها ويتيمم ويصلي ولا إعادة عليه إن كان وضعها على طهر. ويتيمم لكل فريضة، ويصلي بتيمم واحد ما شاء من النوافل.
+    text:
+      fr: |
+        Les conditions du tayammum sont cinq : avoir une excuse, voyage ou maladie ; que l'heure de la prière soit entrée ; chercher l'eau ; être dans l'impossibilité de l'utiliser ou ne pas en trouver après l'avoir cherchée ; et une terre pure qui a de la poussière (si elle est mêlée de plâtre ou de sable, ce n'est pas valable). Ses obligations sont quatre : l'intention, passer la terre sur le visage, sur les mains et avant-bras coudes compris, et respecter l'ordre. Ses sunna sont trois : dire « Bismillah », commencer par la droite, et enchaîner sans interruption. Trois choses annulent le tayammum : ce qui annule les ablutions, voir de l'eau en dehors de la prière, et l'apostasie. Celui qui porte une attelle passe la main dessus, fait le tayammum et prie, sans refaire la prière s'il l'a posée en état de pureté. On refait un tayammum pour chaque prière obligatoire, et on prie avec un seul tayammum autant de prières surérogatoires que l'on veut.
+      en: |
+        The conditions of tayammum are five: having an excuse, travel or illness; the time of the prayer having come in; looking for water; being unable to use water, or not finding it after looking; and pure earth that has dust (if it is mixed with gypsum or sand it is not valid). Its obligatory acts are four: the intention, wiping the face, wiping the hands and arms up to the elbows, and keeping this order. Its sunna acts are three: saying "Bismillah", starting with the right, and doing it without interruption. Three things invalidate tayammum: whatever invalidates wudu', seeing water outside the prayer, and apostasy. A person with splints wipes over them, performs tayammum and prays, and need not repeat the prayer if he put them on while pure. Tayammum is done for each obligatory prayer, and one may pray as many voluntary prayers as one wishes with a single tayammum.
+      id: |
+        Syarat tayammum ada lima: adanya uzur karena bepergian atau sakit; masuknya waktu shalat; mencari air; tidak mampu menggunakan air atau tidak mendapatkannya setelah mencari; dan debu yang suci yang berdebu (jika bercampur kapur atau pasir, tidak sah). Fardhunya ada empat: niat, mengusap wajah, mengusap kedua tangan sampai siku, dan tertib. Sunnahnya ada tiga: membaca basmalah, mendahulukan yang kanan atas yang kiri, dan muwalat. Yang membatalkan tayammum ada tiga: semua yang membatalkan wudhu, melihat air di luar shalat, dan murtad. Orang yang memakai pembalut (jabirah) mengusapnya, bertayammum, lalu shalat, dan tidak wajib mengulang jika ia memasangnya dalam keadaan suci. Bertayammum untuk setiap shalat fardhu, dan dengan satu tayammum boleh shalat sunnah sebanyak yang ia kehendaki.
+    notes_ar: ["«ومسح الوجه» غائبة من نسخة الشاملة، أضيفت (الفرائض أربعة): للتحقق", "«ويتمم» ← «ويتيمم»"]
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: abu_shuja.tahara.13
+    title: {ar: "النجاسات وإزالتها", fr: "Les impuretés et leur élimination", en: "Impurities and their removal", id: "Najis dan cara menghilangkannya"}
+    text_ar: |
+      فصل: وكل مائع خرج من السبيلين نجس إلا المني. وغسل جميع الأبوال والأرواث واجب إلا بول الصبي الذي لم يأكل الطعام فإنه يطهر برش الماء عليه. ولا يعفى عن شيء من النجاسات إلا اليسير من الدم والقيح، وما لا نفس له سائلة إذا وقع في الإناء ومات فيه فإنه لا ينجسه. والحيوان كله طاهر إلا الكلب والخنزير وما تولد منهما أو من أحدهما. والميتة كلها نجسة إلا السمك والجراد والآدمي. ويغسل الإناء من ولوغ الكلب والخنزير سبع مرات إحداهن بالتراب، ويغسل من سائر النجاسات مرة تأتي عليه والثلاث أفضل. وإذا تخللت الخمرة بنفسها طهرت، وإن خللت بطرح شيء فيها لم تطهر.
+    text:
+      fr: |
+        Tout liquide qui sort des deux voies naturelles est impur, sauf le sperme. Il est obligatoire de laver toute urine et tout excrément, sauf l'urine du petit garçon qui ne mange pas encore de nourriture : elle se purifie en l'aspergeant d'eau. Aucune impureté n'est tolérée, sauf un peu de sang et de pus, et l'insecte sans sang qui coule, s'il tombe dans un récipient et y meurt : il ne le rend pas impur. Tous les animaux sont purs, sauf le chien, le porc et ce qui naît d'eux ou de l'un d'eux. Toute bête morte est impure, sauf le poisson, la sauterelle et l'être humain. Le récipient où a lapé un chien ou un porc se lave sept fois, dont une avec de la terre. Pour les autres impuretés, il se lave une fois en la couvrant entièrement, et trois fois est mieux. Le vin qui devient vinaigre de lui-même devient pur ; s'il le devient parce qu'on y a jeté quelque chose, il ne devient pas pur.
+      en: |
+        Every liquid that comes out of the two private passages is impure, except semen. It is obligatory to wash all urine and excrement, except the urine of a baby boy who has not yet eaten food: it becomes pure by sprinkling water on it. No impurity is excused except a little blood and pus, and a creature without flowing blood that falls into a vessel and dies in it: it does not make it impure. All animals are pure except the dog, the pig and what is born of both or of one of them. All carrion is impure except fish, locusts and human beings. A vessel licked by a dog or a pig is washed seven times, one of them with earth. For other impurities it is washed once so that water covers it, and three times is better. Wine that turns into vinegar by itself becomes pure; if it is turned into vinegar by putting something in it, it does not become pure.
+      id: |
+        Setiap cairan yang keluar dari dua jalan adalah najis, kecuali mani. Mencuci semua air kencing dan kotoran hukumnya wajib, kecuali air kencing bayi laki-laki yang belum makan makanan, ia menjadi suci dengan memercikkan air padanya. Tidak ada najis yang dimaafkan kecuali sedikit darah dan nanah, dan hewan yang tidak memiliki darah mengalir apabila jatuh ke dalam bejana lalu mati di dalamnya, maka ia tidak menajiskannya. Semua hewan suci kecuali anjing, babi, dan yang lahir dari keduanya atau dari salah satunya. Semua bangkai najis kecuali ikan, belalang, dan manusia. Bejana yang dijilat anjing dan babi dicuci tujuh kali, salah satunya dengan debu. Dari najis-najis lainnya dicuci sekali yang merata, dan tiga kali lebih utama. Khamr yang berubah menjadi cuka dengan sendirinya menjadi suci; jika menjadi cuka karena dimasukkan sesuatu ke dalamnya, maka tidak suci.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: abu_shuja.tahara.14
+    title: {ar: "الحيض والنفاس والاستحاضة", fr: "Menstrues, lochies et métrorragie", en: "Menstruation, post-natal bleeding and irregular bleeding", id: "Haid, nifas, dan istihadhah"}
+    text_ar: |
+      فصل: ويخرج من الفرج ثلاثة دماء: دم الحيض والنفاس والاستحاضة. فالحيض هو الدم الخارج من فرج المرأة على سبيل الصحة من غير سبب الولادة، ولونه أسود محتدم لذاع. والنفاس هو الدم الخارج عقب الولادة. والاستحاضة هو الدم الخارج في غير أيام الحيض والنفاس. وأقل الحيض يوم وليلة، وأكثره خمسة عشر يوما، وغالبه ست أو سبع. وأقل النفاس لحظة، وأكثره ستون يوما، وغالبه أربعون يوما. وأقل الطهر بين الحيضتين خمسة عشر يوما ولا حد لأكثره. وأقل زمن تحيض فيه المرأة تسع سنين. وأقل الحمل ستة أشهر، وأكثره أربع سنين، وغالبه تسعة أشهر. ويحرم بالحيض والنفاس ثمانية أشياء: الصلاة، والصوم، وقراءة القرآن، ومس المصحف وحمله، ودخول المسجد، والطواف، والوطء، والاستمتاع بما بين السرة والركبة. ويحرم على الجنب خمسة أشياء: الصلاة، وقراءة القرآن، ومس المصحف وحمله، والطواف، واللبث في المسجد. ويحرم على المحدث ثلاثة أشياء: الصلاة، والطواف، ومس المصحف وحمله.
+    text:
+      fr: |
+        Trois sortes de sang sortent du vagin : le sang des menstrues (hayd), celui des lochies (nifas) et celui de la métrorragie (istihada). Les menstrues sont le sang qui sort du vagin de la femme en bonne santé, sans lien avec un accouchement ; sa couleur est noire, chaude et irritante. Les lochies sont le sang qui sort après l'accouchement. La métrorragie est le sang qui sort en dehors des jours de menstrues et de lochies. Les menstrues durent au minimum un jour et une nuit, au maximum quinze jours, et le plus souvent six ou sept. Les lochies durent au minimum un instant, au maximum soixante jours, et le plus souvent quarante. La période de pureté entre deux menstrues dure au minimum quinze jours, sans maximum. L'âge minimum des menstrues est de neuf ans. La grossesse dure au minimum six mois, au maximum quatre ans, et le plus souvent neuf mois. Huit choses sont interdites pendant les menstrues et les lochies : la prière, le jeûne, la récitation du Coran, toucher et porter le mushaf, entrer à la mosquée, le tawaf, les rapports, et la jouissance de ce qui est entre le nombril et les genoux. Cinq choses sont interdites à celui qui est en état de janaba : la prière, la récitation du Coran, toucher et porter le mushaf, le tawaf, et rester à la mosquée. Trois choses sont interdites à celui qui n'a pas ses ablutions : la prière, le tawaf, et toucher et porter le mushaf.
+      en: |
+        Three kinds of blood come from the vagina: menstrual blood (hayd), post-natal blood (nifas) and irregular bleeding (istihada). Menstruation is blood that comes from a healthy woman's vagina, not because of childbirth; its colour is black, hot and burning. Post-natal bleeding is blood that comes after childbirth. Irregular bleeding is blood that comes outside the days of menstruation and post-natal bleeding. Menstruation lasts at least a day and a night, at most fifteen days, and usually six or seven. Post-natal bleeding lasts at least a moment, at most sixty days, and usually forty days. The minimum period of purity between two menstruations is fifteen days, with no maximum. The minimum age of menstruation is nine years. Pregnancy lasts at least six months, at most four years, and usually nine months. Eight things are forbidden during menstruation and post-natal bleeding: prayer, fasting, reciting the Qur'an, touching and carrying the mushaf, entering the mosque, tawaf, intercourse, and enjoying what is between the navel and the knees. Five things are forbidden to a person in a state of janaba: prayer, reciting the Qur'an, touching and carrying the mushaf, tawaf, and staying in the mosque. Three things are forbidden to a person without wudu': prayer, tawaf, and touching and carrying the mushaf.
+      id: |
+        Dari kemaluan perempuan keluar tiga macam darah: darah haid, nifas, dan istihadhah. Haid adalah darah yang keluar dari kemaluan perempuan dalam keadaan sehat, bukan karena melahirkan; warnanya hitam, panas, dan terasa perih. Nifas adalah darah yang keluar setelah melahirkan. Istihadhah adalah darah yang keluar di luar hari-hari haid dan nifas. Paling sedikit haid sehari semalam, paling lama lima belas hari, dan umumnya enam atau tujuh hari. Paling sedikit nifas sekejap, paling lama enam puluh hari, dan umumnya empat puluh hari. Paling sedikit masa suci di antara dua haid lima belas hari, dan tidak ada batas maksimalnya. Usia paling muda perempuan haid adalah sembilan tahun. Paling singkat masa hamil enam bulan, paling lama empat tahun, dan umumnya sembilan bulan. Haram karena haid dan nifas delapan hal: shalat, puasa, membaca Al-Qur'an, menyentuh dan membawa mushaf, masuk masjid, thawaf, bersetubuh, dan bersenang-senang dengan bagian antara pusar dan lutut. Haram bagi orang junub lima hal: shalat, membaca Al-Qur'an, menyentuh dan membawa mushaf, thawaf, dan berdiam di masjid. Haram bagi orang yang berhadats (kecil) tiga hal: shalat, thawaf, dan menyentuh serta membawa mushaf.
+    notes_ar: ["«لحظه» ← «لحظة»"]
+    validation: {ar: draft, fr: draft, en: draft, id: draft}

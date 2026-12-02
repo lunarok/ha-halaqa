@@ -82,6 +82,10 @@ async def test_add_and_reconfigure_labels(
         ({"module": "khatm", "unit": "page", "pace": "days", "days": 30}, "reconfigure"),
         ({"module": "hifz", "segment": "verses", "direction": "reverse",
           "new_per_day": 1, "max_interval": 30}, "reconfigure_hifz"),
+        ({"module": "hadith", "language": "fr", "days_per_hadith": 7,
+          "max_interval": 60}, "reconfigure_hadith"),
+        ({"module": "fiqh", "book": "abu_shuja", "language": "fr",
+          "days_per_unit": 3, "max_interval": 60}, "reconfigure_fiqh"),
     ],
 )
 async def test_reconfigure_labels(
@@ -111,5 +115,32 @@ async def test_reconfigure_labels(
         },
     )
     assert result["step_id"] == step_id
+    missing = _check_step(result)
+    assert not missing, missing
+
+
+async def test_fiqh_kitab_steps_labels(hass: HomeAssistant, hass_admin_user) -> None:
+    """The second step of the fiqh flows (kitabs) is labelled too."""
+    entry = MockConfigEntry(domain=DOMAIN, data={})
+    entry.add_to_hass(hass)
+    result = await hass.config_entries.subentries.async_init(
+        (entry.entry_id, SUBENTRY_LEARNER),
+        context={"source": config_entries.SOURCE_USER},
+    )
+    result = await hass.config_entries.subentries.async_configure(
+        result["flow_id"], {"next_step_id": "fiqh"}
+    )
+    result = await hass.config_entries.subentries.async_configure(
+        result["flow_id"],
+        {
+            "user_id": hass_admin_user.id,
+            "book": "abu_shuja",
+            "language": "fr",
+            "days_per_unit": 3,
+            "max_interval": 60,
+            "exclude_tags": [],
+        },
+    )
+    assert result["step_id"] == "fiqh_kitabs"
     missing = _check_step(result)
     assert not missing, missing

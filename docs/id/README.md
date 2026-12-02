@@ -14,8 +14,9 @@ kecepatannya.
 - [6. Warna tajwid](#6-warna-tajwid)
 - [7. Terjemahan makna](#7-terjemahan-makna)
 - [8. Hadits: 40 hadits Nawawi](#8-hadits-40-hadits-nawawi)
-- [9. Contoh otomasi](#9-contoh-otomasi)
-- [10. Pertanyaan umum](#10-pertanyaan-umum)
+- [9. Fikih: mempelajari matan Syafi'i](#9-fikih-mempelajari-matan-syafii)
+- [10. Contoh otomasi](#10-contoh-otomasi)
+- [11. Pertanyaan umum](#11-pertanyaan-umum)
 
 ---
 
@@ -42,7 +43,7 @@ pilih:
    - **Khatam**: membaca Al-Qur'an lengkap;
    - **Hifz**: menghafal Al-Qur'an;
    - **Hadits**: 40 hadits Nawawi;
-   - (fikih akan menyusul di daftar ini);
+   - **Fikih**: matan fikih Syafi'i (Safinah, Abu Syuja', Hadhramiyyah);
 2. **pengguna** Home Assistant;
 3. pengaturan modul (lihat di bawah).
 
@@ -332,7 +333,90 @@ Aksi hifz juga berlaku untuk hadits: `halaqa.review` dengan
 hadits), `halaqa.mark_memorized` dengan `hadiths: [1, 2, 3]`,
 `halaqa.remove_review` dengan `item: hadith:nawawi40:3`.
 
-## 9. Contoh otomasi
+## 9. Fikih: mempelajari matan Syafi'i
+
+Modul Fikih membantu mempelajari **matan fikih Syafi'i** pasal demi pasal,
+sesuai urutan kitab, lalu mengulangnya dengan mesin yang sama seperti hifz
+dan hadits. Setiap pasal ditampilkan **dalam bahasa Arab beserta
+terjemahannya** (Prancis, Inggris, atau Indonesia).
+
+Kitab yang disertakan:
+
+| Kitab | Isi | Pasal |
+|---|---|---|
+| **Safinatun Najah** (bawaan) | berdasarkan buku lembaga: iman, thaharah, salat, jenazah, zakat, puasa | 26 |
+| **Matan Abu Syuja'** | ibadah, waris, nikah | 71 |
+| **Al-Muqaddimah al-Hadhramiyyah** | ibadah, seluruh kitab | 126 |
+
+> ⚠️ **Draf yang perlu diperiksa.** Teks Arab berasal dari sumber domain
+> publik, dan beberapa salah ketik masih perlu dicocokkan dengan naskah
+> lembaga. Terjemahan dibuat oleh AI: **belum ada yang diperiksa oleh
+> guru**. Kartu menandainya di bawah setiap pasal, sampai pasal itu ditandai
+> « validated » di filenya.
+
+### Pengaturan
+
+| Pengaturan | Pilihan |
+|---|---|
+| Kitab | salah satu kitab di atas, atau buku lembaga (lihat di bawah) |
+| Bahasa terjemahan | Prancis, Inggris, Indonesia, atau **hanya bahasa Arab** |
+| Hari per pasal | bawaan 3; `0` untuk hanya mengulang |
+| Jarak maksimal antara dua pengulangan | bawaan 60 hari |
+| Bagian yang dilewati | « sejarah » (perbudakan) dan/atau « sensitif »: tetap bisa dibaca, tetapi tidak ditawarkan dan tidak diulang |
+| Bab yang dipelajari | layar ke-2: bagian kitab (thaharah, salat…); bawaan semua |
+| Bab yang sudah dipelajari | pasal-pasalnya langsung masuk pengulangan |
+
+Mengganti kitab tidak menghapus apa pun: setiap kitab menyimpan kemajuannya
+sendiri.
+
+### Menambahkan buku lembaga
+
+Sebuah kitab adalah folder berisi file YAML (format `halaqa-fiqh/1`, satu
+file per bab, seperti di `custom_components/halaqa/data/fiqh/`). Letakkan di
+`/config/halaqa/fiqh/<id>/` lalu mulai ulang Home Assistant: kitab itu muncul
+di daftar. Folder yang bernama sama dengan kitab bawaan (`safina`…)
+menggantikannya, misalnya dengan versi yang sudah diperiksa. Kolom
+`validation` setiap pasal (`draft`, `reviewed`, `validated`) menghilangkan
+peringatan di kartu setelah pasal disahkan.
+
+### Entitas
+
+| Entitas | Fungsi |
+|---|---|
+| Pasal yang dipelajari | judul pasal hari ini (atribut `item`, `unit`, `kitab`) |
+| Pengulangan fikih | jumlah (atribut `units`) |
+| Pasal yang sudah dipelajari | jumlah (atribut `book`, `total`) |
+| Kitab fikih dipelajari | % dari rencana |
+| Pengulangan fikih berikutnya | tanggal |
+| Fikih hari ini selesai | `on` jika semua sudah selesai hari ini |
+
+### Kartu « Halaqa Fiqh »
+
+- di atas, **program hari ini**: pasal baru dan pengulangan;
+- **pengulangan** dimulai dengan teks tersembunyi, hanya judul pasal:
+  ingat isinya, lalu **Tampilkan teks** dan beri nilai **Lancar**,
+  **Ragu-ragu**, atau **Lupa**;
+- peringatan (« teks Arab perlu dicocokkan », « terjemahan masih draf ») dan
+  label pasal tampil di atas teks;
+- **Baca sebuah pasal** membuka pasal mana pun, dikelompokkan per bab;
+- **Sumber** menjelaskan asal teks Arab dan terjemahan.
+
+```yaml
+type: custom:halaqa-fiqh-card
+learner: <id perangkat>  # bawaan: pengguna yang masuk
+language: id             # fr, en, id atau ar (hanya Arab)
+font_size: 22
+hide_text: true          # mengulang dari hafalan
+```
+
+### Aksi
+
+`halaqa.review` dengan `item: fiqh:safina.tahara.01` (atau tanpa `item` bagi
+yang hanya mengikuti fikih), `halaqa.mark_memorized` dengan
+`fiqh_units: [tahara, safina.salat.01]` (satu bab utuh atau beberapa pasal),
+`halaqa.remove_review` dengan `item: fiqh:safina.tahara.01`.
+
+## 10. Contoh otomasi
 
 Ganti ID dengan milik Anda (halaman perangkat). Contoh dengan Subuh memakai
 integrasi [Muslim Calendar](https://github.com/lunarok/muslim_calendar).
@@ -406,7 +490,7 @@ actions:
       device_id: <perangkat khatam>
 ```
 
-## 10. Pertanyaan umum
+## 11. Pertanyaan umum
 
 **Kartu menampilkan « Anda belum menjadi pembaca Halaqa ».**
 Tambahkan perangkat modul tersebut untuk pengguna ini (§ 2), atau pilih
