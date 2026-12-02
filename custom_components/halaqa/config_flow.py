@@ -94,12 +94,18 @@ from .fiqh_library import (
     async_get_fiqh_library,
     localized,
 )
+from .fiqh import expand, unit_key
 from .hadith import (
     DEFAULT_DAYS_PER_HADITH,
     DEFAULT_MAX_INTERVAL as DEFAULT_HADITH_MAX_INTERVAL,
     HADITH_COUNT,
+    hadith_key,
 )
-from .hadith_library import DEFAULT_LANGUAGE, LANGUAGES as HADITH_LANGUAGES
+from .hadith_library import (
+    DEFAULT_LANGUAGE,
+    LANGUAGES as HADITH_LANGUAGES,
+    CollectionIndex,
+)
 from .hifz import DIRECTION_REVERSE, DIRECTIONS, DEFAULT_SEGMENT, SEGMENTS
 from .source import BundledMadaniSource
 from .tajweed import BUILTIN_THEMES, DEFAULT_THEME
@@ -399,6 +405,38 @@ def _selected_kitabs(book: FiqhBook, selected: list[str]) -> list[str]:
     return [] if len(selected) == len(book.kitabs) else selected
 
 
+def _ui_language(hass) -> str:
+    """Return the language of the labels built here (one of the 4 translated)."""
+    language = (hass.config.language or "en").split("-")[0]
+    return language if language in HADITH_LANGUAGES else "en"
+
+
+def _hadith_options(
+    language: str, exclude: set[int] | frozenset[int] = frozenset()
+) -> list[SelectOptionDict]:
+    """Return the 42 hadiths, « 1. Actions are judged by intentions »."""
+    index = CollectionIndex.load()
+    return [
+        SelectOptionDict(
+            value=str(n),
+            label=f"{n}. {title}" if (title := index.short_title(n, language)) else str(n),
+        )
+        for n in range(1, HADITH_COUNT + 1)
+        if n not in exclude
+    ]
+
+
+def _known_field(key: str, options: list[SelectOptionDict]) -> dict:
+    """Return the optional « already known » multiple choice."""
+    return {
+        vol.Optional(key, default=[]): SelectSelector(
+            SelectSelectorConfig(
+                options=options, multiple=True, mode=SelectSelectorMode.DROPDOWN
+            )
+        )
+    }
+
+
 class LearnerSubentryFlow(ConfigSubentryFlow):
     """Add or change a module (khatm...) for a Home Assistant user."""
 
@@ -456,8 +494,21 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
         )
         return self.async_show_form(step_id="khatm", data_schema=schema, errors=errors)
 
-    async def _surah_options(self) -> list[SelectOptionDict]:
-        """Return the 114 surahs, for the « already memorized » field."""
+    def _runtime(self):
+        """Return the runtime data of the entry, None when not loaded."""
+        return getattr(self._get_entry(), "runtime_data", None)
+
+    def _learner_items(self, user_id: str) -> set[str]:
+        """Return the keys already in a user's reviews (empty when not loaded)."""
+        runtime = self._runtime()
+        if runtime is None or not runtime.store.has_learner(user_id):
+            return set()
+        return set(runtime.store.learner(user_id).review_items)
+
+    async def _surah_options(
+        self, exclude: set[int] | frozenset[int] = frozenset()
+    ) -> list[SelectOptionDict]:
+        """Return the surahs, for the « already memorized » field."""
         entry = self._get_entry()
         runtime = getattr(entry, "runtime_data", None)
         source = runtime.source if runtime else BundledMadaniSource()
@@ -467,6 +518,7 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
                 value=str(c.number), label=f"{c.number}. {c.name} ({c.name_ar})"
             )
             for c in chapters
+            if c.number not in exclude
         ]
 
     async def async_step_hifz(
@@ -499,13 +551,7 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
                     SelectSelectorConfig(options=options)
                 ),
                 **_hifz_schema({}),
-                vol.Optional(CONF_KNOWN_SURAHS, default=[]): SelectSelector(
-                    SelectSelectorConfig(
-                        options=await self._surah_options(),
-                        multiple=True,
-                        mode=SelectSelectorMode.DROPDOWN,
-                    )
-                ),
+                **_known_field(CONF_KNOWN_SURAHS, await self._surah_options()),
             }
         )
         return self.async_show_form(step_id="hifz", data_schema=schema)
@@ -540,12 +586,8 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
                     SelectSelectorConfig(options=options)
                 ),
                 **_hadith_schema({}),
-                vol.Optional(CONF_KNOWN_HADITHS, default=[]): SelectSelector(
-                    SelectSelectorConfig(
-                        options=[str(n) for n in range(1, HADITH_COUNT + 1)],
-                        multiple=True,
-                        mode=SelectSelectorMode.DROPDOWN,
-                    )
+                **_known_field(
+                    CONF_KNOWN_HADITHS, _hadith_options(_ui_language(self.hass))
                 ),
             }
         )
@@ -678,6 +720,7 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
         if user_input is not None and not user_input.get(CONF_KITABS):
             errors[CONF_KITABS] = "kitabs_required"
         elif user_input is not None:
+            known = list(user_input.get(CONF_KNOWN_KITABS, []))
             return self.async_update_and_abort(
                 self._get_entry(),
                 subentry,
@@ -688,9 +731,17 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
                     CONF_KITABS: _selected_kitabs(
                         book, user_input.get(CONF_KITABS) or []
                     ),
+                    **({CONF_KNOWN_KITABS: known} if known else {}),
                 },
             )
         kitabs = _kitab_options(book, self._fiqh[CONF_LANGUAGE])
+        # Kitabs whose units are all in the reviews already are not offered
+        items = self._learner_items(subentry.data[CONF_USER_ID])
+        unknown = [
+            k
+            for k in kitabs
+            if any(unit_key(u) not in items for u in expand(book, [k["value"]]))
+        ]
         current = [
             k
             for k in subentry.data.get(CONF_KITABS) or []
@@ -703,6 +754,11 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
                 ): SelectSelector(
                     SelectSelectorConfig(
                         options=kitabs, multiple=True, mode=SelectSelectorMode.LIST
+                    )
+                ),
+                vol.Optional(CONF_KNOWN_KITABS, default=[]): SelectSelector(
+                    SelectSelectorConfig(
+                        options=unknown, multiple=True, mode=SelectSelectorMode.LIST
                     )
                 ),
             }
@@ -746,9 +802,15 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
     async def async_step_reconfigure_hifz(
         self, user_input: dict[str, Any] | None = None
     ) -> SubentryFlowResult:
-        """Change a hifz plan. Memorized passages are kept as they are."""
+        """Change a hifz plan. Memorized passages are kept as they are.
+
+        Surahs can be added as already known, as when the hifz was added: they
+        are imported when the entry reloads. Fully memorized surahs are not
+        offered again; nothing is ever removed from here.
+        """
         subentry = self._get_reconfigure_subentry()
         if user_input is not None:
+            known = [int(s) for s in user_input.get(CONF_KNOWN_SURAHS, [])]
             return self.async_update_and_abort(
                 self._get_entry(),
                 subentry,
@@ -756,19 +818,35 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
                     CONF_MODULE: MODULE_HIFZ,
                     CONF_USER_ID: subentry.data[CONF_USER_ID],
                     **_hifz_data(user_input),
+                    **({CONF_KNOWN_SURAHS: known} if known else {}),
                 },
             )
+        runtime = self._runtime()
+        learner = runtime.hifz.data.get(subentry.subentry_id) if runtime else None
+        memorized = set(learner.status.memorized_surahs) if learner else set()
         return self.async_show_form(
             step_id="reconfigure_hifz",
-            data_schema=vol.Schema(_hifz_schema(dict(subentry.data))),
+            data_schema=vol.Schema(
+                {
+                    **_hifz_schema(dict(subentry.data)),
+                    **_known_field(
+                        CONF_KNOWN_SURAHS, await self._surah_options(memorized)
+                    ),
+                }
+            ),
         )
 
     async def async_step_reconfigure_hadith(
         self, user_input: dict[str, Any] | None = None
     ) -> SubentryFlowResult:
-        """Change a hadith plan. Learned hadiths are kept as they are."""
+        """Change a hadith plan. Learned hadiths are kept as they are.
+
+        Hadiths can be added as already known, as when the module was added.
+        Those already in the reviews are not offered again.
+        """
         subentry = self._get_reconfigure_subentry()
         if user_input is not None:
+            known = [int(n) for n in user_input.get(CONF_KNOWN_HADITHS, [])]
             return self.async_update_and_abort(
                 self._get_entry(),
                 subentry,
@@ -776,9 +854,20 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
                     CONF_MODULE: MODULE_HADITH,
                     CONF_USER_ID: subentry.data[CONF_USER_ID],
                     **_hadith_data(user_input),
+                    **({CONF_KNOWN_HADITHS: known} if known else {}),
                 },
             )
+        items = self._learner_items(subentry.data[CONF_USER_ID])
+        known = {n for n in range(1, HADITH_COUNT + 1) if hadith_key(n) in items}
         return self.async_show_form(
             step_id="reconfigure_hadith",
-            data_schema=vol.Schema(_hadith_schema(dict(subentry.data))),
+            data_schema=vol.Schema(
+                {
+                    **_hadith_schema(dict(subentry.data)),
+                    **_known_field(
+                        CONF_KNOWN_HADITHS,
+                        _hadith_options(_ui_language(self.hass), known),
+                    ),
+                }
+            ),
         )

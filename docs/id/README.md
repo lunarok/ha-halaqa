@@ -131,7 +131,7 @@ kembali makin lama makin jarang, bagian yang lupa kembali keesokan harinya.
 | Urutan | dari An-Nas ke Al-Baqarah (juz 'Amma dulu) atau dari Al-Fatihah ke An-Nas |
 | Bagian baru per hari | `0` untuk murajaah saja |
 | Jarak terlama antara dua murajaah | bawaan 30 hari |
-| Surah yang sudah dihafal | langsung masuk murajaah, dibagi selama dua minggu |
+| Surah yang sudah dihafal | langsung masuk murajaah, dibagi selama dua minggu; juga lewat **⋮ → Konfigurasi ulang** (hanya surah yang belum hafal seluruhnya yang ditampilkan, tidak ada yang dihapus) |
 | Qari, speaker, pengulangan, ulangi | untuk [mendengarkan berulang](#5-mendengarkan-berulang) |
 
 Mengubah ukuran bagian atau urutan **tidak menghilangkan apa pun**: hafalan
@@ -283,7 +283,12 @@ faedahnya.
 | Bahasa terjemahan | Prancis, Inggris, Indonesia, atau **Arab saja** |
 | Hari per hadits | 7 secara bawaan (satu hadits per pekan); `0` untuk murajaah saja |
 | Jarak maksimal antara dua murajaah | 60 hari secara bawaan |
-| Hadits yang sudah dihafal | nomornya; langsung masuk ke murajaah |
+| Hadits yang sudah dihafal | dipilih menurut nomor dan judul; langsung masuk ke murajaah; juga lewat **⋮ → Konfigurasi ulang** (hanya yang belum ada di murajaah yang ditampilkan) |
+
+Setiap hadits punya **judul singkat**, misalnya « 1. Amal tergantung pada
+niatnya », di pengaturan dan di kartu, bahkan sebelum teksnya diunduh. Judul
+ini dibuat oleh Halaqa (dalam bahasa Indonesia, Prancis dan Inggris; dalam
+bahasa Arab, kata-kata pembuka hadits yang terkenal).
 
 Setelah lama tertinggal, Halaqa **hanya memberi satu hadits baru** sekali
 waktu: hadits yang terlewat tidak menumpuk.
@@ -367,7 +372,7 @@ Teks Arab berada di domain publik; terjemahannya berlisensi
 | Jarak maksimal antara dua pengulangan | bawaan 60 hari |
 | Bagian yang dilewati | « sejarah » (perbudakan) dan/atau « sensitif »: tetap bisa dibaca, tetapi tidak ditawarkan dan tidak diulang |
 | Bab yang dipelajari | layar ke-2: bagian kitab (thaharah, salat…); bawaan semua |
-| Bab yang sudah dipelajari | pasal-pasalnya langsung masuk pengulangan |
+| Bab yang sudah dipelajari | pasal-pasalnya langsung masuk pengulangan; juga lewat **⋮ → Konfigurasi ulang** |
 
 Mengganti kitab tidak menghapus apa pun: setiap kitab menyimpan kemajuannya
 sendiri.

@@ -99,7 +99,7 @@
         },
         "reconfigure_hifz": {
           "title": "Change the hifz",
-          "description": "Memorized passages are kept when the plan changes.",
+          "description": "Memorized passages are kept when the plan changes. You can also add surahs you already know.",
           "data": {
             "segment": "Passage size",
             "verses_per_passage": "Verses per passage",
@@ -110,7 +110,8 @@
             "reciter": "Reciter",
             "media_player": "Speaker",
             "repeat": "Repetitions",
-            "play_mode": "Repeat"
+            "play_mode": "Repeat",
+            "known_surahs": "Surahs already memorized, to add"
           },
           "data_description": {
             "segment": "A page of the Madani mushaf (the part of each surah on it), a whole surah, or a few verses. Beginner mode, 5 verses at a time, is the default. A surah shorter than a passage is one passage.",
@@ -121,7 +122,8 @@
             "reciter": "Verse-by-verse audio from EveryAyah.com, played by the speaker itself.",
             "media_player": "Default speaker for « Listen » in the card and halaqa.play.",
             "repeat": "How many times the passage (or each verse) is played.",
-            "play_mode": "Repeat the whole passage, or each verse before the next one."
+            "play_mode": "Repeat the whole passage, or each verse before the next one.",
+            "known_surahs": "They go straight into the reviews, spread over the next two weeks. Surahs already fully memorized are not listed; unticking here removes nothing."
           }
         },
         "hadith": {
@@ -139,21 +141,23 @@
             "language": "Shown under the Arabic text, with the explanation. « Arabic only » shows only the Arabic.",
             "days_per_hadith": "A new hadith every N days (7: one a week). 0 to only revise.",
             "max_interval": "Even when known well, a hadith comes back at least this often.",
-            "known_hadiths": "Numbers of the hadiths already known: they go straight into the reviews."
+            "known_hadiths": "They go straight into the reviews."
           }
         },
         "reconfigure_hadith": {
           "title": "Change the hadiths",
-          "description": "Learned hadiths are kept when the plan changes.",
+          "description": "Learned hadiths are kept when the plan changes. You can also add hadiths you already know.",
           "data": {
             "language": "Translation language",
             "days_per_hadith": "Days per hadith",
-            "max_interval": "Maximum gap between two reviews (days)"
+            "max_interval": "Maximum gap between two reviews (days)",
+            "known_hadiths": "Hadiths already learned, to add"
           },
           "data_description": {
             "language": "Shown under the Arabic text, with the explanation. « Arabic only » shows only the Arabic.",
             "days_per_hadith": "A new hadith every N days (7: one a week). 0 to only revise.",
-            "max_interval": "Even when known well, a hadith comes back at least this often."
+            "max_interval": "Even when known well, a hadith comes back at least this often.",
+            "known_hadiths": "They go straight into the reviews. Hadiths already in the reviews are not listed; nothing is removed from here."
           }
         },
         "fiqh": {
@@ -210,10 +214,12 @@
           "title": "Kitabs to study",
           "description": "Parts of « {book} » to study.",
           "data": {
-            "kitabs": "Kitabs to study"
+            "kitabs": "Kitabs to study",
+            "known_kitabs": "Kitabs already studied, to add"
           },
           "data_description": {
-            "kitabs": "All ticked: the whole book."
+            "kitabs": "All ticked: the whole book.",
+            "known_kitabs": "Their sections go straight into the reviews. Kitabs already fully in the reviews are not listed."
           }
         }
       },

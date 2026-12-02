@@ -158,7 +158,8 @@ async def test_hadith_websocket(
     result = res["result"]
     assert result["learner"]["new"] == [{"number": 3, "key": "hadith:nawawi40:3"}]
     assert result["learner"]["learned"] == [1, 2]
-    assert result["titles"]["3"] == "Titre 3"
+    # Bundled short titles, in the learner's language
+    assert result["titles"]["3"] == "Les cinq piliers de l'islam"
     assert result["collection"]["count"] == 42
 
     await client.send_json_auto_id({"type": "halaqa/hadith/text", "number": 3})
@@ -171,7 +172,7 @@ async def test_hadith_websocket(
     assert text["source"] == "HadeethEnc.com"
     assert text["arabic_only"] is False
 
-    # Arabic only: titles are the first words of the hadith, after the chain
+    # Arabic only: the Arabic short titles
     aioclient_mock.clear_requests()
     _mock_hadeethenc(aioclient_mock, "en")
     await client.send_json_auto_id({"type": "halaqa/hadith/status", "language": "ar"})
@@ -179,7 +180,7 @@ async def test_hadith_websocket(
     await hass.async_block_till_done(wait_background_tasks=True)
     await client.send_json_auto_id({"type": "halaqa/hadith/status", "language": "ar"})
     res = await client.receive_json()
-    assert res["result"]["titles"]["3"] == "نص 3 الحديث»"
+    assert res["result"]["titles"]["3"] == "بني الإسلام على خمس"
     await client.send_json_auto_id(
         {"type": "halaqa/hadith/text", "number": 3, "language": "ar"}
     )
@@ -224,3 +225,50 @@ async def test_hadith_download_error(
         res = await client.receive_json()
         assert res["result"]["hadith"] is None
         assert res["result"]["state"] == "error"
+
+
+@pytest.mark.freeze_time("2026-12-01 10:00:00+00:00")
+async def test_hadith_reconfigure_adds_known_hadiths(
+    hass: HomeAssistant,
+    hadith_entry: MockConfigEntry,
+    aioclient_mock: AiohttpClientMocker,
+) -> None:
+    """Reconfiguring offers the hadiths not yet learned, with their titles."""
+    from homeassistant import config_entries
+    from homeassistant.data_entry_flow import FlowResultType
+
+    from custom_components.halaqa.const import SUBENTRY_LEARNER
+
+    _mock_hadeethenc(aioclient_mock)
+    hass.config.language = "fr"
+    assert await hass.config_entries.async_setup(hadith_entry.entry_id)
+    await hass.async_block_till_done(wait_background_tasks=True)
+    sub = next(iter(hadith_entry.subentries.values()))
+    learned = _entity_id(hass, hadith_entry, "sensor", "hadith_learned")
+    assert hass.states.get(learned).state == "2"
+
+    result = await hass.config_entries.subentries.async_init(
+        (hadith_entry.entry_id, SUBENTRY_LEARNER),
+        context={"source": config_entries.SOURCE_RECONFIGURE, "subentry_id": sub.subentry_id},
+    )
+    assert result["step_id"] == "reconfigure_hadith"
+    options = result["data_schema"].schema["known_hadiths"].config["options"]
+    assert [o["value"] for o in options][:2] == ["3", "4"]
+    assert len(options) == 40
+    assert options[0]["label"] == "3. Les cinq piliers de l'islam"
+
+    result = await hass.config_entries.subentries.async_configure(
+        result["flow_id"],
+        {
+            "language": "fr",
+            "days_per_hadith": 7,
+            "max_interval": 60,
+            "known_hadiths": ["3", "40"],
+        },
+    )
+    assert result["type"] is FlowResultType.ABORT
+    await hass.async_block_till_done(wait_background_tasks=True)
+
+    sub = hadith_entry.subentries[sub.subentry_id]
+    assert "known_hadiths" not in sub.data
+    assert hass.states.get(learned).state == "4"

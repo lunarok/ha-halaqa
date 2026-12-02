@@ -84,6 +84,13 @@ class CollectionIndex:
     title: str
     title_ar: str
     ids: dict[int, int]
+    # Halaqa's own short titles: number -> language -> title
+    titles: dict[int, dict[str, str]] = field(default_factory=dict)
+
+    def short_title(self, number: int, language: str) -> str | None:
+        """Return the short title of a hadith, in English when not translated."""
+        titles = self.titles.get(number, {})
+        return titles.get(language) or titles.get("en")
 
     @classmethod
     def load(cls, path: Path = INDEX_FILE) -> CollectionIndex:
@@ -94,6 +101,9 @@ class CollectionIndex:
             title=data["title"],
             title_ar=data["title_ar"],
             ids={int(h["number"]): int(h["id"]) for h in data["hadiths"]},
+            titles={
+                int(h["number"]): dict(h.get("titles", {})) for h in data["hadiths"]
+            },
         )
 
 

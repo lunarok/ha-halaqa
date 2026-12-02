@@ -138,3 +138,17 @@ def test_finished() -> None:
     assert status.finished
     assert status.new == []
     assert status.progress == 100.0
+
+
+def test_short_titles_in_every_language() -> None:
+    """Each of the 42 hadiths has a short title in the four languages."""
+    from custom_components.halaqa.hadith_library import LANGUAGES, CollectionIndex
+
+    index = CollectionIndex.load()
+    assert sorted(index.titles) == list(range(1, HADITH_COUNT + 1))
+    for number, titles in index.titles.items():
+        for language in LANGUAGES:
+            assert titles.get(language, "").strip(), (number, language)
+            assert len(titles[language]) <= 60, (number, language)
+    assert index.short_title(1, "fr") == "Les actes ne valent que par les intentions"
+    assert index.short_title(1, "de") == "Actions are judged by intentions"
