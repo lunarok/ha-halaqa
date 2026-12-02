@@ -24,8 +24,6 @@ from .hadith_library import (
 )
 from .review import GRADES
 
-TITLE_WORDS = 6
-
 
 @callback
 def async_setup_hadith_websocket(hass: HomeAssistant) -> None:
@@ -52,22 +50,6 @@ def _find(
         if learner.user_id == user_id:
             return learner
     return None
-
-
-def _title(hadith: dict[str, Any], language: str) -> str | None:
-    """Return the label of a hadith in a list.
-
-    HadeethEnc gives a title in each translation; in Arabic, the first words
-    of the hadith stand for it.
-    """
-    if language != "ar":
-        return hadith.get("title")
-    text = str(hadith.get("hadeeth_ar") or "")
-    # Skip the chain (« عن عمر... قال: ») when the words of the hadith are quoted
-    words = (text.split("«", 1)[1] if "«" in text else text).split()
-    if not words:
-        return None
-    return " ".join(words[:TITLE_WORDS]) + (" …" if len(words) > TITLE_WORDS else "")
 
 
 def _learner_payload(hass: HomeAssistant, learner: HadithLearner) -> dict[str, Any]:
@@ -132,8 +114,9 @@ async def ws_hadith_status(
     texts = await library.async_get(language)
     if texts is None and library.status(language)["state"] == STATE_MISSING:
         library.async_ensure(language)
+    # Short titles are bundled: shown even before the texts are downloaded
     titles = {
-        number: _title(texts.hadiths.get(number, {}), language) if texts else None
+        number: library.index.short_title(number, language)
         for number in range(1, HADITH_COUNT + 1)
     }
     connection.send_result(

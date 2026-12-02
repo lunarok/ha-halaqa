@@ -105,3 +105,52 @@ async def test_hifz_websocket(
     )
     res = await client.receive_json()
     assert not res["success"]
+
+
+@pytest.mark.freeze_time("2026-12-01 10:00:00+00:00")
+async def test_hifz_reconfigure_adds_known_surahs(
+    hass: HomeAssistant, hifz_entry: MockConfigEntry
+) -> None:
+    """Reconfiguring offers the surahs not yet memorized; chosen ones are added."""
+    from homeassistant import config_entries
+    from homeassistant.data_entry_flow import FlowResultType
+
+    from custom_components.halaqa.const import SUBENTRY_LEARNER
+
+    assert await hass.config_entries.async_setup(hifz_entry.entry_id)
+    await hass.async_block_till_done()
+    sub = next(iter(hifz_entry.subentries.values()))
+    memorized = _entity_id(hass, hifz_entry, "sensor", "hifz_memorized_surahs")
+    assert hass.states.get(memorized).state == "3"
+
+    result = await hass.config_entries.subentries.async_init(
+        (hifz_entry.entry_id, SUBENTRY_LEARNER),
+        context={"source": config_entries.SOURCE_RECONFIGURE, "subentry_id": sub.subentry_id},
+    )
+    assert result["step_id"] == "reconfigure_hifz"
+    options = result["data_schema"].schema["known_surahs"].config["options"]
+    values = {o["value"] for o in options}
+    # Surahs already memorized are not offered again
+    assert {"112", "113", "114"}.isdisjoint(values)
+    assert {"1", "111"} <= values
+    assert len(values) == 111
+
+    result = await hass.config_entries.subentries.async_configure(
+        result["flow_id"],
+        {
+            **{k: v for k, v in sub.data.items() if k not in ("module", "user_id")},
+            "new_per_day": 2,
+            "reciter": "Husary_128kbps",
+            "repeat": 3,
+            "play_mode": "passage",
+            "known_surahs": ["111", "110"],
+        },
+    )
+    assert result["type"] is FlowResultType.ABORT
+    await hass.async_block_till_done()
+
+    # Reloaded: the surahs are imported, the earlier progress is kept
+    sub = hifz_entry.subentries[sub.subentry_id]
+    assert "known_surahs" not in sub.data
+    assert sub.data["new_per_day"] == 2
+    assert hass.states.get(memorized).state == "5"

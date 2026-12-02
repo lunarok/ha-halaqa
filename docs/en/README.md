@@ -127,7 +127,7 @@ later, a forgotten one comes back the next day.
 | Order | from An-Nas back to Al-Baqara (juz 'Amma first) or from Al-Fatiha to An-Nas |
 | New passages per day | `0` to only review |
 | Longest gap between two reviews | 30 days by default |
-| Surahs already memorized | added to the reviews, spread over two weeks |
+| Surahs already memorized | added to the reviews, spread over two weeks; also in **⋮ → Reconfigure** (only surahs not yet fully memorized are listed, nothing is removed) |
 | Reciter, speaker, repetitions, repeat | for [looped listening](#5-looped-listening) |
 
 Changing the passage size or the order **loses nothing**: what is memorized
@@ -275,7 +275,12 @@ Indonesian), its explanation and its benefits.
 | Translation language | French, English, Indonesian, or **Arabic only** |
 | Days per hadith | 7 by default (one hadith a week); `0` to only revise |
 | Longest gap between two reviews | 60 days by default |
-| Hadiths already learned | their numbers; they go straight into the reviews |
+| Hadiths already learned | chosen by number and title; they go straight into the reviews; also in **⋮ → Reconfigure** (only those not yet in the reviews are listed) |
+
+Each hadith has a **short title**, for example « 1. Actions are judged by
+intentions », in the settings and in the card, even before the texts are
+downloaded. These titles are Halaqa's own (in English, French and Indonesian;
+in Arabic, the well-known opening words of the hadith).
 
 After a break, Halaqa offers **only one new hadith at a time**: missed ones
 do not pile up.
@@ -359,7 +364,7 @@ The Arabic text is in the public domain; the translations are under
 | Maximum gap between two reviews | 60 days by default |
 | Passages to leave aside | « historical » (slavery) and/or « sensitive »: still readable, but neither offered nor revised |
 | Kitabs to study | 2nd screen: the parts of the book (purification, prayer…); all by default |
-| Kitabs already studied | their sections go straight into the reviews |
+| Kitabs already studied | their sections go straight into the reviews; also in **⋮ → Reconfigure** |
 
 Changing book loses nothing: each book keeps its own progress.
 

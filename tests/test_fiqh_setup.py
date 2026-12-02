@@ -222,9 +222,11 @@ async def test_fiqh_flow(hass: HomeAssistant, hass_admin_user) -> None:
     )
     assert result["step_id"] == "reconfigure_fiqh_kitabs"
     result = await hass.config_entries.subentries.async_configure(
-        result["flow_id"], {"kitabs": ["siyam"]}
+        result["flow_id"], {"kitabs": ["siyam"], "known_kitabs": ["tahara"]}
     )
     assert result["type"] is FlowResultType.ABORT
     sub = entry.subentries[sub.subentry_id]
     assert sub.data["book"] == "abu_shuja"
     assert sub.data["kitabs"] == ["siyam"]
+    # Imported at the next load, as when the book was added
+    assert sub.data["known_kitabs"] == ["tahara"]

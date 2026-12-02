@@ -131,7 +131,7 @@ en plus tard, un passage oublié revient dès le lendemain.
 | Ordre | d'An-Nas vers Al-Baqara (juz 'Amma d'abord) ou d'Al-Fatiha vers An-Nas |
 | Nouveaux passages par jour | `0` pour seulement réviser |
 | Écart maximal entre deux révisions | 30 jours par défaut |
-| Sourates déjà mémorisées | ajoutées aux révisions, réparties sur deux semaines |
+| Sourates déjà mémorisées | ajoutées aux révisions, réparties sur deux semaines ; aussi en **⋮ → Reconfigurer** (seules les sourates pas encore entièrement mémorisées sont proposées, rien n'est retiré) |
 | Récitateur, enceinte, répétitions, répéter | pour l'[écoute en boucle](#5-écoute-en-boucle) |
 
 Changer la taille des passages ou l'ordre ne fait **rien perdre** : ce qui est
@@ -284,7 +284,12 @@ réviser comme le hifz. Chaque hadith s'affiche **en arabe avec sa traduction**
 | Langue de la traduction | français, anglais, indonésien, ou **arabe seul** |
 | Jours par hadith | 7 par défaut (un hadith par semaine) ; `0` pour seulement réviser |
 | Écart maximal entre deux révisions | 60 jours par défaut |
-| Hadiths déjà appris | leurs numéros ; ils entrent directement dans les révisions |
+| Hadiths déjà appris | choisis par numéro et titre ; ils entrent directement dans les révisions ; aussi en **⋮ → Reconfigurer** (seuls ceux pas encore en révision sont proposés) |
+
+Chaque hadith a un **titre court**, par exemple « 1. Les actes ne valent que
+par les intentions », dans les réglages et dans la carte, même avant le
+téléchargement des textes. Ces titres sont propres à Halaqa (en français,
+anglais et indonésien ; en arabe, les premiers mots connus du hadith).
 
 Après un retard, Halaqa ne propose **qu'un nouveau hadith à la fois** : il
 n'accumule pas les hadiths en attente.
@@ -369,7 +374,7 @@ Le texte arabe est dans le domaine public ; les traductions sont sous licence
 | Écart maximal entre deux révisions | 60 jours par défaut |
 | Passages à laisser de côté | « historiques » (esclavage) et/ou « sensibles » : ils restent lisibles mais ne sont ni proposés ni révisés |
 | Kitab à étudier | 2e écran : les parties du livre (pureté, prière…) ; toutes par défaut |
-| Kitab déjà étudiés | leurs fasl entrent directement dans les révisions |
+| Kitab déjà étudiés | leurs fasl entrent directement dans les révisions ; aussi en **⋮ → Reconfigurer** |
 
 Changer de livre ne perd rien : chaque livre garde sa progression.
 

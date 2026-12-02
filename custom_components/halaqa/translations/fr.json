@@ -99,7 +99,7 @@
         },
         "reconfigure_hifz": {
           "title": "Modifier le hifz",
-          "description": "Les passages mémorisés sont conservés quand le plan change.",
+          "description": "Les passages mémorisés sont conservés quand le plan change. Vous pouvez aussi ajouter des sourates déjà connues.",
           "data": {
             "segment": "Taille d'un passage",
             "verses_per_passage": "Versets par passage",
@@ -110,7 +110,8 @@
             "reciter": "Récitateur",
             "media_player": "Enceinte",
             "repeat": "Répétitions",
-            "play_mode": "Répéter"
+            "play_mode": "Répéter",
+            "known_surahs": "Sourates déjà mémorisées à ajouter"
           },
           "data_description": {
             "segment": "Une page du mushaf de Médine, une sourate entière, ou quelques versets. Le mode débutant, 5 versets à la fois, est proposé par défaut. Une sourate plus courte qu'un passage forme un seul passage.",
@@ -121,7 +122,8 @@
             "reciter": "Audio verset par verset d'EveryAyah.com, lu directement par l'enceinte.",
             "media_player": "Enceinte par défaut pour « Écouter » dans la carte et halaqa.play.",
             "repeat": "Nombre de lectures du passage (ou de chaque verset).",
-            "play_mode": "Répéter le passage entier, ou chaque verset avant le suivant."
+            "play_mode": "Répéter le passage entier, ou chaque verset avant le suivant.",
+            "known_surahs": "Elles entrent directement dans les révisions, réparties sur les deux semaines suivantes. Les sourates déjà entièrement mémorisées ne sont pas proposées ; décocher ici ne retire rien."
           }
         },
         "hadith": {
@@ -139,21 +141,23 @@
             "language": "Affichée sous le texte arabe, avec l'explication. « Arabe seul » n'affiche que l'arabe.",
             "days_per_hadith": "Un nouveau hadith tous les N jours (7 : un par semaine). 0 pour seulement réviser.",
             "max_interval": "Même bien su, un hadith revient au moins à ce rythme.",
-            "known_hadiths": "Numéros des hadiths déjà sus : ils entrent directement dans les révisions."
+            "known_hadiths": "Ils entrent directement dans les révisions."
           }
         },
         "reconfigure_hadith": {
           "title": "Modifier les hadiths",
-          "description": "Les hadiths appris sont conservés quand le plan change.",
+          "description": "Les hadiths appris sont conservés quand le plan change. Vous pouvez aussi ajouter des hadiths déjà connus.",
           "data": {
             "language": "Langue de la traduction",
             "days_per_hadith": "Jours par hadith",
-            "max_interval": "Écart maximal entre deux révisions (jours)"
+            "max_interval": "Écart maximal entre deux révisions (jours)",
+            "known_hadiths": "Hadiths déjà appris à ajouter"
           },
           "data_description": {
             "language": "Affichée sous le texte arabe, avec l'explication. « Arabe seul » n'affiche que l'arabe.",
             "days_per_hadith": "Un nouveau hadith tous les N jours (7 : un par semaine). 0 pour seulement réviser.",
-            "max_interval": "Même bien su, un hadith revient au moins à ce rythme."
+            "max_interval": "Même bien su, un hadith revient au moins à ce rythme.",
+            "known_hadiths": "Ils entrent directement dans les révisions. Les hadiths déjà en révision ne sont pas proposés ; rien n'est retiré d'ici."
           }
         },
         "fiqh": {
@@ -210,10 +214,12 @@
           "title": "Kitab à étudier",
           "description": "Parties de « {book} » à étudier.",
           "data": {
-            "kitabs": "Kitab à étudier"
+            "kitabs": "Kitab à étudier",
+            "known_kitabs": "Kitab déjà étudiés à ajouter"
           },
           "data_description": {
-            "kitabs": "Tous cochés : le livre entier."
+            "kitabs": "Tous cochés : le livre entier.",
+            "known_kitabs": "Leurs fasl entrent directement dans les révisions. Les kitab déjà entièrement en révision ne sont pas proposés."
           }
         }
       },

@@ -732,7 +732,7 @@ var Ge=Object.defineProperty;var Ke=Object.getOwnPropertyDescriptor;var h=(n,s,e
       </div>`;let t=e.hadith,a=e.arabic_only,r=a?"ar":e.language,o=a?"rtl":"ltr",d=Number(this._config?.font_size)||vt,c=this._isToday(this._selected),g=this._isNew(this._selected),_=a?t.explanation_ar:t.explanation,p=(a?t.hints_ar:t.hints)??[],v=(t.words_meanings_ar??[]).filter(m=>m&&(m.word||m.meaning));return i`
       <div class="hadith" style="--halaqa-font-size:${d}px">
         <div class="name">
-          ${this._t("number",{n:e.number})}${a?l:i` · <span class="htitle">${t.title}</span>`}
+          ${this._t("number",{n:e.number})}${this._title(e.number)&&!(a&&this._hidden)?i` · <span class="htitle" lang=${r} dir="auto">${this._title(e.number)}</span>`:l}
         </div>
         ${this._hidden?i`<div class="cue">
               <div class="sub">${this._t("cue")}</div>

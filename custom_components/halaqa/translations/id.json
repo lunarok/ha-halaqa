@@ -99,7 +99,7 @@
         },
         "reconfigure_hifz": {
           "title": "Ubah hifz",
-          "description": "Bagian yang sudah dihafal tetap tersimpan saat rencana diubah.",
+          "description": "Bagian yang sudah dihafal tetap tersimpan saat rencana diubah. Anda juga bisa menambah surah yang sudah dihafal.",
           "data": {
             "segment": "Ukuran bagian",
             "verses_per_passage": "Ayat per bagian",
@@ -110,7 +110,8 @@
             "reciter": "Qari",
             "media_player": "Speaker",
             "repeat": "Pengulangan",
-            "play_mode": "Ulangi"
+            "play_mode": "Ulangi",
+            "known_surahs": "Tambah surah yang sudah dihafal"
           },
           "data_description": {
             "segment": "Satu halaman mushaf Madinah, satu surah penuh, atau beberapa ayat. Mode pemula, 5 ayat sekali hafal, adalah bawaan. Surah yang lebih pendek dari satu bagian menjadi satu bagian.",
@@ -121,7 +122,8 @@
             "reciter": "Audio per ayat dari EveryAyah.com, diputar langsung oleh speaker.",
             "media_player": "Speaker bawaan untuk « Dengarkan » di kartu dan halaqa.play.",
             "repeat": "Berapa kali bagian (atau setiap ayat) diputar.",
-            "play_mode": "Ulangi seluruh bagian, atau setiap ayat sebelum ayat berikutnya."
+            "play_mode": "Ulangi seluruh bagian, atau setiap ayat sebelum ayat berikutnya.",
+            "known_surahs": "Langsung masuk ke murajaah, dibagi selama dua minggu ke depan. Surah yang sudah dihafal seluruhnya tidak ditampilkan; tidak ada yang dihapus dari sini."
           }
         },
         "hadith": {
@@ -139,21 +141,23 @@
             "language": "Ditampilkan di bawah teks Arab, bersama penjelasannya. « Arab saja » hanya menampilkan teks Arab.",
             "days_per_hadith": "Satu hadits baru setiap N hari (7: satu per pekan). 0 untuk murajaah saja.",
             "max_interval": "Walaupun sudah lancar, hadits diulang setidaknya dengan jarak ini.",
-            "known_hadiths": "Nomor hadits yang sudah dihafal: langsung masuk ke murajaah."
+            "known_hadiths": "Langsung masuk ke murajaah."
           }
         },
         "reconfigure_hadith": {
           "title": "Ubah hadits",
-          "description": "Hadits yang sudah dihafal tetap tersimpan saat rencana diubah.",
+          "description": "Hadits yang sudah dihafal tetap tersimpan saat rencana diubah. Anda juga bisa menambah hadits yang sudah dihafal.",
           "data": {
             "language": "Bahasa terjemahan",
             "days_per_hadith": "Hari per hadits",
-            "max_interval": "Jarak maksimal antara dua murajaah (hari)"
+            "max_interval": "Jarak maksimal antara dua murajaah (hari)",
+            "known_hadiths": "Tambah hadits yang sudah dihafal"
           },
           "data_description": {
             "language": "Ditampilkan di bawah teks Arab, bersama penjelasannya. « Arab saja » hanya menampilkan teks Arab.",
             "days_per_hadith": "Satu hadits baru setiap N hari (7: satu per pekan). 0 untuk murajaah saja.",
-            "max_interval": "Walaupun sudah lancar, hadits diulang setidaknya dengan jarak ini."
+            "max_interval": "Walaupun sudah lancar, hadits diulang setidaknya dengan jarak ini.",
+            "known_hadiths": "Langsung masuk ke murajaah. Hadits yang sudah ada di murajaah tidak ditampilkan; tidak ada yang dihapus dari sini."
           }
         },
         "fiqh": {
@@ -210,10 +214,12 @@
           "title": "Bab yang dipelajari",
           "description": "Bagian dari « {book} » yang akan dipelajari.",
           "data": {
-            "kitabs": "Bab (kitab) yang dipelajari"
+            "kitabs": "Bab (kitab) yang dipelajari",
+            "known_kitabs": "Tambah bab (kitab) yang sudah dipelajari"
           },
           "data_description": {
-            "kitabs": "Semua dicentang: seluruh kitab."
+            "kitabs": "Semua dicentang: seluruh kitab.",
+            "known_kitabs": "Pasal-pasalnya langsung masuk ke pengulangan. Bab yang seluruhnya sudah diulang tidak ditampilkan."
           }
         }
       },

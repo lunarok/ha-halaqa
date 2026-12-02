@@ -408,9 +408,9 @@ export class HalaqaHadithCard extends LitElement {
     return html`
       <div class="hadith" style="--halaqa-font-size:${fontSize}px">
         <div class="name">
-          ${this._t("number", { n: data.number })}${ar
-            ? nothing
-            : html` · <span class="htitle">${h.title}</span>`}
+          ${this._t("number", { n: data.number })}${this._title(data.number) && !(ar && this._hidden)
+            ? html` · <span class="htitle" lang=${lang} dir="auto">${this._title(data.number)}</span>`
+            : nothing}
         </div>
         ${this._hidden
           ? html`<div class="cue">
