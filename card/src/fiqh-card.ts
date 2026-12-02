@@ -12,6 +12,7 @@ import { LitElement, css, html, nothing, unsafeCSS, type PropertyValues } from "
 import { customElement, property, state } from "lit/decorators.js";
 
 import { fqt, type FiqhKey } from "./fiqh-i18n";
+import { checkHeader, headerField, headerMode } from "./header";
 import type { HomeAssistant } from "./types";
 
 const FONT_FAMILY = "Halaqa Amiri Quran";
@@ -99,6 +100,7 @@ export interface FiqhCardConfig {
   font_size?: number;
   hide_text?: boolean;
   display?: (typeof DISPLAYS)[number];
+  header?: string;
   show_name?: boolean;
 }
 
@@ -141,6 +143,7 @@ export class HalaqaFiqhCard extends LitElement {
     if (config.language && !(LANGUAGES as readonly string[]).includes(config.language)) {
       throw new Error(`language must be one of ${LANGUAGES.join(", ")}`);
     }
+    checkHeader(config);
     if (config.display && !(DISPLAYS as readonly string[]).includes(config.display)) {
       throw new Error(`display must be one of ${DISPLAYS.join(", ")}`);
     }
@@ -291,16 +294,24 @@ export class HalaqaFiqhCard extends LitElement {
     if (!status) return html`<ha-card><div class="message">…</div></ha-card>`;
     const learner = status.learner;
     const book = status.book;
+    const mode = headerMode(this._config);
+    // The title follows the text shown: Arabic, translation, or both
+    const display = status.language === "ar" ? "arabic" : (this._config.display ?? "both");
+    const arabicTitle = display === "arabic" && !!book?.title_ar;
     return html`
       <ha-card>
-        <div class="header">
-          <div class="title">
-            ${book ? book.title : this._t("title")}${learner && this._config.show_name !== false
-              ? html` · ${learner.name}`
-              : nothing}
-          </div>
-          ${book?.title_ar && status.language !== "ar"
-            ? html`<div class="sub" lang="ar" dir="rtl">${book.title_ar}</div>`
+        ${mode === "none" && learner?.book_available
+          ? nothing
+          : html`<div class="header">
+          ${mode === "full" || mode === "title"
+            ? html`<div class="title" lang=${arabicTitle ? "ar" : nothing} dir=${arabicTitle ? "rtl" : nothing}>
+                  ${book ? (arabicTitle ? book.title_ar : book.title) : this._t("title")}${learner && mode === "full"
+                    ? html` · ${learner.name}`
+                    : nothing}
+                </div>
+                ${book?.title_ar && display === "both"
+                  ? html`<div class="sub" lang="ar" dir="rtl">${book.title_ar}</div>`
+                  : nothing}`
             : nothing}
           ${learner?.book_available
             ? html`<div class="sub">
@@ -313,7 +324,7 @@ export class HalaqaFiqhCard extends LitElement {
                   : nothing}
               </div>`
             : html`<div class="sub">${this._t(learner ? "no_book" : "no_learner")}</div>`}
-        </div>
+        </div>`}
         ${learner?.book_available
           ? learner.done_today
             ? this._renderDone(learner)
@@ -426,9 +437,11 @@ export class HalaqaFiqhCard extends LitElement {
       <div class="unit" style="--halaqa-font-size:${fontSize}px">
         <div class="kitab sub">${data.kitab.title ?? data.kitab.id}</div>
         <div class="name">
-          ${u.title}${u.title_ar && !ar
-            ? html` · <span lang="ar" dir="rtl">${u.title_ar}</span>`
-            : nothing}
+          ${!showTr && u.title_ar
+            ? html`<span lang="ar" dir="rtl">${u.title_ar}</span>`
+            : html`${u.title}${u.title_ar && showAr && !ar
+                ? html` · <span lang="ar" dir="rtl">${u.title_ar}</span>`
+                : nothing}`}
         </div>
         ${this._renderWarnings(u, showAr, showTr)}
         ${this._hidden
@@ -782,7 +795,7 @@ export class HalaqaFiqhCardEditor extends LitElement {
         },
       },
       { name: "hide_text", selector: { boolean: {} } },
-      { name: "show_name", selector: { boolean: {} } },
+      headerField((h) => fqt(lang, `header_${h}` as FiqhKey)),
     ];
   }
 
@@ -807,7 +820,7 @@ export class HalaqaFiqhCardEditor extends LitElement {
     if (!this.hass || !this._config) return nothing;
     return html`<ha-form
       .hass=${this.hass}
-      .data=${{ hide_text: true, show_name: true, display: "both", ...this._config }}
+      .data=${{ hide_text: true, display: "both", header: headerMode(this._config), ...this._config }}
       .schema=${this._schema}
       .computeLabel=${this._label}
       @value-changed=${this._changed}

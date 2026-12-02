@@ -103,8 +103,12 @@ font_size: 28              # taille du texte arabe (px)
 height: 700                # hauteur de la page (px)
 show_legend: true
 translation: french_rashid # traduction sous chaque verset, voir § 7
-show_name: true            # afficher le nom de l'équipement
+header: full               # full, title (sans le nom), progress ou none
 ```
+
+L'**en-tête** (`header`) de chaque carte se règle : **titre, nom et progression**
+(par défaut), **titre et progression** sans le nom, **progression seule** ou
+**aucun**. L'ancienne option `show_name: false` vaut « titre et progression ».
 
 Sur une tablette partagée, choisissez le **lecteur** dans l'éditeur de la
 carte : la lecture lui sera attribuée quel que soit le compte connecté.
@@ -175,7 +179,8 @@ Elle liste les révisions et les nouveaux passages du jour :
   l'enceinte ; **■ Arrêter** indique le verset en cours (3/12…).
 - **Lire une sourate** : les mêmes menus sourate, juz et page que la carte
   Khatm ouvrent n'importe quelle page pour la lire (✓ devant les sourates
-  mémorisées) ; « Revenir au programme du jour » ramène aux révisions.
+  mémorisées) ; « Revenir au programme du jour » ramène aux révisions. **▶ Écouter** et **🎧 Écouter ici** y lisent les versets
+  de la sourate choisie présents sur la page.
 
 ```yaml
 type: custom:halaqa-hifz-card
@@ -185,7 +190,7 @@ font_size: 28
 hide_text: true                  # réviser de mémoire
 translation: french_rashid       # traduction sous le passage
 media_player: media_player.salon # enceinte pour « Écouter »
-show_name: true            # afficher le nom de l'équipement
+header: full               # full, title (sans le nom), progress ou none
 ```
 
 ### Actions
@@ -342,12 +347,12 @@ language: fr                   # fr, en, id ou ar (arabe seul)
 font_size: 24
 hide_text: true                # réviser de mémoire
 display: both                 # both (arabe + traduction), arabic ou translation
-show_name: true            # afficher le nom de l'équipement
+header: full               # full, title (sans le nom), progress ou none
 ```
 
 « Texte affiché » (`display`) choisit **arabe et traduction**, **arabe seul** ou
-**traduction seule** ; `show_name: false` masque le nom de l'équipement en haut
-de la carte.
+**traduction seule** ; le titre de la carte suit ce choix (titre arabe en arabe
+seul, titre traduit en traduction seule).
 
 ### Actions
 
@@ -433,12 +438,12 @@ language: fr                   # fr, en, id ou ar (arabe seul)
 font_size: 22
 hide_text: true                # réviser de mémoire
 display: both                 # both (arabe + traduction), arabic ou translation
-show_name: true            # afficher le nom de l'équipement
+header: full               # full, title (sans le nom), progress ou none
 ```
 
 « Texte affiché » (`display`) choisit **arabe et traduction**, **arabe seul** ou
-**traduction seule** ; `show_name: false` masque le nom de l'équipement en haut
-de la carte.
+**traduction seule** ; le titre de la carte suit ce choix (titre arabe en arabe
+seul, titre traduit en traduction seule).
 
 ### Actions
 

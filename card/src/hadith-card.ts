@@ -13,6 +13,7 @@ import { LitElement, css, html, nothing, unsafeCSS, type PropertyValues } from "
 import { customElement, property, state } from "lit/decorators.js";
 
 import { hdt, type HadithKey } from "./hadith-i18n";
+import { checkHeader, headerField, headerMode } from "./header";
 import type { HomeAssistant } from "./types";
 
 const FONT_FAMILY = "Halaqa Amiri Quran";
@@ -93,6 +94,7 @@ export interface HadithCardConfig {
   font_size?: number;
   hide_text?: boolean;
   display?: (typeof DISPLAYS)[number];
+  header?: string;
   show_name?: boolean;
 }
 
@@ -136,6 +138,7 @@ export class HalaqaHadithCard extends LitElement {
     if (config.language && !(LANGUAGES as readonly string[]).includes(config.language)) {
       throw new Error(`language must be one of ${LANGUAGES.join(", ")}`);
     }
+    checkHeader(config);
     if (config.display && !(DISPLAYS as readonly string[]).includes(config.display)) {
       throw new Error(`display must be one of ${DISPLAYS.join(", ")}`);
     }
@@ -305,14 +308,22 @@ export class HalaqaHadithCard extends LitElement {
     const status = this._status;
     if (!status) return html`<ha-card><div class="message">…</div></ha-card>`;
     const learner = status.learner;
+    const mode = headerMode(this._config);
+    // The title follows the text shown: Arabic only, or the translation
+    const arabicTitle =
+      status.language === "ar" || (this._config.display ?? "both") === "arabic";
     return html`
       <ha-card>
-        <div class="header">
-          <div class="title">
-            ${this._t("title")}${learner && this._config.show_name !== false
-              ? html` · ${learner.name}`
-              : nothing}
-          </div>
+        ${mode === "none" && learner
+          ? nothing
+          : html`<div class="header">
+          ${mode === "full" || mode === "title"
+            ? html`<div class="title" lang=${arabicTitle ? "ar" : nothing} dir=${arabicTitle ? "rtl" : nothing}>
+                ${arabicTitle ? status.collection.title_ar : this._t("title")}${learner && mode === "full"
+                  ? html` · ${learner.name}`
+                  : nothing}
+              </div>`
+            : nothing}
           ${learner
             ? html`<div class="sub">
                 ${this._t("progress", { count: learner.learned.length, total: learner.total })}
@@ -321,7 +332,7 @@ export class HalaqaHadithCard extends LitElement {
                   : nothing}
               </div>`
             : html`<div class="sub">${this._t("no_learner")}</div>`}
-        </div>
+        </div>`}
         ${learner
           ? learner.done_today
             ? this._renderDone(learner)
@@ -788,7 +799,7 @@ export class HalaqaHadithCardEditor extends LitElement {
         },
       },
       { name: "hide_text", selector: { boolean: {} } },
-      { name: "show_name", selector: { boolean: {} } },
+      headerField((h) => hdt(lang, `header_${h}` as HadithKey)),
     ];
   }
 
@@ -813,7 +824,7 @@ export class HalaqaHadithCardEditor extends LitElement {
     if (!this.hass || !this._config) return nothing;
     return html`<ha-form
       .hass=${this.hass}
-      .data=${{ hide_text: true, show_name: true, display: "both", ...this._config }}
+      .data=${{ hide_text: true, display: "both", header: headerMode(this._config), ...this._config }}
       .schema=${this._schema}
       .computeLabel=${this._label}
       @value-changed=${this._changed}

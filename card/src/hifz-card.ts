@@ -11,6 +11,7 @@ import { customElement, property, state } from "lit/decorators.js";
 
 import { arabicNumber, t } from "./i18n";
 import { ht, type HifzKey } from "./hifz-i18n";
+import { checkHeader, headerField, headerMode } from "./header";
 import type {
   HomeAssistant,
   IndexResult,
@@ -81,6 +82,7 @@ export interface HifzCardConfig {
   hide_text?: boolean;
   translation?: string;
   media_player?: string;
+  header?: string;
   show_name?: boolean;
 }
 
@@ -113,6 +115,8 @@ export class HalaqaHifzCard extends LitElement {
   /** A mushaf page opened from the surah / juz / page menus, to read freely. */
   @state() private _browse?: PageResult;
   @state() private _index?: IndexResult;
+  /** Surah chosen in the menu: the one played from the page. */
+  private _browseSurah?: number;
 
   private _stamp?: string;
   private _poll?: number;
@@ -130,6 +134,7 @@ export class HalaqaHifzCard extends LitElement {
     if (config.font_size !== undefined && !(Number(config.font_size) > 0)) {
       throw new Error("font_size must be a positive number");
     }
+    checkHeader(config);
     const changed =
       this._config?.learner !== config.learner ||
       this._config?.theme !== config.theme ||
@@ -265,6 +270,7 @@ export class HalaqaHifzCard extends LitElement {
     if (this._config?.translation) msg.translation = this._config.translation;
     this._selected = undefined;
     this._passage = undefined;
+    this._stopLocal();
     try {
       const data = await this.hass.callWS<PageResult>(msg);
       this._browse = data;
@@ -283,8 +289,56 @@ export class HalaqaHifzCard extends LitElement {
     return this._config?.media_player || this._status?.learner?.media_player || undefined;
   }
 
-  private async _listen(): Promise<void> {
-    const key = this._selected;
+  /** « Listen » on the speaker and « Listen here » in the browser, for a passage key. */
+  private _playButtons(key: string) {
+    return html`${this._player
+      ? this._playing === key
+        ? html`<button class="link" @click=${() => this._stop()}>■ ${this._t("stop")}</button>`
+        : html`<button class="link" @click=${() => this._listen(key)}>
+            ▶ ${this._t("listen")}
+          </button>`
+      : nothing}
+    ${this._local?.key === key
+      ? html`<button class="link" @click=${() => this._stopLocal()}>
+          ■ ${this._t("stop")} (${this._local!.index + 1}/${this._local!.total})
+        </button>`
+      : html`<button class="link" @click=${() => this._listenLocal(key)}>
+          🎧 ${this._t("listen_browser")}
+        </button>`}`;
+  }
+
+  /**
+   * The passage played from a page opened with the menus: the verses of the
+   * chosen surah on this page (by default the surah with most verses there).
+   */
+  private _pageKey(data: PageResult): string | undefined {
+    const counts = new Map<number, number[]>();
+    for (const v of data.verses) counts.set(v.surah, [...(counts.get(v.surah) ?? []), v.ayah]);
+    let surah = this._browseSurah;
+    if (!surah || !counts.has(surah)) {
+      surah = [...counts.entries()].sort((a, b) => b[1].length - a[1].length)[0]?.[0];
+    }
+    const ayahs = surah ? counts.get(surah) : undefined;
+    if (!surah || !ayahs?.length) return undefined;
+    const from = Math.min(...ayahs);
+    const to = Math.max(...ayahs);
+    const total = this._status?.surahs[String(surah)]?.ayahs;
+    if (from === 1 && to === total) return `quran:surah:${surah}`;
+    return `quran:range:${surah}:${from}-${surah}:${to}`;
+  }
+
+  /** « An-Nasr · whole surah » or « Al-Baqara · verses 1-5 », for a passage key. */
+  private _passageLabel(key: string): string {
+    const m = key.match(/^quran:(?:surah:(\d+)|range:(\d+):(\d+)-\d+:(\d+))$/);
+    if (!m) return "";
+    const surah = Number(m[1] ?? m[2]);
+    const name = this._status?.surahs[String(surah)]?.name ?? String(surah);
+    return m[1]
+      ? `${name} · ${this._t("whole")}`
+      : `${name} · ${this._t("verses", { from: m[3], to: m[4] })}`;
+  }
+
+  private async _listen(key = this._selected): Promise<void> {
     const player = this._player;
     if (!this.hass || !key || !player) return;
     const data: Record<string, unknown> = { item: key, media_player: player };
@@ -299,15 +353,14 @@ export class HalaqaHifzCard extends LitElement {
   }
 
   /** Play the passage in the browser: same verses, reciter and repetitions as on a speaker. */
-  private async _listenLocal(): Promise<void> {
-    const key = this._selected;
+  private async _listenLocal(key = this._selected): Promise<void> {
     if (!this.hass || !key) return;
     this._stopLocal();
     const msg: Record<string, unknown> = { type: "halaqa/hifz/playlist", key };
     if (this._config?.learner) msg.subentry_id = this._config.learner;
     try {
       const res = await this.hass.callWS<{ key: string; urls: string[] }>(msg);
-      if (this._selected !== key || !res.urls.length) return;
+      if (!res.urls.length) return;
       this._queue = res.urls;
       this._audio = new Audio();
       this._audio.addEventListener("ended", () => this._playLocal((this._local?.index ?? 0) + 1));
@@ -394,12 +447,17 @@ export class HalaqaHifzCard extends LitElement {
     if (!learner) {
       return html`<ha-card><div class="message">${this._t("no_learner")}</div></ha-card>`;
     }
+    const mode = headerMode(this._config);
     return html`
       <ha-card>
-        <div class="header">
-          <div class="title">
-            Hifz${this._config.show_name !== false ? html` · ${learner.name}` : nothing}
-          </div>
+        ${mode === "none"
+          ? nothing
+          : html`<div class="header">
+          ${mode === "progress"
+            ? nothing
+            : html`<div class="title">
+                Hifz${mode === "full" ? html` · ${learner.name}` : nothing}
+              </div>`}
           <div class="sub">
             ${this._t("progress", {
               surahs: learner.memorized_surahs.length,
@@ -409,7 +467,7 @@ export class HalaqaHifzCard extends LitElement {
               ? html` · ${this._t("reviewed", { count: learner.reviewed_today })}`
               : nothing}
           </div>
-        </div>
+        </div>`}
         ${learner.done_today ? this._renderDone(learner) : this._renderToday(learner)}
         ${this._renderBrowse(learner)}
         ${this._browse ? this._renderPage(this._browse) : this._renderPassage()}
@@ -464,20 +522,31 @@ export class HalaqaHifzCard extends LitElement {
     const index = this._index;
     if (!index) return nothing;
     const page = this._browse?.page;
-    const surah = this._browse?.verses[0]?.surah;
+    const key = this._browse ? this._pageKey(this._browse) : undefined;
+    const surah = key ? Number(key.split(":")[2]) : undefined;
     const juz = this._browse?.juz;
     const memorized = new Set(learner.memorized_surahs);
-    const go = (ev: Event) => void this._openPage(Number((ev.target as HTMLSelectElement).value));
+    const go = (ev: Event) => {
+      this._browseSurah = undefined;
+      void this._openPage(Number((ev.target as HTMLSelectElement).value));
+    };
+    const goSurah = (ev: Event) => {
+      const number = Number((ev.target as HTMLSelectElement).value);
+      const start = index.surahs.find((s) => s.number === number)?.start_page;
+      if (!start) return;
+      this._browseSurah = number;
+      void this._openPage(start);
+    };
     const pages = Array.from({ length: index.page_count }, (_, i) => i + 1);
     return html`<div class="browse">
       <div class="sub">${this._t("browse")}</div>
       <div class="menus">
         <label class="menu surah-menu">
           <span>${t(this._lang, "surah")}</span>
-          <select @change=${go}>
+          <select @change=${goSurah}>
             <option value="" ?selected=${!surah}>—</option>
             ${index.surahs.map(
-              (s) => html`<option value=${s.start_page} ?selected=${s.number === surah}>
+              (s) => html`<option value=${s.number} ?selected=${s.number === surah}>
                 ${memorized.has(s.number) ? "✓ " : ""}${s.number}. ${s.name_ar} · ${s.name}
               </option>`,
             )}
@@ -514,6 +583,7 @@ export class HalaqaHifzCard extends LitElement {
 
   /** A page opened from the menus: read only, with the same colours and translation. */
   private _renderPage(data: PageResult) {
+    const pageKey = this._pageKey(data);
     const theme = data.theme;
     const tr = data.translation;
     const lang = tr?.info?.language ?? "";
@@ -555,6 +625,15 @@ export class HalaqaHifzCard extends LitElement {
         ? html`<div class="sub">
             ${t(this._lang, "downloading", { progress: tr.progress ?? 0, total: tr.total ?? 114 })}
           </div>`
+        : nothing}
+      ${pageKey
+        ? html`<div class="tools">
+            <span class="sub">${this._passageLabel(pageKey)}</span>
+            ${this._playButtons(pageKey)}
+          </div>`
+        : nothing}
+      ${this._audioError
+        ? html`<div class="sub warn center">${this._t("audio_error")}</div>`
         : nothing}
       <div class="tools">
         ${data.page > 1
@@ -667,20 +746,7 @@ export class HalaqaHifzCard extends LitElement {
           <button class="link" @click=${() => (this._hidden = !this._hidden)}>
             ${this._hidden ? this._t("show_text") : this._t("hide_text")}
           </button>
-          ${this._player
-            ? this._playing === this._selected
-              ? html`<button class="link" @click=${() => this._stop()}>■ ${this._t("stop")}</button>`
-              : html`<button class="link" @click=${() => this._listen()}>
-                  ▶ ${this._t("listen")}
-                </button>`
-            : nothing}
-          ${this._local?.key === this._selected
-            ? html`<button class="link" @click=${() => this._stopLocal()}>
-                ■ ${this._t("stop")} (${this._local!.index + 1}/${this._local!.total})
-              </button>`
-            : html`<button class="link" @click=${() => this._listenLocal()}>
-                🎧 ${this._t("listen_browser")}
-              </button>`}
+          ${this._selected ? this._playButtons(this._selected) : nothing}
         </div>
         ${this._audioError
           ? html`<div class="sub warn center">${this._t("audio_error")}</div>`
@@ -1050,7 +1116,7 @@ export class HalaqaHifzCardEditor extends LitElement {
       { name: "media_player", selector: { entity: { domain: "media_player" } } },
       { name: "font_size", selector: { number: { min: 16, max: 64, mode: "box" } } },
       { name: "hide_text", selector: { boolean: {} } },
-      { name: "show_name", selector: { boolean: {} } },
+      headerField((h) => ht(this.hass?.language, `header_${h}` as HifzKey)),
     ];
   }
 
@@ -1076,7 +1142,7 @@ export class HalaqaHifzCardEditor extends LitElement {
     if (!this.hass || !this._config) return nothing;
     return html`<ha-form
       .hass=${this.hass}
-      .data=${{ hide_text: true, show_name: true, ...this._config }}
+      .data=${{ hide_text: true, header: headerMode(this._config), ...this._config }}
       .schema=${this._schema}
       .computeLabel=${this._label}
       @value-changed=${this._changed}

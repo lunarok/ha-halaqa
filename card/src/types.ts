@@ -100,6 +100,7 @@ export interface HalaqaCardConfig {
   height?: number;
   translation?: string;
   show_legend?: boolean;
+  header?: string;
   show_name?: boolean;
 }
 
