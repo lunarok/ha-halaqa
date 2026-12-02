@@ -25,7 +25,7 @@ from .fiqh_library import async_get_fiqh_library
 from .fiqh_websocket import async_setup_fiqh_websocket
 from .frontend import async_register_frontend
 from .hadith_coordinator import HadithCoordinator
-from .hadith_library import async_get_library
+from .hadith_library import async_get_libraries
 from .hadith_websocket import async_setup_hadith_websocket
 from .hifz_coordinator import HifzCoordinator
 from .hifz_websocket import async_setup_hifz_websocket
@@ -78,7 +78,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: HalaqaConfigEntry) -> bo
     hifz = HifzCoordinator(hass, entry, store, source)
     await hifz.async_import_known_surahs()
     await hifz.async_config_entry_first_refresh()
-    hadith = HadithCoordinator(hass, entry, store, await async_get_library(hass))
+    hadith = HadithCoordinator(hass, entry, store, await async_get_libraries(hass))
     hadith.import_known_hadiths()
     await hadith.async_config_entry_first_refresh()
     # Texts are downloaded in the background, only in the learners' languages

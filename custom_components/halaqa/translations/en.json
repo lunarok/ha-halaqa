@@ -23,7 +23,7 @@
           "menu_options": {
             "khatm": "Khatm (complete reading of the Quran)",
             "hifz": "Hifz (memorizing the Quran)",
-            "hadith": "Hadith (An-Nawawi's 40 hadiths)",
+            "hadith": "Hadith (Nawawi, Ibn Rajab, Bulugh al-Maram)",
             "fiqh": "Fiqh (Shafi'i matn)"
           }
         },
@@ -127,20 +127,30 @@
           }
         },
         "hadith": {
-          "title": "Add the 40 hadiths",
-          "description": "Learn Imam An-Nawawi's forty hadiths one by one, in Arabic with a translation and an explanation, then revise them. The texts come from HadeethEnc.com and are downloaded once, in the chosen language.",
+          "title": "Add a hadith collection",
+          "description": "Learn a collection of hadiths one by one, in Arabic with a translation and an explanation, then revise them. The texts come from HadeethEnc.com and are downloaded once, in the language chosen. A user can follow several collections: each one has its own device.",
           "data": {
             "user_id": "User",
+            "collection": "Collection",
             "language": "Translation language",
             "days_per_hadith": "Days per hadith",
-            "max_interval": "Maximum gap between two reviews (days)",
-            "known_hadiths": "Hadiths already learned"
+            "max_interval": "Maximum gap between two reviews (days)"
           },
           "data_description": {
             "user_id": "Progress is saved for this Home Assistant user.",
+            "collection": "An-Nawawi's 40 hadiths; the 8 hadiths Ibn Rajab added to them (43 to 50); or the Comprehensive Book (Kitab al-Jami') of Ibn Hajar's Bulugh al-Maram: manners, family ties, detachment, character, supplications.",
             "language": "Shown under the Arabic text, with the explanation. « Arabic only » shows only the Arabic.",
             "days_per_hadith": "A new hadith every N days (7: one a week). 0 to only revise.",
-            "max_interval": "Even when known well, a hadith comes back at least this often.",
+            "max_interval": "Even when known well, a hadith comes back at least this often."
+          }
+        },
+        "hadith_known": {
+          "title": "Hadiths already learned",
+          "description": "Collection: {collection}. Tick the hadiths already learned: they go straight into the reviews. Tick nothing to start with the first one.",
+          "data": {
+            "known_hadiths": "Hadiths already learned"
+          },
+          "data_description": {
             "known_hadiths": "They go straight into the reviews."
           }
         },
@@ -226,13 +236,14 @@
       "error": {
         "end_date_required": "Choose an end date for this plan.",
         "end_date_past": "The end date is in the past.",
-        "kitabs_required": "Choose at least one kitab."
+        "kitabs_required": "Choose at least one kitab.",
+        "collection_taken": "This user already follows this collection."
       },
       "abort": {
         "no_user_available": "Every Home Assistant user already has a khatm.",
         "reconfigure_successful": "The device was updated.",
         "no_user_available_hifz": "Every Home Assistant user already has a hifz.",
-        "no_user_available_hadith": "Every Home Assistant user already follows the hadiths.",
+        "no_user_available_hadith": "Every Home Assistant user already follows every hadith collection.",
         "no_user_available_fiqh": "Every Home Assistant user already follows a fiqh book.",
         "no_fiqh_book": "No fiqh book could be read."
       }
@@ -371,7 +382,7 @@
         "name": "Hadiths learned"
       },
       "hadith_progress": {
-        "name": "40 hadiths learned"
+        "name": "Collection progress"
       },
       "hadith_next_review": {
         "name": "Next hadith review"
@@ -476,7 +487,7 @@
         },
         "hadiths": {
           "name": "Hadiths",
-          "description": "Numbers of An-Nawawi's hadiths, e.g. [1, 2, 3]."
+          "description": "Numbers of the hadiths in the collection of the device targeted (An-Nawawi's by default), e.g. [1, 2, 3], or [43, 44] for Ibn Rajab."
         },
         "fiqh_units": {
           "name": "Fiqh sections",

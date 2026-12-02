@@ -12,7 +12,7 @@ memorize and review the Quran** at home, everyone at their own pace.
 - [5. Looped listening](#5-looped-listening)
 - [6. Tajweed colours](#6-tajweed-colours)
 - [7. Translation of the meanings](#7-translation-of-the-meanings)
-- [8. Hadith: An-Nawawi's 40 hadiths](#8-hadith-an-nawawis-40-hadiths)
+- [8. Hadith: Nawawi, Ibn Rajab, Bulugh al-Maram](#8-hadith-nawawi-ibn-rajab-bulugh-al-maram)
 - [9. Fiqh: studying a Shafi'i matn](#9-fiqh-studying-a-shafii-matn)
 - [10. Automation examples](#10-automation-examples)
 - [11. FAQ](#11-faq)
@@ -40,7 +40,7 @@ integration page, click **Add a device**, then choose:
 1. the **module**:
    - **Khatm**: complete reading of the Quran;
    - **Hifz**: memorizing the Quran;
-   - **Hadith**: An-Nawawi's 40 hadiths;
+   - **Hadith**: a hadith collection (Nawawi, Ibn Rajab, Bulugh al-Maram);
    - **Fiqh**: a Shafi'i fiqh matn (Safina, Abu Shuja', Hadramiyya);
 2. the Home Assistant **user**;
 3. the module's settings (see below).
@@ -276,17 +276,45 @@ under each verse, with its notes. Translations come from
 downloaded the first time (a few seconds), kept in Home Assistant, then
 checked every week. Without internet the stored copy keeps working.
 
-## 8. Hadith: An-Nawawi's 40 hadiths
+## 8. Hadith: Nawawi, Ibn Rajab, Bulugh al-Maram
 
-The Hadith module teaches **Imam An-Nawawi's forty hadiths** (42 in fact: the title
-rounds the number), one by one and in order, then revises them like the hifz.
+The Hadith module teaches a **hadith collection**, one hadith at a time and in
+order, then revises it like the hifz.
 Each hadith is shown **in Arabic with its translation** (French, English or
 Indonesian), its explanation and its benefits.
+
+### The collections
+
+| Collection | Compiler | Hadiths |
+|---|---|---|
+| **An-Nawawi's Forty Hadiths** (al-Arba'un an-Nawawiyya) | Imam An-Nawawi (Shafi'i, d. 676 AH) | 42 (the title rounds the number) |
+| **Ibn Rajab's eight additions** | Ibn Rajab al-Hanbali (d. 795 AH), in *Jami' al-'Ulum wa-l-Hikam* | 43 to 50, numbered after An-Nawawi's |
+| **Bulugh al-Maram: the Comprehensive Book** (Kitab al-Jami') | Ibn Hajar al-'Asqalani (Shafi'i, d. 852 AH) | 106: manners, family ties, detachment and scrupulousness, bad character to avoid, good character, remembrance and supplication |
+
+Each collection is a **separate device** ("Hadith Cédric", "Hadith Cédric
+(Ibn Rajab)"…), with its own progress, pace and language. A user can follow
+several: add one Hadith device per collection. Ibn Rajab's eight hadiths do
+not change An-Nawawi's 42: they are a separate collection, for instance to
+follow once An-Nawawi's are learned.
+
+For the **Kitab al-Jami'**, numbers are the hadith's place in the book (1 to
+133, in sunnah.com's order), followed by its Bulugh reference ("Bulugh
+al-Maram 1437"). Some numbers are missing: variants and cross-references
+("in another version…"), two hadiths repeated in the book, and 16 hadiths
+HadeethEnc does not have, most of them graded weak in the book's notes. A few
+of the book's hadiths are also among An-Nawawi's 40 (for example "Do not
+become angry"): they are revised in each collection followed.
+
+The match with HadeethEnc was made hadith by hadith; for eight hadiths of the
+Kitab al-Jami', HadeethEnc gives the same hadith in another narration (another
+Companion or a close wording). The text shown is then HadeethEnc's, with its
+own reference.
 
 ### Settings
 
 | Setting | Values |
 |---|---|
+| Collection | Nawawi, Ibn Rajab or Bulugh al-Maram (chosen when added, then fixed) |
 | Translation language | French, English, Indonesian, or **Arabic only** |
 | Days per hadith | 7 by default (one hadith a week); `0` to only revise |
 | Longest gap between two reviews | 60 days by default |
@@ -305,7 +333,7 @@ do not pile up.
 Texts, translations and explanations come from
 [HadeethEnc.com](https://hadeethenc.com) (Encyclopedia of Translated Prophetic
 Hadiths). Halaqa does not ship them: it **downloads them when the device is
-added**, only in the chosen languages (42 requests, a few seconds), and keeps
+added**, only in the chosen languages (one request per hadith, a few seconds), and keeps
 them in Home Assistant. Then everything works **offline**; an update is
 downloaded once a month. Texts are shown **without any change** and the
 source is named in the card, as HadeethEnc's terms ask.
@@ -317,7 +345,7 @@ source is named in the card, as HadeethEnc's terms ask.
 | Hadith to learn | number of today's hadith (empty when there is none) |
 | Hadith reviews due | count (attribute `hadiths`) |
 | Hadiths learned | count (attribute `hadiths`: the list) |
-| 40 hadiths learned | % of the collection |
+| Collection progress | % of the collection |
 | Next hadith review | date |
 | Today's hadiths done | `on` when everything is done for today |
 
@@ -328,7 +356,15 @@ source is named in the card, as HadeethEnc's terms ask.
   recite from memory, then **Show the text** and grade **Known well**,
   **Hesitant** or **Forgotten**;
 - **Explanation** opens the commentary and benefits of the hadith;
-- **Read a hadith** opens any of the 42, to read it again.
+- **Read a hadith** opens any hadith of the collection, to read it again.
+
+HadeethEnc has not translated every hadith into every language yet (mostly
+Indonesian). A hadith not translated yet is shown **in English**, with a note
+in the card, until the monthly update after its translation.
+
+The card shows the collection of the device chosen (`learner`); without
+`learner`, the first collection of the connected user. For several
+collections, add one card per device.
 
 ```yaml
 type: custom:halaqa-hadith-card
@@ -350,6 +386,11 @@ The hifz actions work for hadiths too: `halaqa.review` with
 `item: hadith:nawawi40:3` (or without `item` for someone who only follows
 the hadiths), `halaqa.mark_memorized` with `hadiths: [1, 2, 3]`,
 `halaqa.remove_review` with `item: hadith:nawawi40:3`.
+
+The item names the collection: `hadith:ibn_rajab:44`, `hadith:bulugh_jami:12`.
+With such an `item`, the action reaches the right device without
+`device_id`. For `mark_memorized`, give the `device_id` of the collection's
+device (without it, An-Nawawi's collection).
 
 ## 9. Fiqh: studying a Shafi'i matn
 
@@ -380,6 +421,7 @@ The Arabic text is in the public domain; the translations are under
 | Setting | Choices |
 |---|---|
 | Book | one of the books above, or an institute booklet (see below) |
+| Collection | Nawawi, Ibn Rajab or Bulugh al-Maram (chosen when added, then fixed) |
 | Translation language | French, English, Indonesian, or **Arabic only** |
 | Days per fasl | 3 by default; `0` to only revise |
 | Maximum gap between two reviews | 60 days by default |

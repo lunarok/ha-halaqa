@@ -51,8 +51,21 @@ interface HadithLearner {
 
 interface StatusResult {
   learner: HadithLearner | null;
-  learners: Array<{ subentry_id: string; name: string; is_current_user: boolean }>;
-  collection: { id: string; title: string; title_ar: string; count: number };
+  learners: Array<{
+    subentry_id: string;
+    name: string;
+    collection?: string;
+    collection_name?: string;
+    is_current_user: boolean;
+  }>;
+  collection: {
+    id: string;
+    title: string;
+    title_ar: string;
+    name?: string;
+    count: number;
+    numbers?: number[];
+  };
   language: string;
   titles: Record<string, string | null>;
 }
@@ -76,7 +89,11 @@ interface Hadeeth {
 interface TextResult {
   number: number;
   key: string;
+  // Reference in the book the hadith comes from (Bulugh al-Maram number)
+  ref?: string | null;
   language: string;
+  // Language of the text when not translated yet in the one asked for
+  text_language?: string;
   state: "ready" | "downloading" | "missing" | "error";
   progress: number | null;
   total: number | null;
@@ -251,6 +268,11 @@ export class HalaqaHadithCard extends LitElement {
     const msg: Record<string, unknown> = { type: "halaqa/hadith/text", number: n };
     const language = this._config?.language;
     if (language) msg.language = language;
+    // The number is one of the collection shown (the learner's)
+    const collection = this._status?.collection.id;
+    if (collection) msg.collection = collection;
+    const subentry = this._config?.learner ?? this._status?.learner?.subentry_id;
+    if (subentry) msg.subentry_id = subentry;
     try {
       const text = await this.hass.callWS<TextResult>(msg);
       if (this._selected !== n) return;
@@ -319,7 +341,7 @@ export class HalaqaHadithCard extends LitElement {
           : html`<div class="header">
           ${mode === "full" || mode === "title"
             ? html`<div class="title" lang=${arabicTitle ? "ar" : nothing} dir=${arabicTitle ? "rtl" : nothing}>
-                ${arabicTitle ? status.collection.title_ar : this._t("title")}${learner && mode === "full"
+                ${arabicTitle ? status.collection.title_ar : status.collection.name || this._t("title")}${learner && mode === "full"
                   ? html` · ${learner.name}`
                   : nothing}
               </div>`
@@ -346,7 +368,9 @@ export class HalaqaHadithCard extends LitElement {
   private _renderDone(learner: HadithLearner) {
     return html`<div class="done">
       <div class="big">✓ ${this._t("done")}</div>
-      ${learner.finished ? html`<div>${this._t("finished")}</div>` : nothing}
+      ${learner.finished
+        ? html`<div>${this._t("finished", { total: learner.total })}</div>`
+        : nothing}
       ${learner.next_new && !learner.finished
         ? html`<div class="sub">${this._t("next_new", { date: this._date(learner.next_new) })}</div>`
         : nothing}
@@ -384,7 +408,9 @@ export class HalaqaHadithCard extends LitElement {
   }
 
   private _renderBrowse() {
-    const count = this._status?.collection.count ?? 42;
+    const collection = this._status?.collection;
+    const numbers =
+      collection?.numbers ?? Array.from({ length: collection?.count ?? 42 }, (_, i) => i + 1);
     const learned = new Set(this._status?.learner?.learned ?? []);
     return html`<div class="browse">
       <label>
@@ -393,7 +419,7 @@ export class HalaqaHadithCard extends LitElement {
           .value=${String(this._selected ?? "")}
           @change=${(ev: Event) => this._select(Number((ev.target as HTMLSelectElement).value))}
         >
-          ${Array.from({ length: count }, (_, i) => i + 1).map(
+          ${numbers.map(
             (n) =>
               html`<option value=${n} ?selected=${n === this._selected}>
                 ${learned.has(n) ? "✓ " : ""}${n}. ${this._title(n)}
@@ -417,8 +443,10 @@ export class HalaqaHadithCard extends LitElement {
     }
     const h = data.hadith;
     const ar = data.arabic_only;
-    const lang = ar ? "ar" : data.language;
+    const lang = ar ? "ar" : (data.text_language ?? data.language);
     const dir = ar ? "rtl" : "ltr";
+    const notTranslated =
+      !ar && !!data.text_language && data.text_language !== data.language;
     const fontSize = Number(this._config?.font_size) || DEFAULT_FONT_SIZE;
     const isToday = this._isToday(this._selected);
     const isNew = this._isNew(this._selected);
@@ -434,10 +462,15 @@ export class HalaqaHadithCard extends LitElement {
     return html`
       <div class="hadith" style="--halaqa-font-size:${fontSize}px">
         <div class="name">
-          ${this._t("number", { n: data.number })}${this._title(data.number) && !(ar && this._hidden)
+          ${this._t("number", { n: data.number })}${data.ref
+            ? html` <span class="sub">(${data.ref})</span>`
+            : nothing}${this._title(data.number) && !(ar && this._hidden)
             ? html` · <span class="htitle" lang=${lang} dir="auto">${this._title(data.number)}</span>`
             : nothing}
         </div>
+        ${notTranslated && !this._hidden
+          ? html`<div class="sub">${this._t("not_translated")}</div>`
+          : nothing}
         ${this._hidden
           ? html`<div class="cue">
               <div class="sub">${this._t("cue")}</div>
@@ -739,7 +772,11 @@ export class HalaqaHadithCard extends LitElement {
 export class HalaqaHadithCardEditor extends LitElement {
   @property({ attribute: false }) public hass?: HomeAssistant;
   @state() private _config?: HadithCardConfig;
-  @state() private _learners: Array<{ subentry_id: string; name: string }> = [];
+  @state() private _learners: Array<{
+    subentry_id: string;
+    name: string;
+    collection_name?: string;
+  }> = [];
 
   public setConfig(config: HadithCardConfig): void {
     this._config = config;
@@ -769,7 +806,10 @@ export class HalaqaHadithCardEditor extends LitElement {
         selector: {
           select: {
             mode: "dropdown",
-            options: this._learners.map((l) => ({ value: l.subentry_id, label: l.name })),
+            options: this._learners.map((l) => ({
+              value: l.subentry_id,
+              label: l.collection_name ? `${l.name} · ${l.collection_name}` : l.name,
+            })),
           },
         },
       },

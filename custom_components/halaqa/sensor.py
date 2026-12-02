@@ -27,7 +27,6 @@ from .entity import (
 )
 from .fiqh import unit_key
 from .fiqh_coordinator import FiqhLearner
-from .hadith import hadith_key
 from .hadith_coordinator import HadithLearner
 from .hifz import Passage
 from .hifz_coordinator import HifzLearner
@@ -192,7 +191,8 @@ HADITH_SENSORS: tuple[HadithSensorDescription, ...] = (
         key="hadith_new_today",
         value_fn=lambda h: h.status.new[0] if h.status.new else None,
         attrs_fn=lambda h: {
-            "item": hadith_key(h.status.new[0]) if h.status.new else None,
+            "item": h.plan.key(h.status.new[0]) if h.status.new else None,
+            "collection": h.collection,
             "learned_today": h.status.learned_today,
             "next_new": h.status.next_new.isoformat() if h.status.next_new else None,
             "days_per_hadith": h.plan.days_per_hadith,

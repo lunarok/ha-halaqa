@@ -1,17 +1,20 @@
-"""Texts of An-Nawawi's forty hadiths, downloaded from HadeethEnc.com and kept locally.
+"""Texts of the hadith collections, downloaded from HadeethEnc.com and kept locally.
 
 HadeethEnc (https://hadeethenc.com) lets anyone download, store for offline
 use and re-publish its hadiths, their translations and explanations, on these
 terms: no modification, addition or deletion; cite HadeethEnc.com as the
 source; no inappropriate advertising; the texts stay free to read. So Halaqa:
 
-- bundles only the HadeethEnc ids of the 42 hadiths (``data/nawawi40.json``),
-  never their texts;
-- downloads the 42 hadiths once per language a learner uses (each answer also
-  carries the Arabic text, explanation and benefits), and stores the fields
-  unchanged in ``.storage``;
+- bundles only the HadeethEnc ids of each collection's hadiths
+  (``data/<collection>.json``), never their texts;
+- downloads a collection once per language its learners use (each answer
+  also carries the Arabic text, explanation and benefits), and stores the
+  fields unchanged in ``.storage``;
 - shows HadeethEnc.com as the source next to the text;
 - downloads them again every month to follow corrections.
+
+HadeethEnc has not translated every hadith into every language. A hadith
+missing in a language is downloaded in English instead, and marked so.
 """
 
 from __future__ import annotations
@@ -24,7 +27,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 from typing import Any, Final
 
-from aiohttp import ClientError
+from aiohttp import ClientError, ClientResponseError
 from homeassistant.core import HomeAssistant, callback
 from homeassistant.helpers.aiohttp_client import async_get_clientsession
 from homeassistant.helpers.storage import Store
@@ -38,13 +41,23 @@ _LOGGER = logging.getLogger(__name__)
 API: Final = "https://hadeethenc.com/api/v1"
 SOURCE: Final = "HadeethEnc.com"
 SOURCE_URL: Final = "https://hadeethenc.com"
-INDEX_FILE: Final = Path(__file__).parent / "data" / "nawawi40.json"
+DATA_DIR: Final = Path(__file__).parent / "data"
+INDEX_FILE: Final = DATA_DIR / "nawawi40.json"
+
+# The collections, in the order they are offered
+COLLECTION_NAWAWI: Final = "nawawi40"
+COLLECTION_IBN_RAJAB: Final = "ibn_rajab"
+COLLECTION_BULUGH_JAMI: Final = "bulugh_jami"
+COLLECTIONS: Final = (COLLECTION_NAWAWI, COLLECTION_IBN_RAJAB, COLLECTION_BULUGH_JAMI)
+DEFAULT_COLLECTION: Final = COLLECTION_NAWAWI
 
 # Translations offered with the Arabic text. "ar" alone shows only Arabic:
 # the Arabic fields come with any language, English is downloaded for it.
 LANGUAGES: Final = ("fr", "en", "id", "ar")
 DOWNLOAD_LANGUAGE: Final = {"ar": "en"}
 DEFAULT_LANGUAGE: Final = "fr"
+# Language used for a hadith HadeethEnc has not translated yet
+FALLBACK_LANGUAGE: Final = "en"
 
 CHECK_EVERY: Final = timedelta(days=30)
 PARALLEL_DOWNLOADS: Final = 2
@@ -78,7 +91,11 @@ STATE_ERROR: Final = "error"
 
 @dataclass(frozen=True, slots=True)
 class CollectionIndex:
-    """The bundled index of the collection: hadith number -> HadeethEnc id."""
+    """The bundled index of a collection: hadith number -> HadeethEnc id.
+
+    Numbers are the collection's own (1 to 42 for An-Nawawi, 43 to 50 for
+    Ibn Rajab's additions), in learning order.
+    """
 
     collection: str
     title: str
@@ -86,6 +103,21 @@ class CollectionIndex:
     ids: dict[int, int]
     # Halaqa's own short titles: number -> language -> title
     titles: dict[int, dict[str, str]] = field(default_factory=dict)
+    # Name of the collection: language -> name
+    names: dict[str, str] = field(default_factory=dict)
+    author: str = ""
+    author_ar: str = ""
+    # Reference of a hadith in the book it comes from (number -> text)
+    refs: dict[int, str] = field(default_factory=dict)
+
+    @property
+    def numbers(self) -> tuple[int, ...]:
+        """Return the hadith numbers, in learning order."""
+        return tuple(self.ids)
+
+    def name(self, language: str) -> str:
+        """Return the collection's name in a language."""
+        return self.names.get(language) or self.names.get("en") or self.title
 
     def short_title(self, number: int, language: str) -> str | None:
         """Return the short title of a hadith, in English when not translated."""
@@ -94,7 +126,7 @@ class CollectionIndex:
 
     @classmethod
     def load(cls, path: Path = INDEX_FILE) -> CollectionIndex:
-        """Read the index file."""
+        """Read an index file."""
         data = json.loads(path.read_text(encoding="utf-8"))
         return cls(
             collection=data["collection"],
@@ -104,7 +136,18 @@ class CollectionIndex:
             titles={
                 int(h["number"]): dict(h.get("titles", {})) for h in data["hadiths"]
             },
+            names=dict(data.get("names", {})),
+            author=data.get("author", ""),
+            author_ar=data.get("author_ar", ""),
+            refs={int(h["number"]): h["ref"] for h in data["hadiths"] if h.get("ref")},
         )
+
+    @classmethod
+    def load_collection(cls, collection: str) -> CollectionIndex:
+        """Read the index of a bundled collection."""
+        if collection not in COLLECTIONS:
+            raise ValueError(f"Unknown hadith collection: {collection}")
+        return cls.load(DATA_DIR / f"{collection}.json")
 
 
 @dataclass(slots=True)
@@ -115,6 +158,8 @@ class HadithTexts:
     hadiths: dict[int, dict[str, Any]]
     downloaded: datetime
     checked: datetime
+    # Hadiths not translated in this language: number -> language shown instead
+    fallback: dict[int, str] = field(default_factory=dict)
 
     def as_dict(self) -> dict[str, Any]:
         """Serialize for storage."""
@@ -123,6 +168,7 @@ class HadithTexts:
             "downloaded": self.downloaded.isoformat(),
             "checked": self.checked.isoformat(),
             "hadiths": {str(n): h for n, h in self.hadiths.items()},
+            "fallback": {str(n): lang for n, lang in self.fallback.items()},
         }
 
     @classmethod
@@ -133,6 +179,7 @@ class HadithTexts:
             hadiths={int(n): h for n, h in data["hadiths"].items()},
             downloaded=datetime.fromisoformat(data["downloaded"]),
             checked=datetime.fromisoformat(data["checked"]),
+            fallback={int(n): lang for n, lang in data.get("fallback", {}).items()},
         )
 
 
@@ -153,8 +200,12 @@ class _Job:
     task: asyncio.Task | None = field(default=None, repr=False)
 
 
+class NotTranslated(Exception):
+    """HadeethEnc has no text of a hadith in a language."""
+
+
 class HadithLibrary:
-    """Download, store and serve the hadiths of the collection."""
+    """Download, store and serve the hadiths of one collection."""
 
     def __init__(self, hass: HomeAssistant, index: CollectionIndex) -> None:
         """Initialize."""
@@ -182,6 +233,13 @@ class HadithLibrary:
                     resp = await session.get(url)
                     resp.raise_for_status()
                     return await resp.json(content_type=None)
+            except ClientResponseError as err:
+                # 4xx: HadeethEnc has no such text, asking again will not help
+                if 400 <= err.status < 500 and err.status != 429:
+                    raise NotTranslated(url) from err
+                last = err
+                if attempt < RETRIES - 1:
+                    await asyncio.sleep(2 ** (attempt + 1))
             except (ClientError, TimeoutError, ValueError) as err:
                 # HadeethEnc limits the request rate: wait longer each time
                 last = err
@@ -226,7 +284,8 @@ class HadithLibrary:
             return
         job = self._jobs[language] = _Job()
         job.task = self.hass.async_create_background_task(
-            self._async_ensure(language, job), f"{DOMAIN} hadith {language}"
+            self._async_ensure(language, job),
+            f"{DOMAIN} hadith {self.index.collection} {language}",
         )
 
     async def _async_ensure(self, language: str, job: _Job) -> None:
@@ -235,43 +294,87 @@ class HadithLibrary:
         if current and now - current.checked < CHECK_EVERY:
             return
         try:
-            hadiths = await self._async_download(language, job)
+            result = await self._async_download(language, job)
         except Exception as err:  # noqa: BLE001
             job.error = str(err) or type(err).__name__
             # A copy already downloaded stays in use; retried at the next start
-            _LOGGER.warning("Cannot download the hadiths in %s: %s", language, err)
+            _LOGGER.warning(
+                "Cannot download the hadiths of %s in %s: %s",
+                self.index.collection,
+                language,
+                err,
+            )
             return
-        texts = HadithTexts(language, hadiths, downloaded=now, checked=now)
+        hadiths, fallback = result
+        texts = HadithTexts(
+            language, hadiths, downloaded=now, checked=now, fallback=fallback
+        )
         await self._store(language).async_save(texts.as_dict())
         self._loaded[language] = texts
         _LOGGER.info(
-            "Downloaded %s hadiths in %s from %s", len(hadiths), language, SOURCE
+            "Downloaded %s hadiths of %s in %s from %s (%s in %s)",
+            len(hadiths),
+            self.index.collection,
+            language,
+            SOURCE,
+            len(fallback),
+            FALLBACK_LANGUAGE,
         )
 
-    async def _async_download(self, language: str, job: _Job) -> dict[int, dict[str, Any]]:
+    async def _async_download(
+        self, language: str, job: _Job
+    ) -> tuple[dict[int, dict[str, Any]], dict[int, str]]:
         semaphore = asyncio.Semaphore(PARALLEL_DOWNLOADS)
         hadiths: dict[int, dict[str, Any]] = {}
+        fallback: dict[int, str] = {}
 
-        async def one(number: int, hadeeth_id: int) -> None:
+        async def get(hadeeth_id: int, lang: str) -> dict[str, Any]:
             async with semaphore:
                 data = await self._get_json(
-                    f"{API}/hadeeths/one/?language={language}&id={hadeeth_id}"
+                    f"{API}/hadeeths/one/?language={lang}&id={hadeeth_id}"
                 )
             if not isinstance(data, dict) or not data.get("hadeeth_ar"):
-                raise ValueError(f"No text for hadith {number} (id {hadeeth_id})")
+                raise NotTranslated(f"{hadeeth_id} {lang}")
+            return data
+
+        async def one(number: int, hadeeth_id: int) -> None:
+            try:
+                data = await get(hadeeth_id, language)
+            except NotTranslated:
+                if language == FALLBACK_LANGUAGE:
+                    raise
+                # Not translated yet: the English text, until it is
+                data = await get(hadeeth_id, FALLBACK_LANGUAGE)
+                fallback[number] = FALLBACK_LANGUAGE
             hadiths[number] = keep_fields(data)
             job.progress += 1
 
         await asyncio.gather(*(one(n, i) for n, i in self.index.ids.items()))
-        return hadiths
+        return hadiths, fallback
 
 
-DATA_HADITH_LIBRARY: HassKey[HadithLibrary] = HassKey(f"{DOMAIN}_hadith_library")
+DATA_HADITH_LIBRARIES: HassKey[dict[str, HadithLibrary]] = HassKey(
+    f"{DOMAIN}_hadith_libraries"
+)
 
 
-async def async_get_library(hass: HomeAssistant) -> HadithLibrary:
-    """Return the hadith library, created on first use."""
-    if DATA_HADITH_LIBRARY not in hass.data:
-        index = await hass.async_add_executor_job(CollectionIndex.load)
-        hass.data[DATA_HADITH_LIBRARY] = HadithLibrary(hass, index)
-    return hass.data[DATA_HADITH_LIBRARY]
+async def async_get_library(
+    hass: HomeAssistant, collection: str = DEFAULT_COLLECTION
+) -> HadithLibrary:
+    """Return the library of a collection, created on first use."""
+    libraries = hass.data.setdefault(DATA_HADITH_LIBRARIES, {})
+    if collection not in libraries:
+        index = await hass.async_add_executor_job(
+            CollectionIndex.load_collection, collection
+        )
+        libraries.setdefault(collection, HadithLibrary(hass, index))
+    return libraries[collection]
+
+
+async def async_get_libraries(hass: HomeAssistant) -> dict[str, HadithLibrary]:
+    """Return the libraries of every bundled collection."""
+    return {
+        c: await async_get_library(hass, c)
+        for c in COLLECTIONS
+        if (DATA_DIR / f"{c}.json").exists()
+    }

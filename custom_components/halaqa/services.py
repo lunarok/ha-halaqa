@@ -38,7 +38,7 @@ from .const import (
     SERVICE_START_KHATM,
 )
 from .fiqh import PREFIX as FIQH_PREFIX
-from .hadith import HADITH_COUNT
+from .hadith import key_collection
 from .hadith import PREFIX as HADITH_PREFIX
 from .review import GRADES
 
@@ -82,7 +82,7 @@ MARK_MEMORIZED_SCHEMA = vol.All(
             ),
             vol.Optional(ATTR_HADITHS): vol.All(
                 cv.ensure_list,
-                [vol.All(vol.Coerce(int), vol.Range(min=1, max=HADITH_COUNT))],
+                [vol.All(vol.Coerce(int), vol.Range(min=1, max=2000))],
             ),
             # Unit ids (abu_shuja.siyam.01) or kitab ids (siyam) of the fiqh book
             vol.Optional(ATTR_FIQH_UNITS): vol.All(cv.ensure_list, [cv.string]),
@@ -136,7 +136,17 @@ def _resolve_module(
             translation_domain=DOMAIN, translation_key=f"unknown_{module}_learner"
         )
     user_id = call.context.user_id
-    if user_id and (sub := coordinator.subentry_for_user(user_id)):
+    # A hadith item names its collection: the user's subentry of that one
+    collection = (
+        key_collection(str(call.data.get(ATTR_ITEM, "")))
+        if module == MODULE_HADITH
+        else None
+    )
+    if user_id and (
+        sub := coordinator.subentry_for_user(user_id, collection)
+        if collection
+        else coordinator.subentry_for_user(user_id)
+    ):
         return coordinator, sub.subentry_id
     raise ServiceValidationError(
         translation_domain=DOMAIN, translation_key=f"no_{module}_for_user"

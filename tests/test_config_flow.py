@@ -122,42 +122,73 @@ async def test_add_hifz(hass: HomeAssistant, hass_admin_user) -> None:
 
 
 async def test_add_hadith(hass: HomeAssistant, hass_admin_user) -> None:
-    """The 40 hadiths are added from the module menu, with hadiths already known."""
+    """A collection is added from the module menu, then the hadiths already known."""
     entry = MockConfigEntry(domain=DOMAIN, data={})
     entry.add_to_hass(hass)
-    result = await hass.config_entries.subentries.async_init(
-        (entry.entry_id, SUBENTRY_LEARNER),
-        context={"source": config_entries.SOURCE_USER},
-    )
-    result = await hass.config_entries.subentries.async_configure(
-        result["flow_id"], {"next_step_id": "hadith"}
-    )
-    assert result["type"] is FlowResultType.FORM
-    assert result["step_id"] == "hadith"
-    result = await hass.config_entries.subentries.async_configure(
-        result["flow_id"],
-        {
-            CONF_USER_ID: hass_admin_user.id,
-            "language": "id",
-            "days_per_hadith": 3,
-            "max_interval": 45,
-            "known_hadiths": ["1", "2"],
-        },
-    )
+
+    async def add(collection: str, known: list[str]):
+        result = await hass.config_entries.subentries.async_init(
+            (entry.entry_id, SUBENTRY_LEARNER),
+            context={"source": config_entries.SOURCE_USER},
+        )
+        result = await hass.config_entries.subentries.async_configure(
+            result["flow_id"], {"next_step_id": "hadith"}
+        )
+        if result["type"] is FlowResultType.ABORT:
+            return result
+        assert result["step_id"] == "hadith"
+        result = await hass.config_entries.subentries.async_configure(
+            result["flow_id"],
+            {
+                CONF_USER_ID: hass_admin_user.id,
+                "collection": collection,
+                "language": "id",
+                "days_per_hadith": 3,
+                "max_interval": 45,
+            },
+        )
+        if result["type"] is FlowResultType.FORM and result["step_id"] == "hadith":
+            return result
+        assert result["step_id"] == "hadith_known"
+        values = {o["value"] for o in result["data_schema"].schema["known_hadiths"].config["options"]}
+        assert set(known) <= values
+        return await hass.config_entries.subentries.async_configure(
+            result["flow_id"], {"known_hadiths": known}
+        )
+
+    result = await add("nawawi40", ["1", "2"])
     assert result["type"] is FlowResultType.CREATE_ENTRY
     sub = next(iter(entry.subentries.values()))
+    # An-Nawawi's keeps the unique id and title it had before collections
     assert sub.unique_id == f"hadith:{hass_admin_user.id}"
     assert sub.title == f"Hadith {hass_admin_user.name}"
     assert sub.data == {
         "module": "hadith",
         CONF_USER_ID: hass_admin_user.id,
+        "collection": "nawawi40",
         "language": "id",
         "days_per_hadith": 3,
         "max_interval": 45,
         "known_hadiths": [1, 2],
     }
 
-    # Only one hadith device per user
+    # The same collection twice for a user is refused
+    result = await add("nawawi40", [])
+    assert result["type"] is FlowResultType.FORM
+    assert result["errors"] == {"collection": "collection_taken"}
+
+    # Another collection is a device of its own, numbered as in the book
+    result = await add("ibn_rajab", ["44"])
+    assert result["type"] is FlowResultType.CREATE_ENTRY
+    sub = next(s for s in entry.subentries.values() if s.data["collection"] == "ibn_rajab")
+    assert sub.unique_id == f"hadith:ibn_rajab:{hass_admin_user.id}"
+    assert sub.title == f"Hadith {hass_admin_user.name} (Ibn Rajab)"
+    assert sub.data["known_hadiths"] == [44]
+
+    result = await add("bulugh_jami", [])
+    assert result["type"] is FlowResultType.CREATE_ENTRY
+
+    # Every collection taken: no user left for the hadiths
     result = await hass.config_entries.subentries.async_init(
         (entry.entry_id, SUBENTRY_LEARNER),
         context={"source": config_entries.SOURCE_USER},

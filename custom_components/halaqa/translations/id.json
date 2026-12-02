@@ -23,7 +23,7 @@
           "menu_options": {
             "khatm": "Khatam (membaca Al-Qur'an lengkap)",
             "hifz": "Hifz (menghafal Al-Qur'an)",
-            "hadith": "Hadits (40 hadits Nawawi)",
+            "hadith": "Hadits (Nawawi, Ibnu Rajab, Bulughul Maram)",
             "fiqh": "Fikih (matan Syafi'i)"
           }
         },
@@ -127,21 +127,31 @@
           }
         },
         "hadith": {
-          "title": "Tambah 40 hadits",
-          "description": "Menghafal empat puluh hadits Imam An-Nawawi satu per satu, dalam bahasa Arab dengan terjemahan dan penjelasan, lalu mengulangnya. Teks berasal dari HadeethEnc.com dan diunduh sekali, dalam bahasa yang dipilih.",
+          "title": "Tambah kumpulan hadits",
+          "description": "Menghafal kumpulan hadits satu per satu, dalam bahasa Arab dengan terjemahan dan penjelasan, lalu memurajaahnya. Teks berasal dari HadeethEnc.com dan diunduh sekali, dalam bahasa yang dipilih. Satu pengguna dapat mengikuti beberapa kumpulan: masing-masing punya perangkatnya sendiri.",
           "data": {
             "user_id": "Pengguna",
+            "collection": "Kumpulan",
             "language": "Bahasa terjemahan",
             "days_per_hadith": "Hari per hadits",
-            "max_interval": "Jarak maksimal antara dua murajaah (hari)",
-            "known_hadiths": "Hadits yang sudah dihafal"
+            "max_interval": "Jarak maksimal antara dua murajaah (hari)"
           },
           "data_description": {
             "user_id": "Kemajuan disimpan untuk pengguna Home Assistant ini.",
+            "collection": "40 hadits Nawawi; 8 hadits tambahan Ibnu Rajab (43 sampai 50); atau Kitab al-Jami' dari Bulughul Maram karya Ibnu Hajar: adab, silaturahmi, zuhud, akhlak, zikir dan doa.",
             "language": "Ditampilkan di bawah teks Arab, bersama penjelasannya. « Arab saja » hanya menampilkan teks Arab.",
             "days_per_hadith": "Satu hadits baru setiap N hari (7: satu per pekan). 0 untuk murajaah saja.",
-            "max_interval": "Walaupun sudah lancar, hadits diulang setidaknya dengan jarak ini.",
-            "known_hadiths": "Langsung masuk ke murajaah."
+            "max_interval": "Walaupun sudah lancar, hadits diulang setidaknya dengan jarak ini."
+          }
+        },
+        "hadith_known": {
+          "title": "Hadits yang sudah dihafal",
+          "description": "Kumpulan: {collection}. Centang hadits yang sudah dihafal: langsung masuk murajaah. Jangan centang apa pun untuk mulai dari yang pertama.",
+          "data": {
+            "known_hadiths": "Hadits yang sudah dihafal"
+          },
+          "data_description": {
+            "known_hadiths": "Langsung masuk murajaah."
           }
         },
         "reconfigure_hadith": {
@@ -226,13 +236,14 @@
       "error": {
         "end_date_required": "Pilih tanggal selesai untuk rencana ini.",
         "end_date_past": "Tanggal selesai sudah lewat.",
-        "kitabs_required": "Pilih minimal satu bab."
+        "kitabs_required": "Pilih minimal satu bab.",
+        "collection_taken": "Pengguna ini sudah mengikuti kumpulan ini."
       },
       "abort": {
         "no_user_available": "Semua pengguna Home Assistant sudah memiliki khatam.",
         "reconfigure_successful": "Perangkat telah diperbarui.",
         "no_user_available_hifz": "Semua pengguna Home Assistant sudah memiliki hifz.",
-        "no_user_available_hadith": "Semua pengguna Home Assistant sudah mengikuti hadits.",
+        "no_user_available_hadith": "Semua pengguna Home Assistant sudah mengikuti semua kumpulan hadits.",
         "no_user_available_fiqh": "Semua pengguna Home Assistant sudah mengikuti kitab fikih.",
         "no_fiqh_book": "Tidak ada kitab fikih yang dapat dibaca."
       }
@@ -362,7 +373,7 @@
         "name": "Murajaah berikutnya"
       },
       "hadith_new_today": {
-        "name": "Hadits yang dihafal"
+        "name": "Hadits untuk dihafal"
       },
       "hadith_reviews_due": {
         "name": "Murajaah hadits"
@@ -371,7 +382,7 @@
         "name": "Hadits yang dihafal"
       },
       "hadith_progress": {
-        "name": "40 hadits dihafal"
+        "name": "Progres kumpulan"
       },
       "hadith_next_review": {
         "name": "Murajaah hadits berikutnya"
@@ -476,7 +487,7 @@
         },
         "hadiths": {
           "name": "Hadits",
-          "description": "Nomor hadits Arbain Nawawi, misalnya [1, 2, 3]."
+          "description": "Nomor hadits dalam kumpulan perangkat yang dituju (Nawawi secara bawaan), misalnya [1, 2, 3], atau [43, 44] untuk Ibnu Rajab."
         },
         "fiqh_units": {
           "name": "Pasal fikih",

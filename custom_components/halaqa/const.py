@@ -71,6 +71,7 @@ CONF_PLAY_MODE: Final = "play_mode"
 CONF_LANGUAGE: Final = "language"
 CONF_DAYS_PER_HADITH: Final = "days_per_hadith"
 CONF_KNOWN_HADITHS: Final = "known_hadiths"
+CONF_COLLECTION: Final = "collection"
 
 # Fiqh subentry data keys (language and max_interval as above)
 CONF_BOOK: Final = "book"

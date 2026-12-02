@@ -12,10 +12,12 @@ from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers import entity_registry as er
 
 from .const import DOMAIN
-from .hadith import HADITH_COUNT, hadith_key, parse_key
 from .hadith_coordinator import HadithCoordinator, HadithLearner
 from .hadith_library import (
+    COLLECTIONS,
+    DEFAULT_COLLECTION,
     LANGUAGES,
+    HadithLibrary,
     SOURCE,
     SOURCE_URL,
     STATE_MISSING,
@@ -52,8 +54,23 @@ def _find(
     return None
 
 
+def _collection_payload(library: HadithLibrary, language: str) -> dict[str, Any]:
+    index = library.index
+    return {
+        "id": index.collection,
+        "title": index.title,
+        "title_ar": index.title_ar,
+        "name": index.name(language),
+        "author": index.author_ar if language == "ar" else index.author,
+        "count": len(index.numbers),
+        "numbers": list(index.numbers),
+        "refs": {str(n): ref for n, ref in index.refs.items()},
+    }
+
+
 def _learner_payload(hass: HomeAssistant, learner: HadithLearner) -> dict[str, Any]:
     status = learner.status
+    plan = learner.plan
     sub_id = learner.subentry_id
     device = dr.async_get(hass).async_get_device(identifiers={(DOMAIN, sub_id)})
     return {
@@ -65,7 +82,8 @@ def _learner_payload(hass: HomeAssistant, learner: HadithLearner) -> dict[str, A
             "sensor", DOMAIN, f"{sub_id}_hadith_reviews_due"
         ),
         "language": learner.language,
-        "new": [{"number": n, "key": hadith_key(n)} for n in status.new],
+        "collection": learner.collection,
+        "new": [{"number": n, "key": plan.key(n)} for n in status.new],
         "learned_today": status.learned_today,
         "next_new": status.next_new.isoformat() if status.next_new else None,
         "due": [
@@ -110,14 +128,14 @@ async def ws_hadith_status(
         return
     learner = _find(coordinator, msg.get("subentry_id"), connection.user.id)
     language = msg.get("language") or (learner.language if learner else "fr")
-    library = coordinator.library
+    library = coordinator.library(learner.collection if learner else DEFAULT_COLLECTION)
     texts = await library.async_get(language)
     if texts is None and library.status(language)["state"] == STATE_MISSING:
         library.async_ensure(language)
     # Short titles are bundled: shown even before the texts are downloaded
     titles = {
         number: library.index.short_title(number, language)
-        for number in range(1, HADITH_COUNT + 1)
+        for number in library.index.numbers
     }
     connection.send_result(
         msg["id"],
@@ -126,17 +144,16 @@ async def ws_hadith_status(
                 {
                     "subentry_id": item.subentry_id,
                     "name": item.name,
+                    "collection": item.collection,
+                    "collection_name": coordinator.library(item.collection)
+                    .index.name(language),
                     "is_current_user": item.user_id == connection.user.id,
                 }
                 for item in (coordinator.data or {}).values()
+                if item.collection in coordinator.libraries
             ],
             "learner": _learner_payload(hass, learner) if learner else None,
-            "collection": {
-                "id": library.index.collection,
-                "title": library.index.title,
-                "title_ar": library.index.title_ar,
-                "count": HADITH_COUNT,
-            },
+            "collection": _collection_payload(library, language),
             "language": language,
             "titles": titles,
             "languages": list(LANGUAGES),
@@ -147,10 +164,11 @@ async def ws_hadith_status(
 @websocket_api.websocket_command(
     {
         vol.Required("type"): "halaqa/hadith/text",
-        vol.Required("number"): vol.All(
-            vol.Coerce(int), vol.Range(min=1, max=HADITH_COUNT)
-        ),
+        vol.Required("number"): vol.All(vol.Coerce(int), vol.Range(min=1)),
         vol.Optional("language"): vol.In(LANGUAGES),
+        # The collection of the number (by default the learner's)
+        vol.Optional("collection"): vol.In(COLLECTIONS),
+        vol.Optional("subentry_id"): str,
     }
 )
 @websocket_api.async_response
@@ -166,9 +184,19 @@ async def ws_hadith_text(
     if coordinator is None:
         connection.send_error(msg["id"], "not_loaded", "Halaqa is not set up")
         return
-    learner = _find(coordinator, None, connection.user.id)
+    learner = _find(coordinator, msg.get("subentry_id"), connection.user.id)
     language = msg.get("language") or (learner.language if learner else "fr")
-    library = coordinator.library
+    collection = msg.get("collection") or (
+        learner.collection if learner else DEFAULT_COLLECTION
+    )
+    if collection not in coordinator.libraries:
+        connection.send_error(msg["id"], "unknown_item", "Unknown collection")
+        return
+    library = coordinator.library(collection)
+    number = msg["number"]
+    if number not in library.index.ids:
+        connection.send_error(msg["id"], "unknown_item", "Unknown hadith")
+        return
     texts = await library.async_get(language)
     status = library.status(language)
     # After a failed download, the error is shown until the next attempt
@@ -176,12 +204,13 @@ async def ws_hadith_text(
     if texts is None and status["state"] == STATE_MISSING:
         library.async_ensure(language)
         status = library.status(language)
-    number = msg["number"]
     connection.send_result(
         msg["id"],
         {
             "number": number,
-            "key": hadith_key(number),
+            "collection": collection,
+            "key": f"hadith:{collection}:{number}",
+            "ref": library.index.refs.get(number),
             "language": language,
             "state": STATE_READY if texts else status["state"],
             "progress": status.get("progress"),
@@ -190,6 +219,9 @@ async def ws_hadith_text(
             # "ar": only the Arabic fields are shown, from the English download
             "arabic_only": language == "ar",
             "downloaded_language": download_language(language),
+            # Not translated yet in this language: the text is in this one
+            "text_language": (texts.fallback.get(number) if texts else None)
+            or download_language(language),
             "downloaded": texts.downloaded.isoformat() if texts else None,
             "source": SOURCE,
             "source_url": SOURCE_URL,
@@ -218,7 +250,7 @@ async def ws_hadith_review(
     if learner is None:
         connection.send_error(msg["id"], "unknown_learner", "Unknown learner")
         return
-    if parse_key(msg["key"]) is None:
+    if learner.plan.parse(msg["key"]) is None:
         connection.send_error(msg["id"], "unknown_item", "Unknown hadith")
         return
     await coordinator.async_review(learner.subentry_id, msg["grade"], str(msg["key"]))
