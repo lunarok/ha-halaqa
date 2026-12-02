@@ -90,6 +90,8 @@ berikutnya, dengan:
 - bacaan hari ini dan tombol **Tandai sudah dibaca**, yang mencatat bacaan
   sampai halaman yang ditampilkan lalu membalik halaman;
 - « Halaman saya » untuk kembali ke posisi Anda.
+- di atas, nama dan kemajuan: surah yang sudah dibaca dan % Al-Qur'an,
+  seperti di kartu lainnya.
 
 Dalam YAML (semuanya opsional):
 
@@ -101,6 +103,7 @@ font_size: 28                  # ukuran teks Arab (px)
 height: 700                    # tinggi halaman (px)
 show_legend: true
 translation: indonesian_affairs # terjemahan di bawah setiap ayat, lihat § 7
+show_name: true            # tampilkan nama perangkat
 ```
 
 Di tablet bersama, pilih **pembaca** di editor kartu: bacaan dicatat untuk
@@ -167,6 +170,9 @@ Kartu ini menampilkan murajaah dan bagian baru hari ini:
 - **bagian baru** ditampilkan lengkap, dengan **Sudah hafal** dan
   **Ragu-ragu**;
 - **▶ Dengarkan** memutar bagian itu berulang di speaker (lihat § 5).
+- **Baca surah**: menu surah, juz dan halaman yang sama dengan kartu Khatm
+  membuka halaman mana pun untuk dibaca (✓ di depan surah yang sudah dihafal);
+  « Kembali ke program hari ini » kembali ke murajaah.
 
 ```yaml
 type: custom:halaqa-hifz-card
@@ -176,6 +182,7 @@ font_size: 28
 hide_text: true                        # murajaah dari hafalan
 translation: indonesian_affairs        # terjemahan di bawah bagian
 media_player: media_player.ruang_tamu  # speaker untuk « Dengarkan »
+show_name: true            # tampilkan nama perangkat
 ```
 
 ### Aksi
@@ -329,7 +336,13 @@ learner: <id perangkat>   # bawaan: pengguna yang masuk
 language: id              # fr, en, id atau ar (Arab saja)
 font_size: 24
 hide_text: true           # murajaah tanpa melihat
+display: both                 # both (Arab + terjemahan), arabic atau translation
+show_name: true            # tampilkan nama perangkat
 ```
+
+« Teks yang ditampilkan » (`display`) memilih **Arab dan terjemahan**, **hanya
+Arab** atau **hanya terjemahan**; `show_name: false` menyembunyikan nama
+perangkat di bagian atas kartu.
 
 ### Aksi
 
@@ -415,7 +428,13 @@ learner: <id perangkat>  # bawaan: pengguna yang masuk
 language: id             # fr, en, id atau ar (hanya Arab)
 font_size: 22
 hide_text: true          # mengulang dari hafalan
+display: both                 # both (Arab + terjemahan), arabic atau translation
+show_name: true            # tampilkan nama perangkat
 ```
+
+« Teks yang ditampilkan » (`display`) memilih **Arab dan terjemahan**, **hanya
+Arab** atau **hanya terjemahan**; `show_name: false` menyembunyikan nama
+perangkat di bagian atas kartu.
 
 ### Aksi
 

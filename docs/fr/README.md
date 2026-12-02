@@ -90,6 +90,8 @@ prochaine page, avec :
 - votre portion du jour et le bouton **Marquer comme lu**, qui enregistre la
   lecture jusqu'à la page affichée et tourne la page ;
 - « Ma page » pour revenir où vous en êtes.
+- en haut, le nom et la progression : sourates lues et % du Coran, comme sur
+  les autres cartes.
 
 En YAML (tout est facultatif) :
 
@@ -101,6 +103,7 @@ font_size: 28              # taille du texte arabe (px)
 height: 700                # hauteur de la page (px)
 show_legend: true
 translation: french_rashid # traduction sous chaque verset, voir § 7
+show_name: true            # afficher le nom de l'équipement
 ```
 
 Sur une tablette partagée, choisissez le **lecteur** dans l'éditeur de la
@@ -167,6 +170,9 @@ Elle liste les révisions et les nouveaux passages du jour :
 - un **nouveau passage** s'affiche en entier, avec **Mémorisé** et
   **Hésitant** ;
 - **▶ Écouter** lance le passage en boucle sur l'enceinte (voir § 5).
+- **Lire une sourate** : les mêmes menus sourate, juz et page que la carte
+  Khatm ouvrent n'importe quelle page pour la lire (✓ devant les sourates
+  mémorisées) ; « Revenir au programme du jour » ramène aux révisions.
 
 ```yaml
 type: custom:halaqa-hifz-card
@@ -176,6 +182,7 @@ font_size: 28
 hide_text: true                  # réviser de mémoire
 translation: french_rashid       # traduction sous le passage
 media_player: media_player.salon # enceinte pour « Écouter »
+show_name: true            # afficher le nom de l'équipement
 ```
 
 ### Actions
@@ -331,7 +338,13 @@ learner: <id de l'équipement>  # par défaut : l'utilisateur connecté
 language: fr                   # fr, en, id ou ar (arabe seul)
 font_size: 24
 hide_text: true                # réviser de mémoire
+display: both                 # both (arabe + traduction), arabic ou translation
+show_name: true            # afficher le nom de l'équipement
 ```
+
+« Texte affiché » (`display`) choisit **arabe et traduction**, **arabe seul** ou
+**traduction seule** ; `show_name: false` masque le nom de l'équipement en haut
+de la carte.
 
 ### Actions
 
@@ -416,7 +429,13 @@ learner: <id de l'équipement>  # par défaut : l'utilisateur connecté
 language: fr                   # fr, en, id ou ar (arabe seul)
 font_size: 22
 hide_text: true                # réviser de mémoire
+display: both                 # both (arabe + traduction), arabic ou translation
+show_name: true            # afficher le nom de l'équipement
 ```
+
+« Texte affiché » (`display`) choisit **arabe et traduction**, **arabe seul** ou
+**traduction seule** ; `show_name: false` masque le nom de l'équipement en haut
+de la carte.
 
 ### Actions
 

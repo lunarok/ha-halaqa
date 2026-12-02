@@ -18,6 +18,8 @@ import type { HomeAssistant } from "./types";
 const FONT_FAMILY = "Halaqa Amiri Quran";
 const DEFAULT_FONT_SIZE = 24;
 const LANGUAGES = ["fr", "en", "id", "ar"] as const;
+// Text shown: Arabic and translation, Arabic only, or translation only
+const DISPLAYS = ["both", "arabic", "translation"] as const;
 
 type Grade = "good" | "hesitant" | "forgotten";
 
@@ -90,6 +92,8 @@ export interface HadithCardConfig {
   language?: string;
   font_size?: number;
   hide_text?: boolean;
+  display?: (typeof DISPLAYS)[number];
+  show_name?: boolean;
 }
 
 /** @font-face must live in the document: fonts declared in a shadow root are ignored. */
@@ -131,6 +135,9 @@ export class HalaqaHadithCard extends LitElement {
     }
     if (config.language && !(LANGUAGES as readonly string[]).includes(config.language)) {
       throw new Error(`language must be one of ${LANGUAGES.join(", ")}`);
+    }
+    if (config.display && !(DISPLAYS as readonly string[]).includes(config.display)) {
+      throw new Error(`display must be one of ${DISPLAYS.join(", ")}`);
     }
     const changed =
       this._config?.learner !== config.learner || this._config?.language !== config.language;
@@ -302,7 +309,9 @@ export class HalaqaHadithCard extends LitElement {
       <ha-card>
         <div class="header">
           <div class="title">
-            ${this._t("title")}${learner ? html` · ${learner.name}` : nothing}
+            ${this._t("title")}${learner && this._config.show_name !== false
+              ? html` · ${learner.name}`
+              : nothing}
           </div>
           ${learner
             ? html`<div class="sub">
@@ -404,7 +413,13 @@ export class HalaqaHadithCard extends LitElement {
     const isNew = this._isNew(this._selected);
     const explanation = ar ? h.explanation_ar : h.explanation;
     const hints = (ar ? h.hints_ar : h.hints) ?? [];
-    const words = (h.words_meanings_ar ?? []).filter((w) => w && (w.word || w.meaning));
+    const display = this._config?.display ?? "both";
+    // « Arabic only » as the language has no translation to show
+    const showAr = ar || display !== "translation";
+    const showTr = !ar && display !== "arabic";
+    const words = showAr
+      ? (h.words_meanings_ar ?? []).filter((w) => w && (w.word || w.meaning))
+      : [];
     return html`
       <div class="hadith" style="--halaqa-font-size:${fontSize}px">
         <div class="name">
@@ -418,15 +433,15 @@ export class HalaqaHadithCard extends LitElement {
               <p class="htitle" lang=${lang} dir=${dir}>${ar ? this._title(data.number) : h.title}</p>
             </div>`
           : html`
-              <p class="ar" lang="ar" dir="rtl">${h.hadeeth_ar}</p>
-              ${ar
-                ? html`<p class="meta" lang="ar" dir="rtl">
-                    ${h.attribution_ar}${h.grade_ar ? html` · ${h.grade_ar}` : nothing}
-                  </p>`
-                : html`<p class="tr" lang=${lang} dir="ltr">${h.hadeeth}</p>
+              ${showAr ? html`<p class="ar" lang="ar" dir="rtl">${h.hadeeth_ar}</p>` : nothing}
+              ${showTr
+                ? html`<p class="tr" lang=${lang} dir="ltr">${h.hadeeth}</p>
                     <p class="meta" lang=${lang} dir="ltr">
                       ${h.attribution}${h.grade ? html` · ${h.grade}` : nothing}
-                    </p>`}
+                    </p>`
+                : html`<p class="meta" lang="ar" dir="rtl">
+                    ${h.attribution_ar}${h.grade_ar ? html` · ${h.grade_ar}` : nothing}
+                  </p>`}
               ${explanation || hints.length
                 ? html`<details class="explain" lang=${lang} dir=${dir}>
                     <summary>${this._t("explanation")}</summary>
@@ -760,7 +775,20 @@ export class HalaqaHadithCardEditor extends LitElement {
         },
       },
       { name: "font_size", selector: { number: { min: 16, max: 64, mode: "box" } } },
+      {
+        name: "display",
+        selector: {
+          select: {
+            mode: "dropdown",
+            options: DISPLAYS.map((d) => ({
+              value: d,
+              label: hdt(lang, `display_${d}` as HadithKey),
+            })),
+          },
+        },
+      },
       { name: "hide_text", selector: { boolean: {} } },
+      { name: "show_name", selector: { boolean: {} } },
     ];
   }
 
@@ -771,7 +799,7 @@ export class HalaqaHadithCardEditor extends LitElement {
 
   private _changed(ev: CustomEvent<{ value: HadithCardConfig }>): void {
     const config = { ...ev.detail.value };
-    for (const key of ["learner", "language", "font_size"] as const) {
+    for (const key of ["learner", "language", "font_size", "display"] as const) {
       if (config[key] === "" || config[key] === undefined || config[key] === null) {
         delete config[key];
       }
@@ -785,7 +813,7 @@ export class HalaqaHadithCardEditor extends LitElement {
     if (!this.hass || !this._config) return nothing;
     return html`<ha-form
       .hass=${this.hass}
-      .data=${{ hide_text: true, ...this._config }}
+      .data=${{ hide_text: true, show_name: true, display: "both", ...this._config }}
       .schema=${this._schema}
       .computeLabel=${this._label}
       @value-changed=${this._changed}

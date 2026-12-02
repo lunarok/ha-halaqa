@@ -241,7 +241,7 @@ export class HalaqaKhatmCard extends LitElement {
 
     return html`
       <ha-card>
-        ${this._renderHeader(data)}
+        ${this._renderTitle(data)} ${this._renderHeader(data)}
         <div class="page ${theme.background ? "themed" : ""}" style=${pageStyle}>
           ${this._renderVerses(data)}
         </div>
@@ -249,6 +249,27 @@ export class HalaqaKhatmCard extends LitElement {
         ${this._renderLegend(data)} ${this._renderFooter(data)}
       </ha-card>
     `;
+  }
+
+  /** Title and progress, as on the other Halaqa cards. */
+  private _renderTitle(data: PageResult) {
+    const learner = data.learner;
+    const k = learner?.khatm;
+    const surahs = k
+      ? (this._index?.surahs ?? []).filter((s) => s.end_page <= k.position).length
+      : 0;
+    return html`<div class="top">
+      <div class="title">
+        ${this._t("title")}${learner && this._config?.show_name !== false
+          ? html` · ${learner.name}`
+          : nothing}
+      </div>
+      ${k
+        ? html`<div class="sub">
+            ${this._t("progress", { surahs, pct: k.progress.toFixed(1) })}
+          </div>`
+        : nothing}
+    </div>`;
   }
 
   /** Surah, juz and page menus: they show where the page is and jump elsewhere. */
@@ -436,7 +457,7 @@ export class HalaqaKhatmCard extends LitElement {
     return html`
       <div class="actions">
         <div class="status">
-          <span>${learner.name}</span>
+          ${this._config?.show_name !== false ? html`<span>${learner.name}</span>` : nothing}
           <span>${status}</span>
           <span class="pct">${k.progress.toFixed(1)} %</span>
         </div>
@@ -532,6 +553,17 @@ export class HalaqaKhatmCard extends LitElement {
     }
     .message {
       padding: 16px;
+    }
+    .top {
+      padding: 12px 16px 0;
+    }
+    .title {
+      font-size: 1.2em;
+      font-weight: 500;
+    }
+    .sub {
+      color: var(--secondary-text-color);
+      font-size: 0.9em;
     }
     .header {
       display: grid;

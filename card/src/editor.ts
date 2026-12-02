@@ -110,6 +110,7 @@ export class HalaqaCardEditor extends LitElement {
       { name: "font_size", selector: { number: { min: 16, max: 64, mode: "box" } } },
       { name: "height", selector: { number: { min: 200, max: 2000, mode: "box" } } },
       { name: "show_legend", selector: { boolean: {} } },
+      { name: "show_name", selector: { boolean: {} } },
     ];
   }
 
@@ -122,7 +123,8 @@ export class HalaqaCardEditor extends LitElement {
         | "translation"
         | "font_size"
         | "height"
-        | "show_legend",
+        | "show_legend"
+        | "show_name",
     );
 
   private _changed(ev: CustomEvent<{ value: HalaqaCardConfig }>): void {
@@ -141,7 +143,7 @@ export class HalaqaCardEditor extends LitElement {
     if (!this.hass || !this._config) return nothing;
     return html`<ha-form
       .hass=${this.hass}
-      .data=${{ show_legend: true, ...this._config }}
+      .data=${{ show_legend: true, show_name: true, ...this._config }}
       .schema=${this._schema}
       .computeLabel=${this._label}
       @value-changed=${this._changed}

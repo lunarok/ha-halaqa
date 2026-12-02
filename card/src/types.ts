@@ -82,7 +82,13 @@ export interface PageResult {
 
 export interface IndexResult {
   page_count: number;
-  surahs: Array<{ number: number; name_ar: string; name: string; start_page: number }>;
+  surahs: Array<{
+    number: number;
+    name_ar: string;
+    name: string;
+    start_page: number;
+    end_page: number;
+  }>;
   juz_start_pages: number[];
 }
 
@@ -94,6 +100,7 @@ export interface HalaqaCardConfig {
   height?: number;
   translation?: string;
   show_legend?: boolean;
+  show_name?: boolean;
 }
 
 /** The parts of the Home Assistant frontend object the card uses. */

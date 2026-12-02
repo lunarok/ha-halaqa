@@ -155,6 +155,11 @@ async def ws_index(
         return
     source = coordinator.source
     chapters = await source.async_get_chapters()
+    # Last page of each surah, so that the card can count the surahs read
+    mushaf = await coordinator.config_entry.runtime_data.hifz.async_mushaf()
+    end_pages: dict[int, int] = {}
+    for ref in mushaf.verses:
+        end_pages[ref.surah] = max(end_pages.get(ref.surah, 0), ref.page)
     connection.send_result(
         msg["id"],
         {
@@ -165,6 +170,7 @@ async def ws_index(
                     "name_ar": c.name_ar,
                     "name": c.name,
                     "start_page": c.start_page,
+                    "end_page": end_pages.get(c.number, c.start_page),
                 }
                 for c in chapters
             ],

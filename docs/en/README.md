@@ -87,6 +87,8 @@ card shows a page of the mushaf, opened on your next page, with:
 - today's portion and the **Mark as read** button, which records the reading
   up to the page shown and turns the page;
 - « My page » to go back to where you are.
+- at the top, the name and the progress: surahs read and % of the Quran, as
+  on the other cards.
 
 In YAML (everything is optional):
 
@@ -98,6 +100,7 @@ font_size: 28              # Arabic text size (px)
 height: 700                # page height (px)
 show_legend: true
 translation: english_saheeh # translation under each verse, see § 7
+show_name: true            # show the device name
 ```
 
 On a shared tablet, pick the **learner** in the card editor: the reading is
@@ -162,6 +165,9 @@ It lists today's reviews and new passages:
   well**, **Hesitant** or **Forgotten**;
 - a **new passage** is shown in full, with **Memorized** and **Hesitant**;
 - **▶ Listen** plays the passage in a loop on the speaker (see § 5).
+- **Read a surah**: the same surah, juz and page menus as the Khatm card open
+  any page to read it (✓ before memorized surahs); « Back to today's work »
+  returns to the reviews.
 
 ```yaml
 type: custom:halaqa-hifz-card
@@ -171,6 +177,7 @@ font_size: 28
 hide_text: true                        # review from memory
 translation: english_saheeh            # translation under the passage
 media_player: media_player.living_room # speaker for « Listen »
+show_name: true            # show the device name
 ```
 
 ### Actions
@@ -321,7 +328,13 @@ learner: <device subentry id>  # default: the logged-in user
 language: en                   # fr, en, id or ar (Arabic only)
 font_size: 24
 hide_text: true                # revise from memory
+display: both                 # both (Arabic + translation), arabic or translation
+show_name: true            # show the device name
 ```
+
+« Text shown » (`display`) chooses **Arabic and translation**, **Arabic only**
+or **translation only**; `show_name: false` hides the device name at the top of
+the card.
 
 ### Actions
 
@@ -406,7 +419,13 @@ learner: <device id>  # default: the logged-in user
 language: en          # fr, en, id or ar (Arabic only)
 font_size: 22
 hide_text: true       # revise from memory
+display: both                 # both (Arabic + translation), arabic or translation
+show_name: true            # show the device name
 ```
+
+« Text shown » (`display`) chooses **Arabic and translation**, **Arabic only**
+or **translation only**; `show_name: false` hides the device name at the top of
+the card.
 
 ### Actions
 
