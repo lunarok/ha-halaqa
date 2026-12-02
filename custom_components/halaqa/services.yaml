@@ -55,6 +55,10 @@ mark_memorized:
       example: "[1, 2, 3]"
       selector:
         object:
+    fiqh_units:
+      example: "[siyam, abu_shuja.zakat.01]"
+      selector:
+        object:
 remove_review:
   fields:
     device_id:

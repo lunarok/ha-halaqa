@@ -7,6 +7,7 @@ from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
 from .const import DOMAIN
 from .coordinator import HalaqaCoordinator, LearnerStatus
+from .fiqh_coordinator import FiqhCoordinator, FiqhLearner
 from .hadith_coordinator import HadithCoordinator, HadithLearner
 from .hifz_coordinator import HifzCoordinator, HifzLearner
 
@@ -97,3 +98,35 @@ class HalaqaHadithEntity(CoordinatorEntity[HadithCoordinator]):
     def available(self) -> bool:
         """Return True if the learner has data."""
         return super().available and self._subentry_id in self.coordinator.data
+
+
+class HalaqaFiqhEntity(CoordinatorEntity[FiqhCoordinator]):
+    """An entity attached to one fiqh learner."""
+
+    _attr_has_entity_name = True
+
+    def __init__(self, coordinator: FiqhCoordinator, subentry_id: str, key: str) -> None:
+        """Initialize."""
+        super().__init__(coordinator)
+        self._subentry_id = subentry_id
+        self._attr_translation_key = key
+        self._attr_unique_id = f"{subentry_id}_{key}"
+        self._attr_device_info = DeviceInfo(
+            identifiers={(DOMAIN, subentry_id)},
+            name=coordinator.module_subentries()[subentry_id].title,
+            entry_type=DeviceEntryType.SERVICE,
+        )
+
+    @property
+    def learner(self) -> FiqhLearner:
+        """Return the learner's fiqh state."""
+        return self.coordinator.data[self._subentry_id]
+
+    @property
+    def available(self) -> bool:
+        """Return True if the learner's book could be read."""
+        return (
+            super().available
+            and self._subentry_id in self.coordinator.data
+            and self.coordinator.data[self._subentry_id].status is not None
+        )

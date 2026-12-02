@@ -23,7 +23,8 @@
           "menu_options": {
             "khatm": "Khatm (lecture complète du Coran)",
             "hifz": "Hifz (mémorisation du Coran)",
-            "hadith": "Hadith (les 40 hadiths de Nawawi)"
+            "hadith": "Hadith (les 40 hadiths de Nawawi)",
+            "fiqh": "Fiqh (matn chafiite)"
           }
         },
         "khatm": {
@@ -154,17 +155,80 @@
             "days_per_hadith": "Un nouveau hadith tous les N jours (7 : un par semaine). 0 pour seulement réviser.",
             "max_interval": "Même bien su, un hadith revient au moins à ce rythme."
           }
+        },
+        "fiqh": {
+          "title": "Ajouter un livre de fiqh",
+          "description": "Étudier un matn de fiqh chafiite fasl par fasl, en arabe avec une traduction, puis le réviser. Les traductions sont des brouillons à faire relire par un enseignant : la carte l'indique.",
+          "data": {
+            "user_id": "Utilisateur",
+            "book": "Livre",
+            "language": "Langue de la traduction",
+            "days_per_unit": "Jours par fasl",
+            "max_interval": "Écart maximal entre deux révisions (jours)",
+            "exclude_tags": "Passages à laisser de côté"
+          },
+          "data_description": {
+            "user_id": "La progression est enregistrée pour cet utilisateur Home Assistant.",
+            "book": "Livres fournis avec Halaqa, et ceux de l'institut déposés dans le dossier halaqa/fiqh de la configuration.",
+            "language": "Affichée sous le texte arabe. « Arabe seul » n'affiche que l'arabe.",
+            "days_per_unit": "Un nouveau fasl tous les N jours (3 par défaut). 0 pour seulement réviser.",
+            "max_interval": "Même bien su, un fasl revient au moins à ce rythme.",
+            "exclude_tags": "Ces passages restent lisibles dans la carte, mais ne sont ni proposés ni révisés. Utile pour les étudier avec un enseignant."
+          }
+        },
+        "fiqh_kitabs": {
+          "title": "Livres (kitab) à étudier",
+          "description": "Choisissez les parties de « {book} » à étudier, dans l'ordre du livre.",
+          "data": {
+            "kitabs": "Kitab à étudier",
+            "known_kitabs": "Kitab déjà étudiés"
+          },
+          "data_description": {
+            "kitabs": "Tous cochés : le livre entier.",
+            "known_kitabs": "Leurs fasl entrent directement dans les révisions."
+          }
+        },
+        "reconfigure_fiqh": {
+          "title": "Modifier le fiqh",
+          "description": "Les fasl étudiés sont conservés quand le plan change, même en changeant de livre.",
+          "data": {
+            "book": "Livre",
+            "language": "Langue de la traduction",
+            "days_per_unit": "Jours par fasl",
+            "max_interval": "Écart maximal entre deux révisions (jours)",
+            "exclude_tags": "Passages à laisser de côté"
+          },
+          "data_description": {
+            "book": "Livres fournis avec Halaqa, et ceux de l'institut déposés dans le dossier halaqa/fiqh de la configuration.",
+            "language": "Affichée sous le texte arabe. « Arabe seul » n'affiche que l'arabe.",
+            "days_per_unit": "Un nouveau fasl tous les N jours (3 par défaut). 0 pour seulement réviser.",
+            "max_interval": "Même bien su, un fasl revient au moins à ce rythme.",
+            "exclude_tags": "Ces passages restent lisibles dans la carte, mais ne sont ni proposés ni révisés. Utile pour les étudier avec un enseignant."
+          }
+        },
+        "reconfigure_fiqh_kitabs": {
+          "title": "Kitab à étudier",
+          "description": "Parties de « {book} » à étudier.",
+          "data": {
+            "kitabs": "Kitab à étudier"
+          },
+          "data_description": {
+            "kitabs": "Tous cochés : le livre entier."
+          }
         }
       },
       "error": {
         "end_date_required": "Choisissez une date de fin pour ce plan.",
-        "end_date_past": "La date de fin est passée."
+        "end_date_past": "La date de fin est passée.",
+        "kitabs_required": "Choisissez au moins un kitab."
       },
       "abort": {
         "no_user_available": "Tous les utilisateurs Home Assistant ont déjà un khatm.",
         "reconfigure_successful": "L'équipement a été mis à jour.",
         "no_user_available_hifz": "Tous les utilisateurs Home Assistant ont déjà un hifz.",
-        "no_user_available_hadith": "Tous les utilisateurs Home Assistant suivent déjà les hadiths."
+        "no_user_available_hadith": "Tous les utilisateurs Home Assistant suivent déjà les hadiths.",
+        "no_user_available_fiqh": "Tous les utilisateurs Home Assistant suivent déjà un livre de fiqh.",
+        "no_fiqh_book": "Aucun livre de fiqh n'a pu être lu."
       }
     }
   },
@@ -245,6 +309,12 @@
         "id": "Indonésien",
         "ar": "Arabe seul"
       }
+    },
+    "fiqh_tag": {
+      "options": {
+        "historique": "Passages historiques (esclavage)",
+        "sensible": "Passages sensibles (à voir avec un enseignant)"
+      }
     }
   },
   "entity": {
@@ -299,6 +369,21 @@
       },
       "hadith_next_review": {
         "name": "Prochaine révision de hadith"
+      },
+      "fiqh_new_today": {
+        "name": "Fasl à étudier"
+      },
+      "fiqh_reviews_due": {
+        "name": "Révisions de fiqh dues"
+      },
+      "fiqh_learned": {
+        "name": "Fasl étudiés"
+      },
+      "fiqh_progress": {
+        "name": "Livre de fiqh étudié"
+      },
+      "fiqh_next_review": {
+        "name": "Prochaine révision de fiqh"
       }
     },
     "binary_sensor": {
@@ -310,6 +395,9 @@
       },
       "hadith_done_today": {
         "name": "Hadiths du jour terminés"
+      },
+      "fiqh_done_today": {
+        "name": "Fiqh du jour terminé"
       }
     },
     "button": {
@@ -352,11 +440,11 @@
     },
     "review": {
       "name": "Noter une récitation",
-      "description": "Enregistre la qualité de la récitation d'un passage du Coran ou d'un hadith. Sans élément, la révision la plus en retard, puis le prochain nouveau passage ou hadith.",
+      "description": "Enregistre la qualité de la récitation d'un passage du Coran, d'un hadith ou d'un fasl de fiqh. Sans élément, la révision la plus en retard, puis le prochain nouveau passage, hadith ou fasl.",
       "fields": {
         "device_id": {
           "name": "Équipement",
-          "description": "Hifz ou Hadith à mettre à jour. Par défaut, l'utilisateur qui lance l'action."
+          "description": "Hifz, Hadith ou Fiqh à mettre à jour. Par défaut, l'utilisateur qui lance l'action."
         },
         "grade": {
           "name": "Note",
@@ -364,13 +452,13 @@
         },
         "item": {
           "name": "Élément",
-          "description": "Clé du passage ou du hadith, par exemple quran:surah:67, quran:range:2:1-2:5 ou hadith:nawawi40:1."
+          "description": "Clé du passage, du hadith ou du fasl, par exemple quran:surah:67, quran:range:2:1-2:5, hadith:nawawi40:1 ou fiqh:abu_shuja.siyam.01."
         }
       }
     },
     "mark_memorized": {
       "name": "Marquer comme déjà su",
-      "description": "Ajoute aux révisions des sourates ou des hadiths déjà sus.",
+      "description": "Ajoute aux révisions des sourates, des hadiths ou des fasl de fiqh déjà sus.",
       "fields": {
         "device_id": {
           "name": "Équipement",
@@ -383,6 +471,10 @@
         "hadiths": {
           "name": "Hadiths",
           "description": "Numéros des hadiths de Nawawi, par exemple [1, 2, 3]."
+        },
+        "fiqh_units": {
+          "name": "Fasl de fiqh",
+          "description": "Identifiants de fasl (abu_shuja.siyam.01) ou de kitab (siyam) du livre suivi."
         }
       }
     },
@@ -392,11 +484,11 @@
       "fields": {
         "device_id": {
           "name": "Équipement",
-          "description": "Hifz ou Hadith à mettre à jour. Par défaut, l'utilisateur qui lance l'action."
+          "description": "Hifz, Hadith ou Fiqh à mettre à jour. Par défaut, l'utilisateur qui lance l'action."
         },
         "item": {
           "name": "Élément",
-          "description": "Clé du passage ou du hadith, par exemple quran:surah:67 ou hadith:nawawi40:1."
+          "description": "Clé du passage, du hadith ou du fasl, par exemple quran:surah:67, hadith:nawawi40:1 ou fiqh:abu_shuja.siyam.01."
         }
       }
     },
@@ -474,6 +566,15 @@
     },
     "no_hadith_for_user": {
       "message": "Aucun équipement Hadith n'est lié à cet utilisateur. Choisissez-en un."
+    },
+    "unknown_fiqh_learner": {
+      "message": "Cet appareil n'est pas un équipement Fiqh de Halaqa."
+    },
+    "no_fiqh_for_user": {
+      "message": "Aucun équipement Fiqh n'est lié à cet utilisateur. Choisissez-en un."
+    },
+    "fiqh_book_unavailable": {
+      "message": "Le livre de fiqh de cet équipement n'a pas pu être lu."
     }
   }
 }

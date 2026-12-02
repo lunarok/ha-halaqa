@@ -1,0 +1,30 @@
+# Halaqa : livret de fiqh chafiite, format halaqa-fiqh/1
+# Safinat an-Naja, Salim ibn Sumayr al-Hadrami (m. 1270 H), d'après le livret de l'Institut
+format: halaqa-fiqh/1
+book:
+  id: safina
+  title: {ar: "سفينة النجا فيما يجب على العبد لمولاه", fr: "Safînat an-Najâ (Le Navire du salut)", en: "The Ship of Salvation (Safinat an-Naja)", id: "Safinatun Najah"}
+  author: {ar: "سالم بن عبد الله بن سمير الحضرمي", fr: "Sâlim ibn Sumayr al-Hadramî (m. 1270 H)"}
+kitab:
+  id: zakat
+  order: 5
+  title: {ar: "كتاب الزكاة", fr: "Livre de la zakât", en: "Book of zakat", id: "Kitab Zakat"}
+provenance:
+  text_ar:
+    source: "Livret de l'Institut, édition corrigée (encadrés « Le texte de la Safîna (matn) »), chapitres 23"
+    license: public-domain
+    note: "Matn non vocalisé, repris du livret tel quel (ponctuation normalisée). Les passages abrégés dans le livret (« ... ») sont signalés dans notes_ar. Une unité = un chapitre du livret."
+  translations: {by: "Claude (IA), terminologie du livret de l'Institut", date: "2026-12-02", license: CC-BY-SA-4.0}
+units:
+  - id: safina.zakat.01
+    title: {ar: "الزكاة", fr: "Les biens soumis à la zakât", en: "Wealth subject to zakat", id: "Harta yang wajib dizakati"}
+    text_ar: |
+      فصل: الأموال التي تلزم فيها الزكاة ستة أنواع: النعم، والنقدان، والمعشرات، وأموال التجارة، واجبها ربع عشر قيمة عروض التجارة، والركاز، والمعدن.
+    text:
+      fr: |
+        Section : les biens sur lesquels la zakât est due sont de six sortes : les bestiaux (na'am), les deux monnaies, les récoltes soumises au dixième, les biens de commerce, dont la part due est le quart du dixième de la valeur des marchandises, le trésor enfoui (rikâz), et les minerais.
+      en: |
+        Section: the kinds of wealth on which zakat is due are six: livestock (na'am), the two currencies, crops subject to the tithe, trade goods, whose due is a quarter of a tenth of the value of the merchandise, buried treasure (rikaz), and mined ore.
+      id: |
+        Pasal: harta yang wajib dizakati ada enam macam: binatang ternak (na'am), dua mata uang, tanaman yang dikenai sepersepuluh, harta perdagangan, yang wajibnya seperempat puluh dari nilai barang dagangan, harta karun (rikaz), dan barang tambang.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}

@@ -20,6 +20,9 @@ from .const import (
     subentry_title,
 )
 from .coordinator import HalaqaCoordinator
+from .fiqh_coordinator import FiqhCoordinator
+from .fiqh_library import async_get_fiqh_library
+from .fiqh_websocket import async_setup_fiqh_websocket
 from .frontend import async_register_frontend
 from .hadith_coordinator import HadithCoordinator
 from .hadith_library import async_get_library
@@ -43,9 +46,10 @@ class HalaqaRuntimeData:
     store: HalaqaStore
     source: QuranDataSource
     coordinator: HalaqaCoordinator
-    # One coordinator per module: the khatm one above, then hifz and hadith
+    # One coordinator per module: the khatm one above, then hifz, hadith, fiqh
     hifz: HifzCoordinator
     hadith: HadithCoordinator
+    fiqh: FiqhCoordinator
 
 
 type HalaqaConfigEntry = ConfigEntry[HalaqaRuntimeData]
@@ -57,6 +61,7 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
     async_setup_websocket(hass)
     async_setup_hifz_websocket(hass)
     async_setup_hadith_websocket(hass)
+    async_setup_fiqh_websocket(hass)
     await async_register_frontend(hass)
     return True
 
@@ -78,12 +83,18 @@ async def async_setup_entry(hass: HomeAssistant, entry: HalaqaConfigEntry) -> bo
     await hadith.async_config_entry_first_refresh()
     # Texts are downloaded in the background, only in the learners' languages
     hadith.async_download_texts()
-    entry.runtime_data = HalaqaRuntimeData(store, source, coordinator, hifz, hadith)
+    fiqh = FiqhCoordinator(hass, entry, store, await async_get_fiqh_library(hass))
+    await fiqh.async_import_known_kitabs()
+    await fiqh.async_config_entry_first_refresh()
+    entry.runtime_data = HalaqaRuntimeData(
+        store, source, coordinator, hifz, hadith, fiqh
+    )
 
     async def _midnight(_now) -> None:
         await coordinator.async_refresh()
         await hifz.async_refresh()
         await hadith.async_refresh()
+        await fiqh.async_refresh()
         hadith.async_download_texts()  # a new download once a month
 
     entry.async_on_unload(

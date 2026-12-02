@@ -1,0 +1,66 @@
+# Halaqa : livret de fiqh chafiite, format halaqa-fiqh/1
+format: halaqa-fiqh/1
+book: {id: abu_shuja}
+kitab:
+  id: siyam
+  order: 4
+  title: {ar: "كتاب الصيام", fr: "Livre du jeûne", en: "Book of fasting", id: "Kitab Puasa"}
+provenance:
+  text_ar:
+    source: "al-Maktaba al-Shamela, livre 11370 (éd. 'Alam al-Kutub), pages 19 et 20"
+    url: "https://shamela.ws/book/11370"
+    license: public-domain
+    note: "Texte non vocalisé. Coquilles évidentes corrigées, listées dans notes_ar."
+  translations: {by: "Claude (IA)", date: "2026-12-01", license: CC-BY-SA-4.0}
+units:
+  - id: abu_shuja.siyam.01
+    title: {ar: "شرائط الصيام وفرائضه ومفطراته", fr: "Conditions, obligations et ce qui rompt le jeûne", en: "Conditions, obligatory parts and what breaks the fast", id: "Syarat, fardhu, dan pembatal puasa"}
+    text_ar: |
+      وشرائط وجوب الصيام أربعة أشياء: الإسلام، والبلوغ، والعقل، والقدرة على الصوم. وفرائض الصوم أربعة أشياء: النية، والإمساك عن الأكل والشرب، والجماع، وتعمد القيء. والذي يفطر به الصائم عشرة أشياء: ما وصل عمدا إلى الجوف أو الرأس، والحقنة في أحد السبيلين، والقيء عمدا، والوطء عمدا في الفرج، والإنزال عن مباشرة، والحيض، والنفاس، والجنون، والإغماء كل اليوم، والردة.
+    text:
+      fr: |
+        Les conditions qui rendent le jeûne obligatoire sont quatre : l'islam, la puberté, la raison et la capacité de jeûner. Les obligations du jeûne sont quatre : l'intention, et s'abstenir de manger et de boire, des rapports sexuels, et de vomir volontairement. Ce qui rompt le jeûne est au nombre de dix : ce qui parvient volontairement à l'intérieur du corps ou de la tête ; un lavement par l'une des deux voies ; vomir volontairement ; un rapport sexuel volontaire ; l'éjaculation par contact ; les menstrues ; les lochies ; la folie ; l'évanouissement toute la journée ; et l'apostasie.
+      en: |
+        The conditions that make fasting obligatory are four: Islam, puberty, sanity and being able to fast. The obligatory parts of fasting are four: the intention, and abstaining from eating and drinking, from intercourse, and from deliberate vomiting. What breaks the fast is ten things: anything that deliberately reaches the body cavity or the head; an enema through either passage; deliberate vomiting; deliberate intercourse; ejaculation through contact; menstruation; post-natal bleeding; insanity; unconsciousness for the whole day; and apostasy.
+      id: |
+        Syarat wajib puasa ada empat: Islam, baligh, berakal, dan mampu berpuasa. Fardhu puasa ada empat: niat, menahan diri dari makan dan minum, dari bersetubuh, dan dari muntah dengan sengaja. Yang membatalkan puasa ada sepuluh: sesuatu yang masuk dengan sengaja ke dalam rongga tubuh atau kepala; memasukkan sesuatu melalui salah satu dari dua jalan; muntah dengan sengaja; bersetubuh dengan sengaja; keluar mani karena bersentuhan; haid; nifas; gila; pingsan sepanjang hari; dan murtad.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: abu_shuja.siyam.02
+    title: {ar: "مستحبات الصوم ومحرماته وكفارته", fr: "Recommandations, jours interdits et expiation", en: "Recommended acts, forbidden days and expiation", id: "Sunnah puasa, hari terlarang, dan kafarat"}
+    text_ar: |
+      ويستحب في الصوم ثلاثة أشياء: تعجيل الفطر، وتأخير السحور، وترك الهجر من الكلام. ويحرم صيام خمسة أيام: العيدان، وأيام التشريق الثلاثة. ويكره صوم يوم الشك إلا أن يوافق عادة له أو يصله بما قبله. ومن وطئ في نهار رمضان عامدا في الفرج فعليه القضاء والكفارة، وهي عتق رقبة مؤمنة، فإن لم يجد فصيام شهرين متتابعين، فإن لم يستطع فإطعام ستين مسكينا لكل مسكين مد.
+    text:
+      fr: |
+        Trois choses sont recommandées dans le jeûne : rompre le jeûne sans tarder, retarder le repas de l'aube (suhur), et éviter les paroles mauvaises. Il est interdit de jeûner cinq jours : les deux fêtes et les trois jours de tashriq. Il est réprouvé de jeûner le jour du doute, sauf si cela correspond à une habitude, ou si on le relie aux jours précédents. Celui qui a un rapport sexuel volontaire pendant une journée de Ramadan doit rattraper le jour et faire l'expiation : affranchir un esclave croyant ; s'il n'en trouve pas, jeûner deux mois consécutifs ; s'il ne le peut pas, nourrir soixante pauvres, un mudd pour chacun.
+      en: |
+        Three things are recommended in fasting: hastening to break the fast, delaying the pre-dawn meal (suhur), and avoiding foul speech. It is forbidden to fast five days: the two Eids and the three days of tashriq. Fasting on the day of doubt is disliked unless it matches a habit or is joined to the days before it. Whoever deliberately has intercourse during a day of Ramadan must make up the day and expiate: by freeing a believing slave; if he cannot find one, by fasting two consecutive months; if he cannot, by feeding sixty poor people, one mudd each.
+      id: |
+        Disunnahkan dalam puasa tiga hal: menyegerakan berbuka, mengakhirkan sahur, dan meninggalkan perkataan kotor. Haram berpuasa pada lima hari: dua hari raya dan tiga hari tasyriq. Makruh berpuasa pada hari syak kecuali bertepatan dengan kebiasaannya atau menyambungnya dengan hari sebelumnya. Siapa yang bersetubuh dengan sengaja pada siang hari Ramadhan, wajib atasnya qadha dan kafarat, yaitu memerdekakan budak mukmin; jika tidak mendapatkannya, berpuasa dua bulan berturut-turut; jika tidak mampu, memberi makan enam puluh orang miskin, setiap orang miskin satu mud.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: abu_shuja.siyam.03
+    title: {ar: "الفدية وأصحاب الأعذار", fr: "La compensation et les personnes excusées", en: "Compensation (fidya) and those excused", id: "Fidyah dan orang-orang yang berhalangan"}
+    text_ar: |
+      ومن مات وعليه صيام من رمضان أطعم عنه لكل يوم مد. والشيخ إذا عجز عن الصوم يفطر ويطعم عن كل يوم مدا. والحامل والمرضع إن خافتا على أنفسهما أفطرتا وعليهما القضاء، وإن خافتا على أولادهما أفطرتا وعليهما القضاء والكفارة عن كل يوم مد، وهو رطل وثلث بالعراقي. والمريض والمسافر سفرا طويلا يفطران ويقضيان.
+    text:
+      fr: |
+        Pour celui qui meurt en devant des jours de Ramadan, on nourrit un pauvre d'un mudd par jour. Le vieillard incapable de jeûner ne jeûne pas et donne un mudd de nourriture par jour. La femme enceinte et celle qui allaite, si elles craignent pour elles-mêmes, ne jeûnent pas et rattrapent ; si elles craignent pour leur enfant, elles ne jeûnent pas, rattrapent, et donnent en plus un mudd par jour, soit un ritl irakien et un tiers. Le malade et celui qui fait un long voyage ne jeûnent pas et rattrapent.
+      en: |
+        For whoever dies owing days of Ramadan, one mudd is given for each day. An old man unable to fast does not fast and gives one mudd of food for each day. A pregnant or breastfeeding woman who fears for herself does not fast and makes up the days; if she fears for her child, she does not fast, makes up the days, and also gives one mudd for each day, which is one and a third Iraqi ritl. The sick person and one on a long journey do not fast and make up the days.
+      id: |
+        Siapa yang meninggal dunia dan masih memiliki utang puasa Ramadhan, dibayarkan fidyah untuknya satu mud untuk setiap hari. Orang tua yang tidak mampu berpuasa boleh berbuka dan memberi makan satu mud untuk setiap hari. Perempuan hamil dan menyusui, jika khawatir terhadap diri mereka, boleh berbuka dan wajib qadha; jika khawatir terhadap anaknya, boleh berbuka dan wajib qadha serta kafarat satu mud untuk setiap hari, yaitu satu rithl dan sepertiga rithl Irak. Orang sakit dan musafir dalam perjalanan jauh boleh berbuka dan wajib qadha.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: abu_shuja.siyam.04
+    title: {ar: "الاعتكاف", fr: "La retraite à la mosquée (i'tikaf)", en: "Spiritual retreat (i'tikaf)", id: "I'tikaf"}
+    text_ar: |
+      فصل: والاعتكاف سنة مستحبة، وله شرطان: النية، واللبث في المسجد. ولا يخرج من الاعتكاف المنذور إلا لحاجة الإنسان، أو عذر من حيض أو مرض لا يمكن المقام معه. ويبطل بالوطء.
+    text:
+      fr: |
+        La retraite à la mosquée (i'tikaf) est une sunna recommandée. Elle a deux conditions : l'intention et rester dans la mosquée. On ne sort pas d'une retraite promise par vœu, sauf pour un besoin naturel, ou pour une excuse comme les menstrues ou une maladie qui empêche de rester. Elle est annulée par le rapport sexuel.
+      en: |
+        I'tikaf is a recommended sunna. It has two conditions: the intention and staying in the mosque. One does not leave a vowed i'tikaf except for a natural need, or an excuse such as menstruation or an illness that makes staying impossible. It is invalidated by intercourse.
+      id: |
+        I'tikaf hukumnya sunnah yang dianjurkan. Syaratnya ada dua: niat dan berdiam di masjid. Tidak boleh keluar dari i'tikaf yang dinazarkan kecuali untuk keperluan manusiawi, atau uzur seperti haid atau sakit yang tidak memungkinkan untuk tetap tinggal. I'tikaf batal karena bersetubuh.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}

@@ -52,7 +52,7 @@ async def test_add_learner(hass: HomeAssistant, hass_admin_user) -> None:
     )
     # First: which module (device) to add.
     assert result["type"] is FlowResultType.MENU
-    assert result["menu_options"] == ["khatm", "hifz", "hadith"]
+    assert result["menu_options"] == ["khatm", "hifz", "hadith", "fiqh"]
     result = await hass.config_entries.subentries.async_configure(
         result["flow_id"], {"next_step_id": "khatm"}
     )

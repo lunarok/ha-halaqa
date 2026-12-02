@@ -3,9 +3,9 @@
 Home Assistant integration to **read, memorize and review** the Quran, hadith
 and fiqh at home. Display name « Halaqa », domain `halaqa`.
 
-> Status: step 1 (khatm planning and reading card), step 2 (hifz, with
-> looped listening) and step 3 (An-Nawawi's 40 hadiths) usable. Fiqh comes
-> next.
+> Status: the four steps are usable: khatm planning and reading card, hifz
+> (with looped listening), An-Nawawi's 40 hadiths, and fiqh (Shafi'i matn,
+> translations still drafts to be checked by a teacher).
 
 📖 **User guide**: [Français](docs/fr/README.md) · [English](docs/en/README.md) ·
 [Bahasa Indonesia](docs/id/README.md) · [العربية](docs/ar/README.md)
@@ -26,9 +26,8 @@ explains everyday use step by step.
 Add the integration once, then **add a device** from its page. Halaqa first
 asks which module the device follows, then for which Home Assistant user:
 each device is one module for one user, with its own settings and progress.
-Three modules exist today, **khatm** (complete reading), **hifz**
-(memorization) and **hadith** (An-Nawawi's 40 hadiths); fiqh will join the
-same menu.
+Four modules exist, **khatm** (complete reading), **hifz** (memorization),
+**hadith** (An-Nawawi's 40 hadiths) and **fiqh** (a Shafi'i matn).
 
 ## Step 1: khatm (complete reading)
 
@@ -139,10 +138,9 @@ the order never loses progress.
 ### Review engine (« murāja'a »)
 
 `review.py` is shared by every module that asks the learner to remember
-something: hifz and hadith now, fiqh next. Items are stored per Home
-Assistant user in `.storage/halaqa`, with namespaced keys:
-`quran:surah:67`, `quran:range:2:255-2:257`, `hadith:nawawi40:1`, later
-`fiqh:<deck>:<card>`.
+something: hifz, hadith and fiqh. Items are stored per Home Assistant user
+in `.storage/halaqa`, with namespaced keys: `quran:surah:67`,
+`quran:range:2:255-2:257`, `hadith:nawawi40:1`, `fiqh:safina.tahara.01`.
 
 ### Entities (per hifz device)
 
@@ -159,9 +157,9 @@ Assistant user in `.storage/halaqa`, with namespaced keys:
 
 | Service | Use |
 |---|---|
-| `halaqa.review` | grade a recitation: `grade` (`good`, `hesitant`, `forgotten`), optional `item` (passage or hadith key; by default the most overdue review, then the next new passage) |
-| `halaqa.mark_memorized` | add surahs or hadiths already known: `surahs: [112, 113, 114]`, `hadiths: [1, 2]` |
-| `halaqa.remove_review` | remove a passage or a hadith from the reviews (`item`) |
+| `halaqa.review` | grade a recitation: `grade` (`good`, `hesitant`, `forgotten`), optional `item` (passage, hadith or fiqh key; by default the most overdue review, then the next new passage) |
+| `halaqa.mark_memorized` | add surahs, hadiths or fiqh units already known: `surahs: [112, 113, 114]`, `hadiths: [1, 2]`, `fiqh_units: [tahara]` |
+| `halaqa.remove_review` | remove a passage, a hadith or a fiqh unit from the reviews (`item`) |
 | `halaqa.play` | listen to a passage in a loop on a speaker: optional `item`, `media_player`, `reciter`, `repeat`, `play_mode` (`passage` or `verse`); defaults from the hifz settings |
 | `halaqa.stop` | stop the loop (optional `media_player`, otherwise every Halaqa loop) |
 
@@ -257,6 +255,75 @@ Today's new hadith and reviews, then the Arabic text with its translation,
 attribution and grade, and an « Explanation » section (explanation and
 benefits). « Read a hadith » opens any of the 42.
 
+## Step 4: fiqh (a Shafi'i matn)
+
+Each fiqh device studies one **book of Shafi'i fiqh** unit by unit (fasl), in
+the book's order, then revises it with the same review engine (keys
+`fiqh:<unit id>`, e.g. `fiqh:abu_shuja.siyam.01`). No fiqh rule is generated:
+the module only shows the matn and its translation.
+
+| Setting | Values |
+|---|---|
+| Book | `safina` (default), `abu_shuja`, `hadramiyya`, or a book of the institute |
+| Translation language | `fr`, `en`, `id`, or `ar` (Arabic only) |
+| Days per fasl | 3 by default; 0 to only revise. One new unit at a time after a break. |
+| Longest gap between two reviews | 60 days by default |
+| Passages left aside | units tagged `historique` (slavery) or `sensible`: readable, not offered |
+| Kitabs studied / already studied | second step of the flow; empty means the whole book |
+
+### Books: `halaqa-fiqh/1` YAML files
+
+A book is a folder of YAML files, one per kitab (`fiqh_library.py` documents
+the format). The integration ships three books in `data/fiqh/`:
+
+| Book | Units | Arabic text | Translations |
+|---|---|---|---|
+| `safina`: Safinat an-Naja | 26 | the institute's booklet (corrected edition) | FR, EN, ID by Claude (AI), drafts |
+| `abu_shuja`: Matn Abi Shuja' ('ibadat, inheritance, marriage) | 71 | al-Maktaba al-Shamela, book 11370 | FR, EN, ID by Claude (AI), drafts |
+| `hadramiyya`: al-Muqaddima al-Hadramiyya | 126 | al-Maktaba al-Shamela, book 6125 | FR, EN, ID by Claude (AI), drafts |
+
+The matn are in the public domain. Corrections made to the Arabic text are
+listed per unit (`notes_ar`); the translations are under CC BY-SA 4.0
+(`data/fiqh/LICENSE.md`). The ones marked « للتحقق » are to be checked
+against a printed copy. **Every translation is a draft (`validation: draft`)
+until a teacher checks it**: the card shows a warning for each unit whose
+Arabic text or translation is not `validated`.
+
+A folder placed in `<config>/halaqa/fiqh/<book id>/` is read at start-up: an
+institute booklet, or a checked version of a shipped book (same folder name).
+Unit ids must never change, since progress is keyed by them.
+
+### Entities (per fiqh device)
+
+| Entity | State |
+|---|---|
+| `sensor.fiqh_<name>_fasl_to_study` | title of today's unit (attributes `item`, `unit`, `kitab`, `next_new`) |
+| `sensor.fiqh_<name>_fiqh_reviews_due` | reviews due (attribute `units`) |
+| `sensor.fiqh_<name>_fasl_studied` | units studied (attributes `book`, `total`) |
+| `sensor.fiqh_<name>_fiqh_book_studied` | % of the plan |
+| `sensor.fiqh_<name>_next_fiqh_review` | date of the next review |
+| `binary_sensor.fiqh_<name>_today_s_fiqh_done` | on when today's unit and reviews are done |
+
+`halaqa.review` and `halaqa.remove_review` take `fiqh:` keys;
+`halaqa.mark_memorized` takes `fiqh_units` (unit ids or kitab ids). Without
+`item` nor `device_id`, `halaqa.review` grades the hifz, then the hadiths,
+then the fiqh, whichever the user follows first.
+
+### Fiqh card
+
+```yaml
+type: custom:halaqa-fiqh-card
+# all optional:
+learner: <fiqh subentry id>  # default: the logged-in user
+language: fr                 # default: the learner's language (fr, en, id, ar)
+font_size: 22
+hide_text: true              # reviews start hidden: recall from memory
+```
+
+Today's new unit and reviews, then the Arabic text with its translation,
+warnings (draft, tags), Quran references and corrections to the Arabic text.
+« Read a section » opens any unit, grouped by kitab.
+
 ## Tajweed colours
 
 Colours come from a **theme** (rule → colour, or no colour), chosen per
@@ -287,6 +354,8 @@ sources (checked by SHA-256):
 | Pages, juz, surah names | Tanzil metadata (Madani mushaf, King Fahd Complex) | CC BY 3.0 |
 | Arabic font | [Amiri Quran](https://github.com/aliftype/amiri) | SIL OFL 1.1 |
 | Hadiths (step 3) | [HadeethEnc.com](https://hadeethenc.com), downloaded at run time, never bundled | free use, no modification, source named |
+| Fiqh matn (step 4) | [al-Maktaba al-Shamela](https://shamela.ws) books 11370 (Abu Shuja') and 6125 (Hadramiyya); the institute's booklet (Safina) | public domain (authors died centuries ago) |
+| Fiqh translations (FR, EN, ID) | made by Claude (AI) in December 2026, drafts to be checked by a teacher | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (see `data/fiqh/LICENSE.md`); the code stays GPL-3.0 |
 
 The **text is never modified**: the card only wraps runs of it in coloured
 spans, and the Tanzil copyright block ships in the data file. The tajweed

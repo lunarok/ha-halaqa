@@ -1,0 +1,148 @@
+# Halaqa : livret de fiqh chafiite, format halaqa-fiqh/1
+# Safinat an-Naja, Salim ibn Sumayr al-Hadrami (m. 1270 H), d'après le livret de l'Institut
+format: halaqa-fiqh/1
+book:
+  id: safina
+  title: {ar: "سفينة النجا فيما يجب على العبد لمولاه", fr: "Safînat an-Najâ (Le Navire du salut)", en: "The Ship of Salvation (Safinat an-Naja)", id: "Safinatun Najah"}
+  author: {ar: "سالم بن عبد الله بن سمير الحضرمي", fr: "Sâlim ibn Sumayr al-Hadramî (m. 1270 H)"}
+kitab:
+  id: tahara
+  order: 2
+  title: {ar: "كتاب الطهارة", fr: "Livre de la pureté", en: "Book of purification", id: "Kitab Thaharah"}
+provenance:
+  text_ar:
+    source: "Livret de l'Institut, édition corrigée (encadrés « Le texte de la Safîna (matn) »), chapitres 2, 3, 4, 5, 6, 7, 8, 9, 10, 11"
+    license: public-domain
+    note: "Matn non vocalisé, repris du livret tel quel (ponctuation normalisée). Les passages abrégés dans le livret (« ... ») sont signalés dans notes_ar. Une unité = un chapitre du livret."
+  translations: {by: "Claude (IA), terminologie du livret de l'Institut", date: "2026-12-02", license: CC-BY-SA-4.0}
+units:
+  - id: safina.tahara.01
+    title: {ar: "علامات البلوغ", fr: "Les signes de la puberté", en: "Signs of puberty", id: "Tanda-tanda baligh"}
+    text_ar: |
+      فصل: علامات البلوغ ثلاث: تمام خمس عشرة سنة في الذكر والأنثى، والاحتلام في الذكر والأنثى لتسع سنين، والحيض في الأنثى لتسع سنين.
+    text:
+      fr: |
+        Section : les signes de la puberté sont trois : avoir quinze ans révolus, pour le garçon comme pour la fille ; l'émission séminale (ihtilâm), chez le garçon et chez la fille, à partir de neuf ans ; et les règles, chez la fille, à partir de neuf ans.
+      en: |
+        Section: the signs of puberty are three: completing fifteen years, for males and females; seminal emission, in males and females, from nine years; and menstruation, in females, from nine years.
+      id: |
+        Pasal: tanda-tanda baligh ada tiga: genap lima belas tahun bagi laki-laki dan perempuan, ihtilam (keluar mani) bagi laki-laki dan perempuan pada usia sembilan tahun, dan haid bagi perempuan pada usia sembilan tahun.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: safina.tahara.02
+    title: {ar: "الاستنجاء بالحجر", fr: "Se nettoyer avec des pierres", en: "Cleaning with stones", id: "Istinja dengan batu"}
+    text_ar: |
+      فصل: شروط إجزاء الحجر ثمانية: أن يكون بثلاثة أحجار، وأن ينقي المحل، وأن لا يجف النجس، ولا ينتقل، ولا يطرأ عليه آخر، ولا يجاوز صفحته وحشفته، ولا يصيبه ماء، وأن تكون الأحجار طاهرة.
+    text:
+      fr: |
+        Section : les conditions pour que la pierre suffise sont huit : qu'il y ait trois pierres ; qu'elle rende la zone propre ; que l'impureté n'ait pas séché ; qu'elle ne se soit pas déplacée ; qu'aucune autre ne s'y soit ajoutée ; qu'elle ne dépasse pas l'intérieur des fesses (safha) ni le gland (hashafa) ; qu'aucune eau ne l'ait touchée ; et que les pierres soient pures.
+      en: |
+        Section: the conditions for stones to suffice are eight: that there be three stones; that they clean the area; that the impurity has not dried; nor moved; that nothing else has come upon it; that it does not go beyond the inner buttocks (safha) or the glans (hashafa); that no water has touched it; and that the stones are pure.
+      id: |
+        Pasal: syarat sahnya istinja dengan batu ada delapan: dengan tiga batu, membersihkan tempat keluarnya, najisnya belum kering, tidak berpindah, tidak terkena najis lain, tidak melewati shafhah (bagian dalam pantat) dan hasyafah (kepala zakar), tidak terkena air, dan batunya suci.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: safina.tahara.03
+    title: {ar: "فروض الوضوء والنية", fr: "Les obligations du wudû' et l'intention", en: "The obligations of wudu' and the intention", id: "Fardhu wudhu dan niat"}
+    text_ar: |
+      فصل: فروض الوضوء ستة: الأول النية، الثاني غسل الوجه، الثالث غسل اليدين مع المرفقين، الرابع مسح شيء من الرأس، الخامس غسل الرجلين مع الكعبين، السادس الترتيب. فصل: النية قصد الشيء مقترنا بفعله، ومحلها القلب، والتلفظ بها سنة، ووقتها عند غسل أول جزء من الوجه، والترتيب أن لا يقدم عضوا على عضو.
+    text:
+      fr: |
+        Section : les obligations du wudû' sont six : la première, l'intention ; la deuxième, laver le visage ; la troisième, laver les mains et les avant-bras, coudes compris ; la quatrième, passer la main mouillée sur une partie de la tête ; la cinquième, laver les pieds, chevilles comprises ; la sixième, l'ordre. Section : l'intention est de viser une chose en même temps qu'on la fait ; son siège est le cœur ; la prononcer est une sunna ; son moment est le lavage de la première partie du visage. L'ordre consiste à ne pas faire passer un membre avant un autre.
+      en: |
+        Section: the obligations of wudu' are six: first, the intention; second, washing the face; third, washing the hands and arms including the elbows; fourth, wiping part of the head; fifth, washing the feet including the ankles; sixth, the order. Section: the intention is aiming at something together with doing it; its seat is the heart; pronouncing it is sunna; its time is when washing the first part of the face. The order is not putting one limb before another.
+      id: |
+        Pasal: fardhu wudhu ada enam: pertama niat, kedua membasuh wajah, ketiga membasuh kedua tangan beserta kedua siku, keempat mengusap sebagian kepala, kelima membasuh kedua kaki beserta kedua mata kaki, keenam tertib. Pasal: niat adalah menyengaja sesuatu bersamaan dengan mengerjakannya, tempatnya di hati, melafalkannya sunnah, dan waktunya ketika membasuh bagian pertama dari wajah. Tertib adalah tidak mendahulukan satu anggota atas anggota lain.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: safina.tahara.04
+    title: {ar: "الماء القليل والكثير", fr: "L'eau en petite et en grande quantité", en: "Little and much water", id: "Air sedikit dan air banyak"}
+    text_ar: |
+      فصل: الماء قليل وكثير: القليل ما دون القلتين، والكثير قلتان فأكثر. القليل يتنجس بوقوع النجاسة فيه وإن لم يتغير، والماء الكثير لا يتنجس إلا إذا تغير طعمه أو لونه أو ريحه.
+    text:
+      fr: |
+        Section : l'eau est en petite ou en grande quantité. La petite quantité est ce qui est en dessous de deux qulla ; la grande quantité, deux qulla ou plus. La petite quantité devient impure quand une impureté y tombe, même si elle ne change pas ; la grande quantité ne devient impure que si son goût, sa couleur ou son odeur change.
+      en: |
+        Section: water is either little or much. Little is less than two qullas; much is two qullas or more. Little water becomes impure when impurity falls into it, even if it does not change; much water only becomes impure if its taste, colour or smell changes.
+      id: |
+        Pasal: air itu sedikit dan banyak. Air sedikit adalah yang kurang dari dua qullah, dan air banyak adalah dua qullah atau lebih. Air sedikit menjadi najis karena kejatuhan najis walaupun tidak berubah, sedangkan air banyak tidak menjadi najis kecuali jika berubah rasa, warna, atau baunya.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: safina.tahara.05
+    title: {ar: "الغسل", fr: "Le grand lavage", en: "The full bath (ghusl)", id: "Mandi wajib"}
+    text_ar: |
+      فصل: موجبات الغسل ستة: إيلاج الحشفة في الفرج، وخروج المني، والحيض، والنفاس، والولادة، والموت. فصل: فروض الغسل اثنان: النية، وتعميم البدن بالماء.
+    text:
+      fr: |
+        Section : ce qui rend le grand lavage obligatoire est au nombre de six : l'introduction du gland dans le sexe (farj), la sortie du sperme, les règles, les lochies, l'accouchement et la mort. Section : les obligations du grand lavage sont deux : l'intention, et faire parvenir l'eau sur tout le corps.
+      en: |
+        Section: what makes the full bath obligatory is six: insertion of the glans into the private part (farj), emission of semen, menstruation, postnatal bleeding, childbirth and death. Section: the obligations of the full bath are two: the intention, and covering the whole body with water.
+      id: |
+        Pasal: yang mewajibkan mandi ada enam: masuknya hasyafah ke dalam farji, keluarnya mani, haid, nifas, melahirkan, dan mati. Pasal: fardhu mandi ada dua: niat dan meratakan air ke seluruh badan.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: safina.tahara.06
+    title: {ar: "شروط الوضوء وسننه", fr: "Les conditions du wudû' et ses sunnas", en: "The conditions of wudu' and its sunnas", id: "Syarat wudhu dan sunnahnya"}
+    text_ar: |
+      فصل: شروط الوضوء عشرة: الإسلام، والتمييز، والنقاء عن الحيض والنفاس، وعما يمنع وصول الماء إلى البشرة، وأن لا يكون على العضو ما يغير الماء، والعلم بفرضيته، وأن لا يعتقد فرضا من فروضه سنة، والماء الطهور، ودخول الوقت، والموالاة لدائم الحدث. فصل: الاستعانات أربع خصال: مباحة، وخلاف الأولى، ومكروهة، وواجبة. فالمباحة هي تقريب الماء، وخلاف الأولى هي صب الماء على نحو المتوضئ، والمكروهة هي لمن يغسل أعضاءه، والواجبة هي للمريض عند العجز.
+    text:
+      fr: |
+        Section : les conditions du wudû' sont dix : l'islam ; le discernement (tamyîz) ; être libre des règles et des lochies, et de ce qui empêche l'eau d'atteindre la peau ; qu'il n'y ait pas sur le membre ce qui altère l'eau ; savoir qu'il est obligatoire ; ne pas croire qu'une de ses obligations est une sunna ; l'eau purifiante ; l'entrée de l'heure, et la continuité (muwâlât), pour celui dont l'état d'impureté est permanent. Section : le recours à l'aide (pour le wudû') se présente de quatre manières : permis, contraire au mieux, déconseillé et obligatoire. Il est permis quand il s'agit d'approcher l'eau ; contraire au mieux quand il s'agit de verser l'eau sur la personne qui fait ses ablutions ; déconseillé quand il s'agit de quelqu'un qui lui lave ses membres ; et obligatoire pour le malade quand il en est incapable.
+      en: |
+        Section: the conditions of wudu' are ten: Islam; discernment (tamyiz); being free of menstruation and postnatal bleeding, and of whatever prevents water from reaching the skin; that there be nothing on the limb that alters the water; knowing that it is obligatory; not believing one of its obligations to be sunna; purifying water; the entry of the time, and continuity (muwalat), for one in a permanent state of ritual impurity. Section: seeking help (with wudu') is of four kinds: permissible, contrary to what is better, disliked and obligatory. Permissible is bringing the water near; contrary to what is better is pouring the water on the one doing wudu'; disliked is from someone who washes his limbs; and obligatory is for the sick person when unable.
+      id: |
+        Pasal: syarat wudhu ada sepuluh: Islam, tamyiz, bersih dari haid dan nifas serta dari apa yang mencegah sampainya air ke kulit, tidak ada pada anggota wudhu sesuatu yang mengubah air, mengetahui kefardhuannya, tidak meyakini salah satu fardhunya sebagai sunnah, air yang suci menyucikan, masuk waktu, dan muwalah, bagi orang yang hadatsnya terus-menerus. Pasal: meminta bantuan (dalam wudhu) ada empat macam: mubah, khilaful aula, makruh, dan wajib. Yang mubah adalah mendekatkan air, yang khilaful aula adalah menuangkan air kepada orang yang berwudhu, yang makruh adalah kepada orang yang membasuh anggota-anggotanya, dan yang wajib adalah bagi orang sakit ketika tidak mampu.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: safina.tahara.07
+    title: {ar: "نواقض الوضوء وما يحرم", fr: "Ce qui annule le wudû' et ce qui est alors interdit", en: "What breaks wudu' and what is then forbidden", id: "Pembatal wudhu dan hal-hal yang diharamkan"}
+    text_ar: |
+      فصل: نواقض الوضوء أربعة أشياء: الأول الخارج من أحد السبيلين من قبل أو دبر ريح أو غيره إلا المني، الثاني زوال العقل بنوم أو غيره إلا نوم قاعد ممكن مقعده من الأرض، الثالث التقاء بشرتي رجل وامرأة كبيرين أجنبيين من غير حائل، الرابع مس قبل الآدمي أو حلقة دبره ببطن الراحة أو بطون الأصابع. فصل: من انتقض وضوؤه حرم عليه أربعة أشياء: الصلاة، والطواف، ومس المصحف، وحمله. ويحرم على الجنب ستة أشياء: الصلاة، والطواف، ومس المصحف، وحمله، واللبث في المسجد، وقراءة القرآن بقصد القرآن. ويحرم بالحيض عشرة أشياء: الصلاة، والطواف، ومس المصحف، وحمله، واللبث في المسجد، وقراءة القرآن، والصوم، والطلاق، والمرور في المسجد إن خافت تلويثه، والاستمتاع بما بين السرة والركبة.
+    text:
+      fr: |
+        Section : ce qui annule le wudû' est quatre choses : la première, ce qui sort de l'une des deux voies, avant ou arrière, vent ou autre, sauf le sperme ; la deuxième, la perte de la raison, par le sommeil ou autre, sauf le sommeil de celui qui est assis, le siège bien posé au sol ; la troisième, le contact de la peau d'un homme et d'une femme adultes, étrangers l'un à l'autre, sans écran ; la quatrième, toucher le sexe d'un être humain, ou l'orifice de son anus, avec l'intérieur de la paume ou l'intérieur des doigts. Section : à celui dont le wudû' est annulé, quatre choses sont interdites : la prière, le tawâf, toucher le mushaf et le porter. À celui qui est en état de janâba, six choses sont interdites : la prière, le tawâf, toucher le mushaf, le porter, rester dans la mosquée, et réciter le Coran avec l'intention de réciter le Coran. Les règles interdisent dix choses : la prière, le tawâf, toucher le mushaf, le porter, rester dans la mosquée, réciter le Coran, le jeûne, le divorce, traverser la mosquée si elle craint de la salir, et la jouissance de ce qui est entre le nombril et le genou.
+      en: |
+        Section: what breaks wudu' is four things: first, whatever comes out of either passage, front or back, wind or other, except semen; second, loss of reason through sleep or otherwise, except the sleep of one sitting with his seat firmly on the ground; third, the meeting of the skin of an adult man and woman who are non-mahram, without a barrier; fourth, touching the private part of a human being, or the ring of his anus, with the inner palm or the inner fingers. Section: whoever's wudu' is broken is forbidden four things: prayer, tawaf, touching the mushaf and carrying it. One in a state of janaba is forbidden six things: prayer, tawaf, touching the mushaf, carrying it, staying in the mosque, and reciting the Qur'an with the intention of Qur'an. Menstruation forbids ten things: prayer, tawaf, touching the mushaf, carrying it, staying in the mosque, reciting the Qur'an, fasting, divorce, passing through the mosque if she fears soiling it, and enjoyment of what is between the navel and the knee.
+      id: |
+        Pasal: pembatal wudhu ada empat perkara: pertama, sesuatu yang keluar dari salah satu dua jalan, qubul atau dubur, berupa angin atau lainnya, kecuali mani; kedua, hilang akal karena tidur atau lainnya, kecuali tidurnya orang yang duduk dengan menetapkan pantatnya di tanah; ketiga, bersentuhan kulit laki-laki dan perempuan dewasa yang bukan mahram tanpa penghalang; keempat, menyentuh qubul manusia atau lingkaran duburnya dengan telapak tangan bagian dalam atau perut jari-jari. Pasal: orang yang batal wudhunya diharamkan empat perkara: shalat, thawaf, menyentuh mushaf, dan membawanya. Orang junub diharamkan enam perkara: shalat, thawaf, menyentuh mushaf, membawanya, berdiam di masjid, dan membaca Al-Qur'an dengan maksud Al-Qur'an. Haid mengharamkan sepuluh perkara: shalat, thawaf, menyentuh mushaf, membawanya, berdiam di masjid, membaca Al-Qur'an, puasa, talak, melewati masjid jika khawatir mengotorinya, dan bersenang-senang dengan apa yang ada di antara pusar dan lutut.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: safina.tahara.08
+    title: {ar: "التيمم", fr: "La purification sèche", en: "Dry purification (tayammum)", id: "Tayamum"}
+    text_ar: |
+      فصل: أسباب التيمم ثلاثة: فقد الماء، والمرض، والاحتياج إليه لعطش حيوان محترم. وغير المحترم ستة: تارك الصلاة، والزاني المحصن، والمرتد، والكافر الحربي، والكلب العقور، والخنزير. فصل: شروط التيمم عشرة: أن يكون بتراب، وأن يكون التراب طاهرا، وأن لا يكون مستعملا، وأن لا يخالطه دقيق ونحوه، وأن يقصده، وأن يمسح وجهه ويديه بضربتين، وأن يزيل النجاسة أولا، وأن يجتهد في القبلة قبله، وأن يكون التيمم بعد دخول الوقت، وأن يتيمم لكل فرض. فصل: فروض التيمم خمسة: الأول نقل التراب، الثاني النية، الثالث مسح الوجه، الرابع مسح اليدين إلى المرفقين، الخامس الترتيب بين المسحتين. فصل: مبطلات التيمم ثلاثة: ما أبطل الوضوء، والردة، وتوهم الماء إن تيمم لفقده.
+    tags: [sensible]
+    text:
+      fr: |
+        Section : les causes du tayammum sont trois : l'absence d'eau, la maladie, et le besoin de l'eau pour la soif d'un animal respecté (muhtaram). Ceux qui ne sont pas respectés sont six : celui qui abandonne la prière, l'auteur de zinâ marié (muhsan), l'apostat, le mécréant en guerre (harbî), le chien agressif et le porc. Section : les conditions du tayammum sont dix : qu'il se fasse avec de la terre ; que la terre soit pure ; qu'elle n'ait pas déjà servi ; qu'elle ne soit pas mêlée de farine ou autre ; qu'on la vise (pour le tayammum) ; qu'on essuie le visage et les mains en deux frappes ; qu'on enlève d'abord l'impureté ; qu'on cherche la direction de la qibla avant ; que le tayammum soit fait après l'entrée de l'heure ; et qu'on fasse un tayammum pour chaque prière obligatoire. Section : les obligations du tayammum sont cinq : la première, transporter la terre ; la deuxième, l'intention ; la troisième, essuyer le visage ; la quatrième, essuyer les mains jusqu'aux coudes ; la cinquième, l'ordre entre les deux essuyages. Section : ce qui annule le tayammum est au nombre de trois : ce qui annule le wudû', l'apostasie, et le fait de croire qu'il y a de l'eau, si l'on a fait le tayammum faute d'eau.
+      en: |
+        Section: the causes of tayammum are three: lack of water, illness, and needing the water for the thirst of a respected (muhtaram) animal. Those not respected are six: one who abandons prayer, the married adulterer (muhsan), the apostate, the belligerent disbeliever (harbi), the vicious dog and the pig. Section: the conditions of tayammum are ten: that it be with earth; that the earth be pure; that it not be already used; that it not be mixed with flour or the like; that one intends (to use) it; that one wipes the face and hands with two strikes; that one first removes impurity; that one seeks the direction of the qibla before it; that the tayammum be after the entry of the time; and that one does tayammum for each obligatory prayer. Section: the obligations of tayammum are five: first, transferring the earth; second, the intention; third, wiping the face; fourth, wiping the hands up to the elbows; fifth, the order between the two wipings. Section: what invalidates tayammum is three: whatever invalidates wudu', apostasy, and imagining there is water, if one did tayammum for lack of it.
+      id: |
+        Pasal: sebab-sebab tayamum ada tiga: tidak ada air, sakit, dan membutuhkan air untuk (menghilangkan) haus hewan yang muhtaram. Yang tidak muhtaram ada enam: orang yang meninggalkan shalat, pezina muhshan, orang murtad, kafir harbi, anjing galak, dan babi. Pasal: syarat tayamum ada sepuluh: dengan debu, debunya suci, tidak musta'mal, tidak tercampur tepung dan semisalnya, menyengaja debu itu, mengusap wajah dan kedua tangan dengan dua kali tepukan, menghilangkan najis terlebih dahulu, berijtihad tentang arah kiblat sebelumnya, tayamum dilakukan setelah masuk waktu, dan bertayamum untuk setiap shalat fardhu. Pasal: fardhu tayamum ada lima: pertama memindahkan debu, kedua niat, ketiga mengusap wajah, keempat mengusap kedua tangan sampai kedua siku, kelima tertib antara dua usapan. Pasal: pembatal tayamum ada tiga: apa yang membatalkan wudhu, murtad, dan menyangka adanya air jika ia bertayamum karena tidak ada air.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: safina.tahara.09
+    title: {ar: "النجاسات", fr: "Les impuretés", en: "Impurities", id: "Najis"}
+    text_ar: |
+      فصل: الذي يطهر من النجاسات ثلاثة: الخمر إذا تخللت بنفسها، وجلد الميتة إذا دبغ، وما صار حيوانا. فصل: النجاسات ثلاث: مغلظة، ومخففة، ومتوسطة. المغلظة نجاسة الكلب والخنزير وفرع أحدهما، والمخففة بول الصبي الذي لم يطعم غير اللبن ولم يبلغ الحولين، والمتوسطة سائر النجاسات. فصل: المغلظة تطهر بسبع غسلات بعد إزالة عينها إحداهن بتراب، والمخففة تطهر برش الماء عليها مع الغلبة وإزالة عينها، والمتوسطة تنقسم إلى قسمين: عينية وحكمية، العينية التي لها لون وريح وطعم، فلا بد من إزالة لونها وريحها وطعمها، والحكمية التي لا لون ولا ريح ولا طعم لها، يكفيك جري الماء عليها.
+    text:
+      fr: |
+        Section : parmi les impuretés, trois deviennent pures : le vin quand il devient vinaigre de lui-même, la peau d'une bête morte quand elle est tannée, et ce qui devient un animal. Section : les impuretés sont trois : lourde (mughallaza), légère (mukhaffafa) et moyenne (mutawassita). La lourde est l'impureté du chien, du porc et de ce qui est issu de l'un d'eux ; la légère est l'urine du petit garçon qui n'a rien mangé d'autre que du lait et n'a pas atteint deux ans ; la moyenne, toutes les autres impuretés. Section : la lourde est purifiée par sept lavages, après en avoir ôté la substance, dont un avec de la terre ; la légère est purifiée en l'aspergeant d'eau qui la recouvre, en en ôtant la substance ; la moyenne se divise en deux : 'ayniyya (perceptible) et hukmiyya (non perceptible). La perceptible est celle qui a une couleur, une odeur et un goût : il faut en enlever la couleur, l'odeur et le goût. La non perceptible est celle qui n'a ni couleur, ni odeur, ni goût : il te suffit de faire couler l'eau dessus.
+      en: |
+        Section: three impurities become pure: wine when it turns into vinegar by itself, the skin of a carcass when tanned, and what becomes an animal. Section: impurities are three: heavy (mughallaza), light (mukhaffafa) and medium (mutawassita). Heavy is the impurity of the dog, the pig and what is born of either; light is the urine of a boy who has eaten nothing but milk and has not reached two years; medium is all other impurities. Section: heavy impurity is purified by seven washings after removing its substance, one of them with earth; light impurity is purified by sprinkling water over it so that it covers it, with removal of its substance; medium impurity divides into two: 'ayniyya (perceptible) and hukmiyya (non-perceptible). The perceptible is that which has colour, smell and taste: its colour, smell and taste must be removed. The non-perceptible is that which has no colour, smell or taste: it is enough for you to run water over it.
+      id: |
+        Pasal: najis yang dapat menjadi suci ada tiga: khamar apabila menjadi cuka dengan sendirinya, kulit bangkai apabila disamak, dan sesuatu yang menjadi hewan. Pasal: najis ada tiga: mughallazhah, mukhaffafah, dan mutawassithah. Mughallazhah adalah najis anjing, babi, dan keturunan salah satunya; mukhaffafah adalah air kencing anak laki-laki yang belum makan selain susu dan belum mencapai dua tahun; dan mutawassithah adalah najis-najis lainnya. Pasal: najis mughallazhah disucikan dengan tujuh kali basuhan setelah menghilangkan zatnya, salah satunya dengan debu; najis mukhaffafah disucikan dengan memercikkan air padanya hingga merata serta menghilangkan zatnya; dan najis mutawassithah terbagi dua: 'ainiyyah dan hukmiyyah. 'Ainiyyah adalah yang memiliki warna, bau, dan rasa, maka harus dihilangkan warna, bau, dan rasanya. Hukmiyyah adalah yang tidak memiliki warna, bau, dan rasa, cukup bagimu mengalirkan air padanya.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
+
+  - id: safina.tahara.10
+    title: {ar: "الحيض والنفاس", fr: "Les règles et les lochies", en: "Menstruation and postnatal bleeding", id: "Haid dan nifas"}
+    text_ar: |
+      فصل: أقل الحيض يوم وليلة، وغالبه ست أو سبع، وأكثره خمسة عشر يوما بلياليها. أقل الطهر بين الحيضتين خمسة عشر يوما، وغالبه أربعة وعشرون يوما أو ثلاثة وعشرون يوما، ولا حد لأكثره. أقل النفاس مجة، وغالبه أربعون يوما، وأكثره ستون يوما.
+    text:
+      fr: |
+        Section : la durée minimale des règles est un jour et une nuit ; leur durée habituelle, six ou sept jours ; leur durée maximale, quinze jours avec leurs nuits. La durée minimale de pureté entre deux règles est de quinze jours ; sa durée habituelle, vingt-quatre ou vingt-trois jours ; et sa durée maximale n'a pas de limite. Le minimum des lochies est un écoulement d'un instant (majja) ; leur durée habituelle, quarante jours ; leur durée maximale, soixante jours.
+      en: |
+        Section: the minimum of menstruation is a day and a night; its usual length six or seven days; its maximum fifteen days with their nights. The minimum purity between two menstruations is fifteen days; its usual length twenty-four or twenty-three days; and its maximum has no limit. The minimum of postnatal bleeding is a single spurt (majja); its usual length forty days; its maximum sixty days.
+      id: |
+        Pasal: paling sedikit haid adalah sehari semalam, umumnya enam atau tujuh hari, dan paling lama lima belas hari beserta malamnya. Paling sedikit masa suci di antara dua haid adalah lima belas hari, umumnya dua puluh empat atau dua puluh tiga hari, dan tidak ada batas untuk paling lamanya. Paling sedikit nifas adalah sekali keluar (majjah), umumnya empat puluh hari, dan paling lama enam puluh hari.
+    validation: {ar: draft, fr: draft, en: draft, id: draft}
