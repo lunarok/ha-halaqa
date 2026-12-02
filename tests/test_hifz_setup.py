@@ -87,6 +87,27 @@ async def test_hifz_websocket(
     assert learner["memorized_surahs"] == [112, 113, 114]
     assert res["result"]["surahs"]["111"]["ayahs"] == 5
 
+    # Playing in the browser: the learner's reciter and repetitions
+    await client.send_json_auto_id({"type": "halaqa/hifz/playlist", "key": "quran:surah:111"})
+    res = await client.receive_json()
+    assert res["success"]
+    urls = res["result"]["urls"]
+    assert len(urls) == 3 * 6  # basmala + 5 verses, 3 times
+    assert urls[:2] == [
+        "https://everyayah.com/data/Husary_128kbps/001001.mp3",
+        "https://everyayah.com/data/Husary_128kbps/111001.mp3",
+    ]
+    await client.send_json_auto_id(
+        {"type": "halaqa/hifz/playlist", "key": "quran:range:2:255-2:256", "repeat": 2, "mode": "verse"}
+    )
+    res = await client.receive_json()
+    assert [u[-10:] for u in res["result"]["urls"]] == [
+        "002255.mp3", "002255.mp3", "002256.mp3", "002256.mp3"
+    ]
+    await client.send_json_auto_id({"type": "halaqa/hifz/playlist", "key": "quran:surah:999"})
+    res = await client.receive_json()
+    assert res["error"]["code"] == "unknown_item"
+
     await client.send_json_auto_id({"type": "halaqa/hifz/passage", "key": "quran:range:2:255-2:257"})
     res = await client.receive_json()
     assert res["success"]

@@ -4,6 +4,8 @@ const STRINGS = {
   en: {
     listen: "Listen",
     stop: "Stop",
+    listen_browser: "Listen here",
+    audio_error: "The audio could not be played in this browser.",
     audio_credit: "Audio: EveryAyah.com, verse by verse.",
     media_player: "Speaker for « Listen » (default: the hifz speaker)",
     description: "Memorize the Quran: today's new passages and spaced reviews.",
@@ -45,6 +47,8 @@ const STRINGS = {
   fr: {
     listen: "Écouter",
     stop: "Arrêter",
+    listen_browser: "Écouter ici",
+    audio_error: "L'audio n'a pas pu être lu dans ce navigateur.",
     audio_credit: "Audio : EveryAyah.com, verset par verset.",
     media_player: "Enceinte pour « Écouter » (par défaut : celle du hifz)",
     description: "Mémoriser le Coran : les nouveaux passages du jour et les révisions espacées.",
@@ -86,6 +90,8 @@ const STRINGS = {
   id: {
     listen: "Dengarkan",
     stop: "Hentikan",
+    listen_browser: "Dengarkan di sini",
+    audio_error: "Audio tidak dapat diputar di peramban ini.",
     audio_credit: "Audio: EveryAyah.com, per ayat.",
     media_player: "Speaker untuk « Dengarkan » (bawaan: speaker hifz)",
     description: "Menghafal Al-Qur'an: bagian baru hari ini dan murajaah berjarak.",
@@ -127,6 +133,8 @@ const STRINGS = {
   ar: {
     listen: "استماع",
     stop: "إيقاف",
+    listen_browser: "استماع هنا",
+    audio_error: "تعذّر تشغيل الصوت في هذا المتصفح.",
     audio_credit: "الصوت: EveryAyah.com، آية بآية.",
     media_player: "مكبّر الصوت لزر « استماع » (افتراضيًا: مكبّر صوت الحفظ)",
     description: "حفظ القرآن: مقاطع اليوم الجديدة والمراجعة المتباعدة.",

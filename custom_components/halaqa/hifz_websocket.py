@@ -12,6 +12,7 @@ from homeassistant.exceptions import HomeAssistantError
 from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers import entity_registry as er
 
+from .audio import MODES, RECITERS
 from .const import CONF_MEDIA_PLAYER, DOMAIN
 from .hifz import Passage
 from .hifz_coordinator import HifzCoordinator, HifzLearner
@@ -27,6 +28,7 @@ def async_setup_hifz_websocket(hass: HomeAssistant) -> None:
     websocket_api.async_register_command(hass, ws_hifz_status)
     websocket_api.async_register_command(hass, ws_hifz_passage)
     websocket_api.async_register_command(hass, ws_hifz_review)
+    websocket_api.async_register_command(hass, ws_hifz_playlist)
 
 
 def _coordinator(hass: HomeAssistant) -> HifzCoordinator | None:
@@ -212,3 +214,42 @@ async def ws_hifz_review(
     connection.send_result(
         msg["id"], {"learner": _learner_payload(hass, coordinator.data[learner.subentry_id])}
     )
+
+
+@websocket_api.websocket_command(
+    {
+        vol.Required("type"): "halaqa/hifz/playlist",
+        vol.Required("key"): str,
+        vol.Optional("subentry_id"): str,
+        vol.Optional("reciter"): vol.In(list(RECITERS)),
+        vol.Optional("repeat"): vol.All(vol.Coerce(int), vol.Range(min=1, max=50)),
+        vol.Optional("mode"): vol.In(MODES),
+    }
+)
+@websocket_api.async_response
+async def ws_hifz_playlist(
+    hass: HomeAssistant, connection: websocket_api.ActiveConnection, msg: dict
+) -> None:
+    """Return the verse URLs of a passage, to play it in the browser.
+
+    Same order, reciter and repetitions as the looped playing on a speaker
+    (by default the learner's settings). The browser fetches the files from
+    EveryAyah itself.
+    """
+    coordinator = _coordinator(hass)
+    if coordinator is None:
+        connection.send_error(msg["id"], "not_loaded", "Halaqa is not set up")
+        return
+    learner = _find(coordinator, msg.get("subentry_id"), connection.user.id)
+    try:
+        key, urls = await coordinator.async_playlist(
+            learner.subentry_id if learner else None,
+            msg["key"],
+            msg.get("reciter"),
+            msg.get("repeat"),
+            msg.get("mode"),
+        )
+    except ValueError as err:
+        connection.send_error(msg["id"], str(err), "Cannot play this passage")
+        return
+    connection.send_result(msg["id"], {"key": key, "urls": urls})
