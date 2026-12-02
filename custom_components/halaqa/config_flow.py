@@ -42,6 +42,7 @@ from .const import (
     CONF_KNOWN_KITABS,
     CONF_DAYS,
     CONF_DAYS_PER_HADITH,
+    CONF_COLLECTION,
     CONF_KNOWN_HADITHS,
     CONF_LANGUAGE,
     CONF_DIRECTION,
@@ -98,10 +99,12 @@ from .fiqh import expand, unit_key
 from .hadith import (
     DEFAULT_DAYS_PER_HADITH,
     DEFAULT_MAX_INTERVAL as DEFAULT_HADITH_MAX_INTERVAL,
-    HADITH_COUNT,
     hadith_key,
 )
+from .hadith_coordinator import hadith_title
 from .hadith_library import (
+    COLLECTIONS,
+    DEFAULT_COLLECTION,
     DEFAULT_LANGUAGE,
     LANGUAGES as HADITH_LANGUAGES,
     CollectionIndex,
@@ -302,6 +305,23 @@ def _hifz_data(user_input: dict[str, Any]) -> dict[str, Any]:
     )
 
 
+def _collection_options(language: str) -> list[SelectOptionDict]:
+    """Return the hadith collections, « Ibn Rajab's eight additions (8) »."""
+    options = []
+    for collection in COLLECTIONS:
+        try:
+            index = CollectionIndex.load_collection(collection)
+        except FileNotFoundError:
+            continue
+        options.append(
+            SelectOptionDict(
+                value=collection,
+                label=f"{index.name(language)} ({len(index.numbers)})",
+            )
+        )
+    return options
+
+
 def _hadith_schema(defaults: dict[str, Any]) -> dict:
     return {
         vol.Required(
@@ -334,6 +354,11 @@ def _hadith_data(user_input: dict[str, Any]) -> dict[str, Any]:
         CONF_DAYS_PER_HADITH: int(user_input[CONF_DAYS_PER_HADITH]),
         CONF_MAX_INTERVAL: int(user_input[CONF_MAX_INTERVAL]),
     }
+
+
+def _hadith_collection(data: dict[str, Any]) -> str:
+    """Return the collection of a hadith subentry (An-Nawawi's for older ones)."""
+    return data.get(CONF_COLLECTION, DEFAULT_COLLECTION)
 
 
 def _fiqh_schema(defaults: dict[str, Any], books: list[SelectOptionDict]) -> dict:
@@ -412,16 +437,18 @@ def _ui_language(hass) -> str:
 
 
 def _hadith_options(
-    language: str, exclude: set[int] | frozenset[int] = frozenset()
+    language: str,
+    exclude: set[int] | frozenset[int] = frozenset(),
+    collection: str = DEFAULT_COLLECTION,
 ) -> list[SelectOptionDict]:
-    """Return the 42 hadiths, « 1. Actions are judged by intentions »."""
-    index = CollectionIndex.load()
+    """Return a collection's hadiths, « 1. Actions are judged by intentions »."""
+    index = CollectionIndex.load_collection(collection)
     return [
         SelectOptionDict(
             value=str(n),
             label=f"{n}. {title}" if (title := index.short_title(n, language)) else str(n),
         )
-        for n in range(1, HADITH_COUNT + 1)
+        for n in index.numbers
         if n not in exclude
     ]
 
@@ -441,6 +468,16 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
     """Add or change a module (khatm...) for a Home Assistant user."""
 
     _fiqh: dict[str, Any]
+    _hadith: dict[str, Any]
+
+    async def _all_user_options(self) -> list[SelectOptionDict]:
+        """Return every user that can follow a module."""
+        users = await self.hass.auth.async_get_users()
+        return [
+            SelectOptionDict(value=user.id, label=user.name or user.id)
+            for user in users
+            if not user.system_generated and user.is_active
+        ]
 
     async def _user_options(self, module: str) -> list[SelectOptionDict]:
         """Return the users that do not follow this module yet."""
@@ -559,39 +596,112 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
     async def async_step_hadith(
         self, user_input: dict[str, Any] | None = None
     ) -> SubentryFlowResult:
-        """Add the forty hadiths of An-Nawawi for a user."""
-        options = await self._user_options(MODULE_HADITH)
+        """Add a hadith collection for a user: the collection, language and pace.
+
+        A user can follow several collections, each with its own device.
+        """
+        language = _ui_language(self.hass)
+        collections = await self.hass.async_add_executor_job(
+            _collection_options, language
+        )
+        taken = self._hadith_taken()
+        options = await self._all_user_options()
+        options = [
+            o
+            for o in options
+            if any((o["value"], c["value"]) not in taken for c in collections)
+        ]
         if not options:
             return self.async_abort(reason="no_user_available_hadith")
 
+        errors: dict[str, str] = {}
         if user_input is not None:
             user_id = user_input[CONF_USER_ID]
-            label = next(o["label"] for o in options if o["value"] == user_id)
-            return self.async_create_entry(
-                title=subentry_title(MODULE_HADITH, label),
-                data={
-                    CONF_MODULE: MODULE_HADITH,
+            collection = user_input[CONF_COLLECTION]
+            if (user_id, collection) in taken:
+                errors[CONF_COLLECTION] = "collection_taken"
+            else:
+                label = next(o["label"] for o in options if o["value"] == user_id)
+                self._hadith = {
+                    "title": hadith_title(label, collection),
                     CONF_USER_ID: user_id,
+                    CONF_COLLECTION: collection,
                     **_hadith_data(user_input),
-                    CONF_KNOWN_HADITHS: [
-                        int(n) for n in user_input.get(CONF_KNOWN_HADITHS, [])
-                    ],
-                },
-                unique_id=f"{MODULE_HADITH}:{user_id}",
-            )
+                }
+                return await self.async_step_hadith_known()
 
         schema = vol.Schema(
             {
                 vol.Required(CONF_USER_ID): SelectSelector(
                     SelectSelectorConfig(options=options)
                 ),
-                **_hadith_schema({}),
-                **_known_field(
-                    CONF_KNOWN_HADITHS, _hadith_options(_ui_language(self.hass))
+                vol.Required(
+                    CONF_COLLECTION, default=DEFAULT_COLLECTION
+                ): SelectSelector(
+                    SelectSelectorConfig(
+                        options=collections, mode=SelectSelectorMode.LIST
+                    )
                 ),
+                **_hadith_schema({}),
             }
         )
-        return self.async_show_form(step_id="hadith", data_schema=schema)
+        return self.async_show_form(
+            step_id="hadith",
+            data_schema=self.add_suggested_values_to_schema(schema, user_input or {}),
+            errors=errors,
+        )
+
+    async def async_step_hadith_known(
+        self, user_input: dict[str, Any] | None = None
+    ) -> SubentryFlowResult:
+        """Choose the hadiths of the collection the user already knows."""
+        data = dict(self._hadith)
+        collection = data[CONF_COLLECTION]
+        if user_input is not None:
+            title = data.pop("title")
+            user_id = data[CONF_USER_ID]
+            return self.async_create_entry(
+                title=title,
+                data={
+                    CONF_MODULE: MODULE_HADITH,
+                    **data,
+                    CONF_KNOWN_HADITHS: [
+                        int(n) for n in user_input.get(CONF_KNOWN_HADITHS, [])
+                    ],
+                },
+                # An-Nawawi's keeps the unique id it had before collections
+                unique_id=f"{MODULE_HADITH}:{user_id}"
+                if collection == DEFAULT_COLLECTION
+                else f"{MODULE_HADITH}:{collection}:{user_id}",
+            )
+        options = await self.hass.async_add_executor_job(
+            _hadith_options, _ui_language(self.hass), frozenset(), collection
+        )
+        return self.async_show_form(
+            step_id="hadith_known",
+            data_schema=vol.Schema(_known_field(CONF_KNOWN_HADITHS, options)),
+            description_placeholders={
+                "collection": next(
+                    (
+                        o["label"]
+                        for o in await self.hass.async_add_executor_job(
+                            _collection_options, _ui_language(self.hass)
+                        )
+                        if o["value"] == collection
+                    ),
+                    collection,
+                )
+            },
+        )
+
+    def _hadith_taken(self) -> set[tuple[str, str]]:
+        """Return the (user, collection) pairs that already have a subentry."""
+        return {
+            (sub.data[CONF_USER_ID], _hadith_collection(sub.data))
+            for sub in self._get_entry().subentries.values()
+            if sub.subentry_type == SUBENTRY_LEARNER
+            and subentry_module(sub.data) == MODULE_HADITH
+        }
 
     async def _book_options(self) -> list[SelectOptionDict]:
         """Return the fiqh books that can be read, bundled then the institute's."""
@@ -845,6 +955,7 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
         Those already in the reviews are not offered again.
         """
         subentry = self._get_reconfigure_subentry()
+        collection = _hadith_collection(subentry.data)
         if user_input is not None:
             known = [int(n) for n in user_input.get(CONF_KNOWN_HADITHS, [])]
             return self.async_update_and_abort(
@@ -853,12 +964,20 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
                 data={
                     CONF_MODULE: MODULE_HADITH,
                     CONF_USER_ID: subentry.data[CONF_USER_ID],
+                    CONF_COLLECTION: collection,
                     **_hadith_data(user_input),
                     **({CONF_KNOWN_HADITHS: known} if known else {}),
                 },
             )
         items = self._learner_items(subentry.data[CONF_USER_ID])
-        known = {n for n in range(1, HADITH_COUNT + 1) if hadith_key(n) in items}
+        options = await self.hass.async_add_executor_job(
+            _hadith_options, _ui_language(self.hass), frozenset(), collection
+        )
+        known = {
+            int(o["value"])
+            for o in options
+            if hadith_key(int(o["value"]), collection) in items
+        }
         return self.async_show_form(
             step_id="reconfigure_hadith",
             data_schema=vol.Schema(
@@ -866,7 +985,7 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
                     **_hadith_schema(dict(subentry.data)),
                     **_known_field(
                         CONF_KNOWN_HADITHS,
-                        _hadith_options(_ui_language(self.hass), known),
+                        [o for o in options if int(o["value"]) not in known],
                     ),
                 }
             ),

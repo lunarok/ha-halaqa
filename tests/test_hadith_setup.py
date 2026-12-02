@@ -272,3 +272,163 @@ async def test_hadith_reconfigure_adds_known_hadiths(
     sub = hadith_entry.subentries[sub.subentry_id]
     assert "known_hadiths" not in sub.data
     assert hass.states.get(learned).state == "4"
+
+
+def _mock_collection(
+    aioclient_mock: AiohttpClientMocker,
+    collection: str,
+    language: str,
+    missing: frozenset[int] = frozenset(),
+) -> None:
+    """Mock a collection's hadiths; those in ``missing`` are not translated."""
+    index = CollectionIndex.load_collection(collection)
+    for number, hadeeth_id in index.ids.items():
+        url = f"{API}/hadeeths/one/?language={language}&id={hadeeth_id}"
+        if number in missing:
+            aioclient_mock.get(url, status=404)
+            continue
+        aioclient_mock.get(
+            url,
+            json={
+                "id": str(hadeeth_id),
+                "title": f"{language} {number}",
+                "hadeeth": f"{language} text {number}",
+                "hadeeth_ar": f"نص {number}",
+            },
+        )
+
+
+@pytest.mark.freeze_time("2026-12-01 10:00:00+00:00")
+async def test_several_collections(
+    hass: HomeAssistant,
+    hass_admin_user,
+    hass_ws_client,
+    aioclient_mock: AiohttpClientMocker,
+    hass_storage,
+) -> None:
+    """A user follows two collections, each with its own device and numbers."""
+    entry = MockConfigEntry(
+        domain=DOMAIN,
+        title="Halaqa",
+        data={},
+        subentries_data=[
+            ConfigSubentryData(
+                subentry_type=SUBENTRY_LEARNER,
+                title="Hadith Cedric",
+                unique_id=f"hadith:{hass_admin_user.id}",
+                data={"module": "hadith", CONF_USER_ID: hass_admin_user.id, "language": "id"},
+            ),
+            ConfigSubentryData(
+                subentry_type=SUBENTRY_LEARNER,
+                title="Hadith Cedric (Ibn Rajab)",
+                unique_id=f"hadith:ibn_rajab:{hass_admin_user.id}",
+                data={
+                    "module": "hadith",
+                    CONF_USER_ID: hass_admin_user.id,
+                    "collection": "ibn_rajab",
+                    "language": "id",
+                    "known_hadiths": [43],
+                },
+            ),
+        ],
+    )
+    entry.add_to_hass(hass)
+    _mock_collection(aioclient_mock, "nawawi40", "id")
+    # Hadith 46 is not translated into Indonesian yet: English instead
+    _mock_collection(aioclient_mock, "ibn_rajab", "id", frozenset({46}))
+    _mock_collection(aioclient_mock, "ibn_rajab", "en")
+    assert await hass.config_entries.async_setup(entry.entry_id)
+    await hass.async_block_till_done(wait_background_tasks=True)
+
+    stored = hass_storage["halaqa_hadith_ibn_rajab_id"]["data"]
+    assert stored["hadiths"]["46"]["hadeeth"] == "en text 46"
+    assert stored["hadiths"]["47"]["hadeeth"] == "id text 47"
+    assert stored["fallback"] == {"46": "en"}
+    assert len(hass_storage["halaqa_hadith_nawawi40_id"]["data"]["hadiths"]) == 42
+
+    nawawi, rajab = entry.subentries.values()
+    ent_reg = er.async_get(hass)
+    new_rajab = ent_reg.async_get_entity_id(
+        "sensor", DOMAIN, f"{rajab.subentry_id}_hadith_new_today"
+    )
+    learned_rajab = ent_reg.async_get_entity_id(
+        "sensor", DOMAIN, f"{rajab.subentry_id}_hadith_learned"
+    )
+    new_nawawi = ent_reg.async_get_entity_id(
+        "sensor", DOMAIN, f"{nawawi.subentry_id}_hadith_new_today"
+    )
+    assert hass.states.get(new_nawawi).state == "1"
+    assert hass.states.get(new_rajab).state == "44"
+    assert hass.states.get(new_rajab).attributes["item"] == "hadith:ibn_rajab:44"
+    assert hass.states.get(learned_rajab).attributes["total"] == 8
+
+    # The item names its collection: the review goes to the right device
+    ctx = Context(user_id=hass_admin_user.id)
+    await hass.services.async_call(
+        DOMAIN,
+        "review",
+        {"grade": "good", "item": "hadith:ibn_rajab:44"},
+        blocking=True,
+        context=ctx,
+    )
+    assert hass.states.get(learned_rajab).state == "2"
+    assert hass.states.get(new_nawawi).state == "1"
+    with pytest.raises(ServiceValidationError):
+        await hass.services.async_call(
+            DOMAIN,
+            "review",
+            {"grade": "good", "item": "hadith:ibn_rajab:3"},
+            blocking=True,
+            context=ctx,
+        )
+
+    client = await hass_ws_client(hass)
+    await client.send_json_auto_id(
+        {"type": "halaqa/hadith/status", "subentry_id": rajab.subentry_id}
+    )
+    res = await client.receive_json()
+    result = res["result"]
+    assert result["collection"]["id"] == "ibn_rajab"
+    assert result["collection"]["numbers"] == list(range(43, 51))
+    assert result["collection"]["name"] == "Delapan hadits tambahan Ibnu Rajab"
+    assert result["learner"]["learned"] == [43, 44]
+    assert result["titles"]["46"] == "Setiap yang memabukkan itu haram"
+    assert {item["collection"] for item in result["learners"]} == {"nawawi40", "ibn_rajab"}
+
+    await client.send_json_auto_id(
+        {
+            "type": "halaqa/hadith/text",
+            "number": 46,
+            "collection": "ibn_rajab",
+            "subentry_id": rajab.subentry_id,
+        }
+    )
+    res = await client.receive_json()
+    text = res["result"]
+    assert text["key"] == "hadith:ibn_rajab:46"
+    assert text["language"] == "id"
+    assert text["text_language"] == "en"
+    assert text["hadith"]["hadeeth"] == "en text 46"
+
+    # A number outside the collection
+    await client.send_json_auto_id(
+        {"type": "halaqa/hadith/text", "number": 3, "collection": "ibn_rajab"}
+    )
+    res = await client.receive_json()
+    assert not res["success"]
+
+
+def test_bundled_collections() -> None:
+    """Every collection loads, with unique ids and short titles in 4 languages."""
+    from custom_components.halaqa.hadith_library import COLLECTIONS
+
+    for collection in COLLECTIONS:
+        index = CollectionIndex.load_collection(collection)
+        assert index.collection == collection
+        assert len(set(index.ids.values())) == len(index.ids), collection
+        assert set(index.names) == {"fr", "en", "id", "ar"}
+        for number in index.numbers:
+            assert set(index.titles[number]) == {"fr", "en", "id", "ar"}, number
+    assert CollectionIndex.load_collection("ibn_rajab").numbers == tuple(range(43, 51))
+    bulugh = CollectionIndex.load_collection("bulugh_jami")
+    assert bulugh.refs[1] == "Bulugh al-Maram 1437"

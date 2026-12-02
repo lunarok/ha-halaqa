@@ -152,3 +152,29 @@ def test_short_titles_in_every_language() -> None:
             assert len(titles[language]) <= 60, (number, language)
     assert index.short_title(1, "fr") == "Les actes ne valent que par les intentions"
     assert index.short_title(1, "de") == "Actions are judged by intentions"
+
+
+def test_collection_numbers_and_keys() -> None:
+    """Another collection keeps its own numbers and keys, apart from An-Nawawi's."""
+    from custom_components.halaqa.hadith import key_collection
+
+    plan = HadithPlan(collection="ibn_rajab", numbers=tuple(range(43, 51)))
+    learner = LearnerData()
+    today = date(2026, 12, 1)
+    status = compute_status(plan, learner, today)
+    assert status.new == [43]
+    assert status.total == 8
+    assert default_key(status) == "hadith:ibn_rajab:43"
+    assert plan.parse("hadith:ibn_rajab:44") == 44
+    assert plan.parse("hadith:nawawi40:44") is None
+    assert plan.parse(3) is None
+    assert key_collection("hadith:ibn_rajab:44") == "ibn_rajab"
+
+    review(plan, learner, 43, "good", today)
+    assert "hadith:ibn_rajab:43" in learner.review_items
+    # An-Nawawi's progress is not touched
+    assert compute_status(HadithPlan(), learner, today).learned == []
+    assert add_known(plan, learner, [45, 3, 50], today) == 2
+    assert compute_status(plan, learner, today).learned == [43, 45, 50]
+    assert remove(learner, "hadith:ibn_rajab:45", plan)
+    assert not remove(learner, "hadith:ibn_rajab:45")

@@ -4,7 +4,8 @@ Home Assistant integration to **read, memorize and review** the Quran, hadith
 and fiqh at home. Display name « Halaqa », domain `halaqa`.
 
 > Status: the four steps are usable: khatm planning and reading card, hifz
-> (with looped listening), An-Nawawi's 40 hadiths, and fiqh (Shafi'i matn,
+> (with looped listening), hadith collections (An-Nawawi's 40, Ibn Rajab's
+> additions, Bulugh al-Maram's Kitab al-Jami'), and fiqh (Shafi'i matn,
 > translations still drafts to be checked by a teacher).
 
 📖 **User guide**: [Français](docs/fr/README.md) · [English](docs/en/README.md) ·
@@ -27,7 +28,7 @@ Add the integration once, then **add a device** from its page. Halaqa first
 asks which module the device follows, then for which Home Assistant user:
 each device is one module for one user, with its own settings and progress.
 Four modules exist, **khatm** (complete reading), **hifz** (memorization),
-**hadith** (An-Nawawi's 40 hadiths) and **fiqh** (a Shafi'i matn).
+**hadith** (a hadith collection) and **fiqh** (a Shafi'i matn).
 
 ## Step 1: khatm (complete reading)
 
@@ -193,14 +194,21 @@ The card lists today's reviews and new passages. A review starts with the
 text hidden and only its first words as a cue; « Show the text » reveals it
 to check. A new passage is shown in full, with « Memorized » and « Hesitant ».
 
-## Step 3: hadith (An-Nawawi's 40 hadiths)
+## Step 3: hadith (Nawawi, Ibn Rajab, Bulugh al-Maram)
 
-Each hadith device learns **An-Nawawi's forty hadiths** (42 in fact: the title
-rounds the number) one by one, in order, then revises them with the same
-review engine (keys `hadith:nawawi40:<n>`).
+Each hadith device learns **one collection** one hadith at a time, in order,
+then revises it with the same review engine (keys `hadith:<collection>:<n>`).
+A user can follow several collections, one device each.
+
+| Collection | Id | Hadiths |
+|---|---|---|
+| An-Nawawi's Forty Hadiths | `nawawi40` | 1 to 42 |
+| Ibn Rajab's eight additions (*Jami' al-'Ulum wa-l-Hikam*) | `ibn_rajab` | 43 to 50 |
+| Bulugh al-Maram, Kitab al-Jami' (Ibn Hajar) | `bulugh_jami` | 106, numbered by their place in the book (1 to 133, sunnah.com order), with the Bulugh reference |
 
 | Setting | Values |
 |---|---|
+| Collection | chosen when the device is added, then fixed |
 | Translation language | `fr`, `en`, `id`, or `ar` (Arabic only) |
 | Days per hadith | 7 by default: a new hadith once a week; 0 to only revise. After a break, only one new hadith is offered at a time. |
 | Longest gap between two reviews | 60 days by default |
@@ -213,17 +221,20 @@ Texts, translations, explanations and benefits come from
 Hadiths). Their terms allow offline storage and re-publication on condition
 that the texts are **not modified**, HadeethEnc.com is **named as the source**,
 and they stay free to read. So the integration ships **only the HadeethEnc ids**
-of the 42 hadiths (`data/nawawi40.json`): `hadith_library.py` downloads the
+of each collection (`data/<collection>.json`): `hadith_library.py` downloads the
 hadiths when a hadith device is set up, only in the languages the learners
 use (each answer also carries the Arabic fields; `ar` alone uses the English
-download), stores the fields unchanged in `.storage/halaqa_hadith_nawawi40_<lang>`,
+download), stores the fields unchanged in `.storage/halaqa_hadith_<collection>_<lang>`,
 and downloads them again once a month. Without network, the stored copy is
 used; a failed first download is shown in the card and retried at the next
 start or at midnight.
 
 HadeethEnc has no « Nawawi » category: the 42 ids were matched by hand
 (audit of December 2026), most of them in the 66510–66541 block, which holds
-Ibn Rajab's 50 hadiths.
+Ibn Rajab's 50 hadiths. The Kitab al-Jami' ids were matched hadith by hadith
+against the Bulugh text (table in `docs/hadith/bulugh-jami-hadeethenc.tsv`).
+A hadith HadeethEnc has not translated into a language yet (HTTP 4xx) is
+downloaded in English instead and marked in `fallback`.
 
 ### Entities (per hadith device)
 
@@ -232,13 +243,14 @@ Ibn Rajab's 50 hadiths.
 | `sensor.hadith_<name>_hadith_to_learn` | number of today's new hadith (attributes `item`, `next_new`) |
 | `sensor.hadith_<name>_hadith_reviews_due` | reviews due (attribute `hadiths`) |
 | `sensor.hadith_<name>_hadiths_learned` | hadiths learned (attribute `hadiths`) |
-| `sensor.hadith_<name>_40_hadiths_learned` | % of the collection |
+| `sensor.hadith_<name>_collection_progress` | % of the collection |
 | `sensor.hadith_<name>_next_hadith_review` | date of the next review |
 | `binary_sensor.hadith_<name>_today_s_hadiths_done` | on when today's hadith and reviews are done |
 
 `halaqa.review`, `halaqa.mark_memorized` (`hadiths`) and `halaqa.remove_review`
 take hadith keys. Without `item` nor `device_id`, `halaqa.review` grades the
-hifz, or the hadiths for a user who only follows them.
+hifz, or the hadiths for a user who only follows them. A key names its
+collection, so `item: hadith:ibn_rajab:44` reaches the right device.
 
 ### Hadith card
 

@@ -12,7 +12,7 @@ Halaqa (حلقة, « cercle d'étude ») est une intégration Home Assistant pou
 - [5. Écoute en boucle](#5-écoute-en-boucle)
 - [6. Couleurs du tajwid](#6-couleurs-du-tajwid)
 - [7. Traduction du sens des versets](#7-traduction-du-sens-des-versets)
-- [8. Hadith : les 40 hadiths de Nawawi](#8-hadith--les-40-hadiths-de-nawawi)
+- [8. Hadith : Nawawi, Ibn Rajab, Bulugh al-Maram](#8-hadith--nawawi-ibn-rajab-bulugh-al-maram)
 - [9. Fiqh : étudier un matn chafiite](#9-fiqh--étudier-un-matn-chafiite)
 - [10. Exemples d'automatisations](#10-exemples-dautomatisations)
 - [11. Questions fréquentes](#11-questions-fréquentes)
@@ -41,7 +41,7 @@ a la sienne. Sur la page de l'intégration, cliquez sur **Ajouter un
 1. le **module** :
    - **Khatm** : lecture complète du Coran ;
    - **Hifz** : mémorisation du Coran ;
-   - **Hadith** : les 40 hadiths de Nawawi ;
+   - **Hadith** : un recueil de hadiths (Nawawi, Ibn Rajab, Bulugh al-Maram) ;
    - **Fiqh** : un matn de fiqh chafiite (Safina, Abu Shuja', Hadramiyya) ;
 2. l'**utilisateur** Home Assistant concerné ;
 3. les réglages du module (voir plus bas).
@@ -285,17 +285,45 @@ est téléchargée la première fois (quelques secondes), conservée dans Home
 Assistant, puis vérifiée chaque semaine. Sans internet, la copie conservée
 continue de fonctionner.
 
-## 8. Hadith : les 40 hadiths de Nawawi
+## 8. Hadith : Nawawi, Ibn Rajab, Bulugh al-Maram
 
-Le module Hadith fait apprendre les **quarante hadiths de l'imam An-Nawawi**
-(42 en réalité : le titre arrondit le nombre), un par un et dans l'ordre, puis les fait
-réviser comme le hifz. Chaque hadith s'affiche **en arabe avec sa traduction**
+Le module Hadith fait apprendre un **recueil de hadiths**, un par un et dans
+l'ordre, puis le fait réviser comme le hifz. Chaque hadith s'affiche **en arabe avec sa traduction**
 (français, anglais ou indonésien), son explication et ses enseignements.
+
+### Les recueils
+
+| Recueil | Compilateur | Hadiths |
+|---|---|---|
+| **Les 40 hadiths de Nawawi** (al-Arba'un an-Nawawiyya) | l'imam An-Nawawi (chafiite, m. 676 H) | 42 (le titre arrondit le nombre) |
+| **Les 8 hadiths ajoutés par Ibn Rajab** | Ibn Rajab al-Hanbali (m. 795 H), dans *Jami' al-'Ulum wa-l-Hikam* | 43 à 50, numérotés à la suite de Nawawi |
+| **Bulugh al-Maram : le Livre général** (Kitab al-Jami') | Ibn Hajar al-'Asqalani (chafiite, m. 852 H) | 106 : bienséances, liens de parenté, détachement et scrupule, mauvais caractère à fuir, bon caractère, invocations |
+
+Chaque recueil est un **équipement à part** (« Hadith Cédric », « Hadith Cédric
+(Ibn Rajab) »…), avec sa progression, son rythme et sa langue. Un utilisateur
+peut en suivre plusieurs : ajoutez un équipement Hadith par recueil. Les 8
+hadiths d'Ibn Rajab ne modifient pas les 42 de Nawawi : c'est un recueil
+séparé, à suivre une fois Nawawi appris par exemple.
+
+Pour le **Kitab al-Jami'**, les numéros sont la place du hadith dans le livre
+(1 à 133, dans l'ordre de sunnah.com), suivis de la référence dans le Bulugh
+(« Bulugh al-Maram 1437 »). Certains numéros manquent : les variantes et
+renvois (« dans une autre version… »), deux hadiths répétés dans le livre, et
+16 hadiths absents de HadeethEnc, pour la plupart déclarés faibles dans les
+notes du livre. Quelques hadiths du livre figurent aussi dans les 40 de
+Nawawi (par exemple « Ne te mets pas en colère ») : ils sont révisés dans
+chacun des recueils suivis.
+
+La correspondance avec HadeethEnc a été faite hadith par hadith ; pour huit
+hadiths du Kitab al-Jami', HadeethEnc donne le même hadith dans une autre
+version (autre Compagnon ou formulation proche). Le texte affiché est alors
+celui de HadeethEnc, avec sa propre référence.
 
 ### Réglages
 
 | Réglage | Choix |
 |---|---|
+| Recueil | Nawawi, Ibn Rajab ou Bulugh al-Maram (choisi à l'ajout, puis fixe) |
 | Langue de la traduction | français, anglais, indonésien, ou **arabe seul** |
 | Jours par hadith | 7 par défaut (un hadith par semaine) ; `0` pour seulement réviser |
 | Écart maximal entre deux révisions | 60 jours par défaut |
@@ -314,11 +342,16 @@ n'accumule pas les hadiths en attente.
 Les textes, traductions et explications viennent de
 [HadeethEnc.com](https://hadeethenc.com) (Encyclopédie des hadiths traduits).
 Halaqa ne les contient pas : il les **télécharge à l'ajout de l'équipement**,
-seulement dans les langues choisies (42 requêtes, quelques secondes), puis les
+seulement dans les langues choisies (une requête par hadith, quelques secondes), puis les
 garde dans Home Assistant. Ensuite tout fonctionne **hors ligne** ; une mise à
 jour est téléchargée une fois par mois. Les textes sont affichés **sans
 aucune modification** et la source est citée dans la carte, comme le demandent
 les conditions de HadeethEnc.
+
+HadeethEnc n'a pas encore traduit tous les hadiths dans toutes les langues
+(surtout en indonésien). Un hadith pas encore traduit s'affiche **en anglais**,
+avec une mention dans la carte, jusqu'à la mise à jour mensuelle qui suit sa
+traduction.
 
 ### Entités
 
@@ -327,7 +360,7 @@ les conditions de HadeethEnc.
 | Hadith à apprendre | numéro du hadith du jour (vide s'il n'y en a pas) |
 | Révisions de hadiths dues | nombre (attribut `hadiths`) |
 | Hadiths appris | nombre (attribut `hadiths` : la liste) |
-| 40 hadiths appris | % de la collection |
+| Progression du recueil | % du recueil |
 | Prochaine révision de hadith | date |
 | Hadiths du jour terminés | `on` quand tout est fait pour aujourd'hui |
 
@@ -338,7 +371,11 @@ les conditions de HadeethEnc.
   récitez de mémoire, puis **Afficher le texte** et notez **Bien su**,
   **Hésitant** ou **Oublié** ;
 - **Explication** déplie le commentaire et les enseignements du hadith ;
-- **Lire un hadith** ouvre n'importe lequel des 42, pour le relire.
+- **Lire un hadith** ouvre n'importe quel hadith du recueil, pour le relire.
+
+La carte affiche le recueil de l'équipement choisi (`learner`) ; sans
+`learner`, le premier recueil de l'utilisateur connecté. Pour plusieurs
+recueils, mettez une carte par équipement.
 
 ```yaml
 type: custom:halaqa-hadith-card
@@ -360,6 +397,11 @@ Les actions du hifz servent aussi aux hadiths : `halaqa.review` avec
 `item: hadith:nawawi40:3` (ou sans `item` pour quelqu'un qui ne suit que les
 hadiths), `halaqa.mark_memorized` avec `hadiths: [1, 2, 3]`,
 `halaqa.remove_review` avec `item: hadith:nawawi40:3`.
+
+L'identifiant contient le recueil : `hadith:ibn_rajab:44`,
+`hadith:bulugh_jami:12`. Avec un tel `item`, l'action vise le bon équipement
+sans `device_id`. Pour `mark_memorized`, donnez le `device_id` de
+l'équipement du recueil (sans lui, c'est le recueil de Nawawi).
 
 ## 9. Fiqh : étudier un matn chafiite
 

@@ -13,7 +13,7 @@ kecepatannya.
 - [5. Mendengarkan berulang](#5-mendengarkan-berulang)
 - [6. Warna tajwid](#6-warna-tajwid)
 - [7. Terjemahan makna](#7-terjemahan-makna)
-- [8. Hadits: 40 hadits Nawawi](#8-hadits-40-hadits-nawawi)
+- [8. Hadits: Nawawi, Ibnu Rajab, Bulughul Maram](#8-hadits-nawawi-ibnu-rajab-bulughul-maram)
 - [9. Fikih: mempelajari matan Syafi'i](#9-fikih-mempelajari-matan-syafii)
 - [10. Contoh otomasi](#10-contoh-otomasi)
 - [11. Pertanyaan umum](#11-pertanyaan-umum)
@@ -42,7 +42,7 @@ pilih:
 1. **modul**:
    - **Khatam**: membaca Al-Qur'an lengkap;
    - **Hifz**: menghafal Al-Qur'an;
-   - **Hadits**: 40 hadits Nawawi;
+   - **Hadits**: kumpulan hadits (Nawawi, Ibnu Rajab, Bulughul Maram);
    - **Fikih**: matan fikih Syafi'i (Safinah, Abu Syuja', Hadhramiyyah);
 2. **pengguna** Home Assistant;
 3. pengaturan modul (lihat di bawah).
@@ -283,18 +283,45 @@ Terjemahan diunduh saat pertama kali (beberapa detik), disimpan di Home
 Assistant, lalu diperiksa setiap minggu. Tanpa internet, salinan tersimpan
 tetap berfungsi.
 
-## 8. Hadits: 40 hadits Nawawi
+## 8. Hadits: Nawawi, Ibnu Rajab, Bulughul Maram
 
-Modul Hadits membantu menghafal **Arbain Nawawi**, empat puluh hadits Imam
-An-Nawawi (sebenarnya 42: judulnya membulatkan jumlah), satu per satu dan berurutan,
-lalu mengulangnya seperti hifz. Setiap hadits ditampilkan **dalam bahasa Arab
+Modul Hadits membantu menghafal sebuah **kumpulan hadits**, satu per satu dan
+berurutan, lalu mengulangnya seperti hifz. Setiap hadits ditampilkan **dalam bahasa Arab
 beserta terjemahannya** (Prancis, Inggris atau Indonesia), penjelasan dan
 faedahnya.
+
+### Kumpulan hadits
+
+| Kumpulan | Penyusun | Hadits |
+|---|---|---|
+| **Arbain Nawawi** (al-Arba'un an-Nawawiyya) | Imam An-Nawawi (Syafi'i, w. 676 H) | 42 (judulnya membulatkan jumlah) |
+| **Delapan hadits tambahan Ibnu Rajab** | Ibnu Rajab al-Hanbali (w. 795 H), dalam *Jami' al-'Ulum wa-l-Hikam* | 43 sampai 50, melanjutkan nomor Nawawi |
+| **Bulughul Maram: Kitab al-Jami'** | Ibnu Hajar al-'Asqalani (Syafi'i, w. 852 H) | 106: adab, silaturahmi, zuhud dan wara', akhlak buruk yang dijauhi, akhlak mulia, zikir dan doa |
+
+Setiap kumpulan adalah **perangkat tersendiri** ("Hadith Cédric", "Hadith
+Cédric (Ibn Rajab)"…), dengan progres, tempo dan bahasanya sendiri. Satu
+pengguna dapat mengikuti beberapa kumpulan: tambahkan satu perangkat Hadits
+per kumpulan. Delapan hadits Ibnu Rajab tidak mengubah 42 hadits Nawawi:
+kumpulan terpisah, misalnya diikuti setelah Arbain selesai.
+
+Untuk **Kitab al-Jami'**, nomornya adalah urutan hadits dalam kitab (1 sampai
+133, mengikuti urutan sunnah.com), diikuti rujukan Bulughul Maram ("Bulugh
+al-Maram 1437"). Beberapa nomor tidak ada: riwayat lain dan rujukan silang,
+dua hadits yang berulang dalam kitab, dan 16 hadits yang tidak ada di
+HadeethEnc, kebanyakan dinilai lemah dalam catatan kitab. Beberapa hadits
+kitab ini juga ada di Arbain Nawawi (misalnya "Jangan marah"): hadits itu
+dimurajaah di setiap kumpulan yang diikuti.
+
+Pencocokan dengan HadeethEnc dilakukan hadits per hadits; untuk delapan
+hadits Kitab al-Jami', HadeethEnc memuat hadits yang sama dengan riwayat lain
+(sahabat lain atau lafaz yang mirip). Teks yang ditampilkan adalah teks
+HadeethEnc, dengan rujukannya sendiri.
 
 ### Pengaturan
 
 | Pengaturan | Pilihan |
 |---|---|
+| Kumpulan | Nawawi, Ibnu Rajab atau Bulughul Maram (dipilih saat ditambahkan, lalu tetap) |
 | Bahasa terjemahan | Prancis, Inggris, Indonesia, atau **Arab saja** |
 | Hari per hadits | 7 secara bawaan (satu hadits per pekan); `0` untuk murajaah saja |
 | Jarak maksimal antara dua murajaah | 60 hari secara bawaan |
@@ -313,7 +340,7 @@ waktu: hadits yang terlewat tidak menumpuk.
 Teks, terjemahan dan penjelasan berasal dari
 [HadeethEnc.com](https://hadeethenc.com) (Ensiklopedia Hadits Terjemah).
 Halaqa tidak menyertakannya: teks **diunduh saat perangkat ditambahkan**,
-hanya dalam bahasa yang dipilih (42 permintaan, beberapa detik), lalu
+hanya dalam bahasa yang dipilih (satu permintaan per hadits, beberapa detik), lalu
 disimpan di Home Assistant. Setelah itu semuanya berjalan **tanpa internet**;
 pembaruan diunduh sebulan sekali. Teks ditampilkan **tanpa perubahan apa
 pun** dan sumbernya disebutkan di kartu, sesuai ketentuan HadeethEnc.
@@ -325,7 +352,7 @@ pun** dan sumbernya disebutkan di kartu, sesuai ketentuan HadeethEnc.
 | Hadits yang dihafal | nomor hadits hari ini (kosong jika tidak ada) |
 | Murajaah hadits | jumlah (atribut `hadiths`) |
 | Hadits yang dihafal | jumlah (atribut `hadiths`: daftarnya) |
-| 40 hadits dihafal | % dari koleksi |
+| Progres kumpulan | % dari kumpulan |
 | Murajaah hadits berikutnya | tanggal |
 | Hadits hari ini selesai | `on` jika semua tugas hari ini selesai |
 
@@ -336,7 +363,16 @@ pun** dan sumbernya disebutkan di kartu, sesuai ketentuan HadeethEnc.
   tampil: hafalkan tanpa melihat, lalu **Tampilkan teks** dan beri nilai
   **Lancar**, **Ragu-ragu** atau **Lupa**;
 - **Penjelasan** membuka syarah dan faedah hadits;
-- **Baca hadits** membuka salah satu dari 42 hadits untuk dibaca ulang.
+- **Baca hadits** membuka hadits mana pun dari kumpulan untuk dibaca ulang.
+
+Kartu menampilkan kumpulan perangkat yang dipilih (`learner`); tanpa
+`learner`, kumpulan pertama pengguna yang terhubung. Untuk beberapa kumpulan,
+pasang satu kartu per perangkat.
+
+HadeethEnc belum menerjemahkan semua hadits ke semua bahasa (terutama bahasa
+Indonesia). Hadits yang belum diterjemahkan ditampilkan **dalam bahasa
+Inggris**, dengan keterangan di kartu, sampai pembaruan bulanan setelah
+terjemahannya tersedia.
 
 ```yaml
 type: custom:halaqa-hadith-card
@@ -358,6 +394,11 @@ Aksi hifz juga berlaku untuk hadits: `halaqa.review` dengan
 `item: hadith:nawawi40:3` (atau tanpa `item` bagi yang hanya mengikuti
 hadits), `halaqa.mark_memorized` dengan `hadiths: [1, 2, 3]`,
 `halaqa.remove_review` dengan `item: hadith:nawawi40:3`.
+
+Pengenal item memuat kumpulannya: `hadith:ibn_rajab:44`,
+`hadith:bulugh_jami:12`. Dengan `item` seperti itu, aksi menuju perangkat yang
+tepat tanpa `device_id`. Untuk `mark_memorized`, berikan `device_id`
+perangkat kumpulan itu (tanpa itu, kumpulan Nawawi).
 
 ## 9. Fikih: mempelajari matan Syafi'i
 

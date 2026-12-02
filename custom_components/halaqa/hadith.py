@@ -1,9 +1,11 @@
-"""Hadith module: learn An-Nawawi's forty hadiths one by one, then revise them.
+"""Hadith module: learn a collection of hadiths one by one, then revise them.
 
-The learner follows the collection in order (hadith 1, then 2...). A new
-hadith is offered every ``days_per_hadith`` days (a week by default, the
-usual pace of a halaqa); once learned it becomes an item of the shared
-spaced-repetition engine (:mod:`.review`), keyed ``hadith:nawawi40:<n>``.
+A learner follows one collection (An-Nawawi's forty hadiths by default) in
+its order. A new hadith is offered every ``days_per_hadith`` days (a week by
+default, the usual pace of a halaqa); once learned it becomes an item of the
+shared spaced-repetition engine (:mod:`.review`), keyed
+``hadith:<collection>:<n>`` (``hadith:nawawi40:1``). A hadith keeps its usual
+number in its collection: Ibn Rajab's additions are numbered 43 to 50.
 
 Nothing is stored about the plan itself: the next hadith is the first one of
 the collection not learned yet, and the date of the next one comes from the
@@ -35,31 +37,46 @@ from .review import (
 
 PREFIX: Final = "hadith:"
 KIND: Final = "hadith"
+# The collection of the subentries made before there were several
 COLLECTION: Final = "nawawi40"
 HADITH_COUNT: Final = 42
+NAWAWI_NUMBERS: Final = tuple(range(1, HADITH_COUNT + 1))
 
 DEFAULT_DAYS_PER_HADITH: Final = 7
 DEFAULT_MAX_INTERVAL: Final = 60
 # Hadiths declared as known are spread over this many days at most.
 KNOWN_SPREAD_DAYS: Final = 14
 
-_KEY = re.compile(rf"^hadith:{COLLECTION}:(\d+)$")
+_KEY = re.compile(r"^hadith:([a-z0-9_]+):(\d+)$")
 
 
-def hadith_key(number: int) -> str:
-    """Return the review item key of a hadith of the collection."""
-    return f"{PREFIX}{COLLECTION}:{number}"
+def hadith_key(number: int, collection: str = COLLECTION) -> str:
+    """Return the review item key of a hadith of a collection."""
+    return f"{PREFIX}{collection}:{number}"
 
 
-def parse_key(key: str | int) -> int | None:
-    """Return the number of a hadith from its key (or its number), or None."""
+def key_collection(key: str) -> str | None:
+    """Return the collection named in a hadith key, or None."""
+    match = _KEY.match(str(key))
+    return match[1] if match else None
+
+
+def parse_key(
+    key: str | int,
+    collection: str = COLLECTION,
+    numbers: Iterable[int] = NAWAWI_NUMBERS,
+) -> int | None:
+    """Return the number of a hadith of a collection from its key, or None.
+
+    A bare number (``3`` or ``"3"``) is taken as a number of the collection.
+    """
     if isinstance(key, int) or (isinstance(key, str) and key.isdigit()):
         number = int(key)
-    elif match := _KEY.match(str(key)):
-        number = int(match[1])
+    elif (match := _KEY.match(str(key))) and match[1] == collection:
+        number = int(match[2])
     else:
         return None
-    return number if 1 <= number <= HADITH_COUNT else None
+    return number if number in numbers else None
 
 
 @dataclass(frozen=True, slots=True)
@@ -68,11 +85,27 @@ class HadithPlan:
 
     days_per_hadith: int = DEFAULT_DAYS_PER_HADITH
     max_interval: int = DEFAULT_MAX_INTERVAL
+    collection: str = COLLECTION
+    # Numbers of the collection's hadiths, in learning order
+    numbers: tuple[int, ...] = NAWAWI_NUMBERS
 
     @property
     def review_settings(self) -> ReviewSettings:
         """Return the settings of the review engine."""
         return ReviewSettings(max_interval=self.max_interval)
+
+    @property
+    def prefix(self) -> str:
+        """Return the prefix of the collection's item keys."""
+        return f"{PREFIX}{self.collection}:"
+
+    def key(self, number: int) -> str:
+        """Return the item key of a hadith of the collection."""
+        return hadith_key(number, self.collection)
+
+    def parse(self, key: str | int) -> int | None:
+        """Return the number of a hadith of the collection, or None."""
+        return parse_key(key, self.collection, self.numbers)
 
 
 @dataclass(frozen=True, slots=True)
@@ -98,6 +131,7 @@ class HadithStatus:
     next_new: date | None
     stages: dict[str, int] = field(default_factory=dict)
     total: int = HADITH_COUNT
+    collection: str = COLLECTION
 
     @property
     def progress(self) -> float:
@@ -115,11 +149,11 @@ class HadithStatus:
         return not self.due and not self.new
 
 
-def _items(learner: LearnerData) -> dict[int, ReviewItem]:
-    """Return the learner's hadith items, by number."""
+def _items(plan: HadithPlan, learner: LearnerData) -> dict[int, ReviewItem]:
+    """Return the learner's items of the plan's collection, by number."""
     items = {}
     for key, item in learner.review_items.items():
-        if key.startswith(PREFIX) and (number := parse_key(key)) is not None:
+        if key.startswith(plan.prefix) and (number := plan.parse(key)) is not None:
             items[number] = item
     return items
 
@@ -140,12 +174,16 @@ def _learned_on(learner: LearnerData, items: dict[int, ReviewItem]) -> dict[int,
 
 def compute_status(plan: HadithPlan, learner: LearnerData, today: date) -> HadithStatus:
     """Return what the learner has to learn and revise today."""
-    items = _items(learner)
-    learned = sorted(n for n, i in items.items() if i.last_review is not None)
+    items = _items(plan, learner)
+    order = {n: i for i, n in enumerate(plan.numbers)}
+    learned = sorted(
+        (n for n, i in items.items() if i.last_review is not None), key=order.get
+    )
     learned_on = _learned_on(learner, items)
     learned_today = sum(1 for day in learned_on.values() if day == today)
 
-    remaining = [n for n in range(1, HADITH_COUNT + 1) if n not in learned]
+    learned_set = set(learned)
+    remaining = [n for n in plan.numbers if n not in learned_set]
     next_new: date | None = None
     new: list[int] = []
     if remaining and plan.days_per_hadith > 0:
@@ -159,7 +197,7 @@ def compute_status(plan: HadithPlan, learner: LearnerData, today: date) -> Hadit
 
     due = []
     for item in due_items(items.values(), today):
-        number = parse_key(item.key)
+        number = plan.parse(item.key)
         if number is None:
             continue
         due.append(DueHadith(number, item, stage(item), (today - item.due).days))
@@ -173,11 +211,13 @@ def compute_status(plan: HadithPlan, learner: LearnerData, today: date) -> Hadit
         new=new,
         learned_today=learned_today,
         due=due,
-        reviewed_today=len(reviewed_on(learner.review_log, today, PREFIX)),
+        reviewed_today=len(reviewed_on(learner.review_log, today, plan.prefix)),
         learned=learned,
         next_review=next_due(items.values()),
         next_new=next_new,
         stages=stages,
+        total=len(plan.numbers),
+        collection=plan.collection,
     )
 
 
@@ -195,10 +235,10 @@ def review(
     """
     if grade not in GRADES:
         raise ValueError(f"Unknown grade: {grade}")
-    number = parse_key(key)
+    number = plan.parse(key)
     if number is None:
         raise ValueError(f"Not a hadith of the collection: {key}")
-    key = hadith_key(number)
+    key = plan.key(number)
     item = learner.review_items.get(key)
     if item is None:
         if grade == "forgotten":
@@ -218,7 +258,7 @@ def default_key(status: HadithStatus) -> str | None:
     if status.due:
         return status.due[0].item.key
     if status.new:
-        return hadith_key(status.new[0])
+        return hadith_key(status.new[0], status.collection)
     return None
 
 
@@ -230,15 +270,16 @@ def add_known(
     They enter the review engine as already known, with first reviews spread
     over the next days. Returns the number of hadiths added.
     """
+    wanted = set(numbers)
     new = [
         n
-        for n in sorted(set(numbers))
-        if 1 <= n <= HADITH_COUNT and hadith_key(n) not in learner.review_items
+        for n in plan.numbers
+        if n in wanted and plan.key(n) not in learner.review_items
     ]
     spread = max(1, min(KNOWN_SPREAD_DAYS, plan.max_interval, len(new)))
     for i, number in enumerate(new):
         offset = 1 + i % spread
-        key = hadith_key(number)
+        key = plan.key(number)
         learner.review_items[key] = ReviewItem(
             key=key,
             kind=KIND,
@@ -253,9 +294,12 @@ def add_known(
     return len(new)
 
 
-def remove(learner: LearnerData, key: str | int) -> bool:
+def remove(
+    learner: LearnerData, key: str | int, plan: HadithPlan | None = None
+) -> bool:
     """Remove a hadith from the review engine (e.g. marked by mistake)."""
-    number = parse_key(key)
+    plan = plan or HadithPlan()
+    number = plan.parse(key)
     if number is None:
         return False
-    return learner.review_items.pop(hadith_key(number), None) is not None
+    return learner.review_items.pop(plan.key(number), None) is not None
