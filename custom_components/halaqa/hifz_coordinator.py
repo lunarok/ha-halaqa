@@ -239,16 +239,15 @@ class HifzCoordinator(DataUpdateCoordinator[dict[str, HifzLearner]]):
             await self.async_refresh()
         return removed
 
-    async def async_play(
+    async def async_playlist(
         self,
         subentry_id: str | None,
         key: str | None = None,
-        media_player: str | None = None,
         reciter: str | None = None,
         repeat: int | None = None,
         mode: str | None = None,
-    ) -> tuple[str, str]:
-        """Play a passage in a loop. Return (passage key, media player).
+    ) -> tuple[str, list[str]]:
+        """Return (passage key, verse URLs in playing order) of a passage.
 
         Missing values come from the learner's hifz settings; without a
         passage, the one a grade would apply to (most overdue review, then
@@ -265,14 +264,34 @@ class HifzCoordinator(DataUpdateCoordinator[dict[str, HifzLearner]]):
         passage = (await self.async_mushaf()).parse_key(key)
         if passage is None:
             raise ValueError("unknown_item")
-        player = media_player or data.get(CONF_MEDIA_PLAYER)
-        if not player:
-            raise ValueError("no_media_player")
         urls = playlist(
             passage,
             reciter or data.get(CONF_RECITER, DEFAULT_RECITER),
             repeat or int(data.get(CONF_REPEAT, DEFAULT_REPEAT)),
             mode or data.get(CONF_PLAY_MODE, MODE_PASSAGE),
         )
+        return passage.key, urls
+
+    async def async_play(
+        self,
+        subentry_id: str | None,
+        key: str | None = None,
+        media_player: str | None = None,
+        reciter: str | None = None,
+        repeat: int | None = None,
+        mode: str | None = None,
+    ) -> tuple[str, str]:
+        """Play a passage in a loop. Return (passage key, media player).
+
+        Missing values come from the learner's hifz settings (see
+        :meth:`async_playlist`). Raises ValueError for what cannot be found.
+        """
+        data = (
+            self.module_subentries()[subentry_id].data if subentry_id else {}
+        )
+        player = media_player or data.get(CONF_MEDIA_PLAYER)
+        key, urls = await self.async_playlist(subentry_id, key, reciter, repeat, mode)
+        if not player:
+            raise ValueError("no_media_player")
         await async_play(self.hass, player, urls)
-        return passage.key, player
+        return key, player

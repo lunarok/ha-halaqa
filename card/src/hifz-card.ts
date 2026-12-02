@@ -105,6 +105,11 @@ export class HalaqaHifzCard extends LitElement {
   @state() private _error?: HifzKey;
   @state() private _busy = false;
   @state() private _playing?: string;
+  /** Passage played in the browser, and the verse being played. */
+  @state() private _local?: { key: string; index: number; total: number };
+  @state() private _audioError = false;
+  private _audio?: HTMLAudioElement;
+  private _queue: string[] = [];
   /** A mushaf page opened from the surah / juz / page menus, to read freely. */
   @state() private _browse?: PageResult;
   @state() private _index?: IndexResult;
@@ -152,6 +157,7 @@ export class HalaqaHifzCard extends LitElement {
   disconnectedCallback(): void {
     super.disconnectedCallback();
     window.clearTimeout(this._poll);
+    this._stopLocal();
   }
 
   protected updated(changed: PropertyValues): void {
@@ -217,6 +223,7 @@ export class HalaqaHifzCard extends LitElement {
   }
 
   private async _select(key?: string): Promise<void> {
+    if (key !== this._local?.key) this._stopLocal();
     this._browse = undefined;
     this._selected = key;
     this._passage = undefined;
@@ -289,6 +296,57 @@ export class HalaqaHifzCard extends LitElement {
     } catch {
       this._playing = undefined;
     }
+  }
+
+  /** Play the passage in the browser: same verses, reciter and repetitions as on a speaker. */
+  private async _listenLocal(): Promise<void> {
+    const key = this._selected;
+    if (!this.hass || !key) return;
+    this._stopLocal();
+    const msg: Record<string, unknown> = { type: "halaqa/hifz/playlist", key };
+    if (this._config?.learner) msg.subentry_id = this._config.learner;
+    try {
+      const res = await this.hass.callWS<{ key: string; urls: string[] }>(msg);
+      if (this._selected !== key || !res.urls.length) return;
+      this._queue = res.urls;
+      this._audio = new Audio();
+      this._audio.addEventListener("ended", () => this._playLocal((this._local?.index ?? 0) + 1));
+      this._audio.addEventListener("error", () => {
+        this._audioError = true;
+        this._stopLocal();
+      });
+      this._audioError = false;
+      this._local = { key, index: 0, total: res.urls.length };
+      this._playLocal(0);
+    } catch {
+      this._audioError = true;
+      this._stopLocal();
+    }
+  }
+
+  private _playLocal(index: number): void {
+    const audio = this._audio;
+    if (!audio || !this._local) return;
+    if (index >= this._queue.length) {
+      this._stopLocal();
+      return;
+    }
+    this._local = { ...this._local, index };
+    audio.src = this._queue[index];
+    audio.play().catch(() => {
+      this._audioError = true;
+      this._stopLocal();
+    });
+  }
+
+  private _stopLocal(): void {
+    if (this._audio) {
+      this._audio.pause();
+      this._audio.removeAttribute("src");
+      this._audio = undefined;
+    }
+    this._queue = [];
+    this._local = undefined;
   }
 
   private async _stop(): Promise<void> {
@@ -616,7 +674,17 @@ export class HalaqaHifzCard extends LitElement {
                   ▶ ${this._t("listen")}
                 </button>`
             : nothing}
+          ${this._local?.key === this._selected
+            ? html`<button class="link" @click=${() => this._stopLocal()}>
+                ■ ${this._t("stop")} (${this._local!.index + 1}/${this._local!.total})
+              </button>`
+            : html`<button class="link" @click=${() => this._listenLocal()}>
+                🎧 ${this._t("listen_browser")}
+              </button>`}
         </div>
+        ${this._audioError
+          ? html`<div class="sub warn center">${this._t("audio_error")}</div>`
+          : nothing}
         <div class="grades">
           ${isNew
             ? html`
@@ -857,6 +925,9 @@ export class HalaqaHifzCard extends LitElement {
     .notes p {
       font-size: 0.85em;
       color: var(--secondary-text-color);
+    }
+    .center {
+      text-align: center;
     }
     .warn {
       color: var(--warning-color, #b26a00);

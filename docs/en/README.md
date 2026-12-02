@@ -165,6 +165,9 @@ It lists today's reviews and new passages:
   well**, **Hesitant** or **Forgotten**;
 - a **new passage** is shown in full, with **Memorized** and **Hesitant**;
 - **▶ Listen** plays the passage in a loop on the speaker (see § 5).
+- **🎧 Listen here** plays the passage in the browser (phone, tablet,
+  computer), with the same reciter and repetitions as on the speaker;
+  **■ Stop** shows the verse being played (3/12…).
 - **Read a surah**: the same surah, juz and page menus as the Khatm card open
   any page to read it (✓ before memorized surahs); « Back to today's work »
   returns to the reviews.

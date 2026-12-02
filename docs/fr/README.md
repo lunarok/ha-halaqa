@@ -170,6 +170,9 @@ Elle liste les révisions et les nouveaux passages du jour :
 - un **nouveau passage** s'affiche en entier, avec **Mémorisé** et
   **Hésitant** ;
 - **▶ Écouter** lance le passage en boucle sur l'enceinte (voir § 5).
+- **🎧 Écouter ici** lit le passage dans le navigateur (téléphone, tablette,
+  ordinateur), avec le même récitateur et les mêmes répétitions que sur
+  l'enceinte ; **■ Arrêter** indique le verset en cours (3/12…).
 - **Lire une sourate** : les mêmes menus sourate, juz et page que la carte
   Khatm ouvrent n'importe quelle page pour la lire (✓ devant les sourates
   mémorisées) ; « Revenir au programme du jour » ramène aux révisions.

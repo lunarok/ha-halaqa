@@ -170,6 +170,9 @@ Kartu ini menampilkan murajaah dan bagian baru hari ini:
 - **bagian baru** ditampilkan lengkap, dengan **Sudah hafal** dan
   **Ragu-ragu**;
 - **▶ Dengarkan** memutar bagian itu berulang di speaker (lihat § 5).
+- **🎧 Dengarkan di sini** memutar bagian itu di peramban (ponsel, tablet,
+  komputer), dengan qari dan pengulangan yang sama seperti di speaker;
+  **■ Hentikan** menunjukkan ayat yang sedang diputar (3/12…).
 - **Baca surah**: menu surah, juz dan halaman yang sama dengan kartu Khatm
   membuka halaman mana pun untuk dibaca (✓ di depan surah yang sudah dihafal);
   « Kembali ke program hari ini » kembali ke murajaah.
