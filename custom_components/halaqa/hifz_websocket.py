@@ -13,11 +13,19 @@ from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers import entity_registry as er
 
 from .audio import MODES, RECITERS
-from .const import CONF_MEDIA_PLAYER, DOMAIN
+from homeassistant.util import dt as dt_util
+
+from .const import (
+    CONF_RECORDING_RETENTION,
+    CONF_USTADH_PHONE,
+    DEFAULT_RECORDING_RETENTION,
+    DOMAIN,
+)
 from .hifz import Passage
 from .hifz_coordinator import HifzCoordinator, HifzLearner
 from .review import GRADES
 from .tajweed import BUILTIN_THEMES, get_theme
+from .recording import DATA_RECORDINGS
 from .translation import KEY_PATTERN
 from .websocket import _verse_payload, async_translation_payload
 
@@ -74,6 +82,8 @@ def _learner_payload(hass: HomeAssistant, learner: HifzLearner) -> dict[str, Any
         ),
         "tajweed_theme": learner.tajweed_theme,
         "media_player": learner.media_player,
+        "ustadh_phone": learner.ustadh_phone,
+        "recording_retention": learner.recording_retention,
         "new": [_passage(p) for p in status.new_passages],
         "learned_today": status.learned_today,
         "new_per_day": status.new_per_day,
@@ -211,6 +221,12 @@ async def ws_hifz_review(
     except (ValueError, HomeAssistantError) as err:
         connection.send_error(msg["id"], "unknown_item", str(err))
         return
+    # A recording of this passage made today is linked to this review.
+    store = hass.data.get(DATA_RECORDINGS)
+    if store is not None:
+        await store.async_set_grade(
+            learner.user_id, msg["key"], msg["grade"], dt_util.now().date().isoformat()
+        )
     connection.send_result(
         msg["id"], {"learner": _learner_payload(hass, coordinator.data[learner.subentry_id])}
     )

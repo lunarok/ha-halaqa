@@ -81,7 +81,9 @@
             "reciter": "Reciter",
             "media_player": "Speaker",
             "repeat": "Repetitions",
-            "play_mode": "Repeat"
+            "play_mode": "Repeat",
+            "ustadh_phone": "Teacher's WhatsApp number",
+            "recording_retention": "Keep recordings (days)"
           },
           "data_description": {
             "user_id": "Progress is saved for this Home Assistant user.",
@@ -94,7 +96,9 @@
             "reciter": "Verse-by-verse audio from EveryAyah.com, played by the speaker itself.",
             "media_player": "Default speaker for « Listen » in the card and halaqa.play.",
             "repeat": "How many times the passage (or each verse) is played.",
-            "play_mode": "Repeat the whole passage, or each verse before the next one."
+            "play_mode": "Repeat the whole passage, or each verse before the next one.",
+            "ustadh_phone": "Optional, in international format (+44 7 …). Only used by the card's « Open WhatsApp » link, when the phone cannot share the file; Home Assistant sends nothing.",
+            "recording_retention": "Older recitation recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link."
           }
         },
         "reconfigure_hifz": {
@@ -111,7 +115,9 @@
             "media_player": "Speaker",
             "repeat": "Repetitions",
             "play_mode": "Repeat",
-            "known_surahs": "Surahs already memorized, to add"
+            "known_surahs": "Surahs already memorized, to add",
+            "ustadh_phone": "Teacher's WhatsApp number",
+            "recording_retention": "Keep recordings (days)"
           },
           "data_description": {
             "segment": "A page of the Madani mushaf (the part of each surah on it), a whole surah, or a few verses. Beginner mode, 5 verses at a time, is the default. A surah shorter than a passage is one passage.",
@@ -123,7 +129,9 @@
             "media_player": "Default speaker for « Listen » in the card and halaqa.play.",
             "repeat": "How many times the passage (or each verse) is played.",
             "play_mode": "Repeat the whole passage, or each verse before the next one.",
-            "known_surahs": "They go straight into the reviews, spread over the next two weeks. Surahs already fully memorized are not listed; unticking here removes nothing."
+            "known_surahs": "They go straight into the reviews, spread over the next two weeks. Surahs already fully memorized are not listed; unticking here removes nothing.",
+            "ustadh_phone": "Optional, in international format (+44 7 …). Only used by the card's « Open WhatsApp » link, when the phone cannot share the file; Home Assistant sends nothing.",
+            "recording_retention": "Older recitation recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link."
           }
         },
         "hadith": {
@@ -237,7 +245,8 @@
         "end_date_required": "Choose an end date for this plan.",
         "end_date_past": "The end date is in the past.",
         "kitabs_required": "Choose at least one kitab.",
-        "collection_taken": "This user already follows this collection."
+        "collection_taken": "This user already follows this collection.",
+        "invalid_phone": "Invalid number: use the international format, for example +44 7700 900123."
       },
       "abort": {
         "no_user_available": "Every Home Assistant user already has a khatm.",

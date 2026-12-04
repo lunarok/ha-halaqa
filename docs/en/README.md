@@ -136,6 +136,8 @@ later, a forgotten one comes back the next day.
 | Longest gap between two reviews | 30 days by default |
 | Surahs already memorized | added to the reviews, spread over two weeks; also in **⋮ → Reconfigure** (only surahs not yet fully memorized are listed, nothing is removed) |
 | Reciter, speaker, repetitions, repeat | for [looped listening](#5-looped-listening) |
+| Teacher's WhatsApp number | optional, international format (`+44 7…`): only used by the « Open WhatsApp » link when the phone cannot share the file |
+| Keep recordings | 90 days by default, `0` to keep everything; deleted every night |
 
 Changing the passage size or the order **loses nothing**: what is memorized
 stays in the reviews.
@@ -186,7 +188,45 @@ hide_text: true                        # review from memory
 translation: english_saheeh            # translation under the passage
 media_player: media_player.living_room # speaker for « Listen »
 header: full               # full, title (without the name), progress or none
+recording: true                  # « Record » button (default: yes)
 ```
+
+### Recording a recitation and sending it to the teacher
+
+Under each passage, **🎙️ Record** records the recitation with the phone's or
+computer's microphone. **⏹ Stop**, then listen again: **↺ Start again**
+discards it, **✓ Keep** stores it in Home Assistant.
+
+- **📤 Send to the teacher** opens the phone's share menu: pick WhatsApp, then
+  the teacher. The message leaves **from your own WhatsApp account**: Home
+  Assistant sends nothing and has no access to WhatsApp. The text gives the
+  name, the surah, the verses and the date.
+- Where files cannot be shared (often the case in the **Home Assistant
+  app**), the card offers **⬇ Download** (then share from the Files app) and,
+  if the teacher's number is set, **Open WhatsApp** with the text only. The
+  easiest on Android: open the dashboard in **Chrome** (or add it to the
+  home screen from Chrome), where sharing works.
+- **Recordings of this passage** lets you listen to your recitations from
+  day to day to hear your progress. A recording made before grading the
+  passage gets the grade (Known well, Hesitant, Forgotten). 🗑 deletes (two
+  taps). Once today's hifz is done, the card shows **All my recordings**.
+
+**Privacy**: these are often children's voices. The files stay on Home
+Assistant, in `/config/halaqa/recordings/<user>/`, and are never served from a
+public address: only someone logged in to Home Assistant can read them, and
+only the learner or an administrator. Leave them out of shared backups if
+needed.
+
+**Format**: Chrome records WebM/Opus; the integration converts it without loss
+to **Ogg/Opus** (the format of WhatsApp voice messages) with `ffmpeg`, which
+Home Assistant includes. Safari (iPhone) records AAC, encoded to Opus. Without
+`ffmpeg`, the file is kept as recorded. WhatsApp normally shows a shared audio
+file as **audio playable in the chat**, not necessarily as a « voice message »
+(green microphone): check on your phone.
+
+Recording needs an **HTTPS** connection and microphone permission (in the
+Android app: Android settings → Apps → Home Assistant → Permissions →
+Microphone). Longest recording: 15 minutes.
 
 ### Actions
 

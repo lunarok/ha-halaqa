@@ -140,6 +140,8 @@ kembali makin lama makin jarang, bagian yang lupa kembali keesokan harinya.
 | Jarak terlama antara dua murajaah | bawaan 30 hari |
 | Surah yang sudah dihafal | langsung masuk murajaah, dibagi selama dua minggu; juga lewat **⋮ → Konfigurasi ulang** (hanya surah yang belum hafal seluruhnya yang ditampilkan, tidak ada yang dihapus) |
 | Qari, speaker, pengulangan, ulangi | untuk [mendengarkan berulang](#5-mendengarkan-berulang) |
+| Nomor WhatsApp ustadz | opsional, format internasional (`+62 8…`): hanya untuk tautan « Buka WhatsApp » jika ponsel tidak bisa membagikan berkas |
+| Simpan rekaman | 90 hari secara bawaan, `0` untuk menyimpan semuanya; dihapus setiap malam |
 
 Mengubah ukuran bagian atau urutan **tidak menghilangkan apa pun**: hafalan
 tetap ada di murajaah.
@@ -191,7 +193,44 @@ hide_text: true                        # murajaah dari hafalan
 translation: indonesian_affairs        # terjemahan di bawah bagian
 media_player: media_player.ruang_tamu  # speaker untuk « Dengarkan »
 header: full               # full, title (tanpa nama), progress atau none
+recording: true                  # tombol « Rekam » (bawaan: ya)
 ```
+
+### Merekam bacaan dan mengirimkannya ke ustadz
+
+Di bawah setiap bagian, **🎙️ Rekam** merekam bacaan dengan mikrofon ponsel
+atau komputer. **⏹ Berhenti**, lalu dengarkan lagi: **↺ Ulangi** membuangnya,
+**✓ Simpan** menyimpannya di Home Assistant.
+
+- **📤 Kirim ke ustadz** membuka menu berbagi ponsel: pilih WhatsApp, lalu
+  ustadz. Pesan terkirim **dari akun WhatsApp Anda sendiri**: Home Assistant
+  tidak mengirim apa pun dan tidak punya akses ke WhatsApp. Teksnya memuat
+  nama, surah, ayat dan tanggal.
+- Jika berkas tidak bisa dibagikan (sering terjadi di **aplikasi Home
+  Assistant**), kartu menawarkan **⬇ Unduh** (lalu bagikan dari aplikasi
+  Berkas) dan, jika nomor ustadz diatur, **Buka WhatsApp** dengan teks saja.
+  Cara termudah di Android: buka dasbor di **Chrome** (atau tambahkan ke layar
+  utama dari Chrome), di sana berbagi berkas berfungsi.
+- **Rekaman bagian ini** memungkinkan mendengar ulang bacaan dari hari ke hari
+  untuk mendengar kemajuan. Rekaman yang dibuat sebelum menilai bagian itu
+  mendapat nilainya (Lancar, Ragu-ragu, Lupa). 🗑 menghapus (dua ketukan).
+  Setelah hifz hari ini selesai, kartu menampilkan **Semua rekaman saya**.
+
+**Privasi**: sering kali ini suara anak-anak. Berkas tetap di Home Assistant,
+di `/config/halaqa/recordings/<pengguna>/`, dan tidak pernah tersedia lewat
+alamat publik: hanya orang yang masuk ke Home Assistant yang bisa membukanya,
+dan hanya santri itu sendiri atau administrator.
+
+**Format**: Chrome merekam WebM/Opus; integrasi mengubahnya tanpa kehilangan
+kualitas menjadi **Ogg/Opus** (format pesan suara WhatsApp) dengan `ffmpeg`,
+yang ada di Home Assistant. Safari (iPhone) merekam AAC, dienkode ke Opus.
+WhatsApp biasanya menampilkan berkas audio yang dibagikan sebagai **audio yang
+bisa diputar di percakapan**, belum tentu sebagai « pesan suara »: periksa di
+ponsel Anda.
+
+Perekaman memerlukan koneksi **HTTPS** dan izin mikrofon (di aplikasi Android:
+Pengaturan Android → Aplikasi → Home Assistant → Izin → Mikrofon). Durasi
+maksimum: 15 menit.
 
 ### Aksi
 

@@ -15,6 +15,9 @@ from .const import (
     CONF_DIRECTION,
     CONF_MEDIA_PLAYER,
     CONF_PLAY_MODE,
+    CONF_RECORDING_RETENTION,
+    CONF_USTADH_PHONE,
+    DEFAULT_RECORDING_RETENTION,
     CONF_RECITER,
     CONF_REPEAT,
     CONF_KNOWN_SURAHS,
@@ -65,6 +68,8 @@ class HifzLearner:
     status: HifzStatus
     tajweed_theme: str
     media_player: str | None = None
+    ustadh_phone: str | None = None
+    recording_retention: int = DEFAULT_RECORDING_RETENTION
 
 
 def plan_from_subentry(subentry: ConfigSubentry) -> HifzPlan:
@@ -185,6 +190,10 @@ class HifzCoordinator(DataUpdateCoordinator[dict[str, HifzLearner]]):
                 ),
                 tajweed_theme=get_theme(sub.data.get(CONF_TAJWEED_THEME)).id,
                 media_player=sub.data.get(CONF_MEDIA_PLAYER),
+                ustadh_phone=sub.data.get(CONF_USTADH_PHONE),
+                recording_retention=int(
+                    sub.data.get(CONF_RECORDING_RETENTION, DEFAULT_RECORDING_RETENTION)
+                ),
             )
             for sub_id, sub in subs.items()
         }

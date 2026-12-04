@@ -126,6 +126,7 @@ already known with **spaced repetition**:
 | Longest gap between two reviews | 30 days by default: however well a passage is known, it comes back at least this often |
 | Surahs already memorized | added straight to the reviews, spread over the next two weeks |
 | Reciter, speaker, repetitions, repeat | for « Listen »: EveryAyah reciter (Al-Husary by default), default `media_player`, number of plays (3), whole passage or each verse |
+| Teacher's WhatsApp number, keep recordings | for recordings of the recitation, sent from the card through the phone's share menu (optional number, 90 days by default) |
 
 After each recitation the learner (or the teacher) grades it: **known well**,
 **hesitant** or **forgotten**. Known well: next review after 1 day, then 3,
