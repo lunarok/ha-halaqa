@@ -30,10 +30,16 @@ from homeassistant.helpers.selector import (
     SelectSelector,
     SelectSelectorConfig,
     SelectSelectorMode,
+    TextSelector,
+    TextSelectorConfig,
+    TextSelectorType,
 )
 from homeassistant.util import dt as dt_util
 
 from .const import (
+    CONF_RECORDING_RETENTION,
+    CONF_USTADH_PHONE,
+    DEFAULT_RECORDING_RETENTION,
     CONF_BOOK,
     CONF_DAILY_AMOUNT,
     CONF_DAYS_PER_UNIT,
@@ -282,7 +288,49 @@ def _hifz_schema(defaults: dict[str, Any]) -> dict:
                 mode=SelectSelectorMode.LIST,
             )
         ),
+        vol.Optional(
+            CONF_USTADH_PHONE,
+            description={"suggested_value": defaults.get(CONF_USTADH_PHONE)},
+        ): TextSelector(TextSelectorConfig(type=TextSelectorType.TEL)),
+        vol.Required(
+            CONF_RECORDING_RETENTION,
+            default=defaults.get(CONF_RECORDING_RETENTION, DEFAULT_RECORDING_RETENTION),
+        ): NumberSelector(
+            NumberSelectorConfig(
+                min=0, max=3650, mode=NumberSelectorMode.BOX, unit_of_measurement="d"
+            )
+        ),
     }
+
+
+def normalize_phone(value: str | None) -> str | None:
+    """International number in digits only, as wa.me wants it, or None.
+
+    « +33 6 12 34 56 78 » and « 0033612345678 » give « 33612345678 ». A
+    national number (starting with a single 0) is refused: wa.me needs the
+    country code. Raises ValueError for anything that is not a number.
+    """
+    if not value or not value.strip():
+        return None
+    text = value.strip()
+    if text.startswith("+"):
+        text = text[1:]
+    elif text.startswith("00"):
+        text = text[2:]
+    elif text.startswith("0"):
+        raise ValueError("national")
+    digits = "".join(c for c in text if c.isdigit())
+    if "".join(c for c in text if c not in " .-()/") != digits or not 8 <= len(digits) <= 15:
+        raise ValueError("invalid")
+    return digits
+
+
+def _phone_errors(user_input: dict[str, Any]) -> dict[str, str]:
+    try:
+        normalize_phone(user_input.get(CONF_USTADH_PHONE))
+    except ValueError:
+        return {CONF_USTADH_PHONE: "invalid_phone"}
+    return {}
 
 
 def _hifz_data(user_input: dict[str, Any]) -> dict[str, Any]:
@@ -298,9 +346,16 @@ def _hifz_data(user_input: dict[str, Any]) -> dict[str, Any]:
         CONF_RECITER: user_input[CONF_RECITER],
         CONF_REPEAT: int(user_input[CONF_REPEAT]),
         CONF_PLAY_MODE: user_input[CONF_PLAY_MODE],
+        CONF_RECORDING_RETENTION: int(
+            user_input.get(CONF_RECORDING_RETENTION, DEFAULT_RECORDING_RETENTION)
+        ),
     } | (
         {CONF_MEDIA_PLAYER: user_input[CONF_MEDIA_PLAYER]}
         if user_input.get(CONF_MEDIA_PLAYER)
+        else {}
+    ) | (
+        {CONF_USTADH_PHONE: phone}
+        if (phone := normalize_phone(user_input.get(CONF_USTADH_PHONE)))
         else {}
     )
 
@@ -566,7 +621,8 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
         if not options:
             return self.async_abort(reason="no_user_available_hifz")
 
-        if user_input is not None:
+        errors = _phone_errors(user_input) if user_input is not None else {}
+        if user_input is not None and not errors:
             user_id = user_input[CONF_USER_ID]
             label = next(o["label"] for o in options if o["value"] == user_id)
             return self.async_create_entry(
@@ -591,7 +647,9 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
                 **_known_field(CONF_KNOWN_SURAHS, await self._surah_options()),
             }
         )
-        return self.async_show_form(step_id="hifz", data_schema=schema)
+        if user_input is not None:
+            schema = self.add_suggested_values_to_schema(schema, user_input)
+        return self.async_show_form(step_id="hifz", data_schema=schema, errors=errors)
 
     async def async_step_hadith(
         self, user_input: dict[str, Any] | None = None
@@ -919,7 +977,8 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
         offered again; nothing is ever removed from here.
         """
         subentry = self._get_reconfigure_subentry()
-        if user_input is not None:
+        errors = _phone_errors(user_input) if user_input is not None else {}
+        if user_input is not None and not errors:
             known = [int(s) for s in user_input.get(CONF_KNOWN_SURAHS, [])]
             return self.async_update_and_abort(
                 self._get_entry(),
@@ -938,12 +997,13 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
             step_id="reconfigure_hifz",
             data_schema=vol.Schema(
                 {
-                    **_hifz_schema(dict(subentry.data)),
+                    **_hifz_schema(dict(subentry.data) | (user_input or {})),
                     **_known_field(
                         CONF_KNOWN_SURAHS, await self._surah_options(memorized)
                     ),
                 }
             ),
+            errors=errors,
         )
 
     async def async_step_reconfigure_hadith(

@@ -12,6 +12,7 @@ import { customElement, property, state } from "lit/decorators.js";
 import { arabicNumber, t } from "./i18n";
 import { ht, type HifzKey } from "./hifz-i18n";
 import { checkHeader, headerField, headerMode } from "./header";
+import "./recorder";
 import type {
   HomeAssistant,
   IndexResult,
@@ -48,6 +49,8 @@ interface HifzLearner {
   device_id: string | null;
   due_entity_id: string | null;
   media_player: string | null;
+  ustadh_phone: string | null;
+  recording_retention: number;
   tajweed_theme?: string;
   new: HifzPassage[];
   due: HifzPassage[];
@@ -84,6 +87,10 @@ export interface HifzCardConfig {
   media_player?: string;
   header?: string;
   show_name?: boolean;
+  /** Record the recitation under the passage (default true). */
+  recording?: boolean;
+  /** Test: also share the file as the browser recorded it (webm on Android). */
+  share_original?: boolean;
 }
 
 /** @font-face must live in the document: fonts declared in a shadow root are ignored. */
@@ -425,6 +432,29 @@ export class HalaqaHifzCard extends LitElement {
     }
   }
 
+  /** Surah name in the text sent with a recording (Arabic name in Arabic). */
+  private _surahLabel = (surah: number): string => {
+    const s = this._status?.surahs[String(surah)];
+    if (!s) return String(surah);
+    return (this._lang ?? "").startsWith("ar") ? s.name_ar : s.name;
+  };
+
+  /** Record, keep and send the recitation of a passage (or list them all, without key). */
+  private _recorder(key?: string, kind: "new" | "review" | "free" = "free") {
+    const learner = this._status?.learner;
+    if (this._config?.recording === false || !learner) return nothing;
+    return html`<halaqa-recorder
+      .hass=${this.hass}
+      .subentryId=${this._config?.learner}
+      .passageKey=${key}
+      .kind=${kind}
+      .learnerName=${learner.name}
+      .surahName=${this._surahLabel}
+      .ustadhPhone=${learner.ustadh_phone}
+      .shareOriginal=${this._config?.share_original === true}
+    ></halaqa-recorder>`;
+  }
+
   private _surahName(surah: number): string {
     const s = this._status?.surahs[String(surah)];
     return s ? `${s.name_ar} · ${s.name}` : String(surah);
@@ -488,6 +518,7 @@ export class HalaqaHifzCard extends LitElement {
       <div class="big">✓ ${this._t("done")}</div>
       ${learner.plan_finished ? html`<div>${this._t("plan_finished")}</div>` : nothing}
       ${next ? html`<div class="sub">${this._t("next_review", { date: next })}</div>` : nothing}
+      ${this._browse ? nothing : this._recorder()}
     </div>`;
   }
 
@@ -630,7 +661,8 @@ export class HalaqaHifzCard extends LitElement {
         ? html`<div class="tools">
             <span class="sub">${this._passageLabel(pageKey)}</span>
             ${this._playButtons(pageKey)}
-          </div>`
+          </div>
+          ${this._recorder(pageKey)}`
         : nothing}
       ${this._audioError
         ? html`<div class="sub warn center">${this._t("audio_error")}</div>`
@@ -751,6 +783,7 @@ export class HalaqaHifzCard extends LitElement {
         ${this._audioError
           ? html`<div class="sub warn center">${this._t("audio_error")}</div>`
           : nothing}
+        ${this._recorder(this._selected, isNew ? "new" : "review")}
         <div class="grades">
           ${isNew
             ? html`
@@ -1116,12 +1149,14 @@ export class HalaqaHifzCardEditor extends LitElement {
       { name: "media_player", selector: { entity: { domain: "media_player" } } },
       { name: "font_size", selector: { number: { min: 16, max: 64, mode: "box" } } },
       { name: "hide_text", selector: { boolean: {} } },
+      { name: "recording", selector: { boolean: {} } },
       headerField((h) => ht(this.hass?.language, `header_${h}` as HifzKey)),
     ];
   }
 
   private _label = (field: { name: string }): string => {
     if (field.name === "translation") return t(this.hass?.language, "translation");
+    if (field.name === "recording") return ht(this.hass?.language, "rec_option");
     const key = (field.name === "hide_text" ? "hide_text_default" : field.name) as HifzKey;
     return ht(this.hass?.language, key);
   };
@@ -1142,7 +1177,12 @@ export class HalaqaHifzCardEditor extends LitElement {
     if (!this.hass || !this._config) return nothing;
     return html`<ha-form
       .hass=${this.hass}
-      .data=${{ hide_text: true, header: headerMode(this._config), ...this._config }}
+      .data=${{
+        hide_text: true,
+        recording: true,
+        header: headerMode(this._config),
+        ...this._config,
+      }}
       .schema=${this._schema}
       .computeLabel=${this._label}
       @value-changed=${this._changed}

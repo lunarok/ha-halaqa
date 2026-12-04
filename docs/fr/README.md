@@ -140,6 +140,8 @@ en plus tard, un passage oublié revient dès le lendemain.
 | Écart maximal entre deux révisions | 30 jours par défaut |
 | Sourates déjà mémorisées | ajoutées aux révisions, réparties sur deux semaines ; aussi en **⋮ → Reconfigurer** (seules les sourates pas encore entièrement mémorisées sont proposées, rien n'est retiré) |
 | Récitateur, enceinte, répétitions, répéter | pour l'[écoute en boucle](#5-écoute-en-boucle) |
+| Numéro WhatsApp de l'ustadh | facultatif, format international (`+33 6…`) : sert seulement au lien « Ouvrir WhatsApp » quand le téléphone ne sait pas partager le fichier |
+| Conservation des enregistrements | 90 jours par défaut, `0` pour tout garder ; suppression chaque nuit |
 
 Changer la taille des passages ou l'ordre ne fait **rien perdre** : ce qui est
 mémorisé reste dans les révisions.
@@ -191,7 +193,48 @@ hide_text: true                  # réviser de mémoire
 translation: french_rashid       # traduction sous le passage
 media_player: media_player.salon # enceinte pour « Écouter »
 header: full               # full, title (sans le nom), progress ou none
+recording: true                  # bouton « Enregistrer » (par défaut : oui)
 ```
+
+### Enregistrer sa récitation et l'envoyer à l'ustadh
+
+Sous chaque passage, **🎙️ Enregistrer** enregistre la récitation avec le
+micro du téléphone ou de l'ordinateur. **⏹ Arrêter**, puis réécoutez :
+**↺ Recommencer** efface, **✓ Garder** l'enregistre dans Home Assistant.
+
+- **📤 Envoyer à l'ustadh** ouvre le menu de partage du téléphone : choisissez
+  WhatsApp, puis l'ustadh. Le message part **de votre propre compte
+  WhatsApp** : Home Assistant n'envoie rien et n'a aucun accès à WhatsApp. Le
+  texte joint donne le prénom, la sourate, les versets et la date.
+- Si le partage de fichier n'est pas possible (c'est souvent le cas dans
+  **l'appli Home Assistant**), la carte propose **⬇ Télécharger** (puis
+  partager depuis l'appli Fichiers) et, si le numéro de l'ustadh est réglé,
+  **Ouvrir WhatsApp** avec le texte seul. Le plus simple sur Android : ouvrir
+  le tableau de bord dans **Chrome** (ou l'ajouter à l'écran d'accueil depuis
+  Chrome), où le partage fonctionne.
+- La liste **Enregistrements de ce passage** permet de réécouter ses
+  récitations d'un jour à l'autre pour entendre ses progrès. Un enregistrement
+  fait avant de noter le passage reçoit la note (Bien su, Hésitant, Oublié).
+  🗑 supprime (deux appuis). Une fois le hifz du jour terminé, la carte
+  affiche **Tous mes enregistrements**.
+
+**Confidentialité** : ce sont souvent des voix d'enfants. Les fichiers restent
+sur Home Assistant, dans `/config/halaqa/recordings/<utilisateur>/`, et ne sont
+jamais servis par une adresse publique : seule une personne connectée à Home
+Assistant les lit, et seulement l'apprenant lui-même ou un administrateur.
+Pensez à les exclure des sauvegardes partagées si besoin.
+
+**Format** : Chrome enregistre en WebM/Opus ; l'intégration le convertit sans
+perte en **Ogg/Opus** (le format des vocaux WhatsApp) avec `ffmpeg`, présent
+dans Home Assistant. Safari (iPhone) enregistre en AAC, réencodé en Opus. Sans
+`ffmpeg`, le fichier est gardé tel quel. WhatsApp affiche en principe un
+fichier audio partagé comme un **audio lisible dans la conversation**, pas
+forcément comme un « message vocal » (micro vert) : à vérifier sur votre
+téléphone.
+
+L'enregistrement demande une connexion **HTTPS** et l'autorisation du micro
+(dans l'appli Android : Paramètres Android → Applis → Home Assistant →
+Autorisations → Micro). Durée maximale : 15 minutes.
 
 ### Actions
 

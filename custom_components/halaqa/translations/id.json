@@ -81,7 +81,9 @@
             "reciter": "Qari",
             "media_player": "Speaker",
             "repeat": "Pengulangan",
-            "play_mode": "Ulangi"
+            "play_mode": "Ulangi",
+            "ustadh_phone": "Nomor WhatsApp ustadz",
+            "recording_retention": "Simpan rekaman (hari)"
           },
           "data_description": {
             "user_id": "Kemajuan disimpan untuk pengguna Home Assistant ini.",
@@ -94,7 +96,9 @@
             "reciter": "Audio per ayat dari EveryAyah.com, diputar langsung oleh speaker.",
             "media_player": "Speaker bawaan untuk « Dengarkan » di kartu dan halaqa.play.",
             "repeat": "Berapa kali bagian (atau setiap ayat) diputar.",
-            "play_mode": "Ulangi seluruh bagian, atau setiap ayat sebelum ayat berikutnya."
+            "play_mode": "Ulangi seluruh bagian, atau setiap ayat sebelum ayat berikutnya.",
+            "ustadh_phone": "Opsional, dalam format internasional (+62 8 …). Hanya dipakai untuk tautan « Buka WhatsApp » di kartu, jika ponsel tidak bisa membagikan berkas; Home Assistant tidak mengirim apa pun.",
+            "recording_retention": "Rekaman bacaan yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik."
           }
         },
         "reconfigure_hifz": {
@@ -111,7 +115,9 @@
             "media_player": "Speaker",
             "repeat": "Pengulangan",
             "play_mode": "Ulangi",
-            "known_surahs": "Tambah surah yang sudah dihafal"
+            "known_surahs": "Tambah surah yang sudah dihafal",
+            "ustadh_phone": "Nomor WhatsApp ustadz",
+            "recording_retention": "Simpan rekaman (hari)"
           },
           "data_description": {
             "segment": "Satu halaman mushaf Madinah, satu surah penuh, atau beberapa ayat. Mode pemula, 5 ayat sekali hafal, adalah bawaan. Surah yang lebih pendek dari satu bagian menjadi satu bagian.",
@@ -123,7 +129,9 @@
             "media_player": "Speaker bawaan untuk « Dengarkan » di kartu dan halaqa.play.",
             "repeat": "Berapa kali bagian (atau setiap ayat) diputar.",
             "play_mode": "Ulangi seluruh bagian, atau setiap ayat sebelum ayat berikutnya.",
-            "known_surahs": "Langsung masuk ke murajaah, dibagi selama dua minggu ke depan. Surah yang sudah dihafal seluruhnya tidak ditampilkan; tidak ada yang dihapus dari sini."
+            "known_surahs": "Langsung masuk ke murajaah, dibagi selama dua minggu ke depan. Surah yang sudah dihafal seluruhnya tidak ditampilkan; tidak ada yang dihapus dari sini.",
+            "ustadh_phone": "Opsional, dalam format internasional (+62 8 …). Hanya dipakai untuk tautan « Buka WhatsApp » di kartu, jika ponsel tidak bisa membagikan berkas; Home Assistant tidak mengirim apa pun.",
+            "recording_retention": "Rekaman bacaan yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik."
           }
         },
         "hadith": {
@@ -237,7 +245,8 @@
         "end_date_required": "Pilih tanggal selesai untuk rencana ini.",
         "end_date_past": "Tanggal selesai sudah lewat.",
         "kitabs_required": "Pilih minimal satu bab.",
-        "collection_taken": "Pengguna ini sudah mengikuti kumpulan ini."
+        "collection_taken": "Pengguna ini sudah mengikuti kumpulan ini.",
+        "invalid_phone": "Nomor tidak valid: gunakan format internasional, misalnya +62 812 3456 7890."
       },
       "abort": {
         "no_user_available": "Semua pengguna Home Assistant sudah memiliki khatam.",

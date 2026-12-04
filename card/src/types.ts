@@ -111,6 +111,8 @@ export interface HomeAssistant {
   states: Record<string, { state: string; last_updated: string }>;
   user?: { id: string; name: string };
   callWS<T>(msg: Record<string, unknown>): Promise<T>;
+  /** fetch() with the user's access token (authenticated Home Assistant API). */
+  fetchWithAuth(path: string, init?: RequestInit): Promise<Response>;
   callService(
     domain: string,
     service: string,

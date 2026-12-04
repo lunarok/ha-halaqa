@@ -29,6 +29,7 @@ from .hadith_library import async_get_libraries
 from .hadith_websocket import async_setup_hadith_websocket
 from .hifz_coordinator import HifzCoordinator
 from .hifz_websocket import async_setup_hifz_websocket
+from .recording_websocket import async_setup_recordings, recordings, retention_by_user
 from .services import async_setup_services
 from .source import BundledMadaniSource, QuranDataSource
 from .store import HalaqaStore
@@ -62,6 +63,7 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
     async_setup_hifz_websocket(hass)
     async_setup_hadith_websocket(hass)
     async_setup_fiqh_websocket(hass)
+    async_setup_recordings(hass)
     await async_register_frontend(hass)
     return True
 
@@ -96,6 +98,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: HalaqaConfigEntry) -> bo
         await hadith.async_refresh()
         await fiqh.async_refresh()
         hadith.async_download_texts()  # a new download once a month
+        await recordings(hass).async_purge(retention_by_user(hass))
 
     entry.async_on_unload(
         async_track_time_change(hass, _midnight, hour=0, minute=0, second=5)
@@ -103,6 +106,12 @@ async def async_setup_entry(hass: HomeAssistant, entry: HalaqaConfigEntry) -> bo
     entry.async_on_unload(entry.add_update_listener(_async_reload))
 
     await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)
+    # Old recordings go at startup too, not only at midnight
+    entry.async_create_background_task(
+        hass,
+        recordings(hass).async_purge(retention_by_user(hass)),
+        "halaqa_purge_recordings",
+    )
     return True
 
 

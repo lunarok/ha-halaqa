@@ -66,6 +66,10 @@ CONF_RECITER: Final = "reciter"
 CONF_MEDIA_PLAYER: Final = "media_player"
 CONF_REPEAT: Final = "repeat"
 CONF_PLAY_MODE: Final = "play_mode"
+# Recordings of the recitation (sent to the teacher from the phone)
+CONF_USTADH_PHONE: Final = "ustadh_phone"
+CONF_RECORDING_RETENTION: Final = "recording_retention"
+DEFAULT_RECORDING_RETENTION: Final = 90
 
 # Hadith subentry data keys
 CONF_LANGUAGE: Final = "language"
