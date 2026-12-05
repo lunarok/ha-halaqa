@@ -15,6 +15,8 @@ from .const import DOMAIN, UNIT_JUZ
 from .coordinator import HalaqaCoordinator, LearnerStatus
 from .source import Verse
 from .tajweed import BUILTIN_THEMES, get_theme, segments
+from .tafsir import LANGUAGES as TAFSIR_LANGUAGES
+from .tafsir import TAFSIRS, async_tafsir_payload
 from .translation import KEY_PATTERN, get_manager
 
 # Surahs whose first verse does not open with the basmala in the Tanzil text.
@@ -186,6 +188,8 @@ async def ws_index(
         vol.Optional("subentry_id"): str,
         vol.Optional("theme"): vol.In(list(BUILTIN_THEMES)),
         vol.Optional("translation"): vol.All(str, vol.Match(KEY_PATTERN)),
+        vol.Optional("tafsir"): vol.In(list(TAFSIRS)),
+        vol.Optional("tafsir_lang"): vol.In(list(TAFSIR_LANGUAGES)),
     }
 )
 @websocket_api.async_response
@@ -224,10 +228,22 @@ async def ws_page(
         else None
     )
 
+    tafsir = (
+        await async_tafsir_payload(
+            hass,
+            msg["tafsir"],
+            msg.get("tafsir_lang", "ar"),
+            [(v.surah, v.ayah) for v in verses],
+        )
+        if msg.get("tafsir")
+        else None
+    )
+
     connection.send_result(
         msg["id"],
         {
             "translation": translation,
+            "tafsir": tafsir,
             "page": page,
             "page_count": page_count,
             "juz": verses[0].juz,
