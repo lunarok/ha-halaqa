@@ -10,11 +10,13 @@ from homeassistant.config_entries import ConfigEntryState
 from homeassistant.core import HomeAssistant, callback
 from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers import entity_registry as er
+from homeassistant.util import dt as dt_util
 
 from .const import DOMAIN
 from .fiqh import unit_id_of, unit_key
 from .fiqh_coordinator import FiqhCoordinator, FiqhLearner
 from .fiqh_library import DEFAULT_LANGUAGE, LANGUAGES, FiqhBook, localized
+from .recording import DATA_RECORDINGS
 from .review import GRADES
 
 
@@ -228,6 +230,12 @@ async def ws_fiqh_review(
         connection.send_error(msg["id"], "unknown_item", "Unknown unit")
         return
     await coordinator.async_review(learner.subentry_id, msg["grade"], msg["key"])
+    # A recording of this item made today is linked to this review.
+    store = hass.data.get(DATA_RECORDINGS)
+    if store is not None:
+        await store.async_set_grade(
+            learner.user_id, str(msg["key"]), msg["grade"], dt_util.now().date().isoformat()
+        )
     connection.send_result(
         msg["id"],
         {"learner": _learner_payload(hass, coordinator.data[learner.subentry_id])},

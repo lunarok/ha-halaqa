@@ -1,4 +1,4 @@
-"""Recordings of the recitation: HTTP views and WebSocket API of the card."""
+"""Recordings made in the cards: HTTP views and WebSocket API."""
 
 from __future__ import annotations
 
@@ -7,18 +7,20 @@ from typing import Any
 import voluptuous as vol
 from homeassistant.auth.models import User
 from homeassistant.components import websocket_api
-from homeassistant.config_entries import ConfigEntryState
+from homeassistant.config_entries import ConfigEntryState, ConfigSubentry
 from homeassistant.core import HomeAssistant, callback
 
 from .const import (
     CONF_RECORDING_RETENTION,
     CONF_USER_ID,
+    CONF_USTADH_PHONE,
     DEFAULT_RECORDING_RETENTION,
     DOMAIN,
+    SUBENTRY_LEARNER,
 )
-from .hifz_coordinator import HifzCoordinator
 from .recording import (
     DATA_RECORDINGS,
+    MODULES,
     RecordingFileView,
     RecordingStore,
     RecordingUploadView,
@@ -26,10 +28,15 @@ from .recording import (
 )
 
 
-def _coordinator(hass: HomeAssistant) -> HifzCoordinator | None:
+def _subentries(hass: HomeAssistant) -> dict[str, ConfigSubentry] | None:
+    """Every device (learner subentry) of every module, None when not loaded."""
     for entry in hass.config_entries.async_entries(DOMAIN):
         if entry.state is ConfigEntryState.LOADED:
-            return entry.runtime_data.hifz
+            return {
+                sub_id: sub
+                for sub_id, sub in entry.subentries.items()
+                if sub.subentry_type == SUBENTRY_LEARNER
+            }
     return None
 
 
@@ -44,18 +51,17 @@ def resolve_owner(
 ) -> str | None:
     """Return the user id whose recordings are used, or None if not allowed.
 
-    The learner of a hifz device (``subentry_id``, as the card's « learner »
-    option), else the connected user's own hifz. Only the learner and the
-    administrators may record, list, play or delete a learner's recordings.
+    The user of a device of any module (``subentry_id``, as the card's
+    « learner » option): only that user and the administrators may record,
+    list, play or delete them. Without a device, the connected user's own
+    recordings, even with no module (a teacher recording a lesson).
     """
-    coordinator = _coordinator(hass)
-    if coordinator is None:
+    subs = _subentries(hass)
+    if subs is None:
         return None
-    subs = coordinator.module_subentries()
-    if subentry_id:
-        sub = subs.get(subentry_id)
-    else:
-        sub = coordinator.subentry_for_user(user.id)
+    if not subentry_id:
+        return user.id
+    sub = subs.get(subentry_id)
     if sub is None:
         return None
     owner = sub.data[CONF_USER_ID]
@@ -65,16 +71,36 @@ def resolve_owner(
 
 
 def retention_by_user(hass: HomeAssistant) -> dict[str, int]:
-    """Retention in days of each hifz learner (0: keep everything)."""
-    coordinator = _coordinator(hass)
-    if coordinator is None:
-        return {}
-    return {
-        sub.data[CONF_USER_ID]: int(
-            sub.data.get(CONF_RECORDING_RETENTION, DEFAULT_RECORDING_RETENTION)
-        )
-        for sub in coordinator.module_subentries().values()
-    }
+    """Retention in days of the users who chose one (0: keep everything).
+
+    Recordings are kept by user, whatever the module: when a user's devices
+    disagree, the longest retention wins.
+    """
+    result: dict[str, int] = {}
+    for sub in (_subentries(hass) or {}).values():
+        if CONF_RECORDING_RETENTION not in sub.data:
+            continue
+        user_id = sub.data[CONF_USER_ID]
+        days = int(sub.data[CONF_RECORDING_RETENTION])
+        current = result.get(user_id)
+        if current is None or days == 0 or (current != 0 and days > current):
+            result[user_id] = days
+    return result
+
+
+def share_phone(hass: HomeAssistant, owner: str, subentry_id: str | None) -> str | None:
+    """WhatsApp number for the « Open WhatsApp » link: the device's, else the user's."""
+    subs = _subentries(hass) or {}
+    if subentry_id and (sub := subs.get(subentry_id)) and sub.data.get(CONF_USTADH_PHONE):
+        return sub.data[CONF_USTADH_PHONE]
+    return next(
+        (
+            sub.data[CONF_USTADH_PHONE]
+            for sub in subs.values()
+            if sub.data[CONF_USER_ID] == owner and sub.data.get(CONF_USTADH_PHONE)
+        ),
+        None,
+    )
 
 
 @callback
@@ -92,23 +118,30 @@ def async_setup_recordings(hass: HomeAssistant) -> None:
         vol.Required("type"): "halaqa/recordings/list",
         vol.Optional("subentry_id"): str,
         vol.Optional("key"): str,
+        vol.Optional("module"): vol.In(MODULES),
     }
 )
 @websocket_api.async_response
 async def ws_recordings_list(
     hass: HomeAssistant, connection: websocket_api.ActiveConnection, msg: dict
 ) -> None:
-    """Recordings of a learner, most recent first (of one passage if ``key``)."""
+    """Recordings of a user, most recent first.
+
+    Of one item if ``key``, of one card if ``module``.
+    """
     owner = resolve_owner(hass, connection.user, msg.get("subentry_id"))
     if owner is None:
         connection.send_error(msg["id"], "unknown_learner", "Unknown learner")
         return
-    items: list[dict[str, Any]] = await recordings(hass).async_list(owner, msg.get("key"))
+    items: list[dict[str, Any]] = await recordings(hass).async_list(
+        owner, msg.get("key"), msg.get("module")
+    )
     connection.send_result(
         msg["id"],
         {
             "recordings": [public_meta(m) for m in items],
             "retention": retention_by_user(hass).get(owner, DEFAULT_RECORDING_RETENTION),
+            "phone": share_phone(hass, owner, msg.get("subentry_id")),
         },
     )
 
@@ -124,7 +157,7 @@ async def ws_recordings_list(
 async def ws_recordings_delete(
     hass: HomeAssistant, connection: websocket_api.ActiveConnection, msg: dict
 ) -> None:
-    """Delete one recording of a learner."""
+    """Delete one recording of a user."""
     owner = resolve_owner(hass, connection.user, msg.get("subentry_id"))
     if owner is None:
         connection.send_error(msg["id"], "unknown_learner", "Unknown learner")

@@ -13,6 +13,8 @@ import { customElement, property, state } from "lit/decorators.js";
 
 import { fqt, type FiqhKey } from "./fiqh-i18n";
 import { checkHeader, headerField, headerMode } from "./header";
+import "./recorder";
+import { rt } from "./recorder-i18n";
 import type { HomeAssistant } from "./types";
 
 const FONT_FAMILY = "Halaqa Amiri Quran";
@@ -102,6 +104,8 @@ export interface FiqhCardConfig {
   display?: (typeof DISPLAYS)[number];
   header?: string;
   show_name?: boolean;
+  /** Record, download and share (default true). */
+  recording?: boolean;
 }
 
 /** @font-face must live in the document: fonts declared in a shadow root are ignored. */
@@ -269,6 +273,33 @@ export class HalaqaFiqhCard extends LitElement {
     }
   }
 
+  /** Recite the section shown, or record freely (a lesson), and share. */
+  private _renderRecorder() {
+    const learner = this._status?.learner;
+    if (this._config?.recording === false || !learner) return nothing;
+    const data = this._unit;
+    const id = data && this._selected === data.unit.id ? data.unit.id : undefined;
+    const kind = !id || !this._isToday(id) ? "free" : this._isNew(id) ? "new" : "review";
+    return html`<div class="rec">
+      <halaqa-recorder
+        .hass=${this.hass}
+        .module=${"fiqh"}
+        .subentryId=${this._config?.learner}
+        .passageKey=${id ? data!.key : undefined}
+        .kind=${kind}
+        .learnerName=${learner.name}
+        .itemName=${this._itemName}
+      ></halaqa-recorder>
+    </div>`;
+  }
+
+  /** Title of a section, for the text shared with a recording. */
+  private _itemName = (key: string): string | undefined => {
+    const id = key.startsWith("fiqh:") ? key.slice(5) : key;
+    const title = this._title(id);
+    return title === id ? undefined : title;
+  };
+
   private _title(id: string): string {
     for (const kitab of this._status?.book?.kitabs ?? []) {
       const unit = kitab.units.find((u) => u.id === id);
@@ -331,7 +362,7 @@ export class HalaqaFiqhCard extends LitElement {
             : this._renderToday()
           : nothing}
         ${book ? this._renderBrowse(book, learner) : nothing} ${this._renderUnit()}
-        ${this._renderFooter()}
+        ${this._renderRecorder()} ${this._renderFooter()}
       </ha-card>
     `;
   }
@@ -718,6 +749,9 @@ export class HalaqaFiqhCard extends LitElement {
     .footer {
       padding: 4px 16px 8px;
     }
+    .rec {
+      padding: 8px 16px;
+    }
     summary {
       cursor: pointer;
       color: var(--secondary-text-color);
@@ -795,11 +829,13 @@ export class HalaqaFiqhCardEditor extends LitElement {
         },
       },
       { name: "hide_text", selector: { boolean: {} } },
+      { name: "recording", selector: { boolean: {} } },
       headerField((h) => fqt(lang, `header_${h}` as FiqhKey)),
     ];
   }
 
   private _label = (field: { name: string }): string => {
+    if (field.name === "recording") return rt(this.hass?.language, "rec_option");
     const key = (field.name === "hide_text" ? "hide_text_default" : field.name) as FiqhKey;
     return fqt(this.hass?.language, key);
   };
@@ -820,7 +856,13 @@ export class HalaqaFiqhCardEditor extends LitElement {
     if (!this.hass || !this._config) return nothing;
     return html`<ha-form
       .hass=${this.hass}
-      .data=${{ hide_text: true, display: "both", header: headerMode(this._config), ...this._config }}
+      .data=${{
+        hide_text: true,
+        display: "both",
+        recording: true,
+        header: headerMode(this._config),
+        ...this._config,
+      }}
       .schema=${this._schema}
       .computeLabel=${this._label}
       @value-changed=${this._changed}

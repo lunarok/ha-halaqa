@@ -37,7 +37,9 @@
             "days": "Nombre de jours",
             "end_date": "Date de fin",
             "daily_amount": "Unités par jour",
-            "tajweed_theme": "Couleurs du tajwid"
+            "tajweed_theme": "Couleurs du tajwid",
+            "ustadh_phone": "Numéro WhatsApp pour le partage",
+            "recording_retention": "Conservation des enregistrements (jours)"
           },
           "data_description": {
             "user_id": "La progression est enregistrée pour cet utilisateur Home Assistant.",
@@ -45,7 +47,9 @@
             "days": "Utilisé par le plan « en N jours ».",
             "end_date": "Utilisée par le plan « avant une date ».",
             "daily_amount": "Utilisé par le plan « quantité fixe par jour », en pages ou en juz.",
-            "tajweed_theme": "Code couleur des règles de tajwid dans la carte."
+            "tajweed_theme": "Code couleur des règles de tajwid dans la carte.",
+            "ustadh_phone": "Facultatif, au format international (+33 6 …). Sert seulement au lien « Ouvrir WhatsApp » de la carte, quand le téléphone ne sait pas partager le fichier ; rien n'est envoyé par Home Assistant.",
+            "recording_retention": "Les enregistrements plus anciens sont supprimés chaque nuit. 0 : les garder tous. Ils restent sur Home Assistant, sans lien public. La durée vaut pour tous les enregistrements de cet utilisateur : si ses modules en indiquent plusieurs, la plus longue s'applique."
           }
         },
         "reconfigure": {
@@ -56,14 +60,18 @@
             "days": "Nombre de jours",
             "end_date": "Date de fin",
             "daily_amount": "Unités par jour",
-            "tajweed_theme": "Couleurs du tajwid"
+            "tajweed_theme": "Couleurs du tajwid",
+            "ustadh_phone": "Numéro WhatsApp pour le partage",
+            "recording_retention": "Conservation des enregistrements (jours)"
           },
           "data_description": {
             "pace": "Finir en un nombre de jours, avant une date (par exemple la fin du Ramadan), ou lire une quantité fixe chaque jour.",
             "days": "Utilisé par le plan « en N jours ».",
             "end_date": "Utilisée par le plan « avant une date ».",
             "daily_amount": "Utilisé par le plan « quantité fixe par jour », en pages ou en juz.",
-            "tajweed_theme": "Code couleur des règles de tajwid dans la carte."
+            "tajweed_theme": "Code couleur des règles de tajwid dans la carte.",
+            "ustadh_phone": "Facultatif, au format international (+33 6 …). Sert seulement au lien « Ouvrir WhatsApp » de la carte, quand le téléphone ne sait pas partager le fichier ; rien n'est envoyé par Home Assistant.",
+            "recording_retention": "Les enregistrements plus anciens sont supprimés chaque nuit. 0 : les garder tous. Ils restent sur Home Assistant, sans lien public. La durée vaut pour tous les enregistrements de cet utilisateur : si ses modules en indiquent plusieurs, la plus longue s'applique."
           }
         },
         "hifz": {
@@ -82,7 +90,7 @@
             "media_player": "Enceinte",
             "repeat": "Répétitions",
             "play_mode": "Répéter",
-            "ustadh_phone": "Numéro WhatsApp de l'ustadh",
+            "ustadh_phone": "Numéro WhatsApp pour le partage",
             "recording_retention": "Conservation des enregistrements (jours)"
           },
           "data_description": {
@@ -98,7 +106,7 @@
             "repeat": "Nombre de lectures du passage (ou de chaque verset).",
             "play_mode": "Répéter le passage entier, ou chaque verset avant le suivant.",
             "ustadh_phone": "Facultatif, au format international (+33 6 …). Sert seulement au lien « Ouvrir WhatsApp » de la carte, quand le téléphone ne sait pas partager le fichier ; rien n'est envoyé par Home Assistant.",
-            "recording_retention": "Les enregistrements de récitation plus anciens sont supprimés chaque nuit. 0 : les garder tous. Ils restent sur Home Assistant, sans lien public."
+            "recording_retention": "Les enregistrements plus anciens sont supprimés chaque nuit. 0 : les garder tous. Ils restent sur Home Assistant, sans lien public. La durée vaut pour tous les enregistrements de cet utilisateur : si ses modules en indiquent plusieurs, la plus longue s'applique."
           }
         },
         "reconfigure_hifz": {
@@ -116,7 +124,7 @@
             "repeat": "Répétitions",
             "play_mode": "Répéter",
             "known_surahs": "Sourates déjà mémorisées à ajouter",
-            "ustadh_phone": "Numéro WhatsApp de l'ustadh",
+            "ustadh_phone": "Numéro WhatsApp pour le partage",
             "recording_retention": "Conservation des enregistrements (jours)"
           },
           "data_description": {
@@ -131,7 +139,7 @@
             "play_mode": "Répéter le passage entier, ou chaque verset avant le suivant.",
             "known_surahs": "Elles entrent directement dans les révisions, réparties sur les deux semaines suivantes. Les sourates déjà entièrement mémorisées ne sont pas proposées ; décocher ici ne retire rien.",
             "ustadh_phone": "Facultatif, au format international (+33 6 …). Sert seulement au lien « Ouvrir WhatsApp » de la carte, quand le téléphone ne sait pas partager le fichier ; rien n'est envoyé par Home Assistant.",
-            "recording_retention": "Les enregistrements de récitation plus anciens sont supprimés chaque nuit. 0 : les garder tous. Ils restent sur Home Assistant, sans lien public."
+            "recording_retention": "Les enregistrements plus anciens sont supprimés chaque nuit. 0 : les garder tous. Ils restent sur Home Assistant, sans lien public. La durée vaut pour tous les enregistrements de cet utilisateur : si ses modules en indiquent plusieurs, la plus longue s'applique."
           }
         },
         "hadith": {
@@ -142,14 +150,18 @@
             "collection": "Recueil",
             "language": "Langue de la traduction",
             "days_per_hadith": "Jours par hadith",
-            "max_interval": "Écart maximal entre deux révisions (jours)"
+            "max_interval": "Écart maximal entre deux révisions (jours)",
+            "ustadh_phone": "Numéro WhatsApp pour le partage",
+            "recording_retention": "Conservation des enregistrements (jours)"
           },
           "data_description": {
             "user_id": "La progression est enregistrée pour cet utilisateur Home Assistant.",
             "collection": "Les 40 hadiths de Nawawi ; les 8 hadiths qu'Ibn Rajab y a ajoutés (43 à 50) ; ou le Livre général (Kitab al-Jami') du Bulugh al-Maram d'Ibn Hajar : bienséances, liens de parenté, détachement, caractère, invocations.",
             "language": "Affichée sous le texte arabe, avec l'explication. « Arabe seul » n'affiche que l'arabe.",
             "days_per_hadith": "Un nouveau hadith tous les N jours (7 : un par semaine). 0 pour seulement réviser.",
-            "max_interval": "Même bien su, un hadith revient au moins à ce rythme."
+            "max_interval": "Même bien su, un hadith revient au moins à ce rythme.",
+            "ustadh_phone": "Facultatif, au format international (+33 6 …). Sert seulement au lien « Ouvrir WhatsApp » de la carte, quand le téléphone ne sait pas partager le fichier ; rien n'est envoyé par Home Assistant.",
+            "recording_retention": "Les enregistrements plus anciens sont supprimés chaque nuit. 0 : les garder tous. Ils restent sur Home Assistant, sans lien public. La durée vaut pour tous les enregistrements de cet utilisateur : si ses modules en indiquent plusieurs, la plus longue s'applique."
           }
         },
         "hadith_known": {
@@ -169,13 +181,17 @@
             "language": "Langue de la traduction",
             "days_per_hadith": "Jours par hadith",
             "max_interval": "Écart maximal entre deux révisions (jours)",
-            "known_hadiths": "Hadiths déjà appris à ajouter"
+            "known_hadiths": "Hadiths déjà appris à ajouter",
+            "ustadh_phone": "Numéro WhatsApp pour le partage",
+            "recording_retention": "Conservation des enregistrements (jours)"
           },
           "data_description": {
             "language": "Affichée sous le texte arabe, avec l'explication. « Arabe seul » n'affiche que l'arabe.",
             "days_per_hadith": "Un nouveau hadith tous les N jours (7 : un par semaine). 0 pour seulement réviser.",
             "max_interval": "Même bien su, un hadith revient au moins à ce rythme.",
-            "known_hadiths": "Ils entrent directement dans les révisions. Les hadiths déjà en révision ne sont pas proposés ; rien n'est retiré d'ici."
+            "known_hadiths": "Ils entrent directement dans les révisions. Les hadiths déjà en révision ne sont pas proposés ; rien n'est retiré d'ici.",
+            "ustadh_phone": "Facultatif, au format international (+33 6 …). Sert seulement au lien « Ouvrir WhatsApp » de la carte, quand le téléphone ne sait pas partager le fichier ; rien n'est envoyé par Home Assistant.",
+            "recording_retention": "Les enregistrements plus anciens sont supprimés chaque nuit. 0 : les garder tous. Ils restent sur Home Assistant, sans lien public. La durée vaut pour tous les enregistrements de cet utilisateur : si ses modules en indiquent plusieurs, la plus longue s'applique."
           }
         },
         "fiqh": {
@@ -187,7 +203,9 @@
             "language": "Langue de la traduction",
             "days_per_unit": "Jours par fasl",
             "max_interval": "Écart maximal entre deux révisions (jours)",
-            "exclude_tags": "Passages à laisser de côté"
+            "exclude_tags": "Passages à laisser de côté",
+            "ustadh_phone": "Numéro WhatsApp pour le partage",
+            "recording_retention": "Conservation des enregistrements (jours)"
           },
           "data_description": {
             "user_id": "La progression est enregistrée pour cet utilisateur Home Assistant.",
@@ -195,7 +213,9 @@
             "language": "Affichée sous le texte arabe. « Arabe seul » n'affiche que l'arabe.",
             "days_per_unit": "Un nouveau fasl tous les N jours (3 par défaut). 0 pour seulement réviser.",
             "max_interval": "Même bien su, un fasl revient au moins à ce rythme.",
-            "exclude_tags": "Ces passages restent lisibles dans la carte, mais ne sont ni proposés ni révisés. Utile pour les étudier avec un enseignant."
+            "exclude_tags": "Ces passages restent lisibles dans la carte, mais ne sont ni proposés ni révisés. Utile pour les étudier avec un enseignant.",
+            "ustadh_phone": "Facultatif, au format international (+33 6 …). Sert seulement au lien « Ouvrir WhatsApp » de la carte, quand le téléphone ne sait pas partager le fichier ; rien n'est envoyé par Home Assistant.",
+            "recording_retention": "Les enregistrements plus anciens sont supprimés chaque nuit. 0 : les garder tous. Ils restent sur Home Assistant, sans lien public. La durée vaut pour tous les enregistrements de cet utilisateur : si ses modules en indiquent plusieurs, la plus longue s'applique."
           }
         },
         "fiqh_kitabs": {
@@ -218,14 +238,18 @@
             "language": "Langue de la traduction",
             "days_per_unit": "Jours par fasl",
             "max_interval": "Écart maximal entre deux révisions (jours)",
-            "exclude_tags": "Passages à laisser de côté"
+            "exclude_tags": "Passages à laisser de côté",
+            "ustadh_phone": "Numéro WhatsApp pour le partage",
+            "recording_retention": "Conservation des enregistrements (jours)"
           },
           "data_description": {
             "book": "Livres fournis avec Halaqa, et ceux de l'institut déposés dans le dossier halaqa/fiqh de la configuration.",
             "language": "Affichée sous le texte arabe. « Arabe seul » n'affiche que l'arabe.",
             "days_per_unit": "Un nouveau fasl tous les N jours (3 par défaut). 0 pour seulement réviser.",
             "max_interval": "Même bien su, un fasl revient au moins à ce rythme.",
-            "exclude_tags": "Ces passages restent lisibles dans la carte, mais ne sont ni proposés ni révisés. Utile pour les étudier avec un enseignant."
+            "exclude_tags": "Ces passages restent lisibles dans la carte, mais ne sont ni proposés ni révisés. Utile pour les étudier avec un enseignant.",
+            "ustadh_phone": "Facultatif, au format international (+33 6 …). Sert seulement au lien « Ouvrir WhatsApp » de la carte, quand le téléphone ne sait pas partager le fichier ; rien n'est envoyé par Home Assistant.",
+            "recording_retention": "Les enregistrements plus anciens sont supprimés chaque nuit. 0 : les garder tous. Ils restent sur Home Assistant, sans lien public. La durée vaut pour tous les enregistrements de cet utilisateur : si ses modules en indiquent plusieurs, la plus longue s'applique."
           }
         },
         "reconfigure_fiqh_kitabs": {

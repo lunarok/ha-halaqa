@@ -11,6 +11,7 @@ import { LitElement, css, html, nothing, unsafeCSS, type PropertyValues } from "
 import { customElement, property, state } from "lit/decorators.js";
 
 import "./editor";
+import "./recorder";
 import { arabicNumber, language, t, type Key } from "./i18n";
 import { checkHeader, headerMode } from "./header";
 import type {
@@ -247,7 +248,7 @@ export class HalaqaKhatmCard extends LitElement {
         <div class="page ${theme.background ? "themed" : ""}" style=${pageStyle}>
           ${this._renderVerses(data)}
         </div>
-        ${this._renderNav(data)} ${this._renderActions(data)}
+        ${this._renderNav(data)} ${this._renderActions(data)} ${this._renderRecorder(data)}
         ${this._renderLegend(data)} ${this._renderFooter(data)}
       </ha-card>
     `;
@@ -480,6 +481,21 @@ export class HalaqaKhatmCard extends LitElement {
     `;
   }
 
+  /** Record the reading of the page, or a free recording (a tafsir), and share. */
+  private _renderRecorder(data: PageResult) {
+    const learner = data.learner;
+    if (this._config?.recording === false || !learner) return nothing;
+    return html`<div class="rec">
+      <halaqa-recorder
+        .hass=${this.hass}
+        .module=${"khatm"}
+        .subentryId=${this._config?.learner}
+        .passageKey=${`quran:page:${data.page}`}
+        .learnerName=${learner.name}
+      ></halaqa-recorder>
+    </div>`;
+  }
+
   /** Every coloured rule of the theme, grouped by colour: the same on every page. */
   private _legendEntries(data: PageResult): Array<[string, string[]]> {
     const groups = new Map<string, string[]>();
@@ -710,6 +726,9 @@ export class HalaqaKhatmCard extends LitElement {
       font-weight: 500;
       width: 100%;
       padding: 10px 16px;
+    }
+    .rec {
+      padding: 4px 16px 8px;
     }
     .actions {
       padding: 8px 16px;

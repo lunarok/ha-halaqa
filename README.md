@@ -126,7 +126,7 @@ already known with **spaced repetition**:
 | Longest gap between two reviews | 30 days by default: however well a passage is known, it comes back at least this often |
 | Surahs already memorized | added straight to the reviews, spread over the next two weeks |
 | Reciter, speaker, repetitions, repeat | for « Listen »: EveryAyah reciter (Al-Husary by default), default `media_player`, number of plays (3), whole passage or each verse |
-| Teacher's WhatsApp number, keep recordings | for recordings of the recitation, sent from the card through the phone's share menu (optional number, 90 days by default) |
+| WhatsApp number for sharing, keep recordings | for [recordings](#recordings-every-card) (optional number, 90 days by default); every module has them |
 
 After each recitation the learner (or the teacher) grades it: **known well**,
 **hesitant** or **forgotten**. Known well: next review after 1 day, then 3,
@@ -336,6 +336,19 @@ hide_text: true              # reviews start hidden: recall from memory
 Today's new unit and reviews, then the Arabic text with its translation,
 warnings (draft, tags), Quran references and corrections to the Arabic text.
 « Read a section » opens any unit, grouped by kitab.
+
+## Recordings (every card)
+
+Every card (khatm, hifz, hadith, fiqh) can record what it shows (the hifz
+passage, the khatm page, the hadith or fiqh section) or a **free recording**
+with a title (a tafsir, a lesson), listen again, download, and share it
+through the phone's share menu, from the user's own WhatsApp account.
+`recording: false` hides it on a card. Files stay in
+`/config/halaqa/recordings/<user id>/`, converted to Ogg/Opus with `ffmpeg`,
+served only to the logged-in user or an administrator (`requires_auth`, never
+a public or signed URL), and deleted after the longest retention set on the
+user's devices (90 days by default). A user with no device can still record
+in their own folder. A recording made before grading an item gets the grade.
 
 ## Tajweed colours
 

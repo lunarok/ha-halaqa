@@ -13,6 +13,7 @@ import { arabicNumber, t } from "./i18n";
 import { ht, type HifzKey } from "./hifz-i18n";
 import { checkHeader, headerField, headerMode } from "./header";
 import "./recorder";
+import { rt } from "./recorder-i18n";
 import type {
   HomeAssistant,
   IndexResult,
@@ -445,6 +446,7 @@ export class HalaqaHifzCard extends LitElement {
     if (this._config?.recording === false || !learner) return nothing;
     return html`<halaqa-recorder
       .hass=${this.hass}
+      .module=${"hifz"}
       .subentryId=${this._config?.learner}
       .passageKey=${key}
       .kind=${kind}
@@ -1156,7 +1158,7 @@ export class HalaqaHifzCardEditor extends LitElement {
 
   private _label = (field: { name: string }): string => {
     if (field.name === "translation") return t(this.hass?.language, "translation");
-    if (field.name === "recording") return ht(this.hass?.language, "rec_option");
+    if (field.name === "recording") return rt(this.hass?.language, "rec_option");
     const key = (field.name === "hide_text" ? "hide_text_default" : field.name) as HifzKey;
     return ht(this.hass?.language, key);
   };

@@ -14,8 +14,9 @@ memorize and review the Quran** at home, everyone at their own pace.
 - [7. Translation of the meanings](#7-translation-of-the-meanings)
 - [8. Hadith: Nawawi, Ibn Rajab, Bulugh al-Maram](#8-hadith-nawawi-ibn-rajab-bulugh-al-maram)
 - [9. Fiqh: studying a Shafi'i matn](#9-fiqh-studying-a-shafii-matn)
-- [10. Automation examples](#10-automation-examples)
-- [11. FAQ](#11-faq)
+- [10. Record, download, share (every card)](#10-record-download-share-every-card)
+- [11. Automation examples](#11-automation-examples)
+- [12. FAQ](#12-faq)
 
 ---
 
@@ -63,6 +64,7 @@ and added again.
 | Unit | **Page** (Madani mushaf, 604 pages) or **Juz** (each portion ends at the end of a juz) |
 | Plan | **In N days** (e.g. 30 days), **By a date** (e.g. the end of Ramadan) or **Fixed amount per day** |
 | Tajweed colours | colour theme of the card, see [§ 6](#6-tajweed-colours) |
+| WhatsApp number, keep recordings | see [§ 10](#10-record-download-share-every-card) |
 
 ### Entities
 
@@ -101,6 +103,7 @@ height: 700                # page height (px)
 show_legend: true
 translation: english_saheeh # translation under each verse, see § 7
 header: full               # full, title (without the name), progress or none
+recording: true                  # record, download, share (default: yes)
 ```
 
 The **header** (`header`) of each card can be set: **title, name and progress**
@@ -136,7 +139,7 @@ later, a forgotten one comes back the next day.
 | Longest gap between two reviews | 30 days by default |
 | Surahs already memorized | added to the reviews, spread over two weeks; also in **⋮ → Reconfigure** (only surahs not yet fully memorized are listed, nothing is removed) |
 | Reciter, speaker, repetitions, repeat | for [looped listening](#5-looped-listening) |
-| Teacher's WhatsApp number | optional, international format (`+44 7…`): only used by the « Open WhatsApp » link when the phone cannot share the file |
+| WhatsApp number for sharing | optional, international format (`+44 7…`): only used by the « Open WhatsApp » link when the phone cannot share the file |
 | Keep recordings | 90 days by default, `0` to keep everything; deleted every night |
 
 Changing the passage size or the order **loses nothing**: what is memorized
@@ -191,43 +194,13 @@ header: full               # full, title (without the name), progress or none
 recording: true                  # « Record » button (default: yes)
 ```
 
-### Recording a recitation and sending it to the teacher
+### Recording a recitation
 
-Under each passage, **🎙️ Record** records the recitation with the phone's or
-computer's microphone. **⏹ Stop**, then listen again: **↺ Start again**
-discards it, **✓ Keep** stores it in Home Assistant.
-
-- **📤 Share** opens the phone's share menu: pick WhatsApp (or another app),
-  then who receives it: the teacher for correction, or the students when the
-  teacher records a model recitation or an explanation. The message leaves **from your own WhatsApp account**: Home
-  Assistant sends nothing and has no access to WhatsApp. The text gives the
-  name, the surah, the verses and the date.
-- Where files cannot be shared (often the case in the **Home Assistant
-  app**), the card offers **⬇ Download** (then share from the Files app) and,
-  if the teacher's number is set, **Open WhatsApp** with the text only. The
-  easiest on Android: open the dashboard in **Chrome** (or add it to the
-  home screen from Chrome), where sharing works.
-- **Recordings of this passage** lets you listen to your recitations from
-  day to day to hear your progress. A recording made before grading the
-  passage gets the grade (Known well, Hesitant, Forgotten). 🗑 deletes (two
-  taps). Once today's hifz is done, the card shows **All my recordings**.
-
-**Privacy**: these are often children's voices. The files stay on Home
-Assistant, in `/config/halaqa/recordings/<user>/`, and are never served from a
-public address: only someone logged in to Home Assistant can read them, and
-only the learner or an administrator. Leave them out of shared backups if
-needed.
-
-**Format**: Chrome records WebM/Opus; the integration converts it without loss
-to **Ogg/Opus** (the format of WhatsApp voice messages) with `ffmpeg`, which
-Home Assistant includes. Safari (iPhone) records AAC, encoded to Opus. Without
-`ffmpeg`, the file is kept as recorded. WhatsApp normally shows a shared audio
-file as **audio playable in the chat**, not necessarily as a « voice message »
-(green microphone): check on your phone.
-
-Recording needs an **HTTPS** connection and microphone permission (in the
-Android app: Android settings → Apps → Home Assistant → Permissions →
-Microphone). Longest recording: 15 minutes.
+Under each passage, **🎙️ Record** records the recitation to listen again
+or share it (for instance to have it corrected). Everything is explained in
+[§ 10](#10-record-download-share-every-card), shared by the four cards. A
+recording made before grading the passage gets the grade; once today's hifz
+is done, the card offers free recording and lists all the recordings.
 
 ### Actions
 
@@ -360,6 +333,7 @@ own reference.
 | Days per hadith | 7 by default (one hadith a week); `0` to only revise |
 | Longest gap between two reviews | 60 days by default |
 | Hadiths already learned | chosen by number and title; they go straight into the reviews; also in **⋮ → Reconfigure** (only those not yet in the reviews are listed) |
+| WhatsApp number, keep recordings | see [§ 10](#10-record-download-share-every-card) |
 
 Each hadith has a **short title**, for example « 1. Actions are judged by
 intentions », in the settings and in the card, even before the texts are
@@ -415,6 +389,7 @@ font_size: 24
 hide_text: true                # revise from memory
 display: both                 # both (Arabic + translation), arabic or translation
 header: full               # full, title (without the name), progress or none
+recording: true                  # record, download, share (default: yes)
 ```
 
 « Text shown » (`display`) chooses **Arabic and translation**, **Arabic only**
@@ -469,6 +444,7 @@ The Arabic text is in the public domain; the translations are under
 | Passages to leave aside | « historical » (slavery) and/or « sensitive »: still readable, but neither offered nor revised |
 | Kitabs to study | 2nd screen: the parts of the book (purification, prayer…); all by default |
 | Kitabs already studied | their sections go straight into the reviews; also in **⋮ → Reconfigure** |
+| WhatsApp number, keep recordings | see [§ 10](#10-record-download-share-every-card) |
 
 Changing book loses nothing: each book keeps its own progress.
 
@@ -512,6 +488,7 @@ font_size: 22
 hide_text: true       # revise from memory
 display: both                 # both (Arabic + translation), arabic or translation
 header: full               # full, title (without the name), progress or none
+recording: true                  # record, download, share (default: yes)
 ```
 
 « Text shown » (`display`) chooses **Arabic and translation**, **Arabic only**
@@ -525,7 +502,68 @@ someone who only follows fiqh), `halaqa.mark_memorized` with
 `fiqh_units: [tahara, safina.salat.01]` (a whole kitab or sections),
 `halaqa.remove_review` with `item: fiqh:safina.tahara.01`.
 
-## 10. Automation examples
+## 10. Record, download, share (every card)
+
+The four cards (Khatm, Hifz, Hadith, Fiqh) have the same recording area,
+under the text shown. It serves the student who recites to be corrected, as
+well as the teacher who records a model recitation, a tafsir or a lesson for
+the students.
+
+- **🎙️ Record** records what the card shows: the hifz passage, the khatm
+  page, the hadith or the fiqh section open. **⏹ Stop**, then listen again:
+  **↺ Start again** discards it, **✓ Keep** stores it in Home Assistant.
+- **Free recording (lesson, tafsir…)** records with no link to the text,
+  with an optional title (« Tafsir of Al-Mulk », « Thursday lesson »).
+  **Back to the text** returns to recording the text shown.
+- **📤 Share** opens the phone's share menu: pick WhatsApp (or another app),
+  then who receives it. The message leaves **from your own WhatsApp
+  account**: Home Assistant sends nothing and has no access to WhatsApp. The
+  text gives the name, what was recorded (surah and verses, page, hadith,
+  section or title) and the date.
+- Where files cannot be shared (often the case in the **Home Assistant
+  app**), the card offers **⬇ Download** (then share from the Files app) and,
+  if a WhatsApp number is set, **Open WhatsApp** with the text only. The
+  easiest on Android: open the dashboard in **Chrome** (or add it to the
+  home screen from Chrome), where sharing works.
+- **Recordings of this text** lists what was recorded on the text shown, to
+  listen again and hear your progress. A recording made before grading a
+  passage, a hadith or a section gets the grade (Known well, Hesitant,
+  Forgotten). In free recording, or when nothing is open, the card lists
+  **all** the recordings made from this card. 🗑 deletes (two taps).
+
+**Hiding it**: in each card's options, untick **Recording (record, listen,
+download, share)**, or in YAML `recording: false`. Each card is set on its
+own: for instance keep recording on the Hifz card and hide it on the Khatm
+card.
+
+**Settings** (⋮ → Reconfigure on each module's device):
+
+| Setting | Effect |
+|---|---|
+| WhatsApp number for sharing | optional, international format (`+44 7…`): only used by the « Open WhatsApp » link when the phone cannot share the file. The card uses the number of the device shown, else the one of another module of the same person |
+| Keep recordings | 90 days by default, `0` to keep everything; deleted every night. Recordings are kept **per person**: if their modules give different values, the longest one applies |
+
+**Who can listen**: these are often children's voices. The files stay on
+Home Assistant, in `/config/halaqa/recordings/<user>/`, and are never served
+from a public address: only someone logged in to Home Assistant can read
+them, and only the person themselves or an administrator. A card set to
+someone else's device (« Learner » option) records for them only when the
+logged-in user is an administrator. A teacher with no module in Halaqa can
+still record: their recordings go to their own folder. Leave this folder out
+of shared backups if needed.
+
+**Format**: Chrome records WebM/Opus; the integration converts it without loss
+to **Ogg/Opus** (the format of WhatsApp voice messages) with `ffmpeg`, which
+Home Assistant includes. Safari (iPhone) records AAC, encoded to Opus. Without
+`ffmpeg`, the file is kept as recorded. WhatsApp normally shows a shared audio
+file as **audio playable in the chat**, not necessarily as a « voice message »
+(green microphone).
+
+Recording needs an **HTTPS** connection and microphone permission (in the
+Android app: Android settings → Apps → Home Assistant → Permissions →
+Microphone). Longest recording: 15 minutes.
+
+## 11. Automation examples
 
 Replace the IDs with yours (device page). The Fajr examples use the
 [Muslim Calendar](https://github.com/lunarok/muslim_calendar) integration.
@@ -599,7 +637,7 @@ actions:
       device_id: <khatm device>
 ```
 
-## 11. FAQ
+## 12. FAQ
 
 **The card says « You are not a Halaqa learner yet ».**
 Add a device of that module for this user (§ 2), or pick a learner in the

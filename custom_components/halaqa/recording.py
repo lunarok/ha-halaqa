@@ -1,10 +1,12 @@
-"""Recordings of recitations, to listen again and send to the teacher.
+"""Recordings made in the cards, to listen again and share.
 
-The learner records a passage in the card (the browser's MediaRecorder).
-The file is uploaded here, converted to Ogg/Opus when possible (the format
-of WhatsApp voice messages) and kept on the Home Assistant host only, in
-``<config>/halaqa/recordings/<user id>/``, next to a small JSON file with
-its details (passage, date, duration, grade).
+A recitation of a passage (hifz, khatm page), of a hadith or a fiqh unit,
+or a free recording (a tafsir, a lesson) not tied to anything: recorded in
+the card (the browser's MediaRecorder), uploaded here, converted to
+Ogg/Opus when possible (the format of WhatsApp voice messages) and kept on
+the Home Assistant host only, in ``<config>/halaqa/recordings/<user id>/``,
+next to a small JSON file with its details (module, item, title, date,
+duration, grade).
 
 These are often children's voices: they are never served from a public
 URL. The HTTP views below require a logged-in Home Assistant user, and only
@@ -67,7 +69,16 @@ CONTENT_TYPES = {
 RECORDING_ID = re.compile(r"^\d{8}T\d{6}-[0-9a-f]{6}$")
 USER_ID = re.compile(r"^[0-9a-f]{32}$")
 PASSAGE_KEY = re.compile(r"^quran:(?:surah:(\d{1,3})|range:(\d{1,3}):(\d{1,3})-(\d{1,3}):(\d{1,3}))$")
+PAGE_KEY = re.compile(r"^quran:page:(\d{1,3})$")
+HADITH_KEY = re.compile(r"^hadith:(?:[a-z0-9_]{1,40}:)?\d{1,4}$")
+FIQH_KEY = re.compile(r"^fiqh:[A-Za-z0-9_.-]{1,120}$")
+# A recording tied to no item: a tafsir, a lesson, a free recitation
+FREE_KEY = "free"
 KINDS = ("new", "review", "free")
+MODULES = ("khatm", "hifz", "hadith", "fiqh")
+# Recordings made before the other modules were all in the hifz card
+DEFAULT_MODULE = "hifz"
+MAX_TITLE = 120
 
 
 @dataclass(frozen=True, slots=True)
@@ -87,6 +98,31 @@ def parse_passage(key: str) -> PassageInfo | None:
     if match[1]:
         return PassageInfo(int(match[1]), None, None)
     return PassageInfo(int(match[2]), int(match[3]), int(match[5]))
+
+
+def key_module(key: str) -> str | None:
+    """Return the module a key belongs to by default, or None if refused.
+
+    ``free`` and Quran passages can be recorded from several cards: the card
+    says which one (``module``); this is the default.
+    """
+    if key == FREE_KEY or parse_passage(key):
+        return DEFAULT_MODULE
+    if (match := PAGE_KEY.match(key)) and 1 <= int(match[1]) <= 604:
+        return "khatm"
+    if HADITH_KEY.match(key):
+        return "hadith"
+    if FIQH_KEY.match(key):
+        return "fiqh"
+    return None
+
+
+def clean_title(title: str | None) -> str | None:
+    """A title typed in the card: one line, no control characters, short."""
+    if not title:
+        return None
+    text = " ".join("".join(c if c.isprintable() else " " for c in title).split())
+    return text[:MAX_TITLE] or None
 
 
 def _mime(content_type: str | None) -> str:
@@ -215,12 +251,18 @@ class RecordingStore:
         key: str,
         duration: float | None,
         kind: str | None,
+        module: str | None = None,
+        title: str | None = None,
     ) -> dict[str, Any]:
         """Store a new recording. Raises ValueError for what is refused."""
         folder = self._folder(user_id)
-        passage = parse_passage(key)
-        if passage is None:
+        default_module = key_module(key)
+        if default_module is None:
             raise ValueError("unknown_item")
+        if module and module not in MODULES:
+            raise ValueError("unknown_module")
+        passage = parse_passage(key)
+        page = PAGE_KEY.match(key)
         if not data:
             raise ValueError("empty")
         if len(data) > MAX_SIZE:
@@ -249,10 +291,13 @@ class RecordingStore:
         meta = {
             "id": rec_id,
             "user_id": user_id,
+            "module": module or default_module,
             "key": key,
-            "surah": passage.surah,
-            "from_ayah": passage.from_ayah,
-            "to_ayah": passage.to_ayah,
+            "title": clean_title(title),
+            "surah": passage.surah if passage else None,
+            "from_ayah": passage.from_ayah if passage else None,
+            "to_ayah": passage.to_ayah if passage else None,
+            "page": int(page[1]) if page else None,
             "created": now.isoformat(),
             "date": now.date().isoformat(),
             "duration": round(min(max(duration or 0, 0), MAX_DURATION), 1) or None,
@@ -274,11 +319,19 @@ class RecordingStore:
             original.replace(final)
 
     async def async_list(
-        self, user_id: str, key: str | None = None
+        self, user_id: str, key: str | None = None, module: str | None = None
     ) -> list[dict[str, Any]]:
-        """Recordings of a user, most recent first (of one passage if given)."""
+        """Recordings of a user, most recent first.
+
+        Only those of one item (``key``) and of one card (``module``) if given.
+        """
         items = await self.hass.async_add_executor_job(self._list, user_id)
-        return [m for m in items if key is None or m["key"] == key]
+        return [
+            m
+            for m in items
+            if (key is None or m["key"] == key)
+            and (module is None or m.get("module", DEFAULT_MODULE) == module)
+        ]
 
     async def async_get(self, user_id: str, rec_id: str) -> tuple[Path, dict] | None:
         """Return (audio path, details) of a recording, or None."""
@@ -360,6 +413,9 @@ class RecordingStore:
 def public_meta(meta: dict[str, Any]) -> dict[str, Any]:
     """Details sent to the card, with the authenticated download path."""
     return {
+        "module": DEFAULT_MODULE,
+        "title": None,
+        "page": None,
         **{k: v for k, v in meta.items() if k not in ("file",)},
         "url": f"{URL_BASE}/{meta['user_id']}/{meta['id']}",
     }
@@ -406,6 +462,8 @@ class RecordingUploadView(HomeAssistantView):
                 str(form.get("key") or ""),
                 duration,
                 str(form.get("kind") or ""),
+                str(form.get("module") or "") or None,
+                str(form.get("title") or "") or None,
             )
         except ValueError as err:
             return self.json_message(str(err), HTTPStatus.BAD_REQUEST)

@@ -102,6 +102,8 @@ export interface HalaqaCardConfig {
   show_legend?: boolean;
   header?: string;
   show_name?: boolean;
+  /** Record, download and share (default true). */
+  recording?: boolean;
 }
 
 /** The parts of the Home Assistant frontend object the card uses. */

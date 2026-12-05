@@ -14,6 +14,8 @@ import { customElement, property, state } from "lit/decorators.js";
 
 import { hdt, type HadithKey } from "./hadith-i18n";
 import { checkHeader, headerField, headerMode } from "./header";
+import "./recorder";
+import { rt } from "./recorder-i18n";
 import type { HomeAssistant } from "./types";
 
 const FONT_FAMILY = "Halaqa Amiri Quran";
@@ -113,6 +115,8 @@ export interface HadithCardConfig {
   display?: (typeof DISPLAYS)[number];
   header?: string;
   show_name?: boolean;
+  /** Record, download and share (default true). */
+  recording?: boolean;
 }
 
 /** @font-face must live in the document: fonts declared in a shadow root are ignored. */
@@ -360,7 +364,8 @@ export class HalaqaHadithCard extends LitElement {
             ? this._renderDone(learner)
             : this._renderToday(learner)
           : nothing}
-        ${this._renderBrowse()} ${this._renderHadith()} ${this._renderFooter()}
+        ${this._renderBrowse()} ${this._renderHadith()} ${this._renderRecorder()}
+        ${this._renderFooter()}
       </ha-card>
     `;
   }
@@ -549,6 +554,34 @@ export class HalaqaHadithCard extends LitElement {
       </div>
     `;
   }
+
+  /** Recite the hadith shown, or record freely (a lesson), and share. */
+  private _renderRecorder() {
+    const learner = this._status?.learner;
+    if (this._config?.recording === false || !learner) return nothing;
+    const data = this._text;
+    const key = this._selected && data?.hadith ? data.key : undefined;
+    const kind = !key || !this._isToday(this._selected) ? "free" : this._isNew(this._selected) ? "new" : "review";
+    return html`<div class="rec">
+      <halaqa-recorder
+        .hass=${this.hass}
+        .module=${"hadith"}
+        .subentryId=${this._config?.learner}
+        .passageKey=${key}
+        .kind=${kind}
+        .learnerName=${learner.name}
+        .itemName=${this._itemName}
+      ></halaqa-recorder>
+    </div>`;
+  }
+
+  /** « Hadith 12 · Title », for the text shared with a recording. */
+  private _itemName = (key: string): string | undefined => {
+    const n = Number(key.split(":").pop());
+    if (!n) return undefined;
+    const title = this._title(n);
+    return `${this._t("number", { n })}${title ? ` · ${title}` : ""}`;
+  };
 
   private _renderFooter() {
     const data = this._text;
@@ -753,6 +786,9 @@ export class HalaqaHadithCard extends LitElement {
     .footer {
       padding: 4px 16px 8px;
     }
+    .rec {
+      padding: 8px 16px;
+    }
     summary {
       cursor: pointer;
       color: var(--secondary-text-color);
@@ -839,11 +875,13 @@ export class HalaqaHadithCardEditor extends LitElement {
         },
       },
       { name: "hide_text", selector: { boolean: {} } },
+      { name: "recording", selector: { boolean: {} } },
       headerField((h) => hdt(lang, `header_${h}` as HadithKey)),
     ];
   }
 
   private _label = (field: { name: string }): string => {
+    if (field.name === "recording") return rt(this.hass?.language, "rec_option");
     const key = (field.name === "hide_text" ? "hide_text_default" : field.name) as HadithKey;
     return hdt(this.hass?.language, key);
   };
@@ -864,7 +902,13 @@ export class HalaqaHadithCardEditor extends LitElement {
     if (!this.hass || !this._config) return nothing;
     return html`<ha-form
       .hass=${this.hass}
-      .data=${{ hide_text: true, display: "both", header: headerMode(this._config), ...this._config }}
+      .data=${{
+        hide_text: true,
+        display: "both",
+        recording: true,
+        header: headerMode(this._config),
+        ...this._config,
+      }}
       .schema=${this._schema}
       .computeLabel=${this._label}
       @value-changed=${this._changed}

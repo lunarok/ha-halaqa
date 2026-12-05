@@ -37,7 +37,9 @@
             "days": "Jumlah hari",
             "end_date": "Tanggal selesai",
             "daily_amount": "Satuan per hari",
-            "tajweed_theme": "Warna tajwid"
+            "tajweed_theme": "Warna tajwid",
+            "ustadh_phone": "Nomor WhatsApp untuk berbagi",
+            "recording_retention": "Simpan rekaman (hari)"
           },
           "data_description": {
             "user_id": "Kemajuan disimpan untuk pengguna Home Assistant ini.",
@@ -45,7 +47,9 @@
             "days": "Dipakai oleh rencana \"dalam N hari\".",
             "end_date": "Dipakai oleh rencana \"sebelum tanggal\".",
             "daily_amount": "Dipakai oleh rencana \"jumlah tetap per hari\", dalam halaman atau juz.",
-            "tajweed_theme": "Skema warna hukum tajwid di kartu."
+            "tajweed_theme": "Skema warna hukum tajwid di kartu.",
+            "ustadh_phone": "Opsional, dalam format internasional (+62 8 …). Hanya dipakai untuk tautan « Buka WhatsApp » di kartu, jika ponsel tidak bisa membagikan berkas; Home Assistant tidak mengirim apa pun.",
+            "recording_retention": "Rekaman yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik. Berlaku untuk semua rekaman pengguna ini: jika modulnya memberi nilai berbeda, yang terlama yang berlaku."
           }
         },
         "reconfigure": {
@@ -56,14 +60,18 @@
             "days": "Jumlah hari",
             "end_date": "Tanggal selesai",
             "daily_amount": "Satuan per hari",
-            "tajweed_theme": "Warna tajwid"
+            "tajweed_theme": "Warna tajwid",
+            "ustadh_phone": "Nomor WhatsApp untuk berbagi",
+            "recording_retention": "Simpan rekaman (hari)"
           },
           "data_description": {
             "pace": "Khatam dalam sejumlah hari, sebelum suatu tanggal (misalnya akhir Ramadan), atau membaca jumlah tetap setiap hari.",
             "days": "Dipakai oleh rencana \"dalam N hari\".",
             "end_date": "Dipakai oleh rencana \"sebelum tanggal\".",
             "daily_amount": "Dipakai oleh rencana \"jumlah tetap per hari\", dalam halaman atau juz.",
-            "tajweed_theme": "Skema warna hukum tajwid di kartu."
+            "tajweed_theme": "Skema warna hukum tajwid di kartu.",
+            "ustadh_phone": "Opsional, dalam format internasional (+62 8 …). Hanya dipakai untuk tautan « Buka WhatsApp » di kartu, jika ponsel tidak bisa membagikan berkas; Home Assistant tidak mengirim apa pun.",
+            "recording_retention": "Rekaman yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik. Berlaku untuk semua rekaman pengguna ini: jika modulnya memberi nilai berbeda, yang terlama yang berlaku."
           }
         },
         "hifz": {
@@ -82,7 +90,7 @@
             "media_player": "Speaker",
             "repeat": "Pengulangan",
             "play_mode": "Ulangi",
-            "ustadh_phone": "Nomor WhatsApp ustadz",
+            "ustadh_phone": "Nomor WhatsApp untuk berbagi",
             "recording_retention": "Simpan rekaman (hari)"
           },
           "data_description": {
@@ -98,7 +106,7 @@
             "repeat": "Berapa kali bagian (atau setiap ayat) diputar.",
             "play_mode": "Ulangi seluruh bagian, atau setiap ayat sebelum ayat berikutnya.",
             "ustadh_phone": "Opsional, dalam format internasional (+62 8 …). Hanya dipakai untuk tautan « Buka WhatsApp » di kartu, jika ponsel tidak bisa membagikan berkas; Home Assistant tidak mengirim apa pun.",
-            "recording_retention": "Rekaman bacaan yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik."
+            "recording_retention": "Rekaman yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik. Berlaku untuk semua rekaman pengguna ini: jika modulnya memberi nilai berbeda, yang terlama yang berlaku."
           }
         },
         "reconfigure_hifz": {
@@ -116,7 +124,7 @@
             "repeat": "Pengulangan",
             "play_mode": "Ulangi",
             "known_surahs": "Tambah surah yang sudah dihafal",
-            "ustadh_phone": "Nomor WhatsApp ustadz",
+            "ustadh_phone": "Nomor WhatsApp untuk berbagi",
             "recording_retention": "Simpan rekaman (hari)"
           },
           "data_description": {
@@ -131,7 +139,7 @@
             "play_mode": "Ulangi seluruh bagian, atau setiap ayat sebelum ayat berikutnya.",
             "known_surahs": "Langsung masuk ke murajaah, dibagi selama dua minggu ke depan. Surah yang sudah dihafal seluruhnya tidak ditampilkan; tidak ada yang dihapus dari sini.",
             "ustadh_phone": "Opsional, dalam format internasional (+62 8 …). Hanya dipakai untuk tautan « Buka WhatsApp » di kartu, jika ponsel tidak bisa membagikan berkas; Home Assistant tidak mengirim apa pun.",
-            "recording_retention": "Rekaman bacaan yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik."
+            "recording_retention": "Rekaman yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik. Berlaku untuk semua rekaman pengguna ini: jika modulnya memberi nilai berbeda, yang terlama yang berlaku."
           }
         },
         "hadith": {
@@ -142,14 +150,18 @@
             "collection": "Kumpulan",
             "language": "Bahasa terjemahan",
             "days_per_hadith": "Hari per hadits",
-            "max_interval": "Jarak maksimal antara dua murajaah (hari)"
+            "max_interval": "Jarak maksimal antara dua murajaah (hari)",
+            "ustadh_phone": "Nomor WhatsApp untuk berbagi",
+            "recording_retention": "Simpan rekaman (hari)"
           },
           "data_description": {
             "user_id": "Kemajuan disimpan untuk pengguna Home Assistant ini.",
             "collection": "40 hadits Nawawi; 8 hadits tambahan Ibnu Rajab (43 sampai 50); atau Kitab al-Jami' dari Bulughul Maram karya Ibnu Hajar: adab, silaturahmi, zuhud, akhlak, zikir dan doa.",
             "language": "Ditampilkan di bawah teks Arab, bersama penjelasannya. « Arab saja » hanya menampilkan teks Arab.",
             "days_per_hadith": "Satu hadits baru setiap N hari (7: satu per pekan). 0 untuk murajaah saja.",
-            "max_interval": "Walaupun sudah lancar, hadits diulang setidaknya dengan jarak ini."
+            "max_interval": "Walaupun sudah lancar, hadits diulang setidaknya dengan jarak ini.",
+            "ustadh_phone": "Opsional, dalam format internasional (+62 8 …). Hanya dipakai untuk tautan « Buka WhatsApp » di kartu, jika ponsel tidak bisa membagikan berkas; Home Assistant tidak mengirim apa pun.",
+            "recording_retention": "Rekaman yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik. Berlaku untuk semua rekaman pengguna ini: jika modulnya memberi nilai berbeda, yang terlama yang berlaku."
           }
         },
         "hadith_known": {
@@ -169,13 +181,17 @@
             "language": "Bahasa terjemahan",
             "days_per_hadith": "Hari per hadits",
             "max_interval": "Jarak maksimal antara dua murajaah (hari)",
-            "known_hadiths": "Tambah hadits yang sudah dihafal"
+            "known_hadiths": "Tambah hadits yang sudah dihafal",
+            "ustadh_phone": "Nomor WhatsApp untuk berbagi",
+            "recording_retention": "Simpan rekaman (hari)"
           },
           "data_description": {
             "language": "Ditampilkan di bawah teks Arab, bersama penjelasannya. « Arab saja » hanya menampilkan teks Arab.",
             "days_per_hadith": "Satu hadits baru setiap N hari (7: satu per pekan). 0 untuk murajaah saja.",
             "max_interval": "Walaupun sudah lancar, hadits diulang setidaknya dengan jarak ini.",
-            "known_hadiths": "Langsung masuk ke murajaah. Hadits yang sudah ada di murajaah tidak ditampilkan; tidak ada yang dihapus dari sini."
+            "known_hadiths": "Langsung masuk ke murajaah. Hadits yang sudah ada di murajaah tidak ditampilkan; tidak ada yang dihapus dari sini.",
+            "ustadh_phone": "Opsional, dalam format internasional (+62 8 …). Hanya dipakai untuk tautan « Buka WhatsApp » di kartu, jika ponsel tidak bisa membagikan berkas; Home Assistant tidak mengirim apa pun.",
+            "recording_retention": "Rekaman yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik. Berlaku untuk semua rekaman pengguna ini: jika modulnya memberi nilai berbeda, yang terlama yang berlaku."
           }
         },
         "fiqh": {
@@ -187,7 +203,9 @@
             "language": "Bahasa terjemahan",
             "days_per_unit": "Hari per pasal",
             "max_interval": "Jarak maksimal antara dua pengulangan (hari)",
-            "exclude_tags": "Bagian yang dilewati"
+            "exclude_tags": "Bagian yang dilewati",
+            "ustadh_phone": "Nomor WhatsApp untuk berbagi",
+            "recording_retention": "Simpan rekaman (hari)"
           },
           "data_description": {
             "user_id": "Kemajuan disimpan untuk pengguna Home Assistant ini.",
@@ -195,7 +213,9 @@
             "language": "Ditampilkan di bawah teks Arab. « Hanya bahasa Arab » hanya menampilkan teks Arab.",
             "days_per_unit": "Satu pasal baru setiap N hari (bawaan 3). 0 untuk hanya mengulang.",
             "max_interval": "Meskipun sudah hafal, sebuah pasal tetap kembali paling lambat dengan jarak ini.",
-            "exclude_tags": "Bagian ini tetap bisa dibaca di kartu, tetapi tidak ditawarkan dan tidak diulang. Berguna untuk dipelajari bersama guru."
+            "exclude_tags": "Bagian ini tetap bisa dibaca di kartu, tetapi tidak ditawarkan dan tidak diulang. Berguna untuk dipelajari bersama guru.",
+            "ustadh_phone": "Opsional, dalam format internasional (+62 8 …). Hanya dipakai untuk tautan « Buka WhatsApp » di kartu, jika ponsel tidak bisa membagikan berkas; Home Assistant tidak mengirim apa pun.",
+            "recording_retention": "Rekaman yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik. Berlaku untuk semua rekaman pengguna ini: jika modulnya memberi nilai berbeda, yang terlama yang berlaku."
           }
         },
         "fiqh_kitabs": {
@@ -218,14 +238,18 @@
             "language": "Bahasa terjemahan",
             "days_per_unit": "Hari per pasal",
             "max_interval": "Jarak maksimal antara dua pengulangan (hari)",
-            "exclude_tags": "Bagian yang dilewati"
+            "exclude_tags": "Bagian yang dilewati",
+            "ustadh_phone": "Nomor WhatsApp untuk berbagi",
+            "recording_retention": "Simpan rekaman (hari)"
           },
           "data_description": {
             "book": "Kitab yang disertakan dengan Halaqa, dan kitab lembaga yang diletakkan di folder halaqa/fiqh pada konfigurasi.",
             "language": "Ditampilkan di bawah teks Arab. « Hanya bahasa Arab » hanya menampilkan teks Arab.",
             "days_per_unit": "Satu pasal baru setiap N hari (bawaan 3). 0 untuk hanya mengulang.",
             "max_interval": "Meskipun sudah hafal, sebuah pasal tetap kembali paling lambat dengan jarak ini.",
-            "exclude_tags": "Bagian ini tetap bisa dibaca di kartu, tetapi tidak ditawarkan dan tidak diulang. Berguna untuk dipelajari bersama guru."
+            "exclude_tags": "Bagian ini tetap bisa dibaca di kartu, tetapi tidak ditawarkan dan tidak diulang. Berguna untuk dipelajari bersama guru.",
+            "ustadh_phone": "Opsional, dalam format internasional (+62 8 …). Hanya dipakai untuk tautan « Buka WhatsApp » di kartu, jika ponsel tidak bisa membagikan berkas; Home Assistant tidak mengirim apa pun.",
+            "recording_retention": "Rekaman yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik. Berlaku untuk semua rekaman pengguna ini: jika modulnya memberi nilai berbeda, yang terlama yang berlaku."
           }
         },
         "reconfigure_fiqh_kitabs": {

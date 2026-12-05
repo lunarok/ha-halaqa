@@ -14,8 +14,9 @@ Halaqa (حلقة, « cercle d'étude ») est une intégration Home Assistant pou
 - [7. Traduction du sens des versets](#7-traduction-du-sens-des-versets)
 - [8. Hadith : Nawawi, Ibn Rajab, Bulugh al-Maram](#8-hadith--nawawi-ibn-rajab-bulugh-al-maram)
 - [9. Fiqh : étudier un matn chafiite](#9-fiqh--étudier-un-matn-chafiite)
-- [10. Exemples d'automatisations](#10-exemples-dautomatisations)
-- [11. Questions fréquentes](#11-questions-fréquentes)
+- [10. Enregistrer, télécharger, partager (toutes les cartes)](#10-enregistrer-télécharger-partager-toutes-les-cartes)
+- [11. Exemples d'automatisations](#11-exemples-dautomatisations)
+- [12. Questions fréquentes](#12-questions-fréquentes)
 
 ---
 
@@ -65,6 +66,7 @@ conservée, même si l'on supprime puis recrée l'équipement.
 | Unité | **Page** (mushaf de Médine, 604 pages) ou **Juz** (chaque portion finit à la fin d'un juz) |
 | Plan | **En N jours** (ex. 30 jours), **Avant une date** (ex. la fin du Ramadan) ou **Quantité fixe par jour** |
 | Couleurs du tajwid | thème de couleurs de la carte, voir [§ 6](#6-couleurs-du-tajwid) |
+| Numéro WhatsApp, conservation des enregistrements | voir le [§ 10](#10-enregistrer-télécharger-partager-toutes-les-cartes) |
 
 ### Entités
 
@@ -104,6 +106,7 @@ height: 700                # hauteur de la page (px)
 show_legend: true
 translation: french_rashid # traduction sous chaque verset, voir § 7
 header: full               # full, title (sans le nom), progress ou none
+recording: true                  # enregistrer, télécharger, partager (par défaut : oui)
 ```
 
 L'**en-tête** (`header`) de chaque carte se règle : **titre, nom et progression**
@@ -140,7 +143,7 @@ en plus tard, un passage oublié revient dès le lendemain.
 | Écart maximal entre deux révisions | 30 jours par défaut |
 | Sourates déjà mémorisées | ajoutées aux révisions, réparties sur deux semaines ; aussi en **⋮ → Reconfigurer** (seules les sourates pas encore entièrement mémorisées sont proposées, rien n'est retiré) |
 | Récitateur, enceinte, répétitions, répéter | pour l'[écoute en boucle](#5-écoute-en-boucle) |
-| Numéro WhatsApp de l'ustadh | facultatif, format international (`+33 6…`) : sert seulement au lien « Ouvrir WhatsApp » quand le téléphone ne sait pas partager le fichier |
+| Numéro WhatsApp pour le partage | facultatif, format international (`+33 6…`) : sert seulement au lien « Ouvrir WhatsApp » quand le téléphone ne sait pas partager le fichier |
 | Conservation des enregistrements | 90 jours par défaut, `0` pour tout garder ; suppression chaque nuit |
 
 Changer la taille des passages ou l'ordre ne fait **rien perdre** : ce qui est
@@ -196,47 +199,14 @@ header: full               # full, title (sans le nom), progress ou none
 recording: true                  # bouton « Enregistrer » (par défaut : oui)
 ```
 
-### Enregistrer sa récitation et l'envoyer à l'ustadh
+### Enregistrer sa récitation
 
-Sous chaque passage, **🎙️ Enregistrer** enregistre la récitation avec le
-micro du téléphone ou de l'ordinateur. **⏹ Arrêter**, puis réécoutez :
-**↺ Recommencer** efface, **✓ Garder** l'enregistre dans Home Assistant.
-
-- **📤 Partager** ouvre le menu de partage du téléphone : choisissez
-  WhatsApp (ou une autre appli), puis le destinataire : l'ustadh pour
-  correction, ou les élèves quand c'est l'ustadh qui enregistre un modèle de
-  lecture ou une explication. Le message part **de votre propre compte
-  WhatsApp** : Home Assistant n'envoie rien et n'a aucun accès à WhatsApp. Le
-  texte joint donne le prénom, la sourate, les versets et la date.
-- Si le partage de fichier n'est pas possible (c'est souvent le cas dans
-  **l'appli Home Assistant**), la carte propose **⬇ Télécharger** (puis
-  partager depuis l'appli Fichiers) et, si le numéro de l'ustadh est réglé,
-  **Ouvrir WhatsApp** avec le texte seul. Le plus simple sur Android : ouvrir
-  le tableau de bord dans **Chrome** (ou l'ajouter à l'écran d'accueil depuis
-  Chrome), où le partage fonctionne.
-- La liste **Enregistrements de ce passage** permet de réécouter ses
-  récitations d'un jour à l'autre pour entendre ses progrès. Un enregistrement
-  fait avant de noter le passage reçoit la note (Bien su, Hésitant, Oublié).
-  🗑 supprime (deux appuis). Une fois le hifz du jour terminé, la carte
-  affiche **Tous mes enregistrements**.
-
-**Confidentialité** : ce sont souvent des voix d'enfants. Les fichiers restent
-sur Home Assistant, dans `/config/halaqa/recordings/<utilisateur>/`, et ne sont
-jamais servis par une adresse publique : seule une personne connectée à Home
-Assistant les lit, et seulement l'apprenant lui-même ou un administrateur.
-Pensez à les exclure des sauvegardes partagées si besoin.
-
-**Format** : Chrome enregistre en WebM/Opus ; l'intégration le convertit sans
-perte en **Ogg/Opus** (le format des vocaux WhatsApp) avec `ffmpeg`, présent
-dans Home Assistant. Safari (iPhone) enregistre en AAC, réencodé en Opus. Sans
-`ffmpeg`, le fichier est gardé tel quel. WhatsApp affiche en principe un
-fichier audio partagé comme un **audio lisible dans la conversation**, pas
-forcément comme un « message vocal » (micro vert) : à vérifier sur votre
-téléphone.
-
-L'enregistrement demande une connexion **HTTPS** et l'autorisation du micro
-(dans l'appli Android : Paramètres Android → Applis → Home Assistant →
-Autorisations → Micro). Durée maximale : 15 minutes.
+Sous chaque passage, **🎙️ Enregistrer** enregistre la récitation pour la
+réécouter ou la partager (par exemple pour la faire corriger). Tout est
+expliqué au [§ 10](#10-enregistrer-télécharger-partager-toutes-les-cartes),
+commun aux quatre cartes. Un enregistrement fait avant de noter le passage
+reçoit la note ; une fois le hifz du jour terminé, la carte propose
+l'enregistrement libre et liste tous les enregistrements.
 
 ### Actions
 
@@ -373,6 +343,7 @@ celui de HadeethEnc, avec sa propre référence.
 | Jours par hadith | 7 par défaut (un hadith par semaine) ; `0` pour seulement réviser |
 | Écart maximal entre deux révisions | 60 jours par défaut |
 | Hadiths déjà appris | choisis par numéro et titre ; ils entrent directement dans les révisions ; aussi en **⋮ → Reconfigurer** (seuls ceux pas encore en révision sont proposés) |
+| Numéro WhatsApp, conservation des enregistrements | voir le [§ 10](#10-enregistrer-télécharger-partager-toutes-les-cartes) |
 
 Chaque hadith a un **titre court**, par exemple « 1. Les actes ne valent que
 par les intentions », dans les réglages et dans la carte, même avant le
@@ -430,6 +401,7 @@ font_size: 24
 hide_text: true                # réviser de mémoire
 display: both                 # both (arabe + traduction), arabic ou translation
 header: full               # full, title (sans le nom), progress ou none
+recording: true                  # enregistrer, télécharger, partager (par défaut : oui)
 ```
 
 « Texte affiché » (`display`) choisit **arabe et traduction**, **arabe seul** ou
@@ -483,6 +455,7 @@ Le texte arabe est dans le domaine public ; les traductions sont sous licence
 | Passages à laisser de côté | « historiques » (esclavage) et/ou « sensibles » : ils restent lisibles mais ne sont ni proposés ni révisés |
 | Kitab à étudier | 2e écran : les parties du livre (pureté, prière…) ; toutes par défaut |
 | Kitab déjà étudiés | leurs fasl entrent directement dans les révisions ; aussi en **⋮ → Reconfigurer** |
+| Numéro WhatsApp, conservation des enregistrements | voir le [§ 10](#10-enregistrer-télécharger-partager-toutes-les-cartes) |
 
 Changer de livre ne perd rien : chaque livre garde sa progression.
 
@@ -526,6 +499,7 @@ font_size: 22
 hide_text: true                # réviser de mémoire
 display: both                 # both (arabe + traduction), arabic ou translation
 header: full               # full, title (sans le nom), progress ou none
+recording: true                  # enregistrer, télécharger, partager (par défaut : oui)
 ```
 
 « Texte affiché » (`display`) choisit **arabe et traduction**, **arabe seul** ou
@@ -539,7 +513,72 @@ quelqu'un qui ne suit que le fiqh), `halaqa.mark_memorized` avec
 `fiqh_units: [tahara, safina.salat.01]` (un kitab entier ou des fasl),
 `halaqa.remove_review` avec `item: fiqh:safina.tahara.01`.
 
-## 10. Exemples d'automatisations
+## 10. Enregistrer, télécharger, partager (toutes les cartes)
+
+Les quatre cartes (Khatm, Hifz, Hadith, Fiqh) ont la même zone
+d'enregistrement, sous le texte affiché. Elle sert à l'élève qui récite pour
+se faire corriger, comme à l'enseignant qui enregistre un modèle de lecture,
+un tafsir ou un cours pour ses élèves.
+
+- **🎙️ Enregistrer** enregistre ce que la carte affiche : le passage du hifz,
+  la page du khatm, le hadith ou la section de fiqh ouverts. **⏹ Arrêter**,
+  puis réécoutez : **↺ Recommencer** efface, **✓ Garder** l'enregistre dans
+  Home Assistant.
+- **Enregistrement libre (cours, tafsir…)** enregistre sans lien avec le
+  texte, avec un titre facultatif (« Tafsir d'Al-Mulk », « Cours du jeudi »).
+  **Revenir au texte** ramène à l'enregistrement du texte affiché.
+- **📤 Partager** ouvre le menu de partage du téléphone : choisissez
+  WhatsApp (ou une autre appli), puis le destinataire. Le message part **de
+  votre propre compte WhatsApp** : Home Assistant n'envoie rien et n'a aucun
+  accès à WhatsApp. Le texte joint donne le prénom, ce qui a été enregistré
+  (sourate et versets, page, hadith, section ou titre) et la date.
+- Si le partage de fichier n'est pas possible (c'est souvent le cas dans
+  **l'appli Home Assistant**), la carte propose **⬇ Télécharger** (puis
+  partager depuis l'appli Fichiers) et, si un numéro WhatsApp est réglé,
+  **Ouvrir WhatsApp** avec le texte seul. Le plus simple sur Android : ouvrir
+  le tableau de bord dans **Chrome** (ou l'ajouter à l'écran d'accueil depuis
+  Chrome), où le partage fonctionne.
+- **Enregistrements de ce texte** liste ce qui a été enregistré sur le texte
+  affiché, pour réécouter et entendre ses progrès. Un enregistrement fait
+  avant de noter un passage, un hadith ou une section reçoit la note (Bien
+  su, Hésitant, Oublié). En enregistrement libre, ou quand rien n'est ouvert,
+  la carte liste **tous** les enregistrements faits depuis cette carte.
+  🗑 supprime (deux appuis).
+
+**Masquer la fonction** : dans les options de chaque carte, décochez
+**Enregistrement (enregistrer, écouter, télécharger, partager)**, ou en YAML
+`recording: false`. Chaque carte se règle séparément : par exemple garder
+l'enregistrement sur le Hifz et le masquer sur le Khatm.
+
+**Réglages** (⋮ → Reconfigurer sur l'équipement de chaque module) :
+
+| Réglage | Effet |
+|---|---|
+| Numéro WhatsApp pour le partage | facultatif, format international (`+33 6…`) : sert seulement au lien « Ouvrir WhatsApp » quand le téléphone ne sait pas partager le fichier. La carte prend celui de l'équipement affiché, sinon celui d'un autre module de la même personne |
+| Conservation des enregistrements | 90 jours par défaut, `0` pour tout garder ; suppression chaque nuit. Les enregistrements sont rangés **par personne** : si ses modules indiquent des durées différentes, la plus longue s'applique |
+
+**Qui peut écouter** : ce sont souvent des voix d'enfants. Les fichiers
+restent sur Home Assistant, dans `/config/halaqa/recordings/<utilisateur>/`,
+et ne sont jamais servis par une adresse publique : seule une personne
+connectée à Home Assistant les lit, et seulement la personne elle-même ou un
+administrateur. Une carte réglée sur l'équipement de quelqu'un d'autre
+(option « Apprenant ») n'enregistre pour lui que si l'utilisateur connecté
+est administrateur. Un enseignant qui n'a aucun module dans Halaqa peut
+quand même enregistrer : ses enregistrements vont dans son propre dossier.
+Pensez à exclure ce dossier des sauvegardes partagées si besoin.
+
+**Format** : Chrome enregistre en WebM/Opus ; l'intégration le convertit sans
+perte en **Ogg/Opus** (le format des vocaux WhatsApp) avec `ffmpeg`, présent
+dans Home Assistant. Safari (iPhone) enregistre en AAC, réencodé en Opus. Sans
+`ffmpeg`, le fichier est gardé tel quel. WhatsApp affiche en principe un
+fichier audio partagé comme un **audio lisible dans la conversation**, pas
+forcément comme un « message vocal » (micro vert).
+
+L'enregistrement demande une connexion **HTTPS** et l'autorisation du micro
+(dans l'appli Android : Paramètres Android → Applis → Home Assistant →
+Autorisations → Micro). Durée maximale : 15 minutes.
+
+## 11. Exemples d'automatisations
 
 Remplacez les identifiants par les vôtres (page de l'équipement).
 Les exemples avec Fajr utilisent l'intégration
@@ -614,7 +653,7 @@ actions:
       device_id: <équipement khatm>
 ```
 
-## 11. Questions fréquentes
+## 12. Questions fréquentes
 
 **La carte dit « Vous n'êtes pas encore lecteur Halaqa ».**
 Ajoutez un équipement du module voulu pour cet utilisateur (§ 2), ou
