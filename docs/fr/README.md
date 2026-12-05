@@ -202,8 +202,10 @@ Sous chaque passage, **🎙️ Enregistrer** enregistre la récitation avec le
 micro du téléphone ou de l'ordinateur. **⏹ Arrêter**, puis réécoutez :
 **↺ Recommencer** efface, **✓ Garder** l'enregistre dans Home Assistant.
 
-- **📤 Envoyer à l'ustadh** ouvre le menu de partage du téléphone : choisissez
-  WhatsApp, puis l'ustadh. Le message part **de votre propre compte
+- **📤 Partager** ouvre le menu de partage du téléphone : choisissez
+  WhatsApp (ou une autre appli), puis le destinataire : l'ustadh pour
+  correction, ou les élèves quand c'est l'ustadh qui enregistre un modèle de
+  lecture ou une explication. Le message part **de votre propre compte
   WhatsApp** : Home Assistant n'envoie rien et n'a aucun accès à WhatsApp. Le
   texte joint donne le prénom, la sourate, les versets et la date.
 - Si le partage de fichier n'est pas possible (c'est souvent le cas dans

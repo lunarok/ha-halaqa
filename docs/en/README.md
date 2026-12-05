@@ -197,8 +197,9 @@ Under each passage, **🎙️ Record** records the recitation with the phone's o
 computer's microphone. **⏹ Stop**, then listen again: **↺ Start again**
 discards it, **✓ Keep** stores it in Home Assistant.
 
-- **📤 Send to the teacher** opens the phone's share menu: pick WhatsApp, then
-  the teacher. The message leaves **from your own WhatsApp account**: Home
+- **📤 Share** opens the phone's share menu: pick WhatsApp (or another app),
+  then who receives it: the teacher for correction, or the students when the
+  teacher records a model recitation or an explanation. The message leaves **from your own WhatsApp account**: Home
   Assistant sends nothing and has no access to WhatsApp. The text gives the
   name, the surah, the verses and the date.
 - Where files cannot be shared (often the case in the **Home Assistant
