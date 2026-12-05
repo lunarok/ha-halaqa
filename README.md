@@ -110,6 +110,21 @@ The French translation by Muhammad Hamidullah (`french_hameedullah`) is
 offered too: QuranEnc still serves it but no longer lists it, so its version
 is unknown and it is downloaded once, without update checks.
 
+### Tafsir (optional)
+
+`tafsir: jalalayn` or `tafsir: ibn_kathir` shows a tafsir under the verses,
+folded (`tafsir_display: collapsed`, the default) or open (`expanded`), in
+`tafsir_lang` ar, fr, en or id (default: Home Assistant's language). The
+Arabic texts come from Tanzil (`ar.jalalayn`, non-commercial use) and the
+Tafsir Center for Quranic Studies (Ibn Kathir, CC BY 4.0), extracted by
+`scripts/build_tafsir_data.py` (workflow « Tafsir data ») into
+`data/tafsir/<tafsir>/<lang>/<surah>.json`. The French, English and Indonesian
+files are machine translations made for Halaqa, added surah by surah; each
+entry carries `reviewed: false` until a teacher has checked it, and the card
+says so. The integration downloads a surah from this repository the first
+time it is read, keeps it in `.storage/halaqa_tafsir/` and refreshes it once
+a week; a surah not translated yet is shown in Arabic.
+
 A card pinned to a learner (for example on a shared tablet) records the
 reading for that learner; otherwise for the logged-in user.
 
