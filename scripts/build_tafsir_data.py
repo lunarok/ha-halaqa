@@ -23,6 +23,7 @@ extraction can be checked from the repository.
 from __future__ import annotations
 
 import json
+import re
 import sqlite3
 import sys
 from pathlib import Path
@@ -85,11 +86,51 @@ def describe_db(db: sqlite3.Connection, out: Path) -> None:
                 lines.append(f"  distinct {c[1]}: {vals}")
         lines.append("")
     (out / "schema.txt").write_text("\n".join(lines), encoding="utf-8")
-    print("\n".join(lines[:400]))
+    print("\n".join(lines[:60]))
+
+
+NOTE = re.compile(r"\u00ac(.*?)\u00a5", re.S)
+
+
+def clean(text: str) -> tuple[str, list[str]]:
+    """Split the editor's notes (between ¬ and ¥) from the text."""
+    notes = [n.strip() for n in NOTE.findall(text)]
+    text = NOTE.sub("", text).replace("\r\n", "\n").replace("<br>", "\n")
+    text = re.sub(r"[ \t]+\n", "\n", text)
+    text = re.sub(r"\n{3,}", "\n\n", text).strip()
+    return text, notes
 
 
 def build_ibn_kathir(db: sqlite3.Connection, out: Path) -> None:
-    """Extract Ibn Kathir in Arabic. Filled in once schema.txt is known."""
+    """Extract Ibn Kathir in Arabic (table tafsir_katheer, one row per verse).
+
+    A verse commented together with the previous ones has an empty row (or
+    the same text again): it is merged into the previous entry. The editor's
+    notes on the manuscripts (between ¬ and ¥) are kept apart, in "notes".
+    """
+    entries: dict[int, list[dict]] = {}
+    words = 0
+    last_raw: dict[int, str] = {}
+    for surah, ayah, raw in db.execute(
+        "SELECT sura, aya, tafsir FROM tafsir_katheer ORDER BY sura, aya"
+    ):
+        raw = (raw or "").strip()
+        rows = entries.setdefault(surah, [])
+        if rows and (not raw or raw == last_raw.get(surah)):
+            rows[-1]["to"] = ayah
+            continue
+        last_raw[surah] = raw
+        text, notes = clean(raw)
+        words += len(text.split())
+        entry = {"from": ayah, "to": ayah, "text": text}
+        if notes:
+            entry["notes"] = notes
+        rows.append(entry)
+    groups = sum(len(r) for r in entries.values())
+    print(f"ibn_kathir: {groups} entries, {words} words, "
+          f"{write_surahs(out, 'ibn_kathir', 'ar', entries)} surahs")
+    stats = [f"{s}\t{len(r)}\t{sum(len(e['text'].split()) for e in r)}" for s, r in sorted(entries.items())]
+    (out / "ibn_kathir" / "stats.tsv").write_text("surah\tentries\twords\n" + "\n".join(stats) + "\n")
 
 
 def main() -> None:
@@ -99,7 +140,7 @@ def main() -> None:
     db_path = src / "quran.db"
     if db_path.exists():
         db = sqlite3.connect(db_path)
-        describe_db(db, out)
+        describe_db(db, Path("/tmp"))
         build_ibn_kathir(db, out)
 
 
