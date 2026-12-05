@@ -68,8 +68,36 @@ export interface PageTranslation {
   verses?: Array<[string, string]>;
 }
 
+export interface TafsirEntry {
+  surah: number;
+  from: number;
+  to: number;
+  text: string;
+  /** False for a machine translation not reviewed yet. */
+  reviewed: boolean;
+  lang: string;
+}
+
+export interface PageTafsir {
+  info: {
+    id: string;
+    title_ar: string;
+    title: string;
+    author: string;
+    source: string;
+    source_url: string;
+    licence: string;
+  };
+  lang: string;
+  state: "ready" | "error";
+  /** Surahs shown in Arabic because they are not translated yet. */
+  fallback: number[];
+  entries: TafsirEntry[];
+}
+
 export interface PageResult {
   translation: PageTranslation | null;
+  tafsir?: PageTafsir | null;
   page: number;
   page_count: number;
   juz: number;
@@ -99,6 +127,12 @@ export interface HalaqaCardConfig {
   font_size?: number;
   height?: number;
   translation?: string;
+  /** jalalayn or ibn_kathir; none when absent. */
+  tafsir?: string;
+  /** ar, fr, en or id (default: Home Assistant's language, else Arabic). */
+  tafsir_lang?: string;
+  /** collapsed (default) or expanded. */
+  tafsir_display?: string;
   show_legend?: boolean;
   header?: string;
   show_name?: boolean;

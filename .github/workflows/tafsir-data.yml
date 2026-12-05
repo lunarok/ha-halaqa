@@ -1,0 +1,46 @@
+name: Tafsir data
+
+# Builds data/tafsir/ (Arabic tafsir texts, one JSON file per surah) from the
+# upstream sources, and commits it to the branch that changed this workflow
+# or scripts/build_tafsir_data.py. Run it again by hand (Actions -> Tafsir
+# data) to refresh the texts.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths:
+      - .github/workflows/tafsir-data.yml
+      - scripts/build_tafsir_data.py
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Download the sources
+        run: |
+          mkdir -p /tmp/src
+          # Tafsir Center for Quranic Studies, CC BY 4.0
+          curl -fsSL --retry 3 -o /tmp/src/quran.db \
+            "https://huggingface.co/datasets/tafsircenter/tafsir-mcp-data/resolve/main/quran.db"
+          # Tanzil, ar.jalalayn (non-commercial use)
+          curl -fsSL --retry 3 -o /tmp/src/jalalayn.txt \
+            "https://tanzil.net/trans/?transID=ar.jalalayn&type=txt-2"
+          ls -l /tmp/src
+      - name: Build data/tafsir
+        run: python scripts/build_tafsir_data.py /tmp/src data/tafsir
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/tafsir
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git commit -m "Tafsir data: rebuild data/tafsir from the sources"
+          git push

@@ -105,6 +105,9 @@ font_size: 28              # taille du texte arabe (px)
 height: 700                # hauteur de la page (px)
 show_legend: true
 translation: french_rashid # traduction sous chaque verset, voir § 7
+tafsir: jalalayn           # tafsir sous les versets : jalalayn ou ibn_kathir, voir § 7
+tafsir_lang: fr            # ar, fr, en ou id (par défaut : la langue de Home Assistant)
+tafsir_display: collapsed  # collapsed (replié, par défaut) ou expanded (déplié)
 header: full               # full, title (sans le nom), progress ou none
 recording: true                  # enregistrer, télécharger, partager (par défaut : oui)
 ```
@@ -299,6 +302,36 @@ l'afficher sous chaque verset, avec ses notes. Les traductions viennent de
 est téléchargée la première fois (quelques secondes), conservée dans Home
 Assistant, puis vérifiée chaque semaine. Sans internet, la copie conservée
 continue de fonctionner.
+
+### Tafsir sous les versets
+
+La carte Khatm peut afficher un **tafsir** sous les versets, avec ou sans
+traduction. Dans l'éditeur de la carte :
+
+- **Tafsir affiché sous les versets** : *Tafsir al-Jalalayn* (al-Mahalli et
+  as-Suyuti, bref et verset par verset, la référence de la tradition chafiite)
+  ou *Tafsir Ibn Kathir* (détaillé, avec hadiths et avis des salaf) ;
+- **Langue du tafsir** : arabe, français, anglais ou indonésien (par défaut,
+  la langue de Home Assistant) ;
+- **Affichage du tafsir** : **replié** sous chaque verset (toucher pour
+  l'ouvrir, par défaut) ou **déplié**.
+
+Quand Ibn Kathir commente plusieurs versets ensemble, son commentaire
+s'affiche une seule fois, après le dernier de ces versets.
+
+> ⚠️ Le texte arabe est l'original. Les versions **française, anglaise et
+> indonésienne sont des traductions automatiques faites pour Halaqa** : la
+> carte les marque « Traduction automatique » tant qu'un enseignant ne les a
+> pas relues. Elles arrivent **sourate par sourate**, en commençant par la
+> Fatiha et le Juz 'Amma ; une sourate pas encore traduite s'affiche en arabe,
+> avec un avis. Les nouvelles sourates arrivent sans mise à jour de
+> l'intégration (vérification chaque semaine).
+
+Sources : Jalalayn d'après [Tanzil](https://tanzil.net/trans/) (usage non
+commercial) ; Ibn Kathir d'après le [Tafsir Center for Quranic
+Studies](https://tafsir.net) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)),
+sans les notes de l'éditeur sur les manuscrits. Chaque sourate est téléchargée
+la première fois qu'elle est lue, puis conservée dans Home Assistant.
 
 ## 8. Hadith : Nawawi, Ibn Rajab, Bulugh al-Maram
 

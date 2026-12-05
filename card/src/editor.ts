@@ -109,6 +109,50 @@ export class HalaqaCardEditor extends LitElement {
           },
         },
       },
+      {
+        name: "tafsir",
+        selector: {
+          select: {
+            mode: "dropdown",
+            options: [
+              { value: "", label: t(this.hass?.language, "no_tafsir") },
+              { value: "jalalayn", label: t(this.hass?.language, "tafsir_jalalayn") },
+              { value: "ibn_kathir", label: t(this.hass?.language, "tafsir_ibn_kathir") },
+            ],
+          },
+        },
+      },
+      ...(this._config?.tafsir
+        ? [
+            {
+              name: "tafsir_lang",
+              selector: {
+                select: {
+                  mode: "dropdown",
+                  options: [
+                    { value: "", label: "—" },
+                    ...(["ar", "fr", "en", "id"] as const).map((l) => ({
+                      value: l,
+                      label: t(this.hass?.language, `lang_${l}` as Key),
+                    })),
+                  ],
+                },
+              },
+            },
+            {
+              name: "tafsir_display",
+              selector: {
+                select: {
+                  mode: "dropdown",
+                  options: [
+                    { value: "collapsed", label: t(this.hass?.language, "tafsir_collapsed") },
+                    { value: "expanded", label: t(this.hass?.language, "tafsir_expanded") },
+                  ],
+                },
+              },
+            },
+          ]
+        : []),
       { name: "font_size", selector: { number: { min: 16, max: 64, mode: "box" } } },
       { name: "height", selector: { number: { min: 200, max: 2000, mode: "box" } } },
       { name: "show_legend", selector: { boolean: {} } },
@@ -126,6 +170,9 @@ export class HalaqaCardEditor extends LitElement {
         | "learner"
         | "theme"
         | "translation"
+        | "tafsir"
+        | "tafsir_lang"
+        | "tafsir_display"
         | "font_size"
         | "height"
         | "show_legend"
@@ -134,7 +181,16 @@ export class HalaqaCardEditor extends LitElement {
 
   private _changed(ev: CustomEvent<{ value: HalaqaCardConfig }>): void {
     const config = { ...ev.detail.value };
-    for (const key of ["learner", "theme", "translation", "font_size", "height"] as const) {
+    for (const key of [
+      "learner",
+      "theme",
+      "translation",
+      "tafsir",
+      "tafsir_lang",
+      "tafsir_display",
+      "font_size",
+      "height",
+    ] as const) {
       if (config[key] === "" || config[key] === undefined || config[key] === null) {
         delete config[key];
       }
@@ -151,6 +207,7 @@ export class HalaqaCardEditor extends LitElement {
       .data=${{
         show_legend: true,
         recording: true,
+        tafsir_display: "collapsed",
         header: headerMode(this._config),
         ...this._config,
       }}

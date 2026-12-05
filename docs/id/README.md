@@ -105,6 +105,9 @@ font_size: 28                  # ukuran teks Arab (px)
 height: 700                    # tinggi halaman (px)
 show_legend: true
 translation: indonesian_affairs # terjemahan di bawah setiap ayat, lihat § 7
+tafsir: jalalayn            # tafsir di bawah ayat: jalalayn atau ibn_kathir, lihat § 7
+tafsir_lang: id             # ar, fr, en atau id (bawaan: bahasa Home Assistant)
+tafsir_display: collapsed   # collapsed (terlipat, bawaan) atau expanded (terbuka)
 header: full               # full, title (tanpa nama), progress atau none
 recording: true                  # rekam, unduh, bagikan (bawaan: ya)
 ```
@@ -297,6 +300,35 @@ bawah setiap ayat, beserta catatannya. Terjemahan berasal dari
 Terjemahan diunduh saat pertama kali (beberapa detik), disimpan di Home
 Assistant, lalu diperiksa setiap minggu. Tanpa internet, salinan tersimpan
 tetap berfungsi.
+
+### Tafsir di bawah ayat
+
+Kartu Khatm dapat menampilkan **tafsir** di bawah ayat, dengan atau tanpa
+terjemahan. Di editor kartu:
+
+- **Tafsir di bawah ayat**: *Tafsir al-Jalalain* (al-Mahalli dan as-Suyuthi,
+  ringkas dan ayat demi ayat, rujukan tradisi Syafi'i) atau *Tafsir Ibnu
+  Katsir* (rinci, dengan hadits dan pendapat salaf);
+- **Bahasa tafsir**: Arab, Prancis, Inggris, atau Indonesia (bawaan: bahasa
+  Home Assistant);
+- **Tampilan tafsir**: **terlipat** di bawah setiap ayat (ketuk untuk membuka,
+  bawaan) atau **terbuka**.
+
+Jika Ibnu Katsir menafsirkan beberapa ayat sekaligus, tafsirnya ditampilkan
+sekali saja, setelah ayat terakhir dari kelompok itu.
+
+> ⚠️ Teks Arab adalah teks aslinya. Versi **Prancis, Inggris, dan Indonesia
+> adalah terjemahan mesin yang dibuat untuk Halaqa**: kartu menandainya
+> « Terjemahan mesin » selama belum diperiksa oleh guru. Terjemahan datang
+> **surah demi surah**, dimulai dari Al-Fatihah dan Juz 'Amma; surah yang belum
+> diterjemahkan ditampilkan dalam bahasa Arab, dengan pemberitahuan. Surah baru
+> datang tanpa memperbarui integrasi (diperiksa setiap minggu).
+
+Sumber: Jalalain dari [Tanzil](https://tanzil.net/trans/) (penggunaan
+non-komersial); Ibnu Katsir dari [Tafsir Center for Quranic
+Studies](https://tafsir.net) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)),
+tanpa catatan pentahqiq tentang manuskrip. Setiap surah diunduh saat pertama
+kali dibaca, lalu disimpan di Home Assistant.
 
 ## 8. Hadits: Nawawi, Ibnu Rajab, Bulughul Maram
 

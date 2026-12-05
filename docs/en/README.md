@@ -102,6 +102,9 @@ font_size: 28              # Arabic text size (px)
 height: 700                # page height (px)
 show_legend: true
 translation: english_saheeh # translation under each verse, see § 7
+tafsir: jalalayn            # tafsir under the verses: jalalayn or ibn_kathir, see § 7
+tafsir_lang: en             # ar, fr, en or id (default: Home Assistant's language)
+tafsir_display: collapsed   # collapsed (default) or expanded
 header: full               # full, title (without the name), progress or none
 recording: true                  # record, download, share (default: yes)
 ```
@@ -289,6 +292,35 @@ under each verse, with its notes. Translations come from
 [QuranEnc.com](https://quranenc.com) (French, English, Indonesian…). It is
 downloaded the first time (a few seconds), kept in Home Assistant, then
 checked every week. Without internet the stored copy keeps working.
+
+### Tafsir under the verses
+
+The Khatm card can show a **tafsir** under the verses, with or without a
+translation. In the card editor:
+
+- **Tafsir shown under the verses**: *Tafsir al-Jalalayn* (al-Mahalli and
+  as-Suyuti, short and verse by verse, the reference of the Shafi'i tradition)
+  or *Tafsir Ibn Kathir* (detailed, with hadiths and the views of the salaf);
+- **Tafsir language**: Arabic, French, English or Indonesian (default: Home
+  Assistant's language);
+- **Tafsir display**: **folded** under each verse (tap to open, the default)
+  or **open**.
+
+When Ibn Kathir comments on several verses together, the commentary is shown
+once, after the last of them.
+
+> ⚠️ The Arabic text is the original. The **French, English and Indonesian
+> versions are machine translations made for Halaqa**: the card marks them
+> « Machine translation » until a teacher has reviewed them. They arrive
+> **surah by surah**, starting with Al-Fatiha and Juz 'Amma; a surah not
+> translated yet is shown in Arabic, with a notice. New surahs arrive without
+> updating the integration (checked every week).
+
+Sources: Jalalayn from [Tanzil](https://tanzil.net/trans/) (non-commercial
+use); Ibn Kathir from the [Tafsir Center for Quranic
+Studies](https://tafsir.net) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)),
+without the editor's notes on the manuscripts. Each surah is downloaded the
+first time it is read, then kept in Home Assistant.
 
 ## 8. Hadith: Nawawi, Ibn Rajab, Bulugh al-Maram
 

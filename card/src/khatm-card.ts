@@ -21,7 +21,10 @@ import type {
   PageResult,
   PageVerse,
   Run,
+  TafsirEntry,
 } from "./types";
+
+const TAFSIR_LANGS = ["ar", "fr", "en", "id"];
 
 const FONT_FAMILY = "Halaqa Amiri Quran";
 const DEFAULT_FONT_SIZE = 28;
@@ -70,7 +73,9 @@ export class HalaqaKhatmCard extends LitElement {
     const changed =
       this._config?.learner !== config.learner ||
       this._config?.theme !== config.theme ||
-      this._config?.translation !== config.translation;
+      this._config?.translation !== config.translation ||
+      this._config?.tafsir !== config.tafsir ||
+      this._config?.tafsir_lang !== config.tafsir_lang;
     this._config = config;
     this._showLegend = config.show_legend !== false;
     if (changed && this.hass) {
@@ -116,6 +121,14 @@ export class HalaqaKhatmCard extends LitElement {
     return language(this.hass?.locale?.language ?? this.hass?.language);
   }
 
+  /** The tafsir language: the card's option, else the interface's, else Arabic. */
+  private get _tafsirLang(): string {
+    const chosen = this._config?.tafsir_lang;
+    if (chosen && TAFSIR_LANGS.includes(chosen)) return chosen;
+    const ui = this._lang;
+    return TAFSIR_LANGS.includes(ui) ? ui : "ar";
+  }
+
   private _t(key: Key, vars?: Record<string, string | number>): string {
     return t(this._lang, key, vars);
   }
@@ -151,6 +164,10 @@ export class HalaqaKhatmCard extends LitElement {
       if (this._config.learner) msg.subentry_id = this._config.learner;
       if (this._config.theme) msg.theme = this._config.theme;
       if (this._config.translation) msg.translation = this._config.translation;
+      if (this._config.tafsir) {
+        msg.tafsir = this._config.tafsir;
+        msg.tafsir_lang = this._tafsirLang;
+      }
       if (!this._index) {
         this._index = await this.hass.callWS<IndexResult>({ type: "halaqa/index" });
       }
@@ -335,6 +352,18 @@ export class HalaqaKhatmCard extends LitElement {
   private _renderVerses(data: PageResult) {
     const tr = data.translation;
     if (tr?.state === "ready" && tr.verses) return this._renderBilingual(data, tr.verses);
+    if (data.tafsir) {
+      // Verse by verse, so that the tafsir sits under the verses it explains.
+      const notice =
+        tr && tr.state !== "ready"
+          ? html`<div class="tr-notice ${tr.state === "error" ? "warn" : ""}">
+              ${tr.state === "error"
+                ? this._t("translation_error")
+                : this._t("downloading", { progress: tr.progress ?? 0, total: tr.total ?? 114 })}
+            </div>`
+          : nothing;
+      return html`${notice}${this._renderBilingual(data)}`;
+    }
     const notice =
       tr?.state === "downloading" || tr?.state === "missing"
         ? html`<div class="tr-notice">
@@ -346,12 +375,58 @@ export class HalaqaKhatmCard extends LitElement {
     return html`${notice}${this._renderMushaf(data)}`;
   }
 
-  /** Verse by verse: the Arabic, then its translation and notes, unchanged. */
-  private _renderBilingual(data: PageResult, translations: Array<[string, string]>) {
+  /** Tafsir entries by the verse they follow ("surah:ayah"): the last verse
+   * they explain, or the last verse of their surah on this page. */
+  private _tafsirPlaces(data: PageResult): Map<string, TafsirEntry[]> {
+    const places = new Map<string, TafsirEntry[]>();
+    const last = new Map<number, number>();
+    for (const v of data.verses) last.set(v.surah, Math.max(last.get(v.surah) ?? 0, v.ayah));
+    for (const entry of data.tafsir?.entries ?? []) {
+      const ayah = Math.min(entry.to, last.get(entry.surah) ?? entry.to);
+      const key = `${entry.surah}:${ayah}`;
+      places.set(key, [...(places.get(key) ?? []), entry]);
+    }
+    return places;
+  }
+
+  private _renderTafsir(entry: TafsirEntry) {
+    const rtl = entry.lang === "ar";
+    const label =
+      entry.from === entry.to
+        ? this._t("tafsir_verse", { from: entry.from })
+        : this._t("tafsir_verses", { from: entry.from, to: entry.to });
+    const body = html`
+      ${entry.reviewed
+        ? nothing
+        : html`<p class="machine">${this._t("machine_translation")}</p>`}
+      <p class="tafsir-text" lang=${entry.lang} dir=${rtl ? "rtl" : "ltr"}>${entry.text}</p>
+    `;
+    return html`<details
+      class="tafsir"
+      ?open=${this._config?.tafsir_display === "expanded"}
+    >
+      <summary>
+        ${label}${entry.reviewed ? nothing : html` <span class="badge">${this._t("machine_badge")}</span>`}
+      </summary>
+      ${body}
+    </details>`;
+  }
+
+  /** Verse by verse: the Arabic, then its translation and notes, unchanged,
+   * then the tafsir when the card shows one. */
+  private _renderBilingual(data: PageResult, translations?: Array<[string, string]>) {
     const chapters = new Map(data.chapters.map((c) => [c.number, c]));
     const lang = data.translation?.info?.language ?? "";
-    return data.verses.map((verse, i) => {
-      const [text, notes] = translations[i] ?? ["", ""];
+    const places = this._tafsirPlaces(data);
+    const fallback = data.tafsir?.fallback ?? [];
+    const tafsirNotice =
+      data.tafsir?.state === "error"
+        ? html`<div class="tr-notice warn">${this._t("tafsir_error")}</div>`
+        : fallback.length
+          ? html`<div class="tr-notice">${this._t("tafsir_fallback")}</div>`
+          : nothing;
+    return html`${tafsirNotice}${data.verses.map((verse, i) => {
+      const [text, notes] = translations?.[i] ?? ["", ""];
       return html`
         ${verse.ayah === 1
           ? this._renderSurahStart(verse, chapters.get(verse.surah)?.name_ar)
@@ -362,18 +437,21 @@ export class HalaqaKhatmCard extends LitElement {
               >&nbsp;۝${arabicNumber(verse.ayah)}</span
             >
           </p>
-          <p class="tr" lang=${lang} dir="ltr">
-            <span class="tr-num">${verse.surah}:${verse.ayah}</span> ${text}
-          </p>
+          ${translations
+            ? html`<p class="tr" lang=${lang} dir="ltr">
+                <span class="tr-num">${verse.surah}:${verse.ayah}</span> ${text}
+              </p>`
+            : nothing}
           ${notes
             ? html`<details class="notes" lang=${lang} dir="ltr">
                 <summary>${this._t("footnotes")}</summary>
                 <p>${notes}</p>
               </details>`
             : nothing}
+          ${(places.get(`${verse.surah}:${verse.ayah}`) ?? []).map((e) => this._renderTafsir(e))}
         </div>
       `;
-    });
+    })}`;
   }
 
   /** Mushaf layout: the verses run on as in the printed page. */
@@ -558,6 +636,20 @@ export class HalaqaKhatmCard extends LitElement {
               >
             </p>`
           : nothing}
+        ${data.tafsir
+          ? html`<p>
+                ${this._t("tafsir_credit", {
+                  title: data.tafsir.info.title,
+                  author: data.tafsir.info.author,
+                  source: data.tafsir.info.source,
+                  licence: data.tafsir.info.licence,
+                })}
+                <a href=${data.tafsir.info.source_url} target="_blank" rel="noreferrer"
+                  >${data.tafsir.info.source}</a
+                >
+              </p>
+              <p>${this._t("tafsir_translation_credit")}</p>`
+          : nothing}
         <p class="warn">${this._t("generated")}</p>
       </details>
     `;
@@ -680,6 +772,39 @@ export class HalaqaKhatmCard extends LitElement {
     .notes p {
       margin: 4px 0;
       white-space: pre-line;
+    }
+    .tafsir {
+      margin: 6px 0 0;
+      padding: 4px 8px;
+      border-inline-start: 3px solid var(--primary-color, #3b7a57);
+      background: rgba(127, 127, 127, 0.06);
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+    .tafsir summary {
+      cursor: pointer;
+      opacity: 0.8;
+    }
+    .tafsir .badge {
+      font-size: 0.8em;
+      padding: 0 6px;
+      border-radius: 8px;
+      background: rgba(255, 152, 0, 0.2);
+    }
+    .tafsir-text {
+      margin: 4px 0;
+      line-height: 1.6;
+      white-space: pre-line;
+    }
+    .tafsir-text[dir="rtl"] {
+      font-size: 1.1em;
+      line-height: 1.9;
+    }
+    .machine {
+      margin: 4px 0 0;
+      font-size: 0.85em;
+      font-style: italic;
+      opacity: 0.75;
     }
     .tr-notice {
       font-size: 0.9em;
