@@ -37,7 +37,9 @@
             "days": "Number of days",
             "end_date": "End date",
             "daily_amount": "Units per day",
-            "tajweed_theme": "Tajweed colours"
+            "tajweed_theme": "Tajweed colours",
+            "ustadh_phone": "WhatsApp number for sharing",
+            "recording_retention": "Keep recordings (days)"
           },
           "data_description": {
             "user_id": "Progress is saved for this Home Assistant user.",
@@ -45,7 +47,9 @@
             "days": "Used by the \"in N days\" plan.",
             "end_date": "Used by the \"by a date\" plan.",
             "daily_amount": "Used by the \"fixed amount per day\" plan, in pages or juz.",
-            "tajweed_theme": "Colour scheme used to show tajweed rules in the card."
+            "tajweed_theme": "Colour scheme used to show tajweed rules in the card.",
+            "ustadh_phone": "Optional, in international format (+44 7 …). Only used by the card's « Open WhatsApp » link, when the phone cannot share the file; Home Assistant sends nothing.",
+            "recording_retention": "Older recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link. It applies to all of this user's recordings: if their modules give different values, the longest one applies."
           }
         },
         "reconfigure": {
@@ -56,14 +60,18 @@
             "days": "Number of days",
             "end_date": "End date",
             "daily_amount": "Units per day",
-            "tajweed_theme": "Tajweed colours"
+            "tajweed_theme": "Tajweed colours",
+            "ustadh_phone": "WhatsApp number for sharing",
+            "recording_retention": "Keep recordings (days)"
           },
           "data_description": {
             "pace": "Finish in a number of days, by a date (for example the end of Ramadan), or read a fixed amount each day.",
             "days": "Used by the \"in N days\" plan.",
             "end_date": "Used by the \"by a date\" plan.",
             "daily_amount": "Used by the \"fixed amount per day\" plan, in pages or juz.",
-            "tajweed_theme": "Colour scheme used to show tajweed rules in the card."
+            "tajweed_theme": "Colour scheme used to show tajweed rules in the card.",
+            "ustadh_phone": "Optional, in international format (+44 7 …). Only used by the card's « Open WhatsApp » link, when the phone cannot share the file; Home Assistant sends nothing.",
+            "recording_retention": "Older recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link. It applies to all of this user's recordings: if their modules give different values, the longest one applies."
           }
         },
         "hifz": {
@@ -82,7 +90,7 @@
             "media_player": "Speaker",
             "repeat": "Repetitions",
             "play_mode": "Repeat",
-            "ustadh_phone": "Teacher's WhatsApp number",
+            "ustadh_phone": "WhatsApp number for sharing",
             "recording_retention": "Keep recordings (days)"
           },
           "data_description": {
@@ -98,7 +106,7 @@
             "repeat": "How many times the passage (or each verse) is played.",
             "play_mode": "Repeat the whole passage, or each verse before the next one.",
             "ustadh_phone": "Optional, in international format (+44 7 …). Only used by the card's « Open WhatsApp » link, when the phone cannot share the file; Home Assistant sends nothing.",
-            "recording_retention": "Older recitation recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link."
+            "recording_retention": "Older recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link. It applies to all of this user's recordings: if their modules give different values, the longest one applies."
           }
         },
         "reconfigure_hifz": {
@@ -116,7 +124,7 @@
             "repeat": "Repetitions",
             "play_mode": "Repeat",
             "known_surahs": "Surahs already memorized, to add",
-            "ustadh_phone": "Teacher's WhatsApp number",
+            "ustadh_phone": "WhatsApp number for sharing",
             "recording_retention": "Keep recordings (days)"
           },
           "data_description": {
@@ -131,7 +139,7 @@
             "play_mode": "Repeat the whole passage, or each verse before the next one.",
             "known_surahs": "They go straight into the reviews, spread over the next two weeks. Surahs already fully memorized are not listed; unticking here removes nothing.",
             "ustadh_phone": "Optional, in international format (+44 7 …). Only used by the card's « Open WhatsApp » link, when the phone cannot share the file; Home Assistant sends nothing.",
-            "recording_retention": "Older recitation recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link."
+            "recording_retention": "Older recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link. It applies to all of this user's recordings: if their modules give different values, the longest one applies."
           }
         },
         "hadith": {
@@ -142,14 +150,18 @@
             "collection": "Collection",
             "language": "Translation language",
             "days_per_hadith": "Days per hadith",
-            "max_interval": "Maximum gap between two reviews (days)"
+            "max_interval": "Maximum gap between two reviews (days)",
+            "ustadh_phone": "WhatsApp number for sharing",
+            "recording_retention": "Keep recordings (days)"
           },
           "data_description": {
             "user_id": "Progress is saved for this Home Assistant user.",
             "collection": "An-Nawawi's 40 hadiths; the 8 hadiths Ibn Rajab added to them (43 to 50); or the Comprehensive Book (Kitab al-Jami') of Ibn Hajar's Bulugh al-Maram: manners, family ties, detachment, character, supplications.",
             "language": "Shown under the Arabic text, with the explanation. « Arabic only » shows only the Arabic.",
             "days_per_hadith": "A new hadith every N days (7: one a week). 0 to only revise.",
-            "max_interval": "Even when known well, a hadith comes back at least this often."
+            "max_interval": "Even when known well, a hadith comes back at least this often.",
+            "ustadh_phone": "Optional, in international format (+44 7 …). Only used by the card's « Open WhatsApp » link, when the phone cannot share the file; Home Assistant sends nothing.",
+            "recording_retention": "Older recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link. It applies to all of this user's recordings: if their modules give different values, the longest one applies."
           }
         },
         "hadith_known": {
@@ -169,13 +181,17 @@
             "language": "Translation language",
             "days_per_hadith": "Days per hadith",
             "max_interval": "Maximum gap between two reviews (days)",
-            "known_hadiths": "Hadiths already learned, to add"
+            "known_hadiths": "Hadiths already learned, to add",
+            "ustadh_phone": "WhatsApp number for sharing",
+            "recording_retention": "Keep recordings (days)"
           },
           "data_description": {
             "language": "Shown under the Arabic text, with the explanation. « Arabic only » shows only the Arabic.",
             "days_per_hadith": "A new hadith every N days (7: one a week). 0 to only revise.",
             "max_interval": "Even when known well, a hadith comes back at least this often.",
-            "known_hadiths": "They go straight into the reviews. Hadiths already in the reviews are not listed; nothing is removed from here."
+            "known_hadiths": "They go straight into the reviews. Hadiths already in the reviews are not listed; nothing is removed from here.",
+            "ustadh_phone": "Optional, in international format (+44 7 …). Only used by the card's « Open WhatsApp » link, when the phone cannot share the file; Home Assistant sends nothing.",
+            "recording_retention": "Older recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link. It applies to all of this user's recordings: if their modules give different values, the longest one applies."
           }
         },
         "fiqh": {
@@ -187,7 +203,9 @@
             "language": "Translation language",
             "days_per_unit": "Days per fasl",
             "max_interval": "Maximum gap between two reviews (days)",
-            "exclude_tags": "Passages to leave aside"
+            "exclude_tags": "Passages to leave aside",
+            "ustadh_phone": "WhatsApp number for sharing",
+            "recording_retention": "Keep recordings (days)"
           },
           "data_description": {
             "user_id": "Progress is saved for this Home Assistant user.",
@@ -195,7 +213,9 @@
             "language": "Shown under the Arabic text. « Arabic only » shows only the Arabic.",
             "days_per_unit": "A new fasl every N days (3 by default). 0 to only revise.",
             "max_interval": "Even when known well, a fasl comes back at least this often.",
-            "exclude_tags": "These passages can still be read in the card, but are neither offered nor revised. Useful to study them with a teacher."
+            "exclude_tags": "These passages can still be read in the card, but are neither offered nor revised. Useful to study them with a teacher.",
+            "ustadh_phone": "Optional, in international format (+44 7 …). Only used by the card's « Open WhatsApp » link, when the phone cannot share the file; Home Assistant sends nothing.",
+            "recording_retention": "Older recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link. It applies to all of this user's recordings: if their modules give different values, the longest one applies."
           }
         },
         "fiqh_kitabs": {
@@ -218,14 +238,18 @@
             "language": "Translation language",
             "days_per_unit": "Days per fasl",
             "max_interval": "Maximum gap between two reviews (days)",
-            "exclude_tags": "Passages to leave aside"
+            "exclude_tags": "Passages to leave aside",
+            "ustadh_phone": "WhatsApp number for sharing",
+            "recording_retention": "Keep recordings (days)"
           },
           "data_description": {
             "book": "Books shipped with Halaqa, and the institute's own placed in the halaqa/fiqh folder of the configuration.",
             "language": "Shown under the Arabic text. « Arabic only » shows only the Arabic.",
             "days_per_unit": "A new fasl every N days (3 by default). 0 to only revise.",
             "max_interval": "Even when known well, a fasl comes back at least this often.",
-            "exclude_tags": "These passages can still be read in the card, but are neither offered nor revised. Useful to study them with a teacher."
+            "exclude_tags": "These passages can still be read in the card, but are neither offered nor revised. Useful to study them with a teacher.",
+            "ustadh_phone": "Optional, in international format (+44 7 …). Only used by the card's « Open WhatsApp » link, when the phone cannot share the file; Home Assistant sends nothing.",
+            "recording_retention": "Older recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link. It applies to all of this user's recordings: if their modules give different values, the longest one applies."
           }
         },
         "reconfigure_fiqh_kitabs": {

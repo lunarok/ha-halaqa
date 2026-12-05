@@ -1,11 +1,13 @@
 /**
- * Recording of the recitation, in the Hifz card (<halaqa-recorder>).
+ * Recording, in every Halaqa card (<halaqa-recorder>).
  *
- * Record with the browser's MediaRecorder, listen again, start again or
- * keep. A kept recording is uploaded to Home Assistant (authenticated API,
- * converted there to Ogg/Opus) and listed under the passage. « Send to the
- * teacher » opens the phone's share menu (Web Share API) so the learner
- * picks WhatsApp and the teacher: the message leaves from the learner's own
+ * The recitation of the text shown (a hifz passage, a khatm page, a hadith,
+ * a fiqh unit), or a free recording with a title (a tafsir, a lesson) tied
+ * to nothing. Record with the browser's MediaRecorder, listen again, start
+ * again or keep. A kept recording is uploaded to Home Assistant
+ * (authenticated API, converted there to Ogg/Opus) and listed under the
+ * text. « Share » opens the phone's share menu (Web Share API) so the user
+ * picks WhatsApp and the contact: the message leaves from the user's own
  * account. Where files cannot be shared, the file is downloaded instead and
  * a wa.me link opens WhatsApp with the text.
  *
@@ -15,7 +17,7 @@
 import { LitElement, css, html, nothing } from "lit";
 import { customElement, property, state } from "lit/decorators.js";
 
-import { ht, type HifzKey } from "./hifz-i18n";
+import { rt, type RecKey } from "./recorder-i18n";
 import type { HomeAssistant } from "./types";
 
 /** Long enough for a long surah, small enough to share (about 5 MB). */
@@ -26,10 +28,15 @@ const BITRATE = 48000;
 // Safari only records mp4/AAC.
 const MIME_TYPES = ["audio/ogg;codecs=opus", "audio/webm;codecs=opus", "audio/webm", "audio/mp4"];
 
+export type RecordingModule = "khatm" | "hifz" | "hadith" | "fiqh";
+
 export interface Recording {
   id: string;
+  module: RecordingModule;
   key: string;
-  surah: number;
+  title: string | null;
+  page: number | null;
+  surah: number | null;
   from_ayah: number | null;
   to_ayah: number | null;
   created: string;
@@ -46,7 +53,13 @@ export interface Recording {
 interface ListResult {
   recordings: Recording[];
   retention: number;
+  phone: string | null;
 }
+
+/** What the text sent with a file needs to know of a recording. */
+type Described = Pick<Recording, "key" | "title" | "created">;
+
+const FREE_KEY = "free";
 
 type Phase = "idle" | "recording" | "recorded" | "saving";
 
@@ -79,14 +92,19 @@ function safe(text: string): string {
 @customElement("halaqa-recorder")
 export class HalaqaRecorder extends LitElement {
   @property({ attribute: false }) public hass?: HomeAssistant;
-  /** The card's « learner » option (a hifz device), else the logged-in user. */
+  /** The card: its recordings only are listed. */
+  @property({ attribute: false }) public module: RecordingModule = "hifz";
+  /** The card's « learner » option (a device), else the logged-in user. */
   @property({ attribute: false }) public subentryId?: string;
-  /** The passage recorded; without it, only the list of all recordings. */
+  /** The text recorded; without it, free recordings and the list of all. */
   @property({ attribute: false }) public passageKey?: string;
   @property({ attribute: false }) public kind: "new" | "review" | "free" = "free";
   @property({ attribute: false }) public learnerName = "";
   /** Surah names, by number, for the text sent with the file. */
   @property({ attribute: false }) public surahName: (surah: number) => string = String;
+  /** Name of a hadith or fiqh unit, by key, for the text sent with the file. */
+  @property({ attribute: false }) public itemName?: (key: string) => string | undefined;
+  /** WhatsApp number of the « Open WhatsApp » link (else the device's, from Home Assistant). */
   @property({ attribute: false }) public ustadhPhone?: string | null;
   /** Test option: also offer to share the file as the browser recorded it. */
   @property({ attribute: false }) public shareOriginal = false;
@@ -100,6 +118,10 @@ export class HalaqaRecorder extends LitElement {
   @state() private _playing?: { id: string; url: string };
   @state() private _confirm?: string;
   @state() private _shareFailed?: string;
+  /** Free recording (lesson, tafsir) while a text is shown. */
+  @state() private _free = false;
+  @state() private _title = "";
+  @state() private _phone: string | null = null;
 
   private _recorder?: MediaRecorder;
   private _stream?: MediaStream;
@@ -108,14 +130,24 @@ export class HalaqaRecorder extends LitElement {
   private _timer?: number;
   /** Downloaded files, so a second tap on « Send » shares at once. */
   private _files = new Map<string, File>();
-  private _loadedKey?: string | null;
+  private _loadedKey?: string;
 
   private get _lang(): string | undefined {
     return this.hass?.locale?.language ?? this.hass?.language;
   }
 
-  private _t(key: HifzKey, vars?: Record<string, string | number>): string {
-    return ht(this._lang, key, vars);
+  private _t(key: RecKey, vars?: Record<string, string | number>): string {
+    return rt(this._lang, key, vars);
+  }
+
+  /** Key of what is recorded now: the text, or « free ». */
+  private get _key(): string {
+    return this.passageKey && !this._free ? this.passageKey : FREE_KEY;
+  }
+
+  /** Recordings listed: those of the text, or all those of the card. */
+  private get _listKey(): string | undefined {
+    return this.passageKey && !this._free ? this.passageKey : undefined;
   }
 
   disconnectedCallback(): void {
@@ -125,7 +157,7 @@ export class HalaqaRecorder extends LitElement {
   }
 
   protected updated(): void {
-    const key = this.passageKey ?? null;
+    const key = `${this.module}|${this.subentryId ?? ""}|${this._listKey ?? ""}`;
     if (this.hass && this._loadedKey !== key) {
       this._loadedKey = key;
       if (this._phase === "recorded") this._discard();
@@ -137,13 +169,15 @@ export class HalaqaRecorder extends LitElement {
 
   private async _list(): Promise<void> {
     if (!this.hass) return;
-    const msg: Record<string, unknown> = { type: "halaqa/recordings/list" };
+    const msg: Record<string, unknown> = { type: "halaqa/recordings/list", module: this.module };
     if (this.subentryId) msg.subentry_id = this.subentryId;
-    if (this.passageKey) msg.key = this.passageKey;
+    const key = this._listKey;
+    if (key) msg.key = key;
     try {
       const res = await this.hass.callWS<ListResult>(msg);
       this._items = res.recordings;
       this._retention = res.retention;
+      this._phone = res.phone ?? null;
     } catch {
       this._items = [];
     }
@@ -247,13 +281,16 @@ export class HalaqaRecorder extends LitElement {
 
   private async _keep(): Promise<void> {
     const local = this._local;
-    if (!this.hass || !local || !this.passageKey) return;
+    if (!this.hass || !local) return;
     this._phase = "saving";
+    const key = this._key;
     const form = new FormData();
-    form.append("file", local.blob, `recitation.${extension(local.blob.type)}`);
-    form.append("key", this.passageKey);
+    form.append("file", local.blob, `recording.${extension(local.blob.type)}`);
+    form.append("key", key);
+    form.append("module", this.module);
     form.append("duration", String(local.duration));
-    form.append("kind", this.kind);
+    form.append("kind", key === FREE_KEY ? "free" : this.kind);
+    if (key === FREE_KEY && this._title.trim()) form.append("title", this._title.trim());
     if (this.subentryId) form.append("subentry_id", this.subentryId);
     try {
       const res = await this.hass.fetchWithAuth("/api/halaqa/recordings", {
@@ -263,6 +300,7 @@ export class HalaqaRecorder extends LitElement {
       const body = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(body.message ?? String(res.status));
       this._discard();
+      this._title = "";
       this._items = [body as Recording, ...this._items];
     } catch (err) {
       this._phase = "recorded";
@@ -286,13 +324,22 @@ export class HalaqaRecorder extends LitElement {
   }
 
   private _fileName(rec: Recording): string {
-    const parts = [
-      this.learnerName,
-      this.surahName(rec.surah),
-      rec.from_ayah ? `${rec.from_ayah}-${rec.to_ayah}` : "",
-      rec.date,
-    ];
-    return `${safe(parts.filter(Boolean).join(" "))}.${extension(rec.content_type)}`;
+    const parts = [this.learnerName, this._describe(rec), rec.date];
+    return `${safe(parts.filter(Boolean).join(" ")).slice(0, 100)}.${extension(rec.content_type)}`;
+  }
+
+  /** « Surah Al-Mulk, verses 1-5 », « Page 12 », a hadith's name, a title. */
+  private _describe(rec: Described): string {
+    if (rec.key === FREE_KEY) return rec.title || this._t("rec_free");
+    const m = rec.key.match(/^quran:(?:surah:(\d+)|range:(\d+):(\d+)-\d+:(\d+)|page:(\d+))$/);
+    if (m?.[5]) return this._t("rec_page", { page: m[5] });
+    if (m) {
+      const surah = this.surahName(Number(m[1] ?? m[2]));
+      return m[3]
+        ? this._t("rec_surah_verses", { surah, from: m[3], to: m[4] })
+        : this._t("rec_surah", { surah });
+    }
+    return this.itemName?.(rec.key) || rec.title || rec.key;
   }
 
   private _date(iso: string): string {
@@ -304,14 +351,10 @@ export class HalaqaRecorder extends LitElement {
   }
 
   /** « Cédric – Surah Al-Mulk, verses 1-5 – 4 December 2026 » */
-  private _text(rec: Pick<Recording, "surah" | "from_ayah" | "to_ayah" | "created">): string {
-    const surah = this.surahName(rec.surah);
-    const passage = rec.from_ayah
-      ? this._t("rec_surah_verses", { surah, from: rec.from_ayah, to: rec.to_ayah ?? "" })
-      : this._t("rec_surah", { surah });
+  private _text(rec: Described): string {
     return this._t("rec_text", {
       name: this.learnerName,
-      passage,
+      passage: this._describe(rec),
       date: this._date(rec.created),
     });
   }
@@ -351,12 +394,10 @@ export class HalaqaRecorder extends LitElement {
   /** Share the browser's own file (webm on Android): to compare in WhatsApp. */
   private async _shareLocal(): Promise<void> {
     const local = this._local;
-    if (!local || !this.passageKey) return;
-    const m = this.passageKey.match(/^quran:(?:surah:(\d+)|range:(\d+):(\d+)-\d+:(\d+))$/);
+    if (!local) return;
     const rec = {
-      surah: Number(m?.[1] ?? m?.[2] ?? 0),
-      from_ayah: m?.[3] ? Number(m[3]) : null,
-      to_ayah: m?.[4] ? Number(m[4]) : null,
+      key: this._key,
+      title: this._title.trim() || null,
       created: new Date().toISOString(),
     };
     const file = new File([local.blob], `original.${extension(local.blob.type)}`, {
@@ -407,7 +448,11 @@ export class HalaqaRecorder extends LitElement {
   }
 
   private _whatsapp(rec: Recording): string {
-    return `https://wa.me/${this.ustadhPhone}?text=${encodeURIComponent(this._text(rec))}`;
+    return `https://wa.me/${this._whatsappPhone}?text=${encodeURIComponent(this._text(rec))}`;
+  }
+
+  private get _whatsappPhone(): string | null {
+    return this.ustadhPhone || this._phone;
   }
 
   private async _delete(rec: Recording): Promise<void> {
@@ -438,7 +483,7 @@ export class HalaqaRecorder extends LitElement {
   protected render() {
     if (!this.hass) return nothing;
     return html`
-      ${this.passageKey ? this._renderRecorder() : nothing}
+      ${this._renderRecorder()}
       ${this._message ? html`<div class="msg">${this._message}</div>` : nothing}
       ${this._renderList()}
     `;
@@ -475,17 +520,39 @@ export class HalaqaRecorder extends LitElement {
           </div>
         </div>`;
       default:
-        return html`<div class="row">
-          <button class="main" @click=${() => this._start()}>🎙️ ${this._t("rec_record")}</button>
-        </div>`;
+        return html`${this._key === FREE_KEY
+            ? html`<input
+                class="title"
+                type="text"
+                maxlength="120"
+                .value=${this._title}
+                placeholder=${this._t("rec_title")}
+                @input=${(ev: Event) => (this._title = (ev.target as HTMLInputElement).value)}
+              />`
+            : nothing}
+          <div class="row">
+            <button class="main" @click=${() => this._start()}>
+              🎙️ ${this._t(this._key === FREE_KEY ? "rec_free" : "rec_record")}
+            </button>
+            ${this.passageKey
+              ? html`<button class="link" @click=${() => this._toggleFree()}>
+                  ${this._t(this._free ? "rec_free_back" : "rec_free_open")}
+                </button>`
+              : nothing}
+          </div>`;
     }
+  }
+
+  private _toggleFree(): void {
+    this._message = undefined;
+    this._free = !this._free;
   }
 
   private _renderList() {
     const items = this._items;
     if (!items.length) return nothing;
-    const label = this.passageKey ? "rec_list" : "rec_all";
-    return html`<details ?open=${!this.passageKey || items.length <= 3}>
+    const label = this._listKey ? "rec_list" : "rec_all";
+    return html`<details ?open=${!this._listKey || items.length <= 3}>
       <summary>${this._t(label, { count: items.length })}</summary>
       <ul>
         ${items.map((rec) => this._renderItem(rec))}
@@ -505,17 +572,17 @@ export class HalaqaRecorder extends LitElement {
       hour: "2-digit",
       minute: "2-digit",
     });
-    const passage = this.passageKey
-      ? ""
-      : rec.from_ayah
-        ? `${this.surahName(rec.surah)} ${rec.from_ayah}-${rec.to_ayah} · `
-        : `${this.surahName(rec.surah)} · `;
+    const passage = this._listKey ? "" : `${this._describe(rec)} · `;
     return html`<li>
       <div class="meta">
         <span>${passage}${time}</span>
         ${rec.duration ? html`<span class="dim">${clock(rec.duration)}</span>` : nothing}
-        ${rec.kind !== "free" ? html`<span class="tag">${this._t(rec.kind)}</span>` : nothing}
-        ${rec.grade ? html`<span class="tag ${rec.grade}">${this._t(rec.grade)}</span>` : nothing}
+        ${rec.kind !== "free"
+          ? html`<span class="tag">${this._t(`rec_${rec.kind}` as RecKey)}</span>`
+          : nothing}
+        ${rec.grade
+          ? html`<span class="tag ${rec.grade}">${this._t(`rec_${rec.grade}` as RecKey)}</span>`
+          : nothing}
       </div>
       <div class="row">
         <button @click=${() => this._play(rec)}>
@@ -524,7 +591,7 @@ export class HalaqaRecorder extends LitElement {
         <button class="main" @click=${() => this._share(rec)}>📤 ${this._t("rec_send")}</button>
         ${this._shareFailed === rec.id
           ? html`<button @click=${() => this._download(rec)}>⬇ ${this._t("rec_download")}</button>
-              ${this.ustadhPhone
+              ${this._whatsappPhone
                 ? html`<a class="button" href=${this._whatsapp(rec)} target="_blank" rel="noreferrer"
                     >${this._t("rec_whatsapp")}</a
                   >`
@@ -573,6 +640,23 @@ export class HalaqaRecorder extends LitElement {
     button.main {
       border-color: var(--primary-color, #03a9f4);
       color: var(--primary-color, #03a9f4);
+    }
+    button.link {
+      border: none;
+      color: var(--secondary-text-color);
+      font-size: 0.9em;
+      text-decoration: underline;
+    }
+    input.title {
+      box-sizing: border-box;
+      width: 100%;
+      margin-bottom: 8px;
+      padding: 6px 10px;
+      font: inherit;
+      border-radius: 8px;
+      border: 1px solid var(--divider-color, #ccc);
+      background: var(--card-background-color, transparent);
+      color: var(--primary-text-color);
     }
     button.del {
       border: none;

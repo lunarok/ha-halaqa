@@ -230,3 +230,111 @@ async def test_purge(hass: HomeAssistant, hass_admin_user, monkeypatch, freezer,
     assert await store.async_purge({hass_admin_user.id: 0}) == 0
     assert await store.async_purge({}) == 1  # default: 90 days
     assert await store.async_get(hass_admin_user.id, meta["id"]) is None
+
+
+def test_key_module_and_title() -> None:
+    """Keys of every card, and the free recording's title."""
+    assert recording.key_module("quran:range:2:1-2:5") == "hifz"
+    assert recording.key_module("quran:page:604") == "khatm"
+    assert recording.key_module("quran:page:605") is None
+    assert recording.key_module("hadith:nawawi40:12") == "hadith"
+    assert recording.key_module("hadith:12") == "hadith"
+    assert recording.key_module("fiqh:safina.tahara.01") == "fiqh"
+    assert recording.key_module("fiqh:../x") is None
+    assert recording.key_module("free") == "hifz"
+    assert recording.clean_title("  Tafsir \n Al-Mulk\t") == "Tafsir Al-Mulk"
+    assert recording.clean_title("   ") is None
+    assert len(recording.clean_title("x" * 500)) == recording.MAX_TITLE
+
+
+async def test_every_card_and_free_recordings(
+    hass: HomeAssistant, setup, hass_client, hass_ws_client, monkeypatch
+) -> None:
+    """Hadith, fiqh, khatm and free recordings, each listed in its own card."""
+    monkeypatch.setattr(recording, "_ffmpeg", lambda: None)
+    client = await hass_client()
+    audio = (b"\x1aE\xdf\xa3", "r.webm", "audio/webm")
+    made = {}
+    for name, fields in {
+        "free": {"key": "free", "module": "hadith", "title": " Tafsir\nAl-Mulk "},
+        "hadith": {"key": "hadith:nawawi40:12", "module": "hadith", "kind": "review"},
+        "fiqh": {"key": "fiqh:safina.tahara.01"},
+        "page": {"key": "quran:page:3", "module": "khatm"},
+    }.items():
+        res = await client.post("/api/halaqa/recordings", data=_form(audio, **fields))
+        assert res.status == 200, await res.text()
+        made[name] = await res.json()
+    assert made["free"]["title"] == "Tafsir Al-Mulk"
+    assert made["free"]["kind"] == "free" and made["free"]["surah"] is None
+    assert made["fiqh"]["module"] == "fiqh"
+    assert made["page"]["page"] == 3
+
+    for fields, code in (
+        ({"key": "free", "module": "other"}, "unknown_module"),
+        ({"key": "quran:page:999"}, "unknown_item"),
+    ):
+        res = await client.post("/api/halaqa/recordings", data=_form(audio, **fields))
+        assert (await res.json())["message"] == code
+
+    ws = await hass_ws_client(hass)
+
+    async def listed(n: int, **filters) -> list[str]:
+        await ws.send_json({"id": n, "type": "halaqa/recordings/list", **filters})
+        msg = await ws.receive_json()
+        assert msg["success"], msg
+        return sorted(r["id"] for r in msg["result"]["recordings"])
+
+    assert await listed(1, module="hadith") == sorted([made["free"]["id"], made["hadith"]["id"]])
+    assert await listed(2, module="hadith", key="free") == [made["free"]["id"]]
+    assert await listed(3, module="khatm") == [made["page"]["id"]]
+    assert await listed(4, module="hifz") == []
+    assert len(await listed(5)) == 4
+
+
+async def test_user_without_device_keeps_own_recordings(
+    hass: HomeAssistant,
+    setup,
+    hass_client,
+    hass_read_only_access_token,
+    hass_read_only_user,
+    hass_ws_client,
+    monkeypatch,
+) -> None:
+    """A teacher with no module records a lesson in their own folder."""
+    monkeypatch.setattr(recording, "_ffmpeg", lambda: None)
+    other = await hass_client(hass_read_only_access_token)
+    res = await other.post(
+        "/api/halaqa/recordings",
+        data=_form((b"x", "r.webm", "audio/webm"), key="free", module="fiqh", title="Cours"),
+    )
+    assert res.status == 200, await res.text()
+    meta = await res.json()
+    assert meta["user_id"] == hass_read_only_user.id
+    assert (await other.get(meta["url"])).status == 200
+    # The admin's own list does not show it
+    ws = await hass_ws_client(hass)
+    await ws.send_json({"id": 1, "type": "halaqa/recordings/list"})
+    assert (await ws.receive_json())["result"]["recordings"] == []
+
+
+def test_retention_and_phone_by_user(hass: HomeAssistant, monkeypatch) -> None:
+    """Kept by user whatever the module: the longest retention, 0 first."""
+    from types import SimpleNamespace
+
+    from custom_components.halaqa import recording_websocket as rws
+
+    def sub(user: str, **data):
+        return SimpleNamespace(data={"user_id": user, **data})
+
+    subs = {
+        "a1": sub("a", recording_retention=30),
+        "a2": sub("a", recording_retention=0, ustadh_phone="33612345678"),
+        "b1": sub("b", recording_retention=120),
+        "b2": sub("b", recording_retention=60, ustadh_phone="6281234567"),
+        "c1": sub("c"),
+    }
+    monkeypatch.setattr(rws, "_subentries", lambda hass: subs)
+    assert rws.retention_by_user(hass) == {"a": 0, "b": 120}
+    assert rws.share_phone(hass, "a", "a1") == "33612345678"
+    assert rws.share_phone(hass, "b", "b2") == "6281234567"
+    assert rws.share_phone(hass, "c", None) is None

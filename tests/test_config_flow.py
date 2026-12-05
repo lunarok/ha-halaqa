@@ -83,6 +83,7 @@ async def test_add_learner(hass: HomeAssistant, hass_admin_user) -> None:
         CONF_PACE: PACE_END_DATE,
         CONF_TAJWEED_THEME: "indonesia",
         CONF_END_DATE: "2099-03-20",
+        "recording_retention": 90,
     }
 
 
@@ -169,6 +170,7 @@ async def test_add_hadith(hass: HomeAssistant, hass_admin_user) -> None:
         "language": "id",
         "days_per_hadith": 3,
         "max_interval": 45,
+        "recording_retention": 90,
         "known_hadiths": [1, 2],
     }
 
@@ -198,3 +200,34 @@ async def test_add_hadith(hass: HomeAssistant, hass_admin_user) -> None:
     )
     assert result["type"] is FlowResultType.ABORT
     assert result["reason"] == "no_user_available_hadith"
+
+
+async def test_khatm_recording_settings(
+    hass: HomeAssistant, learner_entry: MockConfigEntry
+) -> None:
+    """Every module has the WhatsApp number and the retention of recordings."""
+    sub = next(iter(learner_entry.subentries.values()))
+    result = await hass.config_entries.subentries.async_init(
+        (learner_entry.entry_id, SUBENTRY_LEARNER),
+        context={"source": config_entries.SOURCE_RECONFIGURE, "subentry_id": sub.subentry_id},
+    )
+    assert result["step_id"] == "reconfigure"
+    assert {"ustadh_phone", "recording_retention"} <= set(result["data_schema"].schema)
+    user_input = {
+        CONF_UNIT: "page",
+        CONF_PACE: "days",
+        "days": 30,
+        CONF_TAJWEED_THEME: "quran_com",
+        "recording_retention": 365,
+    }
+    result = await hass.config_entries.subentries.async_configure(
+        result["flow_id"], {**user_input, "ustadh_phone": "06 12 34 56 78"}
+    )
+    assert result["errors"] == {"ustadh_phone": "invalid_phone"}
+    result = await hass.config_entries.subentries.async_configure(
+        result["flow_id"], {**user_input, "ustadh_phone": "+33 6 12 34 56 78"}
+    )
+    assert result["type"] is FlowResultType.ABORT
+    data = learner_entry.subentries[sub.subentry_id].data
+    assert data["ustadh_phone"] == "33612345678"
+    assert data["recording_retention"] == 365

@@ -10,6 +10,7 @@ from homeassistant.config_entries import ConfigEntryState
 from homeassistant.core import HomeAssistant, callback
 from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers import entity_registry as er
+from homeassistant.util import dt as dt_util
 
 from .const import DOMAIN
 from .hadith_coordinator import HadithCoordinator, HadithLearner
@@ -24,6 +25,7 @@ from .hadith_library import (
     STATE_READY,
     download_language,
 )
+from .recording import DATA_RECORDINGS
 from .review import GRADES
 
 
@@ -254,6 +256,12 @@ async def ws_hadith_review(
         connection.send_error(msg["id"], "unknown_item", "Unknown hadith")
         return
     await coordinator.async_review(learner.subentry_id, msg["grade"], str(msg["key"]))
+    # A recording of this item made today is linked to this review.
+    store = hass.data.get(DATA_RECORDINGS)
+    if store is not None:
+        await store.async_set_grade(
+            learner.user_id, str(msg["key"]), msg["grade"], dt_util.now().date().isoformat()
+        )
     connection.send_result(
         msg["id"],
         {"learner": _learner_payload(hass, coordinator.data[learner.subentry_id])},

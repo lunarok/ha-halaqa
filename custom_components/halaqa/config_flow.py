@@ -288,6 +288,13 @@ def _hifz_schema(defaults: dict[str, Any]) -> dict:
                 mode=SelectSelectorMode.LIST,
             )
         ),
+        **_recording_fields(defaults),
+    }
+
+
+def _recording_fields(defaults: dict[str, Any]) -> dict:
+    """Recordings, in every module: WhatsApp number and retention."""
+    return {
         vol.Optional(
             CONF_USTADH_PHONE,
             description={"suggested_value": defaults.get(CONF_USTADH_PHONE)},
@@ -301,6 +308,18 @@ def _hifz_schema(defaults: dict[str, Any]) -> dict:
             )
         ),
     }
+
+
+def _recording_data(user_input: dict[str, Any]) -> dict[str, Any]:
+    return {
+        CONF_RECORDING_RETENTION: int(
+            user_input.get(CONF_RECORDING_RETENTION, DEFAULT_RECORDING_RETENTION)
+        ),
+    } | (
+        {CONF_USTADH_PHONE: phone}
+        if (phone := normalize_phone(user_input.get(CONF_USTADH_PHONE)))
+        else {}
+    )
 
 
 def normalize_phone(value: str | None) -> str | None:
@@ -346,18 +365,11 @@ def _hifz_data(user_input: dict[str, Any]) -> dict[str, Any]:
         CONF_RECITER: user_input[CONF_RECITER],
         CONF_REPEAT: int(user_input[CONF_REPEAT]),
         CONF_PLAY_MODE: user_input[CONF_PLAY_MODE],
-        CONF_RECORDING_RETENTION: int(
-            user_input.get(CONF_RECORDING_RETENTION, DEFAULT_RECORDING_RETENTION)
-        ),
     } | (
         {CONF_MEDIA_PLAYER: user_input[CONF_MEDIA_PLAYER]}
         if user_input.get(CONF_MEDIA_PLAYER)
         else {}
-    ) | (
-        {CONF_USTADH_PHONE: phone}
-        if (phone := normalize_phone(user_input.get(CONF_USTADH_PHONE)))
-        else {}
-    )
+    ) | _recording_data(user_input)
 
 
 def _collection_options(language: str) -> list[SelectOptionDict]:
@@ -400,6 +412,7 @@ def _hadith_schema(defaults: dict[str, Any]) -> dict:
         ): NumberSelector(
             NumberSelectorConfig(min=7, max=365, mode=NumberSelectorMode.BOX)
         ),
+        **_recording_fields(defaults),
     }
 
 
@@ -408,7 +421,7 @@ def _hadith_data(user_input: dict[str, Any]) -> dict[str, Any]:
         CONF_LANGUAGE: user_input[CONF_LANGUAGE],
         CONF_DAYS_PER_HADITH: int(user_input[CONF_DAYS_PER_HADITH]),
         CONF_MAX_INTERVAL: int(user_input[CONF_MAX_INTERVAL]),
-    }
+    } | _recording_data(user_input)
 
 
 def _hadith_collection(data: dict[str, Any]) -> str:
@@ -455,6 +468,7 @@ def _fiqh_schema(defaults: dict[str, Any], books: list[SelectOptionDict]) -> dic
                 mode=SelectSelectorMode.LIST,
             )
         ),
+        **_recording_fields(defaults),
     }
 
 
@@ -465,7 +479,7 @@ def _fiqh_data(user_input: dict[str, Any]) -> dict[str, Any]:
         CONF_DAYS_PER_UNIT: int(user_input[CONF_DAYS_PER_UNIT]),
         CONF_MAX_INTERVAL: int(user_input[CONF_MAX_INTERVAL]),
         CONF_EXCLUDE_TAGS: list(user_input.get(CONF_EXCLUDE_TAGS, [])),
-    }
+    } | _recording_data(user_input)
 
 
 def _kitab_options(book: FiqhBook, language: str) -> list[SelectOptionDict]:
@@ -566,7 +580,9 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
         errors: dict[str, str] = {}
         if user_input is not None:
             data, errors = _validate_plan(user_input)
+            errors |= _phone_errors(user_input)
             if not errors:
+                data |= _recording_data(user_input)
                 user_id = user_input[CONF_USER_ID]
                 label = next(o["label"] for o in options if o["value"] == user_id)
                 # unique_id stays the user id for the khatm, as before modules
@@ -582,6 +598,7 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
                     SelectSelectorConfig(options=options)
                 ),
                 **_plan_schema(user_input or {}),
+                **_recording_fields(user_input or {}),
             }
         )
         return self.async_show_form(step_id="khatm", data_schema=schema, errors=errors)
@@ -676,9 +693,10 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
         if user_input is not None:
             user_id = user_input[CONF_USER_ID]
             collection = user_input[CONF_COLLECTION]
+            errors = _phone_errors(user_input)
             if (user_id, collection) in taken:
                 errors[CONF_COLLECTION] = "collection_taken"
-            else:
+            elif not errors:
                 label = next(o["label"] for o in options if o["value"] == user_id)
                 self._hadith = {
                     "title": hadith_title(label, collection),
@@ -793,7 +811,8 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
         if not books:
             return self.async_abort(reason="no_fiqh_book")
 
-        if user_input is not None:
+        errors = _phone_errors(user_input) if user_input is not None else {}
+        if user_input is not None and not errors:
             user_id = user_input[CONF_USER_ID]
             self._fiqh = {
                 CONF_USER_ID: user_id,
@@ -810,7 +829,9 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
                 **_fiqh_schema({}, books),
             }
         )
-        return self.async_show_form(step_id="fiqh", data_schema=schema)
+        if user_input is not None:
+            schema = self.add_suggested_values_to_schema(schema, user_input)
+        return self.async_show_form(step_id="fiqh", data_schema=schema, errors=errors)
 
     async def async_step_fiqh_kitabs(
         self, user_input: dict[str, Any] | None = None
@@ -868,12 +889,16 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
         """Change a fiqh plan. Studied units are kept, book by book."""
         subentry = self._get_reconfigure_subentry()
         books = await self._book_options()
-        if user_input is not None:
+        errors = _phone_errors(user_input) if user_input is not None else {}
+        if user_input is not None and not errors:
             self._fiqh = _fiqh_data(user_input)
             return await self.async_step_reconfigure_fiqh_kitabs()
         return self.async_show_form(
             step_id="reconfigure_fiqh",
-            data_schema=vol.Schema(_fiqh_schema(dict(subentry.data), books)),
+            data_schema=vol.Schema(
+                _fiqh_schema(dict(subentry.data) | (user_input or {}), books)
+            ),
+            errors=errors,
         )
 
     async def async_step_reconfigure_fiqh_kitabs(
@@ -952,7 +977,9 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
         errors: dict[str, str] = {}
         if user_input is not None:
             data, errors = _validate_plan(user_input)
+            errors |= _phone_errors(user_input)
             if not errors:
+                data |= _recording_data(user_input)
                 return self.async_update_and_abort(
                     self._get_entry(),
                     subentry,
@@ -962,7 +989,8 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
                         **data,
                     },
                 )
-        schema = vol.Schema(_plan_schema(user_input or dict(subentry.data)))
+        defaults = user_input or dict(subentry.data)
+        schema = vol.Schema({**_plan_schema(defaults), **_recording_fields(defaults)})
         return self.async_show_form(
             step_id="reconfigure", data_schema=schema, errors=errors
         )
@@ -1016,7 +1044,8 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
         """
         subentry = self._get_reconfigure_subentry()
         collection = _hadith_collection(subentry.data)
-        if user_input is not None:
+        errors = _phone_errors(user_input) if user_input is not None else {}
+        if user_input is not None and not errors:
             known = [int(n) for n in user_input.get(CONF_KNOWN_HADITHS, [])]
             return self.async_update_and_abort(
                 self._get_entry(),
@@ -1042,11 +1071,12 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
             step_id="reconfigure_hadith",
             data_schema=vol.Schema(
                 {
-                    **_hadith_schema(dict(subentry.data)),
+                    **_hadith_schema(dict(subentry.data) | (user_input or {})),
                     **_known_field(
                         CONF_KNOWN_HADITHS,
                         [o for o in options if int(o["value"]) not in known],
                     ),
                 }
             ),
+            errors=errors,
         )
