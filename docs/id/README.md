@@ -202,8 +202,9 @@ Di bawah setiap bagian, **🎙️ Rekam** merekam bacaan dengan mikrofon ponsel
 atau komputer. **⏹ Berhenti**, lalu dengarkan lagi: **↺ Ulangi** membuangnya,
 **✓ Simpan** menyimpannya di Home Assistant.
 
-- **📤 Kirim ke ustadz** membuka menu berbagi ponsel: pilih WhatsApp, lalu
-  ustadz. Pesan terkirim **dari akun WhatsApp Anda sendiri**: Home Assistant
+- **📤 Bagikan** membuka menu berbagi ponsel: pilih WhatsApp (atau aplikasi
+  lain), lalu penerimanya: ustadz untuk dikoreksi, atau para santri jika
+  ustadz merekam contoh bacaan atau penjelasan. Pesan terkirim **dari akun WhatsApp Anda sendiri**: Home Assistant
   tidak mengirim apa pun dan tidak punya akses ke WhatsApp. Teksnya memuat
   nama, surah, ayat dan tanggal.
 - Jika berkas tidak bisa dibagikan (sering terjadi di **aplikasi Home
