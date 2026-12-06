@@ -312,8 +312,9 @@ once, after the last of them.
 > ⚠️ The Arabic text is the original. The **French, English and Indonesian
 > versions are machine translations made for Halaqa**: the card marks them
 > « Machine translation » until a teacher has reviewed them. They arrive
-> **surah by surah**, starting with Al-Fatiha and Juz 'Amma; a surah not
-> translated yet is shown in Arabic, with a notice. New surahs arrive without
+> **surah by surah**, starting with Al-Fatiha and Juz 'Amma; what is not
+> translated yet (a surah, or the rest of a long surah in progress) is shown in
+> Arabic, with a notice. New surahs arrive without
 > updating the integration (checked every week).
 
 Sources: Jalalayn from [Tanzil](https://tanzil.net/trans/) (non-commercial

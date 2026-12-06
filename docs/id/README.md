@@ -320,8 +320,9 @@ sekali saja, setelah ayat terakhir dari kelompok itu.
 > ⚠️ Teks Arab adalah teks aslinya. Versi **Prancis, Inggris, dan Indonesia
 > adalah terjemahan mesin yang dibuat untuk Halaqa**: kartu menandainya
 > « Terjemahan mesin » selama belum diperiksa oleh guru. Terjemahan datang
-> **surah demi surah**, dimulai dari Al-Fatihah dan Juz 'Amma; surah yang belum
-> diterjemahkan ditampilkan dalam bahasa Arab, dengan pemberitahuan. Surah baru
+> **surah demi surah**, dimulai dari Al-Fatihah dan Juz 'Amma; bagian yang belum
+> diterjemahkan (satu surah, atau sisa surah panjang yang sedang dikerjakan)
+> ditampilkan dalam bahasa Arab, dengan pemberitahuan. Surah baru
 > datang tanpa memperbarui integrasi (diperiksa setiap minggu).
 
 Sumber: Jalalain dari [Tanzil](https://tanzil.net/trans/) (penggunaan
