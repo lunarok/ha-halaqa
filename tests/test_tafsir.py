@@ -79,6 +79,15 @@ async def test_page_with_tafsir_and_fallback(
     )
     aioclient_mock.get(_url("ibn_kathir", "fr", 2), status=404)
     aioclient_mock.get(
+        _url("ibn_kathir", "en", 2),
+        json={
+            "tafsir": "ibn_kathir",
+            "lang": "en",
+            "surah": 2,
+            "entries": [{"from": a, "to": a, "text": f"t {a}"} for a in (1, 2)],
+        },
+    )
+    aioclient_mock.get(
         _url("ibn_kathir", "ar", 2),
         json={
             "tafsir": "ibn_kathir",
@@ -122,6 +131,20 @@ async def test_page_with_tafsir_and_fallback(
     assert {e["lang"] for e in tafsir["entries"]} == {"ar"}
     assert [e["from"] for e in tafsir["entries"]] == [1, 2, 3, 4, 5]
     assert all(e["reviewed"] for e in tafsir["entries"])
+
+    # Translation in progress: verses 1-2 in English, 3-5 in Arabic
+    await client.send_json_auto_id(
+        {"type": "halaqa/page", "page": 2, "tafsir": "ibn_kathir", "tafsir_lang": "en"}
+    )
+    tafsir = (await client.receive_json())["result"]["tafsir"]
+    assert tafsir["fallback"] == [2]
+    assert [(e["from"], e["lang"]) for e in tafsir["entries"]] == [
+        (1, "en"),
+        (2, "en"),
+        (3, "ar"),
+        (4, "ar"),
+        (5, "ar"),
+    ]
 
     # Without the option, no tafsir
     await client.send_json_auto_id({"type": "halaqa/page", "page": 2})

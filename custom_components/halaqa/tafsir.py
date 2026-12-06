@@ -245,8 +245,9 @@ async def async_tafsir_payload(
 ) -> dict[str, Any]:
     """Return the tafsir of the verses of a page.
 
-    Surah by surah, in ``lang`` when that surah is translated, otherwise in
-    Arabic (``fallback`` lists those surahs).
+    Surah by surah, in ``lang`` where the translation covers the verses,
+    otherwise in Arabic (``fallback`` lists the surahs concerned). A surah
+    may be translated in part: its remaining verses fall back to Arabic.
     """
     manager = get_tafsir_manager(hass)
     by_surah: dict[int, list[int]] = {}
@@ -257,18 +258,24 @@ async def async_tafsir_payload(
     error = False
     for surah, ayahs in by_surah.items():
         found = await manager.async_surah(tafsir, lang, surah) if lang != "ar" else None
-        shown = lang
-        if found is None:
+        rows: list[tuple[Entry, str]] = []
+        missing = ayahs
+        if found is not None:
+            rows = [(e, lang) for e in entries_for(found, ayahs)]
+            covered = {a for e, _ in rows for a in range(e.first, e.last + 1)}
+            missing = [a for a in ayahs if a not in covered]
+        if missing:
+            # Untranslated surah, or a surah whose translation is still in
+            # progress: the verses not covered yet are shown in Arabic.
             if lang != "ar":
                 fallback.append(surah)
-            found = await manager.async_surah(tafsir, "ar", surah)
-            shown = "ar"
-        if found is None:
-            error = True
-            continue
-        entries += [
-            {**e.as_dict(surah), "lang": shown} for e in entries_for(found, ayahs)
-        ]
+            arabic = await manager.async_surah(tafsir, "ar", surah)
+            if arabic is None:
+                error = True
+            else:
+                rows += [(e, "ar") for e in entries_for(arabic, missing)]
+        rows.sort(key=lambda row: row[0].first)
+        entries += [{**e.as_dict(surah), "lang": shown} for e, shown in rows]
     return {
         "info": TAFSIRS[tafsir].as_dict(),
         "lang": lang,

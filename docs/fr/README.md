@@ -323,8 +323,8 @@ s'affiche une seule fois, après le dernier de ces versets.
 > indonésienne sont des traductions automatiques faites pour Halaqa** : la
 > carte les marque « Traduction automatique » tant qu'un enseignant ne les a
 > pas relues. Elles arrivent **sourate par sourate**, en commençant par la
-> Fatiha et le Juz 'Amma ; une sourate pas encore traduite s'affiche en arabe,
-> avec un avis. Les nouvelles sourates arrivent sans mise à jour de
+> Fatiha et le Juz 'Amma ; ce qui n'est pas encore traduit (une sourate, ou la
+> suite d'une longue sourate en cours) s'affiche en arabe, avec un avis. Les nouvelles sourates arrivent sans mise à jour de
 > l'intégration (vérification chaque semaine).
 
 Sources : Jalalayn d'après [Tanzil](https://tanzil.net/trans/) (usage non
