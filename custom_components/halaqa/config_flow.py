@@ -7,6 +7,7 @@ with its own settings. Adding one starts with a menu: which module to add.
 
 from __future__ import annotations
 
+from collections.abc import Mapping
 from datetime import date
 from typing import Any
 
@@ -18,7 +19,8 @@ from homeassistant.config_entries import (
     ConfigSubentryFlow,
     SubentryFlowResult,
 )
-from homeassistant.core import callback
+from homeassistant.core import HomeAssistant, callback
+from homeassistant.helpers import entity_registry as er
 from homeassistant.helpers.selector import (
     DateSelector,
     EntitySelector,
@@ -38,8 +40,12 @@ from homeassistant.util import dt as dt_util
 
 from .const import (
     CONF_RECORDING_RETENTION,
+    CONF_REMINDER_DELAY,
+    CONF_REMINDER_NOTIFY,
+    CONF_REMINDER_PRAYER,
     CONF_USTADH_PHONE,
     DEFAULT_RECORDING_RETENTION,
+    DEFAULT_REMINDER_DELAY,
     CONF_BOOK,
     CONF_DAILY_AMOUNT,
     CONF_DAYS_PER_UNIT,
@@ -116,6 +122,7 @@ from .hadith_library import (
     CollectionIndex,
 )
 from .hifz import DIRECTION_REVERSE, DIRECTIONS, DEFAULT_SEGMENT, SEGMENTS
+from .reminder import prayer_sensors
 from .source import BundledMadaniSource
 from .tajweed import BUILTIN_THEMES, DEFAULT_THEME
 
@@ -320,6 +327,64 @@ def _recording_data(user_input: dict[str, Any]) -> dict[str, Any]:
         if (phone := normalize_phone(user_input.get(CONF_USTADH_PHONE)))
         else {}
     )
+
+
+def _reminder_fields(hass: HomeAssistant, defaults: dict[str, Any]) -> dict:
+    """Reminder after a prayer, in every module.
+
+    Shown only when Muslim Calendar gives prayer times. The sensor is stored
+    by its registry ID and shown by its entity ID.
+    """
+    sensors = prayer_sensors(hass)
+    if not sensors:
+        return {}
+    prayer = er.async_resolve_entity_id(
+        er.async_get(hass), defaults.get(CONF_REMINDER_PRAYER) or ""
+    )
+    return {
+        vol.Optional(
+            CONF_REMINDER_PRAYER,
+            description={"suggested_value": prayer if prayer in sensors else None},
+        ): EntitySelector(EntitySelectorConfig(include_entities=sensors)),
+        vol.Required(
+            CONF_REMINDER_DELAY,
+            default=defaults.get(CONF_REMINDER_DELAY, DEFAULT_REMINDER_DELAY),
+        ): NumberSelector(
+            NumberSelectorConfig(
+                min=0, max=180, mode=NumberSelectorMode.BOX, unit_of_measurement="min"
+            )
+        ),
+        vol.Optional(
+            CONF_REMINDER_NOTIFY,
+            description={"suggested_value": defaults.get(CONF_REMINDER_NOTIFY)},
+        ): EntitySelector(EntitySelectorConfig(domain="notify", multiple=True)),
+    }
+
+
+def _reminder_data(
+    hass: HomeAssistant,
+    user_input: dict[str, Any],
+    current: Mapping[str, Any] | None = None,
+) -> dict[str, Any]:
+    """Return the reminder settings to store, nothing when no prayer is chosen.
+
+    ``current`` settings are kept when the fields were not shown (Muslim
+    Calendar removed for a while).
+    """
+    if CONF_REMINDER_DELAY not in user_input:
+        return {
+            key: current[key]
+            for key in (CONF_REMINDER_PRAYER, CONF_REMINDER_DELAY, CONF_REMINDER_NOTIFY)
+            if current and key in current
+        }
+    if not (prayer := user_input.get(CONF_REMINDER_PRAYER)):
+        return {}
+    entry = er.async_get(hass).async_get(prayer)
+    return {
+        CONF_REMINDER_PRAYER: entry.id if entry else prayer,
+        CONF_REMINDER_DELAY: int(user_input[CONF_REMINDER_DELAY]),
+        CONF_REMINDER_NOTIFY: list(user_input.get(CONF_REMINDER_NOTIFY) or []),
+    }
 
 
 def normalize_phone(value: str | None) -> str | None:
@@ -583,6 +648,7 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
             errors |= _phone_errors(user_input)
             if not errors:
                 data |= _recording_data(user_input)
+                data |= _reminder_data(self.hass, user_input)
                 user_id = user_input[CONF_USER_ID]
                 label = next(o["label"] for o in options if o["value"] == user_id)
                 # unique_id stays the user id for the khatm, as before modules
@@ -599,6 +665,7 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
                 ),
                 **_plan_schema(user_input or {}),
                 **_recording_fields(user_input or {}),
+                **_reminder_fields(self.hass, user_input or {}),
             }
         )
         return self.async_show_form(step_id="khatm", data_schema=schema, errors=errors)
@@ -648,6 +715,7 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
                     CONF_MODULE: MODULE_HIFZ,
                     CONF_USER_ID: user_id,
                     **_hifz_data(user_input),
+                    **_reminder_data(self.hass, user_input),
                     CONF_KNOWN_SURAHS: [
                         int(s) for s in user_input.get(CONF_KNOWN_SURAHS, [])
                     ],
@@ -661,6 +729,7 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
                     SelectSelectorConfig(options=options)
                 ),
                 **_hifz_schema({}),
+                **_reminder_fields(self.hass, user_input or {}),
                 **_known_field(CONF_KNOWN_SURAHS, await self._surah_options()),
             }
         )
@@ -703,6 +772,7 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
                     CONF_USER_ID: user_id,
                     CONF_COLLECTION: collection,
                     **_hadith_data(user_input),
+                    **_reminder_data(self.hass, user_input),
                 }
                 return await self.async_step_hadith_known()
 
@@ -719,6 +789,7 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
                     )
                 ),
                 **_hadith_schema({}),
+                **_reminder_fields(self.hass, user_input or {}),
             }
         )
         return self.async_show_form(
@@ -818,6 +889,7 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
                 CONF_USER_ID: user_id,
                 "label": next(o["label"] for o in options if o["value"] == user_id),
                 **_fiqh_data(user_input),
+                **_reminder_data(self.hass, user_input),
             }
             return await self.async_step_fiqh_kitabs()
 
@@ -827,6 +899,7 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
                     SelectSelectorConfig(options=options)
                 ),
                 **_fiqh_schema({}, books),
+                **_reminder_fields(self.hass, user_input or {}),
             }
         )
         if user_input is not None:
@@ -891,12 +964,19 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
         books = await self._book_options()
         errors = _phone_errors(user_input) if user_input is not None else {}
         if user_input is not None and not errors:
-            self._fiqh = _fiqh_data(user_input)
+            self._fiqh = _fiqh_data(user_input) | _reminder_data(
+                self.hass, user_input, subentry.data
+            )
             return await self.async_step_reconfigure_fiqh_kitabs()
         return self.async_show_form(
             step_id="reconfigure_fiqh",
             data_schema=vol.Schema(
-                _fiqh_schema(dict(subentry.data) | (user_input or {}), books)
+                {
+                    **_fiqh_schema(dict(subentry.data) | (user_input or {}), books),
+                    **_reminder_fields(
+                        self.hass, dict(subentry.data) | (user_input or {})
+                    ),
+                }
             ),
             errors=errors,
         )
@@ -980,6 +1060,7 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
             errors |= _phone_errors(user_input)
             if not errors:
                 data |= _recording_data(user_input)
+                data |= _reminder_data(self.hass, user_input, subentry.data)
                 return self.async_update_and_abort(
                     self._get_entry(),
                     subentry,
@@ -990,7 +1071,13 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
                     },
                 )
         defaults = user_input or dict(subentry.data)
-        schema = vol.Schema({**_plan_schema(defaults), **_recording_fields(defaults)})
+        schema = vol.Schema(
+            {
+                **_plan_schema(defaults),
+                **_recording_fields(defaults),
+                **_reminder_fields(self.hass, defaults),
+            }
+        )
         return self.async_show_form(
             step_id="reconfigure", data_schema=schema, errors=errors
         )
@@ -1015,6 +1102,7 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
                     CONF_MODULE: MODULE_HIFZ,
                     CONF_USER_ID: subentry.data[CONF_USER_ID],
                     **_hifz_data(user_input),
+                    **_reminder_data(self.hass, user_input, subentry.data),
                     **({CONF_KNOWN_SURAHS: known} if known else {}),
                 },
             )
@@ -1026,6 +1114,9 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
             data_schema=vol.Schema(
                 {
                     **_hifz_schema(dict(subentry.data) | (user_input or {})),
+                    **_reminder_fields(
+                        self.hass, dict(subentry.data) | (user_input or {})
+                    ),
                     **_known_field(
                         CONF_KNOWN_SURAHS, await self._surah_options(memorized)
                     ),
@@ -1055,6 +1146,7 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
                     CONF_USER_ID: subentry.data[CONF_USER_ID],
                     CONF_COLLECTION: collection,
                     **_hadith_data(user_input),
+                    **_reminder_data(self.hass, user_input, subentry.data),
                     **({CONF_KNOWN_HADITHS: known} if known else {}),
                 },
             )
@@ -1072,6 +1164,9 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
             data_schema=vol.Schema(
                 {
                     **_hadith_schema(dict(subentry.data) | (user_input or {})),
+                    **_reminder_fields(
+                        self.hass, dict(subentry.data) | (user_input or {})
+                    ),
                     **_known_field(
                         CONF_KNOWN_HADITHS,
                         [o for o in options if int(o["value"]) not in known],

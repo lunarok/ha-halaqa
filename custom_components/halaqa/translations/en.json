@@ -39,7 +39,10 @@
             "daily_amount": "Units per day",
             "tajweed_theme": "Tajweed colours",
             "ustadh_phone": "WhatsApp number for sharing",
-            "recording_retention": "Keep recordings (days)"
+            "recording_retention": "Keep recordings (days)",
+            "reminder_prayer": "Reminder after the prayer",
+            "reminder_delay": "Delay after the prayer",
+            "reminder_notify": "Notify"
           },
           "data_description": {
             "user_id": "Progress is saved for this Home Assistant user.",
@@ -49,7 +52,10 @@
             "daily_amount": "Used by the \"fixed amount per day\" plan, in pages or juz.",
             "tajweed_theme": "Colour scheme used to show tajweed rules in the card.",
             "ustadh_phone": "Optional, in international format (+44 7 …). Only used by the card's « Open WhatsApp » link, when the phone cannot share the file; Home Assistant sends nothing.",
-            "recording_retention": "Older recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link. It applies to all of this user's recordings: if their modules give different values, the longest one applies."
+            "recording_retention": "Older recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link. It applies to all of this user's recordings: if their modules give different values, the longest one applies.",
+            "reminder_prayer": "Optional. A prayer time of Muslim Calendar: after that prayer, today's work is offered if it is not done. Empty: no reminder.",
+            "reminder_delay": "Minutes after the adhan, to leave time to pray.",
+            "reminder_notify": "Devices or chats that get the message. Empty: only the « Reminder after the prayer » entity changes, for your automations."
           }
         },
         "reconfigure": {
@@ -62,7 +68,10 @@
             "daily_amount": "Units per day",
             "tajweed_theme": "Tajweed colours",
             "ustadh_phone": "WhatsApp number for sharing",
-            "recording_retention": "Keep recordings (days)"
+            "recording_retention": "Keep recordings (days)",
+            "reminder_prayer": "Reminder after the prayer",
+            "reminder_delay": "Delay after the prayer",
+            "reminder_notify": "Notify"
           },
           "data_description": {
             "pace": "Finish in a number of days, by a date (for example the end of Ramadan), or read a fixed amount each day.",
@@ -71,7 +80,10 @@
             "daily_amount": "Used by the \"fixed amount per day\" plan, in pages or juz.",
             "tajweed_theme": "Colour scheme used to show tajweed rules in the card.",
             "ustadh_phone": "Optional, in international format (+44 7 …). Only used by the card's « Open WhatsApp » link, when the phone cannot share the file; Home Assistant sends nothing.",
-            "recording_retention": "Older recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link. It applies to all of this user's recordings: if their modules give different values, the longest one applies."
+            "recording_retention": "Older recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link. It applies to all of this user's recordings: if their modules give different values, the longest one applies.",
+            "reminder_prayer": "Optional. A prayer time of Muslim Calendar: after that prayer, today's work is offered if it is not done. Empty: no reminder.",
+            "reminder_delay": "Minutes after the adhan, to leave time to pray.",
+            "reminder_notify": "Devices or chats that get the message. Empty: only the « Reminder after the prayer » entity changes, for your automations."
           }
         },
         "hifz": {
@@ -91,7 +103,10 @@
             "repeat": "Repetitions",
             "play_mode": "Repeat",
             "ustadh_phone": "WhatsApp number for sharing",
-            "recording_retention": "Keep recordings (days)"
+            "recording_retention": "Keep recordings (days)",
+            "reminder_prayer": "Reminder after the prayer",
+            "reminder_delay": "Delay after the prayer",
+            "reminder_notify": "Notify"
           },
           "data_description": {
             "user_id": "Progress is saved for this Home Assistant user.",
@@ -106,7 +121,10 @@
             "repeat": "How many times the passage (or each verse) is played.",
             "play_mode": "Repeat the whole passage, or each verse before the next one.",
             "ustadh_phone": "Optional, in international format (+44 7 …). Only used by the card's « Open WhatsApp » link, when the phone cannot share the file; Home Assistant sends nothing.",
-            "recording_retention": "Older recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link. It applies to all of this user's recordings: if their modules give different values, the longest one applies."
+            "recording_retention": "Older recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link. It applies to all of this user's recordings: if their modules give different values, the longest one applies.",
+            "reminder_prayer": "Optional. A prayer time of Muslim Calendar: after that prayer, today's work is offered if it is not done. Empty: no reminder.",
+            "reminder_delay": "Minutes after the adhan, to leave time to pray.",
+            "reminder_notify": "Devices or chats that get the message. Empty: only the « Reminder after the prayer » entity changes, for your automations."
           }
         },
         "reconfigure_hifz": {
@@ -125,7 +143,10 @@
             "play_mode": "Repeat",
             "known_surahs": "Surahs already memorized, to add",
             "ustadh_phone": "WhatsApp number for sharing",
-            "recording_retention": "Keep recordings (days)"
+            "recording_retention": "Keep recordings (days)",
+            "reminder_prayer": "Reminder after the prayer",
+            "reminder_delay": "Delay after the prayer",
+            "reminder_notify": "Notify"
           },
           "data_description": {
             "segment": "A page of the Madani mushaf (the part of each surah on it), a whole surah, or a few verses. Beginner mode, 5 verses at a time, is the default. A surah shorter than a passage is one passage.",
@@ -139,7 +160,10 @@
             "play_mode": "Repeat the whole passage, or each verse before the next one.",
             "known_surahs": "They go straight into the reviews, spread over the next two weeks. Surahs already fully memorized are not listed; unticking here removes nothing.",
             "ustadh_phone": "Optional, in international format (+44 7 …). Only used by the card's « Open WhatsApp » link, when the phone cannot share the file; Home Assistant sends nothing.",
-            "recording_retention": "Older recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link. It applies to all of this user's recordings: if their modules give different values, the longest one applies."
+            "recording_retention": "Older recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link. It applies to all of this user's recordings: if their modules give different values, the longest one applies.",
+            "reminder_prayer": "Optional. A prayer time of Muslim Calendar: after that prayer, today's work is offered if it is not done. Empty: no reminder.",
+            "reminder_delay": "Minutes after the adhan, to leave time to pray.",
+            "reminder_notify": "Devices or chats that get the message. Empty: only the « Reminder after the prayer » entity changes, for your automations."
           }
         },
         "hadith": {
@@ -152,7 +176,10 @@
             "days_per_hadith": "Days per hadith",
             "max_interval": "Maximum gap between two reviews (days)",
             "ustadh_phone": "WhatsApp number for sharing",
-            "recording_retention": "Keep recordings (days)"
+            "recording_retention": "Keep recordings (days)",
+            "reminder_prayer": "Reminder after the prayer",
+            "reminder_delay": "Delay after the prayer",
+            "reminder_notify": "Notify"
           },
           "data_description": {
             "user_id": "Progress is saved for this Home Assistant user.",
@@ -161,7 +188,10 @@
             "days_per_hadith": "A new hadith every N days (7: one a week). 0 to only revise.",
             "max_interval": "Even when known well, a hadith comes back at least this often.",
             "ustadh_phone": "Optional, in international format (+44 7 …). Only used by the card's « Open WhatsApp » link, when the phone cannot share the file; Home Assistant sends nothing.",
-            "recording_retention": "Older recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link. It applies to all of this user's recordings: if their modules give different values, the longest one applies."
+            "recording_retention": "Older recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link. It applies to all of this user's recordings: if their modules give different values, the longest one applies.",
+            "reminder_prayer": "Optional. A prayer time of Muslim Calendar: after that prayer, today's work is offered if it is not done. Empty: no reminder.",
+            "reminder_delay": "Minutes after the adhan, to leave time to pray.",
+            "reminder_notify": "Devices or chats that get the message. Empty: only the « Reminder after the prayer » entity changes, for your automations."
           }
         },
         "hadith_known": {
@@ -183,7 +213,10 @@
             "max_interval": "Maximum gap between two reviews (days)",
             "known_hadiths": "Hadiths already learned, to add",
             "ustadh_phone": "WhatsApp number for sharing",
-            "recording_retention": "Keep recordings (days)"
+            "recording_retention": "Keep recordings (days)",
+            "reminder_prayer": "Reminder after the prayer",
+            "reminder_delay": "Delay after the prayer",
+            "reminder_notify": "Notify"
           },
           "data_description": {
             "language": "Shown under the Arabic text, with the explanation. « Arabic only » shows only the Arabic.",
@@ -191,7 +224,10 @@
             "max_interval": "Even when known well, a hadith comes back at least this often.",
             "known_hadiths": "They go straight into the reviews. Hadiths already in the reviews are not listed; nothing is removed from here.",
             "ustadh_phone": "Optional, in international format (+44 7 …). Only used by the card's « Open WhatsApp » link, when the phone cannot share the file; Home Assistant sends nothing.",
-            "recording_retention": "Older recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link. It applies to all of this user's recordings: if their modules give different values, the longest one applies."
+            "recording_retention": "Older recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link. It applies to all of this user's recordings: if their modules give different values, the longest one applies.",
+            "reminder_prayer": "Optional. A prayer time of Muslim Calendar: after that prayer, today's work is offered if it is not done. Empty: no reminder.",
+            "reminder_delay": "Minutes after the adhan, to leave time to pray.",
+            "reminder_notify": "Devices or chats that get the message. Empty: only the « Reminder after the prayer » entity changes, for your automations."
           }
         },
         "fiqh": {
@@ -205,7 +241,10 @@
             "max_interval": "Maximum gap between two reviews (days)",
             "exclude_tags": "Passages to leave aside",
             "ustadh_phone": "WhatsApp number for sharing",
-            "recording_retention": "Keep recordings (days)"
+            "recording_retention": "Keep recordings (days)",
+            "reminder_prayer": "Reminder after the prayer",
+            "reminder_delay": "Delay after the prayer",
+            "reminder_notify": "Notify"
           },
           "data_description": {
             "user_id": "Progress is saved for this Home Assistant user.",
@@ -215,7 +254,10 @@
             "max_interval": "Even when known well, a fasl comes back at least this often.",
             "exclude_tags": "These passages can still be read in the card, but are neither offered nor revised. Useful to study them with a teacher.",
             "ustadh_phone": "Optional, in international format (+44 7 …). Only used by the card's « Open WhatsApp » link, when the phone cannot share the file; Home Assistant sends nothing.",
-            "recording_retention": "Older recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link. It applies to all of this user's recordings: if their modules give different values, the longest one applies."
+            "recording_retention": "Older recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link. It applies to all of this user's recordings: if their modules give different values, the longest one applies.",
+            "reminder_prayer": "Optional. A prayer time of Muslim Calendar: after that prayer, today's work is offered if it is not done. Empty: no reminder.",
+            "reminder_delay": "Minutes after the adhan, to leave time to pray.",
+            "reminder_notify": "Devices or chats that get the message. Empty: only the « Reminder after the prayer » entity changes, for your automations."
           }
         },
         "fiqh_kitabs": {
@@ -240,7 +282,10 @@
             "max_interval": "Maximum gap between two reviews (days)",
             "exclude_tags": "Passages to leave aside",
             "ustadh_phone": "WhatsApp number for sharing",
-            "recording_retention": "Keep recordings (days)"
+            "recording_retention": "Keep recordings (days)",
+            "reminder_prayer": "Reminder after the prayer",
+            "reminder_delay": "Delay after the prayer",
+            "reminder_notify": "Notify"
           },
           "data_description": {
             "book": "Books shipped with Halaqa, and the institute's own placed in the halaqa/fiqh folder of the configuration.",
@@ -249,7 +294,10 @@
             "max_interval": "Even when known well, a fasl comes back at least this often.",
             "exclude_tags": "These passages can still be read in the card, but are neither offered nor revised. Useful to study them with a teacher.",
             "ustadh_phone": "Optional, in international format (+44 7 …). Only used by the card's « Open WhatsApp » link, when the phone cannot share the file; Home Assistant sends nothing.",
-            "recording_retention": "Older recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link. It applies to all of this user's recordings: if their modules give different values, the longest one applies."
+            "recording_retention": "Older recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link. It applies to all of this user's recordings: if their modules give different values, the longest one applies.",
+            "reminder_prayer": "Optional. A prayer time of Muslim Calendar: after that prayer, today's work is offered if it is not done. Empty: no reminder.",
+            "reminder_delay": "Minutes after the adhan, to leave time to pray.",
+            "reminder_notify": "Devices or chats that get the message. Empty: only the « Reminder after the prayer » entity changes, for your automations."
           }
         },
         "reconfigure_fiqh_kitabs": {
@@ -456,6 +504,18 @@
       },
       "start_khatm": {
         "name": "Start a new khatm"
+      }
+    },
+    "event": {
+      "prayer_reminder": {
+        "name": "Reminder after the prayer",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "portion_due": "Today's work to do"
+            }
+          }
+        }
       }
     }
   },

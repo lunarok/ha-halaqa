@@ -30,6 +30,14 @@ each device is one module for one user, with its own settings and progress.
 Four modules exist, **khatm** (complete reading), **hifz** (memorization),
 **hadith** (a hadith collection) and **fiqh** (a Shafi'i matn).
 
+### Reminder after a prayer
+
+With [Muslim Calendar](https://github.com/lunarok/muslim_calendar) (optional),
+each device can follow a prayer time sensor: some minutes after that prayer,
+if today's work is not done, its « Reminder after the prayer » event entity
+fires (attributes `message`, `prayer`, `prayer_time`) and the chosen `notify`
+entities get the message.
+
 ## Step 1: khatm (complete reading)
 
 Each khatm device has its own plan, progress and tajweed colours.

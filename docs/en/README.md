@@ -55,6 +55,29 @@ and added again.
 > when they were created (for example `sensor.khatm_aisha_today_s_portion`).
 > Look them up on the device page before using them in an automation.
 
+### Offer the portion after a prayer
+
+With the [Muslim Calendar](https://github.com/lunarok/muslim_calendar)
+integration, each device (khatm, hifz, hadith, fiqh) can offer today's work
+after a prayer. The settings are in **⋮ → Reconfigure**:
+
+| Setting | What it does |
+|---|---|
+| Reminder after the prayer | The prayer time to follow, for example Fajr. Empty: no reminder |
+| Delay after the prayer | Minutes after the adhan, 30 by default |
+| Notify | Phones or chats (`notify` entities) that get the message |
+
+The message says what is left to do, for example « Today's portion: pages 22
+to 42 ». Nothing is sent when everything is done.
+
+- The device's « Reminder after the prayer » entity changes at the same time:
+  it can trigger an automation (light, speaker…). Its `message` attribute
+  holds the text.
+- A delay that goes past midnight is cut to 23:59, to stay on today's portion.
+- If Home Assistant is stopped at that moment, the reminder is not sent later.
+- Without Muslim Calendar, these settings are not shown and the rest of
+  Halaqa works as usual.
+
 ## 3. Khatm: reading the whole Quran
 
 ### Settings

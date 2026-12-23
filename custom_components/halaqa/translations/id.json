@@ -39,7 +39,10 @@
             "daily_amount": "Satuan per hari",
             "tajweed_theme": "Warna tajwid",
             "ustadh_phone": "Nomor WhatsApp untuk berbagi",
-            "recording_retention": "Simpan rekaman (hari)"
+            "recording_retention": "Simpan rekaman (hari)",
+            "reminder_prayer": "Pengingat setelah salat",
+            "reminder_delay": "Jeda setelah salat",
+            "reminder_notify": "Kirim notifikasi ke"
           },
           "data_description": {
             "user_id": "Kemajuan disimpan untuk pengguna Home Assistant ini.",
@@ -49,7 +52,10 @@
             "daily_amount": "Dipakai oleh rencana \"jumlah tetap per hari\", dalam halaman atau juz.",
             "tajweed_theme": "Skema warna hukum tajwid di kartu.",
             "ustadh_phone": "Opsional, dalam format internasional (+62 8 …). Hanya dipakai untuk tautan « Buka WhatsApp » di kartu, jika ponsel tidak bisa membagikan berkas; Home Assistant tidak mengirim apa pun.",
-            "recording_retention": "Rekaman yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik. Berlaku untuk semua rekaman pengguna ini: jika modulnya memberi nilai berbeda, yang terlama yang berlaku."
+            "recording_retention": "Rekaman yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik. Berlaku untuk semua rekaman pengguna ini: jika modulnya memberi nilai berbeda, yang terlama yang berlaku.",
+            "reminder_prayer": "Opsional. Waktu salat dari Muslim Calendar: setelah salat itu, tugas hari ini diingatkan jika belum selesai. Kosong: tanpa pengingat.",
+            "reminder_delay": "Menit setelah azan, agar ada waktu untuk salat.",
+            "reminder_notify": "Perangkat atau obrolan yang menerima pesan. Kosong: hanya entitas « Pengingat setelah salat » yang berubah, untuk otomasi Anda."
           }
         },
         "reconfigure": {
@@ -62,7 +68,10 @@
             "daily_amount": "Satuan per hari",
             "tajweed_theme": "Warna tajwid",
             "ustadh_phone": "Nomor WhatsApp untuk berbagi",
-            "recording_retention": "Simpan rekaman (hari)"
+            "recording_retention": "Simpan rekaman (hari)",
+            "reminder_prayer": "Pengingat setelah salat",
+            "reminder_delay": "Jeda setelah salat",
+            "reminder_notify": "Kirim notifikasi ke"
           },
           "data_description": {
             "pace": "Khatam dalam sejumlah hari, sebelum suatu tanggal (misalnya akhir Ramadan), atau membaca jumlah tetap setiap hari.",
@@ -71,7 +80,10 @@
             "daily_amount": "Dipakai oleh rencana \"jumlah tetap per hari\", dalam halaman atau juz.",
             "tajweed_theme": "Skema warna hukum tajwid di kartu.",
             "ustadh_phone": "Opsional, dalam format internasional (+62 8 …). Hanya dipakai untuk tautan « Buka WhatsApp » di kartu, jika ponsel tidak bisa membagikan berkas; Home Assistant tidak mengirim apa pun.",
-            "recording_retention": "Rekaman yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik. Berlaku untuk semua rekaman pengguna ini: jika modulnya memberi nilai berbeda, yang terlama yang berlaku."
+            "recording_retention": "Rekaman yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik. Berlaku untuk semua rekaman pengguna ini: jika modulnya memberi nilai berbeda, yang terlama yang berlaku.",
+            "reminder_prayer": "Opsional. Waktu salat dari Muslim Calendar: setelah salat itu, tugas hari ini diingatkan jika belum selesai. Kosong: tanpa pengingat.",
+            "reminder_delay": "Menit setelah azan, agar ada waktu untuk salat.",
+            "reminder_notify": "Perangkat atau obrolan yang menerima pesan. Kosong: hanya entitas « Pengingat setelah salat » yang berubah, untuk otomasi Anda."
           }
         },
         "hifz": {
@@ -91,7 +103,10 @@
             "repeat": "Pengulangan",
             "play_mode": "Ulangi",
             "ustadh_phone": "Nomor WhatsApp untuk berbagi",
-            "recording_retention": "Simpan rekaman (hari)"
+            "recording_retention": "Simpan rekaman (hari)",
+            "reminder_prayer": "Pengingat setelah salat",
+            "reminder_delay": "Jeda setelah salat",
+            "reminder_notify": "Kirim notifikasi ke"
           },
           "data_description": {
             "user_id": "Kemajuan disimpan untuk pengguna Home Assistant ini.",
@@ -106,7 +121,10 @@
             "repeat": "Berapa kali bagian (atau setiap ayat) diputar.",
             "play_mode": "Ulangi seluruh bagian, atau setiap ayat sebelum ayat berikutnya.",
             "ustadh_phone": "Opsional, dalam format internasional (+62 8 …). Hanya dipakai untuk tautan « Buka WhatsApp » di kartu, jika ponsel tidak bisa membagikan berkas; Home Assistant tidak mengirim apa pun.",
-            "recording_retention": "Rekaman yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik. Berlaku untuk semua rekaman pengguna ini: jika modulnya memberi nilai berbeda, yang terlama yang berlaku."
+            "recording_retention": "Rekaman yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik. Berlaku untuk semua rekaman pengguna ini: jika modulnya memberi nilai berbeda, yang terlama yang berlaku.",
+            "reminder_prayer": "Opsional. Waktu salat dari Muslim Calendar: setelah salat itu, tugas hari ini diingatkan jika belum selesai. Kosong: tanpa pengingat.",
+            "reminder_delay": "Menit setelah azan, agar ada waktu untuk salat.",
+            "reminder_notify": "Perangkat atau obrolan yang menerima pesan. Kosong: hanya entitas « Pengingat setelah salat » yang berubah, untuk otomasi Anda."
           }
         },
         "reconfigure_hifz": {
@@ -125,7 +143,10 @@
             "play_mode": "Ulangi",
             "known_surahs": "Tambah surah yang sudah dihafal",
             "ustadh_phone": "Nomor WhatsApp untuk berbagi",
-            "recording_retention": "Simpan rekaman (hari)"
+            "recording_retention": "Simpan rekaman (hari)",
+            "reminder_prayer": "Pengingat setelah salat",
+            "reminder_delay": "Jeda setelah salat",
+            "reminder_notify": "Kirim notifikasi ke"
           },
           "data_description": {
             "segment": "Satu halaman mushaf Madinah, satu surah penuh, atau beberapa ayat. Mode pemula, 5 ayat sekali hafal, adalah bawaan. Surah yang lebih pendek dari satu bagian menjadi satu bagian.",
@@ -139,7 +160,10 @@
             "play_mode": "Ulangi seluruh bagian, atau setiap ayat sebelum ayat berikutnya.",
             "known_surahs": "Langsung masuk ke murajaah, dibagi selama dua minggu ke depan. Surah yang sudah dihafal seluruhnya tidak ditampilkan; tidak ada yang dihapus dari sini.",
             "ustadh_phone": "Opsional, dalam format internasional (+62 8 …). Hanya dipakai untuk tautan « Buka WhatsApp » di kartu, jika ponsel tidak bisa membagikan berkas; Home Assistant tidak mengirim apa pun.",
-            "recording_retention": "Rekaman yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik. Berlaku untuk semua rekaman pengguna ini: jika modulnya memberi nilai berbeda, yang terlama yang berlaku."
+            "recording_retention": "Rekaman yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik. Berlaku untuk semua rekaman pengguna ini: jika modulnya memberi nilai berbeda, yang terlama yang berlaku.",
+            "reminder_prayer": "Opsional. Waktu salat dari Muslim Calendar: setelah salat itu, tugas hari ini diingatkan jika belum selesai. Kosong: tanpa pengingat.",
+            "reminder_delay": "Menit setelah azan, agar ada waktu untuk salat.",
+            "reminder_notify": "Perangkat atau obrolan yang menerima pesan. Kosong: hanya entitas « Pengingat setelah salat » yang berubah, untuk otomasi Anda."
           }
         },
         "hadith": {
@@ -152,7 +176,10 @@
             "days_per_hadith": "Hari per hadits",
             "max_interval": "Jarak maksimal antara dua murajaah (hari)",
             "ustadh_phone": "Nomor WhatsApp untuk berbagi",
-            "recording_retention": "Simpan rekaman (hari)"
+            "recording_retention": "Simpan rekaman (hari)",
+            "reminder_prayer": "Pengingat setelah salat",
+            "reminder_delay": "Jeda setelah salat",
+            "reminder_notify": "Kirim notifikasi ke"
           },
           "data_description": {
             "user_id": "Kemajuan disimpan untuk pengguna Home Assistant ini.",
@@ -161,7 +188,10 @@
             "days_per_hadith": "Satu hadits baru setiap N hari (7: satu per pekan). 0 untuk murajaah saja.",
             "max_interval": "Walaupun sudah lancar, hadits diulang setidaknya dengan jarak ini.",
             "ustadh_phone": "Opsional, dalam format internasional (+62 8 …). Hanya dipakai untuk tautan « Buka WhatsApp » di kartu, jika ponsel tidak bisa membagikan berkas; Home Assistant tidak mengirim apa pun.",
-            "recording_retention": "Rekaman yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik. Berlaku untuk semua rekaman pengguna ini: jika modulnya memberi nilai berbeda, yang terlama yang berlaku."
+            "recording_retention": "Rekaman yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik. Berlaku untuk semua rekaman pengguna ini: jika modulnya memberi nilai berbeda, yang terlama yang berlaku.",
+            "reminder_prayer": "Opsional. Waktu salat dari Muslim Calendar: setelah salat itu, tugas hari ini diingatkan jika belum selesai. Kosong: tanpa pengingat.",
+            "reminder_delay": "Menit setelah azan, agar ada waktu untuk salat.",
+            "reminder_notify": "Perangkat atau obrolan yang menerima pesan. Kosong: hanya entitas « Pengingat setelah salat » yang berubah, untuk otomasi Anda."
           }
         },
         "hadith_known": {
@@ -183,7 +213,10 @@
             "max_interval": "Jarak maksimal antara dua murajaah (hari)",
             "known_hadiths": "Tambah hadits yang sudah dihafal",
             "ustadh_phone": "Nomor WhatsApp untuk berbagi",
-            "recording_retention": "Simpan rekaman (hari)"
+            "recording_retention": "Simpan rekaman (hari)",
+            "reminder_prayer": "Pengingat setelah salat",
+            "reminder_delay": "Jeda setelah salat",
+            "reminder_notify": "Kirim notifikasi ke"
           },
           "data_description": {
             "language": "Ditampilkan di bawah teks Arab, bersama penjelasannya. « Arab saja » hanya menampilkan teks Arab.",
@@ -191,7 +224,10 @@
             "max_interval": "Walaupun sudah lancar, hadits diulang setidaknya dengan jarak ini.",
             "known_hadiths": "Langsung masuk ke murajaah. Hadits yang sudah ada di murajaah tidak ditampilkan; tidak ada yang dihapus dari sini.",
             "ustadh_phone": "Opsional, dalam format internasional (+62 8 …). Hanya dipakai untuk tautan « Buka WhatsApp » di kartu, jika ponsel tidak bisa membagikan berkas; Home Assistant tidak mengirim apa pun.",
-            "recording_retention": "Rekaman yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik. Berlaku untuk semua rekaman pengguna ini: jika modulnya memberi nilai berbeda, yang terlama yang berlaku."
+            "recording_retention": "Rekaman yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik. Berlaku untuk semua rekaman pengguna ini: jika modulnya memberi nilai berbeda, yang terlama yang berlaku.",
+            "reminder_prayer": "Opsional. Waktu salat dari Muslim Calendar: setelah salat itu, tugas hari ini diingatkan jika belum selesai. Kosong: tanpa pengingat.",
+            "reminder_delay": "Menit setelah azan, agar ada waktu untuk salat.",
+            "reminder_notify": "Perangkat atau obrolan yang menerima pesan. Kosong: hanya entitas « Pengingat setelah salat » yang berubah, untuk otomasi Anda."
           }
         },
         "fiqh": {
@@ -205,7 +241,10 @@
             "max_interval": "Jarak maksimal antara dua pengulangan (hari)",
             "exclude_tags": "Bagian yang dilewati",
             "ustadh_phone": "Nomor WhatsApp untuk berbagi",
-            "recording_retention": "Simpan rekaman (hari)"
+            "recording_retention": "Simpan rekaman (hari)",
+            "reminder_prayer": "Pengingat setelah salat",
+            "reminder_delay": "Jeda setelah salat",
+            "reminder_notify": "Kirim notifikasi ke"
           },
           "data_description": {
             "user_id": "Kemajuan disimpan untuk pengguna Home Assistant ini.",
@@ -215,7 +254,10 @@
             "max_interval": "Meskipun sudah hafal, sebuah pasal tetap kembali paling lambat dengan jarak ini.",
             "exclude_tags": "Bagian ini tetap bisa dibaca di kartu, tetapi tidak ditawarkan dan tidak diulang. Berguna untuk dipelajari bersama guru.",
             "ustadh_phone": "Opsional, dalam format internasional (+62 8 …). Hanya dipakai untuk tautan « Buka WhatsApp » di kartu, jika ponsel tidak bisa membagikan berkas; Home Assistant tidak mengirim apa pun.",
-            "recording_retention": "Rekaman yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik. Berlaku untuk semua rekaman pengguna ini: jika modulnya memberi nilai berbeda, yang terlama yang berlaku."
+            "recording_retention": "Rekaman yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik. Berlaku untuk semua rekaman pengguna ini: jika modulnya memberi nilai berbeda, yang terlama yang berlaku.",
+            "reminder_prayer": "Opsional. Waktu salat dari Muslim Calendar: setelah salat itu, tugas hari ini diingatkan jika belum selesai. Kosong: tanpa pengingat.",
+            "reminder_delay": "Menit setelah azan, agar ada waktu untuk salat.",
+            "reminder_notify": "Perangkat atau obrolan yang menerima pesan. Kosong: hanya entitas « Pengingat setelah salat » yang berubah, untuk otomasi Anda."
           }
         },
         "fiqh_kitabs": {
@@ -240,7 +282,10 @@
             "max_interval": "Jarak maksimal antara dua pengulangan (hari)",
             "exclude_tags": "Bagian yang dilewati",
             "ustadh_phone": "Nomor WhatsApp untuk berbagi",
-            "recording_retention": "Simpan rekaman (hari)"
+            "recording_retention": "Simpan rekaman (hari)",
+            "reminder_prayer": "Pengingat setelah salat",
+            "reminder_delay": "Jeda setelah salat",
+            "reminder_notify": "Kirim notifikasi ke"
           },
           "data_description": {
             "book": "Kitab yang disertakan dengan Halaqa, dan kitab lembaga yang diletakkan di folder halaqa/fiqh pada konfigurasi.",
@@ -249,7 +294,10 @@
             "max_interval": "Meskipun sudah hafal, sebuah pasal tetap kembali paling lambat dengan jarak ini.",
             "exclude_tags": "Bagian ini tetap bisa dibaca di kartu, tetapi tidak ditawarkan dan tidak diulang. Berguna untuk dipelajari bersama guru.",
             "ustadh_phone": "Opsional, dalam format internasional (+62 8 …). Hanya dipakai untuk tautan « Buka WhatsApp » di kartu, jika ponsel tidak bisa membagikan berkas; Home Assistant tidak mengirim apa pun.",
-            "recording_retention": "Rekaman yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik. Berlaku untuk semua rekaman pengguna ini: jika modulnya memberi nilai berbeda, yang terlama yang berlaku."
+            "recording_retention": "Rekaman yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik. Berlaku untuk semua rekaman pengguna ini: jika modulnya memberi nilai berbeda, yang terlama yang berlaku.",
+            "reminder_prayer": "Opsional. Waktu salat dari Muslim Calendar: setelah salat itu, tugas hari ini diingatkan jika belum selesai. Kosong: tanpa pengingat.",
+            "reminder_delay": "Menit setelah azan, agar ada waktu untuk salat.",
+            "reminder_notify": "Perangkat atau obrolan yang menerima pesan. Kosong: hanya entitas « Pengingat setelah salat » yang berubah, untuk otomasi Anda."
           }
         },
         "reconfigure_fiqh_kitabs": {
@@ -456,6 +504,18 @@
       },
       "start_khatm": {
         "name": "Mulai khatam baru"
+      }
+    },
+    "event": {
+      "prayer_reminder": {
+        "name": "Pengingat setelah salat",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "portion_due": "Tugas hari ini belum selesai"
+            }
+          }
+        }
       }
     }
   },

@@ -30,12 +30,18 @@ from .hadith_websocket import async_setup_hadith_websocket
 from .hifz_coordinator import HifzCoordinator
 from .hifz_websocket import async_setup_hifz_websocket
 from .recording_websocket import async_setup_recordings, recordings, retention_by_user
+from .reminder import PrayerReminder, async_setup_reminders
 from .services import async_setup_services
 from .source import BundledMadaniSource, QuranDataSource
 from .store import HalaqaStore
 from .websocket import async_setup_websocket
 
-PLATFORMS: list[Platform] = [Platform.BINARY_SENSOR, Platform.BUTTON, Platform.SENSOR]
+PLATFORMS: list[Platform] = [
+    Platform.BINARY_SENSOR,
+    Platform.BUTTON,
+    Platform.EVENT,
+    Platform.SENSOR,
+]
 
 CONFIG_SCHEMA = cv.config_entry_only_config_schema(DOMAIN)
 
@@ -51,6 +57,8 @@ class HalaqaRuntimeData:
     hifz: HifzCoordinator
     hadith: HadithCoordinator
     fiqh: FiqhCoordinator
+    # Reminders after a prayer, by subentry ID (only the devices that have one)
+    reminders: dict[str, PrayerReminder]
 
 
 type HalaqaConfigEntry = ConfigEntry[HalaqaRuntimeData]
@@ -89,7 +97,13 @@ async def async_setup_entry(hass: HomeAssistant, entry: HalaqaConfigEntry) -> bo
     await fiqh.async_import_known_kitabs()
     await fiqh.async_config_entry_first_refresh()
     entry.runtime_data = HalaqaRuntimeData(
-        store, source, coordinator, hifz, hadith, fiqh
+        store,
+        source,
+        coordinator,
+        hifz,
+        hadith,
+        fiqh,
+        async_setup_reminders(hass, entry),
     )
 
     async def _midnight(_now) -> None:
@@ -106,6 +120,9 @@ async def async_setup_entry(hass: HomeAssistant, entry: HalaqaConfigEntry) -> bo
     entry.async_on_unload(entry.add_update_listener(_async_reload))
 
     await hass.config_entries.async_forward_entry_setups(entry, PLATFORMS)
+    for reminder in entry.runtime_data.reminders.values():
+        reminder.async_start()
+        entry.async_on_unload(reminder.async_stop)
     # Old recordings go at startup too, not only at midnight
     entry.async_create_background_task(
         hass,
