@@ -70,6 +70,11 @@ CONF_PLAY_MODE: Final = "play_mode"
 CONF_USTADH_PHONE: Final = "ustadh_phone"
 CONF_RECORDING_RETENTION: Final = "recording_retention"
 DEFAULT_RECORDING_RETENTION: Final = 90
+# Reminder after a prayer, in every module (sensor of Muslim Calendar)
+CONF_REMINDER_PRAYER: Final = "reminder_prayer"
+CONF_REMINDER_DELAY: Final = "reminder_delay"
+CONF_REMINDER_NOTIFY: Final = "reminder_notify"
+DEFAULT_REMINDER_DELAY: Final = 30
 
 # Hadith subentry data keys
 CONF_LANGUAGE: Final = "language"

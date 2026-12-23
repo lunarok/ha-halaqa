@@ -57,6 +57,30 @@ conservée, même si l'on supprime puis recrée l'équipement.
 > `sensor.khatm_aicha_portion_du_jour`). Retrouvez-les sur la page de
 > l'équipement avant de les utiliser dans une automatisation.
 
+### Proposer la portion après une prière
+
+Avec l'intégration [Muslim Calendar](https://github.com/lunarok/muslim_calendar),
+chaque équipement (khatm, hifz, hadith, fiqh) peut proposer le travail du
+jour après une prière. Les réglages sont dans **⋮ → Reconfigurer** :
+
+| Réglage | Rôle |
+|---|---|
+| Rappel après la prière | L'horaire à suivre, par exemple Fajr. Vide : pas de rappel |
+| Délai après la prière | Minutes après l'adhan, 30 par défaut |
+| Notifier | Téléphones ou discussions (entités `notify`) qui reçoivent le message |
+
+Le message dit ce qui reste à faire, par exemple « Portion du jour : pages 22
+à 42 ». Rien n'est envoyé si tout est déjà fait.
+
+- L'entité « Rappel après la prière » de l'équipement change au même moment :
+  elle peut déclencher une automatisation (lumière, enceinte…). Son attribut
+  `message` contient le texte.
+- Un délai qui dépasse minuit est ramené à 23 h 59, pour rester sur la
+  portion du jour.
+- Si Home Assistant est arrêté au moment du rappel, il n'est pas rattrapé.
+- Sans Muslim Calendar, ces réglages n'apparaissent pas et le reste de Halaqa
+  fonctionne normalement.
+
 ## 3. Khatm : lire le Coran en entier
 
 ### Réglages

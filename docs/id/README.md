@@ -57,6 +57,30 @@ meskipun perangkat dihapus lalu ditambahkan kembali.
 > entitas dibuat (misalnya `sensor.khatm_aisyah_bacaan_hari_ini`). Lihat di
 > halaman perangkat sebelum memakainya dalam otomasi.
 
+### Mengingatkan bacaan setelah salat
+
+Dengan integrasi [Muslim Calendar](https://github.com/lunarok/muslim_calendar),
+setiap perangkat (khatam, hifz, hadits, fikih) dapat mengingatkan tugas hari
+ini setelah salat. Pengaturannya ada di **⋮ → Konfigurasi ulang**:
+
+| Pengaturan | Fungsi |
+|---|---|
+| Pengingat setelah salat | Waktu salat yang diikuti, misalnya Subuh. Kosong: tanpa pengingat |
+| Jeda setelah salat | Menit setelah azan, bawaan 30 |
+| Kirim notifikasi ke | Ponsel atau obrolan (entitas `notify`) yang menerima pesan |
+
+Pesan menyebutkan apa yang belum selesai, misalnya « Bacaan hari ini: halaman
+22 sampai 42 ». Tidak ada yang dikirim jika semuanya sudah selesai.
+
+- Entitas « Pengingat setelah salat » pada perangkat berubah pada saat yang
+  sama: bisa dipakai untuk memicu otomasi (lampu, speaker…). Atribut
+  `message` berisi teksnya.
+- Jeda yang melewati tengah malam dipotong menjadi 23.59, agar tetap pada
+  bacaan hari itu.
+- Jika Home Assistant mati pada saat itu, pengingat tidak dikirim belakangan.
+- Tanpa Muslim Calendar, pengaturan ini tidak muncul dan bagian lain Halaqa
+  berjalan seperti biasa.
+
 ## 3. Khatam: membaca Al-Qur'an sampai selesai
 
 ### Pengaturan

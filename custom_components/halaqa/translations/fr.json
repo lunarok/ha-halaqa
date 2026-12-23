@@ -39,7 +39,10 @@
             "daily_amount": "Unités par jour",
             "tajweed_theme": "Couleurs du tajwid",
             "ustadh_phone": "Numéro WhatsApp pour le partage",
-            "recording_retention": "Conservation des enregistrements (jours)"
+            "recording_retention": "Conservation des enregistrements (jours)",
+            "reminder_prayer": "Rappel après la prière",
+            "reminder_delay": "Délai après la prière",
+            "reminder_notify": "Notifier"
           },
           "data_description": {
             "user_id": "La progression est enregistrée pour cet utilisateur Home Assistant.",
@@ -49,7 +52,10 @@
             "daily_amount": "Utilisé par le plan « quantité fixe par jour », en pages ou en juz.",
             "tajweed_theme": "Code couleur des règles de tajwid dans la carte.",
             "ustadh_phone": "Facultatif, au format international (+33 6 …). Sert seulement au lien « Ouvrir WhatsApp » de la carte, quand le téléphone ne sait pas partager le fichier ; rien n'est envoyé par Home Assistant.",
-            "recording_retention": "Les enregistrements plus anciens sont supprimés chaque nuit. 0 : les garder tous. Ils restent sur Home Assistant, sans lien public. La durée vaut pour tous les enregistrements de cet utilisateur : si ses modules en indiquent plusieurs, la plus longue s'applique."
+            "recording_retention": "Les enregistrements plus anciens sont supprimés chaque nuit. 0 : les garder tous. Ils restent sur Home Assistant, sans lien public. La durée vaut pour tous les enregistrements de cet utilisateur : si ses modules en indiquent plusieurs, la plus longue s'applique.",
+            "reminder_prayer": "Facultatif. Horaire de Muslim Calendar : après cette prière, si le travail du jour n'est pas fait, il est proposé. Vide : pas de rappel.",
+            "reminder_delay": "Minutes après l'adhan, le temps de prier.",
+            "reminder_notify": "Appareils ou discussions qui reçoivent le message. Vide : seule l'entité « Rappel après la prière » change, pour vos automatisations."
           }
         },
         "reconfigure": {
@@ -62,7 +68,10 @@
             "daily_amount": "Unités par jour",
             "tajweed_theme": "Couleurs du tajwid",
             "ustadh_phone": "Numéro WhatsApp pour le partage",
-            "recording_retention": "Conservation des enregistrements (jours)"
+            "recording_retention": "Conservation des enregistrements (jours)",
+            "reminder_prayer": "Rappel après la prière",
+            "reminder_delay": "Délai après la prière",
+            "reminder_notify": "Notifier"
           },
           "data_description": {
             "pace": "Finir en un nombre de jours, avant une date (par exemple la fin du Ramadan), ou lire une quantité fixe chaque jour.",
@@ -71,7 +80,10 @@
             "daily_amount": "Utilisé par le plan « quantité fixe par jour », en pages ou en juz.",
             "tajweed_theme": "Code couleur des règles de tajwid dans la carte.",
             "ustadh_phone": "Facultatif, au format international (+33 6 …). Sert seulement au lien « Ouvrir WhatsApp » de la carte, quand le téléphone ne sait pas partager le fichier ; rien n'est envoyé par Home Assistant.",
-            "recording_retention": "Les enregistrements plus anciens sont supprimés chaque nuit. 0 : les garder tous. Ils restent sur Home Assistant, sans lien public. La durée vaut pour tous les enregistrements de cet utilisateur : si ses modules en indiquent plusieurs, la plus longue s'applique."
+            "recording_retention": "Les enregistrements plus anciens sont supprimés chaque nuit. 0 : les garder tous. Ils restent sur Home Assistant, sans lien public. La durée vaut pour tous les enregistrements de cet utilisateur : si ses modules en indiquent plusieurs, la plus longue s'applique.",
+            "reminder_prayer": "Facultatif. Horaire de Muslim Calendar : après cette prière, si le travail du jour n'est pas fait, il est proposé. Vide : pas de rappel.",
+            "reminder_delay": "Minutes après l'adhan, le temps de prier.",
+            "reminder_notify": "Appareils ou discussions qui reçoivent le message. Vide : seule l'entité « Rappel après la prière » change, pour vos automatisations."
           }
         },
         "hifz": {
@@ -91,7 +103,10 @@
             "repeat": "Répétitions",
             "play_mode": "Répéter",
             "ustadh_phone": "Numéro WhatsApp pour le partage",
-            "recording_retention": "Conservation des enregistrements (jours)"
+            "recording_retention": "Conservation des enregistrements (jours)",
+            "reminder_prayer": "Rappel après la prière",
+            "reminder_delay": "Délai après la prière",
+            "reminder_notify": "Notifier"
           },
           "data_description": {
             "user_id": "La progression est enregistrée pour cet utilisateur Home Assistant.",
@@ -106,7 +121,10 @@
             "repeat": "Nombre de lectures du passage (ou de chaque verset).",
             "play_mode": "Répéter le passage entier, ou chaque verset avant le suivant.",
             "ustadh_phone": "Facultatif, au format international (+33 6 …). Sert seulement au lien « Ouvrir WhatsApp » de la carte, quand le téléphone ne sait pas partager le fichier ; rien n'est envoyé par Home Assistant.",
-            "recording_retention": "Les enregistrements plus anciens sont supprimés chaque nuit. 0 : les garder tous. Ils restent sur Home Assistant, sans lien public. La durée vaut pour tous les enregistrements de cet utilisateur : si ses modules en indiquent plusieurs, la plus longue s'applique."
+            "recording_retention": "Les enregistrements plus anciens sont supprimés chaque nuit. 0 : les garder tous. Ils restent sur Home Assistant, sans lien public. La durée vaut pour tous les enregistrements de cet utilisateur : si ses modules en indiquent plusieurs, la plus longue s'applique.",
+            "reminder_prayer": "Facultatif. Horaire de Muslim Calendar : après cette prière, si le travail du jour n'est pas fait, il est proposé. Vide : pas de rappel.",
+            "reminder_delay": "Minutes après l'adhan, le temps de prier.",
+            "reminder_notify": "Appareils ou discussions qui reçoivent le message. Vide : seule l'entité « Rappel après la prière » change, pour vos automatisations."
           }
         },
         "reconfigure_hifz": {
@@ -125,7 +143,10 @@
             "play_mode": "Répéter",
             "known_surahs": "Sourates déjà mémorisées à ajouter",
             "ustadh_phone": "Numéro WhatsApp pour le partage",
-            "recording_retention": "Conservation des enregistrements (jours)"
+            "recording_retention": "Conservation des enregistrements (jours)",
+            "reminder_prayer": "Rappel après la prière",
+            "reminder_delay": "Délai après la prière",
+            "reminder_notify": "Notifier"
           },
           "data_description": {
             "segment": "Une page du mushaf de Médine, une sourate entière, ou quelques versets. Le mode débutant, 5 versets à la fois, est proposé par défaut. Une sourate plus courte qu'un passage forme un seul passage.",
@@ -139,7 +160,10 @@
             "play_mode": "Répéter le passage entier, ou chaque verset avant le suivant.",
             "known_surahs": "Elles entrent directement dans les révisions, réparties sur les deux semaines suivantes. Les sourates déjà entièrement mémorisées ne sont pas proposées ; décocher ici ne retire rien.",
             "ustadh_phone": "Facultatif, au format international (+33 6 …). Sert seulement au lien « Ouvrir WhatsApp » de la carte, quand le téléphone ne sait pas partager le fichier ; rien n'est envoyé par Home Assistant.",
-            "recording_retention": "Les enregistrements plus anciens sont supprimés chaque nuit. 0 : les garder tous. Ils restent sur Home Assistant, sans lien public. La durée vaut pour tous les enregistrements de cet utilisateur : si ses modules en indiquent plusieurs, la plus longue s'applique."
+            "recording_retention": "Les enregistrements plus anciens sont supprimés chaque nuit. 0 : les garder tous. Ils restent sur Home Assistant, sans lien public. La durée vaut pour tous les enregistrements de cet utilisateur : si ses modules en indiquent plusieurs, la plus longue s'applique.",
+            "reminder_prayer": "Facultatif. Horaire de Muslim Calendar : après cette prière, si le travail du jour n'est pas fait, il est proposé. Vide : pas de rappel.",
+            "reminder_delay": "Minutes après l'adhan, le temps de prier.",
+            "reminder_notify": "Appareils ou discussions qui reçoivent le message. Vide : seule l'entité « Rappel après la prière » change, pour vos automatisations."
           }
         },
         "hadith": {
@@ -152,7 +176,10 @@
             "days_per_hadith": "Jours par hadith",
             "max_interval": "Écart maximal entre deux révisions (jours)",
             "ustadh_phone": "Numéro WhatsApp pour le partage",
-            "recording_retention": "Conservation des enregistrements (jours)"
+            "recording_retention": "Conservation des enregistrements (jours)",
+            "reminder_prayer": "Rappel après la prière",
+            "reminder_delay": "Délai après la prière",
+            "reminder_notify": "Notifier"
           },
           "data_description": {
             "user_id": "La progression est enregistrée pour cet utilisateur Home Assistant.",
@@ -161,7 +188,10 @@
             "days_per_hadith": "Un nouveau hadith tous les N jours (7 : un par semaine). 0 pour seulement réviser.",
             "max_interval": "Même bien su, un hadith revient au moins à ce rythme.",
             "ustadh_phone": "Facultatif, au format international (+33 6 …). Sert seulement au lien « Ouvrir WhatsApp » de la carte, quand le téléphone ne sait pas partager le fichier ; rien n'est envoyé par Home Assistant.",
-            "recording_retention": "Les enregistrements plus anciens sont supprimés chaque nuit. 0 : les garder tous. Ils restent sur Home Assistant, sans lien public. La durée vaut pour tous les enregistrements de cet utilisateur : si ses modules en indiquent plusieurs, la plus longue s'applique."
+            "recording_retention": "Les enregistrements plus anciens sont supprimés chaque nuit. 0 : les garder tous. Ils restent sur Home Assistant, sans lien public. La durée vaut pour tous les enregistrements de cet utilisateur : si ses modules en indiquent plusieurs, la plus longue s'applique.",
+            "reminder_prayer": "Facultatif. Horaire de Muslim Calendar : après cette prière, si le travail du jour n'est pas fait, il est proposé. Vide : pas de rappel.",
+            "reminder_delay": "Minutes après l'adhan, le temps de prier.",
+            "reminder_notify": "Appareils ou discussions qui reçoivent le message. Vide : seule l'entité « Rappel après la prière » change, pour vos automatisations."
           }
         },
         "hadith_known": {
@@ -183,7 +213,10 @@
             "max_interval": "Écart maximal entre deux révisions (jours)",
             "known_hadiths": "Hadiths déjà appris à ajouter",
             "ustadh_phone": "Numéro WhatsApp pour le partage",
-            "recording_retention": "Conservation des enregistrements (jours)"
+            "recording_retention": "Conservation des enregistrements (jours)",
+            "reminder_prayer": "Rappel après la prière",
+            "reminder_delay": "Délai après la prière",
+            "reminder_notify": "Notifier"
           },
           "data_description": {
             "language": "Affichée sous le texte arabe, avec l'explication. « Arabe seul » n'affiche que l'arabe.",
@@ -191,7 +224,10 @@
             "max_interval": "Même bien su, un hadith revient au moins à ce rythme.",
             "known_hadiths": "Ils entrent directement dans les révisions. Les hadiths déjà en révision ne sont pas proposés ; rien n'est retiré d'ici.",
             "ustadh_phone": "Facultatif, au format international (+33 6 …). Sert seulement au lien « Ouvrir WhatsApp » de la carte, quand le téléphone ne sait pas partager le fichier ; rien n'est envoyé par Home Assistant.",
-            "recording_retention": "Les enregistrements plus anciens sont supprimés chaque nuit. 0 : les garder tous. Ils restent sur Home Assistant, sans lien public. La durée vaut pour tous les enregistrements de cet utilisateur : si ses modules en indiquent plusieurs, la plus longue s'applique."
+            "recording_retention": "Les enregistrements plus anciens sont supprimés chaque nuit. 0 : les garder tous. Ils restent sur Home Assistant, sans lien public. La durée vaut pour tous les enregistrements de cet utilisateur : si ses modules en indiquent plusieurs, la plus longue s'applique.",
+            "reminder_prayer": "Facultatif. Horaire de Muslim Calendar : après cette prière, si le travail du jour n'est pas fait, il est proposé. Vide : pas de rappel.",
+            "reminder_delay": "Minutes après l'adhan, le temps de prier.",
+            "reminder_notify": "Appareils ou discussions qui reçoivent le message. Vide : seule l'entité « Rappel après la prière » change, pour vos automatisations."
           }
         },
         "fiqh": {
@@ -205,7 +241,10 @@
             "max_interval": "Écart maximal entre deux révisions (jours)",
             "exclude_tags": "Passages à laisser de côté",
             "ustadh_phone": "Numéro WhatsApp pour le partage",
-            "recording_retention": "Conservation des enregistrements (jours)"
+            "recording_retention": "Conservation des enregistrements (jours)",
+            "reminder_prayer": "Rappel après la prière",
+            "reminder_delay": "Délai après la prière",
+            "reminder_notify": "Notifier"
           },
           "data_description": {
             "user_id": "La progression est enregistrée pour cet utilisateur Home Assistant.",
@@ -215,7 +254,10 @@
             "max_interval": "Même bien su, un fasl revient au moins à ce rythme.",
             "exclude_tags": "Ces passages restent lisibles dans la carte, mais ne sont ni proposés ni révisés. Utile pour les étudier avec un enseignant.",
             "ustadh_phone": "Facultatif, au format international (+33 6 …). Sert seulement au lien « Ouvrir WhatsApp » de la carte, quand le téléphone ne sait pas partager le fichier ; rien n'est envoyé par Home Assistant.",
-            "recording_retention": "Les enregistrements plus anciens sont supprimés chaque nuit. 0 : les garder tous. Ils restent sur Home Assistant, sans lien public. La durée vaut pour tous les enregistrements de cet utilisateur : si ses modules en indiquent plusieurs, la plus longue s'applique."
+            "recording_retention": "Les enregistrements plus anciens sont supprimés chaque nuit. 0 : les garder tous. Ils restent sur Home Assistant, sans lien public. La durée vaut pour tous les enregistrements de cet utilisateur : si ses modules en indiquent plusieurs, la plus longue s'applique.",
+            "reminder_prayer": "Facultatif. Horaire de Muslim Calendar : après cette prière, si le travail du jour n'est pas fait, il est proposé. Vide : pas de rappel.",
+            "reminder_delay": "Minutes après l'adhan, le temps de prier.",
+            "reminder_notify": "Appareils ou discussions qui reçoivent le message. Vide : seule l'entité « Rappel après la prière » change, pour vos automatisations."
           }
         },
         "fiqh_kitabs": {
@@ -240,7 +282,10 @@
             "max_interval": "Écart maximal entre deux révisions (jours)",
             "exclude_tags": "Passages à laisser de côté",
             "ustadh_phone": "Numéro WhatsApp pour le partage",
-            "recording_retention": "Conservation des enregistrements (jours)"
+            "recording_retention": "Conservation des enregistrements (jours)",
+            "reminder_prayer": "Rappel après la prière",
+            "reminder_delay": "Délai après la prière",
+            "reminder_notify": "Notifier"
           },
           "data_description": {
             "book": "Livres fournis avec Halaqa, et ceux de l'institut déposés dans le dossier halaqa/fiqh de la configuration.",
@@ -249,7 +294,10 @@
             "max_interval": "Même bien su, un fasl revient au moins à ce rythme.",
             "exclude_tags": "Ces passages restent lisibles dans la carte, mais ne sont ni proposés ni révisés. Utile pour les étudier avec un enseignant.",
             "ustadh_phone": "Facultatif, au format international (+33 6 …). Sert seulement au lien « Ouvrir WhatsApp » de la carte, quand le téléphone ne sait pas partager le fichier ; rien n'est envoyé par Home Assistant.",
-            "recording_retention": "Les enregistrements plus anciens sont supprimés chaque nuit. 0 : les garder tous. Ils restent sur Home Assistant, sans lien public. La durée vaut pour tous les enregistrements de cet utilisateur : si ses modules en indiquent plusieurs, la plus longue s'applique."
+            "recording_retention": "Les enregistrements plus anciens sont supprimés chaque nuit. 0 : les garder tous. Ils restent sur Home Assistant, sans lien public. La durée vaut pour tous les enregistrements de cet utilisateur : si ses modules en indiquent plusieurs, la plus longue s'applique.",
+            "reminder_prayer": "Facultatif. Horaire de Muslim Calendar : après cette prière, si le travail du jour n'est pas fait, il est proposé. Vide : pas de rappel.",
+            "reminder_delay": "Minutes après l'adhan, le temps de prier.",
+            "reminder_notify": "Appareils ou discussions qui reçoivent le message. Vide : seule l'entité « Rappel après la prière » change, pour vos automatisations."
           }
         },
         "reconfigure_fiqh_kitabs": {
@@ -456,6 +504,18 @@
       },
       "start_khatm": {
         "name": "Commencer un nouveau khatm"
+      }
+    },
+    "event": {
+      "prayer_reminder": {
+        "name": "Rappel après la prière",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "portion_due": "Travail du jour à faire"
+            }
+          }
+        }
       }
     }
   },
