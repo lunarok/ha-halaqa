@@ -1,0 +1,35 @@
+# Halaqa: kalimat untuk agen bawaan Home Assistant (tidak perlu dengan Claude).
+# Salin ke /config/custom_sentences/id/halaqa.yaml
+language: id
+intents:
+  HalaqaGetProgress:
+    data:
+      - sentences:
+          - "sampai mana {halaqa_module:module} (saya|aku)"
+          - "sampai mana {halaqa_module:module} {halaqa_person:person}"
+          - "apa yang harus (saya|aku) (murajaah|hafal|baca) hari ini"
+  HalaqaPlayRecitation:
+    data:
+      - sentences:
+          - "bacakan [surah|surat] {halaqa_surah:surah}"
+          - "bacakan [surah|surat] {halaqa_surah:surah} di {area}"
+          - "bacakan bagian (saya|aku) [hari ini]"
+  HalaqaStopRecitation:
+    data:
+      - sentences:
+          - "hentikan bacaan"
+lists:
+  halaqa_surah:
+    wildcard: true
+  halaqa_person:
+    wildcard: true
+  halaqa_module:
+    values:
+      - in: "(khatam|khatm|bacaan)"
+        out: khatm
+      - in: "(hafalan|hifz)"
+        out: hifz
+      - in: "(hadis|hadits)"
+        out: hadith
+      - in: "(fikih|fiqih|fiqh)"
+        out: fiqh

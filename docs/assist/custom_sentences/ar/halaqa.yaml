@@ -1,0 +1,35 @@
+# حلقة: جمل للوكيل المدمج في Home Assistant (لا حاجة إليها مع Claude).
+# تنسخ إلى /config/custom_sentences/ar/halaqa.yaml
+language: ar
+intents:
+  HalaqaGetProgress:
+    data:
+      - sentences:
+          - "أين وصلت في {halaqa_module:module}"
+          - "أين وصل {halaqa_person:person} في {halaqa_module:module}"
+          - "ماذا أراجع اليوم"
+  HalaqaPlayRecitation:
+    data:
+      - sentences:
+          - "اتل [علي] [سورة] {halaqa_surah:surah}"
+          - "اتل [علي] [سورة] {halaqa_surah:surah} في {area}"
+          - "اتل [علي] ورد اليوم"
+  HalaqaStopRecitation:
+    data:
+      - sentences:
+          - "أوقف التلاوة"
+lists:
+  halaqa_surah:
+    wildcard: true
+  halaqa_person:
+    wildcard: true
+  halaqa_module:
+    values:
+      - in: "(الختمة|ختمتي)"
+        out: khatm
+      - in: "(الحفظ|حفظي)"
+        out: hifz
+      - in: "(الحديث|الأحاديث)"
+        out: hadith
+      - in: "الفقه"
+        out: fiqh

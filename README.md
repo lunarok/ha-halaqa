@@ -373,6 +373,26 @@ a public or signed URL), and deleted after the longest retention set on the
 user's devices (90 days by default). A user with no device can still record
 in their own folder. A recording made before grading an item gets the grade.
 
+## Assist
+
+Three intents, used by an LLM agent (tools of the Assist API, `llm.py`) and by
+the built-in agent (with the sentences of
+[docs/assist/custom_sentences](docs/assist/custom_sentences)):
+
+| Intent | Slots (all optional) |
+|---|---|
+| `HalaqaGetProgress` | `module` (`khatm`, `hifz`, `hadith`, `fiqh`), `person` |
+| `HalaqaPlayRecitation` | `surah` (number or name), `start_verse`, `end_verse`, `repeat`, `reciter`, `person`, `player`, `area` |
+| `HalaqaStopRecitation` | `player`, `area` |
+
+- **Person**: the one named, else the Home Assistant user, else (voice satellite)
+  the only person who follows the module, else Halaqa asks.
+- **Speaker**: the one named, else the one in the satellite's room, else the
+  hifz speaker, else Halaqa asks.
+- Answers are in the language of the request (en, fr, id, ar; else English); the
+  facts behind them are in the response's `speech_slots`.
+- Read-only for the progress: nothing is graded through Assist.
+
 ## Tajweed colours
 
 Colours come from a **theme** (rule → colour, or no colour), chosen per
@@ -434,6 +454,7 @@ needed. The SVG sources and the script that writes them are in
 ## Development
 
 ```bash
+# Python 3.14
 pip install -r requirements_test.txt
 pytest
 

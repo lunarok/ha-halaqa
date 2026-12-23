@@ -85,8 +85,9 @@ async def test_service_with_device(
     """The learner can be chosen by device (e.g. from an automation)."""
     assert await hass.config_entries.async_setup(learner_entry.entry_id)
     await hass.async_block_till_done()
-    sub_id = next(iter(learner_entry.subentries))
-    device = dr.async_get(hass).async_get_device(identifiers={(DOMAIN, sub_id)})
+    device = dr.async_entries_for_config_entry(
+        dr.async_get(hass), learner_entry.entry_id
+    )[0]
     await hass.services.async_call(
         DOMAIN, "mark_read", {"device_id": device.id, "to_page": 100}, blocking=True
     )

@@ -1,0 +1,35 @@
+# Halaqa : phrases pour l'agent intégré de Home Assistant (inutile avec Claude).
+# À copier dans /config/custom_sentences/fr/halaqa.yaml
+language: fr
+intents:
+  HalaqaGetProgress:
+    data:
+      - sentences:
+          - "où en suis-je (de|du|dans|avec) [mon|ma|mes|le|la|les] {halaqa_module:module}"
+          - "où en est {halaqa_person:person} (de|du|dans|avec) [son|sa|ses|le|la|les] {halaqa_module:module}"
+          - "que dois-je (réviser|apprendre|lire) aujourd'hui"
+  HalaqaPlayRecitation:
+    data:
+      - sentences:
+          - "(récite|récite-moi|récite moi) [la] [sourate] {halaqa_surah:surah}"
+          - "(récite|récite-moi|récite moi) [la] [sourate] {halaqa_surah:surah} (dans|sur) [le|la|l'|les] {area}"
+          - "(récite|récite-moi|récite moi) mon passage [du jour]"
+  HalaqaStopRecitation:
+    data:
+      - sentences:
+          - "(arrête|stoppe) la récitation"
+lists:
+  halaqa_surah:
+    wildcard: true
+  halaqa_person:
+    wildcard: true
+  halaqa_module:
+    values:
+      - in: "(khatm|khatma|lecture|lecture du coran)"
+        out: khatm
+      - in: "(hifz|hifdh|hifs|mémorisation)"
+        out: hifz
+      - in: "(hadith|hadiths)"
+        out: hadith
+      - in: "(fiqh|fikh)"
+        out: fiqh
