@@ -17,7 +17,8 @@ kecepatannya.
 - [9. Fikih: mempelajari matan Syafi'i](#9-fikih-mempelajari-matan-syafii)
 - [10. Merekam, mengunduh, membagikan (semua kartu)](#10-merekam-mengunduh-membagikan-semua-kartu)
 - [11. Contoh otomasi](#11-contoh-otomasi)
-- [12. Pertanyaan umum](#12-pertanyaan-umum)
+- [12. Bertanya kepada Assist](#12-bertanya-kepada-assist)
+- [13. Pertanyaan umum](#13-pertanyaan-umum)
 
 ---
 
@@ -681,7 +682,56 @@ actions:
       device_id: <perangkat khatam>
 ```
 
-## 12. Pertanyaan umum
+## 12. Bertanya kepada Assist
+
+Bicaralah dengan Halaqa lewat Assist, di ponsel, komputer, atau perangkat suara:
+
+- « Sampai mana hafalan saya? », « Apa yang harus saya murajaah hari ini? »
+- « Bacakan Al-Mulk », « Bacakan Ayat Kursi oleh Al-Husary di ruang tamu »
+- « Bacakan bagian saya hari ini »
+- « Hentikan bacaan »
+
+### Dengan agen AI (Claude, ChatGPT, Gemini…)
+
+Tidak perlu memasang apa pun: agen menerima alat Halaqa jika **Assist**
+dicentang di pengaturannya (**Pengaturan → Perangkat & layanan →** agen Anda,
+opsi kontrol Home Assistant). Bicaralah bebas, dalam bahasa Anda. Setiap agen
+dengan opsi ini menerima alat tersebut, termasuk agen anak-anak.
+
+### Dengan agen bawaan Home Assistant
+
+Agen ini hanya memahami kalimat yang sudah disiapkan. Salin
+[halaqa.yaml](../assist/custom_sentences/id/halaqa.yaml) ke
+`/config/custom_sentences/id/`, lalu mulai ulang Home Assistant. Anda dapat
+menambahkan kalimat sendiri.
+
+### Siapa yang berbicara?
+
+- Dari aplikasi atau browser, Halaqa menjawab untuk **pengguna yang masuk**.
+- **Perangkat suara** tidak tahu siapa yang berbicara. Jika hanya satu orang
+  mengikuti modul itu, dialah orangnya; jika tidak, Halaqa bertanya « Untuk
+  siapa? ». Paling mudah, sebutkan namanya: « Sampai mana hafalan Aisyah? ».
+- Jadi semua orang di rumah dapat menanyakan kemajuan siapa pun, yang memang
+  sudah terlihat di sensor. Tidak ada yang bisa dinilai atau diubah lewat Assist.
+
+### Pengeras suara yang mana?
+
+Urutannya: pengeras suara atau ruangan yang disebut, yang ada di ruangan
+perangkat suara, lalu **Speaker** yang diatur di perangkat Hifz
+(**⋮ → Konfigurasi ulang**). Jika ragu, Halaqa bertanya. Agar bisa disebut,
+pengeras suara harus **diekspos ke Assist**; jika beberapa bernama sama,
+sebutkan ruangannya, atau beri alias.
+
+### Perlu diketahui
+
+- Surah yang diminta dibacakan **sekali**; tambahkan « tiga kali » untuk
+  mengulang. Bagian hari ini mengikuti pengulangan yang diatur untuk hifz.
+- Qari-nya adalah qari hifz, kecuali Anda menyebut yang lain.
+- Nama surah yang tidak dipahami tidak pernah memutar surah lain secara acak:
+  Halaqa bertanya lagi. Nomornya juga bisa (« surah 67 »).
+- Untuk berhenti, katakan « hentikan bacaan » atau jeda pengeras suara.
+
+## 13. Pertanyaan umum
 
 **Kartu menampilkan « Anda belum menjadi pembaca Halaqa ».**
 Tambahkan perangkat modul tersebut untuk pengguna ini (§ 2), atau pilih

@@ -178,6 +178,12 @@ def async_stop(hass: HomeAssistant, entity_id: str | None = None) -> bool:
 
 
 @callback
+def playing(hass: HomeAssistant) -> list[str]:
+    """Return the players a Halaqa loop runs on."""
+    return list(_players(hass))
+
+
+@callback
 def is_playing(hass: HomeAssistant, entity_id: str) -> bool:
     """Return True if a Halaqa loop runs on this player."""
     return entity_id in _players(hass)

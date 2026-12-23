@@ -16,7 +16,8 @@ Halaqa (حلقة, « cercle d'étude ») est une intégration Home Assistant pou
 - [9. Fiqh : étudier un matn chafiite](#9-fiqh--étudier-un-matn-chafiite)
 - [10. Enregistrer, télécharger, partager (toutes les cartes)](#10-enregistrer-télécharger-partager-toutes-les-cartes)
 - [11. Exemples d'automatisations](#11-exemples-dautomatisations)
-- [12. Questions fréquentes](#12-questions-fréquentes)
+- [12. Demander à Assist](#12-demander-à-assist)
+- [13. Questions fréquentes](#13-questions-fréquentes)
 
 ---
 
@@ -686,7 +687,58 @@ actions:
       device_id: <équipement khatm>
 ```
 
-## 12. Questions fréquentes
+## 12. Demander à Assist
+
+Parlez à Halaqa depuis Assist, sur le téléphone, l'ordinateur ou une enceinte
+vocale :
+
+- « Où en suis-je de mon hifz ? », « Que dois-je réviser aujourd'hui ? »
+- « Récite-moi Al-Mulk », « Récite-moi Ayat al-Kursi par Al-Husary dans le salon »
+- « Récite-moi mon passage du jour »
+- « Arrête la récitation »
+
+### Avec un agent IA (Claude, ChatGPT, Gemini…)
+
+Rien à installer : l'agent reçoit les outils de Halaqa si **Assist** est coché
+dans ses réglages (**Paramètres → Appareils et services →** votre agent, option
+« Contrôler Home Assistant »). Vous parlez librement, dans votre langue.
+Chaque agent qui a cette option reçoit ces outils, y compris celui des enfants.
+
+### Avec l'agent intégré de Home Assistant
+
+Cet agent ne comprend que des phrases prévues. Copiez
+[halaqa.yaml](../assist/custom_sentences/fr/halaqa.yaml) dans
+`/config/custom_sentences/fr/`, puis redémarrez Home Assistant. Vous pouvez y
+ajouter vos propres phrases.
+
+### Qui parle ?
+
+- Depuis l'application ou le navigateur, Halaqa répond pour **l'utilisateur
+  connecté**.
+- Une **enceinte vocale** ne sait pas qui parle. Si une seule personne suit le
+  module, c'est elle ; sinon Halaqa demande « Pour qui ? ». Le plus simple est
+  de le dire : « Où en est Aïcha de son hifz ? ».
+- Tout le monde à la maison peut donc demander la progression de chacun, déjà
+  visible dans les capteurs. Rien ne peut être noté ni modifié par Assist.
+
+### Quelle enceinte ?
+
+Dans l'ordre : l'enceinte ou la pièce nommée, celle de la pièce de l'enceinte
+vocale, puis l'**Enceinte** réglée sur l'équipement Hifz (**⋮ → Reconfigurer**).
+En cas de doute, Halaqa demande. Pour être nommée, une enceinte doit être
+**exposée à Assist** ; si plusieurs portent le même nom, dites la pièce, ou
+donnez-leur un alias.
+
+### Bon à savoir
+
+- Une sourate demandée est récitée **une fois** ; ajoutez « trois fois » pour la
+  répéter. Le passage du jour suit les répétitions réglées pour le hifz.
+- Le récitateur est celui du hifz, sauf si vous en nommez un.
+- Le nom d'une sourate mal compris n'en lance jamais une autre au hasard :
+  Halaqa le redemande. Son numéro marche aussi (« la sourate 67 »).
+- Pour arrêter, dites « arrête la récitation » ou mettez l'enceinte en pause.
+
+## 13. Questions fréquentes
 
 **La carte dit « Vous n'êtes pas encore lecteur Halaqa ».**
 Ajoutez un équipement du module voulu pour cet utilisateur (§ 2), ou

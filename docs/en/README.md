@@ -16,7 +16,8 @@ memorize and review the Quran** at home, everyone at their own pace.
 - [9. Fiqh: studying a Shafi'i matn](#9-fiqh-studying-a-shafii-matn)
 - [10. Record, download, share (every card)](#10-record-download-share-every-card)
 - [11. Automation examples](#11-automation-examples)
-- [12. FAQ](#12-faq)
+- [12. Ask Assist](#12-ask-assist)
+- [13. FAQ](#13-faq)
 
 ---
 
@@ -670,7 +671,55 @@ actions:
       device_id: <khatm device>
 ```
 
-## 12. FAQ
+## 12. Ask Assist
+
+Talk to Halaqa from Assist, on the phone, the computer or a voice satellite:
+
+- "Where am I in my hifz?", "What do I have to revise today?"
+- "Recite Al-Mulk", "Recite Ayat al-Kursi by Al-Husary in the living room"
+- "Recite my passage of the day"
+- "Stop the recitation"
+
+### With an AI agent (Claude, ChatGPT, Gemini…)
+
+Nothing to install: the agent gets Halaqa's tools when **Assist** is ticked in
+its settings (**Settings → Devices & services →** your agent, option "Control
+Home Assistant"). Speak freely, in your language. Every agent with this option
+gets the tools, the children's one included.
+
+### With Home Assistant's built-in agent
+
+This agent only understands planned sentences. Copy
+[halaqa.yaml](../assist/custom_sentences/en/halaqa.yaml) to
+`/config/custom_sentences/en/`, then restart Home Assistant. You can add your
+own sentences to it.
+
+### Who is speaking?
+
+- From the app or the browser, Halaqa answers for **the logged-in user**.
+- A **voice satellite** does not know who speaks. If only one person follows the
+  module, it is them; otherwise Halaqa asks "Who is it for?". The simplest is to
+  say it: "How is Aisha doing in her hifz?".
+- So everyone at home can ask for anyone's progress, which the sensors already
+  show. Nothing can be graded or changed through Assist.
+
+### Which speaker?
+
+In this order: the speaker or room you name, the one in the voice satellite's
+room, then the **Speaker** set on the Hifz device (**⋮ → Reconfigure**). When in
+doubt, Halaqa asks. To be named, a speaker must be **exposed to Assist**; if
+several share a name, say the room, or give them an alias.
+
+### Good to know
+
+- A surah you ask for is recited **once**; add "three times" to repeat it. The
+  passage of the day follows the repeats set for the hifz.
+- The reciter is the one of the hifz, unless you name another.
+- A surah name that is not understood never starts another one at random: Halaqa
+  asks again. Its number works too ("surah 67").
+- To stop, say "stop the recitation" or pause the speaker.
+
+## 13. FAQ
 
 **The card says « You are not a Halaqa learner yet ».**
 Add a device of that module for this user (§ 2), or pick a learner in the
