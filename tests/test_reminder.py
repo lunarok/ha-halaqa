@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from datetime import datetime
+from unittest.mock import patch
 
 import pytest
 from homeassistant import config_entries
@@ -16,6 +17,7 @@ from pytest_homeassistant_custom_component.common import (
 )
 
 from custom_components.halaqa.const import DOMAIN, SUBENTRY_LEARNER
+from custom_components.halaqa.hadith_coordinator import HadithCoordinator
 
 FAJR = "2026-12-01T06:00:00+00:00"
 MODULES = {
@@ -25,6 +27,13 @@ MODULES = {
     "hadith": {"language": "fr", "days_per_hadith": 7, "max_interval": 60},
     "fiqh": {"book": "abu_shuja", "language": "fr", "days_per_unit": 3, "max_interval": 60},
 }
+
+
+@pytest.fixture(autouse=True)
+def no_download():
+    """The hadith texts are not downloaded: the reminder does not use them."""
+    with patch.object(HadithCoordinator, "async_download_texts"):
+        yield
 
 
 @pytest.fixture
