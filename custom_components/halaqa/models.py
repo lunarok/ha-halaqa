@@ -18,7 +18,9 @@ Stored layout (``.storage/halaqa``)::
           "review": {
             "items": {"quran:surah:67": {...ReviewItem...}},
             "log": [{"item": "quran:surah:67", "date": "...", "grade": "good"}]
-          }
+          },
+          "quiz": [{"date": "...", "scope": "quran:", "questions": 10,
+                    "points": 8.5, "missed": ["quran:surah:67"]}]
         }
       }
     }
@@ -154,6 +156,8 @@ class LearnerData:
     completed_khatms: list[CompletedKhatm] = field(default_factory=list)
     review_items: dict[str, ReviewItem] = field(default_factory=dict)
     review_log: list[dict[str, Any]] = field(default_factory=list)
+    # Finished quizzes, oldest first (see quiz.py)
+    quiz_log: list[dict[str, Any]] = field(default_factory=list)
 
     def as_dict(self) -> dict[str, Any]:
         """Serialize."""
@@ -166,6 +170,7 @@ class LearnerData:
                 "items": {k: v.as_dict() for k, v in self.review_items.items()},
                 "log": list(self.review_log),
             },
+            "quiz": list(self.quiz_log),
         }
 
     @classmethod
@@ -183,4 +188,5 @@ class LearnerData:
                 k: ReviewItem.from_dict(v) for k, v in review.get("items", {}).items()
             },
             review_log=list(review.get("log", [])),
+            quiz_log=list(data.get("quiz", [])),
         )

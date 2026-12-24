@@ -20,6 +20,7 @@ FILES = (
     "fiqh-i18n.ts",
     "recorder-i18n.ts",
     "validation-i18n.ts",
+    "quiz-i18n.ts",
 )
 
 

@@ -19,7 +19,8 @@ kecepatannya.
 - [11. Contoh otomasi](#11-contoh-otomasi)
 - [12. Bertanya kepada Assist](#12-bertanya-kepada-assist)
 - [13. Pengesahan konten oleh guru](#13-pengesahan-konten-oleh-guru)
-- [14. Pertanyaan umum](#14-pertanyaan-umum)
+- [14. Kuis: menguji yang sudah dipelajari](#14-kuis-menguji-yang-sudah-dipelajari)
+- [15. Pertanyaan umum](#15-pertanyaan-umum)
 
 ---
 
@@ -235,6 +236,7 @@ translation: indonesian_affairs        # terjemahan di bawah bagian
 media_player: media_player.ruang_tamu  # speaker untuk « Dengarkan »
 header: full               # full, title (tanpa nama), progress atau none
 recording: true                  # tombol « Rekam » (bawaan: ya)
+quiz: true                       # tombol « Kuis » (bawaan: ya)
 ```
 
 ### Merekam bacaan
@@ -467,6 +469,7 @@ hide_text: true           # murajaah tanpa melihat
 display: both                 # both (Arab + terjemahan), arabic atau translation
 header: full               # full, title (tanpa nama), progress atau none
 recording: true                  # rekam, unduh, bagikan (bawaan: ya)
+quiz: true                       # tombol « Kuis » (bawaan: ya)
 ```
 
 « Teks yang ditampilkan » (`display`) memilih **Arab dan terjemahan**, **hanya
@@ -566,6 +569,7 @@ hide_text: true          # mengulang dari hafalan
 display: both                 # both (Arab + terjemahan), arabic atau translation
 header: full               # full, title (tanpa nama), progress atau none
 recording: true                  # rekam, unduh, bagikan (bawaan: ya)
+quiz: true                       # tombol « Kuis » (bawaan: ya)
 ```
 
 « Teks yang ditampilkan » (`display`) memilih **Arab dan terjemahan**, **hanya
@@ -831,7 +835,34 @@ data:
   yang dicatat di tempat Anda. Data ini dapat ditambahkan ke Halaqa agar
   bermanfaat bagi semua orang.
 
-## 14. Pertanyaan umum
+## 14. Kuis: menguji yang sudah dipelajari
+
+Kartu **Hifz**, **Hadith** dan **Fiqh** memiliki tombol **🎯 Kuis**. Kuis
+memberi 5, 10 atau 20 pertanyaan tentang apa yang **sudah dipelajari**, lebih
+sering tentang yang masih lemah (lupa, ragu-ragu).
+
+| Modul | Pertanyaan |
+|---|---|
+| Hifz | ayat berikutnya, kata yang hilang, nama surah dari sebuah ayat |
+| Hadith | kelanjutan hadits, judul hadits yang dibaca dalam bahasa Arab |
+| Fiqh | menyebutkan di luar kepala isi sebuah daftar (« fardhu wudhu ada enam »), menyebutkan jumlahnya, atau membacakan pasal yang tidak memiliki daftar |
+
+- Pertanyaan pilihan ganda dikoreksi oleh kartu. Untuk daftar atau teks yang
+  dibacakan, Anda sendiri yang menilai setelah jawaban ditampilkan.
+- Pertanyaan diambil dari teksnya sendiri, tanpa AI. Daftar fikih hanya
+  ditanyakan jika jumlah isinya sama dengan jumlah yang disebut dalam teks.
+- **Kuis tidak mengubah jadwal murajaah**: mengenali jawaban lebih mudah
+  daripada melafalkan. Di akhir, **Murajaah hari ini** menambahkan yang belum
+  dikuasai ke program hari ini.
+- Teks fikih yang masih **draf** ditandai pada setiap pertanyaan dan pada
+  hasil: jika ragu, tanyakan kepada guru sebelum menghafal jawabannya.
+- Kuis yang dihentikan sebelum selesai tidak disimpan. Kartu menampilkan hasil
+  kuis terakhir yang selesai.
+
+Untuk menyembunyikan tombol: hapus centang **Kuis** di opsi kartu, atau dalam
+YAML `quiz: false`.
+
+## 15. Pertanyaan umum
 
 **Kartu menampilkan « Anda belum menjadi pembaca Halaqa ».**
 Tambahkan perangkat modul tersebut untuk pengguna ini (§ 2), atau pilih

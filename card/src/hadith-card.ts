@@ -14,6 +14,8 @@ import { customElement, property, state } from "lit/decorators.js";
 
 import { hdt, type HadithKey } from "./hadith-i18n";
 import { checkHeader, headerField, headerMode } from "./header";
+import "./quiz";
+import { qt } from "./quiz-i18n";
 import "./recorder";
 import { rt } from "./recorder-i18n";
 import type { HomeAssistant } from "./types";
@@ -118,6 +120,8 @@ export interface HadithCardConfig {
   show_name?: boolean;
   /** Record, download and share (default true). */
   recording?: boolean;
+  /** Quiz on what is already learned (default true). */
+  quiz?: boolean;
 }
 
 /** @font-face must live in the document: fonts declared in a shadow root are ignored. */
@@ -140,6 +144,8 @@ export class HalaqaHadithCard extends LitElement {
   @state() private _hidden = true;
   @state() private _error?: HadithKey;
   @state() private _busy = false;
+  /** A quiz is open: the texts of the card are hidden, they could hold the answers. */
+  @state() private _quizOpen = false;
 
   private _stamp?: string;
   private _poll?: number;
@@ -360,13 +366,15 @@ export class HalaqaHadithCard extends LitElement {
               </div>`
             : html`<div class="sub">${this._t("no_learner")}</div>`}
         </div>`}
-        ${learner
-          ? learner.done_today
-            ? this._renderDone(learner)
-            : this._renderToday(learner)
-          : nothing}
-        ${this._renderBrowse()} ${this._renderHadith()} ${this._renderRecorder()}
-        ${this._renderFooter()}
+        ${this._quizOpen
+          ? nothing
+          : html`${learner
+              ? learner.done_today
+                ? this._renderDone(learner)
+                : this._renderToday(learner)
+              : nothing}
+            ${this._renderBrowse()} ${this._renderHadith()} ${this._renderRecorder()}`}
+        ${this._renderQuiz()} ${this._renderFooter()}
       </ha-card>
     `;
   }
@@ -591,6 +599,23 @@ export class HalaqaHadithCard extends LitElement {
     return `${this._t("number", { n })}${title ? ` · ${title}` : ""}`;
   };
 
+  /** Test what is already learned: the same quiz in the three cards. */
+  private _renderQuiz() {
+    const learner = this._status?.learner;
+    if (this._config?.quiz === false || !learner) return nothing;
+    return html`<div class="quiz">
+      <halaqa-quiz
+        .hass=${this.hass}
+        .module=${"hadith"}
+        .subentryId=${this._config?.learner}
+        .language=${this._config?.display === "arabic" ? "ar" : this._config?.language}
+        .fontSize=${Number(this._config?.font_size) || DEFAULT_FONT_SIZE}
+        .itemName=${this._itemName}
+        @quiz-open=${(ev: CustomEvent<boolean>) => (this._quizOpen = ev.detail)}
+      ></halaqa-quiz>
+    </div>`;
+  }
+
   private _renderFooter() {
     const data = this._text;
     return html`
@@ -791,6 +816,9 @@ export class HalaqaHadithCard extends LitElement {
     details {
       padding: 4px 0;
     }
+    .quiz {
+      padding: 8px 16px;
+    }
     .footer {
       padding: 4px 16px 8px;
     }
@@ -884,12 +912,14 @@ export class HalaqaHadithCardEditor extends LitElement {
       },
       { name: "hide_text", selector: { boolean: {} } },
       { name: "recording", selector: { boolean: {} } },
+      { name: "quiz", selector: { boolean: {} } },
       headerField((h) => hdt(lang, `header_${h}` as HadithKey)),
     ];
   }
 
   private _label = (field: { name: string }): string => {
     if (field.name === "recording") return rt(this.hass?.language, "rec_option");
+    if (field.name === "quiz") return qt(this.hass?.language, "quiz_option");
     const key = (field.name === "hide_text" ? "hide_text_default" : field.name) as HadithKey;
     return hdt(this.hass?.language, key);
   };
@@ -914,6 +944,7 @@ export class HalaqaHadithCardEditor extends LitElement {
         hide_text: true,
         display: "both",
         recording: true,
+        quiz: true,
         header: headerMode(this._config),
         ...this._config,
       }}

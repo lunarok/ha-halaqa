@@ -13,6 +13,8 @@ import { arabicNumber, t } from "./i18n";
 import { ht, type HifzKey } from "./hifz-i18n";
 import "./validation";
 import { checkHeader, headerField, headerMode } from "./header";
+import "./quiz";
+import { qt } from "./quiz-i18n";
 import "./recorder";
 import { rt } from "./recorder-i18n";
 import type {
@@ -93,6 +95,8 @@ export interface HifzCardConfig {
   show_name?: boolean;
   /** Record the recitation under the passage (default true). */
   recording?: boolean;
+  /** Quiz on what is already learned (default true). */
+  quiz?: boolean;
   /** Test: also share the file as the browser recorded it (webm on Android). */
   share_original?: boolean;
 }
@@ -117,6 +121,8 @@ export class HalaqaHifzCard extends LitElement {
   @state() private _hidden = true;
   @state() private _error?: HifzKey;
   @state() private _busy = false;
+  /** A quiz is open: the texts of the card are hidden, they could hold the answers. */
+  @state() private _quizOpen = false;
   @state() private _playing?: string;
   /** Passage played in the browser, and the verse being played. */
   @state() private _local?: { key: string; index: number; total: number };
@@ -511,10 +517,12 @@ export class HalaqaHifzCard extends LitElement {
               : nothing}
           </div>
         </div>`}
-        ${learner.done_today ? this._renderDone(learner) : this._renderToday(learner)}
-        ${this._renderBrowse(learner)}
-        ${this._browse ? this._renderPage(this._browse) : this._renderPassage()}
-        ${this._renderFooter()}
+        ${this._quizOpen
+          ? nothing
+          : html`${learner.done_today ? this._renderDone(learner) : this._renderToday(learner)}
+            ${this._renderBrowse(learner)}
+            ${this._browse ? this._renderPage(this._browse) : this._renderPassage()}`}
+        ${this._renderQuiz()} ${this._renderFooter()}
       </ha-card>
     `;
   }
@@ -824,6 +832,25 @@ export class HalaqaHifzCard extends LitElement {
     `;
   }
 
+  private _quizItemName = (key: string): string | undefined =>
+    this._passageLabel(key) || undefined;
+
+  /** Test what is already learned: the same quiz in the three cards. */
+  private _renderQuiz() {
+    const learner = this._status?.learner;
+    if (this._config?.quiz === false || !learner) return nothing;
+    return html`<div class="quiz">
+      <halaqa-quiz
+        .hass=${this.hass}
+        .module=${"hifz"}
+        .subentryId=${this._config?.learner}
+        .fontSize=${Number(this._config?.font_size) || DEFAULT_FONT_SIZE}
+        .itemName=${this._quizItemName}
+        @quiz-open=${(ev: CustomEvent<boolean>) => (this._quizOpen = ev.detail)}
+      ></halaqa-quiz>
+    </div>`;
+  }
+
   private _renderFooter() {
     return html`
       <details class="footer">
@@ -1087,6 +1114,9 @@ export class HalaqaHifzCard extends LitElement {
       font-size: 0.9em;
       padding: 4px 0;
     }
+    .quiz {
+      padding: 8px 16px;
+    }
     .footer p {
       margin: 4px 0;
       font-size: 0.8em;
@@ -1165,6 +1195,7 @@ export class HalaqaHifzCardEditor extends LitElement {
       { name: "font_size", selector: { number: { min: 16, max: 64, mode: "box" } } },
       { name: "hide_text", selector: { boolean: {} } },
       { name: "recording", selector: { boolean: {} } },
+      { name: "quiz", selector: { boolean: {} } },
       headerField((h) => ht(this.hass?.language, `header_${h}` as HifzKey)),
     ];
   }
@@ -1172,6 +1203,7 @@ export class HalaqaHifzCardEditor extends LitElement {
   private _label = (field: { name: string }): string => {
     if (field.name === "translation") return t(this.hass?.language, "translation");
     if (field.name === "recording") return rt(this.hass?.language, "rec_option");
+    if (field.name === "quiz") return qt(this.hass?.language, "quiz_option");
     const key = (field.name === "hide_text" ? "hide_text_default" : field.name) as HifzKey;
     return ht(this.hass?.language, key);
   };
@@ -1195,6 +1227,7 @@ export class HalaqaHifzCardEditor extends LitElement {
       .data=${{
         hide_text: true,
         recording: true,
+        quiz: true,
         header: headerMode(this._config),
         ...this._config,
       }}
