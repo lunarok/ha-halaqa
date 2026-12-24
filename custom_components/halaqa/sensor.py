@@ -49,6 +49,10 @@ def _portion_attrs(learner: LearnerStatus) -> dict[str, Any]:
     return {
         "from_page": k.portion_from_page,
         "to_page": k.portion_to_page,
+        "from_unit": k.portion_from_unit,
+        "to_unit": k.portion_to_unit,
+        "from_verse": k.portion_from_verse,
+        "to_verse": k.portion_to_verse,
         "units": k.portion_units,
         "unit": k.unit,
         "remaining_pages": k.portion_remaining_pages,

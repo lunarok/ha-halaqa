@@ -100,6 +100,12 @@ async def test_ws_page_for_current_user(
     full = (await BundledMadaniSource().async_get_page(2))[0].text_uthmani
     assert "".join(t for t, _ in first["segments"]) == full[len(basmala) + 1 :]
 
+    # Hizb 2 starts on page 11, at 2:75
+    assert result["hizb_starts"] == {}
+    await client.send_json_auto_id({"type": "halaqa/page", "page": 11})
+    result = (await client.receive_json())["result"]
+    assert result["hizb_starts"] == {"2:75": 2}
+
     # The theme can be overridden by the card
     await client.send_json_auto_id(
         {"type": "halaqa/page", "page": 3, "theme": "indonesia"}
