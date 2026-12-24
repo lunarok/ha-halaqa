@@ -10,6 +10,17 @@
       "single_instance_allowed": "Halaqa est déjà configuré. Ajoutez les équipements depuis sa page."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Validation des contenus",
+        "description": "Les administrateurs peuvent toujours valider les contenus (textes, traductions, tafsir, couleurs du tajwid). Ajoutez ici les autres personnes autorisées, par exemple l'enseignant.",
+        "data": {
+          "validators": "Personnes autorisées à valider"
+        }
+      }
+    }
+  },
   "config_subentries": {
     "learner": {
       "initiate_flow": {
@@ -413,6 +424,21 @@
         "historique": "Passages historiques (esclavage)",
         "sensible": "Passages sensibles (à voir avec un enseignant)"
       }
+    },
+    "validation_status": {
+      "options": {
+        "draft": "Brouillon ou à corriger",
+        "reviewed": "Relu",
+        "validated": "Validé par un enseignant"
+      }
+    },
+    "validation_language": {
+      "options": {
+        "ar": "Arabe",
+        "fr": "Français",
+        "en": "Anglais",
+        "id": "Indonésien"
+      }
     }
   },
   "entity": {
@@ -641,6 +667,36 @@
           "description": "Enceinte à arrêter. Vide : toutes les boucles Halaqa."
         }
       }
+    },
+    "validate": {
+      "name": "Valider des contenus",
+      "description": "Enregistre le statut de textes, de traductions ou de couleurs du tajwid, un par un ou par ensemble.",
+      "fields": {
+        "items": {
+          "name": "Contenus",
+          "description": "Un contenu ou un ensemble : fiqh:safina, fiqh:safina.tahara, fiqh:safina.aqida.01, hadith:nawawi40:1-10, tafsir:jalalayn:112, tajweed:nuraniyah:1-10."
+        },
+        "languages": {
+          "name": "Langues",
+          "description": "Langues vérifiées. Pour les couleurs du tajwid : arabe."
+        },
+        "status": {
+          "name": "Statut",
+          "description": "Brouillon, relu ou validé."
+        },
+        "by": {
+          "name": "Vérifié par",
+          "description": "Nom de la personne qui a vérifié. Par défaut, l'utilisateur qui lance l'action."
+        },
+        "note": {
+          "name": "Remarque",
+          "description": "Ce qui est à corriger, par exemple."
+        }
+      }
+    },
+    "validation_report": {
+      "name": "Rapport de validation",
+      "description": "Renvoie l'avancement de chaque ensemble et les validations enregistrées ici."
     }
   },
   "exceptions": {
@@ -685,6 +741,9 @@
     },
     "fiqh_book_unavailable": {
       "message": "Le livre de fiqh de cet équipement n'a pas pu être lu."
+    },
+    "validator_name_missing": {
+      "message": "Indiquez le nom de la personne qui a vérifié."
     }
   }
 }

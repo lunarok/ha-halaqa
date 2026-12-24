@@ -6,13 +6,26 @@ from typing import TYPE_CHECKING, Any
 
 import voluptuous as vol
 from homeassistant.config_entries import ConfigEntryState
-from homeassistant.core import HomeAssistant, ServiceCall, callback
-from homeassistant.exceptions import ServiceValidationError
+from homeassistant.core import (
+    HomeAssistant,
+    ServiceCall,
+    ServiceResponse,
+    SupportsResponse,
+    callback,
+)
+from homeassistant.exceptions import ServiceValidationError, Unauthorized
 from homeassistant.helpers import config_validation as cv
 from homeassistant.helpers import device_registry as dr
 
 from .audio import MODES, RECITERS, async_stop
 from .const import (
+    ATTR_BY,
+    ATTR_ITEMS,
+    ATTR_LANGUAGES,
+    ATTR_NOTE,
+    ATTR_STATUS,
+    SERVICE_VALIDATE,
+    SERVICE_VALIDATION_REPORT,
     ATTR_DEVICE_ID,
     CONF_MEDIA_PLAYER,
     CONF_PLAY_MODE,
@@ -41,6 +54,7 @@ from .fiqh import PREFIX as FIQH_PREFIX
 from .hadith import key_collection
 from .hadith import PREFIX as HADITH_PREFIX
 from .review import GRADES
+from .validation import DATA_VALIDATION, LANGUAGES, SETTABLE
 
 if TYPE_CHECKING:
     from .coordinator import HalaqaCoordinator
@@ -102,6 +116,19 @@ PLAY_SCHEMA = vol.Schema(
 )
 STOP_SCHEMA = vol.Schema(
     {vol.Optional(CONF_MEDIA_PLAYER): cv.entity_domain("media_player")}
+)
+VALIDATE_SCHEMA = vol.Schema(
+    {
+        vol.Required(ATTR_ITEMS): vol.All(
+            cv.ensure_list, vol.Length(min=1), [cv.string]
+        ),
+        vol.Required(ATTR_LANGUAGES): vol.All(
+            cv.ensure_list, vol.Length(min=1), [vol.In(LANGUAGES)]
+        ),
+        vol.Required(ATTR_STATUS): vol.In(SETTABLE),
+        vol.Optional(ATTR_BY): cv.string,
+        vol.Optional(ATTR_NOTE): cv.string,
+    }
 )
 REMOVE_REVIEW_SCHEMA = vol.Schema(
     {**LEARNER_SCHEMA, vol.Required(ATTR_ITEM): cv.string}
@@ -318,6 +345,66 @@ def async_setup_services(hass: HomeAssistant) -> None:
                 "media_player", "media_stop", {"entity_id": player}, blocking=True
             )
 
+    async def _validate(call: ServiceCall) -> ServiceResponse:
+        registry = hass.data[DATA_VALIDATION]
+        name = None
+        # Without a user, an automation: only administrators write those
+        if call.context.user_id:
+            user = await hass.auth.async_get_user(call.context.user_id)
+            if not registry.can_validate(user):
+                raise Unauthorized(context=call.context)
+            name = user.name or user.id
+        by = call.data.get(ATTR_BY, "").strip() or name
+        if not by:
+            raise ServiceValidationError(
+                translation_domain=DOMAIN, translation_key="validator_name_missing"
+            )
+        # Every item is read before anything is recorded
+        keys: dict[str, list[str]] = {}
+        for language in call.data[ATTR_LANGUAGES]:
+            keys[language] = []
+            for item in call.data[ATTR_ITEMS]:
+                try:
+                    found = await registry.async_expand(item, language)
+                except ValueError as err:
+                    raise ServiceValidationError(
+                        translation_domain=DOMAIN,
+                        translation_key="unknown_item",
+                        translation_placeholders={"item": item},
+                    ) from err
+                keys[language] += found
+        return {
+            "recorded": {
+                language: await registry.async_set(
+                    dict.fromkeys(found),
+                    language,
+                    call.data[ATTR_STATUS],
+                    by,
+                    call.data.get(ATTR_NOTE),
+                    name,
+                )
+                for language, found in keys.items()
+            }
+        }
+
+    async def _validation_report(call: ServiceCall) -> ServiceResponse:
+        registry = hass.data[DATA_VALIDATION]
+        return {"summary": await registry.async_summary(), **registry.export()}
+
+    hass.services.async_register(
+        DOMAIN,
+        SERVICE_VALIDATE,
+        _validate,
+        schema=VALIDATE_SCHEMA,
+        supports_response=SupportsResponse.OPTIONAL,
+    )
+    hass.services.async_register(
+        DOMAIN,
+        SERVICE_VALIDATION_REPORT,
+        _validation_report,
+        schema=vol.Schema({}),
+        supports_response=SupportsResponse.ONLY,
+    )
     hass.services.async_register(DOMAIN, SERVICE_PLAY, _play, schema=PLAY_SCHEMA)
     hass.services.async_register(DOMAIN, SERVICE_STOP, _stop, schema=STOP_SCHEMA)
     hass.services.async_register(

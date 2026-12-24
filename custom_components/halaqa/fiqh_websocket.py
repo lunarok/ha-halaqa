@@ -18,6 +18,7 @@ from .fiqh_coordinator import FiqhCoordinator, FiqhLearner
 from .fiqh_library import DEFAULT_LANGUAGE, LANGUAGES, FiqhBook, localized
 from .recording import DATA_RECORDINGS
 from .review import GRADES
+from .validation import async_get_validation
 
 
 @callback
@@ -186,12 +187,20 @@ async def ws_fiqh_unit(
     language = msg.get("language") or learner.language
     kitab = book.kitab(unit.kitab)
     provenance = kitab.provenance if kitab else {}
+    payload = unit.as_dict(language)
+    # The states recorded since, and for the current text
+    if state := await async_get_validation(hass, unit_key(uid), "ar"):
+        payload["validation_ar"] = state.status
+    if language != "ar" and (
+        state := await async_get_validation(hass, unit_key(uid), language)
+    ):
+        payload["validation"] = state.status
     connection.send_result(
         msg["id"],
         {
             "key": unit_key(uid),
             "language": language,
-            "unit": unit.as_dict(language),
+            "unit": payload,
             "kitab": {
                 "id": unit.kitab,
                 "title": localized(kitab.title, language) if kitab else None,

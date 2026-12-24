@@ -34,6 +34,8 @@ from .reminder import PrayerReminder, async_setup_reminders
 from .services import async_setup_services
 from .source import BundledMadaniSource, QuranDataSource
 from .store import HalaqaStore
+from .validation import async_setup_validation
+from .validation_websocket import async_setup_validation_websocket
 from .websocket import async_setup_websocket
 
 PLATFORMS: list[Platform] = [
@@ -72,6 +74,8 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
     async_setup_hadith_websocket(hass)
     async_setup_fiqh_websocket(hass)
     async_setup_recordings(hass)
+    await async_setup_validation(hass)
+    async_setup_validation_websocket(hass)
     await async_register_frontend(hass)
     return True
 

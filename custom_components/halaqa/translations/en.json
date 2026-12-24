@@ -10,6 +10,17 @@
       "single_instance_allowed": "Halaqa is already set up. Add devices from its page."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Validation of the contents",
+        "description": "Administrators can always validate the contents (texts, translations, tafsir, tajweed colours). Add here the other people allowed to, for example the teacher.",
+        "data": {
+          "validators": "People allowed to validate"
+        }
+      }
+    }
+  },
   "config_subentries": {
     "learner": {
       "initiate_flow": {
@@ -413,6 +424,21 @@
         "historique": "Historical passages (slavery)",
         "sensible": "Sensitive passages (to see with a teacher)"
       }
+    },
+    "validation_status": {
+      "options": {
+        "draft": "Draft or to be corrected",
+        "reviewed": "Reviewed",
+        "validated": "Validated by a teacher"
+      }
+    },
+    "validation_language": {
+      "options": {
+        "ar": "Arabic",
+        "fr": "French",
+        "en": "English",
+        "id": "Indonesian"
+      }
     }
   },
   "entity": {
@@ -641,6 +667,36 @@
           "description": "Speaker to stop. Empty: every Halaqa loop."
         }
       }
+    },
+    "validate": {
+      "name": "Validate contents",
+      "description": "Records the status of texts, translations or tajweed colours, one by one or a whole set at once.",
+      "fields": {
+        "items": {
+          "name": "Contents",
+          "description": "A content or a set: fiqh:safina, fiqh:safina.tahara, fiqh:safina.aqida.01, hadith:nawawi40:1-10, tafsir:jalalayn:112, tajweed:nuraniyah:1-10."
+        },
+        "languages": {
+          "name": "Languages",
+          "description": "Languages checked. For the tajweed colours: Arabic."
+        },
+        "status": {
+          "name": "Status",
+          "description": "Draft, reviewed or validated."
+        },
+        "by": {
+          "name": "Checked by",
+          "description": "Name of the person who checked. By default, the user who runs the action."
+        },
+        "note": {
+          "name": "Remark",
+          "description": "What has to be corrected, for example."
+        }
+      }
+    },
+    "validation_report": {
+      "name": "Validation report",
+      "description": "Returns the progress of each set and the validations recorded here."
     }
   },
   "exceptions": {
@@ -685,6 +741,9 @@
     },
     "fiqh_book_unavailable": {
       "message": "The fiqh book of this device could not be read."
+    },
+    "validator_name_missing": {
+      "message": "Give the name of the person who checked."
     }
   }
 }

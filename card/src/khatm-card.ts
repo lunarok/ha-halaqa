@@ -13,6 +13,7 @@ import { customElement, property, state } from "lit/decorators.js";
 import "./editor";
 import "./recorder";
 import { arabicNumber, language, t, type Key } from "./i18n";
+import "./validation";
 import { checkHeader, headerMode } from "./header";
 import type {
   HalaqaCardConfig,
@@ -266,7 +267,13 @@ export class HalaqaKhatmCard extends LitElement {
           ${this._renderVerses(data)}
         </div>
         ${this._renderNav(data)} ${this._renderActions(data)} ${this._renderRecorder(data)}
-        ${this._renderLegend(data)} ${this._renderFooter(data)}
+        ${this._renderLegend(data)}
+        <halaqa-validation
+          class="validation"
+          .hass=${this.hass}
+          .items=${[{ key: `tajweed:${data.theme.id}:${data.page}`, language: "ar" }]}
+        ></halaqa-validation>
+        ${this._renderFooter(data)}
       </ha-card>
     `;
   }
@@ -665,6 +672,9 @@ export class HalaqaKhatmCard extends LitElement {
     }
     .message {
       padding: 16px;
+    }
+    .validation {
+      padding: 0 16px;
     }
     .top {
       padding: 12px 16px 0;

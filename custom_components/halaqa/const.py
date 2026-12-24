@@ -96,6 +96,9 @@ DEFAULT_MAX_INTERVAL: Final = 30
 # Entry options
 CONF_DEFAULT_TAJWEED_THEME: Final = "default_tajweed_theme"
 
+# People allowed to validate the contents, besides the administrators
+CONF_VALIDATORS: Final = "validators"
+
 # Khatm units
 UNIT_PAGE: Final = "page"
 UNIT_JUZ: Final = "juz"
@@ -118,6 +121,8 @@ SERVICE_MARK_MEMORIZED: Final = "mark_memorized"
 SERVICE_REMOVE_REVIEW: Final = "remove_review"
 SERVICE_PLAY: Final = "play"
 SERVICE_STOP: Final = "stop"
+SERVICE_VALIDATE: Final = "validate"
+SERVICE_VALIDATION_REPORT: Final = "validation_report"
 ATTR_DEVICE_ID: Final = "device_id"
 ATTR_ITEM: Final = "item"
 ATTR_GRADE: Final = "grade"
@@ -126,6 +131,11 @@ ATTR_HADITHS: Final = "hadiths"
 ATTR_FIQH_UNITS: Final = "fiqh_units"
 ATTR_PAGES: Final = "pages"
 ATTR_TO_PAGE: Final = "to_page"
+ATTR_ITEMS: Final = "items"
+ATTR_LANGUAGES: Final = "languages"
+ATTR_STATUS: Final = "status"
+ATTR_BY: Final = "by"
+ATTR_NOTE: Final = "note"
 
 # Storage
 STORAGE_KEY: Final = DOMAIN

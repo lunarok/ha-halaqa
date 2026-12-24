@@ -393,6 +393,23 @@ the built-in agent (with the sentences of
   facts behind them are in the response's `speech_slots`.
 - Read-only for the progress: nothing is graded through Assist.
 
+## Validation of the contents
+
+`validation.py` keeps who checked each content, in each language: `draft`,
+`reviewed`, `validated` (by a named teacher) or `source` (as published). It is
+common to the fiqh units, tafsir entries, hadiths and tajweed colours (per page
+and theme); [the guide](docs/en/README.md#13-have-the-contents-validated-by-a-teacher)
+describes the card and the actions.
+
+- A record holds a fingerprint of the text checked. When the text changes, the
+  record no longer applies and the content goes back to its starting state.
+- Records made in Home Assistant are in `.storage/halaqa_validation`. Those
+  shipped to everybody are in `data/validation.json`, in the same format: paste
+  there the `records` returned by `halaqa.validation_report`. Of two records
+  about the current text, the most recent applies.
+- From Python: `await async_get_validation(hass, key, language)` returns
+  `.status`, `.trusted`, `.by`, `.date`, or `None` for an unknown content.
+
 ## Tajweed colours
 
 Colours come from a **theme** (rule → colour, or no colour), chosen per
