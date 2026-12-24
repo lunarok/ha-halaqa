@@ -43,10 +43,19 @@ class MushafLayout(Protocol):
         """Return the total number of pages."""
 
     def unit_start_pages(self, unit: str) -> list[int]:
-        """Return the first page of each unit (``page``, ``juz``...), in order.
+        """Return the page each unit (``page``, ``juz``...) starts on, in order.
 
-        Units must start at the top of a page; units that do not (hizb, rub)
-        are not offered until the layout can express them exactly.
+        A unit may start in the middle of a page, which is then also the last
+        page of the unit before it.
+        """
+
+    def unit_end_pages(self, unit: str) -> list[int]:
+        """Return the page each unit ends on, in order."""
+
+    def unit_verses(self, unit: str) -> list[tuple[str, str]] | None:
+        """Return the first and last verse of each unit (``2:75``, ``2:141``).
+
+        None for units known by their pages only.
         """
 
     def supported_units(self) -> list[str]:

@@ -101,8 +101,9 @@ CONF_VALIDATORS: Final = "validators"
 
 # Khatm units
 UNIT_PAGE: Final = "page"
+UNIT_HIZB: Final = "hizb"
 UNIT_JUZ: Final = "juz"
-UNITS: Final = [UNIT_PAGE, UNIT_JUZ]
+UNITS: Final = [UNIT_PAGE, UNIT_HIZB, UNIT_JUZ]
 
 # Khatm pace
 PACE_DAYS: Final = "days"  # finish in N days from the start date

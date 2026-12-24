@@ -19,6 +19,7 @@ import type {
   HalaqaCardConfig,
   IndexResult,
   HomeAssistant,
+  Khatm,
   PageResult,
   PageVerse,
   Run,
@@ -440,7 +441,7 @@ export class HalaqaKhatmCard extends LitElement {
           : nothing}
         <div class="bi">
           <p class="text" lang="ar" dir="rtl">
-            ${this._renderRuns(verse.segments)}<span class="ayah-end"
+            ${this._renderHizbStart(data, verse)}${this._renderRuns(verse.segments)}<span class="ayah-end"
               >&nbsp;۝${arabicNumber(verse.ayah)}</span
             >
           </p>
@@ -476,7 +477,7 @@ export class HalaqaKhatmCard extends LitElement {
         blocks.push(this._renderSurahStart(verse, chapters.get(verse.surah)?.name_ar));
       }
       line.push(
-        html`<span class="verse">${this._renderRuns(verse.segments)}<span class="ayah-end"
+        html`<span class="verse">${this._renderHizbStart(data, verse)}${this._renderRuns(verse.segments)}<span class="ayah-end"
               >&nbsp;۝${arabicNumber(verse.ayah)}</span
             ></span>
             `,
@@ -536,6 +537,7 @@ export class HalaqaKhatmCard extends LitElement {
     let status;
     if (k.finished) status = this._t("khatm_done");
     else if (k.done_today) status = `✓ ${this._t("portion_done")}`;
+    else if (k.unit === "hizb") status = this._hizbPortion(k);
     else if (k.portion_from_page === k.portion_to_page)
       status = this._t("portion_one", { from: k.portion_from_page ?? "" });
     else
@@ -544,6 +546,8 @@ export class HalaqaKhatmCard extends LitElement {
         to: k.portion_to_page ?? "",
       });
     const read = data.page <= k.position;
+    // The page holds the end of the last hizb read and the start of the next one.
+    const shared = read && !k.done_today && data.page === k.next_page;
     return html`
       <div class="actions">
         <div class="status">
@@ -551,19 +555,50 @@ export class HalaqaKhatmCard extends LitElement {
           <span>${status}</span>
           <span class="pct">${k.progress.toFixed(1)} %</span>
         </div>
-        ${read
-          ? html`<div class="read">✓ ${this._t("already_read")}</div>`
-          : html`<button
+        ${shared
+          ? html`<button
               class="primary"
               ?disabled=${this._busy}
-              @click=${() => this._markRead()}
+              @click=${() => this._go(data.page + 1)}
             >
-              ${data.page > k.position + 1
-                ? this._t("mark_read_to", { page: data.page })
-                : this._t("mark_read")}
-            </button>`}
+              ${this._t("hizb_continue", {
+                hizb: Object.values(data.hizb_starts)[0] ?? "",
+              })}
+            </button>`
+          : read
+            ? html`<div class="read">✓ ${this._t("already_read")}</div>`
+            : html`<button
+                class="primary"
+                ?disabled=${this._busy}
+                @click=${() => this._markRead()}
+              >
+                ${data.page > k.position + 1
+                  ? this._t("mark_read_to", { page: data.page })
+                  : this._t("mark_read")}
+              </button>`}
       </div>
     `;
+  }
+
+  /** Today's portion by hizb, with its exact limits. */
+  private _hizbPortion(k: Khatm): string {
+    const [first, last] = [k.portion_from_unit ?? "", k.portion_to_unit ?? ""];
+    return this._t(k.portion_from_verse ? "portion_hizb" : "portion_hizb_rest", {
+      units: first === last ? first : `${first}–${last}`,
+      start: k.portion_from_verse ?? "",
+      from: k.portion_from_page ?? "",
+      end: k.portion_to_verse ?? "",
+      to: k.portion_to_page ?? "",
+    });
+  }
+
+  /** Where a hizb starts, for the learners who read by hizb. */
+  private _renderHizbStart(data: PageResult, verse: PageVerse) {
+    const hizb = data.hizb_starts[`${verse.surah}:${verse.ayah}`];
+    if (!hizb || data.learner?.khatm?.unit !== "hizb") return nothing;
+    return html`<span class="hizb" lang=${this._lang} dir="auto"
+      >${this._t("hizb")} ${hizb}</span
+    > `;
   }
 
   /** Record the reading of the page, or a free recording (a tafsir), and share. */
@@ -820,6 +855,17 @@ export class HalaqaKhatmCard extends LitElement {
       font-size: 0.9em;
       padding: 6px 0;
       opacity: 0.8;
+    }
+    .hizb {
+      display: inline-block;
+      font-family: var(--ha-font-family-body, sans-serif);
+      font-size: 12px;
+      line-height: 1.6;
+      vertical-align: middle;
+      padding: 0 8px;
+      border: 1px solid currentColor;
+      border-radius: 10px;
+      opacity: 0.75;
     }
     .ayah-end {
       white-space: nowrap;

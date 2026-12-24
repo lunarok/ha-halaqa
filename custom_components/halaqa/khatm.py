@@ -1,8 +1,12 @@
 """Khatm (complete reading) planning. Pure functions, no Home Assistant code.
 
 Progress is always kept in pages (``position`` = last page read). The plan's
-unit (page or juz) only decides how the daily portion is rounded: with juz,
-every portion ends at the end of a juz.
+unit (page, hizb or juz) only decides how the daily portion is rounded: with
+juz, every portion ends at the end of a juz.
+
+A hizb can end in the middle of a page. That page counts as read once the hizb
+is finished, and the next hizb starts on it again: the page to resume at is
+then the last page read, so that no verse is skipped.
 """
 
 from __future__ import annotations
@@ -47,6 +51,12 @@ class KhatmStatus:
     portion_units: int
     portion_from_page: int | None
     portion_to_page: int | None
+    portion_from_unit: int | None  # number of the first hizb, juz... (from 1)
+    portion_to_unit: int | None
+    # Exact limits, for the units that have them (hizb). No first verse when
+    # the portion resumes inside a unit: it starts at the top of the page.
+    portion_from_verse: str | None
+    portion_to_verse: str | None
     portion_remaining_pages: int
     done_today: bool
     next_page: int | None
@@ -70,8 +80,8 @@ class _Units:
     def __init__(self, layout: MushafLayout, unit: str) -> None:
         self.page_count = layout.page_count
         self.starts = layout.unit_start_pages(unit)
-        # Last page of each unit
-        self.ends = [s - 1 for s in self.starts[1:]] + [self.page_count]
+        self.ends = layout.unit_end_pages(unit)
+        self.verses = layout.unit_verses(unit)
 
     @property
     def total(self) -> int:
@@ -86,6 +96,16 @@ class _Units:
         if units_done <= 0:
             return 0
         return self.ends[min(units_done, self.total) - 1]
+
+    def at_unit_start(self, position: int) -> bool:
+        """Return True when exactly a number of whole units has been read."""
+        return position == self.end_page(self.done(position))
+
+    def resume_page(self, position: int) -> int:
+        """Return the page to read next: the last one read if a unit starts on it."""
+        if self.at_unit_start(position):
+            return self.starts[self.done(position)]
+        return position + 1
 
 
 def compute_status(
@@ -108,6 +128,10 @@ def compute_status(
             portion_units=0,
             portion_from_page=None,
             portion_to_page=None,
+            portion_from_unit=None,
+            portion_to_unit=None,
+            portion_from_verse=None,
+            portion_to_verse=None,
             portion_remaining_pages=0,
             done_today=True,
             next_page=None,
@@ -131,7 +155,13 @@ def compute_status(
         portion_units = math.ceil(remaining_units / days_left)
 
     portion_to = units.end_page(done_at_start + portion_units)
-    portion_from = start_of_day + 1
+    portion_from = units.resume_page(start_of_day)
+    to_unit = done_at_start + portion_units
+    from_verse = to_verse = None
+    if units.verses:
+        if units.at_unit_start(start_of_day):
+            from_verse = units.verses[done_at_start][0]
+        to_verse = units.verses[to_unit - 1][1]
     done_today = position >= portion_to
 
     # Where the plan expects the reader to be, at the end of yesterday and of today
@@ -165,9 +195,13 @@ def compute_status(
         portion_units=portion_units,
         portion_from_page=portion_from,
         portion_to_page=portion_to,
+        portion_from_unit=done_at_start + 1,
+        portion_to_unit=to_unit,
+        portion_from_verse=from_verse,
+        portion_to_verse=to_verse,
         portion_remaining_pages=max(0, portion_to - position),
         done_today=done_today,
-        next_page=position + 1,
+        next_page=units.resume_page(position),
         progress=round(100 * position / total_pages, 1),
         target_end=target_end,
         projected_end=_projected_end(plan, progress, units, position, today),

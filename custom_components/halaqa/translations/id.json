@@ -60,7 +60,7 @@
             "pace": "Khatam dalam sejumlah hari, sebelum suatu tanggal (misalnya akhir Ramadan), atau membaca jumlah tetap setiap hari.",
             "days": "Dipakai oleh rencana \"dalam N hari\".",
             "end_date": "Dipakai oleh rencana \"sebelum tanggal\".",
-            "daily_amount": "Dipakai oleh rencana \"jumlah tetap per hari\", dalam halaman atau juz.",
+            "daily_amount": "Dipakai oleh rencana \"jumlah tetap per hari\", dalam halaman, hizb, atau juz.",
             "tajweed_theme": "Skema warna hukum tajwid di kartu.",
             "ustadh_phone": "Opsional, dalam format internasional (+62 8 …). Hanya dipakai untuk tautan « Buka WhatsApp » di kartu, jika ponsel tidak bisa membagikan berkas; Home Assistant tidak mengirim apa pun.",
             "recording_retention": "Rekaman yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik. Berlaku untuk semua rekaman pengguna ini: jika modulnya memberi nilai berbeda, yang terlama yang berlaku.",
@@ -88,7 +88,7 @@
             "pace": "Khatam dalam sejumlah hari, sebelum suatu tanggal (misalnya akhir Ramadan), atau membaca jumlah tetap setiap hari.",
             "days": "Dipakai oleh rencana \"dalam N hari\".",
             "end_date": "Dipakai oleh rencana \"sebelum tanggal\".",
-            "daily_amount": "Dipakai oleh rencana \"jumlah tetap per hari\", dalam halaman atau juz.",
+            "daily_amount": "Dipakai oleh rencana \"jumlah tetap per hari\", dalam halaman, hizb, atau juz.",
             "tajweed_theme": "Skema warna hukum tajwid di kartu.",
             "ustadh_phone": "Opsional, dalam format internasional (+62 8 …). Hanya dipakai untuk tautan « Buka WhatsApp » di kartu, jika ponsel tidak bisa membagikan berkas; Home Assistant tidak mengirim apa pun.",
             "recording_retention": "Rekaman yang lebih lama dihapus setiap malam. 0: simpan semuanya. Rekaman tetap di Home Assistant, tanpa tautan publik. Berlaku untuk semua rekaman pengguna ini: jika modulnya memberi nilai berbeda, yang terlama yang berlaku.",
@@ -345,6 +345,7 @@
     "unit": {
       "options": {
         "page": "Halaman",
+        "hizb": "Hizb",
         "juz": "Juz"
       }
     },

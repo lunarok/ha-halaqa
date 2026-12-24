@@ -11,7 +11,7 @@ from homeassistant.core import HomeAssistant, callback
 from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers import entity_registry as er
 
-from .const import DOMAIN, UNIT_JUZ
+from .const import DOMAIN, UNIT_HIZB, UNIT_JUZ
 from .coordinator import HalaqaCoordinator, LearnerStatus
 from .source import Verse
 from .tajweed import BUILTIN_THEMES, get_theme, segments
@@ -63,6 +63,11 @@ def _learner_info(
                 "next_page": khatm.next_page,
                 "portion_from_page": khatm.portion_from_page,
                 "portion_to_page": khatm.portion_to_page,
+                "unit": khatm.unit,
+                "portion_from_unit": khatm.portion_from_unit,
+                "portion_to_unit": khatm.portion_to_unit,
+                "portion_from_verse": khatm.portion_from_verse,
+                "portion_to_verse": khatm.portion_to_verse,
                 "done_today": khatm.done_today,
                 "progress": khatm.progress,
                 "finished": khatm.finished.isoformat() if khatm.finished else None,
@@ -245,6 +250,15 @@ async def ws_page(
         )
         entry["reviewed"] = state is not None and state.status != VALIDATION_DRAFT
 
+    keys = {v.key for v in verses}
+    hizb_starts = {
+        first: number
+        for number, (first, _) in enumerate(
+            source.layout.unit_verses(UNIT_HIZB) or [], 1
+        )
+        if first in keys
+    }
+
     connection.send_result(
         msg["id"],
         {
@@ -253,6 +267,8 @@ async def ws_page(
             "page": page,
             "page_count": page_count,
             "juz": verses[0].juz,
+            # Hizb that start on this page, by first verse
+            "hizb_starts": hizb_starts,
             "chapters": [
                 {
                     "number": c.number,

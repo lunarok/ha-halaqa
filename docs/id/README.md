@@ -89,16 +89,25 @@ Pesan menyebutkan apa yang belum selesai, misalnya « Bacaan hari ini: halaman
 
 | Pengaturan | Pilihan |
 |---|---|
-| Satuan | **Halaman** (mushaf Madinah, 604 halaman) atau **Juz** (setiap bacaan berakhir di akhir juz) |
+| Satuan | **Halaman** (mushaf Madinah, 604 halaman), **Hizb** (60 dalam Al-Qur'an) atau **Juz** (30); per hizb atau juz, setiap bacaan berakhir di akhir hizb atau juz |
 | Rencana | **Dalam N hari** (mis. 30 hari), **Sebelum tanggal** (mis. akhir Ramadan) atau **Jumlah tetap per hari** |
 | Warna tajwid | tema warna kartu, lihat [§ 6](#6-warna-tajwid) |
 | Nomor WhatsApp, simpan rekaman | lihat [§ 10](#10-merekam-mengunduh-membagikan-semua-kartu) |
+
+**Membaca per hizb.** Hizb tidak selalu dimulai di awal halaman. Karena itu
+kartu menampilkan ayat yang tepat (« hizb 2, dari 2:75 (halaman 11) sampai 2:141
+(halaman 21) ») dan menandai di halaman tempat hizb dimulai. Jika dua hizb
+berbagi satu halaman, halaman itu ditampilkan dua kali: di akhir hizb pertama
+dan di awal hizb berikutnya. Kemajuan, lebih cepat atau tertinggal tetap
+dihitung dalam halaman. Untuk dua hizb per hari, yaitu khatam dalam 30 hari,
+pilih **Jumlah tetap per hari** dan 2; mengganti satuan tidak mengulang bacaan
+Anda dari awal.
 
 ### Entitas
 
 | Entitas | Fungsi |
 |---|---|
-| Bacaan hari ini | halaman yang dibaca hari ini |
+| Bacaan hari ini | halaman yang dibaca hari ini (atribut `from_page`, `to_page`, dan per hizb `from_verse`, `to_verse`) |
 | Bacaan hari ini selesai | `on` jika bacaan hari ini sudah dibaca |
 | Kemajuan khatam | dalam % |
 | Halaman berikutnya | tempat melanjutkan |
@@ -835,9 +844,9 @@ Dalam otomasi, aksi tidak punya pengguna: tambahkan `device_id`.
 Kartu ada di tab **Berdasarkan kartu** pada pemilih kartu. Bersihkan cache
 browser setelah pembaruan.
 
-**Hizb tidak tersedia sebagai satuan.**
-Hizb tidak selalu dimulai di awal halaman; akan tersedia bersama metadata
-mushaf lengkap.
+**Dengan rencana per hizb, « Halaman berikutnya » tetap di halaman yang sudah dibaca.**
+Ini disengaja: hizb berikutnya dimulai di tengah halaman itu. Bacalah mulai
+dari tanda « Hizb », lalu lanjutkan.
 
 **Di mana data saya?**
 Di `.storage/halaqa` Home Assistant, per pengguna: termasuk dalam cadangan

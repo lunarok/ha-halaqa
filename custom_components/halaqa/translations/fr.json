@@ -60,7 +60,7 @@
             "pace": "Finir en un nombre de jours, avant une date (par exemple la fin du Ramadan), ou lire une quantité fixe chaque jour.",
             "days": "Utilisé par le plan « en N jours ».",
             "end_date": "Utilisée par le plan « avant une date ».",
-            "daily_amount": "Utilisé par le plan « quantité fixe par jour », en pages ou en juz.",
+            "daily_amount": "Utilisé par le plan « quantité fixe par jour », en pages, en hizb ou en juz.",
             "tajweed_theme": "Code couleur des règles de tajwid dans la carte.",
             "ustadh_phone": "Facultatif, au format international (+33 6 …). Sert seulement au lien « Ouvrir WhatsApp » de la carte, quand le téléphone ne sait pas partager le fichier ; rien n'est envoyé par Home Assistant.",
             "recording_retention": "Les enregistrements plus anciens sont supprimés chaque nuit. 0 : les garder tous. Ils restent sur Home Assistant, sans lien public. La durée vaut pour tous les enregistrements de cet utilisateur : si ses modules en indiquent plusieurs, la plus longue s'applique.",
@@ -88,7 +88,7 @@
             "pace": "Finir en un nombre de jours, avant une date (par exemple la fin du Ramadan), ou lire une quantité fixe chaque jour.",
             "days": "Utilisé par le plan « en N jours ».",
             "end_date": "Utilisée par le plan « avant une date ».",
-            "daily_amount": "Utilisé par le plan « quantité fixe par jour », en pages ou en juz.",
+            "daily_amount": "Utilisé par le plan « quantité fixe par jour », en pages, en hizb ou en juz.",
             "tajweed_theme": "Code couleur des règles de tajwid dans la carte.",
             "ustadh_phone": "Facultatif, au format international (+33 6 …). Sert seulement au lien « Ouvrir WhatsApp » de la carte, quand le téléphone ne sait pas partager le fichier ; rien n'est envoyé par Home Assistant.",
             "recording_retention": "Les enregistrements plus anciens sont supprimés chaque nuit. 0 : les garder tous. Ils restent sur Home Assistant, sans lien public. La durée vaut pour tous les enregistrements de cet utilisateur : si ses modules en indiquent plusieurs, la plus longue s'applique.",
@@ -345,6 +345,7 @@
     "unit": {
       "options": {
         "page": "Page",
+        "hizb": "Hizb",
         "juz": "Juz"
       }
     },
