@@ -17,7 +17,8 @@ memorize and review the Quran** at home, everyone at their own pace.
 - [10. Record, download, share (every card)](#10-record-download-share-every-card)
 - [11. Automation examples](#11-automation-examples)
 - [12. Ask Assist](#12-ask-assist)
-- [13. FAQ](#13-faq)
+- [13. Quiz: test what you know](#13-quiz-test-what-you-know)
+- [14. FAQ](#14-faq)
 
 ---
 
@@ -219,6 +220,7 @@ translation: english_saheeh            # translation under the passage
 media_player: media_player.living_room # speaker for « Listen »
 header: full               # full, title (without the name), progress or none
 recording: true                  # « Record » button (default: yes)
+quiz: true                       # « Quiz » button (default: yes)
 ```
 
 ### Recording a recitation
@@ -447,6 +449,7 @@ hide_text: true                # revise from memory
 display: both                 # both (Arabic + translation), arabic or translation
 header: full               # full, title (without the name), progress or none
 recording: true                  # record, download, share (default: yes)
+quiz: true                       # « Quiz » button (default: yes)
 ```
 
 « Text shown » (`display`) chooses **Arabic and translation**, **Arabic only**
@@ -546,6 +549,7 @@ hide_text: true       # revise from memory
 display: both                 # both (Arabic + translation), arabic or translation
 header: full               # full, title (without the name), progress or none
 recording: true                  # record, download, share (default: yes)
+quiz: true                       # « Quiz » button (default: yes)
 ```
 
 « Text shown » (`display`) chooses **Arabic and translation**, **Arabic only**
@@ -742,7 +746,34 @@ several share a name, say the room, or give them an alias.
   asks again. Its number works too ("surah 67").
 - To stop, say "stop the recitation" or pause the speaker.
 
-## 13. FAQ
+## 13. Quiz: test what you know
+
+The **Hifz**, **Hadith** and **Fiqh** cards have a **🎯 Quiz** button. It asks
+5, 10 or 20 questions on what you have **already learned**, more often on your
+weak points (forgotten, hesitant).
+
+| Module | Questions |
+|---|---|
+| Hifz | the next verse, the missing word, the surah of a verse |
+| Hadith | how the hadith goes on, the title of a hadith read in Arabic |
+| Fiqh | name from memory the elements of a list (« the obligations of wudu' are six »), say how many there are, or recite the section when it has no list |
+
+- Multiple-choice questions are corrected by the card. For a list or a text to
+  recite, you say yourself what you had found, once the answer is shown.
+- The questions come from the texts themselves, without AI. A fiqh list is
+  only asked when the number of elements found is the one the text announces.
+- **The quiz does not change the dates of your reviews**: recognizing an
+  answer is easier than reciting. At the end, **Revise them today** adds what
+  you missed to today's work.
+- A **draft** fiqh text is flagged at each question and with the result: if in
+  doubt, ask your teacher before learning the answer.
+- A quiz left before the end is not recorded. The card recalls the result of
+  the last finished quiz.
+
+To hide the button, untick **Quiz** in the card's options, or set `quiz: false`
+in YAML.
+
+## 14. FAQ
 
 **The card says « You are not a Halaqa learner yet ».**
 Add a device of that module for this user (§ 2), or pick a learner in the

@@ -218,6 +218,15 @@ The card lists today's reviews and new passages. A review starts with the
 text hidden and only its first words as a cue; « Show the text » reveals it
 to check. A new passage is shown in full, with « Memorized » and « Hesitant ».
 
+### Quiz (hifz, hadith, fiqh)
+
+The three cards have a « 🎯 Quiz » button: questions on what is already
+learned, the weakest items first (next verse, missing word, how a hadith goes
+on, « name the six obligations of wudu' »…). They are made from the texts by
+fixed rules, without AI (`quiz.py`, `quiz_lists.py`). A quiz never changes the
+review dates; the missed items can be added to today's reviews. Draft fiqh
+texts are flagged at each question. `quiz: false` hides the button.
+
 ## Step 3: hadith (Nawawi, Ibn Rajab, Bulugh al-Maram)
 
 Each hadith device learns **one collection** one hadith at a time, in order,

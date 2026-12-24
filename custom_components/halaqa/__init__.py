@@ -29,6 +29,7 @@ from .hadith_library import async_get_libraries
 from .hadith_websocket import async_setup_hadith_websocket
 from .hifz_coordinator import HifzCoordinator
 from .hifz_websocket import async_setup_hifz_websocket
+from .quiz_websocket import async_setup_quiz_websocket
 from .recording_websocket import async_setup_recordings, recordings, retention_by_user
 from .reminder import PrayerReminder, async_setup_reminders
 from .services import async_setup_services
@@ -71,6 +72,7 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
     async_setup_hifz_websocket(hass)
     async_setup_hadith_websocket(hass)
     async_setup_fiqh_websocket(hass)
+    async_setup_quiz_websocket(hass)
     async_setup_recordings(hass)
     await async_register_frontend(hass)
     return True

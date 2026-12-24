@@ -17,7 +17,8 @@ Halaqa (حلقة, « cercle d'étude ») est une intégration Home Assistant pou
 - [10. Enregistrer, télécharger, partager (toutes les cartes)](#10-enregistrer-télécharger-partager-toutes-les-cartes)
 - [11. Exemples d'automatisations](#11-exemples-dautomatisations)
 - [12. Demander à Assist](#12-demander-à-assist)
-- [13. Questions fréquentes](#13-questions-fréquentes)
+- [13. Quiz : tester ce que l'on sait](#13-quiz--tester-ce-que-lon-sait)
+- [14. Questions fréquentes](#14-questions-fréquentes)
 
 ---
 
@@ -225,6 +226,7 @@ translation: french_rashid       # traduction sous le passage
 media_player: media_player.salon # enceinte pour « Écouter »
 header: full               # full, title (sans le nom), progress ou none
 recording: true                  # bouton « Enregistrer » (par défaut : oui)
+quiz: true                       # bouton « Quiz » (par défaut : oui)
 ```
 
 ### Enregistrer sa récitation
@@ -460,6 +462,7 @@ hide_text: true                # réviser de mémoire
 display: both                 # both (arabe + traduction), arabic ou translation
 header: full               # full, title (sans le nom), progress ou none
 recording: true                  # enregistrer, télécharger, partager (par défaut : oui)
+quiz: true                       # bouton « Quiz » (par défaut : oui)
 ```
 
 « Texte affiché » (`display`) choisit **arabe et traduction**, **arabe seul** ou
@@ -558,6 +561,7 @@ hide_text: true                # réviser de mémoire
 display: both                 # both (arabe + traduction), arabic ou translation
 header: full               # full, title (sans le nom), progress ou none
 recording: true                  # enregistrer, télécharger, partager (par défaut : oui)
+quiz: true                       # bouton « Quiz » (par défaut : oui)
 ```
 
 « Texte affiché » (`display`) choisit **arabe et traduction**, **arabe seul** ou
@@ -762,7 +766,37 @@ donnez-leur un alias.
   Halaqa le redemande. Son numéro marche aussi (« la sourate 67 »).
 - Pour arrêter, dites « arrête la récitation » ou mettez l'enceinte en pause.
 
-## 13. Questions fréquentes
+## 13. Quiz : tester ce que l'on sait
+
+Les cartes **Hifz**, **Hadith** et **Fiqh** ont un bouton **🎯 Quiz**. Il pose
+5, 10 ou 20 questions sur ce que vous avez **déjà appris**, en donnant plus de
+chances à vos points faibles (oubliés, hésitants).
+
+| Module | Questions |
+|---|---|
+| Hifz | le verset suivant, le mot manquant, la sourate d'un verset |
+| Hadith | la suite du hadith, le titre d'un hadith lu en arabe |
+| Fiqh | citer de mémoire les éléments d'une liste (« les obligations du wudû' sont six »), dire combien il y en a, ou réciter le fasl quand il n'a pas de liste |
+
+- Les questions à choix sont corrigées par la carte. Pour une liste ou un
+  texte à réciter, c'est vous qui dites ce que vous aviez trouvé, après avoir
+  affiché la réponse.
+- Les questions sont tirées des textes eux-mêmes, sans IA. Une liste de fiqh
+  n'est posée que si le nombre d'éléments trouvés est celui que le texte
+  annonce.
+- **Le quiz ne change pas les dates de vos révisions** : reconnaître une
+  réponse est plus facile que réciter. À la fin, **Les réviser aujourd'hui**
+  ajoute ce que vous avez manqué au programme du jour.
+- Un texte de fiqh **en brouillon** est signalé à chaque question et au
+  résultat : en cas de doute, demandez à votre enseignant avant de retenir la
+  réponse.
+- Un quiz quitté avant la fin n'est pas enregistré. La carte rappelle le
+  résultat du dernier quiz terminé.
+
+Pour masquer le bouton : décochez **Quiz** dans les options de la carte, ou en
+YAML `quiz: false`.
+
+## 14. Questions fréquentes
 
 **La carte dit « Vous n'êtes pas encore lecteur Halaqa ».**
 Ajoutez un équipement du module voulu pour cet utilisateur (§ 2), ou
