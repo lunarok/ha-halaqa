@@ -226,6 +226,11 @@ def test_hadith_questions() -> None:
 
     (recall,) = hadith_questions("h", 32, texts, titles, "ar", rng)
     assert (recall.shape, recall.prompt, recall.text) == (RECALL, "Ne pas nuire", SHORT)
+    # The Prophet only answers « Yes »: the question is shown with it
+    yes = "عن جابر أن رجلا سأل: أرأيت إذا صليت المكتوبات أأدخل الجنة؟ قال: «نعم»."
+    (asked,) = hadith_questions("h", 7, texts | {7: {"hadeeth_ar": yes}}, titles, "fr", rng)
+    assert asked.kind == "hadith_title" and "المكتوبات" in asked.prompt
+
     assert hadith_questions("h", 99, texts, titles, "fr", rng) == []
 
 

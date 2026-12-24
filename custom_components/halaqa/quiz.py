@@ -418,7 +418,12 @@ def hadith_questions(
                 Question(
                     shape=CHOICE,
                     kind="hadith_title",
-                    prompt=opening(words, PROMPT_WORDS),
+                    # A bare « Yes » says nothing without the question before it
+                    prompt=(
+                        opening(words, PROMPT_WORDS)
+                        if len(words.split()) > 1
+                        else ending(full)
+                    ),
                     prompt_lang="ar",
                     context={"number": number},
                     options=found[0],
