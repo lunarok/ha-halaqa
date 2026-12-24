@@ -19,6 +19,7 @@ import { qt } from "./quiz-i18n";
 import "./recorder";
 import { rt } from "./recorder-i18n";
 import type { HomeAssistant } from "./types";
+import "./validation";
 
 const FONT_FAMILY = "Halaqa Amiri Quran";
 const DEFAULT_FONT_SIZE = 24;
@@ -523,6 +524,13 @@ export class HalaqaHadithCard extends LitElement {
                   </details>`
                 : nothing}
             `}
+        <halaqa-validation
+          .hass=${this.hass}
+          .items=${[
+            ...(showAr ? [{ key: data.key, language: "ar" }] : []),
+            ...(showTr && !notTranslated ? [{ key: data.key, language: data.language }] : []),
+          ]}
+        ></halaqa-validation>
         ${isToday
           ? html`<div class="tools">
                 <button class="link" @click=${() => (this._hidden = !this._hidden)}>

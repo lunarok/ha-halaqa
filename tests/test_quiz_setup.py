@@ -6,6 +6,8 @@ import pytest
 from homeassistant.core import HomeAssistant
 from pytest_homeassistant_custom_component.common import MockConfigEntry
 
+from custom_components.halaqa.validation import DATA_VALIDATION
+
 from .test_fiqh_setup import fiqh_entry  # noqa: F401
 from .test_hadith_setup import _mock_hadeethenc, hadith_entry  # noqa: F401
 
@@ -84,6 +86,16 @@ async def test_fiqh_quiz(
         assert {q["validation"] for q in questions} == {"draft"}
         assert {q["kind"] for q in questions} & {"list", "count"}
 
+    # Checked by a teacher in French: no longer a draft there, still one in Arabic
+    keys = {q["key"] for q in questions}
+    await hass.data[DATA_VALIDATION].async_set(keys, "fr", "validated", "Ustadh")
+    for language, status in (("fr", "validated"), ("ar", "draft")):
+        res = await _call(
+            client, type="halaqa/quiz/start", module="fiqh", count=15, language=language
+        )
+        found = {q["validation"] for q in res["result"]["questions"] if q["key"] in keys}
+        assert found == {status}
+
 
 @pytest.mark.freeze_time("2026-12-01 10:00:00+00:00")
 async def test_hadith_quiz(
@@ -100,6 +112,17 @@ async def test_hadith_quiz(
     questions = res["result"]["questions"]
     assert {q["key"] for q in questions} == {"hadith:nawawi40:1", "hadith:nawawi40:2"}
     assert {q["kind"] for q in questions} == {"hadith_title"}
+    assert {q["validation"] for q in questions} == {"source"}
+
+    # A teacher found something to correct in one of them
+    await hass.data[DATA_VALIDATION].async_set(
+        ["hadith:nawawi40:1"], "ar", "draft", "Ustadh", "typo"
+    )
+    res = await _call(client, type="halaqa/quiz/start", module="hadith")
+    assert {q["key"]: q["validation"] for q in res["result"]["questions"]} == {
+        "hadith:nawawi40:1": "draft",
+        "hadith:nawawi40:2": "source",
+    }
 
 
 async def test_hadith_quiz_without_texts(

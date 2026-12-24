@@ -17,6 +17,7 @@ from homeassistant.config_entries import (
     ConfigFlow,
     ConfigFlowResult,
     ConfigSubentryFlow,
+    OptionsFlow,
     SubentryFlowResult,
 )
 from homeassistant.core import HomeAssistant, callback
@@ -73,6 +74,7 @@ from .const import (
     CONF_TAJWEED_THEME,
     CONF_UNIT,
     CONF_USER_ID,
+    CONF_VALIDATORS,
     DEFAULT_DAILY_AMOUNT,
     DEFAULT_DAYS,
     DEFAULT_MAX_INTERVAL,
@@ -147,6 +149,51 @@ class HalaqaConfigFlow(ConfigFlow, domain=DOMAIN):
         if user_input is not None:
             return self.async_create_entry(title="Halaqa", data={})
         return self.async_show_form(step_id="user")
+
+    @staticmethod
+    @callback
+    def async_get_options_flow(config_entry: ConfigEntry) -> OptionsFlow:
+        """Return the options: who may validate the contents."""
+        return HalaqaOptionsFlow()
+
+
+async def _user_choices(hass: HomeAssistant) -> list[SelectOptionDict]:
+    """Return the people who use Home Assistant."""
+    return [
+        SelectOptionDict(value=user.id, label=user.name or user.id)
+        for user in await hass.auth.async_get_users()
+        if not user.system_generated and user.is_active
+    ]
+
+
+class HalaqaOptionsFlow(OptionsFlow):
+    """Choose the people who may validate the contents."""
+
+    async def async_step_init(
+        self, user_input: dict[str, Any] | None = None
+    ) -> ConfigFlowResult:
+        """Ask for the validators, besides the administrators."""
+        if user_input is not None:
+            return self.async_create_entry(
+                data={**self.config_entry.options, **user_input}
+            )
+        options = await _user_choices(self.hass)
+        known = {option["value"] for option in options}
+        current = [
+            user_id
+            for user_id in self.config_entry.options.get(CONF_VALIDATORS, [])
+            if user_id in known
+        ]
+        return self.async_show_form(
+            step_id="init",
+            data_schema=vol.Schema(
+                {
+                    vol.Optional(CONF_VALIDATORS, default=current): SelectSelector(
+                        SelectSelectorConfig(options=options, multiple=True)
+                    )
+                }
+            ),
+        )
 
 
 def _plan_schema(defaults: dict[str, Any]) -> dict:
@@ -606,12 +653,7 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
 
     async def _all_user_options(self) -> list[SelectOptionDict]:
         """Return every user that can follow a module."""
-        users = await self.hass.auth.async_get_users()
-        return [
-            SelectOptionDict(value=user.id, label=user.name or user.id)
-            for user in users
-            if not user.system_generated and user.is_active
-        ]
+        return await _user_choices(self.hass)
 
     async def _user_options(self, module: str) -> list[SelectOptionDict]:
         """Return the users that do not follow this module yet."""

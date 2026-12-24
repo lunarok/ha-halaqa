@@ -22,7 +22,7 @@ from homeassistant.util.hass_dict import HassKey
 from .const import DOMAIN, MODULE_FIQH, MODULE_HADITH, MODULE_HIFZ
 from .fiqh import PREFIX as FIQH_PREFIX
 from .fiqh import unit_id_of, unit_key
-from .fiqh_library import LANGUAGES, VALIDATION_DRAFT
+from .fiqh_library import LANGUAGES, VALIDATION_DRAFT, VALIDATION_SOURCE
 from .hadith_library import STATE_MISSING, STATE_READY
 from .hifz import PREFIX as QURAN_PREFIX
 from .hifz_coordinator import HifzCoordinator
@@ -40,6 +40,7 @@ from .quiz import (
     make_quiz,
     record_quiz,
 )
+from .validation import async_get_validation
 from .websocket import split_basmala
 
 DATA_QURAN_QUIZ: HassKey[QuranQuiz] = HassKey(f"{DOMAIN}_quran_quiz")
@@ -163,31 +164,61 @@ async def _async_hadith(
         for n in plan.numbers
         if (title := library.index.short_title(n, language))
     }
+    # The hadith itself is always asked in Arabic
+    states = {
+        i.key: await _async_status(target, i.key, "ar", VALIDATION_SOURCE)
+        for i in items
+    }
     return items, lambda item, rng: hadith_questions(
-        item.key, plan.parse(item.key) or 0, texts.hadiths, titles, language, rng
+        item.key,
+        plan.parse(item.key) or 0,
+        texts.hadiths,
+        titles,
+        language,
+        states[item.key],
+        rng,
     )
 
 
-def _fiqh(target: _Target, language: str) -> tuple[Sequence[ReviewItem], Maker]:
+async def _async_status(
+    target: _Target, key: str, language: str, default: str
+) -> str:
+    """Return whether a teacher checked a content in this language."""
+    state = await async_get_validation(target.coordinator.hass, key, language)
+    return state.status if state else default
+
+
+async def _async_fiqh(
+    target: _Target, language: str
+) -> tuple[Sequence[ReviewItem], Maker]:
     book = target.learner.book
     plan = target.learner.plan
+    # The plan's units only: not the kitabs and tags the learner left out
+    items = learned_items(target.data, map(unit_key, plan.unit_ids(book)))
+    # A unit without this translation is asked in Arabic
+    langs = {
+        i.key: language if book.units[unit_id_of(i.key)].text.get(language) else "ar"
+        for i in items
+    }
+    states = {
+        key: await _async_status(target, key, lang, VALIDATION_DRAFT)
+        for key, lang in langs.items()
+    }
 
     def maker(item: ReviewItem, rng: random.Random):
         unit = book.units[unit_id_of(item.key)]
-        # A unit without this translation is asked in Arabic
-        lang = language if unit.text.get(language) else "ar"
+        lang = langs[item.key]
         return fiqh_questions(
             item.key,
             unit.title_in(lang),
             unit.text_ar if lang == "ar" else unit.text[lang],
             unit.items.get(lang) or (),
             lang,
-            unit.validation.get(lang, VALIDATION_DRAFT),
+            states[item.key],
             rng,
         )
 
-    # The plan's units only: not the kitabs and tags the learner left out
-    return learned_items(target.data, map(unit_key, plan.unit_ids(book))), maker
+    return items, maker
 
 
 @websocket_api.websocket_command(
@@ -233,7 +264,7 @@ async def ws_quiz_start(
         if module == MODULE_HADITH:
             found = await _async_hadith(target, language)
         else:
-            found = _fiqh(target, language)
+            found = await _async_fiqh(target, language)
     if isinstance(found, dict):
         connection.send_result(msg["id"], {**found, "questions": []})
         return

@@ -17,8 +17,9 @@ memorize and review the Quran** at home, everyone at their own pace.
 - [10. Record, download, share (every card)](#10-record-download-share-every-card)
 - [11. Automation examples](#11-automation-examples)
 - [12. Ask Assist](#12-ask-assist)
-- [13. Quiz: test what you know](#13-quiz-test-what-you-know)
-- [14. FAQ](#14-faq)
+- [13. Have the contents validated by a teacher](#13-have-the-contents-validated-by-a-teacher)
+- [14. Quiz: test what you know](#14-quiz-test-what-you-know)
+- [15. FAQ](#15-faq)
 
 ---
 
@@ -494,8 +495,8 @@ Books shipped:
 > ⚠️ **Drafts to be checked.** The Arabic text comes from public-domain
 > sources, and a few typos remain to be checked against the institute's
 > copy. The translations were made by an AI: **none has been checked by a
-> teacher yet**. The card says so under each section, until the section is
-> marked « validated » in its file.
+> teacher yet**. The card says so under each section, until it is
+> validated (see [§ 13](#13-have-the-contents-validated-by-a-teacher)).
 
 The Arabic text is in the public domain; the translations are under
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
@@ -754,7 +755,73 @@ several share a name, say the room, or give them an alias.
   asks again. Its number works too ("surah 67").
 - To stop, say "stop the recitation" or pause the speaker.
 
-## 13. Quiz: test what you know
+## 13. Have the contents validated by a teacher
+
+The translations of the fiqh books and tafsirs were made by an AI, and the
+tajweed colours are computed. So Halaqa keeps, for each text and each language,
+**who checked it and when**.
+
+| Status | Meaning |
+|---|---|
+| **Draft** | not checked yet, or « to be corrected » with a remark |
+| **Reviewed** | read through by someone |
+| **Validated** | approved by a teacher, whose name is shown |
+| **From the publisher** | published as is by HadeethEnc, or the original Arabic of a tafsir |
+
+**If the text changes, its validation no longer holds**: it is a draft again,
+and the person validating sees that the text has changed. Correcting the Arabic
+of a fasl or a hadith also concerns its translations.
+
+The text of the Quran is not concerned: it is never modified.
+
+### Who can validate?
+
+The Home Assistant **administrators**, and the people chosen in **Settings →
+Devices & services → Halaqa → Configure**. The others only see the names and
+dates.
+
+### « Halaqa Validation » card
+
+This is the teacher's card. It shows the progress of each book, collection,
+tafsir and set of colours. Tap one: the texts left to check come one by one,
+the Arabic with the translation. Type the name of the person who checked (it is
+remembered on the device), then tap **Validated**, **Reviewed** or **To be
+corrected**.
+
+- For the tajweed colours, a **page** is validated, for one set of colours.
+- A tafsir is checked **surah by surah**; the card counts the passages checked,
+  without a total.
+- The hadiths appear once downloaded in the chosen language.
+
+```yaml
+type: custom:halaqa-validation-card
+language: en # optional: language checked first
+```
+
+In the other cards, « Validated by … » is shown under the text, and the people
+allowed to validate also get a **Validate this content** panel.
+
+### Actions
+
+- `halaqa.validate` validates a whole set at once, for example the pages already
+  compared with the institute's mushaf:
+
+```yaml
+action: halaqa.validate
+data:
+  items: ["tajweed:nuraniyah:1-10"]
+  languages: [ar]
+  status: validated
+  by: Ustadh Karim
+```
+
+  Other items: `fiqh:safina`, `fiqh:safina.tahara`, `fiqh:safina.aqida.01`,
+  `hadith:nawawi40:1-10`, `tafsir:jalalayn:112`.
+- `halaqa.validation_report` returns the progress, the remarks and every
+  validation recorded at your place. This data can be added to Halaqa, for
+  everyone to benefit.
+
+## 14. Quiz: test what you know
 
 The **Hifz**, **Hadith** and **Fiqh** cards have a **🎯 Quiz** button. It asks
 5, 10 or 20 questions on what you have **already learned**, more often on your
@@ -781,7 +848,7 @@ weak points (forgotten, hesitant).
 To hide the button, untick **Quiz** in the card's options, or set `quiz: false`
 in YAML.
 
-## 14. FAQ
+## 15. FAQ
 
 **The card says « You are not a Halaqa learner yet ».**
 Add a device of that module for this user (§ 2), or pick a learner in the

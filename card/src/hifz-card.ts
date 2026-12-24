@@ -11,6 +11,7 @@ import { customElement, property, state } from "lit/decorators.js";
 
 import { arabicNumber, t } from "./i18n";
 import { ht, type HifzKey } from "./hifz-i18n";
+import "./validation";
 import { checkHeader, headerField, headerMode } from "./header";
 import "./quiz";
 import { qt } from "./quiz-i18n";
@@ -75,6 +76,8 @@ interface StatusResult {
 interface PassageResult {
   passage: HifzPassage;
   verses: PageVerse[];
+  /** Mushaf pages of the passage. */
+  pages: number[];
   translation: PageTranslation | null;
   theme: Theme;
   attribution: string;
@@ -463,6 +466,14 @@ export class HalaqaHifzCard extends LitElement {
     ></halaqa-recorder>`;
   }
 
+  /** State of the tajweed colours of the pages shown. */
+  private _validation(theme: Theme, pages: number[]) {
+    return html`<halaqa-validation
+      .hass=${this.hass}
+      .items=${pages.map((p) => ({ key: `tajweed:${theme.id}:${p}`, language: "ar" }))}
+    ></halaqa-validation>`;
+  }
+
   private _surahName(surah: number): string {
     const s = this._status?.surahs[String(surah)];
     return s ? `${s.name_ar} · ${s.name}` : String(surah);
@@ -677,6 +688,7 @@ export class HalaqaHifzCard extends LitElement {
       ${this._audioError
         ? html`<div class="sub warn center">${this._t("audio_error")}</div>`
         : nothing}
+      ${this._validation(data.theme, [data.page])}
       <div class="tools">
         ${data.page > 1
           ? html`<button class="link" @click=${() => this._openPage(data.page - 1)}>
@@ -794,6 +806,7 @@ export class HalaqaHifzCard extends LitElement {
           ? html`<div class="sub warn center">${this._t("audio_error")}</div>`
           : nothing}
         ${this._recorder(this._selected, isNew ? "new" : "review")}
+        ${this._validation(theme, data.pages)}
         <div class="grades">
           ${isNew
             ? html`

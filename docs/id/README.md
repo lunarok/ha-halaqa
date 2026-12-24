@@ -18,8 +18,9 @@ kecepatannya.
 - [10. Merekam, mengunduh, membagikan (semua kartu)](#10-merekam-mengunduh-membagikan-semua-kartu)
 - [11. Contoh otomasi](#11-contoh-otomasi)
 - [12. Bertanya kepada Assist](#12-bertanya-kepada-assist)
-- [13. Kuis: menguji yang sudah dipelajari](#13-kuis-menguji-yang-sudah-dipelajari)
-- [14. Pertanyaan umum](#14-pertanyaan-umum)
+- [13. Pengesahan konten oleh guru](#13-pengesahan-konten-oleh-guru)
+- [14. Kuis: menguji yang sudah dipelajari](#14-kuis-menguji-yang-sudah-dipelajari)
+- [15. Pertanyaan umum](#15-pertanyaan-umum)
 
 ---
 
@@ -505,8 +506,8 @@ Kitab yang disertakan:
 > ⚠️ **Draf yang perlu diperiksa.** Teks Arab berasal dari sumber domain
 > publik, dan beberapa salah ketik masih perlu dicocokkan dengan naskah
 > lembaga. Terjemahan dibuat oleh AI: **belum ada yang diperiksa oleh
-> guru**. Kartu menandainya di bawah setiap pasal, sampai pasal itu ditandai
-> « validated » di filenya.
+> guru**. Kartu menandainya di bawah setiap pasal, sampai pasal itu
+> disahkan (lihat [§ 13](#13-pengesahan-konten-oleh-guru)).
 
 Teks Arab berada di domain publik; terjemahannya berlisensi
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
@@ -768,7 +769,73 @@ sebutkan ruangannya, atau beri alias.
   Halaqa bertanya lagi. Nomornya juga bisa (« surah 67 »).
 - Untuk berhenti, katakan « hentikan bacaan » atau jeda pengeras suara.
 
-## 13. Kuis: menguji yang sudah dipelajari
+## 13. Pengesahan konten oleh guru
+
+Terjemahan fikih dan tafsir dibuat oleh AI, dan warna tajwid dihitung oleh
+program. Karena itu Halaqa mencatat, untuk setiap teks dan setiap bahasa,
+**siapa yang memeriksanya dan kapan**.
+
+| Status | Arti |
+|---|---|
+| **Draf** | belum diperiksa, atau « perlu dikoreksi » dengan catatan |
+| **Sudah dibaca ulang** | sudah dibaca seluruhnya oleh seseorang |
+| **Disahkan** | disetujui oleh guru, namanya ditampilkan |
+| **Teks dari penerbit** | diterbitkan apa adanya oleh HadeethEnc, atau teks Arab asli sebuah tafsir |
+
+**Jika teks berubah, pengesahannya gugur**: teks kembali menjadi draf, dan orang
+yang mengesahkan melihat bahwa teksnya berubah. Koreksi teks Arab sebuah fasal
+atau hadis juga berlaku untuk terjemahannya.
+
+Teks Al-Qur'an tidak termasuk: teksnya tidak pernah diubah.
+
+### Siapa yang boleh mengesahkan?
+
+**Administrator** Home Assistant, dan orang yang dipilih di **Pengaturan →
+Perangkat & layanan → Halaqa → Konfigurasi**. Yang lain hanya melihat nama dan
+tanggal.
+
+### Kartu « Halaqa Validation »
+
+Ini kartu untuk guru. Kartu ini menampilkan kemajuan setiap kitab, kumpulan
+hadis, tafsir, dan set warna. Ketuk salah satu: teks yang belum diperiksa muncul
+satu per satu, teks Arab beserta terjemahannya. Tulis nama orang yang memeriksa
+(diingat di perangkat), lalu ketuk **Disahkan**, **Sudah dibaca ulang**, atau
+**Perlu dikoreksi**.
+
+- Untuk warna tajwid, yang disahkan adalah satu **halaman**, untuk satu set warna.
+- Tafsir diperiksa **surah demi surah**; kartu menghitung bagian yang sudah
+  diperiksa, tanpa jumlah total.
+- Hadis muncul setelah diunduh dalam bahasa yang dipilih.
+
+```yaml
+type: custom:halaqa-validation-card
+language: id # opsional: bahasa yang diperiksa lebih dulu
+```
+
+Di kartu lain, « Disahkan oleh … » tampil di bawah teks, dan orang yang
+diizinkan juga mendapat panel **Sahkan konten ini**.
+
+### Aksi
+
+- `halaqa.validate` mengesahkan satu kumpulan sekaligus, misalnya halaman yang
+  sudah dicocokkan dengan mushaf lembaga:
+
+```yaml
+action: halaqa.validate
+data:
+  items: ["tajweed:nuraniyah:1-10"]
+  languages: [ar]
+  status: validated
+  by: Ustadz Karim
+```
+
+  Contoh lain: `fiqh:safina`, `fiqh:safina.tahara`, `fiqh:safina.aqida.01`,
+  `hadith:nawawi40:1-10`, `tafsir:jalalayn:112`.
+- `halaqa.validation_report` menampilkan kemajuan, catatan, dan semua pengesahan
+  yang dicatat di tempat Anda. Data ini dapat ditambahkan ke Halaqa agar
+  bermanfaat bagi semua orang.
+
+## 14. Kuis: menguji yang sudah dipelajari
 
 Kartu **Hifz**, **Hadith** dan **Fiqh** memiliki tombol **🎯 Kuis**. Kuis
 memberi 5, 10 atau 20 pertanyaan tentang apa yang **sudah dipelajari**, lebih
@@ -795,7 +862,7 @@ sering tentang yang masih lemah (lupa, ragu-ragu).
 Untuk menyembunyikan tombol: hapus centang **Kuis** di opsi kartu, atau dalam
 YAML `quiz: false`.
 
-## 14. Pertanyaan umum
+## 15. Pertanyaan umum
 
 **Kartu menampilkan « Anda belum menjadi pembaca Halaqa ».**
 Tambahkan perangkat modul tersebut untuk pengguna ini (§ 2), atau pilih

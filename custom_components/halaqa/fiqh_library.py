@@ -14,6 +14,8 @@ kitab (book of fiqh: purification, prayer...)::
         text_ar: ...
         text: {fr: ..., en: ..., id: ...}
         validation: {ar: draft, fr: draft, ...}   # draft | reviewed | validated | source
+                    # or, with details: fr: {status: validated, by: ..., date: ...}
+                    # the starting state; what is checked later is in validation.py
         notes_ar: [...]                 # corrections made to the Arabic text
         tags: [historique, sensible]
         quran_refs: ["9:60"]
@@ -92,6 +94,8 @@ class FiqhUnit:
     text_ar: str
     text: dict[str, str]
     validation: dict[str, str] = field(default_factory=dict)
+    # Who and when, for the states written with details (by, date, hash)
+    validation_details: dict[str, dict[str, Any]] = field(default_factory=dict)
     notes_ar: tuple[str, ...] = ()
     tags: tuple[str, ...] = ()
     quran_refs: tuple[str, ...] = ()
@@ -190,6 +194,9 @@ def _parse_unit(raw: dict[str, Any], kitab: str, path: Path) -> FiqhUnit:
         validation={
             str(k): str(v.get("status", VALIDATION_DRAFT) if isinstance(v, dict) else v)
             for k, v in validation.items()
+        },
+        validation_details={
+            str(k): v for k, v in validation.items() if isinstance(v, dict)
         },
         notes_ar=_strings(raw.get("notes_ar")),
         tags=_strings(raw.get("tags")),

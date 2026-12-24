@@ -13,7 +13,15 @@ import pytest
 
 SRC = Path(__file__).parent.parent / "card/src"
 LANGUAGES = {"en", "fr", "id", "ar"}
-FILES = ("i18n.ts", "hifz-i18n.ts", "hadith-i18n.ts", "fiqh-i18n.ts", "recorder-i18n.ts", "quiz-i18n.ts")
+FILES = (
+    "i18n.ts",
+    "hifz-i18n.ts",
+    "hadith-i18n.ts",
+    "fiqh-i18n.ts",
+    "recorder-i18n.ts",
+    "validation-i18n.ts",
+    "quiz-i18n.ts",
+)
 
 
 def _labels(path: Path) -> dict[str, set[str]]:

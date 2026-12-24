@@ -18,6 +18,7 @@ import { qt } from "./quiz-i18n";
 import "./recorder";
 import { rt } from "./recorder-i18n";
 import type { HomeAssistant } from "./types";
+import "./validation";
 
 const FONT_FAMILY = "Halaqa Amiri Quran";
 const DEFAULT_FONT_SIZE = 22;
@@ -251,6 +252,10 @@ export class HalaqaFiqhCard extends LitElement {
     this._unit = undefined;
     // New sections and free reading are shown, reviews are recalled from memory first.
     this._hidden = this._isToday(id) && !this._isNew(id) && this._config?.hide_text !== false;
+    await this._fetchUnit(id);
+  }
+
+  private async _fetchUnit(id?: string): Promise<void> {
     if (!id || !this.hass) return;
     const msg: Record<string, unknown> = { type: "halaqa/fiqh/unit", unit: id };
     if (this._config?.learner) msg.subentry_id = this._config.learner;
@@ -516,6 +521,14 @@ export class HalaqaFiqhCard extends LitElement {
                   </details>`
                 : nothing}
             `}
+        <halaqa-validation
+          .hass=${this.hass}
+          .items=${[
+            ...(showAr ? [{ key: data.key, language: "ar" }] : []),
+            ...(showTr ? [{ key: data.key, language: data.language }] : []),
+          ]}
+          @halaqa-validation-changed=${() => this._fetchUnit(u.id)}
+        ></halaqa-validation>
         ${isToday
           ? html`<div class="tools">
                 <button class="link" @click=${() => (this._hidden = !this._hidden)}>

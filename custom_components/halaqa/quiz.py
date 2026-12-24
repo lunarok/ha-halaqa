@@ -375,6 +375,7 @@ def hadith_questions(
     texts: dict[int, dict[str, Any]],
     titles: dict[int, str],
     language: str,
+    validation: str,
     rng: random.Random,
 ) -> list[Question]:
     """Return the questions possible on a hadith.
@@ -385,7 +386,12 @@ def hadith_questions(
     full = texts.get(number, {}).get("hadeeth_ar")
     if not full:
         return []
-    common = {"key": key, "text": full, "text_lang": "ar"}
+    common = {
+        "key": key,
+        "text": full,
+        "text_lang": "ar",
+        "validation": validation,
+    }
     context = {"number": number, "title": titles.get(number, "")}
     made = []
     words = matn(full)

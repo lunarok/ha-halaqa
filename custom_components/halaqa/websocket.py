@@ -18,6 +18,7 @@ from .tajweed import BUILTIN_THEMES, get_theme, segments
 from .tafsir import LANGUAGES as TAFSIR_LANGUAGES
 from .tafsir import TAFSIRS, async_tafsir_payload
 from .translation import KEY_PATTERN, get_manager
+from .validation import VALIDATION_DRAFT, async_get_validation
 
 # Surahs whose first verse does not open with the basmala in the Tanzil text.
 NO_BASMALA = (1, 9)
@@ -243,6 +244,11 @@ async def ws_page(
         if msg.get("tafsir")
         else None
     )
+    for entry in tafsir["entries"] if tafsir else []:
+        state = await async_get_validation(
+            hass, f"tafsir:{msg['tafsir']}:{entry['surah']}:{entry['from']}", entry["lang"]
+        )
+        entry["reviewed"] = state is not None and state.status != VALIDATION_DRAFT
 
     keys = {v.key for v in verses}
     hizb_starts = {

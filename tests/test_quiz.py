@@ -215,7 +215,7 @@ def test_hadith_questions() -> None:
     }
     titles = {1: "Les intentions", 7: "La religion est le conseil", 32: "Ne pas nuire"}
     rng = random.Random(0)
-    made = {q.kind: q for q in hadith_questions("h", 1, texts, titles, "fr", rng)}
+    made = {q.kind: q for q in hadith_questions("h", 1, texts, titles, "fr", "source", rng)}
     assert set(made) == {"hadith_next", "hadith_title"}
     follow = made["hadith_next"]
     assert follow.options[follow.answer] == "فمن كانت هجرته إلى الله"
@@ -224,14 +224,14 @@ def test_hadith_questions() -> None:
     assert title.options[title.answer] == "Les intentions"
     assert "Les intentions" not in str(title.context)
 
-    (recall,) = hadith_questions("h", 32, texts, titles, "ar", rng)
+    (recall,) = hadith_questions("h", 32, texts, titles, "ar", "source", rng)
     assert (recall.shape, recall.prompt, recall.text) == (RECALL, "Ne pas nuire", SHORT)
     # The Prophet only answers « Yes »: the question is shown with it
     yes = "عن جابر أن رجلا سأل: أرأيت إذا صليت المكتوبات أأدخل الجنة؟ قال: «نعم»."
-    (asked,) = hadith_questions("h", 7, texts | {7: {"hadeeth_ar": yes}}, titles, "fr", rng)
+    (asked,) = hadith_questions("h", 7, texts | {7: {"hadeeth_ar": yes}}, titles, "fr", "source", rng)
     assert asked.kind == "hadith_title" and "المكتوبات" in asked.prompt
 
-    assert hadith_questions("h", 99, texts, titles, "fr", rng) == []
+    assert hadith_questions("h", 99, texts, titles, "fr", "source", rng) == []
 
 
 def test_fiqh_questions() -> None:
