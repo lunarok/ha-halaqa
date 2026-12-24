@@ -10,6 +10,17 @@
       "single_instance_allowed": "حلقة مُعدّة بالفعل. أضف الأجهزة من صفحتها."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "اعتماد المحتوى",
+        "description": "يستطيع المشرفون دائمًا اعتماد المحتوى (النصوص والترجمات والتفسير وألوان التجويد). أضف هنا الأشخاص الآخرين المسموح لهم، كالمدرّس مثلًا.",
+        "data": {
+          "validators": "الأشخاص المسموح لهم بالاعتماد"
+        }
+      }
+    }
+  },
   "config_subentries": {
     "learner": {
       "initiate_flow": {
@@ -414,6 +425,21 @@
         "historique": "مقاطع تاريخية (الرق)",
         "sensible": "مقاطع حساسة (تُدرس مع مدرّس)"
       }
+    },
+    "validation_status": {
+      "options": {
+        "draft": "مسودة أو يحتاج إلى تصحيح",
+        "reviewed": "رُوجع",
+        "validated": "اعتمده مدرّس"
+      }
+    },
+    "validation_language": {
+      "options": {
+        "ar": "العربية",
+        "fr": "الفرنسية",
+        "en": "الإنجليزية",
+        "id": "الإندونيسية"
+      }
     }
   },
   "entity": {
@@ -642,6 +668,36 @@
           "description": "مكبّر الصوت المراد إيقافه. فارغ: كل تكرارات حلقة."
         }
       }
+    },
+    "validate": {
+      "name": "اعتماد محتوى",
+      "description": "يسجّل حالة النصوص أو الترجمات أو ألوان التجويد، واحدًا واحدًا أو مجموعة كاملة.",
+      "fields": {
+        "items": {
+          "name": "المحتوى",
+          "description": "عنصر واحد أو مجموعة: fiqh:safina أو fiqh:safina.tahara أو fiqh:safina.aqida.01 أو hadith:nawawi40:1-10 أو tafsir:jalalayn:112 أو tajweed:nuraniyah:1-10."
+        },
+        "languages": {
+          "name": "اللغات",
+          "description": "اللغات التي رُوجعت. لألوان التجويد: العربية."
+        },
+        "status": {
+          "name": "الحالة",
+          "description": "مسودة أو رُوجع أو معتمد."
+        },
+        "by": {
+          "name": "راجعه",
+          "description": "اسم من راجع. افتراضيًا: المستخدم الذي ينفّذ الإجراء."
+        },
+        "note": {
+          "name": "ملاحظة",
+          "description": "ما يحتاج إلى تصحيح مثلًا."
+        }
+      }
+    },
+    "validation_report": {
+      "name": "تقرير الاعتماد",
+      "description": "يعرض تقدّم كل مجموعة والاعتمادات المسجّلة هنا."
     }
   },
   "exceptions": {
@@ -686,6 +742,9 @@
     },
     "fiqh_book_unavailable": {
       "message": "تعذّرت قراءة كتاب الفقه الخاص بهذا الجهاز."
+    },
+    "validator_name_missing": {
+      "message": "اكتب اسم من راجع المحتوى."
     }
   }
 }

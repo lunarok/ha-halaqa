@@ -120,3 +120,39 @@ stop:
       selector:
         entity:
           domain: media_player
+validate:
+  fields:
+    items:
+      required: true
+      example: '["fiqh:safina.aqida.01", "tajweed:nuraniyah:1-10"]'
+      selector:
+        text:
+          multiple: true
+    languages:
+      required: true
+      selector:
+        select:
+          multiple: true
+          options:
+            - ar
+            - fr
+            - en
+            - id
+          translation_key: validation_language
+    status:
+      required: true
+      selector:
+        select:
+          options:
+            - draft
+            - reviewed
+            - validated
+          translation_key: validation_status
+    by:
+      selector:
+        text:
+    note:
+      selector:
+        text:
+          multiline: true
+validation_report:

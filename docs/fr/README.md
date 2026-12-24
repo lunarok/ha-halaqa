@@ -17,7 +17,8 @@ Halaqa (حلقة, « cercle d'étude ») est une intégration Home Assistant pou
 - [10. Enregistrer, télécharger, partager (toutes les cartes)](#10-enregistrer-télécharger-partager-toutes-les-cartes)
 - [11. Exemples d'automatisations](#11-exemples-dautomatisations)
 - [12. Demander à Assist](#12-demander-à-assist)
-- [13. Questions fréquentes](#13-questions-fréquentes)
+- [13. Faire valider les contenus par un enseignant](#13-faire-valider-les-contenus-par-un-enseignant)
+- [14. Questions fréquentes](#14-questions-fréquentes)
 
 ---
 
@@ -505,8 +506,8 @@ Livres fournis :
 > ⚠️ **Brouillons à faire relire.** Le texte arabe vient de sources du
 > domaine public, et certaines coquilles restent à vérifier sur la copie de
 > l'institut. Les traductions ont été faites par une IA : **aucune n'a encore
-> été relue par un enseignant**. La carte l'indique sous chaque fasl, tant que
-> le fasl n'est pas marqué « validé » dans son fichier.
+> été relue par un enseignant**. La carte l'indique sous chaque fasl, tant qu'il
+> n'est pas validé (voir le [§ 13](#13-faire-valider-les-contenus-par-un-enseignant)).
 
 Le texte arabe est dans le domaine public ; les traductions sont sous licence
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
@@ -771,7 +772,73 @@ donnez-leur un alias.
   Halaqa le redemande. Son numéro marche aussi (« la sourate 67 »).
 - Pour arrêter, dites « arrête la récitation » ou mettez l'enceinte en pause.
 
-## 13. Questions fréquentes
+## 13. Faire valider les contenus par un enseignant
+
+Les traductions du fiqh et des tafsirs ont été faites par une IA, et les
+couleurs du tajwid sont calculées. Halaqa garde donc, pour chaque texte et
+chaque langue, **qui l'a vérifié et quand**.
+
+| Statut | Sens |
+|---|---|
+| **Brouillon** | pas encore vérifié, ou « à corriger » avec une remarque |
+| **Relu** | lu en entier par quelqu'un |
+| **Validé** | approuvé par un enseignant, dont le nom est affiché |
+| **Texte de l'éditeur** | publié tel quel par HadeethEnc, ou texte arabe d'origine d'un tafsir |
+
+**Si le texte change, sa validation tombe** : il redevient un brouillon, et la
+personne qui valide voit que le texte a changé. Corriger l'arabe d'un fasl ou
+d'un hadith concerne aussi ses traductions.
+
+Le texte du Coran n'est pas concerné : il n'est jamais modifié.
+
+### Qui peut valider ?
+
+Les **administrateurs** de Home Assistant, et les personnes choisies dans
+**Paramètres → Appareils et services → Halaqa → Configurer**. Les autres voient
+seulement les noms et les dates.
+
+### Carte « Halaqa Validation »
+
+C'est la carte de l'enseignant. Elle montre l'avancement de chaque livre,
+recueil, tafsir et jeu de couleurs. Touchez-en un : les textes à vérifier
+défilent un par un, l'arabe avec la traduction. Écrivez le nom de la personne
+qui a vérifié (il est retenu sur l'appareil), puis touchez **Validé**, **Relu**
+ou **À corriger**.
+
+- Pour les couleurs du tajwid, on valide une **page**, pour un jeu de couleurs.
+- Un tafsir se vérifie **sourate par sourate** ; la carte compte les passages
+  vérifiés, sans total.
+- Les hadiths apparaissent une fois téléchargés dans la langue choisie.
+
+```yaml
+type: custom:halaqa-validation-card
+language: fr # facultatif : langue vérifiée en premier
+```
+
+Dans les autres cartes, « Validé par … » s'affiche sous le texte, et les
+personnes autorisées ont en plus un volet **Valider ce contenu**.
+
+### Actions
+
+- `halaqa.validate` valide un ensemble d'un coup, par exemple les pages déjà
+  comparées au mushaf de l'institut :
+
+```yaml
+action: halaqa.validate
+data:
+  items: ["tajweed:nuraniyah:1-10"]
+  languages: [ar]
+  status: validated
+  by: Ustadh Karim
+```
+
+  Autres exemples d'éléments : `fiqh:safina`, `fiqh:safina.tahara`,
+  `fiqh:safina.aqida.01`, `hadith:nawawi40:1-10`, `tafsir:jalalayn:112`.
+- `halaqa.validation_report` renvoie l'avancement, les remarques et toutes les
+  validations enregistrées chez vous. Ces données peuvent être ajoutées à
+  Halaqa pour que tout le monde en profite.
+
+## 14. Questions fréquentes
 
 **La carte dit « Vous n'êtes pas encore lecteur Halaqa ».**
 Ajoutez un équipement du module voulu pour cet utilisateur (§ 2), ou

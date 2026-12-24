@@ -10,6 +10,17 @@
       "single_instance_allowed": "Halaqa sudah diatur. Tambahkan perangkat dari halamannya."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Pengesahan konten",
+        "description": "Administrator selalu dapat mengesahkan konten (teks, terjemahan, tafsir, warna tajwid). Tambahkan di sini orang lain yang diizinkan, misalnya guru.",
+        "data": {
+          "validators": "Orang yang boleh mengesahkan"
+        }
+      }
+    }
+  },
   "config_subentries": {
     "learner": {
       "initiate_flow": {
@@ -414,6 +425,21 @@
         "historique": "Bagian sejarah (perbudakan)",
         "sensible": "Bagian sensitif (dipelajari bersama guru)"
       }
+    },
+    "validation_status": {
+      "options": {
+        "draft": "Draf atau perlu dikoreksi",
+        "reviewed": "Sudah dibaca ulang",
+        "validated": "Disahkan oleh guru"
+      }
+    },
+    "validation_language": {
+      "options": {
+        "ar": "Arab",
+        "fr": "Prancis",
+        "en": "Inggris",
+        "id": "Indonesia"
+      }
     }
   },
   "entity": {
@@ -642,6 +668,36 @@
           "description": "Speaker yang dihentikan. Kosong: semua pemutaran Halaqa."
         }
       }
+    },
+    "validate": {
+      "name": "Sahkan konten",
+      "description": "Mencatat status teks, terjemahan, atau warna tajwid, satu per satu atau sekaligus satu kumpulan.",
+      "fields": {
+        "items": {
+          "name": "Konten",
+          "description": "Satu konten atau satu kumpulan: fiqh:safina, fiqh:safina.tahara, fiqh:safina.aqida.01, hadith:nawawi40:1-10, tafsir:jalalayn:112, tajweed:nuraniyah:1-10."
+        },
+        "languages": {
+          "name": "Bahasa",
+          "description": "Bahasa yang diperiksa. Untuk warna tajwid: Arab."
+        },
+        "status": {
+          "name": "Status",
+          "description": "Draf, sudah dibaca ulang, atau disahkan."
+        },
+        "by": {
+          "name": "Diperiksa oleh",
+          "description": "Nama orang yang memeriksa. Bawaan: pengguna yang menjalankan aksi."
+        },
+        "note": {
+          "name": "Catatan",
+          "description": "Misalnya, apa yang perlu dikoreksi."
+        }
+      }
+    },
+    "validation_report": {
+      "name": "Laporan pengesahan",
+      "description": "Menampilkan kemajuan setiap kumpulan dan pengesahan yang dicatat di sini."
     }
   },
   "exceptions": {
@@ -686,6 +742,9 @@
     },
     "fiqh_book_unavailable": {
       "message": "Kitab fikih perangkat ini tidak dapat dibaca."
+    },
+    "validator_name_missing": {
+      "message": "Isi nama orang yang memeriksa."
     }
   }
 }
