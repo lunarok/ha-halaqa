@@ -88,16 +88,25 @@ Le message dit ce qui reste à faire, par exemple « Portion du jour : pages 22
 
 | Réglage | Choix |
 |---|---|
-| Unité | **Page** (mushaf de Médine, 604 pages) ou **Juz** (chaque portion finit à la fin d'un juz) |
+| Unité | **Page** (mushaf de Médine, 604 pages), **Hizb** (60 dans le Coran) ou **Juz** (30) ; en hizb ou en juz, chaque portion finit à la fin d'un hizb ou d'un juz |
 | Plan | **En N jours** (ex. 30 jours), **Avant une date** (ex. la fin du Ramadan) ou **Quantité fixe par jour** |
 | Couleurs du tajwid | thème de couleurs de la carte, voir [§ 6](#6-couleurs-du-tajwid) |
 | Numéro WhatsApp, conservation des enregistrements | voir le [§ 10](#10-enregistrer-télécharger-partager-toutes-les-cartes) |
+
+**Lire par hizb.** Un hizb ne commence pas toujours en haut d'une page. La carte
+donne donc les versets exacts (« hizb 2, de 2:75 (page 11) à 2:141 (page 21) »)
+et marque dans la page l'endroit où le hizb commence. Quand deux hizb se
+partagent une page, elle est proposée deux fois : à la fin du premier et au
+début du suivant. L'avance, le retard et la progression restent comptés en
+pages. Pour deux hizb par jour, soit un khatm en 30 jours, choisissez
+**Quantité fixe par jour** et 2 ; changer d'unité ne remet pas votre lecture à
+zéro.
 
 ### Entités
 
 | Entité | Rôle |
 |---|---|
-| Portion du jour | pages à lire aujourd'hui |
+| Portion du jour | pages à lire aujourd'hui (attributs `from_page`, `to_page`, et par hizb `from_verse`, `to_verse`) |
 | Portion du jour lue | `on` quand la portion du jour est lue |
 | Progression du khatm | en % |
 | Prochaine page | page où reprendre |
@@ -775,9 +784,9 @@ Dans une automatisation, l'action n'a pas d'utilisateur : ajoutez `device_id`.
 Elle est dans l'onglet **Par carte** du sélecteur. Videz le cache du
 navigateur après une mise à jour.
 
-**Le hizb n'est pas proposé comme unité.**
-Les hizb ne commencent pas toujours en haut d'une page ; ils arriveront avec
-les métadonnées complètes du mushaf.
+**Avec le plan par hizb, « Prochaine page » reste sur une page déjà lue.**
+C'est voulu : le hizb suivant commence au milieu de cette page. Lisez-la à
+partir de la marque « Hizb », puis continuez.
 
 **Où sont mes données ?**
 Dans `.storage/halaqa` de Home Assistant, par utilisateur : elles sont

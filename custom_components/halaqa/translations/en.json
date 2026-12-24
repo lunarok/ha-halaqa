@@ -49,7 +49,7 @@
             "pace": "Finish in a number of days, by a date (for example the end of Ramadan), or read a fixed amount each day.",
             "days": "Used by the \"in N days\" plan.",
             "end_date": "Used by the \"by a date\" plan.",
-            "daily_amount": "Used by the \"fixed amount per day\" plan, in pages or juz.",
+            "daily_amount": "Used by the \"fixed amount per day\" plan, in pages, hizb or juz.",
             "tajweed_theme": "Colour scheme used to show tajweed rules in the card.",
             "ustadh_phone": "Optional, in international format (+44 7 …). Only used by the card's « Open WhatsApp » link, when the phone cannot share the file; Home Assistant sends nothing.",
             "recording_retention": "Older recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link. It applies to all of this user's recordings: if their modules give different values, the longest one applies.",
@@ -77,7 +77,7 @@
             "pace": "Finish in a number of days, by a date (for example the end of Ramadan), or read a fixed amount each day.",
             "days": "Used by the \"in N days\" plan.",
             "end_date": "Used by the \"by a date\" plan.",
-            "daily_amount": "Used by the \"fixed amount per day\" plan, in pages or juz.",
+            "daily_amount": "Used by the \"fixed amount per day\" plan, in pages, hizb or juz.",
             "tajweed_theme": "Colour scheme used to show tajweed rules in the card.",
             "ustadh_phone": "Optional, in international format (+44 7 …). Only used by the card's « Open WhatsApp » link, when the phone cannot share the file; Home Assistant sends nothing.",
             "recording_retention": "Older recordings are deleted every night. 0: keep them all. They stay on Home Assistant, with no public link. It applies to all of this user's recordings: if their modules give different values, the longest one applies.",
@@ -334,6 +334,7 @@
     "unit": {
       "options": {
         "page": "Page",
+        "hizb": "Hizb",
         "juz": "Juz"
       }
     },

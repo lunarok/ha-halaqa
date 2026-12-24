@@ -48,9 +48,9 @@ Plans:
 - **By a date** (for example the end of Ramadan).
 - **Fixed amount per day**, at one's own pace.
 
-Unit: page (Madani mushaf, 604 pages) or juz. With juz, every daily portion
-ends at the end of a juz. Hizb is not offered yet: hizb do not always start at
-the top of a page, so it needs the downloaded mushaf metadata.
+Unit: page (Madani mushaf, 604 pages), hizb or juz. With hizb or juz, every
+daily portion ends at the end of one. Hizb do not always start at the top of a
+page: the card gives the exact verses and marks where each hizb starts.
 
 Entities per khatm device: today's portion, today's portion read (binary sensor),
 khatm progress, next page, target and projected end dates, ahead or behind
