@@ -85,16 +85,24 @@ to 42 ». Nothing is sent when everything is done.
 
 | Setting | Choices |
 |---|---|
-| Unit | **Page** (Madani mushaf, 604 pages) or **Juz** (each portion ends at the end of a juz) |
+| Unit | **Page** (Madani mushaf, 604 pages), **Hizb** (60 in the Quran) or **Juz** (30); by hizb or juz, each portion ends at the end of a hizb or a juz |
 | Plan | **In N days** (e.g. 30 days), **By a date** (e.g. the end of Ramadan) or **Fixed amount per day** |
 | Tajweed colours | colour theme of the card, see [§ 6](#6-tajweed-colours) |
 | WhatsApp number, keep recordings | see [§ 10](#10-record-download-share-every-card) |
+
+**Reading by hizb.** A hizb does not always start at the top of a page, so the
+card gives the exact verses (« hizb 2, from 2:75 (page 11) to 2:141 (page
+21) ») and marks on the page where the hizb starts. When two hizb share a page,
+it is offered twice: at the end of the first and at the start of the next.
+Progress, ahead and behind are still counted in pages. For two hizb a day, a
+khatm in 30 days, choose **Fixed amount per day** and 2; changing the unit does
+not reset your reading.
 
 ### Entities
 
 | Entity | Purpose |
 |---|---|
-| Today's portion | pages to read today |
+| Today's portion | pages to read today (attributes `from_page`, `to_page`, and by hizb `from_verse`, `to_verse`) |
 | Today's portion read | `on` once today's portion is read |
 | Khatm progress | in % |
 | Next page | where to resume |
@@ -755,9 +763,9 @@ In an automation the action has no user: add `device_id`.
 It is in the **By card** tab of the picker. Clear the browser cache after an
 update.
 
-**Hizb is not offered as a unit.**
-Hizb do not always start at the top of a page; they will come with the full
-mushaf metadata.
+**With the hizb plan, « Next page » stays on a page already read.**
+This is intended: the next hizb starts in the middle of that page. Read it from
+the « Hizb » mark, then go on.
 
 **Where is my data?**
 In Home Assistant's `.storage/halaqa`, per user: it is part of the backups.

@@ -30,6 +30,13 @@ export interface Khatm {
   next_page: number | null;
   portion_from_page: number | null;
   portion_to_page: number | null;
+  /** page, hizb or juz. */
+  unit: string;
+  portion_from_unit: number | null;
+  portion_to_unit: number | null;
+  /** Exact limits ("2:75"), for hizb; no first verse when resuming inside one. */
+  portion_from_verse: string | null;
+  portion_to_verse: string | null;
   done_today: boolean;
   progress: number;
   finished: string | null;
@@ -101,6 +108,8 @@ export interface PageResult {
   page: number;
   page_count: number;
   juz: number;
+  /** Hizb that start on this page: first verse ("2:75") -> number. */
+  hizb_starts: Record<string, number>;
   chapters: Chapter[];
   verses: PageVerse[];
   theme: Theme;
