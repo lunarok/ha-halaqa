@@ -21,7 +21,7 @@ from custom_components.halaqa.quiz import read_items, story_questions
 DAY = date(2026, 12, 27)
 
 # The prophets shipped, in the order of the book, with their number of episodes
-PROPHETS = {"adam": 17, "idris": 1, "nuh": 12, "hud": 9, "salih": 9, "ibrahim": 29, "lut": 10, "shuayb": 8, "ismail": 3, "ishaq": 5, "yusuf": 21, "ayyub": 5, "dhulkifl": 2, "umam": 2, "yasin": 3, "yunus": 7, "musa": 52, "yusha": 5, "khidr": 4, "ilyas": 3, "hizqil": 2, "alyasa": 2, "shamwil": 5, "dawud": 11, "sulayman": 16}
+PROPHETS = {"adam": 17, "idris": 1, "nuh": 12, "hud": 9, "salih": 9, "ibrahim": 29, "lut": 10, "shuayb": 8, "ismail": 3, "ishaq": 5, "yusuf": 21, "ayyub": 5, "dhulkifl": 2, "umam": 2, "yasin": 3, "yunus": 7, "musa": 52, "yusha": 5, "khidr": 4, "ilyas": 3, "hizqil": 2, "alyasa": 2, "shamwil": 5, "dawud": 11, "sulayman": 16, "shaya": 2, "irmiya": 7}
 
 
 @pytest.fixture(scope="module")

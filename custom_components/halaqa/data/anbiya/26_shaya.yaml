@@ -1,0 +1,270 @@
+format: halaqa-anbiya/1
+prophet:
+  id: shaya
+  order: 26
+  title:
+    ar: شعيا عليه السلام
+    fr: Sha'ya (Isaïe)
+    en: Sha'ya (Isaiah)
+    id: Syu'ya
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 2, p. 32-33, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-27'
+    license: CC-BY-SA-4.0
+episodes:
+- id: shaya.01
+  title:
+    ar: شعيا والملك حزقيا
+    fr: Shaʿyā et le roi Ḥizqiyā
+    en: Sha'ya and King Hizqiya
+    id: Syu'ya dan Raja Hizqiya
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 32
+    quran_refs: []
+    text_ar: §باب ذكر جماعة من أنبياء بنى إسرائيل عليهم السلام ممن لا يعلم وقت زمانهم على التعيين الا انهم بعد داود وسليمان عليهما السلام وقبل زكريا ويحيى عليهما السلام§ §فمنهم شعيا بن امصيا§ قال محمد بن إسحاق وكان قبل زكريا ويحيى وهو ممن بشر بعيسى ومحمد عليهما السلام وكان في زمانه ملك اسمه حزقيا على بنى إسرائيل ببلاد بيت المقدس وكان سامعا مطيعا لشعيا فيما يأمره به وينهاه عنه من المصالح وكانت الأجداث قد عظمت في بنى إسرائيل فمرض الملك وخرجت في رجله قرحة. وقصد بيت المقدس ملك بابل في ذلك الزمان وهو سنحاريب قال ابن إسحاق في ستمائة ألف راية وفزع الناس فزعا عظيما شديدا وقال الملك للنّبيّ شعيا ماذا أوحى الله إليك في أمر سنحاريب وجنوده فقال لم يوح الى فيهم شيء بعد.
+    text:
+      fr: 'Chapitre où l''on mentionne un groupe de prophètes des fils d''Israël, sur eux la paix, dont on ne connaît pas l''époque avec précision, sauf qu''ils vinrent après Dāwūd et Sulaymān, sur eux deux la paix, et avant Zakariyyā et Yaḥyā, sur eux deux la paix
+
+
+        Parmi eux, Shaʿyā ibn Amṣiyā
+
+
+        Muḥammad ibn Isḥāq a dit : il vint avant Zakariyyā et Yaḥyā, et il est de ceux qui annoncèrent la bonne nouvelle de ʿĪsā et de Muḥammad, sur eux deux la paix. Il y avait, en son temps, un roi du nom de Ḥizqiyā, sur les fils d''Israël, au pays de Bayt al-Maqdis. Il écoutait Shaʿyā et lui obéissait dans ce qu''il lui ordonnait et lui interdisait en vue du bien. Les tombes [lire : al-aḥdāth, « les méfaits »] étaient devenues énormes chez les fils d''Israël. Le roi tomba malade, et un ulcère sortit à sa jambe. En ce temps-là, le roi de Babel, qui était Sinḥārīb, marcha vers Bayt al-Maqdis. Ibn Isḥāq a dit : avec six cent mille étendards. Les gens furent saisis d''un effroi immense et violent. Le roi dit au prophète Shaʿyā : que t''a révélé Allah au sujet de Sinḥārīb et de ses troupes ? Il dit : rien ne m''a encore été révélé à leur sujet.'
+      en: 'Chapter mentioning a group of prophets of the children of Israel, upon them be peace, whose time is not known exactly, except that they were after Dawud and Sulayman, upon them both be peace, and before Zakariyya and Yahya, upon them both be peace
+
+
+        Among them, Sha''ya ibn Amsiya
+
+
+        Muhammad ibn Ishaq said: he was before Zakariyya and Yahya, and he is of those who gave the good news of ''Isa and Muhammad, upon them both be peace. There was in his time a king named Hizqiya, over the children of Israel, in the land of Bayt al-Maqdis. He heard Sha''ya and obeyed him in what he commanded him and forbade him for the good. The graves [read: al-ahdath, "the misdeeds"] had grown great among the children of Israel. The king fell ill, and an ulcer came out on his leg. The king of Babel at that time, who was Sinharib, marched on Bayt al-Maqdis. Ibn Ishaq said: with six hundred thousand banners. The people were seized by an immense and violent fear. The king said to the prophet Sha''ya: what has Allah revealed to you about Sinharib and his troops? He said: nothing has yet been revealed to me about them.'
+      id: 'Bab penyebutan sekelompok nabi Bani Israil ''alaihimussalam yang tidak diketahui waktu zaman mereka dengan pasti, kecuali bahwa mereka sesudah Dawud dan Sulaiman ''alaihimassalam dan sebelum Zakariyya dan Yahya ''alaihimassalam
+
+
+        Di antara mereka, Syu''ya bin Amshiya
+
+
+        Muhammad bin Ishaq berkata: ia sebelum Zakariyya dan Yahya, dan ia termasuk orang yang memberi kabar gembira tentang ''Isa dan Muhammad ''alaihimassalam. Pada zamannya ada seorang raja bernama Hizqiya atas Bani Israil di negeri Baitul Maqdis. Ia mendengar dan menaati Syu''ya dalam apa yang ia perintahkan dan larang kepadanya berupa kemaslahatan. Kuburan-kuburan [baca: al-ahdats, "perbuatan-perbuatan buruk"] telah menjadi besar di tengah Bani Israil. Raja itu sakit, dan keluarlah di kakinya sebuah borok. Pada zaman itu raja Babil, yaitu Sinharib, menuju Baitul Maqdis. Ibnu Ishaq berkata: dengan enam ratus ribu panji. Orang-orang takut dengan ketakutan yang besar lagi hebat. Raja itu berkata kepada nabi Syu''ya: apa yang Allah wahyukan kepadamu tentang perkara Sinharib dan bala tentaranya? Ia berkata: belum ada sesuatu pun yang diwahyukan kepadaku tentang mereka.'
+  - kind: text
+    folded: false
+    page: 32
+    quran_refs: []
+    text_ar: ثم نزل عليه الوحي بالأمر للملك حزقيا بان يوصى ويستخلف على ملكه من يشاء فإنه قد اقترب أجله فلما أخبره بذلك أقبل الملك على القبلة فصلى وسبح ودعا وبكى فقال وهو يبكى ويتضرع الى الله عز وجل بقلب مخلص وتوكل وصبر (اللهمّ رب الأرباب وإله الآلهة يا رحمان يا رحيم يا من لا تأخذه سنة ولا نوم اذكرني بعلمي وفعلى وحسن قضائي على بنى إسرائيل وذلك كله كان منك فأنت أعلم به من نفسي سرى واعلانى لك) قال فاستجاب الله له ورحمه واوحى الله الى شعيا أن يبشره بانه قد رحم بكاءه وقد اخر في أجله خمس عشر سنة وأنجاه من عدوه سنحاريب فلما قال له ذلك ذهب منه الوجع وانقطع عنه الشر والحزن وخر ساجدا وقال في سجوده (اللهمّ أنت الّذي تعطى الملك من تشاء وتنزعه ممن تشاء وتعز من تشاء وتذل من تشاء عالم الغيب والشهادة أنت الأول والآخر والظاهر والباطن وأنت ترحم وتستجيب دعوة المضطرين) فلما رفع رأسه أوحى الله الى شعيا أن يأمره أن يأخذ ماء التين فيجعله على قرحته فيشفى ويصبح قد برئ. ففعل ذلك فشفى
+    text:
+      fr: 'Puis la révélation descendit sur lui, avec l''ordre pour le roi Ḥizqiyā de faire son testament et de laisser son royaume à qui il voulait, car son terme approchait. Quand il l''en informa, le roi se tourna vers la qibla, pria, glorifia, invoqua et pleura. Il dit, en pleurant et en implorant Allah, puissant et majestueux, d''un cœur sincère, avec confiance et patience : « Ô Allah, Seigneur des seigneurs et Dieu des dieux, ô Tout Miséricordieux, ô Très Miséricordieux, ô Celui que ne saisissent ni somnolence ni sommeil, souviens-Toi de moi pour mon savoir, mon œuvre et mon bon jugement envers les fils d''Israël. Tout cela venait de Toi, et Tu le connais mieux que moi-même. À Toi mon secret et ce que je montre. » Il dit : Allah l''exauça et lui fit miséricorde. Allah révéla à Shaʿyā de lui annoncer qu''Il avait eu pitié de ses pleurs, qu''Il avait retardé son terme de quinze ans et l''avait sauvé de son ennemi Sinḥārīb. Quand il lui dit cela, la douleur le quitta, le mal et la tristesse cessèrent pour lui, et il tomba prosterné. Il dit, dans sa prosternation : « Ô Allah, c''est Toi qui donnes la royauté à qui Tu veux et la retires à qui Tu veux, qui élèves qui Tu veux et abaisses qui Tu veux, Connaisseur de l''invisible et du visible. Tu es le Premier et le Dernier, l''Apparent et le Caché. Tu fais miséricorde et Tu exauces l''invocation de ceux qui sont dans la détresse. » Quand il releva la tête, Allah révéla à Shaʿyā de lui ordonner de prendre du suc de figue et de le mettre sur son ulcère : il guérirait et serait au matin rétabli. Il le fit et guérit.'
+      en: 'Then the revelation came down on him with the command for King Hizqiya to make his testament and leave his kingdom to whom he wished, for his term had drawn near. When he told him of that, the king turned to the qibla, prayed, glorified, called upon Allah and wept. He said, weeping and imploring Allah, mighty and majestic, with a sincere heart, with trust and patience: "O Allah, Lord of lords and God of gods, O All-Merciful, O Most Merciful, O You whom neither slumber nor sleep overtakes, remember me for my knowledge, my deed and my good judging over the children of Israel. All of that was from You, and You know it better than I myself. My secret and what I show are Yours." He said: Allah answered him and had mercy on him. Allah revealed to Sha''ya to give him the good news that He had had mercy on his weeping, had put off his term by fifteen years, and had saved him from his enemy Sinharib. When he said that to him, the pain left him, the evil and the sorrow ceased for him, and he fell prostrate. He said in his prostration: "O Allah, it is You who give kingship to whom You will and take it from whom You will, who exalt whom You will and abase whom You will, Knower of the unseen and the seen. You are the First and the Last, the Outward and the Inward. You have mercy and You answer the call of those in distress." When he raised his head, Allah revealed to Sha''ya to command him to take the juice of figs and put it on his ulcer: he would be healed and be well in the morning. He did that and was healed.'
+      id: 'Kemudian turunlah wahyu kepadanya dengan perintah bagi raja Hizqiya agar berwasiat dan mengangkat sebagai pengganti atas kerajaannya siapa yang ia kehendaki, karena telah dekat ajalnya. Ketika ia memberitahukan itu kepadanya, raja itu menghadap kiblat, salat, bertasbih, berdoa, dan menangis. Ia berkata sambil menangis dan merendahkan diri kepada Allah ''azza wa jalla dengan hati yang ikhlas, tawakal, dan sabar: "Ya Allah, Tuhan segala tuan dan Sembahan segala sembahan, wahai Yang Maha Pengasih, wahai Yang Maha Penyayang, wahai Yang tidak ditimpa kantuk dan tidak pula tidur, ingatlah aku karena ilmuku, perbuatanku, dan baiknya keputusanku atas Bani Israil. Semua itu dari-Mu, dan Engkau lebih mengetahuinya daripada diriku. Rahasiaku dan apa yang aku tampakkan bagi-Mu." Ia berkata: maka Allah mengabulkannya dan merahmatinya. Allah mewahyukan kepada Syu''ya agar memberinya kabar gembira bahwa Dia telah merahmati tangisannya, telah menunda ajalnya lima belas tahun, dan menyelamatkannya dari musuhnya Sinharib. Ketika ia mengatakan itu kepadanya, hilanglah darinya rasa sakit, terputuslah darinya keburukan dan kesedihan, dan ia tersungkur bersujud. Ia berkata dalam sujudnya: "Ya Allah, Engkaulah yang memberikan kerajaan kepada siapa yang Engkau kehendaki dan mencabutnya dari siapa yang Engkau kehendaki, memuliakan siapa yang Engkau kehendaki dan menghinakan siapa yang Engkau kehendaki, Yang mengetahui yang gaib dan yang nyata. Engkaulah Yang Awal dan Yang Akhir, Yang Zahir dan Yang Batin. Engkau merahmati dan mengabulkan doa orang-orang yang terdesak." Ketika ia mengangkat kepalanya, Allah mewahyukan kepada Syu''ya agar memerintahkannya mengambil air buah tin dan meletakkannya pada boroknya: ia akan sembuh dan pada pagi harinya telah pulih. Ia melakukannya lalu sembuh.'
+  quiz:
+  - block: 0
+    question:
+      ar: من الذي بشر به شعيا؟
+      fr: De qui Shaʿyā annonça-t-il la bonne nouvelle ?
+      en: Of whom did Sha'ya give the good news?
+      id: Tentang siapakah Syu'ya memberi kabar gembira?
+    options:
+      ar:
+      - عيسى ومحمد
+      - نوح وهود
+      - آدم وإدريس
+      - لوط وشعيب
+      fr:
+      - ʿĪsā et Muḥammad
+      - Nūḥ et Hūd
+      - Ādam et Idrīs
+      - Lūṭ et Shuʿayb
+      en:
+      - '''Isa and Muhammad'
+      - Nuh and Hud
+      - Adam and Idris
+      - Lut and Shu'ayb
+      id:
+      - '''Isa dan Muhammad'
+      - Nuh dan Hud
+      - Adam dan Idris
+      - Luth dan Syu'aib
+  - block: 1
+    question:
+      ar: ماذا فعل الملك حزقيا لما اقترب أجله؟
+      fr: Que fit le roi Ḥizqiyā quand son terme approcha ?
+      en: What did King Hizqiya do when his term drew near?
+      id: Apakah yang dilakukan Raja Hizqiya ketika ajalnya dekat?
+    options:
+      ar:
+      - صلى ودعا وبكى
+      - هرب إلى بابل
+      - جمع الذهب
+      - بنى قصرا
+      fr:
+      - Il pria, invoqua et pleura
+      - Il s'enfuit à Babel
+      - Il amassa de l'or
+      - Il bâtit un palais
+      en:
+      - He prayed, called on Allah and wept
+      - He fled to Babel
+      - He gathered gold
+      - He built a palace
+      id:
+      - Ia salat, berdoa, dan menangis
+      - Ia lari ke Babil
+      - Ia mengumpulkan emas
+      - Ia membangun istana
+  - block: 1
+    question:
+      ar: كم سنة أخر الله في أجل الملك؟
+      fr: De combien d'années Allah retarda-t-Il le terme du roi ?
+      en: By how many years did Allah put off the king's term?
+      id: Berapa tahun Allah menunda ajal raja itu?
+    options:
+      ar:
+      - خمس عشرة
+      - مائة
+      - سنة واحدة
+      - أربعين
+      fr:
+      - Quinze
+      - Cent
+      - Une seule
+      - Quarante
+      en:
+      - Fifteen
+      - A hundred
+      - One
+      - Forty
+      id:
+      - Lima belas
+      - Seratus
+      - Satu
+      - Empat puluh
+- id: shaya.02
+  title:
+    ar: هلاك جيش سنحاريب
+    fr: La fin de l'armée de Sinḥārīb
+    en: The end of Sinharib's army
+    id: Binasanya pasukan Sinharib
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 33
+    quran_refs: []
+    text_ar: وأرسل الله على جيش سنحاريب الموت فأصبحوا وقد هلكوا كلهم سوى سنحاريب وخمسة من أصحابه منهم نصر فأرسل ملك بنى إسرائيل فجاء بهم فجعلهم في الأغلال وطاف بهم في البلاد على وجه التنكيل بهم والإهانة لهم سبعين يوما ويطعم كل واحد منهم كل يوم رغيفين من شعير ثم أودعهم السجن واوحى الله تعالى الى شعيا أن يأمر الملك بإرسالهم الى بلادهم لينذروا قومهم ما قد حل بهم فلما رجعوا جمع سنحاريب قومه وأخبرهم بما قد كان من أمرهم فقال له السحرة والكهنة انا أخبرناك عن شأن ربهم وأنبيائهم فلم تطعنا وهي أمة لا يستطيعها أحد من ربهم فكان أمر سنحاريب مما خوفهم الله به. ثم مات سنحاريب بعد سبع سنين.
+    text:
+      fr: 'Allah envoya la mort sur l''armée de Sinḥārīb, et ils périrent tous au matin, sauf Sinḥārīb et cinq de ses compagnons, dont Naṣr [Bukhtanaṣṣar]. Le roi des fils d''Israël les envoya chercher et les fit amener. Il les mit aux fers et les fit promener dans le pays, pour en faire un exemple et les humilier, soixante-dix jours. Chacun d''eux recevait chaque jour deux pains d''orge. Puis il les mit en prison. Allah le Très-Haut révéla à Shaʿyā d''ordonner au roi de les renvoyer dans leur pays, pour qu''ils avertissent leur peuple de ce qui leur était arrivé. Quand ils revinrent, Sinḥārīb réunit son peuple et les informa de ce qu''il en avait été d''eux. Les magiciens et les devins lui dirent : nous t''avions informé de ce qu''il en est de leur Seigneur et de leurs prophètes, et tu ne nous as pas obéi. C''est une communauté contre laquelle nul ne peut rien, à cause de leur Seigneur. L''affaire de Sinḥārīb fut donc de ce dont Allah leur fit peur. Puis Sinḥārīb mourut après sept ans.'
+      en: 'Allah sent death on the army of Sinharib, and by morning they had all perished, except Sinharib and five of his companions, among them Nasr [Bukhtanassar]. The king of the children of Israel sent for them and had them brought. He put them in fetters and had them led around the land, to make an example of them and humiliate them, seventy days. Each one of them was fed two loaves of barley every day. Then he put them in prison. Allah the Exalted revealed to Sha''ya to command the king to send them back to their country, so that they might warn their people of what had befallen them. When they returned, Sinharib gathered his people and told them of what had come of their affair. The magicians and the soothsayers said to him: we had told you of the affair of their Lord and their prophets, and you did not obey us. They are a community against which no one has power, because of their Lord. So the affair of Sinharib was of that by which Allah made them fear. Then Sinharib died after seven years.'
+      id: 'Allah mengirimkan kematian atas pasukan Sinharib, maka pada pagi harinya mereka semua telah binasa kecuali Sinharib dan lima orang temannya, di antaranya Nashr [Bukhtanashshar]. Raja Bani Israil mengutus orang dan mendatangkan mereka. Ia membelenggu mereka dan mengarak mereka di negeri itu untuk menjadikan mereka pelajaran dan menghinakan mereka tujuh puluh hari. Setiap orang dari mereka diberi makan setiap hari dua potong roti dari jelai. Kemudian ia memasukkan mereka ke penjara. Allah Ta''ala mewahyukan kepada Syu''ya agar memerintahkan raja itu mengirim mereka kembali ke negeri mereka supaya mereka memperingatkan kaum mereka tentang apa yang menimpa mereka. Ketika mereka kembali, Sinharib mengumpulkan kaumnya dan memberitahukan kepada mereka apa yang terjadi dari perkara mereka. Para penyihir dan dukun berkata kepadanya: kami telah memberitahukan kepadamu tentang perkara Tuhan mereka dan nabi-nabi mereka, tetapi engkau tidak menaati kami. Mereka umat yang tidak ada seorang pun sanggup menghadapinya karena Tuhan mereka. Maka perkara Sinharib termasuk apa yang Allah jadikan mereka takut dengannya. Kemudian Sinharib mati sesudah tujuh tahun.'
+  - kind: text
+    folded: false
+    page: 33
+    quran_refs: []
+    text_ar: قال ابن إسحاق ثم لما مات حزقيا ملك بنى إسرائيل مرح أمرهم واختلطت احداثهم وكثر شرهم فأوحى الله تعالى إلى شعيا فقام فيهم فوعظهم وذكرهم وأخبرهم عن الله بما هو اهله وانذرهم بأسه وعقابه ان خالفوه وكذبوه.
+    text:
+      fr: 'Ibn Isḥāq a dit : puis, quand Ḥizqiyā, le roi des fils d''Israël, mourut, leur affaire se gâta, leurs méfaits se mêlèrent et leur mal se multiplia. Allah le Très-Haut fit une révélation à Shaʿyā, qui se leva parmi eux, les exhorta, leur fit le rappel, les informa d''Allah, de ce dont Il est digne, et les avertit de Sa rigueur et de Son châtiment, s''ils Lui désobéissaient et Le démentaient.'
+      en: 'Ibn Ishaq said: then, when Hizqiya, king of the children of Israel, died, their affair went to ruin, their misdeeds were mingled and their evil multiplied. Allah the Exalted sent revelation to Sha''ya, who stood up among them, admonished them, reminded them, told them of Allah, of what He is worthy of, and warned them of His might and His punishment, if they disobeyed Him and gave Him the lie.'
+      id: 'Ibnu Ishaq berkata: kemudian ketika Hizqiya, raja Bani Israil, meninggal, kacaulah urusan mereka, bercampurlah perbuatan-perbuatan buruk mereka, dan banyaklah kejahatan mereka. Allah Ta''ala memberi wahyu kepada Syu''ya, lalu ia berdiri di tengah mereka, menasihati mereka, mengingatkan mereka, memberitahukan kepada mereka tentang Allah apa yang layak bagi-Nya, dan memperingatkan mereka akan kekerasan dan hukuman-Nya jika mereka menyelisihi-Nya dan mendustakan-Nya.'
+  - kind: israiliyyat
+    folded: true
+    page: 33
+    quran_refs: []
+    text_ar: فلما فرغ من مقالته عدوا عليه وطلبوه ليقتلوه فهرب منهم فمر بشجرة فانفلقت له فدخل فيها وأدركه الشيطان فاخذ بهدبة ثوبه فابرزها فلما رأوا ذلك جاءوا بالمنشار فوضعوه على الشجرة فنشروها ونشروه معها فانا لله وإنا اليه راجعون
+    text:
+      fr: Quand il eut fini son discours, ils se jetèrent sur lui et le cherchèrent pour le tuer. Il s'enfuit d'eux et passa près d'un arbre, qui se fendit pour lui, et il y entra. Satan l'atteignit, prit la frange de son vêtement et la fit apparaître. Quand ils virent cela, ils vinrent avec la scie, la placèrent sur l'arbre, le scièrent et le scièrent avec lui. Nous sommes à Allah, et c'est à Lui que nous retournons.
+      en: When he had finished his speech, they rushed at him and sought him to kill him. He fled from them and passed by a tree, which split open for him, and he went into it. Satan reached him, took hold of the fringe of his garment and brought it out. When they saw that, they came with the saw, put it to the tree, sawed it and sawed him with it. We belong to Allah, and to Him we return.
+      id: Ketika ia selesai dari ucapannya, mereka menyerangnya dan mencarinya untuk membunuhnya. Ia lari dari mereka dan melewati sebatang pohon, lalu pohon itu terbelah baginya dan ia masuk ke dalamnya. Setan menyusulnya, memegang rumbai bajunya, dan menampakkannya. Ketika mereka melihat itu, mereka datang dengan gergaji, meletakkannya pada pohon itu, menggergajinya, dan menggergajinya bersamanya. Sungguh kita milik Allah dan sungguh kepada-Nya kita kembali.
+  quiz:
+  - block: 0
+    question:
+      ar: كم بقي من أصحاب سنحاريب معه؟
+      fr: Combien de compagnons de Sinḥārīb survécurent avec lui ?
+      en: How many of Sinharib's companions survived with him?
+      id: Berapa orang teman Sinharib yang selamat bersamanya?
+    options:
+      ar:
+      - خمسة
+      - مائة
+      - ألف
+      - لا أحد
+      fr:
+      - Cinq
+      - Cent
+      - Mille
+      - Aucun
+      en:
+      - Five
+      - A hundred
+      - A thousand
+      - None
+      id:
+      - Lima
+      - Seratus
+      - Seribu
+      - Tidak seorang pun
+  - block: 0
+    question:
+      ar: لماذا أرسل الأسرى إلى بلادهم؟
+      fr: Pourquoi les captifs furent-ils renvoyés dans leur pays ?
+      en: Why were the captives sent back to their country?
+      id: Mengapa para tawanan dikirim kembali ke negeri mereka?
+    options:
+      ar:
+      - لينذروا قومهم
+      - ليأتوا بالذهب
+      - ليبنوا مدينة
+      - ليتعلموا الطب
+      fr:
+      - Pour avertir leur peuple
+      - Pour rapporter de l'or
+      - Pour bâtir une ville
+      - Pour apprendre la médecine
+      en:
+      - To warn their people
+      - To bring gold
+      - To build a city
+      - To learn medicine
+      id:
+      - Untuk memperingatkan kaum mereka
+      - Untuk membawa emas
+      - Untuk membangun kota
+      - Untuk belajar pengobatan
+  - block: 1
+    question:
+      ar: ماذا فعل شعيا بعد موت حزقيا؟
+      fr: Que fit Shaʿyā après la mort de Ḥizqiyā ?
+      en: What did Sha'ya do after the death of Hizqiya?
+      id: Apakah yang dilakukan Syu'ya sesudah meninggalnya Hizqiya?
+    options:
+      ar:
+      - وعظ بني إسرائيل
+      - طلب الملك لنفسه
+      - سافر إلى مصر
+      - سكت عنهم
+      fr:
+      - Il exhorta les fils d'Israël
+      - Il demanda la royauté pour lui
+      - Il partit en Égypte
+      - Il se tut
+      en:
+      - He admonished the children of Israel
+      - He asked for kingship for himself
+      - He travelled to Egypt
+      - He kept silent
+      id:
+      - Ia menasihati Bani Israil
+      - Ia meminta kerajaan untuk dirinya
+      - Ia pergi ke Mesir
+      - Ia diam
