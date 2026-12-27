@@ -45,6 +45,7 @@ from .const import (
     CONF_MEDIA_PLAYER,
     CONF_RECITER,
     DOMAIN,
+    MODULE_ANBIYA,
     MODULE_FIQH,
     MODULE_HADITH,
     MODULE_HIFZ,
@@ -178,7 +179,8 @@ class GetProgressHandler(_HalaqaHandler):
     intent_type = INTENT_GET_PROGRESS
     description = (
         "Gets a person's progress in Halaqa and what is left to do today: Quran "
-        "reading (khatm), Quran memorization and revision (hifz), hadiths, fiqh. "
+        "reading (khatm), Quran memorization and revision (hifz), hadiths, fiqh, "
+        "stories of the prophets (anbiya). "
         "Use it for questions such as 'where am I in my hifz?' or 'what do I have "
         "to revise today?'"
     )
@@ -292,11 +294,25 @@ def _fiqh_facts(runtime, learner, language, chapters) -> dict[str, Any]:
     }
 
 
+def _anbiya_facts(runtime, learner, language, chapters) -> dict[str, Any]:
+    status, stories = learner.status, learner.stories
+    if status is None or stories is None:
+        return {"total": None}
+    return {
+        "percent": status.progress,
+        "read": len(status.read),
+        "total": status.total,
+        "to_read_today": [stories.titles(status.new, language)] if status.new else [],
+        "next_episode_on": _iso(status.next_date),
+    }
+
+
 _FACTS: Final = {
     MODULE_KHATM: _khatm_facts,
     MODULE_HIFZ: _hifz_facts,
     MODULE_HADITH: _hadith_facts,
     MODULE_FIQH: _fiqh_facts,
+    MODULE_ANBIYA: _anbiya_facts,
 }
 
 

@@ -20,7 +20,8 @@ Stored layout (``.storage/halaqa``)::
             "log": [{"item": "quran:surah:67", "date": "...", "grade": "good"}]
           },
           "quiz": [{"date": "...", "scope": "quran:", "questions": 10,
-                    "points": 8.5, "missed": ["quran:surah:67"]}]
+                    "points": 8.5, "missed": ["quran:surah:67"]}],
+          "readings": {"anbiya:nuh.01": "2026-12-27"}
         }
       }
     }
@@ -34,7 +35,7 @@ from typing import Any, Literal
 
 # Grades given after a review (steps 2-4): "bien su", "hésitant", "oublié".
 Grade = Literal["good", "hesitant", "forgotten"]
-ReviewKind = Literal["quran", "hadith", "fiqh"]
+ReviewKind = Literal["quran", "hadith", "fiqh", "anbiya"]
 
 
 def _date(value: str | None) -> date | None:
@@ -158,6 +159,8 @@ class LearnerData:
     review_log: list[dict[str, Any]] = field(default_factory=list)
     # Finished quizzes, oldest first (see quiz.py)
     quiz_log: list[dict[str, Any]] = field(default_factory=list)
+    # Texts read once, without reviews: key -> day (see anbiya.py)
+    readings: dict[str, date] = field(default_factory=dict)
 
     def as_dict(self) -> dict[str, Any]:
         """Serialize."""
@@ -171,6 +174,7 @@ class LearnerData:
                 "log": list(self.review_log),
             },
             "quiz": list(self.quiz_log),
+            "readings": {k: day.isoformat() for k, day in self.readings.items()},
         }
 
     @classmethod
@@ -189,4 +193,8 @@ class LearnerData:
             },
             review_log=list(review.get("log", [])),
             quiz_log=list(data.get("quiz", [])),
+            readings={
+                k: date.fromisoformat(day)
+                for k, day in data.get("readings", {}).items()
+            },
         )

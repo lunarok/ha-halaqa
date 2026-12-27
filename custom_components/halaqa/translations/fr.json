@@ -30,12 +30,13 @@
       "step": {
         "user": {
           "title": "Quel équipement ajouter ?",
-          "description": "Chaque équipement suit un module de Halaqa pour un utilisateur Home Assistant, avec sa propre progression. Les hadiths et le fiqh viendront s'ajouter à cette liste.",
+          "description": "Chaque équipement suit un module de Halaqa pour un utilisateur Home Assistant, avec sa propre progression.",
           "menu_options": {
             "khatm": "Khatm (lecture complète du Coran)",
             "hifz": "Hifz (mémorisation du Coran)",
             "hadith": "Hadith (Nawawi, Ibn Rajab, Bulugh al-Maram)",
-            "fiqh": "Fiqh (matn chafiite)"
+            "fiqh": "Fiqh (matn chafiite)",
+            "anbiya": "Anbiya (histoires des prophètes)"
           }
         },
         "khatm": {
@@ -322,6 +323,44 @@
             "kitabs": "Tous cochés : le livre entier.",
             "known_kitabs": "Leurs fasl entrent directement dans les révisions. Les kitab déjà entièrement en révision ne sont pas proposés."
           }
+        },
+        "anbiya": {
+          "title": "Ajouter les histoires des prophètes",
+          "description": "Lire les histoires des prophètes d'Ibn Kathir (al-Bidaya wa-n-Nihaya) épisode par épisode, en arabe avec une traduction. Texte intégral, les passages secondaires sont repliés. Les traductions sont des brouillons à faire relire par un enseignant : la carte l'indique.",
+          "data": {
+            "user_id": "Utilisateur",
+            "language": "Langue de la traduction",
+            "days_per_episode": "Jours par épisode",
+            "reminder_prayer": "Rappel après la prière",
+            "reminder_delay": "Délai après la prière",
+            "reminder_notify": "Notifier"
+          },
+          "data_description": {
+            "user_id": "La progression est enregistrée pour cet utilisateur Home Assistant.",
+            "language": "Affichée sous le texte arabe. « Arabe seul » n'affiche que l'arabe.",
+            "days_per_episode": "Un nouvel épisode tous les N jours (1 par défaut). La carte permet aussi de lire en avance.",
+            "reminder_prayer": "Facultatif. Horaire de Muslim Calendar : après cette prière, si le travail du jour n'est pas fait, il est proposé. Vide : pas de rappel.",
+            "reminder_delay": "Minutes après l'adhan, le temps de prier.",
+            "reminder_notify": "Appareils ou discussions qui reçoivent le message. Vide : seule l'entité « Rappel après la prière » change, pour vos automatisations."
+          }
+        },
+        "reconfigure_anbiya": {
+          "title": "Modifier Anbiya",
+          "description": "Les épisodes lus sont conservés.",
+          "data": {
+            "language": "Langue de la traduction",
+            "days_per_episode": "Jours par épisode",
+            "reminder_prayer": "Rappel après la prière",
+            "reminder_delay": "Délai après la prière",
+            "reminder_notify": "Notifier"
+          },
+          "data_description": {
+            "language": "Affichée sous le texte arabe. « Arabe seul » n'affiche que l'arabe.",
+            "days_per_episode": "Un nouvel épisode tous les N jours (1 par défaut). La carte permet aussi de lire en avance.",
+            "reminder_prayer": "Facultatif. Horaire de Muslim Calendar : après cette prière, si le travail du jour n'est pas fait, il est proposé. Vide : pas de rappel.",
+            "reminder_delay": "Minutes après l'adhan, le temps de prier.",
+            "reminder_notify": "Appareils ou discussions qui reçoivent le message. Vide : seule l'entité « Rappel après la prière » change, pour vos automatisations."
+          }
         }
       },
       "error": {
@@ -337,7 +376,8 @@
         "no_user_available_hifz": "Tous les utilisateurs Home Assistant ont déjà un hifz.",
         "no_user_available_hadith": "Tous les utilisateurs Home Assistant suivent déjà tous les recueils de hadiths.",
         "no_user_available_fiqh": "Tous les utilisateurs Home Assistant suivent déjà un livre de fiqh.",
-        "no_fiqh_book": "Aucun livre de fiqh n'a pu être lu."
+        "no_fiqh_book": "Aucun livre de fiqh n'a pu être lu.",
+        "no_user_available_anbiya": "Tous les utilisateurs Home Assistant lisent déjà les histoires des prophètes."
       }
     }
   },
@@ -509,6 +549,15 @@
       },
       "fiqh_next_review": {
         "name": "Prochaine révision de fiqh"
+      },
+      "anbiya_new_today": {
+        "name": "Épisode à lire"
+      },
+      "anbiya_read": {
+        "name": "Épisodes lus"
+      },
+      "anbiya_progress": {
+        "name": "Histoires des prophètes lues"
       }
     },
     "binary_sensor": {
@@ -523,6 +572,9 @@
       },
       "fiqh_done_today": {
         "name": "Fiqh du jour terminé"
+      },
+      "anbiya_done_today": {
+        "name": "Lecture Anbiya du jour terminée"
       }
     },
     "button": {
@@ -531,6 +583,9 @@
       },
       "start_khatm": {
         "name": "Commencer un nouveau khatm"
+      },
+      "anbiya_mark_read": {
+        "name": "Marquer l'épisode comme lu"
       }
     },
     "event": {
@@ -675,7 +730,7 @@
       "fields": {
         "items": {
           "name": "Contenus",
-          "description": "Un contenu ou un ensemble : fiqh:safina, fiqh:safina.tahara, fiqh:safina.aqida.01, hadith:nawawi40:1-10, tafsir:jalalayn:112, tajweed:nuraniyah:1-10."
+          "description": "Un contenu ou un ensemble : fiqh:safina, fiqh:safina.tahara, fiqh:safina.aqida.01, anbiya:nuh, hadith:nawawi40:1-10, tafsir:jalalayn:112, tajweed:nuraniyah:1-10."
         },
         "languages": {
           "name": "Langues",

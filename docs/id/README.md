@@ -20,7 +20,8 @@ kecepatannya.
 - [12. Bertanya kepada Assist](#12-bertanya-kepada-assist)
 - [13. Pengesahan konten oleh guru](#13-pengesahan-konten-oleh-guru)
 - [14. Kuis: menguji yang sudah dipelajari](#14-kuis-menguji-yang-sudah-dipelajari)
-- [15. Pertanyaan umum](#15-pertanyaan-umum)
+- [15. Anbiya: kisah para nabi](#15-anbiya-kisah-para-nabi)
+- [16. Pertanyaan umum](#16-pertanyaan-umum)
 
 ---
 
@@ -48,6 +49,7 @@ pilih:
    - **Hifz**: menghafal Al-Qur'an;
    - **Hadits**: kumpulan hadits (Nawawi, Ibnu Rajab, Bulughul Maram);
    - **Fikih**: matan fikih Syafi'i (Safinah, Abu Syuja', Hadhramiyyah);
+   - **Anbiya**: kisah para nabi karya Ibnu Katsir;
 2. **pengguna** Home Assistant;
 3. pengaturan modul (lihat di bawah).
 
@@ -63,7 +65,7 @@ meskipun perangkat dihapus lalu ditambahkan kembali.
 ### Mengingatkan bacaan setelah salat
 
 Dengan integrasi [Muslim Calendar](https://github.com/lunarok/muslim_calendar),
-setiap perangkat (khatam, hifz, hadits, fikih) dapat mengingatkan tugas hari
+setiap perangkat (khatam, hifz, hadits, fikih, anbiya) dapat mengingatkan tugas hari
 ini setelah salat. Pengaturannya ada di **⋮ → Konfigurasi ulang**:
 
 | Pengaturan | Fungsi |
@@ -771,7 +773,7 @@ sebutkan ruangannya, atau beri alias.
 
 ## 13. Pengesahan konten oleh guru
 
-Terjemahan fikih dan tafsir dibuat oleh AI, dan warna tajwid dihitung oleh
+Terjemahan fikih, tafsir, dan kisah para nabi dibuat oleh AI, dan warna tajwid dihitung oleh
 program. Karena itu Halaqa mencatat, untuk setiap teks dan setiap bahasa,
 **siapa yang memeriksanya dan kapan**.
 
@@ -830,14 +832,15 @@ data:
 ```
 
   Contoh lain: `fiqh:safina`, `fiqh:safina.tahara`, `fiqh:safina.aqida.01`,
-  `hadith:nawawi40:1-10`, `tafsir:jalalayn:112`.
+  `hadith:nawawi40:1-10`, `tafsir:jalalayn:112`, `anbiya:nuh`,
+  `anbiya:nuh.01`.
 - `halaqa.validation_report` menampilkan kemajuan, catatan, dan semua pengesahan
   yang dicatat di tempat Anda. Data ini dapat ditambahkan ke Halaqa agar
   bermanfaat bagi semua orang.
 
 ## 14. Kuis: menguji yang sudah dipelajari
 
-Kartu **Hifz**, **Hadith** dan **Fiqh** memiliki tombol **🎯 Kuis**. Kuis
+Kartu **Hifz**, **Hadith**, **Fiqh** dan **Anbiya** memiliki tombol **🎯 Kuis**. Kuis
 memberi 5, 10 atau 20 pertanyaan tentang apa yang **sudah dipelajari**, lebih
 sering tentang yang masih lemah (lupa, ragu-ragu).
 
@@ -846,15 +849,19 @@ sering tentang yang masih lemah (lupa, ragu-ragu).
 | Hifz | ayat berikutnya, kata yang hilang, nama surah dari sebuah ayat |
 | Hadith | kelanjutan hadits, judul hadits yang dibaca dalam bahasa Arab |
 | Fiqh | menyebutkan di luar kepala isi sebuah daftar (« fardhu wudhu ada enam »), menyebutkan jumlahnya, atau membacakan pasal yang tidak memiliki daftar |
+| Anbiya | apa yang dikatakan kisahnya, dari episode yang sudah dibaca |
 
 - Pertanyaan pilihan ganda dikoreksi oleh kartu. Untuk daftar atau teks yang
   dibacakan, Anda sendiri yang menilai setelah jawaban ditampilkan.
-- Pertanyaan diambil dari teksnya sendiri, tanpa AI. Daftar fikih hanya
+- Pada hifz, hadits, dan fikih, pertanyaan diambil dari teksnya sendiri, tanpa
+  AI. Pada **Anbiya**, pertanyaan ditulis sebelumnya oleh AI, seperti
+  terjemahannya: ini juga perlu diperiksa, dan kartu pengesahan menampilkannya
+  bersama episodenya. Daftar fikih hanya
   ditanyakan jika jumlah isinya sama dengan jumlah yang disebut dalam teks.
 - **Kuis tidak mengubah jadwal murajaah**: mengenali jawaban lebih mudah
   daripada melafalkan. Di akhir, **Murajaah hari ini** menambahkan yang belum
   dikuasai ke program hari ini.
-- Teks fikih yang masih **draf** ditandai pada setiap pertanyaan dan pada
+- Teks fikih atau kisah yang masih **draf** ditandai pada setiap pertanyaan dan pada
   hasil: jika ragu, tanyakan kepada guru sebelum menghafal jawabannya.
 - Kuis yang dihentikan sebelum selesai tidak disimpan. Kartu menampilkan hasil
   kuis terakhir yang selesai.
@@ -862,7 +869,56 @@ sering tentang yang masih lemah (lupa, ragu-ragu).
 Untuk menyembunyikan tombol: hapus centang **Kuis** di opsi kartu, atau dalam
 YAML `quiz: false`.
 
-## 15. Pertanyaan umum
+## 15. Anbiya: kisah para nabi
+
+Modul Anbiya (أنبياء, « para nabi ») mengajak membaca, episode demi episode,
+kisah para nabi karya **Ibnu Katsir** dari *al-Bidayah wan-Nihayah*, dalam bahasa
+Arab dengan terjemahan. **Teksnya lengkap**: kisahnya terlihat, sedangkan bagian
+sekunder (rangkaian ayat, sanad, riwayat lain, pembahasan, kisah dari Ahli Kitab)
+dilipat. Ketuk untuk membukanya.
+
+Untuk saat ini, modul berisi kisah **Nuh** (12 episode). Nabi-nabi lain, dari Adam
+sampai 'Isa, akan ditambahkan dalam versi-versi berikutnya. Kehidupan Nabi
+Muhammad shallallahu 'alaihi wa sallam tidak termasuk: akan ada modul tersendiri.
+
+> ⚠️ Terjemahannya masih **draf** buatan AI yang perlu diperiksa oleh guru. Kartu
+> menampilkannya di bawah setiap episode, dan
+> [pengesahan](#13-pengesahan-konten-oleh-guru) berlaku seperti pada teks lain.
+
+| Pengaturan | Fungsi |
+|---|---|
+| Bahasa terjemahan | Prancis, Inggris, Indonesia, atau hanya bahasa Arab |
+| Hari per episode | Satu episode baru setiap N hari, bawaan 1 |
+
+Ini **bacaan biasa**: episode yang sudah dibaca tidak masuk murajaah. Anda boleh
+membaca lebih dulu atau membaca ulang kapan saja. Setelah jeda, hanya satu episode
+yang ditawarkan, tanpa tunggakan.
+
+| Entitas | Isi |
+|---|---|
+| Episode untuk dibaca | episode hari ini |
+| Episode yang sudah dibaca | jumlah |
+| Kisah para nabi yang sudah dibaca | % |
+| Bacaan Anbiya hari ini selesai | `on` jika tidak ada lagi yang harus dibaca hari ini |
+| Tandai episode sudah dibaca | tombol |
+
+### Kartu « Halaqa Anbiya »
+
+```yaml
+type: custom:halaqa-anbiya-card
+language: id # opsional: fr, en, id atau ar
+display: both # both, arabic atau translation
+font_size: 28
+expand: false # true juga membuka bagian sekunder
+quiz: true
+```
+
+**🎯 Kuis** memberi pertanyaan pilihan ganda tentang episode yang ditandai sudah
+dibaca. Selama kuis, teksnya disembunyikan. Jawaban ditampilkan bersama bagian
+teks yang memuatnya, dan episode yang salah dijawab didaftar di akhir untuk dibaca
+lagi.
+
+## 16. Pertanyaan umum
 
 **Kartu menampilkan « Anda belum menjadi pembaca Halaqa ».**
 Tambahkan perangkat modul tersebut untuk pengguna ini (§ 2), atau pilih

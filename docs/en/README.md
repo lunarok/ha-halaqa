@@ -19,7 +19,8 @@ memorize and review the Quran** at home, everyone at their own pace.
 - [12. Ask Assist](#12-ask-assist)
 - [13. Have the contents validated by a teacher](#13-have-the-contents-validated-by-a-teacher)
 - [14. Quiz: test what you know](#14-quiz-test-what-you-know)
-- [15. FAQ](#15-faq)
+- [15. Anbiya: the stories of the prophets](#15-anbiya-the-stories-of-the-prophets)
+- [16. FAQ](#16-faq)
 
 ---
 
@@ -46,6 +47,7 @@ integration page, click **Add a device**, then choose:
    - **Hifz**: memorizing the Quran;
    - **Hadith**: a hadith collection (Nawawi, Ibn Rajab, Bulugh al-Maram);
    - **Fiqh**: a Shafi'i fiqh matn (Safina, Abu Shuja', Hadramiyya);
+   - **Anbiya**: the stories of the prophets by Ibn Kathir;
 2. the Home Assistant **user**;
 3. the module's settings (see below).
 
@@ -61,7 +63,7 @@ and added again.
 ### Offer the portion after a prayer
 
 With the [Muslim Calendar](https://github.com/lunarok/muslim_calendar)
-integration, each device (khatm, hifz, hadith, fiqh) can offer today's work
+integration, each device (khatm, hifz, hadith, fiqh, anbiya) can offer today's work
 after a prayer. The settings are in **⋮ → Reconfigure**:
 
 | Setting | What it does |
@@ -757,7 +759,7 @@ several share a name, say the room, or give them an alias.
 
 ## 13. Have the contents validated by a teacher
 
-The translations of the fiqh books and tafsirs were made by an AI, and the
+The translations of the fiqh books, tafsirs and stories of the prophets were made by an AI, and the
 tajweed colours are computed. So Halaqa keeps, for each text and each language,
 **who checked it and when**.
 
@@ -816,14 +818,15 @@ data:
 ```
 
   Other items: `fiqh:safina`, `fiqh:safina.tahara`, `fiqh:safina.aqida.01`,
-  `hadith:nawawi40:1-10`, `tafsir:jalalayn:112`.
+  `hadith:nawawi40:1-10`, `tafsir:jalalayn:112`,
+  `anbiya:nuh`, `anbiya:nuh.01`.
 - `halaqa.validation_report` returns the progress, the remarks and every
   validation recorded at your place. This data can be added to Halaqa, for
   everyone to benefit.
 
 ## 14. Quiz: test what you know
 
-The **Hifz**, **Hadith** and **Fiqh** cards have a **🎯 Quiz** button. It asks
+The **Hifz**, **Hadith**, **Fiqh** and **Anbiya** cards have a **🎯 Quiz** button. It asks
 5, 10 or 20 questions on what you have **already learned**, more often on your
 weak points (forgotten, hesitant).
 
@@ -832,15 +835,19 @@ weak points (forgotten, hesitant).
 | Hifz | the next verse, the missing word, the surah of a verse |
 | Hadith | how the hadith goes on, the title of a hadith read in Arabic |
 | Fiqh | name from memory the elements of a list (« the obligations of wudu' are six »), say how many there are, or recite the section when it has no list |
+| Anbiya | what the story says, on the episodes read |
 
 - Multiple-choice questions are corrected by the card. For a list or a text to
   recite, you say yourself what you had found, once the answer is shown.
-- The questions come from the texts themselves, without AI. A fiqh list is
+- In hifz, hadith and fiqh, the questions come from the texts themselves,
+  without AI. For **Anbiya**, they were written beforehand by an AI, like the
+  translations: they are to be checked too, and the validation card shows them
+  with the episode. A fiqh list is
   only asked when the number of elements found is the one the text announces.
 - **The quiz does not change the dates of your reviews**: recognizing an
   answer is easier than reciting. At the end, **Revise them today** adds what
   you missed to today's work.
-- A **draft** fiqh text is flagged at each question and with the result: if in
+- A **draft** fiqh text or story is flagged at each question and with the result: if in
   doubt, ask your teacher before learning the answer.
 - A quiz left before the end is not recorded. The card recalls the result of
   the last finished quiz.
@@ -848,7 +855,58 @@ weak points (forgotten, hesitant).
 To hide the button, untick **Quiz** in the card's options, or set `quiz: false`
 in YAML.
 
-## 15. FAQ
+## 15. Anbiya: the stories of the prophets
+
+The Anbiya module (أنبياء, « prophets ») has you read, episode by episode, the
+stories of the prophets by **Ibn Kathir**, from *al-Bidaya wa-n-Nihaya*, in
+Arabic with a translation. **The text is complete**: the story is visible, and
+the secondary passages (series of verses, chains of transmission, variants,
+discussions, reports of the people of the Book) are folded. Tap them to open
+them.
+
+For now, the module holds the story of **Nuh** (12 episodes). The other
+prophets, from Adam to 'Isa, will be added version after version. The life of the
+Prophet Muhammad - may Allah bless him and grant him peace - is not part of it:
+it will have its own module.
+
+> ⚠️ The translations are **drafts** made by an AI, to be checked by a teacher.
+> The card says so under each episode, and
+> [validation](#13-have-the-contents-validated-by-a-teacher) works as for the
+> other texts.
+
+| Setting | What it does |
+|---|---|
+| Translation language | French, English, Indonesian or Arabic only |
+| Days per episode | A new episode every N days, 1 by default |
+
+This is **simple reading**: an episode read does not come back for review. Read
+ahead or read again whenever you like. After a break, only one episode is
+offered, with nothing to catch up.
+
+| Entity | Content |
+|---|---|
+| Episode to read | today's episode |
+| Episodes read | count |
+| Stories of the prophets read | % |
+| Today's Anbiya reading done | `on` when nothing is left to read today |
+| Mark the episode as read | button |
+
+### « Halaqa Anbiya » card
+
+```yaml
+type: custom:halaqa-anbiya-card
+language: en # optional: fr, en, id or ar
+display: both # both, arabic or translation
+font_size: 28
+expand: false # true also opens the secondary passages
+quiz: true
+```
+
+The **🎯 Quiz** asks multiple-choice questions on the episodes marked as read.
+The text is hidden during the quiz. The answer comes with the passage that holds
+it, and the episodes missed are listed at the end, to be read again.
+
+## 16. FAQ
 
 **The card says « You are not a Halaqa learner yet ».**
 Add a device of that module for this user (§ 2), or pick a learner in the

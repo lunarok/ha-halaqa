@@ -1,6 +1,6 @@
 /**
  * <halaqa-quiz>: tests what the learner has already learned, in the Hifz,
- * Hadith and Fiqh cards (custom_components/halaqa/quiz.py makes the questions).
+ * Hadith, Fiqh and Anbiya cards (custom_components/halaqa/quiz.py makes the questions).
  *
  * The card corrects the answers itself. Lists and texts are recalled from
  * memory, then the learner says what they had: no machine judges a recitation.
@@ -17,7 +17,7 @@ const FONT_FAMILY = "Halaqa Amiri Quran";
 const COUNTS = [5, 10, 20];
 const TRUSTED = ["validated", "source"];
 /** Kinds whose place in the text is the answer: told with the correction only. */
-const SECRET_CONTEXT = ["which_surah", "hadith_title"];
+const SECRET_CONTEXT = ["which_surah", "hadith_title", "story"];
 
 interface Question {
   key: string;
@@ -52,7 +52,7 @@ interface FinishResult {
 @customElement("halaqa-quiz")
 export class HalaqaQuiz extends LitElement {
   @property({ attribute: false }) public hass?: HomeAssistant;
-  @property() public module: "hifz" | "hadith" | "fiqh" = "hifz";
+  @property() public module: "hifz" | "hadith" | "fiqh" | "anbiya" = "hifz";
   @property() public subentryId?: string;
   /** Language of the texts (hadith, fiqh): by default the learner's. */
   @property() public language?: string;
@@ -140,7 +140,9 @@ export class HalaqaQuiz extends LitElement {
       if (this.language && this.module !== "hifz") data.language = this.language;
       const res = await this._call<{ state: string; questions: Question[] }>("start", data);
       this._questions = res.questions;
-      if (res.state === "empty") this._message = "quiz_empty";
+      if (res.state === "empty") {
+        this._message = this.module === "anbiya" ? "quiz_empty_read" : "quiz_empty";
+      }
       else if (res.state === "downloading") this._message = "quiz_downloading";
       else if (res.state !== "ready") this._message = "quiz_error";
     } catch {
@@ -229,7 +231,7 @@ export class HalaqaQuiz extends LitElement {
   private _renderIntro() {
     const last = this._last;
     return html`<div class="title">${this._t("quiz_title")}</div>
-      <div class="sub">${this._t("quiz_intro")}</div>
+      <div class="sub">${this._t(this.module === "anbiya" ? "quiz_intro_read" : "quiz_intro")}</div>
       ${last
         ? html`<div class="sub">
             ${this._t("quiz_last", {
@@ -395,14 +397,16 @@ export class HalaqaQuiz extends LitElement {
       ${drafts ? html`<div class="warn">⚠ ${this._t("quiz_draft")}</div>` : nothing}
       ${result.missed.length
         ? html`<div>
-              <div class="title">${this._t("quiz_missed")}</div>
+              <div class="title">${this._t(this.module === "anbiya" ? "quiz_missed_read" : "quiz_missed")}</div>
               <ul>
                 ${result.missed.map(
                   (key) => html`<li><bdi>${this.itemName?.(key) ?? key}</bdi></li>`,
                 )}
               </ul>
             </div>
-            ${this._revised
+            ${this.module === "anbiya" // stories have no reviews
+              ? nothing
+              : this._revised
               ? html`<div class="sub" role="status">✓ ${this._t("quiz_revised")}</div>`
               : html`<button class="main" ?disabled=${this._busy} @click=${() => this._revise()}>
                   ${this._t("quiz_revise")}

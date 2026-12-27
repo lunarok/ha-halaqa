@@ -33,3 +33,5 @@ lists:
         out: hadith
       - in: "(fikih|fiqih|fiqh)"
         out: fiqh
+      - in: "(anbiya|kisah para nabi)"
+        out: anbiya

@@ -1,6 +1,6 @@
 /**
  * Halaqa validation card (custom:halaqa-validation-card), for the teacher:
- * the progress of the validations for every set of contents (fiqh books,
+ * the progress of the validations for every set of contents (fiqh books, stories,
  * hadith collections, tafsirs, tajweed colours), then the contents of a set
  * one after the other, the Arabic next to the translation to check.
  */
@@ -14,7 +14,7 @@ import { vt, type ValidationKey } from "./validation-i18n";
 
 const FONT_FAMILY = "Halaqa Amiri Quran";
 const LANGUAGES = ["ar", "fr", "en", "id"] as const;
-const MODULES = ["fiqh", "tafsir", "hadith", "tajweed"] as const;
+const MODULES = ["fiqh", "anbiya", "tafsir", "hadith", "tajweed"] as const;
 
 type Counts = Record<Status, number> & { total: number | null };
 

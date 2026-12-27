@@ -1,7 +1,13 @@
-/** Labels of the quiz (<halaqa-quiz>), shared by the Hifz, Hadith and Fiqh cards. */
+/** Labels of the quiz (<halaqa-quiz>), shared by the module cards. */
 
 const STRINGS = {
   en: {
+    quiz_intro_read:
+      "Questions on the episodes you have read, more often on those you missed.",
+    quiz_empty_read:
+      "Nothing to ask yet: read a first episode and mark it as read, then come back.",
+    q_story: "What does the story say?",
+    quiz_missed_read: "To read again:",
     quiz_open: "Quiz: test what I know",
     quiz_title: "Quiz",
     quiz_intro:
@@ -47,6 +53,12 @@ const STRINGS = {
     quiz_option: "Quiz (test what is already learned)",
   },
   fr: {
+    quiz_intro_read:
+      "Des questions sur les épisodes que vous avez lus, en donnant plus de chances à ceux que vous avez manqués.",
+    quiz_empty_read:
+      "Rien à demander pour l'instant : lisez un premier épisode, marquez-le comme lu, puis revenez.",
+    q_story: "Que dit le récit ?",
+    quiz_missed_read: "À relire :",
     quiz_open: "Quiz : tester ce que je sais",
     quiz_title: "Quiz",
     quiz_intro:
@@ -93,6 +105,12 @@ const STRINGS = {
     quiz_option: "Quiz (tester ce qui est déjà appris)",
   },
   id: {
+    quiz_intro_read:
+      "Pertanyaan tentang episode yang sudah Anda baca, terutama yang pernah salah dijawab.",
+    quiz_empty_read:
+      "Belum ada yang bisa ditanyakan: baca satu episode, tandai sudah dibaca, lalu kembali.",
+    q_story: "Apa yang dikatakan kisah itu?",
+    quiz_missed_read: "Untuk dibaca lagi:",
     quiz_open: "Kuis: menguji hafalan dan ilmu saya",
     quiz_title: "Kuis",
     quiz_intro:
@@ -139,6 +157,12 @@ const STRINGS = {
     quiz_option: "Kuis (menguji yang sudah dipelajari)",
   },
   ar: {
+    quiz_intro_read:
+      "أسئلة عن الحلقات التي قرأتها، مع تقديم ما أخطأت فيه.",
+    quiz_empty_read:
+      "لا يوجد ما يُسأل عنه بعد: اقرأ حلقة أولى وعلّمها كمقروءة ثم عد.",
+    q_story: "ماذا تقول القصة؟",
+    quiz_missed_read: "لإعادة القراءة:",
     quiz_open: "اختبار: ماذا أحفظ؟",
     quiz_title: "اختبار",
     quiz_intro: "أسئلة عما تعلمته من قبل، تبدأ بالأضعف. لا يغير الاختبار مواعيد المراجعة.",

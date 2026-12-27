@@ -30,12 +30,13 @@
       "step": {
         "user": {
           "title": "Perangkat apa yang ingin ditambahkan?",
-          "description": "Setiap perangkat mengikuti satu modul Halaqa untuk satu pengguna Home Assistant, dengan kemajuannya sendiri. Hadis dan fikih akan menyusul.",
+          "description": "Setiap perangkat mengikuti satu modul Halaqa untuk satu pengguna Home Assistant, dengan kemajuannya sendiri.",
           "menu_options": {
             "khatm": "Khatam (membaca Al-Qur'an lengkap)",
             "hifz": "Hifz (menghafal Al-Qur'an)",
             "hadith": "Hadits (Nawawi, Ibnu Rajab, Bulughul Maram)",
-            "fiqh": "Fikih (matan Syafi'i)"
+            "fiqh": "Fikih (matan Syafi'i)",
+            "anbiya": "Anbiya (kisah para nabi)"
           }
         },
         "khatm": {
@@ -322,6 +323,44 @@
             "kitabs": "Semua dicentang: seluruh kitab.",
             "known_kitabs": "Pasal-pasalnya langsung masuk ke pengulangan. Bab yang seluruhnya sudah diulang tidak ditampilkan."
           }
+        },
+        "anbiya": {
+          "title": "Tambahkan kisah para nabi",
+          "description": "Membaca kisah para nabi karya Ibnu Katsir (al-Bidayah wan-Nihayah) episode demi episode, dalam bahasa Arab dengan terjemahan. Teksnya lengkap, bagian sekunder dilipat. Terjemahannya masih draf yang perlu diperiksa oleh guru: kartu menampilkannya.",
+          "data": {
+            "user_id": "Pengguna",
+            "language": "Bahasa terjemahan",
+            "days_per_episode": "Hari per episode",
+            "reminder_prayer": "Pengingat setelah salat",
+            "reminder_delay": "Jeda setelah salat",
+            "reminder_notify": "Kirim notifikasi ke"
+          },
+          "data_description": {
+            "user_id": "Kemajuan disimpan untuk pengguna Home Assistant ini.",
+            "language": "Ditampilkan di bawah teks Arab. « Hanya bahasa Arab » hanya menampilkan teks Arab.",
+            "days_per_episode": "Satu episode baru setiap N hari (bawaan 1). Kartu juga memungkinkan membaca lebih dulu.",
+            "reminder_prayer": "Opsional. Waktu salat dari Muslim Calendar: setelah salat itu, tugas hari ini diingatkan jika belum selesai. Kosong: tanpa pengingat.",
+            "reminder_delay": "Menit setelah azan, agar ada waktu untuk salat.",
+            "reminder_notify": "Perangkat atau obrolan yang menerima pesan. Kosong: hanya entitas « Pengingat setelah salat » yang berubah, untuk otomasi Anda."
+          }
+        },
+        "reconfigure_anbiya": {
+          "title": "Ubah Anbiya",
+          "description": "Episode yang sudah dibaca tetap tersimpan.",
+          "data": {
+            "language": "Bahasa terjemahan",
+            "days_per_episode": "Hari per episode",
+            "reminder_prayer": "Pengingat setelah salat",
+            "reminder_delay": "Jeda setelah salat",
+            "reminder_notify": "Kirim notifikasi ke"
+          },
+          "data_description": {
+            "language": "Ditampilkan di bawah teks Arab. « Hanya bahasa Arab » hanya menampilkan teks Arab.",
+            "days_per_episode": "Satu episode baru setiap N hari (bawaan 1). Kartu juga memungkinkan membaca lebih dulu.",
+            "reminder_prayer": "Opsional. Waktu salat dari Muslim Calendar: setelah salat itu, tugas hari ini diingatkan jika belum selesai. Kosong: tanpa pengingat.",
+            "reminder_delay": "Menit setelah azan, agar ada waktu untuk salat.",
+            "reminder_notify": "Perangkat atau obrolan yang menerima pesan. Kosong: hanya entitas « Pengingat setelah salat » yang berubah, untuk otomasi Anda."
+          }
         }
       },
       "error": {
@@ -337,7 +376,8 @@
         "no_user_available_hifz": "Semua pengguna Home Assistant sudah memiliki hifz.",
         "no_user_available_hadith": "Semua pengguna Home Assistant sudah mengikuti semua kumpulan hadits.",
         "no_user_available_fiqh": "Semua pengguna Home Assistant sudah mengikuti kitab fikih.",
-        "no_fiqh_book": "Tidak ada kitab fikih yang dapat dibaca."
+        "no_fiqh_book": "Tidak ada kitab fikih yang dapat dibaca.",
+        "no_user_available_anbiya": "Semua pengguna Home Assistant sudah membaca kisah para nabi."
       }
     }
   },
@@ -509,6 +549,15 @@
       },
       "fiqh_next_review": {
         "name": "Pengulangan fikih berikutnya"
+      },
+      "anbiya_new_today": {
+        "name": "Episode untuk dibaca"
+      },
+      "anbiya_read": {
+        "name": "Episode yang sudah dibaca"
+      },
+      "anbiya_progress": {
+        "name": "Kisah para nabi yang sudah dibaca"
       }
     },
     "binary_sensor": {
@@ -523,6 +572,9 @@
       },
       "fiqh_done_today": {
         "name": "Fikih hari ini selesai"
+      },
+      "anbiya_done_today": {
+        "name": "Bacaan Anbiya hari ini selesai"
       }
     },
     "button": {
@@ -531,6 +583,9 @@
       },
       "start_khatm": {
         "name": "Mulai khatam baru"
+      },
+      "anbiya_mark_read": {
+        "name": "Tandai episode sudah dibaca"
       }
     },
     "event": {
@@ -675,7 +730,7 @@
       "fields": {
         "items": {
           "name": "Konten",
-          "description": "Satu konten atau satu kumpulan: fiqh:safina, fiqh:safina.tahara, fiqh:safina.aqida.01, hadith:nawawi40:1-10, tafsir:jalalayn:112, tajweed:nuraniyah:1-10."
+          "description": "Satu konten atau satu kumpulan: fiqh:safina, fiqh:safina.tahara, fiqh:safina.aqida.01, anbiya:nuh, hadith:nawawi40:1-10, tafsir:jalalayn:112, tajweed:nuraniyah:1-10."
         },
         "languages": {
           "name": "Bahasa",

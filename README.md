@@ -1,12 +1,13 @@
 # Halaqa
 
 Home Assistant integration to **read, memorize and review** the Quran, hadith
-and fiqh at home. Display name « Halaqa », domain `halaqa`.
+and fiqh, and read the stories of the prophets, at home. Display name « Halaqa », domain `halaqa`.
 
 > Status: the four steps are usable: khatm planning and reading card, hifz
 > (with looped listening), hadith collections (An-Nawawi's 40, Ibn Rajab's
 > additions, Bulugh al-Maram's Kitab al-Jami'), and fiqh (Shafi'i matn,
-> translations still drafts to be checked by a teacher).
+> translations still drafts to be checked by a teacher). The stories of the
+> prophets start with Nuh (drafts too).
 
 📖 **User guide**: [Français](docs/fr/README.md) · [English](docs/en/README.md) ·
 [Bahasa Indonesia](docs/id/README.md) · [العربية](docs/ar/README.md)
@@ -27,8 +28,9 @@ explains everyday use step by step.
 Add the integration once, then **add a device** from its page. Halaqa first
 asks which module the device follows, then for which Home Assistant user:
 each device is one module for one user, with its own settings and progress.
-Four modules exist, **khatm** (complete reading), **hifz** (memorization),
-**hadith** (a hadith collection) and **fiqh** (a Shafi'i matn).
+Five modules exist, **khatm** (complete reading), **hifz** (memorization),
+**hadith** (a hadith collection), **fiqh** (a Shafi'i matn) and **anbiya**
+(stories of the prophets).
 
 ### Reminder after a prayer
 
@@ -369,6 +371,20 @@ Today's new unit and reviews, then the Arabic text with its translation,
 warnings (draft, tags), Quran references and corrections to the Arabic text.
 « Read a section » opens any unit, grouped by kitab.
 
+## Anbiya (stories of the prophets)
+
+Each anbiya device reads the stories of the prophets of Ibn Kathir, one episode
+every N days. It is simple reading, without spaced repetition: `readings` keeps
+the day each episode (`anbiya:nuh.01`) was read.
+
+- One YAML file per prophet in `data/anbiya/` (format `halaqa-anbiya/1`,
+  documented in `anbiya_library.py`). An episode is a list of passages; every
+  kind other than `text` is folded in the card, none is left out.
+- `quiz` holds the questions of an episode, the right option first. They are
+  part of the text a teacher validates.
+- Available for now: Nuh. The life of the Prophet Muhammad will be a separate
+  module.
+
 ## Recordings (every card)
 
 Every card (khatm, hifz, hadith, fiqh) can record what it shows (the hifz
@@ -390,7 +406,7 @@ the built-in agent (with the sentences of
 
 | Intent | Slots (all optional) |
 |---|---|
-| `HalaqaGetProgress` | `module` (`khatm`, `hifz`, `hadith`, `fiqh`), `person` |
+| `HalaqaGetProgress` | `module` (`khatm`, `hifz`, `hadith`, `fiqh`, `anbiya`), `person` |
 | `HalaqaPlayRecitation` | `surah` (number or name), `start_verse`, `end_verse`, `repeat`, `reciter`, `person`, `player`, `area` |
 | `HalaqaStopRecitation` | `player`, `area` |
 
@@ -406,7 +422,7 @@ the built-in agent (with the sentences of
 
 `validation.py` keeps who checked each content, in each language: `draft`,
 `reviewed`, `validated` (by a named teacher) or `source` (as published). It is
-common to the fiqh units, tafsir entries, hadiths and tajweed colours (per page
+common to the fiqh units, tafsir entries, stories of the prophets, hadiths and tajweed colours (per page
 and theme); [the guide](docs/en/README.md#13-have-the-contents-validated-by-a-teacher)
 describes the card and the actions.
 
@@ -451,6 +467,7 @@ sources (checked by SHA-256):
 | Hadiths (step 3) | [HadeethEnc.com](https://hadeethenc.com), downloaded at run time, never bundled | free use, no modification, source named |
 | Fiqh matn (step 4) | [al-Maktaba al-Shamela](https://shamela.ws) books 11370 (Abu Shuja') and 6125 (Hadramiyya); the institute's booklet (Safina) | public domain (authors died centuries ago) |
 | Fiqh translations (FR, EN, ID) | made by Claude (AI) in December 2026, drafts to be checked by a teacher | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (see `data/fiqh/LICENSE.md`); the code stays GPL-3.0 |
+| Stories of the prophets | Ibn Kathir, al-Bidaya wa-n-Nihaya, Cairo ed. 1348 H, transcribed by [Arabic Wikisource](https://ar.wikisource.org); translations and quiz questions made by Claude (AI), drafts | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (see `data/anbiya/LICENSE.md`) |
 
 The **text is never modified**: the card only wraps runs of it in coloured
 spans, and the Tanzil copyright block ships in the data file. The tajweed

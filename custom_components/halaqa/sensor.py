@@ -1,4 +1,4 @@
-"""Sensors: khatm, hifz, hadith and fiqh, one set per learner and module."""
+"""Sensors: khatm, hifz, hadith, fiqh and anbiya, one set per learner and module."""
 
 from __future__ import annotations
 
@@ -18,8 +18,11 @@ from homeassistant.core import HomeAssistant
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 
 from . import HalaqaConfigEntry
+from .anbiya import episode_key
+from .anbiya_coordinator import AnbiyaLearner
 from .coordinator import LearnerStatus
 from .entity import (
+    HalaqaAnbiyaEntity,
     HalaqaFiqhEntity,
     HalaqaHadithEntity,
     HalaqaHifzEntity,
@@ -326,6 +329,55 @@ FIQH_SENSORS: tuple[FiqhSensorDescription, ...] = (
 )
 
 
+@dataclass(frozen=True, kw_only=True)
+class AnbiyaSensorDescription(SensorEntityDescription):
+    """Describe an anbiya sensor. Only called when the stories are read."""
+
+    value_fn: Callable[[AnbiyaLearner], int | float | str | None]
+    attrs_fn: Callable[[AnbiyaLearner], dict[str, Any]] | None = None
+
+
+def _episode_attrs(a: AnbiyaLearner) -> dict[str, Any]:
+    status = a.status
+    episode = a.stories.episodes[status.new] if status.new else None
+    return {
+        "item": episode_key(episode.id) if episode else None,
+        "prophet": episode.prophet if episode else None,
+        "next_new": status.next_date.isoformat() if status.next_date else None,
+        "days_per_episode": a.days_per_episode,
+        "finished": status.finished,
+    }
+
+
+ANBIYA_SENSORS: tuple[AnbiyaSensorDescription, ...] = (
+    AnbiyaSensorDescription(
+        key="anbiya_new_today",
+        # « Nuh (Noah): The flood », in the reader's language
+        value_fn=lambda a: (
+            a.stories.titles(a.status.new, a.language)[:255] if a.status.new else None
+        ),
+        attrs_fn=_episode_attrs,
+    ),
+    AnbiyaSensorDescription(
+        key="anbiya_read",
+        state_class=SensorStateClass.MEASUREMENT,
+        value_fn=lambda a: len(a.status.read),
+        attrs_fn=lambda a: {
+            "total": a.status.total,
+            "read_today": a.status.read_today,
+            "language": a.language,
+        },
+    ),
+    AnbiyaSensorDescription(
+        key="anbiya_progress",
+        native_unit_of_measurement=PERCENTAGE,
+        state_class=SensorStateClass.MEASUREMENT,
+        suggested_display_precision=0,
+        value_fn=lambda a: a.status.progress,
+    ),
+)
+
+
 async def async_setup_entry(
     hass: HomeAssistant,
     entry: HalaqaConfigEntry,
@@ -354,6 +406,12 @@ async def async_setup_entry(
     for subentry_id in fiqh.module_subentries():
         async_add_entities(
             [FiqhSensor(fiqh, subentry_id, desc) for desc in FIQH_SENSORS],
+            config_subentry_id=subentry_id,
+        )
+    anbiya = entry.runtime_data.anbiya
+    for subentry_id in anbiya.module_subentries():
+        async_add_entities(
+            [AnbiyaSensor(anbiya, subentry_id, desc) for desc in ANBIYA_SENSORS],
             config_subentry_id=subentry_id,
         )
 
@@ -439,6 +497,31 @@ class FiqhSensor(HalaqaFiqhEntity, SensorEntity):
 
     @property
     def native_value(self) -> int | float | str | date | None:
+        """Return the state."""
+        if self.learner.status is None:
+            return None
+        return self.entity_description.value_fn(self.learner)
+
+    @property
+    def extra_state_attributes(self) -> dict[str, Any] | None:
+        """Return extra attributes."""
+        if self.entity_description.attrs_fn is None or self.learner.status is None:
+            return None
+        return self.entity_description.attrs_fn(self.learner)
+
+
+class AnbiyaSensor(HalaqaAnbiyaEntity, SensorEntity):
+    """An anbiya sensor."""
+
+    entity_description: AnbiyaSensorDescription
+
+    def __init__(self, coordinator, subentry_id: str, description) -> None:
+        """Initialize."""
+        super().__init__(coordinator, subentry_id, description.key)
+        self.entity_description = description
+
+    @property
+    def native_value(self) -> int | float | str | None:
         """Return the state."""
         if self.learner.status is None:
             return None

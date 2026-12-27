@@ -30,12 +30,13 @@
       "step": {
         "user": {
           "title": "Which device do you want to add?",
-          "description": "Each device follows one Halaqa module for one Home Assistant user, with its own progress. Hadith and fiqh will join this list.",
+          "description": "Each device follows one Halaqa module for one Home Assistant user, with its own progress.",
           "menu_options": {
             "khatm": "Khatm (complete reading of the Quran)",
             "hifz": "Hifz (memorizing the Quran)",
             "hadith": "Hadith (Nawawi, Ibn Rajab, Bulugh al-Maram)",
-            "fiqh": "Fiqh (Shafi'i matn)"
+            "fiqh": "Fiqh (Shafi'i matn)",
+            "anbiya": "Anbiya (stories of the prophets)"
           }
         },
         "khatm": {
@@ -322,6 +323,44 @@
             "kitabs": "All ticked: the whole book.",
             "known_kitabs": "Their sections go straight into the reviews. Kitabs already fully in the reviews are not listed."
           }
+        },
+        "anbiya": {
+          "title": "Add the stories of the prophets",
+          "description": "Read the stories of the prophets by Ibn Kathir (al-Bidaya wa-n-Nihaya) episode by episode, in Arabic with a translation. The text is complete, secondary passages are folded. The translations are drafts to be checked by a teacher: the card says so.",
+          "data": {
+            "user_id": "User",
+            "language": "Translation language",
+            "days_per_episode": "Days per episode",
+            "reminder_prayer": "Reminder after the prayer",
+            "reminder_delay": "Delay after the prayer",
+            "reminder_notify": "Notify"
+          },
+          "data_description": {
+            "user_id": "Progress is saved for this Home Assistant user.",
+            "language": "Shown under the Arabic text. « Arabic only » shows only the Arabic.",
+            "days_per_episode": "A new episode every N days (1 by default). The card also lets you read ahead.",
+            "reminder_prayer": "Optional. A prayer time of Muslim Calendar: after that prayer, today's work is offered if it is not done. Empty: no reminder.",
+            "reminder_delay": "Minutes after the adhan, to leave time to pray.",
+            "reminder_notify": "Devices or chats that get the message. Empty: only the « Reminder after the prayer » entity changes, for your automations."
+          }
+        },
+        "reconfigure_anbiya": {
+          "title": "Change Anbiya",
+          "description": "The episodes already read are kept.",
+          "data": {
+            "language": "Translation language",
+            "days_per_episode": "Days per episode",
+            "reminder_prayer": "Reminder after the prayer",
+            "reminder_delay": "Delay after the prayer",
+            "reminder_notify": "Notify"
+          },
+          "data_description": {
+            "language": "Shown under the Arabic text. « Arabic only » shows only the Arabic.",
+            "days_per_episode": "A new episode every N days (1 by default). The card also lets you read ahead.",
+            "reminder_prayer": "Optional. A prayer time of Muslim Calendar: after that prayer, today's work is offered if it is not done. Empty: no reminder.",
+            "reminder_delay": "Minutes after the adhan, to leave time to pray.",
+            "reminder_notify": "Devices or chats that get the message. Empty: only the « Reminder after the prayer » entity changes, for your automations."
+          }
         }
       },
       "error": {
@@ -337,7 +376,8 @@
         "no_user_available_hifz": "Every Home Assistant user already has a hifz.",
         "no_user_available_hadith": "Every Home Assistant user already follows every hadith collection.",
         "no_user_available_fiqh": "Every Home Assistant user already follows a fiqh book.",
-        "no_fiqh_book": "No fiqh book could be read."
+        "no_fiqh_book": "No fiqh book could be read.",
+        "no_user_available_anbiya": "Every Home Assistant user already reads the stories of the prophets."
       }
     }
   },
@@ -509,6 +549,15 @@
       },
       "fiqh_next_review": {
         "name": "Next fiqh review"
+      },
+      "anbiya_new_today": {
+        "name": "Episode to read"
+      },
+      "anbiya_read": {
+        "name": "Episodes read"
+      },
+      "anbiya_progress": {
+        "name": "Stories of the prophets read"
       }
     },
     "binary_sensor": {
@@ -523,6 +572,9 @@
       },
       "fiqh_done_today": {
         "name": "Today's fiqh done"
+      },
+      "anbiya_done_today": {
+        "name": "Today's Anbiya reading done"
       }
     },
     "button": {
@@ -531,6 +583,9 @@
       },
       "start_khatm": {
         "name": "Start a new khatm"
+      },
+      "anbiya_mark_read": {
+        "name": "Mark the episode as read"
       }
     },
     "event": {
@@ -675,7 +730,7 @@
       "fields": {
         "items": {
           "name": "Contents",
-          "description": "A content or a set: fiqh:safina, fiqh:safina.tahara, fiqh:safina.aqida.01, hadith:nawawi40:1-10, tafsir:jalalayn:112, tajweed:nuraniyah:1-10."
+          "description": "A content or a set: fiqh:safina, fiqh:safina.tahara, fiqh:safina.aqida.01, anbiya:nuh, hadith:nawawi40:1-10, tafsir:jalalayn:112, tajweed:nuraniyah:1-10."
         },
         "languages": {
           "name": "Languages",

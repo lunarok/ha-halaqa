@@ -30,12 +30,13 @@
       "step": {
         "user": {
           "title": "ما الجهاز الذي تريد إضافته؟",
-          "description": "يتبع كل جهاز وحدة واحدة من حلقة لمستخدم واحد في Home Assistant، مع تقدّمه الخاص. ستُضاف الأحاديث والفقه إلى هذه القائمة.",
+          "description": "يتبع كل جهاز وحدة واحدة من حلقة لمستخدم واحد في Home Assistant، مع تقدّمه الخاص.",
           "menu_options": {
             "khatm": "ختمة (قراءة القرآن كاملًا)",
             "hifz": "الحفظ (حفظ القرآن)",
             "hadith": "الحديث (النووية، زوائد ابن رجب، بلوغ المرام)",
-            "fiqh": "الفقه (متن شافعي)"
+            "fiqh": "الفقه (متن شافعي)",
+            "anbiya": "Anbiya (قصص الأنبياء)"
           }
         },
         "khatm": {
@@ -322,6 +323,44 @@
             "kitabs": "إذا اختيرت كلها: الكتاب كاملًا.",
             "known_kitabs": "تدخل فصولها مباشرة في المراجعات. لا تظهر الكتب التي دخلت فصولها كلها في المراجعة."
           }
+        },
+        "anbiya": {
+          "title": "إضافة قصص الأنبياء",
+          "description": "قراءة قصص الأنبياء لابن كثير (البداية والنهاية) حلقة حلقة، بالعربية مع ترجمة. النص كامل، والمقاطع الثانوية مطوية. الترجمات مسودات تحتاج إلى مراجعة معلم، والبطاقة تبين ذلك.",
+          "data": {
+            "user_id": "المستخدم",
+            "language": "لغة الترجمة",
+            "days_per_episode": "عدد الأيام لكل حلقة",
+            "reminder_prayer": "تذكير بعد الصلاة",
+            "reminder_delay": "المدة بعد الصلاة",
+            "reminder_notify": "إرسال إشعار إلى"
+          },
+          "data_description": {
+            "user_id": "يُحفظ التقدّم لهذا المستخدم في Home Assistant.",
+            "language": "تظهر تحت النص العربي. «العربية فقط» تعرض النص العربي وحده.",
+            "days_per_episode": "حلقة جديدة كل N يوم (1 افتراضيا). وتتيح البطاقة القراءة مسبقا.",
+            "reminder_prayer": "اختياري. وقت صلاة من Muslim Calendar: بعد هذه الصلاة يُعرض عمل اليوم إن لم يُنجز. فارغ: بلا تذكير.",
+            "reminder_delay": "عدد الدقائق بعد الأذان، لترك وقت للصلاة.",
+            "reminder_notify": "الأجهزة أو المحادثات التي تصلها الرسالة. فارغ: يتغير كيان «تذكير بعد الصلاة» فقط، لاستعماله في الأتمتة."
+          }
+        },
+        "reconfigure_anbiya": {
+          "title": "تعديل Anbiya",
+          "description": "تبقى الحلقات المقروءة محفوظة.",
+          "data": {
+            "language": "لغة الترجمة",
+            "days_per_episode": "عدد الأيام لكل حلقة",
+            "reminder_prayer": "تذكير بعد الصلاة",
+            "reminder_delay": "المدة بعد الصلاة",
+            "reminder_notify": "إرسال إشعار إلى"
+          },
+          "data_description": {
+            "language": "تظهر تحت النص العربي. «العربية فقط» تعرض النص العربي وحده.",
+            "days_per_episode": "حلقة جديدة كل N يوم (1 افتراضيا). وتتيح البطاقة القراءة مسبقا.",
+            "reminder_prayer": "اختياري. وقت صلاة من Muslim Calendar: بعد هذه الصلاة يُعرض عمل اليوم إن لم يُنجز. فارغ: بلا تذكير.",
+            "reminder_delay": "عدد الدقائق بعد الأذان، لترك وقت للصلاة.",
+            "reminder_notify": "الأجهزة أو المحادثات التي تصلها الرسالة. فارغ: يتغير كيان «تذكير بعد الصلاة» فقط، لاستعماله في الأتمتة."
+          }
         }
       },
       "error": {
@@ -337,7 +376,8 @@
         "no_user_available_hifz": "لكل مستخدمي Home Assistant حفظ بالفعل.",
         "no_user_available_hadith": "كل مستخدمي Home Assistant يتابعون كل مجموعات الأحاديث بالفعل.",
         "no_user_available_fiqh": "كل مستخدمي Home Assistant يتابعون كتاب فقه بالفعل.",
-        "no_fiqh_book": "تعذّرت قراءة أي كتاب فقه."
+        "no_fiqh_book": "تعذّرت قراءة أي كتاب فقه.",
+        "no_user_available_anbiya": "جميع مستخدمي Home Assistant يقرؤون قصص الأنبياء بالفعل."
       }
     }
   },
@@ -509,6 +549,15 @@
       },
       "fiqh_next_review": {
         "name": "مراجعة الفقه التالية"
+      },
+      "anbiya_new_today": {
+        "name": "الحلقة المطلوب قراءتها"
+      },
+      "anbiya_read": {
+        "name": "الحلقات المقروءة"
+      },
+      "anbiya_progress": {
+        "name": "المقروء من قصص الأنبياء"
       }
     },
     "binary_sensor": {
@@ -523,6 +572,9 @@
       },
       "fiqh_done_today": {
         "name": "انتهى فقه اليوم"
+      },
+      "anbiya_done_today": {
+        "name": "اكتملت قراءة Anbiya لهذا اليوم"
       }
     },
     "button": {
@@ -531,6 +583,9 @@
       },
       "start_khatm": {
         "name": "بدء ختمة جديدة"
+      },
+      "anbiya_mark_read": {
+        "name": "تعليم الحلقة كمقروءة"
       }
     },
     "event": {
@@ -675,7 +730,7 @@
       "fields": {
         "items": {
           "name": "المحتوى",
-          "description": "عنصر واحد أو مجموعة: fiqh:safina أو fiqh:safina.tahara أو fiqh:safina.aqida.01 أو hadith:nawawi40:1-10 أو tafsir:jalalayn:112 أو tajweed:nuraniyah:1-10."
+          "description": "عنصر واحد أو مجموعة: fiqh:safina أو fiqh:safina.tahara أو fiqh:safina.aqida.01, anbiya:nuh أو hadith:nawawi40:1-10 أو tafsir:jalalayn:112 أو tajweed:nuraniyah:1-10."
         },
         "languages": {
           "name": "اللغات",
