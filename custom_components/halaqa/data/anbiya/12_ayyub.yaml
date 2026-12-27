@@ -1,0 +1,790 @@
+format: halaqa-anbiya/1
+prophet:
+  id: ayyub
+  order: 12
+  title:
+    ar: أيوب عليه السلام
+    fr: Ayyub (Job)
+    en: Ayyub (Job)
+    id: Ayyub
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 1, p. 220-225, Le Caire 1348 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-27'
+    license: CC-BY-SA-4.0
+episodes:
+- id: ayyub.01
+  title:
+    ar: نسب أيوب
+    fr: La lignée d'Ayyūb
+    en: The lineage of Ayyub
+    id: Nasab Ayyub
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 220
+    quran_refs:
+    - 6:84
+    - 4:163
+    text_ar: §قصة أيوب عليه السلام§ قال ابن إسحاق كان رجلا من الروم وهو أيوب بن موص بن زراح بن العيص بن إسحاق ابن إبراهيم الخليل. وقال غيره هو أيوب بن موص بن رعويل بن العيص بن إسحاق بن يعقوب وقيل غير ذلك في نسبه. وحكى ابن عساكر أن أمه بنت لوط عليه السلام. وقيل كان أبوه ممن آمن بإبراهيم عليه السلام يوم ألقى في النار فلم تحرقه والمشهور الأول لأنه من ذرية إبراهيم كما قررنا عند قوله تعالى ﴿وَمِنْ ذُرِّيَّتِهِ داوُدَ وَسُلَيْمانَ وَأَيُّوبَ وَيُوسُفَ وَمُوسى وَهارُونَ﴾ الآيات من أن الصحيح أن الضمير عائد على إبراهيم دون نوح عليهما السلام. وهو من الأنبياء المنصوص على الإيحاء اليهم في سورة النساء في قوله تعالى ﴿إِنّا أَوْحَيْنا إِلَيْكَ كَما أَوْحَيْنا إِلى نُوحٍ وَالنَّبِيِّينَ مِنْ بَعْدِهِ وَأَوْحَيْنا إِلى إِبْراهِيمَ وَإِسْماعِيلَ وَإِسْحاقَ وَيَعْقُوبَ وَالْأَسْباطِ وَعِيسى وَأَيُّوبَ﴾ الآية فالصحيح أنه من سلالة العيص بن إسحاق وامرأته قيل اسمها ليا بنت يعقوب وقيل رحمه بنت أفرائيم. وقيل منشا بن يوسف بن يعقوب. وهذا أشهر فلهذا ذكرناه هاهنا. ثم نعطف بذكر أنبياء بنى إسرائيل بعد ذكر قصته ان شاء الله وبه الثقة وعليه التكلان.
+    text:
+      fr: 'L''histoire d''Ayyūb, sur lui la paix
+
+
+        Ibn Isḥāq a dit : c''était un homme des Rūm, et c''est Ayyūb ibn Mūṣ ibn Zarāḥ ibn al-ʿĪṣ ibn Isḥāq ibn Ibrāhīm, l''ami intime. Un autre a dit : c''est Ayyūb ibn Mūṣ ibn Raʿwīl ibn al-ʿĪṣ ibn Isḥāq ibn Yaʿqūb. On a dit autre chose encore sur sa lignée. Ibn ʿAsākir a rapporté que sa mère était la fille de Lūṭ, sur lui la paix. On a dit : son père était de ceux qui crurent en Ibrāhīm, sur lui la paix, le jour où il fut jeté dans le feu et que celui-ci ne le brûla pas.
+
+
+        Le plus connu est le premier avis, car il est de la descendance d''Ibrāhīm, comme nous l''avons établi à propos de la parole du Très-Haut {et parmi sa descendance, Dāwūd, Sulaymān, Ayyūb, Yūsuf, Mūsā et Hārūn}, et les versets qui suivent : ce qui est juste, c''est que le pronom renvoie à Ibrāhīm et non à Nūḥ, sur eux deux la paix. Il est de ceux des prophètes dont il est dit expressément qu''ils ont reçu la révélation, dans la sourate an-Nisāʾ, dans la parole du Très-Haut : {Nous t''avons fait la révélation comme Nous l''avons faite à Nūḥ et aux prophètes après lui. Nous avons fait la révélation à Ibrāhīm, Ismāʿīl, Isḥāq, Yaʿqūb, aux Tribus, à ʿĪsā et à Ayyūb}, le verset.
+
+
+        Ce qui est juste, c''est donc qu''il est de la lignée d''al-ʿĪṣ ibn Isḥāq. Quant à sa femme, on a dit que son nom était Liyā, fille de Yaʿqūb ; on a dit : Raḥma, fille d''Afrāʾīm ; et on a dit : de Manshā, fils de Yūsuf, fils de Yaʿqūb. C''est le plus connu, et c''est pourquoi nous l''avons mentionné ici. Puis nous reviendrons à la mention des prophètes des fils d''Isrāʾīl, après avoir mentionné son histoire, si Allah le veut. En Lui est la confiance et sur Lui l''on s''appuie.'
+      en: 'The story of Ayyub, upon him be peace
+
+
+        Ibn Ishaq said: he was a man of the Rum, and he is Ayyub ibn Mus ibn Zarah ibn al-''Is ibn Ishaq ibn Ibrahim, the close friend. Another said: he is Ayyub ibn Mus ibn Ra''wil ibn al-''Is ibn Ishaq ibn Ya''qub. Other things were said about his lineage. Ibn ''Asakir related that his mother was the daughter of Lut, upon him be peace. It was said: his father was one of those who believed in Ibrahim, upon him be peace, on the day he was thrown into the fire and it did not burn him.
+
+
+        The best known is the first view, because he is of the descendants of Ibrahim, as we established at the words of the Exalted {and among his descendants Dawud, Sulayman, Ayyub, Yusuf, Musa and Harun}, and the verses that follow: what is correct is that the pronoun refers to Ibrahim and not to Nuh, upon them both be peace. He is one of the prophets of whom it is stated explicitly that they received revelation, in Surat an-Nisa'', in the words of the Exalted: {We have sent revelation to you as We sent revelation to Nuh and the prophets after him. We sent revelation to Ibrahim, Isma''il, Ishaq, Ya''qub, the Tribes, ''Isa and Ayyub}, the verse.
+
+
+        What is correct, then, is that he is of the line of al-''Is ibn Ishaq. As for his wife, it was said that her name was Liya, daughter of Ya''qub; it was said: Rahma, daughter of Afra''im; and it was said: of Mansha, son of Yusuf, son of Ya''qub. This is the best known, and that is why we have mentioned him here. Then we will return to the mention of the prophets of the children of Isra''il, after mentioning his story, if Allah wills. In Him is trust and on Him is reliance.'
+      id: 'Kisah Ayyub ''alaihissalam
+
+
+        Ibnu Ishaq berkata: ia seorang laki-laki dari bangsa Rum, yaitu Ayyub bin Mush bin Zarah bin al-''Ish bin Ishaq bin Ibrahim al-Khalil. Yang lain berkata: ia Ayyub bin Mush bin Ra''wil bin al-''Ish bin Ishaq bin Ya''qub. Dan dikatakan selain itu tentang nasabnya. Ibnu ''Asakir menceritakan bahwa ibunya adalah putri Luth ''alaihissalam. Dikatakan: ayahnya termasuk orang yang beriman kepada Ibrahim ''alaihissalam pada hari ia dilemparkan ke dalam api dan api itu tidak membakarnya.
+
+
+        Yang masyhur adalah yang pertama, karena ia termasuk keturunan Ibrahim, sebagaimana telah kami tetapkan pada firman Allah Ta''ala {dan dari keturunannya Dawud, Sulaiman, Ayyub, Yusuf, Musa, dan Harun}, dan ayat-ayat sesudahnya: yang benar, kata ganti itu kembali kepada Ibrahim, bukan Nuh, ''alaihimassalam. Ia termasuk nabi-nabi yang disebutkan secara tegas menerima wahyu dalam surah an-Nisa'', dalam firman Allah Ta''ala: {Sesungguhnya Kami mewahyukan kepadamu sebagaimana Kami mewahyukan kepada Nuh dan nabi-nabi sesudahnya. Kami mewahyukan kepada Ibrahim, Isma''il, Ishaq, Ya''qub, suku-suku itu, ''Isa, dan Ayyub}, dan seterusnya.
+
+
+        Maka yang benar, ia dari keturunan al-''Ish bin Ishaq. Adapun istrinya, dikatakan namanya Liya binti Ya''qub; dikatakan Rahmah binti Afra''im; dan dikatakan binti Mansya bin Yusuf bin Ya''qub. Ini yang lebih masyhur, karena itu kami menyebutkannya di sini. Kemudian kami akan beralih menyebutkan nabi-nabi Bani Israil setelah menyebutkan kisahnya, insya Allah. Kepada-Nya kepercayaan dan kepada-Nya kita bersandar.'
+  - kind: text
+    folded: false
+    page: 221
+    quran_refs:
+    - 21:83-84
+    - 38:41-44
+    text_ar: قال الله تعالى ﴿وَأَيُّوبَ إِذْ نادى رَبَّهُ أَنِّي مَسَّنِيَ الضُّرُّ وَأَنْتَ أَرْحَمُ الرّاحِمِينَ * فَاسْتَجَبْنا لَهُ فَكَشَفْنا ما بِهِ مِنْ ضُرٍّ وَآتَيْناهُ أَهْلَهُ وَمِثْلَهُمْ مَعَهُمْ رَحْمَةً مِنْ عِنْدِنا وَذِكْرى لِلْعابِدِينَ﴾ وقال تعالى في سورة ص ﴿وَاُذْكُرْ عَبْدَنا أَيُّوبَ إِذْ نادى رَبَّهُ أَنِّي مَسَّنِيَ الشَّيْطانُ بِنُصْبٍ وَعَذابٍ * اُرْكُضْ بِرِجْلِكَ هذا مُغْتَسَلٌ بارِدٌ وَشَرابٌ * وَوَهَبْنا لَهُ أَهْلَهُ وَمِثْلَهُمْ مَعَهُمْ رَحْمَةً مِنّا وَذِكْرى لِأُولِي الْأَلْبابِ * وَخُذْ بِيَدِكَ ضِغْثاً فَاضْرِبْ بِهِ وَلا تَحْنَثْ إِنّا وَجَدْناهُ صابِراً نِعْمَ الْعَبْدُ إِنَّهُ أَوّابٌ﴾
+    text:
+      fr: 'Allah le Très-Haut a dit : {Et Ayyūb, quand il appela son Seigneur : Le mal m''a touché, et Tu es le plus miséricordieux des miséricordieux. Nous l''exauçâmes, écartâmes le mal qu''il avait et lui rendîmes sa famille, et autant encore avec elle, par miséricorde de Notre part et comme un rappel pour les adorateurs}. Et le Très-Haut a dit dans la sourate Ṣād : {Et mentionne Notre serviteur Ayyūb, quand il appela son Seigneur : Satan m''a touché de peine et de tourment. Frappe de ton pied : voici une eau fraîche pour te laver et pour boire. Et Nous lui donnâmes sa famille, et autant encore avec elle, par miséricorde de Notre part et comme un rappel pour ceux qui sont doués d''intelligence. Prends dans ta main une gerbe, frappe avec elle et ne manque pas à ton serment. Nous l''avons trouvé patient. Quel excellent serviteur ! Il revenait sans cesse}.'
+      en: 'Allah the Exalted said: {And Ayyub, when he called to his Lord: Harm has touched me, and You are the most merciful of the merciful. We answered him, removed the harm he had and restored to him his family, and as many again with them, as a mercy from Us and a reminder for the worshippers}. And the Exalted said in Surat Sad: {And mention Our servant Ayyub, when he called to his Lord: Satan has touched me with distress and torment. Strike with your foot: here is cool water to wash with and to drink. And We gave him his family, and as many again with them, as a mercy from Us and a reminder for people of understanding. Take in your hand a bundle, strike with it and do not break your oath. We found him patient. What an excellent servant! He turned back constantly}.'
+      id: 'Allah Ta''ala berfirman: {Dan Ayyub, ketika ia menyeru Tuhannya: Aku telah ditimpa kesusahan, dan Engkau Maha Penyayang di antara para penyayang. Maka Kami mengabulkannya, lalu Kami hilangkan kesusahan yang menimpanya, dan Kami kembalikan keluarganya kepadanya, dan sebanyak itu lagi bersama mereka, sebagai rahmat dari Kami dan sebagai peringatan bagi para penyembah}. Dan Allah Ta''ala berfirman dalam surah Shad: {Dan ingatlah hamba Kami Ayyub, ketika ia menyeru Tuhannya: Sesungguhnya setan menimpakan kepadaku kepayahan dan siksaan. Hentakkanlah kakimu: inilah air yang sejuk untuk mandi dan untuk minum. Dan Kami anugerahkan kepadanya keluarganya, dan sebanyak itu lagi bersama mereka, sebagai rahmat dari Kami dan peringatan bagi orang-orang yang berakal. Ambillah dengan tanganmu seikat rumput, lalu pukullah dengannya dan janganlah engkau melanggar sumpah. Sesungguhnya Kami mendapatinya orang yang sabar. Sebaik-baik hamba! Sesungguhnya ia senantiasa kembali}.'
+  - kind: discussion
+    folded: true
+    page: 221
+    quran_refs: []
+    text_ar: وروى ابن عساكر من طريق الكلبي أنه قال أول نبي بعث إدريس. ثم نوح. ثم إبراهيم. ثم إسماعيل. ثم إسحاق. ثم يعقوب. ثم يوسف. ثم لوط. ثم هود. ثم صالح. ثم شعيب. ثم موسى وهارون. ثم الياس. ثم اليسع. ثم عرفي (في نسخة عربي) بن سويلخ بن أفرائيم بن يوسف بن يعقوب. ثم يونس بن متى من بنى يعقوب. ثم أيوب بن زراح (في نسخة راذح) بن آموص بن ليفرز بن العيص بن إسحاق بن إبراهيم. وفي بعض هذا الترتيب نظر فان هودا وصالحا المشهور أنهما بعد نوح. وقبل إبراهيم والله أعلم.
+    text:
+      fr: 'Ibn ʿAsākir a rapporté, par la voie d''al-Kalbī, qu''il a dit : le premier prophète envoyé fut Idrīs. Puis Nūḥ. Puis Ibrāhīm. Puis Ismāʿīl. Puis Isḥāq. Puis Yaʿqūb. Puis Yūsuf. Puis Lūṭ. Puis Hūd. Puis Ṣāliḥ. Puis Shuʿayb. Puis Mūsā et Hārūn. Puis Ilyās. Puis al-Yasaʿ. Puis ʿUrfī (Dans une copie : ʿArabī) ibn Suwaylikh ibn Afrāʾīm ibn Yūsuf ibn Yaʿqūb. Puis Yūnus ibn Mattā, des fils de Yaʿqūb. Puis Ayyūb ibn Zarāḥ (Dans une copie : Rādhiḥ) ibn Āmūṣ ibn Līfarz ibn al-ʿĪṣ ibn Isḥāq ibn Ibrāhīm. Une partie de cet ordre est discutable, car il est connu que Hūd et Ṣāliḥ sont après Nūḥ et avant Ibrāhīm. Allah sait mieux.'
+      en: 'Ibn ''Asakir reported, by way of al-Kalbi, that he said: the first prophet sent was Idris. Then Nuh. Then Ibrahim. Then Isma''il. Then Ishaq. Then Ya''qub. Then Yusuf. Then Lut. Then Hud. Then Salih. Then Shu''ayb. Then Musa and Harun. Then Ilyas. Then al-Yasa''. Then ''Urfi (In one copy: ''Arabi) ibn Suwaylikh ibn Afra''im ibn Yusuf ibn Ya''qub. Then Yunus ibn Matta, of the sons of Ya''qub. Then Ayyub ibn Zarah (In one copy: Radhih) ibn Amus ibn Lifarz ibn al-''Is ibn Ishaq ibn Ibrahim. Some of this order is open to question, because it is well known that Hud and Salih came after Nuh and before Ibrahim. Allah knows best.'
+      id: 'Ibnu ''Asakir meriwayatkan dari jalan al-Kalbi bahwa ia berkata: nabi pertama yang diutus adalah Idris. Kemudian Nuh. Kemudian Ibrahim. Kemudian Isma''il. Kemudian Ishaq. Kemudian Ya''qub. Kemudian Yusuf. Kemudian Luth. Kemudian Hud. Kemudian Shalih. Kemudian Syu''aib. Kemudian Musa dan Harun. Kemudian Ilyas. Kemudian al-Yasa''. Kemudian ''Urfi (Dalam satu naskah: ''Arabi) bin Suwailikh bin Afra''im bin Yusuf bin Ya''qub. Kemudian Yunus bin Matta dari keturunan Ya''qub. Kemudian Ayyub bin Zarah (Dalam satu naskah: Radzih) bin Amush bin Lifarz bin al-''Ish bin Ishaq bin Ibrahim. Sebagian urutan ini perlu ditinjau, karena yang masyhur, Hud dan Shalih itu sesudah Nuh dan sebelum Ibrahim. Allah lebih mengetahui.'
+  quiz:
+  - block: 0
+    question:
+      ar: من ذرية أي نبي أيوب على القول المشهور؟
+      fr: De la descendance de quel prophète est Ayyūb, selon l'avis le plus connu ?
+      en: Of which prophet's descendants is Ayyub, by the best-known view?
+      id: Dari keturunan nabi siapakah Ayyub menurut pendapat yang masyhur?
+    options:
+      ar:
+      - إبراهيم
+      - صالح
+      - هود
+      - شعيب
+      fr:
+      - Ibrāhīm
+      - Ṣāliḥ
+      - Hūd
+      - Shuʿayb
+      en:
+      - Ibrahim
+      - Salih
+      - Hud
+      - Shu'ayb
+      id:
+      - Ibrahim
+      - Shalih
+      - Hud
+      - Syu'aib
+  - block: 0
+    question:
+      ar: في أي سورة ذكر أيوب مع الأنبياء الموحى إليهم؟
+      fr: Dans quelle sourate Ayyūb est-il cité parmi les prophètes qui ont reçu la révélation ?
+      en: In which sura is Ayyub named among the prophets who received revelation?
+      id: Dalam surah apa Ayyub disebut di antara para nabi yang menerima wahyu?
+    options:
+      ar:
+      - النساء
+      - الكهف
+      - الفاتحة
+      - الملك
+      fr:
+      - an-Nisāʾ
+      - al-Kahf
+      - al-Fātiḥa
+      - al-Mulk
+      en:
+      - an-Nisa'
+      - al-Kahf
+      - al-Fatiha
+      - al-Mulk
+      id:
+      - an-Nisa'
+      - al-Kahfi
+      - al-Fatihah
+      - al-Mulk
+  - block: 1
+    question:
+      ar: بماذا نادى أيوب ربه؟
+      fr: Par quels mots Ayyūb appela-t-il son Seigneur ?
+      en: With what words did Ayyub call to his Lord?
+      id: Dengan ucapan apa Ayyub menyeru Tuhannya?
+    options:
+      ar:
+      - مسني الضر وأنت أرحم الراحمين
+      - رب اشرح لي صدري
+      - رب هب لي ملكا
+      - رب زدني علما
+      fr:
+      - Le mal m'a touché, et Tu es le plus miséricordieux des miséricordieux
+      - Seigneur, ouvre-moi la poitrine
+      - Seigneur, accorde-moi un royaume
+      - Seigneur, accrois ma science
+      en:
+      - Harm has touched me, and You are the most merciful of the merciful
+      - My Lord, open my breast for me
+      - My Lord, grant me a kingdom
+      - My Lord, increase me in knowledge
+      id:
+      - Aku telah ditimpa kesusahan, dan Engkau Maha Penyayang di antara para penyayang
+      - Ya Tuhanku, lapangkanlah dadaku
+      - Ya Tuhanku, anugerahilah aku kerajaan
+      - Ya Tuhanku, tambahkanlah ilmuku
+- id: ayyub.02
+  title:
+    ar: بلاء أيوب
+    fr: L'épreuve d'Ayyūb
+    en: The trial of Ayyub
+    id: Ujian Ayyub
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 221
+    quran_refs: []
+    text_ar: قال علماء التفسير والتاريخ وغيرهم كان أيوب رجلا كثير المال من سائر صنوفه وأنواعه من الانعام والعبيد والمواشي والأراضي المتسعة بأرض البثينة من أرض حوران. وحكى ابن عساكر أنها كلها كانت له وكان له أولاد وأهلون كثير فسلب من ذلك جميعه وابتلى في جسده بأنواع البلاء ولم يبق منه عضو سليم سوى قلبه ولسانه. يذكر الله عز وجل بهما وهو في ذلك كله صابر محتسب ذاكر لله عز وجل في ليله ونهاره وصباحه ومسائة. وطال مرضه حتى عافه الجليس وأوحش منه الأنيس وأخرج من بلده وألقى على مزبلة خارجها وانقطع عنه الناس ولم يبق أحد يحنو عليه سوى زوجته كانت ترعى له حقه وتعرف قديم إحسانه اليها وشفقته عليها فكانت تتردد اليه فتصلح من شأنه وتعينه على قضاء حاجته وتقوم بمصلحته. وضعف حالها وقل مالها حتى كانت تخدم الناس بالأجر لتطعمه وتقوم بأوده رضي الله عنها وأرضاها وهي صابرة معه على ما حل بهما من فراق المال والولد وما يختص بها من المصيبة بالزوج وضيق ذات اليد وخدمة الناس بعد السعادة والنعمة والخدمة والحرمة فانا لله وإنا اليه راجعون.
+    text:
+      fr: 'Les savants du commentaire et de l''histoire, et d''autres, ont dit : Ayyūb était un homme aux biens nombreux, de toutes les sortes et de tous les genres : bétail, esclaves, troupeaux et vastes terres, dans la terre d''al-Bathaniyya [la source écrit « al-Buthayna »], au pays du Ḥawrān. Ibn ʿAsākir a rapporté qu''elle était tout entière à lui. Il avait des enfants et une famille nombreuse. Tout cela lui fut ôté, et il fut éprouvé dans son corps par toutes sortes de maux. Il ne lui resta aucun membre sain, hormis son cœur et sa langue, par lesquels il se rappelait Allah, Puissant et Majestueux. Et en tout cela, il était patient, comptait sur la récompense et se rappelait Allah, Puissant et Majestueux, nuit et jour, matin et soir.
+
+
+        Sa maladie dura, au point que le compagnon l''évita et que l''ami intime le délaissa. Il fut chassé de sa ville et jeté sur un dépotoir, hors d''elle. Les gens se coupèrent de lui, et il ne resta personne pour avoir de la tendresse pour lui, hormis son épouse. Elle respectait son droit et reconnaissait sa bonté ancienne envers elle et sa compassion pour elle. Elle revenait sans cesse auprès de lui, prenait soin de son état, l''aidait à accomplir ses besoins et veillait à son bien. Son état à elle s''affaiblit et son argent diminua, au point qu''elle servait les gens contre salaire pour le nourrir et subvenir à ses besoins, qu''Allah soit satisfait d''elle et la satisfasse. Elle patientait avec lui devant ce qui les avait frappés tous deux, la perte des biens et des enfants, et ce qui la touchait en propre : le malheur de son époux, la gêne, le service des gens après le bonheur, le bienfait, le fait d''être servie et le respect. Nous sommes à Allah et c''est à Lui que nous retournons.'
+      en: 'The scholars of commentary and history, and others, said: Ayyub was a man of much wealth, of all its sorts and kinds: livestock, slaves, herds and wide lands, in the land of al-Bathaniyya [the source has "al-Buthayna"], in the country of Hawran. Ibn ''Asakir related that all of it was his. He had children and a large family. All of that was taken from him, and he was tried in his body with all sorts of affliction. No limb of his remained sound but his heart and his tongue, with which he remembered Allah, Mighty and Majestic. And in all that he was patient, counting on the reward and remembering Allah, Mighty and Majestic, night and day, morning and evening.
+
+
+        His illness lasted until the companion avoided him and the intimate friend deserted him. He was driven out of his town and thrown on a refuse heap outside it. The people cut themselves off from him, and no one was left to feel tenderness for him but his wife. She kept his right and recognised his long-standing goodness to her and his compassion for her. She kept coming back to him, saw to his state, helped him to relieve himself and looked after his good. Her own state weakened and her money grew little, until she served people for a wage to feed him and provide for him, may Allah be pleased with her and please her. She was patient with him in what had befallen them both, the loss of wealth and children, and what touched her in particular: the affliction of her husband, straitened means, and serving people after happiness, favour, being served and being respected. We belong to Allah and to Him we return.'
+      id: 'Para ulama tafsir dan sejarah serta lainnya berkata: Ayyub adalah seorang yang banyak hartanya dari segala jenis dan macamnya, berupa binatang ternak, budak, kawanan ternak, dan tanah yang luas di tanah al-Batsaniyyah [dalam sumber tertulis "al-Butsainah"] di negeri Hauran. Ibnu ''Asakir menceritakan bahwa semuanya itu miliknya. Ia mempunyai anak-anak dan keluarga yang banyak. Lalu semua itu diambil darinya, dan ia diuji pada tubuhnya dengan berbagai macam bala. Tidak tersisa darinya satu anggota pun yang sehat selain hati dan lisannya, yang dengan keduanya ia mengingat Allah ''Azza wa Jalla. Dan dalam semua itu ia sabar, mengharap pahala, dan mengingat Allah ''Azza wa Jalla pada malam dan siangnya, pagi dan petangnya.
+
+
+        Sakitnya berlangsung lama hingga teman duduk menjauhinya dan sahabat karib meninggalkannya. Ia dikeluarkan dari negerinya dan dilemparkan ke tempat sampah di luarnya. Orang-orang memutuskan diri darinya, dan tidak tersisa seorang pun yang iba kepadanya selain istrinya. Ia menjaga hak suaminya dan mengenal kebaikannya yang lama kepadanya dan kasih sayangnya kepadanya. Ia terus datang kepadanya, mengurus keadaannya, membantunya menunaikan hajatnya, dan mengurus kemaslahatannya. Keadaannya melemah dan hartanya berkurang hingga ia melayani orang dengan upah untuk memberinya makan dan mencukupi kebutuhannya, semoga Allah meridainya dan menjadikannya rida. Ia bersabar bersamanya atas apa yang menimpa keduanya, berupa kehilangan harta dan anak, dan apa yang khusus menimpanya, yaitu musibah suaminya, sempitnya penghidupan, dan melayani orang setelah kebahagiaan, kenikmatan, dilayani, dan dihormati. Sesungguhnya kita milik Allah dan sesungguhnya kepada-Nya kita kembali.'
+  - kind: text
+    folded: false
+    page: 222
+    quran_refs: []
+    text_ar: وقد ثبت في الصحيح أن رسول الله ﷺ قال (أشد الناس بلاء الأنبياء. ثم الصالحون. ثم الأمثل فالأمثل يبتلى الرجل على حسب دينه فان كان في دينه صلابة زيد في بلائه). ولم يزد هذا كله أيوب عليه السلام الا صبرا واحتسابا وحمدا وشكرا حتى أن المثل ليضرب بصبره عليه السلام ويضرب المثل أيضا بما حصل له من أنواع البلايا *
+    text:
+      fr: 'Il est établi, dans le Recueil authentique, que le Messager d''Allah, qu''Allah prie sur lui et le salue, a dit : « Les gens les plus durement éprouvés sont les prophètes, puis les vertueux, puis les meilleurs après eux, et ainsi de suite. L''homme est éprouvé à la mesure de sa religion : si sa religion est ferme, on ajoute à son épreuve. » Tout cela n''ajouta à Ayyūb, sur lui la paix, que patience, attente de la récompense, louange et gratitude, au point que l''on cite en exemple sa patience, sur lui la paix, et que l''on cite aussi en exemple les sortes d''épreuves qui lui arrivèrent.'
+      en: 'It is established in the Sahih that the Messenger of Allah, may Allah bless him and grant him peace, said: "The people most severely tried are the prophets, then the righteous, then the best after them, and so on. A man is tried according to his religion: if there is firmness in his religion, his trial is increased." All this only increased Ayyub, upon him be peace, in patience, counting on the reward, praise and gratitude, so much so that his patience, upon him be peace, is cited as a proverb, and the kinds of affliction that came to him are also cited as a proverb.'
+      id: 'Telah tetap dalam ash-Shahih bahwa Rasulullah shallallahu ''alaihi wa sallam bersabda: "Manusia yang paling berat ujiannya adalah para nabi, kemudian orang-orang saleh, kemudian yang terbaik berikutnya, dan seterusnya. Seseorang diuji menurut agamanya: jika dalam agamanya ada keteguhan, ditambah ujiannya." Semua ini tidak menambah kepada Ayyub ''alaihissalam kecuali kesabaran, pengharapan pahala, pujian, dan syukur, sampai-sampai kesabarannya ''alaihissalam dijadikan perumpamaan, dan berbagai macam bala yang menimpanya juga dijadikan perumpamaan.'
+  - kind: israiliyyat
+    folded: true
+    page: 222
+    quran_refs: []
+    text_ar: وقد روى عن وهب ابن منبه وغيره من علماء بنى إسرائيل في قصة أيوب خبر طويل في كيفية ذهاب ماله وولده وبلائه في جسده والله أعلم بصحته * وعن مجاهد أنه قال كان أيوب عليه السلام أول من أصابه الجدري وقد اختلفوا في مدة بلواه على أقوال فزعم وهب أنه ابتلى ثلاث سنين لا تزيد ولا تنقص. وقال أنس ابتلى سبع سنين وأشهرا وألقى على مزبلة لبني إسرائيل تختلف الدواب في جسده حتى فرج الله عنه وعظم له الأجر وأحسن الثناء عليه. وقال حميد مكث في بلواه ثمانية عشرة سنة.
+    text:
+      fr: 'On a rapporté de Wahb ibn Munabbih et d''autres parmi les savants des fils d''Isrāʾīl, dans l''histoire d''Ayyūb, un long récit sur la façon dont s''en allèrent ses biens et ses enfants et sur l''épreuve de son corps. Allah sait mieux s''il est authentique. De Mujāhid, qu''il a dit : Ayyūb, sur lui la paix, fut le premier que la variole atteignit.
+
+
+        On a divergé sur la durée de son épreuve, en plusieurs avis. Wahb a prétendu qu''il fut éprouvé trois ans, ni plus ni moins. Anas a dit : il fut éprouvé sept ans et quelques mois et jeté sur un dépotoir des fils d''Isrāʾīl ; les bêtes allaient et venaient dans son corps, jusqu''à ce qu''Allah le délivre, rende immense sa récompense et fasse de lui un bel éloge. Ḥumayd a dit : il demeura dans son épreuve dix-huit ans.'
+      en: 'There has been related from Wahb ibn Munabbih and others among the scholars of the children of Isra''il, in the story of Ayyub, a long account of how his wealth and children went and of the affliction in his body. Allah knows best whether it is authentic. From Mujahid, that he said: Ayyub, upon him be peace, was the first whom smallpox struck.
+
+
+        They differed over the length of his affliction, in several views. Wahb claimed that he was tried for three years, no more and no less. Anas said: he was tried for seven years and some months and thrown on a refuse heap of the children of Isra''il; creatures came and went in his body, until Allah relieved him, made his reward immense and praised him well. Humayd said: he remained in his affliction eighteen years.'
+      id: 'Telah diriwayatkan dari Wahb bin Munabbih dan lainnya dari ulama Bani Israil dalam kisah Ayyub sebuah berita panjang tentang bagaimana lenyapnya harta dan anaknya serta bala pada tubuhnya. Allah lebih mengetahui kesahihannya. Dari Mujahid bahwa ia berkata: Ayyub ''alaihissalam adalah orang pertama yang terkena cacar.
+
+
+        Mereka berselisih tentang lamanya ujiannya dalam beberapa pendapat. Wahb mengklaim bahwa ia diuji tiga tahun, tidak lebih dan tidak kurang. Anas berkata: ia diuji tujuh tahun dan beberapa bulan, dan dilemparkan ke tempat sampah Bani Israil; binatang-binatang keluar masuk di tubuhnya, hingga Allah memberinya kelapangan, membesarkan pahalanya, dan memujinya dengan baik. Humaid berkata: ia berada dalam ujiannya delapan belas tahun.'
+  - kind: variant
+    folded: true
+    page: 222
+    quran_refs:
+    - 21:83
+    text_ar: وقال السدي تساقط لحمه حتى لم يبق إلا العظم والعصب فكانت امرأته تأتيه بالرماد تفرشه تحته فلما طال عليها قالت (يا أيوب لو دعوت ربك لفرج عنك فقال قد عشت سبعين سنة صحيحا فهو قليل لله أن أصبر له سبعين سنة) فجزعت من هذا الكلام وكانت تخدم الناس بالأجر وتطعم أيوب عليه السلام ثم إن الناس لم يكونوا يستخدمونها لعلمهم أنها امرأة أيوب خوفا أن ينالهم من بلائه أو تعديهم بمخالطته فلما لم تجد أحدا يستخدمها عمدت فباعت لبعض بنات الاشراف احدى ضفيرتيها بطعام طيب كثير فأتت به أيوب فقال من أين لك هذا وأنكره فقالت خدمت به أناسا فلما كان الغد لم تجد أحدا فباعت الضفيرة الأخرى بطعام فأتته به فأنكره أيضا وحلف لا يأكله حتى تخبره من أين لها هذا الطعام فكشفت عن رأسها خمارها فلما رأى رأسها محلوقا قال في دعائه ﴿أَنِّي مَسَّنِيَ الضُّرُّ وَأَنْتَ أَرْحَمُ الرّاحِمِينَ﴾
+    text:
+      fr: 'As-Suddī a dit : sa chair tomba, au point qu''il ne resta que les os et les nerfs. Sa femme venait à lui avec de la cendre qu''elle étendait sous lui. Quand cela dura trop pour elle, elle dit : « Ô Ayyūb, si tu invoquais ton Seigneur, Il te délivrerait. » Il dit : « J''ai vécu soixante-dix ans en bonne santé ; ce serait donc peu, pour Allah, que je patiente soixante-dix ans. » Elle fut accablée de cette parole. Elle servait les gens contre salaire et nourrissait Ayyūb, sur lui la paix. Puis les gens ne la prirent plus à leur service, car ils savaient qu''elle était la femme d''Ayyūb, de peur que quelque chose de son épreuve ne les atteigne ou qu''elle ne les contamine en le fréquentant.
+
+
+        Quand elle ne trouva plus personne qui la prenne à son service, elle alla vendre à une fille des nobles l''une de ses deux tresses contre une nourriture bonne et abondante. Elle l''apporta à Ayyūb. Il dit : D''où as-tu cela ? et il en fut inquiet. Elle dit : J''ai servi des gens pour l''avoir. Le lendemain, elle ne trouva personne et vendit l''autre tresse contre de la nourriture. Elle la lui apporta ; il en fut encore inquiet et jura de n''en pas manger avant qu''elle ne l''informe d''où elle avait cette nourriture. Elle découvrit sa tête de son voile. Quand il vit sa tête rasée, il dit, dans son invocation : {Le mal m''a touché, et Tu es le plus miséricordieux des miséricordieux}.'
+      en: 'As-Suddi said: his flesh fell away until only bone and sinew were left. His wife would come to him with ashes that she spread under him. When this had lasted long for her, she said: "O Ayyub, if you called on your Lord, He would relieve you." He said: "I have lived seventy years in health; it is little, then, for Allah that I be patient for Him seventy years." She was distressed at this word. She used to serve people for a wage and feed Ayyub, upon him be peace. Then the people no longer took her into service, because they knew that she was the wife of Ayyub, for fear that something of his affliction might reach them or that she might infect them through mixing with him.
+
+
+        When she found no one to take her into service, she went and sold to one of the daughters of the nobles one of her two braids for good and plentiful food. She brought it to Ayyub. He said: From where do you have this? and he was troubled by it. She said: I served some people for it. The next day she found no one and sold the other braid for food. She brought it to him; he was again troubled by it and swore not to eat it until she told him from where she had this food. She uncovered her head of its veil. When he saw her head shaven, he said in his supplication: {Harm has touched me, and You are the most merciful of the merciful}.'
+      id: 'As-Suddi berkata: dagingnya berjatuhan hingga tidak tersisa kecuali tulang dan urat. Istrinya datang kepadanya membawa abu yang ia hamparkan di bawahnya. Ketika hal itu telah lama baginya, ia berkata: "Wahai Ayyub, seandainya engkau berdoa kepada Tuhanmu, niscaya Dia memberimu kelapangan." Ia berkata: "Aku telah hidup tujuh puluh tahun dalam keadaan sehat; maka sedikitlah bagi Allah bila aku bersabar untuk-Nya tujuh puluh tahun." Ia bersedih karena ucapan ini. Ia melayani orang dengan upah dan memberi makan Ayyub ''alaihissalam. Kemudian orang-orang tidak lagi mempekerjakannya karena mereka tahu ia istri Ayyub, khawatir terkena sebagian balanya atau ia menulari mereka karena bergaul dengannya.
+
+
+        Ketika ia tidak menemukan seorang pun yang mempekerjakannya, ia pergi menjual salah satu dari dua kepang rambutnya kepada salah seorang putri bangsawan dengan makanan yang baik dan banyak. Ia membawanya kepada Ayyub. Ia berkata: Dari mana engkau memperoleh ini? dan ia merasa curiga. Istrinya berkata: Aku melayani beberapa orang untuk mendapatkannya. Keesokan harinya ia tidak menemukan seorang pun, lalu menjual kepang yang lain dengan makanan. Ia membawanya kepadanya; ia kembali curiga dan bersumpah tidak akan memakannya sebelum istrinya memberitahukan dari mana ia memperoleh makanan ini. Maka ia menyingkapkan kerudung dari kepalanya. Ketika ia melihat kepalanya tercukur, ia berkata dalam doanya: {Aku telah ditimpa kesusahan, dan Engkau Maha Penyayang di antara para penyayang}.'
+  - kind: variant
+    folded: true
+    page: 222
+    quran_refs: []
+    text_ar: وقال ابن أبى حاتم حدثنا أبى حدثنا أبو سلمة حدثنا جرير بن حازم عن عبد الله بن عبيد بن عمير قال كان لأيوب اخوان فجاءا يوما فلم يستطيعا ان يدنوا منه من ريحه فقاما من بعيد فقال أحدهما لصاحبه لو كان الله علم من أيوب خيرا ما ابتلاه بهذا فجزع أيوب من قولهما جزعا لم يجزع من شيء قط قال (اللهمّ ان كنت تعلم أنى لم أبت ليلة قط شبعانا وأنا أعلم مكان جائع فصدقني فصدق من السماء وهما يسمعان ثم قال (اللهمّ ان كنت تعلم أنى لم يكن لي قميصان قط وأنا أعلم مكان عار فصدقني فصدق من السماء وهما يسمعان) ثم قال اللهمّ بعزتك وخر ساجدا فقال اللهمّ بعزتك لا أرفع رأسي أبدا حتى تكشف عنى فما رفع رأسه حتى كشف عنه.
+    text:
+      fr: 'Ibn Abī Ḥātim a dit : mon père nous a rapporté, Abū Salama nous a rapporté, Jarīr ibn Ḥāzim nous a rapporté, d''après ʿAbd Allāh ibn ʿUbayd ibn ʿUmayr, qui a dit : Ayyūb avait deux frères. Ils vinrent un jour et ne purent s''approcher de lui à cause de son odeur. Ils se tinrent donc au loin. L''un d''eux dit à son compagnon : Si Allah avait su quelque bien d''Ayyūb, Il ne l''aurait pas éprouvé par cela. Ayyūb fut accablé de leur parole comme il ne l''avait jamais été de rien. Il dit : « Ô Allah, si Tu sais que je n''ai jamais passé une nuit rassasié en sachant où se trouvait un affamé, confirme ma parole. » Et sa parole fut confirmée du ciel, tandis qu''ils entendaient tous deux. Puis il dit : « Ô Allah, si Tu sais que je n''ai jamais eu deux chemises en sachant où se trouvait quelqu''un sans vêtement, confirme ma parole. » Et sa parole fut confirmée du ciel, tandis qu''ils entendaient tous deux. Puis il dit : Ô Allah, par Ta puissance ! et il tomba prosterné. Il dit : Ô Allah, par Ta puissance, je ne relèverai jamais la tête avant que Tu n''aies écarté cela de moi. Et il ne releva pas la tête avant que cela ne fût écarté de lui.'
+      en: 'Ibn Abi Hatim said: my father reported to us, Abu Salama reported to us, Jarir ibn Hazim reported to us, from ''Abd Allah ibn ''Ubayd ibn ''Umayr, who said: Ayyub had two brothers. They came one day and could not come near him because of his smell. So they stood at a distance. One of them said to his companion: If Allah had known any good of Ayyub, He would not have tried him with this. Ayyub was distressed at their words as he had never been at anything. He said: "O Allah, if You know that I never spent a night having eaten my fill while I knew where someone was hungry, then confirm my word." And his word was confirmed from heaven while the two of them heard. Then he said: "O Allah, if You know that I never had two shirts while I knew where someone was without clothing, then confirm my word." And his word was confirmed from heaven while the two of them heard. Then he said: O Allah, by Your might! and fell down in prostration. He said: O Allah, by Your might, I will never raise my head until You remove this from me. And he did not raise his head until it was removed from him.'
+      id: 'Ibnu Abi Hatim berkata: ayahku menceritakan kepada kami, Abu Salamah menceritakan kepada kami, Jarir bin Hazim menceritakan kepada kami, dari ''Abdullah bin ''Ubaid bin ''Umair, ia berkata: Ayyub mempunyai dua saudara. Suatu hari keduanya datang dan tidak sanggup mendekatinya karena baunya. Maka keduanya berdiri dari jauh. Salah seorang berkata kepada temannya: Seandainya Allah mengetahui suatu kebaikan pada Ayyub, Dia tidak akan mengujinya dengan ini. Ayyub bersedih karena ucapan keduanya dengan kesedihan yang tidak pernah ia rasakan karena apa pun. Ia berkata: "Ya Allah, jika Engkau mengetahui bahwa aku tidak pernah bermalam satu malam pun dalam keadaan kenyang sedang aku mengetahui tempat seorang yang lapar, maka benarkanlah aku." Maka ia dibenarkan dari langit, sedang keduanya mendengar. Kemudian ia berkata: "Ya Allah, jika Engkau mengetahui bahwa aku tidak pernah mempunyai dua baju sedang aku mengetahui tempat seorang yang tidak berpakaian, maka benarkanlah aku." Maka ia dibenarkan dari langit, sedang keduanya mendengar. Kemudian ia berkata: Ya Allah, demi kemuliaan-Mu! dan ia tersungkur bersujud. Ia berkata: Ya Allah, demi kemuliaan-Mu, aku tidak akan mengangkat kepalaku selamanya sampai Engkau menghilangkannya dariku. Maka ia tidak mengangkat kepalanya sampai hal itu dihilangkan darinya.'
+  quiz:
+  - block: 0
+    question:
+      ar: ما الذي بقي سليما من جسد أيوب؟
+      fr: Qu'est-ce qui resta sain dans le corps d'Ayyūb ?
+      en: What remained sound in the body of Ayyub?
+      id: Apa yang tetap sehat pada tubuh Ayyub?
+    options:
+      ar:
+      - قلبه ولسانه
+      - يداه ورجلاه
+      - عيناه وأذناه
+      - ظهره ورأسه
+      fr:
+      - Son cœur et sa langue
+      - Ses mains et ses pieds
+      - Ses yeux et ses oreilles
+      - Son dos et sa tête
+      en:
+      - His heart and his tongue
+      - His hands and his feet
+      - His eyes and his ears
+      - His back and his head
+      id:
+      - Hati dan lisannya
+      - Kedua tangan dan kakinya
+      - Kedua mata dan telinganya
+      - Punggung dan kepalanya
+  - block: 0
+    question:
+      ar: من بقي يعتني بأيوب في مرضه؟
+      fr: Qui resta pour prendre soin d'Ayyūb dans sa maladie ?
+      en: Who remained to care for Ayyub in his illness?
+      id: Siapa yang tetap merawat Ayyub ketika ia sakit?
+    options:
+      ar:
+      - زوجته
+      - أولاده
+      - جيرانه
+      - عبيده
+      fr:
+      - Son épouse
+      - Ses enfants
+      - Ses voisins
+      - Ses serviteurs
+      en:
+      - His wife
+      - His children
+      - His neighbours
+      - His servants
+      id:
+      - Istrinya
+      - Anak-anaknya
+      - Tetangganya
+      - Pelayan-pelayannya
+  - block: 1
+    question:
+      ar: من أشد الناس بلاء كما في الحديث؟
+      fr: Selon le hadith, qui sont les gens les plus durement éprouvés ?
+      en: According to the hadith, who are the people most severely tried?
+      id: Menurut hadis, siapakah manusia yang paling berat ujiannya?
+    options:
+      ar:
+      - الأنبياء
+      - الملوك
+      - الأغنياء
+      - المسافرون
+      fr:
+      - Les prophètes
+      - Les rois
+      - Les riches
+      - Les voyageurs
+      en:
+      - The prophets
+      - Kings
+      - The rich
+      - Travellers
+      id:
+      - Para nabi
+      - Para raja
+      - Orang-orang kaya
+      - Para musafir
+- id: ayyub.03
+  title:
+    ar: كشف البلاء
+    fr: La délivrance
+    en: The relief
+    id: Diangkatnya bala
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 222
+    quran_refs:
+    - '38:42'
+    text_ar: وقال ابن أبى حاتم وابن جرير جميعا حدثنا يونس بن عبد الأعلى انبئنا ابن وهب أخبرنى نافع بن يزيد عن عقيل عن الزهري عن أنس بن مالك أن النبي ﷺ قال (إن نبي الله أيوب لبث به بلاؤه ثماني عشرة سنة فرفضه القريب والبعيد إلا رجلين من إخوانه كانا من أخص إخوانه له كانا يغدوان اليه ويروحان فقال أحدهما لصاحبه يعلم الله لقد أذنب أيوب ذنبا ما أذنبه أحد من العالمين. قال له صاحبه وما ذاك قال منذ ثماني عشر سنة لم يرحمه ربه فيكشف ما به. فلما راحا اليه لم يصبر الرجل حتى ذكر ذلك له فقال أيوب لا أدرى ما تقول غير أن الله عز وجل يعلم أنى كنت أمر على الرجلين يتنازعان فيذكران الله فارجع الى بيتي فأكفر عنهما كراهية أن يذكرا الله إلا في حق. قال وكان يخرج في حاجته فإذا قضاها أمسكت امرأته بيده حتى يرجع فلما كان ذات يوم أبطأت عليه فأوحى الله الى أيوب في مكانه ﴿اُرْكُضْ بِرِجْلِكَ هذا مُغْتَسَلٌ بارِدٌ وَشَرابٌ﴾ فاستبطأته فتلقته تنظر وأقبل عليها قد أذهب الله ما به من البلاء وهو على أحسن ما كان فلما رأته قالت أي بارك الله فيك هل رأيت بنى الله هذا المبتلى فو الله على ذلك ما رأيت رجلا أشبه به منك إذ كان صحيحا قال فانى أنا هو. قال وكان له أندران اندر للقمح واندر للشعير فبعث الله سحابتين فلما كانت إحداهما على اندر القمح أفرغت فيه الذهب حتى فاض وأفرغت الأخرى في اندر الشعير الورق حتى فاض. هذا لفظ ابن جرير وهكذا رواه بتمامه ابن حبان في صحيحه عن محمد بن الحسن بن قتيبة عن حرملة عن ابن وهب به. وهذا غريب رفعه جدا. والأشبه أن يكون موقوفا.
+    text:
+      fr: 'Ibn Abī Ḥātim et Ibn Jarīr ont dit tous deux : Yūnus ibn ʿAbd al-Aʿlā nous a rapporté, Ibn Wahb nous a informés, Nāfiʿ ibn Yazīd m''a informé, d''après ʿUqayl, d''après az-Zuhrī, d''après Anas ibn Mālik, que le Prophète, qu''Allah prie sur lui et le salue, a dit : « Le prophète d''Allah Ayyūb resta dans son épreuve dix-huit ans. Le proche et le lointain le rejetèrent, sauf deux hommes de ses frères, qui étaient parmi les plus proches de ses frères ; ils venaient à lui le matin et le soir. L''un d''eux dit à son compagnon : Allah sait qu''Ayyūb a commis un péché que nul dans les mondes n''a commis. Son compagnon lui dit : Et qu''est-ce que cela ? Il dit : Depuis dix-huit ans, son Seigneur ne lui a pas fait miséricorde en écartant ce qu''il a. Quand ils vinrent à lui le soir, l''homme ne se contint pas et le lui mentionna. Ayyūb dit : Je ne sais ce que tu dis. Mais Allah, Puissant et Majestueux, sait que je passais auprès de deux hommes qui se disputaient et qui mentionnaient Allah ; je retournais alors chez moi et j''expiais pour eux deux, de peur qu''Allah ne soit mentionné autrement qu''en toute vérité.
+
+
+        Il sortait pour son besoin et, quand il l''avait accompli, sa femme lui tenait la main jusqu''à ce qu''il revienne. Un jour, il tarda à revenir à elle. Allah révéla à Ayyūb, là où il était : {Frappe de ton pied : voici une eau fraîche pour te laver et pour boire}. Elle trouva qu''il tardait et alla à sa rencontre, en regardant. Il vint vers elle, Allah ayant fait partir l''épreuve qu''il avait, plus beau qu''il n''avait jamais été. Quand elle le vit, elle dit : Qu''Allah te bénisse ! As-tu vu le prophète [lire : nabī, la source écrit « banī »] d''Allah, cet homme éprouvé ? Par Allah, je n''ai pas vu d''homme qui lui ressemble plus que toi, du temps où il était en bonne santé. Il dit : C''est moi.
+
+
+        Il avait deux aires, une aire pour le blé et une aire pour l''orge. Allah envoya deux nuages. Quand l''un fut au-dessus de l''aire du blé, il y versa de l''or jusqu''à ce qu''elle déborde, et l''autre versa, dans l''aire de l''orge, de l''argent jusqu''à ce qu''elle déborde. »
+
+
+        Ce sont les termes d''Ibn Jarīr. Ibn Ḥibbān l''a rapporté ainsi en entier dans son Recueil authentique, d''après Muḥammad ibn al-Ḥasan ibn Qutayba, d''après Ḥarmala, d''après Ibn Wahb. Le faire remonter au Prophète est très étrange. Le plus vraisemblable est que cela s''arrête à un Compagnon.'
+      en: 'Ibn Abi Hatim and Ibn Jarir both said: Yunus ibn ''Abd al-A''la reported to us, Ibn Wahb informed us, Nafi'' ibn Yazid informed me, from ''Uqayl, from az-Zuhri, from Anas ibn Malik, that the Prophet, may Allah bless him and grant him peace, said: "The prophet of Allah Ayyub remained in his affliction eighteen years. The near and the distant rejected him, except two men of his brothers, who were among the closest of his brothers to him; they used to come to him morning and evening. One of them said to his companion: Allah knows that Ayyub has committed a sin that no one in the worlds has committed. His companion said to him: And what is that? He said: For eighteen years his Lord has not had mercy on him and removed what he has. When they came to him in the evening, the man could not contain himself and mentioned it to him. Ayyub said: I do not know what you are saying. But Allah, Mighty and Majestic, knows that I used to pass by two men who were disputing and mentioning Allah; then I would return to my house and make expiation for them both, for fear that Allah be mentioned except in what is true.
+
+
+        He used to go out for his need, and when he had finished, his wife would hold his hand until he came back. One day he was slow in returning to her. Allah revealed to Ayyub, where he was: {Strike with your foot: here is cool water to wash with and to drink}. She found him slow and went to meet him, looking. He came towards her, Allah having taken away the affliction he had, more handsome than he had ever been. When she saw him, she said: May Allah bless you! Have you seen the prophet [read: nabi, the source has "bani"] of Allah, this afflicted man? By Allah, I have not seen a man more like him than you, when he was in health. He said: I am he.
+
+
+        He had two threshing floors, a floor for wheat and a floor for barley. Allah sent two clouds. When one of them was over the wheat floor, it poured gold into it until it overflowed, and the other poured silver into the barley floor until it overflowed."
+
+
+        This is the wording of Ibn Jarir. Ibn Hibban reported it like this in full in his Sahih, from Muhammad ibn al-Hasan ibn Qutayba, from Harmala, from Ibn Wahb. Tracing it back to the Prophet is very strange. What is more likely is that it stops at a Companion.'
+      id: 'Ibnu Abi Hatim dan Ibnu Jarir keduanya berkata: Yunus bin ''Abdil A''la menceritakan kepada kami, Ibnu Wahb memberitakan kepada kami, Nafi'' bin Yazid mengabarkan kepadaku, dari ''Uqail, dari az-Zuhri, dari Anas bin Malik, bahwa Nabi shallallahu ''alaihi wa sallam bersabda: "Sesungguhnya nabi Allah Ayyub berada dalam ujiannya selama delapan belas tahun. Orang dekat dan orang jauh menolaknya kecuali dua laki-laki dari saudara-saudaranya yang termasuk saudara terdekatnya; keduanya datang kepadanya pagi dan petang. Salah seorang berkata kepada temannya: Allah mengetahui bahwa Ayyub telah melakukan suatu dosa yang tidak pernah dilakukan seorang pun di seluruh alam. Temannya berkata kepadanya: Apakah itu? Ia berkata: Sejak delapan belas tahun Tuhannya tidak merahmatinya dan menghilangkan apa yang menimpanya. Ketika keduanya datang kepadanya pada petang hari, orang itu tidak tahan hingga menyebutkan hal itu kepadanya. Ayyub berkata: Aku tidak tahu apa yang engkau katakan. Hanya saja Allah ''Azza wa Jalla mengetahui bahwa aku dahulu melewati dua orang yang bertengkar lalu menyebut Allah; maka aku kembali ke rumahku dan membayar kafarat untuk keduanya, karena tidak suka Allah disebut kecuali dalam kebenaran.
+
+
+        Ia biasa keluar untuk hajatnya, dan apabila telah selesai, istrinya memegang tangannya hingga ia kembali. Pada suatu hari ia lama tidak kembali kepadanya. Allah mewahyukan kepada Ayyub di tempatnya: {Hentakkanlah kakimu: inilah air yang sejuk untuk mandi dan untuk minum}. Istrinya merasa ia terlambat, lalu menyongsongnya sambil melihat-lihat. Ia datang menghadapnya, sedang Allah telah menghilangkan bala yang menimpanya, dan ia lebih tampan daripada sebelumnya. Ketika melihatnya, istrinya berkata: Semoga Allah memberkahimu! Apakah engkau melihat nabi [baca: nabi, dalam sumber tertulis "bani"] Allah, orang yang diuji ini? Demi Allah, aku tidak pernah melihat seorang laki-laki yang lebih mirip dengannya ketika ia sehat daripada engkau. Ia berkata: Akulah dia.
+
+
+        Ia mempunyai dua tempat pengirikan, satu untuk gandum dan satu untuk jelai. Allah mengirim dua awan. Ketika salah satunya berada di atas pengirikan gandum, ia mencurahkan emas ke dalamnya hingga melimpah, dan yang lain mencurahkan perak ke dalam pengirikan jelai hingga melimpah."
+
+
+        Ini lafaz Ibnu Jarir. Demikian pula Ibnu Hibban meriwayatkannya secara lengkap dalam Shahihnya, dari Muhammad bin al-Hasan bin Qutaibah, dari Harmalah, dari Ibnu Wahb. Memarfu''kannya sangat gharib. Yang lebih mendekati, ia mauquf.'
+  - kind: hadith
+    folded: true
+    page: 223
+    quran_refs: []
+    text_ar: وقال ابن أبى حاتم حدثنا أبى ثنا موسى بن إسماعيل حدثنا حماد انبئنا على بن زيد عن يوسف بن مهران عن ابن عباس قال وألبسه الله حلة من الجنة فتنحى أيوب وجلس في ناحية وجاءت امرأته فلم تعرفه فقالت يا عبد الله هذا المبتلى الّذي كان هاهنا لعل الكلاب ذهبت به أو الذئاب وجعلت تكلمه ساعة قال ولعل أنا أيوب قالت أتسخر منى يا عبد الله فقال ويحك أنا أيوب قد رد الله عليّ جسدي. قال ابن عباس ورد الله عليه ماله وولده بأعيانهم ومثلهم معهم. وقال وهب بن منبه. أوحى الله اليه قد رددت عليك أهلك ومالك ومثلهم معهم فاغتسل بهذا الماء فان فيه شفاءك وقرب عن صحابتك قربانا واستغفر لهم فإنهم قد عصوني فيك رواه ابن أبى حاتم. وقال ابن أبى حاتم ثنا أبو زرعة حدثنا عمرو بن مرزوق حدثنا همام عن قتادة عن النضر بن أنس عن بشير بن نهيك عن أبى هريرة عن النبي ﷺ قال (لما عافى الله أيوب عليه السلام أمطر عليه جرادا من ذهب فجعل يأخذ بيده ويجعل في ثوبه قال فقيل له يا أيوب أما تشبع. قال يا رب ومن يشبع من رحمتك. وهكذا رواه الامام أحمد عن ابى داود الطيالسي وعبد الصمد عن همام عن قتادة به. ورواه ابن حبان في صحيحه عن عبد الله بن محمد الأزدي عن إسحاق بن راهويه عن عبد الصمد به ولم يخرجه أحد من أصحاب الكتب وهو على شرط الصحيح فالله أعلم. وقال الامام أحمد ثنا سفيان عن أبى الزناد عن الأعرج عن أبى هريرة أرسل على أيوب رجل من جراد من ذهب فجعل يقبضها في ثوبه فقيل يا أيوب ألم يكفك ما أعطيناك قال أي رب ومن يستغنى عن فضلك. هذا موقوف. وقد روى عن أبى هريرة من وجه آخر مرفوعا.
+    text:
+      fr: 'Ibn Abī Ḥātim a dit : mon père nous a rapporté, Mūsā ibn Ismāʿīl nous a rapporté, Ḥammād nous a rapporté, ʿAlī ibn Zayd nous a informés, d''après Yūsuf ibn Mihrān, d''après Ibn ʿAbbās, qui a dit : Allah le revêtit d''un habit du Paradis. Ayyūb s''écarta et s''assit à l''écart. Sa femme vint et ne le reconnut pas. Elle dit : Ô serviteur d''Allah, cet homme éprouvé qui était ici, peut-être les chiens l''ont-ils emporté, ou les loups ? Et elle lui parla un moment. Il dit : Et peut-être est-ce moi, Ayyūb. Elle dit : Te moques-tu de moi, ô serviteur d''Allah ? Il dit : Malheur à toi, je suis Ayyūb ! Allah m''a rendu mon corps.
+
+
+        Ibn ʿAbbās a dit : Allah lui rendit ses biens et ses enfants, eux-mêmes, et autant encore avec eux. Wahb ibn Munabbih a dit : Allah lui révéla : Je t''ai rendu ta famille et tes biens, et autant encore avec eux. Lave-toi donc avec cette eau, car il y a en elle ta guérison. Offre un sacrifice pour tes compagnons et demande pour eux le pardon, car ils M''ont désobéi à ton sujet. Ibn Abī Ḥātim l''a rapporté.
+
+
+        Ibn Abī Ḥātim a dit : Abū Zurʿa nous a rapporté, ʿAmr ibn Marzūq nous a rapporté, Hammām nous a rapporté, d''après Qatāda, d''après an-Naḍr ibn Anas, d''après Bashīr ibn Nahīk, d''après Abū Hurayra, d''après le Prophète, qu''Allah prie sur lui et le salue, qui a dit : « Quand Allah guérit Ayyūb, sur lui la paix, Il fit pleuvoir sur lui des sauterelles d''or. Il se mit à en prendre de sa main et à en mettre dans son vêtement. On lui dit : Ô Ayyūb, n''es-tu pas rassasié ? Il dit : Ô Seigneur, et qui se rassasie de Ta miséricorde ? » L''imam Aḥmad l''a rapporté ainsi, d''après Abū Dāwūd aṭ-Ṭayālisī et ʿAbd aṣ-Ṣamad, d''après Hammām, d''après Qatāda. Ibn Ḥibbān l''a rapporté dans son Recueil authentique, d''après ʿAbd Allāh ibn Muḥammad al-Azdī, d''après Isḥāq ibn Rāhawayh, d''après ʿAbd aṣ-Ṣamad. Aucun des auteurs des Livres ne l''a consigné, et il répond aux conditions du Recueil authentique. Allah sait mieux.
+
+
+        L''imam Aḥmad a dit : Sufyān nous a rapporté, d''après Abū az-Zinād, d''après al-Aʿraj, d''après Abū Hurayra : On envoya sur Ayyūb un vol de sauterelles d''or. Il se mit à les saisir dans son vêtement. On dit : Ô Ayyūb, ce que Nous t''avons donné ne te suffit-il pas ? Il dit : Ô Seigneur, et qui peut se passer de Ta grâce ? Cela s''arrête au Compagnon. On l''a rapporté d''Abū Hurayra par une autre voie, en le faisant remonter au Prophète.'
+      en: 'Ibn Abi Hatim said: my father reported to us, Musa ibn Isma''il reported to us, Hammad reported to us, ''Ali ibn Zayd informed us, from Yusuf ibn Mihran, from Ibn ''Abbas, who said: Allah clothed him in a garment of Paradise. Ayyub moved away and sat to one side. His wife came and did not recognise him. She said: O servant of Allah, this afflicted man who was here, perhaps the dogs have taken him, or the wolves? And she talked to him for a while. He said: And perhaps I am Ayyub. She said: Are you mocking me, O servant of Allah? He said: Woe to you, I am Ayyub! Allah has restored my body to me.
+
+
+        Ibn ''Abbas said: Allah restored to him his wealth and his children, the very same, and as many again with them. Wahb ibn Munabbih said: Allah revealed to him: I have restored to you your family and your wealth, and as many again with them. So wash with this water, for in it is your healing. Offer a sacrifice for your companions and ask forgiveness for them, for they have disobeyed Me over you. Ibn Abi Hatim reported it.
+
+
+        Ibn Abi Hatim said: Abu Zur''a reported to us, ''Amr ibn Marzuq reported to us, Hammam reported to us, from Qatada, from an-Nadr ibn Anas, from Bashir ibn Nahik, from Abu Hurayra, from the Prophet, may Allah bless him and grant him peace, who said: "When Allah healed Ayyub, upon him be peace, He rained on him locusts of gold. He began to take them with his hand and put them in his garment. It was said to him: O Ayyub, are you not satisfied? He said: O Lord, and who is satisfied of Your mercy?" Imam Ahmad reported it like this, from Abu Dawud at-Tayalisi and ''Abd as-Samad, from Hammam, from Qatada. Ibn Hibban reported it in his Sahih, from ''Abd Allah ibn Muhammad al-Azdi, from Ishaq ibn Rahawayh, from ''Abd as-Samad. None of the authors of the Books recorded it, and it meets the conditions of the Sahih. Allah knows best.
+
+
+        Imam Ahmad said: Sufyan reported to us, from Abu az-Zinad, from al-A''raj, from Abu Hurayra: There was sent on Ayyub a swarm of locusts of gold. He began to seize them in his garment. It was said: O Ayyub, is what We have given you not enough for you? He said: O Lord, and who can do without Your grace? This stops at the Companion. It has been reported from Abu Hurayra by another route, traced back to the Prophet.'
+      id: 'Ibnu Abi Hatim berkata: ayahku menceritakan kepada kami, Musa bin Isma''il menceritakan kepada kami, Hammad menceritakan kepada kami, ''Ali bin Zaid memberitakan kepada kami, dari Yusuf bin Mihran, dari Ibnu ''Abbas, ia berkata: Allah memakaikan kepadanya pakaian dari surga. Ayyub menyingkir dan duduk di suatu sisi. Istrinya datang dan tidak mengenalinya. Ia berkata: Wahai hamba Allah, orang yang diuji yang tadinya di sini, barangkali anjing-anjing membawanya, atau serigala? Dan ia berbicara dengannya sesaat. Ia berkata: Dan barangkali aku Ayyub. Istrinya berkata: Apakah engkau mengejekku, wahai hamba Allah? Ia berkata: Celaka engkau, aku Ayyub! Allah telah mengembalikan tubuhku kepadaku.
+
+
+        Ibnu ''Abbas berkata: Allah mengembalikan kepadanya hartanya dan anak-anaknya, mereka itu sendiri, dan sebanyak itu lagi bersama mereka. Wahb bin Munabbih berkata: Allah mewahyukan kepadanya: Aku telah mengembalikan kepadamu keluargamu dan hartamu, dan sebanyak itu lagi bersama mereka. Maka mandilah dengan air ini, karena di dalamnya ada kesembuhanmu. Persembahkanlah kurban untuk teman-temanmu dan mohonkanlah ampunan bagi mereka, karena mereka telah mendurhakai-Ku tentang engkau. Ibnu Abi Hatim meriwayatkannya.
+
+
+        Ibnu Abi Hatim berkata: Abu Zur''ah menceritakan kepada kami, ''Amr bin Marzuq menceritakan kepada kami, Hammam menceritakan kepada kami, dari Qatadah, dari an-Nadhr bin Anas, dari Basyir bin Nahik, dari Abu Hurairah, dari Nabi shallallahu ''alaihi wa sallam, beliau bersabda: "Ketika Allah menyembuhkan Ayyub ''alaihissalam, Dia menghujankan atasnya belalang dari emas. Ia mulai mengambilnya dengan tangannya dan memasukkannya ke dalam pakaiannya. Dikatakan kepadanya: Wahai Ayyub, tidakkah engkau kenyang? Ia berkata: Wahai Tuhanku, siapakah yang kenyang dari rahmat-Mu?" Demikian pula Imam Ahmad meriwayatkannya, dari Abu Dawud ath-Thayalisi dan ''Abdush Shamad, dari Hammam, dari Qatadah. Ibnu Hibban meriwayatkannya dalam Shahihnya, dari ''Abdullah bin Muhammad al-Azdi, dari Ishaq bin Rahawaih, dari ''Abdush Shamad. Tidak seorang pun dari penulis kitab-kitab hadis mengeluarkannya, dan ia memenuhi syarat ash-Shahih. Allah lebih mengetahui.
+
+
+        Imam Ahmad berkata: Sufyan menceritakan kepada kami, dari Abu az-Zinad, dari al-A''raj, dari Abu Hurairah: Dikirimkan kepada Ayyub sekawanan belalang dari emas. Ia mulai menggenggamnya ke dalam pakaiannya. Dikatakan: Wahai Ayyub, tidakkah cukup bagimu apa yang telah Kami berikan kepadamu? Ia berkata: Wahai Tuhanku, siapakah yang tidak membutuhkan karunia-Mu? Ini mauquf. Telah diriwayatkan dari Abu Hurairah dari jalan lain secara marfu''.'
+  - kind: text
+    folded: false
+    page: 224
+    quran_refs: []
+    text_ar: وقال الامام احمد حدثنا عبد الرزاق حدثنا معمر عن همام بن منبه قال هذا ما حدثنا أبو هريرة قال قال رسول الله ﷺ (بينما أيوب يغتسل عريانا خر عليه جراد من ذهب فجعل أيوب يحثى في ثوبه فناداه ربه عز وجل (يا أيوب ألم أكن أغنيتك عما ترى) قال بلى يا رب ولكن لا غنى لي عن بركتك. رواه البخاري من حديث عبد الرزاق به
+    text:
+      fr: 'L''imam Aḥmad a dit : ʿAbd ar-Razzāq nous a rapporté, Maʿmar nous a rapporté, d''après Hammām ibn Munabbih, qui a dit : Voici ce que nous a rapporté Abū Hurayra : Le Messager d''Allah, qu''Allah prie sur lui et le salue, a dit : « Tandis qu''Ayyūb se lavait nu, des sauterelles d''or tombèrent sur lui. Ayyūb se mit à en ramasser à pleines mains dans son vêtement. Son Seigneur, Puissant et Majestueux, l''appela : Ô Ayyūb, ne t''avais-Je pas donné assez pour te passer de ce que tu vois ? Il dit : Si, ô Seigneur, mais je ne peux me passer de Ta bénédiction. » Al-Bukhārī l''a rapporté, du hadith de ʿAbd ar-Razzāq.'
+      en: 'Imam Ahmad said: ''Abd ar-Razzaq reported to us, Ma''mar reported to us, from Hammam ibn Munabbih, who said: This is what Abu Hurayra reported to us: The Messenger of Allah, may Allah bless him and grant him peace, said: "While Ayyub was washing naked, locusts of gold fell on him. Ayyub began to scoop them up into his garment. His Lord, Mighty and Majestic, called to him: O Ayyub, had I not given you enough to do without what you see? He said: Yes, O Lord, but I cannot do without Your blessing." Al-Bukhari reported it, from the hadith of ''Abd ar-Razzaq.'
+      id: 'Imam Ahmad berkata: ''Abdurrazzaq menceritakan kepada kami, Ma''mar menceritakan kepada kami, dari Hammam bin Munabbih, ia berkata: Inilah yang diceritakan Abu Hurairah kepada kami: Rasulullah shallallahu ''alaihi wa sallam bersabda: "Ketika Ayyub mandi telanjang, berjatuhanlah belalang dari emas ke atasnya. Ayyub mulai meraupnya ke dalam pakaiannya. Tuhannya ''Azza wa Jalla menyerunya: Wahai Ayyub, bukankah Aku telah mencukupimu dari apa yang engkau lihat? Ia berkata: Benar, wahai Tuhanku, tetapi aku tidak dapat lepas dari berkah-Mu." Al-Bukhari meriwayatkannya dari hadis ''Abdurrazzaq.'
+  quiz:
+  - block: 0
+    question:
+      ar: كم سنة لبث البلاء بأيوب في هذا الحديث؟
+      fr: Combien d'années l'épreuve d'Ayyūb dura-t-elle, dans ce hadith ?
+      en: How many years did the affliction of Ayyub last, in this hadith?
+      id: Berapa tahun ujian Ayyub berlangsung dalam hadis ini?
+    options:
+      ar:
+      - ثماني عشرة سنة
+      - سنة واحدة
+      - خمس سنين
+      - أربعون سنة
+      fr:
+      - Dix-huit ans
+      - Un an
+      - Cinq ans
+      - Quarante ans
+      en:
+      - Eighteen years
+      - One year
+      - Five years
+      - Forty years
+      id:
+      - Delapan belas tahun
+      - Satu tahun
+      - Lima tahun
+      - Empat puluh tahun
+  - block: 0
+    question:
+      ar: من بقي يزوره من إخوانه في هذا الحديث؟
+      fr: Combien de ses frères continuaient à lui rendre visite, dans ce hadith ?
+      en: How many of his brothers kept visiting him, in this hadith?
+      id: Berapa saudaranya yang tetap mengunjunginya dalam hadis ini?
+    options:
+      ar:
+      - رجلان
+      - عشرة
+      - سبعة
+      - لا أحد
+      fr:
+      - Deux
+      - Dix
+      - Sept
+      - Aucun
+      en:
+      - Two
+      - Ten
+      - Seven
+      - None
+      id:
+      - Dua orang
+      - Sepuluh orang
+      - Tujuh orang
+      - Tidak ada
+  - block: 2
+    question:
+      ar: ماذا خر على أيوب وهو يغتسل؟
+      fr: Qu'est-ce qui tomba sur Ayyūb tandis qu'il se lavait ?
+      en: What fell on Ayyub while he was washing?
+      id: Apa yang berjatuhan ke atas Ayyub ketika ia mandi?
+    options:
+      ar:
+      - جراد من ذهب
+      - مطر من فضة
+      - ثمار
+      - ورق الشجر
+      fr:
+      - Des sauterelles d'or
+      - Une pluie d'argent
+      - Des fruits
+      - Des feuilles d'arbre
+      en:
+      - Locusts of gold
+      - A rain of silver
+      - Fruit
+      - Tree leaves
+      id:
+      - Belalang dari emas
+      - Hujan perak
+      - Buah-buahan
+      - Daun-daun pohon
+- id: ayyub.04
+  title:
+    ar: اركض برجلك
+    fr: Frappe de ton pied
+    en: Strike with your foot
+    id: Hentakkanlah kakimu
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 224
+    quran_refs:
+    - '38:42'
+    - 21:84
+    - 21:84
+    - 21:84
+    - 21:84
+    text_ar: وقوله ﴿اُرْكُضْ بِرِجْلِكَ﴾ أي اضرب الأرض برجلك فامتثل ما أمر به فأنبع الله له عينا باردة الماء وأمر أن يغتسل فيها ويشرب منها فأذهب الله عنه ما كان يجده من الألم والأذى والسقم والمرض الّذي كان في جسده ظاهرا وباطنا وأبدله الله بعد ذلك كله صحة ظاهرة وباطنة وجمالا تاما ومالا كثيرا حتى صب له من المال صبا مطرا عظيما جرادا من ذهب واخلف الله له أهله كما قال تعالى ﴿وَآتَيْناهُ أَهْلَهُ وَمِثْلَهُمْ مَعَهُمْ﴾ فقيل أحياهم الله بأعيانهم. وقيل آجره فيمن سلف وعوضه عنهم في الدنيا بدلهم وجمع له شمله بكلهم في الدار الآخرة. وقوله ﴿رَحْمَةً مِنْ عِنْدِنا﴾ أي رفعنا عنه شدته ﴿فَكَشَفْنا ما بِهِ مِنْ ضُرٍّ﴾ رحمة منا به ورأفة وإحسانا ﴿وَذِكْرى لِلْعابِدِينَ﴾ أي تذكرة لمن ابتلى في جسده أو ماله أو ولده فله أسوة بنبي الله أيوب حيث ابتلاه الله بما هو أعظم من ذلك فصبر واحتسب حتى فرج الله عنه.
+    text:
+      fr: 'Et Sa parole {Frappe de ton pied}, c''est-à-dire : frappe la terre de ton pied. Il obéit à ce qui lui était ordonné, et Allah fit jaillir pour lui une source à l''eau fraîche. Il lui fut ordonné de s''y laver et d''en boire. Allah fit partir de lui ce qu''il éprouvait de douleur, de mal, d''affection et de maladie, qui était dans son corps, au-dehors et au-dedans. Après cela, Allah lui donna en échange de tout cela une santé apparente et cachée, une beauté parfaite et des biens nombreux, au point qu''Il fit tomber sur lui, en fait de biens, une pluie immense : des sauterelles d''or. Et Allah lui rendit sa famille, comme le Très-Haut a dit : {et Nous lui rendîmes sa famille, et autant encore avec elle}. On a dit : Allah les fit revivre, eux-mêmes. On a dit : Il le récompensa pour ceux qui étaient partis, lui en donna d''autres à leur place en ce monde et le réunira à eux tous dans la demeure dernière.
+
+
+        Et Sa parole {par miséricorde de Notre part}, c''est-à-dire que Nous levâmes de lui sa détresse, {et Nous écartâmes le mal qu''il avait}, par miséricorde de Notre part envers lui, tendresse et bonté, {et comme un rappel pour les adorateurs}, c''est-à-dire un rappel pour celui qui est éprouvé dans son corps, ses biens ou ses enfants : il a un modèle dans le prophète d''Allah Ayyūb, qu''Allah éprouva par plus grand que cela, et qui patienta et compta sur la récompense, jusqu''à ce qu''Allah le délivre.'
+      en: 'And His words {Strike with your foot}, that is: strike the ground with your foot. He obeyed what he was commanded, and Allah made a spring of cool water gush forth for him. He was commanded to wash in it and drink from it. Allah took from him what he was feeling of pain, harm, ailment and illness, which was in his body, outwardly and inwardly. After that, Allah gave him in exchange for all of it outward and inward health, complete beauty and much wealth, to the point that He poured wealth on him in an immense rain: locusts of gold. And Allah restored his family to him, as the Exalted said: {and We restored to him his family, and as many again with them}. It was said: Allah brought them back to life, the very same. It was said: He rewarded him for those who had gone, gave him others in their place in this world and will reunite him with them all in the last abode.
+
+
+        And His words {as a mercy from Us}, that is, We lifted his distress from him, {and removed the harm he had}, as a mercy from Us to him, tenderness and goodness, {and a reminder for the worshippers}, that is, a reminder for one who is tried in his body, his wealth or his children: he has an example in the prophet of Allah Ayyub, whom Allah tried with what is greater than that, and who was patient and counted on the reward until Allah relieved him.'
+      id: 'Dan firman-Nya {Hentakkanlah kakimu}, yaitu: hentakkanlah bumi dengan kakimu. Ia melaksanakan apa yang diperintahkan, lalu Allah memancarkan baginya mata air yang sejuk airnya. Ia diperintahkan mandi di dalamnya dan minum darinya. Allah menghilangkan darinya apa yang ia rasakan berupa sakit, gangguan, derita, dan penyakit yang ada pada tubuhnya, lahir dan batin. Setelah itu Allah menggantinya dengan kesehatan lahir dan batin, ketampanan yang sempurna, dan harta yang banyak, sampai Dia mencurahkan harta kepadanya sebagai hujan yang besar: belalang dari emas. Dan Allah mengembalikan keluarganya kepadanya, sebagaimana firman-Nya Ta''ala: {dan Kami kembalikan keluarganya kepadanya, dan sebanyak itu lagi bersama mereka}. Dikatakan: Allah menghidupkan mereka itu sendiri. Dikatakan: Dia memberinya pahala atas mereka yang telah berlalu, memberinya ganti mereka di dunia, dan mengumpulkannya dengan mereka semua di negeri akhirat.
+
+
+        Dan firman-Nya {sebagai rahmat dari Kami}, yaitu Kami mengangkat kesusahannya darinya, {lalu Kami hilangkan kesusahan yang menimpanya}, sebagai rahmat dari Kami kepadanya, kasih sayang, dan kebaikan, {dan sebagai peringatan bagi para penyembah}, yaitu pengingat bagi orang yang diuji pada tubuhnya, hartanya, atau anaknya: baginya teladan pada nabi Allah Ayyub, yang Allah uji dengan yang lebih besar dari itu, lalu ia bersabar dan mengharap pahala hingga Allah memberinya kelapangan.'
+  - kind: discussion
+    folded: true
+    page: 224
+    quran_refs: []
+    text_ar: ومن فهم من هذا اسم امرأته فقال هي رحمة من هذه الآية فقد أبعد النجعة وأغرق النزع. وقال الضحاك عن ابن عباس رد الله اليها شبابها وزادها حتى ولدت له ستة وعشرون ولدا ذكرا.
+    text:
+      fr: 'Celui qui a compris de cela le nom de sa femme et a dit : c''est Raḥma, d''après ce verset, est allé chercher bien loin et a trop tendu l''arc. Aḍ-Ḍaḥḥāk a dit, d''après Ibn ʿAbbās : Allah lui rendit, à elle, sa jeunesse et l''accrut, au point qu''elle lui donna vingt-six garçons.'
+      en: 'Whoever understood from this the name of his wife and said: she is Rahma, from this verse, has gone far afield and overdrawn the bow. Ad-Dahhak said, from Ibn ''Abbas: Allah restored to her her youth and increased it, until she bore him twenty-six male children.'
+      id: 'Siapa yang memahami dari ini nama istrinya lalu berkata: ia Rahmah, dari ayat ini, maka ia telah mencari terlalu jauh dan menarik busur berlebihan. Adh-Dhahhak berkata, dari Ibnu ''Abbas: Allah mengembalikan kepadanya (istrinya) masa mudanya dan menambahnya, hingga ia melahirkan baginya dua puluh enam anak laki-laki.'
+  - kind: text
+    folded: false
+    page: 224
+    quran_refs: []
+    text_ar: وعاش أيوب بعد ذلك سبعين سنة بأرض الروم على دين الحنيفية ثم غيروا بعده دين إبراهيم.
+    text:
+      fr: Ayyūb vécut après cela soixante-dix ans au pays des Rūm, dans la religion pure. Puis ils changèrent, après lui, la religion d'Ibrāhīm.
+      en: Ayyub lived after that seventy years in the land of the Rum, in the pure religion. Then, after him, they changed the religion of Ibrahim.
+      id: Ayyub hidup setelah itu tujuh puluh tahun di tanah Rum di atas agama yang hanif. Kemudian mereka mengubah agama Ibrahim sesudahnya.
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا أمر أيوب أن يفعل ليشفى؟
+      fr: Que fut-il ordonné à Ayyūb de faire ?
+      en: What was Ayyub commanded to do?
+      id: Apa yang diperintahkan kepada Ayyub?
+    options:
+      ar:
+      - أن يضرب الأرض برجله
+      - أن يصعد جبلا
+      - أن يعبر البحر
+      - أن يبني بيتا
+      fr:
+      - Frapper la terre de son pied
+      - Gravir une montagne
+      - Traverser la mer
+      - Bâtir une maison
+      en:
+      - To strike the ground with his foot
+      - To climb a mountain
+      - To cross the sea
+      - To build a house
+      id:
+      - Menghentakkan bumi dengan kakinya
+      - Mendaki gunung
+      - Menyeberangi laut
+      - Membangun rumah
+  - block: 0
+    question:
+      ar: ماذا أنبع الله لأيوب؟
+      fr: Que fit jaillir Allah pour Ayyūb ?
+      en: What did Allah make gush forth for Ayyub?
+      id: Apa yang dipancarkan Allah bagi Ayyub?
+    options:
+      ar:
+      - عينا باردة
+      - نهرا من لبن
+      - بئرا مالحة
+      - زيتا
+      fr:
+      - Une source à l'eau fraîche
+      - Un fleuve de lait
+      - Un puits salé
+      - De l'huile
+      en:
+      - A spring of cool water
+      - A river of milk
+      - A salty well
+      - Oil
+      id:
+      - Mata air yang sejuk
+      - Sungai susu
+      - Sumur asin
+      - Minyak
+  - block: 0
+    question:
+      ar: لمن تكون قصة أيوب أسوة خاصة؟
+      fr: Pour qui Ayyūb est-il un modèle, selon ce passage ?
+      en: For whom is Ayyub an example, according to this passage?
+      id: Bagi siapa Ayyub menjadi teladan menurut bagian ini?
+    options:
+      ar:
+      - لمن ابتلي في جسده أو ماله أو ولده
+      - للتجار في أسفارهم
+      - للقضاة في أحكامهم
+      - للجنود في الحرب
+      fr:
+      - Pour celui qui est éprouvé dans son corps, ses biens ou ses enfants
+      - Pour les marchands en voyage
+      - Pour les juges dans leurs jugements
+      - Pour les soldats à la guerre
+      en:
+      - For one tried in his body, his wealth or his children
+      - For merchants on their travels
+      - For judges in their judgements
+      - For soldiers at war
+      id:
+      - Bagi yang diuji pada tubuh, harta, atau anaknya
+      - Bagi pedagang dalam perjalanan
+      - Bagi hakim dalam putusannya
+      - Bagi tentara dalam perang
+- id: ayyub.05
+  title:
+    ar: نعم العبد إنه أواب
+    fr: Le serment et l'issue
+    en: The oath and the way out
+    id: Sumpah dan jalan keluarnya
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 224
+    quran_refs:
+    - '38:44'
+    - '38:44'
+    text_ar: وقوله ﴿خُذْ بِيَدِكَ ضِغْثاً فَاضْرِبْ بِهِ وَلا تَحْنَثْ إِنّا وَجَدْناهُ صابِراً نِعْمَ الْعَبْدُ إِنَّهُ أَوّابٌ﴾ هذه رخصة من الله تعالى لعبده ورسوله أيوب عليه السلام فيما كان من حلفه ليضربن امرأته مائة سوط فقيل حلفه ذلك لبيعها ضفائرها. وقيل لأنه عرضها الشيطان في صورة طبيب يصف لها دواء لأيوب فاتته فأخبرته فعرف أنه الشيطان فحلف ليضربها مائة سوط. فلما عافاه الله عز وجل أفتاه أن يأخذ ضغثا وهو كالعثكال الّذي يجمع الشماريخ فيجمعها كلها ويضربها به ضربة واحدة ويكون هذا منزلا منزلة الضرب بمائة سوط ويبر ولا يحنث. وهذا من الفرج والمخرج لمن اتقى الله وأطاعه ولا سيما في حق امرأته الصابرة المحتسبة المكابدة الصديقة البارة الراشدة رضي الله عنها. ولهذا عقب الله هذه الرخصة وعللها بقوله ﴿إِنّا وَجَدْناهُ صابِراً نِعْمَ الْعَبْدُ إِنَّهُ أَوّابٌ﴾
+    text:
+      fr: 'Et Sa parole {Prends dans ta main une gerbe, frappe avec elle et ne manque pas à ton serment. Nous l''avons trouvé patient. Quel excellent serviteur ! Il revenait sans cesse}. C''est une facilité accordée par Allah le Très-Haut à Son serviteur et messager Ayyūb, sur lui la paix, pour ce qu''il avait juré : frapper sa femme de cent coups de fouet. On a dit : il l''avait juré parce qu''elle avait vendu ses tresses. On a dit : parce que Satan s''était présenté à elle sous la forme d''un médecin qui lui prescrivait un remède pour Ayyūb ; elle vint à lui et l''en informa. Il sut que c''était Satan et jura de la frapper de cent coups de fouet.
+
+
+        Quand Allah, Puissant et Majestueux, l''eut guéri, Il lui permit de prendre une gerbe, qui est comme le régime de dattes qui réunit les brins, de les réunir tous et de l''en frapper d''un seul coup. Cela tiendrait lieu des cent coups de fouet ; il tiendrait son serment et n''y manquerait pas. C''est là une part de la délivrance et de l''issue réservées à qui craint Allah et Lui obéit, surtout envers sa femme, la patiente, qui comptait sur la récompense, l''endurante, la véridique, la pieuse, la droite, qu''Allah soit satisfait d''elle. C''est pourquoi Allah a fait suivre cette facilité de sa raison, par Sa parole : {Nous l''avons trouvé patient. Quel excellent serviteur ! Il revenait sans cesse}.'
+      en: 'And His words {Take in your hand a bundle, strike with it and do not break your oath. We found him patient. What an excellent servant! He turned back constantly}. This is an allowance from Allah the Exalted to His servant and messenger Ayyub, upon him be peace, for what he had sworn: to strike his wife a hundred lashes. It was said: he swore this because she had sold her braids. It was said: because Satan had appeared to her in the form of a physician prescribing for her a remedy for Ayyub; she came to him and told him. He knew that it was Satan and swore to strike her a hundred lashes.
+
+
+        When Allah, Mighty and Majestic, had healed him, He gave him the ruling that he take a bundle, which is like the stalk of the date cluster that holds the strands together, gather them all and strike her with it a single blow. This would stand in place of striking a hundred lashes; he would keep his oath and not break it. This is part of the relief and the way out for one who fears Allah and obeys Him, especially with regard to his wife, the patient one, who counted on the reward, the enduring, the truthful, the dutiful, the rightly guided, may Allah be pleased with her. That is why Allah followed this allowance with its reason, in His words: {We found him patient. What an excellent servant! He turned back constantly}.'
+      id: 'Dan firman-Nya {Ambillah dengan tanganmu seikat rumput, lalu pukullah dengannya dan janganlah engkau melanggar sumpah. Sesungguhnya Kami mendapatinya orang yang sabar. Sebaik-baik hamba! Sesungguhnya ia senantiasa kembali}. Ini keringanan dari Allah Ta''ala bagi hamba dan rasul-Nya Ayyub ''alaihissalam tentang sumpahnya untuk memukul istrinya seratus cambukan. Dikatakan: ia bersumpah demikian karena istrinya menjual kepang rambutnya. Dikatakan: karena setan menampakkan diri kepadanya dalam rupa seorang tabib yang memberikan resep obat untuk Ayyub; ia datang kepadanya dan memberitahukannya. Ayyub mengetahui bahwa itu setan, lalu ia bersumpah untuk memukulnya seratus cambukan.
+
+
+        Ketika Allah ''Azza wa Jalla telah menyembuhkannya, Dia memberinya fatwa agar mengambil seikat, yaitu seperti tandan yang menghimpun tangkai-tangkai kurma, menghimpun semuanya, dan memukulnya dengannya satu pukulan. Ini menempati kedudukan pukulan seratus cambukan; ia memenuhi sumpahnya dan tidak melanggarnya. Ini termasuk kelapangan dan jalan keluar bagi orang yang bertakwa kepada Allah dan menaati-Nya, terlebih lagi dalam hak istrinya yang sabar, yang mengharap pahala, yang tabah, yang jujur, yang berbakti, yang lurus, semoga Allah meridainya. Karena itu Allah mengiringi keringanan ini dengan alasannya dalam firman-Nya: {Sesungguhnya Kami mendapatinya orang yang sabar. Sebaik-baik hamba! Sesungguhnya ia senantiasa kembali}.'
+  - kind: discussion
+    folded: true
+    page: 224
+    quran_refs: []
+    text_ar: وقد استعمل كثير من الفقهاء هذه الرخصة في باب الايمان والنذور وتوسع آخرون فيها حتى وضعوا كتاب الحيل في الخلاص من الايمان وصدروه بهذه الآية الكريمة وأتوا فيه بأشياء من العجائب والغرائب * وسنذكر طرفا من ذلك في كتاب الأحكام عند الوصول اليه ان شاء الله تعالى.
+    text:
+      fr: Beaucoup de juristes ont utilisé cette facilité dans le chapitre des serments et des vœux. D'autres l'ont étendue, au point de composer le livre des ruses pour se libérer des serments, qu'ils ont ouvert par ce noble verset, et où ils ont apporté des choses étonnantes et étranges. Nous en mentionnerons une partie dans le livre des Jugements, quand nous y arriverons, si Allah le Très-Haut le veut.
+      en: Many jurists have used this allowance in the chapter of oaths and vows. Others extended it, to the point of composing the book of stratagems for release from oaths, which they opened with this noble verse, and in which they brought astonishing and strange things. We will mention some of this in the book of Rulings, when we reach it, if Allah the Exalted wills.
+      id: Banyak ahli fikih menggunakan keringanan ini dalam bab sumpah dan nazar. Yang lain meluaskannya hingga menyusun kitab al-Hiyal (siasat) untuk melepaskan diri dari sumpah, yang mereka buka dengan ayat yang mulia ini, dan mendatangkan di dalamnya hal-hal yang ajaib dan aneh. Kami akan menyebutkan sebagian darinya dalam kitab al-Ahkam ketika sampai kepadanya, insya Allah Ta'ala.
+  - kind: text
+    folded: false
+    page: 225
+    quran_refs: []
+    text_ar: وقد ذكر ابن جرير وغيره من علماء التاريخ أن أيوب عليه السلام لما توفى كان عمره ثلاثا وتسعين سنة. وقيل إنه عاش أكثر من ذلك.
+    text:
+      fr: 'Ibn Jarīr et d''autres savants de l''histoire ont mentionné qu''Ayyūb, sur lui la paix, avait quatre-vingt-treize ans quand il mourut. On a dit : il vécut plus que cela.'
+      en: 'Ibn Jarir and other scholars of history mentioned that Ayyub, upon him be peace, was ninety-three years old when he died. It was said: he lived longer than that.'
+      id: 'Ibnu Jarir dan ulama sejarah lainnya menyebutkan bahwa Ayyub ''alaihissalam, ketika wafat, berumur sembilan puluh tiga tahun. Dikatakan: ia hidup lebih lama dari itu.'
+  - kind: variant
+    folded: true
+    page: 225
+    quran_refs: []
+    text_ar: وقد روى ليث عن مجاهد ما معناه أن الله يحتج يوم القيامة بسليمان عليه السلام على الأغنياء وبيوسف عليه السلام على الأرقاء وبأيوب عليه السلام على أهل البلاء رواه ابن عساكر بمعناه وأنه أوصى إلى ولده حومل وقام بالأمر بعده ولده بشر بن أيوب وهو الّذي يزعم كثير من الناس أنه ذو الكفل فالله أعلم. ومات ابنه هذا وكان نبيا فيما يزعمون وكان عمره من السنين خمسا وسبعين * ولنذكر هاهنا قصة ذي الكفل إذ قال بعضهم إنه ابن أيوب عليهما السلام
+    text:
+      fr: Layth a rapporté de Mujāhid une chose dont le sens est qu'Allah prendra pour preuve, au jour de la résurrection, Sulaymān, sur lui la paix, contre les riches, Yūsuf, sur lui la paix, contre les esclaves, et Ayyūb, sur lui la paix, contre les gens éprouvés. Ibn ʿAsākir l'a rapporté avec ce sens, et qu'il fit de son fils Ḥawmal son légataire. Son fils Bishr ibn Ayyūb assuma l'affaire après lui ; c'est lui dont beaucoup de gens prétendent qu'il est Dhū l-Kifl. Allah sait mieux. Ce fils mourut ; il était prophète, à ce qu'ils prétendent, et il avait soixante-quinze ans. Mentionnons ici l'histoire de Dhū l-Kifl, puisque certains ont dit qu'il est le fils d'Ayyūb, sur eux deux la paix.
+      en: Layth reported from Mujahid something whose meaning is that Allah will bring as proof, on the day of resurrection, Sulayman, upon him be peace, against the rich, Yusuf, upon him be peace, against the slaves, and Ayyub, upon him be peace, against the people of affliction. Ibn 'Asakir reported it in this sense, and that he made his son Hawmal his executor. His son Bishr ibn Ayyub took charge after him; he is the one whom many people claim to be Dhu l-Kifl. Allah knows best. This son of his died; he was a prophet, as they claim, and he was seventy-five years old. Let us mention here the story of Dhu l-Kifl, since some have said that he is the son of Ayyub, upon them both be peace.
+      id: Laits meriwayatkan dari Mujahid yang maknanya bahwa Allah pada hari kiamat akan berhujah dengan Sulaiman 'alaihissalam terhadap orang-orang kaya, dengan Yusuf 'alaihissalam terhadap para budak, dan dengan Ayyub 'alaihissalam terhadap orang-orang yang diuji. Ibnu 'Asakir meriwayatkannya dengan maknanya, dan bahwa ia berwasiat kepada putranya, Haumal. Yang memegang urusan sesudahnya adalah putranya, Bisyr bin Ayyub; dialah yang diklaim banyak orang sebagai Dzulkifli. Allah lebih mengetahui. Putranya ini meninggal; ia seorang nabi menurut klaim mereka, dan umurnya tujuh puluh lima tahun. Marilah kita sebutkan di sini kisah Dzulkifli, karena sebagian mereka berkata bahwa ia putra Ayyub, 'alaihimassalam.
+  quiz:
+  - block: 0
+    question:
+      ar: كيف بر أيوب بيمينه؟
+      fr: Comment Ayyūb tint-il son serment ?
+      en: How did Ayyub keep his oath?
+      id: Bagaimana Ayyub memenuhi sumpahnya?
+    options:
+      ar:
+      - بضربة واحدة بضغث
+      - بصيام ثلاثة أيام
+      - بعتق عبد
+      - بإطعام المساكين
+      fr:
+      - Par un seul coup, avec une gerbe
+      - En jeûnant trois jours
+      - En affranchissant un esclave
+      - En nourrissant des pauvres
+      en:
+      - With a single blow of a bundle
+      - By fasting three days
+      - By freeing a slave
+      - By feeding the poor
+      id:
+      - Dengan satu pukulan seikat rumput
+      - Dengan berpuasa tiga hari
+      - Dengan memerdekakan budak
+      - Dengan memberi makan orang miskin
+  - block: 0
+    question:
+      ar: بم أثنى الله على أيوب في الآية؟
+      fr: Par quels mots le verset loue-t-il Ayyūb ?
+      en: With what words does the verse praise Ayyub?
+      id: Dengan kata apa ayat itu memuji Ayyub?
+    options:
+      ar:
+      - ﴿نعم العبد﴾
+      - «أعلم الناس»
+      - «أقوى الرجال»
+      - «أغنى القوم»
+      fr:
+      - « Quel excellent serviteur ! »
+      - « Le plus savant des gens »
+      - « Le plus fort des hommes »
+      - « Le plus riche du peuple »
+      en:
+      - '"What an excellent servant!"'
+      - '"The most learned of people"'
+      - '"The strongest of men"'
+      - '"The richest of the people"'
+      id:
+      - '"Sebaik-baik hamba!"'
+      - '"Orang yang paling berilmu"'
+      - '"Laki-laki yang paling kuat"'
+      - '"Orang yang paling kaya"'
+  - block: 2
+    question:
+      ar: كم كان عمر أيوب حين توفي فيما ذكر ابن جرير؟
+      fr: Quel âge avait Ayyūb à sa mort, selon Ibn Jarīr ?
+      en: How old was Ayyub when he died, according to Ibn Jarir?
+      id: Berapa umur Ayyub ketika wafat menurut Ibnu Jarir?
+    options:
+      ar:
+      - ثلاثا وتسعين سنة
+      - أربعين سنة
+      - ثلاثا وستين سنة
+      - مائتي سنة
+      fr:
+      - Quatre-vingt-treize ans
+      - Quarante ans
+      - Soixante-trois ans
+      - Deux cents ans
+      en:
+      - Ninety-three years
+      - Forty years
+      - Sixty-three years
+      - Two hundred years
+      id:
+      - Sembilan puluh tiga tahun
+      - Empat puluh tahun
+      - Enam puluh tiga tahun
+      - Dua ratus tahun
