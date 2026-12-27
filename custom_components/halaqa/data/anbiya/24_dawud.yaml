@@ -1,0 +1,1452 @@
+format: halaqa-anbiya/1
+prophet:
+  id: dawud
+  order: 24
+  title:
+    ar: داود عليه السلام
+    fr: Dawud (David)
+    en: Dawud (David)
+    id: Dawud
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 2, p. 9-18, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-27'
+    license: CC-BY-SA-4.0
+episodes:
+- id: dawud.01
+  title:
+    ar: داود الملك النبي
+    fr: Dāwūd, roi et prophète
+    en: Dawud, king and prophet
+    id: Dawud, raja dan nabi
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 9
+    quran_refs: []
+    text_ar: §قصة داود عليه السلام وما كان في أيامه وذكر فضائله وشمائله ودلائل نبوته واعلامه§ هو داود بن ايشا
+    text:
+      fr: 'Récit de Dāwūd, sur lui la paix : ce qui eut lieu en ses jours, mention de ses mérites, de ses qualités, des preuves de sa prophétie et de ses signes
+
+
+        C''est Dāwūd ibn Īshā'
+      en: 'The story of Dawud, upon him be peace: what took place in his days, mention of his merits, his qualities, the proofs of his prophethood and its signs
+
+
+        He is Dawud ibn Isha'
+      id: 'Kisah Dawud ''alaihissalam: apa yang terjadi pada masanya, penyebutan keutamaannya, sifat-sifatnya, bukti-bukti kenabiannya, dan tanda-tandanya
+
+
+        Ia Dawud bin Isya'
+  - kind: variant
+    folded: true
+    page: 9
+    quran_refs: []
+    text_ar: (هكذا بالنسخ والّذي في ابن جرير داود بن ايشى بن عوبد بن باعز بن سلمون بن نحشون ابن عمى نادب بن رام إلخ وفي العرائس خلافهما فراجعه (محمود الامام)) بن عويد بن عابر بن سلمون بن نحشون بن عويناذب بن ارم بن حصرون بن فارص ابن يهوذا بن يعقوب بن إسحاق بن إبراهيم الخليل
+    text:
+      fr: '(Ainsi dans les copies. Ce qu''il y a chez Ibn Jarīr : Dāwūd ibn Īshā ibn ʿAwbad ibn Bāʿiz ibn Salmūn ibn Naḥshūn ibn ʿAmmī Nādab ibn Rām, etc. Et dans al-ʿArāʾis, il y a autre chose que les deux. Reporte-t''y. Maḥmūd al-Imām) ibn ʿUwayd ibn ʿĀbir ibn Salmūn ibn Naḥshūn ibn ʿUwaynādhab ibn Iram ibn Ḥaṣrūn ibn Fāriṣ ibn Yahūdhā ibn Yaʿqūb ibn Isḥāq ibn Ibrāhīm, l''ami intime,'
+      en: '(So in the copies. What is in Ibn Jarir: Dawud ibn Isha ibn ''Awbad ibn Ba''iz ibn Salmun ibn Nahshun ibn ''Ammi Nadab ibn Ram, etc. And in al-''Ara''is there is something other than the two. Refer to it. Mahmud al-Imam) ibn ''Uwayd ibn ''Abir ibn Salmun ibn Nahshun ibn ''Uwaynadhab ibn Iram ibn Hasrun ibn Faris ibn Yahudha ibn Ya''qub ibn Ishaq ibn Ibrahim, the close friend,'
+      id: '(Demikian dalam naskah-naskah. Yang ada pada Ibnu Jarir: Dawud bin Isya bin ''Aubad bin Ba''iz bin Salmun bin Nahsyun bin ''Ammi Nadab bin Ram, dan seterusnya. Dan dalam al-''Ara''is berbeda dari keduanya. Maka rujuklah. Mahmud al-Imam) bin ''Uwaid bin ''Abir bin Salmun bin Nahsyun bin ''Uwainadzab bin Iram bin Hashrun bin Farish bin Yahudza bin Ya''qub bin Ishaq bin Ibrahim al-Khalil,'
+  - kind: text
+    folded: false
+    page: 9
+    quran_refs:
+    - 2:251
+    text_ar: عبد الله ونبيه وخليفته في أرض بيت المقدس * قال محمد بن إسحاق عن بعض أهل العلم عن وهب بن منبه كان داود عليه السلام قصيرا أزرق العينين قليل الشعر طاهر القلب ونقيه. تقدم أنه لما قتل جالوت وكان قتله له فيما ذكر ابن عساكر عند قصر أم حكيم بقرب مرج الصفر فأحبته بنو إسرائيل ومالوا اليه والى ملكه عليهم فكان من أمر طالوت ما كان وصار الملك الى داود عليه السلام وجمع الله له بين الملك والنبوة بين خير الدنيا والآخرة وكان الملك يكون في سبط والنبوة في آخر فاجتمع في داود هذا وهذا كما قال تعالى ﴿وَقَتَلَ داوُدُ جالُوتَ وَآتاهُ اللهُ الْمُلْكَ وَالْحِكْمَةَ وَعَلَّمَهُ مِمّا يَشاءُ. وَلَوْلا دَفْعُ اللهِ النّاسَ بَعْضَهُمْ بِبَعْضٍ لَفَسَدَتِ الْأَرْضُ وَلكِنَّ اللهَ ذُو فَضْلٍ عَلَى الْعالَمِينَ﴾ أي لولا اقامة الملوك حكاما على الناس لأكل قوى الناس ضعيفهم. ولهذا جاء في بعض الآثار (السلطان ظل الله في أرضه). وقال أمير المؤمنين عثمان بن عفان (ان الله ليزع بالسلطان ما لا يزع بالقرآن).
+    text:
+      fr: 'serviteur d''Allah, Son prophète et Son calife sur la terre de Bayt al-Maqdis. Muḥammad ibn Isḥāq a dit, d''après un des savants, d''après Wahb ibn Munabbih : Dāwūd, sur lui la paix, était petit de taille, il avait les yeux bleus, peu de cheveux, le cœur pur et net. On a vu plus haut que, quand il tua Jālūt, et il le tua, d''après ce qu''a mentionné Ibn ʿAsākir, près de Qaṣr Umm Ḥakīm, à proximité de Marj aṣ-Ṣuffar, les fils d''Israël l''aimèrent et penchèrent vers lui et vers sa royauté sur eux. Il en fut de Ṭālūt ce qui en fut, et la royauté passa à Dāwūd, sur lui la paix. Allah réunit pour lui la royauté et la prophétie, le bien de ce bas monde et de l''au-delà. La royauté était dans une tribu et la prophétie dans une autre : l''une et l''autre se réunirent en Dāwūd, comme a dit le Très-Haut : {Dāwūd tua Jālūt, et Allah lui donna la royauté et la sagesse et lui enseigna de ce qu''Il veut. Si Allah ne repoussait pas les gens les uns par les autres, la terre serait corrompue. Mais Allah est plein de grâce envers les mondes}, c''est-à-dire : s''il n''y avait pas l''établissement des rois comme juges des gens, le fort d''entre les gens dévorerait leur faible. C''est pourquoi il est venu dans une tradition : « Le pouvoir est l''ombre d''Allah sur Sa terre. » Et le commandeur des croyants, ʿUthmān ibn ʿAffān, a dit : « Allah retient par le pouvoir ce qu''Il ne retient pas par le Coran. »'
+      en: 'servant of Allah, His prophet and His caliph in the land of Bayt al-Maqdis. Muhammad ibn Ishaq said, from one of the scholars, from Wahb ibn Munabbih: Dawud, upon him be peace, was short, blue-eyed, with little hair, of a pure and clean heart. It was seen before that, when he killed Jalut, and he killed him, by what Ibn ''Asakir mentioned, near Qasr Umm Hakim, close to Marj as-Suffar, the children of Israel loved him and leaned to him and to his being king over them. There was of the affair of Talut what there was, and the kingship passed to Dawud, upon him be peace. Allah joined for him kingship and prophethood, the good of this world and of the hereafter. The kingship used to be in one tribe and the prophethood in another: this and that were joined in Dawud, as the Exalted said: {Dawud killed Jalut, and Allah gave him kingship and wisdom and taught him of what He wills. Were Allah not to repel people, some by others, the earth would be corrupted. But Allah is full of grace towards the worlds}, that is, were it not for the setting up of kings as judges over people, the strong among people would devour the weak. This is why it has come in one of the reports: "Authority is the shade of Allah on His earth." And the commander of the believers, ''Uthman ibn ''Affan, said: "Allah restrains by authority what He does not restrain by the Qur''an."'
+      id: 'hamba Allah, nabi-Nya, dan khalifah-Nya di negeri Baitul Maqdis. Muhammad bin Ishaq berkata, dari sebagian ahli ilmu, dari Wahb bin Munabbih: Dawud ''alaihissalam pendek, biru kedua matanya, sedikit rambutnya, suci dan bersih hatinya. Telah lalu bahwa ketika ia membunuh Jalut, dan pembunuhannya, menurut apa yang disebutkan Ibnu ''Asakir, di dekat Qashr Ummu Hakim, dekat Marj ash-Shuffar, Bani Israil mencintainya dan condong kepadanya serta kepada kerajaannya atas mereka. Maka terjadilah dari perkara Thalut apa yang terjadi, dan kerajaan beralih kepada Dawud ''alaihissalam. Allah mengumpulkan baginya kerajaan dan kenabian, kebaikan dunia dan akhirat. Dahulu kerajaan berada pada satu suku dan kenabian pada suku yang lain, lalu berkumpullah pada Dawud yang ini dan yang itu, sebagaimana Allah Ta''ala berfirman: {Dan Dawud membunuh Jalut, dan Allah memberinya kerajaan dan hikmah serta mengajarinya dari apa yang Dia kehendaki. Dan seandainya Allah tidak menolak sebagian manusia dengan sebagian yang lain, niscaya rusaklah bumi. Tetapi Allah memiliki karunia atas semesta alam}, yaitu seandainya tidak ada pengangkatan raja-raja sebagai hakim atas manusia, niscaya yang kuat dari manusia memakan yang lemah. Karena itu datang dalam sebagian atsar: "Penguasa adalah naungan Allah di bumi-Nya." Dan amirul mukminin ''Utsman bin ''Affan berkata: "Sesungguhnya Allah mencegah dengan penguasa apa yang tidak Dia cegah dengan Al-Qur''an."'
+  - kind: variant
+    folded: true
+    page: 10
+    quran_refs: []
+    text_ar: وقد ذكر ابن جرير في تاريخه أن جالوت لما بارز طالوت فقال له اخرج الى واخرج إليك فندب طالوت الناس فانتدب داود فقتل جالوت. قال وهب بن منبه فمال الناس الى داود حتى لم يكن لطالوت ذكر وخلعوا طالوت وولوا عليهم داود * وقيل ان ذلك عن أمر شمويل حتى قال بعضهم إنه ولاه قبل الواقعة. قال ابن جرير والّذي عليه الجمهور انه انما ولى ذلك بعد قتل جالوت والله أعلم * وروى ابن عساكر عن سعيد بن عبد العزيز ان قتله جالوت كان عند قصر أم حكيم وان النهر الّذي هناك هو المذكور في الآية فالله أعلم *
+    text:
+      fr: 'Ibn Jarīr a mentionné dans son Histoire que, quand Jālūt défia Ṭālūt, il lui dit : sors vers moi, et je sortirai vers toi. Ṭālūt fit appel aux gens, et Dāwūd répondit à l''appel et tua Jālūt. Wahb ibn Munabbih a dit : les gens penchèrent vers Dāwūd, au point qu''il ne fut plus fait mention de Ṭālūt. Ils déposèrent Ṭālūt et mirent Dāwūd à leur tête. On a dit que cela eut lieu sur l''ordre de Shamwīl. Certains ont même dit qu''il le mit à leur tête avant la bataille. Ibn Jarīr a dit : ce que tient la majorité, c''est qu''il ne fut mis à leur tête qu''après avoir tué Jālūt. Allah sait mieux. Ibn ʿAsākir a rapporté, d''après Saʿīd ibn ʿAbd al-ʿAzīz, qu''il tua Jālūt près de Qaṣr Umm Ḥakīm, et que le fleuve qui est là est celui que mentionne le verset. Allah sait mieux.'
+      en: 'Ibn Jarir mentioned in his History that, when Jalut challenged Talut, he said to him: come out to me, and I will come out to you. Talut called on the people, and Dawud answered the call and killed Jalut. Wahb ibn Munabbih said: the people leaned to Dawud until there was no mention of Talut any more. They deposed Talut and set Dawud over them. It was said that this was by the command of Shamwil. Some even said that he set him over them before the battle. Ibn Jarir said: what the majority hold is that he was set over them only after killing Jalut. Allah knows best. Ibn ''Asakir reported from Sa''id ibn ''Abd al-''Aziz that his killing of Jalut was near Qasr Umm Hakim, and that the river that is there is the one mentioned in the verse. Allah knows best.'
+      id: 'Ibnu Jarir menyebutkan dalam Tarikh-nya bahwa Jalut, ketika menantang Thalut, berkata kepadanya: keluarlah kepadaku dan aku keluar kepadamu. Thalut menyeru orang-orang, lalu Dawud menyambut seruan itu dan membunuh Jalut. Wahb bin Munabbih berkata: orang-orang condong kepada Dawud hingga tidak ada lagi sebutan bagi Thalut. Mereka mencopot Thalut dan mengangkat Dawud atas mereka. Dikatakan bahwa itu atas perintah Syamwil. Bahkan sebagian mereka berkata bahwa ia mengangkatnya sebelum peperangan. Ibnu Jarir berkata: yang dipegang jumhur, ia diangkat hanyalah sesudah membunuh Jalut. Allah lebih mengetahui. Ibnu ''Asakir meriwayatkan dari Sa''id bin ''Abdul ''Aziz bahwa pembunuhannya terhadap Jalut di dekat Qashr Ummu Hakim, dan bahwa sungai yang ada di sana adalah yang disebutkan dalam ayat. Allah lebih mengetahui.'
+  quiz:
+  - block: 2
+    question:
+      ar: أين كان داود خليفة لله ونبيا؟
+      fr: Dans quelle terre Dāwūd fut-il le calife et le prophète d'Allah ?
+      en: In which land was Dawud the caliph and prophet of Allah?
+      id: Di negeri manakah Dawud menjadi khalifah dan nabi Allah?
+    options:
+      ar:
+      - بيت المقدس
+      - مصر
+      - اليمن
+      - بابل
+      fr:
+      - Bayt al-Maqdis
+      - L'Égypte
+      - Le Yémen
+      - Babel
+      en:
+      - Bayt al-Maqdis
+      - Egypt
+      - Yemen
+      - Babel
+      id:
+      - Baitul Maqdis
+      - Mesir
+      - Yaman
+      - Babil
+  - block: 2
+    question:
+      ar: من الذي قتله داود فأحبته بنو إسرائيل؟
+      fr: Qui Dāwūd tua-t-il, si bien que les fils d'Israël l'aimèrent ?
+      en: Whom did Dawud kill, so that the children of Israel loved him?
+      id: Siapakah yang dibunuh Dawud sehingga Bani Israil mencintainya?
+    options:
+      ar:
+      - جالوت
+      - فرعون
+      - قارون
+      - هامان
+      fr:
+      - Jālūt
+      - Pharaon
+      - Qārūn
+      - Hāmān
+      en:
+      - Jalut
+      - Pharaoh
+      - Qarun
+      - Haman
+      id:
+      - Jalut
+      - Fir'aun
+      - Qarun
+      - Haman
+  - block: 2
+    question:
+      ar: ما الذي جمعه الله لداود؟
+      fr: Qu'est-ce qu'Allah réunit pour Dāwūd ?
+      en: What did Allah join for Dawud?
+      id: Apakah yang Allah kumpulkan bagi Dawud?
+    options:
+      ar:
+      - الملك والنبوة
+      - الزراعة والتجارة
+      - البناء والطب
+      - السفر والشعر
+      fr:
+      - La royauté et la prophétie
+      - La culture et le commerce
+      - La construction et la médecine
+      - Le voyage et la poésie
+      en:
+      - Kingship and prophethood
+      - Farming and trade
+      - Building and medicine
+      - Travel and poetry
+      id:
+      - Kerajaan dan kenabian
+      - Pertanian dan perdagangan
+      - Bangunan dan pengobatan
+      - Perjalanan dan syair
+- id: dawud.02
+  title:
+    ar: وألنا له الحديد
+    fr: Le fer amolli pour lui
+    en: Iron softened for him
+    id: Besi yang dilunakkan baginya
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 10
+    quran_refs:
+    - 34:10-11
+    - 21:79-80
+    - '34:11'
+    text_ar: وقال تعالى ﴿وَلَقَدْ آتَيْنا داوُدَ مِنّا فَضْلاً يا جِبالُ أَوِّبِي مَعَهُ وَالطَّيْرَ وَأَلَنّا لَهُ الْحَدِيدَ * أَنِ اِعْمَلْ سابِغاتٍ وَقَدِّرْ فِي السَّرْدِ وَاِعْمَلُوا صالِحاً إِنِّي بِما تَعْمَلُونَ بَصِيرٌ﴾ وقال تعالى ﴿وَسَخَّرْنا مَعَ داوُدَ الْجِبالَ يُسَبِّحْنَ وَالطَّيْرَ وَكُنّا فاعِلِينَ * وَعَلَّمْناهُ صَنْعَةَ لَبُوسٍ لَكُمْ لِتُحْصِنَكُمْ مِنْ بَأْسِكُمْ فَهَلْ أَنْتُمْ شاكِرُونَ﴾. أعانه الله على عمل المروع من الحديد ليحصن المقاتلة من الأعداء وأرشده الى صنعتها وكيفيتها فقال ﴿وَقَدِّرْ فِي السَّرْدِ﴾ أي لا تدق المسمار فيغلق ولا تغلظه فيفصم قاله مجاهد وقتادة والحكم وعكرمة.
+    text:
+      fr: 'Et le Très-Haut a dit : {Nous avons donné à Dāwūd une faveur de Notre part : Ô montagnes, reprenez avec lui, et vous aussi, oiseaux ! Et Nous avons amolli le fer pour lui : Fais des cottes amples et mesure bien les mailles. Et faites le bien : Je vois ce que vous faites}. Et le Très-Haut a dit : {Et Nous avons assujetti, avec Dāwūd, les montagnes et les oiseaux, qui proclamaient la gloire. Et c''est Nous qui l''avons fait. Et Nous lui avons enseigné la fabrication d''un vêtement pour vous, afin qu''il vous protège de votre violence. Êtes-vous donc reconnaissants ?}. Allah l''aida à fabriquer les murūʿ [lire : ad-durūʿ, les cottes de mailles] à partir du fer, pour protéger les combattants des ennemis, et le dirigea vers leur fabrication et sa manière. Il dit : {et mesure bien les mailles}, c''est-à-dire : ne fais pas le clou trop mince, de sorte qu''il se ferme [lire : fa-yaqlaq, « qu''il ait du jeu »], et ne le fais pas trop gros, de sorte qu''il brise. Mujāhid, Qatāda, al-Ḥakam et ʿIkrima l''ont dit.'
+      en: 'And the Exalted said: {We gave Dawud a favour from Us: O mountains, echo with him, and you birds! And We softened iron for him: Make full coats of mail and measure the links well. And do good: I see what you do}. And the Exalted said: {And We subjected, with Dawud, the mountains and the birds to proclaim glory. And it was We who did it. And We taught him the making of a garment for you, to protect you from your violence. Are you then thankful?}. Allah helped him to make muru'' [read: ad-duru'', coats of mail] from iron, to protect the fighters from the enemies, and directed him to their making and its manner. He said: {and measure the links well}, that is, do not make the nail too thin, so that it closes [read: fa-yaqlaq, "so that it is loose"], and do not make it too thick, so that it breaks. Mujahid, Qatada, al-Hakam and ''Ikrima said it.'
+      id: 'Dan Allah Ta''ala berfirman: {Dan sungguh Kami telah memberikan kepada Dawud karunia dari Kami: Wahai gunung-gunung, bertasbihlah berulang-ulang bersamanya, dan juga burung-burung! Dan Kami lunakkan besi baginya: Buatlah baju-baju besi yang longgar dan ukurlah anyamannya. Dan kerjakanlah kebaikan: sungguh Aku Maha Melihat apa yang kalian kerjakan}. Dan Allah Ta''ala berfirman: {Dan Kami tundukkan bersama Dawud gunung-gunung dan burung-burung, semuanya bertasbih. Dan Kamilah yang melakukannya. Dan Kami ajarkan kepadanya pembuatan pakaian bagi kalian untuk melindungi kalian dari kekerasan kalian. Maka apakah kalian bersyukur?}. Allah menolongnya membuat muru'' [baca: ad-duru'', baju-baju besi] dari besi untuk melindungi para pejuang dari musuh, dan menunjukinya kepada pembuatannya dan caranya. Dia berfirman: {dan ukurlah anyamannya}, yaitu janganlah engkau menipiskan pakunya sehingga ia tertutup [baca: fa yaqlaq, "sehingga ia longgar"], dan janganlah engkau menebalkannya sehingga ia pecah. Mujahid, Qatadah, al-Hakam, dan ''Ikrimah mengatakannya.'
+  - kind: text
+    folded: false
+    page: 10
+    quran_refs: []
+    text_ar: قال الحسن البصري وقتادة والأعمش كان الله قد ألان له الحديد حتى كان يفتله بيده لا يحتاج الى نار ولا مطرقة. قال قتادة فكان أول من عمل الدروع من زرد وانما كانت قبل ذلك من صفائح قال ابن شوذب كان يعمل كل يوم درعا يبيعها بستة آلاف درهم وقد ثبت في الحديث أن أطيب ما أكل الرجل من كسبه وان نبي الله داود كان يأكل من كسب يده
+    text:
+      fr: 'Al-Ḥasan al-Baṣrī, Qatāda et al-Aʿmash ont dit : Allah avait amolli le fer pour lui, au point qu''il le tordait de sa main, sans avoir besoin de feu ni de marteau. Qatāda a dit : il fut le premier à faire les cottes en mailles ; avant cela, elles étaient en plaques. Ibn Shawdhab a dit : il faisait chaque jour une cotte, qu''il vendait six mille dirhams. Il est établi, dans le hadith, que ce que l''homme mange de meilleur vient de son gain, et que le prophète d''Allah Dāwūd mangeait du gain de sa main.'
+      en: 'Al-Hasan al-Basri, Qatada and al-A''mash said: Allah had softened iron for him, until he twisted it with his hand, needing neither fire nor hammer. Qatada said: he was the first to make coats of mail out of links; before that they were of plates. Ibn Shawdhab said: he made every day a coat of mail, which he sold for six thousand dirhams. It is established in the hadith that the best of what a man eats is from his earning, and that the prophet of Allah Dawud used to eat from the earning of his hand.'
+      id: 'Al-Hasan al-Bashri, Qatadah, dan al-A''masy berkata: Allah telah melunakkan besi baginya hingga ia memintalnya dengan tangannya, tidak memerlukan api dan tidak pula palu. Qatadah berkata: ia orang pertama yang membuat baju besi dari anyaman cincin; sebelum itu baju besi terbuat dari lempengan. Ibnu Syaudzab berkata: ia membuat setiap hari satu baju besi yang ia jual seharga enam ribu dirham. Telah tetap dalam hadis bahwa sebaik-baik yang dimakan seseorang adalah dari hasil usahanya, dan bahwa nabi Allah Dawud makan dari hasil usaha tangannya.'
+  quiz:
+  - block: 0
+    question:
+      ar: أي معدن ألانه الله لداود؟
+      fr: Quel métal Allah amollit-Il pour Dāwūd ?
+      en: Which metal did Allah soften for Dawud?
+      id: Logam apakah yang Allah lunakkan bagi Dawud?
+    options:
+      ar:
+      - الحديد
+      - الذهب
+      - النحاس
+      - الفضة
+      fr:
+      - Le fer
+      - L'or
+      - Le cuivre
+      - L'argent
+      en:
+      - Iron
+      - Gold
+      - Copper
+      - Silver
+      id:
+      - Besi
+      - Emas
+      - Tembaga
+      - Perak
+  - block: 1
+    question:
+      ar: بم كان داود يفتل الحديد؟
+      fr: Avec quoi Dāwūd tordait-il le fer ?
+      en: With what did Dawud twist the iron?
+      id: Dengan apakah Dawud memintal besi?
+    options:
+      ar:
+      - بيده
+      - بالنار
+      - بالمطرقة
+      - بحجر
+      fr:
+      - Avec sa main
+      - Avec le feu
+      - Avec le marteau
+      - Avec une pierre
+      en:
+      - With his hand
+      - With fire
+      - With a hammer
+      - With a stone
+      id:
+      - Dengan tangannya
+      - Dengan api
+      - Dengan palu
+      - Dengan batu
+  - block: 1
+    question:
+      ar: من أين كان يأكل نبي الله داود؟
+      fr: De quoi mangeait le prophète d'Allah Dāwūd ?
+      en: From what did the prophet of Allah Dawud eat?
+      id: Dari manakah nabi Allah Dawud makan?
+    options:
+      ar:
+      - من كسب يده
+      - من ميراث أبيه
+      - من هدايا الناس
+      - من بيت المال
+      fr:
+      - Du gain de sa main
+      - De l'héritage de son père
+      - Des cadeaux des gens
+      - Du trésor public
+      en:
+      - From the earning of his hand
+      - From his father's inheritance
+      - From people's gifts
+      - From the public treasury
+      id:
+      - Dari hasil usaha tangannya
+      - Dari warisan bapaknya
+      - Dari hadiah orang-orang
+      - Dari kas negara
+- id: dawud.03
+  title:
+    ar: ذا الأيد إنه أواب
+    fr: Sa force dans l'adoration
+    en: His strength in worship
+    id: Kekuatannya dalam ibadah
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 10
+    quran_refs:
+    - 38:17-20
+    text_ar: وقال تعالى ﴿وَاُذْكُرْ عَبْدَنا داوُدَ ذَا الْأَيْدِ إِنَّهُ أَوّابٌ * إِنّا سَخَّرْنَا الْجِبالَ مَعَهُ يُسَبِّحْنَ بِالْعَشِيِّ وَالْإِشْراقِ * وَالطَّيْرَ مَحْشُورَةً كُلٌّ لَهُ أَوّابٌ * وَشَدَدْنا مُلْكَهُ وَآتَيْناهُ الْحِكْمَةَ وَفَصْلَ الْخِطابِ﴾ قال ابن عباس ومجاهد الأيد القوة في الطاعة يعنى ذا قوة في العبادة والعمل الصالح قال قتادة اعطى قوة في العبادة وفقها في الإسلام قال وقد ذكر لنا أنه كان يقوم الليل ويصوم نصف الدهر. وقد ثبت في الصحيحين أن رسول الله ﷺ قال (أحب الصلاة الى الله صلاة داود وأحب الصيام الى الله صيام داود) كان ينام نصف الليل ويقوم ثلثه وينام سدسه وكان يصوم يوما ويفطر يوما ولا يفر إذا لاقى.
+    text:
+      fr: 'Et le Très-Haut a dit : {Et mentionne Notre serviteur Dāwūd, doué de force : il revenait toujours vers Nous. Nous avons assujetti les montagnes, avec lui, à proclamer la gloire, le soir et au lever du soleil, et les oiseaux, rassemblés : tous revenaient vers lui. Et Nous avons affermi sa royauté et lui avons donné la sagesse et la parole qui tranche}. Ibn ʿAbbās et Mujāhid ont dit : al-ayd, c''est la force dans l''obéissance, c''est-à-dire doué de force dans l''adoration et l''œuvre vertueuse. Qatāda a dit : il reçut de la force dans l''adoration et de la compréhension dans l''islam. Il dit : et l''on nous a mentionné qu''il priait la nuit et jeûnait la moitié du temps. Il est établi dans les deux Recueils authentiques que le Messager d''Allah, qu''Allah prie sur lui et le salue, a dit : « La prière qu''Allah aime le plus est la prière de Dāwūd, et le jeûne qu''Allah aime le plus est le jeûne de Dāwūd. » Il dormait la moitié de la nuit, en priait le tiers et en dormait le sixième. Il jeûnait un jour et rompait un jour, et il ne fuyait pas à la rencontre.'
+      en: 'And the Exalted said: {And mention Our servant Dawud, endowed with strength: he turned ever back to Us. We subjected the mountains, with him, to proclaim glory in the evening and at sunrise, and the birds, gathered: all turned back to him. And We made firm his kingship and gave him wisdom and decisive speech}. Ibn ''Abbas and Mujahid said: al-ayd is strength in obedience, that is, endowed with strength in worship and righteous work. Qatada said: he was given strength in worship and understanding in Islam. He said: and it has been mentioned to us that he prayed at night and fasted half the time. It is established in the two Sahihs that the Messenger of Allah, may Allah bless him and grant him peace, said: "The prayer most loved by Allah is the prayer of Dawud, and the fast most loved by Allah is the fast of Dawud." He used to sleep half the night, pray a third of it and sleep a sixth of it. He used to fast one day and break one day, and he did not flee when he met the enemy.'
+      id: 'Dan Allah Ta''ala berfirman: {Dan ingatlah hamba Kami Dawud, yang mempunyai kekuatan: sungguh ia selalu kembali kepada Kami. Sungguh Kami tundukkan gunung-gunung bersamanya, bertasbih pada petang hari dan ketika matahari terbit, dan burung-burung yang dikumpulkan: semuanya kembali kepadanya. Dan Kami kuatkan kerajaannya dan Kami berikan kepadanya hikmah dan perkataan yang memutuskan}. Ibnu ''Abbas dan Mujahid berkata: al-aid adalah kekuatan dalam ketaatan, yaitu yang mempunyai kekuatan dalam ibadah dan amal saleh. Qatadah berkata: ia diberi kekuatan dalam ibadah dan pemahaman dalam Islam. Ia berkata: dan disebutkan kepada kami bahwa ia salat malam dan berpuasa separuh masa. Telah tetap dalam dua kitab Shahih bahwa Rasulullah shallallahu ''alaihi wa sallam bersabda: "Salat yang paling dicintai Allah adalah salat Dawud, dan puasa yang paling dicintai Allah adalah puasa Dawud." Ia tidur separuh malam, salat sepertiganya, dan tidur seperenamnya. Ia berpuasa sehari dan berbuka sehari, dan ia tidak lari apabila bertemu musuh.'
+  - kind: text
+    folded: false
+    page: 11
+    quran_refs:
+    - 38:18-19
+    - '34:10'
+    - '38:18'
+    text_ar: وقوله ﴿إِنّا سَخَّرْنَا الْجِبالَ مَعَهُ يُسَبِّحْنَ بِالْعَشِيِّ وَالْإِشْراقِ * وَالطَّيْرَ مَحْشُورَةً كُلٌّ لَهُ أَوّابٌ﴾ كما قال ﴿يا جِبالُ أَوِّبِي مَعَهُ وَالطَّيْرَ﴾ أي سبحي معه قاله ابن عباس ومجاهد وغير واحد في تفسير هذه الآية ﴿إِنّا سَخَّرْنَا الْجِبالَ مَعَهُ يُسَبِّحْنَ بِالْعَشِيِّ وَالْإِشْراقِ﴾ أي عند آخر النهار وأوله وذلك انه كان الله تعالى قد وهبه من الصوت العظيم ما لم يعطه أحدا بحيث انه كان إذا ترنم بقراءة كتابه يقف الطير في الهواء يرجّع بترجيعه ويسبح بتسبيحه وكذلك الجبال تجيبه وتسبح معه كلما سبح بكرة وعشيا صلوات الله وسلامه عليه.
+    text:
+      fr: 'Et Sa parole {Nous avons assujetti les montagnes, avec lui, à proclamer la gloire, le soir et au lever du soleil, et les oiseaux, rassemblés : tous revenaient vers lui}, comme Il a dit : {Ô montagnes, reprenez avec lui, et vous aussi, oiseaux !}, c''est-à-dire : glorifiez avec lui. Ibn ʿAbbās, Mujāhid et plus d''un l''ont dit dans le commentaire de ce verset. {Nous avons assujetti les montagnes, avec lui, à proclamer la gloire, le soir et au lever du soleil}, c''est-à-dire à la fin du jour et à son début. C''est qu''Allah le Très-Haut lui avait fait don d''une voix immense, qu''Il n''a donnée à personne : quand il psalmodiait la lecture de son livre, les oiseaux s''arrêtaient dans l''air, répétaient avec sa répétition et glorifiaient avec sa glorification. De même, les montagnes lui répondaient et glorifiaient avec lui, chaque fois qu''il glorifiait, matin et soir, que les prières d''Allah et Sa paix soient sur lui.'
+      en: 'And His words {We subjected the mountains, with him, to proclaim glory in the evening and at sunrise, and the birds, gathered: all turned back to him}, as He said: {O mountains, echo with him, and you birds!}, that is, glorify with him. Ibn ''Abbas, Mujahid and more than one said it in the commentary on this verse. {We subjected the mountains, with him, to proclaim glory in the evening and at sunrise}, that is, at the end of the day and its beginning. It is that Allah the Exalted had granted him an immense voice such as He gave to no one: when he chanted the reading of his book, the birds stopped in the air, repeating with his repeating and glorifying with his glorifying. Likewise the mountains answered him and glorified with him whenever he glorified, morning and evening, may the blessings of Allah and His peace be upon him.'
+      id: 'Dan firman-Nya {Sungguh Kami tundukkan gunung-gunung bersamanya, bertasbih pada petang hari dan ketika matahari terbit, dan burung-burung yang dikumpulkan: semuanya kembali kepadanya}, sebagaimana Dia berfirman: {Wahai gunung-gunung, bertasbihlah berulang-ulang bersamanya, dan juga burung-burung!}, yaitu bertasbihlah bersamanya. Ibnu ''Abbas, Mujahid, dan lebih dari seorang mengatakannya dalam tafsir ayat ini. {Sungguh Kami tundukkan gunung-gunung bersamanya, bertasbih pada petang hari dan ketika matahari terbit}, yaitu di akhir siang dan awalnya. Hal itu karena Allah Ta''ala telah menganugerahkan kepadanya suara yang agung yang tidak Dia berikan kepada seorang pun: apabila ia melagukan bacaan kitabnya, burung-burung berhenti di udara, mengulang dengan pengulangannya dan bertasbih dengan tasbihnya. Demikian pula gunung-gunung menjawabnya dan bertasbih bersamanya setiap kali ia bertasbih, pagi dan petang, semoga salawat Allah dan salam-Nya atasnya.'
+  - kind: variant
+    folded: true
+    page: 11
+    quran_refs: []
+    text_ar: وقال الأوزاعي حدثني عبد الله بن عامر قال اعطى داود من حسن الصوت ما لم يعط أحد قط حتى أن كان الطير والوحش ينعكف حوله حتى يموت عطشا وجوعا وحتى ان الأنهار لتقف. وقال وهب بن منبه كان لا يسمعه أحد الا حجل كهيئة الرقص وكان يقرأ الزبور بصوت لم تسمع الآذان بمثله فيعكف الجن والانس والطير والدواب على صوته حتى يهلك بعضها جوعا وقال أبو عوانة الأسفراييني حدثنا أبو بكر بن أبى الدنيا حدثنا محمد بن منصور الطوسي سمعت صبيحا أنبأنا برادح (قوله انبئنا برادح. كذا بالنسخة الحلبية وبإحدى النسختين المصريتين (ابا تراب رح) وفي الثانية (أبا تراب ح) فليحرر انتهى محمود الامام) قال ابو عوانة وحدثني أبو العباس المدني حدثنا محمد بن صالح العدوي حدثنا سيار هو ابن حاتم عن جعفر عن مالك قال كان داود عليه السلام إذا أخذ في قراءة الزبور تفتقت العذارى وهذا غريب. وقال عبد الرزاق عن ابن جريج سألت عطاء عن القراءة على الغناء فقال وما بأس بذلك سمعت عبيد بن عمر يقول كان داود عليه السلام يأخذ العزفة فيضرب بها فيقرأ عليها فترد عليه صوته يريد بذلك أن يبكى وتبكى.
+    text:
+      fr: 'Al-Awzāʿī a dit : ʿAbd Allah ibn ʿĀmir m''a rapporté et a dit : Dāwūd reçut, en beauté de voix, ce que nul n''a jamais reçu, au point que les oiseaux et les bêtes sauvages se tenaient autour de lui, jusqu''à mourir de soif et de faim, et au point que les fleuves s''arrêtaient. Wahb ibn Munabbih a dit : nul ne l''entendait sans sautiller comme on danse. Il lisait le Zabūr d''une voix telle que les oreilles n''en ont pas entendu de pareille, et les djinns, les hommes, les oiseaux et les bêtes restaient à sa voix, jusqu''à ce que certains périssent de faim. Abū ʿAwāna al-Isfarāyīnī a dit : Abū Bakr ibn Abī d-Dunyā nous a rapporté : Muḥammad ibn Manṣūr aṭ-Ṭūsī nous a rapporté : j''ai entendu Ṣabīḥ : Barādiḥ nous a informés (sa parole « Barādiḥ nous a informés » : ainsi dans la copie d''Alep. Dans l''une des deux copies égyptiennes : Abā Turāb raḥ, et dans la seconde : Abā Turāb ḥ. Que cela soit établi. Fin de citation. Maḥmūd al-Imām). Abū ʿAwāna a dit : et Abū l-ʿAbbās al-Madanī m''a rapporté : Muḥammad ibn Ṣāliḥ al-ʿAdawī nous a rapporté : Sayyār, c''est Ibn Ḥātim, nous a rapporté, d''après Jaʿfar, d''après Mālik, qui a dit : quand Dāwūd, sur lui la paix, se mettait à lire le Zabūr, les vierges se déchiraient. C''est étrange. ʿAbd ar-Razzāq a dit, d''après Ibn Jurayj : j''ai interrogé ʿAṭāʾ sur la lecture sur un chant. Il dit : quel mal y a-t-il à cela ? J''ai entendu ʿUbayd ibn ʿUmar dire : Dāwūd, sur lui la paix, prenait la ʿazfa [lire : al-miʿzafa, l''instrument à cordes], en jouait et lisait dessus, et elle lui renvoyait sa voix. Il voulait par cela pleurer et faire pleurer.'
+      en: 'Al-Awza''i said: ''Abd Allah ibn ''Amir reported to me and said: Dawud was given of beauty of voice what no one has ever been given, until the birds and the wild beasts would stay around him until they died of thirst and hunger, and until the rivers would stop. Wahb ibn Munabbih said: no one heard him but hopped as in a dance. He used to read the Zabur with a voice the like of which ears have not heard, and the jinn, mankind, the birds and the beasts would stay at his voice, until some of them perished of hunger. Abu ''Awana al-Isfarayini said: Abu Bakr ibn Abi d-Dunya reported to us: Muhammad ibn Mansur at-Tusi reported to us: I heard Sabih: Baradih informed us (his words "Baradih informed us": so in the Aleppo copy. In one of the two Egyptian copies: Aba Turab rah, and in the second: Aba Turab h. Let it be established. End of quotation. Mahmud al-Imam). Abu ''Awana said: and Abu l-''Abbas al-Madani reported to me: Muhammad ibn Salih al-''Adawi reported to us: Sayyar, he is Ibn Hatim, reported to us, from Ja''far, from Malik, who said: when Dawud, upon him be peace, began to read the Zabur, the virgins would burst open. This is strange. ''Abd ar-Razzaq said, from Ibn Jurayj: I asked ''Ata'' about reading to singing. He said: and what harm is there in that? I heard ''Ubayd ibn ''Umar say: Dawud, upon him be peace, used to take the ''azfa [read: al-mi''zafa, the stringed instrument], play on it and read to it, and it would return his voice to him. He wanted by that to weep and to make weep.'
+      id: 'Al-Auza''i berkata: ''Abdullah bin ''Amir menceritakan kepadaku, ia berkata: Dawud diberi keindahan suara yang tidak pernah diberikan kepada seorang pun, hingga burung dan binatang liar berdiam di sekitarnya sampai mati kehausan dan kelaparan, dan hingga sungai-sungai pun berhenti. Wahb bin Munabbih berkata: tidak seorang pun mendengarnya kecuali ia melompat-lompat seperti menari. Ia membaca Zabur dengan suara yang telinga belum pernah mendengar yang semisalnya, sehingga jin, manusia, burung, dan binatang berdiam karena suaranya hingga sebagiannya binasa karena lapar. Abu ''Awanah al-Isfarayini berkata: Abu Bakar bin Abid Dunya menceritakan kepada kami: Muhammad bin Manshur ath-Thusi menceritakan kepada kami: aku mendengar Shabih: Baradih memberitakan kepada kami (perkataannya "Baradih memberitakan kepada kami": demikian dalam naskah Halab. Dalam salah satu dari dua naskah Mesir: Aba Turab rah, dan dalam yang kedua: Aba Turab h. Hendaklah diteliti. Selesai kutipan. Mahmud al-Imam). Abu ''Awanah berkata: dan Abul ''Abbas al-Madani menceritakan kepadaku: Muhammad bin Shalih al-''Adawi menceritakan kepada kami: Sayyar, yaitu Ibnu Hatim, menceritakan kepada kami, dari Ja''far, dari Malik, ia berkata: apabila Dawud ''alaihissalam mulai membaca Zabur, terkoyaklah para perawan. Ini gharib. ''Abdurrazzaq berkata, dari Ibnu Juraij: aku bertanya kepada ''Atha'' tentang bacaan dengan lagu. Ia berkata: apa salahnya itu? Aku mendengar ''Ubaid bin ''Umar berkata: Dawud ''alaihissalam mengambil ''azfah [baca: al-mi''zafah, alat musik petik], memainkannya, dan membaca bersamanya, lalu ia memantulkan suaranya kepadanya. Dengan itu ia ingin menangis dan membuat menangis.'
+  - kind: hadith
+    folded: true
+    page: 11
+    quran_refs: []
+    text_ar: وقال الامام أحمد حدثنا عبد الرزاق حدثنا معمر عن الزهري عن عروة عن عائشة قالت سمع رسول الله ﷺ صوت أبى موسى الأشعري وهو يقرأ فقال لقد أوتى أبو موسى من مزامير آل داود وهذا على شرط الشيخين ولم يخرجاه من هذا الوجه وقال احمد حدثنا حسن حدثنا حماد بن سلمة عن محمد بن عمر عن أبى سلمة عن أبى هريرة أن رسول الله ﷺ قال لقد أعطى أبو موسى من مزامير داود على شرط مسلم وقد روينا عن أبى عثمان الترمذي أنه قال لقد سمعت البربط والمزمار فما سمعت صوتا أحسن من صوت أبى موسى الأشعري.
+    text:
+      fr: 'L''imam Aḥmad a dit : ʿAbd ar-Razzāq nous a rapporté : Maʿmar nous a rapporté, d''après az-Zuhrī, d''après ʿUrwa, d''après ʿĀʾisha, qui a dit : le Messager d''Allah, qu''Allah prie sur lui et le salue, entendit la voix d''Abū Mūsā al-Ashʿarī qui lisait, et dit : « Abū Mūsā a reçu des psaumes de la famille de Dāwūd. » Cela répond à la condition des deux cheikhs, et ils ne l''ont pas rapporté par cette voie. Aḥmad a dit : Ḥasan nous a rapporté : Ḥammād ibn Salama nous a rapporté, d''après Muḥammad ibn ʿUmar [lire : ʿAmr], d''après Abū Salama, d''après Abū Hurayra, que le Messager d''Allah, qu''Allah prie sur lui et le salue, a dit : « Il a été donné à Abū Mūsā des psaumes de Dāwūd. » Selon la condition de Muslim. On nous a rapporté d''Abū ʿUthmān at-Tirmidhī [lire : an-Nahdī] qu''il a dit : j''ai entendu le luth et la flûte, et je n''ai pas entendu de son plus beau que la voix d''Abū Mūsā al-Ashʿarī.'
+      en: 'Imam Ahmad said: ''Abd ar-Razzaq reported to us: Ma''mar reported to us, from az-Zuhri, from ''Urwa, from ''A''isha, who said: the Messenger of Allah, may Allah bless him and grant him peace, heard the voice of Abu Musa al-Ash''ari reading, and said: "Abu Musa has been given of the psalms of the family of Dawud." This meets the condition of the two shaykhs, and they did not bring it out by this way. Ahmad said: Hasan reported to us: Hammad ibn Salama reported to us, from Muhammad ibn ''Umar [read: ''Amr], from Abu Salama, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: "Abu Musa has been granted of the psalms of Dawud." By the condition of Muslim. It has been reported to us of Abu ''Uthman at-Tirmidhi [read: an-Nahdi] that he said: I have heard the lute and the flute, and I have not heard a sound more beautiful than the voice of Abu Musa al-Ash''ari.'
+      id: 'Imam Ahmad berkata: ''Abdurrazzaq menceritakan kepada kami: Ma''mar menceritakan kepada kami, dari az-Zuhri, dari ''Urwah, dari ''Aisyah, ia berkata: Rasulullah shallallahu ''alaihi wa sallam mendengar suara Abu Musa al-Asy''ari sedang membaca, lalu beliau bersabda: "Sungguh Abu Musa telah diberi dari seruling-seruling keluarga Dawud." Ini sesuai syarat dua syekh, dan keduanya tidak mengeluarkannya dari jalur ini. Ahmad berkata: Hasan menceritakan kepada kami: Hammad bin Salamah menceritakan kepada kami, dari Muhammad bin ''Umar [baca: ''Amr], dari Abu Salamah, dari Abu Hurairah, bahwa Rasulullah shallallahu ''alaihi wa sallam bersabda: "Sungguh Abu Musa telah dianugerahi dari seruling-seruling Dawud." Sesuai syarat Muslim. Diriwayatkan kepada kami dari Abu ''Utsman at-Tirmidzi [baca: an-Nahdi] bahwa ia berkata: sungguh aku telah mendengar kecapi dan seruling, dan aku tidak mendengar suara yang lebih indah daripada suara Abu Musa al-Asy''ari.'
+  quiz:
+  - block: 0
+    question:
+      ar: كيف كان صيام داود؟
+      fr: Comment Dāwūd jeûnait-il ?
+      en: How did Dawud fast?
+      id: Bagaimanakah puasa Dawud?
+    options:
+      ar:
+      - يصوم يوما ويفطر يوما
+      - يصوم كل يوم
+      - يصوم يوما في الشهر
+      - يصوم يوما في السنة
+      fr:
+      - Un jour sur deux
+      - Chaque jour
+      - Un jour par mois
+      - Un jour par an
+      en:
+      - Every other day
+      - Every day
+      - One day a month
+      - One day a year
+      id:
+      - Sehari berpuasa, sehari berbuka
+      - Setiap hari
+      - Sehari dalam sebulan
+      - Sehari dalam setahun
+  - block: 0
+    question:
+      ar: كم كان يقوم داود من الليل؟
+      fr: Quelle part de la nuit Dāwūd priait-il ?
+      en: How much of the night did Dawud pray?
+      id: Berapa bagian malam yang Dawud gunakan untuk salat?
+    options:
+      ar:
+      - ثلثه
+      - كله
+      - عشره
+      - ثلثيه
+      fr:
+      - Le tiers
+      - Toute la nuit
+      - Le dixième
+      - Les deux tiers
+      en:
+      - A third
+      - All of it
+      - A tenth
+      - Two thirds
+      id:
+      - Sepertiganya
+      - Seluruhnya
+      - Sepersepuluhnya
+      - Dua pertiganya
+  - block: 1
+    question:
+      ar: ما الذي كان يسبح مع داود؟
+      fr: Qu'est-ce qui glorifiait Allah avec Dāwūd ?
+      en: What glorified Allah along with Dawud?
+      id: Apakah yang bertasbih bersama Dawud?
+    options:
+      ar:
+      - الجبال والطير
+      - السفن والأمواج
+      - النمل والنحل
+      - الخيل والإبل
+      fr:
+      - Les montagnes et les oiseaux
+      - Les navires et les vagues
+      - Les fourmis et les abeilles
+      - Les chevaux et les chameaux
+      en:
+      - The mountains and the birds
+      - The ships and the waves
+      - The ants and the bees
+      - The horses and the camels
+      id:
+      - Gunung-gunung dan burung-burung
+      - Kapal-kapal dan ombak
+      - Semut dan lebah
+      - Kuda dan unta
+- id: dawud.04
+  title:
+    ar: قراءة الزبور
+    fr: La lecture du Zabūr
+    en: The reading of the Zabur
+    id: Bacaan Zabur
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 11
+    quran_refs: []
+    text_ar: وقد كان مع هذا الصوت الرخيم سريع القراءة لكتابة الزبور كما قال الامام أحمد حدثنا عبد الرزاق حدثنا معمر عن همام عن أبى هريرة قال قال رسول الله ﷺ خفف على داود القراءة فكان يأمر بدابته فتسرج فكان يقرأ القرآن من قبل أن تسرج دابته وكان لا يأكل الا من عمل يديه
+    text:
+      fr: 'Avec cette voix douce, il lisait vite li-kitāba [lire : li-kitābihi, « son livre »], le Zabūr, comme l''imam Aḥmad a dit : ʿAbd ar-Razzāq nous a rapporté : Maʿmar nous a rapporté, d''après Hammām, d''après Abū Hurayra, qui a dit : le Messager d''Allah, qu''Allah prie sur lui et le salue, a dit : « La lecture fut rendue légère à Dāwūd. Il ordonnait que sa monture fût sellée, et il lisait le Coran avant que sa monture ne fût sellée. Et il ne mangeait que du travail de ses mains. »'
+      en: 'With this soft voice, he was quick in reading li-kitaba [read: li-kitabihi, "his book"], the Zabur, as Imam Ahmad said: ''Abd ar-Razzaq reported to us: Ma''mar reported to us, from Hammam, from Abu Hurayra, who said: the Messenger of Allah, may Allah bless him and grant him peace, said: "Reading was made light for Dawud. He would command that his mount be saddled, and he would read the Qur''an before his mount was saddled. And he ate only from the work of his hands."'
+      id: 'Bersama suara yang merdu ini, ia cepat membaca li kitabah [baca: li kitabihi, "kitabnya"], Zabur, sebagaimana Imam Ahmad berkata: ''Abdurrazzaq menceritakan kepada kami: Ma''mar menceritakan kepada kami, dari Hammam, dari Abu Hurairah, ia berkata: Rasulullah shallallahu ''alaihi wa sallam bersabda: "Bacaan diringankan bagi Dawud. Ia memerintahkan agar tunggangannya dipasangi pelana, lalu ia membaca Al-Qur''an sebelum tunggangannya dipasangi pelana. Dan ia tidak makan kecuali dari pekerjaan kedua tangannya."'
+  - kind: hadith
+    folded: true
+    page: 11
+    quran_refs: []
+    text_ar: وكذلك رواه البخاري منفردا به عن عبد الله بن محمد عن عبد الرزاق به ولفظه خفف على داود القرآن فكان يأمر بدوا به فتسرج فيقرأ القرآن قبل أن تسرج دوابه ولا يأكل الا من عمل يديه. ثم قال البخاري ورواه موسى ابن عقبة عن صفوان هو ابن سليم عن عطاء بن يسار عن أبى هريرة عن النبي ﷺ وقد أسنده ابن عساكر في ترجمة داود عليه السلام في تاريخه من طرق عن إبراهيم بن طهمان عن موسى بن عقبة ومن طريق أبى عاصم عن أبى بكر السبرى عن صفوان بن سليم به.
+    text:
+      fr: 'Al-Bukhārī l''a rapporté de même, étant seul à le faire, d''après ʿAbd Allah ibn Muḥammad, d''après ʿAbd ar-Razzāq. Ses termes sont : « Le Coran fut rendu léger à Dāwūd. Il ordonnait que ses montures fussent sellées, et il lisait le Coran avant que ses montures ne fussent sellées. Et il ne mange que du travail de ses mains. » Puis al-Bukhārī a dit : Mūsā ibn ʿUqba l''a rapporté, d''après Ṣafwān, c''est Ibn Sulaym, d''après ʿAṭāʾ ibn Yasār, d''après Abū Hurayra, d''après le Prophète, qu''Allah prie sur lui et le salue. Ibn ʿAsākir l''a rapporté avec sa chaîne, dans la notice de Dāwūd, sur lui la paix, dans son Histoire, par des voies venant d''Ibrāhīm ibn Ṭahmān, d''après Mūsā ibn ʿUqba, et par la voie d''Abū ʿĀṣim, d''après Abū Bakr as-Sabrī, d''après Ṣafwān ibn Sulaym.'
+      en: 'So al-Bukhari reported it, alone in this, from ''Abd Allah ibn Muhammad, from ''Abd ar-Razzaq. Its wording is: "The Qur''an was made light for Dawud. He would command that his mounts be saddled, and he would read the Qur''an before his mounts were saddled. And he eats only from the work of his hands." Then al-Bukhari said: Musa ibn ''Uqba reported it, from Safwan, he is Ibn Sulaym, from ''Ata'' ibn Yasar, from Abu Hurayra, from the Prophet, may Allah bless him and grant him peace. Ibn ''Asakir brought it with its chain, in the entry on Dawud, upon him be peace, in his History, by ways from Ibrahim ibn Tahman, from Musa ibn ''Uqba, and by the way of Abu ''Asim, from Abu Bakr as-Sabri, from Safwan ibn Sulaym.'
+      id: 'Demikian pula al-Bukhari meriwayatkannya sendirian, dari ''Abdullah bin Muhammad, dari ''Abdurrazzaq. Lafaznya: "Al-Qur''an diringankan bagi Dawud. Ia memerintahkan agar tunggangan-tunggangannya dipasangi pelana, lalu ia membaca Al-Qur''an sebelum tunggangan-tunggangannya dipasangi pelana. Dan ia tidak makan kecuali dari pekerjaan kedua tangannya." Kemudian al-Bukhari berkata: Musa bin ''Uqbah meriwayatkannya, dari Shafwan, yaitu Ibnu Sulaim, dari ''Atha'' bin Yasar, dari Abu Hurairah, dari Nabi shallallahu ''alaihi wa sallam. Ibnu ''Asakir menyebutkannya dengan sanad dalam biografi Dawud ''alaihissalam dalam Tarikh-nya, melalui jalur-jalur dari Ibrahim bin Thahman, dari Musa bin ''Uqbah, dan melalui jalur Abu ''Ashim, dari Abu Bakar as-Sabri, dari Shafwan bin Sulaim.'
+  - kind: text
+    folded: false
+    page: 12
+    quran_refs:
+    - 4:163
+    text_ar: والمراد بالقرآن هاهنا الزبور الّذي أنزله عليه وأوحاه اليه وذكر رواية أشبه أن يكون محفوظا فإنه كان ملكا له اتباع فكان يقرأ الزبور بمقدار ما تسرج الدواب وهذا أمر سريع مع التدبر والترنم والتغني به على وجه التخشع صلوات الله وسلامه عليه وقد قال الله تعالى ﴿وَآتَيْنا داوُدَ زَبُوراً﴾ والزبور كتاب مشهور وذكرنا في التفسير الحديث الّذي رواه أحمد وغيره أنه أنزل في شهر رمضان وفيه من المواعظ والحكم ما هو معروف لمن نظر فيه *
+    text:
+      fr: 'Ce qui est visé ici par le Coran, c''est le Zabūr, qu''Il fit descendre sur lui et lui révéla. Et il a mentionné une version qui a plus de chances d''être bien conservée. Car il était un roi qui avait des suivants : il lisait donc le Zabūr le temps que les montures fussent sellées. C''est chose rapide, avec la méditation, la psalmodie et le chant, sur le mode du recueillement, que les prières d''Allah et Sa paix soient sur lui. Allah le Très-Haut a dit : {Et Nous avons donné à Dāwūd un Zabūr}. Le Zabūr est un livre célèbre. Nous avons mentionné dans le Tafsīr le hadith qu''ont rapporté Aḥmad et d''autres, qu''il fut descendu au mois de Ramadan. Il y a en lui, d''exhortations et de sagesses, ce qui est connu de celui qui y regarde.'
+      en: 'What is meant here by the Qur''an is the Zabur, which He sent down on him and revealed to him. And he mentioned a version that is more likely to be well preserved. For he was a king who had followers: so he would read the Zabur in the measure of the time that the mounts were saddled. This is a quick matter, with reflection, chanting and singing it in the manner of humility, may the blessings of Allah and His peace be upon him. Allah the Exalted said: {And We gave Dawud a Zabur}. The Zabur is a famous book. We mentioned in the Tafsir the hadith that Ahmad and others reported, that it was sent down in the month of Ramadan. There is in it, of admonitions and wisdom, what is known to whoever looks into it.'
+      id: 'Yang dimaksud dengan Al-Qur''an di sini adalah Zabur yang Dia turunkan kepadanya dan wahyukan kepadanya. Dan ia menyebutkan sebuah riwayat yang lebih mungkin terpelihara. Karena ia seorang raja yang mempunyai pengikut: maka ia membaca Zabur selama tunggangan-tunggangan dipasangi pelana. Ini perkara yang cepat, bersama tadabur, melagukan, dan menyanyikannya dengan cara khusyuk, semoga salawat Allah dan salam-Nya atasnya. Allah Ta''ala berfirman: {Dan Kami berikan kepada Dawud Zabur}. Zabur adalah kitab yang masyhur. Kami telah menyebutkan dalam Tafsir hadis yang diriwayatkan Ahmad dan lainnya bahwa ia diturunkan pada bulan Ramadan. Di dalamnya ada nasihat-nasihat dan hikmah-hikmah yang dikenal oleh siapa yang memandangnya.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا كان يفعل داود قبل أن تسرج دابته؟
+      fr: Que faisait Dāwūd avant que sa monture ne fût sellée ?
+      en: What did Dawud do before his mount was saddled?
+      id: Apakah yang Dawud lakukan sebelum tunggangannya dipasangi pelana?
+    options:
+      ar:
+      - يقرأ كتابه
+      - ينام
+      - يأكل
+      - يصنع درعا
+      fr:
+      - Il lisait son livre
+      - Il dormait
+      - Il mangeait
+      - Il fabriquait une cotte
+      en:
+      - He read his book
+      - He slept
+      - He ate
+      - He made a coat of mail
+      id:
+      - Membaca kitabnya
+      - Tidur
+      - Makan
+      - Membuat baju besi
+  - block: 2
+    question:
+      ar: ما المراد بالقرآن في هذا الحديث؟
+      fr: Que désigne « le Coran » dans ce hadith ?
+      en: What does "the Qur'an" mean in this hadith?
+      id: Apakah yang dimaksud dengan "Al-Qur'an" dalam hadis ini?
+    options:
+      ar:
+      - الزبور
+      - التوراة
+      - الإنجيل
+      - صحف إبراهيم
+      fr:
+      - Le Zabūr
+      - La Torah
+      - L'Évangile
+      - Les feuillets d'Ibrāhīm
+      en:
+      - The Zabur
+      - The Torah
+      - The Gospel
+      - The scrolls of Ibrahim
+      id:
+      - Zabur
+      - Taurat
+      - Injil
+      - Lembaran-lembaran Ibrahim
+  - block: 2
+    question:
+      ar: في أي شهر أنزل الزبور؟
+      fr: En quel mois le Zabūr fut-il descendu ?
+      en: In which month was the Zabur sent down?
+      id: Pada bulan apakah Zabur diturunkan?
+    options:
+      ar:
+      - رمضان
+      - شوال
+      - المحرم
+      - رجب
+      fr:
+      - Ramadan
+      - Shawwāl
+      - Muḥarram
+      - Rajab
+      en:
+      - Ramadan
+      - Shawwal
+      - Muharram
+      - Rajab
+      id:
+      - Ramadan
+      - Syawal
+      - Muharram
+      - Rajab
+- id: dawud.05
+  title:
+    ar: الحكمة وفصل الخطاب
+    fr: La sagesse et la parole qui tranche
+    en: Wisdom and decisive speech
+    id: Hikmah dan perkataan yang memutuskan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 12
+    quran_refs:
+    - '38:20'
+    - '38:20'
+    text_ar: وقوله ﴿وَشَدَدْنا مُلْكَهُ وَآتَيْناهُ الْحِكْمَةَ وَفَصْلَ الْخِطابِ﴾ أي أعطيناه ملكا عظيما وحكما نافذا. روى ابن جرير وابن أبى حاتم عن ابن عباس أن رجلين تداعيا الى داود عليه السلام في بقر ادعى أحدهما على الأخر أنه اغتصبها منه فأنكر المدعى عليه فأرجأ أمرهما الى الليل فلما كان الليل أوحى الله اليه أن يقتل المدعى فلما أصبح قال له داود ان الله قد أوحى الى أن أقتلك فانا قاتلك لا محالة فما خبرك فيما أدعيته على هذا قال والله يا نبي الله انى لمحق فيما ادعيت عليه ولكنى كنت اغتلت أباه قبل هذا فأمر به داود فقتل فعظم أمر داود في بنى إسرائيل جدا وخضعوا له خضوعا عظيما. قال ابن عباس وهو قوله تعالى ﴿وَشَدَدْنا مُلْكَهُ﴾
+    text:
+      fr: 'Et Sa parole {Et Nous avons affermi sa royauté et lui avons donné la sagesse et la parole qui tranche}, c''est-à-dire : Nous lui avons donné une royauté immense et un jugement qui s''exécute. Ibn Jarīr et Ibn Abī Ḥātim ont rapporté, d''après Ibn ʿAbbās, que deux hommes portèrent devant Dāwūd, sur lui la paix, un litige sur des bœufs. L''un prétendit que l''autre les lui avait pris de force. Celui contre qui était la prétention nia. Il reporta leur affaire à la nuit. Quand ce fut la nuit, Allah lui révéla de tuer celui qui prétendait. Au matin, Dāwūd lui dit : Allah m''a révélé de te tuer, et je vais te tuer sans recours. Qu''en est-il de ce que tu as prétendu contre celui-ci ? Il dit : par Allah, ô prophète d''Allah, je suis dans le vrai en ce que j''ai prétendu contre lui. Mais j''avais assassiné son père par surprise avant cela. Dāwūd ordonna, et il fut tué. L''affaire de Dāwūd devint très grande chez les fils d''Israël, et ils se soumirent à lui d''une soumission immense. Ibn ʿAbbās a dit : c''est la parole du Très-Haut {Et Nous avons affermi sa royauté}.'
+      en: 'And His words {And We made firm his kingship and gave him wisdom and decisive speech}, that is, We gave him an immense kingship and a judgement that is carried out. Ibn Jarir and Ibn Abi Hatim reported, from Ibn ''Abbas, that two men brought before Dawud, upon him be peace, a claim over cattle. One of them claimed against the other that he had seized them from him by force. The one against whom the claim was made denied it. He put off their affair until the night. When it was night, Allah revealed to him to kill the claimant. In the morning Dawud said to him: Allah has revealed to me to kill you, and I am going to kill you without fail. What of your account in what you have claimed against this man? He said: by Allah, O prophet of Allah, I am in the right in what I claimed against him. But I had murdered his father by stealth before this. Dawud gave the command, and he was killed. The affair of Dawud became very great among the children of Israel, and they submitted to him with an immense submission. Ibn ''Abbas said: that is the words of the Exalted {And We made firm his kingship}.'
+      id: 'Dan firman-Nya {Dan Kami kuatkan kerajaannya dan Kami berikan kepadanya hikmah dan perkataan yang memutuskan}, yaitu Kami memberinya kerajaan yang agung dan keputusan yang terlaksana. Ibnu Jarir dan Ibnu Abi Hatim meriwayatkan dari Ibnu ''Abbas bahwa dua orang laki-laki mengadukan perkara kepada Dawud ''alaihissalam tentang sapi-sapi. Salah seorang dari keduanya mendakwa yang lain bahwa ia merampasnya darinya. Orang yang didakwa mengingkari. Ia menangguhkan perkara keduanya hingga malam. Ketika malam tiba, Allah mewahyukan kepadanya agar membunuh si pendakwa. Ketika pagi, Dawud berkata kepadanya: sesungguhnya Allah telah mewahyukan kepadaku agar aku membunuhmu, maka aku pasti membunuhmu. Bagaimana kabarmu dalam apa yang engkau dakwakan atas orang ini? Ia berkata: demi Allah, wahai nabi Allah, sesungguhnya aku benar dalam apa yang aku dakwakan atasnya. Tetapi aku telah membunuh bapaknya dengan tipu daya sebelum ini. Dawud memerintahkan, lalu ia dibunuh. Maka menjadi sangat agunglah perkara Dawud di tengah Bani Israil, dan mereka tunduk kepadanya dengan ketundukan yang besar. Ibnu ''Abbas berkata: itulah firman Allah Ta''ala {Dan Kami kuatkan kerajaannya}.'
+  - kind: variant
+    folded: true
+    page: 12
+    quran_refs:
+    - '38:20'
+    text_ar: وقوله تعالى ﴿وَآتَيْناهُ الْحِكْمَةَ﴾ أي النبوة وفصل الخطاب قال شريح والشعبي وقتادة وأبو عبد الرحمن السلمي وغيرهم فصل الخطاب الشهود والأيمان يعنون بذلك البينة على المدعى واليمين على من أنكر. وقال مجاهد والسدي هو اصابة القضاء وفهمه. وقال مجاهد هو الفصل في الكلام وفي الحكم واختاره ابن جرير وهذا لا ينافي ما روى عن أبى موسى أنه قول (اما بعد).
+    text:
+      fr: 'Et la parole du Très-Haut {et lui avons donné la sagesse}, c''est-à-dire la prophétie. Et la parole qui tranche : Shurayḥ, ash-Shaʿbī, Qatāda, Abū ʿAbd ar-Raḥmān as-Sulamī et d''autres ont dit : la parole qui tranche, ce sont les témoins et les serments. Ils veulent dire par là : la preuve à celui qui prétend et le serment à celui qui nie. Mujāhid et as-Suddī ont dit : c''est la justesse du jugement et sa compréhension. Mujāhid a dit : c''est la netteté dans la parole et dans le jugement. Ibn Jarīr l''a choisi. Cela ne contredit pas ce qui est rapporté d''Abū Mūsā, que c''est la parole « ammā baʿd » (après quoi).'
+      en: 'And the words of the Exalted {and gave him wisdom}, that is, prophethood. And decisive speech: Shurayh, ash-Sha''bi, Qatada, Abu ''Abd ar-Rahman as-Sulami and others said: decisive speech is the witnesses and the oaths. They mean by that: the proof is upon the claimant and the oath upon the one who denies. Mujahid and as-Suddi said: it is rightness in judgement and understanding of it. Mujahid said: it is decisiveness in speech and in judgement. Ibn Jarir chose it. This does not contradict what is reported from Abu Musa, that it is the words "amma ba''d" (to proceed).'
+      id: 'Dan firman Allah Ta''ala {dan Kami berikan kepadanya hikmah}, yaitu kenabian. Dan perkataan yang memutuskan: Syuraih, asy-Sya''bi, Qatadah, Abu ''Abdurrahman as-Sulami, dan lainnya berkata: perkataan yang memutuskan adalah saksi-saksi dan sumpah-sumpah. Yang mereka maksud dengan itu: bukti atas pendakwa dan sumpah atas orang yang mengingkari. Mujahid dan as-Suddi berkata: ia adalah tepatnya keputusan dan pemahamannya. Mujahid berkata: ia adalah ketegasan dalam perkataan dan dalam keputusan. Ibnu Jarir memilihnya. Ini tidak bertentangan dengan apa yang diriwayatkan dari Abu Musa bahwa ia adalah ucapan "amma ba''d" (adapun sesudah itu).'
+  - kind: israiliyyat
+    folded: true
+    page: 12
+    quran_refs: []
+    text_ar: وقال وهب بن منبه لما كثر الشر وشهادات الزور في بنى إسرائيل أعطى داود سلسلة لفصل القضاء فكانت ممدودة من السماء الى صخرة بيت المقدس وكانت من ذهب فإذا تشاجر الرجلان في حق فأيهما كان محقا نالها والآخر لا يصل اليها فلم تزل كذلك حتى أودع رجل رجلا لؤلؤة فجحدها منه واتخذ عكازا وأودعها فيه فلما حضرا عند الصخرة تناولها المدعى فلما قيل للآخر خذها بيدك عمد الى العكاز فأعطاه المدعى وفيه تلك اللؤلؤة وقال اللهمّ انك تعلم أنى دفعتها اليه ثم تناول السلسلة فنالها فأشكل أمرها على بنى إسرائيل. ثم رفعت سريعا من بينهم. ذكره بمعناه غير واحد من المفسرين. وقد رواه إسحاق بن بشر عن إدريس ابن سنان عن وهب به بمعناه
+    text:
+      fr: 'Wahb ibn Munabbih a dit : quand le mal et les faux témoignages se multiplièrent chez les fils d''Israël, Dāwūd reçut une chaîne pour trancher les jugements. Elle était tendue du ciel jusqu''au rocher de Bayt al-Maqdis, et elle était d''or. Quand deux hommes se disputaient un droit, celui des deux qui était dans le vrai l''atteignait, et l''autre n''y parvenait pas. Elle ne cessa d''être ainsi, jusqu''à ce qu''un homme confiât à un homme une perle, et que celui-ci la lui niât. Il prit un bâton et l''y déposa. Quand ils se présentèrent près du rocher, celui qui prétendait l''atteignit. Quand on dit à l''autre : prends-la de ta main, il recourut au bâton et le donna à celui qui prétendait, avec cette perle dedans, et dit : ô Allah, Tu sais que je la lui ai remise. Puis il tendit la main vers la chaîne et l''atteignit. Son affaire parut douteuse aux fils d''Israël. Puis elle fut vite élevée d''entre eux. Plus d''un des commentateurs a mentionné cela, quant au sens. Isḥāq ibn Bishr l''a rapporté, d''après Idrīs ibn Sinān, d''après Wahb, quant au sens.'
+      en: 'Wahb ibn Munabbih said: when evil and false testimonies multiplied among the children of Israel, Dawud was given a chain for deciding judgements. It was stretched from the sky to the rock of Bayt al-Maqdis, and it was of gold. When two men disputed over a right, whichever of the two was in the right reached it, and the other did not get to it. It did not cease to be so until a man entrusted a man with a pearl, and he denied it to him. He took a staff and put it in it. When they came before the rock, the claimant reached the chain. When it was said to the other: take it with your hand, he went to the staff and gave it to the claimant, with that pearl in it, and said: O Allah, You know that I have handed it to him. Then he reached for the chain and attained it. Its affair became doubtful to the children of Israel. Then it was soon raised up from among them. More than one of the commentators has mentioned this in its sense. Ishaq ibn Bishr reported it from Idris ibn Sinan, from Wahb, in its sense.'
+      id: 'Wahb bin Munabbih berkata: ketika kejahatan dan kesaksian palsu banyak di tengah Bani Israil, Dawud diberi sebuah rantai untuk memutuskan perkara. Ia terentang dari langit hingga batu Baitul Maqdis, dan ia dari emas. Apabila dua orang berselisih tentang suatu hak, siapa di antara keduanya yang benar dapat mencapainya, dan yang lain tidak sampai kepadanya. Ia terus demikian hingga seorang laki-laki menitipkan kepada seorang laki-laki sebutir mutiara, lalu ia mengingkarinya. Ia mengambil sebuah tongkat dan menyimpannya di dalamnya. Ketika keduanya hadir di dekat batu itu, si pendakwa mencapainya. Ketika dikatakan kepada yang lain: ambillah ia dengan tanganmu, ia mengambil tongkat itu dan memberikannya kepada si pendakwa sedang mutiara itu ada di dalamnya, dan berkata: ya Allah, sesungguhnya Engkau mengetahui bahwa aku telah menyerahkannya kepadanya. Kemudian ia menjangkau rantai itu dan mencapainya. Maka membingungkanlah perkaranya bagi Bani Israil. Kemudian ia segera diangkat dari tengah mereka. Lebih dari seorang ahli tafsir menyebutkannya dengan maknanya. Ishaq bin Bisyr meriwayatkannya dari Idris bin Sinan, dari Wahb, dengan maknanya.'
+  quiz:
+  - block: 0
+    question:
+      ar: فيم تخاصم الرجلان إلى داود؟
+      fr: Sur quoi portait le litige des deux hommes devant Dāwūd ?
+      en: What was the two men's dispute before Dawud about?
+      id: Tentang apakah perkara dua orang laki-laki di hadapan Dawud?
+    options:
+      ar:
+      - في بقر
+      - في بئر
+      - في بيت
+      - في سيف
+      fr:
+      - Des bœufs
+      - Un puits
+      - Une maison
+      - Une épée
+      en:
+      - Cattle
+      - A well
+      - A house
+      - A sword
+      id:
+      - Sapi-sapi
+      - Sebuah sumur
+      - Sebuah rumah
+      - Sebuah pedang
+  - block: 0
+    question:
+      ar: إلى متى أرجأ داود أمر الرجلين؟
+      fr: Jusqu'à quand Dāwūd reporta-t-il l'affaire des deux hommes ?
+      en: Until when did Dawud put off the two men's affair?
+      id: Sampai kapankah Dawud menangguhkan perkara dua orang itu?
+    options:
+      ar:
+      - إلى الليل
+      - إلى الشهر المقبل
+      - إلى الحصاد
+      - إلى العام المقبل
+      fr:
+      - Jusqu'à la nuit
+      - Jusqu'au mois suivant
+      - Jusqu'à la moisson
+      - Jusqu'à l'année suivante
+      en:
+      - Until the night
+      - Until the next month
+      - Until the harvest
+      - Until the next year
+      id:
+      - Hingga malam
+      - Hingga bulan berikutnya
+      - Hingga panen
+      - Hingga tahun berikutnya
+  - block: 0
+    question:
+      ar: بم اعترف المدعي لداود؟
+      fr: Qu'avoua à Dāwūd celui qui prétendait ?
+      en: What did the claimant confess to Dawud?
+      id: Apakah yang diakui si pendakwa kepada Dawud?
+    options:
+      ar:
+      - أنه قتل أبا خصمه
+      - أنه سرق البقر
+      - أنه كذب في دعواه
+      - أنه هرب من الجيش
+      fr:
+      - Avoir tué le père de son adversaire
+      - Avoir volé les bœufs
+      - Avoir menti dans sa plainte
+      - Avoir fui l'armée
+      en:
+      - That he had killed his opponent's father
+      - That he had stolen the cattle
+      - That he had lied in his claim
+      - That he had fled the army
+      id:
+      - Bahwa ia membunuh bapak lawannya
+      - Bahwa ia mencuri sapi-sapi
+      - Bahwa ia berdusta dalam dakwaannya
+      - Bahwa ia lari dari pasukan
+- id: dawud.06
+  title:
+    ar: نبأ الخصم
+    fr: Les deux plaideurs
+    en: The two disputants
+    id: Dua orang yang berselisih
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 12
+    quran_refs:
+    - 38:21-25
+    text_ar: ﴿وَهَلْ أَتاكَ نَبَأُ الْخَصْمِ إِذْ تَسَوَّرُوا الْمِحْرابَ * إِذْ دَخَلُوا عَلى داوُدَ فَفَزِعَ مِنْهُمْ قالُوا لا تَخَفْ خَصْمانِ بَغى بَعْضُنا عَلى بَعْضٍ فَاحْكُمْ بَيْنَنا بِالْحَقِّ وَلا تُشْطِطْ وَاِهْدِنا إِلى سَواءِ الصِّراطِ * إِنَّ هذا أَخِي لَهُ تِسْعٌ وَتِسْعُونَ نَعْجَةً وَلِيَ نَعْجَةٌ واحِدَةٌ فَقالَ أَكْفِلْنِيها وَعَزَّنِي فِي الْخِطابِ * قالَ لَقَدْ ظَلَمَكَ بِسُؤالِ نَعْجَتِكَ إِلى نِعاجِهِ وَإِنَّ كَثِيراً مِنَ الْخُلَطاءِ لَيَبْغِي بَعْضُهُمْ عَلى بَعْضٍ إِلاَّ الَّذِينَ آمَنُوا وَعَمِلُوا الصّالِحاتِ وَقَلِيلٌ ما هُمْ وَظَنَّ داوُدُ أَنَّما فَتَنّاهُ فَاسْتَغْفَرَ رَبَّهُ وَخَرَّ راكِعاً وَأَنابَ * فَغَفَرْنا لَهُ ذلِكَ وَإِنَّ لَهُ عِنْدَنا لَزُلْفى وَحُسْنَ مَآبٍ﴾. وقد ذكر كثير من المفسرين من السلف والخلف هاهنا قصصا وأخبارا أكثرها إسرائيليات ومنها ما هو مكذوب لا محالة تركنا إيرادها في كتابنا قصدا اكتفاء واقتصارا على مجرد تلاوة القصة من القرآن العظيم والله يهدى من يشاء الى صراط مستقيم.
+    text:
+      fr: '{T''est-elle parvenue, la nouvelle des plaideurs, quand ils escaladèrent le mur du sanctuaire, quand ils entrèrent chez Dāwūd et qu''il s''effraya d''eux ? Ils dirent : N''aie pas peur. Nous sommes deux plaideurs : l''un de nous a fait du tort à l''autre. Juge entre nous selon la vérité, ne sois pas injuste et guide-nous vers le milieu du chemin. Voici mon frère : il a quatre-vingt-dix-neuf brebis, et moi, une seule brebis. Il a dit : Confie-la-moi, et il l''a emporté sur moi dans le discours. Il dit : Il t''a fait du tort en demandant ta brebis en plus des siennes. Beaucoup d''associés se font du tort les uns aux autres, sauf ceux qui croient et font le bien, et ils sont peu nombreux. Et Dāwūd pensa que Nous l''avions éprouvé. Il demanda pardon à son Seigneur, tomba prosterné et revint à Lui. Nous lui avons donc pardonné cela, et il a auprès de Nous une place proche et un beau retour}
+
+
+        Beaucoup de commentateurs, des anciens et de ceux d''après, ont mentionné ici des récits et des nouvelles dont la plupart sont des israiliyyat, et dont une partie est mensongère sans aucun doute. Nous avons laissé à dessein de les citer dans notre livre, en nous contentant et en nous en tenant à la simple récitation de l''histoire dans le Coran immense. Et Allah guide qui Il veut vers un droit chemin.'
+      en: '{Has the news of the disputants reached you, when they climbed over the wall of the sanctuary, when they came in to Dawud and he was alarmed by them? They said: Do not fear. We are two disputants: one of us has wronged the other. Judge between us with truth, do not be unjust, and guide us to the middle of the way. This is my brother: he has ninety-nine ewes, and I have one ewe. He said: Give her into my care, and he overcame me in speech. He said: He has wronged you in asking for your ewe on top of his ewes. Many partners wrong one another, except those who believe and do good, and few are they. And Dawud thought that We had tried him. So he asked his Lord''s forgiveness, fell down in prostration and turned back. So We forgave him that, and he has a near place with Us and a good return}
+
+
+        Many of the commentators, of the early and the later generations, have mentioned here stories and reports most of which are israiliyyat, and some of which are lies beyond doubt. We have left out on purpose bringing them in our book, contenting and limiting ourselves to the mere recitation of the story from the immense Qur''an. And Allah guides whom He wills to a straight path.'
+      id: '{Dan sudahkah sampai kepadamu kabar orang-orang yang berselisih, ketika mereka memanjat dinding mihrab, ketika mereka masuk menemui Dawud lalu ia terkejut karena mereka? Mereka berkata: Janganlah takut. Kami dua orang yang berselisih: sebagian kami berbuat zalim kepada sebagian yang lain. Maka putuskanlah di antara kami dengan kebenaran, janganlah menyimpang, dan tunjukilah kami ke jalan yang lurus. Sungguh ini saudaraku: ia mempunyai sembilan puluh sembilan ekor kambing betina, dan aku mempunyai seekor kambing betina. Lalu ia berkata: Serahkanlah ia kepadaku, dan ia mengalahkanku dalam perkataan. Ia berkata: Sungguh ia telah menzalimimu dengan meminta kambingmu untuk ditambahkan kepada kambing-kambingnya. Dan sungguh banyak dari orang-orang yang berserikat berbuat zalim satu sama lain, kecuali orang-orang yang beriman dan mengerjakan kebaikan, dan sedikitlah mereka. Dan Dawud menduga bahwa Kami mengujinya. Maka ia memohon ampun kepada Tuhannya, tersungkur bersujud, dan kembali. Maka Kami ampuni ia atas yang demikian itu, dan sungguh ia mempunyai kedekatan di sisi Kami dan tempat kembali yang baik}
+
+
+        Banyak ahli tafsir dari kalangan salaf dan khalaf menyebutkan di sini kisah-kisah dan kabar-kabar yang kebanyakannya israiliyyat, dan di antaranya ada yang pasti dusta. Kami sengaja meninggalkan membawakannya dalam kitab kami, mencukupkan dan membatasi diri dengan sekadar tilawah kisah itu dari Al-Qur''an yang agung. Dan Allah memberi petunjuk kepada siapa yang Dia kehendaki ke jalan yang lurus.'
+  quiz:
+  - block: 0
+    question:
+      ar: كيف دخل الخصم على داود؟
+      fr: Comment les plaideurs arrivèrent-ils chez Dāwūd ?
+      en: How did the disputants come in to Dawud?
+      id: Bagaimanakah orang-orang yang berselisih masuk menemui Dawud?
+    options:
+      ar:
+      - تسوروا المحراب
+      - كسروا الباب
+      - حفروا نفقا
+      - جاءوا في سفينة
+      fr:
+      - En escaladant le mur du sanctuaire
+      - En brisant la porte
+      - En creusant un tunnel
+      - En venant par bateau
+      en:
+      - By climbing over the sanctuary wall
+      - By breaking the door
+      - By digging a tunnel
+      - By coming in a ship
+      id:
+      - Memanjat dinding mihrab
+      - Mendobrak pintu
+      - Menggali terowongan
+      - Datang dengan kapal
+  - block: 0
+    question:
+      ar: كم نعجة كانت لصاحب النعاج الكثيرة؟
+      fr: Combien de brebis avait celui qui en avait beaucoup ?
+      en: How many ewes did the one with many have?
+      id: Berapa ekor kambing betina milik orang yang mempunyai banyak?
+    options:
+      ar:
+      - تسع وتسعون
+      - أربعون
+      - سبعون
+      - ثلاثون
+      fr:
+      - Quatre-vingt-dix-neuf
+      - Quarante
+      - Soixante-dix
+      - Trente
+      en:
+      - Ninety-nine
+      - Forty
+      - Seventy
+      - Thirty
+      id:
+      - Sembilan puluh sembilan
+      - Empat puluh
+      - Tujuh puluh
+      - Tiga puluh
+  - block: 0
+    question:
+      ar: لم ترك المؤلف إيراد القصص الأخرى هنا؟
+      fr: Pourquoi l'auteur a-t-il laissé de côté les autres récits ici ?
+      en: Why did the author leave out the other stories here?
+      id: Mengapa penulis meninggalkan kisah-kisah lain di sini?
+    options:
+      ar:
+      - لأن أكثرها إسرائيليات
+      - لأنها طويلة
+      - لأنه نسيها
+      - لأنها بلغة أخرى
+      fr:
+      - Car la plupart sont des israiliyyat
+      - Car ils sont longs
+      - Car il les a oubliés
+      - Car ils sont dans une autre langue
+      en:
+      - Because most are israiliyyat
+      - Because they are long
+      - Because he forgot them
+      - Because they are in another language
+      id:
+      - Karena kebanyakannya israiliyyat
+      - Karena panjang
+      - Karena ia lupa
+      - Karena dalam bahasa lain
+- id: dawud.07
+  title:
+    ar: سجدة ص
+    fr: La prosternation de la sourate Ṣād
+    en: The prostration of Surat Sad
+    id: Sujud surah Shad
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 13
+    quran_refs:
+    - 6:84
+    - 6:90
+    text_ar: وقد اختلف الائمة في سجدة ص هل هي من عزائم السجود أو انما هي سجدة شكر ليست من عزائم السجود على قولين * قال البخاري حدثنا محمد بن عبد الله حدثنا محمد بن عبيد الطنافسي عن العوام قال سألت مجاهدا عن سجدة ص فقال سألت ابن عباس من أين سجدت قال أو ما تقرأ ﴿وَمِنْ ذُرِّيَّتِهِ داوُدَ وَسُلَيْمانَ﴾ ﴿أُولئِكَ الَّذِينَ هَدَى اللهُ فَبِهُداهُمُ اِقْتَدِهْ﴾ فكان داود ممن أمر نبيكم ﷺ أن يقتدى به فسجدها داود عليه السلام فسجدها رسول الله ﷺ
+    text:
+      fr: 'Les imams ont divergé sur la prosternation de Ṣād : est-elle des prosternations fermement requises, ou n''est-elle qu''une prosternation de reconnaissance, qui n''est pas des prosternations fermement requises ? Il y a deux avis. Al-Bukhārī a dit : Muḥammad ibn ʿAbd Allah nous a rapporté : Muḥammad ibn ʿUbayd aṭ-Ṭanāfisī nous a rapporté, d''après al-ʿAwwām, qui a dit : j''ai interrogé Mujāhid sur la prosternation de Ṣād. Il dit : j''ai interrogé Ibn ʿAbbās : d''où tiens-tu ta prosternation ? Il dit : ne lis-tu pas {Et parmi sa descendance, Dāwūd et Sulaymān}, {Ceux-là sont ceux qu''Allah a guidés : prends donc exemple sur leur guidée} ? Dāwūd était de ceux que votre Prophète, qu''Allah prie sur lui et le salue, reçut l''ordre de prendre pour exemple. Dāwūd, sur lui la paix, se prosterna là, et le Messager d''Allah, qu''Allah prie sur lui et le salue, s''y prosterna.'
+      en: 'The imams have differed on the prostration of Sad: is it of the prostrations firmly required, or is it only a prostration of thankfulness, which is not of the prostrations firmly required? There are two views. Al-Bukhari said: Muhammad ibn ''Abd Allah reported to us: Muhammad ibn ''Ubayd at-Tanafisi reported to us, from al-''Awwam, who said: I asked Mujahid about the prostration of Sad. He said: I asked Ibn ''Abbas: from where do you take your prostration? He said: do you not read {And among his descendants, Dawud and Sulayman}, {Those are the ones whom Allah has guided: so follow their guidance}? Dawud was of those whom your Prophet, may Allah bless him and grant him peace, was commanded to follow. Dawud, upon him be peace, prostrated there, and the Messenger of Allah, may Allah bless him and grant him peace, prostrated there.'
+      id: 'Para imam berbeda pendapat tentang sujud surah Shad: apakah ia termasuk sujud yang ditekankan, atau hanyalah sujud syukur yang tidak termasuk sujud yang ditekankan, dalam dua pendapat. Al-Bukhari berkata: Muhammad bin ''Abdullah menceritakan kepada kami: Muhammad bin ''Ubaid ath-Thanafisi menceritakan kepada kami, dari al-''Awwam, ia berkata: aku bertanya kepada Mujahid tentang sujud Shad. Ia berkata: aku bertanya kepada Ibnu ''Abbas: dari mana engkau bersujud? Ia berkata: tidakkah engkau membaca {Dan dari keturunannya, Dawud dan Sulaiman}, {Mereka itulah orang-orang yang telah Allah beri petunjuk: maka ikutilah petunjuk mereka}? Dawud termasuk orang yang nabi kalian shallallahu ''alaihi wa sallam diperintahkan untuk mengikutinya. Dawud ''alaihissalam bersujud padanya, maka Rasulullah shallallahu ''alaihi wa sallam bersujud padanya.'
+  - kind: hadith
+    folded: true
+    page: 13
+    quran_refs: []
+    text_ar: وقد قال الامام أحمد حدثنا إسماعيل هو ابن علية عن أيوب عن عكرمة عن ابن عباس أنه قال في السجود في ص ليست من عزائم السجود. وقد رأيت رسول الله ﷺ يسجد فيها. وكذا رواه البخاري وأبو داود والترمذي والنسائي من حديث أيوب وقال الترمذي حسن صحيح وقال النسائي أخبرنى إبراهيم بن الحسن المقسمي حدثنا حجاج بن محمد عن عمر بن ذر عن أبيه عن سعيد بن جبير عن ابن عباس أن النبي ﷺ سجد في ص وقال سجدها داود توبة ونسجدها شكرا تفرد به أحمد ورجاله ثقات وقال أبو داود حدثنا أحمد بن صالح حدثنا ابن وهب أخبرني عمرو بن الحارث عن سعيد بن أبى هلال عن عياض بن عبد الله بن سعد بن أبى سرح عن أبى سعيد الخدريّ قال قرأ رسول الله ﷺ وهو على المنبر ص فلما بلغ السجدة نزل فسجد وسجد معه الناس فلما كان يوم آخر قرأها فلما بلغ السجدة تشرف الناس للسجود فقال انما هي توبة نبي ولكن رأيتكم تشرفتم فنزل وسجد. تفرد به أبو داود واسناده على شرط الصحيح. وقال الامام أحمد حدثنا عفان حدثنا يزيد بن زريع حدثنا حميد حدثنا بكر هو ابن عمر وأبو الصديق الناجي أنه أخبره أن أبا سعيد الخدريّ رأى رؤيا أنه يكتب ص فلما بلغ الى التي يسجد بها رأى الدواة والقلم وكل شيء بحضرته انقلب ساجدا قال فقصها على النبي ﷺ فلم يزل يسجد بها بعد * تفرد به أحمد وروى الترمذي وابن ماجة من حديث محمد بن يزيد بن خنيس عن الحسن بن محمد بن عبيد الله بن أبى يزيد قال قال لي ابن جريج حدثني جدك عبيد الله بن أبى يزيد عن ابن عباس قال جاء رجل الى النبي ﷺ فقال يا رسول الله انى رأيت فيما يرى النائم كأنى أصلى خلف شجرة فقرأت السجدة فسجدت الشجرة بسجودى فسمعتها تقول وهي ساجدة (اللهمّ اكتب لي بها عندك أجرا واجعلها لي عندك ذخرا وضع عنى بها وزرا واقبلها منى كما قبلت من عبدك داود) وقال ابن عباس فرأيت النبي ﷺ قام فقرأ السجدة ثم سجد فسمعته يقول وهو ساجد كما حكى الرجل عن كلام الشجرة. ثم قال الترمذي غريب لا نعرفه الا من هذا الوجه. وقد ذكر بعض المفسرين أنه عليه السلام مكث ساجدا أربعين يوما وقاله مجاهد والحسن وغيرهما وورد في ذلك حديث مرفوع لكنه من رواية يزيد الرقاشيّ وهو ضعيف متروك الرواية *
+    text:
+      fr: 'L''imam Aḥmad a dit : Ismāʿīl, c''est Ibn ʿUlayya, nous a rapporté, d''après Ayyūb, d''après ʿIkrima, d''après Ibn ʿAbbās, qu''il a dit de la prosternation dans Ṣād : elle n''est pas des prosternations fermement requises, et j''ai vu le Messager d''Allah, qu''Allah prie sur lui et le salue, s''y prosterner. Al-Bukhārī, Abū Dāwūd, at-Tirmidhī et an-Nasāʾī l''ont rapporté de même, du hadith d''Ayyūb. At-Tirmidhī a dit : bon, authentique. An-Nasāʾī a dit : Ibrāhīm ibn al-Ḥasan al-Muqassimī m''a informé : Ḥajjāj ibn Muḥammad nous a rapporté, d''après ʿUmar ibn Dharr, d''après son père, d''après Saʿīd ibn Jubayr, d''après Ibn ʿAbbās, que le Prophète, qu''Allah prie sur lui et le salue, se prosterna dans Ṣād et dit : « Dāwūd s''y prosterna par repentir, et nous nous y prosternons par reconnaissance. » Aḥmad est seul à le rapporter, et ses hommes sont dignes de confiance. Abū Dāwūd a dit : Aḥmad ibn Ṣāliḥ nous a rapporté : Ibn Wahb nous a rapporté : ʿAmr ibn al-Ḥārith m''a informé, d''après Saʿīd ibn Abī Hilāl, d''après ʿIyāḍ ibn ʿAbd Allah ibn Saʿd ibn Abī Sarḥ, d''après Abū Saʿīd al-Khudrī, qui a dit : le Messager d''Allah, qu''Allah prie sur lui et le salue, lut Ṣād, étant sur la chaire. Quand il arriva à la prosternation, il descendit et se prosterna, et les gens se prosternèrent avec lui. Un autre jour, il la lut. Quand il arriva à la prosternation, les gens s''apprêtèrent à la prosternation. Il dit : « Ce n''est que le repentir d''un prophète. Mais je vous ai vus vous apprêter. » Il descendit et se prosterna. Abū Dāwūd est seul à le rapporter, et sa chaîne répond à la condition de l''authentique. L''imam Aḥmad a dit : ʿAffān nous a rapporté : Yazīd ibn Zurayʿ nous a rapporté : Ḥumayd nous a rapporté : Bakr, c''est Ibn ʿUmar, et Abū ṣ-Ṣiddīq an-Nājī nous ont rapporté, qu''il l''informa qu''Abū Saʿīd al-Khudrī vit en songe qu''il écrivait Ṣād. Quand il arriva à ce où l''on se prosterne, il vit l''encrier, le calame et toute chose en sa présence se renverser en prosternation. Il dit : il raconta ce songe au Prophète, qu''Allah prie sur lui et le salue, qui ne cessa de s''y prosterner après cela. Aḥmad est seul à le rapporter. At-Tirmidhī et Ibn Māja ont rapporté, du hadith de Muḥammad ibn Yazīd ibn Khunays, d''après al-Ḥasan ibn Muḥammad ibn ʿUbayd Allah ibn Abī Yazīd, qui a dit : Ibn Jurayj me dit : ton grand-père ʿUbayd Allah ibn Abī Yazīd m''a rapporté, d''après Ibn ʿAbbās, qui a dit : un homme vint au Prophète, qu''Allah prie sur lui et le salue, et dit : ô Messager d''Allah, j''ai vu, comme voit celui qui dort, que je priais derrière un arbre. Je lus la prosternation, et l''arbre se prosterna avec ma prosternation. Je l''entendis dire, prosterné : « Ô Allah, inscris-moi par elle, auprès de Toi, une récompense, fais-en pour moi, auprès de Toi, un trésor, décharge-moi par elle d''un fardeau et accepte-la de moi comme Tu l''as acceptée de Ton serviteur Dāwūd. » Ibn ʿAbbās a dit : je vis le Prophète, qu''Allah prie sur lui et le salue, se lever, lire la prosternation, puis se prosterner, et je l''entendis dire, prosterné, comme l''homme l''avait raconté de la parole de l''arbre. Puis at-Tirmidhī a dit : étrange, nous ne le connaissons que par cette voie. Certains commentateurs ont mentionné qu''il resta, sur lui la paix, prosterné quarante jours. Mujāhid, al-Ḥasan et d''autres l''ont dit. Un hadith qui remonte au Prophète est venu là-dessus, mais il est de la transmission de Yazīd ar-Raqāshī, qui est faible, à la transmission délaissée.'
+      en: 'Imam Ahmad said: Isma''il, he is Ibn ''Ulayya, reported to us, from Ayyub, from ''Ikrima, from Ibn ''Abbas, that he said of the prostration in Sad: it is not of the prostrations firmly required, and I have seen the Messenger of Allah, may Allah bless him and grant him peace, prostrate in it. So al-Bukhari, Abu Dawud, at-Tirmidhi and an-Nasa''i reported it, from the hadith of Ayyub. At-Tirmidhi said: good, authentic. An-Nasa''i said: Ibrahim ibn al-Hasan al-Muqassimi informed me: Hajjaj ibn Muhammad reported to us, from ''Umar ibn Dharr, from his father, from Sa''id ibn Jubayr, from Ibn ''Abbas, that the Prophet, may Allah bless him and grant him peace, prostrated in Sad and said: "Dawud prostrated there in repentance, and we prostrate there in thankfulness." Ahmad is alone in reporting it, and its men are trustworthy. Abu Dawud said: Ahmad ibn Salih reported to us: Ibn Wahb reported to us: ''Amr ibn al-Harith informed me, from Sa''id ibn Abi Hilal, from ''Iyad ibn ''Abd Allah ibn Sa''d ibn Abi Sarh, from Abu Sa''id al-Khudri, who said: the Messenger of Allah, may Allah bless him and grant him peace, read Sad while he was on the pulpit. When he reached the prostration, he came down and prostrated, and the people prostrated with him. Another day he read it. When he reached the prostration, the people made ready to prostrate. He said: "It is only the repentance of a prophet. But I have seen you make ready." He came down and prostrated. Abu Dawud is alone in reporting it, and its chain meets the condition of the authentic. Imam Ahmad said: ''Affan reported to us: Yazid ibn Zuray'' reported to us: Humayd reported to us: Bakr, he is Ibn ''Umar, and Abu s-Siddiq an-Naji reported to us, that he informed him that Abu Sa''id al-Khudri saw in a dream that he was writing Sad. When he reached the place where one prostrates, he saw the inkwell, the pen and everything in his presence turn over in prostration. He said: he told it to the Prophet, may Allah bless him and grant him peace, who did not cease to prostrate in it after that. Ahmad is alone in reporting it. At-Tirmidhi and Ibn Maja reported, from the hadith of Muhammad ibn Yazid ibn Khunays, from al-Hasan ibn Muhammad ibn ''Ubayd Allah ibn Abi Yazid, who said: Ibn Jurayj said to me: your grandfather ''Ubayd Allah ibn Abi Yazid reported to me, from Ibn ''Abbas, who said: a man came to the Prophet, may Allah bless him and grant him peace, and said: O Messenger of Allah, I saw, as a sleeper sees, that I was praying behind a tree. I read the prostration, and the tree prostrated with my prostration. I heard it say, prostrate: "O Allah, write for me by it, with You, a reward, make it for me, with You, a store, put down from me by it a burden, and accept it from me as You accepted it from Your servant Dawud." Ibn ''Abbas said: I saw the Prophet, may Allah bless him and grant him peace, stand, read the prostration, then prostrate, and I heard him say, prostrate, as the man had told of the words of the tree. Then at-Tirmidhi said: strange, we know it only by this way. Some of the commentators mentioned that he, upon him be peace, stayed prostrate forty days. Mujahid, al-Hasan and others said it. A hadith traced back to the Prophet has come about that, but it is of the transmission of Yazid ar-Raqashi, who is weak, abandoned in transmission.'
+      id: 'Imam Ahmad berkata: Isma''il, yaitu Ibnu ''Ulayyah, menceritakan kepada kami, dari Ayyub, dari ''Ikrimah, dari Ibnu ''Abbas, bahwa ia berkata tentang sujud dalam Shad: ia tidak termasuk sujud yang ditekankan, dan aku telah melihat Rasulullah shallallahu ''alaihi wa sallam bersujud padanya. Demikian pula al-Bukhari, Abu Dawud, at-Tirmidzi, dan an-Nasa''i meriwayatkannya dari hadis Ayyub. At-Tirmidzi berkata: hasan sahih. An-Nasa''i berkata: Ibrahim bin al-Hasan al-Muqassimi mengabarkan kepadaku: Hajjaj bin Muhammad menceritakan kepada kami, dari ''Umar bin Dzar, dari bapaknya, dari Sa''id bin Jubair, dari Ibnu ''Abbas, bahwa Nabi shallallahu ''alaihi wa sallam bersujud dalam Shad dan bersabda: "Dawud bersujud padanya sebagai tobat, dan kita bersujud padanya sebagai syukur." Ahmad sendirian meriwayatkannya, dan para perawinya terpercaya. Abu Dawud berkata: Ahmad bin Shalih menceritakan kepada kami: Ibnu Wahb menceritakan kepada kami: ''Amr bin al-Harits mengabarkan kepadaku, dari Sa''id bin Abi Hilal, dari ''Iyadh bin ''Abdullah bin Sa''d bin Abi Sarh, dari Abu Sa''id al-Khudri, ia berkata: Rasulullah shallallahu ''alaihi wa sallam membaca Shad ketika beliau di atas mimbar. Ketika sampai pada ayat sujud, beliau turun lalu bersujud, dan orang-orang bersujud bersamanya. Pada hari yang lain beliau membacanya. Ketika sampai pada ayat sujud, orang-orang bersiap untuk bersujud. Beliau bersabda: "Ia hanyalah tobat seorang nabi. Tetapi aku melihat kalian telah bersiap." Lalu beliau turun dan bersujud. Abu Dawud sendirian meriwayatkannya, dan sanadnya sesuai syarat sahih. Imam Ahmad berkata: ''Affan menceritakan kepada kami: Yazid bin Zurai'' menceritakan kepada kami: Humaid menceritakan kepada kami: Bakr, yaitu Ibnu ''Umar, dan Abush Shiddiq an-Naji menceritakan kepada kami, bahwa ia mengabarkan kepadanya bahwa Abu Sa''id al-Khudri bermimpi bahwa ia menulis Shad. Ketika sampai pada ayat yang disujudi, ia melihat tempat tinta, pena, dan segala sesuatu di hadapannya berbalik bersujud. Ia berkata: ia menceritakannya kepada Nabi shallallahu ''alaihi wa sallam, dan beliau terus bersujud padanya sesudah itu. Ahmad sendirian meriwayatkannya. At-Tirmidzi dan Ibnu Majah meriwayatkan dari hadis Muhammad bin Yazid bin Khunais, dari al-Hasan bin Muhammad bin ''Ubaidullah bin Abi Yazid, ia berkata: Ibnu Juraij berkata kepadaku: kakekmu ''Ubaidullah bin Abi Yazid menceritakan kepadaku, dari Ibnu ''Abbas, ia berkata: seorang laki-laki datang kepada Nabi shallallahu ''alaihi wa sallam dan berkata: wahai Rasulullah, sesungguhnya aku melihat, sebagaimana orang tidur melihat, seakan-akan aku salat di belakang sebatang pohon. Aku membaca ayat sujud, lalu pohon itu bersujud mengikuti sujudku. Aku mendengarnya berkata ketika bersujud: "Ya Allah, tuliskanlah bagiku dengannya pahala di sisi-Mu, jadikanlah ia bagiku simpanan di sisi-Mu, hapuskanlah dariku dengannya dosa, dan terimalah ia dariku sebagaimana Engkau menerimanya dari hamba-Mu Dawud." Ibnu ''Abbas berkata: aku melihat Nabi shallallahu ''alaihi wa sallam berdiri lalu membaca ayat sujud, kemudian bersujud, dan aku mendengar beliau mengucapkan ketika bersujud sebagaimana laki-laki itu menceritakan perkataan pohon itu. Kemudian at-Tirmidzi berkata: gharib, kami tidak mengetahuinya kecuali dari jalur ini. Sebagian ahli tafsir menyebutkan bahwa ia ''alaihissalam tinggal bersujud empat puluh hari. Mujahid, al-Hasan, dan lainnya mengatakannya. Datang tentang itu hadis marfu'', tetapi ia dari riwayat Yazid ar-Raqasyi, dan ia lemah, ditinggalkan riwayatnya.'
+  quiz:
+  - block: 0
+    question:
+      ar: على كم قول اختلف الأئمة في سجدة ص؟
+      fr: En combien d'avis les imams ont-ils divergé sur la prosternation de Ṣād ?
+      en: Into how many views did the imams differ on the prostration of Sad?
+      id: Dalam berapa pendapat para imam berbeda tentang sujud surah Shad?
+    options:
+      ar:
+      - قولين
+      - أربعة
+      - سبعة
+      - عشرة
+      fr:
+      - Deux
+      - Quatre
+      - Sept
+      - Dix
+      en:
+      - Two
+      - Four
+      - Seven
+      - Ten
+      id:
+      - Dua
+      - Empat
+      - Tujuh
+      - Sepuluh
+  - block: 0
+    question:
+      ar: من سأله مجاهد عن سجدة ص؟
+      fr: Qui Mujāhid interrogea-t-il sur la prosternation de Ṣād ?
+      en: Whom did Mujahid ask about the prostration of Sad?
+      id: Kepada siapakah Mujahid bertanya tentang sujud surah Shad?
+    options:
+      ar:
+      - ابن عباس
+      - أنس بن مالك
+      - بلال
+      - سلمان
+      fr:
+      - Ibn ʿAbbās
+      - Anas ibn Mālik
+      - Bilāl
+      - Salmān
+      en:
+      - Ibn 'Abbas
+      - Anas ibn Malik
+      - Bilal
+      - Salman
+      id:
+      - Ibnu 'Abbas
+      - Anas bin Malik
+      - Bilal
+      - Salman
+  - block: 0
+    question:
+      ar: بمن أمر النبي ﷺ أن يقتدي في هذا الحديث؟
+      fr: Qui, selon Ibn ʿAbbās, le Prophète, qu'Allah prie sur lui et le salue, reçut-il l'ordre de prendre pour exemple ici ?
+      en: Whom, by Ibn 'Abbas's words, was the Prophet, may Allah bless him and grant him peace, commanded to follow here?
+      id: Menurut Ibnu 'Abbas, siapakah yang Nabi shallallahu 'alaihi wa sallam diperintahkan untuk diikuti di sini?
+    options:
+      ar:
+      - داود
+      - جالوت
+      - طالوت
+      - ذو القرنين
+      fr:
+      - Dāwūd
+      - Jālūt
+      - Ṭālūt
+      - Dhū l-Qarnayn
+      en:
+      - Dawud
+      - Jalut
+      - Talut
+      - Dhu l-Qarnayn
+      id:
+      - Dawud
+      - Jalut
+      - Thalut
+      - Dzulqarnain
+- id: dawud.08
+  title:
+    ar: خليفة في الأرض
+    fr: Calife sur la terre
+    en: Caliph on the earth
+    id: Khalifah di bumi
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 14
+    quran_refs:
+    - '38:25'
+    text_ar: قال الله تعالى ﴿فَغَفَرْنا لَهُ ذلِكَ وَإِنَّ لَهُ عِنْدَنا لَزُلْفى وَحُسْنَ مَآبٍ﴾. اى ان له يوم القيامة لزلفى وهي القربة التي يقربه الله بها ويدنيه من حظيرة قدسه بسببها كما ثبت في حديث (المقسطون على منابر من نور عن يمين الرحمن وكلتا يديه يمين الذين يقسطون في أهليهم وحكمهم وما ولوا).
+    text:
+      fr: 'Allah le Très-Haut a dit : {Nous lui avons donc pardonné cela, et il a auprès de Nous une place proche et un beau retour}, c''est-à-dire qu''il a, le jour de la résurrection, une place proche, et c''est la proximité par laquelle Allah le rapproche et l''approche de l''enceinte de Sa sainteté à cause d''elle, comme il est établi dans un hadith : « Les équitables sont sur des chaires de lumière, à la droite du Tout-Miséricordieux, et Ses deux mains sont droites, ceux qui sont équitables envers leurs familles, dans leur jugement et dans ce dont ils ont la charge. »'
+      en: 'Allah the Exalted said: {So We forgave him that, and he has a near place with Us and a good return}, that is, he has, on the day of resurrection, a near place, and it is the nearness by which Allah brings him near and draws him to the enclosure of His holiness because of it, as is established in a hadith: "The equitable are on pulpits of light at the right of the All-Merciful, and both His hands are right, those who are equitable towards their families, in their judgement and in what they have charge of."'
+      id: 'Allah Ta''ala berfirman: {Maka Kami ampuni ia atas yang demikian itu, dan sungguh ia mempunyai kedekatan di sisi Kami dan tempat kembali yang baik}, yaitu ia mempunyai pada hari kiamat tempat yang dekat, dan ia adalah kedekatan yang dengannya Allah mendekatkannya dan menghampirkannya ke lingkungan kesucian-Nya karenanya, sebagaimana tetap dalam hadis: "Orang-orang yang adil berada di atas mimbar-mimbar dari cahaya di sebelah kanan ar-Rahman, dan kedua tangan-Nya kanan, yaitu orang-orang yang berlaku adil pada keluarga mereka, keputusan mereka, dan apa yang mereka urus."'
+  - kind: hadith
+    folded: true
+    page: 14
+    quran_refs:
+    - '38:25'
+    text_ar: وقال الامام أحمد في مسندة حدثنا يحيى بن آدم حدثنا فضيل عن عطية عن أبى سعيد الخدريّ قال قال رسول الله ﷺ ان أحب الناس الى الله يوم القيامة وأقربهم منه مجلسا امام عادل وان أبغض الناس الى الله يوم القيامة وأشدهم عذابا امام جائر وهكذا رواه الترمذي من حديث فضيل بن مرزوق الاغرّ به وقال لا نعرفه مرفوعا الا من هذا الوجه وقال ابن أبى حاتم حدثنا أبو زرعة حدثنا عبد الله بن أبى زياد حدثنا سيار حدثنا جعفر بن سليمان سمعت مالك بن دينار في قوله ﴿وَإِنَّ لَهُ عِنْدَنا لَزُلْفى وَحُسْنَ مَآبٍ﴾ قال يقوم داود عليه السلام يوم القيامة عند ساق العرش فيقول الله يا داود مجدنى اليوم بذلك الصوت الحسن الرخيم الّذي كنت تمجدني في الدنيا فيقول وكيف وقد سلبته فيقول انى أرده عليك اليوم قال فيرفع داود بصوت يستفرغ نعيم أهل الجنان
+    text:
+      fr: 'L''imam Aḥmad a dit dans son Musnad : Yaḥyā ibn Ādam nous a rapporté : Fuḍayl nous a rapporté, d''après ʿAṭiyya, d''après Abū Saʿīd al-Khudrī, qui a dit : le Messager d''Allah, qu''Allah prie sur lui et le salue, a dit : « Celui des gens qu''Allah aimera le plus, le jour de la résurrection, et le plus proche de Lui par la place, sera un imam juste ; et celui des gens qu''Allah détestera le plus, le jour de la résurrection, et le plus durement châtié, sera un imam injuste. » At-Tirmidhī l''a rapporté ainsi, du hadith de Fuḍayl ibn Marzūq al-Agharr, et a dit : nous ne le connaissons remontant au Prophète que par cette voie. Ibn Abī Ḥātim a dit : Abū Zurʿa nous a rapporté : ʿAbd Allah ibn Abī Ziyād nous a rapporté : Sayyār nous a rapporté : Jaʿfar ibn Sulaymān nous a rapporté : j''ai entendu Mālik ibn Dīnār dire, sur Sa parole {et il a auprès de Nous une place proche et un beau retour} : Dāwūd, sur lui la paix, se tiendra, le jour de la résurrection, près du pied du Trône. Allah dira : ô Dāwūd, glorifie-Moi aujourd''hui de cette voix belle et douce dont tu Me glorifiais dans le bas monde. Il dira : et comment, alors que Tu me l''as retirée ? Il dira : Je te la rends aujourd''hui. Il dit : Dāwūd élèvera alors une voix qui épuise les délices des gens des Paradis.'
+      en: 'Imam Ahmad said in his Musnad: Yahya ibn Adam reported to us: Fudayl reported to us, from ''Atiyya, from Abu Sa''id al-Khudri, who said: the Messenger of Allah, may Allah bless him and grant him peace, said: "The most loved of people to Allah on the day of resurrection, and the nearest of them to Him in place, is a just imam; and the most hated of people to Allah on the day of resurrection, and the most severely punished, is an unjust imam." So at-Tirmidhi reported it, from the hadith of Fudayl ibn Marzuq al-Agharr, and said: we do not know it traced back to the Prophet except by this way. Ibn Abi Hatim said: Abu Zur''a reported to us: ''Abd Allah ibn Abi Ziyad reported to us: Sayyar reported to us: Ja''far ibn Sulayman reported to us: I heard Malik ibn Dinar say, on His words {and he has a near place with Us and a good return}: Dawud, upon him be peace, will stand on the day of resurrection at the foot of the Throne. Allah will say: O Dawud, glorify Me today with that beautiful, soft voice with which you used to glorify Me in the world. He will say: and how, when You have taken it from me? He will say: I return it to you today. He said: Dawud will then raise a voice that uses up the delight of the people of the Gardens.'
+      id: 'Imam Ahmad berkata dalam Musnad-nya: Yahya bin Adam menceritakan kepada kami: Fudhail menceritakan kepada kami, dari ''Athiyyah, dari Abu Sa''id al-Khudri, ia berkata: Rasulullah shallallahu ''alaihi wa sallam bersabda: "Sesungguhnya manusia yang paling dicintai Allah pada hari kiamat dan paling dekat tempatnya dengan-Nya adalah imam yang adil; dan sesungguhnya manusia yang paling dibenci Allah pada hari kiamat dan paling keras azabnya adalah imam yang zalim." Demikian pula at-Tirmidzi meriwayatkannya dari hadis Fudhail bin Marzuq al-Agharr, dan berkata: kami tidak mengetahuinya marfu'' kecuali dari jalur ini. Ibnu Abi Hatim berkata: Abu Zur''ah menceritakan kepada kami: ''Abdullah bin Abi Ziyad menceritakan kepada kami: Sayyar menceritakan kepada kami: Ja''far bin Sulaiman menceritakan kepada kami: aku mendengar Malik bin Dinar berkata tentang firman-Nya {dan sungguh ia mempunyai kedekatan di sisi Kami dan tempat kembali yang baik}: Dawud ''alaihissalam berdiri pada hari kiamat di sisi tiang ''Arsy. Allah berfirman: wahai Dawud, agungkanlah Aku hari ini dengan suara yang indah lagi merdu yang dengannya engkau mengagungkan-Ku di dunia. Ia berkata: bagaimana, padahal Engkau telah mencabutnya dariku? Dia berfirman: sesungguhnya Aku mengembalikannya kepadamu hari ini. Ia berkata: maka Dawud mengangkat suara yang menghabiskan kenikmatan penghuni surga-surga.'
+  - kind: text
+    folded: false
+    page: 14
+    quran_refs:
+    - '38:26'
+    - '34:13'
+    text_ar: ﴿يا داوُدُ إِنّا جَعَلْناكَ خَلِيفَةً فِي الْأَرْضِ فَاحْكُمْ بَيْنَ النّاسِ بِالْحَقِّ وَلا تَتَّبِعِ الْهَوى فَيُضِلَّكَ عَنْ سَبِيلِ اللهِ إِنَّ الَّذِينَ يَضِلُّونَ عَنْ سَبِيلِ اللهِ لَهُمْ عَذابٌ شَدِيدٌ بِما نَسُوا يَوْمَ الْحِسابِ﴾ هذا خطاب من الله تعالى مع داود والمراد ولاة الأمور وحكام الناس وأمرهم بالعدل والتباع الحق المنزل من الله لا ما سواه من الآراء والاهواء وتوعد من سلك غير ذلك وحكم بغير ذلك وقد كان داود عليه السلام هو المقتدى به في ذلك الوقت في العدل وكثرة العبادة وأنواع القربات حتى إنه كان لا يمضى ساعة من آناء الليل وأطراف النهار إلا وأهل بيته في عبادة ليلا ونهارا كما قال تعالى ﴿اِعْمَلُوا آلَ داوُدَ شُكْراً وَقَلِيلٌ مِنْ عِبادِيَ الشَّكُورُ﴾
+    text:
+      fr: '{Ô Dāwūd, Nous avons fait de toi un calife sur la terre. Juge donc entre les gens selon la vérité, et ne suis pas la passion : elle t''égarerait du sentier d''Allah. Ceux qui s''égarent du sentier d''Allah ont un dur châtiment, pour avoir oublié le jour du compte}
+
+
+        C''est un discours d''Allah le Très-Haut à Dāwūd, et ceux qui sont visés, ce sont ceux qui détiennent les affaires et les juges des gens. Il leur a ordonné la justice et de suivre la vérité descendue d''Allah, et non ce qui est hors d''elle, d''opinions et de passions. Il a menacé celui qui emprunte autre chose que cela et juge par autre chose que cela. Dāwūd, sur lui la paix, était, en ce temps-là, celui que l''on prend pour exemple en justice, en abondance d''adoration et en toutes sortes d''œuvres qui rapprochent, au point que ne passait pas une heure de la nuit ni des extrémités du jour sans que les gens de sa maison fussent en adoration, nuit et jour, comme a dit le Très-Haut : {Œuvrez, famille de Dāwūd, par reconnaissance. Et peu de Mes serviteurs sont reconnaissants}.'
+      en: '{O Dawud, We have made you a caliph on the earth. So judge between people with truth, and do not follow desire: it would lead you astray from the way of Allah. Those who stray from the way of Allah have a severe punishment, for having forgotten the day of reckoning}
+
+
+        This is an address from Allah the Exalted to Dawud, and those meant are the holders of authority and the judges of people. He commanded them to justice and to following the truth sent down from Allah, not what is other than it of opinions and passions. He threatened whoever takes a way other than that and judges by other than that. Dawud, upon him be peace, was at that time the one taken as an example in justice, in abundance of worship and in all kinds of acts that bring near, until no hour of the night nor of the ends of the day passed but that the people of his house were in worship, night and day, as the Exalted said: {Work, family of Dawud, in thankfulness. And few of My servants are thankful}.'
+      id: '{Wahai Dawud, sungguh Kami menjadikanmu khalifah di bumi. Maka putuskanlah di antara manusia dengan kebenaran, dan janganlah mengikuti hawa nafsu: ia akan menyesatkanmu dari jalan Allah. Sungguh orang-orang yang sesat dari jalan Allah, bagi mereka azab yang keras karena mereka melupakan hari perhitungan}
+
+
+        Ini seruan dari Allah Ta''ala kepada Dawud, dan yang dimaksud adalah para pemegang urusan dan para hakim manusia. Dia memerintahkan mereka berlaku adil dan mengikuti kebenaran yang diturunkan dari Allah, bukan selainnya berupa pendapat dan hawa nafsu. Dia mengancam siapa yang menempuh selain itu dan memutuskan dengan selain itu. Dawud ''alaihissalam pada masa itu adalah orang yang dijadikan teladan dalam keadilan, banyaknya ibadah, dan berbagai macam amal yang mendekatkan, hingga tidak berlalu satu waktu pun dari malam dan ujung-ujung siang kecuali keluarganya berada dalam ibadah, malam dan siang, sebagaimana Allah Ta''ala berfirman: {Bekerjalah, wahai keluarga Dawud, sebagai rasa syukur. Dan sedikit dari hamba-hamba-Ku yang bersyukur}.'
+  quiz:
+  - block: 0
+    question:
+      ar: على أي شيء يكون المقسطون؟
+      fr: Sur quoi seront les équitables ?
+      en: On what will the equitable be?
+      id: Di atas apakah orang-orang yang adil berada?
+    options:
+      ar:
+      - منابر من نور
+      - جبال من ذهب
+      - سفن
+      - خيل بيض
+      fr:
+      - Des chaires de lumière
+      - Des montagnes d'or
+      - Des navires
+      - Des chevaux blancs
+      en:
+      - Pulpits of light
+      - Mountains of gold
+      - Ships
+      - White horses
+      id:
+      - Mimbar-mimbar dari cahaya
+      - Gunung-gunung emas
+      - Kapal-kapal
+      - Kuda-kuda putih
+  - block: 2
+    question:
+      ar: بم أمر الله داود أن يحكم بين الناس؟
+      fr: Selon quoi Allah ordonna-t-Il à Dāwūd de juger entre les gens ?
+      en: By what did Allah command Dawud to judge between people?
+      id: Dengan apakah Allah memerintahkan Dawud memutuskan di antara manusia?
+    options:
+      ar:
+      - بالحق
+      - بالهوى
+      - برأي الأغلبية
+      - بالقرعة
+      fr:
+      - La vérité
+      - La passion
+      - L'avis du plus grand nombre
+      - Le tirage au sort
+      en:
+      - Truth
+      - Desire
+      - The opinion of most people
+      - Drawing lots
+      id:
+      - Kebenaran
+      - Hawa nafsu
+      - Pendapat orang banyak
+      - Undian
+  - block: 2
+    question:
+      ar: كيف كان أهل بيت داود ليلا ونهارا؟
+      fr: Que faisaient les gens de la maison de Dāwūd, nuit et jour ?
+      en: What were the people of Dawud's house doing, night and day?
+      id: Apakah yang dilakukan keluarga Dawud malam dan siang?
+    options:
+      ar:
+      - في عبادة
+      - في تجارة
+      - في سفر
+      - في بناء
+      fr:
+      - Ils adoraient Allah
+      - Ils commerçaient
+      - Ils voyageaient
+      - Ils construisaient
+      en:
+      - Worshipping Allah
+      - Trading
+      - Travelling
+      - Building
+      id:
+      - Beribadah kepada Allah
+      - Berdagang
+      - Bepergian
+      - Membangun
+- id: dawud.09
+  title:
+    ar: من حكمة آل داود
+    fr: Sagesses de la famille de Dāwūd
+    en: Wisdom of the family of Dawud
+    id: Hikmah keluarga Dawud
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 14
+    quran_refs: []
+    text_ar: قال أبو بكر بن أبى الدنيا حدثنا إسماعيل بن إبراهيم بن بسام حدثنا صالح المزي عن أبى عمران الجونى عن أبى الجلد قال قرأت في مسألة داود عليه السلام أنه قال يا رب كيف لي أن أشكرك وأنا لا أصل الى شكرك إلا بنعمتك قال فأتاه الوحي «أن يا داود ألست تعلم أن الّذي بك من النعم منى قال بلى يا رب قال فانى أرضى بذلك منك»
+    text:
+      fr: 'Abū Bakr ibn Abī d-Dunyā a dit : Ismāʿīl ibn Ibrāhīm ibn Bassām nous a rapporté : Ṣāliḥ al-Muzzī [lire : al-Murrī] nous a rapporté, d''après Abū ʿImrān al-Jawnī, d''après Abū l-Jald, qui a dit : j''ai lu, dans la demande de Dāwūd, sur lui la paix, qu''il dit : ô Seigneur, comment pourrais-je Te remercier, alors que je ne parviens à Te remercier que par Ton bienfait ? Il dit : la révélation lui vint : « Ô Dāwūd, ne sais-tu pas que ce que tu as de bienfaits vient de Moi ? » Il dit : si, ô Seigneur. Il dit : « J''agrée donc cela de toi. »'
+      en: 'Abu Bakr ibn Abi d-Dunya said: Isma''il ibn Ibrahim ibn Bassam reported to us: Salih al-Muzzi [read: al-Murri] reported to us, from Abu ''Imran al-Jawni, from Abu l-Jald, who said: I read in the asking of Dawud, upon him be peace, that he said: O Lord, how can I thank You, when I do not attain to thanking You except by Your blessing? He said: the revelation came to him: "O Dawud, do you not know that what you have of blessings is from Me?" He said: yes, O Lord. He said: "Then I am pleased with that from you."'
+      id: 'Abu Bakar bin Abid Dunya berkata: Isma''il bin Ibrahim bin Bassam menceritakan kepada kami: Shalih al-Muzzi [baca: al-Murri] menceritakan kepada kami, dari Abu ''Imran al-Jauni, dari Abul Jald, ia berkata: aku membaca dalam permohonan Dawud ''alaihissalam bahwa ia berkata: ya Tuhanku, bagaimana aku bersyukur kepada-Mu, padahal aku tidak sampai kepada syukur kepada-Mu kecuali dengan nikmat-Mu? Ia berkata: maka datanglah wahyu kepadanya: "Wahai Dawud, tidakkah engkau mengetahui bahwa nikmat yang ada padamu berasal dari-Ku?" Ia berkata: ya, wahai Tuhanku. Dia berfirman: "Maka Aku rida dengan itu darimu."'
+  - kind: variant
+    folded: true
+    page: 14
+    quran_refs: []
+    text_ar: وقال البيهقي أنبأنا أبو عبد الله الحافظ أنبأنا أبو بكر بن بالويه حدثنا محمد بن يونس القرشي حدثنا روح بن عبادة حدثني عبد الله ابن لاحق عن ابن شهاب قال قال داود «الحمد لله كما ينبغي لكرم وجهه وعز جلاله فأوحى الله اليه إنك أتعبت الحفظة يا داود» ورواه أبو بكر بن أبى الدنيا عن على بن الجعد عن الثوري مثله
+    text:
+      fr: 'Al-Bayhaqī a dit : Abū ʿAbd Allah al-Ḥāfiẓ nous a informés : Abū Bakr ibn Bālawayh nous a informés : Muḥammad ibn Yūnus al-Qurashī nous a rapporté : Rawḥ ibn ʿUbāda nous a rapporté : ʿAbd Allah ibn Lāḥiq m''a rapporté, d''après Ibn Shihāb, qui a dit : Dāwūd dit : « Louange à Allah, comme il convient à la noblesse de Son visage et à la puissance de Sa majesté. » Allah lui révéla : « Tu as fatigué les gardiens, ô Dāwūd. » Abū Bakr ibn Abī d-Dunyā l''a rapporté, d''après ʿAlī ibn al-Jaʿd, d''après ath-Thawrī, de la même façon.'
+      en: 'Al-Bayhaqi said: Abu ''Abd Allah al-Hafiz informed us: Abu Bakr ibn Balawayh informed us: Muhammad ibn Yunus al-Qurashi reported to us: Rawh ibn ''Ubada reported to us: ''Abd Allah ibn Lahiq reported to me, from Ibn Shihab, who said: Dawud said: "Praise be to Allah, as befits the nobility of His face and the might of His majesty." Allah revealed to him: "You have tired the guardians, O Dawud." Abu Bakr ibn Abi d-Dunya reported the like of it, from ''Ali ibn al-Ja''d, from ath-Thawri.'
+      id: 'Al-Baihaqi berkata: Abu ''Abdullah al-Hafizh memberitakan kepada kami: Abu Bakar bin Balawaih memberitakan kepada kami: Muhammad bin Yunus al-Qurasyi menceritakan kepada kami: Rauh bin ''Ubadah menceritakan kepada kami: ''Abdullah bin Lahiq menceritakan kepadaku, dari Ibnu Syihab, ia berkata: Dawud berkata: "Segala puji bagi Allah sebagaimana layak bagi kemuliaan wajah-Nya dan keperkasaan keagungan-Nya." Allah mewahyukan kepadanya: "Sesungguhnya engkau telah melelahkan para malaikat penjaga, wahai Dawud." Abu Bakar bin Abid Dunya meriwayatkannya dari ''Ali bin al-Ja''d, dari ats-Tsauri, semisalnya.'
+  - kind: text
+    folded: false
+    page: 15
+    quran_refs: []
+    text_ar: وقال عبد الله بن المبارك في كتاب الزهد أنبأنا سفيان الثوري عن رجل عن وهب بن منبه قال ان في حكمة آل داود حق على العاقل أن لا يغفل عن أربع ساعات ساعة يناجي فيها ربه وساعة يحاسب فيها نفسه وساعة يفضي فيها الى إخوانه الذين يخبرونه بعيوبه ويصدقونه عن نفسه وساعة يخلى بين نفسه وبين لذاتها فيما يحل ويجمل فان هذه الساعة عون على هذه الساعات وإجمام للقلوب وحق على العاقل أن يعرف زمانه ويحفظ لسانه ويقبل على شأنه * وحق على العاقل أن لا يظعن إلا في إحدى ثلاث زاد لمعاده ومرمة لمعاشه ولذة في غير محرم
+    text:
+      fr: 'ʿAbd Allah ibn al-Mubārak a dit, dans le livre az-Zuhd : Sufyān ath-Thawrī nous a informés, d''après un homme, d''après Wahb ibn Munabbih, qui a dit : dans la sagesse de la famille de Dāwūd, il y a : c''est un devoir pour l''homme sensé de ne pas négliger quatre heures : une heure où il s''entretient avec son Seigneur, une heure où il demande des comptes à lui-même, une heure où il va vers ses frères, qui l''informent de ses défauts et lui disent la vérité sur lui-même, et une heure où il laisse son âme à ses plaisirs, dans ce qui est licite et beau, car cette heure est une aide pour ces heures-là et un repos pour les cœurs. C''est un devoir pour l''homme sensé de connaître son temps, de garder sa langue et de s''occuper de son affaire. C''est un devoir pour l''homme sensé de ne se mettre en route que pour l''une de trois choses : une provision pour son retour, une réparation de sa subsistance ou un plaisir en ce qui n''est pas interdit.'
+      en: '''Abd Allah ibn al-Mubarak said, in the book az-Zuhd: Sufyan ath-Thawri informed us, from a man, from Wahb ibn Munabbih, who said: in the wisdom of the family of Dawud there is: it is a duty on the sensible man not to neglect four hours: an hour in which he speaks intimately with his Lord, an hour in which he calls himself to account, an hour in which he goes to his brothers, who tell him of his faults and are truthful with him about himself, and an hour in which he leaves his soul to its pleasures, in what is lawful and fair, for this hour is a help to those hours and a rest for the hearts. It is a duty on the sensible man to know his time, guard his tongue and attend to his own affair. It is a duty on the sensible man not to set out except for one of three things: a provision for his return, a repair of his livelihood, or a pleasure in what is not forbidden.'
+      id: '''Abdullah bin al-Mubarak berkata dalam kitab az-Zuhd: Sufyan ats-Tsauri memberitakan kepada kami, dari seorang laki-laki, dari Wahb bin Munabbih, ia berkata: sesungguhnya dalam hikmah keluarga Dawud ada: wajib atas orang yang berakal agar tidak lalai dari empat waktu: waktu yang di dalamnya ia bermunajat kepada Tuhannya, waktu yang di dalamnya ia menghisab dirinya, waktu yang di dalamnya ia mendatangi saudara-saudaranya yang memberitahukan aib-aibnya dan jujur kepadanya tentang dirinya, dan waktu yang di dalamnya ia membiarkan dirinya dengan kesenangannya dalam apa yang halal dan indah, karena waktu ini adalah penolong bagi waktu-waktu itu dan istirahat bagi hati. Wajib atas orang yang berakal agar mengenal zamannya, menjaga lisannya, dan memperhatikan urusannya. Dan wajib atas orang yang berakal agar tidak bepergian kecuali untuk salah satu dari tiga hal: bekal untuk hari kembalinya, perbaikan penghidupannya, atau kesenangan dalam apa yang tidak haram.'
+  - kind: chain
+    folded: true
+    page: 15
+    quran_refs: []
+    text_ar: وقد رواه أبو بكر بن أبى الدنيا عن أبى بكر بن أبى خيثمة عن ابن مهدي عن سفيان عن أبى الأغر عن وهب بن منبه فذكره. ورواه أيضا عن على بن الجعد عن عمر بن الهيثم الرقاشيّ عن أبى الأغر عن وهب بن منبه فذكره وأبو الأغر هذا هو الّذي أبهمه ابن المبارك في روايته. قاله ابن عساكر وقال عبد الرزاق أنبأنا بشر بن رافع حدثنا شيخ من أهل صنعاء يقال له أبو عبد الله قال سمعت وهب بن منبه فذكر مثله.
+    text:
+      fr: 'Abū Bakr ibn Abī d-Dunyā l''a rapporté, d''après Abū Bakr ibn Abī Khaythama, d''après Ibn Mahdī, d''après Sufyān, d''après Abū l-Agharr, d''après Wahb ibn Munabbih, et le mentionna. Il l''a rapporté aussi d''après ʿAlī ibn al-Jaʿd, d''après ʿUmar ibn al-Haytham ar-Raqāshī, d''après Abū l-Agharr, d''après Wahb ibn Munabbih, et le mentionna. Cet Abū l-Agharr est celui qu''Ibn al-Mubārak a laissé sans nom dans sa version. Ibn ʿAsākir l''a dit. ʿAbd ar-Razzāq a dit : Bishr ibn Rāfiʿ nous a informés : un cheikh des gens de Ṣanʿāʾ, appelé Abū ʿAbd Allah, nous a rapporté et a dit : j''ai entendu Wahb ibn Munabbih, et il mentionna la même chose.'
+      en: 'Abu Bakr ibn Abi d-Dunya reported it, from Abu Bakr ibn Abi Khaythama, from Ibn Mahdi, from Sufyan, from Abu l-Agharr, from Wahb ibn Munabbih, and mentioned it. He also reported it from ''Ali ibn al-Ja''d, from ''Umar ibn al-Haytham ar-Raqashi, from Abu l-Agharr, from Wahb ibn Munabbih, and mentioned it. This Abu l-Agharr is the one whom Ibn al-Mubarak left unnamed in his version. Ibn ''Asakir said it. ''Abd ar-Razzaq said: Bishr ibn Rafi'' informed us: a shaykh of the people of San''a'', called Abu ''Abd Allah, reported to us and said: I heard Wahb ibn Munabbih, and he mentioned the like of it.'
+      id: 'Abu Bakar bin Abid Dunya meriwayatkannya dari Abu Bakar bin Abi Khaitsamah, dari Ibnu Mahdi, dari Sufyan, dari Abul Agharr, dari Wahb bin Munabbih, lalu ia menyebutkannya. Ia meriwayatkannya juga dari ''Ali bin al-Ja''d, dari ''Umar bin al-Haitsam ar-Raqasyi, dari Abul Agharr, dari Wahb bin Munabbih, lalu ia menyebutkannya. Abul Agharr ini adalah orang yang tidak disebutkan namanya oleh Ibnul Mubarak dalam riwayatnya. Ibnu ''Asakir mengatakannya. ''Abdurrazzaq berkata: Bisyr bin Rafi'' memberitakan kepada kami: seorang syekh dari penduduk Shan''a'' yang disebut Abu ''Abdullah menceritakan kepada kami, ia berkata: aku mendengar Wahb bin Munabbih, lalu ia menyebutkan semisalnya.'
+  - kind: text
+    folded: false
+    page: 15
+    quran_refs: []
+    text_ar: وقد روى الحافظ ابن عساكر في ترجمة داود عليه السلام أشياء كثيرة مليحة منها قوله كن لليتيم كالأب الرحيم * واعلم أنك كما تزرع كذلك تحصد. وروى بسند غريب مرفوعا قال داود يا زارع السيئات أنت تحصد شوكها وحسكها وعن داود عليه السلام أنه قال مثل الخطيب الأحمق في نادى القوم كمثل المغنى عند رأس الميت وقال أيضا ما أقبح الفقر بعد الغنى وأقبح من ذلك الضلالة بعد الهدى وقال انظر ما تكره أن يذكر عنك في نادى القوم فلا تفعله إذا خلوت. وقال لا تعدن أخاك بما لا تنجزه له فان ذلك عداوة ما بينك وبينه.
+    text:
+      fr: 'Le mémorisateur Ibn ʿAsākir a rapporté, dans la notice de Dāwūd, sur lui la paix, beaucoup de belles choses. Parmi elles, sa parole : sois pour l''orphelin comme le père miséricordieux, et sache que, comme tu sèmes, ainsi tu récoltes. Il a rapporté, avec une chaîne étrange, en remontant au Prophète : Dāwūd dit : ô semeur des mauvaises actions, tu en récolteras les épines et les piquants. Et de Dāwūd, sur lui la paix, qu''il a dit : le sermonneur sot, dans l''assemblée des gens, est comme celui qui chante au chevet du mort. Il a dit aussi : que la pauvreté est laide après la richesse ! Et plus laid que cela est l''égarement après la guidée. Il a dit : regarde ce que tu répugnes à ce que l''on mentionne de toi dans l''assemblée des gens, et ne le fais pas quand tu es seul. Il a dit : ne promets pas à ton frère ce que tu ne tiendras pas pour lui, car cela est une inimitié entre toi et lui.'
+      en: 'The hafiz Ibn ''Asakir reported, in the entry on Dawud, upon him be peace, many fine things. Among them his words: be to the orphan like the merciful father, and know that as you sow, so you reap. He reported, with a strange chain, traced back to the Prophet: Dawud said: O sower of bad deeds, you will reap their thorns and prickles. And from Dawud, upon him be peace, that he said: the foolish preacher in the assembly of the people is like one who sings at the head of a dead man. He said too: how ugly is poverty after wealth! And uglier than that is going astray after guidance. He said: look at what you dislike to have mentioned of you in the assembly of the people, and do not do it when you are alone. He said: do not promise your brother what you will not fulfil for him, for that is enmity between you and him.'
+      id: 'Al-Hafizh Ibnu ''Asakir meriwayatkan dalam biografi Dawud ''alaihissalam banyak hal yang indah. Di antaranya perkataannya: jadilah bagi anak yatim seperti bapak yang penyayang, dan ketahuilah bahwa sebagaimana engkau menanam, demikianlah engkau menuai. Ia meriwayatkan dengan sanad yang gharib secara marfu'': Dawud berkata: wahai penanam keburukan, engkau akan menuai duri dan onaknya. Dan dari Dawud ''alaihissalam bahwa ia berkata: perumpamaan penceramah yang bodoh di majelis kaum seperti penyanyi di sisi kepala orang mati. Ia berkata juga: alangkah buruknya kemiskinan sesudah kekayaan! Dan yang lebih buruk dari itu adalah kesesatan sesudah petunjuk. Ia berkata: lihatlah apa yang engkau tidak suka disebutkan tentangmu di majelis kaum, maka janganlah engkau melakukannya ketika engkau sendirian. Ia berkata: janganlah engkau menjanjikan kepada saudaramu apa yang tidak engkau tunaikan baginya, karena itu permusuhan antara engkau dan dia.'
+  - kind: discussion
+    folded: true
+    page: 15
+    quran_refs:
+    - '4:54'
+    - '4:54'
+    text_ar: وقال محمد بن سعد أنبأنا محمد بن عمر الواقدي حدثني هشام بن سعد عن عمر مولى عفرة قال قالت يهود لما رأت رسول الله ﷺ يتزوج النساء انظروا الى هذا الّذي لا يشبع من الطعام ولا والله ما له همة الا الى النساء حسدوه لكثرة نسائه وعابوه بذلك فقالوا لو كان نبيا ما رغب في النساء وكان أشدهم في ذلك حيي بن أخطب فأكذبهم الله وأخبرهم بفضل الله وسعته على نبيه صلوات الله عليه وسلامه فقال ﴿أَمْ يَحْسُدُونَ النّاسَ عَلى ما آتاهُمُ اللهُ مِنْ فَضْلِهِ﴾ يعنى بالناس رسول الله ﷺ ﴿فَقَدْ آتَيْنا آلَ إِبْراهِيمَ الْكِتابَ وَالْحِكْمَةَ وَآتَيْناهُمْ مُلْكاً عَظِيماً﴾ يعنى ما أتى الله سليمان ابن داود كانت له ألف امرأة سبعمائة مهرية وثلاثمائة سرية وكانت لداود عليه السلام مائة امرأة منهن امرأة أوريا أم سليمان بن داود التي تزوجها بعد الفتنة هذا أكثر مما لمحمد ﷺ. وقد ذكر الكلبي نحو هذا وانه كان لداود عليه السلام مائة امرأة ولسليمان ألف امرأة منهن ثلاثمائة سرية (من هنا لآخر القصة لم يوجد في النسختين الموجودتين بالمكتبة المصرية)
+    text:
+      fr: 'Muḥammad ibn Saʿd a dit : Muḥammad ibn ʿUmar al-Wāqidī nous a informés : Hishām ibn Saʿd m''a rapporté, d''après ʿUmar, l''affranchi de ʿAfra [lire : Ghufra], qui a dit : les Juifs dirent, quand ils virent le Messager d''Allah, qu''Allah prie sur lui et le salue, épouser les femmes : regardez celui-ci, qui ne se rassasie pas de nourriture et, non, par Allah, n''a de souci que pour les femmes. Ils l''envièrent pour le nombre de ses femmes et lui en firent reproche. Ils dirent : s''il était prophète, il n''aurait pas de désir pour les femmes. Le plus dur d''entre eux en cela était Ḥuyayy ibn Akhṭab. Allah les démentit et les informa de la grâce d''Allah et de Sa largesse envers Son prophète, que les prières d''Allah et Sa paix soient sur lui. Il dit : {Ou bien envient-ils les gens pour ce qu''Allah leur a donné de Sa grâce ?}, Il veut dire par « les gens » le Messager d''Allah, qu''Allah prie sur lui et le salue. {Or Nous avons donné à la famille d''Ibrāhīm le Livre et la sagesse, et Nous leur avons donné une immense royauté}, Il veut dire ce qu''Allah a donné à Sulaymān ibn Dāwūd : il avait mille femmes, sept cents avec dot et trois cents concubines. Et Dāwūd, sur lui la paix, avait cent femmes, dont la femme d''Ūriyā, mère de Sulaymān ibn Dāwūd, qu''il épousa après l''épreuve. C''est plus que ce qu''avait Muḥammad, qu''Allah prie sur lui et le salue. Al-Kalbī a mentionné quelque chose de semblable : que Dāwūd, sur lui la paix, avait cent femmes, et Sulaymān mille femmes, dont trois cents concubines (à partir d''ici, jusqu''à la fin du récit, cela ne se trouve pas dans les deux copies qui sont à la Bibliothèque égyptienne).'
+      en: 'Muhammad ibn Sa''d said: Muhammad ibn ''Umar al-Waqidi informed us: Hisham ibn Sa''d reported to me, from ''Umar, the freedman of ''Afra [read: Ghufra], who said: the Jews said, when they saw the Messenger of Allah, may Allah bless him and grant him peace, marrying women: look at this one, who is not sated with food and, no, by Allah, has no care but for women. They envied him for the number of his wives and found fault with him for that. They said: were he a prophet, he would not desire women. The harshest of them in that was Huyayy ibn Akhtab. Allah gave them the lie and told them of the grace of Allah and His bounty to His prophet, may the blessings of Allah and His peace be upon him. He said: {Or do they envy people for what Allah has given them of His grace?}, He means by "people" the Messenger of Allah, may Allah bless him and grant him peace. {But We gave the family of Ibrahim the Book and wisdom, and We gave them an immense kingship}, He means what Allah gave to Sulayman ibn Dawud: he had a thousand women, seven hundred with dowry and three hundred concubines. And Dawud, upon him be peace, had a hundred women, among them the wife of Uriya, the mother of Sulayman ibn Dawud, whom he married after the trial. This is more than Muhammad had, may Allah bless him and grant him peace. Al-Kalbi mentioned the like of this: that Dawud, upon him be peace, had a hundred women, and Sulayman a thousand women, among them three hundred concubines (from here to the end of the story is not found in the two copies that are in the Egyptian Library).'
+      id: 'Muhammad bin Sa''d berkata: Muhammad bin ''Umar al-Waqidi memberitakan kepada kami: Hisyam bin Sa''d menceritakan kepadaku, dari ''Umar, maula ''Afrah [baca: Ghufrah], ia berkata: orang-orang Yahudi berkata ketika melihat Rasulullah shallallahu ''alaihi wa sallam menikahi perempuan-perempuan: lihatlah orang ini, yang tidak kenyang dari makanan dan, demi Allah, tidak mempunyai perhatian kecuali kepada perempuan. Mereka mendengkinya karena banyaknya istrinya dan mencelanya karena itu. Mereka berkata: seandainya ia nabi, ia tidak berkeinginan kepada perempuan. Yang paling keras dari mereka dalam hal itu adalah Huyai bin Akhthab. Allah mendustakan mereka dan memberitahukan kepada mereka karunia Allah dan keluasan-Nya atas nabi-Nya, semoga salawat Allah dan salam-Nya atasnya. Dia berfirman: {Ataukah mereka dengki kepada manusia atas apa yang Allah berikan kepada mereka dari karunia-Nya?}, yang Dia maksud dengan "manusia" adalah Rasulullah shallallahu ''alaihi wa sallam. {Maka sungguh Kami telah memberikan kepada keluarga Ibrahim Kitab dan hikmah, dan Kami berikan kepada mereka kerajaan yang besar}, maksudnya apa yang Allah berikan kepada Sulaiman bin Dawud: ia mempunyai seribu perempuan, tujuh ratus dengan mahar dan tiga ratus selir. Dan Dawud ''alaihissalam mempunyai seratus perempuan, di antaranya istri Uriya, ibu Sulaiman bin Dawud, yang ia nikahi sesudah ujian itu. Ini lebih banyak daripada yang dimiliki Muhammad shallallahu ''alaihi wa sallam. Al-Kalbi menyebutkan semisal ini, dan bahwa Dawud ''alaihissalam mempunyai seratus perempuan dan Sulaiman seribu perempuan, di antaranya tiga ratus selir (dari sini hingga akhir kisah tidak ditemukan dalam dua naskah yang ada di Perpustakaan Mesir).'
+  quiz:
+  - block: 0
+    question:
+      ar: عم سأل داود ربه؟
+      fr: Que demanda Dāwūd à son Seigneur ?
+      en: What did Dawud ask his Lord?
+      id: Apakah yang Dawud tanyakan kepada Tuhannya?
+    options:
+      ar:
+      - كيف يشكره
+      - كيف يبني بيتا
+      - كيف يصنع سيفا
+      - كيف يعد النجوم
+      fr:
+      - Comment Le remercier
+      - Comment bâtir une maison
+      - Comment faire une épée
+      - Comment compter les étoiles
+      en:
+      - How to thank Him
+      - How to build a house
+      - How to make a sword
+      - How to count the stars
+      id:
+      - Bagaimana bersyukur kepada-Nya
+      - Bagaimana membangun rumah
+      - Bagaimana membuat pedang
+      - Bagaimana menghitung bintang
+  - block: 2
+    question:
+      ar: كم ساعة لا ينبغي للعاقل أن يغفل عنها؟
+      fr: Combien d'heures l'homme sensé ne doit-il pas négliger ?
+      en: How many hours should the sensible man not neglect?
+      id: Berapa waktu yang tidak boleh dilalaikan orang yang berakal?
+    options:
+      ar:
+      - أربع
+      - اثنتان
+      - سبع
+      - عشر
+      fr:
+      - Quatre
+      - Deux
+      - Sept
+      - Dix
+      en:
+      - Four
+      - Two
+      - Seven
+      - Ten
+      id:
+      - Empat
+      - Dua
+      - Tujuh
+      - Sepuluh
+  - block: 4
+    question:
+      ar: كيف قال داود أن نكون لليتيم؟
+      fr: Comment Dāwūd dit-il d'être avec l'orphelin ?
+      en: How did Dawud say to be with the orphan?
+      id: Bagaimanakah Dawud berkata kita harus bersikap kepada anak yatim?
+    options:
+      ar:
+      - كالأب الرحيم
+      - كالتاجر
+      - كالقاضي
+      - كالغريب
+      fr:
+      - Comme le père miséricordieux
+      - Comme un marchand
+      - Comme un juge
+      - Comme un étranger
+      en:
+      - Like the merciful father
+      - Like a merchant
+      - Like a judge
+      - Like a stranger
+      id:
+      - Seperti bapak yang penyayang
+      - Seperti pedagang
+      - Seperti hakim
+      - Seperti orang asing
+- id: dawud.10
+  title:
+    ar: صوم داود
+    fr: Le jeûne de Dāwūd
+    en: The fast of Dawud
+    id: Puasa Dawud
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 15
+    quran_refs: []
+    text_ar: وروى الحافظ في تاريخه في ترجمة صدقة الدمشقيّ الّذي يروى عن ابن عباس من طريق الفرج ابن فضالة الحمصي عن أبى هريرة الحمصي عن صدقة الدمشقيّ أن رجلا سأل ابن عباس عن الصيام فقال لأحدثنك بحديث كان عندي في البحث (البحث المعدن انتهى) مخزونا إن شئت أنبأتك بصوم داود فإنه كان صواما قواما وكان شجاعا لا يفر إذا لاقى وكان يصوم يوما ويفطر يوما وقال رسول الله ﷺ أفضل الصيام صيام داود وكان يقرأ الزبور بسبعين صوتا يكوّن فيها وكانت له ركعة من الليل يبكى فيها نفسه ويبكى ببكائه كل شيء ويصرف بصوته الهموم والمحموم *
+    text:
+      fr: 'Le mémorisateur a rapporté dans son Histoire, dans la notice de Ṣadaqa ad-Dimashqī, qui transmet d''Ibn ʿAbbās, par la voie d''al-Faraj ibn Faḍāla al-Ḥimṣī, d''après Abū Hurayra al-Ḥimṣī, d''après Ṣadaqa ad-Dimashqī, qu''un homme interrogea Ibn ʿAbbās sur le jeûne. Il dit : je vais te rapporter un hadith que j''avais, dans la mine (« al-baḥth » : la mine. Fin de citation), en réserve. Si tu veux, je t''informe du jeûne de Dāwūd : il jeûnait beaucoup et priait beaucoup, il était brave et ne fuyait pas à la rencontre. Il jeûnait un jour et rompait un jour. Le Messager d''Allah, qu''Allah prie sur lui et le salue, a dit : « Le meilleur jeûne est le jeûne de Dāwūd. » Il lisait le Zabūr avec soixante-dix voix, qu''il y mettait. Il avait une rakʿa de la nuit où il se faisait pleurer lui-même, et toute chose pleurait de ses pleurs. Par sa voix, il détournait les soucis et le fiévreux [lire : al-mahmūm, « l''homme soucieux »].'
+      en: 'The hafiz reported in his History, in the entry on Sadaqa ad-Dimashqi, who transmits from Ibn ''Abbas, by the way of al-Faraj ibn Fadala al-Himsi, from Abu Hurayra al-Himsi, from Sadaqa ad-Dimashqi, that a man asked Ibn ''Abbas about fasting. He said: I will tell you a hadith that I had, in the mine ("al-bahth": the mine. End of quotation), in store. If you will, I tell you of the fast of Dawud: he fasted much and prayed much, he was brave and did not flee when he met the enemy. He used to fast one day and break one day. The Messenger of Allah, may Allah bless him and grant him peace, said: "The best fast is the fast of Dawud." He used to read the Zabur with seventy voices, which he put into it. He had a rak''a of the night in which he made himself weep, and everything wept at his weeping. By his voice he would turn away cares and the fevered man [read: al-mahmum, "the careworn man"].'
+      id: 'Al-Hafizh meriwayatkan dalam Tarikh-nya, dalam biografi Shadaqah ad-Dimasyqi yang meriwayatkan dari Ibnu ''Abbas, melalui jalur al-Faraj bin Fadhalah al-Himshi, dari Abu Hurairah al-Himshi, dari Shadaqah ad-Dimasyqi, bahwa seorang laki-laki bertanya kepada Ibnu ''Abbas tentang puasa. Ia berkata: sungguh akan aku ceritakan kepadamu hadis yang ada padaku, dalam tambang ("al-bahts": tambang. Selesai kutipan), tersimpan. Jika engkau mau, aku beritakan kepadamu puasa Dawud: ia banyak berpuasa dan banyak salat malam, dan ia pemberani, tidak lari apabila bertemu musuh. Ia berpuasa sehari dan berbuka sehari. Rasulullah shallallahu ''alaihi wa sallam bersabda: "Sebaik-baik puasa adalah puasa Dawud." Ia membaca Zabur dengan tujuh puluh suara yang ia bawakan di dalamnya. Ia mempunyai satu rakaat dari malam yang di dalamnya ia membuat dirinya menangis, dan segala sesuatu menangis karena tangisnya. Dengan suaranya ia memalingkan kesedihan dan orang yang demam [baca: al-mahmum, "orang yang sedih"].'
+  - kind: text
+    folded: false
+    page: 16
+    quran_refs: []
+    text_ar: وان شئت أنبأتك بصوم ابنه سليمان فإنه كان يصوم من أول الشهر ثلاثة أيام ومن وسطه ثلاثة أيام ومن آخره ثلاثة أيام يستفتح الشهر بصيام ووسطه بصيام ويختمه بصيام. وان شئت أنبأتك بصوم ابن العذراء البتول عيسى بن مريم فإنه كان يصوم الدهر ويأكل الشعير ويلبس الشعر يأكل ما وجد ولا يسأل عما فقد ليس له ولد يموت ولا بيت يخرب وكان أينما أدركه الليل صفن بين قدميه وقام يصلى حتى يصبح وكان راميا لا يفوته صيد يريده وكان يمر بمجالس بنى إسرائيل فيقضى لهم حوائجهم. وان شئت أنبأتك بصوم أمه مريم بنت عمران فإنها كانت تصوم يوما وتفطر يومين. وان شئت أنبأتك بصوم النبي العربيّ الأمي محمد ﷺ فإنه كان يصوم من كل شهر ثلاثة أيام ويقول إن ذلك صوم الدهر.
+    text:
+      fr: 'Si tu veux, je t''informe du jeûne de son fils Sulaymān : il jeûnait trois jours au début du mois, trois jours en son milieu et trois jours à sa fin. Il ouvrait le mois par un jeûne, en son milieu un jeûne, et le terminait par un jeûne. Si tu veux, je t''informe du jeûne du fils de la vierge retirée, ʿĪsā ibn Maryam : il jeûnait tout le temps, mangeait de l''orge et portait du poil. Il mangeait ce qu''il trouvait et ne demandait pas ce qui manquait. Il n''avait pas d''enfant qui meure ni de maison qui tombe en ruine. Où que la nuit le prît, il joignait les pieds et se levait pour prier, jusqu''au matin. C''était un tireur : nulle proie qu''il voulait ne lui échappait. Il passait par les assemblées des fils d''Israël et s''acquittait de leurs besoins. Si tu veux, je t''informe du jeûne de sa mère, Maryam bint ʿImrān : elle jeûnait un jour et rompait deux jours. Si tu veux, je t''informe du jeûne du Prophète arabe illettré, Muḥammad, qu''Allah prie sur lui et le salue : il jeûnait trois jours de chaque mois et disait : « Cela est le jeûne de tout le temps. »'
+      en: 'If you will, I tell you of the fast of his son Sulayman: he used to fast three days at the beginning of the month, three days in its middle and three days at its end. He opened the month with a fast, its middle with a fast, and closed it with a fast. If you will, I tell you of the fast of the son of the secluded virgin, ''Isa ibn Maryam: he used to fast all the time, eat barley and wear hair. He ate what he found and did not ask for what was missing. He had no child to die nor house to fall in ruin. Wherever the night overtook him, he set his feet together and stood praying until morning. He was a shooter: no game that he wanted escaped him. He would pass by the assemblies of the children of Israel and see to their needs. If you will, I tell you of the fast of his mother, Maryam bint ''Imran: she used to fast one day and break two days. If you will, I tell you of the fast of the unlettered Arab Prophet, Muhammad, may Allah bless him and grant him peace: he used to fast three days of every month and say: "That is the fast of all time."'
+      id: 'Jika engkau mau, aku beritakan kepadamu puasa putranya, Sulaiman: ia berpuasa tiga hari dari awal bulan, tiga hari dari pertengahannya, dan tiga hari dari akhirnya. Ia membuka bulan dengan puasa, pertengahannya dengan puasa, dan menutupnya dengan puasa. Jika engkau mau, aku beritakan kepadamu puasa putra perawan yang mengasingkan diri, ''Isa bin Maryam: ia berpuasa sepanjang masa, makan jelai, dan memakai bulu. Ia makan apa yang ia temukan dan tidak meminta apa yang tidak ada. Ia tidak mempunyai anak yang mati dan tidak pula rumah yang roboh. Di mana pun malam mendapatinya, ia merapatkan kedua kakinya dan berdiri salat hingga pagi. Ia seorang pemanah: tidak luput darinya buruan yang ia inginkan. Ia melewati majelis-majelis Bani Israil dan menunaikan keperluan mereka. Jika engkau mau, aku beritakan kepadamu puasa ibunya, Maryam binti ''Imran: ia berpuasa sehari dan berbuka dua hari. Jika engkau mau, aku beritakan kepadamu puasa Nabi Arab yang ummi, Muhammad shallallahu ''alaihi wa sallam: beliau berpuasa tiga hari dari setiap bulan dan bersabda: "Sesungguhnya itu puasa sepanjang masa."'
+  - kind: chain
+    folded: true
+    page: 16
+    quran_refs: []
+    text_ar: وقد روى (كذا بالنسخة لعله رواه (محمود الامام)) الامام احمد عن أبى النصر عن فرج بن فضالة عن أبى هرم عن صدقة عن ابن عباس مرفوعا في صوم داود *
+    text:
+      fr: 'Et a rapporté (ainsi dans la copie ; peut-être « l''a rapporté ». Maḥmūd al-Imām) l''imam Aḥmad, d''après Abū n-Naṣr [lire : an-Naḍr], d''après Faraj ibn Faḍāla, d''après Abū Harim, d''après Ṣadaqa, d''après Ibn ʿAbbās, en remontant au Prophète, sur le jeûne de Dāwūd.'
+      en: 'And there has reported (so in the copy; perhaps "has reported it". Mahmud al-Imam) Imam Ahmad, from Abu n-Nasr [read: an-Nadr], from Faraj ibn Fadala, from Abu Harim, from Sadaqa, from Ibn ''Abbas, traced back to the Prophet, on the fast of Dawud.'
+      id: 'Dan telah meriwayatkan (demikian dalam naskah; barangkali "meriwayatkannya". Mahmud al-Imam) Imam Ahmad, dari Abun Nashr [baca: an-Nadhr], dari Faraj bin Fadhalah, dari Abu Harim, dari Shadaqah, dari Ibnu ''Abbas secara marfu'', tentang puasa Dawud.'
+  quiz:
+  - block: 0
+    question:
+      ar: ما أفضل الصيام في هذا الحديث؟
+      fr: Quel est le meilleur jeûne, dans ce hadith ?
+      en: What is the best fast, in this hadith?
+      id: Apakah puasa yang paling utama dalam hadis ini?
+    options:
+      ar:
+      - صيام داود
+      - صيام يوم في السنة
+      - صيام الدهر كله
+      - صيام نصف يوم
+      fr:
+      - Le jeûne de Dāwūd
+      - Le jeûne d'un jour par an
+      - Le jeûne sans interruption
+      - Le jeûne d'une demi-journée
+      en:
+      - The fast of Dawud
+      - Fasting one day a year
+      - Fasting without a break
+      - Fasting half a day
+      id:
+      - Puasa Dawud
+      - Puasa sehari dalam setahun
+      - Puasa tanpa henti
+      - Puasa setengah hari
+  - block: 1
+    question:
+      ar: كيف كانت مريم بنت عمران تصوم؟
+      fr: Comment jeûnait Maryam bint ʿImrān ?
+      en: How did Maryam bint 'Imran fast?
+      id: Bagaimanakah Maryam binti 'Imran berpuasa?
+    options:
+      ar:
+      - تصوم يوما وتفطر يومين
+      - تصوم كل يوم
+      - تصوم يوما في السنة
+      - تصوم يومين وتفطر يوما
+      fr:
+      - Un jour de jeûne, deux jours sans
+      - Chaque jour
+      - Un jour par an
+      - Deux jours de jeûne, un jour sans
+      en:
+      - One day of fasting, two without
+      - Every day
+      - One day a year
+      - Two days of fasting, one without
+      id:
+      - Sehari berpuasa, dua hari berbuka
+      - Setiap hari
+      - Sehari dalam setahun
+      - Dua hari berpuasa, sehari berbuka
+  - block: 1
+    question:
+      ar: كم يوما كان النبي ﷺ يصوم من كل شهر في هذا الخبر؟
+      fr: Combien de jours par mois le Prophète, qu'Allah prie sur lui et le salue, jeûnait-il dans ce récit ?
+      en: How many days a month did the Prophet, may Allah bless him and grant him peace, fast in this report?
+      id: Berapa hari setiap bulan Nabi shallallahu 'alaihi wa sallam berpuasa dalam kabar ini?
+    options:
+      ar:
+      - ثلاثة
+      - سبعة
+      - عشرة
+      - عشرون
+      fr:
+      - Trois
+      - Sept
+      - Dix
+      - Vingt
+      en:
+      - Three
+      - Seven
+      - Ten
+      - Twenty
+      id:
+      - Tiga
+      - Tujuh
+      - Sepuluh
+      - Dua puluh
+- id: dawud.11
+  title:
+    ar: وفاة داود
+    fr: La mort de Dāwūd
+    en: The death of Dawud
+    id: Wafatnya Dawud
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 16
+    quran_refs: []
+    text_ar: §ذكر كمية حياته وكيفية وفاته عليه السلام§ قد تقدم في ذكر الأحاديث الواردة في خلق آدم أن الله لما استخرج ذريته من ظهره فرأى فيهم الأنبياء عليهم السلام ورأى فيهم رجلا يزهر فقال أي رب من هذا قال هذا ابنك داود قال أي رب كم عمره قال ستون عاما قال أي رب زد في عمره قال لا الا أن أزيده من عمرك وكان عمر آدم ألف عام فزاده أربعين عاما فلما انقضى عمر آدم جاءه ملك الموت فقال بقي من عمري أربعون سنة ونسي آدم ما كان وهبه لولده داود فأتمها الله لآدم ألف سنة ولداود مائة سنة
+    text:
+      fr: 'Mention de la durée de sa vie et de la façon dont il mourut, sur lui la paix
+
+
+        On a vu, dans la mention des hadiths venus sur la création d''Ādam, que, quand Allah fit sortir sa descendance de son dos, il vit parmi eux les prophètes, sur eux la paix, et vit parmi eux un homme resplendissant. Il dit : ô Seigneur, qui est celui-ci ? Il dit : c''est ton fils Dāwūd. Il dit : ô Seigneur, quelle est la durée de sa vie ? Il dit : soixante ans. Il dit : ô Seigneur, augmente sa vie. Il dit : non, sauf si Je l''augmente de ta vie. Or la vie d''Ādam était de mille ans. Il lui en ajouta quarante. Quand la vie d''Ādam s''acheva, l''ange de la mort vint à lui. Il dit : il reste de ma vie quarante ans. Ādam avait oublié ce qu''il avait donné à son enfant Dāwūd. Allah les compléta pour Ādam à mille ans, et pour Dāwūd à cent ans.'
+      en: 'Mention of the length of his life and the manner of his death, upon him be peace
+
+
+        It was seen, in the mention of the hadiths that have come on the creation of Adam, that, when Allah brought out his offspring from his back, he saw among them the prophets, upon them be peace, and saw among them a man shining. He said: O Lord, who is this? He said: this is your son Dawud. He said: O Lord, how long is his life? He said: sixty years. He said: O Lord, increase his life. He said: no, unless I increase it from your life. The life of Adam was a thousand years. He added to him forty years. When the life of Adam came to an end, the angel of death came to him. He said: there remain of my life forty years. Adam had forgotten what he had given to his child Dawud. Allah completed them for Adam to a thousand years, and for Dawud to a hundred years.'
+      id: 'Penyebutan lama hidupnya dan bagaimana wafatnya ''alaihissalam
+
+
+        Telah lalu dalam penyebutan hadis-hadis yang datang tentang penciptaan Adam bahwa ketika Allah mengeluarkan keturunannya dari punggungnya, ia melihat di antara mereka para nabi ''alaihimussalam, dan melihat di antara mereka seorang laki-laki yang bersinar. Ia berkata: ya Tuhanku, siapakah ini? Dia berfirman: ini anakmu Dawud. Ia berkata: ya Tuhanku, berapa umurnya? Dia berfirman: enam puluh tahun. Ia berkata: ya Tuhanku, tambahlah umurnya. Dia berfirman: tidak, kecuali Aku menambahnya dari umurmu. Umur Adam seribu tahun. Maka Dia menambahnya empat puluh tahun. Ketika umur Adam habis, malaikat maut datang kepadanya. Ia berkata: masih tersisa dari umurku empat puluh tahun. Adam lupa apa yang telah ia berikan kepada anaknya Dawud. Maka Allah menyempurnakannya bagi Adam seribu tahun dan bagi Dawud seratus tahun.'
+  - kind: chain
+    folded: true
+    page: 16
+    quran_refs: []
+    text_ar: رواه احمد عن ابن عباس والترمذي وصححه عن أبى هريرة وابن خزيمة وابن حبان. وقال الحاكم على شرط مسلم. وقد تقدم ذكر طرقه وألفاظه في قصة آدم * قال ابن جرير وقد زعم بعض أهل الكتاب أن عمر داود كان سبعا وسبعين سنة. قلت هذا غلط مردود عليهم قالوا وكان مدة ملكه أربعين سنة وهذا قد يقبل نقله لانه ليس عندنا ما ينافيه ولا ما يقتضيه
+    text:
+      fr: 'Aḥmad l''a rapporté d''après Ibn ʿAbbās, at-Tirmidhī, qui l''a jugé authentique, d''après Abū Hurayra, ainsi qu''Ibn Khuzayma et Ibn Ḥibbān. Al-Ḥākim a dit : selon la condition de Muslim. On a vu la mention de ses voies et de ses termes dans l''histoire d''Ādam. Ibn Jarīr a dit : certains des gens du Livre ont prétendu que la vie de Dāwūd fut de soixante-dix-sept ans. Je dis : c''est une erreur, qui leur est rejetée. Ils ont dit : la durée de sa royauté fut de quarante ans. Cela, on peut en accepter la transmission, car nous n''avons rien qui le contredise ni qui l''impose.'
+      en: 'Ahmad reported it from Ibn ''Abbas, at-Tirmidhi, who judged it authentic, from Abu Hurayra, and so did Ibn Khuzayma and Ibn Hibban. Al-Hakim said: by the condition of Muslim. The mention of its ways and its wordings was seen in the story of Adam. Ibn Jarir said: some of the people of the Book have claimed that the life of Dawud was seventy-seven years. I say: this is an error, thrown back at them. They said: the length of his kingship was forty years. This may be accepted in its transmission, for we have nothing that contradicts it nor that requires it.'
+      id: 'Ahmad meriwayatkannya dari Ibnu ''Abbas, dan at-Tirmidzi, yang menilainya sahih, dari Abu Hurairah, juga Ibnu Khuzaimah dan Ibnu Hibban. Al-Hakim berkata: sesuai syarat Muslim. Telah lalu penyebutan jalur-jalurnya dan lafaz-lafaznya dalam kisah Adam. Ibnu Jarir berkata: sebagian Ahli Kitab menyatakan bahwa umur Dawud tujuh puluh tujuh tahun. Aku berkata: ini kekeliruan yang ditolak dari mereka. Mereka berkata: lama kerajaannya empat puluh tahun. Ini boleh jadi diterima penukilannya, karena tidak ada pada kita apa yang menafikannya dan tidak pula yang menuntutnya.'
+  - kind: text
+    folded: false
+    page: 17
+    quran_refs: []
+    text_ar: 'واما وفاته عليه السلام فقال الامام احمد في مسندة حدثنا قبيصة حدثنا يعقوب بن عبد الرحمن بن محمد بن عمرو بن أبى عمرو عن المطلب عن أبى هريرة أن رسول الله ﷺ قال: كان داود عليه السلام فيه غيرة شديدة فكان إذا خرج أغلق الأبواب فلم يدخل على أهله أحد حتى يرجع قال فخرج ذات يوم وغلقت الدار فأقبلت امرأته تطلع الى الدار فإذا رجل قائم وسط الدار فقالت لمن في البيت من أين دخل هذا الرجل والدار مغلقة والله لنفتضحن بداود فجاء داود فإذا الرجل قائم في وسط الدار فقال له داود من أنت فقال أنا الّذي لا أهاب الملوك ولا أمنع من الحجاب فقال داود أنت والله إذن ملك الموت مرحبا بأمر الله ثم مكث حتى قبضت روحه فلما غسل وكفن وفرغ من شأنه طلعت عليه الشمس فقال سليمان للطير أظلى على داود فأظلته الطير حتى أظلمت عليه الأرض فقال سليمان للطير اقبضى جناحا قال قال أبو هريرة فطفق رسول الله ﷺ يرينا كيف فعلت الطير وقبض رسول الله ﷺ بيده وغلبت عليه يومئذ المضرحية.'
+    text:
+      fr: 'Quant à sa mort, sur lui la paix, l''imam Aḥmad a dit dans son Musnad : Qabīṣa nous a rapporté : Yaʿqūb ibn ʿAbd ar-Raḥmān ibn Muḥammad ibn ʿAmr ibn Abī ʿAmr nous a rapporté, d''après al-Muṭṭalib, d''après Abū Hurayra, que le Messager d''Allah, qu''Allah prie sur lui et le salue, a dit : « Dāwūd, sur lui la paix, avait une forte jalousie. Quand il sortait, il fermait les portes, et nul n''entrait chez les siens jusqu''à ce qu''il revînt. Il dit : il sortit un jour, et la maison fut fermée. Sa femme vint regarder dans la maison, et voilà un homme debout au milieu de la maison. Elle dit à ceux qui étaient dans la demeure : par où cet homme est-il entré, alors que la maison est fermée ? Par Allah, nous serons couverts de honte devant Dāwūd ! Dāwūd vint, et voilà l''homme debout au milieu de la maison. Dāwūd lui dit : qui es-tu ? Il dit : je suis celui qui ne craint pas les rois et que les voiles n''arrêtent pas. Dāwūd dit : tu es donc, par Allah, l''ange de la mort. Bienvenue à l''ordre d''Allah ! Puis il resta là jusqu''à ce que son âme fût prise. Quand il fut lavé et mis dans le linceul et qu''on eut fini avec lui, le soleil se leva sur lui. Sulaymān dit aux oiseaux : ombragez Dāwūd. Les oiseaux l''ombragèrent, au point que la terre s''obscurcit sur lui. Sulaymān dit aux oiseaux : repliez une aile. » Il dit : Abū Hurayra dit : le Messager d''Allah, qu''Allah prie sur lui et le salue, se mit à nous montrer comment les oiseaux avaient fait. Le Messager d''Allah, qu''Allah prie sur lui et le salue, replia sa main, et, ce jour-là, les maḍraḥiyya l''emportèrent sur lui.'
+      en: 'As for his death, upon him be peace, Imam Ahmad said in his Musnad: Qabisa reported to us: Ya''qub ibn ''Abd ar-Rahman ibn Muhammad ibn ''Amr ibn Abi ''Amr reported to us, from al-Muttalib, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: "Dawud, upon him be peace, had strong jealousy. When he went out, he locked the doors, and no one came in to his family until he came back. He said: he went out one day, and the house was locked. His wife came to look into the house, and there was a man standing in the middle of the house. She said to those in the dwelling: from where did this man come in, when the house is locked? By Allah, we shall be put to shame before Dawud! Dawud came, and there was the man standing in the middle of the house. Dawud said to him: who are you? He said: I am the one who does not fear the kings and whom the veils do not hold back. Dawud said: then you are, by Allah, the angel of death. Welcome to the command of Allah! Then he stayed until his soul was taken. When he had been washed and shrouded and they were done with him, the sun rose over him. Sulayman said to the birds: shade Dawud. The birds shaded him until the earth grew dark over him. Sulayman said to the birds: fold a wing." He said: Abu Hurayra said: the Messenger of Allah, may Allah bless him and grant him peace, began to show us how the birds had done. The Messenger of Allah, may Allah bless him and grant him peace, folded his hand, and the madrahiyya prevailed over him that day.'
+      id: 'Adapun wafatnya ''alaihissalam, Imam Ahmad berkata dalam Musnad-nya: Qabishah menceritakan kepada kami: Ya''qub bin ''Abdurrahman bin Muhammad bin ''Amr bin Abi ''Amr menceritakan kepada kami, dari al-Muththalib, dari Abu Hurairah, bahwa Rasulullah shallallahu ''alaihi wa sallam bersabda: "Dawud ''alaihissalam mempunyai kecemburuan yang kuat. Apabila ia keluar, ia menutup pintu-pintu, sehingga tidak seorang pun masuk kepada keluarganya hingga ia kembali. Beliau bersabda: pada suatu hari ia keluar dan rumah itu ditutup. Istrinya datang melihat ke dalam rumah, ternyata ada seorang laki-laki berdiri di tengah rumah. Ia berkata kepada orang-orang yang ada di rumah: dari mana laki-laki ini masuk padahal rumah tertutup? Demi Allah, sungguh kita akan mendapat aib di hadapan Dawud! Dawud datang, ternyata laki-laki itu berdiri di tengah rumah. Dawud berkata kepadanya: siapakah engkau? Ia berkata: aku yang tidak takut kepada raja-raja dan tidak terhalang oleh tabir. Dawud berkata: demi Allah, kalau begitu engkau malaikat maut. Selamat datang perintah Allah! Kemudian ia tinggal hingga dicabut ruhnya. Ketika ia telah dimandikan, dikafani, dan selesai urusannya, matahari terbit atasnya. Sulaiman berkata kepada burung-burung: naungilah Dawud. Burung-burung menaunginya hingga bumi menjadi gelap atasnya. Sulaiman berkata kepada burung-burung: lipatlah satu sayap." Ia berkata: Abu Hurairah berkata: Rasulullah shallallahu ''alaihi wa sallam mulai memperlihatkan kepada kami bagaimana burung-burung itu berbuat. Rasulullah shallallahu ''alaihi wa sallam melipat tangannya, dan pada hari itu al-madhrahiyyah mendominasinya.'
+  - kind: discussion
+    folded: true
+    page: 17
+    quran_refs: []
+    text_ar: انفرد بإخراجه الامام احمد واسناده جيد قوى رجاله ثقات ومعنى قوله وغلبت عليه يومئذ المضرحية أي وغلبت على التظليل عليه الصقور الطوال الاجنحة واحدها مضرحى * قال الجوهري وهو الصقر الطويل الجناح
+    text:
+      fr: 'L''imam Aḥmad est seul à le rapporter, et sa chaîne est excellente et forte : ses hommes sont dignes de confiance. Le sens de sa parole « et, ce jour-là, les maḍraḥiyya l''emportèrent sur lui » est : et ce qui l''emporta pour l''ombrager, ce furent les faucons aux longues ailes, dont le singulier est maḍraḥī. Al-Jawharī a dit : c''est le faucon à l''aile longue.'
+      en: 'Imam Ahmad is alone in bringing it out, and its chain is excellent and strong: its men are trustworthy. The meaning of his words "and the madrahiyya prevailed over him that day" is: and there prevailed in shading him the long-winged falcons, whose singular is madrahi. Al-Jawhari said: it is the falcon with the long wing.'
+      id: 'Imam Ahmad sendirian mengeluarkannya, dan sanadnya bagus lagi kuat: para perawinya terpercaya. Makna ucapannya "dan pada hari itu al-madhrahiyyah mendominasinya" adalah: yang mendominasi dalam menaunginya adalah burung-burung elang yang panjang sayapnya, bentuk tunggalnya madhrahi. Al-Jauhari berkata: ia adalah elang yang panjang sayapnya.'
+  - kind: variant
+    folded: true
+    page: 17
+    quran_refs: []
+    text_ar: وقال السدي عن أبى مالك عن ابن عباس قال مات داود عليه السلام فجأة وكان بسبت وكانت الطير تظله. وقال السدي أيضا عن أبى مالك وعن سعيد بن جبير قال مات داود عليه السلام يوم السبت فجأة. وقال إسحاق بن بشر عن سعيد بن أبى عروبة عن قتادة عن الحسن قال مات داود عليه السلام وهو ابن مائة سنة ومات يوم الأربعاء فجأة. وقال أبو السكن الهجريّ مات إبراهيم الخليل فجأة وداود فجأة وابنه سليمان فجأة صلوات الله وسلامه عليهم أجمعين رواه ابن عساكر وروى عن بعضهم أن ملك الموت جاءه وهو نازل من محرابه فقال له دعني أنزل أو أصعد فقال يا نبي الله قد نفدت السنون والشهور والآثار والأرزاق. قال فخر ساجدا على مرقاة من تلك المراقي فقبضه وهو ساجد.
+    text:
+      fr: 'As-Suddī a dit, d''après Abū Mālik, d''après Ibn ʿAbbās, qui a dit : Dāwūd, sur lui la paix, mourut subitement, et c''était un samedi, et les oiseaux l''ombrageaient. As-Suddī a dit aussi, d''après Abū Mālik et d''après Saʿīd ibn Jubayr, qui a dit : Dāwūd, sur lui la paix, mourut le samedi, subitement. Isḥāq ibn Bishr a dit, d''après Saʿīd ibn Abī ʿArūba, d''après Qatāda, d''après al-Ḥasan, qui a dit : Dāwūd, sur lui la paix, mourut à cent ans, et il mourut le mercredi, subitement. Abū s-Sakan al-Hajarī a dit : Ibrāhīm, l''ami intime, mourut subitement, Dāwūd subitement et son fils Sulaymān subitement, que les prières d''Allah et Sa paix soient sur eux tous. Ibn ʿAsākir l''a rapporté. On a rapporté de l''un d''eux que l''ange de la mort vint à lui, alors qu''il descendait de son sanctuaire. Il lui dit : laisse-moi descendre ou monter. Il dit : ô prophète d''Allah, les années, les mois, les traces et les subsistances sont épuisés. Il dit : il tomba prosterné sur une de ces marches, et il le prit alors qu''il était prosterné.'
+      en: 'As-Suddi said, from Abu Malik, from Ibn ''Abbas, who said: Dawud, upon him be peace, died suddenly, and it was on a Saturday, and the birds were shading him. As-Suddi also said, from Abu Malik and from Sa''id ibn Jubayr, who said: Dawud, upon him be peace, died on Saturday, suddenly. Ishaq ibn Bishr said, from Sa''id ibn Abi ''Aruba, from Qatada, from al-Hasan, who said: Dawud, upon him be peace, died at a hundred years, and he died on Wednesday, suddenly. Abu s-Sakan al-Hajari said: Ibrahim, the close friend, died suddenly, Dawud suddenly and his son Sulayman suddenly, may the blessings of Allah and His peace be upon them all. Ibn ''Asakir reported it. It has been reported from one of them that the angel of death came to him while he was coming down from his sanctuary. He said to him: let me go down or go up. He said: O prophet of Allah, the years, the months, the traces and the provisions have run out. He said: he fell prostrate on one of those steps, and he took him while he was prostrate.'
+      id: 'As-Suddi berkata, dari Abu Malik, dari Ibnu ''Abbas, ia berkata: Dawud ''alaihissalam wafat mendadak, dan itu pada hari Sabtu, dan burung-burung menaunginya. As-Suddi berkata juga, dari Abu Malik dan dari Sa''id bin Jubair, ia berkata: Dawud ''alaihissalam wafat pada hari Sabtu secara mendadak. Ishaq bin Bisyr berkata, dari Sa''id bin Abi ''Arubah, dari Qatadah, dari al-Hasan, ia berkata: Dawud ''alaihissalam wafat dalam usia seratus tahun, dan ia wafat pada hari Rabu secara mendadak. Abus Sakan al-Hajari berkata: Ibrahim al-Khalil wafat mendadak, Dawud mendadak, dan putranya Sulaiman mendadak, semoga salawat Allah dan salam-Nya atas mereka semuanya. Ibnu ''Asakir meriwayatkannya. Diriwayatkan dari sebagian mereka bahwa malaikat maut datang kepadanya ketika ia sedang turun dari mihrabnya. Ia berkata kepadanya: biarkanlah aku turun atau naik. Ia berkata: wahai nabi Allah, telah habis tahun-tahun, bulan-bulan, jejak-jejak, dan rezeki-rezeki. Ia berkata: maka ia tersungkur bersujud di atas salah satu anak tangga itu, lalu ia mencabutnya sedang ia bersujud.'
+  - kind: israiliyyat
+    folded: true
+    page: 17
+    quran_refs: []
+    text_ar: وقال إسحاق بن بشر (هو إسحاق بن بشر بن حذيفة البخاري صاحب كتاب المبتدإ والفتوح وتركوه وكذبه على بن المديني وقال ابن حبان لا يحل حديثه الا على جهة التعجب وقال الدارقطنيّ متروك وقوله وافر بن سليمان كذا بالنسخة الحلبية وفي النسختين المصريتين (رافد) والكل ليس بمعروف فليحرر انتهى محمود الامام) انبأنا وافر بن سليمان عن أبى سليمان الفلسطيني عن وهب بن منبه قال إن الناس حضروا جنازة داود عليه السلام فجلسوا في الشمس في يوم صائف قال وكان قد شيع جنازته يومئذ أربعون ألف راهب عليهم البرانس سوى غيرهم من الناس ولم يمت في بنى إسرائيل بعد موسى وهارون أحد كانت بنو إسرائيل أشد جزعا عليه منهم على داود قال فآذاهم الحر فنادوا سليمان عليه السلام أن يعمل لهم وقاية لما أصابهم من الحر فخرج سليمان فنادى الطير فأجابت فأمرها أن تظل الناس فتراص بعضها الى بعض من كل وجه حتى استمسكت الريح فكاد الناس أن يهلكوا غما فصاحوا الى سليمان عليه السلام من الغم فخرج سليمان فنادى الطير أن أظلى الناس من ناحية الشمس وتنحى عن ناحية الريح ففعلت فكان الناس في ظل وتهب عليهم الريح فكان ذلك أول ما رأوه من ملك سليمان.
+    text:
+      fr: 'Isḥāq ibn Bishr (c''est Isḥāq ibn Bishr ibn Ḥudhayfa al-Bukhārī, l''auteur du livre al-Mubtadaʾ wa-l-futūḥ. On l''a délaissé, et ʿAlī ibn al-Madīnī l''a traité de menteur. Ibn Ḥibbān a dit : son hadith n''est licite que pour s''en étonner. Ad-Dāraquṭnī a dit : délaissé. Et sa parole « Wāfir ibn Sulaymān » : ainsi dans la copie d''Alep, et dans les deux copies égyptiennes « Rāfid ». Tout cela est inconnu. Que cela soit établi. Fin de citation. Maḥmūd al-Imām) a dit : Wāfir ibn Sulaymān nous a informés, d''après Abū Sulaymān al-Filasṭīnī, d''après Wahb ibn Munabbih, qui a dit : les gens assistèrent aux funérailles de Dāwūd, sur lui la paix, et s''assirent au soleil, un jour d''été. Il dit : avaient suivi ses funérailles, ce jour-là, quarante mille moines vêtus de burnous, sans compter les autres gens. Nul n''était mort chez les fils d''Israël, après Mūsā et Hārūn, sur qui les fils d''Israël fussent plus affligés que sur Dāwūd. Il dit : la chaleur leur fit mal. Ils appelèrent Sulaymān, sur lui la paix, pour qu''il leur fît une protection contre la chaleur qui les atteignait. Sulaymān sortit et appela les oiseaux, qui répondirent. Il leur ordonna d''ombrager les gens. Ils se serrèrent les uns contre les autres de tout côté, au point que le vent fut retenu. Les gens furent près de périr de suffocation et crièrent vers Sulaymān, sur lui la paix, à cause de la suffocation. Sulaymān sortit et appela les oiseaux : ombragez les gens du côté du soleil et écartez-vous du côté du vent. Ils le firent. Les gens étaient dans l''ombre, et le vent soufflait sur eux. Ce fut la première chose qu''ils virent de la royauté de Sulaymān.'
+      en: 'Ishaq ibn Bishr (he is Ishaq ibn Bishr ibn Hudhayfa al-Bukhari, the author of the book al-Mubtada'' wa-l-futuh. They abandoned him, and ''Ali ibn al-Madini called him a liar. Ibn Hibban said: his hadith is not lawful except by way of wondering at it. Ad-Daraqutni said: abandoned. And his words "Wafir ibn Sulayman": so in the Aleppo copy, and in the two Egyptian copies "Rafid". All of it is unknown. Let it be established. End of quotation. Mahmud al-Imam) said: Wafir ibn Sulayman informed us, from Abu Sulayman al-Filastini, from Wahb ibn Munabbih, who said: the people attended the funeral of Dawud, upon him be peace, and sat in the sun on a summer day. He said: there had followed his funeral that day forty thousand monks wearing burnouses, apart from other people. No one had died among the children of Israel, after Musa and Harun, over whom the children of Israel were more grieved than over Dawud. He said: the heat hurt them. They called to Sulayman, upon him be peace, to make for them a protection from the heat that had struck them. Sulayman went out and called the birds, and they answered. He commanded them to shade the people. They pressed against one another from every side until the wind was held back. The people were near to perishing of stifling and cried out to Sulayman, upon him be peace, because of the stifling. Sulayman went out and called the birds: shade the people from the side of the sun and move away from the side of the wind. They did. The people were in shade, and the wind blew on them. That was the first thing they saw of the kingship of Sulayman.'
+      id: 'Ishaq bin Bisyr (ia Ishaq bin Bisyr bin Hudzaifah al-Bukhari, penulis kitab al-Mubtada'' wal Futuh. Mereka meninggalkannya, dan ''Ali bin al-Madini mendustakannya. Ibnu Hibban berkata: tidak halal hadisnya kecuali dengan maksud mengherankannya. Ad-Daraquthni berkata: matruk. Dan ucapannya "Wafir bin Sulaiman": demikian dalam naskah Halab, dan dalam dua naskah Mesir "Rafid". Semuanya tidak dikenal. Hendaklah diteliti. Selesai kutipan. Mahmud al-Imam) berkata: Wafir bin Sulaiman memberitakan kepada kami, dari Abu Sulaiman al-Filasthini, dari Wahb bin Munabbih, ia berkata: sesungguhnya orang-orang menghadiri jenazah Dawud ''alaihissalam lalu duduk di bawah matahari pada suatu hari musim panas. Ia berkata: yang mengantar jenazahnya pada hari itu empat puluh ribu rahib yang memakai burnus, selain orang-orang lainnya. Tidak ada seorang pun yang mati di tengah Bani Israil sesudah Musa dan Harun yang Bani Israil lebih bersedih atasnya daripada atas Dawud. Ia berkata: panas menyakiti mereka. Mereka memanggil Sulaiman ''alaihissalam agar membuatkan bagi mereka pelindung dari panas yang menimpa mereka. Sulaiman keluar dan memanggil burung-burung, lalu mereka menjawab. Ia memerintahkan mereka menaungi orang-orang. Mereka saling merapat dari segala arah hingga angin tertahan. Orang-orang hampir binasa karena pengap, lalu mereka berteriak kepada Sulaiman ''alaihissalam karena pengap. Sulaiman keluar dan memanggil burung-burung: naungilah orang-orang dari arah matahari dan menyingkirlah dari arah angin. Mereka melakukannya. Orang-orang berada dalam naungan dan angin bertiup atas mereka. Itulah yang pertama mereka lihat dari kerajaan Sulaiman.'
+  - kind: hadith
+    folded: true
+    page: 18
+    quran_refs: []
+    text_ar: وقال الحافظ أبو يعلى حدثنا أبو همام الوليد بن شجاع حدثني الوليد بن مسلم عن الهيثم بن حميد عن الوضين بن عطاء عن نصر بن علقمة عن جبير بن نفير عن أبى الدرداء قال قال رسول الله ﷺ لقد قبض الله داود من بين أصحابه ما فتنوا ولا بدلوا ولقد مكث أصحاب المسيح على سننه وهديه مائتي سنة هذا حديث غريب وفي رفعه نظر والوضين بن عطاء كان ضعيفا في الحديث والله أعلم *
+    text:
+      fr: 'Le mémorisateur Abū Yaʿlā a dit : Abū Hammām al-Walīd ibn Shujāʿ nous a rapporté : al-Walīd ibn Muslim m''a rapporté, d''après al-Haytham ibn Ḥumayd, d''après al-Waḍīn ibn ʿAṭāʾ, d''après Naṣr ibn ʿAlqama, d''après Jubayr ibn Nufayr, d''après Abū d-Dardāʾ, qui a dit : le Messager d''Allah, qu''Allah prie sur lui et le salue, a dit : « Allah reprit Dāwūd d''entre ses compagnons, et ils ne furent pas tentés et ne changèrent pas. Et les compagnons du Messie demeurèrent sur sa voie et sa conduite deux cents ans. » C''est un hadith étrange. Le faire remonter au Prophète est discutable, et al-Waḍīn ibn ʿAṭāʾ était faible dans le hadith. Allah sait mieux.'
+      en: 'The hafiz Abu Ya''la said: Abu Hammam al-Walid ibn Shuja'' reported to us: al-Walid ibn Muslim reported to me, from al-Haytham ibn Humayd, from al-Wadin ibn ''Ata'', from Nasr ibn ''Alqama, from Jubayr ibn Nufayr, from Abu d-Darda'', who said: the Messenger of Allah, may Allah bless him and grant him peace, said: "Allah took Dawud from among his companions, and they were not tempted and did not change. And the companions of the Messiah remained on his way and his guidance two hundred years." This is a strange hadith. Tracing it back to the Prophet is open to question, and al-Wadin ibn ''Ata'' was weak in hadith. Allah knows best.'
+      id: 'Al-Hafizh Abu Ya''la berkata: Abu Hammam al-Walid bin Syuja'' menceritakan kepada kami: al-Walid bin Muslim menceritakan kepadaku, dari al-Haitsam bin Humaid, dari al-Wadhin bin ''Atha'', dari Nashr bin ''Alqamah, dari Jubair bin Nufair, dari Abud Darda'', ia berkata: Rasulullah shallallahu ''alaihi wa sallam bersabda: "Sungguh Allah telah mencabut Dawud dari tengah sahabat-sahabatnya, mereka tidak terfitnah dan tidak mengubah. Dan sungguh para sahabat al-Masih tetap di atas jalan dan petunjuknya selama dua ratus tahun." Ini hadis gharib. Memarfu''kannya perlu ditinjau, dan al-Wadhin bin ''Atha'' lemah dalam hadis. Allah lebih mengetahui.'
+  quiz:
+  - block: 0
+    question:
+      ar: كم سنة زاد آدم من عمره لداود؟
+      fr: Combien d'années de la vie d'Ādam furent ajoutées à Dāwūd ?
+      en: How many years of Adam's life were added to Dawud?
+      id: Berapa tahun dari umur Adam ditambahkan kepada Dawud?
+    options:
+      ar:
+      - أربعون
+      - عشر
+      - خمس
+      - سبعون
+      fr:
+      - Quarante
+      - Dix
+      - Cinq
+      - Soixante-dix
+      en:
+      - Forty
+      - Ten
+      - Five
+      - Seventy
+      id:
+      - Empat puluh
+      - Sepuluh
+      - Lima
+      - Tujuh puluh
+  - block: 2
+    question:
+      ar: من كان الرجل القائم وسط الدار؟
+      fr: Qui était l'homme debout au milieu de la maison ?
+      en: Who was the man standing in the middle of the house?
+      id: Siapakah laki-laki yang berdiri di tengah rumah?
+    options:
+      ar:
+      - ملك الموت
+      - لص
+      - أحد جنود جالوت
+      - تاجر
+      fr:
+      - L'ange de la mort
+      - Un voleur
+      - Un soldat de Jālūt
+      - Un marchand
+      en:
+      - The angel of death
+      - A thief
+      - A soldier of Jalut
+      - A merchant
+      id:
+      - Malaikat maut
+      - Seorang pencuri
+      - Seorang tentara Jalut
+      - Seorang pedagang
+  - block: 2
+    question:
+      ar: ما الذي أظل داود بعد موته؟
+      fr: Qu'est-ce qui ombragea Dāwūd après sa mort ?
+      en: What shaded Dawud after his death?
+      id: Apakah yang menaungi Dawud sesudah wafatnya?
+    options:
+      ar:
+      - الطير
+      - السحاب
+      - شجرة
+      - خيمة
+      fr:
+      - Les oiseaux
+      - Les nuages
+      - Un arbre
+      - Une tente
+      en:
+      - The birds
+      - The clouds
+      - A tree
+      - A tent
+      id:
+      - Burung-burung
+      - Awan
+      - Sebuah pohon
+      - Sebuah tenda
