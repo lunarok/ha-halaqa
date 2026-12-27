@@ -878,9 +878,10 @@ sekunder (rangkaian ayat, sanad, riwayat lain, pembahasan, kisah dari Ahli Kitab
 dilipat. Ketuk untuk membukanya.
 
 Untuk saat ini, modul berisi kisah para nabi berikut: **Adam** (17 episode),
-**Idris** (1 episode), dan **Nuh** (12 episode). Nabi-nabi berikutnya, sampai
-'Isa, akan ditambahkan dalam versi-versi berikutnya. Kehidupan Nabi Muhammad
-shallallahu 'alaihi wa sallam tidak termasuk: akan ada modul tersendiri.
+**Idris** (1 episode), **Nuh** (12 episode), dan **Hud** (9 episode). Nabi-nabi
+berikutnya, sampai 'Isa, akan ditambahkan dalam versi-versi berikutnya.
+Kehidupan Nabi Muhammad shallallahu 'alaihi wa sallam tidak termasuk: akan ada
+modul tersendiri.
 
 > ⚠️ Terjemahannya masih **draf** buatan AI yang perlu diperiksa oleh guru. Kartu
 > menampilkannya di bawah setiap episode, dan
