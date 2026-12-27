@@ -883,7 +883,8 @@ episode), **Ibrahim** (29 episode), **Luth** (10 episode), **Syu'aib** (8
 episode), **Isma'il** (3 episode), **Ishaq** (5 episode), **Yusuf** (21
 episode), **Ayyub** (5 episode), **Dzulkifli** (2 episode), **Umat-umat yang
 dibinasakan** (2 episode), **Orang-orang Yasin** (3 episode), **Yunus** (7
-episode), dan **Musa** (52 episode). Nabi-nabi berikutnya, sampai 'Isa, akan
+episode), **Musa** (52 episode), **Yusya'** (5 episode), **al-Khidhr** (4
+episode), dan **Ilyas** (3 episode). Nabi-nabi berikutnya, sampai 'Isa, akan
 ditambahkan dalam versi-versi berikutnya. Kehidupan Nabi Muhammad shallallahu
 'alaihi wa sallam tidak termasuk: akan ada modul tersendiri.
 

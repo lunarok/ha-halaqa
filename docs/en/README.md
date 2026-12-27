@@ -870,7 +870,8 @@ episodes), **Ibrahim** (29 episodes), **Lut** (10 episodes), **Shu'ayb** (8
 episodes), **Isma'il** (3 episodes), **Ishaq** (5 episodes), **Yusuf** (21
 episodes), **Ayyub** (5 episodes), **Dhu l-Kifl** (2 episodes), **The destroyed
 peoples** (2 episodes), **The people of Ya-Sin** (3 episodes), **Yunus** (7
-episodes) and **Musa** (52 episodes). The next ones, up to 'Isa, will be added
+episodes), **Musa** (52 episodes), **Yusha'** (5 episodes), **al-Khadir** (4
+episodes) and **Ilyas** (3 episodes). The next ones, up to 'Isa, will be added
 version after version. The life of the Prophet Muhammad - may Allah bless him
 and grant him peace - is not part of it: it will have its own module.
 
