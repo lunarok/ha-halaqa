@@ -1,0 +1,793 @@
+format: halaqa-anbiya/1
+prophet:
+  id: uzayr
+  order: 29
+  title:
+    ar: عزير عليه السلام
+    fr: '''Uzayr (Esdras)'
+    en: '''Uzayr (Ezra)'
+    id: '''Uzair'
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 2, p. 42-47, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-27'
+    license: CC-BY-SA-4.0
+episodes:
+- id: uzayr.01
+  title:
+    ar: عمارة بيت المقدس
+    fr: La ville rebâtie
+    en: The city rebuilt
+    id: Kota yang dibangun kembali
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 42
+    quran_refs:
+    - 2:259
+    text_ar: §وهذا ذكر عمارة بيت المقدس بعد خرابها واجتماع الملأ من بنى إسرائيل بعد تفرقهم في بقاع الأرض وشعابها§ قال الله تعالى في كتابه المبين وهو أصدق القائلين ﴿أَوْ كَالَّذِي مَرَّ عَلى قَرْيَةٍ وَهِيَ خاوِيَةٌ عَلى عُرُوشِها. قالَ أَنّى يُحْيِي هذِهِ اللهُ بَعْدَ مَوْتِها فَأَماتَهُ اللهُ مِائَةَ عامٍ ثُمَّ بَعَثَهُ قالَ كَمْ لَبِثْتَ قالَ لَبِثْتُ يَوْماً أَوْ بَعْضَ يَوْمٍ قالَ بَلْ لَبِثْتَ مِائَةَ عامٍ فَانْظُرْ إِلى طَعامِكَ وَشَرابِكَ لَمْ يَتَسَنَّهْ وَاُنْظُرْ إِلى حِمارِكَ وَلِنَجْعَلَكَ آيَةً لِلنّاسِ وَاُنْظُرْ إِلَى الْعِظامِ كَيْفَ نُنْشِزُها ثُمَّ نَكْسُوها لَحْماً فَلَمّا تَبَيَّنَ لَهُ قالَ أَعْلَمُ أَنَّ اللهَ عَلى كُلِّ شَيْءٍ قَدِيرٌ﴾
+    text:
+      fr: 'Mention du relèvement de Bayt al-Maqdis après sa ruine et de la réunion de l''assemblée des fils d''Israël après leur dispersion dans les contrées et les vallées de la terre
+
+
+        Allah le Très-Haut dit dans Son Livre explicite, et Il est le plus véridique de ceux qui parlent : {Ou comme celui qui passa près d''une cité vide, écroulée sur ses toits. Il dit : comment Allah fera-t-Il revivre celle-ci après sa mort ? Allah le fit mourir cent ans, puis Il le ressuscita. Il dit : combien de temps es-tu resté ? Il dit : je suis resté un jour ou une partie d''un jour. Il dit : non, tu es resté cent ans. Regarde ta nourriture et ta boisson, elles ne se sont pas gâtées. Et regarde ton âne. Et pour que Nous fassions de toi un signe pour les gens. Et regarde les os, comment Nous les relevons, puis les revêtons de chair. Quand cela lui fut clair, il dit : je sais qu''Allah est capable de toute chose}'
+      en: 'Mention of the rebuilding of Bayt al-Maqdis after its ruin and of the gathering of the assembly of the children of Israel after they were scattered in the regions and valleys of the earth
+
+
+        Allah the Exalted says in His clear Book, and He is the most truthful of speakers: {Or like the one who passed by a town that was empty, fallen in upon its roofs. He said: how will Allah bring this to life after its death? Allah made him die a hundred years, then raised him. He said: how long have you stayed? He said: I have stayed a day or part of a day. He said: no, you have stayed a hundred years. Look at your food and your drink, they have not gone bad. And look at your donkey. And so that We make you a sign for the people. And look at the bones, how We raise them up, then clothe them with flesh. When it was clear to him, he said: I know that Allah has power over everything}'
+      id: 'Ini penyebutan pemakmuran Baitul Maqdis sesudah kehancurannya dan berkumpulnya para pemuka Bani Israil sesudah tercerai-berainya mereka di daerah-daerah dan lembah-lembah bumi
+
+
+        Allah Ta''ala berfirman dalam Kitab-Nya yang nyata, dan Dia yang paling benar di antara yang berbicara: {Atau seperti orang yang melewati sebuah negeri yang kosong, runtuh di atas atap-atapnya. Ia berkata: bagaimana Allah menghidupkan ini sesudah matinya? Maka Allah mematikannya seratus tahun, kemudian membangkitkannya. Dia berfirman: berapa lama engkau tinggal? Ia berkata: aku tinggal sehari atau sebagian hari. Dia berfirman: bahkan engkau tinggal seratus tahun. Lihatlah makananmu dan minumanmu, ia belum berubah. Dan lihatlah keledaimu. Dan agar Kami jadikan engkau tanda bagi manusia. Dan lihatlah tulang-tulang, bagaimana Kami menegakkannya, kemudian membalutnya dengan daging. Ketika jelas baginya, ia berkata: aku mengetahui bahwa Allah Mahakuasa atas segala sesuatu}'
+  - kind: text
+    folded: false
+    page: 42
+    quran_refs: []
+    text_ar: قال هشام بن الكلبي ثم أوحى الله تعالى الى ارميا عليه السلام فيما بلغني انى عامر بيت المقدس فاخرج اليها فانزلها فخرج حتى قدمها وهي خراب فقال في نفسه سبحان الله أمرنى الله أن أنزل هذه البلدة وأخبرني انه عامرها فمتى يعمرها ومتى يحييها الله بعد موتها ثم وضع رأسه فنام ومعه حماره وسلة من طعام فمكث في نومه سبعين سنة حتى هلك نصر والملك الّذي فوقه وهو لهراسب وكان ملكه مائة وعشرين سنة وقام بعده ولده بشتاسب بن لهراسب وكان موت بخت نصّر في دولته فبلغه عن بلاد الشام انها خراب وان السباع قد كثرت في ارض فلسطين فلم يبق بها من الانس أحد فنادى في ارض بابل في بنى إسرائيل ان من شاء ان يرجع الى الشام فليرجع وملك عليهم رجلا من آل داود وامره ان يعمر بيت المقدس ويبنى مسجدها فرجعوا فعمروها وفتح الله لأرميا عينيه فنظر الى المدينة كيف تبنى وكيف تعمر ومكث في نومه ذلك حتى تمت له مائة سنة ثم بعثه الله وهو لا يظن انه نام أكثر من ساعة وقد عهد المدينة خرابا فلما نظر اليها عامرة آهلة قال أعلم أن الله على كل شيء قدير. قال فأقام بنو إسرائيل بها ورد الله عليهم أمرهم فمكثوا كذلك حتى غلبت عليهم الروم في زمن ملوك الطوائف. ثم لم يكن لهم جماعة ولا سلطان يعنى بعد ظهور النصارى عليهم. هكذا حكاه ابن جرير في تاريخه عنه.
+    text:
+      fr: 'Hishām ibn al-Kalbī a dit : puis Allah le Très-Haut révéla à Irmiyā, sur lui la paix, d''après ce qui m''est parvenu : Je vais relever Bayt al-Maqdis. Sors vers elle et installe-t''y. Il sortit et y arriva, alors qu''elle était en ruine. Il se dit en lui-même : gloire à Allah ! Allah m''a ordonné de m''installer dans cette ville et m''a informé qu''Il la relèverait. Quand la relèvera-t-Il, et quand Allah la fera-t-Il revivre après sa mort ? Puis il posa la tête et dormit, avec son âne et un panier de nourriture. Il resta dans son sommeil soixante-dix ans, jusqu''à ce que périssent Naṣr [Bukhtanaṣṣar] et le roi qui était au-dessus de lui, qui était Luhrāsab. Son règne avait duré cent vingt ans. Après lui se leva son fils Bishtāsab ibn Luhrāsab, et la mort de Bukhtanaṣṣar eut lieu sous son règne. Il lui parvint, au sujet du pays du Shām, qu''il était en ruine, que les bêtes féroces s''étaient multipliées en terre de Palestine et qu''il n''y restait plus aucun humain. Il fit proclamer en terre de Babel, parmi les fils d''Israël : que celui qui veut revenir au Shām y revienne. Il leur donna pour roi un homme de la famille de Dāwūd et lui ordonna de relever Bayt al-Maqdis et d''en bâtir la mosquée. Ils revinrent et la relevèrent. Allah ouvrit à Irmiyā ses yeux, et il regarda comment la ville se bâtissait et comment elle se relevait. Il resta dans ce sommeil jusqu''à ce que cent ans fussent accomplis pour lui. Puis Allah le ressuscita, et il ne pensait pas avoir dormi plus d''une heure. Il avait connu la ville en ruine. Quand il la vit relevée et peuplée, il dit : je sais qu''Allah est capable de toute chose. Il dit : les fils d''Israël y demeurèrent, et Allah leur rendit leur pouvoir. Ils restèrent ainsi jusqu''à ce que les Rūm l''emportent sur eux, au temps des rois des provinces. Ensuite, ils n''eurent plus ni communauté unie ni autorité, c''est-à-dire après que les chrétiens eurent pris le dessus sur eux. C''est ainsi qu''Ibn Jarīr l''a raconté de lui dans son Tārīkh.'
+      en: 'Hisham ibn al-Kalbi said: then Allah the Exalted revealed to Irmiya, upon him be peace, by what has reached me: I am going to rebuild Bayt al-Maqdis. Go out to it and settle in it. He went out until he came to it, and it was in ruins. He said to himself: glory be to Allah! Allah commanded me to settle in this city and told me that He would rebuild it. When will He rebuild it, and when will Allah bring it to life after its death? Then he laid down his head and slept, having with him his donkey and a basket of food. He stayed in his sleep seventy years, until Nasr [Bukhtanassar] perished, and the king who was above him, who was Luhrasab. His reign was a hundred and twenty years. After him rose his son Bishtasab ibn Luhrasab, and the death of Bukhtanassar was in his reign. It reached him about the land of Sham that it was in ruins, that beasts of prey had multiplied in the land of Palestine and that no human being remained in it. He had it proclaimed in the land of Babel among the children of Israel: whoever wishes to return to Sham, let him return. He made a man of the family of Dawud king over them and commanded him to rebuild Bayt al-Maqdis and to build its mosque. They returned and rebuilt it. Allah opened for Irmiya his eyes, and he looked at the city, how it was being built and how it was being restored. He stayed in that sleep of his until a hundred years were completed for him. Then Allah raised him, and he did not think that he had slept more than an hour. He had known the city in ruins. When he looked at it, restored and peopled, he said: I know that Allah has power over everything. He said: the children of Israel stayed in it, and Allah restored to them their affair. They remained so until the Rum overcame them in the time of the kings of the provinces. After that they had no united body and no authority, that is, after the Christians prevailed over them. So Ibn Jarir related it from him in his Tarikh.'
+      id: 'Hisyam bin al-Kalbi berkata: kemudian Allah Ta''ala mewahyukan kepada Irmiya ''alaihissalam, menurut apa yang sampai kepadaku: sesungguhnya Aku akan memakmurkan Baitul Maqdis, maka keluarlah kepadanya dan tinggallah di sana. Ia keluar hingga tiba di sana, sedang kota itu hancur. Ia berkata dalam dirinya: Mahasuci Allah! Allah memerintahkanku untuk tinggal di kota ini dan memberitahuku bahwa Dia akan memakmurkannya. Kapankah Dia memakmurkannya, dan kapankah Allah menghidupkannya sesudah matinya? Kemudian ia meletakkan kepalanya lalu tidur, bersamanya keledainya dan sekeranjang makanan. Ia tinggal dalam tidurnya tujuh puluh tahun, hingga binasalah Nashr [Bukhtanashshar] dan raja yang di atasnya, yaitu Luhrasab. Kerajaannya seratus dua puluh tahun. Sesudahnya bangkit putranya, Bisytasab bin Luhrasab, dan kematian Bukhtanashshar terjadi pada masa pemerintahannya. Sampai kepadanya tentang negeri Syam bahwa ia hancur, bahwa binatang-binatang buas telah banyak di negeri Palestina, dan bahwa tidak tersisa di sana seorang manusia pun. Ia menyerukan di negeri Babil di tengah Bani Israil: siapa yang ingin kembali ke Syam, hendaklah ia kembali. Ia mengangkat atas mereka sebagai raja seorang laki-laki dari keluarga Dawud dan memerintahkannya memakmurkan Baitul Maqdis dan membangun masjidnya. Mereka kembali dan memakmurkannya. Allah membukakan bagi Irmiya kedua matanya, lalu ia melihat kota itu, bagaimana ia dibangun dan bagaimana ia dimakmurkan. Ia tinggal dalam tidurnya itu hingga genap baginya seratus tahun. Kemudian Allah membangkitkannya, dan ia tidak menyangka bahwa ia tidur lebih dari sesaat. Ia telah mengenal kota itu dalam keadaan hancur. Ketika ia melihatnya makmur dan berpenduduk, ia berkata: aku mengetahui bahwa Allah Mahakuasa atas segala sesuatu. Ia berkata: Bani Israil tinggal di sana, dan Allah mengembalikan kepada mereka urusan mereka. Mereka tetap demikian hingga orang-orang Rum mengalahkan mereka pada masa raja-raja daerah. Kemudian mereka tidak lagi mempunyai persatuan dan kekuasaan, yakni sesudah orang-orang Nasrani menguasai mereka. Demikianlah Ibnu Jarir menceritakannya darinya dalam Tarikh-nya.'
+  - kind: discussion
+    folded: true
+    page: 42
+    quran_refs:
+    - '25:38'
+    text_ar: وذكر ابن جرير ان لهراسب كان ملكا عادلا سائسا لمملكته قد دانت له العباد والبلاد والملوك والقواد وانه كان ذا رأى جيد في عمارة الأمصار والأنهار والمعاقل. ثم لما ضعف عن تدبير المملكة بعد مائة سنة ونيف نزل عن الملك لولده بشتاسب فكان في زمانه ظهور دين المجوسية ((قوله وذلك أن رجلا كان اسمه زردشت إلخ) هذه الحكاية خلاف الواقع. بل الواقع أن زردشت هو إبراهيم الزردشت أحد الأنبياء الذين ظهروا في وادي نهر الأرس بقفقازيا المشار اليهم في قوله تعالى ﴿وَأَصْحابَ الرَّسِّ﴾ فان الرس تخفيف أرس. وله الى الآن اتباع تعد بالملايين في الهند وإيران وله كتاب باللغة الفارسية القديمة مشتمل على المبادي والتعاليم والأحكام والبشارات بالأمور الآتية على نهج سائر الكتب. منها بشاراته بظهور الرسول عليه السلام بقوله سيظهر في العرب نبي عظيم وبعد أن يمضى من ظهور شريعته ألف سنة وكسور إذا جاء ثانيا لا يعرف أن هذه كانت شريعته انتهى ترجمته بالمعنى ويقصد بذلك أن شريعته عليه السلام بمضى الزمان يدخل فيها من البدع والاهواء وما لم يكن منها بحيث إذا رآها بعد ألف سنة لا يعرفها لكثرة ما دخل فيها من البدع. فانظر أنه لم يكتف بالبشارة بظهوره بل أخبر أيضا بما يقع في المستقبل في شريعته فهذا من جملة الأدلة على صدق نبوته كما لا يخفى على من تتبع تواريخ الأديان والمذاهب انتهى (فرج الله زكى الكردي)) وذلك ان رجلا كان اسمه زردشت كان قد صحب ارميا عليه السلام فأغضبه فدعا عليه ارميا فبرص زردشت فذهب فلحق بأرض آذربيجان وصحب بشتاسب فلقنه دين المجوسية الّذي اخترعه من تلقاء نفسه فقبله منه بشتاسب وحمل الناس عليه وقهرهم وقتل منهم خلقا كثيرا ممن أباه منهم * ثم كان بعد بشتاسب بهمن بن بشتاسب وهو من ملوك الفرس المشهورين والابطال المذكورين وقد ناب بخت نصّر لكل واحد من هؤلاء الثلاثة وعمر دهرا طويلا قبحه الله *
+    text:
+      fr: 'Ibn Jarīr a mentionné que Luhrāsab était un roi juste, qui gouvernait bien son royaume. Les serviteurs, les pays, les rois et les chefs lui étaient soumis. Il avait un bon jugement dans l''édification des villes, des cours d''eau et des forteresses. Puis, quand il fut trop faible pour gouverner le royaume, après cent ans et quelques, il céda la royauté à son fils Bishtāsab. C''est en son temps que parut la religion des mages ((Sa parole « et cela parce qu''un homme qui s''appelait Zardusht », etc.) Ce récit est contraire à la réalité. La réalité est que Zardusht est Ibrāhīm az-Zardusht, l''un des prophètes qui parurent dans la vallée du fleuve Aras, au Caucase, ceux qu''indique la parole du Très-Haut {et les gens d''ar-Rass}, car ar-Rass est une forme allégée d''Aras. Il a jusqu''à présent des adeptes qui se comptent par millions en Inde et en Iran, et il a un livre en langue persane ancienne, qui comprend les principes, les enseignements, les lois et les annonces des choses à venir, à la manière des autres livres. Parmi elles, son annonce de la venue du Messager, sur lui la paix, par sa parole : il paraîtra chez les Arabes un prophète immense, et, quand mille ans et une fraction auront passé depuis la parution de sa loi, s''il revenait une seconde fois, il ne reconnaîtrait pas que celle-ci était sa loi. Fin de sa traduction selon le sens. Il vise par là que, dans sa loi, sur lui la paix, entreront avec le passage du temps des innovations, des passions et ce qui n''en fait pas partie, de sorte que, s''il la voyait après mille ans, il ne la reconnaîtrait pas, tant il y sera entré d''innovations. Vois donc qu''il ne s''est pas contenté d''annoncer sa venue, mais qu''il a aussi informé de ce qui arriverait à l''avenir dans sa loi. Cela est au nombre des preuves de la véracité de sa prophétie, comme il n''échappe pas à qui a suivi les histoires des religions et des écoles. Fin. (Faraj Allah Zakī al-Kurdī)). Et cela parce qu''un homme qui s''appelait Zardusht avait été le compagnon d''Irmiyā, sur lui la paix. Il le mit en colère, et Irmiyā pria contre lui. Zardusht devint lépreux, s''en alla, gagna la terre d''Azerbaïdjan et devint le compagnon de Bishtāsab. Il lui enseigna la religion des mages, qu''il avait inventée de lui-même. Bishtāsab l''accepta de lui, y poussa les gens, les contraignit et tua un très grand nombre de ceux d''entre eux qui la refusèrent. Puis, après Bishtāsab, il y eut Bahman ibn Bishtāsab, qui est des rois des Perses célèbres et des héros renommés. Bukhtanaṣṣar fut le lieutenant de chacun de ces trois et vécut une longue époque, qu''Allah l''enlaidisse.'
+      en: 'Ibn Jarir mentioned that Luhrasab was a just king who governed his kingdom well. The servants, the lands, the kings and the commanders had submitted to him. He had good judgement in the building of cities, rivers and strongholds. Then, when he grew too weak to manage the kingdom, after a hundred years and some, he gave up the kingship to his son Bishtasab. It was in his time that the religion of the Magians appeared ((His words "and that because a man whose name was Zardusht", etc.) This account is contrary to the reality. The reality is that Zardusht is Ibrahim az-Zardusht, one of the prophets who appeared in the valley of the river Aras in the Caucasus, those indicated in the words of the Exalted {and the people of ar-Rass}, for ar-Rass is a lightened form of Aras. He has until now followers counted in millions in India and Iran, and he has a book in the ancient Persian language, comprising principles, teachings, rulings and announcements of things to come, in the manner of the other books. Among them is his announcement of the coming of the Messenger, upon him be peace, in his words: there will appear among the Arabs an immense prophet, and when a thousand years and a fraction have passed since the appearance of his law, if he came a second time he would not know that this was his law. End of its translation by the meaning. He means by that that into his law, upon him be peace, with the passing of time, there will enter innovations, whims and what is not of it, so that if he saw it after a thousand years he would not know it, for the many innovations that will have entered it. See then that he was not content with announcing his coming, but also told of what would happen in the future in his law. This is among the proofs of the truth of his prophethood, as is not hidden from whoever has followed the histories of religions and schools. End. (Faraj Allah Zaki al-Kurdi)). And that because a man whose name was Zardusht had been a companion of Irmiya, upon him be peace. He angered him, and Irmiya prayed against him. Zardusht became leprous, went away, reached the land of Azerbaijan and became a companion of Bishtasab. He taught him the religion of the Magians, which he had invented of himself. Bishtasab accepted it from him, drove the people to it, compelled them and killed a great many of those of them who refused it. Then after Bishtasab came Bahman ibn Bishtasab, who is one of the famous kings of the Persians and the renowned heroes. Bukhtanassar was lieutenant to each of these three and lived a long age, may Allah make him ugly.'
+      id: 'Ibnu Jarir menyebutkan bahwa Luhrasab adalah raja yang adil dan mengatur kerajaannya dengan baik. Hamba-hamba, negeri-negeri, raja-raja, dan para panglima tunduk kepadanya. Ia mempunyai pendapat yang baik dalam memakmurkan kota-kota, sungai-sungai, dan benteng-benteng. Kemudian, ketika ia lemah untuk mengurus kerajaan sesudah seratus tahun lebih, ia menyerahkan kerajaan kepada putranya, Bisytasab. Pada masanya muncul agama Majusi ((Ucapannya "dan itu karena seorang laki-laki bernama Zardusyt" dan seterusnya) Kisah ini bertentangan dengan kenyataan. Kenyataannya, Zardusyt adalah Ibrahim az-Zardusyt, salah seorang nabi yang muncul di lembah sungai Aras di Kaukasus, yang diisyaratkan dalam firman-Nya Ta''ala {dan penduduk ar-Rass}, karena ar-Rass adalah peringanan dari Aras. Ia mempunyai hingga sekarang pengikut yang terhitung jutaan di India dan Iran, dan ia mempunyai kitab dalam bahasa Persia kuno yang mencakup prinsip-prinsip, ajaran-ajaran, hukum-hukum, dan kabar-kabar gembira tentang perkara-perkara yang akan datang, menurut cara kitab-kitab lainnya. Di antaranya kabar gembiranya tentang munculnya Rasul ''alaihissalam dengan ucapannya: akan muncul di tengah orang Arab seorang nabi yang agung, dan sesudah berlalu seribu tahun lebih sejak munculnya syariatnya, jika ia datang untuk kedua kalinya, ia tidak akan mengenali bahwa ini dahulu syariatnya. Selesai terjemahannya secara makna. Yang ia maksud dengan itu, bahwa syariatnya ''alaihissalam, dengan berlalunya zaman, dimasuki bid''ah-bid''ah, hawa nafsu, dan apa yang bukan darinya, sehingga jika ia melihatnya sesudah seribu tahun, ia tidak mengenalinya karena banyaknya bid''ah yang masuk ke dalamnya. Maka lihatlah bahwa ia tidak merasa cukup dengan kabar gembira tentang kemunculannya, tetapi juga memberitahukan apa yang akan terjadi pada masa mendatang dalam syariatnya. Ini termasuk dalil-dalil kebenaran kenabiannya, sebagaimana tidak tersembunyi bagi siapa yang menelusuri sejarah agama-agama dan mazhab-mazhab. Selesai. (Faraj Allah Zaki al-Kurdi)). Dan itu karena seorang laki-laki bernama Zardusyt pernah menyertai Irmiya ''alaihissalam. Ia membuatnya marah, lalu Irmiya mendoakan keburukan atasnya. Zardusyt terkena belang, lalu pergi, sampai di negeri Azerbaijan, dan menyertai Bisytasab. Ia mengajarkan kepadanya agama Majusi yang ia buat-buat dari dirinya sendiri. Bisytasab menerimanya darinya, membawa manusia kepadanya, memaksa mereka, dan membunuh banyak sekali orang dari mereka yang menolaknya. Kemudian sesudah Bisytasab ada Bahman bin Bisytasab, dan ia termasuk raja-raja Persia yang masyhur dan pahlawan-pahlawan yang tersebut. Bukhtanashshar menjadi wakil bagi masing-masing dari ketiga orang ini dan hidup dalam masa yang panjang, semoga Allah memburukkannya.'
+  - kind: discussion
+    folded: true
+    page: 43
+    quran_refs: []
+    text_ar: والمقصود ان هذا الّذي ذكره ابن جرير من أن هذا المار على هذه القرية هو ارميا عليه السلام * قال وهب بن منبه وعبد الله بن عبيد بن عمير وغيرهما وهو قوى من حيث السباق المتقدم وقد روى عن على وعبد الله بن سلام وابن عباس والحسن وقتادة والسدي وسليمان ابن بريدة وغيرهم أنه عزير. وهذا أشهر عند كثير من السلف والخلف والله أعلم.
+    text:
+      fr: 'Ce qui est visé, c''est que ce qu''a mentionné Ibn Jarīr, que celui qui passa près de cette cité est Irmiyā, sur lui la paix, Wahb ibn Munabbih, ʿAbd Allah ibn ʿUbayd ibn ʿUmayr et d''autres l''ont dit. C''est fort au vu du sibāq [lire : siyāq, « contexte »] qui précède. On a rapporté de ʿAlī, de ʿAbd Allah ibn Salām, d''Ibn ʿAbbās, d''al-Ḥasan, de Qatāda, d''as-Suddī, de Sulaymān ibn Burayda et d''autres que c''est ʿUzayr. C''est plus répandu chez beaucoup d''anciens et de ceux qui les ont suivis. Allah sait mieux.'
+      en: 'What is meant is that this which Ibn Jarir mentioned, that the one who passed by this town is Irmiya, upon him be peace, was said by Wahb ibn Munabbih, ''Abd Allah ibn ''Ubayd ibn ''Umayr and others. It is strong with regard to the preceding sibaq [read: siyaq, "context"]. It has been reported from ''Ali, ''Abd Allah ibn Salam, Ibn ''Abbas, al-Hasan, Qatada, as-Suddi, Sulayman ibn Burayda and others that he is ''Uzayr. This is better known among many of the early generations and those who came after. Allah knows best.'
+      id: 'Yang dimaksud, bahwa apa yang disebutkan Ibnu Jarir ini, yaitu bahwa orang yang melewati negeri ini adalah Irmiya ''alaihissalam, dikatakan oleh Wahb bin Munabbih, ''Abdullah bin ''Ubaid bin ''Umair, dan selain keduanya. Ini kuat dari segi sibaq [baca: siyaq, "konteks"] yang telah lalu. Diriwayatkan dari ''Ali, ''Abdullah bin Salam, Ibnu ''Abbas, al-Hasan, Qatadah, as-Suddi, Sulaiman bin Buraidah, dan selain mereka bahwa ia ''Uzair. Ini lebih masyhur di kalangan banyak ulama salaf dan khalaf. Allah lebih mengetahui.'
+  quiz:
+  - block: 0
+    question:
+      ar: كم سنة أمات الله الرجل الذي مر على القرية؟
+      fr: Combien d'années Allah fit-Il mourir celui qui passa près de la cité ?
+      en: How many years did Allah make the one who passed by the town die?
+      id: Berapa tahun Allah mematikan orang yang melewati negeri itu?
+    options:
+      ar:
+      - مائة عام
+      - عشرة أعوام
+      - ثلاثة أعوام
+      - ألف عام
+      fr:
+      - Cent ans
+      - Dix ans
+      - Trois ans
+      - Mille ans
+      en:
+      - A hundred years
+      - Ten years
+      - Three years
+      - A thousand years
+      id:
+      - Seratus tahun
+      - Sepuluh tahun
+      - Tiga tahun
+      - Seribu tahun
+  - block: 0
+    question:
+      ar: كم ظن الرجل أنه لبث؟
+      fr: Combien de temps pensait-il être resté ?
+      en: How long did he think he had stayed?
+      id: Berapa lama ia menyangka telah tinggal?
+    options:
+      ar:
+      - يوما أو بعض يوم
+      - شهرا
+      - سنة
+      - سبعة أيام
+      fr:
+      - Un jour ou une partie d'un jour
+      - Un mois
+      - Un an
+      - Sept jours
+      en:
+      - A day or part of a day
+      - A month
+      - A year
+      - Seven days
+      id:
+      - Sehari atau sebagian hari
+      - Sebulan
+      - Setahun
+      - Tujuh hari
+  - block: 1
+    question:
+      ar: إلى أين رجع بنو إسرائيل من بابل؟
+      fr: Où les fils d'Israël revinrent-ils depuis Babel ?
+      en: Where did the children of Israel return to from Babel?
+      id: Ke manakah Bani Israil kembali dari Babil?
+    options:
+      ar:
+      - إلى الشام
+      - إلى اليمن
+      - إلى الهند
+      - إلى المغرب
+      fr:
+      - Au Shām
+      - Au Yémen
+      - En Inde
+      - Au Maghreb
+      en:
+      - To Sham
+      - To Yemen
+      - To India
+      - To the Maghrib
+      id:
+      - Ke Syam
+      - Ke Yaman
+      - Ke India
+      - Ke Maghrib
+- id: uzayr.02
+  title:
+    ar: من هو عزير
+    fr: Qui est ʿUzayr ?
+    en: Who is 'Uzayr?
+    id: Siapakah 'Uzair?
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 43
+    quran_refs: []
+    text_ar: §وهذه قصة العزير§ قال الحافظ أبو القاسم بن عساكر هو عزير بن جروة ويقال بن سوريق بن عديا بن أيوب بن درزنا بن عرى بن تقى بن أسبوع بن فنحاص بن العازر بن هارون بن عمران * ويقال عزير بن سروخا جاء في بعض الآثار ان قبره بدمشق.
+    text:
+      fr: 'Et voici l''histoire d''al-ʿUzayr
+
+
+        Le mémorisateur Abū l-Qāsim ibn ʿAsākir a dit : c''est ʿUzayr ibn Jarwa, et on dit : ibn Sūrīq ibn ʿAdiyyā ibn Ayyūb ibn Darzanā ibn ʿArī ibn Taqī ibn Asbūʿ ibn Finḥāṣ ibn al-ʿĀzir ibn Hārūn ibn ʿImrān. On dit aussi : ʿUzayr ibn Sarūkhā. Il est venu dans une tradition que sa tombe est à Damas.'
+      en: 'And this is the story of al-''Uzayr
+
+
+        The hafiz Abu l-Qasim ibn ''Asakir said: he is ''Uzayr ibn Jarwa, and it is said: ibn Suriq ibn ''Adiyya ibn Ayyub ibn Darzana ibn ''Ari ibn Taqi ibn Asbu'' ibn Finhas ibn al-''Azir ibn Harun ibn ''Imran. It is also said: ''Uzayr ibn Sarukha. It has come in one of the reports that his grave is in Damascus.'
+      id: 'Dan ini kisah al-''Uzair
+
+
+        Al-Hafizh Abul Qasim bin ''Asakir berkata: ia ''Uzair bin Jarwah, dan dikatakan: bin Suriq bin ''Adiyya bin Ayyub bin Darzana bin ''Ari bin Taqi bin Asbu'' bin Finhash bin al-''Azir bin Harun bin ''Imran. Dikatakan pula: ''Uzair bin Sarukha. Datang dalam sebagian atsar bahwa kuburnya di Damaskus.'
+  - kind: hadith
+    folded: true
+    page: 43
+    quran_refs: []
+    text_ar: ثم ساق من طريق أبى القاسم البغوي عن داود بن عمرو عن حبان بن على عن محمد بن كريب عن أبيه عن ابن عباس مرفوعا لا أدرى العين بيع أم لا ولا أدرى أكان عزير نبيا أم لا ثم رواه من حديث مؤمل بن الحسن عن محمد بن إسحاق السجزى عن عبد الرزاق عن معمر عن ابن أبى ذؤيب عن سعيد المقبري عن أبى هريرة مرفوعا نحوه. ثم روى من طريق إسحاق بن بشر وهو متروك عن جويبر ومقاتل عن الضحاك عن ابن عباس ان عزيرا كان ممن سباه نصر وهو غلام حدث فلما بلغ أربعين سنة أعطاه الله الحكمة قال ولم يكن أحد أحفظ ولا أعلم بالتوراة منه قال وكان يذكر مع الأنبياء حتى محى الله اسمه من ذلك حين سأل ربه عن القدر وهذا ضعيف ومنقطع ومنكر والله أعلم.
+    text:
+      fr: 'Puis il cita, par la voie d''Abū l-Qāsim al-Baghawī, d''après Dāwūd ibn ʿAmr, d''après Ḥibbān ibn ʿAlī, d''après Muḥammad ibn Kurayb, d''après son père, d''après Ibn ʿAbbās, en remontant au Prophète : « Je ne sais al-ʿayn bayʿ [lire : a-luʿina Tubbaʿ, « si Tubbaʿ a été maudit »] ou non, et je ne sais si ʿUzayr était prophète ou non. » Puis il l''a rapporté du hadith de Muʾammal ibn al-Ḥasan, d''après Muḥammad ibn Isḥāq as-Sijzī, d''après ʿAbd ar-Razzāq, d''après Maʿmar, d''après Ibn Abī Dhuʾayb, d''après Saʿīd al-Maqburī, d''après Abū Hurayra, en remontant au Prophète, dans le même sens. Puis il a rapporté, par la voie d''Isḥāq ibn Bishr, qui est délaissé, d''après Juwaybir et Muqātil, d''après aḍ-Ḍaḥḥāk, d''après Ibn ʿAbbās, que ʿUzayr fut de ceux que Naṣr [Bukhtanaṣṣar] captura, alors qu''il était un jeune garçon. Quand il atteignit quarante ans, Allah lui donna la sagesse. Il dit : nul n''avait mieux retenu la Torah ni ne la savait mieux que lui. Il dit : il était mentionné avec les prophètes, jusqu''à ce qu''Allah en effaçât son nom, quand il interrogea son Seigneur sur le destin. C''est faible, à la chaîne interrompue et désavoué. Allah sait mieux.'
+      en: 'Then he cited, by the route of Abu l-Qasim al-Baghawi, from Dawud ibn ''Amr, from Hibban ibn ''Ali, from Muhammad ibn Kurayb, from his father, from Ibn ''Abbas, traced back to the Prophet: "I do not know al-''ayn bay'' [read: a-lu''ina Tubba'', "whether Tubba'' was cursed"] or not, and I do not know whether ''Uzayr was a prophet or not." Then he reported it from the hadith of Mu''ammal ibn al-Hasan, from Muhammad ibn Ishaq as-Sijzi, from ''Abd ar-Razzaq, from Ma''mar, from Ibn Abi Dhu''ayb, from Sa''id al-Maqburi, from Abu Hurayra, traced back to the Prophet, to the same effect. Then he reported, by the route of Ishaq ibn Bishr, who is abandoned, from Juwaybir and Muqatil, from ad-Dahhak, from Ibn ''Abbas, that ''Uzayr was of those whom Nasr [Bukhtanassar] took captive, when he was a young boy. When he reached forty years, Allah gave him wisdom. He said: no one had better memorised the Torah, nor knew it better, than he. He said: he used to be mentioned with the prophets, until Allah effaced his name from that, when he asked his Lord about the decree. This is weak, its chain is broken, and it is disavowed. Allah knows best.'
+      id: 'Kemudian ia membawakan dari jalan Abul Qasim al-Baghawi, dari Dawud bin ''Amr, dari Hibban bin ''Ali, dari Muhammad bin Kuraib, dari ayahnya, dari Ibnu ''Abbas, secara marfu'': "Aku tidak tahu al-''ain bai'' [baca: a-lu''ina Tubba'', "apakah Tubba'' dilaknat"] atau tidak, dan aku tidak tahu apakah ''Uzair seorang nabi atau tidak." Kemudian ia meriwayatkannya dari hadis Mu''ammal bin al-Hasan, dari Muhammad bin Ishaq as-Sijzi, dari ''Abdurrazzaq, dari Ma''mar, dari Ibnu Abi Dzu''aib, dari Sa''id al-Maqburi, dari Abu Hurairah, secara marfu'', semisalnya. Kemudian ia meriwayatkan dari jalan Ishaq bin Bisyr, dan ia matruk, dari Juwaibir dan Muqatil, dari adh-Dhahhak, dari Ibnu ''Abbas, bahwa ''Uzair termasuk orang yang ditawan Nashr [Bukhtanashshar] ketika ia anak muda. Ketika ia mencapai empat puluh tahun, Allah memberinya hikmah. Ia berkata: tidak ada seorang pun yang lebih hafal dan lebih mengetahui Taurat daripadanya. Ia berkata: dan ia dahulu disebut bersama para nabi, hingga Allah menghapus namanya dari itu ketika ia bertanya kepada Tuhannya tentang takdir. Ini lemah, terputus, dan mungkar. Allah lebih mengetahui.'
+  - kind: text
+    folded: false
+    page: 44
+    quran_refs: []
+    text_ar: وقال إسحاق بن بشر عن سعيد عن أبى عروبة عن قتادة عن الحسن عن عبد الله بن سلام ان عزيرا هو العبد الّذي أماته الله مائة عام ثم بعثه.
+    text:
+      fr: 'Isḥāq ibn Bishr a dit, d''après Saʿīd, d''après Abū ʿArūba [lire : Saʿīd ibn Abī ʿArūba], d''après Qatāda, d''après al-Ḥasan, d''après ʿAbd Allah ibn Salām : ʿUzayr est le serviteur qu''Allah fit mourir cent ans, puis ressuscita.'
+      en: 'Ishaq ibn Bishr said, from Sa''id, from Abu ''Aruba [read: Sa''id ibn Abi ''Aruba], from Qatada, from al-Hasan, from ''Abd Allah ibn Salam: ''Uzayr is the servant whom Allah made die a hundred years, then raised.'
+      id: 'Ishaq bin Bisyr berkata, dari Sa''id, dari Abu ''Arubah [baca: Sa''id bin Abi ''Arubah], dari Qatadah, dari al-Hasan, dari ''Abdullah bin Salam: ''Uzair adalah hamba yang Allah matikan seratus tahun kemudian Dia bangkitkan.'
+  - kind: chain
+    folded: true
+    page: 44
+    quran_refs: []
+    text_ar: وقال إسحاق بن بشر انبأنا سعيد بن بشير عن قتادة عن كعب وسعيد بن ابى عروبة عن قتادة عن الحسن ومقاتل وجويبر عن الضحاك عن ابن عباس وعبد الله بن إسماعيل السدي عن أبيه عن مجاهد عن ابن عباس وإدريس عن جده وهب بن منبه قال إسحاق كل هؤلاء حدثوني عن حديث عزير وزاد بعضهم على بعض قالوا باسنادهم
+    text:
+      fr: 'Isḥāq ibn Bishr a dit : Saʿīd ibn Bashīr nous a informés, d''après Qatāda, d''après Kaʿb ; et Saʿīd ibn Abī ʿArūba, d''après Qatāda, d''après al-Ḥasan ; et Muqātil et Juwaybir, d''après aḍ-Ḍaḥḥāk, d''après Ibn ʿAbbās ; et ʿAbd Allah ibn Ismāʿīl as-Suddī, d''après son père, d''après Mujāhid, d''après Ibn ʿAbbās ; et Idrīs, d''après son grand-père Wahb ibn Munabbih. Isḥāq a dit : tous ceux-là m''ont rapporté le récit de ʿUzayr, et les uns ajoutent aux autres. Ils ont dit, avec leurs chaînes :'
+      en: 'Ishaq ibn Bishr said: Sa''id ibn Bashir informed us, from Qatada, from Ka''b; and Sa''id ibn Abi ''Aruba, from Qatada, from al-Hasan; and Muqatil and Juwaybir, from ad-Dahhak, from Ibn ''Abbas; and ''Abd Allah ibn Isma''il as-Suddi, from his father, from Mujahid, from Ibn ''Abbas; and Idris, from his grandfather Wahb ibn Munabbih. Ishaq said: all of these reported to me the account of ''Uzayr, and some of them add to others. They said, with their chains:'
+      id: 'Ishaq bin Bisyr berkata: Sa''id bin Basyir memberitakan kepada kami, dari Qatadah, dari Ka''b; dan Sa''id bin Abi ''Arubah, dari Qatadah, dari al-Hasan; dan Muqatil dan Juwaibir, dari adh-Dhahhak, dari Ibnu ''Abbas; dan ''Abdullah bin Isma''il as-Suddi, dari ayahnya, dari Mujahid, dari Ibnu ''Abbas; dan Idris, dari kakeknya Wahb bin Munabbih. Ishaq berkata: semua mereka ini menceritakan kepadaku tentang kisah ''Uzair, dan sebagian mereka menambah atas sebagian lainnya. Mereka berkata dengan sanad mereka:'
+  quiz:
+  - block: 0
+    question:
+      ar: أين قبر عزير في بعض الآثار؟
+      fr: Où serait la tombe de ʿUzayr, selon une tradition ?
+      en: Where is the grave of 'Uzayr, in one of the reports?
+      id: Di manakah kubur 'Uzair menurut sebagian atsar?
+    options:
+      ar:
+      - بدمشق
+      - بمكة
+      - بمصر
+      - ببابل
+      fr:
+      - À Damas
+      - À La Mecque
+      - En Égypte
+      - À Babel
+      en:
+      - In Damascus
+      - In Mecca
+      - In Egypt
+      - In Babel
+      id:
+      - Di Damaskus
+      - Di Makkah
+      - Di Mesir
+      - Di Babil
+  - block: 0
+    question:
+      ar: إلى أي نبي ينتهي نسب عزير هنا؟
+      fr: À quel prophète remonte ici la lignée de ʿUzayr ?
+      en: To which prophet does the lineage of 'Uzayr go back here?
+      id: Kepada nabi siapakah nasab 'Uzair di sini bersambung?
+    options:
+      ar:
+      - هارون
+      - لوط
+      - يونس
+      - صالح
+      fr:
+      - Hārūn
+      - Lūṭ
+      - Yūnus
+      - Ṣāliḥ
+      en:
+      - Harun
+      - Lut
+      - Yunus
+      - Salih
+      id:
+      - Harun
+      - Luth
+      - Yunus
+      - Shalih
+  - block: 2
+    question:
+      ar: من هو العبد الذي أماته الله مائة عام في قول عبد الله بن سلام؟
+      fr: Selon ʿAbd Allah ibn Salām, qui est le serviteur qu'Allah fit mourir cent ans ?
+      en: According to 'Abd Allah ibn Salam, who is the servant whom Allah made die a hundred years?
+      id: Menurut 'Abdullah bin Salam, siapakah hamba yang Allah matikan seratus tahun?
+    options:
+      ar:
+      - عزير
+      - دانيال
+      - شعيا
+      - بشتاسب
+      fr:
+      - ʿUzayr
+      - Dāniyāl
+      - Shaʿyā
+      - Bishtāsab
+      en:
+      - '''Uzayr'
+      - Daniyal
+      - Sha'ya
+      - Bishtasab
+      id:
+      - '''Uzair'
+      - Daniyal
+      - Syu'ya
+      - Bisytasab
+- id: uzayr.03
+  title:
+    ar: مائة عام
+    fr: Cent ans
+    en: A hundred years
+    id: Seratus tahun
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 44
+    quran_refs:
+    - 2:259
+    text_ar: ان عزيرا كان عبدا صالحا حكيما خرج ذات يوم الى ضيعة له يتعاهدها فلما انصرف أتى الى خربة حين قامت الظهيرة واصابه الحر ودخل الخربة وهو على حماره فنزل عن حماره ومعه سلة فيها تين وسلة فيها عنب فنزل في ظل تلك الخربة واخرج قصعة معه فاعتصر من العنب الّذي كان معه في القصعة ثم أخرج خبزا يابسا معه فألقاه في تلك القصعة في العصير ليبتل ليأكله ثم استلقى على قفاه وأسند رجليه الى الحائط فنظر سقف تلك البيوت ورأى ما فيها وهي قائمة على عروشها وقد باد أهلها ورأى عظاما بالية فقال ﴿أَنّى يُحْيِي هذِهِ اللهُ بَعْدَ مَوْتِها﴾ فلم يشك أن الله يحييها ولكن قالها تعجبا فبعث الله ملك الموت فقبض روحه فأماته الله مائة عام.
+    text:
+      fr: 'ʿUzayr était un serviteur vertueux et sage. Il sortit un jour vers un domaine à lui, pour en prendre soin. Quand il s''en retourna, il arriva à une ruine, au moment où le soleil était au plus haut, et la chaleur l''atteignit. Il entra dans la ruine, sur son âne, et descendit de son âne. Il avait avec lui un panier de figues et un panier de raisins. Il s''installa à l''ombre de cette ruine, sortit une écuelle qu''il avait et y pressa du raisin qu''il avait. Puis il sortit du pain sec qu''il avait et le jeta dans cette écuelle, dans le jus, pour qu''il s''imbibât et qu''il le mangeât. Puis il s''étendit sur le dos et appuya les pieds au mur. Il regarda le toit de ces maisons et vit ce qu''elles contenaient. Elles tenaient sur leurs charpentes, et leurs habitants avaient péri. Il vit des os usés et dit : {comment Allah fera-t-Il revivre celle-ci après sa mort ?} Il ne douta pas qu''Allah la ferait revivre, mais il le dit par étonnement. Allah envoya l''ange de la mort, qui saisit son âme, et Allah le fit mourir cent ans.'
+      en: '''Uzayr was a righteous and wise servant. He went out one day to an estate of his, to tend it. When he turned back, he came to a ruin when the noon heat was at its height, and the heat struck him. He entered the ruin on his donkey and got down from his donkey. He had with him a basket of figs and a basket of grapes. He settled in the shade of that ruin, brought out a bowl he had with him and pressed into the bowl some of the grapes he had. Then he brought out dry bread he had and threw it into that bowl, into the juice, for it to soak so that he might eat it. Then he lay down on his back and leaned his feet against the wall. He looked at the roof of those houses and saw what was in them. They were standing on their frames, and their people had perished. He saw worn bones and said: {how will Allah bring this to life after its death?} He did not doubt that Allah would bring it to life, but he said it in wonder. Allah sent the angel of death, who took his soul, and Allah made him die a hundred years.'
+      id: '''Uzair adalah hamba yang saleh dan bijaksana. Pada suatu hari ia keluar menuju ladang miliknya untuk mengurusnya. Ketika ia pulang, ia mendatangi sebuah reruntuhan ketika matahari tepat di atas, dan panas menimpanya. Ia memasuki reruntuhan itu di atas keledainya, lalu turun dari keledainya. Bersamanya sebuah keranjang berisi buah tin dan sebuah keranjang berisi anggur. Ia singgah di bawah naungan reruntuhan itu, mengeluarkan sebuah mangkuk yang ada bersamanya, dan memeras dari anggur yang ada bersamanya ke dalam mangkuk itu. Kemudian ia mengeluarkan roti kering yang ada bersamanya dan melemparkannya ke mangkuk itu ke dalam perasan anggur, agar basah untuk ia makan. Kemudian ia berbaring telentang dan menyandarkan kedua kakinya ke dinding. Ia melihat atap rumah-rumah itu dan melihat apa yang ada di dalamnya, sedang ia berdiri di atas penopangnya dan penghuninya telah binasa. Ia melihat tulang-tulang yang usang, lalu berkata: {bagaimana Allah menghidupkan ini sesudah matinya?} Ia tidak ragu bahwa Allah akan menghidupkannya, tetapi ia mengatakannya karena takjub. Allah mengutus malaikat maut, lalu ia mencabut ruhnya, dan Allah mematikannya seratus tahun.'
+  - kind: text
+    folded: false
+    page: 44
+    quran_refs:
+    - 2:259
+    text_ar: فلما أتت عليه مائة عام وكانت فيما بين ذلك في بنى إسرائيل أمور واحداث قال فبعث الله الى عزير ملكا فخلق قلبه ليعقل قلبه وعينيه لينظر بهما فيعقل كيف يحيى الله الموتى. ثم ركب خلقه وهو ينظر ثم كسى عظامه اللحم والشعر والجلد ثم نفخ فيه الروح كل ذلك وهو يرى ويعقل فاستوى جالسا فقال له الملك كم لبثت قال لبثت يوما أو بعض يوم وذلك أنه كان لبث صدر النهار عند الظهيرة وبعث في آخر النهار والشمس لم تغب فقال أو بعض يوم ولم يتم لي يوم فقال له الملك بل لبثت مائة عام فانظر الى طعامك وشرابك يعنى الطعام الخبز اليابس وشرابه العصير الّذي كان اعتصره في القصعة فاذاهما على حالهما لم يتغير العصير والخبز يابس فذلك قوله ﴿لَمْ يَتَسَنَّهْ﴾ يعنى لم يتغير وكذلك التين والعنب غض لم يتغير شيء من حالهما
+    text:
+      fr: 'Quand cent ans eurent passé sur lui, et il y eut entre-temps chez les fils d''Israël des affaires et des événements, il dit : Allah envoya à ʿUzayr un ange. Il créa son cœur, pour qu''il comprît, et ses yeux, pour qu''il regardât par eux et comprît comment Allah fait revivre les morts. Puis il assembla son corps, tandis qu''il regardait, puis revêtit ses os de chair, de poil et de peau, puis lui insuffla l''âme, tout cela alors qu''il voyait et comprenait. Il se redressa, assis. L''ange lui dit : combien de temps es-tu resté ? Il dit : je suis resté un jour ou une partie d''un jour. C''est qu''il s''était étendu au début du jour, à midi, et qu''il fut ressuscité à la fin du jour, le soleil n''étant pas couché. Il dit donc : ou une partie d''un jour, et un jour ne s''est pas achevé pour moi. L''ange lui dit : non, tu es resté cent ans. Regarde ta nourriture et ta boisson. Il veut dire la nourriture, le pain sec, et sa boisson, le jus qu''il avait pressé dans l''écuelle. Les voilà dans leur état : le jus n''avait pas changé, et le pain était sec. C''est Sa parole {elles ne se sont pas gâtées}, c''est-à-dire qu''elles n''ont pas changé. De même, les figues et les raisins étaient frais, rien n''avait changé de leur état.'
+      en: 'When a hundred years had passed over him, and in the midst of that there were among the children of Israel affairs and events, he said: Allah sent to ''Uzayr an angel. He created his heart, so that his heart should understand, and his eyes, so that he should look with them and understand how Allah brings the dead to life. Then he put his body together while he was looking, then clothed his bones with flesh, hair and skin, then breathed the spirit into him, all of that while he saw and understood. He sat upright. The angel said to him: how long have you stayed? He said: I have stayed a day or part of a day. That is because he had stayed at the beginning of the day, at noon, and was raised at the end of the day, when the sun had not set. So he said: or part of a day, and a day has not been completed for me. The angel said to him: no, you have stayed a hundred years. Look at your food and your drink. He means the food, the dry bread, and his drink, the juice that he had pressed in the bowl. There they were in their state: the juice had not changed, and the bread was dry. That is His words {they have not gone bad}, meaning they have not changed. Likewise the figs and the grapes were fresh, nothing of their state had changed.'
+      id: 'Ketika berlalu atasnya seratus tahun, dan di antara itu terjadi di tengah Bani Israil perkara-perkara dan peristiwa-peristiwa, ia berkata: Allah mengutus kepada ''Uzair seorang malaikat. Ia menciptakan hatinya agar hatinya memahami, dan kedua matanya agar ia melihat dengan keduanya lalu memahami bagaimana Allah menghidupkan orang-orang mati. Kemudian ia menyusun tubuhnya sedang ia melihat, kemudian membalut tulang-tulangnya dengan daging, rambut, dan kulit, kemudian meniupkan ruh ke dalamnya, semua itu sedang ia melihat dan memahami. Ia pun duduk tegak. Malaikat berkata kepadanya: berapa lama engkau tinggal? Ia berkata: aku tinggal sehari atau sebagian hari. Itu karena ia tinggal di awal siang ketika tengah hari dan dibangkitkan di akhir siang sedang matahari belum terbenam. Maka ia berkata: atau sebagian hari, dan belum genap bagiku sehari. Malaikat berkata kepadanya: bahkan engkau tinggal seratus tahun, maka lihatlah makananmu dan minumanmu. Yang dimaksud makanan adalah roti kering, dan minumannya adalah perasan yang ia peras di mangkuk. Ternyata keduanya dalam keadaannya: perasan itu tidak berubah dan roti itu kering. Itulah firman-Nya {ia belum berubah}, yakni tidak berubah. Demikian pula buah tin dan anggur itu segar, tidak ada sesuatu pun yang berubah dari keadaan keduanya.'
+  - kind: text
+    folded: false
+    page: 44
+    quran_refs:
+    - 2:259
+    text_ar: فكأنه أنكر في قلبه فقال له الملك أنكرت ما قلت لك انظر الى حمارك فنظر الى حماره قد بليت عظامه وصارت نخرة فنادى الملك عظام الحمار فأجابت وأقبلت من كل ناحية حتى ركبه الملك وعزير ينظر اليه ثم ألبسها العروق والعصب ثم كساها اللحم ثم أنبت عليها الجلد والشعر ثم نفخ فيه الملك فقام الحمار رافعا رأسه وأذنيه الى السماء ناهقا يظن القيامة قد قامت فذلك قوله ﴿وَاُنْظُرْ إِلى حِمارِكَ وَلِنَجْعَلَكَ آيَةً لِلنّاسِ وَاُنْظُرْ إِلَى الْعِظامِ كَيْفَ نُنْشِزُها ثُمَّ نَكْسُوها لَحْماً﴾ يعنى وانظر الى عظام حمارك كيف يركب بعضها بعضا في أوصالها حتى إذا صارت عظاما مصورا حمارا بلا لحم ثم انظر كيف نكسوها لحما فلما تبين له قال اعلم أن الله على كل شيء قدير من احياء الموتى وغيره.
+    text:
+      fr: 'C''était comme s''il l''avait nié dans son cœur. L''ange lui dit : tu as nié ce que je t''ai dit ? Regarde ton âne. Il regarda son âne : ses os étaient usés et devenus friables. L''ange appela les os de l''âne. Ils répondirent et vinrent de tous côtés, jusqu''à ce que l''ange l''assemblât, tandis que ʿUzayr regardait. Puis il les revêtit de veines et de nerfs, puis les couvrit de chair, puis y fit pousser la peau et le poil, puis l''ange y souffla. L''âne se leva, dressant la tête et les oreilles vers le ciel, en brayant, pensant que la Résurrection avait eu lieu. C''est Sa parole {Et regarde ton âne. Et pour que Nous fassions de toi un signe pour les gens. Et regarde les os, comment Nous les relevons, puis les revêtons de chair}, c''est-à-dire : regarde les os de ton âne, comment ils s''assemblent les uns aux autres dans leurs articulations, jusqu''à ce que, devenus des os formant un âne sans chair, puis regarde comment Nous les revêtons de chair. Quand cela lui fut clair, il dit : je sais qu''Allah est capable de toute chose, de faire revivre les morts et du reste.'
+      en: 'It was as if he denied it in his heart. The angel said to him: have you denied what I told you? Look at your donkey. He looked at his donkey: its bones were worn and had become crumbling. The angel called the bones of the donkey. They answered and came from every side, until the angel put it together, while ''Uzayr was looking at it. Then he clothed them with veins and sinews, then covered them with flesh, then made skin and hair grow on them, then the angel breathed into it. The donkey rose, lifting its head and its ears to the sky, braying, thinking that the Resurrection had come. That is His words {And look at your donkey. And so that We make you a sign for the people. And look at the bones, how We raise them up, then clothe them with flesh}, meaning: look at the bones of your donkey, how they are put together, one with another, in their joints, until, when they have become bones formed as a donkey without flesh, then look how We clothe them with flesh. When it was clear to him, he said: I know that Allah has power over everything, over giving life to the dead and other than it.'
+      id: 'Seakan-akan ia mengingkari dalam hatinya. Malaikat berkata kepadanya: apakah engkau mengingkari apa yang aku katakan kepadamu? Lihatlah keledaimu. Ia melihat keledainya: tulang-tulangnya telah usang dan menjadi rapuh. Malaikat menyeru tulang-tulang keledai itu. Tulang-tulang itu menjawab dan datang dari segala arah hingga malaikat menyusunnya, sedang ''Uzair melihatnya. Kemudian ia memakaikan padanya urat dan otot, kemudian membalutnya dengan daging, kemudian menumbuhkan di atasnya kulit dan bulu, kemudian malaikat meniup ke dalamnya. Keledai itu berdiri mengangkat kepala dan kedua telinganya ke langit sambil meringkik, menyangka kiamat telah terjadi. Itulah firman-Nya {Dan lihatlah keledaimu. Dan agar Kami jadikan engkau tanda bagi manusia. Dan lihatlah tulang-tulang, bagaimana Kami menegakkannya, kemudian membalutnya dengan daging}, yakni: dan lihatlah tulang-tulang keledaimu, bagaimana sebagiannya disusun dengan sebagian lainnya pada persendiannya, hingga apabila telah menjadi tulang-tulang yang berbentuk keledai tanpa daging, kemudian lihatlah bagaimana Kami membalutnya dengan daging. Ketika jelas baginya, ia berkata: aku mengetahui bahwa Allah Mahakuasa atas segala sesuatu, dari menghidupkan orang-orang mati dan selainnya.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا كان مع عزير في سلتيه؟
+      fr: Qu'avait ʿUzayr dans ses deux paniers ?
+      en: What did 'Uzayr have in his two baskets?
+      id: Apakah yang ada dalam dua keranjang 'Uzair?
+    options:
+      ar:
+      - تين وعنب
+      - تمر ولبن
+      - قمح وعدس
+      - رمان وزيتون
+      fr:
+      - Des figues et du raisin
+      - Des dattes et du lait
+      - Du blé et des lentilles
+      - Des grenades et des olives
+      en:
+      - Figs and grapes
+      - Dates and milk
+      - Wheat and lentils
+      - Pomegranates and olives
+      id:
+      - Tin dan anggur
+      - Kurma dan susu
+      - Gandum dan adas
+      - Delima dan zaitun
+  - block: 1
+    question:
+      ar: كيف وجد عزير طعامه وشرابه؟
+      fr: Comment ʿUzayr trouva-t-il sa nourriture et sa boisson ?
+      en: How did 'Uzayr find his food and drink?
+      id: Bagaimana 'Uzair mendapati makanan dan minumannya?
+    options:
+      ar:
+      - لم يتغيرا
+      - مسروقين
+      - محترقين
+      - متعفنين
+      fr:
+      - Sans aucun changement
+      - Volées
+      - Brûlées
+      - Pourries
+      en:
+      - Unchanged
+      - Stolen
+      - Burned
+      - Rotten
+      id:
+      - Tidak berubah
+      - Dicuri
+      - Terbakar
+      - Membusuk
+  - block: 2
+    question:
+      ar: أي حيوان أحيي أمام عزير؟
+      fr: Quel animal fut ramené à la vie devant ʿUzayr ?
+      en: Which animal was brought to life before 'Uzayr?
+      id: Binatang apakah yang dihidupkan di hadapan 'Uzair?
+    options:
+      ar:
+      - حماره
+      - ناقته
+      - فرسه
+      - كلبه
+      fr:
+      - Son âne
+      - Sa chamelle
+      - Son cheval
+      - Son chien
+      en:
+      - His donkey
+      - His she-camel
+      - His horse
+      - His dog
+      id:
+      - Keledainya
+      - Untanya
+      - Kudanya
+      - Anjingnya
+- id: uzayr.04
+  title:
+    ar: عودة عزير
+    fr: Le retour de ʿUzayr
+    en: The return of 'Uzayr
+    id: Kembalinya 'Uzair
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 44
+    quran_refs: []
+    text_ar: قال فركب حماره حتى أتى محلته فأنكره الناس وأنكر الناس وأنكر منزله فانطلق على وهم منه حتى أتى منزله فإذا هو بعجوز عمياء مقعدة قد أتى عليها مائة وعشرون سنة كانت أمة لهم فخرج عنهم عزير وهي بنت عشرين سنة كانت عرفته وعقلته فلما أصابها الكبر أصابها الزمانة. فقال لها عزير يا هذه أهذا منزل عزير قالت نعم هذا منزل عزير فبكت وقالت ما رأيت أحدا من كذا وكذا سنة يذكر عزيرا وقد نسيه الناس قال فانى انا عزير كان الله أماتني مائة سنة ثم بعثني قالت سبحان الله فان عزيرا قد فقدناه منذ مائة سنة فلم نسمع له بذكر قال فانى أنا عزير قالت فان عزيرا رجل مستجاب الدعوة يدعو للمريض ولصاحب البلاء بالعافية والشفاء فادع الله أن يرد على بصرى حتى أراك فان كنت عزيرا عرفتك.
+    text:
+      fr: 'Il dit : il monta sur son âne, jusqu''à arriver à son quartier. Les gens ne le reconnurent pas, il ne reconnut pas les gens et ne reconnut pas sa demeure. Il alla selon l''idée incertaine qu''il en avait, jusqu''à arriver à sa demeure. Et voilà une vieille femme aveugle et impotente, sur qui cent vingt ans avaient passé. C''était une servante à eux. ʿUzayr les avait quittés quand elle avait vingt ans. Elle l''avait connu et s''en souvenait, et, quand la vieillesse l''atteignit, l''infirmité l''atteignit. ʿUzayr lui dit : ô toi, est-ce la demeure de ʿUzayr ? Elle dit : oui, c''est la demeure de ʿUzayr. Elle pleura et dit : je n''ai vu personne, depuis tant et tant d''années, mentionner ʿUzayr, et les gens l''ont oublié. Il dit : je suis ʿUzayr. Allah m''avait fait mourir cent ans, puis Il m''a ressuscité. Elle dit : gloire à Allah ! ʿUzayr, nous l''avons perdu depuis cent ans et n''avons rien entendu dire de lui. Il dit : je suis ʿUzayr. Elle dit : ʿUzayr est un homme dont la prière est exaucée. Il prie pour le malade et l''éprouvé, pour la santé et la guérison. Prie donc Allah de me rendre la vue, pour que je te voie, et, si tu es ʿUzayr, je te reconnaîtrai.'
+      en: 'He said: he rode his donkey until he came to his quarter. The people did not know him, he did not know the people and he did not know his house. He went by an uncertain notion of his until he came to his house. And there was an old woman, blind and unable to walk, over whom a hundred and twenty years had passed. She was a bondwoman of theirs. ''Uzayr had left them when she was twenty years old. She had known him and remembered him, and when old age struck her, infirmity struck her. ''Uzayr said to her: O you, is this the house of ''Uzayr? She said: yes, this is the house of ''Uzayr. She wept and said: I have seen no one for so many years mention ''Uzayr, and the people have forgotten him. He said: I am ''Uzayr. Allah had made me die a hundred years, then He raised me. She said: glory be to Allah! ''Uzayr, we have missed him for a hundred years and have heard no mention of him. He said: I am ''Uzayr. She said: ''Uzayr is a man whose prayer is answered. He prays for the sick and the afflicted, for well-being and healing. So pray to Allah to give me back my sight so that I may see you, and if you are ''Uzayr, I shall know you.'
+      id: 'Ia berkata: ia menunggangi keledainya hingga mendatangi kampungnya. Orang-orang tidak mengenalinya, ia tidak mengenali orang-orang, dan ia tidak mengenali rumahnya. Ia pergi dengan dugaan darinya hingga mendatangi rumahnya. Ternyata ada seorang perempuan tua yang buta dan lumpuh, telah berlalu atasnya seratus dua puluh tahun. Ia dahulu hamba sahaya mereka. ''Uzair meninggalkan mereka ketika ia berumur dua puluh tahun. Ia mengenalnya dan mengingatnya, dan ketika ketuaan menimpanya, kelumpuhan menimpanya. ''Uzair berkata kepadanya: wahai engkau, apakah ini rumah ''Uzair? Ia berkata: ya, ini rumah ''Uzair. Ia menangis dan berkata: aku tidak melihat seorang pun sejak sekian dan sekian tahun menyebut ''Uzair, dan orang-orang telah melupakannya. Ia berkata: akulah ''Uzair. Allah telah mematikanku seratus tahun kemudian membangkitkanku. Ia berkata: Mahasuci Allah! Sungguh ''Uzair telah hilang dari kami sejak seratus tahun dan kami tidak mendengar sebutan tentangnya. Ia berkata: akulah ''Uzair. Ia berkata: ''Uzair adalah laki-laki yang mustajab doanya. Ia mendoakan orang yang sakit dan orang yang tertimpa bala dengan kesehatan dan kesembuhan. Maka berdoalah kepada Allah agar mengembalikan penglihatanku hingga aku melihatmu, dan jika engkau ''Uzair, aku akan mengenalimu.'
+  - kind: text
+    folded: false
+    page: 45
+    quran_refs: []
+    text_ar: قال فدعا ربه ومسح بيده على عينيها فصحتا وأخذ بيدها وقال قومي باذن الله فأطلق الله رجليها فقامت صحيحة كأنما نشطت من عقال فنظرت فقالت اشهد انك عزير وانطلقت الى محلة بنى إسرائيل وهم في أنديتهم ومجالسهم وابن لعزير شيخ ابن مائة سنة وثماني عشر سنة وبنى بنيه شيوخ في المجلس فنادتهم فقالت هذا عزير قد جاءكم فكذبوها فقالت أنا فلانة مولاتكم دعا لي ربه فرد على بصرى وأطلق رجلي وزعم أن الله أماته مائة سنة ثم بعثه قال فنهض الناس فاقبلوا اليه فنظروا اليه فقال ابنه كان لأبي شامة سوداء بين كتفيه فكشف عن كتفيه فإذا هو عزير فقالت بنو إسرائيل فإنه لم يكن فينا أحد حفظ التوراة فيما حدثنا غير عزير وقد حرق نصر التوراة ولم يبق منها شيء الا ما حفظت الرجال فاكتبها لنا
+    text:
+      fr: 'Il dit : il pria son Seigneur et passa la main sur ses yeux, et ils furent guéris. Il la prit par la main et dit : lève-toi, avec la permission d''Allah. Allah délia ses jambes, et elle se leva en bonne santé, comme libérée d''une entrave. Elle regarda et dit : j''atteste que tu es ʿUzayr. Elle partit vers le quartier des fils d''Israël, qui étaient dans leurs réunions et leurs assemblées. Il y avait un fils de ʿUzayr, un vieillard de cent dix-huit ans, et les fils de ses fils, des vieillards, dans l''assemblée. Elle les appela et dit : voici ʿUzayr qui est venu à vous. Ils la démentirent. Elle dit : je suis une telle, votre servante. Il a prié pour moi son Seigneur, qui m''a rendu la vue et a délié mes jambes, et il affirme qu''Allah l''avait fait mourir cent ans, puis l''a ressuscité. Il dit : les gens se levèrent, vinrent à lui et le regardèrent. Son fils dit : mon père avait un grain de beauté noir entre les épaules. Il découvrit ses épaules, et voilà que c''était ʿUzayr. Les fils d''Israël dirent : il n''y avait parmi nous personne qui eût retenu la Torah, d''après ce qu''on nous a rapporté, sauf ʿUzayr. Naṣr [Bukhtanaṣṣar] a brûlé la Torah, et il n''en est resté que ce que les hommes ont retenu. Écris-la donc pour nous.'
+      en: 'He said: he prayed to his Lord and passed his hand over her eyes, and they were sound. He took her hand and said: rise, by the permission of Allah. Allah loosed her legs, and she rose sound, as if freed from a tether. She looked and said: I bear witness that you are ''Uzayr. She went off to the quarter of the children of Israel, who were in their meetings and their assemblies. There was a son of ''Uzayr, an old man of a hundred and eighteen years, and the sons of his sons, old men, in the assembly. She called them and said: here is ''Uzayr, who has come to you. They gave her the lie. She said: I am so-and-so, your bondwoman. He prayed to his Lord for me, and He gave me back my sight and loosed my legs, and he claims that Allah had made him die a hundred years, then raised him. He said: the people rose, came to him and looked at him. His son said: my father had a black mole between his shoulders. He uncovered his shoulders, and there, it was ''Uzayr. The children of Israel said: there was no one among us who had memorised the Torah, by what was reported to us, except ''Uzayr. Nasr [Bukhtanassar] has burned the Torah, and nothing of it has remained but what the men have memorised. So write it for us.'
+      id: 'Ia berkata: ia berdoa kepada Tuhannya dan mengusapkan tangannya pada kedua matanya, lalu keduanya sembuh. Ia memegang tangannya dan berkata: berdirilah dengan izin Allah. Allah melepaskan kedua kakinya, lalu ia berdiri dalam keadaan sehat, seakan-akan lepas dari tali ikatan. Ia melihat dan berkata: aku bersaksi bahwa engkau ''Uzair. Ia pergi ke kampung Bani Israil sedang mereka di pertemuan-pertemuan dan majelis-majelis mereka. Ada seorang putra ''Uzair, orang tua berumur seratus delapan belas tahun, dan anak-anak dari putra-putranya, orang-orang tua, di majelis itu. Ia menyeru mereka dan berkata: ini ''Uzair telah datang kepada kalian. Mereka mendustakannya. Ia berkata: aku fulanah, hamba sahaya kalian. Ia berdoa bagiku kepada Tuhannya, lalu Dia mengembalikan penglihatanku dan melepaskan kakiku, dan ia menyatakan bahwa Allah mematikannya seratus tahun kemudian membangkitkannya. Ia berkata: orang-orang bangkit, mendatanginya, dan melihatnya. Putranya berkata: ayahku mempunyai tahi lalat hitam di antara kedua bahunya. Ia menyingkap kedua bahunya, dan ternyata ia ''Uzair. Bani Israil berkata: tidak ada di tengah kami seorang pun yang menghafal Taurat, menurut apa yang diceritakan kepada kami, selain ''Uzair. Nashr [Bukhtanashshar] telah membakar Taurat dan tidak tersisa darinya sesuatu pun kecuali apa yang dihafal orang-orang. Maka tuliskanlah ia bagi kami.'
+  - kind: text
+    folded: false
+    page: 45
+    quran_refs:
+    - 2:259
+    text_ar: وكان أبوه سروخا وقد دفن التوراة أيام نصر في موضع لم يعرفه أحد غير عزير فانطلق بهم الى ذلك الموضع فحفره فاستخرج التوراة وكان قد عفن الورق ودرس الكتاب قال وجلس في ظل شجرة وبنو إسرائيل حوله فجدد لهم التوراة ونزل من السماء شهابان حتى دخلا جوفه فتذكر التوراة فجددها لبني إسرائيل. فمن ثم قالت اليهود عزير بن الله للذي كان من أمر الشهابين وتجديده التوراة وقيامه بأمر بنى إسرائيل وكان جدد لهم التوراة بأرض السواد بدير حزقيل. والقرية التي مات فيها يقال لها سايراباذ * قال ابن عباس فكان كما قال الله تعالى ﴿وَلِنَجْعَلَكَ آيَةً لِلنّاسِ﴾ يعنى لبني إسرائيل. وذلك انه كان يجلس مع بنيه وهم شيوخ وهو شاب لانه مات وهو ابن أربعين سنة فبعثه الله شابا كهيئة يوم مات قال ابن عباس بعث بعد نصر وكذلك قال الحسن
+    text:
+      fr: 'Son père était Sarūkhā, et il avait enterré la Torah, aux jours de Naṣr, en un lieu que nul ne connaissait sauf ʿUzayr. Il alla avec eux à ce lieu, le creusa et en retira la Torah. Les feuilles avaient pourri et l''écriture s''était effacée. Il dit : il s''assit à l''ombre d''un arbre, les fils d''Israël autour de lui, et il renouvela pour eux la Torah. Deux flammes descendirent du ciel, jusqu''à entrer en lui. Il se rappela la Torah et la renouvela pour les fils d''Israël. C''est de là que les juifs ont dit : ʿUzayr est le fils d''Allah, à cause de ce qu''il en fut des deux flammes, de son renouvellement de la Torah et de ce qu''il prit en charge l''affaire des fils d''Israël. Il avait renouvelé pour eux la Torah en terre du Sawād, à Dayr Ḥizqīl. La cité où il mourut s''appelle Sāyarābādh. Ibn ʿAbbās a dit : il en fut donc comme a dit Allah le Très-Haut : {Et pour que Nous fassions de toi un signe pour les gens}, c''est-à-dire pour les fils d''Israël. C''est qu''il s''asseyait avec ses fils, qui étaient des vieillards, alors qu''il était un jeune homme, parce qu''il était mort à quarante ans et qu''Allah l''avait ressuscité jeune, tel qu''il était le jour de sa mort. Ibn ʿAbbās a dit : il fut ressuscité après Naṣr. Al-Ḥasan a dit de même.'
+      en: 'His father was Sarukha, and he had buried the Torah in the days of Nasr in a place that no one knew except ''Uzayr. He went with them to that place, dug it and took out the Torah. The leaves had rotted and the writing had worn away. He said: he sat in the shade of a tree, with the children of Israel around him, and renewed the Torah for them. Two flames came down from the sky until they entered his inside. He remembered the Torah and renewed it for the children of Israel. It is from there that the Jews said: ''Uzayr is the son of Allah, because of what happened with the two flames, his renewing the Torah and his taking charge of the affair of the children of Israel. He had renewed the Torah for them in the land of the Sawad, at Dayr Hizqil. The town in which he died is called Sayarabadh. Ibn ''Abbas said: so it was as Allah the Exalted said: {And so that We make you a sign for the people}, meaning for the children of Israel. That is because he used to sit with his sons, who were old men, while he was a young man, because he had died at forty years and Allah raised him young, as he was on the day he died. Ibn ''Abbas said: he was raised after Nasr. So also said al-Hasan.'
+      id: 'Ayahnya adalah Sarukha, dan ia telah menguburkan Taurat pada hari-hari Nashr di suatu tempat yang tidak diketahui seorang pun selain ''Uzair. Ia pergi bersama mereka ke tempat itu, menggalinya, dan mengeluarkan Taurat. Lembaran-lembarannya telah lapuk dan tulisannya telah pudar. Ia berkata: ia duduk di bawah naungan pohon sedang Bani Israil di sekelilingnya, lalu ia memperbarui Taurat bagi mereka. Dua nyala api turun dari langit hingga masuk ke dalam tubuhnya. Ia pun ingat Taurat dan memperbaruinya bagi Bani Israil. Dari situlah orang-orang Yahudi berkata: ''Uzair putra Allah, karena apa yang terjadi dari perkara dua nyala api itu, pembaruannya atas Taurat, dan pengurusannya atas urusan Bani Israil. Ia memperbarui Taurat bagi mereka di negeri as-Sawad, di Dair Hizqil. Negeri tempat ia wafat disebut Sayarabadz. Ibnu ''Abbas berkata: maka terjadilah sebagaimana Allah Ta''ala berfirman: {Dan agar Kami jadikan engkau tanda bagi manusia}, yakni bagi Bani Israil. Itu karena ia duduk bersama putra-putranya yang telah tua sedang ia muda, karena ia wafat ketika berumur empat puluh tahun lalu Allah membangkitkannya dalam keadaan muda seperti keadaannya pada hari ia wafat. Ibnu ''Abbas berkata: ia dibangkitkan sesudah Nashr. Demikian pula al-Hasan berkata.'
+  - kind: variant
+    folded: true
+    page: 45
+    quran_refs: []
+    text_ar: وقد أنشد ابو حاتم السجستاني في معنى ما قاله ابن عباس. واسود رأس شاب من قبله ابنه / ومن قبله ابن ابنه فهو أكبر يرى ابنه شيخا يدب على عصا / ولحيته سوداء والرأس أشقر وما لابنه حيل ولا فضل قوة / يقوم كما يمشى الصبى فيعثر يعد ابنه في الناس تسعين حجة / وعشرين لا يجرى ولا يتبختر وعمر أبيه أربعون أمرّها / ولان ابنه تسعون في الناس عبر فما هو في المعقول ان كنت داريا / وان كنت لا تدري فبالجهل تعذر
+    text:
+      fr: 'Abū Ḥātim as-Sijistānī a récité, dans le sens de ce qu''a dit Ibn ʿAbbās :
+
+
+        Une tête noire, dont le fils a blanchi avant elle, / et avant lui le fils de son fils, alors qu''il est le plus âgé.
+
+
+        Il voit son fils vieillard se traîner sur un bâton, / et sa propre barbe est noire et sa tête rousse.
+
+
+        Son fils n''a ni vigueur ni surplus de force ; / il se lève comme marche l''enfant, et trébuche.
+
+
+        On compte à son fils parmi les gens quatre-vingt-dix ans / et vingt ; il ne court ni ne se pavane.
+
+
+        L''âge de son père est quarante, qu''il a passés, / et le fils de son fils en a vécu quatre-vingt-dix parmi les gens.
+
+
+        Cela n''est pas concevable, si tu as du savoir, / et si tu ne sais pas, ton ignorance t''excuse.'
+      en: 'Abu Hatim as-Sijistani recited, in the sense of what Ibn ''Abbas said:
+
+
+        A black head, whose son has turned grey before it, / and before him the son of his son, though he is the eldest.
+
+
+        He sees his son an old man creeping on a stick, / while his own beard is black and his head reddish.
+
+
+        His son has no might nor surplus of strength; / he rises as a child walks, and stumbles.
+
+
+        His son is counted among the people ninety years / and twenty; he neither runs nor struts.
+
+
+        The age of his father is forty, which he has passed, / and the son of his son has lived ninety among the people.
+
+
+        It is not conceivable, if you have knowledge, / and if you do not know, your ignorance excuses you.'
+      id: 'Abu Hatim as-Sijistani bersyair tentang makna apa yang dikatakan Ibnu ''Abbas:
+
+
+        Kepala yang hitam, putranya telah beruban sebelumnya, / dan sebelum itu putra dari putranya, padahal ia yang lebih tua.
+
+
+        Ia melihat putranya tua merangkak di atas tongkat, / sedang janggutnya sendiri hitam dan kepalanya pirang kemerahan.
+
+
+        Putranya tidak mempunyai daya dan tidak pula kelebihan kekuatan, / ia berdiri seperti anak kecil berjalan, lalu tersandung.
+
+
+        Putranya dihitung di antara manusia sembilan puluh tahun / dan dua puluh; ia tidak berlari dan tidak berjalan gagah.
+
+
+        Umur ayahnya empat puluh yang telah ia lalui, / dan putra dari putranya telah hidup sembilan puluh di antara manusia.
+
+
+        Itu tidak masuk akal jika engkau mengetahui, / dan jika engkau tidak tahu, maka karena kebodohan engkau dimaafkan.'
+  quiz:
+  - block: 1
+    question:
+      ar: ماذا رد الله إلى العجوز بدعاء عزير؟
+      fr: Que rendit Allah à la vieille femme, par la prière de ʿUzayr ?
+      en: What did Allah give back to the old woman, by the prayer of 'Uzayr?
+      id: Apakah yang Allah kembalikan kepada perempuan tua itu dengan doa 'Uzair?
+    options:
+      ar:
+      - بصرها ومشيها
+      - شبابها
+      - مالها
+      - سمعها
+      fr:
+      - La vue et la marche
+      - Sa jeunesse
+      - Ses biens
+      - L'ouïe
+      en:
+      - Her sight and her walking
+      - Her youth
+      - Her wealth
+      - Her hearing
+      id:
+      - Penglihatan dan kemampuannya berjalan
+      - Masa mudanya
+      - Hartanya
+      - Pendengarannya
+  - block: 1
+    question:
+      ar: كيف عرف الابن أباه؟
+      fr: À quoi le fils reconnut-il son père ?
+      en: By what did the son know his father?
+      id: Dengan apakah sang putra mengenali ayahnya?
+    options:
+      ar:
+      - بشامة سوداء بين كتفيه
+      - بخاتمه
+      - بصوته
+      - بثوبه
+      fr:
+      - À un grain de beauté noir entre les épaules
+      - À sa bague
+      - À sa voix
+      - À son vêtement
+      en:
+      - By a black mole between his shoulders
+      - By his ring
+      - By his voice
+      - By his garment
+      id:
+      - Dengan tahi lalat hitam di antara kedua bahunya
+      - Dengan cincinnya
+      - Dengan suaranya
+      - Dengan pakaiannya
+  - block: 2
+    question:
+      ar: ابن كم سنة كان عزير يوم مات في هذا الخبر؟
+      fr: Quel âge avait ʿUzayr le jour où il mourut, dans ce récit ?
+      en: How old was 'Uzayr on the day he died, in this account?
+      id: Berapa umur 'Uzair pada hari ia wafat dalam kisah ini?
+    options:
+      ar:
+      - أربعين سنة
+      - عشر سنين
+      - تسعين سنة
+      - مائة وعشرين سنة
+      fr:
+      - Quarante ans
+      - Dix ans
+      - Quatre-vingt-dix ans
+      - Cent vingt ans
+      en:
+      - Forty years
+      - Ten years
+      - Ninety years
+      - A hundred and twenty years
+      id:
+      - Empat puluh tahun
+      - Sepuluh tahun
+      - Sembilan puluh tahun
+      - Seratus dua puluh tahun
+- id: uzayr.05
+  title:
+    ar: عزير والتوراة
+    fr: ʿUzayr et la Torah
+    en: '''Uzayr and the Torah'
+    id: '''Uzair dan Taurat'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 46
+    quran_refs: []
+    text_ar: §فصل§ المشهور ان عزيرا نبي من أنبياء بنى إسرائيل وانه كان فيما بين داود وسليمان وبين زكريا ويحيى وانه لما لم يبق في بنى إسرائيل من يحفظ التوراة ألهمه الله حفظها فسردها على بنى إسرائيل كما قال وهب بن منبه أمر الله ملكا فنزل بمغرفة من نور فقذفها في عزير فنسخ التوراة حرفا بحرف حتى فرغ منها.
+    text:
+      fr: 'Section
+
+
+        Ce qui est répandu, c''est que ʿUzayr est un prophète d''entre les prophètes des fils d''Israël, qu''il fut entre Dāwūd et Sulaymān, d''une part, et Zakariyyā et Yaḥyā, d''autre part, et que, quand il ne resta plus chez les fils d''Israël personne qui eût retenu la Torah, Allah lui inspira de la retenir, et il la récita d''un trait aux fils d''Israël. Comme l''a dit Wahb ibn Munabbih : Allah donna un ordre à un ange, qui descendit avec une louche de lumière et la versa en ʿUzayr, et celui-ci copia la Torah lettre par lettre, jusqu''à l''achever.'
+      en: 'Section
+
+
+        What is well known is that ''Uzayr is one of the prophets of the children of Israel, that he was between Dawud and Sulayman and Zakariyya and Yahya, and that when there remained among the children of Israel no one who had memorised the Torah, Allah inspired him to memorise it, and he recited it straight through to the children of Israel. As Wahb ibn Munabbih said: Allah commanded an angel, who came down with a ladle of light and cast it into ''Uzayr, and he copied the Torah letter by letter until he had finished it.'
+      id: 'Pasal
+
+
+        Yang masyhur, ''Uzair adalah seorang nabi dari nabi-nabi Bani Israil, bahwa ia berada di antara Dawud dan Sulaiman dan antara Zakariyya dan Yahya, dan bahwa ketika tidak tersisa di tengah Bani Israil orang yang menghafal Taurat, Allah mengilhamkan kepadanya hafalannya, lalu ia membacakannya dengan lancar kepada Bani Israil. Sebagaimana Wahb bin Munabbih berkata: Allah memerintahkan seorang malaikat, lalu ia turun dengan gayung dari cahaya dan melemparkannya ke dalam diri ''Uzair, lalu ia menyalin Taurat huruf demi huruf hingga selesai darinya.'
+  - kind: text
+    folded: false
+    page: 46
+    quran_refs:
+    - '9:30'
+    text_ar: وروى ابن عساكر عن ابن عباس انه سال عبد الله بن سلام عن قول الله تعالى ﴿وَقالَتِ الْيَهُودُ عُزَيْرٌ اِبْنُ اللهِ﴾ لم قالوا ذلك فذكر له ابن سلام ما كان من كتبه لبني إسرائيل التوراة من حفظه وقول بنى إسرائيل لم يستطع موسى أن يأتينا بالتوراة الا في كتاب وان عزيرا قد جاءنا بها من غير كتاب فرماه طوائف منهم وقالوا عزير ابن الله.
+    text:
+      fr: 'Ibn ʿAsākir a rapporté d''Ibn ʿAbbās qu''il interrogea ʿAbd Allah ibn Salām sur la parole d''Allah le Très-Haut {Les juifs ont dit : ʿUzayr est le fils d''Allah} : pourquoi ont-ils dit cela ? Ibn Salām lui dit ce qu''il en fut : il écrivit de mémoire la Torah pour les fils d''Israël, et les fils d''Israël dirent : Mūsā n''a pu nous apporter la Torah que dans un livre, et ʿUzayr nous l''a apportée sans livre. Des groupes d''entre eux le visèrent et dirent : ʿUzayr est le fils d''Allah.'
+      en: 'Ibn ''Asakir reported from Ibn ''Abbas that he asked ''Abd Allah ibn Salam about the words of Allah the Exalted {The Jews said: ''Uzayr is the son of Allah}: why did they say that? Ibn Salam told him what had come of his writing the Torah for the children of Israel from memory, and the saying of the children of Israel: Musa could not bring us the Torah except in a book, and ''Uzayr has brought it to us without a book. Groups of them aimed at him and said: ''Uzayr is the son of Allah.'
+      id: 'Ibnu ''Asakir meriwayatkan dari Ibnu ''Abbas bahwa ia bertanya kepada ''Abdullah bin Salam tentang firman Allah Ta''ala {Orang-orang Yahudi berkata: ''Uzair putra Allah}: mengapa mereka mengatakan itu? Ibnu Salam menyebutkan kepadanya apa yang terjadi dari penulisannya akan Taurat bagi Bani Israil dari hafalannya, dan ucapan Bani Israil: Musa tidak mampu membawakan kepada kami Taurat kecuali dalam kitab, sedang ''Uzair telah membawakannya kepada kami tanpa kitab. Segolongan-segolongan dari mereka menujukan itu kepadanya dan berkata: ''Uzair putra Allah.'
+  - kind: discussion
+    folded: true
+    page: 46
+    quran_refs: []
+    text_ar: ولهذا يقول كثير من العلماء ان تواتر التوراة انقطع في زمن العزير. وهذا متجه جدا إذا كان العزير غير نبي كما قاله عطاء بن أبى رباح والحسن البصري وفيما رواه إسحاق ابن بشر عن مقاتل بن سليمان عن عطاء وعن عثمان بن عطاء الخراساني عن أبيه ومقاتل عن عطاء بن ابى رباح قال كان في الفترة تسعة أشياء نصر وجنة صنعاء وجنة سبا وأصحاب الأخدود وامر حاصورا (هكذا في النسخة الحلبية. وفي النسخة المصرية (وأمر جاصور)) وأصحاب الكهف وأصحاب الفيل ومدينة انطاكية وامر تبع. وقال إسحاق بن بشر انبأنا سعيد عن قتادة عن الحسن قال كان امر عزير وبخت نصّر في الفترة.
+    text:
+      fr: 'C''est pourquoi beaucoup de savants disent que le tawātur de la Torah fut interrompu au temps d''al-ʿUzayr. C''est très plausible si al-ʿUzayr n''était pas prophète, comme l''ont dit ʿAṭāʾ ibn Abī Rabāḥ et al-Ḥasan al-Baṣrī, et dans ce qu''a rapporté Isḥāq ibn Bishr, d''après Muqātil ibn Sulaymān, d''après ʿAṭāʾ, et d''après ʿUthmān ibn ʿAṭāʾ al-Khurāsānī, d''après son père, et Muqātil, d''après ʿAṭāʾ ibn Abī Rabāḥ, qui a dit : il y eut dans l''intervalle neuf choses : Naṣr [Bukhtanaṣṣar], le jardin de Ṣanʿāʾ, le jardin de Sabaʾ, les gens du Fossé, l''affaire de Ḥāṣūrā (Ainsi dans l''exemplaire d''Alep. Dans l''exemplaire égyptien : (et l''affaire de Jāṣūr)), les gens de la Caverne, les gens de l''Éléphant, la ville d''Antioche et l''affaire de Tubbaʿ. Isḥāq ibn Bishr a dit : Saʿīd nous a informés, d''après Qatāda, d''après al-Ḥasan, qui a dit : l''affaire de ʿUzayr et de Bukhtanaṣṣar fut dans l''intervalle.'
+      en: 'This is why many scholars say that the tawatur of the Torah was broken in the time of al-''Uzayr. This is very plausible if al-''Uzayr was not a prophet, as ''Ata'' ibn Abi Rabah and al-Hasan al-Basri said, and in what Ishaq ibn Bishr reported, from Muqatil ibn Sulayman, from ''Ata'', and from ''Uthman ibn ''Ata'' al-Khurasani, from his father, and Muqatil, from ''Ata'' ibn Abi Rabah, who said: there were in the interval nine things: Nasr [Bukhtanassar], the garden of San''a'', the garden of Saba'', the people of the Trench, the affair of Hasura (So in the Aleppo copy. In the Egyptian copy: (and the affair of Jasur)), the people of the Cave, the people of the Elephant, the city of Antioch and the affair of Tubba''. Ishaq ibn Bishr said: Sa''id informed us, from Qatada, from al-Hasan, who said: the affair of ''Uzayr and Bukhtanassar was in the interval.'
+      id: 'Karena itu banyak ulama mengatakan bahwa tawatur Taurat terputus pada zaman al-''Uzair. Ini sangat masuk akal jika al-''Uzair bukan nabi, sebagaimana dikatakan ''Atha'' bin Abi Rabah dan al-Hasan al-Bashri, dan dalam apa yang diriwayatkan Ishaq bin Bisyr, dari Muqatil bin Sulaiman, dari ''Atha'', dan dari ''Utsman bin ''Atha'' al-Khurasani, dari ayahnya, dan Muqatil, dari ''Atha'' bin Abi Rabah, ia berkata: pada masa fatrah ada sembilan perkara: Nashr [Bukhtanashshar], kebun Shan''a'', kebun Saba'', orang-orang yang membuat parit, perkara Hashura (Demikian dalam naskah Halab. Dalam naskah Mesir: (dan perkara Jashur)), penghuni gua, tentara gajah, kota Antiokhia, dan perkara Tubba''. Ishaq bin Bisyr berkata: Sa''id memberitakan kepada kami, dari Qatadah, dari al-Hasan, ia berkata: perkara ''Uzair dan Bukhtanashshar terjadi pada masa fatrah.'
+  - kind: hadith
+    folded: true
+    page: 46
+    quran_refs: []
+    text_ar: وقد ثبت في الصحيح ان رسول الله ﷺ قال ان أولى الناس بابن مريم لأنا إنه ليس بيني وبينه نبي. وقال وهب ابن منبه كان فيما بين سليمان وعيسى عليهما السلام.
+    text:
+      fr: 'Il est établi dans le Recueil authentique que le Messager d''Allah, qu''Allah prie sur lui et le salue, a dit : « Celui des gens qui est le plus proche du fils de Maryam, c''est moi : il n''y a pas de prophète entre moi et lui. » Wahb ibn Munabbih a dit : il fut entre Sulaymān et ʿĪsā, sur eux deux la paix.'
+      en: 'It is established in the Sahih that the Messenger of Allah, may Allah bless him and grant him peace, said: "The nearest of people to the son of Maryam is I: there is no prophet between me and him." Wahb ibn Munabbih said: he was between Sulayman and ''Isa, upon them both be peace.'
+      id: 'Telah tetap dalam kitab Shahih bahwa Rasulullah shallallahu ''alaihi wa sallam bersabda: "Sesungguhnya orang yang paling dekat dengan putra Maryam adalah aku: tidak ada nabi antara aku dan dia." Wahb bin Munabbih berkata: ia berada di antara Sulaiman dan ''Isa ''alaihimassalam.'
+  - kind: variant
+    folded: true
+    page: 46
+    quran_refs: []
+    text_ar: وقد روى ابن عساكر عن أنس بن مالك وعطاء بن السائب أن عزيرا كان في زمن موسى بن عمران وانه استاذن عليه فلم يأذن له يعنى لما كان من سؤاله عن القدر وانه انصرف وهو يقول مائة موتة أهون من ذل ساعة وفي معنى قول عزير مائة موتة أهون من ذل ساعة قول بعض الشعراء قد يصبر الحر على السيف / ويأنف الصبر على الحيف ويؤثر الموت على حالة / يعجز فيها عن قرى الضيف
+    text:
+      fr: 'Ibn ʿAsākir a rapporté d''Anas ibn Mālik et de ʿAṭāʾ ibn as-Sāʾib que ʿUzayr vécut au temps de Mūsā ibn ʿImrān, qu''il lui demanda la permission d''entrer et qu''il ne la lui donna pas, c''est-à-dire à cause de sa question sur le destin, et qu''il s''en alla en disant : cent morts sont plus légères que l''humiliation d''une heure. Dans le sens de la parole de ʿUzayr « cent morts sont plus légères que l''humiliation d''une heure », il y a la parole d''un poète :
+
+
+        L''homme libre endure parfois le sabre, / et dédaigne d''endurer l''injustice.
+
+
+        Il préfère la mort à un état / où il est incapable d''accueillir l''hôte.'
+      en: 'Ibn ''Asakir reported from Anas ibn Malik and ''Ata'' ibn as-Sa''ib that ''Uzayr was in the time of Musa ibn ''Imran, that he asked his leave to enter and he did not give him leave, meaning because of his asking about the decree, and that he went away saying: a hundred deaths are lighter than the abasement of an hour. In the sense of the saying of ''Uzayr "a hundred deaths are lighter than the abasement of an hour" is the saying of one of the poets:
+
+
+        The free man may endure the sword, / and scorn to endure injustice.
+
+
+        He prefers death to a state / in which he is unable to entertain the guest.'
+      id: 'Ibnu ''Asakir meriwayatkan dari Anas bin Malik dan ''Atha'' bin as-Sa''ib bahwa ''Uzair berada pada zaman Musa bin ''Imran, bahwa ia meminta izin kepadanya lalu ia tidak mengizinkannya, yakni karena pertanyaannya tentang takdir, dan bahwa ia berpaling sambil berkata: seratus kematian lebih ringan daripada kehinaan sesaat. Semakna dengan ucapan ''Uzair "seratus kematian lebih ringan daripada kehinaan sesaat" adalah ucapan sebagian penyair:
+
+
+        Orang merdeka kadang bersabar atas pedang, / dan enggan bersabar atas kezaliman.
+
+
+        Ia mengutamakan kematian atas keadaan / yang di dalamnya ia tidak mampu menjamu tamu.'
+  - kind: discussion
+    folded: true
+    page: 46
+    quran_refs: []
+    text_ar: فاما ما روى ابن عساكر وغيره عن ابن عباس ونوف البكالي وسفيان الثوري وغيرهم من أنه سأل عن القدر فمحى اسمه من ذكر الأنبياء فهو منكر وفي صحته نظر وكأنه مأخوذ عن الإسرائيليات وقد روى عبد الرزاق وقتيبة بن سعيد عن جعفر بن سليمان عن أبى عمران الجونى عن نوف البكالي قال قال عزير فيما يناجي ربه (يا رب تخلق خلقا فتضل من تشاء وتهدى من تشاء) فقيل له أعرض عن هذا فعاد فقيل له لتعرض عن هذا أو لامحون اسمك من الأنبياء إني لا أسأل عما افعل وهم يسألون وهذا لا يقتضي وقوع ما توعد عليه لو عاد فما محيا اسمه والله أعلم.
+    text:
+      fr: 'Quant à ce qu''ont rapporté Ibn ʿAsākir et d''autres, d''après Ibn ʿAbbās, Nawf al-Bikālī, Sufyān ath-Thawrī et d''autres, qu''il interrogea sur le destin et que son nom fut effacé de la mention des prophètes, c''est désavoué, et son authenticité est discutable. C''est comme si cela était pris des israiliyyat. ʿAbd ar-Razzāq et Qutayba ibn Saʿīd ont rapporté, d''après Jaʿfar ibn Sulaymān, d''après Abū ʿImrān al-Jawnī, d''après Nawf al-Bikālī, qui a dit : ʿUzayr dit, en s''entretenant avec son Seigneur : « Ô Seigneur, Tu crées des créatures, puis Tu égares qui Tu veux et Tu guides qui Tu veux. » On lui dit : détourne-toi de cela. Il recommença, et on lui dit : tu te détourneras de cela, ou J''effacerai ton nom d''entre les prophètes. On ne M''interroge pas sur ce que Je fais, et eux sont interrogés. Cela n''implique pas que soit arrivé ce dont il fut menacé s''il recommençait : son nom ne fut donc pas muḥayyā [lire : muḥiya, « effacé »]. Allah sait mieux.'
+      en: 'As for what Ibn ''Asakir and others reported from Ibn ''Abbas, Nawf al-Bikali, Sufyan ath-Thawri and others, that he asked about the decree and that his name was effaced from the mention of the prophets, it is disavowed, and its authenticity is open to question. It is as if it were taken from the israiliyyat. ''Abd ar-Razzaq and Qutayba ibn Sa''id reported, from Ja''far ibn Sulayman, from Abu ''Imran al-Jawni, from Nawf al-Bikali, who said: ''Uzayr said, in his intimate talk with his Lord: "O Lord, You create a creation, then You lead astray whom You will and guide whom You will." It was said to him: turn away from this. He repeated it, and it was said to him: you shall turn away from this, or I shall efface your name from the prophets. I am not asked about what I do, and they are asked. This does not imply that what he was threatened with if he repeated it came to pass: his name was thus not muhayya [read: muhiya, "effaced"]. Allah knows best.'
+      id: 'Adapun apa yang diriwayatkan Ibnu ''Asakir dan lainnya dari Ibnu ''Abbas, Nauf al-Bikali, Sufyan ats-Tsauri, dan selain mereka, bahwa ia bertanya tentang takdir lalu namanya dihapus dari sebutan para nabi, maka itu mungkar, dan kesahihannya perlu ditinjau. Seakan-akan itu diambil dari israiliyyat. ''Abdurrazzaq dan Qutaibah bin Sa''id meriwayatkan dari Ja''far bin Sulaiman, dari Abu ''Imran al-Jauni, dari Nauf al-Bikali, ia berkata: ''Uzair berkata dalam munajatnya kepada Tuhannya: "Ya Tuhanku, Engkau menciptakan makhluk lalu Engkau sesatkan siapa yang Engkau kehendaki dan Engkau beri petunjuk siapa yang Engkau kehendaki." Dikatakan kepadanya: berpalinglah dari ini. Ia mengulangi, lalu dikatakan kepadanya: sungguh engkau berpaling dari ini atau sungguh Aku hapus namamu dari para nabi. Sesungguhnya Aku tidak ditanya tentang apa yang Aku perbuat, dan merekalah yang ditanya. Ini tidak mengharuskan terjadinya apa yang diancamkan kepadanya seandainya ia mengulangi: maka namanya tidak muhayya [baca: muhiya, "dihapus"]. Allah lebih mengetahui.'
+  - kind: hadith
+    folded: true
+    page: 46
+    quran_refs: []
+    text_ar: وقد روى الجماعة سوى الترمذي من حديث يونس بن يزيد عن الزهري عن سعيد وابى سلمة عن أبى هريرة وكذلك رواه شعيب عن أبى الزناد عن الأعرج عن ابى هريرة قال قال رسول الله ﷺ نزل نبي من الأنبياء تحت شجرة فلدغته نملة فامر بجهازه فاخرج من تحتها ثم أمر بها فأحرقت بالنار فأوحى الله اليه مهلا نملة واحدة. فروى إسحاق بن بشر عن ابن جريج عن عبد الوهاب بن مجاهد عن أبيه أنه عزير. وكذا روى عن ابن عباس والحسن البصري انه عزير فالله اعلم.
+    text:
+      fr: 'La Jamāʿa, sauf at-Tirmidhī, a rapporté du hadith de Yūnus ibn Yazīd, d''après az-Zuhrī, d''après Saʿīd et Abū Salama, d''après Abū Hurayra, et de même Shuʿayb l''a rapporté, d''après Abū z-Zinād, d''après al-Aʿraj, d''après Abū Hurayra, qui a dit : le Messager d''Allah, qu''Allah prie sur lui et le salue, a dit : « Un prophète d''entre les prophètes s''installa sous un arbre, et une fourmi le piqua. Il donna un ordre pour ses bagages, qui furent sortis de dessous l''arbre, puis il donna un ordre à son sujet, et elle fut brûlée par le feu. Allah lui révéla : mahlan [lire : fa-hallā, « pourquoi pas »] une seule fourmi ? » Isḥāq ibn Bishr a rapporté, d''après Ibn Jurayj, d''après ʿAbd al-Wahhāb ibn Mujāhid, d''après son père, que c''est ʿUzayr. On a rapporté de même d''Ibn ʿAbbās et d''al-Ḥasan al-Baṣrī que c''est ʿUzayr. Allah sait mieux.'
+      en: 'The Jama''a except at-Tirmidhi reported, from the hadith of Yunus ibn Yazid, from az-Zuhri, from Sa''id and Abu Salama, from Abu Hurayra, and so Shu''ayb reported it, from Abu z-Zinad, from al-A''raj, from Abu Hurayra, who said: the Messenger of Allah, may Allah bless him and grant him peace, said: "One of the prophets settled under a tree, and an ant stung him. He gave a command for his baggage, and it was taken out from under it, then he gave a command concerning it, and it was burned with fire. Allah revealed to him: mahlan [read: fa-halla, ''why not''] a single ant?" Ishaq ibn Bishr reported, from Ibn Jurayj, from ''Abd al-Wahhab ibn Mujahid, from his father, that he is ''Uzayr. It has likewise been reported from Ibn ''Abbas and al-Hasan al-Basri that he is ''Uzayr. Allah knows best.'
+      id: 'Al-Jama''ah selain at-Tirmidzi meriwayatkan dari hadis Yunus bin Yazid, dari az-Zuhri, dari Sa''id dan Abu Salamah, dari Abu Hurairah, dan demikian pula Syu''aib meriwayatkannya, dari Abuz Zinad, dari al-A''raj, dari Abu Hurairah, ia berkata: Rasulullah shallallahu ''alaihi wa sallam bersabda: "Seorang nabi dari para nabi singgah di bawah sebuah pohon, lalu seekor semut menyengatnya. Ia memerintahkan agar barang-barangnya dikeluarkan dari bawahnya, kemudian ia memerintahkan tentangnya, lalu semut itu dibakar dengan api. Allah mewahyukan kepadanya: mahlan [baca: fa-halla, ''mengapa tidak''] seekor semut saja?" Ishaq bin Bisyr meriwayatkan dari Ibnu Juraij, dari ''Abdul Wahhab bin Mujahid, dari ayahnya, bahwa ia ''Uzair. Demikian pula diriwayatkan dari Ibnu ''Abbas dan al-Hasan al-Bashri bahwa ia ''Uzair. Allah lebih mengetahui.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا ألهم الله عزيرا أن يحفظ؟
+      fr: Qu'est-ce qu'Allah inspira à ʿUzayr de retenir ?
+      en: What did Allah inspire 'Uzayr to memorise?
+      id: Apakah yang Allah ilhamkan kepada 'Uzair untuk dihafal?
+    options:
+      ar:
+      - التوراة
+      - الإنجيل
+      - الزبور
+      - صحف إبراهيم
+      fr:
+      - La Torah
+      - L'Évangile
+      - Le Zabūr
+      - Les feuillets d'Ibrāhīm
+      en:
+      - The Torah
+      - The Gospel
+      - The Zabur
+      - The scrolls of Ibrahim
+      id:
+      - Taurat
+      - Injil
+      - Zabur
+      - Lembaran-lembaran Ibrahim
+  - block: 0
+    question:
+      ar: بين من كان عزير في المشهور؟
+      fr: Entre qui ʿUzayr vécut-il, selon ce qui est répandu ?
+      en: Between whom did 'Uzayr live, by what is well known?
+      id: Di antara siapakah 'Uzair hidup menurut yang masyhur?
+    options:
+      ar:
+      - بين سليمان وزكريا
+      - بين آدم ونوح
+      - بين هود وصالح
+      - بين إبراهيم ويوسف
+      fr:
+      - Entre Sulaymān et Zakariyyā
+      - Entre Ādam et Nūḥ
+      - Entre Hūd et Ṣāliḥ
+      - Entre Ibrāhīm et Yūsuf
+      en:
+      - Between Sulayman and Zakariyya
+      - Between Adam and Nuh
+      - Between Hud and Salih
+      - Between Ibrahim and Yusuf
+      id:
+      - Antara Sulaiman dan Zakariyya
+      - Antara Adam dan Nuh
+      - Antara Hud dan Shalih
+      - Antara Ibrahim dan Yusuf
+  - block: 1
+    question:
+      ar: كيف كتب عزير التوراة لبني إسرائيل؟
+      fr: Comment ʿUzayr écrivit-il la Torah pour les fils d'Israël ?
+      en: How did 'Uzayr write the Torah for the children of Israel?
+      id: Bagaimana 'Uzair menuliskan Taurat bagi Bani Israil?
+    options:
+      ar:
+      - من حفظه
+      - نقلا عن كتاب
+      - بمساعدة ملك بابل
+      - سماعا من موسى
+      fr:
+      - De mémoire
+      - En copiant un livre
+      - Avec l'aide du roi de Babel
+      - En l'entendant de Mūsā
+      en:
+      - From memory
+      - By copying a book
+      - With the help of the king of Babel
+      - By hearing it from Musa
+      id:
+      - Dari hafalannya
+      - Dengan menyalin kitab
+      - Dengan bantuan raja Babil
+      - Dengan mendengarnya dari Musa
