@@ -877,20 +877,19 @@ Arab dengan terjemahan. **Teksnya lengkap**: kisahnya terlihat, sedangkan bagian
 sekunder (rangkaian ayat, sanad, riwayat lain, pembahasan, kisah dari Ahli Kitab)
 dilipat. Ketuk untuk membukanya.
 
-Untuk saat ini, modul berisi kisah para nabi berikut: **Adam** (17 episode),
-**Idris** (1 episode), **Nuh** (12 episode), **Hud** (9 episode), **Shalih** (9
-episode), **Ibrahim** (29 episode), **Luth** (10 episode), **Syu'aib** (8
-episode), **Isma'il** (3 episode), **Ishaq** (5 episode), **Yusuf** (21
-episode), **Ayyub** (5 episode), **Dzulkifli** (2 episode), **Umat-umat yang
-dibinasakan** (2 episode), **Orang-orang Yasin** (3 episode), **Yunus** (7
-episode), **Musa** (52 episode), **Yusya'** (5 episode), **al-Khidhr** (4
-episode), **Ilyas** (3 episode), **Hizqil** (2 episode), **al-Yasa'** (2
-episode), **Syamwil** (5 episode), **Dawud** (11 episode), **Sulaiman** (16
-episode), **Sya'ya** (2 episode), **Irmiya** (7 episode), **Danyal** (3
-episode), **'Uzair** (5 episode), dan **Zakariyya dan Yahya** (8 episode).
-Nabi-nabi berikutnya, sampai 'Isa, akan ditambahkan dalam versi-versi
-berikutnya. Kehidupan Nabi Muhammad shallallahu 'alaihi wa sallam tidak
-termasuk: akan ada modul tersendiri.
+Modul ini berisi kisah para nabi berikut: **Adam** (17 episode), **Idris** (1
+episode), **Nuh** (12 episode), **Hud** (9 episode), **Shalih** (9 episode),
+**Ibrahim** (29 episode), **Luth** (10 episode), **Syu'aib** (8 episode),
+**Isma'il** (3 episode), **Ishaq** (5 episode), **Yusuf** (21 episode),
+**Ayyub** (5 episode), **Dzulkifli** (2 episode), **Umat-umat yang dibinasakan**
+(2 episode), **Orang-orang Yasin** (3 episode), **Yunus** (7 episode), **Musa**
+(52 episode), **Yusya'** (5 episode), **al-Khidhr** (4 episode), **Ilyas** (3
+episode), **Hizqil** (2 episode), **al-Yasa'** (2 episode), **Syamwil** (5
+episode), **Dawud** (11 episode), **Sulaiman** (16 episode), **Sya'ya** (2
+episode), **Irmiya** (7 episode), **Danyal** (3 episode), **'Uzair** (5
+episode), **Zakariyya dan Yahya** (8 episode), dan **'Isa** (42 episode).
+Rangkaian ini lengkap, dari Adam sampai 'Isa. Kehidupan Nabi Muhammad
+shallallahu 'alaihi wa sallam tidak termasuk: akan ada modul tersendiri.
 
 > ⚠️ Terjemahannya masih **draf** buatan AI yang perlu diperiksa oleh guru. Kartu
 > menampilkannya di bawah setiap episode, dan

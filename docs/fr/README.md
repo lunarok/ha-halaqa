@@ -888,20 +888,20 @@ et les passages secondaires (séries de versets, chaînes de transmission,
 variantes, discussions, récits des gens du Livre) sont repliés. Touchez-les pour
 les ouvrir.
 
-Pour l'instant, le module contient les histoires de ces prophètes : **Ādam** (17
-épisodes), **Idrīs** (1 épisode), **Nūḥ** (12 épisodes), **Hūd** (9 épisodes),
-**Ṣāliḥ** (9 épisodes), **Ibrāhīm** (29 épisodes), **Lūṭ** (10 épisodes),
-**Shuʿayb** (8 épisodes), **Ismāʿīl** (3 épisodes), **Isḥāq** (5 épisodes),
-**Yūsuf** (21 épisodes), **Ayyūb** (5 épisodes), **Dhū l-Kifl** (2 épisodes),
-**Les peuples détruits** (2 épisodes), **Les gens de Yā-Sīn** (3 épisodes),
-**Yūnus** (7 épisodes), **Mūsā** (52 épisodes), **Yūshaʿ** (5 épisodes),
-**al-Khaḍir** (4 épisodes), **Ilyās** (3 épisodes), **Ḥizqīl** (2 épisodes),
-**al-Yasaʿ** (2 épisodes), **Shamwīl** (5 épisodes), **Dāwūd** (11 épisodes),
-**Sulaymān** (16 épisodes), **Shaʿyā** (2 épisodes), **Irmiyā** (7 épisodes),
-**Dānyāl** (3 épisodes), **ʿUzayr** (5 épisodes) et **Zakariyyā et Yaḥyā** (8
-épisodes). Les suivants, jusqu'à ʿĪsā, s'ajouteront au fil des versions. La vie
-du Prophète Muḥammad - qu'Allah prie sur lui et le salue - n'en fait pas partie
-: elle aura son propre module.
+Le module contient les histoires de ces prophètes : **Ādam** (17 épisodes),
+**Idrīs** (1 épisode), **Nūḥ** (12 épisodes), **Hūd** (9 épisodes), **Ṣāliḥ** (9
+épisodes), **Ibrāhīm** (29 épisodes), **Lūṭ** (10 épisodes), **Shuʿayb** (8
+épisodes), **Ismāʿīl** (3 épisodes), **Isḥāq** (5 épisodes), **Yūsuf** (21
+épisodes), **Ayyūb** (5 épisodes), **Dhū l-Kifl** (2 épisodes), **Les peuples
+détruits** (2 épisodes), **Les gens de Yā-Sīn** (3 épisodes), **Yūnus** (7
+épisodes), **Mūsā** (52 épisodes), **Yūshaʿ** (5 épisodes), **al-Khaḍir** (4
+épisodes), **Ilyās** (3 épisodes), **Ḥizqīl** (2 épisodes), **al-Yasaʿ** (2
+épisodes), **Shamwīl** (5 épisodes), **Dāwūd** (11 épisodes), **Sulaymān** (16
+épisodes), **Shaʿyā** (2 épisodes), **Irmiyā** (7 épisodes), **Dānyāl** (3
+épisodes), **ʿUzayr** (5 épisodes), **Zakariyyā et Yaḥyā** (8 épisodes) et
+**ʿĪsā** (42 épisodes). La série est complète, d'Ādam à ʿĪsā. La vie du Prophète
+Muḥammad - qu'Allah prie sur lui et le salue - n'en fait pas partie : elle aura
+son propre module.
 
 > ⚠️ Les traductions sont des **brouillons** faits par une IA, à faire relire par
 > un enseignant. La carte l'indique sous chaque épisode, et la

@@ -864,7 +864,7 @@ the secondary passages (series of verses, chains of transmission, variants,
 discussions, reports of the people of the Book) are folded. Tap them to open
 them.
 
-For now, the module holds the stories of these prophets: **Adam** (17 episodes),
+The module holds the stories of these prophets: **Adam** (17 episodes),
 **Idris** (1 episode), **Nuh** (12 episodes), **Hud** (9 episodes), **Salih** (9
 episodes), **Ibrahim** (29 episodes), **Lut** (10 episodes), **Shu'ayb** (8
 episodes), **Isma'il** (3 episodes), **Ishaq** (5 episodes), **Yusuf** (21
@@ -874,10 +874,10 @@ episodes), **Musa** (52 episodes), **Yusha'** (5 episodes), **al-Khadir** (4
 episodes), **Ilyas** (3 episodes), **Hizqil** (2 episodes), **al-Yasa'** (2
 episodes), **Shamwil** (5 episodes), **Dawud** (11 episodes), **Sulayman** (16
 episodes), **Sha'ya** (2 episodes), **Irmiya** (7 episodes), **Danyal** (3
-episodes), **'Uzayr** (5 episodes) and **Zakariyya and Yahya** (8 episodes). The
-next ones, up to 'Isa, will be added version after version. The life of the
-Prophet Muhammad - may Allah bless him and grant him peace - is not part of it:
-it will have its own module.
+episodes), **'Uzayr** (5 episodes), **Zakariyya and Yahya** (8 episodes) and
+**'Isa** (42 episodes). The series is complete, from Adam to 'Isa. The life of
+the Prophet Muhammad - may Allah bless him and grant him peace - is not part of
+it: it will have its own module.
 
 > ⚠️ The translations are **drafts** made by an AI, to be checked by a teacher.
 > The card says so under each episode, and
