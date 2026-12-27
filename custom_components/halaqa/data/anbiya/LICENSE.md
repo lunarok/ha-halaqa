@@ -5,7 +5,7 @@ the Halaqa source code (GPL-3.0-only):
 
 | Part | Licence |
 |---|---|
-| Arabic text (`text_ar`) | The work of Ibn Kathir (d. 774 H) is in the **public domain**. The transcription of the Cairo edition (1348 H) comes from [Arabic Wikisource](https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)), **[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)**. |
+| Arabic text (`text_ar`) | The work of Ibn Kathir (d. 774 H) is in the **public domain**. The transcription of the Cairo edition (vol. 1: 1348 H, vol. 2: 1351 H) comes from [Arabic Wikisource](https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)), **[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)**. |
 | Translations, quiz questions, episode titles, division into episodes and passages | **[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)** |
 
 Attribution: « Arabic text: contributors of Arabic Wikisource. Translations:

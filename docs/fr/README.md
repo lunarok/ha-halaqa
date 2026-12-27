@@ -895,7 +895,8 @@ Pour l'instant, le module contient les histoires de ces prophètes : **Ādam** (
 **Yūsuf** (21 épisodes), **Ayyūb** (5 épisodes), **Dhū l-Kifl** (2 épisodes),
 **Les peuples détruits** (2 épisodes), **Les gens de Yā-Sīn** (3 épisodes),
 **Yūnus** (7 épisodes), **Mūsā** (52 épisodes), **Yūshaʿ** (5 épisodes),
-**al-Khaḍir** (4 épisodes) et **Ilyās** (3 épisodes). Les suivants, jusqu'à
+**al-Khaḍir** (4 épisodes), **Ilyās** (3 épisodes), **Ḥizqīl** (2 épisodes),
+**al-Yasaʿ** (2 épisodes) et **Shamwīl** (5 épisodes). Les suivants, jusqu'à
 ʿĪsā, s'ajouteront au fil des versions. La vie du Prophète Muḥammad - qu'Allah
 prie sur lui et le salue - n'en fait pas partie : elle aura son propre module.
 

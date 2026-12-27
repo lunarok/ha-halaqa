@@ -1,0 +1,728 @@
+format: halaqa-anbiya/1
+prophet:
+  id: shamwil
+  order: 23
+  title:
+    ar: شمويل عليه السلام
+    fr: Shamwil (Samuel)
+    en: Shamwil (Samuel)
+    id: Syamwil
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 2, p. 5-9, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-27'
+    license: CC-BY-SA-4.0
+episodes:
+- id: shamwil.01
+  title:
+    ar: مولد شمويل وبعثته
+    fr: Naissance et mission de Shamwīl
+    en: The birth and sending of Shamwil
+    id: Kelahiran dan pengutusan Syamwil
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 5
+    quran_refs: []
+    text_ar: §قصة شمويل عليه السلام وفيها بدأ أمر داود عليه السلام§ هو شمويل ويقال له أشمويل
+    text:
+      fr: 'Récit de Shamwīl, sur lui la paix, où commence l''affaire de Dāwūd, sur lui la paix
+
+
+        C''est Shamwīl. On l''appelle aussi Ashmuwīl'
+      en: 'The story of Shamwil, upon him be peace, in which begins the affair of Dawud, upon him be peace
+
+
+        He is Shamwil. He is also called Ashmuwil'
+      id: 'Kisah Syamwil ''alaihissalam, dan di dalamnya permulaan perkara Dawud ''alaihissalam
+
+
+        Ia Syamwil. Dan ia disebut juga Asymuwil'
+  - kind: variant
+    folded: true
+    page: 5
+    quran_refs: []
+    text_ar: بن بالي بن علقمة بن يرخام بن اليهو بن تهو بن صوف بن علقمة ابن ماحث بن عموصا بن عزريا * قال مقاتل وهو من ورثة هارون وقال مجاهد هو أشمويل بن هلفاقا ولم يرفع في نسبه أكثر من هذا فالله أعلم *
+    text:
+      fr: 'ibn Bālī ibn ʿAlqama ibn Yarkhām ibn Alīhū ibn Tahū ibn Ṣūf ibn ʿAlqama ibn Māḥith ibn ʿAmūṣā ibn ʿAzriyā. Muqātil a dit : il est des héritiers de Hārūn. Mujāhid a dit : c''est Ashmuwīl ibn Halfāqā, et il n''est pas remonté plus haut dans sa généalogie. Allah sait mieux.'
+      en: 'ibn Bali ibn ''Alqama ibn Yarkham ibn Alihu ibn Tahu ibn Suf ibn ''Alqama ibn Mahith ibn ''Amusa ibn ''Azriya. Muqatil said: he is of the heirs of Harun. Mujahid said: he is Ashmuwil ibn Halfaqa, and he did not take his lineage further than this. Allah knows best.'
+      id: 'bin Bali bin ''Alqamah bin Yarkham bin Alihu bin Tahu bin Shuf bin ''Alqamah bin Mahits bin ''Amusha bin ''Azriya. Muqatil berkata: ia termasuk ahli waris Harun. Mujahid berkata: ia Asymuwil bin Halfaqa, dan ia tidak menaikkan nasabnya lebih dari ini. Allah lebih mengetahui.'
+  - kind: text
+    folded: false
+    page: 5
+    quran_refs: []
+    text_ar: حكى السدي باسناده عن ابن عباس وابن مسعود وأناس من الصحابة والثعلبي وغيرهم أنه لما غلبت العمالقة من أرض غزة وعسقلان على بنى إسرائيل وقتلوا منهم خلقا كثيرا وسبوا من أبنائهم جمعا كثيرا وانقطعت النبوة من سبط لاوى ولم يبق فيهم إلا امرأة حبلى فجعلت تدعو الله عز وجل أن يرزقها ولدا ذكرا فولدت غلاما فسمته أشمويل ومعناه بالعبرانية إسماعيل أي سمع الله دعائي فلما ترعرع بعثته الى المسجد وأسلمته عند رجل صالح فيه يكون عنده ليتعلم من خيره وعبادته فكان عنده فلما بلغ أشده بينما هو ذات ليلة نائم إذا صوت يأتيه من ناحية المسجد فانتبه مذعورا فظنه الشيخ يدعوه فسأله أدعوتني فكره أن يفزعه فقال نعم نم فنام. ثم ناداه الثانية فكذلك ثم الثالثة فإذا جبريل يدعوه فجاءه فقال إن ربك قد بعثك الى قومك فكان من أمره معهم ما قص الله في كتابه
+    text:
+      fr: 'As-Suddī a rapporté, avec sa chaîne, d''après Ibn ʿAbbās, Ibn Masʿūd et des Compagnons, ainsi qu''ath-Thaʿlabī et d''autres, que les Géants, de la terre de Gaza et de ʿAsqalān, vainquirent les fils d''Israël, en tuèrent un grand nombre et emmenèrent captifs beaucoup de leurs fils. La prophétie s''interrompit dans la tribu de Lāwī, et il n''y resta qu''une femme enceinte. Elle se mit à invoquer Allah, Puissant et Majestueux, de lui accorder un enfant mâle. Elle mit au monde un garçon et le nomma Ashmuwīl, dont le sens, en hébreu, est Ismāʿīl, c''est-à-dire : Allah a entendu mon invocation. Quand il eut grandi, elle l''envoya à la mosquée et le confia à un homme vertueux qui y était, pour qu''il apprît de son bien et de son adoration. Il fut chez lui. Quand il atteignit sa maturité, tandis qu''il dormait une nuit, voilà qu''une voix lui vint du côté de la mosquée. Il se réveilla effrayé et crut que le cheikh l''appelait. Il lui demanda : m''as-tu appelé ? Il répugna à l''effrayer et dit : oui, dors. Il dormit. Puis elle l''appela une deuxième fois, et il en fut de même, puis une troisième fois : et voilà que Jibrīl l''appelait. Il vint à lui et dit : ton Seigneur t''a envoyé à ton peuple. Il en fut de lui avec eux ce qu''Allah a raconté dans Son livre.'
+      en: 'As-Suddi reported, with his chain from Ibn ''Abbas, Ibn Mas''ud and some of the Companions, and so did ath-Tha''labi and others, that the Giants, from the land of Gaza and ''Asqalan, overcame the children of Israel, killed a great number of them and took captive many of their sons. Prophethood was cut off from the tribe of Lawi, and there remained among them only one pregnant woman. She began to pray to Allah, Mighty and Majestic, to grant her a male child. She bore a boy and named him Ashmuwil, whose meaning in Hebrew is Isma''il, that is, Allah has heard my prayer. When he had grown, she sent him to the mosque and handed him to a righteous man there, to be with him, that he might learn from his good and his worship. He was with him. When he reached his maturity, while he was sleeping one night, there was a voice coming to him from the side of the mosque. He woke up in alarm and thought that the shaykh was calling him. He asked him: did you call me? He disliked to alarm him and said: yes, sleep. He slept. Then it called him a second time, and it was the same, then a third time: and it was Jibril calling him. He came to him and said: your Lord has sent you to your people. There was of his affair with them what Allah has told in His book.'
+      id: 'As-Suddi menceritakan dengan sanadnya dari Ibnu ''Abbas, Ibnu Mas''ud, dan sejumlah sahabat, juga ats-Tsa''labi dan lainnya, bahwa ketika bangsa Amalik dari negeri Gaza dan ''Asqalan mengalahkan Bani Israil, membunuh banyak orang dari mereka, dan menawan banyak dari anak-anak mereka, terputuslah kenabian dari suku Lawi, dan tidak tersisa di tengah mereka kecuali seorang perempuan yang hamil. Ia mulai berdoa kepada Allah ''Azza wa Jalla agar menganugerahkan kepadanya seorang anak laki-laki. Ia melahirkan seorang anak laki-laki dan menamakannya Asymuwil, yang maknanya dalam bahasa Ibrani Isma''il, yaitu Allah telah mendengar doaku. Ketika ia tumbuh, ibunya mengirimnya ke masjid dan menyerahkannya kepada seorang laki-laki saleh di sana agar berada di sisinya, supaya ia belajar dari kebaikan dan ibadahnya. Ia pun berada di sisinya. Ketika ia mencapai kedewasaannya, pada suatu malam ketika ia tidur, tiba-tiba ada suara datang kepadanya dari arah masjid. Ia terbangun ketakutan dan mengira syekh itu memanggilnya. Ia bertanya kepadanya: apakah engkau memanggilku? Ia tidak suka menakutinya, maka ia berkata: ya, tidurlah. Ia pun tidur. Kemudian suara itu memanggilnya yang kedua kali, dan demikian pula, kemudian yang ketiga: ternyata Jibril memanggilnya. Ia datang kepadanya dan berkata: sesungguhnya Tuhanmu telah mengutusmu kepada kaummu. Maka terjadilah dari perkaranya bersama mereka apa yang Allah kisahkan dalam Kitab-Nya.'
+  - kind: text
+    folded: false
+    page: 6
+    quran_refs:
+    - 2:246-251
+    text_ar: قال الله تعالى في كتابه العزيز ﴿أَلَمْ تَرَ إِلَى الْمَلَإِ مِنْ بَنِي إِسْرائِيلَ مِنْ بَعْدِ مُوسى إِذْ قالُوا لِنَبِيٍّ لَهُمُ اِبْعَثْ لَنا مَلِكاً نُقاتِلْ فِي سَبِيلِ اللهِ قالَ هَلْ عَسَيْتُمْ إِنْ كُتِبَ عَلَيْكُمُ الْقِتالُ أَلاّ تُقاتِلُوا قالُوا وَما لَنا أَلاّ نُقاتِلَ فِي سَبِيلِ اللهِ وَقَدْ أُخْرِجْنا مِنْ دِيارِنا وَأَبْنائِنا فَلَمّا كُتِبَ عَلَيْهِمُ الْقِتالُ تَوَلَّوْا إِلاّ قَلِيلاً مِنْهُمْ وَاللهُ عَلِيمٌ بِالظّالِمِينَ * وَقالَ لَهُمْ نَبِيُّهُمْ إِنَّ اللهَ قَدْ بَعَثَ لَكُمْ طالُوتَ مَلِكاً قالُوا أَنّى يَكُونُ لَهُ الْمُلْكُ عَلَيْنا وَنَحْنُ أَحَقُّ بِالْمُلْكِ مِنْهُ وَلَمْ يُؤْتَ سَعَةً مِنَ الْمالِ قالَ إِنَّ اللهَ اِصْطَفاهُ عَلَيْكُمْ وَزادَهُ بَسْطَةً فِي الْعِلْمِ وَالْجِسْمِ وَاللهُ يُؤْتِي مُلْكَهُ مَنْ يَشاءُ وَاللهُ واسِعٌ عَلِيمٌ * وَقالَ لَهُمْ نَبِيُّهُمْ إِنَّ آيَةَ مُلْكِهِ أَنْ يَأْتِيَكُمُ التّابُوتُ فِيهِ سَكِينَةٌ مِنْ رَبِّكُمْ وَبَقِيَّةٌ مِمّا تَرَكَ آلُ مُوسى وَآلُ هارُونَ تَحْمِلُهُ الْمَلائِكَةُ إِنَّ فِي ذلِكَ لَآيَةً لَكُمْ إِنْ كُنْتُمْ مُؤْمِنِينَ * فَلَمّا فَصَلَ طالُوتُ بِالْجُنُودِ قالَ إِنَّ اللهَ مُبْتَلِيكُمْ بِنَهَرٍ فَمَنْ شَرِبَ مِنْهُ فَلَيْسَ مِنِّي وَمَنْ لَمْ يَطْعَمْهُ فَإِنَّهُ مِنِّي إِلاّ مَنِ اِغْتَرَفَ غُرْفَةً بِيَدِهِ فَشَرِبُوا مِنْهُ إِلاّ قَلِيلاً مِنْهُمْ فَلَمّا جاوَزَهُ هُوَ وَالَّذِينَ آمَنُوا مَعَهُ قالُوا لا طاقَةَ لَنَا الْيَوْمَ بِجالُوتَ وَجُنُودِهِ قالَ الَّذِينَ يَظُنُّونَ أَنَّهُمْ مُلاقُوا اللهِ كَمْ مِنْ فِئَةٍ قَلِيلَةٍ غَلَبَتْ فِئَةً كَثِيرَةً بِإِذْنِ اللهِ وَاللهُ مَعَ الصّابِرِينَ * وَلَمّا بَرَزُوا لِجالُوتَ وَجُنُودِهِ قالُوا رَبَّنا أَفْرِغْ عَلَيْنا صَبْراً وَثَبِّتْ أَقْدامَنا وَاُنْصُرْنا عَلَى الْقَوْمِ الْكافِرِينَ * فَهَزَمُوهُمْ بِإِذْنِ اللهِ وَقَتَلَ داوُدُ جالُوتَ وَآتاهُ اللهُ الْمُلْكَ وَالْحِكْمَةَ وَعَلَّمَهُ مِمّا يَشاءُ وَلَوْلا دَفْعُ اللهِ النّاسَ بَعْضَهُمْ بِبَعْضٍ لَفَسَدَتِ الْأَرْضُ وَلكِنَّ اللهَ ذُو فَضْلٍ عَلَى الْعالَمِينَ﴾
+    text:
+      fr: 'Allah le Très-Haut a dit dans Son livre puissant : {N''as-tu pas vu l''assemblée des fils d''Israël, après Mūsā, quand ils dirent à un prophète à eux : Envoie-nous un roi, que nous combattions dans le sentier d''Allah ? Il dit : Se pourrait-il, si le combat vous est prescrit, que vous ne combattiez pas ? Ils dirent : Et qu''aurions-nous à ne pas combattre dans le sentier d''Allah, alors que nous avons été chassés de nos demeures et séparés de nos fils ? Mais quand le combat leur fut prescrit, ils tournèrent le dos, sauf un petit nombre d''entre eux. Et Allah connaît bien les injustes. Et leur prophète leur dit : Allah vous a envoyé Ṭālūt comme roi. Ils dirent : Comment aurait-il la royauté sur nous, alors que nous avons plus de droit que lui à la royauté et qu''il n''a pas reçu l''aisance de la fortune ? Il dit : Allah l''a élu au-dessus de vous et lui a accru l''étendue de la science et du corps. Et Allah donne Sa royauté à qui Il veut. Et Allah est immense, très-savant. Et leur prophète leur dit : Le signe de sa royauté est que vous viendra le coffre où il y a une quiétude de votre Seigneur et un reste de ce qu''ont laissé la famille de Mūsā et la famille de Hārūn, porté par les anges. Il y a en cela un signe pour vous, si vous êtes croyants. Quand Ṭālūt partit avec les armées, il dit : Allah va vous éprouver par un fleuve. Celui qui en boit n''est pas des miens, et celui qui n''en goûte pas est des miens, sauf celui qui y puise un creux de sa main. Ils en burent, sauf un petit nombre d''entre eux. Quand il l''eut franchi, lui et ceux qui avaient cru avec lui, ils dirent : Nous n''avons pas de force aujourd''hui contre Jālūt et ses armées. Ceux qui étaient certains de rencontrer Allah dirent : Combien de fois une petite troupe a vaincu une grande troupe, par la permission d''Allah ! Et Allah est avec les patients. Et quand ils parurent devant Jālūt et ses armées, ils dirent : Notre Seigneur, déverse sur nous la patience, affermis nos pas et donne-nous la victoire sur le peuple mécréant. Ils les mirent en déroute, par la permission d''Allah. Dāwūd tua Jālūt, et Allah lui donna la royauté et la sagesse et lui enseigna de ce qu''Il veut. Si Allah ne repoussait pas les gens les uns par les autres, la terre serait corrompue. Mais Allah est plein de grâce envers les mondes}.'
+      en: 'Allah the Exalted said in His mighty book: {Have you not seen the assembly of the children of Israel, after Musa, when they said to a prophet of theirs: Send us a king, that we may fight in the way of Allah? He said: Might it be that, if fighting is prescribed for you, you will not fight? They said: And why should we not fight in the way of Allah, when we have been driven out of our homes and from our sons? But when fighting was prescribed for them, they turned back, except a few of them. And Allah knows well the unjust. And their prophet said to them: Allah has sent you Talut as king. They said: How should he have kingship over us, when we have more right to kingship than he and he has not been given abundance of wealth? He said: Allah has chosen him above you and increased him in breadth of knowledge and body. And Allah gives His kingship to whom He wills. And Allah is vast, all-knowing. And their prophet said to them: The sign of his kingship is that there will come to you the ark in which is a tranquillity from your Lord and a remnant of what the family of Musa and the family of Harun left, carried by the angels. In that is a sign for you, if you are believers. When Talut set out with the armies, he said: Allah will test you by a river. Whoever drinks of it is not of mine, and whoever does not taste it is of mine, except one who scoops up a handful with his hand. They drank of it, except a few of them. When he had crossed it, he and those who believed with him, they said: We have no strength today against Jalut and his armies. Those who were certain that they would meet Allah said: How many a small band has overcome a large band by the permission of Allah! And Allah is with the patient. And when they came out before Jalut and his armies, they said: Our Lord, pour out patience upon us, make firm our feet and help us against the disbelieving people. They routed them by the permission of Allah. Dawud killed Jalut, and Allah gave him kingship and wisdom and taught him of what He wills. Were Allah not to repel people, some by others, the earth would be corrupted. But Allah is full of grace towards the worlds}.'
+      id: 'Allah Ta''ala berfirman dalam Kitab-Nya yang mulia: {Tidakkah engkau melihat para pemuka Bani Israil sesudah Musa, ketika mereka berkata kepada seorang nabi mereka: Utuslah bagi kami seorang raja agar kami berperang di jalan Allah. Ia berkata: Mungkinkah, jika diwajibkan atas kalian berperang, kalian tidak akan berperang? Mereka berkata: Dan mengapa kami tidak berperang di jalan Allah, padahal kami telah diusir dari rumah-rumah kami dan dari anak-anak kami? Maka ketika diwajibkan atas mereka berperang, mereka berpaling, kecuali sedikit dari mereka. Dan Allah Maha Mengetahui orang-orang yang zalim. Dan nabi mereka berkata kepada mereka: Sungguh Allah telah mengutus Thalut bagi kalian sebagai raja. Mereka berkata: Bagaimana ia memperoleh kerajaan atas kami, padahal kami lebih berhak atas kerajaan itu daripadanya, dan ia tidak diberi kelapangan harta? Ia berkata: Sungguh Allah telah memilihnya di atas kalian dan menambahkan kepadanya keluasan dalam ilmu dan tubuh. Dan Allah memberikan kerajaan-Nya kepada siapa yang Dia kehendaki. Dan Allah Mahaluas, Maha Mengetahui. Dan nabi mereka berkata kepada mereka: Sungguh tanda kerajaannya adalah datangnya tabut kepada kalian, di dalamnya ada ketenangan dari Tuhan kalian dan sisa dari apa yang ditinggalkan keluarga Musa dan keluarga Harun, dibawa oleh para malaikat. Sungguh pada yang demikian itu ada tanda bagi kalian, jika kalian orang-orang yang beriman. Maka ketika Thalut berangkat bersama pasukan, ia berkata: Sungguh Allah akan menguji kalian dengan sebuah sungai. Maka siapa yang minum darinya, ia bukan dariku, dan siapa yang tidak merasainya, ia dariku, kecuali orang yang menciduk seciduk dengan tangannya. Lalu mereka minum darinya, kecuali sedikit dari mereka. Maka ketika ia telah menyeberanginya, ia dan orang-orang yang beriman bersamanya, mereka berkata: Tidak ada kesanggupan bagi kami hari ini menghadapi Jalut dan pasukannya. Orang-orang yang yakin akan bertemu Allah berkata: Berapa banyak kelompok kecil mengalahkan kelompok besar dengan izin Allah! Dan Allah bersama orang-orang yang sabar. Dan ketika mereka tampil di hadapan Jalut dan pasukannya, mereka berkata: Tuhan kami, tuangkanlah kesabaran atas kami, teguhkanlah langkah kami, dan tolonglah kami menghadapi kaum yang kafir. Maka mereka mengalahkan mereka dengan izin Allah. Dan Dawud membunuh Jalut, dan Allah memberinya kerajaan dan hikmah serta mengajarinya dari apa yang Dia kehendaki. Dan seandainya Allah tidak menolak sebagian manusia dengan sebagian yang lain, niscaya rusaklah bumi. Tetapi Allah memiliki karunia atas semesta alam}.'
+  - kind: discussion
+    folded: true
+    page: 6
+    quran_refs: []
+    text_ar: قال أكثر المفسرين كان نبي هؤلاء القوم المذكورين في هذه القصة هو شمويل. وقيل شمعون وقيل هما واحد وقيل يوشع وهذا بعيد لما ذكره الامام أبو جعفر بن جرير في تاريخه أن بين موت يوشع وبعثة شمويل أربعمائة سنة وستين سنة فالله أعلم *
+    text:
+      fr: 'La plupart des commentateurs ont dit : le prophète de ces gens mentionnés dans ce récit était Shamwīl. On a dit : Shamʿūn. On a dit que les deux ne font qu''un. On a dit : Yūshaʿ, et cela est peu probable, à cause de ce qu''a mentionné l''imam Abū Jaʿfar ibn Jarīr dans son Histoire : qu''il y a, entre la mort de Yūshaʿ et l''envoi de Shamwīl, quatre cent soixante ans. Allah sait mieux.'
+      en: 'Most of the commentators said: the prophet of these people mentioned in this story was Shamwil. It was said: Sham''un. It was said that the two are one. It was said: Yusha'', and this is far-fetched, because of what the imam Abu Ja''far ibn Jarir mentioned in his History: that between the death of Yusha'' and the sending of Shamwil there are four hundred and sixty years. Allah knows best.'
+      id: 'Kebanyakan ahli tafsir berkata: nabi kaum yang disebutkan dalam kisah ini adalah Syamwil. Dikatakan: Syam''un. Dikatakan bahwa keduanya satu. Dan dikatakan: Yusya'', dan ini jauh, karena apa yang disebutkan imam Abu Ja''far bin Jarir dalam Tarikh-nya bahwa antara wafatnya Yusya'' dan pengutusan Syamwil ada empat ratus enam puluh tahun. Allah lebih mengetahui.'
+  quiz:
+  - block: 2
+    question:
+      ar: ما معنى اسم أشمويل بالعبرانية؟
+      fr: Que veut dire le nom Ashmuwīl en hébreu ?
+      en: What does the name Ashmuwil mean in Hebrew?
+      id: Apa makna nama Asymuwil dalam bahasa Ibrani?
+    options:
+      ar:
+      - سمع الله دعائي
+      - عبد الملك
+      - نور الأرض
+      - صاحب التابوت
+      fr:
+      - Allah a entendu mon invocation
+      - Serviteur du roi
+      - Lumière de la terre
+      - Gardien du coffre
+      en:
+      - Allah has heard my prayer
+      - Servant of the king
+      - Light of the earth
+      - Keeper of the ark
+      id:
+      - Allah telah mendengar doaku
+      - Hamba raja
+      - Cahaya bumi
+      - Penjaga tabut
+  - block: 2
+    question:
+      ar: من كان ينادي شمويل في الليل؟
+      fr: Qui appelait Shamwīl dans la nuit ?
+      en: Who was calling Shamwil in the night?
+      id: Siapakah yang memanggil Syamwil pada malam hari?
+    options:
+      ar:
+      - جبريل
+      - الشيخ
+      - أمه
+      - الملك طالوت
+      fr:
+      - Jibrīl
+      - Le cheikh
+      - Sa mère
+      - Le roi Ṭālūt
+      en:
+      - Jibril
+      - The shaykh
+      - His mother
+      - King Talut
+      id:
+      - Jibril
+      - Sang syekh
+      - Ibunya
+      - Raja Thalut
+  - block: 2
+    question:
+      ar: إلى من أسلمت أم شمويل ولدها؟
+      fr: À qui la mère de Shamwīl confia-t-elle son fils ?
+      en: To whom did the mother of Shamwil hand her son?
+      id: Kepada siapakah ibu Syamwil menyerahkan anaknya?
+    options:
+      ar:
+      - إلى رجل صالح في المسجد
+      - إلى تاجر
+      - إلى ملك مصر
+      - إلى راع في الجبل
+      fr:
+      - À un homme vertueux de la mosquée
+      - À un marchand
+      - Au roi d'Égypte
+      - À un berger de la montagne
+      en:
+      - To a righteous man in the mosque
+      - To a merchant
+      - To the king of Egypt
+      - To a shepherd in the mountain
+      id:
+      - Kepada seorang laki-laki saleh di masjid
+      - Kepada seorang pedagang
+      - Kepada raja Mesir
+      - Kepada seorang gembala di gunung
+- id: shamwil.02
+  title:
+    ar: طالوت الملك
+    fr: Ṭālūt fait roi
+    en: Talut made king
+    id: Thalut diangkat menjadi raja
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 6
+    quran_refs:
+    - 2:246
+    - 2:246
+    - 2:246
+    - 2:247
+    text_ar: والمقصود أن هؤلاء القوم لما أنهكتهم الحروب وقهرهم الأعداء سألوا نبي الله في ذلك الزمان وطلبوا منه أن ينصب لهم ملكا يكونون تحت طاعته ليقاتلوا من ورائه ومعه وبين يديه الأعداء فقال لهم ﴿هَلْ عَسَيْتُمْ إِنْ كُتِبَ عَلَيْكُمُ الْقِتالُ أَلاّ تُقاتِلُوا قالُوا وَما لَنا أَلاّ نُقاتِلَ فِي سَبِيلِ اللهِ﴾ أي وأي شيء يمنعنا من القتال ﴿وقد أخرجنا من ديارنا وأبنائنا﴾ يقولون نحن محروبون موتورون فحقيق لنا أن نقاتل عن أبنائنا المنهورين المستضعفين فيهم المأسورين في قبضتهم. قال تعالى ﴿فَلَمّا كُتِبَ عَلَيْهِمُ الْقِتالُ تَوَلَّوْا إِلاّ قَلِيلاً مِنْهُمْ وَاللهُ عَلِيمٌ بِالظّالِمِينَ﴾ كما ذكر في آخر القصة أنه لم يجاوز النهر مع الملك إلا القليل والباقون رجعوا ونكلوا عن القتال ﴿وَقالَ لَهُمْ نَبِيُّهُمْ إِنَّ اللهَ قَدْ بَعَثَ لَكُمْ طالُوتَ مَلِكاً﴾
+    text:
+      fr: 'Ce qui est visé, c''est que ces gens, quand les guerres les eurent épuisés et que les ennemis les eurent soumis, s''adressèrent au prophète d''Allah en ce temps-là et lui demandèrent de leur établir un roi, sous l''obéissance de qui ils seraient, pour combattre les ennemis derrière lui, avec lui et devant lui. Il leur dit : {Se pourrait-il, si le combat vous est prescrit, que vous ne combattiez pas ? Ils dirent : Et qu''aurions-nous à ne pas combattre dans le sentier d''Allah}, c''est-à-dire : quelle chose nous empêcherait de combattre, {alors que nous avons été chassés de nos demeures et séparés de nos fils ?} Ils disent : nous sommes des gens dépouillés et en deuil ; il est donc juste que nous combattions pour nos fils soumis [lire : al-maqhūrīn], opprimés parmi eux, prisonniers dans leur poigne. Le Très-Haut a dit : {Mais quand le combat leur fut prescrit, ils tournèrent le dos, sauf un petit nombre d''entre eux. Et Allah connaît bien les injustes}, comme Il a mentionné à la fin du récit que seul le petit nombre franchit le fleuve avec le roi, et que les autres revinrent et reculèrent devant le combat. {Et leur prophète leur dit : Allah vous a envoyé Ṭālūt comme roi.}'
+      en: 'What is meant is that these people, when the wars had worn them out and the enemies had subdued them, asked the prophet of Allah in that time and sought from him that he set up a king for them, under whose obedience they would be, to fight the enemies behind him, with him and before him. He said to them: {Might it be that, if fighting is prescribed for you, you will not fight? They said: And why should we not fight in the way of Allah}, that is, what thing would keep us from fighting, {when we have been driven out of our homes and from our sons?} They say: we are a people plundered and bereaved; so it is right for us to fight for our sons who are subdued [read: al-maqhurin], held weak among them, prisoners in their grasp. The Exalted said: {But when fighting was prescribed for them, they turned back, except a few of them. And Allah knows well the unjust}, as He mentioned at the end of the story that only the few crossed the river with the king, and the rest went back and drew back from the fighting. {And their prophet said to them: Allah has sent you Talut as king.}'
+      id: 'Yang dimaksud, bahwa kaum ini, ketika peperangan telah melemahkan mereka dan musuh menundukkan mereka, meminta kepada nabi Allah pada zaman itu agar mengangkat bagi mereka seorang raja yang mereka berada di bawah ketaatannya, supaya mereka memerangi musuh di belakangnya, bersamanya, dan di hadapannya. Ia berkata kepada mereka: {Mungkinkah, jika diwajibkan atas kalian berperang, kalian tidak akan berperang? Mereka berkata: Dan mengapa kami tidak berperang di jalan Allah}, yaitu apa yang mencegah kami dari berperang, {padahal kami telah diusir dari rumah-rumah kami dan dari anak-anak kami?} Mereka berkata: kami orang-orang yang dirampas dan kehilangan; maka patutlah kami berperang demi anak-anak kami yang ditundukkan [baca: al-maqhurin], yang ditindas di tengah mereka, yang tertawan dalam genggaman mereka. Allah Ta''ala berfirman: {Maka ketika diwajibkan atas mereka berperang, mereka berpaling, kecuali sedikit dari mereka. Dan Allah Maha Mengetahui orang-orang yang zalim}, sebagaimana Dia sebutkan pada akhir kisah bahwa tidak menyeberangi sungai bersama raja kecuali sedikit, dan yang lainnya kembali dan mundur dari peperangan. {Dan nabi mereka berkata kepada mereka: Sungguh Allah telah mengutus Thalut bagi kalian sebagai raja.}'
+  - kind: variant
+    folded: true
+    page: 6
+    quran_refs: []
+    text_ar: قال الثعلبي وهو طالوت بن قيش بن أفيل بن صارو بن تحورت بن أفيح بن أنيس بن بنيامين بن يعقوب بن إسحاق ابن إبراهيم الخليل. قال عكرمة والسدي كان سقاء وقال وهب بن منبه كان دباغا. وقيل غير ذلك فالله أعلم
+    text:
+      fr: 'Ath-Thaʿlabī a dit : c''est Ṭālūt ibn Qaysh ibn Afyal ibn Ṣārū ibn Taḥūrat ibn Afīḥ ibn Unays ibn Binyāmīn ibn Yaʿqūb ibn Isḥāq ibn Ibrāhīm, l''ami intime. ʿIkrima et as-Suddī ont dit : il était porteur d''eau. Wahb ibn Munabbih a dit : il était tanneur. On a dit autre chose encore. Allah sait mieux.'
+      en: 'Ath-Tha''labi said: he is Talut ibn Qaysh ibn Afyal ibn Saru ibn Tahurat ibn Afih ibn Unays ibn Binyamin ibn Ya''qub ibn Ishaq ibn Ibrahim, the close friend. ''Ikrima and as-Suddi said: he was a water carrier. Wahb ibn Munabbih said: he was a tanner. Other than that was said too. Allah knows best.'
+      id: 'Ats-Tsa''labi berkata: ia Thalut bin Qaisy bin Afyal bin Sharu bin Tahurat bin Afih bin Unais bin Binyamin bin Ya''qub bin Ishaq bin Ibrahim al-Khalil. ''Ikrimah dan as-Suddi berkata: ia pembawa air. Wahb bin Munabbih berkata: ia penyamak kulit. Dikatakan pula selain itu. Allah lebih mengetahui.'
+  - kind: text
+    folded: false
+    page: 7
+    quran_refs:
+    - 2:247
+    text_ar: ولهذا ﴿قالُوا أَنّى يَكُونُ لَهُ الْمُلْكُ عَلَيْنا وَنَحْنُ أَحَقُّ بِالْمُلْكِ مِنْهُ وَلَمْ يُؤْتَ سَعَةً مِنَ الْمالِ﴾ وقد ذكروا أن النبوة كانت في سبط لاوى وأن الملك كان في سبط يهوذا فلما كان هذا من سبط بنيامين نفروا منه وطعنوا في إمارته عليهم وقالوا نحن أحق بالملك منه وذكروا أنه فقير لا سعة من المال معه فكيف يكون مثل هذا ملكا.
+    text:
+      fr: 'C''est pourquoi {ils dirent : Comment aurait-il la royauté sur nous, alors que nous avons plus de droit que lui à la royauté et qu''il n''a pas reçu l''aisance de la fortune ?} On a mentionné que la prophétie était dans la tribu de Lāwī et la royauté dans la tribu de Yahūdhā. Comme celui-ci était de la tribu de Binyāmīn, ils se détournèrent de lui et contestèrent son autorité sur eux. Ils dirent : nous avons plus de droit que lui à la royauté. Et ils mentionnèrent qu''il était pauvre, sans aisance de fortune : comment un homme pareil serait-il roi ?'
+      en: 'This is why {they said: How should he have kingship over us, when we have more right to kingship than he and he has not been given abundance of wealth?} It has been mentioned that prophethood was in the tribe of Lawi and kingship in the tribe of Yahudha. As this man was of the tribe of Binyamin, they turned away from him and disputed his authority over them. They said: we have more right to kingship than he. And they mentioned that he was poor, with no abundance of wealth: how could one like this be king?'
+      id: 'Karena itu {mereka berkata: Bagaimana ia memperoleh kerajaan atas kami, padahal kami lebih berhak atas kerajaan itu daripadanya, dan ia tidak diberi kelapangan harta?} Mereka menyebutkan bahwa kenabian berada pada suku Lawi dan kerajaan berada pada suku Yahudza. Karena orang ini dari suku Binyamin, mereka menjauh darinya dan mencela kepemimpinannya atas mereka. Mereka berkata: kami lebih berhak atas kerajaan daripadanya. Dan mereka menyebutkan bahwa ia miskin, tidak mempunyai kelapangan harta: bagaimana orang seperti ini menjadi raja?'
+  - kind: text
+    folded: false
+    page: 7
+    quran_refs:
+    - 2:247
+    - 2:247
+    - 2:247
+    text_ar: ﴿قالَ إِنَّ اللهَ اِصْطَفاهُ عَلَيْكُمْ وَزادَهُ بَسْطَةً فِي الْعِلْمِ وَالْجِسْمِ﴾. قيل كان الله قد أوحى إلى شمويل أن أيّ بنى إسرائيل كان طوله على طول هذه العصا وإذا حضر عندك يفور هذا القرن الّذي فيه من دهن القدس فهو ملكهم فجعلوا يدخلون ويقيسون أنفسهم بتلك العصا فلم يكن أحد منهم على طولها سوى طالوت ولما حضر عند شمويل فار ذلك القرن فدهنه منه وعينه الملك عليهم وقال لهم ﴿إِنَّ اللهَ اِصْطَفاهُ عَلَيْكُمْ وَزادَهُ بَسْطَةً فِي الْعِلْمِ﴾ قيل في أمر الحروب وقيل بل مطلقا ﴿وَالْجِسْمِ﴾ قيل الطول وقيل الجمال والظاهر من السياق أنه كان أجملهم وأعلمهم بعد نبيهم عليه السلام ﴿وَاللهُ يُؤْتِي مُلْكَهُ مَنْ يَشاءُ﴾ فله الحكم وله الخلق والأمر
+    text:
+      fr: '{Il dit : Allah l''a élu au-dessus de vous et lui a accru l''étendue de la science et du corps.} On a dit : Allah avait révélé à Shamwīl : celui des fils d''Israël dont la taille sera celle de ce bâton, et tel que, quand il se présentera chez toi, bouillonnera cette corne où il y a de l''huile sainte, celui-là est leur roi. Ils se mirent à entrer et à se mesurer à ce bâton, et nul d''entre eux n''en eut la longueur, sauf Ṭālūt. Quand il se présenta chez Shamwīl, cette corne bouillonna. Il l''en oignit et le désigna roi sur eux. Il leur dit : {Allah l''a élu au-dessus de vous et lui a accru l''étendue de la science}, on a dit : dans l''affaire des guerres, et l''on a dit : non, de façon absolue ; {et du corps}, on a dit : la taille, et l''on a dit : la beauté. Ce qui ressort du contexte, c''est qu''il était le plus beau d''entre eux et le plus savant d''entre eux après leur prophète, sur lui la paix. {Et Allah donne Sa royauté à qui Il veut} : à Lui le jugement, à Lui la création et le commandement.'
+      en: '{He said: Allah has chosen him above you and increased him in breadth of knowledge and body.} It was said: Allah had revealed to Shamwil: whichever of the children of Israel has the height of this staff, and at whose coming before you this horn in which there is holy oil wells up, he is their king. They began to come in and measure themselves by that staff, and none of them was of its length but Talut. When he came before Shamwil, that horn welled up. He anointed him from it and appointed him king over them. He said to them: {Allah has chosen him above you and increased him in breadth of knowledge}, it was said: in the matter of wars, and it was said: no, without restriction; {and body}, it was said: height, and it was said: beauty. What appears from the context is that he was the most beautiful of them and the most knowing of them after their prophet, upon him be peace. {And Allah gives His kingship to whom He wills}: His is the judgement, and His are the creation and the command.'
+      id: '{Ia berkata: Sungguh Allah telah memilihnya di atas kalian dan menambahkan kepadanya keluasan dalam ilmu dan tubuh.} Dikatakan: Allah telah mewahyukan kepada Syamwil: siapa saja dari Bani Israil yang tingginya setinggi tongkat ini, dan apabila ia hadir di sisimu meluaplah tanduk ini yang di dalamnya ada minyak suci, maka dialah raja mereka. Mereka mulai masuk dan mengukur diri mereka dengan tongkat itu, dan tidak ada seorang pun dari mereka yang setinggi itu selain Thalut. Ketika ia hadir di sisi Syamwil, meluaplah tanduk itu. Ia meminyakinya darinya dan menetapkannya sebagai raja atas mereka. Ia berkata kepada mereka: {Sungguh Allah telah memilihnya di atas kalian dan menambahkan kepadanya keluasan dalam ilmu}, dikatakan: dalam perkara perang, dan dikatakan: bahkan secara mutlak; {dan tubuh}, dikatakan: tinggi, dan dikatakan: keelokan. Yang tampak dari susunan kalimat, ia yang paling elok dan paling berilmu dari mereka sesudah nabi mereka ''alaihissalam. {Dan Allah memberikan kerajaan-Nya kepada siapa yang Dia kehendaki}: milik-Nya keputusan, dan milik-Nya penciptaan dan perintah.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا فعل أكثرهم لما كتب عليهم القتال؟
+      fr: Que fit la plupart d'entre eux quand le combat leur fut prescrit ?
+      en: What did most of them do when fighting was prescribed for them?
+      id: Apa yang dilakukan kebanyakan mereka ketika diwajibkan berperang?
+    options:
+      ar:
+      - تولوا
+      - قاتلوا جميعا
+      - صاموا
+      - بنوا حصنا
+      fr:
+      - Ils tournèrent le dos
+      - Ils combattirent tous
+      - Ils jeûnèrent
+      - Ils bâtirent un fort
+      en:
+      - They turned back
+      - They all fought
+      - They fasted
+      - They built a fort
+      id:
+      - Mereka berpaling
+      - Mereka semua berperang
+      - Mereka berpuasa
+      - Mereka membangun benteng
+  - block: 2
+    question:
+      ar: بماذا اعترض بنو إسرائيل على ملك طالوت؟
+      fr: Que reprochèrent les fils d'Israël à Ṭālūt pour être roi ?
+      en: What did the children of Israel object to in Talut's being king?
+      id: Apa keberatan Bani Israil terhadap Thalut sebagai raja?
+    options:
+      ar:
+      - أنه فقير ليس من سبط الملك
+      - أنه صغير السن
+      - أنه مريض
+      - أنه من مصر
+      fr:
+      - D'être pauvre et hors de la tribu royale
+      - D'être trop jeune
+      - D'être malade
+      - D'être d'Égypte
+      en:
+      - That he was poor and not of the royal tribe
+      - That he was too young
+      - That he was ill
+      - That he was from Egypt
+      id:
+      - Bahwa ia miskin dan bukan dari suku raja
+      - Bahwa ia terlalu muda
+      - Bahwa ia sakit
+      - Bahwa ia dari Mesir
+  - block: 3
+    question:
+      ar: بماذا فضل الله طالوت عليهم؟
+      fr: En quoi Allah accrut-Il Ṭālūt ?
+      en: In what did Allah increase Talut?
+      id: Dalam hal apakah Allah menambahkan kepada Thalut?
+    options:
+      ar:
+      - في العلم والجسم
+      - في المال والذهب
+      - في عدد الأولاد
+      - في طول العمر
+      fr:
+      - Dans la science et le corps
+      - Dans la fortune et l'or
+      - Dans le nombre d'enfants
+      - Dans la longueur de vie
+      en:
+      - In knowledge and body
+      - In wealth and gold
+      - In number of children
+      - In length of life
+      id:
+      - Dalam ilmu dan tubuh
+      - Dalam harta dan emas
+      - Dalam jumlah anak
+      - Dalam panjang umur
+- id: shamwil.03
+  title:
+    ar: آية ملك طالوت
+    fr: 'Le signe de sa royauté : le coffre'
+    en: 'The sign of his kingship: the ark'
+    id: 'Tanda kerajaannya: tabut'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 7
+    quran_refs:
+    - 2:247-248
+    text_ar: ﴿وَاللهُ واسِعٌ عَلِيمٌ * وَقالَ لَهُمْ نَبِيُّهُمْ إِنَّ آيَةَ مُلْكِهِ أَنْ يَأْتِيَكُمُ التّابُوتُ فِيهِ سَكِينَةٌ مِنْ رَبِّكُمْ وَبَقِيَّةٌ مِمّا تَرَكَ آلُ مُوسى وَآلُ هارُونَ تَحْمِلُهُ الْمَلائِكَةُ إِنَّ فِي ذلِكَ لَآيَةً لَكُمْ إِنْ كُنْتُمْ مُؤْمِنِينَ﴾ وهذا أيضا من بركة ولاية هذا الرجل الصالح عليهم ويمنه عليهم أن يرد الله عليهم التابوت الّذي كان سلب منهم وقهرهم الأعداء عليه وقد كانوا ينصرون على أعدائهم بسببه
+    text:
+      fr: '{Et Allah est immense, très-savant. Et leur prophète leur dit : Le signe de sa royauté est que vous viendra le coffre où il y a une quiétude de votre Seigneur et un reste de ce qu''ont laissé la famille de Mūsā et la famille de Hārūn, porté par les anges. Il y a en cela un signe pour vous, si vous êtes croyants.} Cela aussi est de la bénédiction de l''autorité de cet homme vertueux sur eux et de sa faveur pour eux : qu''Allah leur rende le coffre qui leur avait été arraché et que les ennemis leur avaient pris de force, alors qu''ils recevaient par lui la victoire sur leurs ennemis.'
+      en: '{And Allah is vast, all-knowing. And their prophet said to them: The sign of his kingship is that there will come to you the ark in which is a tranquillity from your Lord and a remnant of what the family of Musa and the family of Harun left, carried by the angels. In that is a sign for you, if you are believers.} This too is of the blessing of this righteous man''s authority over them and his good fortune for them: that Allah return to them the ark that had been torn from them and that the enemies had taken from them by force, when they used to be given victory over their enemies by it.'
+      id: '{Dan Allah Mahaluas, Maha Mengetahui. Dan nabi mereka berkata kepada mereka: Sungguh tanda kerajaannya adalah datangnya tabut kepada kalian, di dalamnya ada ketenangan dari Tuhan kalian dan sisa dari apa yang ditinggalkan keluarga Musa dan keluarga Harun, dibawa oleh para malaikat. Sungguh pada yang demikian itu ada tanda bagi kalian, jika kalian orang-orang yang beriman.} Ini juga termasuk berkah kepemimpinan laki-laki saleh ini atas mereka dan keberuntungannya bagi mereka: bahwa Allah mengembalikan kepada mereka tabut yang telah dirampas dari mereka dan yang musuh menguasainya dari mereka dengan paksa, padahal mereka dahulu diberi kemenangan atas musuh-musuh mereka karenanya.'
+  - kind: variant
+    folded: true
+    page: 7
+    quran_refs:
+    - 2:248
+    - 2:248
+    text_ar: ﴿فِيهِ سَكِينَةٌ مِنْ رَبِّكُمْ﴾ قيل طشت من ذهب كان يغسل فيه صدور الأنبياء. وقيل السكينة مثل الريح الخجوج. وقيل صورتها مثل الهرة إذا صرخت في حال الحرب أيقن بنو إسرائيل بالنصر ﴿وَبَقِيَّةٌ مِمّا تَرَكَ آلُ مُوسى وَآلُ هارُونَ﴾ قيل كان فيه رضاض الألواح وشيء من المن الّذي كان نزل عليهم بالتيه
+    text:
+      fr: '{Où il y a une quiétude de votre Seigneur} : on a dit : une cuvette d''or où l''on lavait les poitrines des prophètes. On a dit : la quiétude est comme le vent violent. On a dit : sa forme est comme celle de la chatte : quand elle criait au moment de la guerre, les fils d''Israël étaient certains de la victoire. {Et un reste de ce qu''ont laissé la famille de Mūsā et la famille de Hārūn} : on a dit : il y avait les débris des tablettes et un peu de la manne qui descendait sur eux dans l''errance.'
+      en: '{In which is a tranquillity from your Lord}: it was said: a basin of gold in which the breasts of the prophets were washed. It was said: the tranquillity is like the violent wind. It was said: its form is like that of a cat: when it cried out at the time of war, the children of Israel were certain of victory. {And a remnant of what the family of Musa and the family of Harun left}: it was said: there were in it the fragments of the tablets and some of the manna that used to come down on them in the wandering.'
+      id: '{Di dalamnya ada ketenangan dari Tuhan kalian}: dikatakan: sebuah bejana dari emas tempat dibasuhnya dada para nabi. Dikatakan: ketenangan itu seperti angin yang kencang. Dikatakan: bentuknya seperti kucing: apabila ia berteriak pada saat perang, Bani Israil yakin akan kemenangan. {Dan sisa dari apa yang ditinggalkan keluarga Musa dan keluarga Harun}: dikatakan: di dalamnya ada pecahan lauh-lauh dan sedikit dari manna yang turun kepada mereka di padang pengembaraan.'
+  - kind: text
+    folded: false
+    page: 7
+    quran_refs:
+    - 2:248
+    - 2:248
+    text_ar: ﴿تَحْمِلُهُ الْمَلائِكَةُ﴾ أي تأتيكم به الملائكة يحملونه وأنتم ترون ذلك عيانا ليكون آية لله عليكم وحجة باهرة على صدق ما أقوله لكم وعلى صحة ولاية هذا الملك الصالح عليكم ولهذا قال ﴿إِنَّ فِي ذلِكَ لَآيَةً لَكُمْ إِنْ كُنْتُمْ مُؤْمِنِينَ﴾
+    text:
+      fr: '{Porté par les anges}, c''est-à-dire : les anges vous l''apporteront en le portant, et vous le verrez de vos yeux, pour que ce soit un signe d''Allah pour vous et un argument éclatant de la vérité de ce que je vous dis et de la justesse de l''autorité de ce roi vertueux sur vous. C''est pourquoi il a dit : {Il y a en cela un signe pour vous, si vous êtes croyants.}'
+      en: '{Carried by the angels}, that is: the angels will bring it to you, carrying it, and you will see that with your own eyes, that it may be a sign of Allah for you and a dazzling proof of the truth of what I say to you and of the correctness of this righteous king''s authority over you. This is why he said: {In that is a sign for you, if you are believers.}'
+      id: '{Dibawa oleh para malaikat}, yaitu para malaikat mendatangkannya kepada kalian dengan membawanya, dan kalian melihat itu dengan mata kepala, agar menjadi tanda Allah bagi kalian dan hujah yang terang atas kebenaran apa yang aku katakan kepada kalian dan atas sahnya kepemimpinan raja yang saleh ini atas kalian. Karena itu ia berkata: {Sungguh pada yang demikian itu ada tanda bagi kalian, jika kalian orang-orang yang beriman.}'
+  - kind: israiliyyat
+    folded: true
+    page: 7
+    quran_refs: []
+    text_ar: وقيل إنه لما غلب العمالقة على هذا التابوت وكان فيه ما ذكر من السكينة والبقية المباركة. وقيل كان فيه التوراة أيضا فلما استقر في أيديهم وضعوه تحت صنم لهم بأرضهم فلما أصبحوا إذا التابوت على رأس الصنم فوضعوه تحته فلما كان اليوم الثاني إذا التابوت فوق الصنم فلما تكرر هذا علموا أن هذا أمر من الله تعالى فأخرجوه من بلدهم وجعلوه في قرية من قراهم فأخذهم داء في رقابهم فلما طال عليهم هذا جعلوه في عجلة وربطوها في بقرتين وأرسلوهما فيقال إن الملائكة ساقتهما حتى جاءوا بهما ملأ بنى إسرائيل وهم ينظرون كما أخبرهم نبيهم بذلك فالله أعلم على أي صفة جاءت به الملائكة والظاهر أن الملائكة كانت تحمله بأنفسهم كما هو المفهوم بالجنود من الآية والله أعلم * وإن كان الأول قد ذكره كثير من المفسرين أو أكثرهم
+    text:
+      fr: 'On a dit : quand les Géants s''emparèrent de ce coffre, où il y avait ce qu''on a mentionné de la quiétude et du reste béni, et l''on a dit qu''il y avait aussi la Torah, et qu''il fut entre leurs mains, ils le posèrent sous une idole à eux, dans leur terre. Au matin, voilà que le coffre était sur la tête de l''idole. Ils le posèrent sous elle. Le deuxième jour, voilà que le coffre était au-dessus de l''idole. Quand cela se répéta, ils surent que c''était un ordre d''Allah le Très-Haut. Ils le sortirent de leur ville et le mirent dans une de leurs cités. Un mal les saisit alors au cou. Quand cela dura pour eux, ils le mirent sur un chariot, y attachèrent deux vaches et les lâchèrent. On dit que les anges les conduisirent, jusqu''à ce qu''ils les amenassent à l''assemblée des fils d''Israël, qui regardaient, comme leur prophète le leur avait annoncé. Allah sait mieux de quelle façon les anges l''apportèrent. Ce qui paraît, c''est que les anges le portaient eux-mêmes, comme on le comprend, par les armées, du verset. Allah sait mieux. Quoique le premier avis ait été mentionné par beaucoup de commentateurs, ou par la plupart d''entre eux.'
+      en: 'It was said: when the Giants got hold of this ark, in which was what has been mentioned of the tranquillity and the blessed remnant, and it was said that the Torah too was in it, and it was settled in their hands, they put it under an idol of theirs in their land. In the morning, there was the ark on the head of the idol. They put it under it. On the second day, there was the ark above the idol. When this was repeated, they knew that this was a command from Allah the Exalted. They took it out of their city and put it in one of their towns. A disease seized them in their necks. When this went on long for them, they put it on a cart, tied it to two cows and let them go. It is said that the angels drove them, until they brought them to the assembly of the children of Israel, who were looking on, as their prophet had told them of that. Allah knows best in what manner the angels brought it. What appears is that the angels carried it themselves, as is understood, by the armies, from the verse. Allah knows best. Although the first has been mentioned by many of the commentators, or most of them.'
+      id: 'Dikatakan: ketika bangsa Amalik menguasai tabut ini, sedang di dalamnya ada apa yang disebutkan berupa ketenangan dan sisa yang diberkahi, dan dikatakan di dalamnya juga ada Taurat, dan ia telah menetap di tangan mereka, mereka meletakkannya di bawah sebuah berhala mereka di negeri mereka. Ketika pagi, ternyata tabut itu berada di atas kepala berhala. Mereka meletakkannya di bawahnya. Pada hari kedua, ternyata tabut itu di atas berhala. Ketika ini berulang, mereka mengetahui bahwa ini perkara dari Allah Ta''ala. Mereka mengeluarkannya dari kota mereka dan meletakkannya di salah satu negeri mereka. Lalu mereka ditimpa penyakit di leher mereka. Ketika ini berlangsung lama, mereka meletakkannya di atas sebuah pedati, mengikatnya pada dua ekor sapi, dan melepaskan keduanya. Dikatakan bahwa para malaikat menggiring keduanya hingga membawa keduanya kepada pembesar Bani Israil sedang mereka melihat, sebagaimana nabi mereka memberitahukan hal itu kepada mereka. Allah lebih mengetahui dengan cara apa para malaikat mendatangkannya. Yang tampak, para malaikat membawanya sendiri, sebagaimana dipahami, dengan pasukan, dari ayat itu. Allah lebih mengetahui. Walaupun yang pertama telah disebutkan banyak ahli tafsir atau kebanyakan mereka.'
+  quiz:
+  - block: 0
+    question:
+      ar: ما آية ملك طالوت؟
+      fr: Quel fut le signe de la royauté de Ṭālūt ?
+      en: What was the sign of the kingship of Talut?
+      id: Apa tanda kerajaan Thalut?
+    options:
+      ar:
+      - أن يأتيهم التابوت
+      - أن ينشق القمر
+      - أن يجف النهر
+      - أن تمطر السماء ذهبا
+      fr:
+      - Que leur vienne le coffre
+      - Que la lune se fende
+      - Que le fleuve s'assèche
+      - Que le ciel pleuve de l'or
+      en:
+      - That the ark come to them
+      - That the moon split
+      - That the river dry up
+      - That the sky rain gold
+      id:
+      - Datangnya tabut kepada mereka
+      - Terbelahnya bulan
+      - Keringnya sungai
+      - Langit menghujankan emas
+  - block: 0
+    question:
+      ar: ماذا كان في التابوت من ربهم؟
+      fr: Qu'y avait-il dans le coffre, venant de leur Seigneur ?
+      en: What was in the ark from their Lord?
+      id: Apa yang ada dalam tabut dari Tuhan mereka?
+    options:
+      ar:
+      - سكينة
+      - سيف
+      - خاتم
+      - طعام
+      fr:
+      - Une quiétude
+      - Une épée
+      - Un anneau
+      - De la nourriture
+      en:
+      - A tranquillity
+      - A sword
+      - A ring
+      - Food
+      id:
+      - Ketenangan
+      - Pedang
+      - Cincin
+      - Makanan
+  - block: 2
+    question:
+      ar: من حمل التابوت إليهم؟
+      fr: Qui porta le coffre jusqu'à eux ?
+      en: Who carried the ark to them?
+      id: Siapakah yang membawa tabut kepada mereka?
+    options:
+      ar:
+      - الملائكة
+      - الجن
+      - التجار
+      - جنود جالوت
+      fr:
+      - Les anges
+      - Les djinns
+      - Les marchands
+      - Les soldats de Jālūt
+      en:
+      - The angels
+      - The jinn
+      - The merchants
+      - The soldiers of Jalut
+      id:
+      - Para malaikat
+      - Bangsa jin
+      - Para pedagang
+      - Tentara Jalut
+- id: shamwil.04
+  title:
+    ar: اختبار النهر
+    fr: L'épreuve du fleuve
+    en: The test of the river
+    id: Ujian sungai
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 7
+    quran_refs:
+    - 2:249
+    - 2:249
+    text_ar: ﴿فَلَمّا فَصَلَ طالُوتُ بِالْجُنُودِ قالَ إِنَّ اللهَ مُبْتَلِيكُمْ بِنَهَرٍ فَمَنْ شَرِبَ مِنْهُ فَلَيْسَ مِنِّي وَمَنْ لَمْ يَطْعَمْهُ فَإِنَّهُ مِنِّي إِلاّ مَنِ اِغْتَرَفَ غُرْفَةً بِيَدِهِ﴾. قال ابن عباس وكثير من المفسرين هذا النهر هو نهر الأردن وهو المسمى بالشريعة فكان من أمر طالوت بجنوده عند هذا النهر عن أمر نبي الله له عن أمر الله له اختبارا وامتحانا أن من شرب من هذا النهر فلا يصحبنى في هذه الغزوة ولا يصحبنى إلا من لم يطعمه إلا غرفة في يده. قال الله تعالى ﴿فَشَرِبُوا مِنْهُ إِلاّ قَلِيلاً مِنْهُمْ﴾.
+    text:
+      fr: '{Quand Ṭālūt partit avec les armées, il dit : Allah va vous éprouver par un fleuve. Celui qui en boit n''est pas des miens, et celui qui n''en goûte pas est des miens, sauf celui qui y puise un creux de sa main.} Ibn ʿAbbās et beaucoup de commentateurs ont dit : ce fleuve est le Jourdain, que l''on nomme ash-Sharīʿa. L''affaire de Ṭālūt avec ses armées, à ce fleuve, fut, sur l''ordre que lui en donna le prophète d''Allah, sur l''ordre que lui en donna Allah, comme épreuve et comme examen, ceci : que celui qui boit de ce fleuve ne m''accompagne pas dans cette campagne, et que ne m''accompagne que celui qui n''en goûte qu''un creux dans sa main. Allah le Très-Haut a dit : {Ils en burent, sauf un petit nombre d''entre eux.}'
+      en: '{When Talut set out with the armies, he said: Allah will test you by a river. Whoever drinks of it is not of mine, and whoever does not taste it is of mine, except one who scoops up a handful with his hand.} Ibn ''Abbas and many of the commentators said: this river is the river Jordan, which is named ash-Shari''a. The affair of Talut with his armies at this river, by the command of the prophet of Allah to him, by the command of Allah to him, as a trial and a test, was that whoever drinks of this river is not to accompany me in this campaign, and none is to accompany me but one who tastes of it only a handful in his hand. Allah the Exalted said: {They drank of it, except a few of them.}'
+      id: '{Maka ketika Thalut berangkat bersama pasukan, ia berkata: Sungguh Allah akan menguji kalian dengan sebuah sungai. Maka siapa yang minum darinya, ia bukan dariku, dan siapa yang tidak merasainya, ia dariku, kecuali orang yang menciduk seciduk dengan tangannya.} Ibnu ''Abbas dan banyak ahli tafsir berkata: sungai ini adalah sungai Yordan, yang dinamakan asy-Syari''ah. Perkara Thalut dengan pasukannya di sungai ini, atas perintah nabi Allah kepadanya, atas perintah Allah kepadanya, sebagai ujian dan cobaan, adalah bahwa siapa yang minum dari sungai ini, janganlah ia menyertaiku dalam peperangan ini, dan tidak menyertaiku kecuali orang yang tidak merasainya selain seciduk di tangannya. Allah Ta''ala berfirman: {Lalu mereka minum darinya, kecuali sedikit dari mereka.}'
+  - kind: variant
+    folded: true
+    page: 8
+    quran_refs: []
+    text_ar: قال السدي كان الجيش ثمانين ألفا فشرب منه ستة وسبعون ألفا فبقي معه أربعة آلاف كذا قال *
+    text:
+      fr: 'As-Suddī a dit : l''armée était de quatre-vingt mille. Soixante-seize mille en burent, et quatre mille restèrent avec lui. C''est ce qu''il a dit.'
+      en: 'As-Suddi said: the army was eighty thousand. Seventy-six thousand drank of it, and four thousand remained with him. So he said.'
+      id: 'As-Suddi berkata: pasukan itu delapan puluh ribu. Tujuh puluh enam ribu minum darinya, dan tinggal bersamanya empat ribu. Demikian ia berkata.'
+  - kind: text
+    folded: false
+    page: 8
+    quran_refs: []
+    text_ar: وقد روى البخاري في صحيحه من حديث إسرائيل وزهير والثوري عن أبى إسحاق عن البراء بن عازب قال كنا أصحاب محمد ﷺ نتحدث أن عدة أصحاب بدر على عدة أصحاب طالوت الذين جاوزوا معه النهر ولم يجاوز معه إلا بضعة عشر وثلاثمائة مؤمن.
+    text:
+      fr: 'Al-Bukhārī a rapporté dans son Recueil authentique, du hadith d''Isrāʾīl, de Zuhayr et d''ath-Thawrī, d''après Abū Isḥāq, d''après al-Barāʾ ibn ʿĀzib, qui a dit : nous, les Compagnons de Muḥammad, qu''Allah prie sur lui et le salue, disions que le nombre des gens de Badr était celui des compagnons de Ṭālūt qui franchirent le fleuve avec lui ; et ne le franchirent avec lui que trois cent dix et quelques croyants.'
+      en: 'Al-Bukhari reported in his Sahih, from the hadith of Isra''il, Zuhayr and ath-Thawri, from Abu Ishaq, from al-Bara'' ibn ''Azib, who said: we, the Companions of Muhammad, may Allah bless him and grant him peace, used to say that the number of the people of Badr was the number of the companions of Talut who crossed the river with him; and there crossed with him only three hundred and some ten believers.'
+      id: 'Al-Bukhari meriwayatkan dalam kitab Shahih-nya, dari hadis Isra''il, Zuhair, dan ats-Tsauri, dari Abu Ishaq, dari al-Bara'' bin ''Azib, ia berkata: kami, para sahabat Muhammad shallallahu ''alaihi wa sallam, membicarakan bahwa jumlah para peserta Badar adalah sejumlah sahabat Thalut yang menyeberangi sungai bersamanya; dan tidak menyeberang bersamanya kecuali tiga ratus belasan orang mukmin.'
+  - kind: discussion
+    folded: true
+    page: 8
+    quran_refs: []
+    text_ar: وقول السدي أن عدة الجيش كانوا ثمانين ألفا فيه نظر لأن أرض بيت المقدس لا تحتمل أن يجتمع فيها جيش مقاتلة يبلغون ثمانين ألفا والله أعلم.
+    text:
+      fr: La parole d'as-Suddī, que l'armée comptait quatre-vingt mille hommes, est discutable, car la terre de Bayt al-Maqdis ne supporte pas que s'y rassemble une armée de combattants atteignant quatre-vingt mille. Allah sait mieux.
+      en: The words of as-Suddi, that the army numbered eighty thousand, are open to question, for the land of Bayt al-Maqdis does not bear that an army of fighters reaching eighty thousand gather in it. Allah knows best.
+      id: Perkataan as-Suddi bahwa jumlah pasukan itu delapan puluh ribu perlu ditinjau, karena negeri Baitul Maqdis tidak memuat berkumpulnya pasukan tempur yang mencapai delapan puluh ribu. Allah lebih mengetahui.
+  - kind: text
+    folded: false
+    page: 8
+    quran_refs:
+    - 2:249
+    - 2:249
+    text_ar: قال الله تعالى ﴿فَلَمّا جاوَزَهُ هُوَ وَالَّذِينَ آمَنُوا مَعَهُ قالُوا لا طاقَةَ لَنَا الْيَوْمَ بِجالُوتَ وَجُنُودِهِ﴾ أي استقلوا أنفسهم واستضعفوها عن مقاومة أعدائهم بالنسبة الى قلتهم وكثرة عدد عدوهم ﴿قالَ الَّذِينَ يَظُنُّونَ أَنَّهُمْ مُلاقُوا اللهِ كَمْ مِنْ فِئَةٍ قَلِيلَةٍ غَلَبَتْ فِئَةً كَثِيرَةً بِإِذْنِ اللهِ وَاللهُ مَعَ الصّابِرِينَ﴾ يعنى بها الفرسان منهم. والفرسان أهل الايمان والإيقان الصابرون على الجلاد والجدال والطعان.
+    text:
+      fr: 'Allah le Très-Haut a dit : {Quand il l''eut franchi, lui et ceux qui avaient cru avec lui, ils dirent : Nous n''avons pas de force aujourd''hui contre Jālūt et ses armées}, c''est-à-dire qu''ils se jugèrent peu nombreux et se tinrent pour trop faibles pour résister à leurs ennemis, eu égard à leur petit nombre et au grand nombre de leur ennemi. {Ceux qui étaient certains de rencontrer Allah dirent : Combien de fois une petite troupe a vaincu une grande troupe, par la permission d''Allah ! Et Allah est avec les patients.} Il veut dire par là les cavaliers d''entre eux. Et les cavaliers sont les gens de la foi et de la certitude, patients dans la lutte, la dispute et les coups de lance.'
+      en: 'Allah the Exalted said: {When he had crossed it, he and those who believed with him, they said: We have no strength today against Jalut and his armies}, that is, they counted themselves few and held themselves too weak to resist their enemies, in view of their small number and the great number of their enemy. {Those who were certain that they would meet Allah said: How many a small band has overcome a large band by the permission of Allah! And Allah is with the patient.} He means by it the horsemen among them. And the horsemen are the people of faith and certainty, patient in fight, dispute and thrusts of the lance.'
+      id: 'Allah Ta''ala berfirman: {Maka ketika ia telah menyeberanginya, ia dan orang-orang yang beriman bersamanya, mereka berkata: Tidak ada kesanggupan bagi kami hari ini menghadapi Jalut dan pasukannya}, yaitu mereka menganggap diri mereka sedikit dan lemah untuk melawan musuh-musuh mereka, mengingat sedikitnya mereka dan banyaknya jumlah musuh mereka. {Orang-orang yang yakin akan bertemu Allah berkata: Berapa banyak kelompok kecil mengalahkan kelompok besar dengan izin Allah! Dan Allah bersama orang-orang yang sabar.} Maksudnya para penunggang kuda dari mereka. Dan para penunggang kuda itu ahli iman dan keyakinan, yang sabar dalam perkelahian, perdebatan, dan tikaman tombak.'
+  - kind: text
+    folded: false
+    page: 8
+    quran_refs:
+    - 2:250
+    - 2:251
+    - 3:123
+    text_ar: ﴿وَلَمّا بَرَزُوا لِجالُوتَ وَجُنُودِهِ قالُوا رَبَّنا أَفْرِغْ عَلَيْنا صَبْراً وَثَبِّتْ أَقْدامَنا وَاُنْصُرْنا عَلَى الْقَوْمِ الْكافِرِينَ﴾ طلبوا من الله أن يفرغ عليهم الصبر أي يغمرهم به من فوقهم فتستقر قلوبهم ولا تقلق وأن يثبت أقدامهم في مجال الحرب ومعترك الابطال وحومة الوغى والدعاء الى النزال فسألوا التثبت الظاهر والباطن وأن ينزل عليهم النصر على أعدائهم وأعدائه من الكافرين الجاحدين بآياته وآلائه فأجابهم العظيم القدير السميع البصير الحكيم الخبير الى ما سألوا وأنا لهم ما اليه فيه رغبوا ولهذا قال ﴿فَهَزَمُوهُمْ بِإِذْنِ اللهِ﴾ أي بحول الله لا بحولهم وبقوة الله ونصره لا بقوتهم وعددهم مع كثرة أعدائهم وكمال عددهم كما قال تعالى ﴿وَلَقَدْ نَصَرَكُمُ اللهُ بِبَدْرٍ وَأَنْتُمْ أَذِلَّةٌ فَاتَّقُوا اللهَ لَعَلَّكُمْ تَشْكُرُونَ﴾
+    text:
+      fr: '{Et quand ils parurent devant Jālūt et ses armées, ils dirent : Notre Seigneur, déverse sur nous la patience, affermis nos pas et donne-nous la victoire sur le peuple mécréant.} Ils demandèrent à Allah de déverser sur eux la patience, c''est-à-dire de les en recouvrir d''en haut, pour que leurs cœurs se posent et ne s''agitent pas, et d''affermir leurs pas dans le champ de la guerre, la mêlée des héros, le tumulte du combat et l''appel au duel. Ils demandèrent donc l''affermissement apparent et intérieur, et de faire descendre sur eux la victoire sur leurs ennemis et Ses ennemis, d''entre les mécréants qui nient Ses signes et Ses bienfaits. L''Immense, le Puissant, Celui qui entend, Celui qui voit, le Sage, le Bien-Informé les exauça en ce qu''ils demandaient et leur accorda ce qu''ils désiraient. C''est pourquoi Il a dit : {Ils les mirent en déroute, par la permission d''Allah}, c''est-à-dire par la puissance d''Allah, non par leur puissance, et par la force d''Allah et Son secours, non par leur force et leur nombre, malgré le grand nombre de leurs ennemis et leur équipement complet, comme a dit le Très-Haut : {Allah vous a donné la victoire à Badr, alors que vous étiez faibles. Craignez donc Allah, afin que vous soyez reconnaissants}.'
+      en: '{And when they came out before Jalut and his armies, they said: Our Lord, pour out patience upon us, make firm our feet and help us against the disbelieving people.} They asked Allah to pour out patience upon them, that is, to cover them with it from above, that their hearts settle and not be disturbed, and to make firm their feet in the field of war, the press of heroes, the thick of battle and the call to single combat. So they asked for outward and inward firmness, and that He send down on them victory over their enemies and His enemies, of the disbelievers who deny His signs and His favours. The Immense, the Powerful, the All-Hearing, the All-Seeing, the Wise, the All-Aware answered them in what they asked and granted them what they desired. This is why He said: {They routed them by the permission of Allah}, that is, by the might of Allah, not by their might, and by the strength of Allah and His help, not by their strength and their number, for all the great number of their enemies and their full equipment, as the Exalted said: {Allah gave you victory at Badr when you were weak. So be mindful of Allah, that you may be thankful}.'
+      id: '{Dan ketika mereka tampil di hadapan Jalut dan pasukannya, mereka berkata: Tuhan kami, tuangkanlah kesabaran atas kami, teguhkanlah langkah kami, dan tolonglah kami menghadapi kaum yang kafir.} Mereka memohon kepada Allah agar menuangkan kesabaran atas mereka, yaitu meliputi mereka dengannya dari atas mereka, sehingga hati mereka tenang dan tidak gelisah, dan agar meneguhkan langkah mereka di medan perang, pergulatan para pahlawan, kancah pertempuran, dan seruan untuk bertanding. Mereka memohon keteguhan lahir dan batin, dan agar Dia menurunkan kepada mereka kemenangan atas musuh-musuh mereka dan musuh-musuh-Nya dari orang-orang kafir yang mengingkari ayat-ayat-Nya dan nikmat-nikmat-Nya. Yang Mahaagung, Mahakuasa, Maha Mendengar, Maha Melihat, Mahabijaksana, Mahateliti mengabulkan apa yang mereka minta dan memberikan kepada mereka apa yang mereka inginkan. Karena itu Dia berfirman: {Maka mereka mengalahkan mereka dengan izin Allah}, yaitu dengan daya Allah, bukan dengan daya mereka, dan dengan kekuatan Allah dan pertolongan-Nya, bukan dengan kekuatan dan jumlah mereka, padahal banyak musuh mereka dan lengkap perlengkapan mereka, sebagaimana Allah Ta''ala berfirman: {Dan sungguh Allah telah menolong kalian di Badar ketika kalian lemah. Maka bertakwalah kepada Allah agar kalian bersyukur}.'
+  quiz:
+  - block: 0
+    question:
+      ar: بماذا ابتلى الله جنود طالوت؟
+      fr: Par quoi Allah éprouva-t-Il les armées de Ṭālūt ?
+      en: By what did Allah test the armies of Talut?
+      id: Dengan apakah Allah menguji pasukan Thalut?
+    options:
+      ar:
+      - بنهر
+      - بالجوع
+      - بالبرد
+      - بالجراد
+      fr:
+      - Par un fleuve
+      - Par la faim
+      - Par le froid
+      - Par les sauterelles
+      en:
+      - By a river
+      - By hunger
+      - By cold
+      - By locusts
+      id:
+      - Dengan sebuah sungai
+      - Dengan kelaparan
+      - Dengan dingin
+      - Dengan belalang
+  - block: 2
+    question:
+      ar: كم كان عدد الذين جاوزوا النهر مع طالوت؟
+      fr: Combien franchirent le fleuve avec Ṭālūt ?
+      en: How many crossed the river with Talut?
+      id: Berapa orang yang menyeberangi sungai bersama Thalut?
+    options:
+      ar:
+      - بضعة عشر وثلاثمائة
+      - ثمانون ألفا
+      - ألف
+      - سبعون
+      fr:
+      - Trois cent dix et quelques
+      - Quatre-vingt mille
+      - Mille
+      - Soixante-dix
+      en:
+      - Three hundred and some ten
+      - Eighty thousand
+      - A thousand
+      - Seventy
+      id:
+      - Tiga ratus belasan
+      - Delapan puluh ribu
+      - Seribu
+      - Tujuh puluh
+  - block: 5
+    question:
+      ar: ماذا سألوا الله حين برزوا لجالوت؟
+      fr: Que demandèrent-ils à Allah devant Jālūt ?
+      en: What did they ask of Allah before Jalut?
+      id: Apa yang mereka mohon kepada Allah di hadapan Jalut?
+    options:
+      ar:
+      - الصبر وثبات الأقدام والنصر
+      - المال والأولاد
+      - الرجوع إلى بلادهم
+      - نزول المطر
+      fr:
+      - La patience, des pas fermes et la victoire
+      - Des biens et des enfants
+      - Le retour chez eux
+      - La pluie
+      en:
+      - Patience, firm feet and victory
+      - Wealth and children
+      - To go back home
+      - Rain
+      id:
+      - Kesabaran, keteguhan langkah, dan kemenangan
+      - Harta dan anak
+      - Kembali ke negeri mereka
+      - Hujan
+- id: shamwil.05
+  title:
+    ar: داود يقتل جالوت
+    fr: Dāwūd tue Jālūt
+    en: Dawud kills Jalut
+    id: Dawud membunuh Jalut
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 8
+    quran_refs:
+    - 2:251
+    text_ar: وقوله تعالى ﴿وَقَتَلَ داوُدُ جالُوتَ وَآتاهُ اللهُ الْمُلْكَ وَالْحِكْمَةَ وَعَلَّمَهُ مِمّا يَشاءُ﴾ فيه دلالة على شجاعة داود عليه السلام وانه قتله قتلا أذل به جنده وكسره ولا أعظم من غزوة يقتل فيها ملك عدوه فيغنم بسبب ذلك الأموال الجزيلة ويأسر الابطال والشجعان والأقران وتعلو كلمة الايمان على الأوثان ويدال لأولياء الله على أعدائه. ويظهر الدين الحق على الباطل وأوليائه *
+    text:
+      fr: 'Et Sa parole, au Très-Haut : {Dāwūd tua Jālūt, et Allah lui donna la royauté et la sagesse et lui enseigna de ce qu''Il veut}. Il y a là une indication de la bravoure de Dāwūd, sur lui la paix, et de ce qu''il le tua d''une mort par laquelle il humilia ses armées et brisa ses troupes. Il n''est pas de campagne plus grande que celle où il tue le roi de son ennemi, prend en butin par cela des biens abondants, capture les héros, les braves et les pairs, où la parole de la foi s''élève au-dessus des idoles, où les alliés d''Allah ont le dessus sur Ses ennemis, et où la religion de la vérité paraît au-dessus du faux et de ses alliés.'
+      en: 'And His words, the Exalted: {Dawud killed Jalut, and Allah gave him kingship and wisdom and taught him of what He wills}. In it is an indication of the bravery of Dawud, upon him be peace, and that he killed him with a killing by which he humbled his army and broke his troops. There is no campaign greater than one in which he kills the king of his enemy, takes as booty because of that abundant wealth, captures the heroes, the brave and the peers, in which the word of faith rises above the idols, the friends of Allah have the upper hand over His enemies, and the religion of truth appears above falsehood and its friends.'
+      id: 'Dan firman Allah Ta''ala: {Dan Dawud membunuh Jalut, dan Allah memberinya kerajaan dan hikmah serta mengajarinya dari apa yang Dia kehendaki}. Di dalamnya ada petunjuk atas keberanian Dawud ''alaihissalam dan bahwa ia membunuhnya dengan pembunuhan yang dengannya ia menghinakan tentaranya dan mematahkan pasukannya. Tidak ada peperangan yang lebih agung daripada peperangan yang di dalamnya ia membunuh raja musuhnya, sehingga karenanya ia memperoleh harta rampasan yang melimpah, menawan para pahlawan, para pemberani, dan para tandingan, kalimat iman meninggi atas berhala-berhala, para wali Allah menang atas musuh-musuh-Nya, dan agama yang benar tampak di atas kebatilan dan para walinya.'
+  - kind: israiliyyat
+    folded: true
+    page: 8
+    quran_refs: []
+    text_ar: وقد ذكر السدي فيما يرويه أن داود عليه السلام كان أصغر أولاد أبيه وكانوا ثلاثة عشر ذكرا كان سمع طالوت ملك بنى إسرائيل وهو يحرض بنى إسرائيل على قتل جالوت وجنوده وهو يقول من قتل جالوت زوجته بابنتي وأشركته في ملكي وكان داود عليه السلام يرمى بالقذافة وهو المقلاع رميا عظيما فبينا هو سائر مع بنى إسرائيل إذ ناداه حجر أن خذني فان بى تقتل جالوت فأخذه ثم حجر آخر كذلك ثم آخر كذلك فأخذ الثلاثة في مخلاته فلما تواجه الصفان برز جالوت ودعا الى نفسه فتقدم اليه داود فقال له ارجع فانى أكره قتلك فقال لكنى أحب قتلك وأخذ تلك الأحجار الثلاثة فوضعها في القذافة ثم أدارها فصارت الثلاثة حجرا واحدا. ثم رمى بها جالوت ففلق رأسه وفر جيشه منهزما فوفى له طالوت بما وعده فزوجه ابنته وأجرى حكمه في ملكه وعظم داود عليه السلام عند بنى إسرائيل وأحبوه ومالوا اليه أكثر من طالوت
+    text:
+      fr: 'As-Suddī a mentionné, dans ce qu''il rapporte, que Dāwūd, sur lui la paix, était le plus petit des enfants de son père, qui étaient treize garçons. Il avait entendu Ṭālūt, le roi des fils d''Israël, inciter les fils d''Israël à tuer Jālūt et ses armées, en disant : celui qui tuera Jālūt, je lui ferai épouser ma fille et l''associerai à ma royauté. Dāwūd, sur lui la paix, tirait avec la qadhdhāfa, et c''est la fronde, d''un tir immense. Tandis qu''il marchait avec les fils d''Israël, une pierre l''appela : prends-moi, car c''est par moi que tu tueras Jālūt. Il la prit, puis une autre pierre de même, puis une autre de même. Il prit les trois dans sa besace. Quand les deux rangs se firent face, Jālūt s''avança et appela à se mesurer à lui. Dāwūd s''avança vers lui. Il lui dit : retourne, car je répugne à te tuer. Il dit : mais moi, j''aime à te tuer. Il prit ces trois pierres, les mit dans la fronde, puis la fit tourner : les trois devinrent une seule pierre. Puis il en frappa Jālūt, lui fendit la tête, et son armée s''enfuit en déroute. Ṭālūt tint envers lui sa promesse : il lui fit épouser sa fille et donna cours à son autorité dans son royaume. Dāwūd, sur lui la paix, devint immense aux yeux des fils d''Israël, qui l''aimèrent et penchèrent vers lui plus que vers Ṭālūt.'
+      en: 'As-Suddi mentioned, in what he reports, that Dawud, upon him be peace, was the youngest of the children of his father, who were thirteen males. He had heard Talut, the king of the children of Israel, urging the children of Israel to kill Jalut and his armies, saying: whoever kills Jalut, I will marry him to my daughter and give him a share in my kingship. Dawud, upon him be peace, used to shoot with the qadhdhafa, and it is the sling, an immense shot. While he was marching with the children of Israel, a stone called to him: take me, for by me you will kill Jalut. He took it, then another stone likewise, then another likewise. He took the three in his bag. When the two ranks faced each other, Jalut came out and called for a match with himself. Dawud came forward to him. He said to him: go back, for I dislike to kill you. He said: but I love to kill you. He took those three stones, put them in the sling, then whirled it: the three became one stone. Then he shot Jalut with it, split his head, and his army fled in rout. Talut kept to him what he had promised: he married him to his daughter and gave effect to his authority in his kingdom. Dawud, upon him be peace, became great in the eyes of the children of Israel, who loved him and leaned to him more than to Talut.'
+      id: 'As-Suddi menyebutkan dalam apa yang ia riwayatkan bahwa Dawud ''alaihissalam adalah yang terkecil dari anak-anak bapaknya, yang berjumlah tiga belas laki-laki. Ia telah mendengar Thalut, raja Bani Israil, mendorong Bani Israil untuk membunuh Jalut dan pasukannya sambil berkata: siapa yang membunuh Jalut, aku nikahkan ia dengan putriku dan aku sertakan ia dalam kerajaanku. Dawud ''alaihissalam biasa melempar dengan qadzdzafah, yaitu pengumban, dengan lemparan yang hebat. Ketika ia berjalan bersama Bani Israil, sebuah batu memanggilnya: ambillah aku, karena denganku engkau akan membunuh Jalut. Ia mengambilnya, kemudian batu yang lain demikian pula, kemudian yang lain demikian pula. Ia mengambil ketiganya dalam kantongnya. Ketika kedua barisan berhadapan, Jalut tampil dan menantang untuk melawannya. Dawud maju kepadanya. Ia berkata kepadanya: kembalilah, karena aku tidak suka membunuhmu. Ia berkata: tetapi aku suka membunuhmu. Ia mengambil ketiga batu itu, meletakkannya dalam pengumban, kemudian memutarnya, lalu ketiganya menjadi satu batu. Kemudian ia melempar Jalut dengannya, membelah kepalanya, dan pasukannya lari tercerai-berai. Thalut memenuhi kepadanya apa yang dijanjikannya: ia menikahkannya dengan putrinya dan memberlakukan keputusannya dalam kerajaannya. Dawud ''alaihissalam menjadi agung di sisi Bani Israil, mereka mencintainya dan condong kepadanya lebih daripada kepada Thalut.'
+  - kind: israiliyyat
+    folded: true
+    page: 9
+    quran_refs:
+    - 2:251
+    text_ar: فذكروا أن طالوت حسده وأراد قتله واحتال على ذلك فلم يصل اليه وجعل العلماء ينهون طالوت عن قتل داود فتسلط عليهم فقتلهم حتى لم يبق منهم إلا القليل. ثم حصل له توبة وندم وإقلاع عما سلف منه وجعل يكثر من البكاء ويخرج الى الجبانة فيبكي حتى يبل الثرى بدموعه فنودي ذات يوم من الجبانة أن يا طالوت قتلتنا ونحن أحياء وآذيتنا ونحن أموات فازداد لذلك بكاؤه وخوفه واشتد وجله ثم جعل يسأل عن عالم يسأله عن أمره وهل له من توبة فقيل له وهل أبقيت عالما؟ حتى دل على امرأة من العابدات فأخذته فذهبت به الى قبر يوشع عليه السلام قالوا فدعت الله فقام يوشع من قبره فقال أقامت القيامة فقالت لا ولكن هذا طالوت يسألك هل له من توبة فقال نعم ينخلع من الملك ويذهب فيقاتل في سبيل الله حتى يقتل. ثم عاد ميتا فترك الملك لداود عليه السلام وذهب ومعه ثلاثة عشر من أولاده فقاتلوا في سبيل الله حتى قتلوا قالوا فذلك قوله ﴿وَآتاهُ اللهُ الْمُلْكَ وَالْحِكْمَةَ وَعَلَّمَهُ مِمّا يَشاءُ﴾ هكذا ذكره ابن جرير في تاريخه من طريق السدي باسناده. وفي بعض هذا نظر ونكارة والله أعلم.
+    text:
+      fr: 'Ils ont mentionné que Ṭālūt l''envia, voulut le tuer et usa de ruse pour cela, sans parvenir jusqu''à lui. Les savants se mirent à interdire à Ṭālūt de tuer Dāwūd. Il s''en prit à eux et les tua, jusqu''à ce qu''il n''en restât que peu. Puis il lui vint un repentir, un regret et un renoncement à ce qu''il avait commis. Il se mit à pleurer beaucoup, à sortir au cimetière et à y pleurer jusqu''à mouiller le sol de ses larmes. Un jour, il fut appelé du cimetière : ô Ṭālūt, tu nous as tués quand nous étions vivants, et tu nous as fait du mal quand nous étions morts. Ses pleurs et sa peur en redoublèrent, et son effroi devint plus fort. Puis il se mit à chercher un savant à interroger sur son affaire : y avait-il pour lui un repentir ? On lui dit : et as-tu laissé un savant ? On finit par lui indiquer une femme d''entre les adoratrices. Elle le prit et l''emmena à la tombe de Yūshaʿ, sur lui la paix. Ils ont dit : elle invoqua Allah, et Yūshaʿ se leva de sa tombe et dit : l''Heure de la résurrection est-elle venue ? Elle dit : non, mais voici Ṭālūt, qui te demande s''il y a pour lui un repentir. Il dit : oui, qu''il se dépouille de la royauté et aille combattre dans le sentier d''Allah jusqu''à être tué. Puis il redevint mort. Il laissa la royauté à Dāwūd, sur lui la paix, et s''en alla, avec treize de ses enfants. Ils combattirent dans le sentier d''Allah jusqu''à être tués. Ils ont dit : c''est là Sa parole {et Allah lui donna la royauté et la sagesse et lui enseigna de ce qu''Il veut}. C''est ainsi qu''Ibn Jarīr l''a mentionné dans son Histoire, par la voie d''as-Suddī, avec sa chaîne. Une partie de cela est discutable et désavouée. Allah sait mieux.'
+      en: 'They mentioned that Talut envied him, wanted to kill him and used a trick for that, but did not get to him. The scholars began to forbid Talut to kill Dawud. He fell upon them and killed them, until only a few of them remained. Then there came to him repentance, regret and a giving up of what he had done before. He began to weep much, to go out to the graveyard and weep until he wet the ground with his tears. He was called one day from the graveyard: O Talut, you killed us when we were alive, and you harmed us when we were dead. His weeping and his fear grew by that, and his dread became stronger. Then he began to ask for a scholar whom he might question about his affair and whether there was repentance for him. It was said to him: and have you left any scholar? At last he was directed to a woman of the worshippers. She took him and went with him to the grave of Yusha'', upon him be peace. They said: she prayed to Allah, and Yusha'' rose from his grave and said: has the resurrection come? She said: no, but this is Talut, who asks you whether there is repentance for him. He said: yes, let him cast off the kingship and go and fight in the way of Allah until he is killed. Then he went back to being dead. He left the kingship to Dawud, upon him be peace, and went, and with him thirteen of his children. They fought in the way of Allah until they were killed. They said: that is His words {and Allah gave him kingship and wisdom and taught him of what He wills}. So Ibn Jarir mentioned it in his History by the way of as-Suddi with his chain. Some of this is open to question and disavowed. Allah knows best.'
+      id: 'Mereka menyebutkan bahwa Thalut mendengkinya, hendak membunuhnya, dan melakukan tipu daya untuk itu, tetapi tidak sampai kepadanya. Para ulama mulai melarang Thalut membunuh Dawud. Ia bertindak keras terhadap mereka dan membunuh mereka hingga tidak tersisa dari mereka kecuali sedikit. Kemudian datang kepadanya tobat, penyesalan, dan meninggalkan apa yang telah lalu darinya. Ia mulai banyak menangis, keluar ke pekuburan, dan menangis hingga membasahi tanah dengan air matanya. Pada suatu hari ia dipanggil dari pekuburan: wahai Thalut, engkau membunuh kami ketika kami hidup dan menyakiti kami ketika kami mati. Karena itu bertambahlah tangisnya dan takutnya, dan semakin kuat gentarnya. Kemudian ia mulai mencari seorang alim untuk ditanyainya tentang perkaranya dan apakah ada tobat baginya. Dikatakan kepadanya: dan apakah engkau menyisakan seorang alim? Hingga ia ditunjukkan kepada seorang perempuan ahli ibadah. Ia membawanya pergi ke kubur Yusya'' ''alaihissalam. Mereka berkata: ia berdoa kepada Allah, lalu Yusya'' berdiri dari kuburnya dan berkata: apakah kiamat telah terjadi? Ia berkata: tidak, tetapi ini Thalut bertanya kepadamu apakah ada tobat baginya. Ia berkata: ya, ia melepaskan diri dari kerajaan dan pergi berperang di jalan Allah hingga terbunuh. Kemudian ia kembali mati. Thalut meninggalkan kerajaan kepada Dawud ''alaihissalam dan pergi bersama tiga belas anaknya. Mereka berperang di jalan Allah hingga terbunuh. Mereka berkata: itulah firman-Nya {dan Allah memberinya kerajaan dan hikmah serta mengajarinya dari apa yang Dia kehendaki}. Demikian Ibnu Jarir menyebutkannya dalam Tarikh-nya melalui jalur as-Suddi dengan sanadnya. Pada sebagian ini ada yang perlu ditinjau dan mungkar. Allah lebih mengetahui.'
+  - kind: variant
+    folded: true
+    page: 9
+    quran_refs: []
+    text_ar: وقال محمد بن إسحاق النبي الّذي بعث فأخبر طالوت بتوبته هو اليسع بن أخطوب حكاه ابن جرير أيضا. وذكر الثعلبي انها أتت به الى قبرا شمويل فعاتبه على ما صنع بعده من الأمور وهذا أنسب. ولعله انما رآه في النوم لا أنه قام من القبر حيا فان هذا انما يكون معجزة لنبي وتلك المرأة لم تكن نبية والله أعلم * وزعم أهل التوراة أن مدة ملك طالوت الى أن قتل مع أولاده أربعون سنة فالله أعلم *
+    text:
+      fr: 'Muḥammad ibn Isḥāq a dit : le prophète qui fut ressuscité et informa Ṭālūt de son repentir est al-Yasaʿ ibn Akhṭūb. Ibn Jarīr l''a rapporté aussi. Ath-Thaʿlabī a mentionné qu''elle l''amena à la tombe d''Ashmuwīl, qui lui reprocha les choses qu''il avait faites après lui, et cela convient mieux. Peut-être ne le vit-il qu''en songe, et non qu''il se leva de la tombe vivant, car cela n''est qu''un miracle de prophète, et cette femme n''était pas prophétesse. Allah sait mieux. Les gens de la Torah prétendent que la durée du règne de Ṭālūt, jusqu''à ce qu''il fût tué avec ses enfants, fut de quarante ans. Allah sait mieux.'
+      en: 'Muhammad ibn Ishaq said: the prophet who was raised and told Talut of his repentance is al-Yasa'' ibn Akhtub. Ibn Jarir reported it too. Ath-Tha''labi mentioned that she brought him to the grave of Ashmuwil, who reproached him for the things he had done after him, and this is more fitting. Perhaps he only saw him in sleep, not that he rose from the grave alive, for this is only a miracle for a prophet, and that woman was not a prophetess. Allah knows best. The people of the Torah claim that the length of the reign of Talut, until he was killed with his children, was forty years. Allah knows best.'
+      id: 'Muhammad bin Ishaq berkata: nabi yang dibangkitkan lalu memberitahukan kepada Thalut tentang tobatnya adalah al-Yasa'' bin Akhthub. Ibnu Jarir juga menceritakannya. Ats-Tsa''labi menyebutkan bahwa ia membawanya ke kubur Asymuwil, lalu ia mencelanya atas perkara-perkara yang ia perbuat sesudahnya, dan ini lebih sesuai. Barangkali ia hanya melihatnya dalam tidur, bukan bahwa ia berdiri dari kubur dalam keadaan hidup, karena ini hanyalah mukjizat bagi seorang nabi, dan perempuan itu bukan nabi. Allah lebih mengetahui. Ahli Taurat menyatakan bahwa lama kerajaan Thalut hingga ia terbunuh bersama anak-anaknya adalah empat puluh tahun. Allah lebih mengetahui.'
+  quiz:
+  - block: 0
+    question:
+      ar: من قتل جالوت؟
+      fr: Qui tua Jālūt ?
+      en: Who killed Jalut?
+      id: Siapakah yang membunuh Jalut?
+    options:
+      ar:
+      - داود
+      - طالوت
+      - شمويل
+      - يوشع
+      fr:
+      - Dāwūd
+      - Ṭālūt
+      - Shamwīl
+      - Yūshaʿ
+      en:
+      - Dawud
+      - Talut
+      - Shamwil
+      - Yusha'
+      id:
+      - Dawud
+      - Thalut
+      - Syamwil
+      - Yusya'
+  - block: 0
+    question:
+      ar: ماذا آتى الله داود بعد ذلك؟
+      fr: Que donna Allah à Dāwūd ensuite ?
+      en: What did Allah give Dawud after that?
+      id: Apa yang Allah berikan kepada Dawud sesudah itu?
+    options:
+      ar:
+      - الملك والحكمة
+      - سفينة
+      - عصا
+      - بستانا
+      fr:
+      - La royauté et la sagesse
+      - Un bateau
+      - Un bâton
+      - Un jardin
+      en:
+      - Kingship and wisdom
+      - A ship
+      - A staff
+      - A garden
+      id:
+      - Kerajaan dan hikmah
+      - Kapal
+      - Tongkat
+      - Kebun
+  - block: 0
+    question:
+      ar: على ماذا يدل قتل داود لجالوت؟
+      fr: Qu'indique le fait que Dāwūd tua Jālūt ?
+      en: What does Dawud's killing of Jalut indicate?
+      id: Apa yang ditunjukkan oleh terbunuhnya Jalut di tangan Dawud?
+    options:
+      ar:
+      - على شجاعته
+      - على كثرة ماله
+      - على كبر سنه
+      - على كثرة جنده
+      fr:
+      - Sa bravoure
+      - Sa grande fortune
+      - Son grand âge
+      - Ses nombreux soldats
+      en:
+      - His bravery
+      - His great wealth
+      - His great age
+      - His many soldiers
+      id:
+      - Keberaniannya
+      - Banyaknya hartanya
+      - Lanjutnya usianya
+      - Banyaknya tentaranya

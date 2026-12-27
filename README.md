@@ -7,7 +7,7 @@ and fiqh, and read the stories of the prophets, at home. Display name « Halaqa 
 > (with looped listening), hadith collections (An-Nawawi's 40, Ibn Rajab's
 > additions, Bulugh al-Maram's Kitab al-Jami'), and fiqh (Shafi'i matn,
 > translations still drafts to be checked by a teacher). The stories of the
-> prophets are being added one by one (Adam to Ilyas so far, drafts too).
+> prophets are being added one by one (Adam to Shamwil so far, drafts too).
 
 📖 **User guide**: [Français](docs/fr/README.md) · [English](docs/en/README.md) ·
 [Bahasa Indonesia](docs/id/README.md) · [العربية](docs/ar/README.md)
@@ -384,8 +384,8 @@ the day each episode (`anbiya:nuh.01`) was read.
   part of the text a teacher validates.
 - Available for now: Adam, Idris, Nuh, Hud, Salih, Ibrahim, Lut, Shu'ayb,
   Isma'il, Ishaq, Yusuf, Ayyub, Dhu l-Kifl, The destroyed peoples, The people of
-  Ya-Sin, Yunus, Musa, Yusha', al-Khadir, Ilyas. The life of the Prophet
-  Muhammad will be a separate module.
+  Ya-Sin, Yunus, Musa, Yusha', al-Khadir, Ilyas, Hizqil, al-Yasa', Shamwil. The
+  life of the Prophet Muhammad will be a separate module.
 
 ## Recordings (every card)
 
@@ -469,7 +469,7 @@ sources (checked by SHA-256):
 | Hadiths (step 3) | [HadeethEnc.com](https://hadeethenc.com), downloaded at run time, never bundled | free use, no modification, source named |
 | Fiqh matn (step 4) | [al-Maktaba al-Shamela](https://shamela.ws) books 11370 (Abu Shuja') and 6125 (Hadramiyya); the institute's booklet (Safina) | public domain (authors died centuries ago) |
 | Fiqh translations (FR, EN, ID) | made by Claude (AI) in December 2026, drafts to be checked by a teacher | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (see `data/fiqh/LICENSE.md`); the code stays GPL-3.0 |
-| Stories of the prophets | Ibn Kathir, al-Bidaya wa-n-Nihaya, Cairo ed. 1348 H, transcribed by [Arabic Wikisource](https://ar.wikisource.org); translations and quiz questions made by Claude (AI), drafts | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (see `data/anbiya/LICENSE.md`) |
+| Stories of the prophets | Ibn Kathir, al-Bidaya wa-n-Nihaya, Cairo ed. 1348-1351 H, transcribed by [Arabic Wikisource](https://ar.wikisource.org); translations and quiz questions made by Claude (AI), drafts | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (see `data/anbiya/LICENSE.md`) |
 
 The **text is never modified**: the card only wraps runs of it in coloured
 spans, and the Tanzil copyright block ships in the data file. The tajweed
