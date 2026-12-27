@@ -893,10 +893,10 @@ Pour l'instant, le module contient les histoires de ces prophètes : **Ādam** (
 **Ṣāliḥ** (9 épisodes), **Ibrāhīm** (29 épisodes), **Lūṭ** (10 épisodes),
 **Shuʿayb** (8 épisodes), **Ismāʿīl** (3 épisodes), **Isḥāq** (5 épisodes),
 **Yūsuf** (21 épisodes), **Ayyūb** (5 épisodes), **Dhū l-Kifl** (2 épisodes),
-**Les peuples détruits** (2 épisodes), **Les gens de Yā-Sīn** (3 épisodes) et
-**Yūnus** (7 épisodes). Les suivants, jusqu'à ʿĪsā, s'ajouteront au fil des
-versions. La vie du Prophète Muḥammad - qu'Allah prie sur lui et le salue - n'en
-fait pas partie : elle aura son propre module.
+**Les peuples détruits** (2 épisodes), **Les gens de Yā-Sīn** (3 épisodes),
+**Yūnus** (7 épisodes) et **Mūsā** (52 épisodes). Les suivants, jusqu'à ʿĪsā,
+s'ajouteront au fil des versions. La vie du Prophète Muḥammad - qu'Allah prie
+sur lui et le salue - n'en fait pas partie : elle aura son propre module.
 
 > ⚠️ Les traductions sont des **brouillons** faits par une IA, à faire relire par
 > un enseignant. La carte l'indique sous chaque épisode, et la

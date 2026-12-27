@@ -882,10 +882,10 @@ Untuk saat ini, modul berisi kisah para nabi berikut: **Adam** (17 episode),
 episode), **Ibrahim** (29 episode), **Luth** (10 episode), **Syu'aib** (8
 episode), **Isma'il** (3 episode), **Ishaq** (5 episode), **Yusuf** (21
 episode), **Ayyub** (5 episode), **Dzulkifli** (2 episode), **Umat-umat yang
-dibinasakan** (2 episode), **Orang-orang Yasin** (3 episode), dan **Yunus** (7
-episode). Nabi-nabi berikutnya, sampai 'Isa, akan ditambahkan dalam versi-versi
-berikutnya. Kehidupan Nabi Muhammad shallallahu 'alaihi wa sallam tidak
-termasuk: akan ada modul tersendiri.
+dibinasakan** (2 episode), **Orang-orang Yasin** (3 episode), **Yunus** (7
+episode), dan **Musa** (52 episode). Nabi-nabi berikutnya, sampai 'Isa, akan
+ditambahkan dalam versi-versi berikutnya. Kehidupan Nabi Muhammad shallallahu
+'alaihi wa sallam tidak termasuk: akan ada modul tersendiri.
 
 > ⚠️ Terjemahannya masih **draf** buatan AI yang perlu diperiksa oleh guru. Kartu
 > menampilkannya di bawah setiap episode, dan
