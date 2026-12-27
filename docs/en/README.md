@@ -866,9 +866,10 @@ them.
 
 For now, the module holds the stories of these prophets: **Adam** (17 episodes),
 **Idris** (1 episode), **Nuh** (12 episodes), **Hud** (9 episodes), **Salih** (9
-episodes) and **Ibrahim** (29 episodes). The next ones, up to 'Isa, will be
-added version after version. The life of the Prophet Muhammad - may Allah bless
-him and grant him peace - is not part of it: it will have its own module.
+episodes), **Ibrahim** (29 episodes) and **Lut** (10 episodes). The next ones,
+up to 'Isa, will be added version after version. The life of the Prophet
+Muhammad - may Allah bless him and grant him peace - is not part of it: it will
+have its own module.
 
 > ⚠️ The translations are **drafts** made by an AI, to be checked by a teacher.
 > The card says so under each episode, and
