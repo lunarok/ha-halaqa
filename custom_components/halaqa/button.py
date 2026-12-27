@@ -1,4 +1,4 @@
-"""Buttons: mark today's portion as read, start a new khatm."""
+"""Buttons: mark a portion or an episode as read, start a new khatm."""
 
 from __future__ import annotations
 
@@ -7,7 +7,7 @@ from homeassistant.core import HomeAssistant
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 
 from . import HalaqaConfigEntry
-from .entity import HalaqaLearnerEntity
+from .entity import HalaqaAnbiyaEntity, HalaqaLearnerEntity
 
 
 async def async_setup_entry(
@@ -23,6 +23,12 @@ async def async_setup_entry(
                 MarkReadButton(coordinator, subentry_id, "mark_read"),
                 StartKhatmButton(coordinator, subentry_id, "start_khatm"),
             ],
+            config_subentry_id=subentry_id,
+        )
+    anbiya = entry.runtime_data.anbiya
+    for subentry_id in anbiya.module_subentries():
+        async_add_entities(
+            [EpisodeReadButton(anbiya, subentry_id, "anbiya_mark_read")],
             config_subentry_id=subentry_id,
         )
 
@@ -46,3 +52,11 @@ class StartKhatmButton(HalaqaLearnerEntity, ButtonEntity):
     async def async_press(self) -> None:
         """Handle the press."""
         await self.coordinator.async_start_khatm(self._subentry_id)
+
+
+class EpisodeReadButton(HalaqaAnbiyaEntity, ButtonEntity):
+    """Mark the next episode as read (one more if today's is already read)."""
+
+    async def async_press(self) -> None:
+        """Handle the press."""
+        await self.coordinator.async_mark(self._subentry_id)

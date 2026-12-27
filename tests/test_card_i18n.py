@@ -18,6 +18,7 @@ FILES = (
     "hifz-i18n.ts",
     "hadith-i18n.ts",
     "fiqh-i18n.ts",
+    "anbiya-i18n.ts",
     "recorder-i18n.ts",
     "validation-i18n.ts",
     "quiz-i18n.ts",

@@ -1,4 +1,4 @@
-"""WebSocket API of the quiz, shared by the Hifz, Hadith and Fiqh cards.
+"""WebSocket API of the quiz, shared by the Hifz, Hadith, Fiqh and Anbiya cards.
 
 The card asks for the questions with their answers and corrects them itself,
 then sends the points: nothing is kept in Home Assistant while a quiz is in
@@ -19,7 +19,9 @@ from homeassistant.core import HomeAssistant, callback
 from homeassistant.util import dt as dt_util
 from homeassistant.util.hass_dict import HassKey
 
-from .const import DOMAIN, MODULE_FIQH, MODULE_HADITH, MODULE_HIFZ
+from .anbiya import PREFIX as ANBIYA_PREFIX
+from .anbiya import episode_id_of, episode_key
+from .const import DOMAIN, MODULE_ANBIYA, MODULE_FIQH, MODULE_HADITH, MODULE_HIFZ
 from .fiqh import PREFIX as FIQH_PREFIX
 from .fiqh import unit_id_of, unit_key
 from .fiqh_library import LANGUAGES, VALIDATION_DRAFT, VALIDATION_SOURCE
@@ -38,7 +40,9 @@ from .quiz import (
     last_quizzes,
     learned_items,
     make_quiz,
+    read_items,
     record_quiz,
+    story_questions,
 )
 from .validation import async_get_validation
 from .websocket import split_basmala
@@ -47,7 +51,7 @@ DATA_QURAN_QUIZ: HassKey[QuranQuiz] = HassKey(f"{DOMAIN}_quran_quiz")
 
 STATE_EMPTY = "empty"
 
-QUIZ_MODULES = (MODULE_HIFZ, MODULE_HADITH, MODULE_FIQH)
+QUIZ_MODULES = (MODULE_HIFZ, MODULE_HADITH, MODULE_FIQH, MODULE_ANBIYA)
 _TARGET = {
     vol.Required("module"): vol.In(QUIZ_MODULES),
     vol.Optional("subentry_id"): str,
@@ -68,7 +72,7 @@ class _Target:
     """Whose quiz it is, and on what."""
 
     coordinator: Any
-    learner: Any  # HifzLearner, HadithLearner or FiqhLearner
+    learner: Any  # the learner of the module's coordinator
     data: LearnerData
     scope: str
 
@@ -96,14 +100,22 @@ def _target(
     else:
         user_id = connection.user.id
         learner = next((x for x in learners.values() if x.user_id == user_id), None)
-    if learner is None or (module == MODULE_FIQH and learner.book is None):
+    if (
+        learner is None
+        or (module == MODULE_FIQH and learner.book is None)
+        or (module == MODULE_ANBIYA and learner.stories is None)
+    ):
         connection.send_error(msg["id"], "unknown_learner", "Unknown learner")
         return None
     # A learner can follow several collections of hadiths, but one fiqh book
     scope = (
         learner.plan.prefix
         if module == MODULE_HADITH
-        else {MODULE_HIFZ: QURAN_PREFIX, MODULE_FIQH: FIQH_PREFIX}[module]
+        else {
+            MODULE_HIFZ: QURAN_PREFIX,
+            MODULE_FIQH: FIQH_PREFIX,
+            MODULE_ANBIYA: ANBIYA_PREFIX,
+        }[module]
     )
     return _Target(coordinator, learner, runtime.store.learner(learner.user_id), scope)
 
@@ -221,6 +233,30 @@ async def _async_fiqh(
     return items, maker
 
 
+async def _async_anbiya(
+    target: _Target, language: str
+) -> tuple[Sequence[ReviewItem], Maker]:
+    stories = target.learner.stories
+    items = read_items(target.data, map(episode_key, stories.episode_ids))
+    langs = {
+        i.key: language
+        if stories.episodes[episode_id_of(i.key)].has_language(language)
+        else "ar"
+        for i in items
+    }
+    states = {
+        key: await _async_status(target, key, lang, VALIDATION_DRAFT)
+        for key, lang in langs.items()
+    }
+    return items, lambda item, rng: story_questions(
+        item.key,
+        stories.episodes[episode_id_of(item.key)],
+        langs[item.key],
+        states[item.key],
+        rng,
+    )
+
+
 @websocket_api.websocket_command(
     {vol.Required("type"): "halaqa/quiz/history", **_TARGET}
 )
@@ -263,6 +299,8 @@ async def ws_quiz_start(
         language = msg.get("language") or target.learner.language
         if module == MODULE_HADITH:
             found = await _async_hadith(target, language)
+        elif module == MODULE_ANBIYA:
+            found = await _async_anbiya(target, language)
         else:
             found = await _async_fiqh(target, language)
     if isinstance(found, dict):

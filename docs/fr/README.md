@@ -19,7 +19,8 @@ Halaqa (حلقة, « cercle d'étude ») est une intégration Home Assistant pou
 - [12. Demander à Assist](#12-demander-à-assist)
 - [13. Faire valider les contenus par un enseignant](#13-faire-valider-les-contenus-par-un-enseignant)
 - [14. Quiz : tester ce que l'on sait](#14-quiz--tester-ce-que-lon-sait)
-- [15. Questions fréquentes](#15-questions-fréquentes)
+- [15. Anbiya : les histoires des prophètes](#15-anbiya--les-histoires-des-prophètes)
+- [16. Questions fréquentes](#16-questions-fréquentes)
 
 ---
 
@@ -47,6 +48,7 @@ a la sienne. Sur la page de l'intégration, cliquez sur **Ajouter un
    - **Hifz** : mémorisation du Coran ;
    - **Hadith** : un recueil de hadiths (Nawawi, Ibn Rajab, Bulugh al-Maram) ;
    - **Fiqh** : un matn de fiqh chafiite (Safina, Abu Shuja', Hadramiyya) ;
+   - **Anbiya** : les histoires des prophètes d'Ibn Kathir ;
 2. l'**utilisateur** Home Assistant concerné ;
 3. les réglages du module (voir plus bas).
 
@@ -63,7 +65,7 @@ conservée, même si l'on supprime puis recrée l'équipement.
 ### Proposer la portion après une prière
 
 Avec l'intégration [Muslim Calendar](https://github.com/lunarok/muslim_calendar),
-chaque équipement (khatm, hifz, hadith, fiqh) peut proposer le travail du
+chaque équipement (khatm, hifz, hadith, fiqh, anbiya) peut proposer le travail du
 jour après une prière. Les réglages sont dans **⋮ → Reconfigurer** :
 
 | Réglage | Rôle |
@@ -778,7 +780,7 @@ donnez-leur un alias.
 
 ## 13. Faire valider les contenus par un enseignant
 
-Les traductions du fiqh et des tafsirs ont été faites par une IA, et les
+Les traductions du fiqh, des tafsirs et des histoires des prophètes ont été faites par une IA, et les
 couleurs du tajwid sont calculées. Halaqa garde donc, pour chaque texte et
 chaque langue, **qui l'a vérifié et quand**.
 
@@ -837,14 +839,15 @@ data:
 ```
 
   Autres exemples d'éléments : `fiqh:safina`, `fiqh:safina.tahara`,
-  `fiqh:safina.aqida.01`, `hadith:nawawi40:1-10`, `tafsir:jalalayn:112`.
+  `fiqh:safina.aqida.01`, `hadith:nawawi40:1-10`, `tafsir:jalalayn:112`,
+  `anbiya:nuh`, `anbiya:nuh.01`.
 - `halaqa.validation_report` renvoie l'avancement, les remarques et toutes les
   validations enregistrées chez vous. Ces données peuvent être ajoutées à
   Halaqa pour que tout le monde en profite.
 
 ## 14. Quiz : tester ce que l'on sait
 
-Les cartes **Hifz**, **Hadith** et **Fiqh** ont un bouton **🎯 Quiz**. Il pose
+Les cartes **Hifz**, **Hadith**, **Fiqh** et **Anbiya** ont un bouton **🎯 Quiz**. Il pose
 5, 10 ou 20 questions sur ce que vous avez **déjà appris**, en donnant plus de
 chances à vos points faibles (oubliés, hésitants).
 
@@ -853,17 +856,21 @@ chances à vos points faibles (oubliés, hésitants).
 | Hifz | le verset suivant, le mot manquant, la sourate d'un verset |
 | Hadith | la suite du hadith, le titre d'un hadith lu en arabe |
 | Fiqh | citer de mémoire les éléments d'une liste (« les obligations du wudû' sont six »), dire combien il y en a, ou réciter le fasl quand il n'a pas de liste |
+| Anbiya | ce que dit le récit, sur les épisodes lus |
 
 - Les questions à choix sont corrigées par la carte. Pour une liste ou un
   texte à réciter, c'est vous qui dites ce que vous aviez trouvé, après avoir
   affiché la réponse.
-- Les questions sont tirées des textes eux-mêmes, sans IA. Une liste de fiqh
+- En hifz, hadith et fiqh, les questions sont tirées des textes eux-mêmes,
+  sans IA. Pour **Anbiya**, elles ont été écrites à l'avance par une IA, comme
+  les traductions : elles sont à faire relire, et la carte de validation les
+  montre avec l'épisode. Une liste de fiqh
   n'est posée que si le nombre d'éléments trouvés est celui que le texte
   annonce.
 - **Le quiz ne change pas les dates de vos révisions** : reconnaître une
   réponse est plus facile que réciter. À la fin, **Les réviser aujourd'hui**
   ajoute ce que vous avez manqué au programme du jour.
-- Un texte de fiqh **en brouillon** est signalé à chaque question et au
+- Un texte de fiqh ou un récit **en brouillon** est signalé à chaque question et au
   résultat : en cas de doute, demandez à votre enseignant avant de retenir la
   réponse.
 - Un quiz quitté avant la fin n'est pas enregistré. La carte rappelle le
@@ -872,7 +879,58 @@ chances à vos points faibles (oubliés, hésitants).
 Pour masquer le bouton : décochez **Quiz** dans les options de la carte, ou en
 YAML `quiz: false`.
 
-## 15. Questions fréquentes
+## 15. Anbiya : les histoires des prophètes
+
+Le module Anbiya (أنبياء, « prophètes ») fait lire, épisode par épisode, les
+histoires des prophètes d'**Ibn Kathir**, tirées de *al-Bidaya wa-n-Nihaya*,
+en arabe avec une traduction. **Le texte est complet** : le récit est visible,
+et les passages secondaires (séries de versets, chaînes de transmission,
+variantes, discussions, récits des gens du Livre) sont repliés. Touchez-les pour
+les ouvrir.
+
+Pour l'instant, le module contient l'histoire de **Nūḥ** (12 épisodes). Les
+autres prophètes, d'Ādam à ʿĪsā, s'ajouteront au fil des versions. La vie du
+Prophète Muḥammad - qu'Allah prie sur lui et le salue - n'en fait pas partie :
+elle aura son propre module.
+
+> ⚠️ Les traductions sont des **brouillons** faits par une IA, à faire relire par
+> un enseignant. La carte l'indique sous chaque épisode, et la
+> [validation](#13-faire-valider-les-contenus-par-un-enseignant) fonctionne comme
+> pour les autres textes.
+
+| Réglage | Rôle |
+|---|---|
+| Langue de la traduction | Français, anglais, indonésien ou arabe seul |
+| Jours par épisode | Un nouvel épisode tous les N jours, 1 par défaut |
+
+C'est une **simple lecture** : un épisode lu ne revient pas en révision. Lisez en
+avance ou relisez quand vous voulez. Après une pause, un seul épisode est
+proposé, sans retard à rattraper.
+
+| Entité | Contenu |
+|---|---|
+| Épisode à lire | l'épisode du jour |
+| Épisodes lus | nombre |
+| Histoires des prophètes lues | % |
+| Lecture Anbiya du jour terminée | `on` quand il ne reste rien à lire aujourd'hui |
+| Marquer l'épisode comme lu | bouton |
+
+### Carte « Halaqa Anbiya »
+
+```yaml
+type: custom:halaqa-anbiya-card
+language: fr # facultatif : fr, en, id ou ar
+display: both # both, arabic ou translation
+font_size: 28
+expand: false # true ouvre aussi les passages secondaires
+quiz: true
+```
+
+Le **🎯 Quiz** pose des questions à choix sur les épisodes marqués comme lus.
+Pendant le quiz, le texte est masqué. La réponse est donnée avec le passage qui
+la contient, et les épisodes manqués sont listés à la fin pour être relus.
+
+## 16. Questions fréquentes
 
 **La carte dit « Vous n'êtes pas encore lecteur Halaqa ».**
 Ajoutez un équipement du module voulu pour cet utilisateur (§ 2), ou

@@ -86,6 +86,8 @@ async def test_add_and_reconfigure_labels(
           "max_interval": 60}, "reconfigure_hadith"),
         ({"module": "fiqh", "book": "abu_shuja", "language": "fr",
           "days_per_unit": 3, "max_interval": 60}, "reconfigure_fiqh"),
+        ({"module": "anbiya", "language": "fr", "days_per_episode": 1},
+         "reconfigure_anbiya"),
     ],
 )
 async def test_reconfigure_labels(

@@ -1,7 +1,7 @@
 """Config flow for Halaqa.
 
 One Halaqa entry per Home Assistant instance. Each subentry follows one
-module (khatm, hifz, hadith, fiqh) for one Home Assistant user,
+module (khatm, hifz, hadith, fiqh, anbiya) for one Home Assistant user,
 with its own settings. Adding one starts with a menu: which module to add.
 """
 
@@ -49,6 +49,7 @@ from .const import (
     DEFAULT_REMINDER_DELAY,
     CONF_BOOK,
     CONF_DAILY_AMOUNT,
+    CONF_DAYS_PER_EPISODE,
     CONF_DAYS_PER_UNIT,
     CONF_EXCLUDE_TAGS,
     CONF_KITABS,
@@ -81,6 +82,7 @@ from .const import (
     DEFAULT_NEW_PER_DAY,
     DEFAULT_VERSES_PER_PASSAGE,
     DOMAIN,
+    MODULE_ANBIYA,
     MODULE_FIQH,
     MODULE_HADITH,
     MODULE_HIFZ,
@@ -97,6 +99,7 @@ from .const import (
     subentry_title,
 )
 from .audio import DEFAULT_REPEAT, DEFAULT_RECITER, MODE_PASSAGE, MODES, RECITERS
+from .anbiya import DEFAULT_DAYS_PER_EPISODE
 from .fiqh import (
     DEFAULT_DAYS_PER_UNIT,
     DEFAULT_MAX_INTERVAL as DEFAULT_FIQH_MAX_INTERVAL,
@@ -539,6 +542,33 @@ def _hadith_data(user_input: dict[str, Any]) -> dict[str, Any]:
 def _hadith_collection(data: dict[str, Any]) -> str:
     """Return the collection of a hadith subentry (An-Nawawi's for older ones)."""
     return data.get(CONF_COLLECTION, DEFAULT_COLLECTION)
+
+
+def _anbiya_schema(defaults: Mapping[str, Any]) -> dict:
+    return {
+        vol.Required(
+            CONF_LANGUAGE, default=defaults.get(CONF_LANGUAGE, DEFAULT_LANGUAGE)
+        ): SelectSelector(
+            SelectSelectorConfig(
+                options=list(FIQH_LANGUAGES),
+                translation_key=CONF_LANGUAGE,
+                mode=SelectSelectorMode.LIST,
+            )
+        ),
+        vol.Required(
+            CONF_DAYS_PER_EPISODE,
+            default=defaults.get(CONF_DAYS_PER_EPISODE, DEFAULT_DAYS_PER_EPISODE),
+        ): NumberSelector(
+            NumberSelectorConfig(min=1, max=30, mode=NumberSelectorMode.BOX)
+        ),
+    }
+
+
+def _anbiya_data(user_input: Mapping[str, Any]) -> dict[str, Any]:
+    return {
+        CONF_LANGUAGE: user_input[CONF_LANGUAGE],
+        CONF_DAYS_PER_EPISODE: int(user_input[CONF_DAYS_PER_EPISODE]),
+    }
 
 
 def _fiqh_schema(defaults: dict[str, Any], books: list[SelectOptionDict]) -> dict:
@@ -1085,6 +1115,65 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
             description_placeholders={"book": book.title_in(self._fiqh[CONF_LANGUAGE])},
         )
 
+    async def async_step_anbiya(
+        self, user_input: dict[str, Any] | None = None
+    ) -> SubentryFlowResult:
+        """Add the stories of the prophets for a user: language and pace."""
+        options = await self._user_options(MODULE_ANBIYA)
+        if not options:
+            return self.async_abort(reason="no_user_available_anbiya")
+        if user_input is not None:
+            user_id = user_input[CONF_USER_ID]
+            label = next(o["label"] for o in options if o["value"] == user_id)
+            return self.async_create_entry(
+                title=subentry_title(MODULE_ANBIYA, label),
+                data={
+                    CONF_MODULE: MODULE_ANBIYA,
+                    CONF_USER_ID: user_id,
+                    **_anbiya_data(user_input),
+                    **_reminder_data(self.hass, user_input),
+                },
+                unique_id=f"{MODULE_ANBIYA}:{user_id}",
+            )
+        return self.async_show_form(
+            step_id="anbiya",
+            data_schema=vol.Schema(
+                {
+                    vol.Required(CONF_USER_ID): SelectSelector(
+                        SelectSelectorConfig(options=options)
+                    ),
+                    **_anbiya_schema({}),
+                    **_reminder_fields(self.hass, {}),
+                }
+            ),
+        )
+
+    async def async_step_reconfigure_anbiya(
+        self, user_input: dict[str, Any] | None = None
+    ) -> SubentryFlowResult:
+        """Change the language or the pace. Episodes read are kept."""
+        subentry = self._get_reconfigure_subentry()
+        if user_input is not None:
+            return self.async_update_and_abort(
+                self._get_entry(),
+                subentry,
+                data={
+                    CONF_MODULE: MODULE_ANBIYA,
+                    CONF_USER_ID: subentry.data[CONF_USER_ID],
+                    **_anbiya_data(user_input),
+                    **_reminder_data(self.hass, user_input, subentry.data),
+                },
+            )
+        return self.async_show_form(
+            step_id="reconfigure_anbiya",
+            data_schema=vol.Schema(
+                {
+                    **_anbiya_schema(subentry.data),
+                    **_reminder_fields(self.hass, dict(subentry.data)),
+                }
+            ),
+        )
+
     async def async_step_reconfigure(
         self, user_input: dict[str, Any] | None = None
     ) -> SubentryFlowResult:
@@ -1092,6 +1181,8 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
         subentry = self._get_reconfigure_subentry()
         if subentry_module(subentry.data) == MODULE_FIQH:
             return await self.async_step_reconfigure_fiqh(user_input)
+        if subentry_module(subentry.data) == MODULE_ANBIYA:
+            return await self.async_step_reconfigure_anbiya(user_input)
         if subentry_module(subentry.data) == MODULE_HIFZ:
             return await self.async_step_reconfigure_hifz(user_input)
         if subentry_module(subentry.data) == MODULE_HADITH:

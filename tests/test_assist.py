@@ -299,15 +299,15 @@ async def test_progress_of_every_module(
             unique_id=f"{module}:{uid}",
             data={"module": module, "user_id": uid, "language": "fr"},
         )
-        for module in ("hadith", "fiqh")
+        for module in ("hadith", "fiqh", "anbiya")
     ]
     with patch.object(HadithCoordinator, "async_download_texts"):
         await _setup(hass, _khatm(uid, "Cédric"), _hifz(uid, "Cédric"), *others)
     response, speech = await _ask(hass, "HalaqaGetProgress", uid, language=language)
     assert not _failed(response)
     assert [f["module"] for f in response.speech_slots["progress"]] == MODULES
-    assert speech.count("Cédric") == 4
-    assert "None" not in speech and "{" not in speech
+    assert speech.count("Cédric") == len(MODULES)
+    assert "None" not in speech and "{" not in speech and "?." not in speech
 
 
 async def test_unknown_speaker(hass: HomeAssistant, hass_admin_user) -> None:

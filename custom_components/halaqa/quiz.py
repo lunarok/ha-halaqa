@@ -1,9 +1,11 @@
 """Quiz: test what a learner has already learned, in every module.
 
 A quiz asks questions about the learner's **own** review items (memorized
-passages, learned hadiths, studied fiqh units), the weakest ones first. The
-questions are made from the texts by fixed rules, without any AI, so an answer
-is always the text itself. Each module gives a *maker*: a function that
+passages, learned hadiths, studied fiqh units) or readings (stories of the
+prophets), the weakest ones first. The questions are made from the texts by
+fixed rules, without any AI, so an answer is always the text itself. Only those
+on the stories are written beforehand, in their files, where a teacher checks
+them with the translation. Each module gives a *maker*: a function that
 returns the questions possible on one item. This module holds what they share:
 the shapes of questions, the choice of items, the results.
 
@@ -31,6 +33,7 @@ from dataclasses import dataclass, field
 from datetime import date
 from typing import Any, Final
 
+from .anbiya_library import Episode
 from .models import LearnerData, ReviewItem
 from .quiz_lists import find_lists
 
@@ -529,6 +532,64 @@ def fiqh_questions(
     return made
 
 
+# --- Stories of the prophets ---------------------------------------------------
+
+
+def read_items(learner: LearnerData, keys: Iterable[str]) -> list[ReviewItem]:
+    """Return the texts already read, as items to ask about.
+
+    They have no reviews: the last quizzes say which ones are weak.
+    """
+    missed: dict[str, int] = {}
+    for quiz in learner.quiz_log:
+        for key in quiz.get("missed", []):
+            missed[key] = missed.get(key, 0) + 1
+    return [
+        ReviewItem(
+            key=key,
+            kind="anbiya",
+            added=day,
+            due=day,
+            last_review=day,
+            last_grade="good",
+            lapses=missed.get(key, 0),
+        )
+        for key in keys
+        if (day := learner.readings.get(key)) is not None
+    ]
+
+
+def story_questions(
+    key: str, episode: Episode, language: str, validation: str, rng: random.Random
+) -> list[Question]:
+    """Return the questions written for an episode, options shuffled."""
+    made = []
+    for asked in episode.quiz:
+        if language not in asked.question:
+            continue
+        right, *wrong = asked.options[language]
+        shuffled = [right, *wrong]
+        rng.shuffle(shuffled)
+        block = episode.blocks[asked.block]
+        made.append(
+            Question(
+                key=key,
+                shape=CHOICE,
+                kind="story",
+                prompt=asked.question[language],
+                prompt_lang=language,
+                context={"title": episode.title_in(language)},
+                options=tuple(shuffled),
+                options_lang=language,
+                answer=shuffled.index(right),
+                text=block.text_ar if language == "ar" else block.text[language],
+                text_lang=language,
+                validation=validation,
+            )
+        )
+    return made
+
+
 # --- Results -----------------------------------------------------------------
 
 
@@ -559,7 +620,9 @@ def record_quiz(
     """
     by_key: dict[str, list[float]] = {}
     for key, points in answers:
-        if key.startswith(scope) and key in learner.review_items:
+        if key.startswith(scope) and (
+            key in learner.review_items or key in learner.readings
+        ):
             by_key.setdefault(key, []).append(min(1.0, max(0.0, points)))
     result = QuizResult(
         questions=sum(len(p) for p in by_key.values()),

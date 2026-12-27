@@ -1,6 +1,6 @@
 """Reminder after a prayer: offer today's work once the prayer is over.
 
-Each device (khatm, hifz, hadith, fiqh) may follow a prayer time sensor of
+Each device (khatm, hifz, hadith, fiqh, anbiya) may follow a prayer time sensor of
 the Muslim Calendar integration. Some minutes after that prayer, if today's
 work is not done, the reminder fires: the event entity of the device changes
 (for automations) and the chosen ``notify`` entities get a short message.
@@ -41,6 +41,7 @@ from .const import (
     CONF_REMINDER_PRAYER,
     DEFAULT_REMINDER_DELAY,
     DOMAIN,
+    MODULE_ANBIYA,
     MODULE_FIQH,
     MODULE_HADITH,
     MODULE_HIFZ,
@@ -71,6 +72,7 @@ _TEXTS = {
         "new_hifz": "À mémoriser : {what}",
         "new_hadith": "Hadith à apprendre : {what}",
         "new_fiqh": "À étudier : {what}",
+        "new_anbiya": "À lire : {what}",
         "due": "Révisions du jour : {count}",
     },
     "en": {
@@ -79,6 +81,7 @@ _TEXTS = {
         "new_hifz": "To memorize: {what}",
         "new_hadith": "Hadith to learn: {what}",
         "new_fiqh": "To study: {what}",
+        "new_anbiya": "To read: {what}",
         "due": "Reviews due today: {count}",
     },
     "id": {
@@ -87,6 +90,7 @@ _TEXTS = {
         "new_hifz": "Untuk dihafal: {what}",
         "new_hadith": "Hadis untuk dipelajari: {what}",
         "new_fiqh": "Untuk dipelajari: {what}",
+        "new_anbiya": "Untuk dibaca: {what}",
         "due": "Murajaah hari ini: {count}",
     },
     "ar": {
@@ -95,6 +99,7 @@ _TEXTS = {
         "new_hifz": "للحفظ: {what}",
         "new_hadith": "حديث للتعلم: {what}",
         "new_fiqh": "للدراسة: {what}",
+        "new_anbiya": "للقراءة: {what}",
         "due": "مراجعات اليوم: {count}",
     },
 }
@@ -169,6 +174,12 @@ async def async_message(
             unit = fiqh.book.units.get(unit_id) if fiqh.book else None
             new.append(unit.title_in(fiqh.language) if unit else unit_id)
         due = len(fiqh.status.due)
+
+    elif module == MODULE_ANBIYA:
+        anbiya = runtime.anbiya.data.get(sub_id)
+        if anbiya is None or anbiya.status is None or anbiya.status.done_today:
+            return None
+        new.append(anbiya.stories.titles(anbiya.status.new, anbiya.language))
 
     lines = []
     if new:

@@ -11,7 +11,14 @@ from collections.abc import Iterable, Mapping, Sequence
 from difflib import SequenceMatcher
 from typing import Any, Final
 
-from .const import MODULE_FIQH, MODULE_HADITH, MODULE_HIFZ, MODULE_KHATM, MODULE_NAMES
+from .const import (
+    MODULE_ANBIYA,
+    MODULE_FIQH,
+    MODULE_HADITH,
+    MODULE_HIFZ,
+    MODULE_KHATM,
+    MODULE_NAMES,
+)
 from .source.base import Chapter
 
 LANGUAGES: Final = ("en", "fr", "id", "ar")
@@ -176,6 +183,9 @@ _TEXTS: Final[dict[str, dict[str, str]]] = {
         "hadith": "{title}, {collection}: {learned} of {total} hadiths learned.",
         "fiqh": "{title}, {book}: {learned} of {total} units studied.",
         "fiqh_unavailable": "{title}: the book could not be read.",
+        "anbiya": "{title}: {read} of {total} episodes read.",
+        "anbiya_unavailable": "{title}: the stories could not be read.",
+        "read": "To read today: {items}.",
         "review": "To review today: {items}.",
         "learn": "To learn today: {items}.",
         "done": "Nothing left for today.",
@@ -214,6 +224,9 @@ _TEXTS: Final[dict[str, dict[str, str]]] = {
         "hadith": "{title}, {collection} : {learned} hadiths appris sur {total}.",
         "fiqh": "{title}, {book} : {learned} unités étudiées sur {total}.",
         "fiqh_unavailable": "{title} : le livre n'a pas pu être lu.",
+        "anbiya": "{title} : {read} épisodes lus sur {total}.",
+        "anbiya_unavailable": "{title} : les récits n'ont pas pu être lus.",
+        "read": "À lire aujourd'hui : {items}.",
         "review": "À réviser aujourd'hui : {items}.",
         "learn": "À apprendre aujourd'hui : {items}.",
         "done": "Plus rien à faire aujourd'hui.",
@@ -252,6 +265,9 @@ _TEXTS: Final[dict[str, dict[str, str]]] = {
         "hadith": "{title}, {collection}: {learned} dari {total} hadis sudah dipelajari.",
         "fiqh": "{title}, {book}: {learned} dari {total} unit sudah dipelajari.",
         "fiqh_unavailable": "{title}: kitab tidak dapat dibaca.",
+        "anbiya": "{title}: {read} dari {total} episode sudah dibaca.",
+        "anbiya_unavailable": "{title}: kisah-kisahnya tidak dapat dibaca.",
+        "read": "Untuk dibaca hari ini: {items}.",
         "review": "Murajaah hari ini: {items}.",
         "learn": "Dipelajari hari ini: {items}.",
         "done": "Tidak ada lagi untuk hari ini.",
@@ -290,6 +306,9 @@ _TEXTS: Final[dict[str, dict[str, str]]] = {
         "hadith": "{title}، {collection}: الأحاديث المحفوظة {learned} من {total}.",
         "fiqh": "{title}، {book}: الوحدات المدروسة {learned} من {total}.",
         "fiqh_unavailable": "{title}: تعذرت قراءة الكتاب.",
+        "anbiya": "{title}: الحلقات المقروءة {read} من {total}.",
+        "anbiya_unavailable": "{title}: تعذرت قراءة القصص.",
+        "read": "للقراءة اليوم: {items}.",
         "review": "مراجعة اليوم: {items}.",
         "learn": "الجديد اليوم: {items}.",
         "done": "لم يبق شيء لهذا اليوم.",
@@ -352,12 +371,18 @@ def listing(language: str, items: Sequence[str]) -> str:
 
 
 def _work(language: str, facts: Mapping[str, Any]) -> list[str]:
-    """Say what is left to review and to learn today."""
+    """Say what is left to review, to learn and to read today."""
     parts = [
         say(language, key, items=listing(language, [str(i) for i in facts[field]]))
-        for key, field in (("review", "to_review_today"), ("learn", "to_learn_today"))
-        if facts[field]
+        for key, field in (
+            ("review", "to_review_today"),
+            ("learn", "to_learn_today"),
+            ("read", "to_read_today"),
+        )
+        if facts.get(field)
     ]
+    # A title may be a question: « Who was Nuh?. »
+    parts = [part.replace("?.", "?") for part in parts]
     return parts or [say(language, "done")]
 
 
@@ -418,5 +443,11 @@ def progress_text(language: str, module: str, facts: Mapping[str, Any]) -> str:
             book=facts["book"],
             learned=facts["learned"],
             total=facts["total"],
+        )
+    elif module == MODULE_ANBIYA:
+        if facts.get("total") is None:
+            return say(language, "anbiya_unavailable", title=title)
+        head = say(
+            language, "anbiya", title=title, read=facts["read"], total=facts["total"]
         )
     return " ".join([head, *_work(language, facts)])
