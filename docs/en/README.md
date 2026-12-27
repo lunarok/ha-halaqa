@@ -864,8 +864,9 @@ the secondary passages (series of verses, chains of transmission, variants,
 discussions, reports of the people of the Book) are folded. Tap them to open
 them.
 
-For now, the module holds the story of **Nuh** (12 episodes). The other
-prophets, from Adam to 'Isa, will be added version after version. The life of the
+For now, the module holds the stories of two prophets: **Adam**
+(17 episodes) and **Nuh** (12 episodes). The next ones, up to 'Isa, will be added
+version after version. The life of the
 Prophet Muhammad - may Allah bless him and grant him peace - is not part of it:
 it will have its own module.
 

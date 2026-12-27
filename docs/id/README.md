@@ -877,8 +877,8 @@ Arab dengan terjemahan. **Teksnya lengkap**: kisahnya terlihat, sedangkan bagian
 sekunder (rangkaian ayat, sanad, riwayat lain, pembahasan, kisah dari Ahli Kitab)
 dilipat. Ketuk untuk membukanya.
 
-Untuk saat ini, modul berisi kisah **Nuh** (12 episode). Nabi-nabi lain, dari Adam
-sampai 'Isa, akan ditambahkan dalam versi-versi berikutnya. Kehidupan Nabi
+Untuk saat ini, modul berisi kisah dua nabi: **Adam** (17 episode) dan **Nuh**
+(12 episode). Nabi-nabi berikutnya, sampai 'Isa, akan ditambahkan dalam versi-versi berikutnya. Kehidupan Nabi
 Muhammad shallallahu 'alaihi wa sallam tidak termasuk: akan ada modul tersendiri.
 
 > ⚠️ Terjemahannya masih **draf** buatan AI yang perlu diperiksa oleh guru. Kartu

@@ -888,8 +888,9 @@ et les passages secondaires (séries de versets, chaînes de transmission,
 variantes, discussions, récits des gens du Livre) sont repliés. Touchez-les pour
 les ouvrir.
 
-Pour l'instant, le module contient l'histoire de **Nūḥ** (12 épisodes). Les
-autres prophètes, d'Ādam à ʿĪsā, s'ajouteront au fil des versions. La vie du
+Pour l'instant, le module contient les histoires de deux prophètes :
+**Ādam** (17 épisodes) et **Nūḥ** (12 épisodes). Les suivants, jusqu'à ʿĪsā,
+s'ajouteront au fil des versions. La vie du
 Prophète Muḥammad - qu'Allah prie sur lui et le salue - n'en fait pas partie :
 elle aura son propre module.
 

@@ -7,7 +7,7 @@ and fiqh, and read the stories of the prophets, at home. Display name « Halaqa 
 > (with looped listening), hadith collections (An-Nawawi's 40, Ibn Rajab's
 > additions, Bulugh al-Maram's Kitab al-Jami'), and fiqh (Shafi'i matn,
 > translations still drafts to be checked by a teacher). The stories of the
-> prophets start with Nuh (drafts too).
+> prophets start with Adam and Nuh (drafts too).
 
 📖 **User guide**: [Français](docs/fr/README.md) · [English](docs/en/README.md) ·
 [Bahasa Indonesia](docs/id/README.md) · [العربية](docs/ar/README.md)
@@ -382,7 +382,7 @@ the day each episode (`anbiya:nuh.01`) was read.
   kind other than `text` is folded in the card, none is left out.
 - `quiz` holds the questions of an episode, the right option first. They are
   part of the text a teacher validates.
-- Available for now: Nuh. The life of the Prophet Muhammad will be a separate
+- Available for now: Adam, Nuh. The life of the Prophet Muhammad will be a separate
   module.
 
 ## Recordings (every card)

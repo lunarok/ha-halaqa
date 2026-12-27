@@ -20,6 +20,9 @@ from custom_components.halaqa.quiz import read_items, story_questions
 
 DAY = date(2026, 12, 27)
 
+# The prophets shipped, in the order of the book, with their number of episodes
+PROPHETS = {"adam": 17, "nuh": 12}
+
 
 @pytest.fixture(scope="module")
 def stories() -> Stories:
@@ -27,10 +30,21 @@ def stories() -> Stories:
     return load_stories()
 
 
+@pytest.fixture(scope="module")
+def nuh(stories: Stories) -> Stories:
+    """The story of Nuh alone, so that new prophets do not change the plan."""
+    ids = stories.prophet("nuh").episodes
+    return Stories((stories.prophet("nuh"),), {i: stories.episodes[i] for i in ids})
+
+
 def test_bundled_stories(stories: Stories) -> None:
     """Every episode is whole in every language, verses are well marked."""
-    assert [p.id for p in stories.prophets] == ["nuh"]
-    assert stories.episode_ids == [f"nuh.{n:02}" for n in range(1, 13)]
+    assert [p.id for p in stories.prophets] == list(PROPHETS)
+    assert stories.episode_ids == [
+        f"{prophet}.{n:02}"
+        for prophet, count in PROPHETS.items()
+        for n in range(1, count + 1)
+    ]
     for episode in stories.episodes.values():
         assert set(episode.title) == set(LANGUAGES), episode.id
         assert not episode.blocks[0].folded, episode.id
@@ -68,8 +82,9 @@ def test_quiz(stories: Stories) -> None:
                 assert question.text
 
 
-def test_plan(stories: Stories) -> None:
+def test_plan(nuh: Stories) -> None:
     """One episode every N days, in order; reading ahead is possible."""
+    stories = nuh
     learner = LearnerData()
     status = compute_status(stories, learner, 2, DAY)
     assert (status.new, status.next_date, status.done_today) == ("nuh.01", DAY, False)
