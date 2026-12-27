@@ -885,10 +885,10 @@ episode), **Ayyub** (5 episode), **Dzulkifli** (2 episode), **Umat-umat yang
 dibinasakan** (2 episode), **Orang-orang Yasin** (3 episode), **Yunus** (7
 episode), **Musa** (52 episode), **Yusya'** (5 episode), **al-Khidhr** (4
 episode), **Ilyas** (3 episode), **Hizqil** (2 episode), **al-Yasa'** (2
-episode), **Syamwil** (5 episode), dan **Dawud** (11 episode). Nabi-nabi
-berikutnya, sampai 'Isa, akan ditambahkan dalam versi-versi berikutnya.
-Kehidupan Nabi Muhammad shallallahu 'alaihi wa sallam tidak termasuk: akan ada
-modul tersendiri.
+episode), **Syamwil** (5 episode), **Dawud** (11 episode), dan **Sulaiman** (16
+episode). Nabi-nabi berikutnya, sampai 'Isa, akan ditambahkan dalam versi-versi
+berikutnya. Kehidupan Nabi Muhammad shallallahu 'alaihi wa sallam tidak
+termasuk: akan ada modul tersendiri.
 
 > ⚠️ Terjemahannya masih **draf** buatan AI yang perlu diperiksa oleh guru. Kartu
 > menampilkannya di bawah setiap episode, dan
