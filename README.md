@@ -7,7 +7,7 @@ and fiqh, and read the stories of the prophets, at home. Display name « Halaqa 
 > (with looped listening), hadith collections (An-Nawawi's 40, Ibn Rajab's
 > additions, Bulugh al-Maram's Kitab al-Jami'), and fiqh (Shafi'i matn,
 > translations still drafts to be checked by a teacher). The stories of the
-> prophets are being added one by one (Adam to 'Uzayr so far, drafts too).
+> prophets are being added one by one (Adam to Zakariyya and Yahya so far, drafts too).
 
 📖 **User guide**: [Français](docs/fr/README.md) · [English](docs/en/README.md) ·
 [Bahasa Indonesia](docs/id/README.md) · [العربية](docs/ar/README.md)
@@ -385,8 +385,8 @@ the day each episode (`anbiya:nuh.01`) was read.
 - Available for now: Adam, Idris, Nuh, Hud, Salih, Ibrahim, Lut, Shu'ayb,
   Isma'il, Ishaq, Yusuf, Ayyub, Dhu l-Kifl, The destroyed peoples, The people of
   Ya-Sin, Yunus, Musa, Yusha', al-Khadir, Ilyas, Hizqil, al-Yasa', Shamwil,
-  Dawud, Sulayman, Sha'ya, Irmiya, Danyal, 'Uzayr. The life of the Prophet
-  Muhammad will be a separate module.
+  Dawud, Sulayman, Sha'ya, Irmiya, Danyal, 'Uzayr, Zakariyya and Yahya. The life
+  of the Prophet Muhammad will be a separate module.
 
 ## Recordings (every card)
 
