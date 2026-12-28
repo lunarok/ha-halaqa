@@ -1106,6 +1106,7 @@ vous avez lu. Chapitres disponibles :
 113. **Le hajj d'adieu : le jour du sacrifice** (8 épisodes) : sept petits cailloux, « Prenez vos rites », les bêtes d'offrande, la tête rasée, le parfum, une longue journée, l'eau de Zamzam, le retour à Minā.
 114. **Le hajj d'adieu : les jours de Minā et l'adieu à la Maison** (11 épisodes) : « Quel jour est-ce ? », les discours de Minā, « Que le présent transmette à l'absent », les trois stèles, la sourate du secours, la halte à al-Muḥaṣṣab, le tour d'adieu, le départ de La Mecque.
 115. **Ghadīr Khumm** (5 épisodes) : la plainte contre ʿAlī, le discours sur la route du retour, « Celui dont je suis le mawlā », les témoins d'al-Kūfa, ce qui est sûr et ce qui est rejeté.
+116. **L'an onze : le compte des expéditions** (7 épisodes) : l'année s'ouvre à Médine, vingt-sept expéditions, trente-huit détachements, « As-tu fendu son cœur ? », le turban de ʿAbd ar-Raḥmān, l'armée d'Usāma.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

@@ -1084,6 +1084,7 @@ available:
 113. **The farewell hajj: the day of sacrifice** (8 episodes): seven small pebbles, "Take your rites", the offerings, the shaved head, the perfume, a long day, the water of Zamzam, the return to Mina.
 114. **The farewell hajj: the days of Mina and the farewell to the House** (11 episodes): "What day is this?", the sermons of Mina, "Let the one who is present convey to the one who is absent", the three pillars, the sura of help, the halt at al-Muhassab, the farewell going round, the departure from Mecca.
 115. **Ghadir Khumm** (5 episodes): the complaint against 'Ali, the sermon on the road back, "Whoever has me as his mawla", the witnesses of al-Kufa, what is certain and what is rejected.
+116. **The year eleven: the count of the expeditions** (7 episodes): the year opens in Medina, twenty-seven expeditions, thirty-eight detachments, "Did you split open his heart?", the turban of 'Abd ar-Rahman, the army of Usama.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
