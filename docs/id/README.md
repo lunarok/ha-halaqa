@@ -983,6 +983,8 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
     pertama, Mush'ab di Madinah, keislaman Usaid dan Sa'd bin Mu'adz, kebimbangan Abu Qais.
 22. **Baiat al-'Aqabah yang kedua** (9 episode): kiblat al-Bara', malam di lembah, dua belas naqib,
     penangkapan Sa'd bin 'Ubadah, berhala 'Amr bin al-Jamuh.
+23. **Permulaan hijrah** (7 episode): Ummu Salamah, rumah Bani Jahsy, 'Umar dan 'Ayyasy, Shuhaib,
+    pertemuan di Dar an-Nadwah, malam persekongkolan.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

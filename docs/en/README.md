@@ -973,6 +973,8 @@ available:
     'Aqaba, Mus'ab in Medina, the Islam of Usayd and Sa'd ibn Mu'adh, the hesitation of Abu Qays.
 22. **The second pledge of al-'Aqaba** (9 episodes): the qibla of al-Bara', the night of the ravine,
     the twelve naqibs, the capture of Sa'd ibn 'Ubada, the idol of 'Amr ibn al-Jamuh.
+23. **The beginning of the emigration** (7 episodes): Umm Salama, the house of the Banu Jahsh, 'Umar and
+    'Ayyash, Suhayb, the assembly at Dar an-Nadwa, the night of the plot.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

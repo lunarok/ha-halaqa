@@ -995,6 +995,8 @@ vous avez lu. Chapitres disponibles :
     ʿAqaba, Muṣʿab à Médine, l'islam d'Usayd et de Saʿd ibn Muʿādh, l'hésitation d'Abū Qays.
 22. **La seconde allégeance d'al-ʿAqaba** (9 épisodes) : la qibla d'al-Barāʾ, la nuit du ravin, les
     douze naqībs, la capture de Saʿd ibn ʿUbāda, l'idole de ʿAmr ibn al-Jamūḥ.
+23. **Le début de l'émigration** (7 épisodes) : Umm Salama, la maison des Banū Jaḥsh, ʿUmar et ʿAyyāsh,
+    Ṣuhayb, l'assemblée de Dār an-Nadwa, la nuit du complot.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
