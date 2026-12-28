@@ -1,0 +1,800 @@
+format: halaqa-sira/1
+chapter:
+  id: jirana
+  order: 90
+  title:
+    ar: في الجعرانة
+    fr: À al-Jiʿrāna
+    en: At al-Ji'rana
+    id: Di al-Ji'ranah
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 4, p. 361-365, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: jirana.01
+  title:
+    ar: إسلام مالك بن عوف
+    fr: Mālik ibn ʿAwf embrasse l'islam
+    en: Malik ibn 'Awf embraces Islam
+    id: Malik bin 'Auf masuk Islam
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 361
+    quran_refs: []
+    text_ar: '§ذكر قدوم مالك بن عوف النصري على رسول الله ﷺ§ قال ابن إسحاق: وقال رسول الله ﷺ لوفد هوازن وسألهم عن مالك بن عوف ما فعل؟ فقالوا هو بالطائف مع ثقيف فقال «أخبروه إنه إن أتانى مسلما رددت اليه أهله وماله وأعطيته مائة من الإبل» فلما بلغ ذلك مالكا انسل من ثقيف حتى أتى رسول الله ﷺ وهو بالجعرانة - أو بمكة - فأسلم وحسن إسلامه، فرد عليه أهله وماله ولما أعطاه مائة فقال مالك بن عوف رضي الله عنه: ما إن رأيت ولا سمعت بمثله / في الناس كلهم بمثل محمد أو في وأعطى للجزيل إذا اجتدى / ومتى تشأ يخبرك عمّا في غد وإذا الكتيبة عردت أنيابها / بالسمهري وضرب كل مهند فكأنه ليث على أشباله / وسط الهباءة خادر في مرصد قال واستعمله رسول الله ﷺ على من أسلم من قومه وتلك القبائل ثمالة وسلمة وفهم، فكان يقاتل بهم ثقيفا لا يخرج لهم سرج إلا أغار عليه حتى ضيق عليهم.'
+    text:
+      fr: '§La venue de Mālik ibn ʿAwf an-Naṣrī auprès du Messager d''Allah ﷺ§
+
+
+        Ibn Isḥāq dit : le Messager d''Allah ﷺ interrogea la délégation de Hawāzin sur Mālik ibn ʿAwf : qu''était-il devenu ? Ils dirent : « Il est à aṭ-Ṭāʾif, avec Thaqīf. » Il dit : « Informez-le que, s''il vient à moi musulman, je lui rendrai sa famille et ses biens, et je lui donnerai cent chameaux. » Quand cela parvint à Mālik, il quitta Thaqīf en secret et vint au Messager d''Allah ﷺ, alors qu''il était à al-Jiʿrāna, ou à La Mecque. Il embrassa l''islam, et son islam fut bon. Il lui rendit sa famille et ses biens, et quand il lui eut donné cent chameaux, Mālik ibn ʿAwf, qu''Allah l''agrée, dit :
+
+
+        Je n''ai ni vu ni entendu son pareil / parmi tous les gens, le pareil de Muḥammad :
+
+
+        le plus fidèle, le plus large dans le don quand on le sollicite, / et, quand tu veux, il t''informe de ce qui sera demain.
+
+
+        Quand le bataillon montre ses crocs, / avec les lances et les coups de toute lame indienne,
+
+
+        il est comme un lion veillant sur ses lionceaux, / au milieu de la poussière, tapi à l''affût.
+
+
+        Il dit : le Messager d''Allah ﷺ le mit à la tête de ceux de son peuple qui avaient embrassé l''islam et de ces tribus : Thumāla, Salama et Fahm. Avec eux, il combattait Thaqīf : aucun troupeau [le texte porte « سرج », lire : سرح] ne leur sortait qu''il ne l''attaquât, si bien qu''il les serra de près.'
+      en: '§The coming of Malik ibn ''Awf an-Nasri to the Messenger of Allah ﷺ§
+
+
+        Ibn Ishaq said: the Messenger of Allah ﷺ asked the delegation of Hawazin about Malik ibn ''Awf: what had become of him? They said: "He is in at-Ta''if with Thaqif." He said: "Tell him that if he comes to me as a Muslim, I will give him back his family and his property, and I will give him a hundred camels." When that reached Malik, he slipped away from Thaqif and came to the Messenger of Allah ﷺ while he was at al-Ji''rana, or in Mecca. He embraced Islam, and his Islam was good. He gave him back his family and his property, and when he had given him a hundred, Malik ibn ''Awf, may Allah be pleased with him, said:
+
+
+        I have neither seen nor heard of his like / among all people, the like of Muhammad:
+
+
+        most faithful, most generous in giving when he is asked, / and whenever you wish, he tells you of what is in tomorrow.
+
+
+        When the battalion bares its fangs, / with the spears and the blows of every Indian blade,
+
+
+        he is like a lion over his cubs, / amid the dust, lurking in ambush.
+
+
+        He said: the Messenger of Allah ﷺ put him over those of his people who had embraced Islam and those tribes: Thumala, Salama and Fahm. With them he used to fight Thaqif: no herd [the text has "سرج", read: سرح] of theirs came out but he raided it, until he pressed them hard.'
+      id: '§Kedatangan Malik bin ''Auf an-Nashri kepada Rasulullah ﷺ§
+
+
+        Ibnu Ishaq berkata: Rasulullah ﷺ bertanya kepada utusan Hawazin tentang Malik bin ''Auf: bagaimana keadaannya? Mereka berkata: "Ia di Thaif bersama Tsaqif." Beliau berkata: "Kabarkan kepadanya bahwa jika ia datang kepadaku sebagai muslim, kukembalikan keluarga dan hartanya, dan kuberi ia seratus ekor unta." Ketika hal itu sampai kepada Malik, ia menyelinap pergi dari Tsaqif hingga mendatangi Rasulullah ﷺ ketika beliau di al-Ji''ranah, atau di Makkah. Ia masuk Islam dan baik keislamannya. Beliau mengembalikan keluarga dan hartanya, dan ketika beliau memberinya seratus, Malik bin ''Auf, semoga Allah meridainya, berkata:
+
+
+        Aku tak pernah melihat dan tak pernah mendengar yang sepertinya / di antara seluruh manusia, yang seperti Muhammad:
+
+
+        paling setia, paling banyak memberi ketika diminta, / dan bila engkau mau, ia mengabarkan kepadamu apa yang ada esok hari.
+
+
+        Bila pasukan memperlihatkan taringnya, / dengan tombak dan tebasan setiap pedang India,
+
+
+        ia bagaikan singa yang menjaga anak-anaknya, / di tengah debu, bersembunyi mengintai.
+
+
+        Ia berkata: Rasulullah ﷺ mengangkatnya memimpin orang-orang yang masuk Islam dari kaumnya dan kabilah-kabilah itu: Tsumalah, Salamah dan Fahm. Bersama mereka ia memerangi Tsaqif: tidak ada ternak [teks memuat "سرج", baca: سرح] mereka yang keluar kecuali diserangnya, hingga ia menyempitkan mereka.'
+  - kind: text
+    folded: false
+    page: 361
+    quran_refs: []
+    text_ar: 'وقال البخاري ثنا موسى بن إسماعيل ثنا جرير بن حازم ثنا الحسن حدثني عمرو بن تغلب قال: أعطى رسول الله ﷺ قوما ومنع آخرين فكأنهم عتبوا عليه فقال «إني أعطى قوما أخاف هلعهم وجزعهم وأكل قوما إلى ما جعل الله في قلوبهم من الخير والغنى منهم عمرو بن تغلب» قال عمرو: فما أحب أن لي بكلمة رسول الله ﷺ حمر النعم، زاد أبو عاصم عن جرير سمعت الحسن ثنا عمرو بن تغلب أن رسول الله ﷺ أتى بمال - أو سبى - فقسمه بهذا. وفي رواية للبخاريّ قال أتى رسول الله بمال - أو بشيء - فاعطى رجالا وترك رجالا فبلغه أن الذين ترك عتبوا فحطبهم فحمد الله وأثنى عليه ثم قال «أما بعد» فذكر مثله سواء. تفرد به البخاري [حاشية: هذا الحديث مؤخر في التيمورية بعد قصيدة حسان.]'
+    text:
+      fr: 'Al-Bukhārī dit, avec sa chaîne, de ʿAmr ibn Taghlib : le Messager d''Allah ﷺ donna à des gens et refusa à d''autres, et ce fut comme s''ils lui en faisaient reproche. Il dit : « Je donne à des gens dont je crains l''inquiétude et l''impatience, et j''en confie d''autres à ce qu''Allah a mis dans leurs cœurs de bien et de richesse, parmi lesquels ʿAmr ibn Taghlib. » ʿAmr dit : je n''aimerais pas avoir, à la place de la parole du Messager d''Allah ﷺ, les chameaux roux. Abū ʿĀṣim a ajouté, de Jarīr : j''entendis al-Ḥasan : ʿAmr ibn Taghlib nous a rapporté qu''on apporta au Messager d''Allah ﷺ des biens, ou des captifs, et qu''il les partagea ainsi.
+
+
+        Dans une version d''al-Bukhārī, il dit : on apporta au Messager d''Allah des biens, ou quelque chose. Il donna à des hommes et laissa des hommes. Il lui parvint que ceux qu''il avait laissés lui en faisaient reproche. Il leur parla, loua Allah et Le glorifia, puis dit : « Ensuite », et il mentionna exactement la même chose. Al-Bukhārī est seul à le rapporter [note de l''édition : ce hadith vient plus loin dans la copie Taymūriyya, après le poème de Ḥassān].'
+      en: 'Al-Bukhari said, with his chain, from ''Amr ibn Taghlib: the Messenger of Allah ﷺ gave to some people and withheld from others, and it was as if they blamed him for it. He said: "I give to people whose anxiety and impatience I fear, and I entrust others to the good and the richness that Allah has placed in their hearts, among them ''Amr ibn Taghlib." ''Amr said: I would not like to have, in place of the words of the Messenger of Allah ﷺ, the red camels. Abu ''Asim added, from Jarir: I heard al-Hasan: ''Amr ibn Taghlib told us that the Messenger of Allah ﷺ was brought property, or captives, and shared them out in this way.
+
+
+        In a version of al-Bukhari, he said: the Messenger of Allah was brought property, or something. He gave to some men and left out some men. It reached him that those he had left out blamed him. He spoke to them, praised Allah and extolled Him, then said: "To proceed", and he mentioned exactly the same. Al-Bukhari alone narrated it [note from the edition: this hadith comes later in the Taymuriyya copy, after the poem of Hassan].'
+      id: 'Al-Bukhari berkata, dengan sanadnya, dari ''Amr bin Taghlib: Rasulullah ﷺ memberi sebagian orang dan tidak memberi yang lain, dan seakan mereka mencelanya. Beliau berkata: "Sungguh aku memberi orang-orang yang kukhawatirkan kegelisahan dan ketidaksabarannya, dan aku mempercayakan yang lain kepada kebaikan dan kekayaan yang Allah jadikan dalam hati mereka, di antaranya ''Amr bin Taghlib." ''Amr berkata: aku tidak suka memperoleh unta-unta merah sebagai ganti ucapan Rasulullah ﷺ itu. Abu ''Ashim menambahkan, dari Jarir: aku mendengar al-Hasan: ''Amr bin Taghlib menceritakan kepada kami bahwa Rasulullah ﷺ didatangkan harta, atau tawanan, lalu beliau membaginya demikian.
+
+
+        Dalam satu riwayat al-Bukhari, ia berkata: Rasulullah didatangkan harta, atau sesuatu. Beliau memberi beberapa orang dan meninggalkan beberapa orang. Sampai kepadanya bahwa mereka yang ditinggalkannya mencela. Beliau berkhutbah kepada mereka, memuji dan menyanjung Allah, lalu berkata: "Amma ba''du", dan ia menyebutkan persis yang sama. Hanya al-Bukhari yang meriwayatkannya [catatan edisi: hadis ini diletakkan belakangan dalam naskah Taimuriyyah, setelah syair Hassan].'
+  - kind: hadith
+    folded: true
+    page: 361
+    quran_refs: []
+    text_ar: 'وقد ذكر ابن هشام أن حسان بن ثابت رضي الله عنه قال فيما كان من أمر الأنصار وتأخرهم عن الغنيمة: [ذر الهموم فماء العين منحدر / سحا إذا حفلته عبرة درر] وجدا بشماء إذ شماء [حاشية: في الحلبية: شنباء.] بهكنة / هيفاء لا ذنن فيها ولا خور دع عنك شماء إذ كانت مودتها / نزرا وشر وصال الواصل النزر وائت الرسول وقل يا خير مؤتمن / للمؤمنين إذ ما عدد البشر علام تدعى سليم وهي نازحة / قدام قوم هموا آووا وهم نصروا سمّاهم الله أنصارا بنصرهم / دين الهدى وعوان الحرب تستعر وسارعوا في سبيل الله واعترضوا / للنائبات وما خانوا وما ضجروا والناس إلب علينا فيك ليس لنا / إلا السيوف وأطراف القنا وزر تجالد الناس لا نبقي على أحد / ولا نضيع ما توحى به السور ولا تهر جناة الحرب نادينا / ونحن حين تلظى نارها سعر كما رددنا ببدر دون ما طلبوا / أهل النفاق وفينا ينزل الظفر ونحن جندك يوم النعف من أحد / إذ حزبت بطرا أحزابها مضر فما ونينا وما خمنا وما خبروا / منا عثارا وكل الناس قد عثروا'
+    text:
+      fr: 'Ibn Hishām a mentionné que Ḥassān ibn Thābit, qu''Allah l''agrée, dit, sur l''affaire des Anṣār et le fait qu''ils passèrent après les autres pour le butin :
+
+
+        [Laisse les soucis, car l''eau de l''œil coule / à flots quand l''emplit une larme abondante,]
+
+
+        par passion pour Shammāʾ, car Shammāʾ [note de l''édition : dans la copie d''Alep : Shanbāʾ] est bien faite, / svelte, sans souillure en elle ni faiblesse.
+
+
+        Laisse là Shammāʾ, puisque son affection / est maigre : la pire union est l''union maigre.
+
+
+        Va au Messager et dis : ô le plus sûr dépositaire / des croyants, quand on compte les humains,
+
+
+        pourquoi Sulaym, qui est lointaine, est-elle appelée / devant des gens qui, eux, ont abrité et, eux, ont secouru ?
+
+
+        Allah les a nommés Anṣār pour avoir secouru / la religion de la guidée, quand la guerre acharnée flambait.
+
+
+        Ils se sont hâtés dans le sentier d''Allah et se sont offerts / aux malheurs, sans trahir et sans se lasser.
+
+
+        Les gens s''étaient ligués contre nous à cause de toi, et nous n''avions / que les sabres et la pointe des lances pour refuge.
+
+
+        Nous luttons contre les gens sans épargner personne, / et nous ne négligeons pas ce que révèlent les sourates.
+
+
+        Les fauteurs de guerre n''effraient pas notre assemblée, / et nous sommes, quand son feu s''embrase, un brasier.
+
+
+        Ainsi avons-nous repoussé à Badr, loin de ce qu''ils cherchaient, / les gens de l''hypocrisie, et c''est parmi nous que descend la victoire.
+
+
+        Nous étions ton armée, le jour du flanc d''Uḥud, / quand Muḍar, par arrogance, rassembla ses coalisés.
+
+
+        Nous n''avons ni molli ni reculé, et ils n''ont pas vu / de nous un faux pas, quand tous les gens ont trébuché.'
+      en: 'Ibn Hisham mentioned that Hassan ibn Thabit, may Allah be pleased with him, said, about the matter of the Ansar and their being placed last for the spoils:
+
+
+        [Leave cares, for the water of the eye runs down / in streams when a flowing tear fills it,]
+
+
+        out of passion for Shamma'', for Shamma'' [note from the edition: in the Aleppo copy: Shanba''] is well formed, / slender, with no soil in her and no weakness.
+
+
+        Leave Shamma'', since her affection / is scant: the worst of unions is the scant one.
+
+
+        Go to the Messenger and say: O most trusted keeper / of the believers, when humankind is counted,
+
+
+        why is Sulaym, who is distant, called / ahead of a people who gave shelter and who gave help?
+
+
+        Allah named them Ansar for their helping / the religion of guidance, while fierce war was blazing.
+
+
+        They hastened in the way of Allah and stood up / to calamities, and did not betray and did not grow weary.
+
+
+        The people were leagued against us because of you, and we had / only the swords and the points of the spears as refuge.
+
+
+        We contend with the people and spare no one, / and we do not neglect what the suras reveal.
+
+
+        Those who bring on war do not frighten our assembly, / and we are, when its fire blazes, a furnace.
+
+
+        So did we drive back at Badr, short of what they sought, / the people of hypocrisy, and among us does victory descend.
+
+
+        We were your army on the day of the slope of Uhud, / when Mudar, out of arrogance, gathered its allies.
+
+
+        We did not slacken nor turn back, and they did not see / a stumble from us, when all the people stumbled.'
+      id: 'Ibnu Hisyam menyebutkan bahwa Hassan bin Tsabit, semoga Allah meridainya, berkata tentang urusan kaum Anshar dan tertinggalnya mereka dari ganimah:
+
+
+        [Tinggalkan kegundahan, sebab air mata mengalir / deras ketika dipenuhi tetesan yang melimpah,]
+
+
+        karena rindu kepada Syamma'', sebab Syamma'' [catatan edisi: dalam naskah Halab: Syanba''] elok tubuhnya, / ramping, tiada kotor padanya dan tiada lemah.
+
+
+        Tinggalkanlah Syamma'', karena kasihnya / sedikit: seburuk-buruk hubungan ialah yang sedikit.
+
+
+        Datangilah Rasul dan katakan: wahai sebaik-baik yang dipercaya / bagi kaum mukminin, ketika manusia dihitung,
+
+
+        mengapa Sulaim yang jauh itu dipanggil / mendahului kaum yang telah memberi tempat dan telah menolong?
+
+
+        Allah menamai mereka Anshar karena pertolongan mereka / kepada agama petunjuk, ketika perang yang sengit berkobar.
+
+
+        Mereka bersegera di jalan Allah dan menghadapi / musibah, tidak berkhianat dan tidak pula jemu.
+
+
+        Orang-orang bersekutu melawan kami karena engkau, dan tiada bagi kami / tempat berlindung selain pedang dan ujung tombak.
+
+
+        Kami melawan orang-orang tanpa menyisakan seorang pun, / dan kami tidak menyia-nyiakan apa yang diwahyukan surah-surah.
+
+
+        Para penyulut perang tidak menakutkan majelis kami, / dan kami, ketika apinya menyala, adalah kobaran.
+
+
+        Demikianlah kami memukul mundur di Badr, tanpa meraih yang mereka cari, / kaum munafik, dan pada kamilah kemenangan turun.
+
+
+        Kamilah pasukanmu pada hari lereng Uhud, / ketika Mudhar dengan angkuh menghimpun sekutu-sekutunya.
+
+
+        Kami tidak lemah dan tidak mundur, dan mereka tidak melihat / kami tergelincir, padahal semua orang telah tergelincir.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا وعد ﷺ مالك بن عوف إن أسلم؟
+      fr: Que promit-il ﷺ à Mālik ibn ʿAwf s'il venait musulman ?
+      en: What did he ﷺ promise Malik ibn 'Awf if he came as a Muslim?
+      id: Apa yang beliau ﷺ janjikan kepada Malik bin 'Auf jika datang sebagai muslim?
+    options:
+      ar:
+      - أهله وماله ومائة من الإبل
+      - إمارة مكة
+      - نصف الغنائم
+      - دارا بالمدينة
+      fr:
+      - Sa famille, ses biens et cent chameaux
+      - Le gouvernement de La Mecque
+      - La moitié du butin
+      - Une maison à Médine
+      en:
+      - His family, his property and a hundred camels
+      - The governorship of Mecca
+      - Half of the spoils
+      - A house in Medina
+      id:
+      - Keluarga, hartanya dan seratus unta
+      - Kepemimpinan Makkah
+      - Setengah ganimah
+      - Rumah di Madinah
+  - block: 0
+    question:
+      ar: من صار مالك يقاتل بعد إسلامه؟
+      fr: Qui Mālik combattit-il après son islam ?
+      en: Whom did Malik fight after his Islam?
+      id: Siapa yang diperangi Malik setelah masuk Islam?
+    options:
+      ar:
+      - ثقيفا
+      - قريشا
+      - بني سليم
+      - الأنصار
+      fr:
+      - Thaqīf
+      - Quraysh
+      - Les Banū Sulaym
+      - Les Anṣār
+      en:
+      - Thaqif
+      - Quraysh
+      - The Banu Sulaym
+      - The Ansar
+      id:
+      - Tsaqif
+      - Quraisy
+      - Bani Sulaim
+      - Kaum Anshar
+  - block: 1
+    question:
+      ar: إلى ماذا وكل ﷺ عمرو بن تغلب؟
+      fr: À quoi confia-t-il ﷺ ʿAmr ibn Taghlib ?
+      en: To what did he ﷺ entrust 'Amr ibn Taghlib?
+      id: Kepada apa beliau ﷺ mempercayakan 'Amr bin Taghlib?
+    options:
+      ar:
+      - إلى الخير والغنى الذي في قلبه
+      - إلى قومه
+      - إلى تجارته
+      - إلى حلفائه
+      fr:
+      - Au bien et à la richesse de son cœur
+      - À son peuple
+      - À son commerce
+      - À ses alliés
+      en:
+      - To the good and the richness in his heart
+      - To his people
+      - To his trade
+      - To his allies
+      id:
+      - Kepada kebaikan dan kekayaan dalam hatinya
+      - Kepada kaumnya
+      - Kepada dagangannya
+      - Kepada sekutunya
+- id: jirana.02
+  title:
+    ar: «فمن يعدل إذا لم يعدل الله ورسوله؟»
+    fr: Celui qui contesta le partage
+    en: The one who disputed the sharing
+    id: Orang yang menentang pembagian
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 362
+    quran_refs: []
+    text_ar: '§ذكر اعتراض بعض الجهلة من أهل الشقاق والنفاق على رسول الله ﷺ في القسمة العادلة بالاتفاق§ قال البخاري: ثنا قبيصة ثنا سفيان عن الأعمش عن أبى وائل عن عبد الله قال: لما قسم النبي ﷺ قسمة حنين قال رجل من الأنصار: ما أراد بها وجه الله، قال فأتيت رسول الله ﷺ فأخبرته فتغير وجهه ثم قال «رحمة الله على موسى قد أوذى بأكثر من هذا فصبر». ورواه مسلم من حديث الأعمش به ثم قال البخاري ثنا قتيبة بن سعيد ثنا جرير عن منصور عن أبى وائل عن عبد الله قال: لما كان يوم حنين آثر النبي ﷺ ناسا أعطى الأقرع بن حابس مائة من الإبل، وأعطى عيينة مثل ذلك، وأعطى ناسا فقال رجل: ما أريد بهذه القسمة وجه الله، فقلت لأخبرن النبي ﷺ، [فأخبرته] فقال «رحم الله موسى قد أوذى بأكثر من هذا فصبر». وهكذا رواه من حديث منصور عن المعتمر به. وفي رواية للبخاريّ فقال رجل والله إن هذه لقسمة ما عدل فيها وما أريد فيها وجه الله، فقلت والله لأخبرن رسول الله ﷺ فأتيته فأخبرته فقال «من يعدل إذا لم يعدل الله ورسوله؟! رحم الله موسى قد أوذى بأكثر من هذا فصبر».'
+    text:
+      fr: '§L''objection de certains ignorants, gens de discorde et d''hypocrisie, au Messager d''Allah ﷺ, sur un partage juste de l''avis unanime§
+
+
+        Al-Bukhārī dit, avec sa chaîne, de ʿAbd Allāh : quand le Prophète ﷺ fit le partage de Ḥunayn, un homme des Anṣār dit : « Il n''a pas voulu par là la face d''Allah. » Il dit : je vins au Messager d''Allah ﷺ et l''en informai. Son visage changea, puis il dit : « La miséricorde d''Allah soit sur Mūsā : on lui a fait plus de tort que cela, et il a patienté. » Muslim l''a rapporté du hadith d''al-Aʿmash.
+
+
+        Puis al-Bukhārī dit, avec sa chaîne, de ʿAbd Allāh : le jour de Ḥunayn, le Prophète ﷺ favorisa des gens. Il donna à al-Aqraʿ ibn Ḥābis cent chameaux, à ʿUyayna autant, et donna à des gens. Un homme dit : « Par ce partage, on n''a pas voulu la face d''Allah. » Je dis : « J''en informerai le Prophète ﷺ. » [Je l''en informai] et il dit : « Qu''Allah fasse miséricorde à Mūsā : on lui a fait plus de tort que cela, et il a patienté. » Il l''a rapporté ainsi, du hadith de Manṣūr.
+
+
+        Dans une version d''al-Bukhārī, un homme dit : « Par Allah, voilà un partage où l''on n''a pas été juste et où l''on n''a pas voulu la face d''Allah. » Je dis : « Par Allah, j''en informerai le Messager d''Allah ﷺ. » Je vins à lui et l''en informai. Il dit : « Qui donc sera juste, si Allah et Son Messager ne sont pas justes ?! Qu''Allah fasse miséricorde à Mūsā : on lui a fait plus de tort que cela, et il a patienté. »'
+      en: '§The objection of some ignorant people, people of discord and hypocrisy, to the Messenger of Allah ﷺ over a sharing that is just by agreement§
+
+
+        Al-Bukhari said, with his chain, from ''Abd Allah: when the Prophet ﷺ made the sharing of Hunayn, a man of the Ansar said: "He did not intend by it the face of Allah." He said: I came to the Messenger of Allah ﷺ and told him. His face changed, then he said: "The mercy of Allah be upon Musa: he was harmed with more than this, and he was patient." Muslim narrated it from the hadith of al-A''mash.
+
+
+        Then al-Bukhari said, with his chain, from ''Abd Allah: on the day of Hunayn, the Prophet ﷺ favored some people. He gave al-Aqra'' ibn Habis a hundred camels, gave ''Uyayna the like of that, and gave to some people. A man said: "The face of Allah was not intended by this sharing." I said: "I will tell the Prophet ﷺ." [I told him] and he said: "May Allah have mercy on Musa: he was harmed with more than this, and he was patient." He narrated it thus from the hadith of Mansur.
+
+
+        In a version of al-Bukhari, a man said: "By Allah, this is a sharing in which there was no justice and in which the face of Allah was not intended." I said: "By Allah, I will tell the Messenger of Allah ﷺ." I came to him and told him. He said: "Who then will be just, if Allah and His Messenger are not just?! May Allah have mercy on Musa: he was harmed with more than this, and he was patient."'
+      id: '§Penentangan sebagian orang bodoh, ahli perpecahan dan kemunafikan, terhadap Rasulullah ﷺ mengenai pembagian yang disepakati keadilannya§
+
+
+        Al-Bukhari berkata, dengan sanadnya, dari ''Abdullah: ketika Nabi ﷺ membagi ganimah Hunain, seorang Anshar berkata: "Beliau tidak menghendaki wajah Allah dengannya." Ia berkata: aku mendatangi Rasulullah ﷺ dan mengabarkannya. Wajahnya berubah, kemudian beliau berkata: "Rahmat Allah atas Musa: sungguh ia disakiti lebih dari ini, dan ia bersabar." Muslim meriwayatkannya dari hadis al-A''masy.
+
+
+        Kemudian al-Bukhari berkata, dengan sanadnya, dari ''Abdullah: pada hari Hunain, Nabi ﷺ mengutamakan beberapa orang. Beliau memberi al-Aqra'' bin Habis seratus ekor unta, memberi ''Uyainah seperti itu, dan memberi beberapa orang. Seorang lelaki berkata: "Dengan pembagian ini tidak dikehendaki wajah Allah." Aku berkata: "Sungguh akan kukabarkan kepada Nabi ﷺ." [Aku mengabarkannya] lalu beliau berkata: "Semoga Allah merahmati Musa: sungguh ia disakiti lebih dari ini, dan ia bersabar." Demikianlah ia meriwayatkannya dari hadis Manshur.
+
+
+        Dalam satu riwayat al-Bukhari, seorang lelaki berkata: "Demi Allah, sungguh ini pembagian yang tidak adil dan tidak dikehendaki wajah Allah dengannya." Aku berkata: "Demi Allah, sungguh akan kukabarkan kepada Rasulullah ﷺ." Aku mendatanginya dan mengabarkannya. Beliau berkata: "Siapa lagi yang akan berlaku adil jika Allah dan Rasul-Nya tidak adil?! Semoga Allah merahmati Musa: sungguh ia disakiti lebih dari ini, dan ia bersabar."'
+  - kind: text
+    folded: false
+    page: 362
+    quran_refs: []
+    text_ar: 'وقال محمد بن إسحاق: وحدثني أبو عبيدة بن محمد بن عمار بن ياسر عن مقسم أبى القاسم مولى عبد الله بن الحارث بن نوفل قال: خرجت انا وتليد بن كلاب الليثي حتى أتينا عبد الله بن عمرو ابن العاص وهو يطوف بالبيت معلقا نعله بيده، فقلنا له هل حضرت رسول الله ﷺ حين كلمه التميمي يوم حنين؟ قال نعم جاء رجل من بنى تميم يقال له ذو الخويصرة فوقف عليه وهو يعطى الناس فقال له: يا محمد قد رأيت ما صنعت في هذا اليوم، فقال رسول الله ﷺ «أجل فكيف رأيت؟» قال لم أرك عدلت، قال فغضب النبي ﷺ فقال «ويحك إذا لم يكن العدل عندي فعند من يكون؟» فقال عمر بن الخطاب: ألا نقتله؟ فقال «دعوه فإنه سيكون له شيعة يتعمقون في الدين حتى يخرجوا منه كما يخرج السهم من الرمية ينظر في النصل فلا يوجد شيء ثم في القدح فلا يوجد شيء ثم في الفوق فلا يوجد شيء سبق الفرث والدم»'
+    text:
+      fr: 'Muḥammad ibn Isḥāq dit, avec sa chaîne, de Miqsam Abū al-Qāsim, affranchi de ʿAbd Allāh ibn al-Ḥārith ibn Nawfal : je sortis avec Talīd ibn Kilāb al-Laythī, et nous vînmes à ʿAbd Allāh ibn ʿAmr ibn al-ʿĀṣ, qui tournait autour de la Maison, sa sandale suspendue à la main. Nous lui dîmes : « Étais-tu présent auprès du Messager d''Allah ﷺ quand le Tamīmite lui parla, le jour de Ḥunayn ? » Il dit : « Oui. Un homme des Banū Tamīm, appelé Dhū al-Khuwayṣira, vint se tenir devant lui, alors qu''il donnait aux gens, et lui dit : « Ô Muḥammad, j''ai vu ce que tu as fait en ce jour. » Le Messager d''Allah ﷺ dit : « Oui, et comment l''as-tu vu ? » Il dit : « Je ne t''ai pas vu juste. » Le Prophète ﷺ se mit en colère et dit : « Malheur à toi ! Si la justice n''est pas chez moi, chez qui sera-t-elle ? » ʿUmar ibn al-Khaṭṭāb dit : « Ne le tuerons-nous pas ? » Il dit : « Laissez-le. Il aura des partisans qui s''enfonceront dans la religion jusqu''à en sortir comme la flèche sort du gibier : on regarde le fer, et l''on n''y trouve rien ; puis le bois, et l''on n''y trouve rien ; puis l''encoche, et l''on n''y trouve rien : elle a devancé les entrailles et le sang. »'
+      en: 'Muhammad ibn Ishaq said, with his chain, from Miqsam Abu al-Qasim, freedman of ''Abd Allah ibn al-Harith ibn Nawfal: I went out with Talid ibn Kilab al-Laythi until we came to ''Abd Allah ibn ''Amr ibn al-''As, who was going round the House with his sandal hanging from his hand. We said to him: "Were you present with the Messenger of Allah ﷺ when the Tamimi spoke to him on the day of Hunayn?" He said: "Yes. A man of the Banu Tamim called Dhu al-Khuwaysira came and stood before him while he was giving to the people, and said to him: ''O Muhammad, I have seen what you did today.'' The Messenger of Allah ﷺ said: ''Yes, and how did you see it?'' He said: ''I did not see you being just.'' The Prophet ﷺ grew angry and said: ''Woe to you! If justice is not with me, with whom will it be?'' ''Umar ibn al-Khattab said: ''Shall we not kill him?'' He said: ''Leave him. He will have a party who will go so deep into the religion that they will come out of it as the arrow comes out of the game: one looks at the head and nothing is found; then at the shaft and nothing is found; then at the notch and nothing is found: it has outrun the entrails and the blood.''"'
+      id: 'Muhammad bin Ishaq berkata, dengan sanadnya, dari Miqsam Abu al-Qasim, maula ''Abdullah bin al-Harits bin Naufal: aku keluar bersama Talid bin Kilab al-Laitsi hingga kami mendatangi ''Abdullah bin ''Amr bin al-''Ash yang sedang tawaf di Baitullah dengan sandal tergantung di tangannya. Kami berkata kepadanya: "Apakah engkau hadir bersama Rasulullah ﷺ ketika orang Tamim itu berbicara kepadanya pada hari Hunain?" Ia berkata: "Ya. Seorang dari Bani Tamim bernama Dzul Khuwaishirah datang dan berdiri di hadapannya ketika beliau memberi orang-orang, lalu berkata: ''Wahai Muhammad, aku telah melihat apa yang kaulakukan hari ini.'' Rasulullah ﷺ berkata: ''Ya, lalu bagaimana menurutmu?'' Ia berkata: ''Aku tidak melihatmu berlaku adil.'' Nabi ﷺ marah dan berkata: ''Celaka engkau! Jika keadilan tidak ada padaku, pada siapa lagi?'' ''Umar bin al-Khaththab berkata: ''Tidakkah kita membunuhnya?'' Beliau berkata: ''Biarkan dia. Ia akan memiliki pengikut yang mendalami agama hingga keluar darinya sebagaimana anak panah keluar dari buruan: dilihat mata panahnya, tidak ditemukan apa-apa; lalu batangnya, tidak ditemukan apa-apa; lalu takiknya, tidak ditemukan apa-apa: ia mendahului isi perut dan darah.''"'
+  - kind: hadith
+    folded: true
+    page: 362
+    quran_refs: []
+    text_ar: 'وقال الليث بن سعد عن يحيى ابن سعيد عن أبى الزبير عن جابر بن عبد الله قال: أتى رجل بالجعرانة النبي ﷺ منصرفه من حنين وفي ثوب بلال فضة ورسول الله ﷺ يقبض منها ويعطى الناس، فقال: يا محمد اعدل، قال «ويلك ومن يعدل إذا لم أكن أعدل لقد خبت وخسرت إذا لم أكن أعدل» فقال عمر بن الخطاب دعني يا رسول الله فأقتل هذا المنافق؟ فقال «معاذ الله أن يتحدث الناس أنى أقتل أصحابى إن هذا وأصحابه يقرءون القرآن لا يتجاوز حنا جرهم يمرقون منه كما يمرق السهم من الرمية» ورواه مسلم عن محمد بن رمح عن الليث. وقال احمد ثنا أبو عامر ثنا قرة عن عمرو بن دينار عن جابر قال: بينما رسول الله ﷺ يقسم مغانم حنين إذ قام اليه رجل فقال اعدل، فقال «لقد شقيت إذ لم أعدل» ورواه البخاري عن مسلم بن إبراهيم عن قرة بن خالد السدوسي به. وفي الصحيحين من حديث الزهري عن أبى سلمة عن أبى سعيد قال: بينما نحن عند رسول الله ﷺ وهو يقسم قسما إذ أتاه ذو الخويصرة رجل من بنى تميم فقال: يا رسول الله اعدل، فقال رسول الله ﷺ «ويلك ومن يعدل إن لم أعدل لقد خبت وخسرت، إذا لم أعدل فمن يعدل؟» فقال عمر بن الخطاب: يا رسول الله ائذن لي فيه فاضرب عنقه؟ فقال رسول الله ﷺ «دعه فان له أصحابا يحقر أحدكم صلاته مع صلاتهم وصيامه مع صيامهم يقرءون القرآن لا يجاوز تراقيهم، يمرقون من الإسلام كما يمرق السهم من الرمية، ينظر الى نصله فلا يوجد فيه شيء ثم الى رصافه فلا يوجد فيه شيء ثم ينظر الى نصبه - وهو قدحه - فلا يوجد فيه شيء ثم ينظر الى قذذه فلا يوجد فيه شيء قد سبق الفرث والدم آيتهم رجل أسود إحدى عضديه مثل ثدي المرأة أو مثل البضعة تدردر ويخرجون على حين فرقة من الناس» قال أبو سعيد: فأشهد أنى سمعت هذا من رسول الله ﷺ، وأشهد أن على بن أبى طالب قاتلهم وأنا معه، وأمر بذلك الرجل فالتمس فأتى به حتى نظرت اليه على نعت رسول الله ﷺ الّذي نعت. ورواه مسلم أيضا من حديث القاسم بن الفضل عن أبى نضرة عن أبى سعيد به نحوه.'
+    text:
+      fr: 'Al-Layth ibn Saʿd dit, avec sa chaîne, de Jābir ibn ʿAbd Allāh : un homme vint au Prophète ﷺ à al-Jiʿrāna, à son retour de Ḥunayn. Il y avait de l''argent dans le vêtement de Bilāl, et le Messager d''Allah ﷺ en prenait et donnait aux gens. Il dit : « Ô Muḥammad, sois juste ! » Il dit : « Malheur à toi ! Et qui sera juste, si je ne suis pas juste ? Tu es déçu et perdu si je ne suis pas juste. » ʿUmar ibn al-Khaṭṭāb dit : « Laisse-moi, ô Messager d''Allah, tuer cet hypocrite. » Il dit : « À Allah ne plaise que les gens racontent que je tue mes compagnons ! Celui-ci et ses compagnons lisent le Coran, et il ne dépasse pas leurs gorges ; ils en sortent comme la flèche sort du gibier. » Muslim l''a rapporté de Muḥammad ibn Rumḥ, d''al-Layth.
+
+
+        Aḥmad dit, avec sa chaîne, de Jābir : tandis que le Messager d''Allah ﷺ partageait le butin de Ḥunayn, un homme se leva vers lui et dit : « Sois juste ! » Il dit : « Tu serais malheureux si je n''étais pas juste. » Al-Bukhārī l''a rapporté de Muslim ibn Ibrāhīm, de Qurra ibn Khālid as-Sadūsī.
+
+
+        Dans les deux Ṣaḥīḥ, du hadith d''az-Zuhrī, d''Abū Salama, d''Abū Saʿīd : tandis que nous étions auprès du Messager d''Allah ﷺ, qui faisait un partage, Dhū al-Khuwayṣira, un homme des Banū Tamīm, vint à lui et dit : « Ô Messager d''Allah, sois juste ! » Le Messager d''Allah ﷺ dit : « Malheur à toi ! Et qui sera juste, si je ne suis pas juste ? Tu es déçu et perdu si je ne suis pas juste : qui donc sera juste ? » ʿUmar ibn al-Khaṭṭāb dit : « Ô Messager d''Allah, permets-moi de lui trancher le cou. » Le Messager d''Allah ﷺ dit : « Laisse-le. Il a des compagnons auprès de qui l''un de vous méprisera sa prière à côté de la leur, et son jeûne à côté du leur. Ils lisent le Coran, et il ne dépasse pas leurs clavicules. Ils sortent de l''islam comme la flèche sort du gibier : on regarde son fer, et l''on n''y trouve rien ; puis sa ligature, et l''on n''y trouve rien ; puis on regarde sa hampe, c''est-à-dire son bois, et l''on n''y trouve rien ; puis on regarde ses plumes, et l''on n''y trouve rien : elle a devancé les entrailles et le sang. Leur signe est un homme noir dont l''un des bras est comme le sein d''une femme, ou comme un morceau de chair qui ballotte. Ils sortiront au moment d''une division parmi les gens. »
+
+
+        Abū Saʿīd dit : j''atteste que j''ai entendu cela du Messager d''Allah ﷺ, et j''atteste que ʿAlī ibn Abī Ṭālib les a combattus, et j''étais avec lui. Il ordonna de chercher cet homme, on le chercha et on l''amena, et je le vis conforme à la description que le Messager d''Allah ﷺ en avait faite. Muslim l''a rapporté aussi, du hadith d''al-Qāsim ibn al-Faḍl, d''Abū Naḍra, d''Abū Saʿīd, de façon semblable.'
+      en: 'Al-Layth ibn Sa''d said, with his chain, from Jabir ibn ''Abd Allah: a man came to the Prophet ﷺ at al-Ji''rana on his return from Hunayn. There was silver in Bilal''s garment, and the Messenger of Allah ﷺ was taking from it and giving to the people. He said: "O Muhammad, be just!" He said: "Woe to you! And who will be just if I am not just? You are disappointed and lost if I am not just." ''Umar ibn al-Khattab said: "Let me, O Messenger of Allah, kill this hypocrite." He said: "Allah forbid that people should say that I kill my companions! This man and his companions recite the Qur''an, and it does not go beyond their throats; they pass out of it as the arrow passes out of the game." Muslim narrated it from Muhammad ibn Rumh, from al-Layth.
+
+
+        Ahmad said, with his chain, from Jabir: while the Messenger of Allah ﷺ was sharing out the spoils of Hunayn, a man stood up to him and said: "Be just!" He said: "You would be wretched if I were not just." Al-Bukhari narrated it from Muslim ibn Ibrahim, from Qurra ibn Khalid as-Sadusi.
+
+
+        In the two Sahihs, from the hadith of az-Zuhri, from Abu Salama, from Abu Sa''id: while we were with the Messenger of Allah ﷺ, who was making a sharing, Dhu al-Khuwaysira, a man of the Banu Tamim, came to him and said: "O Messenger of Allah, be just!" The Messenger of Allah ﷺ said: "Woe to you! And who will be just if I am not just? You are disappointed and lost if I am not just: who then will be just?" ''Umar ibn al-Khattab said: "O Messenger of Allah, permit me to strike his neck." The Messenger of Allah ﷺ said: "Leave him. He has companions beside whose prayer one of you will look down on his own prayer, and beside whose fasting on his own fasting. They recite the Qur''an, and it does not go beyond their collarbones. They pass out of Islam as the arrow passes out of the game: one looks at its head and nothing is found on it; then at its binding and nothing is found on it; then one looks at its stem, that is, its shaft, and nothing is found on it; then one looks at its feathers and nothing is found on it: it has outrun the entrails and the blood. Their sign is a black man, one of whose upper arms is like a woman''s breast, or like a piece of flesh that quivers. They will come out at a time of division among the people."
+
+
+        Abu Sa''id said: I bear witness that I heard this from the Messenger of Allah ﷺ, and I bear witness that ''Ali ibn Abi Talib fought them, and I was with him. He ordered that man to be searched for; he was sought and brought, and I looked at him and saw him as the Messenger of Allah ﷺ had described him. Muslim also narrated it from the hadith of al-Qasim ibn al-Fadl, from Abu Nadra, from Abu Sa''id, in similar terms.'
+      id: 'Al-Laits bin Sa''d berkata, dengan sanadnya, dari Jabir bin ''Abdullah: seorang lelaki mendatangi Nabi ﷺ di al-Ji''ranah sepulangnya dari Hunain. Di kain Bilal ada perak, dan Rasulullah ﷺ mengambil darinya dan memberi orang-orang. Ia berkata: "Wahai Muhammad, berlaku adillah!" Beliau berkata: "Celaka engkau! Siapa yang akan berlaku adil jika aku tidak adil? Sungguh engkau kecewa dan merugi jika aku tidak adil." ''Umar bin al-Khaththab berkata: "Biarkan aku, wahai Rasulullah, membunuh munafik ini." Beliau berkata: "Aku berlindung kepada Allah dari orang-orang yang bercerita bahwa aku membunuh sahabat-sahabatku! Orang ini dan kawan-kawannya membaca Al-Qur''an, tetapi tidak melewati kerongkongan mereka; mereka keluar darinya sebagaimana anak panah keluar dari buruan." Muslim meriwayatkannya dari Muhammad bin Rumh, dari al-Laits.
+
+
+        Ahmad berkata, dengan sanadnya, dari Jabir: ketika Rasulullah ﷺ membagi ganimah Hunain, seorang lelaki berdiri menghampirinya dan berkata: "Berlaku adillah!" Beliau berkata: "Sungguh engkau celaka jika aku tidak adil." Al-Bukhari meriwayatkannya dari Muslim bin Ibrahim, dari Qurrah bin Khalid as-Sadusi.
+
+
+        Dalam kedua Shahih, dari hadis az-Zuhri, dari Abu Salamah, dari Abu Sa''id: ketika kami berada di sisi Rasulullah ﷺ yang sedang membagi suatu pembagian, datanglah Dzul Khuwaishirah, seorang dari Bani Tamim, dan berkata: "Wahai Rasulullah, berlaku adillah!" Rasulullah ﷺ berkata: "Celaka engkau! Siapa yang akan berlaku adil jika aku tidak adil? Sungguh engkau kecewa dan merugi jika aku tidak adil: siapa lagi yang akan adil?" ''Umar bin al-Khaththab berkata: "Wahai Rasulullah, izinkan aku memenggal lehernya." Rasulullah ﷺ berkata: "Biarkan dia. Ia memiliki kawan-kawan yang salah seorang dari kalian akan meremehkan shalatnya di samping shalat mereka dan puasanya di samping puasa mereka. Mereka membaca Al-Qur''an, tetapi tidak melewati tulang selangka mereka. Mereka keluar dari Islam sebagaimana anak panah keluar dari buruan: dilihat mata panahnya, tidak ditemukan apa-apa padanya; lalu pengikatnya, tidak ditemukan apa-apa padanya; lalu dilihat gagangnya, yaitu batangnya, tidak ditemukan apa-apa padanya; lalu dilihat bulunya, tidak ditemukan apa-apa padanya: ia telah mendahului isi perut dan darah. Tanda mereka ialah seorang lelaki hitam yang salah satu lengannya seperti payudara perempuan, atau seperti sepotong daging yang bergoyang. Mereka akan muncul pada saat terjadi perpecahan di antara manusia."
+
+
+        Abu Sa''id berkata: aku bersaksi bahwa aku mendengar ini dari Rasulullah ﷺ, dan aku bersaksi bahwa ''Ali bin Abi Thalib memerangi mereka dan aku bersamanya. Ia memerintahkan mencari orang itu, lalu ia dicari dan dibawa, hingga kulihat ia sesuai sifat yang disebutkan Rasulullah ﷺ. Muslim juga meriwayatkannya dari hadis al-Qasim bin al-Fadhl, dari Abu Nadhrah, dari Abu Sa''id, dengan redaksi serupa.'
+  quiz:
+  - block: 0
+    question:
+      ar: أي نبي ذكر ﷺ حين أوذي بالكلام؟
+      fr: Quel prophète évoqua-t-il ﷺ quand on lui fit du tort ?
+      en: Which prophet did he ﷺ mention when he was harmed by those words?
+      id: Nabi mana yang beliau ﷺ sebut ketika disakiti dengan ucapan itu?
+    options:
+      ar:
+      - موسى
+      - نوح
+      - يونس
+      - داود
+      fr:
+      - Mūsā
+      - Nūḥ
+      - Yūnus
+      - Dāwūd
+      en:
+      - Musa
+      - Nuh
+      - Yunus
+      - Dawud
+      id:
+      - Musa
+      - Nuh
+      - Yunus
+      - Dawud
+  - block: 1
+    question:
+      ar: ماذا قال ﷺ لعمر حين أراد قتل ذي الخويصرة؟
+      fr: Que dit-il ﷺ quand ʿUmar proposa de tuer Dhū al-Khuwayṣira ?
+      en: What did he ﷺ say when 'Umar offered to kill Dhu al-Khuwaysira?
+      id: Apa kata beliau ﷺ ketika 'Umar menawarkan membunuh Dzul Khuwaishirah?
+    options:
+      ar:
+      - دعوه
+      - اسجنوه
+      - أخرجوه من مكة
+      - افعلوا
+      fr:
+      - Laissez-le
+      - Emprisonnez-le
+      - Chassez-le de La Mecque
+      - Faites-le
+      en:
+      - Leave him
+      - Imprison him
+      - Drive him out of Mecca
+      - Do it
+      id:
+      - Biarkan dia
+      - Penjarakan dia
+      - Usir dia dari Makkah
+      - Lakukanlah
+  - block: 1
+    question:
+      ar: بم شبه ﷺ خروج أصحابه من الدين؟
+      fr: À quoi compare-t-il ﷺ la sortie de ses partisans hors de la religion ?
+      en: To what does he ﷺ compare his followers' leaving the religion?
+      id: Dengan apa beliau ﷺ mengibaratkan keluarnya pengikut orang itu dari agama?
+    options:
+      ar:
+      - بخروج السهم من الرمية
+      - بسقوط الورق
+      - بغروب الشمس
+      - بفرار الغزال
+      fr:
+      - À la flèche qui sort du gibier
+      - Aux feuilles qui tombent
+      - Au soleil qui se couche
+      - À la gazelle qui fuit
+      en:
+      - To the arrow coming out of the game
+      - To falling leaves
+      - To the setting sun
+      - To a fleeing gazelle
+      id:
+      - Anak panah yang keluar dari buruan
+      - Daun yang gugur
+      - Matahari yang terbenam
+      - Kijang yang lari
+- id: jirana.03
+  title:
+    ar: الشيماء أخت النبي ﷺ
+    fr: Ash-Shaymāʾ, la sœur de lait
+    en: Ash-Shayma', the foster sister
+    id: Asy-Syaima', saudari sepersusuan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 363
+    quran_refs: []
+    text_ar: '§ذكر مجيء أخت رسول الله ﷺ من الرضاعة وهو بالجعرانة واسمها الشياء§ قال ابن إسحاق: وحدثني بعض بنى سعد بن بكر أن رسول الله ﷺ قال يوم هوازن «إن قدرتم على تجاد - رجل من بنى سعد بن بكر - فلا يفلتنكم» وكان قد أحدث حدثا، فلما ظفر به المسلمون ساقوه وأهله وساقوا معه الشيماء بنت الحارث بن عبد العزى أخت رسول الله ﷺ من الرضاعة. قال فعنفوا عليها في السوق فقالت للمسلمين: تعلمون والله إني لأخت صاحبكم من الرضاعة؟ فلم يصدقوها حتى أتوا بها رسول الله ﷺ. قال ابن إسحاق: فحدثني يزيد بن عبيد السعدي - هو أبو وجزة - قال فلما انتهى بها إلي رسول الله ﷺ قالت: يا رسول الله إني أختك من الرضاعة، قال «وما علامة ذلك؟» قالت عضة عضضتنيها في ظهري وأنا متوركتك، قال فعرف رسول الله ﷺ العلامة فبسط لها رداءه فأجلسها عليه وخيرها وقال «إن أحببت فعندي محببة مكرمة، وإن أحببت أن أمتعك وترجعى إلى قومك فعلت؟» قالت: بل تمتعنى وتردني إلى قومي، فمتعها رسول الله ﷺ وردها إلى قومها فزعمت بنو سعد أنه أعطاها غلاما يقال له مكحول وجارية فزوجت أحدهما الآخر فلم يزل فيهم من نسلهما بقية.'
+    text:
+      fr: '§La venue de la sœur de lait du Messager d''Allah ﷺ, alors qu''il était à al-Jiʿrāna ; son nom est ash-Shaymāʾ§
+
+
+        Ibn Isḥāq dit : quelqu''un des Banū Saʿd ibn Bakr m''a rapporté que le Messager d''Allah ﷺ dit, le jour de Hawāzin : « Si vous mettez la main sur Bijād [le texte porte « تجاد », lire : بجاد] », un homme des Banū Saʿd ibn Bakr, « qu''il ne vous échappe pas. » Il avait commis un forfait. Quand les musulmans le prirent, ils l''emmenèrent avec sa famille, et ils emmenèrent avec lui ash-Shaymāʾ bint al-Ḥārith ibn ʿAbd al-ʿUzzā, sœur de lait du Messager d''Allah ﷺ. Il dit : ils la rudoyèrent en la conduisant. Elle dit aux musulmans : « Savez-vous, par Allah, que je suis la sœur de lait de votre compagnon ? » Ils ne la crurent pas, jusqu''à ce qu''ils l''eussent amenée au Messager d''Allah ﷺ.
+
+
+        Ibn Isḥāq dit : Yazīd ibn ʿUbayd as-Saʿdī, qui est Abū Wajza, m''a rapporté : quand elle arriva auprès du Messager d''Allah ﷺ, elle dit : « Ô Messager d''Allah, je suis ta sœur de lait. » Il dit : « Et quel en est le signe ? » Elle dit : « Une morsure que tu m''as faite au dos, alors que je te portais sur la hanche. » Il dit : le Messager d''Allah ﷺ reconnut le signe. Il étendit pour elle son manteau, l''y fit asseoir et lui donna le choix : « Si tu veux, reste chez moi, aimée et honorée ; et si tu veux que je te fasse des dons et que tu retournes chez les tiens, je le ferai. » Elle dit : « Fais-moi plutôt des dons et rends-moi aux miens. » Le Messager d''Allah ﷺ lui fit des dons et la rendit aux siens. Les Banū Saʿd prétendirent qu''il lui donna un serviteur appelé Makḥūl et une servante. Elle maria l''un à l''autre, et il ne cessa d''y avoir parmi eux des restes de leur descendance.'
+      en: '§The coming of the foster sister of the Messenger of Allah ﷺ while he was at al-Ji''rana; her name is ash-Shayma''§
+
+
+        Ibn Ishaq said: someone of the Banu Sa''d ibn Bakr told me that the Messenger of Allah ﷺ said on the day of Hawazin: "If you get hold of Bijad [the text has "تجاد", read: بجاد]", a man of the Banu Sa''d ibn Bakr, "do not let him escape you." He had committed an offence. When the Muslims took him, they drove him along with his family, and they drove along with him ash-Shayma'' bint al-Harith ibn ''Abd al-''Uzza, the foster sister of the Messenger of Allah ﷺ. He said: they were rough with her in driving her. She said to the Muslims: "Do you know, by Allah, that I am the foster sister of your companion?" They did not believe her until they brought her to the Messenger of Allah ﷺ.
+
+
+        Ibn Ishaq said: Yazid ibn ''Ubayd as-Sa''di, who is Abu Wajza, told me: when she was brought to the Messenger of Allah ﷺ, she said: "O Messenger of Allah, I am your foster sister." He said: "And what is the sign of that?" She said: "A bite you gave me on my back while I was carrying you on my hip." He said: the Messenger of Allah ﷺ recognized the sign. He spread his cloak for her, seated her on it and gave her the choice: "If you wish, stay with me, loved and honored; and if you wish me to give you gifts and that you return to your people, I will do so." She said: "Rather, give me gifts and return me to my people." The Messenger of Allah ﷺ gave her gifts and returned her to her people. The Banu Sa''d claimed that he gave her a servant called Makhul and a servant girl. She married one to the other, and there has always remained among them something of their offspring.'
+      id: '§Kedatangan saudari sepersusuan Rasulullah ﷺ ketika beliau di al-Ji''ranah; namanya asy-Syaima''§
+
+
+        Ibnu Ishaq berkata: seseorang dari Bani Sa''d bin Bakr menceritakan kepadaku bahwa Rasulullah ﷺ berkata pada hari Hawazin: "Jika kalian dapat menangkap Bijad [teks memuat "تجاد", baca: بجاد]", seorang dari Bani Sa''d bin Bakr, "jangan sampai ia lolos dari kalian." Ia telah melakukan suatu kejahatan. Ketika kaum muslimin menangkapnya, mereka menggiringnya bersama keluarganya, dan bersamanya mereka menggiring asy-Syaima'' binti al-Harits bin ''Abdul ''Uzza, saudari sepersusuan Rasulullah ﷺ. Ia berkata: mereka kasar kepadanya ketika menggiringnya. Ia berkata kepada kaum muslimin: "Tahukah kalian, demi Allah, bahwa aku saudari sepersusuan sahabat kalian?" Mereka tidak memercayainya hingga membawanya kepada Rasulullah ﷺ.
+
+
+        Ibnu Ishaq berkata: Yazid bin ''Ubaid as-Sa''di, yaitu Abu Wajzah, menceritakan kepadaku: ketika ia dibawa kepada Rasulullah ﷺ, ia berkata: "Wahai Rasulullah, aku saudarimu sepersusuan." Beliau berkata: "Apa tandanya?" Ia berkata: "Gigitan yang kaulakukan di punggungku ketika aku menggendongmu di pinggulku." Ia berkata: Rasulullah ﷺ mengenali tanda itu. Beliau membentangkan jubahnya untuknya, mendudukkannya di atasnya dan memberinya pilihan: "Jika engkau mau, tinggallah padaku, dicintai dan dimuliakan; dan jika engkau mau aku memberimu bekal dan engkau kembali kepada kaummu, akan kulakukan." Ia berkata: "Berilah aku bekal dan kembalikan aku kepada kaumku." Rasulullah ﷺ memberinya bekal dan mengembalikannya kepada kaumnya. Bani Sa''d menyatakan bahwa beliau memberinya seorang budak laki-laki bernama Makhul dan seorang budak perempuan. Ia menikahkan yang satu dengan yang lain, dan masih ada pada mereka sisa keturunan keduanya.'
+  - kind: text
+    folded: false
+    page: 364
+    quran_refs: []
+    text_ar: 'وروى البيهقي من حديث الحكم بن عبد الملك عن قتادة قال: لما كان يوم فتح هوازن جاءت جارية إلى رسول الله ﷺ فقالت: يا رسول الله أنا أختك أنا شيماء بنت الحارث، فقال لها «إن تكوني صادقة فان بك منى أثر لا يبلى» قال فكشفت عن عضدها فقالت: نعم يا رسول الله وأنت صغير فعضضتني هذه العضة، قال فبسط لها رسول الله ﷺ رداءه ثم قال «سلى تعطى واشفعى تشفعي».'
+    text:
+      fr: 'Al-Bayhaqī a rapporté, du hadith d''al-Ḥakam ibn ʿAbd al-Malik, de Qatāda : le jour de la victoire sur Hawāzin, une jeune femme vint au Messager d''Allah ﷺ et dit : « Ô Messager d''Allah, je suis ta sœur, je suis Shaymāʾ bint al-Ḥārith. » Il lui dit : « Si tu dis vrai, il y a sur toi une marque de moi qui ne s''efface pas. » Il dit : elle découvrit son bras et dit : « Oui, ô Messager d''Allah, quand tu étais petit, tu m''as fait cette morsure. » Il dit : le Messager d''Allah ﷺ étendit pour elle son manteau, puis dit : « Demande, il te sera donné ; intercède, ton intercession sera acceptée. »'
+      en: 'Al-Bayhaqi narrated, from the hadith of al-Hakam ibn ''Abd al-Malik, from Qatada: on the day of the victory over Hawazin, a young woman came to the Messenger of Allah ﷺ and said: "O Messenger of Allah, I am your sister, I am Shayma'' bint al-Harith." He said to her: "If you are truthful, there is on you a mark from me that does not wear away." He said: she uncovered her upper arm and said: "Yes, O Messenger of Allah, when you were small you gave me this bite." He said: the Messenger of Allah ﷺ spread his cloak for her, then said: "Ask, and you will be given; intercede, and your intercession will be accepted."'
+      id: 'Al-Baihaqi meriwayatkan, dari hadis al-Hakam bin ''Abdul Malik, dari Qatadah: pada hari kemenangan atas Hawazin, seorang perempuan muda datang kepada Rasulullah ﷺ dan berkata: "Wahai Rasulullah, aku saudarimu, aku Syaima'' binti al-Harits." Beliau berkata kepadanya: "Jika engkau jujur, pada dirimu ada bekas dariku yang tidak hilang." Ia berkata: ia menyingkap lengan atasnya dan berkata: "Ya, wahai Rasulullah, ketika engkau kecil, engkau menggigitku dengan gigitan ini." Ia berkata: Rasulullah ﷺ membentangkan jubahnya untuknya, kemudian berkata: "Mintalah, engkau akan diberi; berilah syafaat, syafaatmu akan diterima."'
+  - kind: hadith
+    folded: true
+    page: 364
+    quran_refs: []
+    text_ar: 'وقال البيهقي أنبأ أبو نصر بن قتادة انبأ عمرو بن إسماعيل ابن عبد السلمي ثنا مسلم ثنا أبو عاصم ثنا جعفر بن يحيى بن ثوبان أخبرنى عمى عمارة بن ثوبان أن أبا الطفيل أخبره قال: كنت غلاما أحمل عضو البعير، ورأيت رسول الله ﷺ يقسم نعما بالجعرانة، قال فجاءته امرأة فبسط لها رداءه فقلت من هذه؟ قالوا أمه التي أرضعته. هذا حديث غريب ولعله يريد أخته وقد كانت تحضنه مع أمها حليمة السعدية وإن كان محفوظا فقد عمرت حليمة دهرا فان من وقت أرضعت رسول الله ﷺ الى وقت الجعرانة أزيد من ستين سنة، وأقل ما كان عمرها حين أرضعته ﷺ ثلاثين سنة، ثم الله أعلم بما عاشت بعد ذلك، وقد ورد حديث مرسل فيه أن أبويه من الرضاعة قدما عليه والله أعلم بصحته. قال أبو داود في المراسيل ثنا أحمد بن سعيد الهمدانيّ ثنا ابن وهب ثنا عمرو بن الحارث أن عمر بن السائب حدثه أنه بلغه أن رسول الله ﷺ كان جالسا يوما فجاءه أبوه من الرضاعة فوضع له بعض ثوبه فقعد عليه، ثم أقبلت أمه فوضع لها شق ثوبه من جانبه الآخر فجلست عليه، ثم جاءه أخوه من الرضاعة فقام رسول الله ﷺ فأجلسه بين يديه، وقد تقدم أن هوازن بكمالها متوالية برضاعته من بنى سعد بن بكر وهم شرذمة من هوازن، فقال خطيبهم زهير بن صرد: يا رسول الله إنما في الحظائر أمهاتك وخالاتك وحواضنك فامنن علينا منّ الله عليك وقال فيما قال: امنن على نسوة قد كنت ترضعها / إذ فوك يملؤه من محضها درر امنن على نسوة قد كنت ترضعها / وإذ يزينك ما تأتى وما تذر فكان هذا سبب إعتاقهم عن بكرة أبيهم فعادت فواضله عليه السلام عليهم قديما وحديثا خصوصا وعموما.'
+    text:
+      fr: 'Al-Bayhaqī dit, avec sa chaîne, d''Abū aṭ-Ṭufayl : j''étais un garçon qui portait un membre de chameau, et je vis le Messager d''Allah ﷺ partager des bêtes à al-Jiʿrāna. Une femme vint à lui, et il étendit pour elle son manteau. Je dis : « Qui est-ce ? » Ils dirent : « Sa mère, qui l''a allaité. » Ce hadith est étrange. Peut-être veut-il dire sa sœur, qui prenait soin de lui avec sa mère, Ḥalīma as-Saʿdiyya. S''il est bien conservé, Ḥalīma a vécu longtemps : du temps où elle allaita le Messager d''Allah ﷺ au temps d''al-Jiʿrāna, il y a plus de soixante ans, et le moins qu''elle pût avoir quand elle l''allaita ﷺ est trente ans. Puis Allah sait mieux combien elle vécut après cela. Il est venu un hadith, sans citer le Compagnon, où ses deux parents de lait vinrent à lui, et Allah sait mieux s''il est authentique.
+
+
+        Abū Dāwūd dit dans les Marāsīl, avec sa chaîne, de ʿUmar ibn as-Sāʾib : il lui est parvenu que le Messager d''Allah ﷺ était assis un jour. Son père de lait vint, et il posa pour lui une partie de son vêtement, et il s''assit dessus. Puis arriva sa mère, et il posa pour elle un pan de son vêtement, de l''autre côté, et elle s''assit dessus. Puis vint son frère de lait. Le Messager d''Allah ﷺ se leva et le fit asseoir devant lui.
+
+
+        On a vu plus haut que Hawāzin, tout entière, lui était liée par son allaitement chez les Banū Saʿd ibn Bakr, qui sont un petit groupe de Hawāzin. Leur orateur, Zuhayr ibn Ṣurad, dit : « Ô Messager d''Allah, dans ces enclos, il y a tes mères, tes tantes maternelles et tes nourrices. Fais-nous grâce, qu''Allah te fasse grâce ! » Et il dit, entre autres :
+
+
+        Fais grâce à des femmes que tu tétais / quand leur lait pur, abondant, remplissait ta bouche.
+
+
+        Fais grâce à des femmes que tu tétais / quand t''embellissait ce que tu faisais et ce que tu laissais.
+
+
+        Ce fut la cause de leur affranchissement, jusqu''au dernier. Ainsi ses bienfaits, sur lui la paix, leur revinrent, anciens et récents, particuliers et généraux.'
+      en: 'Al-Bayhaqi said, with his chain, from Abu at-Tufayl: I was a boy carrying a camel''s limb, and I saw the Messenger of Allah ﷺ sharing out livestock at al-Ji''rana. A woman came to him, and he spread his cloak for her. I said: "Who is this?" They said: "His mother who nursed him." This hadith is strange. Perhaps he means his sister, who used to take care of him along with her mother, Halima as-Sa''diyya. If it is well preserved, then Halima lived a long time: from the time she nursed the Messenger of Allah ﷺ to the time of al-Ji''rana is more than sixty years, and the least she could have been when she nursed him ﷺ is thirty years. Then Allah knows best how long she lived after that. A hadith has come, without naming the Companion, that his two foster parents came to him, and Allah knows best whether it is authentic.
+
+
+        Abu Dawud said in the Marasil, with his chain, from ''Umar ibn as-Sa''ib: it reached him that the Messenger of Allah ﷺ was sitting one day. His foster father came to him, and he laid part of his garment for him, and he sat on it. Then his mother came, and he laid for her a side of his garment from the other side, and she sat on it. Then his foster brother came. The Messenger of Allah ﷺ stood up and seated him in front of him.
+
+
+        It has come before that Hawazin in its entirety was bound to him by his nursing among the Banu Sa''d ibn Bakr, who are a small group of Hawazin. Their speaker, Zuhayr ibn Surad, said: "O Messenger of Allah, in these enclosures are your mothers, your maternal aunts and your nurses. Be gracious to us, may Allah be gracious to you!" And he said, among other things:
+
+
+        Be gracious to women from whom you used to nurse, / when their pure, flowing milk filled your mouth.
+
+
+        Be gracious to women from whom you used to nurse, / when what you did and what you left adorned you.
+
+
+        This was the cause of their being freed, to the last one. So his favors, peace be upon him, came back to them, old and new, particular and general.'
+      id: 'Al-Baihaqi berkata, dengan sanadnya, dari Abu ath-Thufail: aku seorang anak laki-laki yang membawa anggota tubuh unta, dan aku melihat Rasulullah ﷺ membagi ternak di al-Ji''ranah. Seorang perempuan datang kepadanya, lalu beliau membentangkan jubahnya untuknya. Aku berkata: "Siapa ini?" Mereka berkata: "Ibunya yang menyusuinya." Hadis ini gharib. Barangkali yang dimaksud saudarinya, yang dahulu mengasuhnya bersama ibunya, Halimah as-Sa''diyyah. Jika ia terjaga, maka Halimah hidup lama: dari waktu ia menyusui Rasulullah ﷺ hingga waktu al-Ji''ranah lebih dari enam puluh tahun, dan paling sedikit umurnya ketika menyusui beliau ﷺ tiga puluh tahun. Kemudian Allah lebih mengetahui berapa lama ia hidup sesudah itu. Ada pula hadis, tanpa menyebut sahabat, bahwa kedua orang tua susuannya datang kepadanya, dan Allah lebih mengetahui kesahihannya.
+
+
+        Abu Dawud berkata dalam al-Marasil, dengan sanadnya, dari ''Umar bin as-Sa''ib: sampai kepadanya bahwa pada suatu hari Rasulullah ﷺ sedang duduk. Ayah susuannya datang, lalu beliau menghamparkan sebagian kainnya untuknya dan ia duduk di atasnya. Kemudian ibunya datang, lalu beliau menghamparkan untuknya sisi kainnya dari sebelah lain dan ia duduk di atasnya. Kemudian saudara susuannya datang. Rasulullah ﷺ berdiri dan mendudukkannya di hadapannya.
+
+
+        Telah disebutkan sebelumnya bahwa Hawazin seluruhnya terikat dengannya melalui penyusuannya di Bani Sa''d bin Bakr, yang merupakan kelompok kecil dari Hawazin. Juru bicara mereka, Zuhair bin Shurad, berkata: "Wahai Rasulullah, di dalam kandang-kandang ini ada ibu-ibumu, bibi-bibimu dari pihak ibu dan para pengasuhmu. Bermurahlah kepada kami, semoga Allah bermurah kepadamu!" Dan di antara yang ia ucapkan:
+
+
+        Bermurahlah kepada perempuan-perempuan yang dahulu engkau menyusu padanya, / ketika mulutmu dipenuhi susu murni mereka yang mengalir.
+
+
+        Bermurahlah kepada perempuan-perempuan yang dahulu engkau menyusu padanya, / ketika apa yang kaulakukan dan kautinggalkan menghiasimu.
+
+
+        Inilah sebab dimerdekakannya mereka seluruhnya. Maka kebaikan-kebaikan beliau, semoga salam atasnya, kembali kepada mereka, yang lama dan yang baru, yang khusus dan yang umum.'
+  quiz:
+  - block: 0
+    question:
+      ar: ما العلامة التي ذكرتها الشيماء؟
+      fr: Quel signe ash-Shaymāʾ donna-t-elle ?
+      en: What sign did ash-Shayma' give?
+      id: Tanda apa yang disebutkan asy-Syaima'?
+    options:
+      ar:
+      - عضة عضها إياها وهو صغير
+      - خاتم
+      - رسالة
+      - ثوب قديم
+      fr:
+      - Une morsure qu'il lui avait faite, enfant
+      - Une bague
+      - Une lettre
+      - Un vieux vêtement
+      en:
+      - A bite he had given her as a child
+      - A ring
+      - A letter
+      - An old garment
+      id:
+      - Gigitan beliau ketika kecil
+      - Cincin
+      - Surat
+      - Pakaian lama
+  - block: 0
+    question:
+      ar: ماذا اختارت الشيماء؟
+      fr: Que choisit ash-Shaymāʾ ?
+      en: What did ash-Shayma' choose?
+      id: Apa yang dipilih asy-Syaima'?
+    options:
+      ar:
+      - الرجوع إلى قومها
+      - البقاء بالمدينة
+      - السفر إلى الشام
+      - السكنى بمكة
+      fr:
+      - Retourner chez les siens
+      - Rester à Médine
+      - Partir au Shām
+      - Habiter La Mecque
+      en:
+      - To return to her people
+      - To stay in Medina
+      - To travel to Syria
+      - To live in Mecca
+      id:
+      - Kembali kepada kaumnya
+      - Tinggal di Madinah
+      - Pergi ke Syam
+      - Menetap di Makkah
+  - block: 1
+    question:
+      ar: ماذا بسط ﷺ لأخته؟
+      fr: Qu'étendit-il ﷺ pour sa sœur ?
+      en: What did he ﷺ spread for his sister?
+      id: Apa yang beliau ﷺ bentangkan untuk saudarinya?
+    options:
+      ar:
+      - رداءه
+      - سجادة
+      - جلد أسد
+      - رايته
+      fr:
+      - Son manteau
+      - Un tapis
+      - Une peau de lion
+      - Son étendard
+      en:
+      - His cloak
+      - A carpet
+      - A lion skin
+      - His banner
+      id:
+      - Jubahnya
+      - Permadani
+      - Kulit singa
+      - Panjinya
+- id: jirana.04
+  title:
+    ar: إسلام النضير بن الحارث
+    fr: An-Nuḍayr ibn al-Ḥārith
+    en: An-Nudayr ibn al-Harith
+    id: An-Nudhair bin al-Harits
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 364
+    quran_refs: []
+    text_ar: 'وقد ذكر الواقدي عن إبراهيم بن محمد بن شرحبيل عن أبيه قال: كان النضير بن الحارث ابن كلدة من أجمل الناس فكان يقول: الحمد لله الّذي من علينا بالإسلام، ومن علينا بمحمد ﷺ، ولم نمت على ما مات عليه الآباء، وقتل عليه الاخوة، وبنو العم. ثم ذكر عداوته للنّبيّ ﷺ وأنه خرج مع قومه من قريش الى حنين وهم على دينهم بعد، قال ونحن نريد إن كانت دائرة على محمد أن نغير عليه فلم يمكنا ذلك، فلما صار بالجعرانة فو الله إني لعلى ما أنا عليه إن شعرت إلاّ برسول الله ﷺ فقال «أنضير؟» قلت لبيك، قال «هل لك الى خير مما أردت يوم حنين مما حال الله بينك وبينه؟» قال فأقبلت اليه سريعا فقال «قد آن لك أن تبصر ما كنت فيه توضع» قلت قد أدرى أن لو كان مع الله غيره لقد أغنى شيئا، وإني أشده أن لا إله إلا الله وحده لا شريك له، فقال رسول الله ﷺ «اللهمّ زده ثباتا» قال النضير: فو الّذي بعثه بالحق لكأن قلبي حجر ثباتا في الدين، وتبصرة بالحق. فقال رسول الله ﷺ «الحمد لله الّذي هداه»'
+    text:
+      fr: 'Al-Wāqidī a mentionné, d''Ibrāhīm ibn Muḥammad ibn Shuraḥbīl, de son père : an-Nuḍayr ibn al-Ḥārith ibn Kalada était des plus beaux des hommes. Il disait : « Louange à Allah, qui nous a fait la grâce de l''islam et nous a fait la grâce de Muḥammad ﷺ, et nous ne sommes pas morts sur ce sur quoi sont morts les pères et pour quoi ont été tués les frères et les cousins. »
+
+
+        Puis il mentionna son hostilité envers le Prophète ﷺ, et qu''il était sorti avec les siens, de Quraysh, vers Ḥunayn, alors qu''ils étaient encore dans leur religion. Il dit : nous voulions, si un revers frappait Muḥammad, l''attaquer, mais cela ne nous fut pas possible. Quand il fut à al-Jiʿrāna, par Allah, j''étais toujours dans ce où j''étais, quand soudain je me trouvai devant le Messager d''Allah ﷺ. Il dit : « Nuḍayr ? » Je dis : « Me voici. » Il dit : « Veux-tu mieux que ce que tu voulais le jour de Ḥunayn, et qu''Allah t''a empêché d''atteindre ? » Il dit : je m''approchai de lui en hâte. Il dit : « Le temps est venu pour toi de voir ce dans quoi tu te hâtais. » Je dis : « Je sais maintenant que, s''il y avait avec Allah un autre que Lui, il aurait servi à quelque chose. J''atteste qu''il n''y a de divinité qu''Allah, seul, sans associé. » Le Messager d''Allah ﷺ dit : « Ô Allah, accrois sa fermeté ! »
+
+
+        An-Nuḍayr dit : par Celui qui l''a envoyé avec la vérité, ce fut comme si mon cœur était une pierre, par la fermeté dans la religion et la clairvoyance dans la vérité. Le Messager d''Allah ﷺ dit : « Louange à Allah qui l''a guidé. »'
+      en: 'Al-Waqidi mentioned, from Ibrahim ibn Muhammad ibn Shurahbil, from his father: an-Nudayr ibn al-Harith ibn Kalada was among the most handsome of men. He used to say: "Praise be to Allah, who graced us with Islam and graced us with Muhammad ﷺ, and we did not die upon that on which the fathers died and for which the brothers and the cousins were killed."
+
+
+        Then he mentioned his enmity towards the Prophet ﷺ, and that he had gone out with his people of Quraysh to Hunayn while they were still in their religion. He said: we intended, if a reverse struck Muhammad, to attack him, but that was not possible for us. When he was at al-Ji''rana, by Allah, I was still as I was, when suddenly there before me was the Messenger of Allah ﷺ. He said: "Nudayr?" I said: "Here I am." He said: "Would you have something better than what you wanted on the day of Hunayn, which Allah kept you from?" He said: I came to him quickly. He said: "The time has come for you to see that in which you were hastening." I said: "I know now that if there were another with Allah, it would have availed something. I bear witness that there is no god but Allah alone, without partner." The Messenger of Allah ﷺ said: "O Allah, increase him in firmness!"
+
+
+        An-Nudayr said: by the One who sent him with the truth, it was as if my heart were a stone, in firmness in the religion and clear sight of the truth. The Messenger of Allah ﷺ said: "Praise be to Allah who guided him."'
+      id: 'Al-Waqidi menyebutkan, dari Ibrahim bin Muhammad bin Syurahbil, dari ayahnya: an-Nudhair bin al-Harits bin Kaladah termasuk orang yang paling tampan. Ia biasa berkata: "Segala puji bagi Allah yang menganugerahi kami Islam dan menganugerahi kami Muhammad ﷺ, dan kami tidak mati di atas apa yang para bapak mati di atasnya, dan yang karenanya saudara-saudara dan sepupu-sepupu terbunuh."
+
+
+        Kemudian ia menyebutkan permusuhannya terhadap Nabi ﷺ, dan bahwa ia keluar bersama kaumnya dari Quraisy ke Hunain ketika mereka masih dalam agama mereka. Ia berkata: kami bermaksud, jika kekalahan menimpa Muhammad, menyerangnya, tetapi itu tidak mungkin bagi kami. Ketika beliau berada di al-Ji''ranah, demi Allah, aku masih dalam keadaanku semula, tiba-tiba di hadapanku ada Rasulullah ﷺ. Beliau berkata: "Nudhair?" Aku berkata: "Aku di sini." Beliau berkata: "Maukah engkau yang lebih baik daripada yang kauinginkan pada hari Hunain, yang Allah halangi engkau darinya?" Ia berkata: aku segera mendekatinya. Beliau berkata: "Telah tiba waktunya bagimu untuk melihat apa yang dahulu engkau bersegera di dalamnya." Aku berkata: "Kini aku tahu bahwa seandainya ada yang lain bersama Allah, tentu ia telah berguna sedikit. Aku bersaksi bahwa tiada tuhan selain Allah semata, tiada sekutu bagi-Nya." Rasulullah ﷺ berkata: "Ya Allah, tambahkanlah keteguhannya!"
+
+
+        An-Nudhair berkata: demi Dia yang mengutusnya dengan kebenaran, sungguh seakan hatiku batu karena keteguhan dalam agama dan kejernihan melihat kebenaran. Rasulullah ﷺ berkata: "Segala puji bagi Allah yang memberinya petunjuk."'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا كان النضير يريد يوم حنين؟
+      fr: Que voulait an-Nuḍayr le jour de Ḥunayn ?
+      en: What did an-Nudayr want on the day of Hunayn?
+      id: Apa yang diinginkan an-Nudhair pada hari Hunain?
+    options:
+      ar:
+      - أن يغير على المسلمين إن انهزموا
+      - أن يحمل الراية
+      - أن يصلح بين القوم
+      - أن يفدي أسيرا
+      fr:
+      - Attaquer les musulmans en cas de revers
+      - Porter l'étendard
+      - Réconcilier les gens
+      - Racheter un captif
+      en:
+      - To attack the Muslims if a reverse struck them
+      - To carry the banner
+      - To make peace between the people
+      - To ransom a captive
+      id:
+      - Menyerang kaum muslimin jika mereka kalah
+      - Membawa panji
+      - Mendamaikan orang-orang
+      - Menebus tawanan
+  - block: 0
+    question:
+      ar: بم دعا له ﷺ؟
+      fr: Que demanda-t-il ﷺ pour lui à Allah ?
+      en: What did he ﷺ ask Allah for him?
+      id: Apa yang beliau ﷺ mohonkan kepada Allah untuknya?
+    options:
+      ar:
+      - أن يزيده ثباتا
+      - أن يكثر ماله
+      - أن يطيل عمره
+      - أن يرزقه ولدا
+      fr:
+      - D'accroître sa fermeté
+      - D'accroître ses biens
+      - D'allonger sa vie
+      - De lui donner un enfant
+      en:
+      - To increase him in firmness
+      - To increase his wealth
+      - To lengthen his life
+      - To grant him a child
+      id:
+      - Menambah keteguhannya
+      - Memperbanyak hartanya
+      - Memanjangkan umurnya
+      - Memberinya anak
+  - block: 0
+    question:
+      ar: بم شبه النضير قلبه؟
+      fr: À quoi an-Nuḍayr compare-t-il son cœur ?
+      en: To what does an-Nudayr compare his heart?
+      id: Dengan apa an-Nudhair mengibaratkan hatinya?
+    options:
+      ar:
+      - بحجر في ثباته
+      - بطائر
+      - ببحر
+      - بمرآة
+      fr:
+      - À une pierre, par sa fermeté
+      - À un oiseau
+      - À une mer
+      - À un miroir
+      en:
+      - To a stone, in its firmness
+      - To a bird
+      - To a sea
+      - To a mirror
+      id:
+      - Batu, karena keteguhannya
+      - Burung
+      - Lautan
+      - Cermin

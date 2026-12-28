@@ -1057,6 +1057,8 @@ available:
 86. **The battle of Hunayn** (9 episodes): the ambush, Umm Sulaym, "I am the Prophet, no lie", Abu Qatada, the call of al-'Abbas, the handful of earth, Shayba, Thaqif, after the rout.
 87. **The expedition of Awtas** (5 episodes): the death of Durayd, Abu 'Amir and the ten brothers, the prayer of the Prophet ﷺ, the martyrs, the poems of 'Abbas ibn Mirdas.
 88. **The siege of at-Ta'if** (8 episodes): the shut gates, the grave of Abu Righal, the siege, the freed slaves, the mangonel, the departure, the martyrs, Sakhr al-Ahmasi.
+89. **The sharing of the spoils of Hawazin** (7 episodes): the delegation, the cloak, eighty ewes for one blow, the reproach and the tears of the Ansar, 'Abbas ibn Mirdas, the gifts.
+90. **At al-Ji'rana** (4 episodes): Malik ibn 'Awf, the one who disputed the sharing, ash-Shayma', an-Nudayr.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

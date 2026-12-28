@@ -1067,6 +1067,8 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 86. **Pertempuran Hunain** (9 episode): penyergapan, Ummu Sulaim, "Aku Nabi, tidak dusta", Abu Qatadah, seruan al-'Abbas, segenggam tanah, Syaibah, Tsaqif, setelah kekalahan.
 87. **Ekspedisi Authas** (5 episode): kematian Duraid, Abu 'Amir dan sepuluh bersaudara, doa Nabi ﷺ, para syuhada, syair-syair 'Abbas bin Mirdas.
 88. **Pengepungan Thaif** (8 episode): gerbang yang ditutup, kubur Abu Righal, pengepungan, budak-budak yang dimerdekakan, manjaniq, keberangkatan, para syuhada, Shakhr al-Ahmasi.
+89. **Pembagian ganimah Hawazin** (7 episode): utusan, jubah, delapan puluh domba untuk satu pukulan, keluhan dan air mata kaum Anshar, 'Abbas bin Mirdas, pemberian-pemberian.
+90. **Di al-Ji'ranah** (4 episode): Malik bin 'Auf, orang yang menentang pembagian, asy-Syaima', an-Nudhair.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

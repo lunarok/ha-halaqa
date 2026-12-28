@@ -1079,6 +1079,8 @@ vous avez lu. Chapitres disponibles :
 86. **La bataille de Ḥunayn** (9 épisodes) : l'embuscade, Umm Sulaym, « Je suis le Prophète, sans mensonge », Abū Qatāda, l'appel d'al-ʿAbbās, la poignée de terre, Shayba, Thaqīf, après la déroute.
 87. **L'expédition d'Awṭās** (5 épisodes) : la mort de Durayd, Abū ʿĀmir et les dix frères, l'invocation du Prophète ﷺ, les martyrs, les poèmes de ʿAbbās ibn Mirdās.
 88. **Le siège d'aṭ-Ṭāʾif** (8 épisodes) : les portes fermées, la tombe d'Abū Righāl, le siège, les esclaves affranchis, le mangonneau, le départ, les martyrs, Ṣakhr al-Aḥmasī.
+89. **Le partage du butin de Hawāzin** (7 épisodes) : la délégation, le manteau, quatre-vingts brebis pour un coup, le reproche et les larmes des Anṣār, ʿAbbās ibn Mirdās, les dons.
+90. **À al-Jiʿrāna** (4 épisodes) : Mālik ibn ʿAwf, celui qui contesta le partage, ash-Shaymāʾ, an-Nuḍayr.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
