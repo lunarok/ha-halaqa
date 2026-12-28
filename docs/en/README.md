@@ -999,6 +999,8 @@ available:
     the handful of pebbles, those who were not to be killed.
 35. **Badr, the death of Abu Jahl and the chiefs** (10 episodes): Abu al-Bakhtari, Umayya and Bilal, the two young Ansar,
     Ibn Mas'ud, the stick of 'Ukkasha, the eye of Qatada.
+36. **The well of Badr and the prisoners** (9 episodes): "O people of the well", the grief of Abu Hudhayfa,
+    the counsel on the prisoners, the ransom of al-'Abbas, the story of Qubath.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

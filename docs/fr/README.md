@@ -1021,6 +1021,8 @@ vous avez lu. Chapitres disponibles :
     la poignée de cailloux, ceux qu'il ne fallait pas tuer.
 35. **Badr, la mort d'Abū Jahl et des chefs** (10 épisodes) : Abū al-Bakhtarī, Umayya et Bilāl, les deux jeunes Anṣār,
     Ibn Masʿūd, le bâton de ʿUkkāsha, l'œil de Qatāda.
+36. **Le puits de Badr et les prisonniers** (9 épisodes) : « Ô gens du puits », la peine d'Abū Ḥudhayfa,
+    la consultation sur les prisonniers, la rançon d'al-ʿAbbās, l'histoire de Qubāth.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

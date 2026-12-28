@@ -1009,6 +1009,8 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
     segenggam kerikil, mereka yang tidak boleh dibunuh.
 35. **Badar, terbunuhnya Abu Jahl dan para pemuka** (10 episode): Abu al-Bakhtari, Umayyah dan Bilal, dua pemuda Anshar,
     Ibnu Mas'ud, tongkat 'Ukkasyah, mata Qatadah.
+36. **Sumur Badar dan para tawanan** (9 episode): "Wahai penghuni sumur", kesedihan Abu Hudzaifah,
+    musyawarah tentang tawanan, tebusan al-'Abbas, kisah Qubats.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
