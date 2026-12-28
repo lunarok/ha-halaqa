@@ -1043,6 +1043,7 @@ vous avez lu. Chapitres disponibles :
 50. **Les poèmes d'Uḥud et la fin de l'an 3** (6 épisodes) : Ḥassān, Kaʿb ibn Mālik, ʿAbd Allāh ibn Rawāḥa, Ṣafiyya.
 51. **L'an 4 : Abū Salama et ar-Rajīʿ** (8 épisodes) : ʿĀṣim protégé par les guêpes, Zayd ibn ad-Dathina, les deux rakʿas de Khubayb.
 52. **ʿAmr ibn Umayya et Biʾr Maʿūna** (7 épisodes) : le Bédouin au poignard, les soixante-dix récitateurs, ʿĀmir ibn Fuhayra.
+53. **Les Banū an-Naḍīr** (6 épisodes) : le rocher, le siège, la sourate al-Ḥashr, ʿAmr ibn Suʿdā.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
