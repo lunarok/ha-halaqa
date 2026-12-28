@@ -1072,6 +1072,7 @@ vous avez lu. Chapitres disponibles :
 79. **La Conquête : le pacte rompu** (7 épisodes) : la nuit d'al-Watīr, Abū Sufyān à Médine, la lettre de Ḥāṭib.
 80. **La marche vers La Mecque** (7 épisodes) : le jeûne en route, le cousin pardonné, l'islam d'Abū Sufyān, le défilé des tribus.
 81. **L'entrée à La Mecque** (6 épisodes) : la tête baissée, le père d'Abū Bakr, l'étendard de Saʿd, al-Khandama, les graciés, Umm Hāniʾ.
+82. **La Kaaba et le pardon** (8 épisodes) : « Allez, vous êtes libres », les idoles, l'appel de Bilāl, la cité sacrée, les Anṣār, Faḍāla et Ṣafwān, Ibn az-Zibaʿrā.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

@@ -1050,6 +1050,7 @@ available:
 79. **The Conquest: the broken pact** (7 episodes): the night of al-Watir, Abu Sufyan in Medina, Hatib's letter.
 80. **The march to Mecca** (7 episodes): the fast on the way, the cousin forgiven, Abu Sufyan's Islam, the tribes march past.
 81. **The entry into Mecca** (6 episodes): the bowed head, Abu Bakr's father, Sa'd's banner, al-Khandama, those who were spared, Umm Hani'.
+82. **The Kaaba and the pardon** (8 episodes): "Go, you are free", the idols, Bilal's call, the sacred city, the Ansar, Fadala and Safwan, Ibn az-Ziba'ra.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
