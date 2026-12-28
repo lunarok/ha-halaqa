@@ -979,6 +979,8 @@ available:
     "two of whom Allah is the third".
 25. **The road to Medina** (7 episodes): Suraqa, the wait at the lava tract, the shade of the rock, Umm
     Ma'bad and her description of the Prophet ﷺ, the shepherds.
+26. **The entry into Medina** (8 episodes): the waiting of the Ansar, "The full moon has risen upon us",
+    Quba', the she-camel, the house of Abu Ayyub, the merit of the Ansar and of Medina.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

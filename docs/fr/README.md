@@ -1001,6 +1001,8 @@ vous avez lu. Chapitres disponibles :
     « deux dont Allah est le troisième ».
 25. **La route vers Médine** (7 épisodes) : Surāqa, l'attente à la Ḥarra, l'ombre du rocher, Umm Maʿbad
     et son portrait du Prophète ﷺ, les bergers.
+26. **L'entrée à Médine** (8 épisodes) : l'attente des Anṣār, « La pleine lune s'est levée sur nous »,
+    Qubāʾ, la chamelle, la maison d'Abū Ayyūb, le mérite des Anṣār et de Médine.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

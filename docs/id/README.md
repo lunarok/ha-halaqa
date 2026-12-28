@@ -989,6 +989,8 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
     "dua orang yang Allah menjadi ketiganya".
 25. **Perjalanan menuju Madinah** (7 episode): Suraqah, penantian di Harrah, naungan batu besar, Ummu
     Ma'bad dan gambarannya tentang Nabi ﷺ, para gembala.
+26. **Memasuki Madinah** (8 episode): penantian kaum Anshar, "Telah terbit purnama atas kami", Quba',
+    unta yang diperintah, rumah Abu Ayyub, keutamaan kaum Anshar dan Madinah.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
