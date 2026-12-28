@@ -1084,6 +1084,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 103. **Laqith, Ziyad ash-Shuda'i dan Tamim ad-Dari** (8 episode): lima kunci kegaiban, sumur Shuda', perempuan tua dari Tamim, Thariq dan unta merah, Farwah al-Judzami, al-Jassasah.
 104. **Delegasi-delegasi terakhir, dari Asad hingga serigala** (11 episode): Asad, 'Abs, Fazarah dan hujan, Muharib, Kilab, 'Uqail, Sulaim, Hilal, Taghlib, Khaulan, dua puluh perkara al-Azd, utusan binatang buas, jin.
 105. **Tahun 10: Khalid, Abu Musa dan Mu'adz ke Yaman** (8 episode): Bani al-Harits bin Ka'b, "permudahlah", perpisahan dengan Mu'adz dan wasiat-wasiat kepadanya, zakat sapi, utangnya, sang hakim.
+106. **'Ali di Yaman** (6 episode): Buraidah, keislaman Hamdan, unta sedekah, emas yang dibagi, hakim muda, lubang perangkap singa.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

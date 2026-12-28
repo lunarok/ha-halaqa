@@ -1096,6 +1096,7 @@ vous avez lu. Chapitres disponibles :
 103. **Laqīṭ, Ziyād aṣ-Ṣudāʾī et Tamīm ad-Dārī** (8 épisodes) : les cinq clés de l'invisible, le puits de Ṣudāʾ, la vieille femme de Tamīm, Ṭāriq et le chameau roux, Farwa al-Judhāmī, la Jassāsa.
 104. **Les dernières délégations, d'Asad au loup** (11 épisodes) : Asad, ʿAbs, Fazāra et la pluie, Muḥārib, Kilāb, ʿUqayl, Sulaym, Hilāl, Taghlib, Khawlān, les vingt qualités d'al-Azd, le délégué des fauves, les djinns.
 105. **L'an 10 : Khālid, Abū Mūsā et Muʿādh au Yémen** (8 épisodes) : les Banū al-Ḥārith ibn Kaʿb, « facilitez », l'adieu à Muʿādh et ses recommandations, la zakat des vaches, sa dette, le juge.
+106. **ʿAlī au Yémen** (6 épisodes) : Burayda, l'islam de Hamdān, les chameaux de l'aumône, l'or partagé, le jeune juge, la fosse au lion.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
