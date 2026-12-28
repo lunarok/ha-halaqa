@@ -1,0 +1,923 @@
+format: halaqa-sira/1
+chapter:
+  id: an6
+  order: 64
+  title:
+    ar: أول سنة ست وغزوة ذي قرد
+    fr: Le début de l'an 6 et Dhū Qarad
+    en: The beginning of the year 6 and Dhu Qarad
+    id: Awal tahun 6 dan Dzu Qarad
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 4, p. 149-156, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: an6.01
+  title:
+    ar: غزوة بني لحيان
+    fr: L'expédition des Banū Liḥyān
+    en: The expedition of the Banu Lihyan
+    id: Perang Bani Lihyan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 149
+    quran_refs: []
+    text_ar: '§سنة ست من الهجرة النبويّة§ قال البيهقي كان يقال في المحرم منها سريّة محمد بن مسلمة قبل نجد وأسروا فيها ثمامة بن أثال اليمامي قلت: لكن في سياق ابن إسحاق عن سعيد المقبري عن أبى هريرة أنه شهد ذلك وهو انما هاجر بعد خيبر فيؤخر الى ما بعدها والله أعلم. وهي السنة التي كان في أوائلها غزوة بنى لحيان على الصحيح قال ابن إسحاق وكان فتح بنى قريظة في ذي القعدة وصدر من ذي الحجة وولى تلك الحجة المشركون يعنى في سنة خمس كما تقدم. قال ثم أقام رسول الله ﷺ بالمدينة ذا الحجة والمحرم وصفرا وشهري ربيع وخرج في جمادى الاولى على رأس ستة أشهر من فتح بنى قريظة الى بنى لحيان يطلب بأصحاب الرجيع حبيب وأصحابه وأظهر انه يريد الشام ليصيب من القوم غرة قال ابن هشام واستعمل على المدينة ابن أم مكتوم والمقصود انه عليه السلام لما انتهى الى منازلهم هربوا من بين يديه فتحصنوا في رءوس الجبال فمال الى عسفان فلقى بها جمعا من المشركين وصلّى بها صلاة الخوف. وقد تقدم ذكر هذه الغزوة في سنة أربع وهنالك ذكرها البيهقي والأشبه ما ذكره ابن إسحاق انها كانت بعد الخندق وقد ثبت انه صلّى بعسفان يوم بنى لحيان فلتكتب هاهنا وتحول من هناك اتباع الامام أصحاب المغازي في زمانه وبعده كما قال الشافعيّ رحمه الله: من أراد المغازي فهو عيال على محمد بن إسحاق.'
+    text:
+      fr: '§L''an six de l''émigration du Prophète§
+
+
+        Al-Bayhaqī dit : on disait qu''en muḥarram de cette année eut lieu l''envoi de Muḥammad ibn Maslama vers le Najd, où ils firent prisonnier Thumāma ibn Uthāl al-Yamāmī. Je dis : mais, dans le récit d''Ibn Isḥāq, de Saʿīd al-Maqburī, d''Abū Hurayra, celui-ci y assista, or il n''émigra qu''après Khaybar ; on le renverra donc à ce qui suit celle-ci, et Allah sait mieux. C''est l''année au début de laquelle eut lieu l''expédition des Banū Liḥyān, selon l''avis juste. Ibn Isḥāq dit : la conquête des Banū Qurayẓa eut lieu en dhū al-qaʿda et au début de dhū al-ḥijja, et ce furent les polythéistes qui dirigèrent ce pèlerinage-là, c''est-à-dire en l''an cinq, comme on l''a vu.
+
+
+        Il dit : puis le Messager d''Allah ﷺ demeura à Médine en dhū al-ḥijja, muḥarram, ṣafar et les deux mois de rabīʿ, et il sortit en jumādā al-ūlā, au terme de six mois après la conquête des Banū Qurayẓa, vers les Banū Liḥyān, pour réclamer la vengeance des hommes d''ar-Rajīʿ, Khubayb [le texte porte « Ḥabīb »] et ses compagnons. Il laissa paraître qu''il voulait le Shām, pour surprendre ces gens. Ibn Hishām dit : il établit sur Médine Ibn Umm Maktūm.
+
+
+        Bref, quand il arriva, sur lui la paix, à leurs campements, ils s''enfuirent devant lui et se fortifièrent aux sommets des montagnes. Il se détourna vers ʿUsfān, y rencontra une troupe de polythéistes et y pria la prière de la peur. La mention de cette expédition a précédé en l''an quatre, et c''est là qu''al-Bayhaqī l''a mentionnée. Le plus vraisemblable est ce qu''a mentionné Ibn Isḥāq, qu''elle eut lieu après le Fossé. Il est établi qu''il pria à ʿUsfān le jour des Banū Liḥyān ; qu''on l''écrive donc ici et qu''on la déplace de là-bas, en suivant l''imam des gens des expéditions en son temps et après lui, comme l''a dit ash-Shāfiʿī, qu''Allah lui fasse miséricorde : « Qui veut les expéditions dépend de Muḥammad ibn Isḥāq. »'
+      en: '§The year six of the Prophet''s emigration§
+
+
+        Al-Bayhaqi said: it used to be said that in Muharram of it was the sending of Muhammad ibn Maslama toward Najd, in which they took captive Thumama ibn Uthal al-Yamami. I say: but in the account of Ibn Ishaq, from Sa''id al-Maqburi, from Abu Hurayra, the latter was present at it, and he emigrated only after Khaybar; it is then to be put off to what came after that, and Allah knows best. It is the year at the beginning of which was the expedition of the Banu Lihyan, according to the correct view. Ibn Ishaq said: the conquest of the Banu Qurayza was in Dhu al-Qa''da and the start of Dhu al-Hijja, and it was the polytheists who were in charge of that pilgrimage, meaning in the year five, as has preceded.
+
+
+        He said: then the Messenger of Allah ﷺ stayed in Medina in Dhu al-Hijja, Muharram, Safar and the two months of Rabi'', and he went out in Jumada al-Ula, at the end of six months from the conquest of the Banu Qurayza, to the Banu Lihyan, seeking vengeance for the men of ar-Raji'', Khubayb [the text has "Habib"] and his companions. He let it appear that he wanted Sham, so as to take these people by surprise. Ibn Hisham said: he put Ibn Umm Maktum in charge of Medina.
+
+
+        The point is that when he, upon him be peace, reached their dwellings, they fled before him and fortified themselves on the tops of the mountains. He turned aside to ''Usfan, met there a gathering of polytheists and prayed there the prayer of fear. The mention of this expedition has preceded in the year four, and it is there that al-Bayhaqi mentioned it. The more likely is what Ibn Ishaq mentioned, that it was after the Trench. It is established that he prayed at ''Usfan on the day of the Banu Lihyan; let it then be written here and moved from there, following the imam of the people of the expeditions in his time and after him, as ash-Shafi''i, may Allah have mercy on him, said: "Whoever wants the expeditions depends on Muhammad ibn Ishaq."'
+      id: '§Tahun enam dari hijrah Nabi§
+
+
+        Al-Baihaqi berkata: dahulu dikatakan bahwa pada bulan Muharram tahun itu terjadi pengiriman Muhammad bin Maslamah ke arah Najd, dan mereka menawan Tsumamah bin Utsal al-Yamami. Aku berkata: tetapi dalam kisah Ibnu Ishaq, dari Sa''id al-Maqburi, dari Abu Hurairah, ia menyaksikan hal itu, padahal ia berhijrah hanya setelah Khaibar; maka hal itu diakhirkan ke masa sesudahnya, dan Allah lebih mengetahui. Itulah tahun yang pada awalnya terjadi perang Bani Lihyan menurut pendapat yang benar. Ibnu Ishaq berkata: penaklukan Bani Quraizhah terjadi pada Dzulqa''dah dan awal Dzulhijjah, dan kaum musyriklah yang memimpin haji itu, yakni pada tahun lima, sebagaimana telah lalu.
+
+
+        Ia berkata: kemudian Rasulullah ﷺ tinggal di Madinah pada Dzulhijjah, Muharram, Shafar, dan dua bulan Rabi'', dan beliau keluar pada Jumadil Ula, di ujung enam bulan dari penaklukan Bani Quraizhah, menuju Bani Lihyan, menuntut balas bagi orang-orang ar-Raji'', Khubaib [teks memuat "Habib"] dan teman-temannya. Beliau menampakkan bahwa beliau hendak ke Syam, agar dapat menyergap kaum itu saat lengah. Ibnu Hisyam berkata: beliau mengangkat Ibnu Ummi Maktum atas Madinah.
+
+
+        Maksudnya, ketika beliau ''alaihis salam sampai di tempat tinggal mereka, mereka lari dari hadapannya dan berlindung di puncak-puncak gunung. Beliau berbelok ke ''Usfan, bertemu di sana dengan sekumpulan kaum musyrik, dan melaksanakan di sana shalat khauf. Penyebutan perang ini telah lalu pada tahun empat, dan di sanalah al-Baihaqi menyebutkannya. Yang lebih mendekati adalah yang disebutkan Ibnu Ishaq, bahwa itu setelah Khandaq. Telah tetap bahwa beliau shalat di ''Usfan pada hari Bani Lihyan; maka hendaklah ia ditulis di sini dan dipindahkan dari sana, mengikuti imam ahli peperangan pada zamannya dan sesudahnya, sebagaimana dikatakan asy-Syafi''i, semoga Allah merahmatinya: "Siapa yang menginginkan kisah-kisah peperangan, ia bergantung kepada Muhammad bin Ishaq."'
+  - kind: text
+    folded: false
+    page: 149
+    quran_refs: []
+    text_ar: 'وقد قال كعب بن مالك في غزوة بنى لحيان: لو ان بنى لحيان كانوا تناظروا / لقوا عصبا في دارهم ذات مصدق لقوا سرعانا يملأ السرب روعه / أمام طحون كالمجرة فيلق ولكنهم كانوا وبارا تتبعت / شعاب حجاز غير ذي متنفق'
+    text:
+      fr: 'Kaʿb ibn Mālik a dit au sujet de l''expédition des Banū Liḥyān :
+
+
+        Si les Banū Liḥyān avaient attendu, / ils auraient rencontré dans leur demeure des troupes à l''attaque véridique ;
+
+
+        ils auraient rencontré une avant-garde dont l''effroi remplit les cœurs, / devant une armée broyeuse, comme la Voie lactée, un escadron.
+
+
+        Mais ils étaient des damans qui suivirent / les ravins d''un Ḥijāz sans issue.'
+      en: 'Ka''b ibn Malik said about the expedition of the Banu Lihyan:
+
+
+        If the Banu Lihyan had waited, / they would have met in their home bands true in attack;
+
+
+        they would have met a vanguard whose terror fills the hearts, / before a crushing army, like the Milky Way, a squadron.
+
+
+        But they were hyraxes that followed / the ravines of a Hijaz without outlet.'
+      id: 'Ka''b bin Malik berkata tentang perang Bani Lihyan:
+
+
+        Seandainya Bani Lihyan menunggu, / tentu mereka menjumpai di negeri mereka pasukan-pasukan yang sungguh dalam serangan;
+
+
+        tentu mereka menjumpai barisan depan yang ketakutannya memenuhi hati, / di depan pasukan penggiling, seperti Bimasakti, sebuah batalion.
+
+
+        Tetapi mereka adalah marmot-marmot batu yang menyusuri / lembah-lembah Hijaz tanpa jalan keluar.'
+  quiz:
+  - block: 0
+    question:
+      ar: لمن خرج النبي ﷺ يطلب ثأرهم من بني لحيان؟
+      fr: Pour venger qui le Prophète ﷺ sortit-il contre les Banū Liḥyān ?
+      en: To avenge whom did the Prophet ﷺ go out against the Banu Lihyan?
+      id: Untuk menuntut balas siapa Nabi ﷺ keluar kepada Bani Lihyan?
+    options:
+      ar:
+      - أصحاب الرجيع
+      - أصحاب الفيل
+      - أهل قباء
+      - شهداء بدر
+      fr:
+      - Les hommes d'ar-Rajīʿ
+      - Les gens de l'éléphant
+      - Les gens de Qubāʾ
+      - Les martyrs de Badr
+      en:
+      - The men of ar-Raji'
+      - The people of the elephant
+      - The people of Quba
+      - The martyrs of Badr
+      id:
+      - Orang-orang ar-Raji'
+      - Pasukan gajah
+      - Penduduk Quba
+      - Syuhada Badr
+  - block: 0
+    question:
+      ar: أي صلاة صلى النبي ﷺ بعسفان؟
+      fr: Quelle prière le Prophète ﷺ pria-t-il à ʿUsfān ?
+      en: Which prayer did the Prophet ﷺ pray at 'Usfan?
+      id: Shalat apa yang dilaksanakan Nabi ﷺ di 'Usfan?
+    options:
+      ar:
+      - صلاة الخوف
+      - صلاة العيد
+      - صلاة الكسوف
+      - صلاة الاستسقاء
+      fr:
+      - La prière de la peur
+      - La prière de la fête
+      - La prière de l'éclipse
+      - La prière pour la pluie
+      en:
+      - The prayer of fear
+      - The prayer of the feast
+      - The prayer of the eclipse
+      - The prayer for rain
+      id:
+      - Shalat khauf
+      - Shalat hari raya
+      - Shalat gerhana
+      - Shalat meminta hujan
+  - block: 0
+    question:
+      ar: ماذا فعل بنو لحيان لما وصل النبي ﷺ؟
+      fr: Que firent les Banū Liḥyān à l'arrivée du Prophète ﷺ ?
+      en: What did the Banu Lihyan do when the Prophet ﷺ arrived?
+      id: Apa yang dilakukan Bani Lihyan ketika Nabi ﷺ tiba?
+    options:
+      ar:
+      - هربوا وتحصنوا في رءوس الجبال
+      - قاتلوا شهرا
+      - أسلموا جميعا
+      - دفعوا الجزية
+      fr:
+      - Ils s'enfuirent aux sommets des montagnes
+      - Ils combattirent un mois
+      - Ils embrassèrent tous l'islam
+      - Ils payèrent un tribut
+      en:
+      - They fled to the tops of the mountains
+      - They fought for a month
+      - They all accepted Islam
+      - They paid tribute
+      id:
+      - Mereka lari ke puncak-puncak gunung
+      - Mereka berperang sebulan
+      - Mereka semua masuk Islam
+      - Mereka membayar upeti
+- id: an6.02
+  title:
+    ar: غزوة ذي قرد
+    fr: L'expédition de Dhū Qarad
+    en: The expedition of Dhu Qarad
+    id: Perang Dzu Qarad
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 150
+    quran_refs: []
+    text_ar: '§غزوة ذي قرد§ قال ابن إسحاق: ثم قدم رسول الله ﷺ المدينة فلم يقم بها إلا ليالي قلائل حتى أغار عيينة بن حصن بن حذيفة بن بدر الفزاري في خيل من غطفان على لقاح النبي ﷺ بالغابة وفيها رجل من بنى غفار ومعه امرأته فقتلوا الرجل واحتملوا المرأة في اللقاح. قال ابن إسحاق: فحدثني عاصم بن عمر بن قتادة وعبد الله بن أبى بكر ومن لا أتهم عن عبد الله بن كعب بن مالك - كل قد حدث في غزوة ذي قرد بعض الحديث - أنه كان أول من نذر بهم سلمة بن عمرو بن الأكوع الأسلمي غدا يريد الغابة متوشحا قوسه ونبله ومعه غلام لطلحة بن عبيد الله معه فرس له يقوده حتى إذا علا ثنية الوداع نظر الى بعض خيولهم فأشرف في ناحية سلع ثم صرخ: وا صباحاه! ثم خرج يشتد في آثار القوم وكان مثل السبع حتى لحق بالقوم فجعل يردهم بالنبل ويقول: خذها وانا ابن الأكوع / اليوم يوم الرضع فإذا وجهت الخيل نحوه انطلق هاربا ثم عارضهم فإذا أمكنه الرمي رمى ثم قال: خذها وانا ابن الأكوع / اليوم يوم الرضع قال فيقول قائلهم: أويكعنا هو أول النهار. قال: وبلغ رسول الله ﷺ صياح ابن الأكوع فصرخ بالمدينة: الفزع الفزع. فترامت الخيول الى رسول الله ﷺ فكان أول من انتهى اليه من الفرسان المقداد بن الأسود ثم عباد بن بشر وسعد بن زيد وأسيد بن ظهير - يشك فيه - وعكاشة بن محصن ومحرز بن نضلة أخو بنى أسد بن خزيمة وأبو قتادة الحارث بن ربعي أخو بنى سلمة وأبو عياش عبيد بن زيد بن صامت أخو بنى زريق قال: فلما اجتمعوا الى رسول الله ﷺ أمرّ عليهم سعد بن زيد ثم قال: أخرج في طلب القوم حتى ألحقك في الناس وقد قال النبي ﷺ لأبي عياش فيما بلغني عن رجال من بنى زريق يا أبا عياش لو أعطيت هذا الفرس رجلا هو أفرس منك فلحق بالقوم قال أبو عياش: فقلت يا رسول الله أنا أفرس الناس. ثم ضربت الفرس فو الله ما جرى بى خمسين ذراعا حتى طرحنى فعجبت من ذلك، فزعم رجال من زريق أن رسول الله ﷺ أعطى فرس أبى عياش معاذ بن ماعص أو عائذ بن ماعص بن قيس بن خلدة وكان ثامنا قال وبعض الناس يعد سلمة بن الأكوع ثامنا ويطرح أسيد بن ظهير فالله أعلم أي ذلك كان.'
+    text:
+      fr: '§L''expédition de Dhū Qarad§
+
+
+        Ibn Isḥāq dit : puis le Messager d''Allah ﷺ arriva à Médine et n''y resta que peu de nuits avant que ʿUyayna ibn Ḥiṣn ibn Ḥudhayfa ibn Badr al-Fazārī n''attaquât, avec des cavaliers de Ghaṭafān, les chamelles laitières du Prophète ﷺ à al-Ghāba. Il s''y trouvait un homme des Banū Ghifār avec sa femme. Ils tuèrent l''homme et emmenèrent la femme avec les chamelles.
+
+
+        Ibn Isḥāq dit, avec sa chaîne, de ʿAbd Allāh ibn Kaʿb ibn Mālik, chacun ayant rapporté une partie du récit de l''expédition de Dhū Qarad : le premier qui s''aperçut d''eux fut Salama ibn ʿAmr ibn al-Akwaʿ al-Aslamī. Il partait le matin pour al-Ghāba, portant son arc et ses flèches, et avec lui un serviteur de Ṭalḥa ibn ʿUbayd Allāh, qui menait un cheval à celui-ci. Quand il monta sur le col d''al-Wadāʿ, il vit certains de leurs chevaux. Il se posta du côté de Salʿ, puis cria : « Alerte de ce matin ! » Puis il s''élança en courant sur les traces de ces gens, tel un fauve, jusqu''à les rejoindre. Il se mit à les repousser à coups de flèches en disant :
+
+
+        Prends-la, je suis le fils d''al-Akwaʿ, / ce jour est le jour des vils !
+
+
+        Quand les chevaux se dirigeaient vers lui, il s''enfuyait, puis il revenait à eux ; quand il pouvait tirer, il tirait, puis disait :
+
+
+        Prends-la, je suis le fils d''al-Akwaʿ, / ce jour est le jour des vils !
+
+
+        Il dit : l''un d''eux disait : « Est-ce lui, notre petit Akwaʿ, dès le début du jour ? »
+
+
+        Il dit : le cri d''Ibn al-Akwaʿ parvint au Messager d''Allah ﷺ, qui cria à Médine : « Alerte ! Alerte ! » Les chevaux accoururent vers le Messager d''Allah ﷺ. Le premier des cavaliers à arriver à lui fut al-Miqdād ibn al-Aswad, puis ʿAbbād ibn Bishr, Saʿd ibn Zayd, Usayd ibn Ẓuhayr, dont on doute, ʿUkkāsha ibn Miḥṣan, Muḥriz ibn Naḍla, l''un des Banū Asad ibn Khuzayma, Abū Qatāda al-Ḥārith ibn Ribʿī, l''un des Banū Salima, et Abū ʿAyyāsh ʿUbayd ibn Zayd ibn Ṣāmit, l''un des Banū Zurayq. Il dit : quand ils furent réunis auprès du Messager d''Allah ﷺ, il mit à leur tête Saʿd ibn Zayd, puis dit : « Sors à la recherche de ces gens, jusqu''à ce que je te rejoigne avec les autres. »
+
+
+        Le Prophète ﷺ dit à Abū ʿAyyāsh, selon ce qui m''est parvenu d''hommes des Banū Zurayq : « Ô Abū ʿAyyāsh, si tu donnais ce cheval à un homme meilleur cavalier que toi, il rejoindrait ces gens. » Abū ʿAyyāsh dit : je dis : « Ô Messager d''Allah, je suis le meilleur cavalier des gens. » Puis je frappai le cheval ; par Allah, il ne courut pas avec moi cinquante coudées qu''il me jeta à terre, et je m''en étonnai. Des hommes de Zurayq prétendent que le Messager d''Allah ﷺ donna le cheval d''Abū ʿAyyāsh à Muʿādh ibn Māʿiṣ, ou à ʿĀʾidh ibn Māʿiṣ ibn Qays ibn Khalda, qui fut le huitième. Il dit : certains comptent Salama ibn al-Akwaʿ comme huitième et écartent Usayd ibn Ẓuhayr, et Allah sait mieux ce qu''il en fut.'
+      en: '§The expedition of Dhu Qarad§
+
+
+        Ibn Ishaq said: then the Messenger of Allah ﷺ came to Medina and stayed there only a few nights before ''Uyayna ibn Hisn ibn Hudhayfa ibn Badr al-Fazari, with horsemen of Ghatafan, raided the milch camels of the Prophet ﷺ at al-Ghaba. With them was a man of the Banu Ghifar and his wife. They killed the man and carried off the woman with the camels.
+
+
+        Ibn Ishaq said, with his chain, from ''Abd Allah ibn Ka''b ibn Malik, each having told part of the account of the expedition of Dhu Qarad: the first who became aware of them was Salama ibn ''Amr ibn al-Akwa'' al-Aslami. He was setting out in the morning for al-Ghaba, bearing his bow and arrows, and with him was a servant of Talha ibn ''Ubayd Allah, who was leading a horse of his. When he went up the pass of al-Wada'', he saw some of their horses. He took a high place on the side of Sal'', then cried out: "Alarm this morning!" Then he went out running on the tracks of the people, like a beast of prey, until he caught up with them. He began to drive them back with arrows, saying:
+
+
+        Take it, I am the son of al-Akwa'', / this day is the day of the base!
+
+
+        When the horses turned toward him, he would run away, then come back at them; when he could shoot, he shot, then said:
+
+
+        Take it, I am the son of al-Akwa'', / this day is the day of the base!
+
+
+        He said: one of them would say: "Is it he, our little Akwa'', from the start of the day?"
+
+
+        He said: the cry of Ibn al-Akwa'' reached the Messenger of Allah ﷺ, who cried out in Medina: "Alarm! Alarm!" The horses came racing to the Messenger of Allah ﷺ. The first of the horsemen to reach him was al-Miqdad ibn al-Aswad, then ''Abbad ibn Bishr, Sa''d ibn Zayd, Usayd ibn Zuhayr, about whom there is doubt, ''Ukkasha ibn Mihsan, Muhriz ibn Nadla, one of the Banu Asad ibn Khuzayma, Abu Qatada al-Harith ibn Rib''i, one of the Banu Salima, and Abu ''Ayyash ''Ubayd ibn Zayd ibn Samit, one of the Banu Zurayq. He said: when they had gathered to the Messenger of Allah ﷺ, he put Sa''d ibn Zayd in command of them, then said: "Go out in search of the people, until I join you with the rest."
+
+
+        The Prophet ﷺ said to Abu ''Ayyash, according to what has reached me from men of the Banu Zurayq: "O Abu ''Ayyash, if you gave this horse to a man who is a better rider than you, he would catch up with the people." Abu ''Ayyash said: I said: "O Messenger of Allah, I am the best rider of the people." Then I struck the horse; by Allah, it did not run fifty cubits with me before it threw me off, and I wondered at that. Some men of Zurayq claim that the Messenger of Allah ﷺ gave Abu ''Ayyash''s horse to Mu''adh ibn Ma''is, or ''A''idh ibn Ma''is ibn Qays ibn Khalda, and he was the eighth. He said: some people count Salama ibn al-Akwa'' as the eighth and leave out Usayd ibn Zuhayr, and Allah knows best which of that it was.'
+      id: '§Perang Dzu Qarad§
+
+
+        Ibnu Ishaq berkata: kemudian Rasulullah ﷺ tiba di Madinah dan tidak tinggal di sana selain beberapa malam sebelum ''Uyainah bin Hishn bin Hudzaifah bin Badr al-Fazari, dengan pasukan berkuda Ghathafan, menyerang unta-unta perah Nabi ﷺ di al-Ghabah. Di sana ada seorang laki-laki Bani Ghifar bersama istrinya. Mereka membunuh laki-laki itu dan membawa perempuan itu bersama unta-unta.
+
+
+        Ibnu Ishaq berkata, dengan sanadnya, dari ''Abdullah bin Ka''b bin Malik, masing-masing menceritakan sebagian kisah perang Dzu Qarad: orang pertama yang mengetahui keberadaan mereka adalah Salamah bin ''Amr bin al-Akwa'' al-Aslami. Pagi itu ia berangkat menuju al-Ghabah, menyandang busur dan anak panahnya, bersama seorang pelayan Thalhah bin ''Ubaidillah yang menuntun kudanya. Ketika ia naik ke celah al-Wada'', ia melihat sebagian kuda mereka. Ia naik ke tempat tinggi di sisi Sal'', kemudian berteriak: "Bahaya pagi ini!" Kemudian ia berlari mengikuti jejak kaum itu, seperti binatang buas, hingga menyusul mereka. Ia mulai menghalau mereka dengan anak panah sambil berkata:
+
+
+        Terimalah, aku putra al-Akwa'', / hari ini hari orang-orang hina!
+
+
+        Apabila kuda-kuda diarahkan kepadanya, ia lari, kemudian mencegat mereka lagi; apabila dapat memanah, ia memanah, kemudian berkata:
+
+
+        Terimalah, aku putra al-Akwa'', / hari ini hari orang-orang hina!
+
+
+        Ia berkata: seorang dari mereka berkata: "Apakah ini dia, Akwa'' kecil kita, sejak awal siang?"
+
+
+        Ia berkata: teriakan Ibnu al-Akwa'' sampai kepada Rasulullah ﷺ, dan beliau berseru di Madinah: "Siaga! Siaga!" Kuda-kuda berpacu menuju Rasulullah ﷺ. Penunggang kuda pertama yang sampai kepadanya adalah al-Miqdad bin al-Aswad, kemudian ''Abbad bin Bisyr, Sa''d bin Zaid, Usaid bin Zhuhair, yang diragukan, ''Ukkasyah bin Mihshan, Muhriz bin Nadhlah, salah seorang Bani Asad bin Khuzaimah, Abu Qatadah al-Harits bin Rib''i, salah seorang Bani Salimah, dan Abu ''Ayyasy ''Ubaid bin Zaid bin Shamit, salah seorang Bani Zuraiq. Ia berkata: ketika mereka telah berkumpul kepada Rasulullah ﷺ, beliau mengangkat Sa''d bin Zaid sebagai pemimpin mereka, kemudian berkata: "Keluarlah mencari kaum itu, sampai aku menyusulmu bersama orang-orang."
+
+
+        Nabi ﷺ berkata kepada Abu ''Ayyasy, menurut yang sampai kepadaku dari orang-orang Bani Zuraiq: "Wahai Abu ''Ayyasy, seandainya engkau memberikan kuda ini kepada orang yang lebih mahir berkuda darimu, tentu ia menyusul kaum itu." Abu ''Ayyasy berkata: aku berkata: "Wahai Rasulullah, aku orang yang paling mahir berkuda." Kemudian aku memukul kuda itu; demi Allah, ia belum berlari lima puluh hasta denganku hingga ia melemparkanku, dan aku heran akan hal itu. Beberapa orang Zuraiq menyatakan bahwa Rasulullah ﷺ memberikan kuda Abu ''Ayyasy kepada Mu''adz bin Ma''ish, atau ''A''idz bin Ma''ish bin Qais bin Khaldah, dan ia yang kedelapan. Ia berkata: sebagian orang menghitung Salamah bin al-Akwa'' sebagai yang kedelapan dan membuang Usaid bin Zhuhair, dan Allah lebih mengetahui mana yang terjadi.'
+  - kind: text
+    folded: false
+    page: 150
+    quran_refs: []
+    text_ar: 'قال: ولم يكن سلمة بن الأكوع يومئذ فارسا قد كان أول من لحق بالقوم على رجليه. قال: فخرج الفرسان حتى تلاحقوا فحدثني عاصم بن عمر بن قتادة أن أول فارس لحق بالقوم محرز بن نضلة وكان يقال له الاخرم ويقال له قمير وكانت الفرس التي تحته لمحمود بن مسلمة وكان يقال للفرس ذو اللمة فلما انتهى الى العدو قال لهم: قفوا معشر بنى اللكيعة حتى يلحق بكم من وراءكم من أدباركم من المهاجرين والأنصار قال: فحمل عليه رجل منهم فقتله وجال الفرس فلم يقدر عليه حتى وقف على أرية من بنى عبد الأشهل أي رجع الى مربطه الّذي كان فيه بالمدينة قال ابن إسحاق ولم يقتل يومئذ من المسلمين غيره قال ابن هشام وقد ذكر غير واحد من أهل العلم انه قد قتل معه أيضا وقاص بن مجزز المدلجي. قال ابن إسحاق وحدثني بعض من لا أتهم عن عبد الله بن كعب بن مالك أن محرزا كان على فرس لعكاشة بن محصن يقال لها الجناح فقتل محرز واستلب جناح فالله أعلم.'
+    text:
+      fr: 'Il dit : Salama ibn al-Akwaʿ n''était pas à cheval ce jour-là ; il fut le premier à rejoindre ces gens, sur ses pieds. Il dit : les cavaliers sortirent et se suivirent. ʿĀṣim ibn ʿUmar ibn Qatāda m''a rapporté que le premier cavalier à rejoindre ces gens fut Muḥriz ibn Naḍla, qu''on appelait al-Akhram, et qu''on appelle aussi Qumayr. Le cheval qui était sous lui appartenait à Maḥmūd ibn Maslama, et on appelait ce cheval Dhū al-Limma. Quand il arriva à l''ennemi, il leur dit : « Arrêtez-vous, fils de la vile, que vous rejoignent ceux des Émigrés et des Auxiliaires qui sont derrière vous. » Il dit : un homme d''entre eux chargea sur lui et le tua. Le cheval s''échappa, et l''on ne put le prendre jusqu''à ce qu''il s''arrêtât à un piquet des Banū ʿAbd al-Ashhal, c''est-à-dire qu''il retourna à l''attache où il était, à Médine. Ibn Isḥāq dit : il ne fut tué ce jour-là, parmi les musulmans, que lui. Ibn Hishām dit : plus d''un des gens du savoir a mentionné que fut tué aussi avec lui Waqqāṣ ibn Mujazziz al-Mudlijī. Ibn Isḥāq dit : quelqu''un que je ne soupçonne pas m''a rapporté, de ʿAbd Allāh ibn Kaʿb ibn Mālik, que Muḥriz était sur un cheval de ʿUkkāsha ibn Miḥṣan appelé al-Janāḥ ; Muḥriz fut tué et Janāḥ fut pris, et Allah sait mieux.'
+      en: 'He said: Salama ibn al-Akwa'' was not on horseback that day; he was the first to catch up with the people, on his feet. He said: the horsemen went out until they followed one upon another. ''Asim ibn ''Umar ibn Qatada told me that the first horseman to catch up with the people was Muhriz ibn Nadla, who was called al-Akhram, and he is also called Qumayr. The horse that was under him belonged to Mahmud ibn Maslama, and the horse was called Dhu al-Limma. When he reached the enemy, he said to them: "Stop, sons of the vile woman, until those of the Emigrants and the Helpers who are behind you catch up with you." He said: one of them attacked him and killed him. The horse bolted, and it could not be caught until it stopped at a tethering peg of the Banu ''Abd al-Ashhal, that is, it went back to the tether where it had been, in Medina. Ibn Ishaq said: none of the Muslims but he was killed that day. Ibn Hisham said: more than one of the people of knowledge has mentioned that Waqqas ibn Mujazziz al-Mudliji was also killed with him. Ibn Ishaq said: someone whom I do not suspect told me, from ''Abd Allah ibn Ka''b ibn Malik, that Muhriz was on a horse of ''Ukkasha ibn Mihsan called al-Janah; Muhriz was killed and Janah was taken, and Allah knows best.'
+      id: 'Ia berkata: Salamah bin al-Akwa'' pada hari itu tidak berkuda; ia orang pertama yang menyusul kaum itu dengan berjalan kaki. Ia berkata: para penunggang kuda keluar hingga susul-menyusul. ''Ashim bin ''Umar bin Qatadah menceritakan kepadaku bahwa penunggang kuda pertama yang menyusul kaum itu adalah Muhriz bin Nadhlah, yang disebut al-Akhram, dan disebut pula Qumair. Kuda yang ditungganginya milik Mahmud bin Maslamah, dan kuda itu disebut Dzu al-Limmah. Ketika sampai kepada musuh, ia berkata kepada mereka: "Berhentilah, wahai anak-anak perempuan hina, sampai kaum Muhajirin dan Anshar yang di belakang kalian menyusul kalian." Ia berkata: seorang dari mereka menyerangnya dan membunuhnya. Kuda itu lepas, dan tidak dapat ditangkap hingga ia berhenti di pasak tambatan Bani ''Abd al-Asyhal, yakni ia kembali ke tambatannya semula di Madinah. Ibnu Ishaq berkata: pada hari itu tidak terbunuh dari kaum muslimin selain dia. Ibnu Hisyam berkata: lebih dari seorang ahli ilmu menyebutkan bahwa terbunuh pula bersamanya Waqqash bin Mujazziz al-Mudliji. Ibnu Ishaq berkata: seseorang yang tidak kucurigai menceritakan kepadaku, dari ''Abdullah bin Ka''b bin Malik, bahwa Muhriz menunggang kuda ''Ukkasyah bin Mihshan yang disebut al-Janah; Muhriz terbunuh dan Janah dirampas, dan Allah lebih mengetahui.'
+  - kind: text
+    folded: false
+    page: 151
+    quran_refs: []
+    text_ar: 'قال ولما تلاحقت الخيل قتل أبو قتادة حبيب بن عيينة وغشاه برده ثم لحق بالناس وأقبل رسول الله ﷺ في المسلمين. قال ابن هشام واستعمل على المدينة ابن أم مكتوم فإذا حبيب مسجى ببرد أبى قتادة فاسترجع الناس وقالوا قتل أبو قتادة فقال رسول الله ﷺ ليس بابي قتادة ولكنه قتيل لأبي قتادة ووضع عليه برده لتعرفوا أنه صاحبه قال وأدرك عكاشة بن محصن اوبارا وابنه عمرو بن أوبار وهما على بعير واحد فانتظمهما بالرمح فقتلهما جميعا واستنقذوا بعض اللقاح قال وسار رسول الله ﷺ حتى نزل بالجبل من ذي قرد وتلاحق به الناس فأقام عليه يوما وليلة وقال له سلمة بن الأكوع يا رسول الله لو سرحتنى في مائة رجل لاستنقذت بقية السرح وأخذت بأعناق القوم فقال رسول الله ﷺ فيما بلغني: انهم الآن ليغبقون في غطفان فقسم رسول الله ﷺ في أصحابه في كل مائة رجل جزورا وأقاموا عليها ثم رجع قافلا حتى قدم المدينة قال وأقبلت امرأة الغفاريّ على ناقة من إبل النبي ﷺ حتى قدمت عليه المدينة فأخبرته الخبر فلما فرغت قالت يا رسول الله انى قد نذرت الله أن أنحرها ان نجاني الله عليها قال فتبسم رسول الله ﷺ ثم قال «بئسما جزيتيها أن حملك الله عليها ونجاك بها ثم تنحرينها انه لا نذر في معصية الله ولا فيما لا تملكين انما هي ناقة من ابلى فارجعى الى أهلك على بركة الله» قال ابن إسحاق والحديث في ذلك عن أبى الزبير المكيّ عن الحسن البصري.'
+    text:
+      fr: 'Il dit : quand les chevaux se furent rejoints, Abū Qatāda tua Ḥabīb ibn ʿUyayna, le couvrit de son manteau, puis rejoignit les gens. Le Messager d''Allah ﷺ s''avança avec les musulmans. Ibn Hishām dit : il établit sur Médine Ibn Umm Maktūm. Et voici Ḥabīb, couvert du manteau d''Abū Qatāda. Les gens dirent la formule du retour à Allah, et ils dirent : « Abū Qatāda a été tué. » Le Messager d''Allah ﷺ dit : « Ce n''est pas Abū Qatāda, mais c''est un tué d''Abū Qatāda ; il a posé sur lui son manteau pour que vous sachiez que c''est lui qui l''a tué. » Il dit : ʿUkkāsha ibn Miḥṣan atteignit Awbār et son fils ʿAmr ibn Awbār, qui étaient sur un même chameau ; il les enfila de la lance, les tua tous deux, et ils récupérèrent une partie des chamelles.
+
+
+        Il dit : le Messager d''Allah ﷺ marcha et campa à la montagne, à Dhū Qarad, et les gens l''y rejoignirent. Il y resta un jour et une nuit. Salama ibn al-Akwaʿ lui dit : « Ô Messager d''Allah, si tu m''envoyais avec cent hommes, je récupérerais le reste du troupeau et prendrais ces gens par le cou. » Le Messager d''Allah ﷺ dit, selon ce qui m''est parvenu : « Ils boivent en ce moment le lait du soir chez Ghaṭafān. » Le Messager d''Allah ﷺ répartit entre ses compagnons une bête à égorger pour cent hommes, et ils en vécurent, puis il s''en retourna et arriva à Médine.
+
+
+        Il dit : la femme du Ghifārite arriva sur une chamelle des chameaux du Prophète ﷺ et vint à lui à Médine. Elle l''informa de la nouvelle ; quand elle eut fini, elle dit : « Ô Messager d''Allah, j''ai fait vœu à Allah de l''égorger si Allah me sauvait sur elle. » Il dit : le Messager d''Allah ﷺ sourit, puis dit : « Mal tu la récompenses ! Allah t''a portée sur elle et t''a sauvée par elle, puis tu l''égorgerais ! Il n''y a pas de vœu dans la désobéissance à Allah, ni dans ce que tu ne possèdes pas. Ce n''est qu''une chamelle de mes chameaux. Retourne à ta famille, avec la bénédiction d''Allah. » Ibn Isḥāq dit : le récit là-dessus vient d''Abū az-Zubayr al-Makkī, d''al-Ḥasan al-Baṣrī.'
+      en: 'He said: when the horses had caught up with one another, Abu Qatada killed Habib ibn ''Uyayna, covered him with his cloak, then joined the people. The Messenger of Allah ﷺ came forward with the Muslims. Ibn Hisham said: he put Ibn Umm Maktum in charge of Medina. And there was Habib, covered with the cloak of Abu Qatada. The people said the words of return to Allah, and said: "Abu Qatada has been killed." The Messenger of Allah ﷺ said: "It is not Abu Qatada, but one killed by Abu Qatada; he put his cloak on him so that you would know that he is the one who did it." He said: ''Ukkasha ibn Mihsan overtook Awbar and his son ''Amr ibn Awbar, who were on one camel; he ran them both through with the lance, killed them both, and they recovered some of the camels.
+
+
+        He said: the Messenger of Allah ﷺ marched until he camped at the mountain at Dhu Qarad, and the people joined him there. He stayed there a day and a night. Salama ibn al-Akwa'' said to him: "O Messenger of Allah, if you sent me with a hundred men, I would recover the rest of the herd and take the people by the neck." The Messenger of Allah ﷺ said, according to what has reached me: "They are now drinking the evening milk among Ghatafan." The Messenger of Allah ﷺ divided among his companions a beast for slaughter for every hundred men, and they lived on it, then he turned back until he came to Medina.
+
+
+        He said: the wife of the Ghifari came on a she-camel of the camels of the Prophet ﷺ and came to him in Medina. She told him the news; when she had finished, she said: "O Messenger of Allah, I have vowed to Allah that I would slaughter her if Allah saved me on her." He said: the Messenger of Allah ﷺ smiled, then said: "Badly have you repaid her! Allah carried you on her and saved you by her, then you would slaughter her! There is no vow in disobedience to Allah, nor in what you do not own. She is only a she-camel of my camels. Go back to your family with the blessing of Allah." Ibn Ishaq said: the account of that is from Abu az-Zubayr al-Makki, from al-Hasan al-Basri.'
+      id: 'Ia berkata: ketika kuda-kuda telah saling menyusul, Abu Qatadah membunuh Habib bin ''Uyainah, menutupinya dengan selimutnya, kemudian menyusul orang-orang. Rasulullah ﷺ maju bersama kaum muslimin. Ibnu Hisyam berkata: beliau mengangkat Ibnu Ummi Maktum atas Madinah. Ternyata Habib tertutup selimut Abu Qatadah. Orang-orang mengucapkan kalimat istirja'' dan berkata: "Abu Qatadah telah terbunuh." Rasulullah ﷺ berkata: "Itu bukan Abu Qatadah, tetapi orang yang dibunuh Abu Qatadah; ia meletakkan selimutnya di atasnya agar kalian tahu bahwa dialah pelakunya." Ia berkata: ''Ukkasyah bin Mihshan menyusul Aubar dan putranya, ''Amr bin Aubar, yang berada di atas satu unta; ia menembus keduanya dengan tombak dan membunuh keduanya, dan mereka menyelamatkan sebagian unta-unta itu.
+
+
+        Ia berkata: Rasulullah ﷺ berjalan hingga singgah di gunung di Dzu Qarad, dan orang-orang menyusulnya. Beliau tinggal di sana sehari semalam. Salamah bin al-Akwa'' berkata kepadanya: "Wahai Rasulullah, seandainya engkau mengirimku bersama seratus orang, tentu aku menyelamatkan sisa ternak dan mencengkeram leher kaum itu." Rasulullah ﷺ berkata, menurut yang sampai kepadaku: "Sekarang mereka sedang minum susu petang di Ghathafan." Rasulullah ﷺ membagi di antara para sahabatnya seekor hewan sembelihan bagi setiap seratus orang, dan mereka hidup dengannya, kemudian beliau pulang hingga tiba di Madinah.
+
+
+        Ia berkata: istri orang Ghifar itu datang di atas seekor unta betina dari unta-unta Nabi ﷺ hingga menemui beliau di Madinah. Ia memberitahukan beritanya; ketika selesai, ia berkata: "Wahai Rasulullah, aku telah bernazar kepada Allah untuk menyembelihnya jika Allah menyelamatkanku di atasnya." Ia berkata: Rasulullah ﷺ tersenyum, kemudian berkata: "Buruk sekali balasanmu kepadanya! Allah telah membawamu di atasnya dan menyelamatkanmu dengannya, kemudian engkau menyembelihnya! Tidak ada nazar dalam kemaksiatan kepada Allah, dan tidak pula pada apa yang tidak engkau miliki. Ia hanyalah seekor unta dari unta-untaku. Kembalilah kepada keluargamu dengan berkah Allah." Ibnu Ishaq berkata: kisah tentang itu dari Abu az-Zubair al-Makki, dari al-Hasan al-Bashri.'
+  quiz:
+  - block: 0
+    question:
+      ar: من أول من نذر بالمغيرين على اللقاح؟
+      fr: Qui s'aperçut le premier de l'attaque des chamelles ?
+      en: Who was the first to notice the raid on the camels?
+      id: Siapa yang pertama mengetahui penyerangan unta-unta itu?
+    options:
+      ar:
+      - سلمة بن الأكوع
+      - المقداد بن الأسود
+      - أبو قتادة
+      - سعد بن زيد
+      fr:
+      - Salama ibn al-Akwaʿ
+      - Al-Miqdād ibn al-Aswad
+      - Abū Qatāda
+      - Saʿd ibn Zayd
+      en:
+      - Salama ibn al-Akwa'
+      - Al-Miqdad ibn al-Aswad
+      - Abu Qatada
+      - Sa'd ibn Zayd
+      id:
+      - Salamah bin al-Akwa'
+      - Al-Miqdad bin al-Aswad
+      - Abu Qatadah
+      - Sa'd bin Zaid
+  - block: 2
+    question:
+      ar: لماذا وضع أبو قتادة برده على القتيل؟
+      fr: Pourquoi Abū Qatāda posa-t-il son manteau sur le tué ?
+      en: Why did Abu Qatada put his cloak on the slain man?
+      id: Mengapa Abu Qatadah meletakkan selimutnya di atas orang yang terbunuh?
+    options:
+      ar:
+      - ليعرفوا أنه صاحبه
+      - ليدفنه
+      - لأنه كان باردا
+      - لأنه قريبه
+      fr:
+      - Pour qu'on sache que c'est lui qui l'avait tué
+      - Pour l'enterrer
+      - Parce qu'il faisait froid
+      - Parce que c'était son parent
+      en:
+      - So that they would know he was the one who killed him
+      - To bury him
+      - Because it was cold
+      - Because he was his relative
+      id:
+      - Agar mereka tahu bahwa dialah yang membunuhnya
+      - Untuk menguburkannya
+      - Karena cuaca dingin
+      - Karena ia kerabatnya
+  - block: 2
+    question:
+      ar: ماذا نذرت امرأة الغفاري؟
+      fr: Quel vœu avait fait la femme du Ghifārite ?
+      en: What had the wife of the Ghifari vowed?
+      id: Apa nazar istri orang Ghifar itu?
+    options:
+      ar:
+      - أن تنحر الناقة إن نجت عليها
+      - أن تصوم شهرا
+      - أن تحج ماشية
+      - أن تعتق رقبة
+      fr:
+      - D'égorger la chamelle si elle se sauvait sur elle
+      - De jeûner un mois
+      - De faire le pèlerinage à pied
+      - D'affranchir un esclave
+      en:
+      - To slaughter the she-camel if she escaped on her
+      - To fast a month
+      - To make the pilgrimage on foot
+      - To free a slave
+      id:
+      - Menyembelih unta itu jika selamat di atasnya
+      - Berpuasa sebulan
+      - Berhaji jalan kaki
+      - Memerdekakan budak
+- id: an6.03
+  title:
+    ar: سلمة بن الأكوع
+    fr: Le récit de Salama ibn al-Akwaʿ
+    en: The account of Salama ibn al-Akwa'
+    id: Kisah Salamah bin al-Akwa'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 151
+    quran_refs: []
+    text_ar: هكذا أورد ابن إسحاق هذه القصة بما ذكر من الاسناد والسياق. وقد قال البخاري رحمه الله بعد قصة الحديبيّة وقبل خيبر غزوة ذي قرد وهي الغزوة التي أغاروا على لقاح النبي ﷺ قبل خيبر بثلاث حدثنا قتيبة بن سعيد حدثنا حاتم عن يزيد بن أبى عبيد سمعت سلمة بن الأكوع يقول خرجت قبل أن يؤذن بالأولى وكانت لقاح النبي ﷺ ترعى بذي قرد قال فلقيني غلام لعبد الرحمن بن عوف فقال أخذت لقاح النبي ﷺ فقلت من أخذها قال غطفان قال فصرخت ثلاث صرخات وا صباحاه قال فأسمعت ما بين لابتي المدينة ثم اندفعت على وجهي حتى أدركتهم وقد أخذوا يستقون من الماء فجعلت أرميهم بنبلى وكنت راميا وأقول أنا ابن الأكوع اليوم يوم الرضع وأرتجز حتى استنقذت اللقاح منهم واستلبت منهم ثلاثين بردة قال وجاء النبي ﷺ والناس فقلت يا رسول الله قد حميت القوم الماء وهم عطاش فابعث اليهم الساعة. فقال «يا ابن الأكوع، ملكت فأسجح» ثم رجعنا وردفنى رسول الله ﷺ على ناقته حتى قدمنا المدينة. وهكذا رواه مسلم عن قتيبة به ورواه البخاري عن أبى عاصم السهلي عن يزيد بن أبى عبيدة عن مولاه سلمة بنحوه
+    text:
+      fr: 'Ainsi Ibn Isḥāq a rapporté cette histoire, avec la chaîne et le récit qu''il a mentionnés. Al-Bukhārī, qu''Allah lui fasse miséricorde, dit, après l''histoire d''al-Ḥudaybiya et avant Khaybar : « L''expédition de Dhū Qarad ; c''est l''expédition où ils attaquèrent les chamelles laitières du Prophète ﷺ, trois jours avant Khaybar. » Il dit, avec sa chaîne, de Salama ibn al-Akwaʿ, qui dit : je sortis avant l''appel à la première prière. Les chamelles laitières du Prophète ﷺ paissaient à Dhū Qarad. Il dit : un serviteur de ʿAbd ar-Raḥmān ibn ʿAwf me rencontra et dit : « On a pris les chamelles laitières du Prophète ﷺ. » Je dis : « Qui les a prises ? » Il dit : « Ghaṭafān. » Il dit : je poussai trois cris : « Alerte de ce matin ! », et je fis entendre ce qui est entre les deux champs de pierres noires de Médine. Puis je m''élançai droit devant moi jusqu''à les atteindre, alors qu''ils commençaient à puiser de l''eau. Je me mis à tirer sur eux mes flèches, et j''étais un archer, en disant : « Je suis le fils d''al-Akwaʿ, ce jour est le jour des vils », et je chantais en rajaz, jusqu''à reprendre d''eux les chamelles et leur enlever trente manteaux. Il dit : le Prophète ﷺ vint avec les gens. Je dis : « Ô Messager d''Allah, j''ai défendu l''eau à ces gens, et ils ont soif ; envoie donc à eux tout de suite. » Il dit : « Ô fils d''al-Akwaʿ, tu as eu le dessus, sois clément. » Puis nous revînmes, et le Messager d''Allah ﷺ me prit en croupe sur sa chamelle, jusqu''à notre arrivée à Médine. Ainsi l''a rapporté Muslim, avec sa chaîne, et al-Bukhārī l''a rapporté, avec sa chaîne, de Salama, de façon semblable.'
+      en: 'So Ibn Ishaq reported this story, with the chain and the account he mentioned. Al-Bukhari, may Allah have mercy on him, said, after the story of al-Hudaybiya and before Khaybar: "The expedition of Dhu Qarad; it is the expedition in which they raided the milch camels of the Prophet ﷺ, three days before Khaybar." He said, with his chain, from Salama ibn al-Akwa'', who said: I went out before the call to the first prayer. The milch camels of the Prophet ﷺ were grazing at Dhu Qarad. He said: a servant of ''Abd ar-Rahman ibn ''Awf met me and said: "The milch camels of the Prophet ﷺ have been taken." I said: "Who took them?" He said: "Ghatafan." He said: I gave three cries: "Alarm this morning!", and I made what is between the two lava fields of Medina hear. Then I rushed straight ahead until I overtook them, when they had begun to draw water. I began to shoot my arrows at them, and I was an archer, saying: "I am the son of al-Akwa'', this day is the day of the base", and chanting rajaz, until I recovered the camels from them and took from them thirty cloaks. He said: the Prophet ﷺ came with the people. I said: "O Messenger of Allah, I have kept the people from the water and they are thirsty; send to them now." He said: "O son of al-Akwa'', you have had the upper hand, so be lenient." Then we came back, and the Messenger of Allah ﷺ took me up behind him on his she-camel until we came to Medina. So Muslim reported it, with his chain, and al-Bukhari reported it, with his chain, from Salama, in like manner.'
+      id: 'Demikian Ibnu Ishaq membawakan kisah ini dengan sanad dan redaksi yang ia sebutkan. Al-Bukhari, semoga Allah merahmatinya, berkata, setelah kisah al-Hudaibiyah dan sebelum Khaibar: "Perang Dzu Qarad; yaitu perang ketika mereka menyerang unta-unta perah Nabi ﷺ, tiga hari sebelum Khaibar." Ia berkata, dengan sanadnya, dari Salamah bin al-Akwa'', yang berkata: aku keluar sebelum azan untuk shalat yang pertama. Unta-unta perah Nabi ﷺ sedang merumput di Dzu Qarad. Ia berkata: seorang pelayan ''Abd ar-Rahman bin ''Auf menemuiku dan berkata: "Unta-unta perah Nabi ﷺ telah diambil." Aku berkata: "Siapa yang mengambilnya?" Ia berkata: "Ghathafan." Ia berkata: aku berteriak tiga kali: "Bahaya pagi ini!", dan aku memperdengarkannya kepada apa yang ada di antara dua hamparan batu hitam Madinah. Kemudian aku melaju lurus ke depan hingga menyusul mereka, ketika mereka mulai mengambil air. Aku mulai memanah mereka dengan anak panahku, dan aku seorang pemanah, sambil berkata: "Aku putra al-Akwa'', hari ini hari orang-orang hina", dan melantunkan rajaz, hingga aku merebut kembali unta-unta itu dari mereka dan mengambil dari mereka tiga puluh selimut. Ia berkata: Nabi ﷺ datang bersama orang-orang. Aku berkata: "Wahai Rasulullah, aku telah menghalangi kaum itu dari air dan mereka kehausan; kirimlah pasukan kepada mereka sekarang." Beliau berkata: "Wahai putra al-Akwa'', engkau telah menguasai, maka berlembutlah." Kemudian kami kembali, dan Rasulullah ﷺ memboncengku di atas untanya hingga kami tiba di Madinah. Demikian diriwayatkan Muslim, dengan sanadnya, dan al-Bukhari meriwayatkannya, dengan sanadnya, dari Salamah, yang serupa.'
+  - kind: text
+    folded: false
+    page: 152
+    quran_refs: []
+    text_ar: 'وقال الامام أحمد حدّثنا هاشم بن القاسم حدثنا عكرمة بن عمار حدثني اياس بن سلمة بن الأكوع عن أبيه قال: قدمنا المدينة زمن الحديبيّة مع رسول الله ﷺ فخرجت أنا ورباح غلام النبي ﷺ بظهر رسول الله ﷺ وخرجت بفرس لطلحة بن عبيد الله أريد أن أنديه مع الإبل فلما كان بغلس أغار عبد الرحمن بن عيينة على إبل رسول الله ﷺ فقتل راعيها وخرج يطردها هو وأناس معه في خيل فقلت يا رباح اقعد على هذا الفرس فالحقه بطلحة وأخبر رسول الله ﷺ أنه قد أغير على سرحه. قال: وقمت على تل فجعلت وجهي من قبل المدينة ثم ناديت ثلاث مرات: يا صباحاه! قال: ثم اتبعت القوم معى سيفي ونبلى فجعلت أرميهم وأعقر بهم وذلك حين يكثر الشجر فإذا رجع إلى فارس جلست له في أصل شجرة ثم رميت فلا يقبل إلى فارس إلا عقرت به فجعلت أرميهم وأنا أقول: أنا ابن الأكوع / واليوم يوم الرضع قال: فالحق برجل منهم فارميه وهو على راحلته فيقع سهمي في الرجل حتى انتظم كتفه فقلت خذها وانا ابن الأكوع / واليوم يوم الرضع فإذا كنت في الشجر أحرقتهم بالنبل فإذا تضايقت الثنايا علوت الجبل فرديتهم بالحجارة فما زال ذاك شأنى وشأنهم اتبعهم وارتجز حتى ما خلق الله شيئا من ظهر رسول الله ﷺ إلا خلفته وراء ظهري فاستنقذته من أيديهم ثم لم أزل أرميهم حتى ألقوا أكثر من ثلاثين رمحا وأكثر من ثلاثين بردة يستخفون منها ولا يلقون من ذلك شيئا إلا جعلت عليه حجارة وجمعته على طريق رسول الله ﷺ حتى إذا امتد الضحى أتاهم عيينة بن بدر الفزاري مددا لهم وهم في ثنيّة ضيقة ثم علوت الجبل فأنا فوقهم فقال عيينة ما هذا الّذي أرى؟ قالوا لقينا من هذا البرح ما فارقنا بسحر حتى الآن وأخذ كل شيء بأيدينا وجعله وراء ظهره. فقال عيينة لولا أن هذا يرى أن وراءه طلبا لقد ترككم، ليقم اليه نفر منكم. فقام اليه نفر منهم أربعة فصعدوا في الجبل فلما أسمعتهم الصوت قلت أتعرفونني قالوا ومن أنت قلت أنا ابن الأكوع والّذي كرم وجه محمد لا يطلبني رجل منكم فيدركنى ولا أطلبه فيفوتني. فقال رجال منهم ان أظن.'
+    text:
+      fr: 'L''imam Aḥmad dit, avec sa chaîne, de Salama ibn al-Akwaʿ, qui dit : nous arrivâmes à Médine, au temps d''al-Ḥudaybiya, avec le Messager d''Allah ﷺ. Je sortis, moi et Rabāḥ, le serviteur du Prophète ﷺ, avec les montures du Messager d''Allah ﷺ, et je sortis avec un cheval de Ṭalḥa ibn ʿUbayd Allāh, que je voulais mener boire et paître avec les chameaux. Quand ce fut la fin de la nuit, ʿAbd ar-Raḥmān ibn ʿUyayna attaqua les chameaux du Messager d''Allah ﷺ, tua leur berger et partit en les poussant, lui et des gens avec lui, à cheval. Je dis : « Ô Rabāḥ, monte ce cheval, amène-le à Ṭalḥa et informe le Messager d''Allah ﷺ qu''on a attaqué son troupeau. »
+
+
+        Il dit : je me tins sur une colline, tournai mon visage vers Médine et criai trois fois : « Alerte de ce matin ! » Puis je suivis ces gens avec mon sabre et mes flèches. Je me mis à tirer sur eux et à abattre leurs montures, et cela là où les arbres étaient nombreux. Quand un cavalier revenait vers moi, je m''asseyais au pied d''un arbre, puis je tirais ; aucun cavalier ne venait à moi sans que j''abattisse sa monture. Je tirais sur eux en disant :
+
+
+        Je suis le fils d''al-Akwaʿ, / et ce jour est le jour des vils !
+
+
+        Il dit : je rejoignais l''un d''eux et tirais sur lui, alors qu''il était sur sa monture ; ma flèche tombait dans l''homme jusqu''à lui percer l''épaule, et je disais :
+
+
+        Prends-la, je suis le fils d''al-Akwaʿ, / et ce jour est le jour des vils !
+
+
+        Quand j''étais dans les arbres, je les brûlais de flèches ; quand les cols se resserraient, je montais sur la montagne et les accablais de pierres. Telle ne cessa d''être mon affaire et la leur : je les suivais en chantant en rajaz, jusqu''à ce qu''Allah n''eût rien créé des montures du Messager d''Allah ﷺ que je n''eusse laissé derrière mon dos et repris de leurs mains. Puis je ne cessai de tirer sur eux jusqu''à ce qu''ils eussent jeté plus de trente lances et plus de trente manteaux, pour s''alléger. Ils ne jetaient rien de cela sans que je misse dessus des pierres et le rassemblasse sur le chemin du Messager d''Allah ﷺ.
+
+
+        Quand la matinée fut avancée, ʿUyayna ibn Badr al-Fazārī vint à eux en renfort, alors qu''ils étaient dans un col étroit. Puis je montai sur la montagne, au-dessus d''eux. ʿUyayna dit : « Qu''est-ce que je vois là ? » Ils dirent : « Nous avons eu de celui-ci bien du tourment. Il ne nous a pas quittés depuis l''aube jusqu''à maintenant ; il a pris tout ce que nous avions en main et l''a mis derrière son dos. » ʿUyayna dit : « S''il ne voyait pas qu''il y a derrière lui des gens à notre recherche, il vous aurait laissés. Que quelques-uns d''entre vous aillent à lui. » Quatre d''entre eux allèrent à lui et montèrent sur la montagne. Quand je pus leur faire entendre ma voix, je dis : « Me connaissez-vous ? » Ils dirent : « Et qui es-tu ? » Je dis : « Je suis le fils d''al-Akwaʿ. Par Celui qui a honoré le visage de Muḥammad, aucun homme d''entre vous ne me poursuit et ne m''atteint, et je ne le poursuis pas sans l''atteindre. » L''un d''eux dit : « Je le crois bien. »'
+      en: 'Imam Ahmad said, with his chain, from Salama ibn al-Akwa'', who said: we came to Medina at the time of al-Hudaybiya with the Messenger of Allah ﷺ. I went out, I and Rabah, the servant of the Prophet ﷺ, with the mounts of the Messenger of Allah ﷺ, and I went out with a horse of Talha ibn ''Ubayd Allah, which I wanted to water and graze with the camels. When it was the end of the night, ''Abd ar-Rahman ibn ''Uyayna raided the camels of the Messenger of Allah ﷺ, killed their herdsman and went off driving them, he and some people with him, on horses. I said: "O Rabah, get on this horse, take it to Talha and tell the Messenger of Allah ﷺ that his herd has been raided."
+
+
+        He said: I stood on a hill, turned my face toward Medina and called out three times: "Alarm this morning!" Then I followed the people with my sword and my arrows. I began to shoot at them and bring down their mounts, and that where the trees were many. When a horseman turned back to me, I would sit at the foot of a tree, then shoot; no horseman came at me but I brought down his mount. I would shoot at them, saying:
+
+
+        I am the son of al-Akwa'', / and this day is the day of the base!
+
+
+        He said: I would catch up with one of them and shoot at him while he was on his mount; my arrow would fall in the man until it pierced his shoulder, and I would say:
+
+
+        Take it, I am the son of al-Akwa'', / and this day is the day of the base!
+
+
+        When I was among the trees, I burned them with arrows; when the passes grew narrow, I went up the mountain and pelted them with stones. That did not cease to be my way and theirs: I followed them chanting rajaz, until Allah had created nothing of the mounts of the Messenger of Allah ﷺ but I had left it behind my back and rescued it from their hands. Then I did not cease shooting at them until they had thrown down more than thirty lances and more than thirty cloaks, to lighten themselves. They threw down nothing of that but I put stones on it and gathered it on the road of the Messenger of Allah ﷺ.
+
+
+        When the morning was well on, ''Uyayna ibn Badr al-Fazari came to them as reinforcement, while they were in a narrow pass. Then I went up the mountain and was above them. ''Uyayna said: "What is this that I see?" They said: "We have met with torment from this one. He has not left us from dawn until now; he has taken everything in our hands and put it behind his back." ''Uyayna said: "If this one did not see that there are people behind him in pursuit, he would have left you. Let some of you go up to him." Four of them went up to him and climbed the mountain. When I could make them hear my voice, I said: "Do you know me?" They said: "And who are you?" I said: "I am the son of al-Akwa''. By the One who honoured the face of Muhammad, no man of you pursues me and overtakes me, and I do not pursue him and miss him." A man of them said: "I do think so."'
+      id: 'Imam Ahmad berkata, dengan sanadnya, dari Salamah bin al-Akwa'', yang berkata: kami tiba di Madinah pada masa al-Hudaibiyah bersama Rasulullah ﷺ. Aku keluar bersama Rabah, pelayan Nabi ﷺ, dengan hewan-hewan tunggangan Rasulullah ﷺ, dan aku keluar dengan kuda Thalhah bin ''Ubaidillah yang hendak kuberi minum dan kugembalakan bersama unta. Pada akhir malam, ''Abd ar-Rahman bin ''Uyainah menyerang unta-unta Rasulullah ﷺ, membunuh penggembalanya, dan pergi menghalaunya, ia dan orang-orang bersamanya dengan berkuda. Aku berkata: "Wahai Rabah, naikilah kuda ini, sampaikan kepada Thalhah, dan beritahukan kepada Rasulullah ﷺ bahwa ternaknya telah diserang."
+
+
+        Ia berkata: aku berdiri di atas sebuah bukit, menghadapkan wajahku ke arah Madinah, dan berseru tiga kali: "Bahaya pagi ini!" Kemudian aku mengikuti kaum itu dengan pedang dan anak panahku. Aku mulai memanah mereka dan melumpuhkan tunggangan mereka, dan itu ketika pepohonan banyak. Apabila seorang penunggang kuda kembali kepadaku, aku duduk di pangkal sebuah pohon, kemudian memanah; tidak ada penunggang kuda yang mendatangiku kecuali aku lumpuhkan tunggangannya. Aku memanah mereka sambil berkata:
+
+
+        Aku putra al-Akwa'', / dan hari ini hari orang-orang hina!
+
+
+        Ia berkata: aku menyusul seorang dari mereka dan memanahnya ketika ia di atas tunggangannya; anak panahku mengenai orang itu hingga menembus bahunya, dan aku berkata:
+
+
+        Terimalah, aku putra al-Akwa'', / dan hari ini hari orang-orang hina!
+
+
+        Apabila aku di antara pepohonan, aku membakar mereka dengan anak panah; apabila celah-celah menyempit, aku naik ke gunung dan melempari mereka dengan batu. Demikianlah terus keadaanku dan keadaan mereka: aku mengikuti mereka sambil melantunkan rajaz, hingga tidak ada sesuatu yang Allah ciptakan dari tunggangan Rasulullah ﷺ kecuali aku tinggalkan di belakang punggungku dan kurebut dari tangan mereka. Kemudian aku terus memanah mereka hingga mereka melemparkan lebih dari tiga puluh tombak dan lebih dari tiga puluh selimut untuk meringankan diri. Mereka tidak melemparkan sesuatu dari itu kecuali aku letakkan batu di atasnya dan kukumpulkan di jalan Rasulullah ﷺ.
+
+
+        Ketika waktu dhuha telah tinggi, ''Uyainah bin Badr al-Fazari datang kepada mereka sebagai bala bantuan, ketika mereka berada di celah yang sempit. Kemudian aku naik ke gunung dan berada di atas mereka. ''Uyainah berkata: "Apa yang kulihat ini?" Mereka berkata: "Kami mendapat siksaan dari orang ini. Ia tidak meninggalkan kami sejak waktu sahur hingga sekarang; ia mengambil segala yang ada di tangan kami dan menaruhnya di belakang punggungnya." ''Uyainah berkata: "Seandainya orang ini tidak melihat bahwa di belakangnya ada orang-orang yang mencari, tentu ia telah meninggalkan kalian. Hendaklah beberapa dari kalian mendatanginya." Empat orang dari mereka mendatanginya dan naik ke gunung. Ketika aku dapat memperdengarkan suaraku kepada mereka, aku berkata: "Apakah kalian mengenalku?" Mereka berkata: "Siapa engkau?" Aku berkata: "Aku putra al-Akwa''. Demi Dia yang memuliakan wajah Muhammad, tidak ada seorang pun dari kalian yang mengejarku lalu menyusulku, dan tidaklah aku mengejarnya lalu ia lolos dariku." Seorang dari mereka berkata: "Aku kira demikian."'
+  - kind: text
+    folded: false
+    page: 152
+    quran_refs: []
+    text_ar: 'قال فما برحت مقعدي ذلك حتى نظرت الى فوارس رسول الله ﷺ يخللون الشجر وإذا أولهم الاخرم الأسدي وعلى أثره ابو قتادة فارس رسول الله ﷺ وعلى أثره المقداد بن الأسود الكندي فولى المشركون مدبرين وأنزل من الجبل فأخذ عنان فرسه، فقلت: يا أخرم ائذن القوم - يعنى احذرهم - فانى لا آمن أن يقتطعوك فاتئد حتى يلحق رسول الله ﷺ وأصحابه. قال: يا سلمة ان كنت تؤمن بالله واليوم الآخر وتعلم أن الجنة حق والنار حق فلا تحل بيني وبين الشهادة. قال فخليت عنان فرسه فيلحق بعبد الرحمن ابن عيينة ويعطف عليه عبد الرحمن، فاختلفا طعنتين فعقر الاخرم بعبد الرحمن وطعنه عبد الرحمن فقتله فتحول عبد الرحمن على فرس الاخرم فيلحق أبو قتادة بعبد الرحمن فاختلفا طعنتين فعقر بأبي قتادة وقتله أبو قتادة وتحول أبو قتادة على فرس الاخرم. ثم انى خرجت أعدو في أثر القوم حتى ما أرى من غبار صحابة النبي ﷺ شيئا ويعرضون قبل غيبوبة الشمس الى شعب فيه ماء يقال له ذو قرد فأرادوا أن يشربوا منه فابصرونى أعدو وراءهم فعطفوا عنه وأسندوا في الثنية ثنية ذي بئر وغربت الشمس وألحق رجلا فارميه فقلت: خذها وأنا ابن الأكوع واليوم يوم الرضع. قال فقال يا ثكل أم أكوع بكرة. فقلت نعم أي عدو نفسه. وكان الّذي رميته بكرة وأتبعته سهما آخر فعلق به سهمان ويخلفون فرسين فجئت بهما أسوقهما الى رسول الله ﷺ وهو على الماء الّذي أجليتهم عنه ذو قرد وإذا بنبي الله ﷺ في خمسمائة وإذا بلال قد نحر جزورا مما خلفت فهو يشوى لرسول الله ﷺ من كبدها وسنامها فأتيت رسول الله ﷺ فقلت يا رسول الله خلنى فأنتخب من أصحابك مائة فآخذ على الكفار بالعشوة فلا يبقى منهم مخبر إلا قتلته. فقال أكنت فاعلا ذلك يا سلمة؟ قال قلت نعم والّذي أكرمك. فضحك رسول الله ﷺ حتى رأيت نواجذه في ضوء النار ثم قال: انهم يقرون الآن بأرض غطفان. فجاء رجل من غطفان فقال: مروا على فلان الغطفانيّ فنحر لهم جزورا فلما أخذوا يكشطون جلدها رأوا غبرة فتركوها وخرجوا هرابا فلما أصبحنا قال رسول الله ﷺ خير فرساننا أبو قتادة وخير رجالتنا سلمة، فأعطاني رسول الله ﷺ سهم الفارس والراجل جميعا ثم أردفنى وراءه على العضباء راجعين الى المدينة فلما كان بيننا وبينها قريب من ضحوة وفي القوم رجل من الأنصار كان لا يسبق جعل ينادى: هل من مسابق، ألا رجل يسابق الى المدينة؟ فأعاد ذلك مرارا وأنا وراء رسول الله ﷺ مردفى فقلت له: اما تكرم كريما ولا تهاب شريفا؟ قال: لا الا رسول الله ﷺ قال قلت: يا رسول الله بأبي أنت وأمى خلنى فلا سابق الرجل. قال: ان شئت. قلت أذهب إليك فطفر عن راحلته وثنيت رجلي فطفرت عن الناقة ثم انى ربطت عليه شرفا أو شرفين يعنى استبقيت من نفسي ثم انى عدوت حتى ألحقه فاصك بين كتفيه بيدي قلت سبقتك والله أو كلمة نحوها قال فضحك وقال: ان أظن. حتى قدمنا المدينة.'
+    text:
+      fr: 'Il dit : je ne quittai pas cette place avant de voir les cavaliers du Messager d''Allah ﷺ passer entre les arbres. Le premier d''entre eux était al-Akhram al-Asadī, sur ses traces Abū Qatāda, le cavalier du Messager d''Allah ﷺ, et sur ses traces al-Miqdād ibn al-Aswad al-Kindī. Les polythéistes tournèrent le dos. Je descendis de la montagne, pris la bride de son cheval et dis : « Ô Akhram, prends garde à ces gens, car je ne suis pas sûr qu''ils ne te coupent des autres ; attends que le Messager d''Allah ﷺ et ses compagnons nous rejoignent. » Il dit : « Ô Salama, si tu crois en Allah et au Jour dernier et sais que le Paradis est vrai et que le Feu est vrai, ne te mets pas entre moi et le martyre. » Il dit : je lâchai la bride de son cheval. Il rejoignit ʿAbd ar-Raḥmān ibn ʿUyayna, qui se retourna contre lui. Ils échangèrent deux coups de lance : al-Akhram abattit la monture de ʿAbd ar-Raḥmān, et ʿAbd ar-Raḥmān le frappa de la lance et le tua. ʿAbd ar-Raḥmān passa sur le cheval d''al-Akhram. Abū Qatāda rejoignit ʿAbd ar-Raḥmān ; ils échangèrent deux coups de lance, la monture d''Abū Qatāda fut abattue, et Abū Qatāda le tua, puis passa sur le cheval d''al-Akhram.
+
+
+        Puis je sortis en courant sur les traces de ces gens, jusqu''à ne plus rien voir de la poussière des compagnons du Prophète ﷺ. Avant le coucher du soleil, ils se présentèrent à un ravin où il y avait une eau appelée Dhū Qarad et voulurent y boire. Ils me virent courir derrière eux, s''en détournèrent et s''appuyèrent sur le col, le col de Dhū Biʾr. Le soleil se coucha. Je rejoignis un homme, tirai sur lui et dis : « Prends-la, je suis le fils d''al-Akwaʿ, et ce jour est le jour des vils ! » Il dit : « Que sa mère le pleure ! L''Akwaʿ de ce matin ? » Je dis : « Oui, ô ennemi de lui-même. » C''était celui sur qui j''avais tiré le matin. Je lui envoyai une autre flèche, et deux flèches se fichèrent en lui. Ils laissèrent deux chevaux, et je les amenai, les poussant vers le Messager d''Allah ﷺ, qui était à l''eau d''où je les avais chassés, Dhū Qarad.
+
+
+        Et voici que le Prophète d''Allah ﷺ était avec cinq cents hommes, et que Bilāl avait égorgé une bête de celles que j''avais laissées ; il grillait pour le Messager d''Allah ﷺ de son foie et de sa bosse. Je vins au Messager d''Allah ﷺ et dis : « Ô Messager d''Allah, laisse-moi choisir cent de tes compagnons et tomber sur les mécréants dans l''obscurité ; il ne restera d''eux personne pour porter la nouvelle que je n''aie tué. » Il dit : « Le ferais-tu, ô Salama ? » Je dis : « Oui, par Celui qui t''a honoré. » Le Messager d''Allah ﷺ rit, au point que je vis ses molaires à la lueur du feu, puis il dit : « On leur donne en ce moment l''hospitalité en terre de Ghaṭafān. » Un homme de Ghaṭafān vint et dit : « Ils sont passés près d''un tel, le Ghaṭafānite, qui a égorgé pour eux une bête. Quand ils se mirent à en ôter la peau, ils virent de la poussière, la laissèrent et sortirent en fuyant. »
+
+
+        Au matin, le Messager d''Allah ﷺ dit : « Le meilleur de nos cavaliers est Abū Qatāda, et le meilleur de nos hommes à pied est Salama. » Le Messager d''Allah ﷺ me donna à la fois la part du cavalier et celle de l''homme à pied, puis me prit en croupe derrière lui sur al-ʿAḍbāʾ, en retournant à Médine. Quand il n''y eut plus entre nous et elle que près d''une matinée, il y avait parmi les gens un homme des Auxiliaires qu''on ne dépassait pas à la course. Il se mit à crier : « Y a-t-il quelqu''un pour courir ? N''y a-t-il pas un homme pour faire la course jusqu''à Médine ? » Il le répéta plusieurs fois, tandis que j''étais en croupe derrière le Messager d''Allah ﷺ. Je lui dis : « N''honores-tu pas un homme généreux et ne crains-tu pas un noble ? » Il dit : « Non, sauf le Messager d''Allah ﷺ. » Je dis : « Ô Messager d''Allah, que mon père et ma mère te servent de rançon, laisse-moi faire la course avec cet homme. » Il dit : « Si tu veux. » Je dis : « Je viens à toi. » Il sauta de sa monture, je repliai la jambe et sautai de la chamelle. Puis je me retins sur une montée ou deux, c''est-à-dire que je ménageai mon souffle, puis je courus jusqu''à le rejoindre et le frappai de la main entre les épaules. Je dis : « Je t''ai dépassé, par Allah ! », ou une parole semblable. Il dit : il rit et dit : « Je le crois bien », jusqu''à notre arrivée à Médine.'
+      en: 'He said: I did not leave that seat of mine until I saw the horsemen of the Messenger of Allah ﷺ passing among the trees. The first of them was al-Akhram al-Asadi, on his track Abu Qatada, the horseman of the Messenger of Allah ﷺ, and on his track al-Miqdad ibn al-Aswad al-Kindi. The polytheists turned their backs. I came down from the mountain, took the rein of his horse and said: "O Akhram, beware of the people, for I am not sure that they will not cut you off; wait until the Messenger of Allah ﷺ and his companions join us." He said: "O Salama, if you believe in Allah and the Last Day and know that the Garden is true and the Fire is true, do not come between me and martyrdom." He said: I let go the rein of his horse. He caught up with ''Abd ar-Rahman ibn ''Uyayna, who turned upon him. They exchanged two thrusts: al-Akhram brought down the mount of ''Abd ar-Rahman, and ''Abd ar-Rahman thrust at him and killed him. ''Abd ar-Rahman moved onto the horse of al-Akhram. Abu Qatada caught up with ''Abd ar-Rahman; they exchanged two thrusts, the mount of Abu Qatada was brought down, and Abu Qatada killed him and moved onto the horse of al-Akhram.
+
+
+        Then I went out running on the track of the people until I saw nothing of the dust of the companions of the Prophet ﷺ. Before the setting of the sun they came to a ravine in which was a water called Dhu Qarad and wanted to drink from it. They saw me running behind them, turned away from it and went up the pass, the pass of Dhu Bi''r. The sun set. I caught up with a man, shot at him and said: "Take it, I am the son of al-Akwa'', and this day is the day of the base!" He said: "May his mother be bereaved! The Akwa'' of this morning?" I said: "Yes, O enemy of himself." It was the one I had shot at in the morning. I sent another arrow after it, and two arrows stuck in him. They left behind two horses, and I brought them, driving them to the Messenger of Allah ﷺ, who was at the water from which I had driven them, Dhu Qarad.
+
+
+        There was the Prophet of Allah ﷺ with five hundred men, and there was Bilal, who had slaughtered a beast of those I had left behind; he was roasting for the Messenger of Allah ﷺ some of its liver and its hump. I came to the Messenger of Allah ﷺ and said: "O Messenger of Allah, let me choose a hundred of your companions and fall upon the disbelievers in the dark; there will be left of them no one to bear the news but I will have killed him." He said: "Would you do that, O Salama?" I said: "Yes, by the One who honoured you." The Messenger of Allah ﷺ laughed until I saw his molars in the light of the fire, then he said: "They are now being given hospitality in the land of Ghatafan." A man of Ghatafan came and said: "They passed by so-and-so the Ghatafani, who slaughtered a beast for them. When they began to strip off its skin, they saw dust, left it and went out fleeing."
+
+
+        In the morning the Messenger of Allah ﷺ said: "The best of our horsemen is Abu Qatada, and the best of our footmen is Salama." The Messenger of Allah ﷺ gave me the share of the horseman and of the footman together, then took me up behind him on al-''Adba'', returning to Medina. When there was between us and it about a morning''s distance, there was among the people a man of the Helpers who could not be outrun. He began to call out: "Is there anyone to race? Is there no man who will race to Medina?" He repeated that several times, while I was riding behind the Messenger of Allah ﷺ. I said to him: "Do you not honour a generous man and not fear a noble one?" He said: "No, except the Messenger of Allah ﷺ." I said: "O Messenger of Allah, may my father and my mother be your ransom, let me race the man." He said: "If you wish." I said: "I am coming to you." He leapt from his mount, I folded my leg and leapt from the she-camel. Then I held back for a rise or two, meaning that I spared myself, then I ran until I caught up with him and struck him between the shoulders with my hand. I said: "I have outrun you, by Allah!", or a word like it. He said: he laughed and said: "I do think so", until we came to Medina.'
+      id: 'Ia berkata: aku tidak meninggalkan tempat dudukku itu hingga aku melihat para penunggang kuda Rasulullah ﷺ menembus pepohonan. Yang pertama dari mereka al-Akhram al-Asadi, di belakangnya Abu Qatadah, penunggang kuda Rasulullah ﷺ, dan di belakangnya al-Miqdad bin al-Aswad al-Kindi. Kaum musyrik berbalik lari. Aku turun dari gunung, memegang kendali kudanya, dan berkata: "Wahai Akhram, waspadailah kaum itu, karena aku tidak merasa aman bahwa mereka akan memotongmu; tunggulah sampai Rasulullah ﷺ dan para sahabatnya menyusul." Ia berkata: "Wahai Salamah, jika engkau beriman kepada Allah dan Hari Akhir serta mengetahui bahwa surga itu benar dan neraka itu benar, jangan menghalangi antara aku dan kesyahidan." Ia berkata: aku melepaskan kendali kudanya. Ia menyusul ''Abd ar-Rahman bin ''Uyainah, yang berbalik menghadapinya. Keduanya saling menusuk: al-Akhram melumpuhkan tunggangan ''Abd ar-Rahman, dan ''Abd ar-Rahman menusuknya dan membunuhnya. ''Abd ar-Rahman berpindah ke kuda al-Akhram. Abu Qatadah menyusul ''Abd ar-Rahman; keduanya saling menusuk, tunggangan Abu Qatadah dilumpuhkan, dan Abu Qatadah membunuhnya lalu berpindah ke kuda al-Akhram.
+
+
+        Kemudian aku berlari mengikuti jejak kaum itu hingga tidak melihat sedikit pun debu para sahabat Nabi ﷺ. Sebelum matahari terbenam mereka menuju sebuah lembah yang di dalamnya ada air yang disebut Dzu Qarad dan hendak minum darinya. Mereka melihatku berlari di belakang mereka, lalu berpaling darinya dan naik ke celah, celah Dzu Bi''r. Matahari terbenam. Aku menyusul seorang laki-laki, memanahnya, dan berkata: "Terimalah, aku putra al-Akwa'', dan hari ini hari orang-orang hina!" Ia berkata: "Semoga ibunya kehilangan dia! Akwa'' yang tadi pagi?" Aku berkata: "Ya, wahai musuh dirinya sendiri." Dialah yang kupanah pagi tadi. Aku menyusulkan anak panah lain, dan dua anak panah menancap padanya. Mereka meninggalkan dua ekor kuda, dan aku membawanya, menggiringnya kepada Rasulullah ﷺ, yang berada di air tempat aku mengusir mereka, Dzu Qarad.
+
+
+        Ternyata Nabi Allah ﷺ bersama lima ratus orang, dan ternyata Bilal telah menyembelih seekor hewan dari yang kutinggalkan; ia memanggang untuk Rasulullah ﷺ sebagian hati dan punuknya. Aku mendatangi Rasulullah ﷺ dan berkata: "Wahai Rasulullah, biarkan aku memilih seratus orang dari sahabatmu dan menyergap orang-orang kafir dalam gelap; tidak akan tersisa dari mereka seorang pembawa berita pun kecuali kubunuh." Beliau berkata: "Apakah engkau akan melakukannya, wahai Salamah?" Aku berkata: "Ya, demi Dia yang memuliakanmu." Rasulullah ﷺ tertawa hingga aku melihat gigi gerahamnya dalam cahaya api, kemudian berkata: "Sekarang mereka sedang dijamu di tanah Ghathafan." Seorang laki-laki Ghathafan datang dan berkata: "Mereka melewati si fulan orang Ghathafan, dan ia menyembelih seekor hewan untuk mereka. Ketika mereka mulai mengulitinya, mereka melihat debu, lalu meninggalkannya dan keluar melarikan diri."
+
+
+        Pada pagi hari Rasulullah ﷺ berkata: "Sebaik-baik penunggang kuda kami adalah Abu Qatadah, dan sebaik-baik pejalan kaki kami adalah Salamah." Rasulullah ﷺ memberiku bagian penunggang kuda dan bagian pejalan kaki sekaligus, kemudian memboncengku di belakangnya di atas al-''Adhba'', kembali ke Madinah. Ketika antara kami dan Madinah tinggal kira-kira sepagi, di antara orang-orang ada seorang laki-laki Anshar yang tidak pernah terkalahkan dalam lomba lari. Ia mulai berseru: "Adakah yang mau berlomba? Tidak adakah orang yang mau berlomba ke Madinah?" Ia mengulanginya beberapa kali, sedang aku dibonceng di belakang Rasulullah ﷺ. Aku berkata kepadanya: "Tidakkah engkau memuliakan orang yang mulia dan tidak segan kepada orang yang terhormat?" Ia berkata: "Tidak, kecuali Rasulullah ﷺ." Aku berkata: "Wahai Rasulullah, ayah dan ibuku menjadi tebusanmu, biarkan aku berlomba dengan orang itu." Beliau berkata: "Jika engkau mau." Aku berkata: "Aku datang kepadamu." Ia melompat dari tunggangannya, dan aku melipat kakiku dan melompat dari unta. Kemudian aku menahan diri selama satu atau dua tanjakan, yakni aku menyimpan tenagaku, kemudian aku berlari hingga menyusulnya dan menepuk di antara kedua bahunya dengan tanganku. Aku berkata: "Aku telah mendahuluimu, demi Allah!", atau perkataan yang serupa. Ia berkata: ia tertawa dan berkata: "Aku kira demikian", hingga kami tiba di Madinah.'
+  - kind: chain
+    folded: true
+    page: 153
+    quran_refs: []
+    text_ar: وهكذا رواه مسلم من طرق عن عكرمة بن عمار بنحوه وعنده نسبقته الى المدينة فلم نلبث إلا ثلاثا حتى خرجنا الى خيبر. ولأحمد هذا السياق. ذكر البخاري والبيهقي هذه الغزوة بعد الحديبيّة وقبل خيبر وهو أشبه مما ذكره ابن إسحاق والله أعلم فينبغي تأخيرها الى أوائل سنة سبع من الهجرة فان خيبر كانت في صفر منها وأما قصة المرأة التي نجت على ناقة النبي ﷺ ونذرت نحرها لنجاتها عليها فقد أوردها ابن إسحاق بروايته عن أبى الزبير عن الحسن البصري مرسلا. وقد جاء متصلا من وجوه أخر
+    text:
+      fr: 'Ainsi l''a rapporté Muslim, par des voies venant de ʿIkrima ibn ʿAmmār, de façon semblable, et l''on y trouve : je le dépassai jusqu''à Médine, et nous ne restâmes que trois jours avant de sortir vers Khaybar. Ce récit-ci est d''Aḥmad. Al-Bukhārī et al-Bayhaqī ont mentionné cette expédition après al-Ḥudaybiya et avant Khaybar, et c''est plus vraisemblable que ce qu''a mentionné Ibn Isḥāq, et Allah sait mieux. Il faut donc la reporter au début de l''an sept de l''émigration, car Khaybar eut lieu en ṣafar de cette année. Quant à l''histoire de la femme qui se sauva sur la chamelle du Prophète ﷺ et fit vœu de l''égorger pour s''être sauvée sur elle, Ibn Isḥāq l''a rapportée d''Abū az-Zubayr, d''al-Ḥasan al-Baṣrī, sans mention du Compagnon ; elle est venue avec une chaîne continue par d''autres voies.'
+      en: 'So Muslim reported it, by ways from ''Ikrima ibn ''Ammar, in like manner, and he has: I outran him to Medina, and we stayed only three days before we went out to Khaybar. This account is Ahmad''s. Al-Bukhari and al-Bayhaqi mentioned this expedition after al-Hudaybiya and before Khaybar, and that is more likely than what Ibn Ishaq mentioned, and Allah knows best. It should then be put off to the beginning of the year seven of the emigration, for Khaybar was in Safar of it. As for the story of the woman who escaped on the she-camel of the Prophet ﷺ and vowed to slaughter her for having escaped on her, Ibn Ishaq reported it from Abu az-Zubayr, from al-Hasan al-Basri, without mention of the Companion; it has come with a continuous chain by other ways.'
+      id: 'Demikian diriwayatkan Muslim dari beberapa jalan dari ''Ikrimah bin ''Ammar, yang serupa, dan padanya terdapat: aku mendahuluinya ke Madinah, dan kami tidak tinggal kecuali tiga hari hingga kami keluar ke Khaibar. Redaksi ini milik Ahmad. Al-Bukhari dan al-Baihaqi menyebutkan perang ini setelah al-Hudaibiyah dan sebelum Khaibar, dan itu lebih mendekati daripada yang disebutkan Ibnu Ishaq, dan Allah lebih mengetahui. Maka selayaknya ia diakhirkan ke awal tahun tujuh hijriah, karena Khaibar terjadi pada bulan Shafar tahun itu. Adapun kisah perempuan yang selamat di atas unta Nabi ﷺ dan bernazar menyembelihnya karena selamat di atasnya, Ibnu Ishaq membawakannya dengan riwayatnya dari Abu az-Zubair, dari al-Hasan al-Bashri, tanpa menyebut Sahabat; dan kisah itu datang dengan sanad bersambung dari jalan-jalan lain.'
+  - kind: hadith
+    folded: true
+    page: 154
+    quran_refs: []
+    text_ar: 'وقال الامام احمد حدّثنا عفان حدثنا حماد بن زيد حدثنا أيوب عن ابى قلابة عن ابى المهلب عن عمران بن حصين قال: كانت العضباء لرجل من بنى عقيل وكانت من سوابق الحاج فأخذت العضباء معه. قال فمر به رسول الله ﷺ وهو في وثاق ورسول الله ﷺ على حمار عليه قطيفة فقال يا محمد علام تأخذونى وتأخذون سابقة الحاج؟ فقال رسول الله ﷺ نأخذك بجريرة حلفائك ثقيف. قال أو كانت ثقيف قد أسروا رجلين من أصحاب النبي ﷺ. وقال فيما قال مسلم فقال رسول الله ﷺ لو قتلتها وأنت تملك أمرك أفلحت كل الفلاح قال ومضى رسول الله ﷺ فقال يا محمد انى جائع فأطعمني وانى ظمآن فاسقني فقال رسول الله ﷺ هذه حاجتك ثم فدى بالرجلين وحبس رسول الله ﷺ العضباء لرحله. قال ثم ان المشركين أغاروا على سرح المدينة فذهبوا به وكانت العضباء فيه وأسروا امرأة من المسلمين. قال وكانوا إذا نزلوا أراحوا ابله بأفنيتهم قال فقامت المرأة ذات ليلة بعد ما نوموا فجعلت كلما أتت على بعير رغا حتى أتت على العضباء فأتت على ناقة ذلول مجرسة فركبتها ثم وجهتها قبل المدينة قال ونذرت ان الله أنجاها عليها لتنحرنها فلما قدمت المدينة عرفت الناقة فقيل ناقة رسول الله ﷺ قال وأخبر رسول الله ﷺ بنذرها أو أتته فأخبرته فقال بئس ما جزيتيها أو بئس ما جزتها ان أنجاها الله عليها لتنحرنها. قال ثم قال رسول الله ﷺ لا وفاء لنذر في معصية الله ولا فيما لا يملك ابن آدم. ورواه مسلم عن أبى الربيع الزهراني عن حماد بن زيد'
+    text:
+      fr: 'L''imam Aḥmad dit, avec sa chaîne, de ʿImrān ibn Ḥuṣayn, qui dit : al-ʿAḍbāʾ était à un homme des Banū ʿUqayl, et elle était de celles qui devançaient les pèlerins. Al-ʿAḍbāʾ fut prise avec lui. Il dit : le Messager d''Allah ﷺ passa près de lui, alors qu''il était dans les liens ; le Messager d''Allah ﷺ était sur un âne couvert d''une étoffe de velours. Il dit : « Ô Muḥammad, pourquoi me prenez-vous et prenez-vous celle qui devance les pèlerins ? » Le Messager d''Allah ﷺ dit : « Nous te prenons pour le méfait de tes alliés, Thaqīf. » Il dit : Thaqīf avaient fait prisonniers deux hommes des compagnons du Prophète ﷺ. Et il dit, parmi ce qu''il dit : « musulman » [lire sans doute : « et je suis musulman »]. Le Messager d''Allah ﷺ dit : « Si tu l''avais dit [le texte porte « qataltahā », lire : qultahā] quand tu étais maître de toi, tu aurais réussi de toute réussite. » Il dit : le Messager d''Allah ﷺ s''éloigna, et il dit : « Ô Muḥammad, j''ai faim, donne-moi à manger ; j''ai soif, donne-moi à boire. » Le Messager d''Allah ﷺ dit : « Voilà ce dont tu as besoin. » Puis il fut échangé contre les deux hommes, et le Messager d''Allah ﷺ garda al-ʿAḍbāʾ pour sa monture.
+
+
+        Il dit : puis les polythéistes attaquèrent le troupeau de Médine et l''emmenèrent ; al-ʿAḍbāʾ y était, et ils firent prisonnière une femme des musulmans. Il dit : quand ils campaient, ils faisaient reposer les chameaux dans leurs cours. Il dit : la femme se leva une nuit, après qu''ils se furent endormis. Chaque fois qu''elle venait à un chameau, il blatérait, jusqu''à ce qu''elle vînt à al-ʿAḍbāʾ ; elle vint à une chamelle docile et dressée, la monta, puis la dirigea vers Médine. Il dit : et elle fit vœu, si Allah la sauvait sur elle, de l''égorger. Quand elle arriva à Médine, on reconnut la chamelle et l''on dit : « La chamelle du Messager d''Allah ﷺ ! » Il dit : on informa le Messager d''Allah ﷺ de son vœu, ou elle vint à lui et l''en informa. Il dit : « Mal tu l''as récompensée », ou : « mal elle l''a récompensée, si Allah l''a sauvée sur elle, de l''égorger ! » Il dit : puis le Messager d''Allah ﷺ dit : « On n''accomplit pas un vœu dans la désobéissance à Allah, ni dans ce que le fils d''Adam ne possède pas. » Muslim l''a rapporté, avec sa chaîne, de Ḥammād ibn Zayd.'
+      en: 'Imam Ahmad said, with his chain, from ''Imran ibn Husayn, who said: al-''Adba'' belonged to a man of the Banu ''Uqayl, and she was one of those that outran the pilgrims. Al-''Adba'' was taken with him. He said: the Messenger of Allah ﷺ passed by him while he was in bonds; the Messenger of Allah ﷺ was on a donkey with a velvet cloth on it. He said: "O Muhammad, for what do you take me and take the one that outruns the pilgrims?" The Messenger of Allah ﷺ said: "We take you for the offence of your allies, Thaqif." He said: Thaqif had taken captive two men of the companions of the Prophet ﷺ. And he said, among what he said: "Muslim" [probably read: "and I am a Muslim"]. The Messenger of Allah ﷺ said: "If you had said it [the text has "qataltaha", read: qultaha] when you were master of yourself, you would have succeeded with all success." He said: the Messenger of Allah ﷺ went on, and he said: "O Muhammad, I am hungry, so feed me; I am thirsty, so give me drink." The Messenger of Allah ﷺ said: "This is your need." Then he was exchanged for the two men, and the Messenger of Allah ﷺ kept al-''Adba'' for his riding.
+
+
+        He said: then the polytheists raided the herd of Medina and went off with it; al-''Adba'' was in it, and they took captive a woman of the Muslims. He said: when they camped, they would rest the camels in their courtyards. He said: the woman rose one night after they had fallen asleep. Each time she came to a camel, it bellowed, until she came to al-''Adba''; she came to a docile, trained she-camel, mounted her, then turned her toward Medina. He said: and she vowed that if Allah saved her on her, she would slaughter her. When she came to Medina, the she-camel was recognized, and it was said: "The she-camel of the Messenger of Allah ﷺ!" He said: the Messenger of Allah ﷺ was told of her vow, or she came to him and told him. He said: "Badly have you repaid her", or: "badly has she repaid her, if Allah saved her on her, to slaughter her!" He said: then the Messenger of Allah ﷺ said: "There is no fulfilling of a vow in disobedience to Allah, nor in what the son of Adam does not own." Muslim reported it, with his chain, from Hammad ibn Zayd.'
+      id: 'Imam Ahmad berkata, dengan sanadnya, dari ''Imran bin Hushain, yang berkata: al-''Adhba'' milik seorang laki-laki Bani ''Uqail, dan ia termasuk unta yang mendahului para jamaah haji. Al-''Adhba'' diambil bersamanya. Ia berkata: Rasulullah ﷺ melewatinya ketika ia dalam ikatan; Rasulullah ﷺ di atas seekor keledai yang beralaskan kain beludru. Ia berkata: "Wahai Muhammad, atas dasar apa kalian mengambilku dan mengambil unta yang mendahului para jamaah haji?" Rasulullah ﷺ berkata: "Kami mengambilmu karena kejahatan sekutumu, Tsaqif." Ia berkata: Tsaqif telah menawan dua orang sahabat Nabi ﷺ. Dan ia berkata, di antara yang ia katakan: "muslim" [barangkali baca: "dan aku seorang muslim"]. Rasulullah ﷺ berkata: "Seandainya engkau mengatakannya [teks memuat "qataltaha", baca: qultaha] ketika engkau menguasai urusanmu, tentu engkau beruntung sepenuhnya." Ia berkata: Rasulullah ﷺ berlalu, dan ia berkata: "Wahai Muhammad, aku lapar, berilah aku makan; dan aku haus, berilah aku minum." Rasulullah ﷺ berkata: "Inilah kebutuhanmu." Kemudian ia ditukar dengan kedua orang itu, dan Rasulullah ﷺ menahan al-''Adhba'' untuk tunggangannya.
+
+
+        Ia berkata: kemudian kaum musyrik menyerang ternak Madinah dan membawanya pergi; al-''Adhba'' ada di dalamnya, dan mereka menawan seorang perempuan muslimah. Ia berkata: apabila mereka singgah, mereka mengistirahatkan unta-unta di halaman mereka. Ia berkata: suatu malam perempuan itu bangkit setelah mereka tertidur. Setiap kali ia mendatangi seekor unta, unta itu melenguh, hingga ia mendatangi al-''Adhba''; ia mendatangi unta betina yang jinak dan terlatih, menaikinya, kemudian mengarahkannya ke Madinah. Ia berkata: dan ia bernazar, jika Allah menyelamatkannya di atasnya, ia akan menyembelihnya. Ketika ia tiba di Madinah, unta itu dikenali, dan dikatakan: "Unta Rasulullah ﷺ!" Ia berkata: Rasulullah ﷺ diberi tahu tentang nazarnya, atau ia mendatanginya dan memberitahunya. Beliau berkata: "Buruk sekali engkau membalasnya", atau: "buruk sekali ia membalasnya, jika Allah menyelamatkannya di atasnya, lalu ia menyembelihnya!" Ia berkata: kemudian Rasulullah ﷺ berkata: "Tidak ada pemenuhan nazar dalam kemaksiatan kepada Allah, dan tidak pula pada apa yang tidak dimiliki anak Adam." Muslim meriwayatkannya, dengan sanadnya, dari Hammad bin Zaid.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا قال النبي ﷺ لسلمة لما أراد ملاحقة العطاش؟
+      fr: Que dit le Prophète ﷺ à Salama, qui voulait poursuivre les assoiffés ?
+      en: What did the Prophet ﷺ say to Salama, who wanted to pursue the thirsty men?
+      id: Apa kata Nabi ﷺ kepada Salamah yang ingin mengejar orang-orang yang kehausan?
+    options:
+      ar:
+      - ملكت فأسجح
+      - اقتلهم جميعا
+      - خذ منهم فدية
+      - لا تعد إلى الغابة
+      fr:
+      - « Tu as eu le dessus, sois clément »
+      - « Tue-les tous »
+      - « Prends d'eux une rançon »
+      - « Ne retourne pas à al-Ghāba »
+      en:
+      - '"You have had the upper hand, so be lenient"'
+      - '"Kill them all"'
+      - '"Take a ransom from them"'
+      - '"Do not return to al-Ghaba"'
+      id:
+      - '"Engkau telah menguasai, maka berlembutlah"'
+      - '"Bunuhlah mereka semua"'
+      - '"Ambillah tebusan dari mereka"'
+      - '"Jangan kembali ke al-Ghabah"'
+  - block: 2
+    question:
+      ar: ماذا قال الاخرم لسلمة لما أمسك فرسه؟
+      fr: Que répondit al-Akhram à Salama, qui tenait son cheval ?
+      en: What did al-Akhram answer Salama, who was holding his horse?
+      id: Apa jawaban al-Akhram kepada Salamah yang memegang kudanya?
+    options:
+      ar:
+      - لا تحل بيني وبين الشهادة
+      - أعطني قوسك
+      - ارجع إلى المدينة
+      - سأنتظر الليل
+      fr:
+      - Ne te mets pas entre moi et le martyre
+      - Donne-moi ton arc
+      - Retourne à Médine
+      - J'attendrai la nuit
+      en:
+      - Do not come between me and martyrdom
+      - Give me your bow
+      - Go back to Medina
+      - I will wait for the night
+      id:
+      - Jangan menghalangi antara aku dan kesyahidan
+      - Berikan busurmu kepadaku
+      - Kembalilah ke Madinah
+      - Aku akan menunggu malam
+  - block: 2
+    question:
+      ar: من خير رجالة النبي ﷺ في ذلك اليوم؟
+      fr: Qui fut nommé, ce jour-là, le meilleur des hommes à pied ?
+      en: Who was named that day the best of the footmen?
+      id: Siapa yang disebut sebaik-baik pejalan kaki pada hari itu?
+    options:
+      ar:
+      - سلمة
+      - أبو قتادة
+      - بلال
+      - رباح
+      fr:
+      - Salama
+      - Abū Qatāda
+      - Bilāl
+      - Rabāḥ
+      en:
+      - Salama
+      - Abu Qatada
+      - Bilal
+      - Rabah
+      id:
+      - Salamah
+      - Abu Qatadah
+      - Bilal
+      - Rabah
+- id: an6.04
+  title:
+    ar: أشعار ذي قرد
+    fr: Les vers de Dhū Qarad
+    en: The verses of Dhu Qarad
+    id: Syair Dzu Qarad
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 154
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق وكان مما قيل من الاشعار في غزوة ذي قرد قول حسان بن ثابت رضي الله عنه:'
+    text:
+      fr: 'Ibn Isḥāq dit : parmi les poèmes dits au sujet de l''expédition de Dhū Qarad, il y a la parole de Ḥassān ibn Thābit, qu''Allah l''agrée :'
+      en: 'Ibn Ishaq said: among the poems said about the expedition of Dhu Qarad is the word of Hassan ibn Thabit, may Allah be pleased with him:'
+      id: 'Ibnu Ishaq berkata: di antara syair yang diucapkan tentang perang Dzu Qarad adalah perkataan Hassan bin Tsabit, semoga Allah meridainya:'
+  - kind: more
+    folded: true
+    page: 154
+    quran_refs: []
+    text_ar: لولا الّذي لاقت ومس نسورها / بجنوب ساية أمس في التقواد للقينكم يحملن كل مدجج / حامي الحقيقة ماجد الأجداد ولسر أولاد اللقيطة اننا / سلم غداة فوارس المقداد كنا ثمانية وكانوا جحفلا / لجبا فشكوا بالرماح بداد كنا من القوم الذين يلونهم / ويقدمون عنان كل جواد كلا ورب الراقصات الى منى / يقطعن عرض مخارم الأطواد حتى نبيل الخيل في عرصاتكم / ونئوب بالملكات والأولاد رهوا بكل مقلص وطمرّة / في كل معترك عطفن وواد أفنى دوابرها ولاح متونها / يوم تقاد به ويوم طراد فكذاك ان جيادنا ملبونة / والحرب مشعلة بريح غواد وسيوفنا بيض الحدائد تجتلى / جنن الحديد وهامة المرتاد أخذ الإله عليهم لحرامه / ولعزة الرحمن بالأسداد كانوا بدار ناعمين فبدلوا / أيام ذي قرد وجوه عناد
+    text: {}
+  - kind: text
+    folded: false
+    page: 155
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق فغضب سعد بن زيد أمير سرية الفوارس المتقدمين امام رسول الله ﷺ على حسان وحلف لا يكلمه أبدا وقال انطلق الى خيلى وفوارسى فجعلها للمقداد. فاعتذر اليه حسان بأنه وافق الروي اسم المقداد، ثم قال أبياتا يمدح بها سعد بن زيد: إذا أردتم الاشدّ الجلدا / أو ذا غناء فعليكم سعدا سعد بن زيد لا يهدّ هدّا قال فلم تقع منه بموقع.'
+    text:
+      fr: 'Ibn Isḥāq dit : Saʿd ibn Zayd, le chef de la troupe des cavaliers partis en avant devant le Messager d''Allah ﷺ, se mit en colère contre Ḥassān et jura de ne plus jamais lui parler. Il dit : « Il est allé à mes chevaux et à mes cavaliers et les a attribués à al-Miqdād ! » Ḥassān s''excusa auprès de lui, disant que c''était la rime qui s''accordait au nom d''al-Miqdād. Puis il dit des vers à la louange de Saʿd ibn Zayd :
+
+
+        Si vous voulez le plus fort, l''endurant, / ou celui qui suffit à la tâche, prenez Saʿd,
+
+
+        Saʿd ibn Zayd, que rien n''abat.
+
+
+        Il dit : cela ne lui fit aucun effet.'
+      en: 'Ibn Ishaq said: Sa''d ibn Zayd, the commander of the troop of horsemen who went ahead before the Messenger of Allah ﷺ, was angry with Hassan and swore never to speak to him. He said: "He went to my horses and my horsemen and gave them to al-Miqdad!" Hassan excused himself to him, saying that the rhyme agreed with the name of al-Miqdad. Then he said verses praising Sa''d ibn Zayd:
+
+
+        If you want the strongest, the enduring, / or one equal to the task, take Sa''d,
+
+
+        Sa''d ibn Zayd, whom nothing brings down.
+
+
+        He said: that had no effect on him.'
+      id: 'Ibnu Ishaq berkata: Sa''d bin Zaid, pemimpin pasukan berkuda yang maju di depan Rasulullah ﷺ, marah kepada Hassan dan bersumpah tidak akan berbicara kepadanya selamanya. Ia berkata: "Ia mendatangi kuda-kudaku dan para penunggang kudaku lalu menjadikannya milik al-Miqdad!" Hassan meminta maaf kepadanya bahwa rimanya cocok dengan nama al-Miqdad. Kemudian ia mengucapkan bait-bait yang memuji Sa''d bin Zaid:
+
+
+        Jika kalian menginginkan yang paling kuat, yang tabah, / atau yang mencukupi tugas, maka ambillah Sa''d,
+
+
+        Sa''d bin Zaid, yang tidak dapat dirobohkan.
+
+
+        Ia berkata: itu tidak berpengaruh padanya.'
+  - kind: text
+    folded: false
+    page: 155
+    quran_refs: []
+    text_ar: 'وقال حسان بن ثابت في يوم ذي قرد: أظنّ عيينة إذ زارها / بأن سوف يهدم فيها قصورا فأكذبت ما كنت صدقته / وقلتم سنغنم أمرا كبيرا فعفت المدينة إذ زرتها / وآنست للأسد فيها زئيرا وولوا سراعا كشد النعام / ولم يكشفوا عن ملط حصيرا أمير علينا رسول المليك / أحبب بذاك إلينا أميرا رسول يصدق ما جاءه / ويتلو كتابا مضيئا منيرا وقال كعب بن مالك في يوم ذي قرد يمدح الفرسان يومئذ من المسلمين: أيحسب أولاد اللقيطة اننا / على الخيل لسنا مثلهم في الفوارس وانا أناس لا نرى القتل سبة / ولا ننثنى عند الرماح المداعس وانا لنقرى الضيف من قمع الذرى / ونضرب رأس الأبلج المتشاوس نرد كماة المعلمين إذا انتحوا / بضرب يسلى نخوة المتقاعس بكل فتى حامي الحقيقة ماجد / كريم كسرحان العضاة مخالس يذودون عن أحسابهم وبلادهم / ببيض تقدّ الهام تحت القوانس فسائل بنى بدر إذا ما لقيتهم / بما فعل الاخوان يوم التمارس إذا ما خرجتم فاصدقوا من لقيتم / ولا تكتموا أخباركم في المجالس وقولوا زللنا عن مخالب خادر / به وحر في الصدر ما لم يمارس'
+    text:
+      fr: 'Et Ḥassān ibn Thābit dit au sujet du jour de Dhū Qarad :
+
+
+        ʿUyayna pensait-il, quand il la visita, / qu''il y démolirait des châteaux ?
+
+
+        Tu fus démenti dans ce que tu tenais pour vrai, / et vous disiez : nous ferons un grand butin.
+
+
+        Tu pris Médine en dégoût quand tu la visitas, / et tu y entendis le rugissement des lions.
+
+
+        Ils tournèrent le dos, rapides comme courent les autruches, / et n''écartèrent pas une natte d''un enclos.
+
+
+        Notre chef est le Messager du Roi ; / qu''il nous est cher, ce chef !
+
+
+        Un Messager qui tient pour vrai ce qui lui est venu / et récite un Livre éclairant, lumineux.
+
+
+        Et Kaʿb ibn Mālik dit, le jour de Dhū Qarad, à la louange des cavaliers des musulmans ce jour-là :
+
+
+        Les fils de l''enfant trouvée pensent-ils que nous, / à cheval, ne sommes pas comme eux parmi les cavaliers ?
+
+
+        Nous sommes des gens qui ne voient pas de honte à être tués / et ne plient pas devant les lances qui transpercent.
+
+
+        Nous offrons à l''hôte le haut des bosses, / et nous frappons la tête du fier au regard hautain.
+
+
+        Nous repoussons les braves portant des marques, quand ils s''avancent, / par des coups qui font oublier son orgueil au récalcitrant,
+
+
+        avec tout jeune homme qui défend ce qu''il doit, glorieux, / noble, comme le loup des épineux, ravisseur.
+
+
+        Ils défendent leur honneur et leur pays / avec des lames blanches qui fendent les têtes sous les casques.
+
+
+        Interroge les Banū Badr, quand tu les rencontres, / sur ce qu''ont fait les frères le jour de la mêlée.
+
+
+        Quand vous sortez, dites vrai à qui vous rencontrez, / et ne cachez pas vos nouvelles dans les assemblées.
+
+
+        Dites : nous avons échappé aux griffes d''un lion dans son fourré, / qui a de la rage dans la poitrine tant qu''il n''a pas combattu.'
+      en: 'And Hassan ibn Thabit said about the day of Dhu Qarad:
+
+
+        Did ''Uyayna think, when he visited it, / that he would demolish castles in it?
+
+
+        You were belied in what you held to be true, / and you all said: we will gain a great spoil.
+
+
+        You loathed Medina when you visited it, / and heard in it the roaring of the lions.
+
+
+        They turned back swiftly, as ostriches run, / and did not draw aside a mat from an enclosure.
+
+
+        Our commander is the Messenger of the King; / how dear to us he is as a commander!
+
+
+        A Messenger who holds true what has come to him / and recites a Book illuminating, luminous.
+
+
+        And Ka''b ibn Malik said on the day of Dhu Qarad, praising the horsemen of the Muslims that day:
+
+
+        Do the sons of the foundling woman think that we, / on horses, are not like them among the horsemen?
+
+
+        We are people who see no shame in being killed / and do not bend before the piercing lances.
+
+
+        We give the guest the top of the humps, / and strike the head of the proud one with the haughty look.
+
+
+        We drive back the brave who bear marks, when they come forward, / with blows that make the stubborn one forget his pride,
+
+
+        with every young man who defends what he must, glorious, / noble, like the wolf of the thorn trees, a snatcher.
+
+
+        They defend their honour and their land / with white blades that cleave the heads beneath the helmets.
+
+
+        Ask the Banu Badr, when you meet them, / of what the brothers did on the day of the clash.
+
+
+        When you go out, tell the truth to those you meet, / and do not hide your news in the gatherings.
+
+
+        Say: we slipped from the claws of a lion in his lair, / with rage in his breast so long as he has not fought.'
+      id: 'Dan Hassan bin Tsabit berkata tentang hari Dzu Qarad:
+
+
+        Apakah ''Uyainah mengira, ketika mengunjunginya, / bahwa ia akan merobohkan istana-istana di sana?
+
+
+        Engkau didustakan dalam apa yang engkau anggap benar, / dan kalian berkata: kami akan memperoleh rampasan besar.
+
+
+        Engkau membenci Madinah ketika mengunjunginya, / dan mendengar di sana auman singa-singa.
+
+
+        Mereka berpaling dengan cepat seperti larinya burung unta, / dan tidak menyingkap sehelai tikar pun dari sebuah kandang.
+
+
+        Pemimpin kami adalah Rasul Sang Raja; / alangkah kami mencintai pemimpin itu!
+
+
+        Seorang Rasul yang membenarkan apa yang datang kepadanya / dan membaca Kitab yang menerangi, bercahaya.
+
+
+        Dan Ka''b bin Malik berkata pada hari Dzu Qarad, memuji para penunggang kuda kaum muslimin pada hari itu:
+
+
+        Apakah anak-anak perempuan pungut itu mengira bahwa kami, / di atas kuda, tidak seperti mereka di antara para penunggang?
+
+
+        Kami adalah orang-orang yang tidak memandang terbunuh sebagai aib / dan tidak membungkuk di hadapan tombak yang menembus.
+
+
+        Kami menjamu tamu dengan puncak punuk, / dan kami memukul kepala orang angkuh yang memandang congkak.
+
+
+        Kami menghalau para pemberani yang bertanda, ketika mereka maju, / dengan pukulan yang membuat si pembangkang lupa kesombongannya,
+
+
+        dengan setiap pemuda yang membela apa yang wajib dibelanya, mulia, / terhormat, seperti serigala pohon berduri, si penyambar.
+
+
+        Mereka membela kehormatan dan negeri mereka / dengan pedang putih yang membelah kepala di bawah ketopong.
+
+
+        Tanyalah Bani Badr apabila engkau menjumpai mereka, / tentang apa yang diperbuat saudara-saudara itu pada hari pertempuran.
+
+
+        Apabila kalian keluar, berkatalah benar kepada orang yang kalian jumpai, / dan jangan sembunyikan berita kalian di majelis-majelis.
+
+
+        Katakanlah: kami terlepas dari cakar singa di sarangnya, / yang di dadanya ada amarah selama ia belum bertempur.'
+  quiz:
+  - block: 2
+    question:
+      ar: لماذا غضب سعد بن زيد على حسان؟
+      fr: Pourquoi Saʿd ibn Zayd se fâcha-t-il contre Ḥassān ?
+      en: Why was Sa'd ibn Zayd angry with Hassan?
+      id: Mengapa Sa'd bin Zaid marah kepada Hassan?
+    options:
+      ar:
+      - لأنه نسب الفوارس للمقداد
+      - لأنه لم يخرج معه
+      - لأنه أخذ فرسه
+      - لأنه نسي اسم فرسه
+      fr:
+      - Il avait attribué ses cavaliers à al-Miqdād
+      - Il n'était pas sorti avec lui
+      - Il avait pris son cheval
+      - Il avait oublié le nom de son cheval
+      en:
+      - He had given his horsemen to al-Miqdad
+      - He had not gone out with him
+      - He had taken his horse
+      - He had forgotten the name of his horse
+      id:
+      - Karena menisbatkan para penunggang kudanya kepada al-Miqdad
+      - Karena tidak keluar bersamanya
+      - Karena mengambil kudanya
+      - Karena lupa nama kudanya
+  - block: 2
+    question:
+      ar: بم اعتذر حسان؟
+      fr: Quelle excuse donna Ḥassān ?
+      en: What excuse did Hassan give?
+      id: Apa alasan Hassan?
+    options:
+      ar:
+      - بأن الروي وافق اسم المقداد
+      - بأنه كان مريضا
+      - بأنه لم يكن يعرفه
+      - بأن غيره قال الشعر
+      fr:
+      - La rime s'accordait au nom d'al-Miqdād
+      - Il était malade
+      - Il ne le connaissait pas
+      - Un autre avait dit les vers
+      en:
+      - The rhyme agreed with the name of al-Miqdad
+      - He was ill
+      - He did not know him
+      - Another had said the verses
+      id:
+      - Rimanya cocok dengan nama al-Miqdad
+      - Ia sakit
+      - Ia tidak mengenalnya
+      - Orang lain yang mengucapkan syair itu
+  - block: 3
+    question:
+      ar: من أمير المسلمين في شعر حسان يوم ذي قرد؟
+      fr: Dans les vers de Ḥassān, qui est « notre chef » ?
+      en: In Hassan's verses, who is "our commander"?
+      id: Dalam syair Hassan, siapa "pemimpin kami"?
+    options:
+      ar:
+      - رسول الله ﷺ
+      - المقداد
+      - عيينة
+      - كعب بن مالك
+      fr:
+      - Le Messager d'Allah ﷺ
+      - Al-Miqdād
+      - ʿUyayna
+      - Kaʿb ibn Mālik
+      en:
+      - The Messenger of Allah ﷺ
+      - Al-Miqdad
+      - '''Uyayna'
+      - Ka'b ibn Malik
+      id:
+      - Rasulullah ﷺ
+      - Al-Miqdad
+      - '''Uyainah'
+      - Ka'b bin Malik
