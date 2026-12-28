@@ -1120,6 +1120,7 @@ vous avez lu. Chapitres disponibles :
 127. **Ses affranchis** (9 épisodes) : Usāma et Zayd, Abū Rāfiʿ, Thawbān, Safīna et le lion, Salmān, Shuqrān, Abū Bakra, Abū Muwayhiba.
 128. **Ses servantes** (4 épisodes) : Umm Ayman « ma mère après ma mère », Khulaysa, Razīna, Salmā, Shīrīn, Maymūna, Umm ʿAyyāsh.
 129. **Ses serviteurs parmi les Compagnons** (6 épisodes) : Anas ibn Mālik, Bilāl, Dhū Mikhmar, Rabīʿa ibn Kaʿb, Ibn Masʿūd, ʿUqba, Qays, al-Mughīra, al-Miqdād et le lait béni.
+130. **Ses scribes et ses hommes de confiance** (10 épisodes) : Ubayy ibn Kaʿb, Khālid ibn al-Walīd, az-Zubayr, Zayd ibn Thābit, ʿĀmir ibn Fuhayra, les quatre califes, Muʿāwiya, l'anneau, le nombre des Compagnons.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
