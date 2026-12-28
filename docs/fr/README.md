@@ -1074,6 +1074,7 @@ vous avez lu. Chapitres disponibles :
 81. **L'entrée à La Mecque** (6 épisodes) : la tête baissée, le père d'Abū Bakr, l'étendard de Saʿd, al-Khandama, les graciés, Umm Hāniʾ.
 82. **La Kaaba et le pardon** (8 épisodes) : « Allez, vous êtes libres », les idoles, l'appel de Bilāl, la cité sacrée, les Anṣār, Faḍāla et Ṣafwān, Ibn az-Zibaʿrā.
 83. **Khālid et les Banū Jadhīma** (6 épisodes) : le poème de Ḥassān, l'idole de ʿAbbās ibn Mirdās, le désaveu du Prophète ﷺ, Ibn ʿUmar et son captif, Ḥubaysh, al-ʿUzzā.
+84. **Le séjour à La Mecque et le serment** (6 épisodes) : la durée du séjour, les jugements, le serment et Hind, plus d'émigration après la Conquête, la sourate du secours, le petit imam.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

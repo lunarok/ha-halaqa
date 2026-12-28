@@ -1062,6 +1062,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 81. **Masuk ke Makkah** (6 episode): kepala yang tertunduk, ayah Abu Bakar, panji Sa'd, al-Khandamah, mereka yang diberi ampun, Ummu Hani'.
 82. **Ka'bah dan pengampunan** (8 episode): "Pergilah, kalian bebas", berhala-berhala, azan Bilal, kota yang suci, kaum Anshar, Fadhalah dan Shafwan, Ibnu az-Ziba'ra.
 83. **Khalid dan Bani Jadzimah** (6 episode): syair Hassan, berhala 'Abbas bin Mirdas, Nabi ﷺ berlepas diri, Ibnu 'Umar dan tawanannya, Hubaisy, al-'Uzza.
+84. **Tinggal di Makkah dan baiat** (6 episode): lamanya tinggal, putusan-putusan, baiat dan Hindun, tidak ada hijrah setelah Penaklukan, surah pertolongan, imam cilik.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
