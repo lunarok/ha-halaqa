@@ -1063,6 +1063,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 82. **Ka'bah dan pengampunan** (8 episode): "Pergilah, kalian bebas", berhala-berhala, azan Bilal, kota yang suci, kaum Anshar, Fadhalah dan Shafwan, Ibnu az-Ziba'ra.
 83. **Khalid dan Bani Jadzimah** (6 episode): syair Hassan, berhala 'Abbas bin Mirdas, Nabi ﷺ berlepas diri, Ibnu 'Umar dan tawanannya, Hubaisy, al-'Uzza.
 84. **Tinggal di Makkah dan baiat** (6 episode): lamanya tinggal, putusan-putusan, baiat dan Hindun, tidak ada hijrah setelah Penaklukan, surah pertolongan, imam cilik.
+85. **Perjalanan ke Hunain** (5 episode): Hawazin berkumpul, pendapat Duraid yang tua, baju-baju besi Shafwan, pohon tempat menggantung senjata, penjaga malam.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

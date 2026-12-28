@@ -1,0 +1,733 @@
+format: halaqa-sira/1
+chapter:
+  id: hunayn
+  order: 85
+  title:
+    ar: المسير إلى حنين
+    fr: En marche vers Ḥunayn
+    en: The march to Hunayn
+    id: Perjalanan ke Hunain
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 4, p. 322-326, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: hunayn.01
+  title:
+    ar: هوازن تجتمع
+    fr: Hawāzin se rassemble
+    en: Hawazin gathers
+    id: Hawazin berkumpul
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 322
+    quran_refs:
+    - 9:25-27
+    text_ar: 'بسم الله الرحمن الرحيم، §غزوة هوازن يوم حنين§ قال الله تعالى ﴿لَقَدْ نَصَرَكُمُ اللهُ فِي مَواطِنَ كَثِيرَةٍ وَيَوْمَ حُنَيْنٍ إِذْ أَعْجَبَتْكُمْ كَثْرَتُكُمْ فَلَمْ تُغْنِ عَنْكُمْ شَيْئاً وَضاقَتْ عَلَيْكُمُ الْأَرْضُ بِما رَحُبَتْ ثُمَّ وَلَّيْتُمْ مُدْبِرِينَ * ثُمَّ أَنْزَلَ اللهُ سَكِينَتَهُ عَلى رَسُولِهِ وَعَلَى الْمُؤْمِنِينَ وَأَنْزَلَ جُنُوداً لَمْ تَرَوْها وَعَذَّبَ الَّذِينَ كَفَرُوا وَذلِكَ جَزاءُ الْكافِرِينَ * ثُمَّ يَتُوبُ اللهُ مِنْ بَعْدِ ذلِكَ عَلى مَنْ يَشاءُ وَاللهُ غَفُورٌ رَحِيمٌ﴾. وقد ذكر محمد بن إسحاق بن يسار في كتابه أن خروج رسول الله ﷺ الى هوازن بعد الفتح في خامس شوال سنة ثمان، وزعم أن الفتح كان لعشر بقين من شهر رمضان قبل خروجه اليهم خمس عشرة ليلة وهكذا روى عن ابن مسعود وبه قال عروة بن الزبير واختاره احمد وابن جرير في تاريخه. وقال الواقدي: خرج رسول الله ﷺ الى هوازن لست خلون من شوال فانتهى الى حنين في عاشره. وقال أبو بكر الصديق لن نغلب اليوم من قلة!! فانهزموا فكان أول من انهزم بنو سليم ثم أهل مكة ثم بقية الناس.'
+    text:
+      fr: 'Au nom d''Allah, le Tout Miséricordieux, le Très Miséricordieux.
+
+
+        §L''expédition de Hawāzin, le jour de Ḥunayn§
+
+
+        Allah le Très-Haut a dit : {Allah vous a certes secourus en de nombreux lieux, et le jour de Ḥunayn, quand votre grand nombre vous plaisait : il ne vous a servi à rien, la terre, si vaste qu''elle fût, vous est devenue étroite, puis vous avez tourné le dos en fuyant. Puis Allah a fait descendre Sa sérénité sur Son Messager et sur les croyants, Il a fait descendre des armées que vous n''avez pas vues, et Il a châtié ceux qui ont mécru : telle est la rétribution des mécréants. Puis, après cela, Allah accueille le repentir de qui Il veut. Allah est Pardonneur, Miséricordieux} Muḥammad ibn Isḥāq ibn Yasār a mentionné dans son livre que le Messager d''Allah ﷺ sortit vers Hawāzin, après la Conquête, le cinq de shawwāl de l''an huit. Il a affirmé que la Conquête eut lieu dix nuits avant la fin du mois de ramadan, quinze nuits avant sa sortie vers eux. Cela est rapporté aussi d''Ibn Masʿūd, et c''est ce que dit ʿUrwa ibn az-Zubayr ; Aḥmad l''a choisi, ainsi qu''Ibn Jarīr dans son Histoire. Al-Wāqidī dit : le Messager d''Allah ﷺ sortit vers Hawāzin six nuits après le début de shawwāl et arriva à Ḥunayn le dix. Abū Bakr aṣ-Ṣiddīq dit : « Nous ne serons pas vaincus aujourd''hui pour cause de petit nombre ! » Et ils furent mis en déroute. Les premiers à fuir furent les Banū Sulaym, puis les gens de La Mecque, puis le reste des gens.'
+      en: 'In the name of Allah, the All-Merciful, the Most Merciful.
+
+
+        §The expedition of Hawazin, the day of Hunayn§
+
+
+        Allah Most High said: {Allah has indeed helped you in many places, and on the day of Hunayn, when your great number pleased you: it was of no use to you, the earth, wide as it was, became narrow for you, then you turned your backs in flight. Then Allah sent down His serenity upon His Messenger and upon the believers, He sent down armies that you did not see, and He punished those who disbelieved: such is the recompense of the disbelievers. Then, after that, Allah accepts the repentance of whom He wills. Allah is Forgiving, Merciful} Muhammad ibn Ishaq ibn Yasar mentioned in his book that the Messenger of Allah ﷺ went out toward Hawazin after the Conquest, on the fifth of Shawwal of the year eight. He claimed that the Conquest was ten nights before the end of the month of Ramadan, fifteen nights before his going out toward them. This is also reported from Ibn Mas''ud, and it is what ''Urwa ibn az-Zubayr said; Ahmad chose it, as did Ibn Jarir in his History. Al-Waqidi said: the Messenger of Allah ﷺ went out toward Hawazin six nights into Shawwal and reached Hunayn on the tenth. Abu Bakr as-Siddiq said: "We will not be defeated today for being few!" And they were routed. The first to flee were the Banu Sulaym, then the people of Mecca, then the rest of the people.'
+      id: 'Dengan nama Allah, Yang Maha Pengasih, Maha Penyayang.
+
+
+        §Ekspedisi Hawazin, hari Hunain§
+
+
+        Allah Ta''ala berfirman: {Sungguh Allah telah menolong kalian di banyak tempat, dan pada hari Hunain ketika jumlah kalian yang banyak menyenangkan kalian: jumlah itu tidak berguna sedikit pun bagi kalian, dan bumi yang luas menjadi sempit bagi kalian, kemudian kalian berbalik melarikan diri. Kemudian Allah menurunkan ketenangan-Nya kepada Rasul-Nya dan kepada orang-orang beriman, Dia menurunkan bala tentara yang tidak kalian lihat, dan Dia mengazab orang-orang kafir: itulah balasan orang-orang kafir. Kemudian, setelah itu, Allah menerima tobat siapa yang Dia kehendaki. Allah Maha Pengampun, Maha Penyayang} Muhammad bin Ishaq bin Yasar menyebutkan dalam kitabnya bahwa Rasulullah ﷺ berangkat menuju Hawazin setelah Penaklukan, pada tanggal lima Syawal tahun delapan. Ia menyatakan bahwa Penaklukan terjadi sepuluh malam sebelum akhir bulan Ramadhan, lima belas malam sebelum keberangkatannya kepada mereka. Demikian pula diriwayatkan dari Ibnu Mas''ud, dan itulah pendapat ''Urwah bin az-Zubair; Ahmad memilihnya, juga Ibnu Jarir dalam Tarikhnya. Al-Waqidi berkata: Rasulullah ﷺ berangkat menuju Hawazin enam malam setelah awal Syawal dan sampai di Hunain pada tanggal sepuluh. Abu Bakar ash-Shiddiq berkata: "Hari ini kita tidak akan dikalahkan karena jumlah yang sedikit!" Lalu mereka terpukul mundur. Yang pertama lari adalah Bani Sulaim, kemudian penduduk Makkah, kemudian orang-orang selebihnya.'
+  - kind: text
+    folded: false
+    page: 322
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: ولما سمعت هوازن برسول الله ﷺ وما فتح الله عليه من مكة جمعها ملكها مالك بن عوف النصري فاجتمع اليه مع هوازن ثقيف كلها واجتمعت نصر وجشم كلها وسعد بن بكر وناس من بنى هلال وهم قليل ولم يشهدها من قيس عيلان الا هؤلاء، وغاب عنها ولم يحضرها من هوازن كعب وكلاب ولم يشهدها منهم أحد له اسم وفي بنى جشم دريد بن الصمة شيخ كبير ليس فيه شيء الا التيمن برأيه ومعرفته بالحرب وكان شيخا مجربا، وفي ثقيف سيدان لهم، وفي الاحلاف قارب ابن الأسود بن مسعود بن معتب، وفي بنى مالك ذو الخمار سبيع بن الحارث واخوه احمر بن الحارث وجماع أمر الناس الى مالك بن عوف النصري، فلما أجمع السير إلى رسول الله ﷺ أحضر مع الناس أموالهم ونساءهم وأبناءهم،'
+    text:
+      fr: 'Ibn Isḥāq dit : quand Hawāzin entendit parler du Messager d''Allah ﷺ et de la conquête de La Mecque qu''Allah lui avait accordée, son roi, Mālik ibn ʿAwf an-Naṣrī, la rassembla. Se réunirent à lui, avec Hawāzin, Thaqīf tout entière, Naṣr et Jusham tout entières, Saʿd ibn Bakr et des gens des Banū Hilāl, qui étaient peu nombreux. De Qays ʿAylān, seuls ceux-là y furent présents. S''en absentèrent, de Hawāzin, Kaʿb et Kilāb : aucun d''eux qui eût un nom n''y fut présent. Il y avait, chez les Banū Jusham, Durayd ibn aṣ-Ṣimma, un vieillard très âgé, en qui il n''y avait plus rien que le bon augure de son avis et sa connaissance de la guerre ; c''était un vieil homme expérimenté. Thaqīf avait deux chefs : chez les Aḥlāf, Qārib ibn al-Aswad ibn Masʿūd ibn Muʿattib, et chez les Banū Mālik, Dhū al-Khimār Subayʿ ibn al-Ḥārith et son frère Aḥmar ibn al-Ḥārith. L''ensemble de l''affaire revenait à Mālik ibn ʿAwf an-Naṣrī. Quand il eut résolu de marcher vers le Messager d''Allah ﷺ, il fit venir avec les gens leurs biens, leurs femmes et leurs fils.'
+      en: 'Ibn Ishaq said: when Hawazin heard about the Messenger of Allah ﷺ and the conquest of Mecca that Allah had granted him, its king, Malik ibn ''Awf an-Nasri, gathered it. With Hawazin there gathered to him all of Thaqif, all of Nasr and Jusham, Sa''d ibn Bakr and some people of the Banu Hilal, who were few. Of Qays ''Aylan only these were present. Absent from it, of Hawazin, were Ka''b and Kilab: none of them who had a name was present. Among the Banu Jusham was Durayd ibn as-Simma, a very old man in whom there was nothing left but the good omen of his opinion and his knowledge of war; he was an experienced old man. Thaqif had two chiefs: among the Ahlaf, Qarib ibn al-Aswad ibn Mas''ud ibn Mu''attib, and among the Banu Malik, Dhu al-Khimar Subay'' ibn al-Harith and his brother Ahmar ibn al-Harith. The whole of the affair belonged to Malik ibn ''Awf an-Nasri. When he had resolved to march toward the Messenger of Allah ﷺ, he brought with the people their wealth, their women and their sons.'
+      id: 'Ibnu Ishaq berkata: ketika Hawazin mendengar tentang Rasulullah ﷺ dan penaklukan Makkah yang Allah berikan kepadanya, rajanya, Malik bin ''Auf an-Nashri, mengumpulkannya. Bersama Hawazin berkumpul kepadanya seluruh Tsaqif, seluruh Nashr dan Jusyam, Sa''d bin Bakr dan orang-orang dari Bani Hilal yang jumlahnya sedikit. Dari Qais ''Ailan hanya mereka itulah yang hadir. Yang tidak hadir dari Hawazin adalah Ka''b dan Kilab: tidak seorang pun dari mereka yang punya nama menyaksikannya. Di Bani Jusyam ada Duraid bin ash-Shimmah, seorang yang sangat tua, yang tidak tersisa padanya selain berkah pendapatnya dan pengetahuannya tentang perang; ia seorang tua yang berpengalaman. Tsaqif punya dua pemimpin: di kalangan Ahlaf, Qarib bin al-Aswad bin Mas''ud bin Mu''attib, dan di Bani Malik, Dzul Khimar Subai'' bin al-Harits dan saudaranya, Ahmar bin al-Harits. Keseluruhan urusan orang-orang berada pada Malik bin ''Auf an-Nashri. Ketika ia bertekad berjalan menuju Rasulullah ﷺ, ia mendatangkan bersama orang-orang itu harta, istri-istri dan anak-anak mereka.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا قال أبو بكر يوم حنين؟
+      fr: Que dit Abū Bakr au sujet du nombre ?
+      en: What did Abu Bakr say about their number?
+      id: Apa kata Abu Bakar tentang jumlah mereka?
+    options:
+      ar:
+      - لن نغلب اليوم من قلة
+      - نحن اليوم قليل
+      - ارجعوا إلى مكة
+      - انتظروا المدد
+      fr:
+      - Nous ne serons pas vaincus aujourd'hui pour cause de petit nombre
+      - Nous sommes trop peu
+      - Retournez à La Mecque
+      - Attendez du renfort
+      en:
+      - We will not be defeated today for being few
+      - We are too few
+      - Go back to Mecca
+      - Wait for reinforcements
+      id:
+      - Hari ini kita tidak akan dikalahkan karena jumlah yang sedikit
+      - Kita terlalu sedikit
+      - Kembalilah ke Makkah
+      - Tunggulah bala bantuan
+  - block: 1
+    question:
+      ar: من جمع هوازن؟
+      fr: Qui rassembla Hawāzin ?
+      en: Who gathered Hawazin?
+      id: Siapa yang mengumpulkan Hawazin?
+    options:
+      ar:
+      - مالك بن عوف
+      - دريد بن الصمة
+      - أبو سفيان
+      - صفوان بن أمية
+      fr:
+      - Mālik ibn ʿAwf
+      - Durayd ibn aṣ-Ṣimma
+      - Abū Sufyān
+      - Ṣafwān ibn Umayya
+      en:
+      - Malik ibn 'Awf
+      - Durayd ibn as-Simma
+      - Abu Sufyan
+      - Safwan ibn Umayya
+      id:
+      - Malik bin 'Auf
+      - Duraid bin ash-Shimmah
+      - Abu Sufyan
+      - Shafwan bin Umayyah
+  - block: 1
+    question:
+      ar: من غاب من هوازن؟
+      fr: Quels clans de Hawāzin s'absentèrent ?
+      en: Which clans of Hawazin stayed away?
+      id: Kabilah Hawazin mana yang tidak hadir?
+    options:
+      ar:
+      - كعب وكلاب
+      - نصر وجشم
+      - ثقيف
+      - سعد بن بكر
+      fr:
+      - Kaʿb et Kilāb
+      - Naṣr et Jusham
+      - Thaqīf
+      - Saʿd ibn Bakr
+      en:
+      - Ka'b and Kilab
+      - Nasr and Jusham
+      - Thaqif
+      - Sa'd ibn Bakr
+      id:
+      - Ka'b dan Kilab
+      - Nashr dan Jusyam
+      - Tsaqif
+      - Sa'd bin Bakr
+- id: hunayn.02
+  title:
+    ar: رأي دريد بن الصمة
+    fr: L'avis du vieux Durayd
+    en: Old Durayd's advice
+    id: Pendapat Duraid yang tua
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 323
+    quran_refs: []
+    text_ar: فلما نزل بأوطاس اجتمع اليه الناس وفيهم دريد بن الصمة في شجار له يقاد به، فلما نزل قال بأي واد أنتم؟ قالوا بأوطاس قال نعم مجال الخيل لا حزن ضرس ولا سهل دهس، ما لي أسمع رغاء البعير، ونهاق الحمير، وبكاء الصغير، ويعار الشاء؟ قالوا ساق مالك بن عوف مع الناس أموالهم ونساءهم وأبناءهم، قال أين مالك؟ قالوا هذا مالك ودعي له، قال يا مالك إنك قد أصبحت رئيس قومك وإن هذا يوم كائن له ما بعده من الأيام، ما لي أسمع رغاء البعير ونهاق الحمير، وبكاء الصغير، ويعار الشاء؟ قال سقت مع الناس أبناءهم ونساءهم وأموالهم، قال ولم؟ قال أردت أن أجعل خلف كل رجل أهله وماله ليقاتل عنهم، قال فانقض به، ثم قال راعى ضأن والله، هل يرد المنهزم شيء؟ إنها إن كانت لك لم ينفعك إلا رجل بسيفه ورمحه، وإن كانت عليك فضحت في أهلك ومالك، ثم قال ما فعلت كعب وكلاب؟ قال لم يشهدها منهم أحد، قال غاب الحد والجد لو كان يوم علاء ورفعة لم تغب عنه كعب وكلاب، ولوددت أنكم فعلتم ما فعلت كعب وكلاب، فمن شهدها منكم؟ قالوا عمرو بن عامر وعوف بن عامر قال ذانك الجذعان من عامر لا ينفعان ولا يضران
+    text:
+      fr: 'Quand il fit halte à Awṭās, les gens se réunirent à lui, et parmi eux Durayd ibn aṣ-Ṣimma, dans une litière à lui où on le conduisait. Quand il fit halte, il dit : « Dans quelle vallée êtes-vous ? » Ils dirent : « À Awṭās. » Il dit : « Quel bon terrain pour les chevaux ! Ni rocaille hérissée, ni plaine molle. Qu''ai-je à entendre le blatèrement des chameaux, le braiment des ânes, les pleurs des petits et le bêlement des moutons ? » Ils dirent : « Mālik ibn ʿAwf a emmené avec les gens leurs biens, leurs femmes et leurs fils. » Il dit : « Où est Mālik ? » On dit : « Voici Mālik », et on le lui appela. Il dit : « Ô Mālik, te voilà devenu le chef des tiens, et ce jour est un jour dont dépendent les jours d''après. Qu''ai-je à entendre le blatèrement des chameaux, le braiment des ânes, les pleurs des petits et le bêlement des moutons ? » Il dit : « J''ai emmené avec les gens leurs fils, leurs femmes et leurs biens. » Il dit : « Et pourquoi ? » Il dit : « J''ai voulu mettre derrière chaque homme sa famille et ses biens, pour qu''il combatte pour eux. »
+
+
+        Il claqua de la langue contre lui, puis dit : « Un berger de moutons, par Allah ! Quelque chose fait-il revenir celui qui est en déroute ? Si la journée est pour toi, ne te servira que l''homme avec son sabre et sa lance ; et si elle est contre toi, tu seras déshonoré dans ta famille et tes biens. » Puis il dit : « Qu''ont fait Kaʿb et Kilāb ? » Il dit : « Aucun d''eux n''y est présent. » Il dit : « L''ardeur et la chance sont absentes. Si c''était un jour de hauteur et d''élévation, Kaʿb et Kilāb n''en seraient pas absents. J''aimerais que vous eussiez fait ce qu''ont fait Kaʿb et Kilāb. Qui de vous y est présent ? » Ils dirent : « ʿAmr ibn ʿĀmir et ʿAwf ibn ʿĀmir. » Il dit : « Ces deux jeunots de ʿĀmir ne servent ni ne nuisent. »'
+      en: 'When he halted at Awtas, the people gathered to him, and among them Durayd ibn as-Simma, in a litter of his in which he was led. When he halted, he said: "In what valley are you?" They said: "At Awtas." He said: "What a good ground for horses! Neither jagged rock nor soft plain. Why do I hear the grumbling of camels, the braying of donkeys, the crying of little ones and the bleating of sheep?" They said: "Malik ibn ''Awf has driven with the people their wealth, their women and their sons." He said: "Where is Malik?" They said: "Here is Malik", and he was called to him. He said: "O Malik, you have become the chief of your people, and this is a day on which the days after it depend. Why do I hear the grumbling of camels, the braying of donkeys, the crying of little ones and the bleating of sheep?" He said: "I have driven with the people their sons, their women and their wealth." He said: "And why?" He said: "I wanted to put behind each man his family and his wealth, so that he would fight for them."
+
+
+        He clicked his tongue at him, then said: "A shepherd of sheep, by Allah! Does anything bring back one who is routed? If the day is for you, only a man with his sword and his spear will be of use to you; and if it is against you, you will be disgraced in your family and your wealth." Then he said: "What have Ka''b and Kilab done?" He said: "None of them is present." He said: "Keenness and fortune are absent. If it were a day of height and elevation, Ka''b and Kilab would not be absent from it. I wish you had done what Ka''b and Kilab have done. Who of you is present?" They said: "''Amr ibn ''Amir and ''Awf ibn ''Amir." He said: "Those two striplings of ''Amir neither help nor harm."'
+      id: 'Ketika ia singgah di Authas, orang-orang berkumpul kepadanya, di antaranya Duraid bin ash-Shimmah, dalam sebuah tandu miliknya yang dituntun. Ketika singgah, ia berkata: "Di lembah mana kalian?" Mereka berkata: "Di Authas." Ia berkata: "Sebaik-baik medan bagi kuda! Bukan bebatuan yang tajam dan bukan dataran yang lembek. Mengapa aku mendengar lenguh unta, ringkik keledai, tangis anak kecil dan embik domba?" Mereka berkata: "Malik bin ''Auf menggiring bersama orang-orang harta, istri dan anak-anak mereka." Ia berkata: "Di mana Malik?" Mereka berkata: "Ini Malik", dan ia dipanggilkan untuknya. Ia berkata: "Wahai Malik, engkau telah menjadi pemimpin kaummu, dan hari ini adalah hari yang menentukan hari-hari sesudahnya. Mengapa aku mendengar lenguh unta, ringkik keledai, tangis anak kecil dan embik domba?" Ia berkata: "Aku menggiring bersama orang-orang anak, istri dan harta mereka." Ia berkata: "Mengapa?" Ia berkata: "Aku ingin menempatkan di belakang setiap laki-laki keluarga dan hartanya agar ia berperang membela mereka."
+
+
+        Ia mendecakkan lidah kepadanya, kemudian berkata: "Penggembala domba, demi Allah! Adakah sesuatu yang dapat mengembalikan orang yang lari kalah? Jika hari itu untukmu, tidak berguna bagimu kecuali laki-laki dengan pedang dan tombaknya; dan jika hari itu atasmu, engkau dipermalukan dalam keluarga dan hartamu." Kemudian ia berkata: "Apa yang dilakukan Ka''b dan Kilab?" Ia berkata: "Tidak seorang pun dari mereka hadir." Ia berkata: "Ketajaman dan keberuntungan telah tiada. Seandainya ini hari keluhuran dan ketinggian, Ka''b dan Kilab tidak akan absen darinya. Aku ingin kalian melakukan apa yang dilakukan Ka''b dan Kilab. Siapa di antara kalian yang hadir?" Mereka berkata: "''Amr bin ''Amir dan ''Auf bin ''Amir." Ia berkata: "Kedua anak muda ''Amir itu tidak bermanfaat dan tidak merugikan."'
+  - kind: text
+    folded: false
+    page: 323
+    quran_refs: []
+    text_ar: 'ثم قال يا مالك إنك لم تصنع بتقديم البيضة بيضة هوازن الى نحور الخيل شيئا، ثم قال دريد لمالك ابن عوف: أرفعهم الى متمنع بلادهم وعليا قومهم ثم الق الصبا على متون الخيل فان كانت لك لحق بك من ورائك، وإن كانت عليك الفاك ذلك وقد أحرزت أهلك ومالك، قال والله لا أفعل إنك قد كبرت وكبر عقلك، ثم قال مالك: والله لتطيعننى يا معشر هوازن أو لأتكئن على هذا السيف حتى يخرج من ظهري - وكره أن يكون لدريد فيها ذكر أو رأى - فقالوا: أطعناك فقال دريد: هذا يوم لم أشهده ولم يفتنى: يا ليتني فيها جذع / أحب فيها وأضع أقود وطفاء الزمع / كأنها شاة صدع ثم قال مالك للناس: إذا رأيتموهم فاكسروا جفون سيوفكم ثم شدوا شدة رجل واحد. قال ابن إسحاق: وحدثني أمية بن عبد الله بن عمرو بن عثمان أنه حدث أن مالك بن عوف بعث عيونا من رجاله فأتوه وقد تفرقت أوصالهم، فقال ويلكم ما شأنكم؟ قالوا رأينا رجالا بيضا على خيل بلق فو الله ما تماسكنا أن أصابنا ما ترى، فو الله ما رده ذلك عن وجهه أن مضى على ما يريد.'
+    text:
+      fr: 'Puis il dit : « Ô Mālik, tu n''as rien fait de bon en mettant le cœur de Hawāzin devant le poitrail des chevaux. » Puis Durayd dit à Mālik ibn ʿAwf : « Fais-les monter à l''endroit imprenable de leur pays et aux hauteurs des leurs, puis rencontre les renégats (aṣ-ṣubbāʾ) sur le dos des chevaux. Si la journée est pour toi, ceux qui sont derrière toi te rejoindront ; et si elle est contre toi, cela te trouvera ayant préservé ta famille et tes biens. » Il dit : « Par Allah, je ne le ferai pas. Tu as vieilli, et ta raison a vieilli. » Puis Mālik dit : « Par Allah, vous m''obéirez, ô gens de Hawāzin, ou je m''appuierai sur ce sabre jusqu''à ce qu''il sorte de mon dos. » Il répugnait à ce que Durayd y eût un renom ou un avis. Ils dirent : « Nous t''obéissons. » Durayd dit : « C''est un jour où je n''ai pas été présent et que je n''ai pas manqué :
+
+
+        Ah, si j''y étais jeune, / pour y trotter et y courir,
+
+
+        menant une jument aux longs poils des fanons, / pareille à un bouquetin robuste ! »
+
+
+        Puis Mālik dit aux gens : « Quand vous les verrez, brisez les fourreaux de vos sabres, puis chargez de la charge d''un seul homme. »
+
+
+        Ibn Isḥāq dit : Umayya ibn ʿAbd Allāh ibn ʿAmr ibn ʿUthmān m''a rapporté qu''on lui avait rapporté que Mālik ibn ʿAwf envoya des espions de ses hommes. Ils revinrent à lui les membres disloqués. Il dit : « Malheur à vous, qu''avez-vous ? » Ils dirent : « Nous avons vu des hommes blancs sur des chevaux pie. Par Allah, nous n''avons pu nous tenir, que nous frappât ce que tu vois. » Par Allah, cela ne le détourna pas de sa direction : il poursuivit ce qu''il voulait.'
+      en: 'Then he said: "O Malik, you have done nothing good by putting the heart of Hawazin before the chests of the horses." Then Durayd said to Malik ibn ''Awf: "Raise them to the inaccessible place of their land and the heights of their people, then meet the renegades (as-subba'') on the backs of the horses. If the day is for you, those behind you will join you; and if it is against you, that will find you having kept safe your family and your wealth." He said: "By Allah, I will not do it. You have grown old, and your mind has grown old." Then Malik said: "By Allah, you will obey me, O people of Hawazin, or I will lean on this sword until it comes out of my back." He disliked that Durayd should have any renown or opinion in it. They said: "We obey you." Durayd said: "This is a day at which I have not been present and which I have not missed:
+
+
+        Would that I were young in it, / to trot in it and to run,
+
+
+        leading a mare with long hair on her fetlocks, / like a sturdy mountain goat!"
+
+
+        Then Malik said to the people: "When you see them, break the scabbards of your swords, then charge with the charge of a single man."
+
+
+        Ibn Ishaq said: Umayya ibn ''Abd Allah ibn ''Amr ibn ''Uthman told me that he had been told that Malik ibn ''Awf sent spies from among his men. They came back to him with their limbs dislocated. He said: "Woe to you, what is the matter with you?" They said: "We saw white men on piebald horses. By Allah, we could not hold ourselves before what you see struck us." By Allah, that did not turn him from his course: he went on with what he wanted.'
+      id: 'Kemudian ia berkata: "Wahai Malik, engkau tidak berbuat apa pun yang baik dengan mengedepankan inti Hawazin ke hadapan dada kuda-kuda." Kemudian Duraid berkata kepada Malik bin ''Auf: "Naikkanlah mereka ke tempat yang sukar dicapai di negeri mereka dan ketinggian kaum mereka, kemudian hadapilah orang-orang yang murtad (ash-shubba'') di atas punggung kuda. Jika hari itu untukmu, orang-orang di belakangmu akan menyusulmu; dan jika hari itu atasmu, engkau didapati telah menyelamatkan keluarga dan hartamu." Ia berkata: "Demi Allah, aku tidak akan melakukannya. Engkau telah tua, dan akalmu pun telah tua." Kemudian Malik berkata: "Demi Allah, kalian harus menaatiku, wahai kaum Hawazin, atau aku akan bersandar pada pedang ini hingga keluar dari punggungku." Ia tidak suka Duraid punya sebutan atau pendapat di dalamnya. Mereka berkata: "Kami menaatimu." Duraid berkata: "Ini hari yang tidak kuhadiri dan tidak pula luput dariku:
+
+
+        Andai saja aku muda di dalamnya, / berderap di dalamnya dan berlari,
+
+
+        menuntun kuda yang lebat bulu kakinya, / seakan-akan kambing gunung yang kuat!"
+
+
+        Kemudian Malik berkata kepada orang-orang: "Apabila kalian melihat mereka, patahkanlah sarung pedang kalian, kemudian seranglah dengan serangan satu orang."
+
+
+        Ibnu Ishaq berkata: Umayyah bin ''Abdullah bin ''Amr bin ''Utsman menceritakan kepadaku bahwa ia diberitahu bahwa Malik bin ''Auf mengirim mata-mata dari orang-orangnya. Mereka kembali kepadanya dengan persendian yang terlepas. Ia berkata: "Celaka kalian, ada apa dengan kalian?" Mereka berkata: "Kami melihat orang-orang putih di atas kuda-kuda belang. Demi Allah, kami tidak mampu bertahan hingga menimpa kami apa yang engkau lihat." Demi Allah, hal itu tidak memalingkannya dari arahnya: ia meneruskan apa yang ia inginkan.'
+  quiz:
+  - block: 0
+    question:
+      ar: لماذا ساق مالك النساء والأموال؟
+      fr: Pourquoi Mālik avait-il emmené les femmes et les biens ?
+      en: Why had Malik brought the women and the wealth?
+      id: Mengapa Malik membawa para istri dan harta?
+    options:
+      ar:
+      - ليقاتل كل رجل عن أهله وماله
+      - ليبيعها في السوق
+      - ليهرب بها
+      - ليهديها للناس
+      fr:
+      - Pour que chaque homme combatte pour eux
+      - Pour les vendre au marché
+      - Pour fuir avec eux
+      - Pour les offrir
+      en:
+      - So that each man would fight for them
+      - To sell them at the market
+      - To flee with them
+      - To give them away
+      id:
+      - Agar setiap laki-laki berperang membela mereka
+      - Untuk dijual di pasar
+      - Untuk lari bersamanya
+      - Untuk dihadiahkan
+  - block: 0
+    question:
+      ar: ماذا قال دريد عن مالك؟
+      fr: Comment Durayd appela-t-il Mālik ?
+      en: What did Durayd call Malik?
+      id: Apa sebutan Duraid untuk Malik?
+    options:
+      ar:
+      - راعي ضأن
+      - أسد هوازن
+      - سيد العرب
+      - خير الفرسان
+      fr:
+      - Un berger de moutons
+      - Le lion de Hawāzin
+      - Le seigneur des Arabes
+      - Le meilleur des cavaliers
+      en:
+      - A shepherd of sheep
+      - The lion of Hawazin
+      - The lord of the Arabs
+      - The best of horsemen
+      id:
+      - Penggembala domba
+      - Singa Hawazin
+      - Pemuka orang Arab
+      - Penunggang kuda terbaik
+  - block: 1
+    question:
+      ar: ماذا رأى جواسيس مالك؟
+      fr: Que virent les espions de Mālik ?
+      en: What did Malik's spies see?
+      id: Apa yang dilihat mata-mata Malik?
+    options:
+      ar:
+      - رجالا بيضا على خيل بلق
+      - نارا في السماء
+      - سيلا عظيما
+      - بيوتا خالية
+      fr:
+      - Des hommes blancs sur des chevaux pie
+      - Un feu dans le ciel
+      - Un grand torrent
+      - Des maisons vides
+      en:
+      - White men on piebald horses
+      - A fire in the sky
+      - A great flood
+      - Empty houses
+      id:
+      - Orang-orang putih di atas kuda-kuda belang
+      - Api di langit
+      - Banjir besar
+      - Rumah-rumah kosong
+- id: hunayn.03
+  title:
+    ar: أدراع صفوان
+    fr: Les cuirasses de Ṣafwān
+    en: Safwan's coats of mail
+    id: Baju-baju besi Shafwan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 323
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: ولما سمع بهم نبي الله ﷺ بعث اليهم عبد الله بن أبى حدرد الأسلمي وأمره أن يدخل في الناس فيقيم فيهم حتى يعلم علمهم ثم يأتيه بخبرهم، فانطلق ابن أبى حدرد فدخل فيهم حتى سمع وعلم ما قد أجمعوا له من حرب رسول الله ﷺ وسمع من مالك وأمر هوازن ما هم عليه، ثم أقبل حتى أتى رسول الله ﷺ فأخبره الخبر، فلما أجمع رسول الله ﷺ السير الى هوازن ذكر له أن عند صفوان ابن أمية أدراعا له وسلاحا فأرسل اليه وهو يومئذ مشرك فقال «يا أبا أمية أعرنا سلاحك هذا نلقى فيه عدونا غدا» فقال صفوان أغصبا يا محمد؟ قال «بل عارية مضمونة حتى نؤديها إليك» قال ليس بهذا بأس، فأعطاه مائة درع بما يكفيها من السلاح، فزعموا أن رسول الله ﷺ سأله أن يكفيهم حملها ففعل. هكذا أورد هذا ابن إسحاق من غير إسناد.'
+    text:
+      fr: 'Ibn Isḥāq dit : quand le Prophète d''Allah ﷺ entendit parler d''eux, il leur envoya ʿAbd Allāh ibn Abī Ḥadrad al-Aslamī et lui ordonna d''entrer parmi les gens et d''y rester jusqu''à savoir ce qu''il en était d''eux, puis de lui apporter leurs nouvelles. Ibn Abī Ḥadrad partit et entra parmi eux, jusqu''à entendre et savoir ce qu''ils avaient résolu de guerre contre le Messager d''Allah ﷺ. Il entendit de Mālik et de l''affaire de Hawāzin où ils en étaient, puis il revint auprès du Messager d''Allah ﷺ et lui apprit la nouvelle.
+
+
+        Quand le Messager d''Allah ﷺ eut résolu de marcher vers Hawāzin, on lui mentionna que Ṣafwān ibn Umayya avait chez lui des cuirasses et des armes. Il envoya vers lui, alors qu''il était ce jour-là polythéiste, et dit : « Ô Abū Umayya, prête-nous ces armes que tu as, avec lesquelles nous rencontrerons demain notre ennemi. » Ṣafwān dit : « Par contrainte, ô Muḥammad ? » Il dit : « Non, un prêt garanti, jusqu''à ce que nous te le rendions. » Il dit : « À cela il n''y a pas de mal. » Il lui donna cent cuirasses avec les armes qui y suffisaient. On a affirmé que le Messager d''Allah ﷺ lui demanda de se charger pour eux de leur transport, et il le fit. Ibn Isḥāq a cité cela ainsi, sans chaîne.'
+      en: 'Ibn Ishaq said: when the Prophet of Allah ﷺ heard of them, he sent to them ''Abd Allah ibn Abi Hadrad al-Aslami and ordered him to enter among the people and stay among them until he knew how it was with them, then to bring him their news. Ibn Abi Hadrad went off and entered among them, until he heard and knew what war they had resolved against the Messenger of Allah ﷺ. He heard from Malik and about the affair of Hawazin what they were upon, then came back to the Messenger of Allah ﷺ and told him the news.
+
+
+        When the Messenger of Allah ﷺ had resolved to march toward Hawazin, it was mentioned to him that Safwan ibn Umayya had coats of mail and weapons. He sent to him, while he was that day a polytheist, and said: "O Abu Umayya, lend us these weapons of yours, with which we will meet our enemy tomorrow." Safwan said: "By force, O Muhammad?" He said: "No, a guaranteed loan, until we return it to you." He said: "There is no harm in that." He gave him a hundred coats of mail with the weapons sufficient for them. It has been claimed that the Messenger of Allah ﷺ asked him to see to their transport for them, and he did so. Ibn Ishaq cited this thus, without a chain.'
+      id: 'Ibnu Ishaq berkata: ketika Nabi Allah ﷺ mendengar tentang mereka, beliau mengutus kepada mereka ''Abdullah bin Abi Hadrad al-Aslami dan memerintahkannya masuk ke tengah orang-orang itu dan tinggal di antara mereka hingga mengetahui keadaan mereka, kemudian membawa berita mereka kepadanya. Ibnu Abi Hadrad berangkat dan masuk ke tengah mereka hingga mendengar dan mengetahui perang yang telah mereka tekadkan terhadap Rasulullah ﷺ. Ia mendengar dari Malik dan tentang urusan Hawazin keadaan mereka, kemudian kembali kepada Rasulullah ﷺ dan memberitahukan berita itu.
+
+
+        Ketika Rasulullah ﷺ bertekad berjalan menuju Hawazin, disebutkan kepadanya bahwa Shafwan bin Umayyah mempunyai baju-baju besi dan senjata. Beliau mengirim utusan kepadanya, sedang ia pada hari itu masih musyrik, dan bersabda: "Wahai Abu Umayyah, pinjamkanlah kepada kami senjatamu ini agar kami menghadapi musuh kami dengannya besok." Shafwan berkata: "Apakah dengan paksaan, wahai Muhammad?" Beliau bersabda: "Bukan, melainkan pinjaman yang dijamin hingga kami mengembalikannya kepadamu." Ia berkata: "Itu tidak mengapa." Ia memberinya seratus baju besi beserta senjata yang mencukupinya. Orang menyatakan bahwa Rasulullah ﷺ memintanya menanggung pengangkutannya, dan ia melakukannya. Demikianlah Ibnu Ishaq mengutip hal ini tanpa sanad.'
+  - kind: variant
+    folded: true
+    page: 324
+    quran_refs: []
+    text_ar: 'وقد روى يونس بن بكير عن ابن إسحاق عن عاصم بن عمر بن قتادة عن عبد الرحمن بن جابر بن عبد الله عن أبيه. وعن عمرو بن شعيب والزهري وعبد الله بن أبى بكر بن عمرو بن حزم وغيرهم قصة حنين فذكر نحو ما تقدم، وقصة الادراع كما تقدم وفيه أن ابن أبى حدرد لما رجع فأخبر رسول الله ﷺ خبر هوازن كذبه عمر بن الخطاب، فقال له ابن أبى حدرد: لئن كذبتني يا عمر فربما كذبت بالحق، فقال عمر ألا تسمع ما يقول يا رسول الله؟ فقال «قد كنت ضالا فهداك الله». وقد قال الامام أحمد ثنا يزيد بن هارون أنبأ شريك بن عبد العزيز بن رفيع عن أمية بن صفوان بن أمية عن أبيه أن رسول الله ﷺ استعار من أمية يوم حنين أدراعا فقال أغصبا يا محمد؟ فقال «بل عارية مضمونة» قال فضاع بعضها فعرض عليه رسول الله ﷺ أن يضمنها له فقال: أنا اليوم يا رسول الله في الإسلام أرغب. ورواه أبو داود والنسائي من حديث يزيد بن هارون به. وأخرجه النسائي من رواية إسرائيل عن عبد العزيز بن رفيع عن ابن أبى مليكة عبد الرحمن بن صفوان بن أمية أن رسول الله ﷺ استعار من صفوان دروعا فذكره. ورواه من حديث هشيم عن حجاج عن عطاء أن رسول الله ﷺ استعار من صفوان أدراعا وأفراسا وساق الحديث. وقال أبو داود ثنا أبو بكر بن أبى شيبة ثنا جرير عن عبد العزيز ابن رفيع عن أناس من آل عبد الله بن صفوان أن رسول الله ﷺ قال «يا صفوان هل عندك من سلاح؟» قال عارية أم غصبا، قال «بل عارية» فأعاره ما بين الثلاثين الى الأربعين درعا وغزا رسول الله ﷺ حنينا فلما هزم المشركون جمعت دروع صفوان ففقد منها أدراعا، فقال رسول الله ﷺ لصفوان «قد فقدنا من أدارعك أدراعا فهل نغرم لك؟» قال لا يا رسول الله إن في قلبي اليوم ما لم يكن فيه يومئذ. وهذا مرسل أيضا.'
+    text:
+      fr: 'Yūnus ibn Bukayr a rapporté, d''Ibn Isḥāq, avec sa chaîne, de Jābir ibn ʿAbd Allāh, et de ʿAmr ibn Shuʿayb, d''az-Zuhrī, de ʿAbd Allāh ibn Abī Bakr ibn ʿAmr ibn Ḥazm et d''autres, l''histoire de Ḥunayn. Il a mentionné la même chose que ce qui précède, et l''histoire des cuirasses comme elle a précédé. On y lit que, lorsqu''Ibn Abī Ḥadrad revint et informa le Messager d''Allah ﷺ des nouvelles de Hawāzin, ʿUmar ibn al-Khaṭṭāb le démentit. Ibn Abī Ḥadrad lui dit : « Si tu me démens, ô ʿUmar, tu as peut-être bien démenti la vérité. » ʿUmar dit : « N''entends-tu pas ce qu''il dit, ô Messager d''Allah ? » Il dit : « Tu étais égaré, et Allah t''a guidé. »
+
+
+        L''imam Aḥmad dit, avec sa chaîne, d''Umayya ibn Ṣafwān ibn Umayya, de son père : le Messager d''Allah ﷺ emprunta à Ṣafwān [le texte porte « à Umayya »], le jour de Ḥunayn, des cuirasses. Il dit : « Par contrainte, ô Muḥammad ? » Il dit : « Non, un prêt garanti. » Certaines se perdirent, et le Messager d''Allah ﷺ lui proposa de l''en dédommager. Il dit : « Aujourd''hui, ô Messager d''Allah, je désire davantage l''islam. » Abū Dāwūd et an-Nasāʾī l''ont rapporté. An-Nasāʾī a rapporté aussi, avec ses chaînes, que le Messager d''Allah ﷺ emprunta à Ṣafwān des cuirasses, et, dans une version de ʿAṭāʾ, des cuirasses et des chevaux.
+
+
+        Abū Dāwūd dit, avec sa chaîne, de gens de la famille de ʿAbd Allāh ibn Ṣafwān : le Messager d''Allah ﷺ dit : « Ô Ṣafwān, as-tu des armes ? » Il dit : « En prêt ou par contrainte ? » Il dit : « Non, en prêt. » Il lui prêta entre trente et quarante cuirasses, et le Messager d''Allah ﷺ fit l''expédition de Ḥunayn. Quand les polythéistes furent mis en déroute, on rassembla les cuirasses de Ṣafwān, et il en manqua quelques-unes. Le Messager d''Allah ﷺ dit à Ṣafwān : « Nous avons perdu quelques-unes de tes cuirasses : devons-nous te dédommager ? » Il dit : « Non, ô Messager d''Allah, il y a aujourd''hui dans mon cœur ce qui n''y était pas ce jour-là. » Cela aussi est rapporté sans citer le Compagnon.'
+      en: 'Yunus ibn Bukayr reported, from Ibn Ishaq, with his chain, from Jabir ibn ''Abd Allah, and from ''Amr ibn Shu''ayb, az-Zuhri, ''Abd Allah ibn Abi Bakr ibn ''Amr ibn Hazm and others, the story of Hunayn. He mentioned the like of what has gone before, and the story of the coats of mail as it has gone before. In it is that when Ibn Abi Hadrad returned and informed the Messenger of Allah ﷺ of the news of Hawazin, ''Umar ibn al-Khattab called him a liar. Ibn Abi Hadrad said to him: "If you give me the lie, O ''Umar, perhaps you have given the lie to the truth." ''Umar said: "Do you not hear what he says, O Messenger of Allah?" He said: "You were astray, and Allah guided you."
+
+
+        Imam Ahmad said, with his chain, from Umayya ibn Safwan ibn Umayya, from his father: the Messenger of Allah ﷺ borrowed from Safwan [the text has "from Umayya"], on the day of Hunayn, coats of mail. He said: "By force, O Muhammad?" He said: "No, a guaranteed loan." Some of them were lost, and the Messenger of Allah ﷺ offered to compensate him for them. He said: "Today, O Messenger of Allah, I am more desirous of Islam." Abu Dawud and an-Nasa''i reported it. An-Nasa''i also reported, with his chains, that the Messenger of Allah ﷺ borrowed coats of mail from Safwan, and, in a version from ''Ata'', coats of mail and horses.
+
+
+        Abu Dawud said, with his chain, from people of the family of ''Abd Allah ibn Safwan: the Messenger of Allah ﷺ said: "O Safwan, do you have any weapons?" He said: "As a loan or by force?" He said: "No, as a loan." He lent him between thirty and forty coats of mail, and the Messenger of Allah ﷺ went on the expedition of Hunayn. When the polytheists were routed, the coats of mail of Safwan were gathered, and some of them were missing. The Messenger of Allah ﷺ said to Safwan: "We have lost some of your coats of mail: shall we compensate you?" He said: "No, O Messenger of Allah, there is in my heart today what was not in it that day." This too is reported without naming the Companion.'
+      id: 'Yunus bin Bukair meriwayatkan, dari Ibnu Ishaq, dengan sanadnya, dari Jabir bin ''Abdullah, dan dari ''Amr bin Syu''aib, az-Zuhri, ''Abdullah bin Abi Bakr bin ''Amr bin Hazm dan lainnya, kisah Hunain. Ia menyebutkan yang serupa dengan yang telah lalu, dan kisah baju-baju besi sebagaimana telah lalu. Di dalamnya disebutkan bahwa ketika Ibnu Abi Hadrad kembali dan memberitahu Rasulullah ﷺ tentang berita Hawazin, ''Umar bin al-Khaththab mendustakannya. Ibnu Abi Hadrad berkata kepadanya: "Jika engkau mendustakanku, wahai ''Umar, barangkali engkau telah mendustakan kebenaran." ''Umar berkata: "Tidakkah engkau mendengar apa yang ia katakan, wahai Rasulullah?" Beliau bersabda: "Dahulu engkau sesat, lalu Allah memberimu petunjuk."
+
+
+        Imam Ahmad berkata, dengan sanadnya, dari Umayyah bin Shafwan bin Umayyah, dari ayahnya: Rasulullah ﷺ meminjam dari Shafwan [teks memuat "dari Umayyah"] pada hari Hunain baju-baju besi. Ia berkata: "Apakah dengan paksaan, wahai Muhammad?" Beliau bersabda: "Bukan, melainkan pinjaman yang dijamin." Sebagiannya hilang, lalu Rasulullah ﷺ menawarkan untuk menggantinya. Ia berkata: "Hari ini, wahai Rasulullah, aku lebih menginginkan Islam." Abu Dawud dan an-Nasa''i meriwayatkannya. An-Nasa''i juga meriwayatkan, dengan sanad-sanadnya, bahwa Rasulullah ﷺ meminjam baju-baju besi dari Shafwan, dan dalam satu riwayat dari ''Atha'', baju-baju besi dan kuda-kuda.
+
+
+        Abu Dawud berkata, dengan sanadnya, dari orang-orang keluarga ''Abdullah bin Shafwan: Rasulullah ﷺ bersabda: "Wahai Shafwan, apakah engkau punya senjata?" Ia berkata: "Sebagai pinjaman atau dengan paksaan?" Beliau bersabda: "Tidak, sebagai pinjaman." Ia meminjaminya antara tiga puluh sampai empat puluh baju besi, dan Rasulullah ﷺ berangkat ke ekspedisi Hunain. Ketika kaum musyrikin telah terpukul mundur, baju-baju besi Shafwan dikumpulkan, dan ternyata beberapa di antaranya hilang. Rasulullah ﷺ bersabda kepada Shafwan: "Kami kehilangan beberapa baju besimu: apakah kami harus menggantinya?" Ia berkata: "Tidak, wahai Rasulullah, hari ini di hatiku ada apa yang tidak ada pada hari itu." Ini juga diriwayatkan tanpa menyebut sahabat.'
+  - kind: discussion
+    folded: true
+    page: 324
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: ثم خرج رسول الله ﷺ معه ألفان من أهل مكة مع عشرة آلاف من أصحابه الذين خرجوا معه ففتح الله بهم مكة فكانوا اثنى عشر ألفا. قلت: وعلى قول عروة والزهري وموسى بن عقبة يكون مجموع الجيشين اللذين سار بهما الى هوازن أربعة عشر ألفا، لأنه قدم باثني عشر ألفا إلى مكة على قولهم وأضيف ألفان من الطلقاء.'
+    text:
+      fr: 'Ibn Isḥāq dit : puis le Messager d''Allah ﷺ sortit avec deux mille hommes des gens de La Mecque et dix mille de ses compagnons qui étaient sortis avec lui et par lesquels Allah avait conquis La Mecque ; ils étaient donc douze mille. Je dis : selon la parole de ʿUrwa, d''az-Zuhrī et de Mūsā ibn ʿUqba, le total des deux armées avec lesquelles il marcha vers Hawāzin était de quatorze mille, car il était arrivé à La Mecque, selon eux, avec douze mille, et deux mille s''y ajoutèrent parmi les graciés.'
+      en: 'Ibn Ishaq said: then the Messenger of Allah ﷺ went out with two thousand of the people of Mecca and ten thousand of his companions who had come out with him and by whom Allah had conquered Mecca; so they were twelve thousand. I say: according to ''Urwa, az-Zuhri and Musa ibn ''Uqba, the total of the two armies with which he marched to Hawazin was fourteen thousand, because he had come to Mecca, according to them, with twelve thousand, and two thousand of those set free were added.'
+      id: 'Ibnu Ishaq berkata: kemudian Rasulullah ﷺ berangkat dengan dua ribu orang penduduk Makkah dan sepuluh ribu sahabatnya yang keluar bersamanya dan dengan mereka Allah menaklukkan Makkah; maka jumlah mereka dua belas ribu. Aku berkata: menurut ucapan ''Urwah, az-Zuhri dan Musa bin ''Uqbah, jumlah kedua pasukan yang beliau bawa menuju Hawazin adalah empat belas ribu, karena menurut mereka beliau datang ke Makkah dengan dua belas ribu, dan ditambah dua ribu dari orang-orang yang dibebaskan.'
+  quiz:
+  - block: 0
+    question:
+      ar: من أرسله ﷺ ليعلم خبر هوازن؟
+      fr: Qui envoya-t-il ﷺ s'informer de Hawāzin ?
+      en: Whom did he ﷺ send to learn about Hawazin?
+      id: Siapa yang beliau ﷺ utus untuk mengetahui keadaan Hawazin?
+    options:
+      ar:
+      - ابن أبي حدرد
+      - عمر بن الخطاب
+      - بلال
+      - صفوان بن أمية
+      fr:
+      - Ibn Abī Ḥadrad
+      - ʿUmar ibn al-Khaṭṭāb
+      - Bilāl
+      - Ṣafwān ibn Umayya
+      en:
+      - Ibn Abi Hadrad
+      - '''Umar ibn al-Khattab'
+      - Bilal
+      - Safwan ibn Umayya
+      id:
+      - Ibnu Abi Hadrad
+      - '''Umar bin al-Khaththab'
+      - Bilal
+      - Shafwan bin Umayyah
+  - block: 0
+    question:
+      ar: كيف أخذ ﷺ سلاح صفوان؟
+      fr: À quel titre prit-il ﷺ les armes de Ṣafwān ?
+      en: On what terms did he ﷺ take Safwan's weapons?
+      id: Dengan cara apa beliau ﷺ mengambil senjata Shafwan?
+    options:
+      ar:
+      - عارية مضمونة
+      - غصبا
+      - هدية
+      - شراء
+      fr:
+      - Un prêt garanti
+      - Par contrainte
+      - En cadeau
+      - Par achat
+      en:
+      - A guaranteed loan
+      - By force
+      - As a gift
+      - By purchase
+      id:
+      - Pinjaman yang dijamin
+      - Dengan paksaan
+      - Sebagai hadiah
+      - Dengan membeli
+  - block: 0
+    question:
+      ar: كم درعا أعطى صفوان في رواية ابن إسحاق؟
+      fr: Combien de cuirasses donna Ṣafwān, selon Ibn Isḥāq ?
+      en: How many coats of mail did Safwan give, according to Ibn Ishaq?
+      id: Berapa baju besi yang diberikan Shafwan menurut Ibnu Ishaq?
+    options:
+      ar:
+      - مائة
+      - عشرا
+      - ألفا
+      - سبعا
+      fr:
+      - Cent
+      - Dix
+      - Mille
+      - Sept
+      en:
+      - A hundred
+      - Ten
+      - A thousand
+      - Seven
+      id:
+      - Seratus
+      - Sepuluh
+      - Seribu
+      - Tujuh
+- id: hunayn.04
+  title:
+    ar: ذات أنواط
+    fr: L'arbre aux armes suspendues
+    en: The tree of hung weapons
+    id: Pohon tempat menggantung senjata
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 325
+    quran_refs: []
+    text_ar: 'وذكر ابن إسحاق أنه خرج من مكة في خامس شوال قال واستخلف على أهل مكة عتاب بن أسيد ابن أبى العيص بن أمية بن عبد شمس الأموي. قلت: وكان عمره إذ ذاك قريبا من عشرين سنة، قال ومضى رسول الله ﷺ يريد لقاء هوازن ثم ذكر قصيدة العباس بن مرداس السلمي في ذلك [حاشية: وأولها: أصابت العام رعلا غول قومهم … وسط البيوت ولون الغول ألوان] منها قوله: أبلغ هوازن أعلاها وأسفلها / منى رسالة نصح فيه تبيان إني أظن رسول الله صابحكم / جيشا له في فضاء الأرض أركان فيهم سليم أخوكم غير تارككم / والمسلمون عباد الله غسان وفي عضادته اليمنى بنو أسد / والأجر بان بنو عبس وذبيان تكاد ترجف منه الأرض رهبته / وفي مقدمه أوس وعثمان قال ابن إسحاق: أوس وعثمان قبيلا مزينة.'
+    text:
+      fr: 'Ibn Isḥāq a mentionné qu''il sortit de La Mecque le cinq de shawwāl. Il dit : il laissa à sa place, sur les gens de La Mecque, ʿAttāb ibn Asīd ibn Abī al-ʿĪṣ ibn Umayya ibn ʿAbd Shams al-Umawī. Je dis : il avait alors près de vingt ans. Il dit : le Messager d''Allah ﷺ poursuivit sa route, voulant rencontrer Hawāzin. Puis il a mentionné le poème d''al-ʿAbbās ibn Mirdās as-Sulamī à ce sujet [note de l''édition : il commence par : L''ogre des siens a frappé cette année Riʿl / au milieu des tentes, et l''ogre est de bien des couleurs], dont ces vers :
+
+
+        Fais parvenir à Hawāzin, à son haut et à son bas, / de ma part un message de conseil, où tout est clair :
+
+
+        je crois que le Messager d''Allah viendra à vous au matin / avec une armée qui a, dans l''étendue de la terre, des piliers.
+
+
+        Parmi eux Sulaym, votre frère, qui ne vous lâche pas, / et les musulmans, serviteurs d''Allah, Ghassān.
+
+
+        Sur son flanc droit sont les Banū Asad, / et les deux galeux, les Banū ʿAbs et Dhubyān.
+
+
+        La terre tremble presque par crainte de lui, / et à son avant sont Aws et ʿUthmān.
+
+
+        Ibn Isḥāq dit : Aws et ʿUthmān sont les deux tribus de Muzayna.'
+      en: 'Ibn Ishaq mentioned that he left Mecca on the fifth of Shawwal. He said: he left in his place over the people of Mecca ''Attab ibn Asid ibn Abi al-''Is ibn Umayya ibn ''Abd Shams al-Umawi. I say: he was then close to twenty years old. He said: the Messenger of Allah ﷺ went on, wanting to meet Hawazin. Then he mentioned the poem of al-''Abbas ibn Mirdas as-Sulami about that [note from the edition: it begins: The ogre of their own people struck Ri''l this year / amid the tents, and the ogre is of many colors], including his words:
+
+
+        Convey to Hawazin, to its high and its low, / from me a message of counsel in which all is clear:
+
+
+        I think that the Messenger of Allah will come to you in the morning / with an army that has, in the expanse of the earth, pillars.
+
+
+        Among them is Sulaym, your brother, who does not let you go, / and the Muslims, servants of Allah, Ghassan.
+
+
+        On his right flank are the Banu Asad, / and the two mangy ones, the Banu ''Abs and Dhubyan.
+
+
+        The earth almost quakes for fear of him, / and at his front are Aws and ''Uthman.
+
+
+        Ibn Ishaq said: Aws and ''Uthman are the two tribes of Muzayna.'
+      id: 'Ibnu Ishaq menyebutkan bahwa beliau keluar dari Makkah pada tanggal lima Syawal. Ia berkata: beliau mengangkat sebagai penggantinya atas penduduk Makkah ''Attab bin Asid bin Abi al-''Ish bin Umayyah bin ''Abdu Syams al-Umawi. Aku berkata: umurnya ketika itu mendekati dua puluh tahun. Ia berkata: Rasulullah ﷺ terus berjalan hendak menghadapi Hawazin. Kemudian ia menyebutkan kasidah al-''Abbas bin Mirdas as-Sulami tentang itu [catatan edisi: awalnya: Hantu kaum mereka sendiri menimpa Ri''l tahun ini / di tengah kemah-kemah, dan hantu itu beraneka warna], di antaranya ucapannya:
+
+
+        Sampaikanlah kepada Hawazin, yang tinggi dan yang rendah, / dariku suatu pesan nasihat yang di dalamnya ada kejelasan:
+
+
+        sungguh aku menduga Rasulullah akan mendatangi kalian di pagi hari / dengan pasukan yang punya tiang-tiang di hamparan bumi.
+
+
+        Di antara mereka Sulaim, saudara kalian, yang tidak melepaskan kalian, / dan kaum muslimin, hamba-hamba Allah, Ghassan.
+
+
+        Di sayap kanannya Bani Asad, / dan kedua yang berkudis, Bani ''Abs dan Dzubyan.
+
+
+        Bumi hampir berguncang karena gentar kepadanya, / dan di depannya Aus dan ''Utsman.
+
+
+        Ibnu Ishaq berkata: Aus dan ''Utsman adalah dua kabilah Muzainah.'
+  - kind: text
+    folded: false
+    page: 325
+    quran_refs: []
+    text_ar: 'قال وحدثني الزهري عن سنان بن أبى سنان الدئلي عن أبى واقد الليثي أن الحارث بن مالك قال: خرجنا مع رسول الله ﷺ إلى حنين ونحن حديثو عهد بالجاهلية، قال فسرنا معه إلى حنين، قال وكانت لكفار قريش ومن سواهم من العرب شجرة عظيمة خضراء يقال لها ذات أنواط يأتونها كل سنة فيعلقون أسلحتهم عليها ويذبحون عندها ويعكفون عليها يوما، قال فرأينا ونحن نسير مع رسول الله ﷺ سدرة خضراء عظيمة، قال فتنادينا من جنبات الطريق: يا رسول الله اجعل لنا ذات أنواط كما لهم ذات أنواط؟ فقال رسول الله ﷺ «الله أكبر قلتم والّذي نفسي بيده كما قال قوم موسى لموسى اجعل لنا إلها كما لهم آلهة، قال إنكم قوم تجهلون، إنها السنن لتركبن سنن من كان قبلكم». وقد روى هذا الحديث الترمذي عن سعيد بن عبد الرحمن المخزومي عن سفيان والنسائي عن محمد بن رافع عن عبد الرزاق عن معمر كلاهما عن الزهري كما رواه ابن إسحاق عنه، وقال الترمذي حسن صحيح. ورواه ابن أبى حاتم في تفسيره من طريق كثير بن عبد الله بن عمرو بن عوف عن أبيه عن جده مرفوعا'
+    text:
+      fr: 'Il dit, avec sa chaîne, qu''al-Ḥārith ibn Mālik dit : nous sortîmes avec le Messager d''Allah ﷺ vers Ḥunayn, alors que nous venions de quitter le temps de l''ignorance. Les mécréants de Quraysh et d''autres parmi les Arabes avaient un grand arbre vert appelé Dhāt Anwāṭ. Ils y venaient chaque année, y suspendaient leurs armes, égorgeaient auprès de lui et s''y tenaient en dévotion un jour. Il dit : en marchant avec le Messager d''Allah ﷺ, nous vîmes un grand jujubier vert. Nous nous appelâmes des côtés du chemin : « Ô Messager d''Allah, fais-nous un Dhāt Anwāṭ comme ils ont un Dhāt Anwāṭ. » Le Messager d''Allah ﷺ dit : « Allah est le plus grand ! Vous avez dit, par Celui qui tient mon âme dans Sa main, comme le peuple de Mūsā a dit à Mūsā : “Fais-nous un dieu comme ils ont des dieux.” Il dit : “Vous êtes un peuple d''ignorants.” Ce sont les voies : vous emprunterez les voies de ceux qui étaient avant vous. » At-Tirmidhī et an-Nasāʾī ont rapporté ce ḥadīth, avec leur chaîne, d''az-Zuhrī, comme Ibn Isḥāq l''a rapporté de lui. At-Tirmidhī dit : bon et authentique. Ibn Abī Ḥātim l''a rapporté dans son Tafsīr par la voie de Kathīr ibn ʿAbd Allāh ibn ʿAmr ibn ʿAwf, de son père, de son grand-père, remontant au Prophète.'
+      en: 'He said, with his chain, that al-Harith ibn Malik said: we went out with the Messenger of Allah ﷺ to Hunayn when we had only just left the time of ignorance. The disbelievers of Quraysh and others of the Arabs had a great green tree called Dhat Anwat. They would come to it every year, hang their weapons on it, slaughter by it and stay devoted to it for a day. He said: as we were marching with the Messenger of Allah ﷺ, we saw a great green lote tree. We called out to one another from the sides of the road: "O Messenger of Allah, make for us a Dhat Anwat as they have a Dhat Anwat." The Messenger of Allah ﷺ said: "Allah is greatest! You have said, by Him in whose hand is my soul, as the people of Musa said to Musa: ‘Make for us a god as they have gods.’ He said: ‘You are an ignorant people.’ These are the ways: you will take the ways of those who were before you." At-Tirmidhi and an-Nasa''i reported this hadith, with their chain, from az-Zuhri, as Ibn Ishaq reported it from him. At-Tirmidhi said: good and authentic. Ibn Abi Hatim reported it in his Tafsir by way of Kathir ibn ''Abd Allah ibn ''Amr ibn ''Awf, from his father, from his grandfather, going back to the Prophet.'
+      id: 'Ia berkata, dengan sanadnya, bahwa al-Harits bin Malik berkata: kami berangkat bersama Rasulullah ﷺ ke Hunain ketika kami baru saja meninggalkan masa jahiliah. Orang-orang kafir Quraisy dan orang Arab lainnya mempunyai sebuah pohon besar yang hijau bernama Dzat Anwath. Mereka mendatanginya setiap tahun, menggantungkan senjata mereka padanya, menyembelih di dekatnya dan berdiam di sana satu hari. Ia berkata: ketika kami berjalan bersama Rasulullah ﷺ, kami melihat sebuah pohon bidara hijau yang besar. Kami saling berseru dari tepi-tepi jalan: "Wahai Rasulullah, buatkanlah untuk kami Dzat Anwath sebagaimana mereka mempunyai Dzat Anwath." Rasulullah ﷺ bersabda: "Allah Mahabesar! Demi Dia yang jiwaku di tangan-Nya, kalian telah berkata seperti kaum Musa berkata kepada Musa: ‘Buatkanlah untuk kami sebuah tuhan sebagaimana mereka mempunyai tuhan-tuhan.’ Ia berkata: ‘Sesungguhnya kalian kaum yang bodoh.’ Itulah jalan-jalan: sungguh kalian akan menempuh jalan-jalan orang-orang sebelum kalian." At-Tirmidzi dan an-Nasa''i meriwayatkan hadits ini, dengan sanad mereka, dari az-Zuhri, sebagaimana Ibnu Ishaq meriwayatkannya darinya. At-Tirmidzi berkata: hasan sahih. Ibnu Abi Hatim meriwayatkannya dalam Tafsirnya melalui jalur Katsir bin ''Abdullah bin ''Amr bin ''Auf, dari ayahnya, dari kakeknya, sampai kepada Nabi.'
+  quiz:
+  - block: 0
+    question:
+      ar: من استخلف ﷺ على مكة؟
+      fr: Qui laissa-t-il ﷺ à sa place à La Mecque ?
+      en: Whom did he ﷺ leave in his place in Mecca?
+      id: Siapa yang beliau ﷺ angkat sebagai penggantinya di Makkah?
+    options:
+      ar:
+      - عتاب بن أسيد
+      - أبو سفيان
+      - عثمان بن طلحة
+      - العباس
+      fr:
+      - ʿAttāb ibn Asīd
+      - Abū Sufyān
+      - ʿUthmān ibn Ṭalḥa
+      - Al-ʿAbbās
+      en:
+      - '''Attab ibn Asid'
+      - Abu Sufyan
+      - '''Uthman ibn Talha'
+      - Al-'Abbas
+      id:
+      - '''Attab bin Asid'
+      - Abu Sufyan
+      - '''Utsman bin Thalhah'
+      - Al-'Abbas
+  - block: 1
+    question:
+      ar: ما ذات أنواط؟
+      fr: Qu'était Dhāt Anwāṭ ?
+      en: What was Dhat Anwat?
+      id: Apakah Dzat Anwath itu?
+    options:
+      ar:
+      - شجرة يعلقون عليها أسلحتهم
+      - بئر يشربون منها
+      - جبل قرب حنين
+      - ناقة مشهورة
+      fr:
+      - Un arbre où ils suspendaient leurs armes
+      - Un puits où ils buvaient
+      - Une montagne près de Ḥunayn
+      - Une chamelle célèbre
+      en:
+      - A tree on which they hung their weapons
+      - A well they drank from
+      - A mountain near Hunayn
+      - A famous she-camel
+      id:
+      - Pohon tempat mereka menggantungkan senjata
+      - Sumur tempat mereka minum
+      - Gunung dekat Hunain
+      - Unta betina yang terkenal
+  - block: 1
+    question:
+      ar: بقول من شبه ﷺ طلبهم؟
+      fr: À la parole de qui compara-t-il ﷺ leur demande ?
+      en: To whose words did he ﷺ compare their request?
+      id: Dengan ucapan siapa beliau ﷺ menyamakan permintaan mereka?
+    options:
+      ar:
+      - قوم موسى
+      - قوم نوح
+      - قوم لوط
+      - أهل مدين
+      fr:
+      - Du peuple de Mūsā
+      - Du peuple de Nūḥ
+      - Du peuple de Lūṭ
+      - Des gens de Madyan
+      en:
+      - The people of Musa
+      - The people of Nuh
+      - The people of Lut
+      - The people of Madyan
+      id:
+      - Kaum Musa
+      - Kaum Nuh
+      - Kaum Luth
+      - Penduduk Madyan
+- id: hunayn.05
+  title:
+    ar: حارس الليل
+    fr: Le gardien de la nuit
+    en: The guard of the night
+    id: Penjaga malam
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 325
+    quran_refs: []
+    text_ar: 'وقال أبو داود ثنا أبو توبة ثنا معاوية بن سلام عن زيد ابن سلام أنه سمع أبا سلام عن السلولي أنه حدثه سهل بن الحنظلية أنهم ساروا مع رسول الله ﷺ يوم حنين فأطنبوا السير حتى كان العشية، فحضرت صلاة الظهر عند رسول الله ﷺ فجاء رجل فارس فقال يا رسول الله إني انطلقت بين أيديكم حتى طلعت جبل كذا وكذا فإذا أنا بهوازن عن بكرة أبيهم بظعنهم وبنعمهم وشائهم اجتمعوا الى حنين، فتبسم رسول الله ﷺ وقال «تلك غنيمة المسلمين غدا إن شاء الله» ثم قال «من يحرسنا الليلة» قال أنس بن أبى مرثد: أنا يا رسول الله، قال فاركب فركب فرسا له وجاء الى رسول الله ﷺ فقال له رسول الله ﷺ «استقبل هذا الشعب حتى تكون في أعلاه ولا نغرن من قبلك الليلة» فلما أصبحنا خرج رسول الله ﷺ الى مصلاه فركع ركعتين ثم قال «هل أحسستم فارسكم؟» قالوا يا رسول الله ما أحسنا، فثوب بالصلاة فجعل رسول الله ﷺ يصلّى ويلتفت الى الشعب حتى إذا قضى صلاته قال «ابشروا فقد جاءكم فارسكم» فجعل ينظر الى خلال الشجر في الشعب وإذا هو قد جاء حتى وقف على رسول الله ﷺ فقال: إني انطلقت حتى إذا كنت في أعلا هذا الشعب حيث أمرنى رسول الله ﷺ فلما أصبحت طلعت الشعبين كليهما فنظرت فلم أر أحدا، فقال له رسول الله ﷺ «هل نزلت الليلة؟» قال لا إلا مصليا أو قاضى حاجة، فقال له رسول الله ﷺ «قد أوجبت فلا عليك ألا تعمل بعدها» وهكذا رواه النسائي عن محمد بن يحيى عن محمد بن كثير الحراني عن أبى توبة الربيع بن نافع به.'
+    text:
+      fr: 'Abū Dāwūd dit, avec sa chaîne, de Sahl ibn al-Ḥanẓaliyya : ils marchèrent avec le Messager d''Allah ﷺ, le jour de Ḥunayn, et prolongèrent la marche jusqu''au soir. La prière du ẓuhr arriva auprès du Messager d''Allah ﷺ. Un cavalier vint et dit : « Ô Messager d''Allah, je suis parti devant vous jusqu''à gravir telle et telle montagne, et voici que j''ai vu Hawāzin au complet, avec leurs femmes, leurs chameaux et leurs moutons, réunis à Ḥunayn. » Le Messager d''Allah ﷺ sourit et dit : « C''est le butin des musulmans demain, si Allah le veut. » Puis il dit : « Qui nous garde cette nuit ? » Anas ibn Abī Marthad dit : « Moi, ô Messager d''Allah. » Il dit : « Alors, en selle. » Il monta un cheval à lui et vint au Messager d''Allah ﷺ. Le Messager d''Allah ﷺ lui dit : « Va face à ce ravin, jusqu''à être à son sommet, et que nous ne soyons pas surpris de ton côté cette nuit. »
+
+
+        Au matin, le Messager d''Allah ﷺ sortit vers son lieu de prière et fit deux rakʿas, puis dit : « Avez-vous aperçu votre cavalier ? » Ils dirent : « Ô Messager d''Allah, nous n''avons rien aperçu. » On appela à la prière. Le Messager d''Allah ﷺ se mit à prier en se tournant vers le ravin. Quand il eut achevé sa prière, il dit : « Réjouissez-vous, votre cavalier est venu. » Il se mit à regarder à travers les arbres, dans le ravin, et voici qu''il arriva, jusqu''à se tenir devant le Messager d''Allah ﷺ. Il dit : « Je suis parti jusqu''à être au sommet de ce ravin, là où le Messager d''Allah ﷺ me l''avait ordonné. Au matin, j''ai gravi les deux ravins, j''ai regardé et je n''ai vu personne. » Le Messager d''Allah ﷺ lui dit : « Es-tu descendu cette nuit ? » Il dit : « Non, sauf pour prier ou satisfaire un besoin. » Le Messager d''Allah ﷺ lui dit : « Tu l''as rendu obligatoire. Tu ne risques rien à ne plus œuvrer après cela. » An-Nasāʾī l''a rapporté ainsi, avec sa chaîne.'
+      en: 'Abu Dawud said, with his chain, from Sahl ibn al-Hanzaliyya: they marched with the Messenger of Allah ﷺ on the day of Hunayn and prolonged the march until evening. The zuhr prayer came due with the Messenger of Allah ﷺ. A horseman came and said: "O Messenger of Allah, I went off ahead of you until I climbed such and such a mountain, and there I saw Hawazin in full number, with their women, their camels and their sheep, gathered at Hunayn." The Messenger of Allah ﷺ smiled and said: "That is the spoils of the Muslims tomorrow, if Allah wills." Then he said: "Who will guard us tonight?" Anas ibn Abi Marthad said: "I, O Messenger of Allah." He said: "Then mount." He mounted a horse of his and came to the Messenger of Allah ﷺ. The Messenger of Allah ﷺ said to him: "Go facing this ravine until you are at its top, and let us not be taken by surprise from your side tonight."
+
+
+        In the morning the Messenger of Allah ﷺ went out to his place of prayer and prayed two rak''as, then said: "Have you caught sight of your horseman?" They said: "O Messenger of Allah, we have not caught sight of him." The call to prayer was made. The Messenger of Allah ﷺ began to pray while turning toward the ravine. When he had completed his prayer, he said: "Rejoice, your horseman has come to you." He began to look through the trees in the ravine, and there he was, coming, until he stood before the Messenger of Allah ﷺ. He said: "I went off until I was at the top of this ravine, where the Messenger of Allah ﷺ had ordered me. In the morning I climbed both ravines, looked and saw no one." The Messenger of Allah ﷺ said to him: "Did you dismount during the night?" He said: "No, except to pray or to relieve myself." The Messenger of Allah ﷺ said to him: "You have made it due. There is no harm to you if you do no more deeds after it." An-Nasa''i reported it thus, with his chain.'
+      id: 'Abu Dawud berkata, dengan sanadnya, dari Sahl bin al-Hanzhaliyyah: mereka berjalan bersama Rasulullah ﷺ pada hari Hunain dan memanjangkan perjalanan hingga petang. Tibalah shalat Zhuhur di sisi Rasulullah ﷺ. Seorang penunggang kuda datang dan berkata: "Wahai Rasulullah, aku berangkat mendahului kalian hingga menaiki gunung ini dan itu, dan ternyata aku melihat Hawazin seluruhnya, dengan istri-istri, unta dan domba mereka, berkumpul di Hunain." Rasulullah ﷺ tersenyum dan bersabda: "Itulah ganimah kaum muslimin besok, insya Allah." Kemudian beliau bersabda: "Siapa yang menjaga kita malam ini?" Anas bin Abi Martsad berkata: "Aku, wahai Rasulullah." Beliau bersabda: "Kalau begitu naiklah." Ia menaiki kudanya dan datang kepada Rasulullah ﷺ. Rasulullah ﷺ bersabda kepadanya: "Hadapilah celah gunung ini hingga engkau berada di puncaknya, dan jangan sampai kita disergap dari arahmu malam ini."
+
+
+        Ketika pagi, Rasulullah ﷺ keluar ke tempat shalatnya dan shalat dua rakaat, kemudian bersabda: "Apakah kalian melihat penunggang kuda kalian?" Mereka berkata: "Wahai Rasulullah, kami tidak melihatnya." Diserukanlah shalat. Rasulullah ﷺ shalat sambil menoleh ke celah gunung itu. Setelah menyelesaikan shalatnya, beliau bersabda: "Bergembiralah, penunggang kuda kalian telah datang." Beliau memandang ke sela-sela pohon di celah itu, dan ternyata ia datang hingga berdiri di hadapan Rasulullah ﷺ. Ia berkata: "Aku berangkat hingga berada di puncak celah ini, di tempat yang diperintahkan Rasulullah ﷺ kepadaku. Ketika pagi, aku menaiki kedua celah itu, memandang dan tidak melihat seorang pun." Rasulullah ﷺ bersabda kepadanya: "Apakah engkau turun malam ini?" Ia berkata: "Tidak, kecuali untuk shalat atau buang hajat." Rasulullah ﷺ bersabda kepadanya: "Engkau telah menjadikannya wajib. Tidak mengapa bagimu jika tidak beramal lagi sesudahnya." Demikianlah an-Nasa''i meriwayatkannya, dengan sanadnya.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا قال ﷺ حين أخبر بجمع هوازن؟
+      fr: Que dit-il ﷺ en apprenant le rassemblement de Hawāzin ?
+      en: What did he ﷺ say on learning of Hawazin's gathering?
+      id: Apa sabda beliau ﷺ ketika diberitahu tentang berkumpulnya Hawazin?
+    options:
+      ar:
+      - تلك غنيمة المسلمين غدا إن شاء الله
+      - لا طاقة لنا بهم
+      - نرجع إلى المدينة
+      - ننتظر شهرا
+      fr:
+      - C'est le butin des musulmans demain, si Allah le veut
+      - Nous ne pouvons rien contre eux
+      - Retournons à Médine
+      - Attendons un mois
+      en:
+      - That is the spoils of the Muslims tomorrow, if Allah wills
+      - We can do nothing against them
+      - Let us go back to Medina
+      - Let us wait a month
+      id:
+      - Itulah ganimah kaum muslimin besok, insya Allah
+      - Kita tidak sanggup menghadapi mereka
+      - Kita kembali ke Madinah
+      - Kita tunggu sebulan
+  - block: 0
+    question:
+      ar: من حرس المسلمين تلك الليلة؟
+      fr: Qui garda les musulmans cette nuit-là ?
+      en: Who guarded the Muslims that night?
+      id: Siapa yang menjaga kaum muslimin malam itu?
+    options:
+      ar:
+      - أنس بن أبي مرثد
+      - أنس بن مالك
+      - سهل بن الحنظلية
+      - عتاب بن أسيد
+      fr:
+      - Anas ibn Abī Marthad
+      - Anas ibn Mālik
+      - Sahl ibn al-Ḥanẓaliyya
+      - ʿAttāb ibn Asīd
+      en:
+      - Anas ibn Abi Marthad
+      - Anas ibn Malik
+      - Sahl ibn al-Hanzaliyya
+      - '''Attab ibn Asid'
+      id:
+      - Anas bin Abi Martsad
+      - Anas bin Malik
+      - Sahl bin al-Hanzhaliyyah
+      - '''Attab bin Asid'
+  - block: 0
+    question:
+      ar: متى نزل الحارس عن فرسه؟
+      fr: Quand le gardien descendit-il de cheval ?
+      en: When did the guard dismount?
+      id: Kapan penjaga itu turun dari kudanya?
+    options:
+      ar:
+      - للصلاة أو قضاء الحاجة فقط
+      - لينام
+      - ليأكل
+      - ليقاتل
+      fr:
+      - Seulement pour prier ou satisfaire un besoin
+      - Pour dormir
+      - Pour manger
+      - Pour combattre
+      en:
+      - Only to pray or to relieve himself
+      - To sleep
+      - To eat
+      - To fight
+      id:
+      - Hanya untuk shalat atau buang hajat
+      - Untuk tidur
+      - Untuk makan
+      - Untuk berperang

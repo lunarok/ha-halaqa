@@ -1053,6 +1053,7 @@ available:
 82. **The Kaaba and the pardon** (8 episodes): "Go, you are free", the idols, Bilal's call, the sacred city, the Ansar, Fadala and Safwan, Ibn az-Ziba'ra.
 83. **Khalid and the Banu Jadhima** (6 episodes): Hassan's poem, the idol of 'Abbas ibn Mirdas, the Prophet's ﷺ disavowal, Ibn 'Umar and his captive, Hubaysh, al-'Uzza.
 84. **The stay in Mecca and the pledge** (6 episodes): the length of the stay, the judgments, the pledge and Hind, no emigration after the Conquest, the sura of help, the little imam.
+85. **The march to Hunayn** (5 episodes): Hawazin gathers, old Durayd's advice, Safwan's coats of mail, the tree of hung weapons, the guard of the night.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
