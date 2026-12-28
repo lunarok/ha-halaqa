@@ -1072,6 +1072,7 @@ available:
 101. **Daws, the Ash'aris, Murad, Zubayd and Kinda** (6 episodes): "O Allah, guide Daws", "faith is Yemeni", the promise kept by Abu Bakr, Farwa ibn Musayk, 'Amr ibn Ma'dikarib, al-Ash'ath.
 102. **The letters to Yemen, Jarir and Wa'il ibn Hujr** (7 episodes): al-A'sha of the Banu Mazin, the people of Jurash, the letter to the kings of Himyar, the letter of 'Amr ibn Hazm, Jarir ibn 'Abd Allah.
 103. **Laqit, Ziyad as-Suda'i and Tamim ad-Dari** (8 episodes): the five keys of the unseen, the well of Suda', the old woman of Tamim, Tariq and the red camel, Farwa al-Judhami, the Jassasa.
+104. **The last delegations, from Asad to the wolf** (11 episodes): Asad, 'Abs, Fazara and the rain, Muharib, Kilab, 'Uqayl, Sulaym, Hilal, Taghlib, Khawlan, the twenty qualities of al-Azd, the envoy of the wild beasts, the jinn.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
