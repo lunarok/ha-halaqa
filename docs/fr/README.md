@@ -1067,6 +1067,7 @@ vous avez lu. Chapitres disponibles :
 74. **L'islam de ʿAmr ibn al-ʿĀṣ et de Khālid ibn al-Walīd** (5 épisodes) : ʿAmr chez le Négus, la route de Médine, la lettre et le songe de Khālid, son allégeance, Shujāʿ et Kaʿb.
 75. **L'expédition de Muʾta** (12 épisodes) : les trois chefs, Maʿān, la bataille, Khālid, le récit du Prophète ﷺ sur la chaire, le retour, les orphelins de Jaʿfar.
 76. **Les chefs et les martyrs de Muʾta** (10 épisodes) : Zayd, Jaʿfar, ʿAbd Allāh ibn Rawāḥa, les martyrs, les poèmes de Ḥassān et de Kaʿb.
+77. **Les lettres du Messager d'Allah ﷺ aux rois** (14 épisodes) : Héraclius et Abū Sufyān, Chosroès, Bādhām, al-Muqawqis.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

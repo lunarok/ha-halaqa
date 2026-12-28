@@ -40,7 +40,7 @@ CHAPTERS = {
     "khandaq": 7, "siege": 10, "qurayza": 5, "saad": 3, "poemesfosse": 4, "abirafi": 3,
     "najashi2": 3, "zaynabjahsh": 3, "an6": 4, "mustaliq": 4,
     "ifk": 4, "hudaybiya": 8,
-    "an6fin": 7, "khaybar1": 7, "khaybar2": 8, "khaybar3": 8, "detach7": 8, "qada": 9, "khalid": 5, "mouta": 12, "umara": 10}
+    "an6fin": 7, "khaybar1": 7, "khaybar2": 8, "khaybar3": 8, "detach7": 8, "qada": 9, "khalid": 5, "mouta": 12, "umara": 10, "rois": 14}
 
 
 @pytest.fixture(scope="module")

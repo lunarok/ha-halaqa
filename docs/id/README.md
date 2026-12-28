@@ -1055,6 +1055,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 74. **Keislaman 'Amr bin al-'Ash dan Khalid bin al-Walid** (5 episode): 'Amr di hadapan Najasyi, jalan ke Madinah, surat dan mimpi Khalid, baiatnya, Syuja' dan Ka'b.
 75. **Perang Mu'tah** (12 episode): tiga pemimpin, Ma'an, pertempuran, Khalid, penuturan Nabi ﷺ di atas mimbar, kepulangan, anak-anak yatim Ja'far.
 76. **Para pemimpin dan syuhada Mu'tah** (10 episode): Zaid, Ja'far, 'Abdullah bin Rawahah, para syuhada, syair Hassan dan Ka'b.
+77. **Surat-surat Rasulullah ﷺ kepada para raja** (14 episode): Heraklius dan Abu Sufyan, Kisra, Badzam, al-Muqauqis.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
