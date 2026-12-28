@@ -1015,6 +1015,8 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
     an-Nadhr dan 'Uqbah, "Berbuat baiklah kepada mereka", kegembiraan an-Najasyi, akhir Abu Lahab.
 38. **Tebusan para tawanan** (8 episode): Suhail sang orator, Abu al-'Ash dan kalung Khadijah,
     penyair yang diampuni, persekongkolan dan keislaman 'Umair bin Wahb.
+39. **Orang-orang Badar dan keutamaan mereka** (8 episode): nama dan jumlah mereka, empat belas syuhada,
+    tawanan yang mengajarkan tulisan, Haritsah di al-Firdaus.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

@@ -1027,6 +1027,8 @@ vous avez lu. Chapitres disponibles :
     an-Naḍr et ʿUqba, « Traitez-les bien », la joie du Négus, la fin d'Abū Lahab.
 38. **La rançon des prisonniers** (8 épisodes) : Suhayl l'orateur, Abū al-ʿĀṣ et le collier de Khadīja,
     le poète gracié, le complot et l'islam de ʿUmayr ibn Wahb.
+39. **Les gens de Badr et leur mérite** (8 épisodes) : leurs noms et leur nombre, les quatorze martyrs,
+    les prisonniers qui enseignent l'écriture, Ḥāritha dans al-Firdaws.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

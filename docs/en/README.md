@@ -1005,6 +1005,8 @@ available:
     an-Nadr and 'Uqba, "Treat them well", the joy of the Negus, the end of Abu Lahab.
 38. **The ransom of the prisoners** (8 episodes): Suhayl the orator, Abu al-'As and the necklace of Khadija,
     the poet shown grace, the plot and the Islam of 'Umayr ibn Wahb.
+39. **The people of Badr and their merit** (8 episodes): their names and number, the fourteen martyrs,
+    the prisoners who teach writing, Haritha in al-Firdaws.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
