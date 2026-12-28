@@ -1101,6 +1101,7 @@ available:
 130. **His scribes and his trusted men** (10 episodes): Ubayy ibn Ka'b, Khalid ibn al-Walid, az-Zubayr, Zayd ibn Thabit, 'Amir ibn Fuhayra, the four caliphs, Mu'awiya, the ring, the number of the Companions.
 131. **His belongings: ring, weapons and mounts** (7 episodes): the ring, the sword Dhu al-Faqar, the sandals, the cup, the kohl, the mantle, the horses, the mule and the donkey.
 132. **Shama'il: his radiant beauty** (9 episodes): his face, his complexion, 'Ali and the rabbi, his eyes, his gait, his hair.
+133. **Shama'il: his body, his scent and the seal** (6 episodes): his hands, his stature, his scent, Umm Sulaym, the seal of prophethood.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
