@@ -1080,6 +1080,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 99. **'Amir bin ath-Thufail, Arbad dan Dhimam** (6 episode): persekongkolan 'Amir dan Arbad, tangan yang kaku di atas pedang, petir, pertanyaan Dhimam bin Tsa'labah.
 100. **Zaid al-Khail dan 'Adi bin Hatim** (7 episode): pelarian 'Adi ke Syam, putri Hatim, bantal kulit, separuh kurma, perempuan pengelana dari al-Hirah.
 101. **Daus, kaum Asy'ari, Murad, Zubaid dan Kindah** (6 episode): "Ya Allah, berilah petunjuk kepada Daus", "iman itu Yaman", janji yang ditepati Abu Bakar, Farwah bin Musaik, 'Amr bin Ma'dikarib, al-Asy'ats.
+102. **Surat-surat ke Yaman, Jarir dan Wa'il bin Hujr** (7 episode): al-A'sya dari Bani Mazin, penduduk Jurasy, surat kepada raja-raja Himyar, surat 'Amr bin Hazm, Jarir bin 'Abdullah.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

@@ -1070,6 +1070,7 @@ available:
 99. **'Amir ibn at-Tufayl, Arbad and Dimam** (6 episodes): the plot of 'Amir and Arbad, the hand withered on the sword, the thunderbolt, the questions of Dimam ibn Tha'laba.
 100. **Zayd al-Khayl and 'Adi ibn Hatim** (7 episodes): 'Adi's flight to Syria, the daughter of Hatim, the leather cushion, half a date, the traveller from al-Hira.
 101. **Daws, the Ash'aris, Murad, Zubayd and Kinda** (6 episodes): "O Allah, guide Daws", "faith is Yemeni", the promise kept by Abu Bakr, Farwa ibn Musayk, 'Amr ibn Ma'dikarib, al-Ash'ath.
+102. **The letters to Yemen, Jarir and Wa'il ibn Hujr** (7 episodes): al-A'sha of the Banu Mazin, the people of Jurash, the letter to the kings of Himyar, the letter of 'Amr ibn Hazm, Jarir ibn 'Abd Allah.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
