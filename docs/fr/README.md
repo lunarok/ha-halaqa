@@ -989,6 +989,8 @@ vous avez lu. Chapitres disponibles :
     enterrement, le souvenir de Khadīja.
 19. **ʿĀʾisha, Sawda et le voyage à aṭ-Ṭāʾif** (8 épisodes) : les deux mariages, le refus de
     Thaqīf, ʿAddās, l'ange des montagnes, la protection d'al-Muṭʿim.
+20. **L'appel aux tribus** (7 épisodes) : les foires du pèlerinage, les refus, Abū Bakr et le jeune
+    généalogiste, les Banū Shaybān, le regret de Maysara.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

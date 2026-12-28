@@ -967,6 +967,8 @@ available:
     burial, the memory of Khadija.
 19. **'A'isha, Sawda and the journey to at-Ta'if** (8 episodes): the two marriages, the refusal of
     Thaqif, 'Addas, the angel of the mountains, the protection of al-Mut'im.
+20. **The call to the tribes** (7 episodes): the pilgrimage fairs, the refusals, Abu Bakr and the
+    young genealogist, the Banu Shayban, the regret of Maysara.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
