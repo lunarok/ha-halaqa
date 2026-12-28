@@ -1118,6 +1118,7 @@ vous avez lu. Chapitres disponibles :
 125. **Ses épouses, les mères des croyants** (8 épisodes) : Khadīja et ses filles, les neuf épouses qu'il laissa, l'ordre de ses mariages, Māriya et Rayḥāna.
 126. **Ses enfants** (4 épisodes) : leur nombre et leur ordre, ses quatre filles, son fils Ibrāhīm, « l'œil verse des larmes et le cœur s'attriste ».
 127. **Ses affranchis** (9 épisodes) : Usāma et Zayd, Abū Rāfiʿ, Thawbān, Safīna et le lion, Salmān, Shuqrān, Abū Bakra, Abū Muwayhiba.
+128. **Ses servantes** (4 épisodes) : Umm Ayman « ma mère après ma mère », Khulaysa, Razīna, Salmā, Shīrīn, Maymūna, Umm ʿAyyāsh.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
