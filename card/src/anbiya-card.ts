@@ -107,6 +107,10 @@ function withVerses(text: string) {
 
 @customElement("halaqa-anbiya-card")
 export class HalaqaAnbiyaCard extends LitElement {
+  /** Book read, and its labels: the Sira card changes both. */
+  protected readonly module: "anbiya" | "sira" = "anbiya";
+  protected readonly labels: typeof abt = abt;
+
   @property({ attribute: false }) public hass?: HomeAssistant;
   @state() private _config?: AnbiyaCardConfig;
   @state() private _status?: StatusResult;
@@ -181,11 +185,15 @@ export class HalaqaAnbiyaCard extends LitElement {
   }
 
   private _t(key: AnbiyaKey, vars?: Record<string, string | number>): string {
-    return abt(this._lang, key, vars);
+    return this.labels(this._lang, key, vars);
   }
 
   private _message(type: string, extra: Record<string, unknown> = {}) {
-    const msg: Record<string, unknown> = { type: `halaqa/anbiya/${type}`, ...extra };
+    const msg: Record<string, unknown> = {
+      type: `halaqa/anbiya/${type}`,
+      module: this.module,
+      ...extra,
+    };
     if (this._config?.learner) msg.subentry_id = this._config.learner;
     return msg;
   }
@@ -433,7 +441,7 @@ export class HalaqaAnbiyaCard extends LitElement {
     return html`<div class="quiz">
       <halaqa-quiz
         .hass=${this.hass}
-        .module=${"anbiya"}
+        .module=${this.module}
         .subentryId=${this._config?.learner}
         .language=${this._config?.display === "arabic" ? "ar" : this._config?.language}
         .fontSize=${Number(this._config?.font_size) || DEFAULT_FONT_SIZE}
@@ -445,7 +453,7 @@ export class HalaqaAnbiyaCard extends LitElement {
 
   /** « Nuh: The flood », in the list of what to read again. */
   private _itemName = (key: string): string | undefined => {
-    const id = key.replace(/^anbiya:/, "");
+    const id = key.replace(/^\w+:/, "");
     for (const p of this._status?.prophets ?? []) {
       const found = p.episodes.find((e) => e.id === id);
       if (found) return `${p.title} · ${found.title}`;
@@ -620,6 +628,8 @@ export class HalaqaAnbiyaCard extends LitElement {
 /** Visual editor of the Anbiya card. */
 @customElement("halaqa-anbiya-card-editor")
 export class HalaqaAnbiyaCardEditor extends LitElement {
+  protected readonly module: "anbiya" | "sira" = "anbiya";
+
   @property({ attribute: false }) public hass?: HomeAssistant;
   @state() private _config?: AnbiyaCardConfig;
   @state() private _learners: Array<{ subentry_id: string; name: string }> = [];
@@ -637,7 +647,10 @@ export class HalaqaAnbiyaCardEditor extends LitElement {
     }
     if (!this.hass) return;
     try {
-      const res = await this.hass.callWS<StatusResult>({ type: "halaqa/anbiya/status" });
+      const res = await this.hass.callWS<StatusResult>({
+        type: "halaqa/anbiya/status",
+        module: this.module,
+      });
       this._learners = res.learners;
     } catch {
       this._learners = [];
@@ -703,17 +716,24 @@ export class HalaqaAnbiyaCardEditor extends LitElement {
   }
 }
 
-window.customCards = window.customCards || [];
-if (!window.customCards.some((c) => c.type === "halaqa-anbiya-card")) {
+/** List the card in the card picker of Home Assistant. */
+export function registerCard(type: string, name: string, translate: typeof abt): void {
+  window.customCards = window.customCards || [];
+  if (window.customCards.some((c) => c.type === type)) return;
   window.customCards.push({
-    type: "halaqa-anbiya-card",
-    name: "Halaqa Anbiya",
+    type,
+    name,
     get description() {
       const hass = (document.querySelector("home-assistant") as { hass?: HomeAssistant } | null)
         ?.hass;
-      return abt(hass?.locale?.language ?? hass?.language ?? navigator.language, "description");
+      return translate(
+        hass?.locale?.language ?? hass?.language ?? navigator.language,
+        "description",
+      );
     },
     preview: false,
     documentationURL: "https://github.com/lunarok/ha-halaqa",
   });
 }
+
+registerCard("halaqa-anbiya-card", "Halaqa Anbiya", abt);

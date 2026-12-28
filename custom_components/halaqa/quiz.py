@@ -532,7 +532,7 @@ def fiqh_questions(
     return made
 
 
-# --- Stories of the prophets ---------------------------------------------------
+# --- Stories (anbiya, sira) ----------------------------------------------------
 
 
 def read_items(learner: LearnerData, keys: Iterable[str]) -> list[ReviewItem]:
@@ -547,7 +547,7 @@ def read_items(learner: LearnerData, keys: Iterable[str]) -> list[ReviewItem]:
     return [
         ReviewItem(
             key=key,
-            kind="anbiya",
+            kind=key.partition(":")[0],
             added=day,
             due=day,
             last_review=day,

@@ -15,6 +15,7 @@ A content is named by a key, the one of the reviews where there is one:
 
 - ``fiqh:<unit id>`` (``fiqh:safina.aqida.01``)
 - ``anbiya:<episode id>`` (``anbiya:nuh.01``)
+- ``sira:<episode id>`` (``sira:mawlid.01``)
 - ``hadith:<collection>:<number>`` (``hadith:nawawi40:1``)
 - ``tafsir:<tafsir>:<surah>:<first verse>`` (``tafsir:jalalayn:2:255``)
 - ``tajweed:<theme>:<page>`` (``tajweed:nuraniyah:3``), language ``ar`` only
@@ -50,8 +51,8 @@ from homeassistant.helpers.storage import Store
 from homeassistant.util import dt as dt_util
 from homeassistant.util.hass_dict import HassKey
 
-from .anbiya_library import async_get_anbiya_library, starting_state
-from .const import CONF_VALIDATORS, DOMAIN
+from .anbiya_library import async_get_story_library, starting_state
+from .const import CONF_VALIDATORS, DOMAIN, STORY_MODULES
 from .fiqh_library import (
     TRUSTED,
     VALIDATION_DRAFT,
@@ -289,8 +290,8 @@ class ValidationRegistry:
             return None
         if module == "fiqh":
             return await self._fiqh(key, rest, language)
-        if module == "anbiya":
-            return await self._anbiya(key, rest, language)
+        if module in STORY_MODULES:
+            return await self._story(module, key, rest, language)
         if module == "hadith":
             return await self._hadith(key, rest, language)
         if module == MODULE_TAFSIR:
@@ -334,8 +335,10 @@ class ValidationRegistry:
             },
         )
 
-    async def _anbiya(self, key: str, episode_id: str, language: str) -> Content | None:
-        stories = await (await async_get_anbiya_library(self.hass)).async_get()
+    async def _story(
+        self, module: str, key: str, episode_id: str, language: str
+    ) -> Content | None:
+        stories = await (await async_get_story_library(self.hass, module)).async_get()
         episode = stories.episodes.get(episode_id) if stories else None
         if episode is None or not episode.has_language(language):
             return None
@@ -480,8 +483,8 @@ class ValidationRegistry:
     async def async_expand(self, item: str, language: str) -> list[str]:
         """Return the keys an item covers: one content or a whole set.
 
-        ``fiqh:safina``, ``fiqh:safina.tahara``, ``anbiya:nuh``, ``hadith:nawawi40``,
-        ``hadith:nawawi40:1-10``, ``tafsir:jalalayn:112``,
+        ``fiqh:safina``, ``fiqh:safina.tahara``, ``anbiya:nuh``, ``sira:mawlid``,
+        ``hadith:nawawi40``, ``hadith:nawawi40:1-10``, ``tafsir:jalalayn:112``,
         ``tajweed:nuraniyah:1-10``... Raises ValueError if there is none.
         """
         module, _, rest = item.partition(":")
@@ -495,10 +498,10 @@ class ValidationRegistry:
                     for uid in book.unit_ids
                     if rest == book_id or uid == rest or uid.startswith(f"{rest}.")
                 ]
-        elif module == "anbiya":
-            stories = await (await async_get_anbiya_library(self.hass)).async_get()
+        elif module in STORY_MODULES:
+            stories = await (await async_get_story_library(self.hass, module)).async_get()
             keys = [
-                f"anbiya:{eid}"
+                f"{module}:{eid}"
                 for eid in (stories.episode_ids if stories else [])
                 if eid == rest or eid.startswith(f"{rest}.")
             ]
@@ -598,8 +601,10 @@ class ValidationRegistry:
         library = await async_get_fiqh_library(self.hass)
         for book_id, book in (await library.async_load_all()).items():
             sets.append(("fiqh", book_id, book.title))
-        if stories := await (await async_get_anbiya_library(self.hass)).async_get():
-            sets += [("anbiya", p.id, p.title) for p in stories.prophets]
+        for module in STORY_MODULES:
+            library = await async_get_story_library(self.hass, module)
+            if stories := await library.async_get():
+                sets += [(module, p.id, p.title) for p in stories.prophets]
         for collection, hadiths in (await async_get_libraries(self.hass)).items():
             sets.append(("hadith", collection, hadiths.index.names))
         sets += [(MODULE_TAJWEED, theme, {}) for theme in BUILTIN_THEMES]

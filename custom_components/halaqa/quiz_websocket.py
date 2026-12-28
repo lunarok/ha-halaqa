@@ -1,4 +1,4 @@
-"""WebSocket API of the quiz, shared by the Hifz, Hadith, Fiqh and Anbiya cards.
+"""WebSocket API of the quiz, shared by the Hifz, Hadith, Fiqh, Anbiya and Sira cards.
 
 The card asks for the questions with their answers and corrects them itself,
 then sends the points: nothing is kept in Home Assistant while a quiz is in
@@ -19,9 +19,8 @@ from homeassistant.core import HomeAssistant, callback
 from homeassistant.util import dt as dt_util
 from homeassistant.util.hass_dict import HassKey
 
-from .anbiya import PREFIX as ANBIYA_PREFIX
-from .anbiya import episode_id_of, episode_key
-from .const import DOMAIN, MODULE_ANBIYA, MODULE_FIQH, MODULE_HADITH, MODULE_HIFZ
+from .anbiya import episode_id_of
+from .const import DOMAIN, MODULE_FIQH, MODULE_HADITH, MODULE_HIFZ, STORY_MODULES
 from .fiqh import PREFIX as FIQH_PREFIX
 from .fiqh import unit_id_of, unit_key
 from .fiqh_library import LANGUAGES, VALIDATION_DRAFT, VALIDATION_SOURCE
@@ -51,7 +50,7 @@ DATA_QURAN_QUIZ: HassKey[QuranQuiz] = HassKey(f"{DOMAIN}_quran_quiz")
 
 STATE_EMPTY = "empty"
 
-QUIZ_MODULES = (MODULE_HIFZ, MODULE_HADITH, MODULE_FIQH, MODULE_ANBIYA)
+QUIZ_MODULES = (MODULE_HIFZ, MODULE_HADITH, MODULE_FIQH, *STORY_MODULES)
 _TARGET = {
     vol.Required("module"): vol.In(QUIZ_MODULES),
     vol.Optional("subentry_id"): str,
@@ -103,7 +102,7 @@ def _target(
     if (
         learner is None
         or (module == MODULE_FIQH and learner.book is None)
-        or (module == MODULE_ANBIYA and learner.stories is None)
+        or (module in STORY_MODULES and learner.stories is None)
     ):
         connection.send_error(msg["id"], "unknown_learner", "Unknown learner")
         return None
@@ -114,7 +113,7 @@ def _target(
         else {
             MODULE_HIFZ: QURAN_PREFIX,
             MODULE_FIQH: FIQH_PREFIX,
-            MODULE_ANBIYA: ANBIYA_PREFIX,
+            **{name: f"{name}:" for name in STORY_MODULES},
         }[module]
     )
     return _Target(coordinator, learner, runtime.store.learner(learner.user_id), scope)
@@ -233,11 +232,11 @@ async def _async_fiqh(
     return items, maker
 
 
-async def _async_anbiya(
+async def _async_stories(
     target: _Target, language: str
 ) -> tuple[Sequence[ReviewItem], Maker]:
     stories = target.learner.stories
-    items = read_items(target.data, map(episode_key, stories.episode_ids))
+    items = read_items(target.data, map(stories.key, stories.episode_ids))
     langs = {
         i.key: language
         if stories.episodes[episode_id_of(i.key)].has_language(language)
@@ -299,8 +298,8 @@ async def ws_quiz_start(
         language = msg.get("language") or target.learner.language
         if module == MODULE_HADITH:
             found = await _async_hadith(target, language)
-        elif module == MODULE_ANBIYA:
-            found = await _async_anbiya(target, language)
+        elif module in STORY_MODULES:
+            found = await _async_stories(target, language)
         else:
             found = await _async_fiqh(target, language)
     if isinstance(found, dict):

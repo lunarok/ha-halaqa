@@ -21,7 +21,7 @@ Stored layout (``.storage/halaqa``)::
           },
           "quiz": [{"date": "...", "scope": "quran:", "questions": 10,
                     "points": 8.5, "missed": ["quran:surah:67"]}],
-          "readings": {"anbiya:nuh.01": "2026-12-27"}
+          "readings": {"anbiya:nuh.01": "2026-12-27", "sira:mawlid.01": …}
         }
       }
     }
@@ -35,7 +35,7 @@ from typing import Any, Literal
 
 # Grades given after a review (steps 2-4): "bien su", "hésitant", "oublié".
 Grade = Literal["good", "hesitant", "forgotten"]
-ReviewKind = Literal["quran", "hadith", "fiqh", "anbiya"]
+ReviewKind = Literal["quran", "hadith", "fiqh", "anbiya", "sira"]
 
 
 def _date(value: str | None) -> date | None:

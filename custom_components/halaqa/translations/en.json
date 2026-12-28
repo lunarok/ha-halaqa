@@ -36,7 +36,8 @@
             "hifz": "Hifz (memorizing the Quran)",
             "hadith": "Hadith (Nawawi, Ibn Rajab, Bulugh al-Maram)",
             "fiqh": "Fiqh (Shafi'i matn)",
-            "anbiya": "Anbiya (stories of the prophets)"
+            "anbiya": "Anbiya (stories of the prophets)",
+            "sira": "Sira (life of the Prophet Muhammad ﷺ)"
           }
         },
         "khatm": {
@@ -344,8 +345,46 @@
             "reminder_notify": "Devices or chats that get the message. Empty: only the « Reminder after the prayer » entity changes, for your automations."
           }
         },
+        "sira": {
+          "title": "Add the life of the Prophet ﷺ",
+          "description": "Read the life of the Prophet Muhammad ﷺ as told by Ibn Kathir (al-Bidaya wa-n-Nihaya) episode by episode, in Arabic with a translation. Secondary passages are folded. The translations are drafts to be checked by a teacher: the card says so.",
+          "data": {
+            "user_id": "User",
+            "language": "Translation language",
+            "days_per_episode": "Days per episode",
+            "reminder_prayer": "Reminder after the prayer",
+            "reminder_delay": "Delay after the prayer",
+            "reminder_notify": "Notify"
+          },
+          "data_description": {
+            "user_id": "Progress is saved for this Home Assistant user.",
+            "language": "Shown under the Arabic text. « Arabic only » shows only the Arabic.",
+            "days_per_episode": "A new episode every N days (1 by default). The card also lets you read ahead.",
+            "reminder_prayer": "Optional. A prayer time of Muslim Calendar: after that prayer, today's work is offered if it is not done. Empty: no reminder.",
+            "reminder_delay": "Minutes after the adhan, to leave time to pray.",
+            "reminder_notify": "Devices or chats that get the message. Empty: only the « Reminder after the prayer » entity changes, for your automations."
+          }
+        },
         "reconfigure_anbiya": {
           "title": "Change Anbiya",
+          "description": "The episodes already read are kept.",
+          "data": {
+            "language": "Translation language",
+            "days_per_episode": "Days per episode",
+            "reminder_prayer": "Reminder after the prayer",
+            "reminder_delay": "Delay after the prayer",
+            "reminder_notify": "Notify"
+          },
+          "data_description": {
+            "language": "Shown under the Arabic text. « Arabic only » shows only the Arabic.",
+            "days_per_episode": "A new episode every N days (1 by default). The card also lets you read ahead.",
+            "reminder_prayer": "Optional. A prayer time of Muslim Calendar: after that prayer, today's work is offered if it is not done. Empty: no reminder.",
+            "reminder_delay": "Minutes after the adhan, to leave time to pray.",
+            "reminder_notify": "Devices or chats that get the message. Empty: only the « Reminder after the prayer » entity changes, for your automations."
+          }
+        },
+        "reconfigure_sira": {
+          "title": "Change Sira",
           "description": "The episodes already read are kept.",
           "data": {
             "language": "Translation language",
@@ -377,7 +416,8 @@
         "no_user_available_hadith": "Every Home Assistant user already follows every hadith collection.",
         "no_user_available_fiqh": "Every Home Assistant user already follows a fiqh book.",
         "no_fiqh_book": "No fiqh book could be read.",
-        "no_user_available_anbiya": "Every Home Assistant user already reads the stories of the prophets."
+        "no_user_available_anbiya": "Every Home Assistant user already reads the stories of the prophets.",
+        "no_user_available_sira": "Every Home Assistant user already reads the life of the Prophet ﷺ."
       }
     }
   },
@@ -558,6 +598,15 @@
       },
       "anbiya_progress": {
         "name": "Stories of the prophets read"
+      },
+      "sira_new_today": {
+        "name": "Episode to read"
+      },
+      "sira_read": {
+        "name": "Episodes read"
+      },
+      "sira_progress": {
+        "name": "Life of the Prophet ﷺ read"
       }
     },
     "binary_sensor": {
@@ -575,6 +624,9 @@
       },
       "anbiya_done_today": {
         "name": "Today's Anbiya reading done"
+      },
+      "sira_done_today": {
+        "name": "Today's Sira reading done"
       }
     },
     "button": {
@@ -585,6 +637,9 @@
         "name": "Start a new khatm"
       },
       "anbiya_mark_read": {
+        "name": "Mark the episode as read"
+      },
+      "sira_mark_read": {
         "name": "Mark the episode as read"
       }
     },
@@ -730,7 +785,7 @@
       "fields": {
         "items": {
           "name": "Contents",
-          "description": "A content or a set: fiqh:safina, fiqh:safina.tahara, fiqh:safina.aqida.01, anbiya:nuh, hadith:nawawi40:1-10, tafsir:jalalayn:112, tajweed:nuraniyah:1-10."
+          "description": "A content or a set: fiqh:safina, fiqh:safina.tahara, fiqh:safina.aqida.01, anbiya:nuh, sira:mawlid, hadith:nawawi40:1-10, tafsir:jalalayn:112, tajweed:nuraniyah:1-10."
         },
         "languages": {
           "name": "Languages",

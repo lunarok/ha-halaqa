@@ -299,7 +299,7 @@ async def test_progress_of_every_module(
             unique_id=f"{module}:{uid}",
             data={"module": module, "user_id": uid, "language": "fr"},
         )
-        for module in ("hadith", "fiqh", "anbiya")
+        for module in ("hadith", "fiqh", "anbiya", "sira")
     ]
     with patch.object(HadithCoordinator, "async_download_texts"):
         await _setup(hass, _khatm(uid, "Cédric"), _hifz(uid, "Cédric"), *others)

@@ -20,7 +20,8 @@ memorize and review the Quran** at home, everyone at their own pace.
 - [13. Have the contents validated by a teacher](#13-have-the-contents-validated-by-a-teacher)
 - [14. Quiz: test what you know](#14-quiz-test-what-you-know)
 - [15. Anbiya: the stories of the prophets](#15-anbiya-the-stories-of-the-prophets)
-- [16. FAQ](#16-faq)
+- [16. Sira: the life of the Prophet ﷺ](#16-sira-the-life-of-the-prophet-)
+- [17. FAQ](#17-faq)
 
 ---
 
@@ -48,6 +49,7 @@ integration page, click **Add a device**, then choose:
    - **Hadith**: a hadith collection (Nawawi, Ibn Rajab, Bulugh al-Maram);
    - **Fiqh**: a Shafi'i fiqh matn (Safina, Abu Shuja', Hadramiyya);
    - **Anbiya**: the stories of the prophets by Ibn Kathir;
+   - **Sira**: the life of the Prophet Muhammad ﷺ by Ibn Kathir;
 2. the Home Assistant **user**;
 3. the module's settings (see below).
 
@@ -63,7 +65,7 @@ and added again.
 ### Offer the portion after a prayer
 
 With the [Muslim Calendar](https://github.com/lunarok/muslim_calendar)
-integration, each device (khatm, hifz, hadith, fiqh, anbiya) can offer today's work
+integration, each device (khatm, hifz, hadith, fiqh, anbiya, sira) can offer today's work
 after a prayer. The settings are in **⋮ → Reconfigure**:
 
 | Setting | What it does |
@@ -826,7 +828,7 @@ data:
 
 ## 14. Quiz: test what you know
 
-The **Hifz**, **Hadith**, **Fiqh** and **Anbiya** cards have a **🎯 Quiz** button. It asks
+The **Hifz**, **Hadith**, **Fiqh**, **Anbiya** and **Sira** cards have a **🎯 Quiz** button. It asks
 5, 10 or 20 questions on what you have **already learned**, more often on your
 weak points (forgotten, hesitant).
 
@@ -835,12 +837,12 @@ weak points (forgotten, hesitant).
 | Hifz | the next verse, the missing word, the surah of a verse |
 | Hadith | how the hadith goes on, the title of a hadith read in Arabic |
 | Fiqh | name from memory the elements of a list (« the obligations of wudu' are six »), say how many there are, or recite the section when it has no list |
-| Anbiya | what the story says, on the episodes read |
+| Anbiya, Sira | what the story says, on the episodes read |
 
 - Multiple-choice questions are corrected by the card. For a list or a text to
   recite, you say yourself what you had found, once the answer is shown.
 - In hifz, hadith and fiqh, the questions come from the texts themselves,
-  without AI. For **Anbiya**, they were written beforehand by an AI, like the
+  without AI. For **Anbiya** and **Sira**, they were written beforehand by an AI, like the
   translations: they are to be checked too, and the validation card shows them
   with the episode. A fiqh list is
   only asked when the number of elements found is the one the text announces.
@@ -876,8 +878,7 @@ episodes), **Shamwil** (5 episodes), **Dawud** (11 episodes), **Sulayman** (16
 episodes), **Sha'ya** (2 episodes), **Irmiya** (7 episodes), **Danyal** (3
 episodes), **'Uzayr** (5 episodes), **Zakariyya and Yahya** (8 episodes) and
 **'Isa** (42 episodes). The series is complete, from Adam to 'Isa. The life of
-the Prophet Muhammad - may Allah bless him and grant him peace - is not part of
-it: it will have its own module.
+the Prophet Muhammad ﷺ has its own module, [Sira](#16-sira-the-life-of-the-prophet-).
 
 > ⚠️ The translations are **drafts** made by an AI, to be checked by a teacher.
 > The card says so under each episode, and
@@ -916,7 +917,30 @@ The **🎯 Quiz** asks multiple-choice questions on the episodes marked as read.
 The text is hidden during the quiz. The answer comes with the passage that holds
 it, and the episodes missed are listed at the end, to be read again.
 
-## 16. FAQ
+## 16. Sira: the life of the Prophet ﷺ
+
+The Sira module (سيرة) has you read the life of the Prophet Muhammad ﷺ by **Ibn
+Kathir**. It is the next part of the same book, *al-Bidaya wa-n-Nihaya*, and it
+reads **like [Anbiya](#15-anbiya-the-stories-of-the-prophets)**: an episode every
+N days, in Arabic with a translation, secondary passages folded, a quiz on the
+episodes read. The settings and entities are the same, and progress is separate.
+
+The sira is long: it arrives **chapter by chapter**, with the updates. New
+episodes are added at the end and change nothing in what you have read. Chapters
+available:
+
+1. **His noble lineage ﷺ** (6 episodes): his names, his forefathers, his lineage
+   up to 'Adnan.
+
+> ⚠️ The translations and the questions are **drafts** made by an AI, to be
+> checked by a teacher.
+
+```yaml
+type: custom:halaqa-sira-card
+language: en # same options as the Anbiya card
+```
+
+## 17. FAQ
 
 **The card says « You are not a Halaqa learner yet ».**
 Add a device of that module for this user (§ 2), or pick a learner in the

@@ -21,7 +21,8 @@ kecepatannya.
 - [13. Pengesahan konten oleh guru](#13-pengesahan-konten-oleh-guru)
 - [14. Kuis: menguji yang sudah dipelajari](#14-kuis-menguji-yang-sudah-dipelajari)
 - [15. Anbiya: kisah para nabi](#15-anbiya-kisah-para-nabi)
-- [16. Pertanyaan umum](#16-pertanyaan-umum)
+- [16. Sira: riwayat hidup Nabi ﷺ](#16-sira-riwayat-hidup-nabi-)
+- [17. Pertanyaan umum](#17-pertanyaan-umum)
 
 ---
 
@@ -50,6 +51,7 @@ pilih:
    - **Hadits**: kumpulan hadits (Nawawi, Ibnu Rajab, Bulughul Maram);
    - **Fikih**: matan fikih Syafi'i (Safinah, Abu Syuja', Hadhramiyyah);
    - **Anbiya**: kisah para nabi karya Ibnu Katsir;
+   - **Sira**: riwayat hidup Nabi Muhammad ﷺ karya Ibnu Katsir;
 2. **pengguna** Home Assistant;
 3. pengaturan modul (lihat di bawah).
 
@@ -65,7 +67,7 @@ meskipun perangkat dihapus lalu ditambahkan kembali.
 ### Mengingatkan bacaan setelah salat
 
 Dengan integrasi [Muslim Calendar](https://github.com/lunarok/muslim_calendar),
-setiap perangkat (khatam, hifz, hadits, fikih, anbiya) dapat mengingatkan tugas hari
+setiap perangkat (khatam, hifz, hadits, fikih, anbiya, sira) dapat mengingatkan tugas hari
 ini setelah salat. Pengaturannya ada di **⋮ → Konfigurasi ulang**:
 
 | Pengaturan | Fungsi |
@@ -840,7 +842,7 @@ data:
 
 ## 14. Kuis: menguji yang sudah dipelajari
 
-Kartu **Hifz**, **Hadith**, **Fiqh** dan **Anbiya** memiliki tombol **🎯 Kuis**. Kuis
+Kartu **Hifz**, **Hadith**, **Fiqh**, **Anbiya** dan **Sira** memiliki tombol **🎯 Kuis**. Kuis
 memberi 5, 10 atau 20 pertanyaan tentang apa yang **sudah dipelajari**, lebih
 sering tentang yang masih lemah (lupa, ragu-ragu).
 
@@ -849,12 +851,12 @@ sering tentang yang masih lemah (lupa, ragu-ragu).
 | Hifz | ayat berikutnya, kata yang hilang, nama surah dari sebuah ayat |
 | Hadith | kelanjutan hadits, judul hadits yang dibaca dalam bahasa Arab |
 | Fiqh | menyebutkan di luar kepala isi sebuah daftar (« fardhu wudhu ada enam »), menyebutkan jumlahnya, atau membacakan pasal yang tidak memiliki daftar |
-| Anbiya | apa yang dikatakan kisahnya, dari episode yang sudah dibaca |
+| Anbiya, Sira | apa yang dikatakan kisahnya, dari episode yang sudah dibaca |
 
 - Pertanyaan pilihan ganda dikoreksi oleh kartu. Untuk daftar atau teks yang
   dibacakan, Anda sendiri yang menilai setelah jawaban ditampilkan.
 - Pada hifz, hadits, dan fikih, pertanyaan diambil dari teksnya sendiri, tanpa
-  AI. Pada **Anbiya**, pertanyaan ditulis sebelumnya oleh AI, seperti
+  AI. Pada **Anbiya** dan **Sira**, pertanyaan ditulis sebelumnya oleh AI, seperti
   terjemahannya: ini juga perlu diperiksa, dan kartu pengesahan menampilkannya
   bersama episodenya. Daftar fikih hanya
   ditanyakan jika jumlah isinya sama dengan jumlah yang disebut dalam teks.
@@ -888,8 +890,8 @@ episode), **Hizqil** (2 episode), **al-Yasa'** (2 episode), **Syamwil** (5
 episode), **Dawud** (11 episode), **Sulaiman** (16 episode), **Sya'ya** (2
 episode), **Irmiya** (7 episode), **Danyal** (3 episode), **'Uzair** (5
 episode), **Zakariyya dan Yahya** (8 episode), dan **'Isa** (42 episode).
-Rangkaian ini lengkap, dari Adam sampai 'Isa. Kehidupan Nabi Muhammad
-shallallahu 'alaihi wa sallam tidak termasuk: akan ada modul tersendiri.
+Rangkaian ini lengkap, dari Adam sampai 'Isa. Riwayat hidup Nabi
+Muhammad ﷺ ada di modul tersendiri, [Sira](#16-sira-riwayat-hidup-nabi-).
 
 > ⚠️ Terjemahannya masih **draf** buatan AI yang perlu diperiksa oleh guru. Kartu
 > menampilkannya di bawah setiap episode, dan
@@ -928,7 +930,29 @@ dibaca. Selama kuis, teksnya disembunyikan. Jawaban ditampilkan bersama bagian
 teks yang memuatnya, dan episode yang salah dijawab didaftar di akhir untuk dibaca
 lagi.
 
-## 16. Pertanyaan umum
+## 16. Sira: riwayat hidup Nabi ﷺ
+
+Modul Sira (سيرة) mengajak membaca riwayat hidup Nabi Muhammad ﷺ karya **Ibnu
+Katsir**. Ini lanjutan dari kitab yang sama, *al-Bidayah wan-Nihayah*, dan dibaca
+**seperti [Anbiya](#15-anbiya-kisah-para-nabi)**: satu episode setiap N hari, dalam
+bahasa Arab dengan terjemahan, bagian sekunder dilipat, dan kuis tentang episode
+yang sudah dibaca. Pengaturan dan entitasnya sama, dan kemajuannya terpisah.
+
+Sirah ini panjang: isinya datang **bab demi bab** bersama pembaruan. Episode baru
+ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
+
+1. **Nasabnya yang mulia ﷺ** (6 episode): nama-namanya, leluhurnya, dan nasabnya
+   sampai 'Adnan.
+
+> ⚠️ Terjemahan dan pertanyaannya masih **draf** buatan AI yang perlu diperiksa
+> oleh guru.
+
+```yaml
+type: custom:halaqa-sira-card
+language: id # opsi yang sama dengan kartu Anbiya
+```
+
+## 17. Pertanyaan umum
 
 **Kartu menampilkan « Anda belum menjadi pembaca Halaqa ».**
 Tambahkan perangkat modul tersebut untuk pengguna ini (§ 2), atau pilih

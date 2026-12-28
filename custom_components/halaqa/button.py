@@ -7,6 +7,7 @@ from homeassistant.core import HomeAssistant
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 
 from . import HalaqaConfigEntry
+from .const import STORY_MODULES
 from .entity import HalaqaAnbiyaEntity, HalaqaLearnerEntity
 
 
@@ -25,12 +26,13 @@ async def async_setup_entry(
             ],
             config_subentry_id=subentry_id,
         )
-    anbiya = entry.runtime_data.anbiya
-    for subentry_id in anbiya.module_subentries():
-        async_add_entities(
-            [EpisodeReadButton(anbiya, subentry_id, "anbiya_mark_read")],
-            config_subentry_id=subentry_id,
-        )
+    for module in STORY_MODULES:
+        reading = getattr(entry.runtime_data, module)
+        for subentry_id in reading.module_subentries():
+            async_add_entities(
+                [EpisodeReadButton(reading, subentry_id, f"{module}_mark_read")],
+                config_subentry_id=subentry_id,
+            )
 
 
 class MarkReadButton(HalaqaLearnerEntity, ButtonEntity):

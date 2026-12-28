@@ -50,6 +50,7 @@ from .const import (
     MODULE_HADITH,
     MODULE_HIFZ,
     MODULE_KHATM,
+    MODULE_SIRA,
     MODULES,
 )
 from .hifz import Passage
@@ -180,7 +181,7 @@ class GetProgressHandler(_HalaqaHandler):
     description = (
         "Gets a person's progress in Halaqa and what is left to do today: Quran "
         "reading (khatm), Quran memorization and revision (hifz), hadiths, fiqh, "
-        "stories of the prophets (anbiya). "
+        "stories of the prophets (anbiya), life of the Prophet Muhammad (sira). "
         "Use it for questions such as 'where am I in my hifz?' or 'what do I have "
         "to revise today?'"
     )
@@ -313,6 +314,7 @@ _FACTS: Final = {
     MODULE_HADITH: _hadith_facts,
     MODULE_FIQH: _fiqh_facts,
     MODULE_ANBIYA: _anbiya_facts,
+    MODULE_SIRA: _anbiya_facts,
 }
 
 

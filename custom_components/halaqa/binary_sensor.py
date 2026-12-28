@@ -7,6 +7,7 @@ from homeassistant.core import HomeAssistant
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 
 from . import HalaqaConfigEntry
+from .const import STORY_MODULES
 from .entity import (
     HalaqaAnbiyaEntity,
     HalaqaFiqhEntity,
@@ -46,12 +47,13 @@ async def async_setup_entry(
             [FiqhDoneSensor(fiqh, subentry_id, "fiqh_done_today")],
             config_subentry_id=subentry_id,
         )
-    anbiya = entry.runtime_data.anbiya
-    for subentry_id in anbiya.module_subentries():
-        async_add_entities(
-            [AnbiyaDoneSensor(anbiya, subentry_id, "anbiya_done_today")],
-            config_subentry_id=subentry_id,
-        )
+    for module in STORY_MODULES:
+        reading = getattr(entry.runtime_data, module)
+        for subentry_id in reading.module_subentries():
+            async_add_entities(
+                [AnbiyaDoneSensor(reading, subentry_id, f"{module}_done_today")],
+                config_subentry_id=subentry_id,
+            )
 
 
 class PortionDoneSensor(HalaqaLearnerEntity, BinarySensorEntity):

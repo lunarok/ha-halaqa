@@ -209,7 +209,7 @@ const STRINGS = {
 export type AnbiyaKey = keyof (typeof STRINGS)["en"];
 type Lang = keyof typeof STRINGS;
 
-function lang(code: string | undefined): Lang {
+export function langOf(code: string | undefined): Lang {
   const short = (code || "en").split("-")[0] as Lang;
   return short in STRINGS ? short : "en";
 }
@@ -219,7 +219,7 @@ export function abt(
   key: AnbiyaKey,
   vars: Record<string, string | number> = {},
 ): string {
-  let text: string = STRINGS[lang(code)][key] ?? STRINGS.en[key];
+  let text: string = STRINGS[langOf(code)][key] ?? STRINGS.en[key];
   for (const [name, value] of Object.entries(vars)) {
     text = text.replace(`{${name}}`, String(value));
   }

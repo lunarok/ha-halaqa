@@ -36,7 +36,8 @@
             "hifz": "الحفظ (حفظ القرآن)",
             "hadith": "الحديث (النووية، زوائد ابن رجب، بلوغ المرام)",
             "fiqh": "الفقه (متن شافعي)",
-            "anbiya": "Anbiya (قصص الأنبياء)"
+            "anbiya": "Anbiya (قصص الأنبياء)",
+            "sira": "Sira (سيرة النبي محمد ﷺ)"
           }
         },
         "khatm": {
@@ -344,8 +345,46 @@
             "reminder_notify": "الأجهزة أو المحادثات التي تصلها الرسالة. فارغ: يتغير كيان «تذكير بعد الصلاة» فقط، لاستعماله في الأتمتة."
           }
         },
+        "sira": {
+          "title": "إضافة سيرة النبي ﷺ",
+          "description": "قراءة سيرة النبي محمد ﷺ لابن كثير (البداية والنهاية) حلقة حلقة، بالعربية مع ترجمة. المقاطع الثانوية مطوية. الترجمات مسودات تحتاج إلى مراجعة معلم، والبطاقة تبين ذلك.",
+          "data": {
+            "user_id": "المستخدم",
+            "language": "لغة الترجمة",
+            "days_per_episode": "عدد الأيام لكل حلقة",
+            "reminder_prayer": "تذكير بعد الصلاة",
+            "reminder_delay": "المدة بعد الصلاة",
+            "reminder_notify": "إرسال إشعار إلى"
+          },
+          "data_description": {
+            "user_id": "يُحفظ التقدّم لهذا المستخدم في Home Assistant.",
+            "language": "تظهر تحت النص العربي. «العربية فقط» تعرض النص العربي وحده.",
+            "days_per_episode": "حلقة جديدة كل N يوم (1 افتراضيا). وتتيح البطاقة القراءة مسبقا.",
+            "reminder_prayer": "اختياري. وقت صلاة من Muslim Calendar: بعد هذه الصلاة يُعرض عمل اليوم إن لم يُنجز. فارغ: بلا تذكير.",
+            "reminder_delay": "عدد الدقائق بعد الأذان، لترك وقت للصلاة.",
+            "reminder_notify": "الأجهزة أو المحادثات التي تصلها الرسالة. فارغ: يتغير كيان «تذكير بعد الصلاة» فقط، لاستعماله في الأتمتة."
+          }
+        },
         "reconfigure_anbiya": {
           "title": "تعديل Anbiya",
+          "description": "تبقى الحلقات المقروءة محفوظة.",
+          "data": {
+            "language": "لغة الترجمة",
+            "days_per_episode": "عدد الأيام لكل حلقة",
+            "reminder_prayer": "تذكير بعد الصلاة",
+            "reminder_delay": "المدة بعد الصلاة",
+            "reminder_notify": "إرسال إشعار إلى"
+          },
+          "data_description": {
+            "language": "تظهر تحت النص العربي. «العربية فقط» تعرض النص العربي وحده.",
+            "days_per_episode": "حلقة جديدة كل N يوم (1 افتراضيا). وتتيح البطاقة القراءة مسبقا.",
+            "reminder_prayer": "اختياري. وقت صلاة من Muslim Calendar: بعد هذه الصلاة يُعرض عمل اليوم إن لم يُنجز. فارغ: بلا تذكير.",
+            "reminder_delay": "عدد الدقائق بعد الأذان، لترك وقت للصلاة.",
+            "reminder_notify": "الأجهزة أو المحادثات التي تصلها الرسالة. فارغ: يتغير كيان «تذكير بعد الصلاة» فقط، لاستعماله في الأتمتة."
+          }
+        },
+        "reconfigure_sira": {
+          "title": "تعديل Sira",
           "description": "تبقى الحلقات المقروءة محفوظة.",
           "data": {
             "language": "لغة الترجمة",
@@ -377,7 +416,8 @@
         "no_user_available_hadith": "كل مستخدمي Home Assistant يتابعون كل مجموعات الأحاديث بالفعل.",
         "no_user_available_fiqh": "كل مستخدمي Home Assistant يتابعون كتاب فقه بالفعل.",
         "no_fiqh_book": "تعذّرت قراءة أي كتاب فقه.",
-        "no_user_available_anbiya": "جميع مستخدمي Home Assistant يقرؤون قصص الأنبياء بالفعل."
+        "no_user_available_anbiya": "جميع مستخدمي Home Assistant يقرؤون قصص الأنبياء بالفعل.",
+        "no_user_available_sira": "جميع مستخدمي Home Assistant يقرؤون سيرة النبي ﷺ بالفعل."
       }
     }
   },
@@ -558,6 +598,15 @@
       },
       "anbiya_progress": {
         "name": "المقروء من قصص الأنبياء"
+      },
+      "sira_new_today": {
+        "name": "الحلقة المطلوب قراءتها"
+      },
+      "sira_read": {
+        "name": "الحلقات المقروءة"
+      },
+      "sira_progress": {
+        "name": "المقروء من سيرة النبي ﷺ"
       }
     },
     "binary_sensor": {
@@ -575,6 +624,9 @@
       },
       "anbiya_done_today": {
         "name": "اكتملت قراءة Anbiya لهذا اليوم"
+      },
+      "sira_done_today": {
+        "name": "اكتملت قراءة Sira لهذا اليوم"
       }
     },
     "button": {
@@ -585,6 +637,9 @@
         "name": "بدء ختمة جديدة"
       },
       "anbiya_mark_read": {
+        "name": "تعليم الحلقة كمقروءة"
+      },
+      "sira_mark_read": {
         "name": "تعليم الحلقة كمقروءة"
       }
     },
@@ -730,7 +785,7 @@
       "fields": {
         "items": {
           "name": "المحتوى",
-          "description": "عنصر واحد أو مجموعة: fiqh:safina أو fiqh:safina.tahara أو fiqh:safina.aqida.01, anbiya:nuh أو hadith:nawawi40:1-10 أو tafsir:jalalayn:112 أو tajweed:nuraniyah:1-10."
+          "description": "عنصر واحد أو مجموعة: fiqh:safina أو fiqh:safina.tahara أو fiqh:safina.aqida.01, anbiya:nuh أو sira:mawlid أو hadith:nawawi40:1-10 أو tafsir:jalalayn:112 أو tajweed:nuraniyah:1-10."
         },
         "languages": {
           "name": "اللغات",

@@ -20,7 +20,8 @@ Halaqa (حلقة, « cercle d'étude ») est une intégration Home Assistant pou
 - [13. Faire valider les contenus par un enseignant](#13-faire-valider-les-contenus-par-un-enseignant)
 - [14. Quiz : tester ce que l'on sait](#14-quiz--tester-ce-que-lon-sait)
 - [15. Anbiya : les histoires des prophètes](#15-anbiya--les-histoires-des-prophètes)
-- [16. Questions fréquentes](#16-questions-fréquentes)
+- [16. Sira : la vie du Prophète ﷺ](#16-sira--la-vie-du-prophète-)
+- [17. Questions fréquentes](#17-questions-fréquentes)
 
 ---
 
@@ -49,6 +50,7 @@ a la sienne. Sur la page de l'intégration, cliquez sur **Ajouter un
    - **Hadith** : un recueil de hadiths (Nawawi, Ibn Rajab, Bulugh al-Maram) ;
    - **Fiqh** : un matn de fiqh chafiite (Safina, Abu Shuja', Hadramiyya) ;
    - **Anbiya** : les histoires des prophètes d'Ibn Kathir ;
+   - **Sira** : la vie du Prophète Muḥammad ﷺ par Ibn Kathir ;
 2. l'**utilisateur** Home Assistant concerné ;
 3. les réglages du module (voir plus bas).
 
@@ -65,7 +67,7 @@ conservée, même si l'on supprime puis recrée l'équipement.
 ### Proposer la portion après une prière
 
 Avec l'intégration [Muslim Calendar](https://github.com/lunarok/muslim_calendar),
-chaque équipement (khatm, hifz, hadith, fiqh, anbiya) peut proposer le travail du
+chaque équipement (khatm, hifz, hadith, fiqh, anbiya, sira) peut proposer le travail du
 jour après une prière. Les réglages sont dans **⋮ → Reconfigurer** :
 
 | Réglage | Rôle |
@@ -847,7 +849,7 @@ data:
 
 ## 14. Quiz : tester ce que l'on sait
 
-Les cartes **Hifz**, **Hadith**, **Fiqh** et **Anbiya** ont un bouton **🎯 Quiz**. Il pose
+Les cartes **Hifz**, **Hadith**, **Fiqh**, **Anbiya** et **Sira** ont un bouton **🎯 Quiz**. Il pose
 5, 10 ou 20 questions sur ce que vous avez **déjà appris**, en donnant plus de
 chances à vos points faibles (oubliés, hésitants).
 
@@ -856,13 +858,13 @@ chances à vos points faibles (oubliés, hésitants).
 | Hifz | le verset suivant, le mot manquant, la sourate d'un verset |
 | Hadith | la suite du hadith, le titre d'un hadith lu en arabe |
 | Fiqh | citer de mémoire les éléments d'une liste (« les obligations du wudû' sont six »), dire combien il y en a, ou réciter le fasl quand il n'a pas de liste |
-| Anbiya | ce que dit le récit, sur les épisodes lus |
+| Anbiya, Sira | ce que dit le récit, sur les épisodes lus |
 
 - Les questions à choix sont corrigées par la carte. Pour une liste ou un
   texte à réciter, c'est vous qui dites ce que vous aviez trouvé, après avoir
   affiché la réponse.
 - En hifz, hadith et fiqh, les questions sont tirées des textes eux-mêmes,
-  sans IA. Pour **Anbiya**, elles ont été écrites à l'avance par une IA, comme
+  sans IA. Pour **Anbiya** et **Sira**, elles ont été écrites à l'avance par une IA, comme
   les traductions : elles sont à faire relire, et la carte de validation les
   montre avec l'épisode. Une liste de fiqh
   n'est posée que si le nombre d'éléments trouvés est celui que le texte
@@ -900,8 +902,7 @@ détruits** (2 épisodes), **Les gens de Yā-Sīn** (3 épisodes), **Yūnus** (7
 épisodes), **Shaʿyā** (2 épisodes), **Irmiyā** (7 épisodes), **Dānyāl** (3
 épisodes), **ʿUzayr** (5 épisodes), **Zakariyyā et Yaḥyā** (8 épisodes) et
 **ʿĪsā** (42 épisodes). La série est complète, d'Ādam à ʿĪsā. La vie du Prophète
-Muḥammad - qu'Allah prie sur lui et le salue - n'en fait pas partie : elle aura
-son propre module.
+Muḥammad ﷺ a son propre module, [Sira](#16-sira--la-vie-du-prophète-).
 
 > ⚠️ Les traductions sont des **brouillons** faits par une IA, à faire relire par
 > un enseignant. La carte l'indique sous chaque épisode, et la
@@ -940,7 +941,30 @@ Le **🎯 Quiz** pose des questions à choix sur les épisodes marqués comme lu
 Pendant le quiz, le texte est masqué. La réponse est donnée avec le passage qui
 la contient, et les épisodes manqués sont listés à la fin pour être relus.
 
-## 16. Questions fréquentes
+## 16. Sira : la vie du Prophète ﷺ
+
+Le module Sira (سيرة) fait lire la vie du Prophète Muḥammad ﷺ par **Ibn Kathir**.
+C'est la suite du même livre, *al-Bidaya wa-n-Nihaya*, et le module se lit **comme
+[Anbiya](#15-anbiya--les-histoires-des-prophètes)** : un épisode tous les N jours,
+en arabe avec une traduction, passages secondaires repliés, quiz sur les épisodes
+lus. Les réglages et les entités sont les mêmes, et la progression est séparée.
+
+La sira est longue : elle arrive **chapitre par chapitre**, au fil des mises à
+jour. Les nouveaux épisodes s'ajoutent à la suite, sans rien changer à ce que
+vous avez lu. Chapitres disponibles :
+
+1. **Sa noble lignée ﷺ** (6 épisodes) : ses noms, ses aïeux, sa lignée jusqu'à
+   ʿAdnān.
+
+> ⚠️ Les traductions et les questions sont des **brouillons** faits par une IA, à
+> faire relire par un enseignant.
+
+```yaml
+type: custom:halaqa-sira-card
+language: fr # mêmes options que la carte Anbiya
+```
+
+## 17. Questions fréquentes
 
 **La carte dit « Vous n'êtes pas encore lecteur Halaqa ».**
 Ajoutez un équipement du module voulu pour cet utilisateur (§ 2), ou
