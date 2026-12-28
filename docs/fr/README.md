@@ -1003,6 +1003,8 @@ vous avez lu. Chapitres disponibles :
     et son portrait du Prophète ﷺ, les bergers.
 26. **L'entrée à Médine** (8 épisodes) : l'attente des Anṣār, « La pleine lune s'est levée sur nous »,
     Qubāʾ, la chamelle, la maison d'Abū Ayyūb, le mérite des Anṣār et de Médine.
+27. **Les débuts de la première année** (8 épisodes) : le calendrier de l'hégire, la mosquée de Qubāʾ,
+    l'islam de ʿAbd Allāh ibn Salām, Ḥuyayy ibn Akhṭab, les premiers sermons.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

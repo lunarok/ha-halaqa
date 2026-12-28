@@ -981,6 +981,8 @@ available:
     Ma'bad and her description of the Prophet ﷺ, the shepherds.
 26. **The entry into Medina** (8 episodes): the waiting of the Ansar, "The full moon has risen upon us",
     Quba', the she-camel, the house of Abu Ayyub, the merit of the Ansar and of Medina.
+27. **The opening of the first year** (8 episodes): the hijra calendar, the mosque of Quba',
+    the Islam of 'Abd Allah ibn Salam, Huyayy ibn Akhtab, the first sermons.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
