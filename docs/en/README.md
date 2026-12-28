@@ -1031,6 +1031,7 @@ available:
 60. **The poems of the Trench and Qurayza** (4 episodes): Dirar, Ka'b ibn Malik, Hassan ibn Thabit.
 61. **Abu Rafi' and Khalid ibn Sufyan** (3 episodes): the two missions, the staff of 'Abd Allah ibn Unays.
 62. **'Amr with the Negus, the marriage of Umm Habiba** (3 episodes): the Islam of 'Amr ibn al-'As, the Negus holds the marriage.
+63. **The marriage of Zaynab bint Jahsh and the veil** (3 episodes): Zayd and Zaynab, the coming down of the veil, the merit of Zaynab.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

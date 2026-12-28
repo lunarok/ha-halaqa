@@ -1053,6 +1053,7 @@ vous avez lu. Chapitres disponibles :
 60. **Les poèmes du Fossé et de Qurayẓa** (4 épisodes) : Ḍirār, Kaʿb ibn Mālik, Ḥassān ibn Thābit.
 61. **Abū Rāfiʿ et Khālid ibn Sufyān** (3 épisodes) : les deux missions, le bâton de ʿAbd Allāh ibn Unays.
 62. **ʿAmr chez le Négus, le mariage d'Umm Ḥabība** (3 épisodes) : l'islam de ʿAmr ibn al-ʿĀṣ, le Négus célèbre le mariage.
+63. **Le mariage de Zaynab bint Jaḥsh et le voile** (3 épisodes) : Zayd et Zaynab, la descente du voile, le mérite de Zaynab.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
