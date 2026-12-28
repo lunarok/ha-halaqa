@@ -1066,6 +1066,7 @@ available:
 95. **The delegation of Thaqif and the demolition of al-Lat** (8 episodes): the martyrdom of 'Urwa ibn Mas'ud, "no good in a religion without prayer", 'Uthman ibn Abi al-'As, al-Mughira and the pickaxe, the document for Thaqif.
 96. **The death of Ibn Ubayy and the hajj of Abu Bakr** (6 episodes): the prayer over Ibn Ubayy, the days of the Ansar by Hassan, the surah Bara'a, the heralds of Mina, the events of the year nine.
 97. **The delegations: Muzayna, Tamim and 'Abd al-Qays** (8 episodes): the year of the delegations, the orator and the poet of Tamim, "in eloquence there is magic", al-Ashajj, al-Jarud.
+98. **Thumama, Musaylima and the delegation of Najran** (9 episodes): Thumama tied in the mosque, the dream of the two bracelets, Musaylima's letter, the bishop of Najran, the exchange of curses avoided.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
