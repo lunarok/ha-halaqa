@@ -1029,6 +1029,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 48. **Para syuhada Uhud** (8 episode): shalat, Shafiyyah, penguburan, ayah Jabir, burung-burung hijau.
 49. **Kembali ke Madinah dan Hamra' al-Asad** (7 episode): Hamnah, tangisan atas Hamzah, para terluka yang berangkat lagi, Ma'bad.
 50. **Syair-syair Uhud dan akhir tahun ke-3** (6 episode): Hassan, Ka'b bin Malik, 'Abdullah bin Rawahah, Shafiyyah.
+51. **Tahun ke-4: Abu Salamah dan ar-Raji'** (8 episode): 'Ashim dilindungi tawon, Zaid bin ad-Datsinah, dua rakaat Khubaib.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

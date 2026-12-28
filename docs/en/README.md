@@ -1019,6 +1019,7 @@ available:
 48. **The martyrs of Uhud** (8 episodes): the prayer, Safiyya, the burial, Jabir's father, the green birds.
 49. **The return to Medina and Hamra' al-Asad** (7 episodes): Hamna, the weeping for Hamza, the wounded setting out again, Ma'bad.
 50. **The poems of Uhud and the end of year 3** (6 episodes): Hassan, Ka'b ibn Malik, 'Abd Allah ibn Rawaha, Safiyya.
+51. **Year 4: Abu Salama and ar-Raji'** (8 episodes): 'Asim protected by the wasps, Zayd ibn ad-Dathina, the two rak'as of Khubayb.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
