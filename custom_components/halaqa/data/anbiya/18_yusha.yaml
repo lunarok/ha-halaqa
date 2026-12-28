@@ -1,0 +1,766 @@
+format: halaqa-anbiya/1
+prophet:
+  id: yusha
+  order: 18
+  title:
+    ar: يوشع عليه السلام
+    fr: Yusha (Josué)
+    en: Yusha' (Joshua)
+    id: Yusya'
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 1, p. 319-325, Le Caire 1348 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-27'
+    license: CC-BY-SA-4.0
+episodes:
+- id: yusha.01
+  title:
+    ar: نبوة يوشع
+    fr: Yūshaʿ, prophète après Mūsā
+    en: Yusha', a prophet after Musa
+    id: Yusya', nabi sesudah Musa
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 319
+    quran_refs:
+    - 18:60
+    - 18:62
+    text_ar: §ذكر نبوة يوشع وقيامه بأعباء بنى إسرائيل بعد موسى وهارون عليهما السلام§ هو يوشع بن نون بن أفراثيم يوسف بن يعقوب بن إسحاق بن إبراهيم الخليل عليهم السلام وأهل الكتاب يقولون يوشع بن عم هود وقد ذكره الله تعالى في القرآن غير مصرح باسمه في قصة الخضر كما تقدم من قوله (﴿وَإِذْ قالَ مُوسى لِفَتاهُ﴾ * ﴿فَلَمّا جاوَزا قالَ لِفَتاهُ﴾) وقدمنا ما ثبت في الصحيح من رواية أبى ابن كعب رضي الله عنه عن النبي ﷺ من أنه يوشع بن نون وهو متفق على نبوته عند أهل الكتاب فان طائفة منهم وهم السامرة لا يقرون بنبوة أحد بعد موسى الا يوشع بن نون لانه مصرح به في التوراة ويكفرون بما وراءه وهو الحق من ربهم فعليهم لعائن الله المتتابعة الى يوم القيامة.
+    text:
+      fr: 'Mention de la prophétie de Yūshaʿ et de la charge des fils d''Israël qu''il assuma après Mūsā et Hārūn, sur eux deux la paix
+
+
+        C''est Yūshaʿ ibn Nūn ibn Afrāthīm [lire : ibn] Yūsuf ibn Yaʿqūb ibn Isḥāq ibn Ibrāhīm, l''ami intime, sur eux la paix. Les gens du Livre disent : Yūshaʿ, le cousin paternel de Hūd. Allah le Très-Haut l''a mentionné dans le Coran, sans dire son nom, dans le récit d''al-Khaḍir, comme on l''a vu dans Sa parole ({Et quand Mūsā dit à son jeune compagnon} * {Quand ils furent allés plus loin, il dit à son jeune compagnon}). Nous avons cité plus haut ce qui est établi dans le Recueil authentique, de la version d''Ubayy ibn Kaʿb, qu''Allah l''agrée, d''après le Prophète, qu''Allah prie sur lui et le salue : que c''est Yūshaʿ ibn Nūn. Sa prophétie est objet d''accord chez les gens du Livre. Un groupe d''entre eux, les Samaritains, ne reconnaissent la prophétie de personne après Mūsā, sauf Yūshaʿ ibn Nūn, parce qu''il est explicitement nommé dans la Torah. Ils mécroient à ce qui est au-delà, alors que c''est la vérité venant de leur Seigneur. Que sur eux soient les malédictions d''Allah, l''une après l''autre, jusqu''au jour de la résurrection !'
+      en: 'Mention of the prophethood of Yusha'' and of his bearing the burdens of the children of Israel after Musa and Harun, upon them both be peace
+
+
+        He is Yusha'' ibn Nun ibn Afrathim [read: ibn] Yusuf ibn Ya''qub ibn Ishaq ibn Ibrahim, the close friend, upon them be peace. The people of the Book say: Yusha'', the paternal cousin of Hud. Allah the Exalted mentioned him in the Qur''an, without stating his name, in the story of al-Khadir, as was seen before in His words ({And when Musa said to his young companion} * {When they had gone further, he said to his young companion}). We cited before what is established in the Sahih, from the version of Ubayy ibn Ka''b, may Allah be pleased with him, from the Prophet, may Allah bless him and grant him peace: that he is Yusha'' ibn Nun. His prophethood is agreed upon among the people of the Book. A group of them, the Samaritans, do not acknowledge the prophethood of anyone after Musa except Yusha'' ibn Nun, because he is named explicitly in the Torah. They disbelieve in what is beyond it, though it is the truth from their Lord. On them be the curses of Allah, one after another, until the day of resurrection!'
+      id: 'Penyebutan kenabian Yusya'' dan bangkitnya memikul beban Bani Israil sesudah Musa dan Harun ''alaihimassalam
+
+
+        Ia adalah Yusya'' bin Nun bin Afratsim [baca: bin] Yusuf bin Ya''qub bin Ishaq bin Ibrahim al-Khalil ''alaihimussalam. Ahli Kitab berkata: Yusya'' sepupu Hud dari pihak bapak. Allah Ta''ala menyebutkannya dalam Al-Qur''an tanpa menyatakan namanya, dalam kisah al-Khidhr, sebagaimana telah lalu dari firman-Nya ({Dan ketika Musa berkata kepada pemuda yang menyertainya} * {Maka ketika keduanya telah melewatinya, ia berkata kepada pemudanya}). Telah kami kemukakan apa yang tetap dalam kitab Shahih, dari riwayat Ubay bin Ka''ab radhiyallahu ''anhu, dari Nabi shallallahu ''alaihi wa sallam, bahwa ia Yusya'' bin Nun. Kenabiannya disepakati di kalangan Ahli Kitab. Segolongan dari mereka, yaitu Samiriyah, tidak mengakui kenabian seorang pun sesudah Musa selain Yusya'' bin Nun, karena ia disebut dengan jelas dalam Taurat. Mereka kafir kepada apa yang sesudahnya, padahal itulah kebenaran dari Tuhan mereka. Atas mereka laknat-laknat Allah yang berturut-turut hingga hari kiamat!'
+  - kind: discussion
+    folded: true
+    page: 319
+    quran_refs: []
+    text_ar: واما ما حكاه ابن جرير وغيره من المفسرين عن محمد بن إسحاق من أن النبوة حولت من موسى إلى يوشع في آخر عمر موسى فكان موسى يلقى يوشع فيسأله ما أحدث الله من الأوامر والنواهي حتى قال له يا كليم الله إني كنت لا اسألك عما يوحى الله إليك حتى تخبرني أنت ابتداء من تلقاء نفسك فعند ذلك كره موسى الحياة وأحبّ الموت ففي هذا نظر لأن موسى عليه السلام لم يزل الأمر والوحي والتشريع والكلام من الله اليه من جميع أحواله حتى توفاه الله عز وجل ولم يزل معززا مكرما مدللا وجيها عند الله كما قدمنا في الصحيح من قصة فقئه عين ملك الموت ثم بعثه الله اليه ان كان يريد لحياة فليضع يده على جلد ثور فله بكل شعرة وارت يده سنة يعيشها قال ثم ماذا قال الموت قال فالآن يا رب وسأل الله أن يدنيه إلى بيت المقدس رمية بحجر وقد أجيب الى ذلك صلوات الله وسلامه عليه فهذا الّذي ذكره محمد بن إسحاق إن كان إنما يقوله من كتب أهل الكتاب ففي كتابهم الّذي يسمونه التوراة أن الوحي لم يزل ينزل على موسى في كل حين يحتاجون اليه الى آخر مدة موسى كما هو المعلوم من سياق كتابهم عند تابوت الشهادة في قبة الزمان.
+    text:
+      fr: 'Quant à ce qu''ont relaté Ibn Jarīr et d''autres exégètes, d''après Muḥammad ibn Isḥāq, que la prophétie fut transférée de Mūsā à Yūshaʿ à la fin de la vie de Mūsā, si bien que Mūsā rencontrait Yūshaʿ et l''interrogeait sur ce qu''Allah avait donné de nouveau comme ordres et interdictions, jusqu''à ce que celui-ci lui dise : ô toi à qui Allah a parlé, je ne t''interrogeais pas sur ce qu''Allah te révélait, avant que tu ne m''en informes toi-même, de ta propre initiative, et qu''alors Mūsā détesta la vie et aima la mort, cela est discutable. Car l''ordre, la révélation, la législation et la parole ne cessèrent de venir d''Allah à Mūsā, sur lui la paix, dans tous ses états, jusqu''à ce qu''Allah, Puissant et Majestueux, le rappelât. Il ne cessa d''être fortifié, honoré, choyé et considéré auprès d''Allah, comme nous l''avons cité plus haut du Recueil authentique, dans l''histoire où il creva l''œil de l''ange de la mort. Puis Allah le lui renvoya : s''il voulait la vie [lire : al-ḥayāt], qu''il mît la main sur la peau d''un taureau : il aurait, pour chaque poil que sa main cacherait, une année à vivre. Il dit : et ensuite, quoi ? Il dit : la mort. Il dit : alors, maintenant, ô Seigneur. Et il demanda à Allah de l''approcher de Bayt al-Maqdis à un jet de pierre. Cela lui fut accordé, que les prières d''Allah et Sa paix soient sur lui.
+
+
+        Ce qu''a donc mentionné Muḥammad ibn Isḥāq, s''il ne le dit que d''après les livres des gens du Livre, il se trouve dans leur livre, qu''ils appellent la Torah, que la révélation ne cessa de descendre sur Mūsā, à chaque moment où ils en avaient besoin, jusqu''à la fin du temps de Mūsā, comme on le sait par l''exposé de leur livre, près du coffre du Témoignage, dans la tente du temps.'
+      en: 'As for what Ibn Jarir and other exegetes related from Muhammad ibn Ishaq, that the prophethood was transferred from Musa to Yusha'' at the end of the life of Musa, so that Musa used to meet Yusha'' and ask him what Allah had newly given of commands and prohibitions, until he said to him: O you to whom Allah spoke, I used not to ask you about what Allah revealed to you until you told me yourself, of your own accord, and that at this Musa hated life and loved death, this is open to question. For the command, the revelation, the lawgiving and the speech did not cease to come from Allah to Musa, upon him be peace, in all his states, until Allah, Mighty and Majestic, took him. He did not cease to be strengthened, honoured, cherished and esteemed with Allah, as we cited before from the Sahih, in the story of his putting out the eye of the angel of death. Then Allah sent him back to him: if he wanted life [read: al-hayat], let him put his hand on the skin of a bull: he would have, for every hair that his hand hid, a year to live. He said: then what? He said: death. He said: then now, O Lord. And he asked Allah to bring him near Bayt al-Maqdis by a stone''s throw. That was granted to him, may the blessings of Allah and His peace be upon him.
+
+
+        So what Muhammad ibn Ishaq mentioned, if he says it only from the books of the people of the Book, there is in their book, which they call the Torah, that the revelation did not cease to come down on Musa, at every moment when they needed it, until the end of the time of Musa, as is known from the account of their book, by the chest of the Testimony, in the tent of the time.'
+      id: 'Adapun apa yang diceritakan Ibnu Jarir dan mufasir lainnya dari Muhammad bin Ishaq, bahwa kenabian dipindahkan dari Musa kepada Yusya'' pada akhir umur Musa, sehingga Musa menemui Yusya'' dan bertanya kepadanya apa yang Allah turunkan berupa perintah dan larangan yang baru, hingga ia berkata kepadanya: wahai yang diajak bicara oleh Allah, sesungguhnya dahulu aku tidak bertanya kepadamu tentang apa yang Allah wahyukan kepadamu hingga engkau memberitahukannya kepadaku atas kemauanmu sendiri, dan ketika itu Musa membenci kehidupan dan menyukai kematian, maka ini perlu ditinjau. Karena perintah, wahyu, syariat, dan pembicaraan dari Allah tidak henti-hentinya datang kepada Musa ''alaihissalam dalam semua keadaannya hingga Allah ''Azza wa Jalla mewafatkannya. Ia senantiasa dikuatkan, dimuliakan, disayangi, dan terpandang di sisi Allah, sebagaimana telah kami kemukakan dari kitab Shahih, dalam kisah ia membutakan mata malaikat maut. Kemudian Allah mengutusnya kembali kepadanya: jika ia menginginkan kehidupan [baca: al-hayah], hendaklah ia meletakkan tangannya di atas kulit sapi jantan: baginya, untuk setiap helai bulu yang ditutupi tangannya, satu tahun yang ia hidup di dalamnya. Ia berkata: kemudian apa? Ia berkata: kematian. Ia berkata: maka sekarang, wahai Tuhanku. Dan ia memohon kepada Allah agar mendekatkannya ke Baitul Maqdis sejauh lemparan batu. Hal itu dikabulkan baginya, semoga salawat Allah dan salam-Nya atasnya.
+
+
+        Maka apa yang disebutkan Muhammad bin Ishaq ini, jika ia mengatakannya hanya dari kitab-kitab Ahli Kitab, maka dalam kitab mereka yang mereka namakan Taurat disebutkan bahwa wahyu tidak henti-hentinya turun kepada Musa pada setiap saat mereka membutuhkannya hingga akhir masa Musa, sebagaimana diketahui dari susunan kitab mereka, di sisi peti Kesaksian, dalam kemah zaman.'
+  quiz:
+  - block: 0
+    question:
+      ar: من ذكره الله في قصة الخضر دون التصريح باسمه؟
+      fr: Qui Allah a-t-Il mentionné dans le récit d'al-Khaḍir sans dire son nom ?
+      en: Whom did Allah mention in the story of al-Khadir without stating his name?
+      id: Siapakah yang Allah sebutkan dalam kisah al-Khidhr tanpa menyatakan namanya?
+    options:
+      ar:
+      - يوشع بن نون
+      - هارون
+      - قارون
+      - شعيب
+      fr:
+      - Yūshaʿ ibn Nūn
+      - Hārūn
+      - Qārūn
+      - Shuʿayb
+      en:
+      - Yusha' ibn Nun
+      - Harun
+      - Qarun
+      - Shu'ayb
+      id:
+      - Yusya' bin Nun
+      - Harun
+      - Qarun
+      - Syu'aib
+  - block: 0
+    question:
+      ar: من جد يوشع الأعلى من أبناء يعقوب؟
+      fr: De quel fils de Yaʿqūb Yūshaʿ descend-il ?
+      en: From which son of Ya'qub is Yusha' descended?
+      id: Dari putra Ya'qub yang manakah Yusya' berasal?
+    options:
+      ar:
+      - يوسف
+      - لاوي
+      - يهوذا
+      - بنيامين
+      fr:
+      - Yūsuf
+      - Lāwī
+      - Yahūdhā
+      - Binyāmīn
+      en:
+      - Yusuf
+      - Lawi
+      - Yahudha
+      - Binyamin
+      id:
+      - Yusuf
+      - Lawi
+      - Yahudza
+      - Binyamin
+  - block: 0
+    question:
+      ar: أي طائفة لا تقر بنبوة أحد بعد موسى إلا يوشع؟
+      fr: Quel groupe ne reconnaît, après Mūsā, que la prophétie de Yūshaʿ ?
+      en: Which group acknowledges, after Musa, only the prophethood of Yusha'?
+      id: Golongan manakah yang sesudah Musa hanya mengakui kenabian Yusya'?
+    options:
+      ar:
+      - السامرة
+      - القبط
+      - أهل مدين
+      - ثمود
+      fr:
+      - Les Samaritains
+      - Les Coptes
+      - Les gens de Madyan
+      - Les Thamūd
+      en:
+      - The Samaritans
+      - The Copts
+      - The people of Madyan
+      - Thamud
+      id:
+      - Samiriyah
+      - Orang-orang Qibti
+      - Penduduk Madyan
+      - Tsamud
+- id: yusha.02
+  title:
+    ar: النقباء الاثنا عشر
+    fr: Les douze chefs
+    en: The twelve chiefs
+    id: Dua belas pemimpin
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 320
+    quran_refs: []
+    text_ar: وقد ذكروا في السفر الثالث أن الله أمر موسى وهارون أن يعدّ ابني إسرائيل على اسباطهم وان يجعلا على كل سبط من الاثني عشر أميرا وهو النقيب وما ذاك الا ليتأهّبوا للقتال قتال الجبارين عند الخروج من التيه وكان هذا عند اقتراب انقضاء الأربعين سنة. ولهذا قال بعضهم إنما فقأ موسى عليه السلام عين ملك الموت لانه لم يعرفه في صورته تلك ولأنه كان قد أمر بأمر كان يرتجى وقوعه في زمانه ولم يكن في قدر الله أن يقع ذلك في زمانه بل في زمان فتاه يوشع بن نون عليه السلام
+    text:
+      fr: 'Ils ont mentionné, dans le troisième livre, qu''Allah ordonna à Mūsā et à Hārūn de compter les fils d''Israël selon leurs tribus et de placer à la tête de chacune des douze tribus un émir, et c''est le chef (naqīb). Ce n''était que pour qu''ils se préparent au combat, le combat des tyrans, à la sortie de l''errance. Cela eut lieu quand les quarante ans approchèrent de leur fin. C''est pourquoi certains ont dit : Mūsā, sur lui la paix, ne creva l''œil de l''ange de la mort que parce qu''il ne le reconnut pas sous cette forme, et parce qu''il avait reçu un ordre dont il espérait la réalisation en son temps. Or il n''était pas dans le décret d''Allah que cela arrivât en son temps, mais au temps de son jeune compagnon Yūshaʿ ibn Nūn, sur lui la paix.'
+      en: 'They mentioned, in the third book, that Allah commanded Musa and Harun to count the children of Israel by their tribes and to set over each of the twelve tribes an emir, and that is the chief (naqib). It was only so that they should make ready for fighting, the fighting of the tyrants, at the coming out of the wandering. That was when the forty years were near their end. That is why some of them said: Musa, upon him be peace, put out the eye of the angel of death only because he did not recognise him in that form, and because he had been given a command whose fulfilment he hoped for in his time. But it was not in the decree of Allah that this should happen in his time, but in the time of his young companion Yusha'' ibn Nun, upon him be peace.'
+      id: 'Mereka menyebutkan dalam kitab yang ketiga bahwa Allah memerintahkan Musa dan Harun menghitung Bani Israil menurut suku-suku mereka dan mengangkat atas setiap suku dari dua belas suku itu seorang amir, yaitu pemimpin (naqib). Itu tidak lain agar mereka bersiap untuk berperang, memerangi orang-orang perkasa, ketika keluar dari pengembaraan. Ini terjadi ketika empat puluh tahun itu hampir berakhir. Karena itu sebagian mereka berkata: Musa ''alaihissalam membutakan mata malaikat maut hanyalah karena ia tidak mengenalinya dalam rupa itu, dan karena ia telah diperintahkan suatu perkara yang ia harapkan terjadinya pada zamannya. Tetapi tidak ada dalam takdir Allah bahwa hal itu terjadi pada zamannya, melainkan pada zaman pemudanya, Yusya'' bin Nun ''alaihissalam.'
+  - kind: discussion
+    folded: true
+    page: 320
+    quran_refs:
+    - '9:29'
+    text_ar: كما أن رسول الله ﷺ كان قد أراد غزو الروم بالشام فوصل إلى تبوك ثم رجع عامه ذلك في سنة تسع. ثم حج في سنة عشر ثم رجع فجهز. جيش أسامة إلى الشام طليعة بين يديه ثم كان على عزم الخروج اليهم امتثالا لقوله تعالى ﴿قاتِلُوا الَّذِينَ لا يُؤْمِنُونَ بِاللهِ وَلا بِالْيَوْمِ الْآخِرِ وَلا يُحَرِّمُونَ ما حَرَّمَ اللهُ وَرَسُولُهُ وَلا يَدِينُونَ دِينَ الْحَقِّ مِنَ الَّذِينَ أُوتُوا الْكِتابَ حَتّى يُعْطُوا الْجِزْيَةَ عَنْ يَدٍ وَهُمْ صاغِرُونَ﴾ ولما جهز رسول الله جيش أسامة توفى عليه الصلاة والسلام واسامة مخيم بالجرف فنفذه صديقه وخليفته أبو بكر الصديق رضي الله عنه ثم لما لم أشعث جزيرة العرب وما كان دهى من أمر أهلها وعاد الحق إلى نصابه جهز الجيوش يمنة ويسرة إلى العراق أصحاب كسرى ملك الفرس والى الشام أصحاب قيصر ملك الروم ففتح الله لهم ومكن لهم وبهم وملكهم نواصي أعدائهم كما سنورده عليك في موضعه إذا انتهينا اليه مفصلا إن شاء الله بعونه وتوفيقه وحسن إرشاده *
+    text:
+      fr: 'De même, le Messager d''Allah, qu''Allah prie sur lui et le salue, avait voulu mener campagne contre les Byzantins au Shām. Il parvint à Tabūk, puis revint cette même année, l''an neuf. Puis il fit le pèlerinage l''an dix, puis revint et équipa l''armée d''Usāma vers le Shām, comme avant-garde devant lui. Puis il était résolu à sortir contre eux, pour obéir à la parole du Très-Haut {Combattez ceux qui ne croient ni en Allah ni au jour dernier, n''interdisent pas ce qu''Allah et Son messager ont interdit et ne professent pas la religion de la vérité, parmi ceux qui ont reçu le Livre, jusqu''à ce qu''ils versent la jizya de leur main, en étant humbles}. Quand le Messager d''Allah eut équipé l''armée d''Usāma, il mourut, sur lui la prière et la paix, alors qu''Usāma campait à al-Jurf. Son ami véridique et son successeur, Abū Bakr aṣ-Ṣiddīq, qu''Allah l''agrée, la fit partir. Puis, quand il eut réuni ce qui s''était dispersé [lire : lamma shaʿath] dans la péninsule des Arabes et réglé le malheur survenu dans l''affaire de ses habitants, et que la vérité fut revenue à sa place, il équipa les armées, à droite et à gauche, vers l''Irak, les compagnons de Kisrā, le roi des Perses, et vers le Shām, les compagnons de Qayṣar, le roi des Byzantins. Allah leur donna la victoire, les établit, établit par eux et leur fit saisir les toupets de leurs ennemis, comme nous te le rapporterons en détail à sa place, quand nous y arriverons, si Allah veut, avec Son aide, Son assistance et la beauté de Sa guidée.'
+      en: 'Likewise the Messenger of Allah, may Allah bless him and grant him peace, had wanted to campaign against the Byzantines in the Sham. He reached Tabuk, then returned that same year, the year nine. Then he made the pilgrimage in the year ten, then returned and equipped the army of Usama for the Sham as a vanguard before him. Then he was resolved to go out against them, in obedience to the words of the Exalted {Fight those who do not believe in Allah nor in the last day, do not forbid what Allah and His messenger have forbidden and do not profess the religion of truth, of those who were given the Book, until they pay the jizya by hand, being humbled}. When the Messenger of Allah had equipped the army of Usama, he died, upon him be blessing and peace, while Usama was camped at al-Jurf. His truthful friend and successor, Abu Bakr as-Siddiq, may Allah be pleased with him, sent it forth. Then, when he had gathered together what was scattered [read: lamma sha''ath] in the peninsula of the Arabs and the calamity that had befallen in the matter of its people, and the truth had returned to its place, he equipped the armies, right and left, to Iraq, the companions of Kisra, the king of the Persians, and to the Sham, the companions of Qaysar, the king of the Byzantines. Allah gave them victory, established them, established by them and gave them hold of the forelocks of their enemies, as we will bring it to you in detail in its place, when we reach it, if Allah wills, with His help, His support and the beauty of His guidance.'
+      id: 'Sebagaimana Rasulullah shallallahu ''alaihi wa sallam dahulu ingin memerangi Romawi di Syam. Beliau sampai ke Tabuk, kemudian kembali pada tahun itu juga, yaitu tahun kesembilan. Kemudian beliau berhaji pada tahun kesepuluh, kemudian kembali dan menyiapkan pasukan Usamah ke Syam sebagai pasukan pendahulu di hadapannya. Kemudian beliau bertekad keluar menghadapi mereka demi melaksanakan firman Allah Ta''ala {Perangilah orang-orang yang tidak beriman kepada Allah dan tidak pula kepada hari akhir, tidak mengharamkan apa yang diharamkan Allah dan Rasul-Nya, dan tidak beragama dengan agama yang benar, dari orang-orang yang diberi Kitab, hingga mereka membayar jizyah dengan tangan sedang mereka tunduk}. Ketika Rasulullah telah menyiapkan pasukan Usamah, beliau wafat ''alaihish shalatu was salam sedang Usamah berkemah di al-Jurf. Sahabatnya yang benar dan khalifahnya, Abu Bakar ash-Shiddiq radhiyallahu ''anhu, memberangkatkannya. Kemudian ketika ia telah menghimpun yang tercerai-berai [baca: lamma sya''ats] di Jazirah Arab dan musibah yang menimpa dalam urusan penduduknya, dan kebenaran telah kembali ke tempatnya, ia menyiapkan pasukan-pasukan ke kanan dan ke kiri, ke Irak menghadapi pengikut Kisra raja Persia, dan ke Syam menghadapi pengikut Kaisar raja Romawi. Allah memberi mereka kemenangan, meneguhkan mereka dan dengan mereka, dan menguasakan kepada mereka ubun-ubun musuh-musuh mereka, sebagaimana akan kami bawakan kepadamu secara terperinci di tempatnya apabila kami sampai kepadanya, insya Allah, dengan pertolongan-Nya, taufik-Nya, dan baiknya petunjuk-Nya.'
+  - kind: text
+    folded: false
+    page: 320
+    quran_refs:
+    - '5:12'
+    - '5:12'
+    - '48:16'
+    - '5:12'
+    text_ar: وهكذا موسى عليه السلام كان الله قد أمره أن يجند بنى إسرائيل وأن يجعل عليهم نقباء كما قال تعالى ﴿وَلَقَدْ أَخَذَ اللهُ مِيثاقَ بَنِي إِسْرائِيلَ وَبَعَثْنا مِنْهُمُ اِثْنَيْ عَشَرَ نَقِيباً﴾ وقال الله ﴿إِنِّي مَعَكُمْ لَئِنْ أَقَمْتُمُ الصَّلاةَ وَآتَيْتُمُ الزَّكاةَ وَآمَنْتُمْ بِرُسُلِي وَعَزَّرْتُمُوهُمْ وَأَقْرَضْتُمُ اللهَ قَرْضاً حَسَناً لَأُكَفِّرَنَّ عَنْكُمْ سَيِّئاتِكُمْ وَلَأُدْخِلَنَّكُمْ جَنّاتٍ تَجْرِي مِنْ تَحْتِهَا الْأَنْهارُ فَمَنْ كَفَرَ بَعْدَ ذلِكَ مِنْكُمْ فَقَدْ ضَلَّ سَواءَ السَّبِيلِ﴾ يقول لهم لئن قمتم بما أوجبت عليكم ولم تنكلوا عن القتال كما نكلتم أول مرة لأجعلن ثواب هذه مكفرا لما وقع عليكم من عقاب تلك كما قال تعالى لمن تخلف من الاعراب عن رسول الله ﷺ في غزوة الحديبيّة ﴿قُلْ لِلْمُخَلَّفِينَ مِنَ الْأَعْرابِ سَتُدْعَوْنَ إِلى قَوْمٍ أُولِي بَأْسٍ شَدِيدٍ تُقاتِلُونَهُمْ أَوْ يُسْلِمُونَ فَإِنْ تُطِيعُوا يُؤْتِكُمُ اللهُ أَجْراً حَسَناً وَإِنْ تَتَوَلَّوْا كَما تَوَلَّيْتُمْ مِنْ قَبْلُ يُعَذِّبْكُمْ عَذاباً أَلِيماً﴾ وهكذا قال تعالى لبني إسرائيل ﴿فَمَنْ كَفَرَ بَعْدَ ذلِكَ مِنْكُمْ فَقَدْ ضَلَّ سَواءَ السَّبِيلِ﴾ ثم ذمهم تعالى على سوء صنيعهم ونقضهم مواثيقهم كما ذم من بعدهم من النصارى على اختلافهم في دينهم وأديانهم. وقد ذكرنا ذلك في التفسير مستقصى ولله الحمد.
+    text:
+      fr: 'De même Mūsā, sur lui la paix : Allah lui avait ordonné de lever une armée des fils d''Israël et de placer des chefs à leur tête, comme le Très-Haut a dit : {Allah a pris l''engagement des fils d''Israël, et Nous avons suscité parmi eux douze chefs}. Et Allah a dit : {Je suis avec vous. Si vous accomplissez la prière, donnez la zakat, croyez en Mes messagers, les soutenez et faites à Allah un beau prêt, J''effacerai vos méfaits et vous ferai entrer dans des jardins sous lesquels coulent les rivières. Et celui d''entre vous qui mécroit après cela s''est égaré du droit chemin}. Il leur dit : si vous accomplissez ce que Je vous ai rendu obligatoire et ne reculez pas devant le combat comme vous avez reculé la première fois, Je ferai de la récompense de celle-ci une expiation de ce qui est tombé sur vous du châtiment de celle-là. Comme le Très-Haut a dit à ceux des Bédouins qui étaient restés en arrière du Messager d''Allah, qu''Allah prie sur lui et le salue, dans la campagne d''al-Ḥudaybiya : {Dis à ceux des Bédouins qui sont restés en arrière : Vous serez appelés contre un peuple d''une rigueur redoutable : vous les combattrez, ou ils se soumettront. Si vous obéissez, Allah vous donnera une belle récompense. Et si vous vous détournez comme vous vous êtes détournés auparavant, Il vous infligera un châtiment douloureux}. De même, le Très-Haut a dit aux fils d''Israël : {Et celui d''entre vous qui mécroit après cela s''est égaré du droit chemin}. Puis le Très-Haut les blâma pour le mal qu''ils firent et pour la rupture de leurs engagements, comme Il blâma ceux qui vinrent après eux, les chrétiens, pour leurs divergences dans leur foi et leurs croyances. Nous avons mentionné cela de façon complète dans le Tafsīr. À Allah la louange.'
+      en: 'So it was with Musa, upon him be peace: Allah had commanded him to raise an army from the children of Israel and to set chiefs over them, as the Exalted said: {Allah took the covenant of the children of Israel, and We raised up among them twelve chiefs}. And Allah said: {I am with you. If you establish the prayer, give the zakat, believe in My messengers, support them and lend Allah a good loan, I will surely blot out your misdeeds and bring you into gardens beneath which rivers flow. And whoever of you disbelieves after that has strayed from the right way}. He says to them: if you carry out what I have made binding on you and do not draw back from the fighting as you drew back the first time, I will make the reward of this one an expiation for the punishment of that one which fell on you. As the Exalted said to those of the Bedouins who stayed behind from the Messenger of Allah, may Allah bless him and grant him peace, in the campaign of al-Hudaybiya: {Say to those of the Bedouins who stayed behind: You will be called against a people of severe might: you will fight them, or they will submit. If you obey, Allah will give you a good reward. And if you turn away as you turned away before, He will punish you with a painful punishment}. Likewise the Exalted said to the children of Israel: {And whoever of you disbelieves after that has strayed from the right way}. Then the Exalted blamed them for the evil they did and for the breaking of their covenants, as He blamed those who came after them, the Christians, for their differing in their religion and their beliefs. We have mentioned that in full in the Tafsir. To Allah belongs praise.'
+      id: 'Demikian pula Musa ''alaihissalam: Allah telah memerintahkannya membentuk pasukan dari Bani Israil dan mengangkat atas mereka pemimpin-pemimpin, sebagaimana Allah Ta''ala berfirman: {Dan sungguh Allah telah mengambil perjanjian Bani Israil, dan Kami mengangkat di antara mereka dua belas pemimpin}. Dan Allah berfirman: {Sesungguhnya Aku bersama kalian. Jika kalian mendirikan salat, menunaikan zakat, beriman kepada rasul-rasul-Ku, membantu mereka, dan meminjamkan kepada Allah pinjaman yang baik, sungguh Aku hapuskan kesalahan-kesalahan kalian dan Aku masukkan kalian ke dalam surga-surga yang di bawahnya mengalir sungai-sungai. Maka siapa di antara kalian yang kafir sesudah itu, sungguh ia telah tersesat dari jalan yang lurus}. Dia berfirman kepada mereka: jika kalian melaksanakan apa yang Aku wajibkan atas kalian dan tidak mundur dari perang sebagaimana kalian mundur pertama kali, sungguh Aku jadikan pahala yang ini penghapus bagi hukuman yang menimpa kalian karena yang itu. Sebagaimana Allah Ta''ala berfirman kepada orang-orang Arab Badui yang tertinggal dari Rasulullah shallallahu ''alaihi wa sallam dalam perang Hudaibiyah: {Katakanlah kepada orang-orang Arab Badui yang tertinggal: Kalian akan diajak menghadapi suatu kaum yang mempunyai kekuatan yang besar: kalian memerangi mereka atau mereka menyerah. Maka jika kalian patuh, Allah memberi kalian ganjaran yang baik. Dan jika kalian berpaling sebagaimana kalian berpaling sebelumnya, Dia mengazab kalian dengan azab yang pedih}. Demikian pula Allah Ta''ala berfirman kepada Bani Israil: {Maka siapa di antara kalian yang kafir sesudah itu, sungguh ia telah tersesat dari jalan yang lurus}. Kemudian Allah Ta''ala mencela mereka atas buruknya perbuatan mereka dan pelanggaran mereka terhadap perjanjian-perjanjian mereka, sebagaimana Dia mencela orang-orang Nasrani sesudah mereka atas perselisihan mereka dalam agama dan kepercayaan mereka. Kami telah menyebutkan itu secara lengkap dalam Tafsir. Bagi Allah segala puji.'
+  - kind: israiliyyat
+    folded: true
+    page: 320
+    quran_refs: []
+    text_ar: والمقصود أن الله تعالى أمر موسى عليه السلام أن يكتب أسماء المقاتلة من بنى إسرائيل ممن يحمل السلاح ويقاتل ممن بلغ عشرين سنة فصاعدا وأن يجعل على كل سبط نقيبا منهم. السبط الأول سبط روبيل لانه بكر يعقوب كان عدة المقاتلة منهم ستة وأربعين الفا وخمسمائة. ونقيبهم منهم وهو اليصور ابن شديئورا. السبط الثاني سبط شمعون وكانوا تسعة وخمسين الفا وثلاثمائة. ونقيبهم شلوميئيل بن هوريشداي. السبط الثالث سبط يهوذا وكانوا أربعة وسبعين الفا وستمائة. ونقيبهم نحشون بن عميناداب. السبط الرابع سبط ايساخر وكانوا أربعة وخمسين الفا وأربعمائة ونقيبهم نشائيل بن صوغر. السبط الخامس سبط يوسف عليه السلام وكانوا أربعين الفا وخمسمائة ونقيبهم يوشع بن نون. السبط السادس سبط ميشا وكانوا أحدا وثلاثين الفا ومائتين ونقيبهم جمليئيل بن فدهصور. السبط السابع سبط بنيامين وكانوا خمسة وثلاثين الفا وأربعمائة ونقيبهم أبيدن بن جدعون. السبط الثامن سبط حاد وكانوا خمسة وأربعة الفا وستمائة وخمسين رجلا ونقيبهم الياساف بن رعوئيل. السبط التاسع سبط أشير وكانوا أحدا وأربعين الفا وخمسمائة ونقيبهم فجعيئيل بن عكرن. السبط العاشر سبط دان وكانوا اثنين وستين الفا وسبعمائة ونقيبهم أخيعزر ابن عمشداى. السبط الحادي عشر سبط نفتالى وكانوا ثلاثة وخمسين الفا وأربعمائة. ونقيبهم أخيرع بن عين السبط الثاني عشر سبط زبولون وكانوا سبعة وخمسين الفا وأربعمائة ونقيبهم الباب بن حيلون. هذا نص كتابهم الّذي بأيديهم والله أعلم. وليس منهم بنو لاوى فامر الله موسى أن لا يعدهم معهم لانهم موكلون بحمل قبة الشهادة وضربها ونصبها وحملها إذا ارتحلوا وهم سبط موسى وهارون عليهما السلام وكانوا اثنين وعشرين الفا من ابن شهر فما فوق ذلك * وهم في أنفسهم قبائل الى كل قبيلة طائفة من قبة الزمان يحرسونها ويحفظونها ويقومون بمصالحها ونصبها وحملها وهم كلهم حولها ينزلون ويرتحلون أمامها ويمينها وشمالها ووراءها. وجملة ما ذكر من المقاتلة غير بنى لاوى خمسمائة ألف وأحد وسبعون الفا وستمائة وستة وخمسون لكن قالوا فكان عدد بنى إسرائيل ممن عمره عشرون سنة فما فوق ذلك ممن حمل السلاح ستمائة ألف وثلاثة آلاف وخمسمائة وخمسة وخمسين رجلا سوى بنى لاوى وفي هذا نظر فان جميع الجمل المتقدمة إن كانت كما وجدنا في كتابهم لا تطابق الجملة التي ذكروها والله أعلم. فكان بنو لاوى الموكلون بحفظ قبة الزمان يسيرون في وسط بنى إسرائيل وهم القلب ورأس الميمنة بنو روبيل ورأس الميسرة بنوران وبنو نفتالى يكونون ساقه * وقرر موسى عليه السلام بأمر الله تعالى له الكهانة في بنى هارون كما كانت لأبيهم من قبلهم وهم ناداب وهو بكرة وأبيهو والعازر ويثمر.
+    text:
+      fr: 'Ce qui est visé, c''est qu''Allah le Très-Haut ordonna à Mūsā, sur lui la paix, d''écrire les noms des combattants des fils d''Israël, de ceux qui portent les armes et combattent, ayant atteint vingt ans et plus, et de placer à la tête de chaque tribu un chef issu d''eux. La première tribu, la tribu de Rūbīl, parce qu''il était l''aîné de Yaʿqūb : le nombre de leurs combattants était de quarante-six mille cinq cents, et leur chef, issu d''eux, était Alīṣūr ibn Shadīʾūrā. La deuxième tribu, la tribu de Shamʿūn : ils étaient cinquante-neuf mille trois cents, et leur chef était Shalūmīʾīl ibn Hūrīshaday. La troisième tribu, la tribu de Yahūdhā : ils étaient soixante-quatorze mille six cents, et leur chef était Naḥshūn ibn ʿAmīnādāb. La quatrième tribu, la tribu d''Īsākhar : ils étaient cinquante-quatre mille quatre cents, et leur chef était Nashāʾīl ibn Ṣūghar. La cinquième tribu, la tribu de Yūsuf, sur lui la paix : ils étaient quarante mille cinq cents, et leur chef était Yūshaʿ ibn Nūn. La sixième tribu, la tribu de Mīshā : ils étaient trente et un mille deux cents, et leur chef était Jamlīʾīl ibn Fadahṣūr. La septième tribu, la tribu de Binyāmīn : ils étaient trente-cinq mille quatre cents, et leur chef était Abīdan ibn Jidʿūn. La huitième tribu, la tribu de Ḥād [lire : Jād] : ils étaient quarante-cinq [lire : wa-arbaʿīn] mille six cent cinquante hommes, et leur chef était Alyāsāf ibn Raʿūʾīl. La neuvième tribu, la tribu d''Ashīr : ils étaient quarante et un mille cinq cents, et leur chef était Fajʿīʾīl ibn ʿAkran. La dixième tribu, la tribu de Dān : ils étaient soixante-deux mille sept cents, et leur chef était Akhīʿazar ibn ʿAmshadāy. La onzième tribu, la tribu de Naftālī : ils étaient cinquante-trois mille quatre cents, et leur chef était Akhīraʿ ibn ʿAyn. La douzième tribu, la tribu de Zabūlūn : ils étaient cinquante-sept mille quatre cents, et leur chef était al-Bāb [lire : Alyāb] ibn Ḥaylūn. Tel est le texte de leur livre, qu''ils ont en main. Allah sait mieux.
+
+
+        Les fils de Lāwī n''en font pas partie : Allah ordonna à Mūsā de ne pas les compter avec eux, parce qu''ils étaient chargés de porter la tente du Témoignage, de la monter, de la dresser et de la porter quand ils partaient. C''est la tribu de Mūsā et de Hārūn, sur eux deux la paix. Ils étaient vingt-deux mille, à partir de l''enfant d''un mois. Ils forment eux-mêmes des clans, et à chaque clan revenait une part de la tente du temps, qu''il gardait, préservait, et dont il assurait les besoins, le montage et le port. Ils étaient tous autour d''elle, campant et partant, devant elle, à sa droite, à sa gauche et derrière elle. Le total des combattants mentionnés, sans les fils de Lāwī, est de cinq cent soixante et onze mille six cent cinquante-six. Mais ils ont dit : le nombre des fils d''Israël âgés de vingt ans et plus, de ceux qui portaient les armes, fut de six cent trois mille cinq cent cinquante-cinq hommes, sans les fils de Lāwī. Cela est discutable, car toutes les sommes précédentes, si elles sont comme nous les avons trouvées dans leur livre, ne correspondent pas au total qu''ils ont mentionné. Allah sait mieux.
+
+
+        Les fils de Lāwī, chargés de garder la tente du temps, marchaient au milieu des fils d''Israël, et c''est le centre. À la tête de l''aile droite étaient les fils de Rūbīl, à la tête de l''aile gauche les fils de Rān [lire : Dān], et les fils de Naftālī formaient l''arrière-garde. Mūsā, sur lui la paix, établit, sur l''ordre qu''Allah le Très-Haut lui donna, la prêtrise dans les fils de Hārūn, comme elle avait été à leur père avant eux. Ce sont Nādāb, son aîné, Abīhū, al-ʿĀzar et Yathmar.'
+      en: 'What is meant is that Allah the Exalted commanded Musa, upon him be peace, to write the names of the fighters of the children of Israel, of those who bear arms and fight, having reached twenty years and above, and to set over each tribe a chief from among them. The first tribe, the tribe of Rubil, because he was the firstborn of Ya''qub: the number of their fighters was forty-six thousand five hundred, and their chief, from among them, was Alisur ibn Shadi''ura. The second tribe, the tribe of Sham''un: they were fifty-nine thousand three hundred, and their chief was Shalumi''il ibn Hurishaday. The third tribe, the tribe of Yahudha: they were seventy-four thousand six hundred, and their chief was Nahshun ibn ''Aminadab. The fourth tribe, the tribe of Isakhar: they were fifty-four thousand four hundred, and their chief was Nasha''il ibn Sughar. The fifth tribe, the tribe of Yusuf, upon him be peace: they were forty thousand five hundred, and their chief was Yusha'' ibn Nun. The sixth tribe, the tribe of Misha: they were thirty-one thousand two hundred, and their chief was Jamli''il ibn Fadahsur. The seventh tribe, the tribe of Binyamin: they were thirty-five thousand four hundred, and their chief was Abidan ibn Jid''un. The eighth tribe, the tribe of Had [read: Jad]: they were forty-five [read: wa-arba''in] thousand six hundred and fifty men, and their chief was Alyasaf ibn Ra''u''il. The ninth tribe, the tribe of Ashir: they were forty-one thousand five hundred, and their chief was Faj''i''il ibn ''Akran. The tenth tribe, the tribe of Dan: they were sixty-two thousand seven hundred, and their chief was Akhi''azar ibn ''Amshaday. The eleventh tribe, the tribe of Naftali: they were fifty-three thousand four hundred, and their chief was Akhira'' ibn ''Ayn. The twelfth tribe, the tribe of Zabulun: they were fifty-seven thousand four hundred, and their chief was al-Bab [read: Alyab] ibn Haylun. This is the text of their book that is in their hands. Allah knows best.
+
+
+        The sons of Lawi are not among them: Allah commanded Musa not to count them with them, because they were charged with carrying the tent of the Testimony, pitching it, setting it up and carrying it when they set out. They are the tribe of Musa and Harun, upon them both be peace. They were twenty-two thousand, from a child of one month and above. They are themselves clans, and to each clan belonged a part of the tent of the time, which it guarded and kept, and whose needs, setting up and carrying it saw to. They were all around it, camping and setting out, before it, on its right, on its left and behind it. The total of the fighters mentioned, without the sons of Lawi, is five hundred and seventy-one thousand six hundred and fifty-six. But they said: the number of the children of Israel aged twenty years and above, of those who bore arms, was six hundred and three thousand five hundred and fifty-five men, besides the sons of Lawi. This is open to question, for all the sums before, if they are as we found them in their book, do not agree with the total they mentioned. Allah knows best.
+
+
+        The sons of Lawi, charged with guarding the tent of the time, marched in the middle of the children of Israel, and they are the centre. At the head of the right wing were the sons of Rubil, at the head of the left wing the sons of Ran [read: Dan], and the sons of Naftali were the rearguard. Musa, upon him be peace, established, by the command Allah the Exalted gave him, the priesthood among the sons of Harun, as it had been their father''s before them. They are Nadab, his firstborn, Abihu, al-''Azar and Yathmar.'
+      id: 'Yang dimaksud, bahwa Allah Ta''ala memerintahkan Musa ''alaihissalam menulis nama-nama para prajurit dari Bani Israil, yaitu yang memanggul senjata dan berperang, yang telah mencapai umur dua puluh tahun ke atas, dan mengangkat atas setiap suku seorang pemimpin dari mereka. Suku pertama, suku Rubil, karena ia anak sulung Ya''qub: jumlah prajurit mereka empat puluh enam ribu lima ratus, dan pemimpin mereka dari mereka sendiri, yaitu Alishur bin Syadi''ura. Suku kedua, suku Syam''un: mereka lima puluh sembilan ribu tiga ratus, dan pemimpin mereka Syalumi''il bin Hurisyadai. Suku ketiga, suku Yahudza: mereka tujuh puluh empat ribu enam ratus, dan pemimpin mereka Nahsyun bin ''Aminadab. Suku keempat, suku Isakhar: mereka lima puluh empat ribu empat ratus, dan pemimpin mereka Nasya''il bin Shughar. Suku kelima, suku Yusuf ''alaihissalam: mereka empat puluh ribu lima ratus, dan pemimpin mereka Yusya'' bin Nun. Suku keenam, suku Misya: mereka tiga puluh satu ribu dua ratus, dan pemimpin mereka Jamli''il bin Fadahshur. Suku ketujuh, suku Binyamin: mereka tiga puluh lima ribu empat ratus, dan pemimpin mereka Abidan bin Jid''un. Suku kedelapan, suku Had [baca: Jad]: mereka empat puluh lima [baca: wa arba''in] ribu enam ratus lima puluh orang, dan pemimpin mereka Alyasaf bin Ra''u''il. Suku kesembilan, suku Asyir: mereka empat puluh satu ribu lima ratus, dan pemimpin mereka Faj''i''il bin ''Akran. Suku kesepuluh, suku Dan: mereka enam puluh dua ribu tujuh ratus, dan pemimpin mereka Akhi''azar bin ''Amsyadai. Suku kesebelas, suku Naftali: mereka lima puluh tiga ribu empat ratus, dan pemimpin mereka Akhira'' bin ''Ain. Suku kedua belas, suku Zabulun: mereka lima puluh tujuh ribu empat ratus, dan pemimpin mereka al-Bab [baca: Alyab] bin Hailun. Inilah teks kitab mereka yang ada di tangan mereka. Allah lebih mengetahui.
+
+
+        Bani Lawi tidak termasuk mereka: Allah memerintahkan Musa agar tidak menghitung mereka bersama yang lain, karena mereka ditugaskan membawa kemah Kesaksian, memasangnya, mendirikannya, dan membawanya apabila mereka berangkat. Mereka suku Musa dan Harun ''alaihimassalam. Jumlah mereka dua puluh dua ribu, dari anak yang berumur sebulan ke atas. Mereka sendiri terdiri dari kabilah-kabilah, dan bagi setiap kabilah ada bagian dari kemah zaman yang mereka jaga dan pelihara serta mereka urus keperluannya, pendiriannya, dan pembawaannya. Mereka semua di sekelilingnya, singgah dan berangkat, di depannya, di kanannya, di kirinya, dan di belakangnya. Jumlah prajurit yang disebutkan selain Bani Lawi lima ratus tujuh puluh satu ribu enam ratus lima puluh enam. Tetapi mereka berkata: jumlah Bani Israil yang berumur dua puluh tahun ke atas dari yang memanggul senjata enam ratus tiga ribu lima ratus lima puluh lima orang selain Bani Lawi. Ini perlu ditinjau, karena semua jumlah yang terdahulu, jika memang seperti yang kami temukan dalam kitab mereka, tidak sesuai dengan jumlah keseluruhan yang mereka sebutkan. Allah lebih mengetahui.
+
+
+        Bani Lawi, yang ditugaskan menjaga kemah zaman, berjalan di tengah Bani Israil, dan merekalah pusatnya. Di kepala sayap kanan Bani Rubil, di kepala sayap kiri Bani Ran [baca: Dan], dan Bani Naftali menjadi pasukan belakang. Musa ''alaihissalam menetapkan, dengan perintah Allah Ta''ala kepadanya, keimaman pada anak-anak Harun sebagaimana dahulu pada bapak mereka sebelum mereka. Mereka adalah Nadab, yaitu anak sulungnya, Abihu, al-''Azar, dan Yatsmar.'
+  quiz:
+  - block: 0
+    question:
+      ar: كم كان عدد أسباط بني إسرائيل؟
+      fr: Combien de tribus comptaient les fils d'Israël ?
+      en: How many tribes were the children of Israel?
+      id: Berapa jumlah suku Bani Israil?
+    options:
+      ar:
+      - اثنا عشر
+      - سبعة
+      - أربعون
+      - ثلاثة
+      fr:
+      - Douze
+      - Sept
+      - Quarante
+      - Trois
+      en:
+      - Twelve
+      - Seven
+      - Forty
+      - Three
+      id:
+      - Dua belas
+      - Tujuh
+      - Empat puluh
+      - Tiga
+  - block: 0
+    question:
+      ar: ما هو النقيب؟
+      fr: Qu'est-ce que le naqīb ?
+      en: What is the naqib?
+      id: Apakah naqib itu?
+    options:
+      ar:
+      - أمير السبط
+      - كاتب الألواح
+      - حارس البئر
+      - صانع السلاح
+      fr:
+      - L'émir de la tribu
+      - Le scribe des tablettes
+      - Le gardien du puits
+      - Le fabricant d'armes
+      en:
+      - The emir of the tribe
+      - The scribe of the tablets
+      - The guard of the well
+      - The maker of arms
+      id:
+      - Amir suku
+      - Penulis lauh
+      - Penjaga sumur
+      - Pembuat senjata
+  - block: 0
+    question:
+      ar: في زمان من قدر الله قتال الجبارين؟
+      fr: Au temps de qui Allah avait-Il décrété le combat des tyrans ?
+      en: In whose time had Allah decreed the fighting of the tyrants?
+      id: Pada zaman siapakah Allah menakdirkan perang melawan orang-orang perkasa?
+    options:
+      ar:
+      - يوشع
+      - موسى
+      - هارون
+      - يوسف
+      fr:
+      - Yūshaʿ
+      - Mūsā
+      - Hārūn
+      - Yūsuf
+      en:
+      - Yusha'
+      - Musa
+      - Harun
+      - Yusuf
+      id:
+      - Yusya'
+      - Musa
+      - Harun
+      - Yusuf
+- id: yusha.03
+  title:
+    ar: بلعام بن باعور
+    fr: Balʿām ibn Bāʿūr
+    en: Bal'am ibn Ba'ur
+    id: Bal'am bin Ba'ur
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 321
+    quran_refs:
+    - '5:24'
+    text_ar: والمقصود أن بنى إسرائيل لم يبق منهم أحد ممن كان نكل عن دخول مدينة الجبارين الذين قالوا ﴿فَاذْهَبْ أَنْتَ وَرَبُّكَ فَقاتِلا إِنّا هاهُنا قاعِدُونَ﴾ قاله الثوري عن أبى سعيد عن عكرمة عن ابن عباس وقاله قتادة وعكرمة ورواه السدي عن ابن عباس وابن مسعود وناس من الصحابة حتى قال ابن عباس وغيره من علماء السلف والخلف ومات موسى وهارون قبله كلاهما في التيه جميعا
+    text:
+      fr: 'Ce qui est visé, c''est qu''il ne resta personne, parmi les fils d''Israël, de ceux qui avaient refusé d''entrer dans la cité des tyrans et qui avaient dit : {Va donc, toi et ton Seigneur, et combattez : nous restons ici, assis}. Ath-Thawrī l''a dit, d''après Abū Saʿīd, d''après ʿIkrima, d''après Ibn ʿAbbās. Qatāda et ʿIkrima l''ont dit, et as-Suddī l''a rapporté d''Ibn ʿAbbās, d''Ibn Masʿūd et de Compagnons. Au point qu''Ibn ʿAbbās et d''autres savants, anciens et tardifs, ont dit : Mūsā et Hārūn, avant lui, moururent aussi, tous deux, ensemble, dans l''errance.'
+      en: 'What is meant is that none remained, among the children of Israel, of those who had drawn back from entering the city of the tyrants and who had said: {So go, you and your Lord, and fight: we are sitting here}. Ath-Thawri said it, from Abu Sa''id, from ''Ikrima, from Ibn ''Abbas. Qatada and ''Ikrima said it, and as-Suddi reported it from Ibn ''Abbas, Ibn Mas''ud and some of the Companions. So much so that Ibn ''Abbas and others of the scholars, early and late, said: and Musa and Harun, before him, died too, both of them, in the wandering.'
+      id: 'Yang dimaksud, bahwa tidak tersisa seorang pun dari Bani Israil yang dahulu mundur dari memasuki kota orang-orang perkasa, yaitu yang berkata: {Maka pergilah engkau dan Tuhanmu, lalu berperanglah kalian berdua: sesungguhnya kami duduk di sini}. Ats-Tsauri mengatakannya dari Abu Sa''id, dari ''Ikrimah, dari Ibnu ''Abbas. Qatadah dan ''Ikrimah mengatakannya, dan as-Suddi meriwayatkannya dari Ibnu ''Abbas, Ibnu Mas''ud, dan sejumlah sahabat. Bahkan Ibnu ''Abbas dan ulama lainnya, terdahulu dan kemudian, berkata: dan Musa serta Harun sebelumnya wafat pula, keduanya, dalam pengembaraan.'
+  - kind: text
+    folded: false
+    page: 321
+    quran_refs:
+    - 7:175-177
+    text_ar: وقد زعم ابن إسحاق أن الّذي فتح بيت المقدس هو موسى وإنما كان يوشع على مقدمته وذكر في مروره اليها قصة بلعام بن باعور الّذي قال تعالى فيه ﴿وَاُتْلُ عَلَيْهِمْ نَبَأَ الَّذِي آتَيْناهُ آياتِنا فَانْسَلَخَ مِنْها فَأَتْبَعَهُ الشَّيْطانُ فَكانَ مِنَ الْغاوِينَ * وَلَوْ شِئْنا لَرَفَعْناهُ بِها وَلكِنَّهُ أَخْلَدَ إِلَى الْأَرْضِ وَاِتَّبَعَ هَواهُ فَمَثَلُهُ كَمَثَلِ الْكَلْبِ إِنْ تَحْمِلْ عَلَيْهِ يَلْهَثْ أَوْ تَتْرُكْهُ يَلْهَثْ. ذلِكَ مَثَلُ الْقَوْمِ الَّذِينَ كَذَّبُوا بِآياتِنا فَاقْصُصِ الْقَصَصَ لَعَلَّهُمْ يَتَفَكَّرُونَ * ساءَ مَثَلاً الْقَوْمُ الَّذِينَ كَذَّبُوا بِآياتِنا وَأَنْفُسَهُمْ كانُوا يَظْلِمُونَ﴾
+    text:
+      fr: 'Ibn Isḥāq a prétendu que celui qui conquit Bayt al-Maqdis est Mūsā, et que Yūshaʿ n''était qu''à son avant-garde. Il a mentionné, lors de son passage vers elle, l''histoire de Balʿām ibn Bāʿūr, celui dont le Très-Haut a dit : {Et récite-leur l''histoire de celui à qui Nous avions donné Nos signes et qui s''en dépouilla : Satan le poursuivit, et il fut du nombre des égarés. Si Nous avions voulu, Nous l''aurions élevé par eux, mais il s''attacha à la terre et suivit sa passion. Il est à l''image du chien : si tu le charges, il halète, et si tu le laisses, il halète. Telle est l''image du peuple qui a traité Nos signes de mensonges. Raconte donc le récit, afin qu''ils réfléchissent. Quel mauvais exemple que le peuple qui a traité Nos signes de mensonges ! C''est à eux-mêmes qu''ils faisaient tort}.'
+      en: 'Ibn Ishaq claimed that the one who conquered Bayt al-Maqdis is Musa, and that Yusha'' was only over his vanguard. He mentioned, in his passing towards it, the story of Bal''am ibn Ba''ur, of whom the Exalted said: {And recite to them the story of the one to whom We gave Our signs and who cast them off: Satan followed him, and he was of those who strayed. Had We willed, We would have raised him by them, but he clung to the earth and followed his desire. So he is like the dog: if you drive it away, it pants, and if you leave it, it pants. That is the likeness of the people who denied Our signs. So tell the story, that they may reflect. How evil an example are the people who denied Our signs! It was themselves they were wronging}.'
+      id: 'Ibnu Ishaq mengaku bahwa yang menaklukkan Baitul Maqdis adalah Musa, dan bahwa Yusya'' hanyalah pada barisan depannya. Ia menyebutkan dalam perjalanannya ke sana kisah Bal''am bin Ba''ur, yang tentangnya Allah Ta''ala berfirman: {Dan bacakanlah kepada mereka kisah orang yang telah Kami berikan kepadanya tanda-tanda Kami, lalu ia melepaskan diri darinya: maka setan mengikutinya, dan ia termasuk orang-orang yang sesat. Dan seandainya Kami menghendaki, niscaya Kami meninggikannya dengannya, tetapi ia condong kepada bumi dan mengikuti hawa nafsunya. Maka perumpamaannya seperti anjing: jika engkau menghalaunya, ia menjulurkan lidahnya, dan jika engkau membiarkannya, ia menjulurkan lidahnya. Itulah perumpamaan kaum yang mendustakan tanda-tanda Kami. Maka ceritakanlah kisah itu agar mereka berpikir. Alangkah buruknya perumpamaan kaum yang mendustakan tanda-tanda Kami! Dan diri mereka sendirilah yang mereka zalimi}.'
+  - kind: israiliyyat
+    folded: true
+    page: 322
+    quran_refs: []
+    text_ar: وقد ذكرنا قصته في التفسير وأنه كان فيما قاله ابن عباس وغيره يعلم الاسم الأعظم وأن قومه سألوه أن يدعو على موسى وقومه فامتنع عليهم ولما ألحوا عليه ركب حمارة له. ثم سار نحو معسكر بنى إسرائيل فلما أشرف عليهم ربضت به حمارته فضربها حتى قامت فسارت غير بعيد وربضت فضربها ضربا أشد من الأول فقامت ثم ربضت فضربها فقالت له يا بلعام أين تذهب أما ترى الملائكة أمامى تردني عن وجهي هذا أتذهب الى نبي الله والمؤمنين تدعو عليهم فلم ينزع عنها فضربها حتى سارت به حتى أشرف عليهم من رأس جبل حسبان. ونظر الى معسكر موسى وبنى إسرائيل فاخذ يدعو عليهم فجعل لسانه لا يطيعه إلا أن يدعو لموسى وقومه ويدعو على قوم نفسه فلاموه على ذلك فاعتذر اليهم بانه لا يجرى على لسانه إلا هذا واندلع لسانه حتى وقع على صدره وقال لقومه ذهبت منى الآن الدنيا والآخرة ولم يبق إلا المكر والحيلة. ثم أمر قومه أن يزينوا النساء ويبعثوهن بالأمتعة يبعن عليهم ويتعرضن لهم حتى لعلهم يقعون في الزنا فإنه متى زنى رجل منهم كفيتموهم ففعلوا وزينوا نساءهم وبعثوهن الى المعسكر فمرت امرأة منهم سمها كستي برجل من عظماء بنى إسرائيل وهو زمري بن شلوم. يقال إنه كان رأس سبط بنى شمعون بن يعقوب فدخل بها قبته فلما خلا بها أرسل الله الطاعون على بنى إسرائيل فجعل يحوس فيهم فلما بلغ الخبر الى فنحاص بن العزار بن هارون أخذ حربته وكانت من حديد فدخل عليهما القبة فانتظمهما جميعا فيها ثم خرج بهما على الناس والحربة في يده وقد اعتمد على خاصرته وأسندها الى لحيته ورفعهما نحو السماء وجعل يقول اللهمّ هكذا تفعل بمن يعصيك ورفع الطاعون فكان جملة من مات في تلك الساعة سبعين الفا والمقلل يقول عشرين الفا وكان فنحاص بكر أبيه العزار ابن هارون فلهذا يجعل بنو إسرائيل لولد فنحاص من الذبيحة اللية والذراع واللحى ولهم البكر من كل أموالهم وأنفسهم.
+    text:
+      fr: 'Nous avons mentionné son histoire dans le Tafsīr, et qu''il connaissait, à ce qu''ont dit Ibn ʿAbbās et d''autres, le Nom suprême, et que son peuple lui demanda d''invoquer contre Mūsā et son peuple. Il le leur refusa. Quand ils insistèrent, il monta une ânesse à lui, puis marcha vers le camp des fils d''Israël. Quand il fut en vue d''eux, son ânesse s''accroupit sous lui. Il la frappa, jusqu''à ce qu''elle se levât. Elle marcha un peu et s''accroupit. Il la frappa d''un coup plus fort que le premier. Elle se leva, puis s''accroupit. Il la frappa, et elle lui dit : ô Balʿām, où vas-tu ? Ne vois-tu pas les anges devant moi, qui me détournent de cette direction ? Vas-tu au prophète d''Allah et aux croyants pour invoquer contre eux ? Il ne la laissa pas et la frappa, jusqu''à ce qu''elle marchât avec lui et qu''il les dominât du sommet du mont Ḥusbān. Il regarda le camp de Mūsā et des fils d''Israël et se mit à invoquer contre eux, mais sa langue ne lui obéissait que pour invoquer en faveur de Mūsā et de son peuple et contre son propre peuple. Ils l''en blâmèrent. Il s''excusa auprès d''eux en disant que rien d''autre que cela ne coulait sur sa langue. Sa langue pendit jusqu''à tomber sur sa poitrine, et il dit à son peuple : j''ai perdu maintenant ce bas monde et l''au-delà, et il ne reste que la ruse et l''artifice. Puis il ordonna à son peuple de parer les femmes et de les envoyer avec des marchandises, pour leur vendre et s''offrir à eux, dans l''espoir qu''ils tombent dans la fornication : dès qu''un homme d''entre eux aura forniqué, vous serez débarrassés d''eux. Ils le firent, parèrent leurs femmes et les envoyèrent au camp. Une femme d''entre eux, nommée [lire : ismuhā] Kastī, passa près d''un homme des grands des fils d''Israël, qui est Zimrī ibn Shalūm. On dit qu''il était à la tête de la tribu des fils de Shamʿūn ibn Yaʿqūb. Il la fit entrer dans sa tente. Quand il se fut isolé avec elle, Allah envoya la peste sur les fils d''Israël, et elle se mit à circuler [lire : yajūsu] parmi eux. Quand la nouvelle parvint à Finḥāṣ ibn al-ʿAzār ibn Hārūn, il prit sa lance, qui était de fer, entra dans la tente et les y transperça tous deux ensemble. Puis il sortit avec eux devant les gens, la lance à la main, appuyé sur sa hanche et la soutenant contre sa barbe. Il les éleva vers le ciel et se mit à dire : ô Allah, c''est ainsi que Tu fais à qui Te désobéit ! La peste fut levée. Le total de ceux qui moururent à cette heure fut de soixante-dix mille, et celui qui diminue le nombre dit vingt mille. Finḥāṣ était l''aîné de son père al-ʿAzār ibn Hārūn. C''est pourquoi les fils d''Israël réservent aux enfants de Finḥāṣ, de la bête égorgée, la queue, l''épaule et la mâchoire, et ils ont le premier-né de tous leurs biens et d''eux-mêmes.'
+      en: 'We mentioned his story in the Tafsir, and that he knew, by what Ibn ''Abbas and others said, the Greatest Name, and that his people asked him to pray against Musa and his people. He refused them. When they pressed him, he mounted a she-donkey of his, then went towards the camp of the children of Israel. When he came in sight of them, his she-donkey lay down under him. He struck her until she got up. She went a little and lay down. He struck her with a blow harder than the first. She got up, then lay down. He struck her, and she said to him: O Bal''am, where are you going? Do you not see the angels before me, turning me from this direction of mine? Are you going to the prophet of Allah and the believers to pray against them? He did not leave her but struck her until she went with him and he looked down on them from the top of Mount Husban. He looked at the camp of Musa and the children of Israel and began to pray against them, but his tongue would not obey him except to pray for Musa and his people and against his own people. They blamed him for that. He made his excuse to them that nothing but this ran on his tongue. His tongue hung out until it fell on his chest, and he said to his people: now this world and the hereafter have gone from me, and nothing remains but cunning and trickery. Then he commanded his people to adorn the women and send them with goods, to sell to them and offer themselves to them, that perhaps they would fall into fornication: once a man of them has fornicated, you will be rid of them. They did so, adorned their women and sent them to the camp. A woman of theirs, named [read: ismuha] Kasti, passed by a man of the great ones of the children of Israel, and he is Zimri ibn Shalum. It is said that he was at the head of the tribe of the sons of Sham''un ibn Ya''qub. He brought her into his tent. When he was alone with her, Allah sent the plague on the children of Israel, and it began to go about [read: yajusu] among them. When the news reached Finhas ibn al-''Azar ibn Harun, he took his spear, which was of iron, entered the tent upon them and ran them both through together in it. Then he came out with them before the people, the spear in his hand, leaning on his hip and propping it against his beard. He raised them towards the sky and began to say: O Allah, thus do You do to whoever disobeys You! The plague was lifted. The total of those who died in that hour was seventy thousand, and the one who makes it few says twenty thousand. Finhas was the firstborn of his father al-''Azar ibn Harun. That is why the children of Israel set aside for the children of Finhas, from the slaughtered animal, the fat tail, the foreleg and the jaw, and theirs is the firstborn of all their wealth and of themselves.'
+      id: 'Kami telah menyebutkan kisahnya dalam Tafsir, dan bahwa ia, menurut apa yang dikatakan Ibnu ''Abbas dan lainnya, mengetahui Nama yang Teragung, dan bahwa kaumnya memintanya berdoa atas Musa dan kaumnya. Ia menolak mereka. Ketika mereka mendesaknya, ia menunggangi keledai betinanya, kemudian berjalan ke arah perkemahan Bani Israil. Ketika ia telah melihat mereka dari ketinggian, keledainya menderum. Ia memukulnya hingga ia berdiri. Ia berjalan tidak jauh lalu menderum. Ia memukulnya dengan pukulan yang lebih keras dari yang pertama. Ia berdiri kemudian menderum. Ia memukulnya, lalu ia berkata kepadanya: wahai Bal''am, ke mana engkau pergi? Tidakkah engkau melihat para malaikat di hadapanku yang memalingkan aku dari arahku ini? Apakah engkau pergi kepada nabi Allah dan orang-orang beriman untuk berdoa atas mereka? Ia tidak melepaskannya, bahkan memukulnya hingga ia berjalan membawanya sampai ia melihat mereka dari puncak gunung Husban. Ia memandang perkemahan Musa dan Bani Israil lalu mulai berdoa atas mereka, tetapi lidahnya tidak menaatinya kecuali untuk berdoa bagi Musa dan kaumnya dan berdoa atas kaumnya sendiri. Mereka mencelanya karena itu. Ia beralasan kepada mereka bahwa tidak ada yang mengalir pada lidahnya selain ini. Lidahnya terjulur hingga jatuh ke dadanya, dan ia berkata kepada kaumnya: sekarang telah lenyap dariku dunia dan akhirat, dan tidak tersisa kecuali makar dan tipu daya. Kemudian ia memerintahkan kaumnya agar menghiasi para perempuan dan mengirim mereka dengan barang-barang dagangan, untuk menjual kepada mereka dan menawarkan diri kepada mereka, agar barangkali mereka jatuh ke dalam zina: apabila seorang laki-laki dari mereka berzina, kalian terbebas dari mereka. Mereka melakukannya, menghiasi perempuan-perempuan mereka, dan mengirim mereka ke perkemahan. Seorang perempuan dari mereka bernama [baca: ismuha] Kasti melewati seorang laki-laki dari pembesar Bani Israil, yaitu Zimri bin Syalum. Dikatakan bahwa ia kepala suku Bani Syam''un bin Ya''qub. Ia memasukkannya ke dalam kemahnya. Ketika ia berduaan dengannya, Allah mengirimkan wabah atas Bani Israil, dan wabah itu mulai menjalar [baca: yajusu] di tengah mereka. Ketika kabar itu sampai kepada Finhash bin al-''Azar bin Harun, ia mengambil tombaknya yang dari besi, masuk menemui keduanya di dalam kemah, dan menusuk keduanya bersama-sama di dalamnya. Kemudian ia keluar membawa keduanya ke hadapan orang-orang, dengan tombak di tangannya, bertumpu pada pinggangnya dan menyandarkannya ke janggutnya. Ia mengangkat keduanya ke arah langit dan mulai berkata: ya Allah, demikianlah Engkau lakukan kepada siapa yang mendurhakai-Mu! Wabah itu diangkat. Jumlah yang mati pada saat itu tujuh puluh ribu, dan yang menyedikitkan berkata dua puluh ribu. Finhash adalah anak sulung bapaknya, al-''Azar bin Harun. Karena itu Bani Israil menyisihkan bagi anak-anak Finhash, dari hewan sembelihan, ekor berlemak, kaki depan, dan rahang, dan bagi mereka anak sulung dari semua harta dan diri mereka.'
+  - kind: discussion
+    folded: true
+    page: 322
+    quran_refs: []
+    text_ar: وهذا الّذي ذكره ابن إسحاق من قصة بلعام صحيح قد ذكره غير واحد من علماء السلف لكن لعله لما أراد موسى دخول بيت المقدس أول مقدمه من الديار المصرية ولعله مراد ابن إسحاق ولكنه ما فهمه بعض الناقلين عنه وقد قدمنا عن نص التوراة ما يشهد لبعض هذا والله أعلم. ولعل هذه قصة أخرى كانت في خلال سيرهم في التيه فان في هذا السياق ذكر حسبان وهي بعيدة عن أرض بيت المقدس أو لعله كان هذا لجيش موسى الذين عليهم يوشع بن نون حين خرج بهم من التيه قاصدا بيت المقدس كما صرح به السدي. والله أعلم.
+    text:
+      fr: 'Ce qu''Ibn Isḥāq a mentionné de l''histoire de Balʿām est exact : plus d''un des savants anciens l''a mentionné. Mais peut-être fut-ce quand Mūsā voulut entrer à Bayt al-Maqdis, à sa première arrivée du pays d''Égypte. Peut-être est-ce là ce que voulait dire Ibn Isḥāq, mais certains de ceux qui l''ont transmis de lui ne l''ont pas compris. Nous avons cité plus haut, du texte de la Torah, de quoi témoigner d''une partie de cela. Allah sait mieux. Peut-être est-ce une autre histoire, survenue au cours de leur marche dans l''errance, car il y a dans cet exposé la mention de Ḥusbān, qui est loin de la terre de Bayt al-Maqdis. Ou peut-être cela arriva-t-il à l''armée de Mūsā commandée par Yūshaʿ ibn Nūn, quand il les fit sortir de l''errance en se dirigeant vers Bayt al-Maqdis, comme l''a dit explicitement as-Suddī. Allah sait mieux.'
+      en: 'What Ibn Ishaq mentioned of the story of Bal''am is correct: more than one of the early scholars has mentioned it. But perhaps it was when Musa wanted to enter Bayt al-Maqdis on his first coming from the land of Egypt. Perhaps that is what Ibn Ishaq meant, but some of those who transmitted from him did not understand it. We cited before, from the text of the Torah, what bears witness to part of this. Allah knows best. Perhaps this is another story that took place in the course of their travelling in the wandering, for in this account there is mention of Husban, which is far from the land of Bayt al-Maqdis. Or perhaps this happened to the army of Musa over whom was Yusha'' ibn Nun, when he brought them out of the wandering heading for Bayt al-Maqdis, as as-Suddi stated explicitly. Allah knows best.'
+      id: 'Apa yang disebutkan Ibnu Ishaq dari kisah Bal''am ini benar: lebih dari seorang ulama salaf telah menyebutkannya. Tetapi barangkali itu ketika Musa hendak memasuki Baitul Maqdis pada awal kedatangannya dari negeri Mesir. Barangkali itulah maksud Ibnu Ishaq, tetapi sebagian orang yang menukil darinya tidak memahaminya. Telah kami kemukakan dari teks Taurat apa yang menjadi saksi bagi sebagian ini. Allah lebih mengetahui. Barangkali ini kisah lain yang terjadi di sela perjalanan mereka dalam pengembaraan, karena dalam susunan ini ada penyebutan Husban, yang jauh dari negeri Baitul Maqdis. Atau barangkali ini terjadi pada pasukan Musa yang dipimpin Yusya'' bin Nun, ketika ia mengeluarkan mereka dari pengembaraan menuju Baitul Maqdis, sebagaimana dinyatakan dengan jelas oleh as-Suddi. Allah lebih mengetahui.'
+  quiz:
+  - block: 0
+    question:
+      ar: أين مات موسى وهارون؟
+      fr: Où moururent Mūsā et Hārūn ?
+      en: Where did Musa and Harun die?
+      id: Di manakah Musa dan Harun wafat?
+    options:
+      ar:
+      - في التيه
+      - في مصر
+      - في مدين
+      - في مكة
+      fr:
+      - Dans l'errance
+      - En Égypte
+      - À Madyan
+      - À La Mecque
+      en:
+      - In the wandering
+      - In Egypt
+      - In Madyan
+      - In Mecca
+      id:
+      - Dalam pengembaraan
+      - Di Mesir
+      - Di Madyan
+      - Di Makkah
+  - block: 1
+    question:
+      ar: بأي حيوان شبه الله من انسلخ من آياته؟
+      fr: À quel animal Allah compare-t-Il celui qui se dépouilla de Ses signes ?
+      en: To which animal does Allah liken the one who cast off His signs?
+      id: Dengan hewan apakah Allah mengumpamakan orang yang melepaskan diri dari tanda-tanda-Nya?
+    options:
+      ar:
+      - الكلب
+      - الأسد
+      - الجمل
+      - الغراب
+      fr:
+      - Le chien
+      - Le lion
+      - Le chameau
+      - Le corbeau
+      en:
+      - The dog
+      - The lion
+      - The camel
+      - The crow
+      id:
+      - Anjing
+      - Singa
+      - Unta
+      - Gagak
+  - block: 1
+    question:
+      ar: من صاحب القصة التي ذكرها ابن إسحاق؟
+      fr: De qui Ibn Isḥāq a-t-il mentionné l'histoire ?
+      en: Whose story did Ibn Ishaq mention?
+      id: Kisah siapakah yang disebutkan Ibnu Ishaq?
+    options:
+      ar:
+      - بلعام بن باعور
+      - قارون
+      - السامري
+      - هامان
+      fr:
+      - Balʿām ibn Bāʿūr
+      - Qārūn
+      - Le Sāmirī
+      - Hāmān
+      en:
+      - Bal'am ibn Ba'ur
+      - Qarun
+      - The Samiri
+      - Haman
+      id:
+      - Bal'am bin Ba'ur
+      - Qarun
+      - Samiri
+      - Haman
+- id: yusha.04
+  title:
+    ar: حبس الشمس
+    fr: Le soleil retenu
+    en: The sun held back
+    id: Matahari yang ditahan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 322
+    quran_refs: []
+    text_ar: وعلى كل تقدير فالذي عليه الجمهور أن هارون توفى بالتيه قبل موسى أخيه بنحو من سنتين. وبعده موسى في التيه أيضا كما قدمنا وانه سأل ربه أن يقرب إلى بيت المقدس فأجيب إلى ذلك فكان الّذي خرج بهم من التيه وقصد بهم بيت المقدس هو يوشع بن نون عليه السلام فذكر أهل الكتاب وغيرهم من أهل التاريخ أنه قطع بنى إسرائيل نهر الأردن وانتهى الى أريحا وكانت من أحصن المدائن سورا واعلاها قصورا وأكثرها أهلا فحاصرها ستة أشهر. ثم إنهم أحاطوا بها يوما وضربوا بالقرون يعنى الابواق وكبروا تكبيرة رجل واحد فتفسخ سورها وسقط وجبة واحدة فدخلوها وأخذوا ما وجدوا فيها من الغنائم وقتلوا اثني عشر ألفا من الرجال والنساء وحاربوا ملوكا كثيرة. ويقال إن يوشع ظهر على أحد وثلاثين ملكا من ملوك الشام.
+    text:
+      fr: Quoi qu'il en soit, ce que tient la grande majorité est que Hārūn mourut dans l'errance, environ deux ans avant son frère Mūsā, et après lui Mūsā, dans l'errance aussi, comme nous l'avons dit plus haut ; qu'il demanda à son Seigneur d'être rapproché de Bayt al-Maqdis, et que cela lui fut accordé. Celui qui les fit sortir de l'errance et les mena vers Bayt al-Maqdis fut donc Yūshaʿ ibn Nūn, sur lui la paix. Les gens du Livre et d'autres historiens ont mentionné qu'il fit traverser aux fils d'Israël le fleuve du Jourdain et parvint à Jéricho. C'était une des villes aux murailles les plus fortes, aux palais les plus hauts et aux habitants les plus nombreux. Il l'assiégea six mois. Puis, un jour, ils l'entourèrent, soufflèrent dans les cornes, c'est-à-dire les trompes, et proclamèrent la grandeur d'Allah comme un seul homme. Sa muraille se disloqua et tomba d'un seul coup. Ils y entrèrent, prirent le butin qu'ils y trouvèrent, tuèrent douze mille hommes et femmes et combattirent de nombreux rois. On dit que Yūshaʿ l'emporta sur trente et un rois des rois du Shām.
+      en: In any case, what the great majority hold is that Harun died in the wandering, about two years before his brother Musa, and after him Musa, in the wandering too, as we said before; that he asked his Lord to be brought near Bayt al-Maqdis, and that this was granted. So the one who brought them out of the wandering and led them to Bayt al-Maqdis was Yusha' ibn Nun, upon him be peace. The people of the Book and others of the historians mentioned that he took the children of Israel across the river Jordan and came to Jericho. It was one of the cities with the strongest walls, the highest palaces and the most people. He besieged it six months. Then one day they surrounded it, blew the horns, that is, the trumpets, and proclaimed the greatness of Allah as one man. Its wall broke apart and fell at a single stroke. They entered it, took the spoils they found in it, killed twelve thousand men and women and fought many kings. It is said that Yusha' prevailed over thirty-one kings of the kings of the Sham.
+      id: Bagaimanapun juga, yang dianut mayoritas adalah bahwa Harun wafat dalam pengembaraan kira-kira dua tahun sebelum Musa saudaranya, dan sesudahnya Musa dalam pengembaraan pula, sebagaimana telah kami kemukakan, dan bahwa ia memohon kepada Tuhannya agar didekatkan ke Baitul Maqdis, lalu dikabulkan. Maka yang mengeluarkan mereka dari pengembaraan dan membawa mereka menuju Baitul Maqdis adalah Yusya' bin Nun 'alaihissalam. Ahli Kitab dan ahli sejarah lainnya menyebutkan bahwa ia membawa Bani Israil menyeberangi sungai Yordan dan sampai ke Ariha. Ia termasuk kota yang paling kokoh temboknya, paling tinggi istananya, dan paling banyak penduduknya. Ia mengepungnya enam bulan. Kemudian pada suatu hari mereka mengelilinginya, meniup tanduk-tanduk, yaitu terompet-terompet, dan bertakbir dengan takbir satu orang. Temboknya retak dan runtuh sekali jatuh. Mereka memasukinya, mengambil ganimah yang mereka temukan di dalamnya, membunuh dua belas ribu laki-laki dan perempuan, dan memerangi banyak raja. Dikatakan bahwa Yusya' mengalahkan tiga puluh satu raja dari raja-raja Syam.
+  - kind: text
+    folded: false
+    page: 323
+    quran_refs: []
+    text_ar: وذكروا أنه انتهى محاصرته لها إلى يوم جمعة بعد العصر. فلما غربت الشمس أو كادت تغرب ويدخل عليهم السبت الّذي جعل عليهم وشرع لهم ذلك الزمان قال لها إنك مأمورة وأنا مأمور اللهمّ احبسها على فحبسها الله عليه حتى تمكن من فتح البلد وأمر القمر فوقف عند الطلوع وهذا يقتضي أن هذه الليلة كانت الليلة الرابعة عشرة من الشهر والأول وهو قصة الشمس المذكورة في الحديث الّذي سأذكره.
+    text:
+      fr: 'Ils ont mentionné que son siège se prolongea jusqu''à un vendredi, après l''après-midi. Quand le soleil se coucha ou fut près de se coucher, et que le sabbat allait entrer pour eux, qui leur avait été imposé et prescrit en ce temps-là, il lui dit : tu es commandé, et je suis commandé. Ô Allah, retiens-le pour moi ! Allah le retint pour lui, jusqu''à ce qu''il pût conquérir la ville. Et Il ordonna à la lune de s''arrêter à son lever. Cela suppose que cette nuit était la quatorzième du mois. Le premier point, l''histoire du soleil, est mentionné dans le hadith que je vais citer.'
+      en: 'They mentioned that his siege of it went on until a Friday, after the afternoon. When the sun set or was near to setting, and the Sabbath was about to come in upon them, which had been laid on them and prescribed for them at that time, he said to it: you are commanded, and I am commanded. O Allah, hold it back for me! Allah held it back for him until he was able to conquer the town. And He commanded the moon to stop at its rising. This implies that this night was the fourteenth night of the month. The first, which is the story of the sun, is mentioned in the hadith that I will cite.'
+      id: 'Mereka menyebutkan bahwa pengepungannya berlangsung sampai hari Jumat sesudah Asar. Ketika matahari terbenam atau hampir terbenam, dan masuk atas mereka hari Sabat yang ditetapkan dan disyariatkan atas mereka pada zaman itu, ia berkata kepadanya: sesungguhnya engkau diperintah dan aku diperintah. Ya Allah, tahanlah ia untukku! Allah menahannya untuknya hingga ia dapat menaklukkan negeri itu. Dan Dia memerintahkan bulan, lalu ia berhenti ketika terbit. Ini menunjukkan bahwa malam itu malam keempat belas dari bulan itu. Yang pertama, yaitu kisah matahari, disebutkan dalam hadis yang akan aku sebutkan.'
+  - kind: discussion
+    folded: true
+    page: 323
+    quran_refs: []
+    text_ar: وأما قصة القمر فمن عند أهل الكتاب ولا ينافي الحديث بل فيه زيادة تستفاد فلا تصدق ولا تكذب ولكن ذكرهم أن هذا في فتح أريحا فيه نظر والأشبه والله أعلم أن هذا كان في فتح بيت المقدس الّذي هو المقصود الأعظم وفتح أريحا كان وسيلة اليه والله أعلم.
+    text:
+      fr: 'Quant à l''histoire de la lune, elle vient des gens du Livre. Elle ne contredit pas le hadith : elle contient même un ajout dont on tire profit, qu''on ne tient ni pour vrai ni pour mensonger. Mais leur mention que cela eut lieu lors de la conquête de Jéricho est discutable. Le plus vraisemblable, et Allah sait mieux, est que cela eut lieu lors de la conquête de Bayt al-Maqdis, qui est le but le plus grand, la conquête de Jéricho n''en étant qu''un moyen. Allah sait mieux.'
+      en: As for the story of the moon, it comes from the people of the Book. It does not contradict the hadith; rather there is in it an addition from which benefit is drawn, and it is neither held true nor held false. But their mention that this was at the conquest of Jericho is open to question. What is more likely, and Allah knows best, is that this was at the conquest of Bayt al-Maqdis, which is the greatest aim, and the conquest of Jericho was a means to it. Allah knows best.
+      id: Adapun kisah bulan, ia dari Ahli Kitab. Ia tidak bertentangan dengan hadis, bahkan di dalamnya ada tambahan yang dapat diambil faedahnya, sehingga tidak dibenarkan dan tidak didustakan. Tetapi penyebutan mereka bahwa ini dalam penaklukan Ariha perlu ditinjau. Yang lebih mendekati kebenaran, dan Allah lebih mengetahui, adalah bahwa ini dalam penaklukan Baitul Maqdis yang merupakan tujuan terbesar, dan penaklukan Ariha hanyalah sarana kepadanya. Allah lebih mengetahui.
+  - kind: hadith
+    folded: true
+    page: 323
+    quran_refs: []
+    text_ar: قال الإمام احمد حدثنا أسود بن عامر حدثنا أبو بكر عن هشام عن ابن سيرين عن أبى هريرة قال قال رسول الله ﷺ إن الشمس لم تحبس لبشر إلا ليوشع ليالي سار إلى بيت المقدس. انفرد به أحمد من هذا الوجه وهو على شرط البخاري. وفيه دلالة على أن الّذي فتح بيت المقدس هو يوشع بن نون عليه السلام لا موسى وان حبس الشمس كان في فتح بيت المقدس لا أريحا كما قلنا. وفيه أن هذا كان من خصائص يوشع عليه السلام فيدل على ضعف الحديث الّذي رويناه أن الشمس رجعت حتى صلى على بن أبى طالب صلاة العصر بعد ما فاتته بسبب نوم النبي ﷺ على ركبته فسأل رسول الله أن يردها عليه حتى يصلى العصر فرجعت. وقد صححه على بن صالح المصري ولكنه منكر ليس في شيء من الصحاح ولا الحسان وهو مما تتوفر الدواعي على نقله وتفردت بنقله امرأة من أهل البيت مجهولة لا يعرف حالها والله أعلم. وقال الامام أحمد حدثنا عبد الرزاق حدثنا معمر عن همام عن أبى هريرة قال قال رسول الله ﷺ غزا نبي من الأنبياء فقال لقومه لا يتبعني رجل قد ملك بضع امرأة وهو يريد أن يبنى بها ولما يبن. ولا آخر قد بنى بنيانا ولم يرفع سقفها ولا آخر قد اشترى غنما أو خلفات وهو ينتظر أولادها فغزا فدنا من القرية حين صلّى العصر أو قريبا من ذلك فقال للشمس أنت مأمورة وأنا مأمور اللهمّ احبسها على شيئا فحبست عليه حتى فتح الله عليه فجمعوا ما غنموا فاتت النار لتأكله فأبت أن تطعمه فقال فيكم غلول فليبايعني من كل قبيلة رجل فبايعوه فلصقت يد رجل بيده فقال فيكم الغلول ولتبايعني قبيلتك فبايعته قبيلته فلصق بيد رجلين أو ثلاثة فقال فيكم الغلول أنتم غللتم فأخرجوا له مثل رأس بقرة من ذهب قال فوضعوه بالمال وهو بالصعيد فأقبلت النار فأكلته فلم تحل الغنائم لأحد من قبلنا ذلك بأن الله رأى ضعفنا وعجزنا فطيبها لنا. انفرد به مسلم من هذا الوجه. وقد روى البزار من طريق مبارك بن فضالة عن عبيد الله عن سعيد المقبري عن أبى هريرة عن النبي ﷺ نحوه. قال ورواه محمد بن عجلان عن سعيد المقبري قال ورواه قتادة عن سعيد بن المسيب عن أبى هريرة عن النبي ﷺ.
+    text:
+      fr: 'L''imam Aḥmad a dit : Aswad ibn ʿĀmir nous a rapporté : Abū Bakr nous a rapporté, d''après Hishām, d''après Ibn Sīrīn, d''après Abū Hurayra, qui a dit : le Messager d''Allah, qu''Allah prie sur lui et le salue, a dit : le soleil n''a été retenu pour aucun humain, sauf pour Yūshaʿ, les nuits où il marcha vers Bayt al-Maqdis. Aḥmad est seul à le rapporter par cette voie, et il répond à la condition d''al-Bukhārī. Il y a là une indication que celui qui conquit Bayt al-Maqdis est Yūshaʿ ibn Nūn, sur lui la paix, et non Mūsā, et que le soleil fut retenu lors de la conquête de Bayt al-Maqdis, et non de Jéricho, comme nous l''avons dit. Il y a là aussi que cela fut un des privilèges de Yūshaʿ, sur lui la paix, ce qui indique la faiblesse du hadith que nous avons rapporté, que le soleil revint pour que ʿAlī ibn Abī Ṭālib priât la prière de l''après-midi, qu''il avait manquée parce que le Prophète, qu''Allah prie sur lui et le salue, dormait sur son genou : il demanda au Messager d''Allah de le lui rendre, pour qu''il priât la prière de l''après-midi, et il revint. ʿAlī ibn Ṣāliḥ al-Miṣrī l''a jugé authentique, mais il est désavoué : il n''est dans aucun des recueils authentiques ni de hadiths bons, alors que c''est une chose que les motifs de transmettre ne manquaient pas. Une femme des gens de la Maison, inconnue, dont on ne connaît pas l''état, est seule à l''avoir transmis. Allah sait mieux.
+
+
+        L''imam Aḥmad a dit : ʿAbd ar-Razzāq nous a rapporté : Maʿmar nous a rapporté, d''après Hammām, d''après Abū Hurayra, qui a dit : le Messager d''Allah, qu''Allah prie sur lui et le salue, a dit : un prophète parmi les prophètes partit en campagne et dit à son peuple : que ne me suive pas un homme qui a contracté mariage avec une femme et veut consommer le mariage avec elle, et ne l''a pas encore fait, ni un autre qui a bâti une construction et n''en a pas élevé le toit, ni un autre qui a acheté des moutons ou des chamelles pleines et attend leurs petits. Il partit en campagne et s''approcha de la cité quand il eut prié l''après-midi, ou près de cela. Il dit au soleil : tu es commandé, et je suis commandé. Ô Allah, retiens-le un peu pour moi ! Il fut retenu pour lui, jusqu''à ce qu''Allah lui donnât la victoire. Ils rassemblèrent leur butin, et le feu vint pour le dévorer, mais refusa d''y goûter. Il dit : il y a parmi vous une fraude sur le butin. Qu''un homme de chaque tribu me prête serment. Ils lui prêtèrent serment, et la main d''un homme se colla à la sienne. Il dit : la fraude est parmi vous. Que ta tribu me prête serment. Sa tribu lui prêta serment, et sa main se colla à celle de deux ou trois hommes. Il dit : la fraude est parmi vous, c''est vous qui avez fraudé. Ils lui sortirent l''équivalent d''une tête de vache en or. Il dit : ils la posèrent avec les biens, qui étaient sur le sol, et le feu vint et les dévora. Le butin n''a été licite pour personne avant nous. C''est qu''Allah a vu notre faiblesse et notre impuissance, et Il nous l''a rendu bon. Muslim est seul à le rapporter par cette voie. Al-Bazzār l''a rapporté par la voie de Mubārak ibn Faḍāla, d''après ʿUbayd Allah, d''après Saʿīd al-Maqburī, d''après Abū Hurayra, d''après le Prophète, qu''Allah prie sur lui et le salue, de façon semblable. Il dit : Muḥammad ibn ʿAjlān l''a rapporté d''après Saʿīd al-Maqburī. Il dit : et Qatāda l''a rapporté d''après Saʿīd ibn al-Musayyab, d''après Abū Hurayra, d''après le Prophète, qu''Allah prie sur lui et le salue.'
+      en: 'Imam Ahmad said: Aswad ibn ''Amir reported to us: Abu Bakr reported to us, from Hisham, from Ibn Sirin, from Abu Hurayra, who said: the Messenger of Allah, may Allah bless him and grant him peace, said: the sun has not been held back for any human except for Yusha'', the nights when he marched to Bayt al-Maqdis. Ahmad is alone in reporting it by this way, and it meets the condition of al-Bukhari. In it is an indication that the one who conquered Bayt al-Maqdis is Yusha'' ibn Nun, upon him be peace, and not Musa, and that the holding back of the sun was at the conquest of Bayt al-Maqdis, not Jericho, as we said. In it too is that this was one of the privileges of Yusha'', upon him be peace, which indicates the weakness of the hadith that we reported, that the sun came back so that ''Ali ibn Abi Talib prayed the afternoon prayer, after he had missed it because of the sleeping of the Prophet, may Allah bless him and grant him peace, on his knee: he asked the Messenger of Allah to bring it back for him so that he might pray the afternoon prayer, and it came back. ''Ali ibn Salih al-Misri judged it authentic, but it is disavowed: it is in none of the authentic collections nor of the good ones, though it is a thing for whose transmission there were ample motives. A woman of the people of the House, unknown, whose state is not known, is alone in having transmitted it. Allah knows best.
+
+
+        Imam Ahmad said: ''Abd ar-Razzaq reported to us: Ma''mar reported to us, from Hammam, from Abu Hurayra, who said: the Messenger of Allah, may Allah bless him and grant him peace, said: a prophet of the prophets went on campaign and said to his people: let not a man follow me who has contracted marriage with a woman and wants to consummate it with her and has not yet done so, nor another who has built a building and has not raised its roof, nor another who has bought sheep or pregnant she-camels and is waiting for their young. He went on campaign and drew near the town when he had prayed the afternoon prayer, or near to that. He said to the sun: you are commanded, and I am commanded. O Allah, hold it back a little for me! It was held back for him until Allah gave him victory. They gathered what they had taken as spoils, and the fire came to devour it, but refused to taste it. He said: there is among you a defrauding of the spoils. Let a man of every tribe pledge to me. They pledged to him, and the hand of a man stuck to his hand. He said: the fraud is among you. Let your tribe pledge to me. His tribe pledged to him, and it stuck to the hand of two or three men. He said: the fraud is among you, it is you who have defrauded. They brought out to him the like of the head of a cow in gold. He said: they put it with the wealth, which was on the ground, and the fire came and devoured it. Spoils were not lawful for anyone before us. That is because Allah saw our weakness and our inability, and made them good for us. Muslim is alone in reporting it by this way. Al-Bazzar reported it by the way of Mubarak ibn Fadala, from ''Ubayd Allah, from Sa''id al-Maqburi, from Abu Hurayra, from the Prophet, may Allah bless him and grant him peace, in like manner. He said: Muhammad ibn ''Ajlan reported it from Sa''id al-Maqburi. He said: and Qatada reported it from Sa''id ibn al-Musayyab, from Abu Hurayra, from the Prophet, may Allah bless him and grant him peace.'
+      id: 'Imam Ahmad berkata: Aswad bin ''Amir menceritakan kepada kami: Abu Bakar menceritakan kepada kami, dari Hisyam, dari Ibnu Sirin, dari Abu Hurairah, ia berkata: Rasulullah shallallahu ''alaihi wa sallam bersabda: sesungguhnya matahari tidak pernah ditahan bagi seorang manusia pun kecuali bagi Yusya'' pada malam-malam ia berjalan ke Baitul Maqdis. Ahmad sendirian meriwayatkannya dari jalur ini, dan ia sesuai syarat al-Bukhari. Di dalamnya ada petunjuk bahwa yang menaklukkan Baitul Maqdis adalah Yusya'' bin Nun ''alaihissalam, bukan Musa, dan bahwa penahanan matahari itu dalam penaklukan Baitul Maqdis, bukan Ariha, sebagaimana telah kami katakan. Di dalamnya juga bahwa ini termasuk kekhususan Yusya'' ''alaihissalam, sehingga menunjukkan lemahnya hadis yang kami riwayatkan bahwa matahari kembali hingga ''Ali bin Abi Thalib salat Asar sesudah ia terlewat karena tidurnya Nabi shallallahu ''alaihi wa sallam di atas lututnya: ia meminta Rasulullah agar mengembalikannya untuknya hingga ia salat Asar, lalu ia kembali. ''Ali bin Shalih al-Mishri mensahihkannya, tetapi ia mungkar: tidak ada dalam satu pun kitab sahih dan tidak pula hasan, padahal ia termasuk perkara yang banyak pendorong untuk menukilnya. Yang sendirian menukilnya adalah seorang perempuan dari Ahlul Bait yang majhul, tidak diketahui keadaannya. Allah lebih mengetahui.
+
+
+        Imam Ahmad berkata: ''Abdurrazzaq menceritakan kepada kami: Ma''mar menceritakan kepada kami, dari Hammam, dari Abu Hurairah, ia berkata: Rasulullah shallallahu ''alaihi wa sallam bersabda: seorang nabi dari para nabi berperang lalu berkata kepada kaumnya: janganlah mengikutiku seorang laki-laki yang telah menikahi seorang perempuan dan ia ingin menggaulinya tetapi belum melakukannya, dan tidak pula yang lain yang telah membangun bangunan tetapi belum mengangkat atapnya, dan tidak pula yang lain yang telah membeli kambing atau unta-unta bunting dan ia menunggu anak-anaknya. Ia berperang dan mendekati negeri itu ketika ia salat Asar atau dekat dari itu. Ia berkata kepada matahari: engkau diperintah dan aku diperintah. Ya Allah, tahanlah ia sebentar untukku! Matahari ditahan untuknya hingga Allah memberinya kemenangan. Mereka mengumpulkan ganimah mereka, lalu datanglah api untuk melahapnya, tetapi ia enggan mencicipinya. Ia berkata: di antara kalian ada penggelapan ganimah. Hendaklah seorang laki-laki dari setiap kabilah berbaiat kepadaku. Mereka berbaiat kepadanya, lalu tangan seorang laki-laki melekat pada tangannya. Ia berkata: di antara kalianlah penggelapan itu. Hendaklah kabilahmu berbaiat kepadaku. Kabilahnya berbaiat kepadanya, lalu ia melekat pada tangan dua atau tiga orang laki-laki. Ia berkata: di antara kalianlah penggelapan itu, kalianlah yang menggelapkan. Mereka mengeluarkan kepadanya emas semisal kepala sapi. Beliau bersabda: mereka meletakkannya bersama harta itu yang berada di tanah, lalu datanglah api dan melahapnya. Ganimah tidak dihalalkan bagi seorang pun sebelum kita. Itu karena Allah melihat kelemahan dan ketidakmampuan kita, lalu Dia menjadikannya baik bagi kita. Muslim sendirian meriwayatkannya dari jalur ini. Al-Bazzar meriwayatkan melalui jalur Mubarak bin Fadhalah, dari ''Ubaidullah, dari Sa''id al-Maqburi, dari Abu Hurairah, dari Nabi shallallahu ''alaihi wa sallam, semisalnya. Ia berkata: Muhammad bin ''Ajlan meriwayatkannya dari Sa''id al-Maqburi. Ia berkata: dan Qatadah meriwayatkannya dari Sa''id bin al-Musayyab, dari Abu Hurairah, dari Nabi shallallahu ''alaihi wa sallam.'
+  quiz:
+  - block: 0
+    question:
+      ar: من خرج ببني إسرائيل من التيه؟
+      fr: Qui fit sortir les fils d'Israël de l'errance ?
+      en: Who brought the children of Israel out of the wandering?
+      id: Siapakah yang mengeluarkan Bani Israil dari pengembaraan?
+    options:
+      ar:
+      - يوشع بن نون
+      - هارون
+      - الخضر
+      - قارون
+      fr:
+      - Yūshaʿ ibn Nūn
+      - Hārūn
+      - Al-Khaḍir
+      - Qārūn
+      en:
+      - Yusha' ibn Nun
+      - Harun
+      - Al-Khadir
+      - Qarun
+      id:
+      - Yusya' bin Nun
+      - Harun
+      - Al-Khidhr
+      - Qarun
+  - block: 0
+    question:
+      ar: أي نهر قطع بنو إسرائيل؟
+      fr: Quel fleuve les fils d'Israël traversèrent-ils ?
+      en: Which river did the children of Israel cross?
+      id: Sungai manakah yang diseberangi Bani Israil?
+    options:
+      ar:
+      - الأردن
+      - النيل
+      - الفرات
+      - دجلة
+      fr:
+      - Le Jourdain
+      - Le Nil
+      - L'Euphrate
+      - Le Tigre
+      en:
+      - The Jordan
+      - The Nile
+      - The Euphrates
+      - The Tigris
+      id:
+      - Yordan
+      - Nil
+      - Efrat
+      - Tigris
+  - block: 1
+    question:
+      ar: ماذا سأل يوشع ربه أن يحبس؟
+      fr: Que demanda Yūshaʿ à Allah de retenir ?
+      en: What did Yusha' ask Allah to hold back?
+      id: Apa yang dimohonkan Yusya' kepada Allah agar ditahan?
+    options:
+      ar:
+      - الشمس
+      - النهر
+      - الريح
+      - المطر
+      fr:
+      - Le soleil
+      - Le fleuve
+      - Le vent
+      - La pluie
+      en:
+      - The sun
+      - The river
+      - The wind
+      - The rain
+      id:
+      - Matahari
+      - Sungai
+      - Angin
+      - Hujan
+- id: yusha.05
+  title:
+    ar: باب حطة
+    fr: La porte et la parole changée
+    en: The gate and the changed word
+    id: Pintu dan perkataan yang diganti
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 324
+    quran_refs: []
+    text_ar: والمقصود أنه لما دخل بهم باب المدينة أمروا أن يدخلوها سجدا أي ركعا متواضعين شاكرين لله عز وجل على ما من به عليهم من الفتح العظيم الّذي كان الله وعدهم إياه وان يقولوا حال دخولهم حطة أي حط عنا خطيانا التي سلفت من نكولنا الّذي تقدم منا.
+    text:
+      fr: 'Ce qui est visé, c''est que, quand il leur fit franchir la porte de la ville, ils reçurent l''ordre d''y entrer prosternés, c''est-à-dire inclinés, humbles, remerciant Allah, Puissant et Majestueux, de la victoire immense dont Il les avait comblés et qu''Il leur avait promise, et de dire, en entrant : ḥiṭṭa (rémission), c''est-à-dire : ôte-nous nos fautes passées, le recul qui fut le nôtre auparavant.'
+      en: 'What is meant is that, when he took them in at the gate of the city, they were commanded to enter it prostrate, that is, bowing, humble, thanking Allah, Mighty and Majestic, for the immense victory He had granted them and that He had promised them, and to say, on entering: hitta (remission), that is: take from us our past faults, the drawing back that was ours before.'
+      id: 'Yang dimaksud, bahwa ketika ia membawa mereka masuk pintu kota, mereka diperintahkan memasukinya sambil sujud, yaitu rukuk, dengan tawaduk, bersyukur kepada Allah ''Azza wa Jalla atas kemenangan agung yang Dia karuniakan kepada mereka dan yang telah Dia janjikan kepada mereka, dan mengucapkan ketika masuk: hiththah, yaitu gugurkanlah dari kami kesalahan-kesalahan kami yang telah lalu, berupa mundurnya kami yang telah terjadi sebelumnya.'
+  - kind: discussion
+    folded: true
+    page: 324
+    quran_refs: []
+    text_ar: ولهذا لما دخل رسول الله ﷺ مكة يوم فتحها دخلها وهو راكب ناقته وهو متواضع حامد شاكر حتى أن عثنونه وهو طرف لحيته ليمس مورك رحله مما يطأطئ رأسه خضعانا لله عز وجل ومعه الجنود والجيوش ممن لا يرى منه إلا الحدق ولا سيما الكتيبة الخضراء التي فيها رسول الله ﷺ ثم لما دخلها اغتسل وصلّى ثماني ركعات وهي صلاة الشكر على النصر على المنصور من قولي العلماء. وقيل إنها صلاة الضحى وما حمل هذا القائل على قوله هذا الا لأنها وقعت وقت الضحى.
+    text:
+      fr: C'est pourquoi, quand le Messager d'Allah, qu'Allah prie sur lui et le salue, entra à La Mecque, le jour de sa conquête, il y entra monté sur sa chamelle, humble, louant et remerciant, au point que son ʿuthnūn, qui est le bout de sa barbe, touchait l'avant de sa selle, tant il baissait la tête en soumission à Allah, Puissant et Majestueux. Il avait avec lui les soldats et les armées, dont on ne voyait que les prunelles, surtout l'escadron vert, où était le Messager d'Allah, qu'Allah prie sur lui et le salue. Puis, quand il y fut entré, il se lava et pria huit unités de prière. C'est la prière du remerciement pour la victoire, selon celui des deux avis des savants qui est appuyé. On a dit que c'était la prière du matin avancé (ḍuḥā), et ce qui a porté celui qui le dit à cette parole, c'est seulement qu'elle eut lieu au moment du matin avancé.
+      en: That is why, when the Messenger of Allah, may Allah bless him and grant him peace, entered Mecca on the day of its conquest, he entered it riding his she-camel, humble, praising and thanking, so that his 'uthnun, which is the end of his beard, touched the front of his saddle, so low did he bow his head in submission to Allah, Mighty and Majestic. With him were the soldiers and the armies, of whom only the pupils of the eyes were to be seen, above all the green squadron, in which was the Messenger of Allah, may Allah bless him and grant him peace. Then, when he had entered it, he washed and prayed eight units of prayer. It is the prayer of thanks for victory, on the supported one of the two sayings of the scholars. It was said that it was the forenoon prayer (duha), and what led the one who said it to this saying is only that it took place at the time of the forenoon.
+      id: Karena itu ketika Rasulullah shallallahu 'alaihi wa sallam memasuki Makkah pada hari penaklukannya, beliau memasukinya dengan menunggangi unta betinanya, dengan tawaduk, memuji, dan bersyukur, hingga 'utsnun-nya, yaitu ujung janggutnya, menyentuh bagian depan pelananya karena beliau menundukkan kepalanya sebagai ketundukan kepada Allah 'Azza wa Jalla. Bersamanya ada bala tentara dan pasukan yang tidak terlihat darinya kecuali bola mata, terutama pasukan hijau yang di dalamnya ada Rasulullah shallallahu 'alaihi wa sallam. Kemudian ketika telah memasukinya, beliau mandi dan salat delapan rakaat. Itu salat syukur atas kemenangan menurut yang didukung dari dua pendapat ulama. Dan dikatakan bahwa itu salat Duha, dan yang mendorong orang yang mengatakannya kepada perkataannya ini hanyalah karena ia terjadi pada waktu Duha.
+  - kind: text
+    folded: false
+    page: 324
+    quran_refs:
+    - 7:161-162
+    - 2:58-59
+    text_ar: واما بنو إسرائيل فإنهم خالفوا ما أمروا به قولا وفعلا دخلوا الباب يزحفون على أستاههم يقولون حبة في شعرة وفي رواية حنطة في شعرة. وحاصله أنهم بدلوا ما أمروا به واستهزءوا به كما قال تعالى حاكيا عنهم في سورة الأعراف وهي مكية ﴿وَإِذْ قِيلَ لَهُمُ اُسْكُنُوا هذِهِ الْقَرْيَةَ وَكُلُوا مِنْها حَيْثُ شِئْتُمْ وَقُولُوا حِطَّةٌ وَاُدْخُلُوا الْبابَ سُجَّداً نَغْفِرْ لَكُمْ خَطِيئاتِكُمْ سَنَزِيدُ الْمُحْسِنِينَ * فَبَدَّلَ الَّذِينَ ظَلَمُوا مِنْهُمْ قَوْلاً غَيْرَ الَّذِي قِيلَ لَهُمْ فَأَرْسَلْنا عَلَيْهِمْ رِجْزاً مِنَ السَّماءِ بِما كانُوا يَظْلِمُونَ﴾ وقال في سورة البقرة وهي مدنية مخاطبا لهم ﴿وَإِذْ قُلْنَا اُدْخُلُوا هذِهِ الْقَرْيَةَ فَكُلُوا مِنْها حَيْثُ شِئْتُمْ رَغَداً وَاُدْخُلُوا الْبابَ سُجَّداً وَقُولُوا حِطَّةٌ نَغْفِرْ لَكُمْ خَطاياكُمْ وَسَنَزِيدُ الْمُحْسِنِينَ * فَبَدَّلَ الَّذِينَ ظَلَمُوا قَوْلاً غَيْرَ الَّذِي قِيلَ لَهُمْ فَأَنْزَلْنا عَلَى الَّذِينَ ظَلَمُوا رِجْزاً مِنَ السَّماءِ بِما كانُوا يَفْسُقُونَ﴾.
+    text:
+      fr: 'Quant aux fils d''Israël, ils s''opposèrent à ce qui leur avait été ordonné, en parole et en acte : ils entrèrent par la porte en se traînant sur leur séant, disant : un grain dans un poil, et, dans une version : un blé dans un poil. En somme, ils changèrent ce qui leur avait été ordonné et s''en moquèrent, comme le Très-Haut a dit, en rapportant d''eux, dans la sourate al-Aʿrāf, qui est mecquoise : {Et quand on leur dit : Habitez cette cité, mangez-en où vous voulez, dites : Rémission, et entrez par la porte prosternés : Nous vous pardonnerons vos fautes. Nous donnerons davantage à ceux qui font le bien. Mais ceux d''entre eux qui étaient injustes changèrent la parole pour une autre que celle qui leur avait été dite. Nous envoyâmes donc sur eux un châtiment du ciel pour l''injustice qu''ils commettaient}. Et Il a dit dans la sourate al-Baqara, qui est médinoise, en s''adressant à eux : {Et quand Nous dîmes : Entrez dans cette cité, mangez-en où vous voulez, à l''aise, entrez par la porte prosternés et dites : Rémission : Nous vous pardonnerons vos fautes. Et Nous donnerons davantage à ceux qui font le bien. Mais ceux qui étaient injustes changèrent la parole pour une autre que celle qui leur avait été dite. Nous fîmes donc descendre sur ceux qui étaient injustes un châtiment du ciel pour leur perversité}.'
+      en: 'As for the children of Israel, they went against what they had been commanded, in word and in deed: they entered the gate shuffling on their backsides, saying: a grain in a hair, and in a version: wheat in a hair. In sum, they changed what they had been commanded and mocked it, as the Exalted said, relating of them, in Surat al-A''raf, which is Meccan: {And when it was said to them: Dwell in this town, eat of it wherever you wish, say: Remission, and enter the gate prostrate: We will forgive you your faults. We will give more to those who do good. But those among them who did wrong changed the word for other than what had been said to them. So We sent on them a scourge from the sky for the wrong they were doing}. And He said in Surat al-Baqara, which is Medinan, addressing them: {And when We said: Enter this town, eat of it wherever you wish, at ease, enter the gate prostrate and say: Remission: We will forgive you your faults. And We will give more to those who do good. But those who did wrong changed the word for other than what had been said to them. So We sent down on those who did wrong a scourge from the sky for their wickedness}.'
+      id: 'Adapun Bani Israil, mereka menyalahi apa yang diperintahkan kepada mereka dalam perkataan dan perbuatan: mereka memasuki pintu dengan beringsut di atas pantat mereka sambil berkata: sebutir biji dalam sehelai rambut, dan dalam satu riwayat: gandum dalam sehelai rambut. Ringkasnya, mereka mengganti apa yang diperintahkan kepada mereka dan memperolok-olokkannya, sebagaimana Allah Ta''ala berfirman menceritakan tentang mereka dalam surah al-A''raf yang Makkiyah: {Dan ketika dikatakan kepada mereka: Diamlah di negeri ini, makanlah darinya di mana saja kalian kehendaki, katakanlah: Hiththah, dan masukilah pintu sambil sujud, niscaya Kami ampuni kesalahan-kesalahan kalian. Kami akan menambah bagi orang-orang yang berbuat baik. Maka orang-orang yang zalim di antara mereka mengganti perkataan dengan selain yang dikatakan kepada mereka. Maka Kami kirimkan kepada mereka azab dari langit karena kezaliman mereka}. Dan Dia berfirman dalam surah al-Baqarah yang Madaniyah, berbicara kepada mereka: {Dan ketika Kami berfirman: Masukilah negeri ini, makanlah darinya di mana saja kalian kehendaki dengan leluasa, masukilah pintu sambil sujud, dan katakanlah: Hiththah, niscaya Kami ampuni kesalahan-kesalahan kalian. Dan Kami akan menambah bagi orang-orang yang berbuat baik. Maka orang-orang yang zalim mengganti perkataan dengan selain yang dikatakan kepada mereka. Maka Kami turunkan kepada orang-orang yang zalim itu azab dari langit karena kefasikan mereka}.'
+  - kind: variant
+    folded: true
+    page: 324
+    quran_refs:
+    - '2:58'
+    - '2:58'
+    text_ar: وقال الثوري عن الأعمش عن المنهال بن عمرو عن سعيد بن جبير عن ابن عباس ﴿وَاُدْخُلُوا الْبابَ سُجَّداً﴾ قال ركعا من باب صغير. رواه الحاكم وابن جرير وابن أبى حاتم وكذا روى العوفيّ عن ابن عباس وكذا روى الثوري عن ابن إسحاق عن البراء. قال مجاهد والسدي والضحاك والباب هو باب حطة من بيت إيلياء بيت المقدس. قال ابن مسعود فدخلوا مقنعي رءوسهم ضد ما أمروا به وهذا لا ينافي قول ابن عباس أنهم دخلوا يزحفون على أستاههم. وهكذا في الحديث الّذي سنورده بعد فإنهم دخلوا يزحفون وهم مقنعوا رءوسهم. وقوله ﴿وَقُولُوا حِطَّةٌ﴾ الواو هنا حالية لا عاطفة أي ادخلوا سجدا في حال قولكم حطة. قال ابن عباس وعطاء والحسن وقتادة والربيع أمروا أن يستغفروا *
+    text:
+      fr: 'Ath-Thawrī a dit, d''après al-Aʿmash, d''après al-Minhāl ibn ʿAmr, d''après Saʿīd ibn Jubayr, d''après Ibn ʿAbbās : {entrez par la porte prosternés} : il dit : inclinés, par une petite porte. Al-Ḥākim, Ibn Jarīr et Ibn Abī Ḥātim l''ont rapporté. Al-ʿAwfī l''a rapporté de même d''Ibn ʿAbbās, et ath-Thawrī l''a rapporté de même d''après Ibn Isḥāq, d''après al-Barāʾ. Mujāhid, as-Suddī et aḍ-Ḍaḥḥāk ont dit : la porte est la porte de Ḥiṭṭa, de la maison d''Īliyāʾ, Bayt al-Maqdis. Ibn Masʿūd a dit : ils entrèrent en relevant la tête, à l''opposé de ce qui leur avait été ordonné. Cela ne contredit pas la parole d''Ibn ʿAbbās, qu''ils entrèrent en se traînant sur leur séant. Il en est de même dans le hadith que nous citerons ensuite : ils entrèrent en se traînant, la tête relevée. Et Sa parole {et dites : Rémission} : le « et » marque ici l''état et non la coordination, c''est-à-dire : entrez prosternés, en étant dans l''état de dire : rémission. Ibn ʿAbbās, ʿAṭāʾ, al-Ḥasan, Qatāda et ar-Rabīʿ ont dit : ils reçurent l''ordre de demander pardon.'
+      en: 'Ath-Thawri said, from al-A''mash, from al-Minhal ibn ''Amr, from Sa''id ibn Jubayr, from Ibn ''Abbas: {enter the gate prostrate}: he said: bowing, by a small gate. Al-Hakim, Ibn Jarir and Ibn Abi Hatim reported it. So al-''Awfi reported from Ibn ''Abbas, and so ath-Thawri reported from Ibn Ishaq, from al-Bara''. Mujahid, as-Suddi and ad-Dahhak said: the gate is the gate of Hitta, of the house of Iliya'', Bayt al-Maqdis. Ibn Mas''ud said: they entered raising their heads, the opposite of what they had been commanded. This does not contradict the saying of Ibn ''Abbas, that they entered shuffling on their backsides. So it is in the hadith that we will bring after: they entered shuffling, their heads raised. And His words {and say: Remission}: the "and" here marks the state and not a joining, that is: enter prostrate, in the state of your saying: remission. Ibn ''Abbas, ''Ata'', al-Hasan, Qatada and ar-Rabi'' said: they were commanded to ask forgiveness.'
+      id: 'Ats-Tsauri berkata, dari al-A''masy, dari al-Minhal bin ''Amr, dari Sa''id bin Jubair, dari Ibnu ''Abbas: {masukilah pintu sambil sujud}: ia berkata: sambil rukuk, dari pintu yang kecil. Al-Hakim, Ibnu Jarir, dan Ibnu Abi Hatim meriwayatkannya. Demikian pula al-''Aufi meriwayatkan dari Ibnu ''Abbas, dan demikian pula ats-Tsauri meriwayatkan dari Ibnu Ishaq, dari al-Bara''. Mujahid, as-Suddi, dan adh-Dhahhak berkata: pintu itu adalah pintu Hiththah dari rumah Iliya'', Baitul Maqdis. Ibnu Mas''ud berkata: mereka masuk dengan mendongakkan kepala mereka, kebalikan dari apa yang diperintahkan kepada mereka. Ini tidak bertentangan dengan perkataan Ibnu ''Abbas bahwa mereka masuk dengan beringsut di atas pantat mereka. Demikian pula dalam hadis yang akan kami bawakan sesudah ini: mereka masuk dengan beringsut sambil mendongakkan kepala mereka. Dan firman-Nya {dan katakanlah: Hiththah}: "dan" di sini menunjukkan keadaan, bukan penggabungan, yaitu masuklah sambil sujud dalam keadaan kalian mengucapkan hiththah. Ibnu ''Abbas, ''Atha'', al-Hasan, Qatadah, dan ar-Rabi'' berkata: mereka diperintahkan memohon ampun.'
+  - kind: hadith
+    folded: true
+    page: 325
+    quran_refs:
+    - '2:58'
+    - '2:58'
+    text_ar: قال البخاري حدثنا محمد حدثنا عبد الرحمن بن مهدي عن بن المبارك عن معمر عن همام بن منبه عن أبى هريرة عن النبي ﷺ قال قيل لبني إسرائيل ﴿اُدْخُلُوا الْبابَ سُجَّداً وَقُولُوا حِطَّةٌ﴾ فدخلوا يزحفون على أستاههم فبدلوا وقالوا حطة حبة في شعرة. وكذا رواه النسائي من حديث ابن المبارك ببعضه ورواه عن محمد بن إسماعيل بن إبراهيم عن ابن مهدي به موقوفا. وقد قال عبد الرزاق أنبأنا معمر عن همام بن منبه أنه سمع أبا هريرة يقول قال رسول الله ﷺ قال الله لبني إسرائيل ﴿اُدْخُلُوا الْبابَ سُجَّداً وَقُولُوا حِطَّةٌ نَغْفِرْ لَكُمْ خَطاياكُمْ﴾ فبدلوا فدخلوا الباب يزحفون على أستاههم فقالوا حبة في شعرة. ورواه البخاري ومسلم والترمذي من حديث عبد الرزاق وقال الترمذي حسن صحيح. وقال محمد بن إسحاق كان تبديلهم كما حدثني صالح بن كيسان عن صالح مولى التوأمة عن أبى هريرة وعمن لا اتهم عن ابن عباس أن رسول الله ﷺ قال دخلوا الباب الّذي أمروا أن يدخلوا فيه سجدا يزحفون على أستاههم وهم يقولون حنطة في شعيرة.
+    text:
+      fr: 'Al-Bukhārī a dit : Muḥammad nous a rapporté : ʿAbd ar-Raḥmān ibn Mahdī nous a rapporté, d''après Ibn al-Mubārak, d''après Maʿmar, d''après Hammām ibn Munabbih, d''après Abū Hurayra, d''après le Prophète, qu''Allah prie sur lui et le salue, qui a dit : il fut dit aux fils d''Israël : {entrez par la porte prosternés et dites : Rémission}. Ils entrèrent en se traînant sur leur séant, changèrent et dirent : rémission, un grain dans un poil. An-Nasāʾī l''a ainsi rapporté, du hadith d''Ibn al-Mubārak, en partie. Il l''a rapporté d''après Muḥammad ibn Ismāʿīl ibn Ibrāhīm, d''après Ibn Mahdī, en s''arrêtant au Compagnon. ʿAbd ar-Razzāq a dit : Maʿmar nous a informés, d''après Hammām ibn Munabbih, qu''il entendit Abū Hurayra dire : le Messager d''Allah, qu''Allah prie sur lui et le salue, a dit : Allah dit aux fils d''Israël : {entrez par la porte prosternés et dites : Rémission : Nous vous pardonnerons vos fautes}. Ils changèrent, entrèrent par la porte en se traînant sur leur séant et dirent : un grain dans un poil. Al-Bukhārī, Muslim et at-Tirmidhī l''ont rapporté, du hadith de ʿAbd ar-Razzāq. At-Tirmidhī a dit : bon, authentique.
+
+
+        Muḥammad ibn Isḥāq a dit : leur changement fut, comme me l''a rapporté Ṣāliḥ ibn Kaysān, d''après Ṣāliḥ, l''affranchi d''at-Tawʾama, d''après Abū Hurayra, et d''après quelqu''un que je ne soupçonne pas, d''après Ibn ʿAbbās, que le Messager d''Allah, qu''Allah prie sur lui et le salue, a dit : ils entrèrent par la porte par laquelle ils avaient reçu l''ordre d''entrer prosternés en se traînant sur leur séant, et en disant : un blé dans un grain d''orge.'
+      en: 'Al-Bukhari said: Muhammad reported to us: ''Abd ar-Rahman ibn Mahdi reported to us, from Ibn al-Mubarak, from Ma''mar, from Hammam ibn Munabbih, from Abu Hurayra, from the Prophet, may Allah bless him and grant him peace, that he said: it was said to the children of Israel: {enter the gate prostrate and say: Remission}. They entered shuffling on their backsides, changed it and said: remission, a grain in a hair. So an-Nasa''i reported it, from the hadith of Ibn al-Mubarak, in part. He reported it from Muhammad ibn Isma''il ibn Ibrahim, from Ibn Mahdi, stopping at the Companion. ''Abd ar-Razzaq said: Ma''mar informed us, from Hammam ibn Munabbih, that he heard Abu Hurayra say: the Messenger of Allah, may Allah bless him and grant him peace, said: Allah said to the children of Israel: {enter the gate prostrate and say: Remission: We will forgive you your faults}. They changed it, entered the gate shuffling on their backsides and said: a grain in a hair. Al-Bukhari, Muslim and at-Tirmidhi reported it, from the hadith of ''Abd ar-Razzaq. At-Tirmidhi said: good, authentic.
+
+
+        Muhammad ibn Ishaq said: their changing was, as Salih ibn Kaysan reported to me, from Salih, the freedman of at-Taw''ama, from Abu Hurayra, and from one I do not suspect, from Ibn ''Abbas, that the Messenger of Allah, may Allah bless him and grant him peace, said: they entered the gate which they had been commanded to enter prostrate shuffling on their backsides, and saying: wheat in a barleycorn.'
+      id: 'Al-Bukhari berkata: Muhammad menceritakan kepada kami: ''Abdurrahman bin Mahdi menceritakan kepada kami, dari Ibnul Mubarak, dari Ma''mar, dari Hammam bin Munabbih, dari Abu Hurairah, dari Nabi shallallahu ''alaihi wa sallam, beliau bersabda: dikatakan kepada Bani Israil: {masukilah pintu sambil sujud, dan katakanlah: Hiththah}. Mereka masuk dengan beringsut di atas pantat mereka, lalu mereka menggantinya dan berkata: hiththah, sebutir biji dalam sehelai rambut. Demikian pula an-Nasa''i meriwayatkannya dari hadis Ibnul Mubarak sebagiannya. Dan ia meriwayatkannya dari Muhammad bin Isma''il bin Ibrahim, dari Ibnu Mahdi, secara mauquf. ''Abdurrazzaq berkata: Ma''mar memberitakan kepada kami, dari Hammam bin Munabbih, bahwa ia mendengar Abu Hurairah berkata: Rasulullah shallallahu ''alaihi wa sallam bersabda: Allah berfirman kepada Bani Israil: {masukilah pintu sambil sujud, dan katakanlah: Hiththah, niscaya Kami ampuni kesalahan-kesalahan kalian}. Mereka menggantinya, memasuki pintu dengan beringsut di atas pantat mereka, dan berkata: sebutir biji dalam sehelai rambut. Al-Bukhari, Muslim, dan at-Tirmidzi meriwayatkannya dari hadis ''Abdurrazzaq. At-Tirmidzi berkata: hasan sahih.
+
+
+        Muhammad bin Ishaq berkata: penggantian mereka adalah sebagaimana diceritakan kepadaku oleh Shalih bin Kaisan, dari Shalih maula at-Tau''amah, dari Abu Hurairah, dan dari orang yang tidak aku tuduh, dari Ibnu ''Abbas, bahwa Rasulullah shallallahu ''alaihi wa sallam bersabda: mereka memasuki pintu yang mereka diperintahkan memasukinya sambil sujud dengan beringsut di atas pantat mereka sambil berkata: gandum dalam sebutir jelai.'
+  - kind: variant
+    folded: true
+    page: 325
+    quran_refs:
+    - '2:59'
+    text_ar: وقال أسباط عن السدي عن مرة عن ابن مسعود قال في قوله ﴿فَبَدَّلَ الَّذِينَ ظَلَمُوا قَوْلاً غَيْرَ الَّذِي قِيلَ لَهُمْ﴾ قال قالوا (هطى سقاثا ازمة مزبا) فهي في العربية (حبة حنطة حمراء مثقوبة فيها شعرة سوداء)
+    text:
+      fr: 'Asbāṭ a dit, d''après as-Suddī, d''après Murra, d''après Ibn Masʿūd, au sujet de Sa parole {Mais ceux qui étaient injustes changèrent la parole pour une autre que celle qui leur avait été dite} : ils dirent (haṭā saqāthā azma mazbā), et c''est en arabe : (un grain de blé rouge, percé, où il y a un poil noir).'
+      en: 'Asbat said, from as-Suddi, from Murra, from Ibn Mas''ud, on His words {But those who did wrong changed the word for other than what had been said to them}: they said (hata saqatha azma mazba), and it is in Arabic: (a grain of red wheat, pierced, in which there is a black hair).'
+      id: 'Asbath berkata, dari as-Suddi, dari Murrah, dari Ibnu Mas''ud, tentang firman-Nya {Maka orang-orang yang zalim mengganti perkataan dengan selain yang dikatakan kepada mereka}: mereka berkata (hatha saqatsa azmah mazba), dan itu dalam bahasa Arab: (sebutir gandum merah yang berlubang yang di dalamnya ada sehelai rambut hitam).'
+  - kind: text
+    folded: false
+    page: 325
+    quran_refs: []
+    text_ar: وقد ذكر الله تعالى أنه عاقبهم على هذه المخالفة بإرسال الرجز الّذي أنزله عليهم وهو الطاعون
+    text:
+      fr: Allah le Très-Haut a mentionné qu'Il les punit de cette opposition en envoyant le châtiment (rijz) qu'Il fit descendre sur eux, et c'est la peste.
+      en: Allah the Exalted mentioned that He punished them for this opposition by sending the scourge (rijz) that He sent down on them, and it is the plague.
+      id: Allah Ta'ala menyebutkan bahwa Dia menghukum mereka atas pelanggaran ini dengan mengirimkan azab (rijz) yang Dia turunkan atas mereka, yaitu wabah.
+  - kind: hadith
+    folded: true
+    page: 325
+    quran_refs: []
+    text_ar: كما ثبت في الصحيحين من حديث الزهري عن عامر بن سعد ومن حديث مالك عن محمد ابن المنكدر وسالم أبى النضر عن عامر بن سعد عن أسامة بن زيد عن رسول الله ﷺ أنه قال إن هذا الوجع (أو) السقم رجز عذب به بعض الأمم قبلكم وروى النسائي وابن أبى حاتم وهذا لفظه من حديث الثوري عن حبيب بن أبى ثابت عن إبراهيم بن سعد بن أبى وقاص عن أبيه وأسامة بن زيد وخزيمة بن ثابت قالوا قال رسول الله ﷺ الطاعون رجز عذاب عذب به من كان قبلكم وقال الضحاك عن ابن عباس الرجز العذاب. وكذا قال مجاهد وابو مالك والسدي والحسن وقتادة وقال أبو العالية هو الغضب. وقال الشعبي الرجز إما الطاعون وإما البرد. وقال سعيد بن جبير هو الطاعون.
+    text:
+      fr: 'Comme il est établi dans les deux Recueils authentiques, du hadith d''az-Zuhrī, d''après ʿĀmir ibn Saʿd, et du hadith de Mālik, d''après Muḥammad ibn al-Munkadir et Sālim Abū n-Naḍr, d''après ʿĀmir ibn Saʿd, d''après Usāma ibn Zayd, d''après le Messager d''Allah, qu''Allah prie sur lui et le salue, qui a dit : ce mal (ou) cette maladie est un châtiment dont furent châtiées certaines des communautés avant vous. An-Nasāʾī et Ibn Abī Ḥātim, dont voici les termes, ont rapporté, du hadith d''ath-Thawrī, d''après Ḥabīb ibn Abī Thābit, d''après Ibrāhīm ibn Saʿd ibn Abī Waqqāṣ, d''après son père, Usāma ibn Zayd et Khuzayma ibn Thābit, qui ont dit : le Messager d''Allah, qu''Allah prie sur lui et le salue, a dit : la peste est un fléau, un châtiment dont furent châtiés ceux qui étaient avant vous. Aḍ-Ḍaḥḥāk a dit, d''après Ibn ʿAbbās : le rijz est le châtiment. Mujāhid, Abū Mālik, as-Suddī, al-Ḥasan et Qatāda ont dit de même. Abū l-ʿĀliya a dit : c''est la colère. Ash-Shaʿbī a dit : le rijz est soit la peste, soit la grêle. Saʿīd ibn Jubayr a dit : c''est la peste.'
+      en: 'As is established in the two Sahihs, from the hadith of az-Zuhri, from ''Amir ibn Sa''d, and from the hadith of Malik, from Muhammad ibn al-Munkadir and Salim Abu n-Nadr, from ''Amir ibn Sa''d, from Usama ibn Zayd, from the Messenger of Allah, may Allah bless him and grant him peace, that he said: this ailment (or) sickness is a scourge with which some of the communities before you were punished. An-Nasa''i and Ibn Abi Hatim, and this is his wording, reported from the hadith of ath-Thawri, from Habib ibn Abi Thabit, from Ibrahim ibn Sa''d ibn Abi Waqqas, from his father, Usama ibn Zayd and Khuzayma ibn Thabit, who said: the Messenger of Allah, may Allah bless him and grant him peace, said: the plague is a scourge, a punishment with which those before you were punished. Ad-Dahhak said, from Ibn ''Abbas: the rijz is the punishment. So said Mujahid, Abu Malik, as-Suddi, al-Hasan and Qatada. Abu l-''Aliya said: it is the anger. Ash-Sha''bi said: the rijz is either the plague or the hail. Sa''id ibn Jubayr said: it is the plague.'
+      id: 'Sebagaimana tetap dalam dua kitab Shahih, dari hadis az-Zuhri, dari ''Amir bin Sa''d, dan dari hadis Malik, dari Muhammad bin al-Munkadir dan Salim Abun Nadhr, dari ''Amir bin Sa''d, dari Usamah bin Zaid, dari Rasulullah shallallahu ''alaihi wa sallam, bahwa beliau bersabda: sesungguhnya sakit (atau) penyakit ini adalah azab yang dengannya diazab sebagian umat sebelum kalian. An-Nasa''i dan Ibnu Abi Hatim, dan ini lafaznya, meriwayatkan dari hadis ats-Tsauri, dari Habib bin Abi Tsabit, dari Ibrahim bin Sa''d bin Abi Waqqash, dari bapaknya, Usamah bin Zaid, dan Khuzaimah bin Tsabit, mereka berkata: Rasulullah shallallahu ''alaihi wa sallam bersabda: wabah adalah rijz, azab yang dengannya diazab orang-orang sebelum kalian. Adh-Dhahhak berkata, dari Ibnu ''Abbas: rijz adalah azab. Demikian pula dikatakan Mujahid, Abu Malik, as-Suddi, al-Hasan, dan Qatadah. Abul ''Aliyah berkata: ia adalah kemurkaan. Asy-Sya''bi berkata: rijz adalah wabah atau hujan es. Sa''id bin Jubair berkata: ia adalah wabah.'
+  - kind: text
+    folded: false
+    page: 325
+    quran_refs: []
+    text_ar: ولما استقرت يد بنى إسرائيل على بيت المقدس استمروا فيه وبين أظهرهم نبي الله يوشع يحكم بينهم بكتاب الله التوراة حتى قبضه الله اليه وهو ابن مائة وسبع وعشرين سنة فكان مدة حياته بعد موسى سبعا وعشرين سنة
+    text:
+      fr: Quand la main des fils d'Israël se fut établie sur Bayt al-Maqdis, ils y demeurèrent, et parmi eux le prophète d'Allah Yūshaʿ, qui jugeait entre eux par le livre d'Allah, la Torah, jusqu'à ce qu'Allah le rappelât à Lui, à l'âge de cent vingt-sept ans. La durée de sa vie après Mūsā fut donc de vingt-sept ans.
+      en: When the hand of the children of Israel was established over Bayt al-Maqdis, they went on in it, and among them the prophet of Allah Yusha', judging between them by the book of Allah, the Torah, until Allah took him to Himself, at the age of a hundred and twenty-seven years. So the length of his life after Musa was twenty-seven years.
+      id: Ketika tangan Bani Israil telah mantap atas Baitul Maqdis, mereka terus berada di dalamnya, dan di tengah mereka nabi Allah Yusya' yang memutuskan di antara mereka dengan kitab Allah, Taurat, hingga Allah mewafatkannya dalam usia seratus dua puluh tujuh tahun. Maka lama hidupnya sesudah Musa dua puluh tujuh tahun.
+  quiz:
+  - block: 0
+    question:
+      ar: كيف أمروا أن يدخلوا باب المدينة؟
+      fr: Comment reçurent-ils l'ordre d'entrer par la porte de la ville ?
+      en: How were they commanded to enter the gate of the city?
+      id: Bagaimana mereka diperintahkan memasuki pintu kota?
+    options:
+      ar:
+      - سجدا متواضعين
+      - راكبين
+      - مسرعين
+      - ليلا
+      fr:
+      - Prosternés et humbles
+      - Sur des montures
+      - En courant
+      - De nuit
+      en:
+      - Prostrate and humble
+      - Riding
+      - Running
+      - By night
+      id:
+      - Sujud dengan tawaduk
+      - Berkendara
+      - Berlari
+      - Di malam hari
+  - block: 6
+    question:
+      ar: بم عاقبهم الله على مخالفتهم؟
+      fr: De quoi Allah les punit-Il pour leur opposition ?
+      en: With what did Allah punish them for their opposition?
+      id: Dengan apakah Allah menghukum mereka atas pelanggaran mereka?
+    options:
+      ar:
+      - بالطاعون
+      - بالغرق
+      - بالجوع
+      - بالريح
+      fr:
+      - De la peste
+      - De la noyade
+      - De la faim
+      - Du vent
+      en:
+      - With the plague
+      - With drowning
+      - With hunger
+      - With the wind
+      id:
+      - Dengan wabah
+      - Dengan ditenggelamkan
+      - Dengan kelaparan
+      - Dengan angin
+  - block: 8
+    question:
+      ar: كم عاش يوشع بعد موسى؟
+      fr: Combien de temps Yūshaʿ vécut-il après Mūsā ?
+      en: How long did Yusha' live after Musa?
+      id: Berapa lama Yusya' hidup sesudah Musa?
+    options:
+      ar:
+      - سبعا وعشرين سنة
+      - سنة واحدة
+      - سبع سنين
+      - مائة سنة
+      fr:
+      - Vingt-sept ans
+      - Un an
+      - Sept ans
+      - Cent ans
+      en:
+      - Twenty-seven years
+      - One year
+      - Seven years
+      - A hundred years
+      id:
+      - Dua puluh tujuh tahun
+      - Satu tahun
+      - Tujuh tahun
+      - Seratus tahun

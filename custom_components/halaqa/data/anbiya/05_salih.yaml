@@ -1,0 +1,1445 @@
+format: halaqa-anbiya/1
+prophet:
+  id: salih
+  order: 5
+  title:
+    ar: صالح عليه السلام
+    fr: Salih
+    en: Salih
+    id: Shalih
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 1, p. 130-139, Le Caire 1348 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-27'
+    license: CC-BY-SA-4.0
+episodes:
+- id: salih.01
+  title:
+    ar: ثمود ونبيهم
+    fr: Les Thamūd et leur prophète
+    en: Thamud and their prophet
+    id: Tsamud dan nabi mereka
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 130
+    quran_refs: []
+    text_ar: وهم قبيلة مشهورة يقال ثمود باسم جدهم ثمود أخى جديس وهما ابنا عابر بن ارم بن سام بن نوح وكانوا عربا من العاربة يسكنون الحجر الّذي بين الحجاز وتبوك. وقد مر به رسول الله ﷺ وهو ذاهب الى تبوك بمن معه من المسلمين كما سيأتي بيانه وكانوا بعد قوم عاد وكانوا يعبدون الأصنام كأولئك فبعث الله فيهم رجلا منهم وهو عبد الله ورسوله صالح بن عبد بن ماسح (وفي نسخة عبيد بن ماشخ والّذي في العرائس هو صالح بن عبيد بن آسف بن ماسح بن عبيد ابن حاذر بن ثمود بن عابر بن إرم إلخ (محمود الامام)) بن عبيد بن حاجر ابن ثمود بن عابر بن ارم بن سام بن نوح فدعاهم الى عبادة الله وحده لا شريك له وأن يخلعوا الأصنام والأنداد ولا يشركوا به شيئا فآمنت به طائفة منهم وكفر جمهورهم ونالوا منه بالمقال والفعال وهموا بقتله وقتلوا الناقة التي جعلها الله حجة عليهم فأخذهم الله أخذ عزيز مقتدر
+    text:
+      fr: 'C''est une tribu connue. On les appelle Thamūd du nom de leur aïeul Thamūd, frère de Jadīs. Tous deux sont les fils de ʿĀbir ibn Iram ibn Sām ibn Nūḥ. C''étaient des Arabes de souche, qui habitaient al-Ḥijr, entre le Hedjaz et Tabūk. Le Messager d''Allah, qu''Allah prie sur lui et le salue, y passa en allant à Tabūk avec les musulmans qui l''accompagnaient, comme cela sera exposé. Ils vinrent après le peuple de ʿĀd, et ils adoraient les idoles comme eux. Allah envoya parmi eux un homme d''entre eux, le serviteur d''Allah et Son messager Ṣāliḥ ibn ʿAbd ibn Māsiḥ (dans une copie : ʿUbayd ibn Māshikh. Dans al-ʿArāʾis, il est Ṣāliḥ ibn ʿUbayd ibn Āsif ibn Māsiḥ ibn ʿUbayd ibn Ḥādhir ibn Thamūd ibn ʿĀbir ibn Iram, etc. Maḥmūd al-Imām) ibn ʿUbayd ibn Ḥājir ibn Thamūd ibn ʿĀbir ibn Iram ibn Sām ibn Nūḥ. Il les appela à adorer Allah seul, sans associé, à rejeter les idoles et les égaux, et à ne rien Lui associer. Un groupe d''entre eux crut en lui, et la plupart mécrurent. Ils l''atteignirent par la parole et par les actes, projetèrent de le tuer, et tuèrent la chamelle dont Allah avait fait un argument contre eux. Allah les saisit alors, de la saisie d''un Puissant, d''un Tout-Puissant.'
+      en: 'They are a well-known tribe. They are called Thamud after their ancestor Thamud, the brother of Jadis. Both are the sons of ''Abir ibn Iram ibn Sam ibn Nuh. They were original Arabs who lived in al-Hijr, which is between the Hijaz and Tabuk. The Messenger of Allah, may Allah bless him and grant him peace, passed by it on his way to Tabuk with the Muslims who were with him, as will be explained. They came after the people of ''Ad, and they worshipped idols as those did. Allah sent among them a man from themselves, the servant of Allah and His messenger Salih ibn ''Abd ibn Masih (in one copy: ''Ubayd ibn Mashikh. In al-''Ara''is he is Salih ibn ''Ubayd ibn Asif ibn Masih ibn ''Ubayd ibn Hadhir ibn Thamud ibn ''Abir ibn Iram, and so on. Mahmud al-Imam) ibn ''Ubayd ibn Hajir ibn Thamud ibn ''Abir ibn Iram ibn Sam ibn Nuh. He called them to worship Allah alone, without partner, to cast off the idols and the equals, and to associate nothing with Him. A group of them believed in him, and most of them disbelieved. They attacked him in word and deed, planned to kill him, and killed the she-camel that Allah had made an argument against them. So Allah seized them with the seizing of One Mighty, All-Powerful.'
+      id: 'Mereka adalah kabilah yang terkenal. Disebut Tsamud dengan nama kakek mereka, Tsamud, saudara Jadis. Keduanya adalah putra ''Abir bin Iram bin Sam bin Nuh. Mereka bangsa Arab asli yang tinggal di al-Hijr, yang terletak di antara Hijaz dan Tabuk. Rasulullah shallallahu ''alaihi wa sallam pernah melewatinya ketika pergi ke Tabuk bersama kaum muslimin yang menyertainya, sebagaimana akan dijelaskan. Mereka ada setelah kaum ''Ad, dan mereka menyembah berhala seperti kaum itu. Maka Allah mengutus di tengah mereka seorang laki-laki dari kalangan mereka, yaitu hamba Allah dan rasul-Nya, Shalih bin ''Abd bin Masih (dalam satu naskah: ''Ubaid bin Masyikh. Dalam al-''Ara''is ia adalah Shalih bin ''Ubaid bin Asif bin Masih bin ''Ubaid bin Hadzir bin Tsamud bin ''Abir bin Iram, dan seterusnya. Mahmud al-Imam) bin ''Ubaid bin Hajir bin Tsamud bin ''Abir bin Iram bin Sam bin Nuh. Ia menyeru mereka untuk menyembah Allah semata, tiada sekutu bagi-Nya, menanggalkan berhala dan tandingan-tandingan, dan tidak menyekutukan-Nya dengan sesuatu pun. Sekelompok dari mereka beriman kepadanya, dan kebanyakan mereka kafir. Mereka menyakitinya dengan ucapan dan perbuatan, berniat membunuhnya, dan membunuh unta betina yang Allah jadikan hujah atas mereka. Maka Allah mengazab mereka dengan azab dari Yang Mahaperkasa lagi Mahakuasa.'
+  - kind: text
+    folded: false
+    page: 131
+    quran_refs:
+    - 7:73-79
+    text_ar: كما قال تعالى في سورة الأعراف ﴿وَإِلى ثَمُودَ أَخاهُمْ صالِحاً قالَ يا قَوْمِ اُعْبُدُوا اللهَ ما لَكُمْ مِنْ إِلهٍ غَيْرُهُ قَدْ جاءَتْكُمْ بَيِّنَةٌ مِنْ رَبِّكُمْ. هذِهِ ناقَةُ اللهِ لَكُمْ آيَةً فَذَرُوها تَأْكُلْ فِي أَرْضِ اللهِ وَلا تَمَسُّوها بِسُوءٍ فَيَأْخُذَكُمْ عَذابٌ أَلِيمٌ * وَاُذْكُرُوا إِذْ جَعَلَكُمْ خُلَفاءَ مِنْ بَعْدِ عادٍ وَبَوَّأَكُمْ فِي الْأَرْضِ تَتَّخِذُونَ مِنْ سُهُولِها قُصُوراً وَتَنْحِتُونَ الْجِبالَ بُيُوتاً فَاذْكُرُوا آلاءَ اللهِ وَلا تَعْثَوْا فِي الْأَرْضِ مُفْسِدِينَ * قالَ الْمَلَأُ الَّذِينَ اِسْتَكْبَرُوا مِنْ قَوْمِهِ لِلَّذِينَ اُسْتُضْعِفُوا لِمَنْ آمَنَ مِنْهُمْ أَتَعْلَمُونَ أَنَّ صالِحاً مُرْسَلٌ مِنْ رَبِّهِ قالُوا إِنّا بِما أُرْسِلَ بِهِ مُؤْمِنُونَ * قالَ الَّذِينَ اِسْتَكْبَرُوا إِنّا بِالَّذِي آمَنْتُمْ بِهِ كافِرُونَ * فَعَقَرُوا النّاقَةَ وَعَتَوْا عَنْ أَمْرِ رَبِّهِمْ وَقالُوا يا صالِحُ اِئْتِنا بِما تَعِدُنا إِنْ كُنْتَ مِنَ الْمُرْسَلِينَ * فَأَخَذَتْهُمُ الرَّجْفَةُ فَأَصْبَحُوا فِي دارِهِمْ جاثِمِينَ * فَتَوَلّى عَنْهُمْ وَقالَ يا قَوْمِ لَقَدْ أَبْلَغْتُكُمْ رِسالَةَ رَبِّي وَنَصَحْتُ لَكُمْ وَلكِنْ لا تُحِبُّونَ النّاصِحِينَ﴾
+    text:
+      fr: 'Comme le Très-Haut a dit dans la sourate al-Aʿrāf : {Et aux Thamūd, leur frère Ṣāliḥ. Il dit : Ô mon peuple, adorez Allah ; vous n''avez pas de divinité autre que Lui. Une preuve évidente vous est venue de votre Seigneur. Voici la chamelle d''Allah, un signe pour vous. Laissez-la manger sur la terre d''Allah et ne lui faites aucun mal, sinon un châtiment douloureux vous saisirait. Rappelez-vous quand Il a fait de vous des successeurs après les ʿĀd et vous a établis sur la terre : dans ses plaines vous prenez des palais, et vous taillez des maisons dans les montagnes. Rappelez-vous les bienfaits d''Allah, et ne semez pas le désordre sur la terre en corrupteurs. Les notables de son peuple qui s''enflaient d''orgueil dirent à ceux qu''on tenait pour faibles, à ceux d''entre eux qui croyaient : Savez-vous que Ṣāliḥ est envoyé de la part de son Seigneur ? Ils dirent : Nous croyons en ce avec quoi il a été envoyé. Ceux qui s''enflaient d''orgueil dirent : Nous, nous mécroyons en ce en quoi vous croyez. Ils abattirent la chamelle, se rebellèrent contre l''ordre de leur Seigneur et dirent : Ô Ṣāliḥ, apporte-nous ce dont tu nous menaces, si tu es du nombre des envoyés. Le tremblement les saisit, et au matin ils gisaient dans leur demeure, inertes. Il se détourna d''eux et dit : Ô mon peuple, je vous ai transmis le message de mon Seigneur et je vous ai conseillés sincèrement, mais vous n''aimez pas ceux qui conseillent sincèrement}.'
+      en: 'As the Exalted said in Surat al-A''raf: {And to Thamud, their brother Salih. He said: O my people, worship Allah; you have no god other than Him. A clear proof has come to you from your Lord. This is the she-camel of Allah, a sign for you. Leave her to eat on Allah''s earth and do her no harm, or a painful punishment will seize you. Remember when He made you successors after ''Ad and settled you in the land: in its plains you take palaces, and you carve houses out of the mountains. Remember the favours of Allah, and do not spread disorder in the land as corrupters. The notables of his people who were arrogant said to those who were held to be weak, to those of them who believed: Do you know that Salih is sent from his Lord? They said: We believe in what he was sent with. Those who were arrogant said: We disbelieve in what you believe in. So they slew the she-camel, rebelled against the command of their Lord and said: O Salih, bring upon us what you threaten us with, if you are among those sent. So the earthquake seized them, and by morning they lay lifeless in their dwelling. He turned away from them and said: O my people, I conveyed to you the message of my Lord and gave you sincere advice, but you do not love sincere advisers}.'
+      id: 'Sebagaimana Allah Ta''ala berfirman dalam surah al-A''raf: {Dan kepada Tsamud, saudara mereka, Shalih. Ia berkata: Wahai kaumku, sembahlah Allah, tidak ada tuhan bagi kalian selain Dia. Sungguh telah datang kepada kalian bukti yang nyata dari Tuhan kalian. Inilah unta betina Allah, sebagai tanda bagi kalian. Biarkanlah ia makan di bumi Allah dan janganlah kalian menyentuhnya dengan keburukan, nanti azab yang pedih menimpa kalian. Dan ingatlah ketika Dia menjadikan kalian pengganti setelah ''Ad dan menempatkan kalian di bumi: kalian membuat istana di dataran-datarannya dan memahat gunung-gunung menjadi rumah. Maka ingatlah nikmat-nikmat Allah, dan janganlah kalian berbuat kerusakan di bumi sebagai perusak. Pemuka-pemuka yang sombong dari kaumnya berkata kepada orang-orang yang dianggap lemah, yaitu yang beriman di antara mereka: Tahukah kalian bahwa Shalih diutus dari Tuhannya? Mereka berkata: Sesungguhnya kami beriman kepada apa yang ia diutus dengannya. Orang-orang yang sombong berkata: Sesungguhnya kami kafir kepada apa yang kalian imani. Lalu mereka menyembelih unta betina itu, durhaka terhadap perintah Tuhan mereka, dan berkata: Wahai Shalih, datangkanlah kepada kami apa yang engkau ancamkan kepada kami jika engkau termasuk para rasul. Maka gempa menimpa mereka, lalu mereka menjadi mayat-mayat yang bergelimpangan di tempat tinggal mereka. Lalu ia berpaling dari mereka dan berkata: Wahai kaumku, sungguh aku telah menyampaikan kepada kalian amanat Tuhanku dan telah menasihati kalian, tetapi kalian tidak menyukai orang-orang yang memberi nasihat}.'
+  quiz:
+  - block: 0
+    question:
+      ar: أين كانت تسكن ثمود؟
+      fr: Où habitaient les Thamūd ?
+      en: Where did Thamud live?
+      id: Di mana kaum Tsamud tinggal?
+    options:
+      ar:
+      - في الحجر، بين الحجاز وتبوك
+      - في مصر
+      - في اليمن
+      - في جزيرة
+      fr:
+      - À al-Ḥijr, entre le Hedjaz et Tabūk
+      - En Égypte
+      - Au Yémen
+      - Sur une île
+      en:
+      - In al-Hijr, between the Hijaz and Tabuk
+      - In Egypt
+      - In Yemen
+      - On an island
+      id:
+      - Di al-Hijr, di antara Hijaz dan Tabuk
+      - Di Mesir
+      - Di Yaman
+      - Di sebuah pulau
+  - block: 0
+    question:
+      ar: بعد أي قوم جاءت ثمود؟
+      fr: Après quel peuple vinrent les Thamūd ?
+      en: After which people did Thamud come?
+      id: Setelah kaum siapa Tsamud ada?
+    options:
+      ar:
+      - عاد
+      - قوم فرعون
+      - بنو إسرائيل
+      - قريش
+      fr:
+      - Les ʿĀd
+      - Le peuple de Pharaon
+      - Les fils d'Israël
+      - Les Quraysh
+      en:
+      - '''Ad'
+      - The people of Pharaoh
+      - The Children of Israel
+      - Quraysh
+      id:
+      - '''Ad'
+      - Kaum Fir'aun
+      - Bani Israil
+      - Quraisy
+  - block: 1
+    question:
+      ar: من أين كانوا يتخذون بيوتهم؟
+      fr: Où taillaient-ils leurs maisons ?
+      en: Where did they carve their houses?
+      id: Di mana mereka memahat rumah mereka?
+    options:
+      ar:
+      - من الجبال
+      - من جذوع النخل
+      - من الثلج
+      - في قاع البحر
+      fr:
+      - Dans les montagnes
+      - Dans des troncs de palmiers
+      - Dans la neige
+      - Au fond de la mer
+      en:
+      - Out of the mountains
+      - Out of palm trunks
+      - Out of snow
+      - At the bottom of the sea
+      id:
+      - Di gunung-gunung
+      - Di batang kurma
+      - Di salju
+      - Di dasar laut
+- id: salih.02
+  title:
+    ar: قصة ثمود في القرآن
+    fr: Les Thamūd dans le Coran
+    en: Thamud in the Quran
+    id: Tsamud dalam Al-Quran
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 131
+    quran_refs:
+    - 11:61-68
+    text_ar: وقال تعالى في سورة هود ﴿وَإِلى ثَمُودَ أَخاهُمْ صالِحاً قالَ يا قَوْمِ اُعْبُدُوا اللهَ ما لَكُمْ مِنْ إِلهٍ غَيْرُهُ. هُوَ أَنْشَأَكُمْ مِنَ الْأَرْضِ وَاِسْتَعْمَرَكُمْ فِيها فَاسْتَغْفِرُوهُ ثُمَّ تُوبُوا إِلَيْهِ إِنَّ رَبِّي قَرِيبٌ مُجِيبٌ * قالُوا يا صالِحُ قَدْ كُنْتَ فِينا مَرْجُوًّا قَبْلَ هذا أَتَنْهانا أَنْ نَعْبُدَ ما يَعْبُدُ آباؤُنا وَإِنَّنا لَفِي شَكٍّ مِمّا تَدْعُونا إِلَيْهِ مُرِيبٍ * قالَ يا قَوْمِ أَرَأَيْتُمْ إِنْ كُنْتُ عَلى بَيِّنَةٍ مِنْ رَبِّي وَآتانِي مِنْهُ رَحْمَةً فَمَنْ يَنْصُرُنِي مِنَ اللهِ إِنْ عَصَيْتُهُ فَما تَزِيدُونَنِي غَيْرَ تَخْسِيرٍ * وَيا قَوْمِ هذِهِ ناقَةُ اللهِ لَكُمْ آيَةً فَذَرُوها تَأْكُلْ فِي أَرْضِ اللهِ وَلا تَمَسُّوها بِسُوءٍ فَيَأْخُذَكُمْ عَذابٌ قَرِيبٌ * فَعَقَرُوها فَقالَ تَمَتَّعُوا فِي دارِكُمْ ثَلاثَةَ أَيّامٍ ذلِكَ وَعْدٌ غَيْرُ مَكْذُوبٍ * فَلَمّا جاءَ أَمْرُنا نَجَّيْنا صالِحاً وَالَّذِينَ آمَنُوا مَعَهُ بِرَحْمَةٍ مِنّا وَمِنْ خِزْيِ يَوْمِئِذٍ. إِنَّ رَبَّكَ هُوَ الْقَوِيُّ الْعَزِيزُ * وَأَخَذَ الَّذِينَ ظَلَمُوا الصَّيْحَةُ فَأَصْبَحُوا فِي دِيارِهِمْ جاثِمِينَ * كَأَنْ لَمْ يَغْنَوْا فِيها أَلا إِنَّ ثَمُودَ كَفَرُوا رَبَّهُمْ أَلا بُعْداً لِثَمُودَ﴾
+    text:
+      fr: 'Le Très-Haut a dit dans la sourate Hūd : {Et aux Thamūd, leur frère Ṣāliḥ. Il dit : Ô mon peuple, adorez Allah ; vous n''avez pas de divinité autre que Lui. C''est Lui qui vous a fait naître de la terre et vous l''a fait peupler. Demandez-Lui donc pardon, puis revenez à Lui repentants. Mon Seigneur est proche et Il répond. Ils dirent : Ô Ṣāliḥ, tu étais avant cela parmi nous un homme en qui on espérait. Nous interdis-tu d''adorer ce qu''adoraient nos pères ? Nous sommes, sur ce à quoi tu nous appelles, dans un doute troublant. Il dit : Ô mon peuple, voyez-vous ? Si je suis sur une preuve évidente de mon Seigneur et qu''Il m''a donné une miséricorde venant de Lui, qui me secourra contre Allah si je Lui désobéis ? Vous n''ajouteriez donc qu''à ma perte. Ô mon peuple, voici la chamelle d''Allah, un signe pour vous. Laissez-la manger sur la terre d''Allah et ne lui faites aucun mal, sinon un châtiment proche vous saisirait. Ils l''abattirent. Il dit alors : Jouissez de votre demeure trois jours. C''est une promesse qui ne sera pas démentie. Quand vint Notre ordre, Nous sauvâmes Ṣāliḥ et ceux qui avaient cru avec lui, par une miséricorde de Notre part, et de l''ignominie de ce jour-là. Ton Seigneur est le Fort, le Puissant. Le cri saisit ceux qui avaient été injustes, et au matin ils gisaient dans leurs demeures, inertes, comme s''ils n''y avaient jamais vécu. Oui, les Thamūd ont mécru en leur Seigneur. Oui, arrière les Thamūd !}.'
+      en: 'The Exalted said in Surat Hud: {And to Thamud, their brother Salih. He said: O my people, worship Allah; you have no god other than Him. It is He who brought you forth from the earth and made you people it. So ask His forgiveness, then turn to Him in repentance. My Lord is near, answering. They said: O Salih, before this you were among us one in whom we had hope. Do you forbid us to worship what our fathers worshipped? We are in troubling doubt about what you call us to. He said: O my people, do you see? If I am on a clear proof from my Lord and He has given me a mercy from Himself, who will help me against Allah if I disobey Him? You would only add to my loss. And O my people, this is the she-camel of Allah, a sign for you. Leave her to eat on Allah''s earth and do her no harm, or a near punishment will seize you. But they slew her. So he said: Enjoy yourselves in your dwelling for three days. That is a promise that will not be belied. When Our command came, We saved Salih and those who believed with him, by a mercy from Us, and from the disgrace of that day. Your Lord is the Strong, the Mighty. The cry seized those who had done wrong, and by morning they lay lifeless in their dwellings, as if they had never lived there. Indeed, Thamud disbelieved in their Lord. Indeed, away with Thamud!}.'
+      id: 'Allah Ta''ala berfirman dalam surah Hud: {Dan kepada Tsamud, saudara mereka, Shalih. Ia berkata: Wahai kaumku, sembahlah Allah, tidak ada tuhan bagi kalian selain Dia. Dialah yang menciptakan kalian dari bumi dan menjadikan kalian pemakmurnya. Maka mohonlah ampunan kepada-Nya, kemudian bertobatlah kepada-Nya. Sesungguhnya Tuhanku dekat lagi mengabulkan. Mereka berkata: Wahai Shalih, sungguh sebelum ini engkau di tengah kami adalah orang yang diharapkan. Apakah engkau melarang kami menyembah apa yang disembah bapak-bapak kami? Sesungguhnya kami dalam keraguan yang menggelisahkan terhadap apa yang engkau serukan kepada kami. Ia berkata: Wahai kaumku, bagaimana pendapat kalian jika aku berada di atas bukti yang nyata dari Tuhanku dan Dia memberiku rahmat dari-Nya, siapakah yang akan menolongku dari Allah jika aku mendurhakai-Nya? Maka kalian hanya akan menambah kerugian bagiku. Dan wahai kaumku, inilah unta betina Allah, sebagai tanda bagi kalian. Biarkanlah ia makan di bumi Allah dan janganlah kalian menyentuhnya dengan keburukan, nanti azab yang dekat menimpa kalian. Lalu mereka menyembelihnya. Maka ia berkata: Bersenang-senanglah kalian di tempat tinggal kalian selama tiga hari. Itulah janji yang tidak dapat didustakan. Maka ketika perintah Kami datang, Kami selamatkan Shalih dan orang-orang yang beriman bersamanya dengan rahmat dari Kami, dan dari kehinaan hari itu. Sesungguhnya Tuhanmu Dialah Yang Mahakuat lagi Mahaperkasa. Dan suara keras menimpa orang-orang yang zalim, lalu mereka menjadi mayat-mayat yang bergelimpangan di tempat tinggal mereka, seakan-akan mereka belum pernah tinggal di sana. Ingatlah, sesungguhnya Tsamud kafir kepada Tuhan mereka. Ingatlah, binasalah Tsamud!}.'
+  - kind: verses
+    folded: true
+    page: 131
+    quran_refs:
+    - 15:80-84
+    - '17:59'
+    - 26:141-159
+    - 27:45-53
+    - 41:17-18
+    - 54:23-32
+    text_ar: 'وقال تعالى في سورة الحجر ﴿وَلَقَدْ كَذَّبَ أَصْحابُ الْحِجْرِ الْمُرْسَلِينَ * وَآتَيْناهُمْ آياتِنا فَكانُوا عَنْها مُعْرِضِينَ * وَكانُوا يَنْحِتُونَ مِنَ الْجِبالِ بُيُوتاً آمِنِينَ * فَأَخَذَتْهُمُ الصَّيْحَةُ مُصْبِحِينَ * فَما أَغْنى عَنْهُمْ ما كانُوا يَكْسِبُونَ﴾ وقال سبحانه وتعالى في سورة سبحان ﴿وَما مَنَعَنا أَنْ نُرْسِلَ بِالْآياتِ إِلاّ أَنْ كَذَّبَ بِهَا الْأَوَّلُونَ. وَآتَيْنا ثَمُودَ النّاقَةَ مُبْصِرَةً فَظَلَمُوا بِها وَما نُرْسِلُ بِالْآياتِ إِلاّ تَخْوِيفاً﴾ وقال تعالى في سورة الشعراء ﴿كَذَّبَتْ ثَمُودُ الْمُرْسَلِينَ * إِذْ قالَ لَهُمْ أَخُوهُمْ صالِحٌ أَلا تَتَّقُونَ * إِنِّي لَكُمْ رَسُولٌ أَمِينٌ * فَاتَّقُوا اللهَ وَأَطِيعُونِ * وَما أَسْئَلُكُمْ عَلَيْهِ مِنْ أَجْرٍ إِنْ أَجْرِيَ إِلاّ عَلى رَبِّ الْعالَمِينَ * أَتُتْرَكُونَ فِي ما هاهُنا آمِنِينَ * فِي جَنّاتٍ وَعُيُونٍ * وَزُرُوعٍ وَنَخْلٍ طَلْعُها هَضِيمٌ * وَتَنْحِتُونَ مِنَ الْجِبالِ بُيُوتاً فارِهِينَ * فَاتَّقُوا اللهَ وَأَطِيعُونِ * وَلا تُطِيعُوا أَمْرَ الْمُسْرِفِينَ * الَّذِينَ يُفْسِدُونَ فِي الْأَرْضِ وَلا يُصْلِحُونَ * قالُوا إِنَّما أَنْتَ مِنَ الْمُسَحَّرِينَ * ما أَنْتَ إِلاّ بَشَرٌ مِثْلُنا فَأْتِ بِآيَةٍ إِنْ كُنْتَ مِنَ الصّادِقِينَ * قالَ هذِهِ ناقَةٌ لَها شِرْبٌ وَلَكُمْ شِرْبُ يَوْمٍ مَعْلُومٍ * وَلا تَمَسُّوها بِسُوءٍ فَيَأْخُذَكُمْ عَذابُ يَوْمٍ عَظِيمٍ * فَعَقَرُوها فَأَصْبَحُوا نادِمِينَ * فَأَخَذَهُمُ الْعَذابُ إِنَّ فِي ذلِكَ لَآيَةً وَما كانَ أَكْثَرُهُمْ مُؤْمِنِينَ * وَإِنَّ رَبَّكَ لَهُوَ الْعَزِيزُ الرَّحِيمُ﴾ وقال تعالى في سورة النمل ﴿وَلَقَدْ أَرْسَلْنا إِلى ثَمُودَ أَخاهُمْ صالِحاً أَنِ اُعْبُدُوا اللهَ فَإِذا هُمْ فَرِيقانِ يَخْتَصِمُونَ * قالَ يا قَوْمِ لِمَ تَسْتَعْجِلُونَ بِالسَّيِّئَةِ قَبْلَ الْحَسَنَةِ لَوْلا تَسْتَغْفِرُونَ اللهَ لَعَلَّكُمْ تُرْحَمُونَ * قالُوا اِطَّيَّرْنا بِكَ وَبِمَنْ مَعَكَ. قالَ طائِرُكُمْ عِنْدَ اللهِ بَلْ أَنْتُمْ قَوْمٌ تُفْتَنُونَ * وَكانَ فِي الْمَدِينَةِ تِسْعَةُ رَهْطٍ يُفْسِدُونَ فِي الْأَرْضِ وَلا يُصْلِحُونَ * قالُوا تَقاسَمُوا بِاللهِ لَنُبَيِّتَنَّهُ وَأَهْلَهُ ثُمَّ لَنَقُولَنَّ لِوَلِيِّهِ ما شَهِدْنا مَهْلِكَ أَهْلِهِ وَإِنّا لَصادِقُونَ * وَمَكَرُوا مَكْراً وَمَكَرْنا مَكْراً وَهُمْ لا يَشْعُرُونَ * فَانْظُرْ كَيْفَ كانَ عاقِبَةُ مَكْرِهِمْ أَنّا دَمَّرْناهُمْ وَقَوْمَهُمْ أَجْمَعِينَ * فَتِلْكَ بُيُوتُهُمْ خاوِيَةً بِما ظَلَمُوا إِنَّ فِي ذلِكَ لَآيَةً لِقَوْمٍ يَعْلَمُونَ * وَأَنْجَيْنَا الَّذِينَ آمَنُوا وَكانُوا يَتَّقُونَ﴾ وقال تعالى في سورة حم السجدة ﴿وَأَمّا ثَمُودُ فَهَدَيْناهُمْ فَاسْتَحَبُّوا الْعَمى عَلَى الْهُدى فَأَخَذَتْهُمْ صاعِقَةُ الْعَذابِ الْهُونِ بِما كانُوا يَكْسِبُونَ * وَنَجَّيْنَا الَّذِينَ آمَنُوا وَكانُوا يَتَّقُونَ﴾ وقال تعالى في سورة اقتربت ﴿كَذَّبَتْ ثَمُودُ بِالنُّذُرِ * فَقالُوا أَبَشَراً مِنّا واحِداً نَتَّبِعُهُ إِنّا إِذاً لَفِي ضَلالٍ وَسُعُرٍ * أَأُلْقِيَ الذِّكْرُ عَلَيْهِ مِنْ بَيْنِنا بَلْ هُوَ كَذّابٌ أَشِرٌ * سَيَعْلَمُونَ غَداً مَنِ الْكَذّابُ الْأَشِرُ * إِنّا مُرْسِلُوا النّاقَةِ فِتْنَةً لَهُمْ فَارْتَقِبْهُمْ وَاِصْطَبِرْ * وَنَبِّئْهُمْ أَنَّ الْماءَ قِسْمَةٌ بَيْنَهُمْ كُلُّ شِرْبٍ مُحْتَضَرٌ: * فَنادَوْا صاحِبَهُمْ فَتَعاطى فَعَقَرَ * فَكَيْفَ كانَ عَذابِي وَنُذُرِ * إِنّا أَرْسَلْنا عَلَيْهِمْ صَيْحَةً واحِدَةً فَكانُوا كَهَشِيمِ الْمُحْتَظِرِ * وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِنْ مُدَّكِرٍ﴾'
+    text:
+      fr: 'Le Très-Haut a dit dans la sourate al-Ḥijr : {Les gens d''al-Ḥijr traitèrent les messagers de menteurs. Nous leur donnâmes Nos signes, mais ils s''en détournaient. Ils taillaient des maisons dans les montagnes, en sécurité. Le cri les saisit au matin, et ce qu''ils avaient acquis ne leur servit à rien}.
+
+
+        Il a dit, gloire et pureté à Lui, le Très-Haut, dans la sourate Subḥān : {Rien ne Nous a empêché d''envoyer les signes, sinon que les anciens les ont traités de mensonge. Nous avons donné aux Thamūd la chamelle, signe visible, et ils furent injustes envers elle. Nous n''envoyons les signes que pour faire craindre}.
+
+
+        Le Très-Haut a dit dans la sourate ash-Shuʿarāʾ : {Les Thamūd traitèrent les messagers de menteurs, quand leur frère Ṣāliḥ leur dit : Ne craindrez-vous pas ? Je suis pour vous un messager digne de confiance. Craignez donc Allah et obéissez-moi. Je ne vous demande pour cela aucun salaire. Mon salaire n''incombe qu''au Seigneur des mondes. Vous laissera-t-on en sécurité dans ce qui est ici, dans des jardins et des sources, des cultures et des palmiers aux spathes tendres ? Vous taillez des maisons dans les montagnes, avec habileté. Craignez donc Allah et obéissez-moi. N''obéissez pas à l''ordre des outranciers, qui sèment la corruption sur la terre et ne réforment pas. Ils dirent : Tu n''es que du nombre des ensorcelés. Tu n''es qu''un être humain comme nous. Apporte donc un signe, si tu es du nombre des véridiques. Il dit : Voici une chamelle : à elle un tour pour boire, et à vous un tour pour boire, un jour connu. Ne lui faites aucun mal, sinon le châtiment d''un jour immense vous saisirait. Ils l''abattirent, et au matin ils le regrettèrent. Le châtiment les saisit. Il y a en cela un signe, mais la plupart d''entre eux n''étaient pas croyants. Et ton Seigneur est le Puissant, le Miséricordieux}.
+
+
+        Le Très-Haut a dit dans la sourate an-Naml : {Nous avons envoyé aux Thamūd leur frère Ṣāliḥ : Adorez Allah. Et voici qu''ils furent deux groupes qui se disputaient. Il dit : Ô mon peuple, pourquoi cherchez-vous à hâter le mal avant le bien ? Que ne demandez-vous pardon à Allah ? Peut-être vous sera-t-il fait miséricorde. Ils dirent : Nous voyons un mauvais présage en toi et en ceux qui sont avec toi. Il dit : Votre présage est auprès d''Allah. Vous êtes plutôt des gens mis à l''épreuve. Il y avait dans la ville un groupe de neuf hommes qui semaient la corruption sur la terre et ne réformaient pas. Ils dirent : Jurez-vous par Allah que nous l''attaquerons de nuit, lui et sa famille, puis nous dirons à son proche parent : Nous n''avons pas assisté à la mort de sa famille, et nous disons vrai. Ils ourdirent une ruse, et Nous ourdîmes une ruse sans qu''ils s''en aperçoivent. Regarde donc quelle fut la fin de leur ruse : Nous les avons détruits, eux et tout leur peuple. Voilà leurs maisons, vides à cause de leur injustice. Il y a en cela un signe pour des gens qui savent. Et Nous avons sauvé ceux qui croyaient et craignaient Allah}.
+
+
+        Le Très-Haut a dit dans la sourate Ḥā Mīm as-Sajda : {Quant aux Thamūd, Nous les avons guidés, mais ils ont préféré l''aveuglement à la guidée. La foudre du châtiment avilissant les saisit pour ce qu''ils acquéraient. Et Nous avons sauvé ceux qui croyaient et craignaient Allah}.
+
+
+        Le Très-Haut a dit dans la sourate Iqtarabat : {Les Thamūd traitèrent les avertissements de mensonges. Ils dirent : Suivrons-nous un être humain, un seul, issu de nous ? Nous serions alors dans l''égarement et la folie. Est-ce sur lui, parmi nous, que le rappel a été envoyé ? C''est plutôt un grand menteur, un arrogant. Ils sauront demain qui est le grand menteur, l''arrogant. Nous enverrons la chamelle comme épreuve pour eux. Surveille-les donc et sois patient. Informe-les que l''eau est à partager entre eux, chacun buvant à son tour. Ils appelèrent leur compagnon, qui se saisit de l''affaire et abattit la bête. Comment furent Mon châtiment et Mes avertissements ? Nous envoyâmes contre eux un seul cri, et ils furent comme le chaume d''un bâtisseur d''enclos. Nous avons rendu le Coran facile pour le rappel. Y a-t-il quelqu''un qui se rappelle ?}.'
+      en: 'The Exalted said in Surat al-Hijr: {The people of al-Hijr called the messengers liars. We gave them Our signs, but they turned away from them. They used to carve houses out of the mountains, in safety. So the cry seized them in the morning, and what they had earned was of no use to them}.
+
+
+        He said, glorified and exalted is He, in Surat Subhan: {Nothing prevented Us from sending the signs except that the ancients denied them. We gave Thamud the she-camel as a visible sign, and they wronged her. We send the signs only to instil fear}.
+
+
+        The Exalted said in Surat ash-Shu''ara'': {Thamud called the messengers liars, when their brother Salih said to them: Will you not fear? I am a trustworthy messenger to you. So fear Allah and obey me. I ask you for no wage for it. My wage rests only with the Lord of the worlds. Will you be left secure in what is here, in gardens and springs, and crops and palm trees with tender spathes? You carve houses out of the mountains with skill. So fear Allah and obey me. Do not obey the command of those who go to excess, who spread corruption in the land and do not set things right. They said: You are only one of the bewitched. You are only a human being like us. So bring a sign, if you are among the truthful. He said: This is a she-camel: she has a turn to drink, and you have a turn to drink, on an appointed day. Do her no harm, or the punishment of a tremendous day will seize you. But they slew her, and by morning they were regretful. So the punishment seized them. There is a sign in that, but most of them were not believers. And your Lord is the Mighty, the Merciful}.
+
+
+        The Exalted said in Surat an-Naml: {We sent to Thamud their brother Salih: Worship Allah. And at once they were two groups disputing. He said: O my people, why do you seek to hasten evil before good? Why do you not ask forgiveness of Allah, that you may be shown mercy? They said: We see an evil omen in you and in those with you. He said: Your omen is with Allah. Rather, you are a people being tested. There were in the city a band of nine men who spread corruption in the land and did not set things right. They said: Swear to one another by Allah that we shall attack him by night, him and his family, then we shall say to his next of kin: We did not witness the death of his family, and we are telling the truth. They plotted a plot, and We plotted a plot, while they were unaware. So look at how their plot ended: We destroyed them and their people, all of them. Those are their houses, empty because of the wrong they did. There is a sign in that for people who know. And We saved those who believed and were mindful of Allah}.
+
+
+        The Exalted said in Surat Ha Mim as-Sajda: {As for Thamud, We guided them, but they preferred blindness to guidance. So the thunderbolt of the humiliating punishment seized them for what they used to earn. And We saved those who believed and were mindful of Allah}.
+
+
+        The Exalted said in Surat Iqtarabat: {Thamud denied the warnings. They said: Shall we follow a single human being from among ourselves? We would then be in error and madness. Was the reminder cast upon him, from among us? Rather, he is a great liar, insolent. They will know tomorrow who is the great liar, the insolent one. We shall send the she-camel as a test for them. So watch them and be patient. And inform them that the water is to be shared between them, each drinking in turn. But they called their companion, and he took it on and slew her. How were My punishment and My warnings? We sent against them a single cry, and they were like the dry sticks of a builder of pens. And We have made the Quran easy for remembrance. Is there anyone who will remember?}.'
+      id: 'Allah Ta''ala berfirman dalam surah al-Hijr: {Dan sungguh penduduk al-Hijr telah mendustakan para rasul. Kami telah memberikan kepada mereka tanda-tanda Kami, tetapi mereka berpaling darinya. Mereka memahat gunung-gunung menjadi rumah dengan aman. Maka suara keras menimpa mereka pada pagi hari, sehingga tidak berguna bagi mereka apa yang telah mereka usahakan}.
+
+
+        Dia Yang Mahasuci lagi Mahatinggi berfirman dalam surah Subhan: {Dan tidak ada yang menghalangi Kami untuk mengirimkan tanda-tanda kecuali karena orang-orang terdahulu mendustakannya. Kami telah memberikan kepada Tsamud unta betina sebagai tanda yang nyata, lalu mereka menzaliminya. Kami tidak mengirimkan tanda-tanda itu melainkan untuk menakut-nakuti}.
+
+
+        Allah Ta''ala berfirman dalam surah asy-Syu''ara'': {Tsamud mendustakan para rasul, ketika saudara mereka, Shalih, berkata kepada mereka: Tidakkah kalian bertakwa? Sesungguhnya aku adalah rasul yang tepercaya bagi kalian. Maka bertakwalah kepada Allah dan taatilah aku. Aku tidak meminta upah kepada kalian untuknya. Upahku hanyalah pada Tuhan semesta alam. Apakah kalian akan dibiarkan dengan aman dalam apa yang ada di sini, di dalam kebun-kebun dan mata air-mata air, tanaman-tanaman dan pohon-pohon kurma yang mayangnya lembut? Dan kalian memahat gunung-gunung menjadi rumah dengan mahir. Maka bertakwalah kepada Allah dan taatilah aku. Janganlah kalian menaati perintah orang-orang yang melampaui batas, yang berbuat kerusakan di bumi dan tidak berbuat perbaikan. Mereka berkata: Engkau hanyalah termasuk orang-orang yang terkena sihir. Engkau hanyalah manusia seperti kami. Maka datangkanlah suatu tanda jika engkau termasuk orang-orang yang benar. Ia berkata: Ini seekor unta betina; baginya giliran minum dan bagi kalian giliran minum pada hari yang ditentukan. Janganlah kalian menyentuhnya dengan keburukan, nanti azab hari yang besar menimpa kalian. Lalu mereka menyembelihnya, maka jadilah mereka orang-orang yang menyesal. Maka azab menimpa mereka. Sesungguhnya pada yang demikian itu ada tanda, tetapi kebanyakan mereka tidak beriman. Dan sesungguhnya Tuhanmu Dialah Yang Mahaperkasa lagi Maha Penyayang}.
+
+
+        Allah Ta''ala berfirman dalam surah an-Naml: {Dan sungguh Kami telah mengutus kepada Tsamud saudara mereka, Shalih: Sembahlah Allah. Tiba-tiba mereka menjadi dua golongan yang berselisih. Ia berkata: Wahai kaumku, mengapa kalian meminta disegerakan keburukan sebelum kebaikan? Mengapa kalian tidak memohon ampunan kepada Allah agar kalian dirahmati? Mereka berkata: Kami merasa sial karena engkau dan orang-orang yang bersamamu. Ia berkata: Nasib kalian ada di sisi Allah. Bahkan kalian adalah kaum yang diuji. Dan di kota itu ada sembilan orang yang berbuat kerusakan di bumi dan tidak berbuat perbaikan. Mereka berkata: Bersumpahlah kalian dengan nama Allah bahwa kita akan menyerangnya dan keluarganya pada malam hari, kemudian kita akan berkata kepada walinya: Kami tidak menyaksikan kebinasaan keluarganya, dan sesungguhnya kami orang-orang yang benar. Dan mereka membuat tipu daya, dan Kami pun membuat tipu daya, sedangkan mereka tidak menyadari. Maka perhatikanlah bagaimana akibat tipu daya mereka: Kami membinasakan mereka dan kaum mereka semuanya. Itulah rumah-rumah mereka dalam keadaan kosong karena kezaliman mereka. Sesungguhnya pada yang demikian itu ada tanda bagi kaum yang mengetahui. Dan Kami selamatkan orang-orang yang beriman dan bertakwa}.
+
+
+        Allah Ta''ala berfirman dalam surah Ha Mim as-Sajdah: {Adapun Tsamud, Kami telah memberi mereka petunjuk, tetapi mereka lebih menyukai kebutaan daripada petunjuk. Maka petir azab yang menghinakan menimpa mereka karena apa yang mereka usahakan. Dan Kami selamatkan orang-orang yang beriman dan bertakwa}.
+
+
+        Allah Ta''ala berfirman dalam surah Iqtarabat: {Tsamud telah mendustakan peringatan-peringatan. Mereka berkata: Akankah kita mengikuti seorang manusia dari kalangan kita? Sungguh, kalau begitu kita dalam kesesatan dan kegilaan. Apakah peringatan itu diturunkan kepadanya di antara kita? Bahkan ia pendusta besar lagi sombong. Kelak mereka akan mengetahui siapa pendusta besar yang sombong itu. Sesungguhnya Kami akan mengirimkan unta betina sebagai ujian bagi mereka. Maka tunggulah mereka dan bersabarlah. Dan beritahukanlah kepada mereka bahwa air itu dibagi di antara mereka, setiap giliran minum dihadiri. Lalu mereka memanggil kawan mereka, maka ia mengambil tindakan dan menyembelihnya. Maka bagaimanakah azab-Ku dan peringatan-peringatan-Ku? Sesungguhnya Kami mengirimkan kepada mereka satu suara keras, maka jadilah mereka seperti ranting kering pembuat kandang. Dan sungguh Kami telah memudahkan Al-Quran untuk peringatan. Maka adakah orang yang mengambil pelajaran?}.'
+  - kind: text
+    folded: false
+    page: 132
+    quran_refs:
+    - 91:11-15
+    text_ar: وقال تعالى ﴿كَذَّبَتْ ثَمُودُ بِطَغْواها * إِذِ اِنْبَعَثَ أَشْقاها * فَقالَ لَهُمْ رَسُولُ اللهِ ناقَةَ اللهِ وَسُقْياها * فَكَذَّبُوهُ فَعَقَرُوها فَدَمْدَمَ عَلَيْهِمْ رَبُّهُمْ بِذَنْبِهِمْ فَسَوّاها * وَلا يَخافُ عُقْباها﴾.
+    text:
+      fr: 'Le Très-Haut a dit : {Les Thamūd, dans leur rébellion, crièrent au mensonge, quand se leva le plus misérable d''entre eux. Le messager d''Allah leur dit : La chamelle d''Allah, et son tour pour boire ! Ils le traitèrent de menteur et l''abattirent. Leur Seigneur les écrasa pour leur péché et les aplanit. Et Il n''en craint pas la suite}.'
+      en: 'The Exalted said: {Thamud cried lies in their rebellion, when the most wretched of them rose up. The messenger of Allah said to them: The she-camel of Allah, and her drink! But they called him a liar and slew her. So their Lord crushed them for their sin and levelled them. And He does not fear its outcome}.'
+      id: 'Allah Ta''ala berfirman: {Tsamud telah mendustakan karena kedurhakaan mereka, ketika bangkit orang yang paling celaka di antara mereka. Lalu rasul Allah berkata kepada mereka: Unta betina Allah dan minumnya! Tetapi mereka mendustakannya dan menyembelihnya. Maka Tuhan mereka membinasakan mereka karena dosa mereka dan meratakan mereka. Dan Dia tidak takut akan akibatnya}.'
+  - kind: discussion
+    folded: true
+    page: 132
+    quran_refs:
+    - 14:8-9
+    text_ar: وكثيرا ما يقرن الله في كتابه بين ذكر عاد وثمود كما في سورة براءة وإبراهيم والفرقان وسورة (ص) وسورة (ق) والنجم والفجر * ويقال إن هاتين الأمتين لا يعرف خبرهما أهل الكتاب وليس لهما ذكر في كتابهم التوراة ولكن في القرآن ما يدل على أن موسى أخبر عنهما كما قال تعالى في سورة إبراهيم ﴿وَقالَ مُوسى إِنْ تَكْفُرُوا أَنْتُمْ وَمَنْ فِي الْأَرْضِ جَمِيعاً فَإِنَّ اللهَ لَغَنِيٌّ حَمِيدٌ * أَلَمْ يَأْتِكُمْ نَبَؤُا الَّذِينَ مِنْ قَبْلِكُمْ قَوْمِ نُوحٍ وَعادٍ وَثَمُودَ وَالَّذِينَ مِنْ بَعْدِهِمْ لا يَعْلَمُهُمْ إِلاَّ اللهُ جاءَتْهُمْ رُسُلُهُمْ بِالْبَيِّناتِ﴾ الآية. الظاهر ان هذا من تمام كلام موسى مع قومه ولكن لما كان هاتان الأمتان من العرب لم يضبطوا خبرهما جيدا ولا اعتنوا بحفظه وإن كان خبرهما كان مشهورا في زمان موسى عليه السلام * وقد تكلمنا على هذا كله في التفسير متقصيا ولله الحمد والمنة *
+    text:
+      fr: 'Souvent, dans Son Livre, Allah mentionne ensemble les ʿĀd et les Thamūd, comme dans les sourates Barāʾa, Ibrāhīm, al-Furqān, Ṣād, Qāf, an-Najm et al-Fajr. On dit que les gens du Livre ne connaissent pas l''histoire de ces deux nations, et qu''elles ne sont pas mentionnées dans leur livre, la Torah. Mais il y a dans le Coran ce qui indique que Mūsā a parlé d''elles, comme le Très-Haut a dit dans la sourate Ibrāhīm : {Mūsā dit : Si vous mécroyez, vous et tous ceux qui sont sur la terre, Allah Se suffit à Lui-même, digne de louange. Le récit de ceux d''avant vous ne vous est-il pas parvenu : le peuple de Nūḥ, les ʿĀd, les Thamūd et ceux qui vinrent après eux ? Nul ne les connaît sauf Allah. Leurs messagers leur vinrent avec les preuves évidentes}, le verset. Il apparaît que cela fait partie de la suite des paroles de Mūsā à son peuple. Mais comme ces deux nations étaient des Arabes, ils n''ont pas bien retenu leur histoire et n''ont pas pris soin de la conserver, bien qu''elle fût connue au temps de Mūsā, sur lui la paix. Nous avons parlé de tout cela en détail dans le commentaire du Coran. À Allah la louange et la grâce.'
+      en: 'Allah often mentions ''Ad and Thamud together in His Book, as in Surat Bara''a, Ibrahim, al-Furqan, Sad, Qaf, an-Najm and al-Fajr. It is said that the People of the Book do not know the story of these two nations, and that they are not mentioned in their book, the Torah. But there is in the Quran what indicates that Musa told of them, as the Exalted said in Surat Ibrahim: {And Musa said: If you disbelieve, you and all who are on the earth, Allah is free of need, worthy of praise. Has the account of those before you not reached you: the people of Nuh, ''Ad, Thamud and those who came after them? None knows them but Allah. Their messengers came to them with the clear proofs}, the verse. It appears that this belongs to the rest of what Musa said to his people. But as these two nations were Arabs, they did not retain their story well and took no care to preserve it, although it was well known in the time of Musa, upon him be peace. We have spoken of all this in detail in the Commentary. To Allah be praise and thanks.'
+      id: 'Allah sering menyebutkan ''Ad dan Tsamud bersama-sama dalam kitab-Nya, seperti dalam surah Bara''ah, Ibrahim, al-Furqan, Shad, Qaf, an-Najm, dan al-Fajr. Dikatakan bahwa Ahli Kitab tidak mengetahui berita kedua umat ini, dan keduanya tidak disebutkan dalam kitab mereka, Taurat. Namun dalam Al-Quran ada yang menunjukkan bahwa Musa memberitakan tentang keduanya, sebagaimana Allah Ta''ala berfirman dalam surah Ibrahim: {Dan Musa berkata: Jika kalian kafir, kalian dan semua yang ada di bumi, maka sesungguhnya Allah Mahakaya lagi Maha Terpuji. Belumkah sampai kepada kalian berita orang-orang sebelum kalian: kaum Nuh, ''Ad, Tsamud, dan orang-orang setelah mereka? Tidak ada yang mengetahui mereka selain Allah. Rasul-rasul mereka datang kepada mereka dengan bukti-bukti yang nyata}, hingga akhir ayat. Yang tampak adalah bahwa ini termasuk kelanjutan ucapan Musa kepada kaumnya. Akan tetapi karena kedua umat ini dari bangsa Arab, mereka tidak mencatat beritanya dengan baik dan tidak bersungguh-sungguh menjaganya, meskipun berita keduanya masyhur pada zaman Musa ''alaihissalam. Kami telah membicarakan semua ini dengan tuntas dalam tafsir. Segala puji dan karunia milik Allah.'
+  quiz:
+  - block: 0
+    question:
+      ar: كم يوما أُمهلوا بعد عقر الناقة؟
+      fr: Combien de jours leur furent laissés après la mort de la chamelle ?
+      en: How many days were they given after the she-camel was slain?
+      id: Berapa hari mereka diberi tenggang setelah unta betina disembelih?
+    options:
+      ar:
+      - ثلاثة أيام
+      - أربعين يوما
+      - يوما واحدا
+      - سنة
+      fr:
+      - Trois jours
+      - Quarante jours
+      - Un seul jour
+      - Un an
+      en:
+      - Three days
+      - Forty days
+      - A single day
+      - A year
+      id:
+      - Tiga hari
+      - Empat puluh hari
+      - Satu hari
+      - Setahun
+  - block: 0
+    question:
+      ar: كيف كانوا ينظرون إلى صالح قبل دعوته؟
+      fr: Comment voyaient-ils Ṣāliḥ avant son appel ?
+      en: How did they see Salih before his call?
+      id: Bagaimana mereka memandang Shalih sebelum seruannya?
+    options:
+      ar:
+      - كان مرجوا فيهم
+      - لم يكونوا يعرفونه
+      - كانوا يخافونه
+      - كان ملكا عليهم
+      fr:
+      - Ils mettaient de l'espoir en lui
+      - Ils ne le connaissaient pas
+      - Ils avaient peur de lui
+      - C'était leur roi
+      en:
+      - They had hope in him
+      - They did not know him
+      - They were afraid of him
+      - He was their king
+      id:
+      - Mereka menaruh harapan padanya
+      - Mereka tidak mengenalnya
+      - Mereka takut kepadanya
+      - Ia raja mereka
+  - block: 2
+    question:
+      ar: ماذا قال لهم رسول الله صالح عن الناقة في سورة الشمس؟
+      fr: Dans la sourate ash-Shams, de quoi Ṣāliḥ leur dit-il de tenir compte ?
+      en: In Surat ash-Shams, what did Salih tell them to respect?
+      id: Dalam surah asy-Syams, apa yang harus mereka jaga menurut Shalih?
+    options:
+      ar:
+      - ناقة الله وسقياها
+      - بيوتهم
+      - أموالهم
+      - زروعهم
+      fr:
+      - La chamelle d'Allah et son tour pour boire
+      - Leurs maisons
+      - Leurs biens
+      - Leurs cultures
+      en:
+      - The she-camel of Allah and her drink
+      - Their houses
+      - Their wealth
+      - Their crops
+      id:
+      - Unta betina Allah dan minumnya
+      - Rumah mereka
+      - Harta mereka
+      - Tanaman mereka
+- id: salih.03
+  title:
+    ar: دعوة صالح لقومه
+    fr: L'appel de Ṣāliḥ à son peuple
+    en: Salih's call to his people
+    id: Seruan Shalih kepada kaumnya
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 132
+    quran_refs:
+    - 7:73-74
+    text_ar: والمقصود الآن ذكر قصتهم وما كان من أمرهم وكيف نجى الله نبيه صالحا عليه السلام ومن آمن به وكيف قطع دابر القوم الذين ظلموا بكفرهم وعتوهم ومخالفتهم رسولهم عليه السلام * قد قدمنا أنهم كانوا عربا وكانوا بعد عاد ولم يعتبروا بما كان من أمرهم * ولهذا قال لهم نبيهم عليه السلام ﴿اُعْبُدُوا اللهَ ما لَكُمْ مِنْ إِلهٍ غَيْرُهُ قَدْ جاءَتْكُمْ بَيِّنَةٌ مِنْ رَبِّكُمْ هذِهِ ناقَةُ اللهِ لَكُمْ آيَةً فَذَرُوها تَأْكُلْ فِي أَرْضِ اللهِ وَلا تَمَسُّوها بِسُوءٍ فَيَأْخُذَكُمْ عَذابٌ أَلِيمٌ * وَاُذْكُرُوا إِذْ جَعَلَكُمْ خُلَفاءَ مِنْ بَعْدِ عادٍ وَبَوَّأَكُمْ فِي الْأَرْضِ تَتَّخِذُونَ مِنْ سُهُولِها قُصُوراً وَتَنْحِتُونَ الْجِبالَ بُيُوتاً فَاذْكُرُوا آلاءَ اللهِ وَلا تَعْثَوْا فِي الْأَرْضِ مُفْسِدِينَ﴾ أي إنما جعلكم خلفاء من بعدهم لتعتبروا بما كان أمرهم وتعملوا بخلاف عملهم وأباح لكم هذه الأرض تبنون في سهولها القصور وتنحتون من الجبال بيوتا فارهين أي حاذقين في صنعتها وإتقانها وإحكامها فقابلوا نعمة الله بالشكر والعمل الصالح والعبادة له وحده لا شريك له وإياكم ومخالفته والعدول عن طاعته فان عاقبة ذلك وخيمة
+    text:
+      fr: 'Ce qu''on veut maintenant, c''est mentionner leur histoire et ce qu''il en fut d''eux, comment Allah sauva Son prophète Ṣāliḥ, sur lui la paix, et ceux qui crurent en lui, et comment Il retrancha jusqu''au dernier les gens injustes, à cause de leur mécréance, de leur insolence et de leur opposition à leur messager, sur lui la paix.
+
+
+        Nous avons déjà dit qu''ils étaient des Arabes et qu''ils vinrent après les ʿĀd, et ils ne tirèrent pas leçon de ce qu''il en fut d''eux. C''est pourquoi leur prophète, sur lui la paix, leur dit : {adorez Allah ; vous n''avez pas de divinité autre que Lui. Une preuve évidente vous est venue de votre Seigneur. Voici la chamelle d''Allah, un signe pour vous. Laissez-la manger sur la terre d''Allah et ne lui faites aucun mal, sinon un châtiment douloureux vous saisirait. Rappelez-vous quand Il a fait de vous des successeurs après les ʿĀd et vous a établis sur la terre : dans ses plaines vous prenez des palais, et vous taillez des maisons dans les montagnes. Rappelez-vous les bienfaits d''Allah, et ne semez pas le désordre sur la terre en corrupteurs}, c''est-à-dire : Il n''a fait de vous des successeurs après eux que pour que vous tiriez leçon de ce qu''il en fut d''eux et agissiez à l''inverse de ce qu''ils faisaient. Il vous a permis cette terre : dans ses plaines vous construisez des palais, et vous taillez avec habileté des maisons dans les montagnes, c''est-à-dire en étant experts à les faire, à les parfaire et à les rendre solides. Répondez donc au bienfait d''Allah par la reconnaissance, les bonnes œuvres et Son adoration à Lui seul, sans associé. Gardez-vous de vous opposer à Lui et de vous écarter de Son obéissance, car la fin en est funeste.'
+      en: 'The aim now is to mention their story and what became of them, how Allah saved His prophet Salih, upon him be peace, and those who believed in him, and how He cut off to the last the people who did wrong, for their disbelief, their insolence and their opposition to their messenger, upon him be peace.
+
+
+        We have already said that they were Arabs and came after ''Ad, and they drew no lesson from what became of them. That is why their prophet, upon him be peace, said to them: {worship Allah; you have no god other than Him. A clear proof has come to you from your Lord. This is the she-camel of Allah, a sign for you. Leave her to eat on Allah''s earth and do her no harm, or a painful punishment will seize you. Remember when He made you successors after ''Ad and settled you in the land: in its plains you take palaces, and you carve houses out of the mountains. Remember the favours of Allah, and do not spread disorder in the land as corrupters}, that is: He made you successors after them only so that you might draw a lesson from what became of them and act contrary to their deeds. He allowed you this land: you build palaces in its plains and carve houses out of the mountains with skill, that is, being expert in making them, perfecting them and making them solid. So meet the favour of Allah with gratitude, good deeds and the worship of Him alone, without partner. Beware of opposing Him and of turning from His obedience, for the outcome of that is grievous.'
+      id: 'Yang dimaksud sekarang adalah menyebutkan kisah mereka dan apa yang terjadi pada mereka, bagaimana Allah menyelamatkan nabi-Nya Shalih ''alaihissalam dan orang-orang yang beriman kepadanya, dan bagaimana Dia memusnahkan sampai habis kaum yang zalim karena kekafiran, keangkuhan, dan penentangan mereka terhadap rasul mereka ''alaihissalam.
+
+
+        Telah kami kemukakan bahwa mereka adalah bangsa Arab dan ada setelah ''Ad, tetapi mereka tidak mengambil pelajaran dari apa yang terjadi pada kaum itu. Karena itu nabi mereka ''alaihissalam berkata kepada mereka: {sembahlah Allah, tidak ada tuhan bagi kalian selain Dia. Sungguh telah datang kepada kalian bukti yang nyata dari Tuhan kalian. Inilah unta betina Allah, sebagai tanda bagi kalian. Biarkanlah ia makan di bumi Allah dan janganlah kalian menyentuhnya dengan keburukan, nanti azab yang pedih menimpa kalian. Dan ingatlah ketika Dia menjadikan kalian pengganti setelah ''Ad dan menempatkan kalian di bumi: kalian membuat istana di dataran-datarannya dan memahat gunung-gunung menjadi rumah. Maka ingatlah nikmat-nikmat Allah, dan janganlah kalian berbuat kerusakan di bumi sebagai perusak}, yaitu: Dia menjadikan kalian pengganti setelah mereka hanyalah agar kalian mengambil pelajaran dari apa yang terjadi pada mereka dan berbuat kebalikan dari perbuatan mereka. Dia membolehkan bagi kalian bumi ini: kalian membangun istana di dataran-datarannya dan memahat gunung-gunung menjadi rumah dengan mahir, yaitu terampil dalam membuatnya, menyempurnakannya, dan mengokohkannya. Maka balaslah nikmat Allah dengan syukur, amal saleh, dan ibadah kepada-Nya semata, tiada sekutu bagi-Nya. Jauhilah menentang-Nya dan berpaling dari ketaatan kepada-Nya, karena akibatnya buruk.'
+  - kind: text
+    folded: false
+    page: 133
+    quran_refs:
+    - 26:146-148
+    - 26:149-152
+    - 11:61
+    - 11:61
+    - 11:61
+    text_ar: ولهذا وعظهم بقوله ﴿أَتُتْرَكُونَ فِي ما هاهُنا آمِنِينَ * فِي جَنّاتٍ وَعُيُونٍ * وَزُرُوعٍ وَنَخْلٍ طَلْعُها هَضِيمٌ﴾ أي متراكم كثير حسن بهي ناضج ﴿وَتَنْحِتُونَ مِنَ الْجِبالِ بُيُوتاً فارِهِينَ * فَاتَّقُوا اللهَ وَأَطِيعُونِ * وَلا تُطِيعُوا أَمْرَ الْمُسْرِفِينَ * الَّذِينَ يُفْسِدُونَ فِي الْأَرْضِ وَلا يُصْلِحُونَ﴾ وقال لهم أيضا ﴿يا قَوْمِ اُعْبُدُوا اللهَ ما لَكُمْ مِنْ إِلهٍ غَيْرُهُ هُوَ أَنْشَأَكُمْ مِنَ الْأَرْضِ وَاِسْتَعْمَرَكُمْ فِيها﴾ أي هو الّذي خلقكم فأنشأكم من الأرض وجعلكم عمارها أي أعطاكموها بما فيها من الزروع والثمار فهو الخالق الرزاق فهو الّذي يستحق العبادة وحده لا سواه ﴿فَاسْتَغْفِرُوهُ ثُمَّ تُوبُوا إِلَيْهِ﴾ أي أقلعوا عما أنتم فيه وأقبلوا على عبادته فإنه يقبل منكم ويتجاوز عنكم ﴿إِنَّ رَبِّي قَرِيبٌ مُجِيبٌ﴾ *
+    text:
+      fr: 'C''est pourquoi il les exhorta par sa parole : {Vous laissera-t-on en sécurité dans ce qui est ici, dans des jardins et des sources, des cultures et des palmiers aux spathes tendres ?}, c''est-à-dire abondantes, denses, belles, splendides et mûres. {Vous taillez des maisons dans les montagnes, avec habileté. Craignez donc Allah et obéissez-moi. N''obéissez pas à l''ordre des outranciers, qui sèment la corruption sur la terre et ne réforment pas}. Il leur dit aussi : {Ô mon peuple, adorez Allah ; vous n''avez pas de divinité autre que Lui. C''est Lui qui vous a fait naître de la terre et vous l''a fait peupler}, c''est-à-dire : c''est Lui qui vous a créés, vous a fait naître de la terre et a fait de vous ses habitants ; Il vous l''a donnée avec les cultures et les fruits qu''elle contient. Il est donc le Créateur, le Pourvoyeur, et c''est Lui seul qui mérite l''adoration, personne d''autre. {Demandez-Lui donc pardon, puis revenez à Lui repentants}, c''est-à-dire : quittez ce dans quoi vous êtes et tournez-vous vers Son adoration, car Il accepte de vous et passe sur vos fautes. {Mon Seigneur est proche et Il répond}.'
+      en: 'That is why he admonished them with his saying: {Will you be left secure in what is here, in gardens and springs, and crops and palm trees with tender spathes?}, that is, abundant, plentiful, fine, splendid and ripe. {You carve houses out of the mountains with skill. So fear Allah and obey me. Do not obey the command of those who go to excess, who spread corruption in the land and do not set things right}. He also said to them: {O my people, worship Allah; you have no god other than Him. It is He who brought you forth from the earth and made you people it}, that is: it is He who created you, brought you forth from the earth and made you its inhabitants; He gave it to you with the crops and fruits in it. He is thus the Creator, the Provider, and it is He alone who deserves worship, no one else. {So ask His forgiveness, then turn to Him in repentance}, that is: leave what you are in and turn to His worship, for He accepts from you and overlooks your faults. {My Lord is near, answering}.'
+      id: 'Karena itu ia menasihati mereka dengan perkataannya: {Apakah kalian akan dibiarkan dengan aman dalam apa yang ada di sini, di dalam kebun-kebun dan mata air-mata air, tanaman-tanaman dan pohon-pohon kurma yang mayangnya lembut?}, yaitu bertumpuk, banyak, bagus, indah, dan matang. {Dan kalian memahat gunung-gunung menjadi rumah dengan mahir. Maka bertakwalah kepada Allah dan taatilah aku. Janganlah kalian menaati perintah orang-orang yang melampaui batas, yang berbuat kerusakan di bumi dan tidak berbuat perbaikan}. Ia juga berkata kepada mereka: {Wahai kaumku, sembahlah Allah, tidak ada tuhan bagi kalian selain Dia. Dialah yang menciptakan kalian dari bumi dan menjadikan kalian pemakmurnya}, yaitu: Dialah yang menciptakan kalian, menumbuhkan kalian dari bumi, dan menjadikan kalian penghuninya; Dia memberikannya kepada kalian beserta tanaman dan buah-buahan yang ada di dalamnya. Maka Dialah Sang Pencipta, Sang Pemberi rezeki, dan Dialah yang berhak disembah semata, bukan selain-Nya. {Maka mohonlah ampunan kepada-Nya, kemudian bertobatlah kepada-Nya}, yaitu: tinggalkanlah keadaan kalian dan menghadaplah kepada ibadah kepada-Nya, karena Dia menerima dari kalian dan memaafkan kalian. {Sesungguhnya Tuhanku dekat lagi mengabulkan}.'
+  - kind: text
+    folded: false
+    page: 133
+    quran_refs:
+    - 11:62
+    - 11:62-63
+    text_ar: ﴿قالُوا يا صالِحُ قَدْ كُنْتَ فِينا مَرْجُوًّا قَبْلَ هذا﴾ أي قد كنا نرجو أن يكون عقلك كاملا هذه المقالة وهي دعاؤك إيانا الى إفراد العبادة وترك ما كنا نعبده من الأنداد والعدول عن دين الاباء والأجداد ولهذا قالوا ﴿أَتَنْهانا أَنْ نَعْبُدَ ما يَعْبُدُ آباؤُنا وَإِنَّنا لَفِي شَكٍّ مِمّا تَدْعُونا إِلَيْهِ مُرِيبٍ - * قالَ يا قَوْمِ أَرَأَيْتُمْ إِنْ كُنْتُ عَلى بَيِّنَةٍ مِنْ رَبِّي وَآتانِي مِنْهُ رَحْمَةً فَمَنْ يَنْصُرُنِي مِنَ اللهِ إِنْ عَصَيْتُهُ فَما تَزِيدُونَنِي غَيْرَ تَخْسِيرٍ﴾ وهذا تلطف منه لهم في العبارة ولين الجانب وحسن تأت في الدعوة لهم الى الخير أي فما ظنكم إن كان الأمر كما أقول لكم وأدعوكم اليه ماذا عذركم عند الله وماذا يخلصكم بين يديه وأنتم تطلبون منى أن اترك دعاءكم الى طاعته وأنا لا يمكنني هذا لانه واجب على ولو تركته لما قدر أحد منكم ولا من غيركم أن يجيرني منه ولا ينصرني فأنا لا أزال أدعوكم الى الله وحده لا شريك له حتى يحكم الله بيني وبينكم
+    text:
+      fr: '{Ils dirent : Ô Ṣāliḥ, tu étais avant cela parmi nous un homme en qui on espérait}, c''est-à-dire : nous espérions que ta raison était complète [lire : avant] cette parole, c''est-à-dire ton appel à vouer l''adoration à un seul, à laisser les égaux que nous adorions et à nous écarter de la religion des pères et des aïeux. C''est pourquoi ils dirent : {Nous interdis-tu d''adorer ce qu''adoraient nos pères ? Nous sommes, sur ce à quoi tu nous appelles, dans un doute troublant. Il dit : Ô mon peuple, voyez-vous ? Si je suis sur une preuve évidente de mon Seigneur et qu''Il m''a donné une miséricorde venant de Lui, qui me secourra contre Allah si je Lui désobéis ? Vous n''ajouteriez donc qu''à ma perte}.
+
+
+        C''était de sa part de la délicatesse dans l''expression, de la douceur et une belle manière de les appeler au bien. C''est-à-dire : que pensez-vous, si la chose est comme je vous la dis et comme je vous y appelle ? Quelle sera votre excuse auprès d''Allah ? Qu''est-ce qui vous sauvera devant Lui, alors que vous me demandez de cesser de vous appeler à Lui obéir ? Cela ne m''est pas possible, car c''est une obligation pour moi. Si je le laissais, personne d''entre vous ni d''autres que vous ne pourrait me protéger de Lui ni me secourir. Je ne cesserai donc pas de vous appeler à Allah seul, sans associé, jusqu''à ce qu''Allah juge entre moi et vous.'
+      en: '{They said: O Salih, before this you were among us one in whom we had hope}, that is: we had hoped that your mind was sound [read: before] these words, that is, your call to us to devote worship to One, to leave the equals that we used to worship and to turn from the religion of fathers and forefathers. That is why they said: {Do you forbid us to worship what our fathers worshipped? We are in troubling doubt about what you call us to. He said: O my people, do you see? If I am on a clear proof from my Lord and He has given me a mercy from Himself, who will help me against Allah if I disobey Him? You would only add to my loss}.
+
+
+        This was gentleness on his part in expression, mildness and a fine manner of calling them to good. That is: what do you think, if the matter is as I tell you and as I call you to it? What will your excuse be before Allah? What will save you in front of Him, when you ask me to stop calling you to obey Him? This is not possible for me, for it is an obligation upon me. If I left it, no one among you or among others could protect me from Him or help me. So I shall not cease to call you to Allah alone, without partner, until Allah judges between me and you.'
+      id: '{Mereka berkata: Wahai Shalih, sungguh sebelum ini engkau di tengah kami adalah orang yang diharapkan}, yaitu: dahulu kami berharap akalmu sempurna [baca: sebelum] perkataan ini, yaitu seruanmu kepada kami untuk mengesakan ibadah, meninggalkan tandingan-tandingan yang dahulu kami sembah, dan berpaling dari agama bapak dan nenek moyang. Karena itu mereka berkata: {Apakah engkau melarang kami menyembah apa yang disembah bapak-bapak kami? Sesungguhnya kami dalam keraguan yang menggelisahkan terhadap apa yang engkau serukan kepada kami. Ia berkata: Wahai kaumku, bagaimana pendapat kalian jika aku berada di atas bukti yang nyata dari Tuhanku dan Dia memberiku rahmat dari-Nya, siapakah yang akan menolongku dari Allah jika aku mendurhakai-Nya? Maka kalian hanya akan menambah kerugian bagiku}.
+
+
+        Ini adalah kelembutannya kepada mereka dalam ungkapan, sikap yang lunak, dan cara yang baik dalam menyeru mereka kepada kebaikan. Yaitu: bagaimana dugaan kalian jika perkaranya seperti yang kukatakan kepada kalian dan kuserukan kepada kalian? Apa alasan kalian di sisi Allah? Apa yang akan menyelamatkan kalian di hadapan-Nya, sedangkan kalian memintaku berhenti menyeru kalian untuk menaati-Nya? Ini tidak mungkin bagiku, karena itu wajib atasku. Seandainya aku meninggalkannya, tidak seorang pun dari kalian ataupun selain kalian yang mampu melindungiku dari-Nya atau menolongku. Maka aku tidak akan berhenti menyeru kalian kepada Allah semata, tiada sekutu bagi-Nya, hingga Allah memutuskan antara aku dan kalian.'
+  - kind: discussion
+    folded: true
+    page: 133
+    quran_refs:
+    - 26:153
+    - 26:154
+    text_ar: وقالوا له أيضا ﴿إِنَّما أَنْتَ مِنَ الْمُسَحَّرِينَ﴾ أي من المسحورين يعنون مسحورا لا تدري ما تقول في دعائك إيانا الى إفراد العبادة لله وحده وخلع ما سواه من الأنداد وهذا القول عليه الجمهور إن المراد بالمسحرين المسحورين * وقيل من المسحرين أي ممن له سحر. وهي الرئة كأنهم يقولون انما أنت بشر له سحر والأول أظهر لقولهم بعد هذا ﴿ما أَنْتَ إِلاّ بَشَرٌ مِثْلُنا﴾ *
+    text:
+      fr: 'Ils lui dirent aussi : {Tu n''es que du nombre des ensorcelés} [al-musaḥḥarīn], c''est-à-dire des gens frappés par la magie. Ils veulent dire : ensorcelé, tu ne sais pas ce que tu dis quand tu nous appelles à vouer l''adoration à Allah seul et à rejeter les égaux autres que Lui. C''est l''avis de la majorité : « al-musaḥḥarīn » désigne les ensorcelés. On a dit : « des musaḥḥarīn », c''est-à-dire de ceux qui ont un « saḥr », et c''est le poumon, comme s''ils disaient : tu n''es qu''un être humain qui a un poumon. Le premier avis est plus apparent, à cause de leur parole après cela : {Tu n''es qu''un être humain comme nous}.'
+      en: 'They also said to him: {You are only one of the bewitched} [al-musahharin], that is, of those struck by magic. They mean: bewitched, you do not know what you are saying when you call us to devote worship to Allah alone and to cast off the equals other than Him. This is the view of the majority: "al-musahharin" means the bewitched. It was said: "of the musahharin", that is, of those who have a "sahr", which is the lung, as if they were saying: you are only a human being who has a lung. The first view is more apparent, because of their saying after this: {You are only a human being like us}.'
+      id: 'Mereka juga berkata kepadanya: {Engkau hanyalah termasuk orang-orang yang terkena sihir} [al-musahharin], yaitu orang-orang yang disihir. Maksud mereka: engkau disihir, tidak tahu apa yang engkau katakan ketika menyeru kami untuk mengesakan ibadah kepada Allah semata dan menanggalkan tandingan-tandingan selain-Nya. Inilah pendapat jumhur: "al-musahharin" maksudnya orang-orang yang disihir. Dikatakan: "termasuk al-musahharin", yaitu yang memiliki "sahr", yakni paru-paru, seakan-akan mereka berkata: engkau hanyalah manusia yang memiliki paru-paru. Yang pertama lebih jelas, karena perkataan mereka setelah ini: {Engkau hanyalah manusia seperti kami}.'
+  quiz:
+  - block: 0
+    question:
+      ar: كيف تُقابَل نعمة الله؟
+      fr: Comment répondre au bienfait d'Allah ?
+      en: How should Allah's favour be met?
+      id: Bagaimana seharusnya membalas nikmat Allah?
+    options:
+      ar:
+      - بالشكر والعمل الصالح وعبادته وحده
+      - بالفخر
+      - بجمع المال
+      - بالنسيان
+      fr:
+      - Par la reconnaissance, les bonnes œuvres et l'adoration de Lui seul
+      - Par la vantardise
+      - En amassant des richesses
+      - Par l'oubli
+      en:
+      - With gratitude, good deeds and the worship of Him alone
+      - With boasting
+      - By gathering wealth
+      - With forgetfulness
+      id:
+      - Dengan syukur, amal saleh, dan ibadah kepada-Nya semata
+      - Dengan berbangga
+      - Dengan mengumpulkan harta
+      - Dengan melupakannya
+  - block: 1
+    question:
+      ar: إلى ماذا دعاهم صالح بعد عبادة الله؟
+      fr: Que leur demanda Ṣāliḥ, après avoir adoré Allah seul ?
+      en: What did Salih ask of them, besides worshipping Allah alone?
+      id: Apa yang diminta Shalih kepada mereka selain menyembah Allah semata?
+    options:
+      ar:
+      - أن يستغفروه ويتوبوا إليه
+      - أن يتركوا بيوتهم
+      - أن يعطوه مالا
+      - أن يهدموا الجبال
+      fr:
+      - De demander pardon à Allah et de revenir à Lui
+      - De quitter leurs maisons
+      - De lui donner de l'argent
+      - De démolir les montagnes
+      en:
+      - To ask Allah's forgiveness and turn to Him
+      - To leave their houses
+      - To give him money
+      - To demolish the mountains
+      id:
+      - Memohon ampunan Allah dan bertobat kepada-Nya
+      - Meninggalkan rumah mereka
+      - Memberinya uang
+      - Menghancurkan gunung
+  - block: 2
+    question:
+      ar: لماذا لم يكن صالح يستطيع ترك دعوتهم؟
+      fr: Pourquoi Ṣāliḥ ne pouvait-il pas cesser de les appeler ?
+      en: Why could Salih not stop calling them?
+      id: Mengapa Shalih tidak dapat berhenti menyeru mereka?
+    options:
+      ar:
+      - لأن ذلك واجب عليه
+      - لأنه كان يحب الكلام
+      - لأنهم طلبوا منه الاستمرار
+      - لأنه كان ينتظر أجرا منهم
+      fr:
+      - Parce que c'était une obligation pour lui
+      - Parce qu'il aimait parler
+      - Parce qu'ils lui demandaient de continuer
+      - Parce qu'il attendait d'eux un salaire
+      en:
+      - Because it was an obligation upon him
+      - Because he liked to talk
+      - Because they asked him to go on
+      - Because he expected a wage from them
+      id:
+      - Karena itu wajib atasnya
+      - Karena ia suka berbicara
+      - Karena mereka memintanya terus
+      - Karena ia mengharapkan upah dari mereka
+- id: salih.04
+  title:
+    ar: ناقة الله
+    fr: La chamelle sortie du rocher
+    en: The she-camel from the rock
+    id: Unta betina dari batu besar
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 133
+    quran_refs:
+    - 26:154
+    - 26:155-156
+    - 7:73
+    - '17:59'
+    text_ar: وقولهم ﴿فَأْتِ بِآيَةٍ إِنْ كُنْتَ مِنَ الصّادِقِينَ﴾ سألوا منه أن يأتيهم بخارق يدل على صدق ما جاءهم ﴿قالَ هذِهِ ناقَةٌ لَها شِرْبٌ وَلَكُمْ شِرْبُ يَوْمٍ مَعْلُومٍ * وَلا تَمَسُّوها بِسُوءٍ فَيَأْخُذَكُمْ عَذابُ يَوْمٍ عَظِيمٍ﴾ وقال ﴿قَدْ جاءَتْكُمْ بَيِّنَةٌ مِنْ رَبِّكُمْ هذِهِ ناقَةُ اللهِ لَكُمْ آيَةً فَذَرُوها تَأْكُلْ فِي أَرْضِ اللهِ وَلا تَمَسُّوها بِسُوءٍ فَيَأْخُذَكُمْ عَذابٌ أَلِيمٌ﴾ وقال تعالى ﴿وَآتَيْنا ثَمُودَ النّاقَةَ مُبْصِرَةً فَظَلَمُوا بِها﴾ *
+    text:
+      fr: 'Leur parole : {Apporte donc un signe, si tu es du nombre des véridiques} : ils lui demandèrent d''apporter un prodige qui prouve la véracité de ce qu''il leur avait apporté. {Il dit : Voici une chamelle : à elle un tour pour boire, et à vous un tour pour boire, un jour connu. Ne lui faites aucun mal, sinon le châtiment d''un jour immense vous saisirait}. Et Il a dit : {Une preuve évidente vous est venue de votre Seigneur. Voici la chamelle d''Allah, un signe pour vous. Laissez-la manger sur la terre d''Allah et ne lui faites aucun mal, sinon un châtiment douloureux vous saisirait}. Et le Très-Haut a dit : {Nous avons donné aux Thamūd la chamelle, signe visible, et ils furent injustes envers elle}.'
+      en: 'Their saying: {So bring a sign, if you are among the truthful}: they asked him to bring them a wonder that would prove the truth of what he had brought them. {He said: This is a she-camel: she has a turn to drink, and you have a turn to drink, on an appointed day. Do her no harm, or the punishment of a tremendous day will seize you}. And He said: {A clear proof has come to you from your Lord. This is the she-camel of Allah, a sign for you. Leave her to eat on Allah''s earth and do her no harm, or a painful punishment will seize you}. And the Exalted said: {We gave Thamud the she-camel as a visible sign, and they wronged her}.'
+      id: 'Perkataan mereka: {Maka datangkanlah suatu tanda jika engkau termasuk orang-orang yang benar}: mereka memintanya mendatangkan kepada mereka sesuatu yang luar biasa yang menunjukkan kebenaran apa yang ia bawa kepada mereka. {Ia berkata: Ini seekor unta betina; baginya giliran minum dan bagi kalian giliran minum pada hari yang ditentukan. Janganlah kalian menyentuhnya dengan keburukan, nanti azab hari yang besar menimpa kalian}. Dan Dia berfirman: {Sungguh telah datang kepada kalian bukti yang nyata dari Tuhan kalian. Inilah unta betina Allah, sebagai tanda bagi kalian. Biarkanlah ia makan di bumi Allah dan janganlah kalian menyentuhnya dengan keburukan, nanti azab yang pedih menimpa kalian}. Dan Allah Ta''ala berfirman: {Kami telah memberikan kepada Tsamud unta betina sebagai tanda yang nyata, lalu mereka menzaliminya}.'
+  - kind: text
+    folded: false
+    page: 134
+    quran_refs:
+    - 7:103
+    text_ar: وقد ذكر المفسرون ان ثمود اجتمعوا يوما في ناديهم فجاءهم رسول الله صالح فدعاهم الى الله وذكرهم وحذرهم ووعظهم وأمرهم فقالوا له ان أنت أخرجت لنا من هذه الصخرة وأشاروا الى صخرة هناك ناقة من صفتها كيت وكيت وذكروا أوصافا سموها ونعتوها وتعنتوا فيها وأن تكون عشراء طويلة من صفتها كذا وكذا فقال لهم النبي صالح عليه السلام أرأيتم ان أجبتكم الى ما سألتم على الوجه الّذي طلبتم أتؤمنون بما جئتكم به وتصدقوني فيما أرسلت به. قالوا نعم فاخذ عهودهم ومواثيقهم على ذلك ثم قام الى مصلاه فصلى لله عز وجل ما قدر له ثم دعا ربه عز وجل أن يجيبهم الى ما طلبوا فأمر الله عز وجل تلك الصخرة أن تنفطر عن ناقة عظيمة عشراء على الوجه المطلوب الّذي طلبوا أو على الصفة التي نعتوا فلما عاينوها كذلك رأوا أمرا عظيما ومنظرا هائلا وقدرة باهرة ودليلا قاطعا وبرهانا ساطعا فآمن كثير منهم واستمر أكثرهم على كفرهم وضلالهم وعنادهم ولهذا قال ﴿فَظَلَمُوا بِها﴾ أي جحدوا بها ولم يتبعوا الحق بسببها أي أكثرهم.
+    text:
+      fr: 'Les commentateurs ont mentionné que les Thamūd se réunirent un jour dans leur assemblée. Le messager d''Allah, Ṣāliḥ, vint à eux, les appela à Allah, leur fit des rappels, les mit en garde, les exhorta et leur donna des ordres. Ils lui dirent : « Fais-nous sortir de ce rocher, et ils montrèrent un rocher qui était là, une chamelle qui soit comme ceci et comme cela. » Ils mentionnèrent des traits qu''ils nommèrent et décrivirent, en se montrant pointilleux, et qu''elle soit pleine de dix mois, haute, avec tel et tel trait. Le prophète Ṣāliḥ, sur lui la paix, leur dit : « Voyez-vous, si je vous donne ce que vous demandez, de la façon dont vous l''avez demandé, croirez-vous en ce que je vous ai apporté, et me croirez-vous dans ce avec quoi j''ai été envoyé ? » Ils dirent : « Oui. » Il prit d''eux là-dessus engagements et pactes.
+
+
+        Puis il se rendit à son lieu de prière et pria Allah, puissant et majestueux, autant qu''il lui fut décrété. Puis il invoqua son Seigneur, puissant et majestueux, de leur accorder ce qu''ils avaient demandé. Allah, puissant et majestueux, ordonna alors à ce rocher de se fendre pour laisser sortir une chamelle immense, pleine de dix mois, de la façon demandée, avec les traits qu''ils avaient décrits. Quand ils la virent ainsi, ils virent une chose immense, un spectacle impressionnant, une puissance éclatante, une preuve décisive, un argument lumineux. Beaucoup d''entre eux crurent, et la plupart persistèrent dans leur mécréance, leur égarement et leur obstination. C''est pourquoi Il a dit : {et ils furent injustes envers elle}, c''est-à-dire qu''ils la renièrent et ne suivirent pas la vérité grâce à elle, c''est-à-dire la plupart d''entre eux.'
+      en: 'The commentators mentioned that Thamud gathered one day in their assembly. The messenger of Allah, Salih, came to them, called them to Allah, reminded them, warned them, admonished them and gave them commands. They said to him: "If you bring out for us from this rock", and they pointed to a rock there, "a she-camel that is like this and like that". They mentioned features that they named and described, being exacting about them, and that she should be ten months with young, tall, with such and such features. The prophet Salih, upon him be peace, said to them: "Do you see, if I grant you what you ask, in the way you asked for it, will you believe in what I have brought you, and will you trust me in what I was sent with?" They said: "Yes." He took their pledges and covenants on that.
+
+
+        Then he went to his place of prayer and prayed to Allah, mighty and majestic, as much as was decreed for him. Then he called upon his Lord, mighty and majestic, to grant them what they had asked. Allah, mighty and majestic, commanded that rock to split open and bring forth an immense she-camel, ten months with young, in the way they had asked, with the features they had described. When they saw her so, they saw an immense matter, an awesome sight, a dazzling power, a decisive proof and a shining argument. Many of them believed, and most of them persisted in their disbelief, error and obstinacy. That is why He said: {and they wronged her}, that is, they denied her and did not follow the truth because of her, that is, most of them.'
+      id: 'Para ahli tafsir menyebutkan bahwa kaum Tsamud berkumpul pada suatu hari di balai pertemuan mereka. Lalu datanglah kepada mereka rasul Allah, Shalih. Ia menyeru mereka kepada Allah, mengingatkan mereka, memperingatkan mereka, menasihati mereka, dan memerintah mereka. Mereka berkata kepadanya: "Jika engkau mengeluarkan untuk kami dari batu besar ini", dan mereka menunjuk sebuah batu besar di sana, "seekor unta betina yang sifatnya begini dan begitu". Mereka menyebutkan sifat-sifat yang mereka namai dan gambarkan, dan mereka mempersulit di dalamnya, serta hendaknya ia bunting sepuluh bulan, tinggi, dengan sifat begini dan begitu. Nabi Shalih ''alaihissalam berkata kepada mereka: "Bagaimana pendapat kalian, jika aku memenuhi apa yang kalian minta dengan cara yang kalian minta, apakah kalian akan beriman kepada apa yang kubawa kepada kalian dan membenarkanku dalam apa yang aku diutus dengannya?" Mereka berkata: "Ya." Maka ia mengambil janji dan perjanjian mereka atas hal itu.
+
+
+        Kemudian ia pergi ke tempat salatnya dan salat kepada Allah ''azza wa jalla sebanyak yang ditakdirkan baginya. Lalu ia berdoa kepada Tuhannya ''azza wa jalla agar mengabulkan apa yang mereka minta. Maka Allah ''azza wa jalla memerintahkan batu besar itu terbelah mengeluarkan seekor unta betina yang besar, bunting sepuluh bulan, dengan cara yang mereka minta dan sifat yang mereka gambarkan. Ketika mereka melihatnya demikian, mereka melihat perkara yang agung, pemandangan yang dahsyat, kekuasaan yang memukau, dalil yang pasti, dan bukti yang terang. Banyak dari mereka beriman, dan kebanyakan mereka tetap dalam kekafiran, kesesatan, dan pembangkangan mereka. Karena itu Dia berfirman: {lalu mereka menzaliminya}, yaitu mereka mengingkarinya dan tidak mengikuti kebenaran karenanya, yaitu kebanyakan mereka.'
+  - kind: variant
+    folded: true
+    page: 134
+    quran_refs: []
+    text_ar: وكان رئيس الذين آمنوا جندع بن عمرو بن محلاه بن لبيد بن جواس. وكان من رؤسائهم وهم بقية الأشراف بالإسلام قصدهم ذؤاب بن عمر بن لبيد والخباب صاحبا أوثانهم ورباب بن صمعر بن جلمس ودعا جندع بن عمه شهاب بن خليفة وكان من اشرافهم فهم بالإسلام فنهاه أولئك فمال اليهم فقال في ذلك رجل من المسلمين يقال له مهرش بن غنمة بن الذميل رحمه الله وكانت عصبة من آل عمرو / الى دين النبي دعوا شهابا عزيز ثمود كلهم جميعا / فهم بأن يجيب ولو أجابا لأصبح صالح فينا عزيزا / وما عدلوا بصاحبهم ذؤابا ولكن الغواة من آل حجر / تولوا بعد رشدهم ذآبا (كذا بالأصل وفي العرائس ذبابا وفي نسخة فولوا بدل تولوا)
+    text:
+      fr: 'Le chef de ceux qui crurent était Jundaʿ ibn ʿAmr ibn Muḥallāh ibn Labīd ibn Jawwās. Il était de leurs chefs. Le reste des nobles pensa à se soumettre à Allah, mais Dhuʾāb ibn ʿUmar ibn Labīd alla vers eux [lire : fa-ṣaddahum, les en détourna], avec al-Khabbāb, les deux gardiens de leurs idoles, et Rabāb ibn Ṣamʿar ibn Jalmas. Jundaʿ appela le fils de son oncle, Shihāb ibn Khalīfa, qui était de leurs nobles. Il pensa à se soumettre à Allah, mais ceux-là l''en empêchèrent, et il pencha vers eux. Un homme des musulmans appelé Mihrash ibn Ghanama ibn adh-Dhumayl, qu''Allah lui fasse miséricorde, dit à ce sujet :
+
+
+        Un groupe de la famille de ʿAmr / appela Shihāb à la religion du prophète,
+
+
+        lui, le puissant de tous les Thamūd ensemble. / Il pensa à répondre ; et s''il avait répondu,
+
+
+        Ṣāliḥ serait devenu puissant parmi nous, / et ils n''auraient pas échangé leur compagnon contre Dhuʾāb.
+
+
+        Mais les égarés de la famille de Ḥujr / se détournèrent, après avoir été bien guidés, en loups. (Ainsi dans l''original. Dans al-ʿArāʾis : « en mouches ». Et dans une copie : « fa-wallaw » au lieu de « tawallaw ».)'
+      en: 'The chief of those who believed was Junda'' ibn ''Amr ibn Muhallah ibn Labid ibn Jawwas. He was one of their chiefs. The rest of the nobles thought of submitting to Allah, but Dhu''ab ibn ''Umar ibn Labid went to them [read: fa-saddahum, turned them away from it], with al-Khabbab, the two keepers of their idols, and Rabab ibn Sam''ar ibn Jalmas. Junda'' called his cousin, Shihab ibn Khalifa, who was one of their nobles. He thought of submitting to Allah, but those men forbade him, and he inclined to them. A man of the Muslims called Mihrash ibn Ghanama ibn adh-Dhumayl, may Allah have mercy on him, said about that:
+
+
+        A group of the family of ''Amr / called Shihab to the religion of the prophet,
+
+
+        the mighty one of all Thamud together. / He thought of answering; and had he answered,
+
+
+        Salih would have become mighty among us, / and they would not have exchanged their companion for Dhu''ab.
+
+
+        But the misguided ones of the family of Hujr / turned away, after having been rightly guided, as wolves. (So in the original. In al-''Ara''is: "as flies". And in one copy: "fa-wallaw" instead of "tawallaw".)'
+      id: 'Pemimpin orang-orang yang beriman adalah Junda'' bin ''Amr bin Muhallah bin Labid bin Jawwas. Ia termasuk pemimpin mereka. Para bangsawan yang lain hendak berserah diri kepada Allah, tetapi Dzu''ab bin ''Umar bin Labid mendatangi mereka [baca: fa-shaddahum, menghalangi mereka], bersama al-Khabbab, kedua penjaga berhala mereka, dan Rabab bin Sham''ar bin Jalmas. Junda'' mengajak anak pamannya, Syihab bin Khalifah, yang termasuk bangsawan mereka. Ia hendak berserah diri kepada Allah, tetapi mereka itu melarangnya, lalu ia condong kepada mereka. Tentang hal itu seorang laki-laki dari kaum muslimin yang disebut Mihrasy bin Ghanamah bin adz-Dzumail, semoga Allah merahmatinya, berkata:
+
+
+        Sekelompok orang dari keluarga ''Amr / menyeru Syihab kepada agama sang nabi,
+
+
+        dialah yang perkasa dari seluruh Tsamud. / Ia hendak menjawab; dan sekiranya ia menjawab,
+
+
+        niscaya Shalih menjadi perkasa di tengah kami, / dan mereka tidak menukar kawan mereka dengan Dzu''ab.
+
+
+        Akan tetapi orang-orang sesat dari keluarga Hujr / berpaling setelah mendapat petunjuk, bagai serigala. (Demikian dalam naskah asli. Dalam al-''Ara''is: "bagai lalat". Dan dalam satu naskah: "fa-wallau" sebagai ganti "tawallau".)'
+  - kind: text
+    folded: false
+    page: 134
+    quran_refs:
+    - 7:73
+    - 11:64
+    - 26:155
+    - '54:27'
+    - '54:27'
+    - '54:28'
+    text_ar: ولهذا قال لهم صالح عليه السلام ﴿هذِهِ ناقَةُ اللهِ لَكُمْ آيَةً﴾ أضافها لله سبحانه وتعالى اضافة تشريف وتعظيم كقوله بيت الله وعبد الله لكم آية أي دليلا على صدق ما جئتكم به ﴿فَذَرُوها تَأْكُلْ فِي أَرْضِ اللهِ وَلا تَمَسُّوها بِسُوءٍ فَيَأْخُذَكُمْ عَذابٌ قَرِيبٌ﴾ فاتفق الحال على أن تبقى هذه الناقة بين أظهرهم ترعى حيث شاءت من أرضهم وترد الماء يوما بعد يوم وكانت إذا وردت الماء تشرب ماء البئر يومها ذلك فكانوا يرفعون حاجتهم من الماء في يومهم لغدهم ويقال إنهم كانوا يشربون من لبنها كفايتهم ولهذا «قال ﴿لَها شِرْبٌ وَلَكُمْ شِرْبُ يَوْمٍ مَعْلُومٍ﴾» ولهذا قال تعالى ﴿إِنّا مُرْسِلُوا النّاقَةِ فِتْنَةً لَهُمْ﴾ أي اختبارا لهم أيؤمنون بها أم يكفرون والله أعلم بما يفعلون ﴿فَارْتَقِبْهُمْ﴾ أي انتظر ما يكون من أمرهم ﴿وَاِصْطَبِرْ﴾ على أذاهم فسيأتيك الخبر على جلية ﴿وَنَبِّئْهُمْ أَنَّ الْماءَ قِسْمَةٌ بَيْنَهُمْ كُلُّ شِرْبٍ مُحْتَضَرٌ﴾
+    text:
+      fr: 'C''est pourquoi Ṣāliḥ, sur lui la paix, leur dit : {Voici la chamelle d''Allah, un signe pour vous}. Il l''a rattachée à Allah, gloire et pureté à Lui, le Très-Haut, pour l''honorer et la magnifier, comme on dit : la maison d''Allah, le serviteur d''Allah. {Un signe pour vous}, c''est-à-dire une preuve de la véracité de ce que je vous ai apporté. {Laissez-la manger sur la terre d''Allah et ne lui faites aucun mal, sinon un châtiment proche vous saisirait}.
+
+
+        Il fut donc convenu que cette chamelle resterait parmi eux, paissant où elle voulait sur leur terre, et viendrait à l''eau un jour sur deux. Quand elle venait à l''eau, elle buvait l''eau du puits ce jour-là, et ils puisaient, leur propre jour, ce dont ils avaient besoin pour le lendemain. On dit qu''ils buvaient de son lait à leur suffisance. C''est pourquoi il a dit : {à elle un tour pour boire, et à vous un tour pour boire, un jour connu}. C''est pourquoi le Très-Haut a dit : {Nous enverrons la chamelle comme épreuve pour eux}, c''est-à-dire pour les éprouver : croiront-ils en elle ou mécroiront-ils ? Et Allah sait mieux ce qu''ils feront. {Surveille-les donc}, c''est-à-dire attends ce qu''il en sera d''eux, {et sois patient} face au mal qu''ils te font, car la nouvelle te viendra clairement. {Informe-les que l''eau est à partager entre eux, chacun buvant à son tour}.'
+      en: 'That is why Salih, upon him be peace, said to them: {This is the she-camel of Allah, a sign for you}. He ascribed her to Allah, glorified and exalted is He, to honour and magnify her, as one says: the House of Allah, the servant of Allah. {A sign for you}, that is, a proof of the truth of what I have brought you. {Leave her to eat on Allah''s earth and do her no harm, or a near punishment will seize you}.
+
+
+        So it was agreed that this she-camel would remain among them, grazing where she wished on their land, and would come to the water every other day. When she came to the water she would drink the water of the well that day, and on their own day they would draw what they needed of the water for the next day. It is said that they used to drink their fill of her milk. That is why he said: {she has a turn to drink, and you have a turn to drink, on an appointed day}. That is why the Exalted said: {We shall send the she-camel as a test for them}, that is, to test them: will they believe in her or disbelieve? And Allah knows best what they will do. {So watch them}, that is, wait for what will become of them, {and be patient} with their harm, for the news will come to you plainly. {And inform them that the water is to be shared between them, each drinking in turn}.'
+      id: 'Karena itu Shalih ''alaihissalam berkata kepada mereka: {Inilah unta betina Allah, sebagai tanda bagi kalian}. Ia menisbatkannya kepada Allah Subhanahu wa Ta''ala sebagai penisbatan pemuliaan dan pengagungan, seperti ucapan: rumah Allah dan hamba Allah. {Sebagai tanda bagi kalian}, yaitu dalil atas kebenaran apa yang kubawa kepada kalian. {Biarkanlah ia makan di bumi Allah dan janganlah kalian menyentuhnya dengan keburukan, nanti azab yang dekat menimpa kalian}.
+
+
+        Maka disepakatilah bahwa unta betina itu tetap berada di tengah mereka, merumput di mana saja ia mau di tanah mereka, dan mendatangi air selang sehari. Apabila mendatangi air, ia meminum air sumur pada harinya itu, dan mereka mengambil kebutuhan air mereka pada hari mereka untuk esok harinya. Dikatakan bahwa mereka meminum susunya secukupnya. Karena itu ia berkata: {baginya giliran minum dan bagi kalian giliran minum pada hari yang ditentukan}. Karena itu Allah Ta''ala berfirman: {Sesungguhnya Kami akan mengirimkan unta betina sebagai ujian bagi mereka}, yaitu untuk menguji mereka: apakah mereka beriman kepadanya atau kafir? Dan Allah lebih mengetahui apa yang akan mereka lakukan. {Maka tunggulah mereka}, yaitu nantikanlah apa yang akan terjadi pada mereka, {dan bersabarlah} atas gangguan mereka, karena berita itu akan datang kepadamu dengan jelas. {Dan beritahukanlah kepada mereka bahwa air itu dibagi di antara mereka, setiap giliran minum dihadiri}.'
+  quiz:
+  - block: 1
+    question:
+      ar: من أين خرجت الناقة؟
+      fr: D'où sortit la chamelle ?
+      en: Where did the she-camel come out from?
+      id: Dari mana unta betina itu keluar?
+    options:
+      ar:
+      - من صخرة
+      - من البحر
+      - من مغارة في الرمل
+      - من قافلة
+      fr:
+      - D'un rocher
+      - De la mer
+      - D'un trou dans le sable
+      - D'une caravane
+      en:
+      - From a rock
+      - From the sea
+      - From a hole in the sand
+      - From a caravan
+      id:
+      - Dari batu besar
+      - Dari laut
+      - Dari lubang di pasir
+      - Dari sebuah kafilah
+  - block: 1
+    question:
+      ar: ماذا فعل صالح قبل أن يدعو ربه؟
+      fr: Que fit Ṣāliḥ avant d'invoquer son Seigneur ?
+      en: What did Salih do before calling upon his Lord?
+      id: Apa yang dilakukan Shalih sebelum berdoa kepada Tuhannya?
+    options:
+      ar:
+      - قام إلى مصلاه فصلى
+      - سافر
+      - نام
+      - بنى بيتا
+      fr:
+      - Il alla à son lieu de prière et pria
+      - Il partit en voyage
+      - Il dormit
+      - Il bâtit une maison
+      en:
+      - He went to his place of prayer and prayed
+      - He set out on a journey
+      - He slept
+      - He built a house
+      id:
+      - Ia pergi ke tempat salatnya dan salat
+      - Ia bepergian
+      - Ia tidur
+      - Ia membangun rumah
+  - block: 3
+    question:
+      ar: كيف قُسم الماء؟
+      fr: Comment l'eau était-elle partagée ?
+      en: How was the water shared?
+      id: Bagaimana air itu dibagi?
+    options:
+      ar:
+      - يوم للناقة ويوم لهم
+      - الماء كله للناقة
+      - الماء كله لهم
+      - في الصيف فقط
+      fr:
+      - Un jour pour la chamelle, un jour pour eux
+      - Toute l'eau pour la chamelle
+      - Toute l'eau pour eux
+      - Seulement en été
+      en:
+      - A day for the she-camel, a day for them
+      - All the water for the she-camel
+      - All the water for them
+      - Only in summer
+      id:
+      - Sehari untuk unta betina, sehari untuk mereka
+      - Semua air untuk unta betina
+      - Semua air untuk mereka
+      - Hanya pada musim panas
+- id: salih.05
+  title:
+    ar: عقر الناقة
+    fr: Le meurtre de la chamelle
+    en: The slaying of the she-camel
+    id: Penyembelihan unta betina
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 134
+    quran_refs:
+    - 7:77
+    text_ar: فلما طال عليهم الحال هذا اجتمع ملؤهم واتفق رأيهم على أن يعقروا هذه الناقة ليستريحوا منها ويتوفر عليهم ماؤهم وزين لهم الشيطان أعمالهم قال الله تعالى ﴿فَعَقَرُوا النّاقَةَ وَعَتَوْا عَنْ أَمْرِ رَبِّهِمْ وَقالُوا يا صالِحُ اِئْتِنا بِما تَعِدُنا إِنْ كُنْتَ مِنَ الْمُرْسَلِينَ﴾. وكان الّذي تولى قتلها منهم رئيسهم قدار بن سالف بن جندع
+    text:
+      fr: 'Quand cette situation dura trop pour eux, leurs notables se réunirent et s''accordèrent pour abattre cette chamelle, afin d''en être débarrassés et de garder toute leur eau. Le diable leur embellit leurs actes. Allah le Très-Haut a dit : {Ils abattirent la chamelle, se rebellèrent contre l''ordre de leur Seigneur et dirent : Ô Ṣāliḥ, apporte-nous ce dont tu nous menaces, si tu es du nombre des envoyés}. Celui d''entre eux qui se chargea de la tuer fut leur chef Qudār ibn Sālif ibn Jundaʿ.'
+      en: 'When this situation had gone on too long for them, their notables gathered and agreed to slay this she-camel, to be rid of her and to keep all their water for themselves. The devil made their deeds seem fair to them. Allah the Exalted said: {So they slew the she-camel, rebelled against the command of their Lord and said: O Salih, bring upon us what you threaten us with, if you are among those sent}. The one of them who took it upon himself to kill her was their chief Qudar ibn Salif ibn Junda''.'
+      id: 'Ketika keadaan ini berlangsung lama bagi mereka, para pemuka mereka berkumpul dan sepakat untuk menyembelih unta betina itu agar terbebas darinya dan air mereka menjadi cukup bagi mereka. Setan menghiasi perbuatan mereka bagi mereka. Allah Ta''ala berfirman: {Lalu mereka menyembelih unta betina itu, durhaka terhadap perintah Tuhan mereka, dan berkata: Wahai Shalih, datangkanlah kepada kami apa yang engkau ancamkan kepada kami jika engkau termasuk para rasul}. Yang bertugas membunuhnya di antara mereka adalah pemimpin mereka, Qudar bin Salif bin Junda''.'
+  - kind: variant
+    folded: true
+    page: 135
+    quran_refs: []
+    text_ar: وكان أحمر أزرق أصهب وكان يقال انه ولد زانية ولد على فراش سالف وهو ابن رجل يقال له صيبان.
+    text:
+      fr: Il était au teint rouge, aux yeux bleus et aux cheveux roux. On disait qu'il était un enfant adultérin, né sur la couche de Sālif, alors qu'il était le fils d'un homme appelé Ṣībān.
+      en: He was red-skinned, blue-eyed and red-haired. It was said that he was a child of adultery, born on the bed of Salif, while he was the son of a man called Siban.
+      id: Ia berkulit merah, bermata biru, dan berambut pirang kemerahan. Dikatakan bahwa ia anak zina yang lahir di atas ranjang Salif, padahal ia anak seorang laki-laki yang disebut Shiban.
+  - kind: text
+    folded: false
+    page: 135
+    quran_refs: []
+    text_ar: وكان فعله ذلك باتفاق جميعهم فلهذا نسب الفعل الى جميعهم كلهم *
+    text:
+      fr: Il le fit avec leur accord à tous. C'est pourquoi l'acte leur a été attribué à tous.
+      en: He did that with the agreement of them all. That is why the act was attributed to them all.
+      id: Perbuatannya itu dengan kesepakatan mereka semua. Karena itu perbuatan itu dinisbatkan kepada mereka semuanya.
+  - kind: variant
+    folded: true
+    page: 135
+    quran_refs:
+    - '27:48'
+    text_ar: وذكر ابن جرير وغيره من علماء المفسرين أن امرأتين من ثمود اسم إحداهما صدوق ابنة المحيا ابن زهير بن المختار وكانت ذات حسب ومال وكانت تحت رجل من أسلم ففارقته فدعت ابن عم لها يقال له مصرع بن مهرج بن المحيا وعرضت عليه نفسها ان هو عقر الناقة واسم الأخرى عنيزة بنت غنيم بن مجلز وتكنى أم عثمان وكانت عجوزا كافرة لها بنات من زوجها ذؤاب بن عمرو أحد الرؤساء فعرضت بناتها الأربع على قدار بن سالف ان هو عقر الناقة فله أي بناتها شاء فانتدب هذان الشابان لعقرها وسعوا في قومهم بذلك فاستجاب لهم سبعة آخرون فصاروا تسعة وهم المذكورون في قوله تعالى ﴿وَكانَ فِي الْمَدِينَةِ تِسْعَةُ رَهْطٍ يُفْسِدُونَ فِي الْأَرْضِ وَلا يُصْلِحُونَ﴾ وسعوا في بقية القبيلة وحسنوا لهم عقرها فأجابوهم الى ذلك وطاوعوهم في ذلك فانطلقوا يرصدون الناقة فلما صدرت من وردها كمن لها مصرع فرماها بسهم فانتظم عظم ساقها وجاء النساء يزمرن القبيلة في قتلها وحسرن عن وجوههن ترغيبا لهم فابتدرهم قدار بن سالف فشد عليها بالسيف فكشف عن عرقوبها فخرت ساقطة الى الأرض ورغت رغاة واحدة عظيمة تحذر ولدها ثم طعن في لبتها فنحرها وانطلق سقبها وهو فصيلها فصعد جبلا منيعا ودعا ثلاثا * وروى عبد الرزاق عن معمر عمن سمع الحسن أنه قال يا رب أين أمى ثم دخل في صخرة فغاب فيها ويقال بل اتبعوه فعقروه أيضا
+    text:
+      fr: 'Ibn Jarīr et d''autres savants parmi les commentateurs ont mentionné qu''il y avait deux femmes des Thamūd. L''une s''appelait Ṣadūq, fille d''al-Maḥyā ibn Zuhayr ibn al-Mukhtār. Elle était noble et riche. Elle était mariée à un homme d''Aslam [lire : mimman aslama, de ceux qui s''étaient soumis à Allah], et elle se sépara de lui. Elle appela un cousin à elle, appelé Miṣraʿ ibn Mahraj ibn al-Maḥyā, et s''offrit à lui s''il abattait la chamelle. L''autre s''appelait ʿUnayza, fille de Ghunaym ibn Mijlaz, surnommée Umm ʿUthmān. C''était une vieille femme mécréante. Elle avait des filles de son mari Dhuʾāb ibn ʿAmr, un des chefs. Elle proposa ses quatre filles à Qudār ibn Sālif : s''il abattait la chamelle, il aurait celle de ses filles qu''il voudrait. Ces deux jeunes hommes se chargèrent alors de l''abattre et y travaillèrent leur peuple. Sept autres leur répondirent, et ils furent neuf. Ce sont eux qui sont mentionnés dans la parole du Très-Haut : {Il y avait dans la ville un groupe de neuf hommes qui semaient la corruption sur la terre et ne réformaient pas}. Ils travaillèrent le reste de la tribu et leur embellirent la mise à mort, et les gens répondirent à leur appel et leur obéirent en cela.
+
+
+        Ils allèrent donc guetter la chamelle. Quand elle revint de l''eau, Miṣraʿ, embusqué, lui tira une flèche qui lui transperça l''os de la patte. Les femmes vinrent exciter la tribu à la tuer, et se découvrirent le visage pour les y encourager. Qudār ibn Sālif les devança, fondit sur elle avec l''épée et mit à nu son jarret. Elle tomba à terre et poussa un seul blatèrement, énorme, pour avertir son petit. Puis il la frappa à la gorge et l''égorgea. Son chamelon s''enfuit, gravit une montagne inaccessible et cria trois fois. ʿAbd ar-Razzāq a rapporté d''après Maʿmar, d''après quelqu''un qui avait entendu al-Ḥasan, qu''il dit : « Ô mon Seigneur, où est ma mère ? » Puis il entra dans un rocher et y disparut. On dit au contraire qu''ils le poursuivirent et l''abattirent aussi.'
+      en: 'Ibn Jarir and other scholars among the commentators mentioned that there were two women of Thamud. One was called Saduq, daughter of al-Mahya ibn Zuhayr ibn al-Mukhtar. She was noble and wealthy. She was married to a man of Aslam [read: mimman aslama, of those who had submitted to Allah], and she separated from him. She called a cousin of hers named Misra'' ibn Mahraj ibn al-Mahya and offered herself to him if he slew the she-camel. The other was called ''Unayza, daughter of Ghunaym ibn Mijlaz, known as Umm ''Uthman. She was an old disbelieving woman. She had daughters by her husband Dhu''ab ibn ''Amr, one of the chiefs. She offered her four daughters to Qudar ibn Salif: if he slew the she-camel, he would have whichever of her daughters he wished. So these two young men took it upon themselves to slay her and worked upon their people for that. Seven others answered them, and they became nine. They are the ones mentioned in the saying of the Exalted: {There were in the city a band of nine men who spread corruption in the land and did not set things right}. They worked upon the rest of the tribe and made the slaying seem good to them, and the people answered their call and obeyed them in it.
+
+
+        So they went to lie in wait for the she-camel. When she came back from the water, Misra'', lying in ambush, shot her with an arrow that pierced the bone of her leg. The women came urging the tribe to kill her, and uncovered their faces to encourage them. Qudar ibn Salif was ahead of them, rushed at her with the sword and laid bare her hamstring. She fell to the ground and gave a single great bellow to warn her young one. Then he struck her at the base of the throat and slaughtered her. Her calf fled, climbed an inaccessible mountain and cried three times. ''Abd ar-Razzaq reported from Ma''mar, from someone who heard al-Hasan, that it said: "O my Lord, where is my mother?" Then it entered a rock and vanished in it. It is said, rather, that they pursued it and slew it too.'
+      id: 'Ibnu Jarir dan ulama tafsir lainnya menyebutkan bahwa ada dua perempuan dari Tsamud. Salah satunya bernama Shaduq putri al-Mahya bin Zuhair bin al-Mukhtar. Ia berketurunan mulia dan berharta. Ia istri seorang laki-laki dari Aslam [baca: mimman aslama, dari orang-orang yang berserah diri kepada Allah], lalu ia berpisah darinya. Ia memanggil anak pamannya yang disebut Mishra'' bin Mahraj bin al-Mahya dan menawarkan dirinya kepadanya jika ia menyembelih unta betina itu. Yang lain bernama ''Unaizah putri Ghunaim bin Mijlaz, berkunyah Ummu ''Utsman. Ia seorang perempuan tua yang kafir. Ia mempunyai anak-anak perempuan dari suaminya, Dzu''ab bin ''Amr, salah seorang pemimpin. Ia menawarkan keempat putrinya kepada Qudar bin Salif: jika ia menyembelih unta itu, ia boleh mendapatkan putrinya yang mana saja yang ia mau. Maka kedua pemuda itu bersedia menyembelihnya dan mengusahakannya di tengah kaum mereka. Tujuh orang lain menyambut mereka, sehingga mereka menjadi sembilan. Merekalah yang disebutkan dalam firman Allah Ta''ala: {Dan di kota itu ada sembilan orang yang berbuat kerusakan di bumi dan tidak berbuat perbaikan}. Mereka mengusahakannya pada kabilah yang lain dan memperindah penyembelihan itu bagi mereka, lalu orang-orang memenuhi ajakan itu dan menaati mereka dalam hal itu.
+
+
+        Mereka pun pergi mengintai unta betina itu. Ketika ia kembali dari tempat minumnya, Mishra'' yang bersembunyi memanahnya dengan anak panah yang menembus tulang kakinya. Para perempuan datang menghasut kabilah untuk membunuhnya dan membuka wajah mereka untuk mendorong mereka. Qudar bin Salif mendahului mereka, menyerangnya dengan pedang dan menyingkapkan urat keting di atas tumitnya. Ia jatuh ke tanah dan melenguh satu kali dengan keras untuk memperingatkan anaknya. Kemudian ia menikam pangkal lehernya lalu menyembelihnya. Anaknya lari, menaiki gunung yang sulit dijangkau, dan berseru tiga kali. ''Abdurrazzaq meriwayatkan dari Ma''mar, dari orang yang mendengar al-Hasan, bahwa ia berkata: "Wahai Tuhanku, di mana ibuku?" Kemudian ia masuk ke dalam batu besar dan menghilang di dalamnya. Dikatakan pula: bahkan mereka mengejarnya dan menyembelihnya juga.'
+  - kind: text
+    folded: false
+    page: 135
+    quran_refs:
+    - 54:29-30
+    - 91:12-13
+    - 91:14-15
+    text_ar: قال الله تعالى ﴿فَنادَوْا صاحِبَهُمْ فَتَعاطى فَعَقَرَ * فَكَيْفَ كانَ عَذابِي وَنُذُرِ﴾. وقال تعالى ﴿إِذِ اِنْبَعَثَ أَشْقاها * فَقالَ لَهُمْ رَسُولُ اللهِ ناقَةَ اللهِ وَسُقْياها﴾ أي احذروها ﴿فَكَذَّبُوهُ فَعَقَرُوها فَدَمْدَمَ عَلَيْهِمْ رَبُّهُمْ بِذَنْبِهِمْ فَسَوّاها * وَلا يَخافُ عُقْباها﴾ *
+    text:
+      fr: 'Allah le Très-Haut a dit : {Ils appelèrent leur compagnon, qui se saisit de l''affaire et abattit la bête. Comment furent Mon châtiment et Mes avertissements ?}. Et le Très-Haut a dit : {quand se leva le plus misérable d''entre eux. Le messager d''Allah leur dit : La chamelle d''Allah, et son tour pour boire !}, c''est-à-dire prenez garde à elle. {Ils le traitèrent de menteur et l''abattirent. Leur Seigneur les écrasa pour leur péché et les aplanit. Et Il n''en craint pas la suite}.'
+      en: 'Allah the Exalted said: {But they called their companion, and he took it on and slew her. How were My punishment and My warnings?}. And the Exalted said: {when the most wretched of them rose up. The messenger of Allah said to them: The she-camel of Allah, and her drink!}, that is, beware of her. {But they called him a liar and slew her. So their Lord crushed them for their sin and levelled them. And He does not fear its outcome}.'
+      id: 'Allah Ta''ala berfirman: {Lalu mereka memanggil kawan mereka, maka ia mengambil tindakan dan menyembelihnya. Maka bagaimanakah azab-Ku dan peringatan-peringatan-Ku?}. Dan Allah Ta''ala berfirman: {ketika bangkit orang yang paling celaka di antara mereka. Lalu rasul Allah berkata kepada mereka: Unta betina Allah dan minumnya!}, yaitu waspadalah terhadapnya. {Tetapi mereka mendustakannya dan menyembelihnya. Maka Tuhan mereka membinasakan mereka karena dosa mereka dan meratakan mereka. Dan Dia tidak takut akan akibatnya}.'
+  - kind: hadith
+    folded: true
+    page: 135
+    quran_refs:
+    - '91:12'
+    text_ar: قال الامام أحمد حدثنا عبد الله بن نمير حدثنا هاشم هو أبو عزرة عن أبيه عبد الله بن زمعة قال خطب رسول الله ﷺ فذكر الناقة وذكر الّذي عقرها فقال ﴿إِذِ اِنْبَعَثَ أَشْقاها﴾ انبعث لها رجل من غارم عزيز منيع في رهطه مثل أبى زمعة. أخرجاه من حديث هشام بن عارم أي شهم عزيز أي رئيس منيع أي مطاع في قومه * وقال محمد بن إسحاق حدثني يزيد بن محمد بن خيثم عن محمد بن كعب عن محمد بن خيثم عن يزيد عن عمار بن ياسر قال قال رسول الله ﷺ لعلى ألا أحدثك بأشقى الناس قال بلى قال رجلان أحدهما أحيمر ثمود الّذي عقر الناقة والّذي يضربك يا على على هذا يعنى قرنه حتى تبتل منه هذه يعنى لحيته. رواه ابن أبى حاتم.
+    text:
+      fr: 'L''imam Aḥmad a dit : ʿAbd Allāh ibn Numayr nous a rapporté, Hāshim, c''est Abū ʿAzra [lire : Hishām, d''après ʿUrwa], nous a rapporté, d''après son père ʿAbd Allāh ibn Zamʿa [lire : son père, d''après ʿAbd Allāh ibn Zamʿa], qui a dit : Le Messager d''Allah, qu''Allah prie sur lui et le salue, fit un sermon. Il mentionna la chamelle et celui qui l''abattit, et dit : « {quand se leva le plus misérable d''entre eux} : se leva pour elle un homme de ghārim [lire : ʿārim], puissant, bien défendu dans son clan, comme Abū Zamʿa. » Tous deux l''ont cité par le hadith de Hishām ibn ʿĀrim [lire : de Hishām. ʿĀrim], c''est-à-dire hardi ; puissant, c''est-à-dire chef ; bien défendu, c''est-à-dire obéi parmi son peuple.
+
+
+        Muḥammad ibn Isḥāq a dit : Yazīd ibn Muḥammad ibn Khaytham m''a rapporté, d''après Muḥammad ibn Kaʿb, d''après Muḥammad ibn Khaytham, d''après Yazīd, d''après ʿAmmār ibn Yāsir, qui a dit : Le Messager d''Allah, qu''Allah prie sur lui et le salue, dit à ʿAlī : « Ne te parlerai-je pas du plus misérable des hommes ? » Il dit : « Si. » Il dit : « Deux hommes : l''un est le petit roux des Thamūd qui abattit la chamelle, et l''autre celui qui te frappera, ô ʿAlī, ici, c''est-à-dire sur le côté de sa tête, jusqu''à ce que ceci en soit mouillé, c''est-à-dire sa barbe. » Ibn Abī Ḥātim l''a rapporté.'
+      en: 'Imam Ahmad said: ''Abd Allah ibn Numayr reported to us, Hashim, who is Abu ''Azra [read: Hisham, from ''Urwa], reported to us, from his father ''Abd Allah ibn Zam''a [read: his father, from ''Abd Allah ibn Zam''a], who said: The Messenger of Allah, may Allah bless him and grant him peace, gave a sermon. He mentioned the she-camel and the one who slew her, and said: "{when the most wretched of them rose up}: there rose up for her a man of gharim [read: ''arim], mighty, well defended in his clan, like Abu Zam''a." Both of them cited it by the hadith of Hisham ibn ''Arim [read: of Hisham. ''Arim], that is, bold; mighty, that is, a chief; well defended, that is, obeyed among his people.
+
+
+        Muhammad ibn Ishaq said: Yazid ibn Muhammad ibn Khaytham reported to me, from Muhammad ibn Ka''b, from Muhammad ibn Khaytham, from Yazid, from ''Ammar ibn Yasir, who said: The Messenger of Allah, may Allah bless him and grant him peace, said to ''Ali: "Shall I not tell you of the most wretched of men?" He said: "Yes." He said: "Two men: one of them is the little red man of Thamud who slew the she-camel, and the other the one who will strike you, O ''Ali, here, that is, on the side of his head, until this is wet from it, that is, his beard." Ibn Abi Hatim reported it.'
+      id: 'Imam Ahmad berkata: ''Abdullah bin Numair menceritakan kepada kami, Hasyim, yaitu Abu ''Azrah [baca: Hisyam, dari ''Urwah], menceritakan kepada kami, dari ayahnya ''Abdullah bin Zam''ah [baca: ayahnya, dari ''Abdullah bin Zam''ah], ia berkata: Rasulullah shallallahu ''alaihi wa sallam berkhotbah. Beliau menyebutkan unta betina itu dan orang yang menyembelihnya, lalu bersabda: "{ketika bangkit orang yang paling celaka di antara mereka}: bangkitlah untuknya seorang laki-laki dari gharim [baca: ''arim], perkasa, terlindungi di tengah kelompoknya, seperti Abu Zam''ah." Keduanya mengeluarkannya dari hadis Hisyam bin ''Arim [baca: Hisyam. ''Arim], yaitu berani; perkasa, yaitu pemimpin; terlindungi, yaitu ditaati di tengah kaumnya.
+
+
+        Muhammad bin Ishaq berkata: Yazid bin Muhammad bin Khaitsam menceritakan kepadaku, dari Muhammad bin Ka''b, dari Muhammad bin Khaitsam, dari Yazid, dari ''Ammar bin Yasir, ia berkata: Rasulullah shallallahu ''alaihi wa sallam bersabda kepada ''Ali: "Maukah kuceritakan kepadamu tentang manusia yang paling celaka?" Ia berkata: "Ya." Beliau bersabda: "Dua orang: salah satunya si merah kecil dari Tsamud yang menyembelih unta betina, dan yang lain orang yang akan memukulmu, wahai ''Ali, di sini, yaitu sisi kepalanya, hingga ini basah karenanya, yaitu janggutnya." Ibnu Abi Hatim meriwayatkannya.'
+  quiz:
+  - block: 0
+    question:
+      ar: لماذا اتفقوا على عقر الناقة؟
+      fr: Pourquoi s'accordèrent-ils pour abattre la chamelle ?
+      en: Why did they agree to slay the she-camel?
+      id: Mengapa mereka sepakat menyembelih unta betina itu?
+    options:
+      ar:
+      - ليستريحوا منها ويتوفر ماؤهم
+      - ليبيعوا لحمها
+      - لأنها هاجمتهم
+      - لأن صالحا أمرهم
+      fr:
+      - Pour en être débarrassés et garder toute l'eau
+      - Pour vendre sa viande
+      - Parce qu'elle les attaquait
+      - Parce que Ṣāliḥ le leur ordonnait
+      en:
+      - To be rid of her and keep all the water
+      - To sell her meat
+      - Because she attacked them
+      - Because Salih told them to
+      id:
+      - Agar terbebas darinya dan airnya cukup bagi mereka
+      - Untuk menjual dagingnya
+      - Karena ia menyerang mereka
+      - Karena Shalih menyuruh mereka
+  - block: 0
+    question:
+      ar: من زيّن لهم أعمالهم؟
+      fr: Qui leur embellit leurs actes ?
+      en: Who made their deeds seem fair to them?
+      id: Siapa yang menghiasi perbuatan mereka bagi mereka?
+    options:
+      ar:
+      - الشيطان
+      - صالح
+      - المسافرون
+      - المؤمنون منهم
+      fr:
+      - Le diable
+      - Ṣāliḥ
+      - Des voyageurs
+      - Les croyants d'entre eux
+      en:
+      - The devil
+      - Salih
+      - Travellers
+      - The believers among them
+      id:
+      - Setan
+      - Shalih
+      - Para musafir
+      - Orang-orang beriman di antara mereka
+  - block: 2
+    question:
+      ar: لماذا نُسب الفعل إليهم جميعا؟
+      fr: Pourquoi l'acte leur fut-il attribué à tous ?
+      en: Why was the act attributed to them all?
+      id: Mengapa perbuatan itu dinisbatkan kepada mereka semua?
+    options:
+      ar:
+      - لأنه كان باتفاقهم
+      - لأنهم كانوا كلهم حاضرين
+      - لأنهم أكلوا منها
+      - لأنه لم يُعرف الفاعل
+      fr:
+      - Parce qu'ils étaient tous d'accord
+      - Parce qu'ils étaient tous présents
+      - Parce qu'ils en mangèrent tous
+      - Parce qu'on ignorait le coupable
+      en:
+      - Because they all agreed to it
+      - Because they were all present
+      - Because they all ate of her
+      - Because the culprit was unknown
+      id:
+      - Karena mereka semua sepakat
+      - Karena mereka semua hadir
+      - Karena mereka semua memakannya
+      - Karena pelakunya tidak diketahui
+- id: salih.06
+  title:
+    ar: ثلاثة أيام
+    fr: Le délai de trois jours
+    en: The three days' respite
+    id: Tenggang tiga hari
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 135
+    quran_refs:
+    - 7:77
+    - 11:64
+    text_ar: وقال تعالى ﴿فَعَقَرُوا النّاقَةَ وَعَتَوْا عَنْ أَمْرِ رَبِّهِمْ وَقالُوا يا صالِحُ اِئْتِنا بِما تَعِدُنا إِنْ كُنْتَ مِنَ الْمُرْسَلِينَ﴾ فجمعوا في كلامهم هذا بين كفر بليغ من وجوه. منها انهم خالفوا الله ورسوله في ارتكابهم النهى الأكيد في عقر الناقة التي جعلها الله لهم آية. ومنها أنهم استعجلوا وقوع العذاب بهم فاستحقوه من وجهين * أحدهما الشرط عليهم في قوله ﴿وَلا تَمَسُّوها بِسُوءٍ فَيَأْخُذَكُمْ عَذابٌ قَرِيبٌ﴾ وفي آية عظيم وفي الأخرى اليم والكل حق * والثاني استعجالهم على ذلك * ومنها أنهم كذبوا الرسول الّذي قد قام الدليل القاطع على نبوته وصدقه وهم يعلمون ذلك علما جازما ولكن حملهم الكفر والضلال والعناد على استبعاد الحق ووقوع العذاب بهم *
+    text:
+      fr: 'Le Très-Haut a dit : {Ils abattirent la chamelle, se rebellèrent contre l''ordre de leur Seigneur et dirent : Ô Ṣāliḥ, apporte-nous ce dont tu nous menaces, si tu es du nombre des envoyés}. Ils réunirent dans cette parole une mécréance extrême, de plusieurs façons. L''une est qu''ils s''opposèrent à Allah et à Son messager en commettant ce qui leur était fermement interdit : abattre la chamelle dont Allah avait fait un signe pour eux. Une autre est qu''ils cherchèrent à hâter la venue du châtiment, et ils le méritèrent sous deux rapports. Le premier est la condition posée contre eux dans sa parole : {ne lui faites aucun mal, sinon un châtiment proche vous saisirait}, dans un autre verset : immense, et dans l''autre : douloureux, et tout est vrai. Le second est qu''ils cherchèrent à le hâter. Une autre encore est qu''ils traitèrent de menteur le messager dont la prophétie et la véracité avaient été prouvées de façon décisive, et qu''ils le savaient avec certitude. Mais la mécréance, l''égarement et l''obstination les poussèrent à juger invraisemblables la vérité et la venue du châtiment sur eux.'
+      en: 'The Exalted said: {So they slew the she-camel, rebelled against the command of their Lord and said: O Salih, bring upon us what you threaten us with, if you are among those sent}. In these words of theirs they brought together extreme disbelief in several ways. One is that they opposed Allah and His messenger by committing what was firmly forbidden, slaying the she-camel that Allah had made a sign for them. Another is that they sought to hasten the coming of the punishment, and they deserved it on two counts. The first is the condition set upon them in his saying: {do her no harm, or a near punishment will seize you}, in another verse: tremendous, and in the other: painful, and all is true. The second is their seeking to hasten it. Another is that they called a liar the messenger for whose prophethood and truthfulness decisive proof had been given, and they knew that with certainty. But disbelief, error and obstinacy led them to deem the truth unlikely, and the coming of the punishment upon them.'
+      id: 'Allah Ta''ala berfirman: {Lalu mereka menyembelih unta betina itu, durhaka terhadap perintah Tuhan mereka, dan berkata: Wahai Shalih, datangkanlah kepada kami apa yang engkau ancamkan kepada kami jika engkau termasuk para rasul}. Dalam perkataan mereka ini mereka menghimpun kekafiran yang sangat dari beberapa segi. Di antaranya, mereka menentang Allah dan rasul-Nya dengan melakukan larangan yang tegas, yaitu menyembelih unta betina yang Allah jadikan tanda bagi mereka. Di antaranya, mereka meminta disegerakan datangnya azab, maka mereka berhak menerimanya dari dua segi. Yang pertama adalah syarat atas mereka dalam perkataannya: {janganlah kalian menyentuhnya dengan keburukan, nanti azab yang dekat menimpa kalian}, dalam satu ayat: yang besar, dan dalam ayat yang lain: yang pedih, dan semuanya benar. Yang kedua adalah permintaan mereka agar disegerakan. Di antaranya pula, mereka mendustakan rasul yang telah tegak dalil yang pasti atas kenabian dan kebenarannya, padahal mereka mengetahui hal itu dengan yakin. Akan tetapi kekafiran, kesesatan, dan pembangkangan mendorong mereka menganggap mustahil kebenaran dan datangnya azab atas mereka.'
+  - kind: text
+    folded: false
+    page: 136
+    quran_refs:
+    - 11:65
+    - 11:65
+    text_ar: قال الله تعالى ﴿فَعَقَرُوها فَقالَ تَمَتَّعُوا فِي دارِكُمْ ثَلاثَةَ أَيّامٍ ذلِكَ وَعْدٌ غَيْرُ مَكْذُوبٍ﴾ وذكروا أنهم لما عقروا الناقة كان أول من سطا عليها قدار بن سالف لعنه الله فعرقبها فسقطت الى الأرض ثم ابتدروها بأسيافهم يقطعونها فلما عاين ذلك سقبها وهو ولدها شرد عنهم فعلا أعلى الجبل هناك ورغا ثلاث مرات فلهذا قال لهم صالح ﴿تَمَتَّعُوا فِي دارِكُمْ ثَلاثَةَ أَيّامٍ﴾ أي غير يومهم ذلك فلم يصدقوه أيضا في هذا الوعد الأكيد
+    text:
+      fr: 'Allah le Très-Haut a dit : {Ils l''abattirent. Il dit alors : Jouissez de votre demeure trois jours. C''est une promesse qui ne sera pas démentie}. Ils ont mentionné que, lorsqu''ils abattirent la chamelle, le premier à se jeter sur elle fut Qudār ibn Sālif, qu''Allah le maudisse. Il lui coupa le jarret et elle tomba à terre. Puis ils se ruèrent sur elle avec leurs épées pour la mettre en pièces. Quand son chamelon, c''est-à-dire son petit, vit cela, il s''enfuit loin d''eux, monta au sommet de la montagne qui était là et blatéra trois fois. C''est pourquoi Ṣāliḥ leur dit : {Jouissez de votre demeure trois jours}, c''est-à-dire sans compter ce jour-là. Ils ne le crurent pas non plus dans cette promesse ferme.'
+      en: 'Allah the Exalted said: {But they slew her. So he said: Enjoy yourselves in your dwelling for three days. That is a promise that will not be belied}. They mentioned that when they slew the she-camel, the first to attack her was Qudar ibn Salif, may Allah curse him. He hamstrung her and she fell to the ground. Then they rushed at her with their swords, cutting her to pieces. When her calf, that is, her young one, saw this, it fled from them, climbed to the top of the mountain there and bellowed three times. That is why Salih said to them: {Enjoy yourselves in your dwelling for three days}, that is, not counting that day. They did not believe him in this firm promise either.'
+      id: 'Allah Ta''ala berfirman: {Lalu mereka menyembelihnya. Maka ia berkata: Bersenang-senanglah kalian di tempat tinggal kalian selama tiga hari. Itulah janji yang tidak dapat didustakan}. Mereka menyebutkan bahwa ketika mereka menyembelih unta betina itu, yang pertama menyerangnya adalah Qudar bin Salif, semoga Allah melaknatnya. Ia memotong urat keting unta itu lalu jatuhlah ia ke tanah. Kemudian mereka menyerbunya dengan pedang-pedang mereka dan memotong-motongnya. Ketika anaknya melihat hal itu, ia lari dari mereka, naik ke puncak gunung di sana, dan melenguh tiga kali. Karena itu Shalih berkata kepada mereka: {Bersenang-senanglah kalian di tempat tinggal kalian selama tiga hari}, yaitu selain hari itu. Mereka juga tidak memercayainya dalam janji yang tegas ini.'
+  - kind: text
+    folded: false
+    page: 136
+    quran_refs:
+    - '27:49'
+    - '27:49'
+    - 27:50-53
+    text_ar: بل لما أمسوا هموا بقتله وأرادوا فيما يزعمون أن يلحقوه بالناقة ﴿قالُوا تَقاسَمُوا بِاللهِ لَنُبَيِّتَنَّهُ وَأَهْلَهُ﴾ أي لنكبسنه في داره مع أهله فلنقتلنه ثم نجحدنّ قتله وننكرنّ ذلك أن طالبنا أولياؤه بدمه. ولهذا قالوا. ﴿ثُمَّ لَنَقُولَنَّ لِوَلِيِّهِ ما شَهِدْنا مَهْلِكَ أَهْلِهِ وَإِنّا لَصادِقُونَ﴾ قال الله تعالى ﴿وَمَكَرُوا مَكْراً وَمَكَرْنا مَكْراً وَهُمْ لا يَشْعُرُونَ * فَانْظُرْ كَيْفَ كانَ عاقِبَةُ مَكْرِهِمْ أَنّا دَمَّرْناهُمْ وَقَوْمَهُمْ أَجْمَعِينَ * فَتِلْكَ بُيُوتُهُمْ خاوِيَةً بِما ظَلَمُوا إِنَّ فِي ذلِكَ لَآيَةً لِقَوْمٍ يَعْلَمُونَ * وَأَنْجَيْنَا الَّذِينَ آمَنُوا وَكانُوا يَتَّقُونَ﴾ وذلك أن الله تعالى أرسل على أولئك النفر الذين قصدوا قتل صالح حجارة رضختهم سلفا وتعجيلا قبل قومهم
+    text:
+      fr: 'Au contraire, le soir venu, ils projetèrent de le tuer, et voulurent, à ce qu''ils prétendaient, lui faire rejoindre la chamelle. {Ils dirent : Jurez-vous par Allah que nous l''attaquerons de nuit, lui et sa famille}, c''est-à-dire : nous le surprendrons dans sa maison avec sa famille et nous le tuerons, puis nous nierons l''avoir tué et nous le désavouerons si ses proches nous réclament son sang. C''est pourquoi ils dirent : {puis nous dirons à son proche parent : Nous n''avons pas assisté à la mort de sa famille, et nous disons vrai}. Allah le Très-Haut a dit : {Ils ourdirent une ruse, et Nous ourdîmes une ruse sans qu''ils s''en aperçoivent. Regarde donc quelle fut la fin de leur ruse : Nous les avons détruits, eux et tout leur peuple. Voilà leurs maisons, vides à cause de leur injustice. Il y a en cela un signe pour des gens qui savent. Et Nous avons sauvé ceux qui croyaient et craignaient Allah}. En effet, Allah le Très-Haut envoya sur ce groupe qui voulait tuer Ṣāliḥ des pierres qui les écrasèrent, par avance, avant leur peuple.'
+      en: 'Rather, when evening came they planned to kill him, and wanted, as they claimed, to make him join the she-camel. {They said: Swear to one another by Allah that we shall attack him by night, him and his family}, that is: we shall surprise him in his house with his family and kill him, then we shall deny having killed him and disown it if his next of kin demand his blood from us. That is why they said: {then we shall say to his next of kin: We did not witness the death of his family, and we are telling the truth}. Allah the Exalted said: {They plotted a plot, and We plotted a plot, while they were unaware. So look at how their plot ended: We destroyed them and their people, all of them. Those are their houses, empty because of the wrong they did. There is a sign in that for people who know. And We saved those who believed and were mindful of Allah}. For Allah the Exalted sent upon that band who meant to kill Salih stones that crushed them, in advance, before their people.'
+      id: 'Bahkan ketika sore tiba, mereka berniat membunuhnya dan ingin, menurut anggapan mereka, menyusulkannya kepada unta betina itu. {Mereka berkata: Bersumpahlah kalian dengan nama Allah bahwa kita akan menyerangnya dan keluarganya pada malam hari}, yaitu: kita akan menyergapnya di rumahnya bersama keluarganya lalu membunuhnya, kemudian kita akan mengingkari pembunuhannya dan menyangkalnya jika para walinya menuntut darahnya kepada kita. Karena itu mereka berkata: {kemudian kita akan berkata kepada walinya: Kami tidak menyaksikan kebinasaan keluarganya, dan sesungguhnya kami orang-orang yang benar}. Allah Ta''ala berfirman: {Dan mereka membuat tipu daya, dan Kami pun membuat tipu daya, sedangkan mereka tidak menyadari. Maka perhatikanlah bagaimana akibat tipu daya mereka: Kami membinasakan mereka dan kaum mereka semuanya. Itulah rumah-rumah mereka dalam keadaan kosong karena kezaliman mereka. Sesungguhnya pada yang demikian itu ada tanda bagi kaum yang mengetahui. Dan Kami selamatkan orang-orang yang beriman dan bertakwa}. Yaitu, Allah Ta''ala mengirimkan kepada kelompok yang bermaksud membunuh Shalih itu batu-batu yang meremukkan mereka, lebih dahulu dan disegerakan sebelum kaum mereka.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا كانوا يعلمون عن صالح؟
+      fr: Que savaient-ils de Ṣāliḥ, avec certitude ?
+      en: What did they know for certain about Salih?
+      id: Apa yang mereka ketahui dengan yakin tentang Shalih?
+    options:
+      ar:
+      - أنه صادق
+      - أنه غني
+      - أنه ساحر
+      - أنه غريب عنهم
+      fr:
+      - Qu'il disait vrai
+      - Qu'il était riche
+      - Qu'il était magicien
+      - Qu'il était étranger parmi eux
+      en:
+      - That he was truthful
+      - That he was rich
+      - That he was a magician
+      - That he was a stranger to them
+      id:
+      - Bahwa ia benar
+      - Bahwa ia kaya
+      - Bahwa ia penyihir
+      - Bahwa ia orang asing bagi mereka
+  - block: 1
+    question:
+      ar: ماذا قال لهم صالح بعد عقر الناقة؟
+      fr: Que leur dit Ṣāliḥ après la mort de la chamelle ?
+      en: What did Salih say to them after the she-camel was slain?
+      id: Apa kata Shalih kepada mereka setelah unta betina disembelih?
+    options:
+      ar:
+      - تمتعوا في داركم ثلاثة أيام
+      - ابحثوا عن ناقة أخرى
+      - اخرجوا من البلد اليوم
+      - لا بأس عليكم
+      fr:
+      - « Jouissez de votre demeure trois jours »
+      - « Cherchez une autre chamelle »
+      - « Quittez le pays aujourd'hui »
+      - « Ce n'est pas grave »
+      en:
+      - '"Enjoy yourselves in your dwelling for three days"'
+      - '"Look for another she-camel"'
+      - '"Leave the land today"'
+      - '"It does not matter"'
+      id:
+      - '"Bersenang-senanglah di tempat tinggal kalian tiga hari"'
+      - '"Carilah unta betina lain"'
+      - '"Tinggalkan negeri ini hari ini"'
+      - '"Tidak apa-apa"'
+  - block: 2
+    question:
+      ar: ماذا أصاب الذين أرادوا قتل صالح ليلا؟
+      fr: Qu'arriva-t-il à ceux qui voulaient tuer Ṣāliḥ de nuit ?
+      en: What happened to those who meant to kill Salih by night?
+      id: Apa yang menimpa orang-orang yang ingin membunuh Shalih pada malam hari?
+    options:
+      ar:
+      - رضختهم حجارة
+      - غرقوا
+      - ضلوا الطريق
+      - أكلتهم السباع
+      fr:
+      - Des pierres les écrasèrent
+      - Ils se noyèrent
+      - Ils se perdirent en route
+      - Des fauves les dévorèrent
+      en:
+      - Stones crushed them
+      - They drowned
+      - They lost their way
+      - Wild beasts devoured them
+      id:
+      - Batu-batu meremukkan mereka
+      - Mereka tenggelam
+      - Mereka tersesat
+      - Binatang buas memangsa mereka
+- id: salih.07
+  title:
+    ar: الصيحة والرجفة
+    fr: Le cri et le tremblement
+    en: The cry and the earthquake
+    id: Suara keras dan gempa
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 136
+    quran_refs: []
+    text_ar: وأصبحت ثمود يوم الخميس وهو اليوم الأول من أيام النظرة ووجوههم مصفرة كما أنذرهم صالح عليه السلام فلما أمسوا نادوا بأجمعهم ألا قد مضى يوم من الأجل. ثم أصبحوا في اليوم الثاني من أيام التأجيل. وهو يوم الجمعة ووجوههم محمرة فلما أمسوا نادوا ألا قد مضى يومان من الأجل. ثم أصبحوا في اليوم الثالث من أيام المتاع وهو يوم السبت ووجوههم مسودة فلما أمسوا نادوا ألا قد مضى الأجل فلما كان صبيحة يوم الأحد تحنطوا وتأهبوا وقعدوا ينتظرون ماذا يحل بهم من العذاب والنكال والنقمة لا يدرون كيف يفعل بهم ولا من أي جهة يأتيهم العذاب فلما أشرقت الشمس جاءتهم صيحة من السماء من فوقهم ورجفة شديدة من أسفل منهم ففاضت الأرواح وزهقت النفوس وسكنت الحركات وخشعت الأصوات وحقت الحقائق فأصبحوا في دارهم جاثمين جثثا لا أرواح فيها ولا حراك بها.
+    text:
+      fr: 'Au matin du jeudi, le premier jour du délai, les Thamūd avaient le visage jaune, comme les en avait avertis Ṣāliḥ, sur lui la paix. Le soir venu, ils crièrent tous ensemble : « Oui, un jour du terme est passé. » Puis au matin du deuxième jour du délai, le vendredi, ils avaient le visage rouge. Le soir venu, ils crièrent : « Oui, deux jours du terme sont passés. » Puis au matin du troisième jour de la jouissance, le samedi, ils avaient le visage noir. Le soir venu, ils crièrent : « Oui, le terme est passé. »
+
+
+        Au matin du dimanche, ils se couvrirent des parfums des morts, se préparèrent et s''assirent, attendant ce qui s''abattrait sur eux de châtiment, de punition et de vengeance. Ils ne savaient pas ce qui leur serait fait, ni de quel côté leur viendrait le châtiment. Quand le soleil se leva, un cri leur vint du ciel, au-dessus d''eux, et un violent tremblement, d''en dessous d''eux. Les âmes s''écoulèrent, les vies s''éteignirent, les mouvements cessèrent, les voix se turent, les réalités s''accomplirent. Au matin ils gisaient dans leur demeure, inertes, des corps sans âme et sans mouvement.'
+      en: 'On the morning of Thursday, the first day of the respite, the faces of Thamud were yellow, as Salih, upon him be peace, had warned them. When evening came they all cried out: "Indeed, one day of the term has passed." Then on the morning of the second day of the respite, Friday, their faces were red. When evening came they cried out: "Indeed, two days of the term have passed." Then on the morning of the third day of the enjoyment, Saturday, their faces were black. When evening came they cried out: "Indeed, the term has passed."
+
+
+        On the morning of Sunday they put on the perfume of the dead, made ready and sat waiting for what would befall them of punishment, chastisement and vengeance. They did not know what would be done to them, nor from which side the punishment would come to them. When the sun rose, a cry came to them from the sky, from above them, and a violent earthquake from beneath them. Souls flowed out, lives departed, movements ceased, voices were hushed and realities came true. By morning they lay lifeless in their dwelling, bodies without souls and without movement.'
+      id: 'Pada pagi hari Kamis, hari pertama dari hari-hari penangguhan, wajah kaum Tsamud menguning, sebagaimana diperingatkan oleh Shalih ''alaihissalam. Ketika sore tiba, mereka semua berseru: "Ingatlah, telah berlalu satu hari dari tenggat itu." Kemudian pada pagi hari kedua dari hari-hari penangguhan, yaitu hari Jumat, wajah mereka memerah. Ketika sore tiba, mereka berseru: "Ingatlah, telah berlalu dua hari dari tenggat itu." Kemudian pada pagi hari ketiga dari hari-hari bersenang-senang, yaitu hari Sabtu, wajah mereka menghitam. Ketika sore tiba, mereka berseru: "Ingatlah, tenggat itu telah berlalu."
+
+
+        Pada pagi hari Ahad mereka memakai wewangian jenazah, bersiap-siap, dan duduk menunggu apa yang akan menimpa mereka berupa azab, hukuman, dan pembalasan. Mereka tidak tahu apa yang akan diperbuat terhadap mereka dan dari arah mana azab akan datang kepada mereka. Ketika matahari terbit, datanglah kepada mereka suara keras dari langit di atas mereka dan gempa yang dahsyat dari bawah mereka. Maka nyawa-nyawa melayang, jiwa-jiwa lepas, gerakan-gerakan terhenti, suara-suara senyap, dan kebenaran menjadi nyata. Jadilah mereka mayat-mayat yang bergelimpangan di tempat tinggal mereka, jasad tanpa ruh dan tanpa gerak.'
+  - kind: variant
+    folded: true
+    page: 136
+    quran_refs: []
+    text_ar: قالوا ولم يبق منهم أحد إلا جارية كانت مقعدة واسمها كلبة ابنة السلق. ويقال لها الذريعة وكانت شديدة الكفر والعداوة لصالح عليه السلام فلما رأت العذاب أطلقت رجلاها فقامت تسعى كاسرع شيء فأتت حيا من العرب فأخبرتهم بما رأت وما حل بقومها واستسقتهم ماء فلما شربت ماتت.
+    text:
+      fr: 'Ils ont dit : Il ne resta personne d''entre eux, sauf une jeune fille qui était paralysée, appelée Kalba, fille d''as-Salq. On l''appelle aussi adh-Dharīʿa. Elle était très mécréante et très hostile à Ṣāliḥ, sur lui la paix. Quand elle vit le châtiment, ses jambes furent déliées. Elle se leva et courut aussi vite que possible, arriva à un campement d''Arabes, leur raconta ce qu''elle avait vu et ce qui s''était abattu sur son peuple, et leur demanda de l''eau. Quand elle eut bu, elle mourut.'
+      en: 'They said: None of them remained except a girl who was paralysed, called Kalba, daughter of as-Salq. She is also called adh-Dhari''a. She was deep in disbelief and in hostility to Salih, upon him be peace. When she saw the punishment, her legs were set free. She got up and ran as fast as could be, came to an encampment of Arabs, told them what she had seen and what had befallen her people, and asked them for water. When she had drunk, she died.'
+      id: 'Mereka berkata: Tidak tersisa seorang pun dari mereka kecuali seorang gadis yang lumpuh, namanya Kalbah putri as-Salq. Ia disebut juga adz-Dzari''ah. Ia sangat kafir dan sangat memusuhi Shalih ''alaihissalam. Ketika ia melihat azab itu, kedua kakinya terlepas. Ia pun bangkit berlari secepat-cepatnya, mendatangi satu perkampungan Arab, memberitahukan kepada mereka apa yang ia lihat dan apa yang menimpa kaumnya, dan meminta air kepada mereka. Setelah minum, ia mati.'
+  - kind: text
+    folded: false
+    page: 136
+    quran_refs:
+    - 11:68
+    - 11:68
+    text_ar: قال الله تعالى ﴿كَأَنْ لَمْ يَغْنَوْا فِيهَا﴾ أي لم يقيموا فيها في سعة ورزق وغناء ﴿أَلا إِنَّ ثَمُودَ كَفَرُوا رَبَّهُمْ أَلا بُعْداً لِثَمُودَ﴾. أي نادى عليهم لسان القدر بهذا *
+    text:
+      fr: 'Allah le Très-Haut a dit : {comme s''ils n''y avaient jamais vécu}, c''est-à-dire comme s''ils n''y avaient pas séjourné dans l''aisance, la subsistance et la richesse. {Oui, les Thamūd ont mécru en leur Seigneur. Oui, arrière les Thamūd !}, c''est-à-dire que la langue du décret lança cet appel contre eux.'
+      en: 'Allah the Exalted said: {as if they had never lived there}, that is, as if they had not dwelt there in ease, provision and wealth. {Indeed, Thamud disbelieved in their Lord. Indeed, away with Thamud!}, that is, the tongue of the decree proclaimed this against them.'
+      id: 'Allah Ta''ala berfirman: {seakan-akan mereka belum pernah tinggal di sana}, yaitu seakan-akan mereka tidak pernah menetap di sana dalam kelapangan, rezeki, dan kekayaan. {Ingatlah, sesungguhnya Tsamud kafir kepada Tuhan mereka. Ingatlah, binasalah Tsamud!}, yaitu lisan takdir menyerukan hal ini atas mereka.'
+  - kind: hadith
+    folded: true
+    page: 137
+    quran_refs: []
+    text_ar: قال الامام أحمد حدثنا عبد الرزاق حدثنا معمر حدثنا عبد الله بن عثمان بن خيثم عن أبى الزبير عن جابر قال لما مر رسول الله ﷺ بالحجر قال لا تسألوا الآيات فقد سألها قوم صالح فكانت يعنى الناقة ترد من هذا الفج وتصدر من هذا الفج (فعتوا عن أمر ربهم فعقروها). وكانت تشرب ماءهم يوما ويشربون لبنها يوما فعقروها فأخذتهم صيحة أهمد الله من تحت أديم السماء منهم إلا رجلا واحدا كان في حرم الله. فقالوا من هو يا رسول الله قال هو أبو رغال. فلما خرج من الحرم أصابه ما أصاب قومه.
+    text:
+      fr: 'L''imam Aḥmad a dit : ʿAbd ar-Razzāq nous a rapporté, Maʿmar nous a rapporté, ʿAbd Allāh ibn ʿUthmān ibn Khaytham nous a rapporté, d''après Abū az-Zubayr, d''après Jābir, qui a dit : Quand le Messager d''Allah, qu''Allah prie sur lui et le salue, passa à al-Ḥijr, il dit : « Ne demandez pas les signes, car le peuple de Ṣāliḥ les a demandés. Elle, c''est-à-dire la chamelle, venait à l''eau par ce col et en repartait par ce col. Ils se rebellèrent contre l''ordre de leur Seigneur et l''abattirent. Elle buvait leur eau un jour, et ils buvaient son lait un jour. Ils l''abattirent, et un cri les saisit, par lequel Allah éteignit tous ceux d''entre eux qui étaient sous la surface du ciel, sauf un seul homme qui était dans l''enceinte sacrée d''Allah. » Ils dirent : Qui est-il, ô Messager d''Allah ? Il dit : « C''est Abū Righāl. Quand il sortit de l''enceinte sacrée, ce qui atteignit son peuple l''atteignit. »'
+      en: 'Imam Ahmad said: ''Abd ar-Razzaq reported to us, Ma''mar reported to us, ''Abd Allah ibn ''Uthman ibn Khaytham reported to us, from Abu az-Zubayr, from Jabir, who said: When the Messenger of Allah, may Allah bless him and grant him peace, passed by al-Hijr, he said: "Do not ask for the signs, for the people of Salih asked for them. She, that is, the she-camel, used to come to the water by this pass and go back by this pass. They rebelled against the command of their Lord and slew her. She used to drink their water one day, and they drank her milk one day. They slew her, and a cry seized them by which Allah extinguished all of them who were under the surface of the sky, except one man who was in the sacred precinct of Allah." They said: Who is he, O Messenger of Allah? He said: "He is Abu Righal. When he left the sacred precinct, what struck his people struck him."'
+      id: 'Imam Ahmad berkata: ''Abdurrazzaq menceritakan kepada kami, Ma''mar menceritakan kepada kami, ''Abdullah bin ''Utsman bin Khaitsam menceritakan kepada kami, dari Abu az-Zubair, dari Jabir, ia berkata: Ketika Rasulullah shallallahu ''alaihi wa sallam melewati al-Hijr, beliau bersabda: "Janganlah kalian meminta tanda-tanda, karena kaum Shalih telah memintanya. Ia, yaitu unta betina itu, datang ke air dari celah gunung ini dan kembali dari celah gunung ini. Lalu mereka durhaka terhadap perintah Tuhan mereka dan menyembelihnya. Ia meminum air mereka sehari dan mereka meminum susunya sehari. Lalu mereka menyembelihnya, maka mereka ditimpa suara keras yang dengannya Allah memadamkan semua dari mereka yang ada di bawah permukaan langit, kecuali seorang laki-laki yang berada di tanah haram Allah." Mereka berkata: Siapa dia, wahai Rasulullah? Beliau bersabda: "Dia Abu Righal. Ketika ia keluar dari tanah haram, menimpanya apa yang menimpa kaumnya."'
+  - kind: chain
+    folded: true
+    page: 137
+    quran_refs: []
+    text_ar: وهذا الحديث على شرط مسلم وليس هو في شيء من الكتب الستة والله أعلم *
+    text:
+      fr: Ce hadith remplit la condition de Muslim, et il ne se trouve dans aucun des six livres. Allah sait mieux.
+      en: This hadith meets the condition of Muslim, and it is not in any of the six books. Allah knows best.
+      id: Hadis ini memenuhi syarat Muslim, dan tidak terdapat dalam satu pun dari enam kitab. Allah lebih mengetahui.
+  - kind: hadith
+    folded: true
+    page: 137
+    quran_refs: []
+    text_ar: وقد قال عبد الرزاق أيضا قال معمر أخبرنى إسماعيل بن أمية أن النبي ﷺ مر بقبر أبى رغال فقال أتدرون من هذا قالوا الله ورسوله أعلم. قال هذا قبر أبى رغال رجل من ثمود كان في حرم الله فمنعه حرم الله عذاب الله. فلما خرج أصابه ما أصاب قومه فدفن هاهنا ودفن معه غصن من ذهب فنزل القوم فابتدروه بأسيافهم فبحثوا عنه فاستخرجوا الغصن * قال عبد الرزاق قال معمر قال الزهري أبو رغال أبو ثقيف * هذا مرسل من هذا الوجه * وقد جاء من وجه آخر متصلا كما ذكره محمد بن إسحاق في السيرة عن إسماعيل بن أمية عن بجير بن أبى بجير سمعت عبد الله بن عمرو سمعت رسول الله ﷺ يقول حين خرجنا معه الى الطائف فمررنا بقبر فقال إن هذا قبر أبى رغال. وهو أبو ثقيف. وكان من ثمود وكان بهذا الحرم يدفع عنه فلما خرج منه أصابته النقمة التي أصابت قومه بهذا المكان فدفن فيه وآية ذلك أنه دفن معه غصن من ذهب - إن أنتم نبشتم عنه أصبتموه معه. فابتدره الناس فاستخرجوا منه الغصن * وهكذا رواه أبو داود من طريق محمد بن إسحاق به *
+    text:
+      fr: 'ʿAbd ar-Razzāq a dit aussi : Maʿmar a dit : Ismāʿīl ibn Umayya m''a informé que le Prophète, qu''Allah prie sur lui et le salue, passa près de la tombe d''Abū Righāl et dit : « Savez-vous qui est celui-ci ? » Ils dirent : Allah et Son messager savent mieux. Il dit : « Ceci est la tombe d''Abū Righāl, un homme des Thamūd. Il était dans l''enceinte sacrée d''Allah, et l''enceinte sacrée d''Allah le protégea du châtiment d''Allah. Quand il sortit, ce qui atteignit son peuple l''atteignit, et il fut enterré ici, et un rameau d''or fut enterré avec lui. » Les gens descendirent, se précipitèrent avec leurs épées, creusèrent et en sortirent le rameau. ʿAbd ar-Razzāq a dit : Maʿmar a dit : az-Zuhrī a dit : Abū Righāl est le père des Thaqīf. Ce hadith est mursal par cette voie.
+
+
+        Il est venu par une autre voie, avec une chaîne continue, comme l''a mentionné Muḥammad ibn Isḥāq dans la Sīra, d''après Ismāʿīl ibn Umayya, d''après Bujayr ibn Abī Bujayr : J''ai entendu ʿAbd Allāh ibn ʿAmr : J''ai entendu le Messager d''Allah, qu''Allah prie sur lui et le salue, dire, quand nous sortîmes avec lui vers aṭ-Ṭāʾif et passâmes près d''une tombe : « Ceci est la tombe d''Abū Righāl, le père des Thaqīf. Il était des Thamūd. Il était dans cette enceinte sacrée, qui le défendait. Quand il en sortit, la vengeance qui avait atteint son peuple l''atteignit à cet endroit, et il y fut enterré. Le signe en est qu''un rameau d''or fut enterré avec lui. Si vous creusez, vous le trouverez avec lui. » Les gens s''y précipitèrent et en sortirent le rameau. Abū Dāwūd l''a rapporté ainsi par la voie de Muḥammad ibn Isḥāq.'
+      en: '''Abd ar-Razzaq also said: Ma''mar said: Isma''il ibn Umayya informed me that the Prophet, may Allah bless him and grant him peace, passed by the grave of Abu Righal and said: "Do you know who this is?" They said: Allah and His messenger know best. He said: "This is the grave of Abu Righal, a man of Thamud. He was in the sacred precinct of Allah, and the sacred precinct of Allah protected him from the punishment of Allah. When he left it, what struck his people struck him, and he was buried here, and a branch of gold was buried with him." The people dismounted, rushed to it with their swords, dug for it and took out the branch. ''Abd ar-Razzaq said: Ma''mar said: az-Zuhri said: Abu Righal is the father of Thaqif. This is mursal by this route.
+
+
+        It has come by another route with a connected chain, as Muhammad ibn Ishaq mentioned in the Sira, from Isma''il ibn Umayya, from Bujayr ibn Abi Bujayr: I heard ''Abd Allah ibn ''Amr: I heard the Messenger of Allah, may Allah bless him and grant him peace, say, when we went out with him to at-Ta''if and passed by a grave: "This is the grave of Abu Righal, the father of Thaqif. He was from Thamud. He was in this sacred precinct, which defended him. When he left it, the vengeance that had struck his people struck him in this place, and he was buried in it. The sign of that is that a branch of gold was buried with him. If you dig, you will find it with him." The people rushed to it and took out the branch. Abu Dawud reported it likewise by the route of Muhammad ibn Ishaq.'
+      id: '''Abdurrazzaq juga berkata: Ma''mar berkata: Isma''il bin Umayyah memberitakan kepadaku bahwa Nabi shallallahu ''alaihi wa sallam melewati kubur Abu Righal lalu bersabda: "Tahukah kalian siapa ini?" Mereka berkata: Allah dan Rasul-Nya lebih mengetahui. Beliau bersabda: "Ini kubur Abu Righal, seorang laki-laki dari Tsamud. Ia berada di tanah haram Allah, maka tanah haram Allah melindunginya dari azab Allah. Ketika ia keluar, menimpanya apa yang menimpa kaumnya, lalu ia dikubur di sini dan dikubur bersamanya sebatang ranting emas." Orang-orang pun turun, bergegas dengan pedang-pedang mereka, menggalinya, dan mengeluarkan ranting itu. ''Abdurrazzaq berkata: Ma''mar berkata: az-Zuhri berkata: Abu Righal adalah bapak Tsaqif. Ini mursal dari jalur ini.
+
+
+        Telah datang dari jalur lain secara bersambung, sebagaimana disebutkan Muhammad bin Ishaq dalam as-Sirah, dari Isma''il bin Umayyah, dari Bujair bin Abi Bujair: Aku mendengar ''Abdullah bin ''Amr: Aku mendengar Rasulullah shallallahu ''alaihi wa sallam bersabda ketika kami keluar bersamanya ke Thaif dan melewati sebuah kubur: "Ini kubur Abu Righal, bapak Tsaqif. Ia dari Tsamud. Ia berada di tanah haram ini yang membelanya. Ketika ia keluar darinya, menimpanya pembalasan yang menimpa kaumnya di tempat ini, lalu ia dikubur di dalamnya. Tandanya adalah bahwa dikubur bersamanya sebatang ranting emas. Jika kalian menggalinya, kalian akan menemukannya bersamanya." Orang-orang pun bergegas dan mengeluarkan ranting itu. Demikian pula Abu Dawud meriwayatkannya melalui jalur Muhammad bin Ishaq.'
+  - kind: chain
+    folded: true
+    page: 137
+    quran_refs: []
+    text_ar: قال شيخنا الحافظ أبو الحجاج المزي رحمه الله هذا حديث حسن عزيز. قلت تفرد به بجير بن أبى بجير هذا ولا يعرف إلا بهذا الحديث ولم يرو عنه سوى إسماعيل ابن أمية * قال شيخنا فيحتمل أنه وهم في رفعه وإنما يكون من كلام عبد الله بن عمرو من زاملته والله أعلم قلت لكن في المرسل الّذي قبله وفي حديث جابر أيضا شاهد له * والله أعلم.
+    text:
+      fr: 'Notre maître le ḥāfiẓ Abū al-Ḥajjāj al-Mizzī, qu''Allah lui fasse miséricorde, a dit : C''est un hadith bon et rare. Je dis : Bujayr ibn Abī Bujayr est seul à le rapporter. On ne le connaît que par ce hadith, et personne n''a rapporté de lui sauf Ismāʿīl ibn Umayya. Notre maître a dit : Il se peut qu''il se soit trompé en le faisant remonter au Prophète, et que ce soit seulement une parole de ʿAbd Allāh ibn ʿAmr, tirée de sa charge de livres [zāmila]. Allah sait mieux. Je dis : mais il y a dans le hadith mursal qui précède, et aussi dans le hadith de Jābir, un appui pour lui. Allah sait mieux.'
+      en: 'Our teacher the hafiz Abu al-Hajjaj al-Mizzi, may Allah have mercy on him, said: This is a good, rare hadith. I say: Bujayr ibn Abi Bujayr is alone in reporting it. He is known only by this hadith, and no one reported from him but Isma''il ibn Umayya. Our teacher said: It may be that he erred in tracing it back to the Prophet, and that it is only from the words of ''Abd Allah ibn ''Amr, from his load of books [zamila]. Allah knows best. I say: but in the mursal hadith before it, and also in the hadith of Jabir, there is support for it. Allah knows best.'
+      id: 'Syaikh kami al-hafizh Abu al-Hajjaj al-Mizzi rahimahullah berkata: Ini hadis hasan yang jarang. Aku berkata: Bujair bin Abi Bujair sendirian dalam meriwayatkannya. Ia tidak dikenal kecuali dengan hadis ini, dan tidak ada yang meriwayatkan darinya selain Isma''il bin Umayyah. Syaikh kami berkata: Mungkin ia keliru dalam memarfu''kannya, dan itu hanyalah ucapan ''Abdullah bin ''Amr dari muatan kitabnya [zamilah]. Allah lebih mengetahui. Aku berkata: tetapi dalam hadis mursal sebelumnya, dan juga dalam hadis Jabir, ada penguat baginya. Allah lebih mengetahui.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا تغيّر فيهم في الأيام الثلاثة؟
+      fr: Qu'est-ce qui changea chez eux pendant les trois jours ?
+      en: What changed in them during the three days?
+      id: Apa yang berubah pada mereka selama tiga hari itu?
+    options:
+      ar:
+      - لون وجوههم
+      - لغتهم
+      - طولهم
+      - ثيابهم
+      fr:
+      - La couleur de leur visage
+      - Leur langue
+      - Leur taille
+      - Leurs vêtements
+      en:
+      - The colour of their faces
+      - Their language
+      - Their height
+      - Their clothes
+      id:
+      - Warna wajah mereka
+      - Bahasa mereka
+      - Tinggi badan mereka
+      - Pakaian mereka
+  - block: 0
+    question:
+      ar: بماذا أُهلكت ثمود؟
+      fr: Par quoi les Thamūd furent-ils détruits ?
+      en: By what were Thamud destroyed?
+      id: Dengan apa Tsamud dibinasakan?
+    options:
+      ar:
+      - بصيحة من السماء ورجفة من تحتهم
+      - بالطوفان
+      - بالجوع
+      - بحرب
+      fr:
+      - Par un cri venu du ciel et un tremblement sous eux
+      - Par le déluge
+      - Par la faim
+      - Par une guerre
+      en:
+      - By a cry from the sky and an earthquake beneath them
+      - By the flood
+      - By hunger
+      - By a war
+      id:
+      - Dengan suara keras dari langit dan gempa dari bawah mereka
+      - Dengan banjir besar
+      - Dengan kelaparan
+      - Dengan perang
+  - block: 2
+    question:
+      ar: ما معنى «كأن لم يغنوا فيها»؟
+      fr: Que veut dire « comme s'ils n'y avaient jamais vécu » ?
+      en: What does "as if they had never lived there" mean?
+      id: Apa arti "seakan-akan mereka belum pernah tinggal di sana"?
+    options:
+      ar:
+      - كأنهم لم يقيموا فيها في سعة ورزق
+      - أنهم رحلوا إلى بلد آخر
+      - أنهم نسوا بيوتهم
+      - أنهم عاشوا فيها طويلا
+      fr:
+      - Comme s'ils n'y avaient pas séjourné dans l'aisance
+      - Qu'ils partirent dans un autre pays
+      - Qu'ils oublièrent leurs maisons
+      - Qu'ils y vécurent longtemps
+      en:
+      - As if they had not dwelt there in ease
+      - That they left for another land
+      - That they forgot their houses
+      - That they lived there a long time
+      id:
+      - Seakan-akan mereka tidak pernah menetap di sana dalam kelapangan
+      - Bahwa mereka pindah ke negeri lain
+      - Bahwa mereka lupa rumah mereka
+      - Bahwa mereka lama tinggal di sana
+- id: salih.08
+  title:
+    ar: خطاب صالح لقومه بعد هلاكهم
+    fr: Les paroles de Ṣāliḥ à son peuple mort
+    en: Salih's words to his dead people
+    id: Ucapan Shalih kepada kaumnya yang telah binasa
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 137
+    quran_refs:
+    - 7:79
+    - 7:79
+    - 7:79
+    text_ar: وقوله تعالى ﴿فَتَوَلّى عَنْهُمْ وَقالَ يا قَوْمِ لَقَدْ أَبْلَغْتُكُمْ رِسالَةَ رَبِّي وَنَصَحْتُ لَكُمْ وَلكِنْ لا تُحِبُّونَ النّاصِحِينَ﴾ إخبار عن صالح عليه السلام أنه خاطب قومه بعد هلاكهم وقد أخذ في الذهاب عن محلتهم الى غيرها قائلا لهم ﴿يا قَوْمِ لَقَدْ أَبْلَغْتُكُمْ رِسالَةَ رَبِّي وَنَصَحْتُ لَكُمْ﴾ أي جهدت في هدايتكم بكل ما أمكننى وحرصت على ذلك بقولي وفعلى ونيتي ﴿وَلكِنْ لا تُحِبُّونَ النّاصِحِينَ﴾ أي لم تكن سجاياكم تقبل الحق ولا تريده فلهذا صرتم الى ما أنتم فيه من العذاب الأليم المستمر بكم المتصل الى الأبد وليس لي فيكم حيلة ولا لي بالدفع عنكم يدان والّذي وجب على من أداء الرسالة والنصح لكم قد فعلته وبذلته لكم ولكن الله يفعل ما يريد
+    text:
+      fr: 'La parole du Très-Haut : {Il se détourna d''eux et dit : Ô mon peuple, je vous ai transmis le message de mon Seigneur et je vous ai conseillés sincèrement, mais vous n''aimez pas ceux qui conseillent sincèrement} raconte que Ṣāliḥ, sur lui la paix, s''adressa à son peuple après leur destruction, alors qu''il quittait déjà leur lieu pour un autre, en leur disant : {Ô mon peuple, je vous ai transmis le message de mon Seigneur et je vous ai conseillés sincèrement}, c''est-à-dire : je me suis efforcé de vous guider par tout ce que je pouvais, et j''y ai tenu par ma parole, mon acte et mon intention. {Mais vous n''aimez pas ceux qui conseillent sincèrement}, c''est-à-dire : vos natures n''acceptaient pas la vérité et ne la voulaient pas. C''est pourquoi vous en êtes venus au châtiment douloureux où vous êtes, qui dure pour vous et se prolonge pour toujours. Je ne peux rien pour vous, et je n''ai pas le pouvoir de le repousser de vous. Ce qui m''incombait, transmettre le message et vous conseiller, je l''ai fait et je vous l''ai donné. Mais Allah fait ce qu''Il veut.'
+      en: 'The saying of the Exalted: {He turned away from them and said: O my people, I conveyed to you the message of my Lord and gave you sincere advice, but you do not love sincere advisers} tells that Salih, upon him be peace, addressed his people after their destruction, when he had already begun to leave their place for another, saying to them: {O my people, I conveyed to you the message of my Lord and gave you sincere advice}, that is: I strove to guide you with all that I could, and I was eager for it in my word, my deed and my intention. {But you do not love sincere advisers}, that is: your natures did not accept the truth and did not want it. That is why you have come to the painful punishment that you are in, which lasts for you and goes on for ever. There is nothing I can do for you, and I have no power to ward it off you. What was incumbent upon me, conveying the message and advising you, I have done and given to you. But Allah does what He wills.'
+      id: 'Firman Allah Ta''ala: {Lalu ia berpaling dari mereka dan berkata: Wahai kaumku, sungguh aku telah menyampaikan kepada kalian amanat Tuhanku dan telah menasihati kalian, tetapi kalian tidak menyukai orang-orang yang memberi nasihat} adalah berita tentang Shalih ''alaihissalam bahwa ia berbicara kepada kaumnya setelah mereka binasa, ketika ia mulai pergi dari tempat mereka ke tempat lain, seraya berkata kepada mereka: {Wahai kaumku, sungguh aku telah menyampaikan kepada kalian amanat Tuhanku dan telah menasihati kalian}, yaitu: aku telah bersungguh-sungguh memberi kalian petunjuk dengan segala yang kumampu, dan aku menginginkannya dengan ucapan, perbuatan, dan niatku. {Tetapi kalian tidak menyukai orang-orang yang memberi nasihat}, yaitu: tabiat kalian tidak menerima kebenaran dan tidak menginginkannya. Karena itu kalian sampai pada azab pedih yang kalian alami, yang terus-menerus atas kalian dan bersambung selamanya. Aku tidak dapat berbuat apa-apa untuk kalian dan tidak mampu menolaknya dari kalian. Yang wajib atasku, yaitu menyampaikan risalah dan menasihati kalian, telah kulakukan dan kuberikan kepada kalian. Akan tetapi Allah melakukan apa yang Dia kehendaki.'
+  - kind: text
+    folded: false
+    page: 137
+    quran_refs: []
+    text_ar: وهكذا خاطب النبي ﷺ أهل قليب بدر بعد ثلاث ليال وقف عليهم وقد ركب راحلته وأمر بالرحيل من آخر الليل فقال يا أهل القليب هل وجدتم ما وعدكم ربكم حقا فانى قد وجدت ما وعدني ربى حقا وقال لهم فيما قال بئس عشيرة النبي كنتم لنبيكم كذبتموني وصدقنى الناس وأخرجتمونى وآوانى الناس وقاتلتموني ونصرني الناس فبئس عشيرة النبي كنتم لنبيكم فقال له عمر يا رسول الله تخاطب أقواما قد جيفوا فقال (والّذي نفسي بيده ما أنتم بأسمع لما أقول منهم ولكنهم لا يجيبون). وسيأتي بيانه في موضعه ان شاء الله *
+    text:
+      fr: 'De même, le Prophète, qu''Allah prie sur lui et le salue, s''adressa aux gens du puits de Badr, trois nuits après. Il s''arrêta près d''eux, monté sur sa chamelle, ayant ordonné le départ à la fin de la nuit, et dit : « Ô gens du puits, avez-vous trouvé vrai ce que votre Seigneur vous avait promis ? Moi, j''ai trouvé vrai ce que mon Seigneur m''avait promis. » Il leur dit entre autres : « Quel mauvais clan de prophète vous avez été pour votre prophète ! Vous m''avez traité de menteur, et les gens m''ont cru. Vous m''avez chassé, et les gens m''ont abrité. Vous m''avez combattu, et les gens m''ont secouru. Quel mauvais clan de prophète vous avez été pour votre prophète ! » ʿUmar lui dit : Ô Messager d''Allah, tu parles à des gens qui sont devenus des cadavres ? Il dit : « Par Celui qui tient mon âme dans Sa main, vous n''entendez pas mieux qu''eux ce que je dis, mais ils ne répondent pas. » Cela sera exposé à sa place, si Allah le veut.'
+      en: 'In the same way the Prophet, may Allah bless him and grant him peace, addressed the people of the well of Badr after three nights. He stopped by them, mounted on his camel, having ordered the departure at the end of the night, and said: "O people of the well, have you found true what your Lord promised you? I have found true what my Lord promised me." Among what he said to them was: "What a wretched clan of a prophet you were to your prophet! You called me a liar, and the people believed me. You drove me out, and the people sheltered me. You fought me, and the people helped me. What a wretched clan of a prophet you were to your prophet!" ''Umar said to him: O Messenger of Allah, do you speak to people who have become corpses? He said: "By the One in whose hand is my soul, you do not hear what I say better than they do, but they do not answer." This will be explained in its place, if Allah wills.'
+      id: 'Demikian pula Nabi shallallahu ''alaihi wa sallam berbicara kepada penghuni sumur Badar setelah tiga malam. Beliau berhenti di dekat mereka, telah menaiki untanya dan memerintahkan keberangkatan pada akhir malam, lalu bersabda: "Wahai penghuni sumur, apakah kalian telah mendapati apa yang dijanjikan Tuhan kalian itu benar? Sungguh aku telah mendapati apa yang dijanjikan Tuhanku kepadaku itu benar." Di antara yang beliau sabdakan kepada mereka: "Seburuk-buruk kerabat nabi adalah kalian bagi nabi kalian! Kalian mendustakanku, sedangkan orang-orang membenarkanku. Kalian mengusirku, sedangkan orang-orang memberiku tempat. Kalian memerangiku, sedangkan orang-orang menolongku. Maka seburuk-buruk kerabat nabi adalah kalian bagi nabi kalian!" ''Umar berkata kepadanya: Wahai Rasulullah, engkau berbicara kepada orang-orang yang telah menjadi bangkai? Beliau bersabda: "Demi Dia yang jiwaku di tangan-Nya, kalian tidak lebih mendengar apa yang kukatakan daripada mereka, tetapi mereka tidak menjawab." Penjelasannya akan datang pada tempatnya, insya Allah.'
+  - kind: variant
+    folded: true
+    page: 138
+    quran_refs: []
+    text_ar: ويقال إن صالحا عليه السلام انتقل الى حرم الله فأقام به حتى مات *
+    text:
+      fr: On dit que Ṣāliḥ, sur lui la paix, partit pour l'enceinte sacrée d'Allah et y demeura jusqu'à sa mort.
+      en: It is said that Salih, upon him be peace, moved to the sacred precinct of Allah and stayed there until he died.
+      id: Dikatakan bahwa Shalih 'alaihissalam pindah ke tanah haram Allah dan menetap di sana hingga wafat.
+  - kind: hadith
+    folded: true
+    page: 138
+    quran_refs: []
+    text_ar: قال الامام احمد حدثنا وكيع حدثنا زمعة بن صالح عن سلمة بن وهرام عن عكرمة عن ابن عباس قال لما مر النبي ﷺ بوادي عسفان حين حج قال يا أبا بكر أي واد هذا. قال وادي عسفان قال لقد مر به هود وصالح عليهما السلام على بكرات خطمها الليف ازرهم العباء وأرديتهم النمار يلبون يحجون البيت العتيق * اسناد حسن * وقد تقدم في قصة نوح عليه السلام من رواية الطبراني وفيه نوح وهود وإبراهيم
+    text:
+      fr: 'L''imam Aḥmad a dit : Wakīʿ nous a rapporté, Zamʿa ibn Ṣāliḥ nous a rapporté, d''après Salama ibn Wahrām, d''après ʿIkrima, d''après Ibn ʿAbbās, qui a dit : Quand le Prophète, qu''Allah prie sur lui et le salue, passa par la vallée de ʿUsfān lors de son pèlerinage, il dit : « Ô Abū Bakr, quelle est cette vallée ? » Il dit : « La vallée de ʿUsfān. » Il dit : « Hūd et Ṣāliḥ, sur eux la paix, y sont passés sur de jeunes chamelles aux brides de fibre de palmier ; leurs pagnes étaient des manteaux de laine et leurs capes des étoffes rayées ; ils prononçaient la talbiya et allaient en pèlerinage à la Maison antique. » Sa chaîne est bonne. Il a précédé dans l''histoire de Nūḥ, sur lui la paix, par la version d''aṭ-Ṭabarānī, où il y a Nūḥ, Hūd et Ibrāhīm.'
+      en: 'Imam Ahmad said: Waki'' reported to us, Zam''a ibn Salih reported to us, from Salama ibn Wahram, from ''Ikrima, from Ibn ''Abbas, who said: When the Prophet, may Allah bless him and grant him peace, passed through the valley of ''Usfan on his pilgrimage, he said: "O Abu Bakr, which valley is this?" He said: "The valley of ''Usfan." He said: "Hud and Salih, upon them be peace, passed through it on young she-camels with halters of palm fibre; their waist-wraps were woollen cloaks and their mantles striped cloth; they were uttering the talbiya, going on pilgrimage to the Ancient House." Its chain is good. It has preceded in the story of Nuh, upon him be peace, in the version of at-Tabarani, in which there are Nuh, Hud and Ibrahim.'
+      id: 'Imam Ahmad berkata: Waki'' menceritakan kepada kami, Zam''ah bin Shalih menceritakan kepada kami, dari Salamah bin Wahram, dari ''Ikrimah, dari Ibnu ''Abbas, ia berkata: Ketika Nabi shallallahu ''alaihi wa sallam melewati lembah ''Usfan saat berhaji, beliau bersabda: "Wahai Abu Bakar, lembah apa ini?" Ia menjawab: "Lembah ''Usfan." Beliau bersabda: "Sungguh, Hud dan Shalih ''alaihimassalam telah melewatinya di atas unta-unta muda yang tali kekangnya dari sabut; sarung mereka jubah wol dan selendang mereka kain bergaris; mereka bertalbiyah, berhaji ke Baitul ''Atiq." Sanadnya hasan. Telah lalu dalam kisah Nuh ''alaihissalam dari riwayat ath-Thabarani, dan di dalamnya disebutkan Nuh, Hud, dan Ibrahim.'
+  quiz:
+  - block: 0
+    question:
+      ar: متى خاطب صالح قومه بهذا الكلام؟
+      fr: Quand Ṣāliḥ adressa-t-il ces paroles à son peuple ?
+      en: When did Salih address these words to his people?
+      id: Kapan Shalih mengucapkan kata-kata ini kepada kaumnya?
+    options:
+      ar:
+      - بعد هلاكهم
+      - قبل خروج الناقة
+      - في طفولته
+      - يوم عقر الناقة
+      fr:
+      - Après leur destruction
+      - Avant l'apparition de la chamelle
+      - Dans son enfance
+      - Le jour où la chamelle fut abattue
+      en:
+      - After their destruction
+      - Before the she-camel came out
+      - In his childhood
+      - On the day the she-camel was slain
+      id:
+      - Setelah mereka binasa
+      - Sebelum unta betina keluar
+      - Pada masa kecilnya
+      - Pada hari unta betina disembelih
+  - block: 0
+    question:
+      ar: ماذا كان واجبا على صالح؟
+      fr: Qu'est-ce qui incombait à Ṣāliḥ ?
+      en: What was incumbent upon Salih?
+      id: Apa yang wajib atas Shalih?
+    options:
+      ar:
+      - أداء الرسالة والنصح
+      - إجبارهم على الإيمان
+      - بناء بيوتهم
+      - حراسة أموالهم
+      fr:
+      - Transmettre le message et conseiller
+      - Les forcer à croire
+      - Bâtir leurs maisons
+      - Garder leurs biens
+      en:
+      - To convey the message and give advice
+      - To force them to believe
+      - To build their houses
+      - To guard their wealth
+      id:
+      - Menyampaikan risalah dan memberi nasihat
+      - Memaksa mereka beriman
+      - Membangun rumah mereka
+      - Menjaga harta mereka
+  - block: 1
+    question:
+      ar: لمن قال النبي ﷺ كلاما مثل هذا؟
+      fr: À qui le Prophète adressa-t-il des paroles semblables ?
+      en: To whom did the Prophet address similar words?
+      id: Kepada siapa Nabi mengucapkan perkataan yang serupa?
+    options:
+      ar:
+      - لأهل قليب بدر
+      - لأهل المدينة
+      - لأهل تبوك
+      - لأهل الطائف
+      fr:
+      - Aux gens du puits de Badr
+      - Aux gens de Médine
+      - Aux gens de Tabūk
+      - Aux gens d'aṭ-Ṭāʾif
+      en:
+      - To the people of the well of Badr
+      - To the people of Madina
+      - To the people of Tabuk
+      - To the people of at-Ta'if
+      id:
+      - Kepada penghuni sumur Badar
+      - Kepada penduduk Madinah
+      - Kepada penduduk Tabuk
+      - Kepada penduduk Thaif
+- id: salih.09
+  title:
+    ar: مرور النبي ﷺ بالحجر
+    fr: Le passage du Prophète à al-Ḥijr
+    en: The Prophet passes by al-Hijr
+    id: Nabi melewati al-Hijr
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 138
+    quran_refs: []
+    text_ar: قال الامام أحمد حدثنا عبد الصمد حدثنا صخر بن جويرية عن نافع عن ابن عمر قال لما نزل رسول الله ﷺ بالناس على تبوك نزل بهم الحجر عند بيوت ثمود فاستقى الناس من الآبار التي كانت تشرب منها ثمود فعجنوا منها ونصبوا القدور فأمرهم رسول الله فأهراقوا القدور وعلفوا العجين الإبل ثم ارتحل بهم حتى نزل بهم على البئر التي كانت تشرب منها الناقة ونهاهم أن يدخلوا على القوم الذين عذبوا إني أخشى أن يصيبكم مثل ما أصابهم فلا تدخلوا عليهم *
+    text:
+      fr: 'L''imam Aḥmad a dit : ʿAbd aṣ-Ṣamad nous a rapporté, Ṣakhr ibn Juwayriya nous a rapporté, d''après Nāfiʿ, d''après Ibn ʿUmar, qui a dit : Quand le Messager d''Allah, qu''Allah prie sur lui et le salue, fit halte avec les gens vers Tabūk, il les fit camper à al-Ḥijr, près des maisons des Thamūd. Les gens puisèrent aux puits où buvaient les Thamūd, en pétrirent leur pâte et dressèrent les marmites. Le Messager d''Allah leur donna un ordre, et ils vidèrent les marmites et donnèrent la pâte aux chameaux. Puis il partit avec eux et les fit camper près du puits où buvait la chamelle. Il leur interdit d''entrer chez ceux qui avaient été châtiés : « Je crains que ne vous atteigne ce qui les a atteints. N''entrez donc pas chez eux. »'
+      en: 'Imam Ahmad said: ''Abd as-Samad reported to us, Sakhr ibn Juwayriya reported to us, from Nafi'', from Ibn ''Umar, who said: When the Messenger of Allah, may Allah bless him and grant him peace, halted with the people on the way to Tabuk, he halted with them at al-Hijr, by the houses of Thamud. The people drew water from the wells from which Thamud used to drink, kneaded their dough with it and set up the pots. The Messenger of Allah gave them an order, and they emptied the pots and fed the dough to the camels. Then he set out with them until he halted with them at the well from which the she-camel used to drink. He forbade them to enter upon the people who had been punished: "I fear that what struck them may strike you. So do not enter upon them."'
+      id: 'Imam Ahmad berkata: ''Abdushshamad menceritakan kepada kami, Shakhr bin Juwairiyah menceritakan kepada kami, dari Nafi'', dari Ibnu ''Umar, ia berkata: Ketika Rasulullah shallallahu ''alaihi wa sallam singgah bersama orang-orang dalam perjalanan Tabuk, beliau singgah bersama mereka di al-Hijr, di dekat rumah-rumah Tsamud. Orang-orang mengambil air dari sumur-sumur yang dahulu diminum Tsamud, membuat adonan dengannya, dan memasang periuk-periuk. Rasulullah memerintahkan mereka, maka mereka menumpahkan isi periuk dan memberikan adonan itu kepada unta. Kemudian beliau berangkat bersama mereka hingga singgah di dekat sumur yang dahulu diminum oleh unta betina itu. Beliau melarang mereka masuk ke tempat kaum yang diazab: "Aku khawatir menimpa kalian seperti apa yang menimpa mereka. Maka janganlah kalian masuk ke tempat mereka."'
+  - kind: text
+    folded: false
+    page: 138
+    quran_refs: []
+    text_ar: وقال أحمد أيضا حدثنا عفان حدثنا عبد العزيز بن مسلم حدثنا عبد الله بن دينار عن عبد الله بن عمر قال قال رسول الله ﷺ وهو بالحجر لا تدخلوا على هؤلاء المعذبين إلا أن تكونوا باكين فان لم تكونوا باكين فلا تدخلوا عليهم أن يصيبكم مثل ما أصابهم * أخرجاه في الصحيحين من غير وجه * وفي بعض الروايات انه عليه السلام لما مر بمنازلهم قنع رأسه وأسرع راحلته ونهى عن دخول منازلهم الا أن تكونوا باكين وفي رواية فان لم تبكوا فتباكوا خشية أن يصيبكم مثل ما أصابهم * صلوات الله وسلامه عليه *
+    text:
+      fr: 'Aḥmad a dit aussi : ʿAffān nous a rapporté, ʿAbd al-ʿAzīz ibn Muslim nous a rapporté, ʿAbd Allāh ibn Dīnār nous a rapporté, d''après ʿAbd Allāh ibn ʿUmar, qui a dit : Le Messager d''Allah, qu''Allah prie sur lui et le salue, a dit, alors qu''il était à al-Ḥijr : « N''entrez chez ces gens châtiés qu''en pleurant. Si vous ne pleurez pas, n''entrez pas chez eux, de peur que ne vous atteigne ce qui les a atteints. » Tous deux l''ont cité dans les deux Ṣaḥīḥ par plus d''une voie. Dans certaines versions, quand il passa, sur lui la paix, près de leurs demeures, il se couvrit la tête, pressa sa monture et interdit d''entrer dans leurs demeures, sauf en pleurant. Dans une version : « Si vous ne pleurez pas, forcez-vous à pleurer, de crainte que ne vous atteigne ce qui les a atteints. » Que les prières d''Allah et Son salut soient sur lui.'
+      en: 'Ahmad also said: ''Affan reported to us, ''Abd al-''Aziz ibn Muslim reported to us, ''Abd Allah ibn Dinar reported to us, from ''Abd Allah ibn ''Umar, who said: The Messenger of Allah, may Allah bless him and grant him peace, said while he was at al-Hijr: "Do not enter upon these punished people unless you are weeping. If you are not weeping, do not enter upon them, lest what struck them should strike you." Both cited it in the two Sahihs by more than one route. In some versions, when he, upon him be peace, passed by their dwellings, he covered his head, urged on his mount and forbade entering their dwellings unless weeping. In one version: "If you do not weep, then make yourselves weep, for fear that what struck them should strike you." May the blessings of Allah and His peace be upon him.'
+      id: 'Ahmad juga berkata: ''Affan menceritakan kepada kami, ''Abdul''aziz bin Muslim menceritakan kepada kami, ''Abdullah bin Dinar menceritakan kepada kami, dari ''Abdullah bin ''Umar, ia berkata: Rasulullah shallallahu ''alaihi wa sallam bersabda ketika berada di al-Hijr: "Janganlah kalian masuk ke tempat orang-orang yang diazab ini kecuali dalam keadaan menangis. Jika kalian tidak menangis, janganlah masuk ke tempat mereka, agar tidak menimpa kalian seperti apa yang menimpa mereka." Keduanya mengeluarkannya dalam dua kitab Shahih melalui lebih dari satu jalur. Dalam sebagian riwayat, ketika beliau ''alaihissalam melewati tempat tinggal mereka, beliau menutupi kepalanya, mempercepat untanya, dan melarang memasuki tempat tinggal mereka kecuali dalam keadaan menangis. Dalam satu riwayat: "Jika kalian tidak menangis, maka berusahalah menangis, karena khawatir menimpa kalian seperti apa yang menimpa mereka." Semoga selawat dan salam Allah tercurah kepadanya.'
+  - kind: hadith
+    folded: true
+    page: 138
+    quran_refs: []
+    text_ar: وقال الامام احمد حدثنا يزيد بن هارون حدثنا المسعودي عن إسماعيل بن أوسط عن محمد بن ابى كبشة الأنباري عن أبيه واسمه عمرو بن سعد ويقال عامر بن سعد رضي الله عنه قال لما كان في غزوة تبوك فسارع الناس الى أهل الحجر يدخلون عليهم فبلغ ذلك رسول الله ﷺ فنادى في الناس الصلاة جامعة قال فأتيت النبي ﷺ وهو ممسك بعيره وهو يقول ما تدخلون على قوم غضب الله عليهم فناداه رجل نعجب منهم يا رسول الله قال أفلا أنبئكم بأعجب من ذلك رجل من أنفسكم ينبئكم بما كان قبلكم وما هو كائن بعدكم فاستقيموا وسددوا فان الله لا يعبأ بعذابكم شيئا وسيأتي قوم لا يدفعون عن أنفسهم شيئا * إسناد حسن ولم يخرجوه.
+    text:
+      fr: 'L''imam Aḥmad a dit : Yazīd ibn Hārūn nous a rapporté, al-Masʿūdī nous a rapporté, d''après Ismāʿīl ibn Awsaṭ, d''après Muḥammad ibn Abī Kabsha al-Anbārī, d''après son père, qui s''appelait ʿAmr ibn Saʿd, et on dit ʿĀmir ibn Saʿd, qu''Allah l''agrée, qui a dit : Lors de l''expédition de Tabūk, les gens se hâtèrent vers les gens d''al-Ḥijr pour entrer chez eux. Cela parvint au Messager d''Allah, qu''Allah prie sur lui et le salue, et il fit appeler les gens : « La prière en commun ! » Il a dit : Je vins au Prophète, qu''Allah prie sur lui et le salue, qui retenait son chameau et disait : « Pourquoi entrez-vous chez des gens contre qui Allah S''est mis en colère ? » Un homme lui cria : Nous nous étonnons d''eux, ô Messager d''Allah. Il dit : « Ne vous informerai-je pas de plus étonnant que cela ? Un homme d''entre vous vous informe de ce qui était avant vous et de ce qui sera après vous. Soyez donc droits et visez juste, car Allah ne Se soucie en rien de vous châtier. Et il viendra des gens qui ne pourront rien repousser d''eux-mêmes. » Sa chaîne est bonne, et ils ne l''ont pas cité.'
+      en: 'Imam Ahmad said: Yazid ibn Harun reported to us, al-Mas''udi reported to us, from Isma''il ibn Awsat, from Muhammad ibn Abi Kabsha al-Anbari, from his father, whose name was ''Amr ibn Sa''d, and it is said ''Amir ibn Sa''d, may Allah be pleased with him, who said: During the expedition of Tabuk, the people hastened to the people of al-Hijr to enter upon them. This reached the Messenger of Allah, may Allah bless him and grant him peace, and he had the call made among the people: "The prayer in congregation!" He said: I came to the Prophet, may Allah bless him and grant him peace, as he was holding back his camel and saying: "Why do you enter upon people with whom Allah was angry?" A man called to him: We marvel at them, O Messenger of Allah. He said: "Shall I not tell you of something more marvellous than that? A man from among yourselves tells you of what was before you and what will be after you. So be upright and aim true, for Allah cares nothing about punishing you. And there will come people who will be unable to ward off anything from themselves." Its chain is good, and they did not cite it.'
+      id: 'Imam Ahmad berkata: Yazid bin Harun menceritakan kepada kami, al-Mas''udi menceritakan kepada kami, dari Isma''il bin Ausath, dari Muhammad bin Abi Kabsyah al-Anbari, dari ayahnya, yang namanya ''Amr bin Sa''d, dan dikatakan ''Amir bin Sa''d radhiyallahu ''anhu, ia berkata: Ketika Perang Tabuk, orang-orang bergegas menuju penduduk al-Hijr untuk memasuki tempat mereka. Hal itu sampai kepada Rasulullah shallallahu ''alaihi wa sallam, lalu beliau menyerukan kepada orang-orang: "Salat berjemaah!" Ia berkata: Aku mendatangi Nabi shallallahu ''alaihi wa sallam ketika beliau menahan untanya seraya bersabda: "Mengapa kalian masuk ke tempat kaum yang dimurkai Allah?" Seorang laki-laki berseru kepadanya: Kami heran terhadap mereka, wahai Rasulullah. Beliau bersabda: "Maukah kuberitahukan kepada kalian yang lebih mengherankan daripada itu? Seorang laki-laki dari kalangan kalian memberitahukan kepada kalian apa yang ada sebelum kalian dan apa yang akan ada setelah kalian. Maka beristikamahlah dan tepatkanlah amal kalian, karena Allah sama sekali tidak memedulikan untuk mengazab kalian. Akan datang suatu kaum yang tidak dapat menolak sesuatu pun dari diri mereka." Sanadnya hasan, dan mereka tidak mengeluarkannya.'
+  - kind: variant
+    folded: true
+    page: 139
+    quran_refs: []
+    text_ar: وقد ذكر أن قوم صالح كانت أعمارهم طويلة فكانوا يبنون البيوت من المدر فتخرب قبل موت الواحد منهم فنحتوا لهم بيوتا في الجبال. وذكروا أن صالحا عليه السلام لما سألوه آية فأخرج الله لهم الناقة من الصخرة أمرهم بها وبالولد الّذي كان في جوفها وحذرهم بأس الله إن هم نالوها بسوء وأخبرهم أنهم سيعقرونها ويكون سبب هلاكهم ذلك وذكر لهم صفة عاقرها وأنه احمر أزرق أصهب فبعثوا القوابل في البلد متى وجدوا مولودا بهذه الصفة يقتلنه فكانوا على ذلك دهرا طويلا وانقرض جيل وأتى جيل آخر. فلما كان في بعض الأعصار خطب رئيس من رؤسائهم على ابنه بنت آخر مثله في الرئاسة فزوجه فولد بينهما عاقر الناقة وهو قدار بن سالف فلم تتمكن القوابل من قتله لشرف أبويه وجديه فيهم فنشأ نشأة سريعة فكان يشب في الجمعة كما يشب غيره في شهر حتى كان من أمره أن خرج مطاعا فيهم رئيسا بينهم فسولت له نفسه عقر الناقة واتبعه على ذلك ثمانية من أشرافهم وهم التسعة الذين أرادوا قتل صالح عليه السلام. فلما وقع من أمرهم ما وقع من عقر الناقة وبلغ ذلك صالحا عليه السلام جاءهم باكيا عليها فتلقوه يعتذرون اليه ويقولون إن هذا لم يقع عن ملإ منا وإنما فعل هذا هؤلاء الأحداث فينا. فيقال إنه أمرهم باستدراك سقبها حتى يحسنوا اليه عوضا عنها فذهبوا وراءه فصعد جبلا هناك فلما تصاعدوا فيه وراءه تعالى الجبل حتى ارتفع فلا يناله الطير وبكى الفصيل حتى سالت دموعه. ثم استقبل صالحا عليه السلام ودعا ثلاثا فعندها قال صالح تمتعوا في داركم ثلاثة أيام وذلك وعد غير مكذوب وأخبرهم أنهم يصبحون من غدهم صفرا ثم تحمر وجوههم في الثاني وفي اليوم الثالث تسود وجوههم * فلما كان في اليوم الرابع أتتهم صيحة فيها صوت كل صاعقة فأخذتهم فأصبحوا في دارهم جاثمين *
+    text:
+      fr: 'On a mentionné que les gens du peuple de Ṣāliḥ vivaient longtemps. Ils bâtissaient des maisons en terre, et elles tombaient en ruine avant la mort de l''un d''eux. Ils se taillèrent donc des maisons dans les montagnes.
+
+
+        Ils ont mentionné que, lorsqu''ils demandèrent un signe à Ṣāliḥ, sur lui la paix, et qu''Allah fit sortir pour eux la chamelle du rocher, il leur donna des ordres à son sujet et au sujet du petit qu''elle portait. Il les mit en garde contre la rigueur d''Allah s''ils lui faisaient du mal. Il les informa qu''ils l''abattraient et que ce serait la cause de leur destruction, et leur décrivit celui qui l''abattrait : au teint rouge, aux yeux bleus et aux cheveux roux. Ils envoyèrent alors les sages-femmes dans le pays : quand elles trouveraient un nouveau-né de cette description, elles le tueraient. Ils restèrent ainsi très longtemps. Une génération s''éteignit et une autre vint.
+
+
+        À une certaine époque, un de leurs chefs demanda pour son fils la main de la fille d''un autre chef de même rang. Il les maria, et d''eux naquit celui qui abattrait la chamelle, Qudār ibn Sālif. Les sages-femmes ne purent pas le tuer, à cause du rang de ses parents et de ses grands-parents parmi eux. Il grandit vite : il croissait en une semaine comme un autre en un mois. Il finit par devenir un chef obéi parmi eux. Son âme lui suggéra d''abattre la chamelle, et huit de leurs nobles le suivirent en cela. Ce sont les neuf qui voulurent tuer Ṣāliḥ, sur lui la paix.
+
+
+        Quand la chamelle eut été abattue et que cela parvint à Ṣāliḥ, sur lui la paix, il vint à eux en pleurant sur elle. Ils l''accueillirent en s''excusant et en disant : Cela n''est pas venu de l''accord de nos notables, ce sont seulement ces jeunes gens qui l''ont fait. On dit qu''il leur ordonna de rattraper son chamelon, pour lui faire du bien en compensation. Ils allèrent derrière lui, et il monta sur une montagne qui était là. Comme ils montaient derrière lui, la montagne s''éleva si haut que les oiseaux ne pouvaient l''atteindre. Le chamelon pleura jusqu''à ce que coulent ses larmes. Puis il se tourna vers Ṣāliḥ, sur lui la paix, et cria trois fois. Alors Ṣāliḥ dit : Jouissez de votre demeure trois jours. C''est une promesse qui ne sera pas démentie. Il les informa qu''ils auraient le lendemain le visage jaune, puis le deuxième jour le visage rouge, et le troisième jour le visage noir. Le quatrième jour, un cri vint à eux, où il y avait le bruit de toutes les foudres. Il les saisit, et au matin ils gisaient dans leur demeure, inertes.'
+      en: 'It has been mentioned that the people of Salih lived long lives. They used to build houses of clay, and these would fall into ruin before the death of one of them. So they carved houses for themselves in the mountains.
+
+
+        They mentioned that when they asked Salih, upon him be peace, for a sign and Allah brought out the she-camel for them from the rock, he gave them orders about her and about the young one in her belly. He warned them of the might of Allah if they did her harm. He told them that they would slay her and that this would be the cause of their destruction, and described to them the one who would slay her: red-skinned, blue-eyed and red-haired. So they sent the midwives through the land: whenever they found a newborn of this description, they were to kill him. They went on like that for a very long time. One generation passed away and another came.
+
+
+        In a certain age, one of their chiefs asked for the hand of the daughter of another chief of the same rank for his son. He married them, and from them was born the slayer of the she-camel, Qudar ibn Salif. The midwives were unable to kill him, because of the rank of his parents and grandparents among them. He grew up quickly: he grew in a week as another grows in a month. In the end he became a chief obeyed among them. His soul prompted him to slay the she-camel, and eight of their nobles followed him in that. They are the nine who wanted to kill Salih, upon him be peace.
+
+
+        When the she-camel had been slain and this reached Salih, upon him be peace, he came to them weeping over her. They met him making excuses and saying: This did not happen by agreement of our notables; it was only these youths among us who did it. It is said that he ordered them to catch up with her calf, so as to treat it well in compensation for her. They went after it, and it climbed a mountain there. As they climbed after it, the mountain rose so high that the birds could not reach it. The calf wept until its tears flowed. Then it turned towards Salih, upon him be peace, and cried three times. At that Salih said: Enjoy yourselves in your dwelling for three days. That is a promise that will not be belied. He told them that the next day their faces would be yellow, then red on the second day, and on the third day black. On the fourth day a cry came to them in which was the sound of every thunderbolt. It seized them, and by morning they lay lifeless in their dwelling.'
+      id: 'Disebutkan bahwa umur kaum Shalih panjang-panjang. Mereka membangun rumah dari tanah, lalu rumah itu runtuh sebelum salah seorang dari mereka mati. Maka mereka memahat rumah-rumah bagi mereka di gunung-gunung.
+
+
+        Mereka menyebutkan bahwa ketika mereka meminta tanda kepada Shalih ''alaihissalam lalu Allah mengeluarkan bagi mereka unta betina dari batu besar, ia berpesan kepada mereka tentangnya dan tentang anak yang ada dalam perutnya. Ia memperingatkan mereka akan siksa Allah jika mereka menimpakan keburukan kepadanya. Ia memberitahukan bahwa mereka akan menyembelihnya dan itu akan menjadi sebab kebinasaan mereka, serta menyebutkan kepada mereka ciri orang yang akan menyembelihnya: berkulit merah, bermata biru, dan berambut pirang kemerahan. Maka mereka mengirim para bidan ke seluruh negeri: kapan saja menemukan bayi dengan ciri ini, mereka harus membunuhnya. Mereka terus demikian dalam waktu yang sangat lama. Satu generasi punah dan datang generasi yang lain.
+
+
+        Pada suatu masa, salah seorang pemimpin mereka meminang untuk putranya anak perempuan pemimpin lain yang setara dengannya. Ia pun menikahkannya, lalu dari keduanya lahirlah penyembelih unta betina itu, yaitu Qudar bin Salif. Para bidan tidak mampu membunuhnya karena kemuliaan kedua orang tuanya dan kakek-kakeknya di tengah mereka. Ia tumbuh dengan cepat: dalam sepekan ia tumbuh seperti yang lain tumbuh dalam sebulan. Akhirnya ia menjadi pemimpin yang ditaati di tengah mereka. Jiwanya membujuknya untuk menyembelih unta betina itu, dan delapan bangsawan mereka mengikutinya dalam hal itu. Merekalah sembilan orang yang ingin membunuh Shalih ''alaihissalam.
+
+
+        Ketika terjadi penyembelihan unta betina itu dan hal itu sampai kepada Shalih ''alaihissalam, ia mendatangi mereka sambil menangisinya. Mereka menyambutnya sambil meminta maaf dan berkata: Ini tidak terjadi atas kesepakatan para pemuka kami; yang melakukannya hanyalah anak-anak muda di antara kami ini. Dikatakan bahwa ia memerintahkan mereka menyusul anak unta itu agar mereka berbuat baik kepadanya sebagai ganti induknya. Mereka pergi mengejarnya, lalu ia menaiki sebuah gunung di sana. Ketika mereka mendaki di belakangnya, gunung itu meninggi hingga tidak dapat dicapai burung. Anak unta itu menangis hingga mengalir air matanya. Kemudian ia menghadap Shalih ''alaihissalam dan berseru tiga kali. Ketika itu Shalih berkata: Bersenang-senanglah kalian di tempat tinggal kalian selama tiga hari. Itulah janji yang tidak dapat didustakan. Ia memberitahukan kepada mereka bahwa esok harinya wajah mereka akan menguning, lalu memerah pada hari kedua, dan pada hari ketiga menghitam. Pada hari keempat datanglah kepada mereka suara keras yang di dalamnya ada suara semua petir. Ia menimpa mereka, lalu mereka menjadi mayat-mayat yang bergelimpangan di tempat tinggal mereka.'
+  - kind: discussion
+    folded: true
+    page: 139
+    quran_refs: []
+    text_ar: وفي بعض هذا السياق نظر ومخالفة لظاهر ما يفهم من القرآن في شأنهم وقصتهم كما قدمنا والله سبحانه وتعالى أعلم بالصواب
+    text:
+      fr: Une partie de ce récit est discutable et contredit le sens apparent de ce que l'on comprend du Coran sur leur affaire et leur histoire, comme nous l'avons dit plus haut. Allah, gloire et pureté à Lui, le Très-Haut, sait mieux ce qui est juste.
+      en: Part of this account is open to question and is contrary to the apparent meaning of what is understood from the Quran about their affair and their story, as we have said above. Allah, glorified and exalted is He, knows best what is correct.
+      id: Sebagian dari rangkaian cerita ini perlu ditinjau dan menyelisihi makna lahir yang dipahami dari Al-Quran tentang perkara dan kisah mereka, sebagaimana telah kami kemukakan. Allah Subhanahu wa Ta'ala lebih mengetahui yang benar.
+  quiz:
+  - block: 0
+    question:
+      ar: في أي سفر مر النبي ﷺ بالحجر؟
+      fr: Lors de quel voyage le Prophète fit-il halte à al-Ḥijr ?
+      en: On which journey did the Prophet halt at al-Hijr?
+      id: Dalam perjalanan apa Nabi singgah di al-Hijr?
+    options:
+      ar:
+      - في طريق تبوك
+      - في الهجرة
+      - في طريق الشام للتجارة
+      - في طريق بدر
+      fr:
+      - En allant à Tabūk
+      - Lors de l'Hégire
+      - En commerce vers la Syrie
+      - En allant à Badr
+      en:
+      - On the way to Tabuk
+      - During the Hijra
+      - Trading on the way to Syria
+      - On the way to Badr
+      id:
+      - Dalam perjalanan ke Tabuk
+      - Saat hijrah
+      - Saat berdagang ke Syam
+      - Dalam perjalanan ke Badar
+  - block: 0
+    question:
+      ar: ماذا فعلوا بالعجين الذي عُجن بماء آبار ثمود؟
+      fr: Que fit-on de la pâte pétrie avec l'eau des puits des Thamūd ?
+      en: What was done with the dough kneaded with water from Thamud's wells?
+      id: Apa yang dilakukan terhadap adonan yang dibuat dengan air sumur Tsamud?
+    options:
+      ar:
+      - علفوه الإبل
+      - أكلوه
+      - باعوه
+      - تصدقوا به على الفقراء
+      fr:
+      - On la donna aux chameaux
+      - On la mangea
+      - On la vendit
+      - On la donna aux pauvres
+      en:
+      - It was fed to the camels
+      - It was eaten
+      - It was sold
+      - It was given to the poor
+      id:
+      - Diberikan kepada unta
+      - Dimakan
+      - Dijual
+      - Disedekahkan kepada orang miskin
+  - block: 1
+    question:
+      ar: كيف يدخل المرء على هؤلاء المعذبين؟
+      fr: Comment le Prophète dit-il d'entrer chez ces gens châtiés ?
+      en: How did the Prophet say to enter upon these punished people?
+      id: Bagaimana Nabi menyuruh masuk ke tempat orang-orang yang diazab ini?
+    options:
+      ar:
+      - باكيا
+      - ضاحكا
+      - راكضا
+      - راكبا
+      fr:
+      - En pleurant
+      - En riant
+      - En courant
+      - Sur une monture
+      en:
+      - Weeping
+      - Laughing
+      - Running
+      - Riding
+      id:
+      - Sambil menangis
+      - Sambil tertawa
+      - Sambil berlari
+      - Sambil berkendara

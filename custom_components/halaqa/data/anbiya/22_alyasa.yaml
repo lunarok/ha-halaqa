@@ -1,0 +1,263 @@
+format: halaqa-anbiya/1
+prophet:
+  id: alyasa
+  order: 22
+  title:
+    ar: اليسع عليه السلام
+    fr: Al-Yasa' (Élisée)
+    en: Al-Yasa' (Elisha)
+    id: Al-Yasa'
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 2, p. 4-5, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-27'
+    license: CC-BY-SA-4.0
+episodes:
+- id: alyasa.01
+  title:
+    ar: اليسع بعد إلياس
+    fr: Al-Yasaʿ, après Ilyās
+    en: Al-Yasa', after Ilyas
+    id: Al-Yasa', sesudah Ilyas
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 4
+    quran_refs:
+    - 6:86
+    - '38:48'
+    text_ar: §قصة اليسع عليه السلام§ وقد ذكره الله تعالى مع الأنبياء في سورة الأنعام في قوله ﴿وإسماعيل واليسع ويونس ولوطا وكلا فضلنا على العالمين﴾ وقال تعالى في سورة ص ﴿وَاُذْكُرْ إِسْماعِيلَ وَالْيَسَعَ وَذَا الْكِفْلِ وَكُلٌّ مِنَ الْأَخْيارِ﴾ قال إسحاق بن بشر أبو حذيفة أنبأنا سعيد عن قتادة عن الحسن قال كان بعد الياس اليسع عليهما السلام فمكث ما شاء الله أن يمكث يدعوهم الى الله مستمسكا بمنهاج الياس وشريعته حتى قبضه الله عز وجل اليه ثم خلف فيهم الخلوف وعظمت فيهم الأحداث والخطايا وكثرت الجبابرة وقتلوا الأنبياء وكان فيهم ملك عنيد طاغ * ويقال إنه الّذي تكفل له ذو الكفل إن هو تاب ورجع دخل الجنة فسمى ذا الكفل *
+    text:
+      fr: 'Récit d''al-Yasaʿ, sur lui la paix
+
+
+        Allah le Très-Haut l''a mentionné avec les prophètes dans la sourate al-Anʿām, dans Sa parole {Et Ismāʿīl, al-Yasaʿ, Yūnus et Lūṭ : à chacun Nous avons donné la préférence sur les mondes}. Et Il a dit, le Très-Haut, dans la sourate Ṣād : {Et mentionne Ismāʿīl, al-Yasaʿ et Dhū l-Kifl : tous sont parmi les meilleurs}. Isḥāq ibn Bishr Abū Ḥudhayfa a dit : Saʿīd nous a informés, d''après Qatāda, d''après al-Ḥasan, qui a dit : après Ilyās, ce fut al-Yasaʿ, sur eux deux la paix. Il demeura autant qu''Allah voulut qu''il demeurât, à les appeler à Allah, attaché à la voie d''Ilyās et à sa Loi, jusqu''à ce qu''Allah, Puissant et Majestueux, le reprît à Lui. Puis de mauvais successeurs lui succédèrent parmi eux, les innovations et les péchés devinrent énormes parmi eux, les tyrans se multiplièrent, et ils tuèrent les prophètes. Il y avait parmi eux un roi obstiné et rebelle. On dit que c''est celui à qui Dhū l-Kifl se porta garant que, s''il se repentait et revenait, il entrerait au Paradis, et il fut appelé pour cela Dhū l-Kifl.'
+      en: 'The story of al-Yasa'', upon him be peace
+
+
+        Allah the Exalted mentioned him with the prophets in Surat al-An''am, in His words {And Isma''il, al-Yasa'', Yunus and Lut: each We favoured above the worlds}. And He, the Exalted, said in Surat Sad: {And mention Isma''il, al-Yasa'' and Dhu l-Kifl: all are among the best}. Ishaq ibn Bishr Abu Hudhayfa said: Sa''id informed us, from Qatada, from al-Hasan, who said: after Ilyas it was al-Yasa'', upon them both be peace. He stayed as long as Allah willed that he stay, calling them to Allah, holding fast to the way of Ilyas and his Law, until Allah, Mighty and Majestic, took him to Himself. Then evil successors followed him among them, the innovations and sins grew great among them, the tyrants multiplied, and they killed the prophets. There was among them an obstinate, rebellious king. It is said that he is the one to whom Dhu l-Kifl stood surety that, if he repented and turned back, he would enter the Garden, and for this he was called Dhu l-Kifl.'
+      id: 'Kisah al-Yasa'' ''alaihissalam
+
+
+        Allah Ta''ala menyebutkannya bersama para nabi dalam surah al-An''am, dalam firman-Nya {Dan Isma''il, al-Yasa'', Yunus, dan Luth; masing-masing Kami lebihkan di atas semesta alam}. Dan Allah Ta''ala berfirman dalam surah Shad: {Dan ingatlah Isma''il, al-Yasa'', dan Dzulkifli: semuanya termasuk orang-orang yang terbaik}. Ishaq bin Bisyr Abu Hudzaifah berkata: Sa''id memberitakan kepada kami, dari Qatadah, dari al-Hasan, ia berkata: sesudah Ilyas adalah al-Yasa'' ''alaihimassalam. Ia tinggal selama Allah kehendaki ia tinggal, menyeru mereka kepada Allah, berpegang teguh pada jalan Ilyas dan syariatnya, hingga Allah ''Azza wa Jalla mencabutnya kepada-Nya. Kemudian datang di tengah mereka pengganti-pengganti yang buruk, menjadi besar di tengah mereka perkara-perkara baru dan dosa-dosa, banyaklah para penindas, dan mereka membunuh para nabi. Di tengah mereka ada seorang raja yang keras kepala lagi melampaui batas. Dikatakan bahwa dialah yang Dzulkifli menjamin baginya, jika ia bertobat dan kembali, ia masuk surga, maka ia dinamakan Dzulkifli.'
+  - kind: variant
+    folded: true
+    page: 4
+    quran_refs: []
+    text_ar: قال محمد بن إسحاق هو اليسع بن أخطوب. وقال الحافظ أبو القسم بن عساكر في حرف الياء من تاريخه اليسع وهو الأسباط بن عدي بن شوتلم بن أفراثيم بن يوسف بن يعقوب بن إسحاق بن إبراهيم الخليل * ويقال هو ابن عم الياس النبي عليهما السلام. ويقال كان مستخفيا معه بجبل قاسيون من ملك بعلبكّ ثم ذهب معه اليها فلما رفع الياس خلفه اليسع في قومه ونبأه الله بعده. ذكر ذلك عبد المنعم بن إدريس عن أبيه عن وهب بن منبه. قال وقال غيره وكان ببانياس. ثم ذكر ابن عساكر قراءة من قرأ اليسع بالتخفيف وبالتشديد ومن قرأ والليسع وهو اسم واحد لنبي من الأنبياء * قلت قد قدمنا قصة ذا الكفل بعد قصة أيوب عليهما السلام لأنه قد قيل إنه ابن أيوب فالله أعلم
+    text:
+      fr: 'Muḥammad ibn Isḥāq a dit : c''est al-Yasaʿ ibn Akhṭūb. Le mémorisateur Abū l-Qāsim ibn ʿAsākir a dit, à la lettre yāʾ de son Histoire : al-Yasaʿ, et c''est al-Asbāṭ ibn ʿAdī ibn Shūtalam ibn Afrāthīm ibn Yūsuf ibn Yaʿqūb ibn Isḥāq ibn Ibrāhīm, l''ami intime. On dit qu''il est le fils de l''oncle paternel du prophète Ilyās, sur eux deux la paix. On dit qu''il était caché avec lui au mont Qāsiyūn, à cause du roi de Baʿlabakk, puis qu''il alla avec lui à cette ville. Quand Ilyās fut élevé, al-Yasaʿ lui succéda auprès de son peuple, et Allah le fit prophète après lui. ʿAbd al-Munʿim ibn Idrīs l''a mentionné d''après son père, d''après Wahb ibn Munabbih. Il dit : et un autre a dit : il était à Bāniyās. Puis Ibn ʿAsākir a mentionné la lecture de ceux qui ont lu « al-Yasaʿ » sans doublement et avec doublement, et de ceux qui ont lu « al-Laysaʿ » : c''est le nom d''un seul prophète d''entre les prophètes. Je dis : nous avons donné plus haut l''histoire de Dhū l-Kifl après celle d''Ayyūb, sur eux deux la paix, parce qu''on a dit qu''il était le fils d''Ayyūb. Allah sait mieux.'
+      en: 'Muhammad ibn Ishaq said: he is al-Yasa'' ibn Akhtub. The hafiz Abu l-Qasim ibn ''Asakir said, under the letter ya'' of his History: al-Yasa'', and he is al-Asbat ibn ''Adi ibn Shutalam ibn Afrathim ibn Yusuf ibn Ya''qub ibn Ishaq ibn Ibrahim, the close friend. It is said that he is the son of the paternal uncle of the prophet Ilyas, upon them both be peace. It is said that he was hiding with him on Mount Qasiyun from the king of Ba''labakk, then went with him to it. When Ilyas was raised up, al-Yasa'' succeeded him among his people, and Allah made him a prophet after him. ''Abd al-Mun''im ibn Idris mentioned that from his father, from Wahb ibn Munabbih. He said: and another said: he was at Baniyas. Then Ibn ''Asakir mentioned the reading of those who read "al-Yasa''" without doubling and with doubling, and of those who read "al-Laysa''": it is one name for one prophet of the prophets. I say: we gave the story of Dhu l-Kifl before, after the story of Ayyub, upon them both be peace, because it has been said that he is the son of Ayyub. Allah knows best.'
+      id: 'Muhammad bin Ishaq berkata: ia al-Yasa'' bin Akhthub. Al-Hafizh Abul Qasim bin ''Asakir berkata pada huruf ya'' dari Tarikh-nya: al-Yasa'', dan ia al-Asbath bin ''Adi bin Syutalam bin Afratsim bin Yusuf bin Ya''qub bin Ishaq bin Ibrahim al-Khalil. Dikatakan bahwa ia anak paman Nabi Ilyas ''alaihimassalam. Dikatakan bahwa ia bersembunyi bersamanya di gunung Qasiyun dari raja Ba''labakk, kemudian pergi bersamanya ke sana. Ketika Ilyas diangkat, al-Yasa'' menggantikannya di tengah kaumnya, dan Allah menjadikannya nabi sesudahnya. ''Abdul Mun''im bin Idris menyebutkan itu dari bapaknya, dari Wahb bin Munabbih. Ia berkata: dan yang lain berkata: ia berada di Baniyas. Kemudian Ibnu ''Asakir menyebutkan bacaan orang yang membaca "al-Yasa''" dengan ringan dan dengan tasydid, dan yang membaca "al-Laisa''": ia satu nama bagi seorang nabi dari para nabi. Aku berkata: kami telah mendahulukan kisah Dzulkifli sesudah kisah Ayyub ''alaihimassalam, karena dikatakan bahwa ia putra Ayyub. Allah lebih mengetahui.'
+  quiz:
+  - block: 0
+    question:
+      ar: في أي سورتين ذكر اليسع؟
+      fr: Dans quelles sourates al-Yasaʿ est-il mentionné ?
+      en: In which suras is al-Yasa' mentioned?
+      id: Dalam surah apakah al-Yasa' disebutkan?
+    options:
+      ar:
+      - الأنعام وص
+      - البقرة والكهف
+      - يوسف وهود
+      - مريم وطه
+      fr:
+      - Al-Anʿām et Ṣād
+      - Al-Baqara et al-Kahf
+      - Yūsuf et Hūd
+      - Maryam et Ṭā Hā
+      en:
+      - Al-An'am and Sad
+      - Al-Baqara and al-Kahf
+      - Yusuf and Hud
+      - Maryam and Ta Ha
+      id:
+      - Al-An'am dan Shad
+      - Al-Baqarah dan al-Kahf
+      - Yusuf dan Hud
+      - Maryam dan Thaha
+  - block: 0
+    question:
+      ar: بعد أي نبي كان اليسع؟
+      fr: Après quel prophète vint al-Yasaʿ ?
+      en: After which prophet did al-Yasa' come?
+      id: Sesudah nabi siapakah al-Yasa' datang?
+    options:
+      ar:
+      - إلياس
+      - نوح
+      - عيسى
+      - لوط
+      fr:
+      - Ilyās
+      - Nūḥ
+      - ʿĪsā
+      - Lūṭ
+      en:
+      - Ilyas
+      - Nuh
+      - '''Isa'
+      - Lut
+      id:
+      - Ilyas
+      - Nuh
+      - '''Isa'
+      - Luth
+  - block: 0
+    question:
+      ar: بماذا كان اليسع مستمسكا في دعوته؟
+      fr: À quoi al-Yasaʿ était-il attaché dans son appel ?
+      en: What did al-Yasa' hold fast to in his call?
+      id: Pada apakah al-Yasa' berpegang teguh dalam dakwahnya?
+    options:
+      ar:
+      - بمنهاج إلياس وشريعته
+      - بأمر ملك بعلبك
+      - بعادات قومه
+      - بكتاب جديد
+      fr:
+      - À la voie d'Ilyās et à sa Loi
+      - À l'ordre du roi de Baʿlabakk
+      - Aux coutumes de son peuple
+      - À un livre nouveau
+      en:
+      - To the way of Ilyas and his Law
+      - To the command of the king of Ba'labakk
+      - To the customs of his people
+      - To a new book
+      id:
+      - Pada jalan Ilyas dan syariatnya
+      - Pada perintah raja Ba'labakk
+      - Pada adat kaumnya
+      - Pada kitab baru
+- id: alyasa.02
+  title:
+    ar: سلب التابوت
+    fr: La perte du coffre
+    en: The loss of the ark
+    id: Hilangnya tabut
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 5
+    quran_refs: []
+    text_ar: §فصل§ قال ابن جرير وغيره ثم مرج أمر بنى إسرائيل وعظمت منهم الخطوب والخطايا وقتلوا من قتلوا من الأنبياء وسلط الله عليهم بدل الأنبياء ملوكا جبارين يظلمونهم ويسفكون دماءهم وسلط الله عليهم الأعداء من غيرهم أيضا وكانوا إذا قاتلوا أحدا من الأعداء يكون معهم تابوت الميثاق الّذي كان في قبة الزمان كما تقدم ذكره فكانوا ينصرون ببركته وبما جعل الله فيه من السكينة والبقية مما ترك آل موسى وآل هارون فلما كان في بعض حرويهم مع أهل غزة وعسقلان غلبوهم وقهروهم على أخذه فانتزعوه من أيديهم فلما علم بذلك ملك بنى إسرائيل في ذلك الزمان مالت عنقه فمات كمدا وبقي بنو إسرائيل كالغنم بلا راع حتى بعث الله فيهم نبيا من الأنبياء يقال له شمويل فطلبوا منه أن يقيم لهم ملكا ليقاتلوا معه الأعداء فكان من أمرهم ما سنذكره مما قص الله في كتابه.
+    text:
+      fr: 'Section
+
+
+        Ibn Jarīr et d''autres ont dit : puis l''affaire des fils d''Israël se troubla. Les malheurs et les péchés devinrent énormes chez eux, et ils tuèrent ceux des prophètes qu''ils tuèrent. Allah leur imposa, à la place des prophètes, des rois tyranniques qui les opprimaient et versaient leur sang. Allah leur imposa aussi les ennemis venus d''ailleurs. Quand ils combattaient un ennemi, ils avaient avec eux le coffre de l''engagement, qui était dans la tente du temps, comme on l''a mentionné plus haut. Ils recevaient la victoire par sa bénédiction et par ce qu''Allah y avait mis de quiétude, et par le reste de ce qu''avaient laissé la famille de Mūsā et la famille de Hārūn. Dans une de leurs guerres avec les gens de Gaza et de ʿAsqalān, ceux-ci les vainquirent, les forcèrent à le livrer et le leur arrachèrent des mains. Quand le roi des fils d''Israël, en ce temps, le sut, son cou pencha, et il mourut de chagrin. Les fils d''Israël restèrent comme des brebis sans berger, jusqu''à ce qu''Allah envoyât parmi eux un prophète d''entre les prophètes, appelé Shamwīl. Ils lui demandèrent de leur établir un roi, pour combattre avec lui les ennemis. Il en fut d''eux ce que nous mentionnerons, de ce qu''Allah a raconté dans Son livre.'
+      en: 'Section
+
+
+        Ibn Jarir and others said: then the affair of the children of Israel fell into disorder. The calamities and the sins grew great among them, and they killed those of the prophets whom they killed. Allah set over them, in place of the prophets, tyrannical kings who wronged them and shed their blood. Allah set over them also the enemies from others than themselves. When they fought any of the enemies, they had with them the ark of the covenant, which was in the tent of time, as was mentioned before. They were given victory by its blessing and by what Allah had put in it of tranquillity, and the remnant of what the family of Musa and the family of Harun had left. In one of their wars with the people of Gaza and ''Asqalan, these overcame them, forced them to give it up and tore it from their hands. When the king of the children of Israel in that time knew of it, his neck bent, and he died of grief. The children of Israel remained like sheep without a shepherd, until Allah sent among them a prophet of the prophets called Shamwil. They asked him to set up a king for them, to fight the enemies with him. There was of their affair what we will mention, of what Allah has told in His book.'
+      id: 'Pasal
+
+
+        Ibnu Jarir dan lainnya berkata: kemudian kacaulah perkara Bani Israil. Menjadi besar musibah dan dosa di tengah mereka, dan mereka membunuh siapa yang mereka bunuh dari para nabi. Allah menguasakan atas mereka, sebagai ganti para nabi, raja-raja yang bengis yang menzalimi mereka dan menumpahkan darah mereka. Allah juga menguasakan atas mereka musuh-musuh dari selain mereka. Apabila mereka memerangi seorang musuh, bersama mereka ada tabut perjanjian yang berada dalam kemah zaman, sebagaimana telah disebutkan. Mereka diberi kemenangan dengan berkahnya dan dengan apa yang Allah jadikan di dalamnya berupa ketenangan, dan sisa dari apa yang ditinggalkan keluarga Musa dan keluarga Harun. Dalam salah satu peperangan mereka dengan penduduk Gaza dan ''Asqalan, mereka dikalahkan dan dipaksa menyerahkannya, lalu ia direbut dari tangan mereka. Ketika raja Bani Israil pada zaman itu mengetahuinya, lehernya terkulai lalu ia mati karena sedih. Bani Israil tinggal seperti domba tanpa gembala, hingga Allah mengutus di tengah mereka seorang nabi dari para nabi yang disebut Syamwil. Mereka memintanya agar mengangkat bagi mereka seorang raja untuk memerangi musuh bersamanya. Maka terjadilah dari perkara mereka apa yang akan kami sebutkan, dari apa yang Allah kisahkan dalam Kitab-Nya.'
+  - kind: discussion
+    folded: true
+    page: 5
+    quran_refs: []
+    text_ar: قال ابن جرير فكان من وفاة يوشع بن نون الى أن بعث الله عز وجل شمويل بن بالي أربعمائة سنة وستون سنة * ثم ذكر تفصيلها بمدد الملوك الذين ملكوا عليهم وسماهم واحدا واحدا تركنا ذكرهم قصدا *
+    text:
+      fr: 'Ibn Jarīr a dit : il y eut, de la mort de Yūshaʿ ibn Nūn jusqu''à ce qu''Allah, Puissant et Majestueux, envoyât Shamwīl ibn Bālī, quatre cent soixante ans. Puis il en a mentionné le détail, avec les durées des rois qui régnèrent sur eux, et il les a nommés un par un. Nous avons laissé leur mention à dessein.'
+      en: 'Ibn Jarir said: there were, from the death of Yusha'' ibn Nun until Allah, Mighty and Majestic, sent Shamwil ibn Bali, four hundred and sixty years. Then he mentioned the detail of it, with the lengths of the kings who reigned over them, and named them one by one. We left out their mention on purpose.'
+      id: 'Ibnu Jarir berkata: dari wafatnya Yusya'' bin Nun hingga Allah ''Azza wa Jalla mengutus Syamwil bin Bali ada empat ratus enam puluh tahun. Kemudian ia menyebutkan rinciannya dengan masa raja-raja yang memerintah mereka dan menyebutkan nama mereka satu per satu. Kami sengaja meninggalkan penyebutan mereka.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا كان مع بني إسرائيل إذا قاتلوا الأعداء؟
+      fr: Qu'avaient avec eux les fils d'Israël quand ils combattaient ?
+      en: What did the children of Israel have with them when they fought?
+      id: Apa yang ada bersama Bani Israil ketika mereka berperang?
+    options:
+      ar:
+      - تابوت الميثاق
+      - عصا موسى
+      - خاتم سليمان
+      - قميص يوسف
+      fr:
+      - Le coffre de l'engagement
+      - Le bâton de Mūsā
+      - L'anneau de Sulaymān
+      - La tunique de Yūsuf
+      en:
+      - The ark of the covenant
+      - The staff of Musa
+      - The ring of Sulayman
+      - The shirt of Yusuf
+      id:
+      - Tabut perjanjian
+      - Tongkat Musa
+      - Cincin Sulaiman
+      - Baju Yusuf
+  - block: 0
+    question:
+      ar: من انتزع التابوت من بني إسرائيل؟
+      fr: Qui arracha le coffre aux fils d'Israël ?
+      en: Who tore the ark from the children of Israel?
+      id: Siapakah yang merebut tabut dari Bani Israil?
+    options:
+      ar:
+      - أهل غزة وعسقلان
+      - أهل مصر
+      - أهل مدين
+      - أهل سبأ
+      fr:
+      - Les gens de Gaza et de ʿAsqalān
+      - Les gens d'Égypte
+      - Les gens de Madyan
+      - Les gens de Sabaʾ
+      en:
+      - The people of Gaza and 'Asqalan
+      - The people of Egypt
+      - The people of Madyan
+      - The people of Saba'
+      id:
+      - Penduduk Gaza dan 'Asqalan
+      - Penduduk Mesir
+      - Penduduk Madyan
+      - Penduduk Saba'
+  - block: 0
+    question:
+      ar: ماذا طلب بنو إسرائيل من نبيهم شمويل؟
+      fr: Que demandèrent les fils d'Israël à leur prophète Shamwīl ?
+      en: What did the children of Israel ask of their prophet Shamwil?
+      id: Apa yang diminta Bani Israil dari nabi mereka Syamwil?
+    options:
+      ar:
+      - أن يقيم لهم ملكا يقاتلون معه
+      - أن يبني لهم سفينة
+      - أن يرجعهم إلى مصر
+      - أن يحفر لهم بئرا
+      fr:
+      - De leur établir un roi pour combattre avec lui
+      - De leur construire un bateau
+      - De les ramener en Égypte
+      - De leur creuser un puits
+      en:
+      - To set up a king for them to fight with
+      - To build them a ship
+      - To take them back to Egypt
+      - To dig them a well
+      id:
+      - Mengangkat raja untuk berperang bersamanya
+      - Membuatkan mereka kapal
+      - Mengembalikan mereka ke Mesir
+      - Menggalikan mereka sumur

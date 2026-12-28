@@ -1,0 +1,210 @@
+format: halaqa-anbiya/1
+prophet:
+  id: idris
+  order: 2
+  title:
+    ar: إدريس عليه السلام
+    fr: Idris (Hénoch)
+    en: Idris (Enoch)
+    id: Idris
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 1, p. 99-100, Le Caire 1348 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-27'
+    license: CC-BY-SA-4.0
+episodes:
+- id: idris.01
+  title:
+    ar: إدريس عليه السلام
+    fr: Un lieu élevé
+    en: A high place
+    id: Tempat yang tinggi
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 99
+    quran_refs:
+    - 19:56-57
+    text_ar: §ذكر إدريس عليه السلام§ قال الله تعالى ﴿وَاُذْكُرْ فِي الْكِتابِ إِدْرِيسَ إِنَّهُ كانَ صِدِّيقاً نَبِيًّا * وَرَفَعْناهُ مَكاناً عَلِيًّا﴾ فإدريس عليه السلام قد أثنى الله عليه ووصفه بالنّبوّة والصديقية وهو خنوح هذا وهو في عمود نسب رسول الله ﷺ على ما ذكره غير واحد من علماء النسب. وكان أول بنى آدم أعطى النبوة بعد آدم وشيث عليهما السلام * وذكر ابن إسحاق أنه أول من خط بالقلم وقد أدرك من حياة آدم ثلاثمائة سنة وثماني سنين.
+    text:
+      fr: 'Mention d''Idrīs, sur lui la paix
+
+
+        Allah le Très-Haut a dit : {Et mentionne dans le Livre Idrīs. C''était un véridique, un prophète. Et Nous l''avons élevé à un lieu élevé}. Allah a fait l''éloge d''Idrīs, sur lui la paix, et l''a décrit par la prophétie et la véracité. C''est lui ce Khanūḥ [lire : Khanūkh]. Il est dans la lignée directe du Messager d''Allah, qu''Allah prie sur lui et le salue, selon ce qu''ont mentionné plus d''un parmi les savants de la généalogie. Il fut le premier des fils d''Ādam à recevoir la prophétie après Ādam et Shīth, sur eux deux la paix. Ibn Isḥāq a mentionné qu''il fut le premier à écrire avec le calame, et qu''il vécut trois cent huit ans du vivant d''Ādam.'
+      en: 'Mention of Idris, upon him be peace
+
+
+        Allah the Exalted said: {And mention Idris in the Book. He was a truthful one, a prophet. And We raised him to a high place}. Allah has praised Idris, upon him be peace, and described him with prophethood and truthfulness. He is this Khanuh [read: Khanukh]. He is in the direct line of descent of the Messenger of Allah, may Allah bless him and grant him peace, according to what more than one of the scholars of genealogy mentioned. He was the first of the children of Adam to be given prophethood after Adam and Shith, upon them both be peace. Ibn Ishaq mentioned that he was the first to write with the pen, and that he lived three hundred and eight years during Adam''s lifetime.'
+      id: 'Penyebutan Idris ''alaihissalam
+
+
+        Allah Ta''ala berfirman: {Dan sebutkanlah Idris di dalam Kitab. Sesungguhnya ia seorang yang sangat benar, seorang nabi. Dan Kami mengangkatnya ke tempat yang tinggi}. Allah telah memuji Idris ''alaihissalam serta menyifatinya dengan kenabian dan kebenaran. Dialah Khanuh [baca: Khanukh] ini. Ia berada dalam garis nasab Rasulullah shallallahu ''alaihi wa sallam, menurut yang disebutkan oleh lebih dari satu ulama nasab. Ia adalah anak Adam pertama yang diberi kenabian setelah Adam dan Syits ''alaihimassalam. Ibnu Ishaq menyebutkan bahwa ia orang pertama yang menulis dengan pena, dan ia mendapati masa hidup Adam selama tiga ratus delapan tahun.'
+  - kind: variant
+    folded: true
+    page: 99
+    quran_refs: []
+    text_ar: وقد قال طائفة من الناس إنه المشار اليه في حديث معاوية بن الحكم السلمي لما سأل رسول الله ﷺ عن الخط بالرمل فقال إنه كان نبي يخط به فمن وافق خطه فذاك * ويزعم كثير من علماء التفسير والأحكام أنه أول من تكلم في ذلك ويسمونه هرمس الهرامسة ويكذبون عليه أشياء كثيرة كما كذبوا على غيره من الأنبياء والعلماء والحكماء والأولياء *
+    text:
+      fr: 'Un groupe de gens a dit que c''est à lui que fait allusion le hadith de Muʿāwiya ibn al-Ḥakam as-Sulamī, quand il interrogea le Messager d''Allah, qu''Allah prie sur lui et le salue, sur le tracé dans le sable. Il dit : « Il y avait un prophète qui faisait ce tracé. Celui dont le tracé s''accorde avec le sien, c''est cela. » Beaucoup de savants du Tafsīr et des jugements prétendent qu''il fut le premier à parler de cela. Ils l''appellent Hermès des Hermès et lui attribuent beaucoup de mensonges, comme ils ont menti au sujet d''autres que lui, prophètes, savants, sages et alliés d''Allah.'
+      en: 'A group of people said that he is the one alluded to in the hadith of Mu''awiya ibn al-Hakam as-Sulami, when he asked the Messenger of Allah, may Allah bless him and grant him peace, about drawing lines in the sand. He said: "There was a prophet who used to draw them. Whoever''s lines agree with his lines, that is it." Many of the scholars of Tafsir and of rulings claim that he was the first to speak of that. They call him Hermes of the Hermeses and tell many lies about him, as they have lied about others: prophets, scholars, sages and allies of Allah.'
+      id: 'Sekelompok orang berkata bahwa dialah yang diisyaratkan dalam hadis Mu''awiyah bin al-Hakam as-Sulami, ketika ia bertanya kepada Rasulullah shallallahu ''alaihi wa sallam tentang membuat garis di pasir. Beliau bersabda: "Dahulu ada seorang nabi yang membuat garis itu. Siapa yang garisnya sesuai dengan garisnya, maka itulah." Banyak ulama tafsir dan hukum mengklaim bahwa ia orang pertama yang berbicara tentang hal itu. Mereka menamainya Hermes dari segala Hermes dan berdusta atasnya dalam banyak hal, sebagaimana mereka berdusta atas yang lain dari kalangan nabi, ulama, ahli hikmah, dan wali.'
+  - kind: text
+    folded: false
+    page: 99
+    quran_refs:
+    - '19:57'
+    text_ar: وقوله تعالى ﴿وَرَفَعْناهُ مَكاناً عَلِيًّا﴾ هو كما ثبت في الصحيحين في حديث الاسراء أن رسول الله ﷺ مرّ به وهو في السماء الرابعة *
+    text:
+      fr: 'La parole du Très-Haut : {Et Nous l''avons élevé à un lieu élevé}, c''est comme il est établi dans les deux Ṣaḥīḥ, dans le hadith du voyage nocturne : le Messager d''Allah, qu''Allah prie sur lui et le salue, passa près de lui alors qu''il était au quatrième ciel.'
+      en: 'The saying of the Exalted: {And We raised him to a high place}, is as is established in the two Sahihs, in the hadith of the night journey: the Messenger of Allah, may Allah bless him and grant him peace, passed by him while he was in the fourth heaven.'
+      id: 'Firman Allah Ta''ala: {Dan Kami mengangkatnya ke tempat yang tinggi}, adalah sebagaimana yang telah tetap dalam dua kitab Shahih, dalam hadis Isra'': bahwa Rasulullah shallallahu ''alaihi wa sallam melewatinya ketika ia berada di langit keempat.'
+  - kind: israiliyyat
+    folded: true
+    page: 99
+    quran_refs:
+    - '19:57'
+    - '19:57'
+    text_ar: وقد روى ابن جرير عن يونس عن عبد الأعلى عن ابن وهب عن جرير بن حازم عن الأعمش عن شمر بن عطية عن هلال بن يساف قال سأل ابن عباس كعبا وأنا حاضر فقال له ما قول الله تعالى لإدريس ﴿وَرَفَعْناهُ مَكاناً عَلِيًّا﴾ فقال كعب أما إدريس فان الله أوحى اليه انى أرفع لك كل يوم مثل جميع عمل بنى آدم (لعله من أهل زمانه) فأحب أن يزداد عملا فأتاه خليل له من الملائكة فقال إن الله أوحى الى كذا وكذا فكلّم ملك الموت حتى أزداد عملا فحمله بين جناحيه ثم صعد به الى السماء فلما كان في السماء الرابعة تلقاه ملك الموت منحدرا فكلم ملك الموت في الّذي كلمه فيه إدريس فقال وأين إدريس قال هو ذا على ظهري فقال ملك الموت فالعجب بعثت وقيل لي اقبض روح إدريس في السماء الرابعة فجعلت أقول كيف أقبض روحه في السماء الرابعة وهو في الأرض فقبض روحه هناك فذلك قول الله عز وجل ﴿وَرَفَعْناهُ مَكاناً عَلِيًّا﴾ ورواه ابن أبى حاتم عند تفسيرها * وعنده فقال لذلك الملك سل لي ملك الموت كم بقي من عمري فسأله وهو معه كم بقي من عمره فقال لا أدرى حتى انظر فنظر فقال إنك لتسألني عن رجل ما بقي من عمره الا طرفة عين فنظر الملك الى تحت جناحه الى إدريس فإذا هو قد قبض وهو لا يشعر * وهذا من الإسرائيليات وفي بعضه نكارة.
+    text:
+      fr: 'Ibn Jarīr a rapporté, d''après Yūnus, d''après ʿAbd al-Aʿlā, d''après Ibn Wahb, d''après Jarīr ibn Ḥāzim, d''après al-Aʿmash, d''après Shimr ibn ʿAṭiyya, d''après Hilāl ibn Yasāf, qui a dit : Ibn ʿAbbās interrogea Kaʿb en ma présence et lui dit : Que signifie la parole d''Allah le Très-Haut à propos d''Idrīs : {Et Nous l''avons élevé à un lieu élevé} ? Kaʿb dit : Quant à Idrīs, Allah lui révéla : J''élève pour toi chaque jour autant que toutes les œuvres des fils d''Ādam (peut-être ceux de son temps). Il voulut alors augmenter ses œuvres. Un ami à lui parmi les anges vint à lui. Il lui dit : Allah m''a révélé telle et telle chose. Parle donc à l''ange de la mort, pour que j''augmente mes œuvres. L''ange le porta entre ses ailes, puis monta avec lui au ciel. Quand il fut au quatrième ciel, l''ange de la mort le rencontra en descendant. Il lui parla de ce dont Idrīs lui avait parlé. L''ange de la mort dit : Et où est Idrīs ? Il dit : Le voici sur mon dos. L''ange de la mort dit : Quelle chose étonnante ! J''ai été envoyé et on m''a dit : Prends l''âme d''Idrīs au quatrième ciel. Et je me disais : Comment prendrais-je son âme au quatrième ciel alors qu''il est sur la terre ? Il prit son âme là-bas. C''est la parole d''Allah, puissant et majestueux : {Et Nous l''avons élevé à un lieu élevé}.
+
+
+        Ibn Abī Ḥātim l''a rapporté dans l''explication de ce verset. Chez lui, il dit à cet ange : Demande pour moi à l''ange de la mort combien il reste de ma vie. Il le lui demanda, alors qu''Idrīs était avec lui : Combien reste-t-il de sa vie ? Il dit : Je ne sais pas avant d''avoir regardé. Il regarda et dit : Tu m''interroges sur un homme dont il ne reste de la vie qu''un clin d''œil. L''ange regarda sous son aile vers Idrīs, et voici qu''il était mort sans s''en rendre compte. Cela fait partie des récits israélites, et il y a dans une partie quelque chose d''inadmissible.'
+      en: 'Ibn Jarir reported, from Yunus, from ''Abd al-A''la, from Ibn Wahb, from Jarir ibn Hazim, from al-A''mash, from Shimr ibn ''Atiyya, from Hilal ibn Yasaf, who said: Ibn ''Abbas asked Ka''b while I was present and said to him: What is the saying of Allah the Exalted about Idris: {And We raised him to a high place}? Ka''b said: As for Idris, Allah revealed to him: I raise for you every day the like of all the deeds of the children of Adam (perhaps those of his time). So he wished to increase in deeds. A close friend of his among the angels came to him. He said: Allah has revealed to me such and such. So speak to the angel of death, so that I may increase in deeds. The angel carried him between his wings, then went up with him to heaven. When he was in the fourth heaven, the angel of death met him on his way down. He spoke to the angel of death about what Idris had spoken to him about. He said: And where is Idris? He said: Here he is on my back. The angel of death said: How amazing! I was sent and told: Take the soul of Idris in the fourth heaven. And I kept saying: How shall I take his soul in the fourth heaven when he is on the earth? He took his soul there. That is the saying of Allah, mighty and majestic: {And We raised him to a high place}.
+
+
+        Ibn Abi Hatim reported it in explaining this verse. In his version he said to that angel: Ask the angel of death for me how much is left of my life. He asked him, while Idris was with him: How much is left of his life? He said: I do not know until I look. He looked and said: You are asking me about a man of whose life there is left only the blink of an eye. The angel looked under his wing at Idris, and there he was, already taken without his being aware. This is one of the Israelite reports, and there is something objectionable in part of it.'
+      id: 'Ibnu Jarir meriwayatkan dari Yunus, dari ''Abdul A''la, dari Ibnu Wahb, dari Jarir bin Hazim, dari al-A''masy, dari Syimr bin ''Athiyyah, dari Hilal bin Yasaf, ia berkata: Ibnu ''Abbas bertanya kepada Ka''b ketika aku hadir, katanya: Apakah maksud firman Allah Ta''ala tentang Idris: {Dan Kami mengangkatnya ke tempat yang tinggi}? Ka''b berkata: Adapun Idris, Allah mewahyukan kepadanya: Aku mengangkat untukmu setiap hari seperti seluruh amal anak-anak Adam (barangkali yang sezaman dengannya). Maka ia ingin menambah amal. Seorang sahabat karibnya dari kalangan malaikat datang kepadanya. Ia berkata: Allah telah mewahyukan kepadaku begini dan begitu. Maka bicaralah kepada malaikat maut agar aku dapat menambah amal. Malaikat itu membawanya di antara kedua sayapnya, kemudian naik bersamanya ke langit. Ketika ia berada di langit keempat, malaikat maut menemuinya sedang turun. Ia berbicara kepada malaikat maut tentang apa yang dibicarakan Idris kepadanya. Ia berkata: Di mana Idris? Ia menjawab: Ini dia di punggungku. Malaikat maut berkata: Sungguh mengherankan! Aku diutus dan dikatakan kepadaku: Cabutlah ruh Idris di langit keempat. Aku pun berkata: Bagaimana aku mencabut ruhnya di langit keempat sedangkan ia di bumi? Maka ia mencabut ruhnya di sana. Itulah firman Allah ''azza wa jalla: {Dan Kami mengangkatnya ke tempat yang tinggi}.
+
+
+        Ibnu Abi Hatim meriwayatkannya ketika menafsirkan ayat ini. Dalam riwayatnya, ia berkata kepada malaikat itu: Tanyakanlah untukku kepada malaikat maut berapa sisa umurku. Ia pun bertanya kepadanya, sedangkan Idris bersamanya: Berapa sisa umurnya? Ia berkata: Aku tidak tahu sebelum aku melihat. Ia melihat lalu berkata: Engkau bertanya kepadaku tentang seorang laki-laki yang umurnya tidak tersisa kecuali sekejap mata. Malaikat itu melihat ke bawah sayapnya kepada Idris, ternyata ia telah dicabut nyawanya tanpa merasakannya. Ini termasuk kisah Israiliyat, dan pada sebagiannya ada kemungkaran.'
+  - kind: variant
+    folded: true
+    page: 100
+    quran_refs:
+    - '19:57'
+    - '19:57'
+    - '19:57'
+    text_ar: وقول ابن أبى نجيح عن مجاهد في قوله ﴿وَرَفَعْناهُ مَكاناً عَلِيًّا﴾ قال إدريس رفع ولم يمت كما رفع عيسى إن أراد أنه لم يمت الى الآن ففي هذا نظر وإن أراد أنه رفع حيا الى السماء ثم قبض هناك فلا ينافي ما تقدم عن كعب الأحبار والله أعلم * وقال العوفيّ عن ابن عباس في قوله ﴿وَرَفَعْناهُ مَكاناً عَلِيًّا﴾ رفع الى السماء السادسة فمات بها. وهكذا قال الضحاك. والحديث المتفق عليه من أنه في السماء الرابعة أصح وهو قول مجاهد وغير واحد * وقال الحسن البصري ﴿وَرَفَعْناهُ مَكاناً عَلِيًّا﴾ قال الى الجنة * وقال قائلون رفع في حياة أبيه يرد بن مهلاييل والله أعلم *
+    text:
+      fr: 'Quant à la parole d''Ibn Abī Najīḥ, d''après Mujāhid, sur Sa parole : {Et Nous l''avons élevé à un lieu élevé}, qui a dit : Idrīs fut élevé et n''est pas mort, comme ʿĪsā fut élevé : s''il a voulu dire qu''il n''est pas mort jusqu''à maintenant, c''est discutable. S''il a voulu dire qu''il fut élevé vivant au ciel, puis que son âme y fut prise, cela ne contredit pas ce qui a précédé d''après Kaʿb al-Aḥbār. Allah sait mieux.
+
+
+        Al-ʿAwfī a dit, d''après Ibn ʿAbbās, sur Sa parole : {Et Nous l''avons élevé à un lieu élevé} : il fut élevé au sixième ciel et y mourut. Aḍ-Ḍaḥḥāk a dit de même. Le hadith sur lequel il y a accord, selon lequel il est au quatrième ciel, est plus authentique. C''est ce qu''ont dit Mujāhid et plus d''un autre. Al-Ḥasan al-Baṣrī a dit : {Et Nous l''avons élevé à un lieu élevé}, c''est-à-dire au Paradis. D''autres ont dit : il fut élevé du vivant de son père, Yarad ibn Mahlāyīl. Allah sait mieux.'
+      en: 'As for the saying of Ibn Abi Najih, from Mujahid, about His saying: {And We raised him to a high place}, who said: Idris was raised and did not die, as ''Isa was raised: if he meant that he has not died until now, this is open to question. If he meant that he was raised alive to heaven, then his soul was taken there, it does not contradict what has preceded from Ka''b al-Ahbar. Allah knows best.
+
+
+        Al-''Awfi said, from Ibn ''Abbas, about His saying: {And We raised him to a high place}: he was raised to the sixth heaven and died there. Ad-Dahhak said the same. The hadith on which there is agreement, that he is in the fourth heaven, is more authentic. This is what Mujahid and more than one other said. Al-Hasan al-Basri said: {And We raised him to a high place}, that is, to Paradise. Others said: he was raised during the life of his father, Yarad ibn Mahlayil. Allah knows best.'
+      id: 'Adapun perkataan Ibnu Abi Najih dari Mujahid tentang firman-Nya: {Dan Kami mengangkatnya ke tempat yang tinggi}, ia berkata: Idris diangkat dan tidak mati sebagaimana ''Isa diangkat: jika yang ia maksud adalah bahwa ia belum mati hingga sekarang, maka ini perlu ditinjau. Jika yang ia maksud adalah bahwa ia diangkat hidup-hidup ke langit, kemudian dicabut ruhnya di sana, maka itu tidak bertentangan dengan apa yang telah lalu dari Ka''b al-Ahbar. Allah lebih mengetahui.
+
+
+        Al-''Aufi berkata dari Ibnu ''Abbas tentang firman-Nya: {Dan Kami mengangkatnya ke tempat yang tinggi}: ia diangkat ke langit keenam lalu mati di sana. Demikian pula perkataan adh-Dhahhak. Hadis yang disepakati bahwa ia berada di langit keempat lebih sahih. Itulah perkataan Mujahid dan lebih dari satu orang lainnya. Al-Hasan al-Bashri berkata: {Dan Kami mengangkatnya ke tempat yang tinggi}, yaitu ke surga. Yang lain berkata: ia diangkat pada masa hidup ayahnya, Yarad bin Mahlayil. Allah lebih mengetahui.'
+  - kind: discussion
+    folded: true
+    page: 100
+    quran_refs: []
+    text_ar: وقد زعم بعضهم أن إدريس لم يكن قبل نوح بل في زمان بنى إسرائيل * قال البخاري ويذكر عن ابن مسعود وابن عباس أن الياس هو إدريس واستأنسوا في ذلك بما جاء في حديث الزهري عن أنس في الاسراء انه لما مر به عليه السلام قال له مرحبا بالأخ الصالح والنبي الصالح ولم يقل كما قال آدم وإبراهيم مرحبا بالنبيّ الصالح والابن الصالح قالوا فلو كان في عمود نسبه لقال له كما قال له * وهذا لا يدل ولا بد لانه قد لا يكون الراويّ حفظه جيدا. أو لعله قاله له على سبيل الهضم والتواضع ولم ينتصب له في مقام الأبوة كما انتصب لآدم أبى البشر وإبراهيم الّذي هو خليل الرحمن وأكبر أولى العزم بعد محمد صلوات الله عليهم أجمعين *
+    text:
+      fr: 'Certains ont prétendu qu''Idrīs ne vécut pas avant Nūḥ, mais au temps des fils d''Isrāʾīl. Al-Bukhārī a dit : On mentionne d''après Ibn Masʿūd et Ibn ʿAbbās qu''Ilyās est Idrīs. Ils se sont appuyés pour cela sur ce qui est venu dans le hadith d''az-Zuhrī, d''après Anas, sur le voyage nocturne : quand il passa près de lui, sur lui la paix, il lui dit : Bienvenue au frère vertueux et au prophète vertueux. Il ne dit pas, comme Ādam et Ibrāhīm : Bienvenue au prophète vertueux et au fils vertueux. Ils ont dit : s''il était dans sa lignée directe, il lui aurait dit ce qu''eux deux lui ont dit.
+
+
+        Cela n''est pas une preuve nécessaire. Il se peut que le rapporteur ne l''ait pas bien retenu, ou peut-être le lui a-t-il dit par effacement et modestie, sans se placer devant lui au rang de père, comme se sont placés Ādam, le père des humains, et Ibrāhīm, qui est l''ami intime du Tout-Miséricordieux et le plus grand des messagers doués de résolution après Muḥammad, qu''Allah prie sur eux tous.'
+      en: 'Some have claimed that Idris was not before Nuh, but in the time of the Children of Israel. Al-Bukhari said: It is mentioned from Ibn Mas''ud and Ibn ''Abbas that Ilyas is Idris. They found support for that in what has come in the hadith of az-Zuhri, from Anas, on the night journey: when he passed by him, upon him be peace, he said to him: Welcome to the righteous brother and the righteous prophet. He did not say, as Adam and Ibrahim said: Welcome to the righteous prophet and the righteous son. They said: if he had been in his direct line of descent, he would have said to him what the two of them said to him.
+
+
+        This is not a necessary proof. It may be that the narrator did not retain it well, or perhaps he said it to him out of self-effacement and modesty, and did not present himself to him in the position of a father, as did Adam, the father of humankind, and Ibrahim, who is the close friend of the All-Merciful and the greatest of the messengers of firm resolve after Muhammad, may the blessings of Allah be upon them all.'
+      id: 'Sebagian orang mengklaim bahwa Idris bukan sebelum Nuh, melainkan pada zaman Bani Israil. Al-Bukhari berkata: Disebutkan dari Ibnu Mas''ud dan Ibnu ''Abbas bahwa Ilyas adalah Idris. Mereka menguatkan hal itu dengan apa yang datang dalam hadis az-Zuhri dari Anas tentang Isra'': ketika beliau melewatinya ''alaihissalam, ia berkata kepada beliau: Selamat datang saudara yang saleh dan nabi yang saleh. Ia tidak berkata seperti perkataan Adam dan Ibrahim: Selamat datang nabi yang saleh dan anak yang saleh. Mereka berkata: seandainya ia berada dalam garis nasab beliau, tentu ia mengatakan kepada beliau seperti yang dikatakan keduanya.
+
+
+        Ini tidak pasti menjadi dalil. Bisa jadi perawi tidak menghafalnya dengan baik, atau barangkali ia mengatakannya kepada beliau dengan merendahkan diri dan tawaduk, dan tidak menempatkan dirinya dalam kedudukan sebagai ayah sebagaimana Adam, bapak manusia, dan Ibrahim, yang merupakan kekasih ar-Rahman dan yang terbesar di antara para rasul ulul ''azmi setelah Muhammad, semoga shalawat Allah atas mereka semua.'
+  quiz:
+  - block: 0
+    question:
+      ar: بماذا وصف الله إدريس في القرآن؟
+      fr: Comment Allah décrit-Il Idrīs dans le Coran ?
+      en: How does Allah describe Idris in the Quran?
+      id: Bagaimana Allah menyifati Idris dalam Al-Quran?
+    options:
+      ar:
+      - بأنه صدّيق نبي
+      - بأنه ملك غني
+      - بأنه شاعر
+      - بأنه أول البشر
+      fr:
+      - Un véridique, un prophète
+      - Un roi riche
+      - Un poète
+      - Le premier être humain
+      en:
+      - A truthful one, a prophet
+      - A rich king
+      - A poet
+      - The first human being
+      id:
+      - Seorang yang sangat benar, seorang nabi
+      - Seorang raja yang kaya
+      - Seorang penyair
+      - Manusia pertama
+  - block: 0
+    question:
+      ar: ما أول شيء فعله إدريس، بحسب ابن إسحاق؟
+      fr: Selon Ibn Isḥāq, que fit Idrīs le premier ?
+      en: According to Ibn Ishaq, what was Idris the first to do?
+      id: Menurut Ibnu Ishaq, apa yang pertama kali dilakukan Idris?
+    options:
+      ar:
+      - الكتابة بالقلم
+      - بناء السفن
+      - صنع الحديد
+      - زراعة القمح
+      fr:
+      - Écrire avec le calame
+      - Construire des navires
+      - Travailler le fer
+      - Semer le blé
+      en:
+      - Write with the pen
+      - Build ships
+      - Work iron
+      - Sow wheat
+      id:
+      - Menulis dengan pena
+      - Membuat kapal
+      - Mengolah besi
+      - Menanam gandum
+  - block: 2
+    question:
+      ar: في أي سماء مرّ النبي ﷺ بإدريس؟
+      fr: À quel ciel le Prophète passa-t-il près d'Idrīs ?
+      en: In which heaven did the Prophet pass by Idris?
+      id: Di langit keberapa Nabi melewati Idris?
+    options:
+      ar:
+      - الرابعة
+      - الأولى
+      - الثانية
+      - السابعة
+      fr:
+      - Le quatrième
+      - Le premier
+      - Le deuxième
+      - Le septième
+      en:
+      - The fourth
+      - The first
+      - The second
+      - The seventh
+      id:
+      - Keempat
+      - Pertama
+      - Kedua
+      - Ketujuh

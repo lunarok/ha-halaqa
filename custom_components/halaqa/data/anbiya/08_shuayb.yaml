@@ -1,0 +1,1305 @@
+format: halaqa-anbiya/1
+prophet:
+  id: shuayb
+  order: 8
+  title:
+    ar: شعيب عليه السلام
+    fr: Shu'ayb
+    en: Shu'ayb
+    id: Syu'aib
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 1, p. 183-191, Le Caire 1348 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-27'
+    license: CC-BY-SA-4.0
+episodes:
+- id: shuayb.01
+  title:
+    ar: أهل مدين
+    fr: Les gens de Madyan
+    en: The people of Madyan
+    id: Penduduk Madyan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 183
+    quran_refs:
+    - 7:85-93
+    text_ar: §قصة مدين قوم شعيب عليه السلام§ قال الله تعالى في سورة الأعراف بعد قصة قوم لوط ﴿وَإِلى مَدْيَنَ أَخاهُمْ شُعَيْباً قالَ يا قَوْمِ اُعْبُدُوا اللهَ ما لَكُمْ مِنْ إِلهٍ غَيْرُهُ قَدْ جاءَتْكُمْ بَيِّنَةٌ مِنْ رَبِّكُمْ فَأَوْفُوا الْكَيْلَ وَالْمِيزانَ وَلا تَبْخَسُوا النّاسَ أَشْياءَهُمْ وَلا تُفْسِدُوا فِي الْأَرْضِ بَعْدَ إِصْلاحِها ذلِكُمْ خَيْرٌ لَكُمْ إِنْ كُنْتُمْ مُؤْمِنِينَ * وَلا تَقْعُدُوا بِكُلِّ صِراطٍ تُوعِدُونَ. وَتَصُدُّونَ عَنْ سَبِيلِ اللهِ مَنْ آمَنَ بِهِ وَتَبْغُونَها عِوَجاً وَاُذْكُرُوا إِذْ كُنْتُمْ قَلِيلاً فَكَثَّرَكُمْ وَاُنْظُرُوا كَيْفَ كانَ عاقِبَةُ الْمُفْسِدِينَ * وَإِنْ كانَ طائِفَةٌ مِنْكُمْ آمَنُوا بِالَّذِي أُرْسِلْتُ بِهِ وَطائِفَةٌ لَمْ يُؤْمِنُوا فَاصْبِرُوا حَتّى يَحْكُمَ اللهُ بَيْنَنا وَهُوَ خَيْرُ الْحاكِمِينَ * قالَ الْمَلَأُ الَّذِينَ اِسْتَكْبَرُوا مِنْ قَوْمِهِ لَنُخْرِجَنَّكَ يا شُعَيْبُ وَالَّذِينَ آمَنُوا مَعَكَ مِنْ قَرْيَتِنا أَوْ لَتَعُودُنَّ فِي مِلَّتِنا قالَ أَوَلَوْ كُنّا كارِهِينَ * قَدِ اِفْتَرَيْنا عَلَى اللهِ كَذِباً إِنْ عُدْنا فِي مِلَّتِكُمْ بَعْدَ إِذْ نَجّانَا اللهُ مِنْها وَما يَكُونُ لَنا أَنْ نَعُودَ فِيها إِلاّ أَنْ يَشاءَ اللهُ رَبُّنا وَسِعَ رَبُّنا كُلَّ شَيْءٍ عِلْماً. عَلَى اللهِ تَوَكَّلْنا رَبَّنَا اِفْتَحْ بَيْنَنا وَبَيْنَ قَوْمِنا بِالْحَقِّ وَأَنْتَ خَيْرُ الْفاتِحِينَ * وَقالَ الْمَلَأُ الَّذِينَ كَفَرُوا مِنْ قَوْمِهِ لَئِنِ اِتَّبَعْتُمْ شُعَيْباً إِنَّكُمْ إِذاً لَخاسِرُونَ * فَأَخَذَتْهُمُ الرَّجْفَةُ فَأَصْبَحُوا فِي دارِهِمْ جاثِمِينَ * الَّذِينَ كَذَّبُوا شُعَيْباً كَأَنْ لَمْ يَغْنَوْا فِيهَا الَّذِينَ كَذَّبُوا شُعَيْباً كانُوا هُمُ الْخاسِرِينَ * فَتَوَلّى عَنْهُمْ وَقالَ يا قَوْمِ لَقَدْ أَبْلَغْتُكُمْ رِسالاتِ رَبِّي وَنَصَحْتُ لَكُمْ فَكَيْفَ آسى عَلى قَوْمٍ كافِرِينَ﴾.
+    text:
+      fr: 'L''histoire de Madyan, le peuple de Shuʿayb, sur lui la paix
+
+
+        Allah le Très-Haut a dit, dans la sourate al-Aʿrāf, après l''histoire du peuple de Lūṭ : {Et à Madyan, leur frère Shuʿayb. Il dit : Ô mon peuple, adorez Allah ; vous n''avez pas de divinité autre que Lui. Une preuve évidente vous est venue de votre Seigneur. Donnez donc pleine mesure et plein poids, ne lésez pas les gens dans leurs biens et ne semez pas la corruption sur la terre après qu''elle a été réformée. Cela est meilleur pour vous, si vous êtes croyants. Ne vous asseyez pas sur chaque chemin à menacer, à détourner du sentier d''Allah celui qui croit en Lui et à vouloir le rendre tortueux. Rappelez-vous quand vous étiez peu nombreux et qu''Il vous a multipliés. Et regardez quelle fut la fin des corrupteurs. Si un groupe d''entre vous a cru en ce avec quoi j''ai été envoyé et qu''un groupe n''a pas cru, patientez jusqu''à ce qu''Allah juge entre nous. Il est le meilleur des juges. Les notables de son peuple qui s''enflaient d''orgueil dirent : Nous t''expulserons de notre cité, ô Shuʿayb, toi et ceux qui ont cru avec toi, ou bien vous reviendrez à notre religion. Il dit : Même si nous y répugnons ? Nous inventerions un mensonge contre Allah si nous revenions à votre religion après qu''Allah nous en a sauvés. Il ne nous appartient pas d''y revenir, sauf si Allah, notre Seigneur, le veut. Notre Seigneur embrasse toute chose de Sa science. Nous nous en remettons à Allah. Notre Seigneur, tranche entre nous et notre peuple par la vérité. Tu es le meilleur de ceux qui tranchent. Les notables de son peuple qui avaient mécru dirent : Si vous suivez Shuʿayb, vous serez alors des perdants. Le tremblement les saisit, et au matin ils gisaient dans leur demeure, inertes. Ceux qui avaient traité Shuʿayb de menteur furent comme s''ils n''y avaient jamais vécu. Ceux qui avaient traité Shuʿayb de menteur, ce furent eux les perdants. Il se détourna d''eux et dit : Ô mon peuple, je vous ai transmis les messages de mon Seigneur et je vous ai conseillés sincèrement. Comment donc m''attristerais-je sur un peuple mécréant ?}.'
+      en: 'The story of Madyan, the people of Shu''ayb, upon him be peace
+
+
+        Allah the Exalted said, in Surat al-A''raf, after the story of the people of Lut: {And to Madyan, their brother Shu''ayb. He said: O my people, worship Allah; you have no god other than Him. A clear proof has come to you from your Lord. So give full measure and weight, do not deprive people of what is theirs and do not spread corruption in the land after it has been set right. That is better for you, if you are believers. Do not sit on every path, threatening, turning from the way of Allah those who believe in Him and seeking to make it crooked. Remember when you were few and He made you many. And see how the end of the corrupters was. If a group of you has believed in what I was sent with and a group has not believed, be patient until Allah judges between us. He is the best of judges. The notables of his people who were arrogant said: We shall drive you out of our town, O Shu''ayb, you and those who have believed with you, or else you shall return to our religion. He said: Even if we detest it? We would be inventing a lie against Allah if we returned to your religion after Allah has saved us from it. It is not for us to return to it, unless Allah, our Lord, wills. Our Lord encompasses everything in knowledge. In Allah we have put our trust. Our Lord, decide between us and our people with the truth. You are the best of those who decide. The notables of his people who had disbelieved said: If you follow Shu''ayb, you will then be losers. So the earthquake seized them, and by morning they lay lifeless in their dwelling. Those who had called Shu''ayb a liar were as if they had never lived there. Those who had called Shu''ayb a liar, it was they who were the losers. He turned away from them and said: O my people, I conveyed to you the messages of my Lord and gave you sincere advice. How, then, should I grieve for a disbelieving people?}.'
+      id: 'Kisah Madyan, kaum Syu''aib ''alaihissalam
+
+
+        Allah Ta''ala berfirman dalam surah al-A''raf setelah kisah kaum Luth: {Dan kepada Madyan, saudara mereka, Syu''aib. Ia berkata: Wahai kaumku, sembahlah Allah, tidak ada tuhan bagi kalian selain Dia. Sungguh telah datang kepada kalian bukti yang nyata dari Tuhan kalian. Maka sempurnakanlah takaran dan timbangan, janganlah kalian mengurangi hak-hak manusia, dan janganlah berbuat kerusakan di bumi setelah diperbaiki. Itu lebih baik bagi kalian, jika kalian orang-orang yang beriman. Dan janganlah kalian duduk di setiap jalan sambil mengancam, menghalangi orang yang beriman dari jalan Allah, dan menginginkannya menjadi bengkok. Ingatlah ketika kalian sedikit, lalu Dia memperbanyak jumlah kalian. Dan perhatikanlah bagaimana kesudahan orang-orang yang berbuat kerusakan. Dan jika segolongan dari kalian beriman kepada apa yang aku diutus dengannya dan segolongan tidak beriman, maka bersabarlah sampai Allah memutuskan di antara kita. Dia sebaik-baik hakim. Pemuka-pemuka yang sombong dari kaumnya berkata: Sungguh kami akan mengusirmu, wahai Syu''aib, dan orang-orang yang beriman bersamamu dari negeri kami, atau kalian kembali kepada agama kami. Ia berkata: Meskipun kami membencinya? Sungguh kami mengada-adakan kebohongan terhadap Allah jika kami kembali kepada agama kalian setelah Allah menyelamatkan kami darinya. Tidaklah pantas bagi kami kembali kepadanya, kecuali jika Allah, Tuhan kami, menghendaki. Pengetahuan Tuhan kami meliputi segala sesuatu. Kepada Allah kami bertawakal. Tuhan kami, berilah keputusan antara kami dan kaum kami dengan benar. Engkaulah sebaik-baik pemberi keputusan. Pemuka-pemuka yang kafir dari kaumnya berkata: Sungguh jika kalian mengikuti Syu''aib, kalau begitu kalian menjadi orang-orang yang rugi. Maka gempa menimpa mereka, lalu mereka menjadi mayat-mayat yang bergelimpangan di tempat tinggal mereka. Orang-orang yang mendustakan Syu''aib seakan-akan belum pernah tinggal di sana. Orang-orang yang mendustakan Syu''aib, merekalah orang-orang yang rugi. Lalu ia berpaling dari mereka dan berkata: Wahai kaumku, sungguh aku telah menyampaikan kepada kalian risalah-risalah Tuhanku dan telah menasihati kalian. Maka bagaimana aku akan bersedih atas kaum yang kafir?}.'
+  - kind: verses
+    folded: true
+    page: 184
+    quran_refs:
+    - 11:84-86
+    - 11:87-88
+    - 11:89-95
+    text_ar: وقال في سورة هود بعد قصة قوم لوط أيضا. ﴿وَإِلى مَدْيَنَ أَخاهُمْ شُعَيْباً قالَ يا قَوْمِ اُعْبُدُوا اللهَ ما لَكُمْ مِنْ إِلهٍ غَيْرُهُ وَلا تَنْقُصُوا الْمِكْيالَ وَالْمِيزانَ إِنِّي أَراكُمْ بِخَيْرٍ وَإِنِّي أَخافُ عَلَيْكُمْ عَذابَ يَوْمٍ مُحِيطٍ * وَيا قَوْمِ أَوْفُوا الْمِكْيالَ وَالْمِيزانَ بِالْقِسْطِ وَلا تَبْخَسُوا النّاسَ أَشْياءَهُمْ وَلا تَعْثَوْا فِي الْأَرْضِ مُفْسِدِينَ * بَقِيَّتُ اللهِ خَيْرٌ لَكُمْ إِنْ كُنْتُمْ مُؤْمِنِينَ. وَما أَنَا عَلَيْكُمْ بِحَفِيظٍ﴾. ﴿* قالُوا يا شُعَيْبُ أَصَلاتُكَ تَأْمُرُكَ أَنْ نَتْرُكَ ما يَعْبُدُ آباؤُنا أَوْ أَنْ نَفْعَلَ فِي أَمْوالِنا ما نَشؤُا إِنَّكَ لَأَنْتَ الْحَلِيمُ الرَّشِيدُ * قالَ يا قَوْمِ أَرَأَيْتُمْ إِنْ كُنْتُ عَلى بَيِّنَةٍ مِنْ رَبِّي وَرَزَقَنِي مِنْهُ رِزْقاً حَسَناً وَما أُرِيدُ أَنْ أُخالِفَكُمْ إِلى ما أَنْهاكُمْ عَنْهُ إِنْ أُرِيدُ إِلاَّ الْإِصْلاحَ مَا اِسْتَطَعْتُ وَما تَوْفِيقِي إِلاّ بِاللهِ عَلَيْهِ تَوَكَّلْتُ وَإِلَيْهِ أُنِيبُ﴾. ﴿* وَيا قَوْمِ لا يَجْرِمَنَّكُمْ شِقاقِي أَنْ يُصِيبَكُمْ مِثْلُ ما أَصابَ قَوْمَ نُوحٍ أَوْ قَوْمَ هُودٍ أَوْ قَوْمَ صالِحٍ وَما قَوْمُ لُوطٍ مِنْكُمْ بِبَعِيدٍ * وَاِسْتَغْفِرُوا رَبَّكُمْ ثُمَّ تُوبُوا إِلَيْهِ إِنَّ رَبِّي رَحِيمٌ وَدُودٌ * قالُوا يا شُعَيْبُ ما نَفْقَهُ كَثِيراً مِمّا تَقُولُ وَإِنّا لَنَراكَ فِينا ضَعِيفاً وَلَوْلا رَهْطُكَ لَرَجَمْناكَ وَما أَنْتَ عَلَيْنا بِعَزِيزٍ * قالَ يا قَوْمِ أَرَهْطِي أَعَزُّ عَلَيْكُمْ مِنَ اللهِ وَاِتَّخَذْتُمُوهُ وَراءَكُمْ ظِهْرِيًّا إِنَّ رَبِّي بِما تَعْمَلُونَ مُحِيطٌ * وَيا قَوْمِ اِعْمَلُوا عَلى مَكانَتِكُمْ إِنِّي عامِلٌ سَوْفَ تَعْلَمُونَ مَنْ يَأْتِيهِ عَذابٌ يُخْزِيهِ وَمَنْ هُوَ كاذِبٌ وَاِرْتَقِبُوا إِنِّي مَعَكُمْ رَقِيبٌ * وَلَمّا جاءَ أَمْرُنا نَجَّيْنا شُعَيْباً وَالَّذِينَ آمَنُوا مَعَهُ بِرَحْمَةٍ مِنّا وَأَخَذَتِ الَّذِينَ ظَلَمُوا الصَّيْحَةُ فَأَصْبَحُوا فِي دِيارِهِمْ جاثِمِينَ * كَأَنْ لَمْ يَغْنَوْا فِيها أَلا بُعْداً لِمَدْيَنَ كَما بَعِدَتْ ثَمُودُ﴾.
+    text:
+      fr: 'Et Il a dit, dans la sourate Hūd, après l''histoire du peuple de Lūṭ aussi : {Et à Madyan, leur frère Shuʿayb. Il dit : Ô mon peuple, adorez Allah ; vous n''avez pas de divinité autre que Lui. Ne diminuez ni la mesure ni le poids. Je vous vois dans l''aisance, et je crains pour vous le châtiment d''un jour qui cerne tout. Ô mon peuple, donnez pleine mesure et plein poids, avec équité, ne lésez pas les gens dans leurs biens et ne semez pas le désordre sur la terre en corrupteurs. Ce qui reste venant d''Allah est meilleur pour vous, si vous êtes croyants. Et je ne suis pas un gardien pour vous. Ils dirent : Ô Shuʿayb, est-ce ta prière qui t''ordonne que nous délaissions ce qu''adoraient nos pères, ou de ne plus faire de nos biens ce que nous voulons ? Tu es bien l''indulgent, le droit ! Il dit : Ô mon peuple, voyez-vous ? Si je suis sur une preuve évidente de mon Seigneur et qu''Il m''a accordé de Sa part une belle subsistance ? Je ne veux pas faire à votre insu ce que je vous interdis. Je ne veux que la réforme, autant que je le peux. Ma réussite ne vient que d''Allah. Je m''en remets à Lui et je reviens à Lui repentant. Ô mon peuple, que votre opposition à moi ne vous entraîne pas à ce que vous atteigne ce qui a atteint le peuple de Nūḥ, le peuple de Hūd ou le peuple de Ṣāliḥ. Et le peuple de Lūṭ n''est pas loin de vous. Demandez pardon à votre Seigneur, puis revenez à Lui repentants. Mon Seigneur est miséricordieux et aimant. Ils dirent : Ô Shuʿayb, nous ne comprenons pas beaucoup de ce que tu dis, et nous te voyons faible parmi nous. Sans ton clan, nous t''aurions lapidé. Tu n''es pas puissant contre nous. Il dit : Ô mon peuple, mon clan est-il plus puissant pour vous qu''Allah ? Vous L''avez rejeté derrière votre dos. Mon Seigneur cerne ce que vous faites. Ô mon peuple, agissez selon votre position, j''agis moi aussi. Vous saurez à qui viendra un châtiment qui le couvrira d''ignominie et qui est un menteur. Guettez donc, je guette avec vous. Quand vint Notre ordre, Nous sauvâmes Shuʿayb et ceux qui avaient cru avec lui, par une miséricorde de Notre part. Le cri saisit ceux qui avaient été injustes, et au matin ils gisaient dans leurs demeures, inertes, comme s''ils n''y avaient jamais vécu. Oui, arrière Madyan, comme ont été écartés les Thamūd !}.'
+      en: 'And He said, in Surat Hud, after the story of the people of Lut as well: {And to Madyan, their brother Shu''ayb. He said: O my people, worship Allah; you have no god other than Him. Do not give short measure or weight. I see you in prosperity, and I fear for you the punishment of a day that closes in on all sides. O my people, give full measure and weight, with justice, do not deprive people of what is theirs and do not spread disorder in the land as corrupters. What remains from Allah is better for you, if you are believers. And I am not a keeper over you. They said: O Shu''ayb, does your prayer command you that we should leave what our fathers worshipped, or that we should not do with our wealth what we want? You are indeed the forbearing, the upright one! He said: O my people, do you see? If I am on a clear proof from my Lord and He has provided me from Himself with a good provision? I do not want to do behind your backs what I forbid you. I want only to set things right, as far as I am able. My success comes only from Allah. In Him I have put my trust and to Him I turn in repentance. O my people, let not your opposition to me lead you to be struck by what struck the people of Nuh, the people of Hud or the people of Salih. And the people of Lut are not far from you. Ask forgiveness of your Lord, then turn to Him in repentance. My Lord is merciful, loving. They said: O Shu''ayb, we do not understand much of what you say, and we see you weak among us. Were it not for your clan, we would have stoned you. You are not mighty against us. He said: O my people, is my clan mightier to you than Allah? You have cast Him behind your backs. My Lord encompasses what you do. O my people, act according to your position; I too am acting. You will know to whom will come a punishment that disgraces him and who is a liar. Watch, then; I am watching with you. When Our command came, We saved Shu''ayb and those who believed with him, by a mercy from Us. The cry seized those who had done wrong, and by morning they lay lifeless in their dwellings, as if they had never lived there. Indeed, away with Madyan, as Thamud were put away!}.'
+      id: 'Dan Dia berfirman dalam surah Hud, juga setelah kisah kaum Luth: {Dan kepada Madyan, saudara mereka, Syu''aib. Ia berkata: Wahai kaumku, sembahlah Allah, tidak ada tuhan bagi kalian selain Dia. Janganlah kalian mengurangi takaran dan timbangan. Sesungguhnya aku melihat kalian dalam keadaan baik, dan sesungguhnya aku khawatir kalian ditimpa azab hari yang meliputi. Wahai kaumku, sempurnakanlah takaran dan timbangan dengan adil, janganlah kalian mengurangi hak-hak manusia, dan janganlah kalian berbuat kerusakan di bumi sebagai perusak. Sisa yang dari Allah lebih baik bagi kalian, jika kalian orang-orang yang beriman. Dan aku bukanlah penjaga atas kalian. Mereka berkata: Wahai Syu''aib, apakah salatmu menyuruhmu agar kami meninggalkan apa yang disembah bapak-bapak kami atau agar kami tidak berbuat apa yang kami kehendaki terhadap harta kami? Sungguh engkaulah orang yang penyantun lagi lurus! Ia berkata: Wahai kaumku, bagaimana pendapat kalian jika aku berada di atas bukti yang nyata dari Tuhanku dan Dia memberiku dari-Nya rezeki yang baik? Aku tidak ingin melakukan di belakang kalian apa yang aku larang bagi kalian. Aku hanya menginginkan perbaikan selama aku mampu. Taufikku hanyalah dari Allah. Kepada-Nya aku bertawakal dan kepada-Nya aku kembali. Wahai kaumku, janganlah pertentangan kalian denganku menyebabkan kalian ditimpa apa yang menimpa kaum Nuh, kaum Hud, atau kaum Shalih. Dan kaum Luth tidaklah jauh dari kalian. Dan mohonlah ampunan kepada Tuhan kalian, kemudian bertobatlah kepada-Nya. Sesungguhnya Tuhanku Maha Penyayang lagi Maha Pengasih. Mereka berkata: Wahai Syu''aib, kami tidak mengerti banyak dari apa yang engkau katakan, dan sesungguhnya kami melihatmu lemah di antara kami. Kalau bukan karena keluargamu, tentu kami telah merajammu. Dan engkau bukanlah orang yang kuat atas kami. Ia berkata: Wahai kaumku, apakah keluargaku lebih kuat bagi kalian daripada Allah? Kalian telah menjadikan-Nya di belakang punggung kalian. Sesungguhnya Tuhanku meliputi apa yang kalian kerjakan. Wahai kaumku, berbuatlah menurut keadaan kalian, sesungguhnya aku pun berbuat. Kelak kalian akan mengetahui siapa yang didatangi azab yang menghinakannya dan siapa yang berdusta. Maka tunggulah, sesungguhnya aku menunggu bersama kalian. Maka ketika perintah Kami datang, Kami selamatkan Syu''aib dan orang-orang yang beriman bersamanya dengan rahmat dari Kami. Dan suara keras menimpa orang-orang yang zalim, lalu mereka menjadi mayat-mayat yang bergelimpangan di tempat tinggal mereka, seakan-akan mereka belum pernah tinggal di sana. Ingatlah, binasalah Madyan sebagaimana Tsamud telah binasa!}.'
+  - kind: verses
+    folded: true
+    page: 184
+    quran_refs:
+    - 15:78-79
+    - 26:176-191
+    text_ar: وقال في الحجر بعد قصة قوم لوط أيضا. ﴿وَإِنْ كانَ أَصْحابُ الْأَيْكَةِ لَظالِمِينَ * فَانْتَقَمْنا مِنْهُمْ وَإِنَّهُما لَبِإِمامٍ مُبِينٍ﴾ وقال تعالى في الشعراء بعد قصتهم. ﴿كَذَّبَ أَصْحابُ الْأَيْكَةِ الْمُرْسَلِينَ * إِذْ قالَ لَهُمْ شُعَيْبٌ أَلا تَتَّقُونَ * إِنِّي لَكُمْ رَسُولٌ أَمِينٌ * فَاتَّقُوا اللهَ وَأَطِيعُونِ * وَما أَسْئَلُكُمْ عَلَيْهِ مِنْ أَجْرٍ إِنْ أَجْرِيَ إِلاّ عَلى رَبِّ الْعالَمِينَ * أَوْفُوا الْكَيْلَ وَلا تَكُونُوا مِنَ الْمُخْسِرِينَ * وَزِنُوا بِالْقِسْطاسِ الْمُسْتَقِيمِ * وَلا تَبْخَسُوا النّاسَ أَشْياءَهُمْ وَلا تَعْثَوْا فِي الْأَرْضِ مُفْسِدِينَ * وَاِتَّقُوا الَّذِي خَلَقَكُمْ وَالْجِبِلَّةَ الْأَوَّلِينَ * قالُوا إِنَّما أَنْتَ مِنَ الْمُسَحَّرِينَ * وَما أَنْتَ إِلاّ بَشَرٌ مِثْلُنا وَإِنْ نَظُنُّكَ لَمِنَ الْكاذِبِينَ * فَأَسْقِطْ عَلَيْنا كِسَفاً مِنَ السَّماءِ إِنْ كُنْتَ مِنَ الصّادِقِينَ * قالَ رَبِّي أَعْلَمُ بِما تَعْمَلُونَ * فَكَذَّبُوهُ فَأَخَذَهُمْ عَذابُ يَوْمِ الظُّلَّةِ إِنَّهُ كانَ عَذابَ يَوْمٍ عَظِيمٍ * إِنَّ فِي ذلِكَ لَآيَةً وَما كانَ أَكْثَرُهُمْ مُؤْمِنِينَ * وَإِنَّ رَبَّكَ لَهُوَ الْعَزِيزُ الرَّحِيمُ﴾
+    text:
+      fr: 'Et Il a dit, dans al-Ḥijr, après l''histoire du peuple de Lūṭ aussi : {Les gens d''al-Ayka étaient injustes, et Nous Nous vengeâmes d''eux. Les deux cités sont sur un chemin évident}. Et le Très-Haut a dit, dans ash-Shuʿarāʾ, après leur histoire : {Les gens d''al-Ayka traitèrent les messagers de menteurs, quand Shuʿayb leur dit : Ne craindrez-vous pas ? Je suis pour vous un messager digne de confiance. Craignez donc Allah et obéissez-moi. Je ne vous demande pour cela aucun salaire. Mon salaire n''incombe qu''au Seigneur des mondes. Donnez pleine mesure et ne soyez pas de ceux qui causent des pertes. Pesez avec la balance droite, ne lésez pas les gens dans leurs biens et ne semez pas le désordre sur la terre en corrupteurs. Craignez Celui qui vous a créés, ainsi que les générations d''autrefois. Ils dirent : Tu n''es que du nombre des ensorcelés. Tu n''es qu''un être humain comme nous, et nous pensons que tu es du nombre des menteurs. Fais donc tomber sur nous des pans du ciel, si tu es du nombre des véridiques. Il dit : Mon Seigneur sait mieux ce que vous faites. Ils le traitèrent de menteur, et le châtiment du jour de l''ombre les saisit. Ce fut le châtiment d''un jour immense. Il y a en cela un signe, mais la plupart d''entre eux n''étaient pas croyants. Et ton Seigneur est le Puissant, le Miséricordieux}.'
+      en: 'And He said, in al-Hijr, after the story of the people of Lut as well: {The people of al-Ayka were wrongdoers, so We took vengeance on them. The two towns are on a clear road}. And the Exalted said, in ash-Shu''ara'', after their story: {The people of al-Ayka called the messengers liars, when Shu''ayb said to them: Will you not fear? I am a trustworthy messenger to you. So fear Allah and obey me. I ask you for no wage for it. My wage rests only with the Lord of the worlds. Give full measure and do not be among those who cause loss. Weigh with the straight balance, do not deprive people of what is theirs and do not spread disorder in the land as corrupters. Fear the One who created you and the generations of old. They said: You are only one of the bewitched. You are only a human being like us, and we think that you are one of the liars. So make pieces of the sky fall on us, if you are among the truthful. He said: My Lord knows best what you do. They called him a liar, so the punishment of the day of the shadow seized them. It was the punishment of an immense day. There is a sign in that, but most of them were not believers. And your Lord is the Mighty, the Merciful}.'
+      id: 'Dan Dia berfirman dalam al-Hijr, juga setelah kisah kaum Luth: {Dan sungguh penduduk al-Aikah itu orang-orang yang zalim, maka Kami membalas mereka. Dan sesungguhnya kedua negeri itu berada di jalan yang jelas}. Dan Allah Ta''ala berfirman dalam asy-Syu''ara'' setelah kisah mereka: {Penduduk al-Aikah mendustakan para rasul, ketika Syu''aib berkata kepada mereka: Tidakkah kalian bertakwa? Sesungguhnya aku adalah rasul yang tepercaya bagi kalian. Maka bertakwalah kepada Allah dan taatilah aku. Aku tidak meminta upah kepada kalian untuknya. Upahku hanyalah pada Tuhan semesta alam. Sempurnakanlah takaran dan janganlah kalian termasuk orang-orang yang merugikan. Dan timbanglah dengan timbangan yang lurus, janganlah kalian mengurangi hak-hak manusia, dan janganlah kalian berbuat kerusakan di bumi sebagai perusak. Dan bertakwalah kepada Dia yang menciptakan kalian dan umat-umat yang dahulu. Mereka berkata: Engkau hanyalah termasuk orang-orang yang terkena sihir. Engkau hanyalah manusia seperti kami, dan sesungguhnya kami mengira engkau termasuk para pendusta. Maka jatuhkanlah kepada kami kepingan-kepingan dari langit, jika engkau termasuk orang-orang yang benar. Ia berkata: Tuhanku lebih mengetahui apa yang kalian kerjakan. Mereka mendustakannya, maka azab hari naungan menimpa mereka. Sesungguhnya itu azab hari yang besar. Sesungguhnya pada yang demikian itu ada tanda, tetapi kebanyakan mereka tidak beriman. Dan sesungguhnya Tuhanmu Dialah Yang Mahaperkasa lagi Maha Penyayang}.'
+  - kind: text
+    folded: false
+    page: 184
+    quran_refs: []
+    text_ar: كان أهل مدين قوما عربا يسكنون مدينتهم مدين التي هي قرية من أرض معان من أطراف الشام مما يلي ناحية الحجاز قريبا من بحيرة قوم لوط. وكانوا بعدهم بمدة قريبة. ومدين قبيلة عرفت بهم القبيلة وهم من بنى مدين بن مديان بن إبراهيم الخليل
+    text:
+      fr: Les gens de Madyan étaient un peuple arabe qui habitait sa ville, Madyan, une cité de la terre de Maʿān, aux confins du Shām, du côté du Hedjaz, près du lac du peuple de Lūṭ. Ils vinrent après eux, à une époque proche. Madyan est une tribu, et la tribu est connue par eux ; ils sont des fils de Madyan ibn Madyān ibn Ibrāhīm, l'ami intime.
+      en: The people of Madyan were an Arab people who lived in their town, Madyan, a town in the land of Ma'an, on the edges of ash-Sham, on the side of the Hijaz, near the lake of the people of Lut. They came after them, at a time close by. Madyan is a tribe, and the tribe is known by them; they are of the sons of Madyan ibn Madyan ibn Ibrahim, the close friend.
+      id: Penduduk Madyan adalah kaum Arab yang tinggal di kota mereka, Madyan, yaitu sebuah negeri di tanah Ma'an di pinggiran Syam, di sisi Hijaz, dekat danau kaum Luth. Mereka datang sesudah kaum itu dalam masa yang berdekatan. Madyan adalah kabilah, dan kabilah itu dikenal dengan mereka; mereka termasuk anak-anak Madyan bin Madyan bin Ibrahim al-Khalil.
+  - kind: discussion
+    folded: true
+    page: 185
+    quran_refs: []
+    text_ar: وشعيب نبيهم هو ابن ميكيل (وفي الطبري ميكائيل) بن يشجن (في نسخة يشخر) ذكره ابن إسحاق قال ويقال له بالسريانية بنزون (في نسخة يثرون كما في الطبري) وفي هذا نظر ويقال شعيب بن يشخر بن لاوى بن يعقوب ويقال شعيب بن نويب بن عيفا (في الطبري عنقا) بن مدين بن إبراهيم ويقال شعيب بن ضيفور بن عيفا (في نسخة صيغور وفي الطبري صيفون) بن ثابت بن مدين بن إبراهيم وقيل غير ذلك في نسبه. قال ابن عساكر ويقال جدته ويقال أمه بنت لوط وكان ممن آمن بإبراهيم وهاجر معه ودخل معه دمشق وعن وهب ابن منبه أنه قال شعيب وملغم ممن آمن بإبراهيم (عبارة الطبري وانما هو من ولد بعض من آمن بإبراهيم وهاجر معه الى الشام) يوم أحرق بالنار وهاجرا معه الى الشام فزوجهما بنتي لوط عليه السلام. ذكره ابن قتيبة * وفي هذا كله نظر أيضا والله أعلم.
+    text:
+      fr: 'Shuʿayb, leur prophète, est le fils de Mīkīl (Chez aṭ-Ṭabarī : Mīkāʾīl) ibn Yashjan (Dans une copie : Yashkhar). C''est ce qu''a mentionné Ibn Isḥāq. Il a dit : On l''appelle en syriaque Banzūn (Dans une copie : Yathrūn, comme chez aṭ-Ṭabarī). Cela est discutable. On dit : Shuʿayb ibn Yashkhar ibn Lāwī ibn Yaʿqūb. On dit : Shuʿayb ibn Nuwayb ibn ʿAyfā (Chez aṭ-Ṭabarī : ʿAnqā) ibn Madyan ibn Ibrāhīm. On dit : Shuʿayb ibn Ḍayfūr ibn ʿAyfā (Dans une copie : Ṣayghūr, et chez aṭ-Ṭabarī : Ṣayfūn) ibn Thābit ibn Madyan ibn Ibrāhīm. On a dit encore autre chose de sa lignée.
+
+
+        Ibn ʿAsākir a dit : On dit que sa grand-mère, et on dit que sa mère, était la fille de Lūṭ. Il était de ceux qui crurent en Ibrāhīm, émigrèrent avec lui et entrèrent avec lui à Damas. D''après Wahb ibn Munabbih, qui a dit : Shuʿayb et Mulgham sont de ceux qui crurent en Ibrāhīm (Les termes d''aṭ-Ṭabarī : Il est seulement de la descendance de certains de ceux qui crurent en Ibrāhīm et émigrèrent avec lui au Shām) le jour où il fut brûlé par le feu. Ils émigrèrent avec lui au Shām, et il les maria aux deux filles de Lūṭ, sur lui la paix. Ibn Qutayba l''a mentionné. Tout cela est discutable aussi. Allah sait mieux.'
+      en: 'Shu''ayb, their prophet, is the son of Mikil (In at-Tabari: Mika''il) ibn Yashjan (In one copy: Yashkhar). This is what Ibn Ishaq mentioned. He said: He is called in Syriac Banzun (In one copy: Yathrun, as in at-Tabari). This is open to question. It is said: Shu''ayb ibn Yashkhar ibn Lawi ibn Ya''qub. It is said: Shu''ayb ibn Nuwayb ibn ''Ayfa (In at-Tabari: ''Anqa) ibn Madyan ibn Ibrahim. It is said: Shu''ayb ibn Dayfur ibn ''Ayfa (In one copy: Sayghur, and in at-Tabari: Sayfun) ibn Thabit ibn Madyan ibn Ibrahim. Other things have been said about his lineage.
+
+
+        Ibn ''Asakir said: It is said that his grandmother, and it is said that his mother, was the daughter of Lut. He was one of those who believed in Ibrahim, emigrated with him and entered Damascus with him. From Wahb ibn Munabbih, who said: Shu''ayb and Mulgham are among those who believed in Ibrahim (The wording of at-Tabari: He is only of the offspring of some of those who believed in Ibrahim and emigrated with him to ash-Sham) on the day when he was burned with the fire. They emigrated with him to ash-Sham, and he married them to the two daughters of Lut, upon him be peace. Ibn Qutayba mentioned it. All of this is open to question as well. Allah knows best.'
+      id: 'Syu''aib, nabi mereka, adalah putra Mikil (Pada ath-Thabari: Mikail) bin Yasyjan (Dalam satu naskah: Yasykhar). Demikian disebutkan Ibnu Ishaq. Ia berkata: Dalam bahasa Suryani ia disebut Banzun (Dalam satu naskah: Yatsrun, sebagaimana pada ath-Thabari). Hal ini perlu ditinjau. Dikatakan: Syu''aib bin Yasykhar bin Lawi bin Ya''qub. Dikatakan: Syu''aib bin Nuwaib bin ''Aifa (Pada ath-Thabari: ''Anqa) bin Madyan bin Ibrahim. Dikatakan: Syu''aib bin Dhaifur bin ''Aifa (Dalam satu naskah: Shaighur, dan pada ath-Thabari: Shaifun) bin Tsabit bin Madyan bin Ibrahim. Dikatakan pula selain itu tentang nasabnya.
+
+
+        Ibnu ''Asakir berkata: Dikatakan bahwa neneknya, dan dikatakan ibunya, adalah putri Luth. Ia termasuk orang yang beriman kepada Ibrahim, berhijrah bersamanya, dan masuk Damaskus bersamanya. Dari Wahb bin Munabbih, ia berkata: Syu''aib dan Mulgham termasuk orang yang beriman kepada Ibrahim (Redaksi ath-Thabari: Ia hanyalah dari keturunan sebagian orang yang beriman kepada Ibrahim dan berhijrah bersamanya ke Syam) pada hari ia dibakar dengan api. Keduanya berhijrah bersamanya ke Syam, lalu ia menikahkan keduanya dengan dua putri Luth ''alaihissalam. Ibnu Qutaibah menyebutkannya. Semua ini juga perlu ditinjau. Allah lebih mengetahui.'
+  - kind: hadith
+    folded: true
+    page: 185
+    quran_refs: []
+    text_ar: وذكر أبو عمر بن عبد البر في الإستيعاب في ترجمة سلمة بن سعد العنزي قدم على رسول الله ﷺ فأسلم وانتسب الى عنزة فقال نعم الحي عنزة مبغي عليهم منصورون قوم شعيب وأختان (قوله واختان موسى كذا بالأصول والّذي في الاستيعاب وأحبار موسى محمود الامام) موسى فلو صح هذا لدل على أن شعيبا من موسى وأنه من قبيلة من العرب العاربة يقال لهم عنزة لا أنهم من عنزة ابن أسد بن ربيعة بن نزار بن معد بن عدنان فان هؤلاء بعده بدهر طويل والله أعلم. وفي حديث أبى ذر الّذي في صحيح ابن حبان في ذكر الأنبياء والرسل قال (أربعة من العرب هود وصالح وشعيب ونبيك يا أبا ذر)
+    text:
+      fr: 'Abū ʿUmar ibn ʿAbd al-Barr a mentionné dans al-Istīʿāb, à la notice de Salama ibn Saʿd al-ʿAnazī, que celui-ci vint au Messager d''Allah, qu''Allah prie sur lui et le salue, embrassa l''islam et se rattacha à ʿAnaza. Il dit : « Quelle bonne tribu que ʿAnaza ! On les opprime et ils sont secourus : le peuple de Shuʿayb et les parents par alliance (Sa parole « et les parents par alliance de Mūsā » : ainsi dans les originaux ; et dans al-Istīʿāb : « et les savants de Mūsā ». Maḥmūd al-Imām) de Mūsā. » Si cela était authentique, cela prouverait que Shuʿayb est lié à Mūsā et qu''il est d''une tribu des Arabes de souche, appelée ʿAnaza, et non qu''ils sont de ʿAnaza ibn Asad ibn Rabīʿa ibn Nizār ibn Maʿadd ibn ʿAdnān, car ceux-ci vinrent longtemps après lui. Allah sait mieux.
+
+
+        Dans le hadith d''Abū Dharr, qui est dans le Recueil authentique d''Ibn Ḥibbān, à la mention des prophètes et des messagers, il a dit : « Quatre sont des Arabes : Hūd, Ṣāliḥ, Shuʿayb et ton prophète, ô Abū Dharr. »'
+      en: 'Abu ''Umar ibn ''Abd al-Barr mentioned in al-Isti''ab, in the entry on Salama ibn Sa''d al-''Anazi, that he came to the Messenger of Allah, may Allah bless him and grant him peace, embraced Islam and traced himself to ''Anaza. He said: "What a good tribe is ''Anaza! They are wronged and they are helped: the people of Shu''ayb and the in-laws (His words "and the in-laws of Musa": so in the originals; and in al-Isti''ab: "and the scholars of Musa". Mahmud al-Imam) of Musa." If this were authentic, it would show that Shu''ayb is connected to Musa and that he is of a tribe of the original Arabs called ''Anaza, not that they are of ''Anaza ibn Asad ibn Rabi''a ibn Nizar ibn Ma''add ibn ''Adnan, for these came a long age after him. Allah knows best.
+
+
+        In the hadith of Abu Dharr, which is in the Sahih of Ibn Hibban, where the prophets and messengers are mentioned, he said: "Four are of the Arabs: Hud, Salih, Shu''ayb and your prophet, O Abu Dharr."'
+      id: 'Abu ''Umar bin ''Abdil Barr menyebutkan dalam al-Isti''ab pada biografi Salamah bin Sa''d al-''Anazi, bahwa ia datang kepada Rasulullah shallallahu ''alaihi wa sallam, masuk Islam, dan menisbatkan diri kepada ''Anazah. Beliau bersabda: "Sebaik-baik kabilah adalah ''Anazah! Mereka dizalimi dan mereka ditolong: kaum Syu''aib dan kerabat pernikahan (Ucapannya "dan kerabat pernikahan Musa": demikian dalam naskah-naskah asli; dan yang ada dalam al-Isti''ab: "dan ulama Musa". Mahmud al-Imam) Musa." Seandainya ini sahih, tentu menunjukkan bahwa Syu''aib terkait dengan Musa dan bahwa ia dari kabilah Arab asli yang disebut ''Anazah, bukan bahwa mereka dari ''Anazah bin Asad bin Rabi''ah bin Nizar bin Ma''add bin ''Adnan, karena yang ini datang lama sekali sesudahnya. Allah lebih mengetahui.
+
+
+        Dalam hadis Abu Dzar yang ada dalam Shahih Ibnu Hibban pada penyebutan para nabi dan rasul, beliau bersabda: "Empat dari bangsa Arab: Hud, Shalih, Syu''aib, dan nabimu, wahai Abu Dzar."'
+  quiz:
+  - block: 3
+    question:
+      ar: من أي قوم كان أهل مدين؟
+      fr: À quel peuple appartenaient les gens de Madyan ?
+      en: To which people did the people of Madyan belong?
+      id: Dari bangsa apakah penduduk Madyan?
+    options:
+      ar:
+      - العرب
+      - الروم
+      - الفرس
+      - القبط
+      fr:
+      - Les Arabes
+      - Les Byzantins
+      - Les Perses
+      - Les Coptes
+      en:
+      - The Arabs
+      - The Byzantines
+      - The Persians
+      - The Copts
+      id:
+      - Bangsa Arab
+      - Bangsa Romawi
+      - Bangsa Persia
+      - Bangsa Qibthi
+  - block: 3
+    question:
+      ar: قريبا من أي موضع كانت مدين؟
+      fr: Près de quel lieu se trouvait Madyan ?
+      en: Near which place was Madyan?
+      id: Dekat tempat manakah Madyan berada?
+    options:
+      ar:
+      - بحيرة قوم لوط
+      - نهر النيل
+      - نهر الفرات
+      - بئر زمزم
+      fr:
+      - Le lac du peuple de Lūṭ
+      - Le Nil
+      - L'Euphrate
+      - Le puits de Zamzam
+      en:
+      - The lake of the people of Lut
+      - The Nile
+      - The Euphrates
+      - The well of Zamzam
+      id:
+      - Danau kaum Luth
+      - Sungai Nil
+      - Sungai Efrat
+      - Sumur Zamzam
+  - block: 0
+    question:
+      ar: بم أمر شعيب قومه في البيع؟
+      fr: Que Shuʿayb demanda-t-il à son peuple dans le commerce ?
+      en: What did Shu'ayb ask of his people in trade?
+      id: Apa yang diminta Syu'aib dari kaumnya dalam jual beli?
+    options:
+      ar:
+      - إيفاء الكيل والميزان
+      - ترك البيع كله
+      - البيع في الليل فقط
+      - البيع بلا ربح
+      fr:
+      - Donner pleine mesure et plein poids
+      - Abandonner tout commerce
+      - Ne vendre que la nuit
+      - Vendre sans gain
+      en:
+      - To give full measure and weight
+      - To give up all trade
+      - To sell only at night
+      - To sell without profit
+      id:
+      - Menyempurnakan takaran dan timbangan
+      - Meninggalkan semua jual beli
+      - Berjual beli hanya pada malam hari
+      - Berjual beli tanpa laba
+- id: shuayb.02
+  title:
+    ar: خطيب الأنبياء
+    fr: L'orateur des prophètes
+    en: The orator of the prophets
+    id: Khatib para nabi
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 185
+    quran_refs: []
+    text_ar: وكان بعض السلف يسمى شعيبا خطيب الأنبياء يعنى لفصاحته وعلو عبارته وبلاغته في دعاية قومه الى الايمان برسالته * وقد روى ابن إسحاق بن بشر عن جويبر ومقاتل عن الضحاك عن ابن عباس قال كان رسول الله ﷺ إذا ذكر شعيبا قال (ذاك خطيب الأنبياء)
+    text:
+      fr: 'Certains des anciens appelaient Shuʿayb l''orateur des prophètes, c''est-à-dire pour son éloquence, la hauteur de son expression et sa force de parole quand il appelait son peuple à croire en son message. Ibn Isḥāq ibn Bishr [lire : Isḥāq ibn Bishr] a rapporté, d''après Juwaybir et Muqātil, d''après aḍ-Ḍaḥḥāk, d''après Ibn ʿAbbās, qui a dit : Quand le Messager d''Allah, qu''Allah prie sur lui et le salue, mentionnait Shuʿayb, il disait : « Celui-là est l''orateur des prophètes. »'
+      en: 'Some of the early generations used to call Shu''ayb the orator of the prophets, that is, for his eloquence, the loftiness of his expression and the power of his speech when he called his people to believe in his message. Ibn Ishaq ibn Bishr [read: Ishaq ibn Bishr] reported, from Juwaybir and Muqatil, from ad-Dahhak, from Ibn ''Abbas, who said: When the Messenger of Allah, may Allah bless him and grant him peace, mentioned Shu''ayb, he would say: "That is the orator of the prophets."'
+      id: 'Sebagian salaf menyebut Syu''aib khatib para nabi, yaitu karena kefasihannya, ketinggian ungkapannya, dan kekuatan bicaranya ketika menyeru kaumnya untuk beriman kepada risalahnya. Ibnu Ishaq bin Bisyr [baca: Ishaq bin Bisyr] meriwayatkan, dari Juwaibir dan Muqatil, dari adh-Dhahhak, dari Ibnu ''Abbas, ia berkata: Apabila Rasulullah shallallahu ''alaihi wa sallam menyebut Syu''aib, beliau bersabda: "Itulah khatib para nabi."'
+  - kind: text
+    folded: false
+    page: 185
+    quran_refs: []
+    text_ar: وكان أهل مدين كفارا يقطعون السبيل ويخيفون المارة ويعبدون الأيكة وهي شجرة من الأيك حولها غيضة ملتفة بها وكانوا من أسوإ الناس معاملة يبخسون المكيال والميزان ويطففون فيهما يأخذون بالزائد ويدفعون بالناقص فبعث الله فيهم رجلا منهم وهو رسول الله شعيب عليه السلام فدعاهم الى عبادة الله وحده لا شريك له ونهاهم عن تعاطى هذه الأفاعيل القبيحة من بخس الناس أشياءهم وإخافتهم لهم في سبلهم وطرقاتهم فآمن به بعضهم وكفر أكثرهم حتى أحل الله بهم البأس الشديد. وهو الولي الحميد.
+    text:
+      fr: 'Les gens de Madyan étaient des mécréants. Ils coupaient le chemin, effrayaient les passants et adoraient al-Ayka, qui est un arbre de l''espèce ayk, entouré d''un bosquet touffu. Ils étaient parmi les pires des gens en affaires : ils faussaient la mesure et la balance et y trichaient, prenant plus et donnant moins. Allah envoya parmi eux un homme des leurs, le Messager d''Allah Shuʿayb, sur lui la paix. Il les appela à adorer Allah seul, sans associé, et leur interdit de s''adonner à ces actes laids : léser les gens dans leurs biens et les effrayer sur leurs chemins et leurs routes. Certains d''entre eux crurent en lui, et la plupart mécrurent, jusqu''à ce qu''Allah fasse descendre sur eux la dure rigueur. Il est le Protecteur, le Digne de louange.'
+      en: 'The people of Madyan were disbelievers. They cut off the road, frightened those who passed and worshipped al-Ayka, which is a tree of the ayk kind, with a dense thicket around it. They were among the worst of people in their dealings: they falsified the measure and the balance and cheated in them, taking more and giving less. Allah sent among them a man of their own, the Messenger of Allah Shu''ayb, upon him be peace. He called them to worship Allah alone, without partner, and forbade them to engage in these ugly acts: depriving people of what is theirs and frightening them on their paths and roads. Some of them believed in him and most of them disbelieved, until Allah brought down on them severe might. He is the Protector, the Praiseworthy.'
+      id: 'Penduduk Madyan adalah orang-orang kafir. Mereka menyamun di jalan, menakuti orang yang lewat, dan menyembah al-Aikah, yaitu sebuah pohon dari jenis aik yang dikelilingi rimbunan pohon yang lebat. Mereka termasuk manusia yang paling buruk dalam bermuamalah: mereka mengurangi takaran dan timbangan serta berbuat curang padanya, mengambil lebih dan memberi kurang. Maka Allah mengutus di tengah mereka seorang laki-laki dari mereka, yaitu Rasulullah Syu''aib ''alaihissalam. Ia menyeru mereka beribadah kepada Allah saja, tidak ada sekutu bagi-Nya, dan melarang mereka melakukan perbuatan-perbuatan buruk ini, yaitu mengurangi hak-hak manusia dan menakuti mereka di jalan-jalan mereka. Sebagian mereka beriman kepadanya dan kebanyakan mereka kafir, hingga Allah menimpakan kepada mereka siksa yang keras. Dialah Yang Maha Pelindung lagi Maha Terpuji.'
+  - kind: text
+    folded: false
+    page: 185
+    quran_refs:
+    - 7:85
+    text_ar: كما قال تعالى ﴿وَإِلى مَدْيَنَ أَخاهُمْ شُعَيْباً. قالَ يا قَوْمِ اُعْبُدُوا اللهَ ما لَكُمْ مِنْ إِلهٍ غَيْرُهُ قَدْ جاءَتْكُمْ بَيِّنَةٌ مِنْ رَبِّكُمْ﴾ أي دلالة وحجة واضحة وبرهان قاطع على صدق ما جئتكم به وانه أرسلنى وهو ما أجرى الله على يديه من المعجزات التي لم تنقل إلينا تفصيلا وان كان هذا اللفظ قد دل عليها إجمالا
+    text:
+      fr: 'Comme le Très-Haut a dit : {Et à Madyan, leur frère Shuʿayb. Il dit : Ô mon peuple, adorez Allah ; vous n''avez pas de divinité autre que Lui. Une preuve évidente vous est venue de votre Seigneur}, c''est-à-dire une indication, un argument clair et une preuve décisive de la vérité de ce que je vous apporte et du fait qu''Il m''a envoyé. Ce sont les miracles qu''Allah accomplit par ses mains, qui ne nous ont pas été transmis en détail, bien que ces termes les indiquent en général.'
+      en: 'As the Exalted said: {And to Madyan, their brother Shu''ayb. He said: O my people, worship Allah; you have no god other than Him. A clear proof has come to you from your Lord}, that is, an indication, a clear argument and a decisive proof of the truth of what I have brought you and that He has sent me. These are the miracles that Allah performed at his hands, which have not been transmitted to us in detail, although this wording indicates them in general.'
+      id: 'Sebagaimana Allah Ta''ala berfirman: {Dan kepada Madyan, saudara mereka, Syu''aib. Ia berkata: Wahai kaumku, sembahlah Allah, tidak ada tuhan bagi kalian selain Dia. Sungguh telah datang kepada kalian bukti yang nyata dari Tuhan kalian}, yaitu petunjuk, hujah yang jelas, dan bukti yang pasti atas kebenaran apa yang aku bawa kepada kalian dan bahwa Dia mengutusku. Itu adalah mukjizat-mukjizat yang dijalankan Allah melalui tangannya, yang tidak sampai kepada kita secara terperinci, meskipun lafaz ini telah menunjukkannya secara umum.'
+  quiz:
+  - block: 0
+    question:
+      ar: بم كان بعض السلف يسمي شعيبا؟
+      fr: Comment certains des anciens appelaient-ils Shuʿayb ?
+      en: What did some of the early generations call Shu'ayb?
+      id: Dengan sebutan apa sebagian salaf menyebut Syu'aib?
+    options:
+      ar:
+      - خطيب الأنبياء
+      - خليل الله
+      - كليم الله
+      - أبو البشر
+      fr:
+      - L'orateur des prophètes
+      - L'ami intime d'Allah
+      - Celui à qui Allah a parlé
+      - Le père des hommes
+      en:
+      - The orator of the prophets
+      - The close friend of Allah
+      - The one to whom Allah spoke
+      - The father of mankind
+      id:
+      - Khatib para nabi
+      - Kekasih Allah
+      - Yang diajak bicara oleh Allah
+      - Bapak manusia
+  - block: 1
+    question:
+      ar: ما هي الأيكة التي كانوا يعبدونها؟
+      fr: Qu'était al-Ayka, qu'ils adoraient ?
+      en: What was al-Ayka, which they worshipped?
+      id: Apakah al-Aikah yang mereka sembah?
+    options:
+      ar:
+      - شجرة
+      - كوكب
+      - نهر
+      - جبل
+      fr:
+      - Un arbre
+      - Un astre
+      - Un fleuve
+      - Une montagne
+      en:
+      - A tree
+      - A star
+      - A river
+      - A mountain
+      id:
+      - Sebuah pohon
+      - Sebuah bintang
+      - Sebuah sungai
+      - Sebuah gunung
+  - block: 1
+    question:
+      ar: كيف كانوا يغشون في المكيال والميزان؟
+      fr: Comment trichaient-ils dans la mesure et la balance ?
+      en: How did they cheat in the measure and the balance?
+      id: Bagaimana mereka berbuat curang dalam takaran dan timbangan?
+    options:
+      ar:
+      - يأخذون بالزائد ويدفعون بالناقص
+      - يخفون البضاعة
+      - يغيرون الأسعار كل يوم
+      - يبيعون بلا ميزان
+      fr:
+      - Ils prenaient plus et donnaient moins
+      - Ils cachaient la marchandise
+      - Ils changeaient les prix chaque jour
+      - Ils vendaient sans balance
+      en:
+      - They took more and gave less
+      - They hid the goods
+      - They changed the prices every day
+      - They sold without a balance
+      id:
+      - Mengambil lebih dan memberi kurang
+      - Menyembunyikan barang
+      - Mengubah harga setiap hari
+      - Menjual tanpa timbangan
+- id: shuayb.03
+  title:
+    ar: المكيال والميزان
+    fr: La mesure et la balance
+    en: Measure and balance
+    id: Takaran dan timbangan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 186
+    quran_refs:
+    - 7:85
+    - 7:85-86
+    text_ar: ﴿فَأَوْفُوا الْكَيْلَ وَالْمِيزانَ وَلا تَبْخَسُوا النّاسَ أَشْياءَهُمْ (وَلا تُفْسِدُوا فِي الْأَرْضِ بَعْدَ إِصْلاحِها﴾ أمرهم بالعدل ونهاهم عن الظلم وتوعدهم على خلاف ذلك فقال ﴿ذلِكُمْ خَيْرٌ لَكُمْ إِنْ كُنْتُمْ مُؤْمِنِينَ * وَلا تَقْعُدُوا بِكُلِّ صِراطٍ﴾ أي طريق (توعدون) أي تتوعدون الناس بأخذ أموالهم من مكوس وغير ذلك وتخيفون السبل *
+    text:
+      fr: '{Donnez donc pleine mesure et plein poids, ne lésez pas les gens dans leurs biens et ne semez pas la corruption sur la terre après qu''elle a été réformée}. Il leur ordonna la justice, leur interdit l''injustice et les menaça s''ils faisaient le contraire. Il dit : {Cela est meilleur pour vous, si vous êtes croyants. Ne vous asseyez pas sur chaque chemin}, c''est-à-dire chaque route, « à menacer », c''est-à-dire en menaçant les gens de prendre leurs biens par des taxes et autres, et en rendant les chemins effrayants.'
+      en: '{So give full measure and weight, do not deprive people of what is theirs and do not spread corruption in the land after it has been set right}. He commanded them to be just, forbade them injustice and threatened them if they did otherwise. He said: {That is better for you, if you are believers. Do not sit on every path}, that is, every road, "threatening", that is, threatening people with taking their wealth through tolls and the like, and making the roads frightening.'
+      id: '{Maka sempurnakanlah takaran dan timbangan, janganlah kalian mengurangi hak-hak manusia, dan janganlah berbuat kerusakan di bumi setelah diperbaiki}. Ia memerintahkan mereka berlaku adil, melarang mereka berbuat zalim, dan mengancam mereka atas kebalikannya. Ia berkata: {Itu lebih baik bagi kalian, jika kalian orang-orang yang beriman. Dan janganlah kalian duduk di setiap jalan}, yaitu setiap jalan, "sambil mengancam", yaitu mengancam manusia akan mengambil harta mereka berupa pungutan dan lainnya, dan menjadikan jalan-jalan menakutkan.'
+  - kind: discussion
+    folded: true
+    page: 186
+    quran_refs:
+    - 7:86
+    text_ar: قال السدي في تفسيره عن الصحابة ﴿وَلا تَقْعُدُوا بِكُلِّ صِراطٍ تُوعِدُونَ﴾ أنهم كانوا يأخذون العشور من أموال المارة * وقال إسحاق بن بشر عن جويبر عن الضحاك عن ابن عباس قال كانوا قوما طغاة بغاة يجلسون على الطريق (يبخسون الناس) يعنى يعشرونهم وكانوا أول من سن ذلك
+    text:
+      fr: 'As-Suddī a dit dans son Tafsīr, d''après les Compagnons : {Ne vous asseyez pas sur chaque chemin à menacer} : ils prenaient la dîme sur les biens des passants. Isḥāq ibn Bishr a dit, d''après Juwaybir, d''après aḍ-Ḍaḥḥāk, d''après Ibn ʿAbbās, qui a dit : C''étaient des gens rebelles et iniques, qui s''asseyaient sur la route (lésant les gens), c''est-à-dire en prélevant sur eux la dîme. Ils furent les premiers à instituer cela.'
+      en: 'As-Suddi said in his Tafsir, from the Companions: {Do not sit on every path, threatening}: they used to take a tithe from the wealth of those who passed. Ishaq ibn Bishr said, from Juwaybir, from ad-Dahhak, from Ibn ''Abbas, who said: They were rebellious and unjust people who sat on the road (depriving people), that is, taking a tithe from them. They were the first to establish this.'
+      id: 'As-Suddi berkata dalam Tafsir-nya dari para sahabat: {Dan janganlah kalian duduk di setiap jalan sambil mengancam}: mereka mengambil sepersepuluh dari harta orang yang lewat. Ishaq bin Bisyr berkata, dari Juwaibir, dari adh-Dhahhak, dari Ibnu ''Abbas, ia berkata: Mereka kaum yang melampaui batas lagi zalim, duduk di jalan (mengurangi hak manusia), yaitu memungut sepersepuluh dari mereka. Merekalah yang pertama mengadakan hal itu.'
+  - kind: text
+    folded: false
+    page: 186
+    quran_refs:
+    - 7:86
+    - 7:86
+    - 11:84
+    text_ar: ﴿وَتَصُدُّونَ عَنْ سَبِيلِ اللهِ مَنْ آمَنَ بِهِ وَتَبْغُونَها عِوَجاً﴾ فنهاهم عن قطع الطريق الحسية الدنيوية والمعنوية الدينية ﴿وَاُذْكُرُوا إِذْ كُنْتُمْ قَلِيلاً فَكَثَّرَكُمْ وَاُنْظُرُوا كَيْفَ كانَ عاقِبَةُ الْمُفْسِدِينَ﴾ ذكرهم بنعمة الله تعالى عليهم في تكثيرهم بعد القلة وحذرهم نقمة الله بهم إن خالفوا ما أرشدهم اليه ودلهم عليه كما قال لهم في القصة الأخرى ﴿وَلا تَنْقُصُوا الْمِكْيالَ وَالْمِيزانَ إِنِّي أَراكُمْ بِخَيْرٍ وَإِنِّي أَخافُ عَلَيْكُمْ عَذابَ يَوْمٍ مُحِيطٍ﴾ أي لا تركبوا ما أنتم عليه وتستمروا فيه فيمحق الله بركة ما في أيديكم ويفقركم ويذهب ما به يغنيكم وهذا مضاف إلى عذاب الآخرة ومن جمع له هذا وهذا فقد باء بالصفقة الخاسرة فنهاهم أولا عن تعاطى ما لا يليق من التطفيف وحذرهم سلب نعمة الله عليهم في دنياهم وعذابه الأليم في أخراهم وعنفهم أشد تعنيف.
+    text:
+      fr: '{À détourner du sentier d''Allah celui qui croit en Lui et à vouloir le rendre tortueux}. Il leur interdit de couper le chemin, au sens matériel, celui de ce monde, et au sens spirituel, celui de la religion. {Rappelez-vous quand vous étiez peu nombreux et qu''Il vous a multipliés. Et regardez quelle fut la fin des corrupteurs}. Il leur rappela le bienfait d''Allah le Très-Haut envers eux, qui les multiplia après leur petit nombre, et les mit en garde contre la vengeance d''Allah s''ils s''opposaient à ce vers quoi il les guidait et qu''il leur indiquait.
+
+
+        Comme il leur dit dans l''autre récit : {Ne diminuez ni la mesure ni le poids. Je vous vois dans l''aisance, et je crains pour vous le châtiment d''un jour qui cerne tout}, c''est-à-dire : ne commettez pas ce que vous faites et n''y persistez pas, sinon Allah effacerait la bénédiction de ce qui est entre vos mains, vous appauvrirait et ferait partir ce qui vous enrichit. Et cela s''ajoute au châtiment de l''au-delà. Celui pour qui l''un et l''autre sont réunis a fait le marché perdant. Il leur interdit donc d''abord de s''adonner à la fraude, qui ne convient pas, les mit en garde contre le retrait du bienfait d''Allah en ce monde et contre Son châtiment douloureux dans l''autre, et les réprimanda de la façon la plus sévère.'
+      en: '{Turning from the way of Allah those who believe in Him and seeking to make it crooked}. He forbade them to cut off the road, in the material sense, that of this world, and in the spiritual sense, that of religion. {Remember when you were few and He made you many. And see how the end of the corrupters was}. He reminded them of the favour of Allah the Exalted to them in making them many after they had been few, and warned them of the vengeance of Allah if they opposed what he guided them to and showed them.
+
+
+        As he said to them in the other account: {Do not give short measure or weight. I see you in prosperity, and I fear for you the punishment of a day that closes in on all sides}, that is: do not commit what you are doing and do not persist in it, or Allah will wipe out the blessing of what is in your hands, make you poor and take away what makes you rich. And this is added to the punishment of the hereafter. The one for whom both are joined has made the losing bargain. So he first forbade them to engage in cheating, which is not fitting, warned them of losing the favour of Allah in this world and of His painful punishment in the next, and rebuked them most severely.'
+      id: '{Menghalangi orang yang beriman dari jalan Allah, dan menginginkannya menjadi bengkok}. Ia melarang mereka memutus jalan, baik yang bersifat indrawi duniawi maupun yang bersifat maknawi keagamaan. {Ingatlah ketika kalian sedikit, lalu Dia memperbanyak jumlah kalian. Dan perhatikanlah bagaimana kesudahan orang-orang yang berbuat kerusakan}. Ia mengingatkan mereka akan nikmat Allah Ta''ala atas mereka yang memperbanyak jumlah mereka setelah sedikit, dan memperingatkan mereka akan pembalasan Allah jika mereka menyelisihi apa yang ia tunjukkan dan arahkan kepada mereka.
+
+
+        Sebagaimana ia berkata kepada mereka dalam kisah yang lain: {Janganlah kalian mengurangi takaran dan timbangan. Sesungguhnya aku melihat kalian dalam keadaan baik, dan sesungguhnya aku khawatir kalian ditimpa azab hari yang meliputi}, yaitu: janganlah kalian melakukan apa yang kalian lakukan dan terus di dalamnya, nanti Allah menghapus keberkahan apa yang ada di tangan kalian, memiskinkan kalian, dan menghilangkan apa yang membuat kalian kaya. Ini ditambah lagi dengan azab akhirat. Siapa yang terkumpul baginya ini dan itu, sungguh ia kembali dengan perniagaan yang rugi. Maka pertama-tama ia melarang mereka melakukan kecurangan yang tidak pantas, memperingatkan mereka akan dicabutnya nikmat Allah di dunia mereka dan azab-Nya yang pedih di akhirat mereka, dan menegur mereka dengan teguran yang paling keras.'
+  - kind: text
+    folded: false
+    page: 186
+    quran_refs:
+    - 11:85-86
+    - 11:86
+    - 5:100
+    - 2:276
+    text_ar: ثم قال لهم آمرا بعد ما كان عن ضده زاجرا ﴿وَيا قَوْمِ أَوْفُوا الْمِكْيالَ وَالْمِيزانَ بِالْقِسْطِ وَلا تَبْخَسُوا النّاسَ أَشْياءَهُمْ وَلا تَعْثَوْا فِي الْأَرْضِ مُفْسِدِينَ * بَقِيَّتُ اللهِ خَيْرٌ لَكُمْ إِنْ كُنْتُمْ مُؤْمِنِينَ وَما أَنَا عَلَيْكُمْ بِحَفِيظٍ﴾ قال ابن عباس والحسن البصري ﴿بَقِيَّتُ اللهِ خَيْرٌ لَكُمْ﴾ أي رزق الله خير لكم من أخذ أموال الناس * وقال ابن جرير ما فضل لكم من الربح بعد وفاء الكيل والميزان خير لكم من أخذ أموال الناس بالتطفيف. قال وقد روى هذا عن ابن عباس وهذا الّذي قاله وحكاه حسن وهو شبيه بقوله تعالى ﴿قُلْ لا يَسْتَوِي الْخَبِيثُ وَالطَّيِّبُ وَلَوْ أَعْجَبَكَ كَثْرَةُ الْخَبِيثِ﴾ يعنى ان القليل من الحلال خير لكم من الكثير من الحرام فان الحلال مبارك وان قل والحرام ممحوق وان كثر كما قال تعالى ﴿يَمْحَقُ اللهُ الرِّبا وَيُرْبِي الصَّدَقاتِ﴾
+    text:
+      fr: 'Puis il leur dit, en ordonnant, après avoir détourné du contraire : {Ô mon peuple, donnez pleine mesure et plein poids, avec équité, ne lésez pas les gens dans leurs biens et ne semez pas le désordre sur la terre en corrupteurs. Ce qui reste venant d''Allah est meilleur pour vous, si vous êtes croyants. Et je ne suis pas un gardien pour vous}. Ibn ʿAbbās et al-Ḥasan al-Baṣrī ont dit : {Ce qui reste venant d''Allah est meilleur pour vous}, c''est-à-dire que la subsistance d''Allah est meilleure pour vous que de prendre les biens des gens. Ibn Jarīr a dit : ce qui vous reste de gain, après avoir donné pleine mesure et plein poids, est meilleur pour vous que de prendre les biens des gens par la fraude. Il a dit : Et cela a été rapporté d''Ibn ʿAbbās. Ce qu''il a dit et rapporté est bon.
+
+
+        Cela ressemble à la parole du Très-Haut : {Dis : Le mauvais et le bon ne sont pas égaux, même si l''abondance du mauvais te plaît}, c''est-à-dire que le peu de licite est meilleur pour vous que beaucoup d''illicite. Car le licite est béni, même s''il est peu, et l''illicite est effacé, même s''il est abondant, comme le Très-Haut a dit : {Allah efface l''usure et fait croître les aumônes}.'
+      en: 'Then he said to them, commanding, after having held them back from the opposite: {O my people, give full measure and weight, with justice, do not deprive people of what is theirs and do not spread disorder in the land as corrupters. What remains from Allah is better for you, if you are believers. And I am not a keeper over you}. Ibn ''Abbas and al-Hasan al-Basri said: {What remains from Allah is better for you}, that is, the provision of Allah is better for you than taking people''s wealth. Ibn Jarir said: the profit that is left to you, after giving full measure and weight, is better for you than taking people''s wealth by cheating. He said: And this has been reported from Ibn ''Abbas. What he said and related is good.
+
+
+        It resembles the words of the Exalted: {Say: The bad and the good are not equal, even if the abundance of the bad pleases you}, that is, a little of what is lawful is better for you than much of what is unlawful. For the lawful is blessed, even if it is little, and the unlawful is wiped out, even if it is much, as the Exalted said: {Allah wipes out usury and makes charity grow}.'
+      id: 'Kemudian ia berkata kepada mereka dengan memerintah setelah melarang kebalikannya: {Wahai kaumku, sempurnakanlah takaran dan timbangan dengan adil, janganlah kalian mengurangi hak-hak manusia, dan janganlah kalian berbuat kerusakan di bumi sebagai perusak. Sisa yang dari Allah lebih baik bagi kalian, jika kalian orang-orang yang beriman. Dan aku bukanlah penjaga atas kalian}. Ibnu ''Abbas dan al-Hasan al-Bashri berkata: {Sisa yang dari Allah lebih baik bagi kalian}, yaitu rezeki Allah lebih baik bagi kalian daripada mengambil harta manusia. Ibnu Jarir berkata: keuntungan yang tersisa bagi kalian setelah menyempurnakan takaran dan timbangan lebih baik bagi kalian daripada mengambil harta manusia dengan curang. Ia berkata: Dan ini telah diriwayatkan dari Ibnu ''Abbas. Apa yang ia katakan dan ia riwayatkan ini baik.
+
+
+        Ini serupa dengan firman Allah Ta''ala: {Katakanlah: Tidaklah sama yang buruk dan yang baik, meskipun banyaknya yang buruk itu menarik hatimu}, yaitu bahwa sedikit dari yang halal lebih baik bagi kalian daripada banyak dari yang haram. Karena yang halal diberkahi meskipun sedikit, dan yang haram dihapuskan meskipun banyak, sebagaimana Allah Ta''ala berfirman: {Allah menghapuskan riba dan menyuburkan sedekah}.'
+  - kind: hadith
+    folded: true
+    page: 186
+    quran_refs: []
+    text_ar: وقال رسول الله ﷺ (ان الربا وان كثر فان مصيره الى قل) رواه أحمد أي الى قلة وقال رسول الله ﷺ البيعان بالخيار ما لم يتفرقا فان صدقا وبينا بورك لهما في بيعهما وإن كتما وكذبا محقت بركة بيعهما *
+    text:
+      fr: 'Le Messager d''Allah, qu''Allah prie sur lui et le salue, a dit : « L''usure, même si elle est abondante, finit par être peu. » Aḥmad l''a rapporté ; c''est-à-dire qu''elle va vers la diminution. Et le Messager d''Allah, qu''Allah prie sur lui et le salue, a dit : « Les deux parties d''une vente ont le choix tant qu''elles ne se sont pas séparées. Si elles sont sincères et claires, leur vente est bénie pour elles. Si elles dissimulent et mentent, la bénédiction de leur vente est effacée. »'
+      en: 'The Messenger of Allah, may Allah bless him and grant him peace, said: "Usury, even if it is much, ends in being little." Ahmad reported it; that is, it goes towards decrease. And the Messenger of Allah, may Allah bless him and grant him peace, said: "The two parties to a sale have the choice as long as they have not parted. If they are truthful and clear, their sale is blessed for them. If they conceal and lie, the blessing of their sale is wiped out."'
+      id: 'Rasulullah shallallahu ''alaihi wa sallam bersabda: "Sesungguhnya riba, meskipun banyak, akhirnya menjadi sedikit." Ahmad meriwayatkannya; yaitu menuju kekurangan. Dan Rasulullah shallallahu ''alaihi wa sallam bersabda: "Dua orang yang berjual beli memiliki pilihan selama keduanya belum berpisah. Jika keduanya jujur dan menjelaskan, keduanya diberkahi dalam jual belinya. Jika keduanya menyembunyikan dan berdusta, dihapuslah keberkahan jual belinya."'
+  - kind: text
+    folded: false
+    page: 186
+    quran_refs:
+    - 11:86
+    - 11:86
+    text_ar: والمقصود أن الربح الحلال مبارك فيه وان قل والحرام لا يجدي وان كثر ولهذا قال نبي الله شعيب ﴿بَقِيَّتُ اللهِ خَيْرٌ لَكُمْ إِنْ كُنْتُمْ مُؤْمِنِينَ﴾ وقوله ﴿وَما أَنَا عَلَيْكُمْ بِحَفِيظٍ﴾ أي افعلوا ما آمركم به ابتغاء وجه الله ورجاء ثوابه لا لأراكم انا وغيري
+    text:
+      fr: 'Ce qui importe ici, c''est que le gain licite est béni, même s''il est peu, et que l''illicite ne sert à rien, même s''il est abondant. C''est pourquoi le prophète d''Allah Shuʿayb dit : {Ce qui reste venant d''Allah est meilleur pour vous, si vous êtes croyants}. Et sa parole {Et je ne suis pas un gardien pour vous}, c''est-à-dire : faites ce que je vous ordonne en recherchant la face d''Allah et en espérant Sa récompense, et non pour que je vous voie, moi ou un autre.'
+      en: 'The point is that lawful profit is blessed, even if it is little, and that the unlawful is of no use, even if it is much. That is why the prophet of Allah Shu''ayb said: {What remains from Allah is better for you, if you are believers}. And his words {And I am not a keeper over you}, that is: do what I command you, seeking the face of Allah and hoping for His reward, not so that I or another may see you.'
+      id: 'Maksudnya, keuntungan yang halal diberkahi meskipun sedikit, dan yang haram tidak bermanfaat meskipun banyak. Karena itu nabi Allah Syu''aib berkata: {Sisa yang dari Allah lebih baik bagi kalian, jika kalian orang-orang yang beriman}. Dan ucapannya {Dan aku bukanlah penjaga atas kalian}, yaitu: lakukanlah apa yang aku perintahkan kepada kalian demi mencari wajah Allah dan mengharap pahala-Nya, bukan agar aku atau orang lain melihat kalian.'
+  quiz:
+  - block: 0
+    question:
+      ar: ما معنى قوله (توعدون)؟
+      fr: Que veut dire « à menacer » sur les chemins ?
+      en: What does "threatening" on the paths mean?
+      id: Apa makna "sambil mengancam" di jalan-jalan?
+    options:
+      ar:
+      - يتوعدون الناس بأخذ أموالهم
+      - ينذرون الناس من السيول
+      - يهددون الدواب
+      - يمنعون دفن الموتى
+      fr:
+      - Menacer les gens de prendre leurs biens
+      - Avertir les gens des crues
+      - Menacer les bêtes
+      - Empêcher d'enterrer les morts
+      en:
+      - Threatening people with taking their wealth
+      - Warning people of floods
+      - Threatening the animals
+      - Preventing the burial of the dead
+      id:
+      - Mengancam akan mengambil harta manusia
+      - Memperingatkan manusia akan banjir
+      - Mengancam hewan
+      - Mencegah penguburan orang mati
+  - block: 2
+    question:
+      ar: بأي نعمة ذكرهم شعيب؟
+      fr: Quel bienfait Shuʿayb leur rappela-t-il ?
+      en: Of which favour did Shu'ayb remind them?
+      id: Nikmat apakah yang diingatkan Syu'aib kepada mereka?
+    options:
+      ar:
+      - تكثيرهم بعد القلة
+      - شفاؤهم من المرض
+      - نجاتهم من البحر
+      - كثرة أمطارهم
+      fr:
+      - Ils furent multipliés après avoir été peu nombreux
+      - Ils furent guéris de la maladie
+      - Ils furent sauvés de la mer
+      - Leurs pluies furent abondantes
+      en:
+      - They were made many after being few
+      - They were healed from illness
+      - They were saved from the sea
+      - Their rains were plentiful
+      id:
+      - Diperbanyak setelah sedikit
+      - Disembuhkan dari penyakit
+      - Diselamatkan dari laut
+      - Hujan mereka melimpah
+  - block: 5
+    question:
+      ar: ماذا قيل هنا في الربح الحلال؟
+      fr: Que dit-on ici du gain licite ?
+      en: What is said here of lawful profit?
+      id: Apa yang dikatakan di sini tentang keuntungan yang halal?
+    options:
+      ar:
+      - مبارك فيه وإن قل
+      - لا يجدي وإن كثر
+      - لا يكون إلا كثيرا
+      - يذهب كله
+      fr:
+      - Il est béni, même s'il est peu
+      - Il ne sert à rien, même abondant
+      - Il est toujours abondant
+      - Il disparaît en entier
+      en:
+      - It is blessed, even if it is little
+      - It is of no use, even if much
+      - It is always plentiful
+      - All of it disappears
+      id:
+      - Diberkahi meskipun sedikit
+      - Tidak bermanfaat meskipun banyak
+      - Selalu banyak
+      - Hilang semuanya
+- id: shuayb.04
+  title:
+    ar: أصلاتك تأمرك
+    fr: Est-ce ta prière qui t'ordonne ?
+    en: Does your prayer command you?
+    id: Apakah salatmu menyuruhmu?
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 186
+    quran_refs:
+    - 11:87
+    - 11:87
+    text_ar: ﴿قالُوا يا شُعَيْبُ أَصَلاتُكَ تَأْمُرُكَ أَنْ نَتْرُكَ ما يَعْبُدُ آباؤُنا أَوْ أَنْ نَفْعَلَ فِي أَمْوالِنا ما نَشؤُا إِنَّكَ لَأَنْتَ الْحَلِيمُ الرَّشِيدُ﴾ يقولون هذا على سبيل الاستهزاء والتنقص والتهكم أصلوتك هذه التي تصليها هي الآمرة لك بأن تحجر علينا فلا نعبد الا إلهك ونترك ما يعبد آباؤنا الأقدمون وأسلافنا الأولون أو أن لا نتعامل الا على الوجه الّذي ترتضيه أنت ونترك المعاملات التي تأباها وان كنا نحن نرضاها ﴿إِنَّكَ لَأَنْتَ الْحَلِيمُ الرَّشِيدُ﴾ قال ابن عباس وميمون ابن مهران وابن جريج وزيد بن أسلم وابن جرير يقولون ذلك أعداء الله على سبيل الاستهزاء
+    text:
+      fr: '{Ils dirent : Ô Shuʿayb, est-ce ta prière qui t''ordonne que nous délaissions ce qu''adoraient nos pères, ou de ne plus faire de nos biens ce que nous voulons ? Tu es bien l''indulgent, le droit !}. Ils disent cela par moquerie, rabaissement et raillerie : est-ce cette prière que tu pries qui t''ordonne de nous restreindre, pour que nous n''adorions que ton Dieu et délaissions ce qu''adoraient nos pères anciens et nos premiers devanciers, ou pour que nous ne traitions que de la façon que tu agrées, toi, et délaissions les transactions que tu refuses, même si nous, nous les agréons ? {Tu es bien l''indulgent, le droit !} Ibn ʿAbbās, Maymūn ibn Mihrān, Ibn Jurayj, Zayd ibn Aslam et Ibn Jarīr ont dit : ces ennemis d''Allah disent cela par moquerie.'
+      en: '{They said: O Shu''ayb, does your prayer command you that we should leave what our fathers worshipped, or that we should not do with our wealth what we want? You are indeed the forbearing, the upright one!}. They say this in mockery, belittling and derision: is it this prayer that you pray that commands you to restrict us, so that we worship only your God and leave what our ancient fathers and first forebears worshipped, or so that we deal only in the way that you accept, and leave the dealings that you refuse, even if we accept them? {You are indeed the forbearing, the upright one!} Ibn ''Abbas, Maymun ibn Mihran, Ibn Jurayj, Zayd ibn Aslam and Ibn Jarir said: these enemies of Allah say that in mockery.'
+      id: '{Mereka berkata: Wahai Syu''aib, apakah salatmu menyuruhmu agar kami meninggalkan apa yang disembah bapak-bapak kami atau agar kami tidak berbuat apa yang kami kehendaki terhadap harta kami? Sungguh engkaulah orang yang penyantun lagi lurus!}. Mereka mengatakan ini dengan mengejek, merendahkan, dan mengolok-olok: apakah salat yang engkau kerjakan ini yang memerintahkanmu membatasi kami sehingga kami hanya menyembah Tuhanmu dan meninggalkan apa yang disembah bapak-bapak kami yang terdahulu dan para pendahulu kami yang pertama, atau agar kami hanya bermuamalah dengan cara yang engkau ridai dan meninggalkan muamalah yang engkau tolak, meskipun kami meridainya? {Sungguh engkaulah orang yang penyantun lagi lurus!} Ibnu ''Abbas, Maimun bin Mihran, Ibnu Juraij, Zaid bin Aslam, dan Ibnu Jarir berkata: musuh-musuh Allah itu mengatakannya dengan mengejek.'
+  - kind: text
+    folded: false
+    page: 187
+    quran_refs:
+    - 11:88
+    - 11:88
+    - 11:88
+    text_ar: ﴿قالَ يا قَوْمِ أَرَأَيْتُمْ إِنْ كُنْتُ عَلى بَيِّنَةٍ مِنْ رَبِّي وَرَزَقَنِي مِنْهُ رِزْقاً حَسَناً وَما أُرِيدُ أَنْ أُخالِفَكُمْ إِلى ما أَنْهاكُمْ عَنْهُ إِنْ أُرِيدُ إِلاَّ الْإِصْلاحَ مَا اِسْتَطَعْتُ وَما تَوْفِيقِي إِلاّ بِاللهِ عَلَيْهِ تَوَكَّلْتُ وَإِلَيْهِ أُنِيبُ﴾ هذا تلطف معهم في العبارة ودعوة لهم الى الحق بابين اشارة يقول لهم أرأيتم أيها المكذبون ﴿إِنْ كُنْتُ عَلى بَيِّنَةٍ مِنْ رَبِّي﴾ أي على أمر بين من الله تعالى أنه أرسلنى إليكم ﴿وَرَزَقَنِي مِنْهُ رِزْقاً حَسَناً﴾ يعنى النبوة والرسالة يعنى وعمى عليكم معرفتها فأى حيلة لي بكم. وهذا كما تقدم عن نوح عليه السلام أنه قال لقومه سواء
+    text:
+      fr: '{Il dit : Ô mon peuple, voyez-vous ? Si je suis sur une preuve évidente de mon Seigneur et qu''Il m''a accordé de Sa part une belle subsistance ? Je ne veux pas faire à votre insu ce que je vous interdis. Je ne veux que la réforme, autant que je le peux. Ma réussite ne vient que d''Allah. Je m''en remets à Lui et je reviens à Lui repentant}. C''est de la douceur envers eux dans l''expression et un appel à la vérité par l''indication la plus claire. Il leur dit : voyez-vous, ô vous qui criez au mensonge, {si je suis sur une preuve évidente de mon Seigneur}, c''est-à-dire sur une chose claire venant d''Allah le Très-Haut, qui est qu''Il m''a envoyé à vous, {et qu''Il m''a accordé de Sa part une belle subsistance}, c''est-à-dire la prophétie et le message, et que la connaissance de cela vous a été cachée, quel moyen ai-je avec vous ? C''est exactement comme ce qu''on a vu de Nūḥ, sur lui la paix, quand il le dit à son peuple.'
+      en: '{He said: O my people, do you see? If I am on a clear proof from my Lord and He has provided me from Himself with a good provision? I do not want to do behind your backs what I forbid you. I want only to set things right, as far as I am able. My success comes only from Allah. In Him I have put my trust and to Him I turn in repentance}. This is gentleness with them in expression and a call to the truth by the clearest indication. He says to them: do you see, O you who deny, {if I am on a clear proof from my Lord}, that is, on a clear matter from Allah the Exalted, that He has sent me to you, {and He has provided me from Himself with a good provision}, that is, prophethood and the message, and that the knowledge of it has been hidden from you, what means have I with you? This is exactly like what was said before of Nuh, upon him be peace, when he said it to his people.'
+      id: '{Ia berkata: Wahai kaumku, bagaimana pendapat kalian jika aku berada di atas bukti yang nyata dari Tuhanku dan Dia memberiku dari-Nya rezeki yang baik? Aku tidak ingin melakukan di belakang kalian apa yang aku larang bagi kalian. Aku hanya menginginkan perbaikan selama aku mampu. Taufikku hanyalah dari Allah. Kepada-Nya aku bertawakal dan kepada-Nya aku kembali}. Ini adalah kelembutan kepada mereka dalam ungkapan dan seruan kepada kebenaran dengan isyarat yang paling jelas. Ia berkata kepada mereka: bagaimana pendapat kalian, wahai orang-orang yang mendustakan, {jika aku berada di atas bukti yang nyata dari Tuhanku}, yaitu di atas perkara yang jelas dari Allah Ta''ala bahwa Dia mengutusku kepada kalian, {dan Dia memberiku dari-Nya rezeki yang baik}, yaitu kenabian dan risalah, dan pengetahuan tentangnya tersembunyi dari kalian, maka daya apa yang aku miliki terhadap kalian? Ini persis seperti yang telah lalu dari Nuh ''alaihissalam ketika ia mengatakannya kepada kaumnya.'
+  - kind: text
+    folded: false
+    page: 187
+    quran_refs:
+    - 11:88
+    - '2:44'
+    text_ar: وقوله ﴿وَما أُرِيدُ أَنْ أُخالِفَكُمْ إِلى ما أَنْهاكُمْ عَنْهُ﴾ أي لست آمركم بالأمر الا وأنا أول فاعل له وإذا نهيتكم عن الشيء فانا أول من يتركه وهذه هي الصفة المحمودة العظيمة وضدها هي المردودة الذميمة كما تلبس بها علماء بنى إسرائيل في آخر زمانهم وخطباؤهم الجاهلون * قال الله تعالى ﴿أَتَأْمُرُونَ النّاسَ بِالْبِرِّ وَتَنْسَوْنَ أَنْفُسَكُمْ وَأَنْتُمْ تَتْلُونَ الْكِتابَ أَفَلا تَعْقِلُونَ﴾
+    text:
+      fr: 'Et sa parole {Je ne veux pas faire à votre insu ce que je vous interdis}, c''est-à-dire : je ne vous ordonne une chose que si je suis le premier à la faire, et quand je vous interdis une chose, je suis le premier à la délaisser. C''est là la qualité louable et immense. Son contraire est la qualité rejetée et blâmable, dont se sont vêtus les savants des fils d''Isrāʾīl à la fin de leur époque et leurs prédicateurs ignorants. Allah le Très-Haut a dit : {Ordonnez-vous aux gens la bonté en vous oubliant vous-mêmes, alors que vous récitez le Livre ? Ne raisonnez-vous donc pas ?}.'
+      en: 'And his words {I do not want to do behind your backs what I forbid you}, that is: I do not command you something unless I am the first to do it, and when I forbid you something, I am the first to leave it. This is the praiseworthy and immense quality. Its opposite is the rejected and blameworthy one, which the scholars of the Children of Isra''il put on at the end of their time, and their ignorant preachers. Allah the Exalted said: {Do you command people to goodness and forget yourselves, while you recite the Book? Do you not reason?}.'
+      id: 'Dan ucapannya {Aku tidak ingin melakukan di belakang kalian apa yang aku larang bagi kalian}, yaitu: aku tidak memerintahkan sesuatu kepada kalian kecuali aku yang pertama melakukannya, dan apabila aku melarang kalian dari sesuatu, akulah yang pertama meninggalkannya. Inilah sifat terpuji yang agung. Kebalikannya adalah sifat yang tertolak lagi tercela, yang disandang para ulama Bani Israil pada akhir zaman mereka dan para khatib mereka yang bodoh. Allah Ta''ala berfirman: {Apakah kalian menyuruh manusia berbuat kebajikan dan melupakan diri kalian sendiri, padahal kalian membaca Kitab? Tidakkah kalian berpikir?}.'
+  - kind: hadith
+    folded: true
+    page: 187
+    quran_refs: []
+    text_ar: وذكر عندها في الصحيح عن رسول الله ﷺ أنه قال يؤتى بالرجل فيلقى في النار فتندلق اقتاب بطنه أي تخرج أمعاؤه من بطنه فيدور بها كما يدور الحمار برحاه فيجتمع أهل النار فيقولون يا فلان ما لك ألم تكن تأمر بالمعروف وتنهى عن المنكر فيقول بلى كنت آمر بالمعروف ولا آتيه وأنهى عن المنكر وآتيه * وهذه صفة مخالفي الأنبياء من الفجار والأشقياء
+    text:
+      fr: 'On mentionne à ce verset, dans le Recueil authentique, d''après le Messager d''Allah, qu''Allah prie sur lui et le salue, qui a dit : « On amènera l''homme et on le jettera dans le Feu. Ses boyaux sortiront », c''est-à-dire que ses intestins sortiront de son ventre, « et il tournera avec eux comme l''âne tourne autour de sa meule. Les gens du Feu se réuniront et diront : Ô untel, qu''as-tu ? N''ordonnais-tu pas le convenable et n''interdisais-tu pas le blâmable ? Il dira : Si ! J''ordonnais le convenable et je ne le faisais pas, et j''interdisais le blâmable et je le faisais. » C''est là la qualité de ceux qui s''opposent aux prophètes, parmi les pervers et les malheureux.'
+      en: 'There is mentioned at this verse, in the Sahih, from the Messenger of Allah, may Allah bless him and grant him peace, that he said: "The man will be brought and thrown into the Fire. His bowels will spill out", that is, his intestines will come out of his belly, "and he will go round with them as the donkey goes round its millstone. The people of the Fire will gather and say: O so-and-so, what is the matter with you? Did you not command what is right and forbid what is wrong? He will say: Yes! I commanded what is right and did not do it, and I forbade what is wrong and did it." This is the quality of those who oppose the prophets, among the wicked and the wretched.'
+      id: 'Disebutkan pada ayat ini dalam ash-Shahih dari Rasulullah shallallahu ''alaihi wa sallam bahwa beliau bersabda: "Seorang laki-laki didatangkan lalu dilemparkan ke dalam neraka. Maka terburailah isi perutnya", yaitu keluar usus-ususnya dari perutnya, "lalu ia berputar dengannya sebagaimana keledai berputar pada batu gilingannya. Penduduk neraka berkumpul dan berkata: Wahai fulan, ada apa denganmu? Bukankah dahulu engkau menyuruh kepada yang makruf dan melarang dari yang mungkar? Ia berkata: Benar! Dahulu aku menyuruh kepada yang makruf dan tidak mengerjakannya, dan melarang dari yang mungkar dan mengerjakannya." Inilah sifat orang-orang yang menyelisihi para nabi, dari kalangan orang-orang durhaka dan celaka.'
+  - kind: text
+    folded: false
+    page: 187
+    quran_refs:
+    - 11:88
+    - 11:88
+    text_ar: فاما السادة من النجباء والألباء من العلماء الذين يخشون ربهم بالغيب فحالهم كما قال نبي الله شعيب ﴿وَما أُرِيدُ أَنْ أُخالِفَكُمْ إِلى ما أَنْهاكُمْ عَنْهُ إِنْ أُرِيدُ إِلاَّ الْإِصْلاحَ مَا اِسْتَطَعْتُ﴾ أي ما أريد في جميع أمرى إلا الإصلاح في الفعال والمقال بجهدي وطاقتي ﴿وَما تَوْفِيقِي﴾ أي في جميع أحوالى ﴿إِلاّ بِاللهِ عَلَيْهِ تَوَكَّلْتُ وَإِلَيْهِ أُنِيبُ﴾ أي عليه أتوكل في سائر الأمور واليه مرجعي ومصيري في كل أمرى وهذا مقام ترغيب.
+    text:
+      fr: 'Quant aux maîtres, parmi les nobles et les gens sensés, parmi les savants qui craignent leur Seigneur dans le secret, leur état est comme l''a dit le prophète d''Allah Shuʿayb : {Je ne veux pas faire à votre insu ce que je vous interdis. Je ne veux que la réforme, autant que je le peux}, c''est-à-dire : je ne veux, dans toute mon affaire, que la réforme en actes et en paroles, de tout mon effort et de tout mon pouvoir. {Ma réussite}, c''est-à-dire dans tous mes états, {ne vient que d''Allah. Je m''en remets à Lui et je reviens à Lui repentant}, c''est-à-dire : c''est à Lui que je m''en remets dans toutes les affaires, et c''est vers Lui mon retour et mon devenir en toute mon affaire. C''est là un passage d''encouragement.'
+      en: 'As for the masters, among the noble and the people of sense, among the scholars who fear their Lord in secret, their state is as the prophet of Allah Shu''ayb said: {I do not want to do behind your backs what I forbid you. I want only to set things right, as far as I am able}, that is: I want, in all my affair, only to set things right in deeds and in words, with all my effort and all my power. {My success}, that is, in all my states, {comes only from Allah. In Him I have put my trust and to Him I turn in repentance}, that is: in Him I put my trust in all matters, and to Him is my return and my end in all my affair. This is a passage of encouragement.'
+      id: 'Adapun para pemuka dari orang-orang mulia dan berakal di kalangan ulama yang takut kepada Tuhan mereka dalam kesendirian, keadaan mereka adalah sebagaimana dikatakan nabi Allah Syu''aib: {Aku tidak ingin melakukan di belakang kalian apa yang aku larang bagi kalian. Aku hanya menginginkan perbaikan selama aku mampu}, yaitu: dalam seluruh urusanku aku hanya menginginkan perbaikan dalam perbuatan dan ucapan dengan segenap usaha dan kemampuanku. {Taufikku}, yaitu dalam semua keadaanku, {hanyalah dari Allah. Kepada-Nya aku bertawakal dan kepada-Nya aku kembali}, yaitu: kepada-Nya aku bertawakal dalam semua urusan, dan kepada-Nya tempat kembali dan kesudahanku dalam semua urusanku. Ini adalah bagian yang memberi dorongan.'
+  quiz:
+  - block: 0
+    question:
+      ar: عم سألوا شعيبا مستهزئين؟
+      fr: Sur quoi l'interrogèrent-ils en se moquant ?
+      en: What did they ask him about in mockery?
+      id: Tentang apa mereka bertanya kepadanya dengan mengejek?
+    options:
+      ar:
+      - صلاته
+      - صيامه
+      - أسفاره
+      - نسبه
+      fr:
+      - Sa prière
+      - Son jeûne
+      - Ses voyages
+      - Sa lignée
+      en:
+      - His prayer
+      - His fasting
+      - His journeys
+      - His lineage
+      id:
+      - Salatnya
+      - Puasanya
+      - Perjalanannya
+      - Nasabnya
+  - block: 1
+    question:
+      ar: ما المراد بالرزق الحسن هنا؟
+      fr: Que désigne ici la « belle subsistance » ?
+      en: What does the "good provision" mean here?
+      id: Apa maksud "rezeki yang baik" di sini?
+    options:
+      ar:
+      - النبوة والرسالة
+      - الذهب والفضة
+      - كثرة الأولاد
+      - الزرع والثمار
+      fr:
+      - La prophétie et le message
+      - L'or et l'argent
+      - De nombreux enfants
+      - Les cultures et les fruits
+      en:
+      - Prophethood and the message
+      - Gold and silver
+      - Many children
+      - Crops and fruit
+      id:
+      - Kenabian dan risalah
+      - Emas dan perak
+      - Banyak anak
+      - Tanaman dan buah
+  - block: 2
+    question:
+      ar: ماذا كان يفعل شعيب إذا نهى قومه عن شيء؟
+      fr: Que faisait Shuʿayb quand il interdisait une chose à son peuple ?
+      en: What did Shu'ayb do when he forbade his people something?
+      id: Apa yang dilakukan Syu'aib apabila melarang kaumnya dari sesuatu?
+    options:
+      ar:
+      - كان أول من يتركه
+      - كان يكتبه لهم
+      - كان يسأل عنه الكبراء
+      - كان يؤخره سنة
+      fr:
+      - Il était le premier à la délaisser
+      - Il la leur écrivait
+      - Il consultait les notables
+      - Il la reportait d'un an
+      en:
+      - He was the first to leave it
+      - He wrote it down for them
+      - He asked the notables about it
+      - He put it off for a year
+      id:
+      - Ia yang pertama meninggalkannya
+      - Ia menuliskannya untuk mereka
+      - Ia bertanya kepada para pemuka
+      - Ia menundanya setahun
+- id: shuayb.05
+  title:
+    ar: الترهيب والترغيب
+    fr: L'avertissement et l'encouragement
+    en: Warning and encouragement
+    id: Peringatan dan dorongan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 187
+    quran_refs:
+    - 11:89
+    - 11:89
+    text_ar: ثم انتقل الى نوع من الترهيب فقال ﴿وَيا قَوْمِ لا يَجْرِمَنَّكُمْ شِقاقِي أَنْ يُصِيبَكُمْ مِثْلُ ما أَصابَ قَوْمَ نُوحٍ أَوْ قَوْمَ هُودٍ أَوْ قَوْمَ صالِحٍ وَما قَوْمُ لُوطٍ مِنْكُمْ بِبَعِيدٍ﴾ أي لا تحملنكم مخالفتي وبغضكم ما جئتكم به على الاستمرار على ضلالكم وجهلكم ومخالفتكم فيحل الله بكم من العذاب والنكال نظير ما أحله بنظرائكم وأشباهكم من قوم نوح وقوم هود وقوم صالح من المكذبين المخالفين. وقوله ﴿وَما قَوْمُ لُوطٍ مِنْكُمْ بِبَعِيدٍ﴾ قيل معناه في الزمان أي ما بالعهد من قدم مما قد بلغكم ما أحل بهم على كفرهم وعتوهم * وقيل معناه وما هم منكم ببعيد في المحلة والمكان. وقيل في الصفات والأفعال المستقبحات من قطع الطريق وأخذ أموال الناس جهرة وخفية بأنواع الحيل والشبهات. والجمع بين هذه الأقوال ممكن فإنهم لم يكونوا بعيدين منهم لا زمانا ولا مكانا ولا صفات
+    text:
+      fr: 'Puis il passa à une forme d''avertissement et dit : {Ô mon peuple, que votre opposition à moi ne vous entraîne pas à ce que vous atteigne ce qui a atteint le peuple de Nūḥ, le peuple de Hūd ou le peuple de Ṣāliḥ. Et le peuple de Lūṭ n''est pas loin de vous}, c''est-à-dire : que votre opposition à moi et votre haine de ce que je vous apporte ne vous poussent pas à persister dans votre égarement, votre ignorance et votre opposition, sinon Allah ferait descendre sur vous un châtiment et une punition pareils à ceux qu''Il a fait descendre sur vos pareils et vos semblables, le peuple de Nūḥ, le peuple de Hūd et le peuple de Ṣāliḥ, parmi ceux qui criaient au mensonge et s''opposaient.
+
+
+        Et sa parole {Et le peuple de Lūṭ n''est pas loin de vous} : on a dit que le sens est dans le temps, c''est-à-dire que l''époque n''est pas ancienne, et que vous est parvenu ce qui s''est abattu sur eux à cause de leur mécréance et de leur insolence. On a dit que le sens est : ils ne sont pas loin de vous par l''endroit et le lieu. On a dit : par les qualités et les actes détestables, comme couper le chemin et prendre les biens des gens ouvertement et en cachette, par toutes sortes de ruses et de faux-semblants. Il est possible de réunir ces avis, car ils n''étaient loin d''eux ni dans le temps, ni par le lieu, ni par les qualités.'
+      en: 'Then he moved on to a kind of warning and said: {O my people, let not your opposition to me lead you to be struck by what struck the people of Nuh, the people of Hud or the people of Salih. And the people of Lut are not far from you}, that is: let not your opposition to me and your hatred of what I have brought you lead you to persist in your error, your ignorance and your opposition, or Allah will bring down on you a punishment and a penalty like what He brought down on your peers and your like, the people of Nuh, the people of Hud and the people of Salih, among those who denied and opposed.
+
+
+        And his words {And the people of Lut are not far from you}: it was said that the meaning is in time, that is, the age is not old, and there has reached you what came down on them for their disbelief and their insolence. It was said that the meaning is: they are not far from you in place and location. It was said: in the qualities and the detestable acts, such as cutting off the road and taking people''s wealth openly and secretly, by all kinds of tricks and pretences. It is possible to combine these views, for they were not far from them in time, nor in place, nor in qualities.'
+      id: 'Kemudian ia beralih kepada satu bentuk peringatan dan berkata: {Wahai kaumku, janganlah pertentangan kalian denganku menyebabkan kalian ditimpa apa yang menimpa kaum Nuh, kaum Hud, atau kaum Shalih. Dan kaum Luth tidaklah jauh dari kalian}, yaitu: janganlah pertentangan kalian denganku dan kebencian kalian kepada apa yang aku bawa kepada kalian mendorong kalian untuk terus dalam kesesatan, kebodohan, dan pertentangan kalian, sehingga Allah menimpakan kepada kalian azab dan hukuman seperti yang Dia timpakan kepada orang-orang yang serupa dan semisal kalian, yaitu kaum Nuh, kaum Hud, dan kaum Shalih, dari kalangan orang-orang yang mendustakan dan menentang.
+
+
+        Dan ucapannya {Dan kaum Luth tidaklah jauh dari kalian}: dikatakan maknanya dalam waktu, yaitu masanya belum lama, dan telah sampai kepada kalian apa yang menimpa mereka karena kekafiran dan kesombongan mereka. Dikatakan maknanya: mereka tidak jauh dari kalian dalam letak dan tempat. Dikatakan pula: dalam sifat dan perbuatan yang buruk, seperti menyamun di jalan dan mengambil harta manusia secara terang-terangan dan sembunyi-sembunyi dengan berbagai macam tipu daya dan kesamaran. Menggabungkan pendapat-pendapat ini mungkin, karena mereka tidak jauh dari kaum itu, baik waktu, tempat, maupun sifat.'
+  - kind: text
+    folded: false
+    page: 187
+    quran_refs:
+    - 11:90
+    text_ar: ثم مزج الترهيب بالترغيب فقال ﴿وَاِسْتَغْفِرُوا رَبَّكُمْ ثُمَّ تُوبُوا إِلَيْهِ إِنَّ رَبِّي رَحِيمٌ وَدُودٌ﴾ أي أقلعوا عما أنتم فيه وتوبوا إلى ربكم الرحيم الودود فإنه من تاب اليه تاب عليه فإنه رحيم بعباده أرحم بهم من الوالدة بولدها ودود وهو الحبيب ولو بعد التوبة على عبده ولو من الموبقات العظام
+    text:
+      fr: 'Puis il mêla l''avertissement à l''encouragement et dit : {Demandez pardon à votre Seigneur, puis revenez à Lui repentants. Mon Seigneur est miséricordieux et aimant}, c''est-à-dire : cessez ce que vous faites et revenez à votre Seigneur, le Miséricordieux, l''Aimant. Car celui qui revient à Lui, Il revient à lui. Il est miséricordieux envers Ses serviteurs, plus miséricordieux envers eux que la mère envers son enfant. Aimant : Il est le Bien-Aimant, même après avoir accepté le repentir de Son serviteur, fût-ce pour les immenses péchés qui font périr.'
+      en: 'Then he mixed warning with encouragement and said: {Ask forgiveness of your Lord, then turn to Him in repentance. My Lord is merciful, loving}, that is: stop what you are doing and turn back to your Lord, the Merciful, the Loving. For whoever turns to Him, He turns to him. He is merciful to His servants, more merciful to them than the mother to her child. Loving: He is the One who loves, even after accepting the repentance of His servant, be it from the immense sins that destroy.'
+      id: 'Kemudian ia mencampurkan peringatan dengan dorongan dan berkata: {Dan mohonlah ampunan kepada Tuhan kalian, kemudian bertobatlah kepada-Nya. Sesungguhnya Tuhanku Maha Penyayang lagi Maha Pengasih}, yaitu: berhentilah dari apa yang kalian lakukan dan bertobatlah kepada Tuhan kalian Yang Maha Penyayang lagi Maha Pengasih. Karena siapa yang bertobat kepada-Nya, Dia menerima tobatnya. Dia penyayang kepada hamba-hamba-Nya, lebih penyayang kepada mereka daripada seorang ibu kepada anaknya. Pengasih: Dialah Yang Mencintai, meskipun setelah menerima tobat hamba-Nya, meskipun dari dosa-dosa besar yang membinasakan.'
+  - kind: hadith
+    folded: true
+    page: 188
+    quran_refs:
+    - 11:91
+    text_ar: ﴿قالُوا يا شُعَيْبُ ما نَفْقَهُ كَثِيراً مِمّا تَقُولُ وَإِنّا لَنَراكَ فِينا ضَعِيفاً﴾ روى عن ابن عباس وسعيد ابن جبير والثوري انهم قالوا كان ضرير البصر * وقد روى في حديث مرفوع أنه بكى من حب الله حتى عمى فرد الله عليه بصره. وقال يا شعيب أتبكي خوفا من النار أو من شوقك الى الجنة فقال بل من محبتك فإذا نظرت إليك فلا أبالى ماذا يصنع بى فأوحى الله اليه هنيئا لك يا شعيب لقانى فلذلك أخدمتك موسى ابن عمران كليمي * رواه الواحدي عن أبى الفتح محمد بن على الكوفي عن على بن الحسن بن بندار عن أبى عبد الله محمد بن إسحاق التربلى (قوله التربلى وفي نسخة الرمليّ فليحرر محمود الامام) عن هشام بن عمار عن إسماعيل بن عباس عن يحيى بن سعيد عن شداد بن أمين عن النبي ﷺ بنحوه وهو غريب جدا وقد ضعفه الخطيب البغدادي *
+    text:
+      fr: '{Ils dirent : Ô Shuʿayb, nous ne comprenons pas beaucoup de ce que tu dis, et nous te voyons faible parmi nous}. On rapporte d''Ibn ʿAbbās, de Saʿīd ibn Jubayr et d''ath-Thawrī qu''ils ont dit : il avait perdu la vue. On a rapporté dans un hadith remontant au Prophète qu''il pleura d''amour pour Allah, jusqu''à devenir aveugle, et qu''Allah lui rendit la vue. Il dit : Ô Shuʿayb, pleures-tu de peur du Feu ou de désir du Paradis ? Il dit : Plutôt d''amour pour Toi. Quand je Te regarderai, peu m''importera ce qu''il sera fait de moi. Allah lui révéla : Que Ma rencontre [la source écrit « laqānī » ; lire : liqāʾī] te soit douce, ô Shuʿayb. C''est pour cela que Je t''ai donné pour serviteur Mūsā ibn ʿImrān, celui à qui J''ai parlé.
+
+
+        Al-Wāḥidī l''a rapporté, d''après Abū al-Fatḥ Muḥammad ibn ʿAlī al-Kūfī, d''après ʿAlī ibn al-Ḥasan ibn Bundār, d''après Abū ʿAbd Allāh Muḥammad ibn Isḥāq at-Tarbalī (Sa parole « at-Tarbalī » : dans une copie, « ar-Ramlī ». À vérifier. Maḥmūd al-Imām), d''après Hishām ibn ʿAmmār, d''après Ismāʿīl ibn ʿAbbās [lire : ibn ʿAyyāsh], d''après Yaḥyā ibn Saʿīd, d''après Shaddād ibn Amīn [lire : ibn Aws], d''après le Prophète, qu''Allah prie sur lui et le salue, de façon semblable. Il est très étrange, et al-Khaṭīb al-Baghdādī l''a jugé faible.'
+      en: '{They said: O Shu''ayb, we do not understand much of what you say, and we see you weak among us}. It is reported from Ibn ''Abbas, Sa''id ibn Jubayr and ath-Thawri that they said: he had lost his sight. It has been reported in a hadith traced back to the Prophet that he wept from love of Allah until he became blind, and that Allah gave him back his sight. He said: O Shu''ayb, do you weep from fear of the Fire or from longing for Paradise? He said: Rather, from love of You. When I look upon You, I shall not care what is done with me. Allah revealed to him: May the meeting with Me [the source has "laqani"; read: liqa''i] be sweet to you, O Shu''ayb. That is why I gave you as a servant Musa ibn ''Imran, the one to whom I spoke.
+
+
+        Al-Wahidi reported it, from Abu al-Fath Muhammad ibn ''Ali al-Kufi, from ''Ali ibn al-Hasan ibn Bundar, from Abu ''Abd Allah Muhammad ibn Ishaq at-Tarbali (His words "at-Tarbali": in one copy, "ar-Ramli". To be checked. Mahmud al-Imam), from Hisham ibn ''Ammar, from Isma''il ibn ''Abbas [read: ibn ''Ayyash], from Yahya ibn Sa''id, from Shaddad ibn Amin [read: ibn Aws], from the Prophet, may Allah bless him and grant him peace, in a similar way. It is very strange, and al-Khatib al-Baghdadi judged it weak.'
+      id: '{Mereka berkata: Wahai Syu''aib, kami tidak mengerti banyak dari apa yang engkau katakan, dan sesungguhnya kami melihatmu lemah di antara kami}. Diriwayatkan dari Ibnu ''Abbas, Sa''id bin Jubair, dan ats-Tsauri bahwa mereka berkata: ia kehilangan penglihatannya. Telah diriwayatkan dalam hadis marfu'' bahwa ia menangis karena cinta kepada Allah hingga buta, lalu Allah mengembalikan penglihatannya. Dia berfirman: Wahai Syu''aib, apakah engkau menangis karena takut kepada neraka atau karena rindu kepada surga? Ia berkata: Bahkan karena cinta kepada-Mu. Apabila aku memandang-Mu, aku tidak peduli apa yang diperbuat terhadapku. Allah mewahyukan kepadanya: Berbahagialah engkau dengan perjumpaan dengan-Ku [dalam sumber tertulis "laqani"; baca: liqa''i], wahai Syu''aib. Karena itulah Aku menjadikan Musa bin ''Imran, yang Aku ajak bicara, sebagai pelayanmu.
+
+
+        Al-Wahidi meriwayatkannya, dari Abu al-Fath Muhammad bin ''Ali al-Kufi, dari ''Ali bin al-Hasan bin Bundar, dari Abu ''Abdillah Muhammad bin Ishaq at-Tarbali (Ucapannya "at-Tarbali": dalam satu naskah "ar-Ramli". Perlu diperiksa. Mahmud al-Imam), dari Hisyam bin ''Ammar, dari Isma''il bin ''Abbas [baca: bin ''Ayyasy], dari Yahya bin Sa''id, dari Syaddad bin Amin [baca: bin Aus], dari Nabi shallallahu ''alaihi wa sallam, dengan yang semisalnya. Hadis ini sangat gharib, dan al-Khathib al-Baghdadi menilainya lemah.'
+  - kind: text
+    folded: false
+    page: 188
+    quran_refs:
+    - 11:91
+    - 11:91
+    - '41:5'
+    - 11:91
+    - 11:91
+    - 11:91-92
+    - 11:92
+    - 11:92
+    text_ar: وقولهم ﴿وَلَوْلا رَهْطُكَ لَرَجَمْناكَ وَما أَنْتَ عَلَيْنا بِعَزِيزٍ﴾ وهذا من كفرهم البليغ وعنادهم الشنيع حيث قالوا ﴿ما نَفْقَهُ كَثِيراً مِمّا تَقُولُ﴾ أي ما نفهمه ولا نتعقله لأنا لا نحبه ولا نريده وليس لنا همة اليه ولا إقبال عليه وهو كما قال كفار قريش لرسول الله ﷺ ﴿وَقالُوا قُلُوبُنا فِي أَكِنَّةٍ مِمّا تَدْعُونا إِلَيْهِ وَفِي آذانِنا وَقْرٌ وَمِنْ بَيْنِنا وَبَيْنِكَ حِجابٌ فَاعْمَلْ إِنَّنا عامِلُونَ﴾ وقولهم ﴿وَإِنّا لَنَراكَ فِينا ضَعِيفاً﴾ أي مضطهدا مهجورا ﴿وَلَوْلا رَهْطُكَ﴾ أي قبيلتك وعشيرتك فينا ﴿لَرَجَمْناكَ وَما أَنْتَ عَلَيْنا بِعَزِيزٍ * قالَ يا قَوْمِ أَرَهْطِي أَعَزُّ عَلَيْكُمْ مِنَ اللهِ﴾ أي تخافون قبيلتي وعشيرتي وترعونى بسببهم ولا تخافون جنبة الله ولا تراعونى لانى رسول الله فصار رهطي أعز عليكم من الله ﴿وَاِتَّخَذْتُمُوهُ وَراءَكُمْ ظِهْرِيًّا﴾ أي جانب الله وراء ظهوركم ﴿إِنَّ رَبِّي بِما تَعْمَلُونَ مُحِيطٌ﴾ أي هو عليم بما تعملونه وما تصنعونه محيط بذلك كله وسيجزيكم عليه يوم ترجعون اليه
+    text:
+      fr: 'Et leur parole : {Sans ton clan, nous t''aurions lapidé. Tu n''es pas puissant contre nous}. Cela vient de leur mécréance extrême et de leur obstination odieuse, quand ils dirent : {Nous ne comprenons pas beaucoup de ce que tu dis}, c''est-à-dire : nous ne le comprenons pas et ne le concevons pas, car nous ne l''aimons pas et n''en voulons pas ; nous n''avons pas d''intérêt pour cela et ne nous y tournons pas. C''est comme ce que les mécréants de Quraysh dirent au Messager d''Allah, qu''Allah prie sur lui et le salue : {Ils dirent : Nos cœurs sont voilés contre ce à quoi tu nous appelles, dans nos oreilles il y a une surdité, et entre nous et toi il y a un voile. Agis donc, nous agissons aussi}.
+
+
+        Et leur parole {Et nous te voyons faible parmi nous}, c''est-à-dire opprimé et délaissé. {Sans ton clan}, c''est-à-dire ta tribu et ta famille parmi nous, {nous t''aurions lapidé. Tu n''es pas puissant contre nous. Il dit : Ô mon peuple, mon clan est-il plus puissant pour vous qu''Allah ?}, c''est-à-dire : vous craignez ma tribu et ma famille et vous me ménagez à cause d''elles, mais vous ne craignez pas Allah et ne me ménagez pas parce que je suis le Messager d''Allah. Mon clan est donc devenu plus puissant pour vous qu''Allah. {Vous L''avez rejeté derrière votre dos}, c''est-à-dire que vous avez mis ce qui est dû à Allah derrière votre dos. {Mon Seigneur cerne ce que vous faites}, c''est-à-dire qu''Il sait ce que vous faites et accomplissez, Il cerne tout cela et vous rétribuera pour cela le jour où vous reviendrez à Lui.'
+      en: 'And their words: {Were it not for your clan, we would have stoned you. You are not mighty against us}. This is from their extreme disbelief and their odious stubbornness, when they said: {We do not understand much of what you say}, that is: we do not understand it or grasp it, because we do not love it and do not want it; we have no interest in it and do not turn to it. It is like what the disbelievers of Quraysh said to the Messenger of Allah, may Allah bless him and grant him peace: {They said: Our hearts are covered against what you call us to, in our ears is a deafness, and between us and you is a veil. So act; we too are acting}.
+
+
+        And their words {And we see you weak among us}, that is, oppressed and forsaken. {Were it not for your clan}, that is, your tribe and your family among us, {we would have stoned you. You are not mighty against us. He said: O my people, is my clan mightier to you than Allah?}, that is: you fear my tribe and my family and spare me because of them, but you do not fear Allah and do not spare me because I am the Messenger of Allah. So my clan has become mightier to you than Allah. {You have cast Him behind your backs}, that is, you have put what is due to Allah behind your backs. {My Lord encompasses what you do}, that is, He knows what you do and carry out, He encompasses all of it and will requite you for it on the day when you return to Him.'
+      id: 'Dan ucapan mereka: {Kalau bukan karena keluargamu, tentu kami telah merajammu. Dan engkau bukanlah orang yang kuat atas kami}. Ini termasuk kekafiran mereka yang sangat dan pembangkangan mereka yang keji, ketika mereka berkata: {Kami tidak mengerti banyak dari apa yang engkau katakan}, yaitu: kami tidak memahaminya dan tidak memikirkannya, karena kami tidak menyukainya dan tidak menginginkannya; kami tidak berminat kepadanya dan tidak berpaling kepadanya. Ini seperti yang dikatakan orang-orang kafir Quraisy kepada Rasulullah shallallahu ''alaihi wa sallam: {Mereka berkata: Hati kami tertutup dari apa yang engkau serukan kepada kami, di telinga kami ada sumbatan, dan antara kami dan engkau ada tabir. Maka berbuatlah, sesungguhnya kami pun berbuat}.
+
+
+        Dan ucapan mereka {Dan sesungguhnya kami melihatmu lemah di antara kami}, yaitu tertindas dan ditinggalkan. {Kalau bukan karena keluargamu}, yaitu kabilah dan kerabatmu di antara kami, {tentu kami telah merajammu. Dan engkau bukanlah orang yang kuat atas kami. Ia berkata: Wahai kaumku, apakah keluargaku lebih kuat bagi kalian daripada Allah?}, yaitu: kalian takut kepada kabilah dan kerabatku dan menjagaku karena mereka, tetapi kalian tidak takut kepada Allah dan tidak menjagaku karena aku Rasulullah. Maka keluargaku menjadi lebih kuat bagi kalian daripada Allah. {Kalian telah menjadikan-Nya di belakang punggung kalian}, yaitu hak Allah di belakang punggung kalian. {Sesungguhnya Tuhanku meliputi apa yang kalian kerjakan}, yaitu Dia mengetahui apa yang kalian kerjakan dan perbuat, meliputi semua itu, dan akan membalas kalian atasnya pada hari kalian kembali kepada-Nya.'
+  - kind: text
+    folded: false
+    page: 188
+    quran_refs:
+    - 11:93
+    - 11:93
+    - '11:39'
+    - 11:93
+    - 11:93
+    text_ar: ﴿وَيا قَوْمِ اِعْمَلُوا عَلى مَكانَتِكُمْ إِنِّي عامِلٌ سَوْفَ تَعْلَمُونَ مَنْ يَأْتِيهِ عَذابٌ يُخْزِيهِ وَمَنْ هُوَ كاذِبٌ وَاِرْتَقِبُوا إِنِّي مَعَكُمْ رَقِيبٌ﴾ وهذا أمر تهديد شديد ووعيدا كيد بان يستمروا على طريقتهم ومنهجهم وشاكلتهم فسوف تعلمون من تكون له عاقبة الدار. ومن يحل عليه الهلاك والبوار ﴿مَنْ يَأْتِيهِ عَذابٌ يُخْزِيهِ﴾ أي في هذه الحياة الدنيا ﴿وَيَحِلُّ عَلَيْهِ عَذابٌ مُقِيمٌ﴾ أي في الأخرى ﴿وَمَنْ هُوَ كاذِبٌ﴾ اى منى ومنكم فيما أخبر وبشر وحذر ﴿وَاِرْتَقِبُوا إِنِّي مَعَكُمْ رَقِيبٌ﴾
+    text:
+      fr: '{Ô mon peuple, agissez selon votre position, j''agis moi aussi. Vous saurez à qui viendra un châtiment qui le couvrira d''ignominie et qui est un menteur. Guettez donc, je guette avec vous}. C''est un ordre de menace sévère et d''avertissement ferme : qu''ils continuent dans leur voie, leur méthode et leur manière ; ils sauront à qui sera la fin de la Demeure, et sur qui s''abattront la perte et la ruine. {À qui viendra un châtiment qui le couvrira d''ignominie}, c''est-à-dire dans cette vie d''ici-bas, {et sur qui s''abattra un châtiment durable}, c''est-à-dire dans l''autre. {Et qui est un menteur}, c''est-à-dire de moi ou de vous, dans ce qu''il a informé, annoncé et dont il a averti. {Guettez donc, je guette avec vous}.'
+      en: '{O my people, act according to your position; I too am acting. You will know to whom will come a punishment that disgraces him and who is a liar. Watch, then; I am watching with you}. This is a command of severe threat and firm warning: let them go on in their way, their method and their manner; they will know to whom will belong the outcome of the Abode, and on whom loss and ruin will come down. {To whom will come a punishment that disgraces him}, that is, in this life of the world, {and on whom a lasting punishment will come down}, that is, in the next. {And who is a liar}, that is, of me or of you, in what he has told, announced and warned of. {Watch, then; I am watching with you}.'
+      id: '{Wahai kaumku, berbuatlah menurut keadaan kalian, sesungguhnya aku pun berbuat. Kelak kalian akan mengetahui siapa yang didatangi azab yang menghinakannya dan siapa yang berdusta. Maka tunggulah, sesungguhnya aku menunggu bersama kalian}. Ini adalah perintah yang berisi ancaman keras dan peringatan tegas: agar mereka terus dalam jalan, cara, dan tabiat mereka; kelak mereka akan mengetahui siapa yang memperoleh kesudahan negeri akhirat dan siapa yang ditimpa kebinasaan dan kehancuran. {Siapa yang didatangi azab yang menghinakannya}, yaitu dalam kehidupan dunia ini, {dan siapa yang ditimpa azab yang kekal}, yaitu di akhirat. {Dan siapa yang berdusta}, yaitu dari aku dan kalian dalam apa yang ia beritakan, kabarkan, dan peringatkan. {Maka tunggulah, sesungguhnya aku menunggu bersama kalian}.'
+  quiz:
+  - block: 0
+    question:
+      ar: أي قوم قال شعيب إنهم ليسوا ببعيد؟
+      fr: Quel peuple, dit Shuʿayb, n'était pas loin d'eux ?
+      en: Which people did Shu'ayb say were not far from them?
+      id: Kaum manakah yang dikatakan Syu'aib tidak jauh dari mereka?
+    options:
+      ar:
+      - قوم لوط
+      - قوم نوح
+      - قوم هود
+      - قوم صالح
+      fr:
+      - Le peuple de Lūṭ
+      - Le peuple de Nūḥ
+      - Le peuple de Hūd
+      - Le peuple de Ṣāliḥ
+      en:
+      - The people of Lut
+      - The people of Nuh
+      - The people of Hud
+      - The people of Salih
+      id:
+      - Kaum Luth
+      - Kaum Nuh
+      - Kaum Hud
+      - Kaum Shalih
+  - block: 1
+    question:
+      ar: رحمة الله بعباده أعظم من رحمة من؟
+      fr: À quelle miséricorde celle d'Allah est-elle dite supérieure ?
+      en: Whose mercy is that of Allah said to exceed?
+      id: Rahmat Allah dikatakan melebihi kasih sayang siapa?
+    options:
+      ar:
+      - رحمة الوالدة بولدها
+      - رحمة الملك برعيته
+      - رحمة الأخ بأخيه
+      - رحمة الجار بجاره
+      fr:
+      - Celle de la mère envers son enfant
+      - Celle du roi envers ses sujets
+      - Celle du frère envers son frère
+      - Celle du voisin envers son voisin
+      en:
+      - That of the mother to her child
+      - That of the king to his subjects
+      - That of the brother to his brother
+      - That of the neighbour to his neighbour
+      id:
+      - Ibu kepada anaknya
+      - Raja kepada rakyatnya
+      - Saudara kepada saudaranya
+      - Tetangga kepada tetangganya
+  - block: 3
+    question:
+      ar: ما الذي منعهم من رجم شعيب؟
+      fr: Qu'est-ce qui les retint de lapider Shuʿayb ?
+      en: What kept them from stoning Shu'ayb?
+      id: Apa yang menahan mereka dari merajam Syu'aib?
+    options:
+      ar:
+      - رهطه
+      - ماله
+      - مرضه
+      - جيش الروم
+      fr:
+      - Son clan
+      - Sa richesse
+      - Sa maladie
+      - L'armée des Byzantins
+      en:
+      - His clan
+      - His wealth
+      - His illness
+      - The army of the Byzantines
+      id:
+      - Keluarganya
+      - Hartanya
+      - Penyakitnya
+      - Pasukan Romawi
+- id: shuayb.06
+  title:
+    ar: افتح بيننا وبين قومنا
+    fr: Shuʿayb invoque son Seigneur
+    en: Shu'ayb calls on his Lord
+    id: Syu'aib berdoa kepada Tuhannya
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 188
+    quran_refs:
+    - 7:87-89
+    - 7:88
+    text_ar: وهذا كقوله ﴿وَإِنْ كانَ طائِفَةٌ مِنْكُمْ آمَنُوا بِالَّذِي أُرْسِلْتُ بِهِ وَطائِفَةٌ لَمْ يُؤْمِنُوا فَاصْبِرُوا حَتّى يَحْكُمَ اللهُ بَيْنَنا وَهُوَ خَيْرُ الْحاكِمِينَ * قالَ الْمَلَأُ الَّذِينَ اِسْتَكْبَرُوا مِنْ قَوْمِهِ لَنُخْرِجَنَّكَ يا شُعَيْبُ وَالَّذِينَ آمَنُوا مَعَكَ مِنْ قَرْيَتِنا أَوْ لَتَعُودُنَّ فِي مِلَّتِنا قالَ أَوَلَوْ كُنّا كارِهِينَ * قَدِ اِفْتَرَيْنا عَلَى اللهِ كَذِباً إِنْ عُدْنا فِي مِلَّتِكُمْ بَعْدَ إِذْ نَجّانَا اللهُ مِنْها وَما يَكُونُ لَنا أَنْ نَعُودَ فِيها إِلاّ أَنْ يَشاءَ اللهُ رَبُّنا وَسِعَ رَبُّنا كُلَّ شَيْءٍ عِلْماً عَلَى اللهِ تَوَكَّلْنا رَبَّنَا اِفْتَحْ بَيْنَنا وَبَيْنَ قَوْمِنا بِالْحَقِّ وَأَنْتَ خَيْرُ الْفاتِحِينَ﴾ طلبوا بزعمهم أن يردوا من آمن منهم الى ملتهم فانتصب شعيب للمحلجة عن قومه فقال ﴿أَوَلَوْ كُنّا كارِهِينَ﴾ أي هؤلاء لا يعودون إليكم اختيارا وانما يعودون اليه إن عادوا اضطرارا مكرهين وذلك لان الايمان إذا خالطته بشاشة القلوب لا يسخطه أحد ولا يرتد أحد عنه ولا محيد لأحد منه.
+    text:
+      fr: 'C''est comme sa parole : {Si un groupe d''entre vous a cru en ce avec quoi j''ai été envoyé et qu''un groupe n''a pas cru, patientez jusqu''à ce qu''Allah juge entre nous. Il est le meilleur des juges. Les notables de son peuple qui s''enflaient d''orgueil dirent : Nous t''expulserons de notre cité, ô Shuʿayb, toi et ceux qui ont cru avec toi, ou bien vous reviendrez à notre religion. Il dit : Même si nous y répugnons ? Nous inventerions un mensonge contre Allah si nous revenions à votre religion après qu''Allah nous en a sauvés. Il ne nous appartient pas d''y revenir, sauf si Allah, notre Seigneur, le veut. Notre Seigneur embrasse toute chose de Sa science. Nous nous en remettons à Allah. Notre Seigneur, tranche entre nous et notre peuple par la vérité. Tu es le meilleur de ceux qui tranchent}. Ils voulaient, à ce qu''ils prétendaient, ramener ceux des leurs qui avaient cru à leur religion. Shuʿayb se leva pour argumenter [la source écrit « al-muḥallaja » ; lire : al-muḥājja] au nom des siens et dit : {Même si nous y répugnons ?}, c''est-à-dire que ceux-là ne reviendront pas à vous de leur plein gré ; s''ils y revenaient, ce ne serait que par contrainte, forcés. Car la foi, quand la joie des cœurs s''est mêlée à elle, nul ne s''en irrite, nul ne la renie et nul ne peut s''en écarter.'
+      en: 'This is like his words: {If a group of you has believed in what I was sent with and a group has not believed, be patient until Allah judges between us. He is the best of judges. The notables of his people who were arrogant said: We shall drive you out of our town, O Shu''ayb, you and those who have believed with you, or else you shall return to our religion. He said: Even if we detest it? We would be inventing a lie against Allah if we returned to your religion after Allah has saved us from it. It is not for us to return to it, unless Allah, our Lord, wills. Our Lord encompasses everything in knowledge. In Allah we have put our trust. Our Lord, decide between us and our people with the truth. You are the best of those who decide}. They wanted, as they claimed, to bring back to their religion those of them who had believed. Shu''ayb stood up to argue [the source has "al-muhallaja"; read: al-muhajja] on behalf of his people and said: {Even if we detest it?}, that is, these will not return to you of their own free will; if they returned to it, it would only be under constraint, forced. For when the joy of the hearts has mingled with faith, no one is displeased with it, no one turns back from it and no one can turn away from it.'
+      id: 'Ini seperti ucapannya: {Dan jika segolongan dari kalian beriman kepada apa yang aku diutus dengannya dan segolongan tidak beriman, maka bersabarlah sampai Allah memutuskan di antara kita. Dia sebaik-baik hakim. Pemuka-pemuka yang sombong dari kaumnya berkata: Sungguh kami akan mengusirmu, wahai Syu''aib, dan orang-orang yang beriman bersamamu dari negeri kami, atau kalian kembali kepada agama kami. Ia berkata: Meskipun kami membencinya? Sungguh kami mengada-adakan kebohongan terhadap Allah jika kami kembali kepada agama kalian setelah Allah menyelamatkan kami darinya. Tidaklah pantas bagi kami kembali kepadanya, kecuali jika Allah, Tuhan kami, menghendaki. Pengetahuan Tuhan kami meliputi segala sesuatu. Kepada Allah kami bertawakal. Tuhan kami, berilah keputusan antara kami dan kaum kami dengan benar. Engkaulah sebaik-baik pemberi keputusan}. Mereka ingin, menurut anggapan mereka, mengembalikan orang-orang yang beriman dari mereka kepada agama mereka. Maka Syu''aib bangkit untuk berhujah [dalam sumber tertulis "al-muhallajah"; baca: al-muhajjah] membela kaumnya dan berkata: {Meskipun kami membencinya?}, yaitu mereka ini tidak akan kembali kepada kalian dengan sukarela; jika mereka kembali kepadanya, itu hanya karena terpaksa dan dipaksa. Karena apabila iman telah bercampur dengan keceriaan hati, tidak seorang pun membencinya, tidak seorang pun murtad darinya, dan tidak seorang pun dapat berpaling darinya.'
+  - kind: text
+    folded: false
+    page: 189
+    quran_refs:
+    - 7:89
+    - 7:89
+    - 7:90
+    text_ar: ولهذا قال ﴿قَدِ اِفْتَرَيْنا عَلَى اللهِ كَذِباً إِنْ عُدْنا فِي مِلَّتِكُمْ بَعْدَ إِذْ نَجّانَا اللهُ مِنْها وَما يَكُونُ لَنا أَنْ نَعُودَ فِيها إِلاّ أَنْ يَشاءَ اللهُ رَبُّنا وَسِعَ رَبُّنا كُلَّ شَيْءٍ عِلْماً عَلَى اللهِ تَوَكَّلْنا﴾ أي فهو كافينا وهو العاصم لنا واليه ملجاؤنا في جميع أمرنا ثم استفتح على قوله واستنصر ربه عليه في تعجيل ما يستحقونه اليهم فقال ﴿رَبَّنَا اِفْتَحْ بَيْنَنا وَبَيْنَ قَوْمِنا بِالْحَقِّ وَأَنْتَ خَيْرُ الْفاتِحِينَ﴾ أي الحاكمين) فدعا عليهم والله لا يرد دعاء رسله إذا استنصروه على الذين جحدوه وكفروه وبرسوله خالفوه. ومع هذا صمموا على ما هم عليه مشتملون. وبه متلبسون ﴿وَقالَ الْمَلَأُ الَّذِينَ كَفَرُوا مِنْ قَوْمِهِ لَئِنِ اِتَّبَعْتُمْ شُعَيْباً إِنَّكُمْ إِذاً لَخاسِرُونَ﴾
+    text:
+      fr: 'C''est pourquoi il dit : {Nous inventerions un mensonge contre Allah si nous revenions à votre religion après qu''Allah nous en a sauvés. Il ne nous appartient pas d''y revenir, sauf si Allah, notre Seigneur, le veut. Notre Seigneur embrasse toute chose de Sa science. Nous nous en remettons à Allah}, c''est-à-dire qu''Il nous suffit, c''est Lui qui nous protège, et vers Lui est notre refuge dans toute notre affaire.
+
+
+        Puis il demanda la décision contre son peuple [la source écrit « sa parole »] et demanda à son Seigneur de le secourir contre eux, en hâtant pour eux ce qu''ils méritaient. Il dit : {Notre Seigneur, tranche entre nous et notre peuple par la vérité. Tu es le meilleur de ceux qui tranchent}, c''est-à-dire des juges. Il invoqua donc contre eux, et Allah ne repousse pas l''invocation de Ses messagers quand ils Lui demandent secours contre ceux qui L''ont renié, ont mécru en Lui et se sont opposés à Son messager. Malgré cela, ils s''obstinèrent dans ce qui les enveloppait et dont ils étaient vêtus. {Les notables de son peuple qui avaient mécru dirent : Si vous suivez Shuʿayb, vous serez alors des perdants}.'
+      en: 'That is why he said: {We would be inventing a lie against Allah if we returned to your religion after Allah has saved us from it. It is not for us to return to it, unless Allah, our Lord, wills. Our Lord encompasses everything in knowledge. In Allah we have put our trust}, that is, He is enough for us, it is He who protects us, and to Him is our refuge in all our affair.
+
+
+        Then he asked for the decision against his people [the source has "his words"] and asked his Lord to help him against them, by hastening to them what they deserved. He said: {Our Lord, decide between us and our people with the truth. You are the best of those who decide}, that is, of the judges. So he called on Allah against them, and Allah does not reject the call of His messengers when they ask Him for help against those who have denied Him, disbelieved in Him and opposed His messenger. Despite this, they persisted in what wrapped them and what they had put on. {The notables of his people who had disbelieved said: If you follow Shu''ayb, you will then be losers}.'
+      id: 'Karena itu ia berkata: {Sungguh kami mengada-adakan kebohongan terhadap Allah jika kami kembali kepada agama kalian setelah Allah menyelamatkan kami darinya. Tidaklah pantas bagi kami kembali kepadanya, kecuali jika Allah, Tuhan kami, menghendaki. Pengetahuan Tuhan kami meliputi segala sesuatu. Kepada Allah kami bertawakal}, yaitu Dia mencukupi kami, Dialah yang melindungi kami, dan kepada-Nya tempat berlindung kami dalam semua urusan kami.
+
+
+        Kemudian ia memohon keputusan atas kaumnya [dalam sumber tertulis "ucapannya"] dan memohon pertolongan Tuhannya terhadap mereka agar disegerakan bagi mereka apa yang pantas mereka terima. Ia berkata: {Tuhan kami, berilah keputusan antara kami dan kaum kami dengan benar. Engkaulah sebaik-baik pemberi keputusan}, yaitu para hakim. Maka ia berdoa atas mereka, dan Allah tidak menolak doa para rasul-Nya apabila mereka memohon pertolongan-Nya terhadap orang-orang yang mengingkari-Nya, kafir kepada-Nya, dan menyelisihi rasul-Nya. Meskipun demikian, mereka bersikeras pada apa yang menyelimuti mereka dan yang mereka kenakan. {Pemuka-pemuka yang kafir dari kaumnya berkata: Sungguh jika kalian mengikuti Syu''aib, kalau begitu kalian menjadi orang-orang yang rugi}.'
+  quiz:
+  - block: 0
+    question:
+      ar: بم هدد الملأ شعيبا والمؤمنين؟
+      fr: De quoi les notables menacèrent-ils Shuʿayb et les croyants ?
+      en: With what did the notables threaten Shu'ayb and the believers?
+      id: Dengan apa para pemuka mengancam Syu'aib dan orang-orang beriman?
+    options:
+      ar:
+      - الإخراج من القرية
+      - قطع الماء عنهم
+      - هدم بيوتهم
+      - أخذ مواشيهم
+      fr:
+      - Les expulser de la cité
+      - Leur couper l'eau
+      - Détruire leurs maisons
+      - Prendre leurs troupeaux
+      en:
+      - Driving them out of the town
+      - Cutting off their water
+      - Destroying their houses
+      - Taking their flocks
+      id:
+      - Mengusir mereka dari negeri
+      - Memutus air mereka
+      - Merobohkan rumah mereka
+      - Mengambil ternak mereka
+  - block: 1
+    question:
+      ar: ماذا طلب شعيب من ربه؟
+      fr: Que demanda Shuʿayb à son Seigneur ?
+      en: What did Shu'ayb ask of his Lord?
+      id: Apa yang dimohon Syu'aib kepada Tuhannya?
+    options:
+      ar:
+      - أن يفتح بينه وبين قومه بالحق
+      - أن ينزل المطر
+      - أن يكثر ماله
+      - أن يرزقه ولدا
+      fr:
+      - De trancher entre lui et son peuple par la vérité
+      - De faire descendre la pluie
+      - D'augmenter ses biens
+      - De lui donner un enfant
+      en:
+      - To decide between him and his people with the truth
+      - To send down rain
+      - To increase his wealth
+      - To give him a child
+      id:
+      - Memberi keputusan antara ia dan kaumnya dengan benar
+      - Menurunkan hujan
+      - Memperbanyak hartanya
+      - Memberinya anak
+  - block: 1
+    question:
+      ar: ماذا قال الكفار لمن يتبع شعيبا؟
+      fr: Que dirent les mécréants à ceux qui suivraient Shuʿayb ?
+      en: What did the disbelievers say to those who would follow Shu'ayb?
+      id: Apa kata orang-orang kafir kepada yang mengikuti Syu'aib?
+    options:
+      ar:
+      - إنهم خاسرون
+      - إنهم ملوك
+      - إنهم مرضى
+      - إنهم أغنياء
+      fr:
+      - Qu'ils seraient des perdants
+      - Qu'ils seraient des rois
+      - Qu'ils seraient malades
+      - Qu'ils seraient riches
+      en:
+      - That they would be losers
+      - That they would be kings
+      - That they would be ill
+      - That they would be rich
+      id:
+      - Bahwa mereka akan rugi
+      - Bahwa mereka akan menjadi raja
+      - Bahwa mereka akan sakit
+      - Bahwa mereka akan kaya
+- id: shuayb.07
+  title:
+    ar: الرجفة والصيحة والظلة
+    fr: Le tremblement, le cri et l'ombre
+    en: The earthquake, the cry and the shadow
+    id: Gempa, suara keras, dan naungan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 189
+    quran_refs:
+    - 7:91
+    text_ar: قال الله تعالى. ﴿فَأَخَذَتْهُمُ الرَّجْفَةُ فَأَصْبَحُوا فِي دارِهِمْ جاثِمِينَ﴾ ذكر في سورة الأعراف أنهم أخذتهم رجفة أي رجفت بهم أرضهم وزلزلت زلزالا شديدا أزهقت أرواحهم من أجسادها وصيرت حيوانات أرضهم كجمادها وأصبحت جثثهم جاثية لا أرواح فيها ولا حركات بها ولا حواس لها *
+    text:
+      fr: 'Allah le Très-Haut a dit : {Le tremblement les saisit, et au matin ils gisaient dans leur demeure, inertes}. Il a mentionné dans la sourate al-Aʿrāf qu''un tremblement les saisit, c''est-à-dire que leur terre trembla sous eux et fut secouée d''une secousse violente, qui arracha leurs âmes de leurs corps et rendit les êtres vivants de leur terre pareils à ses choses inanimées. Leurs cadavres gisaient au matin, sans âmes, sans mouvements et sans sens.'
+      en: 'Allah the Exalted said: {So the earthquake seized them, and by morning they lay lifeless in their dwelling}. He mentioned in Surat al-A''raf that an earthquake seized them, that is, their land shook beneath them and was shaken with a violent shaking, which tore their souls from their bodies and made the living beings of their land like its lifeless things. By morning their corpses lay there, without souls, without movement and without senses.'
+      id: 'Allah Ta''ala berfirman: {Maka gempa menimpa mereka, lalu mereka menjadi mayat-mayat yang bergelimpangan di tempat tinggal mereka}. Dia menyebutkan dalam surah al-A''raf bahwa gempa menimpa mereka, yaitu tanah mereka bergetar di bawah mereka dan diguncang dengan guncangan yang dahsyat, yang mencabut nyawa mereka dari jasadnya dan menjadikan makhluk hidup di tanah mereka seperti benda matinya. Pada pagi hari jasad mereka terkapar, tanpa nyawa, tanpa gerak, dan tanpa indra.'
+  - kind: text
+    folded: false
+    page: 189
+    quran_refs: []
+    text_ar: وقد جمع الله عليهم أنواعا من العقوبات وصنوفا من المثلات وأشكالا من البليات وذلك لما اتصفوا به من قبيح الصفات سلط الله عليهم رجفة شديدة أسكنت الحركات وصيحة عظيمة أخمدت الأصوات وظلة أرسل عليهم منها شرر النار من سائر أرجائها والجهات.
+    text:
+      fr: Allah réunit contre eux des sortes de punitions, des genres de châtiments exemplaires et des formes d'épreuves, à cause des laides qualités dont ils se paraient. Allah envoya contre eux un tremblement violent, qui arrêta les mouvements, un cri immense, qui éteignit les voix, et une ombre d'où Il lança sur eux des étincelles de feu, de tous ses côtés et de toutes les directions.
+      en: Allah joined against them kinds of punishments, sorts of exemplary penalties and forms of trials, because of the ugly qualities that they bore. Allah sent against them a violent earthquake, which stilled the movements, an immense cry, which silenced the voices, and a shadow from which He sent upon them sparks of fire, from all its sides and in all directions.
+      id: Allah menghimpun atas mereka berbagai jenis hukuman, macam-macam siksa yang menjadi contoh, dan bentuk-bentuk bencana karena sifat-sifat buruk yang mereka sandang. Allah menimpakan kepada mereka gempa yang dahsyat yang menghentikan gerakan, suara keras yang besar yang memadamkan suara-suara, dan naungan yang darinya Dia mengirimkan kepada mereka percikan api dari segala sisi dan arahnya.
+  - kind: discussion
+    folded: true
+    page: 189
+    quran_refs:
+    - 7:91
+    - 11:94
+    - 11:87
+    - 26:185-188
+    - 26:189
+    text_ar: ولكنه تعالى أخبر عنهم في كل سورة بما يناسب سياقها ويوافق طباقها في سباق قصة الأعراف ارجفوا نبي الله وأصحابه وتوعدوهم بالإخراج من قريتهم أو ليعودن في ملتهم راجعين فقال تعالى ﴿فَأَخَذَتْهُمُ الرَّجْفَةُ فَأَصْبَحُوا فِي دارِهِمْ جاثِمِينَ﴾ فقابل الارجفاف بالرجفة والاخافة بالخيفة وهذا مناسب لهذا السياق ومتعلق بما تقدمه من السباق * وأما في سورة هود فذكر أنهم أخذتهم ﴿الصَّيْحَةُ فَأَصْبَحُوا فِي دِيارِهِمْ جاثِمِينَ﴾ وذلك لأنهم قالوا لنبي الله على سبيل التهكم والاستهزاء والتنقص ﴿أَصَلاتُكَ تَأْمُرُكَ أَنْ نَتْرُكَ ما يَعْبُدُ آباؤُنا أَوْ أَنْ نَفْعَلَ فِي أَمْوالِنا ما نَشؤُا إِنَّكَ لَأَنْتَ الْحَلِيمُ الرَّشِيدُ﴾ فناسب أن يذكر الصيحة التي هي كالزجر عن تعاطى هذا الكلام القبيح الّذي واجهوا به هذا الرسول الكريم الأمين الفصيح فجاءتهم صيحة أسكتتهم مع رجفة أسكنتهم. وأما في سورة الشعراء فذكر أنه أخذهم عذاب يوم الظلة. وكان ذلك إجابة لما طلبوا. وتقريبا الى ما اليه رغبوا. فإنهم قالوا ﴿إِنَّما أَنْتَ مِنَ الْمُسَحَّرِينَ * وَما أَنْتَ إِلاّ بَشَرٌ مِثْلُنا وَإِنْ نَظُنُّكَ لَمِنَ الْكاذِبِينَ * فَأَسْقِطْ عَلَيْنا كِسَفاً مِنَ السَّماءِ إِنْ كُنْتَ مِنَ الصّادِقِينَ * قالَ رَبِّي أَعْلَمُ بِما تَعْمَلُونَ﴾ قال الله تعالى وهو السميع العليم ﴿فَكَذَّبُوهُ فَأَخَذَهُمْ عَذابُ يَوْمِ الظُّلَّةِ إِنَّهُ كانَ عَذابَ يَوْمٍ عَظِيمٍ﴾
+    text:
+      fr: 'Mais le Très-Haut informe d''eux, dans chaque sourate, de ce qui convient à son contexte et s''accorde avec lui. Dans le contexte du récit d''al-Aʿrāf, ils firent trembler le prophète d''Allah et ses compagnons et les menacèrent de les expulser de leur cité s''ils ne revenaient pas à leur religion. Le Très-Haut dit alors : {Le tremblement les saisit, et au matin ils gisaient dans leur demeure, inertes}. Il répondit donc à leur menace qui fait trembler par le tremblement, et à la peur qu''ils inspiraient par la peur. Cela convient à ce contexte et se rattache à ce qui précède.
+
+
+        Quant à la sourate Hūd, Il a mentionné que {le cri} les saisit, {et au matin ils gisaient dans leurs demeures, inertes}. C''est qu''ils dirent au prophète d''Allah, par raillerie, moquerie et rabaissement : {Est-ce ta prière qui t''ordonne que nous délaissions ce qu''adoraient nos pères, ou de ne plus faire de nos biens ce que nous voulons ? Tu es bien l''indulgent, le droit !} Il convenait donc de mentionner le cri, qui est comme une réprimande contre ces paroles laides, avec lesquelles ils affrontèrent ce noble messager, digne de confiance et éloquent. Il leur vint un cri qui les fit taire, avec un tremblement qui les immobilisa.
+
+
+        Quant à la sourate ash-Shuʿarāʾ, Il a mentionné que le châtiment du jour de l''ombre les saisit. Ce fut une réponse à ce qu''ils avaient demandé, et un rapprochement de ce qu''ils avaient désiré. Car ils dirent : {Ils dirent : Tu n''es que du nombre des ensorcelés. Tu n''es qu''un être humain comme nous, et nous pensons que tu es du nombre des menteurs. Fais donc tomber sur nous des pans du ciel, si tu es du nombre des véridiques. Il dit : Mon Seigneur sait mieux ce que vous faites}. Allah le Très-Haut a dit, et Il est Celui qui entend tout et sait tout : {Ils le traitèrent de menteur, et le châtiment du jour de l''ombre les saisit. Ce fut le châtiment d''un jour immense}.'
+      en: 'But the Exalted tells of them, in each sura, what suits its context and agrees with it. In the context of the account in al-A''raf, they made the prophet of Allah and his companions tremble and threatened to drive them out of their town unless they returned to their religion. So the Exalted said: {So the earthquake seized them, and by morning they lay lifeless in their dwelling}. He answered their threat that makes one tremble with the earthquake, and the fear they caused with fear. This suits this context and is linked to what came before it.
+
+
+        As for Surat Hud, He mentioned that {the cry} seized them, {and by morning they lay lifeless in their dwellings}. This is because they said to the prophet of Allah, in derision, mockery and belittling: {Does your prayer command you that we should leave what our fathers worshipped, or that we should not do with our wealth what we want? You are indeed the forbearing, the upright one!} So it was fitting to mention the cry, which is like a rebuke for these ugly words with which they confronted this noble messenger, trustworthy and eloquent. There came to them a cry that silenced them, with an earthquake that stilled them.
+
+
+        As for Surat ash-Shu''ara'', He mentioned that the punishment of the day of the shadow seized them. This was an answer to what they had asked for, and a bringing near of what they had desired. For they said: {They said: You are only one of the bewitched. You are only a human being like us, and we think that you are one of the liars. So make pieces of the sky fall on us, if you are among the truthful. He said: My Lord knows best what you do}. Allah the Exalted said, and He is the All-Hearing, the All-Knowing: {They called him a liar, so the punishment of the day of the shadow seized them. It was the punishment of an immense day}.'
+      id: 'Akan tetapi Allah Ta''ala mengabarkan tentang mereka dalam setiap surah dengan apa yang sesuai dengan konteksnya dan selaras dengannya. Dalam konteks kisah al-A''raf, mereka menggetarkan nabi Allah dan para sahabatnya dan mengancam akan mengusir mereka dari negeri mereka atau mereka kembali kepada agama mereka. Maka Allah Ta''ala berfirman: {Maka gempa menimpa mereka, lalu mereka menjadi mayat-mayat yang bergelimpangan di tempat tinggal mereka}. Dia membalas ancaman yang menggetarkan dengan gempa, dan rasa takut yang mereka timbulkan dengan ketakutan. Ini sesuai dengan konteks ini dan berkaitan dengan apa yang mendahuluinya.
+
+
+        Adapun dalam surah Hud, Dia menyebutkan bahwa mereka ditimpa {suara keras}, {lalu mereka menjadi mayat-mayat yang bergelimpangan di tempat tinggal mereka}. Hal itu karena mereka berkata kepada nabi Allah dengan mengolok-olok, mengejek, dan merendahkan: {Apakah salatmu menyuruhmu agar kami meninggalkan apa yang disembah bapak-bapak kami atau agar kami tidak berbuat apa yang kami kehendaki terhadap harta kami? Sungguh engkaulah orang yang penyantun lagi lurus!} Maka sesuailah penyebutan suara keras, yang seperti hardikan atas ucapan buruk yang mereka lontarkan kepada rasul yang mulia, tepercaya, dan fasih ini. Datanglah kepada mereka suara keras yang membungkam mereka bersama gempa yang mendiamkan mereka.
+
+
+        Adapun dalam surah asy-Syu''ara'', Dia menyebutkan bahwa azab hari naungan menimpa mereka. Itu adalah jawaban atas apa yang mereka minta dan mendekatkan apa yang mereka inginkan. Karena mereka berkata: {Mereka berkata: Engkau hanyalah termasuk orang-orang yang terkena sihir. Engkau hanyalah manusia seperti kami, dan sesungguhnya kami mengira engkau termasuk para pendusta. Maka jatuhkanlah kepada kami kepingan-kepingan dari langit, jika engkau termasuk orang-orang yang benar. Ia berkata: Tuhanku lebih mengetahui apa yang kalian kerjakan}. Allah Ta''ala berfirman, dan Dialah Yang Maha Mendengar lagi Maha Mengetahui: {Mereka mendustakannya, maka azab hari naungan menimpa mereka. Sesungguhnya itu azab hari yang besar}.'
+  - kind: discussion
+    folded: true
+    page: 189
+    quran_refs:
+    - 26:176-177
+    - 26:176
+    text_ar: ومن زعم من المفسرين كقتادة وغيره أن أصحاب الأيكة أمة أخرى غير أهل مدين فقوله ضعيف وإنما عمدتهم شيئان أحدهما أنه قال ﴿كَذَّبَ أَصْحابُ الْأَيْكَةِ الْمُرْسَلِينَ * إِذْ قالَ لَهُمْ شُعَيْبٌ﴾ ولم يقل أخوهم كما قال والى مدين أخاهم شعيبا. والثاني أنه ذكر عذابهم بيوم الظلة وذكر في أولئك الرجفة أو الصيحة والجواب عن الأول أنه لم يذكر الإخوة بعد قوله ﴿كَذَّبَ أَصْحابُ الْأَيْكَةِ الْمُرْسَلِينَ﴾ لانه وصفهم بعبادة الأيكة فلا يناسب ذكر الإخوة هاهنا ولما نسبهم الى القبيلة شاع ذكر شعيب بأنه أخوهم * وهذا الفرق من النفائس اللطيفة العزيزة الشريفة * وأما احتجاجهم بيوم الظلة فان كان دليلا بمجرده على أن هؤلاء أمة أخرى فليكن تعداد الانتقام بالرجفة والصيحة دليلا على انهما أمتان أخريان وهذا لا يقوله أحد يفهم شيئا من هذا الشأن *
+    text:
+      fr: 'Quant à celui des commentateurs qui prétend, comme Qatāda et d''autres, que les gens d''al-Ayka sont un autre peuple que les gens de Madyan, son avis est faible. Ils ne s''appuient que sur deux choses. La première est qu''Il a dit : {Les gens d''al-Ayka traitèrent les messagers de menteurs, quand Shuʿayb leur dit}, et n''a pas dit « leur frère », comme Il a dit : « Et à Madyan, leur frère Shuʿayb ». La seconde est qu''Il a mentionné leur châtiment par le jour de l''ombre, et a mentionné, pour les autres, le tremblement ou le cri.
+
+
+        La réponse à la première est qu''Il n''a pas mentionné la fraternité après Sa parole {Les gens d''al-Ayka traitèrent les messagers de menteurs} parce qu''Il les a décrits par l''adoration d''al-Ayka : il ne convenait donc pas de mentionner ici la fraternité. Quand Il les a rattachés à la tribu, il était bien venu de mentionner Shuʿayb comme leur frère. Cette distinction est de celles qui sont précieuses, fines, rares et nobles.
+
+
+        Quant à leur argument du jour de l''ombre, si cela seul était une preuve que ceux-ci sont un autre peuple, que l''énumération de la vengeance par le tremblement et par le cri soit donc une preuve que ce sont encore deux autres peuples ! Cela, nul de ceux qui comprennent quelque chose à ce sujet ne le dit.'
+      en: 'As for those commentators who claim, like Qatada and others, that the people of al-Ayka are another people than the people of Madyan, their view is weak. They rely only on two things. The first is that He said: {The people of al-Ayka called the messengers liars, when Shu''ayb said to them}, and did not say "their brother", as He said: "And to Madyan, their brother Shu''ayb". The second is that He mentioned their punishment by the day of the shadow, and mentioned, for the others, the earthquake or the cry.
+
+
+        The answer to the first is that He did not mention brotherhood after His words {The people of al-Ayka called the messengers liars} because He described them by the worship of al-Ayka, so it was not fitting to mention brotherhood here. When He traced them to the tribe, it was apt to mention Shu''ayb as their brother. This distinction is among those that are precious, subtle, rare and noble.
+
+
+        As for their argument of the day of the shadow, if this alone were a proof that these are another people, then let the listing of the vengeance by the earthquake and by the cry be a proof that they are two more peoples! No one who understands anything of this subject says that.'
+      id: 'Adapun orang yang mengklaim dari kalangan ahli tafsir seperti Qatadah dan lainnya bahwa penduduk al-Aikah adalah umat lain selain penduduk Madyan, pendapatnya lemah. Sandaran mereka hanya dua hal. Pertama, Dia berfirman: {Penduduk al-Aikah mendustakan para rasul, ketika Syu''aib berkata kepada mereka}, dan tidak berfirman "saudara mereka", sebagaimana Dia berfirman: "Dan kepada Madyan, saudara mereka, Syu''aib". Kedua, Dia menyebutkan azab mereka dengan hari naungan, dan menyebutkan pada yang lain gempa atau suara keras.
+
+
+        Jawaban atas yang pertama adalah bahwa Dia tidak menyebutkan persaudaraan setelah firman-Nya {Penduduk al-Aikah mendustakan para rasul} karena Dia menyifati mereka dengan penyembahan al-Aikah, maka tidak sesuai penyebutan persaudaraan di sini. Ketika Dia menisbatkan mereka kepada kabilah, pantaslah penyebutan Syu''aib sebagai saudara mereka. Perbedaan ini termasuk hal yang berharga, halus, langka, dan mulia.
+
+
+        Adapun hujah mereka dengan hari naungan, jika itu saja menjadi dalil bahwa mereka umat lain, maka hendaklah penyebutan pembalasan dengan gempa dan suara keras menjadi dalil bahwa mereka dua umat yang lain lagi! Ini tidak dikatakan oleh seorang pun yang memahami sesuatu dari perkara ini.'
+  - kind: hadith
+    folded: true
+    page: 190
+    quran_refs: []
+    text_ar: فأما الحديث الّذي أورده الحافظ ابن عساكر في ترجمة النبي شعيب عليه السلام من طريق محمد بن عثمان بن أبى شيبة عن أبيه عن معاوية بن هشام عن هشام بن سعد عن شفيق بن أبى هلال عن ربيعة بن سيف عن عبد الله ابن عمرو مرفوعا (إن مدين وأصحاب الأيكة أمتان بعث الله اليهما شعيبا النبي عليه السلام فإنه حديث غريب وفي رجاله من تكلم فيه * والأشبه أنه من كلام عبد الله بن عمرو مما أصابه يوم اليرموك من تلك الزاملتين من أخبار بنى إسرائيل والله أعلم * ثم قد ذكر الله عن أهل الايكة من المذمة ما ذكره عن أهل مدين من التطفيف في المكيال والميزان فدل على أنهم أمة واحدة اهلكوا بأنواع من العذاب * وذكر في كل موضع ما يناسب من الخطاب.
+    text:
+      fr: 'Quant au hadith cité par le ḥāfiẓ Ibn ʿAsākir, à la notice du prophète Shuʿayb, sur lui la paix, par la voie de Muḥammad ibn ʿUthmān ibn Abī Shayba, d''après son père, d''après Muʿāwiya ibn Hishām, d''après Hishām ibn Saʿd, d''après Shafīq ibn Abī Hilāl [lire : Saʿīd ibn Abī Hilāl], d''après Rabīʿa ibn Sayf, d''après ʿAbd Allāh ibn ʿAmr, remontant au Prophète : « Madyan et les gens d''al-Ayka sont deux peuples auxquels Allah envoya le prophète Shuʿayb, sur lui la paix », c''est un hadith étrange, et parmi ses transmetteurs il y a qui l''on a critiqué. Le plus vraisemblable est que c''est une parole de ʿAbd Allāh ibn ʿAmr, tirée de ce qu''il obtint le jour du Yarmūk, de ces deux charges de chameau de récits des fils d''Isrāʾīl. Allah sait mieux.
+
+
+        De plus, Allah a mentionné, comme blâme des gens d''al-Ayka, ce qu''Il a mentionné des gens de Madyan : la fraude dans la mesure et la balance. Cela prouve qu''ils sont un seul peuple, détruit par diverses sortes de châtiment, et qu''Il a mentionné à chaque endroit ce qui convient au discours.'
+      en: 'As for the hadith cited by the hafiz Ibn ''Asakir, in the entry on the prophet Shu''ayb, upon him be peace, by the route of Muhammad ibn ''Uthman ibn Abi Shayba, from his father, from Mu''awiya ibn Hisham, from Hisham ibn Sa''d, from Shafiq ibn Abi Hilal [read: Sa''id ibn Abi Hilal], from Rabi''a ibn Sayf, from ''Abd Allah ibn ''Amr, traced back to the Prophet: "Madyan and the people of al-Ayka are two peoples to whom Allah sent the prophet Shu''ayb, upon him be peace", it is a strange hadith, and among its transmitters is one who has been criticised. What is more likely is that it is a saying of ''Abd Allah ibn ''Amr, from what he obtained on the day of Yarmuk, from those two camel-loads of reports of the Children of Isra''il. Allah knows best.
+
+
+        Moreover, Allah mentioned, in blame of the people of al-Ayka, what He mentioned of the people of Madyan: cheating in the measure and the balance. This shows that they are one people, destroyed by various kinds of punishment, and that He mentioned in each place what suits the address.'
+      id: 'Adapun hadis yang dibawakan al-hafizh Ibnu ''Asakir pada biografi Nabi Syu''aib ''alaihissalam melalui jalur Muhammad bin ''Utsman bin Abi Syaibah, dari ayahnya, dari Mu''awiyah bin Hisyam, dari Hisyam bin Sa''d, dari Syafiq bin Abi Hilal [baca: Sa''id bin Abi Hilal], dari Rabi''ah bin Saif, dari ''Abdullah bin ''Amr secara marfu'': "Sesungguhnya Madyan dan penduduk al-Aikah adalah dua umat yang Allah utus kepada keduanya Nabi Syu''aib ''alaihissalam", itu hadis gharib, dan di antara perawinya ada yang dikritik. Yang lebih mendekati adalah bahwa itu ucapan ''Abdullah bin ''Amr, dari apa yang ia peroleh pada hari Yarmuk dari dua muatan unta berita Bani Israil itu. Allah lebih mengetahui.
+
+
+        Kemudian Allah telah menyebutkan celaan bagi penduduk al-Aikah sebagaimana yang Dia sebutkan bagi penduduk Madyan, yaitu kecurangan dalam takaran dan timbangan. Ini menunjukkan bahwa mereka satu umat yang dibinasakan dengan berbagai macam azab, dan Dia menyebutkan di setiap tempat apa yang sesuai dengan pembicaraan.'
+  quiz:
+  - block: 0
+    question:
+      ar: ما العذاب المذكور في سورة الأعراف؟
+      fr: Quel châtiment la sourate al-Aʿrāf mentionne-t-elle ?
+      en: Which punishment does Surat al-A'raf mention?
+      id: Azab apakah yang disebutkan dalam surah al-A'raf?
+    options:
+      ar:
+      - الرجفة
+      - الطوفان
+      - الجراد
+      - القحط
+      fr:
+      - Le tremblement
+      - Le déluge
+      - Les sauterelles
+      - La sécheresse
+      en:
+      - The earthquake
+      - The flood
+      - The locusts
+      - The drought
+      id:
+      - Gempa
+      - Banjir besar
+      - Belalang
+      - Kekeringan
+  - block: 1
+    question:
+      ar: ماذا فعلت الصيحة العظيمة؟
+      fr: Que fit le cri immense ?
+      en: What did the immense cry do?
+      id: Apa akibat suara keras yang besar itu?
+    options:
+      ar:
+      - أخمدت الأصوات
+      - أيقظت النائمين
+      - جمعت القبائل
+      - شقت الجبل
+      fr:
+      - Il éteignit les voix
+      - Il réveilla les dormeurs
+      - Il réunit les tribus
+      - Il fendit la montagne
+      en:
+      - It silenced the voices
+      - It woke the sleepers
+      - It gathered the tribes
+      - It split the mountain
+      id:
+      - Memadamkan suara-suara
+      - Membangunkan orang tidur
+      - Mengumpulkan kabilah-kabilah
+      - Membelah gunung
+  - block: 1
+    question:
+      ar: ماذا أرسل عليهم من الظلة؟
+      fr: Que fut lancé sur eux depuis l'ombre ?
+      en: What was sent upon them from the shadow?
+      id: Apa yang dikirimkan kepada mereka dari naungan itu?
+    options:
+      ar:
+      - شرر النار
+      - الثلج
+      - المطر
+      - الرمل
+      fr:
+      - Des étincelles de feu
+      - De la neige
+      - De la pluie
+      - Du sable
+      en:
+      - Sparks of fire
+      - Snow
+      - Rain
+      - Sand
+      id:
+      - Percikan api
+      - Salju
+      - Hujan
+      - Pasir
+- id: shuayb.08
+  title:
+    ar: يوم الظلة
+    fr: Le jour de l'ombre
+    en: The day of the shadow
+    id: Hari naungan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 190
+    quran_refs:
+    - 26:189
+    - 7:91-92
+    text_ar: وقوله ﴿فَأَخَذَهُمْ عَذابُ يَوْمِ الظُّلَّةِ إِنَّهُ كانَ عَذابَ يَوْمٍ عَظِيمٍ﴾ ذكروا أنهم أصابهم حر شديد وأسكن الله هبوب الهوا عنهم سبعة أيام فكان لا ينفعهم مع ذلك ماء ولا ظل ولا دخولهم في الأسراب فهربوا من محلتهم الى البرية فأظلتهم سحابة فاجتمعوا تحتها ليستظلوا بظلها فلما تكاملوا فيه أرسلها الله ترميهم بشرر وشهب ورجفت بهم الأرض وجاءتهم صيحة من السماء فازهقت الأرواح وخربت الأشباح ﴿فَأَصْبَحُوا فِي دارِهِمْ جاثِمِينَ * الَّذِينَ كَذَّبُوا شُعَيْباً كَأَنْ لَمْ يَغْنَوْا فِيهَا الَّذِينَ كَذَّبُوا شُعَيْباً كانُوا هُمُ الْخاسِرِينَ﴾.
+    text:
+      fr: 'Et Sa parole {Et le châtiment du jour de l''ombre les saisit. Ce fut le châtiment d''un jour immense} : ils ont mentionné qu''une chaleur violente les atteignit et qu''Allah arrêta pour eux le souffle de l''air pendant sept jours. Avec cela, ni l''eau, ni l''ombre, ni le fait d''entrer dans les souterrains ne leur servaient à rien. Ils fuirent leur lieu vers la campagne, et un nuage leur fit de l''ombre. Ils se réunirent dessous pour s''abriter à son ombre. Quand ils y furent tous, Allah l''envoya leur lancer des étincelles et des flammes, la terre trembla sous eux et un cri leur vint du ciel, qui arracha les âmes et détruisit les corps.
+
+
+        {Et au matin ils gisaient dans leur demeure, inertes. Ceux qui avaient traité Shuʿayb de menteur furent comme s''ils n''y avaient jamais vécu. Ceux qui avaient traité Shuʿayb de menteur, ce furent eux les perdants}.'
+      en: 'And His words {So the punishment of the day of the shadow seized them. It was the punishment of an immense day}: they mentioned that violent heat struck them and that Allah stilled the blowing of the air for them for seven days. With this, neither water, nor shade, nor going into underground passages was of any use to them. They fled from their place to the open country, and a cloud gave them shade. They gathered beneath it to shelter in its shade. When they were all in it, Allah sent it to throw sparks and flames at them, the earth shook beneath them and a cry came to them from the sky, which tore out the souls and ruined the bodies.
+
+
+        {And by morning they lay lifeless in their dwelling. Those who had called Shu''ayb a liar were as if they had never lived there. Those who had called Shu''ayb a liar, it was they who were the losers}.'
+      id: 'Dan firman-Nya {Maka azab hari naungan menimpa mereka. Sesungguhnya itu azab hari yang besar}: mereka menyebutkan bahwa mereka ditimpa panas yang sangat dan Allah menghentikan hembusan udara bagi mereka selama tujuh hari. Dengan itu, air, naungan, maupun masuk ke terowongan tidak bermanfaat bagi mereka. Mereka lari dari tempat mereka ke padang terbuka, lalu awan menaungi mereka. Mereka berkumpul di bawahnya untuk bernaung. Ketika mereka semua telah berada di dalamnya, Allah mengirimnya melempari mereka dengan percikan dan nyala api, bumi berguncang di bawah mereka, dan datang kepada mereka suara keras dari langit yang mencabut nyawa dan menghancurkan jasad.
+
+
+        {Lalu mereka menjadi mayat-mayat yang bergelimpangan di tempat tinggal mereka. Orang-orang yang mendustakan Syu''aib seakan-akan belum pernah tinggal di sana. Orang-orang yang mendustakan Syu''aib, merekalah orang-orang yang rugi}.'
+  - kind: text
+    folded: false
+    page: 190
+    quran_refs:
+    - 11:94
+    - 11:95
+    - 7:90-92
+    - 7:90
+    text_ar: ونجى الله شعيبا ومن معه من المؤمنين) كما قال تعالى وهو أصدق القائلين ﴿وَلَمّا جاءَ أَمْرُنا نَجَّيْنا شُعَيْباً وَالَّذِينَ آمَنُوا مَعَهُ بِرَحْمَةٍ مِنّا وَأَخَذَتِ الَّذِينَ ظَلَمُوا الصَّيْحَةُ فَأَصْبَحُوا فِي دِيارِهِمْ جاثِمِينَ﴾. ﴿* كَأَنْ لَمْ يَغْنَوْا فِيها أَلا بُعْداً لِمَدْيَنَ كَما بَعِدَتْ ثَمُودُ﴾. وقال تعالى ﴿وَقالَ الْمَلَأُ الَّذِينَ كَفَرُوا مِنْ قَوْمِهِ لَئِنِ اِتَّبَعْتُمْ شُعَيْباً إِنَّكُمْ إِذاً لَخاسِرُونَ * فَأَخَذَتْهُمُ الرَّجْفَةُ فَأَصْبَحُوا فِي دارِهِمْ جاثِمِينَ * الَّذِينَ كَذَّبُوا شُعَيْباً كَأَنْ لَمْ يَغْنَوْا فِيهَا الَّذِينَ كَذَّبُوا شُعَيْباً كانُوا هُمُ الْخاسِرِينَ﴾ وهذا في مقابلة قولهم ﴿لَئِنِ اِتَّبَعْتُمْ شُعَيْباً إِنَّكُمْ إِذاً لَخاسِرُونَ﴾
+    text:
+      fr: 'Et Allah sauva Shuʿayb et les croyants qui étaient avec lui, comme le Très-Haut a dit, et Il est le plus véridique de ceux qui parlent : {Quand vint Notre ordre, Nous sauvâmes Shuʿayb et ceux qui avaient cru avec lui, par une miséricorde de Notre part. Le cri saisit ceux qui avaient été injustes, et au matin ils gisaient dans leurs demeures, inertes, comme s''ils n''y avaient jamais vécu. Oui, arrière Madyan, comme ont été écartés les Thamūd !}. Et le Très-Haut a dit : {Les notables de son peuple qui avaient mécru dirent : Si vous suivez Shuʿayb, vous serez alors des perdants. Le tremblement les saisit, et au matin ils gisaient dans leur demeure, inertes. Ceux qui avaient traité Shuʿayb de menteur furent comme s''ils n''y avaient jamais vécu. Ceux qui avaient traité Shuʿayb de menteur, ce furent eux les perdants}. C''est la réponse à leur parole : {Si vous suivez Shuʿayb, vous serez alors des perdants}.'
+      en: 'And Allah saved Shu''ayb and the believers who were with him, as the Exalted said, and He is the most truthful of those who speak: {When Our command came, We saved Shu''ayb and those who believed with him, by a mercy from Us. The cry seized those who had done wrong, and by morning they lay lifeless in their dwellings, as if they had never lived there. Indeed, away with Madyan, as Thamud were put away!}. And the Exalted said: {The notables of his people who had disbelieved said: If you follow Shu''ayb, you will then be losers. So the earthquake seized them, and by morning they lay lifeless in their dwelling. Those who had called Shu''ayb a liar were as if they had never lived there. Those who had called Shu''ayb a liar, it was they who were the losers}. This is the answer to their words: {If you follow Shu''ayb, you will then be losers}.'
+      id: 'Dan Allah menyelamatkan Syu''aib dan orang-orang mukmin yang bersamanya, sebagaimana Allah Ta''ala berfirman, dan Dia yang paling benar di antara yang berkata: {Maka ketika perintah Kami datang, Kami selamatkan Syu''aib dan orang-orang yang beriman bersamanya dengan rahmat dari Kami. Dan suara keras menimpa orang-orang yang zalim, lalu mereka menjadi mayat-mayat yang bergelimpangan di tempat tinggal mereka, seakan-akan mereka belum pernah tinggal di sana. Ingatlah, binasalah Madyan sebagaimana Tsamud telah binasa!}. Dan Allah Ta''ala berfirman: {Pemuka-pemuka yang kafir dari kaumnya berkata: Sungguh jika kalian mengikuti Syu''aib, kalau begitu kalian menjadi orang-orang yang rugi. Maka gempa menimpa mereka, lalu mereka menjadi mayat-mayat yang bergelimpangan di tempat tinggal mereka. Orang-orang yang mendustakan Syu''aib seakan-akan belum pernah tinggal di sana. Orang-orang yang mendustakan Syu''aib, merekalah orang-orang yang rugi}. Ini sebagai balasan atas ucapan mereka: {Sungguh jika kalian mengikuti Syu''aib, kalau begitu kalian menjadi orang-orang yang rugi}.'
+  - kind: text
+    folded: false
+    page: 190
+    quran_refs:
+    - 7:93
+    - 7:93
+    text_ar: ثم ذكر تعالى عن نبيهم أنه نعاهم الى أنفسهم موبخا ومؤنبا ومقرعا فقال تعالى ﴿يا قَوْمِ لَقَدْ أَبْلَغْتُكُمْ رِسالاتِ رَبِّي وَنَصَحْتُ لَكُمْ فَكَيْفَ آسى عَلى قَوْمٍ كافِرِينَ﴾ أي أعرض عنهم موليا عن محلتهم بعد هلكتهم قائلا ﴿يا قَوْمِ لَقَدْ أَبْلَغْتُكُمْ رِسالاتِ رَبِّي وَنَصَحْتُ لَكُمْ﴾ أي قد أديت ما كان واجبا عليّ من البلاغ التام والنصح الكامل وحرصت على هدايتكم بكل ما أقدر عليه وأتوصل اليه فلم ينفعكم ذلك لأن الله لا يهدى من يضل وما لهم من ناصرين فلست أتأسف بعد هذا عليكم لأنكم لم تكونوا تقبلون النصيحة ولا تخافون يوم الفضيحة ولهذا قال فكيف آسى أي أحزن على قوم كافرين أي لا تقبلون الحق ولا ترجعون اليه ولا تلتفون اليه فحل بهم من بأس الله الّذي لا يرد ما لا يدافع ولا يمانع ولا محيد لأحد أريد به عنه ولا مناص منه *
+    text:
+      fr: 'Puis le Très-Haut a mentionné de leur prophète qu''il leur annonça leur propre perte, en les blâmant, en leur faisant des reproches et en les réprimandant. Le Très-Haut a dit : {Ô mon peuple, je vous ai transmis les messages de mon Seigneur et je vous ai conseillés sincèrement. Comment donc m''attristerais-je sur un peuple mécréant ?}, c''est-à-dire qu''il se détourna d''eux en quittant leur lieu après leur perte et dit : {Ô mon peuple, je vous ai transmis les messages de mon Seigneur et je vous ai conseillés sincèrement}, c''est-à-dire : je me suis acquitté de ce qui m''incombait, la transmission complète et le conseil parfait, et je me suis efforcé de vous guider par tout ce que je pouvais et tout ce à quoi je parvenais.
+
+
+        Cela ne vous a pas servi, car Allah ne guide pas celui qui s''égare, et ils n''ont pas de secoureurs. Je ne m''afflige donc plus sur vous après cela, car vous n''acceptiez pas le conseil et ne craigniez pas le jour de la honte. C''est pourquoi il dit : comment donc m''attristerais-je, c''est-à-dire aurais-je du chagrin, sur un peuple mécréant, c''est-à-dire qui n''accepte pas la vérité, n''y revient pas et ne s''y tourne pas ? S''abattit donc sur eux, de la rigueur d''Allah qui n''est pas repoussée, ce qui ne se repousse ni ne s''empêche ; nul de ceux qui en sont visés ne peut s''en écarter ni y échapper.'
+      en: 'Then the Exalted mentioned of their prophet that he announced to them their own ruin, blaming, reproaching and rebuking them. The Exalted said: {O my people, I conveyed to you the messages of my Lord and gave you sincere advice. How, then, should I grieve for a disbelieving people?}, that is, he turned away from them, leaving their place after their ruin, and said: {O my people, I conveyed to you the messages of my Lord and gave you sincere advice}, that is: I have fulfilled what was incumbent on me, complete conveying and perfect advice, and I strove to guide you by everything I was able to do and everything I could reach.
+
+
+        This was of no use to you, for Allah does not guide the one who strays, and they have no helpers. So I am not sorry for you after this, for you did not accept advice and did not fear the day of disgrace. That is why he said: how, then, should I grieve, that is, be sad, for a disbelieving people, that is, who do not accept the truth, do not return to it and do not turn to it? So there came down on them, of the might of Allah that is not turned back, what cannot be repelled or prevented; no one at whom it is aimed can turn aside from it or escape it.'
+      id: 'Kemudian Allah Ta''ala menyebutkan tentang nabi mereka bahwa ia mengabarkan kebinasaan mereka kepada diri mereka sendiri dengan mencela, menegur, dan menghardik. Allah Ta''ala berfirman: {Wahai kaumku, sungguh aku telah menyampaikan kepada kalian risalah-risalah Tuhanku dan telah menasihati kalian. Maka bagaimana aku akan bersedih atas kaum yang kafir?}, yaitu ia berpaling dari mereka meninggalkan tempat mereka setelah kebinasaan mereka sambil berkata: {Wahai kaumku, sungguh aku telah menyampaikan kepada kalian risalah-risalah Tuhanku dan telah menasihati kalian}, yaitu: aku telah menunaikan apa yang wajib atasku berupa penyampaian yang lengkap dan nasihat yang sempurna, dan aku telah berusaha keras agar kalian mendapat petunjuk dengan segala yang aku mampu dan dapat aku capai.
+
+
+        Itu tidak bermanfaat bagi kalian, karena Allah tidak memberi petunjuk kepada orang yang sesat, dan mereka tidak mempunyai penolong. Maka aku tidak menyesali kalian setelah ini, karena kalian tidak menerima nasihat dan tidak takut akan hari yang memalukan. Karena itu ia berkata: bagaimana aku akan bersedih, yaitu berduka, atas kaum yang kafir, yaitu yang tidak menerima kebenaran, tidak kembali kepadanya, dan tidak berpaling kepadanya? Maka turunlah kepada mereka dari siksa Allah yang tidak dapat ditolak apa yang tidak dapat dihalau dan tidak dapat dicegah; tidak seorang pun yang dituju olehnya dapat berpaling darinya dan tidak pula dapat lolos.'
+  - kind: variant
+    folded: true
+    page: 191
+    quran_refs: []
+    text_ar: وقد ذكر الحافظ بن عساكر في تاريخه عن ابن عباس أن شعيبا عليه السلام كان بعد يوسف عليه السلام. وعن وهب بن منبه أن شعيبا عليه السلام مات بمكة ومن معه من المؤمنين وقبورهم غربي الكعبة بين دار الندوة ودار بنى سهم
+    text:
+      fr: Le ḥāfiẓ Ibn ʿAsākir a mentionné dans son Histoire, d'après Ibn ʿAbbās, que Shuʿayb, sur lui la paix, vint après Yūsuf, sur lui la paix. Et, d'après Wahb ibn Munabbih, que Shuʿayb, sur lui la paix, mourut à La Mecque avec les croyants qui étaient avec lui, et que leurs tombes sont à l'ouest de la Kaʿba, entre Dār an-Nadwa et la demeure des Banū Sahm.
+      en: The hafiz Ibn 'Asakir mentioned in his History, from Ibn 'Abbas, that Shu'ayb, upon him be peace, came after Yusuf, upon him be peace. And, from Wahb ibn Munabbih, that Shu'ayb, upon him be peace, died in Mecca with the believers who were with him, and that their graves are to the west of the Ka'ba, between Dar an-Nadwa and the house of the Banu Sahm.
+      id: Al-hafizh Ibnu 'Asakir menyebutkan dalam Tarikh-nya dari Ibnu 'Abbas bahwa Syu'aib 'alaihissalam datang sesudah Yusuf 'alaihissalam. Dan dari Wahb bin Munabbih bahwa Syu'aib 'alaihissalam meninggal di Makkah bersama orang-orang mukmin yang menyertainya, dan makam mereka di sebelah barat Ka'bah, antara Darun Nadwah dan rumah Bani Sahm.
+  quiz:
+  - block: 0
+    question:
+      ar: كم يوما سكن عنهم الهواء؟
+      fr: Pendant combien de jours l'air cessa-t-il de souffler ?
+      en: For how many days did the air stop blowing?
+      id: Berapa hari udara berhenti berhembus bagi mereka?
+    options:
+      ar:
+      - سبعة
+      - ثلاثة
+      - عشرة
+      - أربعون
+      fr:
+      - Sept
+      - Trois
+      - Dix
+      - Quarante
+      en:
+      - Seven
+      - Three
+      - Ten
+      - Forty
+      id:
+      - Tujuh
+      - Tiga
+      - Sepuluh
+      - Empat puluh
+  - block: 0
+    question:
+      ar: لماذا اجتمعوا تحت السحابة؟
+      fr: Pourquoi se réunirent-ils sous le nuage ?
+      en: Why did they gather beneath the cloud?
+      id: Mengapa mereka berkumpul di bawah awan?
+    options:
+      ar:
+      - ليستظلوا بظلها
+      - ليجمعوا المطر
+      - ليصلوا مع شعيب
+      - ليقسموا أموالهم
+      fr:
+      - Pour s'abriter à son ombre
+      - Pour recueillir la pluie
+      - Pour prier avec Shuʿayb
+      - Pour partager leurs biens
+      en:
+      - To shelter in its shade
+      - To collect the rain
+      - To pray with Shu'ayb
+      - To share out their wealth
+      id:
+      - Untuk bernaung
+      - Untuk menampung hujan
+      - Untuk salat bersama Syu'aib
+      - Untuk membagi harta mereka
+  - block: 2
+    question:
+      ar: ماذا قال شعيب لقومه لما أعرض عنهم؟
+      fr: Que dit Shuʿayb à son peuple en se détournant d'eux ?
+      en: What did Shu'ayb say to his people as he turned away from them?
+      id: Apa kata Syu'aib kepada kaumnya ketika berpaling dari mereka?
+    options:
+      ar:
+      - أنه أبلغهم رسالات ربه ونصح لهم
+      - أنه سيعود بعد سنة
+      - أنه يترك لهم ماله
+      - أنه ندم على دعوتهم
+      fr:
+      - Qu'il leur avait transmis les messages de son Seigneur et les avait conseillés
+      - Qu'il reviendrait dans un an
+      - Qu'il leur laissait ses biens
+      - Qu'il regrettait de les avoir appelés
+      en:
+      - That he had conveyed the messages of his Lord and advised them
+      - That he would return in a year
+      - That he was leaving them his wealth
+      - That he regretted having called them
+      id:
+      - Bahwa ia telah menyampaikan risalah Tuhannya dan menasihati mereka
+      - Bahwa ia akan kembali setahun lagi
+      - Bahwa ia meninggalkan hartanya untuk mereka
+      - Bahwa ia menyesal telah menyeru mereka

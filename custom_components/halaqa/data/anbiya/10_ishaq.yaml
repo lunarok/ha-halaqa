@@ -1,0 +1,814 @@
+format: halaqa-anbiya/1
+prophet:
+  id: ishaq
+  order: 10
+  title:
+    ar: إسحاق عليه السلام
+    fr: Ishaq (Isaac)
+    en: Ishaq (Isaac)
+    id: Ishaq
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 1, p. 193-197, Le Caire 1348 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-27'
+    license: CC-BY-SA-4.0
+episodes:
+- id: ishaq.01
+  title:
+    ar: مولد إسحاق وابناه
+    fr: Isḥāq et ses deux fils
+    en: Ishaq and his two sons
+    id: Ishaq dan kedua putranya
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 193
+    quran_refs:
+    - 37:112-113
+    text_ar: §ذكر إسحاق بن إبراهيم الكريم بن الكريم عليهما الصلاة والتسليم§ قد قدمنا أنه ولد ولأبيه مائة سنة بعد أخيه إسماعيل بأربع عشر سنة. وكان عمر أمه سارة حين بشرت به تسعين سنة قال الله تعالى ﴿وَبَشَّرْناهُ بِإِسْحاقَ نَبِيًّا مِنَ الصّالِحِينَ * وَبارَكْنا عَلَيْهِ وَعَلى إِسْحاقَ وَمِنْ ذُرِّيَّتِهِما مُحْسِنٌ وَظالِمٌ لِنَفْسِهِ مُبِينٌ﴾ * وقد ذكره الله تعالى بالثناء عليه في غير ما آية من كتابه العزيز *
+    text:
+      fr: 'Isḥāq ibn Ibrāhīm, le noble, fils du noble, que la prière et la paix soient sur eux deux
+
+
+        Nous avons déjà dit qu''il naquit quand son père avait cent ans, quatorze ans après son frère Ismāʿīl. Sa mère Sāra avait quatre-vingt-dix ans quand elle reçut l''annonce de sa naissance. Allah le Très-Haut a dit : {Et Nous lui annonçâmes la bonne nouvelle d''Isḥāq, un prophète, du nombre des vertueux. Nous le bénîmes, ainsi qu''Isḥāq. Parmi leur descendance, il y a celui qui fait le bien et celui qui est clairement injuste envers lui-même}. Et Allah le Très-Haut l''a mentionné avec éloge dans plus d''un verset de Son Livre puissant.'
+      en: 'Ishaq ibn Ibrahim, the noble, son of the noble, may blessing and peace be upon them both
+
+
+        We have already said that he was born when his father was a hundred years old, fourteen years after his brother Isma''il. His mother Sara was ninety years old when she was given the good news of him. Allah the Exalted said: {And We gave him the good news of Ishaq, a prophet, one of the righteous. We blessed him and Ishaq. Among their descendants there are those who do good and those who clearly wrong themselves}. And Allah the Exalted mentioned him with praise in more than one verse of His mighty Book.'
+      id: 'Ishaq bin Ibrahim, orang mulia putra orang mulia, ''alaihimash shalatu wat taslim
+
+
+        Telah kami sampaikan bahwa ia lahir ketika ayahnya berumur seratus tahun, empat belas tahun setelah saudaranya, Isma''il. Umur ibunya, Sarah, ketika diberi kabar gembira tentangnya adalah sembilan puluh tahun. Allah Ta''ala berfirman: {Dan Kami beri ia kabar gembira tentang Ishaq, seorang nabi, termasuk orang-orang yang saleh. Kami berkahi ia dan Ishaq. Di antara keturunan keduanya ada yang berbuat baik dan ada yang terang-terangan menzalimi dirinya sendiri}. Dan Allah Ta''ala telah menyebutkannya dengan pujian di lebih dari satu ayat dalam Kitab-Nya yang mulia.'
+  - kind: hadith
+    folded: true
+    page: 193
+    quran_refs: []
+    text_ar: وقدمنا في حديث أبى هريرة عن رسول الله ﷺ أن الكريم بن الكريم بن الكريم بن الكريم يوسف بن يعقوب بن سحق بن إبراهيم.
+    text:
+      fr: Nous avons déjà cité, dans le hadith d'Abū Hurayra, d'après le Messager d'Allah, qu'Allah prie sur lui et le salue, que le noble, fils du noble, fils du noble, fils du noble, est Yūsuf ibn Yaʿqūb ibn Isḥāq [la source écrit « Saḥq »] ibn Ibrāhīm.
+      en: We have already cited, in the hadith of Abu Hurayra, from the Messenger of Allah, may Allah bless him and grant him peace, that the noble, son of the noble, son of the noble, son of the noble, is Yusuf ibn Ya'qub ibn Ishaq [the source has "Sahq"] ibn Ibrahim.
+      id: Telah kami sampaikan dalam hadis Abu Hurairah dari Rasulullah shallallahu 'alaihi wa sallam bahwa orang mulia putra orang mulia putra orang mulia putra orang mulia adalah Yusuf bin Ya'qub bin Ishaq [dalam sumber tertulis "Sahq"] bin Ibrahim.
+  - kind: text
+    folded: false
+    page: 194
+    quran_refs: []
+    text_ar: وذكر أهل الكتاب أن إسحاق لما تزوج رفقا بنت بتواييل في حيات أبيه كان عمره أربعين سنة وأنها كانت عاقرا فدعا الله لها فحملت فولدت غلامين توأمين أولهما سموه عيصو وهو الّذي تسميه العرب العيص وهو والد الروم * والثاني خرج وهو آخذ بعقب أخيه فسموه يعقوب وهو إسرائيل الّذي ينتسب اليه بنو إسرائيل قالوا وكان إسحاق يحب العيصو أكثر من يعقوب لانه بكرة وكانت أمهما رفقا تحب يعقوب أكثر لأنه الأصغر
+    text:
+      fr: 'Les gens du Livre ont mentionné que, quand Isḥāq épousa Rifqā bint Batwāyīl, du vivant de son père, il avait quarante ans. Elle était stérile. Il invoqua Allah pour elle, et elle conçut. Elle mit au monde deux garçons jumeaux. Le premier, ils le nommèrent ʿĪṣū ; c''est lui que les Arabes nomment al-ʿĪṣ, et il est le père des Rūm. Le second sortit en tenant le talon de son frère, et ils le nommèrent Yaʿqūb. C''est Isrāʾīl, auquel se rattachent les fils d''Isrāʾīl.
+
+
+        Ils ont dit : Isḥāq aimait al-ʿĪṣū plus que Yaʿqūb, parce qu''il était son premier-né. Leur mère Rifqā aimait davantage Yaʿqūb, parce qu''il était le plus jeune.'
+      en: 'The people of the Book mentioned that when Ishaq married Rifqa bint Batwayil, in the lifetime of his father, he was forty years old. She was barren. He called on Allah for her, and she conceived. She gave birth to twin boys. The first they named ''Isu; he is the one the Arabs name al-''Is, and he is the father of the Rum. The second came out holding his brother''s heel, so they named him Ya''qub. He is Isra''il, to whom the Children of Isra''il trace themselves.
+
+
+        They said: Ishaq loved al-''Isu more than Ya''qub, because he was his firstborn. Their mother Rifqa loved Ya''qub more, because he was the younger.'
+      id: 'Ahli Kitab menyebutkan bahwa ketika Ishaq menikahi Rifqa binti Batwayil semasa hidup ayahnya, ia berumur empat puluh tahun. Rifqa mandul, lalu Ishaq berdoa kepada Allah untuknya, maka ia mengandung. Ia melahirkan dua anak laki-laki kembar. Yang pertama mereka namai ''Ishu; dialah yang disebut bangsa Arab al-''Ish, dan ia bapak bangsa Rum. Yang kedua keluar sambil memegang tumit saudaranya, lalu mereka menamainya Ya''qub. Dialah Israil, yang kepadanya Bani Israil bernasab.
+
+
+        Mereka berkata: Ishaq lebih mencintai al-''Ishu daripada Ya''qub karena ia anak pertamanya. Ibu mereka, Rifqa, lebih mencintai Ya''qub karena ia yang lebih muda.'
+  - kind: israiliyyat
+    folded: true
+    page: 194
+    quran_refs: []
+    text_ar: قالوا فلما كبر إسحاق وضعف بصره اشتهى على ابنه العيص طعاما وأمره أن يذهب فيصطاد له صيدا ويطبخه له ليبارك عليه ويدعو له وكان العيص صاحب صيد فذهب يبتغى ذلك فأمرت رفقا ابنها يعقوب أن يذبح جديين من خيار غنمه ويصنع منهما طعاما كما اشتهاه أبوه ويأتى إليه به قبل أخيه ليدعو له فقامت فألبسته ثياب أخيه وجعلت على ذراعيه وعنقه من جلد الجديين لأن العيص كان أشعر الجسد ويعقوب ليس كذلك فلما جاء به وقربه اليه قال من أنت قال ولدك فضمه اليه وجسه وجعل يقول أما الصوت فصوت يعقوب وأما الجس والثياب فالعيص فلما أكل وفرغ دعا له أن يكون أكبر إخوته قدرا وكلمته عليهم وعلى الشعوب بعده وأن يكثر رزقه وولده * فلما خرج من عنده جاء أخوه العيص بما أمره به والده فقربه اليه فقال له ما هذا يا بنى قال هذا الطعام الّذي اشتهيته فقال أما جئتني به قبل الساعة وأكلت منه ودعوت لك فقال لا والله وعرف أن أخاه قد سبقه إلى ذلك فوجد في نفسه عليه وجدا كثيرا. وذكروا أنه تواعده بالقتل إذا مات أبوهما وسأل أباه فدعا له بدعوة أخرى وأن يجعل لذريته غليظ الأرض وأن يكثر أرزاقهم وثمارهم
+    text:
+      fr: 'Ils ont dit : Quand Isḥāq devint vieux et que sa vue s''affaiblit, il eut envie d''un plat de la main de son fils al-ʿĪṣ. Il lui ordonna d''aller lui chasser un gibier et de le lui cuisiner, afin de le bénir et d''invoquer pour lui. Al-ʿĪṣ était chasseur ; il partit en chercher. Rifqā ordonna alors à son fils Yaʿqūb d''égorger deux chevreaux parmi les meilleurs de son troupeau, d''en faire un plat comme son père le désirait, et de le lui apporter avant son frère, pour qu''il invoque pour lui. Elle le revêtit des habits de son frère et mit sur ses avant-bras et son cou de la peau des deux chevreaux, car al-ʿĪṣ avait le corps velu, et Yaʿqūb non.
+
+
+        Quand il l''apporta et le lui présenta, il dit : Qui es-tu ? Il dit : Ton enfant. Il le serra contre lui, le palpa et se mit à dire : La voix est la voix de Yaʿqūb, mais le toucher et les habits sont d''al-ʿĪṣ. Quand il eut mangé et fini, il invoqua pour lui, afin qu''il soit le plus grand de ses frères en rang, que sa parole l''emporte sur eux et sur les peuples après lui, et que sa subsistance et ses enfants soient nombreux.
+
+
+        Quand il sortit de chez lui, son frère al-ʿĪṣ vint avec ce que son père lui avait ordonné et le lui présenta. Il lui dit : Qu''est-ce que cela, ô mon petit fils ? Il dit : C''est le plat que tu as désiré. Il dit : Ne me l''as-tu pas apporté tout à l''heure, n''en ai-je pas mangé et n''ai-je pas invoqué pour toi ? Il dit : Non, par Allah. Il sut que son frère l''avait devancé en cela et en éprouva contre lui un grand ressentiment. Ils ont mentionné qu''il le menaça de le tuer quand leur père serait mort. Il demanda à son père, qui fit pour lui une autre invocation : qu''Il donne à sa descendance la terre rude et multiplie leurs subsistances et leurs fruits.'
+      en: 'They said: When Ishaq grew old and his sight weakened, he wanted a dish from the hand of his son al-''Is. He commanded him to go and hunt some game for him and cook it for him, so that he might bless him and call on Allah for him. Al-''Is was a hunter; he went to seek it. Then Rifqa commanded her son Ya''qub to slaughter two kids from the best of his flock, to make from them a dish as his father wanted it, and to bring it to him before his brother, so that he would call on Allah for him. She dressed him in his brother''s clothes and put on his forearms and his neck some of the skin of the two kids, for al-''Is had a hairy body, and Ya''qub did not.
+
+
+        When he brought it and set it before him, he said: Who are you? He said: Your child. He held him close and felt him and began to say: The voice is the voice of Ya''qub, but the touch and the clothes are al-''Is. When he had eaten and finished, he prayed for him, that he be the greatest of his brothers in rank, that his word prevail over them and over the peoples after him, and that his provision and his children be many.
+
+
+        When he left him, his brother al-''Is came with what his father had commanded him and set it before him. He said to him: What is this, O my dear son? He said: This is the dish that you wanted. He said: Did you not bring it to me a while ago, and did I not eat from it and pray for you? He said: No, by Allah. He knew that his brother had gone ahead of him in this and felt great resentment against him. They mentioned that he threatened to kill him when their father died. He asked his father, who made another prayer for him: that He give his descendants the rugged land and multiply their provisions and their fruits.'
+      id: 'Mereka berkata: Ketika Ishaq telah tua dan penglihatannya lemah, ia menginginkan makanan dari putranya, al-''Ish. Ia menyuruhnya pergi berburu untuknya dan memasakkannya, agar ia memberkahinya dan mendoakannya. Al-''Ish adalah seorang pemburu; ia pun pergi mencarinya. Lalu Rifqa menyuruh putranya, Ya''qub, menyembelih dua anak kambing dari yang terbaik di antara kambingnya, membuat darinya makanan seperti yang diinginkan ayahnya, dan membawanya kepadanya sebelum saudaranya, agar ia mendoakannya. Ia memakaikan kepadanya pakaian saudaranya dan meletakkan pada kedua lengan dan lehernya sebagian kulit kedua anak kambing itu, karena tubuh al-''Ish berbulu lebat, sedangkan Ya''qub tidak demikian.
+
+
+        Ketika ia membawanya dan mendekatkannya kepadanya, ia berkata: Siapa engkau? Ia berkata: Anakmu. Ia memeluknya dan merabanya, lalu berkata: Suaranya suara Ya''qub, tetapi rabaan dan pakaiannya al-''Ish. Setelah makan dan selesai, ia mendoakannya agar menjadi yang paling tinggi kedudukannya di antara saudara-saudaranya, agar ucapannya unggul atas mereka dan atas bangsa-bangsa sesudahnya, dan agar rezeki dan anaknya banyak.
+
+
+        Ketika ia keluar darinya, datanglah saudaranya, al-''Ish, membawa apa yang diperintahkan ayahnya dan mendekatkannya kepadanya. Ia berkata kepadanya: Apa ini, wahai anakku? Ia berkata: Ini makanan yang engkau inginkan. Ia berkata: Bukankah tadi engkau telah membawanya kepadaku, aku memakannya, dan aku mendoakanmu? Ia berkata: Tidak, demi Allah. Ia mengetahui bahwa saudaranya telah mendahuluinya dalam hal itu dan merasa sangat marah kepadanya. Mereka menyebutkan bahwa ia mengancam akan membunuhnya apabila ayah mereka meninggal. Ia meminta kepada ayahnya, lalu ayahnya mendoakannya dengan doa yang lain: agar Dia menjadikan bagi keturunannya tanah yang keras dan memperbanyak rezeki dan buah-buahan mereka.'
+  quiz:
+  - block: 0
+    question:
+      ar: كم كان عمر إبراهيم حين ولد إسحاق؟
+      fr: Quel âge avait Ibrāhīm à la naissance d'Isḥāq ?
+      en: How old was Ibrahim when Ishaq was born?
+      id: Berapa umur Ibrahim ketika Ishaq lahir?
+    options:
+      ar:
+      - مائة سنة
+      - ستون سنة
+      - ثمانون سنة
+      - أربعون سنة
+      fr:
+      - Cent ans
+      - Soixante ans
+      - Quatre-vingts ans
+      - Quarante ans
+      en:
+      - A hundred years
+      - Sixty years
+      - Eighty years
+      - Forty years
+      id:
+      - Seratus tahun
+      - Enam puluh tahun
+      - Delapan puluh tahun
+      - Empat puluh tahun
+  - block: 0
+    question:
+      ar: من أم إسحاق؟
+      fr: Qui est la mère d'Isḥāq ?
+      en: Who is the mother of Ishaq?
+      id: Siapakah ibu Ishaq?
+    options:
+      ar:
+      - سارة
+      - هاجر
+      - راحيل
+      - رفقا
+      fr:
+      - Sāra
+      - Hājar
+      - Rāḥīl
+      - Rifqā
+      en:
+      - Sara
+      - Hajar
+      - Rahil
+      - Rifqa
+      id:
+      - Sarah
+      - Hajar
+      - Rahil
+      - Rifqa
+  - block: 2
+    question:
+      ar: من هو إسرائيل؟
+      fr: Qui est Isrāʾīl ?
+      en: Who is Isra'il?
+      id: Siapakah Israil?
+    options:
+      ar:
+      - يعقوب
+      - إسحاق
+      - العيص
+      - لوط
+      fr:
+      - Yaʿqūb
+      - Isḥāq
+      - Al-ʿĪṣ
+      - Lūṭ
+      en:
+      - Ya'qub
+      - Ishaq
+      - Al-'Is
+      - Lut
+      id:
+      - Ya'qub
+      - Ishaq
+      - Al-'Ish
+      - Luth
+- id: ishaq.02
+  title:
+    ar: رؤيا يعقوب
+    fr: Le songe de Yaʿqūb
+    en: The dream of Ya'qub
+    id: Mimpi Ya'qub
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 194
+    quran_refs: []
+    text_ar: فلما سمعت أمهما ما يتواعد به العيص أخاه يعقوب أمرت ابنها يعقوب أن يذهب إلى أخيها لا بان الّذي بأرض حران وأن يكون عنده إلى حين يسكن غضب أخيه عليه وأن يتزوج من بناته. وقالت لزوجها إسحاق أن يأمره بذلك ويوصيه ويدعو له ففعل
+    text:
+      fr: Quand leur mère entendit ce dont al-ʿĪṣ menaçait son frère Yaʿqūb, elle ordonna à son fils Yaʿqūb d'aller chez son frère à elle, Lābān, qui était dans la terre de Ḥarrān, de rester chez lui jusqu'à ce que s'apaise la colère de son frère contre lui, et d'épouser une de ses filles. Elle dit à son époux Isḥāq de lui ordonner cela, de lui faire des recommandations et d'invoquer pour lui, et il le fit.
+      en: When their mother heard what al-'Is was threatening his brother Ya'qub with, she commanded her son Ya'qub to go to her brother Laban, who was in the land of Harran, to stay with him until his brother's anger against him calmed, and to marry one of his daughters. She told her husband Ishaq to command him this, to counsel him and to pray for him, and he did so.
+      id: Ketika ibu mereka mendengar ancaman al-'Ish terhadap saudaranya, Ya'qub, ia menyuruh putranya, Ya'qub, pergi kepada saudara laki-lakinya, Laban, yang berada di tanah Harran, tinggal di tempatnya sampai kemarahan saudaranya reda, dan menikahi salah satu putrinya. Ia berkata kepada suaminya, Ishaq, agar menyuruhnya demikian, menasihatinya, dan mendoakannya, lalu Ishaq melakukannya.
+  - kind: text
+    folded: false
+    page: 194
+    quran_refs: []
+    text_ar: فخرج يعقوب عليه السلام من عندهم من آخر ذلك اليوم فأدركه المساء في موضع فنام فيه أخذ حجرا فوضعه تحت رأسه ونام فرأى في نومه ذلك معراجا منصوبا من السماء إلى الأرض وإذا الملائكة يصعدون فيه وينزلون والرب تبارك وتعالى يخاطبه ويقول له إني سأبارك عليك وأكثر ذريتك واجعل لك هذه الأرض ولعقبك من بعدك. فلما هب من نومه فرح بما رأى ونذر لله لئن رجع الى أهله سالما ليبنين في هذا الموضع معبد الله عز وجل وأن جميع ما يرزقه من شيء يكون لله عشره
+    text:
+      fr: 'Yaʿqūb, sur lui la paix, partit de chez eux à la fin de ce jour. Le soir l''atteignit en un lieu, et il y dormit. Il prit une pierre, la mit sous sa tête et dormit. Il vit, dans ce sommeil, une échelle dressée du ciel à la terre, et voici que les anges y montaient et en descendaient. Et le Seigneur, béni et exalté, s''adressait à lui et lui disait : Je te bénirai, Je multiplierai ta descendance et Je donnerai cette terre à toi et à ta postérité après toi.
+
+
+        Quand il s''éveilla de son sommeil, il se réjouit de ce qu''il avait vu. Il fit vœu à Allah que, s''il revenait sain et sauf auprès des siens, il bâtirait en ce lieu un lieu d''adoration pour Allah, Puissant et Majestueux, et que de tout ce qui lui serait accordé, le dixième serait pour Allah.'
+      en: 'Ya''qub, upon him be peace, left them at the end of that day. Evening overtook him in a place, and he slept there. He took a stone, put it under his head and slept. He saw, in that sleep, a ladder set up from the sky to the earth, and there were the angels ascending and descending on it. And the Lord, blessed and exalted, was addressing him and saying to him: I will bless you, multiply your descendants and give this land to you and to your posterity after you.
+
+
+        When he awoke from his sleep, he rejoiced at what he had seen. He vowed to Allah that, if he returned safely to his family, he would build in this place a place of worship for Allah, Mighty and Majestic, and that of everything he was provided with, a tenth would be for Allah.'
+      id: 'Ya''qub ''alaihissalam keluar dari mereka pada akhir hari itu. Petang mendapatinya di suatu tempat, lalu ia tidur di sana. Ia mengambil sebuah batu, meletakkannya di bawah kepalanya, dan tidur. Dalam tidurnya itu ia melihat sebuah tangga terpancang dari langit ke bumi, dan para malaikat naik dan turun padanya. Dan Tuhan Tabaraka wa Ta''ala berbicara kepadanya dan berfirman kepadanya: Aku akan memberkahimu, memperbanyak keturunanmu, dan menjadikan tanah ini untukmu dan untuk anak cucumu sesudahmu.
+
+
+        Ketika bangun dari tidurnya, ia gembira dengan apa yang dilihatnya. Ia bernazar kepada Allah, jika ia kembali kepada keluarganya dengan selamat, ia akan membangun di tempat itu tempat ibadah bagi Allah ''Azza wa Jalla, dan bahwa dari segala yang dikaruniakan kepadanya, sepersepuluhnya untuk Allah.'
+  - kind: text
+    folded: false
+    page: 194
+    quran_refs: []
+    text_ar: ثم عمد إلى ذلك الحجر فجعل عليه دهنا يتعرفه به وسمى ذلك الموضع بيت إيل أي بيت الله وهو موضع بيت المقدس اليوم الّذي بناه يعقوب بعد ذلك كما سيأتي
+    text:
+      fr: Puis il prit cette pierre et y mit de l'huile pour la reconnaître. Il nomma ce lieu Bayt Īl, c'est-à-dire la maison d'Allah. C'est aujourd'hui l'emplacement de Bayt al-Maqdis, que Yaʿqūb bâtit après cela, comme cela viendra.
+      en: Then he took that stone and put oil on it to recognise it by. He named that place Bayt Il, that is, the house of Allah. It is today the site of Bayt al-Maqdis, which Ya'qub built after that, as will come.
+      id: Kemudian ia mengambil batu itu dan membubuhkan minyak padanya agar mengenalinya. Ia menamai tempat itu Bait Il, yaitu rumah Allah. Itulah tempat Baitul Maqdis sekarang, yang dibangun Ya'qub sesudah itu, sebagaimana akan disebutkan.
+  quiz:
+  - block: 0
+    question:
+      ar: إلى أين أمرت الأم يعقوب أن يذهب؟
+      fr: Où sa mère ordonna-t-elle à Yaʿqūb d'aller ?
+      en: Where did his mother command Ya'qub to go?
+      id: Ke mana ibunya menyuruh Ya'qub pergi?
+    options:
+      ar:
+      - إلى خاله لابان بحران
+      - إلى مكة
+      - إلى مصر
+      - إلى اليمن
+      fr:
+      - Chez son oncle Lābān, à Ḥarrān
+      - À La Mecque
+      - En Égypte
+      - Au Yémen
+      en:
+      - To his uncle Laban, in Harran
+      - To Mecca
+      - To Egypt
+      - To Yemen
+      id:
+      - Kepada pamannya, Laban, di Harran
+      - Ke Makkah
+      - Ke Mesir
+      - Ke Yaman
+  - block: 1
+    question:
+      ar: ماذا رأى يعقوب في نومه؟
+      fr: Que vit Yaʿqūb dans son sommeil ?
+      en: What did Ya'qub see in his sleep?
+      id: Apa yang dilihat Ya'qub dalam tidurnya?
+    options:
+      ar:
+      - معراجا تصعد فيه الملائكة وتنزل
+      - سفينة في البحر
+      - سبع بقرات
+      - نارا على جبل
+      fr:
+      - Une échelle où les anges montaient et descendaient
+      - Un bateau sur la mer
+      - Sept vaches
+      - Un feu sur une montagne
+      en:
+      - A ladder on which the angels ascended and descended
+      - A ship on the sea
+      - Seven cows
+      - A fire on a mountain
+      id:
+      - Tangga tempat para malaikat naik dan turun
+      - Kapal di laut
+      - Tujuh sapi
+      - Api di atas gunung
+  - block: 2
+    question:
+      ar: ماذا جعل يعقوب على الحجر ليعرفه؟
+      fr: Que mit Yaʿqūb sur la pierre pour la reconnaître ?
+      en: What did Ya'qub put on the stone to recognise it?
+      id: Apa yang dibubuhkan Ya'qub pada batu itu untuk mengenalinya?
+    options:
+      ar:
+      - دهنا
+      - ترابا
+      - عسلا
+      - خيطا
+      fr:
+      - De l'huile
+      - De la terre
+      - Du miel
+      - Un fil
+      en:
+      - Oil
+      - Earth
+      - Honey
+      - A thread
+      id:
+      - Minyak
+      - Tanah
+      - Madu
+      - Benang
+- id: ishaq.03
+  title:
+    ar: يعقوب عند خاله
+    fr: Yaʿqūb chez son oncle
+    en: Ya'qub with his uncle
+    id: Ya'qub di tempat pamannya
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 194
+    quran_refs: []
+    text_ar: قالوا فلما قدم يعقوب على خاله أرض حران إذا له ابنتان اسم الكبرى ليا واسم الصغرى راحيل وكانت أحسنهما وأجملهما فأجابه الى ذلك بشرط أن يرعى على غنمه سبع سنين فلما مضت المدة على خاله لابان صنع طعاما وجمع الناس عليه وزف اليه ليلا ابنته الكبرى ليا وكانت ضعيفة العينين قبيحة المنظر. فلما أصبح يعقوب إذا هي ليا فقال لخاله لم غدرت بى وأنت انما خطبت إليك راحيل فقال إنه ليس من سنتنا أن نزوج الصغرى قبل الكبرى فان أحببت أختها فاعمل سبع سنين أخرى وأزوجكها فعمل سبع سنين وأدخلها عليه مع أختها وكان ذلك سائغا في ملتهم ثم نسخ في شريعة التوراة *
+    text:
+      fr: 'Ils ont dit : Quand Yaʿqūb arriva chez son oncle maternel, dans la terre de Ḥarrān, celui-ci avait deux filles. L''aînée s''appelait Liyā et la plus jeune Rāḥīl, qui était la meilleure et la plus belle des deux. Il lui accorda cela, à condition qu''il garde ses moutons sept ans. Quand le terme fut passé, son oncle Lābān fit un repas, y réunit les gens et conduisit vers lui, de nuit, sa fille aînée Liyā. Elle avait les yeux faibles et n''était pas belle à voir.
+
+
+        Au matin, Yaʿqūb vit que c''était Liyā. Il dit à son oncle : Pourquoi m''as-tu trahi, alors que c''est Rāḥīl que je t''avais demandée ? Il dit : Il n''est pas de notre coutume de marier la plus jeune avant l''aînée. Si tu aimes sa sœur, travaille sept autres années et je te la donnerai en mariage. Il travailla sept ans, et il la fit entrer chez lui avec sa sœur. Cela était permis dans leur religion, puis ce fut abrogé dans la loi de la Tora.'
+      en: 'They said: When Ya''qub came to his maternal uncle, in the land of Harran, he had two daughters. The elder was named Liya and the younger Rahil, who was the finer and more beautiful of the two. He granted him that, on condition that he herd his sheep for seven years. When the term had passed, his uncle Laban made a meal, gathered the people to it and brought to him, by night, his elder daughter Liya. She had weak eyes and was not fair to look at.
+
+
+        In the morning, Ya''qub saw that it was Liya. He said to his uncle: Why did you betray me, when it was Rahil that I asked you for? He said: It is not our custom to marry the younger before the elder. If you love her sister, work seven more years and I will marry her to you. He worked seven years, and he brought her to him along with her sister. This was permitted in their religion, then it was abrogated in the law of the Torah.'
+      id: 'Mereka berkata: Ketika Ya''qub datang kepada pamannya dari pihak ibu di tanah Harran, ternyata pamannya memiliki dua putri. Yang tua bernama Liya dan yang muda bernama Rahil, yang lebih baik dan lebih cantik di antara keduanya. Pamannya mengabulkan hal itu dengan syarat ia menggembalakan kambingnya selama tujuh tahun. Ketika masa itu telah berlalu, pamannya, Laban, membuat jamuan, mengumpulkan orang-orang, dan mengantarkan kepadanya pada malam hari putrinya yang tua, Liya. Matanya lemah dan ia tidak elok dipandang.
+
+
+        Pada pagi harinya Ya''qub melihat bahwa itu Liya. Ia berkata kepada pamannya: Mengapa engkau mengkhianatiku, padahal Rahil yang aku lamar kepadamu? Ia berkata: Bukan kebiasaan kami menikahkan yang muda sebelum yang tua. Jika engkau mencintai saudarinya, bekerjalah tujuh tahun lagi dan aku akan menikahkannya denganmu. Ia bekerja tujuh tahun, lalu pamannya memasukkannya kepadanya bersama saudarinya. Hal itu dibolehkan dalam agama mereka, kemudian dihapus dalam syariat Taurat.'
+  - kind: discussion
+    folded: true
+    page: 195
+    quran_refs: []
+    text_ar: وهذا وحده دليل كاف على وقوع النسخ لان فعل يعقوب عليه السلام دليل على جواز هذا وإباحته لأنه معصوم *
+    text:
+      fr: Cela seul est une preuve suffisante que l'abrogation a eu lieu. Car l'acte de Yaʿqūb, sur lui la paix, est une preuve que cela était permis et licite, puisqu'il est infaillible.
+      en: This alone is sufficient proof that abrogation took place. For the act of Ya'qub, upon him be peace, is proof that this was permitted and lawful, since he is protected from error.
+      id: Ini saja sudah menjadi dalil yang cukup bahwa nasakh terjadi. Karena perbuatan Ya'qub 'alaihissalam adalah dalil atas bolehnya dan halalnya hal ini, sebab ia maksum.
+  - kind: text
+    folded: false
+    page: 195
+    quran_refs: []
+    text_ar: ووهب لابان لكل واحدة من ابنتيه جارية فوهب لليا جارية اسمها زلفى ووهب لراحيل جارية اسمها بلهى * وجبر الله تعالى ضعف ليا بان وهب لها أولادا فكان أول من ولدت ليعقوب روبيل ثم شمعون ثم لاوى ثم يهوذا فغارت عند ذلك راحيل وكانت لا تحبل فوهبت ليعقوب جاريتها بلهى فوطئها فحملت وولدت له غلاما سمته دان وحملت وولدت غلاما آخر سمته نيفتالى فعمدت عند ذلك ليا فوهبت جاريتها زلفى من يعقوب عليه السلام فولدت له جاد (في النسخة الحلبية حاذ) وأشير غلامين ذكرين ثم حملت ليا أيضا فولدت غلاما خامسا منها وسمته ايساخر (في نسخة انساخر) * ثم حملت وولدت غلاما سادسا سمته زابلون ثم حملت وولدت بنتا سمتها دينا فصار لها سبعة من يعقوب * ثم دعت الله تعالى راحيل وسألته أن يهب لها غلاما من يعقوب فسمع الله نداءها وأجاب دعائها فحملت من نبي الله يعقوب فولدت له غلاما عظيما شريفا حسنا جميلا سمته يوسف
+    text:
+      fr: 'Lābān donna à chacune de ses deux filles une servante. Il donna à Liyā une servante nommée Zulfā, et à Rāḥīl une servante nommée Balhā. Allah le Très-Haut compensa la faiblesse de Liyā en lui donnant des enfants. Le premier qu''elle donna à Yaʿqūb fut Rūbīl, puis Shamʿūn, puis Lāwī, puis Yahūdhā. Rāḥīl en devint jalouse, car elle ne concevait pas. Elle donna à Yaʿqūb sa servante Balhā. Il s''unit à elle, et elle conçut et lui donna un garçon qu''elle nomma Dān. Elle conçut encore et donna un autre garçon, qu''elle nomma Nīftālī. Liyā donna alors sa servante Zulfā à Yaʿqūb, sur lui la paix, et elle lui donna Jād (Dans la copie d''Alep : Ḥādh) et Ashīr, deux garçons.
+
+
+        Puis Liyā conçut encore et donna un cinquième garçon, né d''elle, qu''elle nomma Īsākhar (Dans une copie : Insākhar). Puis elle conçut et donna un sixième garçon, qu''elle nomma Zābilūn. Puis elle conçut et donna une fille, qu''elle nomma Dīnā. Elle eut ainsi sept enfants de Yaʿqūb.
+
+
+        Puis Rāḥīl invoqua Allah le Très-Haut et Lui demanda de lui donner un garçon de Yaʿqūb. Allah entendit son appel et exauça son invocation. Elle conçut du prophète d''Allah Yaʿqūb et lui donna un garçon immense, noble, beau et gracieux, qu''elle nomma Yūsuf.'
+      en: 'Laban gave each of his two daughters a maidservant. He gave Liya a maidservant named Zulfa, and Rahil a maidservant named Balha. Allah the Exalted made up for the weakness of Liya by giving her children. The first she bore to Ya''qub was Rubil, then Sham''un, then Lawi, then Yahudha. Rahil then became jealous, for she did not conceive. She gave Ya''qub her maidservant Balha. He lay with her, and she conceived and bore him a boy whom she named Dan. She conceived again and bore another boy, whom she named Niftali. Then Liya gave her maidservant Zulfa to Ya''qub, upon him be peace, and she bore him Jad (In the Aleppo copy: Hadh) and Ashir, two boys.
+
+
+        Then Liya conceived again and bore a fifth boy of her own, and named him Isakhar (In one copy: Insakhar). Then she conceived and bore a sixth boy, whom she named Zabilun. Then she conceived and bore a daughter, whom she named Dina. So she had seven children from Ya''qub.
+
+
+        Then Rahil called on Allah the Exalted and asked Him to give her a boy from Ya''qub. Allah heard her call and answered her prayer. She conceived from the prophet of Allah Ya''qub and bore him a boy, immense, noble, handsome and beautiful, whom she named Yusuf.'
+      id: 'Laban memberi masing-masing dari kedua putrinya seorang hamba perempuan. Ia memberi Liya seorang hamba bernama Zulfa, dan memberi Rahil seorang hamba bernama Balha. Allah Ta''ala mengganti kelemahan Liya dengan mengaruniakan anak-anak kepadanya. Yang pertama ia lahirkan bagi Ya''qub adalah Rubil, kemudian Syam''un, kemudian Lawi, kemudian Yahudza. Ketika itu Rahil cemburu, karena ia tidak mengandung. Ia memberikan hambanya, Balha, kepada Ya''qub. Ya''qub menggaulinya, lalu ia mengandung dan melahirkan baginya seorang anak laki-laki yang ia namai Dan. Ia mengandung lagi dan melahirkan anak laki-laki lain yang ia namai Niftali. Ketika itu Liya memberikan hambanya, Zulfa, kepada Ya''qub ''alaihissalam, lalu ia melahirkan baginya Jad (Dalam naskah Halab: Hadz) dan Asyir, dua anak laki-laki.
+
+
+        Kemudian Liya mengandung lagi dan melahirkan anak laki-laki kelima darinya, dan menamainya Isakhar (Dalam satu naskah: Insakhar). Kemudian ia mengandung dan melahirkan anak laki-laki keenam yang ia namai Zabilun. Kemudian ia mengandung dan melahirkan seorang putri yang ia namai Dina. Maka ia mempunyai tujuh anak dari Ya''qub.
+
+
+        Kemudian Rahil berdoa kepada Allah Ta''ala dan memohon agar Dia mengaruniainya anak laki-laki dari Ya''qub. Allah mendengar seruannya dan mengabulkan doanya. Ia mengandung dari nabi Allah Ya''qub dan melahirkan baginya seorang anak laki-laki yang agung, mulia, bagus, dan rupawan, yang ia namai Yusuf.'
+  - kind: text
+    folded: false
+    page: 195
+    quran_refs: []
+    text_ar: كل هذا وهم مقيمون بأرض حران (في الطبري بأرض بابل.) وهو يرعى على خاله غنمه بعد دخوله على البنتين ست سنين أخرى فصار مدة مقامه عشرين سنة
+    text:
+      fr: 'Tout cela, alors qu''ils demeuraient dans la terre de Ḥarrān (Chez aṭ-Ṭabarī : dans la terre de Babel.). Il garda les moutons de son oncle, après s''être uni aux deux filles, six autres années. La durée de son séjour fut donc de vingt ans.'
+      en: 'All this while they were living in the land of Harran (In at-Tabari: in the land of Babel.). He herded his uncle''s sheep, after his marriage to the two daughters, for six more years. So the length of his stay was twenty years.'
+      id: 'Semua ini ketika mereka tinggal di tanah Harran (Pada ath-Thabari: di tanah Babil.). Ia menggembalakan kambing pamannya setelah menikahi kedua putri itu selama enam tahun lagi. Maka masa tinggalnya menjadi dua puluh tahun.'
+  - kind: israiliyyat
+    folded: true
+    page: 195
+    quran_refs: []
+    text_ar: فطلب يعقوب من خاله لابان أن يسرحه ليمر إلى أهله فقال له خاله انى قد بورك لي بسببك فسلني من مالي ما شئت فقال تعطيني كل حمل يولد من غنمك هذه السنة أبقع وكل حمل ملمع أبيض بسواد وكل أملح ببياض وكل أجلح أبيض من المعز فقال نعم فعمد بنوه فابرزوا من غنم أبيهم ما كان على هذه الصفات من التيوس لئلا يولد شيء من الحملان على هذه الصفات وساروا بها مسيرة ثلاثة أيام عن غنم أبيهم قالوا فعمد يعقوب عليه السلام إلى قضبان رطبة بيض من لوز وولب فكان يقشرها بلقا وينصبها في مساقى الغنم من المياه لينظر الغنم اليها فتفزع وتتحرك أولادها في بطونها فتصير ألوان حملانها كذلك وهذا يكون من باب خوارق العادات وينتظم في سلك المعجزات
+    text:
+      fr: 'Yaʿqūb demanda à son oncle Lābān de le laisser partir auprès des siens. Son oncle lui dit : J''ai été béni à cause de toi ; demande-moi de mes biens ce que tu veux. Il dit : Tu me donneras tout agneau qui naîtra de ton troupeau cette année tacheté, tout agneau bigarré, blanc avec du noir, tout animal moucheté de blanc, et tout animal sans cornes et blanc parmi les chèvres. Il dit : Oui. Ses fils mirent alors à part, du troupeau de leur père, les boucs qui étaient ainsi, afin qu''aucun petit ne naisse avec ces caractères, et ils les emmenèrent à trois jours de marche du troupeau de leur père.
+
+
+        Ils ont dit : Yaʿqūb, sur lui la paix, prit alors des branches fraîches et blanches d''amandier et de platane. Il les écorçait pour les rendre bigarrées et les dressait dans les abreuvoirs du troupeau, afin que les bêtes les regardent, s''effraient, que leurs petits remuent dans leurs ventres et que les couleurs de leurs agneaux deviennent ainsi. Cela relève des choses qui rompent l''habitude et se range parmi les miracles.'
+      en: 'Ya''qub asked his uncle Laban to let him go to his family. His uncle said to him: I have been blessed because of you; ask me of my wealth what you want. He said: You will give me every lamb born from your flock this year that is spotted, every lamb that is mottled, white with black, every one speckled with white, and every hornless white one among the goats. He said: Yes. Then his sons set apart, from their father''s flock, the he-goats that were like this, so that none of the young would be born with these traits, and took them three days'' journey from their father''s flock.
+
+
+        They said: Ya''qub, upon him be peace, then took fresh white branches of almond and plane. He peeled them so that they were piebald and set them up in the watering places of the flock, so that the animals would look at them and take fright, their young would move in their bellies, and the colours of their lambs would become like that. This is of the kind of things that break the habitual course and is counted among the miracles.'
+      id: 'Ya''qub meminta kepada pamannya, Laban, agar melepasnya pergi kepada keluarganya. Pamannya berkata kepadanya: Aku telah diberkahi karena engkau; mintalah dari hartaku apa yang engkau kehendaki. Ia berkata: Engkau memberiku setiap anak kambing yang lahir dari kambingmu tahun ini yang berbintik, setiap yang belang putih dengan hitam, setiap yang bercampur putih, dan setiap yang tidak bertanduk dan putih dari kambing kacang. Ia berkata: Ya. Lalu anak-anaknya memisahkan dari kambing ayah mereka pejantan-pejantan yang bersifat demikian, agar tidak ada anak kambing yang lahir dengan sifat-sifat ini, dan membawanya sejauh tiga hari perjalanan dari kambing ayah mereka.
+
+
+        Mereka berkata: Lalu Ya''qub ''alaihissalam mengambil ranting-ranting basah yang putih dari pohon badam dan dulb. Ia mengupasnya hingga belang dan menancapkannya di tempat minum kambing, agar kambing-kambing itu melihatnya, lalu terkejut, anak-anaknya bergerak di dalam perutnya, dan warna anak-anaknya menjadi demikian. Ini termasuk perkara luar biasa dan tergolong dalam rangkaian mukjizat.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا اشترط الخال على يعقوب؟
+      fr: Quelle condition l'oncle posa-t-il à Yaʿqūb ?
+      en: What condition did the uncle set for Ya'qub?
+      id: Syarat apa yang diajukan paman kepada Ya'qub?
+    options:
+      ar:
+      - أن يرعى غنمه سبع سنين
+      - أن يبني له بيتا
+      - أن يحفر له بئرا
+      - أن يعطيه ذهبا
+      fr:
+      - Garder ses moutons sept ans
+      - Lui bâtir une maison
+      - Lui creuser un puits
+      - Lui donner de l'or
+      en:
+      - To herd his sheep for seven years
+      - To build him a house
+      - To dig him a well
+      - To give him gold
+      id:
+      - Menggembalakan kambingnya tujuh tahun
+      - Membangunkan rumah
+      - Menggalikan sumur
+      - Memberinya emas
+  - block: 2
+    question:
+      ar: من أم يوسف؟
+      fr: Qui est la mère de Yūsuf ?
+      en: Who is the mother of Yusuf?
+      id: Siapakah ibu Yusuf?
+    options:
+      ar:
+      - راحيل
+      - ليا
+      - زلفى
+      - بلهى
+      fr:
+      - Rāḥīl
+      - Liyā
+      - Zulfā
+      - Balhā
+      en:
+      - Rahil
+      - Liya
+      - Zulfa
+      - Balha
+      id:
+      - Rahil
+      - Liya
+      - Zulfa
+      - Balha
+  - block: 3
+    question:
+      ar: كم أقام يعقوب عند خاله؟
+      fr: Combien de temps Yaʿqūb resta-t-il chez son oncle ?
+      en: How long did Ya'qub stay with his uncle?
+      id: Berapa lama Ya'qub tinggal di tempat pamannya?
+    options:
+      ar:
+      - عشرين سنة
+      - سنتين
+      - عشر سنين
+      - خمسين سنة
+      fr:
+      - Vingt ans
+      - Deux ans
+      - Dix ans
+      - Cinquante ans
+      en:
+      - Twenty years
+      - Two years
+      - Ten years
+      - Fifty years
+      id:
+      - Dua puluh tahun
+      - Dua tahun
+      - Sepuluh tahun
+      - Lima puluh tahun
+- id: ishaq.04
+  title:
+    ar: لقاء الأخوين
+    fr: Les retrouvailles des deux frères
+    en: The two brothers meet again
+    id: Pertemuan dua bersaudara
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 195
+    quran_refs: []
+    text_ar: فصار ليعقوب عليه السلام أغنام كثيرة ودواب وعبيد وتغير له وجه خاله وبنيه وكأنهم انحصروا منه وأوحى الله تعالى الى يعقوب أن يرجع الى بلاد أبيه وقومه ووعده بأن يكون معه فعرض ذلك على أهله فأجابوه مبادرين الى طاعته
+    text:
+      fr: Yaʿqūb, sur lui la paix, eut ainsi de nombreux moutons, des bêtes et des esclaves. Le visage de son oncle et de ses fils changea à son égard, comme s'ils étaient gênés par lui. Allah le Très-Haut révéla à Yaʿqūb de retourner au pays de son père et de son peuple, et lui promit d'être avec lui. Il l'exposa à sa famille, et ils lui répondirent, s'empressant de lui obéir.
+      en: So Ya'qub, upon him be peace, came to have many sheep, animals and slaves. The face of his uncle and of his sons changed towards him, as if they were hemmed in by him. Allah the Exalted revealed to Ya'qub that he should return to the land of his father and his people, and promised to be with him. He put this to his family, and they answered him, hastening to obey him.
+      id: Maka Ya'qub 'alaihissalam memiliki banyak kambing, hewan, dan hamba sahaya. Wajah pamannya dan anak-anaknya berubah terhadapnya, seakan-akan mereka merasa terdesak olehnya. Allah Ta'ala mewahyukan kepada Ya'qub agar kembali ke negeri ayah dan kaumnya, dan menjanjikan bahwa Dia bersamanya. Ia menyampaikan hal itu kepada keluarganya, dan mereka menyambutnya dengan segera menaatinya.
+  - kind: israiliyyat
+    folded: true
+    page: 195
+    quran_refs: []
+    text_ar: فتحمل بأهله وماله وسرقت راحيل أصنام أبيها فلما جاوزوا وتحيزوا عن بلادهم لحقهم لا بان وقومه فلما اجتمع لابان بيعقوب عاتبه في خروجه بغير علمه وهلا أعلمه فيخرجهم في فرح ومزاهر وطبول وحتى يودع بناته وأولادهن ولم أخذوا أصنامه معهم ولم يكن عند يعقوب علم من أصنامه فأنكر أن يكون أخذوا له أصناما فدخل بيوت بناته وإمائهن يفتش فلم يجد شيئا وكانت راحيل قد جعلتهن في بردعة الحمل وهي تحتها فلم تقم واعتذرت بأنها طامث فلم يقدر عليهنّ فعند ذلك تواثقوا على رابية هناك يقال لها جلعاد على أنه لا يهبن بناته ولا يتزوج عليهنّ ولا يجاوز هذه الرابية الى بلاد الآخر لا لابان ولا يعقوب وعملا طعاما وأكل القوم معهم وتودع كل منهما من الآخر وتفارقوا راجعين الى بلادهم
+    text:
+      fr: 'Il partit avec sa famille et ses biens. Rāḥīl vola les idoles de son père. Quand ils eurent passé et quitté leur pays, Lābān et son peuple les rejoignirent. Quand Lābān rencontra Yaʿqūb, il lui reprocha d''être parti à son insu : que ne l''avait-il informé ? Il les aurait laissés partir dans la joie, avec des instruments et des tambours, et aurait fait ses adieux à ses filles et à leurs enfants. Et pourquoi avaient-ils pris ses idoles avec eux ? Yaʿqūb ne savait rien de ses idoles et nia qu''ils lui eussent pris des idoles. Il entra dans les demeures de ses filles et de leurs servantes pour fouiller, et ne trouva rien. Rāḥīl les avait mises dans le bât du chameau, et elle était assise dessus. Elle ne se leva pas et s''excusa en disant qu''elle avait ses règles. Il ne put donc les trouver.
+
+
+        Ils prirent alors un engagement, sur une colline là-bas appelée Jalʿād : qu''il n''humilierait pas [la source écrit « yahibna » ; lire : yuhīna] ses filles, qu''il n''épouserait pas d''autres femmes en plus d''elles, et que ni Lābān ni Yaʿqūb ne dépasseraient cette colline vers le pays de l''autre. Ils firent un repas, les gens mangèrent avec eux, chacun fit ses adieux à l''autre, et ils se séparèrent pour retourner dans leurs pays.'
+      en: 'He set out with his family and his wealth. Rahil stole her father''s idols. When they had passed on and left their land, Laban and his people caught up with them. When Laban met Ya''qub, he reproached him for leaving without his knowledge: why had he not told him? He would have sent them off with joy, instruments and drums, and would have bidden farewell to his daughters and their children. And why had they taken his idols with them? Ya''qub knew nothing of his idols and denied that they had taken any idols of his. He went into the tents of his daughters and their maidservants to search, and found nothing. Rahil had put them in the camel''s saddle, and she was sitting on it. She did not stand up, and excused herself by saying that she was in her period. So he was not able to find them.
+
+
+        Then they made a covenant, on a hill there called Jal''ad: that he would not humiliate [the source has "yahibna"; read: yuhina] his daughters, that he would not marry others besides them, and that neither Laban nor Ya''qub would pass this hill towards the land of the other. They made a meal, the people ate with them, each bade the other farewell, and they parted, returning to their lands.'
+      id: 'Ia berangkat dengan keluarga dan hartanya. Rahil mencuri berhala-berhala ayahnya. Ketika mereka telah lewat dan meninggalkan negeri mereka, Laban dan kaumnya menyusul mereka. Ketika Laban bertemu Ya''qub, ia mencelanya karena pergi tanpa sepengetahuannya: mengapa ia tidak memberitahunya? Tentu ia akan melepas mereka dengan gembira, dengan alat musik dan genderang, dan akan berpamitan dengan putri-putrinya dan anak-anak mereka. Dan mengapa mereka membawa berhala-berhalanya? Ya''qub tidak mengetahui tentang berhala-berhalanya, maka ia menyangkal bahwa mereka mengambil berhalanya. Laban masuk ke kediaman putri-putrinya dan hamba-hamba mereka untuk memeriksa, tetapi tidak menemukan apa-apa. Rahil telah meletakkannya di dalam pelana unta dan ia duduk di atasnya. Ia tidak berdiri dan beralasan bahwa ia sedang haid. Maka Laban tidak dapat menemukannya.
+
+
+        Ketika itu mereka saling berjanji di atas sebuah bukit di sana yang disebut Jal''ad: bahwa ia tidak akan menghinakan [dalam sumber tertulis "yahibna"; baca: yuhina] putri-putrinya, tidak menikahi perempuan lain di samping mereka, dan bahwa baik Laban maupun Ya''qub tidak melewati bukit ini ke negeri yang lain. Keduanya membuat makanan, orang-orang makan bersama mereka, masing-masing berpamitan kepada yang lain, dan mereka berpisah kembali ke negeri mereka.'
+  - kind: text
+    folded: false
+    page: 196
+    quran_refs: []
+    text_ar: فلما اقترب يعقوب من أرض ساعير تلقته الملائكة يبشرونه بالقدوم وبعث يعقوب البرد الى أخيه العيصو يترفق له ويتواضع له فرجعت البرد وأخبرت يعقوب بان العيص قد ركب إليك في أربعمائة راجل فخشي يعقوب من ذلك ودعا الله عز وجل وصلّى له وتضرع اليه وتمسكن لديه وناشده عهده ووعده الّذي وعده به وسأله أن يكف عنه شر أخيه العيص وأعد لأخيه هدية عظيمة وهي مائتا شاة وعشرون تيسا ومائتا نعجة وعشرون كبشا وثلاثون لقحة وأربعون بقرة وعشرة من الثيران وعشرون أتانا وعشرة من الحمر وأمر عبيده أن يسوقوا كلا من هذه الأصناف وحده وليكن بين كل قطيع وقطيع مسافة فإذا لقيهم العيص فقال للأول لمن أنت ولمن هذه معك فليقل لعبدك يعقوب أهداها لسيدي العيص وليقل الّذي بعده كذلك وكذا الّذي بعده ويقول كل منهم وهو جائى بعدنا وتأخر يعقوب بزوجتيه وأمتيه وبنيه الأحد عشر بعد الكل بليلتين وجعل يسير فيهما ليلا ويكمن نهارا
+    text:
+      fr: 'Quand Yaʿqūb approcha de la terre de Sāʿīr, les anges vinrent à sa rencontre et lui annoncèrent la bonne nouvelle de son arrivée. Yaʿqūb envoya les messagers à son frère al-ʿĪṣū, en étant doux et humble envers lui. Les messagers revinrent et informèrent Yaʿqūb : al-ʿĪṣ s''est mis en route vers toi avec quatre cents hommes à pied. Yaʿqūb en eut peur. Il invoqua Allah, Puissant et Majestueux, pria pour Lui, Le supplia, se fit humble devant Lui, Lui rappela Son engagement et la promesse qu''Il lui avait faite, et Lui demanda d''écarter de lui le mal de son frère al-ʿĪṣ.
+
+
+        Il prépara pour son frère un présent immense : deux cents chèvres, vingt boucs, deux cents brebis, vingt béliers, trente chamelles laitières, quarante vaches, dix taureaux, vingt ânesses et dix ânes. Il ordonna à ses esclaves de conduire chacune de ces espèces à part, avec une distance entre chaque troupeau et le suivant. Quand al-ʿĪṣ les rencontrerait et dirait au premier : À qui es-tu et à qui est ce qui est avec toi ?, qu''il dise : À ton serviteur Yaʿqūb, qui en fait présent à mon seigneur al-ʿĪṣ. Que celui qui vient après lui dise de même, et celui d''après aussi, et que chacun d''eux dise : Il vient après nous.
+
+
+        Yaʿqūb resta en arrière, avec ses deux épouses, ses deux servantes et ses onze fils, deux nuits après tous les autres. Il marchait la nuit et se cachait le jour.'
+      en: 'When Ya''qub drew near the land of Sa''ir, the angels came to meet him and gave him the good news of his arrival. Ya''qub sent the messengers to his brother al-''Isu, being gentle and humble towards him. The messengers returned and told Ya''qub: al-''Is has set out towards you with four hundred men on foot. Ya''qub was afraid of that. He called on Allah, Mighty and Majestic, prayed to Him, implored Him, humbled himself before Him, appealed to His covenant and the promise He had made him, and asked Him to keep from him the harm of his brother al-''Is.
+
+
+        He prepared an immense gift for his brother: two hundred goats, twenty he-goats, two hundred ewes, twenty rams, thirty milch camels, forty cows, ten bulls, twenty she-donkeys and ten donkeys. He commanded his slaves to drive each of these kinds separately, with a distance between each herd and the next. When al-''Is met them and said to the first: To whom do you belong, and to whom does what is with you belong?, let him say: To your servant Ya''qub, who gives it as a gift to my master al-''Is. Let the one after him say the same, and the one after that too, and let each of them say: He is coming after us.
+
+
+        Ya''qub stayed behind, with his two wives, his two maidservants and his eleven sons, two nights after all the others. He travelled in them by night and hid by day.'
+      id: 'Ketika Ya''qub mendekati tanah Sa''ir, para malaikat menyambutnya dan memberinya kabar gembira atas kedatangannya. Ya''qub mengirim para utusan kepada saudaranya, al-''Ishu, dengan bersikap lembut dan rendah hati kepadanya. Para utusan kembali dan memberi tahu Ya''qub bahwa al-''Ish telah berangkat menujumu bersama empat ratus orang yang berjalan kaki. Ya''qub takut akan hal itu. Ia berdoa kepada Allah ''Azza wa Jalla, salat kepada-Nya, memohon dengan sungguh-sungguh, merendahkan diri di hadapan-Nya, menyebut perjanjian-Nya dan janji-Nya kepadanya, dan memohon agar Dia menahan darinya kejahatan saudaranya, al-''Ish.
+
+
+        Ia menyiapkan untuk saudaranya hadiah yang besar: dua ratus kambing betina, dua puluh kambing jantan, dua ratus domba betina, dua puluh domba jantan, tiga puluh unta perah, empat puluh sapi, sepuluh sapi jantan, dua puluh keledai betina, dan sepuluh keledai. Ia menyuruh hamba-hambanya menggiring setiap jenis ini sendiri-sendiri, dengan jarak antara setiap kawanan dan kawanan berikutnya. Apabila al-''Ish menemui mereka dan berkata kepada yang pertama: Milik siapa engkau dan milik siapa yang bersamamu ini?, hendaklah ia berkata: Milik hambamu, Ya''qub, yang menghadiahkannya kepada tuanku, al-''Ish. Hendaklah yang sesudahnya berkata demikian, begitu pula yang sesudahnya, dan setiap orang dari mereka berkata: Ia datang sesudah kami.
+
+
+        Ya''qub tertinggal bersama kedua istrinya, kedua hamba perempuannya, dan sebelas putranya, dua malam setelah semuanya. Ia berjalan pada malam hari dan bersembunyi pada siang hari.'
+  - kind: israiliyyat
+    folded: true
+    page: 196
+    quran_refs: []
+    text_ar: فلما كان وقت الفجر من الليلة الثانية تبدى له ملك من الملائكة في صورة رجل فظنه يعقوب رجلا من الناس فأتاه يعقوب ليصارعه ويغالبه فظهر عليه يعقوب فيما يرى إلا أن الملك أصاب وركه فعرج يعقوب فلما أضاء الفجر قال له الملك ما اسمك قال يعقوب قال لا ينبغي أن تدعى بعد اليوم إلا إسرائيل فقال له يعقوب ومن أنت وما اسمك فذهب عنه فعلم أنه ملك من الملائكة وأصبح يعقوب وهو يعرج من رجله فلذلك لا يأكل بنو إسرائيل عرق النساء
+    text:
+      fr: 'Au moment de l''aube de la deuxième nuit, un des anges lui apparut sous la forme d''un homme. Yaʿqūb le prit pour un homme parmi les gens. Yaʿqūb vint à lui pour lutter avec lui et le vaincre, et Yaʿqūb eut le dessus sur lui, à ce qu''il semble, sauf que l''ange le toucha à la hanche, et Yaʿqūb boita. Quand l''aube éclaira, l''ange lui dit : Quel est ton nom ? Il dit : Yaʿqūb. Il dit : Il ne convient pas que tu sois appelé, après ce jour, autrement qu''Isrāʾīl. Yaʿqūb lui dit : Et toi, qui es-tu et quel est ton nom ? Il le quitta, et il sut que c''était un des anges. Au matin, Yaʿqūb boitait de la jambe. C''est pour cela que les fils d''Isrāʾīl ne mangent pas le nerf sciatique.'
+      en: 'At the time of dawn of the second night, one of the angels appeared to him in the form of a man. Ya''qub took him for a man among the people. Ya''qub came to him to wrestle with him and overcome him, and Ya''qub got the better of him, as it seemed, except that the angel struck his hip, and Ya''qub limped. When dawn lit up, the angel said to him: What is your name? He said: Ya''qub. He said: You should not be called, after this day, anything but Isra''il. Ya''qub said to him: And who are you, and what is your name? He left him, and he knew that he was one of the angels. In the morning, Ya''qub was limping on his leg. That is why the Children of Isra''il do not eat the sciatic nerve.'
+      id: 'Pada waktu fajar malam kedua, tampaklah kepadanya salah satu malaikat dalam rupa seorang laki-laki. Ya''qub mengiranya seorang manusia. Ya''qub mendatanginya untuk bergulat dan mengalahkannya, dan Ya''qub mengunggulinya menurut yang tampak, hanya saja malaikat itu mengenai pinggulnya, sehingga Ya''qub pincang. Ketika fajar terang, malaikat itu berkata kepadanya: Siapa namamu? Ia berkata: Ya''qub. Ia berkata: Tidak patut engkau dipanggil setelah hari ini kecuali Israil. Ya''qub berkata kepadanya: Dan siapa engkau, dan siapa namamu? Ia pergi meninggalkannya, maka Ya''qub mengetahui bahwa ia salah satu malaikat. Pagi harinya Ya''qub pincang kakinya. Karena itulah Bani Israil tidak memakan urat pangkal paha.'
+  - kind: text
+    folded: false
+    page: 196
+    quran_refs: []
+    text_ar: ورفع يعقوب عينيه فإذا أخوه عيصو قد أقبل في أربعمائة راجل فتقدم أمام أهله فلما رأى أخاه العيص سجد له سبع مرات وكانت هذه تحيتهم في ذلك الزمان وكان مشروعا لهم كما سجدت الملائكة لآدم تحية له وكما سجد أخوه يوسف وأبواه له كما سيأتي فلما رآه العيص تقدم اليه واحتضنه وقبله وبكى ورفع العيص عينيه ونظر الى النساء والصبيان فقال من أين لك هؤلاء فقال هؤلاء الذين وهب الله لعبدك فدنت الأمتان وبنوهما فسجدوا له ودنت ليا وبنوها فسجدوا له ودنت راحيل وابنها يوسف فخرّا سجدا له وعرض عليه أن يقبل هديته وألح عليه فقبلها ورجع العيص فتقدم أمامه ولحقه يعقوب بأهله وما معه من الانعام والمواشي والعبيد قاصدين جبال ساعير
+    text:
+      fr: 'Yaʿqūb leva les yeux, et voici que son frère ʿĪṣū arrivait avec quatre cents hommes à pied. Il s''avança devant les siens. Quand il vit son frère al-ʿĪṣ, il se prosterna devant lui sept fois. C''était leur salutation en ce temps-là, et cela leur était permis par la loi, comme les anges se prosternèrent devant Ādam pour le saluer, et comme les frères [la source écrit « son frère »] de Yūsuf et ses deux parents se prosternèrent devant lui, ainsi que cela viendra.
+
+
+        Quand al-ʿĪṣ le vit, il s''avança vers lui, l''étreignit, l''embrassa et pleura. Al-ʿĪṣ leva les yeux, regarda les femmes et les enfants et dit : D''où te viennent ceux-ci ? Il dit : Ceux-ci sont ceux qu''Allah a donnés à ton serviteur. Les deux servantes et leurs fils s''approchèrent et se prosternèrent devant lui. Liyā et ses fils s''approchèrent et se prosternèrent devant lui. Rāḥīl et son fils Yūsuf s''approchèrent et tombèrent prosternés devant lui. Il lui proposa d''accepter son présent et insista ; il l''accepta.
+
+
+        Al-ʿĪṣ s''en retourna et marcha devant lui. Yaʿqūb le suivit avec sa famille et ce qu''il avait de bêtes, de troupeaux et d''esclaves, en direction des montagnes de Sāʿīr.'
+      en: 'Ya''qub raised his eyes, and there was his brother ''Isu coming with four hundred men on foot. He went forward ahead of his family. When he saw his brother al-''Is, he prostrated before him seven times. This was their greeting in that time, and it was lawful for them, as the angels prostrated to Adam in greeting to him, and as the brothers [the source has "his brother"] of Yusuf and his two parents prostrated to him, as will come.
+
+
+        When al-''Is saw him, he came forward to him, embraced him, kissed him and wept. Al-''Is raised his eyes, looked at the women and the children and said: From where do you have these? He said: These are the ones whom Allah has given to your servant. The two maidservants and their sons came near and prostrated to him. Liya and her sons came near and prostrated to him. Rahil and her son Yusuf came near and fell down prostrate to him. He offered him his gift to accept and pressed him; he accepted it.
+
+
+        Al-''Is returned and went ahead of him. Ya''qub followed him with his family and what he had of livestock, herds and slaves, heading for the mountains of Sa''ir.'
+      id: 'Ya''qub mengangkat kedua matanya, dan ternyata saudaranya, ''Ishu, datang bersama empat ratus orang yang berjalan kaki. Ia maju di depan keluarganya. Ketika melihat saudaranya, al-''Ish, ia bersujud kepadanya tujuh kali. Itulah penghormatan mereka pada zaman itu, dan hal itu disyariatkan bagi mereka, sebagaimana para malaikat bersujud kepada Adam sebagai penghormatan kepadanya, dan sebagaimana saudara-saudara [dalam sumber tertulis "saudaranya"] Yusuf dan kedua orang tuanya bersujud kepadanya, sebagaimana akan disebutkan.
+
+
+        Ketika al-''Ish melihatnya, ia maju kepadanya, memeluknya, menciumnya, dan menangis. Al-''Ish mengangkat kedua matanya, memandang para perempuan dan anak-anak, lalu berkata: Dari mana engkau memperoleh mereka ini? Ia berkata: Mereka inilah yang Allah karuniakan kepada hambamu. Kedua hamba perempuan dan anak-anak mereka mendekat dan bersujud kepadanya. Liya dan anak-anaknya mendekat dan bersujud kepadanya. Rahil dan putranya, Yusuf, mendekat dan tersungkur sujud kepadanya. Ya''qub menawarkan kepadanya agar menerima hadiahnya dan mendesaknya, maka ia menerimanya.
+
+
+        Al-''Ish kembali dan berjalan di depannya. Ya''qub mengikutinya dengan keluarganya dan apa yang ada padanya berupa ternak, kawanan, dan hamba sahaya, menuju pegunungan Sa''ir.'
+  quiz:
+  - block: 0
+    question:
+      ar: بم أوحى الله إلى يعقوب؟
+      fr: Que révéla Allah à Yaʿqūb ?
+      en: What did Allah reveal to Ya'qub?
+      id: Apa yang Allah wahyukan kepada Ya'qub?
+    options:
+      ar:
+      - أن يرجع إلى بلاد أبيه
+      - أن يبني سفينة
+      - أن يسكن مصر
+      - أن يبقى عند خاله
+      fr:
+      - De retourner au pays de son père
+      - De bâtir un bateau
+      - De s'installer en Égypte
+      - De rester chez son oncle
+      en:
+      - To return to the land of his father
+      - To build a ship
+      - To settle in Egypt
+      - To stay with his uncle
+      id:
+      - Kembali ke negeri ayahnya
+      - Membangun kapal
+      - Menetap di Mesir
+      - Tetap di tempat pamannya
+  - block: 2
+    question:
+      ar: ماذا فعل يعقوب لما خاف من أخيه؟
+      fr: Que fit Yaʿqūb quand il eut peur de son frère ?
+      en: What did Ya'qub do when he feared his brother?
+      id: Apa yang dilakukan Ya'qub ketika takut kepada saudaranya?
+    options:
+      ar:
+      - دعا الله وصلى له
+      - رجع إلى حران
+      - جمع جيشا
+      - اختبأ في كهف
+      fr:
+      - Il invoqua Allah et pria pour Lui
+      - Il retourna à Ḥarrān
+      - Il réunit une armée
+      - Il se cacha dans une grotte
+      en:
+      - He called on Allah and prayed to Him
+      - He returned to Harran
+      - He gathered an army
+      - He hid in a cave
+      id:
+      - Berdoa kepada Allah dan salat kepada-Nya
+      - Kembali ke Harran
+      - Mengumpulkan pasukan
+      - Bersembunyi di gua
+  - block: 4
+    question:
+      ar: ماذا فعل العيص لما رأى أخاه؟
+      fr: Que fit al-ʿĪṣ quand il vit son frère ?
+      en: What did al-'Is do when he saw his brother?
+      id: Apa yang dilakukan al-'Ish ketika melihat saudaranya?
+    options:
+      ar:
+      - احتضنه وبكى
+      - أعرض عنه
+      - قاتله
+      - طرده من البلاد
+      fr:
+      - Il l'étreignit et pleura
+      - Il se détourna de lui
+      - Il le combattit
+      - Il le chassa du pays
+      en:
+      - He embraced him and wept
+      - He turned away from him
+      - He fought him
+      - He drove him out of the land
+      id:
+      - Memeluknya dan menangis
+      - Berpaling darinya
+      - Memeranginya
+      - Mengusirnya dari negeri
+- id: ishaq.05
+  title:
+    ar: بناء بيت المقدس
+    fr: La construction de Bayt al-Maqdis
+    en: The building of Bayt al-Maqdis
+    id: Pembangunan Baitul Maqdis
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 196
+    quran_refs: []
+    text_ar: فلما مر بساحور ابتنى له بيتا ولدوابّه ظلالا ثم مر على أورشليم قرية شخيم فنزل قبل القرية واشترى مزرعة شخيم بن جمور بمائة نعجة فضرب هنالك فسطاطه وابتنى ثم مذبحا فسماه إيل إله إسرائيل وأمره الله ببنائه ليستعلن له فيه * وهو بيت المقدس اليوم الّذي جدده بعد ذلك سليمان بن داود عليهما السلام وهو مكان الصخرة التي أعلمها بوضع الدهن عليها قبل ذلك كما ذكرنا أولا
+    text:
+      fr: Quand il passa à Sāḥūr, il se bâtit une maison et fit des abris pour ses bêtes. Puis il passa près de Jérusalem, le village de Shakhīm, et s'installa avant le village. Il acheta la terre de Shakhīm ibn Jamūr pour cent brebis, et y dressa sa tente. Puis il y bâtit un autel et le nomma Īl, le Dieu d'Isrāʾīl. Allah lui ordonna de le bâtir afin d'y être invoqué ouvertement. C'est aujourd'hui Bayt al-Maqdis, que Sulaymān ibn Dāwūd, sur eux deux la paix, rénova après cela. C'est l'endroit du rocher qu'il avait marqué auparavant en y mettant de l'huile, comme nous l'avons mentionné d'abord.
+      en: When he passed by Sahur, he built himself a house and shelters for his animals. Then he passed by Jerusalem, the village of Shakhim, and settled before the village. He bought the field of Shakhim ibn Jamur for a hundred ewes, and pitched his tent there. Then he built an altar there and named it Il, the God of Isra'il. Allah commanded him to build it so that He might be proclaimed openly in it. It is today Bayt al-Maqdis, which Sulayman ibn Dawud, peace be upon them both, renewed after that. It is the place of the rock that he had marked before by putting oil on it, as we mentioned at first.
+      id: Ketika melewati Sahur, ia membangun rumah untuk dirinya dan tempat bernaung untuk hewan-hewannya. Kemudian ia melewati Yerusalem, desa Syakhim, dan singgah sebelum desa itu. Ia membeli ladang Syakhim bin Jamur dengan seratus domba betina, lalu mendirikan kemahnya di sana. Kemudian ia membangun di sana sebuah mazbah dan menamainya Il, Tuhan Israil. Allah memerintahkannya membangunnya agar Dia disebut terang-terangan di dalamnya. Itulah Baitul Maqdis sekarang, yang diperbarui sesudah itu oleh Sulaiman bin Dawud 'alaihimassalam. Itulah tempat batu besar yang telah ia tandai sebelumnya dengan membubuhkan minyak padanya, sebagaimana telah kami sebutkan di awal.
+  - kind: israiliyyat
+    folded: true
+    page: 197
+    quran_refs: []
+    text_ar: وذكر أهل الكتاب هنا قصة دينا بنت يعقوب بنت ليا وما كان من أمرها مع شخيم بن جمور الّذي قهرها على نفسها وأدخلها منزله ثم خطبها عن أبيها وإخوتها فقال إخوتها إلا أن تختتنوا كلكم فنصاهركم وتصاهرونا فانا لا نصاهر قوما غلفا فأجابوهم إلى ذلك واختتنوا كلهم فلما كان اليوم الثالث واشتد وجعهم من ألم الختان مال عليهم بنو يعقوب فقتلوهم عن آخرهم وقتلوا شخيما وأباه جمور لقبيح ما صنعوا اليهم مضافا إلى كفرهم وما كانوا يعبدونه من أصنامهم فلهذا قتلهم بنو يعقوب وأخذوا أموالهم غنيمة *
+    text:
+      fr: 'Les gens du Livre ont mentionné ici l''histoire de Dīnā bint Yaʿqūb, la fille de Liyā, et ce qui lui arriva avec Shakhīm ibn Jamūr, qui la contraignit et la fit entrer dans sa demeure, puis la demanda en mariage à son père et à ses frères. Ses frères dirent : Non, à moins que vous ne vous fassiez tous circoncire ; nous nous allierons alors à vous par le mariage, et vous à nous, car nous ne nous allions pas à des gens incirconcis. Ils acceptèrent et se firent tous circoncire. Le troisième jour, quand leur souffrance fut vive à cause de la circoncision, les fils de Yaʿqūb se jetèrent sur eux et les tuèrent jusqu''au dernier. Ils tuèrent Shakhīm et son père Jamūr, pour la laideur de ce qu''ils leur avaient fait, à quoi s''ajoutaient leur mécréance et les idoles qu''ils adoraient. C''est pour cela que les fils de Yaʿqūb les tuèrent et prirent leurs biens en butin.'
+      en: 'The people of the Book mentioned here the story of Dina bint Ya''qub, the daughter of Liya, and what happened to her with Shakhim ibn Jamur, who forced her and took her into his house, then asked for her in marriage from her father and her brothers. Her brothers said: No, unless all of you are circumcised; then we will join with you in marriage and you with us, for we do not join in marriage with uncircumcised people. They agreed and were all circumcised. On the third day, when their pain was intense from the circumcision, the sons of Ya''qub fell upon them and killed them to the last. They killed Shakhim and his father Jamur, for the ugliness of what they had done to them, added to their disbelief and the idols that they worshipped. That is why the sons of Ya''qub killed them and took their wealth as spoils.'
+      id: 'Ahli Kitab menyebutkan di sini kisah Dina binti Ya''qub, putri Liya, dan apa yang terjadi padanya dengan Syakhim bin Jamur, yang memaksanya dan memasukkannya ke rumahnya, kemudian melamarnya kepada ayah dan saudara-saudaranya. Saudara-saudaranya berkata: Tidak, kecuali kalian semua berkhitan; maka kami menikahkan dengan kalian dan kalian dengan kami, karena kami tidak berbesan dengan kaum yang tidak berkhitan. Mereka menyetujuinya dan semuanya berkhitan. Pada hari ketiga, ketika rasa sakit mereka hebat karena khitan, anak-anak Ya''qub menyerang mereka dan membunuh mereka semuanya. Mereka membunuh Syakhim dan ayahnya, Jamur, karena buruknya apa yang mereka perbuat terhadap mereka, ditambah kekafiran mereka dan berhala-berhala yang mereka sembah. Karena itulah anak-anak Ya''qub membunuh mereka dan mengambil harta mereka sebagai rampasan.'
+  - kind: text
+    folded: false
+    page: 197
+    quran_refs: []
+    text_ar: ثم حملت راحيل فولدت غلاما وهو بنيامين الا أنها جهدت في طلقها به جهدا شديدا وماتت عقيبه فدفنها يعقوب في أفراث وهي بيت لحم وصنع يعقوب على قبرها حجرا وهي الحجارة المعروفة بقبر راحيل الى اليوم *
+    text:
+      fr: Puis Rāḥīl conçut et mit au monde un garçon, qui est Binyāmīn. Mais elle souffrit beaucoup en l'enfantant et mourut aussitôt après. Yaʿqūb l'enterra à Afrāth, qui est Bethléem. Yaʿqūb mit sur sa tombe une pierre ; ce sont les pierres connues comme la tombe de Rāḥīl jusqu'à ce jour.
+      en: Then Rahil conceived and gave birth to a boy, who is Binyamin. But she suffered greatly in her labour with him and died just after it. Ya'qub buried her in Afrath, which is Bethlehem. Ya'qub put a stone on her grave; these are the stones known as the grave of Rahil to this day.
+      id: Kemudian Rahil mengandung dan melahirkan seorang anak laki-laki, yaitu Binyamin. Tetapi ia sangat payah ketika melahirkannya dan meninggal sesudahnya. Ya'qub memakamkannya di Afrats, yaitu Betlehem. Ya'qub meletakkan sebuah batu di atas makamnya; itulah batu-batu yang dikenal sebagai makam Rahil sampai hari ini.
+  - kind: text
+    folded: false
+    page: 197
+    quran_refs: []
+    text_ar: وكان أولاد يعقوب الذكور اثنى عشر رجلا فمن ليا روبيل وشمعون ولاوى ويهوذا وايساخر وزايلون ومن راحيل يوسف وبنيامين ومن أمة راحيل دان ونفتالى ومن أمة ليا جاد وأشير عليهم السلام وجاء يعقوب إلى أبيه إسحاق فأقام عنده بقرية حبرون التي في أرض كنعان حيث كان يسكن إبراهيم ثم مرض إسحاق ومات عن مائة وثمانين سنة ودفنه ابناه العيص ويعقوب مع أبيه إبراهيم الخليل في المغارة التي اشتراها كما قدمنا
+    text:
+      fr: 'Les fils de Yaʿqūb étaient douze hommes. De Liyā : Rūbīl, Shamʿūn, Lāwī, Yahūdhā, Īsākhar et Zāyilūn [ailleurs : Zābilūn]. De Rāḥīl : Yūsuf et Binyāmīn. De la servante de Rāḥīl : Dān et Naftālī. De la servante de Liyā : Jād et Ashīr. Sur eux la paix.
+
+
+        Yaʿqūb vint chez son père Isḥāq et demeura auprès de lui dans le village de Ḥabrūn, dans la terre de Kanʿān, là où habitait Ibrāhīm. Puis Isḥāq tomba malade et mourut à cent quatre-vingts ans. Ses deux fils, al-ʿĪṣ et Yaʿqūb, l''enterrèrent avec son père Ibrāhīm, l''ami intime, dans la grotte qu''il avait achetée, comme nous l''avons déjà dit.'
+      en: 'The sons of Ya''qub were twelve men. From Liya: Rubil, Sham''un, Lawi, Yahudha, Isakhar and Zayilun [elsewhere: Zabilun]. From Rahil: Yusuf and Binyamin. From the maidservant of Rahil: Dan and Naftali. From the maidservant of Liya: Jad and Ashir. Peace be upon them.
+
+
+        Ya''qub came to his father Ishaq and stayed with him in the village of Habrun, in the land of Kan''an, where Ibrahim used to live. Then Ishaq fell ill and died at a hundred and eighty years. His two sons, al-''Is and Ya''qub, buried him with his father Ibrahim, the close friend, in the cave that he had bought, as we said before.'
+      id: 'Anak-anak laki-laki Ya''qub berjumlah dua belas orang. Dari Liya: Rubil, Syam''un, Lawi, Yahudza, Isakhar, dan Zayilun [di tempat lain: Zabilun]. Dari Rahil: Yusuf dan Binyamin. Dari hamba perempuan Rahil: Dan dan Naftali. Dari hamba perempuan Liya: Jad dan Asyir. ''Alaihimussalam.
+
+
+        Ya''qub datang kepada ayahnya, Ishaq, dan tinggal bersamanya di desa Habrun di tanah Kan''an, tempat Ibrahim dahulu tinggal. Kemudian Ishaq sakit dan meninggal pada umur seratus delapan puluh tahun. Kedua putranya, al-''Ish dan Ya''qub, memakamkannya bersama ayahnya, Ibrahim al-Khalil, di gua yang ia beli, sebagaimana telah kami sampaikan.'
+  quiz:
+  - block: 0
+    question:
+      ar: من جدد بيت المقدس بعد يعقوب؟
+      fr: Qui rénova Bayt al-Maqdis après Yaʿqūb ?
+      en: Who renewed Bayt al-Maqdis after Ya'qub?
+      id: Siapa yang memperbarui Baitul Maqdis sesudah Ya'qub?
+    options:
+      ar:
+      - سليمان بن داود
+      - يوسف
+      - إسماعيل
+      - شعيب
+      fr:
+      - Sulaymān ibn Dāwūd
+      - Yūsuf
+      - Ismāʿīl
+      - Shuʿayb
+      en:
+      - Sulayman ibn Dawud
+      - Yusuf
+      - Isma'il
+      - Shu'ayb
+      id:
+      - Sulaiman bin Dawud
+      - Yusuf
+      - Isma'il
+      - Syu'aib
+  - block: 3
+    question:
+      ar: كم كان أولاد يعقوب الذكور؟
+      fr: Combien Yaʿqūb avait-il de fils ?
+      en: How many sons did Ya'qub have?
+      id: Berapa anak laki-laki Ya'qub?
+    options:
+      ar:
+      - اثنا عشر
+      - سبعة
+      - عشرة
+      - ثلاثة
+      fr:
+      - Douze
+      - Sept
+      - Dix
+      - Trois
+      en:
+      - Twelve
+      - Seven
+      - Ten
+      - Three
+      id:
+      - Dua belas
+      - Tujuh
+      - Sepuluh
+      - Tiga
+  - block: 3
+    question:
+      ar: مع من دفن إسحاق؟
+      fr: Avec qui Isḥāq fut-il enterré ?
+      en: With whom was Ishaq buried?
+      id: Bersama siapa Ishaq dimakamkan?
+    options:
+      ar:
+      - مع أبيه إبراهيم
+      - مع أخيه إسماعيل
+      - مع راحيل
+      - مع لوط
+      fr:
+      - Avec son père Ibrāhīm
+      - Avec son frère Ismāʿīl
+      - Avec Rāḥīl
+      - Avec Lūṭ
+      en:
+      - With his father Ibrahim
+      - With his brother Isma'il
+      - With Rahil
+      - With Lut
+      id:
+      - Bersama ayahnya, Ibrahim
+      - Bersama saudaranya, Isma'il
+      - Bersama Rahil
+      - Bersama Luth

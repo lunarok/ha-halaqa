@@ -1,0 +1,1490 @@
+format: halaqa-anbiya/1
+prophet:
+  id: lut
+  order: 7
+  title:
+    ar: لوط عليه السلام
+    fr: Lut (Loth)
+    en: Lut (Lot)
+    id: Luth
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 1, p. 175-183, Le Caire 1348 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-27'
+    license: CC-BY-SA-4.0
+episodes:
+- id: lut.01
+  title:
+    ar: قوم لوط
+    fr: Le peuple de Lūṭ
+    en: The people of Lut
+    id: Kaum Luth
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 175
+    quran_refs: []
+    text_ar: §قصة قوم لوط§ ومما وقع في حياة إبراهيم الخليل من الأمور العظيمة قصة قوم لوط عليه السلام وما حل بهم من النقمة العميمة وذلك أن لوطا بن هاران بن تارح وهو آزر كما تقدم ولوط ابن أخى إبراهيم الخليل فإبراهيم وهاران وناحور اخوة كما قدمنا
+    text:
+      fr: 'L''histoire du peuple de Lūṭ
+
+
+        Parmi les choses immenses qui arrivèrent du vivant d''Ibrāhīm, l''ami intime, il y a l''histoire du peuple de Lūṭ, sur lui la paix, et le châtiment général qui s''abattit sur eux. Lūṭ est le fils de Hārān ibn Tāraḥ, qui est Āzar, comme on l''a vu. Lūṭ est le fils du frère d''Ibrāhīm, l''ami intime, car Ibrāhīm, Hārān et Nāḥūr étaient frères, comme nous l''avons dit.'
+      en: 'The story of the people of Lut
+
+
+        Among the immense things that happened in the lifetime of Ibrahim, the close friend, is the story of the people of Lut, upon him be peace, and the general punishment that came down on them. Lut is the son of Haran ibn Tarah, who is Azar, as was said before. Lut is the son of the brother of Ibrahim, the close friend, for Ibrahim, Haran and Nahur were brothers, as we said.'
+      id: 'Kisah kaum Luth
+
+
+        Di antara perkara besar yang terjadi pada masa hidup Ibrahim al-Khalil adalah kisah kaum Luth ''alaihissalam dan hukuman menyeluruh yang menimpa mereka. Luth adalah putra Haran bin Tarah, yaitu Azar, sebagaimana telah lalu. Luth adalah putra saudara Ibrahim al-Khalil, karena Ibrahim, Haran, dan Nahur bersaudara, sebagaimana telah kami kemukakan.'
+  - kind: discussion
+    folded: true
+    page: 176
+    quran_refs: []
+    text_ar: ويقال إن هاران هذا هو الّذي بنى حران * وهذا ضعيف لمخالفته ما بأيدي أهل الكتاب والله أعلم *
+    text:
+      fr: On dit que c'est ce Hārān qui bâtit Ḥarrān. C'est un avis faible, car il contredit ce qu'ont les gens du Livre. Allah sait mieux.
+      en: It is said that this Haran is the one who built Harran. This is a weak view, because it contradicts what the People of the Book have. Allah knows best.
+      id: Dikatakan bahwa Haran inilah yang membangun Harran. Ini lemah karena menyelisihi apa yang ada pada Ahli Kitab. Allah lebih mengetahui.
+  - kind: text
+    folded: false
+    page: 176
+    quran_refs:
+    - 7:80-81
+    - 7:82-84
+    text_ar: وكان لوط قد نزح عن محلة عمه الخليل عليهما السلام بامره له وأذنه فنزل بمدينة سدوم من أرض غور زغر وكان أم تلك المحلة ولها أرض ومعتملات وقرى مضافة اليها ولها أهل من افجر الناس واكفرهم واسوأهم طوية وأرداهم سريرة وسيرة يقطعون السبيل ويأتون في ناديهم المنكر ولا يتناهون عن منكر فعلوه لبئس ما كانوا يفعلون ابتدعوا فاحشة لم يسبقهم اليها أحد من بنى آدم وهي إتيان الذكران من العالمين وترك ما خلق الله من النسوان لعباده الصالحين فدعاهم لوط الى عبادة الله تعالى وحده لا شريك له ونهاهم عن تعاطى هذه المحرمات والفواحش المنكرات والأفاعيل المستقبحات فتمادوا على ضلالهم وطغيانهم واستمروا على فجورهم وكفرانهم فأحل الله بهم من البأس الّذي لا يرد ما لم يكن في خلدهم وحسبانهم وجعلهم مثلة في العالمين وعبرة يتعظ بها الألباء من العالمين ولهذا ذكر الله تعالى قصتهم في غير ما موضع من كتابه المبين فقال تعالى في سورة الأعراف ﴿وَلُوطاً إِذْ قالَ لِقَوْمِهِ أَتَأْتُونَ الْفاحِشَةَ ما سَبَقَكُمْ بِها مِنْ أَحَدٍ مِنَ الْعالَمِينَ * إِنَّكُمْ لَتَأْتُونَ الرِّجالَ شَهْوَةً مِنْ دُونِ النِّساءِ بَلْ أَنْتُمْ قَوْمٌ مُسْرِفُونَ﴾. ﴿* وَما كانَ جَوابَ قَوْمِهِ إِلاّ أَنْ قالُوا أَخْرِجُوهُمْ مِنْ قَرْيَتِكُمْ إِنَّهُمْ أُناسٌ يَتَطَهَّرُونَ * فَأَنْجَيْناهُ وَأَهْلَهُ إِلاَّ اِمْرَأَتَهُ كانَتْ مِنَ الْغابِرِينَ * وَأَمْطَرْنا عَلَيْهِمْ مَطَراً فَانْظُرْ كَيْفَ كانَ عاقِبَةُ الْمُجْرِمِينَ﴾
+    text:
+      fr: 'Lūṭ avait quitté le lieu de son oncle paternel, l''ami intime, sur eux deux la paix, sur son ordre et avec sa permission. Il s''installa dans la ville de Sodome, dans la terre du Ghawr de Zughar. C''était la métropole de cette contrée ; elle avait des terres, des cultures et des villages qui en dépendaient. Ses habitants étaient parmi les plus pervers des gens, les plus mécréants, les pires d''intention et les plus vils dans leur for intérieur et leur conduite. Ils coupaient le chemin et commettaient le blâmable dans leur assemblée, et ne s''interdisaient pas les uns aux autres le mal qu''ils commettaient. Quel mal que ce qu''ils faisaient !
+
+
+        Ils inventèrent une turpitude que nul des enfants d''Ādam n''avait commise avant eux : aller aux mâles, parmi tous les êtres, et délaisser les femmes qu''Allah a créées pour Ses serviteurs vertueux. Lūṭ les appela à adorer Allah le Très-Haut seul, sans associé, et leur interdit de s''adonner à ces choses interdites, à ces turpitudes blâmables et à ces actes détestables. Mais ils persistèrent dans leur égarement et leur rébellion, et continuèrent dans leur perversité et leur mécréance. Allah fit alors descendre sur eux, de Sa rigueur qui n''est pas repoussée, ce qui n''était ni dans leur esprit ni dans leurs calculs. Il fit d''eux un exemple parmi les mondes et une leçon dont s''instruisent les gens sensés parmi les mondes. C''est pourquoi Allah le Très-Haut a mentionné leur histoire à plus d''un endroit de Son Livre évident. Le Très-Haut a dit, dans la sourate al-Aʿrāf : {Et Lūṭ, quand il dit à son peuple : Commettez-vous la turpitude que nul au monde n''a commise avant vous ? Vous allez aux hommes par désir au lieu des femmes. Vous êtes plutôt un peuple outrancier. La réponse de son peuple ne fut que de dire : Expulsez-les de votre cité. Ce sont des gens qui se veulent purs. Nous le sauvâmes, lui et sa famille, sauf sa femme, qui fut du nombre de ceux qui restèrent. Nous fîmes tomber sur eux une pluie. Regarde donc quelle fut la fin des criminels}.'
+      en: 'Lut had left the place of his paternal uncle, the close friend, upon them both be peace, at his command and with his permission. He settled in the town of Sodom, in the land of the Ghawr of Zughar. It was the chief town of that region; it had land, farms and villages attached to it. Its people were among the most wicked of people, the most disbelieving, the worst in intention and the vilest in their inner selves and their conduct. They cut off the road and committed what is wrong in their gathering, and did not forbid one another the wrong they did. How evil was what they used to do!
+
+
+        They invented an indecency that none of the children of Adam had committed before them: going to the males, of all beings, and leaving the women whom Allah created for His righteous servants. Lut called them to worship Allah the Exalted alone, without partner, and forbade them to engage in these forbidden things, these shameful indecencies and these detestable acts. But they persisted in their error and their rebellion, and continued in their wickedness and their disbelief. So Allah brought down on them, of His might that is not turned back, what was neither in their minds nor in their reckoning. He made of them an example among the worlds and a lesson from which people of understanding in the worlds take heed. That is why Allah the Exalted mentioned their story in more than one place in His clear Book. The Exalted said, in Surat al-A''raf: {And Lut, when he said to his people: Do you commit the indecency that no one in the worlds committed before you? You go to men in desire instead of women. Rather, you are a people who go to excess. The answer of his people was only to say: Drive them out of your town. They are people who keep themselves pure. So We saved him and his family, except his wife, who was one of those who stayed behind. We rained down on them a rain. See, then, how the end of the criminals was}.'
+      id: 'Luth telah pindah dari tempat pamannya, al-Khalil ''alaihimassalam, atas perintah dan izinnya. Ia tinggal di kota Sodom di negeri Ghaur Zughar. Kota itu adalah induk daerah tersebut; ia mempunyai tanah, lahan garapan, dan kampung-kampung yang termasuk wilayahnya. Penduduknya termasuk manusia yang paling durhaka, paling kafir, paling buruk niatnya, dan paling hina batin serta perilakunya. Mereka menyamun di jalan dan mengerjakan kemungkaran di tempat pertemuan mereka, dan tidak saling melarang kemungkaran yang mereka perbuat. Sungguh amat buruk apa yang mereka kerjakan!
+
+
+        Mereka mengadakan perbuatan keji yang belum pernah dilakukan seorang pun dari anak Adam sebelum mereka, yaitu mendatangi laki-laki di antara manusia dan meninggalkan perempuan yang diciptakan Allah bagi hamba-hamba-Nya yang saleh. Luth menyeru mereka agar beribadah kepada Allah Ta''ala saja, tidak ada sekutu bagi-Nya, dan melarang mereka melakukan perkara-perkara haram ini, kekejian yang mungkar, dan perbuatan yang buruk. Namun mereka terus dalam kesesatan dan kezaliman mereka, dan tetap dalam kedurhakaan dan kekafiran mereka. Maka Allah menimpakan kepada mereka siksa-Nya yang tidak dapat ditolak, yang tidak terlintas dalam benak dan perhitungan mereka. Dia menjadikan mereka contoh di seluruh alam dan pelajaran yang diambil oleh orang-orang berakal di seluruh alam. Karena itu Allah Ta''ala menyebutkan kisah mereka di lebih dari satu tempat dalam Kitab-Nya yang nyata. Allah Ta''ala berfirman dalam surah al-A''raf: {Dan Luth, ketika ia berkata kepada kaumnya: Apakah kalian mengerjakan perbuatan keji yang belum pernah dikerjakan seorang pun sebelum kalian di alam semesta? Sungguh kalian mendatangi laki-laki dengan syahwat, bukan perempuan. Bahkan kalian adalah kaum yang melampaui batas. Jawaban kaumnya tidak lain hanyalah berkata: Usirlah mereka dari negeri kalian. Sesungguhnya mereka orang-orang yang menyucikan diri. Maka Kami selamatkan dia dan keluarganya, kecuali istrinya; ia termasuk orang-orang yang tertinggal. Dan Kami hujani mereka dengan hujan. Maka perhatikanlah bagaimana kesudahan orang-orang yang berdosa}.'
+  quiz:
+  - block: 0
+    question:
+      ar: من هو لوط بالنسبة لإبراهيم؟
+      fr: Qui est Lūṭ pour Ibrāhīm ?
+      en: Who is Lut to Ibrahim?
+      id: Siapakah Luth bagi Ibrahim?
+    options:
+      ar:
+      - ابن أخيه
+      - ابنه
+      - أخوه
+      - عمه
+      fr:
+      - Le fils de son frère
+      - Son fils
+      - Son frère
+      - Son oncle
+      en:
+      - His brother's son
+      - His son
+      - His brother
+      - His uncle
+      id:
+      - Putra saudaranya
+      - Putranya
+      - Saudaranya
+      - Pamannya
+  - block: 2
+    question:
+      ar: في أي مدينة نزل لوط؟
+      fr: Dans quelle ville Lūṭ s'installa-t-il ?
+      en: In which town did Lut settle?
+      id: Di kota manakah Luth tinggal?
+    options:
+      ar:
+      - سدوم
+      - بابل
+      - مكة
+      - دمشق
+      fr:
+      - Sodome
+      - Babel
+      - La Mecque
+      - Damas
+      en:
+      - Sodom
+      - Babel
+      - Mecca
+      - Damascus
+      id:
+      - Sodom
+      - Babil
+      - Makkah
+      - Damaskus
+  - block: 2
+    question:
+      ar: ماذا كان قوم لوط يفعلون في الطريق؟
+      fr: Que faisait le peuple de Lūṭ sur les chemins ?
+      en: What did the people of Lut do on the roads?
+      id: Apa yang dilakukan kaum Luth di jalan?
+    options:
+      ar:
+      - يقطعون السبيل
+      - يطعمون المسافرين
+      - يبيعون الثمار
+      - يحفرون الآبار
+      fr:
+      - Ils coupaient le chemin
+      - Ils nourrissaient les voyageurs
+      - Ils vendaient des fruits
+      - Ils creusaient des puits
+      en:
+      - They cut off the road
+      - They fed travellers
+      - They sold fruit
+      - They dug wells
+      id:
+      - Menyamun
+      - Memberi makan musafir
+      - Menjual buah-buahan
+      - Menggali sumur
+- id: lut.02
+  title:
+    ar: القصة في القرآن
+    fr: L'histoire dans le Coran
+    en: The story in the Quran
+    id: Kisahnya dalam Al-Qur'an
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 176
+    quran_refs:
+    - 11:69-83
+    text_ar: وقال تعالى في سورة هود ﴿وَلَقَدْ جاءَتْ رُسُلُنا إِبْراهِيمَ بِالْبُشْرى قالُوا سَلاماً قالَ سَلامٌ فَما لَبِثَ أَنْ جاءَ بِعِجْلٍ حَنِيذٍ * فَلَمّا رَأى أَيْدِيَهُمْ لا تَصِلُ إِلَيْهِ نَكِرَهُمْ وَأَوْجَسَ مِنْهُمْ خِيفَةً قالُوا لا تَخَفْ إِنّا أُرْسِلْنا إِلى قَوْمِ لُوطٍ * وَاِمْرَأَتُهُ قائِمَةٌ فَضَحِكَتْ فَبَشَّرْناها بِإِسْحاقَ وَمِنْ وَراءِ إِسْحاقَ يَعْقُوبَ * قالَتْ يا وَيْلَتى أَأَلِدُ وَأَنَا عَجُوزٌ وَهذا بَعْلِي شَيْخاً إِنَّ هذا لَشَيْءٌ عَجِيبٌ * قالُوا أَتَعْجَبِينَ مِنْ أَمْرِ اللهِ رَحْمَتُ اللهِ وَبَرَكاتُهُ عَلَيْكُمْ أَهْلَ الْبَيْتِ إِنَّهُ حَمِيدٌ مَجِيدٌ * فَلَمّا ذَهَبَ عَنْ إِبْراهِيمَ الرَّوْعُ وَجاءَتْهُ الْبُشْرى يُجادِلُنا فِي قَوْمِ لُوطٍ * إِنَّ إِبْراهِيمَ لَحَلِيمٌ أَوّاهٌ مُنِيبٌ * يا إِبْراهِيمُ أَعْرِضْ عَنْ هذا إِنَّهُ قَدْ جاءَ أَمْرُ رَبِّكَ. وَإِنَّهُمْ آتِيهِمْ عَذابٌ غَيْرُ مَرْدُودٍ * وَلَمّا جاءَتْ رُسُلُنا لُوطاً سِيءَ بِهِمْ وَضاقَ بِهِمْ ذَرْعاً. وَقالَ هذا يَوْمٌ عَصِيبٌ * وَجاءَهُ قَوْمُهُ يُهْرَعُونَ إِلَيْهِ. وَمِنْ قَبْلُ كانُوا يَعْمَلُونَ السَّيِّئاتِ. قالَ يا قَوْمِ هؤُلاءِ بَناتِي هُنَّ أَطْهَرُ لَكُمْ فَاتَّقُوا اللهَ وَلا تُخْزُونِ فِي ضَيْفِي أَلَيْسَ مِنْكُمْ رَجُلٌ رَشِيدٌ * قالُوا لَقَدْ عَلِمْتَ ما لَنا فِي بَناتِكَ مِنْ حَقٍّ وَإِنَّكَ لَتَعْلَمُ ما نُرِيدُ * قالَ لَوْ أَنَّ لِي بِكُمْ قُوَّةً أَوْ آوِي إِلى رُكْنٍ شَدِيدٍ * قالُوا يا لُوطُ إِنّا رُسُلُ رَبِّكَ لَنْ يَصِلُوا إِلَيْكَ فَأَسْرِ بِأَهْلِكَ بِقِطْعٍ مِنَ اللَّيْلِ وَلا يَلْتَفِتْ مِنْكُمْ أَحَدٌ إِلاَّ اِمْرَأَتَكَ إِنَّهُ مُصِيبُها ما أَصابَهُمْ إِنَّ مَوْعِدَهُمُ الصُّبْحُ أَلَيْسَ الصُّبْحُ بِقَرِيبٍ * فَلَمّا جاءَ أَمْرُنا جَعَلْنا عالِيَها سافِلَها وَأَمْطَرْنا عَلَيْها حِجارَةً مِنْ سِجِّيلٍ مَنْضُودٍ * مُسَوَّمَةً عِنْدَ رَبِّكَ وَما هِيَ مِنَ الظّالِمِينَ بِبَعِيدٍ﴾
+    text:
+      fr: 'Et le Très-Haut a dit, dans la sourate Hūd : {Nos messagers vinrent à Ibrāhīm avec la bonne nouvelle. Ils dirent : Paix. Il dit : Paix. Et il ne tarda pas à apporter un veau rôti. Quand il vit que leurs mains ne s''en approchaient pas, il les trouva étranges et en ressentit de la peur. Ils dirent : N''aie pas peur. Nous sommes envoyés au peuple de Lūṭ. Sa femme était debout, et elle rit. Nous lui annonçâmes alors la bonne nouvelle d''Isḥāq, et après Isḥāq, de Yaʿqūb. Elle dit : Malheur à moi ! Vais-je enfanter, alors que je suis une vieille femme et que voici mon mari, un vieillard ? C''est là une chose étonnante. Ils dirent : T''étonnes-tu de l''ordre d''Allah ? Que la miséricorde d''Allah et Ses bénédictions soient sur vous, gens de la maison. Il est digne de louange et de gloire. Quand la frayeur eut quitté Ibrāhīm et que la bonne nouvelle lui fut venue, il discuta avec Nous au sujet du peuple de Lūṭ. Ibrāhīm était indulgent, implorant, repentant. Ô Ibrāhīm, détourne-toi de cela. L''ordre de ton Seigneur est venu, et il leur vient un châtiment qui ne sera pas repoussé. Quand Nos messagers vinrent à Lūṭ, il fut affligé à cause d''eux et se sentit impuissant à les protéger. Il dit : Voici un jour terrible. Son peuple vint à lui en accourant. Auparavant, ils faisaient déjà de mauvaises actions. Il dit : Ô mon peuple, voici mes filles, elles sont plus pures pour vous. Craignez donc Allah et ne me couvrez pas de honte devant mes hôtes. N''y a-t-il pas parmi vous un homme droit ? Ils dirent : Tu sais bien que nous n''avons aucun droit sur tes filles, et tu sais très bien ce que nous voulons. Il dit : Si j''avais une force contre vous, ou si je pouvais m''abriter auprès d''un appui solide ! Ils dirent : Ô Lūṭ, nous sommes les messagers de ton Seigneur. Ils ne parviendront pas jusqu''à toi. Pars avec ta famille en une partie de la nuit, et que nul d''entre vous ne se retourne, sauf ta femme. Ce qui les atteindra l''atteindra. Leur rendez-vous est le matin. Le matin n''est-il pas proche ? Quand vint Notre ordre, Nous mîmes la cité sens dessus dessous et fîmes pleuvoir sur elle des pierres de sijjīl, en rangs serrés, marquées auprès de ton Seigneur. Et elle n''est pas loin des injustes}.'
+      en: 'And the Exalted said, in Surat Hud: {Our messengers came to Ibrahim with the good news. They said: Peace. He said: Peace. And he did not delay in bringing a roasted calf. When he saw that their hands did not reach for it, he found them strange and felt fear of them. They said: Do not be afraid. We have been sent to the people of Lut. His wife was standing, and she laughed. So We gave her the good news of Ishaq, and after Ishaq, of Ya''qub. She said: Woe to me! Shall I give birth when I am an old woman, and this is my husband, an old man? This is an astonishing thing. They said: Are you astonished at the command of Allah? The mercy of Allah and His blessings be upon you, people of the house. He is worthy of praise and glory. When the fright had left Ibrahim and the good news had come to him, he argued with Us about the people of Lut. Ibrahim was forbearing, imploring, turning back to Allah. O Ibrahim, turn away from this. The command of your Lord has come, and there is coming to them a punishment that will not be turned back. When Our messengers came to Lut, he was distressed because of them and felt unable to protect them. He said: This is a terrible day. His people came to him, rushing. Before that they had been doing evil deeds. He said: O my people, these are my daughters; they are purer for you. So fear Allah and do not disgrace me before my guests. Is there not among you one upright man? They said: You know well that we have no right to your daughters, and you know very well what we want. He said: If only I had strength against you, or could take shelter with a firm support! They said: O Lut, we are the messengers of your Lord. They will not reach you. Travel with your family in a part of the night, and let none of you turn round, except your wife. What strikes them will strike her. Their appointed time is the morning. Is not the morning near? When Our command came, We turned it upside down and rained down on it stones of sijjil, one after another, marked with your Lord. And it is not far from the wrongdoers}.'
+      id: 'Dan Allah Ta''ala berfirman dalam surah Hud: {Dan sungguh utusan-utusan Kami telah datang kepada Ibrahim dengan membawa kabar gembira. Mereka berkata: Salam. Ia berkata: Salam. Tidak lama kemudian ia membawa anak sapi yang dipanggang. Ketika ia melihat tangan mereka tidak menjamahnya, ia merasa aneh terhadap mereka dan merasa takut kepada mereka. Mereka berkata: Jangan takut. Sesungguhnya kami diutus kepada kaum Luth. Istrinya berdiri, lalu ia tertawa. Maka Kami sampaikan kepadanya kabar gembira tentang Ishaq, dan setelah Ishaq, Ya''qub. Ia berkata: Celaka aku! Apakah aku akan melahirkan padahal aku sudah tua, dan ini suamiku pun sudah tua? Sesungguhnya ini sesuatu yang mengherankan. Mereka berkata: Apakah engkau heran akan perintah Allah? Rahmat Allah dan berkah-Nya atas kalian, wahai ahlulbait. Sesungguhnya Dia Maha Terpuji lagi Mahamulia. Ketika rasa takut hilang dari Ibrahim dan kabar gembira telah datang kepadanya, ia berdebat dengan Kami tentang kaum Luth. Sesungguhnya Ibrahim itu penyantun, banyak mengadu kepada Allah, dan suka kembali kepada-Nya. Wahai Ibrahim, tinggalkanlah ini. Sesungguhnya telah datang perintah Tuhanmu, dan sesungguhnya mereka akan didatangi azab yang tidak dapat ditolak. Dan ketika utusan-utusan Kami datang kepada Luth, ia bersedih karena mereka dan merasa tidak berdaya melindungi mereka. Ia berkata: Ini hari yang amat sulit. Dan kaumnya datang kepadanya dengan bergegas. Sebelumnya mereka telah mengerjakan perbuatan-perbuatan buruk. Ia berkata: Wahai kaumku, inilah putri-putriku, mereka lebih suci bagi kalian. Maka bertakwalah kepada Allah dan janganlah mempermalukan aku di hadapan tamuku. Tidak adakah di antara kalian seorang laki-laki yang lurus? Mereka berkata: Sungguh engkau telah mengetahui bahwa kami tidak mempunyai hak atas putri-putrimu, dan sungguh engkau mengetahui apa yang kami inginkan. Ia berkata: Seandainya aku mempunyai kekuatan terhadap kalian, atau aku dapat berlindung kepada sandaran yang kukuh! Mereka berkata: Wahai Luth, sesungguhnya kami utusan-utusan Tuhanmu. Mereka tidak akan sampai kepadamu. Maka pergilah bersama keluargamu pada sebagian malam, dan janganlah ada seorang pun di antara kalian yang menoleh, kecuali istrimu. Sesungguhnya ia akan ditimpa apa yang menimpa mereka. Sesungguhnya waktu mereka adalah pagi hari. Bukankah pagi itu dekat? Maka ketika perintah Kami datang, Kami jungkirbalikkan negeri itu dan Kami hujani dengan batu-batu dari sijjil yang bertubi-tubi, yang diberi tanda di sisi Tuhanmu. Dan ia tidak jauh dari orang-orang yang zalim}.'
+  - kind: verses
+    folded: true
+    page: 176
+    quran_refs:
+    - 15:51-58
+    - 15:59-68
+    - 15:69-74
+    - 15:75-77
+    text_ar: وقال تعالى في سورة الحجر ﴿وَنَبِّئْهُمْ عَنْ ضَيْفِ إِبْراهِيمَ * إِذْ دَخَلُوا عَلَيْهِ فَقالُوا سَلاماً قالَ إِنّا مِنْكُمْ وَجِلُونَ * قالُوا لا تَوْجَلْ إِنّا نُبَشِّرُكَ بِغُلامٍ عَلِيمٍ * قالَ أَبَشَّرْتُمُونِي عَلى أَنْ مَسَّنِيَ الْكِبَرُ فَبِمَ تُبَشِّرُونَ * قالُوا بَشَّرْناكَ بِالْحَقِّ فَلا تَكُنْ مِنَ الْقانِطِينَ * قالَ وَمَنْ يَقْنَطُ مِنْ رَحْمَةِ رَبِّهِ إِلاَّ الضّالُّونَ * قالَ فَما خَطْبُكُمْ أَيُّهَا الْمُرْسَلُونَ * قالُوا إِنّا أُرْسِلْنا إِلى قَوْمٍ مُجْرِمِينَ﴾. ﴿* إِلاّ آلَ لُوطٍ إِنّا لَمُنَجُّوهُمْ أَجْمَعِينَ * إِلاَّ اِمْرَأَتَهُ قَدَّرْنا إِنَّها لَمِنَ الْغابِرِينَ * فَلَمّا جاءَ آلَ لُوطٍ الْمُرْسَلُونَ * قالَ إِنَّكُمْ قَوْمٌ مُنْكَرُونَ * قالُوا بَلْ جِئْناكَ بِما كانُوا فِيهِ يَمْتَرُونَ * وَأَتَيْناكَ بِالْحَقِّ وَإِنّا لَصادِقُونَ * فَأَسْرِ بِأَهْلِكَ بِقِطْعٍ مِنَ اللَّيْلِ وَاِتَّبِعْ أَدْبارَهُمْ وَلا يَلْتَفِتْ مِنْكُمْ أَحَدٌ وَاُمْضُوا حَيْثُ تُؤْمَرُونَ * وَقَضَيْنا إِلَيْهِ ذلِكَ الْأَمْرَ أَنَّ دابِرَ هؤُلاءِ مَقْطُوعٌ مُصْبِحِينَ * وَجاءَ أَهْلُ الْمَدِينَةِ يَسْتَبْشِرُونَ * قالَ إِنَّ هؤُلاءِ ضَيْفِي فَلا تَفْضَحُونِ﴾. ﴿* وَاِتَّقُوا اللهَ وَلا تُخْزُونِ * قالُوا أَوَلَمْ نَنْهَكَ عَنِ الْعالَمِينَ * قالَ هؤُلاءِ بَناتِي إِنْ كُنْتُمْ فاعِلِينَ * لَعَمْرُكَ إِنَّهُمْ لَفِي سَكْرَتِهِمْ يَعْمَهُونَ * فَأَخَذَتْهُمُ الصَّيْحَةُ مُشْرِقِينَ * فَجَعَلْنا عالِيَها سافِلَها وَأَمْطَرْنا عَلَيْهِمْ حِجارَةً مِنْ سِجِّيلٍ﴾. ﴿* إِنَّ فِي ذلِكَ لَآياتٍ لِلْمُتَوَسِّمِينَ * وَإِنَّها لَبِسَبِيلٍ مُقِيمٍ * إِنَّ فِي ذلِكَ لَآيَةً لِلْمُؤْمِنِينَ﴾
+    text:
+      fr: 'Et le Très-Haut a dit, dans la sourate al-Ḥijr : {Informe-les au sujet des hôtes d''Ibrāhīm, quand ils entrèrent chez lui et dirent : Paix. Il dit : Nous avons peur de vous. Ils dirent : N''aie pas peur. Nous t''annonçons la bonne nouvelle d''un garçon plein de science. Il dit : Me l''annoncez-vous alors que la vieillesse m''a touché ? Que m''annoncez-vous donc ? Ils dirent : Nous te l''annonçons en toute vérité. Ne sois donc pas du nombre de ceux qui désespèrent. Il dit : Et qui donc désespère de la miséricorde de son Seigneur, sinon les égarés ? Il dit : Quelle est donc votre affaire, ô envoyés ? Ils dirent : Nous avons été envoyés à un peuple criminel, sauf la famille de Lūṭ. Nous les sauverons tous, sauf sa femme. Nous avons décrété qu''elle serait du nombre de ceux qui restent. Quand les envoyés vinrent à la famille de Lūṭ, il dit : Vous êtes des gens inconnus. Ils dirent : Nous venons plutôt à toi avec ce dont ils doutaient. Nous t''apportons la vérité, et nous disons vrai. Pars avec ta famille en une partie de la nuit, et suis-les par derrière. Que nul d''entre vous ne se retourne, et allez là où l''on vous l''ordonne. Nous lui révélâmes cet arrêt : ceux-là seraient retranchés jusqu''au dernier au matin. Les gens de la ville vinrent en se réjouissant. Il dit : Ceux-ci sont mes hôtes, ne me déshonorez pas. Craignez Allah et ne me couvrez pas de honte. Ils dirent : Ne t''avions-nous pas interdit les gens ? Il dit : Voici mes filles, si vous devez agir. Par ta vie ! Ils erraient, aveuglés, dans leur ivresse. Le cri les saisit au lever du soleil. Nous mîmes la cité sens dessus dessous et fîmes pleuvoir sur eux des pierres de sijjīl. Il y a en cela des signes pour ceux qui observent. Elle se trouve sur un chemin qui demeure. Il y a en cela un signe pour les croyants}.'
+      en: 'And the Exalted said, in Surat al-Hijr: {And tell them about the guests of Ibrahim, when they entered upon him and said: Peace. He said: We are afraid of you. They said: Do not be afraid. We bring you good news of a boy of knowledge. He said: Do you give me good news when old age has touched me? Of what, then, do you give good news? They said: We give you good news in truth, so do not be one of those who despair. He said: And who despairs of the mercy of his Lord but those who are astray? He said: What, then, is your business, O messengers? They said: We have been sent to a criminal people, except the family of Lut. We shall save them all, except his wife. We have decreed that she will be one of those who stay behind. When the messengers came to the family of Lut, he said: You are unknown people. They said: Rather, we have come to you with what they were doubting. We have brought you the truth, and we are truthful. Travel with your family in a part of the night, and follow behind them. Let none of you turn round, and go where you are commanded. We made known to him this decree: that they would be cut off to the last by morning. The people of the town came, rejoicing. He said: These are my guests, so do not shame me. Fear Allah and do not disgrace me. They said: Did we not forbid you people? He said: These are my daughters, if you must act. By your life! They were wandering blindly in their drunkenness. So the cry seized them at sunrise. We turned it upside down and rained down on them stones of sijjil. There are signs in that for those who observe. It lies on a road that remains. There is a sign in that for the believers}.'
+      id: 'Dan Allah Ta''ala berfirman dalam surah al-Hijr: {Dan beritahukanlah kepada mereka tentang tamu-tamu Ibrahim, ketika mereka masuk kepadanya lalu berkata: Salam. Ia berkata: Sesungguhnya kami takut kepada kalian. Mereka berkata: Jangan takut. Sesungguhnya kami memberimu kabar gembira tentang seorang anak laki-laki yang berilmu. Ia berkata: Apakah kalian memberiku kabar gembira padahal usia tua telah menyentuhku? Maka tentang apa kalian memberi kabar gembira? Mereka berkata: Kami memberimu kabar gembira dengan benar, maka janganlah engkau termasuk orang-orang yang berputus asa. Ia berkata: Dan siapakah yang berputus asa dari rahmat Tuhannya selain orang-orang yang sesat? Ia berkata: Apakah urusan kalian, wahai para utusan? Mereka berkata: Sesungguhnya kami diutus kepada kaum yang berdosa, kecuali keluarga Luth. Sesungguhnya kami akan menyelamatkan mereka semuanya, kecuali istrinya. Kami telah menentukan bahwa ia termasuk orang-orang yang tertinggal. Maka ketika para utusan datang kepada keluarga Luth, ia berkata: Sesungguhnya kalian orang-orang yang tidak dikenal. Mereka berkata: Bahkan kami datang kepadamu membawa apa yang selalu mereka ragukan. Dan kami datang kepadamu dengan kebenaran, dan sesungguhnya kami benar. Maka pergilah bersama keluargamu pada sebagian malam, dan ikutilah mereka dari belakang. Janganlah ada seorang pun di antara kalian yang menoleh, dan teruslah ke tempat yang diperintahkan kepada kalian. Dan Kami wahyukan kepadanya ketetapan itu, bahwa mereka akan ditumpas sampai habis pada pagi hari. Dan penduduk kota itu datang dengan gembira. Ia berkata: Sesungguhnya mereka ini tamuku, maka janganlah kalian mempermalukan aku. Dan bertakwalah kepada Allah dan janganlah kalian menghinakan aku. Mereka berkata: Bukankah kami telah melarangmu dari orang-orang? Ia berkata: Inilah putri-putriku, jika kalian hendak berbuat. Demi umurmu! Sesungguhnya mereka terombang-ambing dalam kemabukan mereka. Maka suara keras menimpa mereka ketika matahari terbit. Maka Kami jungkirbalikkan negeri itu dan Kami hujani mereka dengan batu-batu dari sijjil. Sesungguhnya pada yang demikian itu ada tanda-tanda bagi orang-orang yang memperhatikan. Dan sesungguhnya negeri itu berada di jalan yang tetap ada. Sesungguhnya pada yang demikian itu ada tanda bagi orang-orang yang beriman}.'
+  - kind: verses
+    folded: true
+    page: 177
+    quran_refs:
+    - 26:160-165
+    - 26:166-175
+    text_ar: وقال تعالى في سورة الشعراء ﴿كَذَّبَتْ قَوْمُ لُوطٍ الْمُرْسَلِينَ * إِذْ قالَ لَهُمْ أَخُوهُمْ لُوطٌ أَلا تَتَّقُونَ * إِنِّي لَكُمْ رَسُولٌ أَمِينٌ * فَاتَّقُوا اللهَ وَأَطِيعُونِ * وَما أَسْئَلُكُمْ عَلَيْهِ مِنْ أَجْرٍ إِنْ أَجْرِيَ إِلاّ عَلى رَبِّ الْعالَمِينَ * أَتَأْتُونَ الذُّكْرانَ مِنَ الْعالَمِينَ﴾. ﴿* وَتَذَرُونَ ما خَلَقَ لَكُمْ رَبُّكُمْ مِنْ أَزْواجِكُمْ بَلْ أَنْتُمْ قَوْمٌ عادُونَ * قالُوا لَئِنْ لَمْ تَنْتَهِ يا لُوطُ لَتَكُونَنَّ مِنَ الْمُخْرَجِينَ * قالَ إِنِّي لِعَمَلِكُمْ مِنَ الْقالِينَ * رَبِّ نَجِّنِي وَأَهْلِي مِمّا يَعْمَلُونَ * فَنَجَّيْناهُ وَأَهْلَهُ أَجْمَعِينَ * إِلاّ عَجُوزاً فِي الْغابِرِينَ * ثُمَّ دَمَّرْنَا الْآخَرِينَ * وَأَمْطَرْنا عَلَيْهِمْ مَطَراً فَساءَ مَطَرُ الْمُنْذَرِينَ * إِنَّ فِي ذلِكَ لَآيَةً وَما كانَ أَكْثَرُهُمْ مُؤْمِنِينَ * وَإِنَّ رَبَّكَ لَهُوَ الْعَزِيزُ الرَّحِيمُ﴾
+    text:
+      fr: 'Et le Très-Haut a dit, dans la sourate ash-Shuʿarāʾ : {Le peuple de Lūṭ traita les messagers de menteurs, quand leur frère Lūṭ leur dit : Ne craindrez-vous pas ? Je suis pour vous un messager digne de confiance. Craignez donc Allah et obéissez-moi. Je ne vous demande pour cela aucun salaire. Mon salaire n''incombe qu''au Seigneur des mondes. Allez-vous aux mâles, parmi tous les êtres, et délaissez-vous les épouses que votre Seigneur a créées pour vous ? Vous êtes plutôt un peuple transgresseur. Ils dirent : Si tu ne cesses pas, ô Lūṭ, tu seras du nombre des expulsés. Il dit : Je suis de ceux qui détestent ce que vous faites. Mon Seigneur, sauve-moi, ainsi que ma famille, de ce qu''ils font. Nous le sauvâmes, lui et toute sa famille, sauf une vieille femme, parmi ceux qui restèrent. Puis Nous détruisîmes les autres et fîmes tomber sur eux une pluie. Quelle mauvaise pluie que celle de ceux qui avaient été avertis ! Il y a en cela un signe, mais la plupart d''entre eux n''étaient pas croyants. Et ton Seigneur est le Puissant, le Miséricordieux}.'
+      en: 'And the Exalted said, in Surat ash-Shu''ara'': {The people of Lut called the messengers liars, when their brother Lut said to them: Will you not fear? I am a trustworthy messenger to you. So fear Allah and obey me. I ask you for no wage for it. My wage rests only with the Lord of the worlds. Do you go to the males, of all beings, and leave the wives whom your Lord has created for you? Rather, you are a transgressing people. They said: If you do not stop, O Lut, you will be one of those driven out. He said: I am one of those who detest what you do. My Lord, save me and my family from what they do. So We saved him and all his family, except an old woman among those who stayed behind. Then We destroyed the others and rained down on them a rain. How evil was the rain of those who had been warned! There is a sign in that, but most of them were not believers. And your Lord is the Mighty, the Merciful}.'
+      id: 'Dan Allah Ta''ala berfirman dalam surah asy-Syu''ara'': {Kaum Luth mendustakan para rasul, ketika saudara mereka, Luth, berkata kepada mereka: Tidakkah kalian bertakwa? Sesungguhnya aku adalah rasul yang tepercaya bagi kalian. Maka bertakwalah kepada Allah dan taatilah aku. Aku tidak meminta upah kepada kalian untuknya. Upahku hanyalah pada Tuhan semesta alam. Apakah kalian mendatangi laki-laki di antara manusia, dan kalian tinggalkan istri-istri yang diciptakan Tuhan kalian untuk kalian? Bahkan kalian adalah kaum yang melanggar batas. Mereka berkata: Sungguh jika engkau tidak berhenti, wahai Luth, pasti engkau termasuk orang-orang yang diusir. Ia berkata: Sesungguhnya aku termasuk orang-orang yang membenci perbuatan kalian. Tuhanku, selamatkanlah aku dan keluargaku dari apa yang mereka kerjakan. Maka Kami selamatkan dia dan keluarganya semuanya, kecuali seorang perempuan tua di antara orang-orang yang tertinggal. Kemudian Kami binasakan yang lain dan Kami hujani mereka dengan hujan. Maka amat buruklah hujan orang-orang yang telah diberi peringatan. Sesungguhnya pada yang demikian itu ada tanda, tetapi kebanyakan mereka tidak beriman. Dan sesungguhnya Tuhanmu Dialah Yang Mahaperkasa lagi Maha Penyayang}.'
+  - kind: verses
+    folded: true
+    page: 177
+    quran_refs:
+    - 27:54-58
+    text_ar: وقال تعالى في سورة النمل ﴿وَلُوطاً إِذْ قالَ لِقَوْمِهِ أَتَأْتُونَ الْفاحِشَةَ وَأَنْتُمْ تُبْصِرُونَ * أَإِنَّكُمْ لَتَأْتُونَ الرِّجالَ شَهْوَةً مِنْ دُونِ النِّساءِ بَلْ أَنْتُمْ قَوْمٌ تَجْهَلُونَ * فَما كانَ جَوابَ قَوْمِهِ إِلاّ أَنْ قالُوا أَخْرِجُوا آلَ لُوطٍ مِنْ قَرْيَتِكُمْ إِنَّهُمْ أُناسٌ يَتَطَهَّرُونَ * فَأَنْجَيْناهُ وَأَهْلَهُ إِلاّ اِمْرَأَتَهُ قَدَّرْناها مِنَ الْغابِرِينَ * وَأَمْطَرْنا عَلَيْهِمْ مَطَراً فَساءَ مَطَرُ الْمُنْذَرِينَ﴾.
+    text:
+      fr: 'Et le Très-Haut a dit, dans la sourate an-Naml : {Et Lūṭ, quand il dit à son peuple : Commettez-vous la turpitude alors que vous voyez clair ? Allez-vous aux hommes par désir au lieu des femmes ? Vous êtes plutôt un peuple ignorant. La réponse de son peuple ne fut que de dire : Expulsez la famille de Lūṭ de votre cité. Ce sont des gens qui se veulent purs. Nous le sauvâmes, lui et sa famille, sauf sa femme, dont Nous avions décrété qu''elle serait du nombre de ceux qui restent. Nous fîmes tomber sur eux une pluie. Quelle mauvaise pluie que celle de ceux qui avaient été avertis !}.'
+      en: 'And the Exalted said, in Surat an-Naml: {And Lut, when he said to his people: Do you commit the indecency while you see clearly? Do you go to men in desire instead of women? Rather, you are an ignorant people. The answer of his people was only to say: Drive the family of Lut out of your town. They are people who keep themselves pure. So We saved him and his family, except his wife, whom We had decreed to be one of those who stay behind. We rained down on them a rain. How evil was the rain of those who had been warned!}.'
+      id: 'Dan Allah Ta''ala berfirman dalam surah an-Naml: {Dan Luth, ketika ia berkata kepada kaumnya: Apakah kalian mengerjakan perbuatan keji padahal kalian melihat? Apakah kalian mendatangi laki-laki dengan syahwat, bukan perempuan? Bahkan kalian adalah kaum yang bodoh. Jawaban kaumnya tidak lain hanyalah berkata: Usirlah keluarga Luth dari negeri kalian. Sesungguhnya mereka orang-orang yang menyucikan diri. Maka Kami selamatkan dia dan keluarganya, kecuali istrinya; Kami telah menentukan bahwa ia termasuk orang-orang yang tertinggal. Dan Kami hujani mereka dengan hujan. Maka amat buruklah hujan orang-orang yang telah diberi peringatan}.'
+  - kind: verses
+    folded: true
+    page: 177
+    quran_refs:
+    - 29:28-35
+    text_ar: وقال تعالى في سورة العنكبوت ﴿وَلُوطاً إِذْ قالَ لِقَوْمِهِ إِنَّكُمْ لَتَأْتُونَ الْفاحِشَةَ ما سَبَقَكُمْ بِها مِنْ أَحَدٍ مِنَ الْعالَمِينَ * أَإِنَّكُمْ لَتَأْتُونَ الرِّجالَ وَتَقْطَعُونَ السَّبِيلَ وَتَأْتُونَ فِي نادِيكُمُ الْمُنْكَرَ * فَما كانَ جَوابَ قَوْمِهِ إِلاّ أَنْ قالُوا اِئْتِنا بِعَذابِ اللهِ إِنْ كُنْتَ مِنَ الصّادِقِينَ * قالَ رَبِّ اُنْصُرْنِي عَلَى الْقَوْمِ الْمُفْسِدِينَ * وَلَمّا جاءَتْ رُسُلُنا إِبْراهِيمَ بِالْبُشْرى قالُوا إِنّا مُهْلِكُوا أَهْلِ هذِهِ الْقَرْيَةِ * إِنَّ أَهْلَها كانُوا ظالِمِينَ * قالَ إِنَّ فِيها لُوطاً قالُوا نَحْنُ أَعْلَمُ بِمَنْ فِيها لَنُنَجِّيَنَّهُ وَأَهْلَهُ إِلاَّ اِمْرَأَتَهُ كانَتْ مِنَ الْغابِرِينَ * وَلَمّا أَنْ جاءَتْ رُسُلُنا لُوطاً سِيءَ بِهِمْ وَضاقَ بِهِمْ ذَرْعاً وَقالُوا لا تَخَفْ وَلا تَحْزَنْ إِنّا مُنَجُّوكَ وَأَهْلَكَ إِلاَّ اِمْرَأَتَكَ كانَتْ مِنَ الْغابِرِينَ * إِنّا مُنْزِلُونَ عَلى أَهْلِ هذِهِ الْقَرْيَةِ رِجْزاً مِنَ السَّماءِ بِما كانُوا يَفْسُقُونَ * وَلَقَدْ تَرَكْنا مِنْها آيَةً بَيِّنَةً لِقَوْمٍ يَعْقِلُونَ﴾
+    text:
+      fr: 'Et le Très-Haut a dit, dans la sourate al-ʿAnkabūt : {Et Lūṭ, quand il dit à son peuple : Vous commettez la turpitude que nul au monde n''a commise avant vous. Allez-vous aux hommes, coupez-vous le chemin et commettez-vous le blâmable dans vos assemblées ? La réponse de son peuple ne fut que de dire : Apporte-nous le châtiment d''Allah, si tu es du nombre des véridiques. Il dit : Mon Seigneur, secours-moi contre le peuple corrupteur. Quand Nos messagers vinrent à Ibrāhīm avec la bonne nouvelle, ils dirent : Nous allons détruire les habitants de cette cité. Ses habitants sont injustes. Il dit : Mais Lūṭ s''y trouve. Ils dirent : Nous savons mieux qui s''y trouve. Nous le sauverons, lui et sa famille, sauf sa femme, qui sera du nombre de ceux qui restent. Quand Nos messagers vinrent à Lūṭ, il fut affligé à cause d''eux et se sentit impuissant à les protéger. Ils dirent : N''aie pas peur et ne t''attriste pas. Nous te sauverons, toi et ta famille, sauf ta femme, qui sera du nombre de ceux qui restent. Nous allons faire descendre du ciel un châtiment sur les habitants de cette cité, à cause de leur perversité. Nous en avons laissé un signe évident pour des gens qui raisonnent}.'
+      en: 'And the Exalted said, in Surat al-''Ankabut: {And Lut, when he said to his people: You commit the indecency that no one in the worlds committed before you. Do you go to men, cut off the road and commit what is wrong in your gatherings? The answer of his people was only to say: Bring us the punishment of Allah, if you are one of the truthful. He said: My Lord, help me against the corrupting people. When Our messengers came to Ibrahim with the good news, they said: We are going to destroy the people of this town. Its people are wrongdoers. He said: But Lut is in it. They said: We know best who is in it. We shall save him and his family, except his wife, who will be one of those who stay behind. When Our messengers came to Lut, he was distressed because of them and felt unable to protect them. They said: Do not be afraid and do not grieve. We shall save you and your family, except your wife, who will be one of those who stay behind. We are going to bring down from heaven a punishment on the people of this town, because of their wickedness. We have left of it a clear sign for people who reason}.'
+      id: 'Dan Allah Ta''ala berfirman dalam surah al-''Ankabut: {Dan Luth, ketika ia berkata kepada kaumnya: Sungguh kalian mengerjakan perbuatan keji yang belum pernah dikerjakan seorang pun sebelum kalian di alam semesta. Apakah kalian mendatangi laki-laki, menyamun di jalan, dan mengerjakan kemungkaran di tempat pertemuan kalian? Jawaban kaumnya tidak lain hanyalah berkata: Datangkanlah kepada kami azab Allah, jika engkau termasuk orang-orang yang benar. Ia berkata: Tuhanku, tolonglah aku terhadap kaum yang berbuat kerusakan. Dan ketika utusan-utusan Kami datang kepada Ibrahim membawa kabar gembira, mereka berkata: Sesungguhnya kami akan membinasakan penduduk negeri ini. Sesungguhnya penduduknya orang-orang yang zalim. Ia berkata: Sesungguhnya di dalamnya ada Luth. Mereka berkata: Kami lebih mengetahui siapa yang ada di dalamnya. Sungguh kami akan menyelamatkan dia dan keluarganya, kecuali istrinya; ia termasuk orang-orang yang tertinggal. Dan ketika utusan-utusan Kami datang kepada Luth, ia bersedih karena mereka dan merasa tidak berdaya melindungi mereka. Mereka berkata: Janganlah takut dan janganlah bersedih. Sesungguhnya kami akan menyelamatkan engkau dan keluargamu, kecuali istrimu; ia termasuk orang-orang yang tertinggal. Sesungguhnya kami akan menurunkan azab dari langit atas penduduk negeri ini karena mereka berbuat fasik. Dan sungguh Kami telah meninggalkan darinya tanda yang nyata bagi kaum yang berpikir}.'
+  - kind: verses
+    folded: true
+    page: 177
+    quran_refs:
+    - 37:133-138
+    text_ar: وقال تعالى في سورة الصافات ﴿وَإِنَّ لُوطاً لَمِنَ الْمُرْسَلِينَ * إِذْ نَجَّيْناهُ وَأَهْلَهُ أَجْمَعِينَ * إِلاّ عَجُوزاً فِي الْغابِرِينَ * ثُمَّ دَمَّرْنَا الْآخَرِينَ * وَإِنَّكُمْ لَتَمُرُّونَ عَلَيْهِمْ مُصْبِحِينَ * وَبِاللَّيْلِ أَفَلا تَعْقِلُونَ﴾
+    text:
+      fr: 'Et le Très-Haut a dit, dans la sourate aṣ-Ṣāffāt : {Lūṭ était du nombre des messagers, quand Nous le sauvâmes, lui et toute sa famille, sauf une vieille femme, parmi ceux qui restèrent. Puis Nous détruisîmes les autres. Vous passez près d''eux au matin et la nuit. Ne raisonnez-vous donc pas ?}.'
+      en: 'And the Exalted said, in Surat as-Saffat: {Lut was one of the messengers, when We saved him and all his family, except an old woman among those who stayed behind. Then We destroyed the others. You pass by them in the morning and by night. Do you not reason?}.'
+      id: 'Dan Allah Ta''ala berfirman dalam surah ash-Shaffat: {Dan sesungguhnya Luth termasuk para rasul, ketika Kami selamatkan dia dan keluarganya semuanya, kecuali seorang perempuan tua di antara orang-orang yang tertinggal. Kemudian Kami binasakan yang lain. Dan sesungguhnya kalian melewati mereka pada pagi hari dan pada malam hari. Tidakkah kalian berpikir?}.'
+  - kind: verses
+    folded: true
+    page: 177
+    quran_refs:
+    - 51:31-37
+    text_ar: وقال تعالى في الذاريات بعد قصة ضيف إبراهيم وبشارتهم إياه بغلام عليم ﴿قالَ فَما خَطْبُكُمْ أَيُّهَا الْمُرْسَلُونَ * قالُوا إِنّا أُرْسِلْنا إِلى قَوْمٍ مُجْرِمِينَ * لِنُرْسِلَ عَلَيْهِمْ حِجارَةً مِنْ طِينٍ * مُسَوَّمَةً عِنْدَ رَبِّكَ لِلْمُسْرِفِينَ * فَأَخْرَجْنا مَنْ كانَ فِيها مِنَ الْمُؤْمِنِينَ * فَما وَجَدْنا فِيها غَيْرَ بَيْتٍ مِنَ الْمُسْلِمِينَ * وَتَرَكْنا فِيها آيَةً لِلَّذِينَ يَخافُونَ الْعَذابَ الْأَلِيمَ﴾
+    text:
+      fr: 'Et le Très-Haut a dit, dans adh-Dhāriyāt, après l''histoire des hôtes d''Ibrāhīm et leur annonce d''un garçon plein de science : {Il dit : Quelle est donc votre affaire, ô envoyés ? Ils dirent : Nous avons été envoyés à un peuple criminel, pour lancer sur eux des pierres d''argile, marquées auprès de ton Seigneur pour les outranciers. Nous en fîmes sortir ceux qui s''y trouvaient parmi les croyants, et Nous n''y trouvâmes qu''une seule maison de gens soumis. Nous y avons laissé un signe pour ceux qui craignent le châtiment douloureux}.'
+      en: 'And the Exalted said, in adh-Dhariyat, after the story of the guests of Ibrahim and their good news to him of a boy of knowledge: {He said: What, then, is your business, O messengers? They said: We have been sent to a criminal people, to send down on them stones of clay, marked with your Lord for those who go to excess. So We brought out those of the believers who were in it, but We found in it only one house of those who had submitted. And We left in it a sign for those who fear the painful punishment}.'
+      id: 'Dan Allah Ta''ala berfirman dalam adz-Dzariyat setelah kisah tamu Ibrahim dan kabar gembira mereka kepadanya tentang seorang anak yang berilmu: {Ia berkata: Apakah urusan kalian, wahai para utusan? Mereka berkata: Sesungguhnya kami diutus kepada kaum yang berdosa, untuk menimpakan kepada mereka batu-batu dari tanah, yang diberi tanda di sisi Tuhanmu bagi orang-orang yang melampaui batas. Maka Kami keluarkan orang-orang beriman yang ada di dalamnya, dan Kami tidak mendapati di dalamnya selain sebuah rumah dari orang-orang yang berserah diri. Dan Kami tinggalkan padanya suatu tanda bagi orang-orang yang takut kepada azab yang pedih}.'
+  - kind: verses
+    folded: true
+    page: 178
+    quran_refs:
+    - 54:33-40
+    text_ar: وقال في سورة الانشقاق ﴿كَذَّبَتْ قَوْمُ لُوطٍ بِالنُّذُرِ * إِنّا أَرْسَلْنا عَلَيْهِمْ حاصِباً إِلاّ آلَ لُوطٍ نَجَّيْناهُمْ بِسَحَرٍ * نِعْمَةً مِنْ عِنْدِنا كَذلِكَ نَجْزِي مَنْ شَكَرَ * وَلَقَدْ أَنْذَرَهُمْ بَطْشَتَنا فَتَمارَوْا بِالنُّذُرِ * وَلَقَدْ راوَدُوهُ عَنْ ضَيْفِهِ فَطَمَسْنا أَعْيُنَهُمْ فَذُوقُوا عَذابِي وَنُذُرِ * وَلَقَدْ صَبَّحَهُمْ بُكْرَةً عَذابٌ مُسْتَقِرٌّ * فَذُوقُوا عَذابِي وَنُذُرِ * وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِنْ مُدَّكِرٍ﴾ *
+    text:
+      fr: 'Et Il a dit, dans la sourate al-Inshiqāq [lire : al-Qamar] : {Le peuple de Lūṭ traita les avertissements de mensonges. Nous envoyâmes contre eux une tempête de pierres, sauf la famille de Lūṭ, que Nous sauvâmes avant l''aube, par un bienfait de Notre part. C''est ainsi que Nous récompensons celui qui est reconnaissant. Il les avait avertis de Notre assaut, mais ils mirent en doute les avertissements. Ils voulurent le faire renoncer à ses hôtes, et Nous effaçâmes leurs yeux. Goûtez donc Mon châtiment et Mes avertissements. Au petit matin, un châtiment durable les surprit. Goûtez donc Mon châtiment et Mes avertissements. Nous avons rendu le Coran facile pour le rappel. Y a-t-il quelqu''un qui se rappelle ?}.'
+      en: 'And He said, in Surat al-Inshiqaq [read: al-Qamar]: {The people of Lut denied the warnings. We sent against them a storm of stones, except the family of Lut, whom We saved before dawn, as a favour from Us. Thus do We reward the one who is grateful. He had warned them of Our assault, but they disputed the warnings. They sought to make him give up his guests, so We wiped out their eyes. Taste, then, My punishment and My warnings. In the early morning a lasting punishment came upon them. Taste, then, My punishment and My warnings. And We have made the Quran easy for remembrance. Is there anyone who will remember?}.'
+      id: 'Dan Dia berfirman dalam surah al-Insyiqaq [baca: al-Qamar]: {Kaum Luth telah mendustakan peringatan-peringatan. Sesungguhnya Kami mengirimkan kepada mereka badai batu, kecuali keluarga Luth. Kami selamatkan mereka sebelum fajar, sebagai nikmat dari Kami. Demikianlah Kami memberi balasan kepada orang yang bersyukur. Dan sungguh ia telah memperingatkan mereka akan hantaman Kami, tetapi mereka meragukan peringatan-peringatan itu. Dan sungguh mereka telah membujuknya agar menyerahkan tamunya, lalu Kami hapuskan mata mereka. Maka rasakanlah azab-Ku dan peringatan-peringatan-Ku. Dan sungguh pada pagi hari mereka ditimpa azab yang tetap. Maka rasakanlah azab-Ku dan peringatan-peringatan-Ku. Dan sungguh Kami telah memudahkan Al-Quran untuk peringatan. Maka adakah orang yang mengambil pelajaran?}.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا فعل إبراهيم لما ذهب عنه الروع؟
+      fr: Que fit Ibrāhīm quand la frayeur l'eut quitté ?
+      en: What did Ibrahim do when the fright had left him?
+      id: Apa yang dilakukan Ibrahim ketika rasa takut hilang darinya?
+    options:
+      ar:
+      - جادل في قوم لوط
+      - رجع إلى بابل
+      - نام في بيته
+      - ذبح كبشا
+      fr:
+      - Il discuta au sujet du peuple de Lūṭ
+      - Il retourna à Babel
+      - Il s'endormit chez lui
+      - Il égorgea un bélier
+      en:
+      - He argued about the people of Lut
+      - He went back to Babel
+      - He slept at home
+      - He slaughtered a ram
+      id:
+      - Ia berdebat tentang kaum Luth
+      - Ia kembali ke Babil
+      - Ia tidur di rumahnya
+      - Ia menyembelih domba
+  - block: 0
+    question:
+      ar: من استثني من أهل لوط في النجاة؟
+      fr: Qui, de la famille de Lūṭ, ne fut pas sauvé ?
+      en: Who of the family of Lut was not saved?
+      id: Siapa dari keluarga Luth yang tidak diselamatkan?
+    options:
+      ar:
+      - امرأته
+      - أخوه
+      - ابنته الكبرى
+      - ابنته الصغرى
+      fr:
+      - Sa femme
+      - Son frère
+      - Sa fille aînée
+      - Sa fille cadette
+      en:
+      - His wife
+      - His brother
+      - His elder daughter
+      - His younger daughter
+      id:
+      - Istrinya
+      - Saudaranya
+      - Putri sulungnya
+      - Putri bungsunya
+  - block: 0
+    question:
+      ar: متى موعد العذاب في الآيات؟
+      fr: Quand est le rendez-vous du châtiment dans les versets ?
+      en: When is the appointed time of the punishment in the verses?
+      id: Kapan waktu azab dalam ayat-ayat itu?
+    options:
+      ar:
+      - الصبح
+      - الظهر
+      - المغرب
+      - نصف الليل
+      fr:
+      - Le matin
+      - Midi
+      - Le coucher du soleil
+      - Minuit
+      en:
+      - The morning
+      - Noon
+      - Sunset
+      - Midnight
+      id:
+      - Pagi hari
+      - Tengah hari
+      - Matahari terbenam
+      - Tengah malam
+- id: lut.03
+  title:
+    ar: دعوة لوط
+    fr: L'appel de Lūṭ
+    en: The call of Lut
+    id: Seruan Luth
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 178
+    quran_refs: []
+    text_ar: وقد تكلمنا على هذه القصص في أماكنها من هذه السورة في التفسير * وقد ذكر الله لوطا وقومه في مواضع أخر من القرآن تقدم ذكرها مع قوم نوح وعاد وثمود * والمقصود الآن إيراد ما كان من أمرهم وما أحل الله بهم مجموعا من الآيات والآثار وبالله المستعان *
+    text:
+      fr: Nous avons parlé de ces récits à leurs places, dans ces sourates, dans le Tafsīr. Allah a mentionné Lūṭ et son peuple à d'autres endroits du Coran, déjà cités avec le peuple de Nūḥ, les ʿĀd et les Thamūd. Ce qui importe maintenant, c'est de rapporter ce qu'il en fut d'eux et ce qu'Allah fit descendre sur eux, réuni à partir des versets et des récits. C'est à Allah qu'on demande secours.
+      en: We have spoken about these accounts in their places, in these suras, in the Tafsir. Allah has mentioned Lut and his people in other places in the Quran, already cited with the people of Nuh, 'Ad and Thamud. What matters now is to report what became of them and what Allah brought down on them, gathered from the verses and the reports. It is Allah whose help is sought.
+      id: Kami telah membicarakan kisah-kisah ini di tempatnya masing-masing dari surah-surah ini dalam Tafsir. Allah telah menyebutkan Luth dan kaumnya di tempat-tempat lain dalam Al-Qur'an, yang telah disebutkan bersama kaum Nuh, 'Ad, dan Tsamud. Maksud kami sekarang adalah menyampaikan apa yang terjadi pada mereka dan apa yang ditimpakan Allah kepada mereka, dihimpun dari ayat-ayat dan atsar. Kepada Allah kita memohon pertolongan.
+  - kind: text
+    folded: false
+    page: 178
+    quran_refs:
+    - '27:56'
+    text_ar: وذلك أن لوطا عليه السلام لما دعاهم الى عبادة الله وحده لا شريك له ونهاهم عن تعاطى ما ذكر الله عنهم من الفواحش فلم يستجيبوا له ولم يؤمنوا به حتى ولا رجل واحد منهم ولم يتركوا ما عنه نهوا بل استمروا على حالهم ولم يرتدعوا عن غيهم وضلالهم وهموا بإخراج رسولهم من بين ظهرانيهم وما كان حاصل جوابهم عن خطابهم إذ كانوا لا يعقلون ﴿إِلاّ أَنْ قالُوا أَخْرِجُوا آلَ لُوطٍ مِنْ قَرْيَتِكُمْ إِنَّهُمْ أُناسٌ يَتَطَهَّرُونَ﴾ فجعلوا غاية المدح ذما يقتضي الإخراج وما حملهم على مقالتهم هذه الا العناد واللجاج فطهره الله وأهله الا امرأته وأخرجهم منها أحسن إخراج وتركهم في محلتهم خالدين لكن بعد ما صيرها عليهم بحرة منتنة ذات أمواج لكنها عليهم في الحقيقة نار تأجج وحر يتوهج وماؤها ملح أجاج وما كان هذا جوابهم الا لما نهاهم عن الطامة العظمى والفاحشة الكبرى التي لم يسبقهم اليها أحد من أهل الدنيا *
+    text:
+      fr: 'Quand Lūṭ, sur lui la paix, les appela à adorer Allah seul, sans associé, et leur interdit de s''adonner aux turpitudes qu''Allah a mentionnées d''eux, ils ne lui répondirent pas et ne crurent pas en lui, pas même un seul homme d''entre eux. Ils ne délaissèrent pas ce qui leur était interdit. Ils restèrent au contraire dans leur état, ne revinrent pas de leur erreur et de leur égarement, et voulurent expulser leur messager d''au milieu d''eux. Toute leur réponse, quand il leur parla, car ils ne raisonnaient pas, ne fut {que de dire : Expulsez la famille de Lūṭ de votre cité. Ce sont des gens qui se veulent purs}. Ils firent du plus grand éloge un blâme qui entraîne l''expulsion, et rien ne les poussa à cette parole, sinon l''obstination et l''acharnement.
+
+
+        Allah le purifia donc, lui et sa famille, sauf sa femme. Il les fit sortir de là de la plus belle façon et laissa les autres dans leur lieu, à demeure, mais après en avoir fait pour eux un lac puant, plein de vagues. En réalité, c''est contre eux un feu qui brûle, une chaleur qui flambe, et son eau est salée et amère. Leur réponse ne fut telle que parce qu''il leur avait interdit la pire des calamités et la plus grande des turpitudes, que nul des gens de ce monde n''avait commise avant eux.'
+      en: 'When Lut, upon him be peace, called them to worship Allah alone, without partner, and forbade them to engage in the indecencies that Allah mentioned of them, they did not answer him and did not believe in him, not even one man among them. They did not leave what they had been forbidden. Rather, they stayed as they were, did not turn back from their error and their straying, and wanted to drive their messenger out from among them. The sum of their answer when he addressed them, for they did not reason, was only {to say: Drive the family of Lut out of your town. They are people who keep themselves pure}. They turned the highest praise into a blame that called for expulsion, and nothing drove them to these words but stubbornness and contention.
+
+
+        So Allah purified him and his family, except his wife. He brought them out of it in the best way and left the others in their place to stay, but after He had made it for them a stinking lake full of waves. In truth, it is for them a fire that blazes and a heat that glows, and its water is salt and bitter. Their answer was such only because he had forbidden them the greatest calamity and the gravest indecency, which no one of the people of this world had committed before them.'
+      id: 'Ketika Luth ''alaihissalam menyeru mereka untuk beribadah kepada Allah saja, tidak ada sekutu bagi-Nya, dan melarang mereka melakukan kekejian yang disebutkan Allah tentang mereka, mereka tidak memenuhi seruannya dan tidak beriman kepadanya, bahkan tidak seorang laki-laki pun di antara mereka. Mereka tidak meninggalkan apa yang dilarang bagi mereka, tetapi tetap pada keadaan mereka, tidak berhenti dari penyimpangan dan kesesatan mereka, dan berniat mengusir rasul mereka dari tengah-tengah mereka. Inti jawaban mereka terhadap ucapannya, karena mereka tidak berpikir, tidak lain {hanyalah berkata: Usirlah keluarga Luth dari negeri kalian. Sesungguhnya mereka orang-orang yang menyucikan diri}. Mereka menjadikan pujian yang tertinggi sebagai celaan yang menuntut pengusiran, dan tidak ada yang mendorong mereka mengucapkan itu selain pembangkangan dan sikap keras kepala.
+
+
+        Maka Allah menyucikannya dan keluarganya kecuali istrinya. Dia mengeluarkan mereka dari sana dengan cara yang terbaik dan membiarkan yang lain menetap di tempat mereka, tetapi setelah menjadikannya bagi mereka danau berbau busuk yang berombak. Hakikatnya bagi mereka adalah api yang menyala dan panas yang membara, dan airnya asin lagi pahit. Jawaban mereka demikian hanyalah karena ia melarang mereka dari bencana terbesar dan kekejian terbesar yang belum pernah dilakukan seorang pun dari penduduk dunia sebelum mereka.'
+  - kind: text
+    folded: false
+    page: 178
+    quran_refs: []
+    text_ar: ولهذا صاروا مثلة فيها وعبرة لمن عليها وكانوا مع ذلك يقطعون الطريق ويخونون الرفيق ويأتون في ناديهم وهو مجتمعهم ومحل حديثهم وسمرهم المنكر من الأقوال والأفعال على اختلاف أصنافه حتى قيل انهم كانوا يتضارطون في مجالسهم ولا يستحيون من مجالسهم وربما وقع منهم الفعلة العظيمة في المحافل ولا يستنكفون ولا يرعوون لوعظ واعظ ولا نصيحة من عاقل وكانوا في ذلك وغيره كالأنعام بل أضل سبيلا ولم يقلعوا عما كانوا عليه في الحاضر ولا ندموا على ما سلف من الماضي ولا راموا في المستقبل تحويلا فأخذهم الله أخذا وبيلا
+    text:
+      fr: C'est pourquoi ils devinrent, à cause d'elle, un exemple et une leçon pour ceux qui sont sur la terre. Avec cela, ils coupaient la route, trahissaient le compagnon et commettaient dans leur assemblée, c'est-à-dire là où ils se réunissaient, parlaient et veillaient, le blâmable en paroles et en actes, de toutes sortes. On a même dit qu'ils lâchaient des vents en public dans leurs réunions, sans avoir honte de ceux qui étaient assis avec eux. Parfois, l'acte énorme se produisait parmi eux dans les assemblées. Ils n'en avaient aucune gêne et ne revenaient pas à eux pour l'exhortation de celui qui exhorte ni pour le conseil d'un homme de raison. En cela comme en d'autres choses, ils étaient comme les bestiaux, et même plus égarés. Ils ne cessèrent pas ce qu'ils faisaient dans le présent, ne regrettèrent pas ce qui avait précédé dans le passé et ne voulurent aucun changement pour l'avenir. Allah les saisit donc d'une dure saisie.
+      en: That is why they became, because of it, an example and a lesson for those upon the earth. With this, they cut off the road, betrayed the companion and committed in their gathering, that is, the place where they met, talked and spent the evening, what is wrong in words and deeds, of all kinds. It was even said that they would break wind in public in their sittings without shame before those who sat with them. At times the enormous act took place among them in the assemblies. They felt no embarrassment and did not come back to themselves for the exhortation of one who exhorts or the advice of one who reasons. In this and in other things they were like cattle, or even further astray. They did not stop what they were doing in the present, did not regret what had gone before in the past and did not seek any change for the future. So Allah seized them with a harsh seizing.
+      id: Karena itulah mereka menjadi contoh disebabkan olehnya dan pelajaran bagi orang yang ada di atas bumi. Di samping itu, mereka menyamun di jalan, mengkhianati teman, dan mengerjakan di tempat pertemuan mereka, yaitu tempat mereka berkumpul, berbicara, dan bergadang, segala macam kemungkaran dalam perkataan dan perbuatan. Bahkan dikatakan bahwa mereka saling buang angin di majelis-majelis mereka tanpa malu kepada teman duduk mereka. Kadang-kadang terjadi dari mereka perbuatan yang amat besar itu di pertemuan umum. Mereka tidak merasa segan dan tidak sadar oleh nasihat pemberi nasihat maupun saran orang yang berakal. Dalam hal itu dan lainnya mereka seperti binatang ternak, bahkan lebih sesat jalannya. Mereka tidak berhenti dari apa yang mereka lakukan pada masa kini, tidak menyesali yang telah lewat pada masa lalu, dan tidak menghendaki perubahan pada masa depan. Maka Allah menyiksa mereka dengan siksaan yang berat.
+  - kind: text
+    folded: false
+    page: 178
+    quran_refs:
+    - '29:29'
+    text_ar: وقالوا له فيما قالوا ﴿اِئْتِنا بِعَذابِ اللهِ إِنْ كُنْتَ مِنَ الصّادِقِينَ﴾ فطلبوا منه وقوع ما حذرهم عنه من العذاب الأليم وحلول البأس العظيم فعند ذلك دعا عليهم نبيهم الكريم فسأل من رب العالمين وإله المرسلين أن ينصره على القوم المفسدين فغار الله لغيرته وغضب لغضبته واستجاب لدعوته واجابه الى طلبته وبعث رسله الكرام وملائكته العظام
+    text:
+      fr: 'Ils lui dirent, entre autres choses : {Apporte-nous le châtiment d''Allah, si tu es du nombre des véridiques}. Ils lui demandèrent donc que se produise le châtiment douloureux dont il les avait avertis et que descende la rigueur immense. Alors leur noble prophète invoqua contre eux et demanda au Seigneur des mondes, Dieu des messagers, de le secourir contre le peuple corrupteur. Allah fut jaloux de sa jalousie et courroucé de son courroux. Il exauça son invocation, répondit à sa demande et envoya Ses nobles messagers et Ses anges immenses.'
+      en: 'They said to him, among other things: {Bring us the punishment of Allah, if you are one of the truthful}. So they asked him for the painful punishment of which he had warned them to happen and for the immense might to come down. At that, their noble prophet called upon Allah against them and asked the Lord of the worlds, the God of the messengers, to help him against the corrupting people. Allah was jealous with his jealousy and angry with his anger. He answered his call, granted his request and sent His noble messengers and His great angels.'
+      id: 'Mereka berkata kepadanya di antara yang mereka katakan: {Datangkanlah kepada kami azab Allah, jika engkau termasuk orang-orang yang benar}. Mereka memintanya agar terjadi azab pedih yang telah ia peringatkan kepada mereka dan turunnya siksa yang besar. Ketika itulah nabi mereka yang mulia berdoa atas mereka dan memohon kepada Tuhan semesta alam, Tuhan para rasul, agar menolongnya terhadap kaum yang berbuat kerusakan. Maka Allah cemburu karena kecemburuannya dan murka karena kemurkaannya. Dia mengabulkan doanya, memenuhi permintaannya, dan mengutus utusan-utusan-Nya yang mulia dan malaikat-malaikat-Nya yang agung.'
+  quiz:
+  - block: 1
+    question:
+      ar: كم رجلا آمن بلوط من قومه؟
+      fr: Combien d'hommes de son peuple crurent en Lūṭ ?
+      en: How many men of his people believed in Lut?
+      id: Berapa laki-laki dari kaumnya yang beriman kepada Luth?
+    options:
+      ar:
+      - لم يؤمن به رجل واحد
+      - عشرة رجال
+      - أربعون رجلا
+      - نصف القوم
+      fr:
+      - Pas un seul
+      - Dix
+      - Quarante
+      - La moitié du peuple
+      en:
+      - Not even one
+      - Ten
+      - Forty
+      - Half of the people
+      id:
+      - Tidak seorang pun
+      - Sepuluh
+      - Empat puluh
+      - Separuh kaum
+  - block: 1
+    question:
+      ar: بماذا علل القوم طلب إخراج آل لوط؟
+      fr: Quelle raison donnèrent-ils pour expulser la famille de Lūṭ ?
+      en: What reason did they give for driving out the family of Lut?
+      id: Apa alasan mereka untuk mengusir keluarga Luth?
+    options:
+      ar:
+      - إنهم أناس يتطهرون
+      - إنهم فقراء
+      - إنهم كثيرون
+      - إنهم لا يعملون
+      fr:
+      - Ce sont des gens qui se veulent purs
+      - Ils sont pauvres
+      - Ils sont trop nombreux
+      - Ils ne travaillent pas
+      en:
+      - They are people who keep themselves pure
+      - They are poor
+      - They are too many
+      - They do not work
+      id:
+      - Mereka orang-orang yang menyucikan diri
+      - Mereka miskin
+      - Mereka terlalu banyak
+      - Mereka tidak bekerja
+  - block: 3
+    question:
+      ar: ماذا طلب القوم من لوط؟
+      fr: Que demanda le peuple à Lūṭ ?
+      en: What did the people ask Lut for?
+      id: Apa yang diminta kaum itu kepada Luth?
+    options:
+      ar:
+      - أن يأتيهم بعذاب الله
+      - أن يعطيهم مالا
+      - أن يدعو لهم بالمطر
+      - أن يكون ملكا عليهم
+      fr:
+      - De leur apporter le châtiment d'Allah
+      - De leur donner de l'argent
+      - De demander la pluie pour eux
+      - D'être leur roi
+      en:
+      - To bring them the punishment of Allah
+      - To give them money
+      - To pray for rain for them
+      - To be their king
+      id:
+      - Mendatangkan azab Allah
+      - Memberi mereka harta
+      - Memohonkan hujan bagi mereka
+      - Menjadi raja mereka
+- id: lut.04
+  title:
+    ar: جدال إبراهيم
+    fr: Ibrāhīm parle en leur faveur
+    en: Ibrahim speaks for them
+    id: Ibrahim berbicara untuk mereka
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 178
+    quran_refs:
+    - 51:31-34
+    - 29:31-32
+    - 11:74
+    - 11:75-76
+    text_ar: فمروا على الخليل إبراهيم وبشروه بالغلام العليم وأخبروه بما جاءوا له من الأمر الجسيم والخطب العميم ﴿قالَ فَما خَطْبُكُمْ أَيُّهَا الْمُرْسَلُونَ * قالُوا إِنّا أُرْسِلْنا إِلى قَوْمٍ مُجْرِمِينَ * لِنُرْسِلَ عَلَيْهِمْ حِجارَةً مِنْ طِينٍ * مُسَوَّمَةً عِنْدَ رَبِّكَ لِلْمُسْرِفِينَ﴾ وقال ﴿وَلَمّا جاءَتْ رُسُلُنا إِبْراهِيمَ بِالْبُشْرى قالُوا إِنّا مُهْلِكُوا أَهْلِ هذِهِ الْقَرْيَةِ إِنَّ أَهْلَها كانُوا ظالِمِينَ * قالَ إِنَّ فِيها لُوطاً قالُوا نَحْنُ أَعْلَمُ بِمَنْ فِيها لَنُنَجِّيَنَّهُ وَأَهْلَهُ إِلاَّ اِمْرَأَتَهُ كانَتْ مِنَ الْغابِرِينَ﴾ وقال الله تعالى ﴿فَلَمّا ذَهَبَ عَنْ إِبْراهِيمَ الرَّوْعُ وَجاءَتْهُ الْبُشْرى يُجادِلُنا فِي قَوْمِ لُوطٍ﴾. وذلك إنه كان يرجو أن ينيبوا ويسلموا ويقلعوا ويرجعوا. ولهذا قال تعالى ﴿إِنَّ إِبْراهِيمَ لَحَلِيمٌ أَوّاهٌ مُنِيبٌ * يا إِبْراهِيمُ أَعْرِضْ عَنْ هذا إِنَّهُ قَدْ جاءَ أَمْرُ رَبِّكَ وَإِنَّهُمْ آتِيهِمْ عَذابٌ غَيْرُ مَرْدُودٍ﴾ أي أعرض عن هذا وتكلم في غيره فإنه قد حتم أمرهم ووجب عذابهم وتدميرهم وهلاكهم إنه قد جاء أمر ربك أي قد أمر به من لا يرد أمره ولا يرد بأسه ولا معقب لحكمه وإنهم آتيهم عذاب غير مردود.
+    text:
+      fr: 'Ils passèrent chez l''ami intime, Ibrāhīm, lui annoncèrent la bonne nouvelle du garçon plein de science et l''informèrent de l''affaire énorme et du fait général pour lequel ils venaient : {Il dit : Quelle est donc votre affaire, ô envoyés ? Ils dirent : Nous avons été envoyés à un peuple criminel, pour lancer sur eux des pierres d''argile, marquées auprès de ton Seigneur pour les outranciers}. Et Il a dit : {Quand Nos messagers vinrent à Ibrāhīm avec la bonne nouvelle, ils dirent : Nous allons détruire les habitants de cette cité. Ses habitants sont injustes. Il dit : Mais Lūṭ s''y trouve. Ils dirent : Nous savons mieux qui s''y trouve. Nous le sauverons, lui et sa famille, sauf sa femme, qui sera du nombre de ceux qui restent}. Et Allah le Très-Haut a dit : {Quand la frayeur eut quitté Ibrāhīm et que la bonne nouvelle lui fut venue, il discuta avec Nous au sujet du peuple de Lūṭ}. C''est qu''il espérait qu''ils reviennent, se soumettent, cessent et retournent. C''est pourquoi le Très-Haut a dit : {Ibrāhīm était indulgent, implorant, repentant. Ô Ibrāhīm, détourne-toi de cela. L''ordre de ton Seigneur est venu, et il leur vient un châtiment qui ne sera pas repoussé}, c''est-à-dire : détourne-toi de cela et parle d''autre chose, car leur affaire est arrêtée, et leur châtiment, leur destruction et leur perte sont devenus certains. L''ordre de ton Seigneur est venu, c''est-à-dire que l''a ordonné Celui dont l''ordre n''est pas repoussé, dont la rigueur n''est pas repoussée et dont nul ne révise le jugement, et il leur vient un châtiment qui ne sera pas repoussé.'
+      en: 'They passed by the close friend, Ibrahim, gave him the good news of the boy of knowledge and told him of the enormous matter and the general calamity for which they had come: {He said: What, then, is your business, O messengers? They said: We have been sent to a criminal people, to send down on them stones of clay, marked with your Lord for those who go to excess}. And He said: {When Our messengers came to Ibrahim with the good news, they said: We are going to destroy the people of this town. Its people are wrongdoers. He said: But Lut is in it. They said: We know best who is in it. We shall save him and his family, except his wife, who will be one of those who stay behind}. And Allah the Exalted said: {When the fright had left Ibrahim and the good news had come to him, he argued with Us about the people of Lut}. This was because he hoped that they would turn back, submit, stop and return. That is why the Exalted said: {Ibrahim was forbearing, imploring, turning back to Allah. O Ibrahim, turn away from this. The command of your Lord has come, and there is coming to them a punishment that will not be turned back}, that is: turn away from this and speak of something else, for their matter has been settled, and their punishment, their destruction and their ruin have become certain. The command of your Lord has come, that is, it has been commanded by the One whose command is not turned back, whose might is not turned back and whose judgement no one revises, and there is coming to them a punishment that will not be turned back.'
+      id: 'Mereka melewati al-Khalil Ibrahim, memberinya kabar gembira tentang seorang anak yang berilmu, dan memberitahunya tentang perkara besar dan peristiwa menyeluruh yang karenanya mereka datang: {Ia berkata: Apakah urusan kalian, wahai para utusan? Mereka berkata: Sesungguhnya kami diutus kepada kaum yang berdosa, untuk menimpakan kepada mereka batu-batu dari tanah, yang diberi tanda di sisi Tuhanmu bagi orang-orang yang melampaui batas}. Dan Dia berfirman: {Dan ketika utusan-utusan Kami datang kepada Ibrahim membawa kabar gembira, mereka berkata: Sesungguhnya kami akan membinasakan penduduk negeri ini. Sesungguhnya penduduknya orang-orang yang zalim. Ia berkata: Sesungguhnya di dalamnya ada Luth. Mereka berkata: Kami lebih mengetahui siapa yang ada di dalamnya. Sungguh kami akan menyelamatkan dia dan keluarganya, kecuali istrinya; ia termasuk orang-orang yang tertinggal}. Dan Allah Ta''ala berfirman: {Ketika rasa takut hilang dari Ibrahim dan kabar gembira telah datang kepadanya, ia berdebat dengan Kami tentang kaum Luth}. Hal itu karena ia berharap mereka bertobat, berserah diri, berhenti, dan kembali. Karena itu Allah Ta''ala berfirman: {Sesungguhnya Ibrahim itu penyantun, banyak mengadu kepada Allah, dan suka kembali kepada-Nya. Wahai Ibrahim, tinggalkanlah ini. Sesungguhnya telah datang perintah Tuhanmu, dan sesungguhnya mereka akan didatangi azab yang tidak dapat ditolak}, yaitu: tinggalkanlah ini dan bicarakanlah yang lain, karena perkara mereka telah diputuskan dan azab, kehancuran, serta kebinasaan mereka telah pasti. Sesungguhnya telah datang perintah Tuhanmu, yaitu telah memerintahkannya Dia yang perintah-Nya tidak ditolak, siksa-Nya tidak ditolak, dan tidak ada yang dapat mengubah keputusan-Nya, dan sesungguhnya mereka akan didatangi azab yang tidak dapat ditolak.'
+  - kind: variant
+    folded: true
+    page: 179
+    quran_refs:
+    - '29:32'
+    text_ar: وذكر سعيد بن جبير والسدي وقتادة ومحمد بن إسحاق أن إبراهيم عليه السلام جعل يقول * (أتهلكون قرية فيها ثلاثمائة مؤمن قالوا لا قال فمائتا مؤمن قالوا لا قال فأربعون مؤمنا قالوا لا قال فأربعة عشر مؤمنا قالوا لا) قال ابن إسحاق الى أن قال (أفرأيتم إن كان فيها مؤمن واحد قالوا لا) ﴿قالَ إِنَّ فِيها لُوطاً قالُوا نَحْنُ أَعْلَمُ بِمَنْ فِيها﴾ الآية
+    text:
+      fr: 'Saʿīd ibn Jubayr, as-Suddī, Qatāda et Muḥammad ibn Isḥāq ont mentionné qu''Ibrāhīm, sur lui la paix, se mit à dire : (Détruisez-vous une cité où il y a trois cents croyants ? Ils dirent : Non. Il dit : Et deux cents croyants ? Ils dirent : Non. Il dit : Et quarante croyants ? Ils dirent : Non. Il dit : Et quatorze croyants ? Ils dirent : Non.) Ibn Isḥāq a dit : jusqu''à ce qu''il dise : (Et que diriez-vous s''il s''y trouvait un seul croyant ? Ils dirent : Non.) {Il dit : Mais Lūṭ s''y trouve. Ils dirent : Nous savons mieux qui s''y trouve}, le verset.'
+      en: 'Sa''id ibn Jubayr, as-Suddi, Qatada and Muhammad ibn Ishaq mentioned that Ibrahim, upon him be peace, began to say: (Do you destroy a town in which there are three hundred believers? They said: No. He said: And two hundred believers? They said: No. He said: And forty believers? They said: No. He said: And fourteen believers? They said: No.) Ibn Ishaq said: up to where he said: (And what if there were in it one single believer? They said: No.) {He said: But Lut is in it. They said: We know best who is in it}, the verse.'
+      id: 'Sa''id bin Jubair, as-Suddi, Qatadah, dan Muhammad bin Ishaq menyebutkan bahwa Ibrahim ''alaihissalam berkata: (Apakah kalian membinasakan negeri yang di dalamnya ada tiga ratus orang mukmin? Mereka berkata: Tidak. Ia berkata: Dua ratus orang mukmin? Mereka berkata: Tidak. Ia berkata: Empat puluh orang mukmin? Mereka berkata: Tidak. Ia berkata: Empat belas orang mukmin? Mereka berkata: Tidak.) Ibnu Ishaq berkata: hingga ia berkata: (Bagaimana pendapat kalian jika di dalamnya ada seorang mukmin saja? Mereka berkata: Tidak.) {Ia berkata: Sesungguhnya di dalamnya ada Luth. Mereka berkata: Kami lebih mengetahui siapa yang ada di dalamnya}, hingga akhir ayat.'
+  - kind: israiliyyat
+    folded: true
+    page: 179
+    quran_refs: []
+    text_ar: وعند أهل الكتاب أنه قال يا رب أتهلكهم وفيهم خمسون رجلا صالحا فقال الله لا أهلكهم وفيهم خمسون صالحا ثم تنازل الى عشرة فقال الله (لا أهلكهم وفيهم عشرة صالحون)
+    text:
+      fr: 'Chez les gens du Livre, il est dit qu''il dit : Ô mon Seigneur, les détruis-Tu alors qu''il y a parmi eux cinquante hommes vertueux ? Allah dit : Je ne les détruis pas s''il y a parmi eux cinquante vertueux. Puis il descendit jusqu''à dix, et Allah dit : (Je ne les détruis pas s''il y a parmi eux dix vertueux.)'
+      en: 'With the People of the Book, it is said that he said: O my Lord, do You destroy them when there are among them fifty righteous men? Allah said: I shall not destroy them if there are among them fifty righteous. Then he came down to ten, and Allah said: (I shall not destroy them if there are among them ten righteous.)'
+      id: 'Menurut Ahli Kitab, ia berkata: Wahai Tuhanku, apakah Engkau membinasakan mereka padahal di antara mereka ada lima puluh orang saleh? Allah berfirman: Aku tidak membinasakan mereka jika di antara mereka ada lima puluh orang saleh. Kemudian ia turun sampai sepuluh, dan Allah berfirman: (Aku tidak membinasakan mereka jika di antara mereka ada sepuluh orang saleh.)'
+  quiz:
+  - block: 0
+    question:
+      ar: بماذا بشرت الملائكة إبراهيم؟
+      fr: Quelle bonne nouvelle les anges annoncèrent-ils à Ibrāhīm ?
+      en: What good news did the angels bring Ibrahim?
+      id: Kabar gembira apa yang dibawa malaikat kepada Ibrahim?
+    options:
+      ar:
+      - بغلام عليم
+      - بملك مصر
+      - بالنصر في الحرب
+      - بمطر كثير
+      fr:
+      - Un garçon plein de science
+      - Le royaume d'Égypte
+      - La victoire à la guerre
+      - Une pluie abondante
+      en:
+      - A boy of knowledge
+      - The kingdom of Egypt
+      - Victory in war
+      - Plentiful rain
+      id:
+      - Seorang anak yang berilmu
+      - Kerajaan Mesir
+      - Kemenangan perang
+      - Hujan lebat
+  - block: 0
+    question:
+      ar: لماذا جادل إبراهيم في قوم لوط؟
+      fr: Pourquoi Ibrāhīm discuta-t-il au sujet de ce peuple ?
+      en: Why did Ibrahim argue about this people?
+      id: Mengapa Ibrahim berdebat tentang kaum ini?
+    options:
+      ar:
+      - كان يرجو أن ينيبوا
+      - كان يخافهم
+      - كان له مال عندهم
+      - كان يريد أن يحكمهم
+      fr:
+      - Il espérait qu'ils reviennent
+      - Il avait peur d'eux
+      - Il avait des biens chez eux
+      - Il voulait les gouverner
+      en:
+      - He hoped that they would turn back
+      - He was afraid of them
+      - He had property with them
+      - He wanted to rule them
+      id:
+      - Ia berharap mereka bertobat
+      - Ia takut kepada mereka
+      - Ia mempunyai harta pada mereka
+      - Ia ingin memerintah mereka
+  - block: 0
+    question:
+      ar: كيف وصف الله إبراهيم هنا؟
+      fr: Comment Allah décrit-Il Ibrāhīm ici ?
+      en: How does Allah describe Ibrahim here?
+      id: Bagaimana Allah menyifati Ibrahim di sini?
+    options:
+      ar:
+      - حليم أواه منيب
+      - قوي غني
+      - ملك عادل
+      - صياد ماهر
+      fr:
+      - Indulgent, implorant, repentant
+      - Fort et riche
+      - Un roi juste
+      - Un chasseur habile
+      en:
+      - Forbearing, imploring, turning back to Allah
+      - Strong and rich
+      - A just king
+      - A skilled hunter
+      id:
+      - Penyantun, banyak mengadu, dan suka kembali kepada Allah
+      - Kuat dan kaya
+      - Raja yang adil
+      - Pemburu yang mahir
+- id: lut.05
+  title:
+    ar: ضيوف لوط
+    fr: Les hôtes de Lūṭ
+    en: The guests of Lut
+    id: Tamu-tamu Luth
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 179
+    quran_refs:
+    - 11:77
+    text_ar: قال الله تعالى وقال ﴿وَلَمّا جاءَتْ رُسُلُنا لُوطاً سِيءَ بِهِمْ وَضاقَ بِهِمْ ذَرْعاً وَقالَ هذا يَوْمٌ عَصِيبٌ﴾ قال المفسرون لما فصلت الملائكة من عند إبراهيم وهم جبريل وميكائيل وإسرافيل أقبلوا حتى أتوا أرض سدوم في صور شبان حسان اختبارا من الله تعالى لقوم لوط وإقامة للحجة عليهم فاستضافوا لوطا عليه السلام وذلك عند غروب الشمس فخشي إن لم يضفهم يضيفهم غيره وحسبهم بشرا من الناس وسيء بهم وضاق بهم ذرعا وقال هذا يوم عصيب * قال ابن عباس ومجاهد وقتادة ومحمد بن إسحاق شديد بلاؤه وذلك لما يعلم من مدافعته الليلة عنهم كما كان يصنع بهم في غيرهم وكانوا قد اشترطوا عليه أن لا يضيف أحدا ولكن رأى من لا يمكن المحيد عنه *
+    text:
+      fr: 'Allah le Très-Haut a dit : {Quand Nos messagers vinrent à Lūṭ, il fut affligé à cause d''eux et se sentit impuissant à les protéger. Il dit : Voici un jour terrible}. Les commentateurs ont dit : Quand les anges, qui étaient Jibrīl, Mīkāʾīl et Isrāfīl, eurent quitté Ibrāhīm, ils avancèrent jusqu''à la terre de Sodome, sous l''apparence de beaux jeunes hommes, pour mettre à l''épreuve, de la part d''Allah le Très-Haut, le peuple de Lūṭ et établir l''argument contre eux. Ils demandèrent l''hospitalité à Lūṭ, sur lui la paix. C''était au coucher du soleil. Il craignit, s''il ne les accueillait pas, qu''un autre ne les accueille, et il les prit pour des êtres humains. Il fut affligé à cause d''eux, se sentit impuissant à les protéger et dit : Voici un jour terrible. Ibn ʿAbbās, Mujāhid, Qatāda et Muḥammad ibn Isḥāq ont dit : c''est-à-dire dont l''épreuve est dure.
+
+
+        C''est qu''il savait qu''il devrait les défendre cette nuit-là, comme il le faisait avec eux pour d''autres. Ils lui avaient imposé la condition de n''accueillir personne, mais il vit des gens auxquels il ne pouvait se dérober.'
+      en: 'Allah the Exalted said: {When Our messengers came to Lut, he was distressed because of them and felt unable to protect them. He said: This is a terrible day}. The commentators said: When the angels, who were Jibril, Mika''il and Israfil, had left Ibrahim, they went on until they came to the land of Sodom, in the form of handsome young men, as a test from Allah the Exalted for the people of Lut and to establish the proof against them. They asked Lut, upon him be peace, for hospitality. This was at sunset. He feared that if he did not host them, someone else would, and he took them for human beings. He was distressed because of them, felt unable to protect them and said: This is a terrible day. Ibn ''Abbas, Mujahid, Qatada and Muhammad ibn Ishaq said: that is, one whose trial is severe.
+
+
+        This was because he knew that he would have to defend them that night, as he used to do with his people for others. They had laid down the condition that he host no one, but he saw people whom he could not turn away from.'
+      id: 'Allah Ta''ala berfirman: {Dan ketika utusan-utusan Kami datang kepada Luth, ia bersedih karena mereka dan merasa tidak berdaya melindungi mereka. Ia berkata: Ini hari yang amat sulit}. Para ahli tafsir berkata: Ketika para malaikat, yaitu Jibril, Mikail, dan Israfil, meninggalkan Ibrahim, mereka berjalan hingga mendatangi negeri Sodom dalam rupa pemuda-pemuda yang tampan, sebagai ujian dari Allah Ta''ala bagi kaum Luth dan untuk menegakkan hujah atas mereka. Mereka meminta dijamu oleh Luth ''alaihissalam, dan itu ketika matahari terbenam. Ia khawatir jika tidak menjamu mereka, orang lain yang akan menjamu mereka, dan ia mengira mereka manusia. Ia bersedih karena mereka, merasa tidak berdaya melindungi mereka, dan berkata: Ini hari yang amat sulit. Ibnu ''Abbas, Mujahid, Qatadah, dan Muhammad bin Ishaq berkata: yaitu yang berat cobaannya.
+
+
+        Hal itu karena ia tahu bahwa malam itu ia harus membela mereka, sebagaimana yang ia lakukan terhadap kaumnya untuk orang lain. Mereka telah mensyaratkan kepadanya agar tidak menjamu siapa pun, tetapi ia melihat orang-orang yang tidak mungkin ia hindari.'
+  - kind: variant
+    folded: true
+    page: 179
+    quran_refs: []
+    text_ar: وذكر قتادة انهم وردوا عليه وهو في ارض له يعمل فيها فتضيفوا فاستحيى منهم وانطلق امامهم وجعل يعرّض لهم في الكلام لعلهم ينصرفون عن هذه القرية وينزلوا في غيرها فقال لهم فيما قال يا هؤلاء ما أعلم على وجه الأرض أهل بلد أخبث من هؤلاء ثم مشى قليلا ثم أعاد ذلك عليهم حتى كرره اربع مرات قال وكانوا قد أمروا ان لا يهلكوهم حتى يشهد عليهم نبيهم بذلك *
+    text:
+      fr: 'Qatāda a mentionné qu''ils arrivèrent à lui tandis qu''il travaillait dans une terre à lui, et lui demandèrent l''hospitalité. Il eut honte devant eux et marcha devant eux. Il se mit à leur parler par allusions, dans l''espoir qu''ils se détournent de cette cité et s''arrêtent dans une autre. Il leur dit, entre autres choses : Ô vous, je ne connais pas sur la face de la terre de gens d''un pays plus mauvais que ceux-ci. Puis il marcha un peu, puis le leur redit, jusqu''à le répéter quatre fois. Il a dit : Il leur avait été ordonné de ne pas les détruire avant que leur prophète n''ait témoigné de cela contre eux.'
+      en: 'Qatada mentioned that they came to him while he was working in some land of his, and asked for hospitality. He was ashamed before them and walked ahead of them. He began to speak to them by allusion, hoping that they would turn away from this town and stop in another. He said to them, among other things: O you, I do not know on the face of the earth people of a land more evil than these. Then he walked a little, then said it to them again, until he had repeated it four times. He said: They had been commanded not to destroy them until their prophet had borne witness to that against them.'
+      id: 'Qatadah menyebutkan bahwa mereka datang kepadanya ketika ia sedang bekerja di tanahnya, lalu mereka meminta dijamu. Ia malu kepada mereka dan berjalan di depan mereka. Ia mulai menyindir dalam pembicaraan agar mereka berpaling dari negeri ini dan singgah di negeri lain. Ia berkata kepada mereka di antara yang ia katakan: Wahai kalian, aku tidak mengetahui di muka bumi ini penduduk negeri yang lebih jahat daripada mereka ini. Kemudian ia berjalan sedikit, lalu mengulanginya kepada mereka, hingga ia mengulanginya empat kali. Ia berkata: Mereka telah diperintahkan agar tidak membinasakan kaum itu sampai nabi mereka bersaksi atas mereka tentang hal itu.'
+  - kind: variant
+    folded: true
+    page: 179
+    quran_refs: []
+    text_ar: وقال السدي خرجت الملائكة من عند إبراهيم نحو قوم لوط فأتوها نصف النهار فلما بلغوا نهر سدوم لقوا ابنة لوط تستقي من الماء لأهلها وكانت له ابنتان اسم الكبرى ريثا والصغرى ذعرتا فقالوا لها يا جارية هل من منزل فقالت لهم مكانكم لا تدخلوا حتى آتيكم فرقت عليهم من قومها فاتت أباها فقالت يا أبتاه أرادك فتيان على باب المدينة ما رأيت وجوه قوم قط هي أحسن منهم لا يأخذهم قومك فيفضحوهم وقد كان قومه نهوه أن يضيف رجلا فجاء بهم فلم يعلم أحد إلا أهل البيت فخرجت امرأته فأخبرت قومها فقالت إن في بيت لوط رجالا ما رأيت مثل وجوههم قط فجاءه قومه يهرعون اليه.
+    text:
+      fr: 'As-Suddī a dit : Les anges partirent de chez Ibrāhīm vers le peuple de Lūṭ et arrivèrent au milieu du jour. Quand ils atteignirent le fleuve de Sodome, ils rencontrèrent la fille de Lūṭ, qui puisait de l''eau pour sa famille. Il avait deux filles : l''aînée s''appelait Rīthā, et la cadette Dhaʿartā. Ils lui dirent : Ô jeune fille, y a-t-il un gîte ? Elle leur dit : Restez où vous êtes, n''entrez pas avant que je revienne à vous. Elle eut peur pour eux, à cause de son peuple. Elle alla trouver son père et dit : Ô mon père, des jeunes hommes te demandent à la porte de la ville. Je n''ai jamais vu de gens aux visages plus beaux que les leurs. Que ton peuple ne les prenne pas et ne les déshonore pas. Or son peuple lui avait interdit d''accueillir un homme. Il les amena donc, et personne ne le sut, sinon les gens de la maison. Mais sa femme sortit informer son peuple. Elle dit : Il y a dans la maison de Lūṭ des hommes aux visages tels que je n''en ai jamais vus. Son peuple vint alors à lui en accourant.'
+      en: 'As-Suddi said: The angels left Ibrahim for the people of Lut and came to them at midday. When they reached the river of Sodom, they met the daughter of Lut, who was drawing water for her family. He had two daughters: the elder was called Ritha and the younger Dha''arta. They said to her: O girl, is there a place to stay? She said to them: Stay where you are and do not go in until I come to you. She feared for them because of her people. She went to her father and said: O my father, some young men want you at the gate of the town. I have never seen people with faces more handsome than theirs. Do not let your people take them and shame them. His people had forbidden him to host any man. So he brought them, and no one knew except the people of the house. But his wife went out and told her people. She said: There are in the house of Lut men with faces such as I have never seen. So his people came to him, rushing.'
+      id: 'As-Suddi berkata: Para malaikat keluar dari sisi Ibrahim menuju kaum Luth dan sampai kepada mereka pada tengah hari. Ketika mereka mencapai sungai Sodom, mereka bertemu putri Luth yang sedang mengambil air untuk keluarganya. Ia mempunyai dua orang putri; yang sulung bernama Ritsa dan yang bungsu Dza''arta. Mereka berkata kepadanya: Wahai gadis, adakah tempat singgah? Ia berkata kepada mereka: Tetaplah di tempat kalian, jangan masuk sampai aku datang kepada kalian. Ia mengkhawatirkan mereka dari kaumnya. Ia mendatangi ayahnya dan berkata: Wahai ayahku, ada beberapa pemuda di pintu kota yang mencarimu. Aku tidak pernah melihat wajah suatu kaum yang lebih tampan daripada mereka. Jangan sampai kaummu mengambil mereka lalu mempermalukan mereka. Kaumnya telah melarangnya menjamu seorang laki-laki. Maka ia membawa mereka, dan tidak ada yang mengetahui selain penghuni rumah. Tetapi istrinya keluar dan memberi tahu kaumnya. Ia berkata: Di rumah Luth ada laki-laki yang belum pernah aku lihat wajah seperti wajah mereka. Maka kaumnya datang kepadanya dengan bergegas.'
+  - kind: text
+    folded: false
+    page: 180
+    quran_refs:
+    - 11:78
+    - 11:78
+    - '33:6'
+    - 26:165-166
+    text_ar: وقوله ﴿وَمِنْ قَبْلُ كانُوا يَعْمَلُونَ السَّيِّئاتِ﴾. أي هذا مع ما سلف لهم من الذنوب العظيمة الكبيرة الكثيرة ﴿قالَ يا قَوْمِ هؤُلاءِ بَناتِي هُنَّ أَطْهَرُ لَكُمْ﴾ يرشدهم الى غشيان نسائهم وهن بناته شرعا لأن النبي للأمة بمنزلة الوالد كما ورد في الحديث وكما قال تعالى ﴿النَّبِيُّ أَوْلى بِالْمُؤْمِنِينَ مِنْ أَنْفُسِهِمْ وَأَزْواجُهُ أُمَّهاتُهُمْ﴾ وفي قول بعض الصحابة والسلف وهو أب لهم. وهذا كقوله ﴿أَتَأْتُونَ الذُّكْرانَ مِنَ الْعالَمِينَ * وَتَذَرُونَ ما خَلَقَ لَكُمْ رَبُّكُمْ مِنْ أَزْواجِكُمْ بَلْ أَنْتُمْ قَوْمٌ عادُونَ﴾
+    text:
+      fr: 'Sa parole {Auparavant, ils faisaient déjà de mauvaises actions}, c''est-à-dire : cela, en plus de leurs péchés passés, énormes, grands et nombreux. {Il dit : Ô mon peuple, voici mes filles, elles sont plus pures pour vous}. Il les oriente vers leurs propres femmes, qui sont ses filles selon la loi, car le prophète est pour la communauté comme le père, ainsi que cela est venu dans le hadith et comme le Très-Haut a dit : {Le Prophète a plus de droit sur les croyants qu''eux-mêmes, et ses épouses sont leurs mères}. Et, dans la parole de certains des Compagnons et des anciens : « et il est un père pour eux ». C''est comme Sa parole : {Allez-vous aux mâles, parmi tous les êtres, et délaissez-vous les épouses que votre Seigneur a créées pour vous ? Vous êtes plutôt un peuple transgresseur}.'
+      en: 'His words {Before that they had been doing evil deeds}, that is: this, on top of their past sins, enormous, great and many. {He said: O my people, these are my daughters; they are purer for you}. He directs them to their own wives, who are his daughters in the law, for the prophet is to the community like the father, as came in the hadith and as the Exalted said: {The Prophet has more right over the believers than they have over themselves, and his wives are their mothers}. And, in the saying of some of the Companions and the early generations: "and he is a father to them". This is like His words: {Do you go to the males, of all beings, and leave the wives whom your Lord has created for you? Rather, you are a transgressing people}.'
+      id: 'Firman-Nya {Sebelumnya mereka telah mengerjakan perbuatan-perbuatan buruk}, yaitu: ini, di samping dosa-dosa mereka yang telah lalu yang amat besar dan banyak. {Ia berkata: Wahai kaumku, inilah putri-putriku, mereka lebih suci bagi kalian}. Ia mengarahkan mereka untuk mendatangi istri-istri mereka, yang menurut syariat adalah putri-putrinya, karena nabi bagi umat berkedudukan seperti ayah, sebagaimana datang dalam hadis dan sebagaimana Allah Ta''ala berfirman: {Nabi lebih berhak atas orang-orang yang beriman daripada diri mereka sendiri, dan istri-istrinya adalah ibu-ibu mereka}. Dan dalam ucapan sebagian sahabat dan salaf: "dan ia adalah bapak bagi mereka". Ini seperti firman-Nya: {Apakah kalian mendatangi laki-laki di antara manusia, dan kalian tinggalkan istri-istri yang diciptakan Tuhan kalian untuk kalian? Bahkan kalian adalah kaum yang melanggar batas}.'
+  - kind: discussion
+    folded: true
+    page: 180
+    quran_refs: []
+    text_ar: وهذا هو الّذي نص عليه مجاهد وسعيد بن جبير والربيع بن انس وقتادة والسدي ومحمد ابن إسحاق وهو الصواب. والقول الآخر خطأ مأخوذ من أهل الكتاب وقد تصحف عليهم كما أخطأوا في قولهم إن الملائكة كانوا اثنين وانهم تعشوا عنده وقد خبط أهل الكتاب في هذه القصة تخبيطا عظيما
+    text:
+      fr: C'est ce qu'ont dit explicitement Mujāhid, Saʿīd ibn Jubayr, ar-Rabīʿ ibn Anas, Qatāda, as-Suddī et Muḥammad ibn Isḥāq, et c'est ce qui est juste. L'autre avis est une erreur prise aux gens du Livre, chez qui le texte s'est altéré, comme ils se sont trompés en disant que les anges étaient deux et qu'ils dînèrent chez lui. Les gens du Livre se sont égarés énormément dans cette histoire.
+      en: This is what Mujahid, Sa'id ibn Jubayr, ar-Rabi' ibn Anas, Qatada, as-Suddi and Muhammad ibn Ishaq stated explicitly, and it is what is correct. The other view is a mistake taken from the People of the Book, among whom the text was corrupted, just as they were mistaken in saying that the angels were two and that they dined with him. The People of the Book have gone enormously astray in this story.
+      id: Inilah yang ditegaskan oleh Mujahid, Sa'id bin Jubair, ar-Rabi' bin Anas, Qatadah, as-Suddi, dan Muhammad bin Ishaq, dan inilah yang benar. Pendapat yang lain adalah kesalahan yang diambil dari Ahli Kitab, dan telah terjadi salah baca pada mereka, sebagaimana mereka keliru dalam ucapan mereka bahwa para malaikat itu dua dan bahwa mereka makan malam di rumahnya. Ahli Kitab telah sangat kacau dalam kisah ini.
+  - kind: text
+    folded: false
+    page: 180
+    quran_refs:
+    - 11:78
+    - 11:79
+    text_ar: وقوله ﴿فَاتَّقُوا اللهَ وَلا تُخْزُونِ فِي ضَيْفِي أَلَيْسَ مِنْكُمْ رَجُلٌ رَشِيدٌ﴾ نهى لهم عن تعاطى ما لا يليق من الفاحشة وشهادة عليهم بأنه ليس فيهم رجل له مسكة ولا فيه خير بل الجميع سفهاء. فجرة أقوياء. كفرة أغبياء. وكان هذا من جملة ما أراد الملائكة أن يسمعو منه من قبل أن يسألوه عنه. فقال قومه عليهم لعنة الله الحميد المجيد. مجيبين لنبيهم فيما أمرهم به من الأمر السديد ﴿لَقَدْ عَلِمْتَ ما لَنا فِي بَناتِكَ مِنْ حَقٍّ وَإِنَّكَ لَتَعْلَمُ ما نُرِيدُ﴾ يقولون عليهم لعائن الله لقد علمت يا لوط إنه لا أرب لنا في نسائنا وانك لتعلم مرادنا وغرضنا. واجهوا بهذا الكلام القبيح رسولهم الكريم ولم يخافوا سطوة العظيم. ذي العذاب الأليم.
+    text:
+      fr: 'Sa parole {Craignez donc Allah et ne me couvrez pas de honte devant mes hôtes. N''y a-t-il pas parmi vous un homme droit ?} : il leur interdit de s''adonner à la turpitude, qui ne convient pas, et témoigne contre eux qu''il n''y a pas parmi eux un homme qui ait du jugement ou en qui il y ait du bien ; tous sont au contraire insensés, pervers et forts, mécréants et stupides. C''était là une des choses que les anges voulaient entendre de lui avant de l''interroger à ce sujet.
+
+
+        Son peuple, sur eux la malédiction d''Allah, le Digne de louange, le Glorieux, dit en réponse à leur prophète, pour la chose droite qu''il leur ordonnait : {Tu sais bien que nous n''avons aucun droit sur tes filles, et tu sais très bien ce que nous voulons}. Ils disent, sur eux les malédictions d''Allah : tu sais bien, ô Lūṭ, que nous n''avons pas d''attrait pour nos femmes, et tu sais très bien notre désir et notre but. Ils affrontèrent avec ces mots laids leur noble messager, sans craindre l''assaut du Très-Grand, Celui qui a le châtiment douloureux.'
+      en: 'His words {So fear Allah and do not disgrace me before my guests. Is there not among you one upright man?}: he forbids them to engage in the indecency, which is not fitting, and bears witness against them that there is not among them a man who has any judgement or in whom there is any good; rather, all of them are fools, wicked and strong, disbelieving and stupid. This was one of the things the angels wanted to hear from him before asking him about it.
+
+
+        His people, upon them be the curse of Allah, the Praiseworthy, the Glorious, said in answer to their prophet, about the right thing he had commanded them: {You know well that we have no right to your daughters, and you know very well what we want}. They say, upon them be the curses of Allah: you know well, O Lut, that we have no desire for our women, and you know very well our wish and our aim. They confronted their noble messenger with these ugly words, without fearing the assault of the Almighty, who has the painful punishment.'
+      id: 'Firman-Nya {Maka bertakwalah kepada Allah dan janganlah mempermalukan aku di hadapan tamuku. Tidak adakah di antara kalian seorang laki-laki yang lurus?}: larangan bagi mereka dari melakukan kekejian yang tidak pantas, dan kesaksian atas mereka bahwa di antara mereka tidak ada seorang laki-laki yang mempunyai akal sehat maupun kebaikan; bahkan semuanya bodoh, durhaka lagi kuat, kafir lagi dungu. Ini termasuk yang ingin didengar para malaikat darinya sebelum mereka menanyakannya kepadanya.
+
+
+        Kaumnya, semoga laknat Allah Yang Maha Terpuji lagi Mahamulia atas mereka, berkata menjawab nabi mereka tentang perkara lurus yang ia perintahkan kepada mereka: {Sungguh engkau telah mengetahui bahwa kami tidak mempunyai hak atas putri-putrimu, dan sungguh engkau mengetahui apa yang kami inginkan}. Mereka berkata, semoga laknat Allah atas mereka: sungguh engkau telah mengetahui, wahai Luth, bahwa kami tidak berhasrat kepada istri-istri kami, dan sungguh engkau mengetahui keinginan dan tujuan kami. Mereka menghadapi rasul mereka yang mulia dengan ucapan buruk ini dan tidak takut akan hantaman Yang Mahaagung, Pemilik azab yang pedih.'
+  quiz:
+  - block: 0
+    question:
+      ar: في أي صورة جاءت الملائكة إلى سدوم؟
+      fr: Sous quelle apparence les anges vinrent-ils à Sodome ?
+      en: In what form did the angels come to Sodom?
+      id: Dalam rupa apa para malaikat datang ke Sodom?
+    options:
+      ar:
+      - شبان حسان
+      - شيوخ كبار
+      - تجار
+      - جنود
+      fr:
+      - De beaux jeunes hommes
+      - Des vieillards
+      - Des marchands
+      - Des soldats
+      en:
+      - Handsome young men
+      - Old men
+      - Merchants
+      - Soldiers
+      id:
+      - Pemuda-pemuda tampan
+      - Orang-orang tua
+      - Para pedagang
+      - Para prajurit
+  - block: 0
+    question:
+      ar: من الملائكة الذين جاءوا لوطا؟
+      fr: Qui étaient les anges venus chez Lūṭ ?
+      en: Who were the angels who came to Lut?
+      id: Siapakah para malaikat yang datang kepada Luth?
+    options:
+      ar:
+      - جبريل وميكائيل وإسرافيل
+      - هاروت وماروت
+      - ملك الموت وحده
+      - ملك المطر وملك الجبال
+      fr:
+      - Jibrīl, Mīkāʾīl et Isrāfīl
+      - Hārūt et Mārūt
+      - L'ange de la mort seul
+      - L'ange de la pluie et celui des montagnes
+      en:
+      - Jibril, Mika'il and Israfil
+      - Harut and Marut
+      - The angel of death alone
+      - The angel of rain and that of the mountains
+      id:
+      - Jibril, Mikail, dan Israfil
+      - Harut dan Marut
+      - Malaikat maut saja
+      - Malaikat hujan dan malaikat gunung
+  - block: 3
+    question:
+      ar: ماذا عنى لوط بقوله هؤلاء بناتي؟
+      fr: Que voulait dire Lūṭ par « voici mes filles » ?
+      en: What did Lut mean by "these are my daughters"?
+      id: Apa maksud Luth dengan "inilah putri-putriku"?
+    options:
+      ar:
+      - نساءهم، لأن النبي كالوالد لأمته
+      - جاراته
+      - أخواته
+      - خادمات بيته
+      fr:
+      - Leurs propres femmes, car le prophète est comme un père
+      - Ses voisines
+      - Ses sœurs
+      - Les servantes de sa maison
+      en:
+      - Their own wives, for the prophet is like a father
+      - His neighbours
+      - His sisters
+      - The servants of his house
+      id:
+      - Istri-istri mereka, karena nabi seperti ayah
+      - Tetangganya
+      - Saudara perempuannya
+      - Pelayan rumahnya
+- id: lut.06
+  title:
+    ar: رسل ربك
+    fr: Les messagers de ton Seigneur
+    en: The messengers of your Lord
+    id: Utusan-utusan Tuhanmu
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 180
+    quran_refs:
+    - 11:80
+    text_ar: ولهذا قال عليه السلام ﴿لَوْ أَنَّ لِي بِكُمْ قُوَّةً أَوْ آوِي إِلى رُكْنٍ شَدِيدٍ﴾ ود أن لو كان له بهم قوة أو له منعة وعشيرة ينصرونه عليهم ليحل بهم ما يستحقونه من العذاب على هذا الخطاب *
+    text:
+      fr: 'C''est pourquoi il dit, sur lui la paix : {Si j''avais une force contre vous, ou si je pouvais m''abriter auprès d''un appui solide !} Il aurait aimé avoir contre eux une force, ou une protection et un clan qui le secoure contre eux, pour leur infliger le châtiment qu''ils méritaient pour ces paroles.'
+      en: 'That is why he said, upon him be peace: {If only I had strength against you, or could take shelter with a firm support!} He would have loved to have strength against them, or protection and a clan to help him against them, so as to inflict on them the punishment they deserved for these words.'
+      id: 'Karena itu ia berkata ''alaihissalam: {Seandainya aku mempunyai kekuatan terhadap kalian, atau aku dapat berlindung kepada sandaran yang kukuh!} Ia ingin seandainya ia mempunyai kekuatan atas mereka, atau perlindungan dan kerabat yang menolongnya terhadap mereka, agar ia dapat menimpakan kepada mereka azab yang pantas mereka terima atas ucapan ini.'
+  - kind: hadith
+    folded: true
+    page: 180
+    quran_refs: []
+    text_ar: وقد قال الزهري عن سعيد بن المسيب وأبى سلمة عن أبى هريرة مرفوعا (نحن أحق بالشك من إبراهيم ويرحم الله لوطا لقد كان يأوى إلى ركن شديد ولو لبثت في السجن ما لبث يوسف لأجبت الداعي) ورواه أبو الزناد عن الأعرج عن ابى هريرة * وقال محمد بن عمرو بن علقمة عن أبى سلمة عن أبى هريرة أن رسول الله ﷺ قال رحمة الله على لوط لقد كان يأوى الى ركن شديد يعنى الله عز وجل فما بعث الله بعده من نبي إلا في ثروة من قومه.
+    text:
+      fr: 'Az-Zuhrī a dit, d''après Saʿīd ibn al-Musayyab et Abū Salama, d''après Abū Hurayra, remontant au Prophète : « Nous avons plus de droit au doute qu''Ibrāhīm. Qu''Allah fasse miséricorde à Lūṭ : il s''abritait auprès d''un appui solide. Et si j''étais resté en prison aussi longtemps que Yūsuf, j''aurais répondu à celui qui appelait. » Abū az-Zinād l''a rapporté d''après al-Aʿraj, d''après Abū Hurayra.
+
+
+        Muḥammad ibn ʿAmr ibn ʿAlqama a dit, d''après Abū Salama, d''après Abū Hurayra, que le Messager d''Allah, qu''Allah prie sur lui et le salue, a dit : « Que la miséricorde d''Allah soit sur Lūṭ : il s''abritait auprès d''un appui solide », c''est-à-dire Allah, puissant et majestueux. « Allah n''a envoyé après lui aucun prophète, sinon au milieu d''un grand nombre des siens. »'
+      en: 'Az-Zuhri said, from Sa''id ibn al-Musayyab and Abu Salama, from Abu Hurayra, traced back to the Prophet: "We have more right to doubt than Ibrahim. May Allah have mercy on Lut: he used to take shelter with a firm support. And had I stayed in prison as long as Yusuf stayed, I would have answered the one who called." Abu az-Zinad reported it from al-A''raj, from Abu Hurayra.
+
+
+        Muhammad ibn ''Amr ibn ''Alqama said, from Abu Salama, from Abu Hurayra, that the Messenger of Allah, may Allah bless him and grant him peace, said: "The mercy of Allah be upon Lut: he used to take shelter with a firm support", that is, Allah, mighty and majestic. "Allah sent no prophet after him but among a great number of his people."'
+      id: 'Az-Zuhri berkata, dari Sa''id bin al-Musayyab dan Abu Salamah, dari Abu Hurairah secara marfu'': "Kita lebih berhak ragu daripada Ibrahim. Semoga Allah merahmati Luth; sungguh ia telah berlindung kepada sandaran yang kukuh. Dan seandainya aku tinggal di penjara selama Yusuf tinggal, tentu aku memenuhi orang yang memanggil." Abu az-Zinad meriwayatkannya dari al-A''raj, dari Abu Hurairah.
+
+
+        Muhammad bin ''Amr bin ''Alqamah berkata, dari Abu Salamah, dari Abu Hurairah, bahwa Rasulullah shallallahu ''alaihi wa sallam bersabda: "Rahmat Allah atas Luth; sungguh ia telah berlindung kepada sandaran yang kukuh", yaitu Allah ''azza wa jalla. "Maka Allah tidak mengutus seorang nabi pun sesudahnya kecuali di tengah jumlah besar dari kaumnya."'
+  - kind: text
+    folded: false
+    page: 180
+    quran_refs:
+    - 15:67-71
+    - 15:72
+    - '54:36'
+    - 54:37-38
+    text_ar: وقال تعالى ﴿وَجاءَ أَهْلُ الْمَدِينَةِ يَسْتَبْشِرُونَ * قالَ إِنَّ هؤُلاءِ ضَيْفِي فَلا تَفْضَحُونِ * وَاِتَّقُوا اللهَ وَلا تُخْزُونِ * قالُوا أَوَلَمْ نَنْهَكَ عَنِ الْعالَمِينَ * قالَ هؤُلاءِ بَناتِي إِنْ كُنْتُمْ فاعِلِينَ﴾ فأمرهم بقربان نسائهم وحذرهم الاستمرار على طريقتهم وسيئاتهم هذا وهم في ذلك لا ينتهون ولا يرعوون بل كلما لهم يبالغون في تحصيل هؤلاء الضيفان ويحرضون. ولم يعلموا ما حم به القدر مما هم اليه صائرون. وصبيحة ليلتهم اليه منقلبون (وفي النسخة الحلبية منتقلون محمود الامام) ولهذا قال تعالى مقسما بحياة نبيه محمد صلوات الله وسلامه عليه ﴿لَعَمْرُكَ إِنَّهُمْ لَفِي سَكْرَتِهِمْ يَعْمَهُونَ﴾ وقال تعالى ﴿وَلَقَدْ أَنْذَرَهُمْ بَطْشَتَنا فَتَمارَوْا بِالنُّذُرِ﴾. ﴿* وَلَقَدْ راوَدُوهُ عَنْ ضَيْفِهِ فَطَمَسْنا أَعْيُنَهُمْ فَذُوقُوا عَذابِي وَنُذُرِ * وَلَقَدْ صَبَّحَهُمْ بُكْرَةً عَذابٌ مُسْتَقِرٌّ﴾
+    text:
+      fr: 'Et le Très-Haut a dit : {Les gens de la ville vinrent en se réjouissant. Il dit : Ceux-ci sont mes hôtes, ne me déshonorez pas. Craignez Allah et ne me couvrez pas de honte. Ils dirent : Ne t''avions-nous pas interdit les gens ? Il dit : Voici mes filles, si vous devez agir}. Il leur ordonna donc d''aller à leurs femmes et les mit en garde contre le fait de persister dans leur voie et leurs mauvaises actions. Malgré cela, ils ne cessaient pas et ne revenaient pas à eux. Au contraire, chaque fois qu''il leur interdisait, ils s''acharnaient à obtenir ces hôtes et s''excitaient. Ils ne savaient pas ce que le destin avait décrété, vers quoi ils allaient et vers quoi ils seraient renversés au matin de leur nuit (Dans la copie d''Alep : « transportés ». Maḥmūd al-Imām).
+
+
+        C''est pourquoi le Très-Haut a dit, en jurant par la vie de Son Prophète Muḥammad, que les prières d''Allah et Son salut soient sur lui : {Par ta vie ! Ils erraient, aveuglés, dans leur ivresse}. Et le Très-Haut a dit : {Il les avait avertis de Notre assaut, mais ils mirent en doute les avertissements. Ils voulurent le faire renoncer à ses hôtes, et Nous effaçâmes leurs yeux. Goûtez donc Mon châtiment et Mes avertissements. Au petit matin, un châtiment durable les surprit}.'
+      en: 'And the Exalted said: {The people of the town came, rejoicing. He said: These are my guests, so do not shame me. Fear Allah and do not disgrace me. They said: Did we not forbid you people? He said: These are my daughters, if you must act}. So he commanded them to go to their wives and warned them against persisting in their way and their evil deeds. Despite this, they did not stop and did not come back to themselves. Rather, each time he forbade them, they strove all the harder to get hold of these guests and urged one another on. They did not know what destiny had decreed, what they were heading for and to what they would be overturned on the morning of their night (In the Aleppo copy: "moved". Mahmud al-Imam).
+
+
+        That is why the Exalted said, swearing by the life of His Prophet Muhammad, may the blessings of Allah and His peace be upon him: {By your life! They were wandering blindly in their drunkenness}. And the Exalted said: {He had warned them of Our assault, but they disputed the warnings. They sought to make him give up his guests, so We wiped out their eyes. Taste, then, My punishment and My warnings. In the early morning a lasting punishment came upon them}.'
+      id: 'Dan Allah Ta''ala berfirman: {Dan penduduk kota itu datang dengan gembira. Ia berkata: Sesungguhnya mereka ini tamuku, maka janganlah kalian mempermalukan aku. Dan bertakwalah kepada Allah dan janganlah kalian menghinakan aku. Mereka berkata: Bukankah kami telah melarangmu dari orang-orang? Ia berkata: Inilah putri-putriku, jika kalian hendak berbuat}. Ia memerintahkan mereka mendekati istri-istri mereka dan memperingatkan mereka agar tidak terus dalam jalan dan perbuatan buruk mereka. Meskipun demikian, mereka tidak berhenti dan tidak sadar. Bahkan setiap kali ia melarang mereka, mereka semakin berusaha mendapatkan tamu-tamu ini dan saling mendorong. Mereka tidak mengetahui apa yang telah ditetapkan takdir, ke mana mereka menuju, dan ke mana mereka akan dibalikkan pada pagi dari malam itu (Dalam naskah Halab: "dipindahkan". Mahmud al-Imam).
+
+
+        Karena itu Allah Ta''ala berfirman dengan bersumpah demi kehidupan Nabi-Nya Muhammad, semoga selawat dan salam Allah tercurah kepadanya: {Demi umurmu! Sesungguhnya mereka terombang-ambing dalam kemabukan mereka}. Dan Allah Ta''ala berfirman: {Dan sungguh ia telah memperingatkan mereka akan hantaman Kami, tetapi mereka meragukan peringatan-peringatan itu. Dan sungguh mereka telah membujuknya agar menyerahkan tamunya, lalu Kami hapuskan mata mereka. Maka rasakanlah azab-Ku dan peringatan-peringatan-Ku. Dan sungguh pada pagi hari mereka ditimpa azab yang tetap}.'
+  - kind: text
+    folded: false
+    page: 181
+    quran_refs:
+    - 11:81
+    - 54:37-38
+    text_ar: ذكر المفسرون وغيرهم أن نبي الله لوطا عليه السلام جعل يمانع قومه الدخول ويدافعهم والباب مغلق وهم يرومون فتحه ولوجه وهو يعظهم وينهاهم من وراء الباب وكل ما لهم في الجاج والعاج فلما ضاق الأمر وعسر الحال قال * لو أن لي بكم قوة أو آوى الى ركن شديد لأحللت بكم النكال * قالت الملائكة ﴿يا لُوطُ إِنّا رُسُلُ رَبِّكَ لَنْ يَصِلُوا إِلَيْكَ﴾ وذكروا أن جبريل عليه السلام خرج عليهم فضرب وجوههم خفقة بطرف جناحه فطمست أعينهم حتى قيل إنها غارت بالكلية ولم يبق لها محل ولا عين ولا أثر فرجعوا يتجسسون مع الحيطان. ويتوعدون رسول الرحمن. ويقولون إذا كان الغد كان لنا وله شان قال الله تعالى ﴿وَلَقَدْ راوَدُوهُ عَنْ ضَيْفِهِ فَطَمَسْنا أَعْيُنَهُمْ فَذُوقُوا عَذابِي وَنُذُرِ * وَلَقَدْ صَبَّحَهُمْ بُكْرَةً عَذابٌ مُسْتَقِرٌّ﴾
+    text:
+      fr: 'Les commentateurs et d''autres ont mentionné que le prophète d''Allah Lūṭ, sur lui la paix, se mit à empêcher son peuple d''entrer et à les repousser, la porte fermée, tandis qu''ils voulaient l''ouvrir et la franchir. Il les exhortait et le leur interdisait de derrière la porte, et eux s''acharnaient et insistaient. Quand l''affaire devint étroite et la situation difficile, il dit : Si j''avais une force contre vous, ou si je pouvais m''abriter auprès d''un appui solide, je vous infligerais le châtiment. Les anges dirent : {Ô Lūṭ, nous sommes les messagers de ton Seigneur. Ils ne parviendront pas jusqu''à toi}.
+
+
+        Ils ont mentionné que Jibrīl, sur lui la paix, sortit vers eux et leur frappa le visage d''un coup du bord de son aile, et leurs yeux furent effacés. On a même dit qu''ils s''enfoncèrent entièrement, et qu''il ne leur resta ni place, ni œil, ni trace. Ils s''en retournèrent en tâtonnant le long des murs, menaçant le messager du Tout Miséricordieux et disant : Demain, nous aurons affaire à lui. Allah le Très-Haut a dit : {Ils voulurent le faire renoncer à ses hôtes, et Nous effaçâmes leurs yeux. Goûtez donc Mon châtiment et Mes avertissements. Au petit matin, un châtiment durable les surprit}.'
+      en: 'The commentators and others mentioned that the prophet of Allah Lut, upon him be peace, began to keep his people from entering and to push them back, the door being closed, while they wanted to open it and go in. He exhorted them and forbade them from behind the door, while they persisted and insisted. When the matter became tight and the situation hard, he said: If only I had strength against you, or could take shelter with a firm support, I would bring punishment down on you. The angels said: {O Lut, we are the messengers of your Lord. They will not reach you}.
+
+
+        They mentioned that Jibril, upon him be peace, went out to them and struck their faces a blow with the edge of his wing, and their eyes were wiped out. It was even said that they sank in altogether, and that neither place, nor eye, nor trace of them remained. They went back feeling their way along the walls, threatening the messenger of the All-Merciful and saying: Tomorrow we shall have business with him. Allah the Exalted said: {They sought to make him give up his guests, so We wiped out their eyes. Taste, then, My punishment and My warnings. In the early morning a lasting punishment came upon them}.'
+      id: 'Para ahli tafsir dan lainnya menyebutkan bahwa nabi Allah Luth ''alaihissalam menghalangi kaumnya masuk dan menahan mereka, sedangkan pintu tertutup dan mereka ingin membuka dan memasukinya. Ia menasihati dan melarang mereka dari balik pintu, sedangkan mereka terus berkeras dan mendesak. Ketika perkara menjadi sempit dan keadaan menjadi sulit, ia berkata: Seandainya aku mempunyai kekuatan terhadap kalian, atau aku dapat berlindung kepada sandaran yang kukuh, tentu aku timpakan hukuman kepada kalian. Para malaikat berkata: {Wahai Luth, sesungguhnya kami utusan-utusan Tuhanmu. Mereka tidak akan sampai kepadamu}.
+
+
+        Mereka menyebutkan bahwa Jibril ''alaihissalam keluar menemui mereka dan memukul wajah mereka dengan ujung sayapnya, lalu mata mereka terhapus. Bahkan dikatakan bahwa mata itu masuk seluruhnya, dan tidak tersisa tempatnya, matanya, maupun bekasnya. Mereka pulang sambil meraba-raba dinding, mengancam utusan ar-Rahman, dan berkata: Besok kami akan berurusan dengannya. Allah Ta''ala berfirman: {Dan sungguh mereka telah membujuknya agar menyerahkan tamunya, lalu Kami hapuskan mata mereka. Maka rasakanlah azab-Ku dan peringatan-peringatan-Ku. Dan sungguh pada pagi hari mereka ditimpa azab yang tetap}.'
+  quiz:
+  - block: 3
+    question:
+      ar: من ضرب وجوه القوم بطرف جناحه؟
+      fr: Qui frappa leurs visages du bord de son aile ?
+      en: Who struck their faces with the edge of his wing?
+      id: Siapa yang memukul wajah mereka dengan ujung sayapnya?
+    options:
+      ar:
+      - جبريل
+      - ميكائيل
+      - إسرافيل
+      - ملك الموت
+      fr:
+      - Jibrīl
+      - Mīkāʾīl
+      - Isrāfīl
+      - L'ange de la mort
+      en:
+      - Jibril
+      - Mika'il
+      - Israfil
+      - The angel of death
+      id:
+      - Jibril
+      - Mikail
+      - Israfil
+      - Malaikat maut
+  - block: 3
+    question:
+      ar: ماذا أصاب القوم الذين أرادوا دخول البيت؟
+      fr: Qu'arriva-t-il à ceux qui voulaient entrer dans la maison ?
+      en: What happened to those who wanted to enter the house?
+      id: Apa yang menimpa orang-orang yang ingin memasuki rumah itu?
+    options:
+      ar:
+      - طمست أعينهم
+      - ناموا
+      - غرقوا
+      - ضاعوا في الجبل
+      fr:
+      - Leurs yeux furent effacés
+      - Ils s'endormirent
+      - Ils se noyèrent
+      - Ils se perdirent dans la montagne
+      en:
+      - Their eyes were wiped out
+      - They fell asleep
+      - They drowned
+      - They got lost in the mountain
+      id:
+      - Mata mereka terhapus
+      - Mereka tertidur
+      - Mereka tenggelam
+      - Mereka tersesat di gunung
+  - block: 3
+    question:
+      ar: ماذا قالت الملائكة للوط؟
+      fr: Que dirent les anges à Lūṭ ?
+      en: What did the angels say to Lut?
+      id: Apa yang dikatakan para malaikat kepada Luth?
+    options:
+      ar:
+      - إنا رسل ربك لن يصلوا إليك
+      - افتح لهم الباب
+      - سنرجع غدا
+      - ابحث عن ملك ينصرك
+      fr:
+      - Nous sommes les messagers de ton Seigneur, ils ne parviendront pas jusqu'à toi
+      - Ouvre-leur la porte
+      - Nous reviendrons demain
+      - Cherche un roi qui te secoure
+      en:
+      - We are the messengers of your Lord, they will not reach you
+      - Open the door for them
+      - We shall come back tomorrow
+      - Look for a king to help you
+      id:
+      - Kami utusan-utusan Tuhanmu, mereka tidak akan sampai kepadamu
+      - Bukakan pintu bagi mereka
+      - Kami akan kembali besok
+      - Carilah raja yang menolongmu
+- id: lut.07
+  title:
+    ar: الخروج بالليل
+    fr: Le départ dans la nuit
+    en: The departure by night
+    id: Keberangkatan di malam hari
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 181
+    quran_refs: []
+    text_ar: فذلك أن الملائكة تقدمت الى لوط عليهم السلام آمرين له بان يسرى هو وأهله من آخر الليل ولا يلتفت منكم أحد يعنى عند سماع صوت العذاب إذا حل بقومه وأمروه أن يكون سيره في آخرهم كالساقة لهم *
+    text:
+      fr: C'est que les anges s'avancèrent vers Lūṭ, sur eux la paix, et lui ordonnèrent de partir, lui et sa famille, à la fin de la nuit. {Que nul d'entre vous ne se retourne}, c'est-à-dire en entendant le bruit du châtiment, quand il s'abattrait sur son peuple. Ils lui ordonnèrent de marcher derrière eux, comme celui qui ferme la marche.
+      en: This is because the angels came forward to Lut, upon them be peace, commanding him to travel, he and his family, at the end of the night. {Let none of you turn round}, that is, on hearing the sound of the punishment when it came down on his people. They commanded him to walk behind them, like the one who brings up the rear.
+      id: Yaitu bahwa para malaikat datang kepada Luth 'alaihimussalam, memerintahkannya agar pergi, ia dan keluarganya, pada akhir malam. {Janganlah ada seorang pun di antara kalian yang menoleh}, yaitu ketika mendengar suara azab apabila menimpa kaumnya. Mereka memerintahkannya agar berjalan di belakang mereka, seperti barisan penjaga di belakang.
+  - kind: discussion
+    folded: true
+    page: 181
+    quran_refs:
+    - 11:81
+    text_ar: وقوله ﴿إِلاَّ اِمْرَأَتَكَ﴾ على قراءة النصب يحتمل أن يكون مستثنى من قوله فأسر بأهلك كأنه يقول الا امرأتك فلا تسر بها. ويحتمل أن يكون من قوله ولا يلتفت منكم أحد الا امرأتك أي فإنها ستلتفت فيصيبها ما أصابهم. ويقوى هذا الاحتمال قراءة الرفع ولكن الأول أظهر في المعنى والله أعلم * قال السهيليّ واسم امرأة لوط والهة واسم امرأة نوح والغة.
+    text:
+      fr: 'Sa parole {sauf ta femme}, dans la lecture à l''accusatif : il se peut que ce soit une exception à Sa parole « Pars avec ta famille », comme s''il disait : sauf ta femme, ne l''emmène pas. Il se peut aussi que ce soit une exception à Sa parole « que nul d''entre vous ne se retourne, sauf ta femme », c''est-à-dire qu''elle se retournera, et que l''atteindra ce qui les atteindra. La lecture au nominatif renforce cette possibilité, mais la première est plus apparente quant au sens. Allah sait mieux.
+
+
+        As-Suhaylī a dit : le nom de la femme de Lūṭ est Wāliha, et le nom de la femme de Nūḥ Wāligha.'
+      en: 'His words {except your wife}, in the reading with the accusative: it may be an exception to His words "Travel with your family", as if he said: except your wife, do not take her with you. It may also be an exception to His words "let none of you turn round, except your wife", that is, she will turn round, and what strikes them will strike her. The reading with the nominative strengthens this possibility, but the first is more apparent in meaning. Allah knows best.
+
+
+        As-Suhayli said: the name of the wife of Lut is Waliha, and the name of the wife of Nuh Waligha.'
+      id: 'Firman-Nya {kecuali istrimu} menurut bacaan nashab: mungkin merupakan pengecualian dari firman-Nya "Pergilah bersama keluargamu", seakan-akan ia berkata: kecuali istrimu, janganlah membawanya. Mungkin pula dari firman-Nya "janganlah ada seorang pun di antara kalian yang menoleh, kecuali istrimu", yaitu bahwa ia akan menoleh lalu ditimpa apa yang menimpa mereka. Bacaan rafa'' menguatkan kemungkinan ini, tetapi yang pertama lebih jelas maknanya. Allah lebih mengetahui.
+
+
+        As-Suhaili berkata: nama istri Luth adalah Walihah, dan nama istri Nuh adalah Walighah.'
+  - kind: text
+    folded: false
+    page: 181
+    quran_refs:
+    - 11:81
+    text_ar: وقالوا له مبشرين بهلاك هؤلاء البغاة العتاة الملعونين النظراء والأشباه الذين جعلهم الله سلفا لكل خائن مريب ﴿إِنَّ مَوْعِدَهُمُ الصُّبْحُ أَلَيْسَ الصُّبْحُ بِقَرِيبٍ﴾ فلما خرج لوط عليه السلام بأهله وهم ابنتاه ولم يتبعه منهم رجل واحد ويقال إن امرأته خرجت معه فالله أعلم. فلما خلصوا من بلادهم وطلعت الشمس فكان عند شروقها جاءهم من أمر الله ما لا يرد. ومن البأس الشديد ما لا يمكن أن يصد *
+    text:
+      fr: 'Ils lui dirent, en lui annonçant la perte de ces gens iniques, insolents et maudits, et de leurs pareils et semblables, dont Allah a fait des devanciers pour tout traître suspect : {Leur rendez-vous est le matin. Le matin n''est-il pas proche ?} Lūṭ, sur lui la paix, sortit avec sa famille, c''est-à-dire ses deux filles, et pas un seul homme d''entre eux ne le suivit. On dit que sa femme sortit avec lui ; Allah sait mieux. Quand ils furent sortis de leur pays et que le soleil se leva, c''est à son lever que vint à eux, de l''ordre d''Allah, ce qui n''est pas repoussé et, de la rigueur dure, ce qui ne peut être empêché.'
+      en: 'They said to him, giving him the news of the destruction of these unjust, insolent and cursed people, and of their peers and their like, whom Allah has made forerunners for every suspect traitor: {Their appointed time is the morning. Is not the morning near?} Lut, upon him be peace, went out with his family, that is, his two daughters, and not one man of them followed him. It is said that his wife went out with him; Allah knows best. When they had got clear of their land and the sun rose, it was at its rising that there came to them, of the command of Allah, what is not turned back and, of severe might, what cannot be prevented.'
+      id: 'Mereka berkata kepadanya, memberi kabar gembira tentang kebinasaan orang-orang yang zalim, sombong, dan terlaknat ini, beserta orang-orang yang serupa dan semisal mereka, yang dijadikan Allah pendahulu bagi setiap pengkhianat yang mencurigakan: {Sesungguhnya waktu mereka adalah pagi hari. Bukankah pagi itu dekat?} Maka Luth ''alaihissalam keluar bersama keluarganya, yaitu kedua putrinya, dan tidak seorang laki-laki pun dari mereka mengikutinya. Dikatakan bahwa istrinya keluar bersamanya; Allah lebih mengetahui. Ketika mereka telah lepas dari negeri mereka dan matahari terbit, pada saat terbitnya datanglah kepada kaum itu dari perintah Allah apa yang tidak dapat ditolak dan dari siksa yang keras apa yang tidak mungkin dicegah.'
+  - kind: israiliyyat
+    folded: true
+    page: 181
+    quran_refs: []
+    text_ar: وعند أهل الكتاب أن الملائكة أمروه أن يصعد الى رأس الجبل الّذي هناك فاستبعده وسأل منهم أن يذهب الى قرية قريبة منهم فقالوا اذهب فانا ننتظرك حتى تصير اليها وتستقر فيها ثم نحل بهم العذاب فذكروا أنه ذهب الى قرية صغر التي يقول الناس غور زغر فلما أشرقت الشمس نزل بهم العذاب
+    text:
+      fr: 'Chez les gens du Livre, il est dit que les anges lui ordonnèrent de monter au sommet de la montagne qui est là. Il la trouva lointaine et leur demanda d''aller dans une cité proche d''eux. Ils dirent : Va, car nous t''attendons, jusqu''à ce que tu y arrives et t''y installes, puis nous ferons descendre sur eux le châtiment. Ils ont mentionné qu''il alla dans la cité de Ṣughar, que les gens appellent Ghawr Zughar. Quand le soleil se leva, le châtiment descendit sur eux.'
+      en: 'With the People of the Book, it is said that the angels commanded him to go up to the top of the mountain that is there. He found it far and asked them to let him go to a town near them. They said: Go, for we shall wait for you until you reach it and settle in it, then we shall bring the punishment down on them. They mentioned that he went to the town of Sughar, which people call Ghawr Zughar. When the sun rose, the punishment came down on them.'
+      id: 'Menurut Ahli Kitab, para malaikat memerintahkannya naik ke puncak gunung yang ada di sana. Ia merasa itu jauh dan meminta kepada mereka agar pergi ke sebuah negeri yang dekat dengan mereka. Mereka berkata: Pergilah, kami akan menunggumu hingga engkau sampai dan menetap di sana, kemudian kami timpakan azab kepada mereka. Mereka menyebutkan bahwa ia pergi ke negeri Shughar, yang disebut orang Ghaur Zughar. Ketika matahari terbit, turunlah azab kepada mereka.'
+  quiz:
+  - block: 0
+    question:
+      ar: متى أمر لوط أن يخرج بأهله؟
+      fr: Quand Lūṭ reçut-il l'ordre de partir avec sa famille ?
+      en: When was Lut commanded to leave with his family?
+      id: Kapan Luth diperintahkan pergi bersama keluarganya?
+    options:
+      ar:
+      - آخر الليل
+      - وقت الظهر
+      - بعد شهر
+      - يوم العيد
+      fr:
+      - À la fin de la nuit
+      - À midi
+      - Un mois plus tard
+      - Le jour de la fête
+      en:
+      - At the end of the night
+      - At noon
+      - A month later
+      - On the day of the festival
+      id:
+      - Pada akhir malam
+      - Pada tengah hari
+      - Sebulan kemudian
+      - Pada hari raya
+  - block: 0
+    question:
+      ar: أين يسير لوط من أهله؟
+      fr: Où Lūṭ devait-il marcher par rapport aux siens ?
+      en: Where was Lut to walk in relation to his family?
+      id: Di manakah Luth harus berjalan dari keluarganya?
+    options:
+      ar:
+      - في آخرهم
+      - أمامهم
+      - بعيدا عنهم
+      - على يمينهم
+      fr:
+      - Derrière eux
+      - Devant eux
+      - Loin d'eux
+      - À leur droite
+      en:
+      - Behind them
+      - In front of them
+      - Far from them
+      - On their right
+      id:
+      - Di belakang mereka
+      - Di depan mereka
+      - Jauh dari mereka
+      - Di kanan mereka
+  - block: 2
+    question:
+      ar: من خرج مع لوط من أهله؟
+      fr: Qui, de sa famille, sortit avec Lūṭ ?
+      en: Who of his family went out with Lut?
+      id: Siapa dari keluarganya yang keluar bersama Luth?
+    options:
+      ar:
+      - ابنتاه
+      - أبناؤه الثلاثة
+      - إخوته
+      - أبوه
+      fr:
+      - Ses deux filles
+      - Ses trois fils
+      - Ses frères
+      - Son père
+      en:
+      - His two daughters
+      - His three sons
+      - His brothers
+      - His father
+      id:
+      - Kedua putrinya
+      - Ketiga putranya
+      - Saudara-saudaranya
+      - Ayahnya
+- id: lut.08
+  title:
+    ar: عاليها سافلها
+    fr: La cité renversée
+    en: The overturned town
+    id: Negeri yang dijungkirbalikkan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 181
+    quran_refs:
+    - 11:82-83
+    text_ar: قال الله تعالى ﴿فَلَمّا جاءَ أَمْرُنا جَعَلْنا عالِيَها سافِلَها وَأَمْطَرْنا عَلَيْها حِجارَةً مِنْ سِجِّيلٍ مَنْضُودٍ * مُسَوَّمَةً عِنْدَ رَبِّكَ وَما هِيَ مِنَ الظّالِمِينَ بِبَعِيدٍ﴾ قالوا اقتلعهن جبريل بطرف جناحه من قرارهن وكن سبع مدن بمن فيهن من الأمم فقالوا إنهم كانوا أربع مائة نسمة. وقيل أربعة آلاف نسمة وما معهم من الحيوانات وما يتبع تلك المدن من الأراضي والأماكن والمعتملات فرفع الجميع حتى بلغ بهن عنان السماء حتى سمعت الملائكة أصوات ديكتهم ونباح كلابهم ثم قلبها عليهم فجعل عاليها سافلها قال مجاهد فكان أول ما سقط منها شرفاتها
+    text:
+      fr: 'Allah le Très-Haut a dit : {Quand vint Notre ordre, Nous mîmes la cité sens dessus dessous et fîmes pleuvoir sur elle des pierres de sijjīl, en rangs serrés, marquées auprès de ton Seigneur. Et elle n''est pas loin des injustes}. Ils ont dit : Jibrīl les arracha, du bord de son aile, de leur assise. C''étaient sept villes, avec les peuples qui s''y trouvaient. Ils ont dit qu''ils étaient quatre cents âmes, et on a dit quatre mille âmes, avec les bêtes qu''ils avaient et ce qui dépendait de ces villes, terres, lieux et cultures. Il éleva le tout jusqu''à leur faire atteindre les hauteurs du ciel, au point que les anges entendirent le chant de leurs coqs et l''aboiement de leurs chiens. Puis il les renversa sur eux et mit leur dessus dessous. Mujāhid a dit : ce qui tomba en premier, ce furent leurs créneaux.'
+      en: 'Allah the Exalted said: {When Our command came, We turned it upside down and rained down on it stones of sijjil, one after another, marked with your Lord. And it is not far from the wrongdoers}. They said: Jibril tore them up, with the edge of his wing, from where they stood. They were seven cities, with the peoples in them. They said that they were four hundred souls, and it was said four thousand souls, with the animals they had and what belonged to those cities, lands, places and farms. He raised it all until he brought them up to the heights of the sky, so that the angels heard the crowing of their cocks and the barking of their dogs. Then he overturned them upon them and turned them upside down. Mujahid said: the first of it to fall was their battlements.'
+      id: 'Allah Ta''ala berfirman: {Maka ketika perintah Kami datang, Kami jungkirbalikkan negeri itu dan Kami hujani dengan batu-batu dari sijjil yang bertubi-tubi, yang diberi tanda di sisi Tuhanmu. Dan ia tidak jauh dari orang-orang yang zalim}. Mereka berkata: Jibril mencabutnya dengan ujung sayapnya dari tempatnya. Negeri itu terdiri dari tujuh kota beserta umat-umat yang ada di dalamnya. Mereka berkata bahwa jumlah mereka empat ratus jiwa, dan dikatakan empat ribu jiwa, beserta hewan-hewan mereka dan apa yang termasuk kota-kota itu berupa tanah, tempat, dan lahan garapan. Ia mengangkat semuanya hingga mencapai ketinggian langit, sampai para malaikat mendengar kokok ayam jantan dan gonggongan anjing mereka. Kemudian ia membalikkannya atas mereka dan menjadikan bagian atasnya ke bawah. Mujahid berkata: yang pertama jatuh darinya adalah puncak-puncak temboknya.'
+  - kind: text
+    folded: false
+    page: 182
+    quran_refs:
+    - 15:74
+    - '51:34'
+    - 26:173
+    - 53:53-54
+    text_ar: ﴿وَأَمْطَرْنا عَلَيْهِمْ حِجارَةً مِنْ سِجِّيلٍ﴾ والسجيل فارسي معرب وهو الشديد الصلب القوى (منضود) أي يتبع بعضها بعضا في نزولها عليهم من السماء (مسومة) أي معلمة مكتوب على كل حجر اسم صاحبه الّذي يهبط عليه فيدمغه كما قال ﴿مُسَوَّمَةً عِنْدَ رَبِّكَ لِلْمُسْرِفِينَ﴾ وكما قال تعالى ﴿وَأَمْطَرْنا عَلَيْهِمْ مَطَراً فَساءَ مَطَرُ الْمُنْذَرِينَ﴾ وقال تعالى ﴿وَالْمُؤْتَفِكَةَ أَهْوى * فَغَشّاها ما غَشّى﴾ يعنى قلبها فأهوى بها منكسة عاليها سافلها وغشاها بمطر من حجارة من سجيل متتابعة مرقومة على كل حجر اسم صاحبه الّذي سقط عليه من الحاضرين منهم في بلدهم والغائبين عنها من المسافرين والنازحين والشاذين منها *
+    text:
+      fr: '{Et fîmes pleuvoir sur eux des pierres de sijjīl}. Sijjīl est un mot persan arabisé : c''est ce qui est très dur et fort. « En rangs serrés », c''est-à-dire se suivant les unes les autres en descendant sur eux du ciel. « Marquées », c''est-à-dire portant une marque : sur chaque pierre était écrit le nom de celui sur qui elle tombait et qu''elle écrasait, comme Il a dit : {marquées auprès de ton Seigneur pour les outranciers}, et comme le Très-Haut a dit : {Nous fîmes tomber sur eux une pluie. Quelle mauvaise pluie que celle de ceux qui avaient été avertis !}.
+
+
+        Et le Très-Haut a dit : {Et la cité renversée, Il la précipita, et la recouvrit ce qui la recouvrit}, c''est-à-dire qu''Il la renversa et la fit tomber tête en bas, sens dessus dessous, et la recouvrit d''une pluie de pierres de sijjīl, qui se suivaient et portaient chacune le nom de celui sur qui elle tomba, parmi ceux d''entre eux qui étaient présents dans leur pays et ceux qui en étaient absents, voyageurs, éloignés et isolés.'
+      en: '{And rained down on them stones of sijjil}. Sijjil is a Persian word taken into Arabic: it is what is very hard and strong. "One after another", that is, following each other as they came down on them from the sky. "Marked", that is, bearing a mark: on each stone was written the name of the one on whom it fell and whom it crushed, as He said: {marked with your Lord for those who go to excess}, and as the Exalted said: {We rained down on them a rain. How evil was the rain of those who had been warned!}.
+
+
+        And the Exalted said: {And the overturned city He hurled down, and there covered it what covered it}, that is, He overturned it and cast it down head first, upside down, and covered it with a rain of stones of sijjil, following one another and each marked with the name of the one on whom it fell, among those of them who were present in their land and those who were away from it, travellers, those far off and those cut off from it.'
+      id: '{Dan Kami hujani mereka dengan batu-batu dari sijjil}. Sijjil adalah kata Persia yang diarabkan, yaitu yang sangat keras dan kuat. "Bertubi-tubi", yaitu saling mengikuti ketika turun kepada mereka dari langit. "Diberi tanda", yaitu bertanda: pada setiap batu tertulis nama orang yang akan dijatuhinya lalu dihancurkannya, sebagaimana Dia berfirman: {yang diberi tanda di sisi Tuhanmu bagi orang-orang yang melampaui batas}, dan sebagaimana Allah Ta''ala berfirman: {Dan Kami hujani mereka dengan hujan. Maka amat buruklah hujan orang-orang yang telah diberi peringatan}.
+
+
+        Dan Allah Ta''ala berfirman: {Dan negeri yang dijungkirbalikkan, Dia jatuhkan, lalu menimpanya apa yang menimpanya}, yaitu Dia membalikkannya dan menjatuhkannya terbalik, bagian atasnya ke bawah, dan menutupinya dengan hujan batu dari sijjil yang berturut-turut, pada setiap batu tertulis nama orang yang dijatuhinya, baik mereka yang hadir di negeri mereka maupun yang tidak berada di sana, yaitu para musafir, yang pergi jauh, dan yang terpisah darinya.'
+  quiz:
+  - block: 0
+    question:
+      ar: كم مدينة كانت كما ذكروا؟
+      fr: Combien de villes étaient-ce, selon ce récit ?
+      en: How many cities were there, in this account?
+      id: Berapa kota jumlahnya menurut riwayat ini?
+    options:
+      ar:
+      - سبع
+      - ثلاث
+      - اثنتان
+      - عشرون
+      fr:
+      - Sept
+      - Trois
+      - Deux
+      - Vingt
+      en:
+      - Seven
+      - Three
+      - Two
+      - Twenty
+      id:
+      - Tujuh
+      - Tiga
+      - Dua
+      - Dua puluh
+  - block: 1
+    question:
+      ar: ماذا كتب على كل حجر؟
+      fr: Qu'était-il écrit sur chaque pierre ?
+      en: What was written on each stone?
+      id: Apa yang tertulis pada setiap batu?
+    options:
+      ar:
+      - اسم من يقع عليه
+      - اسم المدينة
+      - تاريخ اليوم
+      - اسم الملك
+      fr:
+      - Le nom de celui sur qui elle tombait
+      - Le nom de la ville
+      - La date du jour
+      - Le nom du roi
+      en:
+      - The name of the one on whom it fell
+      - The name of the town
+      - The date
+      - The name of the king
+      id:
+      - Nama orang yang dijatuhinya
+      - Nama kota
+      - Tanggal hari itu
+      - Nama raja
+  - block: 1
+    question:
+      ar: ما معنى السجيل؟
+      fr: Que veut dire « sijjīl » ?
+      en: What does "sijjil" mean?
+      id: Apa arti "sijjil"?
+    options:
+      ar:
+      - الشديد الصلب القوي
+      - الخفيف الناعم
+      - البارد كالثلج
+      - الأبيض اللامع
+      fr:
+      - Ce qui est très dur et fort
+      - Ce qui est léger et doux
+      - Ce qui est froid comme la neige
+      - Ce qui est blanc et brillant
+      en:
+      - What is very hard and strong
+      - What is light and soft
+      - What is cold like snow
+      - What is white and bright
+      id:
+      - Yang sangat keras dan kuat
+      - Yang ringan dan lembut
+      - Yang dingin seperti salju
+      - Yang putih berkilau
+- id: lut.09
+  title:
+    ar: امرأة لوط
+    fr: La femme de Lūṭ
+    en: The wife of Lut
+    id: Istri Luth
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 182
+    quran_refs:
+    - '66:10'
+    text_ar: ويقال إن امرأة لوط مكثت مع قومها ويقال إنها خرجت مع زوجها وبنتيها ولكنها لما سمعت الصيحة وسقوط البلدة والتفتت الى قومها وخالفت أمر ربها قديما وحديثا وقالت وا قوماه فسقط عليها حجر فدمغها وألحقها بقومها إذ كانت على دينهم وكانت عينا لهم على من يكون عند لوط من الضيفان كما قال تعالى ﴿ضَرَبَ اللهُ مَثَلاً لِلَّذِينَ كَفَرُوا اِمْرَأَتَ نُوحٍ وَاِمْرَأَتَ لُوطٍ كانَتا تَحْتَ عَبْدَيْنِ مِنْ عِبادِنا صالِحَيْنِ فَخانَتاهُما فَلَمْ يُغْنِيا عَنْهُما مِنَ اللهِ شَيْئاً وَقِيلَ اُدْخُلا النّارَ مَعَ الدّاخِلِينَ﴾ أي خانتاهما في الدين فلم يتبعاهما فيه.
+    text:
+      fr: 'On dit que la femme de Lūṭ resta avec son peuple. On dit aussi qu''elle sortit avec son mari et ses deux filles, mais que, lorsqu''elle entendit le cri et la chute de la ville, elle se retourna vers son peuple, désobéit à l''ordre de son Seigneur, comme elle l''avait fait autrefois et depuis peu, et dit : Ô mon peuple ! Une pierre tomba alors sur elle, l''écrasa et la fit rejoindre son peuple, car elle était de leur religion et les renseignait sur les hôtes qui se trouvaient chez Lūṭ, comme le Très-Haut a dit : {Allah a donné en exemple, pour ceux qui mécroient, la femme de Nūḥ et la femme de Lūṭ. Elles étaient sous l''autorité de deux de Nos serviteurs vertueux, et elles les trahirent. Ils ne leur servirent en rien contre Allah, et il fut dit : Entrez dans le Feu avec ceux qui y entrent}, c''est-à-dire qu''elles les trahirent dans la religion et ne les y suivirent pas.'
+      en: 'It is said that the wife of Lut stayed with her people. It is also said that she went out with her husband and her two daughters, but that when she heard the cry and the fall of the town, she turned round to her people, disobeyed the command of her Lord, as she had done of old and of late, and said: O my people! Then a stone fell on her, crushed her and joined her to her people, for she was of their religion and was their informer about the guests who were with Lut, as the Exalted said: {Allah has given as an example, for those who disbelieve, the wife of Nuh and the wife of Lut. They were under two of Our righteous servants, and they betrayed them. They were of no avail to them against Allah, and it was said: Enter the Fire with those who enter}, that is, they betrayed them in religion and did not follow them in it.'
+      id: 'Dikatakan bahwa istri Luth tetap tinggal bersama kaumnya. Dikatakan pula bahwa ia keluar bersama suami dan kedua putrinya, tetapi ketika mendengar suara keras dan runtuhnya negeri itu, ia menoleh kepada kaumnya, menyelisihi perintah Tuhannya, dahulu dan sekarang, dan berkata: Aduhai kaumku! Maka jatuhlah sebuah batu menimpanya, menghancurkannya, dan menyusulkannya kepada kaumnya, karena ia menganut agama mereka dan menjadi mata-mata mereka tentang tamu yang ada pada Luth, sebagaimana Allah Ta''ala berfirman: {Allah membuat perumpamaan bagi orang-orang yang kafir: istri Nuh dan istri Luth. Keduanya berada di bawah dua orang hamba di antara hamba-hamba Kami yang saleh, lalu keduanya mengkhianati mereka. Maka keduanya sedikit pun tidak dapat menolong mereka dari Allah, dan dikatakan: Masuklah ke dalam neraka bersama orang-orang yang masuk}, yaitu keduanya mengkhianati mereka dalam agama dan tidak mengikuti mereka di dalamnya.'
+  - kind: text
+    folded: false
+    page: 182
+    quran_refs: []
+    text_ar: وليس المراد أنهما كانتا على فاحشة حاشا وكلا ولما. فان الله لا يقدر على نبي أن تبغي امرأته كما قال ابن عباس وغيره من أئمة السلف والخلف ما بغت امرأة نبي قط * ومن قال خلاف هذا فقد اخطأ خطأ كبيرا.
+    text:
+      fr: 'Cela ne veut pas dire qu''elles aient commis une turpitude, loin de là, certes non ! Car Allah ne décrète pas, pour un prophète, que sa femme soit une débauchée, comme l''ont dit Ibn ʿAbbās et d''autres, parmi les imams des anciens et de ceux qui les ont suivis : jamais la femme d''un prophète ne fut une débauchée. Celui qui dit autre chose que cela a commis une grande erreur.'
+      en: 'This does not mean that they committed an indecency, far from it, certainly not! For Allah does not decree for a prophet that his wife should be unchaste, as Ibn ''Abbas and others among the imams of the early and later generations said: never was the wife of a prophet unchaste. Whoever says otherwise has made a great mistake.'
+      id: 'Bukan maksudnya bahwa keduanya melakukan perbuatan keji, sama sekali tidak! Karena Allah tidak menakdirkan bagi seorang nabi bahwa istrinya berbuat zina, sebagaimana dikatakan Ibnu ''Abbas dan lainnya dari para imam salaf dan khalaf: tidak pernah sekali pun istri seorang nabi berzina. Siapa yang mengatakan selain ini, sungguh ia telah melakukan kesalahan besar.'
+  - kind: verses
+    folded: true
+    page: 182
+    quran_refs:
+    - 24:15-16
+    text_ar: قال الله تعالى في قصة الإفك لما انزل براءة أم المؤمنين عائشة بنت الصديق زوج رسول الله ﷺ حين قال لها أهل الافك ما قالوا فعاتب الله المؤمنين وأنب وزجر ووعظ وحذر وقال فيما قال ﴿إِذْ تَلَقَّوْنَهُ بِأَلْسِنَتِكُمْ وَتَقُولُونَ بِأَفْواهِكُمْ ما لَيْسَ لَكُمْ بِهِ عِلْمٌ وَتَحْسَبُونَهُ هَيِّناً وَهُوَ عِنْدَ اللهِ عَظِيمٌ * وَلَوْلا إِذْ سَمِعْتُمُوهُ قُلْتُمْ ما يَكُونُ لَنا أَنْ نَتَكَلَّمَ بِهذا سُبْحانَكَ هذا بُهْتانٌ عَظِيمٌ﴾. أي سبحانك أن تكون زوجة نبيك بهذه المثابة *
+    text:
+      fr: 'Allah le Très-Haut a dit, dans l''histoire de la calomnie, quand Il fit descendre l''innocence de la mère des croyants ʿĀʾisha, fille d''aṣ-Ṣiddīq, épouse du Messager d''Allah, qu''Allah prie sur lui et le salue, lorsque les gens de la calomnie dirent d''elle ce qu''ils dirent. Allah fit des reproches aux croyants, les blâma, les réprimanda, les exhorta et les mit en garde. Il dit, entre autres choses : {quand vous le receviez sur vos langues et disiez de vos bouches ce dont vous n''aviez aucune science, et vous le comptiez pour peu de chose, alors que c''est immense auprès d''Allah. Et pourquoi, quand vous l''avez entendu, n''avez-vous pas dit : Il ne nous appartient pas de parler de cela. Gloire à Toi ! C''est une immense calomnie ?}, c''est-à-dire : gloire à Toi, que l''épouse de Ton Prophète soit ainsi !'
+      en: 'Allah the Exalted said, in the story of the slander, when He sent down the innocence of the Mother of the Believers ''A''isha, daughter of as-Siddiq, wife of the Messenger of Allah, may Allah bless him and grant him peace, when the people of the slander said of her what they said. Allah reproached the believers, blamed, rebuked, exhorted and warned them. He said, among other things: {when you were taking it up with your tongues and saying with your mouths what you had no knowledge of, and you counted it a light thing, when it is immense with Allah. And why, when you heard it, did you not say: It is not for us to speak of this. Glory to You! This is an immense slander?}, that is: glory to You, that the wife of Your Prophet should be like that!'
+      id: 'Allah Ta''ala berfirman dalam kisah berita bohong, ketika Dia menurunkan kebebasan Ummul Mukminin ''Aisyah putri ash-Shiddiq, istri Rasulullah shallallahu ''alaihi wa sallam, ketika para penyebar berita bohong mengatakan tentangnya apa yang mereka katakan. Allah menegur orang-orang mukmin, mencela, menghardik, menasihati, dan memperingatkan. Dia berfirman di antara yang Dia firmankan: {ketika kalian menerimanya dengan lidah kalian dan mengatakan dengan mulut kalian apa yang tidak kalian ketahui, dan kalian menganggapnya ringan, padahal di sisi Allah ia besar. Dan mengapa ketika kalian mendengarnya kalian tidak berkata: Tidak pantas bagi kami membicarakan ini. Mahasuci Engkau! Ini kebohongan yang besar?}, yaitu: Mahasuci Engkau dari menjadikan istri Nabi-Mu seperti itu!'
+  - kind: discussion
+    folded: true
+    page: 182
+    quran_refs:
+    - 11:83
+    - 11:83
+    text_ar: وقوله هاهنا ﴿وَما هِيَ مِنَ الظّالِمِينَ بِبَعِيدٍ﴾ أي وما هذه العقوبة ببعيدة ممن أشبههم في فعلهم. ولهذا ذهب من ذهب من العلماء إلى أن اللائط يرجم سواء كان محصنا أو لا نص عليه الشافعيّ وأحمد بن حنبل وطائفة كثيرة من الأئمة واحتجوا أيضا بما رواه الامام أحمد وأهل السنن من حديث عمرو بن أبى عمرو عن عكرمة عن ابن عباس أن رسول الله ﷺ قال (من وجدتموه يعمل عمل قوم لوط فاقتلوا الفاعل والمفعول به) وذهب أبو حنيفة الى أن اللائط يلقى من شاهق جبل ويتبع بالحجارة كما فعل بقوم لوط لقوله تعالى ﴿وَما هِيَ مِنَ الظّالِمِينَ بِبَعِيدٍ﴾.
+    text:
+      fr: 'Sa parole ici {Et elle n''est pas loin des injustes}, c''est-à-dire que ce châtiment n''est pas loin de ceux qui leur ressemblent dans leur acte. C''est pourquoi certains savants ont été d''avis que celui qui commet l''acte du peuple de Lūṭ est lapidé, qu''il soit marié ou non. Ash-Shāfiʿī, Aḥmad ibn Ḥanbal et un grand groupe d''imams l''ont dit explicitement. Ils ont aussi pris pour argument ce qu''ont rapporté l''imam Aḥmad et les auteurs des Sunan, par le hadith de ʿAmr ibn Abī ʿAmr, d''après ʿIkrima, d''après Ibn ʿAbbās, que le Messager d''Allah, qu''Allah prie sur lui et le salue, a dit : « Celui que vous trouvez en train de faire l''acte du peuple de Lūṭ, tuez celui qui le fait et celui à qui il est fait. » Abū Ḥanīfa a été d''avis qu''il est jeté du haut d''une montagne, puis suivi de pierres, comme il fut fait au peuple de Lūṭ, à cause de la parole du Très-Haut : {Et elle n''est pas loin des injustes}.'
+      en: 'His words here {And it is not far from the wrongdoers}, that is, this punishment is not far from those who resemble them in what they did. That is why some scholars held that the one who commits the act of the people of Lut is stoned, whether he has been married or not. Ash-Shafi''i, Ahmad ibn Hanbal and a large group of the imams stated this explicitly. They also took as proof what Imam Ahmad and the authors of the Sunan reported, by the hadith of ''Amr ibn Abi ''Amr, from ''Ikrima, from Ibn ''Abbas, that the Messenger of Allah, may Allah bless him and grant him peace, said: "Whomever you find doing the act of the people of Lut, kill the one who does it and the one to whom it is done." Abu Hanifa held that he is thrown from the top of a mountain, then followed with stones, as was done to the people of Lut, because of the words of the Exalted: {And it is not far from the wrongdoers}.'
+      id: 'Firman-Nya di sini {Dan ia tidak jauh dari orang-orang yang zalim}, yaitu hukuman ini tidak jauh dari orang yang menyerupai mereka dalam perbuatan mereka. Karena itu sebagian ulama berpendapat bahwa pelaku perbuatan kaum Luth dirajam, baik ia muhshan maupun tidak. Asy-Syafi''i, Ahmad bin Hanbal, dan sejumlah besar imam menegaskannya. Mereka juga berhujah dengan apa yang diriwayatkan Imam Ahmad dan para penyusun Sunan dari hadis ''Amr bin Abi ''Amr, dari ''Ikrimah, dari Ibnu ''Abbas, bahwa Rasulullah shallallahu ''alaihi wa sallam bersabda: "Siapa yang kalian dapati melakukan perbuatan kaum Luth, bunuhlah pelakunya dan yang diperlakukan dengannya." Abu Hanifah berpendapat bahwa pelakunya dilemparkan dari puncak gunung dan diikuti dengan batu, sebagaimana yang dilakukan terhadap kaum Luth, berdasarkan firman Allah Ta''ala: {Dan ia tidak jauh dari orang-orang yang zalim}.'
+  quiz:
+  - block: 0
+    question:
+      ar: كيف خانت امرأة لوط زوجها؟
+      fr: En quoi la femme de Lūṭ trahit-elle son mari ?
+      en: In what did the wife of Lut betray her husband?
+      id: Dalam hal apa istri Luth mengkhianati suaminya?
+    options:
+      ar:
+      - في الدين، فلم تتبعه فيه
+      - في المال
+      - في السفر
+      - في التجارة
+      fr:
+      - 'Dans la religion : elle ne l''y suivit pas'
+      - Dans l'argent
+      - Dans le voyage
+      - Dans le commerce
+      en:
+      - 'In religion: she did not follow him in it'
+      - In money
+      - In travel
+      - In trade
+      id:
+      - 'Dalam agama: ia tidak mengikutinya'
+      - Dalam harta
+      - Dalam perjalanan
+      - Dalam perdagangan
+  - block: 0
+    question:
+      ar: عن أي شيء كانت تخبر قومها؟
+      fr: De quoi informait-elle son peuple ?
+      en: What did she inform her people about?
+      id: Tentang apa ia memberi tahu kaumnya?
+    options:
+      ar:
+      - عن ضيوف لوط
+      - عن أسعار السوق
+      - عن المطر
+      - عن أخبار مصر
+      fr:
+      - Des hôtes de Lūṭ
+      - Des prix du marché
+      - De la pluie
+      - Des nouvelles d'Égypte
+      en:
+      - About the guests of Lut
+      - About market prices
+      - About the rain
+      - About news of Egypt
+      id:
+      - Tentang tamu Luth
+      - Tentang harga pasar
+      - Tentang hujan
+      - Tentang berita Mesir
+  - block: 0
+    question:
+      ar: من ضربت مثلا مع امرأة لوط في الآية؟
+      fr: Quelle autre femme est donnée en exemple avec elle ?
+      en: Which other woman is given as an example with her?
+      id: Perempuan lain mana yang dijadikan perumpamaan bersamanya?
+    options:
+      ar:
+      - امرأة نوح
+      - سارة
+      - هاجر
+      - امرأة فرعون
+      fr:
+      - La femme de Nūḥ
+      - Sāra
+      - Hājar
+      - La femme de Pharaon
+      en:
+      - The wife of Nuh
+      - Sara
+      - Hajar
+      - The wife of Pharaoh
+      id:
+      - Istri Nuh
+      - Sarah
+      - Hajar
+      - Istri Fir'aun
+- id: lut.10
+  title:
+    ar: آية للمتوسمين
+    fr: Un signe pour ceux qui observent
+    en: A sign for those who observe
+    id: Tanda bagi yang memperhatikan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 182
+    quran_refs:
+    - 26:174-175
+    - 15:73-77
+    text_ar: وجعل الله مكان تلك البلاد بحرة منتنة لا ينتفع بمائها ولا بما حولها من الأراضي المتاخمة لفنائها لرداءتها ودناءتها فصارت عبرة ومثلة وعظة وآية على قدرة الله تعالى وعظمته وعزته في انتقامه ممن خالف أمره وكذب رسله واتبع هواه وعصى مولاه. ودليلا على رحمته بعباده المؤمنين في انجائه إياهم من المهلكات. وإخراجه إياهم من النور الى الظلمات كما قال تعالى ﴿إِنَّ فِي ذلِكَ لَآيَةً وَما كانَ أَكْثَرُهُمْ مُؤْمِنِينَ * وَإِنَّ رَبَّكَ لَهُوَ الْعَزِيزُ الرَّحِيمُ﴾ وقال تعالى ﴿فَأَخَذَتْهُمُ الصَّيْحَةُ مُشْرِقِينَ * فَجَعَلْنا عالِيَها سافِلَها وَأَمْطَرْنا عَلَيْهِمْ حِجارَةً مِنْ سِجِّيلٍ * إِنَّ فِي ذلِكَ لَآياتٍ لِلْمُتَوَسِّمِينَ * وَإِنَّها لَبِسَبِيلٍ مُقِيمٍ * إِنَّ فِي ذلِكَ لَآيَةً لِلْمُؤْمِنِينَ﴾
+    text:
+      fr: 'Allah mit à la place de ce pays un lac puant, dont l''eau ne sert à rien, pas plus que les terres d''alentour qui touchent à ses bords, tant elles sont mauvaises et viles. Il devint une leçon, un exemple, une exhortation et un signe du pouvoir d''Allah le Très-Haut, de Sa grandeur et de Sa puissance, quand Il Se venge de celui qui s''est opposé à Son ordre, a traité Ses messagers de menteurs, a suivi sa passion et a désobéi à son Maître. Il est aussi une preuve de Sa miséricorde envers Ses serviteurs croyants, qu''Il a sauvés de ce qui fait périr et qu''Il a fait sortir de la lumière vers les ténèbres [lire : des ténèbres vers la lumière], comme le Très-Haut a dit : {Il y a en cela un signe, mais la plupart d''entre eux n''étaient pas croyants. Et ton Seigneur est le Puissant, le Miséricordieux}. Et le Très-Haut a dit : {Le cri les saisit au lever du soleil. Nous mîmes la cité sens dessus dessous et fîmes pleuvoir sur eux des pierres de sijjīl. Il y a en cela des signes pour ceux qui observent. Elle se trouve sur un chemin qui demeure. Il y a en cela un signe pour les croyants}.'
+      en: 'Allah put in the place of that land a stinking lake, whose water is of no use, nor are the surrounding lands that border its edges, so bad and base are they. It became a lesson, an example, an exhortation and a sign of the power of Allah the Exalted, His greatness and His might, in His vengeance on the one who opposed His command, called His messengers liars, followed his desire and disobeyed his Master. It is also a proof of His mercy to His believing servants, in saving them from what destroys and bringing them out from the light into the darkness [read: from the darkness into the light], as the Exalted said: {There is a sign in that, but most of them were not believers. And your Lord is the Mighty, the Merciful}. And the Exalted said: {So the cry seized them at sunrise. We turned it upside down and rained down on them stones of sijjil. There are signs in that for those who observe. It lies on a road that remains. There is a sign in that for the believers}.'
+      id: 'Allah menjadikan tempat negeri itu sebagai danau berbau busuk yang tidak bermanfaat airnya, tidak pula tanah-tanah di sekelilingnya yang berbatasan dengannya, karena buruk dan hinanya. Maka ia menjadi pelajaran, contoh, nasihat, dan tanda atas kekuasaan Allah Ta''ala, keagungan-Nya, dan keperkasaan-Nya dalam pembalasan-Nya terhadap orang yang menyelisihi perintah-Nya, mendustakan para rasul-Nya, mengikuti hawa nafsunya, dan mendurhakai Tuannya. Dan ia menjadi bukti atas rahmat-Nya kepada hamba-hamba-Nya yang beriman dalam menyelamatkan mereka dari hal-hal yang membinasakan dan mengeluarkan mereka dari cahaya kepada kegelapan [baca: dari kegelapan kepada cahaya], sebagaimana Allah Ta''ala berfirman: {Sesungguhnya pada yang demikian itu ada tanda, tetapi kebanyakan mereka tidak beriman. Dan sesungguhnya Tuhanmu Dialah Yang Mahaperkasa lagi Maha Penyayang}. Dan Allah Ta''ala berfirman: {Maka suara keras menimpa mereka ketika matahari terbit. Maka Kami jungkirbalikkan negeri itu dan Kami hujani mereka dengan batu-batu dari sijjil. Sesungguhnya pada yang demikian itu ada tanda-tanda bagi orang-orang yang memperhatikan. Dan sesungguhnya negeri itu berada di jalan yang tetap ada. Sesungguhnya pada yang demikian itu ada tanda bagi orang-orang yang beriman}.'
+  - kind: text
+    folded: false
+    page: 183
+    quran_refs:
+    - 15:75
+    - 15:76
+    - 37:137-138
+    text_ar: أي من نظر بعين الفراسة والتوسم فيهم كيف غير الله تلك البلاد وأهلها وكيف جعلها بعد ما كانت آهلة عامرة. هالكة غامرة. كما روى الترمذي وغيره مرفوعا (اتقوا فراسة المؤمن فإنه ينظر بنور الله) ثم قرأ ﴿إِنَّ فِي ذلِكَ لَآياتٍ لِلْمُتَوَسِّمِينَ﴾ وقوله ﴿وَإِنَّها لَبِسَبِيلٍ مُقِيمٍ﴾ أي لبطريق مهيع مسلوك الى الآن كما قال ﴿وَإِنَّكُمْ لَتَمُرُّونَ عَلَيْهِمْ مُصْبِحِينَ * وَبِاللَّيْلِ أَفَلا تَعْقِلُونَ﴾
+    text:
+      fr: 'C''est-à-dire celui qui regarde avec l''œil de la perspicacité et observe à leur sujet comment Allah changea ce pays et ses habitants, et comment Il en fit, après qu''il eut été peuplé et prospère, un lieu détruit et submergé. At-Tirmidhī et d''autres ont rapporté, en le faisant remonter au Prophète : « Craignez la perspicacité du croyant, car il regarde par la lumière d''Allah. » Puis il récita : {Il y a en cela des signes pour ceux qui observent}. Et Sa parole {Elle se trouve sur un chemin qui demeure}, c''est-à-dire sur un chemin large et fréquenté jusqu''à maintenant, comme Il a dit : {Vous passez près d''eux au matin et la nuit. Ne raisonnez-vous donc pas ?}.'
+      en: 'That is, the one who looks with the eye of insight and observes about them how Allah changed that land and its people, and how He made it, after it had been inhabited and thriving, a ruined and flooded place. At-Tirmidhi and others reported, tracing it back to the Prophet: "Beware of the insight of the believer, for he looks by the light of Allah." Then he recited: {There are signs in that for those who observe}. And His words {It lies on a road that remains}, that is, on a wide road travelled until now, as He said: {You pass by them in the morning and by night. Do you not reason?}.'
+      id: 'Yaitu orang yang memandang dengan mata firasat dan memperhatikan tentang mereka bagaimana Allah mengubah negeri itu dan penduduknya, dan bagaimana Dia menjadikannya, setelah sebelumnya berpenghuni dan makmur, menjadi binasa dan terendam. At-Tirmidzi dan lainnya meriwayatkan secara marfu'': "Waspadalah terhadap firasat orang mukmin, karena ia memandang dengan cahaya Allah." Kemudian beliau membaca: {Sesungguhnya pada yang demikian itu ada tanda-tanda bagi orang-orang yang memperhatikan}. Dan firman-Nya {Dan sesungguhnya negeri itu berada di jalan yang tetap ada}, yaitu pada jalan yang lebar dan dilalui sampai sekarang, sebagaimana Dia berfirman: {Dan sesungguhnya kalian melewati mereka pada pagi hari dan pada malam hari. Tidakkah kalian berpikir?}.'
+  - kind: text
+    folded: false
+    page: 183
+    quran_refs:
+    - '29:35'
+    - 51:35-37
+    text_ar: وقال تعالى ﴿وَلَقَدْ تَرَكْنا مِنْها آيَةً بَيِّنَةً لِقَوْمٍ يَعْقِلُونَ﴾ وقال تعالى ﴿فَأَخْرَجْنا مَنْ كانَ فِيها مِنَ الْمُؤْمِنِينَ * فَما وَجَدْنا فِيها غَيْرَ بَيْتٍ مِنَ الْمُسْلِمِينَ * وَتَرَكْنا فِيها آيَةً لِلَّذِينَ يَخافُونَ الْعَذابَ الْأَلِيمَ﴾ أي تركناها عبرة وعظة لمن خاف عذاب الآخرة وخشي الرحمن بالغيب وخاف مقام ربه ونهى النفس عن الهوى فانزجر عن محارم الله وترك معاصيه وخاف أن يشابه قوم لوط (ومن تشبه بقوم فهو منهم) وإن لم يكن من كل وجه فمن بعض الوجوه كما قال بعضهم فان لم تكونوا قوم لوط بعينهم فما قوم لوط منكم ببعيد
+    text:
+      fr: 'Et le Très-Haut a dit : {Nous en avons laissé un signe évident pour des gens qui raisonnent}. Et le Très-Haut a dit : {Nous en fîmes sortir ceux qui s''y trouvaient parmi les croyants, et Nous n''y trouvâmes qu''une seule maison de gens soumis. Nous y avons laissé un signe pour ceux qui craignent le châtiment douloureux}, c''est-à-dire que Nous l''avons laissée comme leçon et exhortation pour celui qui craint le châtiment de l''au-delà, qui redoute le Tout Miséricordieux dans le secret, qui craint le moment de comparaître devant son Seigneur et a interdit à son âme la passion ; il s''est alors retenu des interdits d''Allah, a délaissé les désobéissances envers Lui et a craint de ressembler au peuple de Lūṭ (Qui ressemble à des gens est des leurs), sinon de tous côtés, du moins de certains côtés, comme l''a dit l''un d''eux :
+
+
+        Si vous n''êtes pas le peuple de Lūṭ en personne, / le peuple de Lūṭ n''est pas loin de vous.'
+      en: 'And the Exalted said: {We have left of it a clear sign for people who reason}. And the Exalted said: {So We brought out those of the believers who were in it, but We found in it only one house of those who had submitted. And We left in it a sign for those who fear the painful punishment}, that is, We left it as a lesson and an exhortation for the one who fears the punishment of the hereafter, who dreads the All-Merciful in secret, who fears standing before his Lord and has forbidden his soul its desire; he then held back from what Allah has forbidden, left disobedience to Him and feared to resemble the people of Lut (Whoever resembles a people is one of them), if not in every respect, then in some respects, as one of them said:
+
+
+        If you are not the people of Lut themselves, / the people of Lut are not far from you.'
+      id: 'Dan Allah Ta''ala berfirman: {Dan sungguh Kami telah meninggalkan darinya tanda yang nyata bagi kaum yang berpikir}. Dan Allah Ta''ala berfirman: {Maka Kami keluarkan orang-orang beriman yang ada di dalamnya, dan Kami tidak mendapati di dalamnya selain sebuah rumah dari orang-orang yang berserah diri. Dan Kami tinggalkan padanya suatu tanda bagi orang-orang yang takut kepada azab yang pedih}, yaitu Kami tinggalkan ia sebagai pelajaran dan nasihat bagi orang yang takut akan azab akhirat, takut kepada ar-Rahman dalam kesendirian, takut akan saat berdiri di hadapan Tuhannya, dan menahan dirinya dari hawa nafsu; maka ia menahan diri dari hal-hal yang diharamkan Allah, meninggalkan kemaksiatan kepada-Nya, dan takut menyerupai kaum Luth (Siapa yang menyerupai suatu kaum, ia termasuk mereka), jika tidak dari segala segi, maka dari sebagian segi, sebagaimana dikatakan sebagian mereka:
+
+
+        Jika kalian bukan kaum Luth itu sendiri, / maka kaum Luth tidaklah jauh dari kalian.'
+  - kind: discussion
+    folded: true
+    page: 183
+    quran_refs:
+    - 11:83
+    text_ar: فالعاقل اللبيب الخائف من ربه الفاهم يمتثل ما أمره الله به عز وجل ويقبل ما أرشده اليه رسول الله من إتيان ما خلق له من الزوجات الحلال. والجواري من السراري ذوات الجمال. وإياه أن يتبع كل شيطان مريد. فيحق عليه الوعيد. ويدخل في قوله تعالى ﴿وَما هِيَ مِنَ الظّالِمِينَ بِبَعِيدٍ﴾
+    text:
+      fr: 'L''homme de raison, sensé, qui craint son Seigneur et comprend, se conforme donc à ce qu''Allah, puissant et majestueux, lui a ordonné et accepte ce vers quoi l''a guidé le Messager d''Allah : aller à ce qui a été créé pour lui parmi les épouses permises et les servantes concubines pleines de beauté. Qu''il se garde de suivre tout diable rebelle : la menace serait alors méritée contre lui, et il entrerait dans la parole du Très-Haut : {Et elle n''est pas loin des injustes}.'
+      en: 'So the person of reason and sense, who fears his Lord and understands, complies with what Allah, mighty and majestic, has commanded him and accepts what the Messenger of Allah has guided him to: going to what was created for him among lawful wives and beautiful slave concubines. Let him beware of following every rebellious devil: the threat would then be deserved against him, and he would come under the words of the Exalted: {And it is not far from the wrongdoers}.'
+      id: 'Maka orang yang berakal, cerdas, takut kepada Tuhannya, dan memahami, menaati apa yang diperintahkan Allah ''azza wa jalla kepadanya dan menerima apa yang ditunjukkan Rasulullah kepadanya, yaitu mendatangi apa yang diciptakan baginya berupa istri-istri yang halal dan budak-budak perempuan selir yang cantik. Hendaklah ia waspada agar tidak mengikuti setiap setan yang durhaka, sehingga ancaman pantas menimpanya dan ia termasuk dalam firman Allah Ta''ala: {Dan ia tidak jauh dari orang-orang yang zalim}.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا جعل الله مكان تلك البلاد؟
+      fr: Que mit Allah à la place de ce pays ?
+      en: What did Allah put in the place of that land?
+      id: Apa yang dijadikan Allah di tempat negeri itu?
+    options:
+      ar:
+      - بحرة منتنة لا ينتفع بمائها
+      - حديقة كبيرة
+      - جبلا عاليا
+      - مدينة جديدة
+      fr:
+      - Un lac puant dont l'eau ne sert à rien
+      - Un grand jardin
+      - Une haute montagne
+      - Une nouvelle ville
+      en:
+      - A stinking lake whose water is of no use
+      - A large garden
+      - A high mountain
+      - A new town
+      id:
+      - Danau berbau busuk yang airnya tidak bermanfaat
+      - Kebun yang luas
+      - Gunung yang tinggi
+      - Kota yang baru
+  - block: 1
+    question:
+      ar: بأي شيء ينظر المؤمن كما في الحديث؟
+      fr: Par quoi regarde le croyant, selon le hadith ?
+      en: By what does the believer look, in the hadith?
+      id: Dengan apa orang mukmin memandang menurut hadis?
+    options:
+      ar:
+      - بنور الله
+      - بضوء القمر
+      - بنور النجوم
+      - بضوء النار
+      fr:
+      - Par la lumière d'Allah
+      - Par la clarté de la lune
+      - Par la lumière des étoiles
+      - Par la lueur du feu
+      en:
+      - By the light of Allah
+      - By the light of the moon
+      - By the light of the stars
+      - By the light of the fire
+      id:
+      - Dengan cahaya Allah
+      - Dengan cahaya bulan
+      - Dengan cahaya bintang
+      - Dengan cahaya api
+  - block: 2
+    question:
+      ar: لمن ترك الله هذه الآية؟
+      fr: Pour qui Allah a-t-Il laissé ce signe ?
+      en: For whom did Allah leave this sign?
+      id: Bagi siapa Allah meninggalkan tanda ini?
+    options:
+      ar:
+      - للذين يخافون العذاب الأليم
+      - للتجار وحدهم
+      - للملوك وحدهم
+      - لأهل سدوم وحدهم
+      fr:
+      - Pour ceux qui craignent le châtiment douloureux
+      - Pour les marchands seulement
+      - Pour les rois seulement
+      - Pour les gens de Sodome seulement
+      en:
+      - For those who fear the painful punishment
+      - For merchants only
+      - For kings only
+      - For the people of Sodom only
+      id:
+      - Bagi yang takut kepada azab yang pedih
+      - Hanya bagi pedagang
+      - Hanya bagi raja
+      - Hanya bagi penduduk Sodom

@@ -1,0 +1,329 @@
+format: halaqa-anbiya/1
+prophet:
+  id: umam
+  order: 14
+  title:
+    ar: أمم أهلكوا بعامة
+    fr: Les peuples détruits
+    en: The destroyed peoples
+    id: Umat-umat yang dibinasakan
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 1, p. 227-229, Le Caire 1348 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-27'
+    license: CC-BY-SA-4.0
+episodes:
+- id: umam.01
+  title:
+    ar: أصحاب الرس
+    fr: Les gens d'ar-Rass
+    en: The people of ar-Rass
+    id: Penduduk ar-Rass
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 227
+    quran_refs:
+    - '28:43'
+    - '28:43'
+    text_ar: §باب ذكر أمم اهلكوا بعامة§ وذلك قبل نزول التوراة بدليل قوله تعالى ﴿وَلَقَدْ آتَيْنا مُوسَى الْكِتابَ مِنْ بَعْدِ ما أَهْلَكْنَا الْقُرُونَ الْأُولى﴾ الآية. كما رواه ابن جرير وابن أبى حاتم والبزار من حديث عوف الأعرابي عن أبى نضرة عن أبى سعيد الخدريّ قال ما أهلك الله قوما بعذاب من السماء أو من الأرض بعد ما أنزلت التوراة على وجه الأرض غير القرية التي مسخوا قردة. ألم تر أن الله تعالى يقول ﴿وَلَقَدْ آتَيْنا مُوسَى الْكِتابَ مِنْ بَعْدِ ما أَهْلَكْنَا الْقُرُونَ الْأُولى﴾ ورفعه البزار في رواية له. والأشبه والله أعلم وقفه فدل على أن كل أمة أهلكت بعامة قبل موسى عليه السلام.
+    text:
+      fr: 'Mention de peuples qui furent détruits en entier
+
+
+        Cela eut lieu avant la descente de la Tora, comme le prouve la parole du Très-Haut : {Et Nous avons donné à Mūsā le Livre, après avoir fait périr les premières générations}, le verset. Ainsi Ibn Jarīr, Ibn Abī Ḥātim et al-Bazzār l''ont rapporté, du hadith de ʿAwf al-Aʿrābī, d''après Abū Naḍra, d''après Abū Saʿīd al-Khudrī, qui a dit : Allah n''a fait périr aucun peuple par un châtiment venu du ciel ou de la terre, après que la Tora fut descendue sur la face de la terre, hormis la cité dont les gens furent changés en singes. Ne vois-tu pas qu''Allah le Très-Haut dit : {Et Nous avons donné à Mūsā le Livre, après avoir fait périr les premières générations} ? Al-Bazzār, dans une de ses versions, l''a fait remonter au Prophète. Le plus vraisemblable, et Allah sait mieux, est que cela s''arrête au Compagnon. Cela prouve donc que tout peuple qui fut détruit en entier le fut avant Mūsā, sur lui la paix.'
+      en: 'Mention of peoples who were destroyed entirely
+
+
+        This was before the descent of the Torah, as is shown by the words of the Exalted: {And We gave Musa the Book, after We had destroyed the first generations}, the verse. Thus Ibn Jarir, Ibn Abi Hatim and al-Bazzar reported it, from the hadith of ''Awf al-A''rabi, from Abu Nadra, from Abu Sa''id al-Khudri, who said: Allah destroyed no people by a punishment from heaven or from the earth, after the Torah was sent down on the face of the earth, except the town whose people were turned into apes. Do you not see that Allah the Exalted says: {And We gave Musa the Book, after We had destroyed the first generations}? Al-Bazzar, in one of his versions, traced it back to the Prophet. What is more likely, and Allah knows best, is that it stops at the Companion. This shows, then, that every people that was destroyed entirely was so before Musa, upon him be peace.'
+      id: 'Bab penyebutan umat-umat yang dibinasakan seluruhnya
+
+
+        Hal itu sebelum turunnya Taurat, dengan dalil firman Allah Ta''ala: {Dan sungguh Kami telah memberikan Kitab kepada Musa setelah Kami binasakan generasi-generasi yang terdahulu}, dan seterusnya. Demikianlah Ibnu Jarir, Ibnu Abi Hatim, dan al-Bazzar meriwayatkannya dari hadis ''Auf al-A''rabi, dari Abu Nadhrah, dari Abu Sa''id al-Khudri, ia berkata: Allah tidak membinasakan suatu kaum dengan azab dari langit atau dari bumi setelah Taurat diturunkan di muka bumi, selain negeri yang penduduknya diubah menjadi kera. Tidakkah engkau melihat bahwa Allah Ta''ala berfirman: {Dan sungguh Kami telah memberikan Kitab kepada Musa setelah Kami binasakan generasi-generasi yang terdahulu}? Al-Bazzar memarfu''kannya dalam salah satu riwayatnya. Yang lebih mendekati, dan Allah lebih mengetahui, ia mauquf. Maka ini menunjukkan bahwa setiap umat yang dibinasakan seluruhnya adalah sebelum Musa ''alaihissalam.'
+  - kind: text
+    folded: false
+    page: 227
+    quran_refs:
+    - 25:38-39
+    - 50:12-14
+    text_ar: فمنهم أصحاب الرس قال الله تعالى في سورة الفرقان ﴿وَعاداً وَثَمُودَ وَأَصْحابَ الرَّسِّ وَقُرُوناً بَيْنَ ذلِكَ كَثِيراً * وَكُلاًّ ضَرَبْنا لَهُ الْأَمْثالَ وَكُلاًّ تَبَّرْنا تَتْبِيراً﴾. وقال تعالى في صورة ق ﴿كَذَّبَتْ قَبْلَهُمْ قَوْمُ نُوحٍ وَأَصْحابُ الرَّسِّ وَثَمُودُ * وَعادٌ وَفِرْعَوْنُ وَإِخْوانُ لُوطٍ * وَأَصْحابُ الْأَيْكَةِ وَقَوْمُ تُبَّعٍ كُلٌّ كَذَّبَ الرُّسُلَ فَحَقَّ وَعِيدِ﴾ وهذا السياق والّذي قبله يدل على أنهم أهلكوا ودمروا وتبروا وهو الهلاك.
+    text:
+      fr: 'Parmi eux sont les gens d''ar-Rass. Allah le Très-Haut a dit dans la sourate al-Furqān : {Et ʿĀd, Thamūd, les gens d''ar-Rass et bien des générations entre eux. À chacun Nous proposâmes les exemples, et chacun, Nous l''anéantîmes entièrement}. Et le Très-Haut a dit dans la sourate Qāf : {Avant eux, le peuple de Nūḥ, les gens d''ar-Rass et Thamūd crièrent au mensonge. Et ʿĀd, Pharaon et les frères de Lūṭ. Et les gens d''al-Ayka et le peuple de Tubbaʿ. Tous traitèrent les messagers de menteurs, et Ma menace s''accomplit}. Ce passage et celui qui le précède prouvent qu''ils furent détruits, ruinés et anéantis, et c''est la perte.'
+      en: 'Among them are the people of ar-Rass. Allah the Exalted said in Surat al-Furqan: {And ''Ad, Thamud, the people of ar-Rass and many generations between them. To each We set forth the examples, and each We utterly annihilated}. And the Exalted said in Surat Qaf: {Before them the people of Nuh, the people of ar-Rass and Thamud denied. And ''Ad, Pharaoh and the brothers of Lut. And the people of al-Ayka and the people of Tubba''. All of them called the messengers liars, and My threat came true}. This passage and the one before it show that they were destroyed, ruined and annihilated, and that is perdition.'
+      id: 'Di antara mereka adalah penduduk ar-Rass. Allah Ta''ala berfirman dalam surah al-Furqan: {Dan ''Ad, Tsamud, penduduk ar-Rass, dan banyak generasi di antara mereka. Dan masing-masing telah Kami beri perumpamaan, dan masing-masing telah Kami hancurkan sehancur-hancurnya}. Dan Allah Ta''ala berfirman dalam surah Qaf: {Sebelum mereka, kaum Nuh, penduduk ar-Rass, dan Tsamud telah mendustakan. Dan ''Ad, Fir''aun, dan saudara-saudara Luth. Dan penduduk al-Aikah dan kaum Tubba''. Semuanya mendustakan para rasul, maka berlakulah ancaman-Ku}. Konteks ini dan yang sebelumnya menunjukkan bahwa mereka dibinasakan, dihancurkan, dan dilenyapkan, dan itulah kebinasaan.'
+  - kind: discussion
+    folded: true
+    page: 227
+    quran_refs:
+    - '36:29'
+    text_ar: وهذا يرد اختيار ابن جرير من أنهم أصحاب الأخدود الذين ذكروا في سورة البروج لان أولئك عند ابن إسحاق وجماعة كانوا بعد المسيح عليه السلام وفيه نظر أيضا. وروى ابن جرير قال قال ابن عباس أصحاب الرس أهل قرية من قرى ثمود وقد ذكر الحافظ الكبير أبو القاسم بن عساكر في أول تاريخه عند ذكر بناء دمشق عن تاريخ أبى القاسم عبد الله بن عبد الله بن جرداد (قوله عبد الله بن جرداد كذا في النسخ والمعروف ابن جراد) وغيره أن أصحاب الرس كانوا بحضور فبعث الله اليهم نبيا يقال له حنظلة بن صفوان فكذبوه وقتلوه فسار عاد ابن عوص بن ارم بن سام بن نوح بولده من الرس فنزل الأحقاف وأهلك الله أصحاب الرس وانتشروا في اليمن كلها وفشوا مع ذلك في الأرض كلها حتى نزل جيرون بن سعد بن عاد بن عوص بن ارم بن سام بن نوح دمشق وبنى مدينتها وسماها جيرون وهي ارم ذات العماد وليس أعمدة الحجارة في موضع أكثر منها بدمشق فبعث الله هود بن عبد الله بن رباح بن خالد بن الخلود بن عاد الى عاد يعنى أولاد عاد بالأحقاف فكذبوه وأهلكهم الله عز وجل فهذا يقتضي أن أصحاب الرس قبل عاد بدهور متطاولة فالله أعلم. وروى ابن أبى حاتم عن أبى بكر بن أبى عاصم عن أبيه عن شبيب بن بشر عن عكرمة عن ابن عباس قال الرس بئر بآذربيجان. وقال الثوري عن أبى بكر عن عكرمة قال الرس بئر رسوا فيها نبيهم أي دفنوه فيها. وقال بن جريج قال عكرمة أصحاب الرس بفلج وهم أصحاب ياسين. وقال قتادة فلج من قرى اليمامة قلت فان كانوا أصحاب ياسين كما زعمه عكرمة فقد أهلكوا بعامة قال الله تعالى في قصتهم ﴿إِنْ كانَتْ إِلاّ صَيْحَةً واحِدَةً فَإِذا هُمْ خامِدُونَ﴾ وستأتي قصتهم بعد هؤلاء وان كانوا غيرهم وهو الظاهر فقد أهلكوا أيضا وتبروا * وعلى كل تقدير فينافي ما ذكره ابن جرير
+    text:
+      fr: 'Cela réfute le choix d''Ibn Jarīr, selon lequel ils sont les gens du Fossé, qui sont mentionnés dans la sourate al-Burūj. Car ceux-là, selon Ibn Isḥāq et un groupe, vinrent après le Messie, sur lui la paix ; et cela aussi est discutable. Ibn Jarīr a rapporté : Ibn ʿAbbās a dit : les gens d''ar-Rass sont les gens d''une des cités de Thamūd.
+
+
+        Le grand mémorisateur Abū al-Qāsim ibn ʿAsākir a mentionné, au début de son Histoire, en parlant de la construction de Damas, d''après l''Histoire d''Abū al-Qāsim ʿAbd Allāh ibn ʿAbd Allāh ibn Jardād (Sa parole « ʿAbd Allāh ibn Jardād » : il en est ainsi dans les copies, et ce qui est connu est Ibn Jarād) et d''autres, que les gens d''ar-Rass étaient à Ḥaḍūr. Allah leur envoya un prophète appelé Ḥanẓala ibn Ṣafwān. Ils le traitèrent de menteur et le tuèrent. ʿĀd ibn ʿAwṣ ibn Iram ibn Sām ibn Nūḥ partit alors d''ar-Rass avec ses enfants et s''installa à al-Aḥqāf. Allah fit périr les gens d''ar-Rass. Ils se répandirent dans tout le Yémen et, avec cela, s''étendirent sur toute la terre, jusqu''à ce que Jayrūn ibn Saʿd ibn ʿĀd ibn ʿAwṣ ibn Iram ibn Sām ibn Nūḥ s''installe à Damas, bâtisse sa ville et la nomme Jayrūn. C''est Iram aux colonnes, et il n''y a nulle part plus de colonnes de pierre qu''à Damas. Allah envoya Hūd ibn ʿAbd Allāh ibn Rabāḥ ibn Khālid ibn al-Khulūd ibn ʿĀd à ʿĀd, c''est-à-dire aux enfants de ʿĀd, à al-Aḥqāf. Ils le traitèrent de menteur, et Allah, Puissant et Majestueux, les fit périr. Cela implique que les gens d''ar-Rass vécurent bien des âges avant ʿĀd. Allah sait mieux.
+
+
+        Ibn Abī Ḥātim a rapporté, d''après Abū Bakr ibn Abī ʿĀṣim, d''après son père, d''après Shabīb ibn Bishr, d''après ʿIkrima, d''après Ibn ʿAbbās, qui a dit : ar-Rass est un puits en Azerbaïdjan. Ath-Thawrī a dit, d''après Abū Bakr, d''après ʿIkrima, qui a dit : ar-Rass est un puits où ils ont « rassé » leur prophète, c''est-à-dire où ils l''ont enseveli. Ibn Jurayj a dit : ʿIkrima a dit : les gens d''ar-Rass étaient à Falj, et ce sont les gens de Yā-Sīn. Qatāda a dit : Falj est une des cités d''al-Yamāma.
+
+
+        Je dis : s''ils sont les gens de Yā-Sīn, comme l''a prétendu ʿIkrima, ils ont été détruits en entier. Allah le Très-Haut a dit dans leur histoire : {Ce ne fut qu''un seul cri, et les voilà éteints}. Leur histoire viendra après ceux-ci. Et s''ils sont d''autres qu''eux, ce qui est l''apparent, ils ont aussi été détruits et anéantis. Dans tous les cas, cela contredit ce qu''a mentionné Ibn Jarīr.'
+      en: 'This refutes the choice of Ibn Jarir, that they are the people of the Trench, who are mentioned in Surat al-Buruj. For those, according to Ibn Ishaq and a group, came after the Messiah, upon him be peace; and that too is open to question. Ibn Jarir reported: Ibn ''Abbas said: the people of ar-Rass are the people of one of the towns of Thamud.
+
+
+        The great hafiz Abu al-Qasim ibn ''Asakir mentioned, at the beginning of his History, when mentioning the building of Damascus, from the History of Abu al-Qasim ''Abd Allah ibn ''Abd Allah ibn Jardad (His words "''Abd Allah ibn Jardad": so it is in the copies, and what is known is Ibn Jarad) and others, that the people of ar-Rass were at Hadur. Allah sent them a prophet called Hanzala ibn Safwan. They called him a liar and killed him. ''Ad ibn ''Aws ibn Iram ibn Sam ibn Nuh then set out from ar-Rass with his children and settled in al-Ahqaf. Allah destroyed the people of ar-Rass. They spread through all of Yemen and, with that, extended over all the earth, until Jayrun ibn Sa''d ibn ''Ad ibn ''Aws ibn Iram ibn Sam ibn Nuh settled in Damascus, built its city and named it Jayrun. It is Iram of the columns, and there are nowhere more columns of stone than in Damascus. Allah sent Hud ibn ''Abd Allah ibn Rabah ibn Khalid ibn al-Khulud ibn ''Ad to ''Ad, that is, the children of ''Ad, in al-Ahqaf. They called him a liar, and Allah, Mighty and Majestic, destroyed them. This implies that the people of ar-Rass were long ages before ''Ad. Allah knows best.
+
+
+        Ibn Abi Hatim reported, from Abu Bakr ibn Abi ''Asim, from his father, from Shabib ibn Bishr, from ''Ikrima, from Ibn ''Abbas, who said: ar-Rass is a well in Azerbaijan. Ath-Thawri said, from Abu Bakr, from ''Ikrima, who said: ar-Rass is a well in which they rassu their prophet, that is, buried him in it. Ibn Jurayj said: ''Ikrima said: the people of ar-Rass were at Falj, and they are the people of Ya-Sin. Qatada said: Falj is one of the towns of al-Yamama.
+
+
+        I say: if they are the people of Ya-Sin, as ''Ikrima claimed, they were destroyed entirely. Allah the Exalted said in their story: {It was only a single cry, and there they were, extinguished}. Their story will come after these. And if they are others, which is what is apparent, they too were destroyed and annihilated. In any case, this contradicts what Ibn Jarir mentioned.'
+      id: 'Ini membantah pilihan Ibnu Jarir bahwa mereka adalah orang-orang yang membuat parit, yang disebutkan dalam surah al-Buruj. Karena mereka itu menurut Ibnu Ishaq dan sekelompok ulama ada sesudah al-Masih ''alaihissalam; dan ini pun perlu ditinjau. Ibnu Jarir meriwayatkan: Ibnu ''Abbas berkata: penduduk ar-Rass adalah penduduk salah satu negeri Tsamud.
+
+
+        Al-Hafizh yang besar, Abu al-Qasim bin ''Asakir, menyebutkan di awal Tarikhnya, ketika menyebutkan pembangunan Damaskus, dari Tarikh Abu al-Qasim ''Abdullah bin ''Abdillah bin Jardad (Ucapannya "''Abdullah bin Jardad": demikian dalam naskah-naskah, dan yang dikenal adalah Ibnu Jarad) dan lainnya, bahwa penduduk ar-Rass berada di Hadhur. Allah mengutus kepada mereka seorang nabi bernama Hanzhalah bin Shafwan. Mereka mendustakannya dan membunuhnya. Maka ''Ad bin ''Aush bin Iram bin Sam bin Nuh berangkat dari ar-Rass bersama anak-anaknya dan menetap di al-Ahqaf. Allah membinasakan penduduk ar-Rass. Mereka menyebar di seluruh Yaman dan bersama itu tersebar di seluruh bumi, hingga Jairun bin Sa''d bin ''Ad bin ''Aush bin Iram bin Sam bin Nuh menetap di Damaskus, membangun kotanya, dan menamainya Jairun. Itulah Iram yang mempunyai tiang-tiang, dan tidak ada di suatu tempat pun tiang-tiang batu yang lebih banyak daripada di Damaskus. Allah mengutus Hud bin ''Abdillah bin Rabah bin Khalid bin al-Khulud bin ''Ad kepada ''Ad, yaitu anak-anak ''Ad, di al-Ahqaf. Mereka mendustakannya, dan Allah ''Azza wa Jalla membinasakan mereka. Ini mengharuskan bahwa penduduk ar-Rass ada sebelum ''Ad dengan masa yang sangat panjang. Allah lebih mengetahui.
+
+
+        Ibnu Abi Hatim meriwayatkan, dari Abu Bakr bin Abi ''Ashim, dari ayahnya, dari Syabib bin Bisyr, dari ''Ikrimah, dari Ibnu ''Abbas, ia berkata: ar-Rass adalah sumur di Azerbaijan. Ats-Tsauri berkata, dari Abu Bakr, dari ''Ikrimah, ia berkata: ar-Rass adalah sumur tempat mereka me-rass nabi mereka, yaitu menguburnya di dalamnya. Ibnu Juraij berkata: ''Ikrimah berkata: penduduk ar-Rass berada di Falj, dan mereka adalah orang-orang Yasin. Qatadah berkata: Falj adalah salah satu negeri al-Yamamah.
+
+
+        Aku berkata: jika mereka orang-orang Yasin sebagaimana diklaim ''Ikrimah, maka mereka telah dibinasakan seluruhnya. Allah Ta''ala berfirman dalam kisah mereka: {Tidak lain hanyalah satu teriakan, maka seketika itu mereka padam}. Kisah mereka akan datang sesudah ini. Dan jika mereka selain itu, dan itulah yang tampak, maka mereka juga telah dibinasakan dan dilenyapkan. Bagaimanapun, ini bertentangan dengan apa yang disebutkan Ibnu Jarir.'
+  quiz:
+  - block: 0
+    question:
+      ar: قبل نزول أي كتاب كان إهلاك الأمم بعامة؟
+      fr: Avant la descente de quel Livre les peuples furent-ils détruits en entier ?
+      en: Before the descent of which Book were peoples destroyed entirely?
+      id: Sebelum turunnya kitab apa umat-umat dibinasakan seluruhnya?
+    options:
+      ar:
+      - التوراة
+      - الإنجيل
+      - الزبور
+      - القرآن
+      fr:
+      - La Tora
+      - L'Évangile
+      - Les Psaumes
+      - Le Coran
+      en:
+      - The Torah
+      - The Gospel
+      - The Psalms
+      - The Qur'an
+      id:
+      - Taurat
+      - Injil
+      - Zabur
+      - Al-Qur'an
+  - block: 1
+    question:
+      ar: مع من ذكر أصحاب الرس في سورة الفرقان؟
+      fr: Avec quels peuples les gens d'ar-Rass sont-ils cités dans la sourate al-Furqān ?
+      en: With which peoples are the people of ar-Rass named in Surat al-Furqan?
+      id: Bersama siapa penduduk ar-Rass disebut dalam surah al-Furqan?
+    options:
+      ar:
+      - عاد وثمود
+      - قوم يونس
+      - أهل سبأ
+      - أصحاب الفيل
+      fr:
+      - ʿĀd et Thamūd
+      - Le peuple de Yūnus
+      - Les gens de Sabaʾ
+      - Les gens de l'éléphant
+      en:
+      - '''Ad and Thamud'
+      - The people of Yunus
+      - The people of Saba'
+      - The people of the elephant
+      id:
+      - '''Ad dan Tsamud'
+      - Kaum Yunus
+      - Penduduk Saba'
+      - Pasukan gajah
+  - block: 1
+    question:
+      ar: ماذا كان مصير أصحاب الرس؟
+      fr: Que devinrent les gens d'ar-Rass ?
+      en: What became of the people of ar-Rass?
+      id: Bagaimana akhir penduduk ar-Rass?
+    options:
+      ar:
+      - أهلكوا ودمروا
+      - آمنوا جميعا
+      - رحلوا إلى مصر
+      - ملكوا الأرض
+      fr:
+      - Ils furent détruits et ruinés
+      - Ils crurent tous
+      - Ils partirent en Égypte
+      - Ils régnèrent sur la terre
+      en:
+      - They were destroyed and ruined
+      - They all believed
+      - They moved to Egypt
+      - They ruled the earth
+      id:
+      - Mereka dibinasakan dan dihancurkan
+      - Mereka semua beriman
+      - Mereka pindah ke Mesir
+      - Mereka menguasai bumi
+- id: umam.02
+  title:
+    ar: بئر الرس
+    fr: Le roi et le puits
+    en: The king and the well
+    id: Raja dan sumur
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 228
+    quran_refs: []
+    text_ar: وقد ذكر أبو بكر محمد ابن الحسن النقاش أن أصحاب الرس كانت لهم بئر ترويهم وتكفى أرضهم جميعها وكان لهم ملك عادل حسن السيرة فلما مات وجدوا عليه وجدا عظيما فلما كان بعد أيام تصور لهم الشيطان في صورته وقال إني لم أمت ولكن تغيبت عنكم حتى أرى صنيعكم ففرحوا أشد الفرح وأمر بضرب حجاب بينهم وبينه وأخبرهم أنه لا يموت أبدا فصدق به أكثرهم وافتتنوا به وعبدوه فبعث الله فيهم نبيا وأخبرهم أن هذا شيطان يخاطبهم من وراء الحجاب ونهاهم عن عبادته وأمرهم بعبادة الله وحده لا شريك له * قال السهيليّ وكان يوحى اليه في النوم وكان اسمه حنظلة بن صفوان فعدوا عليه فقتلوه والقوه في البئر فغار ماؤها وعطشوا بعد ريهم ويبست أشجارهم وانقطعت ثمارهم وخربت ديارهم وتبدلوا بعد الأنس بالوحشة وبعد الاجتماع بالفرقة وهلكوا عن آخرهم وسكن في مساكنهم الجن والوحوش فلا يسمع ببقاعهم إلا عزيف الجن وزئير الأسد وصوت الضباع.
+    text:
+      fr: 'Abū Bakr Muḥammad ibn al-Ḥasan an-Naqqāsh a mentionné que les gens d''ar-Rass avaient un puits qui les abreuvait et suffisait à toute leur terre. Ils avaient un roi juste, à la belle conduite. Quand il mourut, ils en eurent une immense tristesse. Après quelques jours, Satan se présenta à eux sous sa forme et dit : Je ne suis pas mort, mais je me suis absenté de vous pour voir ce que vous feriez. Ils s''en réjouirent de la plus grande joie. Il ordonna de tendre un voile entre eux et lui et les informa qu''il ne mourrait jamais. La plupart d''entre eux le crurent, furent séduits par lui et l''adorèrent. Allah envoya parmi eux un prophète, qui les informa que c''était un démon qui leur parlait de derrière le voile, leur interdit de l''adorer et leur ordonna d''adorer Allah seul, sans associé.
+
+
+        As-Suhaylī a dit : on lui faisait la révélation dans le sommeil, et son nom était Ḥanẓala ibn Ṣafwān. Ils l''attaquèrent, le tuèrent et le jetèrent dans le puits. L''eau en disparut, et ils eurent soif après avoir été abreuvés ; leurs arbres séchèrent, leurs fruits cessèrent, leurs demeures tombèrent en ruine. Ils eurent, au lieu de la compagnie, la solitude, et au lieu de l''union, la séparation. Ils périrent jusqu''au dernier. Les djinns et les bêtes sauvages habitèrent leurs demeures, et l''on n''entend plus, en ces lieux, que le murmure des djinns, le rugissement du lion et le cri des hyènes.'
+      en: 'Abu Bakr Muhammad ibn al-Hasan an-Naqqash mentioned that the people of ar-Rass had a well that watered them and was enough for all their land. They had a just king of good conduct. When he died, they grieved for him immensely. After some days, Satan appeared to them in his form and said: I have not died, but I went away from you to see what you would do. They rejoiced with the greatest joy. He ordered a veil to be set up between them and him and told them that he would never die. Most of them believed him, were led astray by him and worshipped him. Allah sent among them a prophet, who told them that this was a devil speaking to them from behind the veil, forbade them to worship him and commanded them to worship Allah alone, without partner.
+
+
+        As-Suhayli said: revelation came to him in sleep, and his name was Hanzala ibn Safwan. They attacked him, killed him and threw him into the well. Its water sank away, and they were thirsty after having had their fill; their trees dried up, their fruit ceased, their homes fell to ruin. Instead of company they had desolation, and instead of being together, separation. They perished to the last of them. Jinn and wild beasts lived in their dwellings, and in those places nothing is heard but the murmur of the jinn, the roar of the lion and the sound of the hyenas.'
+      id: 'Abu Bakr Muhammad bin al-Hasan an-Naqqasy menyebutkan bahwa penduduk ar-Rass mempunyai sebuah sumur yang memberi mereka minum dan mencukupi seluruh tanah mereka. Mereka mempunyai seorang raja yang adil dan baik perilakunya. Ketika ia meninggal, mereka sangat berduka atasnya. Setelah beberapa hari, setan menampakkan diri kepada mereka dalam rupanya dan berkata: Aku tidak mati, tetapi aku menghilang dari kalian untuk melihat perbuatan kalian. Mereka sangat gembira. Ia memerintahkan agar dipasang tabir antara mereka dan dirinya dan memberi tahu mereka bahwa ia tidak akan mati selamanya. Kebanyakan mereka memercayainya, tergoda olehnya, dan menyembahnya. Allah mengutus di tengah mereka seorang nabi, yang memberi tahu mereka bahwa itu setan yang berbicara kepada mereka dari balik tabir, melarang mereka menyembahnya, dan memerintahkan mereka menyembah Allah semata, tiada sekutu bagi-Nya.
+
+
+        As-Suhaili berkata: ia menerima wahyu dalam tidur, dan namanya Hanzhalah bin Shafwan. Mereka menyerangnya, membunuhnya, dan melemparkannya ke dalam sumur. Airnya surut, dan mereka kehausan setelah puas minum; pohon-pohon mereka kering, buah-buahan mereka terputus, rumah-rumah mereka runtuh. Mereka berganti dari keramaian menjadi kesunyian, dan dari kebersamaan menjadi perpisahan. Mereka binasa sampai yang terakhir. Jin dan binatang buas menghuni tempat tinggal mereka, sehingga tidak terdengar di tempat-tempat itu kecuali desau jin, auman singa, dan suara dubuk.'
+  - kind: hadith
+    folded: true
+    page: 228
+    quran_refs: []
+    text_ar: فاما ما رواه اعنى ابن جرير عن محمد بن حميد عن سلمة عن ابن إسحاق عن محمد بن كعب القرظي قال قال رسول الله ﷺ (إن أول الناس يدخل الجنة يوم القيامة العبد الأسود) وذلك أن الله تعالى بعث نبيا الى أهل قرية فلم يؤمن به من أهلها إلا ذلك الأسود. ثم إن أهل القرية عدوا على النبي فحفروا له بئرا فالقوه فيها ثم أطبقوا عليه بحجر أصم قال فكان ذلك العبد يذهب فيحتطب على ظهره ثم يأتى بحطبه فيبيعه ويشترى به طعاما وشرابا ثم يأتى به الى ذلك البئر فيرفع تلك الصخرة ويعينه الله عليها ويدلى اليه طعامه وشرابه ثم يردها كما كانت قال فكان كذلك ما شاء الله أن يكون * ثم إنه ذهب يوما يحتطب كما كان يصنع فجمع حطبه وحزم حزمته وفرغ منها فلما أراد أن يحتملها وجد سنة فاضطجع ينام فضرب الله على أذنه سبع سنين نائما ثم إنه هب فتمطى وتحول لشقه الآخر فاضطجع فضرب الله على أذنه سبع سنين أخرى ثم إنه هب واحتمل حزمته ولا يحسب أنه نام الا ساعة من نهار فجاء الى القرية فباع حزمته ثم اشترى طعاما وشرابا كما كان يصنع * ثم إنه ذهب الى الحفرة الى موضوعها الّذي كانت فيه فالتمسه فلم يجده وقد كان بدا لقومه فيه بداء فاستخرجوه وآمنوا به وصدقوه * قال فكان نبيهم يسألهم عن ذلك الأسود ما فعل فيقولون له ما ندري حتى قبض الله النبي عليه السلام وأهب الأسود من نومه بعد ذلك فقال رسول الله ﷺ إن ذلك الأسود لأول من يدخل الجنة. فإنه حديث مرسل ومثله فيه نظر. ولعل بسط قصته من كلام محمد ابن كعب القرظي والله أعلم.
+    text:
+      fr: 'Quant à ce qu''a rapporté, je veux dire Ibn Jarīr, d''après Muḥammad ibn Ḥumayd, d''après Salama, d''après Ibn Isḥāq, d''après Muḥammad ibn Kaʿb al-Quraẓī, qui a dit : Le Messager d''Allah, qu''Allah prie sur lui et le salue, a dit : « Le premier des gens à entrer au Paradis, au jour de la résurrection, est l''esclave noir. » C''est qu''Allah le Très-Haut envoya un prophète aux gens d''une cité, et nul parmi ses gens ne crut en lui, sauf ce Noir. Puis les gens de la cité attaquèrent le prophète, creusèrent pour lui un puits, l''y jetèrent et refermèrent sur lui avec une pierre massive. Cet esclave allait ramasser du bois et le portait sur son dos, puis il venait avec son bois, le vendait et en achetait de la nourriture et de la boisson. Il les apportait à ce puits, soulevait cette pierre, et Allah l''y aidait ; il lui descendait sa nourriture et sa boisson, puis la remettait comme elle était. Il en fut ainsi tant qu''Allah voulut.
+
+
+        Puis un jour, il alla ramasser du bois comme il le faisait. Il rassembla son bois, lia son fagot et en eut fini. Quand il voulut le porter, il sentit le sommeil, se coucha et dormit. Allah frappa ses oreilles, et il dormit sept ans. Puis il se réveilla, s''étira, se tourna sur l''autre côté et se coucha. Allah frappa ses oreilles sept autres années. Puis il se réveilla et porta son fagot, pensant n''avoir dormi qu''une heure du jour. Il vint à la cité, vendit son fagot, puis acheta de la nourriture et de la boisson comme il le faisait. Puis il alla à la fosse, à l''endroit où elle était, le chercha et ne le trouva pas. Son peuple avait changé d''avis à son sujet : ils l''avaient fait sortir, avaient cru en lui et l''avaient tenu pour véridique. Leur prophète les interrogeait sur ce Noir et sur ce qu''il était devenu, et ils lui disaient : Nous ne savons pas, jusqu''à ce qu''Allah reprenne l''âme du prophète, sur lui la paix. Et le Noir fut réveillé de son sommeil après cela. Le Messager d''Allah, qu''Allah prie sur lui et le salue, dit : « Ce Noir est bien le premier de ceux qui entreront au Paradis. »
+
+
+        C''est un hadith mursal, et un tel hadith est discutable. Peut-être le développement de son histoire vient-il des paroles de Muḥammad ibn Kaʿb al-Quraẓī. Allah sait mieux.'
+      en: 'As for what he, I mean Ibn Jarir, reported from Muhammad ibn Humayd, from Salama, from Ibn Ishaq, from Muhammad ibn Ka''b al-Qurazi, who said: The Messenger of Allah, may Allah bless him and grant him peace, said: "The first of the people to enter Paradise, on the day of resurrection, is the black slave." That is, Allah the Exalted sent a prophet to the people of a town, and none of its people believed in him but that black man. Then the people of the town attacked the prophet, dug a well for him, threw him into it and closed it over him with a solid stone. That slave used to go and gather wood and carry it on his back, then come with his wood, sell it and buy with it food and drink. He would bring them to that well and lift that rock, Allah helping him with it; he would let down to him his food and drink, then put it back as it was. So it was for as long as Allah willed.
+
+
+        Then one day he went to gather wood as he used to do. He gathered his wood, tied his bundle and finished with it. When he wanted to carry it, he felt drowsy, lay down and slept. Allah struck his ears, and he slept seven years. Then he awoke, stretched, turned onto his other side and lay down. Allah struck his ears for another seven years. Then he awoke and carried his bundle, thinking that he had slept only an hour of the day. He came to the town, sold his bundle, then bought food and drink as he used to do. Then he went to the pit, to the place where it had been, looked for him and did not find him. His people had changed their minds about him: they had taken him out, believed in him and held him to be truthful. Their prophet used to ask them about that black man and what had become of him, and they would say to him: We do not know, until Allah took the soul of the prophet, upon him be peace. And the black man was woken from his sleep after that. The Messenger of Allah, may Allah bless him and grant him peace, said: "That black man is indeed the first of those who will enter Paradise."
+
+
+        This is a mursal hadith, and such a one is open to question. Perhaps the detail of his story is from the words of Muhammad ibn Ka''b al-Qurazi. Allah knows best.'
+      id: 'Adapun apa yang diriwayatkannya, maksudku Ibnu Jarir, dari Muhammad bin Humaid, dari Salamah, dari Ibnu Ishaq, dari Muhammad bin Ka''b al-Qurazhi, ia berkata: Rasulullah shallallahu ''alaihi wa sallam bersabda: "Sesungguhnya manusia pertama yang masuk surga pada hari kiamat adalah budak hitam itu." Yaitu bahwa Allah Ta''ala mengutus seorang nabi kepada penduduk suatu negeri, dan tidak ada yang beriman kepadanya dari penduduknya kecuali orang hitam itu. Kemudian penduduk negeri itu menyerang nabi tersebut, menggali sumur untuknya, melemparkannya ke dalamnya, lalu menutupnya dengan batu yang pejal. Budak itu pergi mencari kayu bakar dan memikulnya di punggungnya, kemudian datang dengan kayunya, menjualnya, dan membeli makanan dan minuman dengannya. Ia membawanya ke sumur itu, mengangkat batu tersebut, dan Allah menolongnya; ia menurunkan makanan dan minumannya, kemudian mengembalikan batu itu seperti semula. Demikianlah keadaannya selama Allah menghendaki.
+
+
+        Kemudian pada suatu hari ia pergi mencari kayu bakar sebagaimana biasa. Ia mengumpulkan kayunya, mengikat berkasnya, dan selesai. Ketika hendak memikulnya, ia merasa mengantuk, lalu berbaring dan tidur. Allah menutup telinganya sehingga ia tidur tujuh tahun. Kemudian ia terbangun, menggeliat, berbalik ke sisi yang lain, dan berbaring. Allah menutup telinganya tujuh tahun lagi. Kemudian ia terbangun dan memikul berkasnya, dan mengira ia hanya tidur sesaat di siang hari. Ia datang ke negeri itu, menjual berkasnya, lalu membeli makanan dan minuman sebagaimana biasa. Kemudian ia pergi ke lubang itu, ke tempatnya semula, mencarinya, tetapi tidak menemukannya. Kaumnya telah berubah pikiran tentangnya: mereka mengeluarkannya, beriman kepadanya, dan membenarkannya. Nabi mereka bertanya kepada mereka tentang orang hitam itu, apa yang terjadi padanya, dan mereka berkata kepadanya: Kami tidak tahu, hingga Allah mewafatkan nabi itu ''alaihissalam. Dan orang hitam itu dibangunkan dari tidurnya setelah itu. Rasulullah shallallahu ''alaihi wa sallam bersabda: "Sesungguhnya orang hitam itu benar-benar yang pertama masuk surga."
+
+
+        Ini hadis mursal, dan yang seperti ini perlu ditinjau. Barangkali perincian kisahnya berasal dari ucapan Muhammad bin Ka''b al-Qurazhi. Allah lebih mengetahui.'
+  - kind: discussion
+    folded: true
+    page: 228
+    quran_refs: []
+    text_ar: ثم قد رده ابن جرير نفسه وقال لا يجوز أن يحمل هؤلاء على أنهم أصحاب الرس المذكورون في القرآن قال لأن الله أخبر عن أصحاب الرس انه أهلكهم وهؤلاء قد بدا لهم فآمنوا بنبيهم. اللهمّ إلا أن يكون حدثت لهم أحداث آمنوا بالنبيّ بعد هلاك آبائهم والله أعلم. ثم اختار أنهم أصحاب الأخدود وهو ضعيف لما تقدم ولما ذكر في قصة أصحاب الأخدود حيث توعدوا بالعذاب في الآخرة إن لم يتوبوا ولم يذكر هلاكهم وقد صرح بهلاك أصحاب الرس والله أعلم
+    text:
+      fr: 'Puis Ibn Jarīr lui-même l''a réfuté et a dit : on ne peut considérer que ceux-là soient les gens d''ar-Rass mentionnés dans le Coran. Il a dit : car Allah a informé des gens d''ar-Rass qu''Il les a fait périr, alors que ceux-là ont changé d''avis et cru en leur prophète. À moins qu''il ne leur soit arrivé des événements et qu''ils n''aient cru au prophète après la perte de leurs pères. Allah sait mieux. Puis il a choisi que ce sont les gens du Fossé. C''est faible, pour ce qui a précédé et pour ce qui est mentionné dans l''histoire des gens du Fossé : ils furent menacés du châtiment dans l''au-delà s''ils ne se repentaient pas, et leur perte n''est pas mentionnée, alors que la perte des gens d''ar-Rass est dite expressément. Allah sait mieux.'
+      en: 'Then Ibn Jarir himself refuted it and said: these cannot be taken to be the people of ar-Rass mentioned in the Qur''an. He said: for Allah has told of the people of ar-Rass that He destroyed them, while these changed their minds and believed in their prophet. Unless events befell them and they believed in the prophet after the destruction of their fathers. Allah knows best. Then he chose that they are the people of the Trench. This is weak, because of what has preceded and because of what is mentioned in the story of the people of the Trench: they were threatened with punishment in the hereafter if they did not repent, and their destruction is not mentioned, while the destruction of the people of ar-Rass is stated explicitly. Allah knows best.'
+      id: 'Kemudian Ibnu Jarir sendiri telah membantahnya dan berkata: tidak boleh menganggap mereka ini sebagai penduduk ar-Rass yang disebutkan dalam Al-Qur''an. Ia berkata: karena Allah mengabarkan tentang penduduk ar-Rass bahwa Dia membinasakan mereka, sedangkan mereka ini telah berubah pikiran dan beriman kepada nabi mereka. Kecuali jika terjadi pada mereka peristiwa-peristiwa, lalu mereka beriman kepada nabi itu setelah kebinasaan bapak-bapak mereka. Allah lebih mengetahui. Kemudian ia memilih bahwa mereka adalah orang-orang yang membuat parit. Ini lemah karena apa yang telah lalu dan karena apa yang disebutkan dalam kisah orang-orang yang membuat parit: mereka diancam dengan azab di akhirat jika tidak bertobat, dan kebinasaan mereka tidak disebutkan, sedangkan kebinasaan penduduk ar-Rass telah dinyatakan dengan tegas. Allah lebih mengetahui.'
+  quiz:
+  - block: 0
+    question:
+      ar: في صورة من ظهر لهم الشيطان؟
+      fr: Sous la forme de qui Satan se présenta-t-il à eux ?
+      en: In whose form did Satan appear to them?
+      id: Dalam rupa siapa setan menampakkan diri kepada mereka?
+    options:
+      ar:
+      - ملكهم الذي مات
+      - نبيهم
+      - تاجر غريب
+      - طفل
+      fr:
+      - De leur roi mort
+      - De leur prophète
+      - D'un marchand étranger
+      - D'un enfant
+      en:
+      - Their king who had died
+      - Their prophet
+      - A foreign merchant
+      - A child
+      id:
+      - Raja mereka yang telah mati
+      - Nabi mereka
+      - Pedagang asing
+      - Seorang anak
+  - block: 0
+    question:
+      ar: بماذا أمرهم النبي الذي بعث فيهم؟
+      fr: Que leur ordonna le prophète envoyé parmi eux ?
+      en: What did the prophet sent among them command them?
+      id: Apa yang diperintahkan nabi yang diutus di tengah mereka?
+    options:
+      ar:
+      - بعبادة الله وحده
+      - بترك البئر
+      - ببناء قصر
+      - بالرحيل
+      fr:
+      - D'adorer Allah seul
+      - D'abandonner le puits
+      - De bâtir un palais
+      - De partir
+      en:
+      - To worship Allah alone
+      - To abandon the well
+      - To build a palace
+      - To leave
+      id:
+      - Menyembah Allah semata
+      - Meninggalkan sumur
+      - Membangun istana
+      - Pergi
+  - block: 0
+    question:
+      ar: ماذا حدث للبئر بعد أن ألقوا فيها نبيهم؟
+      fr: Qu'arriva-t-il au puits après qu'ils y eurent jeté leur prophète ?
+      en: What happened to the well after they threw their prophet into it?
+      id: Apa yang terjadi pada sumur setelah mereka melemparkan nabi mereka ke dalamnya?
+    options:
+      ar:
+      - غار ماؤها
+      - فاض ماؤها
+      - صار ماؤها حلوا
+      - لم يتغير شيء
+      fr:
+      - Son eau disparut
+      - Son eau déborda
+      - Son eau devint douce
+      - Rien ne changea
+      en:
+      - Its water sank away
+      - Its water overflowed
+      - Its water became sweet
+      - Nothing changed
+      id:
+      - Airnya surut
+      - Airnya meluap
+      - Airnya menjadi tawar
+      - Tidak ada yang berubah

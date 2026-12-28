@@ -10,8 +10,17 @@ from homeassistant.data_entry_flow import FlowResultType
 from homeassistant.helpers import entity_registry as er
 from pytest_homeassistant_custom_component.common import MockConfigEntry
 
+from custom_components.halaqa import anbiya_library
 from custom_components.halaqa.const import CONF_USER_ID, DOMAIN, SUBENTRY_LEARNER
 from custom_components.halaqa.reminder import async_message
+
+
+@pytest.fixture(autouse=True)
+def only_nuh(monkeypatch: pytest.MonkeyPatch, tmp_path) -> None:
+    """Read the story of Nuh alone, so that new prophets change nothing here."""
+    name = "03_nuh.yaml"
+    (tmp_path / name).write_bytes((anbiya_library.BUNDLED_DIR / name).read_bytes())
+    monkeypatch.setattr(anbiya_library, "BUNDLED_DIR", tmp_path)
 
 
 @pytest.fixture

@@ -1,0 +1,915 @@
+format: halaqa-anbiya/1
+prophet:
+  id: irmiya
+  order: 27
+  title:
+    ar: أرميا عليه السلام
+    fr: Irmiya (Jérémie)
+    en: Irmiya (Jeremiah)
+    id: Irmiya
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 2, p. 33-40, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-27'
+    license: CC-BY-SA-4.0
+episodes:
+- id: irmiya.01
+  title:
+    ar: من هو أرميا
+    fr: Qui est Irmiyā ?
+    en: Who is Irmiya?
+    id: Siapakah Irmiya?
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 33
+    quran_refs: []
+    text_ar: §ومنهم ارميا بن حلقيا من سبط لاوى بن يعقوب§ وقد قيل إنه الخضر رواه الضحاك عن ابن عباس وهو غريب وليس بصحيح *
+    text:
+      fr: 'Parmi eux, Irmiyā ibn Ḥalqiyā, de la tribu de Lāwī ibn Yaʿqūb
+
+
+        On a dit que c''est al-Khiḍr. Aḍ-Ḍaḥḥāk l''a rapporté d''Ibn ʿAbbās. C''est étrange, et ce n''est pas authentique.'
+      en: 'Among them, Irmiya ibn Halqiya, of the tribe of Lawi ibn Ya''qub
+
+
+        It was said that he is al-Khidr. Ad-Dahhak reported it from Ibn ''Abbas. It is strange and not authentic.'
+      id: 'Di antara mereka, Irmiya bin Halqiya, dari suku Lawi bin Ya''qub
+
+
+        Dikatakan bahwa ia al-Khidhr. Adh-Dhahhak meriwayatkannya dari Ibnu ''Abbas. Ini gharib dan tidak sahih.'
+  - kind: variant
+    folded: true
+    page: 33
+    quran_refs: []
+    text_ar: قال ابن عساكر جاء في بعض الآثار أنه وقف على دم يحيى بن زكريا وهو يفور بدمشق فقال أيها الدم فتنت الناس فأسكن فسكن ورسب حتى غاب *
+    text:
+      fr: 'Ibn ʿAsākir a dit : il est venu dans une tradition qu''il se tint devant le sang de Yaḥyā ibn Zakariyyā, qui bouillonnait à Damas. Il dit : ô sang, tu as éprouvé les gens, apaise-toi. Il s''apaisa et s''enfonça, jusqu''à disparaître.'
+      en: 'Ibn ''Asakir said: it has come in one of the reports that he stood over the blood of Yahya ibn Zakariyya while it was boiling at Damascus. He said: O blood, you have tried the people, so be still. It became still and sank until it disappeared.'
+      id: 'Ibnu ''Asakir berkata: datang dalam sebagian atsar bahwa ia berdiri di hadapan darah Yahya bin Zakariyya yang mendidih di Damaskus. Ia berkata: wahai darah, engkau telah menguji manusia, maka tenanglah. Darah itu pun tenang dan meresap hingga hilang.'
+  - kind: text
+    folded: false
+    page: 33
+    quran_refs: []
+    text_ar: وقال أبو بكر بن ابى الدنيا حدثني على بن أبى مريم عن احمد بن حباب عن عبد الله بن عبد الرحمن قال قال أرميا أي رب أي عبادك أحبّ إليك قال أكثرهم لي ذكرا الذين يشتغلون بذكري عن ذكر الخلائق. الذين لا تعرض لهم وسادس الفناء ولا يحدثون أنفسهم بالبقاء. الذين إذا عرض لهم عيش الدنيا قلوه وإذا زوى عنهم سروا بذلك. أولئك انحلهم محبتي وأعطيهم فوق غاياتهم.
+    text:
+      fr: 'Abū Bakr ibn Abī d-Dunyā a dit : ʿAlī ibn Abī Maryam m''a rapporté, d''après Aḥmad ibn Ḥubāb, d''après ʿAbd Allah ibn ʿAbd ar-Raḥmān, qui a dit : Irmiyā dit : ô Seigneur, lesquels de Tes serviteurs aimes-Tu le plus ? Il dit : ceux qui se souviennent le plus de Moi, ceux que Mon rappel occupe et détourne du rappel des créatures, ceux que n''atteignent pas les wasādis [lire : wasāwis, « suggestions »] sur la disparition et qui ne se parlent pas à eux-mêmes de durer, ceux qui, quand la vie de ce bas monde se présente à eux, la détestent, et qui, quand elle est écartée d''eux, s''en réjouissent. À ceux-là Je fais don de Mon amour, et Je leur donne au-delà de leurs buts.'
+      en: 'Abu Bakr ibn Abi d-Dunya said: ''Ali ibn Abi Maryam reported to me, from Ahmad ibn Hubab, from ''Abd Allah ibn ''Abd ar-Rahman, who said: Irmiya said: O Lord, which of Your servants are most loved by You? He said: those who remember Me most, those whom My remembrance keeps busy from the remembrance of the creatures, those to whom the wasadis [read: wasawis, "whisperings"] about passing away do not come and who do not talk to themselves of lasting, those who, when the life of this world presents itself to them, hate it, and when it is turned away from them, are glad of that. To those I give My love, and I give them beyond their aims.'
+      id: 'Abu Bakar bin Abid Dunya berkata: ''Ali bin Abi Maryam menceritakan kepadaku, dari Ahmad bin Hubab, dari ''Abdullah bin ''Abdurrahman, ia berkata: Irmiya berkata: ya Tuhanku, siapakah hamba-hamba-Mu yang paling Engkau cintai? Dia berfirman: yang paling banyak mengingat-Ku, orang-orang yang disibukkan oleh mengingat-Ku dari mengingat makhluk, orang-orang yang tidak didatangi wasadis [baca: wasawis, "bisikan-bisikan"] tentang kefanaan dan tidak berbicara kepada diri mereka tentang kekekalan, orang-orang yang apabila kehidupan dunia datang kepada mereka, mereka membencinya, dan apabila dijauhkan dari mereka, mereka bergembira dengannya. Kepada mereka Aku anugerahkan cinta-Ku dan Aku beri mereka melebihi tujuan-tujuan mereka.'
+  quiz:
+  - block: 0
+    question:
+      ar: من أي سبط كان أرميا؟
+      fr: De quelle tribu était Irmiyā ?
+      en: Of which tribe was Irmiya?
+      id: Dari suku manakah Irmiya?
+    options:
+      ar:
+      - لاوي
+      - يهوذا
+      - بنيامين
+      - دان
+      fr:
+      - Lāwī
+      - Yahūdhā
+      - Binyāmīn
+      - Dān
+      en:
+      - Lawi
+      - Yahudha
+      - Binyamin
+      - Dan
+      id:
+      - Lawi
+      - Yahudza
+      - Binyamin
+      - Dan
+  - block: 2
+    question:
+      ar: عم سأل أرميا ربه؟
+      fr: Que demanda Irmiyā à son Seigneur ?
+      en: What did Irmiya ask his Lord?
+      id: Apakah yang Irmiya tanyakan kepada Tuhannya?
+    options:
+      ar:
+      - عن أحب العباد إليه
+      - عن عدد النجوم
+      - عن موعد المطر
+      - عن ملك بابل
+      fr:
+      - Quels serviteurs Il aime le plus
+      - Le nombre des étoiles
+      - Quand il pleuvrait
+      - Qui était le roi de Babel
+      en:
+      - Which servants He loves most
+      - The number of the stars
+      - When it would rain
+      - Who the king of Babel was
+      id:
+      - Hamba yang paling Dia cintai
+      - Jumlah bintang
+      - Kapan hujan turun
+      - Siapa raja Babil
+  - block: 2
+    question:
+      ar: من أحب العباد إلى الله في هذا الخبر؟
+      fr: Qui Allah aime-t-Il le plus, dans ce récit ?
+      en: Whom does Allah love most, in this report?
+      id: Siapakah yang paling Allah cintai dalam kabar ini?
+    options:
+      ar:
+      - أكثرهم ذكرا له
+      - أكثرهم مالا
+      - أطولهم عمرا
+      - أقواهم جسدا
+      fr:
+      - Ceux qui se souviennent le plus de Lui
+      - Les plus riches
+      - Ceux qui vivent le plus longtemps
+      - Les plus forts
+      en:
+      - Those who remember Him most
+      - The richest
+      - Those who live longest
+      - The strongest
+      id:
+      - Yang paling banyak mengingat-Nya
+      - Yang paling kaya
+      - Yang paling panjang umurnya
+      - Yang paling kuat
+- id: irmiya.02
+  title:
+    ar: خراب بيت المقدس
+    fr: La ruine de Bayt al-Maqdis
+    en: The ruin of Bayt al-Maqdis
+    id: Kehancuran Baitul Maqdis
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 34
+    quran_refs:
+    - 17:2-6
+    - 17:7-8
+    text_ar: §ذكر خراب بيت المقدس§ وقوله تعالى ﴿وَآتَيْنا مُوسَى الْكِتابَ وَجَعَلْناهُ هُدىً لِبَنِي إِسْرائِيلَ أَلاّ تَتَّخِذُوا مِنْ دُونِي وَكِيلاً * ذُرِّيَّةَ مَنْ حَمَلْنا مَعَ نُوحٍ إِنَّهُ كانَ عَبْداً شَكُوراً * وَقَضَيْنا إِلى بَنِي إِسْرائِيلَ فِي الْكِتابِ لَتُفْسِدُنَّ فِي الْأَرْضِ مَرَّتَيْنِ وَلَتَعْلُنَّ عُلُوًّا كَبِيراً * فَإِذا جاءَ وَعْدُ أُولاهُما بَعَثْنا عَلَيْكُمْ عِباداً لَنا أُولِي بَأْسٍ شَدِيدٍ فَجاسُوا خِلالَ الدِّيارِ وَكانَ وَعْداً مَفْعُولاً * ثُمَّ رَدَدْنا لَكُمُ الْكَرَّةَ عَلَيْهِمْ وَأَمْدَدْناكُمْ بِأَمْوالٍ وَبَنِينَ وَجَعَلْناكُمْ أَكْثَرَ نَفِيراً﴾. ﴿* إِنْ أَحْسَنْتُمْ أَحْسَنْتُمْ لِأَنْفُسِكُمْ وَإِنْ أَسَأْتُمْ فَلَها فَإِذا جاءَ وَعْدُ الْآخِرَةِ لِيَسُوؤُا وُجُوهَكُمْ وَلِيَدْخُلُوا الْمَسْجِدَ كَما دَخَلُوهُ أَوَّلَ مَرَّةٍ وَلِيُتَبِّرُوا ما عَلَوْا تَتْبِيراً * عَسى رَبُّكُمْ أَنْ يَرْحَمَكُمْ وَإِنْ عُدْتُمْ عُدْنا وَجَعَلْنا جَهَنَّمَ لِلْكافِرِينَ حَصِيراً﴾
+    text:
+      fr: 'Mention de la ruine de Bayt al-Maqdis
+
+
+        Et la parole du Très-Haut : {Nous avons donné à Mūsā le Livre et en avons fait une guidée pour les fils d''Israël : Ne prenez pas de garant en dehors de Moi, descendance de ceux que Nous avons portés avec Nūḥ. C''était un serviteur très reconnaissant. Et Nous avons décrété pour les fils d''Israël, dans le Livre : Vous corromprez la terre par deux fois et vous vous élèverez d''un grand orgueil. Quand vint la promesse de la première des deux, Nous avons envoyé contre vous des serviteurs à Nous, doués d''une rude vigueur, qui fouillèrent l''intérieur des demeures. Et c''était une promesse accomplie. Puis Nous vous avons rendu le tour contre eux, Nous vous avons renforcés de biens et de fils et Nous avons fait de vous un groupe plus nombreux}
+
+
+        {Si vous faites le bien, vous le faites pour vous-mêmes, et si vous faites le mal, c''est contre vous. Et quand vint la promesse de la dernière, ce fut pour qu''ils affligent vos visages, qu''ils entrent dans la mosquée comme ils y étaient entrés la première fois et qu''ils détruisent entièrement ce dont ils s''étaient emparés. Peut-être votre Seigneur vous fera-t-Il miséricorde. Mais si vous recommencez, Nous recommencerons. Et Nous avons fait de l''Enfer une prison pour les mécréants}'
+      en: 'Mention of the ruin of Bayt al-Maqdis
+
+
+        And the words of the Exalted: {We gave Musa the Book and made it a guidance for the children of Israel: Take no guardian besides Me, offspring of those whom We carried with Nuh. He was a very thankful servant. And We decreed for the children of Israel in the Book: You will corrupt the earth twice, and you will rise in great arrogance. When the promise of the first of the two came, We sent against you servants of Ours, of great might, who ranged through the dwellings. And it was a promise fulfilled. Then We gave you back the turn against them, We strengthened you with wealth and sons, and We made you more numerous in force}
+
+
+        {If you do good, you do good for yourselves, and if you do evil, it is against them. And when the promise of the last came, it was that they should afflict your faces, enter the mosque as they entered it the first time, and utterly destroy all they had overcome. Perhaps your Lord will have mercy on you. But if you return, We return. And We have made Hell a prison for the disbelievers}'
+      id: 'Penyebutan kehancuran Baitul Maqdis
+
+
+        Dan firman Allah Ta''ala: {Dan Kami berikan kepada Musa Kitab dan Kami jadikan ia petunjuk bagi Bani Israil: Janganlah kalian mengambil pelindung selain Aku, keturunan orang-orang yang Kami bawa bersama Nuh. Sungguh ia seorang hamba yang banyak bersyukur. Dan Kami tetapkan bagi Bani Israil dalam Kitab: Sungguh kalian akan berbuat kerusakan di bumi dua kali dan sungguh kalian akan menyombongkan diri dengan kesombongan yang besar. Maka ketika datang janji yang pertama dari keduanya, Kami kirimkan kepada kalian hamba-hamba Kami yang mempunyai kekuatan yang hebat, lalu mereka menjelajahi celah-celah rumah. Dan itu janji yang terlaksana. Kemudian Kami kembalikan kepada kalian giliran atas mereka, dan Kami bantu kalian dengan harta dan anak-anak, dan Kami jadikan kalian lebih banyak jumlahnya}
+
+
+        {Jika kalian berbuat baik, kalian berbuat baik bagi diri kalian sendiri, dan jika kalian berbuat jahat, maka itu atas diri kalian. Dan ketika datang janji yang terakhir, agar mereka menyedihkan wajah-wajah kalian, dan agar mereka masuk ke masjid sebagaimana mereka memasukinya pertama kali, dan agar mereka membinasakan sehabis-habisnya apa yang mereka kuasai. Mudah-mudahan Tuhan kalian merahmati kalian. Dan jika kalian kembali, Kami pun kembali. Dan Kami jadikan Jahanam penjara bagi orang-orang kafir}'
+  - kind: text
+    folded: false
+    page: 34
+    quran_refs: []
+    text_ar: وقال وهب بن منبه أوحى الله الى نبي من أنبياء بنى إسرائيل يقال له أرميا حين ظهرت فيهم المعاصي أن قم بين ظهراني قومك فأخبرهم أن لهم قلوبا ولا يفقهون وأعينا ولا يبصرون وآذانا ولا يسمعون وانى تذكرت صلاح آبائهم فعطفني ذلك على أبنائهم فسلهم كيف وجدوا غب طاعتي وهل سعد أحد ممن عصاني بمعصيتي وهل شقي أحد ممن أطاعنى بطاعتي إن الدواب تذكر أوطانها فتنزع اليها وان هؤلاء القوم تركوا الأمر الّذي أكرمت عليه آباءهم والتمسوا الكرامة من غير وجهها أما أحبارهم فأنكروا حقي وأما قراؤهم فعبدوا غيري وأما نساكهم فلم ينتفعوا بما علموا وأما ولاتهم فكذبوا على وعلى رسلي. خزنوا المكر في قلوبهم وعودوا الكذب ألسنتهم.
+    text:
+      fr: 'Wahb ibn Munabbih a dit : Allah révéla à un prophète d''entre les prophètes des fils d''Israël, appelé Irmiyā, quand les désobéissances parurent parmi eux : lève-toi au milieu de ton peuple et informe-les qu''ils ont des cœurs et ne comprennent pas, des yeux et ne voient pas, des oreilles et n''entendent pas. Je Me suis souvenu de la vertu de leurs pères, et cela M''a incliné vers leurs fils. Demande-leur comment ils ont trouvé la suite de Mon obéissance. Un seul de ceux qui M''ont désobéi a-t-il été heureux par Ma désobéissance ? Un seul de ceux qui M''ont obéi a-t-il été malheureux par Mon obéissance ? Les bêtes se souviennent de leur patrie et y aspirent. Mais ces gens-là ont laissé l''ordre pour lequel J''avais honoré leurs pères et ont cherché l''honneur ailleurs que par sa voie. Leurs docteurs ont nié Mon droit, leurs lecteurs ont adoré un autre que Moi, leurs dévots n''ont pas tiré profit de ce qu''ils savaient, et leurs gouverneurs ont menti sur Moi et sur Mes messagers. Ils ont amassé la ruse dans leurs cœurs et habitué leurs langues au mensonge.'
+      en: 'Wahb ibn Munabbih said: Allah revealed to one of the prophets of the children of Israel, called Irmiya, when acts of disobedience appeared among them: stand up in the midst of your people and tell them that they have hearts and do not understand, eyes and do not see, ears and do not hear. I have remembered the righteousness of their fathers, and that has inclined Me to their sons. Ask them how they have found the outcome of obeying Me. Has any of those who disobeyed Me been happy by disobeying Me? Has any of those who obeyed Me been wretched by obeying Me? The beasts remember their homelands and long for them. But these people have left the command for which I honoured their fathers, and have sought honour other than by its way. Their rabbis have denied My right, their readers have worshipped other than Me, their devotees have not profited by what they knew, and their governors have lied about Me and about My messengers. They have stored cunning in their hearts and accustomed their tongues to lying.'
+      id: 'Wahb bin Munabbih berkata: Allah mewahyukan kepada seorang nabi dari nabi-nabi Bani Israil yang disebut Irmiya, ketika muncul di tengah mereka kemaksiatan: berdirilah di tengah kaummu dan beritahukanlah kepada mereka bahwa mereka mempunyai hati tetapi tidak memahami, mata tetapi tidak melihat, dan telinga tetapi tidak mendengar. Aku teringat kesalehan bapak-bapak mereka, lalu hal itu membuat-Ku berbelas kasih kepada anak-anak mereka. Tanyakanlah kepada mereka bagaimana mereka mendapati akibat ketaatan kepada-Ku. Adakah seorang pun yang mendurhakai-Ku bahagia karena mendurhakai-Ku? Adakah seorang pun yang menaati-Ku sengsara karena menaati-Ku? Sungguh binatang-binatang mengingat tanah airnya lalu merindukannya. Tetapi kaum ini meninggalkan perkara yang karenanya Aku memuliakan bapak-bapak mereka dan mencari kemuliaan bukan dari jalannya. Adapun para pendeta mereka mengingkari hak-Ku, para pembaca mereka menyembah selain Aku, para ahli ibadah mereka tidak mengambil manfaat dari apa yang mereka ketahui, dan para penguasa mereka berdusta atas-Ku dan atas rasul-rasul-Ku. Mereka menyimpan tipu daya dalam hati mereka dan membiasakan lidah mereka berdusta.'
+  - kind: israiliyyat
+    folded: true
+    page: 34
+    quran_refs: []
+    text_ar: وإني أقسم بجلالي وعزتي لاهيجن عليهم جيولا لا يفقهون ألسنتهم ولا يعرفون وجوههم ولا يرحمون بكاءهم ولأبعثن فيهم ملكا جبارا قاسيا له عساكر كقطع السحاب ومواكب كأمثال الفجاج كان خفقان راياته طيران النسور وكان حمل فرسانه كر العقبان يعيدون العمران خرابا ويتركون القرى وحشة فيا ويل إيليا وسكانها كيف أذللهم للقتل وأسلط عليهم السبا وأعيد بعد لجب الأعراس صراخا وبعد صهيل الخيل عواء الذئاب وبعد شرافات القصور مساكن السباع وبعد ضوء السرج وهج العجاج وبالعز ذلا وبالنعمة العبوديّة وأبدلن نساءهم بعد الطيب التراب. وبالمشي على الزرابي الخبب ولأجعلن أجسادهم زبلا للأرض وعظامهن ضاحية للشمس ولأدوسنهم بألوان العذاب ثم لآمرن السماء فتكون طبقا من حديد والأرض سبيكة من نحاس فان أمطرت لم تنبت الأرض وان أنبتت شيئا في خلال ذلك فبرحمتي للبهائم. ثم أحبسه في زمان الزرع وأرسله في زمان الحصاد فان زرعوا في خلال ذلك شيئا سلطت عليه الآفة فان خلص منه شيء نزعت منه البركة فان دعوني لم أجبهم وان سألوا لم أعطهم وان بكوا لم أرحمهم وان تضرعوا صرفت وجهي عنهم. رواه ابن عساكر بهذا اللفظ.
+    text:
+      fr: 'Je jure par Ma majesté et Ma puissance : Je soulèverai contre eux des peuples dont ils ne comprendront pas les langues, dont ils ne connaîtront pas les visages et qui n''auront pas pitié de leurs pleurs. J''enverrai parmi eux un roi tyran et dur, qui aura des armées comme des morceaux de nuages et des cortèges pareils aux grands chemins. Le battement de ses étendards sera comme le vol des vautours, et la charge de ses cavaliers comme l''assaut des aigles. Ils ramèneront la construction à la ruine et laisseront les cités désertes. Malheur à Īliyā et à ses habitants ! Comme Je les abaisserai au meurtre et leur imposerai la captivité ! Je changerai le vacarme des noces en cris, le hennissement des chevaux en hurlements des loups, les balcons des palais en demeures des bêtes féroces, la lumière des lampes en éclat de la poussière, l''honneur en humiliation et le bienfait en esclavage. À leurs femmes Je donnerai, à la place du parfum, la terre, et, à la place de la marche sur les tapis, le trot. Je ferai de leurs corps un fumier pour la terre et de leurs os une chose exposée au soleil. Je les foulerai par toutes sortes de châtiments. Puis J''ordonnerai au ciel, qui sera une plaque de fer, et à la terre, qui sera un lingot de cuivre. S''il pleut, la terre ne fera pas pousser, et si elle fait pousser quelque chose entre-temps, ce sera par Ma miséricorde pour les bêtes. Puis Je la retiendrai au temps des semailles et l''enverrai au temps de la moisson. S''ils sèment entre-temps quelque chose, J''enverrai contre cela le fléau, et si quelque chose y échappe, J''en ôterai la bénédiction. S''ils M''invoquent, Je ne leur répondrai pas ; s''ils demandent, Je ne leur donnerai pas ; s''ils pleurent, Je ne leur ferai pas miséricorde ; et s''ils implorent, Je détournerai Mon visage d''eux. Ibn ʿAsākir l''a rapporté en ces termes.'
+      en: 'I swear by My majesty and My might: I shall stir up against them peoples whose tongues they do not understand, whose faces they do not know, and who will not have mercy on their weeping. I shall send among them a tyrant king, harsh, who has armies like pieces of cloud and processions like the wide roads. The beating of his banners will be as the flight of vultures, and the charge of his horsemen as the swoop of eagles. They will turn what is built back to ruin and leave the towns desolate. Woe to Iliya and its dwellers! How I shall abase them to slaughter and set captivity upon them! After the din of weddings I shall bring back screaming, after the neighing of horses the howling of wolves, after the balconies of palaces the dwellings of beasts of prey, after the light of lamps the glare of dust, abasement for honour and slavery for blessing. I shall give their women earth in exchange for perfume, and trotting for walking on carpets. I shall make their bodies dung for the earth and their bones exposed to the sun. I shall tread them down with all kinds of punishment. Then I shall command the sky, and it will be a plate of iron, and the earth an ingot of copper. If it rains, the earth will not make anything grow, and if it makes something grow in the midst of that, it is by My mercy to the beasts. Then I shall hold it back in the time of sowing and send it in the time of harvest. If they sow something in the midst of that, I shall set the blight on it, and if something of it escapes, I shall take the blessing from it. If they call on Me, I shall not answer them; if they ask, I shall not give to them; if they weep, I shall not have mercy on them; and if they implore, I shall turn My face from them. Ibn ''Asakir reported it in this wording.'
+      id: 'Dan sungguh Aku bersumpah demi keagungan-Ku dan keperkasaan-Ku: sungguh akan Aku bangkitkan atas mereka bangsa-bangsa yang tidak mereka pahami bahasanya, tidak mereka kenal wajahnya, dan tidak mengasihani tangisan mereka. Sungguh akan Aku kirimkan di tengah mereka seorang raja yang sewenang-wenang lagi keras, yang mempunyai pasukan seperti potongan-potongan awan dan iring-iringan seperti jalan-jalan yang lebar. Kepakan panji-panjinya seperti terbangnya burung nasar, dan serangan para penunggang kudanya seperti sergapan elang. Mereka mengembalikan bangunan menjadi reruntuhan dan meninggalkan negeri-negeri dalam keadaan sunyi. Maka celakalah Iliya dan penduduknya! Betapa Aku menghinakan mereka dengan pembunuhan dan menguasakan atas mereka penawanan! Sesudah riuhnya pesta pernikahan Aku kembalikan jeritan, sesudah ringkikan kuda lolongan serigala, sesudah balkon-balkon istana tempat tinggal binatang buas, sesudah cahaya pelita kilatan debu, kehinaan sebagai ganti kemuliaan, dan perbudakan sebagai ganti nikmat. Sungguh akan Aku ganti bagi perempuan-perempuan mereka wewangian dengan tanah, dan berjalan di atas permadani dengan berlari-lari kecil. Sungguh akan Aku jadikan jasad mereka pupuk bagi bumi dan tulang-tulang mereka terbuka bagi matahari. Sungguh akan Aku injak mereka dengan berbagai macam azab. Kemudian sungguh akan Aku perintahkan langit, maka ia menjadi lempengan besi, dan bumi menjadi batangan tembaga. Jika hujan turun, bumi tidak menumbuhkan, dan jika ia menumbuhkan sesuatu di sela-sela itu, maka itu karena rahmat-Ku bagi binatang-binatang. Kemudian Aku menahannya pada masa menanam dan mengirimkannya pada masa panen. Jika mereka menanam sesuatu di sela-sela itu, Aku kuasakan hama atasnya, dan jika ada yang selamat darinya, Aku cabut darinya keberkahan. Jika mereka berdoa kepada-Ku, Aku tidak mengabulkan mereka; jika mereka meminta, Aku tidak memberi mereka; jika mereka menangis, Aku tidak merahmati mereka; dan jika mereka merendahkan diri, Aku palingkan wajah-Ku dari mereka. Ibnu ''Asakir meriwayatkannya dengan lafaz ini.'
+  quiz:
+  - block: 0
+    question:
+      ar: كم مرة يفسد بنو إسرائيل في الأرض في هذه الآية؟
+      fr: Combien de fois, dans ce verset, les fils d'Israël corrompront-ils la terre ?
+      en: How many times, in this verse, will the children of Israel corrupt the earth?
+      id: Berapa kali Bani Israil berbuat kerusakan di bumi dalam ayat ini?
+    options:
+      ar:
+      - مرتين
+      - مرة
+      - خمسا
+      - سبعا
+      fr:
+      - Deux
+      - Une
+      - Cinq
+      - Sept
+      en:
+      - Twice
+      - Once
+      - Five times
+      - Seven times
+      id:
+      - Dua kali
+      - Sekali
+      - Lima kali
+      - Tujuh kali
+  - block: 0
+    question:
+      ar: لمن يحسن من أحسن في هذه الآية؟
+      fr: Dans ce verset, pour qui fait-on le bien quand on fait le bien ?
+      en: In this verse, for whom does one do good when one does good?
+      id: Dalam ayat ini, bagi siapakah seseorang berbuat baik apabila ia berbuat baik?
+    options:
+      ar:
+      - لنفسه
+      - لجيرانه
+      - للملوك
+      - لأعدائه
+      fr:
+      - Pour soi-même
+      - Pour ses voisins
+      - Pour les rois
+      - Pour ses ennemis
+      en:
+      - For oneself
+      - For one's neighbours
+      - For the kings
+      - For one's enemies
+      id:
+      - Bagi dirinya sendiri
+      - Bagi tetangganya
+      - Bagi raja-raja
+      - Bagi musuhnya
+  - block: 1
+    question:
+      ar: ماذا تذكر الدواب وتنزع إليه؟
+      fr: De quoi les bêtes se souviennent-elles et à quoi aspirent-elles ?
+      en: What do the beasts remember and long for?
+      id: Apakah yang diingat dan dirindukan binatang-binatang?
+    options:
+      ar:
+      - أوطانها
+      - ألوانها
+      - أسماءها
+      - أثمانها
+      fr:
+      - Leur patrie
+      - Leurs couleurs
+      - Leurs noms
+      - Leur prix
+      en:
+      - Their homelands
+      - Their colours
+      - Their names
+      - Their price
+      id:
+      - Tanah airnya
+      - Warnanya
+      - Namanya
+      - Harganya
+- id: irmiya.03
+  title:
+    ar: قم يا أرميا
+    fr: « Lève-toi, ô Irmiyā »
+    en: '"Rise, O Irmiya"'
+    id: '"Berdirilah, wahai Irmiya"'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 34
+    quran_refs: []
+    text_ar: وقال إسحاق بن بشر أنبأنا إدريس عن وهب بن منبه قال ان الله تعالى لما بعث أرميا الى بنى إسرائيل وذلك حين عظمت الاحداث فيهم فعملوا بالمعاصي وقتلوا الأنبياء طمع نصر فيهم وقذف الله في قلبه وحدث نفسه بالمسير اليهم لما أراد الله أن ينتقم به منهم فأوحى الله الى أرميا إني مهلك بنى إسرائيل ومنتقم منهم فقم على صخرة بيت المقدس يأتيك أمرى ووحيي فقام أرميا فشق ثيابة وجعل الرماد على رأسه وخر ساجدا وقال يا رب وددت أمى لم تلدني حين جعلتني آخر أنبياء بنى إسرائيل فيكون خراب بيت المقدس وبوار بنى إسرائيل من أجلى فقال له ارفع رأسك فرفع رأسه فبكى ثم قال يا رب من تسلط عليهم فقال عبدة النيران لا يخافون عقابي ولا يرجون ثوابي قم يا أرميا فاستمع وحيي أخبرك خبرك وخبر بنى إسرائيل. من قيل أن أخلقك اخترتك. ومن قبل أن أصورك في رحم أمك قدستك ومن قبل أن أخرجك من بطن أمك طهرتك ومن قبل أن تبلغ نبأتك ومن قبل أن تبلغ الأشد اخترتك ولأمر عظيم اجتبيتك فقم مع الملك تسدده وترشده فكان مع الملك يسدده ويأتيه الوحي من الله حتى عظمت الاحداث ونسوا ما نجاهم الله به من عدوهم سنحاريب وجنوده
+    text:
+      fr: 'Isḥāq ibn Bishr a dit : Idrīs nous a informés, d''après Wahb ibn Munabbih, qui a dit : quand Allah le Très-Haut envoya Irmiyā aux fils d''Israël, et ce fut quand les méfaits devinrent énormes parmi eux, qu''ils commirent les désobéissances et tuèrent les prophètes, Naṣr [Bukhtanaṣṣar] les convoita. Allah le jeta dans son cœur, et il se dit qu''il marcherait contre eux, quand Allah voulut tirer vengeance d''eux par lui. Allah révéla à Irmiyā : Je vais faire périr les fils d''Israël et tirer vengeance d''eux. Tiens-toi sur le rocher de Bayt al-Maqdis : Mon ordre et Ma révélation te viendront. Irmiyā se leva, déchira ses vêtements, mit de la cendre sur sa tête et tomba prosterné. Il dit : ô Seigneur, j''aurais voulu que ma mère ne m''eût pas enfanté, quand Tu as fait de moi le dernier des prophètes des fils d''Israël, de sorte que la ruine de Bayt al-Maqdis et la perte des fils d''Israël soient à cause de moi. Il lui dit : relève la tête. Il releva la tête et pleura, puis dit : ô Seigneur, à qui donnes-Tu pouvoir sur eux ? Il dit : aux adorateurs du feu, qui ne craignent pas Mon châtiment et n''espèrent pas Ma récompense. Lève-toi, ô Irmiyā, et écoute Ma révélation, Je t''informerai de ta nouvelle et de celle des fils d''Israël. Avant de te créer, Je t''ai choisi. Avant de te façonner dans la matrice de ta mère, Je t''ai sanctifié. Avant de te faire sortir du ventre de ta mère, Je t''ai purifié. Avant que tu ne fusses pubère, Je t''ai fait prophète. Avant que tu n''atteignes ta maturité, Je t''ai choisi. Et Je t''ai élu pour une affaire immense. Tiens-toi donc avec le roi, conduis-le droit et guide-le. Il fut avec le roi, le conduisant droit, et la révélation lui venait d''Allah, jusqu''à ce que les méfaits devinssent énormes et qu''ils oubliassent ce par quoi Allah les avait sauvés de leur ennemi Sinḥārīb et de ses troupes.'
+      en: 'Ishaq ibn Bishr said: Idris informed us, from Wahb ibn Munabbih, who said: when Allah the Exalted sent Irmiya to the children of Israel, and that was when misdeeds had grown great among them, and they committed acts of disobedience and killed the prophets, Nasr [Bukhtanassar] coveted them. Allah cast it into his heart, and he spoke to himself of marching on them, when Allah willed to take vengeance on them by him. Allah revealed to Irmiya: I am going to destroy the children of Israel and take vengeance on them. Stand on the rock of Bayt al-Maqdis: My command and My revelation will come to you. Irmiya rose, tore his clothes, put ashes on his head and fell prostrate. He said: O Lord, I wish that my mother had not borne me, when You made me the last of the prophets of the children of Israel, so that the ruin of Bayt al-Maqdis and the perdition of the children of Israel should be because of me. He said to him: raise your head. He raised his head and wept, then said: O Lord, to whom do You give power over them? He said: the worshippers of fire, who do not fear My punishment and do not hope for My reward. Rise, O Irmiya, and listen to My revelation, I shall tell you your news and the news of the children of Israel. Before I created you, I chose you. Before I formed you in the womb of your mother, I made you holy. Before I brought you out of the belly of your mother, I purified you. Before you came of age, I made you a prophet. Before you reached full strength, I chose you. And I elected you for an immense affair. So stand with the king, set him right and guide him. He was with the king, setting him right, and the revelation came to him from Allah, until misdeeds grew great and they forgot that by which Allah had saved them from their enemy Sinharib and his troops.'
+      id: 'Ishaq bin Bisyr berkata: Idris memberitakan kepada kami, dari Wahb bin Munabbih, ia berkata: ketika Allah Ta''ala mengutus Irmiya kepada Bani Israil, yaitu ketika perbuatan-perbuatan buruk telah menjadi besar di tengah mereka, lalu mereka melakukan kemaksiatan dan membunuh para nabi, Nashr [Bukhtanashshar] berhasrat kepada mereka. Allah mencampakkannya ke dalam hatinya, dan ia berkata kepada dirinya akan berjalan menuju mereka, ketika Allah hendak menghukum mereka dengannya. Allah mewahyukan kepada Irmiya: sesungguhnya Aku akan membinasakan Bani Israil dan menghukum mereka. Berdirilah di atas batu Baitul Maqdis, akan datang kepadamu perintah-Ku dan wahyu-Ku. Irmiya berdiri, merobek bajunya, meletakkan abu di atas kepalanya, dan tersungkur bersujud. Ia berkata: ya Tuhanku, aku ingin seandainya ibuku tidak melahirkanku, ketika Engkau menjadikanku nabi Bani Israil yang terakhir, sehingga kehancuran Baitul Maqdis dan kebinasaan Bani Israil terjadi karena aku. Dia berfirman kepadanya: angkatlah kepalamu. Ia mengangkat kepalanya dan menangis, kemudian berkata: ya Tuhanku, siapakah yang Engkau kuasakan atas mereka? Dia berfirman: para penyembah api, yang tidak takut hukuman-Ku dan tidak mengharap pahala-Ku. Berdirilah, wahai Irmiya, dan dengarkanlah wahyu-Ku, Aku beritahukan kepadamu kabarmu dan kabar Bani Israil. Sebelum Aku menciptakanmu, Aku telah memilihmu. Sebelum Aku membentukmu di rahim ibumu, Aku telah menyucikanmu. Sebelum Aku mengeluarkanmu dari perut ibumu, Aku telah membersihkanmu. Sebelum engkau balig, Aku telah menjadikanmu nabi. Sebelum engkau mencapai kedewasaan, Aku telah memilihmu. Dan untuk perkara yang agung Aku telah memilihmu. Maka berdirilah bersama raja, luruskanlah dan bimbinglah ia. Ia pun bersama raja itu meluruskannya, dan wahyu datang kepadanya dari Allah, hingga perbuatan-perbuatan buruk menjadi besar dan mereka lupa akan apa yang dengannya Allah menyelamatkan mereka dari musuh mereka Sinharib dan bala tentaranya.'
+  - kind: text
+    folded: false
+    page: 35
+    quran_refs: []
+    text_ar: فأوحى الله الى أرميا قم فاقصص عليهم ما آمرك به وذكرهم نعمتي عليهم وعرفهم أحداثهم فقال أرميا (يا رب انى ضعيف إن لم تقونى عاجز إن لم تبلغني مخطئ إن لم تسددني مخذول إن لم تنصرني ذليل إن لم تعزني) فقال الله تعالى (أو لم تعلم أن الأمور كلها تصدر عن مشيئتى وأن الخلق والأمر كله لي وأن القلوب والألسنة كلها بيدي فاقلبها كيف شئت فتطيعني فانا الله الّذي ليس شيء مثلي. قامت السموات والأرض وما فيهن بكلمتي. وانه لا يخلص التوحيد ولم تتم القدرة إلا لي ولا يعلم ما عندي غيري وأنا الّذي كلمت البحار ففهمت قولي وأمرتها ففعلت أمرى وحددت عليها حدودا فلا تعدو حدى وتأتي بأمواج كالجبال فإذا بلغت حدى ألبستها مذلة لطاعتي وخوفا واعترافا لأمرى وانى معك ولن يصل إليك شيء معى وانى بعثتك الى خلق عظيم من خلقي لتبلغهم رسالاتي فتستوجب لذلك أجر من اتبعك ولا ينقص ذلك من أجورهم شيئا
+    text:
+      fr: 'Allah révéla à Irmiyā : lève-toi, raconte-leur ce que Je t''ordonne, rappelle-leur Mon bienfait envers eux et fais-leur connaître leurs méfaits. Irmiyā dit : « Ô Seigneur, je suis faible si Tu ne me fortifies pas, impuissant si Tu ne me fais pas parvenir au but, dans l''erreur si Tu ne me conduis pas droit, abandonné si Tu ne me secours pas, humilié si Tu ne me rends pas fort. » Allah le Très-Haut dit : « Ne sais-tu pas que toutes les choses viennent de Ma volonté, que la création et l''ordre sont tout entiers à Moi, et que les cœurs et les langues sont tous dans Ma main ? Je les retourne comme Je veux, et ils M''obéissent. Je suis Allah, à qui rien n''est semblable. Les cieux, la terre et ce qui s''y trouve se tiennent par Ma parole. L''unicité n''est pure et la puissance n''est parfaite que pour Moi, et nul autre que Moi ne sait ce qui est auprès de Moi. C''est Moi qui ai parlé aux mers, et elles ont compris Ma parole. Je leur ai ordonné, et elles ont exécuté Mon ordre. Je leur ai fixé des limites, et elles ne dépassent pas Ma limite : elles viennent avec des vagues comme les montagnes, et, quand elles atteignent Ma limite, Je les revêts d''humilité pour Mon obéissance, de crainte et de reconnaissance de Mon ordre. Je suis avec toi, et rien ne t''atteindra avec Moi. Je t''ai envoyé à une multitude immense de Mes créatures, pour que tu leur transmettes Mes messages. Tu mériteras pour cela la récompense de ceux qui te suivront, sans que cela retranche rien de leurs récompenses. »'
+      en: 'Allah revealed to Irmiya: rise, tell them what I command you, remind them of My blessing on them and make their misdeeds known to them. Irmiya said: "O Lord, I am weak if You do not strengthen me, powerless if You do not bring me to the goal, in error if You do not set me right, forsaken if You do not help me, abased if You do not make me mighty." Allah the Exalted said: "Do you not know that all affairs come forth from My will, that creation and command are all Mine, and that hearts and tongues are all in My hand? I turn them as I will, and they obey Me. I am Allah, whom nothing is like. The heavens and the earth and what is in them stand by My word. Oneness is pure and power complete for none but Me, and no one but Me knows what is with Me. It is I who spoke to the seas, and they understood My speech. I commanded them, and they did My command. I set bounds on them, and they do not pass My bound: they come with waves like mountains, and when they reach My bound, I clothe them in lowliness for My obedience, in fear and in acknowledgement of My command. I am with you, and nothing will reach you with Me. I have sent you to an immense multitude of My creatures, to convey to them My messages. You will earn by that the reward of those who follow you, without that lessening anything of their rewards."'
+      id: 'Allah mewahyukan kepada Irmiya: berdirilah, kisahkanlah kepada mereka apa yang Aku perintahkan kepadamu, ingatkanlah mereka akan nikmat-Ku atas mereka, dan kenalkanlah kepada mereka perbuatan-perbuatan buruk mereka. Irmiya berkata: "Ya Tuhanku, sesungguhnya aku lemah jika Engkau tidak menguatkanku, tidak berdaya jika Engkau tidak menyampaikanku, salah jika Engkau tidak meluruskanku, telantar jika Engkau tidak menolongku, hina jika Engkau tidak memuliakanku." Allah Ta''ala berfirman: "Tidakkah engkau mengetahui bahwa segala perkara keluar dari kehendak-Ku, bahwa penciptaan dan perintah semuanya milik-Ku, dan bahwa hati dan lidah semuanya di tangan-Ku? Aku membolak-balikkannya sebagaimana Aku kehendaki, lalu ia menaati-Ku. Maka Akulah Allah yang tidak ada sesuatu pun seperti-Ku. Langit dan bumi serta apa yang ada di dalamnya tegak dengan kalimat-Ku. Dan sungguh tauhid tidak murni dan kekuasaan tidak sempurna kecuali bagi-Ku, dan tidak ada yang mengetahui apa yang ada di sisi-Ku selain Aku. Akulah yang berbicara kepada lautan, lalu ia memahami ucapan-Ku. Aku memerintahkannya, lalu ia melaksanakan perintah-Ku. Aku menetapkan atasnya batas-batas, maka ia tidak melampaui batas-Ku: ia datang dengan ombak seperti gunung-gunung, dan apabila mencapai batas-Ku, Aku pakaikan kepadanya kerendahan karena ketaatan kepada-Ku, takut, dan pengakuan akan perintah-Ku. Dan sungguh Aku bersamamu, dan tidak akan sampai kepadamu sesuatu pun bersama-Ku. Dan sungguh Aku mengutusmu kepada makhluk yang besar dari makhluk-Ku agar engkau menyampaikan kepada mereka risalah-risalah-Ku. Karena itu engkau berhak atas pahala orang yang mengikutimu, dan hal itu tidak mengurangi sedikit pun dari pahala mereka."'
+  quiz:
+  - block: 0
+    question:
+      ar: على أي شيء أمر أرميا أن يقوم؟
+      fr: Sur quoi Irmiyā reçut-il l'ordre de se tenir ?
+      en: On what was Irmiya commanded to stand?
+      id: Di atas apakah Irmiya diperintahkan berdiri?
+    options:
+      ar:
+      - على صخرة بيت المقدس
+      - على جبل الطور
+      - على سور بابل
+      - على سفينة
+      fr:
+      - Le rocher de Bayt al-Maqdis
+      - Le mont Ṭūr
+      - Le mur de Babel
+      - Un navire
+      en:
+      - The rock of Bayt al-Maqdis
+      - Mount Tur
+      - The wall of Babel
+      - A ship
+      id:
+      - Batu Baitul Maqdis
+      - Gunung Thur
+      - Tembok Babil
+      - Sebuah kapal
+  - block: 0
+    question:
+      ar: ماذا فعل أرميا لما سمع الوحي؟
+      fr: Que fit Irmiyā en entendant la révélation ?
+      en: What did Irmiya do when he heard the revelation?
+      id: Apakah yang dilakukan Irmiya ketika mendengar wahyu itu?
+    options:
+      ar:
+      - خر ساجدا
+      - ضحك
+      - نام
+      - هرب
+      fr:
+      - Il tomba prosterné
+      - Il rit
+      - Il dormit
+      - Il s'enfuit
+      en:
+      - He fell prostrate
+      - He laughed
+      - He slept
+      - He fled
+      id:
+      - Ia tersungkur bersujud
+      - Ia tertawa
+      - Ia tidur
+      - Ia lari
+  - block: 1
+    question:
+      ar: ماذا قال أرميا عن نفسه إن لم يقوه الله؟
+      fr: Que dit Irmiyā de lui-même, si Allah ne le fortifie pas ?
+      en: What did Irmiya say of himself, if Allah does not strengthen him?
+      id: Apakah yang dikatakan Irmiya tentang dirinya jika Allah tidak menguatkannya?
+    options:
+      ar:
+      - إنه ضعيف
+      - إنه غني
+      - إنه ملك
+      - إنه جائع
+      fr:
+      - Qu'il est faible
+      - Qu'il est riche
+      - Qu'il est roi
+      - Qu'il a faim
+      en:
+      - That he is weak
+      - That he is rich
+      - That he is a king
+      - That he is hungry
+      id:
+      - Bahwa ia lemah
+      - Bahwa ia kaya
+      - Bahwa ia raja
+      - Bahwa ia lapar
+- id: irmiya.04
+  title:
+    ar: رسالة أرميا
+    fr: Le message d'Irmiyā
+    en: The message of Irmiya
+    id: Risalah Irmiya
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 35
+    quran_refs: []
+    text_ar: انطلق الى قومك فقم فيهم وقل لهم ان الله قد ذكركم بصلاح آبائكم فلذلك استبقاكم يا معشر أبناء الأنبياء وكيف وجد آباؤكم مغبة طاعتي وكيف وجدتم مغبة معصيتي وهل وجدوا أحدا عصاني فبعد بمعصيتي وهل علموا أحدا أطاعنى فشقي بطاعتي ان الدواب إذا ذكرت أوطانها الصالحة نزعت اليها وان هؤلاء القوم رتعوا في مروج الهلكة وتركوا الأمر الّذي به أكرمت آباءهم وابتغوا الكرامة من غير وجهها *
+    text:
+      fr: 'Va vers ton peuple, lève-toi parmi eux et dis-leur : Allah s''est souvenu de vous pour la vertu de vos pères, et c''est pour cela qu''Il vous a laissés subsister, ô assemblée des fils des prophètes. Comment vos pères ont-ils trouvé la suite de Mon obéissance, et comment avez-vous trouvé la suite de Ma désobéissance ? Ont-ils trouvé quelqu''un qui M''ait désobéi et qui se soit éloigné [lire : fa-saʿida, « et qui ait été heureux »] par Ma désobéissance ? Ont-ils connu quelqu''un qui M''ait obéi et qui ait été malheureux par Mon obéissance ? Les bêtes, quand elles se souviennent de leurs bonnes patries, y aspirent. Mais ces gens-là ont pâturé dans les prairies de la perdition, laissé l''ordre par lequel J''avais honoré leurs pères et cherché l''honneur ailleurs que par sa voie.'
+      en: 'Go to your people, stand up among them and say to them: Allah has remembered you for the righteousness of your fathers, and it is for that that He has let you remain, O company of the sons of the prophets. How did your fathers find the outcome of obeying Me, and how have you found the outcome of disobeying Me? Did they find anyone who disobeyed Me and was far off [read: fa-sa''ida, "and was happy"] by disobeying Me? Did they know anyone who obeyed Me and was wretched by obeying Me? The beasts, when they remember their good homelands, long for them. But these people have pastured in the meadows of perdition, left the command by which I honoured their fathers, and sought honour other than by its way.'
+      id: 'Pergilah kepada kaummu, berdirilah di tengah mereka, dan katakanlah kepada mereka: sesungguhnya Allah telah mengingat kalian karena kesalehan bapak-bapak kalian, dan karena itulah Dia membiarkan kalian tetap ada, wahai golongan anak-anak para nabi. Bagaimana bapak-bapak kalian mendapati akibat ketaatan kepada-Ku, dan bagaimana kalian mendapati akibat kedurhakaan kepada-Ku? Apakah mereka mendapati seseorang yang mendurhakai-Ku lalu jauh [baca: fa-sa''ida, "lalu bahagia"] karena kedurhakaan kepada-Ku? Apakah mereka mengetahui seseorang yang menaati-Ku lalu sengsara karena ketaatan kepada-Ku? Sungguh binatang-binatang, apabila mengingat tanah airnya yang baik, merindukannya. Tetapi kaum ini merumput di padang-padang kebinasaan, meninggalkan perkara yang dengannya Aku memuliakan bapak-bapak mereka, dan mencari kemuliaan bukan dari jalannya.'
+  - kind: text
+    folded: false
+    page: 35
+    quran_refs: []
+    text_ar: أما أحبارهم ورهبانهم فاتخذوا عبادي خولا يتعبدونهم ويعملون فيهم بغير كتابي حتى أجهلوهم أمري وأنسوهم ذكرى وسنتي وعزوهم عنى فدان لهم عبادي بالطاعة التي لا تنبغي الألى فهم يطيعونهم في معصيتي * وأما ملوكهم وأمراؤهم فبطروا نعمتي وآمنوا مكري وغرتهم الدنيا حتى نبذوا كتابي ونسوا عهدي فهم يحرفون كتابي ويفترون على رسلي جرأة منهم على وغرة بى فسبحان جلالي وعلو مكاني وعظمة شأنى هل ينبغي أن يكون لي شريك في ملكي وهل ينبغي لبشر أن يطاع في معصيتي وهل ينبغي لي أن أخلق عبادا أجعلهم أربابا من دوني أو آذن لأحد بالطاعة لأحد وهي لا تنبغي إلا لي *
+    text:
+      fr: 'Leurs docteurs et leurs moines ont pris Mes serviteurs pour valets : ils les asservissent et agissent parmi eux par autre chose que Mon Livre, au point de leur faire ignorer Mon ordre, oublier Mon rappel et Ma voie, et de les ʿazzaw de Moi [lire : gharrūhum, « tromper sur Moi »]. Mes serviteurs leur ont donc été soumis, d''une obéissance qui ne convient qu''à Moi : ils leur obéissent dans Ma désobéissance. Leurs rois et leurs émirs ont été insolents devant Mon bienfait et se sont crus à l''abri de Ma ruse. Ce bas monde les a trompés, au point qu''ils ont rejeté Mon Livre et oublié Mon pacte. Ils altèrent Mon Livre et inventent contre Mes messagers, par audace envers Moi et illusion à Mon sujet. Gloire à Ma majesté, à la hauteur de Mon rang et à l''immensité de Mon affaire ! Convient-il que J''aie un associé dans Mon royaume ? Convient-il qu''un être humain soit obéi dans Ma désobéissance ? Me convient-il de créer des serviteurs dont Je ferais des seigneurs en dehors de Moi, ou de permettre à quelqu''un une obéissance à quelqu''un, alors qu''elle ne convient qu''à Moi ?'
+      en: 'Their rabbis and their monks have taken My servants as menials: they enslave them and deal among them by other than My Book, until they made them ignorant of My command, made them forget My remembrance and My way, and ''azzaw them from Me [read: gharruhum, "deluded them about Me"]. So My servants submitted to them, with an obedience that is due to none but Me: they obey them in disobeying Me. Their kings and their commanders have been insolent before My blessing and thought themselves safe from My plan. This world deluded them, until they cast away My Book and forgot My covenant. They distort My Book and forge against My messengers, in boldness towards Me and delusion about Me. Glory be to My majesty, the height of My rank and the immensity of My affair! Is it fitting that I should have a partner in My kingdom? Is it fitting that a human being should be obeyed in disobeying Me? Is it fitting for Me to create servants whom I make lords besides Me, or to permit anyone an obedience to anyone, when it is due to none but Me?'
+      id: 'Adapun para pendeta dan rahib mereka menjadikan hamba-hamba-Ku pelayan: mereka memperbudak mereka dan berbuat di tengah mereka dengan selain Kitab-Ku, hingga mereka membuat mereka tidak mengetahui perintah-Ku, membuat mereka lupa mengingat-Ku dan jalan-Ku, dan ''azzauhum dari-Ku [baca: gharruhum, "memperdaya mereka tentang-Ku"]. Maka hamba-hamba-Ku tunduk kepada mereka dengan ketaatan yang tidak patut kecuali bagi-Ku: mereka menaati mereka dalam mendurhakai-Ku. Adapun raja-raja dan para pemimpin mereka bersikap angkuh terhadap nikmat-Ku dan merasa aman dari makar-Ku. Dunia memperdaya mereka hingga mereka membuang Kitab-Ku dan melupakan perjanjian-Ku. Mereka mengubah Kitab-Ku dan mengada-ada atas rasul-rasul-Ku, karena lancang terhadap-Ku dan terperdaya tentang-Ku. Mahasuci keagungan-Ku, ketinggian kedudukan-Ku, dan kebesaran urusan-Ku! Patutkah Aku mempunyai sekutu dalam kerajaan-Ku? Patutkah seorang manusia ditaati dalam mendurhakai-Ku? Patutkah bagi-Ku menciptakan hamba-hamba yang Aku jadikan tuhan-tuhan selain Aku, atau mengizinkan bagi seseorang ketaatan kepada seseorang, padahal ia tidak patut kecuali bagi-Ku?'
+  - kind: text
+    folded: false
+    page: 36
+    quran_refs: []
+    text_ar: وأما قراؤهم وفقهاؤهم فيدرسون ما يتخيرون فينقادون للملوك فيتابعونهم على البدع التي يبتدعون في ديني ويطيعونهم في معصيتي ويوفون لهم بالعهود الناقضة لعهدي فهم جهلة بما يعلمون لا ينتفعون بشيء مما علموا من كتابي * وأما أولاد النبيين فمقهورون ومفتونون يخوضون مع الخائضين يتمنون مثل نصرى آباءهم والكرامة التي أكرمتهم بها ويزعمون أنه لا أحد أولى بذلك منهم بغير صدق منهم ولا تفكر ولا يذكرون كيف كان صبر آبائهم وكيف كان جهدهم في أمرى حين اغتر المغترون وكيف بذلوا أنفسهم ودماءهم فصبروا وصدقوا حتى عز أمرى وظهر ديني فتأنيت هؤلاء القوم لعلهم يستحيون منى ويرجعون فتطولت عليهم وصفحت عنهم فأكثرت ومددت لهم في العمر وأعذرت لهم لعلهم يتذكرون * وكل ذلك أمطر عليهم السماء وأنبت لهم الأرض وألبسهم العافية وأظهرهم على العدو ولا يزدادون الا طغيانا وبعدا منى فحتى متى هذا.
+    text:
+      fr: 'Leurs lecteurs et leurs juristes étudient ce qu''ils choisissent. Ils se laissent mener par les rois et les suivent dans les innovations qu''ils introduisent dans Ma religion. Ils leur obéissent dans Ma désobéissance et tiennent envers eux les engagements qui rompent Mon pacte. Ils sont donc ignorants de ce qu''ils savent et ne tirent profit de rien de ce qu''ils ont appris de Mon Livre. Quant aux enfants des prophètes, ils sont dominés et éprouvés, ils s''engagent avec ceux qui s''engagent dans les vains propos. Ils souhaitent un secours pareil à celui que J''ai donné à leurs pères et l''honneur dont Je les ai honorés, et ils prétendent que nul n''en est plus digne qu''eux, sans sincérité de leur part ni réflexion. Ils ne se rappellent pas quelle fut la patience de leurs pères, ni quel fut leur effort dans Mon ordre, quand furent trompés ceux qui se laissèrent tromper, ni comment ils donnèrent leurs personnes et leur sang : ils furent patients et véridiques, jusqu''à ce que Mon ordre fût fort et que Ma religion parût. J''ai donc patienté avec ces gens-là, peut-être auraient-ils honte devant Moi et reviendraient-ils. J''ai été large envers eux et leur ai pardonné, J''ai multiplié, J''ai prolongé leur vie et leur ai laissé toute excuse, peut-être se souviendraient-ils. Pendant tout cela, Je fais pleuvoir sur eux le ciel, Je fais pousser pour eux la terre, Je les revêts de santé et leur donne le dessus sur l''ennemi, et ils ne font que croître en rébellion et en éloignement de Moi. Jusqu''à quand cela ?'
+      en: 'Their readers and their jurists study what they choose. They let themselves be led by the kings and follow them in the innovations that they bring into My religion. They obey them in disobeying Me and keep towards them the pledges that break My covenant. So they are ignorant of what they know and profit by nothing of what they have learned of My Book. As for the children of the prophets, they are overcome and tried, they wade in with those who wade in. They wish for help like that which I gave their fathers and the honour with which I honoured them, and they claim that no one is more worthy of that than they, without truthfulness on their part nor reflection. They do not remember how the patience of their fathers was, nor how their striving was in My command when the deluded were deluded, nor how they gave their selves and their blood: they were patient and truthful until My command was mighty and My religion appeared. So I bore with these people, perhaps they would be ashamed before Me and return. I was bountiful to them and pardoned them, I gave much, I lengthened their lives and left them no excuse, perhaps they would remember. In all that, I make the sky rain on them and the earth grow for them, I clothe them in well-being and make them prevail over the enemy, and they increase only in rebellion and distance from Me. Until when will this be?'
+      id: 'Adapun para pembaca dan ahli fikih mereka mempelajari apa yang mereka pilih. Mereka tunduk kepada raja-raja dan mengikuti mereka dalam bid''ah-bid''ah yang mereka adakan dalam agama-Ku. Mereka menaati mereka dalam mendurhakai-Ku dan menepati bagi mereka janji-janji yang membatalkan perjanjian-Ku. Maka mereka bodoh terhadap apa yang mereka ketahui, tidak mengambil manfaat sedikit pun dari apa yang mereka ketahui dari Kitab-Ku. Adapun anak-anak para nabi, mereka dikuasai dan teruji, mereka tenggelam bersama orang-orang yang tenggelam dalam pembicaraan batil. Mereka menginginkan pertolongan seperti pertolongan-Ku kepada bapak-bapak mereka dan kemuliaan yang dengannya Aku memuliakan mereka, dan mereka menyatakan bahwa tidak ada seorang pun yang lebih berhak atas itu daripada mereka, tanpa kejujuran dari mereka dan tanpa berpikir. Mereka tidak mengingat bagaimana kesabaran bapak-bapak mereka, bagaimana kesungguhan mereka dalam perintah-Ku ketika terperdaya orang-orang yang terperdaya, dan bagaimana mereka mengorbankan jiwa dan darah mereka: mereka bersabar dan benar hingga kuatlah perintah-Ku dan tampaklah agama-Ku. Maka Aku bersabar terhadap kaum ini, mudah-mudahan mereka malu kepada-Ku dan kembali. Aku bermurah hati kepada mereka dan memaafkan mereka, Aku memperbanyak dan memanjangkan bagi mereka umur, dan Aku memberi mereka kesempatan, mudah-mudahan mereka ingat. Dalam semua itu Aku menurunkan hujan dari langit atas mereka, menumbuhkan bumi bagi mereka, memakaikan kepada mereka kesehatan, dan memenangkan mereka atas musuh, tetapi mereka tidak bertambah kecuali durhaka dan jauh dari-Ku. Maka sampai kapan ini?'
+  - kind: israiliyyat
+    folded: true
+    page: 36
+    quran_refs: []
+    text_ar: أبى يسخرون أم بى يتحرشون أم إياي يخادعون أم على يجترئون فانى أقسم بعزتي لأتيحن عليهم فتنة يتحير فيها الحكيم ويضل فيها رأى ذوى الرأى وحكمة الحكيم ثم لأسلطن عليهم جبارا قاسيا عاتبا ألبسه الهيبة وأنزع من قلبه الرأفة والرحمة وآليت أن يتبعه عدد وسواد مثل الليل المظلم. له فيه عساكر مثل قطع السحاب ومواكب مثل العجاج وكأن حفيف راياته طيران النسور وحمل فرسانه كسرب العقبان يعيدون العمران خرابا والقرى وحشا ويعثون في الأرض فسادا ويتبرون ما علوا تتبيرا قاسية قلوبهم لا يكترثون ولا يرقبون ولا يرحمون ولا يبصرون ولا يسمعون يجولون في الأسواق بأصوات مرتفعة مثل زئير الأسد تقشعر من هيبتها الجلود وتطيش من سمعها الأحلام بالسنة لا يفقهونها ووجوه ظاهر عليها المنكر لا يعرفونها. فو عزّتي لاعطلن بيوتهم من كتبي وقدسي ولاخلين مجالسهم من حديثها ودروسها ولأوحشن مساجدهم من عمارها وزوارها الذين كانوا يتزينون بعمارتها لغيري ويتهجدون فيها ويتعبدون لكسب الدنيا بالدين ويتفقهون فيها لغير الدين ويتعلمون فيها لغير العمل لأبدلن ملوكها بالعز الذل وبالأمن الخوف وبالغنى الفقر وبالنعمة الجوع وبطول العافية والرخاء أنواع البلاء وبلباس الديباج والحرير مدارع الوبر والعباء وبالأرواح الطيبة والادهان جيف القتل وبلباس التيجان أطواق الحديد والسلاسل والأغلال. ثم لأعيدن فيهم بعد القصور الواسعة والحصون الحصينة الخراب وبعد البروج المشيدة مساكن السباع وبعد صهيل الخيل عواء الذئاب وبعد ضوء السراج دخان الحريق وبعد الانس الوحشة والقفار * ثم لأبدلن نساءها بالاسورة الأغلال وبقلائد الدر والياقوت سلاسل الحديد وبألوان الطيب والادهان النقع والغبار وبالمشي على الزرابي عبور الأسواق والأنهار والخبب الى الليل في بطون الأسواق وبالخدور والستور الحسور عن الوجوه والسوق والاسفار والأرواح السموم. ثم لادوسنهم بأنواع العذاب حتى لو كان الكائن منهم في حالق لوصل ذلك اليه انى إنما أكرم من أكرمنى وانما أهين من هان عليه أمرى. ثم لآمرن السماء خلال ذلك فلتكونن عليهم طبقا من حديد ولآمرن الأرض فلتكونن سبيكة من نحاس فلا سماء تمطر ولا أرض تنبت. فان أمطرت خلال ذلك شيئا سلطت عليهم الآفة فان خلص منه شيء نزعت منه البركة وان دعوني لم أجبهم وان سألوني لم أعطهم وان بكوا لم أرحمهم وان تضرعوا الى صرفت وجهي عنهم.
+    text:
+      fr: 'Est-ce de Moi qu''ils se moquent, est-ce à Moi qu''ils s''attaquent, est-ce Moi qu''ils cherchent à tromper, est-ce contre Moi qu''ils sont audacieux ? Je jure par Ma puissance : Je leur destinerai une épreuve où l''homme sage sera perplexe, où s''égareront l''avis de ceux qui ont un avis et la sagesse du sage. Puis Je donnerai pouvoir sur eux à un tyran dur et ʿātib [lire : ʿātin, « arrogant »], que Je revêtirai de terreur et du cœur duquel J''arracherai la compassion et la miséricorde. J''ai juré que le suivraient un nombre et une masse pareils à la nuit obscure. Il y aura des armées comme des morceaux de nuages et des cortèges comme la poussière. Le froissement de ses étendards sera comme le vol des vautours, et la charge de ses cavaliers comme une troupe d''aigles. Ils ramèneront la construction à la ruine et les cités au désert, sèmeront la corruption sur la terre et détruiront entièrement ce dont ils s''empareront. Leurs cœurs seront durs : ils n''auront ni souci, ni égard, ni pitié, ne verront pas et n''entendront pas. Ils parcourront les marchés avec des voix hautes comme le rugissement des lions, dont la terreur fera frissonner les peaux et dont l''écoute fera perdre la raison, avec des langues qu''ils ne comprendront pas et des visages où paraîtra le blâmable et qu''ils ne connaîtront pas. Par Ma puissance ! Je viderai leurs maisons de Mes livres et de Ma sainteté, Je priverai leurs assemblées de leurs entretiens et de leurs leçons, et Je rendrai désertes leurs mosquées de ceux qui les peuplaient et les visitaient, qui se paraient de les peupler pour un autre que Moi, y veillaient et y adoraient pour gagner ce bas monde par la religion, y étudiaient pour autre chose que la religion et y apprenaient pour autre chose que l''œuvre. Je changerai pour leurs rois la puissance en humiliation, la sécurité en peur, la richesse en pauvreté, le bienfait en faim, la longue santé et l''aisance en toutes sortes de malheurs, l''habit de brocart et de soie en tuniques de poil et manteaux grossiers, les bonnes odeurs et les onguents en cadavres de tués, et la parure des couronnes en colliers de fer, chaînes et carcans. Puis Je leur rendrai, après les vastes palais et les forteresses bien gardées, la ruine, après les tours élevées, les demeures des bêtes féroces, après le hennissement des chevaux, les hurlements des loups, après la lumière de la lampe, la fumée de l''incendie, et, après la compagnie, la solitude et les déserts. Puis Je changerai pour leurs femmes les bracelets en carcans, les colliers de perles et de rubis en chaînes de fer, les sortes de parfums et d''onguents en poussière, la marche sur les tapis en traversée des marchés et des rivières et en trot jusqu''à la nuit au fond des marchés, les alcôves et les voiles en visages et jambes découverts, en voyages et en vents brûlants. Puis Je les foulerai par toutes sortes de châtiments : si l''un d''eux était sur une cime, cela l''atteindrait. Je n''honore que qui M''honore et n''humilie que celui pour qui Mon ordre est peu de chose. Puis J''ordonnerai au ciel, pendant ce temps, d''être sur eux une plaque de fer, et J''ordonnerai à la terre d''être un lingot de cuivre : pas de ciel qui pleuve, pas de terre qui fasse pousser. S''il pleut entre-temps quelque chose, J''enverrai contre eux le fléau, et si quelque chose y échappe, J''en ôterai la bénédiction. S''ils M''invoquent, Je ne leur répondrai pas ; s''ils Me demandent, Je ne leur donnerai pas ; s''ils pleurent, Je ne leur ferai pas miséricorde ; et s''ils M''implorent, Je détournerai Mon visage d''eux.'
+      en: 'Is it Me they mock, is it Me they provoke, is it Me they seek to deceive, or is it against Me they are bold? I swear by My might: I shall destine for them a trial in which the wise man will be bewildered, and in which the opinion of those with opinion and the wisdom of the wise will go astray. Then I shall set over them a tyrant, harsh and ''atib [read: ''atin, "arrogant"], whom I shall clothe in dread and from whose heart I shall take pity and mercy. I have sworn that a number and a mass like the dark night will follow him. He will have in it armies like pieces of cloud and processions like dust. The rustle of his banners will be as the flight of vultures, and the charge of his horsemen as a flock of eagles. They will turn what is built back to ruin and the towns to wilderness, work corruption in the land and utterly destroy all they overcome. Their hearts are hard: they do not care, nor heed, nor pity, nor see, nor hear. They will range through the markets with voices raised like the roaring of lions, at whose dread skins shiver and at whose sound minds are scattered, with tongues that they do not understand and faces on which the objectionable is plain and which they do not know. By My might! I shall strip their houses of My books and My holiness, empty their assemblies of their talk and their lessons, and make their mosques desolate of those who peopled and visited them, who used to adorn themselves with peopling them for other than Me, kept vigil in them and worshipped to earn this world by religion, studied in them for other than religion and learned in them for other than deeds. I shall change for their kings might into abasement, safety into fear, wealth into poverty, blessing into hunger, long well-being and ease into all kinds of affliction, the clothing of brocade and silk into tunics of hair and coarse cloaks, sweet scents and ointments into the corpses of the slain, and the wearing of crowns into collars of iron, chains and shackles. Then I shall bring back among them, after the wide palaces and the strong fortresses, ruin, after the lofty towers the dwellings of beasts of prey, after the neighing of horses the howling of wolves, after the light of the lamp the smoke of burning, and after company loneliness and wastes. Then I shall change for their women bracelets into shackles, necklaces of pearl and ruby into chains of iron, the kinds of perfume and ointment into dust, walking on carpets into crossing the markets and rivers and trotting until night in the depths of the markets, and alcoves and veils into the baring of faces and legs, journeys and burning winds. Then I shall tread them down with all kinds of punishment, so that if one of them were on a peak, it would reach him. I honour only whoever honours Me, and I humiliate only the one to whom My command is a slight thing. Then I shall command the sky in the midst of that, and it will be over them a plate of iron, and I shall command the earth, and it will be an ingot of copper: no sky raining, no earth growing. If it rains something in the midst of that, I shall set the blight on them, and if something of it escapes, I shall take the blessing from it. If they call on Me, I shall not answer them; if they ask Me, I shall not give to them; if they weep, I shall not have mercy on them; and if they implore Me, I shall turn My face from them.'
+      id: 'Apakah Aku yang mereka perolokkan, ataukah Aku yang mereka tantang, ataukah Aku yang mereka tipu, ataukah terhadap-Ku mereka lancang? Sungguh Aku bersumpah demi keperkasaan-Ku: sungguh akan Aku takdirkan atas mereka fitnah yang di dalamnya orang bijak bingung, dan tersesat pendapat orang-orang yang mempunyai pendapat dan hikmah orang bijak. Kemudian sungguh akan Aku kuasakan atas mereka seorang yang sewenang-wenang, keras, lagi ''atib [baca: ''atin, "angkuh"], yang Aku pakaikan kepadanya kewibawaan yang menakutkan dan Aku cabut dari hatinya belas kasihan dan rahmat. Aku telah bersumpah bahwa ia akan diikuti jumlah dan kerumunan seperti malam yang gelap. Di dalamnya ia mempunyai pasukan seperti potongan-potongan awan dan iring-iringan seperti debu. Desir panji-panjinya seperti terbangnya burung nasar, dan serangan para penunggang kudanya seperti kawanan elang. Mereka mengembalikan bangunan menjadi reruntuhan dan negeri-negeri menjadi sunyi, berbuat kerusakan di bumi, dan membinasakan sehabis-habisnya apa yang mereka kuasai. Hati mereka keras: mereka tidak peduli, tidak menghiraukan, tidak mengasihani, tidak melihat, dan tidak mendengar. Mereka berkeliling di pasar-pasar dengan suara yang tinggi seperti auman singa, yang karena kengeriannya kulit merinding dan karena mendengarnya akal menjadi kacau, dengan bahasa yang tidak mereka pahami dan wajah-wajah yang tampak padanya kemungkaran yang tidak mereka kenal. Demi keperkasaan-Ku! Sungguh akan Aku kosongkan rumah-rumah mereka dari kitab-kitab-Ku dan kesucian-Ku, Aku hampakan majelis-majelis mereka dari pembicaraan dan pelajarannya, dan Aku sunyikan masjid-masjid mereka dari orang-orang yang memakmurkan dan mengunjunginya, yang dahulu berhias dengan memakmurkannya untuk selain-Ku, salat malam dan beribadah di dalamnya untuk memperoleh dunia dengan agama, mendalami ilmu di dalamnya untuk selain agama, dan belajar di dalamnya untuk selain amal. Sungguh akan Aku ganti bagi raja-raja mereka kemuliaan dengan kehinaan, keamanan dengan ketakutan, kekayaan dengan kemiskinan, nikmat dengan kelaparan, kesehatan dan kemakmuran yang panjang dengan berbagai macam bala, pakaian brokat dan sutra dengan baju dari bulu dan jubah kasar, bau yang harum dan minyak-minyak dengan bangkai orang-orang yang terbunuh, dan pakaian mahkota dengan kalung-kalung besi, rantai, dan belenggu. Kemudian sungguh akan Aku kembalikan di tengah mereka, sesudah istana-istana yang luas dan benteng-benteng yang kokoh, kehancuran, sesudah menara-menara yang tinggi tempat tinggal binatang buas, sesudah ringkikan kuda lolongan serigala, sesudah cahaya pelita asap kebakaran, dan sesudah keramaian kesepian dan padang tandus. Kemudian sungguh akan Aku ganti bagi perempuan-perempuan mereka gelang-gelang dengan belenggu, kalung-kalung mutiara dan yakut dengan rantai besi, berbagai macam wewangian dan minyak dengan debu, berjalan di atas permadani dengan menyeberangi pasar-pasar dan sungai-sungai dan berlari-lari kecil hingga malam di tengah pasar, dan bilik-bilik serta tirai-tirai dengan terbukanya wajah dan betis, perjalanan, dan angin yang membakar. Kemudian sungguh akan Aku injak mereka dengan berbagai macam azab, hingga seandainya salah seorang dari mereka berada di puncak yang tinggi, niscaya itu sampai kepadanya. Sungguh Aku hanya memuliakan siapa yang memuliakan-Ku dan hanya menghinakan siapa yang menganggap ringan perintah-Ku. Kemudian sungguh akan Aku perintahkan langit di sela-sela itu, maka ia menjadi atas mereka lempengan besi, dan sungguh akan Aku perintahkan bumi, maka ia menjadi batangan tembaga: tidak ada langit yang menurunkan hujan dan tidak ada bumi yang menumbuhkan. Jika turun hujan sesuatu di sela-sela itu, Aku kuasakan hama atas mereka, dan jika ada yang selamat darinya, Aku cabut darinya keberkahan. Jika mereka berdoa kepada-Ku, Aku tidak mengabulkan mereka; jika mereka meminta kepada-Ku, Aku tidak memberi mereka; jika mereka menangis, Aku tidak merahmati mereka; dan jika mereka merendahkan diri kepada-Ku, Aku palingkan wajah-Ku dari mereka.'
+  - kind: text
+    folded: false
+    page: 37
+    quran_refs: []
+    text_ar: وان قالوا اللهم أنت الّذي ابتدأتنا وآباءنا من قبلنا برحمتك وكرامتك وذلك بأنك اخترتنا لنفسك وجعلت فينا نبوتك وكتابك ومساجدك ثم مكنت لنا في البلاد واستخلفتنا فيها وربيتنا وآباءنا من قبلنا بنعمتك صغارا وحفظتنا وإياهم برحمتك كبارا فأنت أو في المنعمين وان غيرنا. ولا تبدل. وان بدلنا وان تتم فضلك ومنك وطولك وإحسانك فان قالوا ذلك قلت لهم إني ابتدئ عبادي برحمتي ونعمتي * فان قبلوا أتممت وان استزادوا زدت وان شكروا ضاعفت وان غيروا غيرت وإذا غيروا غضبت * وإذا غضبت عذبت وليس يقوم شيء بغضبي.
+    text:
+      fr: 'Et s''ils disent : ô Allah, c''est Toi qui as commencé avec nous, et avec nos pères avant nous, par Ta miséricorde et Ton honneur, en nous choisissant pour Toi-même, en mettant parmi nous Ta prophétie, Ton Livre et Tes mosquées ; puis Tu nous as établis dans le pays et Tu nous y as faits successeurs, Tu nous as élevés, nous et nos pères avant nous, par Ton bienfait, quand nous étions petits, et Tu nous as gardés, eux et nous, par Ta miséricorde, quand nous fûmes grands. Tu es le plus fidèle des bienfaiteurs, même si nous avons changé ; ne change donc pas, même si nous avons changé ; et achève Ta grâce, Ta faveur, Ta largesse et Ta bonté. S''ils disent cela, Je leur dirai : Je commence avec Mes serviteurs par Ma miséricorde et Mon bienfait. S''ils acceptent, J''achève ; s''ils demandent davantage, J''augmente ; s''ils sont reconnaissants, Je multiplie ; et s''ils changent, Je change. Quand ils changent, Je suis en colère, et quand Je suis en colère, Je châtie, et rien ne tient devant Ma colère.'
+      en: 'And if they say: O Allah, it is You who began with us, and with our fathers before us, by Your mercy and Your honour, in that You chose us for Yourself and placed among us Your prophethood, Your Book and Your mosques; then You established us in the land and made us successors in it, You reared us and our fathers before us by Your blessing when small, and kept us and them by Your mercy when grown. You are the most faithful of those who bless, even if we have changed; so do not change, even if we have altered; and complete Your favour, Your grace, Your bounty and Your kindness. If they say that, I shall say to them: I begin with My servants by My mercy and My blessing. If they accept, I complete; if they ask for more, I increase; if they are thankful, I multiply; and if they change, I change. When they change, I am angry, and when I am angry, I punish, and nothing stands before My anger.'
+      id: 'Dan jika mereka berkata: ya Allah, Engkaulah yang memulai kepada kami dan bapak-bapak kami sebelum kami dengan rahmat-Mu dan kemuliaan-Mu, yaitu bahwa Engkau memilih kami bagi diri-Mu dan menjadikan pada kami kenabian-Mu, Kitab-Mu, dan masjid-masjid-Mu; kemudian Engkau meneguhkan kami di negeri-negeri dan menjadikan kami penguasa di dalamnya, Engkau memelihara kami dan bapak-bapak kami sebelum kami dengan nikmat-Mu ketika kecil, dan Engkau menjaga kami dan mereka dengan rahmat-Mu ketika besar. Maka Engkaulah yang paling menepati di antara para pemberi nikmat, meskipun kami telah berubah; maka janganlah Engkau berubah, meskipun kami telah mengganti; dan sempurnakanlah karunia-Mu, anugerah-Mu, kemurahan-Mu, dan kebaikan-Mu. Jika mereka mengatakan itu, Aku berfirman kepada mereka: sesungguhnya Aku memulai kepada hamba-hamba-Ku dengan rahmat-Ku dan nikmat-Ku. Jika mereka menerima, Aku sempurnakan; jika mereka meminta tambahan, Aku tambah; jika mereka bersyukur, Aku lipat gandakan; dan jika mereka berubah, Aku berubah. Apabila mereka berubah, Aku murka, dan apabila Aku murka, Aku mengazab, dan tidak ada sesuatu pun yang bertahan terhadap murka-Ku.'
+  quiz:
+  - block: 0
+    question:
+      ar: بم ذكر الله هؤلاء القوم؟
+      fr: Pour quoi Allah s'est-Il souvenu de ces gens ?
+      en: For what did Allah remember these people?
+      id: Karena apakah Allah mengingat kaum ini?
+    options:
+      ar:
+      - بصلاح آبائهم
+      - بكثرة أموالهم
+      - بجمال مدينتهم
+      - بقوة جيشهم
+      fr:
+      - Pour la vertu de leurs pères
+      - Pour leurs grandes richesses
+      - Pour la beauté de leur ville
+      - Pour la force de leur armée
+      en:
+      - For the righteousness of their fathers
+      - For their great wealth
+      - For the beauty of their city
+      - For the strength of their army
+      id:
+      - Karena kesalehan bapak-bapak mereka
+      - Karena banyaknya harta mereka
+      - Karena indahnya kota mereka
+      - Karena kuatnya pasukan mereka
+  - block: 2
+    question:
+      ar: لماذا تأنى الله بهم؟
+      fr: Pourquoi Allah a-t-Il patienté avec eux ?
+      en: Why did Allah bear with them?
+      id: Mengapa Allah bersabar terhadap mereka?
+    options:
+      ar:
+      - لعلهم يرجعون
+      - ليجمعوا المال
+      - ليبنوا القصور
+      - ليسافروا
+      fr:
+      - Peut-être reviendraient-ils
+      - Pour qu'ils amassent des biens
+      - Pour qu'ils bâtissent des palais
+      - Pour qu'ils voyagent
+      en:
+      - Perhaps they would return
+      - So that they gather wealth
+      - So that they build palaces
+      - So that they travel
+      id:
+      - Mudah-mudahan mereka kembali
+      - Agar mereka mengumpulkan harta
+      - Agar mereka membangun istana
+      - Agar mereka bepergian
+  - block: 4
+    question:
+      ar: ماذا يفعل الله بهم إن شكروا في هذا الخبر؟
+      fr: Que fait Allah, dans ce récit, s'ils sont reconnaissants ?
+      en: What does Allah do, in this report, if they are thankful?
+      id: Apakah yang Allah lakukan dalam kabar ini jika mereka bersyukur?
+    options:
+      ar:
+      - يضاعف لهم
+      - ينقصهم
+      - ينساهم
+      - يخرجهم من أرضهم
+      fr:
+      - Il multiplie pour eux
+      - Il leur diminue
+      - Il les laisse sans rien
+      - Il les chasse de leur terre
+      en:
+      - He multiplies for them
+      - He lessens for them
+      - He leaves them with nothing
+      - He drives them from their land
+      id:
+      - Dia melipatgandakan bagi mereka
+      - Dia mengurangi bagi mereka
+      - Dia membiarkan mereka tanpa apa pun
+      - Dia mengusir mereka dari negeri mereka
+- id: irmiya.05
+  title:
+    ar: دعاء أرميا لقومه
+    fr: Irmiyā prie pour son peuple
+    en: Irmiya prays for his people
+    id: Irmiya berdoa untuk kaumnya
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 37
+    quran_refs: []
+    text_ar: قال كعب فقال أرميا برحمتك أصبحت أتعلم بين يديك وهل ينبغي ذلك لي وأنا أذل وأضعف من أن ينبغي لي أن أتكلم بين يديك ولكن برحمتك أبقيتنى لهذا اليوم وليس أحد أحق أن يخاف هذا العذاب وهذا الوعيد منى بما رضيت به منى طولا والاقامة في دار الخاطئين وهم يعصونك حولي بغير نكر ولا تغيير منى فان تعذبني فبذنبي وان ترحمني فذلك ظني بك * ثم قال يا رب سبحانك وبحمدك وتباركت ربنا وتعاليت أتهلك هذه القرية وما حولها وهي مساكن أنبيائك ومنزل وحيك يا رب سبحانك وبحمدك وتباركت ربنا وتعاليت لمخرب هذا المسجد وما حوله من المساجد ومن البيوت التي رفعت لذكرك يا رب سبحانك وبحمدك وتباركت وتعاليت لمقتل هذه الأمة وعذابك إياهم وهم من ولد إبراهيم خليلك وأمة موسى نجيك وقوم داود صفيك يا رب أي القرى تأمن عقوبتك بعد وأي العباد يأمنون سطوتك بعد ولد خليلك إبراهيم وأمة نجيك موسى وقوم خليفتك داود تسلط عليهم عبدة النيران قال الله تعالى يا أرميا من عصاني فلا يستنكر نقمتي فانى انما أكرمت هؤلاء القوم على طاعتي ولو أنهم عصوني لأنزلنهم دار العاصين الا أن أتداركهم برحمتي.
+    text:
+      fr: 'Kaʿb a dit : Irmiyā dit : par Ta miséricorde, me voici au matin à ataʿallam [lire : atakallam, « parler »] devant Toi. Et cela me convient-il, à moi qui suis trop bas et trop faible pour qu''il me convienne de parler devant Toi ? Mais, par Ta miséricorde, Tu m''as laissé vivre jusqu''à ce jour. Nul n''a plus que moi lieu de craindre ce châtiment et cette menace, parce que Tu m''as si longtemps supporté, alors que je demeurais dans la maison des pécheurs et qu''ils Te désobéissaient autour de moi, sans que je désapprouve ni ne change rien. Si Tu me châties, c''est pour mon péché, et si Tu me fais miséricorde, c''est ce que je pense de Toi. Puis il dit : ô Seigneur, gloire à Toi et par Ta louange, béni sois-Tu, notre Seigneur, et exalté ! Feras-Tu périr cette cité et ce qui l''entoure, alors qu''elles sont les demeures de Tes prophètes et le lieu où descend Ta révélation ? Ô Seigneur, gloire à Toi et par Ta louange, béni sois-Tu, notre Seigneur, et exalté ! Est-ce la ruine de cette mosquée, des mosquées qui l''entourent et des maisons élevées pour Ton rappel ? Ô Seigneur, gloire à Toi et par Ta louange, béni sois-Tu et exalté ! Est-ce le meurtre de cette communauté et Ton châtiment contre eux, alors qu''ils sont les enfants d''Ibrāhīm, Ton ami intime, la communauté de Mūsā, Ton confident, et le peuple de Dāwūd, Ton élu ? Ô Seigneur, quelles cités seront à l''abri de Ta punition après cela, et quels serviteurs seront à l''abri de Ton assaut, après les enfants de Ton ami intime Ibrāhīm, la communauté de Ton confident Mūsā et le peuple de Ton calife Dāwūd, si Tu donnes pouvoir sur eux aux adorateurs du feu ? Allah le Très-Haut dit : ô Irmiyā, que celui qui M''a désobéi ne s''étonne pas de Ma vengeance. Je n''ai honoré ces gens que pour Mon obéissance. S''ils M''avaient désobéi, Je les aurais fait habiter la demeure des désobéissants, à moins que Je ne les rattrape par Ma miséricorde.'
+      en: 'Ka''b said: Irmiya said: by Your mercy I have come to ata''allam [read: atakallam, "speak"] before You. And does that befit me, when I am too low and too weak for it to befit me to speak before You? But by Your mercy You have left me until this day. No one has more right than I to fear this punishment and this threat, because of Your having long been content with me while I dwelt in the house of the sinners and they disobeyed You around me, without any disapproval or changing on my part. If You punish me, it is for my sin, and if You have mercy on me, that is what I think of You. Then he said: O Lord, glory and praise be to You, blessed are You, our Lord, and exalted! Will You destroy this town and what is around it, when they are the dwellings of Your prophets and the place where Your revelation comes down? O Lord, glory and praise be to You, blessed are You, our Lord, and exalted! Is it for the ruin of this mosque, of the mosques around it and of the houses raised for Your remembrance? O Lord, glory and praise be to You, blessed are You and exalted! Is it for the slaying of this community and Your punishment of them, when they are of the children of Ibrahim, Your close friend, the community of Musa, Your confidant, and the people of Dawud, Your chosen one? O Lord, which towns will be safe from Your punishment after this, and which servants will be safe from Your might after the children of Your close friend Ibrahim, the community of Your confidant Musa and the people of Your caliph Dawud, if You set over them the worshippers of fire? Allah the Exalted said: O Irmiya, let whoever has disobeyed Me not find My vengeance strange. I honoured these people only for obeying Me. Had they disobeyed Me, I would have made them dwell in the abode of the disobedient, unless I reach them with My mercy.'
+      id: 'Ka''b berkata: Irmiya berkata: dengan rahmat-Mu aku pada pagi ini ata''allam [baca: atakallam, "berbicara"] di hadapan-Mu. Patutkah itu bagiku, padahal aku terlalu hina dan terlalu lemah untuk patut berbicara di hadapan-Mu? Tetapi dengan rahmat-Mu Engkau membiarkanku hidup hingga hari ini. Tidak ada seorang pun yang lebih berhak takut kepada azab ini dan ancaman ini daripada aku, karena Engkau telah lama rida kepadaku sedang aku tinggal di negeri orang-orang yang berdosa dan mereka mendurhakai-Mu di sekelilingku tanpa pengingkaran dan tanpa perubahan dariku. Jika Engkau mengazabku, itu karena dosaku, dan jika Engkau merahmatiku, itulah sangkaanku kepada-Mu. Kemudian ia berkata: ya Tuhanku, Mahasuci Engkau dan segala puji bagi-Mu, Mahaberkah Engkau, Tuhan kami, dan Mahatinggi! Apakah Engkau membinasakan negeri ini dan sekitarnya, padahal ia tempat tinggal para nabi-Mu dan tempat turunnya wahyu-Mu? Ya Tuhanku, Mahasuci Engkau dan segala puji bagi-Mu, Mahaberkah Engkau, Tuhan kami, dan Mahatinggi! Apakah untuk kehancuran masjid ini dan masjid-masjid di sekitarnya serta rumah-rumah yang ditinggikan untuk mengingat-Mu? Ya Tuhanku, Mahasuci Engkau dan segala puji bagi-Mu, Mahaberkah Engkau dan Mahatinggi! Apakah untuk pembunuhan umat ini dan azab-Mu atas mereka, padahal mereka dari anak cucu Ibrahim, kekasih-Mu, umat Musa, teman munajat-Mu, dan kaum Dawud, pilihan-Mu? Ya Tuhanku, negeri manakah yang aman dari hukuman-Mu sesudah ini, dan hamba manakah yang aman dari kekuasaan-Mu sesudah anak cucu kekasih-Mu Ibrahim, umat teman munajat-Mu Musa, dan kaum khalifah-Mu Dawud, jika Engkau kuasakan atas mereka para penyembah api? Allah Ta''ala berfirman: wahai Irmiya, siapa yang mendurhakai-Ku, janganlah ia mengingkari hukuman-Ku. Sungguh Aku memuliakan kaum ini hanyalah atas ketaatan kepada-Ku. Seandainya mereka mendurhakai-Ku, niscaya Aku tempatkan mereka di negeri orang-orang yang durhaka, kecuali jika Aku menyusul mereka dengan rahmat-Ku.'
+  - kind: text
+    folded: false
+    page: 37
+    quran_refs: []
+    text_ar: قال أرميا يا رب اتخذت إبراهيم خليلا وحفظتنا به. وموسى قربته نجيا فنسألك أن تحفظنا ولا تتخطفنا ولا تسلط علينا عدونا فأوحى الله اليه (يا أرميا إني قدستك في بطن أمك وأخرتك الى هذا اليوم فلو أن قومك حفظوا اليتامى والأرامل والمساكين وابن السبيل لمكنت الداعم لهم وكانوا عندي بمنزلة جنة ناعم شجرها طاهر ماؤها ولا يغور ماؤها ولا تبور ثمارها ولا تنقطع ولكن سأشكو إليك بنى إسرائيل إني كنت لهم بمنزلة الداعي الشفيق أجنبهم كل قحط وكل عسرة واتبع بهم الخصب حتى صاروا كباشا ينطح بعضها بعضا فيا ويلهم ثم يا ويلهم انما أكرم من أكرمنى وأهين من هان عليه أمري ان من كان قبل هؤلاء القوم من القرون يستخفون بمعصيتي وان هؤلاء القوم يتبرعون بمعصيتي تبرعا فيظهرونها في المساجد والأسواق وعلى رءوس الجبال وظلال الأشجار حتى عجت السماء الى منهم وعجت الأرض والجبال ونفرت منها الوحوش بأطراف الأرض وأقاصيها وفي كل ذلك لا ينتهون ولا ينتفعون بما علموا من الكتاب).
+    text:
+      fr: 'Irmiyā dit : ô Seigneur, Tu as pris Ibrāhīm pour ami intime et Tu nous as gardés par lui, et Tu as rapproché Mūsā en confident. Nous Te demandons de nous garder, de ne pas nous enlever et de ne pas donner à notre ennemi pouvoir sur nous. Allah lui révéla : « Ô Irmiyā, Je t''ai sanctifié dans le ventre de ta mère et t''ai réservé jusqu''à ce jour. Si ton peuple avait préservé les orphelins, les veuves, les pauvres et le voyageur, J''aurais établi ce qui les soutient, et ils auraient été auprès de Moi comme un jardin aux arbres tendres, à l''eau pure, dont l''eau ne tarit pas et dont les fruits ne se perdent ni ne cessent. Mais Je vais me plaindre à toi des fils d''Israël. J''ai été pour eux comme l''appelant [lire : ar-rāʿī, « le berger »] plein de compassion : Je leur évitais toute sécheresse et toute gêne et les menais vers la terre fertile, jusqu''à ce qu''ils devinssent des béliers qui se donnent des coups de corne. Malheur à eux, et encore malheur à eux ! Je n''honore que qui M''honore et n''humilie que celui pour qui Mon ordre est peu de chose. Les générations d''avant ces gens-là prenaient à la légère [lire : yastakhfūna, « se cachaient de »] Ma désobéissance, et ces gens-là s''offrent d''eux-mêmes à Ma désobéissance : ils la montrent dans les mosquées, les marchés, sur les sommets des montagnes et à l''ombre des arbres, au point que le ciel a crié vers Moi à cause d''eux, que la terre et les montagnes ont crié, et que les bêtes sauvages s''en sont enfuies, aux extrémités et aux confins de la terre. Et dans tout cela, ils ne cessent pas et ne tirent pas profit de ce qu''ils savent du Livre. »'
+      en: 'Irmiya said: O Lord, You took Ibrahim as a close friend and kept us by him, and You drew Musa near as a confidant. We ask You to keep us, not to snatch us away and not to give our enemy power over us. Allah revealed to him: "O Irmiya, I made you holy in the belly of your mother and put you off to this day. Had your people taken care of the orphans, the widows, the poor and the wayfarer, I would have established what supports them, and they would have been with Me as a garden whose trees are tender and whose water is pure, whose water does not sink away and whose fruits neither perish nor cease. But I shall complain to you of the children of Israel. I was to them as the caller [read: ar-ra''i, "the shepherd"] full of compassion: I kept them from every drought and every hardship and led them after fertile land, until they became rams that butt one another. Woe to them, and again woe to them! I honour only whoever honours Me, and I humiliate the one to whom My command is a slight thing. The generations before these people used to make light of [read: yastakhfuna, ''hide''] disobeying Me, and these people offer themselves freely to disobeying Me: they show it in the mosques, the markets, on the tops of the mountains and in the shade of the trees, until the sky has cried out to Me because of them, the earth and the mountains have cried out, and the wild beasts have fled from it at the ends and the farthest parts of the earth. And in all of that they do not desist, nor profit by what they know of the Book."'
+      id: 'Irmiya berkata: ya Tuhanku, Engkau menjadikan Ibrahim kekasih dan Engkau menjaga kami karenanya, dan Musa Engkau dekatkan sebagai teman munajat. Maka kami memohon kepada-Mu agar Engkau menjaga kami, tidak menyambar kami, dan tidak menguasakan musuh kami atas kami. Allah mewahyukan kepadanya: "Wahai Irmiya, sesungguhnya Aku menyucikanmu di perut ibumu dan menangguhkanmu hingga hari ini. Seandainya kaummu memelihara anak-anak yatim, janda-janda, orang-orang miskin, dan ibnu sabil, niscaya Aku teguhkan penopang bagi mereka, dan mereka di sisi-Ku seperti kebun yang lembut pohonnya, suci airnya, tidak surut airnya, tidak rusak buah-buahnya, dan tidak terputus. Tetapi Aku akan mengadukan kepadamu Bani Israil. Sungguh Aku bagi mereka seperti penyeru [baca: ar-ra''i, "penggembala"] yang penuh kasih: Aku jauhkan mereka dari setiap kekeringan dan setiap kesulitan, dan Aku bawa mereka mengikuti tanah yang subur, hingga mereka menjadi domba-domba jantan yang saling menanduk. Maka celakalah mereka, kemudian celakalah mereka! Sungguh Aku hanya memuliakan siapa yang memuliakan-Ku dan menghinakan siapa yang menganggap ringan perintah-Ku. Sungguh generasi-generasi sebelum kaum ini meremehkan [baca: yastakhfuna, ''menyembunyikan''] kedurhakaan kepada-Ku, sedang kaum ini menawarkan diri untuk mendurhakai-Ku: mereka menampakkannya di masjid-masjid, pasar-pasar, di puncak-puncak gunung, dan di bawah naungan pohon-pohon, hingga langit berteriak kepada-Ku karena mereka, bumi dan gunung-gunung berteriak, dan binatang-binatang liar lari darinya di ujung-ujung bumi dan bagian-bagiannya yang terjauh. Dan dalam semua itu mereka tidak berhenti dan tidak mengambil manfaat dari apa yang mereka ketahui dari Kitab."'
+  quiz:
+  - block: 0
+    question:
+      ar: لمن كان أرميا يدعو؟
+      fr: Pour qui Irmiyā implorait-il ?
+      en: For whom was Irmiya pleading?
+      id: Untuk siapakah Irmiya memohon?
+    options:
+      ar:
+      - لقومه وبيت المقدس
+      - لملك بابل
+      - لأهل مصر
+      - لعبدة النيران
+      fr:
+      - Pour son peuple et Bayt al-Maqdis
+      - Pour le roi de Babel
+      - Pour les gens d'Égypte
+      - Pour les adorateurs du feu
+      en:
+      - For his people and Bayt al-Maqdis
+      - For the king of Babel
+      - For the people of Egypt
+      - For the worshippers of fire
+      id:
+      - Untuk kaumnya dan Baitul Maqdis
+      - Untuk raja Babil
+      - Untuk penduduk Mesir
+      - Untuk para penyembah api
+  - block: 0
+    question:
+      ar: من هو خليل الله الذي ذكره أرميا؟
+      fr: Quel ami intime d'Allah Irmiyā mentionna-t-il ?
+      en: Which close friend of Allah did Irmiya mention?
+      id: Siapakah kekasih Allah yang disebutkan Irmiya?
+    options:
+      ar:
+      - إبراهيم
+      - سنحاريب
+      - حزقيا
+      - لهراسب
+      fr:
+      - Ibrāhīm
+      - Sinḥārīb
+      - Ḥizqiyā
+      - Luhrāsab
+      en:
+      - Ibrahim
+      - Sinharib
+      - Hizqiya
+      - Luhrasab
+      id:
+      - Ibrahim
+      - Sinharib
+      - Hizqiya
+      - Luhrasab
+  - block: 1
+    question:
+      ar: من كان على القوم أن يحفظوهم؟
+      fr: De qui ces gens auraient-ils dû prendre soin ?
+      en: Of whom should these people have taken care?
+      id: Siapakah yang seharusnya dipelihara kaum itu?
+    options:
+      ar:
+      - اليتامى والأرامل والمساكين
+      - الملوك والأمراء
+      - التجار
+      - السحرة
+      fr:
+      - Les orphelins, les veuves et les pauvres
+      - Les rois et les émirs
+      - Les marchands
+      - Les magiciens
+      en:
+      - The orphans, the widows and the poor
+      - The kings and commanders
+      - The merchants
+      - The magicians
+      id:
+      - Anak yatim, janda, dan orang miskin
+      - Raja dan pemimpin
+      - Para pedagang
+      - Para penyihir
+- id: irmiya.06
+  title:
+    ar: فجاسوا خلال الديار
+    fr: La chute de la ville
+    en: The fall of the city
+    id: Jatuhnya kota
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 38
+    quran_refs:
+    - '17:5'
+    - '17:5'
+    text_ar: قال فلما بلغهم أرميا رسالة ربهم وسمعوا ما فيها من الوعيد والعذاب عصوه وكذبوه وأتهموه وقالوا (كذبت وأعظمت على الله الفرية فتزعم أن الله معطل أرضه ومساجده من كتابه وعبادته وتوحيده فمن يعبده حين لا يبقى له في الأرض عابد ولا مسجد ولا كتاب لقد أعظمت الفرية على الله واعتراك الجنون) فأخذوه وقيدوه وسجنوه فعند ذلك بعث الله عليهم نصر فاقبل يسير بجنوده حتى نزل بساحتهم ثم حاصرهم فكان كما قال تعالى ﴿فَجاسُوا خِلالَ الدِّيارِ﴾ قال فلما طال بهم الحصر نزلوا على حكمه ففتحوا الأبواب وتخللوا الازقة وذلك قوله ﴿فَجاسُوا خِلالَ الدِّيارِ﴾ وحكم فيهم حكم الجاهلية وبطش الجبارين فقتل منهم الثلث وسبى الثلث وترك الزمنى والشيوخ والعجائز ثم وطئهم بالخيل وهدم بيت المقدس وساق الضبيان وأوقف النساء في الأسواق حاسرات وقتل المقاتلة وخرب الحصون وهدم المساجد وحرق التوراة
+    text:
+      fr: 'Il dit : quand Irmiyā leur eut transmis le message de leur Seigneur et qu''ils eurent entendu ce qu''il contenait de menace et de châtiment, ils lui désobéirent, le démentirent, l''accusèrent et dirent : « Tu mens, et tu as forgé contre Allah un mensonge immense. Tu prétends qu''Allah va vider Sa terre et Ses mosquées de Son Livre, de Son adoration et de Son unicité ! Qui L''adorera, quand il ne Lui restera sur la terre ni adorateur, ni mosquée, ni livre ? Tu as forgé contre Allah un mensonge immense, et la folie t''a pris. » Ils le saisirent, l''enchaînèrent et l''emprisonnèrent. Alors Allah envoya contre eux Naṣr [Bukhtanaṣṣar]. Il vint, marchant avec ses troupes, jusqu''à descendre dans leur territoire. Puis il les assiégea, et il en fut comme a dit le Très-Haut : {qui fouillèrent l''intérieur des demeures}. Il dit : quand le siège dura pour eux, ils se rendirent à son jugement et ouvrirent les portes. Ils pénétrèrent les ruelles, et c''est Sa parole {qui fouillèrent l''intérieur des demeures}. Il les jugea du jugement de l''ignorance et de la violence des tyrans. Il en tua le tiers, en captura le tiers et laissa les infirmes, les vieillards et les vieilles femmes. Puis il les fit fouler par les chevaux, démolit Bayt al-Maqdis, emmena les ḍibyān [lire : ṣibyān, « enfants »], exposa les femmes sur les marchés, découvertes, tua les combattants, ruina les forteresses, démolit les mosquées et brûla la Torah.'
+      en: 'He said: when Irmiya had conveyed to them the message of their Lord and they had heard what was in it of threat and punishment, they disobeyed him, gave him the lie, accused him and said: "You lie, and you have forged an immense lie against Allah. You claim that Allah is going to strip His earth and His mosques of His Book, His worship and His oneness! Who will worship Him when there remains to Him on the earth no worshipper, no mosque and no book? You have forged an immense lie against Allah, and madness has come over you." They took him, bound him and imprisoned him. At that Allah sent against them Nasr [Bukhtanassar]. He came marching with his troops until he came down in their territory. Then he besieged them, and it was as the Exalted said: {who ranged through the dwellings}. He said: when the siege grew long for them, they surrendered to his judgement and opened the gates. They went through the alleys, and that is His words {who ranged through the dwellings}. He judged them by the judgement of ignorance and the violence of tyrants. He killed a third of them, took a third captive, and left the infirm, the old men and the old women. Then he trampled them with the horses, demolished Bayt al-Maqdis, drove off the dibyan [read: sibyan, "children"], stood the women in the markets uncovered, killed the fighters, ruined the fortresses, demolished the mosques and burned the Torah.'
+      id: 'Ia berkata: ketika Irmiya menyampaikan kepada mereka risalah Tuhan mereka dan mereka mendengar apa yang ada di dalamnya berupa ancaman dan azab, mereka mendurhakainya, mendustakannya, menuduhnya, dan berkata: "Engkau berdusta dan engkau mengada-adakan kebohongan yang besar atas Allah. Engkau menyatakan bahwa Allah mengosongkan bumi-Nya dan masjid-masjid-Nya dari Kitab-Nya, ibadah kepada-Nya, dan tauhid-Nya! Siapakah yang akan menyembah-Nya ketika tidak tersisa bagi-Nya di bumi seorang penyembah pun, tidak masjid, dan tidak pula kitab? Sungguh engkau telah mengada-adakan kebohongan yang besar atas Allah dan engkau dihinggapi kegilaan." Mereka menangkapnya, membelenggunya, dan memenjarakannya. Ketika itu Allah mengirimkan atas mereka Nashr [Bukhtanashshar]. Ia datang berjalan dengan bala tentaranya hingga singgah di wilayah mereka. Kemudian ia mengepung mereka, dan terjadilah sebagaimana Allah Ta''ala berfirman: {lalu mereka menjelajahi celah-celah rumah}. Ia berkata: ketika pengepungan itu lama atas mereka, mereka menyerah kepada keputusannya dan membuka pintu-pintu. Mereka memasuki lorong-lorong, dan itulah firman-Nya {lalu mereka menjelajahi celah-celah rumah}. Ia memutuskan atas mereka dengan keputusan jahiliah dan kekerasan orang-orang yang sewenang-wenang. Ia membunuh sepertiga dari mereka, menawan sepertiga, dan meninggalkan orang-orang cacat, laki-laki tua, dan perempuan tua. Kemudian ia menginjak mereka dengan kuda, meruntuhkan Baitul Maqdis, menggiring dhibyan [baca: shibyan, "anak-anak"], memajang perempuan-perempuan di pasar-pasar dalam keadaan terbuka, membunuh para pejuang, menghancurkan benteng-benteng, meruntuhkan masjid-masjid, dan membakar Taurat.'
+  - kind: israiliyyat
+    folded: true
+    page: 38
+    quran_refs: []
+    text_ar: وسأل عن دانيال الّذي كان قد كتب له الكتاب فوجدوه قد مات وأخرج أهل بيته الكتاب اليه وكان فيهم دانيال بن حزقيل الأصغر وميشائيل وعزرائيل وميخائيل فأمضى لهم ذلك الكتاب وكان دانيال بن حزقيل خلفا من دانيال الأكبر ودخل نصر بجنوده بيت المقدس ووطئ الشام كلها وقتل بنى إسرائيل حتى أفناهم * فلما فرغ منها انصرف راجعا وحمل الأموال التي كانت بها وساق السبايا فبلغ معه عدة صبيانهم من أبناء الأحبار والملوك تسعين ألف غلام وقذف الكناسات في بيت المقدس وذبح فيه الخنازير وكان الغلمان سبعة آلاف غلام من بيت داود وأحد عشر الفا من سبط يوسف بن يعقوب وأخيه بنيامين وثمانية آلاف من سبط ايشى بن يعقوب وأربعة عشر الفا من سبط زبالون ونفتالى ابني يعقوب وأربعة عشر الفا من سبط دان بن يعقوب وثمانية آلاف من سبط يستأخر بن يعقوب والفين من سبط زبالون بن يعقوب وأربعة آلاف من سبط روبيل ولاوى واثنى عشر الفا من سائر بنى إسرائيل وانطلق حتى قدم أرض بابل.
+    text:
+      fr: Il demanda après Dāniyāl, à qui l'écrit avait été écrit, et ils trouvèrent qu'il était mort. Les gens de sa maison sortirent l'écrit pour lui. Il y avait parmi eux Dāniyāl ibn Ḥizqīl le Jeune, Mīshāʾīl, ʿIzrāʾīl et Mīkhāʾīl. Il exécuta pour eux cet écrit. Dāniyāl ibn Ḥizqīl était le successeur de Dāniyāl l'Ancien. Naṣr [Bukhtanaṣṣar] entra avec ses troupes à Bayt al-Maqdis, foula tout le Shām et tua les fils d'Israël, jusqu'à les anéantir. Quand il en eut fini, il s'en retourna, emporta les biens qui s'y trouvaient et emmena les captifs. Le compte de leurs enfants, d'entre les fils des docteurs et des rois, atteignit quatre-vingt-dix mille garçons. Il jeta les ordures dans Bayt al-Maqdis et y égorgea des porcs. Les garçons étaient sept mille de la maison de Dāwūd, onze mille de la tribu de Yūsuf ibn Yaʿqūb et de son frère Binyāmīn, huit mille de la tribu d'Īshī ibn Yaʿqūb, quatorze mille des tribus de Zabālūn et Naftālī, les deux fils de Yaʿqūb, quatorze mille de la tribu de Dān ibn Yaʿqūb, huit mille de la tribu de Yastākhir ibn Yaʿqūb, deux mille de la tribu de Zabālūn ibn Yaʿqūb, quatre mille de la tribu de Rūbīl et Lāwī et douze mille du reste des fils d'Israël. Il partit, jusqu'à arriver en terre de Babel.
+      en: He asked about Daniyal, to whom the writing had been written, and they found that he had died. The people of his house brought out the writing to him. Among them were Daniyal ibn Hizqil the Younger, Misha'il, 'Izra'il and Mikha'il. He carried out that writing for them. Daniyal ibn Hizqil was the successor of Daniyal the Elder. Nasr [Bukhtanassar] entered Bayt al-Maqdis with his troops, trod down the whole of Sham and killed the children of Israel until he had annihilated them. When he had finished with it, he turned back, carried off the wealth that was in it and drove off the captives. The count of their children, of the sons of the rabbis and the kings, reached ninety thousand boys. He threw refuse into Bayt al-Maqdis and slaughtered pigs in it. The boys were seven thousand of the house of Dawud, eleven thousand of the tribe of Yusuf ibn Ya'qub and his brother Binyamin, eight thousand of the tribe of Ishi ibn Ya'qub, fourteen thousand of the tribes of Zabalun and Naftali, the two sons of Ya'qub, fourteen thousand of the tribe of Dan ibn Ya'qub, eight thousand of the tribe of Yastakhir ibn Ya'qub, two thousand of the tribe of Zabalun ibn Ya'qub, four thousand of the tribe of Rubil and Lawi and twelve thousand of the rest of the children of Israel. He set off until he came to the land of Babel.
+      id: Ia bertanya tentang Daniyal yang kepadanya telah ditulis surat itu, lalu mereka mendapati bahwa ia telah meninggal. Keluarganya mengeluarkan surat itu kepadanya. Di antara mereka ada Daniyal bin Hizqil yang muda, Misya'il, 'Izra'il, dan Mikha'il. Ia melaksanakan surat itu bagi mereka. Daniyal bin Hizqil adalah pengganti Daniyal yang tua. Nashr [Bukhtanashshar] masuk dengan bala tentaranya ke Baitul Maqdis, menginjak seluruh Syam, dan membunuh Bani Israil hingga memusnahkan mereka. Ketika ia selesai darinya, ia berpaling pulang, membawa harta yang ada di sana, dan menggiring para tawanan. Jumlah anak-anak mereka dari putra-putra para pendeta dan raja-raja mencapai sembilan puluh ribu anak laki-laki. Ia melemparkan sampah-sampah ke Baitul Maqdis dan menyembelih babi di dalamnya. Anak-anak laki-laki itu tujuh ribu dari keluarga Dawud, sebelas ribu dari suku Yusuf bin Ya'qub dan saudaranya Binyamin, delapan ribu dari suku Isyi bin Ya'qub, empat belas ribu dari suku Zabalun dan Naftali, dua putra Ya'qub, empat belas ribu dari suku Dan bin Ya'qub, delapan ribu dari suku Yastakhir bin Ya'qub, dua ribu dari suku Zabalun bin Ya'qub, empat ribu dari suku Rubil dan Lawi, dan dua belas ribu dari selebihnya Bani Israil. Ia berangkat hingga tiba di negeri Babil.
+  - kind: text
+    folded: false
+    page: 38
+    quran_refs: []
+    text_ar: قال إسحاق بن بشر قال وهب بن منبه فلما فعل ما فعل قيل له كان لهم صاحب يحذرهم ما أصابهم ويصفك وخبرك لهم ويخبرهم أنك تقتل مقاتلتهم وتسبى ذراريهم وتهدم مساجدهم وتحرق كنائسهم فكذبوه واتهموه وضربوه وقيدوه وحبسوه فأمر نصر فاخرج أرميا من السجن فقال له أكنت تحذر هؤلاء القوم ما أصابهم قال نعم قال فانى علمت ذلك قال أرسلنى الله اليهم فكذبوني قال كذبوك وضربوك وسجنوك قال نعم قال (بئس القوم قوم كذبوا نبيهم وكذبوا رسالة ربهم فهل لك أن تلحق بى فأكرمك وأواسيك وان أحببت أن تقيم في بلادك فقد أمنتك) قال له أرميا إني لم أزل في أمان الله منذ كنت لم أخرج منه ساعة قط ولو أن بنى إسرائيل لم يخرجوا منه لم يخافوك ولا غيرك ولم يكن لك عليهم سلطان فلما سمع بخت نصّر هذا القول منه تركه فأقام أرميا مكانه بأرض إيليا.
+    text:
+      fr: 'Isḥāq ibn Bishr a dit : Wahb ibn Munabbih a dit : quand il eut fait ce qu''il fit, on lui dit : ils avaient un homme qui les mettait en garde contre ce qui les a atteints, te décrivait à eux ainsi que ta nouvelle et les informait que tu tuerais leurs combattants, capturerais leurs enfants, démolirais leurs mosquées et brûlerais leurs synagogues. Ils l''ont démenti, accusé, frappé, enchaîné et emprisonné. Naṣr donna un ordre, et Irmiyā fut sorti de la prison. Il lui dit : mettais-tu ces gens en garde contre ce qui les a atteints ? Il dit : oui. Il dit : je l''ai su. Il dit : Allah m''a envoyé à eux, et ils m''ont démenti. Il dit : ils t''ont démenti, frappé et emprisonné ? Il dit : oui. Il dit : « Quel mauvais peuple qu''un peuple qui a démenti son prophète et démenti le message de son Seigneur ! Veux-tu me rejoindre ? Je t''honorerai et partagerai avec toi. Et si tu aimes mieux rester dans ton pays, je te donne la sécurité. » Irmiyā lui dit : je n''ai cessé d''être dans la sécurité d''Allah depuis que j''existe. Je n''en suis jamais sorti une heure. Si les fils d''Israël n''en étaient pas sortis, ils n''auraient craint ni toi ni un autre, et tu n''aurais eu sur eux aucun pouvoir. Quand Bukhtanaṣṣar entendit de lui cette parole, il le laissa, et Irmiyā resta à sa place, en terre d''Īliyā.'
+      en: 'Ishaq ibn Bishr said: Wahb ibn Munabbih said: when he had done what he did, it was said to him: they had a man who used to warn them of what has struck them, describe you and your news to them, and tell them that you would kill their fighters, take their offspring captive, demolish their mosques and burn their synagogues. They gave him the lie, accused him, beat him, bound him and imprisoned him. Nasr gave a command, and Irmiya was brought out of the prison. He said to him: did you use to warn these people of what has struck them? He said: yes. He said: I knew that. He said: Allah sent me to them, and they gave me the lie. He said: they gave you the lie, beat you and imprisoned you? He said: yes. He said: "What an evil people is a people that gave the lie to its prophet and to the message of its Lord! Will you join me? I shall honour you and share with you. And if you prefer to stay in your country, I give you safety." Irmiya said to him: I have not ceased to be in the safety of Allah since I came to be. I have never gone out of it for an hour. Had the children of Israel not gone out of it, they would not have feared you nor anyone else, and you would have had no authority over them. When Bukhtanassar heard this speech from him, he left him, and Irmiya stayed in his place, in the land of Iliya.'
+      id: 'Ishaq bin Bisyr berkata: Wahb bin Munabbih berkata: ketika ia melakukan apa yang ia lakukan, dikatakan kepadanya: mereka mempunyai seorang laki-laki yang memperingatkan mereka akan apa yang menimpa mereka, menggambarkanmu dan kabarmu kepada mereka, dan memberitahukan kepada mereka bahwa engkau akan membunuh para pejuang mereka, menawan anak cucu mereka, meruntuhkan masjid-masjid mereka, dan membakar tempat-tempat ibadah mereka. Mereka mendustakannya, menuduhnya, memukulnya, membelenggunya, dan memenjarakannya. Nashr memerintahkan, lalu Irmiya dikeluarkan dari penjara. Ia berkata kepadanya: apakah engkau dahulu memperingatkan kaum ini akan apa yang menimpa mereka? Ia berkata: ya. Ia berkata: aku telah mengetahui itu. Ia berkata: Allah mengutusku kepada mereka, lalu mereka mendustakanku. Ia berkata: mereka mendustakanmu, memukulmu, dan memenjarakanmu? Ia berkata: ya. Ia berkata: "Seburuk-buruk kaum adalah kaum yang mendustakan nabi mereka dan mendustakan risalah Tuhan mereka! Maukah engkau bergabung denganku? Aku akan memuliakanmu dan berbagi denganmu. Dan jika engkau lebih suka tinggal di negerimu, aku telah memberimu keamanan." Irmiya berkata kepadanya: aku tidak henti-hentinya berada dalam keamanan Allah sejak aku ada. Aku tidak pernah keluar darinya sesaat pun. Dan seandainya Bani Israil tidak keluar darinya, niscaya mereka tidak takut kepadamu dan tidak pula kepada selainmu, dan engkau tidak mempunyai kekuasaan atas mereka. Ketika Bukhtanashshar mendengar ucapan ini darinya, ia meninggalkannya, dan Irmiya tinggal di tempatnya di negeri Iliya.'
+  - kind: discussion
+    folded: true
+    page: 39
+    quran_refs: []
+    text_ar: وهذا سياق غريب. وفيه حكم ومواعظ وأشياء مليحة وفيه من جهة التعريب غرابة.
+    text:
+      fr: C'est un récit étrange. Il contient des sagesses, des exhortations et de belles choses, et il y a de l'étrangeté dans la façon dont il a été mis en arabe.
+      en: This is a strange account. There are in it wise sayings, admonitions and fine things, and there is strangeness in the way it was put into Arabic.
+      id: Ini rangkaian kisah yang gharib. Di dalamnya ada hikmah-hikmah, nasihat-nasihat, dan hal-hal yang indah, dan dari segi pengaraban ada keanehan di dalamnya.
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا فعل القوم بأرميا لما بلغهم الرسالة؟
+      fr: Que fit le peuple à Irmiyā quand il transmit le message ?
+      en: What did the people do to Irmiya when he conveyed the message?
+      id: Apakah yang dilakukan kaum itu kepada Irmiya ketika ia menyampaikan risalah?
+    options:
+      ar:
+      - سجنوه
+      - أكرموه
+      - ملكوه عليهم
+      - أهدوا إليه
+      fr:
+      - Ils l'emprisonnèrent
+      - Ils l'honorèrent
+      - Ils le firent roi
+      - Ils lui firent des présents
+      en:
+      - They imprisoned him
+      - They honoured him
+      - They made him king
+      - They gave him gifts
+      id:
+      - Mereka memenjarakannya
+      - Mereka memuliakannya
+      - Mereka menjadikannya raja
+      - Mereka memberinya hadiah
+  - block: 0
+    question:
+      ar: أي كتاب أحرق في المدينة؟
+      fr: Quel livre fut brûlé dans la ville ?
+      en: Which book was burned in the city?
+      id: Kitab apakah yang dibakar di kota itu?
+    options:
+      ar:
+      - التوراة
+      - الزبور
+      - الإنجيل
+      - صحف إبراهيم
+      fr:
+      - La Torah
+      - Le Zabūr
+      - L'Évangile
+      - Les feuillets d'Ibrāhīm
+      en:
+      - The Torah
+      - The Zabur
+      - The Gospel
+      - The scrolls of Ibrahim
+      id:
+      - Taurat
+      - Zabur
+      - Injil
+      - Lembaran-lembaran Ibrahim
+  - block: 2
+    question:
+      ar: في أمان من قال أرميا إنه لم يزل؟
+      fr: Dans la sécurité de qui Irmiyā dit-il être toujours resté ?
+      en: In whose safety did Irmiya say he had always been?
+      id: Dalam keamanan siapakah Irmiya berkata ia selalu berada?
+    options:
+      ar:
+      - الله
+      - ملك مصر
+      - جيش بابل
+      - أهل بيته
+      fr:
+      - Allah
+      - Le roi d'Égypte
+      - L'armée de Babel
+      - Sa famille
+      en:
+      - Allah
+      - The king of Egypt
+      - The army of Babel
+      - His family
+      id:
+      - Allah
+      - Raja Mesir
+      - Pasukan Babil
+      - Keluarganya
+- id: irmiya.07
+  title:
+    ar: تفرق بني إسرائيل
+    fr: La dispersion
+    en: The scattering
+    id: Tercerai-berainya Bani Israil
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 39
+    quran_refs: []
+    text_ar: وقال هشام بن محمد بن السائب الكلبي كان نصر أصفهبذا لما بين الأهواز الى الروم للملك على الفرس وهو لهراسب وكان قد بنى مدينة بلخ التي تلقب بالخنساء وقاتل الترك والجأهم الى أضيق الأماكن وبعث نصر لقتال بنى إسرائيل بالشام فلما قدم الشام صالحه أهل دمشق وقد قيل إن الّذي بعث بخت نصّر إنما هو بهمن ملك الفرس بعد بشتاسب بن لهراسب وذلك لتعدى بنى إسرائيل على رسله اليهم.
+    text:
+      fr: 'Hishām ibn Muḥammad ibn as-Sāʾib al-Kalbī a dit : Naṣr [Bukhtanaṣṣar] était gouverneur militaire de ce qui est entre al-Ahwāz et le pays des Rūm, pour le roi des Perses, qui était Luhrāsab. Celui-ci avait bâti la ville de Balkh, surnommée al-Khansāʾ, combattu les Turcs et les avait acculés dans les lieux les plus étroits. Il envoya Naṣr combattre les fils d''Israël au Shām. Quand il arriva au Shām, les gens de Damas firent la paix avec lui. On a dit que celui qui envoya Bukhtanaṣṣar n''est autre que Bahman, roi des Perses après Bishtāsab ibn Luhrāsab, et cela parce que les fils d''Israël avaient agressé ses messagers auprès d''eux.'
+      en: 'Hisham ibn Muhammad ibn as-Sa''ib al-Kalbi said: Nasr [Bukhtanassar] was military governor of what is between al-Ahwaz and the land of the Rum, for the king over the Persians, who was Luhrasab. He had built the city of Balkh, which is surnamed al-Khansa'', fought the Turks and driven them to the narrowest of places. He sent Nasr to fight the children of Israel in Sham. When he came to Sham, the people of Damascus made peace with him. It was said that the one who sent Bukhtanassar was none other than Bahman, king of the Persians after Bishtasab ibn Luhrasab, and that because the children of Israel had assaulted his messengers to them.'
+      id: 'Hisyam bin Muhammad bin as-Sa''ib al-Kalbi berkata: Nashr [Bukhtanashshar] adalah panglima wilayah antara al-Ahwaz hingga negeri Rum bagi raja yang berkuasa atas orang-orang Persia, yaitu Luhrasab. Ia telah membangun kota Balkh yang dijuluki al-Khansa'', memerangi bangsa Turki, dan mendesak mereka ke tempat-tempat yang paling sempit. Ia mengutus Nashr untuk memerangi Bani Israil di Syam. Ketika ia tiba di Syam, penduduk Damaskus berdamai dengannya. Dikatakan bahwa yang mengutus Bukhtanashshar hanyalah Bahman, raja Persia sesudah Bisytasab bin Luhrasab, dan itu karena Bani Israil berbuat aniaya terhadap utusan-utusannya kepada mereka.'
+  - kind: discussion
+    folded: true
+    page: 39
+    quran_refs: []
+    text_ar: وقد روى ابن جرير عن يونس بن عبد الأعلى عن بن وهب عن سليمان بن بلال عن يحيى بن سعيد الأنصاري عن سعيد بن المسيب أن نصر لما قدم دمشق وجد بها دما يغلي على كبا يعنى القمامة فسألهم ما هذا الدم فقالوا أدركنا آباءنا على هذا وكلما ظهر عليه الكبا ظهر قال فقتل على ذلك سبعين الفا من المسلمين وغيرهم فسكن. وهذا إسناد صحيح الى سعيد بن المسيب وقد تقدم من كلام الحافظ بن عساكر ما يدل على أن هذا دم يحيى بن زكريا وهذا لا يصح لأن يحيى بن زكريا بعد نصر بمدة والظاهر أن هذا دم نبي متقدم أو دم لبعض الصالحين أو لمن شاء الله ممن الله أعلم به.
+    text:
+      fr: 'Ibn Jarīr a rapporté, d''après Yūnus ibn ʿAbd al-Aʿlā, d''après Ibn Wahb, d''après Sulaymān ibn Bilāl, d''après Yaḥyā ibn Saʿīd al-Anṣārī, d''après Saʿīd ibn al-Musayyab, que Naṣr [Bukhtanaṣṣar], quand il arriva à Damas, y trouva un sang qui bouillonnait sur un kibā, c''est-à-dire un tas d''ordures. Il leur demanda : qu''est-ce que ce sang ? Ils dirent : nous avons trouvé nos pères ainsi ; chaque fois que les ordures le recouvrent, il reparaît. Il dit : il tua pour cela soixante-dix mille musulmans et autres, et il s''apaisa. C''est une chaîne authentique jusqu''à Saʿīd ibn al-Musayyab. On a vu plus haut, dans les paroles du mémorisateur Ibn ʿAsākir, ce qui indique que ce sang est celui de Yaḥyā ibn Zakariyyā. Cela n''est pas juste, car Yaḥyā ibn Zakariyyā vint longtemps après Naṣr. Ce qui apparaît, c''est que ce sang est celui d''un prophète plus ancien, ou un sang d''un des vertueux, ou de qui Allah veut, parmi ceux qu''Allah connaît mieux.'
+      en: 'Ibn Jarir reported, from Yunus ibn ''Abd al-A''la, from Ibn Wahb, from Sulayman ibn Bilal, from Yahya ibn Sa''id al-Ansari, from Sa''id ibn al-Musayyab, that Nasr [Bukhtanassar], when he came to Damascus, found there blood boiling on a kiba, that is, a heap of refuse. He asked them: what is this blood? They said: we found our fathers so; whenever the refuse comes over it, it appears. He said: he killed for that seventy thousand Muslims and others, and it became still. This is an authentic chain up to Sa''id ibn al-Musayyab. It was seen before, in the words of the hafiz Ibn ''Asakir, what indicates that this blood is the blood of Yahya ibn Zakariyya. This is not right, for Yahya ibn Zakariyya came long after Nasr. What appears is that this blood is that of an earlier prophet, or the blood of one of the righteous, or of whom Allah wills, of those of whom Allah knows best.'
+      id: 'Ibnu Jarir meriwayatkan dari Yunus bin ''Abdul A''la, dari Ibnu Wahb, dari Sulaiman bin Bilal, dari Yahya bin Sa''id al-Anshari, dari Sa''id bin al-Musayyab, bahwa Nashr [Bukhtanashshar], ketika tiba di Damaskus, mendapati di sana darah yang mendidih di atas kiba, yaitu tumpukan sampah. Ia bertanya kepada mereka: darah apakah ini? Mereka berkata: kami mendapati bapak-bapak kami dalam keadaan ini; setiap kali sampah menutupinya, ia muncul. Ia berkata: maka ia membunuh karenanya tujuh puluh ribu orang dari kaum muslimin dan lainnya, lalu darah itu tenang. Ini sanad yang sahih hingga Sa''id bin al-Musayyab. Telah lalu dari ucapan al-Hafizh Ibnu ''Asakir apa yang menunjukkan bahwa ini darah Yahya bin Zakariyya. Ini tidak benar, karena Yahya bin Zakariyya lama sesudah Nashr. Yang tampak, ini darah seorang nabi yang terdahulu, atau darah sebagian orang saleh, atau orang yang Allah kehendaki, dari orang-orang yang Allah lebih mengetahui tentangnya.'
+  - kind: text
+    folded: false
+    page: 39
+    quran_refs: []
+    text_ar: قال هشام بن الكلبي ثم قدم نصر بيت المقدس فصالحه ملكها وكان من آل داود وصانعه عن بنى إسرائيل وأخذ منه نصر رهائن ورجع. فلما بلغ طبرية بلغه أن بنى إسرائيل ثاروا على ملكهم فقتلوه لأجل أنه صالحه فضرب رقاب من معه من الرهائن ورجع اليهم فاخذ المدينة عنوة. وقتل المقاتلة وسبى الذرية. قال وبلغنا أنه وجد في السجن أرميا النبي فأخرجه وقص عليه ما كان من أمره إياهم وتحذيره لهم عن ذلك فكذبوه وسجنوه فقال نصر بئس القوم قوم عصوا رسول الله وخلى سبيله وأحسن اليه واجتمع اليه من بقي من ضعفاء بنى إسرائيل فقالوا إنا قد أسأنا وظلمنا ونحن نتوب الى الله عز وجل مما صنعنا فادع الله أن يقبل توبتنا فدعا ربه فأوحى الله اليه أنه غير فاعل فان كانوا صادقين فليقيموا معك بهذه البلدة فأخبرهم ما أمره الله تعالى به فقالوا كيف نقيم بهذه البلدة وقد خربت وغضب الله على أهلها فأبوا ان يقيموا.
+    text:
+      fr: 'Hishām ibn al-Kalbī a dit : puis Naṣr [Bukhtanaṣṣar] arriva à Bayt al-Maqdis. Son roi, qui était de la famille de Dāwūd, fit la paix avec lui et le ménagea pour les fils d''Israël. Naṣr prit de lui des otages et s''en retourna. Quand il parvint à Ṭabariyya, il apprit que les fils d''Israël s''étaient soulevés contre leur roi et l''avaient tué, parce qu''il avait fait la paix avec lui. Il fit couper le cou aux otages qui étaient avec lui, revint vers eux, prit la ville de force, tua les combattants et captura les enfants. Il dit : il nous est parvenu qu''il trouva dans la prison le prophète Irmiyā. Il l''en fit sortir, et celui-ci lui raconta ce qu''il en avait été de son ordre à eux et de sa mise en garde contre cela, et qu''ils l''avaient démenti et emprisonné. Naṣr dit : quel mauvais peuple qu''un peuple qui a désobéi au messager d''Allah ! Il le laissa libre et le traita bien. Ceux qui restaient des faibles des fils d''Israël se réunirent autour de lui et dirent : nous avons mal agi et été injustes, et nous nous repentons à Allah, puissant et majestueux, de ce que nous avons fait. Prie Allah d''accepter notre repentir. Il pria son Seigneur, et Allah lui révéla qu''Il ne le ferait pas : s''ils sont sincères, qu''ils restent avec toi dans cette ville. Il les informa de ce qu''Allah le Très-Haut lui avait ordonné. Ils dirent : comment resterions-nous dans cette ville, alors qu''elle est en ruine et qu''Allah est en colère contre ses habitants ? Et ils refusèrent de rester.'
+      en: 'Hisham ibn al-Kalbi said: then Nasr [Bukhtanassar] came to Bayt al-Maqdis. Its king, who was of the family of Dawud, made peace with him and treated with him for the children of Israel. Nasr took hostages from him and went back. When he reached Tabariyya, it reached him that the children of Israel had risen against their king and killed him, because he had made peace with him. He struck off the heads of the hostages who were with him, returned to them, took the city by force, killed the fighters and took the offspring captive. He said: it has reached us that he found in the prison the prophet Irmiya. He brought him out, and he told him what had come of his commanding them and his warning them of that, and that they had given him the lie and imprisoned him. Nasr said: what an evil people is a people that disobeyed the messenger of Allah! He let him go free and treated him well. Those who remained of the weak of the children of Israel gathered to him and said: we have done evil and wrong, and we repent to Allah, mighty and majestic, of what we have done. Pray to Allah to accept our repentance. He prayed to his Lord, and Allah revealed to him that He would not do it: if they are truthful, let them stay with you in this town. He told them what Allah the Exalted had commanded him. They said: how shall we stay in this town when it is in ruins and Allah is angry with its people? And they refused to stay.'
+      id: 'Hisyam bin al-Kalbi berkata: kemudian Nashr [Bukhtanashshar] tiba di Baitul Maqdis. Rajanya, yang dari keluarga Dawud, berdamai dengannya dan bersikap lunak kepadanya demi Bani Israil. Nashr mengambil darinya sandera-sandera dan kembali. Ketika sampai di Thabariyyah, sampai kepadanya bahwa Bani Israil memberontak terhadap raja mereka dan membunuhnya karena ia berdamai dengannya. Ia memenggal leher sandera-sandera yang bersamanya, kembali kepada mereka, merebut kota itu dengan paksa, membunuh para pejuang, dan menawan anak cucu mereka. Ia berkata: sampai kepada kami bahwa ia mendapati di penjara nabi Irmiya. Ia mengeluarkannya, dan Irmiya mengisahkan kepadanya apa yang terjadi dari perintahnya kepada mereka dan peringatannya kepada mereka tentang itu, lalu mereka mendustakannya dan memenjarakannya. Nashr berkata: seburuk-buruk kaum adalah kaum yang mendurhakai utusan Allah! Ia membebaskannya dan berbuat baik kepadanya. Orang-orang lemah Bani Israil yang tersisa berkumpul kepadanya dan berkata: sungguh kami telah berbuat buruk dan zalim, dan kami bertobat kepada Allah ''azza wa jalla dari apa yang kami perbuat. Berdoalah kepada Allah agar menerima tobat kami. Ia berdoa kepada Tuhannya, lalu Allah mewahyukan kepadanya bahwa Dia tidak akan melakukannya: jika mereka benar, hendaklah mereka tinggal bersamamu di negeri ini. Ia memberitahukan kepada mereka apa yang Allah Ta''ala perintahkan kepadanya. Mereka berkata: bagaimana kami tinggal di negeri ini padahal ia telah hancur dan Allah murka kepada penduduknya? Dan mereka enggan tinggal.'
+  - kind: text
+    folded: false
+    page: 39
+    quran_refs: []
+    text_ar: قال ابن الكلبي ومن ذلك الزمان تفرقت بنو إسرائيل في البلاد فنزلت طائفة منهم الحجاز وطائفة يثرب وطائفة وادي القرى وذهبت شرذمة منهم الى مصر فكتب نصر الى ملكها يطلب منه من شرد منهم اليه فأبى عليه فركب في جيشه فقاتله وقهره وغلبه وسبى ذراريهم. ثم ركب الى بلاد المغرب حتى بلغ أقصى تلك الناحية. قال ثم انصرف بسبي كثير من أرض المغرب ومصر وأهل بيت المقدس وأرض فلسطين والأردن وفي السبي دانيال * قلت والظاهر أنه دانيال بن حزقيل الأصغر لا الأكبر على ما ذكره وهب بن منبه والله أعلم *
+    text:
+      fr: 'Ibn al-Kalbī a dit : c''est depuis ce temps-là que les fils d''Israël se dispersèrent dans les pays. Un groupe d''entre eux descendit au Ḥijāz, un groupe à Yathrib, un groupe à Wādī l-Qurā, et une petite troupe d''entre eux partit en Égypte. Naṣr [Bukhtanaṣṣar] écrivit à son roi, lui demandant ceux d''entre eux qui avaient fui chez lui. Il refusa. Naṣr monta avec son armée, le combattit, le vainquit, l''emporta sur lui et captura leurs enfants. Puis il se rendit au pays du Maghreb, jusqu''à atteindre l''extrémité de cette contrée. Il dit : puis il s''en alla avec de nombreux captifs de la terre du Maghreb, d''Égypte, des gens de Bayt al-Maqdis, de la terre de Palestine et du Jourdain, et parmi les captifs se trouvait Dāniyāl. Je dis : ce qui apparaît, c''est qu''il s''agit de Dāniyāl ibn Ḥizqīl le Jeune, et non l''Ancien, d''après ce qu''a mentionné Wahb ibn Munabbih. Allah sait mieux.'
+      en: 'Ibn al-Kalbi said: it is from that time that the children of Israel were scattered over the lands. A group of them settled in the Hijaz, a group in Yathrib, a group in Wadi l-Qura, and a small band of them went to Egypt. Nasr [Bukhtanassar] wrote to its king asking him for those of them who had fled to him. He refused him. He rode with his army, fought him, overcame him, prevailed over him and took their offspring captive. Then he rode to the land of the Maghrib until he reached the farthest of that region. He said: then he went off with many captives from the land of the Maghrib, Egypt, the people of Bayt al-Maqdis, the land of Palestine and the Jordan, and among the captives was Daniyal. I say: what appears is that he is Daniyal ibn Hizqil the Younger, not the Elder, by what Wahb ibn Munabbih mentioned. Allah knows best.'
+      id: 'Ibnul Kalbi berkata: sejak zaman itulah Bani Israil tercerai-berai di negeri-negeri. Segolongan dari mereka singgah di Hijaz, segolongan di Yatsrib, segolongan di Wadil Qura, dan sekelompok kecil dari mereka pergi ke Mesir. Nashr [Bukhtanashshar] menulis kepada rajanya meminta darinya orang-orang yang lari dari mereka kepadanya. Ia menolaknya. Ia berkendara dengan pasukannya, memeranginya, menaklukkannya, mengalahkannya, dan menawan anak cucu mereka. Kemudian ia berkendara ke negeri Maghrib hingga mencapai ujung daerah itu. Ia berkata: kemudian ia pergi dengan tawanan yang banyak dari negeri Maghrib, Mesir, penduduk Baitul Maqdis, negeri Palestina, dan Yordania, dan di antara para tawanan itu ada Daniyal. Aku berkata: yang tampak, ia Daniyal bin Hizqil yang muda, bukan yang tua, menurut apa yang disebutkan Wahb bin Munabbih. Allah lebih mengetahui.'
+  quiz:
+  - block: 2
+    question:
+      ar: لماذا قتل بنو إسرائيل ملكهم؟
+      fr: Pourquoi les fils d'Israël tuèrent-ils leur roi ?
+      en: Why did the children of Israel kill their king?
+      id: Mengapa Bani Israil membunuh raja mereka?
+    options:
+      ar:
+      - لأنه صالح بخت نصر
+      - لأنه بنى قصرا
+      - لأنه سافر إلى مصر
+      - لأنه كان مريضا
+      fr:
+      - Parce qu'il avait fait la paix avec Bukhtanaṣṣar
+      - Parce qu'il avait bâti un palais
+      - Parce qu'il était parti en Égypte
+      - Parce qu'il était malade
+      en:
+      - Because he had made peace with Bukhtanassar
+      - Because he had built a palace
+      - Because he had gone to Egypt
+      - Because he was ill
+      id:
+      - Karena ia berdamai dengan Bukhtanashshar
+      - Karena ia membangun istana
+      - Karena ia pergi ke Mesir
+      - Karena ia sakit
+  - block: 2
+    question:
+      ar: ماذا طلب الضعفاء من أرميا؟
+      fr: Que demandèrent les faibles à Irmiyā ?
+      en: What did the weak ask of Irmiya?
+      id: Apakah yang diminta orang-orang lemah dari Irmiya?
+    options:
+      ar:
+      - أن يدعو الله ليقبل توبتهم
+      - أن يعطيهم ذهبا
+      - أن يقودهم إلى مصر
+      - أن يبني لهم سفينة
+      fr:
+      - De prier Allah d'accepter leur repentir
+      - De leur donner de l'or
+      - De les conduire en Égypte
+      - De leur bâtir un navire
+      en:
+      - To pray to Allah to accept their repentance
+      - To give them gold
+      - To lead them to Egypt
+      - To build them a ship
+      id:
+      - Berdoa kepada Allah agar menerima tobat mereka
+      - Memberi mereka emas
+      - Membawa mereka ke Mesir
+      - Membuatkan mereka kapal
+  - block: 3
+    question:
+      ar: أين نزلت طائفة من بني إسرائيل بعد تفرقهم؟
+      fr: Où un groupe des fils d'Israël s'installa-t-il après leur dispersion ?
+      en: Where did a group of the children of Israel settle after they were scattered?
+      id: Di manakah segolongan Bani Israil menetap sesudah mereka tercerai-berai?
+    options:
+      ar:
+      - يثرب
+      - الصين
+      - الهند
+      - الأندلس
+      fr:
+      - Yathrib
+      - En Chine
+      - En Inde
+      - En al-Andalus
+      en:
+      - Yathrib
+      - China
+      - India
+      - Al-Andalus
+      id:
+      - Yatsrib
+      - Cina
+      - India
+      - Andalusia

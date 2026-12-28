@@ -1,0 +1,444 @@
+format: halaqa-anbiya/1
+prophet:
+  id: yasin
+  order: 15
+  title:
+    ar: أصحاب ياسين
+    fr: Les gens de Yā-Sīn
+    en: The people of Ya-Sin
+    id: Orang-orang Yasin
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 1, p. 229-231, Le Caire 1348 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-27'
+    license: CC-BY-SA-4.0
+episodes:
+- id: yasin.01
+  title:
+    ar: أصحاب القرية
+    fr: Les gens de la cité
+    en: The people of the town
+    id: Penduduk negeri
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 229
+    quran_refs:
+    - 36:13-29
+    text_ar: §قصة قوم يس وهم (في نسخة ومنهم أصحاب القرية) أصحاب القرية أصحاب ياسين§ قال الله تعالى ﴿وَاِضْرِبْ لَهُمْ مَثَلاً أَصْحابَ الْقَرْيَةِ إِذْ جاءَهَا الْمُرْسَلُونَ * إِذْ أَرْسَلْنا إِلَيْهِمُ اِثْنَيْنِ فَكَذَّبُوهُما فَعَزَّزْنا بِثالِثٍ فَقالُوا إِنّا إِلَيْكُمْ مُرْسَلُونَ * قالُوا ما أَنْتُمْ إِلاّ بَشَرٌ مِثْلُنا وَما أَنْزَلَ الرَّحْمنُ مِنْ شَيْءٍ إِنْ أَنْتُمْ إِلاّ تَكْذِبُونَ * قالُوا رَبُّنا يَعْلَمُ إِنّا إِلَيْكُمْ لَمُرْسَلُونَ * وَما عَلَيْنا إِلاَّ الْبَلاغُ الْمُبِينُ * قالُوا إِنّا تَطَيَّرْنا بِكُمْ لَئِنْ لَمْ تَنْتَهُوا لَنَرْجُمَنَّكُمْ وَلَيَمَسَّنَّكُمْ مِنّا عَذابٌ أَلِيمٌ * قالُوا طائِرُكُمْ مَعَكُمْ أَإِنْ ذُكِّرْتُمْ بَلْ أَنْتُمْ قَوْمٌ مُسْرِفُونَ * وَجاءَ مِنْ أَقْصَا الْمَدِينَةِ رَجُلٌ يَسْعى قالَ يا قَوْمِ اِتَّبِعُوا الْمُرْسَلِينَ * اِتَّبِعُوا مَنْ لا يَسْئَلُكُمْ أَجْراً وَهُمْ مُهْتَدُونَ * وَما لِيَ لا أَعْبُدُ الَّذِي فَطَرَنِي وَإِلَيْهِ تُرْجَعُونَ * أَأَتَّخِذُ مِنْ دُونِهِ آلِهَةً إِنْ يُرِدْنِ الرَّحْمنُ بِضُرٍّ لا تُغْنِ عَنِّي شَفاعَتُهُمْ شَيْئاً وَلا يُنْقِذُونِ * إِنِّي إِذاً لَفِي ضَلالٍ مُبِينٍ * إِنِّي آمَنْتُ بِرَبِّكُمْ فَاسْمَعُونِ * قِيلَ اُدْخُلِ الْجَنَّةَ قالَ يا لَيْتَ قَوْمِي يَعْلَمُونَ * بِما غَفَرَ لِي رَبِّي وَجَعَلَنِي مِنَ الْمُكْرَمِينَ * وَما أَنْزَلْنا عَلى قَوْمِهِ مِنْ بَعْدِهِ مِنْ جُنْدٍ مِنَ السَّماءِ وَما كُنّا مُنْزِلِينَ * إِنْ كانَتْ إِلاّ صَيْحَةً واحِدَةً فَإِذا هُمْ خامِدُونَ﴾
+    text:
+      fr: 'L''histoire du peuple de Yā-Sīn, qui sont (Dans une copie : « et parmi eux, les gens de la cité ») les gens de la cité, les gens de Yā-Sīn
+
+
+        Allah le Très-Haut a dit : {Propose-leur l''exemple des gens de la cité, quand les envoyés y vinrent. Quand Nous leur envoyâmes deux, et qu''ils les traitèrent de menteurs. Nous les renforçâmes alors d''un troisième. Ils dirent : Nous sommes envoyés vers vous. Ils dirent : Vous n''êtes que des êtres humains comme nous. Le Tout Miséricordieux n''a rien fait descendre. Vous ne faites que mentir. Ils dirent : Notre Seigneur sait que nous sommes bien envoyés vers vous. Et il ne nous incombe que de transmettre clairement. Ils dirent : Nous voyons en vous un mauvais présage. Si vous ne cessez pas, nous vous lapiderons, et un châtiment douloureux vous touchera de notre part. Ils dirent : Votre mauvais présage est avec vous. Est-ce parce qu''on vous a rappelés ? Vous êtes plutôt un peuple qui dépasse les bornes. Et du bout de la ville, un homme vint en courant. Il dit : Ô mon peuple, suivez les envoyés. Suivez ceux qui ne vous demandent pas de salaire et qui sont bien guidés. Et pourquoi n''adorerais-je pas Celui qui m''a créé et vers qui vous serez ramenés ? Prendrai-je en dehors de Lui des divinités ? Si le Tout Miséricordieux me veut du mal, leur intercession ne me servira de rien, et elles ne me sauveront pas. Je serais alors dans un égarement évident. Je crois en votre Seigneur. Écoutez-moi donc. On dit : Entre au Paradis ! Il dit : Ah, si mon peuple savait que mon Seigneur m''a pardonné et m''a mis au nombre des honorés ! Après lui, Nous ne fîmes descendre sur son peuple aucune armée du ciel, et Nous n''avions pas à en faire descendre. Ce ne fut qu''un seul cri, et les voilà éteints}.'
+      en: 'The story of the people of Ya-Sin, who are (In one copy: "and among them, the people of the town") the people of the town, the people of Ya-Sin
+
+
+        Allah the Exalted said: {Set forth to them the example of the people of the town, when the messengers came to it. When We sent to them two, and they called them liars. So We strengthened them with a third. They said: We have been sent to you. They said: You are only human beings like us. The All-Merciful has sent down nothing. You are only lying. They said: Our Lord knows that we have indeed been sent to you. And our duty is only to convey clearly. They said: We see an evil omen in you. If you do not stop, we will stone you, and a painful punishment will touch you from us. They said: Your evil omen is with you. Is it because you have been reminded? Rather, you are a people who go beyond bounds. And from the far end of the city a man came running. He said: O my people, follow the messengers. Follow those who ask no wage of you and who are rightly guided. And why should I not worship the One who created me, and to whom you will be returned? Shall I take gods besides Him? If the All-Merciful wills me harm, their intercession will avail me nothing, and they will not save me. Then I would be in evident error. I believe in your Lord. So listen to me. It was said: Enter Paradise! He said: Would that my people knew that my Lord has forgiven me and placed me among the honoured! After him We sent down no army from heaven on his people, nor were We to send any down. It was only a single cry, and there they were, extinguished}.'
+      id: 'Kisah kaum Yasin, yaitu (Dalam satu naskah: "dan di antara mereka penduduk negeri") penduduk negeri, orang-orang Yasin
+
+
+        Allah Ta''ala berfirman: {Dan buatlah bagi mereka perumpamaan penduduk negeri, ketika para utusan datang kepadanya. Ketika Kami mengutus kepada mereka dua orang, lalu mereka mendustakan keduanya. Kemudian Kami kuatkan dengan yang ketiga. Mereka berkata: Sesungguhnya kami diutus kepada kalian. Mereka berkata: Kalian hanyalah manusia seperti kami. Yang Maha Pengasih tidak menurunkan apa pun. Kalian hanyalah berdusta. Mereka berkata: Tuhan kami mengetahui bahwa kami benar-benar diutus kepada kalian. Dan kewajiban kami hanyalah menyampaikan dengan jelas. Mereka berkata: Sesungguhnya kami bernasib malang karena kalian. Jika kalian tidak berhenti, sungguh kami akan merajam kalian, dan kalian akan ditimpa siksa yang pedih dari kami. Mereka berkata: Kemalangan kalian ada bersama kalian. Apakah karena kalian diberi peringatan? Sebenarnya kalian kaum yang melampaui batas. Dan datanglah dari ujung kota seorang laki-laki dengan bergegas. Ia berkata: Wahai kaumku, ikutilah para utusan itu. Ikutilah orang yang tidak meminta upah kepada kalian, dan mereka mendapat petunjuk. Dan mengapa aku tidak menyembah Dia yang menciptakanku dan kepada-Nya kalian dikembalikan? Akankah aku mengambil sesembahan selain Dia? Jika Yang Maha Pengasih menghendaki bahaya bagiku, syafaat mereka tidak berguna sedikit pun bagiku, dan mereka tidak dapat menyelamatkanku. Sesungguhnya aku, jika demikian, berada dalam kesesatan yang nyata. Sesungguhnya aku beriman kepada Tuhan kalian. Maka dengarkanlah aku. Dikatakan: Masuklah ke surga! Ia berkata: Alangkah baiknya sekiranya kaumku mengetahui bahwa Tuhanku telah mengampuniku dan menjadikanku termasuk orang-orang yang dimuliakan! Dan sesudahnya Kami tidak menurunkan suatu pasukan pun dari langit kepada kaumnya, dan Kami tidak perlu menurunkannya. Tidak lain hanyalah satu teriakan, maka seketika itu mereka padam}.'
+  - kind: discussion
+    folded: true
+    page: 229
+    quran_refs:
+    - '36:29'
+    text_ar: اشتهر عن كثير من السلف والخلف أن هذه القرية انطاكية. رواه ابن إسحاق فيما بلغه عن ابن عباس وكعب الأحبار ووهب بن منبه وكذا روى عن بريدة بن الحصيب وعكرمة وقتادة والزهري وغيرهم قال ابن إسحاق فيما بلغه عن ابن عباس وكعب ووهب انهم قالوا وكان لها ملك اسمه انطيخس بن انطيخس وكان يعبد الأصنام فبعث الله اليه ثلاثة من الرسل وهم صادق وصدوق (في نسخة ومصدوق) وشلوم فكذبهم * وهذا ظاهر أنهم رسل من الله عز وجل وزعم قتادة أنهم كانوا رسلا من المسيح. وكذا قال ابن جرير عن وهب عن بن سليمان عن شعيب الجبائي كان اسم المرسلين الأوليين شمعون ويوحنا واسم الثالث بولس والقرية انطاكية. وهذا القول ضعيف جدا لان أهل انطاكية لما بعث اليهم المسيح ثلاثة من الحواريين كانوا أول مدينة آمنت بالمسيح في ذلك الوقت ولهذا احدى كانت المدن الأربع التي تكون فيها بتاركة النصارى وهن أنطاكية والقدس واسكندرية ورومية ثم بعدها الى القسطنطينية ولم يهلكوا وأهل هذه القرية المذكورة في القرآن أهلكوا كما قال في آخر قصتها بعد قتلهم صديق المرسلين ﴿إِنْ كانَتْ إِلاّ صَيْحَةً واحِدَةً فَإِذا هُمْ خامِدُونَ﴾ لكن إن كانت الرسل الثلاثة المذكورون في القرآن بعثوا الى أهل أنطاكية قديما فكذبوهم وأهلكهم الله ثم عمرت بعد ذلك. فلما كان في زمن المسيح آمنوا برسله اليهم فلا يمنع هذا والله أعلم. فاما القول بأن هذه القصة المذكورة في القرآن هي قصة أصحاب المسيح فضعيف لما تقدم ولأن ظاهر سياق القرآن يقتضي أن هؤلاء الرسل من عند الله.
+    text:
+      fr: 'Il est connu, chez beaucoup d''anciens et de leurs successeurs, que cette cité est Anṭākiya. Ibn Isḥāq l''a rapporté, dans ce qui lui est parvenu d''Ibn ʿAbbās, de Kaʿb al-Aḥbār et de Wahb ibn Munabbih. On l''a rapporté aussi de Burayda ibn al-Ḥuṣayb, de ʿIkrima, de Qatāda, d''az-Zuhrī et d''autres. Ibn Isḥāq a dit, dans ce qui lui est parvenu d''Ibn ʿAbbās, de Kaʿb et de Wahb, qu''ils ont dit : elle avait un roi nommé Anṭīkhus ibn Anṭīkhus, qui adorait les idoles. Allah lui envoya trois messagers, Ṣādiq, Ṣadūq (Dans une copie : et Maṣdūq) et Shalūm, et il les traita de menteurs. Il en ressort que ce sont des messagers d''Allah, Puissant et Majestueux. Qatāda a prétendu qu''ils étaient des envoyés du Messie. Ibn Jarīr a dit de même, d''après Wahb ibn Sulaymān [la source écrit « Wahb, d''après Ibn Sulaymān »], d''après Shuʿayb al-Jubbāʾī : les deux premiers envoyés se nommaient Shamʿūn et Yūḥannā, le troisième Būlus, et la cité est Anṭākiya.
+
+
+        Cet avis est très faible. Car les gens d''Anṭākiya, quand le Messie leur envoya trois des apôtres, furent la première ville qui crut au Messie en ce temps. C''est pourquoi elle fut l''une des quatre villes où se trouvent les patriarches des chrétiens : Anṭākiya, al-Quds, Alexandrie et Rome, puis, après elles, Constantinople. Et ils ne furent pas détruits, alors que les gens de cette cité mentionnée dans le Coran furent détruits, comme Il a dit à la fin de son histoire, après qu''ils eurent tué celui qui avait cru aux envoyés : {Ce ne fut qu''un seul cri, et les voilà éteints}. Mais si les trois messagers mentionnés dans le Coran furent envoyés aux gens d''Anṭākiya anciennement, que ceux-ci les traitèrent de menteurs, qu''Allah les fit périr, puis qu''elle fut repeuplée après cela, et que, du temps du Messie, ils crurent à ses envoyés vers eux, cela n''est pas impossible. Allah sait mieux.
+
+
+        Quant à dire que cette histoire mentionnée dans le Coran est celle des compagnons du Messie, c''est faible, pour ce qui a précédé et parce que l''apparent du contexte du Coran implique que ces messagers viennent d''auprès d''Allah.'
+      en: 'It is well known from many of the early and later generations that this town is Antakiya. Ibn Ishaq reported it, in what reached him from Ibn ''Abbas, Ka''b al-Ahbar and Wahb ibn Munabbih. It has likewise been reported from Burayda ibn al-Husayb, ''Ikrima, Qatada, az-Zuhri and others. Ibn Ishaq said, in what reached him from Ibn ''Abbas, Ka''b and Wahb, that they said: it had a king named Antikhus ibn Antikhus, who worshipped idols. Allah sent to him three messengers, Sadiq, Saduq (In one copy: and Masduq) and Shalum, and he called them liars. It is apparent from this that they are messengers from Allah, Mighty and Majestic. Qatada claimed that they were envoys from the Messiah. Ibn Jarir said the same, from Wahb ibn Sulayman [the source has "Wahb, from Ibn Sulayman"], from Shu''ayb al-Jubba''i: the first two envoys were named Sham''un and Yuhanna, the third Bulus, and the town is Antakiya.
+
+
+        This view is very weak. For the people of Antakiya, when the Messiah sent them three of the disciples, were the first city that believed in the Messiah at that time. That is why it was one of the four cities in which the patriarchs of the Christians are: Antakiya, al-Quds, Alexandria and Rome, then, after them, Constantinople. And they were not destroyed, whereas the people of this town mentioned in the Qur''an were destroyed, as He said at the end of its story, after they had killed the one who believed in the messengers: {It was only a single cry, and there they were, extinguished}. But if the three messengers mentioned in the Qur''an were sent to the people of Antakiya in ancient times, and they called them liars, and Allah destroyed them, then it was populated again after that, and in the time of the Messiah they believed in his envoys to them, this is not impossible. Allah knows best.
+
+
+        As for the view that this story mentioned in the Qur''an is the story of the companions of the Messiah, it is weak, because of what has preceded and because the apparent context of the Qur''an implies that these messengers are from Allah.'
+      id: 'Telah masyhur dari banyak ulama salaf dan khalaf bahwa negeri ini adalah Anthakiyah. Ibnu Ishaq meriwayatkannya dalam apa yang sampai kepadanya dari Ibnu ''Abbas, Ka''b al-Ahbar, dan Wahb bin Munabbih. Demikian pula diriwayatkan dari Buraidah bin al-Hushaib, ''Ikrimah, Qatadah, az-Zuhri, dan lainnya. Ibnu Ishaq berkata, dalam apa yang sampai kepadanya dari Ibnu ''Abbas, Ka''b, dan Wahb, bahwa mereka berkata: negeri itu mempunyai seorang raja bernama Anthikhus bin Anthikhus yang menyembah berhala. Allah mengutus kepadanya tiga rasul, yaitu Shadiq, Shaduq (Dalam satu naskah: dan Mashduq), dan Syalum, lalu ia mendustakan mereka. Yang tampak dari ini, mereka adalah rasul-rasul dari Allah ''Azza wa Jalla. Qatadah mengklaim bahwa mereka utusan dari al-Masih. Demikian pula Ibnu Jarir berkata, dari Wahb bin Sulaiman [dalam sumber tertulis "Wahb, dari Ibnu Sulaiman"], dari Syu''aib al-Jubba''i: nama dua utusan yang pertama adalah Syam''un dan Yuhanna, nama yang ketiga Bulus, dan negeri itu Anthakiyah.
+
+
+        Pendapat ini sangat lemah. Karena penduduk Anthakiyah, ketika al-Masih mengutus kepada mereka tiga orang hawari, adalah kota pertama yang beriman kepada al-Masih pada waktu itu. Karena itu ia salah satu dari empat kota tempat para patriark Nasrani berada, yaitu Anthakiyah, al-Quds, Iskandariyah, dan Roma, kemudian sesudahnya Konstantinopel. Dan mereka tidak dibinasakan, sedangkan penduduk negeri yang disebutkan dalam Al-Qur''an ini dibinasakan, sebagaimana Dia berfirman di akhir kisahnya, setelah mereka membunuh orang yang membenarkan para utusan: {Tidak lain hanyalah satu teriakan, maka seketika itu mereka padam}. Tetapi jika ketiga rasul yang disebutkan dalam Al-Qur''an itu diutus kepada penduduk Anthakiyah pada masa dahulu, lalu mereka mendustakannya dan Allah membinasakan mereka, kemudian negeri itu dimakmurkan lagi sesudah itu, dan pada zaman al-Masih mereka beriman kepada utusan-utusannya kepada mereka, maka hal ini tidak mustahil. Allah lebih mengetahui.
+
+
+        Adapun pendapat bahwa kisah yang disebutkan dalam Al-Qur''an ini adalah kisah para pengikut al-Masih, itu lemah karena apa yang telah lalu dan karena lahiriah konteks Al-Qur''an mengharuskan bahwa para rasul ini dari sisi Allah.'
+  quiz:
+  - block: 0
+    question:
+      ar: كم رسولا أرسل إلى أصحاب القرية؟
+      fr: Combien de messagers furent envoyés aux gens de la cité ?
+      en: How many messengers were sent to the people of the town?
+      id: Berapa rasul yang diutus kepada penduduk negeri itu?
+    options:
+      ar:
+      - ثلاثة
+      - واحد
+      - أربعة
+      - سبعة
+      fr:
+      - Trois
+      - Un
+      - Quatre
+      - Sept
+      en:
+      - Three
+      - One
+      - Four
+      - Seven
+      id:
+      - Tiga
+      - Satu
+      - Empat
+      - Tujuh
+  - block: 0
+    question:
+      ar: كيف أهلك أهل القرية؟
+      fr: Comment les gens de la cité périrent-ils ?
+      en: How were the people of the town destroyed?
+      id: Bagaimana penduduk negeri itu dibinasakan?
+    options:
+      ar:
+      - بصيحة واحدة
+      - بالطوفان
+      - بالريح
+      - بالغرق في البحر
+      fr:
+      - Par un seul cri
+      - Par le déluge
+      - Par le vent
+      - Noyés dans la mer
+      en:
+      - By a single cry
+      - By the flood
+      - By the wind
+      - Drowned in the sea
+      id:
+      - Dengan satu teriakan
+      - Dengan banjir besar
+      - Dengan angin
+      - Tenggelam di laut
+  - block: 0
+    question:
+      ar: من أين جاء الرجل الذي نصح قومه؟
+      fr: D'où vint l'homme qui conseilla son peuple ?
+      en: From where did the man who counselled his people come?
+      id: Dari mana datangnya laki-laki yang menasihati kaumnya?
+    options:
+      ar:
+      - من أقصا المدينة
+      - من مصر
+      - من البحر
+      - من الجبل
+      fr:
+      - Du bout de la ville
+      - D'Égypte
+      - De la mer
+      - De la montagne
+      en:
+      - From the far end of the city
+      - From Egypt
+      - From the sea
+      - From the mountain
+      id:
+      - Dari ujung kota
+      - Dari Mesir
+      - Dari laut
+      - Dari gunung
+- id: yasin.02
+  title:
+    ar: ثلاثة مرسلون
+    fr: Les trois envoyés
+    en: The three messengers
+    id: Tiga utusan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 230
+    quran_refs:
+    - '36:13'
+    - '36:13'
+    - 36:13-14
+    - '36:14'
+    - '36:17'
+    - '36:18'
+    - '36:18'
+    - '36:18'
+    - '36:19'
+    - '36:19'
+    - '36:19'
+    text_ar: قال الله تعالى ﴿وَاِضْرِبْ لَهُمْ مَثَلاً﴾ يعنى لقومك يا محمد ﴿أَصْحابَ الْقَرْيَةِ﴾ يعنى المدينة ﴿إِذْ جاءَهَا الْمُرْسَلُونَ * إِذْ أَرْسَلْنا إِلَيْهِمُ اِثْنَيْنِ فَكَذَّبُوهُما فَعَزَّزْنا بِثالِثٍ﴾ أي أيدناهما بثالث في الرسالة ﴿فَقالُوا إِنّا إِلَيْكُمْ مُرْسَلُونَ﴾ فردوا عليهم بأنهم بشر مثلهم كما قالت الأمم الكافرة لرسلهم يستبعدون أن يبعث الله نبيا بشريا فأجابوهم بأن الله يعلم أنا رسله إليكم ولو كنا كذبنا عليه لعاقبنا وانتقم منا أشد الانتقام ﴿وَما عَلَيْنا إِلاَّ الْبَلاغُ الْمُبِينُ﴾ أي إنما علينا أي نبلغكم ما أرسلنا به إليكم والله هو الّذي يهدى من يشاء ويضل من يشاء ﴿قالُوا إِنّا تَطَيَّرْنا بِكُمْ﴾ أي تشاءمنا بما جئتمونا به ﴿لَئِنْ لَمْ تَنْتَهُوا لَنَرْجُمَنَّكُمْ﴾ بالمقال وقيل بالفعال ويؤيد الأول قوله ﴿وَلَيَمَسَّنَّكُمْ مِنّا عَذابٌ أَلِيمٌ﴾ فوعدوهم بالقتل والإهانة. ﴿قالُوا طائِرُكُمْ مَعَكُمْ﴾ أي مردود عليكم ﴿أَإِنْ ذُكِّرْتُمْ﴾ أي بسبب أنا ذكرناكم بالهدى ودعوناكم اليه توعدتمونا بالقتل والإهانة ﴿بَلْ أَنْتُمْ قَوْمٌ مُسْرِفُونَ﴾ أي لا تقبلون الحق ولا تريدونه.
+    text:
+      fr: 'Allah le Très-Haut a dit : {Propose-leur l''exemple}, c''est-à-dire à ton peuple, ô Muḥammad, {des gens de la cité}, c''est-à-dire de la ville, {quand les envoyés y vinrent. Quand Nous leur envoyâmes deux, et qu''ils les traitèrent de menteurs. Nous les renforçâmes alors d''un troisième}, c''est-à-dire que Nous les soutînmes tous deux d''un troisième dans le message. {Ils dirent : Nous sommes envoyés vers vous}. Ils leur répliquèrent qu''ils étaient des êtres humains comme eux, comme l''ont dit les peuples mécréants à leurs messagers, trouvant invraisemblable qu''Allah envoie un prophète humain. Ils leur répondirent qu''Allah sait que nous sommes Ses messagers vers vous, et que, si nous avions menti sur Lui, Il nous aurait punis et se serait vengé de nous de la plus dure façon. {Et il ne nous incombe que de transmettre clairement}, c''est-à-dire qu''il nous incombe seulement de vous transmettre ce avec quoi nous avons été envoyés vers vous ; Allah est Celui qui guide qui Il veut et laisse s''égarer qui Il veut.
+
+
+        {Ils dirent : Nous voyons en vous un mauvais présage}, c''est-à-dire que nous tenons pour funeste ce que vous nous avez apporté. {Si vous ne cessez pas, nous vous lapiderons}, par la parole ; et l''on a dit : par l''acte. Le premier avis est appuyé par Sa parole {et un châtiment douloureux vous touchera de notre part} : ils les menacèrent donc de mort et d''humiliation. {Ils dirent : Votre mauvais présage est avec vous}, c''est-à-dire qu''il est retourné contre vous. {Est-ce parce qu''on vous a rappelés ?}, c''est-à-dire : parce que nous vous avons rappelé la bonne direction et vous y avons appelés, vous nous avez menacés de mort et d''humiliation ? {Vous êtes plutôt un peuple qui dépasse les bornes}, c''est-à-dire que vous n''acceptez pas la vérité et ne la voulez pas.'
+      en: 'Allah the Exalted said: {Set forth to them the example}, that is, to your people, O Muhammad, {of the people of the town}, that is, the city, {when the messengers came to it. When We sent to them two, and they called them liars. So We strengthened them with a third}, that is, We supported the two of them with a third in the message. {They said: We have been sent to you}. They answered them that they were human beings like themselves, as the disbelieving peoples said to their messengers, finding it unlikely that Allah should send a human prophet. They replied to them that Allah knows that we are His messengers to you, and that had we lied about Him, He would have punished us and taken vengeance on us in the severest way. {And our duty is only to convey clearly}, that is, our duty is only to convey to you what we have been sent with to you; Allah is the One who guides whom He wills and leaves to stray whom He wills.
+
+
+        {They said: We see an evil omen in you}, that is, we take as ill-omened what you have brought us. {If you do not stop, we will stone you}, with words; and it was said: with deeds. The first is supported by His words {and a painful punishment will touch you from us}: so they threatened them with death and humiliation. {They said: Your evil omen is with you}, that is, it is turned back on you. {Is it because you have been reminded?}, that is: because we reminded you of guidance and called you to it, you threatened us with death and humiliation? {Rather, you are a people who go beyond bounds}, that is, you do not accept the truth and do not want it.'
+      id: 'Allah Ta''ala berfirman: {Dan buatlah bagi mereka perumpamaan}, yaitu bagi kaummu, wahai Muhammad, {penduduk negeri}, yaitu kota, {ketika para utusan datang kepadanya. Ketika Kami mengutus kepada mereka dua orang, lalu mereka mendustakan keduanya. Kemudian Kami kuatkan dengan yang ketiga}, yaitu Kami dukung keduanya dengan yang ketiga dalam risalah. {Mereka berkata: Sesungguhnya kami diutus kepada kalian}. Mereka membantahnya bahwa mereka manusia seperti mereka, sebagaimana dikatakan umat-umat kafir kepada rasul-rasul mereka, menganggap mustahil Allah mengutus seorang nabi dari kalangan manusia. Para rasul menjawab mereka bahwa Allah mengetahui bahwa kami adalah rasul-rasul-Nya kepada kalian, dan seandainya kami berdusta atas-Nya, niscaya Dia menghukum kami dan membalas kami dengan pembalasan yang paling keras. {Dan kewajiban kami hanyalah menyampaikan dengan jelas}, yaitu kewajiban kami hanyalah menyampaikan kepada kalian apa yang kami diutus dengannya kepada kalian; Allah-lah yang memberi petunjuk kepada siapa yang Dia kehendaki dan membiarkan sesat siapa yang Dia kehendaki.
+
+
+        {Mereka berkata: Sesungguhnya kami bernasib malang karena kalian}, yaitu kami menganggap sial apa yang kalian bawa kepada kami. {Jika kalian tidak berhenti, sungguh kami akan merajam kalian}, dengan ucapan; dan dikatakan: dengan perbuatan. Yang pertama dikuatkan oleh firman-Nya {dan kalian akan ditimpa siksa yang pedih dari kami}: maka mereka mengancam mereka dengan pembunuhan dan penghinaan. {Mereka berkata: Kemalangan kalian ada bersama kalian}, yaitu dikembalikan kepada kalian. {Apakah karena kalian diberi peringatan?}, yaitu: karena kami mengingatkan kalian kepada petunjuk dan menyeru kalian kepadanya, kalian mengancam kami dengan pembunuhan dan penghinaan? {Sebenarnya kalian kaum yang melampaui batas}, yaitu kalian tidak menerima kebenaran dan tidak menghendakinya.'
+  quiz:
+  - block: 0
+    question:
+      ar: بم رد أهل القرية على الرسل؟
+      fr: Que répliquèrent les gens de la cité aux messagers ?
+      en: What did the people of the town answer the messengers?
+      id: Apa jawaban penduduk negeri kepada para rasul?
+    options:
+      ar:
+      - أنتم بشر مثلنا
+      - نؤمن بكم
+      - أمهلونا سنة
+      - لا نفهم لغتكم
+      fr:
+      - Vous êtes des êtres humains comme nous
+      - Nous croyons en vous
+      - Donnez-nous un an
+      - Nous ne comprenons pas votre langue
+      en:
+      - You are human beings like us
+      - We believe in you
+      - Give us a year
+      - We do not understand your language
+      id:
+      - Kalian manusia seperti kami
+      - Kami beriman kepada kalian
+      - Beri kami waktu setahun
+      - Kami tidak mengerti bahasa kalian
+  - block: 0
+    question:
+      ar: ما الذي على الرسل كما قالوا؟
+      fr: Selon leur parole, qu'incombe-t-il aux messagers ?
+      en: By their own words, what is the messengers' duty?
+      id: Menurut ucapan mereka, apa kewajiban para rasul?
+    options:
+      ar:
+      - البلاغ المبين
+      - جمع المال
+      - بناء المدن
+      - حكم القرية
+      fr:
+      - Transmettre clairement
+      - Amasser des biens
+      - Bâtir des villes
+      - Gouverner la cité
+      en:
+      - To convey clearly
+      - To gather wealth
+      - To build cities
+      - To rule the town
+      id:
+      - Menyampaikan dengan jelas
+      - Mengumpulkan harta
+      - Membangun kota
+      - Memerintah negeri
+  - block: 0
+    question:
+      ar: بماذا هدد أهل القرية الرسل؟
+      fr: De quoi les gens de la cité menacèrent-ils les messagers ?
+      en: With what did the people of the town threaten the messengers?
+      id: Dengan apa penduduk negeri mengancam para rasul?
+    options:
+      ar:
+      - بالرجم والعذاب
+      - بالغرامة
+      - بقطع الماء
+      - بحرق كتبهم
+      fr:
+      - De les lapider et de les châtier
+      - D'une amende
+      - De leur couper l'eau
+      - De brûler leurs livres
+      en:
+      - With stoning and punishment
+      - With a fine
+      - With cutting off their water
+      - With burning their books
+      id:
+      - Dengan rajam dan siksa
+      - Dengan denda
+      - Dengan memutus air
+      - Dengan membakar kitab mereka
+- id: yasin.03
+  title:
+    ar: رجل يسعى
+    fr: L'homme venu du bout de la ville
+    en: The man from the far end of the city
+    id: Laki-laki dari ujung kota
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 230
+    quran_refs:
+    - '36:20'
+    - 36:20-21
+    - '36:24'
+    - '36:25'
+    text_ar: وقوله تعالى ﴿وَجاءَ مِنْ أَقْصَا الْمَدِينَةِ رَجُلٌ يَسْعى﴾ يعنى لنصرة الرسل وإظهار الايمان بهم ﴿قالَ يا قَوْمِ اِتَّبِعُوا الْمُرْسَلِينَ * اِتَّبِعُوا مَنْ لا يَسْئَلُكُمْ أَجْراً وَهُمْ مُهْتَدُونَ﴾ أي يدعونكم الى الحق المحض بلا أجرة ولا جعاله. ثم دعاهم الى عبادة الله وحده لا شريك له ونهاهم عن عبادة ما سواه مما لا ينفع شيئا لا في الدنيا ولا في الآخرة ﴿إِنِّي إِذاً لَفِي ضَلالٍ مُبِينٍ﴾ أي إن تركت عبادة الله وعبدت معه ما سواه * ثم قال مخاطبا للرسل ﴿إِنِّي آمَنْتُ بِرَبِّكُمْ فَاسْمَعُونِ﴾ قيل فاستمعوا مقالتي واشهدوا لي بها عند ربكم. وقيل معناه فاسمعوا يا قومي إيماني برسل الله جهرة. فعند ذلك قتلوه. قيل رجما. وقيل عضا وقيل وثبوا اليه وثبة رجل واحد فقتلوه *
+    text:
+      fr: 'Et la parole du Très-Haut {Et du bout de la ville, un homme vint en courant}, c''est-à-dire pour secourir les messagers et montrer sa foi en eux. {Il dit : Ô mon peuple, suivez les envoyés. Suivez ceux qui ne vous demandent pas de salaire et qui sont bien guidés}, c''est-à-dire qu''ils vous appellent à la vérité pure, sans salaire ni rétribution. Puis il les appela à adorer Allah seul, sans associé, et leur interdit d''adorer ce qui est en dehors de Lui et ne sert à rien, ni en ce monde ni dans l''au-delà. {Je serais alors dans un égarement évident}, c''est-à-dire si je délaissais l''adoration d''Allah et adorais avec Lui autre que Lui. Puis il dit, s''adressant aux messagers : {Je crois en votre Seigneur. Écoutez-moi donc}. On a dit : écoutez ma parole et témoignez-en pour moi auprès de votre Seigneur. On a dit que son sens est : écoutez donc, ô mon peuple, ma foi dans les messagers d''Allah, à voix haute. Alors ils le tuèrent. On a dit : par lapidation. On a dit : par morsures. On a dit : ils bondirent sur lui comme un seul homme et le tuèrent.'
+      en: 'And the words of the Exalted {And from the far end of the city a man came running}, that is, to support the messengers and show his faith in them. {He said: O my people, follow the messengers. Follow those who ask no wage of you and who are rightly guided}, that is, they call you to the pure truth, without wage or payment. Then he called them to worship Allah alone, without partner, and forbade them to worship what is other than Him, which avails nothing, neither in this world nor in the hereafter. {Then I would be in evident error}, that is, if I left the worship of Allah and worshipped with Him what is other than Him. Then he said, addressing the messengers: {I believe in your Lord. So listen to me}. It was said: listen to my words and bear witness to them for me before your Lord. It was said that its meaning is: so hear, O my people, my faith in the messengers of Allah, openly. Then they killed him. It was said: by stoning. It was said: by biting. It was said: they sprang upon him as one man and killed him.'
+      id: 'Dan firman Allah Ta''ala {Dan datanglah dari ujung kota seorang laki-laki dengan bergegas}, yaitu untuk menolong para rasul dan menampakkan iman kepada mereka. {Ia berkata: Wahai kaumku, ikutilah para utusan itu. Ikutilah orang yang tidak meminta upah kepada kalian, dan mereka mendapat petunjuk}, yaitu mereka menyeru kalian kepada kebenaran yang murni tanpa upah dan tanpa bayaran. Kemudian ia menyeru mereka menyembah Allah semata, tiada sekutu bagi-Nya, dan melarang mereka menyembah selain-Nya yang tidak berguna sedikit pun, baik di dunia maupun di akhirat. {Sesungguhnya aku, jika demikian, berada dalam kesesatan yang nyata}, yaitu jika aku meninggalkan penyembahan kepada Allah dan menyembah selain-Nya bersama-Nya. Kemudian ia berkata kepada para rasul: {Sesungguhnya aku beriman kepada Tuhan kalian. Maka dengarkanlah aku}. Dikatakan: maka dengarkanlah ucapanku dan bersaksilah untukku dengannya di sisi Tuhan kalian. Dikatakan maknanya: maka dengarkanlah, wahai kaumku, imanku kepada para rasul Allah dengan terang-terangan. Ketika itu mereka membunuhnya. Dikatakan: dengan rajam. Dikatakan: dengan gigitan. Dikatakan: mereka melompat menyerangnya serentak seperti satu orang lalu membunuhnya.'
+  - kind: variant
+    folded: true
+    page: 230
+    quran_refs: []
+    text_ar: وحكى ابن إسحاق عن بعض أصحابه عن ابن مسعود قال وطئوه بأرجلهم حتى أخرجوا قصبته. وقد روى الثوري عن عاصم الأحول عن أبى مجلز كان اسم هذا الرجل حبيب بن مري * ثم قيل كان نجارا وقيل حبالا. وقيل إسكافا. وقيل قصارا وقيل كان يتعبد في غار هناك فالله أعلم وعن ابن عباس كان حبيب النجار قد أسرع فيه الجذام وكان كثير الصدقة قتله قومه.
+    text:
+      fr: 'Ibn Isḥāq a rapporté, d''après un de ses compagnons, d''après Ibn Masʿūd, qui a dit : ils le piétinèrent jusqu''à faire sortir ses entrailles. Ath-Thawrī a rapporté, d''après ʿĀṣim al-Aḥwal, d''après Abū Mijlaz : le nom de cet homme était Ḥabīb ibn Murrī. Puis on a dit : il était charpentier. On a dit : cordier. On a dit : cordonnier. On a dit : foulon. On a dit : il adorait Allah dans une grotte, là-bas. Allah sait mieux. Et d''Ibn ʿAbbās : Ḥabīb le charpentier était rongé par la lèpre et faisait beaucoup d''aumônes ; son peuple le tua.'
+      en: 'Ibn Ishaq related, from one of his companions, from Ibn Mas''ud, who said: they trampled him with their feet until they brought out his entrails. Ath-Thawri reported, from ''Asim al-Ahwal, from Abu Mijlaz: the name of this man was Habib ibn Murri. Then it was said: he was a carpenter. It was said: a rope maker. It was said: a shoemaker. It was said: a fuller. It was said: he used to worship in a cave there. Allah knows best. And from Ibn ''Abbas: Habib the carpenter was being eaten away by leprosy and gave much charity; his people killed him.'
+      id: 'Ibnu Ishaq menceritakan dari sebagian sahabatnya, dari Ibnu Mas''ud, ia berkata: mereka menginjak-injaknya dengan kaki mereka hingga mengeluarkan isi perutnya. Ats-Tsauri meriwayatkan, dari ''Ashim al-Ahwal, dari Abu Mijlaz: nama laki-laki ini Habib bin Murri. Kemudian dikatakan: ia tukang kayu. Dikatakan: pembuat tali. Dikatakan: tukang sepatu. Dikatakan: tukang penatu. Dikatakan: ia beribadah di sebuah gua di sana. Allah lebih mengetahui. Dan dari Ibnu ''Abbas: Habib si tukang kayu telah digerogoti kusta dan banyak bersedekah; kaumnya membunuhnya.'
+  - kind: text
+    folded: false
+    page: 230
+    quran_refs:
+    - '36:26'
+    - 36:26-27
+    - '36:20'
+    - 36:26-27
+    - 36:26-27
+    - '36:29'
+    text_ar: ولهذا قال تعالى ﴿اُدْخُلِ الْجَنَّةَ﴾ يعنى لما قتله قومه أدخله الله الجنة فلما رأى فيها من النضرة والسرور ﴿قالَ يا لَيْتَ قَوْمِي يَعْلَمُونَ * بِما غَفَرَ لِي رَبِّي وَجَعَلَنِي مِنَ الْمُكْرَمِينَ﴾ يعنى ليؤمنوا بما آمنت به فيحصل لهم ما حصل لي قال ابن عباس نصح قومه في حياته ﴿يا قَوْمِ اِتَّبِعُوا الْمُرْسَلِينَ﴾ وبعد مماته ﴿يا لَيْتَ قَوْمِي يَعْلَمُونَ * بِما غَفَرَ لِي رَبِّي وَجَعَلَنِي مِنَ الْمُكْرَمِينَ﴾ رواه ابن أبى حاتم وكذلك قال قتادة لا يلقى المؤمن الا ناصحا لا يلقى غاشا لما عاين ما عاين من كرامة الله ﴿يا لَيْتَ قَوْمِي يَعْلَمُونَ * بِما غَفَرَ لِي رَبِّي وَجَعَلَنِي مِنَ الْمُكْرَمِينَ﴾ تمنى والله أن يعلم قومه بما عاين من كرامة الله وما هو عليه قال قتادة فلا والله ما عاتب الله قومه بعد قتله ﴿إِنْ كانَتْ إِلاّ صَيْحَةً واحِدَةً فَإِذا هُمْ خامِدُونَ﴾
+    text:
+      fr: 'C''est pourquoi le Très-Haut a dit : {Entre au Paradis !}, c''est-à-dire que, quand son peuple l''eut tué, Allah le fit entrer au Paradis. Quand il y vit la splendeur et la joie, {il dit : Ah, si mon peuple savait que mon Seigneur m''a pardonné et m''a mis au nombre des honorés !}, c''est-à-dire : pour qu''ils croient à ce à quoi j''ai cru et obtiennent ce que j''ai obtenu. Ibn ʿAbbās a dit : il conseilla son peuple de son vivant : {Ô mon peuple, suivez les envoyés}, et après sa mort : {Ah, si mon peuple savait que mon Seigneur m''a pardonné et m''a mis au nombre des honorés !} Ibn Abī Ḥātim l''a rapporté. Qatāda a dit de même : on ne trouve le croyant que bon conseiller, on ne le trouve pas trompeur. Quand il vit ce qu''il vit de l''honneur d''Allah : {Ah, si mon peuple savait que mon Seigneur m''a pardonné et m''a mis au nombre des honorés !} Il souhaita, par Allah, que son peuple sache ce qu''il voyait de l''honneur d''Allah et l''état où il était. Qatāda a dit : non, par Allah, Allah ne fit pas de reproches à son peuple après sa mort : {Ce ne fut qu''un seul cri, et les voilà éteints}.'
+      en: 'That is why the Exalted said: {Enter Paradise!}, that is, when his people had killed him, Allah admitted him to Paradise. When he saw in it the radiance and joy, {he said: Would that my people knew that my Lord has forgiven me and placed me among the honoured!}, that is: so that they would believe in what I believed in and obtain what I have obtained. Ibn ''Abbas said: he counselled his people in his life: {O my people, follow the messengers}, and after his death: {Would that my people knew that my Lord has forgiven me and placed me among the honoured!} Ibn Abi Hatim reported it. Qatada said likewise: one finds the believer only a sincere counsellor, one does not find him a deceiver. When he saw what he saw of the honour from Allah: {Would that my people knew that my Lord has forgiven me and placed me among the honoured!} He wished, by Allah, that his people knew what he saw of the honour from Allah and the state he was in. Qatada said: no, by Allah, Allah did not reproach his people after he was killed: {It was only a single cry, and there they were, extinguished}.'
+      id: 'Karena itu Allah Ta''ala berfirman: {Masuklah ke surga!}, yaitu ketika kaumnya membunuhnya, Allah memasukkannya ke surga. Ketika ia melihat di dalamnya keindahan dan kegembiraan, {ia berkata: Alangkah baiknya sekiranya kaumku mengetahui bahwa Tuhanku telah mengampuniku dan menjadikanku termasuk orang-orang yang dimuliakan!}, yaitu agar mereka beriman kepada apa yang aku imani sehingga mereka memperoleh apa yang aku peroleh. Ibnu ''Abbas berkata: ia menasihati kaumnya semasa hidupnya: {Wahai kaumku, ikutilah para utusan itu}, dan setelah matinya: {Alangkah baiknya sekiranya kaumku mengetahui bahwa Tuhanku telah mengampuniku dan menjadikanku termasuk orang-orang yang dimuliakan!} Ibnu Abi Hatim meriwayatkannya. Demikian pula Qatadah berkata: tidaklah orang mukmin ditemui kecuali sebagai pemberi nasihat, tidak ditemui sebagai penipu. Ketika ia menyaksikan apa yang ia saksikan dari kemuliaan Allah: {Alangkah baiknya sekiranya kaumku mengetahui bahwa Tuhanku telah mengampuniku dan menjadikanku termasuk orang-orang yang dimuliakan!} Ia berangan-angan, demi Allah, agar kaumnya mengetahui apa yang ia saksikan dari kemuliaan Allah dan keadaannya. Qatadah berkata: tidak, demi Allah, Allah tidak mencela kaumnya setelah ia dibunuh: {Tidak lain hanyalah satu teriakan, maka seketika itu mereka padam}.'
+  - kind: text
+    folded: false
+    page: 231
+    quran_refs:
+    - '36:28'
+    - '36:28'
+    - '36:29'
+    text_ar: وقوله تعالى ﴿وَما أَنْزَلْنا عَلى قَوْمِهِ مِنْ بَعْدِهِ مِنْ جُنْدٍ مِنَ السَّماءِ وَما كُنّا مُنْزِلِينَ﴾ أي ما احتجنا في الانتقام منهم الى إنزال جند من السماء عليهم. هذا معنى ما رواه ابن إسحاق عن بعض أصحابه عن ابن مسعود * قال مجاهد وقتادة وما أنزل عليهم جندا أي رسالة أخرى قال ابن جرير والأول أولى قلت وأقوى ولهذا قال ﴿وَما كُنّا مُنْزِلِينَ﴾ أي وما كنا نحتاج في الانتقام الى هذا حين كذبوا رسلنا وقتلوا ولينا ﴿إِنْ كانَتْ إِلاّ صَيْحَةً واحِدَةً فَإِذا هُمْ خامِدُونَ﴾ قال المفسرون بعث الله اليهم جبريل عليه السلام فأخذ بعضادتي الباب الّذي لبلدهم ثم صاح بهم صيحة واحدة فاذاهم خامدون أي قد أخمدت أصواتهم وسكنت حركاتهم ولم يبق منهم عين تطرف.
+    text:
+      fr: 'Et la parole du Très-Haut {Après lui, Nous ne fîmes descendre sur son peuple aucune armée du ciel, et Nous n''avions pas à en faire descendre}, c''est-à-dire que Nous n''eûmes pas besoin, pour Nous venger d''eux, de faire descendre sur eux une armée du ciel. C''est le sens de ce qu''a rapporté Ibn Isḥāq, d''après un de ses compagnons, d''après Ibn Masʿūd. Mujāhid et Qatāda ont dit : Il ne fit pas descendre sur eux d''armée, c''est-à-dire un autre message. Ibn Jarīr a dit : le premier avis est préférable. Je dis : et plus fort. C''est pourquoi Il a dit : {et Nous n''avions pas à en faire descendre}, c''est-à-dire que Nous n''avions pas besoin de cela pour la vengeance, quand ils traitèrent Nos messagers de menteurs et tuèrent Notre allié. {Ce ne fut qu''un seul cri, et les voilà éteints}. Les commentateurs ont dit : Allah leur envoya Jibrīl, sur lui la paix. Il saisit les deux montants de la porte de leur ville, puis poussa contre eux un seul cri, et les voilà éteints, c''est-à-dire que leurs voix s''étaient tues et leurs mouvements arrêtés, et qu''il ne restait parmi eux pas un œil qui cillât.'
+      en: 'And the words of the Exalted {After him We sent down no army from heaven on his people, nor were We to send any down}, that is, We did not need, in taking vengeance on them, to send down an army from heaven on them. This is the meaning of what Ibn Ishaq reported, from one of his companions, from Ibn Mas''ud. Mujahid and Qatada said: He did not send down on them an army, that is, another message. Ibn Jarir said: the first is preferable. I say: and stronger. That is why He said: {nor were We to send any down}, that is, We had no need of this for vengeance, when they called Our messengers liars and killed Our ally. {It was only a single cry, and there they were, extinguished}. The commentators said: Allah sent to them Jibril, upon him be peace. He took hold of the two posts of the gate of their town, then gave a single cry at them, and there they were, extinguished, that is, their voices were silenced and their movements stilled, and there remained among them not an eye that blinked.'
+      id: 'Dan firman Allah Ta''ala {Dan sesudahnya Kami tidak menurunkan suatu pasukan pun dari langit kepada kaumnya, dan Kami tidak perlu menurunkannya}, yaitu Kami tidak membutuhkan, dalam membalas mereka, untuk menurunkan pasukan dari langit atas mereka. Ini makna dari apa yang diriwayatkan Ibnu Ishaq dari sebagian sahabatnya, dari Ibnu Mas''ud. Mujahid dan Qatadah berkata: Dia tidak menurunkan pasukan atas mereka, yaitu risalah yang lain. Ibnu Jarir berkata: yang pertama lebih utama. Aku berkata: dan lebih kuat. Karena itu Dia berfirman: {dan Kami tidak perlu menurunkannya}, yaitu Kami tidak membutuhkan hal ini dalam pembalasan ketika mereka mendustakan rasul-rasul Kami dan membunuh wali Kami. {Tidak lain hanyalah satu teriakan, maka seketika itu mereka padam}. Para ahli tafsir berkata: Allah mengutus kepada mereka Jibril ''alaihissalam. Ia memegang kedua tiang pintu negeri mereka, kemudian berteriak kepada mereka dengan satu teriakan, maka seketika itu mereka padam, yaitu suara mereka telah dibungkam dan gerakan mereka terhenti, dan tidak tersisa dari mereka satu mata pun yang berkedip.'
+  - kind: discussion
+    folded: true
+    page: 231
+    quran_refs: []
+    text_ar: وهذا كله مما يدل على أن هذه القرية ليست أنطاكية لأن هؤلاء أهلكوا بتكذيبهم رسل الله اليهم وأهل أنطاكية آمنوا واتبعوا رسل المسيح من الحواريين اليهم فلهذا قيل إن أنطاكية أول مدينة آمنت بالمسيح * فأما الحديث الّذي رواه الطبراني من حديث حسين الأشقري عن سفيان بن عيينة عن ابن أبى نجيح عن مجاهد عن ابن عباس عن النبي ﷺ قال (السبق ثلاثة فالسابق الى موسى يوشع بن نون والسابق الى عيسى صاحب يس والسابق الى محمد على ابن أبى طالب) فإنه حديث لا يثبت لأن حسينا هذا متروك وشيعي من الغلاة وتفرده بهذا مما يدل على ضعفه بالكلية والله أعلم *
+    text:
+      fr: 'Tout cela prouve que cette cité n''est pas Anṭākiya, car ceux-là furent détruits pour avoir traité de menteurs les messagers d''Allah vers eux, alors que les gens d''Anṭākiya crurent et suivirent les envoyés du Messie vers eux, parmi les apôtres. C''est pourquoi on a dit : Anṭākiya est la première ville qui crut au Messie.
+
+
+        Quant au hadith qu''a rapporté aṭ-Ṭabarānī, du hadith de Ḥusayn al-Ashqarī, d''après Sufyān ibn ʿUyayna, d''après Ibn Abī Najīḥ, d''après Mujāhid, d''après Ibn ʿAbbās, d''après le Prophète, qu''Allah prie sur lui et le salue, qui a dit : « Les devanciers sont trois : le devancier vers Mūsā est Yūshaʿ ibn Nūn, le devancier vers ʿĪsā est l''homme de Yā-Sīn, et le devancier vers Muḥammad est ʿAlī ibn Abī Ṭālib », c''est un hadith qui n''est pas établi. Car ce Ḥusayn est délaissé, et c''est un chiite parmi les outranciers. Qu''il soit seul à le rapporter prouve qu''il est entièrement faible. Allah sait mieux.'
+      en: 'All of this shows that this town is not Antakiya, for these were destroyed for calling the messengers of Allah to them liars, whereas the people of Antakiya believed and followed the envoys of the Messiah to them, from among the disciples. That is why it was said: Antakiya is the first city that believed in the Messiah.
+
+
+        As for the hadith that at-Tabarani reported, from the hadith of Husayn al-Ashqari, from Sufyan ibn ''Uyayna, from Ibn Abi Najih, from Mujahid, from Ibn ''Abbas, from the Prophet, may Allah bless him and grant him peace, who said: "The foremost are three: the foremost to Musa is Yusha'' ibn Nun, the foremost to ''Isa is the man of Ya-Sin, and the foremost to Muhammad is ''Ali ibn Abi Talib", it is a hadith that is not established. For this Husayn is abandoned, and he is a Shi''i of the extremists. That he alone reports it shows that it is entirely weak. Allah knows best.'
+      id: 'Semua ini termasuk yang menunjukkan bahwa negeri ini bukan Anthakiyah, karena mereka ini dibinasakan disebabkan mendustakan rasul-rasul Allah kepada mereka, sedangkan penduduk Anthakiyah beriman dan mengikuti utusan-utusan al-Masih kepada mereka dari kalangan hawari. Karena itu dikatakan: Anthakiyah adalah kota pertama yang beriman kepada al-Masih.
+
+
+        Adapun hadis yang diriwayatkan ath-Thabarani dari hadis Husain al-Asyqari, dari Sufyan bin ''Uyainah, dari Ibnu Abi Najih, dari Mujahid, dari Ibnu ''Abbas, dari Nabi shallallahu ''alaihi wa sallam, beliau bersabda: "Orang-orang yang terdahulu ada tiga: yang terdahulu kepada Musa adalah Yusya'' bin Nun, yang terdahulu kepada ''Isa adalah orang Yasin itu, dan yang terdahulu kepada Muhammad adalah ''Ali bin Abi Thalib", itu hadis yang tidak tetap. Karena Husain ini matruk dan seorang Syi''ah dari golongan yang ekstrem. Kesendiriannya dalam meriwayatkan ini termasuk yang menunjukkan kelemahannya secara keseluruhan. Allah lebih mengetahui.'
+  quiz:
+  - block: 0
+    question:
+      ar: ما الذي لا يسأله المرسلون كما قال الرجل؟
+      fr: Selon l'homme, que ne demandent pas les envoyés ?
+      en: According to the man, what do the messengers not ask for?
+      id: Menurut laki-laki itu, apa yang tidak diminta para utusan?
+    options:
+      ar:
+      - الأجر
+      - الطاعة
+      - الإيمان
+      - السماع
+      fr:
+      - Un salaire
+      - L'obéissance
+      - La foi
+      - Qu'on les écoute
+      en:
+      - A wage
+      - Obedience
+      - Faith
+      - To be listened to
+      id:
+      - Upah
+      - Ketaatan
+      - Iman
+      - Agar didengarkan
+  - block: 2
+    question:
+      ar: ماذا تمنى الرجل حين دخل الجنة؟
+      fr: Que souhaita l'homme quand il entra au Paradis ?
+      en: What did the man wish when he entered Paradise?
+      id: Apa yang diangankan laki-laki itu ketika masuk surga?
+    options:
+      ar:
+      - أن يعلم قومه بمغفرة ربه له
+      - أن يعود إلى بيته
+      - أن يهلك قومه
+      - أن يصير ملكا عليهم
+      fr:
+      - Que son peuple sache que son Seigneur lui avait pardonné
+      - Retourner chez lui
+      - Que son peuple périsse
+      - Devenir leur roi
+      en:
+      - That his people knew that his Lord had forgiven him
+      - To go back home
+      - That his people would perish
+      - To become their king
+      id:
+      - Agar kaumnya mengetahui bahwa Tuhannya telah mengampuninya
+      - Kembali ke rumahnya
+      - Agar kaumnya binasa
+      - Menjadi raja mereka
+  - block: 3
+    question:
+      ar: من بعثه الله إليهم بالصيحة كما قال المفسرون؟
+      fr: Selon les commentateurs, qui Allah leur envoya-t-Il pour le cri ?
+      en: According to the commentators, whom did Allah send to them for the cry?
+      id: Menurut para ahli tafsir, siapa yang diutus Allah kepada mereka dengan teriakan itu?
+    options:
+      ar:
+      - جبريل
+      - ميكائيل
+      - إسرافيل
+      - ملك الموت
+      fr:
+      - Jibrīl
+      - Mīkāʾīl
+      - Isrāfīl
+      - L'ange de la mort
+      en:
+      - Jibril
+      - Mika'il
+      - Israfil
+      - The angel of death
+      id:
+      - Jibril
+      - Mikail
+      - Israfil
+      - Malaikat maut

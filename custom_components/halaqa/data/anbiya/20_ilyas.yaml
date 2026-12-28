@@ -1,0 +1,434 @@
+format: halaqa-anbiya/1
+prophet:
+  id: ilyas
+  order: 20
+  title:
+    ar: إلياس عليه السلام
+    fr: Ilyas (Élie)
+    en: Ilyas (Elijah)
+    id: Ilyas
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 1, p. 337-339, Le Caire 1348 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-27'
+    license: CC-BY-SA-4.0
+episodes:
+- id: ilyas.01
+  title:
+    ar: إلياس وقومه
+    fr: Ilyās et l'idole Baʿl
+    en: Ilyas and the idol Ba'l
+    id: Ilyas dan berhala Ba'l
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 337
+    quran_refs:
+    - 37:123-132
+    text_ar: §واما الياس عليه السلام§ فقال الله تعالى بعد قصة موسى وهارون من سورة الصافات ﴿وَإِنَّ إِلْياسَ لَمِنَ الْمُرْسَلِينَ * إِذْ قالَ لِقَوْمِهِ أَلا تَتَّقُونَ * أَتَدْعُونَ بَعْلاً وَتَذَرُونَ أَحْسَنَ الْخالِقِينَ * اللهَ رَبَّكُمْ وَرَبَّ آبائِكُمُ الْأَوَّلِينَ * فَكَذَّبُوهُ فَإِنَّهُمْ لَمُحْضَرُونَ * إِلاّ عِبادَ اللهِ الْمُخْلَصِينَ * وَتَرَكْنا عَلَيْهِ فِي الْآخِرِينَ * سَلامٌ عَلى إِلْياسِينَ * إِنّا كَذلِكَ نَجْزِي الْمُحْسِنِينَ * إِنَّهُ مِنْ عِبادِنَا الْمُؤْمِنِينَ﴾
+    text:
+      fr: 'Quant à Ilyās, sur lui la paix
+
+
+        Allah le Très-Haut dit, après l''histoire de Mūsā et de Hārūn, dans la sourate aṣ-Ṣāffāt : {Ilyās était du nombre des messagers. Quand il dit à son peuple : Ne craignez-vous pas ? Invoquez-vous Baʿl et délaissez-vous le meilleur des créateurs, Allah, votre Seigneur et le Seigneur de vos premiers pères ? Ils le traitèrent de menteur : ils seront donc amenés, sauf les serviteurs d''Allah élus. Et Nous avons laissé pour lui, chez les générations suivantes : Paix sur Ilyāsīn ! C''est ainsi que Nous récompensons ceux qui font le bien. Il était de Nos serviteurs croyants}.'
+      en: 'As for Ilyas, upon him be peace
+
+
+        Allah the Exalted says, after the story of Musa and Harun, in Surat as-Saffat: {And Ilyas was one of the messengers. When he said to his people: Will you not be mindful? Do you call on Ba''l and leave the best of creators, Allah, your Lord and the Lord of your forefathers? But they called him a liar: so they will be brought forward, except the chosen servants of Allah. And We left for him among later generations: Peace be upon Ilyasin! Thus do We reward those who do good. He was one of Our believing servants}.'
+      id: 'Adapun Ilyas ''alaihissalam
+
+
+        Allah Ta''ala berfirman sesudah kisah Musa dan Harun dalam surah ash-Shaffat: {Dan sungguh Ilyas termasuk para rasul. Ketika ia berkata kepada kaumnya: Tidakkah kalian bertakwa? Apakah kalian menyeru Ba''l dan meninggalkan sebaik-baik pencipta, Allah, Tuhan kalian dan Tuhan nenek moyang kalian yang terdahulu? Lalu mereka mendustakannya, maka sungguh mereka akan dihadirkan, kecuali hamba-hamba Allah yang dipilih. Dan Kami tinggalkan baginya di kalangan orang-orang yang kemudian: Salam sejahtera atas Ilyasin! Demikianlah Kami memberi balasan kepada orang-orang yang berbuat baik. Sungguh ia termasuk hamba-hamba Kami yang beriman}.'
+  - kind: variant
+    folded: true
+    page: 337
+    quran_refs: []
+    text_ar: قال علماء النسب هو الياس التشبى * ويقال ابن ياسين بن فنحاص ابن العيزار بن هارون * وقيل الياس بن العازر بن العيزار بن هارون بن عمران.
+    text:
+      fr: 'Les savants de la généalogie ont dit : c''est Ilyās at-Tishbī. On dit : ibn Yāsīn ibn Finḥāṣ ibn al-ʿĪzār ibn Hārūn. On a dit : Ilyās ibn al-ʿĀzir ibn al-ʿĪzār ibn Hārūn ibn ʿImrān.'
+      en: 'The scholars of lineage said: he is Ilyas at-Tishbi. It is said: ibn Yasin ibn Finhas ibn al-''Izar ibn Harun. It was said: Ilyas ibn al-''Azir ibn al-''Izar ibn Harun ibn ''Imran.'
+      id: 'Para ulama nasab berkata: ia Ilyas at-Tisybi. Dan dikatakan: bin Yasin bin Finhash bin al-''Izar bin Harun. Dan dikatakan: Ilyas bin al-''Azir bin al-''Izar bin Harun bin ''Imran.'
+  - kind: text
+    folded: false
+    page: 337
+    quran_refs:
+    - 37:124-126
+    text_ar: قالوا وكان إرساله الى أهل بعلبكّ غربي دمشق فدعاهم الى الله عز وجل وأن يتركوا عبادة صنم لهم كانوا يسمونه بعلا. وقيل كانت امرأة اسمها بعل والأول أصح. ولهذا قال لهم ﴿أَلا تَتَّقُونَ * أَتَدْعُونَ بَعْلاً وَتَذَرُونَ أَحْسَنَ الْخالِقِينَ * اللهَ رَبَّكُمْ وَرَبَّ آبائِكُمُ الْأَوَّلِينَ﴾ فكذبوه وخالفوه وأرادوا قتله فيقال إنه هرب منهم واختفى عنهم *
+    text:
+      fr: 'Ils ont dit : il fut envoyé aux gens de Baʿlabakk, à l''ouest de Damas. Il les appela à Allah, Puissant et Majestueux, et à délaisser l''adoration d''une idole à eux, qu''ils nommaient Baʿl. On a dit que c''était une femme dont le nom était Baʿl, mais le premier avis est plus exact. C''est pourquoi il leur dit : {Ne craignez-vous pas ? Invoquez-vous Baʿl et délaissez-vous le meilleur des créateurs, Allah, votre Seigneur et le Seigneur de vos premiers pères ?} Ils le traitèrent de menteur, s''opposèrent à lui et voulurent le tuer. On dit qu''il s''enfuit loin d''eux et se cacha d''eux.'
+      en: 'They said: he was sent to the people of Ba''labakk, west of Damascus. He called them to Allah, Mighty and Majestic, and to leave the worship of an idol of theirs that they named Ba''l. It was said that it was a woman whose name was Ba''l, but the first is more correct. This is why he said to them: {Will you not be mindful? Do you call on Ba''l and leave the best of creators, Allah, your Lord and the Lord of your forefathers?} They called him a liar, opposed him and wanted to kill him. It is said that he fled from them and hid from them.'
+      id: 'Mereka berkata: ia diutus kepada penduduk Ba''labakk di sebelah barat Damaskus. Ia menyeru mereka kepada Allah ''Azza wa Jalla dan agar mereka meninggalkan penyembahan sebuah berhala mereka yang mereka namakan Ba''l. Dikatakan bahwa ia seorang perempuan yang bernama Ba''l, tetapi yang pertama lebih benar. Karena itu ia berkata kepada mereka: {Tidakkah kalian bertakwa? Apakah kalian menyeru Ba''l dan meninggalkan sebaik-baik pencipta, Allah, Tuhan kalian dan Tuhan nenek moyang kalian yang terdahulu?} Mereka mendustakannya, menyelisihinya, dan hendak membunuhnya. Dikatakan bahwa ia lari dari mereka dan bersembunyi dari mereka.'
+  - kind: variant
+    folded: true
+    page: 337
+    quran_refs: []
+    text_ar: قال أبو يعقوب الأذرعي عن يزيد بن عبد الصمد عن هشام بن عمار قال وسمعت من يذكر عن كعب الأحبار أنه قال إن الياس اختفى من ملك قومه في الغار الّذي تحت الدم عشر سنين حتى أهلك الله الملك وولى غيره فأتاه الياس فعرض عليه الإسلام فأسلم وأسلم من قومه خلق عظيم غير عشرة آلاف منهم فامر بهم فقتلوا عن آخرهم. وقال ابن أبى الدنيا حدثني أبو محمد القاسم بن هاشم حدثنا عمر بن سعيد الدمشقيّ حدثنا سعيد بن عبد العزيز عن بعض مشيخة دمشق قال أقام الياس عليه السلام هاربا من قومه في كهف جبل عشرين ليلة أو قال أربعين ليلة تأتيه الغربان برزقه.
+    text:
+      fr: 'Abū Yaʿqūb al-Adhraʿī a dit, d''après Yazīd ibn ʿAbd aṣ-Ṣamad, d''après Hishām ibn ʿAmmār, qui a dit : j''ai entendu quelqu''un mentionner, d''après Kaʿb al-Aḥbār, qu''il a dit : Ilyās se cacha du roi de son peuple dans la grotte qui est sous le Sang, dix ans, jusqu''à ce qu''Allah fît périr le roi et en établît un autre. Ilyās vint à lui et lui présenta l''islam. Il se soumit, et une foule immense de son peuple se soumit, sauf dix mille d''entre eux. Il donna un ordre à leur sujet, et ils furent tués jusqu''au dernier. Ibn Abī d-Dunyā a dit : Abū Muḥammad al-Qāsim ibn Hāshim m''a rapporté : ʿUmar ibn Saʿīd ad-Dimashqī nous a rapporté : Saʿīd ibn ʿAbd al-ʿAzīz nous a rapporté, d''après l''un des cheikhs de Damas, qui a dit : Ilyās, sur lui la paix, demeura, fuyant son peuple, dans la caverne d''une montagne vingt nuits, ou il a dit : quarante nuits, et les corbeaux lui apportaient sa subsistance.'
+      en: 'Abu Ya''qub al-Adhra''i said, from Yazid ibn ''Abd as-Samad, from Hisham ibn ''Ammar, who said: I heard someone mention, from Ka''b al-Ahbar, that he said: Ilyas hid from the king of his people in the cave that is under the Blood, ten years, until Allah destroyed the king and set up another. Ilyas came to him and offered him Islam. He submitted, and an immense crowd of his people submitted, except ten thousand of them. He gave a command about them, and they were killed to the last. Ibn Abi d-Dunya said: Abu Muhammad al-Qasim ibn Hashim reported to me: ''Umar ibn Sa''id ad-Dimashqi reported to us: Sa''id ibn ''Abd al-''Aziz reported to us, from one of the shaykhs of Damascus, who said: Ilyas, upon him be peace, stayed, fleeing his people, in the cave of a mountain twenty nights, or he said: forty nights, and the ravens brought him his provision.'
+      id: 'Abu Ya''qub al-Adzra''i berkata, dari Yazid bin ''Abdush Shamad, dari Hisyam bin ''Ammar, ia berkata: dan aku mendengar orang yang menyebutkan dari Ka''ab al-Ahbar bahwa ia berkata: sesungguhnya Ilyas bersembunyi dari raja kaumnya di gua yang berada di bawah ad-Dam (darah) selama sepuluh tahun, hingga Allah membinasakan raja itu dan mengangkat yang lain. Ilyas datang kepadanya lalu menawarkan Islam kepadanya. Ia masuk Islam, dan masuk Islam pula banyak sekali orang dari kaumnya, selain sepuluh ribu dari mereka. Ia memerintahkan tentang mereka, lalu mereka dibunuh hingga yang terakhir. Ibnu Abid Dunya berkata: Abu Muhammad al-Qasim bin Hasyim menceritakan kepadaku: ''Umar bin Sa''id ad-Dimasyqi menceritakan kepada kami: Sa''id bin ''Abdul ''Aziz menceritakan kepada kami, dari sebagian syekh Damaskus, ia berkata: Ilyas ''alaihissalam tinggal, lari dari kaumnya, di gua sebuah gunung selama dua puluh malam, atau ia berkata: empat puluh malam, dan burung-burung gagak mendatanginya membawa rezekinya.'
+  - kind: variant
+    folded: true
+    page: 337
+    quran_refs: []
+    text_ar: وقال محمد بن سعد كاتب الواقدي أنبأنا هشام بن محمد بن السائب الكلبي عن أبيه قال أول نبي بعث إدريس ثم نوح ثم إبراهيم ثم إسماعيل وإسحاق ثم يعقوب ثم يوسف ثم لوط ثم هود ثم صالح ثم شعيب ثم موسى وهارون ابنا عمران ثم الياس التشبى بن العازر بن هارون بن عمران بن قاهث بن لاوى بن يعقوب بن إسحاق ابن إبراهيم عليهم السلام هكذا قال وفي هذا الترتيب نظر * وقال مكحول عن كعب أربعة أنبياء أحياء اثنان في الأرض الياس والخضر واثنان في السماء إدريس وعيسى.
+    text:
+      fr: 'Muḥammad ibn Saʿd, le scribe d''al-Wāqidī, a dit : Hishām ibn Muḥammad ibn as-Sāʾib al-Kalbī nous a informés, d''après son père, qui a dit : le premier prophète envoyé fut Idrīs, puis Nūḥ, puis Ibrāhīm, puis Ismāʿīl et Isḥāq, puis Yaʿqūb, puis Yūsuf, puis Lūṭ, puis Hūd, puis Ṣāliḥ, puis Shuʿayb, puis Mūsā et Hārūn, les deux fils de ʿImrān, puis Ilyās at-Tishbī ibn al-ʿĀzir ibn Hārūn ibn ʿImrān ibn Qāhith ibn Lāwī ibn Yaʿqūb ibn Isḥāq ibn Ibrāhīm, sur eux la paix. C''est ainsi qu''il a dit, et cet ordre est discutable. Makḥūl a dit, d''après Kaʿb : quatre prophètes sont vivants : deux sur la terre, Ilyās et al-Khaḍir, et deux au ciel, Idrīs et ʿĪsā.'
+      en: 'Muhammad ibn Sa''d, the scribe of al-Waqidi, said: Hisham ibn Muhammad ibn as-Sa''ib al-Kalbi informed us, from his father, who said: the first prophet sent was Idris, then Nuh, then Ibrahim, then Isma''il and Ishaq, then Ya''qub, then Yusuf, then Lut, then Hud, then Salih, then Shu''ayb, then Musa and Harun, the two sons of ''Imran, then Ilyas at-Tishbi ibn al-''Azir ibn Harun ibn ''Imran ibn Qahith ibn Lawi ibn Ya''qub ibn Ishaq ibn Ibrahim, upon them be peace. So he said, and this order is open to question. Makhul said, from Ka''b: four prophets are alive: two on the earth, Ilyas and al-Khadir, and two in the sky, Idris and ''Isa.'
+      id: 'Muhammad bin Sa''d, juru tulis al-Waqidi, berkata: Hisyam bin Muhammad bin as-Sa''ib al-Kalbi memberitakan kepada kami, dari bapaknya, ia berkata: nabi pertama yang diutus adalah Idris, kemudian Nuh, kemudian Ibrahim, kemudian Isma''il dan Ishaq, kemudian Ya''qub, kemudian Yusuf, kemudian Luth, kemudian Hud, kemudian Shalih, kemudian Syu''aib, kemudian Musa dan Harun, dua putra ''Imran, kemudian Ilyas at-Tisybi bin al-''Azir bin Harun bin ''Imran bin Qahits bin Lawi bin Ya''qub bin Ishaq bin Ibrahim ''alaihimussalam. Demikian ia berkata, dan urutan ini perlu ditinjau. Makhul berkata, dari Ka''ab: empat nabi masih hidup: dua di bumi, Ilyas dan al-Khidhr, dan dua di langit, Idris dan ''Isa.'
+  quiz:
+  - block: 2
+    question:
+      ar: إلى أهل أي بلد أرسل إلياس؟
+      fr: Aux gens de quelle ville Ilyās fut-il envoyé ?
+      en: To the people of which town was Ilyas sent?
+      id: Kepada penduduk kota manakah Ilyas diutus?
+    options:
+      ar:
+      - بعلبك
+      - مدين
+      - نينوى
+      - سدوم
+      fr:
+      - Baʿlabakk
+      - Madyan
+      - Nīnawā
+      - Sadūm
+      en:
+      - Ba'labakk
+      - Madyan
+      - Ninawa
+      - Sadum
+      id:
+      - Ba'labakk
+      - Madyan
+      - Ninawa
+      - Sadum
+  - block: 2
+    question:
+      ar: ما اسم الصنم الذي كان يعبده قوم إلياس؟
+      fr: Quel était le nom de l'idole qu'adorait le peuple d'Ilyās ?
+      en: What was the name of the idol the people of Ilyas worshipped?
+      id: Apa nama berhala yang disembah kaum Ilyas?
+    options:
+      ar:
+      - بعل
+      - ود
+      - هبل
+      - اللات
+      fr:
+      - Baʿl
+      - Wadd
+      - Hubal
+      - Al-Lāt
+      en:
+      - Ba'l
+      - Wadd
+      - Hubal
+      - Al-Lat
+      id:
+      - Ba'l
+      - Wadd
+      - Hubal
+      - Al-Lat
+  - block: 2
+    question:
+      ar: ماذا فعل إلياس لما أراد قومه قتله؟
+      fr: Que fit Ilyās, à ce qu'on dit, quand son peuple voulut le tuer ?
+      en: What is Ilyas said to have done when his people wanted to kill him?
+      id: Apa yang dikatakan dilakukan Ilyas ketika kaumnya hendak membunuhnya?
+    options:
+      ar:
+      - هرب منهم واختفى
+      - حاربهم بجيش
+      - ركب البحر
+      - صالحهم
+      fr:
+      - Il s'enfuit et se cacha
+      - Il les combattit avec une armée
+      - Il prit la mer
+      - Il fit la paix avec eux
+      en:
+      - He fled and hid
+      - He fought them with an army
+      - He took to the sea
+      - He made peace with them
+      id:
+      - Ia lari dan bersembunyi
+      - Ia memerangi mereka dengan pasukan
+      - Ia berlayar di laut
+      - Ia berdamai dengan mereka
+- id: ilyas.02
+  title:
+    ar: ما روي في لقائه
+    fr: Les récits de rencontres avec lui
+    en: The accounts of meetings with him
+    id: Riwayat-riwayat tentang pertemuan dengannya
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 337
+    quran_refs: []
+    text_ar: وقد قدمنا قول من ذكر أن الياس والخضر يجتمعان في كل عام في شهر رمضان ببيت المقدس وأنهما يحجان كل سنة ويشربان من زمزم شربة تكفيهما الى مثلها من العام المقبل * وأوردنا الحديث الّذي فيه أنهما يجتمعان بعرفات كل سنة وبينا أنه لم يصح شيء من ذلك وأن الّذي يقوم عليه الدليل أن الخضر مات وكذلك الياس عليهما السلام.
+    text:
+      fr: Nous avons mentionné plus haut la parole de ceux qui ont dit qu'Ilyās et al-Khaḍir se réunissent chaque année, au mois de Ramadan, à Bayt al-Maqdis, qu'ils font le pèlerinage chaque année et boivent de Zamzam une gorgée qui leur suffit jusqu'à la suivante, l'année d'après. Nous avons cité le hadith où il est dit qu'ils se réunissent à ʿArafāt chaque année, et nous avons montré que rien de cela n'est authentique, et que ce que la preuve établit, c'est qu'al-Khaḍir est mort, et de même Ilyās, sur eux deux la paix.
+      en: We mentioned before the words of those who said that Ilyas and al-Khadir gather every year in the month of Ramadan at Bayt al-Maqdis, and that they make the pilgrimage every year and drink of Zamzam a draught that suffices them until the next, the coming year. We brought the hadith in which it is said that they gather at 'Arafat every year, and we showed that nothing of that is authentic, and that what the proof establishes is that al-Khadir died, and likewise Ilyas, upon them both be peace.
+      id: Telah kami kemukakan perkataan orang yang menyebutkan bahwa Ilyas dan al-Khidhr berkumpul setiap tahun pada bulan Ramadan di Baitul Maqdis, dan bahwa keduanya berhaji setiap tahun dan minum dari Zamzam satu tegukan yang mencukupi keduanya hingga semisalnya pada tahun berikutnya. Kami membawakan hadis yang di dalamnya disebutkan bahwa keduanya berkumpul di 'Arafat setiap tahun, dan kami menjelaskan bahwa tidak ada sesuatu pun dari itu yang sahih, dan bahwa yang ditegakkan oleh dalil adalah bahwa al-Khidhr telah wafat, dan demikian pula Ilyas, 'alaihimassalam.
+  - kind: israiliyyat
+    folded: true
+    page: 337
+    quran_refs: []
+    text_ar: وما ذكره وهب بن منبه وغيره أنه لما دعا ربه عز وجل أن يقبضه اليه لما كذبوه وآذوه فجاءته دابة لونها لون النار فركبها وجعل الله له ريشا وألبسه النور وقطع عنه لذة المطعم والمشرب وصار ملكيا بشريا سماويا أرضيا وأوصى الى اليسع بن أخطوب ففي هذا نظر وهو من الإسرائيلات التي لا تصدق ولا تكذب بل الظاهر أن صحتها بعيدة والله أعلم.
+    text:
+      fr: 'Quant à ce qu''ont mentionné Wahb ibn Munabbih et d''autres : que, quand il invoqua son Seigneur, Puissant et Majestueux, de le reprendre auprès de Lui, parce qu''ils l''avaient traité de menteur et lui avaient fait du mal, une bête dont la couleur était celle du feu vint à lui, qu''il la monta, qu''Allah lui donna des plumes, le revêtit de lumière, lui retira le plaisir de la nourriture et de la boisson, qu''il devint à la fois ange et humain, céleste et terrestre, et qu''il fit d''al-Yasaʿ ibn Akhṭūb son légataire, cela est discutable. C''est des israiliyyat que l''on ne tient ni pour vraies ni pour fausses. Et même, ce qui paraît, c''est que leur exactitude est lointaine. Allah sait mieux.'
+      en: 'As for what Wahb ibn Munabbih and others mentioned: that, when he prayed to his Lord, Mighty and Majestic, to take him to Himself, since they had called him a liar and harmed him, there came to him a beast whose colour was the colour of fire, that he mounted it, that Allah gave him feathers, clothed him in light, cut off from him the pleasure of food and drink, that he became at once angelic and human, heavenly and earthly, and that he made al-Yasa'' ibn Akhtub his successor by testament, this is open to question. It is of the israiliyyat that are neither held true nor held false. Rather, what appears is that their correctness is remote. Allah knows best.'
+      id: Adapun apa yang disebutkan Wahb bin Munabbih dan lainnya, bahwa ketika ia berdoa kepada Tuhannya 'Azza wa Jalla agar mencabutnya kepada-Nya karena mereka telah mendustakannya dan menyakitinya, datanglah kepadanya seekor binatang yang warnanya warna api, lalu ia menungganginya, Allah menjadikan baginya bulu, memakaikan kepadanya cahaya, memutus darinya kelezatan makan dan minum, sehingga ia menjadi bersifat malaikat dan manusia, langit dan bumi, dan ia berwasiat kepada al-Yasa' bin Akhthub, maka ini perlu ditinjau. Ia termasuk israiliyyat yang tidak dibenarkan dan tidak didustakan. Bahkan yang tampak, kebenarannya jauh. Allah lebih mengetahui.
+  - kind: hadith
+    folded: true
+    page: 338
+    quran_refs: []
+    text_ar: فاما الحديث الّذي رواه الحافظ أبو بكر البيهقي أخبرنا أبو عبد الله الحافظ حدثني أبو العباس أحمد ابن سعيد المعداني ببخارا حدثنا عبد الله بن محمود حدثنا عبدان بن سنان حدثني أحمد بن عبد الله البرقي حدثنا يزيد بن يزيد البلوى حدثنا أبو إسحاق الفزاري عن الأوزاعي عن مكحول عن أنس بن مالك قال كنا مع رسول الله ﷺ في سفر فنزلنا منزلا فإذا رجل في الوادي يقول اللهمّ اجعلني من أمة محمد ﷺ المرحومة المغفورة المتاب لها قال فأشرفت على الوادي فإذا رجل طوله أكثر من ثلاثمائة ذراع فقال لي من أنت فقلت أنس بن مالك خادم رسول الله ﷺ قال فأين هو قلت هو ذا يسمع كلامك قال فأته فأقرئه السلام وقل له أخوك الياس يقرئك السلام قال فأتيت النبي ﷺ فأخبرته فجاء حتى لقيه فعانقه وسلم * ثم قعدا يتحادثان فقال له يا رسول الله إني ما آكل في سنة إلا يوما وهذا يوم فطري فآكل أنا وأنت قال فنزلت عليهما مائدة من السماء عليها خبز وحوت وكرفس فأكلا وأطعمانى وصلينا العصر ثم ودعه ورأيت مر في السحاب نحو السماء. فقد كفانا البيهقي أمره وقال هذا حديث ضعيف بمرة والعجب أن الحاكم أبا عبد الله النيسابورىّ أخرجه في مستدركه على الصحيحين وهذا مما يستدرك به على المستدرك فإنه حديث موضوع مخالف للأحاديث الصحاح من وجوه. ومعناه لا يصح أيضا فقد تقدم في الصحيحين أن رسول الله ﷺ قال إن الله خلق آدم طوله ستون ذراعا في السماء الى أن قال ثم لم يزل الخلق ينقص حتى الآن وفيه أنه لم يأت الى رسول الله ﷺ حتى كان هو الّذي ذهب اليه. وهذا لا يصح لانه كان أحق بالسعي الى بين يدي خاتم الأنبياء. وفيه أنه يأكل في السنة مرة وقد تقدم عن وهب أنه سلبه الله لذة المطعم والمشرب وفيما تقدم عن بعضهم أنه يشرب من زمزم كل سنة شربة تكفيه الى مثلها من الحول الآخر. وهذه أشياء متعارضة وكلها باطلة لا يصح شيء منها.
+    text:
+      fr: 'Quant au hadith qu''a rapporté le mémorisateur Abū Bakr al-Bayhaqī : Abū ʿAbd Allah al-Ḥāfiẓ nous a informés : Abū l-ʿAbbās Aḥmad ibn Saʿīd al-Maʿdānī m''a rapporté à Bukhārā : ʿAbd Allah ibn Maḥmūd nous a rapporté : ʿAbdān ibn Sinān nous a rapporté : Aḥmad ibn ʿAbd Allah al-Barqī m''a rapporté : Yazīd ibn Yazīd al-Balawī nous a rapporté : Abū Isḥāq al-Fazārī nous a rapporté, d''après al-Awzāʿī, d''après Makḥūl, d''après Anas ibn Mālik, qui a dit : nous étions avec le Messager d''Allah, qu''Allah prie sur lui et le salue, en voyage. Nous fîmes halte, et voilà un homme dans la vallée, qui disait : ô Allah, fais-moi être de la communauté de Muḥammad, qu''Allah prie sur lui et le salue, à qui il est fait miséricorde, à qui il est pardonné, dont le repentir est accepté. Il dit : je regardai d''en haut vers la vallée, et voilà un homme dont la taille était de plus de trois cents coudées. Il me dit : qui es-tu ? Je dis : Anas ibn Mālik, le serviteur du Messager d''Allah, qu''Allah prie sur lui et le salue. Il dit : où est-il ? Je dis : le voici, il entend tes paroles. Il dit : va à lui, transmets-lui la paix et dis-lui : ton frère Ilyās te transmet la paix. Il dit : je vins au Prophète, qu''Allah prie sur lui et le salue, et l''informai. Il vint jusqu''à le rencontrer, l''embrassa et le salua. Puis ils s''assirent à converser. Il lui dit : ô Messager d''Allah, je ne mange dans une année qu''un jour, et ce jour est celui de ma rupture du jeûne : que je mange, moi et toi. Il dit : une table descendit sur eux du ciel, sur laquelle il y avait du pain, un poisson et du céleri. Ils mangèrent et me donnèrent à manger, et nous priâmes la prière de l''après-midi. Puis il lui fit ses adieux, et je vis [lire : raʾaytuhu yamurru, « je le vis passer »] dans les nuages, vers le ciel.
+
+
+        Al-Bayhaqī nous a dispensés de nous en occuper en disant : c''est un hadith tout à fait faible. L''étonnant est qu''al-Ḥākim Abū ʿAbd Allah an-Naysābūrī l''ait rapporté dans son Mustadrak sur les deux Recueils authentiques, et cela est de ce que l''on rectifie dans le Mustadrak, car c''est un hadith forgé, contraire aux hadiths authentiques de plusieurs façons. Son sens non plus n''est pas exact. On a vu plus haut, dans les deux Recueils authentiques, que le Messager d''Allah, qu''Allah prie sur lui et le salue, a dit : Allah a créé Ādam, sa taille était de soixante coudées dans le ciel, jusqu''à ce qu''il ait dit : puis la création n''a cessé de diminuer jusqu''à maintenant. Il y est dit aussi qu''il ne vint pas au Messager d''Allah, qu''Allah prie sur lui et le salue, mais que ce fut lui qui alla vers lui. Cela n''est pas exact, car c''était plutôt à lui de se hâter de se présenter devant le sceau des prophètes. Il y est dit qu''il mange une fois l''an, alors qu''on a vu, d''après Wahb, qu''Allah lui retira le plaisir de la nourriture et de la boisson, et, dans ce qui précède, d''après l''un d''eux, qu''il boit de Zamzam chaque année une gorgée qui lui suffit jusqu''à la suivante, l''année d''après. Ce sont des choses qui se contredisent, et toutes sont fausses : rien n''en est authentique.'
+      en: 'As for the hadith that the hafiz Abu Bakr al-Bayhaqi reported: Abu ''Abd Allah al-Hafiz informed us: Abu l-''Abbas Ahmad ibn Sa''id al-Ma''dani reported to me at Bukhara: ''Abd Allah ibn Mahmud reported to us: ''Abdan ibn Sinan reported to us: Ahmad ibn ''Abd Allah al-Barqi reported to me: Yazid ibn Yazid al-Balawi reported to us: Abu Ishaq al-Fazari reported to us, from al-Awza''i, from Makhul, from Anas ibn Malik, who said: we were with the Messenger of Allah, may Allah bless him and grant him peace, on a journey. We made a halt, and there was a man in the valley, saying: O Allah, make me of the community of Muhammad, may Allah bless him and grant him peace, which is shown mercy, which is forgiven, whose repentance is accepted. He said: I looked down on the valley, and there was a man whose height was more than three hundred cubits. He said to me: who are you? I said: Anas ibn Malik, the servant of the Messenger of Allah, may Allah bless him and grant him peace. He said: where is he? I said: here he is, he hears your words. He said: go to him, convey peace to him and say to him: your brother Ilyas conveys peace to you. He said: I came to the Prophet, may Allah bless him and grant him peace, and told him. He came until he met him, embraced him and greeted him. Then they sat down to converse. He said to him: O Messenger of Allah, I eat only one day in a year, and this is the day of my breaking the fast: so let me eat, I and you. He said: a table came down on them from the sky, on which were bread, a fish and celery. They ate and gave me to eat, and we prayed the afternoon prayer. Then he bade him farewell, and I saw [read: ra''aytuhu yamurru, "I saw him pass"] in the clouds, towards the sky.
+
+
+        Al-Bayhaqi has spared us the matter and said: this is an altogether weak hadith. The wonder is that al-Hakim Abu ''Abd Allah an-Naysaburi brought it out in his Mustadrak on the two Sahihs, and this is of what is to be corrected in the Mustadrak, for it is a forged hadith, contrary to the authentic hadiths in several ways. Its meaning is not correct either. It was seen before, in the two Sahihs, that the Messenger of Allah, may Allah bless him and grant him peace, said: Allah created Adam, his height was sixty cubits in the sky, until he said: then the creation has not ceased to diminish until now. It says too that he did not come to the Messenger of Allah, may Allah bless him and grant him peace, but that it was he who went to him. This is not correct, for it was more fitting for him to hasten to come before the seal of the prophets. It says that he eats once a year, while it was seen, from Wahb, that Allah took from him the pleasure of food and drink, and, in what came before, from one of them, that he drinks of Zamzam every year a draught that suffices him until the next, in the other year. These are things that contradict one another, and all of them are false: nothing of them is authentic.'
+      id: 'Adapun hadis yang diriwayatkan al-Hafizh Abu Bakar al-Baihaqi: Abu ''Abdullah al-Hafizh mengabarkan kepada kami: Abul ''Abbas Ahmad bin Sa''id al-Ma''dani menceritakan kepadaku di Bukhara: ''Abdullah bin Mahmud menceritakan kepada kami: ''Abdan bin Sinan menceritakan kepada kami: Ahmad bin ''Abdullah al-Barqi menceritakan kepadaku: Yazid bin Yazid al-Balawi menceritakan kepada kami: Abu Ishaq al-Fazari menceritakan kepada kami, dari al-Auza''i, dari Makhul, dari Anas bin Malik, ia berkata: kami bersama Rasulullah shallallahu ''alaihi wa sallam dalam suatu perjalanan. Kami singgah di suatu tempat, tiba-tiba ada seorang laki-laki di lembah yang berkata: ya Allah, jadikanlah aku termasuk umat Muhammad shallallahu ''alaihi wa sallam yang dirahmati, diampuni, dan diterima tobatnya. Ia berkata: aku memandang ke lembah dari atas, ternyata seorang laki-laki yang tingginya lebih dari tiga ratus hasta. Ia berkata kepadaku: siapakah engkau? Aku berkata: Anas bin Malik, pelayan Rasulullah shallallahu ''alaihi wa sallam. Ia berkata: di mana beliau? Aku berkata: itulah beliau, mendengar perkataanmu. Ia berkata: datangilah beliau, sampaikanlah salam kepadanya, dan katakanlah kepadanya: saudaramu Ilyas menyampaikan salam kepadamu. Ia berkata: aku mendatangi Nabi shallallahu ''alaihi wa sallam lalu memberitahukannya. Beliau datang hingga bertemu dengannya, lalu memeluknya dan memberi salam. Kemudian keduanya duduk bercakap-cakap. Ia berkata kepadanya: wahai Rasulullah, sesungguhnya aku tidak makan dalam setahun kecuali sehari, dan ini hari berbukaku: maka aku makan, aku dan engkau. Ia berkata: turunlah kepada keduanya sebuah hidangan dari langit, di atasnya roti, ikan, dan seledri. Keduanya makan dan memberiku makan, dan kami salat Asar. Kemudian ia berpamitan kepadanya, dan aku melihat [baca: ra''aituhu yamurru, "aku melihatnya lewat"] di awan menuju langit.
+
+
+        Al-Baihaqi telah mencukupkan kita dari urusannya dan berkata: ini hadis yang lemah sama sekali. Yang mengherankan, al-Hakim Abu ''Abdullah an-Naisaburi mengeluarkannya dalam Mustadrak-nya atas dua kitab Shahih, dan ini termasuk yang perlu dikoreksi atas al-Mustadrak, karena ia hadis palsu yang menyelisihi hadis-hadis sahih dari beberapa segi. Maknanya juga tidak benar. Telah lalu dalam dua kitab Shahih bahwa Rasulullah shallallahu ''alaihi wa sallam bersabda: sesungguhnya Allah menciptakan Adam, tingginya enam puluh hasta di langit, hingga beliau bersabda: kemudian makhluk terus berkurang hingga sekarang. Di dalamnya disebutkan bahwa ia tidak datang kepada Rasulullah shallallahu ''alaihi wa sallam, tetapi beliaulah yang pergi kepadanya. Ini tidak benar, karena ialah yang lebih patut bersegera ke hadapan penutup para nabi. Di dalamnya disebutkan bahwa ia makan sekali dalam setahun, padahal telah lalu dari Wahb bahwa Allah mencabut darinya kelezatan makan dan minum, dan pada apa yang telah lalu dari sebagian mereka bahwa ia minum dari Zamzam setiap tahun satu tegukan yang mencukupinya hingga semisalnya pada tahun yang lain. Ini perkara-perkara yang saling bertentangan, dan semuanya batil: tidak ada sesuatu pun darinya yang sahih.'
+  - kind: hadith
+    folded: true
+    page: 338
+    quran_refs: []
+    text_ar: وقد ساق ابن عساكر هذا الحديث من طريق أخرى واعترف بضعفها وهذا عجب منه كيف تكلم عليه فإنه أورده من طريق حسين بن عرفة عن هانئ بن الحسن عن بقية عن الأوزاعي عن مكحول عن واثلة عن ابن الأسقع فذكر نحو هذا مطولا وفيه أن ذلك كان في غزوة تبوك وأنه بعث اليه رسول الله ﷺ أنس ابن مالك وحذيفة بن اليمان قالا فإذا هو أعلى جسما بذراعين أو ثلاثة واعتذر بعدم قدرته لئلا تنفر الإبل وفيه أنه لما اجتمع به رسول الله ﷺ أكلا من طعام الجنة وقال إن لي في كل أربعين يوما أكلة وفي المائدة خبز ورمان وعنب وموز ورطب وبقل ما عدا الكراث وفيه أن رسول الله ﷺ سأله عن الخضر فقال عهدي به عام أول وقال لي إنك ستلقاه قبلي فأقرئه منى السلام. وهذا يدل على أن الخضر والياس بتقدير وجودهما وصحة هذا الحديث لم يجتمعا به إلى سنة تسع من الهجرة وهذا لا يسوغ شرعا وهذا موضوع أيضا.
+    text:
+      fr: 'Ibn ʿAsākir a cité ce hadith par une autre voie et en a reconnu la faiblesse, et il est étonnant de sa part qu''il en ait parlé. Il l''a cité par la voie de Ḥusayn ibn ʿArafa, d''après Hāniʾ ibn al-Ḥasan, d''après Baqiyya, d''après al-Awzāʿī, d''après Makḥūl, d''après Wāthila, d''après Ibn al-Asqaʿ [lire : Wāthila ibn al-Asqaʿ], et mentionna quelque chose de semblable, en plus long. Il y est dit que cela eut lieu lors de la campagne de Tabūk ; que le Messager d''Allah, qu''Allah prie sur lui et le salue, envoya vers lui Anas ibn Mālik et Ḥudhayfa ibn al-Yamān, qui dirent : et voilà qu''il était plus haut de corps, de deux ou trois coudées ; et qu''il s''excusa de ne pas pouvoir, pour que les chameaux ne s''effarouchent pas. Il y est dit que, quand le Messager d''Allah, qu''Allah prie sur lui et le salue, se réunit avec lui, ils mangèrent de la nourriture du Paradis. Il dit : j''ai, tous les quarante jours, un repas. Et sur la table, il y avait du pain, des grenades, du raisin, des bananes, des dattes fraîches et des légumes, sauf le poireau. Il y est dit que le Messager d''Allah, qu''Allah prie sur lui et le salue, l''interrogea sur al-Khaḍir. Il dit : je l''ai vu l''an dernier, et il m''a dit : tu le rencontreras avant moi, transmets-lui donc de ma part la paix. Cela indique qu''al-Khaḍir et Ilyās, à supposer qu''ils existent et que ce hadith soit authentique, ne se réunirent avec lui qu''à l''an neuf de l''hégire. Cela n''est pas admissible selon la Loi, et ce hadith est forgé aussi.'
+      en: 'Ibn ''Asakir brought this hadith by another way and acknowledged its weakness, and it is a wonder from him how he spoke of it. He brought it by the way of Husayn ibn ''Arafa, from Hani'' ibn al-Hasan, from Baqiyya, from al-Awza''i, from Makhul, from Wathila, from Ibn al-Asqa'' [read: Wathila ibn al-Asqa''], and mentioned the like of this at greater length. It says that this was on the campaign of Tabuk; that the Messenger of Allah, may Allah bless him and grant him peace, sent to him Anas ibn Malik and Hudhayfa ibn al-Yaman, who said: and there he was, taller in body by two cubits or three; and that he excused himself for not being able, lest the camels take fright. It says that, when the Messenger of Allah, may Allah bless him and grant him peace, met with him, they ate of the food of the Garden. He said: I have, every forty days, one meal. And on the table were bread, pomegranates, grapes, bananas, fresh dates and greens, except leeks. It says that the Messenger of Allah, may Allah bless him and grant him peace, asked him about al-Khadir. He said: I last saw him the year before, and he said to me: you will meet him before me, so convey peace to him from me. This indicates that al-Khadir and Ilyas, supposing that they exist and that this hadith is authentic, did not meet with him until the ninth year of the Hijra. This is not admissible by the Law, and this too is forged.'
+      id: 'Ibnu ''Asakir membawakan hadis ini melalui jalur lain dan mengakui kelemahannya, dan ini mengherankan darinya, bagaimana ia membicarakannya. Ia membawakannya melalui jalur Husain bin ''Arafah, dari Hani'' bin al-Hasan, dari Baqiyyah, dari al-Auza''i, dari Makhul, dari Watsilah, dari Ibnul Asqa'' [baca: Watsilah bin al-Asqa''], lalu ia menyebutkan semisal ini dengan panjang. Di dalamnya disebutkan bahwa itu terjadi pada perang Tabuk; bahwa Rasulullah shallallahu ''alaihi wa sallam mengutus kepadanya Anas bin Malik dan Hudzaifah bin al-Yaman, keduanya berkata: ternyata ia lebih tinggi tubuhnya dua atau tiga hasta; dan ia meminta maaf karena tidak mampu, agar unta-unta tidak lari ketakutan. Di dalamnya disebutkan bahwa ketika Rasulullah shallallahu ''alaihi wa sallam bertemu dengannya, keduanya makan dari makanan surga. Ia berkata: sesungguhnya aku mempunyai satu kali makan setiap empat puluh hari. Dan pada hidangan itu ada roti, delima, anggur, pisang, kurma segar, dan sayur-sayuran kecuali bawang prei. Di dalamnya disebutkan bahwa Rasulullah shallallahu ''alaihi wa sallam bertanya kepadanya tentang al-Khidhr. Ia berkata: terakhir aku menemuinya tahun lalu, dan ia berkata kepadaku: sesungguhnya engkau akan bertemu dengannya sebelumku, maka sampaikanlah salam kepadanya dariku. Ini menunjukkan bahwa al-Khidhr dan Ilyas, seandainya keduanya ada dan hadis ini sahih, tidak bertemu dengannya hingga tahun kesembilan Hijriah. Ini tidak dapat diterima secara syariat, dan ini juga palsu.'
+  - kind: variant
+    folded: true
+    page: 339
+    quran_refs:
+    - 40:1-3
+    text_ar: وقد أورد ابن عساكر طرقا فيمن اجتمع باليأس من العباد وكلها لا يفرح بها لضعف إسنادها أو لجهالة المسند اليه فيها * ومن أحسنها ما قال أبو بكر بن أبى الدنيا حدثني بشر بن معاذ حدثنا حماد بن واقد عن ثابت قال كنا مع مصعب بن الزبير بسواد الكوفة فدخلت حائطا أصلى فيه ركعتين فافتتحت ﴿حم * تَنْزِيلُ الْكِتابِ مِنَ اللهِ الْعَزِيزِ الْعَلِيمِ * غافِرِ الذَّنْبِ وَقابِلِ التَّوْبِ شَدِيدِ الْعِقابِ ذِي الطَّوْلِ﴾. فإذا رجل من خلفي على بغلة شهباء عليه مقطعات يمنية فقال لي إذا قلت غافر الذنب فقل يا غافر الذنب اغفر لي ذنبي * وإذا قلت قابل التوب فقل يا قابل التوب تقبل توبتي. وإذا قلت شديد العقاب فقل يا شديد العقاب لا تعاقبني. وإذا قلت ذي الطول فقل يا ذا الطول تطول عليّ برحمة فالتفت فإذا لا أحد وخرجت فسألت مر بكم رجل على بغلة شهباء عليه مقطعات يمنية فقالوا ما مر بنا أحد فكانوا لا يرون الا أنه الياس.
+    text:
+      fr: 'Ibn ʿAsākir a cité des voies sur ceux des dévots qui se seraient réunis avec al-Yaʾs [lire : Ilyās], et il n''y a dans aucune de quoi se réjouir, à cause de la faiblesse de leur chaîne ou de l''ignorance où l''on est de celui à qui elles remontent. L''une des meilleures est ce qu''a dit Abū Bakr ibn Abī d-Dunyā : Bishr ibn Muʿādh m''a rapporté : Ḥammād ibn Wāqid nous a rapporté, d''après Thābit, qui a dit : nous étions avec Muṣʿab ibn az-Zubayr dans la campagne d''al-Kūfa. J''entrai dans un jardin pour y prier deux rakʿa, et je commençai : {Ḥā Mīm}{La descente du Livre vient d''Allah, le Puissant, le Très-Savant, Celui qui pardonne le péché, accueille le repentir, dont le châtiment est dur et la largesse abondante}. Et voilà un homme derrière moi, sur une mule grise, portant des vêtements du Yémen. Il me dit : quand tu dis « Celui qui pardonne le péché », dis : ô Toi qui pardonnes le péché, pardonne-moi mon péché. Quand tu dis « accueille le repentir », dis : ô Toi qui accueilles le repentir, accepte mon repentir. Quand tu dis « dont le châtiment est dur », dis : ô Toi dont le châtiment est dur, ne me châtie pas. Et quand tu dis « la largesse abondante », dis : ô Toi dont la largesse est abondante, étends sur moi une miséricorde. Je me retournai : il n''y avait personne. Je sortis et demandai : un homme est-il passé près de vous, sur une mule grise, portant des vêtements du Yémen ? Ils dirent : nul n''est passé près de nous. Ils ne pensaient qu''une chose : que c''était Ilyās.'
+      en: 'Ibn ''Asakir brought ways about those of the worshippers who met with al-Ya''s [read: Ilyas], and there is nothing to rejoice at in any of them, because of the weakness of their chain or because the one they go back to is unknown. One of the best of them is what Abu Bakr ibn Abi d-Dunya said: Bishr ibn Mu''adh reported to me: Hammad ibn Waqid reported to us, from Thabit, who said: we were with Mus''ab ibn az-Zubayr in the countryside of al-Kufa. I entered a garden to pray two rak''as in it, and I began: {Ha Mim}{The sending down of the Book is from Allah, the Mighty, the All-Knowing, the One who forgives sin, accepts repentance, is severe in punishment, abundant in bounty}. And there was a man behind me, on a grey mule, wearing garments of Yemen. He said to me: when you say "the One who forgives sin", say: O You who forgive sin, forgive me my sin. When you say "accepts repentance", say: O You who accept repentance, accept my repentance. When you say "severe in punishment", say: O You who are severe in punishment, do not punish me. And when you say "abundant in bounty", say: O You who are abundant in bounty, be bountiful to me with a mercy. I turned round: there was no one. I went out and asked: did a man pass by you on a grey mule, wearing garments of Yemen? They said: no one passed by us. They held only that it was Ilyas.'
+      id: 'Ibnu ''Asakir membawakan beberapa jalur tentang para ahli ibadah yang bertemu dengan al-Ya''s [baca: Ilyas], dan tidak ada satu pun darinya yang menggembirakan, karena lemahnya sanadnya atau karena tidak dikenalnya orang yang menjadi sandarannya. Di antara yang terbaik darinya adalah apa yang dikatakan Abu Bakar bin Abid Dunya: Bisyr bin Mu''adz menceritakan kepadaku: Hammad bin Waqid menceritakan kepada kami, dari Tsabit, ia berkata: kami bersama Mush''ab bin az-Zubair di pedesaan Kufah. Aku memasuki sebuah kebun untuk salat dua rakaat di dalamnya, lalu aku memulai: {Ha Mim}{Turunnya Kitab ini dari Allah, Yang Mahaperkasa, Maha Mengetahui, Yang mengampuni dosa, menerima tobat, keras hukuman-Nya, luas karunia-Nya}. Tiba-tiba ada seorang laki-laki di belakangku di atas seekor bagal kelabu, mengenakan pakaian Yaman. Ia berkata kepadaku: apabila engkau mengucapkan "Yang mengampuni dosa", katakanlah: wahai Yang mengampuni dosa, ampunilah dosaku. Apabila engkau mengucapkan "menerima tobat", katakanlah: wahai Yang menerima tobat, terimalah tobatku. Apabila engkau mengucapkan "keras hukuman-Nya", katakanlah: wahai Yang keras hukuman-Nya, janganlah menghukumku. Dan apabila engkau mengucapkan "luas karunia-Nya", katakanlah: wahai Yang luas karunia-Nya, limpahkanlah kepadaku rahmat. Aku menoleh, ternyata tidak ada seorang pun. Aku keluar lalu bertanya: apakah lewat pada kalian seorang laki-laki di atas bagal kelabu, mengenakan pakaian Yaman? Mereka berkata: tidak ada seorang pun yang lewat pada kami. Mereka tidak berpendapat kecuali bahwa ia Ilyas.'
+  quiz:
+  - block: 0
+    question:
+      ar: ما الذي يقوم عليه الدليل في إلياس والخضر؟
+      fr: Qu'établit la preuve au sujet d'Ilyās et d'al-Khaḍir ?
+      en: What does the proof establish about Ilyas and al-Khadir?
+      id: Apa yang ditegakkan dalil tentang Ilyas dan al-Khidhr?
+    options:
+      ar:
+      - أنهما ماتا
+      - أنهما حيان إلى اليوم
+      - أنهما في السماء
+      - أنهما ملكان
+      fr:
+      - Qu'ils sont morts
+      - Qu'ils vivent encore
+      - Qu'ils sont au ciel
+      - Qu'ils sont des anges
+      en:
+      - That they died
+      - That they are still alive
+      - That they are in the sky
+      - That they are angels
+      id:
+      - Bahwa keduanya telah wafat
+      - Bahwa keduanya masih hidup
+      - Bahwa keduanya di langit
+      - Bahwa keduanya malaikat
+  - block: 0
+    question:
+      ar: ما حكم ابن كثير على خبر اجتماعهما كل عام بعرفات؟
+      fr: Que dit Ibn Kathīr du récit de leur réunion annuelle à ʿArafāt ?
+      en: What does Ibn Kathir say of the report of their yearly gathering at 'Arafat?
+      id: Apa kata Ibnu Katsir tentang kabar berkumpulnya keduanya setiap tahun di 'Arafat?
+    options:
+      ar:
+      - لم يصح منه شيء
+      - صحيح متفق عليه
+      - لم يسمع به
+      - هو في القرآن
+      fr:
+      - Rien n'en est authentique
+      - Il est authentique et unanime
+      - Il n'en a pas entendu parler
+      - Il est dans le Coran
+      en:
+      - Nothing of it is authentic
+      - It is authentic and agreed upon
+      - He had not heard of it
+      - It is in the Qur'an
+      id:
+      - Tidak ada yang sahih darinya
+      - Sahih dan disepakati
+      - Ia tidak pernah mendengarnya
+      - Ada dalam Al-Qur'an
+  - block: 0
+    question:
+      ar: أين يجتمعان في رمضان على قول من ذكر ذلك؟
+      fr: Où se réuniraient-ils en Ramadan, selon ceux qui l'ont dit ?
+      en: Where are they said to gather in Ramadan?
+      id: Di manakah keduanya dikatakan berkumpul pada bulan Ramadan?
+    options:
+      ar:
+      - بيت المقدس
+      - دمشق
+      - مصر
+      - بابل
+      fr:
+      - Bayt al-Maqdis
+      - Damas
+      - L'Égypte
+      - Babylone
+      en:
+      - Bayt al-Maqdis
+      - Damascus
+      - Egypt
+      - Babylon
+      id:
+      - Baitul Maqdis
+      - Damaskus
+      - Mesir
+      - Babilonia
+- id: ilyas.03
+  title:
+    ar: سلام على إلياسين
+    fr: Paix sur Ilyāsīn
+    en: Peace be upon Ilyasin
+    id: Salam sejahtera atas Ilyasin
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 339
+    quran_refs:
+    - 37:127
+    - '37:40'
+    - 37:78
+    - 37:130
+    text_ar: وقوله تعالى. ﴿فَكَذَّبُوهُ فَإِنَّهُمْ لَمُحْضَرُونَ﴾ أي للعذاب إما في الدنيا والآخرة أو في الآخرة والأول أظهر على ما ذكره المفسرون والمؤرخون. وقوله ﴿إِلاّ عِبادَ اللهِ الْمُخْلَصِينَ﴾ أي إلا من آمن منهم وقوله ﴿وَتَرَكْنا عَلَيْهِ فِي الْآخِرِينَ﴾ أي أبقينا بعده ذكرا حسنا له في العالمين فلا يذكر إلا بخير ولهذا قال ﴿سَلامٌ عَلى إِلْياسِينَ﴾ أي سلام على الياس.
+    text:
+      fr: 'Et Sa parole, au Très-Haut : {Ils le traitèrent de menteur : ils seront donc amenés}, c''est-à-dire au châtiment, soit en ce bas monde et dans l''au-delà, soit dans l''au-delà. Le premier sens est plus apparent, d''après ce qu''ont mentionné les commentateurs et les historiens. Et Sa parole {sauf les serviteurs d''Allah élus}, c''est-à-dire sauf ceux d''entre eux qui ont cru. Et Sa parole {Et Nous avons laissé pour lui, chez les générations suivantes}, c''est-à-dire : Nous avons gardé après lui une belle mention de lui dans les mondes, et on ne le mentionne qu''en bien. C''est pourquoi Il a dit : {Paix sur Ilyāsīn !}, c''est-à-dire : paix sur Ilyās.'
+      en: 'And His words, the Exalted: {But they called him a liar: so they will be brought forward}, that is, to the punishment, either in this world and the hereafter, or in the hereafter. The first is more apparent, by what the commentators and the historians have mentioned. And His words {except the chosen servants of Allah}, that is, except those of them who believed. And His words {And We left for him among later generations}, that is: We kept after him a good mention of him in the worlds, and he is mentioned only with good. This is why He said: {Peace be upon Ilyasin!}, that is: peace be upon Ilyas.'
+      id: 'Dan firman Allah Ta''ala: {Lalu mereka mendustakannya, maka sungguh mereka akan dihadirkan}, yaitu untuk azab, baik di dunia dan akhirat, atau di akhirat. Yang pertama lebih jelas menurut apa yang disebutkan para ahli tafsir dan ahli sejarah. Dan firman-Nya {kecuali hamba-hamba Allah yang dipilih}, yaitu kecuali orang yang beriman dari mereka. Dan firman-Nya {Dan Kami tinggalkan baginya di kalangan orang-orang yang kemudian}, yaitu Kami tetapkan sesudahnya sebutan yang baik baginya di seluruh alam, sehingga ia tidak disebut kecuali dengan kebaikan. Karena itu Dia berfirman: {Salam sejahtera atas Ilyasin!}, yaitu salam sejahtera atas Ilyas.'
+  - kind: discussion
+    folded: true
+    page: 339
+    quran_refs: []
+    text_ar: العرب تلحق النون في أسماء كثيرة وتبدلها من غيرها كما قالوا إسماعيل واسماعين وإسرائيل واسرائين والياس والياسين. ومن قرأ سلام على آل ياسين أي على آل محمد وقرأ ابن مسعود وغيره سلام على ادراسين. ونقل عنه من طريق إسحاق عن عبيدة بن ربيعة عن ابن مسعود أنه قال الياس هو إدريس واليه ذهب الضحاك بن مزاحم وحكاه قتادة ومحمد بن إسحاق والصحيح أنه غيره كما تقدم والله أعلم
+    text:
+      fr: 'Les Arabes ajoutent le nūn à beaucoup de noms et le mettent à la place d''une autre lettre, comme ils ont dit Ismāʿīl et Ismāʿīn, Isrāʾīl et Isrāʾīn, Ilyās et Ilyāsīn. Et celui qui a lu « paix sur Āl Yāsīn », cela veut dire : sur la famille de Muḥammad. Ibn Masʿūd et d''autres ont lu : « paix sur Idrāsīn ». On a transmis de lui, par la voie d''Isḥāq, d''après ʿUbayda ibn Rabīʿa, d''après Ibn Masʿūd, qu''il a dit : Ilyās est Idrīs. C''est l''avis d''aḍ-Ḍaḥḥāk ibn Muzāḥim, et Qatāda et Muḥammad ibn Isḥāq l''ont rapporté. Ce qui est exact, c''est qu''il est un autre que lui, comme on l''a vu plus haut. Allah sait mieux.'
+      en: 'The Arabs add the nun to many names and put it in place of another letter, as they said Isma''il and Isma''in, Isra''il and Isra''in, Ilyas and Ilyasin. And whoever read "peace be upon Al Yasin", that means: upon the family of Muhammad. Ibn Mas''ud and others read: "peace be upon Idrasin". It has been transmitted from him, by the way of Ishaq, from ''Ubayda ibn Rabi''a, from Ibn Mas''ud, that he said: Ilyas is Idris. This is the view of ad-Dahhak ibn Muzahim, and Qatada and Muhammad ibn Ishaq related it. What is correct is that he is other than he, as was seen before. Allah knows best.'
+      id: 'Orang Arab menambahkan nun pada banyak nama dan menjadikannya pengganti huruf yang lain, sebagaimana mereka mengatakan Isma''il dan Isma''in, Isra''il dan Isra''in, Ilyas dan Ilyasin. Dan siapa yang membaca "salam sejahtera atas Al Yasin", yaitu atas keluarga Muhammad. Ibnu Mas''ud dan lainnya membaca: "salam sejahtera atas Idrasin". Dinukil darinya melalui jalur Ishaq, dari ''Ubaidah bin Rabi''ah, dari Ibnu Mas''ud, bahwa ia berkata: Ilyas adalah Idris. Kepada pendapat ini condong adh-Dhahhak bin Muzahim, dan Qatadah serta Muhammad bin Ishaq menceritakannya. Yang benar, ia bukan dia, sebagaimana telah lalu. Allah lebih mengetahui.'
+  quiz:
+  - block: 0
+    question:
+      ar: ما معنى ﴿فإنهم لمحضرون﴾؟
+      fr: Que veut dire « ils seront donc amenés » ?
+      en: What does "so they will be brought forward" mean?
+      id: Apa makna "maka sungguh mereka akan dihadirkan"?
+    options:
+      ar:
+      - محضرون للعذاب
+      - محضرون للضيافة
+      - محضرون للصلاة
+      - محضرون للحرب
+      fr:
+      - Amenés au châtiment
+      - Amenés à un repas
+      - Amenés à la prière
+      - Amenés à la guerre
+      en:
+      - Brought to the punishment
+      - Brought to a meal
+      - Brought to the prayer
+      - Brought to war
+      id:
+      - Dihadirkan untuk azab
+      - Dihadirkan untuk jamuan
+      - Dihadirkan untuk salat
+      - Dihadirkan untuk perang
+  - block: 0
+    question:
+      ar: ماذا ترك الله لإلياس بعده؟
+      fr: Qu'Allah a-t-Il gardé d'Ilyās après lui ?
+      en: What did Allah keep of Ilyas after him?
+      id: Apa yang Allah tetapkan bagi Ilyas sesudahnya?
+    options:
+      ar:
+      - ذكرا حسنا
+      - ملكا عظيما
+      - قصرا
+      - كنزا
+      fr:
+      - Une belle mention
+      - Un grand royaume
+      - Un palais
+      - Un trésor
+      en:
+      - A good mention
+      - A great kingdom
+      - A palace
+      - A treasure
+      id:
+      - Sebutan yang baik
+      - Kerajaan yang besar
+      - Istana
+      - Harta simpanan
+  - block: 0
+    question:
+      ar: من هو المقصود في ﴿سلام على إلياسين﴾؟
+      fr: Qui est visé par « Paix sur Ilyāsīn » ?
+      en: Who is meant by "Peace be upon Ilyasin"?
+      id: Siapakah yang dimaksud dengan "Salam sejahtera atas Ilyasin"?
+    options:
+      ar:
+      - إلياس
+      - اليسع
+      - يونس
+      - إسماعيل
+      fr:
+      - Ilyās
+      - Al-Yasaʿ
+      - Yūnus
+      - Ismāʿīl
+      en:
+      - Ilyas
+      - Al-Yasa'
+      - Yunus
+      - Isma'il
+      id:
+      - Ilyas
+      - Al-Yasa'
+      - Yunus
+      - Isma'il
