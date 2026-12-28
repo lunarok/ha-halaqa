@@ -1047,6 +1047,7 @@ available:
 76. **The commanders and martyrs of Mu'ta** (10 episodes): Zayd, Ja'far, 'Abd Allah ibn Rawaha, the martyrs, the poems of Hassan and Ka'b.
 77. **The letters of the Messenger of Allah ﷺ to the kings** (14 episodes): Heraclius and Abu Sufyan, Chosroes, Badham, al-Muqawqis.
 78. **Dhat as-Salasil and the seashore** (7 episodes): 'Amr and Abu 'Ubayda, the cold night, the army of the khabat, the death of the Negus.
+79. **The Conquest: the broken pact** (7 episodes): the night of al-Watir, Abu Sufyan in Medina, Hatib's letter.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

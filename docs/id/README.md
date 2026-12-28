@@ -1057,6 +1057,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 76. **Para pemimpin dan syuhada Mu'tah** (10 episode): Zaid, Ja'far, 'Abdullah bin Rawahah, para syuhada, syair Hassan dan Ka'b.
 77. **Surat-surat Rasulullah ﷺ kepada para raja** (14 episode): Heraklius dan Abu Sufyan, Kisra, Badzam, al-Muqauqis.
 78. **Dzatus Salasil dan tepi laut** (7 episode): 'Amr dan Abu 'Ubaidah, malam yang dingin, pasukan khabath, wafatnya Najasyi.
+79. **Penaklukan: perjanjian yang dilanggar** (7 episode): malam al-Watir, Abu Sufyan di Madinah, surat Hathib.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

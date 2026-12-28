@@ -1069,6 +1069,7 @@ vous avez lu. Chapitres disponibles :
 76. **Les chefs et les martyrs de Muʾta** (10 épisodes) : Zayd, Jaʿfar, ʿAbd Allāh ibn Rawāḥa, les martyrs, les poèmes de Ḥassān et de Kaʿb.
 77. **Les lettres du Messager d'Allah ﷺ aux rois** (14 épisodes) : Héraclius et Abū Sufyān, Chosroès, Bādhām, al-Muqawqis.
 78. **Dhāt as-Salāsil et le rivage de la mer** (7 épisodes) : ʿAmr et Abū ʿUbayda, la nuit froide, l'armée du khabaṭ, la mort du Négus.
+79. **La Conquête : le pacte rompu** (7 épisodes) : la nuit d'al-Watīr, Abū Sufyān à Médine, la lettre de Ḥāṭib.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
