@@ -1115,6 +1115,7 @@ vous avez lu. Chapitres disponibles :
 122. **La prière sur lui, son enterrement et le deuil** (9 épisodes) : groupe après groupe, sans imam, enterré là où il a été pris, le songe de ʿĀʾisha, l'anneau d'al-Mughīra, sa tombe, les larmes d'Umm Ayman.
 123. **Les condoléances, les élégies et ce qu'il laissa** (6 épisodes) : « En Allah est une consolation », Suhayl à La Mecque, l'élégie de Ḥassān, ni dinar ni dirham, le cavalier sous l'arbre.
 124. **« On n'hérite pas de nous »** (4 épisodes) : une aumône et non un héritage, Fadak, ʿAlī renouvelle son allégeance, ʿUmar prend les Compagnons à témoin, Abū Bakr au chevet de Fāṭima.
+125. **Ses épouses, les mères des croyants** (8 épisodes) : Khadīja et ses filles, les neuf épouses qu'il laissa, l'ordre de ses mariages, Māriya et Rayḥāna.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
