@@ -1060,6 +1060,7 @@ available:
 89. **The sharing of the spoils of Hawazin** (7 episodes): the delegation, the cloak, eighty ewes for one blow, the reproach and the tears of the Ansar, 'Abbas ibn Mirdas, the gifts.
 90. **At al-Ji'rana** (4 episodes): Malik ibn 'Awf, the one who disputed the sharing, ash-Shayma', an-Nudayr.
 91. **The umra of al-Ji'rana and Ka'b ibn Zuhayr** (10 episodes): the umra by night, the man with the perfume, 'Attab in Mecca, Bujayr's letter, Ka'b in Medina, "Su'ad has departed", the cloak, the praise of the Ansar, the year eight, Dhu al-Khalasa.
+92. **The expedition of Tabuk: from Medina to Tabuk** (13 episodes): the order to march, the preparations, 'Uthman, those who wept, Abu Musa, the departure, Abu Khaythama, Abu Dharr, the thirst, the provisions, al-Hijr, the wind, the spring.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

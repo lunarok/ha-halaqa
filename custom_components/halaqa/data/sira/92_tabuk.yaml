@@ -1,0 +1,1789 @@
+format: halaqa-sira/1
+chapter:
+  id: tabuk
+  order: 92
+  title:
+    ar: 'غزوة تبوك: من المدينة إلى تبوك'
+    fr: 'L''expédition de Tabūk : de Médine à Tabūk'
+    en: 'The expedition of Tabuk: from Medina to Tabuk'
+    id: 'Perang Tabuk: dari Madinah ke Tabuk'
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 5, p. 2-12, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: tabuk.01
+  title:
+    ar: الأمر بغزو الروم
+    fr: L'ordre de marcher contre les Byzantins
+    en: The order to march against the Byzantines
+    id: Perintah memerangi Romawi
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 2
+    quran_refs:
+    - 9:28-29
+    text_ar: '§سنة تسع من الهجرة§ §ذكر غزوة تبوك في رجب منها§ قال الله تعالى ﴿يا أَيُّهَا الَّذِينَ آمَنُوا إِنَّمَا الْمُشْرِكُونَ نَجَسٌ فَلا يَقْرَبُوا الْمَسْجِدَ الْحَرامَ بَعْدَ عامِهِمْ هذا وَإِنْ خِفْتُمْ عَيْلَةً فَسَوْفَ يُغْنِيكُمُ اللهُ مِنْ فَضْلِهِ إِنْ شاءَ إِنَّ اللهَ عَلِيمٌ حَكِيمٌ، * قاتِلُوا الَّذِينَ لا يُؤْمِنُونَ بِاللهِ وَلا بِالْيَوْمِ الْآخِرِ وَلا يُحَرِّمُونَ ما حَرَّمَ اللهُ وَرَسُولُهُ وَلا يَدِينُونَ دِينَ الْحَقِّ مِنَ الَّذِينَ أُوتُوا الْكِتابَ حَتّى يُعْطُوا الْجِزْيَةَ عَنْ يَدٍ وَهُمْ صاغِرُونَ﴾ روى عن ابن عباس ومجاهد وعكرمة وسعيد بن جبير وقتادة والضحاك وغيرهم: أنه لما أمر الله تعالى أن يمنع المشركون من قربان المسجد الحرام في الحج وغيره. قالت قريش: لينقطعن عنا المتاجر والأسواق أيام الحج وليذهبن ما كنا نصيب منها، فعوضهم الله عن ذلك بالأمر بقتال أهل الكتاب حتى يسلموا أو يعطوا الجزية عن يد وهم صاغرون.'
+    text:
+      fr: '§An neuf de l''hégire§
+
+
+        §L''expédition de Tabūk, en rajab de cette année§
+
+
+        Allah Très-Haut dit : {Ô vous qui croyez, les polythéistes ne sont qu''impureté : qu''ils n''approchent donc plus de la Mosquée sacrée après cette année-ci. Et si vous craignez la pauvreté, Allah vous enrichira de Sa faveur, s''Il le veut. Allah est savant et sage. Combattez ceux qui ne croient ni en Allah ni au jour dernier, n''interdisent pas ce qu''Allah et Son messager ont interdit et ne professent pas la religion de la vérité, parmi ceux qui ont reçu le Livre, jusqu''à ce qu''ils versent la jizya de leur main, en étant humbles} On rapporte d''Ibn ʿAbbās, de Mujāhid, de ʿIkrima, de Saʿīd ibn Jubayr, de Qatāda, d''aḍ-Ḍaḥḥāk et d''autres : quand Allah Très-Haut ordonna d''interdire aux polythéistes d''approcher de la Mosquée sacrée, pour le hajj et le reste, Quraysh dit : « Les commerces et les marchés des jours du hajj vont nous être coupés, et ce que nous en tirions va s''en aller. » Allah les en dédommagea par l''ordre de combattre les gens du Livre, jusqu''à ce qu''ils embrassent l''islam ou versent la jizya de leur main, en étant humbles.'
+      en: '§Year nine of the Hijra§
+
+
+        §The expedition of Tabuk, in Rajab of that year§
+
+
+        Allah Most High said: {O you who believe, the polytheists are nothing but impurity, so let them not come near the Sacred Mosque after this year of theirs. And if you fear poverty, Allah will enrich you from His favor, if He wills. Allah is knowing, wise. Fight those who do not believe in Allah nor in the last day, do not forbid what Allah and His messenger have forbidden and do not profess the religion of truth, of those who were given the Book, until they pay the jizya by hand, being humbled} It is narrated from Ibn ''Abbas, Mujahid, ''Ikrima, Sa''id ibn Jubayr, Qatada, ad-Dahhak and others: when Allah Most High ordered that the polytheists be kept from approaching the Sacred Mosque, for the hajj and otherwise, Quraysh said: "The trade and the markets of the days of hajj will be cut off from us, and what we used to gain from them will go." Allah compensated them for that by the order to fight the People of the Book until they embrace Islam or pay the jizya by hand, being humbled.'
+      id: '§Tahun sembilan Hijriah§
+
+
+        §Perang Tabuk pada bulan Rajab tahun itu§
+
+
+        Allah Ta''ala berfirman: {Wahai orang-orang yang beriman, sesungguhnya kaum musyrik itu tidak lain najis, maka janganlah mereka mendekati Masjidil Haram sesudah tahun mereka ini. Dan jika kalian takut miskin, Allah akan mencukupkan kalian dari karunia-Nya jika Dia menghendaki. Sungguh Allah mengetahui lagi bijaksana. Perangilah orang-orang yang tidak beriman kepada Allah dan tidak pula kepada hari akhir, tidak mengharamkan apa yang diharamkan Allah dan Rasul-Nya, dan tidak beragama dengan agama yang benar, dari orang-orang yang diberi Kitab, hingga mereka membayar jizyah dengan tangan sedang mereka tunduk} Diriwayatkan dari Ibnu ''Abbas, Mujahid, ''Ikrimah, Sa''id bin Jubair, Qatadah, adh-Dhahhak dan lainnya: ketika Allah Ta''ala memerintahkan agar kaum musyrikin dicegah mendekati Masjidil Haram, dalam haji dan selainnya, Quraisy berkata: "Sungguh perdagangan dan pasar pada hari-hari haji akan terputus dari kita, dan akan hilang apa yang biasa kita peroleh darinya." Allah menggantinya bagi mereka dengan perintah memerangi Ahli Kitab hingga mereka masuk Islam atau membayar jizyah dengan tangan sedang mereka tunduk.'
+  - kind: text
+    folded: false
+    page: 2
+    quran_refs:
+    - 9:123
+    - 9:41-42
+    - 9:122
+    text_ar: 'قلت: فعزم رسول الله ﷺ على قتال الروم لأنهم أقرب الناس اليه وأولى الناس بالدعوة إلى الحق لقربهم إلى الإسلام وأهله. وقد قال الله تعالى ﴿يا أَيُّهَا الَّذِينَ آمَنُوا قاتِلُوا الَّذِينَ يَلُونَكُمْ مِنَ الْكُفّارِ وَلْيَجِدُوا فِيكُمْ غِلْظَةً وَاِعْلَمُوا أَنَّ اللهَ مَعَ الْمُتَّقِينَ﴾ فلما عزم رسول الله ﷺ على غزو الروم عام تبوك وكان ذلك في حر شديد وضيق من الحال جلى للناس أمرها ودعي من حوله من أحياء الاعراب للخروج معه فاوعب معه بشر كثير كما سيأتي قريبا من ثلاثين الفا وتخلف آخرون فعاتب الله من تخلف منهم لغير عذر من المنافقين والمقصرين، ولامهم ووبخهم وقرعهم أشد التقريع وفضحهم أشد الفضيحة وأنزل فيهم قرآنا يتلى وبين أمرهم في سورة براءة كما قد بينا ذلك مبسوطا في التفسير وأمر المؤمنين بالنفر على كل حال. فقال تعالى ﴿اِنْفِرُوا خِفافاً وَثِقالاً وَجاهِدُوا بِأَمْوالِكُمْ وَأَنْفُسِكُمْ فِي سَبِيلِ اللهِ ذلِكُمْ خَيْرٌ لَكُمْ إِنْ كُنْتُمْ تَعْلَمُونَ، * لَوْ كانَ عَرَضاً قَرِيباً وَسَفَراً قاصِداً لاتَّبَعُوكَ وَلكِنْ بَعُدَتْ عَلَيْهِمُ الشُّقَّةُ وَسَيَحْلِفُونَ بِاللهِ لَوِ اِسْتَطَعْنا لَخَرَجْنا مَعَكُمْ يُهْلِكُونَ أَنْفُسَهُمْ وَاللهُ يَعْلَمُ إِنَّهُمْ لَكاذِبُونَ﴾ ثم الآيات بعدها. ثم قال تعالى ﴿وَما كانَ الْمُؤْمِنُونَ لِيَنْفِرُوا كَافَّةً فَلَوْلا نَفَرَ مِنْ كُلِّ فِرْقَةٍ مِنْهُمْ طائِفَةٌ لِيَتَفَقَّهُوا فِي الدِّينِ وَلِيُنْذِرُوا قَوْمَهُمْ إِذا رَجَعُوا إِلَيْهِمْ لَعَلَّهُمْ يَحْذَرُونَ﴾ فقيل إن هذه ناسخة لتلك وقيل لا فالله أعلم.'
+    text:
+      fr: 'Je dis : le Messager d''Allah ﷺ résolut donc de combattre les Byzantins, parce qu''ils étaient les gens les plus proches de lui, et les plus dignes d''être appelés à la vérité, étant proches de l''islam et de ses gens. Allah Très-Haut a dit : {Ô vous qui croyez, combattez ceux des mécréants qui sont près de vous, et qu''ils trouvent en vous de la fermeté. Et sachez qu''Allah est avec ceux qui Le craignent} Quand le Messager d''Allah ﷺ résolut de marcher contre les Byzantins, l''année de Tabūk, c''était par une forte chaleur et dans une situation étroite. Il exposa l''affaire clairement aux gens et appela les tribus bédouines d''alentour à partir avec lui. Beaucoup de monde partit avec lui, près de trente mille, comme on le verra. D''autres restèrent en arrière. Allah réprimanda ceux des hypocrites et des négligents qui étaient restés sans excuse ; Il les blâma, les tança, les reprit de la façon la plus dure, les démasqua de la façon la plus complète, fit descendre à leur sujet un Coran qu''on récite, et exposa leur affaire dans la sourate Barāʾa, comme nous l''avons montré en détail dans le Tafsīr. Et Il ordonna aux croyants de partir dans tous les cas.
+
+
+        Il dit, Très-Haut : {Partez en campagne, légers et lourds, et luttez avec vos biens et vos personnes dans le chemin d''Allah. Cela est meilleur pour vous, si vous saviez. S''il s''était agi d''un gain proche et d''un voyage aisé, ils t''auraient suivi ; mais la distance leur a paru longue. Et ils jureront par Allah : « Si nous avions pu, nous serions partis avec vous. » Ils se perdent eux-mêmes, et Allah sait bien qu''ils mentent} puis les versets qui suivent. Puis Il dit, Très-Haut : {Les croyants n''ont pas à partir en campagne tous ensemble. Pourquoi, de chaque groupe d''entre eux, un détachement ne partirait-il pas, pour s''instruire dans la religion et avertir les leurs quand ils reviendront à eux ? Peut-être prendront-ils garde} On a dit que ce verset abrogeait l''autre, et on a dit que non. Allah sait mieux.'
+      en: 'I say: so the Messenger of Allah ﷺ resolved to fight the Byzantines, because they were the people nearest to him, and the most deserving to be called to the truth, being close to Islam and its people. Allah Most High has said: {O you who believe, fight those of the unbelievers who are near to you, and let them find firmness in you. And know that Allah is with those who fear Him} When the Messenger of Allah ﷺ resolved to march against the Byzantines in the year of Tabuk, that was in severe heat and in straitened circumstances. He made the matter clear to the people and called the Bedouin tribes around him to go out with him. A great many people went out with him, close to thirty thousand, as will come. Others stayed behind. Allah reproached those of the hypocrites and the negligent who stayed behind without excuse; He blamed them, rebuked them, censured them most severely, exposed them most completely, sent down about them a Qur''an that is recited, and made their case clear in sura Bara''a, as we have shown at length in the Tafsir. And He ordered the believers to go forth in every case.
+
+
+        He said, Most High: {Go forth, light and heavy, and strive with your wealth and your persons in the way of Allah. That is better for you, if you only knew. Had it been a gain close at hand and an easy journey, they would have followed you; but the distance seemed long to them. And they will swear by Allah: "Had we been able, we would have gone out with you." They ruin themselves, and Allah knows well that they are lying} then the verses after them. Then He said, Most High: {It is not for the believers to go forth all together. Why should not a party from every group of them go forth, to gain understanding in the religion and to warn their people when they return to them? Perhaps they will beware} It has been said that this one abrogates the other, and it has been said that it does not. Allah knows best.'
+      id: 'Aku berkata: maka Rasulullah ﷺ bertekad memerangi Romawi, karena merekalah orang yang paling dekat dengan beliau dan yang paling layak diseru kepada kebenaran karena kedekatan mereka dengan Islam dan pemeluknya. Allah Ta''ala telah berfirman: {Wahai orang-orang yang beriman, perangilah orang-orang kafir yang berada di dekat kalian, dan hendaklah mereka mendapati ketegasan pada kalian. Ketahuilah bahwa Allah bersama orang-orang yang bertakwa} Ketika Rasulullah ﷺ bertekad memerangi Romawi pada tahun Tabuk, itu terjadi dalam panas yang sangat dan keadaan yang sempit. Beliau menjelaskan perkara itu kepada orang-orang dan menyeru kabilah-kabilah Badui di sekitarnya agar keluar bersamanya. Banyak sekali orang yang berangkat bersamanya, hampir tiga puluh ribu, sebagaimana akan disebutkan. Yang lain tertinggal. Allah menegur orang munafik dan orang lalai yang tertinggal tanpa uzur; Dia mencela, memarahi dan mengecam mereka sekeras-kerasnya, membongkar mereka selengkap-lengkapnya, menurunkan tentang mereka Al-Qur''an yang dibaca, dan menjelaskan perkara mereka dalam surah Bara''ah, sebagaimana telah kami terangkan panjang lebar dalam Tafsir. Dan Dia memerintahkan kaum mukminin berangkat dalam segala keadaan.
+
+
+        Dia berfirman, Ta''ala: {Berangkatlah, baik ringan maupun berat, dan berjuanglah dengan harta dan jiwa kalian di jalan Allah. Itu lebih baik bagi kalian, jika kalian mengetahui. Seandainya itu keuntungan yang dekat dan perjalanan yang mudah, tentu mereka mengikutimu; tetapi jarak itu terasa jauh bagi mereka. Dan mereka akan bersumpah dengan nama Allah: "Seandainya kami sanggup, tentu kami keluar bersama kalian." Mereka membinasakan diri sendiri, dan Allah mengetahui bahwa mereka benar-benar berdusta} kemudian ayat-ayat sesudahnya. Kemudian Dia berfirman, Ta''ala: {Tidaklah patut orang-orang mukmin berangkat semuanya. Mengapa tidak berangkat dari setiap golongan mereka serombongan, untuk mendalami agama dan memperingatkan kaumnya apabila mereka kembali kepadanya? Mudah-mudahan mereka berhati-hati} Dikatakan bahwa ayat ini menghapus ayat yang itu, dan dikatakan pula tidak. Allah lebih mengetahui.'
+  quiz:
+  - block: 0
+    question:
+      ar: ممّ خافت قريش حين منع المشركون من المسجد الحرام؟
+      fr: Que craignit Quraysh quand les polythéistes furent écartés de la Mosquée sacrée ?
+      en: What did Quraysh fear when the polytheists were kept from the Sacred Mosque?
+      id: Apa yang ditakutkan Quraisy ketika kaum musyrikin dicegah dari Masjidil Haram?
+    options:
+      ar:
+      - انقطاع المتاجر والأسواق
+      - نقص الماء
+      - غزو الحبشة
+      - خراب الكعبة
+      fr:
+      - La perte des commerces et des marchés
+      - Le manque d'eau
+      - Une attaque des Abyssins
+      - La ruine de la Kaaba
+      en:
+      - The loss of trade and markets
+      - A lack of water
+      - An attack by the Abyssinians
+      - The ruin of the Kaaba
+      id:
+      - Terputusnya perdagangan dan pasar
+      - Kekurangan air
+      - Serangan Habasyah
+      - Runtuhnya Ka'bah
+  - block: 1
+    question:
+      ar: لماذا بدأ ﷺ بالروم؟
+      fr: Pourquoi visa-t-il ﷺ les Byzantins ?
+      en: Why did he ﷺ choose the Byzantines?
+      id: Mengapa beliau ﷺ memilih Romawi?
+    options:
+      ar:
+      - لأنهم أقرب الناس إليه
+      - لأنهم أضعف الناس
+      - لأن قريشا طلبت ذلك
+      - لأنهم حاصروا المدينة
+      fr:
+      - Ils étaient les plus proches de lui
+      - Ils étaient les plus faibles
+      - Quraysh l'avait demandé
+      - Ils assiégeaient Médine
+      en:
+      - They were the nearest to him
+      - They were the weakest
+      - Quraysh had asked for it
+      - They were besieging Medina
+      id:
+      - Mereka yang paling dekat dengan beliau
+      - Mereka yang paling lemah
+      - Quraisy memintanya
+      - Mereka mengepung Madinah
+  - block: 1
+    question:
+      ar: كم خرج معه ﷺ تقريبا؟
+      fr: Combien partirent avec lui ﷺ, environ ?
+      en: About how many went out with him ﷺ?
+      id: Kira-kira berapa orang yang berangkat bersama beliau ﷺ?
+    options:
+      ar:
+      - ثلاثون ألفا
+      - ثلاثة آلاف
+      - سبعمائة
+      - مائة ألف
+      fr:
+      - Trente mille
+      - Trois mille
+      - Sept cents
+      - Cent mille
+      en:
+      - Thirty thousand
+      - Three thousand
+      - Seven hundred
+      - A hundred thousand
+      id:
+      - Tiga puluh ribu
+      - Tiga ribu
+      - Tujuh ratus
+      - Seratus ribu
+- id: tabuk.02
+  title:
+    ar: التهيؤ في شدة الحر
+    fr: Les préparatifs, au plus fort de la chaleur
+    en: The preparations, in the height of the heat
+    id: Persiapan di tengah panas yang sangat
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 3
+    quran_refs:
+    - '9:49'
+    - 9:81-82
+    text_ar: 'قال ابن إسحاق: ثم أقام رسول الله ﷺ بالمدينة ما بين ذي الحجة إلى رجب - يعنى من سنة تسع - ثم أمر الناس بالتهيؤ لغزو الروم. فذكر الزهري ويزيد بن رومان وعبد الله بن أبى بكر وعاصم ابن عمر بن قتادة وغيرهم من علمائنا كل يحدث عن غزوة تبوك ما بلغه عنها وبعض القوم يحدث ما لم يحدث بعض أن رسول الله ﷺ أمر أصحابه بالتهيؤ لغزو الروم وذلك في زمان عسرة من الناس وشدة من الحر وجدب من البلاد وحين طابت الثمار فالناس يحبون المقام في ثمارهم وظلالهم ويكرهون الشخوص في الحال من الزمان الّذي هم عليه، وكان رسول الله ﷺ قل ما يخرج في غزوة إلا كنى عنها إلا ما كان من غزوة تبوك فإنه بينها للناس لبعد المشقة وشدة الزمان وكثرة العدو الّذي يصمد اليه ليتأهب الناس لذلك أهبته. فأمرهم بالجهاد وأخبرهم أنه يريد الروم. فقال رسول الله ﷺ ذات يوم وهو في جهازه ذلك للجد بن قيس أحد بنى سلمة «يا جد هل لك العام في جلاد بنى الأصفر؟» فقال يا رسول الله أو تأذن لي ولا تفتني فو الله لقد عرف قومي أنه ما رجل باشد عجبا بالنساء منى وإني أخشى إن رأيت نساء بنى الأصفر أن لا أصبر، فاعرض عنه رسول الله ﷺ وقال «قد أذنت لك» ففي الجد أنزل الله هذه الآية ﴿وَمِنْهُمْ مَنْ يَقُولُ اِئْذَنْ لِي وَلا تَفْتِنِّي أَلا فِي الْفِتْنَةِ سَقَطُوا وَإِنَّ جَهَنَّمَ لَمُحِيطَةٌ بِالْكافِرِينَ﴾ وقال قوم من المنافقين بعضهم لبعض: لا تنفروا في الحر زهادة في الجهاد وشكافى الحق وإرجافا بالرسول ﷺ فانزل الله فيهم ﴿وَقالُوا لا تَنْفِرُوا فِي الْحَرِّ قُلْ نارُ جَهَنَّمَ أَشَدُّ حَرًّا لَوْ كانُوا يَفْقَهُونَ، * فَلْيَضْحَكُوا قَلِيلاً وَلْيَبْكُوا كَثِيراً جَزاءً بِما كانُوا يَكْسِبُونَ﴾.'
+    text:
+      fr: 'Ibn Isḥāq dit : puis le Messager d''Allah ﷺ resta à Médine de dhū al-ḥijja à rajab, c''est-à-dire de l''an neuf ; puis il ordonna aux gens de se préparer à marcher contre les Byzantins. Az-Zuhrī, Yazīd ibn Rūmān, ʿAbd Allāh ibn Abī Bakr, ʿĀṣim ibn ʿUmar ibn Qatāda et d''autres de nos savants ont mentionné, chacun rapportant de l''expédition de Tabūk ce qui lui en est parvenu, et les uns rapportant ce que d''autres ne rapportent pas, que le Messager d''Allah ﷺ ordonna à ses compagnons de se préparer à marcher contre les Byzantins. C''était un temps de gêne pour les gens, de forte chaleur et de sécheresse dans le pays, au moment où les fruits étaient mûrs : les gens aimaient rester parmi leurs fruits et leurs ombrages, et répugnaient à partir dans un temps pareil. Le Messager d''Allah ﷺ partait rarement en expédition sans en cacher le but, sauf pour l''expédition de Tabūk : il l''exposa clairement aux gens, à cause de la longueur de la route [le texte porte « المشقة », lire : الشقة], de la dureté du temps et du grand nombre de l''ennemi vers lequel il marchait, afin que les gens s''y préparent comme il fallait. Il leur ordonna la lutte et les informa qu''il visait les Byzantins.
+
+
+        Le Messager d''Allah ﷺ dit un jour, pendant ces préparatifs, à al-Jadd ibn Qays, un des Banū Salima : « Ô Jadd, veux-tu, cette année, combattre les Banū al-Aṣfar ? » Il dit : « Ô Messager d''Allah, ne me dispenserais-tu pas, sans me tenter ? Par Allah, les miens savent qu''il n''y a pas d''homme plus porté que moi sur les femmes, et je crains, si je vois les femmes des Banū al-Aṣfar, de ne pas me contenir. » Le Messager d''Allah ﷺ se détourna de lui et dit : « Je te dispense. » C''est au sujet d''al-Jadd qu''Allah fit descendre ce verset : {Il en est parmi eux qui dit : « Dispense-moi et ne me tente pas. » Mais c''est bien dans la tentation qu''ils sont tombés, et la Géhenne enveloppe les mécréants}
+
+
+        Des hypocrites se dirent les uns aux autres : « Ne partez pas en campagne par cette chaleur », par désintérêt pour la lutte, par doute de la vérité et pour répandre des bruits contre le Messager ﷺ. Allah fit descendre à leur sujet : « Et ils ont dit : ne partez pas en campagne par cette chaleur. Dis : le feu de la Géhenne est d''une chaleur plus forte, s''ils comprenaient. {Qu''ils rient donc un peu, et qu''ils pleurent beaucoup, en rétribution de ce qu''ils acquéraient} »'
+      en: 'Ibn Ishaq said: then the Messenger of Allah ﷺ stayed in Medina from Dhu al-Hijja to Rajab, that is, of the year nine; then he ordered the people to prepare to march against the Byzantines. Az-Zuhri, Yazid ibn Ruman, ''Abd Allah ibn Abi Bakr, ''Asim ibn ''Umar ibn Qatada and others of our scholars mentioned, each relating what had reached him of the expedition of Tabuk, and some relating what others do not, that the Messenger of Allah ﷺ ordered his companions to prepare to march against the Byzantines. That was in a time of hardship for the people, of severe heat and of drought in the land, when the fruits were ripe: the people loved to stay among their fruits and shade, and disliked setting out in the time they were in. The Messenger of Allah ﷺ rarely went out on an expedition without concealing its goal, except for the expedition of Tabuk: he made it clear to the people because of the length of the road [the text has "المشقة", read: الشقة], the hardness of the time and the great number of the enemy towards whom he was heading, so that the people might make ready for it as was needed. He ordered them to strive and told them that he was making for the Byzantines.
+
+
+        The Messenger of Allah ﷺ said one day, during these preparations of his, to al-Jadd ibn Qays, one of the Banu Salima: "O Jadd, would you like this year to fight the Banu al-Asfar?" He said: "O Messenger of Allah, would you not excuse me, and not put me to temptation? By Allah, my people know that there is no man fonder of women than I, and I fear that if I see the women of the Banu al-Asfar I will not hold back." The Messenger of Allah ﷺ turned away from him and said: "I excuse you." It was about al-Jadd that Allah sent down this verse: {Among them is one who says: "Excuse me, and do not put me to temptation." But it is into temptation that they have fallen, and Gehenna surrounds the unbelievers}
+
+
+        Some of the hypocrites said to one another: "Do not go forth in the heat", out of disinterest in the struggle, doubt about the truth and to spread rumors against the Messenger ﷺ. Allah sent down about them: "And they said: do not go forth in the heat. Say: the fire of Gehenna is stronger in heat, if they understood. {So let them laugh a little and weep much, in return for what they used to earn}"'
+      id: 'Ibnu Ishaq berkata: kemudian Rasulullah ﷺ tinggal di Madinah antara Dzulhijjah hingga Rajab, yaitu tahun sembilan; kemudian beliau memerintahkan orang-orang bersiap memerangi Romawi. Az-Zuhri, Yazid bin Ruman, ''Abdullah bin Abi Bakar, ''Ashim bin ''Umar bin Qatadah dan ulama kami yang lain menyebutkan, masing-masing menceritakan apa yang sampai kepadanya tentang perang Tabuk, dan sebagian menceritakan apa yang tidak diceritakan sebagian lain, bahwa Rasulullah ﷺ memerintahkan para sahabatnya bersiap memerangi Romawi. Itu pada masa kesulitan orang-orang, panas yang sangat dan kekeringan negeri, ketika buah-buahan telah masak: orang-orang senang tinggal di antara buah-buahan dan naungan mereka, dan tidak suka berangkat pada masa seperti itu. Rasulullah ﷺ jarang keluar dalam suatu perang tanpa menyamarkan tujuannya, kecuali perang Tabuk: beliau menjelaskannya kepada orang-orang karena jauhnya perjalanan [teks memuat "المشقة", baca: الشقة], beratnya masa dan banyaknya musuh yang dituju, agar orang-orang bersiap sebagaimana mestinya. Beliau memerintahkan mereka berjihad dan mengabarkan bahwa yang ditujunya adalah Romawi.
+
+
+        Suatu hari, dalam persiapannya itu, Rasulullah ﷺ berkata kepada al-Jadd bin Qais, salah seorang Bani Salimah: "Wahai Jadd, maukah engkau tahun ini memerangi Bani al-Ashfar?" Ia berkata: "Wahai Rasulullah, tidakkah engkau mengizinkanku dan tidak menjerumuskanku ke dalam fitnah? Demi Allah, kaumku tahu bahwa tidak ada lelaki yang lebih tertarik kepada perempuan daripada aku, dan aku khawatir bila melihat perempuan-perempuan Bani al-Ashfar aku tidak dapat menahan diri." Rasulullah ﷺ berpaling darinya dan berkata: "Aku mengizinkanmu." Tentang al-Jadd itulah Allah menurunkan ayat ini: {Di antara mereka ada yang berkata: "Izinkanlah aku dan jangan menjerumuskanku ke dalam fitnah." Ketahuilah, ke dalam fitnah itulah mereka telah jatuh, dan Jahanam benar-benar mengepung orang-orang kafir}
+
+
+        Sebagian orang munafik berkata satu sama lain: "Janganlah kalian berangkat dalam panas ini", karena enggan berjihad, ragu akan kebenaran dan menyebarkan kabar buruk tentang Rasul ﷺ. Allah menurunkan tentang mereka: "Dan mereka berkata: janganlah kalian berangkat dalam panas ini. Katakanlah: api Jahanam lebih panas lagi, sekiranya mereka memahami. {Maka biarlah mereka tertawa sedikit dan menangis banyak, sebagai balasan atas apa yang dahulu mereka perbuat}"'
+  - kind: hadith
+    folded: true
+    page: 3
+    quran_refs: []
+    text_ar: 'قال ابن هشام: حدثني الثقة عمن حدثه عن محمد بن طلحة بن عبد الرحمن عن إسحاق بن إبراهيم بن عبد الله ابن حارثة عن أبيه عن جده قال: بلغ رسول الله ﷺ أن ناسا من المنافقين يجتمعون في بيت سويلم اليهودي - وكان بيته عند جاسوم - يثبطون الناس عن رسول الله ﷺ في غزوة تبوك فبعث اليهم طلحة بن عبيد الله في نفر من أصحابه وأمره أن يحرق عليهم بيت سويلم، ففعل طلحة فاقتحم الضحاك ابن خليفة من ظهر البيت فانكسرت رجله، واقتحم أصحابه فافلتوا فقال الضحاك في ذلك: كادت وبيت الله نار محمد / يشيط بها الضحاك وابن أبيرق وظلت وقد طبقت كبس [حاشية: الكبس: البيت الصغير] سويلم / أنوء على رجلي كسيرا ومرفق سلام عليكم لا أعود لمثلها / أخاف ومن تشمل به النار يحرق'
+    text:
+      fr: 'Ibn Hishām dit, avec sa chaîne, d''Isḥāq ibn Ibrāhīm ibn ʿAbd Allāh ibn Ḥāritha, de son père, de son grand-père : il parvint au Messager d''Allah ﷺ que des hypocrites se réunissaient dans la maison de Suwaylim le juif, qui se trouvait près de Jāsūm, et détournaient les gens de suivre le Messager d''Allah ﷺ dans l''expédition de Tabūk. Il envoya vers eux Ṭalḥa ibn ʿUbayd Allāh avec quelques-uns de ses compagnons et lui ordonna de brûler sur eux la maison de Suwaylim. Ṭalḥa le fit. Aḍ-Ḍaḥḥāk ibn Khalīfa sauta de l''arrière de la maison et se cassa la jambe ; ses compagnons sautèrent et s''échappèrent. Aḍ-Ḍaḥḥāk dit à ce sujet :
+
+
+        Peu s''en fallut, par la Maison d''Allah, que le feu de Muḥammad / ne consume aḍ-Ḍaḥḥāk et Ibn Ubayriq.
+
+
+        Et me voilà, après avoir couvert le réduit [note de l''édition : al-kibs, la petite maison] de Suwaylim, / me relevant avec peine sur ma jambe cassée et mon coude.
+
+
+        Salut à vous ! Je ne reviendrai pas à chose pareille : / j''ai peur, et celui que le feu enveloppe est brûlé.'
+      en: 'Ibn Hisham said, with his chain, from Ishaq ibn Ibrahim ibn ''Abd Allah ibn Haritha, from his father, from his grandfather: it reached the Messenger of Allah ﷺ that some of the hypocrites were gathering in the house of Suwaylim the Jew, whose house was near Jasum, holding people back from the Messenger of Allah ﷺ in the expedition of Tabuk. He sent Talha ibn ''Ubayd Allah to them with some of his companions and ordered him to burn the house of Suwaylim over them. Talha did so. Ad-Dahhak ibn Khalifa leapt from the back of the house and broke his leg; his companions leapt and escaped. Ad-Dahhak said about that:
+
+
+        The fire of Muhammad, by the House of Allah, was close / to consuming ad-Dahhak and Ibn Ubayriq.
+
+
+        And there I was, having covered the small room [note from the edition: al-kibs, the small house] of Suwaylim, / struggling up on my broken leg and my elbow.
+
+
+        Peace be upon you! I will not return to the like of it: / I am afraid, and he whom the fire enfolds is burned.'
+      id: 'Ibnu Hisyam berkata, dengan sanadnya, dari Ishaq bin Ibrahim bin ''Abdullah bin Haritsah, dari ayahnya, dari kakeknya: sampai kepada Rasulullah ﷺ bahwa sebagian orang munafik berkumpul di rumah Suwailim si Yahudi, yang rumahnya di dekat Jasum, menghalangi orang-orang mengikuti Rasulullah ﷺ dalam perang Tabuk. Beliau mengutus kepada mereka Thalhah bin ''Ubaidillah bersama beberapa sahabatnya dan memerintahkannya membakar rumah Suwailim itu. Thalhah melakukannya. Adh-Dhahhak bin Khalifah melompat dari belakang rumah lalu kakinya patah; kawan-kawannya melompat dan lolos. Adh-Dhahhak berkata tentang itu:
+
+
+        Hampir saja, demi Baitullah, api Muhammad / menghanguskan adh-Dhahhak dan Ibnu Ubairiq.
+
+
+        Dan jadilah aku, setelah menutupi bilik [catatan edisi: al-kibs, rumah kecil] Suwailim, / bangkit susah payah di atas kakiku yang patah dan sikuku.
+
+
+        Salam atas kalian! Aku takkan kembali kepada yang seperti itu: / aku takut, dan siapa yang diliputi api akan terbakar.'
+  quiz:
+  - block: 0
+    question:
+      ar: كيف كان الزمان عند الخروج إلى تبوك؟
+      fr: Quel temps était-ce, au départ pour Tabūk ?
+      en: What sort of time was it when they left for Tabuk?
+      id: Bagaimana masa itu ketika berangkat ke Tabuk?
+    options:
+      ar:
+      - حر شديد وقد طابت الثمار
+      - برد شديد ومطر
+      - ربيع وخصب
+      - موسم الحج
+      fr:
+      - Une forte chaleur, les fruits étant mûrs
+      - Un grand froid et la pluie
+      - Un printemps d'abondance
+      - La saison du hajj
+      en:
+      - Severe heat, with the fruits ripe
+      - Great cold and rain
+      - A plentiful spring
+      - The hajj season
+      id:
+      - Panas yang sangat, buah-buahan telah masak
+      - Dingin dan hujan
+      - Musim semi yang subur
+      - Musim haji
+  - block: 0
+    question:
+      ar: ماذا فعل ﷺ في غزوة تبوك خلافا لعادته؟
+      fr: Que fit-il ﷺ pour Tabūk, contrairement à son habitude ?
+      en: What did he ﷺ do for Tabuk, unlike his habit?
+      id: Apa yang beliau ﷺ lakukan untuk Tabuk, berbeda dari kebiasaannya?
+    options:
+      ar:
+      - بيّن وجهته للناس
+      - خرج وحده
+      - سار بالليل فقط
+      - كتم الأمر عن الجميع
+      fr:
+      - Il exposa clairement sa destination
+      - Il partit seul
+      - Il ne marcha que la nuit
+      - Il cacha l'affaire à tous
+      en:
+      - He made his destination clear
+      - He went out alone
+      - He marched only by night
+      - He hid the matter from all
+      id:
+      - Beliau menjelaskan tujuannya
+      - Beliau berangkat sendirian
+      - Beliau berjalan hanya malam hari
+      - Beliau merahasiakannya dari semua
+  - block: 0
+    question:
+      ar: ماذا قال المنافقون بعضهم لبعض؟
+      fr: Que se dirent les hypocrites ?
+      en: What did the hypocrites say to one another?
+      id: Apa yang dikatakan orang munafik satu sama lain?
+    options:
+      ar:
+      - لا تنفروا في الحر
+      - أنفقوا أموالكم
+      - أسرعوا إلى تبوك
+      - اسألوا الروم الصلح
+      fr:
+      - Ne partez pas par cette chaleur
+      - Dépensez vos biens
+      - Hâtez-vous vers Tabūk
+      - Demandez la paix aux Byzantins
+      en:
+      - Do not go forth in the heat
+      - Spend your wealth
+      - Hurry to Tabuk
+      - Ask the Byzantines for peace
+      id:
+      - Jangan berangkat dalam panas ini
+      - Infakkan harta kalian
+      - Bergegaslah ke Tabuk
+      - Mintalah damai kepada Romawi
+- id: tabuk.03
+  title:
+    ar: عثمان وجيش العسرة
+    fr: ʿUthmān équipe l'armée de la difficulté
+    en: '''Uthman equips the army of hardship'
+    id: '''Utsman membekali pasukan kesulitan'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 4
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: ثم إن رسول الله ﷺ جد في سفره وأمر الناس بالجهاز والانكماش [حاشية: في القاموس: كمشه أعجله وتكمش أسرع كانكمش.] وحض أهل الغنى على النفقة والحملان في سبيل الله فحمل رجال من أهل الغنى واحتسبوا وأنفق عثمان بن عفان نفقة عظيمة لم ينفق أحد مثلها. قال ابن هشام: فحدثني من أثق به أن عثمان أنفق في جيش العسرة في غزوة تبوك ألف دينار فقال رسول الله ﷺ «اللهمّ أرض عن عثمان فانى عنه راض». وقد قال الامام احمد حدثنا هارون بن معروف ثنا ضمرة ثنا عبد الله بن شوذب عن عبد الله بن القاسم عن كثة مولى عبد الرحمن بن سمرة قال جاء: عثمان بن عفان إلى النبي ﷺ بألف دينار في ثوبه حين جهز النبي ﷺ جيش العسرة قال فصبها في حجر النبي ﷺ فجعل النبي ﷺ يقلبها بيده ويقول «ما ضر ابن عفان ما عمل بعد اليوم» ورواه الترمذي عن محمد بن إسماعيل عن الحسن بن واقع عن ضمرة به وقال حسن غريب.'
+    text:
+      fr: 'Ibn Isḥāq dit : puis le Messager d''Allah ﷺ pressa son départ, ordonna aux gens de s''équiper et de se hâter [note de l''édition : dans al-Qāmūs : kamashahu, il le pressa ; takammasha, il se hâta, comme inkamasha], et incita les gens aisés à dépenser et à donner des montures dans le chemin d''Allah. Des hommes parmi les gens aisés donnèrent des montures, espérant la récompense d''Allah. ʿUthmān ibn ʿAffān fit une dépense immense, dont personne ne fit la pareille. Ibn Hishām dit : quelqu''un en qui j''ai confiance m''a rapporté que ʿUthmān dépensa pour l''armée de la difficulté, dans l''expédition de Tabūk, mille dinars. Le Messager d''Allah ﷺ dit : « Ô Allah, sois satisfait de ʿUthmān, car je suis satisfait de lui. »
+
+
+        L''imam Aḥmad dit, avec sa chaîne, de l''affranchi de ʿAbd ar-Raḥmān ibn Samura : ʿUthmān ibn ʿAffān vint au Prophète ﷺ avec mille dinars dans son vêtement, quand le Prophète ﷺ équipa l''armée de la difficulté. Il dit : il les versa dans le giron du Prophète ﷺ. Le Prophète ﷺ se mit à les retourner de la main en disant : « Rien de ce que le fils de ʿAffān fera après ce jour ne lui nuira. » At-Tirmidhī l''a rapporté, de Muḥammad ibn Ismāʿīl, d''al-Ḥasan ibn Wāqiʿ, de Ḍamra, et a dit : bon, étrange.'
+      en: 'Ibn Ishaq said: then the Messenger of Allah ﷺ pressed on with his journey, ordered the people to equip themselves and make haste [note from the edition: in al-Qamus: kamashahu, he hurried him; takammasha, he hastened, like inkamasha], and urged the wealthy to spend and to provide mounts in the way of Allah. Some of the wealthy provided mounts, hoping for the reward of Allah. ''Uthman ibn ''Affan spent an immense sum, the like of which no one spent. Ibn Hisham said: someone I trust told me that ''Uthman spent on the army of hardship, in the expedition of Tabuk, a thousand dinars. The Messenger of Allah ﷺ said: "O Allah, be pleased with ''Uthman, for I am pleased with him."
+
+
+        Imam Ahmad said, with his chain, from the freedman of ''Abd ar-Rahman ibn Samura: ''Uthman ibn ''Affan came to the Prophet ﷺ with a thousand dinars in his garment when the Prophet ﷺ was equipping the army of hardship. He said: he poured them into the lap of the Prophet ﷺ. The Prophet ﷺ began to turn them over with his hand, saying: "Nothing the son of ''Affan does after today will harm him." At-Tirmidhi narrated it, from Muhammad ibn Isma''il, from al-Hasan ibn Waqi'', from Damra, and said: good, strange.'
+      id: 'Ibnu Ishaq berkata: kemudian Rasulullah ﷺ bersungguh-sungguh dalam perjalanannya, memerintahkan orang-orang berbekal dan bergegas [catatan edisi: dalam al-Qamus: kamasyahu, menyegerakannya; takammasya, bersegera, seperti inkamasya], dan mendorong orang-orang kaya untuk berinfak dan memberi tunggangan di jalan Allah. Beberapa orang kaya memberi tunggangan dengan mengharap pahala Allah. ''Utsman bin ''Affan mengeluarkan infak yang sangat besar, yang tidak seorang pun berinfak seperti itu. Ibnu Hisyam berkata: orang yang kupercaya menceritakan kepadaku bahwa ''Utsman menginfakkan seribu dinar untuk pasukan kesulitan dalam perang Tabuk. Rasulullah ﷺ berkata: "Ya Allah, ridailah ''Utsman, sebab aku rida kepadanya."
+
+
+        Imam Ahmad berkata, dengan sanadnya, dari maula ''Abdurrahman bin Samurah: ''Utsman bin ''Affan datang kepada Nabi ﷺ dengan seribu dinar di dalam bajunya ketika Nabi ﷺ membekali pasukan kesulitan. Ia berkata: ia menuangkannya ke pangkuan Nabi ﷺ. Nabi ﷺ mulai membolak-baliknya dengan tangan sambil berkata: "Tidak akan membahayakan putra ''Affan apa pun yang ia lakukan sesudah hari ini." At-Tirmidzi meriwayatkannya dari Muhammad bin Isma''il, dari al-Hasan bin Waqi'', dari Dhamrah, dan berkata: hasan gharib.'
+  - kind: hadith
+    folded: true
+    page: 4
+    quran_refs: []
+    text_ar: 'وقاله عبد الله بن احمد في مسند أبيه حدثني أبو موسى العنزي حدثنا عبد الصمد بن عبد الوارث حدثني سكن بن المغيرة حدثني الوليد بن أبى هشام عن فرقد أبى طلحة عن عبد الرحمن بن حباب السلمي. قال: خطب النبي ﷺ فحث على جيش العسرة، فقال عثمان ابن عفان عليّ مائة بعير باحلاسها وأقتابها، قال ثم نزل مرقاة من المنبر ثم حث فقال عثمان: عليّ مائة أخرى بأحلاسها وأقتابها قال فرأيت رسول الله ﷺ يقول بيده هكذا يحركها، وأخرج عبد الصمد يده كالمتعجب «ما على عثمان ما عمل بعد هذا» وهكذا رواه الترمذي عن محمد بن يسار عن أبى داود الطيالسي عن سكن بن المغيرة أبى محمد مولى لآل عثمان به وقال غريب من هذا الوجه. ورواه البيهقي من طريق عمرو بن مرزوق عن سكن بن المغيرة به وقال ثلاث مرات وأنه النزم بثلاثمائة بعير باحلاسها وأقتابها. قال عبد الرحمن: فانا شهدت رسول الله ﷺ يقول وهو على المنبر «ما ضر عثمان بعدها - أو قال - بعد اليوم»'
+    text:
+      fr: 'ʿAbd Allāh ibn Aḥmad l''a dit dans le Musnad de son père, avec sa chaîne, de ʿAbd ar-Raḥmān ibn Ḥabāb [le texte porte « حباب », lire : خباب] as-Sulamī : le Prophète ﷺ prêcha et incita à équiper l''armée de la difficulté. ʿUthmān ibn ʿAffān dit : « Je me charge de cent chameaux, avec leurs couvertures et leurs bâts. » Il dit : puis il descendit une marche de la chaire et incita encore. ʿUthmān dit : « Je me charge de cent autres, avec leurs couvertures et leurs bâts. » Il dit : je vis le Messager d''Allah ﷺ faire ainsi de sa main, en la remuant, et ʿAbd aṣ-Ṣamad sortit la main comme un homme émerveillé : « Rien ne pèsera sur ʿUthmān de ce qu''il fera après cela. » At-Tirmidhī l''a rapporté ainsi, de Muḥammad ibn Yasār [le texte porte « يسار », lire : بشار], d''Abū Dāwūd aṭ-Ṭayālisī, de Sakan ibn al-Mughīra Abū Muḥammad, affranchi de la famille de ʿUthmān, et a dit : étrange par cette voie. Al-Bayhaqī l''a rapporté par la voie de ʿAmr ibn Marzūq, de Sakan ibn al-Mughīra ; il y dit : trois fois, et que ʿUthmān s''engagea pour trois cents chameaux, avec leurs couvertures et leurs bâts. ʿAbd ar-Raḥmān dit : j''atteste avoir entendu le Messager d''Allah ﷺ dire, sur la chaire : « Rien ne nuira à ʿUthmān après cela », ou il dit : « après ce jour ».'
+      en: '''Abd Allah ibn Ahmad said it in his father''s Musnad, with his chain, from ''Abd ar-Rahman ibn Habab [the text has "حباب", read: خباب] as-Sulami: the Prophet ﷺ preached and urged people to equip the army of hardship. ''Uthman ibn ''Affan said: "I will provide a hundred camels, with their saddlecloths and saddles." He said: then he came down one step of the pulpit and urged again. ''Uthman said: "I will provide another hundred, with their saddlecloths and saddles." He said: I saw the Messenger of Allah ﷺ do so with his hand, moving it, and ''Abd as-Samad put out his hand like one who marvels: "Nothing ''Uthman does after this will count against him." At-Tirmidhi narrated it thus, from Muhammad ibn Yasar [the text has "يسار", read: بشار], from Abu Dawud at-Tayalisi, from Sakan ibn al-Mughira Abu Muhammad, freedman of the family of ''Uthman, and said: strange by this path. Al-Bayhaqi narrated it by the path of ''Amr ibn Marzuq, from Sakan ibn al-Mughira; in it he said: three times, and that ''Uthman pledged three hundred camels, with their saddlecloths and saddles. ''Abd ar-Rahman said: I bear witness that I heard the Messenger of Allah ﷺ say, on the pulpit: "Nothing will harm ''Uthman after it", or he said: "after today".'
+      id: '''Abdullah bin Ahmad mengatakannya dalam Musnad ayahnya, dengan sanadnya, dari ''Abdurrahman bin Habab [teks memuat "حباب", baca: خباب] as-Sulami: Nabi ﷺ berkhutbah dan mendorong orang membekali pasukan kesulitan. ''Utsman bin ''Affan berkata: "Aku menanggung seratus unta lengkap dengan alas dan pelananya." Ia berkata: kemudian beliau turun satu anak tangga mimbar lalu mendorong lagi. ''Utsman berkata: "Aku menanggung seratus lagi lengkap dengan alas dan pelananya." Ia berkata: aku melihat Rasulullah ﷺ berbuat begini dengan tangannya, menggerakkannya, dan ''Abdush Shamad mengeluarkan tangannya seperti orang yang takjub: "Tidak ada beban atas ''Utsman dari apa yang ia lakukan sesudah ini." Demikianlah at-Tirmidzi meriwayatkannya dari Muhammad bin Yasar [teks memuat "يسار", baca: بشار], dari Abu Dawud ath-Thayalisi, dari Sakan bin al-Mughirah Abu Muhammad, maula keluarga ''Utsman, dan berkata: gharib melalui jalur ini. Al-Baihaqi meriwayatkannya melalui jalur ''Amr bin Marzuq, dari Sakan bin al-Mughirah; di dalamnya ia berkata: tiga kali, dan bahwa ''Utsman menyanggupi tiga ratus unta lengkap dengan alas dan pelananya. ''Abdurrahman berkata: aku bersaksi bahwa aku mendengar Rasulullah ﷺ berkata di atas mimbar: "Tidak ada yang membahayakan ''Utsman sesudahnya", atau beliau berkata: "sesudah hari ini".'
+  - kind: text
+    folded: false
+    page: 4
+    quran_refs: []
+    text_ar: 'وقال أبو داود الطيالسي حدثنا أبو عوانة عن حصين بن عبد الرحمن عن عمرو بن جاوان عن الأحنف بن قيس قال سمعت عثمان بن عفان يقول لسعد بن أبى وقاص وعلى والزبير وطلحة: أنشدكم بالله هل تعلمون أن رسول الله ﷺ قال «من جهز جيش العسرة غفر الله له» فجهزتهم حتى ما يفقدون خطاما ولا عقالا؟ قالوا اللهمّ نعم! ورواه النسائي من حديث حصين به.'
+    text:
+      fr: 'Abū Dāwūd aṭ-Ṭayālisī dit, avec sa chaîne, d''al-Aḥnaf ibn Qays : j''entendis ʿUthmān ibn ʿAffān dire à Saʿd ibn Abī Waqqāṣ, à ʿAlī, à az-Zubayr et à Ṭalḥa : « Je vous adjure par Allah : savez-vous que le Messager d''Allah ﷺ a dit : « Celui qui équipe l''armée de la difficulté, Allah lui pardonne », et que je les ai équipés, au point qu''il ne leur manquait ni bride ni entrave ? » Ils dirent : « Par Allah, oui ! » An-Nasāʾī l''a rapporté du hadith de Ḥuṣayn.'
+      en: 'Abu Dawud at-Tayalisi said, with his chain, from al-Ahnaf ibn Qays: I heard ''Uthman ibn ''Affan say to Sa''d ibn Abi Waqqas, ''Ali, az-Zubayr and Talha: "I adjure you by Allah: do you know that the Messenger of Allah ﷺ said: ''Whoever equips the army of hardship, Allah forgives him'', and that I equipped them until they lacked neither halter nor tether?" They said: "By Allah, yes!" An-Nasa''i narrated it from the hadith of Husayn.'
+      id: 'Abu Dawud ath-Thayalisi berkata, dengan sanadnya, dari al-Ahnaf bin Qais: aku mendengar ''Utsman bin ''Affan berkata kepada Sa''d bin Abi Waqqash, ''Ali, az-Zubair dan Thalhah: "Aku meminta kalian bersumpah dengan nama Allah: tahukah kalian bahwa Rasulullah ﷺ berkata: ''Siapa yang membekali pasukan kesulitan, Allah mengampuninya'', lalu aku membekali mereka hingga mereka tidak kekurangan tali kekang maupun tali ikat?" Mereka berkata: "Demi Allah, ya!" An-Nasa''i meriwayatkannya dari hadis Hushain.'
+  quiz:
+  - block: 0
+    question:
+      ar: بكم دينار جاء عثمان إلى النبي ﷺ؟
+      fr: Avec combien de dinars ʿUthmān vint-il au Prophète ﷺ ?
+      en: With how many dinars did 'Uthman come to the Prophet ﷺ?
+      id: Dengan berapa dinar 'Utsman datang kepada Nabi ﷺ?
+    options:
+      ar:
+      - ألف
+      - عشرة
+      - أربعون
+      - مائة
+      fr:
+      - Mille
+      - Dix
+      - Quarante
+      - Cent
+      en:
+      - A thousand
+      - Ten
+      - Forty
+      - A hundred
+      id:
+      - Seribu
+      - Sepuluh
+      - Empat puluh
+      - Seratus
+  - block: 0
+    question:
+      ar: أين صب عثمان الدنانير؟
+      fr: Où ʿUthmān versa-t-il les dinars ?
+      en: Where did 'Uthman pour the dinars?
+      id: Di mana 'Utsman menuangkan dinar itu?
+    options:
+      ar:
+      - في حجر النبي ﷺ
+      - عند المنبر
+      - في بيت المال
+      - في السوق
+      fr:
+      - Dans le giron du Prophète ﷺ
+      - Près de la chaire
+      - Dans le trésor public
+      - Au marché
+      en:
+      - Into the lap of the Prophet ﷺ
+      - By the pulpit
+      - Into the treasury
+      - In the market
+      id:
+      - Di pangkuan Nabi ﷺ
+      - Di dekat mimbar
+      - Di baitulmal
+      - Di pasar
+  - block: 2
+    question:
+      ar: ما جزاء من جهز جيش العسرة؟
+      fr: Quelle est la récompense de qui équipe l'armée de la difficulté ?
+      en: What is the reward of whoever equips the army of hardship?
+      id: Apa balasan bagi orang yang membekali pasukan kesulitan?
+    options:
+      ar:
+      - غفر الله له
+      - نال نصف الغنائم
+      - صار أميرا
+      - أعفي من الزكاة
+      fr:
+      - Allah lui pardonne
+      - Il reçoit la moitié du butin
+      - Il devient émir
+      - Il est dispensé de zakāt
+      en:
+      - Allah forgives him
+      - He gets half the spoils
+      - He becomes a commander
+      - He is exempt from zakat
+      id:
+      - Allah mengampuninya
+      - Ia mendapat setengah ganimah
+      - Ia menjadi amir
+      - Ia bebas dari zakat
+- id: tabuk.04
+  title:
+    ar: البكاؤون
+    fr: Ceux qui pleurèrent
+    en: Those who wept
+    id: Orang-orang yang menangis
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 5
+    quran_refs:
+    - 9:86-93
+    text_ar: §فصل فيمن تختلف معذورا من البكاءين وغيرهم§ قال الله تعالى ﴿وَإِذا أُنْزِلَتْ سُورَةٌ أَنْ آمِنُوا بِاللهِ وَجاهِدُوا مَعَ رَسُولِهِ اِسْتَأْذَنَكَ أُولُوا الطَّوْلِ مِنْهُمْ وَقالُوا ذَرْنا نَكُنْ مَعَ الْقاعِدِينَ، * رَضُوا بِأَنْ يَكُونُوا مَعَ الْخَوالِفِ وَطُبِعَ عَلى قُلُوبِهِمْ فَهُمْ لا يَفْقَهُونَ، * لكِنِ الرَّسُولُ وَالَّذِينَ آمَنُوا مَعَهُ جاهَدُوا بِأَمْوالِهِمْ وَأَنْفُسِهِمْ وَأُولئِكَ لَهُمُ الْخَيْراتُ وَأُولئِكَ هُمُ الْمُفْلِحُونَ، * أَعَدَّ اللهُ لَهُمْ جَنّاتٍ تَجْرِي مِنْ تَحْتِهَا الْأَنْهارُ خالِدِينَ فِيها ذلِكَ الْفَوْزُ الْعَظِيمُ، * وَجاءَ الْمُعَذِّرُونَ مِنَ الْأَعْرابِ لِيُؤْذَنَ لَهُمْ وَقَعَدَ الَّذِينَ كَذَبُوا اللهَ وَرَسُولَهُ سَيُصِيبُ الَّذِينَ كَفَرُوا مِنْهُمْ عَذابٌ أَلِيمٌ، * لَيْسَ عَلَى الضُّعَفاءِ وَلا عَلَى الْمَرْضى وَلا عَلَى الَّذِينَ لا يَجِدُونَ ما يُنْفِقُونَ حَرَجٌ إِذا نَصَحُوا لِلّهِ وَرَسُولِهِ ما عَلَى الْمُحْسِنِينَ مِنْ سَبِيلٍ وَاللهُ غَفُورٌ رَحِيمٌ، * وَلا عَلَى الَّذِينَ إِذا ما أَتَوْكَ لِتَحْمِلَهُمْ قُلْتَ لا أَجِدُ ما أَحْمِلُكُمْ عَلَيْهِ تَوَلَّوْا وَأَعْيُنُهُمْ تَفِيضُ مِنَ الدَّمْعِ حَزَناً أَلاّ يَجِدُوا ما يُنْفِقُونَ، * إِنَّمَا السَّبِيلُ عَلَى الَّذِينَ يَسْتَأْذِنُونَكَ وَهُمْ أَغْنِياءُ رَضُوا بِأَنْ يَكُونُوا مَعَ الْخَوالِفِ وَطَبَعَ اللهُ عَلى قُلُوبِهِمْ فَهُمْ لا يَعْلَمُونَ﴾. قد تكلمنا على تفسير هذا كله في التفسير بما فيه كفاية ولله الحمد والمنة، والمقصود ذكر البكاءين الذين جاءوا إلى رسول الله ﷺ ليحملهم حتى يصحبوه في غزوته هذه فلم يجدوا عنده من الظهر ما يحملهم عليه فرجعوا وهم يبكون تأسفا على ما فاتهم من الجهاد في سبيل الله والنفقة فيه.
+    text:
+      fr: '§Section : ceux qui restèrent en arrière [le texte porte « تختلف », lire : تخلف] avec une excuse, parmi ceux qui pleurèrent et d''autres§
+
+
+        Allah Très-Haut dit : {Quand une sourate est descendue, disant : « Croyez en Allah et luttez avec Son messager », ceux d''entre eux qui ont des moyens te demandent dispense et disent : « Laisse-nous avec ceux qui restent assis. » Il leur a plu d''être avec celles qui restent en arrière, et leurs cœurs ont été scellés, si bien qu''ils ne comprennent pas. Mais le Messager et ceux qui ont cru avec lui ont lutté avec leurs biens et leurs personnes. À ceux-là les bonnes choses, et ce sont eux qui réussissent. Allah a préparé pour eux des jardins sous lesquels coulent les rivières, où ils demeureront à jamais. C''est là l''immense réussite. Et sont venus, parmi les Bédouins, ceux qui présentaient des excuses, pour qu''on les dispense, tandis que restaient assis ceux qui avaient menti à Allah et à Son messager. Un châtiment douloureux atteindra ceux d''entre eux qui ont mécru. Nul grief aux faibles, ni aux malades, ni à ceux qui ne trouvent rien à dépenser, s''ils sont sincères envers Allah et Son messager. Contre ceux qui font le bien, il n''est aucun recours. Allah est pardonneur et miséricordieux. Ni à ceux qui, venus à toi pour que tu leur donnes une monture, quand tu leur as dit : « Je ne trouve pas de quoi vous porter », s''en sont retournés, les yeux débordant de larmes, tristes de ne rien trouver à dépenser. Il n''y a de recours que contre ceux qui te demandent dispense alors qu''ils sont riches. Il leur a plu d''être avec celles qui restent en arrière, et Allah a scellé leurs cœurs, si bien qu''ils ne savent pas}
+
+
+        Nous avons commenté tout cela dans le Tafsīr de façon suffisante, à Allah la louange et la grâce. Il s''agit ici de mentionner ceux qui pleurèrent : ils vinrent au Messager d''Allah ﷺ pour qu''il leur donnât des montures, afin de l''accompagner dans cette expédition. Ils ne trouvèrent pas chez lui de bêtes pour les porter, et ils s''en retournèrent en pleurant, désolés de manquer la lutte dans le chemin d''Allah et la dépense pour elle.'
+      en: '§Section: those who stayed behind [the text has "تختلف", read: تخلف] with an excuse, among those who wept and others§
+
+
+        Allah Most High said: {When a sura is sent down, saying: "Believe in Allah and strive along with His messenger", those of them who have means ask you to excuse them and say: "Leave us with those who sit." They were pleased to be with the women who stay behind, and their hearts were sealed, so they do not understand. But the Messenger and those who believed with him strove with their wealth and their persons. Theirs are the good things, and it is they who succeed. Allah has prepared for them gardens beneath which rivers flow, in which they will abide. That is the immense triumph. Those of the Bedouins who offered excuses came to be excused, while those who had lied to Allah and His messenger sat still. A painful punishment will strike those of them who disbelieved. There is no blame on the weak, nor on the sick, nor on those who find nothing to spend, if they are sincere towards Allah and His messenger. Against those who do good there is no recourse. Allah is forgiving, merciful. Nor on those who, when they came to you for you to give them mounts and you said: "I find nothing on which to carry you", turned away, their eyes overflowing with tears, grieving that they found nothing to spend. There is recourse only against those who ask you to excuse them while they are rich. They were pleased to be with the women who stay behind, and Allah has sealed their hearts, so they do not know}
+
+
+        We have spoken on the explanation of all this in the Tafsir sufficiently, to Allah belong praise and grace. What is meant here is to mention those who wept: they came to the Messenger of Allah ﷺ for him to give them mounts, so as to accompany him on this expedition of his. They did not find with him any animals to carry them, and they went back weeping, in sorrow at missing the struggle in the way of Allah and spending for it.'
+      id: '§Pasal: orang-orang yang tertinggal [teks memuat "تختلف", baca: تخلف] karena uzur, dari kalangan orang-orang yang menangis dan lainnya§
+
+
+        Allah Ta''ala berfirman: {Apabila diturunkan suatu surah: "Berimanlah kepada Allah dan berjuanglah bersama Rasul-Nya", orang-orang yang berkemampuan di antara mereka meminta izin kepadamu dan berkata: "Biarkanlah kami bersama orang-orang yang duduk." Mereka rela berada bersama para perempuan yang tinggal di belakang, dan hati mereka telah dicap, sehingga mereka tidak memahami. Tetapi Rasul dan orang-orang yang beriman bersamanya berjuang dengan harta dan jiwa mereka. Bagi merekalah segala kebaikan, dan merekalah orang-orang yang beruntung. Allah telah menyiapkan bagi mereka taman-taman yang di bawahnya mengalir sungai-sungai; mereka kekal di dalamnya. Itulah kemenangan yang agung. Dan datanglah orang-orang Badui yang mengajukan alasan agar mereka diizinkan, sedangkan orang-orang yang mendustai Allah dan Rasul-Nya duduk saja. Azab yang pedih akan menimpa orang-orang yang kafir di antara mereka. Tidak ada dosa atas orang-orang lemah, tidak pula atas orang-orang sakit, dan tidak pula atas orang-orang yang tidak mendapati apa yang dapat mereka nafkahkan, apabila mereka tulus kepada Allah dan Rasul-Nya. Tidak ada jalan untuk menyalahkan orang-orang yang berbuat baik. Allah maha pengampun lagi penyayang. Tidak pula atas orang-orang yang, ketika datang kepadamu agar engkau memberi mereka tunggangan dan engkau berkata: "Aku tidak mendapati tunggangan untuk membawa kalian", berpaling dengan mata bercucuran air mata karena sedih tidak mendapati apa yang dapat mereka nafkahkan. Jalan untuk menyalahkan hanyalah terhadap orang-orang yang meminta izin kepadamu padahal mereka kaya. Mereka rela berada bersama para perempuan yang tinggal di belakang, dan Allah telah mencap hati mereka, sehingga mereka tidak mengetahui}
+
+
+        Kami telah membahas tafsir semua ini dalam Tafsir secara memadai, milik Allah segala puji dan anugerah. Yang dimaksud di sini ialah menyebutkan orang-orang yang menangis: mereka datang kepada Rasulullah ﷺ agar beliau memberi mereka tunggangan untuk menyertainya dalam perangnya ini. Mereka tidak mendapati pada beliau hewan yang dapat membawa mereka, lalu mereka pulang sambil menangis, menyesali luputnya jihad di jalan Allah dan infak di dalamnya.'
+  - kind: text
+    folded: false
+    page: 5
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: وكانوا سبعة نفر من الأنصار وغيرهم، فمن بنى عمرو بن عوف سالم بن عمير، وعلبة بن زيد أخو بنى حارثة، وأبو ليلى عبد الرحمن بن كعب أخو بنى مازن بن النجار، وعمرو بن الحمام بن الجموح أخو بنى سلمة، وعبد الله ابن المغفل المزني، وبعض الناس يقولون بل هو عبد الله بن عمرو المزني، وهرمي بن عبد الله أخو بنى واقف، وعرباض بن سارية الفزاري. قال ابن إسحاق: فبلغني أن ابن يامين بن عمير بن كعب النضري لقي أبا ليلى وعبد الله بن مغفل وهما يبكيان فقال ما يبكيكما؟ قالا جئنا رسول الله ﷺ ليحملنا فلم نجد عنده ما يحملنا عليه وليس عندنا ما نتقوى به على الخروج معه فأعطاهما ناضحا له فارتحلاه وزودهما شيئا من تمر فخرجا مع النبي ﷺ. زاد يونس بن بكير عن ابن إسحاق وأما علبة بن زيد فخرج من الليل فصلى من ليلته ما شاء الله ثم بكى وقال: اللهمّ إنك أمرت بالجهاد ورغبت فيه ثم لم تجعل عندي ما أتقوى به ولم تجعل في يد رسولك ما يحملني عليه وإني أتصدق على كل مسلم بكل مظلمة أصابنى فيها في مال أو جسد أو عرض ثم أصبح مع الناس، فقال رسول الله ﷺ «أين المتصدق هذه الليلة» فلم يقم أحد ثم قال «أين المتصدق فليقم» فقام اليه فأخبره فقال رسول الله ﷺ «أبشر فو الّذي نفسي بيده لقد كتبت في الزكاة المتقبلة»'
+    text:
+      fr: 'Ibn Isḥāq dit : ils étaient sept, des Anṣār et d''autres. Des Banū ʿAmr ibn ʿAwf : Sālim ibn ʿUmayr ; ʿUlba ibn Zayd, des Banū Ḥāritha ; Abū Laylā ʿAbd ar-Raḥmān ibn Kaʿb, des Banū Māzin ibn an-Najjār ; ʿAmr ibn al-Ḥumām ibn al-Jamūḥ, des Banū Salima ; ʿAbd Allāh ibn al-Mughaffal al-Muzanī, et certains disent que c''était plutôt ʿAbd Allāh ibn ʿAmr al-Muzanī ; Haramī ibn ʿAbd Allāh, des Banū Wāqif ; et ʿIrbāḍ ibn Sāriya al-Fazārī.
+
+
+        Ibn Isḥāq dit : il m''est parvenu qu''Ibn Yāmīn ibn ʿUmayr ibn Kaʿb an-Naḍrī rencontra Abū Laylā et ʿAbd Allāh ibn Mughaffal, qui pleuraient. Il dit : « Qu''est-ce qui vous fait pleurer ? » Ils dirent : « Nous sommes venus au Messager d''Allah ﷺ pour qu''il nous donne une monture, et nous n''avons rien trouvé chez lui pour nous porter ; et nous n''avons pas de quoi prendre des forces pour partir avec lui. » Il leur donna un chameau à eau qui était à lui ; ils le sellèrent, et il les pourvut de quelques dattes. Ils partirent avec le Prophète ﷺ.
+
+
+        Yūnus ibn Bukayr ajoute, d''Ibn Isḥāq : quant à ʿUlba ibn Zayd, il sortit dans la nuit et pria cette nuit-là ce qu''Allah voulut, puis il pleura et dit : « Ô Allah, Tu as ordonné la lutte et Tu y as incité, puis Tu ne m''as pas donné de quoi en avoir la force, et Tu n''as pas mis dans la main de Ton messager de quoi me porter. Je fais donc aumône, à tout musulman, de tout tort qu''il m''a fait dans mes biens, mon corps ou mon honneur. » Au matin il était avec les gens. Le Messager d''Allah ﷺ dit : « Où est celui qui a fait l''aumône cette nuit ? » Personne ne se leva. Puis il dit : « Où est celui qui a fait l''aumône ? Qu''il se lève. » Il se leva vers lui et l''informa. Le Messager d''Allah ﷺ dit : « Réjouis-toi : par Celui qui tient mon âme dans Sa main, elle a été inscrite parmi la zakāt acceptée. »'
+      en: 'Ibn Ishaq said: they were seven men, of the Ansar and others. Of the Banu ''Amr ibn ''Awf: Salim ibn ''Umayr; ''Ulba ibn Zayd, of the Banu Haritha; Abu Layla ''Abd ar-Rahman ibn Ka''b, of the Banu Mazin ibn an-Najjar; ''Amr ibn al-Humam ibn al-Jamuh, of the Banu Salima; ''Abd Allah ibn al-Mughaffal al-Muzani, and some people say that it was rather ''Abd Allah ibn ''Amr al-Muzani; Harami ibn ''Abd Allah, of the Banu Waqif; and ''Irbad ibn Sariya al-Fazari.
+
+
+        Ibn Ishaq said: it has reached me that Ibn Yamin ibn ''Umayr ibn Ka''b an-Nadri met Abu Layla and ''Abd Allah ibn Mughaffal as they were weeping. He said: "What makes you weep?" They said: "We came to the Messenger of Allah ﷺ for him to give us a mount, and we found nothing with him to carry us; and we have nothing with which to gain the strength to go out with him." He gave them a watering camel of his; they saddled it, and he supplied them with some dates. They went out with the Prophet ﷺ.
+
+
+        Yunus ibn Bukayr added, from Ibn Ishaq: as for ''Ulba ibn Zayd, he went out in the night and prayed that night what Allah willed, then wept and said: "O Allah, You have ordered the struggle and encouraged it, then You did not give me anything by which to have strength for it, and You did not put in the hand of Your messenger anything to carry me. So I give as alms to every Muslim every wrong that he has done me, in wealth, body or honor." In the morning he was with the people. The Messenger of Allah ﷺ said: "Where is the one who gave alms this night?" No one rose. Then he said: "Where is the one who gave alms? Let him rise." He rose to him and told him. The Messenger of Allah ﷺ said: "Rejoice: by the One in whose hand is my soul, it has been written among the accepted zakat."'
+      id: 'Ibnu Ishaq berkata: mereka tujuh orang, dari kaum Anshar dan lainnya. Dari Bani ''Amr bin ''Auf: Salim bin ''Umair; ''Ulbah bin Zaid, dari Bani Haritsah; Abu Laila ''Abdurrahman bin Ka''b, dari Bani Mazin bin an-Najjar; ''Amr bin al-Humam bin al-Jamuh, dari Bani Salimah; ''Abdullah bin al-Mughaffal al-Muzani, dan sebagian orang mengatakan bahwa ia ''Abdullah bin ''Amr al-Muzani; Harami bin ''Abdullah, dari Bani Waqif; dan ''Irbadh bin Sariyah al-Fazari.
+
+
+        Ibnu Ishaq berkata: sampai kepadaku bahwa Ibnu Yamin bin ''Umair bin Ka''b an-Nadhri bertemu Abu Laila dan ''Abdullah bin Mughaffal ketika keduanya menangis. Ia berkata: "Apa yang membuat kalian menangis?" Keduanya berkata: "Kami datang kepada Rasulullah ﷺ agar beliau memberi kami tunggangan, tetapi kami tidak mendapati pada beliau apa yang dapat membawa kami; dan kami tidak punya apa-apa untuk menguatkan diri keluar bersamanya." Ia memberi keduanya seekor unta pengangkut air miliknya; keduanya memasang pelananya, dan ia membekali mereka sedikit kurma. Keduanya pun berangkat bersama Nabi ﷺ.
+
+
+        Yunus bin Bukair menambahkan dari Ibnu Ishaq: adapun ''Ulbah bin Zaid, ia keluar pada malam hari dan shalat malam itu sebanyak yang Allah kehendaki, lalu menangis dan berkata: "Ya Allah, Engkau telah memerintahkan jihad dan menganjurkannya, kemudian Engkau tidak menjadikan padaku apa yang dapat menguatkanku untuk itu, dan tidak menjadikan di tangan Rasul-Mu apa yang dapat membawaku. Maka aku bersedekah kepada setiap muslim atas setiap kezaliman yang ia timpakan kepadaku dalam harta, tubuh atau kehormatan." Pagi harinya ia bersama orang-orang. Rasulullah ﷺ berkata: "Di mana orang yang bersedekah malam ini?" Tidak seorang pun berdiri. Kemudian beliau berkata: "Di mana orang yang bersedekah? Hendaklah ia berdiri." Ia berdiri menghampiri beliau dan mengabarkannya. Rasulullah ﷺ berkata: "Bergembiralah: demi Dia yang jiwaku di tangan-Nya, sungguh itu telah dicatat dalam zakat yang diterima."'
+  quiz:
+  - block: 0
+    question:
+      ar: لماذا بكى البكاؤون؟
+      fr: Pourquoi ces hommes pleurèrent-ils ?
+      en: Why did these men weep?
+      id: Mengapa orang-orang itu menangis?
+    options:
+      ar:
+      - لأنهم لم يجدوا ما يحملهم
+      - لأنهم خافوا العدو
+      - لأنهم فقدوا إخوتهم
+      - لأن الغنائم فاتتهم
+      fr:
+      - Ils n'avaient pas trouvé de montures
+      - Ils craignaient l'ennemi
+      - Ils avaient perdu leurs frères
+      - Ils manquaient le butin
+      en:
+      - They had found no mounts
+      - They feared the enemy
+      - They had lost their brothers
+      - They were missing the spoils
+      id:
+      - Mereka tidak mendapati tunggangan
+      - Mereka takut musuh
+      - Mereka kehilangan saudara
+      - Mereka kehilangan ganimah
+  - block: 1
+    question:
+      ar: بم تصدق علبة بن زيد؟
+      fr: De quoi ʿUlba ibn Zayd fit-il aumône ?
+      en: What did 'Ulba ibn Zayd give as alms?
+      id: Apa yang disedekahkan 'Ulbah bin Zaid?
+    options:
+      ar:
+      - بكل مظلمة أصابه بها مسلم
+      - بناقته الوحيدة
+      - بنخله كله
+      - بمائة درهم
+      fr:
+      - De tout tort qu'un musulman lui avait fait
+      - De son unique chamelle
+      - De tous ses palmiers
+      - De cent dirhams
+      en:
+      - Every wrong a Muslim had done him
+      - His only she-camel
+      - All his palm trees
+      - A hundred dirhams
+      id:
+      - Setiap kezaliman seorang muslim kepadanya
+      - Satu-satunya untanya
+      - Semua pohon kurmanya
+      - Seratus dirham
+  - block: 1
+    question:
+      ar: كم كان البكاؤون عند ابن إسحاق؟
+      fr: Combien étaient-ils, selon Ibn Isḥāq ?
+      en: How many were they, according to Ibn Ishaq?
+      id: Berapa jumlah mereka menurut Ibnu Ishaq?
+    options:
+      ar:
+      - سبعة
+      - ثلاثة
+      - أربعون
+      - سبعون
+      fr:
+      - Sept
+      - Trois
+      - Quarante
+      - Soixante-dix
+      en:
+      - Seven
+      - Three
+      - Forty
+      - Seventy
+      id:
+      - Tujuh
+      - Tiga
+      - Empat puluh
+      - Tujuh puluh
+- id: tabuk.05
+  title:
+    ar: أبو موسى يطلب الحملان
+    fr: Abū Mūsā demande des montures
+    en: Abu Musa asks for mounts
+    id: Abu Musa meminta tunggangan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 5
+    quran_refs: []
+    text_ar: 'وقد أورد الحافظ البيهقي ها هنا حديث أبى موسى الأشعري فقال حدثنا أبو عبد الله الحافظ حدثنا أبو العباس محمد بن يعقوب ثنا احمد بن عبد الحميد المازني حدثنا أبو أسامة عن بريد عن أبى بردة عن أبى موسى قال: أرسلنى أصحابى إلى رسول الله ﷺ أسأله لهم الحملان إذ هم معه في جيش العسرة غزوة تبوك فقلت يا نبي الله إن أصحابى أرسلونى إليك لتحملهم، فقال «والله لا أحملكم على شيء» ووافقته وهو غضبان ولا أشعر، فرجعت حزينا من منع رسول الله ﷺ ومن مخافة أن يكون رسول الله قد وجد في نفسه على فرجعت إلى أصحابى فأخبرتهم بالذي قال رسول الله ﷺ فلم البث إلا سويعة إذ سمعت بلالا ينادى أين عبد الله بن قيس؟ فأجبته فقال أجب رسول الله ﷺ يدعوك فلما أتيت رسول الله ﷺ قال «خذ هذين القربتين وهذين القربتين وهذين القربتين» لستة أبعرة ابتاعهن حينئذ من سعد فقال «انطلق بهن إلى أصحابك فقل إن الله أو إن رسول الله يحملكم على هؤلاء» فقلت إن رسول الله ﷺ يحملكم على هؤلاء ولكن والله لا أدعكم حتى ينطلق معى بعضكم إلى من سمع مقالة رسول الله حين سألته لكم ومنعه لي في أول مرة ثم إعطائه إياي بعد ذلك لا تظنوا أنى حدثتكم شيئا لم يقله، فقالوا لي والله إنك عندنا لمصدق ولنفعلن ما أحببت، قال فانطلق أبو موسى بنفر منهم حتى أتوا الذين سمعوا مقالة رسول الله ﷺ من منعه إياهم ثم إعطائه بعد فحدثوهم بما حدثهم به أبو موسى سواء. وأخرجه البخاري ومسلم جميعا عن أبى كريب عن أبى أسامة'
+    text:
+      fr: 'Le ḥāfiẓ al-Bayhaqī a cité ici le hadith d''Abū Mūsā al-Ashʿarī, avec sa chaîne, d''Abū Mūsā : mes compagnons m''envoyèrent au Messager d''Allah ﷺ lui demander pour eux des montures, comme ils étaient avec lui dans l''armée de la difficulté, l''expédition de Tabūk. Je dis : « Ô Prophète d''Allah, mes compagnons m''ont envoyé à toi pour que tu leur donnes des montures. » Il dit : « Par Allah, je ne vous porterai sur rien. » Je l''avais trouvé en colère, sans m''en apercevoir. Je m''en retournai triste du refus du Messager d''Allah ﷺ, et de crainte que le Messager d''Allah n''eût quelque chose contre moi. Je revins à mes compagnons et les informai de ce qu''avait dit le Messager d''Allah ﷺ.
+
+
+        Je ne restai qu''un petit moment, et voilà que j''entendis Bilāl appeler : « Où est ʿAbd Allāh ibn Qays ? » Je lui répondis. Il dit : « Réponds au Messager d''Allah ﷺ, il t''appelle. » Quand j''arrivai au Messager d''Allah ﷺ, il dit : « Prends ces deux-là attachés ensemble, et ces deux-là, et ces deux-là [le texte porte « القربتين », lire : القرينين] », pour six chameaux qu''il venait d''acheter à Saʿd. Il dit : « Mène-les à tes compagnons et dis : Allah, ou : le Messager d''Allah, vous porte sur ceux-ci. » Je dis : « Le Messager d''Allah ﷺ vous porte sur ceux-ci. Mais, par Allah, je ne vous laisserai pas avant que quelques-uns d''entre vous n''aillent avec moi vers ceux qui ont entendu les paroles du Messager d''Allah quand je lui ai demandé pour vous, son refus la première fois, puis ce qu''il m''a donné ensuite. Ne croyez pas que je vous aie rapporté une chose qu''il n''a pas dite. » Ils me dirent : « Par Allah, tu es véridique à nos yeux, et nous ferons ce que tu aimes. » Il dit : Abū Mūsā partit avec quelques-uns d''entre eux, et ils arrivèrent à ceux qui avaient entendu les paroles du Messager d''Allah ﷺ, son refus, puis son don ensuite. Ils leur rapportèrent exactement ce qu''Abū Mūsā leur avait rapporté. Al-Bukhārī et Muslim l''ont donné tous deux, d''Abū Kurayb, d''Abū Usāma.'
+      en: 'The hafiz al-Bayhaqi cited here the hadith of Abu Musa al-Ash''ari, with his chain, from Abu Musa: my companions sent me to the Messenger of Allah ﷺ to ask him for mounts for them, as they were with him in the army of hardship, the expedition of Tabuk. I said: "O Prophet of Allah, my companions have sent me to you for you to give them mounts." He said: "By Allah, I will not mount you on anything." I had come upon him when he was angry, without noticing. I went back sad at the refusal of the Messenger of Allah ﷺ, and in fear that the Messenger of Allah might have something against me. I returned to my companions and told them what the Messenger of Allah ﷺ had said.
+
+
+        I stayed only a little while, when I heard Bilal calling: "Where is ''Abd Allah ibn Qays?" I answered him. He said: "Answer the Messenger of Allah ﷺ, he is calling you." When I came to the Messenger of Allah ﷺ, he said: "Take these two tied together, and these two, and these two [the text has "القربتين", read: القرينين]", for six camels he had just then bought from Sa''d. He said: "Take them to your companions and say: Allah, or: the Messenger of Allah, mounts you on these." I said: "The Messenger of Allah ﷺ mounts you on these. But, by Allah, I will not leave you until some of you go with me to those who heard the words of the Messenger of Allah when I asked him for you, his refusal the first time, then his giving to me after that. Do not think that I told you something he did not say." They said to me: "By Allah, you are truthful in our eyes, and we will do what you like." He said: Abu Musa set out with some of them until they came to those who had heard the words of the Messenger of Allah ﷺ, his refusing them, then his giving afterwards. They told them exactly what Abu Musa had told them. Al-Bukhari and Muslim both gave it, from Abu Kurayb, from Abu Usama.'
+      id: 'Al-Hafizh al-Baihaqi mengutip di sini hadis Abu Musa al-Asy''ari, dengan sanadnya, dari Abu Musa: kawan-kawanku mengutusku kepada Rasulullah ﷺ untuk memintakan tunggangan bagi mereka, karena mereka bersama beliau dalam pasukan kesulitan, perang Tabuk. Aku berkata: "Wahai Nabi Allah, kawan-kawanku mengutusku kepadamu agar engkau memberi mereka tunggangan." Beliau berkata: "Demi Allah, aku tidak akan memberi kalian tunggangan apa pun." Aku menemui beliau saat beliau marah, sedang aku tidak menyadarinya. Aku kembali dengan sedih karena penolakan Rasulullah ﷺ dan karena takut Rasulullah menyimpan sesuatu terhadapku. Aku kembali kepada kawan-kawanku dan mengabarkan kepada mereka apa yang dikatakan Rasulullah ﷺ.
+
+
+        Tidak lama kemudian aku mendengar Bilal memanggil: "Di mana ''Abdullah bin Qais?" Aku menjawabnya. Ia berkata: "Penuhilah panggilan Rasulullah ﷺ, beliau memanggilmu." Ketika aku datang kepada Rasulullah ﷺ, beliau berkata: "Ambillah dua yang terikat bersama ini, dan dua ini, dan dua ini [teks memuat "القربتين", baca: القرينين]", untuk enam unta yang baru saja beliau beli dari Sa''d. Beliau berkata: "Bawalah semuanya kepada kawan-kawanmu dan katakan: Allah, atau: Rasulullah, memberi kalian tunggangan ini." Aku berkata: "Rasulullah ﷺ memberi kalian tunggangan ini. Tetapi demi Allah, aku tidak akan membiarkan kalian hingga sebagian kalian pergi bersamaku kepada orang yang mendengar ucapan Rasulullah ketika aku memintakannya untuk kalian, penolakannya pada kali pertama, kemudian pemberiannya kepadaku sesudah itu. Jangan kalian kira aku menceritakan kepada kalian sesuatu yang tidak beliau katakan." Mereka berkata kepadaku: "Demi Allah, engkau di mata kami orang yang dipercaya, dan sungguh kami akan melakukan apa yang engkau sukai." Ia berkata: Abu Musa berangkat bersama beberapa orang dari mereka hingga mendatangi orang-orang yang mendengar ucapan Rasulullah ﷺ, penolakannya, kemudian pemberiannya sesudah itu. Mereka menceritakan kepada orang-orang itu persis apa yang diceritakan Abu Musa kepada mereka. Al-Bukhari dan Muslim sama-sama mengeluarkannya dari Abu Kuraib, dari Abu Usamah.'
+  - kind: hadith
+    folded: true
+    page: 6
+    quran_refs: []
+    text_ar: 'وفي رواية لهما عن أبى موسى قال: أتيت رسول الله ﷺ في رهط من الأشعريين ليحملنا «فقال والله ما أحملكم وما عندي ما أحملكم عليه» قال ثم جيء رسول الله ﷺ بنهب أبل فامر لنا بست ذود غر الذرى فأخذناها ثم قلنا يعقلنا رسول الله ﷺ يمينه والله لا يبارك لنا، فرجعنا له فقال «ما أنا حملتكم ولكن الله حملكم» ثم قال «إني والله إن شاء الله لا أحلف على يمين فأرى غيرها خيرا منها إلا أتيت الّذي هو خير وتحللتها».'
+    text:
+      fr: 'Dans une version des deux, d''Abū Mūsā : j''allai au Messager d''Allah ﷺ avec un groupe des Ashʿarites, pour qu''il nous donnât des montures. Il dit : « Par Allah, je ne vous porterai pas, et je n''ai pas de quoi vous porter. » Il dit : puis on amena au Messager d''Allah ﷺ des chameaux de butin, et il ordonna pour nous six bêtes à la bosse blanche. Nous les prîmes, puis nous dîmes : « Nous avons profité d''un oubli du Messager d''Allah ﷺ quant à son serment [le texte porte « يعقلنا », lire : تغفلنا]. Par Allah, cela ne nous sera pas béni. » Nous revînmes à lui. Il dit : « Ce n''est pas moi qui vous ai portés, c''est Allah qui vous a portés. » Puis il dit : « Par Allah, si Allah le veut, je ne fais pas un serment, puis vois autre chose de meilleur que lui, sans faire ce qui est meilleur et m''en délier. »'
+      en: 'In a version of theirs, from Abu Musa: I came to the Messenger of Allah ﷺ with a group of the Ash''aris for him to give us mounts. He said: "By Allah, I will not mount you, and I have nothing on which to mount you." He said: then camels from spoils were brought to the Messenger of Allah ﷺ, and he ordered for us six with white humps. We took them, then said: "We have taken advantage of the Messenger of Allah ﷺ forgetting his oath [the text has "يعقلنا", read: تغفلنا]. By Allah, it will not be blessed for us." We went back to him. He said: "It is not I who mounted you, but Allah who mounted you." Then he said: "By Allah, if Allah wills, I do not swear an oath and then see something else better than it, but that I do what is better and release myself from it."'
+      id: 'Dalam sebuah riwayat keduanya dari Abu Musa: aku datang kepada Rasulullah ﷺ bersama sekelompok orang Asy''ari agar beliau memberi kami tunggangan. Beliau berkata: "Demi Allah, aku tidak akan memberi kalian tunggangan, dan aku tidak punya apa yang dapat membawa kalian." Ia berkata: kemudian didatangkan kepada Rasulullah ﷺ unta-unta rampasan, lalu beliau memerintahkan untuk kami enam ekor yang berpunuk putih. Kami mengambilnya, kemudian kami berkata: "Kita telah memanfaatkan kelalaian Rasulullah ﷺ akan sumpahnya [teks memuat "يعقلنا", baca: تغفلنا]. Demi Allah, itu tidak akan diberkahi bagi kita." Kami kembali kepada beliau. Beliau berkata: "Bukan aku yang memberi kalian tunggangan, tetapi Allah yang memberi kalian tunggangan." Kemudian beliau berkata: "Demi Allah, insya Allah, tidaklah aku bersumpah atas sesuatu lalu melihat yang lain lebih baik darinya, melainkan aku melakukan yang lebih baik dan membebaskan diri darinya."'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا طلب أبو موسى من النبي ﷺ؟
+      fr: Que demanda Abū Mūsā au Prophète ﷺ ?
+      en: What did Abu Musa ask of the Prophet ﷺ?
+      id: Apa yang diminta Abu Musa dari Nabi ﷺ?
+    options:
+      ar:
+      - ما يحمل أصحابه
+      - سيوفا
+      - إذنا بالقعود
+      - طعاما
+      fr:
+      - Des montures pour ses compagnons
+      - Des sabres
+      - La permission de rester
+      - De la nourriture
+      en:
+      - Mounts for his companions
+      - Swords
+      - Leave to stay behind
+      - Food
+      id:
+      - Tunggangan untuk kawan-kawannya
+      - Pedang
+      - Izin untuk tinggal
+      - Makanan
+  - block: 0
+    question:
+      ar: كم بعيرا أعطاه ﷺ في النهاية؟
+      fr: Combien de chameaux lui donna-t-il ﷺ à la fin ?
+      en: How many camels did he ﷺ give him in the end?
+      id: Berapa unta yang akhirnya beliau ﷺ berikan?
+    options:
+      ar:
+      - ستة
+      - واحدا
+      - ثلاثين
+      - مائة
+      fr:
+      - Six
+      - Un
+      - Trente
+      - Cent
+      en:
+      - Six
+      - One
+      - Thirty
+      - A hundred
+      id:
+      - Enam
+      - Satu
+      - Tiga puluh
+      - Seratus
+  - block: 0
+    question:
+      ar: لماذا أراد أبو موسى أن ينطلق معه بعضهم؟
+      fr: Pourquoi Abū Mūsā voulut-il que certains aillent avec lui ?
+      en: Why did Abu Musa want some of them to go with him?
+      id: Mengapa Abu Musa ingin sebagian mereka pergi bersamanya?
+    options:
+      ar:
+      - ليتأكدوا أنه نقل الكلام بصدق
+      - ليحرسوا الإبل
+      - ليعينوه على الحمل
+      - ليدلوه على الطريق
+      fr:
+      - Pour vérifier qu'il avait rapporté fidèlement
+      - Pour garder les chameaux
+      - Pour l'aider à porter
+      - Pour lui montrer la route
+      en:
+      - To confirm that he had reported truthfully
+      - To guard the camels
+      - To help him carry
+      - To show him the road
+      id:
+      - Agar mereka memastikan ia menyampaikan dengan jujur
+      - Untuk menjaga unta
+      - Untuk membantunya mengangkut
+      - Untuk menunjukkan jalan
+- id: tabuk.06
+  title:
+    ar: الخروج وعلي على أهله
+    fr: Le départ, et ʿAlī laissé à Médine
+    en: The departure, and 'Ali left in Medina
+    id: Keberangkatan, dan 'Ali ditinggalkan di Madinah
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 6
+    quran_refs:
+    - 9:118
+    text_ar: 'قال ابن إسحاق: وقد كان نفر من المسلمين أبطأت بهم الغيبة حتى تخلفوا عن رسول الله ﷺ من غير شك ولا ارتياب منهم كعب بن مالك بن أبى كعب أخو بنى سلمة، ومرارة بن ربيع أخو بنى عمرو بن عوف، وهلال بن أمية أخو بنى واقف، وأبو خيثمة أخو بنى سالم بن عوف، وكانوا نفر صدق لا يتهمون في إسلامهم. قلت: أما الثلاثة الأول فستأتي قصتهم مبسوطة قريبا إن شاء الله تعالى وهم الذين أنزل الله فيهم ﴿وَعَلَى الثَّلاثَةِ الَّذِينَ خُلِّفُوا حَتّى إِذا ضاقَتْ عَلَيْهِمُ الْأَرْضُ بِما رَحُبَتْ وَضاقَتْ عَلَيْهِمْ أَنْفُسُهُمْ وَظَنُّوا أَنْ لا مَلْجَأَ مِنَ اللهِ إِلاّ إِلَيْهِ﴾ وأما أبو خيثمة فإنه عاد وعزم على اللحوق برسول الله ﷺ كما سيأتي.'
+    text:
+      fr: 'Ibn Isḥāq dit : quelques musulmans avaient tardé dans leur absence, au point de rester en arrière du Messager d''Allah ﷺ, sans doute ni soupçon. Parmi eux : Kaʿb ibn Mālik ibn Abī Kaʿb, des Banū Salima ; Murāra ibn Rabīʿ, des Banū ʿAmr ibn ʿAwf ; Hilāl ibn Umayya, des Banū Wāqif ; et Abū Khaythama, des Banū Sālim ibn ʿAwf. C''étaient des hommes sincères, qu''on ne soupçonnait pas dans leur islam.
+
+
+        Je dis : quant aux trois premiers, leur histoire viendra bientôt en détail, si Allah Très-Haut le veut. Ce sont ceux au sujet desquels Allah fit descendre : « Et aux trois qui avaient été laissés en arrière, jusqu''à ce que la terre leur fût étroite, malgré son étendue, que leurs âmes leur fussent étroites et qu''ils pensent qu''il n''y a de refuge contre Allah qu''auprès de Lui. » Quant à Abū Khaythama, il se reprit et résolut de rejoindre le Messager d''Allah ﷺ, comme on le verra.'
+      en: 'Ibn Ishaq said: some of the Muslims had been slow in their absence, until they stayed behind the Messenger of Allah ﷺ, without doubt or suspicion. Among them: Ka''b ibn Malik ibn Abi Ka''b, of the Banu Salima; Murara ibn Rabi'', of the Banu ''Amr ibn ''Awf; Hilal ibn Umayya, of the Banu Waqif; and Abu Khaythama, of the Banu Salim ibn ''Awf. They were sincere men, not suspected in their Islam.
+
+
+        I say: as for the first three, their story will come at length soon, if Allah Most High wills. They are those about whom Allah sent down: "And to the three who were left behind, until the earth became narrow for them, for all its breadth, and their souls became narrow for them, and they thought that there was no refuge from Allah except with Him." As for Abu Khaythama, he turned back and resolved to join the Messenger of Allah ﷺ, as will come.'
+      id: 'Ibnu Ishaq berkata: beberapa orang muslim berlambat-lambat dalam ketidakhadiran mereka hingga tertinggal dari Rasulullah ﷺ, tanpa ragu dan tanpa curiga. Di antaranya: Ka''b bin Malik bin Abi Ka''b, dari Bani Salimah; Murarah bin Rabi'', dari Bani ''Amr bin ''Auf; Hilal bin Umayyah, dari Bani Waqif; dan Abu Khaitsamah, dari Bani Salim bin ''Auf. Mereka orang-orang yang jujur, tidak dicurigai dalam keislaman mereka.
+
+
+        Aku berkata: adapun tiga orang pertama, kisah mereka akan datang secara panjang tidak lama lagi, insya Allah Ta''ala. Merekalah yang tentangnya Allah menurunkan: "Dan kepada tiga orang yang ditinggalkan, hingga bumi terasa sempit bagi mereka padahal ia luas, dan jiwa mereka terasa sempit bagi mereka, dan mereka menyangka bahwa tidak ada tempat berlindung dari Allah kecuali kepada-Nya." Adapun Abu Khaitsamah, ia kembali dan bertekad menyusul Rasulullah ﷺ, sebagaimana akan disebutkan.'
+  - kind: text
+    folded: false
+    page: 7
+    quran_refs: []
+    text_ar: '§فصل§ قال يونس بن بكير عن ابن إسحاق: ثم استتب برسول الله ﷺ سفره وأجمع السير فلما خرج يوم الخميس ضرب عسكره على ثنية الوداع ومعه زيادة على ثلاثين الفا من الناس، وضرب عبد الله بن أبىّ عدو الله عسكره أسفل منه - وما كان فيما يزعمون باقل العسكرين - فلما سار رسول الله ﷺ تخلف عنه عبد الله بن أبى في طائفة من المنافقين وأهل الريب. قال ابن هشام: واستخلف رسول الله ﷺ على المدينة محمد بن مسلمة الأنصاري قال وذكر الدراوَرْديّ أنه استخلف عليها عام تبوك سباع بن عرفطة.'
+    text:
+      fr: '§Section§
+
+
+        Yūnus ibn Bukayr dit, d''Ibn Isḥāq : puis le voyage du Messager d''Allah ﷺ fut prêt, et il décida de se mettre en marche. Quand il sortit, un jeudi, il dressa son camp à Thaniyyat al-Wadāʿ, avec plus de trente mille hommes. ʿAbd Allāh ibn Ubayy, l''ennemi d''Allah, dressa son camp plus bas que lui, et, à ce qu''on prétend, ce n''était pas le moindre des deux camps. Quand le Messager d''Allah ﷺ se mit en marche, ʿAbd Allāh ibn Ubayy resta en arrière, avec un groupe d''hypocrites et de gens du doute. Ibn Hishām dit : le Messager d''Allah ﷺ laissa Muḥammad ibn Maslama al-Anṣārī à la tête de Médine. Il dit : ad-Darāwardī a mentionné qu''il y laissa, l''année de Tabūk, Sibāʿ ibn ʿUrfuṭa.'
+      en: '§Section§
+
+
+        Yunus ibn Bukayr said, from Ibn Ishaq: then the journey of the Messenger of Allah ﷺ was ready, and he decided to set out. When he went out, on a Thursday, he pitched his camp at Thaniyyat al-Wada'', with more than thirty thousand people. ''Abd Allah ibn Ubayy, the enemy of Allah, pitched his camp below him, and, as they claim, it was not the smaller of the two camps. When the Messenger of Allah ﷺ set out, ''Abd Allah ibn Ubayy stayed behind with a group of the hypocrites and the people of doubt. Ibn Hisham said: the Messenger of Allah ﷺ left Muhammad ibn Maslama al-Ansari over Medina. He said: ad-Darawardi mentioned that he left over it, in the year of Tabuk, Siba'' ibn ''Urfuta.'
+      id: '§Pasal§
+
+
+        Yunus bin Bukair berkata dari Ibnu Ishaq: kemudian perjalanan Rasulullah ﷺ telah siap, dan beliau memutuskan berangkat. Ketika keluar pada hari Kamis, beliau mendirikan perkemahannya di Tsaniyyatul Wada'', bersama lebih dari tiga puluh ribu orang. ''Abdullah bin Ubay, musuh Allah, mendirikan perkemahannya di bawah beliau, dan menurut anggapan mereka, itu bukan yang lebih kecil dari dua perkemahan. Ketika Rasulullah ﷺ berangkat, ''Abdullah bin Ubay tertinggal darinya bersama sekelompok orang munafik dan orang yang ragu. Ibnu Hisyam berkata: Rasulullah ﷺ mengangkat Muhammad bin Maslamah al-Anshari memimpin Madinah. Ia berkata: ad-Darawardi menyebutkan bahwa pada tahun Tabuk beliau mengangkat Siba'' bin ''Urfuthah.'
+  - kind: text
+    folded: false
+    page: 7
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: وخلف رسول الله ﷺ على بن أبى طالب على أهله وأمره بالإقامة فيهم فارجف به المنافقون وقالوا ما خلفه إلا استثقالا له وتخففا منه فلما قالوا ذلك أخذ على سلاحه ثم خرج حتى لحق برسول الله ﷺ وهو نازل بالجرف فأخبره بما قالوا فقال «كذبوا ولكنى خلفتك لما تركت ورائي فارجع فاخلفني في أهلي وأهلك أفلا ترضى يا على أن تكون منى بمنزلة هارون من موسى إلا أنه لا نبي بعدي» فرجع على ومضى رسول الله ﷺ في سفره. ثم قال ابن إسحاق: حدثني محمد ابن طلحة بن يزيد بن ركانة عن إبراهيم بن سعد بن أبى وقاص عن أبيه سعد أنه سمع رسول الله ﷺ يقول لعلى هذه المقالة. وقد روى البخاري ومسلم هذا الحديث من طريق شعبة عن سعد بن إبراهيم عن إبراهيم بن سعد بن أبى وقاص عن أبيه به.'
+    text:
+      fr: 'Ibn Isḥāq dit : le Messager d''Allah ﷺ laissa ʿAlī ibn Abī Ṭālib auprès de sa famille et lui ordonna de rester parmi eux. Les hypocrites firent courir des bruits à son sujet et dirent : « Il ne l''a laissé que parce qu''il lui pesait, et pour s''alléger de lui. » Quand ils dirent cela, ʿAlī prit ses armes, puis sortit et rejoignit le Messager d''Allah ﷺ, qui faisait halte à al-Jurf, et l''informa de ce qu''ils avaient dit. Il dit : « Ils ont menti. Je t''ai laissé pour ceux que j''ai laissés derrière moi. Retourne donc, et remplace-moi auprès de ma famille et de la tienne. N''es-tu pas satisfait, ô ʿAlī, d''être pour moi au rang de Hārūn pour Mūsā, sauf qu''il n''y a pas de prophète après moi ? » ʿAlī retourna, et le Messager d''Allah ﷺ poursuivit son voyage. Puis Ibn Isḥāq dit, avec sa chaîne, d''Ibrāhīm ibn Saʿd ibn Abī Waqqāṣ, de son père Saʿd : il entendit le Messager d''Allah ﷺ dire à ʿAlī ces paroles. Al-Bukhārī et Muslim ont rapporté ce hadith par la voie de Shuʿba, de Saʿd ibn Ibrāhīm, d''Ibrāhīm ibn Saʿd ibn Abī Waqqāṣ, de son père.'
+      en: 'Ibn Ishaq said: the Messenger of Allah ﷺ left ''Ali ibn Abi Talib in charge of his family and ordered him to stay among them. The hypocrites spread rumors about him and said: "He left him only because he found him burdensome, and to be relieved of him." When they said that, ''Ali took his weapons, then went out until he joined the Messenger of Allah ﷺ, who had halted at al-Jurf, and told him what they had said. He said: "They have lied. I left you for the sake of those I have left behind me. So go back, and take my place among my family and yours. Are you not pleased, O ''Ali, to be to me in the position of Harun to Musa, except that there is no prophet after me?" ''Ali went back, and the Messenger of Allah ﷺ continued his journey. Then Ibn Ishaq said, with his chain, from Ibrahim ibn Sa''d ibn Abi Waqqas, from his father Sa''d: he heard the Messenger of Allah ﷺ say these words to ''Ali. Al-Bukhari and Muslim narrated this hadith by the path of Shu''ba, from Sa''d ibn Ibrahim, from Ibrahim ibn Sa''d ibn Abi Waqqas, from his father.'
+      id: 'Ibnu Ishaq berkata: Rasulullah ﷺ meninggalkan ''Ali bin Abi Thalib untuk menjaga keluarganya dan memerintahkannya tinggal di tengah mereka. Orang-orang munafik menyebarkan kabar tentangnya dan berkata: "Ia meninggalkannya hanya karena merasa berat dengannya dan ingin meringankan diri darinya." Ketika mereka mengatakan itu, ''Ali mengambil senjatanya, lalu keluar hingga menyusul Rasulullah ﷺ yang sedang singgah di al-Jurf, dan mengabarkan apa yang mereka katakan. Beliau berkata: "Mereka dusta. Aku meninggalkanmu demi orang-orang yang kutinggalkan di belakangku. Maka kembalilah dan gantikan aku di tengah keluargaku dan keluargamu. Tidakkah engkau rida, wahai ''Ali, menjadi bagiku seperti kedudukan Harun bagi Musa, hanya saja tidak ada nabi sesudahku?" ''Ali kembali, dan Rasulullah ﷺ melanjutkan perjalanannya. Kemudian Ibnu Ishaq berkata, dengan sanadnya, dari Ibrahim bin Sa''d bin Abi Waqqash, dari ayahnya Sa''d: ia mendengar Rasulullah ﷺ mengatakan ucapan ini kepada ''Ali. Al-Bukhari dan Muslim meriwayatkan hadis ini melalui jalur Syu''bah, dari Sa''d bin Ibrahim, dari Ibrahim bin Sa''d bin Abi Waqqash, dari ayahnya.'
+  - kind: hadith
+    folded: true
+    page: 7
+    quran_refs: []
+    text_ar: 'وقد قال أبو داود الطيالسي في مسندة حدثنا شعبة عن الحكم عن مصعب بن سعد عن أبيه قال: خلف رسول الله ﷺ على بن أبى طالب في غزوة تبوك فقال يا رسول الله أتخلفني في النساء والصبيان؟ فقال «أما ترضى أن تكون منى بمنزلة هارون من موسى غير أنه لا نبي بعدي». وأخرجاه من طرق عن شعبة نحوه. وعلقه البخاري أيضا من طريق أبى داود عن شعبة. وقال الامام احمد حدثنا قتيبة بن سعيد حدثنا حاتم بن إسماعيل عن بكير بن مسمار عن عامر بن سعد عن أبيه سمعت رسول الله ﷺ يقول له - وخلفه في بعض مغازيه - فقال على يا رسول الله تخلفني مع النساء والصبيان؟ فقال «يا على أما ترضى أن تكون منى بمنزلة هارون من موسى إلا أنه لا نبي بعدي» ورواه مسلم والترمذي عن قتيبة: زاد مسلم ومحمد بن عباد. كلاهما عن حاتم بن إسماعيل به. وقال الترمذي حسن صحيح غريب من هذا الوجه.'
+    text:
+      fr: 'Abū Dāwūd aṭ-Ṭayālisī dit dans son Musnad, avec sa chaîne, de Muṣʿab ibn Saʿd, de son père : le Messager d''Allah ﷺ laissa ʿAlī ibn Abī Ṭālib lors de l''expédition de Tabūk. Il dit : « Ô Messager d''Allah, me laisses-tu parmi les femmes et les enfants ? » Il dit : « N''es-tu pas satisfait d''être pour moi au rang de Hārūn pour Mūsā, si ce n''est qu''il n''y a pas de prophète après moi ? » Tous deux l''ont donné par des voies, de Shuʿba, de façon semblable. Al-Bukhārī l''a cité aussi, sans chaîne complète, par la voie d''Abū Dāwūd, de Shuʿba.
+
+
+        L''imam Aḥmad dit, avec sa chaîne, de ʿĀmir ibn Saʿd, de son père : j''entendis le Messager d''Allah ﷺ lui dire, alors qu''il l''avait laissé lors d''une de ses expéditions, et que ʿAlī dit : « Ô Messager d''Allah, tu me laisses avec les femmes et les enfants ? » Il dit : « Ô ʿAlī, n''es-tu pas satisfait d''être pour moi au rang de Hārūn pour Mūsā, sauf qu''il n''y a pas de prophète après moi ? » Muslim et at-Tirmidhī l''ont rapporté de Qutayba ; Muslim ajoute : et de Muḥammad ibn ʿAbbād, tous deux de Ḥātim ibn Ismāʿīl. At-Tirmidhī a dit : bon, authentique, étrange par cette voie.'
+      en: 'Abu Dawud at-Tayalisi said in his Musnad, with his chain, from Mus''ab ibn Sa''d, from his father: the Messenger of Allah ﷺ left ''Ali ibn Abi Talib behind in the expedition of Tabuk. He said: "O Messenger of Allah, do you leave me among the women and the children?" He said: "Are you not pleased to be to me in the position of Harun to Musa, save that there is no prophet after me?" They both gave it by paths, from Shu''ba, in similar terms. Al-Bukhari also cited it without its full chain, by the path of Abu Dawud, from Shu''ba.
+
+
+        Imam Ahmad said, with his chain, from ''Amir ibn Sa''d, from his father: I heard the Messenger of Allah ﷺ say to him, when he had left him behind in one of his expeditions, and ''Ali said: "O Messenger of Allah, do you leave me with the women and the children?" He said: "O ''Ali, are you not pleased to be to me in the position of Harun to Musa, except that there is no prophet after me?" Muslim and at-Tirmidhi narrated it from Qutayba; Muslim added: and Muhammad ibn ''Abbad, both from Hatim ibn Isma''il. At-Tirmidhi said: good, authentic, strange by this path.'
+      id: 'Abu Dawud ath-Thayalisi berkata dalam Musnad-nya, dengan sanadnya, dari Mush''ab bin Sa''d, dari ayahnya: Rasulullah ﷺ meninggalkan ''Ali bin Abi Thalib dalam perang Tabuk. Ia berkata: "Wahai Rasulullah, apakah engkau meninggalkanku di antara para perempuan dan anak-anak?" Beliau berkata: "Tidakkah engkau rida menjadi bagiku seperti kedudukan Harun bagi Musa, hanya saja tidak ada nabi sesudahku?" Keduanya mengeluarkannya melalui beberapa jalur dari Syu''bah dengan redaksi serupa. Al-Bukhari juga mengutipnya tanpa sanad lengkap melalui jalur Abu Dawud dari Syu''bah.
+
+
+        Imam Ahmad berkata, dengan sanadnya, dari ''Amir bin Sa''d, dari ayahnya: aku mendengar Rasulullah ﷺ berkata kepadanya, ketika beliau meninggalkannya dalam salah satu perangnya dan ''Ali berkata: "Wahai Rasulullah, engkau meninggalkanku bersama para perempuan dan anak-anak?" Beliau berkata: "Wahai ''Ali, tidakkah engkau rida menjadi bagiku seperti kedudukan Harun bagi Musa, hanya saja tidak ada nabi sesudahku?" Muslim dan at-Tirmidzi meriwayatkannya dari Qutaibah; Muslim menambahkan: dan Muhammad bin ''Abbad, keduanya dari Hatim bin Isma''il. At-Tirmidzi berkata: hasan sahih gharib melalui jalur ini.'
+  quiz:
+  - block: 0
+    question:
+      ar: كيف كان الأربعة الذين تخلفوا بلا شك؟
+      fr: Comment sont décrits les quatre qui tardèrent ?
+      en: How are the four who were slow described?
+      id: Bagaimana keempat orang yang berlambat itu digambarkan?
+    options:
+      ar:
+      - صادقين لا يتهمون في إسلامهم
+      - منافقين معروفين
+      - مرضى جميعا
+      - حديثي عهد بالإسلام
+      fr:
+      - Sincères, non soupçonnés dans leur islam
+      - Hypocrites connus
+      - Tous malades
+      - Nouveaux dans l'islam
+      en:
+      - Sincere, not suspected in their Islam
+      - Known hypocrites
+      - All of them ill
+      - New to Islam
+      id:
+      - Jujur, tidak dicurigai dalam keislaman
+      - Munafik yang dikenal
+      - Semuanya sakit
+      - Baru masuk Islam
+  - block: 1
+    question:
+      ar: أين ضرب ﷺ عسكره؟
+      fr: Où dressa-t-il ﷺ son camp ?
+      en: Where did he ﷺ pitch his camp?
+      id: Di mana beliau ﷺ mendirikan perkemahannya?
+    options:
+      ar:
+      - على ثنية الوداع
+      - بأحد
+      - بقباء
+      - بالحديبية
+      fr:
+      - À Thaniyyat al-Wadāʿ
+      - À Uḥud
+      - À Qubāʾ
+      - À al-Ḥudaybiya
+      en:
+      - At Thaniyyat al-Wada'
+      - At Uhud
+      - At Quba'
+      - At al-Hudaybiya
+      id:
+      - Di Tsaniyyatul Wada'
+      - Di Uhud
+      - Di Quba'
+      - Di al-Hudaibiyah
+  - block: 2
+    question:
+      ar: بمن شبه ﷺ منزلة علي منه؟
+      fr: À qui compara-t-il ﷺ le rang de ʿAlī auprès de lui ?
+      en: To whom did he ﷺ compare 'Ali's position with him?
+      id: Dengan siapa beliau ﷺ mengibaratkan kedudukan 'Ali?
+    options:
+      ar:
+      - بهارون من موسى
+      - بلوط من إبراهيم
+      - بيحيى من عيسى
+      - بسليمان من داود
+      fr:
+      - À Hārūn pour Mūsā
+      - À Lūṭ pour Ibrāhīm
+      - À Yaḥyā pour ʿĪsā
+      - À Sulaymān pour Dāwūd
+      en:
+      - To Harun with Musa
+      - To Lut with Ibrahim
+      - To Yahya with 'Isa
+      - To Sulayman with Dawud
+      id:
+      - Harun bagi Musa
+      - Luth bagi Ibrahim
+      - Yahya bagi 'Isa
+      - Sulaiman bagi Dawud
+- id: tabuk.07
+  title:
+    ar: أبو خيثمة يلحق بالنبي ﷺ
+    fr: Abū Khaythama rejoint le Prophète ﷺ
+    en: Abu Khaythama joins the Prophet ﷺ
+    id: Abu Khaitsamah menyusul Nabi ﷺ
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 7
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: ثم إن أبا خيثمة رجع بعد ما سار رسول الله ﷺ أياما إلى أهله في يوم حار فوجد امرأتين له في عريشين لهما في حائطه قد رشت كل واحدة منهما عريشها وبردت فيه ماء وهيأت له فيه طعاما فلما دخل قام على باب العريش فنظر إلى امرأتيه وما صنعتا له فقال: رسول الله ﷺ في الضح والريح والحر وأبو خيثمة في ظل بارد وطعام مهيأ وامرأة حسناء في ماله مقيم ما هذا بالنصف والله لا أدخل عريش واحدة منكما حتى الحق برسول الله ﷺ فهيئا زادا ففعلتا ثم قدم ناضحه فارتحله ثم خرج في طلب رسول الله ﷺ حتى أدركه حين نزل تبوك، وكان أدرك أبا خيثمة عمير ابن وهب الجمحيّ في الطريق يطلب رسول الله ﷺ فترافقا حتى إذا دنوا من تبوك قال أبو خيثمة لعمير بن وهب إن لي ذنبا فلا عليك أن تخلف عنى حتى آتى رسول الله ﷺ ففعل حتى إذا دنا من رسول الله ﷺ قال الناس هذا راكب على الطريق مقبل فقال رسول الله ﷺ «كن أبا خيثمة» فقالوا يا رسول الله هو والله أبو خيثمة فلما بلغ أقبل فسلم على رسول الله ﷺ فقال له «أولى لك يا أبا خيثمة» ثم أخبر رسول الله الخبر فقال خيرا ودعا له بخير. وقد ذكر عروة بن الزبير وموسى بن عقبة قصة أبى خيثمة بنحو من سياق محمد بن إسحاق وأبسط وذكر أن خروجه عليه السلام إلى تبوك كان في زمن الخريف فالله أعلم. قال ابن هشام وقال أبو خيثمة واسمه مالك بن قيس في ذلك: لما رأيت الناس في الدين نافقوا / أتيت التي كانت أعف وأكرما وبايعت باليمنى يدي لمحمد / فلم أكتسب إنما ولم أغش محرما تركت خضيبا في العريش وصرمة / صفايا كراما بسرها قد تحمما وكنت إذا شك المنافق أسمحت / الى الدين نفسي شطره حيث يمما'
+    text:
+      fr: 'Ibn Isḥāq dit : puis Abū Khaythama revint auprès des siens, après que le Messager d''Allah ﷺ eut marché quelques jours, par un jour de chaleur. Il trouva ses deux épouses dans deux huttes qu''elles avaient dans son enclos : chacune avait aspergé la sienne, y avait rafraîchi de l''eau et lui y avait préparé à manger. Quand il entra, il s''arrêta à la porte de la hutte, regarda ses deux épouses et ce qu''elles avaient préparé pour lui, et dit : « Le Messager d''Allah ﷺ est dans le soleil, le vent et la chaleur, et Abū Khaythama est dans une ombre fraîche, un repas préparé et une belle femme, demeurant dans ses biens ! Ce n''est pas équitable. Par Allah, je n''entrerai dans la hutte d''aucune de vous deux avant d''avoir rejoint le Messager d''Allah ﷺ. Préparez-moi des provisions. » Elles le firent. Puis il avança son chameau à eau, le sella et partit à la recherche du Messager d''Allah ﷺ, jusqu''à le rejoindre quand il fit halte à Tabūk.
+
+
+        ʿUmayr ibn Wahb al-Jumaḥī avait rejoint Abū Khaythama en chemin, cherchant le Messager d''Allah ﷺ, et ils firent route ensemble. Quand ils approchèrent de Tabūk, Abū Khaythama dit à ʿUmayr ibn Wahb : « J''ai une faute sur moi. Tu ne perds rien à rester en arrière de moi, jusqu''à ce que je sois allé au Messager d''Allah ﷺ. » Il le fit. Quand il fut proche du Messager d''Allah ﷺ, les gens dirent : « Voici un cavalier sur la route, qui arrive. » Le Messager d''Allah ﷺ dit : « Sois Abū Khaythama ! » Ils dirent : « Ô Messager d''Allah, c''est lui, par Allah, Abū Khaythama. » Quand il arriva, il s''avança et salua le Messager d''Allah ﷺ, qui lui dit : « Gare à toi, ô Abū Khaythama ! » Puis il informa le Messager d''Allah de ce qui s''était passé ; il lui parla en bien et invoqua le bien pour lui.
+
+
+        ʿUrwa ibn az-Zubayr et Mūsā ibn ʿUqba ont mentionné l''histoire d''Abū Khaythama à peu près comme l''a menée Muḥammad ibn Isḥāq, et plus en détail ; et il est mentionné que son départ, sur lui la paix, vers Tabūk eut lieu à la saison de l''automne. Allah sait mieux. Ibn Hishām dit : Abū Khaythama, qui s''appelle Mālik ibn Qays, dit à ce sujet :
+
+
+        Quand je vis les gens, dans la religion, user d''hypocrisie, / je pris le parti le plus pur et le plus noble.
+
+
+        Je prêtai serment, de ma main droite, à Muḥammad, / et je n''acquis pas de péché [le texte porte « إنما », lire : إثما], ni ne commis d''interdit.
+
+
+        Je laissai une femme teinte de henné dans la hutte, et des palmiers, / de choix, généreux, dont les dattes avaient déjà noirci.
+
+
+        Et moi, quand l''hypocrite doutait, mon âme cédait / à la religion, du côté où elle se dirigeait.'
+      en: 'Ibn Ishaq said: then Abu Khaythama came back to his family, after the Messenger of Allah ﷺ had been traveling for some days, on a hot day. He found his two wives in two huts of theirs in his garden: each of them had sprinkled her hut, cooled water in it for him and prepared food for him there. When he entered, he stood at the door of the hut, looked at his two wives and what they had made for him, and said: "The Messenger of Allah ﷺ is in the sun, the wind and the heat, and Abu Khaythama is in cool shade, with food prepared and a beautiful woman, staying among his property! This is not fair. By Allah, I will not enter the hut of either of you until I join the Messenger of Allah ﷺ. So prepare provisions for me." They did so. Then he brought forward his watering camel, saddled it and went out seeking the Messenger of Allah ﷺ, until he reached him when he halted at Tabuk.
+
+
+        ''Umayr ibn Wahb al-Jumahi had caught up with Abu Khaythama on the road, seeking the Messenger of Allah ﷺ, and they traveled together. When they drew near to Tabuk, Abu Khaythama said to ''Umayr ibn Wahb: "I have a fault upon me. It would cost you nothing to stay behind me until I have come to the Messenger of Allah ﷺ." He did so. When he was near the Messenger of Allah ﷺ, the people said: "Here is a rider on the road, coming." The Messenger of Allah ﷺ said: "Be Abu Khaythama!" They said: "O Messenger of Allah, it is he, by Allah, Abu Khaythama." When he arrived, he came forward and greeted the Messenger of Allah ﷺ, who said to him: "Woe was near you, O Abu Khaythama!" Then he told the Messenger of Allah what had happened; he spoke well to him and invoked good for him.
+
+
+        ''Urwa ibn az-Zubayr and Musa ibn ''Uqba mentioned the story of Abu Khaythama much as Muhammad ibn Ishaq told it, and more fully; and it is mentioned that his going out, peace be upon him, to Tabuk was in the autumn season. Allah knows best. Ibn Hisham said: Abu Khaythama, whose name is Malik ibn Qays, said about that:
+
+
+        When I saw the people playing the hypocrite in religion, / I took the course that was purest and noblest.
+
+
+        I pledged with my right hand to Muhammad, / and I earned no sin [the text has "إنما", read: إثما] nor committed what is forbidden.
+
+
+        I left a woman dyed with henna in the hut, and palm trees, / choice, generous, whose dates had already darkened.
+
+
+        And I, when the hypocrite doubted, my soul yielded / to the religion, towards wherever it was heading.'
+      id: 'Ibnu Ishaq berkata: kemudian Abu Khaitsamah kembali kepada keluarganya, setelah Rasulullah ﷺ berjalan beberapa hari, pada hari yang panas. Ia mendapati kedua istrinya di dua gubuk mereka di kebunnya: masing-masing telah memerciki gubuknya, mendinginkan air di dalamnya dan menyiapkan makanan untuknya. Ketika masuk, ia berdiri di pintu gubuk, memandang kedua istrinya dan apa yang mereka siapkan untuknya, lalu berkata: "Rasulullah ﷺ berada dalam terik, angin dan panas, sedangkan Abu Khaitsamah berada dalam naungan sejuk, makanan tersedia dan perempuan cantik, tinggal di tengah hartanya! Ini tidak adil. Demi Allah, aku tidak akan masuk ke gubuk salah satu dari kalian hingga aku menyusul Rasulullah ﷺ. Siapkanlah bekal untukku." Keduanya melakukannya. Kemudian ia membawa unta pengangkut airnya, memasang pelananya dan keluar mencari Rasulullah ﷺ, hingga menyusulnya ketika beliau singgah di Tabuk.
+
+
+        ''Umair bin Wahb al-Jumahi menyusul Abu Khaitsamah di jalan, mencari Rasulullah ﷺ, lalu keduanya berjalan bersama. Ketika mendekati Tabuk, Abu Khaitsamah berkata kepada ''Umair bin Wahb: "Aku punya kesalahan. Tidak mengapa bagimu tertinggal di belakangku hingga aku mendatangi Rasulullah ﷺ." Ia melakukannya. Ketika ia dekat dengan Rasulullah ﷺ, orang-orang berkata: "Ini seorang penunggang di jalan, sedang datang." Rasulullah ﷺ berkata: "Jadilah Abu Khaitsamah!" Mereka berkata: "Wahai Rasulullah, demi Allah, itu memang Abu Khaitsamah." Ketika sampai, ia maju dan memberi salam kepada Rasulullah ﷺ, yang berkata kepadanya: "Celaka hampir menimpamu, wahai Abu Khaitsamah!" Kemudian ia mengabarkan kejadiannya kepada Rasulullah; beliau berkata baik dan mendoakan kebaikan baginya.
+
+
+        ''Urwah bin az-Zubair dan Musa bin ''Uqbah menyebutkan kisah Abu Khaitsamah serupa dengan penuturan Muhammad bin Ishaq dan lebih luas; dan disebutkan bahwa keberangkatan beliau, semoga salam atasnya, ke Tabuk terjadi pada musim gugur. Allah lebih mengetahui. Ibnu Hisyam berkata: Abu Khaitsamah, yang bernama Malik bin Qais, berkata tentang itu:
+
+
+        Ketika kulihat orang-orang bersikap munafik dalam agama, / kuambil jalan yang paling suci dan paling mulia.
+
+
+        Aku berbaiat dengan tangan kananku kepada Muhammad, / dan aku tidak memperoleh dosa [teks memuat "إنما", baca: إثما] dan tidak melakukan yang haram.
+
+
+        Kutinggalkan perempuan berinai di gubuk, dan kebun kurma, / pilihan, subur, yang buah mudanya telah menghitam.
+
+
+        Dan aku, bila orang munafik ragu, jiwaku tunduk / kepada agama, ke arah mana pun ia menuju.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا أعدت امرأتا أبي خيثمة؟
+      fr: Qu'avaient préparé les deux épouses d'Abū Khaythama ?
+      en: What had Abu Khaythama's two wives prepared?
+      id: Apa yang disiapkan kedua istri Abu Khaitsamah?
+    options:
+      ar:
+      - عريشا مبردا وماء وطعاما
+      - سلاحا ودرعا
+      - ناقة مسرجة
+      - ثيابا جديدة
+      fr:
+      - Une hutte fraîche, de l'eau et un repas
+      - Des armes et une cotte
+      - Une chamelle sellée
+      - Des vêtements neufs
+      en:
+      - A cool hut, water and food
+      - Weapons and armor
+      - A saddled camel
+      - New clothes
+      id:
+      - Gubuk yang sejuk, air dan makanan
+      - Senjata dan baju besi
+      - Unta berpelana
+      - Pakaian baru
+  - block: 0
+    question:
+      ar: ماذا قال أبو خيثمة عن بقائه في الظل؟
+      fr: Que dit Abū Khaythama de rester à l'ombre ?
+      en: What did Abu Khaythama say of staying in the shade?
+      id: Apa kata Abu Khaitsamah tentang tinggal di tempat teduh?
+    options:
+      ar:
+      - ما هذا بالنصف
+      - هذا أطيب يوم
+      - الحر عذر لي
+      - سأخرج غدا
+      fr:
+      - Ce n'est pas équitable
+      - C'est le meilleur des jours
+      - La chaleur m'excuse
+      - Je partirai demain
+      en:
+      - This is not fair
+      - This is the best of days
+      - The heat excuses me
+      - I will leave tomorrow
+      id:
+      - Ini tidak adil
+      - Ini hari terbaik
+      - Panas adalah uzurku
+      - Aku akan berangkat besok
+  - block: 0
+    question:
+      ar: من رافقه في الطريق؟
+      fr: Qui fit route avec lui ?
+      en: Who traveled with him on the road?
+      id: Siapa yang menemaninya di jalan?
+    options:
+      ar:
+      - عمير بن وهب
+      - أبو ذر
+      - كعب بن مالك
+      - علي
+      fr:
+      - ʿUmayr ibn Wahb
+      - Abū Dharr
+      - Kaʿb ibn Mālik
+      - ʿAlī
+      en:
+      - '''Umayr ibn Wahb'
+      - Abu Dharr
+      - Ka'b ibn Malik
+      - '''Ali'
+      id:
+      - '''Umair bin Wahb'
+      - Abu Dzar
+      - Ka'b bin Malik
+      - '''Ali'
+- id: tabuk.08
+  title:
+    ar: أبو ذر يمشي وحده
+    fr: Abū Dharr marche seul
+    en: Abu Dharr walks alone
+    id: Abu Dzar berjalan sendirian
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 8
+    quran_refs: []
+    text_ar: 'قال يونس بن بكير عن محمد بن إسحاق عن بريدة عن سفيان عن محمد بن كعب القرظي عن عبد الله بن مسعود قال: لما سار رسول الله ﷺ إلى تبوك جعل لا يزال الرجل يتخلف فيقولون يا رسول الله ﷺ تخلف فلان فيقول «دعوه إن يك فيه خير فسيلحقه الله بكم وإن يك غير ذلك فقد أراحكم الله منه» حتى قيل يا رسول الله تخلف أبو ذر وأبطأ به بعيره فقال «دعوه إن يك فيه خير فسيلحقه الله بكم وإن يك غير ذلك فقد أراحكم الله منه» فتلوم أبو ذر بعيره فلما أبطأ عليه أخذ متاعه فجعله على ظهره ثم خرج يتبع رسول الله ﷺ ماشيا، ونزل رسول الله في بعض منازله ونظر ناظر من المسلمين فقال يا رسول الله إن هذا الرجل ماش على الطريق فقال رسول الله ﷺ «كن أبا ذر» فلما تأمله القوم قالوا يا رسول الله هو والله أبو ذر فقال رسول الله ﷺ «يرحم الله أبا ذر يمشى وحده ويموت وحده ويبعث وحده» قال فضرب [حاشية: بياض في الأصل من النسختين ولعلها فضرب الدهر ضربه. وكان مسيره الى الرَّبَذَة مبعّدا في خلافة عثمان وقصته مشهورة وحكاية وفاته هذه مبسوطة في الجزء الأول من حلية الأولياء.] ضربه وسير أبو ذر الى الرَّبَذَة فلما حضره الموت أوصى امرأته وغلامه فقال إذا مت فاغسلانى وكفناني من الليل ثم ضعاني على قارعة الطريق فأول ركب يمرون بكم فقولوا هذا أبو ذر، فلما مات فعلوا به كذلك فاطلع ركب فما علموا به حتى كادت ركابهم تطأ سريره فإذا ابن مسعود في رهط من أهل الكوفة فقال ما هذا؟ فقيل جنازة أبى ذر فاستهل ابن مسعود يبكى وقال: صدق رسول الله يرحم الله أبا ذر يمشى وحده ويموت وحده ويبعث وحده، فنزل فوليه بنفسه حتى أجنه. إسناده حسن ولم يخرجوه'
+    text:
+      fr: 'Yūnus ibn Bukayr dit, de Muḥammad ibn Isḥāq, avec sa chaîne, de ʿAbd Allāh ibn Masʿūd : quand le Messager d''Allah ﷺ marcha vers Tabūk, il ne cessait d''y avoir quelqu''un qui restait en arrière. Ils disaient : « Ô Messager d''Allah ﷺ, untel est resté en arrière. » Il disait : « Laissez-le. S''il y a du bien en lui, Allah vous le fera rejoindre ; et s''il en est autrement, Allah vous a soulagés de lui. » Jusqu''à ce qu''on dît : « Ô Messager d''Allah, Abū Dharr est resté en arrière, son chameau l''a ralenti. » Il dit : « Laissez-le. S''il y a du bien en lui, Allah vous le fera rejoindre ; et s''il en est autrement, Allah vous a soulagés de lui. »
+
+
+        Abū Dharr attendit son chameau. Quand celui-ci tarda trop, il prit ses affaires, les mit sur son dos et partit à pied, suivant le Messager d''Allah ﷺ. Le Messager d''Allah fit halte à l''une de ses étapes. Un guetteur des musulmans regarda et dit : « Ô Messager d''Allah, cet homme marche sur la route. » Le Messager d''Allah ﷺ dit : « Sois Abū Dharr ! » Quand les gens l''eurent bien regardé, ils dirent : « Ô Messager d''Allah, c''est lui, par Allah, Abū Dharr. » Le Messager d''Allah ﷺ dit : « Qu''Allah fasse miséricorde à Abū Dharr : il marche seul, il mourra seul, et il sera ressuscité seul. »
+
+
+        Il dit : le temps passa [note de l''édition : un blanc dans l''original des deux copies, et c''est peut-être : le temps frappa son coup. Il était allé à ar-Rabadha, éloigné, sous le califat de ʿUthmān ; son histoire est connue, et le récit de sa mort est détaillé dans le premier tome de Ḥilyat al-awliyāʾ], et Abū Dharr fut envoyé à ar-Rabadha. Quand la mort se présenta à lui, il fit ses recommandations à sa femme et à son serviteur et dit : « Quand je serai mort, lavez-moi et mettez-moi dans le linceul de nuit, puis posez-moi au milieu du chemin. À la première caravane qui passera près de vous, dites : c''est Abū Dharr. » Quand il mourut, ils firent ainsi. Une caravane apparut, et ils ne s''aperçurent de lui que lorsque leurs montures faillirent piétiner son brancard. C''était Ibn Masʿūd, avec un groupe de gens de Kūfa. Il dit : « Qu''est-ce que cela ? » On dit : « Le convoi funèbre d''Abū Dharr. » Ibn Masʿūd éclata en pleurs et dit : « Le Messager d''Allah a dit vrai : qu''Allah fasse miséricorde à Abū Dharr, il marche seul, il mourra seul, et il sera ressuscité seul. » Il descendit et s''occupa de lui lui-même, jusqu''à l''ensevelir. Sa chaîne est bonne, et ils ne l''ont pas donné.'
+      en: 'Yunus ibn Bukayr said, from Muhammad ibn Ishaq, with his chain, from ''Abd Allah ibn Mas''ud: when the Messenger of Allah ﷺ marched to Tabuk, there kept being men who stayed behind. They would say: "O Messenger of Allah ﷺ, so-and-so has stayed behind." He would say: "Leave him. If there is good in him, Allah will make him join you; and if it is otherwise, Allah has relieved you of him." Until it was said: "O Messenger of Allah, Abu Dharr has stayed behind, his camel has slowed him." He said: "Leave him. If there is good in him, Allah will make him join you; and if it is otherwise, Allah has relieved you of him."
+
+
+        Abu Dharr waited for his camel. When it was too slow for him, he took his belongings, put them on his back and went out following the Messenger of Allah ﷺ on foot. The Messenger of Allah halted at one of his stopping places. A lookout of the Muslims looked and said: "O Messenger of Allah, this man is walking on the road." The Messenger of Allah ﷺ said: "Be Abu Dharr!" When the people had looked at him well, they said: "O Messenger of Allah, it is he, by Allah, Abu Dharr." The Messenger of Allah ﷺ said: "May Allah have mercy on Abu Dharr: he walks alone, he will die alone, and he will be raised alone."
+
+
+        He said: time passed [note from the edition: a blank in the original of the two copies, and perhaps it is: time struck its stroke. He had gone to ar-Rabadha, sent away, in the caliphate of ''Uthman; his story is well known, and the account of his death is given at length in the first volume of Hilyat al-awliya''], and Abu Dharr was sent to ar-Rabadha. When death came to him, he gave instructions to his wife and his servant and said: "When I die, wash me and shroud me by night, then lay me in the middle of the road. To the first caravan that passes by you, say: this is Abu Dharr." When he died, they did so with him. A caravan appeared, and they did not notice him until their mounts almost trod on his bier. It was Ibn Mas''ud, with a group of the people of Kufa. He said: "What is this?" It was said: "The funeral of Abu Dharr." Ibn Mas''ud burst into tears and said: "The Messenger of Allah spoke the truth: may Allah have mercy on Abu Dharr, he walks alone, he will die alone, and he will be raised alone." He dismounted and attended to him himself until he had buried him. Its chain is good, and they did not include it.'
+      id: 'Yunus bin Bukair berkata dari Muhammad bin Ishaq, dengan sanadnya, dari ''Abdullah bin Mas''ud: ketika Rasulullah ﷺ berjalan menuju Tabuk, terus saja ada orang yang tertinggal. Mereka berkata: "Wahai Rasulullah ﷺ, si fulan tertinggal." Beliau berkata: "Biarkan dia. Jika ada kebaikan padanya, Allah akan menyusulkannya kepada kalian; dan jika selain itu, Allah telah melegakan kalian darinya." Hingga dikatakan: "Wahai Rasulullah, Abu Dzar tertinggal, untanya memperlambatnya." Beliau berkata: "Biarkan dia. Jika ada kebaikan padanya, Allah akan menyusulkannya kepada kalian; dan jika selain itu, Allah telah melegakan kalian darinya."
+
+
+        Abu Dzar menunggu untanya. Ketika unta itu terlalu lambat, ia mengambil barangnya, meletakkannya di punggungnya dan keluar mengikuti Rasulullah ﷺ dengan berjalan kaki. Rasulullah singgah di salah satu persinggahannya. Seorang pengintai kaum muslimin memandang dan berkata: "Wahai Rasulullah, orang ini berjalan kaki di jalan." Rasulullah ﷺ berkata: "Jadilah Abu Dzar!" Ketika orang-orang memperhatikannya, mereka berkata: "Wahai Rasulullah, demi Allah, itu memang Abu Dzar." Rasulullah ﷺ berkata: "Semoga Allah merahmati Abu Dzar: ia berjalan sendirian, akan mati sendirian, dan akan dibangkitkan sendirian."
+
+
+        Ia berkata: masa pun berlalu [catatan edisi: bagian kosong dalam naskah asli dari kedua salinan, dan barangkali bunyinya: masa memukulkan pukulannya. Ia pergi ke ar-Rabadzah, dijauhkan, pada masa kekhalifahan ''Utsman; kisahnya masyhur, dan cerita wafatnya ini terurai dalam juz pertama Hilyat al-Auliya''], dan Abu Dzar dikirim ke ar-Rabadzah. Ketika kematian datang kepadanya, ia berpesan kepada istri dan pelayannya: "Bila aku mati, mandikanlah aku dan kafanilah aku pada malam hari, kemudian letakkan aku di tengah jalan. Kepada rombongan pertama yang melewati kalian, katakanlah: ini Abu Dzar." Ketika ia wafat, keduanya melakukan demikian. Muncullah suatu rombongan, dan mereka tidak menyadarinya hingga tunggangan mereka hampir menginjak kerandanya. Ternyata itu Ibnu Mas''ud bersama sekelompok penduduk Kufah. Ia berkata: "Apa ini?" Dikatakan: "Jenazah Abu Dzar." Ibnu Mas''ud menangis tersedu dan berkata: "Benarlah Rasulullah: semoga Allah merahmati Abu Dzar, ia berjalan sendirian, akan mati sendirian, dan akan dibangkitkan sendirian." Ia turun dan mengurusnya sendiri hingga menguburkannya. Sanadnya hasan, dan mereka tidak mengeluarkannya.'
+  quiz:
+  - block: 0
+    question:
+      ar: لماذا تأخر أبو ذر؟
+      fr: Pourquoi Abū Dharr fut-il en retard ?
+      en: Why was Abu Dharr late?
+      id: Mengapa Abu Dzar terlambat?
+    options:
+      ar:
+      - أبطأ به بعيره
+      - ضل الطريق
+      - كان مريضا
+      - عاد إلى أهله
+      fr:
+      - Son chameau l'avait ralenti
+      - Il s'était égaré
+      - Il était malade
+      - Il était retourné chez lui
+      en:
+      - His camel had slowed him
+      - He had lost his way
+      - He was ill
+      - He had gone back home
+      id:
+      - Untanya memperlambatnya
+      - Ia tersesat
+      - Ia sakit
+      - Ia pulang ke keluarganya
+  - block: 0
+    question:
+      ar: ماذا قال ﷺ عن أبي ذر؟
+      fr: Que dit-il ﷺ d'Abū Dharr ?
+      en: What did he ﷺ say of Abu Dharr?
+      id: Apa kata beliau ﷺ tentang Abu Dzar?
+    options:
+      ar:
+      - يمشي وحده ويموت وحده ويبعث وحده
+      - يقود الناس من بعدي
+      - يفتح الشام
+      - يعود غنيا
+      fr:
+      - Il marche seul, mourra seul, sera ressuscité seul
+      - Il guidera les gens après moi
+      - Il conquerra le Shām
+      - Il reviendra riche
+      en:
+      - He walks alone, will die alone, will be raised alone
+      - He will lead the people after me
+      - He will conquer Syria
+      - He will come back rich
+      id:
+      - Berjalan sendirian, mati sendirian, dibangkitkan sendirian
+      - Ia memimpin orang sesudahku
+      - Ia menaklukkan Syam
+      - Ia kembali kaya
+  - block: 0
+    question:
+      ar: من تولى دفن أبي ذر؟
+      fr: Qui s'occupa d'ensevelir Abū Dharr ?
+      en: Who saw to the burial of Abu Dharr?
+      id: Siapa yang mengurus penguburan Abu Dzar?
+    options:
+      ar:
+      - ابن مسعود
+      - عمر
+      - أبو موسى
+      - طلحة
+      fr:
+      - Ibn Masʿūd
+      - ʿUmar
+      - Abū Mūsā
+      - Ṭalḥa
+      en:
+      - Ibn Mas'ud
+      - '''Umar'
+      - Abu Musa
+      - Talha
+      id:
+      - Ibnu Mas'ud
+      - '''Umar'
+      - Abu Musa
+      - Thalhah
+- id: tabuk.09
+  title:
+    ar: ساعة العسرة
+    fr: L'heure de la difficulté
+    en: The hour of hardship
+    id: Saat kesulitan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 9
+    quran_refs: []
+    text_ar: 'قال الامام احمد حدثنا عبد الرزاق أخبرنا معمر أخبرنا عبد الله بن محمد بن عقيل في قوله (الذين اتبعوه في ساعة العسرة). قال خرجوا في غزوة تبوك الرجلان والثلاثة على بعير واحد وخرجوا في حر شديد فأصابهم في يوم عطش حتى جعلوا ينحرون إبلهم لينفضوا أكراشها ويشربوا ماءها فكان ذلك عسرة في الماء وعسرة في النفقة وعسرة في الظهر، قال عبد الله بن وهب أخبرنى عمرو بن الحارث عن سعيد بن أبى هلال عن عتبة بن أبى عتبة عن نافع بن جبير عن عبد الله بن عباس أنه قيل لعمر بن الخطاب حدثنا عن شأن ساعة العسرة فقال عمر: خرجنا الى تبوك في قيظ شديد فنزلنا منزلا وأصابنا فيه عطش حتى ظننا أن رقابنا ستنقطع حتى أن كان أحدنا ليذهب فيلتمس الرحل فلا يرجع حتى يظن أن رقبته ستنقطع حتى أن الرجل لينحر بعيره فيعتصر فرثه فيشربه ثم يجعل ما بقي على كبده فقال أبو بكر الصديق: يا رسول الله إن الله قد عودك في الدعاء خيرا فادع الله لنا فقال «أو تحب ذلك؟» قال نعم! قال فرفع يديه نحو السماء فلم يرجعهما حتى قالت [حاشية: قالت بمعنى استعدت وتهيأت. عن القاموس.] السماء فاطلت ثم سكبت فملئوا ما معهم ثم ذهبنا ننظر فلم نجدها جاوزت العسكر، اسناده جيد ولم يخرجوه من هذا الوجه.'
+    text:
+      fr: 'L''imam Aḥmad dit, avec sa chaîne, de ʿAbd Allāh ibn Muḥammad ibn ʿAqīl, au sujet de Sa parole « ceux qui l''ont suivi à l''heure de la difficulté » : ils partirent pour l''expédition de Tabūk à deux et à trois hommes sur un seul chameau, et ils partirent par une forte chaleur. Un jour, la soif les atteignit, au point qu''ils se mirent à égorger leurs chameaux pour vider leurs panses et en boire l''eau. Ce fut une difficulté d''eau, une difficulté de dépense et une difficulté de montures.
+
+
+        ʿAbd Allāh ibn Wahb dit, avec sa chaîne, de ʿAbd Allāh ibn ʿAbbās : on dit à ʿUmar ibn al-Khaṭṭāb : « Parle-nous de l''heure de la difficulté. » ʿUmar dit : « Nous partîmes pour Tabūk par une chaleur d''été intense. Nous fîmes halte à une étape où la soif nous atteignit, au point que nous crûmes que nos cous allaient se rompre. L''un de nous allait chercher la selle et ne revenait pas sans croire que son cou allait se rompre. Un homme égorgeait son chameau, en pressait le contenu de la panse et le buvait, puis mettait ce qui restait sur son foie. Abū Bakr aṣ-Ṣiddīq dit : « Ô Messager d''Allah, Allah t''a habitué au bien dans l''invocation. Invoque donc Allah pour nous. » Il dit : « Aimerais-tu cela ? » Il dit : « Oui ! » Il leva les mains vers le ciel et ne les ramena pas avant que le ciel ne se préparât [note de l''édition : qālat, au sens de s''apprêter et se disposer, d''après al-Qāmūs], ne bruinât, puis ne se déversât. Ils remplirent ce qu''ils avaient. Puis nous allâmes regarder, et nous ne trouvâmes pas qu''elle eût dépassé le camp. » Sa chaîne est excellente, et ils ne l''ont pas donné par cette voie.'
+      en: 'Imam Ahmad said, with his chain, from ''Abd Allah ibn Muhammad ibn ''Aqil, about His words "those who followed him in the hour of hardship": they went out on the expedition of Tabuk two and three men to a single camel, and they went out in severe heat. One day thirst struck them, until they began to slaughter their camels to empty their paunches and drink the water in them. That was hardship in water, hardship in spending and hardship in mounts.
+
+
+        ''Abd Allah ibn Wahb said, with his chain, from ''Abd Allah ibn ''Abbas: it was said to ''Umar ibn al-Khattab: "Tell us about the hour of hardship." ''Umar said: "We went out to Tabuk in intense summer heat. We halted at a place where thirst struck us, until we thought that our necks would break. One of us would go to look for the saddle and not come back without thinking that his neck would break. A man would slaughter his camel, squeeze out the contents of its paunch and drink it, then put what was left on his liver. Abu Bakr as-Siddiq said: ''O Messenger of Allah, Allah has accustomed you to good in supplication. So call upon Allah for us.'' He said: ''Would you like that?'' He said: ''Yes!'' He raised his hands towards the sky and did not bring them back until the sky made ready [note from the edition: qalat, in the sense of preparing and getting ready, from al-Qamus], drizzled, then poured. They filled what they had with them. Then we went to look, and we did not find that it had gone beyond the camp." Its chain is excellent, and they did not include it by this path.'
+      id: 'Imam Ahmad berkata, dengan sanadnya, dari ''Abdullah bin Muhammad bin ''Aqil, tentang firman-Nya "orang-orang yang mengikutinya pada saat kesulitan": mereka keluar dalam perang Tabuk dua dan tiga orang di atas satu unta, dan mereka keluar dalam panas yang sangat. Pada suatu hari mereka ditimpa kehausan hingga mulai menyembelih unta mereka untuk mengosongkan perutnya dan meminum airnya. Itulah kesulitan air, kesulitan nafkah dan kesulitan tunggangan.
+
+
+        ''Abdullah bin Wahb berkata, dengan sanadnya, dari ''Abdullah bin ''Abbas: dikatakan kepada ''Umar bin al-Khaththab: "Ceritakanlah kepada kami tentang saat kesulitan." ''Umar berkata: "Kami keluar ke Tabuk dalam panas musim kemarau yang sangat. Kami singgah di suatu tempat dan ditimpa kehausan hingga kami menyangka leher kami akan putus. Salah seorang dari kami pergi mencari pelana dan tidak kembali tanpa menyangka lehernya akan putus. Seseorang menyembelih untanya, memeras isi perutnya lalu meminumnya, kemudian meletakkan sisanya di atas hatinya. Abu Bakar ash-Shiddiq berkata: ''Wahai Rasulullah, Allah telah membiasakanmu dengan kebaikan dalam doa. Maka berdoalah kepada Allah untuk kami.'' Beliau berkata: ''Apakah engkau menyukai itu?'' Ia berkata: ''Ya!'' Beliau mengangkat kedua tangannya ke arah langit dan tidak menurunkannya hingga langit bersiap [catatan edisi: qalat, bermakna bersiap dan bersedia, dari al-Qamus], menurunkan gerimis, lalu tercurah. Mereka memenuhi apa yang ada pada mereka. Kemudian kami pergi melihat, dan kami tidak mendapatinya melewati perkemahan." Sanadnya bagus, dan mereka tidak mengeluarkannya melalui jalur ini.'
+  - kind: text
+    folded: false
+    page: 9
+    quran_refs: []
+    text_ar: 'وقد ذكر ابن إسحاق عن عاصم بن عمر بن قتادة عن رجال من قومه أن هذه القصة كانت وهم بالحجر وأنهم قالوا لرجل معهم منافق ويحك هل بعد هذا من شيء؟! فقال سحابة مارة، وذكر أن ناقة رسول الله ﷺ ضلت فذهبوا في طلبها فقال رسول الله ﷺ لعمارة بن حزم الأنصاري - وكان عنده - «إن رجلا قال هذا محمد يخبركم أنه نبي ويخبركم خبر السماء وهو لا يدرى أين ناقته، وإني والله لا أعلم الا ما علمني الله وقد دلني الله عليها هي في الوادي قد حبستها شجرة بزمامها» فانطلقوا فجاءوا بها فرجع عمارة الى رحله فحدثهم عما جاء رسول الله ﷺ من خبر الرجل فقال رجل ممن كان في رحل عمارة انما قال ذلك زيد بن اللصيت [حاشية: كذا في الأصلين وفي التيمورية: الصلت، وفي الاصابة لصيب وقيل نصيب، وفي ابن هشام: اللصيت وقيل لصيب ومثله في ابن جرير بالباء.] وكان في رحل عمارة قبل أن يأتى فأقبل عمارة على زيد يجأ في عنقه ويقول إن في رحلي لداهية وأنا لا أدرى، أخرج عنى يا عدو الله فلا تصحبنى. فقال بعض الناس إن زيدا تاب، وقال بعضهم لم يزل متهما بشر [حاشية: كذا في الحلبية، وفي المصرية لم يزل مصرا.] حتى هلك.'
+    text:
+      fr: 'Ibn Isḥāq a mentionné, de ʿĀṣim ibn ʿUmar ibn Qatāda, d''hommes des siens, que cette histoire eut lieu alors qu''ils étaient à al-Ḥijr, et qu''ils dirent à un hypocrite qui était avec eux : « Malheur à toi, y a-t-il encore quelque chose à dire après cela ? » Il dit : « Un nuage qui passait. »
+
+
+        Il a mentionné que la chamelle du Messager d''Allah ﷺ s''égara, et qu''ils partirent à sa recherche. Le Messager d''Allah ﷺ dit à ʿUmāra ibn Ḥazm al-Anṣārī, qui était auprès de lui : « Un homme a dit : ce Muḥammad vous informe qu''il est prophète et vous donne des nouvelles du ciel, et il ne sait pas où est sa chamelle. Moi, par Allah, je ne sais que ce qu''Allah m''a enseigné. Allah m''a indiqué où elle est : elle est dans la vallée, un arbre l''a retenue par sa bride. » Ils partirent et la ramenèrent. ʿUmāra revint à son campement et leur raconta ce que le Messager d''Allah ﷺ avait dit de cet homme. Un homme qui était au campement de ʿUmāra dit : « C''est Zayd ibn al-Luṣayt [note de l''édition : ainsi dans les deux originaux ; dans la Taymūriyya : aṣ-Ṣalt ; dans al-Iṣāba : Luṣayb, et on a dit Nuṣayb ; chez Ibn Hishām : al-Luṣayt, et on a dit Luṣayb, et de même chez Ibn Jarīr, avec un bāʾ] qui a dit cela », et il était au campement de ʿUmāra avant qu''il n''arrivât. ʿUmāra s''avança sur Zayd en le frappant au cou et en disant : « Il y a dans mon campement un fléau, et je ne le savais pas ! Sors de chez moi, ennemi d''Allah, et ne m''accompagne plus. » Certains ont dit que Zayd se repentit, et d''autres ont dit qu''il ne cessa d''être soupçonné de mal [note de l''édition : ainsi dans l''Alépine ; et dans l''Égyptienne : il ne cessa de persister] jusqu''à sa mort.'
+      en: 'Ibn Ishaq mentioned, from ''Asim ibn ''Umar ibn Qatada, from men of his people, that this story took place while they were at al-Hijr, and that they said to a hypocrite who was with them: "Woe to you, is there anything left after this?" He said: "A passing cloud."
+
+
+        He mentioned that the she-camel of the Messenger of Allah ﷺ strayed, and that they went in search of her. The Messenger of Allah ﷺ said to ''Umara ibn Hazm al-Ansari, who was with him: "A man has said: this Muhammad tells you that he is a prophet and tells you the news of heaven, and he does not know where his she-camel is. As for me, by Allah, I know only what Allah has taught me. Allah has shown me where she is: she is in the valley, a tree has held her by her halter." They set out and brought her. ''Umara went back to his camp and told them what the Messenger of Allah ﷺ had said of the man. A man who was in ''Umara''s camp said: "It was Zayd ibn al-Lusayt [note from the edition: so in the two originals; in the Taymuriyya: as-Salt; in al-Isaba: Lusayb, and it is said Nusayb; in Ibn Hisham: al-Lusayt, and it is said Lusayb, and likewise in Ibn Jarir, with a ba''] who said that", and he had been in ''Umara''s camp before he came. ''Umara went at Zayd, striking him on the neck and saying: "There is a calamity in my camp, and I did not know! Get out from me, enemy of Allah, and do not keep company with me." Some people said that Zayd repented, and some said that he remained suspected of evil [note from the edition: so in the Aleppo copy; and in the Egyptian: he remained persistent] until he died.'
+      id: 'Ibnu Ishaq menyebutkan dari ''Ashim bin ''Umar bin Qatadah, dari beberapa orang kaumnya, bahwa kisah ini terjadi ketika mereka berada di al-Hijr, dan bahwa mereka berkata kepada seorang munafik yang bersama mereka: "Celaka engkau, masih adakah sesuatu sesudah ini?" Ia berkata: "Awan yang lewat."
+
+
+        Ia menyebutkan bahwa unta betina Rasulullah ﷺ tersesat, dan mereka pergi mencarinya. Rasulullah ﷺ berkata kepada ''Umarah bin Hazm al-Anshari, yang berada di dekatnya: "Ada orang berkata: Muhammad ini mengabarkan kepada kalian bahwa ia nabi dan mengabarkan kepada kalian berita langit, padahal ia tidak tahu di mana untanya. Demi Allah, aku hanya mengetahui apa yang Allah ajarkan kepadaku. Allah telah menunjukkannya kepadaku: ia di lembah, sebuah pohon menahannya pada tali kekangnya." Mereka pergi dan membawanya. ''Umarah kembali ke tempatnya dan menceritakan kepada mereka apa yang dikatakan Rasulullah ﷺ tentang orang itu. Seorang yang berada di tempat ''Umarah berkata: "Yang mengatakan itu Zaid bin al-Lushait [catatan edisi: demikian dalam kedua naskah asli; dalam Taimuriyyah: ash-Shalt; dalam al-Ishabah: Lushaib, dan dikatakan Nushaib; pada Ibnu Hisyam: al-Lushait, dan dikatakan Lushaib, demikian pula pada Ibnu Jarir, dengan ba'']", dan ia berada di tempat ''Umarah sebelum ''Umarah datang. ''Umarah mendatangi Zaid sambil memukul lehernya dan berkata: "Sungguh di tempatku ada bencana dan aku tidak tahu! Keluarlah dariku, wahai musuh Allah, dan jangan menyertaiku." Sebagian orang berkata bahwa Zaid bertobat, dan sebagian berkata bahwa ia tetap dicurigai berbuat buruk [catatan edisi: demikian dalam naskah Halab; dan dalam naskah Mesir: ia tetap bersikeras] hingga mati.'
+  quiz:
+  - block: 0
+    question:
+      ar: من سأل النبي ﷺ أن يدعو بالماء؟
+      fr: Qui demanda au Prophète ﷺ d'invoquer Allah face à la soif ?
+      en: Who asked the Prophet ﷺ to call upon Allah in the thirst?
+      id: Siapa yang meminta Nabi ﷺ berdoa ketika kehausan?
+    options:
+      ar:
+      - أبو بكر
+      - عثمان
+      - أبو ذر
+      - عمارة بن حزم
+      fr:
+      - Abū Bakr
+      - ʿUthmān
+      - Abū Dharr
+      - ʿUmāra ibn Ḥazm
+      en:
+      - Abu Bakr
+      - '''Uthman'
+      - Abu Dharr
+      - '''Umara ibn Hazm'
+      id:
+      - Abu Bakar
+      - '''Utsman'
+      - Abu Dzar
+      - '''Umarah bin Hazm'
+  - block: 0
+    question:
+      ar: إلى أين بلغ المطر؟
+      fr: Jusqu'où la pluie s'étendit-elle ?
+      en: How far did the rain reach?
+      id: Sejauh mana hujan itu turun?
+    options:
+      ar:
+      - لم يجاوز العسكر
+      - إلى المدينة
+      - إلى الشام كله
+      - إلى مكة
+      fr:
+      - Elle ne dépassa pas le camp
+      - Jusqu'à Médine
+      - Sur tout le Shām
+      - Jusqu'à La Mecque
+      en:
+      - It did not go beyond the camp
+      - To Medina
+      - Over all Syria
+      - To Mecca
+      id:
+      - Tidak melewati perkemahan
+      - Sampai Madinah
+      - Ke seluruh Syam
+      - Sampai Makkah
+  - block: 1
+    question:
+      ar: أين كانت ناقة النبي ﷺ الضالة؟
+      fr: Où était la chamelle égarée du Prophète ﷺ ?
+      en: Where was the Prophet's ﷺ stray she-camel?
+      id: Di mana unta Nabi ﷺ yang tersesat?
+    options:
+      ar:
+      - في الوادي قد حبستها شجرة
+      - عند العدو
+      - في المدينة
+      - عند بئر ثمود
+      fr:
+      - Dans la vallée, retenue par un arbre
+      - Chez l'ennemi
+      - À Médine
+      - Au puits de Thamūd
+      en:
+      - In the valley, held by a tree
+      - With the enemy
+      - In Medina
+      - At the well of Thamud
+      id:
+      - Di lembah, tertahan pohon
+      - Di tangan musuh
+      - Di Madinah
+      - Di sumur Tsamud
+- id: tabuk.10
+  title:
+    ar: البركة في الأزواد
+    fr: La bénédiction des provisions
+    en: The blessing of the provisions
+    id: Berkah pada bekal
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 9
+    quran_refs: []
+    text_ar: 'قال الحافظ البيهقي: وقد روينا من حديث ابن مسعود شبيها بقصة الراحلة ثم روى من حديث الأعمش وقد رواه الامام احمد عن أبى معاوية عن الأعمش عن أبى صالح عن أبى هريرة أو عن أبى سعيد الخدريّ - شك الأعمش - قال لما كان يوم غزوة تبوك أصاب الناس مجاعة فقالوا يا رسول الله لو أذنت لنا فننحر نواضحنا فأكلنا وادّهنا؟ فقال رسول الله ﷺ «افعلوا» فجاء عمر فقال يا رسول الله إن فعلت قل الظهر ولكن ادعهم بفضل ازوادهم وادع الله لهم فيها بالبركة لعل الله أن يجعل فيها البركة، فقال رسول الله «نعم!» فدعا بنطع فبسطه ثم دعا بفضل أزوادهم فجعل الرجل يجيء بكف ذرة ويجيء الآخر بكف من التمر ويجيء الآخر بكسرة حتى اجتمع على النطع من ذلك شيء يسير فدعا رسول الله ﷺ بالبركة ثم قال لهم «خذوا في أوعيتكم» فأخذوا في أوعيتهم حتى ما تركوا في العسكر وعاء الا ملئوها وأكلوا حتى شبعوا وفضلت فضلة فقال رسول الله ﷺ «أشهد أن لا إله إلا الله وأنى رسول الله لا يلقى الله بها عبد غير شاك فيحجب عن الجنة» ورواه مسلم عن أبى كريب عن أبى معاوية عن الأعمش به. ورواه الامام احمد من حديث سهيل عن أبيه عن أبى هريرة به ولم يذكر غزوة تبوك بل قال كان في غزوة غزاها.'
+    text:
+      fr: 'Le ḥāfiẓ al-Bayhaqī dit : nous avons rapporté, du hadith d''Ibn Masʿūd, une histoire semblable à celle de la monture. Puis il rapporta, du hadith d''al-Aʿmash, et l''imam Aḥmad l''a rapporté d''Abū Muʿāwiya, d''al-Aʿmash, d''Abū Ṣāliḥ, d''Abū Hurayra ou d''Abū Saʿīd al-Khudrī (le doute vient d''al-Aʿmash) : lors de l''expédition de Tabūk, la faim atteignit les gens. Ils dirent : « Ô Messager d''Allah, si tu nous permettais d''égorger nos chameaux à eau, nous mangerions et nous aurions de la graisse. » Le Messager d''Allah ﷺ dit : « Faites. » ʿUmar vint et dit : « Ô Messager d''Allah, si tu fais cela, les montures manqueront. Mais demande-leur ce qui leur reste de provisions, et invoque Allah pour eux, qu''Il y mette la bénédiction. Peut-être Allah y mettra-t-Il la bénédiction. » Le Messager d''Allah dit : « Oui ! »
+
+
+        Il demanda une nappe de cuir, l''étendit, puis demanda ce qui leur restait de provisions. L''un venait avec une poignée de millet, l''autre avec une poignée de dattes, l''autre avec un morceau de pain, jusqu''à ce qu''il se fût amassé un peu de tout cela sur la nappe. Le Messager d''Allah ﷺ invoqua la bénédiction, puis leur dit : « Prenez dans vos récipients. » Ils prirent dans leurs récipients, au point de ne laisser dans le camp aucun récipient sans l''avoir rempli. Ils mangèrent jusqu''à être rassasiés, et il en resta encore. Le Messager d''Allah ﷺ dit : « J''atteste qu''il n''y a de divinité qu''Allah et que je suis le Messager d''Allah. Nul serviteur ne rencontre Allah avec ces deux paroles, sans en douter, et n''est écarté du Paradis. » Muslim l''a rapporté d''Abū Kurayb, d''Abū Muʿāwiya, d''al-Aʿmash. L''imam Aḥmad l''a rapporté du hadith de Suhayl, de son père, d''Abū Hurayra, sans mentionner l''expédition de Tabūk ; il a dit plutôt : c''était lors d''une expédition qu''il mena.'
+      en: 'The hafiz al-Bayhaqi said: we have narrated from the hadith of Ibn Mas''ud something similar to the story of the mount. Then he narrated from the hadith of al-A''mash, and Imam Ahmad narrated it from Abu Mu''awiya, from al-A''mash, from Abu Salih, from Abu Hurayra or from Abu Sa''id al-Khudri (the doubt is al-A''mash''s): on the expedition of Tabuk hunger struck the people. They said: "O Messenger of Allah, if you would permit us, we would slaughter our watering camels, and eat and have fat." The Messenger of Allah ﷺ said: "Do so." ''Umar came and said: "O Messenger of Allah, if you do that, the mounts will be few. But call them to bring what is left of their provisions, and call upon Allah for them to bless them. Perhaps Allah will put blessing in them." The Messenger of Allah said: "Yes!"
+
+
+        He called for a leather mat and spread it, then called for what was left of their provisions. One man would come with a handful of millet, another with a handful of dates, another with a piece of bread, until a little of that had gathered on the mat. The Messenger of Allah ﷺ called for blessing, then said to them: "Take in your vessels." They took in their vessels, until they left no vessel in the camp without filling it. They ate until they were full, and some was left over. The Messenger of Allah ﷺ said: "I bear witness that there is no god but Allah and that I am the Messenger of Allah. No servant meets Allah with these two, without doubting, and is kept from Paradise." Muslim narrated it from Abu Kurayb, from Abu Mu''awiya, from al-A''mash. Imam Ahmad narrated it from the hadith of Suhayl, from his father, from Abu Hurayra, and did not mention the expedition of Tabuk; rather he said: it was on an expedition that he undertook.'
+      id: 'Al-Hafizh al-Baihaqi berkata: kami telah meriwayatkan dari hadis Ibnu Mas''ud yang serupa dengan kisah tunggangan itu. Kemudian ia meriwayatkan dari hadis al-A''masy, dan Imam Ahmad meriwayatkannya dari Abu Mu''awiyah, dari al-A''masy, dari Abu Shalih, dari Abu Hurairah atau dari Abu Sa''id al-Khudri (keraguan dari al-A''masy): pada perang Tabuk orang-orang ditimpa kelaparan. Mereka berkata: "Wahai Rasulullah, seandainya engkau mengizinkan kami, kami akan menyembelih unta-unta pengangkut air kami, lalu kami makan dan memperoleh lemak." Rasulullah ﷺ berkata: "Lakukanlah." ''Umar datang dan berkata: "Wahai Rasulullah, jika engkau melakukannya, tunggangan akan berkurang. Tetapi mintalah mereka membawa sisa bekal mereka, dan doakanlah kepada Allah untuk mereka agar bekal itu diberkahi. Mudah-mudahan Allah menjadikan berkah padanya." Rasulullah berkata: "Ya!"
+
+
+        Beliau meminta selembar alas kulit dan membentangkannya, kemudian meminta sisa bekal mereka. Seorang datang dengan segenggam jewawut, yang lain dengan segenggam kurma, yang lain dengan sepotong roti, hingga terkumpul sedikit dari itu di atas alas. Rasulullah ﷺ berdoa memohon berkah, kemudian berkata kepada mereka: "Ambillah ke dalam wadah kalian." Mereka mengambil ke dalam wadah mereka hingga tidak menyisakan satu wadah pun di perkemahan yang tidak mereka penuhi. Mereka makan hingga kenyang dan masih ada sisanya. Rasulullah ﷺ berkata: "Aku bersaksi bahwa tiada tuhan selain Allah dan bahwa aku Rasulullah. Tidaklah seorang hamba bertemu Allah dengan keduanya tanpa ragu lalu terhalang dari surga." Muslim meriwayatkannya dari Abu Kuraib, dari Abu Mu''awiyah, dari al-A''masy. Imam Ahmad meriwayatkannya dari hadis Suhail, dari ayahnya, dari Abu Hurairah, dan tidak menyebutkan perang Tabuk; ia hanya berkata: itu dalam suatu perang yang beliau jalani.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا اقترح عمر بدل نحر النواضح؟
+      fr: Que proposa ʿUmar au lieu d'égorger les chameaux ?
+      en: What did 'Umar suggest instead of slaughtering the camels?
+      id: Apa usul 'Umar sebagai ganti menyembelih unta?
+    options:
+      ar:
+      - جمع فضل الأزواد والدعاء بالبركة
+      - الرجوع إلى المدينة
+      - شراء الطعام من الروم
+      - صيد الوحش
+      fr:
+      - Réunir les restes de provisions et invoquer la bénédiction
+      - Revenir à Médine
+      - Acheter à manger aux Byzantins
+      - Chasser du gibier
+      en:
+      - Gathering what was left and praying for blessing
+      - Going back to Medina
+      - Buying food from the Byzantines
+      - Hunting game
+      id:
+      - Mengumpulkan sisa bekal dan berdoa memohon berkah
+      - Kembali ke Madinah
+      - Membeli makanan dari Romawi
+      - Berburu
+  - block: 0
+    question:
+      ar: على أي شيء جمعت الأزواد؟
+      fr: Sur quoi réunit-on les provisions ?
+      en: On what were the provisions gathered?
+      id: Di atas apa bekal itu dikumpulkan?
+    options:
+      ar:
+      - على نطع
+      - على درع
+      - على منبر
+      - على صخرة
+      fr:
+      - Sur une nappe de cuir
+      - Sur un bouclier
+      - Sur une chaire
+      - Sur un rocher
+      en:
+      - On a leather mat
+      - On a shield
+      - On a pulpit
+      - On a rock
+      id:
+      - Di atas alas kulit
+      - Di atas perisai
+      - Di atas mimbar
+      - Di atas batu
+  - block: 0
+    question:
+      ar: ماذا حدث بعد الدعاء؟
+      fr: Que se passa-t-il après l'invocation ?
+      en: What happened after the supplication?
+      id: Apa yang terjadi setelah doa itu?
+    options:
+      ar:
+      - امتلأت الأوعية وشبعوا وفضل الطعام
+      - نزل المطر
+      - جاءت قافلة
+      - ناموا جياعا
+      fr:
+      - Récipients pleins, gens rassasiés, et des restes
+      - La pluie tomba
+      - Une caravane arriva
+      - Ils dormirent affamés
+      en:
+      - Vessels filled, people full, and food left over
+      - Rain fell
+      - A caravan came
+      - They slept hungry
+      id:
+      - Wadah penuh, orang kenyang, dan ada sisa
+      - Hujan turun
+      - Datang kafilah
+      - Mereka tidur lapar
+- id: tabuk.11
+  title:
+    ar: ديار ثمود بالحجر
+    fr: Les demeures de Thamūd à al-Ḥijr
+    en: The dwellings of Thamud at al-Hijr
+    id: Kediaman Tsamud di al-Hijr
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 10
+    quran_refs: []
+    text_ar: '§ذكر مروره عليه السلام في ذهابه الى تبوك بمساكن ثمود وصرحتهم بالحجر§ قال ابن إسحاق: وكان رسول الله ﷺ حين مر بالحجر نزلها واستقى الناس من بئرها فلما راحوا قال رسول الله ﷺ «لا تشربوا من مياهها شيئا ولا تتوضئوا منه للصلاة وما كان من عجين عجنتموه فاعلفوه الإبل ولا تأكلوا منه شيئا» هكذا ذكره ابن إسحاق بغير اسناد. وقال الامام احمد حدثنا يعمر بن بشر حدثنا عبد الله بن المبارك أخبرنا معمر عن الزهري أخبرنى سالم بن عبد الله عن أبيه أن رسول الله ﷺ لما مر بالحجر قال «لا تدخلوا مساكن الذين ظلموا أنفسهم إلا أن تكونوا باكين أن يصيبكم ما أصابهم» وتقنع بردائه وهو على الرحل. ورواه البخاري من حديث عبد الله بن المبارك وعبد الرزاق كلاهما عن معمر باسناده نحوه.'
+    text:
+      fr: '§Son passage, sur lui la paix, en allant à Tabūk, par les demeures de Thamūd et leur esplanade, à al-Ḥijr§
+
+
+        Ibn Isḥāq dit : quand le Messager d''Allah ﷺ passa par al-Ḥijr, il y fit halte, et les gens puisèrent à son puits. Quand ils repartirent, le Messager d''Allah ﷺ dit : « Ne buvez rien de ses eaux et n''en faites pas vos ablutions pour la prière. La pâte que vous avez pétrie, donnez-la à manger aux chameaux, et n''en mangez rien. » Ibn Isḥāq l''a mentionné ainsi, sans chaîne.
+
+
+        L''imam Aḥmad dit, avec sa chaîne, de Sālim ibn ʿAbd Allāh, de son père : quand le Messager d''Allah ﷺ passa par al-Ḥijr, il dit : « N''entrez pas dans les demeures de ceux qui se sont fait tort à eux-mêmes, à moins d''être en pleurs, de peur que ne vous atteigne ce qui les a atteints. » Et il se couvrit la tête de son manteau, sur sa selle. Al-Bukhārī l''a rapporté du hadith de ʿAbd Allāh ibn al-Mubārak et de ʿAbd ar-Razzāq, tous deux de Maʿmar, avec sa chaîne, de façon semblable.'
+      en: '§His passing, peace be upon him, on his way to Tabuk, by the dwellings of Thamud and their open ground, at al-Hijr§
+
+
+        Ibn Ishaq said: when the Messenger of Allah ﷺ passed by al-Hijr, he halted there, and the people drew water from its well. When they set out again, the Messenger of Allah ﷺ said: "Drink nothing of its waters and do not make ablution from it for the prayer. Whatever dough you have kneaded, feed it to the camels, and eat nothing of it." Ibn Ishaq mentioned it thus, without a chain.
+
+
+        Imam Ahmad said, with his chain, from Salim ibn ''Abd Allah, from his father: when the Messenger of Allah ﷺ passed by al-Hijr, he said: "Do not enter the dwellings of those who wronged themselves unless you are weeping, lest what struck them should strike you." And he covered his head with his cloak while on the saddle. Al-Bukhari narrated it from the hadith of ''Abd Allah ibn al-Mubarak and ''Abd ar-Razzaq, both from Ma''mar, with his chain, in similar terms.'
+      id: '§Lewatnya beliau, semoga salam atasnya, dalam perjalanan ke Tabuk, di kediaman Tsamud dan pelataran mereka di al-Hijr§
+
+
+        Ibnu Ishaq berkata: ketika Rasulullah ﷺ melewati al-Hijr, beliau singgah di sana dan orang-orang mengambil air dari sumurnya. Ketika mereka berangkat lagi, Rasulullah ﷺ berkata: "Janganlah kalian minum sedikit pun dari airnya dan jangan berwudhu darinya untuk shalat. Adonan yang telah kalian buat, berikanlah kepada unta dan jangan kalian makan sedikit pun darinya." Demikianlah Ibnu Ishaq menyebutkannya tanpa sanad.
+
+
+        Imam Ahmad berkata, dengan sanadnya, dari Salim bin ''Abdullah, dari ayahnya: ketika Rasulullah ﷺ melewati al-Hijr, beliau berkata: "Janganlah kalian memasuki kediaman orang-orang yang menzalimi diri mereka kecuali kalian dalam keadaan menangis, agar tidak menimpa kalian apa yang menimpa mereka." Dan beliau menutupi kepalanya dengan selendangnya di atas pelana. Al-Bukhari meriwayatkannya dari hadis ''Abdullah bin al-Mubarak dan ''Abdurrazzaq, keduanya dari Ma''mar, dengan sanadnya, dengan redaksi serupa.'
+  - kind: hadith
+    folded: true
+    page: 10
+    quran_refs: []
+    text_ar: 'وقال مالك عن عبد الله بن دينار عن ابن عمر أن رسول الله ﷺ قال لأصحابه «لا تدخلوا على هؤلاء المعذبين إلا ان تكونوا باكين فان لم تكونوا باكين فلا تدخلوا عليهم أن يصيبكم مثل ما اصلبهم». ورواه البخاري من حديث مالك ومن حديث سليمان بن بلال كلاهما عن عبد الله بن دينار. ورواه مسلم من وجه آخر عن عبد الله بن دينار نحوه. وقال الامام احمد حدثنا عبد الصمد حدثنا صخر - هو ابن جويرية - عن نافع عن ابن عمر قال: نزل رسول الله ﷺ بالناس عام تبوك الحجر عند بيوت ثمود فاستقى الناس من الآبار التي كانت تشرب منها ثمود فعجنوا ونصبوا القدور باللحم فأمرهم رسول الله ﷺ فأهرقوا القدور وعلفوا العجين الإبل ثم ارتحل بهم حتى نزل بهم على البئر التي كانت تشرب منها الناقة ونهاهم أن يدخلوا على القوم الذين عذبوا [فقال] «إني أخشى أن يصيبكم مثل ما أصابهم فلا تدخلوا عليهم» وهذا الحديث اسناده على شرط الصحيحين من هذا الوجه ولم يخرجوه وإنما أخرجه البخاري ومسلم من حديث أنس بن عياض عن أبى ضمرة عن عبيد الله بن عمر عن نافع عن ابن عمر به. قال البخاري وتابعه أسامة عن عبيد الله. ورواه مسلم من حديث شعيب بن إسحاق عن عبيد الله عن نافع به.'
+    text:
+      fr: 'Mālik dit, de ʿAbd Allāh ibn Dīnār, d''Ibn ʿUmar : le Messager d''Allah ﷺ dit à ses compagnons : « N''entrez pas chez ces gens châtiés, à moins d''être en pleurs. Et si vous n''êtes pas en pleurs, n''entrez pas chez eux, de peur que ne vous atteigne pareil à ce qui les a atteints. » Al-Bukhārī l''a rapporté du hadith de Mālik et du hadith de Sulaymān ibn Bilāl, tous deux de ʿAbd Allāh ibn Dīnār. Muslim l''a rapporté par une autre voie, de ʿAbd Allāh ibn Dīnār, de façon semblable.
+
+
+        L''imam Aḥmad dit, avec sa chaîne, d''Ibn ʿUmar : le Messager d''Allah ﷺ fit halte avec les gens, l''année de Tabūk, à al-Ḥijr, près des maisons de Thamūd. Les gens puisèrent aux puits où buvait Thamūd, pétrirent et dressèrent les marmites avec la viande. Le Messager d''Allah ﷺ leur donna un ordre : ils renversèrent les marmites et donnèrent la pâte à manger aux chameaux. Puis il repartit avec eux et fit halte avec eux au puits où buvait la chamelle. Il leur interdit d''entrer chez les gens qui avaient été châtiés. [Il dit :] « Je crains que ne vous atteigne pareil à ce qui les a atteints ; n''entrez donc pas chez eux. » La chaîne de ce hadith est, par cette voie, selon les conditions des deux Ṣaḥīḥ, et ils ne l''ont pas donné. Al-Bukhārī et Muslim l''ont donné seulement du hadith d''Anas ibn ʿIyāḍ [le texte ajoute « عن », lire : أبي ضمرة] Abū Ḍamra, de ʿUbayd Allāh ibn ʿUmar, de Nāfiʿ, d''Ibn ʿUmar. Al-Bukhārī dit : Usāma l''a suivi, de ʿUbayd Allāh. Muslim l''a rapporté du hadith de Shuʿayb ibn Isḥāq, de ʿUbayd Allāh, de Nāfiʿ.'
+      en: 'Malik said, from ''Abd Allah ibn Dinar, from Ibn ''Umar: the Messenger of Allah ﷺ said to his companions: "Do not enter upon these punished people unless you are weeping. And if you are not weeping, do not enter upon them, lest the like of what struck them should strike you." Al-Bukhari narrated it from the hadith of Malik and from the hadith of Sulayman ibn Bilal, both from ''Abd Allah ibn Dinar. Muslim narrated it by another path, from ''Abd Allah ibn Dinar, in similar terms.
+
+
+        Imam Ahmad said, with his chain, from Ibn ''Umar: the Messenger of Allah ﷺ halted with the people, in the year of Tabuk, at al-Hijr, by the houses of Thamud. The people drew water from the wells from which Thamud used to drink, kneaded dough and set up the pots with meat. The Messenger of Allah ﷺ gave them an order: they poured out the pots and fed the dough to the camels. Then he set out with them until he halted with them at the well from which the she-camel used to drink. He forbade them to enter upon the people who had been punished. [He said:] "I fear that the like of what struck them may strike you, so do not enter upon them." The chain of this hadith meets, by this path, the conditions of the two Sahihs, and they did not include it. Al-Bukhari and Muslim gave it only from the hadith of Anas ibn ''Iyad [the text adds "عن", read: أبي ضمرة] Abu Damra, from ''Ubayd Allah ibn ''Umar, from Nafi'', from Ibn ''Umar. Al-Bukhari said: Usama followed him in it, from ''Ubayd Allah. Muslim narrated it from the hadith of Shu''ayb ibn Ishaq, from ''Ubayd Allah, from Nafi''.'
+      id: 'Malik berkata dari ''Abdullah bin Dinar, dari Ibnu ''Umar: Rasulullah ﷺ berkata kepada para sahabatnya: "Janganlah kalian masuk ke tempat orang-orang yang diazab ini kecuali kalian dalam keadaan menangis. Dan jika kalian tidak menangis, janganlah masuk ke tempat mereka, agar tidak menimpa kalian seperti apa yang menimpa mereka." Al-Bukhari meriwayatkannya dari hadis Malik dan dari hadis Sulaiman bin Bilal, keduanya dari ''Abdullah bin Dinar. Muslim meriwayatkannya melalui jalur lain dari ''Abdullah bin Dinar dengan redaksi serupa.
+
+
+        Imam Ahmad berkata, dengan sanadnya, dari Ibnu ''Umar: Rasulullah ﷺ singgah bersama orang-orang pada tahun Tabuk di al-Hijr, di dekat rumah-rumah Tsamud. Orang-orang mengambil air dari sumur-sumur tempat Tsamud dahulu minum, lalu membuat adonan dan memasang periuk berisi daging. Rasulullah ﷺ memerintahkan mereka, lalu mereka menumpahkan isi periuk dan memberikan adonan kepada unta. Kemudian beliau berangkat bersama mereka hingga singgah di sumur tempat unta betina itu dahulu minum. Beliau melarang mereka masuk ke tempat kaum yang telah diazab. [Beliau berkata:] "Aku khawatir menimpa kalian seperti apa yang menimpa mereka, maka janganlah masuk ke tempat mereka." Sanad hadis ini, melalui jalur ini, memenuhi syarat kedua Shahih, dan mereka tidak mengeluarkannya. Al-Bukhari dan Muslim hanya mengeluarkannya dari hadis Anas bin ''Iyadh [teks menambahkan "عن", baca: أبي ضمرة] Abu Dhamrah, dari ''Ubaidillah bin ''Umar, dari Nafi'', dari Ibnu ''Umar. Al-Bukhari berkata: Usamah mengikutinya, dari ''Ubaidillah. Muslim meriwayatkannya dari hadis Syu''aib bin Ishaq, dari ''Ubaidillah, dari Nafi''.'
+  - kind: text
+    folded: false
+    page: 11
+    quran_refs: []
+    text_ar: 'وقال الامام احمد حدثنا عبد الرزاق حدثنا معمر عن عبد الله بن عثمان بن خثيم عن أبى الزبير عن جابر قال: لما مر النبي ﷺ بالحجر قال «لا تسألوا الآيات فقد سألها قوم صالح فكانت ترد من هذا الفج [حاشية: في التيمورية: ترد من هذا الوجه، وتصدر إلخ.] وتصدر من هذا الفج فعتوا عن أمر ربهم فعقروها [حاشية: الضمير راجع الى ناقة صالح وهي آيته.] وكانت تشرب ماءهم يوما ويشربون لبنها يوما فعقروها فاخذتهم صيحة أهمد الله من تحت أديم السماء منهم إلا رجلا واحدا كان في حرم الله» قيل من هو يا رسول الله؟ قال «هو أبو رغال فلما خرج من الحرم أصابه ما أصاب قومه» اسناده صحيح ولم يخرجوه.'
+    text:
+      fr: 'L''imam Aḥmad dit, avec sa chaîne, de Jābir : quand le Prophète ﷺ passa par al-Ḥijr, il dit : « Ne demandez pas les signes, car le peuple de Ṣāliḥ les a demandés. Elle venait à l''eau par ce col [note de l''édition : dans la Taymūriyya : elle venait de ce côté et repartait, etc.] et repartait par ce col. Ils se rebellèrent contre l''ordre de leur Seigneur et la tuèrent [note de l''édition : le pronom renvoie à la chamelle de Ṣāliḥ, qui est son signe]. Elle buvait leur eau un jour, et ils buvaient son lait un jour. Ils la tuèrent, et un cri les saisit, par lequel Allah éteignit tous ceux d''entre eux qui étaient sous la voûte du ciel, sauf un seul homme qui était dans le sanctuaire d''Allah. » On dit : « Qui est-ce, ô Messager d''Allah ? » Il dit : « C''est Abū Righāl. Quand il sortit du sanctuaire, l''atteignit ce qui avait atteint son peuple. » Sa chaîne est authentique, et ils ne l''ont pas donné.'
+      en: 'Imam Ahmad said, with his chain, from Jabir: when the Prophet ﷺ passed by al-Hijr, he said: "Do not ask for signs, for the people of Salih asked for them. She used to come to the water by this pass [note from the edition: in the Taymuriyya: she used to come from this side and leave, etc.] and leave by this pass. They rebelled against the command of their Lord and killed her [note from the edition: the pronoun refers to Salih''s she-camel, which was his sign]. She would drink their water one day, and they would drink her milk one day. They killed her, and a cry seized them by which Allah extinguished all of them who were beneath the expanse of the sky, except one man who was in the sanctuary of Allah." It was said: "Who is he, O Messenger of Allah?" He said: "He is Abu Righal. When he went out of the sanctuary, what had struck his people struck him." Its chain is authentic, and they did not include it.'
+      id: 'Imam Ahmad berkata, dengan sanadnya, dari Jabir: ketika Nabi ﷺ melewati al-Hijr, beliau berkata: "Janganlah kalian meminta tanda-tanda, sebab kaum Shalih telah memintanya. Ia datang ke air dari celah ini [catatan edisi: dalam Taimuriyyah: ia datang dari arah ini, dan kembali, dst.] dan kembali dari celah ini. Mereka mendurhakai perintah Tuhan mereka dan membunuhnya [catatan edisi: kata ganti itu kembali kepada unta Shalih, yaitu tandanya]. Ia meminum air mereka satu hari, dan mereka meminum susunya satu hari. Mereka membunuhnya, lalu satu teriakan menyambar mereka, yang dengannya Allah memadamkan semua orang dari mereka yang berada di bawah bentangan langit, kecuali seorang yang berada di tanah haram Allah." Dikatakan: "Siapakah dia, wahai Rasulullah?" Beliau berkata: "Dia Abu Righal. Ketika ia keluar dari tanah haram, menimpanya apa yang menimpa kaumnya." Sanadnya sahih, dan mereka tidak mengeluarkannya.'
+  quiz:
+  - block: 0
+    question:
+      ar: كيف يدخل على ديار ثمود؟
+      fr: Comment peut-on entrer dans les demeures de Thamūd ?
+      en: How may one enter the dwellings of Thamud?
+      id: Bagaimana seharusnya memasuki kediaman Tsamud?
+    options:
+      ar:
+      - باكين
+      - ضاحكين
+      - راكضين
+      - صائمين
+      fr:
+      - En pleurs
+      - En riant
+      - En courant
+      - En jeûnant
+      en:
+      - Weeping
+      - Laughing
+      - Running
+      - Fasting
+      id:
+      - Dengan menangis
+      - Dengan tertawa
+      - Dengan berlari
+      - Dengan berpuasa
+  - block: 0
+    question:
+      ar: ماذا أمر ﷺ أن يفعل بالعجين؟
+      fr: Que fallait-il faire de la pâte pétrie ?
+      en: What was to be done with the dough?
+      id: Apa yang harus dilakukan dengan adonan itu?
+    options:
+      ar:
+      - يعلف للإبل
+      - يخبز سريعا
+      - يباع
+      - يدفن مع الموتى
+      fr:
+      - La donner aux chameaux
+      - La cuire vite
+      - La vendre
+      - L'enterrer avec les morts
+      en:
+      - Feed it to the camels
+      - Bake it quickly
+      - Sell it
+      - Bury it with the dead
+      id:
+      - Diberikan kepada unta
+      - Segera dipanggang
+      - Dijual
+      - Dikubur bersama mayat
+  - block: 2
+    question:
+      ar: من الرجل الذي كان في حرم الله؟
+      fr: Qui était l'homme qui se trouvait dans le sanctuaire d'Allah ?
+      en: Who was the man who was in the sanctuary of Allah?
+      id: Siapa lelaki yang berada di tanah haram Allah?
+    options:
+      ar:
+      - أبو رغال
+      - أبو ذر
+      - زيد بن اللصيت
+      - أبو كبشة
+      fr:
+      - Abū Righāl
+      - Abū Dharr
+      - Zayd ibn al-Luṣayt
+      - Abū Kabsha
+      en:
+      - Abu Righal
+      - Abu Dharr
+      - Zayd ibn al-Lusayt
+      - Abu Kabsha
+      id:
+      - Abu Righal
+      - Abu Dzar
+      - Zaid bin al-Lushait
+      - Abu Kabsyah
+- id: tabuk.12
+  title:
+    ar: ريح الليل
+    fr: Le vent de la nuit
+    en: The wind in the night
+    id: Angin malam
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 11
+    quran_refs: []
+    text_ar: 'وقال الإمام احمد حدثنا يزيد بن هارون أخبرنا المسعودي عن إسماعيل بن واسط عن محمد بن أبى كبشة الأنماري عن أبيه قال: لما كان في غزوة تبوك تسارع الناس إلى أهل الحجر يدخلون عليهم، فبلغ ذلك رسول الله ﷺ فنودي في الناس الصلاة جامعة قال فأتيت رسول الله ﷺ وهو ممسك بعيره وهو يقول «ما تدخلون على قوم غضب الله عليهم» فناداه رجل نعجب منهم؟ قال «أفلا أنبئكم بأعجب من ذلك؟ رجل من أنفسكم ينبئكم بما كان قبلكم وما هو كائن بعدكم فاستقيموا وسددوا فان الله لا يعبأ بعذابكم شيئا، وسيأتي قوم لا يدفعون عن أنفسهم شيئا» اسناده حسن ولم يخرجوه'
+    text:
+      fr: 'L''imam Aḥmad dit, avec sa chaîne, de Muḥammad ibn Abī Kabsha al-Anmārī, de son père : lors de l''expédition de Tabūk, les gens se hâtèrent vers les gens d''al-Ḥijr pour entrer chez eux. Cela parvint au Messager d''Allah ﷺ, et l''on appela parmi les gens : « La prière, en assemblée ! » Il dit : je vins au Messager d''Allah ﷺ, qui retenait son chameau et disait : « Pourquoi entrez-vous chez des gens contre qui Allah s''est mis en colère ? » Un homme l''appela : « Nous nous étonnons d''eux. » Il dit : « Ne vous informerai-je pas de plus étonnant que cela ? Un homme d''entre vous vous informe de ce qui fut avant vous et de ce qui sera après vous. Soyez droits et visez juste, car Allah ne se soucie en rien de vous châtier ; et il viendra des gens qui ne repousseront rien d''eux-mêmes. » Sa chaîne est bonne, et ils ne l''ont pas donné.'
+      en: 'Imam Ahmad said, with his chain, from Muhammad ibn Abi Kabsha al-Anmari, from his father: on the expedition of Tabuk the people hurried to the people of al-Hijr, entering upon them. That reached the Messenger of Allah ﷺ, and it was called out among the people: "The prayer, in assembly!" He said: I came to the Messenger of Allah ﷺ, who was holding his camel and saying: "Why do you enter upon a people with whom Allah was angry?" A man called to him: "We wonder at them." He said: "Shall I not tell you of something more wondrous than that? A man from among yourselves tells you of what was before you and of what will be after you. So be upright and aim true, for Allah cares nothing about punishing you; and there will come a people who will ward off nothing from themselves." Its chain is good, and they did not include it.'
+      id: 'Imam Ahmad berkata, dengan sanadnya, dari Muhammad bin Abi Kabsyah al-Anmari, dari ayahnya: pada perang Tabuk orang-orang bergegas menuju penduduk al-Hijr, memasuki tempat mereka. Hal itu sampai kepada Rasulullah ﷺ, lalu diserukan di tengah orang-orang: "Shalat berjamaah!" Ia berkata: aku mendatangi Rasulullah ﷺ yang sedang memegang untanya dan berkata: "Mengapa kalian masuk ke tempat kaum yang dimurkai Allah?" Seorang lelaki berseru kepadanya: "Kami heran kepada mereka." Beliau berkata: "Tidakkah kukabarkan kepada kalian yang lebih mengherankan dari itu? Seorang dari kalangan kalian sendiri mengabarkan kepada kalian apa yang terjadi sebelum kalian dan apa yang akan terjadi sesudah kalian. Maka luruslah dan tepatlah, sebab Allah sama sekali tidak peduli untuk mengazab kalian; dan akan datang kaum yang tidak dapat menolak apa pun dari diri mereka." Sanadnya hasan, dan mereka tidak mengeluarkannya.'
+  - kind: text
+    folded: false
+    page: 11
+    quran_refs: []
+    text_ar: 'وقال يونس بن بكير عن ابن إسحاق حدثني عبد الله ابن أبى بكر بن حزم عن العباس بن سهل بن سعد الساعدي - أو عن العباس بن سعد الشك منى - أن رسول الله ﷺ حين مر بالحجر ونزلها استقى الناس من بئرها فلما راحوا منها قال رسول الله ﷺ للناس «لا تشربوا من مائها شيئا ولا تتوضئوا منه للصلاة، وما كان من عجين عجنتموه فاعلفوه الإبل ولا تأكلوا منه شيئا، ولا يخرجن أحد منكم الليلة إلا ومعه صاحب له» ففعل الناس ما أمرهم به رسول الله ﷺ إلا رجلين من بنى ساعدة، خرج أحدهما لحاجته، وخرج الآخر في طلب بعير له فاما الّذي ذهب لحاجته فإنه خنق على مذهبه، وأما الّذي ذهب في طلب بعيره فاحتملته الريح حتى ألقته بجبل طيِّئ، فأخبر رسول الله ﷺ بذلك فقال: «ألم أنهكم أن يخرج رجل إلا ومعه صاحب له» ثم دعا للذي أصيب على مذهبه فشفى، وأما الآخر فإنه وصل إلى رسول الله ﷺ من تبوك وفي رواية زياد عن ابن إسحاق أن طيِّئا أهدته إلى رسول الله ﷺ حين رجع إلى المدينة. قال ابن إسحاق: وقد حدثني عبد الله بن أبى بكر أن العباس بن سهل سمى له الرجلين لكنه استكتمه إياهما فلم يحدثني بهما.'
+    text:
+      fr: 'Yūnus ibn Bukayr dit, d''Ibn Isḥāq, avec sa chaîne, d''al-ʿAbbās ibn Sahl ibn Saʿd as-Sāʿidī, ou d''al-ʿAbbās ibn Saʿd (« le doute vient de moi ») : quand le Messager d''Allah ﷺ passa par al-Ḥijr et y fit halte, les gens puisèrent à son puits. Quand ils en repartirent, le Messager d''Allah ﷺ dit aux gens : « Ne buvez rien de son eau et n''en faites pas vos ablutions pour la prière. La pâte que vous avez pétrie, donnez-la à manger aux chameaux, et n''en mangez rien. Et que nul d''entre vous ne sorte cette nuit sans avoir avec lui un compagnon. » Les gens firent ce que le Messager d''Allah ﷺ leur avait ordonné, sauf deux hommes des Banū Sāʿida. L''un sortit pour son besoin, et l''autre sortit à la recherche d''un chameau à lui. Celui qui était allé pour son besoin fut étranglé là où il était allé. Celui qui était allé à la recherche de son chameau, le vent l''emporta et le jeta sur la montagne de Ṭayyiʾ. On en informa le Messager d''Allah ﷺ. Il dit : « Ne vous avais-je pas interdit qu''un homme sorte sans avoir avec lui un compagnon ? » Puis il invoqua pour celui qui avait été atteint là où il était allé, et il guérit. Quant à l''autre, il arriva au Messager d''Allah ﷺ depuis Tabūk ; et dans la version de Ziyād, d''Ibn Isḥāq, Ṭayyiʾ le remit au Messager d''Allah ﷺ quand il revint à Médine. Ibn Isḥāq dit : ʿAbd Allāh ibn Abī Bakr m''a rapporté qu''al-ʿAbbās ibn Sahl lui avait nommé les deux hommes, mais lui avait demandé de taire leurs noms ; il ne me les a donc pas dits.'
+      en: 'Yunus ibn Bukayr said, from Ibn Ishaq, with his chain, from al-''Abbas ibn Sahl ibn Sa''d as-Sa''idi, or from al-''Abbas ibn Sa''d ("the doubt is mine"): when the Messenger of Allah ﷺ passed by al-Hijr and halted there, the people drew water from its well. When they set out from it, the Messenger of Allah ﷺ said to the people: "Drink nothing of its water and do not make ablution from it for the prayer. Whatever dough you have kneaded, feed it to the camels, and eat nothing of it. And let none of you go out tonight unless he has a companion with him." The people did what the Messenger of Allah ﷺ had ordered them, except two men of the Banu Sa''ida. One of them went out to relieve himself, and the other went out in search of a camel of his. The one who had gone to relieve himself was choked where he had gone. As for the one who had gone in search of his camel, the wind carried him off and threw him onto the mountain of Tayyi''. The Messenger of Allah ﷺ was told of that. He said: "Did I not forbid you that a man should go out unless he had a companion with him?" Then he prayed for the one who had been struck where he had gone, and he was healed. As for the other, he reached the Messenger of Allah ﷺ from Tabuk; and in the version of Ziyad, from Ibn Ishaq, Tayyi'' delivered him to the Messenger of Allah ﷺ when he returned to Medina. Ibn Ishaq said: ''Abd Allah ibn Abi Bakr told me that al-''Abbas ibn Sahl had named the two men to him, but had asked him to keep them secret; so he did not tell me of them.'
+      id: 'Yunus bin Bukair berkata dari Ibnu Ishaq, dengan sanadnya, dari al-''Abbas bin Sahl bin Sa''d as-Sa''idi, atau dari al-''Abbas bin Sa''d ("keraguan dariku"): ketika Rasulullah ﷺ melewati al-Hijr dan singgah di sana, orang-orang mengambil air dari sumurnya. Ketika mereka berangkat darinya, Rasulullah ﷺ berkata kepada orang-orang: "Janganlah kalian minum sedikit pun dari airnya dan jangan berwudhu darinya untuk shalat. Adonan yang telah kalian buat, berikanlah kepada unta dan jangan kalian makan sedikit pun darinya. Dan jangan seorang pun dari kalian keluar malam ini kecuali bersama seorang kawan." Orang-orang melakukan apa yang diperintahkan Rasulullah ﷺ, kecuali dua lelaki dari Bani Sa''idah. Salah satunya keluar untuk hajatnya, dan yang lain keluar mencari untanya. Yang pergi untuk hajatnya tercekik di tempat ia pergi. Adapun yang pergi mencari untanya, angin membawanya hingga melemparkannya ke gunung Thayyi''. Hal itu dikabarkan kepada Rasulullah ﷺ. Beliau berkata: "Bukankah telah kularang kalian, jangan seorang pun keluar kecuali bersama kawannya?" Kemudian beliau mendoakan orang yang tertimpa di tempat ia pergi, lalu ia sembuh. Adapun yang lain, ia sampai kepada Rasulullah ﷺ dari Tabuk; dan dalam riwayat Ziyad dari Ibnu Ishaq, Thayyi'' menyerahkannya kepada Rasulullah ﷺ ketika beliau kembali ke Madinah. Ibnu Ishaq berkata: ''Abdullah bin Abi Bakar menceritakan kepadaku bahwa al-''Abbas bin Sahl menyebutkan nama kedua lelaki itu kepadanya, tetapi memintanya merahasiakannya; maka ia tidak menceritakan keduanya kepadaku.'
+  quiz:
+  - block: 0
+    question:
+      ar: ما الأعجب من أهل الحجر؟
+      fr: Qu'y a-t-il de plus étonnant que les gens d'al-Ḥijr ?
+      en: What is more wondrous than the people of al-Hijr?
+      id: Apa yang lebih mengherankan daripada penduduk al-Hijr?
+    options:
+      ar:
+      - رجل منهم ينبئهم بما كان وما يكون
+      - بئر لا ينضب
+      - جبل يتحرك
+      - ناقة تتكلم
+      fr:
+      - Un homme d'entre eux qui les informe du passé et du futur
+      - Un puits intarissable
+      - Une montagne qui bouge
+      - Une chamelle qui parle
+      en:
+      - A man from among them telling them of past and future
+      - A well that never dries
+      - A mountain that moves
+      - A she-camel that speaks
+      id:
+      - Seorang dari mereka yang mengabarkan masa lalu dan yang akan datang
+      - Sumur yang tak pernah kering
+      - Gunung yang bergerak
+      - Unta yang berbicara
+  - block: 1
+    question:
+      ar: بم أمر ﷺ من يخرج تلك الليلة؟
+      fr: Qu'ordonna-t-il ﷺ à qui sortirait cette nuit-là ?
+      en: What did he ﷺ order whoever went out that night?
+      id: Apa yang beliau ﷺ perintahkan bagi yang keluar malam itu?
+    options:
+      ar:
+      - أن يكون معه صاحب
+      - أن يحمل سراجا
+      - أن يصوم
+      - أن يكبر بصوت عال
+      fr:
+      - D'avoir un compagnon avec lui
+      - De porter une lampe
+      - De jeûner
+      - De crier le takbīr
+      en:
+      - To have a companion with him
+      - To carry a lamp
+      - To fast
+      - To call the takbir aloud
+      id:
+      - Agar bersama seorang kawan
+      - Agar membawa lampu
+      - Agar berpuasa
+      - Agar bertakbir keras
+  - block: 1
+    question:
+      ar: أين ألقت الريح أحد الرجلين؟
+      fr: Où le vent jeta-t-il l'un des deux hommes ?
+      en: Where did the wind throw one of the two men?
+      id: Ke mana angin melemparkan salah satu lelaki itu?
+    options:
+      ar:
+      - بجبل طيئ
+      - بأحد
+      - في البحر
+      - ببئر ثمود
+      fr:
+      - Sur la montagne de Ṭayyiʾ
+      - À Uḥud
+      - Dans la mer
+      - Au puits de Thamūd
+      en:
+      - Onto the mountain of Tayyi'
+      - At Uhud
+      - Into the sea
+      - At the well of Thamud
+      id:
+      - Ke gunung Thayyi'
+      - Ke Uhud
+      - Ke laut
+      - Ke sumur Tsamud
+- id: tabuk.13
+  title:
+    ar: عين تبوك
+    fr: Le verger de Wādī al-Qurā et la source de Tabūk
+    en: The garden of Wadi al-Qura and the spring of Tabuk
+    id: Kebun Wadi al-Qura dan mata air Tabuk
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 11
+    quran_refs: []
+    text_ar: 'وقد قال الامام احمد حدثنا عفان حدثنا وهيب بن خالد ثنا عمرو ابن يحيى عن العباس بن سهل بن سعد الساعدي عن أبى حميد الساعدي قال خرجنا مع رسول الله ﷺ عام تبوك حتى جئنا وادي القرى، فإذا امرأة في حديقة لها فقال رسول الله ﷺ لأصحابه: «أخرصوا» فخرص القوم وخرص رسول الله ﷺ عشرة أوسق، وقال رسول الله ﷺ للمرأة «احصى ما يخرج منها حتى أرجع إليك إن شاء الله» قال فخرج حتى قدم تبوك، فقال رسول الله ﷺ «إنها ستهب عليكم الليلة ريح شديدة فلا يقومن فيها رجل، فمن كان له بعير فليوثق عقاله» قال أبو حميد: فعقلناها فلما كان من الليل هبت علينا ريح شديدة فقام فيها رجل فألقته في جبل طيِّئ، ثم جاء رسول الله ملك أيلة فاهدى لرسول الله بغلة بيضاء، وكساه رسول الله بردا وكتب له يجيرهم [حاشية: في الأصول الثلاثة: يخبرهم، والتصحيح عن ابن هشام.] ثم أقبل وأقبلنا معه حتى جئنا وادي القرى قال للمرأة «كم جاءت حديقتك؟» قالت عشرة أوسق خرص رسول الله، فقال رسول الله «إني متعجل فمن أحب منكم أن يتعجل فليفعل» قال فخرج رسول الله وخرجنا معه حتى إذا أوفى على المدينة قال: «هذه طابه». فلما رأى أحدا قال «هذا أحد [حاشية: في التيمورية: هذا جبل.] يحبنا وتحبه، ألا أخبركم بخير دور الأنصار؟» قلنا بلى يا رسول الله قال «خير دور الأنصار بنو النجار، ثم دار بنى عبد الأشهل، ثم دار بنى ساعدة، ثم في كل دور الأنصار خير». وأخرجه البخاري ومسلم من غير وجه عن عمرو بن يحيى به نحوه.'
+    text:
+      fr: 'L''imam Aḥmad dit, avec sa chaîne, d''Abū Ḥumayd as-Sāʿidī : nous partîmes avec le Messager d''Allah ﷺ, l''année de Tabūk, jusqu''à Wādī al-Qurā. Il y avait là une femme dans un verger à elle. Le Messager d''Allah ﷺ dit à ses compagnons : « Estimez la récolte. » Les gens estimèrent, et le Messager d''Allah ﷺ estima dix charges (wasq). Le Messager d''Allah ﷺ dit à la femme : « Compte ce qui en sortira, jusqu''à ce que je revienne à toi, si Allah le veut. » Il dit : il partit et arriva à Tabūk. Le Messager d''Allah ﷺ dit : « Un vent violent va souffler sur vous cette nuit. Que personne ne s''y lève ; et que celui qui a un chameau en attache l''entrave. » Abū Ḥumayd dit : nous les entravâmes. Dans la nuit, un vent violent souffla sur nous ; un homme s''y leva, et il le jeta sur la montagne de Ṭayyiʾ.
+
+
+        Puis le roi d''Ayla vint au Messager d''Allah et offrit au Messager d''Allah une mule blanche. Le Messager d''Allah le revêtit d''un manteau et lui écrivit un écrit les protégeant [note de l''édition : dans les trois originaux : les informant ; la correction est d''après Ibn Hishām]. Puis il s''en revint, et nous nous en revînmes avec lui, jusqu''à Wādī al-Qurā. Il dit à la femme : « Combien ton verger a-t-il donné ? » Elle dit : « Dix charges, l''estimation du Messager d''Allah. » Le Messager d''Allah dit : « Je suis pressé. Que ceux d''entre vous qui veulent se presser le fassent. » Il dit : le Messager d''Allah partit, et nous partîmes avec lui. Quand il fut en vue de Médine, il dit : « Voici Ṭāba. » Et quand il vit Uḥud, il dit : « Voici Uḥud [note de l''édition : dans la Taymūriyya : voici une montagne], qui nous aime et que nous aimons. Ne vous informerai-je pas des meilleures demeures des Anṣār ? » Nous dîmes : « Si, ô Messager d''Allah. » Il dit : « Les meilleures demeures des Anṣār sont les Banū an-Najjār, puis la demeure des Banū ʿAbd al-Ashhal, puis la demeure des Banū Sāʿida ; et dans toutes les demeures des Anṣār, il y a du bien. » Al-Bukhārī et Muslim l''ont donné par plus d''une voie, de ʿAmr ibn Yaḥyā, de façon semblable.'
+      en: 'Imam Ahmad said, with his chain, from Abu Humayd as-Sa''idi: we went out with the Messenger of Allah ﷺ, in the year of Tabuk, until we came to Wadi al-Qura. There was a woman in a garden of hers. The Messenger of Allah ﷺ said to his companions: "Estimate the crop." The people estimated, and the Messenger of Allah ﷺ estimated ten loads (wasq). The Messenger of Allah ﷺ said to the woman: "Count what comes out of it until I return to you, if Allah wills." He said: he went on until he came to Tabuk. The Messenger of Allah ﷺ said: "A violent wind will blow upon you tonight. Let no man stand up in it; and whoever has a camel, let him make fast its tether." Abu Humayd said: we tethered them. In the night a violent wind blew upon us; a man stood up in it, and it threw him onto the mountain of Tayyi''.
+
+
+        Then the king of Ayla came to the Messenger of Allah and gave the Messenger of Allah a white mule. The Messenger of Allah clothed him in a cloak and wrote for him a document protecting them [note from the edition: in the three originals: informing them; the correction is from Ibn Hisham]. Then he came back, and we came back with him, until we came to Wadi al-Qura. He said to the woman: "How much did your garden yield?" She said: "Ten loads, the estimate of the Messenger of Allah." The Messenger of Allah said: "I am in haste. Whoever of you would like to hasten, let him do so." He said: the Messenger of Allah set out, and we set out with him. When he came in sight of Medina, he said: "This is Taba." And when he saw Uhud, he said: "This is Uhud [note from the edition: in the Taymuriyya: this is a mountain], which loves us and which we love. Shall I not tell you of the best of the houses of the Ansar?" We said: "Yes, O Messenger of Allah." He said: "The best of the houses of the Ansar are the Banu an-Najjar, then the house of the Banu ''Abd al-Ashhal, then the house of the Banu Sa''ida; and in all the houses of the Ansar there is good." Al-Bukhari and Muslim gave it by more than one path, from ''Amr ibn Yahya, in similar terms.'
+      id: 'Imam Ahmad berkata, dengan sanadnya, dari Abu Humaid as-Sa''idi: kami keluar bersama Rasulullah ﷺ pada tahun Tabuk hingga tiba di Wadi al-Qura. Di sana ada seorang perempuan di kebunnya. Rasulullah ﷺ berkata kepada para sahabatnya: "Taksirlah hasilnya." Orang-orang menaksir, dan Rasulullah ﷺ menaksir sepuluh wasaq. Rasulullah ﷺ berkata kepada perempuan itu: "Hitunglah hasil yang keluar darinya hingga aku kembali kepadamu, insya Allah." Ia berkata: beliau berangkat hingga tiba di Tabuk. Rasulullah ﷺ berkata: "Malam ini akan bertiup atas kalian angin yang kencang. Jangan seorang pun berdiri di dalamnya; dan siapa yang mempunyai unta, hendaklah mengencangkan ikatannya." Abu Humaid berkata: kami mengikatnya. Pada malam hari bertiuplah atas kami angin yang kencang; seorang lelaki berdiri di dalamnya, lalu angin itu melemparkannya ke gunung Thayyi''.
+
+
+        Kemudian raja Ailah datang kepada Rasulullah dan menghadiahkan kepada Rasulullah seekor bagal putih. Rasulullah memakaikan kepadanya sehelai selimut dan menulis untuknya surat yang melindungi mereka [catatan edisi: dalam ketiga naskah asli: mengabarkan mereka; pembetulan dari Ibnu Hisyam]. Kemudian beliau pulang dan kami pulang bersamanya hingga tiba di Wadi al-Qura. Beliau berkata kepada perempuan itu: "Berapa hasil kebunmu?" Ia berkata: "Sepuluh wasaq, taksiran Rasulullah." Rasulullah berkata: "Aku bergegas. Siapa di antara kalian yang ingin bergegas, lakukanlah." Ia berkata: Rasulullah berangkat dan kami berangkat bersamanya. Ketika Madinah tampak, beliau berkata: "Ini Thabah." Dan ketika melihat Uhud, beliau berkata: "Ini Uhud [catatan edisi: dalam Taimuriyyah: ini gunung], ia mencintai kita dan kita mencintainya. Tidakkah kukabarkan kepada kalian sebaik-baik kediaman kaum Anshar?" Kami berkata: "Ya, wahai Rasulullah." Beliau berkata: "Sebaik-baik kediaman kaum Anshar ialah Bani an-Najjar, kemudian kediaman Bani ''Abdil Asyhal, kemudian kediaman Bani Sa''idah; dan pada semua kediaman kaum Anshar ada kebaikan." Al-Bukhari dan Muslim mengeluarkannya melalui lebih dari satu jalur dari ''Amr bin Yahya dengan redaksi serupa.'
+  - kind: text
+    folded: false
+    page: 12
+    quran_refs: []
+    text_ar: وقال الامام مالك رحمه الله عن أبى الزبير عن أبى الطفيل عامر بن واثلة أن معاذ بن جبل أخبره أنهم خرجوا مع رسول الله ﷺ عام تبوك، فكان يجمع بين الظهر والعصر، وبين المغرب والعشاء، قال فأخر الصلاة يوما ثم خرج فصلى الظهر والعصر جميعا، ثم دخل ثم خرج فصلى المغرب والعشاء جميعا، ثم قال «إنكم ستأتون غدا إن شاء الله عين تبوك وإنكم لن تأتونها حتى يضحى ضحى النهار فمن جاءها فلا يمس من مائها شيئا حتى آتى» قال فجئناها وقد سبق اليها رجلان والعين مثل الشراك تبض بشيء من ماء، فسألهما رسول الله ﷺ «هل مسستما من مائها شيئا»، قالا نعم فسبهما وقال لهما ما شاء الله أن يقول ثم غرفوا من العين قليلا قليلا حتى اجتمع في شيء، ثم غسل رسول الله فيه وجهه ويديه، ثم أعاده فيها فجرت العين بماء كثير فاستقى الناس ثم قال رسول الله ﷺ «يا معاذ يوشك إن طالت بك حياة أن ترى ما ها هنا قد مليء جنانا» أخرجه مسلم من حديث مالك به.
+    text:
+      fr: 'L''imam Mālik, qu''Allah lui fasse miséricorde, dit, d''Abū az-Zubayr, d''Abū aṭ-Ṭufayl ʿĀmir ibn Wāthila, que Muʿādh ibn Jabal l''informa qu''ils partirent avec le Messager d''Allah ﷺ l''année de Tabūk. Il réunissait le ẓuhr et le ʿaṣr, et le maghrib et le ʿishāʾ. Il dit : il retarda un jour la prière, puis sortit et pria le ẓuhr et le ʿaṣr ensemble ; puis il rentra, puis sortit et pria le maghrib et le ʿishāʾ ensemble. Puis il dit : « Vous arriverez demain, si Allah le veut, à la source de Tabūk, et vous n''y arriverez pas avant que le jour ne soit bien levé. Que celui qui y arrivera ne touche rien de son eau avant que je ne vienne. »
+
+
+        Il dit : nous y arrivâmes, et deux hommes nous y avaient précédés. La source était comme un lacet de sandale, suintant un peu d''eau. Le Messager d''Allah ﷺ leur demanda : « Avez-vous touché de son eau ? » Ils dirent : « Oui. » Il les réprimanda et leur dit ce qu''Allah voulut qu''il dît. Puis ils puisèrent à la source, peu à peu, jusqu''à ce que l''eau s''amassât dans quelque chose. Puis le Messager d''Allah s''y lava le visage et les mains, puis il la remit dans la source, qui coula d''une eau abondante. Les gens puisèrent. Puis le Messager d''Allah ﷺ dit : « Ô Muʿādh, si ta vie est longue, tu verras peut-être bientôt ce qui est ici rempli de jardins. » Muslim l''a donné, du hadith de Mālik.'
+      en: 'Imam Malik, may Allah have mercy on him, said, from Abu az-Zubayr, from Abu at-Tufayl ''Amir ibn Wathila, that Mu''adh ibn Jabal told him that they went out with the Messenger of Allah ﷺ in the year of Tabuk. He would join the zuhr and the ''asr, and the maghrib and the ''isha''. He said: he delayed the prayer one day, then came out and prayed the zuhr and the ''asr together; then he went in, then came out and prayed the maghrib and the ''isha'' together. Then he said: "Tomorrow, if Allah wills, you will come to the spring of Tabuk, and you will not come to it until the day is well advanced. Whoever comes to it, let him not touch any of its water until I come."
+
+
+        He said: we came to it, and two men had got there before us. The spring was like a sandal strap, oozing a little water. The Messenger of Allah ﷺ asked them: "Have you touched any of its water?" They said: "Yes." He rebuked them and said to them what Allah willed that he should say. Then they scooped from the spring, little by little, until it had gathered in something. Then the Messenger of Allah washed his face and his hands in it, then put it back into the spring, and the spring flowed with abundant water. The people drew from it. Then the Messenger of Allah ﷺ said: "O Mu''adh, if your life is long, you may soon see what is here filled with gardens." Muslim gave it from the hadith of Malik.'
+      id: 'Imam Malik, semoga Allah merahmatinya, berkata dari Abu az-Zubair, dari Abu ath-Thufail ''Amir bin Watsilah, bahwa Mu''adz bin Jabal mengabarkan kepadanya bahwa mereka keluar bersama Rasulullah ﷺ pada tahun Tabuk. Beliau menjamak zuhur dan asar, serta magrib dan isya. Ia berkata: suatu hari beliau mengakhirkan shalat, kemudian keluar dan shalat zuhur dan asar bersama-sama; kemudian masuk, kemudian keluar dan shalat magrib dan isya bersama-sama. Kemudian beliau berkata: "Besok, insya Allah, kalian akan mendatangi mata air Tabuk, dan kalian tidak akan mendatanginya hingga hari telah siang. Siapa yang mendatanginya, janganlah menyentuh airnya sedikit pun hingga aku datang."
+
+
+        Ia berkata: kami mendatanginya, dan dua orang telah mendahului kami ke sana. Mata air itu seperti tali sandal, merembeskan sedikit air. Rasulullah ﷺ bertanya kepada keduanya: "Apakah kalian menyentuh airnya?" Keduanya berkata: "Ya." Beliau menegur keras keduanya dan mengatakan kepada mereka apa yang Allah kehendaki beliau katakan. Kemudian mereka menciduk dari mata air itu sedikit demi sedikit hingga terkumpul dalam sesuatu. Kemudian Rasulullah membasuh wajah dan kedua tangannya di dalamnya, lalu mengembalikannya ke mata air, maka mata air itu mengalirkan air yang banyak. Orang-orang pun mengambil air. Kemudian Rasulullah ﷺ berkata: "Wahai Mu''adz, jika umurmu panjang, engkau akan segera melihat tempat ini penuh dengan kebun." Muslim mengeluarkannya dari hadis Malik.'
+  quiz:
+  - block: 0
+    question:
+      ar: بكم خرص ﷺ حديقة المرأة؟
+      fr: À combien estima-t-il ﷺ la récolte de la femme ?
+      en: How much did he ﷺ estimate the woman's crop to be?
+      id: Berapa taksiran beliau ﷺ atas hasil kebun perempuan itu?
+    options:
+      ar:
+      - عشرة أوسق
+      - وسقين
+      - مائة وسق
+      - خمسين وسقا
+      fr:
+      - Dix charges
+      - Deux charges
+      - Cent charges
+      - Cinquante charges
+      en:
+      - Ten loads
+      - Two loads
+      - A hundred loads
+      - Fifty loads
+      id:
+      - Sepuluh wasaq
+      - Dua wasaq
+      - Seratus wasaq
+      - Lima puluh wasaq
+  - block: 0
+    question:
+      ar: ماذا قال ﷺ حين رأى أحدا؟
+      fr: Que dit-il ﷺ en voyant Uḥud ?
+      en: What did he ﷺ say on seeing Uhud?
+      id: Apa kata beliau ﷺ ketika melihat Uhud?
+    options:
+      ar:
+      - يحبنا ونحبه
+      - لا تقربوه
+      - هنا نبني مسجدا
+      - هنا ننزل
+      fr:
+      - Il nous aime et nous l'aimons
+      - N'en approchez pas
+      - Ici nous bâtirons une mosquée
+      - Ici nous faisons halte
+      en:
+      - It loves us and we love it
+      - Do not go near it
+      - Here we will build a mosque
+      - Here we will halt
+      id:
+      - Ia mencintai kita dan kita mencintainya
+      - Jangan mendekatinya
+      - Di sini kita bangun masjid
+      - Di sini kita singgah
+  - block: 1
+    question:
+      ar: كيف جرت عين تبوك بماء كثير؟
+      fr: Comment la source de Tabūk se mit-elle à couler ?
+      en: How did the spring of Tabuk come to flow?
+      id: Bagaimana mata air Tabuk mengalir deras?
+    options:
+      ar:
+      - غسل ﷺ وجهه ويديه بمائها ثم أعاده فيها
+      - حفرها الناس ليلا
+      - نزل مطر غزير
+      - ضربها معاذ بعصاه
+      fr:
+      - Il ﷺ se lava avec son eau, puis l'y remit
+      - On la creusa de nuit
+      - Une forte pluie tomba
+      - Muʿādh la frappa de son bâton
+      en:
+      - He ﷺ washed with its water, then put it back
+      - The people dug it by night
+      - Heavy rain fell
+      - Mu'adh struck it with his staff
+      id:
+      - Beliau ﷺ membasuh diri dengan airnya lalu mengembalikannya
+      - Orang menggalinya malam hari
+      - Hujan deras turun
+      - Mu'adz memukulnya dengan tongkat
