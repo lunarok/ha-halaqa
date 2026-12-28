@@ -1090,6 +1090,7 @@ available:
 119. **The last moments and the death of the Prophet ﷺ** (8 episodes): the fever, the prayer enjoined, the siwak, "the highest company", 'Umar cannot believe it, Abu Bakr at his bedside, "Allah is living and does not die".
 120. **The pledge to Abu Bakr and the day of the Saqifa** (9 episodes): between the death and the burial, 'Umar tells the story, "a commander from us", "I am not the best of you", 'Ali and az-Zubayr, the question of the testament.
 121. **The time of his death, his age, his washing and his shroud** (5 episodes): a Monday in Rabi' al-Awwal, sixty-three years, washed in his shirt, the water of the well of Ghars, three white cloths.
+122. **The prayer over him, his burial and the grief** (9 episodes): group after group, without an imam, buried where he was taken, the dream of 'A'isha, the ring of al-Mughira, his grave, the tears of Umm Ayman.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
