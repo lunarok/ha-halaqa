@@ -35,7 +35,7 @@ CHAPTERS = {
     "ulfa": 8, "annee2": 9, "qibla": 8,
     "badr1": 13, "badr2": 10, "badr3": 9, "badr4": 10,
     "qalib": 9, "ghanima": 11, "fida": 8, "ahlbadr": 8,
-    "zaynab": 6, "sawiq": 5}
+    "zaynab": 6, "sawiq": 5, "an3": 9}
 
 
 @pytest.fixture(scope="module")

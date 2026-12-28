@@ -1032,6 +1032,7 @@ vous avez lu. Chapitres disponibles :
 40. **L'émigration de Zaynab et les poèmes de Badr** (6 épisodes) : la sortie de La Mecque, la bague confiée au berger,
     l'islam d'Abū al-ʿĀṣ.
 41. **La fin de l'an 2** (5 épisodes) : l'expédition du sawīq, les deux chamelles de ʿAlī, le mariage de ʿAlī et Fāṭima.
+42. **Le début de l'an 3** (9 épisodes) : Dhū Amarr, les Banū Qaynuqāʿ, le détachement de Zayd, Kaʿb ibn al-Ashraf.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
