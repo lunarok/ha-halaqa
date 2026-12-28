@@ -1099,6 +1099,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 118. **Abu Bakar mengimami salat** (6 episode): "Di mana Abu Bakar?", perempuan-perempuan Yusuf, "Apakah orang-orang sudah salat?", siapa salat di belakang siapa, tirai yang tersingkap, pandangan terakhir.
 119. **Saat-saat terakhir dan wafatnya Nabi ﷺ** (8 episode): demam, wasiat salat, siwak, "ar-Rafiq al-A'la", 'Umar tidak dapat memercayainya, Abu Bakar di sisinya, "Allah hidup dan tidak mati".
 120. **Baiat kepada Abu Bakar dan hari Saqifah** (9 episode): antara wafat dan pemakaman, 'Umar bercerita, "seorang amir dari kami", "Aku bukan yang terbaik di antara kalian", 'Ali dan az-Zubair, persoalan wasiat.
+121. **Waktu wafatnya, usianya, pemandiannya dan kafannya** (5 episode): hari Senin di bulan Rabiul Awal, enam puluh tiga tahun, dimandikan dengan gamisnya, air sumur Ghars, tiga kain putih.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

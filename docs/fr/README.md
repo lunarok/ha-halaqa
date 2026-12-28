@@ -1111,6 +1111,7 @@ vous avez lu. Chapitres disponibles :
 118. **Abū Bakr dirige la prière** (6 épisodes) : « Où est Abū Bakr ? », les compagnes de Yūsuf, « Les gens ont-ils prié ? », qui priait derrière qui, le rideau levé, le dernier regard.
 119. **Les derniers instants et la mort du Prophète ﷺ** (8 épisodes) : la fièvre, la prière recommandée, le siwāk, « la plus haute compagnie », ʿUmar ne peut y croire, Abū Bakr à son chevet, « Allah est vivant et ne meurt pas ».
 120. **L'allégeance à Abū Bakr et le jour de la Saqīfa** (9 épisodes) : entre la mort et l'enterrement, ʿUmar raconte, « un chef de chez nous », « Je ne suis pas le meilleur d'entre vous », ʿAlī et az-Zubayr, la question du testament.
+121. **L'heure de sa mort, son âge, son lavage et son linceul** (5 épisodes) : un lundi de Rabīʿ al-awwal, soixante-trois ans, lavé dans sa tunique, l'eau du puits de Ghars, trois étoffes blanches.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
