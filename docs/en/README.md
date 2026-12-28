@@ -1017,6 +1017,7 @@ available:
 46. **The trials of Uhud** (8 episodes): Abu 'Ubayda, Anas ibn an-Nadr, the end of Ubayy ibn Khalaf, Umm 'Umara.
 47. **The end of the day of Uhud** (9 episodes): Quzman, al-Usayrim, 'Amr ibn al-Jamuh, the supplication, Sa'd ibn ar-Rabi'.
 48. **The martyrs of Uhud** (8 episodes): the prayer, Safiyya, the burial, Jabir's father, the green birds.
+49. **The return to Medina and Hamra' al-Asad** (7 episodes): Hamna, the weeping for Hamza, the wounded setting out again, Ma'bad.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

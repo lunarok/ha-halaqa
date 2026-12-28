@@ -1,0 +1,1043 @@
+format: halaqa-sira/1
+chapter:
+  id: hamra
+  order: 49
+  title:
+    ar: الرجوع إلى المدينة وحمراء الأسد
+    fr: Le retour à Médine et Ḥamrāʾ al-Asad
+    en: The return to Medina and Hamra' al-Asad
+    id: Kembali ke Madinah dan Hamra' al-Asad
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 4, p. 46-52, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: hamra.01
+  title:
+    ar: حمنة والمرأة من بني دينار
+    fr: Ḥamna et la femme des Banū Dīnār
+    en: Hamna and the woman of the Banu Dinar
+    id: Hamnah dan perempuan Bani Dinar
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 46
+    quran_refs: []
+    text_ar: §فصل§ قال ابن إسحاق ثم انصرف رسول الله ﷺ الى المدينة فلقيته حمنة بنت جحش كما ذكر لي فلما لقيت الناس نعى اليها أخوها عبد الله بن جحش فاسترجعت واستغفرت له ثم نعى لها خالها حمزة بن عبد المطلب فاسترجعت واستغفرت له ثم نعى لها زوجها مصعب بن عمير فصاحت وولولت فقال رسول الله ﷺ «ان زوج المرأة منها لبمكان» لما رأى من تثبتها عند أخيها وخالها وصياحها على زوجها.
+    text:
+      fr: '§Section§
+
+
+        Ibn Isḥāq dit : puis le Messager d''Allah ﷺ s''en alla vers Médine. Ḥamna bint Jaḥsh le rencontra, comme on me l''a mentionné. Quand elle rencontra les gens, on lui annonça la mort de son frère, ʿAbd Allāh ibn Jaḥsh. Elle dit : « À Allah nous appartenons et à Lui nous retournons », et demanda pardon pour lui. Puis on lui annonça la mort de son oncle maternel, Ḥamza ibn ʿAbd al-Muṭṭalib. Elle dit de même et demanda pardon pour lui. Puis on lui annonça la mort de son mari, Muṣʿab ibn ʿUmayr. Elle cria et se lamenta. Le Messager d''Allah ﷺ dit : « Le mari d''une femme a certes auprès d''elle une place », ayant vu sa fermeté pour son frère et son oncle, et son cri pour son mari.'
+      en: '§Section§
+
+
+        Ibn Ishaq said: then the Messenger of Allah ﷺ left for Medina. Hamna bint Jahsh met him, as it was mentioned to me. When she met the people, the death of her brother, ''Abd Allah ibn Jahsh, was announced to her. She said: "To Allah we belong and to Him we return", and asked forgiveness for him. Then the death of her maternal uncle, Hamza ibn ''Abd al-Muttalib, was announced to her. She said the same and asked forgiveness for him. Then the death of her husband, Mus''ab ibn ''Umayr, was announced to her. She cried out and wailed. The Messenger of Allah ﷺ said: "A woman''s husband surely has a place with her", when he saw her steadiness for her brother and her uncle, and her crying out for her husband.'
+      id: '§Pasal§
+
+
+        Ibnu Ishaq berkata: kemudian Rasulullah ﷺ pergi ke Madinah. Hamnah binti Jahsy menjumpainya, sebagaimana disebutkan kepadaku. Ketika ia bertemu orang-orang, diberitakan kepadanya kematian saudaranya, ''Abdullah bin Jahsy. Ia mengucapkan: "Sungguh kami milik Allah dan kepada-Nya kami kembali", dan memohonkan ampun baginya. Kemudian diberitakan kepadanya kematian pamannya dari pihak ibu, Hamzah bin ''Abd al-Muththalib. Ia mengucapkan yang sama dan memohonkan ampun baginya. Kemudian diberitakan kepadanya kematian suaminya, Mush''ab bin ''Umair. Ia berteriak dan meratap. Rasulullah ﷺ berkata: "Sungguh suami seorang perempuan memiliki kedudukan di sisinya", ketika beliau melihat keteguhannya atas saudara dan pamannya, dan teriakannya atas suaminya.'
+  - kind: chain
+    folded: true
+    page: 46
+    quran_refs: []
+    text_ar: 'وقد قال ابن ماجة: حدثنا محمد بن يحيى حدثنا إسحاق بن محمد الفروى حدثنا عبد الله بن عمر عن إبراهيم بن محمد بن عبد الله بن جحش عن أبيه عن حمنة بنت جحش انه قيل لها: قتل أخوك. فقالت: رحمه الله وانا لله وانا اليه راجعون. فقالوا: قتل زوجك قالت: وا حزناه. فقال رسول الله ﷺ: «ان للزوج من المرأة لشعبة ما هي لشيء»'
+    text:
+      fr: 'Ibn Māja rapporte, avec sa chaîne, de Ḥamna bint Jaḥsh, qu''on lui dit : « Ton frère a été tué. » Elle dit : « Qu''Allah lui fasse miséricorde ! À Allah nous appartenons et à Lui nous retournons. » Ils dirent : « Ton mari a été tué. » Elle dit : « Quelle tristesse ! » Le Messager d''Allah ﷺ dit : « Le mari a dans la femme une part qui n''est à rien d''autre. »'
+      en: 'Ibn Maja reported, with his chain, from Hamna bint Jahsh, that it was said to her: "Your brother has been killed." She said: "May Allah have mercy on him! To Allah we belong and to Him we return." They said: "Your husband has been killed." She said: "What grief!" The Messenger of Allah ﷺ said: "The husband has a share in the woman that belongs to nothing else."'
+      id: 'Ibnu Majah meriwayatkan, dengan sanadnya, dari Hamnah binti Jahsy, bahwa dikatakan kepadanya: "Saudaramu telah terbunuh." Ia berkata: "Semoga Allah merahmatinya! Sungguh kami milik Allah dan kepada-Nya kami kembali." Mereka berkata: "Suamimu telah terbunuh." Ia berkata: "Alangkah sedihnya!" Rasulullah ﷺ berkata: "Sungguh suami mempunyai bagian pada diri istri yang tidak dimiliki sesuatu yang lain."'
+  - kind: text
+    folded: false
+    page: 47
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: وحدثني عبد الواحد بن أبى عون عن إسماعيل عن محمد عن سعد بن أبى وقاص قال: مرّ رسول الله ﷺ بامرأة من بنى دينار وقد أصيب زوجها وأخوها وأبوها مع رسول الله ﷺ بأحد فلما نعوا لها قالت: ما فعل رسول الله ﷺ؟ قالوا: خيرا يا أم فلان هو بحمد الله كما تحبين، قالت: أرونيه حتى انظر اليه، قال: فأشير لها اليه حتى إذا رأته قالت: كل مصيبة بعدك جلل. قال ابن هشام: الجلل يكون من القليل والكثير وهو هاهنا القبيل. قال امرؤ القيس: لقتل بنى أسد ربهم / ألا كل شيء خلاه جلل أي صغير وقليل.'
+    text:
+      fr: 'Ibn Isḥāq rapporte, avec sa chaîne, de Saʿd ibn Abī Waqqāṣ, qui dit : le Messager d''Allah ﷺ passa près d''une femme des Banū Dīnār, dont le mari, le frère et le père avaient été tués à Uḥud avec le Messager d''Allah ﷺ. Quand on lui annonça leur mort, elle dit : « Qu''est devenu le Messager d''Allah ﷺ ? » Ils dirent : « Du bien, ô mère d''untel ; il est, louange à Allah, comme tu l''aimes. » Elle dit : « Montrez-le-moi, que je le regarde. » Il dit : on le lui désigna, et quand elle le vit, elle dit : « Tout malheur, après toi, est jalal ! » Ibn Hishām dit : jalal se dit du peu et du beaucoup, et c''est ici le peu [le texte porte « al-qabīl », lire : al-qalīl]. Imruʾ al-Qays dit :
+
+
+        Pour le meurtre, par les Banū Asad, de leur seigneur : / oui, toute chose, hormis cela, est jalal !
+
+
+        C''est-à-dire : petite et peu de chose.'
+      en: 'Ibn Ishaq reported, with his chain, from Sa''d ibn Abi Waqqas, who said: the Messenger of Allah ﷺ passed by a woman of the Banu Dinar, whose husband, brother and father had been struck down with the Messenger of Allah ﷺ at Uhud. When their death was announced to her, she said: "What has become of the Messenger of Allah ﷺ?" They said: "Good, O mother of so-and-so; he is, praise be to Allah, as you love." She said: "Show him to me, so that I may look at him." He said: he was pointed out to her, and when she saw him, she said: "Every misfortune, after you, is jalal!" Ibn Hisham said: jalal is said of little and of much, and here it is little [the text has "al-qabil", read: al-qalil]. Imru'' al-Qays said:
+
+
+        For the killing, by the Banu Asad, of their lord: / yes, everything but that is jalal!
+
+
+        That is: small and little.'
+      id: 'Ibnu Ishaq meriwayatkan, dengan sanadnya, dari Sa''d bin Abi Waqqash, yang berkata: Rasulullah ﷺ melewati seorang perempuan Bani Dinar yang suaminya, saudaranya, dan ayahnya telah gugur bersama Rasulullah ﷺ di Uhud. Ketika kematian mereka diberitakan kepadanya, ia berkata: "Bagaimana keadaan Rasulullah ﷺ?" Mereka berkata: "Baik, wahai ibu fulan; beliau, segala puji bagi Allah, seperti yang engkau sukai." Ia berkata: "Tunjukkanlah beliau kepadaku agar aku melihatnya." Ia berkata: beliau ditunjukkan kepadanya, dan ketika melihatnya, ia berkata: "Setiap musibah sesudahmu adalah jalal!" Ibnu Hisyam berkata: jalal dipakai untuk yang sedikit dan yang banyak, dan di sini artinya yang sedikit [teks memuat "al-qabil", baca: al-qalil]. Imru'' al-Qais berkata:
+
+
+        Karena Bani Asad membunuh tuan mereka: / sungguh, segala sesuatu selain itu adalah jalal!
+
+
+        Yakni: kecil dan sedikit.'
+  quiz:
+  - block: 0
+    question:
+      ar: على من صاحت حمنة بنت جحش وولولت؟
+      fr: Pour qui Ḥamna bint Jaḥsh cria-t-elle et se lamenta-t-elle ?
+      en: For whom did Hamna bint Jahsh cry out and wail?
+      id: Karena siapa Hamnah binti Jahsy berteriak dan meratap?
+    options:
+      ar:
+      - زوجها مصعب بن عمير
+      - أخيها عبد الله بن جحش
+      - خالها حمزة
+      - أبيها
+      fr:
+      - Son mari, Muṣʿab ibn ʿUmayr
+      - Son frère, ʿAbd Allāh ibn Jaḥsh
+      - Son oncle Ḥamza
+      - Son père
+      en:
+      - Her husband, Mus'ab ibn 'Umayr
+      - Her brother, 'Abd Allah ibn Jahsh
+      - Her uncle Hamza
+      - Her father
+      id:
+      - Suaminya, Mush'ab bin 'Umair
+      - Saudaranya, 'Abdullah bin Jahsy
+      - Pamannya, Hamzah
+      - Ayahnya
+  - block: 2
+    question:
+      ar: عمن سألت المرأة من بني دينار؟
+      fr: De qui la femme des Banū Dīnār demanda-t-elle des nouvelles ?
+      en: About whom did the woman of the Banu Dinar ask?
+      id: Tentang siapa perempuan Bani Dinar itu bertanya?
+    options:
+      ar:
+      - رسول الله ﷺ
+      - زوجها
+      - أبيها
+      - أبي سفيان
+      fr:
+      - Du Messager d'Allah ﷺ
+      - De son mari
+      - De son père
+      - D'Abū Sufyān
+      en:
+      - The Messenger of Allah ﷺ
+      - Her husband
+      - Her father
+      - Abu Sufyan
+      id:
+      - Rasulullah ﷺ
+      - Suaminya
+      - Ayahnya
+      - Abu Sufyan
+  - block: 2
+    question:
+      ar: ماذا قالت لما رأته؟
+      fr: Que dit-elle en le voyant ?
+      en: What did she say when she saw him?
+      id: Apa yang ia katakan ketika melihatnya?
+    options:
+      ar:
+      - كل مصيبة بعدك جلل
+      - واحزناه
+      - أين زوجي
+      - الحرب سجال
+      fr:
+      - « Tout malheur, après toi, est peu de chose »
+      - « Quelle tristesse ! »
+      - « Où est mon mari ? »
+      - « La guerre a ses alternances »
+      en:
+      - '"Every misfortune, after you, is little"'
+      - '"What grief!"'
+      - '"Where is my husband?"'
+      - '"War goes by turns"'
+      id:
+      - '"Setiap musibah sesudahmu adalah kecil"'
+      - '"Alangkah sedihnya!"'
+      - '"Di mana suamiku?"'
+      - '"Perang itu silih berganti"'
+- id: hamra.02
+  title:
+    ar: سيوف يوم أحد
+    fr: Les sabres d'Uḥud
+    en: The swords of Uhud
+    id: Pedang-pedang Uhud
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 47
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: فلما انتهى رسول الله ﷺ الى أهله ناول سيفه ابنته فاطمة فقال: «اغسلي عن هذا دمه يا بنيّة، فو الله لقد صدقنى في هذا اليوم» وناولها على بن أبى طالب سيفه فقال: وهذا فاغسلي عنه دمه فو الله لقد صدقنى اليوم. فقال رسول الله ﷺ: «لئن كنت صدقت القتال لقد صدقه معك سهل بن حنيف وأبو دجانة»'
+    text:
+      fr: 'Ibn Isḥāq dit : quand le Messager d''Allah ﷺ arriva auprès des siens, il tendit son sabre à sa fille Fāṭima et dit : « Lave ce sabre de son sang, ô ma fille ; par Allah, il a été loyal envers moi en ce jour. » ʿAlī ibn Abī Ṭālib lui tendit son sabre et dit : « Et celui-ci, lave-le de son sang ; par Allah, il a été loyal envers moi aujourd''hui. » Le Messager d''Allah ﷺ dit : « Si tu as été vrai dans le combat, Sahl ibn Ḥunayf et Abū Dujāna l''ont été avec toi. »'
+      en: 'Ibn Ishaq said: when the Messenger of Allah ﷺ reached his family, he handed his sword to his daughter Fatima and said: "Wash its blood from this, O my daughter; by Allah, it has been true to me on this day." ''Ali ibn Abi Talib handed her his sword and said: "And this one, wash its blood from it; by Allah, it has been true to me today." The Messenger of Allah ﷺ said: "If you were true in the fight, Sahl ibn Hunayf and Abu Dujana were true in it with you."'
+      id: 'Ibnu Ishaq berkata: ketika Rasulullah ﷺ sampai kepada keluarganya, beliau menyerahkan pedangnya kepada putrinya, Fathimah, dan berkata: "Cucilah darah dari pedang ini, wahai putriku; demi Allah, ia telah setia kepadaku pada hari ini." ''Ali bin Abi Thalib menyerahkan pedangnya kepadanya dan berkata: "Dan ini, cucilah darah darinya; demi Allah, ia telah setia kepadaku hari ini." Rasulullah ﷺ berkata: "Jika engkau sungguh-sungguh dalam perang, maka Sahl bin Hunaif dan Abu Dujanah telah bersungguh-sungguh bersamamu."'
+  - kind: chain
+    folded: true
+    page: 47
+    quran_refs: []
+    text_ar: 'وقال موسى بن عقبة في موضع آخر: ولما رأى رسول الله ﷺ سيف على مخضبا بالدماء قال: «لئن كنت أحسنت القتال فقد أحسن عاصم بن ثابت بن أبى الأقلح والحارث بن الصمة وسهل بن حنيف» وروى البيهقي عن سفيان ابن عيينة عن عمرو بن دينار عن عكرمة عن ابن عباس قال: جاء على بن أبى طالب بسيفه يوم أحد قد انحنى فقال لفاطمة: هاك السيف حميدا فإنها قد شفتي، فقال رسول الله ﷺ: «لئن كنت أجدت الضرب بسيفك لقد أجاده سهل بن حنيف وأبو دجانة وعاصم بن ثابت والحارث ابن الصمة» قال ابن هشام: وسيف رسول الله ﷺ هذا هو ذو الفقار، قال: وحدثني بعض أهل العلم عن ابن أبى نجيح قال: نادى مناد يوم أحد لا سيف الا ذو الفقار، قال: وحدثني بعض أهل العلم ان رسول الله ﷺ قال لعلى: «لا يصيب المشركون منا مثلها حتى يفتح الله علينا»'
+    text:
+      fr: 'Mūsā ibn ʿUqba dit en un autre endroit : quand le Messager d''Allah ﷺ vit le sabre de ʿAlī teint de sang, il dit : « Si tu as bien combattu, ont bien combattu aussi ʿĀṣim ibn Thābit ibn Abī al-Aqlaḥ, al-Ḥārith ibn aṣ-Ṣimma et Sahl ibn Ḥunayf. » Al-Bayhaqī rapporte, avec sa chaîne, d''Ibn ʿAbbās, qui dit : ʿAlī ibn Abī Ṭālib vint avec son sabre, le jour d''Uḥud ; il s''était courbé. Il dit à Fāṭima : « Tiens ce sabre, digne de louange, car il m''a guéri [le texte porte « shafatī », lire : shafatnī]. » Le Messager d''Allah ﷺ dit : « Si tu as bien frappé de ton sabre, Sahl ibn Ḥunayf, Abū Dujāna, ʿĀṣim ibn Thābit et al-Ḥārith ibn aṣ-Ṣimma ont bien frappé aussi. »
+
+
+        Ibn Hishām dit : ce sabre du Messager d''Allah ﷺ est Dhū al-Faqār. Il dit : un des gens de science m''a rapporté d''Ibn Abī Najīḥ, qui dit : quelqu''un cria, le jour d''Uḥud : « Pas de sabre, sinon Dhū al-Faqār ! » Il dit : un des gens de science m''a rapporté que le Messager d''Allah ﷺ dit à ʿAlī : « Les polythéistes n''atteindront plus de nous chose semblable, jusqu''à ce qu''Allah nous donne la conquête. »'
+      en: 'Musa ibn ''Uqba said in another place: when the Messenger of Allah ﷺ saw ''Ali''s sword dyed with blood, he said: "If you have fought well, ''Asim ibn Thabit ibn Abi al-Aqlah, al-Harith ibn as-Simma and Sahl ibn Hunayf have fought well too." Al-Bayhaqi reported, with his chain, from Ibn ''Abbas, who said: ''Ali ibn Abi Talib came with his sword on the day of Uhud; it had become bent. He said to Fatima: "Take this sword, worthy of praise, for it has healed me [the text has "shafati", read: shafatni]." The Messenger of Allah ﷺ said: "If you have struck well with your sword, Sahl ibn Hunayf, Abu Dujana, ''Asim ibn Thabit and al-Harith ibn as-Simma have struck well too."
+
+
+        Ibn Hisham said: this sword of the Messenger of Allah ﷺ is Dhu al-Faqar. He said: one of the people of knowledge reported to me from Ibn Abi Najih, who said: someone called out on the day of Uhud: "No sword but Dhu al-Faqar!" He said: one of the people of knowledge reported to me that the Messenger of Allah ﷺ said to ''Ali: "The polytheists will not strike us with the like of it again, until Allah gives us the conquest."'
+      id: 'Musa bin ''Uqbah berkata di tempat lain: ketika Rasulullah ﷺ melihat pedang ''Ali berlumuran darah, beliau berkata: "Jika engkau telah berperang dengan baik, maka ''Ashim bin Tsabit bin Abi al-Aqlah, al-Harits bin ash-Shimmah, dan Sahl bin Hunaif juga telah berperang dengan baik." Al-Baihaqi meriwayatkan, dengan sanadnya, dari Ibnu ''Abbas, yang berkata: ''Ali bin Abi Thalib datang dengan pedangnya pada hari Uhud; pedang itu telah bengkok. Ia berkata kepada Fathimah: "Ambillah pedang ini, yang terpuji, karena ia telah melegakanku [teks memuat "syafati", baca: syafatni]." Rasulullah ﷺ berkata: "Jika engkau telah menebas dengan baik dengan pedangmu, maka Sahl bin Hunaif, Abu Dujanah, ''Ashim bin Tsabit, dan al-Harits bin ash-Shimmah juga telah menebas dengan baik."
+
+
+        Ibnu Hisyam berkata: pedang Rasulullah ﷺ ini adalah Dzu al-Faqar. Ia berkata: sebagian ahli ilmu menceritakan kepadaku dari Ibnu Abi Najih, yang berkata: seorang penyeru berseru pada hari Uhud: "Tidak ada pedang selain Dzu al-Faqar!" Ia berkata: sebagian ahli ilmu menceritakan kepadaku bahwa Rasulullah ﷺ berkata kepada ''Ali: "Orang-orang musyrik tidak akan menimpakan kepada kita yang seperti ini lagi, hingga Allah memberi kita kemenangan."'
+  quiz:
+  - block: 0
+    question:
+      ar: لمن ناول رسول الله ﷺ سيفه؟
+      fr: À qui le Messager d'Allah ﷺ tendit-il son sabre ?
+      en: To whom did the Messenger of Allah ﷺ hand his sword?
+      id: Kepada siapa Rasulullah ﷺ menyerahkan pedangnya?
+    options:
+      ar:
+      - ابنته فاطمة
+      - أم عمارة
+      - صفية
+      - حمنة
+      fr:
+      - À sa fille Fāṭima
+      - À Umm ʿUmāra
+      - À Ṣafiyya
+      - À Ḥamna
+      en:
+      - To his daughter Fatima
+      - To Umm 'Umara
+      - To Safiyya
+      - To Hamna
+      id:
+      - Putrinya, Fathimah
+      - Ummu 'Umarah
+      - Shafiyyah
+      - Hamnah
+  - block: 0
+    question:
+      ar: ماذا طلب منها؟
+      fr: Que lui demanda-t-il ?
+      en: What did he ask of her?
+      id: Apa yang beliau minta darinya?
+    options:
+      ar:
+      - أن تغسل عنه الدم
+      - أن تكسره
+      - أن تعطيه عليا
+      - أن تدفنه
+      fr:
+      - De laver le sang du sabre
+      - De le briser
+      - De le donner à ʿAlī
+      - De l'enterrer
+      en:
+      - To wash the blood from it
+      - To break it
+      - To give it to 'Ali
+      - To bury it
+      id:
+      - Mencuci darah darinya
+      - Mematahkannya
+      - Memberikannya kepada 'Ali
+      - Menguburkannya
+  - block: 0
+    question:
+      ar: من ذكر رسول الله ﷺ أنه صدق القتال مع علي؟
+      fr: Qui fut vrai dans le combat, avec ʿAlī ?
+      en: Who was true in the fight along with 'Ali?
+      id: Siapa yang bersungguh-sungguh dalam perang bersama 'Ali?
+    options:
+      ar:
+      - سهل بن حنيف وأبو دجانة
+      - عبد الله بن أبي وأصحابه
+      - معبد وصفوان
+      - قزمان ومخيريق
+      fr:
+      - Sahl ibn Ḥunayf et Abū Dujāna
+      - ʿAbd Allāh ibn Ubayy et les siens
+      - Maʿbad et Ṣafwān
+      - Quzmān et Mukhayrīq
+      en:
+      - Sahl ibn Hunayf and Abu Dujana
+      - '''Abd Allah ibn Ubayy and his men'
+      - Ma'bad and Safwan
+      - Quzman and Mukhayriq
+      id:
+      - Sahl bin Hunaif dan Abu Dujanah
+      - '''Abdullah bin Ubay dan pengikutnya'
+      - Ma'bad dan Shafwan
+      - Quzman dan Mukhairiq
+- id: hamra.03
+  title:
+    ar: لكن حمزة لا بواكي له
+    fr: « Mais Ḥamza n'a pas de pleureuses »
+    en: '"But Hamza has no women to weep for him"'
+    id: '"Tetapi Hamzah tidak punya perempuan yang menangisinya"'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 47
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: ومرّ رسول الله ﷺ بدار بنى عبد الأشهل فسمع البكاء والنوائح على قتلاهم فذرفت عينا رسول الله ﷺ ثم قال: «لكن حمزة لا بواكي له» فلما رجع سعد بن معاذ وأسيد بن الحضير الى دار بنى عبد الأشهل أمرا نساءهن أن يتحزمن ثم يذهبن فيبكين على عم رسول الله ﷺ. فحدثني حكيم بن حكيم بن عباد بن حنيف عن بعض رجال بنى عبد الأشهل قال: لما سمع رسول الله ﷺ بكاءهن على حمزة خرج عليهنّ وهن في باب المسجد يبكين فقال: «ارجعن يرحمكن الله فقد آسيتن بأنفسكن» قال: ونهى رسول الله ﷺ يومئذ عن النوح فيما قال ابن هشام،'
+    text:
+      fr: 'Ibn Isḥāq dit : le Messager d''Allah ﷺ passa près de la demeure des Banū ʿAbd al-Ashhal et entendit les pleurs et les lamentations sur leurs morts. Les yeux du Messager d''Allah ﷺ se remplirent de larmes, puis il dit : « Mais Ḥamza n''a pas de pleureuses. » Quand Saʿd ibn Muʿādh et Usayd ibn al-Ḥuḍayr revinrent à la demeure des Banū ʿAbd al-Ashhal, ils ordonnèrent à leurs femmes de se ceindre, puis d''aller pleurer sur l''oncle du Messager d''Allah ﷺ.
+
+
+        Ḥakīm ibn Ḥakīm m''a rapporté d''un des hommes des Banū ʿAbd al-Ashhal, qui dit : quand le Messager d''Allah ﷺ entendit leurs pleurs sur Ḥamza, il sortit vers elles, qui pleuraient à la porte de la mosquée, et dit : « Retournez, qu''Allah vous fasse miséricorde ; vous avez consolé de vos propres personnes. » Il dit : et le Messager d''Allah ﷺ interdit ce jour-là les lamentations, selon ce qu''a dit Ibn Hishām.'
+      en: 'Ibn Ishaq said: the Messenger of Allah ﷺ passed by the quarter of the Banu ''Abd al-Ashhal and heard the weeping and the wailing over their slain. The eyes of the Messenger of Allah ﷺ filled with tears, then he said: "But Hamza has no women to weep for him." When Sa''d ibn Mu''adh and Usayd ibn al-Hudayr came back to the quarter of the Banu ''Abd al-Ashhal, they ordered their women to gird themselves, then to go and weep over the uncle of the Messenger of Allah ﷺ.
+
+
+        Hakim ibn Hakim reported to me from one of the men of the Banu ''Abd al-Ashhal, who said: when the Messenger of Allah ﷺ heard their weeping over Hamza, he went out to them while they were weeping at the door of the mosque and said: "Go back, may Allah have mercy on you; you have given comfort with your own selves." He said: and the Messenger of Allah ﷺ forbade wailing that day, according to what Ibn Hisham said.'
+      id: 'Ibnu Ishaq berkata: Rasulullah ﷺ melewati kampung Bani ''Abd al-Asyhal dan mendengar tangisan dan ratapan atas orang-orang mereka yang terbunuh. Berlinanglah kedua mata Rasulullah ﷺ, kemudian beliau berkata: "Tetapi Hamzah tidak punya perempuan yang menangisinya." Ketika Sa''d bin Mu''adz dan Usaid bin al-Hudhair kembali ke kampung Bani ''Abd al-Asyhal, keduanya memerintahkan para perempuan mereka mengikat kain, kemudian pergi menangisi paman Rasulullah ﷺ.
+
+
+        Hakim bin Hakim menceritakan kepadaku dari seorang laki-laki Bani ''Abd al-Asyhal, yang berkata: ketika Rasulullah ﷺ mendengar tangisan mereka atas Hamzah, beliau keluar menemui mereka yang sedang menangis di pintu masjid dan berkata: "Pulanglah, semoga Allah merahmati kalian; kalian telah menghibur dengan diri kalian sendiri." Ia berkata: dan Rasulullah ﷺ melarang ratapan pada hari itu, menurut yang dikatakan Ibnu Hisyam.'
+  - kind: hadith
+    folded: true
+    page: 47
+    quran_refs: []
+    text_ar: 'وهذا الّذي ذكره منقطع ومنه مرسل وقد أسنده الامام أحمد فقال: حدثنا زيد بن الحباب حدثني أسامة بن زيد حدثني نافع عن ابن عمر ان رسول الله ﷺ لما رجع من أحد فجعل نساء الأنصار يبكين على من قتل من أزواجهن قال: فقال رسول الله ﷺ: «ولكن حمزة لا بواكي له» قال: ثم نام فاستنبه وهن يبكين قال: «فهن اليوم إذا يبكين يندبن حمزة» وهذا على شرط مسلم. وقد رواه ابن ماجة عن هارون بن سعيد عن ابن وهب عن أسامة بن زيد الليثي عن نافع عن ابن عمر أن رسول الله ﷺ مرّ بنساء بنى عبد الأشهل يبكين هلكاهن يوم أحد فقال رسول الله ﷺ: «لكن حمزة لا بواكي له» فجاء نساء الأنصار يبكين حمزة فاستيقظ رسول الله ﷺ فقال: «ويحهن ما انقابن بعد مرورهن فلينقلين ولا يبكين على هالك بعد اليوم»'
+    text:
+      fr: 'Ce qu''il a mentionné est interrompu dans sa chaîne, et une part est mursal. L''imam Aḥmad l''a rapporté avec sa chaîne d''Ibn ʿUmar : quand le Messager d''Allah ﷺ revint d''Uḥud, les femmes des Anṣār se mirent à pleurer ceux de leurs maris qui avaient été tués. Le Messager d''Allah ﷺ dit : « Mais Ḥamza n''a pas de pleureuses. » Il dit : puis il s''endormit et se réveilla tandis qu''elles pleuraient. Il dit : « Aujourd''hui donc, quand elles pleurent, elles font la complainte de Ḥamza. » Cela est selon les conditions de Muslim. Ibn Māja le rapporte, avec sa chaîne, d''Ibn ʿUmar : le Messager d''Allah ﷺ passa près des femmes des Banū ʿAbd al-Ashhal, qui pleuraient leurs morts du jour d''Uḥud, et il dit : « Mais Ḥamza n''a pas de pleureuses. » Les femmes des Anṣār vinrent pleurer Ḥamza. Le Messager d''Allah ﷺ se réveilla et dit : « Malheur à elles ! Elles ne sont pas reparties [le texte porte « inqābna », lire : inqalabna] après être passées ? Qu''elles repartent, et qu''elles ne pleurent plus aucun mort après ce jour. »'
+      en: 'What he mentioned is broken in its chain, and part of it is mursal. Imam Ahmad reported it with his chain from Ibn ''Umar: when the Messenger of Allah ﷺ came back from Uhud, the women of the Ansar began to weep for those of their husbands who had been killed. The Messenger of Allah ﷺ said: "But Hamza has no women to weep for him." He said: then he slept and woke while they were weeping. He said: "So today, when they weep, they are lamenting Hamza." This meets the conditions of Muslim. Ibn Maja reported it, with his chain, from Ibn ''Umar: the Messenger of Allah ﷺ passed by the women of the Banu ''Abd al-Ashhal, who were weeping for their dead of the day of Uhud, and he said: "But Hamza has no women to weep for him." The women of the Ansar came to weep for Hamza. The Messenger of Allah ﷺ woke up and said: "Woe to them! Have they not gone back [the text has "inqabna", read: inqalabna] after passing by? Let them go back, and let them not weep for any dead after this day."'
+      id: 'Yang ia sebutkan ini terputus sanadnya, dan sebagiannya mursal. Imam Ahmad meriwayatkannya dengan sanadnya dari Ibnu ''Umar: ketika Rasulullah ﷺ kembali dari Uhud, para perempuan Anshar mulai menangisi suami-suami mereka yang terbunuh. Rasulullah ﷺ berkata: "Tetapi Hamzah tidak punya perempuan yang menangisinya." Ia berkata: kemudian beliau tidur lalu terbangun sedang mereka menangis. Beliau berkata: "Maka hari ini, ketika menangis, mereka meratapi Hamzah." Ini menurut syarat Muslim. Ibnu Majah meriwayatkannya, dengan sanadnya, dari Ibnu ''Umar: Rasulullah ﷺ melewati para perempuan Bani ''Abd al-Asyhal yang menangisi orang-orang mereka yang gugur pada hari Uhud, lalu beliau berkata: "Tetapi Hamzah tidak punya perempuan yang menangisinya." Maka datanglah para perempuan Anshar menangisi Hamzah. Rasulullah ﷺ terbangun dan berkata: "Celaka mereka! Mereka belum pulang [teks memuat "inqabna", baca: inqalabna] setelah lewat? Hendaklah mereka pulang, dan janganlah mereka menangisi seorang mati pun sesudah hari ini."'
+  - kind: chain
+    folded: true
+    page: 48
+    quran_refs:
+    - 3:121
+    text_ar: 'وقال موسى بن عقبة: ولما دخل رسول الله ﷺ أزقة المدينة إذا النوح والبكاء في الدور قال: «ما هذا» قالوا: هذه نساء الأنصار يبكين قتلاهم فقال: «لكن حمزة لا بواكي له» واستغفر له فسمع ذلك سعد بن معاذ وسعد بن عبادة ومعاذ بن جبل وعبد الله بن رواحة فمشوا الى دورهم فجمعوا كل نائحة باكية كانت بالمدينة فقالوا: والله لا تبكين قتلى الأنصار حتى تبكين عم النبي ﷺ فإنه قد ذكر أنه لا بواكي له بالمدينة. وزعموا ان الّذي جاء بالنوائح عبد الله بن رواحة فلما سمع رسول الله ﷺ قال: «ما هذا» فأخبر بما فعلت الأنصار بنسائهم فاستغفر لهم وقال لهم خيرا وقال: «ما هذا أردت، وما أحب البكاء» ونهى عنه. وهكذا ذكر ابن لهيعة عن أبى الأسود عن عروة بن الزبير سواء. قال موسى بن عقبة: وأخذ المنافقون عند بكاء المسلمين في المكر والتفريق عن رسول الله ﷺ وتحزين المسلمين وظهر غش اليهود وفأرت المدينة بالنفاق فور المرجل وقالت اليهود: لو كان نبيا ما ظهروا عليه ولا أصيب منه ما أصيب ولكنه طالب ملك تكون له الدولة وعليه، وقال المنافقون مثل قولهم وقالوا للمسلمين: لو كنتم أطعتمونا ما أصابكم الذين أصابوا منكم فأنزل الله القرآن في طاعة من أطاع ونفاق من نافق وتعزية المسلمين يغلي فيمن قتل منهم فقال: ﴿وَإِذْ غَدَوْتَ مِنْ أَهْلِكَ تُبَوِّئُ الْمُؤْمِنِينَ مَقاعِدَ لِلْقِتالِ وَاللهُ سَمِيعٌ عَلِيمٌ﴾ الآيات كلها كما تكلمنا على ذلك في التفسير ولله الحمد والمنة'
+    text:
+      fr: 'Mūsā ibn ʿUqba dit : quand le Messager d''Allah ﷺ entra dans les ruelles de Médine, voici que les lamentations et les pleurs étaient dans les demeures. Il dit : « Qu''est-ce que cela ? » Ils dirent : « Ce sont les femmes des Anṣār qui pleurent leurs morts. » Il dit : « Mais Ḥamza n''a pas de pleureuses », et il demanda pardon pour lui. Saʿd ibn Muʿādh, Saʿd ibn ʿUbāda, Muʿādh ibn Jabal et ʿAbd Allāh ibn Rawāḥa entendirent cela. Ils allèrent à leurs demeures, réunirent toute femme qui se lamentait et pleurait à Médine et dirent : « Par Allah, vous ne pleurerez pas les morts des Anṣār avant d''avoir pleuré l''oncle du Prophète ﷺ, car il a mentionné qu''il n''a pas de pleureuses à Médine. » On prétend que celui qui amena les pleureuses est ʿAbd Allāh ibn Rawāḥa. Quand le Messager d''Allah ﷺ entendit, il dit : « Qu''est-ce que cela ? » On l''informa de ce que les Anṣār avaient fait faire à leurs femmes. Il demanda pardon pour eux, leur dit du bien et dit : « Ce n''est pas ce que j''ai voulu, et je n''aime pas les pleurs. » Et il les interdit. Ibn Lahīʿa l''a mentionné de même, avec sa chaîne, de ʿUrwa ibn az-Zubayr.
+
+
+        Mūsā ibn ʿUqba dit : pendant que les musulmans pleuraient, les hypocrites se mirent à ruser, à diviser les gens d''avec le Messager d''Allah ﷺ et à attrister les musulmans. La tromperie des juifs parut, et Médine bouillonna d''hypocrisie comme bouillonne la marmite. Les juifs dirent : « S''il était prophète, ils ne l''auraient pas emporté sur lui, et il n''aurait pas été atteint comme il l''a été ; mais c''est un homme qui cherche la royauté : la fortune est tantôt pour lui, tantôt contre lui. » Les hypocrites dirent la même chose et dirent aux musulmans : « Si vous nous aviez obéi, ce qui vous a atteints ne vous aurait pas atteints. » Allah fit descendre le Coran sur l''obéissance de ceux qui obéirent, l''hypocrisie de ceux qui furent hypocrites et la consolation des musulmans, c''est-à-dire [le texte porte « yaghlī », lire : yaʿnī] pour ceux d''entre eux qui furent tués. Il dit : {Et quand tu partis, au matin, de chez les tiens, assignant aux croyants des postes pour le combat ; et Allah entend tout et sait tout}, tous les versets, comme nous en avons parlé dans le Tafsīr, et à Allah la louange et la grâce.'
+      en: 'Musa ibn ''Uqba said: when the Messenger of Allah ﷺ entered the lanes of Medina, there was wailing and weeping in the houses. He said: "What is this?" They said: "These are the women of the Ansar weeping for their slain." He said: "But Hamza has no women to weep for him", and he asked forgiveness for him. Sa''d ibn Mu''adh, Sa''d ibn ''Ubada, Mu''adh ibn Jabal and ''Abd Allah ibn Rawaha heard that. They walked to their quarters, gathered every wailing and weeping woman in Medina and said: "By Allah, you will not weep for the slain of the Ansar until you have wept for the uncle of the Prophet ﷺ, for he has mentioned that he has no women to weep for him in Medina." It is claimed that the one who brought the wailing women is ''Abd Allah ibn Rawaha. When the Messenger of Allah ﷺ heard, he said: "What is this?" He was told of what the Ansar had done with their women. He asked forgiveness for them, said good words to them and said: "This is not what I wanted, and I do not like weeping." And he forbade it. Ibn Lahi''a mentioned it likewise, with his chain, from ''Urwa ibn az-Zubayr.
+
+
+        Musa ibn ''Uqba said: while the Muslims wept, the hypocrites set about scheming, dividing people from the Messenger of Allah ﷺ and saddening the Muslims. The deceit of the Jews appeared, and Medina boiled with hypocrisy as the cauldron boils. The Jews said: "If he were a prophet, they would not have prevailed over him, and he would not have been struck as he was; but he is a seeker of kingship: fortune is now for him, now against him." The hypocrites said the same as they did and said to the Muslims: "If you had obeyed us, what struck you would not have struck you." Allah sent down the Qur''an about the obedience of those who obeyed, the hypocrisy of those who were hypocrites and the consolation of the Muslims, meaning [the text has "yaghli", read: ya''ni] for those of them who were killed. He said: {And when you set out in the morning from your family, assigning the believers posts for the fight; and Allah is All-Hearing, All-Knowing}, all the verses, as we have spoken of that in the Tafsir, and to Allah belong praise and favour.'
+      id: 'Musa bin ''Uqbah berkata: ketika Rasulullah ﷺ memasuki lorong-lorong Madinah, ternyata ada ratapan dan tangisan di rumah-rumah. Beliau berkata: "Apa ini?" Mereka berkata: "Ini para perempuan Anshar menangisi orang-orang mereka yang terbunuh." Beliau berkata: "Tetapi Hamzah tidak punya perempuan yang menangisinya", dan beliau memohonkan ampun baginya. Sa''d bin Mu''adz, Sa''d bin ''Ubadah, Mu''adz bin Jabal, dan ''Abdullah bin Rawahah mendengar itu. Mereka berjalan ke kampung-kampung mereka, mengumpulkan setiap perempuan yang meratap dan menangis di Madinah, dan berkata: "Demi Allah, kalian tidak boleh menangisi yang terbunuh dari Anshar hingga kalian menangisi paman Nabi ﷺ, karena beliau telah menyebutkan bahwa ia tidak punya perempuan yang menangisinya di Madinah." Mereka mengira bahwa yang mendatangkan para peratap itu adalah ''Abdullah bin Rawahah. Ketika Rasulullah ﷺ mendengar, beliau berkata: "Apa ini?" Beliau diberi tahu tentang apa yang dilakukan kaum Anshar dengan perempuan-perempuan mereka. Beliau memohonkan ampun bagi mereka, mengucapkan kebaikan kepada mereka, dan berkata: "Bukan ini yang kuinginkan, dan aku tidak menyukai tangisan." Dan beliau melarangnya. Demikian pula Ibnu Lahi''ah menyebutkannya, dengan sanadnya, dari ''Urwah bin az-Zubair.
+
+
+        Musa bin ''Uqbah berkata: ketika kaum muslimin menangis, orang-orang munafik mulai membuat tipu daya, memecah belah orang dari Rasulullah ﷺ, dan membuat sedih kaum muslimin. Tampaklah kecurangan orang-orang Yahudi, dan Madinah bergolak dengan kemunafikan seperti bergolaknya periuk. Orang-orang Yahudi berkata: "Seandainya ia seorang nabi, mereka tidak akan mengunggulinya dan ia tidak akan ditimpa apa yang menimpanya; tetapi ia pencari kerajaan: kemenangan kadang untuknya dan kadang atasnya." Orang-orang munafik berkata seperti perkataan mereka dan berkata kepada kaum muslimin: "Seandainya kalian menaati kami, tidak akan menimpa kalian apa yang menimpa kalian." Maka Allah menurunkan Al-Qur''an tentang ketaatan orang yang taat, kemunafikan orang yang munafik, dan penghiburan kaum muslimin, yakni [teks memuat "yaghli", baca: ya''ni] tentang orang-orang mereka yang terbunuh. Dia berfirman: {Dan ketika engkau berangkat pada pagi hari dari keluargamu, menempatkan orang-orang beriman pada pos-pos untuk berperang; dan Allah Maha Mendengar, Maha Mengetahui}, semua ayat itu, sebagaimana kami telah membicarakannya dalam Tafsir, dan bagi Allah segala puji dan karunia.'
+  quiz:
+  - block: 0
+    question:
+      ar: من الذي قال رسول الله ﷺ إنه لا بواكي له؟
+      fr: De qui le Messager d'Allah ﷺ dit-il qu'il n'a pas de pleureuses ?
+      en: Of whom did the Messenger of Allah ﷺ say that he has no women to weep for him?
+      id: Tentang siapa Rasulullah ﷺ berkata bahwa tidak ada perempuan yang menangisinya?
+    options:
+      ar:
+      - حمزة
+      - مصعب
+      - أنس بن النضر
+      - سعد بن الربيع
+      fr:
+      - Ḥamza
+      - Muṣʿab
+      - Anas ibn an-Naḍr
+      - Saʿd ibn ar-Rabīʿ
+      en:
+      - Hamza
+      - Mus'ab
+      - Anas ibn an-Nadr
+      - Sa'd ibn ar-Rabi'
+      id:
+      - Hamzah
+      - Mush'ab
+      - Anas bin an-Nadhr
+      - Sa'd bin ar-Rabi'
+  - block: 0
+    question:
+      ar: من أمر نساء بني عبد الأشهل بالبكاء على حمزة؟
+      fr: Qui ordonna aux femmes des Banū ʿAbd al-Ashhal d'aller pleurer Ḥamza ?
+      en: Who ordered the women of the Banu 'Abd al-Ashhal to go and weep for Hamza?
+      id: Siapa yang memerintahkan perempuan Bani 'Abd al-Asyhal menangisi Hamzah?
+    options:
+      ar:
+      - سعد بن معاذ وأسيد بن الحضير
+      - أبو بكر وعمر
+      - علي والزبير
+      - جابر وأبوه
+      fr:
+      - Saʿd ibn Muʿādh et Usayd ibn al-Ḥuḍayr
+      - Abū Bakr et ʿUmar
+      - ʿAlī et az-Zubayr
+      - Jābir et son père
+      en:
+      - Sa'd ibn Mu'adh and Usayd ibn al-Hudayr
+      - Abu Bakr and 'Umar
+      - '''Ali and az-Zubayr'
+      - Jabir and his father
+      id:
+      - Sa'd bin Mu'adz dan Usaid bin al-Hudhair
+      - Abu Bakr dan 'Umar
+      - '''Ali dan az-Zubair'
+      - Jabir dan ayahnya
+  - block: 0
+    question:
+      ar: عم نهى رسول الله ﷺ يومئذ؟
+      fr: Qu'interdit le Messager d'Allah ﷺ ce jour-là ?
+      en: What did the Messenger of Allah ﷺ forbid that day?
+      id: Apa yang dilarang Rasulullah ﷺ pada hari itu?
+    options:
+      ar:
+      - عن النوح
+      - عن زيارة القبور
+      - عن الصيام
+      - عن السفر
+      fr:
+      - Les lamentations
+      - La visite des tombes
+      - Le jeûne
+      - Le voyage
+      en:
+      - Wailing
+      - Visiting graves
+      - Fasting
+      - Travel
+      id:
+      - Ratapan
+      - Ziarah kubur
+      - Puasa
+      - Bepergian
+- id: hamra.04
+  title:
+    ar: خروج الجرحى إلى حمراء الأسد
+    fr: Les blessés repartent
+    en: The wounded set out again
+    id: Para terluka berangkat lagi
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 48
+    quran_refs:
+    - 3:172
+    text_ar: '§ذكر خروج النبي ﷺ بأصحابه على ملهم من القرح والجراح في أثر أبى سفيان إرهابا له ولأصحابه حتى بلغ حمراء الأسد وهي على ثمانية أميال من المدينة§ قال موسى بن عقبة بعد اقتصاصه وقعة أحد وذكره رجوعه عليه السلام الى المدينة: وقدم رجل من أهل مكة على رسول الله ﷺ فسأله عن أبى سفيان وأصحابه فقال: نازلتهم فسمعتهم يتلاومون ويقول بعضهم لبعض: لم تصنعوا شيئا أصبتهم شوكة القوم وحدّهم ثم تركتموهم ولم تبتروهم فقد بقي منهم رءوس يجمعون لكم، فأمر رسول الله ﷺ وبهم أشد القرح - بطلب العدوّ ليسمعوا بذلك وقال: لا ينطلقنّ معى إلا من شهد القتال. فقال عبد الله بن أبىّ: أنا راكب معك. فقال لا، فاستجابوا لله ولرسوله على الّذي بهم من البلاء فانطلقوا. فقال الله في كتابه: ﴿الَّذِينَ اِسْتَجابُوا لِلّهِ وَالرَّسُولِ مِنْ بَعْدِ ما أَصابَهُمُ الْقَرْحُ لِلَّذِينَ أَحْسَنُوا مِنْهُمْ وَاِتَّقَوْا أَجْرٌ عَظِيمٌ﴾ قال وأذن رسول الله ﷺ لجابر حين ذكر أن أباه أمره بالمقام في المدينة على أخواته، قال وطلب رسول الله ﷺ العدو حتى بلغ حمراء الأسد. وهكذا روى ابن لهيعة عن أبى الأسود عن عروة ابن الزبير سواء.'
+    text:
+      fr: '§Mention de la sortie du Prophète ﷺ avec ses compagnons, malgré leurs plaies et leurs blessures [le texte porte « ʿalā mulhim », lire : ʿalā mā bihim], sur les traces d''Abū Sufyān, pour l''effrayer, lui et ses compagnons, jusqu''à atteindre Ḥamrāʾ al-Asad, qui est à huit milles de Médine§
+
+
+        Mūsā ibn ʿUqba dit, après avoir raconté la bataille d''Uḥud et mentionné son retour, sur lui la paix, à Médine : un homme des gens de La Mecque vint au Messager d''Allah ﷺ, qui l''interrogea sur Abū Sufyān et ses compagnons. Il dit : « J''ai campé avec eux et je les ai entendus se faire des reproches. Ils se disaient les uns aux autres : "Vous n''avez rien fait. Vous avez atteint [le texte porte « aṣabtahum », lire : aṣabtum] la force de ces gens et leur tranchant, puis vous les avez laissés sans les anéantir. Il reste d''eux des chefs qui rassembleront contre vous." » Le Messager d''Allah ﷺ ordonna alors, alors qu''ils avaient les plaies les plus rudes, de poursuivre l''ennemi, afin que ceux-ci l''apprissent, et il dit : « Que ne parte avec moi que celui qui a assisté au combat. » ʿAbd Allāh ibn Ubayy dit : « Je chevaucherai avec toi. » Il dit : « Non. » Ils répondirent à Allah et à Son Messager malgré l''épreuve qu''ils portaient, et partirent. Allah dit dans Son Livre : {Ceux qui ont répondu à Allah et au Messager après que la blessure les eut atteints : pour ceux d''entre eux qui ont bien agi et se sont prémunis, une immense récompense}.
+
+
+        Il dit : le Messager d''Allah ﷺ donna la permission à Jābir, quand il mentionna que son père lui avait ordonné de rester à Médine auprès de ses sœurs. Il dit : le Messager d''Allah ﷺ poursuivit l''ennemi jusqu''à Ḥamrāʾ al-Asad. Ibn Lahīʿa l''a rapporté de même, avec sa chaîne, de ʿUrwa ibn az-Zubayr.'
+      en: '§Mention of the going out of the Prophet ﷺ with his companions, in spite of their hurts and wounds [the text has "''ala mulhim", read: ''ala ma bihim], on the tracks of Abu Sufyan, to frighten him and his companions, until he reached Hamra'' al-Asad, which is eight miles from Medina§
+
+
+        Musa ibn ''Uqba said, after relating the battle of Uhud and mentioning his return, peace be upon him, to Medina: a man of the people of Mecca came to the Messenger of Allah ﷺ, who asked him about Abu Sufyan and his companions. He said: "I camped with them and heard them blaming one another. They were saying to each other: ''You have done nothing. You struck [the text has "asabtahum", read: asabtum] the force of these people and their edge, then you left them without cutting them off. There remain of them chiefs who will gather against you.''" So the Messenger of Allah ﷺ ordered, while they had the severest wounds, the pursuit of the enemy, so that they would hear of it, and he said: "Let none set out with me but the one who was present at the fight." ''Abd Allah ibn Ubayy said: "I will ride with you." He said: "No." They responded to Allah and to His Messenger in spite of the affliction they bore, and set out. Allah said in His Book: {Those who responded to Allah and the Messenger after the wound had struck them: for those of them who did good and were mindful, an immense reward}.
+
+
+        He said: the Messenger of Allah ﷺ gave permission to Jabir, when he mentioned that his father had ordered him to stay in Medina with his sisters. He said: the Messenger of Allah ﷺ pursued the enemy until he reached Hamra'' al-Asad. Ibn Lahi''a reported it likewise, with his chain, from ''Urwa ibn az-Zubayr.'
+      id: '§Penyebutan keluarnya Nabi ﷺ bersama para sahabatnya, walaupun mereka menderita luka-luka [teks memuat "''ala mulhim", baca: ''ala ma bihim], mengikuti jejak Abu Sufyan, untuk menggentarkannya dan teman-temannya, hingga sampai di Hamra'' al-Asad, yang berjarak delapan mil dari Madinah§
+
+
+        Musa bin ''Uqbah berkata, setelah menceritakan perang Uhud dan menyebutkan kembalinya beliau, semoga keselamatan atasnya, ke Madinah: seorang laki-laki penduduk Makkah datang kepada Rasulullah ﷺ, lalu beliau bertanya kepadanya tentang Abu Sufyan dan teman-temannya. Ia berkata: "Aku singgah bersama mereka dan mendengar mereka saling mencela. Sebagian mereka berkata kepada sebagian yang lain: ''Kalian tidak berbuat apa-apa. Kalian telah mengenai [teks memuat "ashabtahum", baca: ashabtum] kekuatan kaum itu dan ketajaman mereka, kemudian kalian meninggalkan mereka tanpa menumpas mereka. Masih tersisa dari mereka para pemimpin yang akan mengumpulkan orang menghadapi kalian.''" Maka Rasulullah ﷺ memerintahkan, sedang mereka menderita luka yang paling parah, untuk mengejar musuh agar mereka mendengar hal itu, dan beliau berkata: "Janganlah berangkat bersamaku kecuali yang ikut serta dalam pertempuran." ''Abdullah bin Ubay berkata: "Aku berkendara bersamamu." Beliau berkata: "Tidak." Mereka memenuhi seruan Allah dan Rasul-Nya meskipun dengan musibah yang menimpa mereka, lalu berangkat. Allah berfirman dalam Kitab-Nya: {Orang-orang yang memenuhi seruan Allah dan Rasul setelah luka menimpa mereka: bagi orang-orang yang berbuat baik di antara mereka dan bertakwa, pahala yang besar}.
+
+
+        Ia berkata: Rasulullah ﷺ memberi izin kepada Jabir ketika ia menyebutkan bahwa ayahnya memerintahkannya tinggal di Madinah menjaga saudari-saudarinya. Ia berkata: Rasulullah ﷺ mengejar musuh hingga sampai di Hamra'' al-Asad. Demikian pula Ibnu Lahi''ah meriwayatkannya, dengan sanadnya, dari ''Urwah bin az-Zubair.'
+  - kind: text
+    folded: false
+    page: 49
+    quran_refs: []
+    text_ar: 'وقال محمد بن إسحاق في مغازيه: وكان يوم أحد يوم السبت النصف من شوال فلما كان الغد من يوم الأحد لست عشرة ليلة مضت من شوال أذّن مؤذن رسول الله ﷺ في الناس بطلب العدوّ وأذّن مؤذنه ألاّ يخرجنّ أحد إلا من حضر يومنا بالأمس، فكلمه جابر بن عبد الله فأذن له. قال ابن إسحاق: وإنما خرج رسول الله ﷺ مرهبا للعدوّ ليبلغهم أنه خرج في طلبهم ليظنوا به قوة وأن الّذي أصابهم لم يوهنهم عن عدوّهم. قال ابن إسحاق رحمه الله: فحدثني عبد الله بن خارجة بن زيد بن ثابت عن أبى السائب مولى عائشة بنت عثمان أن رجلا من بنى عبد الأشهل قال: شهدت أحدا أنا وأخ لي فرجعنا جريحين، فلما أذّن مؤذن رسول الله ﷺ بالخروج في طلب العدو قلت لأخى وقال لي: أتفوتنا غزوة مع رسول الله ﷺ؟ والله ما لنا من دابة نركبها وما منّا إلا جريح ثقيل، فخرجنا مع رسول الله ﷺ وكنت أيسر جرحا منه، فكان إذا غلب حملته عقبة ومشى عقبة حتى انتهينا الى ما انتهى اليه المسلمون. قال ابن إسحاق: فخرج رسول الله ﷺ حتى انتهى الى حمراء الأسد وهي من المدينة على ثمانية أميال فأقام بها الاثنين والثلاثاء والأربعاء ثم رجع الى المدينة. قال ابن هشام: وقد كان استعمل على المدينة ابن أم مكتوم.'
+    text:
+      fr: 'Muḥammad ibn Isḥāq dit dans ses Maghāzī : le jour d''Uḥud fut le samedi, à la mi-shawwāl. Le lendemain, le dimanche, seize nuits de shawwāl étant passées, le crieur du Messager d''Allah ﷺ appela les gens à poursuivre l''ennemi, et son crieur annonça que ne devait sortir que celui qui avait été présent la veille. Jābir ibn ʿAbd Allāh lui parla, et il lui donna la permission. Ibn Isḥāq dit : le Messager d''Allah ﷺ ne sortit que pour effrayer l''ennemi, afin qu''il leur parvînt qu''il était sorti à leur poursuite, qu''ils lui supposent de la force, et que ce qui les avait atteints ne les avait pas affaiblis face à leur ennemi.
+
+
+        Ibn Isḥāq rapporte, avec sa chaîne, d''Abū as-Sāʾib, qu''un homme des Banū ʿAbd al-Ashhal dit : j''assistai à Uḥud, moi et un frère à moi, et nous revînmes blessés tous deux. Quand le crieur du Messager d''Allah ﷺ annonça la sortie à la poursuite de l''ennemi, je dis à mon frère, et il me dit : « Une expédition avec le Messager d''Allah ﷺ nous échapperait-elle ? Par Allah, nous n''avons pas de monture à chevaucher, et chacun de nous est gravement blessé. » Nous sortîmes avec le Messager d''Allah ﷺ. J''étais moins blessé que lui. Quand il était à bout, je le portais une étape, et il marchait une étape, jusqu''à ce que nous arrivâmes là où étaient arrivés les musulmans.
+
+
+        Ibn Isḥāq dit : le Messager d''Allah ﷺ sortit jusqu''à Ḥamrāʾ al-Asad, qui est à huit milles de Médine. Il y resta le lundi, le mardi et le mercredi, puis il revint à Médine. Ibn Hishām dit : il avait préposé à Médine Ibn Umm Maktūm.'
+      en: 'Muhammad ibn Ishaq said in his Maghazi: the day of Uhud was Saturday, in the middle of Shawwal. On the next day, Sunday, when sixteen nights of Shawwal had passed, the crier of the Messenger of Allah ﷺ called the people to pursue the enemy, and his crier announced that none should go out but the one who had been present the day before. Jabir ibn ''Abd Allah spoke to him, and he gave him permission. Ibn Ishaq said: the Messenger of Allah ﷺ only went out to frighten the enemy, so that it would reach them that he had gone out in pursuit of them, that they would suppose him to have strength, and that what had struck them had not weakened them before their enemy.
+
+
+        Ibn Ishaq reported, with his chain, from Abu as-Sa''ib, that a man of the Banu ''Abd al-Ashhal said: I was present at Uhud, I and a brother of mine, and we came back both wounded. When the crier of the Messenger of Allah ﷺ announced the going out in pursuit of the enemy, I said to my brother, and he said to me: "Shall an expedition with the Messenger of Allah ﷺ escape us? By Allah, we have no mount to ride, and there is none of us but is badly wounded." We went out with the Messenger of Allah ﷺ. I was less wounded than he. When he was overcome, I carried him for a stage and he walked for a stage, until we came to where the Muslims had come.
+
+
+        Ibn Ishaq said: the Messenger of Allah ﷺ went out until he came to Hamra'' al-Asad, which is eight miles from Medina. He stayed there Monday, Tuesday and Wednesday, then he went back to Medina. Ibn Hisham said: he had put Ibn Umm Maktum in charge of Medina.'
+      id: 'Muhammad bin Ishaq berkata dalam Maghazi-nya: hari Uhud adalah hari Sabtu, pertengahan Syawal. Keesokan harinya, hari Ahad, ketika enam belas malam Syawal telah berlalu, penyeru Rasulullah ﷺ menyerukan kepada orang-orang untuk mengejar musuh, dan penyerunya mengumumkan agar tidak keluar kecuali yang hadir kemarin. Jabir bin ''Abdullah berbicara kepadanya, maka beliau memberinya izin. Ibnu Ishaq berkata: Rasulullah ﷺ keluar hanyalah untuk menggentarkan musuh, agar sampai kepada mereka bahwa beliau keluar mengejar mereka, agar mereka menyangka beliau memiliki kekuatan, dan bahwa apa yang menimpa mereka tidak melemahkan mereka terhadap musuh.
+
+
+        Ibnu Ishaq meriwayatkan, dengan sanadnya, dari Abu as-Sa''ib, bahwa seorang laki-laki Bani ''Abd al-Asyhal berkata: aku ikut serta di Uhud, aku dan seorang saudaraku, dan kami kembali dalam keadaan terluka. Ketika penyeru Rasulullah ﷺ mengumumkan keluar mengejar musuh, aku berkata kepada saudaraku, dan ia berkata kepadaku: "Apakah kita akan luput dari suatu peperangan bersama Rasulullah ﷺ? Demi Allah, kita tidak punya tunggangan untuk dikendarai, dan tidak seorang pun dari kita melainkan terluka parah." Maka kami keluar bersama Rasulullah ﷺ. Lukaku lebih ringan daripada lukanya. Apabila ia tidak kuat, aku menggendongnya satu tahap dan ia berjalan satu tahap, hingga kami sampai di tempat yang dicapai kaum muslimin.
+
+
+        Ibnu Ishaq berkata: Rasulullah ﷺ keluar hingga sampai di Hamra'' al-Asad, yang berjarak delapan mil dari Madinah. Beliau tinggal di sana hari Senin, Selasa, dan Rabu, kemudian kembali ke Madinah. Ibnu Hisyam berkata: beliau telah menugaskan Ibnu Ummi Maktum atas Madinah.'
+  quiz:
+  - block: 0
+    question:
+      ar: من أذن له بالخروج إلى حمراء الأسد؟
+      fr: Qui pouvait partir pour Ḥamrāʾ al-Asad ?
+      en: Who was allowed to set out for Hamra' al-Asad?
+      id: Siapa yang boleh berangkat ke Hamra' al-Asad?
+    options:
+      ar:
+      - من شهد القتال
+      - كل أهل المدينة
+      - من لم يجرح
+      - المهاجرون وحدهم
+      fr:
+      - Ceux qui avaient assisté au combat
+      - Tous les gens de Médine
+      - Ceux qui n'étaient pas blessés
+      - Les émigrés seulement
+      en:
+      - Those who had been present at the fight
+      - All the people of Medina
+      - Those who were not wounded
+      - Only the emigrants
+      id:
+      - Yang ikut serta dalam pertempuran
+      - Semua penduduk Madinah
+      - Yang tidak terluka
+      - Hanya kaum Muhajirin
+  - block: 1
+    question:
+      ar: ماذا فعل الرجل بأخيه الجريح إذا غلب؟
+      fr: Que faisait l'homme quand son frère blessé était à bout ?
+      en: What did the man do when his wounded brother was overcome?
+      id: Apa yang dilakukan laki-laki itu ketika saudaranya yang terluka tidak kuat?
+    options:
+      ar:
+      - حمله عقبة
+      - تركه في الطريق
+      - أركبه جملا
+      - رجع به إلى المدينة
+      fr:
+      - Il le portait une étape
+      - Il le laissait en route
+      - Il le mettait sur un chameau
+      - Il le ramenait à Médine
+      en:
+      - He carried him for a stage
+      - He left him on the road
+      - He put him on a camel
+      - He took him back to Medina
+      id:
+      - Menggendongnya satu tahap
+      - Meninggalkannya di jalan
+      - Menaikkannya ke unta
+      - Membawanya pulang ke Madinah
+  - block: 1
+    question:
+      ar: كم تبعد حمراء الأسد عن المدينة؟
+      fr: À quelle distance de Médine est Ḥamrāʾ al-Asad ?
+      en: How far is Hamra' al-Asad from Medina?
+      id: Berapa jarak Hamra' al-Asad dari Madinah?
+    options:
+      ar:
+      - ثمانية أميال
+      - ميل واحد
+      - ثلاثون ميلا
+      - مائة ميل
+      fr:
+      - Huit milles
+      - Un mille
+      - Trente milles
+      - Cent milles
+      en:
+      - Eight miles
+      - One mile
+      - Thirty miles
+      - A hundred miles
+      id:
+      - Delapan mil
+      - Satu mil
+      - Tiga puluh mil
+      - Seratus mil
+- id: hamra.05
+  title:
+    ar: معبد الخزاعي وأبو سفيان
+    fr: Maʿbad al-Khuzāʿī et Abū Sufyān
+    en: Ma'bad al-Khuza'i and Abu Sufyan
+    id: Ma'bad al-Khuza'i dan Abu Sufyan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 49
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: حدثني عبد الله بن أبى بكر معبد بن أبى معبد الخزاعي وكانت خزاعة مسلمهم وكافرهم عيبة رسول الله ﷺ بتهامة صفقتهم معه لا يخفون عنه شيئا كان بها، ومعبد يومئذ مشرك مرّ برسول الله ﷺ وهو مقيم بحمراء الأسد فقال: يا محمد أما والله لقد عز علينا ما أصابك في أصحابك ولوددنا أن الله عافاك فيهم، ثم خرج من عند رسول الله ﷺ بحمراء الأسد حتى لقي أبا سفيان ابن حرب ومن معه بالروحاء وقد أجمعوا الرجعة الى رسول الله ﷺ وأصحابه وقالوا: أصبنا حد أصحابه وقادتهم وأشرافهم ثم نرجع قبل أن نستأصلهم لنكرّن على بقيتهم فلنفرغن منهم. فلما رأى أبو سفيان معبدا قال: ما وراءك يا معبد؟ قال: محمد قد خرج في أصحابه يطلبكم في جمع لم أر مثله قط يتحرقون عليكم تحرقا، قد اجتمع معه من كان تخلف عنه في يومكم وندموا على ما صنعوا، فيهم من الحنق عليكم شيء لم أر مثله قط. قال ويلك ما تقول؟ قال: والله ما أراك ترتحل حتى ترى نواصي الخيل. قال فو الله لقد أجمعنا الكرّة عليهم لنستأصل شأفتهم، قال فانى أنهاك عن ذلك، والله لقد حملني ما رأيت على أن قلت فيه أبياتا من شعر. قال وما قلت؟ قال قلت:'
+    text:
+      fr: 'Ibn Isḥāq dit : ʿAbd Allāh ibn Abī Bakr m''a rapporté au sujet de Maʿbad ibn Abī Maʿbad al-Khuzāʿī. Les Khuzāʿa, musulmans et mécréants, étaient les confidents du Messager d''Allah ﷺ dans la Tihāma ; leur pacte était avec lui, et ils ne lui cachaient rien de ce qui s''y passait. Maʿbad, alors polythéiste, passa près du Messager d''Allah ﷺ, qui se tenait à Ḥamrāʾ al-Asad, et dit : « Ô Muḥammad, par Allah, ce qui t''a atteint en tes compagnons nous a été pénible, et nous aurions aimé qu''Allah t''en préservât. » Puis il quitta le Messager d''Allah ﷺ, à Ḥamrāʾ al-Asad, et rencontra Abū Sufyān ibn Ḥarb et ceux qui étaient avec lui, à ar-Rawḥāʾ. Ils avaient décidé de revenir vers le Messager d''Allah ﷺ et ses compagnons et disaient : « Nous avons atteint le tranchant de ses compagnons, leurs chefs et leurs nobles, puis nous reviendrions avant de les avoir extirpés ? Chargeons ce qui reste d''eux et finissons-en. »
+
+
+        Quand Abū Sufyān vit Maʿbad, il dit : « Qu''y a-t-il derrière toi, ô Maʿbad ? » Il dit : « Muḥammad est sorti avec ses compagnons à votre recherche, avec une foule dont je n''ai jamais vu la pareille, brûlant de colère contre vous. Se sont joints à lui ceux qui étaient restés en arrière le jour où vous vous êtes battus, et ils regrettent ce qu''ils ont fait. Il y a en eux une rage contre vous dont je n''ai jamais vu la pareille. » Il dit : « Malheur à toi, que dis-tu ? » Il dit : « Par Allah, je ne crois pas que tu lèveras le camp avant de voir les toupets des chevaux. » Il dit : « Par Allah, nous avons décidé de les charger de nouveau pour les extirper. » Il dit : « Je t''interdis cela. Par Allah, ce que j''ai vu m''a poussé à dire là-dessus des vers. » Il dit : « Et qu''as-tu dit ? » Il dit : j''ai dit :'
+      en: 'Ibn Ishaq said: ''Abd Allah ibn Abi Bakr reported to me about Ma''bad ibn Abi Ma''bad al-Khuza''i. The Khuza''a, Muslims and disbelievers, were the confidants of the Messenger of Allah ﷺ in the Tihama; their pact was with him, and they hid nothing from him of what happened there. Ma''bad, who was then a polytheist, passed by the Messenger of Allah ﷺ while he was staying at Hamra'' al-Asad and said: "O Muhammad, by Allah, what has struck you in your companions has been hard on us, and we would have loved that Allah had spared you in them." Then he left the Messenger of Allah ﷺ at Hamra'' al-Asad and met Abu Sufyan ibn Harb and those with him at ar-Rawha''. They had resolved to go back to the Messenger of Allah ﷺ and his companions and were saying: "We have struck the edge of his companions, their leaders and their nobles, then shall we go back before rooting them out? Let us charge what is left of them and be done with them."
+
+
+        When Abu Sufyan saw Ma''bad, he said: "What is behind you, O Ma''bad?" He said: "Muhammad has come out with his companions seeking you, in a throng the like of which I have never seen, burning with anger against you. Those who had stayed behind on the day you fought have gathered to him, and they regret what they did. There is in them a rage against you the like of which I have never seen." He said: "Woe to you, what are you saying?" He said: "By Allah, I do not think you will break camp before you see the forelocks of the horses." He said: "By Allah, we have resolved to charge them again to root them out." He said: "I forbid you that. By Allah, what I saw moved me to say some verses of poetry on it." He said: "And what did you say?" He said: I said:'
+      id: 'Ibnu Ishaq berkata: ''Abdullah bin Abi Bakr menceritakan kepadaku tentang Ma''bad bin Abi Ma''bad al-Khuza''i. Khuza''ah, yang muslim maupun yang kafir, adalah tempat menyimpan rahasia Rasulullah ﷺ di Tihamah; perjanjian mereka bersamanya, dan mereka tidak menyembunyikan darinya sesuatu pun yang terjadi di sana. Ma''bad, yang pada hari itu musyrik, melewati Rasulullah ﷺ yang sedang tinggal di Hamra'' al-Asad dan berkata: "Wahai Muhammad, demi Allah, sungguh berat bagi kami apa yang menimpamu pada sahabat-sahabatmu, dan kami ingin seandainya Allah menyelamatkanmu pada mereka." Kemudian ia meninggalkan Rasulullah ﷺ di Hamra'' al-Asad hingga bertemu Abu Sufyan bin Harb dan orang-orang yang bersamanya di ar-Rauha''. Mereka telah sepakat untuk kembali kepada Rasulullah ﷺ dan para sahabatnya, dan berkata: "Kita telah mengenai ketajaman sahabat-sahabatnya, para pemimpin dan bangsawan mereka, lalu apakah kita pulang sebelum menumpas mereka? Marilah kita menyerang sisa mereka dan menyelesaikan mereka."
+
+
+        Ketika Abu Sufyan melihat Ma''bad, ia berkata: "Apa kabar di belakangmu, wahai Ma''bad?" Ia berkata: "Muhammad telah keluar bersama sahabat-sahabatnya mencari kalian, dengan kumpulan yang belum pernah kulihat seperti itu, terbakar amarah terhadap kalian. Telah bergabung dengannya orang-orang yang tertinggal pada hari kalian berperang, dan mereka menyesali apa yang mereka perbuat. Pada mereka ada kegeraman terhadap kalian yang belum pernah kulihat seperti itu." Ia berkata: "Celaka engkau, apa yang engkau katakan?" Ia berkata: "Demi Allah, aku tidak mengira engkau akan berangkat sebelum melihat ubun-ubun kuda." Ia berkata: "Demi Allah, sungguh kami telah sepakat menyerang mereka lagi untuk menumpas mereka." Ia berkata: "Aku melarangmu dari itu. Demi Allah, apa yang kulihat telah mendorongku mengucapkan beberapa bait syair tentangnya." Ia berkata: "Dan apa yang engkau ucapkan?" Ia berkata: aku mengucapkan:'
+  - kind: variant
+    folded: true
+    page: 50
+    quran_refs: []
+    text_ar: كادت تهدّ من الأصوات راحلتي / إذ سالت الأرض بالجرد الأبابيل تردى بأسد كرام لا تنابلة / عند اللقاء ولا ميل معازيل فظلت عدوا أظن الأرض مائلة / لما سموا برئيس غير مخذول فقلت ويل ابن حرب من لقائكم / إذا تغطمطت البطحاء بالجيل إني نذير لأهل البسل ضاحية / لكل ذي اربة منهم ومعقول من جيش أحمد لا وخش قنابله / وليس يوصف ما أنذرت بالقيل
+    text:
+      fr: 'Ma monture faillit s''effondrer sous le bruit, / quand la terre ruissela de chevaux à poil ras, en bandes,
+
+
+        galopant avec de nobles lions, qui ne sont pas des nains / à la rencontre, ni vacillants, ni sans armes.
+
+
+        Je me mis à courir, croyant que la terre penchait, / quand ils s''élevèrent avec un chef qu''on n''abandonne pas.
+
+
+        Et je dis : malheur à Ibn Ḥarb de votre rencontre, / quand la plaine mugira de la multitude !
+
+
+        J''avertis les gens du sanctuaire, au grand jour, / tout homme d''entre eux qui a du jugement et de la raison,
+
+
+        d''une armée d''Aḥmad dont les escadrons ne sont pas vils ; / et ce dont j''avertis ne se décrit pas par des paroles.'
+      en: 'My mount almost collapsed from the noise, / when the earth streamed with short-haired horses in droves,
+
+
+        galloping with noble lions, who are not dwarfs / at the encounter, nor unsteady, nor unarmed.
+
+
+        I began to run, thinking that the earth was tilting, / when they rose up with a chief who is not forsaken.
+
+
+        And I said: woe to Ibn Harb from meeting you, / when the plain roars with the multitude!
+
+
+        I warn the people of the sanctuary, in broad day, / every man of them who has judgment and reason,
+
+
+        of an army of Ahmad whose squadrons are not base; / and what I warn of cannot be described by words.'
+      id: 'Hampir saja tungganganku roboh karena suara-suara itu, / ketika bumi dialiri kuda-kuda berbulu pendek berkelompok-kelompok,
+
+
+        berlari membawa singa-singa mulia, bukan orang kerdil / saat pertemuan, bukan yang goyah, bukan pula yang tanpa senjata.
+
+
+        Aku pun mulai berlari, mengira bumi miring, / ketika mereka bangkit dengan pemimpin yang tidak ditelantarkan.
+
+
+        Dan aku berkata: celaka Ibnu Harb karena bertemu kalian, / ketika dataran bergemuruh oleh orang banyak!
+
+
+        Aku memberi peringatan kepada penduduk tanah suci, terang-terangan, / setiap orang di antara mereka yang memiliki akal dan pikiran,
+
+
+        akan pasukan Ahmad yang kelompok-kelompok kudanya tidak hina; / dan apa yang kuperingatkan tidak terlukiskan dengan kata-kata.'
+  - kind: text
+    folded: false
+    page: 50
+    quran_refs:
+    - 3:173
+    text_ar: 'قال فثنى ذلك أبا سفيان ومن معه. ومرّ به ركب من عبد القيس فقال: أين تريدون؟ قالوا المدينة، قال: ولم؟ قالوا نريد الميرة؟ قال: فهل أنتم مبلغون عنى محمدا رسالة أرسلكم بها اليه واحمل لكم ابلكم هذه غدا زبيبا بعكاظ إذا وافيتموها؟ قالوا: نعم. قال: فإذا وافيتموه فأخبروه انا قد أجمعنا السير اليه والى أصحابه لنستأصل بقيتهم. فمر الركب برسول الله ﷺ وهو بحمراء الأسد فأخبروه بالذي قال أبو سفيان، فقال: ﴿حَسْبُنَا اللهُ وَنِعْمَ الْوَكِيلُ﴾. وكذا قال الحسن البصري.'
+    text:
+      fr: 'Il dit : cela détourna Abū Sufyān et ceux qui étaient avec lui. Des cavaliers des ʿAbd al-Qays passèrent près de lui. Il dit : « Où voulez-vous aller ? » Ils dirent : « À Médine. » Il dit : « Et pourquoi ? » Ils dirent : « Nous voulons des vivres. » Il dit : « Transmettrez-vous de ma part à Muḥammad un message dont je vous chargerai ? Et je chargerai demain ces chameaux qui sont à vous de raisins secs à ʿUkāẓ, quand vous y arriverez. » Ils dirent : « Oui. » Il dit : « Quand vous arriverez à lui, informez-le que nous avons décidé de marcher vers lui et vers ses compagnons pour extirper ce qui reste d''eux. » Les cavaliers passèrent près du Messager d''Allah ﷺ, à Ḥamrāʾ al-Asad, et l''informèrent de ce qu''avait dit Abū Sufyān. Il dit : {Allah nous suffit, et quel excellent garant !} Al-Ḥasan al-Baṣrī a dit de même.'
+      en: 'He said: that turned back Abu Sufyan and those with him. Some riders of the ''Abd al-Qays passed by him. He said: "Where do you want to go?" They said: "To Medina." He said: "And why?" They said: "We want provisions." He said: "Will you convey from me to Muhammad a message that I will send you with? And I will load these camels of yours tomorrow with raisins at ''Ukaz, when you come there." They said: "Yes." He said: "When you come to him, tell him that we have resolved to march to him and to his companions to root out what is left of them." The riders passed by the Messenger of Allah ﷺ at Hamra'' al-Asad and told him what Abu Sufyan had said. He said: {Allah is enough for us, and what an excellent guardian!} Al-Hasan al-Basri said likewise.'
+      id: 'Ia berkata: hal itu memalingkan Abu Sufyan dan orang-orang yang bersamanya. Lewatlah padanya serombongan pengendara dari ''Abd al-Qais. Ia berkata: "Ke mana kalian hendak pergi?" Mereka berkata: "Ke Madinah." Ia berkata: "Untuk apa?" Mereka berkata: "Kami menginginkan bahan makanan." Ia berkata: "Maukah kalian menyampaikan dariku kepada Muhammad sebuah pesan yang kukirimkan dengan kalian? Dan aku akan memuati unta-unta kalian ini besok dengan kismis di ''Ukazh, apabila kalian sampai di sana." Mereka berkata: "Ya." Ia berkata: "Apabila kalian sampai kepadanya, beri tahukanlah kepadanya bahwa kami telah sepakat berjalan menuju kepadanya dan sahabat-sahabatnya untuk menumpas sisa mereka." Rombongan itu melewati Rasulullah ﷺ di Hamra'' al-Asad dan memberitahukan kepadanya apa yang dikatakan Abu Sufyan. Beliau berkata: {Cukuplah Allah bagi kami, dan Dia sebaik-baik pelindung}. Demikian pula kata al-Hasan al-Bashri.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا كان دين معبد يومئذ؟
+      fr: Qu'était Maʿbad, ce jour-là ?
+      en: What was Ma'bad on that day?
+      id: Apa agama Ma'bad pada hari itu?
+    options:
+      ar:
+      - كان مشركا
+      - كان مسلما
+      - كان يهوديا
+      - كان نصرانيا
+      fr:
+      - Polythéiste
+      - Musulman
+      - Juif
+      - Chrétien
+      en:
+      - A polytheist
+      - A Muslim
+      - A Jew
+      - A Christian
+      id:
+      - Musyrik
+      - Muslim
+      - Yahudi
+      - Nasrani
+  - block: 0
+    question:
+      ar: ماذا أراد أبو سفيان لما لقيه معبد؟
+      fr: Que voulait Abū Sufyān quand Maʿbad le rencontra ?
+      en: What did Abu Sufyan want when Ma'bad met him?
+      id: Apa yang diinginkan Abu Sufyan ketika Ma'bad menemuinya?
+    options:
+      ar:
+      - أن يرجع إلى المسلمين ليستأصلهم
+      - أن يصالحهم
+      - أن يفدي الأسرى
+      - أن يدفن قتلاه
+      fr:
+      - Revenir contre les musulmans pour les extirper
+      - Faire la paix avec eux
+      - Racheter les captifs
+      - Enterrer ses morts
+      en:
+      - To go back against the Muslims to root them out
+      - To make peace with them
+      - To ransom the captives
+      - To bury his slain
+      id:
+      - Kembali menyerang kaum muslimin untuk menumpas mereka
+      - Berdamai dengan mereka
+      - Menebus tawanan
+      - Menguburkan orang-orangnya
+  - block: 2
+    question:
+      ar: بم وعد أبو سفيان ركب عبد القيس؟
+      fr: Que promit Abū Sufyān aux cavaliers des ʿAbd al-Qays ?
+      en: What did Abu Sufyan promise the riders of 'Abd al-Qays?
+      id: Apa yang dijanjikan Abu Sufyan kepada rombongan 'Abd al-Qais?
+    options:
+      ar:
+      - زبيبا بعكاظ
+      - ذهبا بمكة
+      - سيوفا
+      - خيلا
+      fr:
+      - Des raisins secs à ʿUkāẓ
+      - De l'or à La Mecque
+      - Des sabres
+      - Des chevaux
+      en:
+      - Raisins at 'Ukaz
+      - Gold in Mecca
+      - Swords
+      - Horses
+      id:
+      - Kismis di 'Ukazh
+      - Emas di Makkah
+      - Pedang
+      - Kuda
+- id: hamra.06
+  title:
+    ar: حسبنا الله ونعم الوكيل
+    fr: « Allah nous suffit »
+    en: '"Allah is enough for us"'
+    id: '"Cukuplah Allah bagi kami"'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 50
+    quran_refs:
+    - 3:172
+    text_ar: 'وقد قال البخاري حدثنا أحمد بن يونس أراه قال حدثنا أبو بكر عن أبى حصين عن أبى الضحى عن ابن عباس: حسبنا الله ونعم الوكيل قالها إبراهيم عليه السلام حين ألقى في النار وقالها محمد ﷺ حين قالوا ان الناس قد جمعوا لكم فاخشوهم فزادهم ايمانا وقالوا حسبنا الله ونعم الوكيل. تفرد بروايته البخاري وقد قال البخاري: حدثنا محمد بن سلام حدثنا أبو معاوية عن هشام عن أبيه عن عائشة رضي الله عنها ﴿الَّذِينَ اِسْتَجابُوا لِلّهِ وَالرَّسُولِ مِنْ بَعْدِ ما أَصابَهُمُ الْقَرْحُ لِلَّذِينَ أَحْسَنُوا مِنْهُمْ وَاِتَّقَوْا أَجْرٌ عَظِيمٌ﴾ قالت لعروة: يا ابن أختى كان أبواك منهم الزبير وأبو بكر رضي الله عنهما لما أصاب رسول الله ﷺ ما أصاب يوم أحد وانصرف عنه المشركون خاف أن يرجعوا فقال من يذهب في أثرهم. فانتدب منهم سبعون رجلا فيهم أبو بكر والزبير. هكذا رواه البخاري'
+    text:
+      fr: 'Al-Bukhārī rapporte, avec sa chaîne, d''Ibn ʿAbbās : « Allah nous suffit, et quel excellent garant ! » : Ibrāhīm, sur lui la paix, l''a dit quand il fut jeté dans le feu, et Muḥammad ﷺ l''a dit quand on dit : « Les gens se sont rassemblés contre vous, craignez-les donc. » Cela accrut leur foi, et ils dirent : « Allah nous suffit, et quel excellent garant ! » Al-Bukhārī est seul à le rapporter.
+
+
+        Al-Bukhārī rapporte, avec sa chaîne, de ʿĀʾisha, qu''Allah l''agrée, au sujet de : {Ceux qui ont répondu à Allah et au Messager après que la blessure les eut atteints : pour ceux d''entre eux qui ont bien agi et se sont prémunis, une immense récompense}. Elle dit à ʿUrwa : « Ô fils de ma sœur, tes deux pères étaient d''entre eux, az-Zubayr et Abū Bakr, qu''Allah les agrée. Quand le Messager d''Allah ﷺ fut atteint de ce qui l''atteignit le jour d''Uḥud et que les polythéistes s''en allèrent loin de lui, il craignit qu''ils ne revinssent. Il dit : "Qui ira sur leurs traces ?" Soixante-dix hommes d''entre eux répondirent à l''appel, parmi lesquels Abū Bakr et az-Zubayr. » C''est ainsi que l''a rapporté al-Bukhārī.'
+      en: 'Al-Bukhari reported, with his chain, from Ibn ''Abbas: "Allah is enough for us, and what an excellent guardian!": Ibrahim, peace be upon him, said it when he was thrown into the fire, and Muhammad ﷺ said it when they said: "The people have gathered against you, so fear them." But it increased them in faith, and they said: "Allah is enough for us, and what an excellent guardian!" Al-Bukhari alone reported it.
+
+
+        Al-Bukhari reported, with his chain, from ''A''isha, may Allah be pleased with her, about: {Those who responded to Allah and the Messenger after the wound had struck them: for those of them who did good and were mindful, an immense reward}. She said to ''Urwa: "O son of my sister, your two fathers were among them, az-Zubayr and Abu Bakr, may Allah be pleased with them both. When there struck the Messenger of Allah ﷺ what struck him on the day of Uhud and the polytheists left him, he feared that they would come back. He said: ''Who will go on their tracks?'' Seventy men of them answered the call, among them Abu Bakr and az-Zubayr." So al-Bukhari reported it.'
+      id: 'Al-Bukhari meriwayatkan, dengan sanadnya, dari Ibnu ''Abbas: "Cukuplah Allah bagi kami, dan Dia sebaik-baik pelindung": Ibrahim, semoga keselamatan atasnya, mengucapkannya ketika dilemparkan ke dalam api, dan Muhammad ﷺ mengucapkannya ketika mereka berkata: "Orang-orang telah berkumpul untuk menyerang kalian, maka takutlah kepada mereka." Tetapi hal itu menambah iman mereka, dan mereka berkata: "Cukuplah Allah bagi kami, dan Dia sebaik-baik pelindung." Al-Bukhari sendirian meriwayatkannya.
+
+
+        Al-Bukhari meriwayatkan, dengan sanadnya, dari ''A''isyah, semoga Allah meridainya, tentang: {Orang-orang yang memenuhi seruan Allah dan Rasul setelah luka menimpa mereka: bagi orang-orang yang berbuat baik di antara mereka dan bertakwa, pahala yang besar}. Ia berkata kepada ''Urwah: "Wahai anak saudariku, kedua ayahmu termasuk mereka, az-Zubair dan Abu Bakr, semoga Allah meridai keduanya. Ketika menimpa Rasulullah ﷺ apa yang menimpanya pada hari Uhud dan orang-orang musyrik pergi meninggalkannya, beliau khawatir mereka kembali. Beliau berkata: ''Siapa yang pergi mengikuti jejak mereka?'' Maka tujuh puluh orang dari mereka menyambut seruan itu, di antaranya Abu Bakr dan az-Zubair." Demikianlah al-Bukhari meriwayatkannya.'
+  - kind: chain
+    folded: true
+    page: 50
+    quran_refs:
+    - 3:172
+    text_ar: 'وقد رواه مسلم مختصرا من وجه عن هشام وهكذا رواه سعيد بن منصور وأبو بكر الحميدي جميعا عن سفيان بن عيينة. وأخرجه ابن ماجة من طريقه عن هشام بن عروة به. ورواه الحاكم في مستدركه من طريق أبى سعيد عن هشام ابن عروة به ورواه من حديث السدي عن عروة وقال في كل منهما صحيح ولم يخرجاه. كذا قال. وهذا السياق غريب جدا فان المشهور عند أصحاب المغازي ان الذين خرجوا مع رسول الله ﷺ الى حمراء الأسد كل من شهد أحدا وكانوا سبعمائة كما تقدم قتل منهم سبعون وبقي الباقون. وقد روى ابن جرير من طريق العوفيّ عن ابن عباس قال: ان الله قذف في قلب أبى سفيان الرعب يوم أحد بعد الّذي كان منه فرجع الى مكة وكانت وقعة أحد في شوال وكان التجار يقدمون في ذي القعدة المدينة فينزلون ببدر الصغرى في كل سنة مرة وانهم قدموا بعد وقعة أحد وكان أصاب المسلمين القرح واشتكوا ذلك الى رسول الله ﷺ واشتد عليهم الّذي أصابهم وإن رسول الله ﷺ ندب الناس لينطلقوا بهم ويتبعوا ما كانوا متبعين وقال لنا ترتحلون الآن فتأتون الحج ولا يقدرون على مثلها حتى عام قابل فجاء الشيطان يخوف أولياءه فقال ان الناس قد جمعوا لكم فأبى عليه الناس أن يتبعوه فقال أنى ذاهب وإن لم يتبعني أحد فانتدب معه أبو بكر وعمر وعثمان وعلى وطلحة والزبير وسعد وعبد الرحمن بن عوف وأبو عبيدة وابن مسعود وحذيفة في سبعين رجلا فساروا في طلب أبى سفيان حتى بلغوا الصفراء فأنزل الله ﴿الَّذِينَ اِسْتَجابُوا لِلّهِ وَالرَّسُولِ مِنْ بَعْدِ ما أَصابَهُمُ الْقَرْحُ لِلَّذِينَ أَحْسَنُوا مِنْهُمْ وَاِتَّقَوْا أَجْرٌ عَظِيمٌ﴾ وهذا غريب أيضا'
+    text:
+      fr: 'Muslim le rapporte en abrégé, avec sa chaîne, et Saʿīd ibn Manṣūr, Abū Bakr al-Ḥumaydī et Ibn Māja le rapportent aussi, avec leur chaîne. Al-Ḥākim le rapporte dans son Mustadrak par deux voies et dit de chacune : « authentique, et ils ne l''ont pas rapporté tous deux ». C''est ce qu''il a dit. Ce récit est très gharīb, car ce qui est connu chez les auteurs des Maghāzī, c''est que ceux qui sortirent avec le Messager d''Allah ﷺ vers Ḥamrāʾ al-Asad étaient tous ceux qui avaient assisté à Uḥud. Ils étaient sept cents, comme il a précédé ; soixante-dix d''entre eux furent tués, et les autres restèrent.
+
+
+        Ibn Jarīr rapporte, avec sa chaîne, d''Ibn ʿAbbās, qui dit : Allah jeta l''effroi dans le cœur d''Abū Sufyān, le jour d''Uḥud, après ce qu''il avait fait, et il revint à La Mecque. La bataille d''Uḥud eut lieu en shawwāl, et les marchands venaient à Médine en dhū al-qaʿda et campaient à Badr aṣ-Ṣughrā, une fois chaque année. Ils vinrent après la bataille d''Uḥud, alors que les musulmans avaient été atteints de blessures ; ils s''en plaignirent au Messager d''Allah ﷺ, et ce qui les avait atteints leur fut dur. Le Messager d''Allah ﷺ appela les gens à partir et à suivre ce qu''ils suivaient, et il nous dit [le texte porte « lanā », lire : innamā] : « Vous partez maintenant et vous viendrez au pèlerinage ; ils ne pourront rien de semblable avant l''année prochaine. » Le diable vint effrayer ses alliés et dit : « Les gens se sont rassemblés contre vous. » Les gens refusèrent de le suivre. Il dit : « Je pars, même si personne ne me suit. » Répondirent à son appel Abū Bakr, ʿUmar, ʿUthmān, ʿAlī, Ṭalḥa, az-Zubayr, Saʿd, ʿAbd ar-Raḥmān ibn ʿAwf, Abū ʿUbayda, Ibn Masʿūd et Ḥudhayfa, parmi soixante-dix hommes. Ils marchèrent à la recherche d''Abū Sufyān jusqu''à aṣ-Ṣafrāʾ. Allah fit alors descendre : {Ceux qui ont répondu à Allah et au Messager après que la blessure les eut atteints : pour ceux d''entre eux qui ont bien agi et se sont prémunis, une immense récompense}. Cela est gharīb aussi.'
+      en: 'Muslim reported it in brief, with his chain, and Sa''id ibn Mansur, Abu Bakr al-Humaydi and Ibn Maja also reported it, with their chain. Al-Hakim reported it in his Mustadrak by two routes and said of each: "authentic, and the two did not report it". So he said. This account is very gharib, for what is well known with the authors of the Maghazi is that those who went out with the Messenger of Allah ﷺ to Hamra'' al-Asad were all who had been present at Uhud. They were seven hundred, as has preceded; seventy of them were killed, and the rest remained.
+
+
+        Ibn Jarir reported, with his chain, from Ibn ''Abbas, who said: Allah cast dread into the heart of Abu Sufyan on the day of Uhud, after what he had done, and he went back to Mecca. The battle of Uhud was in Shawwal, and the merchants used to come to Medina in Dhu al-Qa''da and camp at Badr as-Sughra once every year. They came after the battle of Uhud, when the Muslims had been struck by wounds; they complained of that to the Messenger of Allah ﷺ, and what had struck them was hard on them. The Messenger of Allah ﷺ called the people to set out and to follow what they were following, and he said to us [the text has "lana", read: innama]: "You set out now and you will come to the pilgrimage; they will not be capable of the like of it until next year." The devil came to frighten his allies and said: "The people have gathered against you." The people refused to follow him. He said: "I am going, even if no one follows me." There answered his call Abu Bakr, ''Umar, ''Uthman, ''Ali, Talha, az-Zubayr, Sa''d, ''Abd ar-Rahman ibn ''Awf, Abu ''Ubayda, Ibn Mas''ud and Hudhayfa, among seventy men. They marched in search of Abu Sufyan until they reached as-Safra''. Then Allah sent down: {Those who responded to Allah and the Messenger after the wound had struck them: for those of them who did good and were mindful, an immense reward}. This too is gharib.'
+      id: 'Muslim meriwayatkannya secara ringkas, dengan sanadnya, dan Sa''id bin Manshur, Abu Bakr al-Humaidi, dan Ibnu Majah juga meriwayatkannya, dengan sanad mereka. Al-Hakim meriwayatkannya dalam Mustadrak-nya melalui dua jalur dan berkata tentang masing-masing: "sahih, dan keduanya tidak meriwayatkannya". Demikianlah ia berkata. Riwayat ini sangat gharib, karena yang masyhur di kalangan penulis Maghazi ialah bahwa yang keluar bersama Rasulullah ﷺ ke Hamra'' al-Asad adalah semua yang ikut serta di Uhud. Mereka tujuh ratus orang, sebagaimana telah lalu; tujuh puluh dari mereka terbunuh dan selebihnya tetap hidup.
+
+
+        Ibnu Jarir meriwayatkan, dengan sanadnya, dari Ibnu ''Abbas, yang berkata: Allah melemparkan rasa gentar ke dalam hati Abu Sufyan pada hari Uhud, setelah apa yang ia lakukan, lalu ia kembali ke Makkah. Perang Uhud terjadi pada bulan Syawal, dan para pedagang biasa datang ke Madinah pada bulan Dzulqa''dah dan singgah di Badr ash-Shughra sekali setiap tahun. Mereka datang setelah perang Uhud, sedang kaum muslimin telah ditimpa luka; mereka mengadukan itu kepada Rasulullah ﷺ, dan berat bagi mereka apa yang menimpa mereka. Rasulullah ﷺ menyeru orang-orang untuk berangkat dan mengikuti apa yang dahulu mereka ikuti, dan beliau berkata kepada kami [teks memuat "lana", baca: innama]: "Kalian berangkat sekarang dan mendatangi haji; mereka tidak akan mampu melakukan yang seperti itu hingga tahun depan." Setan datang menakut-nakuti para pengikutnya dan berkata: "Orang-orang telah berkumpul untuk menyerang kalian." Maka orang-orang enggan mengikutinya. Beliau berkata: "Aku pergi, walaupun tidak seorang pun mengikutiku." Menyambut seruannya Abu Bakr, ''Umar, ''Utsman, ''Ali, Thalhah, az-Zubair, Sa''d, ''Abd ar-Rahman bin ''Auf, Abu ''Ubaidah, Ibnu Mas''ud, dan Hudzaifah, dalam tujuh puluh orang. Mereka berjalan mencari Abu Sufyan hingga sampai di ash-Shafra''. Maka Allah menurunkan: {Orang-orang yang memenuhi seruan Allah dan Rasul setelah luka menimpa mereka: bagi orang-orang yang berbuat baik di antara mereka dan bertakwa, pahala yang besar}. Ini juga gharib.'
+  quiz:
+  - block: 0
+    question:
+      ar: 'متى قال إبراهيم عليه السلام: حسبنا الله ونعم الوكيل؟'
+      fr: Quand Ibrāhīm, sur lui la paix, dit-il cette parole ?
+      en: When did Ibrahim, peace be upon him, say these words?
+      id: Kapan Ibrahim, semoga keselamatan atasnya, mengucapkannya?
+    options:
+      ar:
+      - حين ألقي في النار
+      - حين بنى الكعبة
+      - حين هاجر
+      - حين ولد إسماعيل
+      fr:
+      - Quand il fut jeté dans le feu
+      - En bâtissant la Kaʿba
+      - En émigrant
+      - À la naissance d'Ismāʿīl
+      en:
+      - When he was thrown into the fire
+      - When building the Ka'ba
+      - When he emigrated
+      - When Isma'il was born
+      id:
+      - Ketika dilemparkan ke dalam api
+      - Ketika membangun Ka'bah
+      - Ketika berhijrah
+      - Ketika Isma'il lahir
+  - block: 0
+    question:
+      ar: من أبوا عروة اللذان ذكرتهما عائشة؟
+      fr: Quels « deux pères » de ʿUrwa ʿĀʾisha mentionna-t-elle ?
+      en: Which "two fathers" of 'Urwa did 'A'isha mention?
+      id: Siapa "kedua ayah" 'Urwah yang disebut 'A'isyah?
+    options:
+      ar:
+      - الزبير وأبو بكر
+      - عمر وعثمان
+      - علي وطلحة
+      - سعد وأبو عبيدة
+      fr:
+      - Az-Zubayr et Abū Bakr
+      - ʿUmar et ʿUthmān
+      - ʿAlī et Ṭalḥa
+      - Saʿd et Abū ʿUbayda
+      en:
+      - Az-Zubayr and Abu Bakr
+      - '''Umar and ''Uthman'
+      - '''Ali and Talha'
+      - Sa'd and Abu 'Ubayda
+      id:
+      - Az-Zubair dan Abu Bakr
+      - '''Umar dan ''Utsman'
+      - '''Ali dan Thalhah'
+      - Sa'd dan Abu 'Ubaidah
+  - block: 0
+    question:
+      ar: كم رجلا انتدب عند البخاري؟
+      fr: Combien d'hommes répondirent à l'appel, selon al-Bukhārī ?
+      en: How many men answered the call, according to al-Bukhari?
+      id: Berapa orang yang menyambut seruan itu menurut al-Bukhari?
+    options:
+      ar:
+      - سبعون
+      - سبعة
+      - ثلاثمائة
+      - ألف
+      fr:
+      - Soixante-dix
+      - Sept
+      - Trois cents
+      - Mille
+      en:
+      - Seventy
+      - Seven
+      - Three hundred
+      - A thousand
+      id:
+      - Tujuh puluh
+      - Tujuh
+      - Tiga ratus
+      - Seribu
+- id: hamra.07
+  title:
+    ar: عبد الله بن أبي يوم الجمعة
+    fr: Ibn Ubayy, le vendredi
+    en: Ibn Ubayy on the Friday
+    id: Ibnu Ubay pada hari Jumat
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 51
+    quran_refs: []
+    text_ar: 'وقال ابن هشام: حدّثنا أبو عبيدة أن أبا سفيان بن حرب لما انصرف يوم أحد أراد الرجوع الى المدينة فقال لهم صفوان بن أمية لا تفعلوا فان القوم قد حربوا وقد خشينا أن يكون لهم قتال غير الّذي كان فارجعوا فرجعوا فقال النبي ﷺ وهو بحمراء الأسد حين بلغه أنهم هموا بالرجعة «والّذي نفسي بيده لقد سوّمت لهم حجارة لو صبحوا بها لكانوا كأمس الذاهب»'
+    text:
+      fr: 'Ibn Hishām rapporte d''Abū ʿUbayda qu''Abū Sufyān ibn Ḥarb, quand il s''en alla le jour d''Uḥud, voulut revenir à Médine. Ṣafwān ibn Umayya leur dit : « Ne le faites pas, car ces gens sont remplis de colère, et nous craignons qu''ils ne livrent un combat autre que celui qui a eu lieu. Rentrez donc. » Ils rentrèrent. Le Prophète ﷺ dit, à Ḥamrāʾ al-Asad, quand il lui parvint qu''ils avaient songé à revenir : « Par Celui qui tient mon âme en Sa main, des pierres avaient été marquées pour eux ; s''ils étaient venus à elles au matin, ils auraient été comme hier, qui est passé. »'
+      en: 'Ibn Hisham reported from Abu ''Ubayda that Abu Sufyan ibn Harb, when he left on the day of Uhud, wanted to go back to Medina. Safwan ibn Umayya said to them: "Do not do it, for these people are full of anger, and we fear that they will put up a fight other than the one there was. So go home." They went home. The Prophet ﷺ said, at Hamra'' al-Asad, when it reached him that they had thought of coming back: "By the One in whose hand is my soul, stones had been marked for them; had they come to them in the morning, they would have been like yesterday, which is gone."'
+      id: 'Ibnu Hisyam meriwayatkan dari Abu ''Ubaidah bahwa Abu Sufyan bin Harb, ketika pergi pada hari Uhud, ingin kembali ke Madinah. Shafwan bin Umayyah berkata kepada mereka: "Janganlah kalian lakukan, karena kaum itu telah penuh amarah, dan kami khawatir mereka akan mengadakan perlawanan yang lain dari yang telah terjadi. Maka pulanglah." Mereka pun pulang. Nabi ﷺ berkata di Hamra'' al-Asad, ketika sampai kepadanya bahwa mereka berniat kembali: "Demi Yang jiwaku di tangan-Nya, sungguh telah ditandai batu-batu untuk mereka; seandainya mereka mendatanginya pada pagi hari, niscaya mereka seperti kemarin yang telah berlalu."'
+  - kind: chain
+    folded: true
+    page: 51
+    quran_refs: []
+    text_ar: 'قال: وأخذ رسول الله ﷺ في وجهه ذلك قبل رجوعه المدينة معاوية بن المغيرة بن أبى العاص بن أمية بن عبد شمس جد عبد الملك بن مروان لامه عائشة بنت معاوية وأبا عزّة الجمحيّ وكان رسول الله ﷺ قد أسره ببدر ثم منّ عليه فقال يا رسول الله أقلنى، فقال: لا والله لا تمسح عارضيك بمكة تقول خدعت محمدا مرتين، اضرب عنقه يا زبير، فضرب عنقه. قال ابن هشام: وبلغني عن ابن المسيب أنه قال: قال رسول الله ﷺ «ان المؤمن لا يلدغ من جحر مرتين، اضرب عنقه يا عاصم بن ثابت، فضرب عنقه» وذكر ابن هشام أن معاوية بن المغيرة بن أبى العاص استأمن له عثمان على أن لا يقيم بعد ثلاث فبعث رسول الله ﷺ بعدها زيد بن حارثة وعمار بن ياسر وقال: ستجدانه في مكان كذا وكذا فاقتلاه ففعلا رضي الله عنهما.'
+    text:
+      fr: 'Il dit : le Messager d''Allah ﷺ prit, au cours de cette expédition, avant son retour à Médine, Muʿāwiya ibn al-Mughīra ibn Abī al-ʿĀṣ ibn Umayya ibn ʿAbd Shams, le grand-père de ʿAbd al-Malik ibn Marwān par sa mère, ʿĀʾisha bint Muʿāwiya, ainsi qu''Abū ʿAzza al-Jumaḥī. Le Messager d''Allah ﷺ l''avait fait captif à Badr, puis lui avait fait grâce. Il dit : « Ô Messager d''Allah, relâche-moi. » Il dit : « Non, par Allah, tu ne te caresseras pas les joues à La Mecque en disant : j''ai trompé Muḥammad deux fois. Tranche-lui le cou, ô Zubayr. » Et il lui trancha le cou. Ibn Hishām dit : il m''est parvenu d''Ibn al-Musayyab qu''il dit : le Messager d''Allah ﷺ dit : « Le croyant n''est pas piqué deux fois du même trou. Tranche-lui le cou, ô ʿĀṣim ibn Thābit. » Et il lui trancha le cou.
+
+
+        Ibn Hishām a mentionné que ʿUthmān demanda la sauvegarde pour Muʿāwiya ibn al-Mughīra ibn Abī al-ʿĀṣ, à condition qu''il ne restât pas après trois jours. Après cela, le Messager d''Allah ﷺ envoya Zayd ibn Ḥāritha et ʿAmmār ibn Yāsir et dit : « Vous le trouverez en tel et tel endroit : tuez-le. » Ils le firent, qu''Allah les agrée tous deux.'
+      en: 'He said: the Messenger of Allah ﷺ seized on that expedition of his, before his return to Medina, Mu''awiya ibn al-Mughira ibn Abi al-''As ibn Umayya ibn ''Abd Shams, the grandfather of ''Abd al-Malik ibn Marwan through his mother, ''A''isha bint Mu''awiya, and Abu ''Azza al-Jumahi. The Messenger of Allah ﷺ had captured him at Badr, then set him free. He said: "O Messenger of Allah, release me." He said: "No, by Allah, you will not stroke your cheeks in Mecca saying: I have deceived Muhammad twice. Strike his neck, O Zubayr." And he struck his neck. Ibn Hisham said: it has reached me from Ibn al-Musayyab that he said: the Messenger of Allah ﷺ said: "The believer is not stung twice from the same hole. Strike his neck, O ''Asim ibn Thabit." And he struck his neck.
+
+
+        Ibn Hisham mentioned that ''Uthman asked for safety for Mu''awiya ibn al-Mughira ibn Abi al-''As, on condition that he did not stay after three days. After that, the Messenger of Allah ﷺ sent Zayd ibn Haritha and ''Ammar ibn Yasir and said: "You will find him in such and such a place: kill him." They did so, may Allah be pleased with them both.'
+      id: 'Ia berkata: dalam perjalanannya itu, sebelum kembali ke Madinah, Rasulullah ﷺ menangkap Mu''awiyah bin al-Mughirah bin Abi al-''Ash bin Umayyah bin ''Abd Syams, kakek ''Abd al-Malik bin Marwan dari pihak ibunya, ''A''isyah binti Mu''awiyah, dan Abu ''Azzah al-Jumahi. Rasulullah ﷺ telah menawannya di Badar, kemudian membebaskannya. Ia berkata: "Wahai Rasulullah, lepaskanlah aku." Beliau berkata: "Tidak, demi Allah, engkau tidak akan mengusap kedua pipimu di Makkah seraya berkata: aku telah menipu Muhammad dua kali. Penggallah lehernya, wahai Zubair." Maka ia memenggal lehernya. Ibnu Hisyam berkata: telah sampai kepadaku dari Ibnu al-Musayyab bahwa ia berkata: Rasulullah ﷺ berkata: "Orang beriman tidak disengat dua kali dari lubang yang sama. Penggallah lehernya, wahai ''Ashim bin Tsabit." Maka ia memenggal lehernya.
+
+
+        Ibnu Hisyam menyebutkan bahwa ''Utsman memintakan jaminan keamanan bagi Mu''awiyah bin al-Mughirah bin Abi al-''Ash dengan syarat ia tidak tinggal sesudah tiga hari. Sesudah itu Rasulullah ﷺ mengutus Zaid bin Haritsah dan ''Ammar bin Yasir dan berkata: "Kalian berdua akan menemukannya di tempat ini dan itu, maka bunuhlah ia." Keduanya melakukannya, semoga Allah meridai keduanya.'
+  - kind: text
+    folded: false
+    page: 51
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: ولما رجع رسول الله ﷺ الى المدينة كان عبد الله بن أبىّ كما حدثني الزهري له مقام يقومه كل جمعة لا ينكر له شرفا في نفسه وفي قومه وكان فيهم شريفا إذا جلس رسول الله ﷺ يوم الجمعة وهو يخطب الناس قام فقال: أيها الناس، هذا رسول الله بين أظهركم أكرمكم الله به وأعزكم به فانصروه وعززوه واسمعوا له وأطيعوا. ثم يجلس حتى إذا صنع يوم أحد ما صنع ورجع الناس قام يفعل ذلك كما كان يفعله فأخذ المسلمون بثيابه من نواحيه وقالوا اجلس أي عدو الله والله لست لذلك بأهل وقد صنعت ما صنعت فخرج يتخطّى رقاب الناس وهو يقول والله لكأنما قلت بجرا أن قمت أشدد أمره. فلقيه رجال من الأنصار بباب المسجد فقالوا: ويلك مالك؟ قال: قمت أشدد أمره فوثب الى رجال من أصحابه يجبذوننى ويعنفوننى لكأنما قلت بجرا أن قمت أشدد أمره. قالوا ويلك ارجع يستغفر لك رسول الله ﷺ. قال: والله ما أبغى أن يستغفر لي.'
+    text:
+      fr: 'Ibn Isḥāq dit : quand le Messager d''Allah ﷺ revint à Médine, ʿAbd Allāh ibn Ubayy, comme me l''a rapporté az-Zuhrī, avait une place où il se tenait chaque vendredi, sans qu''on la lui contestât, par honneur pour sa personne et pour son peuple ; il était noble parmi eux. Quand le Messager d''Allah ﷺ s''asseyait, le vendredi, pour prononcer le sermon devant les gens, il se levait et disait : « Ô gens, voici le Messager d''Allah parmi vous. Allah vous a honorés par lui et vous a donné par lui la puissance. Secourez-le, soutenez-le, écoutez-le et obéissez-lui. » Puis il s''asseyait. Quand il eut fait, le jour d''Uḥud, ce qu''il fit, et que les gens furent revenus, il se leva pour faire cela comme il le faisait. Les musulmans saisirent ses vêtements de tous côtés et dirent : « Assieds-toi, ennemi d''Allah ! Par Allah, tu n''es pas digne de cela, après avoir fait ce que tu as fait. »
+
+
+        Il sortit en enjambant les nuques des gens et en disant : « Par Allah, on dirait que j''ai dit une énormité, parce que je me suis levé pour affermir son affaire ! » Des hommes des Anṣār le rencontrèrent à la porte de la mosquée et dirent : « Malheur à toi, qu''as-tu ? » Il dit : « Je me suis levé pour affermir son affaire, et des hommes de ses compagnons ont bondi sur moi, me tirant et me rudoyant, comme si j''avais dit une énormité, parce que je me suis levé pour affermir son affaire. » Ils dirent : « Malheur à toi, reviens : le Messager d''Allah ﷺ demandera pardon pour toi. » Il dit : « Par Allah, je ne désire pas qu''il demande pardon pour moi. »'
+      en: 'Ibn Ishaq said: when the Messenger of Allah ﷺ came back to Medina, ''Abd Allah ibn Ubayy, as az-Zuhri reported to me, had a place where he stood every Friday, without its being contested, out of honour for his person and for his people; he was a noble among them. When the Messenger of Allah ﷺ sat down on Friday to give the sermon to the people, he would stand up and say: "O people, this is the Messenger of Allah in your midst. Allah has honoured you through him and given you might through him. So help him, support him, listen to him and obey him." Then he would sit down. When he had done on the day of Uhud what he did, and the people had come back, he stood up to do that as he used to do. The Muslims took hold of his clothes from all sides and said: "Sit down, enemy of Allah! By Allah, you are not worthy of that, having done what you did."
+
+
+        He went out stepping over the necks of the people and saying: "By Allah, it is as if I had said something monstrous, because I stood up to strengthen his affair!" Some men of the Ansar met him at the door of the mosque and said: "Woe to you, what is the matter with you?" He said: "I stood up to strengthen his affair, and some men of his companions jumped at me, pulling me and handling me roughly, as if I had said something monstrous, because I stood up to strengthen his affair." They said: "Woe to you, go back: the Messenger of Allah ﷺ will ask forgiveness for you." He said: "By Allah, I do not desire that he ask forgiveness for me."'
+      id: 'Ibnu Ishaq berkata: ketika Rasulullah ﷺ kembali ke Madinah, ''Abdullah bin Ubay, sebagaimana diceritakan kepadaku oleh az-Zuhri, mempunyai tempat berdiri setiap Jumat yang tidak diingkari baginya, karena kehormatan dirinya dan kaumnya; ia seorang yang mulia di kalangan mereka. Apabila Rasulullah ﷺ duduk pada hari Jumat untuk berkhutbah kepada orang-orang, ia berdiri dan berkata: "Wahai manusia, inilah Rasulullah di tengah-tengah kalian. Allah telah memuliakan kalian dengannya dan memberi kalian kekuatan dengannya. Maka tolonglah ia, dukunglah ia, dengarkanlah ia, dan taatilah ia." Kemudian ia duduk. Ketika ia telah berbuat pada hari Uhud apa yang ia perbuat dan orang-orang telah kembali, ia berdiri melakukan itu sebagaimana biasa ia lakukan. Kaum muslimin memegang pakaiannya dari segala sisi dan berkata: "Duduklah, wahai musuh Allah! Demi Allah, engkau tidak pantas untuk itu, sedang engkau telah berbuat apa yang engkau perbuat."
+
+
+        Ia keluar melangkahi tengkuk orang-orang seraya berkata: "Demi Allah, seakan-akan aku telah mengucapkan sesuatu yang dahsyat karena aku berdiri menguatkan urusannya!" Beberapa laki-laki Anshar menemuinya di pintu masjid dan berkata: "Celaka engkau, ada apa denganmu?" Ia berkata: "Aku berdiri menguatkan urusannya, lalu beberapa orang sahabatnya melompat kepadaku, menarikku, dan memperlakukanku dengan kasar, seakan-akan aku telah mengucapkan sesuatu yang dahsyat karena aku berdiri menguatkan urusannya." Mereka berkata: "Celaka engkau, kembalilah, Rasulullah ﷺ akan memohonkan ampun bagimu." Ia berkata: "Demi Allah, aku tidak ingin beliau memohonkan ampun bagiku."'
+  - kind: chain
+    folded: true
+    page: 52
+    quran_refs:
+    - 3:121
+    text_ar: 'ثم ذكر ابن إسحاق ما نزل من القرآن في قصة أحد من سورة آل عمران عند قوله ﴿وَإِذْ غَدَوْتَ مِنْ أَهْلِكَ تُبَوِّئُ الْمُؤْمِنِينَ مَقاعِدَ لِلْقِتالِ وَاللهُ سَمِيعٌ عَلِيمٌ﴾ قال الى تمام ستين آية. وتكلم عليها، وقد بسطنا الكلام على ذلك في كتابنا التفسير بما فيه كفاية. ثم شرع ابن إسحاق في ذكر شهداء أحد وتعدادهم بأسمائهم وأسماء آبائهم على قبائلهم كما جرت عادته فذكر من المهاجرين أربعة حمزة ومصعب بن عمير وعبد الله بن جحش وشماس بن عثمان رضي الله عنهم ومن الأنصار. الى تمام خمسة وستين رجلا واستدرك عليه ابن هشام خمسة أخرى فصاروا سبعين على قول ابن هشام ثم سمى ابن إسحاق من قتل من المشركين وهم اثنان وعشرون رجلا على قبائلهم أيضا. قلت: ولم يؤسر من المشركين سوى أبى عزّة الجمحيّ كما ذكره الشافعيّ وغيره وقتله رسول الله ﷺ صبرا بين يديه أمر الزبير - ويقال عاصم بن ثابت بن أبى الأفلح - فضرب عنقه'
+    text:
+      fr: 'Puis Ibn Isḥāq a mentionné ce qui descendit du Coran sur l''histoire d''Uḥud, de la sourate Āl ʿImrān, à Sa parole : {Et quand tu partis, au matin, de chez les tiens, assignant aux croyants des postes pour le combat ; et Allah entend tout et sait tout}. Il dit : jusqu''à la fin de soixante versets, et il en a parlé. Nous en avons parlé en détail dans notre livre le Tafsīr, de façon suffisante. Puis Ibn Isḥāq a entrepris de mentionner les martyrs d''Uḥud et de les dénombrer, avec leurs noms et les noms de leurs pères, par tribus, selon son habitude. Il a mentionné quatre des émigrés : Ḥamza, Muṣʿab ibn ʿUmayr, ʿAbd Allāh ibn Jaḥsh et Shammās ibn ʿUthmān, qu''Allah les agrée, et des Anṣār, jusqu''à soixante-cinq hommes au total. Ibn Hishām en a ajouté cinq autres, et ils furent soixante-dix, selon Ibn Hishām. Puis Ibn Isḥāq a nommé ceux qui furent tués des polythéistes, vingt-deux hommes, par tribus aussi.
+
+
+        Je dis : il ne fut fait captif, des polythéistes, qu''Abū ʿAzza al-Jumaḥī, comme l''ont mentionné ash-Shāfiʿī et d''autres. Le Messager d''Allah ﷺ le fit mettre à mort devant lui : il l''ordonna à az-Zubayr, ou, dit-on, à ʿĀṣim ibn Thābit ibn Abī al-Aqlaḥ [le texte porte « al-Aflaḥ », lire : al-Aqlaḥ], qui lui trancha le cou.'
+      en: 'Then Ibn Ishaq mentioned what came down of the Qur''an about the story of Uhud, from the sura Al ''Imran, at His word: {And when you set out in the morning from your family, assigning the believers posts for the fight; and Allah is All-Hearing, All-Knowing}. He said: to the end of sixty verses, and he spoke about them. We have spoken of that at length in our book the Tafsir, sufficiently. Then Ibn Ishaq set about mentioning the martyrs of Uhud and counting them, with their names and the names of their fathers, by their tribes, as was his habit. He mentioned four of the emigrants: Hamza, Mus''ab ibn ''Umayr, ''Abd Allah ibn Jahsh and Shammas ibn ''Uthman, may Allah be pleased with them, and of the Ansar, up to sixty-five men in all. Ibn Hisham added five others to him, and they became seventy, according to Ibn Hisham. Then Ibn Ishaq named those who were killed of the polytheists, twenty-two men, by their tribes too.
+
+
+        I say: none was captured of the polytheists except Abu ''Azza al-Jumahi, as ash-Shafi''i and others mentioned. The Messenger of Allah ﷺ had him put to death before him: he ordered az-Zubayr, or, it is said, ''Asim ibn Thabit ibn Abi al-Aqlah [the text has "al-Aflah", read: al-Aqlah], who struck his neck.'
+      id: 'Kemudian Ibnu Ishaq menyebutkan ayat Al-Qur''an yang turun tentang kisah Uhud dari surah Ali ''Imran, pada firman-Nya: {Dan ketika engkau berangkat pada pagi hari dari keluargamu, menempatkan orang-orang beriman pada pos-pos untuk berperang; dan Allah Maha Mendengar, Maha Mengetahui}. Ia berkata: hingga genap enam puluh ayat, dan ia membicarakannya. Kami telah menguraikannya dalam kitab kami, Tafsir, dengan mencukupi. Kemudian Ibnu Ishaq mulai menyebutkan para syuhada Uhud dan menghitung mereka dengan nama-nama mereka dan nama-nama ayah mereka menurut kabilah mereka, sebagaimana kebiasaannya. Ia menyebutkan empat dari Muhajirin: Hamzah, Mush''ab bin ''Umair, ''Abdullah bin Jahsy, dan Syammas bin ''Utsman, semoga Allah meridai mereka, dan dari Anshar, hingga genap enam puluh lima orang. Ibnu Hisyam menambahkan lima orang lagi, sehingga mereka menjadi tujuh puluh menurut Ibnu Hisyam. Kemudian Ibnu Ishaq menyebutkan orang-orang musyrik yang terbunuh, dua puluh dua orang, juga menurut kabilah mereka.
+
+
+        Aku berkata: tidak ada yang ditawan dari orang-orang musyrik selain Abu ''Azzah al-Jumahi, sebagaimana disebutkan asy-Syafi''i dan yang lain. Rasulullah ﷺ menghukum mati ia di hadapannya: beliau memerintahkan az-Zubair, dan ada yang mengatakan ''Ashim bin Tsabit bin Abi al-Aqlah [teks memuat "al-Aflah", baca: al-Aqlah], lalu ia memenggal lehernya.'
+  quiz:
+  - block: 0
+    question:
+      ar: من نهى قريشا عن الرجوع إلى المدينة؟
+      fr: Qui dissuada Quraysh de revenir à Médine ?
+      en: Who advised Quraysh against going back to Medina?
+      id: Siapa yang melarang Quraisy kembali ke Madinah?
+    options:
+      ar:
+      - صفوان بن أمية
+      - خالد بن الوليد
+      - هند
+      - وحشي
+      fr:
+      - Ṣafwān ibn Umayya
+      - Khālid ibn al-Walīd
+      - Hind
+      - Waḥshī
+      en:
+      - Safwan ibn Umayya
+      - Khalid ibn al-Walid
+      - Hind
+      - Wahshi
+      id:
+      - Shafwan bin Umayyah
+      - Khalid bin al-Walid
+      - Hindun
+      - Wahsyi
+  - block: 2
+    question:
+      ar: ماذا فعل المسلمون لما قام ابن أبي بعد أحد؟
+      fr: Que firent les musulmans quand Ibn Ubayy se leva, après Uḥud ?
+      en: What did the Muslims do when Ibn Ubayy stood up after Uhud?
+      id: Apa yang dilakukan kaum muslimin ketika Ibnu Ubay berdiri setelah Uhud?
+    options:
+      ar:
+      - أخذوا بثيابه وأجلسوه
+      - سمعوا له
+      - قاموا معه
+      - قتلوه
+      fr:
+      - Ils saisirent ses vêtements et lui dirent de s'asseoir
+      - Ils l'écoutèrent
+      - Ils se levèrent avec lui
+      - Ils le tuèrent
+      en:
+      - They took hold of his clothes and told him to sit
+      - They listened to him
+      - They stood up with him
+      - They killed him
+      id:
+      - Memegang pakaiannya dan menyuruhnya duduk
+      - Mendengarkannya
+      - Berdiri bersamanya
+      - Membunuhnya
+  - block: 2
+    question:
+      ar: بم أجاب من دعاه إلى أن يستغفر له رسول الله ﷺ؟
+      fr: Que répondit-il quand on lui proposa que le Messager d'Allah ﷺ demande pardon pour lui ?
+      en: What did he answer when offered that the Messenger of Allah ﷺ ask forgiveness for him?
+      id: Apa jawabnya ketika ditawari agar Rasulullah ﷺ memohonkan ampun baginya?
+    options:
+      ar:
+      - والله ما أبغي أن يستغفر لي
+      - نعم أرجع
+      - غدا إن شاء الله
+      - قد استغفرت
+      fr:
+      - « Par Allah, je ne le désire pas »
+      - « Oui, je reviens »
+      - « Demain, si Allah le veut »
+      - « J'ai déjà demandé pardon »
+      en:
+      - '"By Allah, I do not desire it"'
+      - '"Yes, I will go back"'
+      - '"Tomorrow, if Allah wills"'
+      - '"I have already asked forgiveness"'
+      id:
+      - '"Demi Allah, aku tidak menginginkannya"'
+      - '"Ya, aku kembali"'
+      - '"Besok, insya Allah"'
+      - '"Aku sudah memohon ampun"'

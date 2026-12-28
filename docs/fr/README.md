@@ -1039,6 +1039,7 @@ vous avez lu. Chapitres disponibles :
 46. **Les épreuves d'Uḥud** (8 épisodes) : Abū ʿUbayda, Anas ibn an-Naḍr, la fin d'Ubayy ibn Khalaf, Umm ʿUmāra.
 47. **La fin du jour d'Uḥud** (9 épisodes) : Quzmān, al-Uṣayrim, ʿAmr ibn al-Jamūḥ, l'invocation, Saʿd ibn ar-Rabīʿ.
 48. **Les martyrs d'Uḥud** (8 épisodes) : la prière, Ṣafiyya, l'enterrement, le père de Jābir, les oiseaux verts.
+49. **Le retour à Médine et Ḥamrāʾ al-Asad** (7 épisodes) : Ḥamna, les pleurs sur Ḥamza, les blessés qui repartent, Maʿbad.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
