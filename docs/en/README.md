@@ -1085,6 +1085,7 @@ available:
 114. **The farewell hajj: the days of Mina and the farewell to the House** (11 episodes): "What day is this?", the sermons of Mina, "Let the one who is present convey to the one who is absent", the three pillars, the sura of help, the halt at al-Muhassab, the farewell going round, the departure from Mecca.
 115. **Ghadir Khumm** (5 episodes): the complaint against 'Ali, the sermon on the road back, "Whoever has me as his mawla", the witnesses of al-Kufa, what is certain and what is rejected.
 116. **The year eleven: the count of the expeditions** (7 episodes): the year opens in Medina, twenty-seven expeditions, thirty-eight detachments, "Did you split open his heart?", the turban of 'Abd ar-Rahman, the army of Usama.
+117. **The signs that foretold it and the start of the illness** (9 episodes): "You will die", the night at al-Baqi', "Oh, my head!", the house of 'A'isha, the Thursday, the writing, the last sermon, the door of Abu Bakr, "Here is my back".
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
