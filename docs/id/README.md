@@ -1075,6 +1075,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 94. **Masjid Dhirar dan Ka'b bin Malik** (8 episode): masjid yang dibakar, tiba di Madinah, lima puluh malam Ka'b dan tobatnya, Abu Lubabah dan tiang-tiang masjid, syair al-'Abbas.
 95. **Utusan Tsaqif dan penghancuran al-Lat** (8 episode): kesyahidan 'Urwah bin Mas'ud, "tidak ada kebaikan dalam agama tanpa shalat", 'Utsman bin Abil 'Ash, al-Mughirah dan beliung, surat untuk Tsaqif.
 96. **Wafatnya Ibnu Ubay dan haji Abu Bakar** (6 episode): shalat atas Ibnu Ubay, hari-hari Anshar oleh Hassan, surah Bara'ah, para penyeru di Mina, peristiwa tahun kesembilan.
+97. **Para utusan: Muzainah, Tamim dan 'Abdul Qais** (8 episode): tahun para utusan, orator dan penyair Tamim, "pada kefasihan ada sihir", al-Asyajj, al-Jarud.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

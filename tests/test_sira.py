@@ -40,7 +40,7 @@ CHAPTERS = {
     "khandaq": 7, "siege": 10, "qurayza": 5, "saad": 3, "poemesfosse": 4, "abirafi": 3,
     "najashi2": 3, "zaynabjahsh": 3, "an6": 4, "mustaliq": 4,
     "ifk": 4, "hudaybiya": 8,
-    "an6fin": 7, "khaybar1": 7, "khaybar2": 8, "khaybar3": 8, "detach7": 8, "qada": 9, "khalid": 5, "mouta": 12, "umara": 10, "rois": 14, "salasil": 7, "fath1": 7, "marche": 7, "entree": 6, "kaaba": 8, "jadhima": 6, "sejour": 6, "hunayn": 5, "bataillehunayn": 9, "awtas": 5, "siegetaif": 8, "butinhawazin": 7, "jirana": 4, "umrajirana": 10, "tabuk": 13, "sejourtabuk": 9, "dirar": 8, "wafdthaqif": 8, "ibnubayy": 6}
+    "an6fin": 7, "khaybar1": 7, "khaybar2": 8, "khaybar3": 8, "detach7": 8, "qada": 9, "khalid": 5, "mouta": 12, "umara": 10, "rois": 14, "salasil": 7, "fath1": 7, "marche": 7, "entree": 6, "kaaba": 8, "jadhima": 6, "sejour": 6, "hunayn": 5, "bataillehunayn": 9, "awtas": 5, "siegetaif": 8, "butinhawazin": 7, "jirana": 4, "umrajirana": 10, "tabuk": 13, "sejourtabuk": 9, "dirar": 8, "wafdthaqif": 8, "ibnubayy": 6, "wufud1": 8}
 
 
 @pytest.fixture(scope="module")
