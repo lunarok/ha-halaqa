@@ -961,6 +961,10 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
    keluarga Yasir, Khabbab.
 10. **Perdebatan dengan kaum musyrik** (7 episode): al-Walid dan 'Utbah di hadapan Al-Qur'an,
     tiga malam mendengarkan, pengakuan Abu Jahal.
+11. **Hijrah ke Habasyah** (10 episode): keberangkatan, Ja'far di hadapan Najasyi, kisah Najasyi
+    dan wafatnya.
+12. **'Umar masuk Islam** (6 episode): di rumah saudarinya, di dekat Ka'bah, pengumuman kepada
+    Quraisy.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

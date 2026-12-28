@@ -949,6 +949,10 @@ available:
    the family of Yasir, Khabbab.
 10. **Debating the idolaters** (7 episodes): al-Walid and 'Utba before the Qur'an, the three
     nights of listening, the admission of Abu Jahl.
+11. **The emigration to Abyssinia** (10 episodes): the departure, Ja'far before the Negus, the
+    story of the Negus and his death.
+12. **'Umar embraces Islam** (6 episodes): at his sister's house, at the Ka'ba, the news told to
+    Quraysh.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

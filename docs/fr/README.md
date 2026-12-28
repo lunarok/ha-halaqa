@@ -973,6 +973,9 @@ vous avez lu. Chapitres disponibles :
    Bilāl, la famille de Yāsir, Khabbāb.
 10. **Les débats avec les associateurs** (7 épisodes) : al-Walīd et ʿUtba devant le Coran,
     les trois nuits d'écoute, l'aveu d'Abū Jahl.
+11. **L'émigration en Abyssinie** (10 épisodes) : le départ, Jaʿfar devant le Négus, l'histoire
+    du Négus et sa mort.
+12. **ʿUmar embrasse l'islam** (6 épisodes) : chez sa sœur, près de la Kaʿba, l'annonce à Quraysh.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
