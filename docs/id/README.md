@@ -993,6 +993,8 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
     unta yang diperintah, rumah Abu Ayyub, keutamaan kaum Anshar dan Madinah.
 27. **Awal tahun pertama** (8 episode): penanggalan hijriah, masjid Quba', Islamnya 'Abdullah bin Salam,
     Huyai bin Akhthab, khutbah-khutbah pertama.
+28. **Masjid Nabi ﷺ** (8 episode): tanahnya, bata 'Ammar, batang yang merintih, kediaman,
+    kedatangan keluarga, demam Madinah.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

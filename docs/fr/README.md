@@ -1005,6 +1005,8 @@ vous avez lu. Chapitres disponibles :
     Qubāʾ, la chamelle, la maison d'Abū Ayyūb, le mérite des Anṣār et de Médine.
 27. **Les débuts de la première année** (8 épisodes) : le calendrier de l'hégire, la mosquée de Qubāʾ,
     l'islam de ʿAbd Allāh ibn Salām, Ḥuyayy ibn Akhṭab, les premiers sermons.
+28. **La mosquée du Prophète ﷺ** (8 épisodes) : le terrain, les briques de ʿAmmār, le tronc qui gémit,
+    les demeures, l'arrivée de la famille, la fièvre de Médine.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

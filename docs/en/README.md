@@ -983,6 +983,8 @@ available:
     Quba', the she-camel, the house of Abu Ayyub, the merit of the Ansar and of Medina.
 27. **The opening of the first year** (8 episodes): the hijra calendar, the mosque of Quba',
     the Islam of 'Abd Allah ibn Salam, Huyayy ibn Akhtab, the first sermons.
+28. **The mosque of the Prophet ﷺ** (8 episodes): the land, the bricks of 'Ammar, the trunk that moaned,
+    the dwellings, the coming of the family, the fever of Medina.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
