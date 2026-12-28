@@ -1,0 +1,974 @@
+format: halaqa-sira/1
+chapter:
+  id: adi
+  order: 100
+  title:
+    ar: زيد الخيل وعدي بن حاتم
+    fr: Zayd al-Khayl et ʿAdī ibn Ḥātim
+    en: Zayd al-Khayl and 'Adi ibn Hatim
+    id: Zaid al-Khail dan 'Adi bin Hatim
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 5, p. 63-68, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: adi.01
+  title:
+    ar: زيد الخيل
+    fr: Zayd al-Khayl
+    en: Zayd al-Khayl
+    id: Zaid al-Khail
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 63
+    quran_refs: []
+    text_ar: '§وفد طيِّئ مع زيد الخيل رضي الله عنه§ قال ابن إسحاق: وقدم على رسول الله ﷺ وفد طيِّئ وفيهم زيد الخيل وهو سيدهم فلما انتهوا اليه كلموه وعرض عليهم رسول الله ﷺ الإسلام فأسلموا فحسن إسلامهم. وقال رسول الله ﷺ كما «حدثني من لا أتهم من رجال طيِّئ ما ذكر رجل من العرب بفضل ثم جاءني إلا رأيته دون ما يقال فيه إلا زيد الخيل فإنه لم يبلغ الّذي فيه ثم سماه رسول الله ﷺ زيد الخير وقطع له فيد وأرضين معه وكتب له بذلك فخرج من عند رسول الله ﷺ راجعا إلى قومه فقال رسول الله ﷺ «إن ينج زيد من حمى المدينة فإنه قال» وقد سماها رسول الله ﷺ باسم غير الحمى وغير أم ملدم - لم يثبته - قال فلما انتهى من بلد نجد الى ماء من مياهه يقال له فردة اصابته الحمى فمات بها ولما أحس بالموت قال: أمرتحل قومي المشارق غدوة / وأترك في بيت بفردة منجد ألا رب يوم لو مرضت لعادنى / عوائد من لم يبر منهن يجهد [حاشية: كذا في الأصول وفي ابن هشام، وفي معجم البلدان لياقوت. أمطلّع صحبي المشارق غدوة … وأترك في بيت بفردة منجد لك لو أنى مرضت لعادنى … عوائد من لم يشف منهن يجهد] قال ولما مات عمدت امرأته بجهلها وقلة عقلها ودينا الى ما كان معه من الكتب فحرقتها بالنار. قلت: وقد ثبت في الصحيح عن أبى سعيد أن على بن أبى طالب بعث الى رسول الله ﷺ من اليمن بذهبية في تربتها فقسمها رسول الله ﷺ بين أربعة زيد الخيل، وعلقمة بن علاثة، والأقرع ابن حابس، وعتبة بن بدر الحديث. وسيأتي ذكره في بعث على الى اليمن إن شاء الله تعالى.'
+    text:
+      fr: '§La délégation de Ṭayyiʾ avec Zayd al-Khayl, qu''Allah l''agrée§
+
+
+        Ibn Isḥāq dit : la délégation de Ṭayyiʾ arriva auprès du Messager d''Allah ﷺ, avec parmi eux Zayd al-Khayl [Zayd des chevaux], qui était leur maître. Quand ils arrivèrent à lui, ils lui parlèrent. Le Messager d''Allah ﷺ leur proposa l''islam, ils embrassèrent l''islam, et leur islam fut beau. Le Messager d''Allah ﷺ dit, comme me l''ont rapporté des hommes de Ṭayyiʾ que je ne soupçonne pas : « On ne m''a pas mentionné le mérite d''un homme des Arabes, qui soit ensuite venu à moi, sans que je ne le trouve en dessous de ce qu''on disait de lui, sauf Zayd al-Khayl : [ce qu''on en disait] n''atteignait pas ce qui est en lui. » Puis le Messager d''Allah ﷺ le nomma Zayd al-Khayr [Zayd du bien], lui concéda Fayd et des terres avec, et lui en fit un écrit.
+
+
+        Il quitta le Messager d''Allah ﷺ, retournant vers son peuple. Le Messager d''Allah ﷺ dit : « Si Zayd échappe à la fièvre de Médine… » Il dit : le Messager d''Allah ﷺ l''avait nommée d''un autre nom que la fièvre et que Umm Mildam, que [le rapporteur] n''a pas retenu. Il dit : quand il parvint, au pays du Najd, à l''une de ses eaux, appelée Farda, la fièvre l''atteignit, et il y mourut. Quand il sentit la mort, il dit :
+
+
+        Mon peuple part-il au matin vers les levants, / et me laisse-t-on dans une maison à Farda, dans le Najd ?
+
+
+        Ah, que de jours où, si j''étais tombé malade, m''auraient visité / des visiteuses dont celle que la route n''épuise pas est à bout de peine ! [note de l''édition : ainsi dans les originaux et chez Ibn Hishām. Et dans le Muʿjam al-buldān de Yāqūt : « Mes compagnons montent-ils au matin vers les levants, / et me laisse-t-on dans une maison à Farda, dans le Najd ? / Là, si j''étais tombé malade, m''auraient visité / des visiteuses dont celle qui n''est pas guérie est à bout de peine »]
+
+
+        Il dit : quand il mourut, sa femme, dans son ignorance et son peu de raison et de religion, prit les écrits qu''il avait avec lui et les brûla au feu.
+
+
+        Je dis : il est établi dans le Ṣaḥīḥ, d''Abū Saʿīd, que ʿAlī ibn Abī Ṭālib envoya du Yémen au Messager d''Allah ﷺ un peu d''or, encore dans sa terre. Le Messager d''Allah ﷺ le partagea entre quatre : Zayd al-Khayl, ʿAlqama ibn ʿUlātha, al-Aqraʿ ibn Ḥābis et ʿUtba [lire : ʿUyayna] ibn Badr, et la suite du hadith. Il sera mentionné avec l''envoi de ʿAlī au Yémen, si Allah Très-Haut le veut.'
+      en: '§The delegation of Tayyi'' with Zayd al-Khayl, may Allah be pleased with him§
+
+
+        Ibn Ishaq said: the delegation of Tayyi'' came to the Messenger of Allah ﷺ, among them Zayd al-Khayl [Zayd of the horses], who was their master. When they reached him, they spoke to him. The Messenger of Allah ﷺ offered them Islam, they embraced Islam, and their Islam was good. The Messenger of Allah ﷺ said, as men of Tayyi'' whom I do not suspect told me: "No man of the Arabs has been mentioned to me with merit, who then came to me, but I found him below what was said of him, except Zayd al-Khayl: [what was said] did not reach what is in him." Then the Messenger of Allah ﷺ named him Zayd al-Khayr [Zayd of good], granted him Fayd and lands with it, and wrote that down for him.
+
+
+        He left the Messenger of Allah ﷺ, returning to his people. The Messenger of Allah ﷺ said: "If Zayd escapes the fever of Medina…" He said: the Messenger of Allah ﷺ had named it by a name other than the fever and other than Umm Mildam, which [the narrator] did not retain. He said: when he came, in the land of Najd, to one of its waters, called Farda, the fever struck him, and he died there. When he felt death, he said:
+
+
+        Do my people set out in the morning for the eastern lands, / and am I left in a house in Farda, in Najd?
+
+
+        Ah, how many a day when, had I fallen ill, there would have visited me / women visitors of whom she whom the road does not wear out is worn with toil! [note from the edition: so in the originals and in Ibn Hisham. And in Yaqut''s Mu''jam al-buldan: "Do my companions climb in the morning to the eastern lands, / and am I left in a house in Farda, in Najd? / There, had I fallen ill, there would have visited me / women visitors of whom she who is not healed is worn with toil"]
+
+
+        He said: when he died, his wife, in her ignorance and her little reason and religion, took the writings he had with him and burned them in the fire.
+
+
+        I say: it is established in the Sahih, from Abu Sa''id, that ''Ali ibn Abi Talib sent from Yemen to the Messenger of Allah ﷺ a little gold still in its earth. The Messenger of Allah ﷺ divided it among four: Zayd al-Khayl, ''Alqama ibn ''Ulatha, al-Aqra'' ibn Habis and ''Utba [read: ''Uyayna] ibn Badr, and the rest of the hadith. It will be mentioned with the sending of ''Ali to Yemen, if Allah Most High wills.'
+      id: '§Utusan Thayyi'' bersama Zaid al-Khail, semoga Allah meridainya§
+
+
+        Ibnu Ishaq berkata: utusan Thayyi'' datang kepada Rasulullah ﷺ, di antara mereka Zaid al-Khail [Zaid pemilik kuda], pemimpin mereka. Ketika sampai kepadanya, mereka berbicara kepadanya. Rasulullah ﷺ menawarkan Islam kepada mereka, mereka masuk Islam, dan baik keislaman mereka. Rasulullah ﷺ berkata, sebagaimana diceritakan kepadaku oleh orang-orang Thayyi'' yang tidak kucurigai: "Tidaklah disebutkan kepadaku keutamaan seorang Arab, kemudian ia datang kepadaku, melainkan kudapati ia di bawah apa yang dikatakan tentangnya, kecuali Zaid al-Khail: [apa yang dikatakan] tidak mencapai apa yang ada padanya." Kemudian Rasulullah ﷺ menamainya Zaid al-Khair [Zaid yang baik], memberinya Faid dan tanah-tanah bersamanya, dan menuliskan itu untuknya.
+
+
+        Ia meninggalkan Rasulullah ﷺ, kembali kepada kaumnya. Rasulullah ﷺ berkata: "Jika Zaid selamat dari demam Madinah…" Ia berkata: Rasulullah ﷺ menyebutnya dengan nama selain demam dan selain Ummu Mildam, yang tidak diingat [oleh perawi]. Ia berkata: ketika sampai di negeri Najd pada salah satu mata airnya yang bernama Fardah, demam menyerangnya, dan ia meninggal di sana. Ketika merasakan kematian, ia berkata:
+
+
+        Apakah kaumku berangkat pagi ke negeri-negeri timur, / dan aku ditinggalkan di sebuah rumah di Fardah, di Najd?
+
+
+        Ah, betapa banyak hari yang seandainya aku sakit tentu menjengukku / perempuan-perempuan yang di antaranya yang tidak letih oleh jalan pun kepayahan! [catatan edisi: demikian dalam naskah-naskah asli dan pada Ibnu Hisyam. Dan dalam Mu''jam al-Buldan karya Yaqut: "Apakah kawan-kawanku naik pagi ke negeri-negeri timur, / dan aku ditinggalkan di sebuah rumah di Fardah, di Najd? / Di sana, seandainya aku sakit, tentu menjengukku / perempuan-perempuan yang di antaranya yang tidak sembuh pun kepayahan"]
+
+
+        Ia berkata: ketika ia meninggal, istrinya, karena kebodohannya serta sedikitnya akal dan agamanya, mengambil surat-surat yang ada padanya dan membakarnya dengan api.
+
+
+        Aku berkata: telah tetap dalam ash-Shahih, dari Abu Sa''id, bahwa ''Ali bin Abi Thalib mengirim dari Yaman kepada Rasulullah ﷺ sedikit emas yang masih dalam tanahnya. Rasulullah ﷺ membaginya di antara empat orang: Zaid al-Khail, ''Alqamah bin ''Ulatsah, al-Aqra'' bin Habis dan ''Utbah [baca: ''Uyainah] bin Badr, dan seterusnya hadis itu. Itu akan disebutkan pada pengiriman ''Ali ke Yaman, insya Allah Ta''ala.'
+  quiz:
+  - block: 0
+    question:
+      ar: بم سمى رسول الله ﷺ زيد الخيل؟
+      fr: Quel nom le Messager d'Allah ﷺ donna-t-il à Zayd al-Khayl ?
+      en: What name did the Messenger of Allah ﷺ give Zayd al-Khayl?
+      id: Nama apa yang diberikan Rasulullah ﷺ kepada Zaid al-Khail?
+    options:
+      ar:
+      - زيد الخير
+      - زيد الحق
+      - عبد الله
+      - زيد طيئ
+      fr:
+      - Zayd al-Khayr
+      - Zayd al-Ḥaqq
+      - ʿAbd Allāh
+      - Zayd de Ṭayyiʾ
+      en:
+      - Zayd al-Khayr
+      - Zayd al-Haqq
+      - '''Abd Allah'
+      - Zayd of Tayyi'
+      id:
+      - Zaid al-Khair
+      - Zaid al-Haqq
+      - '''Abdullah'
+      - Zaid dari Thayyi'
+  - block: 0
+    question:
+      ar: بم مات زيد؟
+      fr: De quoi Zayd mourut-il ?
+      en: What did Zayd die of?
+      id: Karena apa Zaid meninggal?
+    options:
+      ar:
+      - بالحمى
+      - بلدغة حية
+      - في قتال
+      - بالعطش
+      fr:
+      - De la fièvre
+      - D'une morsure de serpent
+      - Au combat
+      - De soif
+      en:
+      - Of fever
+      - Of a snakebite
+      - In battle
+      - Of thirst
+      id:
+      - Karena demam
+      - Karena gigitan ular
+      - Dalam pertempuran
+      - Karena haus
+  - block: 0
+    question:
+      ar: ماذا صنعت امرأته بالكتب بعد موته؟
+      fr: Que fit sa femme des écrits, après sa mort ?
+      en: What did his wife do with the writings after his death?
+      id: Apa yang dilakukan istrinya terhadap surat-surat itu setelah kematiannya?
+    options:
+      ar:
+      - حرقتها بالنار
+      - أعطتها قومها
+      - ردتها إلى المدينة
+      - دفنتها معه
+      fr:
+      - Elle les brûla au feu
+      - Elle les donna à son peuple
+      - Elle les renvoya à Médine
+      - Elle les enterra avec lui
+      en:
+      - She burned them in the fire
+      - She gave them to his people
+      - She sent them back to Medina
+      - She buried them with him
+      id:
+      - Ia membakarnya dengan api
+      - Ia memberikannya kepada kaumnya
+      - Ia mengembalikannya ke Madinah
+      - Ia menguburnya bersamanya
+- id: adi.02
+  title:
+    ar: فرار عدي إلى الشام
+    fr: ʿAdī s'enfuit au Shām
+    en: '''Adi flees to Syria'
+    id: '''Adi lari ke Syam'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 63
+    quran_refs: []
+    text_ar: '§قصة عدي بن حاتم الطائي§ قال البخاري: في الصحيح وفد طيِّئ وحديث عدي بن حاتم حدثنا موسى بن إسماعيل ثنا أبو عوانة ثنا عبد الملك بن عمير عن عمرو بن حريث عن عدي بن حاتم. قال: أتينا عمر بن الخطاب في وفد فجعل يدعو رجلا رجلا يسميهم. فقلت: أما تعرفني يا أمير المؤمنين؟ قال بلى أسلمت إذ كفروا، وأقبلت إذ أدبروا، ووفيت إذ غدروا، وعرفت إذ نكروا. فقال عدي: لا أبالى إذا،'
+    text:
+      fr: '§L''histoire de ʿAdī ibn Ḥātim aṭ-Ṭāʾī§
+
+
+        Al-Bukhārī dit dans le Ṣaḥīḥ : « La délégation de Ṭayyiʾ et le hadith de ʿAdī ibn Ḥātim. » Avec sa chaîne, de ʿAdī ibn Ḥātim : nous vînmes à ʿUmar ibn al-Khaṭṭāb, dans une délégation. Il se mit à appeler les hommes un à un, en les nommant. Je dis : « Ne me reconnais-tu pas, ô Commandeur des croyants ? » Il dit : « Si ! Tu as embrassé l''islam quand ils mécroyaient, tu es venu quand ils tournaient le dos, tu as été fidèle quand ils trahissaient, et tu as reconnu quand ils reniaient. » ʿAdī dit : « Alors, peu m''importe. »'
+      en: '§The story of ''Adi ibn Hatim at-Ta''i§
+
+
+        Al-Bukhari said in the Sahih: "The delegation of Tayyi'' and the hadith of ''Adi ibn Hatim." With his chain, from ''Adi ibn Hatim: we came to ''Umar ibn al-Khattab in a delegation. He began to call the men one by one, naming them. I said: "Do you not know me, O Commander of the Believers?" He said: "Yes indeed! You embraced Islam when they disbelieved, you came forward when they turned their backs, you were faithful when they betrayed, and you acknowledged when they denied." ''Adi said: "Then I do not mind."'
+      id: '§Kisah ''Adi bin Hatim ath-Tha''i§
+
+
+        Al-Bukhari berkata dalam ash-Shahih: "Utusan Thayyi'' dan hadis ''Adi bin Hatim." Dengan sanadnya, dari ''Adi bin Hatim: kami mendatangi ''Umar bin al-Khaththab dalam sebuah utusan. Ia mulai memanggil orang satu per satu dengan menyebut nama mereka. Aku berkata: "Tidakkah engkau mengenalku, wahai Amirul Mukminin?" Ia berkata: "Tentu! Engkau masuk Islam ketika mereka kafir, engkau datang ketika mereka berpaling, engkau setia ketika mereka berkhianat, dan engkau mengakui ketika mereka mengingkari." ''Adi berkata: "Kalau begitu, aku tidak peduli."'
+  - kind: text
+    folded: false
+    page: 63
+    quran_refs: []
+    text_ar: 'وقال ابن إسحاق وأما عدي بن حاتم فكان يقول فيما بلغني ما رجل من العرب كان أشد كراهة لرسول الله ﷺ حين سمع به منى أما أنا فكنت امرأ شريفا وكنت نصرانيا وكنت أسير في قومي بالمرباع وكنت في نفسي على دين وكنت ملكا في قومي لما كان يصنع بى، فلما سمعت برسول الله ﷺ كرهته فقلت لغلام كان لي عربي وكان راعيا لإبلي لا أبا لك أعدد لي من إبلي أجمالا ذللا سمانا فاحتبسها قريبا منى فإذا سمعت بجيش لمحمد قد وطئ هذه البلاد فاذنى ففعل، ثم إنه أتانى ذات غداة فقال: يا عدي ما كنت صانعا إذا غشيتك خيل محمد فاصنعه الآن، فانى قد رأيت رايات فسألت عنها فقالوا هذه جيوش محمد. قال: قلت. فقرب الى اجمالى فقربها فاحتملت بأهلى وولدى ثم قلت الحق بأهل ديني من النصارى بالشام فسلكت الحوشية وخلفت بنتا لحاتم في الحاضر، فلما قدمت الشام أقمت بها وتخالفنى خيل رسول الله ﷺ فتصيب ابنة حاتم فيمن أصابت فقدم بها على رسول الله ﷺ في سبايا من طيِّئ وقد بلغ رسول الله ﷺ هربي الى الشام،'
+    text:
+      fr: 'Ibn Isḥāq dit : quant à ʿAdī ibn Ḥātim, il disait, d''après ce qui m''est parvenu : « Il n''y avait pas d''homme des Arabes qui eût plus d''aversion que moi pour le Messager d''Allah ﷺ quand il entendit parler de lui. J''étais un homme noble, j''étais chrétien, et je prélevais chez mon peuple le quart du butin. J''étais, à mes propres yeux, dans une religion, et j''étais roi parmi mon peuple, à voir ce qu''on faisait pour moi. Quand j''entendis parler du Messager d''Allah ﷺ, je l''eus en aversion. Je dis à un serviteur arabe que j''avais, qui faisait paître mes chameaux : « Que tu n''aies pas de père ! Prépare-moi, parmi mes chameaux, des chameaux dociles et gras, et garde-les près de moi. Quand tu entendras qu''une armée de Muḥammad a foulé ce pays, avertis-moi. » Il le fit. Puis il vint à moi un matin et dit : « Ô ʿAdī, ce que tu comptais faire quand les cavaliers de Muḥammad te surprendraient, fais-le maintenant. J''ai vu des drapeaux, j''ai demandé ce qu''ils étaient, et l''on m''a dit : ce sont les armées de Muḥammad. » Je dis : « Amène-moi mes chameaux. » Il les amena. J''emportai ma famille et mes enfants, puis je dis : « Je rejoindrai les gens de ma religion, les chrétiens, au Shām. » Je pris par al-Ḥawshiyya, et je laissai une fille de Ḥātim dans le campement.
+
+
+        Quand j''arrivai au Shām, j''y demeurai. Après mon départ vinrent les cavaliers du Messager d''Allah ﷺ. Ils prirent la fille de Ḥātim, parmi ceux qu''ils prirent, et l''on vint avec elle au Messager d''Allah ﷺ parmi des captives de Ṭayyiʾ. Ma fuite au Shām était parvenue au Messager d''Allah ﷺ. »'
+      en: 'Ibn Ishaq said: as for ''Adi ibn Hatim, he used to say, from what has reached me: "There was no man of the Arabs with more aversion than I for the Messenger of Allah ﷺ when he heard of him. I was a noble man, I was a Christian, and I took from my people the quarter of the booty. I was, in my own eyes, upon a religion, and I was a king among my people, from what was done for me. When I heard of the Messenger of Allah ﷺ, I had an aversion to him. I said to an Arab servant I had, who herded my camels: ''May you have no father! Prepare for me, from my camels, some docile, fat camels and keep them near me. When you hear that an army of Muhammad has trodden this land, let me know.'' He did so. Then he came to me one morning and said: ''O ''Adi, what you meant to do when Muhammad''s horsemen came upon you, do it now. I have seen flags, I asked about them, and they said: these are Muhammad''s armies.'' I said: ''Bring me my camels.'' He brought them. I carried off my family and my children, then I said: ''I will join the people of my religion, the Christians, in Syria.'' I took the way of al-Hawshiyya, and I left a daughter of Hatim in the settlement.
+
+
+        When I came to Syria, I stayed there. After I had left, the horsemen of the Messenger of Allah ﷺ came. They took the daughter of Hatim among those they took, and she was brought to the Messenger of Allah ﷺ among captives of Tayyi''. My flight to Syria had reached the Messenger of Allah ﷺ."'
+      id: 'Ibnu Ishaq berkata: adapun ''Adi bin Hatim, ia berkata, menurut yang sampai kepadaku: "Tidak ada seorang Arab pun yang lebih benci daripadaku kepada Rasulullah ﷺ ketika mendengar tentangnya. Aku orang yang mulia, aku seorang Nasrani, dan aku mengambil dari kaumku seperempat rampasan. Dalam pandanganku sendiri aku berada di atas suatu agama, dan aku raja di tengah kaumku melihat apa yang diperbuat bagiku. Ketika mendengar tentang Rasulullah ﷺ, aku membencinya. Aku berkata kepada seorang budak Arab milikku yang menggembalakan untaku: ''Semoga engkau tak berayah! Siapkanlah bagiku dari untaku beberapa unta yang jinak dan gemuk, dan tahanlah di dekatku. Bila engkau mendengar tentara Muhammad telah menginjak negeri ini, beri tahulah aku.'' Ia melakukannya. Kemudian pada suatu pagi ia mendatangiku dan berkata: ''Wahai ''Adi, apa yang hendak engkau lakukan bila pasukan berkuda Muhammad menyergapmu, lakukanlah sekarang. Aku telah melihat bendera-bendera, aku bertanya tentangnya, dan mereka berkata: ini tentara Muhammad.'' Aku berkata: ''Dekatkanlah unta-untaku.'' Ia mendekatkannya. Aku membawa keluarga dan anak-anakku, kemudian aku berkata: ''Aku akan bergabung dengan pemeluk agamaku, orang Nasrani, di Syam.'' Aku menempuh jalan al-Hausyiyyah, dan kutinggalkan seorang putri Hatim di permukiman.
+
+
+        Ketika tiba di Syam, aku tinggal di sana. Sesudah kepergianku datang pasukan berkuda Rasulullah ﷺ. Mereka menawan putri Hatim di antara yang mereka tawan, dan ia dibawa kepada Rasulullah ﷺ di antara tawanan perempuan Thayyi''. Pelarianku ke Syam telah sampai kepada Rasulullah ﷺ."'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا قال عمر لعدي؟
+      fr: Que dit ʿUmar à ʿAdī ?
+      en: What did 'Umar say to 'Adi?
+      id: Apa kata 'Umar kepada 'Adi?
+    options:
+      ar:
+      - أسلمت إذ كفروا ووفيت إذ غدروا
+      - لا أعرفك
+      - أين كنت يوم حنين
+      - من أنت من طيئ
+      fr:
+      - « Tu as embrassé l'islam quand ils mécroyaient, tu as été fidèle quand ils trahissaient. »
+      - « Je ne te connais pas. »
+      - « Où étais-tu le jour de Ḥunayn ? »
+      - « Qui es-tu parmi Ṭayyiʾ ? »
+      en:
+      - '"You embraced Islam when they disbelieved, you were faithful when they betrayed."'
+      - '"I do not know you."'
+      - '"Where were you on the day of Hunayn?"'
+      - '"Who are you among Tayyi''?"'
+      id:
+      - '"Engkau masuk Islam ketika mereka kafir, engkau setia ketika mereka berkhianat."'
+      - '"Aku tidak mengenalmu."'
+      - '"Di mana engkau pada hari Hunain?"'
+      - '"Siapa engkau di antara Thayyi''?"'
+  - block: 1
+    question:
+      ar: ماذا أعد عدي عند راعيه؟
+      fr: Que fit préparer ʿAdī par son berger ?
+      en: What did 'Adi have his herdsman prepare?
+      id: Apa yang diminta 'Adi agar disiapkan penggembalanya?
+    options:
+      ar:
+      - أجمالا ذللا سمانا قريبة منه
+      - سيوفا ورماحا
+      - هدايا للنبي ﷺ
+      - خيلا للحرب
+      fr:
+      - Des chameaux dociles et gras, gardés près de lui
+      - Des épées et des lances
+      - Des cadeaux pour le Prophète ﷺ
+      - Des chevaux pour la guerre
+      en:
+      - Docile, fat camels kept near him
+      - Swords and spears
+      - Gifts for the Prophet ﷺ
+      - Horses for war
+      id:
+      - Unta yang jinak dan gemuk di dekatnya
+      - Pedang dan tombak
+      - Hadiah untuk Nabi ﷺ
+      - Kuda untuk perang
+  - block: 1
+    question:
+      ar: من ترك عدي وراءه لما فر إلى الشام؟
+      fr: Qui ʿAdī laissa-t-il derrière lui en fuyant au Shām ?
+      en: Whom did 'Adi leave behind when he fled to Syria?
+      id: Siapa yang ditinggalkan 'Adi ketika lari ke Syam?
+    options:
+      ar:
+      - ابنة حاتم
+      - زوجته وأولاده
+      - أمه
+      - أخاه الصغير
+      fr:
+      - La fille de Ḥātim
+      - Sa femme et ses enfants
+      - Sa mère
+      - Son petit frère
+      en:
+      - The daughter of Hatim
+      - His wife and children
+      - His mother
+      - His little brother
+      id:
+      - Putri Hatim
+      - Istri dan anak-anaknya
+      - Ibunya
+      - Adik laki-lakinya
+- id: adi.03
+  title:
+    ar: ابنة حاتم
+    fr: La fille de Ḥātim
+    en: The daughter of Hatim
+    id: Putri Hatim
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 64
+    quran_refs: []
+    text_ar: 'قال فجعلت ابنة حاتم في حظيرة بباب المسجد كانت السبايا تحبس بها فمر بها رسول الله ﷺ فقامت اليه وكانت امرأة جزلة. فقالت: يا رسول الله هلك الوالد وغاب الوافد فامنن على من الله عليك. قال: ومن وافدك؟ قالت عدي بن حاتم قال الفار من الله ورسوله قالت ثم مضى وتركني حتى إذا كان الغد مر بي فقلت له مثل ذلك وقال لي مثل ما قال بالأمس، قالت حتى إذا كان بعد الغد مر بي وقد يئست فاشار إليّ رجل خلفه أن قومي فكلميه. قالت فقمت اليه فقلت: يا رسول الله هلك الوالد وغاب الوافد فامنن على من الله عليك. فقال ﷺ قد فعلت فلا تعجلي بخروج حتى تجدى من قومك من يكون لك ثقة حتى يبلغك إلى بلادك ثم آذنينى، فسألت عن الرجل الّذي أشار إلى أن كلميه فقيل لي على بن أبى طالب قالت فقمت حتى قدم من بلى أو قضاعة قالت وإنما أريد أن آتى أخى بالشام فجئت فقلت يا رسول الله قد قدم رهط من قومي لي فيهم ثقة وبلاغ. قالت: فكساني وحملني وأعطانى نفقة فخرجت معهم حتى قدمت الشام قال عدي فو الله إني لقاعد في أهلي فنظرت إلى ظعينة تصوّب إلى قومنا قال فقلت ابنة حاتم قال فإذا هي هي فلما وقفت عليّ استحلت تقول القاطع الظالم احتملت بأهلك وولدك وتركت بقية والدك عورتك؟ قال قلت أي أخية لا تقولي إلا خيرا فو الله ما لي من عذر لقد صنعت ما ذكرت قال ثم نزلت فأقامت عندي فقلت لها وكانت امرأة حازمة ماذا ترين في أمر هذا الرجل، قالت أرى والله أن تلحق به سريعا فان يكن الرجل نبيا فللسابق اليه فضله وإن يكن ملكا فلن تزل في عز اليمن وأنت أنت. قال: قلت والله إن هذا الرأى'
+    text:
+      fr: 'Il dit : on mit la fille de Ḥātim dans un enclos, à la porte de la mosquée, où l''on gardait les captives. Le Messager d''Allah ﷺ passa près d''elle. Elle se leva vers lui ; c''était une femme de grand sens. Elle dit : « Ô Messager d''Allah, le père a péri, et le visiteur est absent. Fais-moi grâce, qu''Allah te fasse grâce. » Il dit : « Et qui est ton visiteur ? » Elle dit : « ʿAdī ibn Ḥātim. » Il dit : « Celui qui fuit Allah et Son messager ? » Elle dit : puis il s''en alla et me laissa. Le lendemain, il passa près de moi. Je lui dis la même chose, et il me dit la même chose que la veille. Le surlendemain, il passa près de moi, et j''avais désespéré. Un homme, derrière lui, me fit signe : « Lève-toi et parle-lui. » Je me levai vers lui et dis : « Ô Messager d''Allah, le père a péri, et le visiteur est absent. Fais-moi grâce, qu''Allah te fasse grâce. » Il ﷺ dit : « Je l''ai fait. Ne te hâte pas de partir, avant de trouver quelqu''un de ton peuple en qui tu aies confiance, qui te mène à ton pays. Puis avertis-moi. » Je demandai qui était l''homme qui m''avait fait signe de lui parler. On me dit : « ʿAlī ibn Abī Ṭālib. »
+
+
+        Je restai jusqu''à ce qu''arrivent des gens de Balī ou de Quḍāʿa. Je ne voulais que rejoindre mon frère au Shām. Je vins et dis : « Ô Messager d''Allah, un groupe de mon peuple est arrivé, en qui j''ai confiance et qui peut me mener. » Elle dit : il m''habilla, me donna une monture et de quoi dépenser. Je partis avec eux, jusqu''à arriver au Shām.
+
+
+        ʿAdī dit : par Allah, j''étais assis parmi ma famille quand je vis une femme sur son chameau, qui venait droit vers nous. Je dis : « La fille de Ḥātim ! » Et c''était bien elle. Quand elle s''arrêta près de moi, elle se mit à dire : « Rompeur de liens, injuste ! Tu as emporté ta famille et tes enfants, et tu as laissé ce qui restait de ton père, celle que tu devais protéger ! » Je dis : « Ô ma petite sœur, ne dis que du bien. Par Allah, je n''ai pas d''excuse. J''ai fait ce que tu as mentionné. » Puis elle descendit et demeura chez moi. Je lui dis, car c''était une femme avisée : « Que penses-tu de l''affaire de cet homme ? » Elle dit : « Par Allah, je pense que tu dois vite le rejoindre. Si l''homme est prophète, qui le devance vers lui aura son mérite. Et s''il est roi, tu ne seras pas abaissé [le texte porte « تزل », lire : تذل], dans la puissance du Yémen, toi étant toi. » Je dis : « Par Allah, voilà l''avis juste. »'
+      en: 'He said: the daughter of Hatim was put in an enclosure at the door of the mosque, where the captives were kept. The Messenger of Allah ﷺ passed by her. She rose to him; she was a woman of sound judgment. She said: "O Messenger of Allah, the father has perished, and the visitor is absent. Show me favor, may Allah show you favor." He said: "And who is your visitor?" She said: "''Adi ibn Hatim." He said: "The one who flees from Allah and His messenger?" She said: then he went on and left me. The next day he passed by me. I said the same to him, and he said to me the same as he had said the day before. The day after, he passed by me, and I had despaired. A man behind him signed to me: "Rise and speak to him." I rose to him and said: "O Messenger of Allah, the father has perished, and the visitor is absent. Show me favor, may Allah show you favor." He ﷺ said: "I have done so. Do not be in haste to leave until you find someone of your people whom you trust, who will bring you to your country. Then let me know." I asked who was the man who had signed to me to speak to him. I was told: "''Ali ibn Abi Talib."
+
+
+        I stayed until there came people of Bali or Quda''a. I wanted only to go to my brother in Syria. I came and said: "O Messenger of Allah, a group of my people has come whom I trust and who can bring me there." She said: he clothed me, gave me a mount and gave me provision. I set out with them until I came to Syria.
+
+
+        ''Adi said: by Allah, I was sitting among my family when I saw a woman on her camel coming straight towards us. I said: "The daughter of Hatim!" And it was she. When she stopped by me, she began to say: "Breaker of ties, wrongdoer! You carried off your family and your children and left what remained of your father, the one you had to protect!" I said: "O my little sister, say nothing but good. By Allah, I have no excuse. I did what you have mentioned." Then she got down and stayed with me. I said to her, for she was a prudent woman: "What do you think of the matter of this man?" She said: "By Allah, I think that you should join him quickly. If the man is a prophet, he who is first to come to him has his merit. And if he is a king, you will not be humbled [the text has "تزل", read: تذل] in the might of Yemen, you being you." I said: "By Allah, this is the right opinion."'
+      id: 'Ia berkata: putri Hatim ditempatkan di sebuah kandang di pintu masjid, tempat para tawanan perempuan ditahan. Rasulullah ﷺ melewatinya. Ia berdiri kepadanya; ia perempuan yang matang pikirannya. Ia berkata: "Wahai Rasulullah, ayah telah binasa dan pengunjung tidak ada. Berilah aku anugerah, semoga Allah memberimu anugerah." Beliau berkata: "Siapa pengunjungmu?" Ia berkata: "''Adi bin Hatim." Beliau berkata: "Yang lari dari Allah dan Rasul-Nya?" Ia berkata: kemudian beliau berlalu dan meninggalkanku. Esok harinya beliau melewatiku. Aku mengatakan hal yang sama kepadanya, dan beliau mengatakan kepadaku seperti yang dikatakannya kemarin. Lusanya beliau melewatiku, dan aku telah putus asa. Seorang lelaki di belakangnya memberi isyarat kepadaku: "Berdirilah dan bicaralah kepadanya." Aku berdiri kepadanya dan berkata: "Wahai Rasulullah, ayah telah binasa dan pengunjung tidak ada. Berilah aku anugerah, semoga Allah memberimu anugerah." Beliau ﷺ berkata: "Telah kulakukan. Janganlah tergesa-gesa pergi hingga engkau menemukan orang dari kaummu yang engkau percayai, yang mengantarmu ke negerimu. Kemudian beri tahulah aku." Aku bertanya siapa lelaki yang memberi isyarat kepadaku agar berbicara kepadanya. Dikatakan kepadaku: "''Ali bin Abi Thalib."
+
+
+        Aku tinggal hingga datang orang-orang dari Bali atau Qudha''ah. Aku hanya ingin mendatangi saudaraku di Syam. Aku datang dan berkata: "Wahai Rasulullah, sekelompok kaumku telah datang, yang kupercayai dan dapat mengantarku." Ia berkata: beliau memberiku pakaian, memberiku tunggangan dan memberiku nafkah. Aku berangkat bersama mereka hingga tiba di Syam.
+
+
+        ''Adi berkata: demi Allah, aku sedang duduk di tengah keluargaku ketika kulihat seorang perempuan di atas untanya menuju lurus kepada kami. Aku berkata: "Putri Hatim!" Dan ternyata memang dia. Ketika berhenti di dekatku, ia mulai berkata: "Pemutus silaturahim, orang zalim! Engkau membawa keluarga dan anak-anakmu dan meninggalkan sisa ayahmu, yang harus engkau lindungi!" Aku berkata: "Wahai saudariku, janganlah berkata selain yang baik. Demi Allah, aku tidak punya alasan. Aku telah melakukan apa yang engkau sebutkan." Kemudian ia turun dan tinggal bersamaku. Aku berkata kepadanya, dan ia perempuan yang bijak: "Apa pendapatmu tentang perkara orang ini?" Ia berkata: "Demi Allah, menurutku engkau harus segera bergabung dengannya. Jika orang itu seorang nabi, yang lebih dahulu datang kepadanya punya keutamaannya. Dan jika ia seorang raja, engkau tidak akan hina [teks memuat "تزل", baca: تذل] dalam kejayaan Yaman, sedangkan engkau tetap engkau." Aku berkata: "Demi Allah, inilah pendapat yang benar."'
+  quiz:
+  - block: 0
+    question:
+      ar: من أشار إلى ابنة حاتم أن تكلم رسول الله ﷺ؟
+      fr: Qui fit signe à la fille de Ḥātim de parler au Messager d'Allah ﷺ ?
+      en: Who signed to the daughter of Hatim to speak to the Messenger of Allah ﷺ?
+      id: Siapa yang memberi isyarat kepada putri Hatim agar berbicara kepada Rasulullah ﷺ?
+    options:
+      ar:
+      - علي بن أبي طالب
+      - أبو بكر
+      - عمر بن الخطاب
+      - عثمان بن عفان
+      fr:
+      - ʿAlī ibn Abī Ṭālib
+      - Abū Bakr
+      - ʿUmar ibn al-Khaṭṭāb
+      - ʿUthmān ibn ʿAffān
+      en:
+      - '''Ali ibn Abi Talib'
+      - Abu Bakr
+      - '''Umar ibn al-Khattab'
+      - '''Uthman ibn ''Affan'
+      id:
+      - '''Ali bin Abi Thalib'
+      - Abu Bakar
+      - '''Umar bin al-Khaththab'
+      - '''Utsman bin ''Affan'
+  - block: 0
+    question:
+      ar: ماذا أعطاها رسول الله ﷺ عند خروجها؟
+      fr: Que lui donna le Messager d'Allah ﷺ à son départ ?
+      en: What did the Messenger of Allah ﷺ give her when she left?
+      id: Apa yang diberikan Rasulullah ﷺ kepadanya ketika ia berangkat?
+    options:
+      ar:
+      - كسوة وراحلة ونفقة
+      - كتاب أمان لأخيها
+      - غنما وإبلا
+      - سيف أبيها
+      fr:
+      - Des habits, une monture et de quoi dépenser
+      - Une lettre de sauvegarde pour son frère
+      - Des moutons et des chameaux
+      - L'épée de son père
+      en:
+      - Clothes, a mount and provision
+      - A letter of safety for her brother
+      - Sheep and camels
+      - Her father's sword
+      id:
+      - Pakaian, tunggangan dan nafkah
+      - Surat jaminan keamanan untuk saudaranya
+      - Kambing dan unta
+      - Pedang ayahnya
+  - block: 0
+    question:
+      ar: بم نصحت أخاها؟
+      fr: Que conseilla-t-elle à son frère ?
+      en: What did she advise her brother?
+      id: Apa nasihatnya kepada saudaranya?
+    options:
+      ar:
+      - أن يلحق بالنبي ﷺ سريعا
+      - أن يبقى بالشام
+      - أن يذهب إلى قيصر
+      - أن يجمع قومه للقتال
+      fr:
+      - De rejoindre vite le Prophète ﷺ
+      - De rester au Shām
+      - D'aller chez César
+      - De réunir son peuple pour combattre
+      en:
+      - To join the Prophet ﷺ quickly
+      - To stay in Syria
+      - To go to Caesar
+      - To gather his people to fight
+      id:
+      - Segera bergabung dengan Nabi ﷺ
+      - Tetap di Syam
+      - Pergi kepada Kaisar
+      - Mengumpulkan kaumnya untuk berperang
+- id: adi.04
+  title:
+    ar: على هذه الوسادة
+    fr: Le coussin de cuir
+    en: The leather cushion
+    id: Bantal kulit
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 64
+    quran_refs: []
+    text_ar: 'قال فخرجت حتى أقدم على رسول الله ﷺ المدينة فدخلت عليه وهو في مسجده فسلمت عليه. فقال: من الرجل؟ فقلت عدي بن حاتم، فقام رسول الله ﷺ، وانطلق بى إلى بيته فو الله إنه لعامد بى اليه إذ لقيته امرأة ضعيفة كبيرة فاستوقفته فوقف لها طويلا تكلمه في حاجتها قال قلت في نفسي والله ما هذا بملك. قال: ثم مضى بى رسول الله ﷺ حتى إذا دخل بيته تناول وسادة من أدم محشوة ليفا فقذفها إلى فقال «اجلس على هذه» قال قلت بل أنت فاجلس عليها. قال «بل أنت» فجلست وجلس رسول الله ﷺ بالأرض، قال قلت في نفسي والله ما هذا بأمر ملك، ثم قال «إيه يا عدي بن حاتم ألم تك ركوسيا [حاشية: الركوسية. هو دين بين النصارى والصابئين ذكره في النهاية تفسيرا لهذا الخبر.]» قال قلت بلى! قال (أو لم تكن تسير في قومك بالمرباع) قال قلت بلى! قال «فان ذلك لم يكن يحل لك في دينك» قال قلت أجل! والله. قال وعرفت أنه بنى مرسل يعلم ما يجهل ثم قال «لعلك يا عدي إنما يمنعك من دخول في هذا الدين ما ترى من حاجتهم فو الله ليوشكن المال أن يفيض فيهم حتى لا يوجد من يأخذه، ولعلك إنما يمنعك من دخول فيه ما ترى من كثرة عدوهم وقلة عددهم فو الله ليوشكن أن تسمع بالمرأة تخرج من القادسية على بعيرها حتى تزور هذا البيت لا تخاف، ولعلك إنما يمنعك من دخول فيه إنك ترى أن الملك والسلطان في غيرهم وأيم الله ليوشكن أن تسمع بالقصور البيض من أرض بابل قد فتحت عليهم». قال: فأسلمت، قال فكان عدي يقول مضت اثنتان وبقيت الثالثة والله لتكونن وقد رأيت القصور البيض من أرض بابل قد فتحت، ورأيت المرأة تخرج من القادسية على بعيرها لا تخاف حتى تحج هذا البيت، وأيم الله لتكونن الثالثة ليفيض المال حتى لا يوجد من يأخذه. هكذا أورد ابن إسحاق رحمه الله هذا السياق بلا اسناد وله شواهد من وجوه أخر.'
+    text:
+      fr: 'Il dit : je partis, jusqu''à arriver auprès du Messager d''Allah ﷺ à Médine. J''entrai chez lui, alors qu''il était dans sa mosquée, et le saluai. Il dit : « Qui est l''homme ? » Je dis : « ʿAdī ibn Ḥātim. » Le Messager d''Allah ﷺ se leva et m''emmena vers sa maison. Par Allah, il m''y conduisait quand le rencontra une femme faible, âgée, qui l''arrêta. Il s''arrêta longtemps pour elle, tandis qu''elle lui parlait de son besoin. Je me dis en moi-même : « Par Allah, ce n''est pas un roi. »
+
+
+        Puis le Messager d''Allah ﷺ m''emmena. Quand il entra dans sa maison, il prit un coussin de cuir bourré de fibres de palmier et me le jeta, en disant : « Assieds-toi là-dessus. » Je dis : « Toi plutôt, assieds-toi dessus. » Il dit : « Non, toi. » Je m''assis, et le Messager d''Allah ﷺ s''assit par terre. Je me dis en moi-même : « Par Allah, ce n''est pas là l''affaire d''un roi. » Puis il dit : « Eh bien, ô ʿAdī ibn Ḥātim, n''étais-tu pas rakūsī [note de l''édition : la rakūsiyya est une religion entre les chrétiens et les sabéens. An-Nihāya l''a mentionné en expliquant ce récit] ? » Je dis : « Si ! » Il dit : « Ne prélevais-tu pas chez ton peuple le quart du butin ? » Je dis : « Si ! » Il dit : « Cela ne t''était pas permis dans ta religion. » Je dis : « Oui, par Allah ! » Et je reconnus que c''était un prophète envoyé, qui sait ce qu''on ignore.
+
+
+        Puis il dit : « Peut-être, ô ʿAdī, ce qui t''empêche d''entrer dans cette religion n''est-il que ce que tu vois de leur besoin. Par Allah, les biens vont bientôt déborder parmi eux, au point qu''il ne se trouvera personne pour les prendre. Peut-être ce qui t''empêche d''y entrer n''est-il que ce que tu vois du grand nombre de leurs ennemis et de leur petit nombre. Par Allah, tu entendras bientôt parler de la femme qui sort d''al-Qādisiyya sur son chameau pour visiter cette Maison, sans crainte. Et peut-être ce qui t''empêche d''y entrer n''est-il que de voir la royauté et le pouvoir chez d''autres qu''eux. Par Allah, tu entendras bientôt parler des palais blancs de la terre de Babylone, qui leur auront été ouverts. » Il dit : j''embrassai alors l''islam.
+
+
+        Il dit : ʿAdī disait : « Deux sont passées, et la troisième reste. Par Allah, elle sera ! J''ai vu les palais blancs de la terre de Babylone ouverts. J''ai vu la femme sortir d''al-Qādisiyya sur son chameau, sans crainte, jusqu''à faire le hajj de cette Maison. Et par Allah, la troisième sera : les biens déborderont, au point qu''il ne se trouvera personne pour les prendre. » Ainsi Ibn Isḥāq, qu''Allah lui fasse miséricorde, a donné ce récit, sans chaîne. Il a des appuis par d''autres chemins.'
+      en: 'He said: I set out until I came to the Messenger of Allah ﷺ in Medina. I went in to him while he was in his mosque and greeted him. He said: "Who is the man?" I said: "''Adi ibn Hatim." The Messenger of Allah ﷺ rose and took me to his house. By Allah, he was leading me to it when a weak old woman met him and stopped him. He stood a long time for her while she spoke to him of her need. I said to myself: "By Allah, this is no king."
+
+
+        Then the Messenger of Allah ﷺ took me on. When he entered his house, he took a leather cushion stuffed with palm fiber and threw it to me, saying: "Sit on this." I said: "Rather you, sit on it." He said: "No, you." I sat, and the Messenger of Allah ﷺ sat on the ground. I said to myself: "By Allah, this is not the way of a king." Then he said: "Well now, O ''Adi ibn Hatim, were you not a rakusi [note from the edition: the rakusiyya is a religion between the Christians and the Sabians. An-Nihaya mentioned it in explaining this report]?" I said: "Yes!" He said: "Did you not take from your people the quarter of the booty?" I said: "Yes!" He said: "That was not lawful for you in your religion." I said: "Yes indeed, by Allah!" And I knew that he was a prophet sent, who knows what is not known.
+
+
+        Then he said: "Perhaps, O ''Adi, what keeps you from entering this religion is only what you see of their need. By Allah, wealth will soon overflow among them until there is no one found to take it. Perhaps what keeps you from entering it is only what you see of the many who are their enemies and their own small number. By Allah, you will soon hear of the woman who goes out from al-Qadisiyya on her camel to visit this House, without fear. And perhaps what keeps you from entering it is only that you see kingship and power with others than them. By Allah, you will soon hear of the white palaces of the land of Babylon having been opened to them." He said: so I embraced Islam.
+
+
+        He said: ''Adi used to say: "Two have passed, and the third remains. By Allah, it will be! I have seen the white palaces of the land of Babylon opened. I have seen the woman go out from al-Qadisiyya on her camel, without fear, until she makes the hajj of this House. And by Allah, the third will be: wealth will overflow until there is no one found to take it." So Ibn Ishaq, may Allah have mercy on him, gave this account, without a chain. It has supports from other paths.'
+      id: 'Ia berkata: aku berangkat hingga tiba kepada Rasulullah ﷺ di Madinah. Aku masuk kepadanya ketika beliau di masjidnya dan memberi salam kepadanya. Beliau berkata: "Siapa orang ini?" Aku berkata: "''Adi bin Hatim." Rasulullah ﷺ berdiri dan membawaku ke rumahnya. Demi Allah, beliau sedang membawaku ke sana ketika seorang perempuan lemah dan tua menemuinya dan menghentikannya. Beliau berdiri lama untuknya sementara ia berbicara kepadanya tentang keperluannya. Aku berkata dalam hati: "Demi Allah, ini bukan raja."
+
+
+        Kemudian Rasulullah ﷺ membawaku. Ketika memasuki rumahnya, beliau mengambil bantal kulit berisi serabut kurma dan melemparkannya kepadaku seraya berkata: "Duduklah di atas ini." Aku berkata: "Engkau saja, duduklah di atasnya." Beliau berkata: "Tidak, engkau." Aku duduk, dan Rasulullah ﷺ duduk di tanah. Aku berkata dalam hati: "Demi Allah, ini bukan urusan seorang raja." Kemudian beliau berkata: "Nah, wahai ''Adi bin Hatim, bukankah engkau seorang rakusi [catatan edisi: rakusiyyah adalah agama di antara Nasrani dan Shabi''in. An-Nihayah menyebutkannya sebagai tafsir berita ini]?" Aku berkata: "Benar!" Beliau berkata: "Bukankah engkau mengambil dari kaummu seperempat rampasan?" Aku berkata: "Benar!" Beliau berkata: "Itu tidak halal bagimu dalam agamamu." Aku berkata: "Benar, demi Allah!" Dan aku tahu bahwa ia seorang nabi yang diutus, yang mengetahui apa yang tidak diketahui.
+
+
+        Kemudian beliau berkata: "Barangkali, wahai ''Adi, yang menghalangimu memasuki agama ini hanyalah kebutuhan mereka yang engkau lihat. Demi Allah, sebentar lagi harta akan melimpah di tengah mereka hingga tidak ditemukan orang yang mengambilnya. Barangkali yang menghalangimu memasukinya hanyalah banyaknya musuh mereka dan sedikitnya jumlah mereka yang engkau lihat. Demi Allah, sebentar lagi engkau akan mendengar tentang perempuan yang keluar dari al-Qadisiyah di atas untanya untuk mengunjungi Rumah ini tanpa takut. Dan barangkali yang menghalangimu memasukinya hanyalah karena engkau melihat kerajaan dan kekuasaan ada pada selain mereka. Demi Allah, sebentar lagi engkau akan mendengar tentang istana-istana putih di negeri Babil yang telah dibukakan bagi mereka." Ia berkata: maka aku masuk Islam.
+
+
+        Ia berkata: ''Adi berkata: "Dua telah berlalu, dan yang ketiga tersisa. Demi Allah, itu pasti terjadi! Aku telah melihat istana-istana putih di negeri Babil dibuka. Aku telah melihat perempuan keluar dari al-Qadisiyah di atas untanya tanpa takut hingga berhaji ke Rumah ini. Dan demi Allah, yang ketiga pasti terjadi: harta akan melimpah hingga tidak ditemukan orang yang mengambilnya." Demikian Ibnu Ishaq, semoga Allah merahmatinya, membawakan penuturan ini tanpa sanad. Ia memiliki penguat dari jalan-jalan lain.'
+  quiz:
+  - block: 0
+    question:
+      ar: 'لماذا قال عدي في نفسه أول مرة: ما هذا بملك؟'
+      fr: 'Pourquoi ʿAdī se dit-il d''abord : « Ce n''est pas un roi » ?'
+      en: 'Why did ''Adi first say to himself: "This is no king"?'
+      id: 'Mengapa ''Adi pertama kali berkata dalam hati: "Ini bukan raja"?'
+    options:
+      ar:
+      - وقف طويلا لامرأة ضعيفة كبيرة
+      - كان بيته صغيرا
+      - لم يكن له حرس
+      - كان يأكل مع الناس
+      fr:
+      - Il s'arrêta longtemps pour une femme faible et âgée
+      - Sa maison était petite
+      - Il n'avait pas de gardes
+      - Il mangeait avec les gens
+      en:
+      - He stood a long time for a weak old woman
+      - His house was small
+      - He had no guards
+      - He ate with the people
+      id:
+      - Beliau berdiri lama untuk seorang perempuan lemah dan tua
+      - Rumahnya kecil
+      - Beliau tidak punya pengawal
+      - Beliau makan bersama orang-orang
+  - block: 0
+    question:
+      ar: أين جلس رسول الله ﷺ في بيته؟
+      fr: Où le Messager d'Allah ﷺ s'assit-il dans sa maison ?
+      en: Where did the Messenger of Allah ﷺ sit in his house?
+      id: Di mana Rasulullah ﷺ duduk di rumahnya?
+    options:
+      ar:
+      - بالأرض
+      - على الوسادة
+      - على سرير
+      - على كرسي
+      fr:
+      - Par terre
+      - Sur le coussin
+      - Sur un lit
+      - Sur un siège
+      en:
+      - On the ground
+      - On the cushion
+      - On a bed
+      - On a chair
+      id:
+      - Di tanah
+      - Di atas bantal
+      - Di atas ranjang
+      - Di atas kursi
+  - block: 0
+    question:
+      ar: ما الثالثة التي كان عدي ينتظرها؟
+      fr: Quelle était la troisième chose que ʿAdī attendait ?
+      en: What was the third thing 'Adi was awaiting?
+      id: Apa hal ketiga yang ditunggu 'Adi?
+    options:
+      ar:
+      - فيض المال حتى لا يوجد من يأخذه
+      - فتح القصور البيض
+      - أمن المرأة في طريقها
+      - فتح الشام
+      fr:
+      - Que les biens débordent, sans personne pour les prendre
+      - L'ouverture des palais blancs
+      - La sécurité de la femme en chemin
+      - La conquête du Shām
+      en:
+      - Wealth overflowing until no one would take it
+      - The opening of the white palaces
+      - The safety of the woman on her way
+      - The conquest of Syria
+      id:
+      - Harta melimpah hingga tidak ada yang mengambilnya
+      - Terbukanya istana-istana putih
+      - Keamanan perempuan di jalannya
+      - Penaklukan Syam
+- id: adi.05
+  title:
+    ar: ولو بشق تمرة
+    fr: Fût-ce d'une moitié de datte
+    en: Even with half a date
+    id: Walau dengan separuh kurma
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 65
+    quran_refs: []
+    text_ar: 'فقال الامام احمد حدثنا محمد بن جعفر حدثنا شعبة سمعت سماك بن حرب سمعت عباد ابن حبيش يحدث عن عدي بن حاتم. قال: جاءت خيل رسول الله ﷺ وأنا بعقرب [حاشية: كذا في الأصول ولعلها عقرباء: كورة من كور دمشق، ومكان باليمامة.] فأخذوا عمتي وناسا فلما أتوا بهم رسول الله ﷺ قال فصفوا له. قالت: يا رسول الله بان الوافد وانقطع الولد وأنا عجوز كبيرة ما بى من خدمة فمنّ عليّ من الله عليك. فقال: ومن وافدك قالت عدي بن حاتم قال الّذي فر من الله ورسوله، قالت فمنّ على فلما رجع ورجل إلى جنبه - نرى أنه على - قال سليه حملانا قال فسألته فامر لها قال عدي فاتتنى فقالت لقد فعلت فعلة ما كان أبوك يفعلها وقالت ايته راغبا أو راهبا فقد أتاه فلان فأصاب منه وأتاه فلان فأصاب منه. قال فأتيته فإذا عنده امرأة وصبيان أو صبي فذكر قربهم منه فعرفت أنه ليس ملك كسرى ولا قيصر. فقال له: يا عدي بن حاتم ما أفرّك؟ أفرك أن يقال لا إله إلا الله فهل من إله إلا الله، ما أفرك؟ أفرك أن يقال الله أكبر فهل شيء هو أكبر من الله عز وجل، فأسلمت فرأيت وجهه استبشر'
+    text:
+      fr: 'L''imam Aḥmad dit, avec sa chaîne, de ʿAdī ibn Ḥātim : les cavaliers du Messager d''Allah ﷺ vinrent, alors que j''étais à ʿAqrab [note de l''édition : ainsi dans les originaux ; peut-être est-ce ʿAqrabāʾ, l''un des districts de Damas, et un lieu à al-Yamāma]. Ils prirent ma tante paternelle et des gens. Quand ils les amenèrent au Messager d''Allah ﷺ, on les mit en rang devant lui. Elle dit : « Ô Messager d''Allah, le visiteur s''est éloigné, les enfants se sont coupés, et je suis une vieille femme, âgée, bonne à aucun service. Fais-moi grâce, qu''Allah te fasse grâce. » Il dit : « Et qui est ton visiteur ? » Elle dit : « ʿAdī ibn Ḥātim. » Il dit : « Celui qui a fui Allah et Son messager. » Elle dit : il me fit grâce. Quand il revint, avec à son côté un homme que nous pensons être ʿAlī, [celui-ci] dit : « Demande-lui une monture. » Elle la lui demanda, et il en ordonna une pour elle.
+
+
+        ʿAdī dit : elle vint à moi et dit : « Tu as fait une chose que ton père ne faisait pas. » Elle dit : « Va à lui, par désir ou par crainte. Untel est allé à lui et en a obtenu, untel est allé à lui et en a obtenu. » J''allai à lui. Il y avait chez lui une femme et des enfants, ou un enfant, et il mentionna leur proximité avec lui. Je reconnus que ce n''était pas la royauté de Chosroès, ni de César. Il me dit : « Ô ʿAdī ibn Ḥātim, qu''est-ce qui t''a fait fuir ? T''a-t-il fait fuir qu''on dise : il n''y a de dieu qu''Allah ? Y a-t-il donc un dieu autre qu''Allah ? Qu''est-ce qui t''a fait fuir ? T''a-t-il fait fuir qu''on dise : Allah est plus grand ? Y a-t-il donc une chose plus grande qu''Allah, Puissant et Majestueux ? » J''embrassai l''islam, et je vis son visage se réjouir.'
+      en: 'The imam Ahmad said, with his chain, from ''Adi ibn Hatim: the horsemen of the Messenger of Allah ﷺ came while I was at ''Aqrab [note from the edition: so in the originals; perhaps it is ''Aqraba'', one of the districts of Damascus, and a place in al-Yamama]. They took my paternal aunt and some people. When they brought them to the Messenger of Allah ﷺ, they were lined up before him. She said: "O Messenger of Allah, the visitor has gone far, the children are cut off, and I am an old woman, advanced in years, fit for no service. Show me favor, may Allah show you favor." He said: "And who is your visitor?" She said: "''Adi ibn Hatim." He said: "The one who fled from Allah and His messenger." She said: he showed me favor. When he came back, with a man at his side whom we think was ''Ali, [the latter] said: "Ask him for a mount." She asked him, and he ordered one for her.
+
+
+        ''Adi said: she came to me and said: "You have done a thing that your father would not do." She said: "Go to him, out of desire or out of fear. So-and-so went to him and obtained from him, so-and-so went to him and obtained from him." I went to him. There were with him a woman and children, or a child, and he mentioned their nearness to him. I knew that it was not the kingship of Chosroes nor of Caesar. He said to me: "O ''Adi ibn Hatim, what made you flee? Did it make you flee that it is said: there is no god but Allah? Is there then a god other than Allah? What made you flee? Did it make you flee that it is said: Allah is greater? Is there then a thing greater than Allah, Mighty and Majestic?" I embraced Islam, and I saw his face rejoice.'
+      id: 'Imam Ahmad berkata, dengan sanadnya, dari ''Adi bin Hatim: pasukan berkuda Rasulullah ﷺ datang ketika aku berada di ''Aqrab [catatan edisi: demikian dalam naskah-naskah asli; barangkali itu ''Aqraba'', salah satu distrik Damaskus, dan sebuah tempat di al-Yamamah]. Mereka menawan bibiku dari pihak ayah dan beberapa orang. Ketika membawa mereka kepada Rasulullah ﷺ, mereka dibariskan di hadapannya. Ia berkata: "Wahai Rasulullah, pengunjung telah jauh, anak telah terputus, dan aku perempuan tua lanjut usia yang tidak sanggup melayani. Berilah aku anugerah, semoga Allah memberimu anugerah." Beliau berkata: "Siapa pengunjungmu?" Ia berkata: "''Adi bin Hatim." Beliau berkata: "Yang lari dari Allah dan Rasul-Nya." Ia berkata: beliau memberiku anugerah. Ketika beliau kembali, dan di sampingnya seorang lelaki yang kami kira ''Ali, [orang itu] berkata: "Mintalah tunggangan kepadanya." Ia memintanya, dan beliau memerintahkannya untuknya.
+
+
+        ''Adi berkata: ia mendatangiku dan berkata: "Engkau telah melakukan perbuatan yang tidak akan dilakukan ayahmu." Ia berkata: "Datangilah ia, karena berharap atau karena takut. Si fulan telah mendatanginya dan memperoleh darinya, si fulan telah mendatanginya dan memperoleh darinya." Aku mendatanginya. Ternyata di sisinya ada seorang perempuan dan anak-anak, atau seorang anak, dan ia menyebutkan kedekatan mereka dengannya. Aku tahu bahwa itu bukan kerajaan Kisra dan bukan pula Kaisar. Beliau berkata kepadaku: "Wahai ''Adi bin Hatim, apa yang membuatmu lari? Apakah membuatmu lari bahwa dikatakan: tidak ada tuhan selain Allah? Adakah tuhan selain Allah? Apa yang membuatmu lari? Apakah membuatmu lari bahwa dikatakan: Allah Mahabesar? Adakah sesuatu yang lebih besar daripada Allah ''Azza wa Jalla?" Aku masuk Islam, dan kulihat wajahnya bergembira.'
+  - kind: hadith
+    folded: true
+    page: 65
+    quran_refs: []
+    text_ar: وقال إن المغضوب عليهم اليهود وإن الضالين النصارى.
+    text:
+      fr: 'Et il dit : « Ceux qui encourent la colère sont les juifs, et les égarés sont les chrétiens. »'
+      en: 'And he said: "Those who incur wrath are the Jews, and those who go astray are the Christians."'
+      id: 'Dan beliau berkata: "Orang-orang yang dimurkai adalah Yahudi, dan orang-orang yang sesat adalah Nasrani."'
+  - kind: text
+    folded: false
+    page: 65
+    quran_refs: []
+    text_ar: 'قال ثم سألوه فحمد الله واثنى عليه ثم قال: أما بعد فلكم أيها الناس أن ترضخوا من الفضل ارتضخ امرؤ بصاع ببعض صاع بقبضة ببعض قبضة قال شعبة - وأكثر علمي أنه قال بتمرة بشق تمرة - وإنّ أحدكم لاقى الله فقاتل ما أقول ألم أجعلك سميعا بصيرا ألم أجعل لك مالا وولدا فماذا قدمت: فينظر من بين يديه ومن خلفه وعن يمينه وعن شماله فلا يجد شيئا فما يتقى النار إلا بوجهه فاتقوا النار ولو بشق تمرة فان لم تجدوه فبكلمة لينة، إني لا أخشى عليكم الفاقة لينصرنكم الله وليعطينكم - أو ليفتحن عليكم - حتى تسير الظعنية بين الحيرة ويثرب، إن أكثر ما يخاف السرق على ظعينتها. وقد رواه الترمذي من حديث شعبة وعمرو بن أبى قيس كلاهما عن سماك ثم قال حسن غريب لا نعرفه إلا من حديث سماك.'
+    text:
+      fr: 'Il dit : puis on lui demanda [l''aumône]. Il loua Allah et Le célébra, puis dit : « Après quoi : à vous, ô gens, de donner un peu du surplus. » Tel donna un ṣāʿ, tel une part de ṣāʿ, tel une poignée, tel une part de poignée. Shuʿba dit : et, au plus sûr de ce que je sais, il dit : tel une datte, tel une moitié de datte. « L''un de vous rencontrera Allah, qui dira ce que je dis : ne t''ai-Je pas fait entendant et voyant ? Ne t''ai-Je pas donné des biens et des enfants ? Qu''as-tu donc avancé ? Il regardera devant lui et derrière lui, à sa droite et à sa gauche, et ne trouvera rien. Il ne se gardera du Feu que par son visage. Gardez-vous donc du Feu, fût-ce d''une moitié de datte. Et si vous ne la trouvez pas, d''une parole douce. Je ne crains pas pour vous l''indigence. Allah vous secourra et vous donnera, ou : vous ouvrira [des pays], jusqu''à ce que la femme sur son chameau voyage entre al-Ḥīra et Yathrib, et le plus qu''elle craindra sera le vol sur sa monture. » At-Tirmidhī l''a rapporté du hadith de Shuʿba et de ʿAmr ibn Abī Qays, tous deux de Simāk, puis il dit : bon, étrange, nous ne le connaissons que du hadith de Simāk.'
+      en: 'He said: then they asked him [for alms]. He praised Allah and extolled Him, then said: "To proceed: it is for you, O people, to give a little of what is surplus." One gave a sa'', one part of a sa'', one a handful, one part of a handful. Shu''ba said: and as I know best, he said: one a date, one half a date. "One of you will meet Allah, who will say what I say: did I not make you hearing and seeing? Did I not give you wealth and children? What then have you sent ahead? He will look before him and behind him, to his right and to his left, and find nothing. He will guard himself from the Fire only with his face. So guard yourselves from the Fire, even with half a date. And if you do not find it, with a gentle word. I do not fear want for you. Allah will help you and give to you, or: will open [lands] for you, until the woman on her camel travels between al-Hira and Yathrib, and the most she will fear is theft upon her mount." At-Tirmidhi narrated it from the hadith of Shu''ba and ''Amr ibn Abi Qays, both from Simak, then said: good, strange, we know it only from the hadith of Simak.'
+      id: 'Ia berkata: kemudian mereka meminta [sedekah] kepadanya. Beliau memuji Allah dan menyanjung-Nya, kemudian berkata: "Amma ba''du: hendaklah kalian, wahai manusia, memberi sedikit dari kelebihan." Ada yang memberi satu sha'', ada yang sebagian sha'', ada yang segenggam, ada yang sebagian genggam. Syu''bah berkata: dan sejauh yang paling kuketahui, ia berkata: ada yang sebutir kurma, ada yang separuh kurma. "Salah seorang dari kalian akan bertemu Allah, dan Dia akan mengatakan apa yang kukatakan: bukankah telah Kujadikan engkau mendengar dan melihat? Bukankah telah Kuberikan kepadamu harta dan anak? Maka apa yang telah engkau dahulukan? Ia melihat ke depannya dan ke belakangnya, ke kanannya dan ke kirinya, dan tidak menemukan apa-apa. Ia tidak dapat menjaga diri dari neraka selain dengan wajahnya. Maka jagalah diri kalian dari neraka walau dengan separuh kurma. Jika kalian tidak menemukannya, dengan kata yang lembut. Aku tidak mengkhawatirkan kemiskinan atas kalian. Allah pasti menolong kalian dan memberi kalian, atau: membukakan [negeri-negeri] bagi kalian, hingga perempuan di atas untanya berjalan antara al-Hirah dan Yatsrib, dan yang paling ia takuti adalah pencurian atas tunggangannya." At-Tirmidzi meriwayatkannya dari hadis Syu''bah dan ''Amr bin Abi Qais, keduanya dari Simak, kemudian berkata: hasan gharib, kami tidak mengenalnya kecuali dari hadis Simak.'
+  quiz:
+  - block: 0
+    question:
+      ar: من أخذته الخيل في رواية الإمام أحمد؟
+      fr: Dans la version de l'imam Aḥmad, qui les cavaliers prirent-ils ?
+      en: In the imam Ahmad's version, whom did the horsemen take?
+      id: Dalam riwayat Imam Ahmad, siapa yang ditawan pasukan berkuda?
+    options:
+      ar:
+      - عمة عدي وناسا
+      - أم عدي
+      - أخت عدي وحدها
+      - عديا نفسه
+      fr:
+      - La tante de ʿAdī et des gens
+      - La mère de ʿAdī
+      - La sœur de ʿAdī seule
+      - ʿAdī lui-même
+      en:
+      - '''Adi''s aunt and some people'
+      - '''Adi''s mother'
+      - '''Adi''s sister alone'
+      - '''Adi himself'
+      id:
+      - Bibi 'Adi dan beberapa orang
+      - Ibu 'Adi
+      - Saudari 'Adi saja
+      - '''Adi sendiri'
+  - block: 0
+    question:
+      ar: عم سأل النبي ﷺ عديا؟
+      fr: Que demanda le Prophète ﷺ à ʿAdī ?
+      en: What did the Prophet ﷺ ask 'Adi?
+      id: Apa yang ditanyakan Nabi ﷺ kepada 'Adi?
+    options:
+      ar:
+      - ما أفرك؟
+      - كم معك من المال؟
+      - من أرسلك؟
+      - أين قومك؟
+      fr:
+      - « Qu'est-ce qui t'a fait fuir ? »
+      - « Combien de biens as-tu avec toi ? »
+      - « Qui t'a envoyé ? »
+      - « Où est ton peuple ? »
+      en:
+      - '"What made you flee?"'
+      - '"How much wealth do you have with you?"'
+      - '"Who sent you?"'
+      - '"Where are your people?"'
+      id:
+      - '"Apa yang membuatmu lari?"'
+      - '"Berapa harta yang ada padamu?"'
+      - '"Siapa yang mengutusmu?"'
+      - '"Di mana kaummu?"'
+  - block: 2
+    question:
+      ar: بم يتقي النار من لم يجد شق تمرة؟
+      fr: Avec quoi se garde du Feu qui ne trouve pas une moitié de datte ?
+      en: With what does one who finds no half date guard himself from the Fire?
+      id: Dengan apa menjaga diri dari neraka orang yang tidak menemukan separuh kurma?
+    options:
+      ar:
+      - بكلمة لينة
+      - بعتق رقبة
+      - بحج البيت
+      - بصوم شهر
+      fr:
+      - Avec une parole douce
+      - En affranchissant un esclave
+      - En faisant le hajj
+      - En jeûnant un mois
+      en:
+      - With a gentle word
+      - By freeing a slave
+      - By making the hajj
+      - By fasting a month
+      id:
+      - Dengan kata yang lembut
+      - Dengan memerdekakan budak
+      - Dengan berhaji
+      - Dengan puasa sebulan
+- id: adi.06
+  title:
+    ar: الظعينة من الحيرة
+    fr: La voyageuse d'al-Ḥīra
+    en: The traveller from al-Hira
+    id: Perempuan pengelana dari al-Hirah
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 66
+    quran_refs: []
+    text_ar: 'وقال الامام احمد أيضا حدثنا يزيد أنبأنا هشام بن حسان عن محمد بن سيرين عن أبى عبيدة - هو ابن حذيفة - عن رجل. قال قلت لعدي بن حاتم: حديث بلغني عنك أحب أن أسمعه منك قال نعم! لما بلغني خروج رسول الله ﷺ كرهت خروجه كراهية شديدة فخرجت حتى وقعت ناحية الروم - وفي رواية حتى قدمت على قيصر - قال فكرهت مكاني ذلك أشد من كراهتي لخروجه قال قلت والله لو أتيت هذا الرجل فان كان كاذبا لم يضرني وإن كان صادقا علمت قال فقدمت فأتيته فلما قدمت قال الناس عدي بن حاتم؟ فدخلت على رسول الله ﷺ فقال لي: يا عدي بن حاتم أسلم تسلم ثلاثا قال قلت انى على دين. قال: أنا أعلم بدينك منك فقلت أنت تعلم بديني منى قال نعم! الست من الركوسية وأنت تأكل مرباع قومك قلت بلى! قال هذا لا يحل لك في دينك قال نعم! فلم يعد أن قالها فتواضعت لها قال أما أنى أعلم الّذي يمنعك من الإسلام تقول إنما اتبعه ضعفة الناس ومن لا قوة لهم وقد رمتهم العرب، أتعرف الحيرة؟ قلت: لم أرها وقد سمعت بها قال فو الّذي نفسي بيده ليتمن الله هذا الأمر حتى تخرج الظعنية من الحيرة حتى تطوف بالبيت في غير جوار أحد، وليفتحن كنوز كسرى بن هرمز قال قلت كنوز ابن هرمز قال نعم! كسرى بن هرمز، وليبذلن المال حتى لا يقبله أحد. قال عدي بن حاتم: فهذه الظعينة [تأتى] من الحيرة تطوف بالبيت في غير جوار ولقد كنت فيمن فتح كنوز كسرى، والّذي نفسي بيده لتكونن الثالثة لأن رسول الله ﷺ قد قالها.'
+    text:
+      fr: 'L''imam Aḥmad dit aussi, avec sa chaîne, d''un homme : je dis à ʿAdī ibn Ḥātim : « Un hadith m''est parvenu de toi, que j''aimerais entendre de toi. » Il dit : « Oui ! Quand me parvint la venue du Messager d''Allah ﷺ, j''eus de sa venue une vive aversion. Je partis, jusqu''à me trouver du côté des Byzantins », et dans une version : « jusqu''à arriver chez César ». Il dit : j''eus pour ce lieu où j''étais une aversion plus vive que celle que j''avais pour sa venue. Je dis : « Par Allah, si j''allais à cet homme ! S''il est menteur, il ne me nuira pas ; et s''il est véridique, je le saurai. » J''arrivai et allai à lui. Quand j''arrivai, les gens dirent : « ʿAdī ibn Ḥātim ? » J''entrai auprès du Messager d''Allah ﷺ. Il me dit : « Ô ʿAdī ibn Ḥātim, embrasse l''islam, tu seras sauf », trois fois. Je dis : « Je suis dans une religion. » Il dit : « Je connais mieux ta religion que toi. » Je dis : « Tu connais ma religion mieux que moi ? » Il dit : « Oui ! N''es-tu pas de la rakūsiyya, et ne manges-tu pas le quart du butin de ton peuple ? » Je dis : « Si ! » Il dit : « Cela ne t''est pas permis dans ta religion. » Il dit : « Oui ! » Il ne l''eut pas plus tôt dit que je m''humiliai devant cette parole.
+
+
+        Il dit : « Je sais bien ce qui t''empêche d''embrasser l''islam. Tu dis : ne l''ont suivi que les faibles des gens et ceux qui n''ont pas de force, et les Arabes ont tiré sur eux. Connais-tu al-Ḥīra ? » Je dis : « Je ne l''ai pas vue, mais j''en ai entendu parler. » Il dit : « Par Celui dans la main de qui est mon âme, Allah mènera cette affaire à son terme, jusqu''à ce que la femme sorte d''al-Ḥīra sur son chameau et tourne autour de la Maison, sans la protection de personne. Et les trésors de Chosroès, fils de Hurmuz, seront ouverts. » Je dis : « Les trésors du fils de Hurmuz ? » Il dit : « Oui ! Chosroès, fils de Hurmuz. Et les biens seront offerts, au point que personne ne les acceptera. » ʿAdī ibn Ḥātim dit : « Voici que la femme [vient] d''al-Ḥīra sur son chameau et tourne autour de la Maison, sans protection. J''ai été de ceux qui ouvrirent les trésors de Chosroès. Et par Celui dans la main de qui est mon âme, la troisième sera, car le Messager d''Allah ﷺ l''a dite. »'
+      en: 'The imam Ahmad also said, with his chain, from a man: I said to ''Adi ibn Hatim: "A hadith has reached me from you that I would like to hear from you." He said: "Yes! When the coming forth of the Messenger of Allah ﷺ reached me, I had a strong aversion to his coming forth. I set out until I found myself on the side of the Byzantines", and in one version: "until I came to Caesar". He said: I had an aversion to that place of mine stronger than my aversion to his coming forth. I said: "By Allah, if I went to this man! If he is a liar, he will not harm me; and if he is truthful, I shall know." I arrived and went to him. When I arrived, the people said: "''Adi ibn Hatim?" I went in to the Messenger of Allah ﷺ. He said to me: "O ''Adi ibn Hatim, embrace Islam, you will be safe", three times. I said: "I am upon a religion." He said: "I know your religion better than you." I said: "You know my religion better than I?" He said: "Yes! Are you not of the rakusiyya, and do you not eat the quarter of your people''s booty?" I said: "Yes!" He said: "That is not lawful for you in your religion." He said: "Yes!" No sooner had he said it than I was humbled by it.
+
+
+        He said: "I know well what keeps you from Islam. You say: only the weak of the people and those who have no strength have followed him, and the Arabs have shot at them. Do you know al-Hira?" I said: "I have not seen it, but I have heard of it." He said: "By Him in whose hand is my soul, Allah will bring this matter to completion, until the woman goes out from al-Hira on her camel and circles the House, without anyone''s protection. And the treasures of Chosroes, son of Hurmuz, will be opened." I said: "The treasures of the son of Hurmuz?" He said: "Yes! Chosroes, son of Hurmuz. And wealth will be offered until no one will accept it." ''Adi ibn Hatim said: "Here is the woman [coming] from al-Hira on her camel and circling the House, without protection. I was among those who opened the treasures of Chosroes. And by Him in whose hand is my soul, the third will be, for the Messenger of Allah ﷺ has said it."'
+      id: 'Imam Ahmad juga berkata, dengan sanadnya, dari seorang lelaki: aku berkata kepada ''Adi bin Hatim: "Telah sampai kepadaku darimu sebuah hadis yang ingin kudengar darimu." Ia berkata: "Ya! Ketika sampai kepadaku kemunculan Rasulullah ﷺ, aku sangat membenci kemunculannya. Aku pergi hingga berada di wilayah Romawi", dan dalam satu riwayat: "hingga tiba kepada Kaisar". Ia berkata: aku membenci tempatku itu lebih hebat daripada kebencianku kepada kemunculannya. Aku berkata: "Demi Allah, seandainya kudatangi orang ini! Jika ia pendusta, ia tidak akan merugikanku; dan jika ia jujur, aku akan tahu." Aku tiba dan mendatanginya. Ketika aku tiba, orang-orang berkata: "''Adi bin Hatim?" Aku masuk kepada Rasulullah ﷺ. Beliau berkata kepadaku: "Wahai ''Adi bin Hatim, masuklah Islam, engkau akan selamat", tiga kali. Aku berkata: "Aku berada di atas suatu agama." Beliau berkata: "Aku lebih mengetahui agamamu daripada engkau." Aku berkata: "Engkau lebih mengetahui agamaku daripada aku?" Beliau berkata: "Ya! Bukankah engkau dari rakusiyyah, dan engkau memakan seperempat rampasan kaummu?" Aku berkata: "Benar!" Beliau berkata: "Itu tidak halal bagimu dalam agamamu." Ia berkata: "Ya!" Begitu beliau mengucapkannya, aku pun tunduk karenanya.
+
+
+        Beliau berkata: "Aku tahu apa yang menghalangimu dari Islam. Engkau berkata: yang mengikutinya hanyalah orang-orang lemah dan orang yang tidak punya kekuatan, dan orang Arab telah memanah mereka. Tahukah engkau al-Hirah?" Aku berkata: "Aku belum melihatnya, tetapi telah mendengar tentangnya." Beliau berkata: "Demi Dia yang jiwaku di tangan-Nya, Allah pasti menyempurnakan urusan ini hingga perempuan keluar dari al-Hirah di atas untanya dan bertawaf di Rumah ini tanpa perlindungan seorang pun. Dan perbendaharaan Kisra bin Hurmuz pasti dibuka." Aku berkata: "Perbendaharaan putra Hurmuz?" Beliau berkata: "Ya! Kisra bin Hurmuz. Dan harta akan ditawarkan hingga tidak seorang pun menerimanya." ''Adi bin Hatim berkata: "Inilah perempuan [datang] dari al-Hirah di atas untanya bertawaf di Rumah ini tanpa perlindungan. Aku termasuk orang yang membuka perbendaharaan Kisra. Dan demi Dia yang jiwaku di tangan-Nya, yang ketiga pasti terjadi, karena Rasulullah ﷺ telah mengatakannya."'
+  - kind: hadith
+    folded: true
+    page: 66
+    quran_refs: []
+    text_ar: 'ثم قال احمد حدثنا يونس بن محمد حدثنا حماد بن زيد عن أيوب عن محمد بن سيرين عن أبى عبيدة بن حذيفة عن رجل. وقال حماد وهشام عن محمد بن أبى عبيدة ولم يذكر عن رجل. قال: كنت أسأل الناس عن حديث عدي بن حاتم وهو إلى جنبي ولا أسأله قال فأتيته فسألته فقال نعم! فذكر الحديث. وقال الحافظ أبو بكر البيهقي أنبأنا أبو عمرو الأديب أنبأنا أبو بكر الإسماعيلي أخبرنى الحسن بن سفيان حدثنا إسحاق بن إبراهيم أنبأنا النضر بن شميل أنبأنا إسرائيل أنبأنا سعد الطائي أنبأنا محل بن خليفة عن عدي بن حاتم. قال: بينا أنا عند النبي ﷺ إذ أتاه رجل فشكى اليه الفاقة، وأتاه آخر فشكى اليه قطع السبيل. قال: يا عدي بن حاتم هل رأيت الحيرة؟ قلت لم أرها وقد انبئت عنها قال فأن طالت بك حياة لترين الظعينة ترتحل من الحيرة حتى تطوف بالكعبة لا تخاف أحدا إلا الله عز وجل. قال قلت في نفسي فان ذعار طيِّئ - الذين سعروا البلاد - ولئن طالت بك حياة لنفتحن كنوز كسرى بن هرمز قلت كسرى بن هرمز؟ قال كسرى بن هرمز، ولئن طالت بك حياة لترين الرجل يخرج بملء كفه من ذهب أو فضة يطلب من يقبله منه فلا يجد أحدا يقبله منه، وليلقين الله أحدكم يوم يلقاه ليس بينه وبينه ترجمان فينظر عن يمينه فلا يرى إلا جهنم وينظر عن شماله فلا يرى إلا جهنم. قال عدي سمعت رسول الله ﷺ يقول: «اتقوا النار ولو بشق تمرة فان لم تجدوا شق تمرة فبكلمة طيبة» قال عدي فقد رأيت الظعينة ترتحل من الكوفة حتى تطوف بالبيت لا تخاف إلا الله عز وجل، وكنت فيمن افتتح كنوز كسرى بن هرمز، ولئن طالت بكم حياة سترون ما قال أبو القاسم ﷺ. وقد رواه البخاري عن محمد بن الحكم عن النضر بن شميل به بطوله. وقد رواه من وجه آخر عن سعدان بن بشر عن سعد أبى مجاهد الطائي عن محل بن خليفة عن عدي به. ورواه الامام احمد والنسائي من حديث شعبة عن سعد أبى مجاهد الطائي به. وممن روى هذه القصة عن عدي عامر بن شرحبيل الشعبي فذكر نحوه. وقال: لا تخاف إلا الله والذئب على غنمها. وثبت في صحيح البخاري من حديث شعبة وعند مسلم من حديث زهير بن معاوية كلاهما عن أبى إسحاق عن عبد الله بن معقل بن مقرن المزني عن عدي ابن حاتم. قال قال رسول الله ﷺ: «اتقوا النار ولو بشق تمرة» ولفظ مسلم «من استطاع منكم أن يستتر من النار ولو بشق تمرة فليفعل»'
+    text:
+      fr: 'Puis Aḥmad dit, avec sa chaîne, d''Abū ʿUbayda ibn Ḥudhayfa, d''un homme, et une autre version ne mentionne pas « d''un homme » : j''interrogeais les gens sur le hadith de ʿAdī ibn Ḥātim, alors qu''il était à côté de moi, et je ne l''interrogeais pas. J''allai à lui et l''interrogeai. Il dit : « Oui ! », et il mentionna le hadith.
+
+
+        Le ḥāfiẓ Abū Bakr al-Bayhaqī dit, avec sa chaîne, de ʿAdī ibn Ḥātim : tandis que j''étais auprès du Prophète ﷺ, un homme vint à lui et se plaignit de l''indigence. Un autre vint et se plaignit du brigandage sur les chemins. Il dit : « Ô ʿAdī ibn Ḥātim, as-tu vu al-Ḥīra ? » Je dis : « Je ne l''ai pas vue, mais on m''en a parlé. » Il dit : « Si ta vie est longue, tu verras la femme partir d''al-Ḥīra sur son chameau et tourner autour de la Kaʿba, sans craindre personne qu''Allah, Puissant et Majestueux. » Je me dis en moi-même : « Où [le texte porte « فان », lire : فأين] seront donc les brigands de Ṭayyiʾ, qui ont mis les pays en feu ? » [Il dit :] « Et si ta vie est longue, nous ouvrirons les trésors de Chosroès, fils de Hurmuz. » Je dis : « Chosroès, fils de Hurmuz ? » Il dit : « Chosroès, fils de Hurmuz. Et si ta vie est longue, tu verras l''homme sortir avec plein sa paume d''or ou d''argent, cherchant qui l''accepte de lui, et ne trouvant personne qui l''accepte de lui. Et l''un de vous rencontrera Allah, le jour où il Le rencontrera, sans interprète entre lui et Lui. Il regardera à sa droite et ne verra que l''enfer, il regardera à sa gauche et ne verra que l''enfer. » ʿAdī dit : j''ai entendu le Messager d''Allah ﷺ dire : « Gardez-vous du Feu, fût-ce d''une moitié de datte. Et si vous ne trouvez pas une moitié de datte, d''une bonne parole. » ʿAdī dit : j''ai vu la femme partir d''al-Kūfa sur son chameau et tourner autour de la Maison, sans craindre qu''Allah, Puissant et Majestueux. J''ai été de ceux qui ouvrirent les trésors de Chosroès, fils de Hurmuz. Et si votre vie est longue, vous verrez ce qu''a dit Abū al-Qāsim ﷺ.
+
+
+        Al-Bukhārī l''a rapporté en entier, avec sa chaîne, d''an-Naḍr ibn Shumayl, et par un autre chemin, avec sa chaîne, de ʿAdī. L''imam Aḥmad et an-Nasāʾī l''ont rapporté du hadith de Shuʿba. Parmi ceux qui ont rapporté cette histoire de ʿAdī, il y a ʿĀmir ibn Shuraḥbīl ash-Shaʿbī. Il en mentionna de semblable et dit : « sans craindre qu''Allah, et le loup pour ses moutons ».
+
+
+        Il est établi dans le Ṣaḥīḥ d''al-Bukhārī, et chez Muslim, avec leurs chaînes, de ʿAdī ibn Ḥātim : le Messager d''Allah ﷺ dit : « Gardez-vous du Feu, fût-ce d''une moitié de datte. » Les mots de Muslim : « Qui de vous peut se protéger du Feu, fût-ce d''une moitié de datte, qu''il le fasse. »'
+      en: 'Then Ahmad said, with his chain, from Abu ''Ubayda ibn Hudhayfa, from a man, and another version does not mention "from a man": I used to ask people about the hadith of ''Adi ibn Hatim while he was beside me, and I did not ask him. I went to him and asked him. He said: "Yes!", and he mentioned the hadith.
+
+
+        The hafiz Abu Bakr al-Bayhaqi said, with his chain, from ''Adi ibn Hatim: while I was with the Prophet ﷺ, a man came to him and complained of want. Another came to him and complained of robbery on the roads. He said: "O ''Adi ibn Hatim, have you seen al-Hira?" I said: "I have not seen it, but I have been told of it." He said: "If your life is long, you will see the woman set out from al-Hira on her camel and circle the Ka''ba, fearing no one but Allah, Mighty and Majestic." I said to myself: "Where [the text has "فان", read: فأين] then will be the brigands of Tayyi'', who have set the lands ablaze?" [He said:] "And if your life is long, we shall open the treasures of Chosroes, son of Hurmuz." I said: "Chosroes, son of Hurmuz?" He said: "Chosroes, son of Hurmuz. And if your life is long, you will see the man go out with his palm full of gold or silver, looking for one who will accept it from him, and finding no one to accept it from him. And one of you will meet Allah, on the day he meets Him, with no interpreter between him and Him. He will look to his right and see only Hell, he will look to his left and see only Hell." ''Adi said: I heard the Messenger of Allah ﷺ say: "Guard yourselves from the Fire, even with half a date. And if you do not find half a date, with a good word." ''Adi said: I have seen the woman set out from al-Kufa on her camel and circle the House, fearing none but Allah, Mighty and Majestic. I was among those who opened the treasures of Chosroes, son of Hurmuz. And if your life is long, you will see what Abu al-Qasim ﷺ said.
+
+
+        Al-Bukhari narrated it in full, with his chain, from an-Nadr ibn Shumayl, and by another path, with his chain, from ''Adi. The imam Ahmad and an-Nasa''i narrated it from the hadith of Shu''ba. Among those who narrated this story from ''Adi is ''Amir ibn Shurahbil ash-Sha''bi. He mentioned the like of it and said: "fearing none but Allah, and the wolf for her sheep".
+
+
+        It is established in the Sahih of al-Bukhari, and in Muslim, with their chains, from ''Adi ibn Hatim: the Messenger of Allah ﷺ said: "Guard yourselves from the Fire, even with half a date." Muslim''s words: "Whoever of you can shield himself from the Fire, even with half a date, let him do so."'
+      id: 'Kemudian Ahmad berkata, dengan sanadnya, dari Abu ''Ubaidah bin Hudzaifah, dari seorang lelaki, dan riwayat lain tidak menyebutkan "dari seorang lelaki": aku bertanya kepada orang-orang tentang hadis ''Adi bin Hatim, padahal ia di sampingku dan aku tidak bertanya kepadanya. Aku mendatanginya dan bertanya kepadanya. Ia berkata: "Ya!", lalu menyebutkan hadis itu.
+
+
+        Al-Hafizh Abu Bakar al-Baihaqi berkata, dengan sanadnya, dari ''Adi bin Hatim: ketika aku berada di sisi Nabi ﷺ, seorang lelaki mendatanginya dan mengeluhkan kemiskinan. Yang lain mendatanginya dan mengeluhkan perampokan di jalan. Beliau berkata: "Wahai ''Adi bin Hatim, pernahkah engkau melihat al-Hirah?" Aku berkata: "Aku belum melihatnya, tetapi telah diberi tahu tentangnya." Beliau berkata: "Jika umurmu panjang, engkau akan melihat perempuan berangkat dari al-Hirah di atas untanya hingga bertawaf di Ka''bah, tidak takut kepada siapa pun selain Allah ''Azza wa Jalla." Aku berkata dalam hati: "Lalu di mana [teks memuat "فان", baca: فأين] para penyamun Thayyi'' yang telah membakar negeri-negeri?" [Beliau berkata:] "Dan jika umurmu panjang, kita akan membuka perbendaharaan Kisra bin Hurmuz." Aku berkata: "Kisra bin Hurmuz?" Beliau berkata: "Kisra bin Hurmuz. Dan jika umurmu panjang, engkau akan melihat orang keluar dengan emas atau perak sepenuh telapak tangannya, mencari orang yang menerimanya darinya, dan tidak menemukan seorang pun yang menerimanya darinya. Dan salah seorang dari kalian akan bertemu Allah pada hari ia bertemu dengan-Nya tanpa penerjemah antara ia dan Dia. Ia melihat ke kanannya dan tidak melihat selain Jahannam, ia melihat ke kirinya dan tidak melihat selain Jahannam." ''Adi berkata: aku mendengar Rasulullah ﷺ berkata: "Jagalah diri kalian dari neraka walau dengan separuh kurma. Jika kalian tidak menemukan separuh kurma, dengan kata yang baik." ''Adi berkata: aku telah melihat perempuan berangkat dari al-Kufah di atas untanya hingga bertawaf di Rumah ini, tidak takut selain kepada Allah ''Azza wa Jalla. Aku termasuk orang yang membuka perbendaharaan Kisra bin Hurmuz. Dan jika umur kalian panjang, kalian akan melihat apa yang dikatakan Abul Qasim ﷺ.
+
+
+        Al-Bukhari meriwayatkannya secara lengkap, dengan sanadnya, dari an-Nadhr bin Syumail, dan dari jalan lain, dengan sanadnya, dari ''Adi. Imam Ahmad dan an-Nasa''i meriwayatkannya dari hadis Syu''bah. Di antara yang meriwayatkan kisah ini dari ''Adi ialah ''Amir bin Syurahbil asy-Sya''bi. Ia menyebutkan yang serupa dan berkata: "tidak takut selain kepada Allah, dan serigala atas kambingnya".
+
+
+        Telah tetap dalam Shahih al-Bukhari, dan pada Muslim, dengan sanad mereka, dari ''Adi bin Hatim: Rasulullah ﷺ berkata: "Jagalah diri kalian dari neraka walau dengan separuh kurma." Lafaz Muslim: "Siapa di antara kalian yang mampu melindungi diri dari neraka walau dengan separuh kurma, hendaklah ia melakukannya."'
+  quiz:
+  - block: 0
+    question:
+      ar: لماذا قرر عدي أن يأتي النبي ﷺ؟
+      fr: Pourquoi ʿAdī décida-t-il d'aller au Prophète ﷺ ?
+      en: Why did 'Adi decide to go to the Prophet ﷺ?
+      id: Mengapa 'Adi memutuskan mendatangi Nabi ﷺ?
+    options:
+      ar:
+      - إن كان كاذبا لم يضره وإن كان صادقا علم
+      - لأن قيصر أمره
+      - ليطلب مالا
+      - لأن قومه ألحوا عليه
+      fr:
+      - S'il était menteur, il ne lui nuirait pas, et s'il était véridique, il le saurait
+      - César le lui avait ordonné
+      - Pour demander des biens
+      - Son peuple insistait
+      en:
+      - If he was a liar he would not harm him, and if truthful he would know
+      - Caesar had ordered him
+      - To ask for wealth
+      - His people pressed him
+      id:
+      - Jika beliau pendusta tidak merugikannya, dan jika jujur ia akan tahu
+      - Kaisar memerintahkannya
+      - Untuk meminta harta
+      - Kaumnya mendesaknya
+  - block: 0
+    question:
+      ar: من أين تخرج الظعينة في الحديث؟
+      fr: D'où sort la femme sur son chameau, dans le hadith ?
+      en: From where does the woman on her camel go out in the hadith?
+      id: Dari mana perempuan di atas untanya keluar dalam hadis itu?
+    options:
+      ar:
+      - من الحيرة
+      - من دمشق
+      - من صنعاء
+      - من اليمامة
+      fr:
+      - D'al-Ḥīra
+      - De Damas
+      - De Ṣanʿāʾ
+      - D'al-Yamāma
+      en:
+      - From al-Hira
+      - From Damascus
+      - From San'a'
+      - From al-Yamama
+      id:
+      - Dari al-Hirah
+      - Dari Damaskus
+      - Dari Shan'a'
+      - Dari al-Yamamah
+  - block: 0
+    question:
+      ar: كنوز من شهد عدي فتحها؟
+      fr: De qui ʿAdī vit-il ouvrir les trésors ?
+      en: Whose treasures did 'Adi see opened?
+      id: Perbendaharaan siapa yang disaksikan 'Adi dibuka?
+    options:
+      ar:
+      - كسرى بن هرمز
+      - قيصر
+      - النجاشي
+      - المقوقس
+      fr:
+      - Chosroès, fils de Hurmuz
+      - César
+      - Le Négus
+      - Al-Muqawqis
+      en:
+      - Chosroes, son of Hurmuz
+      - Caesar
+      - The Negus
+      - Al-Muqawqis
+      id:
+      - Kisra bin Hurmuz
+      - Kaisar
+      - Najasyi
+      - Al-Muqauqis
+- id: adi.07
+  title:
+    ar: مكارم الأخلاق
+    fr: Les nobles caractères
+    en: Noble character
+    id: Akhlak yang mulia
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 67
+    quran_refs: []
+    text_ar: 'طريق أخرى فيها شاهد لما تقدم وقد قال الحافظ البيهقي أنبأنا أبو عبد الله الحافظ حدثني أبو بكر بن محمد بن عبد الله بن يوسف ثنا أبو سعيد عبيد بن كثير ابن عبد الواحد الكوفي ثنا ضرار بن صرد ثنا عاصم بن حميد عن أبى حمزة الثمالي عن عبد الرحمن ابن جندب عن كميل بن زياد النخعي. قال قال على بن أبى طالب: يا سبحان الله ما أزهد كثيرا من الناس في خير عجبا لرجل يجيئه أخوه المسلم في الحاجة فلا يرى نفسه للخير أهلا، فلو كان لا يرجو ثوابا ولا يخشى عقابا لكان ينبغي له أن يسارع في مكارم الأخلاق فإنها تدل على سبيل النجاح، فقام اليه رجل فقال فداك أبى وأمى يا أمير المؤمنين سمعته من رسول الله ﷺ قال نعم! وما هو خير منه لما أتى بسبايا طيء وقفت جارية'
+    text:
+      fr: 'Une autre voie, qui contient un appui à ce qui précède. Le ḥāfiẓ al-Bayhaqī dit, avec sa chaîne, de Kumayl ibn Ziyād an-Nakhaʿī : ʿAlī ibn Abī Ṭālib dit : « Gloire à Allah ! Comme beaucoup de gens se détournent du bien ! Étonnant est l''homme à qui vient son frère musulman pour un besoin, et qui ne se voit pas digne du bien. Même s''il n''espérait pas de récompense et ne craignait pas de châtiment, il devrait se hâter vers les nobles caractères, car ils montrent la voie de la réussite. » Un homme se leva vers lui et dit : « Que mon père et ma mère soient ta rançon, ô Commandeur des croyants ! L''as-tu entendu du Messager d''Allah ﷺ ? » Il dit : « Oui ! Et mieux que cela. Quand on amena les captives de Ṭayyiʾ, une jeune fille se tint debout, »'
+      en: 'Another way, in which there is a support for what has gone before. The hafiz al-Bayhaqi said, with his chain, from Kumayl ibn Ziyad an-Nakha''i: ''Ali ibn Abi Talib said: "Glory be to Allah! How little many people care for good! Strange is the man to whom his Muslim brother comes in need, and who does not see himself as worthy of good. Even if he hoped for no reward and feared no punishment, he ought to hasten to noble character, for it shows the way of success." A man rose to him and said: "May my father and my mother be your ransom, O Commander of the Believers! Did you hear it from the Messenger of Allah ﷺ?" He said: "Yes! And better than that. When the captives of Tayyi'' were brought, a young woman stood up,"'
+      id: 'Jalan lain, yang di dalamnya ada penguat bagi apa yang telah lalu. Al-Hafizh al-Baihaqi berkata, dengan sanadnya, dari Kumail bin Ziyad an-Nakha''i: ''Ali bin Abi Thalib berkata: "Mahasuci Allah! Betapa banyak orang tidak berminat pada kebaikan! Mengherankan orang yang didatangi saudaranya sesama muslim untuk suatu keperluan, lalu tidak melihat dirinya layak berbuat baik. Seandainya pun ia tidak mengharap pahala dan tidak takut siksa, sepatutnya ia bersegera kepada akhlak yang mulia, sebab itu menunjukkan jalan keberhasilan." Seorang lelaki berdiri kepadanya dan berkata: "Ayah dan ibuku menjadi tebusanmu, wahai Amirul Mukminin! Apakah engkau mendengarnya dari Rasulullah ﷺ?" Ia berkata: "Ya! Dan yang lebih baik darinya. Ketika para tawanan perempuan Thayyi'' didatangkan, seorang gadis berdiri,"'
+  - kind: hadith
+    folded: true
+    page: 67
+    quran_refs: []
+    text_ar: 'حمراء لعساء دلفاء عيطاء شماء الأنف معتدلة القامة والهامة درماء الكعبين خدلة الساقين لفاء الفخذين خميصة الخصرين ضامرة الكشحين مصقولة المتنين. قال: فلما رأيتها أعجبت بها وقلت لأطلبن إلى رسول الله ﷺ يجعلها في فيئي'
+    text:
+      fr: '« au teint clair, aux lèvres brunes, au nez fin, au long cou, au nez haut, de taille et de tête bien proportionnées, aux chevilles pleines, aux jambes rondes, aux cuisses fortes, à la taille mince, aux flancs étroits, au dos lisse. » Il dit : « Quand je la vis, elle me plut, et je dis : je demanderai au Messager d''Allah ﷺ de la mettre dans ma part de butin. »'
+      en: '"of fair complexion, dark-lipped, fine-nosed, long-necked, high-nosed, well proportioned in stature and head, full in the ankles, round in the legs, strong in the thighs, slender at the waist, narrow in the flanks, smooth in the back." He said: "When I saw her, she pleased me, and I said: I will ask the Messenger of Allah ﷺ to put her in my share of the spoils."'
+      id: '"berkulit cerah, berbibir gelap, berhidung halus, berleher panjang, berhidung mancung, seimbang perawakan dan kepalanya, penuh mata kakinya, bulat betisnya, kuat pahanya, ramping pinggangnya, sempit lambungnya, halus punggungnya." Ia berkata: "Ketika melihatnya, aku terpikat padanya, dan aku berkata: akan kuminta kepada Rasulullah ﷺ agar menjadikannya dalam bagian faiku."'
+  - kind: text
+    folded: false
+    page: 67
+    quran_refs: []
+    text_ar: 'فلما تكلمت أنسيت جمالها من فصاحتها. فقالت: يا محمد إن رأيت أن تخلى عنا ولا تشمت بنا أحياء العرب فانى ابنة سيد قومي وإن أبى كان يحمى الذمار ويفك العاني ويشبع الجائع ويكسو العاري ويقرى الضيف ويطعم الطعام ويفش السلام ولم يرد طالب حاجة قط، أنا ابنة حاتم طيِّئ فقال رسول الله ﷺ: يا جارية هذه صفة المؤمنين حقا لو كان أبوك مسلما لترحمنا عليه خلوا عنها فان أباها كان يحب مكارم الأخلاق والله يحب مكارم الأخلاق. فقام أبو بردة بن نيار. فقال: يا رسول الله تحب مكارم الأخلاق [حاشية: كذا في الأصلين.] فقال رسول الله ﷺ «والّذي نفسي بيده لا يدخل أحد الجنة إلا بحسن الخلق». هذا حديث حسن المتن غريب الاسناد جدا عزيز المخرج وقد ذكرنا ترجمة حاتم طيِّئ أيام الجاهلية عند ذكرنا من مات من أعيان المشهورين فيها وما كان يسديه حاتم إلى الناس من المكارم والإحسان إلا أن نفع ذلك في الآخرة معذوق بالايمان [حاشية: أي معلق به كما يفهم من غريب النهاية.] وهو ممن لم يقل يوما من الدهر رب اغفر لي خطيئتي يوم الدين. وقد زعم الواقدي أن رسول الله ﷺ بعث على بن أبى طالب في ربيع الآخر من سنة تسع إلى بلاد طيِّئ فجاء معه بسبايا فيهم أخت عدي بن حاتم وجاء معه بسيفين كانا في بيت الصنم يقال لأحدهما الرسوب والآخر المخذم كان الحارث بن أبى سمر [حاشية: كذا في الأصل: وفي التيمورية ابن أبى إسحاق.] قد نذرهما لذلك الصنم.'
+    text:
+      fr: '« Quand elle parla, son éloquence me fit oublier sa beauté. Elle dit : « Ô Muḥammad, si tu veux bien nous relâcher et ne pas faire se réjouir de notre malheur les tribus des Arabes ! Je suis la fille du maître de mon peuple. Mon père défendait ce qu''il devait défendre, délivrait le captif, rassasiait l''affamé, habillait celui qui était nu, accueillait l''hôte, donnait à manger, répandait le salut et ne renvoyait jamais qui venait avec un besoin. Je suis la fille de Ḥātim de Ṭayyiʾ. » Le Messager d''Allah ﷺ dit : « Ô jeune fille, telle est la description des croyants, en vérité. Si ton père avait été musulman, nous aurions demandé la miséricorde pour lui. Relâchez-la, car son père aimait les nobles caractères, et Allah aime les nobles caractères. » » Abū Burda ibn Niyār se leva et dit : « Ô Messager d''Allah, tu aimes les nobles caractères [note de l''édition : ainsi dans les deux originaux] ? » Le Messager d''Allah ﷺ dit : « Par Celui dans la main de qui est mon âme, nul n''entrera au Paradis si ce n''est par le bon caractère. »
+
+
+        Ce hadith est bon par son texte, très étrange par sa chaîne, rare par sa source. Nous avons mentionné la notice de Ḥātim de Ṭayyiʾ, aux jours de l''ignorance, en mentionnant les notables célèbres qui y moururent, et ce que Ḥātim prodiguait aux gens de générosités et de bienfaits. Mais l''utilité de cela dans l''au-delà est liée [note de l''édition : c''est-à-dire : y est suspendue, comme on le comprend de Gharīb an-Nihāya] à la foi, et il est de ceux qui n''ont pas dit un seul jour : « Seigneur, pardonne-moi ma faute au Jour de la rétribution. »
+
+
+        Al-Wāqidī a prétendu que le Messager d''Allah ﷺ envoya ʿAlī ibn Abī Ṭālib, en rabīʿ al-ākhir de l''année neuf, au pays de Ṭayyiʾ. Il ramena avec lui des captives, dont la sœur de ʿAdī ibn Ḥātim, et deux épées qui étaient dans la maison de l''idole, l''une appelée ar-Rasūb et l''autre al-Mikhdham. Al-Ḥārith ibn Abī Samr [note de l''édition : ainsi dans l''original ; dans la Taymūriyya : Ibn Abī Isḥāq] les avait vouées à cette idole.'
+      en: '"When she spoke, her eloquence made me forget her beauty. She said: ''O Muhammad, if you would see fit to release us and not let the tribes of the Arabs gloat over us! I am the daughter of the master of my people. My father protected what he had to protect, freed the captive, filled the hungry, clothed the naked, received the guest, gave food, spread the greeting and never turned away one who came with a need. I am the daughter of Hatim of Tayyi''.'' The Messenger of Allah ﷺ said: ''O young woman, this is the description of the believers in truth. If your father had been a Muslim, we would have asked mercy for him. Release her, for her father loved noble character, and Allah loves noble character.''" Abu Burda ibn Niyar rose and said: "O Messenger of Allah, you love noble character [note from the edition: so in the two originals]?" The Messenger of Allah ﷺ said: "By Him in whose hand is my soul, no one will enter Paradise but by good character."
+
+
+        This hadith is good in its text, very strange in its chain, rare in its source. We have mentioned the notice of Hatim of Tayyi'', in the days of ignorance, when mentioning the famous notables who died in them, and the generosities and kindness Hatim lavished on people. But the benefit of that in the Hereafter is tied [note from the edition: that is, hangs on it, as is understood from Gharib an-Nihaya] to faith, and he is of those who did not say on any day: "Lord, forgive me my fault on the Day of Recompense."
+
+
+        Al-Waqidi claimed that the Messenger of Allah ﷺ sent ''Ali ibn Abi Talib, in Rabi'' al-Akhir of the year nine, to the land of Tayyi''. He brought back captives, among them the sister of ''Adi ibn Hatim, and two swords that were in the house of the idol, one called ar-Rasub and the other al-Mikhdham. Al-Harith ibn Abi Samr [note from the edition: so in the original; in the Taymuriyya: Ibn Abi Ishaq] had vowed them to that idol.'
+      id: '"Ketika ia berbicara, aku dibuat lupa akan kecantikannya oleh kefasihannya. Ia berkata: ''Wahai Muhammad, kiranya engkau berkenan melepaskan kami dan tidak membuat kabilah-kabilah Arab bergembira atas musibah kami! Aku putri pemimpin kaumku. Ayahku membela apa yang harus dibelanya, membebaskan tawanan, mengenyangkan yang lapar, memberi pakaian kepada yang telanjang, menjamu tamu, memberi makan, menyebarkan salam dan tidak pernah menolak orang yang datang dengan keperluan. Aku putri Hatim dari Thayyi''.'' Rasulullah ﷺ berkata: ''Wahai gadis, inilah sifat orang-orang mukmin yang sebenarnya. Seandainya ayahmu muslim, tentu kami memohonkan rahmat baginya. Lepaskanlah ia, sebab ayahnya mencintai akhlak yang mulia, dan Allah mencintai akhlak yang mulia.''" Abu Burdah bin Niyar berdiri dan berkata: "Wahai Rasulullah, engkau mencintai akhlak yang mulia [catatan edisi: demikian dalam kedua naskah asli]?" Rasulullah ﷺ berkata: "Demi Dia yang jiwaku di tangan-Nya, tidak seorang pun masuk surga kecuali dengan akhlak yang baik."
+
+
+        Hadis ini hasan matannya, sangat gharib sanadnya, langka sumbernya. Kami telah menyebutkan riwayat hidup Hatim dari Thayyi'' pada masa jahiliah ketika menyebutkan tokoh-tokoh masyhur yang meninggal padanya, dan kemurahan serta kebaikan yang diberikan Hatim kepada orang-orang. Hanya saja manfaat hal itu di akhirat terikat [catatan edisi: yaitu bergantung padanya, sebagaimana dipahami dari Gharib an-Nihayah] dengan iman, dan ia termasuk orang yang tidak pernah berkata pada suatu hari pun: "Ya Tuhanku, ampunilah kesalahanku pada Hari Pembalasan."
+
+
+        Al-Waqidi menyatakan bahwa Rasulullah ﷺ mengutus ''Ali bin Abi Thalib pada Rabi''ul Akhir tahun kesembilan ke negeri Thayyi''. Ia kembali membawa tawanan-tawanan perempuan, di antaranya saudari ''Adi bin Hatim, dan dua pedang yang ada di rumah berhala, yang satu bernama ar-Rasub dan yang lain al-Mikhdzam. Al-Harits bin Abi Samr [catatan edisi: demikian dalam naskah asli; dalam Taimuriyyah: Ibnu Abi Ishaq] telah menazarkan keduanya untuk berhala itu.'
+  quiz:
+  - block: 0
+    question:
+      ar: على ماذا تدل مكارم الأخلاق في قول علي؟
+      fr: Que montrent les nobles caractères, dans la parole de ʿAlī ?
+      en: What does noble character show, in 'Ali's words?
+      id: Ditunjukkan ke mana oleh akhlak yang mulia, menurut ucapan 'Ali?
+    options:
+      ar:
+      - على سبيل النجاح
+      - على كثرة المال
+      - على شرف النسب
+      - على طول العمر
+      fr:
+      - La voie de la réussite
+      - L'abondance des biens
+      - La noblesse du lignage
+      - La longueur de la vie
+      en:
+      - The way of success
+      - Abundance of wealth
+      - Nobility of lineage
+      - Length of life
+      id:
+      - Jalan keberhasilan
+      - Banyaknya harta
+      - Mulianya nasab
+      - Panjangnya umur
+  - block: 2
+    question:
+      ar: لماذا أطلق رسول الله ﷺ ابنة حاتم في هذه الرواية؟
+      fr: Dans cette version, pourquoi le Messager d'Allah ﷺ fit-il relâcher la fille de Ḥātim ?
+      en: In this version, why did the Messenger of Allah ﷺ have the daughter of Hatim released?
+      id: Dalam riwayat ini, mengapa Rasulullah ﷺ membebaskan putri Hatim?
+    options:
+      ar:
+      - لأن أباها كان يحب مكارم الأخلاق
+      - لأن أخاها فداها
+      - لأنها كانت مريضة
+      - لأن قومها هددوا
+      fr:
+      - Parce que son père aimait les nobles caractères
+      - Parce que son frère la racheta
+      - Parce qu'elle était malade
+      - Parce que son peuple menaçait
+      en:
+      - Because her father loved noble character
+      - Because her brother ransomed her
+      - Because she was ill
+      - Because her people threatened
+      id:
+      - Karena ayahnya mencintai akhlak yang mulia
+      - Karena saudaranya menebusnya
+      - Karena ia sakit
+      - Karena kaumnya mengancam
+  - block: 2
+    question:
+      ar: بم يدخل الناس الجنة في آخر الحديث؟
+      fr: D'après la fin du hadith, par quoi entre-t-on au Paradis ?
+      en: By the end of the hadith, by what does one enter Paradise?
+      id: Menurut akhir hadis, dengan apa orang masuk surga?
+    options:
+      ar:
+      - بحسن الخلق
+      - بكثرة المال
+      - بشرف القبيلة
+      - بقول الشعر
+      fr:
+      - Par le bon caractère
+      - Par l'abondance des biens
+      - Par la noblesse de la tribu
+      - Par la poésie
+      en:
+      - By good character
+      - By abundance of wealth
+      - By the nobility of the tribe
+      - By poetry
+      id:
+      - Dengan akhlak yang baik
+      - Dengan banyaknya harta
+      - Dengan kemuliaan kabilah
+      - Dengan bersyair
