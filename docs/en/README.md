@@ -1106,6 +1106,7 @@ available:
 135. **Shama'il: his character** (8 episodes): "His character was the Qur'an", pardon, bravery, Anas, Abu 'Umayr, humility, speech, the smile.
 136. **Shama'il: his generosity, modesty and humour** (6 episodes): the wind sent forth, the money from al-Bahrayn, work at home, Sahl's leaf, the she-camel's young, Zahir.
 137. **Shama'il: his asceticism** (11 episodes): servant and prophet, the mat, the rider and the tree, barley bread, the two black things, the bed, the seven dinars, Bilal and the debts, sitting with the weak.
+138. **Shama'il: his worship, his courage and the earlier books** (10 episodes): the thankful servant, the tears, Badr and Hunayn, his description in the Torah, the community of Ahmad, the images of the prophets, the greeting of Zayd ibn 'Amr.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

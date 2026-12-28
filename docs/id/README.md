@@ -1116,6 +1116,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 135. **Syamail: akhlak beliau** (8 episode): "Akhlaknya adalah Al-Qur'an", pemaafan, keberanian, Anas, Abu 'Umair, kerendahan hati, ucapan, senyuman.
 136. **Syamail: kedermawanan, kerendahan hati dan gurauan beliau** (6 episode): angin yang diembuskan, harta dari al-Bahrain, pekerjaan di rumah, lembaran Sahl, anak unta betina, Zahir.
 137. **Syamail: kezuhudan beliau** (11 episode): hamba dan nabi, tikar, pengendara dan pohon, roti jelai, dua yang hitam, alas tidur, tujuh dinar, Bilal dan utang-utang, duduk bersama kaum lemah.
+138. **Syamail: ibadah, keberanian dan kitab-kitab terdahulu** (10 episode): hamba yang bersyukur, air mata, Badar dan Hunain, gambarannya dalam Taurat, umat Ahmad, gambar para nabi, salam Zaid bin 'Amr.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
