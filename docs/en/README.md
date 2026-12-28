@@ -1016,6 +1016,7 @@ available:
 45. **The reverse at Uhud** (7 episodes): the archers leave their post, the wounds, Abu Sufyan and 'Umar, Talha, Sa'd.
 46. **The trials of Uhud** (8 episodes): Abu 'Ubayda, Anas ibn an-Nadr, the end of Ubayy ibn Khalaf, Umm 'Umara.
 47. **The end of the day of Uhud** (9 episodes): Quzman, al-Usayrim, 'Amr ibn al-Jamuh, the supplication, Sa'd ibn ar-Rabi'.
+48. **The martyrs of Uhud** (8 episodes): the prayer, Safiyya, the burial, Jabir's father, the green birds.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

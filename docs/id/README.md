@@ -1026,6 +1026,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 45. **Kemunduran di Uhud** (7 episode): para pemanah meninggalkan pos, luka-luka, Abu Sufyan dan 'Umar, Thalhah, Sa'd.
 46. **Cobaan di Uhud** (8 episode): Abu 'Ubaidah, Anas bin an-Nadhr, akhir Ubay bin Khalaf, Ummu 'Umarah.
 47. **Akhir hari Uhud** (9 episode): Quzman, al-Ushairim, 'Amr bin al-Jamuh, doa, Sa'd bin ar-Rabi'.
+48. **Para syuhada Uhud** (8 episode): shalat, Shafiyyah, penguburan, ayah Jabir, burung-burung hijau.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
