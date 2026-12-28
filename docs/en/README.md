@@ -1007,6 +1007,9 @@ available:
     the poet shown grace, the plot and the Islam of 'Umayr ibn Wahb.
 39. **The people of Badr and their merit** (8 episodes): their names and number, the fourteen martyrs,
     the prisoners who teach writing, Haritha in al-Firdaws.
+40. **The emigration of Zaynab and the poems of Badr** (6 episodes): the leaving of Mecca, the ring given to the shepherd,
+    the Islam of Abu al-'As.
+41. **The end of year 2** (5 episodes): the expedition of the sawiq, the two she-camels of 'Ali, the marriage of 'Ali and Fatima.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

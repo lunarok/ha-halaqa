@@ -1029,6 +1029,9 @@ vous avez lu. Chapitres disponibles :
     le poète gracié, le complot et l'islam de ʿUmayr ibn Wahb.
 39. **Les gens de Badr et leur mérite** (8 épisodes) : leurs noms et leur nombre, les quatorze martyrs,
     les prisonniers qui enseignent l'écriture, Ḥāritha dans al-Firdaws.
+40. **L'émigration de Zaynab et les poèmes de Badr** (6 épisodes) : la sortie de La Mecque, la bague confiée au berger,
+    l'islam d'Abū al-ʿĀṣ.
+41. **La fin de l'an 2** (5 épisodes) : l'expédition du sawīq, les deux chamelles de ʿAlī, le mariage de ʿAlī et Fāṭima.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

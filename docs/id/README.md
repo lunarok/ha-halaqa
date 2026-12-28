@@ -1017,6 +1017,9 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
     penyair yang diampuni, persekongkolan dan keislaman 'Umair bin Wahb.
 39. **Orang-orang Badar dan keutamaan mereka** (8 episode): nama dan jumlah mereka, empat belas syuhada,
     tawanan yang mengajarkan tulisan, Haritsah di al-Firdaus.
+40. **Hijrah Zainab dan syair-syair Badar** (6 episode): keluar dari Makkah, cincin yang dititipkan kepada penggembala,
+    keislaman Abu al-'Ash.
+41. **Akhir tahun 2** (5 episode): perang Sawiq, kedua unta 'Ali, pernikahan 'Ali dan Fathimah.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
