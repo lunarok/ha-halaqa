@@ -1081,6 +1081,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 100. **Zaid al-Khail dan 'Adi bin Hatim** (7 episode): pelarian 'Adi ke Syam, putri Hatim, bantal kulit, separuh kurma, perempuan pengelana dari al-Hirah.
 101. **Daus, kaum Asy'ari, Murad, Zubaid dan Kindah** (6 episode): "Ya Allah, berilah petunjuk kepada Daus", "iman itu Yaman", janji yang ditepati Abu Bakar, Farwah bin Musaik, 'Amr bin Ma'dikarib, al-Asy'ats.
 102. **Surat-surat ke Yaman, Jarir dan Wa'il bin Hujr** (7 episode): al-A'sya dari Bani Mazin, penduduk Jurasy, surat kepada raja-raja Himyar, surat 'Amr bin Hazm, Jarir bin 'Abdullah.
+103. **Laqith, Ziyad ash-Shuda'i dan Tamim ad-Dari** (8 episode): lima kunci kegaiban, sumur Shuda', perempuan tua dari Tamim, Thariq dan unta merah, Farwah al-Judzami, al-Jassasah.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

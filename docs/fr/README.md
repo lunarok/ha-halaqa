@@ -1093,6 +1093,7 @@ vous avez lu. Chapitres disponibles :
 100. **Zayd al-Khayl et ʿAdī ibn Ḥātim** (7 épisodes) : la fuite de ʿAdī au Shām, la fille de Ḥātim, le coussin de cuir, la moitié de datte, la voyageuse d'al-Ḥīra.
 101. **Daws, les Ashʿarites, Murād, Zubayd et Kinda** (6 épisodes) : « Ô Allah, guide Daws », « la foi est yéménite », la promesse tenue par Abū Bakr, Farwa ibn Musayk, ʿAmr ibn Maʿdīkarib, al-Ashʿath.
 102. **Les lettres au Yémen, Jarīr et Wāʾil ibn Ḥujr** (7 épisodes) : al-Aʿshā des Banū Māzin, les gens de Jurash, la lettre aux rois de Ḥimyar, la lettre de ʿAmr ibn Ḥazm, Jarīr ibn ʿAbd Allāh.
+103. **Laqīṭ, Ziyād aṣ-Ṣudāʾī et Tamīm ad-Dārī** (8 épisodes) : les cinq clés de l'invisible, le puits de Ṣudāʾ, la vieille femme de Tamīm, Ṭāriq et le chameau roux, Farwa al-Judhāmī, la Jassāsa.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
