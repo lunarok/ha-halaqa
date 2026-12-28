@@ -967,6 +967,8 @@ vous avez lu. Chapitres disponibles :
    l'interruption, la façon dont la révélation venait, la première prière.
 7. **Les premiers musulmans** (14 épisodes) : ʿAlī, Abū Bakr, Bilāl, Ibn Masʿūd, Ḥamza,
    Abū Dharr et les autres.
+8. **L'appel public** (11 épisodes) : le mont aṣ-Ṣafā, Abū Lahab et Abū Jahl, la protection
+   d'Abū Ṭālib.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

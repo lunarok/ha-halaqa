@@ -25,7 +25,7 @@ from custom_components.halaqa.quiz import story_questions
 from custom_components.halaqa.reminder import async_message
 
 # The chapters shipped, in the order of the book, with their number of episodes
-CHAPTERS = {"nasab": 6, "mawlid": 7, "rida": 9, "shabab": 9, "bisharat": 16, "wahy": 11, "awwalun": 14}
+CHAPTERS = {"nasab": 6, "mawlid": 7, "rida": 9, "shabab": 9, "bisharat": 16, "wahy": 11, "awwalun": 14, "dawa": 11}
 
 
 @pytest.fixture(scope="module")

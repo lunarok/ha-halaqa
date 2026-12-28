@@ -955,6 +955,8 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
    cara wahyu datang, salat pertama.
 7. **Orang-orang pertama yang masuk Islam** (14 episode): 'Ali, Abu Bakar, Bilal, Ibnu Mas'ud,
    Hamzah, Abu Dzar, dan lainnya.
+8. **Dakwah terang-terangan** (11 episode): bukit ash-Shafa, Abu Lahab dan Abu Jahal,
+   perlindungan Abu Thalib.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

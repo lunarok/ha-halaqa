@@ -943,6 +943,8 @@ available:
    the pause, how revelation came, the first prayer.
 7. **The first Muslims** (14 episodes): 'Ali, Abu Bakr, Bilal, Ibn Mas'ud, Hamza,
    Abu Dharr and the others.
+8. **The open call** (11 episodes): the hill of as-Safa, Abu Lahab and Abu Jahl, the protection
+   of Abu Talib.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
