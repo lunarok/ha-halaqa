@@ -1073,6 +1073,7 @@ available:
 102. **The letters to Yemen, Jarir and Wa'il ibn Hujr** (7 episodes): al-A'sha of the Banu Mazin, the people of Jurash, the letter to the kings of Himyar, the letter of 'Amr ibn Hazm, Jarir ibn 'Abd Allah.
 103. **Laqit, Ziyad as-Suda'i and Tamim ad-Dari** (8 episodes): the five keys of the unseen, the well of Suda', the old woman of Tamim, Tariq and the red camel, Farwa al-Judhami, the Jassasa.
 104. **The last delegations, from Asad to the wolf** (11 episodes): Asad, 'Abs, Fazara and the rain, Muharib, Kilab, 'Uqayl, Sulaym, Hilal, Taghlib, Khawlan, the twenty qualities of al-Azd, the envoy of the wild beasts, the jinn.
+105. **The year 10: Khalid, Abu Musa and Mu'adh to Yemen** (8 episodes): the Banu al-Harith ibn Ka'b, "make things easy", the farewell to Mu'adh and the counsels to him, the zakat on cows, his debt, the judge.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

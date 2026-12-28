@@ -1095,6 +1095,7 @@ vous avez lu. Chapitres disponibles :
 102. **Les lettres au Yémen, Jarīr et Wāʾil ibn Ḥujr** (7 épisodes) : al-Aʿshā des Banū Māzin, les gens de Jurash, la lettre aux rois de Ḥimyar, la lettre de ʿAmr ibn Ḥazm, Jarīr ibn ʿAbd Allāh.
 103. **Laqīṭ, Ziyād aṣ-Ṣudāʾī et Tamīm ad-Dārī** (8 épisodes) : les cinq clés de l'invisible, le puits de Ṣudāʾ, la vieille femme de Tamīm, Ṭāriq et le chameau roux, Farwa al-Judhāmī, la Jassāsa.
 104. **Les dernières délégations, d'Asad au loup** (11 épisodes) : Asad, ʿAbs, Fazāra et la pluie, Muḥārib, Kilāb, ʿUqayl, Sulaym, Hilāl, Taghlib, Khawlān, les vingt qualités d'al-Azd, le délégué des fauves, les djinns.
+105. **L'an 10 : Khālid, Abū Mūsā et Muʿādh au Yémen** (8 épisodes) : les Banū al-Ḥārith ibn Kaʿb, « facilitez », l'adieu à Muʿādh et ses recommandations, la zakat des vaches, sa dette, le juge.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
