@@ -1086,6 +1086,7 @@ vous avez lu. Chapitres disponibles :
 93. **Le séjour à Tabūk et le retour** (9 épisodes) : le sermon au palmier, la prière sur un absent, l'envoyé d'Héraclius, Ayla, Ukaydir, l'eau de Wādī al-Mushaqqaq, Dhū al-Bijādayn, Abū Ruhm, le complot du défilé.
 94. **La mosquée du Dommage et Kaʿb ibn Mālik** (8 épisodes) : la mosquée brûlée, l'arrivée à Médine, les cinquante nuits de Kaʿb et son repentir, Abū Lubāba et les piliers, le poème d'al-ʿAbbās.
 95. **La délégation de Thaqīf et la démolition d'al-Lāt** (8 épisodes) : le martyre de ʿUrwa ibn Masʿūd, « pas de bien dans une religion sans prière », ʿUthmān ibn Abī al-ʿĀṣ, al-Mughīra et la pioche, l'écrit pour Thaqīf.
+96. **La mort d'Ibn Ubayy et le hajj d'Abū Bakr** (6 épisodes) : la prière sur Ibn Ubayy, les journées des Anṣār par Ḥassān, la sourate Barāʾa, les hérauts de Minā, les événements de l'année neuf.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
