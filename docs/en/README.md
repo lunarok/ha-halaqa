@@ -1069,6 +1069,7 @@ available:
 98. **Thumama, Musaylima and the delegation of Najran** (9 episodes): Thumama tied in the mosque, the dream of the two bracelets, Musaylima's letter, the bishop of Najran, the exchange of curses avoided.
 99. **'Amir ibn at-Tufayl, Arbad and Dimam** (6 episodes): the plot of 'Amir and Arbad, the hand withered on the sword, the thunderbolt, the questions of Dimam ibn Tha'laba.
 100. **Zayd al-Khayl and 'Adi ibn Hatim** (7 episodes): 'Adi's flight to Syria, the daughter of Hatim, the leather cushion, half a date, the traveller from al-Hira.
+101. **Daws, the Ash'aris, Murad, Zubayd and Kinda** (6 episodes): "O Allah, guide Daws", "faith is Yemeni", the promise kept by Abu Bakr, Farwa ibn Musayk, 'Amr ibn Ma'dikarib, al-Ash'ath.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

@@ -1091,6 +1091,7 @@ vous avez lu. Chapitres disponibles :
 98. **Thumāma, Musaylima et la délégation de Najrān** (9 épisodes) : Thumāma attaché dans la mosquée, le rêve des deux bracelets, la lettre de Musaylima, l'évêque de Najrān, l'échange de malédictions évité.
 99. **ʿĀmir ibn aṭ-Ṭufayl, Arbad et Ḍimām** (6 épisodes) : le complot de ʿĀmir et d'Arbad, la main desséchée sur l'épée, la foudre, les questions de Ḍimām ibn Thaʿlaba.
 100. **Zayd al-Khayl et ʿAdī ibn Ḥātim** (7 épisodes) : la fuite de ʿAdī au Shām, la fille de Ḥātim, le coussin de cuir, la moitié de datte, la voyageuse d'al-Ḥīra.
+101. **Daws, les Ashʿarites, Murād, Zubayd et Kinda** (6 épisodes) : « Ô Allah, guide Daws », « la foi est yéménite », la promesse tenue par Abū Bakr, Farwa ibn Musayk, ʿAmr ibn Maʿdīkarib, al-Ashʿath.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

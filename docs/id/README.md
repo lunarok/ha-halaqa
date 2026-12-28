@@ -1079,6 +1079,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 98. **Tsumamah, Musailimah dan utusan Najran** (9 episode): Tsumamah diikat di masjid, mimpi dua gelang, surat Musailimah, uskup Najran, saling melaknat yang dihindari.
 99. **'Amir bin ath-Thufail, Arbad dan Dhimam** (6 episode): persekongkolan 'Amir dan Arbad, tangan yang kaku di atas pedang, petir, pertanyaan Dhimam bin Tsa'labah.
 100. **Zaid al-Khail dan 'Adi bin Hatim** (7 episode): pelarian 'Adi ke Syam, putri Hatim, bantal kulit, separuh kurma, perempuan pengelana dari al-Hirah.
+101. **Daus, kaum Asy'ari, Murad, Zubaid dan Kindah** (6 episode): "Ya Allah, berilah petunjuk kepada Daus", "iman itu Yaman", janji yang ditepati Abu Bakar, Farwah bin Musaik, 'Amr bin Ma'dikarib, al-Asy'ats.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
