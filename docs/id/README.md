@@ -999,6 +999,8 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
     Anshar, kelahiran Ibnu az-Zubair, azan, ekspedisi-ekspedisi pertama.
 30. **Tahun kedua, peperangan-peperangan pertama** (9 episode): Mukhairiq, orang-orang munafik Madinah,
     al-Abwa', Hamzah di tepi laut, Buwath, al-'Usyairah, Badar yang pertama.
+31. **Bulan haram, kiblat, dan puasa** (8 episode): surat 'Abdullah bin Jahsy, pemindahan kiblat,
+    puasa Ramadan, Id yang pertama.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

@@ -989,6 +989,8 @@ available:
     the generosity of the Ansar, the birth of Ibn az-Zubayr, the call to prayer, the first expeditions.
 30. **The second year, the first campaigns** (9 episodes): Mukhayriq, the hypocrites of Medina,
     al-Abwa', Hamza at the seashore, Buwat, al-'Ushayra, the first Badr.
+31. **The sacred month, the qibla and the fast** (8 episodes): the letter of 'Abd Allah ibn Jahsh, the change of the qibla,
+    the fast of Ramadan, the first 'Id.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
