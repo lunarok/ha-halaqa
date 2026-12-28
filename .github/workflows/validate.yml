@@ -19,11 +19,24 @@ jobs:
   hacs:
     runs-on: ubuntu-latest
     steps:
+      # The action downloads hacs.json from GitHub and reports a failed download
+      # as an invalid file, so a failure gets one second try
       - uses: hacs/action@main
+        id: first_try
+        continue-on-error: true
         with:
           category: integration
           # Icons ship in custom_components/halaqa/brand/ (HA 2026.3+),
           # not in the home-assistant/brands repository this check looks at
+          ignore: brands
+      - name: Wait before the second try
+        if: steps.first_try.outcome == 'failure'
+        run: sleep 30
+      - name: Second try
+        if: steps.first_try.outcome == 'failure'
+        uses: hacs/action@main
+        with:
+          category: integration
           ignore: brands
 
   tests:
