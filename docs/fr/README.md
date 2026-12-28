@@ -965,6 +965,8 @@ vous avez lu. Chapitres disponibles :
    Salmān al-Fārisī, Sayf ibn Dhī Yazan, les voix des djinns.
 6. **Le début de la révélation** (11 épisodes) : la grotte de Ḥirāʾ, Khadīja et Waraqa,
    l'interruption, la façon dont la révélation venait, la première prière.
+7. **Les premiers musulmans** (14 épisodes) : ʿAlī, Abū Bakr, Bilāl, Ibn Masʿūd, Ḥamza,
+   Abū Dharr et les autres.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
