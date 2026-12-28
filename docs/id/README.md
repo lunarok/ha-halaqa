@@ -1007,6 +1007,8 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
     para malaikat, 'Umair bin al-Humam.
 34. **Badar, pertempuran dan malaikat** (9 episode): kisah 'Ali, "Majulah, Haizum!", Iblis dan Suraqah,
     segenggam kerikil, mereka yang tidak boleh dibunuh.
+35. **Badar, terbunuhnya Abu Jahl dan para pemuka** (10 episode): Abu al-Bakhtari, Umayyah dan Bilal, dua pemuda Anshar,
+    Ibnu Mas'ud, tongkat 'Ukkasyah, mata Qatadah.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

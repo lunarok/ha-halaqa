@@ -997,6 +997,8 @@ available:
     the angels, 'Umayr ibn al-Humam.
 34. **Badr, the battle and the angels** (9 episodes): 'Ali's account, "Forward, Hayzum!", Iblis and Suraqa,
     the handful of pebbles, those who were not to be killed.
+35. **Badr, the death of Abu Jahl and the chiefs** (10 episodes): Abu al-Bakhtari, Umayya and Bilal, the two young Ansar,
+    Ibn Mas'ud, the stick of 'Ukkasha, the eye of Qatada.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

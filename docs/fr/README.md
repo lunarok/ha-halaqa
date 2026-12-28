@@ -1019,6 +1019,8 @@ vous avez lu. Chapitres disponibles :
     les anges, ʿUmayr ibn al-Ḥumām.
 34. **Badr, le combat et les anges** (9 épisodes) : le récit de ʿAlī, « En avant, Ḥayzūm ! », Iblīs et Surāqa,
     la poignée de cailloux, ceux qu'il ne fallait pas tuer.
+35. **Badr, la mort d'Abū Jahl et des chefs** (10 épisodes) : Abū al-Bakhtarī, Umayya et Bilāl, les deux jeunes Anṣār,
+    Ibn Masʿūd, le bâton de ʿUkkāsha, l'œil de Qatāda.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
