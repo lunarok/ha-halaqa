@@ -1011,6 +1011,7 @@ available:
     the Islam of Abu al-'As.
 41. **The end of year 2** (5 episodes): the expedition of the sawiq, the two she-camels of 'Ali, the marriage of 'Ali and Fatima.
 42. **The start of year 3** (9 episodes): Dhu Amarr, the Banu Qaynuqa', the detachment of Zayd, Ka'b ibn al-Ashraf.
+43. **The march to Uhud** (8 episodes): the dream of the Prophet ﷺ, the consultation, the archers, the sword of Abu Dujana.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
