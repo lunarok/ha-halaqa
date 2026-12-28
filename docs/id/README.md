@@ -1040,6 +1040,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 59. **Wafatnya Sa'd bin Mu'adz** (3 episode): kesyahidan, 'Arasy yang berguncang, syair duka.
 60. **Syair Khandaq dan Quraizhah** (4 episode): Dhirar, Ka'b bin Malik, Hassan bin Tsabit.
 61. **Abu Rafi' dan Khalid bin Sufyan** (3 episode): dua misi, tongkat 'Abdullah bin Unais.
+62. **'Amr di sisi Najasyi, pernikahan Ummu Habibah** (3 episode): keislaman 'Amr bin al-'Ash, Najasyi melangsungkan pernikahan.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
