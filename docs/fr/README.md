@@ -1034,6 +1034,7 @@ vous avez lu. Chapitres disponibles :
 41. **La fin de l'an 2** (5 épisodes) : l'expédition du sawīq, les deux chamelles de ʿAlī, le mariage de ʿAlī et Fāṭima.
 42. **Le début de l'an 3** (9 épisodes) : Dhū Amarr, les Banū Qaynuqāʿ, le détachement de Zayd, Kaʿb ibn al-Ashraf.
 43. **La sortie vers Uḥud** (8 épisodes) : la vision du Prophète ﷺ, la consultation, les archers, le sabre d'Abū Dujāna.
+44. **Ḥamza, Muṣʿab et Ḥanẓala** (5 épisodes) : la mort de Ḥamza, l'islam de Waḥshī, l'étendard, le Lavé par les anges.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

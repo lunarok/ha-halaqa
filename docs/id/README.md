@@ -1022,6 +1022,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 41. **Akhir tahun 2** (5 episode): perang Sawiq, kedua unta 'Ali, pernikahan 'Ali dan Fathimah.
 42. **Awal tahun 3** (9 episode): Dzu Amarr, Bani Qainuqa', pasukan Zaid, Ka'b bin al-Asyraf.
 43. **Keberangkatan ke Uhud** (8 episode): mimpi Nabi ﷺ, musyawarah, para pemanah, pedang Abu Dujanah.
+44. **Hamzah, Mush'ab dan Hanzhalah** (5 episode): terbunuhnya Hamzah, keislaman Wahsyi, panji, yang dimandikan malaikat.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
