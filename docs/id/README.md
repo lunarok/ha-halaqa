@@ -1059,6 +1059,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 78. **Dzatus Salasil dan tepi laut** (7 episode): 'Amr dan Abu 'Ubaidah, malam yang dingin, pasukan khabath, wafatnya Najasyi.
 79. **Penaklukan: perjanjian yang dilanggar** (7 episode): malam al-Watir, Abu Sufyan di Madinah, surat Hathib.
 80. **Perjalanan menuju Makkah** (7 episode): puasa di jalan, sepupu yang dimaafkan, keislaman Abu Sufyan, barisan suku-suku.
+81. **Masuk ke Makkah** (6 episode): kepala yang tertunduk, ayah Abu Bakar, panji Sa'd, al-Khandamah, mereka yang diberi ampun, Ummu Hani'.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

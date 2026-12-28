@@ -1071,6 +1071,7 @@ vous avez lu. Chapitres disponibles :
 78. **Dhāt as-Salāsil et le rivage de la mer** (7 épisodes) : ʿAmr et Abū ʿUbayda, la nuit froide, l'armée du khabaṭ, la mort du Négus.
 79. **La Conquête : le pacte rompu** (7 épisodes) : la nuit d'al-Watīr, Abū Sufyān à Médine, la lettre de Ḥāṭib.
 80. **La marche vers La Mecque** (7 épisodes) : le jeûne en route, le cousin pardonné, l'islam d'Abū Sufyān, le défilé des tribus.
+81. **L'entrée à La Mecque** (6 épisodes) : la tête baissée, le père d'Abū Bakr, l'étendard de Saʿd, al-Khandama, les graciés, Umm Hāniʾ.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
