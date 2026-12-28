@@ -999,6 +999,8 @@ vous avez lu. Chapitres disponibles :
     Ṣuhayb, l'assemblée de Dār an-Nadwa, la nuit du complot.
 24. **La grotte de Thawr** (6 épisodes) : la compagnie d'Abū Bakr, Asmāʾ, la toile de l'araignée,
     « deux dont Allah est le troisième ».
+25. **La route vers Médine** (7 épisodes) : Surāqa, l'attente à la Ḥarra, l'ombre du rocher, Umm Maʿbad
+    et son portrait du Prophète ﷺ, les bergers.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

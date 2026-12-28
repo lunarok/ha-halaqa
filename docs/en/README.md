@@ -977,6 +977,8 @@ available:
     'Ayyash, Suhayb, the assembly at Dar an-Nadwa, the night of the plot.
 24. **The cave of Thawr** (6 episodes): the companionship of Abu Bakr, Asma', the spider's web,
     "two of whom Allah is the third".
+25. **The road to Medina** (7 episodes): Suraqa, the wait at the lava tract, the shade of the rock, Umm
+    Ma'bad and her description of the Prophet ﷺ, the shepherds.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

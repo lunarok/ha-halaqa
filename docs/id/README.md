@@ -987,6 +987,8 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
     pertemuan di Dar an-Nadwah, malam persekongkolan.
 24. **Gua Tsur** (6 episode): Abu Bakar menemani Nabi ﷺ, Asma', sarang laba-laba,
     "dua orang yang Allah menjadi ketiganya".
+25. **Perjalanan menuju Madinah** (7 episode): Suraqah, penantian di Harrah, naungan batu besar, Ummu
+    Ma'bad dan gambarannya tentang Nabi ﷺ, para gembala.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
