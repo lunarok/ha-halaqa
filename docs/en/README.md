@@ -1054,6 +1054,7 @@ available:
 83. **Khalid and the Banu Jadhima** (6 episodes): Hassan's poem, the idol of 'Abbas ibn Mirdas, the Prophet's ﷺ disavowal, Ibn 'Umar and his captive, Hubaysh, al-'Uzza.
 84. **The stay in Mecca and the pledge** (6 episodes): the length of the stay, the judgments, the pledge and Hind, no emigration after the Conquest, the sura of help, the little imam.
 85. **The march to Hunayn** (5 episodes): Hawazin gathers, old Durayd's advice, Safwan's coats of mail, the tree of hung weapons, the guard of the night.
+86. **The battle of Hunayn** (9 episodes): the ambush, Umm Sulaym, "I am the Prophet, no lie", Abu Qatada, the call of al-'Abbas, the handful of earth, Shayba, Thaqif, after the rout.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

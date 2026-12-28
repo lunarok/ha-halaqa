@@ -1076,6 +1076,7 @@ vous avez lu. Chapitres disponibles :
 83. **Khālid et les Banū Jadhīma** (6 épisodes) : le poème de Ḥassān, l'idole de ʿAbbās ibn Mirdās, le désaveu du Prophète ﷺ, Ibn ʿUmar et son captif, Ḥubaysh, al-ʿUzzā.
 84. **Le séjour à La Mecque et le serment** (6 épisodes) : la durée du séjour, les jugements, le serment et Hind, plus d'émigration après la Conquête, la sourate du secours, le petit imam.
 85. **En marche vers Ḥunayn** (5 épisodes) : Hawāzin se rassemble, l'avis du vieux Durayd, les cuirasses de Ṣafwān, l'arbre aux armes suspendues, le gardien de la nuit.
+86. **La bataille de Ḥunayn** (9 épisodes) : l'embuscade, Umm Sulaym, « Je suis le Prophète, sans mensonge », Abū Qatāda, l'appel d'al-ʿAbbās, la poignée de terre, Shayba, Thaqīf, après la déroute.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
