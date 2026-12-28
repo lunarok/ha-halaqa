@@ -1,0 +1,921 @@
+format: halaqa-sira/1
+chapter:
+  id: ghadir
+  order: 115
+  title:
+    ar: غدير خم
+    fr: Ghadīr Khumm
+    en: Ghadir Khumm
+    id: Ghadir Khum
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 5, p. 208-214, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: ghadir.01
+  title:
+    ar: خطبة غدير خم
+    fr: Le discours sur la route du retour
+    en: The sermon on the road back
+    id: Khotbah di jalan pulang
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 208
+    quran_refs: []
+    text_ar: §فصل§ في إيراد الحديث الدال على أنه عليه السلام خطب بمكان بين مكة والمدينة مرجعه من حجة الوداع قريب من الجحفة - يقال له غدير خم - فبين فيها فضل على بن أبى طالب وبراءة عرضه مما كان تكلم فيه بعض من كان معه بأرض اليمن، بسبب ما كان صدر منه اليهم من المعدلة التي ظنها بعضهم جورا وتضييقا وبخلا، والصواب كان معه في ذلك، ولهذا لما تفرغ عليه السلام من بيان المناسك ورجع الى المدينة بين ذلك في أثناء الطريق، فخطب خطبة عظيمة في اليوم الثامن عشر من ذي الحجة عامئذ وكان يوم الأحد بغدير خم تحت شجرة هناك، فبين فيها أشياء. وذكر من فضل عليّ وأمانته وعدله وقربه اليه ما أزاح به ما كان في نفوس كثير من الناس منه.
+    text:
+      fr: '§Section§
+
+
+        Du hadith qui indique qu''il prononça, sur lui la paix, un discours en un lieu entre La Mecque et Médine, à son retour du hajj d''adieu, près d''al-Juḥfa, qu''on appelle Ghadīr Khumm. Il y exposa le mérite de ʿAlī ibn Abī Ṭālib et l''innocenta de ce qu''avaient dit de lui certains de ceux qui étaient avec lui au pays du Yémen, à cause de l''équité qu''il avait montrée envers eux et que certains prirent pour de l''injustice, de la rigueur et de l''avarice, alors que la justesse était avec lui en cela. C''est pourquoi, quand il eut fini, sur lui la paix, d''exposer les rites et s''en retourna vers Médine, il exposa cela en chemin. Il prononça un discours immense, le dix-huitième jour de Dhū al-Ḥijja de cette année-là, un dimanche, à Ghadīr Khumm, sous un arbre qui était là, et il y exposa des choses. Il mentionna du mérite de ʿAlī, de son honnêteté, de son équité et de sa proximité avec lui ce qui ôta ce que beaucoup de gens avaient contre lui dans leur âme.'
+      en: '§Section§
+
+
+        On the hadith which indicates that he gave, peace be upon him, a sermon at a place between Mecca and Medina, on his return from the farewell hajj, near al-Juhfa, called Ghadir Khumm. In it he set out the merit of ''Ali ibn Abi Talib and cleared him of what some of those who had been with him in the land of Yemen had said about him, because of the fairness that he had shown toward them, and which some of them took for injustice, strictness and avarice, whereas the right was with him in that. This is why, when he had finished, peace be upon him, setting out the rites and was returning to Medina, he set this out along the way. He gave an immense sermon, on the eighteenth day of Dhu al-Hijja of that year, which was a Sunday, at Ghadir Khumm, under a tree there, and in it he set out several things. He mentioned of the merit of ''Ali, his trustworthiness, his fairness and his closeness to him what removed the feelings that many people had against him in their souls.'
+      id: '§Pasal§
+
+
+        Tentang hadis yang menunjukkan bahwa beliau ''alaihissalam berkhotbah di suatu tempat antara Makkah dan Madinah, sekembalinya dari haji wada'', dekat al-Juhfah, yang disebut Ghadir Khum. Di dalamnya beliau menjelaskan keutamaan ''Ali bin Abi Thalib dan membersihkan kehormatannya dari apa yang dibicarakan sebagian orang yang bersamanya di negeri Yaman, karena keadilan yang ia lakukan terhadap mereka, yang disangka sebagian mereka sebagai kezaliman, kekerasan dan kekikiran, padahal kebenaran ada bersamanya dalam hal itu. Karena itu, ketika beliau ''alaihissalam selesai menjelaskan manasik dan kembali ke Madinah, beliau menjelaskan hal itu di tengah jalan. Beliau menyampaikan khotbah yang agung pada hari kedelapan belas Dzulhijjah tahun itu, dan itu hari Ahad, di Ghadir Khum, di bawah sebuah pohon di sana, dan menjelaskan beberapa hal. Beliau menyebutkan keutamaan ''Ali, amanahnya, keadilannya dan kedekatannya dengan beliau, yang menghilangkan apa yang ada dalam jiwa banyak orang terhadapnya.'
+  - kind: discussion
+    folded: true
+    page: 208
+    quran_refs: []
+    text_ar: ونحن نورد عيون الأحاديث الواردة في ذلك ونبين ما فيها من صحيح وضعيف بحول الله وقوته وعونه، وقد اعتنى بأمر هذا الحديث أبو جعفر محمد بن جرير الطبري صاحب التفسير والتاريخ فجمع فيه مجلدين أورد فيهما طرقه وألفاظه، وساق الغث والسمين والصحيح والسقيم، على ما جرت به عادة كثير من المحدثين يوردون ما وقع لهم في ذلك الباب من غير تمييز بين صحيحه وضعيفة. وكذلك الحافظ الكبير أبو القاسم بن عساكر أورد أحاديث كثيرة في هذه الخطبة. ونحن نورد عيون ما روى في ذلك مع اعلامنا أنه لا حظ للشيعة فيه ولا متمسك لهم ولا دليل لما سنبينه وننبه عليه، فنقول وبالله المستعان.
+    text:
+      fr: 'Nous rapporterons les principaux hadiths à ce sujet et exposerons ce qu''il y a en eux d''authentique et de faible, par la puissance d''Allah, Sa force et Son aide. Abū Jaʿfar Muḥammad ibn Jarīr aṭ-Ṭabarī, l''auteur du Tafsīr et de l''Histoire, s''est occupé de ce hadith et a réuni sur lui deux volumes, où il en a rapporté les voies et les versions, mêlant le maigre et le gras, l''authentique et le défectueux, selon l''habitude de beaucoup de spécialistes du hadith, qui rapportent ce qui leur est parvenu sur le sujet sans distinguer l''authentique du faible. De même, le grand ḥāfiẓ Abū al-Qāsim ibn ʿAsākir a rapporté beaucoup de hadiths sur ce discours. Nous rapporterons le principal de ce qui a été rapporté là-dessus, en faisant savoir que les chiites n''y ont aucune part, aucun appui ni aucune preuve, pour ce que nous exposerons et signalerons. Nous disons donc, et c''est à Allah qu''on demande l''aide :'
+      en: 'We shall report the chief hadiths that have come down on this and set out what is authentic and what is weak in them, by the might of Allah, His strength and His help. Abu Ja''far Muhammad ibn Jarir at-Tabari, the author of the Tafsir and the History, took up this hadith and gathered two volumes on it, in which he reported its paths and its versions, bringing together the lean and the fat, the authentic and the defective, according to the habit of many hadith scholars, who report what has come to them on the subject without distinguishing the authentic from the weak. Likewise the great hafiz Abu al-Qasim ibn ''Asakir reported many hadiths on this sermon. We shall report the chief of what has been reported on it, while making known that the Shi''a have no share in it, nothing to hold to and no proof, for what we shall set out and point out. So we say, and Allah is the one whose help is sought:'
+      id: 'Kami akan menyebutkan hadis-hadis pokok yang datang tentang hal itu dan menjelaskan mana yang sahih dan mana yang lemah di dalamnya, dengan daya, kekuatan dan pertolongan Allah. Abu Ja''far Muhammad bin Jarir ath-Thabari, penulis Tafsir dan Tarikh, telah memberi perhatian pada hadis ini dan menghimpun dua jilid tentangnya; di dalamnya ia menyebutkan jalur-jalur dan lafaz-lafaznya, mencampur yang kurus dan yang gemuk, yang sahih dan yang cacat, sesuai kebiasaan banyak ahli hadis yang menyebutkan apa yang sampai kepada mereka dalam suatu bab tanpa membedakan yang sahih dari yang lemah. Demikian pula al-Hafizh besar Abu al-Qasim bin ''Asakir menyebutkan banyak hadis tentang khotbah ini. Kami akan menyebutkan pokok-pokok yang diriwayatkan tentang itu, seraya memberitahukan bahwa kaum Syi''ah tidak mempunyai bagian, pegangan maupun dalil di dalamnya, karena apa yang akan kami jelaskan dan ingatkan. Maka kami katakan, dan kepada Allah-lah pertolongan dimohon:'
+  - kind: text
+    folded: false
+    page: 208
+    quran_refs: []
+    text_ar: 'قال محمد بن إسحاق - في سياق حجة الوداع - حدثني يحيى بن عبد الله بن عبد الرحمن بن أبى عمرة عن يزيد بن طلحة بن يزيد بن ركانة. قال: لما أقبل على من اليمن ليلقى رسول الله ﷺ بمكة، تعجل الى رسول الله واستخلف على جنده الذين معه رجلا من أصحابه، فعمد ذلك الرجل فكسى كل رجل من القوم حلّة من البز الّذي كان مع عليّ، فلما دنا جيشه خرج ليلقاهم فإذا عليهم الحلل. قال: ويلك ما هذا؟ قال: كسوت القوم ليتجملوا به إذا قدموا في الناس. قال ويلك: انزع قبل أن ينتهى به الى رسول الله ﷺ. قال فانتزع الحلل من الناس فردها في البز، قال وأظهر الجيش شكواه لما صنع بهم.'
+    text:
+      fr: 'Muḥammad ibn Isḥāq dit, dans le récit du hajj d''adieu, avec sa chaîne, de Yazīd ibn Ṭalḥa ibn Yazīd ibn Rukāna : quand ʿAlī arriva du Yémen pour rejoindre le Messager d''Allah ﷺ à La Mecque, il se hâta vers le Messager d''Allah et laissa à la tête de la troupe qui était avec lui un homme de ses compagnons. Cet homme s''avisa de vêtir chaque homme de la troupe d''un habit, pris sur les étoffes qui étaient avec ʿAlī. Quand son armée approcha, il sortit à leur rencontre, et voici qu''ils portaient les habits. Il dit : « Malheur à toi ! Qu''est-ce que cela ? » Il dit : « J''ai vêtu ces gens pour qu''ils aient belle apparence en arrivant parmi les hommes. » Il dit : « Malheur à toi ! Retire-les avant qu''on arrive avec cela auprès du Messager d''Allah ﷺ. » Il dit : il retira donc les habits aux gens et les remit avec les étoffes. Il dit : l''armée laissa paraître sa plainte de ce qu''on lui avait fait.'
+      en: 'Muhammad ibn Ishaq said, in the account of the farewell hajj, with his chain, from Yazid ibn Talha ibn Yazid ibn Rukana: when ''Ali came from Yemen to meet the Messenger of Allah ﷺ in Mecca, he hastened to the Messenger of Allah and left in charge of the troops who were with him a man of his companions. That man took it upon himself to clothe every man of the company in a garment from the cloth that was with ''Ali. When his army drew near, he went out to meet them, and there they were wearing the garments. He said: "Woe to you! What is this?" He said: "I clothed the men so that they might look fine when they came among the people." He said: "Woe to you! Take them off before it gets with them to the Messenger of Allah ﷺ." He said: so he took the garments off the men and put them back with the cloth. He said: the army made known its complaint of what had been done to them.'
+      id: 'Muhammad bin Ishaq berkata, dalam kisah haji wada'', dengan sanadnya, dari Yazid bin Thalhah bin Yazid bin Rukanah: ketika ''Ali datang dari Yaman untuk menemui Rasulullah ﷺ di Makkah, ia bergegas menemui Rasulullah dan menunjuk seorang dari teman-temannya memimpin pasukan yang bersamanya. Orang itu lalu memakaikan kepada setiap orang dari pasukan itu sehelai pakaian dari kain yang ada bersama ''Ali. Ketika pasukannya mendekat, ia keluar menemui mereka, ternyata mereka memakai pakaian-pakaian itu. Ia berkata: "Celaka engkau! Apa ini?" Ia berkata: "Aku memakaikannya kepada mereka agar mereka tampak bagus ketika datang di tengah orang-orang." Ia berkata: "Celaka engkau! Lepaskan sebelum hal itu sampai kepada Rasulullah ﷺ." Ia berkata: maka ia melepaskan pakaian-pakaian itu dari orang-orang dan mengembalikannya ke tumpukan kain. Ia berkata: pasukan itu pun menampakkan keluhan mereka atas apa yang diperbuat terhadap mereka.'
+  - kind: text
+    folded: false
+    page: 209
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق فحدثني عبد الله بن عبد الرحمن بن معمر بن حزم عن سليمان بن محمد بن كعب بن عجرة عن عمته زينب بنت كعب - وكانت عند أبى سعيد الخدريّ - عن أبى سعيد. قال: اشتكى الناس عليا فقام رسول الله ﷺ فينا خطيبا، فسمعته يقول: أيها الناس لا تشكوا عليا فو الله إنه لأخشن في ذات الله أو في سبيل الله [من أن يشكى]'
+    text:
+      fr: 'Ibn Isḥāq dit, avec sa chaîne, d''Abū Saʿīd : les gens se plaignirent de ʿAlī. Le Messager d''Allah ﷺ se leva parmi nous pour un discours, et je l''entendis dire : « Ô gens, ne vous plaignez pas de ʿAlī : par Allah, il est trop rude pour la cause d''Allah (ou : dans le chemin d''Allah) [pour qu''on se plaigne de lui]. »'
+      en: 'Ibn Ishaq said, with his chain, from Abu Sa''id: the people complained of ''Ali. The Messenger of Allah ﷺ stood up among us to speak, and I heard him say: "O people, do not complain of ''Ali: by Allah, he is too rough for the sake of Allah (or: in the way of Allah) [for anyone to complain of him]."'
+      id: 'Ibnu Ishaq berkata, dengan sanadnya, dari Abu Sa''id: orang-orang mengeluhkan ''Ali. Rasulullah ﷺ berdiri di tengah kami berkhotbah, dan aku mendengar beliau bersabda: "Wahai manusia, janganlah kalian mengeluhkan ''Ali: demi Allah, ia terlalu keras demi Allah (atau: di jalan Allah) [untuk dikeluhkan]."'
+  - kind: chain
+    folded: true
+    page: 209
+    quran_refs: []
+    text_ar: ورواه الامام احمد من حديث محمد بن إسحاق به وقال انه لأخشن في ذات الله أو في سبيل الله.
+    text:
+      fr: 'L''imam Aḥmad l''a rapporté du hadith de Muḥammad ibn Isḥāq et dit : « Il est rude pour la cause d''Allah (ou : dans le chemin d''Allah). »'
+      en: 'Imam Ahmad reported it from the hadith of Muhammad ibn Ishaq and said: "He is rough for the sake of Allah (or: in the way of Allah)."'
+      id: 'Imam Ahmad meriwayatkannya dari hadis Muhammad bin Ishaq dan berkata: "Sungguh ia keras demi Allah (atau: di jalan Allah)."'
+  - kind: text
+    folded: false
+    page: 209
+    quran_refs: []
+    text_ar: 'وقال الامام احمد حدثنا الفضل بن دكين ثنا ابن أبى غنية؟ [حاشية: في التيمورية ابن أبى عتبة وفي الأصل عينة بالياء ثم النون والتصحيح عن الخلاصة.] عن الحكم عن سعيد بن جبير عن ابن عباس عن بريدة قال: غزوت مع على اليمن فرأيت منه جفوة فلما قدمت على رسول الله ﷺ ذكرت عليا فتنقصته فرأيت وجه رسول الله يتغير. فقال: يا بريدة ألست أولى بالمؤمنين من أنفسهم، قلت بلى يا رسول الله! قال: «من كنت مولاه فعلى مولاه»'
+    text:
+      fr: 'L''imam Aḥmad dit, avec sa chaîne [note de l''édition, sur Ibn Abī Ghaniyya : dans la Taymūriyya : Ibn Abī ʿUtba ; dans l''original : ʿUyayna, avec yāʾ puis nūn ; la correction vient d''al-Khulāṣa], de Burayda : je pris part à l''expédition du Yémen avec ʿAlī et je vis de lui de la dureté. Quand j''arrivai auprès du Messager d''Allah ﷺ, je mentionnai ʿAlī et le rabaissai, et je vis le visage du Messager d''Allah s''altérer. Il dit : « Ô Burayda, n''ai-je pas plus de droit sur les croyants qu''eux-mêmes ? » Je dis : « Si, ô Messager d''Allah ! » Il dit : « Celui dont je suis le mawlā, ʿAlī est son mawlā. »'
+      en: 'Imam Ahmad said, with his chain [note from the edition, on Ibn Abi Ghaniyya: in the Taymuriyya: Ibn Abi ''Utba; in the original: ''Uyayna, with a ya'' then a nun; the correction is from al-Khulasa], from Burayda: I went on the expedition to Yemen with ''Ali and saw harshness from him. When I came to the Messenger of Allah ﷺ, I mentioned ''Ali and belittled him, and I saw the face of the Messenger of Allah change. He said: "O Burayda, do I not have more right over the believers than they have themselves?" I said: "Yes indeed, O Messenger of Allah!" He said: "Whoever has me as his mawla, ''Ali is his mawla."'
+      id: 'Imam Ahmad berkata, dengan sanadnya [catatan edisi, tentang Ibnu Abi Ghaniyyah: dalam Taimuriyyah: Ibnu Abi ''Utbah; dalam naskah asli: ''Uyainah, dengan ya'' lalu nun; koreksinya dari al-Khulashah], dari Buraidah: aku berperang ke Yaman bersama ''Ali dan melihat sikap kasar darinya. Ketika aku datang kepada Rasulullah ﷺ, aku menyebut ''Ali dan merendahkannya, lalu aku melihat wajah Rasulullah berubah. Beliau bersabda: "Wahai Buraidah, bukankah aku lebih berhak atas orang-orang mukmin daripada diri mereka sendiri?" Aku berkata: "Benar, wahai Rasulullah!" Beliau bersabda: "Siapa yang aku adalah maulanya, maka ''Ali adalah maulanya."'
+  - kind: chain
+    folded: true
+    page: 209
+    quran_refs: []
+    text_ar: وكذا رواه النسائي عن أبى داود الحراني عن أبى نعيم الفضل بن دكين عن عبد الملك بن أبى غنية باسناده نحوه وهذا اسناد جيد قوى رجاله كلهم ثقات.
+    text:
+      fr: An-Nasāʾī l'a rapporté de même, d'Abū Dāwūd al-Ḥarrānī, d'Abū Nuʿaym al-Faḍl ibn Dukayn, de ʿAbd al-Malik ibn Abī Ghaniyya, avec sa chaîne, à peu près ainsi. C'est une chaîne excellente et forte, dont tous les hommes sont dignes de confiance.
+      en: An-Nasa'i reported it likewise, from Abu Dawud al-Harrani, from Abu Nu'aym al-Fadl ibn Dukayn, from 'Abd al-Malik ibn Abi Ghaniyya, with his chain, more or less so. This is an excellent, strong chain, all of whose men are trustworthy.
+      id: Demikian pula an-Nasa'i meriwayatkannya, dari Abu Dawud al-Harrani, dari Abu Nu'aim al-Fadhl bin Dukain, dari 'Abdul Malik bin Abi Ghaniyyah, dengan sanadnya, kurang lebih demikian. Ini sanad yang bagus dan kuat, semua perawinya tepercaya.
+  quiz:
+  - block: 0
+    question:
+      ar: أين غدير خم؟
+      fr: Où se trouve Ghadīr Khumm ?
+      en: Where is Ghadir Khumm?
+      id: Di mana Ghadir Khum?
+    options:
+      ar:
+      - بين مكة والمدينة قريب من الجحفة
+      - بعرفة
+      - باليمن
+      - قرب خيبر
+      fr:
+      - Entre La Mecque et Médine, près d'al-Juḥfa
+      - À ʿArafa
+      - Au Yémen
+      - Près de Khaybar
+      en:
+      - Between Mecca and Medina, near al-Juhfa
+      - At 'Arafa
+      - In Yemen
+      - Near Khaybar
+      id:
+      - Antara Makkah dan Madinah, dekat al-Juhfah
+      - Di 'Arafah
+      - Di Yaman
+      - Dekat Khaibar
+  - block: 2
+    question:
+      ar: لم اشتكى الجيش من علي؟
+      fr: De quoi l'armée se plaignit-elle au sujet de ʿAlī ?
+      en: What did the army complain of about 'Ali?
+      id: Apa yang dikeluhkan pasukan tentang 'Ali?
+    options:
+      ar:
+      - انتزع منهم الحلل
+      - تركهم بلا ماء
+      - أخر الصلاة
+      - منعهم من الحج
+      fr:
+      - Il leur avait fait retirer les habits
+      - Il les avait laissés sans eau
+      - Il avait retardé la prière
+      - Il leur avait interdit le hajj
+      en:
+      - He had had the garments taken off them
+      - He had left them without water
+      - He had delayed the prayer
+      - He had forbidden them the hajj
+      id:
+      - Ia menyuruh melepaskan pakaian-pakaian itu dari mereka
+      - Ia membiarkan mereka tanpa air
+      - Ia mengundurkan salat
+      - Ia melarang mereka berhaji
+  - block: 5
+    question:
+      ar: ماذا فعل بريدة عند النبي ﷺ فتغير وجهه؟
+      fr: Que fit Burayda devant le Prophète ﷺ, dont le visage s'altéra ?
+      en: What did Burayda do before the Prophet ﷺ, whose face changed?
+      id: Apa yang dilakukan Buraidah di hadapan Nabi ﷺ hingga wajah beliau berubah?
+    options:
+      ar:
+      - ذكر عليا فتنقصه
+      - سأل مالا
+      - ترك الصلاة
+      - رفع صوته على عمر
+      fr:
+      - Il mentionna ʿAlī et le rabaissa
+      - Il demanda de l'argent
+      - Il délaissa la prière
+      - Il éleva la voix contre ʿUmar
+      en:
+      - He mentioned 'Ali and belittled him
+      - He asked for money
+      - He left the prayer
+      - He raised his voice at 'Umar
+      id:
+      - Ia menyebut 'Ali dan merendahkannya
+      - Ia meminta harta
+      - Ia meninggalkan salat
+      - Ia meninggikan suara kepada 'Umar
+- id: ghadir.02
+  title:
+    ar: من كنت مولاه
+    fr: Sous les grands arbres
+    en: Under the great trees
+    id: Di bawah pohon-pohon besar
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 209
+    quran_refs: []
+    text_ar: 'وقد روى النسائي في سننه عن محمد بن المثنى عن يحيى بن حماد عن أبى معاوية عن الأعمش عن حبيب بن أبى ثابت عن أبى الطفيل عن زيد بن أرقم. قال: لما رجع رسول الله من حجة الوداع ونزل غدير خم أمر بدوحات فقممن [حاشية: كذا في الأصل: (فقممن) وبالتيمورية (فعممن).] ثم قال: «كأنى قد دعيت فأجبت، انى قد تركت فيكم الثقلين كتاب الله وعترتي أهل بيتي، فانظروا كيف تخلفوني فيهما، فإنهما لن يفترقا حتى يردا على الحوض، ثم قال الله مولاي وأنا ولى كل مؤمن، ثم أخذ بيد على فقال: من كنت مولاه فهذا وليه، اللهمّ وال من والاه وعاد من عاداه» فقلت لزيد سمعته من رسول الله ﷺ فقال ما كان في الدوحات أحد إلا رآه بعينيه وسمعه باذنيه'
+    text:
+      fr: 'An-Nasāʾī rapporte dans ses Sunan, avec sa chaîne, de Zayd ibn Arqam : quand le Messager d''Allah revint du hajj d''adieu et fit halte à Ghadīr Khumm, il donna l''ordre, et l''on balaya sous de grands arbres [note de l''édition : ainsi dans l''original : « fa-qumimna » (on balaya) ; dans la Taymūriyya : « fa-ʿumimna »]. Puis il dit : « C''est comme si j''avais été appelé et que j''eusse répondu. J''ai laissé parmi vous les deux choses de poids : le Livre d''Allah et ma descendance, les gens de ma maison. Voyez donc comment vous me succéderez auprès d''eux, car ils ne se sépareront pas jusqu''à ce qu''ils viennent à moi au Bassin. » Puis il dit : « Allah est mon mawlā, et je suis le walī de tout croyant. » Puis il prit la main de ʿAlī et dit : « Celui dont je suis le mawlā, celui-ci est son walī. Ô Allah, sois l''allié de qui est son allié et l''ennemi de qui est son ennemi. » Je dis à Zayd : « L''as-tu entendu du Messager d''Allah ﷺ ? » Il dit : « Il n''y avait personne sous ces arbres qui ne l''ait vu de ses yeux et entendu de ses oreilles. »'
+      en: 'An-Nasa''i reports in his Sunan, with his chain, from Zayd ibn Arqam: when the Messenger of Allah returned from the farewell hajj and halted at Ghadir Khumm, he gave the order, and the ground was swept under some great trees [note from the edition: so in the original: "fa-qumimna" (were swept); in the Taymuriyya: "fa-''umimna"]. Then he said: "It is as if I had been called and had answered. I have left among you the two weighty things: the Book of Allah and my descendants, the people of my house. See, then, how you will act toward them after me, for they will not part from one another until they come to me at the Pool." Then he said: "Allah is my mawla, and I am the wali of every believer." Then he took the hand of ''Ali and said: "Whoever has me as his mawla, this man is his wali. O Allah, be the ally of whoever is his ally and the enemy of whoever is his enemy." I said to Zayd: "Did you hear it from the Messenger of Allah ﷺ?" He said: "There was no one under those trees but saw him with his eyes and heard him with his ears."'
+      id: 'An-Nasa''i meriwayatkan dalam Sunan-nya, dengan sanadnya, dari Zaid bin Arqam: ketika Rasulullah kembali dari haji wada'' dan singgah di Ghadir Khum, beliau memerintahkan agar bagian bawah beberapa pohon besar disapu [catatan edisi: demikian dalam naskah asli: "fa-qumimna" (disapu); dalam Taimuriyyah: "fa-''umimna"]. Kemudian beliau bersabda: "Seakan-akan aku telah dipanggil lalu aku menjawab. Sesungguhnya aku telah meninggalkan pada kalian dua hal yang berat: Kitab Allah dan keturunanku, ahli baitku. Maka perhatikanlah bagaimana kalian memperlakukan keduanya sepeninggalku, karena keduanya tidak akan berpisah hingga mendatangiku di Telaga." Kemudian beliau bersabda: "Allah adalah maulaku, dan aku adalah wali setiap mukmin." Kemudian beliau memegang tangan ''Ali dan bersabda: "Siapa yang aku adalah maulanya, maka orang ini adalah walinya. Ya Allah, jadilah pelindung bagi siapa yang setia kepadanya dan musuhilah siapa yang memusuhinya." Aku berkata kepada Zaid: "Apakah engkau mendengarnya dari Rasulullah ﷺ?" Ia berkata: "Tidak ada seorang pun di bawah pohon-pohon itu melainkan melihatnya dengan kedua matanya dan mendengarnya dengan kedua telinganya."'
+  - kind: chain
+    folded: true
+    page: 209
+    quran_refs: []
+    text_ar: تفرد به النسائي من هذا الوجه. قال شيخنا أبو عبد الله الذهبي وهذا حديث صحيح.
+    text:
+      fr: 'An-Nasāʾī est seul à le rapporter par cette voie. Notre maître Abū ʿAbd Allāh adh-Dhahabī dit : « C''est un hadith authentique. »'
+      en: 'An-Nasa''i alone reported it by this path. Our teacher Abu ''Abd Allah adh-Dhahabi said: "This is an authentic hadith."'
+      id: 'An-Nasa''i sendirian meriwayatkannya melalui jalur ini. Guru kami, Abu ''Abdillah adz-Dzahabi, berkata: "Ini hadis sahih."'
+  - kind: text
+    folded: false
+    page: 209
+    quran_refs: []
+    text_ar: 'وقال ابن ماجة حدثنا على بن محمد أنا أبو الحسين أنبانا حماد بن سلمة عن على بن زيد بن جدعان عن عدي بن ثابت عن البراء بن عازب. قال: أقبلنا مع رسول الله ﷺ في حجة الوداع التي حج فنزل في الطريق، فأمر الصلاة جامعة فأخذ بيد عليّ فقال: «ألست بأولى بالمؤمنين من أنفسهم قالوا بلى! قال ألست بأولى بكل مؤمن من نفسه، قالوا بلى! قال فهذا ولى من أنا مولاه، اللهمّ وال من والاه وعاد من عاداه».'
+    text:
+      fr: 'Ibn Māja dit, avec sa chaîne, d''al-Barāʾ ibn ʿĀzib : nous arrivions avec le Messager d''Allah ﷺ, lors du hajj d''adieu qu''il accomplit. Il fit halte en chemin et ordonna la prière en commun. Il prit la main de ʿAlī et dit : « N''ai-je pas plus de droit sur les croyants qu''eux-mêmes ? » Ils dirent : « Si ! » Il dit : « N''ai-je pas plus de droit sur chaque croyant que lui-même ? » Ils dirent : « Si ! » Il dit : « Alors celui-ci est le walī de celui dont je suis le mawlā. Ô Allah, sois l''allié de qui est son allié et l''ennemi de qui est son ennemi. »'
+      en: 'Ibn Maja said, with his chain, from al-Bara'' ibn ''Azib: we were coming with the Messenger of Allah ﷺ, during the farewell hajj that he made. He halted on the way and commanded the prayer in congregation. He took the hand of ''Ali and said: "Do I not have more right over the believers than they have themselves?" They said: "Yes indeed!" He said: "Do I not have more right over each believer than he has himself?" They said: "Yes indeed!" He said: "Then this man is the wali of whoever has me as his mawla. O Allah, be the ally of whoever is his ally and the enemy of whoever is his enemy."'
+      id: 'Ibnu Majah berkata, dengan sanadnya, dari al-Bara'' bin ''Azib: kami datang bersama Rasulullah ﷺ dalam haji wada'' yang beliau lakukan. Beliau singgah di jalan lalu memerintahkan salat berjamaah. Beliau memegang tangan ''Ali dan bersabda: "Bukankah aku lebih berhak atas orang-orang mukmin daripada diri mereka sendiri?" Mereka berkata: "Benar!" Beliau bersabda: "Bukankah aku lebih berhak atas setiap mukmin daripada dirinya sendiri?" Mereka berkata: "Benar!" Beliau bersabda: "Maka orang ini adalah wali bagi siapa yang aku adalah maulanya. Ya Allah, jadilah pelindung bagi siapa yang setia kepadanya dan musuhilah siapa yang memusuhinya."'
+  - kind: chain
+    folded: true
+    page: 209
+    quran_refs: []
+    text_ar: وكذا رواه عبد الرزاق عن معمر عن على بن زيد بن جدعان عن عدي عن البراء
+    text:
+      fr: ʿAbd ar-Razzāq l'a rapporté de même, de Maʿmar, de ʿAlī ibn Zayd ibn Judʿān, de ʿAdī, d'al-Barāʾ.
+      en: '''Abd ar-Razzaq reported it likewise, from Ma''mar, from ''Ali ibn Zayd ibn Jud''an, from ''Adi, from al-Bara''.'
+      id: Demikian pula 'Abdurrazzaq meriwayatkannya, dari Ma'mar, dari 'Ali bin Zaid bin Jud'an, dari 'Adi, dari al-Bara'.
+  - kind: text
+    folded: false
+    page: 209
+    quran_refs: []
+    text_ar: 'وقال الحافظ أبو يعلى الموصلي والحسن بن سفيان ثنا هدبة ثنا حماد بن سلمة عن على بن زيد وأبى هارون عن عدي بن ثابت عن البراء. قال: كنا مع رسول الله ﷺ في حجة الوداع فلما أتينا على غدير خم كشح لرسول الله ﷺ تحت شجرتين، ونودي في الناس الصلاة جامعة، ودعا رسول الله ﷺ عليا وأخذ بيده فأقامه عن يمينه فقال: «ألست أولى بكل امرئ من نفسه، قالوا بلى! قال فان هذا مولى من أنا مولاه، اللهمّ وال من والاه وعاد من عاداه» فلقيه عمر بن الخطاب فقال هنيئا لك أصبحت وأمسيت مولى كل مؤمن ومؤمنة.'
+    text:
+      fr: 'Le ḥāfiẓ Abū Yaʿlā al-Mawṣilī et al-Ḥasan ibn Sufyān disent, avec leur chaîne, d''al-Barāʾ : nous étions avec le Messager d''Allah ﷺ au hajj d''adieu. Quand nous arrivâmes à Ghadīr Khumm, on balaya [le texte porte « كشح », lire : كسح] pour le Messager d''Allah ﷺ sous deux arbres, et l''on appela les gens à la prière en commun. Le Messager d''Allah ﷺ appela ʿAlī, le prit par la main et le plaça à sa droite. Il dit : « N''ai-je pas plus de droit sur chaque homme que lui-même ? » Ils dirent : « Si ! » Il dit : « Alors celui-ci est le mawlā de celui dont je suis le mawlā. Ô Allah, sois l''allié de qui est son allié et l''ennemi de qui est son ennemi. » ʿUmar ibn al-Khaṭṭāb le rencontra et dit : « Félicitations à toi ! Te voilà, matin et soir, le mawlā de tout croyant et de toute croyante. »'
+      en: 'The hafiz Abu Ya''la al-Mawsili and al-Hasan ibn Sufyan said, with their chain, from al-Bara'': we were with the Messenger of Allah ﷺ at the farewell hajj. When we came to Ghadir Khumm, the ground was swept [the text has "كشح", read: كسح] for the Messenger of Allah ﷺ under two trees, and the people were called to the prayer in congregation. The Messenger of Allah ﷺ called ''Ali, took him by the hand and placed him on his right. He said: "Do I not have more right over each person than he has himself?" They said: "Yes indeed!" He said: "Then this man is the mawla of whoever has me as his mawla. O Allah, be the ally of whoever is his ally and the enemy of whoever is his enemy." ''Umar ibn al-Khattab met him and said: "Congratulations to you! You have become, morning and evening, the mawla of every believing man and believing woman."'
+      id: 'Al-Hafizh Abu Ya''la al-Maushili dan al-Hasan bin Sufyan berkata, dengan sanad mereka, dari al-Bara'': kami bersama Rasulullah ﷺ dalam haji wada''. Ketika kami tiba di Ghadir Khum, tanah disapu [teks memuat "كشح", baca: كسح] untuk Rasulullah ﷺ di bawah dua pohon, dan orang-orang diseru untuk salat berjamaah. Rasulullah ﷺ memanggil ''Ali, memegang tangannya dan menempatkannya di sebelah kanannya. Beliau bersabda: "Bukankah aku lebih berhak atas setiap orang daripada dirinya sendiri?" Mereka berkata: "Benar!" Beliau bersabda: "Maka orang ini adalah maula bagi siapa yang aku adalah maulanya. Ya Allah, jadilah pelindung bagi siapa yang setia kepadanya dan musuhilah siapa yang memusuhinya." ''Umar bin al-Khaththab menemuinya dan berkata: "Selamat untukmu! Engkau, pagi dan petang, telah menjadi maula setiap mukmin dan mukminah."'
+  - kind: chain
+    folded: true
+    page: 210
+    quran_refs: []
+    text_ar: ورواه ابن جرير عن أبى زرعة عن موسى بن إسماعيل عن حماد بن سلمة عن على بن زيد وأبى هارون العبديّ - وكلاهما ضعيف - عن عدي بن ثابت عن البراء بن عازب به. وروى ابن جرير هذا الحديث من حديث موسى بن عثمان الحضرميّ - وهو ضعيف جدا - عن أبى إسحاق السبيعي عن البراء وزيد بن أرقم فالله أعلم.
+    text:
+      fr: Ibn Jarīr l'a rapporté d'Abū Zurʿa, de Mūsā ibn Ismāʿīl, de Ḥammād ibn Salama, de ʿAlī ibn Zayd et d'Abū Hārūn al-ʿAbdī, tous deux faibles, de ʿAdī ibn Thābit, d'al-Barāʾ ibn ʿĀzib. Ibn Jarīr a aussi rapporté ce hadith de celui de Mūsā ibn ʿUthmān al-Ḥaḍramī, qui est très faible, d'Abū Isḥāq as-Sabīʿī, d'al-Barāʾ et de Zayd ibn Arqam, et Allah sait mieux.
+      en: Ibn Jarir reported it from Abu Zur'a, from Musa ibn Isma'il, from Hammad ibn Salama, from 'Ali ibn Zayd and Abu Harun al-'Abdi, both of them weak, from 'Adi ibn Thabit, from al-Bara' ibn 'Azib. Ibn Jarir also reported this hadith from that of Musa ibn 'Uthman al-Hadrami, who is very weak, from Abu Ishaq as-Sabi'i, from al-Bara' and Zayd ibn Arqam, and Allah knows best.
+      id: Ibnu Jarir meriwayatkannya dari Abu Zur'ah, dari Musa bin Isma'il, dari Hammad bin Salamah, dari 'Ali bin Zaid dan Abu Harun al-'Abdi, keduanya lemah, dari 'Adi bin Tsabit, dari al-Bara' bin 'Azib. Ibnu Jarir juga meriwayatkan hadis ini dari hadis Musa bin 'Utsman al-Hadhrami, yang sangat lemah, dari Abu Ishaq as-Sabi'i, dari al-Bara' dan Zaid bin Arqam, dan Allah lebih mengetahui.
+  quiz:
+  - block: 0
+    question:
+      ar: ما الثقلان اللذان تركهما النبي ﷺ في حديث زيد بن أرقم؟
+      fr: Quelles sont les deux choses de poids laissées par le Prophète ﷺ, selon Zayd ibn Arqam ?
+      en: What are the two weighty things left by the Prophet ﷺ, according to Zayd ibn Arqam?
+      id: Apakah dua hal berat yang ditinggalkan Nabi ﷺ, menurut Zaid bin Arqam?
+    options:
+      ar:
+      - كتاب الله وعترته أهل بيته
+      - سيفه ودرعه
+      - مكة والمدينة
+      - الصلاة والزكاة
+      fr:
+      - Le Livre d'Allah et sa descendance, les gens de sa maison
+      - Son épée et sa cuirasse
+      - La Mecque et Médine
+      - La prière et la zakāt
+      en:
+      - The Book of Allah and his descendants, the people of his house
+      - His sword and his armor
+      - Mecca and Medina
+      - The prayer and the zakat
+      id:
+      - Kitab Allah dan keturunannya, ahli baitnya
+      - Pedang dan baju besinya
+      - Makkah dan Madinah
+      - Salat dan zakat
+  - block: 2
+    question:
+      ar: ماذا قال النبي ﷺ وهو آخذ بيد علي في حديث البراء عند ابن ماجة؟
+      fr: Chez Ibn Māja, qu'invoqua le Prophète ﷺ en tenant la main de ʿAlī ?
+      en: In Ibn Maja, what did the Prophet ﷺ call for as he held the hand of 'Ali?
+      id: Dalam riwayat Ibnu Majah, apa doa Nabi ﷺ ketika memegang tangan 'Ali?
+    options:
+      ar:
+      - اللهم وال من والاه وعاد من عاداه
+      - اللهم اسقنا
+      - اللهم بارك لنا في مدينتنا
+      - اللهم سلم
+      fr:
+      - « Ô Allah, sois l'allié de qui est son allié et l'ennemi de qui est son ennemi »
+      - « Ô Allah, donne-nous la pluie »
+      - « Ô Allah, bénis notre ville »
+      - « Ô Allah, préserve »
+      en:
+      - '"O Allah, be the ally of whoever is his ally and the enemy of whoever is his enemy"'
+      - '"O Allah, give us rain"'
+      - '"O Allah, bless our city"'
+      - '"O Allah, keep safe"'
+      id:
+      - '"Ya Allah, jadilah pelindung bagi siapa yang setia kepadanya dan musuhilah siapa yang memusuhinya"'
+      - '"Ya Allah, berilah kami hujan"'
+      - '"Ya Allah, berkahilah kota kami"'
+      - '"Ya Allah, selamatkanlah"'
+  - block: 4
+    question:
+      ar: من هنأ عليا في رواية أبى يعلى؟
+      fr: Qui félicita ʿAlī, dans la version d'Abū Yaʿlā ?
+      en: Who congratulated 'Ali, in the version of Abu Ya'la?
+      id: Siapa yang memberi selamat kepada 'Ali, dalam riwayat Abu Ya'la?
+    options:
+      ar:
+      - عمر بن الخطاب
+      - بلال
+      - أسامة
+      - جرير
+      fr:
+      - ʿUmar ibn al-Khaṭṭāb
+      - Bilāl
+      - Usāma
+      - Jarīr
+      en:
+      - '''Umar ibn al-Khattab'
+      - Bilal
+      - Usama
+      - Jarir
+      id:
+      - '''Umar bin al-Khaththab'
+      - Bilal
+      - Usamah
+      - Jarir
+- id: ghadir.03
+  title:
+    ar: شهادة الرحبة
+    fr: Les témoins de la place d'al-Kūfa
+    en: The witnesses of the square of al-Kufa
+    id: Para saksi di pelataran Kufah
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 210
+    quran_refs: []
+    text_ar: 'وقال الامام احمد حدثنا ابن نمير ثنا عبد الملك عن أبى عبد الرحيم الكندي عن زاذان أبى عمر قال سمعت عليا بالرحبة وهو ينشد الناس من شهد رسول الله ﷺ يوم غدير خم وهو يقول ما قال؟ قال فقام اثنا عشر رجلا فشهدوا أنهم سمعوا من رسول الله ﷺ وهو يقول: «من كنت مولاه فعلى مولاه»'
+    text:
+      fr: 'L''imam Aḥmad dit, avec sa chaîne, de Zādhān Abū ʿUmar : j''entendis ʿAlī, à ar-Raḥba, adjurer les gens : « Qui fut présent auprès du Messager d''Allah ﷺ le jour de Ghadīr Khumm, quand il dit ce qu''il a dit ? » Il dit : douze hommes se levèrent et témoignèrent qu''ils avaient entendu le Messager d''Allah ﷺ dire : « Celui dont je suis le mawlā, ʿAlī est son mawlā. »'
+      en: 'Imam Ahmad said, with his chain, from Zadhan Abu ''Umar: I heard ''Ali, at ar-Rahba, adjuring the people: "Who was present with the Messenger of Allah ﷺ on the day of Ghadir Khumm, when he said what he said?" He said: twelve men stood up and bore witness that they had heard the Messenger of Allah ﷺ say: "Whoever has me as his mawla, ''Ali is his mawla."'
+      id: 'Imam Ahmad berkata, dengan sanadnya, dari Zadzan Abu ''Umar: aku mendengar ''Ali di ar-Rahbah meminta orang-orang bersumpah: "Siapa yang menyaksikan Rasulullah ﷺ pada hari Ghadir Khum ketika beliau mengucapkan apa yang beliau ucapkan?" Ia berkata: berdirilah dua belas orang, lalu mereka bersaksi bahwa mereka mendengar Rasulullah ﷺ bersabda: "Siapa yang aku adalah maulanya, maka ''Ali adalah maulanya."'
+  - kind: chain
+    folded: true
+    page: 210
+    quran_refs: []
+    text_ar: تفرد به احمد وأبو عبد الرحيم هذا لا يعرف.
+    text:
+      fr: Aḥmad est seul à le rapporter, et cet Abū ʿAbd ar-Raḥīm est inconnu.
+      en: Ahmad alone reported it, and this Abu 'Abd ar-Rahim is unknown.
+      id: Ahmad sendirian meriwayatkannya, dan Abu 'Abdirrahim ini tidak dikenal.
+  - kind: text
+    folded: false
+    page: 210
+    quran_refs: []
+    text_ar: 'وقال عبد الله بن الامام احمد في مسند أبيه حديث على بن حكيم الأودي أخبرنا شريك عن أبى إسحاق عن سعيد بن وهب وعن زيد بن يثيغ قال نشد على الناس في الرحبة من سمع رسول الله ﷺ يقول يوم غدير خم [ما قال] إلا قام؟ قال: فقام من قبل سعيد ستة ومن قبل زيد ستة فشهدوا أنهم سمعوا رسول الله ﷺ يقول لعلى يوم غدير خم «أليس الله أولى بالمؤمنين من أنفسهم قالوا بلى! قال: اللهمّ من كنت مولاه فعليّ مولاه، اللهمّ وال من والاه وعاد من عاداه»'
+    text:
+      fr: 'ʿAbd Allāh, le fils de l''imam Aḥmad, dit dans le Musnad de son père, avec sa chaîne, de Saʿīd ibn Wahb et de Zayd ibn Yuthayʿ : ʿAlī adjura les gens à ar-Raḥba : « Que quiconque a entendu le Messager d''Allah ﷺ dire, le jour de Ghadīr Khumm, [ce qu''il a dit] se lève ! » Il dit : du côté de Saʿīd se levèrent six hommes, et du côté de Zayd, six. Ils témoignèrent qu''ils avaient entendu le Messager d''Allah ﷺ dire à ʿAlī, le jour de Ghadīr Khumm : « Allah n''a-t-Il pas plus de droit sur les croyants qu''eux-mêmes ? » Ils dirent : « Si ! » Il dit : « Ô Allah, celui dont je suis le mawlā, ʿAlī est son mawlā. Ô Allah, sois l''allié de qui est son allié et l''ennemi de qui est son ennemi. »'
+      en: '''Abd Allah, the son of Imam Ahmad, said in the Musnad of his father, with his chain, from Sa''id ibn Wahb and Zayd ibn Yuthay'': ''Ali adjured the people at ar-Rahba: "Let whoever heard the Messenger of Allah ﷺ say, on the day of Ghadir Khumm, [what he said] stand up!" He said: on Sa''id''s side six men stood up, and on Zayd''s side, six. They bore witness that they had heard the Messenger of Allah ﷺ say to ''Ali, on the day of Ghadir Khumm: "Does Allah not have more right over the believers than they have themselves?" They said: "Yes indeed!" He said: "O Allah, whoever has me as his mawla, ''Ali is his mawla. O Allah, be the ally of whoever is his ally and the enemy of whoever is his enemy."'
+      id: '''Abdullah, putra Imam Ahmad, berkata dalam Musnad ayahnya, dengan sanadnya, dari Sa''id bin Wahb dan Zaid bin Yutsai'': ''Ali meminta orang-orang di ar-Rahbah bersumpah: "Siapa pun yang mendengar Rasulullah ﷺ mengucapkan pada hari Ghadir Khum [apa yang beliau ucapkan], hendaklah ia berdiri!" Ia berkata: dari sisi Sa''id berdiri enam orang, dan dari sisi Zaid enam orang. Mereka bersaksi bahwa mereka mendengar Rasulullah ﷺ bersabda kepada ''Ali pada hari Ghadir Khum: "Bukankah Allah lebih berhak atas orang-orang mukmin daripada diri mereka sendiri?" Mereka berkata: "Benar!" Beliau bersabda: "Ya Allah, siapa yang aku adalah maulanya, maka ''Ali adalah maulanya. Ya Allah, jadilah pelindung bagi siapa yang setia kepadanya dan musuhilah siapa yang memusuhinya."'
+  - kind: chain
+    folded: true
+    page: 210
+    quran_refs: []
+    text_ar: 'قال عبد الله وحدثني على بن حكيم انا شريك عن أبى إسحاق عن عمرو ذي أمر مثل حديث أبى إسحاق يعنى عن سعيد وزيد وزاد فيه: «وانصر من نصره واخذل من خذله» قال عبد الله وحدثنا عليّ ثنا شريك عن الأعمش عن حبيب بن أبى ثابت عن أبى الطفيل عن زيد بن أرقم عن النبي ﷺ مثله. وقال النسائي في كتاب خصائص عليّ حدثنا الحسين بن حرب ثنا الفضل بن موسى عن الأعمش عن أبى إسحاق عن سعيد بن وهب. قال قال عليّ في الرحبة أنشد بالله رجلا سمع رسول الله ﷺ يوم غدير خم يقول: «ان الله ولى المؤمنين ومن كنت وليه فهذا وليه، اللهمّ وال من والاه، وعاد عاداه، وانصر من نصره» وكذلك رواه شعبة عن أبى إسحاق وهذا إسناد جيد'
+    text:
+      fr: 'ʿAbd Allāh dit, avec sa chaîne, de ʿAmr Dhū Amr, la même chose, de Saʿīd et de Zayd, avec cet ajout : « Secours qui le secourt et abandonne qui l''abandonne. » ʿAbd Allāh dit aussi, avec sa chaîne, de Zayd ibn Arqam, du Prophète ﷺ, la même chose.
+
+
+        An-Nasāʾī dit, dans le livre des Particularités de ʿAlī, avec sa chaîne, de Saʿīd ibn Wahb : ʿAlī dit à ar-Raḥba : « J''adjure par Allah tout homme qui a entendu le Messager d''Allah ﷺ dire, le jour de Ghadīr Khumm : Allah est le walī des croyants, et celui dont je suis le walī, celui-ci est son walī. Ô Allah, sois l''allié de qui est son allié et l''ennemi de qui est son ennemi, et secours qui le secourt. » Shuʿba l''a rapporté de même, d''Abū Isḥāq ; et c''est une chaîne excellente.'
+      en: '''Abd Allah said, with his chain, from ''Amr Dhu Amr, the same thing, from Sa''id and Zayd, with this addition: "Help whoever helps him and forsake whoever forsakes him." ''Abd Allah also said, with his chain, from Zayd ibn Arqam, from the Prophet ﷺ, the same thing.
+
+
+        An-Nasa''i said, in the book of the Distinctions of ''Ali, with his chain, from Sa''id ibn Wahb: ''Ali said at ar-Rahba: "I adjure by Allah any man who heard the Messenger of Allah ﷺ say, on the day of Ghadir Khumm: Allah is the wali of the believers, and whoever has me as his wali, this man is his wali. O Allah, be the ally of whoever is his ally and the enemy of whoever is his enemy, and help whoever helps him." Shu''ba reported it likewise, from Abu Ishaq; and this is an excellent chain.'
+      id: '''Abdullah berkata, dengan sanadnya, dari ''Amr Dzu Amr, hal yang sama, dari Sa''id dan Zaid, dengan tambahan: "Tolonglah siapa yang menolongnya dan telantarkanlah siapa yang menelantarkannya." ''Abdullah juga berkata, dengan sanadnya, dari Zaid bin Arqam, dari Nabi ﷺ, hal yang sama.
+
+
+        An-Nasa''i berkata, dalam kitab Keistimewaan ''Ali, dengan sanadnya, dari Sa''id bin Wahb: ''Ali berkata di ar-Rahbah: "Aku meminta demi Allah siapa pun yang mendengar Rasulullah ﷺ bersabda pada hari Ghadir Khum: Allah adalah wali orang-orang mukmin, dan siapa yang aku adalah walinya, maka orang ini adalah walinya. Ya Allah, jadilah pelindung bagi siapa yang setia kepadanya, musuhilah siapa yang memusuhinya dan tolonglah siapa yang menolongnya." Demikian pula Syu''bah meriwayatkannya, dari Abu Ishaq; dan ini sanad yang bagus.'
+  - kind: chain
+    folded: true
+    page: 210
+    quran_refs: []
+    text_ar: 'ورواه النسائي أيضا من حديث إسرائيل عن أبى إسحاق عن عمرو ذي أمر. قال نشد عليّ الناس بالرحبة فقام أناس فشهدوا أنهم سمعوا رسول الله يقول يوم غدير خم: «من كنت مولاه فان عليا مولاه. اللهمّ وال من والاه، وعاد من عاداه. وأحب من أحبه، وأبغض من أبغضه وانصر من نصره» ورواه ابن جرير عن احمد بن منصور عن عبد الرزاق عن إسرائيل عن أبى إسحاق عن زيد بن وهب وعبد خير عن عليّ. وقد رواه ابن جرير عن احمد بن منصور عن عبيد الله بن موسى وهو شيعي ثقة عن فطر بن خليفة عن أبى إسحاق عن زيد بن وهب وزيد بن يثيغ وعمرو ذي أمر: أن عليا أنشد الناس بالكوافة وذكر الحديث.'
+    text:
+      fr: 'An-Nasāʾī l''a rapporté aussi, avec sa chaîne, de ʿAmr Dhū Amr : ʿAlī adjura les gens à ar-Raḥba, et des gens se levèrent et témoignèrent qu''ils avaient entendu le Messager d''Allah dire, le jour de Ghadīr Khumm : « Celui dont je suis le mawlā, ʿAlī est son mawlā. Ô Allah, sois l''allié de qui est son allié et l''ennemi de qui est son ennemi. Aime qui l''aime, déteste qui le déteste et secours qui le secourt. » Ibn Jarīr l''a rapporté d''Aḥmad ibn Manṣūr, de ʿAbd ar-Razzāq, d''Isrāʾīl, d''Abū Isḥāq, de Zayd ibn Wahb et de ʿAbd Khayr, de ʿAlī. Ibn Jarīr l''a aussi rapporté d''Aḥmad ibn Manṣūr, de ʿUbayd Allāh ibn Mūsā, qui est un chiite digne de confiance, de Fiṭr ibn Khalīfa, d''Abū Isḥāq, de Zayd ibn Wahb, de Zayd ibn Yuthayʿ et de ʿAmr Dhū Amr : ʿAlī adjura les gens à al-Kūfa. Et il mentionna le hadith.'
+      en: 'An-Nasa''i also reported it, with his chain, from ''Amr Dhu Amr: ''Ali adjured the people at ar-Rahba, and some people stood up and bore witness that they had heard the Messenger of Allah say, on the day of Ghadir Khumm: "Whoever has me as his mawla, ''Ali is his mawla. O Allah, be the ally of whoever is his ally and the enemy of whoever is his enemy. Love whoever loves him, hate whoever hates him and help whoever helps him." Ibn Jarir reported it from Ahmad ibn Mansur, from ''Abd ar-Razzaq, from Isra''il, from Abu Ishaq, from Zayd ibn Wahb and ''Abd Khayr, from ''Ali. Ibn Jarir also reported it from Ahmad ibn Mansur, from ''Ubayd Allah ibn Musa, who is a trustworthy Shi''i, from Fitr ibn Khalifa, from Abu Ishaq, from Zayd ibn Wahb, Zayd ibn Yuthay'' and ''Amr Dhu Amr: ''Ali adjured the people in al-Kufa. And he mentioned the hadith.'
+      id: 'An-Nasa''i juga meriwayatkannya, dengan sanadnya, dari ''Amr Dzu Amr: ''Ali meminta orang-orang di ar-Rahbah bersumpah, lalu beberapa orang berdiri dan bersaksi bahwa mereka mendengar Rasulullah bersabda pada hari Ghadir Khum: "Siapa yang aku adalah maulanya, maka ''Ali adalah maulanya. Ya Allah, jadilah pelindung bagi siapa yang setia kepadanya dan musuhilah siapa yang memusuhinya. Cintailah siapa yang mencintainya, bencilah siapa yang membencinya dan tolonglah siapa yang menolongnya." Ibnu Jarir meriwayatkannya dari Ahmad bin Manshur, dari ''Abdurrazzaq, dari Isra''il, dari Abu Ishaq, dari Zaid bin Wahb dan ''Abdu Khair, dari ''Ali. Ibnu Jarir juga meriwayatkannya dari Ahmad bin Manshur, dari ''Ubaidullah bin Musa, seorang Syi''ah yang tepercaya, dari Fithr bin Khalifah, dari Abu Ishaq, dari Zaid bin Wahb, Zaid bin Yutsai'' dan ''Amr Dzu Amr: ''Ali meminta orang-orang di Kufah bersumpah. Lalu ia menyebutkan hadis itu.'
+  - kind: text
+    folded: false
+    page: 211
+    quran_refs: []
+    text_ar: 'وقال عبد الله بن احمد حدثني عبيد الله بن عمر القواريري ثنا يونس بن أرقم ثنا يزيد بن أبى زياد عن عبد الرحمن بن أبى ليلى شهدت عليا في الرحبة ينشد الناس فقال: أشهد الله من سمع رسول الله ﷺ يوم غدير خم يقول «من كنت مولاه فعلى مولاه» لما قام فشهد. قال عبد الرحمن فقام اثنا عشر رجلا بدريا كأنى انظر الى أحدهم فقالوا نشهد أنا سمعنا رسول الله يقول يوم غدير خم «ألست أولى بالمؤمنين من أنفسهم وأزواجى أمهاتهم، فقلنا بلى يا رسول الله! قال من كنت مولاه فعلى مولاه، اللهمّ وال من والاه، وعاد من عاداه» اسناد ضعيف غريب.'
+    text:
+      fr: 'ʿAbd Allāh ibn Aḥmad dit, avec sa chaîne, de ʿAbd ar-Raḥmān ibn Abī Laylā : je fus témoin de ʿAlī, à ar-Raḥba, adjurant les gens. Il dit : « Je prends Allah à témoin [le texte porte « أشهد الله », lire : أنشد الله, j''adjure par Allah] : que quiconque a entendu le Messager d''Allah ﷺ dire, le jour de Ghadīr Khumm : Celui dont je suis le mawlā, ʿAlī est son mawlā, se lève et témoigne ! » ʿAbd ar-Raḥmān dit : douze hommes de Badr se levèrent, et c''est comme si je voyais l''un d''eux. Ils dirent : « Nous témoignons que nous avons entendu le Messager d''Allah dire, le jour de Ghadīr Khumm : N''ai-je pas plus de droit sur les croyants qu''eux-mêmes, et mes épouses ne sont-elles pas leurs mères ? Nous dîmes : Si, ô Messager d''Allah ! Il dit : Celui dont je suis le mawlā, ʿAlī est son mawlā. Ô Allah, sois l''allié de qui est son allié et l''ennemi de qui est son ennemi. » C''est une chaîne faible, étrange.'
+      en: '''Abd Allah ibn Ahmad said, with his chain, from ''Abd ar-Rahman ibn Abi Layla: I witnessed ''Ali, at ar-Rahba, adjuring the people. He said: "I call Allah to witness [the text has "أشهد الله", read: أنشد الله, I adjure by Allah]: let whoever heard the Messenger of Allah ﷺ say, on the day of Ghadir Khumm: Whoever has me as his mawla, ''Ali is his mawla, stand up and bear witness!" ''Abd ar-Rahman said: twelve men of Badr stood up, and it is as if I were looking at one of them. They said: "We bear witness that we heard the Messenger of Allah say, on the day of Ghadir Khumm: Do I not have more right over the believers than they have themselves, and are my wives not their mothers? We said: Yes indeed, O Messenger of Allah! He said: Whoever has me as his mawla, ''Ali is his mawla. O Allah, be the ally of whoever is his ally and the enemy of whoever is his enemy." This is a weak, strange chain.'
+      id: '''Abdullah bin Ahmad berkata, dengan sanadnya, dari ''Abdurrahman bin Abi Laila: aku menyaksikan ''Ali di ar-Rahbah meminta orang-orang bersumpah. Ia berkata: "Aku mempersaksikan Allah [teks memuat "أشهد الله", baca: أنشد الله, aku meminta demi Allah]: siapa yang mendengar Rasulullah ﷺ bersabda pada hari Ghadir Khum: Siapa yang aku adalah maulanya, maka ''Ali adalah maulanya, hendaklah berdiri dan bersaksi!" ''Abdurrahman berkata: berdirilah dua belas orang ahli Badar, seakan-akan aku melihat salah seorang dari mereka. Mereka berkata: "Kami bersaksi bahwa kami mendengar Rasulullah bersabda pada hari Ghadir Khum: Bukankah aku lebih berhak atas orang-orang mukmin daripada diri mereka sendiri, dan istri-istriku adalah ibu-ibu mereka? Kami berkata: Benar, wahai Rasulullah! Beliau bersabda: Siapa yang aku adalah maulanya, maka ''Ali adalah maulanya. Ya Allah, jadilah pelindung bagi siapa yang setia kepadanya dan musuhilah siapa yang memusuhinya." Ini sanad yang lemah dan gharib.'
+  - kind: hadith
+    folded: true
+    page: 211
+    quran_refs: []
+    text_ar: 'وقال عبد الله بن احمد حدثنا احمد بن عمير الوكيعى ثنا زيد بن الحباب ثنا الوليد بن عقبة بن ضرار القيسي أنبأنا سماك عن عبيد بن الوليد القيسي قال دخلت على عبد الرحمن بن أبى ليلى فحدثني أنه شهد عليا في الرحبة قال: أنشد بالله رجلا سمع رسول الله ﷺ وشهده يوم غدير خم إلا قام ولا يقوم إلا من قد رآه فقام اثنا عشر رجلا فقالوا قد رأيناه وسمعناه حيث أخذ بيده يقول «اللهمّ وال من والاه، وعاد من عاداه، وانصر من نصره، واخذل من خذله» فقام إلا ثلاثة لم يقوموا فدعا عليهم فاصابتهم دعوته. وروى أيضا عن عبد الأعلى بن عامر التغلبي وغيره عن عبد الرحمن بن أبى ليلى به وقال ابن جرير ثنا احمد بن منصور ثنا أبو عامر العقدي وروى ابن أبى عاصم عن سليمان الغلابي عن أبى عامر العقدي ثنا كثير بن زيد حدثني محمد بن عمر بن على عن أبيه عن على: أن رسول الله حضر الشجرة بخم فذكر الحديث وفيه. من كنت مولاه فان عليا مولاه. وقد رواه بعضهم عن أبى عامر عن كثير عن محمد بن عمر بن على عن على منقطعا'
+    text:
+      fr: 'ʿAbd Allāh ibn Aḥmad dit, avec sa chaîne, de ʿUbayd ibn al-Walīd al-Qaysī : j''entrai chez ʿAbd ar-Raḥmān ibn Abī Laylā, et il me rapporta qu''il fut témoin de ʿAlī, à ar-Raḥba, disant : « J''adjure par Allah tout homme qui a entendu le Messager d''Allah ﷺ et fut présent le jour de Ghadīr Khumm de se lever ; et que ne se lève que celui qui l''a vu. » Douze hommes se levèrent et dirent : « Nous l''avons vu et entendu, quand il le prit par la main et dit : Ô Allah, sois l''allié de qui est son allié, l''ennemi de qui est son ennemi, secours qui le secourt et abandonne qui l''abandonne. » Ils se levèrent, sauf trois qui ne se levèrent pas ; il invoqua contre eux, et son invocation les atteignit.
+
+
+        Il est rapporté aussi de ʿAbd al-Aʿlā ibn ʿĀmir at-Taghlibī et d''autres, de ʿAbd ar-Raḥmān ibn Abī Laylā. Ibn Jarīr et Ibn Abī ʿĀṣim rapportent, avec leur chaîne, de ʿAlī : le Messager d''Allah fut présent à l''arbre, à Khumm. Et il mentionna le hadith, où il y a : « Celui dont je suis le mawlā, ʿAlī est son mawlā. » Certains l''ont rapporté d''Abū ʿĀmir, de Kathīr, de Muḥammad ibn ʿUmar ibn ʿAlī, de ʿAlī, avec une chaîne interrompue.'
+      en: '''Abd Allah ibn Ahmad said, with his chain, from ''Ubayd ibn al-Walid al-Qaysi: I went in to ''Abd ar-Rahman ibn Abi Layla, and he reported to me that he witnessed ''Ali, at ar-Rahba, saying: "I adjure by Allah any man who heard the Messenger of Allah ﷺ and was present with him on the day of Ghadir Khumm to stand up; and let no one stand up but one who saw him." Twelve men stood up and said: "We saw him and heard him, when he took him by the hand and said: O Allah, be the ally of whoever is his ally, the enemy of whoever is his enemy, help whoever helps him and forsake whoever forsakes him." They stood up, except three who did not stand up; he called on Allah against them, and his call struck them.
+
+
+        It is also reported from ''Abd al-A''la ibn ''Amir at-Taghlibi and others, from ''Abd ar-Rahman ibn Abi Layla. Ibn Jarir and Ibn Abi ''Asim report, with their chain, from ''Ali: the Messenger of Allah was present at the tree, at Khumm. And he mentioned the hadith, in which there is: "Whoever has me as his mawla, ''Ali is his mawla." Some reported it from Abu ''Amir, from Kathir, from Muhammad ibn ''Umar ibn ''Ali, from ''Ali, with a broken chain.'
+      id: '''Abdullah bin Ahmad berkata, dengan sanadnya, dari ''Ubaid bin al-Walid al-Qaisi: aku masuk menemui ''Abdurrahman bin Abi Laila, lalu ia menceritakan kepadaku bahwa ia menyaksikan ''Ali di ar-Rahbah berkata: "Aku meminta demi Allah siapa pun yang mendengar Rasulullah ﷺ dan menyaksikan beliau pada hari Ghadir Khum agar berdiri; dan jangan berdiri kecuali yang telah melihatnya." Berdirilah dua belas orang dan berkata: "Kami melihat dan mendengarnya, ketika beliau memegang tangannya dan bersabda: Ya Allah, jadilah pelindung bagi siapa yang setia kepadanya, musuhilah siapa yang memusuhinya, tolonglah siapa yang menolongnya dan telantarkanlah siapa yang menelantarkannya." Mereka berdiri, kecuali tiga orang yang tidak berdiri; ia pun mendoakan keburukan atas mereka, dan doanya menimpa mereka.
+
+
+        Diriwayatkan pula dari ''Abdul A''la bin ''Amir at-Taghlibi dan lainnya, dari ''Abdurrahman bin Abi Laila. Ibnu Jarir dan Ibnu Abi ''Ashim meriwayatkan, dengan sanad mereka, dari ''Ali: Rasulullah hadir di pohon itu, di Khum. Lalu ia menyebutkan hadis itu, dan di dalamnya: "Siapa yang aku adalah maulanya, maka ''Ali adalah maulanya." Sebagian mereka meriwayatkannya dari Abu ''Amir, dari Katsir, dari Muhammad bin ''Umar bin ''Ali, dari ''Ali, dengan sanad terputus.'
+  - kind: text
+    folded: false
+    page: 211
+    quran_refs: []
+    text_ar: 'وقال إسماعيل بن عمرو البجلي وهو ضعيف عن مسعر عن طلحة بن مصرف عن عميرة ابن سعد: أنه شهد عليا على المنبر يناشد أصحاب رسول الله من سمع رسول الله يوم غدير خم فقام اثنا عشر رجلا منهم أبو هريرة وأبو سعيد وأنس بن مالك فشهدوا أنهم سمعوا رسول الله يقول: «من كنت مولاه فعلى مولاه، اللهمّ وال من والاه، وعاد من عاداه»'
+    text:
+      fr: 'Ismāʿīl ibn ʿAmr al-Bajalī, qui est faible, dit, avec sa chaîne, de ʿAmīra ibn Saʿd, qu''il fut témoin de ʿAlī, sur la chaire, adjurant les Compagnons du Messager d''Allah : qui a entendu le Messager d''Allah le jour de Ghadīr Khumm ? Douze hommes se levèrent, dont Abū Hurayra, Abū Saʿīd et Anas ibn Mālik, et témoignèrent qu''ils avaient entendu le Messager d''Allah dire : « Celui dont je suis le mawlā, ʿAlī est son mawlā. Ô Allah, sois l''allié de qui est son allié et l''ennemi de qui est son ennemi. »'
+      en: 'Isma''il ibn ''Amr al-Bajali, who is weak, said, with his chain, from ''Amira ibn Sa''d, that he witnessed ''Ali, on the pulpit, adjuring the Companions of the Messenger of Allah: who heard the Messenger of Allah on the day of Ghadir Khumm? Twelve men stood up, among them Abu Hurayra, Abu Sa''id and Anas ibn Malik, and bore witness that they had heard the Messenger of Allah say: "Whoever has me as his mawla, ''Ali is his mawla. O Allah, be the ally of whoever is his ally and the enemy of whoever is his enemy."'
+      id: 'Isma''il bin ''Amr al-Bajali, yang lemah, berkata, dengan sanadnya, dari ''Amirah bin Sa''d, bahwa ia menyaksikan ''Ali di atas mimbar meminta para sahabat Rasulullah bersumpah: siapa yang mendengar Rasulullah pada hari Ghadir Khum? Berdirilah dua belas orang, di antaranya Abu Hurairah, Abu Sa''id dan Anas bin Malik, lalu mereka bersaksi bahwa mereka mendengar Rasulullah bersabda: "Siapa yang aku adalah maulanya, maka ''Ali adalah maulanya. Ya Allah, jadilah pelindung bagi siapa yang setia kepadanya dan musuhilah siapa yang memusuhinya."'
+  - kind: chain
+    folded: true
+    page: 211
+    quran_refs: []
+    text_ar: 'وقد رواه عبيد الله بن موسى عن هاني بن أيوب وهو ثقة عن طلحة بن مصرف به. وقال عبد الله بن احمد حدثني حجاج بن الشاعر ثنا شبابة ثنا نعيم بن حكيم حدثني أبو مريم ورجل من جلساء عليّ عن على. أن رسول الله ﷺ قال يوم غدير خم: «من كنت مولاه فعلى مولاه». قال فزاد الناس بعد - وال من والاه، وعاد من عاداه. روى أبو داود بهذا السند حديث المخرج.'
+    text:
+      fr: 'ʿUbayd Allāh ibn Mūsā l''a rapporté de Hāniʾ ibn Ayyūb, qui est digne de confiance, de Ṭalḥa ibn Muṣarrif.
+
+
+        ʿAbd Allāh ibn Aḥmad dit, avec sa chaîne, d''Abū Maryam et d''un homme de ceux qui s''asseyaient auprès de ʿAlī, de ʿAlī : le Messager d''Allah ﷺ dit, le jour de Ghadīr Khumm : « Celui dont je suis le mawlā, ʿAlī est son mawlā. » Il dit : et les gens ajoutèrent ensuite : « sois l''allié de qui est son allié et l''ennemi de qui est son ennemi ». Abū Dāwūd a rapporté avec cette chaîne le hadith de l''homme d''où l''on sort [le texte porte « المخرج », lire : المخدج, l''homme au bras tronqué].'
+      en: '''Ubayd Allah ibn Musa reported it from Hani'' ibn Ayyub, who is trustworthy, from Talha ibn Musarrif.
+
+
+        ''Abd Allah ibn Ahmad said, with his chain, from Abu Maryam and a man of those who used to sit with ''Ali, from ''Ali: the Messenger of Allah ﷺ said, on the day of Ghadir Khumm: "Whoever has me as his mawla, ''Ali is his mawla." He said: and the people added afterward: "be the ally of whoever is his ally and the enemy of whoever is his enemy." Abu Dawud reported with this chain the hadith of the way out [the text has "المخرج", read: المخدج, the man with the stunted arm].'
+      id: '''Ubaidullah bin Musa meriwayatkannya dari Hani'' bin Ayyub, yang tepercaya, dari Thalhah bin Musharrif.
+
+
+        ''Abdullah bin Ahmad berkata, dengan sanadnya, dari Abu Maryam dan seorang dari teman duduk ''Ali, dari ''Ali: Rasulullah ﷺ bersabda pada hari Ghadir Khum: "Siapa yang aku adalah maulanya, maka ''Ali adalah maulanya." Ia berkata: lalu orang-orang menambahkan sesudahnya: "jadilah pelindung bagi siapa yang setia kepadanya dan musuhilah siapa yang memusuhinya". Abu Dawud meriwayatkan dengan sanad ini hadis tentang jalan keluar [teks memuat "المخرج", baca: المخدج, orang yang lengannya buntung].'
+  quiz:
+  - block: 0
+    question:
+      ar: كم رجلا قام فشهد لعلي في الرحبة، في رواية زاذان؟
+      fr: Selon Zādhān, combien d'hommes se levèrent pour témoigner à ar-Raḥba ?
+      en: According to Zadhan, how many men stood up to bear witness at ar-Rahba?
+      id: Menurut Zadzan, berapa orang yang berdiri bersaksi di ar-Rahbah?
+    options:
+      ar:
+      - اثنا عشر
+      - ثلاثة
+      - سبعون
+      - أربعون
+      fr:
+      - Douze
+      - Trois
+      - Soixante-dix
+      - Quarante
+      en:
+      - Twelve
+      - Three
+      - Seventy
+      - Forty
+      id:
+      - Dua belas
+      - Tiga
+      - Tujuh puluh
+      - Empat puluh
+  - block: 2
+    question:
+      ar: عم سأل علي الناس في الرحبة؟
+      fr: Sur quoi ʿAlī adjura-t-il les gens à ar-Raḥba ?
+      en: About what did 'Ali adjure the people at ar-Rahba?
+      id: Tentang apa 'Ali meminta kesaksian orang-orang di ar-Rahbah?
+    options:
+      ar:
+      - عما قاله النبي ﷺ يوم غدير خم
+      - عن عدد الأسرى
+      - عن قسمة الغنائم
+      - عن موضع القبلة
+      fr:
+      - Sur ce qu'avait dit le Prophète ﷺ le jour de Ghadīr Khumm
+      - Sur le nombre des captifs
+      - Sur le partage du butin
+      - Sur la direction de la qibla
+      en:
+      - About what the Prophet ﷺ had said on the day of Ghadir Khumm
+      - About the number of captives
+      - About the division of the spoils
+      - About the direction of the qibla
+      id:
+      - Tentang apa yang diucapkan Nabi ﷺ pada hari Ghadir Khum
+      - Tentang jumlah tawanan
+      - Tentang pembagian ganimah
+      - Tentang arah kiblat
+  - block: 5
+    question:
+      ar: كيف حكم المؤلف على إسناد رواية البدريين الاثني عشر؟
+      fr: Que dit l'auteur de la chaîne du récit des douze hommes de Badr ?
+      en: What does the author say of the chain of the account of the twelve men of Badr?
+      id: Apa kata penulis tentang sanad riwayat dua belas ahli Badar?
+    options:
+      ar:
+      - ضعيف غريب
+      - صحيح
+      - متواتر
+      - لم يذكر شيئا
+      fr:
+      - Faible, étrange
+      - Authentique
+      - Certaine par le nombre de ses voies
+      - Il n'en dit rien
+      en:
+      - Weak, strange
+      - Authentic
+      - Certain by the number of its paths
+      - He says nothing of it
+      id:
+      - Lemah, gharib
+      - Sahih
+      - Mutawatir
+      - Ia tidak mengatakan apa-apa
+- id: ghadir.04
+  title:
+    ar: يا مولانا
+    fr: « La paix sur toi, ô notre mawlā »
+    en: '"Peace be upon you, O our mawla"'
+    id: '"Salam atasmu, wahai maula kami"'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 211
+    quran_refs: []
+    text_ar: 'وقال الامام احمد حدثنا حسين بن محمد وأبو نعيم المعنى. قالا: ثنا قطن عن أبى الطفيل. قال جمع على الناس في الرحبة - يعنى رحبة مسجد الكوفة - فقال: أنشد الله كل من سمع رسول الله ﷺ يقول يوم غدير خم ما سمع لما قام فقام ناس كثير فشهدوا حين أخذ بيده فقال للناس: «أتعلمون أنى أولى بالمؤمنين من أنفسهم قالوا نعم! يا رسول الله قال من كنت مولاه فعلى مولاه، اللهمّ وال من والاه، وعاد من عاداه» قال فخرجت كأن في نفسي شيئا فلقيت زيد بن أرقم. فقلت له إني سمعت عليا يقول: كذا وكذا. قال فما تنكر؟ سمعت رسول الله ﷺ يقول ذلك له.'
+    text:
+      fr: 'L''imam Aḥmad dit, avec sa chaîne, d''Abū aṭ-Ṭufayl : ʿAlī réunit les gens à ar-Raḥba, c''est-à-dire la place de la mosquée d''al-Kūfa, et dit : « J''adjure par Allah quiconque a entendu le Messager d''Allah ﷺ dire, le jour de Ghadīr Khumm, ce qu''il a entendu, de se lever ! » Beaucoup de gens se levèrent et témoignèrent [de ce qu''il dit] quand il le prit par la main et dit aux gens : « Savez-vous que j''ai plus de droit sur les croyants qu''eux-mêmes ? » Ils dirent : « Oui, ô Messager d''Allah ! » Il dit : « Celui dont je suis le mawlā, ʿAlī est son mawlā. Ô Allah, sois l''allié de qui est son allié et l''ennemi de qui est son ennemi. » Il dit : je sortis comme avec quelque chose dans l''âme. Je rencontrai Zayd ibn Arqam et lui dis : « J''ai entendu ʿAlī dire ceci et cela. » Il dit : « Que désapprouves-tu ? J''ai entendu le Messager d''Allah ﷺ lui dire cela. »'
+      en: 'Imam Ahmad said, with his chain, from Abu at-Tufayl: ''Ali gathered the people at ar-Rahba, meaning the square of the mosque of al-Kufa, and said: "I adjure by Allah everyone who heard the Messenger of Allah ﷺ say, on the day of Ghadir Khumm, what he heard, to stand up!" Many people stood up and bore witness [to what he said] when he took him by the hand and said to the people: "Do you know that I have more right over the believers than they have themselves?" They said: "Yes, O Messenger of Allah!" He said: "Whoever has me as his mawla, ''Ali is his mawla. O Allah, be the ally of whoever is his ally and the enemy of whoever is his enemy." He said: I went out as though there were something in my soul. I met Zayd ibn Arqam and said to him: "I heard ''Ali say such and such." He said: "What do you find wrong? I heard the Messenger of Allah ﷺ say that to him."'
+      id: 'Imam Ahmad berkata, dengan sanadnya, dari Abu ath-Thufail: ''Ali mengumpulkan orang-orang di ar-Rahbah, yakni pelataran masjid Kufah, lalu berkata: "Aku meminta demi Allah siapa pun yang mendengar Rasulullah ﷺ mengucapkan pada hari Ghadir Khum apa yang ia dengar agar berdiri!" Banyak orang berdiri lalu bersaksi [atas apa yang beliau ucapkan] ketika beliau memegang tangannya dan bersabda kepada orang-orang: "Tahukah kalian bahwa aku lebih berhak atas orang-orang mukmin daripada diri mereka sendiri?" Mereka berkata: "Ya, wahai Rasulullah!" Beliau bersabda: "Siapa yang aku adalah maulanya, maka ''Ali adalah maulanya. Ya Allah, jadilah pelindung bagi siapa yang setia kepadanya dan musuhilah siapa yang memusuhinya." Ia berkata: aku keluar seakan ada sesuatu dalam jiwaku. Aku bertemu Zaid bin Arqam dan berkata kepadanya: "Aku mendengar ''Ali berkata begini dan begitu." Ia berkata: "Apa yang engkau ingkari? Aku mendengar Rasulullah ﷺ mengucapkan itu kepadanya."'
+  - kind: chain
+    folded: true
+    page: 212
+    quran_refs: []
+    text_ar: 'هكذا ذكره الامام احمد في مسند زيد بن أرقم رضي الله عنه. ورواه النسائي من حديث الأعمش عن حبيب بن أبى ثابت عن أبى الطفيل عن زيد بن أرقم به وقد تقدم. وأخرجه الترمذي عن بندار عن غندر عن شعبة عن سلمة بن كهيل سمعت أبا الطفيل يحدث عن أبى سريحة - أو زيد بن أرقم - شك شعبة. أن رسول الله ﷺ قال: من كنت مولاه فعلى مولاه. ورواه ابن جرير عن احمد بن حازم عن أبى نعيم عن كامل أبى العلاء عن حبيب بن أبى ثابت عن يحيى بن جعدة عن زيد بن أرقم.'
+    text:
+      fr: 'C''est ainsi que l''imam Aḥmad l''a mentionné, dans le Musnad de Zayd ibn Arqam, qu''Allah l''agrée. An-Nasāʾī l''a rapporté du hadith d''al-Aʿmash, de Ḥabīb ibn Abī Thābit, d''Abū aṭ-Ṭufayl, de Zayd ibn Arqam, et il a précédé.
+
+
+        At-Tirmidhī l''a rapporté, avec sa chaîne, d''Abū aṭ-Ṭufayl, d''Abū Sarīḥa ou de Zayd ibn Arqam (le doute est de Shuʿba) : le Messager d''Allah ﷺ dit : « Celui dont je suis le mawlā, ʿAlī est son mawlā. » Ibn Jarīr l''a rapporté d''Aḥmad ibn Ḥāzim, d''Abū Nuʿaym, de Kāmil Abū al-ʿAlāʾ, de Ḥabīb ibn Abī Thābit, de Yaḥyā ibn Jaʿda, de Zayd ibn Arqam.'
+      en: 'This is how Imam Ahmad mentioned it, in the Musnad of Zayd ibn Arqam, may Allah be pleased with him. An-Nasa''i reported it from the hadith of al-A''mash, from Habib ibn Abi Thabit, from Abu at-Tufayl, from Zayd ibn Arqam, and it came before.
+
+
+        At-Tirmidhi reported it, with his chain, from Abu at-Tufayl, from Abu Sariha or Zayd ibn Arqam (the doubt is Shu''ba''s): the Messenger of Allah ﷺ said: "Whoever has me as his mawla, ''Ali is his mawla." Ibn Jarir reported it from Ahmad ibn Hazim, from Abu Nu''aym, from Kamil Abu al-''Ala'', from Habib ibn Abi Thabit, from Yahya ibn Ja''da, from Zayd ibn Arqam.'
+      id: 'Demikianlah Imam Ahmad menyebutkannya, dalam Musnad Zaid bin Arqam, semoga Allah meridainya. An-Nasa''i meriwayatkannya dari hadis al-A''masy, dari Habib bin Abi Tsabit, dari Abu ath-Thufail, dari Zaid bin Arqam, dan itu telah lalu.
+
+
+        At-Tirmidzi meriwayatkannya, dengan sanadnya, dari Abu ath-Thufail, dari Abu Sarihah atau Zaid bin Arqam (keraguan dari Syu''bah): Rasulullah ﷺ bersabda: "Siapa yang aku adalah maulanya, maka ''Ali adalah maulanya." Ibnu Jarir meriwayatkannya dari Ahmad bin Hazim, dari Abu Nu''aim, dari Kamil Abu al-''Ala'', dari Habib bin Abi Tsabit, dari Yahya bin Ja''dah, dari Zaid bin Arqam.'
+  - kind: text
+    folded: false
+    page: 212
+    quran_refs: []
+    text_ar: 'وقال الامام احمد حدثنا عفان ثنا أبو عوانة عن المغيرة عن أبى عبيد عن ميمون أبى عبد الله. قال قال زيد بن أرقم وأنا أسمع نزلنا مع رسول الله منزلا يقال له وادي خم فأمر بالصلاة فصلاها بهجير. قال فخطبنا وظلّ رسول الله بثوب على شجرة ستره من الشمس. فقال: «ألستم تعلمون - أو ألستم تشهدون - أنى أولى بكل مؤمن من نفسه قالوا بلى! قال فمن كنت مولاه فان عليا مولاه، اللهمّ وال من والاه وعاد من عاداه».'
+    text:
+      fr: 'L''imam Aḥmad dit, avec sa chaîne, de Maymūn Abū ʿAbd Allāh : Zayd ibn Arqam dit, tandis que j''écoutais : nous fîmes halte avec le Messager d''Allah en un lieu appelé Wādī Khumm. Il ordonna la prière et la fit au plus chaud du jour. Il dit : puis il nous adressa un discours, et l''on donna de l''ombre au Messager d''Allah avec une étoffe, sur un arbre, qui l''abrita du soleil. Il dit : « Ne savez-vous pas (ou : ne témoignez-vous pas) que j''ai plus de droit sur chaque croyant que lui-même ? » Ils dirent : « Si ! » Il dit : « Celui donc dont je suis le mawlā, ʿAlī est son mawlā. Ô Allah, sois l''allié de qui est son allié et l''ennemi de qui est son ennemi. »'
+      en: 'Imam Ahmad said, with his chain, from Maymun Abu ''Abd Allah: Zayd ibn Arqam said, while I was listening: we halted with the Messenger of Allah at a place called Wadi Khumm. He commanded the prayer and prayed it in the heat of midday. He said: then he addressed us, and the Messenger of Allah was given shade with a cloth, over a tree, that sheltered him from the sun. He said: "Do you not know (or: do you not bear witness) that I have more right over each believer than he has himself?" They said: "Yes indeed!" He said: "Whoever, then, has me as his mawla, ''Ali is his mawla. O Allah, be the ally of whoever is his ally and the enemy of whoever is his enemy."'
+      id: 'Imam Ahmad berkata, dengan sanadnya, dari Maimun Abu ''Abdillah: Zaid bin Arqam berkata, sedang aku mendengarkan: kami singgah bersama Rasulullah di tempat yang disebut Wadi Khum. Beliau memerintahkan salat lalu mengerjakannya di tengah hari yang panas. Ia berkata: lalu beliau berkhotbah kepada kami, dan Rasulullah dinaungi dengan kain di atas sebuah pohon yang melindunginya dari matahari. Beliau bersabda: "Tidakkah kalian mengetahui (atau: tidakkah kalian bersaksi) bahwa aku lebih berhak atas setiap mukmin daripada dirinya sendiri?" Mereka berkata: "Benar!" Beliau bersabda: "Maka siapa yang aku adalah maulanya, ''Ali adalah maulanya. Ya Allah, jadilah pelindung bagi siapa yang setia kepadanya dan musuhilah siapa yang memusuhinya."'
+  - kind: chain
+    folded: true
+    page: 212
+    quran_refs: []
+    text_ar: 'ثم رواه احمد عن غندر عن شعبة عن ميمون أبى عبد الله عن زيد بن أرقم الى قوله من كنت مولاه فعلى مولاه. قال ميمون حدثني بعض القوم عن زيد أن رسول الله ﷺ قال: «اللهمّ وال من والاه، وعاد من عاداه». وهذا إسناد جيد رجاله ثقات على شرط السنن. وقد صحح الترمذي بهذا السند حديثا في الريث.'
+    text:
+      fr: 'Puis Aḥmad l''a rapporté de Ghundar, de Shuʿba, de Maymūn Abū ʿAbd Allāh, de Zayd ibn Arqam, jusqu''à sa parole : « Celui dont je suis le mawlā, ʿAlī est son mawlā. » Maymūn dit : l''un des gens m''a rapporté, de Zayd, que le Messager d''Allah ﷺ dit : « Ô Allah, sois l''allié de qui est son allié et l''ennemi de qui est son ennemi. » C''est une chaîne excellente, dont les hommes sont dignes de confiance, aux conditions des Sunan. At-Tirmidhī a tenu pour authentique, avec cette chaîne, un hadith sur le retard [le texte porte « الريث », lire : الزيت, l''huile].'
+      en: 'Then Ahmad reported it from Ghundar, from Shu''ba, from Maymun Abu ''Abd Allah, from Zayd ibn Arqam, up to his words: "Whoever has me as his mawla, ''Ali is his mawla." Maymun said: one of the people reported to me, from Zayd, that the Messenger of Allah ﷺ said: "O Allah, be the ally of whoever is his ally and the enemy of whoever is his enemy." This is an excellent chain, whose men are trustworthy, meeting the conditions of the Sunan. At-Tirmidhi held to be authentic, with this chain, a hadith on delay [the text has "الريث", read: الزيت, oil].'
+      id: 'Kemudian Ahmad meriwayatkannya dari Ghundar, dari Syu''bah, dari Maimun Abu ''Abdillah, dari Zaid bin Arqam, sampai ucapannya: "Siapa yang aku adalah maulanya, maka ''Ali adalah maulanya." Maimun berkata: salah seorang menceritakan kepadaku, dari Zaid, bahwa Rasulullah ﷺ bersabda: "Ya Allah, jadilah pelindung bagi siapa yang setia kepadanya dan musuhilah siapa yang memusuhinya." Ini sanad yang bagus, para perawinya tepercaya, sesuai syarat kitab-kitab Sunan. At-Tirmidzi telah mensahihkan dengan sanad ini sebuah hadis tentang kelambatan [teks memuat "الريث", baca: الزيت, minyak].'
+  - kind: text
+    folded: false
+    page: 212
+    quran_refs: []
+    text_ar: 'وقال الامام احمد ثنا يحيى بن آدم ثنا حنش بن الحارث بن لقيط الأشجعي عن رباح بن الحارث قال جاء رهط الى على بالرحبة فقالوا السلام عليك يا مولانا قال كيف أكون مولاكم وأنتم قوم عرب. قالوا سمعنا رسول الله ﷺ يوم غدير خم يقول: من كنت مولاه فهذا مولاه. قال رباح فلما مضوا تبعتهم فسألت من هؤلاء؟ قالوا نفر من الأنصار منهم أبو أيوب الأنصاري.'
+    text:
+      fr: 'L''imam Aḥmad dit, avec sa chaîne, de Rabāḥ ibn al-Ḥārith : un groupe vint à ʿAlī, à ar-Raḥba, et ils dirent : « La paix sur toi, ô notre mawlā. » Il dit : « Comment serais-je votre mawlā, alors que vous êtes des Arabes ? » Ils dirent : « Nous avons entendu le Messager d''Allah ﷺ dire, le jour de Ghadīr Khumm : Celui dont je suis le mawlā, celui-ci est son mawlā. » Rabāḥ dit : quand ils s''en allèrent, je les suivis et demandai : « Qui sont ceux-là ? » On dit : « Un groupe des Anṣār, parmi lesquels Abū Ayyūb al-Anṣārī. »'
+      en: 'Imam Ahmad said, with his chain, from Rabah ibn al-Harith: a group came to ''Ali, at ar-Rahba, and they said: "Peace be upon you, O our mawla." He said: "How can I be your mawla, when you are Arabs?" They said: "We heard the Messenger of Allah ﷺ say, on the day of Ghadir Khumm: Whoever has me as his mawla, this man is his mawla." Rabah said: when they went off, I followed them and asked: "Who are these?" They said: "A group of the Ansar, among them Abu Ayyub al-Ansari."'
+      id: 'Imam Ahmad berkata, dengan sanadnya, dari Rabah bin al-Harits: sekelompok orang datang kepada ''Ali di ar-Rahbah dan berkata: "Salam atasmu, wahai maula kami." Ia berkata: "Bagaimana aku menjadi maula kalian, padahal kalian adalah orang Arab?" Mereka berkata: "Kami mendengar Rasulullah ﷺ bersabda pada hari Ghadir Khum: Siapa yang aku adalah maulanya, maka orang ini adalah maulanya." Rabah berkata: ketika mereka pergi, aku mengikuti mereka dan bertanya: "Siapa mereka?" Dijawab: "Sekelompok kaum Anshar, di antaranya Abu Ayyub al-Anshari."'
+  - kind: chain
+    folded: true
+    page: 212
+    quran_refs: []
+    text_ar: 'وقال الامام احمد ثنا حنش عن رباح بن الحارث. قال رأيت قوما من الأنصار قدموا على عليّ في الرحبة فقال: من القوم؟ فقالوا مواليك يا أمير المؤمنين فذكر معناه هذا لفظه وهو من أفراده.'
+    text:
+      fr: 'L''imam Aḥmad dit, avec sa chaîne, de Rabāḥ ibn al-Ḥārith : je vis des gens des Anṣār venir à ʿAlī, à ar-Raḥba. Il dit : « Qui sont ces gens ? » Ils dirent : « Tes mawālī, ô Émir des croyants. » Et il en mentionna le sens. Ce sont là ses mots, et il est de ceux qu''il est seul à rapporter.'
+      en: 'Imam Ahmad said, with his chain, from Rabah ibn al-Harith: I saw some people of the Ansar come to ''Ali, at ar-Rahba. He said: "Who are these people?" They said: "Your mawali, O Commander of the believers." And he mentioned its meaning. These are his words, and it is one of those he alone reports.'
+      id: 'Imam Ahmad berkata, dengan sanadnya, dari Rabah bin al-Harits: aku melihat beberapa orang Anshar datang kepada ''Ali di ar-Rahbah. Ia berkata: "Siapakah kaum ini?" Mereka berkata: "Para maulamu, wahai Amirul Mukminin." Lalu ia menyebutkan maknanya. Ini lafaznya, dan ini termasuk yang ia sendirian meriwayatkannya.'
+  - kind: text
+    folded: false
+    page: 212
+    quran_refs: []
+    text_ar: 'وقال ابن جرير ثنا احمد بن عثمان أبو الجوزاء ثنا محمد بن خالد بن عثمة ثنا موسى بن يعقوب الزمعى وهو صدوق حدثني مهاجر بن مسمار عن عائشة بنت سعد سمعت أباها يقول سمعت رسول الله ﷺ يقول: يوم الجحفة وأخذ بيد عليّ فخطب. ثم قال: «أيها الناس إني وليكم قالوا صدقت! فرفع يد عليّ فقال هذا وليي والمؤدي عنى وإن الله موالي من والاه، ومعادي من عاداه».'
+    text:
+      fr: 'Ibn Jarīr dit, avec sa chaîne, de ʿĀʾisha bint Saʿd, qui entendit son père dire : j''entendis le Messager d''Allah ﷺ dire, le jour d''al-Juḥfa, alors qu''il avait pris la main de ʿAlī et prononçait un discours : « Ô gens, je suis votre walī. » Ils dirent : « Tu dis vrai ! » Il leva la main de ʿAlī et dit : « Celui-ci est mon walī et celui qui s''acquitte pour moi. Allah est l''allié de qui est son allié et l''ennemi de qui est son ennemi. »'
+      en: 'Ibn Jarir said, with his chain, from ''A''isha bint Sa''d, who heard her father say: I heard the Messenger of Allah ﷺ say, on the day of al-Juhfa, when he had taken the hand of ''Ali and was giving a sermon: "O people, I am your wali." They said: "You speak the truth!" He raised the hand of ''Ali and said: "This man is my wali and the one who discharges for me. Allah is the ally of whoever is his ally and the enemy of whoever is his enemy."'
+      id: 'Ibnu Jarir berkata, dengan sanadnya, dari ''Aisyah binti Sa''d, yang mendengar ayahnya berkata: aku mendengar Rasulullah ﷺ bersabda pada hari al-Juhfah, ketika beliau memegang tangan ''Ali dan berkhotbah: "Wahai manusia, sesungguhnya aku adalah wali kalian." Mereka berkata: "Engkau benar!" Beliau mengangkat tangan ''Ali dan bersabda: "Orang ini adalah waliku dan yang menunaikan atas namaku. Sesungguhnya Allah melindungi siapa yang setia kepadanya dan memusuhi siapa yang memusuhinya."'
+  - kind: chain
+    folded: true
+    page: 212
+    quran_refs: []
+    text_ar: 'قال: شيخنا الذهبي وهذا حديث حسن غريب. ثم رواه ابن جرير من حديث يعقوب بن جعفر بن أبى كبير عن مهاجر بن مسمار فذكر الحديث وأنه عليه السلام وقف حتى لحقه من بعده وأمر برد من كان تقدم فخطبهم الحديث.'
+    text:
+      fr: 'Notre maître adh-Dhahabī dit : « C''est un hadith bon, étrange. »
+
+
+        Puis Ibn Jarīr l''a rapporté du hadith de Yaʿqūb ibn Jaʿfar ibn Abī Kabīr, de Muhājir ibn Mismār, et mentionna le hadith, et que le Prophète, sur lui la paix, s''arrêta jusqu''à ce que ceux qui étaient derrière lui le rejoignissent, et ordonna de ramener ceux qui étaient devant, puis leur adressa le discours. Et le reste du hadith.'
+      en: 'Our teacher adh-Dhahabi said: "This is a good, strange hadith."
+
+
+        Then Ibn Jarir reported it from the hadith of Ya''qub ibn Ja''far ibn Abi Kabir, from Muhajir ibn Mismar, and mentioned the hadith, and that he, peace be upon him, stopped until those behind him caught up with him, and commanded that those who had gone ahead be brought back, then addressed them. And the rest of the hadith.'
+      id: 'Guru kami, adz-Dzahabi, berkata: "Ini hadis hasan gharib."
+
+
+        Kemudian Ibnu Jarir meriwayatkannya dari hadis Ya''qub bin Ja''far bin Abi Kabir, dari Muhajir bin Mismar, lalu menyebutkan hadis itu, dan bahwa beliau ''alaihissalam berhenti hingga orang-orang di belakangnya menyusulnya, dan memerintahkan agar yang telah mendahului dipanggil kembali, lalu berkhotbah kepada mereka. Dan seterusnya hadis itu.'
+  quiz:
+  - block: 0
+    question:
+      ar: عند من تثبت أبو الطفيل مما سمع من علي؟
+      fr: Auprès de qui Abū aṭ-Ṭufayl vérifia-t-il ce qu'il avait entendu de ʿAlī ?
+      en: With whom did Abu at-Tufayl verify what he had heard from 'Ali?
+      id: Kepada siapa Abu ath-Thufail memastikan apa yang didengarnya dari 'Ali?
+    options:
+      ar:
+      - زيد بن أرقم
+      - أبو أيوب
+      - أنس بن مالك
+      - جابر
+      fr:
+      - Zayd ibn Arqam
+      - Abū Ayyūb
+      - Anas ibn Mālik
+      - Jābir
+      en:
+      - Zayd ibn Arqam
+      - Abu Ayyub
+      - Anas ibn Malik
+      - Jabir
+      id:
+      - Zaid bin Arqam
+      - Abu Ayyub
+      - Anas bin Malik
+      - Jabir
+  - block: 4
+    question:
+      ar: 'من كان في الرهط الذين سلموا على علي بقولهم: يا مولانا؟'
+      fr: Qui était dans le groupe qui salua ʿAlī en l'appelant « notre mawlā » ?
+      en: Who was in the group that greeted 'Ali as "our mawla"?
+      id: Siapa yang ada dalam kelompok yang menyapa 'Ali dengan "maula kami"?
+    options:
+      ar:
+      - أبو أيوب الأنصاري
+      - خالد بن الوليد
+      - معاذ بن جبل
+      - عمر بن الخطاب
+      fr:
+      - Abū Ayyūb al-Anṣārī
+      - Khālid ibn al-Walīd
+      - Muʿādh ibn Jabal
+      - ʿUmar ibn al-Khaṭṭāb
+      en:
+      - Abu Ayyub al-Ansari
+      - Khalid ibn al-Walid
+      - Mu'adh ibn Jabal
+      - '''Umar ibn al-Khattab'
+      id:
+      - Abu Ayyub al-Anshari
+      - Khalid bin al-Walid
+      - Mu'adz bin Jabal
+      - '''Umar bin al-Khaththab'
+  - block: 6
+    question:
+      ar: 'ماذا فعل النبي ﷺ حين قال: هذا وليي؟'
+      fr: Que fit le Prophète ﷺ en disant « Celui-ci est mon walī » ?
+      en: What did the Prophet ﷺ do as he said "This man is my wali"?
+      id: Apa yang dilakukan Nabi ﷺ ketika bersabda "Orang ini adalah waliku"?
+    options:
+      ar:
+      - رفع يد علي
+      - أعطاه سيفه
+      - ركب ناقته
+      - كتب كتابا
+      fr:
+      - Il leva la main de ʿAlī
+      - Il lui donna son épée
+      - Il monta sur sa chamelle
+      - Il fit écrire une lettre
+      en:
+      - He raised the hand of 'Ali
+      - He gave him his sword
+      - He mounted his she-camel
+      - He had a letter written
+      id:
+      - Beliau mengangkat tangan 'Ali
+      - Beliau memberinya pedang
+      - Beliau menaiki untanya
+      - Beliau menyuruh menulis surat
+- id: ghadir.05
+  title:
+    ar: الصحيح والمنكر
+    fr: Ce qui est sûr et ce qui est rejeté
+    en: What is certain and what is rejected
+    id: Yang pasti dan yang tertolak
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 213
+    quran_refs: []
+    text_ar: 'وقال أبو جعفر بن جرير الطبري في الجزء الأول من كتاب غدير خم - قال: شيخنا أبو عبد الله الذهبي وجدته في نسخة مكتوبة عن ابن جرير - حدثنا محمود بن عوف الطائي ثنا عبيد الله بن موسى أنبأنا إسماعيل بن كشيط عن جميل بن عمارة عن سالم بن عبد الله بن عمر قال ابن جرير أحسبه قال عن عمر وليس في كتابي سمعت رسول الله ﷺ وهو آخذ بيد عليّ «من كنت مولاه فهذا مولاه، اللهمّ وال من والاه، وعاد من عاداه». وهذا حديث غريب. بل منكر وإسناده ضعيف قال البخاري في جميل بن عمارة هذا فيه نظر. وقال المطلب بن زياد عن عبد الله بن محمد بن عقيل سمع جابر بن عبد الله يقول: كنا بالجحفة بغدير خم فخرج علينا رسول الله ﷺ من خباء أو فسطاط فأخذ بيد عليّ. فقال: «من كنت مولاه فعليّ مولاه». قال: شيخنا الذهبي هذا حديث حسن'
+    text:
+      fr: 'Abū Jaʿfar ibn Jarīr aṭ-Ṭabarī dit dans la première partie du livre de Ghadīr Khumm (notre maître Abū ʿAbd Allāh adh-Dhahabī dit : je l''ai trouvé dans une copie écrite d''après Ibn Jarīr), avec sa chaîne, de Sālim ibn ʿAbd Allāh ibn ʿUmar (Ibn Jarīr dit : je crois qu''il dit : de ʿUmar, mais ce n''est pas dans mon livre) : j''entendis le Messager d''Allah ﷺ, tenant la main de ʿAlī : « Celui dont je suis le mawlā, celui-ci est son mawlā. Ô Allah, sois l''allié de qui est son allié et l''ennemi de qui est son ennemi. » C''est un hadith étrange, et même réprouvé, et sa chaîne est faible. Al-Bukhārī dit de ce Jamīl ibn ʿUmāra : « Il y a en lui matière à examen. »
+
+
+        Al-Muṭṭalib ibn Ziyād dit, avec sa chaîne, de Jābir ibn ʿAbd Allāh : nous étions à al-Juḥfa, à Ghadīr Khumm. Le Messager d''Allah ﷺ sortit vers nous d''une tente ou d''un pavillon, prit la main de ʿAlī et dit : « Celui dont je suis le mawlā, ʿAlī est son mawlā. » Notre maître adh-Dhahabī dit : « C''est un hadith bon. »'
+      en: 'Abu Ja''far ibn Jarir at-Tabari said in the first part of the book of Ghadir Khumm (our teacher Abu ''Abd Allah adh-Dhahabi said: I found it in a copy written from Ibn Jarir), with his chain, from Salim ibn ''Abd Allah ibn ''Umar (Ibn Jarir said: I believe he said: from ''Umar, but it is not in my book): I heard the Messenger of Allah ﷺ, as he held the hand of ''Ali: "Whoever has me as his mawla, this man is his mawla. O Allah, be the ally of whoever is his ally and the enemy of whoever is his enemy." This is a strange hadith, indeed an objectionable one, and its chain is weak. Al-Bukhari said of this Jamil ibn ''Umara: "There is matter for examination in him."
+
+
+        Al-Muttalib ibn Ziyad said, with his chain, from Jabir ibn ''Abd Allah: we were at al-Juhfa, at Ghadir Khumm. The Messenger of Allah ﷺ came out to us from a tent or a pavilion, took the hand of ''Ali and said: "Whoever has me as his mawla, ''Ali is his mawla." Our teacher adh-Dhahabi said: "This is a good hadith."'
+      id: 'Abu Ja''far bin Jarir ath-Thabari berkata dalam bagian pertama kitab Ghadir Khum (guru kami, Abu ''Abdillah adz-Dzahabi, berkata: aku menemukannya dalam naskah yang ditulis dari Ibnu Jarir), dengan sanadnya, dari Salim bin ''Abdullah bin ''Umar (Ibnu Jarir berkata: kukira ia berkata: dari ''Umar, tetapi itu tidak ada dalam kitabku): aku mendengar Rasulullah ﷺ, ketika beliau memegang tangan ''Ali: "Siapa yang aku adalah maulanya, maka orang ini adalah maulanya. Ya Allah, jadilah pelindung bagi siapa yang setia kepadanya dan musuhilah siapa yang memusuhinya." Ini hadis gharib, bahkan mungkar, dan sanadnya lemah. Al-Bukhari berkata tentang Jamil bin ''Umarah ini: "Padanya ada hal yang perlu ditinjau."
+
+
+        Al-Muththalib bin Ziyad berkata, dengan sanadnya, dari Jabir bin ''Abdullah: kami berada di al-Juhfah, di Ghadir Khum. Rasulullah ﷺ keluar menemui kami dari sebuah kemah atau tenda besar, lalu memegang tangan ''Ali dan bersabda: "Siapa yang aku adalah maulanya, maka ''Ali adalah maulanya." Guru kami, adz-Dzahabi, berkata: "Ini hadis hasan."'
+  - kind: chain
+    folded: true
+    page: 213
+    quran_refs: []
+    text_ar: وقد رواه ابن لهيعة عن بكر بن سوادة وغيره عن أبى سلمة بن عبد الرحمن عن جابر بنحوه.
+    text:
+      fr: Ibn Lahīʿa l'a rapporté de Bakr ibn Sawāda et d'autres, d'Abū Salama ibn ʿAbd ar-Raḥmān, de Jābir, à peu près ainsi.
+      en: Ibn Lahi'a reported it from Bakr ibn Sawada and others, from Abu Salama ibn 'Abd ar-Rahman, from Jabir, more or less so.
+      id: Ibnu Lahi'ah meriwayatkannya dari Bakr bin Sawadah dan lainnya, dari Abu Salamah bin 'Abdurrahman, dari Jabir, kurang lebih demikian.
+  - kind: text
+    folded: false
+    page: 213
+    quran_refs: []
+    text_ar: 'وقال الامام احمد حدثنا يحيى بن آدم وابن أبى بكير. قالا: ثنا إسرائيل عن أبى إسحاق عن حبشي بن جنادة. قال يحيى بن آدم وكان قد شهد حجة الوداع. قال قال: رسول الله ﷺ عليّ منى وأنا منه ولا يؤدى عنى إلا أنا أو عليّ وقال ابن أبى بكير لا يقضى عنى ديني إلا أنا أو على.'
+    text:
+      fr: 'L''imam Aḥmad dit, avec sa chaîne, de Ḥubshī ibn Junāda, qui, dit Yaḥyā ibn Ādam, fut présent au hajj d''adieu : le Messager d''Allah ﷺ dit : « ʿAlī est de moi et je suis de lui, et nul ne s''acquitte pour moi, si ce n''est moi ou ʿAlī. » Ibn Abī Bukayr dit : « Nul ne règle pour moi ma dette, si ce n''est moi ou ʿAlī. »'
+      en: 'Imam Ahmad said, with his chain, from Hubshi ibn Junada, who, Yahya ibn Adam said, was present at the farewell hajj: the Messenger of Allah ﷺ said: "''Ali is of me and I am of him, and no one discharges for me except me or ''Ali." Ibn Abi Bukayr said: "No one settles my debt for me except me or ''Ali."'
+      id: 'Imam Ahmad berkata, dengan sanadnya, dari Hubsyi bin Junadah, yang menurut Yahya bin Adam ikut hadir dalam haji wada'': Rasulullah ﷺ bersabda: "''Ali dariku dan aku darinya, dan tidak ada yang menunaikan atas namaku kecuali aku atau ''Ali." Ibnu Abi Bukair berkata: "Tidak ada yang melunasi utangku atas namaku kecuali aku atau ''Ali."'
+  - kind: chain
+    folded: true
+    page: 213
+    quran_refs: []
+    text_ar: 'وكذا رواه احمد أيضا عن أبى احمد الزبيري عن إسرائيل قال الامام احمد وحدثناه الزبيري ثنا شريك عن أبى إسحاق عن حبشي بن جنادة مثله. قال فقلت: لأبى إسحاق أين سمعت منه؟ قال: وقف علينا على فرس في مجلسنا في جبانة السبيع. وكذا رواه احمد عن أسود بن عامر ويحيى بن آدم عن شريك. ورواه الترمذي عن إسماعيل بن موسى عن شريك، وابن ماجة عن أبى بكر بن أبى شيبة وسويد بن سعيد وإسماعيل بن موسى ثلاثتهم عن شريك به. ورواه النسائي عن احمد بن سليمان عن يحيى بن آدم عن إسرائيل به. وقال الترمذي حسن صحيح غريب. ورواه سليمان بن قرم - وهو متروك - عن أبى إسحاق عن حبش بن جنادة سمع رسول الله ﷺ يقول يوم غدير خم: «من كنت مولاه فعلى مولاه، اللهمّ وال من والاه وعاد من عاداه». وذكر الحديث.'
+    text:
+      fr: 'Aḥmad l''a rapporté de même d''Abū Aḥmad az-Zubayrī, d''Isrāʾīl. L''imam Aḥmad dit aussi, avec sa chaîne, de Sharīk, d''Abū Isḥāq, de Ḥubshī ibn Junāda, la même chose. Il dit : je dis à Abū Isḥāq : « Où l''as-tu entendu de lui ? » Il dit : « Il s''arrêta devant nous, sur un cheval, là où nous étions assis, au cimetière d''as-Sabīʿ. » Aḥmad l''a rapporté de même d''Aswad ibn ʿĀmir et de Yaḥyā ibn Ādam, de Sharīk. At-Tirmidhī l''a rapporté d''Ismāʿīl ibn Mūsā, de Sharīk, et Ibn Māja d''Abū Bakr ibn Abī Shayba, de Suwayd ibn Saʿīd et d''Ismāʿīl ibn Mūsā, tous trois de Sharīk. An-Nasāʾī l''a rapporté d''Aḥmad ibn Sulaymān, de Yaḥyā ibn Ādam, d''Isrāʾīl. At-Tirmidhī dit : « Bon, authentique, étrange. »
+
+
+        Sulaymān ibn Qarm, qui est délaissé, l''a rapporté d''Abū Isḥāq, de Ḥubshī [le texte porte : Ḥabash] ibn Junāda, qui entendit le Messager d''Allah ﷺ dire, le jour de Ghadīr Khumm : « Celui dont je suis le mawlā, ʿAlī est son mawlā. Ô Allah, sois l''allié de qui est son allié et l''ennemi de qui est son ennemi. » Et il mentionna le hadith.'
+      en: 'Ahmad reported it likewise from Abu Ahmad az-Zubayri, from Isra''il. Imam Ahmad also said, with his chain, from Sharik, from Abu Ishaq, from Hubshi ibn Junada, the same thing. He said: I said to Abu Ishaq: "Where did you hear it from him?" He said: "He stopped before us, on a horse, where we were sitting, at the graveyard of as-Sabi''." Ahmad reported it likewise from Aswad ibn ''Amir and Yahya ibn Adam, from Sharik. At-Tirmidhi reported it from Isma''il ibn Musa, from Sharik, and Ibn Maja from Abu Bakr ibn Abi Shayba, Suwayd ibn Sa''id and Isma''il ibn Musa, all three from Sharik. An-Nasa''i reported it from Ahmad ibn Sulayman, from Yahya ibn Adam, from Isra''il. At-Tirmidhi said: "Good, authentic, strange."
+
+
+        Sulayman ibn Qarm, who is abandoned, reported it from Abu Ishaq, from Hubshi [the text has: Habash] ibn Junada, who heard the Messenger of Allah ﷺ say, on the day of Ghadir Khumm: "Whoever has me as his mawla, ''Ali is his mawla. O Allah, be the ally of whoever is his ally and the enemy of whoever is his enemy." And he mentioned the hadith.'
+      id: 'Demikian pula Ahmad meriwayatkannya dari Abu Ahmad az-Zubairi, dari Isra''il. Imam Ahmad juga berkata, dengan sanadnya, dari Syarik, dari Abu Ishaq, dari Hubsyi bin Junadah, hal yang sama. Ia berkata: aku berkata kepada Abu Ishaq: "Di mana engkau mendengarnya darinya?" Ia berkata: "Ia berhenti di hadapan kami di atas seekor kuda, di tempat duduk kami, di pekuburan as-Sabi''." Demikian pula Ahmad meriwayatkannya dari Aswad bin ''Amir dan Yahya bin Adam, dari Syarik. At-Tirmidzi meriwayatkannya dari Isma''il bin Musa, dari Syarik, dan Ibnu Majah dari Abu Bakar bin Abi Syaibah, Suwaid bin Sa''id dan Isma''il bin Musa, ketiganya dari Syarik. An-Nasa''i meriwayatkannya dari Ahmad bin Sulaiman, dari Yahya bin Adam, dari Isra''il. At-Tirmidzi berkata: "Hasan sahih gharib."
+
+
+        Sulaiman bin Qarm, yang ditinggalkan, meriwayatkannya dari Abu Ishaq, dari Hubsyi [teks memuat: Habasy] bin Junadah, yang mendengar Rasulullah ﷺ bersabda pada hari Ghadir Khum: "Siapa yang aku adalah maulanya, maka ''Ali adalah maulanya. Ya Allah, jadilah pelindung bagi siapa yang setia kepadanya dan musuhilah siapa yang memusuhinya." Lalu ia menyebutkan hadis itu.'
+  - kind: text
+    folded: false
+    page: 213
+    quran_refs: []
+    text_ar: 'وقال الحافظ أبو يعلى الموصلي ثنا أبو بكر بن أبى شيبة أنبأنا شريك عن أبى يزيد الأودي عن أبيه. قال: دخل أبو هريرة المسجد فاجتمع الناس اليه فقام اليه شاب. فقال أنشدك بالله أسمعت رسول الله يقول: «من كنت مولاه فعليّ مولاه اللهمّ وال من والاه وعاد من عاداه» قال نعم!'
+    text:
+      fr: 'Le ḥāfiẓ Abū Yaʿlā al-Mawṣilī dit, avec sa chaîne, d''Abū Yazīd al-Awdī, de son père : Abū Hurayra entra à la mosquée, et les gens se rassemblèrent autour de lui. Un jeune homme se leva vers lui et dit : « Je t''adjure par Allah : as-tu entendu le Messager d''Allah dire : Celui dont je suis le mawlā, ʿAlī est son mawlā. Ô Allah, sois l''allié de qui est son allié et l''ennemi de qui est son ennemi ? » Il dit : « Oui ! »'
+      en: 'The hafiz Abu Ya''la al-Mawsili said, with his chain, from Abu Yazid al-Awdi, from his father: Abu Hurayra entered the mosque, and the people gathered around him. A young man stood up before him and said: "I adjure you by Allah: did you hear the Messenger of Allah say: Whoever has me as his mawla, ''Ali is his mawla. O Allah, be the ally of whoever is his ally and the enemy of whoever is his enemy?" He said: "Yes!"'
+      id: 'Al-Hafizh Abu Ya''la al-Maushili berkata, dengan sanadnya, dari Abu Yazid al-Audi, dari ayahnya: Abu Hurairah masuk masjid, lalu orang-orang berkumpul mengelilinginya. Seorang pemuda berdiri menghadapnya dan berkata: "Aku memintamu demi Allah: apakah engkau mendengar Rasulullah bersabda: Siapa yang aku adalah maulanya, maka ''Ali adalah maulanya. Ya Allah, jadilah pelindung bagi siapa yang setia kepadanya dan musuhilah siapa yang memusuhinya?" Ia berkata: "Ya!"'
+  - kind: chain
+    folded: true
+    page: 213
+    quran_refs: []
+    text_ar: ورواه ابن جرير عن أبى كريب عن شاذان عن شريك به تابعه إدريس الأودي عن أخيه أبى يزيد واسمه داود بن يزيد به. ورواه ابن جرير أيضا من حديث إدريس وداود عن أبيهما عن أبى هريرة فذكره.
+    text:
+      fr: Ibn Jarīr l'a rapporté d'Abū Kurayb, de Shādhān, de Sharīk. Idrīs al-Awdī l'a suivi, de son frère Abū Yazīd, dont le nom est Dāwūd ibn Yazīd. Ibn Jarīr l'a rapporté aussi du hadith d'Idrīs et de Dāwūd, de leur père, d'Abū Hurayra, et il le mentionna.
+      en: Ibn Jarir reported it from Abu Kurayb, from Shadhan, from Sharik. Idris al-Awdi followed him in it, from his brother Abu Yazid, whose name is Dawud ibn Yazid. Ibn Jarir also reported it from the hadith of Idris and Dawud, from their father, from Abu Hurayra, and he mentioned it.
+      id: Ibnu Jarir meriwayatkannya dari Abu Kuraib, dari Syadzan, dari Syarik. Idris al-Audi mengikutinya, dari saudaranya, Abu Yazid, yang bernama Dawud bin Yazid. Ibnu Jarir juga meriwayatkannya dari hadis Idris dan Dawud, dari ayah mereka, dari Abu Hurairah, lalu menyebutkannya.
+  - kind: text
+    folded: false
+    page: 213
+    quran_refs: []
+    text_ar: 'فأما الحديث الّذي رواه ضمرة عن ابن شوذب عن مطر الوراق عن شهر بن حوشب عن أبى هريرة. قال لما أخذ رسول الله ﷺ بيد عليّ قال: «من كنت مولاه فعليّ مولاه فأنزل الله عز وجل اليوم أكملت لكم دينكم وأتممت عليكم نعمتي. قال: أبو هريرة وهو يوم غدير خم من صام يوم ثمان عشرة من ذي الحجة كتب له صيام ستين شهرا. فإنه حديث منكر جدا بل كذب لمخالفته لما ثبت في الصحيحين عن أمير المؤمنين عمر بن الخطاب أن هذه الآية نزلت في يوم الجمعة يوم عرفة. ورسول الله ﷺ واقف بها كما قدمنا'
+    text:
+      fr: 'Quant au hadith que Ḍamra a rapporté, avec sa chaîne, d''Abū Hurayra : quand le Messager d''Allah ﷺ prit la main de ʿAlī, il dit : « Celui dont je suis le mawlā, ʿAlī est son mawlā. » Alors Allah, Puissant et Majestueux, fit descendre : « Aujourd''hui J''ai rendu complète pour vous votre religion et J''ai achevé sur vous Mon bienfait ». Abū Hurayra dit : et c''est le jour de Ghadīr Khumm ; à qui jeûne le dix-huitième jour de Dhū al-Ḥijja, on inscrit le jeûne de soixante mois. C''est là un hadith très réprouvé, et même un mensonge, car il contredit ce qui est établi dans les deux Ṣaḥīḥ, de l''Émir des croyants ʿUmar ibn al-Khaṭṭāb : que ce verset descendit un vendredi, le jour de ʿArafa, tandis que le Messager d''Allah ﷺ s''y tenait, comme nous l''avons exposé.'
+      en: 'As for the hadith that Damra reported, with his chain, from Abu Hurayra: when the Messenger of Allah ﷺ took the hand of ''Ali, he said: "Whoever has me as his mawla, ''Ali is his mawla." Then Allah, Mighty and Majestic, sent down: "Today I have made your religion complete for you and have fulfilled My favor upon you." Abu Hurayra said: and it is the day of Ghadir Khumm; for whoever fasts the eighteenth day of Dhu al-Hijja, the fast of sixty months is recorded. This is a very objectionable hadith, indeed a lie, for it contradicts what is established in the two Sahihs, from the Commander of the believers ''Umar ibn al-Khattab: that this verse came down on a Friday, the day of ''Arafa, while the Messenger of Allah ﷺ was standing there, as we set out before.'
+      id: 'Adapun hadis yang diriwayatkan Dhamrah, dengan sanadnya, dari Abu Hurairah: ketika Rasulullah ﷺ memegang tangan ''Ali, beliau bersabda: "Siapa yang aku adalah maulanya, maka ''Ali adalah maulanya." Lalu Allah Yang Mahaperkasa lagi Mahaagung menurunkan: "Pada hari ini Aku telah melengkapkan bagi kalian agama kalian dan menggenapkan atas kalian nikmat-Ku". Abu Hurairah berkata: dan itu adalah hari Ghadir Khum; siapa yang berpuasa pada hari kedelapan belas Dzulhijjah, dicatat baginya puasa enam puluh bulan. Maka ini hadis yang sangat mungkar, bahkan dusta, karena bertentangan dengan apa yang telah tetap dalam kedua Shahih dari Amirul Mukminin ''Umar bin al-Khaththab: bahwa ayat ini turun pada hari Jumat, hari ''Arafah, ketika Rasulullah ﷺ sedang wukuf di sana, sebagaimana telah kami jelaskan.'
+  - kind: text
+    folded: false
+    page: 214
+    quran_refs: []
+    text_ar: وكذا قوله إن صيام يوم الثامن عشر من ذي الحجة وهو يوم غدير خم يعدل صيام ستين شهرا لا يصح لأنه قد ثبت ما معناه في الصحيح أن صيام شهر رمضان بعشرة أشهر فكيف يكون صيام يوم واحد يعدل ستين شهرا هذا باطل. وقد قال شيخنا الحافظ أبو عبد الله الذهبي بعد إيراده هذا الحديث هذا حديث منكر جدا.
+    text:
+      fr: 'De même, dire que le jeûne du dix-huitième jour de Dhū al-Ḥijja, qui est le jour de Ghadīr Khumm, équivaut au jeûne de soixante mois n''est pas authentique. Il est en effet établi, dans le Ṣaḥīḥ, en substance, que le jeûne du mois de ramadan vaut dix mois : comment donc le jeûne d''un seul jour équivaudrait-il à soixante mois ? Cela est faux. Notre maître, le ḥāfiẓ Abū ʿAbd Allāh adh-Dhahabī, dit après avoir cité ce hadith : « C''est un hadith très réprouvé. »'
+      en: 'Likewise, the saying that the fast of the eighteenth day of Dhu al-Hijja, which is the day of Ghadir Khumm, is equal to the fast of sixty months is not authentic. For it is established, in the Sahih, in meaning, that the fast of the month of Ramadan is worth ten months: how, then, could the fast of a single day be equal to sixty months? This is false. Our teacher, the hafiz Abu ''Abd Allah adh-Dhahabi, said after citing this hadith: "This is a very objectionable hadith."'
+      id: 'Demikian pula ucapan bahwa puasa hari kedelapan belas Dzulhijjah, yaitu hari Ghadir Khum, setara dengan puasa enam puluh bulan tidaklah sahih. Karena telah tetap maknanya dalam kitab Shahih bahwa puasa bulan Ramadhan setara sepuluh bulan: maka bagaimana puasa satu hari setara enam puluh bulan? Ini batil. Guru kami, al-Hafizh Abu ''Abdillah adz-Dzahabi, berkata setelah menyebutkan hadis ini: "Ini hadis yang sangat mungkar."'
+  - kind: text
+    folded: false
+    page: 214
+    quran_refs: []
+    text_ar: 'ورواه حبشون الخلال واحمد بن عبد الله بن احمد النيرى وهما صدوقان عن عليّ بن سعيد الرمليّ عن ضمرة. قال ويروى هذا الحديث من حديث عمر بن الخطاب ومالك بن الحويرث وأنس بن مالك وأبى سعيد وغيرهم بأسانيد واهية. قال: وصدر الحديث متواتر أتيقن أن رسول الله ﷺ قاله وأما اللهمّ وال من والاه فزيادة قوية الاسناد وأما هذا الصوم فليس بصحيح ولا والله ما نزلت هذه الآية إلا يوم عرفة قبل غدير خم بأيام والله تعالى أعلم.'
+    text:
+      fr: 'Ḥabshūn al-Khallāl et Aḥmad ibn ʿAbd Allāh ibn Aḥmad an-Nayrī, tous deux véridiques, l''ont rapporté de ʿAlī ibn Saʿīd ar-Ramlī, de Ḍamra. Il dit : ce hadith est aussi rapporté de ʿUmar ibn al-Khaṭṭāb, de Mālik ibn al-Ḥuwayrith, d''Anas ibn Mālik, d''Abū Saʿīd et d''autres, avec des chaînes fragiles. Il dit : « Quant au début du hadith, il est rapporté par tant de voies que je suis certain que le Messager d''Allah ﷺ l''a dit. Quant à « Ô Allah, sois l''allié de qui est son allié », c''est un ajout dont la chaîne est forte. Quant à ce jeûne, il n''est pas authentique. Et non, par Allah, ce verset n''est descendu que le jour de ʿArafa, des jours avant Ghadīr Khumm, et Allah le Très-Haut sait mieux. »'
+      en: 'Habshun al-Khallal and Ahmad ibn ''Abd Allah ibn Ahmad an-Nayri, both of them truthful, reported it from ''Ali ibn Sa''id ar-Ramli, from Damra. He said: this hadith is also reported from ''Umar ibn al-Khattab, Malik ibn al-Huwayrith, Anas ibn Malik, Abu Sa''id and others, with flimsy chains. He said: "As for the beginning of the hadith, it is reported by so many paths that I am certain that the Messenger of Allah ﷺ said it. As for ''O Allah, be the ally of whoever is his ally,'' it is an addition whose chain is strong. As for this fast, it is not authentic. And no, by Allah, this verse came down only on the day of ''Arafa, days before Ghadir Khumm, and Allah Most High knows best."'
+      id: 'Habsyun al-Khallal dan Ahmad bin ''Abdullah bin Ahmad an-Nairi, keduanya jujur, meriwayatkannya dari ''Ali bin Sa''id ar-Ramli, dari Dhamrah. Ia berkata: hadis ini diriwayatkan pula dari ''Umar bin al-Khaththab, Malik bin al-Huwairits, Anas bin Malik, Abu Sa''id dan lainnya, dengan sanad-sanad yang rapuh. Ia berkata: "Adapun awal hadis itu mutawatir; aku yakin bahwa Rasulullah ﷺ mengucapkannya. Adapun ''Ya Allah, jadilah pelindung bagi siapa yang setia kepadanya'' adalah tambahan yang kuat sanadnya. Adapun puasa ini tidaklah sahih. Dan tidak, demi Allah, ayat ini tidak turun kecuali pada hari ''Arafah, beberapa hari sebelum Ghadir Khum, dan Allah Ta''ala lebih mengetahui."'
+  - kind: text
+    folded: false
+    page: 214
+    quran_refs: []
+    text_ar: '[وقال الطبراني حدثنا على بن إسحاق الوزير الأصبهاني حدثنا على بن محمد المقدمي حدثنا محمد بن عمر بن على المقدمي حدثنا على بن محمد بن يوسف بن شبان بن مالك بن مسمع حدثنا سهل بن حنيف بن سهل بن مالك أخى كعب بن مالك عن أبيه عن جده. قال لما قدم رسول الله ﷺ المدينة من حجة الوداع صعد المنبر فحمد الله وأثنى عليه. ثم قال: أيها الناس إن أبا بكر لم يسؤنى قط، فاعرفوا ذلك له. أيها الناس إني عن أبى بكر وعمر وعثمان وعلى وطلحة والزبير وعبد الرحمن بن عوف والمهاجرين الأولين راض فاعرفوا ذلك لهم. أيها الناس احفظوني في أصحابى وأصهارى وأحبابى لا يطلبكم الله بمظلمة أحد منهم. أيها الناس ارفعوا ألسنتكم عن المسلمين وإذا مات أحد منهم فقولوا فيه خيرا بسم الله الرحمن الرحيم].'
+    text:
+      fr: '[Aṭ-Ṭabarānī dit, avec sa chaîne, de Sahl ibn Mālik, le frère de Kaʿb ibn Mālik : quand le Messager d''Allah ﷺ arriva à Médine, au retour du hajj d''adieu, il monta en chaire, loua Allah et Le glorifia, puis dit : « Ô gens, Abū Bakr ne m''a jamais fait de peine : reconnaissez-lui cela. Ô gens, je suis satisfait d''Abū Bakr, de ʿUmar, de ʿUthmān, de ʿAlī, de Ṭalḥa, d''az-Zubayr, de ʿAbd ar-Raḥmān ibn ʿAwf et des premiers Émigrés : reconnaissez-leur cela. Ô gens, gardez mon souvenir en mes Compagnons, en mes parents par alliance et en ceux que j''aime ; qu''Allah ne vous demande pas compte d''une injustice envers l''un d''eux. Ô gens, retenez vos langues au sujet des musulmans, et quand l''un d''eux meurt, dites de lui du bien. Au nom d''Allah, le Tout Miséricordieux, le Très Miséricordieux. »]'
+      en: '[At-Tabarani said, with his chain, from Sahl ibn Malik, the brother of Ka''b ibn Malik: when the Messenger of Allah ﷺ came to Medina, from the farewell hajj, he went up on the pulpit, praised Allah and extolled Him, then said: "O people, Abu Bakr has never grieved me: acknowledge that of him. O people, I am pleased with Abu Bakr, ''Umar, ''Uthman, ''Ali, Talha, az-Zubayr, ''Abd ar-Rahman ibn ''Awf and the first Emigrants: acknowledge that of them. O people, keep faith with me in my Companions, my in-laws and those I love; let Allah not call you to account for a wrong done to one of them. O people, hold back your tongues from the Muslims, and when one of them dies, say good of him. In the name of Allah, the All-Merciful, the Most Merciful."]'
+      id: '[Ath-Thabarani berkata, dengan sanadnya, dari Sahl bin Malik, saudara Ka''b bin Malik: ketika Rasulullah ﷺ tiba di Madinah dari haji wada'', beliau naik mimbar, memuji dan menyanjung Allah, kemudian bersabda: "Wahai manusia, sesungguhnya Abu Bakar tidak pernah menyusahkanku: akuilah hal itu baginya. Wahai manusia, sesungguhnya aku rida kepada Abu Bakar, ''Umar, ''Utsman, ''Ali, Thalhah, az-Zubair, ''Abdurrahman bin ''Auf dan kaum Muhajirin yang pertama: akuilah hal itu bagi mereka. Wahai manusia, jagalah aku pada sahabat-sahabatku, kerabat pernikahanku dan orang-orang yang kucintai; jangan sampai Allah menuntut kalian karena kezaliman terhadap salah seorang dari mereka. Wahai manusia, tahanlah lidah kalian dari kaum muslimin, dan jika salah seorang dari mereka meninggal, ucapkanlah kebaikan tentangnya. Dengan nama Allah Yang Maha Pengasih, Maha Penyayang."]'
+  quiz:
+  - block: 6
+    question:
+      ar: 'متى نزلت آية: اليوم أكملت لكم دينكم؟'
+      fr: Quand descendit le verset « Aujourd'hui J'ai rendu complète pour vous votre religion » ?
+      en: When did the verse "Today I have made your religion complete for you" come down?
+      id: Kapan turun ayat "Pada hari ini Aku telah melengkapkan bagi kalian agama kalian"?
+    options:
+      ar:
+      - يوم الجمعة يوم عرفة
+      - يوم غدير خم
+      - يوم فتح مكة
+      - أول رمضان
+      fr:
+      - Un vendredi, le jour de ʿArafa
+      - Le jour de Ghadīr Khumm
+      - Le jour de la conquête de La Mecque
+      - Le premier jour de ramadan
+      en:
+      - On a Friday, the day of 'Arafa
+      - On the day of Ghadir Khumm
+      - On the day of the conquest of Mecca
+      - On the first day of Ramadan
+      id:
+      - Pada hari Jumat, hari 'Arafah
+      - Pada hari Ghadir Khum
+      - Pada hari penaklukan Makkah
+      - Pada hari pertama Ramadhan
+  - block: 7
+    question:
+      ar: لم رد المؤلف حديث صيام يوم الغدير؟
+      fr: Pourquoi l'auteur rejette-t-il le hadith sur le jeûne du jour de Ghadīr ?
+      en: Why does the author reject the hadith on fasting the day of Ghadir?
+      id: Mengapa penulis menolak hadis tentang puasa hari Ghadir?
+    options:
+      ar:
+      - رمضان نفسه يعدل عشرة أشهر، فكيف بيوم واحد؟
+      - لأن الصوم حرام في السفر
+      - لأن اليوم كان عيدا
+      - لأن رواته كثيرون
+      fr:
+      - 'Ramadan lui-même vaut dix mois : comment un seul jour en vaudrait-il soixante ?'
+      - Le jeûne est interdit en voyage
+      - Ce jour était une fête
+      - Ses transmetteurs sont trop nombreux
+      en:
+      - 'Ramadan itself is worth ten months: how could a single day be worth sixty?'
+      - Fasting is forbidden on a journey
+      - That day was a feast
+      - Its transmitters are too many
+      id:
+      - 'Ramadhan sendiri setara sepuluh bulan: bagaimana satu hari setara enam puluh?'
+      - Puasa haram ketika bepergian
+      - Hari itu hari raya
+      - Perawinya terlalu banyak
+  - block: 8
+    question:
+      ar: ما الذي قال الذهبي إنه متيقن أن النبي ﷺ قاله؟
+      fr: De quoi adh-Dhahabī se dit-il certain que le Prophète ﷺ l'a dit ?
+      en: What does adh-Dhahabi say he is certain the Prophet ﷺ said?
+      id: Apa yang diyakini adz-Dzahabi telah diucapkan Nabi ﷺ?
+    options:
+      ar:
+      - 'صدر الحديث: من كنت مولاه فعلى مولاه'
+      - فضل صوم اليوم الثامن عشر
+      - نزول الآية بغدير خم
+      - لا شيء منه
+      fr:
+      - 'Le début du hadith : « Celui dont je suis le mawlā, ʿAlī est son mawlā »'
+      - Le mérite du jeûne du dix-huitième jour
+      - La descente du verset à Ghadīr Khumm
+      - Rien de ce hadith
+      en:
+      - 'The beginning of the hadith: "Whoever has me as his mawla, ''Ali is his mawla"'
+      - The merit of fasting the eighteenth day
+      - The verse coming down at Ghadir Khumm
+      - Nothing of this hadith
+      id:
+      - 'Awal hadis: "Siapa yang aku adalah maulanya, maka ''Ali adalah maulanya"'
+      - Keutamaan puasa hari kedelapan belas
+      - Turunnya ayat di Ghadir Khum
+      - Tidak ada sama sekali

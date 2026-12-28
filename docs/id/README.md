@@ -1093,6 +1093,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 112. **Haji wada': malam Muzdalifah** (7 episode): "Tenanglah, tenanglah!", "Salat ada di depanmu", kebajikan bukan dengan tergesa-gesa, salat di Jam', yang lemah berangkat di malam hari, sebelum matahari terbit, lembah Muhassir.
 113. **Haji wada': hari kurban** (8 episode): tujuh kerikil kecil, "Ambillah manasik kalian", hewan hadyu, kepala yang dicukur, wewangian, hari yang panjang, air Zamzam, kembali ke Mina.
 114. **Haji wada': hari-hari Mina dan perpisahan dengan Baitullah** (11 episode): "Hari apakah ini?", khotbah-khotbah Mina, "Hendaklah yang hadir menyampaikan kepada yang tidak hadir", ketiga jumrah, surah pertolongan, singgah di al-Muhashshab, tawaf wada', keberangkatan dari Makkah.
+115. **Ghadir Khum** (5 episode): keluhan terhadap 'Ali, khotbah di jalan pulang, "Siapa yang aku adalah maulanya", para saksi di Kufah, yang pasti dan yang tertolak.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
