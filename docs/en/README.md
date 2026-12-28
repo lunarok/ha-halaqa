@@ -1001,6 +1001,8 @@ available:
     Ibn Mas'ud, the stick of 'Ukkasha, the eye of Qatada.
 36. **The well of Badr and the prisoners** (9 episodes): "O people of the well", the grief of Abu Hudhayfa,
     the counsel on the prisoners, the ransom of al-'Abbas, the story of Qubath.
+37. **The spoils and the return to Medina** (11 episodes): the sharing of the spoils, Zayd with the good news,
+    an-Nadr and 'Uqba, "Treat them well", the joy of the Negus, the end of Abu Lahab.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

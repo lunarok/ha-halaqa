@@ -1023,6 +1023,8 @@ vous avez lu. Chapitres disponibles :
     Ibn Masʿūd, le bâton de ʿUkkāsha, l'œil de Qatāda.
 36. **Le puits de Badr et les prisonniers** (9 épisodes) : « Ô gens du puits », la peine d'Abū Ḥudhayfa,
     la consultation sur les prisonniers, la rançon d'al-ʿAbbās, l'histoire de Qubāth.
+37. **Le butin et le retour à Médine** (11 épisodes) : le partage du butin, Zayd porteur de la bonne nouvelle,
+    an-Naḍr et ʿUqba, « Traitez-les bien », la joie du Négus, la fin d'Abū Lahab.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

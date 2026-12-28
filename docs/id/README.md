@@ -1011,6 +1011,8 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
     Ibnu Mas'ud, tongkat 'Ukkasyah, mata Qatadah.
 36. **Sumur Badar dan para tawanan** (9 episode): "Wahai penghuni sumur", kesedihan Abu Hudzaifah,
     musyawarah tentang tawanan, tebusan al-'Abbas, kisah Qubats.
+37. **Rampasan dan kembali ke Madinah** (11 episode): pembagian rampasan, Zaid membawa kabar gembira,
+    an-Nadhr dan 'Uqbah, "Berbuat baiklah kepada mereka", kegembiraan an-Najasyi, akhir Abu Lahab.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
