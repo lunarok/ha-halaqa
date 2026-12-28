@@ -1043,6 +1043,8 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 62. **'Amr di sisi Najasyi, pernikahan Ummu Habibah** (3 episode): keislaman 'Amr bin al-'Ash, Najasyi melangsungkan pernikahan.
 63. **Pernikahan Zainab binti Jahsy dan hijab** (3 episode): Zaid dan Zainab, turunnya hijab, keutamaan Zainab.
 64. **Awal tahun 6 dan Dzu Qarad** (4 episode): Bani Lihyan, Salamah bin al-Akwa', syair.
+65. **Perang Bani al-Mushthaliq** (4 episode): al-Muraisi', ucapan Ibnu Ubay dan putranya, Juwairiyah.
+66. **Berita bohong tentang 'Aisyah** (4 episode): kalung, desas-desus, kebersihannya, Hassan dan Shafwan.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
