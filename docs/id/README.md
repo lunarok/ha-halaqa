@@ -1101,6 +1101,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 120. **Baiat kepada Abu Bakar dan hari Saqifah** (9 episode): antara wafat dan pemakaman, 'Umar bercerita, "seorang amir dari kami", "Aku bukan yang terbaik di antara kalian", 'Ali dan az-Zubair, persoalan wasiat.
 121. **Waktu wafatnya, usianya, pemandiannya dan kafannya** (5 episode): hari Senin di bulan Rabiul Awal, enam puluh tiga tahun, dimandikan dengan gamisnya, air sumur Ghars, tiga kain putih.
 122. **Salat jenazahnya, pemakamannya dan duka cita** (9 episode): rombongan demi rombongan tanpa imam, dimakamkan di tempat beliau diwafatkan, mimpi 'Aisyah, cincin al-Mughirah, kuburnya, air mata Ummu Aiman.
+123. **Takziah, syair duka dan apa yang beliau tinggalkan** (6 episode): "Pada Allah ada penghiburan", Suhail di Makkah, syair duka Hassan, tidak dinar tidak dirham, pengendara di bawah pohon.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

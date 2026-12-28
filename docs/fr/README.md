@@ -1113,6 +1113,7 @@ vous avez lu. Chapitres disponibles :
 120. **L'allégeance à Abū Bakr et le jour de la Saqīfa** (9 épisodes) : entre la mort et l'enterrement, ʿUmar raconte, « un chef de chez nous », « Je ne suis pas le meilleur d'entre vous », ʿAlī et az-Zubayr, la question du testament.
 121. **L'heure de sa mort, son âge, son lavage et son linceul** (5 épisodes) : un lundi de Rabīʿ al-awwal, soixante-trois ans, lavé dans sa tunique, l'eau du puits de Ghars, trois étoffes blanches.
 122. **La prière sur lui, son enterrement et le deuil** (9 épisodes) : groupe après groupe, sans imam, enterré là où il a été pris, le songe de ʿĀʾisha, l'anneau d'al-Mughīra, sa tombe, les larmes d'Umm Ayman.
+123. **Les condoléances, les élégies et ce qu'il laissa** (6 épisodes) : « En Allah est une consolation », Suhayl à La Mecque, l'élégie de Ḥassān, ni dinar ni dirham, le cavalier sous l'arbre.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
