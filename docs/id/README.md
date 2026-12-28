@@ -1039,6 +1039,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 58. **Bani Quraizhah** (5 episode): perintah Jibril, pengepungan, tobat Abu Lubabah, keputusan Sa'd.
 59. **Wafatnya Sa'd bin Mu'adz** (3 episode): kesyahidan, 'Arasy yang berguncang, syair duka.
 60. **Syair Khandaq dan Quraizhah** (4 episode): Dhirar, Ka'b bin Malik, Hassan bin Tsabit.
+61. **Abu Rafi' dan Khalid bin Sufyan** (3 episode): dua misi, tongkat 'Abdullah bin Unais.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

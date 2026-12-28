@@ -1029,6 +1029,7 @@ available:
 58. **The Banu Qurayza** (5 episodes): Gabriel's order, the siege, Abu Lubaba's repentance, Sa'd's judgement.
 59. **The death of Sa'd ibn Mu'adh** (3 episodes): the martyrdom, the Throne that shook, the elegies.
 60. **The poems of the Trench and Qurayza** (4 episodes): Dirar, Ka'b ibn Malik, Hassan ibn Thabit.
+61. **Abu Rafi' and Khalid ibn Sufyan** (3 episodes): the two missions, the staff of 'Abd Allah ibn Unays.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
