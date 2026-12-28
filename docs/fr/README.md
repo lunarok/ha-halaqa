@@ -1083,6 +1083,7 @@ vous avez lu. Chapitres disponibles :
 90. **À al-Jiʿrāna** (4 épisodes) : Mālik ibn ʿAwf, celui qui contesta le partage, ash-Shaymāʾ, an-Nuḍayr.
 91. **La ʿumra d'al-Jiʿrāna et Kaʿb ibn Zuhayr** (10 épisodes) : la ʿumra de nuit, l'homme au parfum, ʿAttāb à La Mecque, la lettre de Bujayr, Kaʿb à Médine, « Suʿād s'en est allée », le manteau, l'éloge des Anṣār, l'an huit, Dhū al-Khalaṣa.
 92. **L'expédition de Tabūk : de Médine à Tabūk** (13 épisodes) : l'ordre de marcher, les préparatifs, ʿUthmān, ceux qui pleurèrent, Abū Mūsā, le départ, Abū Khaythama, Abū Dharr, la soif, les provisions, al-Ḥijr, le vent, la source.
+93. **Le séjour à Tabūk et le retour** (9 épisodes) : le sermon au palmier, la prière sur un absent, l'envoyé d'Héraclius, Ayla, Ukaydir, l'eau de Wādī al-Mushaqqaq, Dhū al-Bijādayn, Abū Ruhm, le complot du défilé.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
