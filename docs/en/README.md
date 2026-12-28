@@ -1092,6 +1092,7 @@ available:
 121. **The time of his death, his age, his washing and his shroud** (5 episodes): a Monday in Rabi' al-Awwal, sixty-three years, washed in his shirt, the water of the well of Ghars, three white cloths.
 122. **The prayer over him, his burial and the grief** (9 episodes): group after group, without an imam, buried where he was taken, the dream of 'A'isha, the ring of al-Mughira, his grave, the tears of Umm Ayman.
 123. **The condolences, the elegies and what he left** (6 episodes): "In Allah is a consolation", Suhayl in Mecca, the elegy of Hassan, neither dinar nor dirham, the rider under the tree.
+124. **"We are not inherited from"** (4 episodes): a charity and not an inheritance, Fadak, 'Ali renews his pledge, 'Umar calls the Companions to witness, Abu Bakr visits Fatima in her illness.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

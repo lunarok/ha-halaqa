@@ -1,0 +1,715 @@
+format: halaqa-sira/1
+chapter:
+  id: heritage
+  order: 124
+  title:
+    ar: لا نورث، ما تركنا صدقة
+    fr: « On n'hérite pas de nous »
+    en: '"We are not inherited from"'
+    id: '"Kami tidak diwarisi"'
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 5, p. 285-291, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: heritage.01
+  title:
+    ar: لا نورث ما تركنا صدقة
+    fr: Ce que nous laissons est une aumône
+    en: What we leave is charity
+    id: Apa yang kami tinggalkan adalah sedekah
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 285
+    quran_refs: []
+    text_ar: '§باب بيان أنه عليه السلام قال لا نورث§ قال الامام احمد: حدثنا سفيان عن أبى الزناد عن الأعرج عن أبى هريرة يبلغ به، وقال مرة قال قال رسول الله ﷺ: «لا يقتسم ورثتي دينارا ولا درهما، ما تركت بعد نفقة نسائي ومؤنة عاملي فهو صدقة». وقد رواه البخاري ومسلم وأبو داود من طرق عن مالك بن أنس عن أبى الزناد عبد الله ابن ذكوان عن عبد الرحمن بن هرمز الأعرج عن أبى هريرة. أن رسول الله ﷺ قال: «لا يقتسم ورثتي دينارا، ما تركت بعد نفقة نسائي ومؤنة عاملي فهو صدقة» لفظ البخاري.'
+    text:
+      fr: '§Chapitre : où l''on montre qu''il dit, sur lui la paix : « On n''hérite pas de nous »§
+
+
+        L''imam Aḥmad dit, avec sa chaîne, d''Abū Hurayra, que le Messager d''Allah ﷺ dit : « Mes héritiers ne se partageront ni dinar ni dirham. Ce que je laisse, après la dépense de mes femmes et l''entretien de mon intendant, est une aumône. » Al-Bukhārī, Muslim et Abū Dāwūd l''ont rapporté par des voies de Mālik ibn Anas, avec sa chaîne, d''Abū Hurayra : le Messager d''Allah ﷺ dit : « Mes héritiers ne se partageront pas de dinar. Ce que je laisse, après la dépense de mes femmes et l''entretien de mon intendant, est une aumône. » C''est la formulation d''al-Bukhārī.'
+      en: '§Chapter: showing that he said, peace be upon him: "We are not inherited from"§
+
+
+        Imam Ahmad said, with his chain, from Abu Hurayra, that the Messenger of Allah ﷺ said: "My heirs will not divide among them dinar or dirham. What I leave, after the expense of my wives and the upkeep of my steward, is charity." Al-Bukhari, Muslim and Abu Dawud reported it by paths from Malik ibn Anas, with his chain, from Abu Hurayra: the Messenger of Allah ﷺ said: "My heirs will not divide among them a dinar. What I leave, after the expense of my wives and the upkeep of my steward, is charity." This is the wording of al-Bukhari.'
+      id: '§Bab penjelasan bahwa beliau ''alaihissalam bersabda: "Kami tidak diwarisi"§
+
+
+        Imam Ahmad berkata, dengan sanadnya, dari Abu Hurairah, bahwa Rasulullah ﷺ bersabda: "Ahli warisku tidak akan membagi-bagi dinar dan tidak pula dirham. Apa yang aku tinggalkan, setelah nafkah istri-istriku dan biaya pengurusku, adalah sedekah." Al-Bukhari, Muslim dan Abu Dawud telah meriwayatkannya melalui jalur-jalur dari Malik bin Anas, dengan sanadnya, dari Abu Hurairah: Rasulullah ﷺ bersabda: "Ahli warisku tidak akan membagi-bagi dinar. Apa yang aku tinggalkan, setelah nafkah istri-istriku dan biaya pengurusku, adalah sedekah." Ini lafaz al-Bukhari.'
+  - kind: text
+    folded: false
+    page: 285
+    quran_refs: []
+    text_ar: 'ثم قال البخاري حدثنا عبد الله بن مسلمة عن مالك عن ابن شهاب عن عروة عن عائشة: أن أزواج النبي ﷺ حين توفى رسول الله ﷺ أردن أن يبعثن عثمان الى أبى بكر ليسألنه ميراثهن، فقالت عائشة: أليس قد قال رسول الله ﷺ: «لا نورث، ما تركنا صدقة؟» وهكذا رواه مسلم عن يحيى بن يحيى وأبو داود عن القعنبي والنسائي عن قتيبة كلهم عن مالك به فهذه إحدى النساء الوارثات - إن لو قدّر ميراث - قد اعترفت أن رسول الله ﷺ جعل ما تركه صدقة لا ميراثا، والظاهر أن بقية أمهات المؤمنين وافقنها على ما روت، وتذكرن ما قالت لهن من ذلك فان عبارتها تؤذن بأن هذا أمر مقرر عندهن والله أعلم.'
+    text:
+      fr: 'Puis al-Bukhārī dit, avec sa chaîne, de ʿĀʾisha : quand le Messager d''Allah ﷺ mourut, les épouses du Prophète ﷺ voulurent envoyer ʿUthmān à Abū Bakr lui demander leur héritage. ʿĀʾisha dit : « Le Messager d''Allah ﷺ n''a-t-il pas dit : "On n''hérite pas de nous ; ce que nous laissons est une aumône" ? » C''est ainsi que l''ont rapporté Muslim, Abū Dāwūd et an-Nasāʾī, tous de Mālik. Voici donc l''une des femmes héritières, si l''on supposait un héritage, qui reconnaît que le Messager d''Allah ﷺ fit de ce qu''il laissa une aumône et non un héritage. Il est apparent que les autres mères des croyants s''accordèrent avec elle sur ce qu''elle rapportait et se rappelèrent ce qu''elle leur en disait, car son expression laisse entendre que c''était une chose établie chez elles. Allah sait mieux.'
+      en: 'Then al-Bukhari said, with his chain, from ''A''isha: when the Messenger of Allah ﷺ died, the wives of the Prophet ﷺ wanted to send ''Uthman to Abu Bakr to ask him for their inheritance. ''A''isha said: "Did not the Messenger of Allah ﷺ say: ''We are not inherited from; what we leave is charity''?" This is how Muslim, Abu Dawud and an-Nasa''i reported it, all of them from Malik. Here then is one of the women who would inherit, if an inheritance were supposed, acknowledging that the Messenger of Allah ﷺ made what he left a charity and not an inheritance. It is apparent that the other mothers of the believers agreed with her on what she reported and remembered what she told them of it, for her expression gives to understand that this was a settled matter with them. Allah knows best.'
+      id: 'Kemudian al-Bukhari berkata, dengan sanadnya, dari ''Aisyah: ketika Rasulullah ﷺ wafat, istri-istri Nabi ﷺ ingin mengutus ''Utsman kepada Abu Bakar untuk meminta warisan mereka. ''Aisyah berkata: "Bukankah Rasulullah ﷺ telah bersabda: ''Kami tidak diwarisi; apa yang kami tinggalkan adalah sedekah''?" Demikianlah Muslim, Abu Dawud dan an-Nasa''i meriwayatkannya, semuanya dari Malik. Inilah salah seorang perempuan yang menjadi ahli waris, seandainya diandaikan ada warisan, mengakui bahwa Rasulullah ﷺ menjadikan apa yang ditinggalkannya sedekah, bukan warisan. Yang tampak, Ummahatul Mukminin lainnya sepakat dengannya atas apa yang ia riwayatkan dan mengingat apa yang ia katakan kepada mereka tentang itu, karena ungkapannya mengisyaratkan bahwa hal ini perkara yang tetap di kalangan mereka. Allah lebih mengetahui.'
+  - kind: chain
+    folded: true
+    page: 285
+    quran_refs: []
+    text_ar: 'وقال البخاري: حدثنا إسماعيل بن أبان ثنا عبد الله بن المبارك عن يونس عن الزهري عن عروة عن عائشة. أن النبي ﷺ قال: «لا نورث ما تركنا صدقة». وقال البخاري باب قول رسول الله لا نورث ما تركنا صدقة:'
+    text:
+      fr: 'Al-Bukhārī dit, avec sa chaîne, de ʿĀʾisha : le Prophète ﷺ dit : « On n''hérite pas de nous ; ce que nous laissons est une aumône. » Et al-Bukhārī dit : chapitre de la parole du Messager d''Allah : « On n''hérite pas de nous ; ce que nous laissons est une aumône ».'
+      en: 'Al-Bukhari said, with his chain, from ''A''isha: the Prophet ﷺ said: "We are not inherited from; what we leave is charity." And al-Bukhari said: chapter of the saying of the Messenger of Allah: "We are not inherited from; what we leave is charity".'
+      id: 'Al-Bukhari berkata, dengan sanadnya, dari ''Aisyah: Nabi ﷺ bersabda: "Kami tidak diwarisi; apa yang kami tinggalkan adalah sedekah." Dan al-Bukhari berkata: bab sabda Rasulullah: "Kami tidak diwarisi; apa yang kami tinggalkan adalah sedekah".'
+  - kind: text
+    folded: false
+    page: 285
+    quran_refs: []
+    text_ar: 'حدثنا عبد الله بن محمد ثنا هشام أنبأنا معمر عن الزهري عن عروة عن عائشة: أن فاطمة والعباس أتيا أبا بكر رضي الله عنه يلتمسان ميراثهما من رسول الله ﷺ وهما حينئذ يطلبان أرضه من فدك وسهمه من خيبر. فقال لهما أبو بكر: سمعت رسول الله ﷺ يقول «لا نورث ما تركنا صدقة، إنما يأكل آل محمد من هذا المال». قال أبو بكر والله لا أدع أمرا رأيت رسول الله ﷺ يصنعه فيه إلا صنعته، قال فهجرته فاطمة فلم تكلمه حتى ماتت.'
+    text:
+      fr: 'Avec sa chaîne, de ʿĀʾisha : Fāṭima et al-ʿAbbās vinrent à Abū Bakr, qu''Allah l''agrée, réclamer leur héritage du Messager d''Allah ﷺ. Ils demandaient alors sa terre de Fadak et sa part de Khaybar. Abū Bakr leur dit : « J''ai entendu le Messager d''Allah ﷺ dire : "On n''hérite pas de nous ; ce que nous laissons est une aumône. La famille de Muḥammad mange seulement de ces biens." » Abū Bakr dit : « Par Allah, je ne laisserai aucune chose que j''ai vu le Messager d''Allah ﷺ y faire sans la faire. » Il dit : Fāṭima s''éloigna de lui et ne lui parla plus jusqu''à ce qu''elle mourût.'
+      en: 'With his chain, from ''A''isha: Fatima and al-''Abbas came to Abu Bakr, may Allah be pleased with him, seeking their inheritance from the Messenger of Allah ﷺ. They were then asking for his land of Fadak and his share of Khaybar. Abu Bakr said to them: "I heard the Messenger of Allah ﷺ say: ''We are not inherited from; what we leave is charity. The family of Muhammad only eats from this wealth.''" Abu Bakr said: "By Allah, I will not leave any thing that I saw the Messenger of Allah ﷺ do with it without doing it." He said: Fatima kept away from him and did not speak to him until she died.'
+      id: 'Dengan sanadnya, dari ''Aisyah: Fathimah dan al-''Abbas datang kepada Abu Bakar, semoga Allah meridainya, meminta warisan mereka dari Rasulullah ﷺ. Ketika itu keduanya meminta tanahnya di Fadak dan bagiannya dari Khaibar. Abu Bakar berkata kepada keduanya: "Aku mendengar Rasulullah ﷺ bersabda: ''Kami tidak diwarisi; apa yang kami tinggalkan adalah sedekah. Keluarga Muhammad hanya makan dari harta ini.''" Abu Bakar berkata: "Demi Allah, aku tidak akan meninggalkan suatu perkara yang aku lihat dilakukan Rasulullah ﷺ padanya melainkan aku melakukannya." Ia berkata: Fathimah pun menjauhinya dan tidak berbicara kepadanya hingga ia wafat.'
+  - kind: variant
+    folded: true
+    page: 285
+    quran_refs: []
+    text_ar: 'وهكذا رواه الامام احمد عن عبد الرزاق عن معمر، ثم رواه احمد عن يعقوب بن إبراهيم عن أبيه عن صالح بن كيسان عن الزهري عن عروة عن عائشة أن فاطمة سألت أبا بكر بعد وفاة رسول الله ميراثها مما ترك مما أفاء الله عليه، فقال لها أبو بكر: إن رسول الله ﷺ. قال: «لا نورث ما تركنا صدقة» فغضبت فاطمة وهجرت أبا بكر فلم تزل مهاجرته حتى توفيت. قال وعاشت فاطمة بعد وفاة رسول الله ﷺ ستة أشهر، وذكر تمام الحديث هكذا قال الامام احمد.'
+    text:
+      fr: 'C''est ainsi que l''a rapporté l''imam Aḥmad, de ʿAbd ar-Razzāq, de Maʿmar. Puis Aḥmad le rapporta, avec sa chaîne, de ʿĀʾisha : après la mort du Messager d''Allah, Fāṭima demanda à Abū Bakr son héritage de ce qu''il avait laissé de ce qu''Allah lui avait rendu [comme fayʾ]. Abū Bakr lui dit : le Messager d''Allah ﷺ a dit : « On n''hérite pas de nous ; ce que nous laissons est une aumône. » Fāṭima se mit en colère et s''éloigna d''Abū Bakr, et elle ne cessa de se tenir éloignée de lui jusqu''à ce qu''elle mourût. Il dit : Fāṭima vécut après la mort du Messager d''Allah ﷺ six mois. Et il mentionna la fin du hadith. C''est ainsi que le dit l''imam Aḥmad.'
+      en: 'This is how Imam Ahmad reported it, from ''Abd ar-Razzaq, from Ma''mar. Then Ahmad reported it, with his chain, from ''A''isha: after the death of the Messenger of Allah, Fatima asked Abu Bakr for her inheritance from what he had left of what Allah had restored to him [as fay'']. Abu Bakr said to her: the Messenger of Allah ﷺ said: "We are not inherited from; what we leave is charity." Fatima became angry and kept away from Abu Bakr, and she did not cease to keep away from him until she died. He said: Fatima lived after the death of the Messenger of Allah ﷺ six months. And he mentioned the rest of the hadith. This is how Imam Ahmad said it.'
+      id: 'Demikianlah Imam Ahmad meriwayatkannya dari ''Abdurrazzaq, dari Ma''mar. Kemudian Ahmad meriwayatkannya, dengan sanadnya, dari ''Aisyah: setelah wafatnya Rasulullah, Fathimah meminta kepada Abu Bakar warisannya dari apa yang ditinggalkan beliau dari apa yang Allah kembalikan kepadanya [sebagai fai'']. Abu Bakar berkata kepadanya: Rasulullah ﷺ bersabda: "Kami tidak diwarisi; apa yang kami tinggalkan adalah sedekah." Fathimah marah dan menjauhi Abu Bakar, dan ia terus menjauhinya hingga ia wafat. Ia berkata: Fathimah hidup setelah wafatnya Rasulullah ﷺ enam bulan. Dan ia menyebutkan kelanjutan hadis itu. Demikianlah kata Imam Ahmad.'
+  quiz:
+  - block: 0
+    question:
+      ar: ما حكم ما تركه النبي ﷺ بعد نفقة نسائه ومؤنة عامله؟
+      fr: Qu'est ce que laisse le Prophète ﷺ, après la dépense de ses femmes et l'entretien de son intendant ?
+      en: What is that which the Prophet ﷺ leaves, after the expense of his wives and the upkeep of his steward?
+      id: Apakah yang ditinggalkan Nabi ﷺ setelah nafkah istri-istrinya dan biaya pengurusnya?
+    options:
+      ar:
+      - صدقة
+      - ميراث لأهله
+      - غنيمة للجيش
+      - هدية للملوك
+      fr:
+      - Une aumône
+      - Un héritage pour sa famille
+      - Un butin pour l'armée
+      - Un présent pour les rois
+      en:
+      - Charity
+      - An inheritance for his family
+      - Spoils for the army
+      - A gift for kings
+      id:
+      - Sedekah
+      - Warisan bagi keluarganya
+      - Ganimah bagi pasukan
+      - Hadiah bagi raja-raja
+  - block: 1
+    question:
+      ar: من ذكر أزواج النبي ﷺ بأنه لا يورث؟
+      fr: Qui rappela aux épouses du Prophète ﷺ que l'on n'hérite pas de lui ?
+      en: Who reminded the wives of the Prophet ﷺ that he is not inherited from?
+      id: Siapa yang mengingatkan istri-istri Nabi ﷺ bahwa beliau tidak diwarisi?
+    options:
+      ar:
+      - عائشة
+      - أم سلمة
+      - حفصة
+      - زينب
+      fr:
+      - ʿĀʾisha
+      - Umm Salama
+      - Ḥafṣa
+      - Zaynab
+      en:
+      - '''A''isha'
+      - Umm Salama
+      - Hafsa
+      - Zaynab
+      id:
+      - '''Aisyah'
+      - Ummu Salamah
+      - Hafshah
+      - Zainab
+  - block: 3
+    question:
+      ar: أي أرض طلبت فاطمة والعباس؟
+      fr: Quelle terre demandaient Fāṭima et al-ʿAbbās ?
+      en: Which land were Fatima and al-'Abbas asking for?
+      id: Tanah mana yang diminta Fathimah dan al-'Abbas?
+    options:
+      ar:
+      - فدك
+      - تبوك
+      - نجران
+      - دومة الجندل
+      fr:
+      - Fadak
+      - Tabūk
+      - Najrān
+      - Dūmat al-Jandal
+      en:
+      - Fadak
+      - Tabuk
+      - Najran
+      - Dumat al-Jandal
+      id:
+      - Fadak
+      - Tabuk
+      - Najran
+      - Dumatul Jandal
+- id: heritage.02
+  title:
+    ar: بايع علي أبا بكر بعد وفاة فاطمة
+    fr: ʿAlī renouvelle son allégeance
+    en: '''Ali renews his pledge'
+    id: '''Ali memperbarui baiatnya'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 285
+    quran_refs: []
+    text_ar: 'وقد روى البخاري هذا الحديث في كتاب المغازي من صحيحه عن ابن أبى بكير عن الليث عن عقيل عن الزهري عن عروة عن عائشة كما تقدم، وزاد، فلما توفيت دفنها عليّ ليلا ولم يؤذن أبا بكر وصلى عليها، وكان لعلى من الناس وجه حياة فاطمة، فلما توفيت استنكر عليّ وجوه الناس، فالتمس مصالحة أبى بكر ومبايعته ولم يكن بايع تلك الأشهر، فأرسل الى أبى بكر ايتنا ولا يأتنا معك أحد، وكره أن يأتيه عمر لما علم من شدة عمر. فقال عمر: والله لا تدخل عليهم وحدك. قال أبو بكر: وما عسى أن يصنعوا بى؟ والله لآتينهم.'
+    text:
+      fr: 'Al-Bukhārī a rapporté ce hadith dans le livre des Expéditions de son Ṣaḥīḥ, avec sa chaîne, de ʿĀʾisha, comme il a précédé, et il ajouta : quand elle mourut, ʿAlī l''enterra de nuit, sans en avertir Abū Bakr, et pria sur elle. ʿAlī avait auprès des gens une considération du vivant de Fāṭima. Quand elle mourut, ʿAlī ne reconnut plus les visages des gens. Il chercha donc à se réconcilier avec Abū Bakr et à lui prêter allégeance, car il ne l''avait pas prêtée durant ces mois. Il envoya dire à Abū Bakr : « Viens à nous, et que nul ne vienne avec toi. » Il n''aimait pas que ʿUmar vînt à lui, pour ce qu''il savait de la dureté de ʿUmar. ʿUmar dit : « Par Allah, tu n''entreras pas seul auprès d''eux. » Abū Bakr dit : « Et que pourraient-ils me faire ? Par Allah, j''irai à eux. »'
+      en: 'Al-Bukhari has reported this hadith in the book of Expeditions of his Sahih, with his chain, from ''A''isha, as came before, and he added: when she died, ''Ali buried her by night, without informing Abu Bakr, and prayed over her. ''Ali had standing with the people during the life of Fatima. When she died, ''Ali no longer recognized the faces of the people. So he sought to be reconciled with Abu Bakr and to pledge allegiance to him, for he had not pledged it during those months. He sent to Abu Bakr: "Come to us, and let no one come with you." He disliked that ''Umar should come to him, for what he knew of ''Umar''s severity. ''Umar said: "By Allah, you will not go in to them alone." Abu Bakr said: "And what might they do to me? By Allah, I will go to them."'
+      id: 'Al-Bukhari telah meriwayatkan hadis ini dalam kitab al-Maghazi dari Shahih-nya, dengan sanadnya, dari ''Aisyah, sebagaimana telah lalu, dan ia menambahkan: ketika Fathimah wafat, ''Ali memakamkannya pada malam hari tanpa memberi tahu Abu Bakar, dan menyalatkannya. ''Ali mempunyai kedudukan di mata orang-orang semasa hidup Fathimah. Ketika ia wafat, ''Ali merasa asing dengan wajah orang-orang. Maka ia berusaha berdamai dengan Abu Bakar dan membaiatnya, karena ia belum berbaiat selama bulan-bulan itu. Ia mengirim pesan kepada Abu Bakar: "Datanglah kepada kami, dan jangan ada seorang pun datang bersamamu." Ia tidak suka ''Umar datang kepadanya, karena ia tahu kerasnya ''Umar. ''Umar berkata: "Demi Allah, engkau tidak akan masuk kepada mereka sendirian." Abu Bakar berkata: "Apa yang mungkin mereka lakukan kepadaku? Demi Allah, aku akan mendatangi mereka."'
+  - kind: text
+    folded: false
+    page: 286
+    quran_refs: []
+    text_ar: 'فانطلق أبو بكر رضي الله عنه وقال إنا قد عرفنا فضلك وما أعطاك الله، ولم ننفس عليك خيرا ساقه الله إليك، ولكنكم استبددتم بالأمر وكنا نرى لقرابتنا من رسول الله ﷺ أن لنا في هذا الأمر نصيبا، فلم يزل على يذكر حتى بكى أبو بكر رضي الله عنه. وقال: والّذي نفسي بيده لقرابة رسول الله ﷺ أحب الىّ أن أصل من قرابتي، وأما الّذي شجر بينكم في هذه الأموال فانى لم آل فيها عن الخير، ولم أترك أمرا صنعه رسول الله ﷺ إلا صنعته.'
+    text:
+      fr: 'Abū Bakr, qu''Allah l''agrée, y alla et dit [le texte ne nomme pas ici ʿAlī, dont ce sont les paroles] : « Nous reconnaissons ton mérite et ce qu''Allah t''a donné, et nous ne t''envions pas un bien qu''Allah t''a accordé. Mais vous avez décidé seuls de l''affaire, alors que nous pensions, du fait de notre parenté avec le Messager d''Allah ﷺ, avoir une part dans cette affaire. » ʿAlī ne cessa de parler jusqu''à ce qu''Abū Bakr, qu''Allah l''agrée, pleurât. Il dit : « Par Celui qui tient mon âme dans Sa main, il m''est plus cher de maintenir les liens avec les parents du Messager d''Allah ﷺ qu''avec mes propres parents. Quant au différend survenu entre vous au sujet de ces biens, je n''y ai rien négligé du bien, et je n''ai laissé aucune chose qu''ait faite le Messager d''Allah ﷺ sans la faire. »'
+      en: 'Abu Bakr, may Allah be pleased with him, went and said [the text does not name here ''Ali, whose words these are]: "We recognize your merit and what Allah has given you, and we do not envy you a good that Allah has brought to you. But you decided the matter alone, while we thought, because of our kinship with the Messenger of Allah ﷺ, that we had a share in this matter." ''Ali did not cease to speak until Abu Bakr, may Allah be pleased with him, wept. He said: "By the One in whose hand is my soul, it is dearer to me to keep ties with the kin of the Messenger of Allah ﷺ than with my own kin. As for the dispute that arose between you about this wealth, I have neglected no good in it, and I have not left any thing that the Messenger of Allah ﷺ did without doing it."'
+      id: 'Abu Bakar, semoga Allah meridainya, pun pergi dan berkata [teks di sini tidak menyebut nama ''Ali, padahal ini perkataannya]: "Sungguh kami mengakui keutamaanmu dan apa yang Allah berikan kepadamu, dan kami tidak iri kepadamu atas kebaikan yang Allah limpahkan kepadamu. Tetapi kalian memutuskan perkara itu sendiri, padahal kami memandang, karena kekerabatan kami dengan Rasulullah ﷺ, bahwa kami mempunyai bagian dalam perkara ini." ''Ali terus berbicara hingga Abu Bakar, semoga Allah meridainya, menangis. Ia berkata: "Demi Dia yang jiwaku di tangan-Nya, menyambung hubungan dengan kerabat Rasulullah ﷺ lebih aku cintai daripada dengan kerabatku sendiri. Adapun perselisihan yang terjadi di antara kalian tentang harta ini, aku tidak melalaikan kebaikan padanya, dan aku tidak meninggalkan suatu perkara yang dilakukan Rasulullah ﷺ melainkan aku melakukannya."'
+  - kind: text
+    folded: false
+    page: 286
+    quran_refs: []
+    text_ar: 'فلما صلى أبو بكر رضي الله عنه الظهر رقى على المنبر فتشهد وذكر شأن عليّ وتخلفه عن البيعة وعذره بالذي اعتذر به، وتشهد على رضي الله عنه فعظم حق أبى بكر وذكر فضيلته وسابقته، وحدث أنه لم يحمله على الّذي صنع نفاسة على أبى بكر، ثم قام الى أبى بكر رضي الله عنهما فبايعه. فأقبل الناس على عليّ فقالوا أحسنت. وكان الناس الى على قريبا حين راجع الأمر بالمعروف [حاشية: هكذا عبارة الأصل وكذا في التيمورية.].'
+    text:
+      fr: 'Quand Abū Bakr, qu''Allah l''agrée, eut prié ẓuhr, il monta sur la chaire, prononça l''attestation de foi et mentionna l''affaire de ʿAlī, son retard à prêter allégeance et l''excuse qu''il lui en avait donnée. ʿAlī, qu''Allah l''agrée, prononça l''attestation de foi, magnifia le droit d''Abū Bakr, mentionna son mérite et son ancienneté, et dit que ce qui l''avait poussé à agir ainsi n''était pas de l''envie envers Abū Bakr. Puis il se leva vers Abū Bakr, qu''Allah les agrée, et lui prêta allégeance. Les gens vinrent à ʿAlī et dirent : « Tu as bien fait. » Et les gens furent proches de ʿAlī quand il revint au bien dans l''affaire [note de l''édition : tel est le texte de l''original, et ainsi dans la Taymūriyya].'
+      en: 'When Abu Bakr, may Allah be pleased with him, had prayed zuhr, he went up on the pulpit, pronounced the testimony of faith and mentioned the matter of ''Ali, his delay in pledging allegiance and the excuse that he had given him for it. ''Ali, may Allah be pleased with him, pronounced the testimony of faith, magnified the right of Abu Bakr, mentioned his merit and his precedence, and said that what had moved him to act so was not envy of Abu Bakr. Then he rose to Abu Bakr, may Allah be pleased with them both, and pledged allegiance to him. The people came to ''Ali and said: "You have done well." And the people were close to ''Ali when he returned to what was good in the matter [note from the edition: such is the text of the original, and so in the Taymuriyya].'
+      id: 'Setelah Abu Bakar, semoga Allah meridainya, salat zuhur, ia naik ke mimbar, mengucapkan syahadat dan menyebutkan perkara ''Ali, keterlambatannya berbaiat dan uzur yang disampaikannya kepadanya. ''Ali, semoga Allah meridainya, mengucapkan syahadat, mengagungkan hak Abu Bakar, menyebutkan keutamaan dan kedahuluannya, dan menceritakan bahwa yang mendorongnya berbuat demikian bukanlah rasa iri kepada Abu Bakar. Kemudian ia bangkit menuju Abu Bakar, semoga Allah meridai keduanya, dan membaiatnya. Orang-orang mendatangi ''Ali dan berkata: "Engkau telah berbuat baik." Dan orang-orang menjadi dekat dengan ''Ali ketika ia kembali kepada yang makruf dalam perkara itu [catatan edisi: demikian ungkapan naskah asli, dan demikian pula dalam Taimuriyyah].'
+  - kind: chain
+    folded: true
+    page: 286
+    quran_refs: []
+    text_ar: وقد رواه البخاري أيضا ومسلم وأبو داود والنسائي من طرق متعددة عن الزهري عن عروة عن عائشة بنحوه.
+    text:
+      fr: L'ont aussi rapporté al-Bukhārī, Muslim, Abū Dāwūd et an-Nasāʾī, par de nombreuses voies d'az-Zuhrī, de ʿUrwa, de ʿĀʾisha, en des termes proches.
+      en: It was also reported by al-Bukhari, Muslim, Abu Dawud and an-Nasa'i, by many paths from az-Zuhri, from 'Urwa, from 'A'isha, in similar words.
+      id: Diriwayatkan juga oleh al-Bukhari, Muslim, Abu Dawud dan an-Nasa'i melalui banyak jalur dari az-Zuhri, dari 'Urwah, dari 'Aisyah, dengan lafaz yang serupa.
+  - kind: text
+    folded: false
+    page: 286
+    quran_refs: []
+    text_ar: 'فهذه البيعة التي وقعت من على رضي الله عنه، لأبى بكر رضي الله عنه، بعد وفاة فاطمة رضي الله عنها، بيعة مؤكدة للصلح الّذي وقع بينهما، وهي ثانية للبيعة التي ذكرناها أولا يوم السقيفة كما رواه ابن خزيمة وصححه مسلم بن الحجاج، ولم يكن على مجانبا لأبى بكر هذه الستة الأشهر، بل كان يصلى وراءه ويحضر عنده للمشورة، وركب معه الى ذي القصة كما سيأتي. وفي صحيح البخاري أن أبا بكر رضي الله عنه صلى العصر بعد وفاة رسول الله ﷺ بليال، ثم خرج من المسجد فوجد الحسن بن على يلعب مع الغلمان، فاحتمله على كاهله وجعل يقول: يا بأبي شبه النبي، ليس شبيها بعلي. وعلى يضحك. ولكن لما وقعت هذه البيعة الثانية اعتقد بعض الرواة أن عليا لم يبايع قبلها فنفى ذلك، والمثبت مقدم على النافي كما تقدم وكما تقرر والله أعلم.'
+    text:
+      fr: 'Cette allégeance de ʿAlī, qu''Allah l''agrée, à Abū Bakr, qu''Allah l''agrée, après la mort de Fāṭima, qu''Allah l''agrée, est une allégeance qui confirme la réconciliation survenue entre eux deux. Elle est la seconde après l''allégeance que nous avons mentionnée d''abord, le jour de la Saqīfa, comme l''a rapporté Ibn Khuzayma et comme Muslim ibn al-Ḥajjāj l''a déclarée authentique. ʿAlī ne se tint pas à l''écart d''Abū Bakr durant ces six mois : il priait derrière lui, était présent chez lui pour la consultation, et chevaucha avec lui jusqu''à Dhū al-Qaṣṣa, comme cela viendra. Dans le Ṣaḥīḥ d''al-Bukhārī, Abū Bakr, qu''Allah l''agrée, pria ʿaṣr quelques nuits après la mort du Messager d''Allah ﷺ, puis sortit de la mosquée et trouva al-Ḥasan ibn ʿAlī qui jouait avec les garçons. Il le porta sur son épaule et se mit à dire : « Que mon père lui serve de rançon ! Il ressemble au Prophète, il ne ressemble pas à ʿAlī. » Et ʿAlī riait. Mais quand eut lieu cette seconde allégeance, certains rapporteurs crurent que ʿAlī n''en avait pas prêté auparavant, et ils la nièrent. Or celui qui affirme passe avant celui qui nie, comme il a précédé et comme il est établi. Allah sait mieux.'
+      en: 'This pledge from ''Ali, may Allah be pleased with him, to Abu Bakr, may Allah be pleased with him, after the death of Fatima, may Allah be pleased with her, is a pledge that confirms the reconciliation that took place between them. It is the second to the pledge that we mentioned first, on the day of the Saqifa, as Ibn Khuzayma reported it and Muslim ibn al-Hajjaj declared it authentic. ''Ali did not keep apart from Abu Bakr during these six months: he prayed behind him, was present with him for consultation, and rode with him to Dhu al-Qassa, as will come. In the Sahih of al-Bukhari, Abu Bakr, may Allah be pleased with him, prayed ''asr some nights after the death of the Messenger of Allah ﷺ, then came out of the mosque and found al-Hasan ibn ''Ali playing with the boys. He carried him on his shoulder and began to say: "May my father be his ransom! He resembles the Prophet, he does not resemble ''Ali." And ''Ali was laughing. But when this second pledge took place, some narrators believed that ''Ali had not pledged before it, and they denied it. Yet the one who affirms comes before the one who denies, as came before and as is established. Allah knows best.'
+      id: 'Baiat dari ''Ali, semoga Allah meridainya, kepada Abu Bakar, semoga Allah meridainya, setelah wafatnya Fathimah, semoga Allah meridainya, ini adalah baiat yang menguatkan perdamaian yang terjadi di antara keduanya. Ia adalah yang kedua setelah baiat yang telah kami sebutkan pertama kali pada hari Saqifah, sebagaimana diriwayatkan Ibnu Khuzaimah dan disahihkan Muslim bin al-Hajjaj. ''Ali tidak menjauhi Abu Bakar selama enam bulan ini, bahkan ia salat di belakangnya, hadir di sisinya untuk musyawarah, dan berkendara bersamanya ke Dzul Qashshah, sebagaimana akan datang. Dalam Shahih al-Bukhari, Abu Bakar, semoga Allah meridainya, salat asar beberapa malam setelah wafatnya Rasulullah ﷺ, kemudian keluar dari masjid dan mendapati al-Hasan bin ''Ali bermain bersama anak-anak. Ia menggendongnya di atas pundaknya dan berkata: "Ayahku tebusannya! Ia mirip Nabi, tidak mirip ''Ali." Dan ''Ali tertawa. Tetapi ketika terjadi baiat kedua ini, sebagian perawi mengira bahwa ''Ali belum berbaiat sebelumnya, lalu mereka menafikannya. Padahal yang menetapkan didahulukan atas yang menafikan, sebagaimana telah lalu dan telah ditetapkan. Allah lebih mengetahui.'
+  - kind: hadith
+    folded: true
+    page: 286
+    quran_refs: []
+    text_ar: 'وأما تغضب فاطمة رضي الله عنها وأرضاها على أبى بكر رضي الله عنه وأرضاه فما أدرى ما وجهه، فان كان لمنعه إياها ما سألته من الميراث فقد اعتذر اليها بعذر يجب قبوله وهو ما رواه عن أبيها رسول الله ﷺ أنه قال «لا نورث ما تركنا صدقة» وهي ممن تنقاد لنص الشارع الّذي خفي عليها قبل سؤالها الميراث كما خفي على أزواج النبي ﷺ حتى أخبرتهن عائشة بذلك، ووافقنها عليه، وليس يظن بفاطمة رضي الله عنها أنها اتهمت الصديق رضي الله عنه فيما أخبرها به، حاشاها وحاشاه من ذلك، كيف وقد وافقه على رواية هذا الحديث عمر بن الخطاب، وعثمان بن عفان، وعليّ بن أبى طالب، والعباس بن عبد المطلب، وعبد الرحمن ابن عوف، وطلحة بن عبيد الله، والزبير بن العوام، وسعد بن أبى وقاص، وأبو هريرة، وعائشة رضي الله عنهم أجمعين كما سنبينه قريبا. ولو تفرد بروايته الصديق رضي الله عنه لوجب على جميع أهل الأرض قبول روايته والانقياد له في ذلك، وإن كان غضبها لأجل ما سألت الصديق إذ كانت هذه الأراضي صدقة لا ميراثا أن يكون زوجها ينظر فيها، فقد اعتذر بما حاصله أنه لما كان خليفة رسول الله ﷺ فهو يرى أن فرضا عليه أن يعمل بما كان يعمله رسول الله ﷺ، ويلي ما كان يليه رسول الله، ولهذا قال: وإني والله لا أدع امرا كان يصنعه فيه رسول الله ﷺ إلا صنعته، قال فهجرته فاطمة فلم تكلمه حتى ماتت.'
+    text:
+      fr: 'Quant à la colère de Fāṭima, qu''Allah l''agrée et la satisfasse, contre Abū Bakr, qu''Allah l''agrée et le satisfasse, je ne sais quelle en est la raison. Si c''est parce qu''il lui refusa l''héritage qu''elle demandait, il lui présenta une excuse qu''il faut accepter : ce qu''il rapporta de son père, le Messager d''Allah ﷺ, qui dit : « On n''hérite pas de nous ; ce que nous laissons est une aumône. » Et elle est de ceux qui se soumettent au texte du Législateur, qui lui était resté caché avant qu''elle demandât l''héritage, comme il était resté caché aux épouses du Prophète ﷺ, jusqu''à ce que ʿĀʾisha les en informât et qu''elles s''accordassent avec elle là-dessus. On ne pense pas de Fāṭima, qu''Allah l''agrée, qu''elle ait soupçonné aṣ-Ṣiddīq, qu''Allah l''agrée, dans ce dont il l''informait : loin d''elle et loin de lui une telle chose ! Et comment, alors que s''accordèrent avec lui pour rapporter ce hadith ʿUmar ibn al-Khaṭṭāb, ʿUthmān ibn ʿAffān, ʿAlī ibn Abī Ṭālib, al-ʿAbbās ibn ʿAbd al-Muṭṭalib, ʿAbd ar-Raḥmān ibn ʿAwf, Ṭalḥa ibn ʿUbayd Allāh, az-Zubayr ibn al-ʿAwwām, Saʿd ibn Abī Waqqāṣ, Abū Hurayra et ʿĀʾisha, qu''Allah les agrée tous, comme nous le montrerons bientôt ? Et si aṣ-Ṣiddīq, qu''Allah l''agrée, avait été seul à le rapporter, tous les gens de la terre auraient dû accepter sa version et s''y soumettre.
+
+
+        Et si sa colère venait de ce qu''elle avait demandé à aṣ-Ṣiddīq, puisque ces terres étaient une aumône et non un héritage, que son époux en eût la gestion, il s''en excusa en disant, en substance : étant le calife du Messager d''Allah ﷺ, il tenait pour une obligation d''agir comme agissait le Messager d''Allah ﷺ et de se charger de ce dont se chargeait le Messager d''Allah. C''est pourquoi il dit : « Par Allah, je ne laisserai aucune chose que le Messager d''Allah ﷺ y faisait sans la faire. » Il dit : Fāṭima s''éloigna de lui et ne lui parla plus jusqu''à ce qu''elle mourût.'
+      en: 'As for the anger of Fatima, may Allah be pleased with her and please her, against Abu Bakr, may Allah be pleased with him and please him, I do not know what its reason is. If it is because he refused her the inheritance that she asked for, he gave her an excuse that must be accepted: what he reported from her father, the Messenger of Allah ﷺ, who said: "We are not inherited from; what we leave is charity." And she is one of those who submit to the text of the Lawgiver, which had remained hidden from her before she asked for the inheritance, as it had remained hidden from the wives of the Prophet ﷺ, until ''A''isha informed them of it and they agreed with her on it. It is not thought of Fatima, may Allah be pleased with her, that she suspected as-Siddiq, may Allah be pleased with him, in what he told her: far be such a thing from her and from him! And how, when there agreed with him in reporting this hadith ''Umar ibn al-Khattab, ''Uthman ibn ''Affan, ''Ali ibn Abi Talib, al-''Abbas ibn ''Abd al-Muttalib, ''Abd ar-Rahman ibn ''Awf, Talha ibn ''Ubayd Allah, az-Zubayr ibn al-''Awwam, Sa''d ibn Abi Waqqas, Abu Hurayra and ''A''isha, may Allah be pleased with them all, as we shall show soon? And if as-Siddiq, may Allah be pleased with him, had been alone in reporting it, all the people of the earth would have had to accept his version and submit to it.
+
+
+        And if her anger was because she had asked as-Siddiq, since these lands were a charity and not an inheritance, that her husband should have the management of them, he excused himself by saying, in substance: being the caliph of the Messenger of Allah ﷺ, he held it an obligation to act as the Messenger of Allah ﷺ acted and to take charge of what the Messenger of Allah took charge of. That is why he said: "By Allah, I will not leave any thing that the Messenger of Allah ﷺ used to do with it without doing it." He said: Fatima kept away from him and did not speak to him until she died.'
+      id: 'Adapun kemarahan Fathimah, semoga Allah meridainya dan membuatnya rida, kepada Abu Bakar, semoga Allah meridainya dan membuatnya rida, aku tidak tahu apa alasannya. Jika karena ia menolak memberinya warisan yang dimintanya, maka ia telah menyampaikan uzur yang wajib diterima, yaitu apa yang diriwayatkannya dari ayahnya, Rasulullah ﷺ, bahwa beliau bersabda: "Kami tidak diwarisi; apa yang kami tinggalkan adalah sedekah." Dan ia termasuk orang yang tunduk kepada nas Pembuat syariat, yang tersembunyi baginya sebelum ia meminta warisan, sebagaimana tersembunyi bagi istri-istri Nabi ﷺ hingga ''Aisyah mengabarkannya kepada mereka dan mereka sepakat dengannya. Tidaklah disangka tentang Fathimah, semoga Allah meridainya, bahwa ia menuduh ash-Shiddiq, semoga Allah meridainya, dalam apa yang ia kabarkan kepadanya: jauhlah Fathimah dan Abu Bakar dari hal itu! Bagaimana mungkin, padahal telah sepakat dengannya dalam meriwayatkan hadis ini ''Umar bin al-Khaththab, ''Utsman bin ''Affan, ''Ali bin Abi Thalib, al-''Abbas bin ''Abdul Muththalib, ''Abdurrahman bin ''Auf, Thalhah bin ''Ubaidillah, az-Zubair bin al-''Awwam, Sa''d bin Abi Waqqash, Abu Hurairah dan ''Aisyah, semoga Allah meridai mereka semua, sebagaimana akan kami jelaskan sebentar lagi? Seandainya pun ash-Shiddiq, semoga Allah meridainya, sendirian meriwayatkannya, niscaya wajib atas seluruh penduduk bumi menerima riwayatnya dan tunduk kepadanya.
+
+
+        Dan jika kemarahannya karena ia meminta kepada ash-Shiddiq, karena tanah-tanah itu sedekah dan bukan warisan, agar suaminya mengurusnya, maka ia telah menyampaikan uzur yang intinya: karena ia khalifah Rasulullah ﷺ, ia memandang wajib atasnya melakukan apa yang dilakukan Rasulullah ﷺ dan mengurus apa yang diurus Rasulullah. Karena itu ia berkata: "Demi Allah, aku tidak akan meninggalkan suatu perkara yang biasa dilakukan Rasulullah ﷺ padanya melainkan aku melakukannya." Ia berkata: Fathimah pun menjauhinya dan tidak berbicara kepadanya hingga ia wafat.'
+  - kind: more
+    folded: true
+    page: 287
+    quran_refs: []
+    text_ar: وهذا الهجران والحالة هذه فتح على فرقة الرافضة شرا عريضا، وجهلا طويلا، وأدخلوا أنفسهم بسببه فيما لا يعنيهم ولو تفهموا الأمور على ما هي عليه لعرفوا للصديق فضله، وقبلوا عنه عذره الّذي يجب على كل أحد قبوله، ولكنهم طائفة مخذولة، وفرقة مرذولة، يتمسكون بالمتشابه، ويتركون الأمور المحكمة المقدرة عند أئمة الإسلام، من الصحابة والتابعين فمن بعدهم من العلماء المعتبرين في سائر الاعصار والأمصار رضي الله عنهم وأرضاهم أجمعين.
+    text: {}
+  quiz:
+  - block: 0
+    question:
+      ar: بماذا أجاب أبو بكر عمر حين نهاه أن يدخل وحده؟
+      fr: Que répondit Abū Bakr à ʿUmar, qui ne voulait pas qu'il entrât seul ?
+      en: What did Abu Bakr answer 'Umar, who did not want him to go in alone?
+      id: Apa jawaban Abu Bakar kepada 'Umar yang tidak ingin ia masuk sendirian?
+    options:
+      ar:
+      - والله لآتينهم
+      - لن أذهب أبدا
+      - اذهب أنت مكاني
+      - ابعث إليهم جيشا
+      fr:
+      - « Par Allah, j'irai à eux »
+      - « Je n'irai jamais »
+      - « Va à ma place »
+      - « Envoie-leur une armée »
+      en:
+      - '"By Allah, I will go to them"'
+      - '"I will never go"'
+      - '"Go in my place"'
+      - '"Send them an army"'
+      id:
+      - '"Demi Allah, aku akan mendatangi mereka"'
+      - '"Aku tidak akan pergi"'
+      - '"Pergilah menggantikanku"'
+      - '"Kirimlah pasukan kepada mereka"'
+  - block: 1
+    question:
+      ar: من أحب إلى أبي بكر أن يصل؟
+      fr: Avec qui était-il plus cher à Abū Bakr de maintenir les liens ?
+      en: With whom was it dearer to Abu Bakr to keep ties?
+      id: Dengan siapa Abu Bakar lebih suka menyambung hubungan?
+    options:
+      ar:
+      - قرابة رسول الله ﷺ
+      - قرابته هو
+      - ملوك اليمن
+      - تجار مكة
+      fr:
+      - Les parents du Messager d'Allah ﷺ
+      - Ses propres parents
+      - Les rois du Yémen
+      - Les marchands de La Mecque
+      en:
+      - The kin of the Messenger of Allah ﷺ
+      - His own kin
+      - The kings of Yemen
+      - The merchants of Mecca
+      id:
+      - Kerabat Rasulullah ﷺ
+      - Kerabatnya sendiri
+      - Raja-raja Yaman
+      - Pedagang Makkah
+  - block: 4
+    question:
+      ar: بمن شبه أبو بكر الحسن وعلي يضحك؟
+      fr: À qui, selon Abū Bakr, al-Ḥasan ressemblait-il, tandis que ʿAlī riait ?
+      en: Whom, according to Abu Bakr, did al-Hasan resemble, while 'Ali laughed?
+      id: Mirip siapakah al-Hasan menurut Abu Bakar, sementara 'Ali tertawa?
+    options:
+      ar:
+      - بالنبي ﷺ
+      - بعلي
+      - بحمزة
+      - بالعباس
+      fr:
+      - Au Prophète ﷺ
+      - À ʿAlī
+      - À Ḥamza
+      - À al-ʿAbbās
+      en:
+      - The Prophet ﷺ
+      - '''Ali'
+      - Hamza
+      - Al-'Abbas
+      id:
+      - Nabi ﷺ
+      - '''Ali'
+      - Hamzah
+      - Al-'Abbas
+- id: heritage.03
+  title:
+    ar: أنشدكم بالله هل تعلمون
+    fr: ʿUmar prend les Compagnons à témoin
+    en: '''Umar calls the Companions to witness'
+    id: '''Umar meminta kesaksian para sahabat'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 287
+    quran_refs: []
+    text_ar: '§بيان رواية الجماعة لما رواه الصديق وموافقتهم على ذلك§ قال البخاري: حدثنا يحيى بن بكير ثنا الليث عن عقيل عن ابن شهاب قال أخبرنى مالك ابن أوس بن الحدثان وكان محمد بن جبير بن مطعم ذكر لي ذكرا من حديثه ذلك فانطلقت حتى دخلت عليه فسألته فقال انطلقت حتى أدخل على عمر فأتاه حاجبه يرفا فقال هل لك في عثمان وعبد الرحمن بن عوف والزبير وسعد؟ قال نعم! فأذن لهم ثم قال: هل لك في عليّ وعباس؟ قال نعم! قال عباس: يا أمير المؤمنين أقض بيني وبين هذا، قال أنشدكم بالله الّذي باذنه تقوم السماء والأرض هل تعلمون أن رسول الله ﷺ. قال: «لا نورث ما تركنا صدقة؟» يريد رسول الله ﷺ نفسه؟ قال الرهط قد قال ذلك، فأقبل على عليّ وعباس فقال: هل تعلمان أن رسول الله ﷺ قد قال ذلك؟ قالا قد قال ذلك'
+    text:
+      fr: '§Où l''on montre que le groupe a rapporté ce qu''a rapporté aṣ-Ṣiddīq et s''est accordé avec lui là-dessus§
+
+
+        Al-Bukhārī dit, avec sa chaîne, de Mālik ibn Aws ibn al-Ḥadathān : j''allai et j''entrai auprès de ʿUmar. Son portier Yarfā vint à lui et dit : « Veux-tu [recevoir] ʿUthmān, ʿAbd ar-Raḥmān ibn ʿAwf, az-Zubayr et Saʿd ? » Il dit : « Oui », et il leur permit d''entrer. Puis il dit : « Veux-tu [recevoir] ʿAlī et ʿAbbās ? » Il dit : « Oui. » ʿAbbās dit : « Ô commandeur des croyants, juge entre moi et celui-ci. » Il dit : « Je vous adjure par Allah, par la permission de qui se tiennent le ciel et la terre : savez-vous que le Messager d''Allah ﷺ a dit : "On n''hérite pas de nous ; ce que nous laissons est une aumône" ? » Le Messager d''Allah ﷺ visait par là sa propre personne. Le groupe dit : « Il l''a dit. » Il se tourna vers ʿAlī et ʿAbbās et dit : « Savez-vous que le Messager d''Allah ﷺ a dit cela ? » Ils dirent : « Il l''a dit. »'
+      en: '§Showing that the group reported what as-Siddiq reported and agreed with him on it§
+
+
+        Al-Bukhari said, with his chain, from Malik ibn Aws ibn al-Hadathan: I went and entered to ''Umar. His doorkeeper Yarfa came to him and said: "Will you [receive] ''Uthman, ''Abd ar-Rahman ibn ''Awf, az-Zubayr and Sa''d?" He said: "Yes", and he gave them leave to enter. Then he said: "Will you [receive] ''Ali and ''Abbas?" He said: "Yes." ''Abbas said: "O commander of the believers, judge between me and this man." He said: "I adjure you by Allah, by whose permission heaven and earth stand: do you know that the Messenger of Allah ﷺ said: ''We are not inherited from; what we leave is charity''?" The Messenger of Allah ﷺ meant by it himself. The group said: "He said it." He turned to ''Ali and ''Abbas and said: "Do you know that the Messenger of Allah ﷺ said it?" They said: "He said it."'
+      id: '§Penjelasan riwayat sekelompok orang atas apa yang diriwayatkan ash-Shiddiq dan kesepakatan mereka dengannya§
+
+
+        Al-Bukhari berkata, dengan sanadnya, dari Malik bin Aus bin al-Hadatsan: aku pergi lalu masuk menemui ''Umar. Penjaga pintunya, Yarfa, datang kepadanya dan berkata: "Apakah engkau mau [menerima] ''Utsman, ''Abdurrahman bin ''Auf, az-Zubair dan Sa''d?" Ia berkata: "Ya", lalu ia mengizinkan mereka. Kemudian ia berkata: "Apakah engkau mau [menerima] ''Ali dan ''Abbas?" Ia berkata: "Ya." ''Abbas berkata: "Wahai Amirul Mukminin, putuskanlah antara aku dan orang ini." Ia berkata: "Aku memohon kepada kalian demi Allah, yang dengan izin-Nya langit dan bumi tegak: tahukah kalian bahwa Rasulullah ﷺ bersabda: ''Kami tidak diwarisi; apa yang kami tinggalkan adalah sedekah''?" Yang dimaksud Rasulullah ﷺ adalah dirinya sendiri. Kelompok itu berkata: "Beliau telah bersabda demikian." Ia menghadap ''Ali dan ''Abbas lalu berkata: "Tahukah kalian berdua bahwa Rasulullah ﷺ telah bersabda demikian?" Keduanya berkata: "Beliau telah bersabda demikian."'
+  - kind: text
+    folded: false
+    page: 287
+    quran_refs: []
+    text_ar: 'قال عمر بن الخطاب فانى أحدثكم عن هذا الأمر إن الله كان قد خص لرسول الله في هذا الفيء بشيء لم يعطه أحدا غيره، قال (ما أفاء الله على رسوله) الى قوله (قدير) فكانت خالصة لرسول الله ﷺ، والله ما احتازها دونكم، ولا استأثرها عليكم، لقد أعطاكموها وبثها فيكم حتى بقي منها هذا المال، فكان رسول الله ﷺ ينفق على أهله من هذا المال نفقة سنته، ثم يأخذ ما بقي فيجعله مجعل مال الله، فعمل بذلك رسول الله حياته أنشدكم بالله هل تعلمون ذلك؟ قالوا نعم! ثم قال لعلى وعباس: أنشدكما بالله هل تعلمان ذلك!'
+    text:
+      fr: 'ʿUmar ibn al-Khaṭṭāb dit : « Je vais vous parler de cette affaire. Allah avait réservé au Messager d''Allah, dans ce fayʾ, une chose qu''Il ne donna à nul autre que lui. Il dit : "Ce qu''Allah a rendu à Son messager…" jusqu''à Sa parole : "… Puissant." Cela fut donc en propre au Messager d''Allah ﷺ. Par Allah, il ne l''a pas accaparé en vous écartant, ni gardé pour lui à votre détriment : il vous l''a donné et l''a réparti entre vous, jusqu''à ce qu''il en restât ces biens. Le Messager d''Allah ﷺ dépensait pour sa famille, sur ces biens, la dépense de son année, puis prenait ce qui restait et le mettait là où l''on met les biens d''Allah. Le Messager d''Allah agit ainsi sa vie [durant]. Je vous adjure par Allah, savez-vous cela ? » Ils dirent : « Oui. » Puis il dit à ʿAlī et ʿAbbās : « Je vous adjure par Allah, savez-vous cela ?'
+      en: '''Umar ibn al-Khattab said: "I will tell you about this matter. Allah had reserved for the Messenger of Allah, in this fay'', something that He gave to no one but him. He said: ''What Allah has restored to His messenger…'' up to His saying: ''… Powerful.'' So it belonged to the Messenger of Allah ﷺ in particular. By Allah, he did not take it for himself, leaving you out, nor keep it to himself over you: he gave it to you and distributed it among you, until this wealth remained of it. The Messenger of Allah ﷺ used to spend on his family from this wealth the expense of his year, then take what remained and put it where the wealth of Allah is put. The Messenger of Allah acted so [throughout] his life. I adjure you by Allah, do you know this?" They said: "Yes." Then he said to ''Ali and ''Abbas: "I adjure you both by Allah, do you know this?'
+      id: '''Umar bin al-Khaththab berkata: "Aku akan menceritakan kepada kalian tentang perkara ini. Allah telah mengkhususkan bagi Rasulullah dalam fai'' ini sesuatu yang tidak Dia berikan kepada seorang pun selainnya. Dia berfirman: ''Apa yang Allah kembalikan kepada Rasul-Nya…'' hingga firman-Nya: ''… Mahakuasa.'' Maka itu khusus bagi Rasulullah ﷺ. Demi Allah, beliau tidak menguasainya dengan mengesampingkan kalian, dan tidak mementingkan dirinya atas kalian: beliau telah memberikannya kepada kalian dan membagikannya di antara kalian hingga tersisa darinya harta ini. Rasulullah ﷺ biasa menafkahi keluarganya dari harta ini untuk nafkah setahun, kemudian mengambil sisanya dan menjadikannya pada tempat harta Allah. Rasulullah berbuat demikian [sepanjang] hidupnya. Aku memohon kepada kalian demi Allah, tahukah kalian hal itu?" Mereka berkata: "Ya." Kemudian ia berkata kepada ''Ali dan ''Abbas: "Aku memohon kepada kalian berdua demi Allah, tahukah kalian hal itu?'
+  - kind: text
+    folded: false
+    page: 288
+    quran_refs: []
+    text_ar: 'فتوفى الله نبيه فقال أبو بكر رضي الله عنه: أنا ولى رسول الله ﷺ فقبضها فعمل بما عمل به رسول الله ﷺ، ثم توفى الله أبا بكر فقلت أنا ولى ولي رسول الله ﷺ فقبضتها سنتين أعمل فيها بما عمل رسول الله ﷺ وأبو بكر، ثم جئتمانى وكلمتكما واحدة وأمركما جميع، حتى جئتني تسألنى نصيبك من ابن أخيك، وجاءني هذا ليسألنى نصيب امرأته من أبيها، فقلت إن شئتما دفعتها اليكما بذلك، فتلتمسان منى قضاء غير ذلك! فو الله الّذي باذنه تقوم السماء والأرض لا أقضى فيها قضاء غير ذلك حتى تقوم الساعة، فان عجزتما فادفعاها الىّ فأنا أكفيكماها.'
+    text:
+      fr: '« Puis Allah rappela Son prophète. Abū Bakr, qu''Allah l''agrée, dit : "Je suis le walī du Messager d''Allah ﷺ." Il en prit possession et y fit ce qu''y faisait le Messager d''Allah ﷺ. Puis Allah rappela Abū Bakr. Je dis : "Je suis le walī du walī du Messager d''Allah ﷺ." J''en pris possession deux ans, y faisant ce qu''y faisaient le Messager d''Allah ﷺ et Abū Bakr. Puis vous êtes venus à moi tous deux, votre parole étant une et votre affaire commune. Tu vins me demander ta part de la part de ton neveu, et celui-ci vint me demander la part de sa femme de la part de son père. Je dis : si vous voulez, je vous la remets à cette condition. Et vous me demandez un autre jugement que celui-là ? Par Allah, par la permission de qui se tiennent le ciel et la terre, je n''y rendrai pas d''autre jugement que celui-là, jusqu''à ce que se lève l''Heure. Si vous en êtes incapables, rendez-la-moi : je m''en chargerai à votre place. »'
+      en: '"Then Allah took His prophet. Abu Bakr, may Allah be pleased with him, said: ''I am the wali of the Messenger of Allah ﷺ.'' He took possession of it and did with it what the Messenger of Allah ﷺ did. Then Allah took Abu Bakr. I said: ''I am the wali of the wali of the Messenger of Allah ﷺ.'' I took possession of it for two years, doing with it what the Messenger of Allah ﷺ and Abu Bakr did. Then you both came to me, your word being one and your matter shared. You came to me asking for your share from your nephew, and this man came to me asking for his wife''s share from her father. I said: if you wish, I will hand it over to you on that condition. And do you ask me for another judgment than that? By Allah, by whose permission heaven and earth stand, I will not give in it another judgment than that, until the Hour rises. If you are unable, hand it back to me: I will take care of it for you."'
+      id: '"Kemudian Allah mewafatkan Nabi-Nya. Abu Bakar, semoga Allah meridainya, berkata: ''Akulah wali Rasulullah ﷺ.'' Ia pun memegangnya dan berbuat padanya apa yang diperbuat Rasulullah ﷺ. Kemudian Allah mewafatkan Abu Bakar. Aku berkata: ''Akulah wali dari wali Rasulullah ﷺ.'' Aku memegangnya dua tahun, berbuat padanya apa yang diperbuat Rasulullah ﷺ dan Abu Bakar. Kemudian kalian berdua datang kepadaku, perkataan kalian satu dan urusan kalian bersama. Engkau datang kepadaku meminta bagianmu dari keponakanmu, dan orang ini datang kepadaku meminta bagian istrinya dari ayahnya. Aku berkata: jika kalian mau, aku menyerahkannya kepada kalian dengan syarat itu. Lalu kalian meminta dariku keputusan selain itu? Demi Allah yang dengan izin-Nya langit dan bumi tegak, aku tidak akan memutuskan padanya keputusan selain itu hingga tegak hari Kiamat. Jika kalian tidak mampu, serahkanlah kembali kepadaku: aku akan mengurusnya bagi kalian."'
+  - kind: variant
+    folded: true
+    page: 288
+    quran_refs: []
+    text_ar: 'وقد رواه البخاري في أماكن متفرقة من صحيحه، ومسلم وأهل السنن من طرق عن الزهري به. وفي رواية في الصحيحين فقال عمر: فوليها أبو بكر فعمل فيها بما عمل رسول الله ﷺ والله يعلم أنه صادق بارّ راشد تابع للحق، ثم وليتها فعملت فيها بما عمل رسول الله ﷺ وأبو بكر، والله يعلم أنى صادق بارّ راشد تابع للحق. ثم جئتمانى فدفعتا إليكما لتعملا فيها بما عمل رسول الله وأبو بكر وعملت فيها أنا، أنشدكم بالله أدفعتها اليهما بذلك؟ قالوا نعم. ثم قال لهما. أنشدكما بالله هل دفعتها إليكما بذلك؟ قالا نعم، قال أفتلتمسان منى قضاء غير ذلك! لا والّذي باذنه تقوم السماء والأرض. وقال الامام احمد حدثنا سفيان عن عمرو عن الزهري عن مالك بن أوس قال سمعت عمر يقول لعبد الرحمن وطلحة والزبير وسعد: نشدتكم بالله الّذي تقوم السماء والأرض بأمره أعلمتم أن رسول الله ﷺ. قال: «لا نورث ما تركنا صدقة؟» قالوا نعم! على شرط الصحيحين.'
+    text:
+      fr: 'Al-Bukhārī l''a rapporté en divers endroits de son Ṣaḥīḥ, ainsi que Muslim et les auteurs des Sunan, par des voies d''az-Zuhrī. Dans une version des deux Ṣaḥīḥ, ʿUmar dit : « Abū Bakr s''en chargea et y fit ce qu''y faisait le Messager d''Allah ﷺ, et Allah sait qu''il était véridique, pieux, bien guidé, suivant la vérité. Puis je m''en chargeai et j''y fis ce qu''y faisaient le Messager d''Allah ﷺ et Abū Bakr, et Allah sait que je suis véridique, pieux, bien guidé, suivant la vérité. Puis vous êtes venus à moi et je vous l''ai remise pour que vous y fassiez ce qu''y faisaient le Messager d''Allah et Abū Bakr, et ce que j''y ai fait. Je vous adjure par Allah, la leur ai-je remise à cette condition ? » Ils dirent : « Oui. » Puis il leur dit à tous deux : « Je vous adjure par Allah, vous l''ai-je remise à cette condition ? » Ils dirent : « Oui. » Il dit : « Et vous me demandez un autre jugement que celui-là ? Non, par Celui par la permission de qui se tiennent le ciel et la terre ! »
+
+
+        L''imam Aḥmad dit, avec sa chaîne, de Mālik ibn Aws : j''entendis ʿUmar dire à ʿAbd ar-Raḥmān, Ṭalḥa, az-Zubayr et Saʿd : « Je vous adjure par Allah, par l''ordre de qui se tiennent le ciel et la terre : savez-vous que le Messager d''Allah ﷺ a dit : "On n''hérite pas de nous ; ce que nous laissons est une aumône" ? » Ils dirent : « Oui. » [Cela est] selon la condition des deux Ṣaḥīḥ.'
+      en: 'Al-Bukhari reported it in various places of his Sahih, as did Muslim and the authors of the Sunan, by paths from az-Zuhri. In a version in the two Sahihs, ''Umar said: "Abu Bakr took charge of it and did with it what the Messenger of Allah ﷺ did, and Allah knows that he was truthful, pious, rightly guided, following the truth. Then I took charge of it and did with it what the Messenger of Allah ﷺ and Abu Bakr did, and Allah knows that I am truthful, pious, rightly guided, following the truth. Then you came to me and I handed it over to you so that you might do with it what the Messenger of Allah and Abu Bakr did, and what I did with it. I adjure you by Allah, did I hand it over to them on that condition?" They said: "Yes." Then he said to the two of them: "I adjure you by Allah, did I hand it over to you on that condition?" They said: "Yes." He said: "And do you ask me for another judgment than that? No, by the One by whose permission heaven and earth stand!"
+
+
+        Imam Ahmad said, with his chain, from Malik ibn Aws: I heard ''Umar say to ''Abd ar-Rahman, Talha, az-Zubayr and Sa''d: "I adjure you by Allah, by whose command heaven and earth stand: do you know that the Messenger of Allah ﷺ said: ''We are not inherited from; what we leave is charity''?" They said: "Yes." [This is] by the condition of the two Sahihs.'
+      id: 'Al-Bukhari telah meriwayatkannya di berbagai tempat dalam Shahih-nya, demikian pula Muslim dan para penulis Sunan, melalui jalur-jalur dari az-Zuhri. Dalam sebuah riwayat di kedua Shahih, ''Umar berkata: "Abu Bakar mengurusnya dan berbuat padanya apa yang diperbuat Rasulullah ﷺ, dan Allah mengetahui bahwa ia jujur, berbakti, terbimbing dan mengikuti kebenaran. Kemudian aku mengurusnya dan berbuat padanya apa yang diperbuat Rasulullah ﷺ dan Abu Bakar, dan Allah mengetahui bahwa aku jujur, berbakti, terbimbing dan mengikuti kebenaran. Kemudian kalian datang kepadaku lalu aku menyerahkannya kepada kalian agar kalian berbuat padanya apa yang diperbuat Rasulullah dan Abu Bakar, dan apa yang aku perbuat padanya. Aku memohon kepada kalian demi Allah, apakah aku menyerahkannya kepada keduanya dengan syarat itu?" Mereka berkata: "Ya." Kemudian ia berkata kepada keduanya: "Aku memohon kepada kalian berdua demi Allah, apakah aku menyerahkannya kepada kalian dengan syarat itu?" Keduanya berkata: "Ya." Ia berkata: "Lalu kalian meminta dariku keputusan selain itu? Tidak, demi Dia yang dengan izin-Nya langit dan bumi tegak!"
+
+
+        Imam Ahmad berkata, dengan sanadnya, dari Malik bin Aus: aku mendengar ''Umar berkata kepada ''Abdurrahman, Thalhah, az-Zubair dan Sa''d: "Aku memohon kepada kalian demi Allah, yang dengan perintah-Nya langit dan bumi tegak: tahukah kalian bahwa Rasulullah ﷺ bersabda: ''Kami tidak diwarisi; apa yang kami tinggalkan adalah sedekah''?" Mereka berkata: "Ya." [Ini] menurut syarat kedua Shahih.'
+  - kind: hadith
+    folded: true
+    page: 288
+    quran_refs: []
+    text_ar: 'قلت: وكان الّذي سألاه - بعد تفويض النظر اليهما والله أعلم - هو أن يقسم بينهما النظر فيجعل لكل واحد منهما نظر ما كان يستحقه بالأرض لو قدر أنه كان وارثا، وكأنهما قدما بين أيديهما جماعة من الصحابة منهم عثمان وابن عوف وطلحة والزبير وسعد، وكان قد وقع بينهما خصومة شديدة بسبب اشاعة النظر بينهما، فقالت الصحابة الذين قدموهم بين أيديهما: يا أمير المؤمنين اقض بينهما، أو أرح أحدهما من الآخر. فكأن عمر رضي الله عنه تحرج من قسمة النظر بينهما بما يشبه قسمة الميراث ولو في الصورة الظاهرة محافظة على امتثال قوله ﷺ «لا نورث ما تركنا صدقة» فامتنع عليهم كلهم وأبى من ذلك أشد الاباء رضي الله عنه وأرضاه. ثم إن عليا والعباس استمرا على ما كان عليه ينظران فيها جميعا الى زمان عثمان بن عفان، فغلبه عليها على وتركها له العباس بإشارة ابنه عبد الله رضي الله عنهما بين يدي عثمان، كما رواه احمد في مسندة. فاستمرت في أيدي العلويين. وقد تقصيت طرق هذا الحديث وألفاظه في مسندي الشيخين أبى بكر وعمر رضي الله عنهما، فانى ولله الحمد جمعت لكل واحد منهما مجلدا ضخما مما رواه عن رسول الله ﷺ، ورآه من الفقه النافع الصحيح، ورتبته على أبواب الفقه المصطلح عليها اليوم.'
+    text:
+      fr: 'Je dis : ce qu''ils lui demandaient, après que la gestion leur eut été confiée à tous deux, et Allah sait mieux, était qu''il partageât entre eux la gestion et donnât à chacun la gestion de ce à quoi il aurait eu droit sur la terre, à supposer qu''il fût héritier. Il semble qu''ils firent passer devant eux un groupe de Compagnons, dont ʿUthmān, Ibn ʿAwf, Ṭalḥa, az-Zubayr et Saʿd. Il y avait eu entre eux deux une forte dispute, parce que la gestion était indivise entre eux. Les Compagnons qu''ils avaient fait passer devant eux dirent : « Ô commandeur des croyants, juge entre eux, ou délivre l''un de l''autre. » Et il semble que ʿUmar, qu''Allah l''agrée, eut scrupule à partager la gestion entre eux d''une façon semblable au partage d''un héritage, ne fût-ce que dans la forme apparente, pour rester fidèle à l''application de sa parole ﷺ : « On n''hérite pas de nous ; ce que nous laissons est une aumône. » Il le refusa à eux tous, et s''y opposa de la plus ferme opposition, qu''Allah l''agrée et le satisfasse.
+
+
+        Puis ʿAlī et al-ʿAbbās continuèrent comme ils étaient, la gérant ensemble, jusqu''au temps de ʿUthmān ibn ʿAffān. ʿAlī l''emporta alors sur lui, et al-ʿAbbās la lui laissa, sur le conseil de son fils ʿAbd Allāh, qu''Allah les agrée, devant ʿUthmān, comme l''a rapporté Aḥmad dans son Musnad. Elle demeura donc entre les mains des ʿAlides. J''ai recherché à fond les voies de ce hadith et ses termes dans les deux Musnad des deux maîtres, Abū Bakr et ʿUmar, qu''Allah les agrée. Car j''ai réuni, louange à Allah, pour chacun d''eux un gros volume de ce qu''il rapporta du Messager d''Allah ﷺ et de ce qu''il vit de fiqh utile et authentique, et je l''ai rangé selon les chapitres du fiqh en usage aujourd''hui.'
+      en: 'I say: what they were asking him, after the management had been entrusted to them both, and Allah knows best, was that he divide the management between them and give each of them the management of what he would have been entitled to of the land, supposing that he were an heir. It seems that they sent ahead of them a group of the Companions, among them ''Uthman, Ibn ''Awf, Talha, az-Zubayr and Sa''d. There had been a severe dispute between the two of them, because the management was undivided between them. The Companions whom they had sent ahead of them said: "O commander of the believers, judge between them, or relieve one of the other." And it seems that ''Umar, may Allah be pleased with him, had scruples about dividing the management between them in a way resembling the division of an inheritance, even if only in outward form, to keep to the application of his saying ﷺ: "We are not inherited from; what we leave is charity." He refused it to them all, and opposed it with the firmest opposition, may Allah be pleased with him and please him.
+
+
+        Then ''Ali and al-''Abbas continued as they were, managing it together, until the time of ''Uthman ibn ''Affan. ''Ali then prevailed over him in it, and al-''Abbas left it to him, on the advice of his son ''Abd Allah, may Allah be pleased with them both, before ''Uthman, as Ahmad reported in his Musnad. So it remained in the hands of the ''Alids. I have investigated thoroughly the paths of this hadith and its wordings in the two Musnads of the two masters, Abu Bakr and ''Umar, may Allah be pleased with them. For I have gathered, praise be to Allah, for each of them a thick volume of what he reported from the Messenger of Allah ﷺ and of the useful and authentic fiqh that he held, and I have arranged it by the chapters of fiqh in use today.'
+      id: 'Aku berkata: yang diminta keduanya kepadanya, setelah pengurusannya diserahkan kepada keduanya, dan Allah lebih mengetahui, adalah agar ia membagi pengurusan itu di antara keduanya dan memberi masing-masing pengurusan atas tanah yang menjadi haknya seandainya ia ahli waris. Tampaknya keduanya mendahulukan sekelompok sahabat di hadapan mereka, di antaranya ''Utsman, Ibnu ''Auf, Thalhah, az-Zubair dan Sa''d. Telah terjadi perselisihan keras di antara keduanya karena pengurusan itu tidak terbagi di antara mereka. Para sahabat yang mereka dahulukan itu berkata: "Wahai Amirul Mukminin, putuskanlah di antara keduanya, atau bebaskanlah yang satu dari yang lain." Tampaknya ''Umar, semoga Allah meridainya, merasa berat membagi pengurusan di antara keduanya dengan cara yang menyerupai pembagian warisan, walaupun hanya dalam bentuk lahirnya, demi menjaga pelaksanaan sabdanya ﷺ: "Kami tidak diwarisi; apa yang kami tinggalkan adalah sedekah." Maka ia menolak mereka semua dan enggan akan hal itu dengan keengganan yang paling keras, semoga Allah meridainya dan membuatnya rida.
+
+
+        Kemudian ''Ali dan al-''Abbas tetap seperti keadaan semula, mengurusnya bersama-sama, hingga zaman ''Utsman bin ''Affan. Ketika itu ''Ali mengunggulinya, dan al-''Abbas meninggalkannya untuk ''Ali atas saran putranya, ''Abdullah, semoga Allah meridai keduanya, di hadapan ''Utsman, sebagaimana diriwayatkan Ahmad dalam Musnad-nya. Maka tanah itu tetap di tangan kaum ''Alawi. Aku telah menelusuri tuntas jalur-jalur hadis ini dan lafaz-lafaznya dalam dua Musnad kedua syekh, Abu Bakar dan ''Umar, semoga Allah meridai keduanya. Sebab, segala puji bagi Allah, aku telah menghimpun bagi masing-masing dari keduanya satu jilid tebal dari apa yang diriwayatkannya dari Rasulullah ﷺ dan dari fikih yang bermanfaat lagi sahih yang menjadi pendapatnya, dan aku menyusunnya menurut bab-bab fikih yang lazim sekarang.'
+  quiz:
+  - block: 0
+    question:
+      ar: من جاءا يختصمان إلى عمر؟
+      fr: Quels deux hommes vinrent en litige devant ʿUmar ?
+      en: Which two men came before 'Umar in a dispute?
+      id: Dua orang mana yang datang berselisih kepada 'Umar?
+    options:
+      ar:
+      - علي والعباس
+      - طلحة وسعد
+      - بلال وعمار
+      - معاذ وأبو ذر
+      fr:
+      - ʿAlī et al-ʿAbbās
+      - Ṭalḥa et Saʿd
+      - Bilāl et ʿAmmār
+      - Muʿādh et Abū Dharr
+      en:
+      - '''Ali and al-''Abbas'
+      - Talha and Sa'd
+      - Bilal and 'Ammar
+      - Mu'adh and Abu Dharr
+      id:
+      - '''Ali dan al-''Abbas'
+      - Thalhah dan Sa'd
+      - Bilal dan 'Ammar
+      - Mu'adz dan Abu Dzar
+  - block: 1
+    question:
+      ar: ماذا كان النبي ﷺ ينفق على أهله من هذا المال؟
+      fr: Que dépensait le Prophète ﷺ pour sa famille sur ces biens ?
+      en: What did the Prophet ﷺ spend on his family from this wealth?
+      id: Berapa yang dinafkahkan Nabi ﷺ kepada keluarganya dari harta ini?
+    options:
+      ar:
+      - نفقة سنته
+      - نصفه كله
+      - ثلثه
+      - لا شيء منه
+      fr:
+      - La dépense de son année
+      - La moitié du tout
+      - Le tiers
+      - Rien du tout
+      en:
+      - The expense of his year
+      - Half of it all
+      - A third of it
+      - None of it
+      id:
+      - Nafkah setahun
+      - Setengah dari semuanya
+      - Sepertiganya
+      - Tidak sedikit pun
+  - block: 2
+    question:
+      ar: ماذا قال عمر لهما إن عجزا عنها؟
+      fr: Que leur dit ʿUmar s'ils en étaient incapables ?
+      en: What did 'Umar tell them if they were unable?
+      id: Apa kata 'Umar kepada keduanya jika mereka tidak mampu?
+    options:
+      ar:
+      - ادفعاها إلي أكفيكماها
+      - بيعاها في السوق
+      - اقسماها نصفين
+      - اتركاها بورا
+      fr:
+      - De la lui rendre, il s'en chargerait
+      - De la vendre au marché
+      - De la partager en deux
+      - De la laisser en friche
+      en:
+      - To hand it back to him, he would take care of it
+      - To sell it in the market
+      - To divide it in two
+      - To leave it fallow
+      id:
+      - Menyerahkannya kembali kepadanya, ia akan mengurusnya
+      - Menjualnya di pasar
+      - Membaginya dua
+      - Membiarkannya telantar
+- id: heritage.04
+  title:
+    ar: ترضاها حتى رضيت
+    fr: Abū Bakr au chevet de Fāṭima
+    en: Abu Bakr visits Fatima in her illness
+    id: Abu Bakar menjenguk Fathimah
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 289
+    quran_refs: []
+    text_ar: 'وقد روينا أن فاطمة رضي الله عنها احتجت أولا بالقياس وبالعموم في الآية الكريمة، فأجابها الصديق بالنص على الخصوص بالمنع في حق النبي، وأنها سلمت له ما قال. وهذا هو المظنون بها رضي الله عنها. وقال الامام احمد حدثنا عفان ثنا حماد بن سلمة عن محمد بن عمرو عن أبى سلمة أن فاطمة قالت لأبى بكر: من يرثك إذا مت؟ قال ولدى وأهلي، قالت فما لنا لا نرث رسول الله ﷺ؟ فقال: سمعت رسول الله ﷺ يقول: «إن النبي لا يورث» ولكنى أعول من كان رسول الله ﷺ يعول وأنفق على من كان رسول الله ﷺ ينفق.'
+    text:
+      fr: 'Nous avons rapporté que Fāṭima, qu''Allah l''agrée, argumenta d''abord par l''analogie et par la portée générale du noble verset. Aṣ-Ṣiddīq lui répondit par le texte qui établit en particulier l''interdiction pour ce qui revient au Prophète, et elle accepta de lui ce qu''il disait. C''est ce que l''on pense d''elle, qu''Allah l''agrée. L''imam Aḥmad dit, avec sa chaîne, d''Abū Salama : Fāṭima dit à Abū Bakr : « Qui héritera de toi quand tu mourras ? » Il dit : « Mes enfants et ma famille. » Elle dit : « Pourquoi donc n''héritons-nous pas du Messager d''Allah ﷺ ? » Il dit : « J''ai entendu le Messager d''Allah ﷺ dire : "On n''hérite pas du prophète." Mais je subviendrai aux besoins de ceux aux besoins de qui subvenait le Messager d''Allah ﷺ, et je dépenserai pour ceux pour qui dépensait le Messager d''Allah ﷺ. »'
+      en: 'We have reported that Fatima, may Allah be pleased with her, argued at first by analogy and by the general scope of the noble verse. As-Siddiq answered her with the text that specifically establishes the prohibition with regard to the Prophet, and she accepted from him what he said. This is what is thought of her, may Allah be pleased with her. Imam Ahmad said, with his chain, from Abu Salama: Fatima said to Abu Bakr: "Who will inherit from you when you die?" He said: "My children and my family." She said: "Then why do we not inherit from the Messenger of Allah ﷺ?" He said: "I heard the Messenger of Allah ﷺ say: ''The prophet is not inherited from.'' But I will provide for those for whom the Messenger of Allah ﷺ provided, and I will spend on those on whom the Messenger of Allah ﷺ spent."'
+      id: 'Telah kami riwayatkan bahwa Fathimah, semoga Allah meridainya, pada mulanya berhujah dengan qiyas dan dengan keumuman ayat yang mulia. Ash-Shiddiq menjawabnya dengan nas yang khusus melarang hal itu berkenaan dengan Nabi, dan ia menerima apa yang dikatakannya. Inilah yang disangkakan tentangnya, semoga Allah meridainya. Imam Ahmad berkata, dengan sanadnya, dari Abu Salamah: Fathimah berkata kepada Abu Bakar: "Siapa yang mewarisimu apabila engkau mati?" Ia berkata: "Anak-anakku dan keluargaku." Fathimah berkata: "Lalu mengapa kami tidak mewarisi Rasulullah ﷺ?" Ia berkata: "Aku mendengar Rasulullah ﷺ bersabda: ''Sesungguhnya nabi tidak diwarisi.'' Tetapi aku menanggung siapa yang dahulu ditanggung Rasulullah ﷺ, dan menafkahi siapa yang dahulu dinafkahi Rasulullah ﷺ."'
+  - kind: chain
+    folded: true
+    page: 289
+    quran_refs: []
+    text_ar: وقد رواه الترمذي في جامعه عن محمد بن المثنى عن أبى الوليد الطيالسي عن محمد بن عمرو عن أبى سلمة عن أبى هريرة، فذكره بوصل الحديث. وقال الترمذي حسن صحيح غريب.
+    text:
+      fr: 'At-Tirmidhī l''a rapporté dans son Jāmiʿ, avec sa chaîne, d''Abū Hurayra, et le mentionna avec une chaîne reliée. At-Tirmidhī dit : bon, authentique, étrange.'
+      en: 'At-Tirmidhi reported it in his Jami'', with his chain, from Abu Hurayra, and mentioned it with a connected chain. At-Tirmidhi said: good, authentic, strange.'
+      id: 'At-Tirmidzi telah meriwayatkannya dalam Jami''-nya, dengan sanadnya, dari Abu Hurairah, dan menyebutkannya secara bersambung. At-Tirmidzi berkata: hasan sahih gharib.'
+  - kind: variant
+    folded: true
+    page: 289
+    quran_refs: []
+    text_ar: 'فأما الحديث الّذي قال الامام احمد حدثنا عبد الله بن محمد بن أبى شيبة ثنا محمد بن فضيل عن الوليد بن جميع عن أبى الطفيل. قال: لما قبض رسول الله ﷺ أرسلت فاطمة الى أبى بكر أأنت ورثت رسول الله أم أهله؟ فقال: لا بل أهله، فقالت فأين سهم رسول الله ﷺ؟ فقال أبو بكر إني سمعت رسول الله ﷺ يقول: «إن الله إذا أطعم نبيا طعمة ثم قبضه جعله للذي يقوم من بعده» فرأيت أن أرده على المسلمين. قالت فأنت وما سمعت من رسول الله ﷺ. وهكذا رواه أبو داود عن عثمان بن أبى شيبة عن محمد بن فضيل به. ففي لفظ هذا الحديث غرابة ونكارة، ولعله روى بمعنى ما فهمه بعض الرواة، وفيهم من فيه تشيع فليعلم ذلك. وأحسن ما فيه قولها أنت وما سمعت من رسول الله ﷺ، وهذا هو الصواب والمظنون بها، واللائق بأمرها وسيادتها وعلمها ودينها، رضي الله عنها، وكأنها سألته بعد هذا أن يجعل زوجها ناظرا على هذه الصدقة فلم يجبها إلى ذلك لما قدمناه، فتعتبت عليه بسبب ذلك وهي امرأة من بنات آدم تأسف كما يأسفون وليست بواجبة العصمة مع وجود نص رسول الله ﷺ، ومخالفة أبى بكر الصديق رضي الله عنها'
+    text:
+      fr: 'Quant au hadith où l''imam Aḥmad dit, avec sa chaîne, d''Abū aṭ-Ṭufayl : quand le Messager d''Allah ﷺ fut pris, Fāṭima envoya dire à Abū Bakr : « Est-ce toi qui as hérité du Messager d''Allah, ou sa famille ? » Il dit : « Non, plutôt sa famille. » Elle dit : « Où est donc la part du Messager d''Allah ﷺ ? » Abū Bakr dit : « J''ai entendu le Messager d''Allah ﷺ dire : "Quand Allah donne à un prophète une subsistance, puis le prend, Il en fait [la part] de celui qui se lève après lui." J''ai donc été d''avis de la rendre aux musulmans. » Elle dit : « À toi donc ce que tu as entendu du Messager d''Allah ﷺ. » C''est ainsi que l''a rapporté Abū Dāwūd, avec sa chaîne. Il y a dans les termes de ce hadith de l''étrangeté et du réprouvé. Peut-être a-t-il été rapporté selon le sens compris par certains rapporteurs, et il y a parmi eux qui penche vers le chiisme : que l''on sache cela.
+
+
+        Le mieux qu''il contient est sa parole à elle : « À toi ce que tu as entendu du Messager d''Allah ﷺ. » C''est ce qui est juste, ce que l''on pense d''elle, et ce qui convient à son rang, à sa noblesse, à sa science et à sa religion, qu''Allah l''agrée. Il semble qu''après cela elle lui demanda de faire de son époux le gérant de cette aumône, et qu''il ne le lui accorda pas, pour ce que nous avons dit. Elle lui en fit donc reproche. C''est une femme d''entre les filles d''Ādam : elle s''afflige comme ils s''affligent, et l''infaillibilité n''est pas nécessaire pour elle, alors qu''il y a le texte du Messager d''Allah ﷺ et le désaccord d''Abū Bakr aṣ-Ṣiddīq, qu''Allah l''agrée.'
+      en: 'As for the hadith in which Imam Ahmad said, with his chain, from Abu at-Tufayl: when the Messenger of Allah ﷺ was taken, Fatima sent to Abu Bakr: "Is it you who have inherited from the Messenger of Allah, or his family?" He said: "No, rather his family." She said: "Then where is the share of the Messenger of Allah ﷺ?" Abu Bakr said: "I heard the Messenger of Allah ﷺ say: ''When Allah gives a prophet a sustenance, then takes him, He makes it [the share] of the one who stands after him.'' So I judged that I should return it to the Muslims." She said: "Then to you what you heard from the Messenger of Allah ﷺ." This is how Abu Dawud reported it, with his chain. There is in the wording of this hadith something strange and objectionable. Perhaps it was reported according to the sense understood by some narrators, and among them is one who leans to Shiism: let that be known.
+
+
+        The best thing in it is her saying: "To you what you heard from the Messenger of Allah ﷺ." This is what is right, what is thought of her, and what befits her rank, her nobility, her knowledge and her religion, may Allah be pleased with her. It seems that after this she asked him to make her husband the manager of this charity, and he did not grant it to her, for what we have said. So she reproached him because of it. She is a woman of the daughters of Adam: she grieves as they grieve, and infallibility is not necessary in her, when there is the text of the Messenger of Allah ﷺ and the disagreement of Abu Bakr as-Siddiq, may Allah be pleased with him.'
+      id: 'Adapun hadis yang di dalamnya Imam Ahmad berkata, dengan sanadnya, dari Abu ath-Thufail: ketika Rasulullah ﷺ diwafatkan, Fathimah mengirim pesan kepada Abu Bakar: "Apakah engkau yang mewarisi Rasulullah, atau keluarganya?" Ia berkata: "Bukan, melainkan keluarganya." Fathimah berkata: "Lalu di mana bagian Rasulullah ﷺ?" Abu Bakar berkata: "Aku mendengar Rasulullah ﷺ bersabda: ''Sesungguhnya apabila Allah memberi makan seorang nabi dengan suatu rezeki kemudian mewafatkannya, Dia menjadikannya bagi orang yang berdiri sesudahnya.'' Maka aku berpendapat untuk mengembalikannya kepada kaum muslimin." Fathimah berkata: "Maka bagimu apa yang engkau dengar dari Rasulullah ﷺ." Demikianlah Abu Dawud meriwayatkannya, dengan sanadnya. Dalam lafaz hadis ini terdapat hal yang gharib dan mungkar. Barangkali ia diriwayatkan menurut makna yang dipahami sebagian perawi, dan di antara mereka ada yang cenderung kepada Syiah: hendaklah hal itu diketahui.
+
+
+        Yang terbaik di dalamnya adalah perkataannya: "Bagimu apa yang engkau dengar dari Rasulullah ﷺ." Inilah yang benar, yang disangkakan tentangnya, dan yang layak bagi kedudukannya, kemuliaannya, ilmunya dan agamanya, semoga Allah meridainya. Tampaknya setelah itu ia meminta kepadanya agar menjadikan suaminya pengurus sedekah ini, dan ia tidak mengabulkannya karena apa yang telah kami kemukakan. Maka ia mencelanya karena hal itu. Ia seorang perempuan dari putri-putri Adam: ia bersedih sebagaimana mereka bersedih, dan kemaksuman tidaklah wajib baginya, sedang ada nas Rasulullah ﷺ dan ketidaksetujuan Abu Bakar ash-Shiddiq, semoga Allah meridainya.'
+  - kind: text
+    folded: false
+    page: 289
+    quran_refs: []
+    text_ar: 'وقد روينا عن أبى بكر رضي الله عنه: أنه ترضى فاطمة وتلاينها قبل موتها فرضيت رضي الله عنها. قال الحافظ أبو بكر البيهقي: أنبأنا أبو عبد الله محمد بن يعقوب حدثنا محمد بن عبد الوهاب ثنا عبدان بن عثمان العتكيّ بنيسابور أنبأنا أبو حمزة عن إسماعيل بن أبى خالد عن الشعبي. قال: لما مرضت فاطمة أتاها أبو بكر الصديق فاستأذن عليها، فقال على يا فاطمة هذا أبو بكر يستأذن عليك؟ فقالت أتحب أن آذن له؟ قال نعم! فأذنت له فدخل عليها يترضاها فقال: والله ما تركت الدار والمال والأهل والعشيرة إلا ابتغاء مرضاة الله، ومرضاة رسوله، ومرضاتكم أهل البيت، ثم ترضاها حتى رضيت.'
+    text:
+      fr: 'Nous avons rapporté d''Abū Bakr, qu''Allah l''agrée, qu''il chercha à satisfaire Fāṭima et à l''adoucir avant sa mort, et qu''elle fut satisfaite, qu''Allah l''agrée. Le ḥāfiẓ Abū Bakr al-Bayhaqī dit, avec sa chaîne, d''ash-Shaʿbī : quand Fāṭima tomba malade, Abū Bakr aṣ-Ṣiddīq vint à elle et demanda la permission d''entrer. ʿAlī dit : « Ô Fāṭima, voici Abū Bakr qui demande la permission d''entrer auprès de toi. » Elle dit : « Aimes-tu que je la lui donne ? » Il dit : « Oui. » Elle la lui donna, et il entra auprès d''elle, cherchant à la satisfaire. Il dit : « Par Allah, je n''ai laissé la maison, les biens, la famille et le clan que pour rechercher la satisfaction d''Allah, la satisfaction de Son messager et votre satisfaction, gens de la maison. » Puis il chercha à la satisfaire jusqu''à ce qu''elle fût satisfaite.'
+      en: 'We have reported from Abu Bakr, may Allah be pleased with him, that he sought to satisfy Fatima and to soften her before her death, and that she was satisfied, may Allah be pleased with her. The hafiz Abu Bakr al-Bayhaqi said, with his chain, from ash-Sha''bi: when Fatima fell ill, Abu Bakr as-Siddiq came to her and asked leave to enter. ''Ali said: "O Fatima, here is Abu Bakr asking leave to enter to you." She said: "Would you like me to give him leave?" He said: "Yes." She gave him leave, and he went in to her, seeking to satisfy her. He said: "By Allah, I left home, wealth, family and clan only to seek the pleasure of Allah, the pleasure of His messenger and your pleasure, people of the house." Then he sought to satisfy her until she was satisfied.'
+      id: 'Telah kami riwayatkan dari Abu Bakar, semoga Allah meridainya, bahwa ia berusaha membuat rida Fathimah dan melunakkannya sebelum wafatnya, dan ia pun rida, semoga Allah meridainya. Al-Hafizh Abu Bakar al-Baihaqi berkata, dengan sanadnya, dari asy-Sya''bi: ketika Fathimah sakit, Abu Bakar ash-Shiddiq datang kepadanya dan meminta izin masuk. ''Ali berkata: "Wahai Fathimah, ini Abu Bakar meminta izin masuk kepadamu." Ia berkata: "Apakah engkau suka aku mengizinkannya?" Ia berkata: "Ya." Maka ia mengizinkannya, lalu ia masuk menemuinya untuk membuatnya rida. Ia berkata: "Demi Allah, aku tidak meninggalkan rumah, harta, keluarga dan kerabat kecuali untuk mencari keridaan Allah, keridaan Rasul-Nya dan keridaan kalian, wahai Ahlul Bait." Kemudian ia berusaha membuatnya rida hingga ia rida.'
+  - kind: text
+    folded: false
+    page: 289
+    quran_refs: []
+    text_ar: 'وهذا إسناد جيد قوى، والظاهر أن عامر الشعبي سمعه من عليّ، أو ممن سمعه من على، وقد اعترف علماء أهل البيت بصحة ما حكم به أبو بكر في ذلك. قال الحافظ البيهقي أنبأنا محمد ابن عبد الله الحافظ حدثنا أبو عبد الله الصفار ثنا إسماعيل بن إسحاق القاضي ثنا نصر بن على ثنا ابن داود عن فضيل بن مرزوق. قال قال زيد بن على بن الحسين بن على بن أبى طالب: أما أنا فلو كنت مكان أبى بكر لحكمت بما حكم به أبو بكر في فدك.'
+    text:
+      fr: 'Cette chaîne est bonne et forte. Il est apparent que ʿĀmir ash-Shaʿbī l''entendit de ʿAlī, ou de quelqu''un qui l''entendit de ʿAlī. Les savants des gens de la maison ont reconnu la justesse de ce qu''Abū Bakr jugea en cela. Le ḥāfiẓ al-Bayhaqī dit, avec sa chaîne, de Fuḍayl ibn Marzūq : Zayd ibn ʿAlī ibn al-Ḥusayn ibn ʿAlī ibn Abī Ṭālib dit : « Quant à moi, si j''avais été à la place d''Abū Bakr, j''aurais jugé comme Abū Bakr jugea pour Fadak. »'
+      en: 'This chain is good and strong. It is apparent that ''Amir ash-Sha''bi heard it from ''Ali, or from someone who heard it from ''Ali. The scholars of the people of the house have acknowledged the correctness of what Abu Bakr judged in this. The hafiz al-Bayhaqi said, with his chain, from Fudayl ibn Marzuq: Zayd ibn ''Ali ibn al-Husayn ibn ''Ali ibn Abi Talib said: "As for me, had I been in the place of Abu Bakr, I would have judged as Abu Bakr judged about Fadak."'
+      id: 'Sanad ini baik dan kuat. Yang tampak, ''Amir asy-Sya''bi mendengarnya dari ''Ali, atau dari orang yang mendengarnya dari ''Ali. Para ulama Ahlul Bait telah mengakui benarnya apa yang diputuskan Abu Bakar dalam hal itu. Al-Hafizh al-Baihaqi berkata, dengan sanadnya, dari Fudhail bin Marzuq: Zaid bin ''Ali bin al-Husain bin ''Ali bin Abi Thalib berkata: "Adapun aku, seandainya aku berada di tempat Abu Bakar, tentu aku memutuskan sebagaimana Abu Bakar memutuskan tentang Fadak."'
+  - kind: hadith
+    folded: true
+    page: 290
+    quran_refs:
+    - '27:16'
+    - 19:5-6
+    - '27:16'
+    - '27:16'
+    - '27:16'
+    text_ar: '§فصل§ وقد تكلمت الرافضة في هذا المقام بجهل، وتكلفوا ما لا علم لهم به، وكذبوا بما لم يحيطوا بعلمه، ولما يأتهم تأويله، وأدخلوا أنفسهم فيما لا يعنيهم، وحاول بعضهم أن يرد خبر أبى بكر رضي الله عنه فيما ذكرناه بأنه مخالف للقرآن حيث يقول الله تعالى ﴿وَوَرِثَ سُلَيْمانُ داوُدَ﴾ الآية. وحيث قال تعالى إخبارا عن زكريا أنه قال: ﴿فَهَبْ لِي مِنْ لَدُنْكَ وَلِيًّا * يَرِثُنِي وَيَرِثُ مِنْ آلِ يَعْقُوبَ وَاِجْعَلْهُ رَبِّ رَضِيًّا﴾. واستدلالهم بهذا باطل من وجوه، أحدها أن قوله: ﴿وَوَرِثَ سُلَيْمانُ داوُدَ﴾ إنما يعنى بذلك في الملك والنبوة، أي جعلناه قائما بعده فيما كان يليه من الملك وتدبير الرعايا، والحكم بين بنى إسرائيل، وجعلناه نبيا كريما كأبيه وكما جمع لأبيه الملك والنبوة كذلك جعل ولده بعده، وليس المراد بهذا وراثة المال لأن داود كما ذكره كثير من المفسرين كان له أولاد كثيرون يقال مائة، فلم اقتصر على ذكر سليمان من بينهم لو كان المراد وراثة المال؟ إنما المراد وراثة القيام بعده في النبوة والملك، ولهذا قال: ﴿وَوَرِثَ سُلَيْمانُ داوُدَ﴾ وقال: ﴿يا أَيُّهَا النّاسُ عُلِّمْنا مَنْطِقَ الطَّيْرِ وَأُوتِينا مِنْ كُلِّ شَيْءٍ إِنَّ هذا لَهُوَ الْفَضْلُ الْمُبِينُ﴾ وما بعدها من الآيات. وقد أشبعنا الكلام على هذا في كتابنا التفسير بما فيه كفاية ولله الحمد والمنة كثيرا.'
+    text:
+      fr: '§Section§
+
+
+        Les Rāfiḍa ont parlé sur ce point avec ignorance, se sont chargés de ce dont ils n''avaient pas la science, ont démenti ce qu''ils n''embrassaient pas de leur science et dont l''interprétation ne leur était pas encore venue, et se sont mêlés de ce qui ne les regardait pas. Certains d''entre eux ont tenté de rejeter la nouvelle d''Abū Bakr, qu''Allah l''agrée, que nous avons mentionnée, parce qu''elle contredirait le Coran, là où Allah le Très-Haut dit : « Et Sulaymān hérita de Dāwūd… », le verset, et là où Il dit, informant au sujet de Zakariyyā, que celui-ci dit : « Donne-moi donc, de Ta part, un successeur qui hérite de moi et hérite de la famille de Yaʿqūb, et fais qu''il soit agréé, ô Seigneur. »
+
+
+        Leur argument est vain par plusieurs aspects. Le premier : Sa parole « Et Sulaymān hérita de Dāwūd » ne vise que la royauté et la prophétie. C''est-à-dire : Nous l''avons établi après lui dans ce dont il avait la charge : la royauté, la conduite des sujets et le jugement entre les Banū Isrāʾīl, et Nous avons fait de lui un noble prophète comme son père. De même qu''Il réunit pour son père la royauté et la prophétie, de même Il le fit pour son enfant après lui. On n''y vise pas l''héritage des biens, car Dāwūd, comme l''ont mentionné beaucoup d''exégètes, avait de nombreux enfants, cent, dit-on. Pourquoi donc Se serait-Il borné à mentionner Sulaymān parmi eux, si l''on visait l''héritage des biens ? On vise seulement l''héritage de se tenir après lui dans la prophétie et la royauté. C''est pourquoi Il dit : « Et Sulaymān hérita de Dāwūd », et : « Ô gens, on nous a enseigné le langage des oiseaux, et il nous a été donné de toute chose. C''est là, vraiment, la grâce évidente », et les versets qui suivent. Nous avons traité cela pleinement, et de façon suffisante, dans notre livre, le Tafsīr. À Allah la louange et la grâce, abondamment.'
+      en: '§Section§
+
+
+        The Rafida have spoken on this point with ignorance, have taken on themselves what they had no knowledge of, have denied what they did not encompass in knowledge and whose interpretation had not yet come to them, and have meddled in what did not concern them. Some of them have tried to reject the report of Abu Bakr, may Allah be pleased with him, that we have mentioned, because it would contradict the Quran, where Allah the Most High says: "And Sulayman was heir to Dawud…", the verse, and where He says, informing about Zakariyya, that he said: "So give me, from Yourself, a successor who will inherit from me and inherit from the family of Ya''qub, and make him, O Lord, well-pleasing."
+
+
+        Their argument is void in several ways. The first: His saying "And Sulayman was heir to Dawud" means only kingship and prophethood. That is: We established him after him in what he had charge of: kingship, the management of the subjects and judging between Banu Isra''il, and We made him a noble prophet like his father. Just as He joined kingship and prophethood for his father, so He did for his child after him. The inheritance of wealth is not meant by it, for Dawud, as many exegetes have mentioned, had many children, a hundred, it is said. Why then would He have confined Himself to mentioning Sulayman among them, if the inheritance of wealth were meant? What is meant is only the inheritance of standing after him in prophethood and kingship. That is why He said: "And Sulayman was heir to Dawud", and: "O people, we have been taught the speech of the birds, and we have been given of everything. This is indeed the clear favour", and the verses after it. We have treated this fully, and sufficiently, in our book, the Tafsir. To Allah be praise and favor, abundantly.'
+      id: '§Pasal§
+
+
+        Kaum Rafidhah telah berbicara dalam hal ini dengan kebodohan, membebani diri dengan apa yang tidak mereka ketahui, mendustakan apa yang tidak mereka jangkau ilmunya dan belum datang kepada mereka takwilnya, dan memasukkan diri ke dalam apa yang bukan urusan mereka. Sebagian mereka berusaha menolak kabar Abu Bakar, semoga Allah meridainya, yang telah kami sebutkan, dengan alasan bertentangan dengan al-Qur''an, di mana Allah Ta''ala berfirman: "Dan Sulaiman mewarisi Dawud…", ayat itu, dan di mana Dia berfirman mengabarkan tentang Zakariyya bahwa ia berkata: "Maka berilah aku dari sisi-Mu seorang penerus yang mewarisiku dan mewarisi dari keluarga Ya''qub, dan jadikanlah ia, ya Tuhanku, seorang yang diridai."
+
+
+        Dalil mereka dengan ini batil dari beberapa segi. Pertama: firman-Nya "Dan Sulaiman mewarisi Dawud" hanya bermaksud kerajaan dan kenabian. Yakni: Kami menjadikannya berdiri sesudahnya dalam apa yang diurusnya, berupa kerajaan, pengaturan rakyat dan pemutusan hukum di antara Bani Israil, dan Kami menjadikannya nabi yang mulia seperti ayahnya. Sebagaimana Dia menghimpun kerajaan dan kenabian bagi ayahnya, demikian pula Dia menjadikannya bagi anaknya sesudahnya. Yang dimaksud bukanlah pewarisan harta, karena Dawud, sebagaimana disebutkan banyak ahli tafsir, mempunyai banyak anak, dikatakan seratus. Lalu mengapa hanya Sulaiman yang disebutkan di antara mereka, seandainya yang dimaksud pewarisan harta? Yang dimaksud hanyalah pewarisan kedudukan sesudahnya dalam kenabian dan kerajaan. Karena itu Dia berfirman: "Dan Sulaiman mewarisi Dawud", dan: "Wahai manusia, kami telah diajari bahasa burung dan kami diberi dari segala sesuatu. Sungguh inilah karunia yang nyata", dan ayat-ayat sesudahnya. Kami telah membahas hal ini dengan tuntas dan mencukupi dalam kitab kami, at-Tafsir. Bagi Allah segala puji dan karunia yang banyak.'
+  - kind: hadith
+    folded: true
+    page: 290
+    quran_refs:
+    - 19:1-6
+    text_ar: 'وأما قصة زكريا فإنه عليه السلام من الأنبياء الكرام، والدنيا كانت عنده أحقر من أن يسأل الله ولدا ليرثه في ماله، كيف؟ وإنما كان نجارا يأكل من كسب يده كما رواه البخاري، ولم يكن ليدخر منها فوق قوته حتى يسأل الله ولدا يرث عنه ماله - أن لو كان له مال - وإنما سأل ولدا صالحا يرثه في النبوة والقيام بمصالح بنى إسرائيل، وحملهم على السداد. ولهذا قال تعالى: ﴿كهيعص * ذِكْرُ رَحْمَتِ رَبِّكَ عَبْدَهُ زَكَرِيّا * إِذْ نادى رَبَّهُ نِداءً خَفِيًّا، * قالَ رَبِّ إِنِّي وَهَنَ الْعَظْمُ مِنِّي وَاِشْتَعَلَ الرَّأْسُ شَيْباً وَلَمْ أَكُنْ بِدُعائِكَ رَبِّ شَقِيًّا، * وَإِنِّي خِفْتُ الْمَوالِيَ مِنْ وَرائِي وَكانَتِ اِمْرَأَتِي عاقِراً فَهَبْ لِي مِنْ لَدُنْكَ وَلِيًّا، * يَرِثُنِي وَيَرِثُ مِنْ آلِ يَعْقُوبَ وَاِجْعَلْهُ رَبِّ رَضِيًّا﴾ القصة بتمامها. فقال وليا يرثني ويرث من آل يعقوب، يعنى النبوة كما قررنا ذلك في التفسير ولله الحمد والمنة. وقد تقدم في رواية أبى سلمة عن أبى هريرة عن أبى بكر. أن رسول الله ﷺ قال: «النبي لا يورث» وهذا اسم جنس يعم كل الأنبياء وقد حسنه الترمذي. وفي الحديث الآخر «نحن معشر الأنبياء لا نورث». والوجه الثاني: أن رسول الله ﷺ قد خص من بين الأنبياء بأحكام لا يشاركونه فيها كما سنعقد له بابا مفردا في آخر السيرة إن شاء الله، فلو قدر أن غيره من الأنبياء يورثون - وليس الأمر كذلك - لكان ما رواه من ذكرنا من الصحابة الذين منهم الأئمة الأربعة، أبو بكر وعمر وعثمان وعلى مبينا لتخصيصه بهذا الحكم دون ما سواه.'
+    text:
+      fr: 'Quant à l''histoire de Zakariyyā, sur lui la paix, il est des nobles prophètes, et ce monde était trop méprisable à ses yeux pour qu''il demandât à Allah un enfant qui hérite de ses biens. Et comment ? Il n''était qu''un charpentier, qui mangeait du gain de sa main, comme l''a rapporté al-Bukhārī, et il n''en épargnait pas au-delà de sa subsistance, au point de demander à Allah un enfant qui hérite de lui ses biens, à supposer qu''il eût des biens. Il demanda seulement un enfant vertueux qui hérite de lui la prophétie et la charge des intérêts des Banū Isrāʾīl, et qui les mène à la droiture. C''est pourquoi le Très-Haut dit : « Kāf Hā Yā ʿAyn Ṣād. {Mention de la miséricorde de ton Seigneur envers Son serviteur Zakariyyā, quand il appela son Seigneur d''un appel discret. Il dit : ô Seigneur, mes os se sont affaiblis et ma tête s''est embrasée de cheveux blancs, et jamais, en T''invoquant, ô Seigneur, je n''ai été malheureux. Je crains mes proches après moi, et ma femme est stérile. Donne-moi donc, de Ta part, un successeur qui hérite de moi et hérite de la famille de Yaʿqūb, et fais qu''il soit agréé, ô Seigneur} » L''histoire en entier. Il dit donc : un successeur qui hérite de moi et hérite de la famille de Yaʿqūb, c''est-à-dire la prophétie, comme nous l''avons établi dans le Tafsīr. À Allah la louange et la grâce. Il a précédé, dans la version d''Abū Salama, d''Abū Hurayra, d''Abū Bakr, que le Messager d''Allah ﷺ dit : « On n''hérite pas du prophète. » C''est un nom de genre, qui embrasse tous les prophètes. At-Tirmidhī l''a déclaré bon. Et dans l''autre hadith : « Nous, l''assemblée des prophètes, on n''hérite pas de nous. »
+
+
+        Le deuxième aspect : le Messager d''Allah ﷺ a été distingué, parmi les prophètes, par des règles qu''ils ne partagent pas avec lui, comme nous y consacrerons un chapitre à part à la fin de la Sira, si Allah le veut. À supposer que l''on hérite des autres prophètes, et il n''en est pas ainsi, ce qu''ont rapporté les Compagnons que nous avons mentionnés, dont les quatre imams, Abū Bakr, ʿUmar, ʿUthmān et ʿAlī, montrerait que cette règle lui est propre, à l''exclusion des autres.'
+      en: 'As for the story of Zakariyya, peace be upon him, he is one of the noble prophets, and this world was too contemptible in his eyes for him to ask Allah for a child to inherit his wealth. And how? He was only a carpenter, who ate from the earning of his hand, as al-Bukhari reported, and he did not save from it beyond his sustenance, so as to ask Allah for a child who would inherit his wealth from him, supposing that he had wealth. He only asked for a righteous child who would inherit from him prophethood and the care of the interests of Banu Isra''il, and lead them to rightness. That is why the Most High said: "Kaf Ha Ya ''Ayn Sad. {Mention of the mercy of your Lord to His servant Zakariyya, when he called to his Lord with a hidden call. He said: O Lord, my bones have weakened and my head has flared with white hair, and never, in calling on You, O Lord, have I been wretched. I fear my kinsmen after me, and my wife is barren. So give me, from Yourself, a successor who will inherit from me and inherit from the family of Ya''qub, and make him, O Lord, well-pleasing}" The story in full. So he said: a successor who will inherit from me and inherit from the family of Ya''qub, that is, prophethood, as we have established in the Tafsir. To Allah be praise and favor. There came before, in the version of Abu Salama, from Abu Hurayra, from Abu Bakr, that the Messenger of Allah ﷺ said: "The prophet is not inherited from." This is a generic noun, which embraces all the prophets. At-Tirmidhi declared it good. And in the other hadith: "We, the assembly of the prophets, are not inherited from."
+
+
+        The second way: the Messenger of Allah ﷺ was distinguished among the prophets by rulings that they do not share with him, as we shall devote to it a separate chapter at the end of the Sira, if Allah wills. Supposing that the other prophets were inherited from, and it is not so, what the Companions whom we mentioned have reported, among them the four imams, Abu Bakr, ''Umar, ''Uthman and ''Ali, would show that this ruling is particular to him and not to others.'
+      id: 'Adapun kisah Zakariyya, beliau ''alaihissalam termasuk nabi-nabi yang mulia, dan dunia terlalu hina di sisinya untuk ia memohon kepada Allah seorang anak yang mewarisi hartanya. Bagaimana mungkin? Ia hanyalah seorang tukang kayu yang makan dari hasil tangannya, sebagaimana diriwayatkan al-Bukhari, dan ia tidak menyimpan darinya lebih dari makanannya hingga memohon kepada Allah seorang anak yang mewarisi hartanya, seandainya ia mempunyai harta. Ia hanya memohon anak yang saleh yang mewarisinya dalam kenabian dan dalam mengurus kemaslahatan Bani Israil serta membawa mereka kepada kelurusan. Karena itu Allah Ta''ala berfirman: "Kaf Ha Ya ''Ain Shad. {Penyebutan rahmat Tuhanmu kepada hamba-Nya, Zakariyya, ketika ia menyeru Tuhannya dengan seruan yang lirih. Ia berkata: ya Tuhanku, sungguh tulangku telah lemah dan kepalaku telah menyala oleh uban, dan aku tidak pernah celaka dengan berdoa kepada-Mu, ya Tuhanku. Dan sungguh aku khawatir akan kerabatku sepeninggalku, sedang istriku mandul. Maka berilah aku dari sisi-Mu seorang penerus yang mewarisiku dan mewarisi dari keluarga Ya''qub, dan jadikanlah ia, ya Tuhanku, seorang yang diridai}" Kisah itu selengkapnya. Maka ia berkata: seorang penerus yang mewarisiku dan mewarisi dari keluarga Ya''qub, yakni kenabian, sebagaimana telah kami tetapkan dalam at-Tafsir. Bagi Allah segala puji dan karunia. Telah lalu dalam riwayat Abu Salamah, dari Abu Hurairah, dari Abu Bakar, bahwa Rasulullah ﷺ bersabda: "Nabi tidak diwarisi." Ini isim jenis yang mencakup semua nabi. At-Tirmidzi menghasankannya. Dan dalam hadis yang lain: "Kami, golongan para nabi, tidak diwarisi."
+
+
+        Segi kedua: Rasulullah ﷺ telah dikhususkan di antara para nabi dengan hukum-hukum yang tidak mereka miliki bersamanya, sebagaimana akan kami buat bab tersendiri pada akhir Sirah, insya Allah. Seandainya nabi-nabi lain diwarisi, dan perkaranya tidak demikian, maka apa yang diriwayatkan para sahabat yang telah kami sebutkan, di antaranya imam yang empat, Abu Bakar, ''Umar, ''Utsman dan ''Ali, menjelaskan bahwa hukum ini khusus baginya dan tidak bagi yang lain.'
+  - kind: discussion
+    folded: true
+    page: 291
+    quran_refs:
+    - 4:164
+    - 7:143
+    text_ar: 'والثالث: أنه يجب العمل بهذا الحديث والحكم بمقتضاه كما حكم به الخلفاء، واعترف بصحته العلماء، سواء كان من خصائصه أم لا. فإنه قال: «لا نورث ما تركناه صدقة» إذ يحتمل من حيث اللفظ أن يكون قوله عليه السلام «ما تركنا صدقة» أن يكون خبرا عن حكمه أو حكم سائر الأنبياء معه على ما تقدم وهو الظاهر، ويحتمل أن يكون إنشاء وصيته كأنه يقول لا نورث لأن جميع ما تركناه صدقة، ويكون تخصيصه من حيث جواز جعله ماله كله صدقة، والاحتمال الأول أظهر. وهو الّذي سلكه الجمهور. وقد يقوى المعنى الثاني بما تقدم من حديث مالك وغيره عن أبى الزناد عن الأعرج عن أبى هريرة. أن رسول الله ﷺ قال: «لا تقتسم ورثتي دينارا، ما تركت بعد نفقة نسائي ومؤنة عاملي فهو صدقة» وهذا اللفظ مخرج في الصحيحين، وهو يرد تحريف من قال من الجهلة من طائفة الشيعة في رواية هذا الحديث ما تركنا صدقة بالنصب، جعل - ما - نافية، فكيف يصنع بأول الحديث وهو قوله لا نورث؟! وبهذه الرواية «ما تركت بعد نفقة نسائي ومؤنة عاملي فهو صدقة» وما شأن هذا إلا كما حكى عن بعض المعتزلة أنه قرأ على شيخ من أهل السنة ﴿وَكَلَّمَ اللهُ مُوسى تَكْلِيماً﴾ بنصب الجلالة، فقال له الشيخ: ويحك كيف تصنع بقوله تعالى ﴿وَلَمّا جاءَ مُوسى لِمِيقاتِنا وَكَلَّمَهُ رَبُّهُ﴾ والمقصود أنه يجب العمل بقوله ﷺ «لا نورث ما تركنا صدقة» على كل تقدير احتمله اللفظ والمعنى فإنه مخصص لعموم آية الميراث، ومخرج له عليه السلام منها، إما وحده أو مع غيره من إخوانه الأنبياء عليه وعليهم الصلاة والسلام.'
+    text:
+      fr: 'Le troisième : il faut mettre ce hadith en pratique et juger selon ce qu''il implique, comme en ont jugé les califes et comme les savants en ont reconnu l''authenticité, qu''il soit de ses particularités ou non. Il dit en effet : « On n''hérite pas de nous ; ce que nous avons laissé est une aumône. » Il se peut, du point de vue de l''expression, que sa parole, sur lui la paix : « Ce que nous laissons est une aumône » soit une information sur sa règle, ou sur la règle des autres prophètes avec lui, selon ce qui a précédé, et c''est l''apparent. Et il se peut que ce soit l''énoncé de son testament, comme s''il disait : on n''hérite pas de nous, parce que tout ce que nous laissons est une aumône ; ce qui lui serait propre serait alors qu''il lui est permis de faire de tous ses biens une aumône. La première possibilité est plus apparente, et c''est la voie qu''a suivie la majorité. Le second sens peut être renforcé par ce qui a précédé, du hadith de Mālik et d''autres, avec sa chaîne, d''Abū Hurayra : le Messager d''Allah ﷺ dit : « Mes héritiers ne se partageront pas de dinar. Ce que je laisse, après la dépense de mes femmes et l''entretien de mon intendant, est une aumône. »
+
+
+        Cette formulation est rapportée dans les deux Ṣaḥīḥ. Elle réfute l''altération de ceux des ignorants du groupe des chiites qui ont dit, en rapportant ce hadith, « ce que nous laissons, aumône » à l''accusatif, faisant de « mā » une négation [nous n''avons pas laissé d''aumône]. Que fait-il alors du début du hadith, qui est sa parole : « On n''hérite pas de nous » ? Et de cette version : « Ce que je laisse, après la dépense de mes femmes et l''entretien de mon intendant, est une aumône » ? Il n''en est de cela que comme de ce que l''on raconte d''un muʿtazilite, qui lut devant un maître des gens de la Sunna : « Et Allah parla à Mūsā, de vive parole », en mettant le nom d''Allah à l''accusatif [c''est-à-dire : Mūsā parla à Allah]. Le maître lui dit : « Malheur à toi ! Que fais-tu de la parole du Très-Haut : « Et quand Mūsā vint au temps que Nous avions fixé et que son Seigneur lui parla » ? » Ce que l''on vise est qu''il faut mettre en pratique sa parole ﷺ : « On n''hérite pas de nous ; ce que nous laissons est une aumône », selon toute hypothèse que supportent l''expression et le sens. Car elle restreint la portée générale du verset de l''héritage et l''en fait sortir, sur lui la paix, soit seul, soit avec d''autres de ses frères les prophètes, sur lui et sur eux la prière et la paix.'
+      en: 'The third: this hadith must be acted on and judged by according to what it implies, as the caliphs judged by it and as the scholars acknowledged its authenticity, whether it is one of his particularities or not. For he said: "We are not inherited from; what we have left is charity." It is possible, as regards the expression, that his saying, peace be upon him: "What we leave is charity" is information about his ruling, or about the ruling of the other prophets with him, according to what came before, and that is the apparent sense. And it is possible that it is the declaration of his testament, as if he were saying: we are not inherited from, because all that we leave is charity; what would be particular to him would then be that it is allowed for him to make all his wealth a charity. The first possibility is more apparent, and it is the way that the majority followed. The second sense may be strengthened by what came before, from the hadith of Malik and others, with his chain, from Abu Hurayra: the Messenger of Allah ﷺ said: "My heirs will not divide among them a dinar. What I leave, after the expense of my wives and the upkeep of my steward, is charity."
+
+
+        This wording is recorded in the two Sahihs. It refutes the distortion of those of the ignorant of the Shia party who said, in reporting this hadith, "what we leave, charity" in the accusative, making "ma" a negation [we have not left charity]. What then does he do with the beginning of the hadith, which is his saying: "We are not inherited from"? And with this version: "What I leave, after the expense of my wives and the upkeep of my steward, is charity"? This is only like what is told of a Mu''tazilite, who read before a master of the people of the Sunna: "And Allah spoke to Musa, in direct speech", putting the name of Allah in the accusative [that is: Musa spoke to Allah]. The master said to him: "Woe to you! What do you do with the saying of the Most High: ''And when Musa came at the time We had set and his Lord spoke to him''?" What is meant is that his saying ﷺ: "We are not inherited from; what we leave is charity" must be acted on, under every supposition that the expression and the meaning bear. For it restricts the general scope of the verse of inheritance and takes him out of it, peace be upon him, either alone or with others of his brothers the prophets, upon him and upon them be prayer and peace.'
+      id: 'Ketiga: wajib mengamalkan hadis ini dan memutuskan menurut kandungannya, sebagaimana para khalifah memutuskan dengannya dan para ulama mengakui kesahihannya, baik ia termasuk kekhususannya maupun tidak. Sebab beliau bersabda: "Kami tidak diwarisi; apa yang telah kami tinggalkan adalah sedekah." Dari segi lafaz, mungkin sabdanya ''alaihissalam: "Apa yang kami tinggalkan adalah sedekah" merupakan kabar tentang hukumnya, atau hukum para nabi lainnya bersamanya, menurut yang telah lalu, dan itulah yang tampak. Dan mungkin pula ia merupakan pernyataan wasiatnya, seakan-akan beliau bersabda: kami tidak diwarisi karena semua yang kami tinggalkan adalah sedekah; maka kekhususannya adalah dari segi bolehnya beliau menjadikan seluruh hartanya sedekah. Kemungkinan pertama lebih tampak, dan itulah jalan yang ditempuh mayoritas. Makna kedua dapat dikuatkan dengan yang telah lalu dari hadis Malik dan lainnya, dengan sanadnya, dari Abu Hurairah: Rasulullah ﷺ bersabda: "Ahli warisku tidak akan membagi-bagi dinar. Apa yang aku tinggalkan, setelah nafkah istri-istriku dan biaya pengurusku, adalah sedekah."
+
+
+        Lafaz ini dikeluarkan dalam kedua Shahih. Ia membantah penyelewengan orang-orang bodoh dari golongan Syiah yang meriwayatkan hadis ini dengan "apa yang kami tinggalkan, sedekah" dalam bentuk nashab, dengan menjadikan "ma" sebagai penafian [kami tidak meninggalkan sedekah]. Lalu apa yang diperbuatnya dengan awal hadis, yaitu sabdanya: "Kami tidak diwarisi"? Dan dengan riwayat ini: "Apa yang aku tinggalkan, setelah nafkah istri-istriku dan biaya pengurusku, adalah sedekah"? Keadaan ini tidak lain seperti yang dikisahkan tentang seorang Muktazilah yang membaca di hadapan seorang syekh Ahlus Sunnah: "Dan Allah berbicara kepada Musa secara langsung", dengan menashabkan nama Allah [yakni: Musa berbicara kepada Allah]. Syekh itu berkata kepadanya: "Celaka engkau! Apa yang engkau perbuat dengan firman Allah Ta''ala: ''Dan ketika Musa datang pada waktu yang Kami tentukan dan Tuhannya berbicara kepadanya''?" Yang dimaksud adalah wajib mengamalkan sabdanya ﷺ: "Kami tidak diwarisi; apa yang kami tinggalkan adalah sedekah", menurut setiap kemungkinan yang dikandung lafaz dan makna. Sebab ia mengkhususkan keumuman ayat waris dan mengeluarkan beliau ''alaihissalam darinya, baik sendirian maupun bersama saudara-saudaranya para nabi, atasnya dan atas mereka salawat dan salam.'
+  quiz:
+  - block: 0
+    question:
+      ar: على من وعد أبو بكر أن ينفق؟
+      fr: Pour qui Abū Bakr promit-il de dépenser ?
+      en: On whom did Abu Bakr promise to spend?
+      id: Kepada siapa Abu Bakar berjanji memberi nafkah?
+    options:
+      ar:
+      - من كان النبي ﷺ ينفق عليهم
+      - قومه وحدهم
+      - ملوك الشام
+      - شعراء العرب
+      fr:
+      - Ceux pour qui dépensait le Prophète ﷺ
+      - Son seul clan
+      - Les rois du Shām
+      - Les poètes des Arabes
+      en:
+      - Those on whom the Prophet ﷺ spent
+      - His own clan only
+      - The kings of Sham
+      - The poets of the Arabs
+      id:
+      - Mereka yang dahulu dinafkahi Nabi ﷺ
+      - Kaumnya saja
+      - Raja-raja Syam
+      - Para penyair Arab
+  - block: 3
+    question:
+      ar: كيف انتهت زيارة أبي بكر لفاطمة في مرضها؟
+      fr: Comment s'acheva la visite d'Abū Bakr à Fāṭima malade ?
+      en: How did Abu Bakr's visit to Fatima in her illness end?
+      id: Bagaimana berakhirnya kunjungan Abu Bakar kepada Fathimah yang sakit?
+    options:
+      ar:
+      - رضيت عنه
+      - لم يؤذن له
+      - خرج غاضبا
+      - لم تكلمه
+      fr:
+      - Elle fut satisfaite
+      - On ne lui permit pas d'entrer
+      - Il sortit en colère
+      - Elle ne lui parla pas
+      en:
+      - She was satisfied
+      - He was not given leave to enter
+      - He left angry
+      - She did not speak to him
+      id:
+      - Fathimah rida
+      - Ia tidak diizinkan masuk
+      - Ia keluar dengan marah
+      - Fathimah tidak berbicara kepadanya
+  - block: 4
+    question:
+      ar: ماذا قال زيد بن علي عن حكم أبي بكر في فدك؟
+      fr: Que dit Zayd ibn ʿAlī du jugement d'Abū Bakr sur Fadak ?
+      en: What did Zayd ibn 'Ali say of Abu Bakr's judgment about Fadak?
+      id: Apa kata Zaid bin 'Ali tentang keputusan Abu Bakar mengenai Fadak?
+    options:
+      ar:
+      - لو كنت مكانه لحكمت بمثله
+      - لا أعلم عنه شيئا
+      - كان ينبغي أن يؤخره
+      - الحكم فيه لعثمان
+      fr:
+      - À sa place, il aurait jugé de même
+      - Il n'en savait rien
+      - Il aurait fallu le retarder
+      - C'était à ʿUthmān d'en juger
+      en:
+      - In his place, he would have judged the same
+      - He knew nothing of it
+      - It should have been delayed
+      - It was for 'Uthman to judge
+      id:
+      - Di tempatnya, ia akan memutuskan yang sama
+      - Ia tidak tahu apa-apa tentangnya
+      - Seharusnya ditunda
+      - Itu hak 'Utsman untuk memutuskan
