@@ -1050,6 +1050,7 @@ vous avez lu. Chapitres disponibles :
 57. **Le siège du Fossé et la défaite des Coalisés** (10 épisodes) : les Banū Qurayẓa rompent le pacte, ʿAlī et ʿAmr, Nuʿaym, Ḥudhayfa.
 58. **Les Banū Qurayẓa** (5 épisodes) : l'ordre de Gabriel, le siège, le repentir d'Abū Lubāba, le jugement de Saʿd.
 59. **La mort de Saʿd ibn Muʿādh** (3 épisodes) : le martyre, le Trône qui s'ébranle, les élégies.
+60. **Les poèmes du Fossé et de Qurayẓa** (4 épisodes) : Ḍirār, Kaʿb ibn Mālik, Ḥassān ibn Thābit.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

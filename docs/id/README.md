@@ -1038,6 +1038,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 57. **Pengepungan Khandaq dan kekalahan al-Ahzab** (10 episode): Bani Quraizhah melanggar perjanjian, 'Ali dan 'Amr, Nu'aim, Hudzaifah.
 58. **Bani Quraizhah** (5 episode): perintah Jibril, pengepungan, tobat Abu Lubabah, keputusan Sa'd.
 59. **Wafatnya Sa'd bin Mu'adz** (3 episode): kesyahidan, 'Arasy yang berguncang, syair duka.
+60. **Syair Khandaq dan Quraizhah** (4 episode): Dhirar, Ka'b bin Malik, Hassan bin Tsabit.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

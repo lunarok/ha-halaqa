@@ -1,0 +1,1286 @@
+format: halaqa-sira/1
+chapter:
+  id: poemesfosse
+  order: 60
+  title:
+    ar: أشعار الخندق وبني قريظة
+    fr: Les poèmes du Fossé et de Qurayẓa
+    en: The poems of the Trench and Qurayza
+    id: Syair Khandaq dan Quraizhah
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 4, p. 131-137, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: poemesfosse.01
+  title:
+    ar: ضرار وكعب بن مالك
+    fr: Ḍirār et Kaʿb ibn Mālik
+    en: Dirar and Ka'b ibn Malik
+    id: Dhirar dan Ka'b bin Malik
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 131
+    quran_refs: []
+    text_ar: '§فصل فيما قيل من الاشعار في الخندق وبنى قريظة§ قال البخاري: حدّثنا حجاج بن منهال حدّثنا شعبة حدّثنا عدي بن ثابت أنه سمع البراء ابن عازب قال قال النبي ﷺ لحسان: اهجهم أو هاجهم وجبريل معك. قال البخاري: وزاد إبراهيم بن طهمان عن الشيباني عن عدي بن ثابت عن البراء بن عازب قال قال النبي ﷺ يوم قريظة لحسان بن ثابت: أهج المشركين فان جبريل معك. وقد رواه البخاري أيضا ومسلم والنسائي من طرق عن شعبة بدون الزيادة التي ذكرها البخاري يوم بنى قريظة. قال ابن إسحاق رحمه الله: وقال ضرار بن الخطاب بن مرداس أخو بنى محارب بن فهر في يوم الخندق (قلت: وذلك قبل إسلامه):'
+    text:
+      fr: '§Section sur les poèmes dits au sujet du Fossé et des Banū Qurayẓa§
+
+
+        Al-Bukhārī dit, avec sa chaîne, d''al-Barāʾ ibn ʿĀzib, qui dit : le Prophète ﷺ dit à Ḥassān : « Fais leur satire », ou : « réponds à leur satire, et Gabriel est avec toi. » Al-Bukhārī dit : Ibrāhīm ibn Ṭahmān a ajouté, avec sa chaîne, d''al-Barāʾ ibn ʿĀzib, qui dit : le Prophète ﷺ dit à Ḥassān ibn Thābit, le jour de Qurayẓa : « Fais la satire des polythéistes, car Gabriel est avec toi. » Al-Bukhārī l''a rapporté aussi, ainsi que Muslim et an-Nasāʾī, par des voies venant de Shuʿba, sans l''ajout mentionné par al-Bukhārī : le jour des Banū Qurayẓa.
+
+
+        Ibn Isḥāq, qu''Allah lui fasse miséricorde, dit : et Ḍirār ibn al-Khaṭṭāb ibn Mirdās, l''un des Banū Muḥārib ibn Fihr, dit au sujet du jour du Fossé (je dis : c''était avant son islam) :'
+      en: '§Section on the poems said about the Trench and the Banu Qurayza§
+
+
+        Al-Bukhari said, with his chain, from al-Bara'' ibn ''Azib, who said: the Prophet ﷺ said to Hassan: "Satirize them", or: "answer their satire, and Gabriel is with you." Al-Bukhari said: Ibrahim ibn Tahman added, with his chain, from al-Bara'' ibn ''Azib, who said: the Prophet ﷺ said to Hassan ibn Thabit on the day of Qurayza: "Satirize the polytheists, for Gabriel is with you." Al-Bukhari reported it also, as did Muslim and an-Nasa''i, by ways from Shu''ba, without the addition that al-Bukhari mentioned: the day of the Banu Qurayza.
+
+
+        Ibn Ishaq, may Allah have mercy on him, said: and Dirar ibn al-Khattab ibn Mirdas, one of the Banu Muharib ibn Fihr, said about the day of the Trench (I say: that was before his Islam):'
+      id: '§Bagian tentang syair-syair yang diucapkan mengenai Khandaq dan Bani Quraizhah§
+
+
+        Al-Bukhari berkata, dengan sanadnya, dari al-Bara'' bin ''Azib, yang berkata: Nabi ﷺ berkata kepada Hassan: "Sindirlah mereka", atau: "balaslah sindiran mereka, dan Jibril bersamamu." Al-Bukhari berkata: Ibrahim bin Thahman menambahkan, dengan sanadnya, dari al-Bara'' bin ''Azib, yang berkata: Nabi ﷺ berkata kepada Hassan bin Tsabit pada hari Quraizhah: "Sindirlah kaum musyrik, karena Jibril bersamamu." Al-Bukhari juga meriwayatkannya, demikian pula Muslim dan an-Nasa''i, dari beberapa jalan dari Syu''bah, tanpa tambahan yang disebutkan al-Bukhari: hari Bani Quraizhah.
+
+
+        Ibnu Ishaq, semoga Allah merahmatinya, berkata: dan Dhirar bin al-Khaththab bin Mirdas, salah seorang Bani Muharib bin Fihr, berkata tentang hari Khandaq (aku berkata: itu sebelum keislamannya):'
+  - kind: variant
+    folded: true
+    page: 131
+    quran_refs: []
+    text_ar: ومشفقة تظن بنا الظنونا / وقد قدنا عرندسة طحونا كأن زهاءها أحد إذا ما / بدت أركانه للناظرينا ترى الأبدان فيها مسبغات / على الابطال واليلب الحصينا وجردا كالقداح مسوّمات / نؤمّ بها الغواة الخاطئينا كأنهم إذا صالوا وصلنا / بباب الخندقين مصافحونا أناس لا نرى فيهم رشيدا / وقد قالوا ألسنا راشدينا فأحجرنا هم شهرا كريتا / وكنا فوقهم كالقاهرينا نراوحهم ونغدو كل يوم / عليهم في السلاح مدجحينا بأيدينا صوارم مرهفات / نقدّ بها المفارق والشئونا كأنّ وميضهنّ معريات / إذا لاحت بأيدي مصلتينا وميض عقيقة لمعت بليل / ترى فيها العقائق مستبينا فلولا خندق كانوا لديه / لدمرنا عليهم أجمعينا ولكن حال دونهم وكانوا / به من خوفنا متعوذينا فان نرحل فانا قد تركنا / لدى أبياتكم سعدا رهينا إذا جن الظلام سمعت نوحا / على سعد يرجّعن الحنينا وسوف نزوركم عما قريب / كما زرناكم متوازرينا بجمع من كنانة غير عزل / كاسد الغاب إذ حمت العرينا
+    text:
+      fr: 'Une femme inquiète fait sur nous des conjectures, / alors que nous menions une armée puissante, broyeuse,
+
+
+        comme si sa masse était Uḥud, quand / ses flancs apparaissent à ceux qui regardent.
+
+
+        Tu y vois les cuirasses amples / sur les braves, et les solides boucliers de cuir,
+
+
+        et des chevaux à poil ras, comme des flèches, marqués, / avec lesquels nous visons les égarés fautifs.
+
+
+        Quand ils chargent et que nous chargeons, on dirait / qu''à la porte des deux fossés ils nous serrent la main,
+
+
+        des gens parmi lesquels nous ne voyons pas un homme droit, / alors qu''ils ont dit : ne sommes-nous pas droits ?
+
+
+        Nous les avons confinés un mois entier, / et nous étions au-dessus d''eux comme des dominateurs.
+
+
+        Soir et matin, chaque jour, nous allions / contre eux, en armes [le texte porte « mudajjaḥīnā », lire : mudajjajīnā], bardés de fer,
+
+
+        en nos mains des sabres tranchants, affilés, / dont nous fendons les raies des chevelures et les crânes,
+
+
+        comme si leur éclat, une fois dégainés, / quand ils brillent aux mains de ceux qui les tirent,
+
+
+        était l''éclat d''un éclair qui luit dans la nuit, / où tu vois nettement les éclairs.
+
+
+        N''eût été un fossé près duquel ils étaient, / nous les aurions détruits tous ensemble ;
+
+
+        mais il fit obstacle devant eux, et ils / y cherchaient refuge, par peur de nous.
+
+
+        Si nous partons, nous avons laissé, / près de vos demeures, Saʿd en gage.
+
+
+        Quand l''obscurité tombe, tu entends des lamentations / sur Saʿd, qui répètent la plainte.
+
+
+        Et nous vous visiterons sous peu, / comme nous vous avons visités, en nous épaulant,
+
+
+        avec une troupe de Kināna qui n''est pas sans armes, / comme les lions du fourré quand ils défendent le repaire.'
+      en: 'A worried woman makes conjectures about us, / when we were leading a mighty, crushing army,
+
+
+        as if its mass were Uhud, when / its flanks appear to those who look.
+
+
+        You see in it the ample coats of mail / upon the brave, and the solid shields of hide,
+
+
+        and short-haired horses, like arrows, marked, / with which we make for the erring sinners.
+
+
+        When they charge and we charge, it is as if / at the gate of the two trenches they were shaking our hands,
+
+
+        people among whom we see no right-minded man, / though they have said: are we not right-minded?
+
+
+        We confined them a whole month, / and we were above them like conquerors.
+
+
+        Evening and morning, every day, we went / against them, in arms [the text has "mudajjahina", read: mudajjajina], clad in steel,
+
+
+        in our hands cutting, sharpened swords, / with which we cleave the partings of hair and the skulls,
+
+
+        as if their gleam, once bared, / when they flash in the hands of those who draw them,
+
+
+        were the gleam of a lightning that shone in the night, / in which you see the flashes clearly.
+
+
+        Were it not for a trench that they were by, / we would have destroyed them all together;
+
+
+        but it stood as a barrier before them, and they / were seeking refuge in it, out of fear of us.
+
+
+        If we depart, we have left, / near your houses, Sa''d as a pledge.
+
+
+        When the darkness falls, you hear lamentations / over Sa''d, that repeat the moaning.
+
+
+        And we will visit you before long, / as we visited you, supporting one another,
+
+
+        with a host of Kinana that is not unarmed, / like the lions of the thicket when they defend the den.'
+      id: 'Seorang perempuan yang cemas menduga-duga tentang kami, / padahal kami memimpin pasukan yang perkasa, penggiling,
+
+
+        seakan besarnya adalah Uhud, ketika / sisi-sisinya tampak bagi orang yang memandang.
+
+
+        Engkau melihat di dalamnya baju-baju zirah yang lebar / pada para pemberani, dan perisai-perisai kulit yang kukuh,
+
+
+        dan kuda-kuda berbulu pendek, seperti anak panah, bertanda, / yang dengannya kami menuju orang-orang sesat yang bersalah.
+
+
+        Ketika mereka menyerbu dan kami menyerbu, seakan mereka, / di pintu kedua parit, berjabat tangan dengan kami,
+
+
+        orang-orang yang tidak kami lihat di antara mereka seorang pun yang lurus, / padahal mereka berkata: bukankah kami orang-orang lurus?
+
+
+        Kami mengurung mereka sebulan penuh, / dan kami di atas mereka seperti para penakluk.
+
+
+        Petang dan pagi, setiap hari, kami mendatangi / mereka, bersenjata [teks memuat "mudajjahina", baca: mudajjajina], berlapis besi,
+
+
+        di tangan kami pedang-pedang tajam yang terasah, / yang dengannya kami membelah belahan rambut dan tengkorak,
+
+
+        seakan kilaunya, ketika terhunus, / saat berkilat di tangan orang-orang yang mencabutnya,
+
+
+        adalah kilau kilat yang bersinar pada malam hari, / di dalamnya engkau melihat kilatan-kilatan dengan jelas.
+
+
+        Kalau bukan karena parit yang mereka berada di sisinya, / tentu kami hancurkan mereka semuanya;
+
+
+        tetapi ia menghalangi di depan mereka, dan mereka / berlindung padanya karena takut kepada kami.
+
+
+        Jika kami pergi, kami telah meninggalkan, / di dekat rumah-rumah kalian, Sa''d sebagai gadaian.
+
+
+        Ketika kegelapan turun, engkau mendengar ratapan / atas Sa''d, yang mengulang-ulang rintihan.
+
+
+        Dan kami akan mengunjungi kalian tidak lama lagi, / sebagaimana kami telah mengunjungi kalian, saling membantu,
+
+
+        dengan pasukan Kinanah yang bukan tanpa senjata, / seperti singa-singa hutan ketika mempertahankan sarangnya.'
+  - kind: text
+    folded: false
+    page: 132
+    quran_refs: []
+    text_ar: 'قال: فأجابه كعب بن مالك أخو بنى سلمة رضي الله عنه فقال: وسائلة تسائل ما لقينا / ولو شهدت رأتنا صابرينا صبرنا لا نرى لله عدلا / على ما نابنا متوكلينا وكان لنا النبي وزير صدق / به نعلو البرية أجمعينا نقاتل معشرا ظلموا وعقوا / وكانوا بالعداوة مرصدينا نعالجهم إذا نهضوا إلينا / بضرب يعجل المتسرعينا ترانا في فضافض سابغات / كغدران الملا متسربلينا وفي أيماننا بيض خفاف / بها نشفى مراح الشاغبينا بباب الخندقين كأن أسدا / شوابكهن يحمين العرينا فوارسنا إذا بكروا وراحوا / على الأعداء شوسا معلمينا لننصر أحمدا والله حتى / نكون عباد صدق مخلصينا ويعلم أهل مكة حين ساروا / وأحزاب أتوا متحزبينا بان الله ليس له شريك / وان الله مولى المؤمنينا فاما تقتلوا سعدا سفاها / فان الله خير القادرينا سيدخله جنانا طيبات / تكون مقامة للصالحينا كما قد ردكم فلاّ شريدا / بغيظكم خزايا خائبينا خزايا لم تنالوا ثم خيرا / وكدتم أن تكونوا دامرينا بريح عاصف هبت عليكم / فكنتم تحتها متكمهينا'
+    text:
+      fr: 'Il dit : Kaʿb ibn Mālik, l''un des Banū Salima, qu''Allah l''agrée, lui répondit et dit :
+
+
+        Une femme demande ce que nous avons rencontré ; / si elle avait été présente, elle nous aurait vus patients.
+
+
+        Nous avons patienté, ne voyant pas d''égal à Allah, / face à ce qui nous frappait, nous en remettant à Lui.
+
+
+        Et le Prophète était pour nous un soutien véridique, / par qui nous nous élevons au-dessus de toutes les créatures.
+
+
+        Nous combattons des gens qui ont été injustes et ont rompu les liens, / et qui se tenaient aux aguets avec hostilité.
+
+
+        Nous les traitons, quand ils se lèvent contre nous, / par des coups qui devancent ceux qui se hâtent.
+
+
+        Tu nous vois dans de larges cottes amples, / comme les étangs de la plaine, dont nous sommes vêtus,
+
+
+        et dans nos mains droites des lames blanches et légères, / par lesquelles nous guérissons l''ardeur des fauteurs de troubles,
+
+
+        à la porte des deux fossés, comme des lions / dont les crocs entrecroisés défendent le repaire,
+
+
+        nos cavaliers, quand ils vont matin et soir / contre les ennemis, fiers et portant leurs marques,
+
+
+        pour que nous secourions Aḥmad et Allah, jusqu''à ce / que nous soyons des serviteurs véridiques, sincères,
+
+
+        et que sachent les gens de La Mecque, quand ils marchèrent, / et des coalisés venus en se liguant,
+
+
+        qu''Allah n''a pas d''associé, / et qu''Allah est le protecteur des croyants.
+
+
+        Si vous avez tué Saʿd par sottise, / Allah est le meilleur des puissants.
+
+
+        Il le fera entrer dans de bons jardins, / qui seront une demeure pour les vertueux,
+
+
+        comme Il vous a repoussés, débandés, en fuite, / avec votre rage, humiliés et déçus,
+
+
+        humiliés ; vous n''y avez obtenu aucun bien, / et vous avez failli être anéantis
+
+
+        par un vent violent qui souffla sur vous, / et vous étiez dessous comme des aveugles.'
+      en: 'He said: Ka''b ibn Malik, one of the Banu Salima, may Allah be pleased with him, answered him and said:
+
+
+        A woman asks what we met with; / had she been present, she would have seen us patient.
+
+
+        We were patient, seeing no equal to Allah, / in what befell us, putting our trust in Him.
+
+
+        And the Prophet was for us a truthful support, / by whom we rise above all creatures.
+
+
+        We fight people who were unjust and cut the ties, / and who lay in wait with enmity.
+
+
+        We deal with them, when they rise against us, / with blows that outrun those who hasten.
+
+
+        You see us in wide, ample coats of mail, / like the pools of the plain, clothed in them,
+
+
+        and in our right hands white, light blades, / with which we cure the high spirits of the troublemakers,
+
+
+        at the gate of the two trenches, as if they were lions / whose interlocking fangs defend the den,
+
+
+        our horsemen, when they go morning and evening / against the enemies, proud and bearing their marks,
+
+
+        so that we may help Ahmad and Allah, until / we are truthful, sincere servants,
+
+
+        and that the people of Mecca may know, when they marched, / and confederates who came banding together,
+
+
+        that Allah has no partner, / and that Allah is the protector of the believers.
+
+
+        If you have killed Sa''d in folly, / Allah is the best of the powerful.
+
+
+        He will bring him into good gardens, / that will be a dwelling for the righteous,
+
+
+        as He drove you back, routed, in flight, / with your rage, humiliated and disappointed,
+
+
+        humiliated; you gained no good there, / and you were nearly wiped out
+
+
+        by a violent wind that blew upon you, / and you were under it like blind men.'
+      id: 'Ia berkata: Ka''b bin Malik, salah seorang Bani Salimah, semoga Allah meridainya, menjawabnya dan berkata:
+
+
+        Seorang perempuan bertanya apa yang kami jumpai; / seandainya ia hadir, tentu ia melihat kami bersabar.
+
+
+        Kami bersabar, tidak melihat tandingan bagi Allah, / atas apa yang menimpa kami, bertawakal kepada-Nya.
+
+
+        Dan Nabi bagi kami adalah penolong yang benar, / dengannya kami mengungguli seluruh makhluk.
+
+
+        Kami memerangi kaum yang zalim dan memutus hubungan, / dan yang mengintai dengan permusuhan.
+
+
+        Kami menghadapi mereka, ketika mereka bangkit kepada kami, / dengan pukulan yang mendahului orang-orang yang tergesa.
+
+
+        Engkau melihat kami dalam baju zirah yang lebar dan panjang, / seperti kolam-kolam di dataran, mengenakannya,
+
+
+        dan di tangan kanan kami pedang-pedang putih yang ringan, / dengannya kami menyembuhkan keangkuhan para pengacau,
+
+
+        di pintu kedua parit, seakan singa-singa / yang taringnya bersilang mempertahankan sarang,
+
+
+        para penunggang kuda kami, ketika mereka berangkat pagi dan petang / melawan musuh, dengan bangga dan memakai tanda,
+
+
+        agar kami menolong Ahmad dan Allah, hingga / kami menjadi hamba-hamba yang benar lagi ikhlas,
+
+
+        dan agar penduduk Makkah mengetahui, ketika mereka berjalan, / juga golongan-golongan yang datang bersekutu,
+
+
+        bahwa Allah tidak mempunyai sekutu, / dan bahwa Allah pelindung orang-orang mukmin.
+
+
+        Jika kalian membunuh Sa''d karena kebodohan, / maka Allah sebaik-baik Yang Mahakuasa.
+
+
+        Dia akan memasukkannya ke surga-surga yang baik, / yang menjadi tempat tinggal bagi orang-orang saleh,
+
+
+        sebagaimana Dia menolak kalian tercerai-berai dan terusir, / dengan kemarahan kalian, terhina dan kecewa,
+
+
+        terhina; kalian tidak memperoleh kebaikan di sana, / dan hampir saja kalian binasa
+
+
+        oleh angin kencang yang bertiup atas kalian, / dan kalian di bawahnya seperti orang buta.'
+  quiz:
+  - block: 0
+    question:
+      ar: من كان مع حسان وهو يهجو المشركين؟
+      fr: Qui était avec Ḥassān pour la satire des polythéistes ?
+      en: Who was with Hassan in satirizing the polytheists?
+      id: Siapa yang bersama Hassan ketika menyindir kaum musyrik?
+    options:
+      ar:
+      - جبريل
+      - ميكائيل
+      - أبو بكر
+      - ملك الموت
+      fr:
+      - Gabriel
+      - Michel
+      - Abū Bakr
+      - L'ange de la mort
+      en:
+      - Gabriel
+      - Michael
+      - Abu Bakr
+      - The angel of death
+      id:
+      - Jibril
+      - Mikail
+      - Abu Bakar
+      - Malaikat maut
+  - block: 2
+    question:
+      ar: من أجاب ضرار بن الخطاب؟
+      fr: Qui répondit à Ḍirār ibn al-Khaṭṭāb ?
+      en: Who answered Dirar ibn al-Khattab?
+      id: Siapa yang menjawab Dhirar bin al-Khaththab?
+    options:
+      ar:
+      - كعب بن مالك
+      - حسان بن ثابت
+      - ابن الزبعرى
+      - جبل بن جوال
+      fr:
+      - Kaʿb ibn Mālik
+      - Ḥassān ibn Thābit
+      - Ibn az-Zibaʿrā
+      - Jabal ibn Jawwāl
+      en:
+      - Ka'b ibn Malik
+      - Hassan ibn Thabit
+      - Ibn az-Ziba'ra
+      - Jabal ibn Jawwal
+      id:
+      - Ka'b bin Malik
+      - Hassan bin Tsabit
+      - Ibnu az-Ziba'ra
+      - Jabal bin Jawwal
+  - block: 2
+    question:
+      ar: بم رد الله المشركين في شعر كعب؟
+      fr: Dans les vers de Kaʿb, par quoi les ennemis ont-ils failli être anéantis ?
+      en: In Ka'b's verses, by what were the enemies nearly wiped out?
+      id: Dalam syair Ka'b, dengan apa musuh hampir binasa?
+    options:
+      ar:
+      - بريح عاصف
+      - بسيل
+      - بزلزال
+      - بوباء
+      fr:
+      - Par un vent violent
+      - Par un torrent
+      - Par un séisme
+      - Par une épidémie
+      en:
+      - By a violent wind
+      - By a flood
+      - By an earthquake
+      - By a plague
+      id:
+      - Dengan angin kencang
+      - Dengan banjir
+      - Dengan gempa
+      - Dengan wabah
+- id: poemesfosse.02
+  title:
+    ar: ابن الزبعرى وحسان
+    fr: Ibn az-Zibaʿrā et Ḥassān
+    en: Ibn az-Ziba'ra and Hassan
+    id: Ibnu az-Ziba'ra dan Hassan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 132
+    quran_refs: []
+    text_ar: قال ابن إسحاق وقال عبد الله بن الزبعري السهمي في يوم الخندق (قلت وذلك قبل أن يسلم).
+    text:
+      fr: 'Ibn Isḥāq dit : et ʿAbd Allāh ibn az-Zibaʿrā as-Sahmī dit au sujet du jour du Fossé (je dis : c''était avant qu''il n''embrassât l''islam) :'
+      en: 'Ibn Ishaq said: and ''Abd Allah ibn az-Ziba''ra as-Sahmi said about the day of the Trench (I say: that was before he accepted Islam):'
+      id: 'Ibnu Ishaq berkata: dan ''Abdullah bin az-Ziba''ra as-Sahmi berkata tentang hari Khandaq (aku berkata: itu sebelum ia masuk Islam):'
+  - kind: more
+    folded: true
+    page: 132
+    quran_refs: []
+    text_ar: حىّ الديار محا معارف رسمها / طول البلى وتراوح الاحقاب فكأنما كتب اليهود رسومها / الا الكنيف ومعقد الاطناب قفرا كأنك لم تكن تلهو بها / في نعمة بأوانس أتراب فاترك تذكر ما مضى من عيشة / ومحلة خلق المقام يباب واذكر بلاء معاشر واشكرهم / ساروا بأجمعهم من الأنصاب أنصاب مكة عامدين ليثرب / في ذي غياطل جحفل جبجاب يدع الحزون مناهجا معلومة / في كل نشز ظاهر وشعاب فيها الجياد شوازب مجنوبة / قب البطون لواحق الاقراب من كل سلهبة وأجرد سلهب / كالسيد بادر غفلة الرقاب جيش عيينة قاصد بلوائه / فيه وصخر قائد الأحزاب قرمان كالبدرين أصبح فيهما / غيث الفقير ومعقل الهراب حتى إذا وردوا المدينة وارتدوا / للموت كل مجرب قضّاب شهرا وعشرا قاهرين محمدا / وصحابه في الحرب خير صحاب نادوا برحلتهم صبيحة قلتم / كدنا نكون بها مع الخياب لولا الخنادق غادروا من جمعهم / قتلى لطير سغّب وذئاب
+    text: {}
+  - kind: text
+    folded: false
+    page: 133
+    quran_refs: []
+    text_ar: 'قال فأجاب حسان بن ثابت رضي الله عنه فقال: هل رسم دارسة المقام يباب / متكلم لمحاور بجواب قفر عفا رهم السحاب رسومه / وهبوب كل مطلة مرباب ولقد رأيت بها الحلول يزينهم / بيض الوجوه ثواقب الاحساب فدع الديار وذكر كل خريدة / بيضاء أنسة الحديث كعاب وأشك الهموم الى الإله وما ترى / من معشر ظلموا الرسول غضاب ساروا بأجمعهم اليه وألبوا / أهل القرى وبوادي الاعراب جيش عيينة وابن حرب فيهم / متخمطون بحلبة الأحزاب حتى إذا وردوا المدينة وارتجوا / قتل الرسول ومغنم الاسلاب وغدوا علينا قادرين بأيدهم / ردوا بغيظهم على الأعقاب بهبوب معصفة تفرق جمعهم / وجنود ربك سيد الأرباب فكفى الإله المؤمنين قتالهم / وأثابهم في الأجر خير ثواب من بعد ما قنطوا ففرق جمعهم / تنزيل نصر مليكنا الوهاب وأقر عين محمد وصحابه / وأذل كل مكذب مرتاب عاتى الفؤاد موقع ذي ريبة / في الكفر ليس بطاهر الأثواب علق الشقاء بقلبه ففؤاده / في الكفر آخر هذه الأحقاب'
+    text:
+      fr: 'Il dit : Ḥassān ibn Thābit, qu''Allah l''agrée, répondit et dit :
+
+
+        La trace effacée d''un séjour désert / parle-t-elle, donnant réponse à qui s''entretient avec elle ?
+
+
+        Un lieu vide, dont les bruines des nuages ont effacé les traces, / et le souffle de tout vent qui surplombe et s''attarde.
+
+
+        J''y ai vu les habitants, qu''ornaient / des visages blancs, aux lignées éclatantes.
+
+
+        Laisse donc les demeures, et le souvenir de toute jeune fille pudique, / blanche, à la conversation aimable, dans sa jeunesse,
+
+
+        et plains-toi des soucis à la Divinité, et de ce que tu vois / de gens en colère qui ont fait tort au Messager.
+
+
+        Ils marchèrent vers lui tous ensemble et ameutèrent / les gens des cités et les nomades des Bédouins,
+
+
+        une armée où étaient ʿUyayna et Ibn Ḥarb, / arrogants, avec la cavalerie des Coalisés.
+
+
+        Quand ils vinrent à Médine et espérèrent / le meurtre du Messager et le butin des dépouilles,
+
+
+        et qu''ils vinrent à nous au matin, maîtres de leur force, / ils furent renvoyés avec leur rage sur leurs talons,
+
+
+        par le souffle d''un vent violent qui dispersa leur rassemblement, / et par les soldats de ton Seigneur, le Maître des seigneurs.
+
+
+        La Divinité épargna aux croyants de les combattre / et leur donna en salaire la meilleure récompense,
+
+
+        après qu''ils eurent désespéré : leur rassemblement fut dispersé / par la descente du secours de notre Roi, le Donateur.
+
+
+        Il apaisa l''œil de Muḥammad et de ses compagnons, / et humilia tout négateur qui doute,
+
+
+        au cœur rebelle, meurtri, plein de soupçon, / dans la mécréance, aux vêtements impurs.
+
+
+        Le malheur s''est attaché à son cœur, et son cœur / est dans la mécréance jusqu''à la fin de ces âges.'
+      en: 'He said: Hassan ibn Thabit, may Allah be pleased with him, answered and said:
+
+
+        Does the effaced trace of a deserted abode / speak, giving an answer to one who converses with it?
+
+
+        An empty place, whose traces the drizzle of the clouds has effaced, / and the blowing of every wind that looms and lingers.
+
+
+        I have seen in it the dwellers, adorned / by white faces, of shining lineages.
+
+
+        So leave the abodes, and the memory of every modest maiden, / white, of pleasant talk, in the bloom of youth,
+
+
+        and complain of your cares to God, and of what you see / of angry people who wronged the Messenger.
+
+
+        They marched to him all together and stirred up / the people of the towns and the nomads of the Bedouins,
+
+
+        an army in which were ''Uyayna and Ibn Harb, / arrogant, with the cavalry of the Confederates.
+
+
+        When they came to Medina and hoped / for the killing of the Messenger and the booty of spoils,
+
+
+        and came to us in the morning, masters of their might, / they were sent back with their rage upon their heels,
+
+
+        by the blowing of a violent wind that scattered their gathering, / and by the hosts of your Lord, the Master of lords.
+
+
+        God spared the believers from fighting them / and gave them as a wage the best reward,
+
+
+        after they had despaired: their gathering was scattered / by the sending down of the help of our King, the Bestower.
+
+
+        He comforted the eye of Muhammad and his companions, / and humbled every denier who doubts,
+
+
+        of rebellious heart, battered, full of suspicion, / in disbelief, whose garments are not pure.
+
+
+        Misery has clung to his heart, and his heart / is in disbelief to the end of these ages.'
+      id: 'Ia berkata: Hassan bin Tsabit, semoga Allah meridainya, menjawab dan berkata:
+
+
+        Apakah bekas yang terhapus dari tempat tinggal yang sunyi / berbicara, memberi jawaban kepada yang bercakap dengannya?
+
+
+        Tempat kosong, yang jejaknya dihapus gerimis awan, / dan tiupan setiap angin yang menaungi dan menetap.
+
+
+        Aku pernah melihat di sana para penghuni, yang dihiasi / wajah-wajah putih, bernasab cemerlang.
+
+
+        Maka tinggalkanlah rumah-rumah itu dan kenangan tiap gadis pemalu, / putih, menyenangkan tuturnya, di masa remajanya,
+
+
+        dan adukanlah kegelisahan kepada Tuhan, juga apa yang engkau lihat / dari orang-orang yang marah, yang menzalimi Rasul.
+
+
+        Mereka semua berjalan kepadanya dan menghasut / penduduk kota-kota dan para pengembara Badui,
+
+
+        pasukan yang di dalamnya ada ''Uyainah dan Ibnu Harb, / congkak, dengan pasukan berkuda al-Ahzab.
+
+
+        Ketika mereka datang ke Madinah dan mengharapkan / pembunuhan Rasul dan rampasan harta,
+
+
+        dan mereka mendatangi kami pada pagi hari, berkuasa dengan kekuatan mereka, / mereka dikembalikan dengan kemarahan mereka ke belakang,
+
+
+        dengan tiupan angin kencang yang mencerai-beraikan himpunan mereka, / dan bala tentara Tuhanmu, Penguasa segala tuan.
+
+
+        Tuhan mencukupkan orang-orang mukmin dari memerangi mereka / dan memberi mereka upah berupa sebaik-baik balasan,
+
+
+        setelah mereka putus asa: himpunan mereka dicerai-beraikan / oleh turunnya pertolongan Raja kita, Sang Pemberi.
+
+
+        Dia menyejukkan mata Muhammad dan para sahabatnya, / dan menghinakan setiap pendusta yang ragu,
+
+
+        yang berhati pembangkang, terluka, penuh kecurigaan, / dalam kekafiran, tidak suci pakaiannya.
+
+
+        Kesengsaraan melekat pada hatinya, dan hatinya / berada dalam kekafiran hingga akhir zaman-zaman ini.'
+  quiz:
+  - block: 0
+    question:
+      ar: متى قال ابن الزبعرى قصيدته؟
+      fr: Quand Ibn az-Zibaʿrā dit-il son poème ?
+      en: When did Ibn az-Ziba'ra say his poem?
+      id: Kapan Ibnu az-Ziba'ra mengucapkan syairnya?
+    options:
+      ar:
+      - قبل أن يسلم
+      - بعد فتح مكة
+      - بعد الهجرة إلى الحبشة
+      - في حجة الوداع
+      fr:
+      - Avant d'embrasser l'islam
+      - Après la conquête de La Mecque
+      - Après l'émigration en Abyssinie
+      - Au pèlerinage d'adieu
+      en:
+      - Before he accepted Islam
+      - After the conquest of Mecca
+      - After the emigration to Abyssinia
+      - At the farewell pilgrimage
+      id:
+      - Sebelum ia masuk Islam
+      - Setelah penaklukan Makkah
+      - Setelah hijrah ke Habasyah
+      - Pada haji wada'
+  - block: 2
+    question:
+      ar: إلى من يدعو حسان أن تشكى الهموم؟
+      fr: À qui Ḥassān dit-il de se plaindre de ses soucis ?
+      en: To whom does Hassan say to complain of one's cares?
+      id: Kepada siapa Hassan menyuruh mengadukan kegelisahan?
+    options:
+      ar:
+      - إلى الإله
+      - إلى القبيلة
+      - إلى الملك
+      - إلى الشعراء
+      fr:
+      - À la Divinité
+      - À la tribu
+      - Au roi
+      - Aux poètes
+      en:
+      - To God
+      - To the tribe
+      - To the king
+      - To the poets
+      id:
+      - Kepada Tuhan
+      - Kepada kabilah
+      - Kepada raja
+      - Kepada para penyair
+  - block: 2
+    question:
+      ar: ما الذي فرق جمع الأحزاب في شعر حسان؟
+      fr: Qu'est-ce qui dispersa les Coalisés, dans les vers de Ḥassān ?
+      en: What scattered the Confederates in Hassan's verses?
+      id: Apa yang mencerai-beraikan al-Ahzab dalam syair Hassan?
+    options:
+      ar:
+      - ريح معصفة وجنود الرب
+      - الجوع وحده
+      - جيش من الشام
+      - خلاف على الماء
+      fr:
+      - Un vent violent et les soldats du Seigneur
+      - La faim seule
+      - Une armée venue du Shām
+      - Une dispute pour l'eau
+      en:
+      - A violent wind and the hosts of the Lord
+      - Hunger alone
+      - An army from Sham
+      - A quarrel over water
+      id:
+      - Angin kencang dan bala tentara Tuhan
+      - Kelaparan saja
+      - Pasukan dari Syam
+      - Perselisihan air
+- id: poemesfosse.03
+  title:
+    ar: كعب بن مالك وسخينة
+    fr: Kaʿb ibn Mālik et « Sakhīna »
+    en: Ka'b ibn Malik and "Sakhina"
+    id: Ka'b bin Malik dan "Sakhinah"
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 133
+    quran_refs: []
+    text_ar: 'قال وأجابه كعب بن مالك رضي الله عنه أيضا فقال:'
+    text:
+      fr: 'Il dit : et Kaʿb ibn Mālik, qu''Allah l''agrée, lui répondit aussi et dit :'
+      en: 'He said: and Ka''b ibn Malik, may Allah be pleased with him, answered him also and said:'
+      id: 'Ia berkata: dan Ka''b bin Malik, semoga Allah meridainya, juga menjawabnya dan berkata:'
+  - kind: more
+    folded: true
+    page: 133
+    quran_refs: []
+    text_ar: أبقى لنا حدث الحروب بقية / من خير نحلة ربنا الوهاب بيضاء مشرفة الّذي ومعاطنا / حم الجذوع غزيرة الاحلاب كاللوب يبذل جمها وحفيلها / للجار وابن العم والمنتاب ونزائعا مثل السراج نمى بها / علف الشعير وجزة المقضاب عرى الشوى منها وأردف نحضها / جرد المنون وسائر الآراب قودا تراح الى الصباح إذا غدت / فعل الضراء تراح للكلاب وتحوط سائمة الديار وتارة / تردى العدي وتئوب بالاسلاب حوش الوحوش مطارة عند الوغى / عبس اللقاء مبينة الانجاب علفت على دعة فصارت بدّنا / دخس البضيع خفيفة الاقصاب يغدون بالزغف المضاعف شكه / وبمترصات في الثقاف صياب وصوارم نزع الصياقل علبها / وبكل أروع ماجد الأنساب يصل اليمين بمارن متقارب / وكلت وقيعته الى خباب وأغرّ أزرق في القناة كأنه / في طخية الظلماء ضوء شهاب وكتيبة ينفى القران قتيرها / وترد حد قواحز النشاب جأوى ململمة كأن رماحها / في كل مجمعة صريمة غاب تأوى الى ظل اللواء كأنه / في صعدة الخطي فيء عقاب أعيت أبا كرب وأعيت تبعا / وأبت بسالتها على الاعراب ومواعظ من ربنا نهدى بها / بلسان أزهر طيب الأثواب عرضت علينا فاشتهينا ذكرها / من بعد ما عرضت على الأحزاب حكما يراها المجرمون بزعمهم / حرجا ويفهمها ذوو الألباب
+    text: {}
+  - kind: text
+    folded: false
+    page: 134
+    quran_refs: []
+    text_ar: 'جاءت سخينة كي تغالب ربها / فليغلبنّ مغالب الغلاّب قال ابن هشام: حدثني من أثق به حدثني عبد الملك بن يحيى بن عباد بن عبد الله بن الزبير أن رسول الله ﷺ قال له لما سمع منه هذا البيت: لقد شكرك الله يا كعب على قولك هذا. قلت ومراده بسخينة قريش وانما كانت العرب تسميهم بذلك لكثرة أكلهم الطعام السخن الّذي لا يتهيأ لغيرهم غالبا من أهل البوادي فالله أعلم. قال ابن إسحاق وقال كعب بن مالك أيضا:'
+    text:
+      fr: 'Sakhīna est venue pour disputer la victoire à son Seigneur ; / que soit vaincu celui qui la dispute au Vainqueur suprême !
+
+
+        Ibn Hishām dit, avec sa chaîne, de ʿAbd al-Malik ibn Yaḥyā ibn ʿAbbād ibn ʿAbd Allāh ibn az-Zubayr, que le Messager d''Allah ﷺ lui dit, quand il entendit de lui ce vers : « Allah t''a remercié, ô Kaʿb, pour cette parole que tu as dite. » Je dis : par Sakhīna, il veut dire Quraysh. Les Arabes ne les nommaient ainsi que parce qu''ils mangeaient beaucoup de nourriture chaude, ce qui n''était le plus souvent pas à la portée des autres, parmi les gens du désert ; Allah sait mieux.
+
+
+        Ibn Isḥāq dit : et Kaʿb ibn Mālik dit aussi :'
+      en: 'Sakhina came to contend for victory with its Lord; / let him be defeated who contends with the supreme Victor!
+
+
+        Ibn Hisham said, with his chain, from ''Abd al-Malik ibn Yahya ibn ''Abbad ibn ''Abd Allah ibn az-Zubayr, that the Messenger of Allah ﷺ said to him, when he heard this verse from him: "Allah has thanked you, O Ka''b, for this word of yours." I say: by Sakhina he means Quraysh. The Arabs named them so only because they ate much hot food, which was mostly not within the reach of others among the people of the desert; Allah knows best.
+
+
+        Ibn Ishaq said: and Ka''b ibn Malik said also:'
+      id: 'Sakhinah datang untuk memperebutkan kemenangan dengan Tuhannya; / sungguh akan dikalahkan siapa yang melawan Sang Maha Pemenang!
+
+
+        Ibnu Hisyam berkata, dengan sanadnya, dari ''Abd al-Malik bin Yahya bin ''Abbad bin ''Abdullah bin az-Zubair, bahwa Rasulullah ﷺ berkata kepadanya ketika mendengar bait ini darinya: "Allah telah berterima kasih kepadamu, wahai Ka''b, atas perkataanmu ini." Aku berkata: yang ia maksud dengan Sakhinah adalah Quraisy. Orang Arab menamai mereka demikian hanya karena mereka banyak memakan makanan panas, yang pada umumnya tidak terjangkau oleh selain mereka dari penduduk gurun; Allah lebih mengetahui.
+
+
+        Ibnu Ishaq berkata: dan Ka''b bin Malik berkata pula:'
+  - kind: more
+    folded: true
+    page: 134
+    quran_refs: []
+    text_ar: من سره ضرب يمعمع بعضه / بعضا كمعمعة الإناء المحرق فليأت مأسدة تسنّ سيوفها / بين المذاد وبين جذع الخندق دربوا بضرب المعلمين وأسلموا / مهجات أنفسهم لرب المشرق في عصبة نصر الإله نبيه / بهم وكان بعبده ذا مرفق في كل سابغة تخط فضولها / كالنهي هبت ريحه المترقرق بيضاء محكمة كأن قتيرها / حدق الجنادب ذات شكّ موثق جدلاء يحفرها نجاد مهند / صافى الحديدة صارم ذي رونق تلكم مع التقوى تكون لباسنا / يوم الهياج وكل ساعة مصدق نصل السيوف إذا قصرن بخطونا / قدما ونلحقها إذا لم تلحق فترى الجماجم ضاحيا هاماتها / بله الأكف كأنها لم تخلق نلقى العدوّ بفخمة ملمومة / تنفى الجموع كقصد رأس المشرق ونعدّ للاعداء كل مقلص / ورد ومحجول القوائم أبلق تردى بفرسان كان كماتهم / عند الهياج أسود طل ملثق صدق يعاطون الكماة حتوفهم / تحت العماية بالوشيج المزهق أمر الإله بربطها لعدوّه / في الحرب ان الله خير موفق لتكون غيظا للعدو وحيطا / للدار إن دلفت خيول النزق ويعيننا الله العزيز بقوّة / منه وصدق الصبر ساعة نلتقي ونطيع أمر نبينا ونجيبه / وإذا دعا لكريهة لم نسبق ومتى ينادى للشدائد نأتها / ومتى نرى الحومات فيها نعنق من يتّبع قول النبي فإنه / فينا مطاع الأمر حق مصدّق فبذاك ينصرنا ويظهر عزنا / ويصيبنا من نيل ذاك بمرفق إن الذين يكذبون محمدا / كفروا وضلوا عن سبيل المتقى
+    text: {}
+  - kind: text
+    folded: false
+    page: 135
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: وقال كعب بن مالك أيضا: لقد علم الأحزاب حين تألّبوا / علينا وراموا ديننا ما نوادع أضاميم من قيس بن عيلان أصفقت / وخندف لم يدروا بما هو واقع يذودوننا عن ديننا ونذودهم / عن الكفر والرحمن راء وسامع إذا غايظونا في مقام أعاننا / على غيظهم نصر من الله واسع وذلك حفظ الله فينا وفضله / علينا ومن لم يحفظ الله ضائع هدانا لدين الحق واختاره لنا / ولله فوق الصانعين صانع قال ابن هشام: وهذه الأبيات في قصيدة له - يعنى طويلة -'
+    text:
+      fr: 'Ibn Isḥāq dit : et Kaʿb ibn Mālik dit aussi :
+
+
+        Les Coalisés ont su, quand ils se sont ameutés / contre nous et ont visé notre religion, que nous ne faisons pas de trêve,
+
+
+        des bandes de Qays ibn ʿAylān qui se sont accordées, / et Khindif, sans savoir ce qui allait arriver.
+
+
+        Ils nous repoussent de notre religion et nous les repoussons / de la mécréance, et le Tout Miséricordieux voit et entend.
+
+
+        Quand ils rivalisent de rage contre nous en un lieu, nous aide / contre leur rage un vaste secours venant d''Allah.
+
+
+        C''est là la garde d''Allah sur nous et Sa grâce / envers nous ; et celui qu''Allah ne garde pas est perdu.
+
+
+        Il nous a guidés vers la religion de vérité et l''a choisie pour nous ; / et Allah a, au-dessus de ceux qui œuvrent, Son œuvre.
+
+
+        Ibn Hishām dit : ces vers sont dans un poème de lui, c''est-à-dire un long poème.'
+      en: 'Ibn Ishaq said: and Ka''b ibn Malik said also:
+
+
+        The Confederates learned, when they gathered / against us and aimed at our religion, that we make no truce,
+
+
+        bands of Qays ibn ''Aylan that agreed together, / and Khindif, not knowing what was to happen.
+
+
+        They drive us from our religion and we drive them / from disbelief, and the Most Merciful sees and hears.
+
+
+        When they vie in rage against us in a place, there helps us / against their rage a vast help from Allah.
+
+
+        That is the guarding of Allah over us and His grace / upon us; and whoever Allah does not guard is lost.
+
+
+        He guided us to the religion of truth and chose it for us; / and Allah has, above those who work, His work.
+
+
+        Ibn Hisham said: these verses are in a poem of his, meaning a long one.'
+      id: 'Ibnu Ishaq berkata: dan Ka''b bin Malik berkata pula:
+
+
+        Al-Ahzab telah mengetahui, ketika mereka berhimpun / melawan kami dan mengincar agama kami, bahwa kami tidak berdamai,
+
+
+        kelompok-kelompok dari Qais bin ''Ailan yang bersepakat, / dan Khindif, tidak tahu apa yang akan terjadi.
+
+
+        Mereka menghalau kami dari agama kami dan kami menghalau mereka / dari kekafiran, dan ar-Rahman melihat dan mendengar.
+
+
+        Ketika mereka beradu marah dengan kami di suatu tempat, menolong kami / atas kemarahan mereka pertolongan yang luas dari Allah.
+
+
+        Itulah penjagaan Allah atas kami dan karunia-Nya / kepada kami; dan siapa yang tidak dijaga Allah akan tersia-sia.
+
+
+        Dia menunjuki kami kepada agama yang benar dan memilihnya bagi kami; / dan Allah mempunyai, di atas para pembuat, perbuatan-Nya.
+
+
+        Ibnu Hisyam berkata: bait-bait ini ada dalam sebuah kasidahnya, yakni yang panjang.'
+  quiz:
+  - block: 2
+    question:
+      ar: من المراد بسخينة؟
+      fr: Qui est désigné par « Sakhīna » ?
+      en: Who is meant by "Sakhina"?
+      id: Siapa yang dimaksud dengan "Sakhinah"?
+    options:
+      ar:
+      - قريش
+      - غطفان
+      - بنو قريظة
+      - الأنصار
+      fr:
+      - Quraysh
+      - Ghaṭafān
+      - Les Banū Qurayẓa
+      - Les Auxiliaires
+      en:
+      - Quraysh
+      - Ghatafan
+      - The Banu Qurayza
+      - The Helpers
+      id:
+      - Quraisy
+      - Ghathafan
+      - Bani Quraizhah
+      - Kaum Anshar
+  - block: 2
+    question:
+      ar: لماذا سمتهم العرب سخينة؟
+      fr: Pourquoi les Arabes les nommaient-ils ainsi ?
+      en: Why did the Arabs name them so?
+      id: Mengapa orang Arab menamai mereka demikian?
+    options:
+      ar:
+      - لكثرة أكلهم الطعام السخن
+      - لشدة حر بلدهم
+      - لسرعة غضبهم
+      - لكثرة نيرانهم
+      fr:
+      - Ils mangeaient beaucoup de nourriture chaude
+      - Leur pays était très chaud
+      - Ils se fâchaient vite
+      - Ils avaient beaucoup de feux
+      en:
+      - They ate much hot food
+      - Their land was very hot
+      - They were quick to anger
+      - They had many fires
+      id:
+      - Mereka banyak makan makanan panas
+      - Negeri mereka sangat panas
+      - Mereka cepat marah
+      - Mereka banyak menyalakan api
+  - block: 4
+    question:
+      ar: ماذا يقول كعب عمن لم يحفظه الله؟
+      fr: Que dit Kaʿb de celui qu'Allah ne garde pas ?
+      en: What does Ka'b say of one whom Allah does not guard?
+      id: Apa kata Ka'b tentang orang yang tidak dijaga Allah?
+    options:
+      ar:
+      - أنه ضائع
+      - أنه غني
+      - أنه منصور
+      - أنه نائم
+      fr:
+      - Il est perdu
+      - Il est riche
+      - Il est secouru
+      - Il est endormi
+      en:
+      - He is lost
+      - He is rich
+      - He is helped
+      - He is asleep
+      id:
+      - Ia tersia-sia
+      - Ia kaya
+      - Ia ditolong
+      - Ia tertidur
+- id: poemesfosse.04
+  title:
+    ar: أشعار حسان في بني قريظة
+    fr: Ḥassān sur les Banū Qurayẓa
+    en: Hassan on the Banu Qurayza
+    id: Hassan tentang Bani Quraizhah
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 135
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: وقال حسان بن ثابت في مقتل بنى قريظة: لقد لقيت قريظة ما ساءها / وما وجدت لذل من نصير أصابهم بلاء كان فيه / سوى ما قد أصاب بنى النضير غداة أتاهم يهوى اليهم / رسول الله كالقمر المنير له خيل مجنّبة تعادي / بفرسان عليها كالصقور تركناهم وما ظفروا بشيء / دماؤهم عليها كالعمير فهم صرعى تحوم الطير فيهم / كذاك يدان ذو العند الفجور فأنذر مثلها نصحا قريشا / من الرحمن ان قبلت نذيرى'
+    text:
+      fr: 'Ibn Isḥāq dit : et Ḥassān ibn Thābit dit au sujet de la mise à mort des Banū Qurayẓa :
+
+
+        Qurayẓa a rencontré ce qui lui a fait mal, / et n''a trouvé, dans l''humiliation, aucun secoureur.
+
+
+        Une épreuve les a frappés, où il y avait / autre chose que ce qui avait frappé les Banū an-Naḍīr,
+
+
+        au matin où vint, fondant sur eux, / le Messager d''Allah, comme la lune lumineuse,
+
+
+        avec des chevaux menés en main, qui galopent, / montés par des cavaliers semblables aux faucons.
+
+
+        Nous les laissâmes sans qu''ils eussent rien gagné, / leur sang y étant comme un étang [le texte porte « al-ʿamīr », lire sans doute : al-ghadīr].
+
+
+        Ils gisent, et les oiseaux tournent sur eux ; / ainsi est rétribué l''obstiné pervers.
+
+
+        Avertis donc d''une pareille, en bon conseil, Quraysh, / de la part du Tout Miséricordieux, s''ils acceptent mon avertissement.'
+      en: 'Ibn Ishaq said: and Hassan ibn Thabit said about the killing of the Banu Qurayza:
+
+
+        Qurayza has met with what grieved it, / and found, in humiliation, no helper.
+
+
+        A trial struck them, in which there was / something other than what had struck the Banu an-Nadir,
+
+
+        on the morning when there came, swooping down on them, / the Messenger of Allah, like the shining moon,
+
+
+        with horses led alongside, galloping, / ridden by horsemen like falcons.
+
+
+        We left them, having gained nothing, / their blood there like a pool [the text has "al-''amir", probably read: al-ghadir].
+
+
+        They lie felled, and the birds circle over them; / so is the obstinate, wicked one repaid.
+
+
+        So warn of its like, as good counsel, Quraysh, / from the Most Merciful, if they accept my warning.'
+      id: 'Ibnu Ishaq berkata: dan Hassan bin Tsabit berkata tentang pembunuhan Bani Quraizhah:
+
+
+        Quraizhah telah menjumpai apa yang menyusahkannya, / dan tidak menemukan, dalam kehinaan, seorang penolong pun.
+
+
+        Mereka ditimpa cobaan yang di dalamnya ada / selain apa yang telah menimpa Bani an-Nadhir,
+
+
+        pada pagi ketika datang, menyambar kepada mereka, / Rasulullah, seperti bulan yang bercahaya,
+
+
+        dengan kuda-kuda yang dituntun, yang berpacu, / ditunggangi para penunggang seperti elang.
+
+
+        Kami tinggalkan mereka tanpa memperoleh apa pun, / darah mereka di sana seperti kolam [teks memuat "al-''amir", barangkali baca: al-ghadir].
+
+
+        Mereka tergeletak, dan burung-burung berputar di atas mereka; / demikianlah dibalas orang yang membangkang lagi durhaka.
+
+
+        Maka peringatkanlah tentang yang serupa, sebagai nasihat, kepada Quraisy, / dari ar-Rahman, jika mereka menerima peringatanku.'
+  - kind: text
+    folded: false
+    page: 136
+    quran_refs: []
+    text_ar: 'قال وقال حسان بن ثابت أيضا في بني قريظة: تعاقد معشر نصروا قريشا / وليس لهم ببلدتهم نصير هم أوتوا الكتاب فضيعوه / وهم عمى من التوراة بور كفرتم بالقرآن وقد أتيتم / بتصديق الّذي قال النذير فهان على سراة بنى لوى / حريق بالبويرة مستطير فأجابه أبو سفيان بن الحارث بن عبد المطلب فقال: ادام الله ذلك من صنيع / وحرق في طوائفها السعير ستعلم أينا منها بنزه / وتعلم أي أرضينا تضير فلو كان النخيل بها ركابا / لقالوا لا مقام لكم فسيروا قلت: وهذا قاله أبو سفيان بن الحارث قبل أن يسلم، وقد تقدم في صحيح البخاري بعض هذه الأبيات. وذكر ابن إسحاق جواب حسان في ذلك لجبل بن جوال الثعلبي تركناه قصدا.'
+    text:
+      fr: 'Il dit : et Ḥassān ibn Thābit dit aussi au sujet des Banū Qurayẓa :
+
+
+        Se sont liés par un pacte des gens qui ont secouru Quraysh, / et ils n''ont pas de secoureur dans leur pays.
+
+
+        Ils ont reçu le Livre et l''ont perdu, / et ils sont aveugles à la Torah, perdus.
+
+
+        Vous avez mécru au Coran, alors que vous était venue / la confirmation de ce qu''a dit l''avertisseur.
+
+
+        Il fut léger aux nobles des Banū Luʾayy, / l''incendie qui se répandait à al-Buwayra.
+
+
+        Abū Sufyān ibn al-Ḥārith ibn ʿAbd al-Muṭṭalib lui répondit et dit :
+
+
+        Qu''Allah fasse durer cette œuvre, / et que le feu brûle dans ses alentours !
+
+
+        Tu sauras lequel de nous en est à l''abri, / et tu sauras à laquelle de nos deux terres cela nuit.
+
+
+        Si les palmiers y étaient des montures, / ils diraient : vous n''avez pas de place ici, partez !
+
+
+        Je dis : Abū Sufyān ibn al-Ḥārith a dit cela avant d''embrasser l''islam, et l''on a vu plus haut une partie de ces vers dans le Ṣaḥīḥ d''al-Bukhārī. Ibn Isḥāq a mentionné la réponse à Ḥassān, là-dessus, de Jabal ibn Jawwāl ath-Thaʿlabī ; nous l''avons laissée à dessein.'
+      en: 'He said: and Hassan ibn Thabit said also about the Banu Qurayza:
+
+
+        People have bound themselves by a pact who helped Quraysh, / and they have no helper in their town.
+
+
+        They were given the Book and lost it, / and they are blind to the Torah, ruined.
+
+
+        You disbelieved in the Qur''an, when there had come to you / the confirmation of what the warner said.
+
+
+        It was a light matter to the nobles of the Banu Lu''ayy, / the fire spreading at al-Buwayra.
+
+
+        Abu Sufyan ibn al-Harith ibn ''Abd al-Muttalib answered him and said:
+
+
+        May Allah make that deed last, / and may the blaze burn in its surroundings!
+
+
+        You will know which of us is sheltered from it, / and you will know which of our two lands it harms.
+
+
+        If the palm trees there were mounts, / they would say: there is no place for you here, so go!
+
+
+        I say: Abu Sufyan ibn al-Harith said this before he accepted Islam, and some of these verses have preceded in the Sahih of al-Bukhari. Ibn Ishaq mentioned the answer to Hassan about that by Jabal ibn Jawwal ath-Tha''labi; we have left it out on purpose.'
+      id: 'Ia berkata: dan Hassan bin Tsabit berkata pula tentang Bani Quraizhah:
+
+
+        Telah mengikat perjanjian orang-orang yang menolong Quraisy, / dan mereka tidak mempunyai penolong di negeri mereka.
+
+
+        Mereka diberi Kitab lalu menyia-nyiakannya, / dan mereka buta terhadap Taurat, binasa.
+
+
+        Kalian mengingkari Al-Qur''an, padahal telah didatangkan kepada kalian / pembenaran atas apa yang dikatakan sang pemberi peringatan.
+
+
+        Ringanlah bagi para pembesar Bani Lu''ay / kebakaran yang menjalar di al-Buwairah.
+
+
+        Abu Sufyan bin al-Harits bin ''Abd al-Muththalib menjawabnya dan berkata:
+
+
+        Semoga Allah melanggengkan perbuatan itu, / dan semoga api membakar di sekelilingnya!
+
+
+        Engkau akan tahu siapa di antara kita yang terlindung darinya, / dan engkau akan tahu negeri kita yang mana yang dirugikannya.
+
+
+        Seandainya pohon-pohon kurma di sana adalah tunggangan, / tentu mereka berkata: tidak ada tempat bagi kalian, maka pergilah!
+
+
+        Aku berkata: Abu Sufyan bin al-Harits mengatakan ini sebelum ia masuk Islam, dan sebagian bait ini telah lalu dalam Shahih al-Bukhari. Ibnu Ishaq menyebutkan jawaban kepada Hassan tentang itu dari Jabal bin Jawwal ats-Tsa''labi; kami meninggalkannya dengan sengaja.'
+  - kind: text
+    folded: false
+    page: 136
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: وقال حسان بن ثابت أيضا يبكى سعدا وجماعة ممن استشهد يوم بنى قريظة: ألا يا لقومى هل لما حمّ دافع / وهل ما مضى من صالح العيش راجع تذكرت عصرا قد مضى فتهافتت / بنات الحشا وانهلّ منى المدامع صبابة وجد ذكرتني اخوة / وقتلى مضى فيها طفيل ورافع وسعد فاضحوا في الجنان وأوحشت / منازلهم فالأرض منهم بلاقع وفوا يوم بدر للرسول وفوقهم / ظلال المنايا والسيوف اللوامع دعا فأجابوه بحق وكلهم / مطيع له في كل أمر وسامع فما نكلوا حتى توالوا جماعة / ولا يقطع الآجال الا المصارع لانهم يرجون منه شفاعة / إذا لم يكن إلا النبيون شافع فذلك يا خير العباد بلاؤنا / اجابتنا لله والموت ناقع لنا القدم الاولى إليك وخلفنا / لأولنا في ملة الله تابع ونعلم أن الملك لله وحده / وان قضاء الله لا بد واقع'
+    text:
+      fr: 'Ibn Isḥāq dit : et Ḥassān ibn Thābit dit aussi, pleurant Saʿd et un groupe de ceux qui tombèrent martyrs le jour des Banū Qurayẓa :
+
+
+        Ô mon peuple ! Y a-t-il qui repousse ce qui est décrété ? / Et ce qui est passé de la bonne vie revient-il ?
+
+
+        Je me suis rappelé un temps passé, et se sont effondrées / mes entrailles, et mes larmes ont coulé à flots,
+
+
+        ardeur d''un chagrin qui m''a rappelé des frères / et des tués, partis, parmi eux Ṭufayl et Rāfiʿ,
+
+
+        et Saʿd ; ils sont désormais dans les jardins, et se sont vidées / leurs demeures, et la terre est déserte d''eux.
+
+
+        Ils ont été fidèles au Messager le jour de Badr, quand au-dessus d''eux / étaient les ombres des trépas et les sabres étincelants.
+
+
+        Il appela, et ils lui répondirent avec vérité, et tous / lui obéissent en toute chose et écoutent.
+
+
+        Ils ne reculèrent pas, jusqu''à ce qu''ils se succédassent en groupe ; / et seuls les lieux où l''on tombe coupent les termes,
+
+
+        car ils espèrent de lui une intercession, / quand il n''y aura d''intercesseur que les prophètes.
+
+
+        Voilà, ô meilleur des serviteurs, notre épreuve : / notre réponse à Allah, quand la mort est là, meurtrière.
+
+
+        À nous le premier pas vers toi, et ceux qui nous suivent / suivent les premiers d''entre nous dans la religion d''Allah.
+
+
+        Et nous savons que la royauté est à Allah seul / et que le décret d''Allah arrive sans faute.'
+      en: 'Ibn Ishaq said: and Hassan ibn Thabit said also, weeping for Sa''d and a group of those who fell as martyrs on the day of the Banu Qurayza:
+
+
+        O my people! Is there any who repels what is decreed? / And does what has passed of the good life return?
+
+
+        I remembered a time gone by, and there gave way / my inmost parts, and my tears poured down,
+
+
+        the ardour of a grief that reminded me of brothers / and slain men gone, among them Tufayl and Rafi'',
+
+
+        and Sa''d; they are now in the gardens, and emptied are / their dwellings, and the earth is desolate of them.
+
+
+        They were faithful to the Messenger on the day of Badr, when above them / were the shadows of the fates and the flashing swords.
+
+
+        He called, and they answered him with truth, and all of them / obey him in every matter and listen.
+
+
+        They did not recoil, until they followed one another as a group; / and only the places of falling cut off the terms,
+
+
+        for they hope for an intercession from him, / when there will be no intercessor but the prophets.
+
+
+        That, O best of the servants, is our trial: / our answer to Allah, when death is there, deadly.
+
+
+        Ours is the first step toward you, and those behind us / follow the first of us in the religion of Allah.
+
+
+        And we know that the kingdom is Allah''s alone / and that the decree of Allah comes without fail.'
+      id: 'Ibnu Ishaq berkata: dan Hassan bin Tsabit berkata pula, menangisi Sa''d dan sekelompok orang yang gugur sebagai syahid pada hari Bani Quraizhah:
+
+
+        Wahai kaumku! Adakah penolak bagi apa yang telah ditakdirkan? / Dan apakah kehidupan baik yang telah lalu akan kembali?
+
+
+        Aku teringat masa yang telah lewat, maka runtuhlah / isi dadaku, dan air mataku bercucuran,
+
+
+        gelora duka yang mengingatkanku pada saudara-saudara / dan orang-orang terbunuh yang telah pergi, di antaranya Thufail dan Rafi'',
+
+
+        dan Sa''d; kini mereka di dalam surga, dan kosonglah / rumah-rumah mereka, dan bumi sunyi dari mereka.
+
+
+        Mereka setia kepada Rasul pada hari Badr, ketika di atas mereka / ada bayang-bayang maut dan pedang-pedang yang berkilat.
+
+
+        Beliau memanggil, dan mereka menjawabnya dengan benar, dan semuanya / menaatinya dalam segala urusan dan mendengarkan.
+
+
+        Mereka tidak mundur, hingga mereka susul-menyusul sebagai satu kelompok; / dan hanya tempat-tempat gugurlah yang memutus ajal,
+
+
+        karena mereka mengharapkan syafaat darinya, / ketika tidak ada pemberi syafaat selain para nabi.
+
+
+        Itulah, wahai sebaik-baik hamba, ujian kami: / jawaban kami kepada Allah, ketika kematian ada, mematikan.
+
+
+        Bagi kamilah langkah pertama menujumu, dan orang-orang di belakang kami / mengikuti yang pertama dari kami dalam agama Allah.
+
+
+        Dan kami mengetahui bahwa kerajaan milik Allah semata / dan bahwa ketetapan Allah pasti terjadi.'
+  quiz:
+  - block: 0
+    question:
+      ar: بم شبه حسان رسول الله ﷺ لما أتى بني قريظة؟
+      fr: À quoi Ḥassān compare-t-il le Messager d'Allah ﷺ venant à Qurayẓa ?
+      en: To what does Hassan liken the Messenger of Allah ﷺ coming to Qurayza?
+      id: Dengan apa Hassan menyerupakan Rasulullah ﷺ ketika mendatangi Quraizhah?
+    options:
+      ar:
+      - بالقمر المنير
+      - بالبحر
+      - بالجبل
+      - بالمطر
+      fr:
+      - À la lune lumineuse
+      - À la mer
+      - À la montagne
+      - À la pluie
+      en:
+      - To the shining moon
+      - To the sea
+      - To the mountain
+      - To the rain
+      id:
+      - Dengan bulan yang bercahaya
+      - Dengan laut
+      - Dengan gunung
+      - Dengan hujan
+  - block: 1
+    question:
+      ar: من أجاب حسان في شعر البويرة؟
+      fr: Qui répondit à Ḥassān au sujet d'al-Buwayra ?
+      en: Who answered Hassan about al-Buwayra?
+      id: Siapa yang menjawab Hassan tentang al-Buwairah?
+    options:
+      ar:
+      - أبو سفيان بن الحارث
+      - ضرار بن الخطاب
+      - عكرمة
+      - كعب بن أسد
+      fr:
+      - Abū Sufyān ibn al-Ḥārith
+      - Ḍirār ibn al-Khaṭṭāb
+      - ʿIkrima
+      - Kaʿb ibn Asad
+      en:
+      - Abu Sufyan ibn al-Harith
+      - Dirar ibn al-Khattab
+      - '''Ikrima'
+      - Ka'b ibn Asad
+      id:
+      - Abu Sufyan bin al-Harits
+      - Dhirar bin al-Khaththab
+      - '''Ikrimah'
+      - Ka'b bin Asad
+  - block: 2
+    question:
+      ar: ماذا يرجو أصحاب النبي ﷺ منه في شعر حسان؟
+      fr: Dans les vers de Ḥassān, qu'espèrent du Messager ceux qui lui ont répondu ?
+      en: In Hassan's verses, what do those who answered the Messenger hope for from him?
+      id: Dalam syair Hassan, apa yang diharapkan dari Rasul oleh mereka yang menjawab panggilannya?
+    options:
+      ar:
+      - الشفاعة
+      - المال
+      - الإمارة
+      - الأرض
+      fr:
+      - L'intercession
+      - Des biens
+      - Le commandement
+      - Des terres
+      en:
+      - Intercession
+      - Wealth
+      - Command
+      - Land
+      id:
+      - Syafaat
+      - Harta
+      - Kepemimpinan
+      - Tanah
