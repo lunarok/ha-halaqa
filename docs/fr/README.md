@@ -1089,6 +1089,7 @@ vous avez lu. Chapitres disponibles :
 96. **La mort d'Ibn Ubayy et le hajj d'Abū Bakr** (6 épisodes) : la prière sur Ibn Ubayy, les journées des Anṣār par Ḥassān, la sourate Barāʾa, les hérauts de Minā, les événements de l'année neuf.
 97. **Les délégations : Muzayna, Tamīm et ʿAbd al-Qays** (8 épisodes) : l'année des délégations, l'orateur et le poète de Tamīm, « il y a, dans l'éloquence, de la magie », al-Ashajj, al-Jārūd.
 98. **Thumāma, Musaylima et la délégation de Najrān** (9 épisodes) : Thumāma attaché dans la mosquée, le rêve des deux bracelets, la lettre de Musaylima, l'évêque de Najrān, l'échange de malédictions évité.
+99. **ʿĀmir ibn aṭ-Ṭufayl, Arbad et Ḍimām** (6 épisodes) : le complot de ʿĀmir et d'Arbad, la main desséchée sur l'épée, la foudre, les questions de Ḍimām ibn Thaʿlaba.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
