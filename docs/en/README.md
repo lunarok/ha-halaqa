@@ -987,6 +987,8 @@ available:
     the dwellings, the coming of the family, the fever of Medina.
 29. **The covenant, the brotherhood and the adhan** (8 episodes): the covenant of Medina, brothers two by two,
     the generosity of the Ansar, the birth of Ibn az-Zubayr, the call to prayer, the first expeditions.
+30. **The second year, the first campaigns** (9 episodes): Mukhayriq, the hypocrites of Medina,
+    al-Abwa', Hamza at the seashore, Buwat, al-'Ushayra, the first Badr.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

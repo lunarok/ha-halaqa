@@ -1009,6 +1009,8 @@ vous avez lu. Chapitres disponibles :
     les demeures, l'arrivée de la famille, la fièvre de Médine.
 29. **Le pacte, la fraternité et l'adhān** (8 épisodes) : le pacte de Médine, les frères deux à deux,
     la générosité des Anṣār, la naissance d'Ibn az-Zubayr, l'appel à la prière, les premières expéditions.
+30. **La deuxième année, les premières sorties** (9 épisodes) : Mukhayrīq, les hypocrites de Médine,
+    al-Abwāʾ, Ḥamza au bord de la mer, Buwāṭ, al-ʿUshayra, la première Badr.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
