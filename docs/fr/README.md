@@ -1108,6 +1108,7 @@ vous avez lu. Chapitres disponibles :
 115. **Ghadīr Khumm** (5 épisodes) : la plainte contre ʿAlī, le discours sur la route du retour, « Celui dont je suis le mawlā », les témoins d'al-Kūfa, ce qui est sûr et ce qui est rejeté.
 116. **L'an onze : le compte des expéditions** (7 épisodes) : l'année s'ouvre à Médine, vingt-sept expéditions, trente-huit détachements, « As-tu fendu son cœur ? », le turban de ʿAbd ar-Raḥmān, l'armée d'Usāma.
 117. **Les signes annonciateurs et le début de la maladie** (9 épisodes) : « Tu mourras », la nuit à al-Baqīʿ, « Oh, ma tête ! », la maison de ʿĀʾisha, le jeudi, l'écrit, le dernier discours, la porte d'Abū Bakr, « Voici mon dos ».
+118. **Abū Bakr dirige la prière** (6 épisodes) : « Où est Abū Bakr ? », les compagnes de Yūsuf, « Les gens ont-ils prié ? », qui priait derrière qui, le rideau levé, le dernier regard.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

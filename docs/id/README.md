@@ -1096,6 +1096,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 115. **Ghadir Khum** (5 episode): keluhan terhadap 'Ali, khotbah di jalan pulang, "Siapa yang aku adalah maulanya", para saksi di Kufah, yang pasti dan yang tertolak.
 116. **Tahun kesebelas: hitungan peperangan dan pengiriman pasukan** (7 episode): tahun dibuka di Madinah, dua puluh tujuh peperangan, tiga puluh delapan pasukan, "Apakah engkau membelah hatinya?", serban 'Abdurrahman, pasukan Usamah.
 117. **Tanda-tanda yang mengisyaratkan dan awal sakitnya** (9 episode): "Sungguh engkau akan mati", malam di Baqi', "Aduh, kepalaku!", rumah 'Aisyah, hari Kamis, tulisan itu, khotbah terakhir, pintu Abu Bakar, "Inilah punggungku".
+118. **Abu Bakar mengimami salat** (6 episode): "Di mana Abu Bakar?", perempuan-perempuan Yusuf, "Apakah orang-orang sudah salat?", siapa salat di belakang siapa, tirai yang tersingkap, pandangan terakhir.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

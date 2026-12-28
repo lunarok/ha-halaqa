@@ -1086,6 +1086,7 @@ available:
 115. **Ghadir Khumm** (5 episodes): the complaint against 'Ali, the sermon on the road back, "Whoever has me as his mawla", the witnesses of al-Kufa, what is certain and what is rejected.
 116. **The year eleven: the count of the expeditions** (7 episodes): the year opens in Medina, twenty-seven expeditions, thirty-eight detachments, "Did you split open his heart?", the turban of 'Abd ar-Rahman, the army of Usama.
 117. **The signs that foretold it and the start of the illness** (9 episodes): "You will die", the night at al-Baqi', "Oh, my head!", the house of 'A'isha, the Thursday, the writing, the last sermon, the door of Abu Bakr, "Here is my back".
+118. **Abu Bakr leads the prayer** (6 episodes): "Where is Abu Bakr?", the companions of Yusuf, "Have the people prayed?", who prayed behind whom, the curtain raised, the last look.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
