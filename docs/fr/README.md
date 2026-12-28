@@ -1073,6 +1073,7 @@ vous avez lu. Chapitres disponibles :
 80. **La marche vers La Mecque** (7 épisodes) : le jeûne en route, le cousin pardonné, l'islam d'Abū Sufyān, le défilé des tribus.
 81. **L'entrée à La Mecque** (6 épisodes) : la tête baissée, le père d'Abū Bakr, l'étendard de Saʿd, al-Khandama, les graciés, Umm Hāniʾ.
 82. **La Kaaba et le pardon** (8 épisodes) : « Allez, vous êtes libres », les idoles, l'appel de Bilāl, la cité sacrée, les Anṣār, Faḍāla et Ṣafwān, Ibn az-Zibaʿrā.
+83. **Khālid et les Banū Jadhīma** (6 épisodes) : le poème de Ḥassān, l'idole de ʿAbbās ibn Mirdās, le désaveu du Prophète ﷺ, Ibn ʿUmar et son captif, Ḥubaysh, al-ʿUzzā.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
