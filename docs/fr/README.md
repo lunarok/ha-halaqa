@@ -1102,6 +1102,7 @@ vous avez lu. Chapitres disponibles :
 109. **Le hajj d'adieu : la talbiya et le récit de Jābir** (10 épisodes) : les mots de la talbiya, le long récit de Jābir, aṣ-Ṣafā et al-Marwa, Fāṭima et les offrandes, le discours de ʿArafa, de ʿArafa à Zamzam, l'entrée à La Mecque.
 110. **Le hajj d'adieu : le tour de la Maison et la course** (7 épisodes) : ʿUmar et la Pierre noire, les angles du Yémen, le trot, à pied ou monté, aṣ-Ṣafā et al-Marwa, la foule, les larmes de ʿĀʾisha.
 111. **Le hajj d'adieu : d'al-Abṭaḥ à ʿArafa** (10 épisodes) : la désacralisation, ʿAlī arrive du Yémen, la tente rouge, vers Minā, le discours, la station, la coupe de lait, la meilleure invocation, le pardon et le verset.
+112. **Le hajj d'adieu : la nuit d'al-Muzdalifa** (7 épisodes) : « Le calme, le calme ! », « La prière est devant toi », la piété n'est pas dans la hâte, les prières de Jamʿ, les faibles partent dans la nuit, avant le lever du soleil, la vallée de Muḥassir.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

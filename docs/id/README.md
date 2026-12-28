@@ -1090,6 +1090,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 109. **Haji wada': talbiyah dan kisah Jabir** (10 episode): kata-kata talbiyah, kisah panjang Jabir, Shafa dan Marwah, Fathimah dan hewan hadyu, khotbah 'Arafah, dari 'Arafah ke Zamzam, memasuki Makkah.
 110. **Haji wada': tawaf dan sai** (7 episode): 'Umar dan Hajar Aswad, Rukun Yamani, lari kecil, berjalan kaki atau berkendara, Shafa dan Marwah, kerumunan orang, air mata 'Aisyah.
 111. **Haji wada': dari al-Abthah ke 'Arafah** (10 episode): bertahalul, 'Ali tiba dari Yaman, kemah merah, menuju Mina, khotbah, wukuf, semangkuk susu, doa yang paling utama, ampunan dan ayat pada petang itu.
+112. **Haji wada': malam Muzdalifah** (7 episode): "Tenanglah, tenanglah!", "Salat ada di depanmu", kebajikan bukan dengan tergesa-gesa, salat di Jam', yang lemah berangkat di malam hari, sebelum matahari terbit, lembah Muhassir.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

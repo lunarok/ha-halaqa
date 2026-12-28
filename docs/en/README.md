@@ -1080,6 +1080,7 @@ available:
 109. **The farewell hajj: the talbiya and the account of Jabir** (10 episodes): the words of the talbiya, the long account of Jabir, as-Safa and al-Marwa, Fatima and the offerings, the sermon at 'Arafa, from 'Arafa to Zamzam, the entry into Mecca.
 110. **The farewell hajj: going round the House and the running** (7 episodes): 'Umar and the Black Stone, the Yemeni corners, the trotting, on foot or riding, as-Safa and al-Marwa, the crowd, the tears of 'A'isha.
 111. **The farewell hajj: from al-Abtah to 'Arafa** (10 episodes): leaving the sacred state, 'Ali arrives from Yemen, the red tent, to Mina, the sermon, the standing, the cup of milk, the best supplication, the pardon and the verse.
+112. **The farewell hajj: the night of al-Muzdalifa** (7 episodes): "Calmly, calmly!", "The prayer is ahead of you", piety is not in haste, the prayers of Jam', the weak leave by night, before the sun rose, the valley of Muhassir.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
