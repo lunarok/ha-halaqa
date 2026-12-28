@@ -1107,6 +1107,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 126. **Anak-anak beliau** (4 episode): jumlah dan urutan mereka, keempat putrinya, putranya Ibrahim, "mata berlinang dan hati bersedih".
 127. **Para maula beliau** (9 episode): Usamah dan Zaid, Abu Rafi', Tsauban, Safinah dan singa, Salman, Syuqran, Abu Bakrah, Abu Muwaihibah.
 128. **Para budak perempuan beliau** (4 episode): Ummu Aiman "ibuku setelah ibuku", Khulaisah, Razinah, Salma, Syirin, Maimunah, Ummu 'Ayyasy.
+129. **Para pelayan beliau dari kalangan sahabat** (6 episode): Anas bin Malik, Bilal, Dzu Mikhmar, Rabi'ah bin Ka'b, Ibnu Mas'ud, 'Uqbah, Qais, al-Mughirah, al-Miqdad dan susu yang berkah.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

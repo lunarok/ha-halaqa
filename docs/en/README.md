@@ -1097,6 +1097,7 @@ available:
 126. **His children** (4 episodes): their number and their order, his four daughters, his son Ibrahim, "the eye sheds tears and the heart grieves".
 127. **His freedmen** (9 episodes): Usama and Zayd, Abu Rafi', Thawban, Safina and the lion, Salman, Shuqran, Abu Bakra, Abu Muwayhiba.
 128. **His slave girls** (4 episodes): Umm Ayman "my mother after my mother", Khulaysa, Razina, Salma, Shirin, Maymuna, Umm 'Ayyash.
+129. **His servants among the Companions** (6 episodes): Anas ibn Malik, Bilal, Dhu Mikhmar, Rabi'a ibn Ka'b, Ibn Mas'ud, 'Uqba, Qays, al-Mughira, al-Miqdad and the blessed milk.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
