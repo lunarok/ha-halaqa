@@ -933,6 +933,8 @@ available:
    up to 'Adnan.
 2. **His birth ﷺ** (7 episodes): the day, the Year of the Elephant, his parents, the
    light, his name, the signs of that night.
+3. **His nursing and childhood ﷺ** (9 episodes): Halima, the opening of the chest, the
+   death of his mother, his grandfather, his uncle, the monk Bahira.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

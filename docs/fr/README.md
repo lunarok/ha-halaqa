@@ -957,6 +957,8 @@ vous avez lu. Chapitres disponibles :
    ʿAdnān.
 2. **Sa naissance ﷺ** (7 épisodes) : le jour, l'année de l'Éléphant, ses parents,
    la lumière, son nom, les signes de cette nuit.
+3. **Son allaitement et son enfance ﷺ** (9 épisodes) : Ḥalīma, l'ouverture de la
+   poitrine, la mort de sa mère, son grand-père, son oncle, le moine Baḥīrā.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

@@ -945,6 +945,8 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
    sampai 'Adnan.
 2. **Kelahirannya ﷺ** (7 episode): harinya, Tahun Gajah, kedua orang tuanya, cahaya,
    namanya, tanda-tanda malam itu.
+3. **Penyusuan dan masa kecilnya ﷺ** (9 episode): Halimah, pembelahan dada, wafatnya
+   ibunya, kakeknya, pamannya, rahib Bahira.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
