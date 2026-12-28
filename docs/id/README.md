@@ -1073,6 +1073,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 92. **Perang Tabuk: dari Madinah ke Tabuk** (13 episode): perintah berangkat, persiapan, 'Utsman, orang-orang yang menangis, Abu Musa, keberangkatan, Abu Khaitsamah, Abu Dzar, kehausan, bekal, al-Hijr, angin, mata air.
 93. **Tinggal di Tabuk dan perjalanan pulang** (9 episode): khutbah di dekat pohon kurma, shalat atas orang yang jauh, utusan Heraklius, Ailah, Ukaidir, air Wadi al-Musyaqqaq, Dzul Bijadain, Abu Ruhm, makar di jalan bukit.
 94. **Masjid Dhirar dan Ka'b bin Malik** (8 episode): masjid yang dibakar, tiba di Madinah, lima puluh malam Ka'b dan tobatnya, Abu Lubabah dan tiang-tiang masjid, syair al-'Abbas.
+95. **Utusan Tsaqif dan penghancuran al-Lat** (8 episode): kesyahidan 'Urwah bin Mas'ud, "tidak ada kebaikan dalam agama tanpa shalat", 'Utsman bin Abil 'Ash, al-Mughirah dan beliung, surat untuk Tsaqif.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

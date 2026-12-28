@@ -1063,6 +1063,7 @@ available:
 92. **The expedition of Tabuk: from Medina to Tabuk** (13 episodes): the order to march, the preparations, 'Uthman, those who wept, Abu Musa, the departure, Abu Khaythama, Abu Dharr, the thirst, the provisions, al-Hijr, the wind, the spring.
 93. **The stay at Tabuk and the return** (9 episodes): the sermon by the palm tree, the prayer over an absent man, the envoy of Heraclius, Ayla, Ukaydir, the water of Wadi al-Mushaqqaq, Dhu al-Bijadayn, Abu Ruhm, the plot at the pass.
 94. **The Mosque of Harm and Ka'b ibn Malik** (8 episodes): the mosque burned, the arrival in Medina, Ka'b's fifty nights and his repentance, Abu Lubaba and the pillars, the poem of al-'Abbas.
+95. **The delegation of Thaqif and the demolition of al-Lat** (8 episodes): the martyrdom of 'Urwa ibn Mas'ud, "no good in a religion without prayer", 'Uthman ibn Abi al-'As, al-Mughira and the pickaxe, the document for Thaqif.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

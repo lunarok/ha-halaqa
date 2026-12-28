@@ -1085,6 +1085,7 @@ vous avez lu. Chapitres disponibles :
 92. **L'expédition de Tabūk : de Médine à Tabūk** (13 épisodes) : l'ordre de marcher, les préparatifs, ʿUthmān, ceux qui pleurèrent, Abū Mūsā, le départ, Abū Khaythama, Abū Dharr, la soif, les provisions, al-Ḥijr, le vent, la source.
 93. **Le séjour à Tabūk et le retour** (9 épisodes) : le sermon au palmier, la prière sur un absent, l'envoyé d'Héraclius, Ayla, Ukaydir, l'eau de Wādī al-Mushaqqaq, Dhū al-Bijādayn, Abū Ruhm, le complot du défilé.
 94. **La mosquée du Dommage et Kaʿb ibn Mālik** (8 épisodes) : la mosquée brûlée, l'arrivée à Médine, les cinquante nuits de Kaʿb et son repentir, Abū Lubāba et les piliers, le poème d'al-ʿAbbās.
+95. **La délégation de Thaqīf et la démolition d'al-Lāt** (8 épisodes) : le martyre de ʿUrwa ibn Masʿūd, « pas de bien dans une religion sans prière », ʿUthmān ibn Abī al-ʿĀṣ, al-Mughīra et la pioche, l'écrit pour Thaqīf.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
