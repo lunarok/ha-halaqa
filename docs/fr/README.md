@@ -1017,6 +1017,8 @@ vous avez lu. Chapitres disponibles :
     la pluie, le conseil d'al-Ḥubāb.
 33. **Badr, les rangs et l'invocation** (10 épisodes) : l'abri, ʿUtba et Abū Jahl, Sawād, le combat singulier,
     les anges, ʿUmayr ibn al-Ḥumām.
+34. **Badr, le combat et les anges** (9 épisodes) : le récit de ʿAlī, « En avant, Ḥayzūm ! », Iblīs et Surāqa,
+    la poignée de cailloux, ceux qu'il ne fallait pas tuer.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

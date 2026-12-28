@@ -33,7 +33,7 @@ CHAPTERS = {
     "aqaba2": 9, "hijra": 7, "ghar": 6, "rihla": 7,
     "madina": 8, "annee1": 8, "masjid": 8,
     "ulfa": 8, "annee2": 9, "qibla": 8,
-    "badr1": 13, "badr2": 10}
+    "badr1": 13, "badr2": 10, "badr3": 9}
 
 
 @pytest.fixture(scope="module")

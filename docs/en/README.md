@@ -995,6 +995,8 @@ available:
     the rain, the advice of al-Hubab.
 33. **Badr, the ranks and the prayer** (10 episodes): the shelter, 'Utba and Abu Jahl, Sawad, the single combat,
     the angels, 'Umayr ibn al-Humam.
+34. **Badr, the battle and the angels** (9 episodes): 'Ali's account, "Forward, Hayzum!", Iblis and Suraqa,
+    the handful of pebbles, those who were not to be killed.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

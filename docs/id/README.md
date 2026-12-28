@@ -1005,6 +1005,8 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
     hujan, pendapat al-Hubab.
 33. **Badar, barisan dan doa** (10 episode): pondok, 'Utbah dan Abu Jahl, Sawad, duel,
     para malaikat, 'Umair bin al-Humam.
+34. **Badar, pertempuran dan malaikat** (9 episode): kisah 'Ali, "Majulah, Haizum!", Iblis dan Suraqah,
+    segenggam kerikil, mereka yang tidak boleh dibunuh.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
