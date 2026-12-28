@@ -1044,6 +1044,7 @@ available:
 73. **The 'umra of fulfillment** (9 episodes): the names, the brisk walk, Ibn Rawaha's verses, three nights in Mecca, the weapons left at Ya'jaj, Maymuna, Hamza's daughter, the end of the year seven.
 74. **The Islam of 'Amr ibn al-'As and Khalid ibn al-Walid** (5 episodes): 'Amr with the Negus, the road to Medina, Khalid's letter and dream, his pledge, Shuja' and Ka'b.
 75. **The expedition of Mu'ta** (12 episodes): the three commanders, Ma'an, the battle, Khalid, the Prophet's ﷺ account on the pulpit, the return, Ja'far's orphans.
+76. **The commanders and martyrs of Mu'ta** (10 episodes): Zayd, Ja'far, 'Abd Allah ibn Rawaha, the martyrs, the poems of Hassan and Ka'b.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
