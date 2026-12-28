@@ -987,6 +987,8 @@ vous avez lu. Chapitres disponibles :
 17. **La lune fendue** (4 épisodes) : les récits des Compagnons, les voyageurs interrogés.
 18. **La mort d'Abū Ṭālib et de Khadīja** (7 épisodes) : les derniers mots d'Abū Ṭālib, son
     enterrement, le souvenir de Khadīja.
+19. **ʿĀʾisha, Sawda et le voyage à aṭ-Ṭāʾif** (8 épisodes) : les deux mariages, le refus de
+    Thaqīf, ʿAddās, l'ange des montagnes, la protection d'al-Muṭʿim.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

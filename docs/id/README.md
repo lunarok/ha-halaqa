@@ -975,6 +975,8 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 17. **Terbelahnya bulan** (4 episode): riwayat para sahabat, para musafir yang ditanya.
 18. **Wafatnya Abu Thalib dan Khadijah** (7 episode): kata-kata terakhir Abu Thalib,
     pemakamannya, kenangan tentang Khadijah.
+19. **'Aisyah, Saudah, dan perjalanan ke Thaif** (8 episode): dua pernikahan, penolakan Tsaqif,
+    'Addas, malaikat gunung, perlindungan al-Muth'im.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

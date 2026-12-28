@@ -965,6 +965,8 @@ available:
     questioned.
 18. **The death of Abu Talib and of Khadija** (7 episodes): the last words of Abu Talib, his
     burial, the memory of Khadija.
+19. **'A'isha, Sawda and the journey to at-Ta'if** (8 episodes): the two marriages, the refusal of
+    Thaqif, 'Addas, the angel of the mountains, the protection of al-Mut'im.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
