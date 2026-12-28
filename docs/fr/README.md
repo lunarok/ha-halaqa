@@ -971,6 +971,8 @@ vous avez lu. Chapitres disponibles :
    d'Abū Ṭālib.
 9. **Les épreuves des plus faibles** (10 épisodes) : les offres de Quraysh, les trois questions,
    Bilāl, la famille de Yāsir, Khabbāb.
+10. **Les débats avec les associateurs** (7 épisodes) : al-Walīd et ʿUtba devant le Coran,
+    les trois nuits d'écoute, l'aveu d'Abū Jahl.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

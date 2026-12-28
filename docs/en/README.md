@@ -947,6 +947,8 @@ available:
    of Abu Talib.
 9. **The trials of the weak** (10 episodes): the offers of Quraysh, the three questions, Bilal,
    the family of Yasir, Khabbab.
+10. **Debating the idolaters** (7 episodes): al-Walid and 'Utba before the Qur'an, the three
+    nights of listening, the admission of Abu Jahl.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

@@ -959,6 +959,8 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
    perlindungan Abu Thalib.
 9. **Ujian kaum yang lemah** (10 episode): tawaran Quraisy, tiga pertanyaan, Bilal,
    keluarga Yasir, Khabbab.
+10. **Perdebatan dengan kaum musyrik** (7 episode): al-Walid dan 'Utbah di hadapan Al-Qur'an,
+    tiga malam mendengarkan, pengakuan Abu Jahal.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
