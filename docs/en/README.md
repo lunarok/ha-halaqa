@@ -963,6 +963,8 @@ available:
     the five prayers, the news told to Quraysh.
 17. **The splitting of the moon** (4 episodes): the accounts of the Companions, the travellers
     questioned.
+18. **The death of Abu Talib and of Khadija** (7 episodes): the last words of Abu Talib, his
+    burial, the memory of Khadija.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

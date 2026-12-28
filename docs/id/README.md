@@ -973,6 +973,8 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 16. **Isra dan Mikraj** (10 episode): Buraq, Baitulmaqdis, langit, salat lima waktu,
     pemberitahuan kepada Quraisy.
 17. **Terbelahnya bulan** (4 episode): riwayat para sahabat, para musafir yang ditanya.
+18. **Wafatnya Abu Thalib dan Khadijah** (7 episode): kata-kata terakhir Abu Thalib,
+    pemakamannya, kenangan tentang Khadijah.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

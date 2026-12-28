@@ -985,6 +985,8 @@ vous avez lu. Chapitres disponibles :
 16. **Le voyage nocturne et l'ascension** (10 épisodes) : al-Burāq, Jérusalem, les cieux,
     les cinq prières, l'annonce à Quraysh.
 17. **La lune fendue** (4 épisodes) : les récits des Compagnons, les voyageurs interrogés.
+18. **La mort d'Abū Ṭālib et de Khadīja** (7 épisodes) : les derniers mots d'Abū Ṭālib, son
+    enterrement, le souvenir de Khadīja.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
