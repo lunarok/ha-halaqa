@@ -1114,6 +1114,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 133. **Syamail: tubuh, keharuman, dan cap kenabian** (6 episode): tangan, perawakan, keharuman, Ummu Sulaim, cap kenabian.
 134. **Syamail: digambarkan 'Ali, Ummu Ma'bad, dan Hind** (7 episode): tiga gambaran panjang, tutur kata, kehidupan di rumah, majelis, al-Hasan dan al-Husain.
 135. **Syamail: akhlak beliau** (8 episode): "Akhlaknya adalah Al-Qur'an", pemaafan, keberanian, Anas, Abu 'Umair, kerendahan hati, ucapan, senyuman.
+136. **Syamail: kedermawanan, kerendahan hati dan gurauan beliau** (6 episode): angin yang diembuskan, harta dari al-Bahrain, pekerjaan di rumah, lembaran Sahl, anak unta betina, Zahir.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

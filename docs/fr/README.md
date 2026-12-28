@@ -1126,6 +1126,7 @@ vous avez lu. Chapitres disponibles :
 133. **Shamāʾil : son corps, son parfum et le sceau** (6 épisodes) : ses mains, sa taille, son odeur, Umm Sulaym, le sceau de la prophétie.
 134. **Shamāʾil : décrit par ʿAlī, Umm Maʿbad et Hind** (7 épisodes) : trois longues descriptions, sa parole, sa vie chez lui, son assemblée, al-Ḥasan et al-Ḥusayn.
 135. **Shamāʾil : son caractère** (8 épisodes) : « Son caractère était le Coran », le pardon, la bravoure, Anas, Abū ʿUmayr, l'humilité, la parole, le sourire.
+136. **Shamāʾil : sa générosité, sa modestie, son humour** (6 épisodes) : le vent envoyé, l'argent d'al-Baḥrayn, le travail à la maison, la feuille de Sahl, le petit de la chamelle, Zāhir.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
