@@ -1,0 +1,1345 @@
+format: halaqa-sira/1
+chapter:
+  id: siegetaif
+  order: 88
+  title:
+    ar: غزوة الطائف
+    fr: Le siège d'aṭ-Ṭāʾif
+    en: The siege of at-Ta'if
+    id: Pengepungan Thaif
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 4, p. 345-352, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: siegetaif.01
+  title:
+    ar: ثقيف تغلق أبواب الطائف
+    fr: Thaqīf ferme les portes de la ville
+    en: Thaqif shuts the gates of the city
+    id: Tsaqif menutup gerbang kota
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 345
+    quran_refs: []
+    text_ar: '§غزوة الطائف§ قال عروة وموسى بن عقبة عن الزهري: قاتل رسول الله ﷺ يوم حنين وحاصر الطائف في شوال سنة ثمان. وقال محمد بن إسحاق: ولما قدم فل ثقيف الطائف أغلقوا عليهم أبواب مدينتها وصنعوا الصنائع للقتال ولم يشهد حنينا ولا حصار الطائف عروة بن مسعود ولا غيلان بن سلمة كانا بجرش يتعلمان صنعة الدبابات والمجانيق والضبور. قال ثم سار رسول الله ﷺ الى الطائف حين فرغ من حنين فقال كعب بن مالك في ذلك: *'
+    text:
+      fr: '§L''expédition d''aṭ-Ṭāʾif§
+
+
+        ʿUrwa et Mūsā ibn ʿUqba dirent, d''az-Zuhrī : le Messager d''Allah ﷺ combattit le jour de Ḥunayn et assiégea aṭ-Ṭāʾif en shawwāl de l''an huit.
+
+
+        Muḥammad ibn Isḥāq dit : quand les débris de Thaqīf arrivèrent à aṭ-Ṭāʾif, ils fermèrent sur eux les portes de leur ville et firent leurs préparatifs pour le combat. Ni ʿUrwa ibn Masʿūd ni Ghaylān ibn Salama n''assistèrent à Ḥunayn ni au siège d''aṭ-Ṭāʾif : ils étaient à Jurash, où ils apprenaient l''art des tortues de siège, des mangonneaux et des mantelets de peaux. Il dit : puis le Messager d''Allah ﷺ marcha vers aṭ-Ṭāʾif quand il en eut fini avec Ḥunayn. Kaʿb ibn Mālik dit à ce sujet :'
+      en: '§The expedition of at-Ta''if§
+
+
+        ''Urwa and Musa ibn ''Uqba said, from az-Zuhri: the Messenger of Allah ﷺ fought on the day of Hunayn and besieged at-Ta''if in Shawwal of the year eight.
+
+
+        Muhammad ibn Ishaq said: when the remnants of Thaqif reached at-Ta''if, they shut the gates of their city upon themselves and made their preparations for fighting. Neither ''Urwa ibn Mas''ud nor Ghaylan ibn Salama was present at Hunayn or at the siege of at-Ta''if: they were at Jurash, learning the craft of siege shelters, mangonels and hide mantlets. He said: then the Messenger of Allah ﷺ marched to at-Ta''if when he had finished with Hunayn. Ka''b ibn Malik said about that:'
+      id: '§Perang Thaif§
+
+
+        ''Urwah dan Musa bin ''Uqbah berkata, dari az-Zuhri: Rasulullah ﷺ berperang pada hari Hunain dan mengepung Thaif pada bulan Syawal tahun delapan.
+
+
+        Muhammad bin Ishaq berkata: ketika sisa-sisa Tsaqif tiba di Thaif, mereka menutup gerbang kota mereka dan membuat persiapan untuk berperang. ''Urwah bin Mas''ud dan Ghailan bin Salamah tidak menghadiri Hunain maupun pengepungan Thaif: keduanya berada di Jurasy, mempelajari pembuatan pelindung pengepungan, manjaniq dan perisai kulit. Ia berkata: kemudian Rasulullah ﷺ berjalan ke Thaif ketika selesai dari Hunain. Ka''b bin Malik berkata tentang itu:'
+  - kind: more
+    folded: true
+    page: 345
+    quran_refs: []
+    text_ar: قضينا من تهامة كل ريب / وخيبر ثم أجمعنا السيوفا نخبرها ولو نطقت لقالت / قواطعهن دوسا أو ثقيفا فلست لحاضن إن لم تروها / بساحة داركم منا ألوفا وننتزع العروش ببطن وجّ / وتصبح دوركم منكم خلوفا ويأتيكم لنا سرعان خيل / يغادر خلفه جمعا كثيفا إذا نزلوا بساحتكم سمعتم / لها مما أناخ بها رجيفا بأيديهم قواضب مرهفات / يزرن المصطلين بها الحتوفا كأمثال العقائق أخلصتها / قيون الهند لم تضرب كتيفا تخال جديّة الأبطال فيها / غداة الزحف جاديا مدوفا أجدهم أليس لهم نصيح / من الأقوام كان بنا عريفا يخبرهم بأنا قد جمعنا / عتاق الخيل والنجب الطروفا وأنا قد أتيناهم بزحف / يحيط بسور حصنهم صفوفا رئيسهم النبي وكان صلبا / نقى القلب مصطبرا عزوفا رشيد الأمر ذا حكم وعلم / وحلم لم يكن نزقا خفيفا نطيع نبينا ونطيع ربا / هو الرحمن كان بنا رءوفا فان تلقوا إلينا السلم نقبل / ونجعلكم لنا عضدا وريفا وإن تأبوا نجاهدكم ونصبر / ولا يك أمرنا رعشا ضعيفا نجالد ما بقينا أو تنيبوا / الى الإسلام إذعانا مضيفا نجاهد لا نبالى ما لقينا / أأهلكنا التلاد أم الطريفا وكم من معشر ألبوا علينا / صميم الجذم منهم والحليفا أتونا لا يرون لهم كفاء / فجدعنا المسامع والأنوفا بكل مهند لين صقيل / نسوقهم بها سوقا عنيفا لأمر الله والإسلام حتى / يقوم الدين معتدلا حنيفا وتنسى اللات والعزى وودّ / ونسلبها القلائد والشنوفا فأمسوا قد أقروا واطمأنوا / ومن لا يمتنع يقبل خسوفا
+    text: {}
+  - kind: hadith
+    folded: true
+    page: 346
+    quran_refs: []
+    text_ar: 'وقال ابن إسحاق: فأجابه كنانة بن عبد ياليل بن عمرو بن عمير الثقفي: قلت: قد وفد على رسول الله ﷺ بعد ذلك في وفد ثقيف فأسلم معهم. قاله موسى بن عقبة وأبو إسحاق وأبو عمر بن عبد البر وابن الأثير وغير واحد، وزعم المدائني أنه لم يسلم بل صار الى بلاد الروم فتنصر ومات بها: من كان يبغينا يريد قتالنا / فإنّا بدار معلم لا نريمها وجدنا بها الآباء من قبل ما ترى / وكانت لنا أطواؤها وكرومها وقد جربتنا قبل عمرو بن عامر / فأخبرها ذو رأيها وحليمها وقد علمت - إن قالت الحق - أننا / إذا ما أتت صعر الخدود نقيمها نقوّمها حتى يلين شريسها / ويعرف للحق المبين ظلومها علينا دلاص من تراب محرق / كلون السماء زينتها نجومها نرفعها عنا ببيض صوارم / إذا جردت في غمرة لا نشيمها'
+    text:
+      fr: 'Ibn Isḥāq dit : Kināna ibn ʿAbd Yālīl ibn ʿAmr ibn ʿUmayr ath-Thaqafī lui répondit.
+
+
+        Je dis : il vint après cela auprès du Messager d''Allah ﷺ, dans la délégation de Thaqīf, et embrassa l''islam avec eux. C''est ce que disent Mūsā ibn ʿUqba, Abū Isḥāq, Abū ʿUmar ibn ʿAbd al-Barr, Ibn al-Athīr et plus d''un autre. Al-Madāʾinī prétendit qu''il n''embrassa pas l''islam, mais s''en alla au pays des Byzantins, se fit chrétien et y mourut.
+
+
+        Qui nous recherche en voulant nous combattre, / nous sommes dans une demeure connue que nous ne quittons pas.
+
+
+        Nous y avons trouvé les pères avant ce que tu vois, / et à nous étaient ses puits et ses vignes.
+
+
+        ʿAmr ibn ʿĀmir nous a éprouvés auparavant, / et l''homme d''avis et de sagesse parmi eux les en a informés.
+
+
+        Ils savent, s''ils disent la vérité, que nous, / quand viennent des joues détournées par l''orgueil, nous les redressons.
+
+
+        Nous les redressons jusqu''à ce que s''adoucisse le plus rude / et que l''injuste reconnaisse la vérité évidente.
+
+
+        Sur nous sont des cottes luisantes, de l''héritage de Muḥarriq [le texte porte « تراب », lire : تراث], / couleur du ciel qu''ont orné ses étoiles.
+
+
+        Nous les écartons de nous avec des lames blanches et tranchantes : / dégainées dans la mêlée, nous ne les rengainons pas.'
+      en: 'Ibn Ishaq said: Kinana ibn ''Abd Yalil ibn ''Amr ibn ''Umayr ath-Thaqafi answered him.
+
+
+        I say: he came after that to the Messenger of Allah ﷺ in the delegation of Thaqif and embraced Islam with them. This is said by Musa ibn ''Uqba, Abu Ishaq, Abu ''Umar ibn ''Abd al-Barr, Ibn al-Athir and more than one other. Al-Mada''ini claimed that he did not embrace Islam, but went to the land of the Byzantines, became a Christian and died there.
+
+
+        Whoever seeks us, wanting to fight us, / we are in a well-known abode that we do not leave.
+
+
+        We found the fathers there before what you see, / and ours were its wells and its vines.
+
+
+        ''Amr ibn ''Amir tested us before, / and their man of judgement and forbearance informed them of it.
+
+
+        They know, if they speak the truth, that we, / when cheeks come turned away in pride, set them straight.
+
+
+        We straighten them until the harshest of them softens / and the wrongdoer among them acknowledges the clear truth.
+
+
+        Upon us are gleaming coats of mail from the legacy of Muharriq [the text has "تراب", read: تراث], / the color of the sky adorned by its stars.
+
+
+        We lift them from us with sharp white blades: / once drawn in the thick of battle, we do not sheathe them.'
+      id: 'Ibnu Ishaq berkata: Kinanah bin ''Abd Yalil bin ''Amr bin ''Umair ats-Tsaqafi menjawabnya.
+
+
+        Aku berkata: sesudah itu ia datang kepada Rasulullah ﷺ dalam utusan Tsaqif dan masuk Islam bersama mereka. Demikian kata Musa bin ''Uqbah, Abu Ishaq, Abu ''Umar bin ''Abdil Barr, Ibnu al-Atsir dan lebih dari seorang lainnya. Al-Mada''ini menyatakan bahwa ia tidak masuk Islam, melainkan pergi ke negeri Romawi, menjadi Nasrani dan mati di sana.
+
+
+        Siapa yang mencari kami, hendak memerangi kami, / kami berada di negeri yang dikenal, tidak kami tinggalkan.
+
+
+        Kami dapati leluhur di sana sebelum apa yang kaulihat, / dan milik kamilah sumur-sumur dan kebun anggurnya.
+
+
+        ''Amr bin ''Amir telah menguji kami sebelumnya, / lalu yang berpendapat dan penyabar di antara mereka mengabarkannya.
+
+
+        Mereka tahu, jika mereka berkata benar, bahwa kami, / bila datang pipi-pipi yang berpaling sombong, kami luruskan.
+
+
+        Kami luruskan hingga yang paling keras melunak / dan yang zalim mengakui kebenaran yang nyata.
+
+
+        Pada kami baju besi yang berkilau dari warisan Muharriq [teks memuat "تراب", baca: تراث], / sewarna langit yang dihiasi bintang-bintangnya.
+
+
+        Kami menyingkirkannya dari kami dengan bilah putih yang tajam: / bila terhunus di tengah kancah, tidak kami sarungkan.'
+  - kind: text
+    folded: false
+    page: 346
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: وقال شداد بن عارض الجشمي في مسير رسول الله ﷺ الى الطائف: لا تنصروا اللات إن الله مهلكها / وكيف ينصر من هو ليس ينتصر إن التي حرقت بالسد فاشتعلت / ولم تقاتل لدى أحجارها هدر إن الرسول متى ينزل بلادكم / يظعن وليس بها من أهلها بشر'
+    text:
+      fr: 'Ibn Isḥāq dit : Shaddād ibn ʿĀriḍ al-Jushamī dit, sur la marche du Messager d''Allah ﷺ vers aṭ-Ṭāʾif :
+
+
+        Ne secourez pas al-Lāt, Allah la fera périr. / Comment secourir qui ne se secourt pas ?
+
+
+        Celle qui fut brûlée à as-Sudd et s''enflamma, / sans qu''on combattît auprès de ses pierres, ne vaut rien.
+
+
+        Le Messager, quand il descendra dans votre pays, / en partira sans qu''il y reste un seul de ses habitants.'
+      en: 'Ibn Ishaq said: Shaddad ibn ''Arid al-Jushami said, about the march of the Messenger of Allah ﷺ to at-Ta''if:
+
+
+        Do not help al-Lat, for Allah will destroy her. / How can one be helped who does not help herself?
+
+
+        She who was burned at as-Sudd and blazed, / with no fighting by her stones, is worth nothing.
+
+
+        The Messenger, when he comes down upon your land, / will leave it with not one of its people there.'
+      id: 'Ibnu Ishaq berkata: Syaddad bin ''Aridh al-Jusyami berkata tentang perjalanan Rasulullah ﷺ ke Thaif:
+
+
+        Jangan menolong al-Lat, sungguh Allah akan membinasakannya. / Bagaimana ditolong yang tidak dapat menolong dirinya?
+
+
+        Dia yang dibakar di as-Sudd lalu menyala, / tanpa ada perang di dekat batu-batunya, tidaklah berharga.
+
+
+        Sungguh Rasul, bila singgah di negeri kalian, / akan pergi tanpa tersisa seorang pun dari penduduknya.'
+  quiz:
+  - block: 0
+    question:
+      ar: أين كان عروة بن مسعود وغيلان بن سلمة أثناء الحصار؟
+      fr: Où étaient ʿUrwa ibn Masʿūd et Ghaylān ibn Salama pendant le siège ?
+      en: Where were 'Urwa ibn Mas'ud and Ghaylan ibn Salama during the siege?
+      id: Di mana 'Urwah bin Mas'ud dan Ghailan bin Salamah selama pengepungan?
+    options:
+      ar:
+      - بجرش يتعلمان صنعة الدبابات والمجانيق
+      - داخل الحصن
+      - بمكة مع قريش
+      - بالمدينة
+      fr:
+      - À Jurash, à apprendre l'art des tortues de siège et des mangonneaux
+      - Dans la forteresse
+      - À La Mecque avec Quraysh
+      - À Médine
+      en:
+      - At Jurash, learning the craft of siege shelters and mangonels
+      - Inside the fortress
+      - In Mecca with Quraysh
+      - In Medina
+      id:
+      - Di Jurasy, mempelajari pembuatan pelindung pengepungan dan manjaniq
+      - Di dalam benteng
+      - Di Makkah bersama Quraisy
+      - Di Madinah
+  - block: 0
+    question:
+      ar: في أي شهر حوصرت الطائف؟
+      fr: En quel mois aṭ-Ṭāʾif fut-elle assiégée ?
+      en: In which month was at-Ta'if besieged?
+      id: Pada bulan apa Thaif dikepung?
+    options:
+      ar:
+      - شوال
+      - رمضان
+      - رجب
+      - المحرم
+      fr:
+      - Shawwāl
+      - Ramadan
+      - Rajab
+      - Muḥarram
+      en:
+      - Shawwal
+      - Ramadan
+      - Rajab
+      - Muharram
+      id:
+      - Syawal
+      - Ramadhan
+      - Rajab
+      - Muharram
+  - block: 3
+    question:
+      ar: ماذا نهى شداد عن نصرته؟
+      fr: Qui Shaddād demande-t-il de ne pas secourir ?
+      en: Whom does Shaddad say not to help?
+      id: Siapa yang menurut Syaddad jangan ditolong?
+    options:
+      ar:
+      - اللات
+      - مالك بن عوف
+      - بنو سليم
+      - قريش
+      fr:
+      - Al-Lāt
+      - Mālik ibn ʿAwf
+      - Les Banū Sulaym
+      - Quraysh
+      en:
+      - Al-Lat
+      - Malik ibn 'Awf
+      - The Banu Sulaym
+      - Quraysh
+      id:
+      - Al-Lat
+      - Malik bin 'Auf
+      - Bani Sulaim
+      - Quraisy
+- id: siegetaif.02
+  title:
+    ar: الطريق إلى الطائف وقبر أبي رغال
+    fr: Le chemin et la tombe d'Abū Righāl
+    en: The road and the grave of Abu Righal
+    id: Perjalanan dan kubur Abu Righal
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 346
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: فسلك رسول الله ﷺ يعنى من حنين الى الطائف - على نخلة اليمانية ثم على قرن ثم على المليح ثم على بحرة الرغاء من لية فابتنى بها مسجدا فصلّى فيه. قال ابن إسحاق: فحدثني عمرو بن شعيب أنه عليه السلام أقاد يومئذ ببحرة الرغاء حين نزلها بدم وهو أول دم أقيد به في الإسلام رجل من بنى ليث قتل رجلا من هذيل فقتله به وأمر رسول الله ﷺ وهو بلية بحصن مالك بن عوف فهدم. قال ابن إسحاق: ثم سلك في طريق يقال لها الضيقة فلما توجه رسول الله ﷺ سأل عن اسمها فقال ما اسم هذه الطريق فقيل الضيقة فقال بل هي اليسرى، ثم خرج منها على نخب حتى نزل تحت سدرة يقال لها الصادرة قريبا من مال رجل من ثقيف، فأرسل اليه رسول الله ﷺ إما أن تخرج إلينا وإما أن نخرب عليك حائطك، فأبى أن يخرج فأمر رسول الله ﷺ بإخرابه.'
+    text:
+      fr: 'Ibn Isḥāq dit : le Messager d''Allah ﷺ prit, c''est-à-dire de Ḥunayn à aṭ-Ṭāʾif, par Nakhla al-Yamāniya, puis par Qarn, puis par al-Mulayḥ, puis par Baḥrat ar-Rughāʾ, de Liyya. Il y bâtit une mosquée et y pria.
+
+
+        Ibn Isḥāq dit : ʿAmr ibn Shuʿayb m''a rapporté que ce jour-là, sur lui la paix, il appliqua le talion à Baḥrat ar-Rughāʾ, quand il y fit halte, pour un sang versé. Ce fut le premier sang pour lequel le talion fut appliqué en Islam : un homme des Banū Layth avait tué un homme de Hudhayl, et il le fit tuer pour lui. Le Messager d''Allah ﷺ, alors qu''il était à Liyya, ordonna que la forteresse de Mālik ibn ʿAwf fût démolie, et elle le fut.
+
+
+        Ibn Isḥāq dit : puis il prit un chemin appelé « l''Étroit ». Quand le Messager d''Allah ﷺ s''y engagea, il demanda son nom et dit : « Quel est le nom de ce chemin ? » On dit : « L''Étroit. » Il dit : « Non, c''est l''Aisé. » Puis il en sortit par Nakhib et fit halte sous un jujubier appelé aṣ-Ṣādira, près du bien d''un homme de Thaqīf. Le Messager d''Allah ﷺ lui envoya dire : « Ou bien tu sors vers nous, ou bien nous détruisons ton verger. » Il refusa de sortir, et le Messager d''Allah ﷺ ordonna de le détruire.'
+      en: 'Ibn Ishaq said: the Messenger of Allah ﷺ took the way, that is from Hunayn to at-Ta''if, by Nakhla al-Yamaniya, then by Qarn, then by al-Mulayh, then by Bahrat ar-Rugha'' of Liyya. He built a mosque there and prayed in it.
+
+
+        Ibn Ishaq said: ''Amr ibn Shu''ayb told me that on that day, peace be upon him, he applied retaliation at Bahrat ar-Rugha'', when he halted there, for blood shed. It was the first blood for which retaliation was applied in Islam: a man of the Banu Layth had killed a man of Hudhayl, and he had him killed for him. The Messenger of Allah ﷺ, while he was at Liyya, ordered that the fortress of Malik ibn ''Awf be torn down, and it was.
+
+
+        Ibn Ishaq said: then he took a road called "the Narrow". When the Messenger of Allah ﷺ set out on it, he asked about its name and said: "What is the name of this road?" It was said: "The Narrow." He said: "Rather, it is the Easy." Then he came out of it by Nakhib and halted under a lote tree called as-Sadira, near the property of a man of Thaqif. The Messenger of Allah ﷺ sent to him: "Either you come out to us, or we destroy your orchard." He refused to come out, and the Messenger of Allah ﷺ ordered that it be destroyed.'
+      id: 'Ibnu Ishaq berkata: Rasulullah ﷺ menempuh, yaitu dari Hunain ke Thaif, jalan Nakhlah al-Yamaniyah, lalu Qarn, lalu al-Mulaih, lalu Bahrat ar-Rugha'' di Liyyah. Beliau membangun masjid di sana dan shalat di dalamnya.
+
+
+        Ibnu Ishaq berkata: ''Amr bin Syu''aib menceritakan kepadaku bahwa pada hari itu, semoga salam atasnya, beliau menegakkan kisas di Bahrat ar-Rugha'' ketika singgah di sana, atas darah yang tertumpah. Itulah darah pertama yang dikisas dalam Islam: seorang dari Bani Laits membunuh seorang dari Hudzail, lalu beliau menjatuhkan hukuman mati atasnya karenanya. Rasulullah ﷺ, ketika berada di Liyyah, memerintahkan agar benteng Malik bin ''Auf dirobohkan, dan benteng itu pun dirobohkan.
+
+
+        Ibnu Ishaq berkata: kemudian beliau menempuh jalan yang disebut "yang Sempit". Ketika Rasulullah ﷺ menuju ke sana, beliau menanyakan namanya dan berkata: "Apa nama jalan ini?" Dikatakan: "Yang Sempit." Beliau berkata: "Bukan, ia yang Mudah." Kemudian beliau keluar darinya melalui Nakhib hingga singgah di bawah pohon bidara yang disebut ash-Shadirah, dekat harta seorang lelaki dari Tsaqif. Rasulullah ﷺ mengirim pesan kepadanya: "Engkau keluar kepada kami, atau kami hancurkan kebunmu." Ia menolak keluar, maka Rasulullah ﷺ memerintahkan menghancurkannya.'
+  - kind: text
+    folded: false
+    page: 347
+    quran_refs: []
+    text_ar: 'وقال ابن إسحاق: عن إسماعيل بن أمية عن بجير بن أبى بجير سمعت عبد الله بن عمرو سمعت رسول الله ﷺ يقول حين خرجنا معه الى الطائف فمررنا بقبر فقال رسول الله ﷺ «هذا قبر أبى رغال وهو أبو ثقيف وكان من ثمود وكان بهذا الحرم يدفع عنه فلما خرج أصابته النقمة التي أصابت قومه بهذا المكان فدفن فيه وآية ذلك أنه دفن معه غصن من ذهب إن أنتم نبشتم عنه أصبتموه» قال فابتدره الناس فاستخرجوا معه الغصن. ورواه أبو داود عن يحيى بن معين عن وهب ابن جرير بن حازم عن أبيه عن محمد بن إسحاق به. ورواه البيهقي من حديث يزيد بن زريع عن روح بن القاسم عن إسماعيل بن أمية به.'
+    text:
+      fr: 'Ibn Isḥāq dit, avec sa chaîne, de ʿAbd Allāh ibn ʿAmr : j''entendis le Messager d''Allah ﷺ dire, quand nous sortîmes avec lui vers aṭ-Ṭāʾif et que nous passâmes près d''une tombe : « Voici la tombe d''Abū Righāl. C''est le père de Thaqīf, et il était de Thamūd. Il était dans ce territoire sacré, qui le protégeait. Quand il en sortit, le châtiment qui avait frappé son peuple le frappa en ce lieu, et il y fut enterré. Le signe en est qu''on a enterré avec lui un rameau d''or : si vous creusez, vous le trouverez. » Il dit : les gens s''y précipitèrent et en retirèrent le rameau. Abū Dāwūd l''a rapporté de Yaḥyā ibn Maʿīn, de Wahb ibn Jarīr ibn Ḥāzim, de son père, de Muḥammad ibn Isḥāq. Al-Bayhaqī l''a rapporté du hadith de Yazīd ibn Zurayʿ, de Rawḥ ibn al-Qāsim, d''Ismāʿīl ibn Umayya.'
+      en: 'Ibn Ishaq said, with his chain, from ''Abd Allah ibn ''Amr: I heard the Messenger of Allah ﷺ say, when we went out with him to at-Ta''if and passed by a grave: "This is the grave of Abu Righal. He is the father of Thaqif, and he was of Thamud. He was in this sacred precinct, which protected him. When he left it, the punishment that had struck his people struck him in this place, and he was buried in it. The sign of that is that a branch of gold was buried with him: if you dig for it, you will find it." He said: the people rushed to it and took out the branch. Abu Dawud narrated it from Yahya ibn Ma''in, from Wahb ibn Jarir ibn Hazim, from his father, from Muhammad ibn Ishaq. Al-Bayhaqi narrated it from the hadith of Yazid ibn Zuray'', from Rawh ibn al-Qasim, from Isma''il ibn Umayya.'
+      id: 'Ibnu Ishaq berkata, dengan sanadnya, dari ''Abdullah bin ''Amr: aku mendengar Rasulullah ﷺ berkata, ketika kami keluar bersamanya ke Thaif dan melewati sebuah kubur: "Ini kubur Abu Righal. Ia bapak Tsaqif, dan ia dari Tsamud. Ia berada di tanah haram ini, yang melindunginya. Ketika ia keluar, azab yang menimpa kaumnya menimpanya di tempat ini, lalu ia dikubur di situ. Tandanya, bersamanya dikubur sebatang ranting emas: jika kalian menggalinya, kalian akan menemukannya." Ia berkata: orang-orang bergegas ke sana dan mengeluarkan ranting itu. Abu Dawud meriwayatkannya dari Yahya bin Ma''in, dari Wahb bin Jarir bin Hazim, dari ayahnya, dari Muhammad bin Ishaq. Al-Baihaqi meriwayatkannya dari hadis Yazid bin Zurai'', dari Rauh bin al-Qasim, dari Isma''il bin Umayyah.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا سمى ﷺ الطريق الضيقة؟
+      fr: Comment nomma-t-il ﷺ le chemin appelé « l'Étroit » ?
+      en: What did he ﷺ name the road called "the Narrow"?
+      id: Apa nama yang beliau ﷺ berikan bagi jalan "yang Sempit"?
+    options:
+      ar:
+      - اليسرى
+      - الطويلة
+      - الصادرة
+      - القديمة
+      fr:
+      - L'Aisé
+      - Le Long
+      - Aṣ-Ṣādira
+      - L'Ancien
+      en:
+      - The Easy
+      - The Long
+      - As-Sadira
+      - The Old
+      id:
+      - Yang Mudah
+      - Yang Panjang
+      - Ash-Shadirah
+      - Yang Lama
+  - block: 0
+    question:
+      ar: ماذا بنى ﷺ ببحرة الرغاء؟
+      fr: Que bâtit-il ﷺ à Baḥrat ar-Rughāʾ ?
+      en: What did he ﷺ build at Bahrat ar-Rugha'?
+      id: Apa yang beliau ﷺ bangun di Bahrat ar-Rugha'?
+    options:
+      ar:
+      - مسجدا
+      - حصنا
+      - بئرا
+      - سوقا
+      fr:
+      - Une mosquée
+      - Une forteresse
+      - Un puits
+      - Un marché
+      en:
+      - A mosque
+      - A fortress
+      - A well
+      - A market
+      id:
+      - Masjid
+      - Benteng
+      - Sumur
+      - Pasar
+  - block: 1
+    question:
+      ar: ما الذي دفن مع أبي رغال؟
+      fr: Qu'avait-on enterré avec Abū Righāl ?
+      en: What had been buried with Abu Righal?
+      id: Apa yang dikubur bersama Abu Righal?
+    options:
+      ar:
+      - غصن من ذهب
+      - سيف
+      - كتاب
+      - تاج
+      fr:
+      - Un rameau d'or
+      - Un sabre
+      - Un livre
+      - Une couronne
+      en:
+      - A branch of gold
+      - A sword
+      - A book
+      - A crown
+      id:
+      - Ranting emas
+      - Pedang
+      - Kitab
+      - Mahkota
+- id: siegetaif.03
+  title:
+    ar: حصار الطائف
+    fr: Le siège
+    en: The siege
+    id: Pengepungan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 347
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: ثم مضى رسول الله ﷺ حتى تزل قريبا من الطائف فضرب به عسكره فقتل ناس من أصحابه بالنبل، وذلك أن العسكر اقترب من حائط الطائف فتأخروا الى موضع مسجده عليه السلام اليوم بالطائف الّذي بنته ثقيف بعد إسلامها، بناه عمرو بن أمية بن وهب وكانت فيه سارية لا تطلع عليها الشمس صبيحة كل يوم الا سمع لها نقيض فيما يذكرون، قال فحاصرهم بضعا وعشرين ليلة، قال ابن هشام ويقال سبع عشرة ليلة، وقال عروة وموسى بن عقبة عن الزهري: ثم سار رسول الله ﷺ إلى الطائف وترك السبي بالجعرانة وملئت عرش مكة منهم فنزل رسول الله ﷺ بالاكمة عند حصن الطائف بضع عشرة ليلة يقاتلهم ويقاتلونه من وراء حصنهم ولم يخرج اليه أحد منهم غير أبى بكرة بن مسروح أخى زياد لأمه، فأعتقه رسول الله ﷺ وكثرت الجراح وقطعوا طائفة من أعنابهم ليغيظوهم بها فقالت لهم ثقيف: لا تفسدوا الأموال فإنها لنا أو لكم.'
+    text:
+      fr: 'Ibn Isḥāq dit : puis le Messager d''Allah ﷺ poursuivit jusqu''à faire halte près d''aṭ-Ṭāʾif, et y établit son camp. Des hommes parmi ses compagnons furent tués par les flèches, parce que le camp s''était approché du mur d''aṭ-Ṭāʾif. Ils se retirèrent alors à l''endroit où se trouve aujourd''hui sa mosquée, sur lui la paix, à aṭ-Ṭāʾif, celle que Thaqīf bâtit après son islam ; c''est ʿAmr ibn Umayya ibn Wahb qui la bâtit. Il s''y trouvait une colonne : chaque jour au matin, quand le soleil se levait sur elle, on y entendait un craquement, à ce qu''ils racontent. Il dit : il les assiégea vingt et quelques nuits. Ibn Hishām dit : et l''on dit dix-sept nuits.
+
+
+        ʿUrwa et Mūsā ibn ʿUqba dirent, d''az-Zuhrī : puis le Messager d''Allah ﷺ marcha vers aṭ-Ṭāʾif et laissa les captifs à al-Jiʿrāna, et les abris de La Mecque en furent remplis. Le Messager d''Allah ﷺ fit halte sur la colline, près de la forteresse d''aṭ-Ṭāʾif, dix et quelques nuits, les combattant tandis qu''ils le combattaient de derrière leur forteresse. Aucun d''eux ne sortit vers lui, sauf Abū Bakra ibn Masrūḥ, frère de Ziyād par sa mère, et le Messager d''Allah ﷺ l''affranchit. Les blessures furent nombreuses. Ils coupèrent une partie de leurs vignes pour les irriter par là. Thaqīf leur dit : « Ne détruisez pas les biens, car ils sont à nous ou à vous. »'
+      en: 'Ibn Ishaq said: then the Messenger of Allah ﷺ went on until he halted near at-Ta''if, and set up his camp there. Some of his companions were killed by arrows, because the camp had come near the wall of at-Ta''if. They then drew back to the place where his mosque, peace be upon him, stands today in at-Ta''if, the one Thaqif built after its Islam; ''Amr ibn Umayya ibn Wahb built it. There was a column in it: every day in the morning, when the sun rose upon it, a creaking was heard from it, as they relate. He said: he besieged them for twenty-some nights. Ibn Hisham said: and it is said seventeen nights.
+
+
+        ''Urwa and Musa ibn ''Uqba said, from az-Zuhri: then the Messenger of Allah ﷺ marched to at-Ta''if and left the captives at al-Ji''rana, and the shelters of Mecca were filled with them. The Messenger of Allah ﷺ halted on the hillock near the fortress of at-Ta''if for some ten nights, fighting them while they fought him from behind their fortress. None of them came out to him except Abu Bakra ibn Masruh, brother of Ziyad by his mother, and the Messenger of Allah ﷺ freed him. The wounds were many. They cut some of their vines to anger them by it. Thaqif said to them: "Do not destroy the property, for it is ours or yours."'
+      id: 'Ibnu Ishaq berkata: kemudian Rasulullah ﷺ terus berjalan hingga singgah dekat Thaif, dan mendirikan perkemahannya di sana. Beberapa sahabatnya terbunuh oleh anak panah, karena perkemahan itu mendekati tembok Thaif. Mereka lalu mundur ke tempat masjid beliau sekarang, semoga salam atasnya, di Thaif, yang dibangun Tsaqif setelah masuk Islam; yang membangunnya ''Amr bin Umayyah bin Wahb. Di dalamnya ada sebuah tiang: setiap pagi, ketika matahari terbit atasnya, terdengar derak darinya, menurut yang mereka ceritakan. Ia berkata: beliau mengepung mereka dua puluh malam lebih. Ibnu Hisyam berkata: dan dikatakan tujuh belas malam.
+
+
+        ''Urwah dan Musa bin ''Uqbah berkata, dari az-Zuhri: kemudian Rasulullah ﷺ berjalan ke Thaif dan meninggalkan para tawanan di al-Ji''ranah, dan pondok-pondok Makkah penuh oleh mereka. Rasulullah ﷺ singgah di bukit kecil dekat benteng Thaif belasan malam, memerangi mereka sementara mereka memeranginya dari balik benteng. Tidak seorang pun dari mereka keluar kepadanya selain Abu Bakrah bin Masruh, saudara Ziyad seibu, dan Rasulullah ﷺ memerdekakannya. Luka-luka pun banyak. Mereka menebang sebagian kebun anggur untuk membuat mereka marah. Tsaqif berkata kepada mereka: "Jangan merusak harta itu, sebab ia milik kami atau milik kalian."'
+  quiz:
+  - block: 0
+    question:
+      ar: لماذا تأخر المسلمون عن موضعهم الأول؟
+      fr: Pourquoi les musulmans reculèrent-ils leur camp ?
+      en: Why did the Muslims move their camp back?
+      id: Mengapa kaum muslimin memundurkan perkemahan?
+    options:
+      ar:
+      - لأن النبل كان يصيبهم قرب الحائط
+      - لقلة الماء
+      - لكثرة المطر
+      - لطلب الصلح
+      fr:
+      - Les flèches les atteignaient près du mur
+      - L'eau manquait
+      - Il pleuvait trop
+      - Pour demander la paix
+      en:
+      - Arrows were hitting them near the wall
+      - Water was scarce
+      - It rained too much
+      - To ask for peace
+      id:
+      - Anak panah mengenai mereka di dekat tembok
+      - Air sedikit
+      - Hujan terlalu banyak
+      - Untuk meminta damai
+  - block: 0
+    question:
+      ar: أين ترك السبي؟
+      fr: Où les captifs furent-ils laissés ?
+      en: Where were the captives left?
+      id: Di mana para tawanan ditinggalkan?
+    options:
+      ar:
+      - بالجعرانة
+      - بأوطاس
+      - بالمدينة
+      - ببدر
+      fr:
+      - À al-Jiʿrāna
+      - À Awṭās
+      - À Médine
+      - À Badr
+      en:
+      - At al-Ji'rana
+      - At Awtas
+      - In Medina
+      - At Badr
+      id:
+      - Di al-Ji'ranah
+      - Di Authas
+      - Di Madinah
+      - Di Badr
+  - block: 0
+    question:
+      ar: ماذا قالت ثقيف حين قطعت الأعناب؟
+      fr: Que dit Thaqīf quand on coupa ses vignes ?
+      en: What did Thaqif say when its vines were cut?
+      id: Apa kata Tsaqif ketika kebun anggurnya ditebang?
+    options:
+      ar:
+      - لا تفسدوا الأموال فإنها لنا أو لكم
+      - خذوا الثمر واتركونا
+      - سنغرس غيرها
+      - لا نبالي بها
+      fr:
+      - Ne détruisez pas les biens, ils sont à nous ou à vous
+      - Prenez les fruits et laissez-nous
+      - Nous en planterons d'autres
+      - Peu nous importe
+      en:
+      - Do not destroy the property, it is ours or yours
+      - Take the fruit and leave us
+      - We will plant others
+      - We do not care
+      id:
+      - Jangan merusak harta itu, ia milik kami atau kalian
+      - Ambil buahnya dan tinggalkan kami
+      - Kami akan menanam yang lain
+      - Kami tidak peduli
+- id: siegetaif.04
+  title:
+    ar: من خرج إلينا فهو حر
+    fr: « Quiconque sort vers nous est libre »
+    en: '"Whoever comes out to us is free"'
+    id: '"Siapa yang keluar kepada kami, ia merdeka"'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 347
+    quran_refs: []
+    text_ar: وقال عروة أمر رسول الله ﷺ كل رجل من المسلمين أن يقطع خمس نخلات وخمس حبلات وبعث مناديا ينادى من خرج إلينا فهو حر، فاقتحم اليه نفر منهم فيهم أبو بكرة بن مسروح أخو زياد بن أبى سفيان لامه فأعتقهم ودفع كل رجل منهم الى رجل من المسلمين يعوله ويحمله.
+    text:
+      fr: 'ʿUrwa dit : le Messager d''Allah ﷺ ordonna à chaque homme des musulmans de couper cinq palmiers et cinq pieds de vigne. Il envoya un crieur proclamer : « Quiconque sort vers nous est libre. » Quelques-uns d''entre eux se précipitèrent vers lui, parmi lesquels Abū Bakra ibn Masrūḥ, frère de Ziyād ibn Abī Sufyān par sa mère. Il les affranchit et confia chacun d''eux à un homme des musulmans qui le nourrirait et le prendrait en charge.'
+      en: '''Urwa said: the Messenger of Allah ﷺ ordered every man of the Muslims to cut down five palm trees and five vines. He sent a crier to proclaim: "Whoever comes out to us is free." A few of them rushed out to him, among them Abu Bakra ibn Masruh, brother of Ziyad ibn Abi Sufyan by his mother. He freed them and entrusted each of them to a man of the Muslims who would support him and take care of him.'
+      id: '''Urwah berkata: Rasulullah ﷺ memerintahkan setiap lelaki muslim menebang lima pohon kurma dan lima pohon anggur. Beliau mengutus penyeru untuk mengumumkan: "Siapa yang keluar kepada kami, ia merdeka." Beberapa orang dari mereka menerobos kepadanya, di antaranya Abu Bakrah bin Masruh, saudara Ziyad bin Abi Sufyan seibu. Beliau memerdekakan mereka dan menyerahkan masing-masing kepada seorang muslim yang menafkahi dan menanggungnya.'
+  - kind: hadith
+    folded: true
+    page: 347
+    quran_refs: []
+    text_ar: 'وقال الامام أحمد ثنا يزيد ثنا حجاج عن الحكم عن مقسم عن ابن عباس أن رسول الله ﷺ كان يعتق من جاءه من العبيد قبل مواليهم إذا أسلموا، وقد أعتق يوم الطائف رجلين وقال أحمد ثنا عبد القدوس بن بكر بن خنيس ثنا الحجاج عن الحكم عن مقسم عن ابن عباس قال: حاصر رسول الله ﷺ أهل الطائف فخرج اليه عبدان فأعتقهما أحدهما أبو بكرة وكان رسول الله ﷺ يعتق العبيد إذا خرجوا اليه وقال أحمد أيضا ثنا نصر بن رئاب عن الحجاج عن الحكم عن مقسم عن ابن عباس أنه قال قال رسول الله ﷺ يوم الطائف «من خرج إلينا من العبيد فهو حر» فخرج عبيد من العبيد فيهم أبو بكرة فأعتقهم رسول الله ﷺ هذا الحديث تفرد به أحمد ومداره على الحجاج بن أرطاة وهو ضعيف، لكن ذهب الامام أحمد إلى هذا فعنده أن كل عبد جاء من دار الحرب الى دار الإسلام عتق حكما شرعيا مطلقا عاما، وقال آخرون إنما كان هذا شرطا لا حكما عاما ولو صح الحديث لكان التشريع العام أظهر كما في قوله عليه السلام «من قتل قتيلا فله سلبه»'
+    text:
+      fr: 'L''imam Aḥmad dit, avec sa chaîne, d''Ibn ʿAbbās : le Messager d''Allah ﷺ affranchissait ceux des esclaves qui venaient à lui avant leurs maîtres, s''ils embrassaient l''islam. Le jour d''aṭ-Ṭāʾif, il affranchit deux hommes. Aḥmad dit, avec sa chaîne, d''Ibn ʿAbbās : le Messager d''Allah ﷺ assiégea les gens d''aṭ-Ṭāʾif. Deux esclaves sortirent vers lui et il les affranchit ; l''un d''eux était Abū Bakra. Le Messager d''Allah ﷺ affranchissait les esclaves quand ils sortaient vers lui.
+
+
+        Aḥmad dit aussi, avec sa chaîne, d''Ibn ʿAbbās : le Messager d''Allah ﷺ dit, le jour d''aṭ-Ṭāʾif : « Quiconque des esclaves sort vers nous est libre. » Des esclaves sortirent, parmi lesquels Abū Bakra, et le Messager d''Allah ﷺ les affranchit. Ce hadith, Aḥmad est seul à le rapporter ; il repose sur al-Ḥajjāj ibn Arṭāt, qui est faible. L''imam Aḥmad a pourtant suivi cet avis : pour lui, tout esclave venu de la demeure de la guerre à la demeure de l''islam est affranchi, par une règle légale absolue et générale. D''autres ont dit : ce n''était qu''une condition, non une règle générale. Si le hadith était authentique, la législation générale serait plus apparente, comme dans sa parole, sur lui la paix : « Qui a tué un ennemi a droit à sa dépouille. »'
+      en: 'Imam Ahmad said, with his chain, from Ibn ''Abbas: the Messenger of Allah ﷺ used to free those slaves who came to him before their masters, if they embraced Islam. On the day of at-Ta''if he freed two men. Ahmad said, with his chain, from Ibn ''Abbas: the Messenger of Allah ﷺ besieged the people of at-Ta''if. Two slaves came out to him and he freed them; one of them was Abu Bakra. The Messenger of Allah ﷺ used to free slaves when they came out to him.
+
+
+        Ahmad also said, with his chain, from Ibn ''Abbas: the Messenger of Allah ﷺ said on the day of at-Ta''if: "Whoever of the slaves comes out to us is free." Some slaves came out, among them Abu Bakra, and the Messenger of Allah ﷺ freed them. Ahmad alone narrated this hadith; it rests on al-Hajjaj ibn Artat, who is weak. Yet Imam Ahmad followed this view: for him, every slave who comes from the abode of war to the abode of Islam is freed, by an absolute and general legal ruling. Others said: this was only a condition, not a general ruling. Were the hadith authentic, the general legislation would be more apparent, as in his words, peace be upon him: "Whoever kills an enemy has his spoils."'
+      id: 'Imam Ahmad berkata, dengan sanadnya, dari Ibnu ''Abbas: Rasulullah ﷺ memerdekakan budak-budak yang datang kepadanya sebelum tuan-tuan mereka, bila mereka masuk Islam. Pada hari Thaif beliau memerdekakan dua orang. Ahmad berkata, dengan sanadnya, dari Ibnu ''Abbas: Rasulullah ﷺ mengepung penduduk Thaif. Dua budak keluar kepadanya lalu beliau memerdekakan keduanya; salah satunya Abu Bakrah. Rasulullah ﷺ memerdekakan budak-budak bila mereka keluar kepadanya.
+
+
+        Ahmad juga berkata, dengan sanadnya, dari Ibnu ''Abbas: Rasulullah ﷺ berkata pada hari Thaif: "Siapa dari para budak yang keluar kepada kami, ia merdeka." Beberapa budak keluar, di antaranya Abu Bakrah, lalu Rasulullah ﷺ memerdekakan mereka. Hadis ini hanya diriwayatkan Ahmad; ia bertumpu pada al-Hajjaj bin Arthah, yang lemah. Namun Imam Ahmad berpendapat demikian: menurutnya setiap budak yang datang dari negeri perang ke negeri Islam menjadi merdeka, sebagai hukum syariat yang mutlak dan umum. Yang lain berkata: ini hanyalah syarat, bukan hukum umum. Seandainya hadis itu sahih, tentu pensyariatan umum lebih tampak, sebagaimana dalam ucapannya, semoga salam atasnya: "Siapa yang membunuh seorang musuh, rampasannya untuknya."'
+  - kind: text
+    folded: false
+    page: 348
+    quran_refs: []
+    text_ar: 'وقد قال يونس بن بكير عن محمد بن إسحاق حدثني عبد الله بن المكرم الثقفي قال: لما حاصر رسول الله ﷺ أهل الطائف خرج اليه رقيق من رقيقهم أبو بكرة عبدا للحارث بن كلدة والمنبعث وكان اسمه المضطجع فسماه رسول الله ﷺ المنبعث، ويحنس ووردان في رهط من رقيقهم فأسلموا، فلما قدم وفد أهل الطائف فأسلموا قالوا يا رسول الله رد علينا رقيقنا الذين أتوك؟ قال «لا أولئك عتقاء الله» ورد على ذلك الرجل ولاء عبده فجعله له.'
+    text:
+      fr: 'Yūnus ibn Bukayr dit, de Muḥammad ibn Isḥāq : ʿAbd Allāh ibn al-Mukarram ath-Thaqafī m''a rapporté : quand le Messager d''Allah ﷺ assiégea les gens d''aṭ-Ṭāʾif, des esclaves à eux sortirent vers lui : Abū Bakra, esclave d''al-Ḥārith ibn Kalada ; al-Munbaʿith, dont le nom était al-Muḍṭajiʿ (« celui qui est couché »), et le Messager d''Allah ﷺ le nomma al-Munbaʿith (« celui qui se lève ») ; Yuḥannas et Wardān, dans un groupe de leurs esclaves. Ils embrassèrent l''islam.
+
+
+        Quand vint la délégation des gens d''aṭ-Ṭāʾif et qu''ils embrassèrent l''islam, ils dirent : « Ô Messager d''Allah, rends-nous nos esclaves qui sont venus à toi. » Il dit : « Non, ceux-là sont les affranchis d''Allah. » Et il rendit à cet homme le droit de patronage sur son esclave, et le lui attribua.'
+      en: 'Yunus ibn Bukayr said, from Muhammad ibn Ishaq: ''Abd Allah ibn al-Mukarram ath-Thaqafi told me: when the Messenger of Allah ﷺ besieged the people of at-Ta''if, slaves of theirs came out to him: Abu Bakra, a slave of al-Harith ibn Kalada; al-Munba''ith, whose name was al-Mudtaji'' ("the one lying down"), and the Messenger of Allah ﷺ named him al-Munba''ith ("the one who rises"); Yuhannas and Wardan, in a group of their slaves. They embraced Islam.
+
+
+        When the delegation of the people of at-Ta''if came and embraced Islam, they said: "O Messenger of Allah, give us back our slaves who came to you." He said: "No, those are the freedmen of Allah." And he returned to that man the right of patronage over his slave, and assigned it to him.'
+      id: 'Yunus bin Bukair berkata, dari Muhammad bin Ishaq: ''Abdullah bin al-Mukarram ats-Tsaqafi menceritakan kepadaku: ketika Rasulullah ﷺ mengepung penduduk Thaif, budak-budak mereka keluar kepadanya: Abu Bakrah, budak al-Harits bin Kaladah; al-Munba''its, yang tadinya bernama al-Mudhthaji'' ("yang berbaring"), lalu Rasulullah ﷺ menamainya al-Munba''its ("yang bangkit"); Yuhannas dan Wardan, dalam sekelompok budak mereka. Mereka masuk Islam.
+
+
+        Ketika utusan penduduk Thaif datang dan masuk Islam, mereka berkata: "Wahai Rasulullah, kembalikan kepada kami budak-budak kami yang datang kepadamu." Beliau berkata: "Tidak, mereka itu orang-orang yang dimerdekakan Allah." Dan beliau mengembalikan kepada orang itu hak perwalian atas budaknya, dan menetapkannya untuknya.'
+  - kind: hadith
+    folded: true
+    page: 348
+    quran_refs: []
+    text_ar: 'وقال البخاري ثنا محمد بن بشار ثنا غندر ثنا شعبة عن عاصم سمعت أبا عثمان قال سمعت سعدا - وهو أول من رمى بسهم في سبيل الله وأبا بكرة وكان تسور حصن الطائف في أناس فجاء إلى رسول الله ﷺ قالا: سمعنا رسول الله ﷺ يقول «من ادعى إلى غير أبيه وهو يعلمه فالجنة عليه حرام» ورواه مسلم من حديث عاصم به. قال البخاري: وقال هشام أنبا معمر عن عاصم عن أبى العالية أو أبى عثمان النهدي قال سمعت سعدا وأبا بكرة عن النبي ﷺ قال عاصم: قلت لقد شهد عندك رجلان حسبك بهما، قال أجل أما أحدهما فأول من رمى بسهم في سبيل الله، وأما الآخر فنزل إلى رسول الله ﷺ ثالث ثلاثة وعشرين من الطائف.'
+    text:
+      fr: 'Al-Bukhārī dit, avec sa chaîne, d''Abū ʿUthmān : j''entendis Saʿd, qui est le premier à avoir tiré une flèche dans le sentier d''Allah, et Abū Bakra, qui avait escaladé la forteresse d''aṭ-Ṭāʾif avec d''autres et était venu au Messager d''Allah ﷺ. Ils dirent : nous entendîmes le Messager d''Allah ﷺ dire : « Qui prétend descendre d''un autre que son père, en le sachant, le Paradis lui est interdit. » Muslim l''a rapporté du hadith de ʿĀṣim.
+
+
+        Al-Bukhārī dit, avec une autre chaîne, d''Abū al-ʿĀliya ou d''Abū ʿUthmān an-Nahdī : j''entendis Saʿd et Abū Bakra, du Prophète ﷺ. ʿĀṣim dit : je dis : « Deux hommes ont témoigné devant toi, et ils te suffisent. » Il dit : « Oui. L''un est le premier à avoir tiré une flèche dans le sentier d''Allah ; l''autre descendit d''aṭ-Ṭāʾif vers le Messager d''Allah ﷺ, troisième de vingt-trois. »'
+      en: 'Al-Bukhari said, with his chain, from Abu ''Uthman: I heard Sa''d, who is the first to have shot an arrow in the way of Allah, and Abu Bakra, who had climbed over the fortress of at-Ta''if with others and come to the Messenger of Allah ﷺ. They said: we heard the Messenger of Allah ﷺ say: "Whoever claims descent from other than his father, knowing it, Paradise is forbidden to him." Muslim narrated it from the hadith of ''Asim.
+
+
+        Al-Bukhari said, with another chain, from Abu al-''Aliya or Abu ''Uthman an-Nahdi: I heard Sa''d and Abu Bakra, from the Prophet ﷺ. ''Asim said: I said: "Two men have testified before you, and they are enough for you." He said: "Yes. One of them is the first to have shot an arrow in the way of Allah; the other came down to the Messenger of Allah ﷺ from at-Ta''if, the third of twenty-three."'
+      id: 'Al-Bukhari berkata, dengan sanadnya, dari Abu ''Utsman: aku mendengar Sa''d, orang pertama yang melepaskan anak panah di jalan Allah, dan Abu Bakrah, yang memanjat benteng Thaif bersama beberapa orang lalu datang kepada Rasulullah ﷺ. Keduanya berkata: kami mendengar Rasulullah ﷺ berkata: "Siapa yang mengaku keturunan selain ayahnya, padahal ia tahu, surga haram baginya." Muslim meriwayatkannya dari hadis ''Ashim.
+
+
+        Al-Bukhari berkata, dengan sanad lain, dari Abu al-''Aliyah atau Abu ''Utsman an-Nahdi: aku mendengar Sa''d dan Abu Bakrah, dari Nabi ﷺ. ''Ashim berkata: aku berkata: "Dua orang telah bersaksi di hadapanmu, dan keduanya cukup bagimu." Ia berkata: "Ya. Yang satu orang pertama yang melepaskan anak panah di jalan Allah; yang lain turun kepada Rasulullah ﷺ dari Thaif, yang ketiga dari dua puluh tiga orang."'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا نادى المنادي؟
+      fr: Que proclama le crieur ?
+      en: What did the crier proclaim?
+      id: Apa yang diumumkan penyeru?
+    options:
+      ar:
+      - من خرج إلينا فهو حر
+      - من ألقى سلاحه فله مال
+      - من بقي فهو آمن
+      - من أسلم فله بستان
+      fr:
+      - Quiconque sort vers nous est libre
+      - Qui jette ses armes reçoit de l'argent
+      - Qui reste est en sécurité
+      - Qui embrasse l'islam reçoit un verger
+      en:
+      - Whoever comes out to us is free
+      - Whoever throws down his weapons gets money
+      - Whoever stays is safe
+      - Whoever embraces Islam gets an orchard
+      id:
+      - Siapa yang keluar kepada kami, ia merdeka
+      - Siapa yang melempar senjata mendapat uang
+      - Siapa yang tinggal, ia aman
+      - Siapa yang masuk Islam mendapat kebun
+  - block: 2
+    question:
+      ar: ماذا سمى ﷺ المضطجع؟
+      fr: Quel nom donna-t-il ﷺ à al-Muḍṭajiʿ ?
+      en: What name did he ﷺ give to al-Mudtaji'?
+      id: Nama apa yang beliau ﷺ berikan kepada al-Mudhthaji'?
+    options:
+      ar:
+      - المنبعث
+      - وردان
+      - عبد الله
+      - يحنس
+      fr:
+      - Al-Munbaʿith
+      - Wardān
+      - ʿAbd Allāh
+      - Yuḥannas
+      en:
+      - Al-Munba'ith
+      - Wardan
+      - '''Abd Allah'
+      - Yuhannas
+      id:
+      - Al-Munba'its
+      - Wardan
+      - '''Abdullah'
+      - Yuhannas
+  - block: 2
+    question:
+      ar: بماذا أجاب ﷺ من طلبوا رد عبيدهم؟
+      fr: Que répondit-il ﷺ à ceux qui réclamaient leurs esclaves ?
+      en: What did he ﷺ answer those who asked for their slaves back?
+      id: Apa jawaban beliau ﷺ kepada yang meminta budaknya kembali?
+    options:
+      ar:
+      - أولئك عتقاء الله
+      - خذوهم بفداء
+      - اسألوا أبا بكر
+      - عودوا بعد سنة
+      fr:
+      - Ceux-là sont les affranchis d'Allah
+      - Reprenez-les contre rançon
+      - Demandez à Abū Bakr
+      - Revenez dans un an
+      en:
+      - Those are the freedmen of Allah
+      - Take them for a ransom
+      - Ask Abu Bakr
+      - Come back in a year
+      id:
+      - Mereka itu orang-orang yang dimerdekakan Allah
+      - Ambillah dengan tebusan
+      - Tanyakan kepada Abu Bakar
+      - Kembalilah setahun lagi
+- id: siegetaif.05
+  title:
+    ar: المنجنيق والدبابة
+    fr: Le mangonneau et la tortue de siège
+    en: The mangonel and the siege shelter
+    id: Manjaniq dan pelindung pengepungan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 348
+    quran_refs: []
+    text_ar: 'قال محمد بن إسحاق: وكان مع رسول الله ﷺ امرأتان من نسائه إحداهما أم سلمة فضرب لهما قبتين فكان يصلّى بينهما، فحاصرهم وقاتلهم قتالا شديدا وتراموا بالنبل قال ابن هشام: ورماهم بالمنجنيق. فحدثني من أثق به أن النبي ﷺ أول من رمى في الإسلام بالمنجنيق رمى به أهل الطائف. وذكر ابن إسحاق أن نفرا من الصحابة دخلوا تحت دبابة ثم زحفوا ليحرقوا جدار أهل الطائف فأرسلت عليهم سكك الحديد محماة فخرجوا من تحتها فرمتهم ثقيف بالنبل فقتلوا منهم رجالا، فحينئذ أمر رسول الله ﷺ بقطع أعناب ثقيف فوقع الناس فيها يقطعون، قال وتقدم أبو سفيان بن حرب والمغيرة بن شعبة فناديا ثقيفا بالأمان حتى يكلموهم فأمنوهم فدعوا نساء من قريش وبنى كنانة ليخرجن اليهم وهما يخافان عليهنّ السباء إذا فتح الحصن، فأبين فقال لهما أبو الأسود بن مسعود: ألا أدلكما على خير مما جئتما له؟ إن مال أبى الأسود حيث قد علمتما، وكان رسول الله ﷺ نازلا بواد يقال له العقيق وهو بين مال بنى الأسود وبين الطائف وليس بالطائف مال أبعد رشاء ولا أشد مئونة ولا أبعد عمارة منه، وإن محمدا إن قطعه لم يعمر أبدا فكلماه فليأخذه لنفسه أو ليدعه لله وللرحم. فزعموا أن رسول الله ﷺ تركه لهم. وقد روى الواقدي عن شيوخه نحو هذا وعنده أن سلمان الفارسي هو الّذي أشار بالمنجنيق وعمله بيده وقيل قدم به وبدبابتين فالله أعلم.'
+    text:
+      fr: 'Muḥammad ibn Isḥāq dit : il y avait avec le Messager d''Allah ﷺ deux de ses femmes, dont Umm Salama. Il dressa pour elles deux tentes, et il priait entre les deux. Il les assiégea et les combattit d''un combat violent, et l''on se tira des flèches. Ibn Hishām dit : et il tira sur eux au mangonneau. Quelqu''un en qui j''ai confiance m''a rapporté que le Prophète ﷺ fut le premier à tirer au mangonneau en Islam ; il tira ainsi sur les gens d''aṭ-Ṭāʾif.
+
+
+        Ibn Isḥāq a mentionné que quelques-uns des compagnons entrèrent sous une tortue de siège, puis avancèrent pour incendier le mur des gens d''aṭ-Ṭāʾif. On lança sur eux des socs de fer chauffés à blanc. Ils sortirent de dessous, et Thaqīf leur tira des flèches et tua des hommes parmi eux. Alors le Messager d''Allah ﷺ ordonna de couper les vignes de Thaqīf, et les gens s''y mirent, les coupant.
+
+
+        Il dit : Abū Sufyān ibn Ḥarb et al-Mughīra ibn Shuʿba s''avancèrent et demandèrent à Thaqīf la sauvegarde pour leur parler, et ils la leur donnèrent. Ils appelèrent des femmes de Quraysh et des Banū Kināna à sortir vers eux, car ils craignaient pour elles la captivité si la forteresse était conquise. Elles refusèrent. Abū al-Aswad ibn Masʿūd leur dit : « Ne vous indiquerai-je pas mieux que ce pour quoi vous êtes venus ? Le bien d''Abū al-Aswad est là où vous savez. » Le Messager d''Allah ﷺ campait dans une vallée appelée al-ʿAqīq, qui est entre le bien des Banū al-Aswad et aṭ-Ṭāʾif. « Il n''y a pas à aṭ-Ṭāʾif de bien où la corde du puits soit plus longue, l''entretien plus lourd, la mise en valeur plus difficile. Si Muḥammad le coupe, il ne sera plus jamais remis en valeur. Parlez-lui : qu''il le prenne pour lui-même ou qu''il le laisse pour Allah et pour les liens du sang. » On prétend que le Messager d''Allah ﷺ le leur laissa.
+
+
+        Al-Wāqidī a rapporté de ses maîtres un récit semblable. Chez lui, c''est Salmān al-Fārisī qui conseilla le mangonneau et le fit de sa main. On dit aussi qu''il l''apporta avec deux tortues de siège. Allah sait mieux.'
+      en: 'Muhammad ibn Ishaq said: with the Messenger of Allah ﷺ were two of his wives, one of them Umm Salama. He pitched two tents for them, and he used to pray between them. He besieged them and fought them fiercely, and they shot arrows at each other. Ibn Hisham said: and he shot at them with the mangonel. Someone I trust told me that the Prophet ﷺ was the first to shoot with the mangonel in Islam; he shot with it at the people of at-Ta''if.
+
+
+        Ibn Ishaq mentioned that some of the companions went under a siege shelter, then crept forward to burn the wall of the people of at-Ta''if. Red-hot iron ploughshares were sent down on them. They came out from under it, and Thaqif shot arrows at them and killed some men of them. Then the Messenger of Allah ﷺ ordered the vines of Thaqif to be cut, and the people fell to cutting them.
+
+
+        He said: Abu Sufyan ibn Harb and al-Mughira ibn Shu''ba came forward and called to Thaqif for safety so as to speak to them, and they gave it to them. They called on women of Quraysh and the Banu Kinana to come out to them, for they feared captivity for them if the fortress was conquered. They refused. Abu al-Aswad ibn Mas''ud said to them: "Shall I not point you to something better than what you came for? The property of Abu al-Aswad is where you know." The Messenger of Allah ﷺ was camped in a valley called al-''Aqiq, which is between the property of the Banu al-Aswad and at-Ta''if. "There is in at-Ta''if no property with a longer well rope, a heavier upkeep, or harder to cultivate than it. If Muhammad cuts it down, it will never be cultivated again. Speak to him: let him take it for himself, or leave it for Allah and for kinship." They claim that the Messenger of Allah ﷺ left it to them.
+
+
+        Al-Waqidi narrated something like this from his teachers. With him, it is Salman al-Farisi who advised the mangonel and made it with his own hand. It is also said that he brought it, along with two siege shelters. Allah knows best.'
+      id: 'Muhammad bin Ishaq berkata: bersama Rasulullah ﷺ ada dua istrinya, salah satunya Ummu Salamah. Beliau mendirikan dua kemah untuk keduanya, dan beliau shalat di antara keduanya. Beliau mengepung mereka dan memerangi mereka dengan sengit, dan mereka saling memanah. Ibnu Hisyam berkata: dan beliau melempari mereka dengan manjaniq. Seseorang yang kupercaya menceritakan kepadaku bahwa Nabi ﷺ adalah orang pertama yang melempar dengan manjaniq dalam Islam; beliau melempari penduduk Thaif dengannya.
+
+
+        Ibnu Ishaq menyebutkan bahwa beberapa sahabat masuk ke bawah pelindung pengepungan, lalu merayap untuk membakar tembok penduduk Thaif. Mata-mata bajak dari besi yang dipanaskan dijatuhkan kepada mereka. Mereka keluar dari bawahnya, lalu Tsaqif memanah mereka dan membunuh beberapa orang. Saat itulah Rasulullah ﷺ memerintahkan menebang kebun anggur Tsaqif, dan orang-orang pun mulai menebangnya.
+
+
+        Ia berkata: Abu Sufyan bin Harb dan al-Mughirah bin Syu''bah maju dan meminta keamanan kepada Tsaqif agar dapat berbicara dengan mereka, dan mereka memberinya. Keduanya memanggil perempuan-perempuan Quraisy dan Bani Kinanah agar keluar kepada mereka, karena keduanya mengkhawatirkan mereka tertawan bila benteng ditaklukkan. Mereka menolak. Abu al-Aswad bin Mas''ud berkata kepada keduanya: "Maukah kutunjukkan yang lebih baik daripada maksud kedatangan kalian? Harta Abu al-Aswad berada di tempat yang kalian ketahui." Rasulullah ﷺ berkemah di sebuah lembah yang disebut al-''Aqiq, antara harta Bani al-Aswad dan Thaif. "Tidak ada di Thaif harta yang lebih panjang tali timbanya, lebih berat biayanya, dan lebih sulit digarap daripadanya. Jika Muhammad menebangnya, ia tidak akan pernah tergarap lagi. Bicaralah kepadanya: hendaklah ia mengambilnya untuk dirinya atau membiarkannya karena Allah dan karena kekerabatan." Mereka menyatakan bahwa Rasulullah ﷺ membiarkannya untuk mereka.
+
+
+        Al-Waqidi meriwayatkan dari guru-gurunya yang serupa dengan ini. Padanya, Salman al-Farisi yang mengusulkan manjaniq dan membuatnya dengan tangannya. Dikatakan pula bahwa ia membawanya beserta dua pelindung pengepungan. Allah lebih mengetahui.'
+  - kind: text
+    folded: false
+    page: 348
+    quran_refs: []
+    text_ar: وقد أورد البيهقي من طريق ابن لهيعة عن أبى الأسود عن عروة أن عيينة بن حصن استأذن رسول الله ﷺ في أن يأتى أهل الطائف فيدعوهم إلى الإسلام فأذن له، فجاءهم فأمرهم بالثبات في حصنهم وقال لا يهولنكم قطع ما قطع من الأشجار في كلام طويل، فلما رجع قال له رسول الله ﷺ «ما قلت لهم» قال دعوتهم إلى الإسلام وأنذرتهم النار وذكرتهم بالجنة، فقال «كذبت بل قلت لهم كذا وكذا» فقال صدقت يا رسول الله أتوب إلى الله وإليك من ذلك.
+    text:
+      fr: 'Al-Bayhaqī a cité, par la voie d''Ibn Lahīʿa, d''Abū al-Aswad, de ʿUrwa : ʿUyayna ibn Ḥiṣn demanda au Messager d''Allah ﷺ la permission d''aller trouver les gens d''aṭ-Ṭāʾif pour les appeler à l''islam, et il la lui donna. Il alla les trouver, leur ordonna de tenir bon dans leur forteresse et dit, dans un long discours : « Que ces arbres coupés ne vous effraient pas. » Quand il revint, le Messager d''Allah ﷺ lui dit : « Que leur as-tu dit ? » Il dit : « Je les ai appelés à l''islam, je les ai avertis du Feu et je leur ai rappelé le Paradis. » Il dit : « Tu as menti. Tu leur as plutôt dit telle et telle chose. » Il dit : « Tu as dit vrai, ô Messager d''Allah. Je m''en repens à Allah et à toi. »'
+      en: 'Al-Bayhaqi cited, by way of Ibn Lahi''a, from Abu al-Aswad, from ''Urwa: ''Uyayna ibn Hisn asked the Messenger of Allah ﷺ for permission to go to the people of at-Ta''if and call them to Islam, and he gave it to him. He went to them, ordered them to hold firm in their fortress and said, in a long speech: "Do not let the trees that were cut frighten you." When he returned, the Messenger of Allah ﷺ said to him: "What did you say to them?" He said: "I called them to Islam, warned them of the Fire and reminded them of Paradise." He said: "You have lied. Rather, you said to them such and such." He said: "You have spoken the truth, O Messenger of Allah. I repent of that to Allah and to you."'
+      id: 'Al-Baihaqi menyebutkan, melalui jalur Ibnu Lahi''ah, dari Abu al-Aswad, dari ''Urwah: ''Uyainah bin Hishn meminta izin kepada Rasulullah ﷺ untuk mendatangi penduduk Thaif dan mengajak mereka kepada Islam, dan beliau mengizinkannya. Ia mendatangi mereka, menyuruh mereka bertahan di benteng mereka dan berkata dalam ucapan yang panjang: "Janganlah pohon-pohon yang ditebang itu menakutkan kalian." Ketika ia kembali, Rasulullah ﷺ berkata kepadanya: "Apa yang kaukatakan kepada mereka?" Ia berkata: "Aku mengajak mereka kepada Islam, memperingatkan mereka dari neraka dan mengingatkan mereka akan surga." Beliau berkata: "Engkau dusta. Engkau justru mengatakan kepada mereka begini dan begitu." Ia berkata: "Engkau benar, wahai Rasulullah. Aku bertobat kepada Allah dan kepadamu dari hal itu."'
+  - kind: text
+    folded: false
+    page: 349
+    quran_refs: []
+    text_ar: 'وقد روى البيهقي عن الحاكم عن الأصم عن احمد ابن عبد الجبار عن يونس بن بكير عن هشام الدستوائى عن قتادة عن سالم بن أبى الجعد عن معدان ابن أبى طلحة عن ابن أبى نجيح السلمي وهو عمرو بن عبسة رضي الله عنه قال: حاصرنا مع رسول الله ﷺ قصر الطائف فسمعت رسول الله ﷺ يقول «من بلغ بسهم فله درجة في الجنة» فبلغت يومئذ ستة عشر سهما، وسمعته يقول «من رمى بسهم في سبيل الله فهو عدل محرر، ومن شاب شيبة في سبيل الله كانت له نورا يوم القيامة وأيما رجل أعتق رجلا مسلما فان الله جاعل كل عظم من عظامه وقاء كل عظم بعظم وأيما امرأة مسلمة أعتقت امرأة مسلمة فان الله جاعل كل عظم من عظامها وقاء كل عظم من عظامها من النار». ورواه أبو داود والترمذي وصححه النسائي من حديث قتادة به.'
+    text:
+      fr: 'Al-Bayhaqī a rapporté, avec sa chaîne, d''Ibn Abī Najīḥ as-Sulamī, qui est ʿAmr ibn ʿAbasa, qu''Allah l''agrée : nous assiégeâmes avec le Messager d''Allah ﷺ la citadelle d''aṭ-Ṭāʾif. J''entendis le Messager d''Allah ﷺ dire : « Qui fait parvenir une flèche a un degré au Paradis. » Ce jour-là, j''en fis parvenir seize. Et je l''entendis dire : « Qui tire une flèche dans le sentier d''Allah, elle vaut pour lui un esclave affranchi. Qui a blanchi d''un cheveu dans le sentier d''Allah, ce sera pour lui une lumière le Jour de la Résurrection. Tout homme qui affranchit un musulman, Allah fera de chacun de ses os une protection, os pour os. Toute musulmane qui affranchit une musulmane, Allah fera de chacun de ses os une protection contre le Feu pour chacun de ses os. » Abū Dāwūd et at-Tirmidhī l''ont rapporté, et an-Nasāʾī l''a déclaré authentique, du hadith de Qatāda.'
+      en: 'Al-Bayhaqi narrated, with his chain, from Ibn Abi Najih as-Sulami, who is ''Amr ibn ''Abasa, may Allah be pleased with him: we besieged with the Messenger of Allah ﷺ the citadel of at-Ta''if. I heard the Messenger of Allah ﷺ say: "Whoever gets an arrow home has a degree in Paradise." That day I got sixteen arrows home. And I heard him say: "Whoever shoots an arrow in the way of Allah, it is equal to a freed slave. Whoever has one hair turn white in the way of Allah, it will be a light for him on the Day of Resurrection. Any man who frees a Muslim man, Allah will make each of his bones a protection, bone for bone. Any Muslim woman who frees a Muslim woman, Allah will make each of her bones a protection from the Fire for each of her bones." Abu Dawud and at-Tirmidhi narrated it, and an-Nasa''i declared it authentic, from the hadith of Qatada.'
+      id: 'Al-Baihaqi meriwayatkan, dengan sanadnya, dari Ibnu Abi Najih as-Sulami, yaitu ''Amr bin ''Abasah, semoga Allah meridainya: kami mengepung istana Thaif bersama Rasulullah ﷺ. Aku mendengar Rasulullah ﷺ berkata: "Siapa yang anak panahnya mengenai sasaran, baginya satu derajat di surga." Hari itu aku mengenai dengan enam belas anak panah. Dan aku mendengarnya berkata: "Siapa yang melepaskan anak panah di jalan Allah, ia setara dengan memerdekakan seorang budak. Siapa yang beruban sehelai di jalan Allah, itu menjadi cahaya baginya pada hari kiamat. Lelaki mana pun yang memerdekakan seorang lelaki muslim, Allah menjadikan setiap tulangnya pelindung, tulang demi tulang. Perempuan muslimah mana pun yang memerdekakan seorang perempuan muslimah, Allah menjadikan setiap tulangnya pelindung dari neraka bagi setiap tulangnya." Abu Dawud dan at-Tirmidzi meriwayatkannya, dan an-Nasa''i menyatakannya sahih, dari hadis Qatadah.'
+  - kind: discussion
+    folded: true
+    page: 349
+    quran_refs:
+    - '24:31'
+    text_ar: 'وقال البخاري ثنا الحميدي سمع سفيان ثنا هشام عن أبيه عن زينب بنت أم سلمة عن أم سلمة قالت: دخل على رسول الله ﷺ وعندي مخنث فسمعه يقول لعبد الله بن أبى أمية: أرأيت إن فتح الله عليكم الطائف غدا فعليك بابنة غيلان فإنها تقبل بأربع وتدبر بثمان فقال رسول الله ﷺ «لا يدخلن هؤلاء عليكن» قال ابن عيينة وقال ابن جريج: المخنث هيت. وقد رواه البخاري أيضا ومسلم من طرق عن هشام بن عروة عن أبيه به وفي لفظ وكانوا يرونه من غير أولى الإربة من الرجال، وفي لفظ قال رسول الله ﷺ «ألا أرى هذا يعلم ما هاهنا لا يدخلن عليكن هؤلاء» يعنى إذا كان ممن يفهم ذلك فهو داخل في قوله تعالى ﴿أَوِ الطِّفْلِ الَّذِينَ لَمْ يَظْهَرُوا عَلى عَوْراتِ النِّساءِ﴾ والمراد بالمخنث في عرف السلف الّذي لا همة له الى النساء وليس المراد به الّذي يؤتى إذ لو كان كذلك لوجب قتله حتما كما دل عليه الحديث وكما قتله أبو بكر الصديق رضي الله عنه، ومعنى قوله تقبل بأربع وتدبر بثمان يعنى بذلك عكن بطنها فإنها تكون أربعا إذا أقبلت ثم تصير كل واحدة ثنتين إذا أدبرت، وهذه المرأة هي بادية بنت غيلان بن سلمة من سادات ثقيف، وهذا المخنث قد ذكر البخاري عن ابن جريج أن اسمه هيت وهذا هو المشهور.'
+    text:
+      fr: 'Al-Bukhārī dit, avec sa chaîne, d''Umm Salama : le Messager d''Allah ﷺ entra chez moi, alors qu''il y avait chez moi un efféminé. Il l''entendit dire à ʿAbd Allāh ibn Abī Umayya : « Vois-tu, si demain Allah vous ouvre aṭ-Ṭāʾif, prends la fille de Ghaylān : elle s''avance avec quatre et s''en va avec huit. » Le Messager d''Allah ﷺ dit : « Que ceux-là n''entrent plus jamais chez vous. » Ibn ʿUyayna dit : et Ibn Jurayj dit : l''efféminé est Hīt. Al-Bukhārī l''a rapporté aussi, ainsi que Muslim, par des voies remontant à Hishām ibn ʿUrwa, de son père. Dans une version : on le tenait pour l''un de ceux, parmi les hommes, qui n''ont pas de désir.
+
+
+        Dans une version, le Messager d''Allah ﷺ dit : « Ne vois-je pas que celui-ci sait ce qu''il en est là ? Que ceux-là n''entrent plus chez vous. » C''est-à-dire : s''il est de ceux qui comprennent cela, il entre dans Sa parole, Très-Haut : « ou les enfants qui n''ont pas encore découvert la nudité des femmes ». Par « efféminé », les anciens entendaient, dans leur usage, celui qui n''a pas de souci des femmes, et non celui qu''on approche : s''il en était ainsi, il faudrait absolument le mettre à mort, comme le hadith l''indique et comme Abū Bakr aṣ-Ṣiddīq, qu''Allah l''agrée, le fit mettre à mort. Le sens de sa parole « elle s''avance avec quatre et s''en va avec huit » : il entend par là les plis de son ventre, qui sont quatre quand elle s''avance, puis dont chacun en devient deux quand elle s''en va. Cette femme est Bādiya bint Ghaylān ibn Salama, des seigneurs de Thaqīf. Quant à cet efféminé, al-Bukhārī a mentionné d''Ibn Jurayj que son nom est Hīt, et c''est ce qui est connu.'
+      en: 'Al-Bukhari said, with his chain, from Umm Salama: the Messenger of Allah ﷺ came in to me while an effeminate man was with me. He heard him say to ''Abd Allah ibn Abi Umayya: "See, if Allah opens at-Ta''if to you tomorrow, take the daughter of Ghaylan: she comes forward with four and goes away with eight." The Messenger of Allah ﷺ said: "These are never to come in to you." Ibn ''Uyayna said: and Ibn Jurayj said: the effeminate man is Hit. Al-Bukhari also narrated it, as did Muslim, by paths going back to Hisham ibn ''Urwa, from his father. In one wording: they regarded him as one of those men who have no desire.
+
+
+        In one wording, the Messenger of Allah ﷺ said: "Do I not see that this one knows what is there? These are not to come in to you." That is: if he is one of those who understand that, he falls under His words, Most High: "or children who have not yet discovered the nakedness of women". By "effeminate man", the early generations meant, in their usage, one who has no interest in women, and not one who is approached: were it so, he would certainly have to be put to death, as the hadith indicates and as Abu Bakr as-Siddiq, may Allah be pleased with him, had him put to death. The meaning of his words "she comes forward with four and goes away with eight": he means by that the folds of her belly, which are four when she comes forward, then each of them becomes two when she goes away. This woman is Badiya bint Ghaylan ibn Salama, of the lords of Thaqif. As for this effeminate man, al-Bukhari mentioned from Ibn Jurayj that his name is Hit, and that is what is well known.'
+      id: 'Al-Bukhari berkata, dengan sanadnya, dari Ummu Salamah: Rasulullah ﷺ masuk menemuiku sementara di sisiku ada seorang banci. Beliau mendengarnya berkata kepada ''Abdullah bin Abi Umayyah: "Bagaimana pendapatmu, jika besok Allah membukakan Thaif untuk kalian, ambillah putri Ghailan: ia datang dengan empat dan pergi dengan delapan." Rasulullah ﷺ berkata: "Jangan sekali-kali mereka ini masuk menemui kalian." Ibnu ''Uyainah berkata: dan Ibnu Juraij berkata: banci itu Hit. Al-Bukhari juga meriwayatkannya, demikian pula Muslim, melalui jalur-jalur dari Hisyam bin ''Urwah, dari ayahnya. Dalam satu lafal: mereka menganggapnya termasuk lelaki yang tidak punya hasrat.
+
+
+        Dalam satu lafal, Rasulullah ﷺ berkata: "Tidakkah kulihat orang ini mengetahui apa yang ada di sana? Jangan mereka ini masuk menemui kalian." Maksudnya: jika ia termasuk yang memahami hal itu, ia tercakup dalam firman-Nya Ta''ala: "atau anak-anak yang belum mengenal aurat perempuan". Yang dimaksud "banci" dalam kebiasaan salaf ialah yang tidak berminat kepada perempuan, dan bukan yang digauli: seandainya demikian, tentu wajib dihukum mati, sebagaimana ditunjukkan hadis dan sebagaimana Abu Bakar ash-Shiddiq, semoga Allah meridainya, menjatuhkan hukuman mati atasnya. Makna ucapannya "datang dengan empat dan pergi dengan delapan": yang dimaksud lipatan-lipatan perutnya, yaitu empat bila ia datang, lalu masing-masing menjadi dua bila ia pergi. Perempuan ini ialah Badiyah binti Ghailan bin Salamah, dari para pemuka Tsaqif. Adapun banci ini, al-Bukhari menyebutkan dari Ibnu Juraij bahwa namanya Hit, dan inilah yang masyhur.'
+  - kind: variant
+    folded: true
+    page: 349
+    quran_refs: []
+    text_ar: 'لكن قال يونس عن ابن إسحاق قال: وكان مع رسول الله ﷺ مولى لخالته بنت عمرو بن عائد مخنث يقال له ماتع يدخل على نساء رسول الله ﷺ في بيته ولا نرى أنه يفطن لشيء من أمور النساء مما يفطن اليه رجال، ولا يرى أن له في ذلك إربا فسمعه وهو يقول لخالد ابن الوليد: يا خالد إن افتتح رسول الله ﷺ الطائف فلا تنفلتن منكم بادية بنت غيلان فإنها تقبل بأربع وتدبر بثمان، فقال رسول الله ﷺ حين سمع هذا منه «ألا أرى هذا يفطن لهذا» الحديث ثم قال لنسائه «لا يدخلن عليكم» فحجب عن بيت رسول الله ﷺ'
+    text:
+      fr: 'Mais Yūnus dit, d''Ibn Isḥāq : il y avait avec le Messager d''Allah ﷺ un affranchi de sa tante maternelle, fille de ʿAmr ibn ʿĀʾid, un efféminé appelé Mātiʿ. Il entrait chez les femmes du Messager d''Allah ﷺ, dans sa maison, et nous ne pensions pas qu''il remarquât, dans ce qui touche aux femmes, ce que remarquent les hommes, ni qu''il y eût un désir. Il l''entendit dire à Khālid ibn al-Walīd : « Ô Khālid, si le Messager d''Allah ﷺ conquiert aṭ-Ṭāʾif, que Bādiya bint Ghaylān ne vous échappe pas : elle s''avance avec quatre et s''en va avec huit. » Le Messager d''Allah ﷺ dit, quand il entendit cela de lui : « Ne vois-je pas que celui-ci remarque cela ? » jusqu''à la fin du hadith. Puis il dit à ses femmes : « Qu''il n''entre plus chez vous. » On lui interdit alors la maison du Messager d''Allah ﷺ.'
+      en: 'But Yunus said, from Ibn Ishaq: with the Messenger of Allah ﷺ was a freedman of his maternal aunt, the daughter of ''Amr ibn ''A''id, an effeminate man called Mati''. He used to come in to the wives of the Messenger of Allah ﷺ in his house, and we did not think that he noticed, in the matters of women, what men notice, nor that he had any desire in that. He heard him saying to Khalid ibn al-Walid: "O Khalid, if the Messenger of Allah ﷺ conquers at-Ta''if, do not let Badiya bint Ghaylan escape you: she comes forward with four and goes away with eight." The Messenger of Allah ﷺ said, when he heard this from him: "Do I not see that this one notices this?" to the end of the hadith. Then he said to his wives: "He is not to come in to you." So he was barred from the house of the Messenger of Allah ﷺ.'
+      id: 'Tetapi Yunus berkata, dari Ibnu Ishaq: bersama Rasulullah ﷺ ada seorang maula bibinya dari pihak ibu, putri ''Amr bin ''A''id, seorang banci bernama Mati''. Ia biasa masuk menemui istri-istri Rasulullah ﷺ di rumahnya, dan kami tidak mengira ia memperhatikan dari urusan perempuan apa yang diperhatikan lelaki, dan tidak mengira ia berhasrat pada hal itu. Beliau mendengarnya berkata kepada Khalid bin al-Walid: "Wahai Khalid, jika Rasulullah ﷺ menaklukkan Thaif, jangan sampai Badiyah binti Ghailan luput dari kalian: ia datang dengan empat dan pergi dengan delapan." Rasulullah ﷺ berkata ketika mendengar itu darinya: "Tidakkah kulihat orang ini memperhatikan hal ini?" sampai akhir hadis. Kemudian beliau berkata kepada istri-istrinya: "Jangan ia masuk menemui kalian." Maka ia dilarang masuk rumah Rasulullah ﷺ.'
+  quiz:
+  - block: 0
+    question:
+      ar: من أشار بالمنجنيق عند الواقدي؟
+      fr: Qui conseilla le mangonneau, selon al-Wāqidī ?
+      en: Who advised the mangonel, according to al-Waqidi?
+      id: Siapa yang mengusulkan manjaniq menurut al-Waqidi?
+    options:
+      ar:
+      - سلمان الفارسي
+      - أبو سفيان
+      - المغيرة بن شعبة
+      - عيينة بن حصن
+      fr:
+      - Salmān al-Fārisī
+      - Abū Sufyān
+      - Al-Mughīra ibn Shuʿba
+      - ʿUyayna ibn Ḥiṣn
+      en:
+      - Salman al-Farisi
+      - Abu Sufyan
+      - Al-Mughira ibn Shu'ba
+      - '''Uyayna ibn Hisn'
+      id:
+      - Salman al-Farisi
+      - Abu Sufyan
+      - Al-Mughirah bin Syu'bah
+      - '''Uyainah bin Hishn'
+  - block: 1
+    question:
+      ar: ماذا قال عيينة لأهل الطائف في الحقيقة؟
+      fr: Que dit en réalité ʿUyayna aux gens d'aṭ-Ṭāʾif ?
+      en: What did 'Uyayna really tell the people of at-Ta'if?
+      id: Apa sebenarnya yang dikatakan 'Uyainah kepada penduduk Thaif?
+    options:
+      ar:
+      - أن يثبتوا في حصنهم
+      - أن يسلموا
+      - أن يهربوا ليلا
+      - أن يدفعوا مالا
+      fr:
+      - De tenir bon dans leur forteresse
+      - D'embrasser l'islam
+      - De fuir de nuit
+      - De payer une somme
+      en:
+      - To hold firm in their fortress
+      - To embrace Islam
+      - To flee by night
+      - To pay a sum
+      id:
+      - Agar bertahan di benteng mereka
+      - Agar masuk Islam
+      - Agar lari di malam hari
+      - Agar membayar sejumlah uang
+  - block: 2
+    question:
+      ar: كم سهما بلغ به عمرو بن عبسة؟
+      fr: Combien de flèches ʿAmr ibn ʿAbasa fit-il parvenir ?
+      en: How many arrows did 'Amr ibn 'Abasa get home?
+      id: Berapa anak panah 'Amr bin 'Abasah yang mengenai sasaran?
+    options:
+      ar:
+      - ستة عشر
+      - ثلاثة
+      - أربعون
+      - مائة
+      fr:
+      - Seize
+      - Trois
+      - Quarante
+      - Cent
+      en:
+      - Sixteen
+      - Three
+      - Forty
+      - A hundred
+      id:
+      - Enam belas
+      - Tiga
+      - Empat puluh
+      - Seratus
+- id: siegetaif.06
+  title:
+    ar: «إنا قافلون غدا إن شاء الله»
+    fr: « Demain nous repartons, si Allah le veut »
+    en: '"Tomorrow we are going back, if Allah wills"'
+    id: '"Besok kita pulang, insya Allah"'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 349
+    quran_refs: []
+    text_ar: 'وقال البخاري ثنا على بن عبد الله ثنا سفيان عن عمرو عن أبى العباس الشاعر الأعمى عن عبد الله بن عمرو قال: لما حاصر رسول الله ﷺ الطائف فلم ينل منهم شيئا قال «إنا قافلون غدا إن شاء الله» فنقل عليهم وقالوا نذهب ولا نفتح؟ فقال «اغدوا على القتال» فغدوا فأصابهم جراح فقال «إنا قافلون غدا إن شاء الله» فأعجبهم فضحك النبي ﷺ وقال سفيان مرة فتبسم ورواه مسلم من حديث سفيان بن عيينة به وعنده عن عبد الله بن عمر بن الخطاب واختلف في نسخ البخاري ففي نسخة كذلك عن عبد الله بن عمرو بن العاص والله أعلم. وقال الواقدي حدثني كثير بن زيد بن الوليد بن رباح عن أبى هريرة قال: لما مضت خمس عشرة من حصار الطائف استشار رسول الله ﷺ نوفل بن معاوية الدئلي فقال «يا نوفل ما ترى في المقام عليهم؟» قال يا رسول الله ثعلب في جحر إن أقمت عليه أخذته، وإن تركته لم يضرك.'
+    text:
+      fr: 'Al-Bukhārī dit, avec sa chaîne, de ʿAbd Allāh ibn ʿAmr : quand le Messager d''Allah ﷺ assiégea aṭ-Ṭāʾif et n''obtint rien d''eux, il dit : « Demain nous repartons, si Allah le veut. » Cela leur pesa [le texte porte « فنقل », lire : فثقل], et ils dirent : « Nous partirions sans avoir conquis ? » Il dit : « Allez au combat demain matin. » Ils y allèrent au matin et reçurent des blessures. Il dit : « Demain nous repartons, si Allah le veut. » Cela leur plut, et le Prophète ﷺ rit. Sufyān dit une fois : il sourit. Muslim l''a rapporté du hadith de Sufyān ibn ʿUyayna, et chez lui, c''est de ʿAbd Allāh ibn ʿUmar ibn al-Khaṭṭāb. Les copies d''al-Bukhārī divergent : dans une copie il en est ainsi, et dans une autre c''est de ʿAbd Allāh ibn ʿAmr ibn al-ʿĀṣ. Allah sait mieux.
+
+
+        Al-Wāqidī dit, avec sa chaîne, d''Abū Hurayra : quand quinze jours du siège d''aṭ-Ṭāʾif furent passés, le Messager d''Allah ﷺ consulta Nawfal ibn Muʿāwiya ad-Diʾlī et dit : « Ô Nawfal, que penses-tu de rester devant eux ? » Il dit : « Ô Messager d''Allah, c''est un renard dans un terrier : si tu restes, tu le prends ; et si tu le laisses, il ne te nuit pas. »'
+      en: 'Al-Bukhari said, with his chain, from ''Abd Allah ibn ''Amr: when the Messenger of Allah ﷺ besieged at-Ta''if and gained nothing from them, he said: "Tomorrow we are going back, if Allah wills." This weighed on them [the text has "فنقل", read: فثقل], and they said: "Shall we go without conquering?" He said: "Go out to fight in the morning." They went out in the morning and were wounded. He said: "Tomorrow we are going back, if Allah wills." This pleased them, and the Prophet ﷺ laughed. Sufyan once said: he smiled. Muslim narrated it from the hadith of Sufyan ibn ''Uyayna, and with him it is from ''Abd Allah ibn ''Umar ibn al-Khattab. The copies of al-Bukhari differ: in one copy it is so, and in another it is from ''Abd Allah ibn ''Amr ibn al-''As. Allah knows best.
+
+
+        Al-Waqidi said, with his chain, from Abu Hurayra: when fifteen days of the siege of at-Ta''if had passed, the Messenger of Allah ﷺ consulted Nawfal ibn Mu''awiya ad-Di''li and said: "O Nawfal, what do you think of staying before them?" He said: "O Messenger of Allah, a fox in a den: if you stay at it, you take it; and if you leave it, it does you no harm."'
+      id: 'Al-Bukhari berkata, dengan sanadnya, dari ''Abdullah bin ''Amr: ketika Rasulullah ﷺ mengepung Thaif dan tidak memperoleh apa pun dari mereka, beliau berkata: "Besok kita pulang, insya Allah." Itu terasa berat bagi mereka [teks memuat "فنقل", baca: فثقل], dan mereka berkata: "Kita pergi tanpa menaklukkan?" Beliau berkata: "Berangkatlah berperang besok pagi." Mereka berangkat pagi hari lalu terkena luka-luka. Beliau berkata: "Besok kita pulang, insya Allah." Itu menyenangkan mereka, dan Nabi ﷺ tertawa. Sufyan sekali berkata: beliau tersenyum. Muslim meriwayatkannya dari hadis Sufyan bin ''Uyainah, dan padanya dari ''Abdullah bin ''Umar bin al-Khaththab. Naskah-naskah al-Bukhari berbeda: dalam satu naskah demikian, dan dalam yang lain dari ''Abdullah bin ''Amr bin al-''Ash. Allah lebih mengetahui.
+
+
+        Al-Waqidi berkata, dengan sanadnya, dari Abu Hurairah: ketika lima belas hari pengepungan Thaif berlalu, Rasulullah ﷺ bermusyawarah dengan Naufal bin Mu''awiyah ad-Di''li dan berkata: "Wahai Naufal, apa pendapatmu tentang tetap tinggal menghadapi mereka?" Ia berkata: "Wahai Rasulullah, seekor rubah di dalam liang: jika engkau menungguinya, engkau menangkapnya; dan jika engkau meninggalkannya, ia tidak membahayakanmu."'
+  - kind: text
+    folded: false
+    page: 350
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: وقد بلغني أن رسول الله ﷺ قال لأبي بكر وهو محاصر ثقيفا «يأبا بكر إني رأيت أنى أهديت لي قعبة مملوءة زبدا فنقرها ديك فهراق ما فيها» فقال أبو بكر رضي الله عنه: ما أظن أن تدرك منهم يومك هذا ما تريد، فقال رسول الله ﷺ «وأنا لا أرى ذلك» قال ثم إن خولة بنت حكيم السلمية وهي امرأة عثمان بن مظعون قالت: يا رسول الله أعطني إن فتح الله عليك حلى بادية بنت غيلان بن سلمة أو حلى الفارعة بنت عقيل - وكانت من أحلى نساء ثقيف - فذكر أن رسول الله ﷺ قال لها «وإن كان لم يؤذن في ثقيف يا خويلة» فخرجت خولة فذكرت ذلك لعمر بن الخطاب فدخل على رسول الله ﷺ فقال: يا رسول الله ما حديث حدثتنيه خولة زعمت أنك قلته؟ قال «قد قلته» قال أو ما أذن فيهم؟ قال لا، قال أفلا أؤذن بالرحيل؟ قال بلى، فأذن عمر بالرحيل'
+    text:
+      fr: 'Ibn Isḥāq dit : il m''est parvenu que le Messager d''Allah ﷺ dit à Abū Bakr, alors qu''il assiégeait Thaqīf : « Ô Abū Bakr, j''ai vu en songe qu''on m''offrait une écuelle pleine de beurre ; un coq la piqua et répandit ce qu''elle contenait. » Abū Bakr, qu''Allah l''agrée, dit : « Je ne pense pas que tu obtiennes d''eux, en ce jour, ce que tu veux. » Le Messager d''Allah ﷺ dit : « Et moi non plus, je ne le vois pas. »
+
+
+        Il dit : puis Khawla bint Ḥakīm as-Sulamiyya, femme de ʿUthmān ibn Maẓʿūn, dit : « Ô Messager d''Allah, donne-moi, si Allah t''accorde la conquête, les bijoux de Bādiya bint Ghaylān ibn Salama, ou les bijoux d''al-Fāriʿa bint ʿAqīl. » Elles étaient parmi les femmes de Thaqīf qui avaient le plus de bijoux. On a mentionné que le Messager d''Allah ﷺ lui dit : « Et s''il ne m''a pas été donné permission pour Thaqīf, ô Khuwayla ? » Khawla sortit et mentionna cela à ʿUmar ibn al-Khaṭṭāb. Il entra chez le Messager d''Allah ﷺ et dit : « Ô Messager d''Allah, qu''est-ce que ce propos que Khawla m''a rapporté et qu''elle prétend que tu as dit ? » Il dit : « Je l''ai dit. » Il dit : « Il ne t''a donc pas été donné permission pour eux ? » Il dit : « Non. » Il dit : « N''annoncerai-je pas le départ ? » Il dit : « Si. » ʿUmar annonça le départ.'
+      en: 'Ibn Ishaq said: it has reached me that the Messenger of Allah ﷺ said to Abu Bakr, while he was besieging Thaqif: "O Abu Bakr, I saw that I was given a bowl full of butter; a cock pecked it and spilled what was in it." Abu Bakr, may Allah be pleased with him, said: "I do not think that you will attain from them, this day of yours, what you want." The Messenger of Allah ﷺ said: "Nor do I see that."
+
+
+        He said: then Khawla bint Hakim as-Sulamiyya, the wife of ''Uthman ibn Maz''un, said: "O Messenger of Allah, give me, if Allah grants you conquest, the jewels of Badiya bint Ghaylan ibn Salama, or the jewels of al-Fari''a bint ''Aqil." They were among the women of Thaqif with the most jewels. It was mentioned that the Messenger of Allah ﷺ said to her: "And what if permission has not been given regarding Thaqif, O Khuwayla?" Khawla went out and mentioned that to ''Umar ibn al-Khattab. He went in to the Messenger of Allah ﷺ and said: "O Messenger of Allah, what is this that Khawla told me, claiming that you said it?" He said: "I did say it." He said: "Has permission not been given regarding them?" He said: "No." He said: "Shall I not announce the departure?" He said: "Yes." So ''Umar announced the departure.'
+      id: 'Ibnu Ishaq berkata: telah sampai kepadaku bahwa Rasulullah ﷺ berkata kepada Abu Bakar ketika mengepung Tsaqif: "Wahai Abu Bakar, aku bermimpi diberi hadiah semangkuk penuh mentega, lalu seekor ayam jantan mematuknya dan menumpahkan isinya." Abu Bakar, semoga Allah meridainya, berkata: "Aku tidak mengira engkau akan memperoleh dari mereka pada harimu ini apa yang engkau inginkan." Rasulullah ﷺ berkata: "Aku pun tidak melihatnya demikian."
+
+
+        Ia berkata: kemudian Khaulah binti Hakim as-Sulamiyyah, istri ''Utsman bin Mazh''un, berkata: "Wahai Rasulullah, berilah aku, jika Allah memberimu kemenangan, perhiasan Badiyah binti Ghailan bin Salamah, atau perhiasan al-Fari''ah binti ''Aqil." Mereka termasuk perempuan Tsaqif yang paling banyak perhiasannya. Disebutkan bahwa Rasulullah ﷺ berkata kepadanya: "Bagaimana jika belum diizinkan mengenai Tsaqif, wahai Khuwailah?" Khaulah keluar dan menyebutkan itu kepada ''Umar bin al-Khaththab. Ia masuk menemui Rasulullah ﷺ dan berkata: "Wahai Rasulullah, perkataan apakah yang diceritakan Khaulah kepadaku, yang ia nyatakan engkau ucapkan?" Beliau berkata: "Aku memang mengatakannya." Ia berkata: "Jadi belum diizinkan mengenai mereka?" Beliau berkata: "Belum." Ia berkata: "Tidakkah kuumumkan keberangkatan?" Beliau berkata: "Ya." Maka ''Umar mengumumkan keberangkatan.'
+  - kind: discussion
+    folded: true
+    page: 350
+    quran_refs: []
+    text_ar: 'فلما استقبل الناس نادى سعيد بن عبيد بن أسيد بن أبى عمرو بن علاج: ألا إن الحي مقيم، قال يقول عيينة بن حصن أجل والله مجدة كراما، فقال له رجل من المسلمين قاتلك الله يا عيينة أتمدح المشركين بالامتناع من رسول الله ﷺ وقد جئت تنصره؟ فقال إني والله ما جئت لأقاتل ثقيفا معكم، ولكنى أردت أن يفتح محمد الطائف فأصيب من ثقيف جارية أطؤها لعلها تلد لي رجلا فان ثقيفا مناكير.'
+    text:
+      fr: 'Quand les gens se mirent en route, Saʿīd ibn ʿUbayd ibn Usayd ibn Abī ʿAmr ibn ʿIlāj cria : « Voyez, la tribu demeure ! » Il dit : ʿUyayna ibn Ḥiṣn disait : « Oui, par Allah, glorieuse et noble ! » Un homme des musulmans lui dit : « Qu''Allah te combatte, ô ʿUyayna ! Loues-tu les polythéistes d''avoir résisté au Messager d''Allah ﷺ, alors que tu es venu le secourir ? » Il dit : « Par Allah, je ne suis pas venu combattre Thaqīf avec vous. J''ai voulu que Muḥammad conquière aṭ-Ṭāʾif, pour obtenir de Thaqīf une jeune captive et m''unir à elle : peut-être me donnerait-elle un garçon, car les gens de Thaqīf sont pleins de ruse. »'
+      en: 'When the people set out, Sa''id ibn ''Ubayd ibn Usayd ibn Abi ''Amr ibn ''Ilaj called out: "See, the tribe is staying!" He said: ''Uyayna ibn Hisn was saying: "Yes, by Allah, glorious and noble!" A man of the Muslims said to him: "May Allah fight you, O ''Uyayna! Do you praise the polytheists for holding out against the Messenger of Allah ﷺ, when you have come to help him?" He said: "By Allah, I did not come to fight Thaqif with you. I wanted Muhammad to conquer at-Ta''if so that I would get from Thaqif a slave girl to lie with: perhaps she would bear me a man, for Thaqif are shrewd people."'
+      id: 'Ketika orang-orang berangkat, Sa''id bin ''Ubaid bin Usaid bin Abi ''Amr bin ''Ilaj berseru: "Ketahuilah, kaum itu tetap tinggal!" Ia berkata: ''Uyainah bin Hishn berkata: "Benar, demi Allah, agung dan mulia!" Seorang muslim berkata kepadanya: "Semoga Allah memerangimu, wahai ''Uyainah! Apakah engkau memuji kaum musyrikin karena bertahan dari Rasulullah ﷺ, padahal engkau datang menolongnya?" Ia berkata: "Demi Allah, aku tidak datang untuk memerangi Tsaqif bersama kalian. Aku ingin Muhammad menaklukkan Thaif agar aku memperoleh dari Tsaqif seorang budak perempuan yang kugauli, barangkali ia melahirkan anak lelaki untukku, sebab Tsaqif itu orang-orang cerdik."'
+  - kind: text
+    folded: false
+    page: 350
+    quran_refs: []
+    text_ar: 'وقد روى ابن لهيعة عن أبى الأسود عن عروة قصة خولة بنت حكيم وقول رسول الله ﷺ ما قال: وتأذين عمر بالرحيل، قال وأمر رسول الله ﷺ الناس أن لا يسرحوا ظهرهم فلما أصبحوا ارتحل رسول الله ﷺ وأصحابه ودعا حين ركب قافلا فقال «اللهمّ اهدهم واكفنا مؤنتهم» وروى الترمذي من حديث عبد الله بن عثمان بن خثيم عن أبى الزبير عن جابر قالوا: يا رسول الله أحرقتنا نبال ثقيف فادع الله عليهم فقال «اللهمّ اهد ثقيفا» ثم قال هذا حديث حسن غريب.'
+    text:
+      fr: 'Ibn Lahīʿa a rapporté, d''Abū al-Aswad, de ʿUrwa, l''histoire de Khawla bint Ḥakīm, ce que lui dit le Messager d''Allah ﷺ, et l''annonce du départ par ʿUmar. Il dit : le Messager d''Allah ﷺ ordonna aux gens de ne pas lâcher leurs montures au pâturage. Au matin, le Messager d''Allah ﷺ et ses compagnons partirent. Il invoqua, quand il monta en selle pour le retour, et dit : « Ô Allah, guide-les et épargne-nous d''avoir affaire à eux. »
+
+
+        At-Tirmidhī a rapporté, du hadith de ʿAbd Allāh ibn ʿUthmān ibn Khuthaym, d''Abū az-Zubayr, de Jābir : ils dirent : « Ô Messager d''Allah, les flèches de Thaqīf nous ont brûlés, invoque Allah contre eux. » Il dit : « Ô Allah, guide Thaqīf ! » Puis il a dit : ce hadith est bon, étrange.'
+      en: 'Ibn Lahi''a narrated, from Abu al-Aswad, from ''Urwa, the story of Khawla bint Hakim, what the Messenger of Allah ﷺ said, and ''Umar''s announcement of the departure. He said: the Messenger of Allah ﷺ ordered the people not to let their mounts out to pasture. In the morning, the Messenger of Allah ﷺ and his companions departed. He prayed, when he mounted to go back, and said: "O Allah, guide them, and spare us the trouble of them."
+
+
+        At-Tirmidhi narrated, from the hadith of ''Abd Allah ibn ''Uthman ibn Khuthaym, from Abu az-Zubayr, from Jabir: they said: "O Messenger of Allah, the arrows of Thaqif have burned us, so pray to Allah against them." He said: "O Allah, guide Thaqif!" Then he said: this hadith is good, strange.'
+      id: 'Ibnu Lahi''ah meriwayatkan, dari Abu al-Aswad, dari ''Urwah, kisah Khaulah binti Hakim, apa yang dikatakan Rasulullah ﷺ, dan pengumuman keberangkatan oleh ''Umar. Ia berkata: Rasulullah ﷺ memerintahkan orang-orang agar tidak melepas tunggangan mereka ke padang gembalaan. Ketika pagi, Rasulullah ﷺ dan para sahabatnya berangkat. Beliau berdoa ketika naik tunggangan untuk pulang: "Ya Allah, berilah mereka petunjuk dan cukupkanlah kami dari urusan mereka."
+
+
+        At-Tirmidzi meriwayatkan, dari hadis ''Abdullah bin ''Utsman bin Khutsaim, dari Abu az-Zubair, dari Jabir: mereka berkata: "Wahai Rasulullah, anak-anak panah Tsaqif telah membakar kami, maka doakanlah keburukan atas mereka kepada Allah." Beliau berkata: "Ya Allah, berilah petunjuk kepada Tsaqif!" Kemudian ia berkata: hadis ini hasan gharib.'
+  quiz:
+  - block: 0
+    question:
+      ar: بم شبه نوفل بن معاوية ثقيفا؟
+      fr: À quoi Nawfal ibn Muʿāwiya compare-t-il Thaqīf ?
+      en: To what does Nawfal ibn Mu'awiya compare Thaqif?
+      id: Dengan apa Naufal bin Mu'awiyah mengibaratkan Tsaqif?
+    options:
+      ar:
+      - بثعلب في جحر
+      - بأسد في غابة
+      - بنخلة عالية
+      - بسيل جارف
+      fr:
+      - À un renard dans un terrier
+      - À un lion dans un bois
+      - À un haut palmier
+      - À un torrent
+      en:
+      - To a fox in a den
+      - To a lion in a wood
+      - To a tall palm
+      - To a torrent
+      id:
+      - Rubah di dalam liang
+      - Singa di hutan
+      - Pohon kurma tinggi
+      - Banjir bandang
+  - block: 1
+    question:
+      ar: ماذا رأى ﷺ في منامه؟
+      fr: Que vit-il ﷺ en songe ?
+      en: What did he ﷺ see in his dream?
+      id: Apa yang beliau ﷺ lihat dalam mimpi?
+    options:
+      ar:
+      - قعبة زبد نقرها ديك
+      - حصنا ينهدم
+      - قمرا ينشق
+      - سيفا ينكسر
+      fr:
+      - Une écuelle de beurre piquée par un coq
+      - Une forteresse qui s'écroule
+      - Une lune qui se fend
+      - Un sabre qui se brise
+      en:
+      - A bowl of butter pecked by a cock
+      - A fortress collapsing
+      - A moon splitting
+      - A sword breaking
+      id:
+      - Semangkuk mentega dipatuk ayam jantan
+      - Benteng yang runtuh
+      - Bulan yang terbelah
+      - Pedang yang patah
+  - block: 3
+    question:
+      ar: بم دعا ﷺ حين اشتكوا من نبال ثقيف؟
+      fr: Qu'invoqua-t-il ﷺ quand on se plaignit des flèches de Thaqīf ?
+      en: What did he ﷺ pray when they complained of Thaqif's arrows?
+      id: Apa doa beliau ﷺ ketika mereka mengeluhkan panah Tsaqif?
+    options:
+      ar:
+      - اللهم اهد ثقيفا
+      - اللهم أهلك ثقيفا
+      - اللهم افتح حصنهم
+      - اللهم فرق جمعهم
+      fr:
+      - Ô Allah, guide Thaqīf
+      - Ô Allah, fais périr Thaqīf
+      - Ô Allah, ouvre leur forteresse
+      - Ô Allah, disperse-les
+      en:
+      - O Allah, guide Thaqif
+      - O Allah, destroy Thaqif
+      - O Allah, open their fortress
+      - O Allah, scatter them
+      id:
+      - Ya Allah, berilah petunjuk kepada Tsaqif
+      - Ya Allah, binasakan Tsaqif
+      - Ya Allah, bukalah benteng mereka
+      - Ya Allah, cerai-beraikan mereka
+- id: siegetaif.07
+  title:
+    ar: شهداء الطائف
+    fr: Les martyrs d'aṭ-Ṭāʾif
+    en: The martyrs of at-Ta'if
+    id: Para syuhada Thaif
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 350
+    quran_refs: []
+    text_ar: 'وروى يونس عن ابن إسحاق حدثني عبد الله بن أبى بكر وعبد الله بن المكرم عمن أدركوا من أهل العلم قالوا: حاصر رسول الله ﷺ أهل الطائف ثلاثين ليلة أو قريبا من ذلك، ثم انصرفوا عنهم ولم يؤذن فيهم، فقدم المدينة فجاءه وفدهم في رمضان فأسلموا وسيأتي ذلك مفصلا في رمضان من سنة تسع إن شاء الله. وهذه تسمية من استشهد من المسلمين بالطائف فيما قاله ابن إسحاق فمن قريش، سعيد ابن سعيد بن العاص بن أمية، وعرفطة بن حباب حليف لبني أمية بن الأسد بن الغوث، وعبد الله ابن أبى بكر الصديق رمى بسهم فتوفى منه بالمدينة بعد وفاة رسول الله ﷺ وعبد الله بن أبى أمية بن المغيرة المخزومي من رمية رميها يومئذ، وعبد الله بن عامر بن ربيعة حليف لبني عدي، والسائب بن الحارث بن قيس بن عدي السهمي وأخوه عبد الله، وجليحة بن عبد الله من بنى سعد بن ليث، ومن الأنصار ثم من الخزرج ثابت بن الجذع الأسلمي، والحارث بن سهل بن أبى صعصعة المازني، والمنذر بن عبد الله من بنى ساعدة، ومن الأوس رقيم بن ثابت بن ثعلبة بن زيد بن لوذان بن معاوية فقط، فجميع من استشهد يومئذ اثنا عشر رجلا سبعة من قريش وأربعة من الأنصار، ورجل من بنى ليث رضي الله عنهم أجمعين.'
+    text:
+      fr: 'Yūnus a rapporté, d''Ibn Isḥāq : ʿAbd Allāh ibn Abī Bakr et ʿAbd Allāh ibn al-Mukarram m''ont rapporté, de gens de science qu''ils avaient connus : le Messager d''Allah ﷺ assiégea les gens d''aṭ-Ṭāʾif trente nuits, ou près de cela. Puis ils se retirèrent, sans qu''il lui fût donné permission pour eux. Il arriva à Médine, et leur délégation vint à lui en ramadan et embrassa l''islam. Cela viendra en détail au ramadan de l''an neuf, si Allah le veut.
+
+
+        Voici les noms des musulmans morts en martyrs à aṭ-Ṭāʾif, selon Ibn Isḥāq. De Quraysh : Saʿīd ibn Saʿīd ibn al-ʿĀṣ ibn Umayya ; ʿUrfuṭa ibn Ḥubāb, allié des Banū Umayya, d''al-Asd ibn al-Ghawth ; ʿAbd Allāh ibn Abī Bakr aṣ-Ṣiddīq, atteint d''une flèche dont il mourut à Médine après la mort du Messager d''Allah ﷺ ; ʿAbd Allāh ibn Abī Umayya ibn al-Mughīra al-Makhzūmī, d''un trait reçu ce jour-là ; ʿAbd Allāh ibn ʿĀmir ibn Rabīʿa, allié des Banū ʿAdī ; as-Sāʾib ibn al-Ḥārith ibn Qays ibn ʿAdī as-Sahmī et son frère ʿAbd Allāh ; et Julayḥa ibn ʿAbd Allāh, des Banū Saʿd ibn Layth. Des Anṣār, d''al-Khazraj : Thābit ibn al-Jadhaʿ al-Aslamī, al-Ḥārith ibn Sahl ibn Abī Ṣaʿṣaʿa al-Māzinī, al-Mundhir ibn ʿAbd Allāh, des Banū Sāʿida. D''al-Aws : Ruqaym ibn Thābit ibn Thaʿlaba ibn Zayd ibn Lawdhān ibn Muʿāwiya, lui seul.
+
+
+        Tous ceux qui moururent en martyrs ce jour-là sont douze hommes : sept de Quraysh, quatre des Anṣār et un homme des Banū Layth, qu''Allah les agrée tous.'
+      en: 'Yunus narrated, from Ibn Ishaq: ''Abd Allah ibn Abi Bakr and ''Abd Allah ibn al-Mukarram told me, from people of knowledge they had known: the Messenger of Allah ﷺ besieged the people of at-Ta''if thirty nights, or near to that. Then they withdrew from them, and permission had not been given regarding them. He arrived in Medina, and their delegation came to him in Ramadan and embraced Islam. That will come in detail in Ramadan of the year nine, if Allah wills.
+
+
+        These are the names of the Muslims who died as martyrs at at-Ta''if, according to Ibn Ishaq. Of Quraysh: Sa''id ibn Sa''id ibn al-''As ibn Umayya; ''Urfuta ibn Hubab, an ally of the Banu Umayya, of al-Asd ibn al-Ghawth; ''Abd Allah ibn Abi Bakr as-Siddiq, hit by an arrow of which he died in Medina after the death of the Messenger of Allah ﷺ; ''Abd Allah ibn Abi Umayya ibn al-Mughira al-Makhzumi, from a shot he received that day; ''Abd Allah ibn ''Amir ibn Rabi''a, an ally of the Banu ''Adi; as-Sa''ib ibn al-Harith ibn Qays ibn ''Adi as-Sahmi and his brother ''Abd Allah; and Julayha ibn ''Abd Allah, of the Banu Sa''d ibn Layth. Of the Ansar, of al-Khazraj: Thabit ibn al-Jadha'' al-Aslami, al-Harith ibn Sahl ibn Abi Sa''sa''a al-Mazini, al-Mundhir ibn ''Abd Allah, of the Banu Sa''ida. Of al-Aws: Ruqaym ibn Thabit ibn Tha''laba ibn Zayd ibn Lawdhan ibn Mu''awiya, he alone.
+
+
+        All those who died as martyrs that day are twelve men: seven of Quraysh, four of the Ansar and one man of the Banu Layth, may Allah be pleased with them all.'
+      id: 'Yunus meriwayatkan, dari Ibnu Ishaq: ''Abdullah bin Abi Bakar dan ''Abdullah bin al-Mukarram menceritakan kepadaku, dari ahli ilmu yang mereka jumpai: Rasulullah ﷺ mengepung penduduk Thaif tiga puluh malam atau mendekati itu. Kemudian mereka pergi meninggalkan mereka, dan belum diizinkan mengenai mereka. Beliau tiba di Madinah, lalu utusan mereka datang kepadanya pada bulan Ramadhan dan masuk Islam. Itu akan disebutkan secara rinci pada Ramadhan tahun sembilan, insya Allah.
+
+
+        Inilah nama kaum muslimin yang gugur sebagai syahid di Thaif menurut Ibnu Ishaq. Dari Quraisy: Sa''id bin Sa''id bin al-''Ash bin Umayyah; ''Urfuthah bin Hubab, sekutu Bani Umayyah, dari al-Asd bin al-Ghauts; ''Abdullah bin Abi Bakar ash-Shiddiq, terkena anak panah lalu wafat karenanya di Madinah setelah wafatnya Rasulullah ﷺ; ''Abdullah bin Abi Umayyah bin al-Mughirah al-Makhzumi, karena panah yang mengenainya hari itu; ''Abdullah bin ''Amir bin Rabi''ah, sekutu Bani ''Adi; as-Sa''ib bin al-Harits bin Qais bin ''Adi as-Sahmi dan saudaranya ''Abdullah; dan Julaihah bin ''Abdullah, dari Bani Sa''d bin Laits. Dari Anshar, dari al-Khazraj: Tsabit bin al-Jadza'' al-Aslami, al-Harits bin Sahl bin Abi Sha''sha''ah al-Mazini, al-Mundzir bin ''Abdullah, dari Bani Sa''idah. Dari al-Aus: Ruqaim bin Tsabit bin Tsa''labah bin Zaid bin Laudzan bin Mu''awiyah saja.
+
+
+        Seluruh yang gugur sebagai syahid hari itu dua belas orang: tujuh dari Quraisy, empat dari Anshar, dan seorang dari Bani Laits, semoga Allah meridai mereka semua.'
+  - kind: hadith
+    folded: true
+    page: 351
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: ولما انصرف رسول الله ﷺ راجعا عن الطائف قال بجير بن زهير بن أبى سلمى يذكر حنينا والطائف: كانت علالة يوم بطن حنين / وغداة أوطاس ويوم الأبرق جمعت باغواء هوازن جمعها / فتبددوا كالطائر المتمزق لم يمنعوا منا مقاما واحدا / إلا جدارهم وبطن الخندق ولقد تعرضنا لكيما يخرجوا / فاستحصنوا منا بباب مغلق ترتد حسرانا الى رجراجة / شهباء تلمع بالمنايا فيلق ملمومة خضراء لو قذفوا بها / حصنا لظل كأنه لم يخلق مشى الضراء على الهراس كأننا / قدر تفرق في القياد ويلتقى في كل سابغة إذا ما استحصنت / كالنهي هبت ريحه المترقرق جدل تمس فضولهن نعالنا / من نسج داود وآل محرق'
+    text:
+      fr: 'Ibn Isḥāq dit : quand le Messager d''Allah ﷺ s''en revint d''aṭ-Ṭāʾif, Bujayr ibn Zuhayr ibn Abī Sulmā dit, évoquant Ḥunayn et aṭ-Ṭāʾif :
+
+
+        Ce fut une seconde mêlée, le jour du fond de Ḥunayn, / le matin d''Awṭās et le jour d''al-Abraq.
+
+
+        Hawāzin, par égarement, avait réuni sa troupe, / et ils se dispersèrent comme l''oiseau déchiré.
+
+
+        Ils n''ont défendu contre nous aucune position, / sauf leur mur et le fond du fossé.
+
+
+        Nous nous sommes offerts à eux pour qu''ils sortent, / et ils se sont retranchés de nous derrière une porte fermée.
+
+
+        Nos hommes las reviennent vers une armée houleuse, / grise, où brille la mort, une grande troupe,
+
+
+        ramassée, verdoyante : si on la lançait / contre une forteresse, elle serait comme si elle n''avait pas été créée.
+
+
+        Nous marchons comme les fauves sur les épines, comme / des chevaux au pas serré que la conduite sépare et réunit,
+
+
+        chacun dans une ample cuirasse qui, bien ajustée, / est comme l''étang ondoyant quand le vent y souffle,
+
+
+        des mailles serrées dont les pans touchent nos sandales, / tissées par David et la famille de Muḥarriq.'
+      en: 'Ibn Ishaq said: when the Messenger of Allah ﷺ went back from at-Ta''if, Bujayr ibn Zuhayr ibn Abi Sulma said, recalling Hunayn and at-Ta''if:
+
+
+        There was a second round, the day of the valley of Hunayn, / the morning of Awtas and the day of al-Abraq.
+
+
+        By delusion Hawazin had gathered its host, / and they scattered like the bird torn apart.
+
+
+        They defended against us not one position, / except their wall and the bottom of the ditch.
+
+
+        We offered ourselves to them so that they would come out, / and they fortified themselves from us behind a closed gate.
+
+
+        Our weary men return to a surging army, / grey, gleaming with death, a great host,
+
+
+        close-packed, dark green: were it hurled / at a fortress, it would be as if it had never been created.
+
+
+        We walk as beasts of prey walk on thorns, as if we were / close-stepping horses that part under the rein and meet,
+
+
+        each in a flowing coat of mail which, when firmly fastened, / is like the rippling pool when its wind blows,
+
+
+        tight-woven mail whose skirts touch our sandals, / of the weave of David and the family of Muharriq.'
+      id: 'Ibnu Ishaq berkata: ketika Rasulullah ﷺ pulang dari Thaif, Bujair bin Zuhair bin Abi Sulma berkata mengenang Hunain dan Thaif:
+
+
+        Itulah babak kedua, hari di lembah Hunain, / pagi Authas dan hari al-Abraq.
+
+
+        Karena kesesatan Hawazin mengumpulkan pasukannya, / lalu mereka tercerai-berai seperti burung yang terkoyak.
+
+
+        Mereka tidak mempertahankan satu kedudukan pun dari kami, / selain tembok mereka dan dasar parit.
+
+
+        Kami telah menampakkan diri agar mereka keluar, / tetapi mereka berlindung dari kami dengan pintu tertutup.
+
+
+        Orang-orang kami yang letih kembali ke pasukan yang bergelombang, / kelabu, berkilat dengan maut, pasukan besar,
+
+
+        padat, kehijauan: seandainya ia dilemparkan / pada sebuah benteng, niscaya seakan tak pernah diciptakan.
+
+
+        Kami berjalan seperti binatang pemangsa di atas duri, seakan kami / kuda-kuda berlangkah rapat yang berpisah saat dituntun lalu bertemu,
+
+
+        masing-masing dalam baju besi lebar yang bila dikenakan rapat / seperti kolam yang beriak ketika anginnya bertiup,
+
+
+        rajutan rapat yang ujungnya menyentuh sandal kami, / tenunan Dawud dan keluarga Muharriq.'
+  quiz:
+  - block: 0
+    question:
+      ar: كم رجلا استشهد بالطائف؟
+      fr: Combien d'hommes moururent en martyrs à aṭ-Ṭāʾif ?
+      en: How many men died as martyrs at at-Ta'if?
+      id: Berapa orang yang gugur sebagai syahid di Thaif?
+    options:
+      ar:
+      - اثنا عشر
+      - سبعون
+      - أربعة
+      - ثلاثون
+      fr:
+      - Douze
+      - Soixante-dix
+      - Quatre
+      - Trente
+      en:
+      - Twelve
+      - Seventy
+      - Four
+      - Thirty
+      id:
+      - Dua belas
+      - Tujuh puluh
+      - Empat
+      - Tiga puluh
+  - block: 0
+    question:
+      ar: أين توفي عبد الله بن أبي بكر من سهمه؟
+      fr: Où ʿAbd Allāh, fils d'Abū Bakr, mourut-il de sa blessure ?
+      en: Where did 'Abd Allah, son of Abu Bakr, die of his wound?
+      id: Di mana 'Abdullah putra Abu Bakar wafat karena lukanya?
+    options:
+      ar:
+      - بالمدينة
+      - بالطائف
+      - بمكة
+      - بالجعرانة
+      fr:
+      - À Médine
+      - À aṭ-Ṭāʾif
+      - À La Mecque
+      - À al-Jiʿrāna
+      en:
+      - In Medina
+      - In at-Ta'if
+      - In Mecca
+      - At al-Ji'rana
+      id:
+      - Di Madinah
+      - Di Thaif
+      - Di Makkah
+      - Di al-Ji'ranah
+  - block: 0
+    question:
+      ar: متى جاء وفد ثقيف مسلمين؟
+      fr: Quand la délégation de Thaqīf vint-elle embrasser l'islam ?
+      en: When did the delegation of Thaqif come and embrace Islam?
+      id: Kapan utusan Tsaqif datang dan masuk Islam?
+    options:
+      ar:
+      - في رمضان سنة تسع
+      - في شوال سنة ثمان
+      - في رجب سنة عشر
+      - بعد وفاته ﷺ
+      fr:
+      - En ramadan de l'an neuf
+      - En shawwāl de l'an huit
+      - En rajab de l'an dix
+      - Après sa mort ﷺ
+      en:
+      - In Ramadan of the year nine
+      - In Shawwal of the year eight
+      - In Rajab of the year ten
+      - After his death ﷺ
+      id:
+      - Pada Ramadhan tahun sembilan
+      - Pada Syawal tahun delapan
+      - Pada Rajab tahun sepuluh
+      - Setelah wafatnya ﷺ
+- id: siegetaif.08
+  title:
+    ar: صخر الأحمسي وحكمة تأخير الفتح
+    fr: Ṣakhr al-Aḥmasī, et la sagesse du délai
+    en: Sakhr al-Ahmasi, and the wisdom of the delay
+    id: Shakhr al-Ahmasi, dan hikmah penundaan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 351
+    quran_refs: []
+    text_ar: 'وقال أبو داود ثنا عمر بن الخطاب أبو حفص ثنا الفريابي ثنا أبان ثنا عمرو - هو ابن عبد الله ابن أبى حازم - ثنا عثمان بن أبى حازم عن أبيه عن جده صخر - هو أبى العيلة الأحمسي - أن رسول الله ﷺ غزا ثقيفا فلما أن سمع ذلك صخر ركب في خيل يمد النبي ﷺ فوجده قد انصرف ولم يفتح، فجعل صخر حينئذ عهد وذمة لا أفارق هذا القصر حتى ينزلوا على حكم رسول الله ﷺ ولم يفارقهم حتى نزلوا على حكم رسول الله ﷺ وكتب اليه صخر، أما بعد فان ثقيفا قد نزلت على حكمك يا رسول الله وأنا مقبل بهم وهم في خيلى فأمر رسول الله ﷺ بالصلاة جامعة فدعا لأحمس عشر دعوات «اللهمّ بارك لا حمس في خيلها ورجالها». وأتى القوم فتكلم المغيرة بن شعبة فقال: يا رسول الله إن صخرا أخذ عمتي ودخلت فيما دخل فيه المسلمون، فدعاه فقال «يا صخر إن القوم إذا أسلموا أحرزوا دماءهم وأموالهم فادفع الى المغيرة عمته» فدفعها اليه وسأل رسول الله ﷺ ماء لبني سليم قد هربوا عن الإسلام وتركوا ذلك الماء فقال: يا رسول الله أنزلنيه أنا وقومي؟ قال «نعم» فأنزله وأسلم - يعنى الأسلميين، فأتوا صخرا فسألوه أن يدفع اليهم الماء فأبى فأتوا رسول الله ﷺ فقالوا: يا رسول الله أسلمنا وأتينا صخرا ليدفع إلينا ماءنا فأبى علينا، فقال «يا صخر إن القوم إذا أسلموا أحرزوا أموالهم ودماءهم فادفع اليهم ماءهم» قال نعم يا نبي الله فرأيت وجه رسول الله ﷺ يتغير عند ذلك حمرة حياء من أخذه الجارية وأخذه الماء. تفرد به أبو داود وفي اسناده اختلاف'
+    text:
+      fr: 'Abū Dāwūd dit, avec sa chaîne, de Ṣakhr, qui est Abū al-ʿAyla al-Aḥmasī : le Messager d''Allah ﷺ fit une expédition contre Thaqīf. Quand Ṣakhr l''apprit, il partit avec des cavaliers renforcer le Prophète ﷺ. Il trouva qu''il s''était retiré sans avoir conquis. Ṣakhr fit alors un pacte et un engagement : « Je ne quitterai pas cette citadelle jusqu''à ce qu''ils descendent au jugement du Messager d''Allah ﷺ. » Et il ne les quitta pas jusqu''à ce qu''ils descendent au jugement du Messager d''Allah ﷺ. Ṣakhr lui écrivit : « Ensuite : Thaqīf est descendue à ton jugement, ô Messager d''Allah. Je viens avec eux, et ils sont parmi mes cavaliers. » Le Messager d''Allah ﷺ ordonna de rassembler les gens pour la prière et invoqua dix fois pour Aḥmas : « Ô Allah, bénis Aḥmas en ses chevaux et en ses hommes. »
+
+
+        Les gens arrivèrent, et al-Mughīra ibn Shuʿba parla et dit : « Ô Messager d''Allah, Ṣakhr a pris ma tante, alors qu''elle est entrée dans ce où sont entrés les musulmans. » Il l''appela et dit : « Ô Ṣakhr, quand des gens embrassent l''islam, ils mettent à l''abri leur sang et leurs biens. Rends donc à al-Mughīra sa tante. » Il la lui rendit.
+
+
+        Il demanda au Messager d''Allah ﷺ un point d''eau des Banū Sulaym, qui avaient fui l''islam et abandonné cette eau. Il dit : « Ô Messager d''Allah, laisse-m''y m''établir, moi et les miens. » Il dit : « Oui. » Il l''y établit. Puis ils embrassèrent l''islam, c''est-à-dire les Aslamites, et vinrent demander à Ṣakhr de leur rendre l''eau. Il refusa. Ils vinrent au Messager d''Allah ﷺ et dirent : « Ô Messager d''Allah, nous avons embrassé l''islam, nous sommes allés trouver Ṣakhr pour qu''il nous rende notre eau, et il nous l''a refusée. » Il dit : « Ô Ṣakhr, quand des gens embrassent l''islam, ils mettent à l''abri leurs biens et leur sang. Rends-leur donc leur eau. » Il dit : « Oui, ô Prophète d''Allah. » Je vis alors le visage du Messager d''Allah ﷺ changer et rougir, de pudeur, de lui avoir repris la jeune femme et repris l''eau. Abū Dāwūd est seul à le rapporter, et sa chaîne présente une divergence.'
+      en: 'Abu Dawud said, with his chain, from Sakhr, who is Abu al-''Ayla al-Ahmasi: the Messenger of Allah ﷺ made an expedition against Thaqif. When Sakhr heard of it, he rode with horsemen to reinforce the Prophet ﷺ. He found that he had withdrawn without conquering. Sakhr then made a covenant and a pledge: "I will not leave this citadel until they come down to the judgement of the Messenger of Allah ﷺ." And he did not leave them until they came down to the judgement of the Messenger of Allah ﷺ. Sakhr wrote to him: "To proceed: Thaqif has come down to your judgement, O Messenger of Allah. I am coming with them, and they are among my horsemen." The Messenger of Allah ﷺ ordered the people to be gathered for prayer and prayed ten times for Ahmas: "O Allah, bless Ahmas in its horses and its men."
+
+
+        The people came, and al-Mughira ibn Shu''ba spoke and said: "O Messenger of Allah, Sakhr has taken my aunt, though she has entered into what the Muslims have entered into." He called him and said: "O Sakhr, when people embrace Islam, they make their blood and their property safe. So hand over to al-Mughira his aunt." He handed her over to him.
+
+
+        He asked the Messenger of Allah ﷺ for a water place of the Banu Sulaym, who had fled from Islam and left that water. He said: "O Messenger of Allah, settle me on it, me and my people." He said: "Yes." He settled him there. Then they embraced Islam, that is, the Aslamis, and came to Sakhr and asked him to hand over the water to them. He refused. They came to the Messenger of Allah ﷺ and said: "O Messenger of Allah, we embraced Islam and went to Sakhr for him to hand over our water, and he refused us." He said: "O Sakhr, when people embrace Islam, they make their property and their blood safe. So hand over to them their water." He said: "Yes, O Prophet of Allah." Then I saw the face of the Messenger of Allah ﷺ change to red, out of shyness at having taken the young woman from him and taken the water. Abu Dawud alone narrated it, and there is a difference in its chain.'
+      id: 'Abu Dawud berkata, dengan sanadnya, dari Shakhr, yaitu Abu al-''Ailah al-Ahmasi: Rasulullah ﷺ memerangi Tsaqif. Ketika Shakhr mendengarnya, ia berangkat dengan pasukan berkuda untuk membantu Nabi ﷺ. Ia mendapati beliau telah pergi tanpa menaklukkan. Maka Shakhr membuat janji dan ikatan: "Aku tidak akan meninggalkan istana ini hingga mereka turun kepada keputusan Rasulullah ﷺ." Dan ia tidak meninggalkan mereka hingga mereka turun kepada keputusan Rasulullah ﷺ. Shakhr menulis kepadanya: "Amma ba''du: Tsaqif telah turun kepada keputusanmu, wahai Rasulullah. Aku datang bersama mereka, dan mereka berada di antara pasukan berkudaku." Rasulullah ﷺ memerintahkan orang-orang berkumpul untuk shalat lalu berdoa sepuluh kali untuk Ahmas: "Ya Allah, berkahilah Ahmas pada kuda-kudanya dan orang-orangnya."
+
+
+        Orang-orang itu datang, lalu al-Mughirah bin Syu''bah berbicara dan berkata: "Wahai Rasulullah, Shakhr telah mengambil bibiku, padahal ia telah masuk ke dalam apa yang dimasuki kaum muslimin." Beliau memanggilnya dan berkata: "Wahai Shakhr, sungguh bila suatu kaum masuk Islam, mereka telah menjaga darah dan harta mereka. Maka serahkanlah kepada al-Mughirah bibinya." Ia pun menyerahkannya.
+
+
+        Ia meminta kepada Rasulullah ﷺ sebuah sumber air milik Bani Sulaim, yang telah lari dari Islam dan meninggalkan air itu. Ia berkata: "Wahai Rasulullah, tempatkanlah aku di sana bersama kaumku." Beliau berkata: "Ya." Beliau menempatkannya. Lalu mereka masuk Islam, yaitu orang-orang Aslam, dan mendatangi Shakhr memintanya menyerahkan air itu kepada mereka. Ia menolak. Mereka mendatangi Rasulullah ﷺ dan berkata: "Wahai Rasulullah, kami telah masuk Islam dan mendatangi Shakhr agar ia menyerahkan air kami, tetapi ia menolak kami." Beliau berkata: "Wahai Shakhr, sungguh bila suatu kaum masuk Islam, mereka telah menjaga harta dan darah mereka. Maka serahkanlah kepada mereka air mereka." Ia berkata: "Ya, wahai Nabi Allah." Saat itu kulihat wajah Rasulullah ﷺ berubah memerah karena malu telah mengambil perempuan muda itu darinya dan mengambil air itu. Hanya Abu Dawud yang meriwayatkannya, dan dalam sanadnya ada perbedaan.'
+  - kind: text
+    folded: false
+    page: 352
+    quran_refs: []
+    text_ar: 'قلت: وكانت الحكمة الإلهية تقتضي أن يؤخر الفتح عامئذ لئلا يستأصلوا قتلا لأنه قد تقدم أنه عليه السلام لما كان خرج الى الطائف فدعاهم الى الله تعالى والى أن يؤووه حتى يبلغ رسالة ربه عز وجل وذلك بعد موت عمه أبى طالب فردوا عليه قوله وكذبوه فرجع مهموما فلم يستفق الا عند قرن الثعالب، فإذا هو بغمامة وإذا فيها جبريل فناداه ملك الجبال فقال يا محمد إن ربك يقرأ عليك السلام وقد سمع قول قومك لك وما ردوا عليك فان شئت أن أطبق عليهم الأخشبين؟ فقال رسول الله ﷺ «بل أستأني بهم لعل الله أن يخرج من أصلابهم من يعبده وحده لا يشرك به شيئا» فناسب قوله بل أستأني بهم أن لا يفتح حصنهم لئلا يقتلوا عن آخرهم وأن يؤخر الفتح ليقدموا بعد ذلك مسلمين في رمضان من العام المقبل كما سيأتي بيانه ان شاء الله تعالى.'
+    text:
+      fr: 'Je dis : la sagesse divine voulait que la conquête fût retardée cette année-là, afin qu''ils ne fussent pas exterminés. Car on a vu plus haut que, sur lui la paix, il était sorti vers aṭ-Ṭāʾif et les avait appelés à Allah Très-Haut et à l''abriter jusqu''à ce qu''il transmît le message de son Seigneur, Puissant et Majestueux. C''était après la mort de son oncle Abū Ṭālib. Ils rejetèrent sa parole et le traitèrent de menteur. Il s''en revint accablé et ne se ressaisit qu''à Qarn ath-Thaʿālib. Voilà qu''il y avait un nuage, et voilà que Jibrīl s''y trouvait. L''ange des montagnes l''appela et dit : « Ô Muḥammad, ton Seigneur t''adresse le salut. Il a entendu ce que ton peuple t''a dit et ce qu''ils t''ont répondu. Si tu veux, je rabattrai sur eux les deux montagnes. »
+
+
+        Le Messager d''Allah ﷺ dit : « Je patienterai plutôt avec eux : peut-être Allah fera-t-Il sortir de leurs reins qui L''adorera seul, sans rien Lui associer. » Il convenait à sa parole « je patienterai plutôt avec eux » que leur forteresse ne fût pas conquise, afin qu''ils ne fussent pas tués jusqu''au dernier, et que la conquête fût retardée, pour qu''ils vinssent ensuite, musulmans, en ramadan de l''année suivante, comme l''exposé en viendra, si Allah Très-Haut le veut.'
+      en: 'I say: divine wisdom required that the conquest be delayed that year, so that they would not be wiped out by killing. For it has come before that, peace be upon him, he had gone out to at-Ta''if and called them to Allah Most High and to shelter him until he conveyed the message of his Lord, Mighty and Majestic. That was after the death of his uncle Abu Talib. They rejected his words and called him a liar. He returned full of care and came to himself only at Qarn ath-Tha''alib. There was a cloud, and in it was Jibril. The angel of the mountains called to him and said: "O Muhammad, your Lord sends you the greeting. He has heard what your people said to you and what they answered you. If you wish, I will close the two mountains upon them."
+
+
+        The Messenger of Allah ﷺ said: "Rather, I will be patient with them: perhaps Allah will bring out from their loins those who worship Him alone, associating nothing with Him." It befitted his words "rather, I will be patient with them" that their fortress not be conquered, so that they would not be killed to the last man, and that the conquest be delayed, so that they would come afterwards as Muslims in Ramadan of the following year, as its account will come, if Allah Most High wills.'
+      id: 'Aku berkata: hikmah ilahi menghendaki agar penaklukan ditunda tahun itu, supaya mereka tidak dibinasakan dengan pembunuhan. Sebab telah disebutkan sebelumnya bahwa beliau, semoga salam atasnya, pernah keluar ke Thaif dan mengajak mereka kepada Allah Ta''ala dan agar melindunginya hingga ia menyampaikan risalah Tuhannya ''Azza wa Jalla. Itu setelah wafatnya pamannya Abu Thalib. Mereka menolak ucapannya dan mendustakannya. Beliau pulang dengan sedih dan baru sadar di Qarn ats-Tsa''alib. Ternyata ada awan, dan ternyata di dalamnya Jibril. Malaikat gunung menyerunya dan berkata: "Wahai Muhammad, sungguh Tuhanmu menyampaikan salam kepadamu. Dia telah mendengar ucapan kaummu kepadamu dan jawaban mereka kepadamu. Jika engkau mau, akan kutimpakan kedua gunung itu atas mereka."
+
+
+        Rasulullah ﷺ berkata: "Aku justru bersabar menunggu mereka: barangkali Allah mengeluarkan dari sulbi mereka orang yang menyembah-Nya semata, tidak mempersekutukan-Nya dengan sesuatu pun." Maka selaras dengan ucapannya "aku justru bersabar menunggu mereka" bahwa benteng mereka tidak ditaklukkan, supaya mereka tidak terbunuh sampai yang terakhir, dan bahwa penaklukan ditunda, agar sesudah itu mereka datang sebagai muslim pada Ramadhan tahun berikutnya, sebagaimana penjelasannya akan datang, insya Allah Ta''ala.'
+  quiz:
+  - block: 0
+    question:
+      ar: ما الذي عاهد عليه صخر؟
+      fr: À quoi Ṣakhr s'engagea-t-il ?
+      en: What did Sakhr pledge?
+      id: Apa yang dijanjikan Shakhr?
+    options:
+      ar:
+      - ألا يفارق القصر حتى ينزلوا
+      - أن يعود إلى قومه
+      - أن يهدم المدينة
+      - أن يفتدي الأسرى
+      fr:
+      - À ne pas quitter la citadelle avant leur reddition
+      - À retourner chez les siens
+      - À démolir la ville
+      - À racheter les captifs
+      en:
+      - Not to leave the citadel until they came down
+      - To return to his people
+      - To tear down the city
+      - To ransom the captives
+      id:
+      - Tidak meninggalkan istana hingga mereka turun
+      - Kembali kepada kaumnya
+      - Merobohkan kota
+      - Menebus para tawanan
+  - block: 0
+    question:
+      ar: ماذا يحرز القوم إذا أسلموا؟
+      fr: Que mettent à l'abri les gens qui embrassent l'islam ?
+      en: What do people make safe when they embrace Islam?
+      id: Apa yang dijaga suatu kaum bila masuk Islam?
+    options:
+      ar:
+      - دماءهم وأموالهم
+      - أسماءهم
+      - ديونهم
+      - أصنامهم
+      fr:
+      - Leur sang et leurs biens
+      - Leurs noms
+      - Leurs dettes
+      - Leurs idoles
+      en:
+      - Their blood and their property
+      - Their names
+      - Their debts
+      - Their idols
+      id:
+      - Darah dan harta mereka
+      - Nama mereka
+      - Utang mereka
+      - Berhala mereka
+  - block: 1
+    question:
+      ar: لماذا أخر الفتح عند ابن كثير؟
+      fr: Pourquoi la conquête fut-elle retardée, selon Ibn Kathīr ?
+      en: Why was the conquest delayed, according to Ibn Kathir?
+      id: Mengapa penaklukan ditunda menurut Ibnu Katsir?
+    options:
+      ar:
+      - لئلا يستأصلوا وليقدموا مسلمين
+      - لقلة الزاد
+      - لحلول الشتاء
+      - لخلاف في الجيش
+      fr:
+      - Pour qu'ils ne soient pas exterminés et viennent en musulmans
+      - Faute de vivres
+      - À cause de l'hiver
+      - À cause d'un désaccord dans l'armée
+      en:
+      - So that they would not be wiped out and would come as Muslims
+      - For lack of provisions
+      - Because of winter
+      - Because of a dispute in the army
+      id:
+      - Agar mereka tidak dibinasakan dan datang sebagai muslim
+      - Karena kurang bekal
+      - Karena musim dingin
+      - Karena perselisihan dalam pasukan
