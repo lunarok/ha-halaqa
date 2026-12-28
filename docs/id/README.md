@@ -965,6 +965,9 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
     dan wafatnya.
 12. **'Umar masuk Islam** (6 episode): di rumah saudarinya, di dekat Ka'bah, pengumuman kepada
     Quraisy.
+13. **Piagam dan lembah** (9 episode): surat kepada Najasyi, pemboikotan, rayap, para pengejek.
+14. **Pembatalan piagam** (8 episode): kembali dari Habasyah, Abu Bakar dan Ibnu ad-Dughunnah,
+    piagam dirobek.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

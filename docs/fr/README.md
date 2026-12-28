@@ -976,6 +976,10 @@ vous avez lu. Chapitres disponibles :
 11. **L'émigration en Abyssinie** (10 épisodes) : le départ, Jaʿfar devant le Négus, l'histoire
     du Négus et sa mort.
 12. **ʿUmar embrasse l'islam** (6 épisodes) : chez sa sœur, près de la Kaʿba, l'annonce à Quraysh.
+13. **Le pacte et le ravin** (9 épisodes) : la lettre au Négus, le boycott, les termites, les
+    railleurs.
+14. **Le pacte annulé** (8 épisodes) : le retour d'Abyssinie, Abū Bakr et Ibn ad-Dughunna, la
+    feuille déchirée.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

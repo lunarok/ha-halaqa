@@ -953,6 +953,10 @@ available:
     story of the Negus and his death.
 12. **'Umar embraces Islam** (6 episodes): at his sister's house, at the Ka'ba, the news told to
     Quraysh.
+13. **The pact and the ravine** (9 episodes): the letter to the Negus, the boycott, the termites,
+    the mockers.
+14. **The pact annulled** (8 episodes): the return from Abyssinia, Abu Bakr and Ibn ad-Dughunna,
+    the sheet torn up.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
