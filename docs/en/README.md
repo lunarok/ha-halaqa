@@ -1003,6 +1003,8 @@ available:
     the counsel on the prisoners, the ransom of al-'Abbas, the story of Qubath.
 37. **The spoils and the return to Medina** (11 episodes): the sharing of the spoils, Zayd with the good news,
     an-Nadr and 'Uqba, "Treat them well", the joy of the Negus, the end of Abu Lahab.
+38. **The ransom of the prisoners** (8 episodes): Suhayl the orator, Abu al-'As and the necklace of Khadija,
+    the poet shown grace, the plot and the Islam of 'Umayr ibn Wahb.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

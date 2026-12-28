@@ -1025,6 +1025,8 @@ vous avez lu. Chapitres disponibles :
     la consultation sur les prisonniers, la rançon d'al-ʿAbbās, l'histoire de Qubāth.
 37. **Le butin et le retour à Médine** (11 épisodes) : le partage du butin, Zayd porteur de la bonne nouvelle,
     an-Naḍr et ʿUqba, « Traitez-les bien », la joie du Négus, la fin d'Abū Lahab.
+38. **La rançon des prisonniers** (8 épisodes) : Suhayl l'orateur, Abū al-ʿĀṣ et le collier de Khadīja,
+    le poète gracié, le complot et l'islam de ʿUmayr ibn Wahb.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

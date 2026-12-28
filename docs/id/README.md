@@ -1013,6 +1013,8 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
     musyawarah tentang tawanan, tebusan al-'Abbas, kisah Qubats.
 37. **Rampasan dan kembali ke Madinah** (11 episode): pembagian rampasan, Zaid membawa kabar gembira,
     an-Nadhr dan 'Uqbah, "Berbuat baiklah kepada mereka", kegembiraan an-Najasyi, akhir Abu Lahab.
+38. **Tebusan para tawanan** (8 episode): Suhail sang orator, Abu al-'Ash dan kalung Khadijah,
+    penyair yang diampuni, persekongkolan dan keislaman 'Umair bin Wahb.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
