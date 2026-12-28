@@ -1076,6 +1076,7 @@ available:
 105. **The year 10: Khalid, Abu Musa and Mu'adh to Yemen** (8 episodes): the Banu al-Harith ibn Ka'b, "make things easy", the farewell to Mu'adh and the counsels to him, the zakat on cows, his debt, the judge.
 106. **'Ali in Yemen** (6 episodes): Burayda, the Islam of Hamdan, the camels of the alms, the gold divided, the young judge, the lion pit.
 107. **The farewell hajj: the departure** (8 episodes): the names of this hajj, the four 'umras, the departure from Medina, the worn-out saddle, the lost camel, the valley of al-'Aqiq, the perfume, the offerings.
+108. **The farewell hajj: entering the sacred state** (8 episodes): the place of the talbiya, the mount standing up, the separate hajj, the interval or the joined hajj, the testimony of Anas, Hafsa and 'A'isha, the reconciling of the reports.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

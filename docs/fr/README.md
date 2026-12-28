@@ -1098,6 +1098,7 @@ vous avez lu. Chapitres disponibles :
 105. **L'an 10 : Khālid, Abū Mūsā et Muʿādh au Yémen** (8 épisodes) : les Banū al-Ḥārith ibn Kaʿb, « facilitez », l'adieu à Muʿādh et ses recommandations, la zakat des vaches, sa dette, le juge.
 106. **ʿAlī au Yémen** (6 épisodes) : Burayda, l'islam de Hamdān, les chameaux de l'aumône, l'or partagé, le jeune juge, la fosse au lion.
 107. **Le hajj d'adieu : le départ** (8 épisodes) : les noms de ce hajj, les quatre ʿumras, le départ de Médine, la selle usée, le chameau perdu, la vallée d'al-ʿAqīq, le parfum, les offrandes.
+108. **Le hajj d'adieu : l'entrée en sacralisation** (8 épisodes) : le lieu de la talbiya, la monture qui se dresse, hajj séparé, avec intervalle ou joint, les témoignages d'Anas, de Ḥafṣa et de ʿĀʾisha, la conciliation des récits.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
