@@ -985,6 +985,8 @@ available:
     the Islam of 'Abd Allah ibn Salam, Huyayy ibn Akhtab, the first sermons.
 28. **The mosque of the Prophet ﷺ** (8 episodes): the land, the bricks of 'Ammar, the trunk that moaned,
     the dwellings, the coming of the family, the fever of Medina.
+29. **The covenant, the brotherhood and the adhan** (8 episodes): the covenant of Medina, brothers two by two,
+    the generosity of the Ansar, the birth of Ibn az-Zubayr, the call to prayer, the first expeditions.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

@@ -1007,6 +1007,8 @@ vous avez lu. Chapitres disponibles :
     l'islam de ʿAbd Allāh ibn Salām, Ḥuyayy ibn Akhṭab, les premiers sermons.
 28. **La mosquée du Prophète ﷺ** (8 épisodes) : le terrain, les briques de ʿAmmār, le tronc qui gémit,
     les demeures, l'arrivée de la famille, la fièvre de Médine.
+29. **Le pacte, la fraternité et l'adhān** (8 épisodes) : le pacte de Médine, les frères deux à deux,
+    la générosité des Anṣār, la naissance d'Ibn az-Zubayr, l'appel à la prière, les premières expéditions.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

@@ -995,6 +995,8 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
     Huyai bin Akhthab, khutbah-khutbah pertama.
 28. **Masjid Nabi ﷺ** (8 episode): tanahnya, bata 'Ammar, batang yang merintih, kediaman,
     kedatangan keluarga, demam Madinah.
+29. **Piagam, persaudaraan, dan azan** (8 episode): piagam Madinah, bersaudara berdua-dua, kemurahan kaum
+    Anshar, kelahiran Ibnu az-Zubair, azan, ekspedisi-ekspedisi pertama.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
