@@ -961,6 +961,8 @@ vous avez lu. Chapitres disponibles :
    poitrine, la mort de sa mère, son grand-père, son oncle, le moine Baḥīrā.
 4. **Sa jeunesse ﷺ** (9 épisodes) : la guerre d'al-Fijār, le pacte d'al-Fuḍūl, son
    mariage avec Khadīja, la reconstruction de la Kaʿba.
+5. **Les annonces de sa venue ﷺ** (16 épisodes) : les prophètes, les moines et les rabbins,
+   Salmān al-Fārisī, Sayf ibn Dhī Yazan, les voix des djinns.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

@@ -937,6 +937,8 @@ available:
    death of his mother, his grandfather, his uncle, the monk Bahira.
 4. **His youth ﷺ** (9 episodes): the war of al-Fijar, the pact of al-Fudul, his marriage
    to Khadija, the rebuilding of the Ka'ba.
+5. **The announcements of his coming ﷺ** (16 episodes): the prophets, the monks and rabbis,
+   Salman al-Farisi, Sayf ibn Dhi Yazan, the voices of the jinn.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
