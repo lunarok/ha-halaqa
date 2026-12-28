@@ -1048,6 +1048,7 @@ vous avez lu. Chapitres disponibles :
 55. **Badr du rendez-vous et la fin de l'an 4** (3 épisodes) : Abū Sufyān ne vient pas, la naissance d'al-Ḥusayn, Umm Salama.
 56. **Le Fossé, on creuse** (7 épisodes) : Dūmat al-Jandal, la coalition, les chants, le repas de Jābir, le rocher et les trois éclairs.
 57. **Le siège du Fossé et la défaite des Coalisés** (10 épisodes) : les Banū Qurayẓa rompent le pacte, ʿAlī et ʿAmr, Nuʿaym, Ḥudhayfa.
+58. **Les Banū Qurayẓa** (5 épisodes) : l'ordre de Gabriel, le siège, le repentir d'Abū Lubāba, le jugement de Saʿd.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

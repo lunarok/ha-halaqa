@@ -1026,6 +1026,7 @@ available:
 55. **Badr of the appointment and the end of year 4** (3 episodes): Abu Sufyan does not come, the birth of al-Husayn, Umm Salama.
 56. **The Trench, the digging** (7 episodes): Dumat al-Jandal, the coalition, the songs, Jabir's meal, the rock and the three flashes.
 57. **The siege of the Trench and the defeat of the Confederates** (10 episodes): the Banu Qurayza break the pact, 'Ali and 'Amr, Nu'aym, Hudhayfa.
+58. **The Banu Qurayza** (5 episodes): Gabriel's order, the siege, Abu Lubaba's repentance, Sa'd's judgement.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
