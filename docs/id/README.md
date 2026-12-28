@@ -970,6 +970,9 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
     piagam dirobek.
 15. **Ath-Thufail, para pengejek, dan tahun kelaparan** (10 episode): ath-Thufail dan Daus,
     Rukanah, akhir para pengejek, taruhan tentang Romawi.
+16. **Isra dan Mikraj** (10 episode): Buraq, Baitulmaqdis, langit, salat lima waktu,
+    pemberitahuan kepada Quraisy.
+17. **Terbelahnya bulan** (4 episode): riwayat para sahabat, para musafir yang ditanya.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

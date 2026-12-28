@@ -28,7 +28,7 @@ from custom_components.halaqa.reminder import async_message
 CHAPTERS = {
     "nasab": 6, "mawlid": 7, "rida": 9, "shabab": 9, "bisharat": 16,
     "wahy": 11, "awwalun": 14, "dawa": 11, "adha": 10, "mujadala": 7,
-    "habasha": 10, "umar": 6, "hisar": 9, "naqd": 8, "tufayl": 10}
+    "habasha": 10, "umar": 6, "hisar": 9, "naqd": 8, "tufayl": 10, "isra": 10, "qamar": 4}
 
 
 @pytest.fixture(scope="module")

@@ -982,6 +982,9 @@ vous avez lu. Chapitres disponibles :
     feuille déchirée.
 15. **Aṭ-Ṭufayl, les railleurs et l'année de famine** (10 épisodes) : aṭ-Ṭufayl et Daws,
     Rukāna, la fin des railleurs, le pari sur les Byzantins.
+16. **Le voyage nocturne et l'ascension** (10 épisodes) : al-Burāq, Jérusalem, les cieux,
+    les cinq prières, l'annonce à Quraysh.
+17. **La lune fendue** (4 épisodes) : les récits des Compagnons, les voyageurs interrogés.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

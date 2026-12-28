@@ -959,6 +959,10 @@ available:
     the sheet torn up.
 15. **At-Tufayl, the mockers and the year of famine** (10 episodes): at-Tufayl and Daws, Rukana,
     the end of the mockers, the wager on the Byzantines.
+16. **The night journey and the ascension** (10 episodes): al-Buraq, Jerusalem, the heavens,
+    the five prayers, the news told to Quraysh.
+17. **The splitting of the moon** (4 episodes): the accounts of the Companions, the travellers
+    questioned.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
