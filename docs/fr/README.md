@@ -1070,6 +1070,7 @@ vous avez lu. Chapitres disponibles :
 77. **Les lettres du Messager d'Allah ﷺ aux rois** (14 épisodes) : Héraclius et Abū Sufyān, Chosroès, Bādhām, al-Muqawqis.
 78. **Dhāt as-Salāsil et le rivage de la mer** (7 épisodes) : ʿAmr et Abū ʿUbayda, la nuit froide, l'armée du khabaṭ, la mort du Négus.
 79. **La Conquête : le pacte rompu** (7 épisodes) : la nuit d'al-Watīr, Abū Sufyān à Médine, la lettre de Ḥāṭib.
+80. **La marche vers La Mecque** (7 épisodes) : le jeûne en route, le cousin pardonné, l'islam d'Abū Sufyān, le défilé des tribus.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

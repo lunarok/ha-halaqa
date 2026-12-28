@@ -1048,6 +1048,7 @@ available:
 77. **The letters of the Messenger of Allah ﷺ to the kings** (14 episodes): Heraclius and Abu Sufyan, Chosroes, Badham, al-Muqawqis.
 78. **Dhat as-Salasil and the seashore** (7 episodes): 'Amr and Abu 'Ubayda, the cold night, the army of the khabat, the death of the Negus.
 79. **The Conquest: the broken pact** (7 episodes): the night of al-Watir, Abu Sufyan in Medina, Hatib's letter.
+80. **The march to Mecca** (7 episodes): the fast on the way, the cousin forgiven, Abu Sufyan's Islam, the tribes march past.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
