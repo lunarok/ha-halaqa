@@ -1064,6 +1064,7 @@ vous avez lu. Chapitres disponibles :
 71. **Khaybar : Jaʿfar, la brebis empoisonnée et le retour** (8 épisodes) : les femmes, les gens du bateau, Abān, Bishr, Abū Ayyūb, le sommeil avant l'aube, les martyrs.
 72. **Al-Ḥajjāj ibn ʿIlāṭ, Wādī al-Qurā et les détachements** (8 épisodes) : la ruse à La Mecque, Taymāʾ, les gens de Khaybar après la conquête, Usāma, le guetteur d'al-Kadīd, Abū Ḥadrad, Muḥallim, le feu.
 73. **La ʿumra de l'accomplissement** (9 épisodes) : les noms, le pas pressé, les vers d'Ibn Rawāḥa, trois nuits à La Mecque, les armes laissées à Yaʾjaj, Maymūna, la fille de Ḥamza, la fin de l'an sept.
+74. **L'islam de ʿAmr ibn al-ʿĀṣ et de Khālid ibn al-Walīd** (5 épisodes) : ʿAmr chez le Négus, la route de Médine, la lettre et le songe de Khālid, son allégeance, Shujāʿ et Kaʿb.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

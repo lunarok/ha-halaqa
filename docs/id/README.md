@@ -1052,6 +1052,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 71. **Khaibar: Ja'far, kambing beracun dan kepulangan** (8 episode): para wanita, orang-orang kapal, Aban, Bisyr, Abu Ayyub, tidur sebelum fajar, para syuhada.
 72. **Al-Hajjaj bin 'Ilath, Wadi al-Qura dan pasukan-pasukan** (8 episode): siasat di Makkah, Taima', penduduk Khaibar setelah penaklukan, Usamah, pengintai al-Kadid, Abu Hadrad, Muhallim, api.
 73. **Umrah qadha** (9 episode): nama-namanya, jalan cepat, syair Ibnu Rawahah, tiga malam di Makkah, senjata yang ditinggalkan di Ya'jaj, Maimunah, putri Hamzah, akhir tahun tujuh.
+74. **Keislaman 'Amr bin al-'Ash dan Khalid bin al-Walid** (5 episode): 'Amr di hadapan Najasyi, jalan ke Madinah, surat dan mimpi Khalid, baiatnya, Syuja' dan Ka'b.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
