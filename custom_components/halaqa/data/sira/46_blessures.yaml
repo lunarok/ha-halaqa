@@ -1,0 +1,1264 @@
+format: halaqa-sira/1
+chapter:
+  id: blessures
+  order: 46
+  title:
+    ar: ما لقي النبي ﷺ يوم أحد
+    fr: Les épreuves d'Uḥud
+    en: The trials of Uhud
+    id: Cobaan di Uhud
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 4, p. 29-35, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: blessures.01
+  title:
+    ar: فاطمة وعلي يداويان الجرح
+    fr: Fāṭima et ʿAlī soignent la blessure
+    en: Fatima and 'Ali tend the wound
+    id: Fathimah dan 'Ali merawat luka
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 29
+    quran_refs: []
+    text_ar: '§فصل فيما لقي النبي ﷺ يومئذ من المشركين قبحهم الله§ قال البخاري: ما أصاب النبي ﷺ من الجراح يوم أحد * حدّثنا إسحاق بن نصر حدثنا عبد الرزاق عن معمر عن همام بن منبه سمع أبا هريرة قال: قال رسول الله ﷺ «اشتد غضب الله على قوم فعلوا بنبيه - يشير الى رباعيته - اشتد غضب الله على رجل يقتله رسول الله في سبيل الله» ورواه مسلم من طريق عبد الرزاق حدثنا مخلد بن مالك حدثنا يحيى بن سعيد الأموي حدثنا ابن جريج عن عمرو بن دينار عن عكرمة عن ابن عباس قال: «اشتد غضب الله على من قتله النبي في سبيل الله، اشتد غضب الله على قوم دموا وجه رسول الله» ﷺ.'
+    text:
+      fr: '§Section sur ce que le Prophète ﷺ subit ce jour-là de la part des polythéistes, qu''Allah les enlaidisse§
+
+
+        Al-Bukhārī dit : « Ce qui atteignit le Prophète ﷺ comme blessures le jour d''Uḥud ». Il rapporte, avec sa chaîne, d''Abū Hurayra, que le Messager d''Allah ﷺ dit : « La colère d''Allah est rude contre des gens qui ont agi ainsi avec Son Prophète », et il montrait son incisive latérale. « La colère d''Allah est rude contre un homme que tue le Messager d''Allah dans le chemin d''Allah. » Muslim le rapporte, avec sa chaîne. De même, avec une autre chaîne, d''Ibn ʿAbbās, qui dit : « La colère d''Allah est rude contre celui que le Prophète a tué dans le chemin d''Allah ; la colère d''Allah est rude contre des gens qui ont ensanglanté le visage du Messager d''Allah ﷺ. »'
+      en: '§Section on what the Prophet ﷺ met with that day from the polytheists, may Allah make them ugly§
+
+
+        Al-Bukhari said: "What struck the Prophet ﷺ of wounds on the day of Uhud". He reported, with his chain, from Abu Hurayra, that the Messenger of Allah ﷺ said: "Severe is the anger of Allah against a people who have done this to His Prophet", and he was pointing to his side tooth. "Severe is the anger of Allah against a man whom the Messenger of Allah kills in the path of Allah." Muslim reported it, with his chain. Likewise, with another chain, from Ibn ''Abbas, who said: "Severe is the anger of Allah against the one whom the Prophet has killed in the path of Allah; severe is the anger of Allah against a people who have bloodied the face of the Messenger of Allah ﷺ."'
+      id: '§Pasal tentang apa yang dialami Nabi ﷺ pada hari itu dari orang-orang musyrik, semoga Allah memburukkan mereka§
+
+
+        Al-Bukhari berkata: "Luka-luka yang menimpa Nabi ﷺ pada hari Uhud". Ia meriwayatkan, dengan sanadnya, dari Abu Hurairah, bahwa Rasulullah ﷺ berkata: "Sangat keras kemurkaan Allah atas kaum yang berbuat begini terhadap Nabi-Nya", dan beliau menunjuk gigi seri sampingnya. "Sangat keras kemurkaan Allah atas orang yang dibunuh Rasulullah di jalan Allah." Muslim meriwayatkannya, dengan sanadnya. Demikian pula, dengan sanad lain, dari Ibnu ''Abbas, yang berkata: "Sangat keras kemurkaan Allah atas orang yang dibunuh Nabi di jalan Allah; sangat keras kemurkaan Allah atas kaum yang melumuri wajah Rasulullah ﷺ dengan darah."'
+  - kind: hadith
+    folded: true
+    page: 29
+    quran_refs:
+    - 3:128
+    - 3:128
+    text_ar: 'وقال أحمد حدثنا عفان حدثنا حماد أخبرنا ثابت عن أنس أن رسول الله ﷺ قال يوم أحد وهو يسلت الدم عن وجهه وهو يقول: «كيف يفلح قوم شجوا نبيهم وكسروا رباعيته، وهو يدعو الى الله» فأنزل الله ﴿لَيْسَ لَكَ مِنَ الْأَمْرِ شَيْءٌ أَوْ يَتُوبَ عَلَيْهِمْ أَوْ يُعَذِّبَهُمْ فَإِنَّهُمْ ظالِمُونَ﴾. ورواه مسلم عن القعنبي عن حماد بن سلمة به، ورواه الامام أحمد عن هشيم ويزيد بن هارون عن حميد عن أنس أن رسول الله ﷺ كسرت رباعيته وشجّ في وجهه حتى سال الدم على وجهه فقال: «كيف يفلح قوم فعلوا هذا بنبيهم وهو يدعوهم الى ربهم» فأنزل الله تعالى ﴿لَيْسَ لَكَ مِنَ الْأَمْرِ شَيْءٌ﴾'
+    text:
+      fr: 'Aḥmad rapporte, avec sa chaîne, d''Anas, que le Messager d''Allah ﷺ dit le jour d''Uḥud, en essuyant le sang de son visage : « Comment réussiraient des gens qui ont blessé leur prophète et brisé son incisive latérale, alors qu''il appelle à Allah ? » Allah fit alors descendre : {Rien de l''affaire ne t''appartient : soit Il revient vers eux, soit Il les châtie, car ce sont des injustes}. Muslim le rapporte, avec sa chaîne. L''imam Aḥmad le rapporte aussi, avec sa chaîne, d''Anas : le Messager d''Allah ﷺ eut l''incisive latérale brisée et fut blessé au visage, au point que le sang coula sur son visage. Il dit : « Comment réussiraient des gens qui ont fait cela à leur prophète, alors qu''il les appelle à leur Seigneur ? » Allah le Très-Haut fit alors descendre : {Rien de l''affaire ne t''appartient}.'
+      en: 'Ahmad reported, with his chain, from Anas, that the Messenger of Allah ﷺ said on the day of Uhud, while wiping the blood from his face: "How will a people succeed who have wounded their prophet and broken his side tooth, while he is calling to Allah?" Then Allah sent down: {Nothing of the matter is yours: either He turns to them, or He punishes them, for they are wrongdoers}. Muslim reported it, with his chain. Imam Ahmad also reported it, with his chain, from Anas: the Messenger of Allah ﷺ had his side tooth broken and was wounded in his face, until the blood ran down his face. He said: "How will a people succeed who have done this to their prophet, while he is calling them to their Lord?" Then Allah the Most High sent down: {Nothing of the matter is yours}.'
+      id: 'Ahmad meriwayatkan, dengan sanadnya, dari Anas, bahwa Rasulullah ﷺ berkata pada hari Uhud sambil mengusap darah dari wajahnya: "Bagaimana akan beruntung suatu kaum yang melukai nabi mereka dan mematahkan gigi seri sampingnya, sedang ia menyeru kepada Allah?" Maka Allah menurunkan: {Tidak ada sesuatu pun dari urusan itu yang menjadi milikmu: entah Dia menerima tobat mereka, entah Dia mengazab mereka, karena sungguh mereka orang-orang zalim}. Muslim meriwayatkannya, dengan sanadnya. Imam Ahmad juga meriwayatkannya, dengan sanadnya, dari Anas: gigi seri samping Rasulullah ﷺ patah dan wajahnya terluka hingga darah mengalir di wajahnya. Beliau berkata: "Bagaimana akan beruntung suatu kaum yang melakukan ini terhadap nabi mereka, sedang ia menyeru mereka kepada Rabb mereka?" Maka Allah Ta''ala menurunkan: {Tidak ada sesuatu pun dari urusan itu yang menjadi milikmu}.'
+  - kind: text
+    folded: false
+    page: 29
+    quran_refs: []
+    text_ar: 'وقال البخاري: حدثنا قتيبة حدثنا يعقوب عن أبى حازم انه سمع سهل بن سعد وهو يسأل. عن جرح النبي ﷺ فقال: أما والله انى لأعرف من كان يغسل جرح رسول الله ﷺ ومن كان يسكب الماء وبما دووي، قال: كانت فاطمة بنت رسول الله ﷺ تغسله وعليّ يسكب الماء بالمجن فلما رأت فاطمة أن الماء لا يزيد الدم إلا كثرة أخذت قطعة من حصير فأحرقتها وألصقتها فاستمسك الدم وكسرت رباعيته يومئذ وجرح وجهه وكسرت البيضة على رأسه.'
+    text:
+      fr: 'Al-Bukhārī rapporte, avec sa chaîne, de Sahl ibn Saʿd, qu''on l''interrogea sur la blessure du Prophète ﷺ. Il dit : « Par Allah, je sais bien qui lavait la blessure du Messager d''Allah ﷺ, qui versait l''eau, et avec quoi elle fut soignée. » Il dit : « Fāṭima, la fille du Messager d''Allah ﷺ, la lavait, et ʿAlī versait l''eau avec le bouclier. Quand Fāṭima vit que l''eau ne faisait qu''augmenter le sang, elle prit un morceau de natte, le brûla et l''appliqua, et le sang s''arrêta. Son incisive latérale fut brisée ce jour-là, son visage fut blessé, et le casque fut brisé sur sa tête. »'
+      en: 'Al-Bukhari reported, with his chain, from Sahl ibn Sa''d, that he was asked about the wound of the Prophet ﷺ. He said: "By Allah, I know well who washed the wound of the Messenger of Allah ﷺ, who poured the water, and with what it was treated." He said: "Fatima, the daughter of the Messenger of Allah ﷺ, washed it, and ''Ali poured the water with the shield. When Fatima saw that the water only increased the blood, she took a piece of matting, burned it and applied it, and the blood stopped. His side tooth was broken that day, his face was wounded, and the helmet was broken upon his head."'
+      id: 'Al-Bukhari meriwayatkan, dengan sanadnya, dari Sahl bin Sa''d, bahwa ia ditanya tentang luka Nabi ﷺ. Ia berkata: "Demi Allah, sungguh aku tahu siapa yang membasuh luka Rasulullah ﷺ, siapa yang menuangkan air, dan dengan apa luka itu diobati." Ia berkata: "Fathimah, putri Rasulullah ﷺ, membasuhnya, dan ''Ali menuangkan air dengan perisai. Ketika Fathimah melihat bahwa air hanya menambah banyaknya darah, ia mengambil sepotong tikar, membakarnya, lalu menempelkannya, maka darah pun berhenti. Gigi seri sampingnya patah pada hari itu, wajahnya terluka, dan topi besinya pecah di atas kepalanya."'
+  quiz:
+  - block: 2
+    question:
+      ar: من كان يغسل جرح رسول الله ﷺ؟
+      fr: Qui lavait la blessure du Messager d'Allah ﷺ ?
+      en: Who washed the wound of the Messenger of Allah ﷺ?
+      id: Siapa yang membasuh luka Rasulullah ﷺ?
+    options:
+      ar:
+      - فاطمة
+      - عائشة
+      - أم سليم
+      - أم عمارة
+      fr:
+      - Fāṭima
+      - ʿĀʾisha
+      - Umm Sulaym
+      - Umm ʿUmāra
+      en:
+      - Fatima
+      - '''A''isha'
+      - Umm Sulaym
+      - Umm 'Umara
+      id:
+      - Fathimah
+      - '''A''isyah'
+      - Ummu Sulaim
+      - Ummu 'Umarah
+  - block: 2
+    question:
+      ar: من كان يسكب الماء بالمجن؟
+      fr: Qui versait l'eau avec le bouclier ?
+      en: Who poured the water with the shield?
+      id: Siapa yang menuangkan air dengan perisai?
+    options:
+      ar:
+      - علي
+      - طلحة
+      - سعد
+      - أبو طلحة
+      fr:
+      - ʿAlī
+      - Ṭalḥa
+      - Saʿd
+      - Abū Ṭalḥa
+      en:
+      - '''Ali'
+      - Talha
+      - Sa'd
+      - Abu Talha
+      id:
+      - '''Ali'
+      - Thalhah
+      - Sa'd
+      - Abu Thalhah
+  - block: 2
+    question:
+      ar: بم استمسك الدم؟
+      fr: Avec quoi le sang s'arrêta-t-il ?
+      en: With what did the blood stop?
+      id: Dengan apa darah itu berhenti?
+    options:
+      ar:
+      - بقطعة حصير محرقة
+      - بالعسل
+      - بالملح
+      - بخرقة حرير
+      fr:
+      - Un morceau de natte brûlé
+      - Du miel
+      - Du sel
+      - Un tissu de soie
+      en:
+      - A piece of matting, burned
+      - Honey
+      - Salt
+      - A piece of silk
+      id:
+      - Sepotong tikar yang dibakar
+      - Madu
+      - Garam
+      - Sehelai sutra
+- id: blessures.02
+  title:
+    ar: أبو عبيدة وحلق المغفر
+    fr: Abū ʿUbayda et les anneaux du casque
+    en: Abu 'Ubayda and the rings of the helmet
+    id: Abu 'Ubaidah dan cincin topi besi
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 29
+    quran_refs: []
+    text_ar: 'وقال أبو داود الطيالسي في مسندة: حدثنا ابن المبارك عن إسحاق عن يحيى بن طلحة بن عبيد الله أخبرنى عيسى بن طلحة عن أم المؤمنين عائشة قالت: كان أبو بكر إذا ذكر يوم أحد قال: ذاك يوم كله لطلحة، ثم أنشأ يحدث قال: كنت أول من فاء يوم أحد فرأيت رجلا يقاتل في سبيل الله دونه وأراه قال حمية، قال فقلت كن طلحة حيث فاتنى ما فاتنى، فقلت يكون رجلا من قومي أحب الى، وبيني وبين المشركين رجل لا أعرفه وأنا أقرب الى رسول الله ﷺ منه وهو يخطف المشي خطفا لا أخطفه فإذا هو أبو عبيدة بن الجراح فانتهينا الى رسول الله ﷺ وقد كسرت رباعيته وشج في وجهه وقد دخل في وجنته حلقتان من حلق المغفر، قال رسول الله ﷺ «عليكما صاحبكما» يريد طلحة وقد نزف فلم نلتفت الى قوله قال: وذهبت لا نزع ذاك من وجهه، فقال: أقسم عليك بحقي لما تركتني، فتركته فكره تناولها بيده فيؤذى رسول الله ﷺ فازم عليها بفيه فاستخرج احدى الحلقتين ووقعت ثنيته مع الحلقة وذهبت لا صنع ما صنع فقال أقسمت عليك بحقي لما تركتني. قال ففعل مثل ما فعل في المرة الاولى فوقعت ثنيته الأخرى مع الحلقة فكان أبو عبيدة رضي الله عنه من أحسن الناس هتما. فأصلحنا من شأن رسول الله ﷺ ثم أتينا طلحة في بعض تلك الجفار فإذا به بضع وسبعون من بين طعنة ورمية وضربة وإذا قد قطعت إصبعه فأصلحنا من شأنه.'
+    text:
+      fr: 'Abū Dāwūd aṭ-Ṭayālisī rapporte dans son Musnad, avec sa chaîne, de la mère des croyants ʿĀʾisha, qui dit : quand Abū Bakr évoquait le jour d''Uḥud, il disait : « Ce jour-là fut tout entier à Ṭalḥa. » Puis il se mettait à raconter. Il dit : je fus le premier à revenir, le jour d''Uḥud, et je vis un homme combattre dans le chemin d''Allah pour le défendre (et je crois qu''il dit : avec ardeur). Je dis : « Sois Ṭalḥa », puisque m''avait échappé ce qui m''avait échappé ; et je dis : « Que ce soit un homme de mon peuple m''est plus cher. » Entre moi et les polythéistes, il y avait un homme que je ne connaissais pas. J''étais plus près que lui du Messager d''Allah ﷺ, et il marchait d''un pas rapide dont je n''étais pas capable. Et voici que c''était Abū ʿUbayda ibn al-Jarrāḥ.
+
+
+        Nous parvînmes au Messager d''Allah ﷺ. Son incisive latérale était brisée, il était blessé au visage, et deux anneaux des mailles du casque étaient entrés dans sa pommette. Le Messager d''Allah ﷺ dit : « Occupez-vous de votre compagnon », voulant dire Ṭalḥa, qui avait perdu son sang. Nous ne fîmes pas attention à sa parole. Il dit : j''allai pour arracher cela de son visage. Il dit : « Je t''adjure par mon droit sur toi de me laisser faire. » Je le laissai. Il ne voulut pas les saisir de la main et faire mal au Messager d''Allah ﷺ. Il les serra de ses dents et arracha l''un des deux anneaux, et son incisive tomba avec l''anneau. J''allai pour faire ce qu''il avait fait. Il dit : « Je t''adjure par mon droit sur toi de me laisser faire. » Il fit comme il avait fait la première fois, et son autre incisive tomba avec l''anneau. Abū ʿUbayda, qu''Allah l''agrée, était ainsi, de tous les gens aux dents de devant brisées, l''un des plus beaux. Nous prîmes soin du Messager d''Allah ﷺ, puis nous vînmes à Ṭalḥa, dans une de ces fosses : il avait plus de soixante-dix blessures, de lance, de flèche et de sabre, et son doigt avait été coupé. Nous prîmes soin de lui.'
+      en: 'Abu Dawud at-Tayalisi reported in his Musnad, with his chain, from the mother of the believers ''A''isha, who said: when Abu Bakr mentioned the day of Uhud, he would say: "That day was all Talha''s." Then he would begin to tell of it. He said: I was the first to come back on the day of Uhud, and I saw a man fighting in the path of Allah in his defence (and I think he said: with ardour). I said: "Be Talha", since there had escaped me what had escaped me; and I said: "That it be a man of my people is dearer to me." Between me and the polytheists there was a man whom I did not know. I was nearer than he to the Messenger of Allah ﷺ, and he was walking with a swift step of which I was not capable. And it was Abu ''Ubayda ibn al-Jarrah.
+
+
+        We reached the Messenger of Allah ﷺ. His side tooth was broken, he was wounded in his face, and two rings of the mail of the helmet had gone into his cheek. The Messenger of Allah ﷺ said: "See to your companion", meaning Talha, who had lost blood. We paid no attention to his word. He said: I went to pull that out of his face. He said: "I adjure you by my right to let me do it." I let him. He did not want to take them with his hand and hurt the Messenger of Allah ﷺ. He bit on them with his mouth and pulled out one of the two rings, and his front tooth fell out with the ring. I went to do what he had done. He said: "I adjure you by my right to let me do it." He did as he had done the first time, and his other front tooth fell out with the ring. Abu ''Ubayda, may Allah be pleased with him, was among the finest of people with broken front teeth. We tended to the Messenger of Allah ﷺ, then we came to Talha in one of those pits: he had seventy-odd wounds, of spear, arrow and sword, and his finger had been cut off. We tended to him.'
+      id: 'Abu Dawud ath-Thayalisi meriwayatkan dalam Musnad-nya, dengan sanadnya, dari ibu orang-orang beriman ''A''isyah, yang berkata: apabila Abu Bakr menyebut hari Uhud, ia berkata: "Hari itu seluruhnya milik Thalhah." Kemudian ia mulai bercerita. Ia berkata: aku orang pertama yang kembali pada hari Uhud, dan aku melihat seorang laki-laki berperang di jalan Allah membelanya (dan aku kira ia berkata: dengan penuh semangat). Aku berkata: "Jadilah engkau Thalhah", karena telah luput dariku apa yang luput; dan aku berkata: "Bahwa ia seorang dari kaumku lebih kusukai." Di antara aku dan orang-orang musyrik ada seorang laki-laki yang tidak kukenal. Aku lebih dekat kepada Rasulullah ﷺ daripadanya, dan ia berjalan dengan langkah cepat yang tidak sanggup kulakukan. Ternyata ia adalah Abu ''Ubaidah bin al-Jarrah.
+
+
+        Kami sampai kepada Rasulullah ﷺ. Gigi seri sampingnya telah patah, wajahnya terluka, dan dua cincin dari rantai topi besi telah masuk ke pipinya. Rasulullah ﷺ berkata: "Uruslah teman kalian berdua", maksudnya Thalhah, yang telah kehabisan darah. Kami tidak memperhatikan ucapannya. Ia berkata: aku pergi untuk mencabut itu dari wajahnya. Abu ''Ubaidah berkata: "Aku bersumpah atasmu demi hakku agar engkau membiarkanku." Maka aku membiarkannya. Ia tidak suka mengambilnya dengan tangannya sehingga menyakiti Rasulullah ﷺ. Ia menggigitnya dengan mulutnya dan mencabut salah satu dari dua cincin itu, dan gigi serinya jatuh bersama cincin itu. Aku pergi untuk melakukan apa yang ia lakukan. Ia berkata: "Aku bersumpah atasmu demi hakku agar engkau membiarkanku." Ia melakukan seperti yang ia lakukan pada kali pertama, dan gigi serinya yang lain jatuh bersama cincin itu. Maka Abu ''Ubaidah, semoga Allah meridainya, termasuk orang ompong gigi seri yang paling bagus. Kami merawat Rasulullah ﷺ, kemudian mendatangi Thalhah di salah satu lubang itu: padanya ada tujuh puluh lebih luka, dari tikaman, panah, dan pukulan pedang, dan jarinya telah terpotong. Kami pun merawatnya.'
+  - kind: chain
+    folded: true
+    page: 30
+    quran_refs: []
+    text_ar: 'وذكر الواقدي عن ابن أبى سبرة عن إسحاق بن عبد الله بن أبى فروة عن أبى فروة عن أبى الحويرث عن نافع بن جبير قال: سمعت رجلا من المهاجرين يقول شهدت أحدا فنظرت الى النبل تأتى من كل ناحية ورسول الله ﷺ وسطها كل ذلك يصرف عنه، ولقد رأيت عبد الله بن شهاب الزهري يومئذ يقول: دلوني على محمد لا نجوت ان نجا، ورسول الله ﷺ الى جنبه ما معه أحد فجاوزه، فعاتبه في ذلك صفوان بن أمية، فقال والله ما رايته، أحلف بالله انه منا ممنوع خرجنا أربعة فتعاهدنا وتعاقدنا على قتله فلم نخلص اليه. قال الواقدي: ثبت عندي أن الّذي رمى في وجنتي رسول الله ﷺ ابن قمئة، والّذي رمى في شفته وأصاب رباعيته عتبة بن أبى وقاص، وقد تقدم عن ابن إسحاق نحو هذا وان الرباعية التي كسرت له عليه السلام هي اليمنى السفلى. قال ابن إسحاق: وحدّثنى صالح بن كيسان عمن حدثه عن سعد بن أبى وقاص قال: ما حرصت على قتل أحد قط ما حرصت على قتل عتبة بن أبى وقاص وان كان ما علمت لسيّئ الخلق مبغضا في قومه، ولقد كفاني فيه قول رسول الله ﷺ «اشتد غضب الله على من دمي وجه رسوله». وقال عبد الرزاق حدثنا معمر عن الزهري عن عثمان الحررى عن مقسم أن رسول الله ﷺ دعا على عتبة بن أبى وقاص حين كسر رباعيته ودمي وجهه فقال «اللهمّ لا يحول عليه الحول حتى يموت كافرا» فما حال عليه الحول حتى مات كافرا الى النار. وقال أبو سلمان الجوزجاني حدثنا محمد بن الحسن حدثني إبراهيم بن محمد حدثني ابن عبد الله بن محمد بن أبى بكر بن حرب عن أبيه عن أبى أمامة بن سهل بن حنيف أن رسول الله ﷺ داوى وجهه يوم أحد بعظم بال. هذا حديث غريب رأيته في أثناء كتاب المغازي للأموى في وقعة أحد.'
+    text:
+      fr: 'Al-Wāqidī rapporte, avec sa chaîne, de Nāfiʿ ibn Jubayr, qui dit : j''entendis un homme des émigrés dire : « J''assistai à Uḥud et je regardai les flèches venir de tous côtés, le Messager d''Allah ﷺ au milieu d''elles, et toutes étaient détournées de lui. J''ai vu ʿAbd Allāh ibn Shihāb az-Zuhrī dire ce jour-là : "Montrez-moi Muḥammad ; que je ne sois pas sauvé s''il est sauvé !" Le Messager d''Allah ﷺ était à côté de lui, sans personne avec lui, et il le dépassa. Ṣafwān ibn Umayya lui en fit reproche. Il dit : "Par Allah, je ne l''ai pas vu ! Je jure par Allah qu''il est protégé de nous. Nous sommes sortis à quatre, nous étant promis et engagés à le tuer, et nous n''avons pu parvenir à lui." »
+
+
+        Al-Wāqidī dit : il est établi pour moi que celui qui atteignit le Messager d''Allah ﷺ aux pommettes est Ibn Qamiʾa, et que celui qui l''atteignit à la lèvre et toucha son incisive latérale est ʿUtba ibn Abī Waqqāṣ. Il a précédé, d''après Ibn Isḥāq, quelque chose de semblable, et que l''incisive latérale qui lui fut brisée, sur lui la paix, est celle de droite, en bas.
+
+
+        Ibn Isḥāq rapporte, avec sa chaîne, de Saʿd ibn Abī Waqqāṣ, qui dit : « Je n''ai jamais désiré tuer quelqu''un comme j''ai désiré tuer ʿUtba ibn Abī Waqqāṣ. Il était, à ma connaissance, de mauvais caractère et détesté parmi son peuple. Mais m''a suffi à son sujet la parole du Messager d''Allah ﷺ : "La colère d''Allah est rude contre celui qui a ensanglanté le visage de Son Messager." »
+
+
+        ʿAbd ar-Razzāq rapporte, avec sa chaîne, de Miqsam, que le Messager d''Allah ﷺ invoqua contre ʿUtba ibn Abī Waqqāṣ, quand il lui brisa l''incisive latérale et lui ensanglanta le visage : « Ô Allah, que l''année ne passe pas sur lui avant qu''il ne meure mécréant ! » L''année ne passa pas sur lui avant qu''il ne mourût mécréant, vers le Feu. Et Abū Sulaymān [le texte porte « Abū Salmān », lire : Abū Sulaymān] al-Jūzajānī rapporte, avec sa chaîne, d''Abū Umāma ibn Sahl ibn Ḥunayf, que le Messager d''Allah ﷺ soigna son visage, le jour d''Uḥud, avec un os décomposé. C''est un hadith gharīb, que j''ai vu au cours du livre des Maghāzī d''al-Umawī, dans la bataille d''Uḥud.'
+      en: 'Al-Waqidi reported, with his chain, from Nafi'' ibn Jubayr, who said: I heard a man of the emigrants say: "I was present at Uhud and looked at the arrows coming from every side, with the Messenger of Allah ﷺ in the midst of them, and all of them were turned away from him. I saw ''Abd Allah ibn Shihab az-Zuhri saying that day: ''Show me Muhammad; may I not be saved if he is saved!'' The Messenger of Allah ﷺ was beside him, with no one with him, and he went past him. Safwan ibn Umayya reproached him for that. He said: ''By Allah, I did not see him! I swear by Allah that he is protected from us. Four of us went out, having promised and bound ourselves to kill him, and we could not get to him.''"
+
+
+        Al-Waqidi said: it is established with me that the one who hit the Messenger of Allah ﷺ in the cheeks is Ibn Qami''a, and that the one who hit him in the lip and struck his side tooth is ''Utba ibn Abi Waqqas. There has preceded from Ibn Ishaq something like this, and that the side tooth of his that was broken, peace be upon him, is the lower right one.
+
+
+        Ibn Ishaq reported, with his chain, from Sa''d ibn Abi Waqqas, who said: "I have never been so eager to kill anyone as I was eager to kill ''Utba ibn Abi Waqqas. He was, as I knew him, of bad character and hated among his people. But enough for me about him was the word of the Messenger of Allah ﷺ: ''Severe is the anger of Allah against the one who has bloodied the face of His Messenger.''"
+
+
+        ''Abd ar-Razzaq reported, with his chain, from Miqsam, that the Messenger of Allah ﷺ invoked against ''Utba ibn Abi Waqqas, when he broke his side tooth and bloodied his face: "O Allah, let not the year pass over him before he dies a disbeliever!" The year did not pass over him before he died a disbeliever, to the Fire. And Abu Sulayman [the text has "Abu Salman", read: Abu Sulayman] al-Juzajani reported, with his chain, from Abu Umama ibn Sahl ibn Hunayf, that the Messenger of Allah ﷺ treated his face on the day of Uhud with a decayed bone. This is a gharib hadith, which I saw in the course of the book of the Maghazi of al-Umawi, in the battle of Uhud.'
+      id: 'Al-Waqidi meriwayatkan, dengan sanadnya, dari Nafi'' bin Jubair, yang berkata: aku mendengar seorang laki-laki Muhajirin berkata: "Aku ikut serta di Uhud dan melihat anak-anak panah datang dari segala arah, sedang Rasulullah ﷺ di tengah-tengahnya, dan semuanya dipalingkan darinya. Aku melihat ''Abdullah bin Syihab az-Zuhri pada hari itu berkata: ''Tunjukkanlah aku kepada Muhammad; semoga aku tidak selamat jika ia selamat!'' Rasulullah ﷺ berada di sampingnya, tidak ada seorang pun bersamanya, lalu ia melewatinya. Shafwan bin Umayyah menegurnya karena itu. Ia berkata: ''Demi Allah, aku tidak melihatnya! Aku bersumpah demi Allah bahwa ia terlindung dari kami. Kami keluar berempat, telah berjanji dan berikat untuk membunuhnya, tetapi kami tidak dapat mencapainya.''"
+
+
+        Al-Waqidi berkata: telah tetap bagiku bahwa yang mengenai kedua pipi Rasulullah ﷺ adalah Ibnu Qami''ah, dan yang mengenai bibirnya dan gigi seri sampingnya adalah ''Utbah bin Abi Waqqash. Telah lalu dari Ibnu Ishaq yang serupa ini, dan bahwa gigi seri samping beliau yang patah, semoga keselamatan atasnya, adalah yang kanan bawah.
+
+
+        Ibnu Ishaq meriwayatkan, dengan sanadnya, dari Sa''d bin Abi Waqqash, yang berkata: "Aku tidak pernah begitu ingin membunuh seseorang seperti aku ingin membunuh ''Utbah bin Abi Waqqash. Ia, sepengetahuanku, berakhlak buruk dan dibenci di kalangan kaumnya. Tetapi cukuplah bagiku tentangnya ucapan Rasulullah ﷺ: ''Sangat keras kemurkaan Allah atas orang yang melumuri wajah Rasul-Nya dengan darah.''"
+
+
+        ''Abd ar-Razzaq meriwayatkan, dengan sanadnya, dari Miqsam, bahwa Rasulullah ﷺ berdoa atas ''Utbah bin Abi Waqqash ketika ia mematahkan gigi seri sampingnya dan melumuri wajahnya dengan darah: "Ya Allah, janganlah setahun berlalu atasnya hingga ia mati dalam keadaan kafir!" Belum berlalu setahun atasnya hingga ia mati dalam keadaan kafir, menuju neraka. Dan Abu Sulaiman [teks memuat "Abu Salman", baca: Abu Sulaiman] al-Juzajani meriwayatkan, dengan sanadnya, dari Abu Umamah bin Sahl bin Hunaif, bahwa Rasulullah ﷺ mengobati wajahnya pada hari Uhud dengan tulang yang telah lapuk. Ini hadis gharib yang kulihat dalam kitab al-Maghazi karya al-Umawi, pada perang Uhud.'
+  quiz:
+  - block: 0
+    question:
+      ar: لمن قال أبو بكر إن يوم أحد كله كان له؟
+      fr: À qui, selon Abū Bakr, le jour d'Uḥud fut-il tout entier ?
+      en: To whom, said Abu Bakr, did the whole day of Uhud belong?
+      id: Milik siapa, kata Abu Bakr, seluruh hari Uhud itu?
+    options:
+      ar:
+      - لطلحة
+      - للزبير
+      - لأبي دجانة
+      - لسعد
+      fr:
+      - À Ṭalḥa
+      - À az-Zubayr
+      - À Abū Dujāna
+      - À Saʿd
+      en:
+      - To Talha
+      - To az-Zubayr
+      - To Abu Dujana
+      - To Sa'd
+      id:
+      - Thalhah
+      - Az-Zubair
+      - Abu Dujanah
+      - Sa'd
+  - block: 0
+    question:
+      ar: من نزع حلقتي المغفر بأسنانه؟
+      fr: Qui arracha avec ses dents les deux anneaux du casque ?
+      en: Who pulled out the two rings of the helmet with his teeth?
+      id: Siapa yang mencabut dua cincin topi besi dengan giginya?
+    options:
+      ar:
+      - أبو عبيدة بن الجراح
+      - أبو بكر
+      - مالك بن سنان
+      - علي
+      fr:
+      - Abū ʿUbayda ibn al-Jarrāḥ
+      - Abū Bakr
+      - Mālik ibn Sinān
+      - ʿAlī
+      en:
+      - Abu 'Ubayda ibn al-Jarrah
+      - Abu Bakr
+      - Malik ibn Sinan
+      - '''Ali'
+      id:
+      - Abu 'Ubaidah bin al-Jarrah
+      - Abu Bakr
+      - Malik bin Sinan
+      - '''Ali'
+  - block: 0
+    question:
+      ar: ماذا أصابه لما نزعهما؟
+      fr: Que lui arriva-t-il en les arrachant ?
+      en: What happened to him as he pulled them out?
+      id: Apa yang terjadi padanya ketika mencabutnya?
+    options:
+      ar:
+      - سقطت ثنيتاه
+      - انكسرت يده
+      - ذهبت عينه
+      - لم يصبه شيء
+      fr:
+      - Ses deux incisives tombèrent
+      - Sa main se brisa
+      - Il perdit un œil
+      - Rien ne lui arriva
+      en:
+      - His two front teeth fell out
+      - His hand was broken
+      - He lost an eye
+      - Nothing happened to him
+      id:
+      - Kedua gigi serinya jatuh
+      - Tangannya patah
+      - Matanya hilang
+      - Tidak terjadi apa-apa
+- id: blessures.03
+  title:
+    ar: وما محمد إلا رسول
+    fr: « Muḥammad n'est qu'un messager »
+    en: '"Muhammad is only a messenger"'
+    id: '"Muhammad hanyalah seorang rasul"'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 30
+    quran_refs:
+    - 3:144-151
+    text_ar: 'ولما نال عبد الله بن قمئة من رسول الله ﷺ ما نال رجع وهو يقول: قتلت محمدا. وصرخ الشيطان أزبّ العقبة يومئذ بأبعد صوت: ألا ان محمدا قد قتل! فحصل بهتة عظيمة في المسلمين واعتقد كثير من الناس ذلك وصمموا على القتال عن حوزة الإسلام حتى يموتوا على ما مات عليه رسول الله ﷺ، منهم أنس بن النضر وغيره ممن سيأتي ذكره، وقد أنزل الله تعالى التسلية في ذلك على تقدير وقوعه فقال تعالى ﴿وَما مُحَمَّدٌ إِلاّ رَسُولٌ قَدْ خَلَتْ مِنْ قَبْلِهِ الرُّسُلُ أَفَإِنْ ماتَ أَوْ قُتِلَ اِنْقَلَبْتُمْ عَلى أَعْقابِكُمْ، وَمَنْ يَنْقَلِبْ عَلى عَقِبَيْهِ فَلَنْ يَضُرَّ اللهَ شَيْئاً وَسَيَجْزِي اللهُ الشّاكِرِينَ * وَما كانَ لِنَفْسٍ أَنْ تَمُوتَ إِلاّ بِإِذْنِ اللهِ كِتاباً مُؤَجَّلاً، وَمَنْ يُرِدْ ثَوابَ الدُّنْيا نُؤْتِهِ مِنْها، وَمَنْ يُرِدْ ثَوابَ الْآخِرَةِ نُؤْتِهِ مِنْها، وَسَنَجْزِي الشّاكِرِينَ * وَكَأَيِّنْ مِنْ نَبِيٍّ قاتَلَ مَعَهُ رِبِّيُّونَ كَثِيرٌ فَما وَهَنُوا لِما أَصابَهُمْ فِي سَبِيلِ اللهِ وَما ضَعُفُوا وَمَا اِسْتَكانُوا وَاللهُ يُحِبُّ الصّابِرِينَ * وَما كانَ قَوْلَهُمْ إِلاّ أَنْ قالُوا رَبَّنَا اِغْفِرْ لَنا ذُنُوبَنا وَإِسْرافَنا فِي أَمْرِنا وَثَبِّتْ أَقْدامَنا وَاُنْصُرْنا عَلَى الْقَوْمِ الْكافِرِينَ * فَآتاهُمُ اللهُ ثَوابَ الدُّنْيا وَحُسْنَ ثَوابِ الْآخِرَةِ وَاللهُ يُحِبُّ الْمُحْسِنِينَ * يا أَيُّهَا الَّذِينَ آمَنُوا إِنْ تُطِيعُوا الَّذِينَ كَفَرُوا يَرُدُّوكُمْ عَلى أَعْقابِكُمْ فَتَنْقَلِبُوا خاسِرِينَ * بَلِ اللهُ مَوْلاكُمْ وَهُوَ خَيْرُ النّاصِرِينَ * سَنُلْقِي فِي قُلُوبِ الَّذِينَ كَفَرُوا الرُّعْبَ بِما أَشْرَكُوا بِاللهِ ما لَمْ يُنَزِّلْ بِهِ سُلْطاناً وَمَأْواهُمُ النّارُ وَبِئْسَ مَثْوَى الظّالِمِينَ﴾. وقد تكلمنا على ذلك مستقصى في كتابنا التفسير ولله الحمد.'
+    text:
+      fr: 'Quand ʿAbd Allāh ibn Qamiʾa eut atteint du Messager d''Allah ﷺ ce qu''il atteignit, il s''en retourna en disant : « J''ai tué Muḥammad ! » Et le diable, Azabb al-ʿAqaba, cria ce jour-là de sa voix la plus lointaine : « Sachez que Muḥammad a été tué ! » Il y eut une grande stupeur parmi les musulmans. Beaucoup de gens le crurent et se résolurent à combattre pour défendre l''islam, jusqu''à mourir pour ce pour quoi était mort le Messager d''Allah ﷺ. Parmi eux, Anas ibn an-Naḍr et d''autres, dont la mention viendra. Et Allah le Très-Haut avait fait descendre la consolation de cela, à supposer que cela arrivât. Le Très-Haut dit : {Et Muḥammad n''est qu''un messager ; avant lui sont passés les messagers. S''il meurt, ou s''il est tué, reviendrez-vous sur vos talons ? Et quiconque revient sur ses talons ne nuira en rien à Allah ; et Allah rétribuera les reconnaissants. * Il n''appartient à aucune âme de mourir, si ce n''est avec la permission d''Allah, selon un écrit au terme fixé. Quiconque veut la récompense de ce bas monde, Nous lui en donnons ; et quiconque veut la récompense de l''au-delà, Nous lui en donnons ; et Nous rétribuerons les reconnaissants. * Combien de prophètes, avec lesquels combattirent de nombreux hommes voués au Seigneur ! Ils ne faiblirent pas pour ce qui les atteignit dans le chemin d''Allah, ils ne fléchirent pas et ne se soumirent pas. Et Allah aime les endurants. * Et leur parole ne fut que de dire : notre Seigneur, pardonne-nous nos péchés et nos excès dans notre affaire, affermis nos pas et secours-nous contre les gens mécréants. * Allah leur donna alors la récompense de ce bas monde et la belle récompense de l''au-delà. Et Allah aime les bienfaisants. * Ô vous qui avez cru, si vous obéissez à ceux qui ont mécru, ils vous feront revenir sur vos talons, et vous reviendrez perdants. * Mais Allah est votre protecteur, et Il est le meilleur des secoureurs. * Nous jetterons l''effroi dans les cœurs de ceux qui ont mécru, pour avoir associé à Allah ce dont Il n''a fait descendre aucune preuve. Leur refuge est le Feu, et quel mauvais séjour que celui des injustes !}. Nous en avons parlé en détail dans notre livre le Tafsīr, et à Allah la louange.'
+      en: 'When ''Abd Allah ibn Qami''a had done to the Messenger of Allah ﷺ what he did, he went back saying: "I have killed Muhammad!" And the devil, Azabb al-''Aqaba, cried out that day in his farthest-reaching voice: "Know that Muhammad has been killed!" There was great stupefaction among the Muslims. Many of the people believed it and resolved to fight in defence of Islam, until they died for what the Messenger of Allah ﷺ had died for. Among them were Anas ibn an-Nadr and others whose mention will come. And Allah the Most High had sent down consolation for that, supposing it should happen. The Most High said: {And Muhammad is only a messenger; before him the messengers have passed away. If he dies, or is killed, will you turn back on your heels? And whoever turns back on his heels will not harm Allah at all; and Allah will repay the thankful. * It is not for any soul to die except by the permission of Allah, by a writing with a fixed term. Whoever wants the reward of this world, We give him of it; and whoever wants the reward of the hereafter, We give him of it; and We will repay the thankful. * How many a prophet there was, with whom fought many men devoted to the Lord! They did not lose heart for what struck them in the path of Allah, they did not weaken and did not submit. And Allah loves the patient. * And their word was only that they said: our Lord, forgive us our sins and our excess in our affair, make firm our feet and help us against the disbelieving people. * So Allah gave them the reward of this world and the fine reward of the hereafter. And Allah loves those who do good. * O you who have believed, if you obey those who have disbelieved, they will turn you back on your heels, and you will go back as losers. * Rather Allah is your protector, and He is the best of helpers. * We will cast dread into the hearts of those who have disbelieved, for having associated with Allah that for which He sent down no authority. Their refuge is the Fire, and how evil is the abode of the wrongdoers!}. We have spoken of that at full length in our book the Tafsir, and to Allah belongs the praise.'
+      id: 'Ketika ''Abdullah bin Qami''ah telah menimpakan kepada Rasulullah ﷺ apa yang ia timpakan, ia kembali seraya berkata: "Aku telah membunuh Muhammad!" Dan setan, Azabb al-''Aqabah, berteriak pada hari itu dengan suara yang paling jauh jangkauannya: "Ketahuilah, Muhammad telah terbunuh!" Terjadilah kegemparan besar di kalangan kaum muslimin. Banyak orang mempercayai itu dan bertekad untuk berperang membela Islam hingga mati demi apa yang karenanya Rasulullah ﷺ mati. Di antara mereka Anas bin an-Nadhr dan yang lain, yang akan disebutkan. Dan Allah Ta''ala telah menurunkan penghiburan tentang itu, seandainya itu terjadi. Dia Ta''ala berfirman: {Dan Muhammad hanyalah seorang rasul; sebelumnya telah berlalu para rasul. Jika ia mati atau terbunuh, apakah kalian berbalik ke belakang? Dan siapa yang berbalik ke belakang tidak akan merugikan Allah sedikit pun; dan Allah akan membalas orang-orang yang bersyukur. * Tidaklah suatu jiwa mati kecuali dengan izin Allah, menurut tulisan yang tertentu waktunya. Siapa yang menghendaki pahala dunia, Kami memberinya darinya; dan siapa yang menghendaki pahala akhirat, Kami memberinya darinya; dan Kami akan membalas orang-orang yang bersyukur. * Betapa banyak nabi yang bersamanya berperang banyak orang yang mengabdi kepada Rabb! Mereka tidak lemah semangat karena apa yang menimpa mereka di jalan Allah, tidak menjadi lemah, dan tidak tunduk. Dan Allah mencintai orang-orang yang sabar. * Dan ucapan mereka hanyalah bahwa mereka berkata: Rabb kami, ampunilah dosa-dosa kami dan sikap kami yang berlebihan dalam urusan kami, teguhkanlah kaki kami, dan tolonglah kami terhadap kaum yang kafir. * Maka Allah memberi mereka pahala dunia dan pahala akhirat yang baik. Dan Allah mencintai orang-orang yang berbuat baik. * Wahai orang-orang yang telah beriman, jika kalian menaati orang-orang yang kafir, mereka akan mengembalikan kalian ke belakang, lalu kalian kembali sebagai orang-orang yang rugi. * Tetapi Allah pelindung kalian, dan Dia sebaik-baik penolong. * Kami akan melemparkan rasa gentar ke dalam hati orang-orang yang kafir, karena mereka mempersekutukan Allah dengan apa yang Dia tidak menurunkan keterangan tentangnya. Tempat kembali mereka adalah neraka, dan alangkah buruknya tempat tinggal orang-orang zalim!}. Kami telah membicarakannya secara tuntas dalam kitab kami, Tafsir, dan bagi Allah segala puji.'
+  - kind: text
+    folded: false
+    page: 31
+    quran_refs:
+    - 3:144
+    text_ar: 'وقد خطب الصديق رضي الله عنه في أول مقام قامه بعد وفاة رسول الله ﷺ فقال: أيها الناس، من كان يعبد محمدا فان محمدا قد مات، ومن كان يعبد الله فان الله حي لا يموت. ثم تلا هذه الآية ﴿وَما مُحَمَّدٌ إِلاّ رَسُولٌ قَدْ خَلَتْ مِنْ قَبْلِهِ الرُّسُلُ أَفَإِنْ ماتَ أَوْ قُتِلَ اِنْقَلَبْتُمْ عَلى أَعْقابِكُمْ﴾ الآية. قال: فكأنّ الناس لم يسمعوها قبل ذلك، فما من الناس أحد الا يتلوها.'
+    text:
+      fr: 'Aṣ-Ṣiddīq, qu''Allah l''agrée, prononça un sermon, la première fois qu''il se tint debout devant les gens après la mort du Messager d''Allah ﷺ. Il dit : « Ô gens, celui qui adorait Muḥammad, Muḥammad est mort ; et celui qui adorait Allah, Allah est vivant et ne meurt pas. » Puis il récita ce verset : {Et Muḥammad n''est qu''un messager ; avant lui sont passés les messagers. S''il meurt, ou s''il est tué, reviendrez-vous sur vos talons ?}, le verset. Il dit : c''était comme si les gens ne l''avaient pas entendu avant cela, et il n''y eut personne parmi les gens qui ne le récitât.'
+      en: 'As-Siddiq, may Allah be pleased with him, gave a sermon the first time he stood before the people after the death of the Messenger of Allah ﷺ. He said: "O people, whoever used to worship Muhammad, Muhammad has died; and whoever used to worship Allah, Allah is living and does not die." Then he recited this verse: {And Muhammad is only a messenger; before him the messengers have passed away. If he dies, or is killed, will you turn back on your heels?}, the verse. He said: it was as if the people had not heard it before that, and there was no one among the people who was not reciting it.'
+      id: 'Ash-Shiddiq, semoga Allah meridainya, berkhutbah pada pertama kali ia berdiri di hadapan orang-orang setelah wafatnya Rasulullah ﷺ. Ia berkata: "Wahai manusia, siapa yang menyembah Muhammad, maka Muhammad telah mati; dan siapa yang menyembah Allah, maka Allah hidup dan tidak mati." Kemudian ia membaca ayat ini: {Dan Muhammad hanyalah seorang rasul; sebelumnya telah berlalu para rasul. Jika ia mati atau terbunuh, apakah kalian berbalik ke belakang?}, ayat tersebut. Ia berkata: seolah-olah orang-orang belum pernah mendengarnya sebelum itu, dan tidak ada seorang pun di antara manusia kecuali membacanya.'
+  quiz:
+  - block: 0
+    question:
+      ar: من صرخ أن محمدا قد قتل؟
+      fr: Qui cria que Muḥammad avait été tué ?
+      en: Who cried out that Muhammad had been killed?
+      id: Siapa yang berteriak bahwa Muhammad telah terbunuh?
+    options:
+      ar:
+      - الشيطان
+      - وحشي
+      - عبد الله بن أبي
+      - جبير بن مطعم
+      fr:
+      - Le diable
+      - Waḥshī
+      - ʿAbd Allāh ibn Ubayy
+      - Jubayr ibn Muṭʿim
+      en:
+      - The devil
+      - Wahshi
+      - '''Abd Allah ibn Ubayy'
+      - Jubayr ibn Mut'im
+      id:
+      - Setan
+      - Wahsyi
+      - '''Abdullah bin Ubay'
+      - Jubair bin Muth'im
+  - block: 1
+    question:
+      ar: من تلا هذه الآية بعد وفاة رسول الله ﷺ؟
+      fr: Qui récita ce verset après la mort du Messager d'Allah ﷺ ?
+      en: Who recited this verse after the death of the Messenger of Allah ﷺ?
+      id: Siapa yang membaca ayat ini setelah wafatnya Rasulullah ﷺ?
+    options:
+      ar:
+      - أبو بكر الصديق
+      - عمر بن الخطاب
+      - عثمان بن عفان
+      - علي بن أبي طالب
+      fr:
+      - Abū Bakr aṣ-Ṣiddīq
+      - ʿUmar ibn al-Khaṭṭāb
+      - ʿUthmān ibn ʿAffān
+      - ʿAlī ibn Abī Ṭālib
+      en:
+      - Abu Bakr as-Siddiq
+      - '''Umar ibn al-Khattab'
+      - '''Uthman ibn ''Affan'
+      - '''Ali ibn Abi Talib'
+      id:
+      - Abu Bakr ash-Shiddiq
+      - '''Umar bin al-Khaththab'
+      - '''Utsman bin ''Affan'
+      - '''Ali bin Abi Thalib'
+  - block: 1
+    question:
+      ar: ماذا قال أبو بكر لمن كان يعبد الله؟
+      fr: Que dit Abū Bakr à celui qui adorait Allah ?
+      en: What did Abu Bakr say to whoever worshipped Allah?
+      id: Apa yang dikatakan Abu Bakr kepada orang yang menyembah Allah?
+    options:
+      ar:
+      - إن الله حي لا يموت
+      - إن الله معنا
+      - إن النصر قريب
+      - إن الحرب سجال
+      fr:
+      - Allah est vivant et ne meurt pas
+      - Allah est avec nous
+      - La victoire est proche
+      - La guerre a ses alternances
+      en:
+      - Allah is living and does not die
+      - Allah is with us
+      - Victory is near
+      - War is now for one, now for another
+      id:
+      - Allah hidup dan tidak mati
+      - Allah bersama kita
+      - Kemenangan itu dekat
+      - Perang itu silih berganti
+- id: blessures.04
+  title:
+    ar: أنس بن النضر
+    fr: Anas ibn an-Naḍr
+    en: Anas ibn an-Nadr
+    id: Anas bin an-Nadhr
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 31
+    quran_refs:
+    - 3:144
+    - '33:23'
+    text_ar: 'وروى البيهقي في دلائل النبوة من طريق ابن أبى نجيح عن أبيه قال: مرّ رجل من المهاجرين يوم أحد على رجل من الأنصار وهو يتشحط في دمه. فقال له: يا فلان، أشعرت أن محمدا قد قتل. فقال الأنصاري: ان كان محمد ﷺ قد قتل فقد بلغ الرسالة فقاتلوا عن دينكم، فنزل ﴿وَما مُحَمَّدٌ إِلاّ رَسُولٌ قَدْ خَلَتْ مِنْ قَبْلِهِ الرُّسُلُ﴾ الآية. ولعل هذا الأنصاري هو أنس بن النضر رضي الله عنه وهو عم أنس بن مالك. قال الامام أحمد حدّثنا يزيد حدّثنا حميد عن أنس أن عمه غاب عن قتال بدر، فقال غبت عن أول قتال قاتله النبي ﷺ للمشركين، لئن الله أشهدنى قتالا للمشركين ليرينّ ما أصنع. فلما كان يوم أحد انكشف المسلمون، فقال: اللهمّ انى أعتذر إليك عما صنع هؤلاء - يعنى أصحابه - وابرأ إليك مما جاء به هؤلاء - يعنى المشركين - ثم تقدم فلقيه سعد بن معاذ دون أحد فقال سعد: أنا معك. قال سعد: فلم أستطع أصنع ما صنع، فوجد فيه بضع وثمانون من بين ضربة بسيف وطعنة برمح ورمية بسهم، قال: فكنا نقول: فيه وفي أصحابه نزلت ﴿فَمِنْهُمْ مَنْ قَضى نَحْبَهُ وَمِنْهُمْ مَنْ يَنْتَظِرُ﴾.'
+    text:
+      fr: 'Al-Bayhaqī rapporte dans les Dalāʾil an-Nubuwwa, avec sa chaîne, d''Abū Najīḥ, qu''il dit : un homme des émigrés passa, le jour d''Uḥud, près d''un homme des Anṣār qui se débattait dans son sang. Il lui dit : « Ô untel, sais-tu que Muḥammad a été tué ? » L''Anṣārī dit : « Si Muḥammad ﷺ a été tué, il a transmis le message ; combattez donc pour votre religion. » Alors descendit : {Et Muḥammad n''est qu''un messager ; avant lui sont passés les messagers}, le verset. Peut-être cet Anṣārī est-il Anas ibn an-Naḍr, qu''Allah l''agrée, l''oncle paternel d''Anas ibn Mālik.
+
+
+        L''imam Aḥmad rapporte, avec sa chaîne, d''Anas, que son oncle fut absent du combat de Badr. Il dit : « J''ai été absent du premier combat que le Prophète ﷺ a livré aux polythéistes. Si Allah me fait assister à un combat contre les polythéistes, Il verra ce que je ferai. » Quand ce fut le jour d''Uḥud, les musulmans furent mis à découvert. Il dit : « Ô Allah, je m''excuse auprès de Toi de ce qu''ont fait ceux-ci », c''est-à-dire ses compagnons, « et je suis quitte devant Toi de ce qu''ont apporté ceux-ci », c''est-à-dire les polythéistes. Puis il s''avança. Saʿd ibn Muʿādh le rencontra en deçà d''Uḥud et dit : « Je suis avec toi. » Saʿd dit : « Je n''ai pu faire ce qu''il a fait. » On trouva sur lui plus de quatre-vingts blessures, entre coups de sabre, coups de lance et traits de flèches. Il dit : nous disions : c''est à son sujet et au sujet de ses compagnons que descendit : {Parmi eux, il en est qui ont accompli leur vœu, et parmi eux, il en est qui attendent}.'
+      en: 'Al-Bayhaqi reported in the Dala''il an-Nubuwwa, with his chain, from Abu Najih, that he said: a man of the emigrants passed on the day of Uhud by a man of the Ansar who was writhing in his blood. He said to him: "O so-and-so, do you know that Muhammad has been killed?" The Ansari said: "If Muhammad ﷺ has been killed, he has delivered the message; so fight for your religion." Then there came down: {And Muhammad is only a messenger; before him the messengers have passed away}, the verse. Perhaps this Ansari is Anas ibn an-Nadr, may Allah be pleased with him, the paternal uncle of Anas ibn Malik.
+
+
+        Imam Ahmad reported, with his chain, from Anas, that his uncle was absent from the fight of Badr. He said: "I was absent from the first fight that the Prophet ﷺ fought against the polytheists. If Allah lets me be present at a fight against the polytheists, He will see what I do." When it was the day of Uhud, the Muslims were laid open. He said: "O Allah, I excuse myself to You for what these have done", meaning his companions, "and I am clear before You of what these have brought", meaning the polytheists. Then he went forward. Sa''d ibn Mu''adh met him short of Uhud and said: "I am with you." Sa''d said: "I was not able to do what he did." There were found on him eighty-odd wounds, between blows of the sword, thrusts of the spear and shots of arrows. He said: we used to say: about him and his companions there came down: {Among them are some who have fulfilled their vow, and among them are some who wait}.'
+      id: 'Al-Baihaqi meriwayatkan dalam Dala''il an-Nubuwwah, dengan sanadnya, dari Abu Najih, bahwa ia berkata: seorang laki-laki Muhajirin melewati pada hari Uhud seorang laki-laki Anshar yang berlumuran dalam darahnya. Ia berkata kepadanya: "Wahai fulan, tahukah engkau bahwa Muhammad telah terbunuh?" Orang Anshar itu berkata: "Jika Muhammad ﷺ telah terbunuh, maka ia telah menyampaikan risalah; berperanglah demi agama kalian." Maka turunlah: {Dan Muhammad hanyalah seorang rasul; sebelumnya telah berlalu para rasul}, ayat tersebut. Barangkali orang Anshar ini adalah Anas bin an-Nadhr, semoga Allah meridainya, paman Anas bin Malik.
+
+
+        Imam Ahmad meriwayatkan, dengan sanadnya, dari Anas, bahwa pamannya tidak hadir dalam perang Badar. Ia berkata: "Aku tidak hadir dalam perang pertama yang diperangi Nabi ﷺ terhadap orang-orang musyrik. Jika Allah menghadirkanku dalam perang melawan orang-orang musyrik, niscaya Dia akan melihat apa yang kuperbuat." Ketika tiba hari Uhud, kaum muslimin tersingkap pertahanannya. Ia berkata: "Ya Allah, aku memohon uzur kepada-Mu dari apa yang diperbuat mereka ini", yakni teman-temannya, "dan aku berlepas diri kepada-Mu dari apa yang dibawa mereka ini", yakni orang-orang musyrik. Kemudian ia maju. Sa''d bin Mu''adz menjumpainya sebelum Uhud dan berkata: "Aku bersamamu." Sa''d berkata: "Aku tidak sanggup melakukan apa yang ia lakukan." Didapati padanya delapan puluh lebih luka, antara pukulan pedang, tikaman tombak, dan tembakan panah. Ia berkata: kami dahulu berkata: tentang dirinya dan teman-temannya turun: {Maka di antara mereka ada yang telah menunaikan nazarnya, dan di antara mereka ada yang menunggu}.'
+  - kind: hadith
+    folded: true
+    page: 31
+    quran_refs:
+    - '33:23'
+    text_ar: 'ورواه الترمذي عن عبد بن حميد والنسائي عن إسحاق بن راهويه كلاهما عن يزيد بن هارون به وقال الترمذي: حسن، قلت: بل على شرط الصحيحين من هذا الوجه. وقال أحمد حدثنا بهز وحدثنا هاشم قالا حدثنا سليمان بن المغيرة عن ثابت قال قال أنس: عمى (قال هاشم: أنس بن النضر) سميت به ولم يشهد مع رسول الله ﷺ يوم بدر. قال فشق عليه وقال: أول مشهد شهده رسول الله ﷺ غبت عنه، ولئن أرانى الله مشهدا فيما بعد مع رسول الله ﷺ ليرينّ الله ما أصنع. قال فهاب أن يقول غيرها، فشهد مع رسول الله ﷺ يوم أحد، قال فاستقبل سعد بن معاذ فقال له أنس: يا أبا عمرو أين؟ واها لريح الجنة أجده دون أحد. قال فقاتلهم حتى قتل فوجد في جسده بضع وثمانون من ضربة وطعنة ورمية. قال فقالت أخته عمتي الربيع بنت النضر: فما عرفت أخى إلا ببنانه. ونزلت هذه الآية ﴿مِنَ الْمُؤْمِنِينَ رِجالٌ صَدَقُوا ما عاهَدُوا اللهَ عَلَيْهِ، فَمِنْهُمْ مَنْ قَضى نَحْبَهُ وَمِنْهُمْ مَنْ يَنْتَظِرُ، وَما بَدَّلُوا تَبْدِيلاً﴾ قال فكانوا يرون أنها نزلت فيه وفي أصحابه. ورواه مسلم عن محمد بن حاتم عن بهز بن أسد. ورواه الترمذي والنسائي من حديث عبد الله بن المبارك وزاد النسائي وابو داود وحماد بن سلمة أربعتهم عن سليمان بن المغيرة به. وقال الترمذي حسن صحيح.'
+    text:
+      fr: 'At-Tirmidhī et an-Nasāʾī le rapportent, avec leur chaîne, et at-Tirmidhī dit : « bon ». Je dis : il est plutôt, par cette voie, selon les conditions des deux Ṣaḥīḥ. Aḥmad rapporte aussi, avec sa chaîne, d''Anas, qui dit : mon oncle (Hāshim dit : Anas ibn an-Naḍr), dont je porte le nom, n''assista pas avec le Messager d''Allah ﷺ au jour de Badr. Cela lui fut pénible, et il dit : « Le premier lieu de combat où fut le Messager d''Allah ﷺ, j''en ai été absent ! Si Allah me montre un lieu de combat, après cela, avec le Messager d''Allah ﷺ, Allah verra ce que je ferai. » Il dit : il craignit de dire autre chose. Il assista avec le Messager d''Allah ﷺ au jour d''Uḥud. Il rencontra Saʿd ibn Muʿādh. Anas lui dit : « Ô Abū ʿAmr, où vas-tu ? Quel parfum que celui du Paradis ! Je le sens en deçà d''Uḥud. » Il les combattit jusqu''à être tué, et l''on trouva sur son corps plus de quatre-vingts blessures, de coups de sabre, de lance et de flèches. Sa sœur, ma tante paternelle ar-Rubayyiʿ bint an-Naḍr, dit : « Je n''ai reconnu mon frère qu''au bout de ses doigts. » Et descendit ce verset : {Parmi les croyants, il est des hommes qui ont été véridiques dans ce qu''ils avaient promis à Allah. Parmi eux, il en est qui ont accompli leur vœu, et parmi eux, il en est qui attendent ; et ils n''ont rien changé}. Il dit : ils pensaient qu''il était descendu à son sujet et au sujet de ses compagnons. Muslim, at-Tirmidhī et an-Nasāʾī le rapportent, avec leur chaîne, et at-Tirmidhī dit : « bon, authentique ».'
+      en: 'At-Tirmidhi and an-Nasa''i reported it, with their chain, and at-Tirmidhi said: "good". I say: rather it meets, by this route, the conditions of the two Sahihs. Ahmad also reported, with his chain, from Anas, who said: my uncle (Hashim said: Anas ibn an-Nadr), after whom I was named, was not present with the Messenger of Allah ﷺ on the day of Badr. That was hard on him, and he said: "The first battle at which the Messenger of Allah ﷺ was present, I was absent from it! If Allah shows me a battle after this with the Messenger of Allah ﷺ, Allah will see what I do." He said: he was afraid to say anything else. He was present with the Messenger of Allah ﷺ on the day of Uhud. He met Sa''d ibn Mu''adh. Anas said to him: "O Abu ''Amr, where to? How sweet is the scent of Paradise! I find it short of Uhud." He fought them until he was killed, and there were found on his body eighty-odd wounds, of blow, thrust and shot. His sister, my paternal aunt ar-Rubayyi'' bint an-Nadr, said: "I recognised my brother only by his fingertips." And this verse came down: {Among the believers are men who were true to what they had pledged to Allah. Among them are some who have fulfilled their vow, and among them are some who wait; and they have not changed anything}. He said: they used to think that it had come down about him and his companions. Muslim, at-Tirmidhi and an-Nasa''i reported it, with their chain, and at-Tirmidhi said: "good, authentic".'
+      id: 'At-Tirmidzi dan an-Nasa''i meriwayatkannya, dengan sanad keduanya, dan at-Tirmidzi berkata: "hasan". Aku berkata: bahkan, dari jalur ini, ia menurut syarat dua kitab Shahih. Ahmad juga meriwayatkan, dengan sanadnya, dari Anas, yang berkata: pamanku (Hasyim berkata: Anas bin an-Nadhr), yang namanya diberikan kepadaku, tidak ikut serta bersama Rasulullah ﷺ pada hari Badar. Hal itu berat baginya, dan ia berkata: "Peristiwa pertama yang disaksikan Rasulullah ﷺ, aku tidak hadir di dalamnya! Jika Allah memperlihatkan kepadaku suatu peristiwa sesudah ini bersama Rasulullah ﷺ, niscaya Allah akan melihat apa yang kuperbuat." Ia berkata: ia takut mengatakan yang lain. Maka ia ikut serta bersama Rasulullah ﷺ pada hari Uhud. Ia bertemu Sa''d bin Mu''adz. Anas berkata kepadanya: "Wahai Abu ''Amr, ke mana? Alangkah harumnya bau surga! Aku menciumnya sebelum Uhud." Ia memerangi mereka hingga terbunuh, dan didapati pada tubuhnya delapan puluh lebih luka, dari pukulan, tikaman, dan panah. Saudarinya, bibiku ar-Rubayyi'' binti an-Nadhr, berkata: "Aku tidak mengenali saudaraku kecuali dari ujung jarinya." Dan turunlah ayat ini: {Di antara orang-orang beriman ada orang-orang yang jujur terhadap apa yang mereka janjikan kepada Allah. Maka di antara mereka ada yang telah menunaikan nazarnya, dan di antara mereka ada yang menunggu; dan mereka tidak mengubah apa pun}. Ia berkata: mereka memandang bahwa ayat itu turun tentang dirinya dan teman-temannya. Muslim, at-Tirmidzi, dan an-Nasa''i meriwayatkannya, dengan sanad mereka, dan at-Tirmidzi berkata: "hasan sahih".'
+  quiz:
+  - block: 0
+    question:
+      ar: عن أي قتال غاب أنس بن النضر؟
+      fr: De quel combat Anas ibn an-Naḍr avait-il été absent ?
+      en: From which battle had Anas ibn an-Nadr been absent?
+      id: Dari perang apa Anas bin an-Nadhr tidak hadir?
+    options:
+      ar:
+      - بدر
+      - أحد
+      - الخندق
+      - بني قينقاع
+      fr:
+      - Badr
+      - Uḥud
+      - Le Fossé
+      - Les Banū Qaynuqāʿ
+      en:
+      - Badr
+      - Uhud
+      - The Trench
+      - The Banu Qaynuqa'
+      id:
+      - Badar
+      - Uhud
+      - Khandaq
+      - Bani Qainuqa'
+  - block: 0
+    question:
+      ar: كم جرحا وجد فيه؟
+      fr: Combien de blessures trouva-t-on sur lui ?
+      en: How many wounds were found on him?
+      id: Berapa luka yang didapati padanya?
+    options:
+      ar:
+      - بضع وثمانون
+      - ثلاثة
+      - عشرون
+      - واحد
+      fr:
+      - Plus de quatre-vingts
+      - Trois
+      - Vingt
+      - Une seule
+      en:
+      - Eighty-odd
+      - Three
+      - Twenty
+      - Only one
+      id:
+      - Delapan puluh lebih
+      - Tiga
+      - Dua puluh
+      - Hanya satu
+  - block: 0
+    question:
+      ar: ماذا قال سعد بن معاذ عن عمل أنس بن النضر؟
+      fr: Que dit Saʿd ibn Muʿādh de ce que fit Anas ibn an-Naḍr ?
+      en: What did Sa'd ibn Mu'adh say of what Anas ibn an-Nadr did?
+      id: Apa kata Sa'd bin Mu'adz tentang perbuatan Anas bin an-Nadhr?
+    options:
+      ar:
+      - لم أستطع أن أصنع ما صنع
+      - كنت أشد منه
+      - نهيته عن ذلك
+      - لم أره
+      fr:
+      - « Je n'ai pu faire ce qu'il a fait »
+      - « J'ai fait plus que lui »
+      - « Je le lui avais interdit »
+      - « Je ne l'ai pas vu »
+      en:
+      - '"I was not able to do what he did"'
+      - '"I did more than he"'
+      - '"I had forbidden him that"'
+      - '"I did not see him"'
+      id:
+      - '"Aku tidak sanggup melakukan apa yang ia lakukan"'
+      - '"Aku berbuat lebih darinya"'
+      - '"Aku telah melarangnya"'
+      - '"Aku tidak melihatnya"'
+- id: blessures.05
+  title:
+    ar: مقتل أبي بن خلف
+    fr: La fin d'Ubayy ibn Khalaf
+    en: The end of Ubayy ibn Khalaf
+    id: Akhir Ubay bin Khalaf
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 32
+    quran_refs: []
+    text_ar: 'وقال أبو الأسود عن عروة بن الزبير قال كان أبىّ بن خلف أخو بنى جمح قد حلف وهو بمكة ليقتلن رسول الله ﷺ. فلما بلغت رسول الله ﷺ حلفته قال: بل أنا أقتله ان شاء الله. فلما كان يوم أحد أقبل أبى في الحديد مقنعا وهو يقول: لا نجوت إن نجا محمد. فحمل على رسول الله ﷺ يريد قتله، فاستقبله مصعب بن عمير أخو بنى عبد الدار يقي رسول الله ﷺ بنفسه فقتل مصعب بن عمير وأبصر رسول الله ﷺ ترقوة أبىّ بن خلف من فرجة بين سابغة الدرع والبيضة فطعنه فيها بالحربة فوقع الى الأرض عن فرسه ولم يخرج من طعنته دم، فأتاه أصحابه فاحتملوه وهو يخور خوار الثور فقالوا له: ما أجزعك؟ انما هو خدش. فذكر لهم قول رسول الله ﷺ أنا أقتل أبيا، ثم قال والّذي نفسي بيده لو كان هذا الّذي بى بأهل ذي المجاز لماتوا أجمعون فمات الى النار فسحقا لأصحاب السعير. وقد رواه موسى بن عقبة في مغازيه عن الزهري عن سعيد بن المسيّب نجوة.'
+    text:
+      fr: 'Abū al-Aswad rapporte de ʿUrwa ibn az-Zubayr, qui dit : Ubayy ibn Khalaf, frère des Banū Jumaḥ, avait juré, à La Mecque, de tuer le Messager d''Allah ﷺ. Quand son serment parvint au Messager d''Allah ﷺ, il dit : « C''est plutôt moi qui le tuerai, si Allah le veut. » Quand ce fut le jour d''Uḥud, Ubayy s''avança, couvert de fer, masqué, en disant : « Que je ne sois pas sauvé si Muḥammad est sauvé ! » Il chargea le Messager d''Allah ﷺ pour le tuer. Muṣʿab ibn ʿUmayr, frère des Banū ʿAbd ad-Dār, lui fit face, protégeant de sa personne le Messager d''Allah ﷺ, et Muṣʿab ibn ʿUmayr fut tué. Le Messager d''Allah ﷺ aperçut la clavicule d''Ubayy ibn Khalaf, par une ouverture entre la maille de la cuirasse et le casque, et l''y frappa du javelot. Il tomba à terre de son cheval, et il ne sortit pas de sang de sa blessure. Ses compagnons vinrent à lui et le portèrent, tandis qu''il mugissait comme mugit le taureau. Ils lui dirent : « Comme tu t''effraies ! Ce n''est qu''une égratignure. » Il leur mentionna la parole du Messager d''Allah ﷺ : « Je tuerai Ubayy. » Puis il dit : « Par Celui qui tient mon âme en Sa main, si ce que j''ai atteignait les gens de Dhū al-Majāz, ils mourraient tous. » Il mourut, vers le Feu : loin d''ici les gens de la Fournaise ! Mūsā ibn ʿUqba le rapporte dans ses Maghāzī, avec sa chaîne, de Saʿīd ibn al-Musayyab, de façon semblable [le texte porte « najwa », lire : naḥwahu].'
+      en: 'Abu al-Aswad reported from ''Urwa ibn az-Zubayr, who said: Ubayy ibn Khalaf, the brother of the Banu Jumah, had sworn while in Mecca to kill the Messenger of Allah ﷺ. When his oath reached the Messenger of Allah ﷺ, he said: "Rather it is I who will kill him, if Allah wills." When it was the day of Uhud, Ubayy came forward clad in iron, with his face covered, saying: "May I not be saved if Muhammad is saved!" He charged the Messenger of Allah ﷺ wanting to kill him. Mus''ab ibn ''Umayr, the brother of the Banu ''Abd ad-Dar, faced him, shielding the Messenger of Allah ﷺ with himself, and Mus''ab ibn ''Umayr was killed. The Messenger of Allah ﷺ caught sight of the collarbone of Ubayy ibn Khalaf, through a gap between the coat of mail and the helmet, and thrust at it with the javelin. He fell to the ground from his horse, and no blood came out of his wound. His companions came to him and carried him, while he was bellowing as a bull bellows. They said to him: "How frightened you are! It is only a scratch." He mentioned to them the word of the Messenger of Allah ﷺ: "I will kill Ubayy." Then he said: "By the One in whose hand is my soul, if what I have were upon the people of Dhu al-Majaz, they would all die." He died, to the Fire: away with the people of the Blaze! Musa ibn ''Uqba reported it in his Maghazi, with his chain, from Sa''id ibn al-Musayyab, in like manner [the text has "najwa", read: nahwahu].'
+      id: 'Abu al-Aswad meriwayatkan dari ''Urwah bin az-Zubair, yang berkata: Ubay bin Khalaf, saudara Bani Jumah, telah bersumpah ketika di Makkah akan membunuh Rasulullah ﷺ. Ketika sumpahnya sampai kepada Rasulullah ﷺ, beliau berkata: "Justru akulah yang akan membunuhnya, insya Allah." Ketika tiba hari Uhud, Ubay maju berselubung besi, bertutup muka, seraya berkata: "Semoga aku tidak selamat jika Muhammad selamat!" Ia menyerang Rasulullah ﷺ hendak membunuhnya. Mush''ab bin ''Umair, saudara Bani ''Abd ad-Dar, menghadangnya, melindungi Rasulullah ﷺ dengan dirinya, lalu Mush''ab bin ''Umair terbunuh. Rasulullah ﷺ melihat tulang selangka Ubay bin Khalaf dari celah antara baju zirah dan topi besi, lalu menikamnya di situ dengan tombak. Ia jatuh ke tanah dari kudanya, dan tidak keluar darah dari lukanya. Teman-temannya mendatanginya dan mengangkatnya, sedang ia melenguh seperti lenguhan banteng. Mereka berkata kepadanya: "Alangkah takutnya engkau! Ini hanya goresan." Ia menyebutkan kepada mereka ucapan Rasulullah ﷺ: "Aku akan membunuh Ubay." Kemudian ia berkata: "Demi Yang jiwaku di tangan-Nya, seandainya apa yang ada padaku ini menimpa penduduk Dzu al-Majaz, niscaya mereka semua mati." Maka ia mati menuju neraka: menjauhlah penghuni neraka yang menyala! Musa bin ''Uqbah meriwayatkannya dalam kitab Maghazi-nya, dengan sanadnya, dari Sa''id bin al-Musayyab, dengan yang serupa [teks memuat "najwah", baca: nahwahu].'
+  - kind: text
+    folded: false
+    page: 32
+    quran_refs: []
+    text_ar: 'وقال ابن إسحاق لما أسند رسول الله ﷺ في الشعب أدركه أبىّ بن خلف وهو يقول: لا نجوت ان نجوت. فقال القوم: يا رسول الله ﷺ في الشعب أدركه أبىّ بن خلف وهو يقول: لا نجوت ان نجوت. فقال القوم: يا رسول الله يعطف عليه رجل منا؟ فقال رسول الله ﷺ: دعوه! فلما دنا منه تناول رسول الله ﷺ الحربة من الحارث بن الصمة فقال بعض القوم كما ذكر لي فلما أخذها رسول الله ﷺ انتفض انتفاضة تطايرنا عنه تطاير الشعر عن ظهر البعير إذا انتفض، ثم استقبله رسول الله ﷺ فطعنه في عنقه طعنة تدأدأ منها عن فرسه مرارا.'
+    text:
+      fr: 'Ibn Isḥāq dit : quand le Messager d''Allah ﷺ monta dans le ravin, Ubayy ibn Khalaf le rejoignit en disant : « Que je ne sois pas sauvé si tu es sauvé ! » Les gens dirent : « Ô Messager d''Allah ﷺ [le texte répète ici la phrase précédente], un homme d''entre nous se tournera-t-il contre lui ? » Le Messager d''Allah ﷺ dit : « Laissez-le ! » Quand il s''approcha de lui, le Messager d''Allah ﷺ prit le javelot des mains d''al-Ḥārith ibn aṣ-Ṣimma. Certains des gens dirent, comme on me l''a mentionné : quand le Messager d''Allah ﷺ le prit, il se secoua d''une secousse qui nous fit nous envoler loin de lui, comme s''envolent les poils du dos du chameau quand il se secoue. Puis le Messager d''Allah ﷺ lui fit face et le frappa au cou d''un coup dont il roula plusieurs fois de son cheval.'
+      en: 'Ibn Ishaq said: when the Messenger of Allah ﷺ climbed up in the ravine, Ubayy ibn Khalaf caught up with him, saying: "May I not be saved if you are saved!" The people said: "O Messenger of Allah ﷺ [the text here repeats the previous sentence], shall a man of us turn on him?" The Messenger of Allah ﷺ said: "Leave him!" When he came near him, the Messenger of Allah ﷺ took the javelin from al-Harith ibn as-Simma. Some of the people said, as it was mentioned to me: when the Messenger of Allah ﷺ took it, he shook himself with a shake at which we flew away from him as the hair flies from the back of the camel when it shakes itself. Then the Messenger of Allah ﷺ faced him and thrust at his neck with a thrust from which he rolled off his horse several times.'
+      id: 'Ibnu Ishaq berkata: ketika Rasulullah ﷺ naik di celah gunung, Ubay bin Khalaf menyusulnya seraya berkata: "Semoga aku tidak selamat jika engkau selamat!" Orang-orang berkata: "Wahai Rasulullah ﷺ [di sini teks mengulang kalimat sebelumnya], bolehkah seorang dari kami berbalik menghadapinya?" Rasulullah ﷺ berkata: "Biarkanlah ia!" Ketika ia mendekat kepadanya, Rasulullah ﷺ mengambil tombak dari al-Harits bin ash-Shimmah. Sebagian orang berkata, sebagaimana disebutkan kepadaku: ketika Rasulullah ﷺ mengambilnya, beliau mengguncang badannya dengan guncangan yang membuat kami beterbangan darinya seperti beterbangannya bulu dari punggung unta apabila ia mengguncang badannya. Kemudian Rasulullah ﷺ menghadapinya dan menikam lehernya dengan tikaman yang karenanya ia terguling-guling dari kudanya beberapa kali.'
+  - kind: chain
+    folded: true
+    page: 32
+    quran_refs: []
+    text_ar: 'ذكر الواقدي عن يونس بن بكير عن محمد بن إسحاق عن عاصم بن عمر بن قتادة عن عبد الله ابن كعب بن مالك عن أبيه نحو ذلك. قال الواقدي وكان ابن عمر يقول: مات أبىّ بن خلف ببطن رابغ، فانى لاسير ببطن رابغ بعد هوى من الليل إذا أنا بنار تأججت فهبتها وإذا برجل يخرج منها بسلسلة يجذبها يهيجه العطش فإذا رجل يقول: لا تسقه، فإنه قتيل رسول الله ﷺ، هذا أبىّ بن خلف. وقد ثبت في الصحيحين كما تقدم من طريق عبد الرزّاق عن معمر عن همام عن أبى هريرة قال: قال رسول الله ﷺ «اشتد غضب الله على رجل يقتله رسول الله في سبيل الله» ورواه البخاري من طريق ابن جريج عن عمرو بن دينار عن عكرمة عن ابن عباس «اشتد غضب الله على من قتله رسول الله بيده في سبيل الله»'
+    text:
+      fr: 'Al-Wāqidī rapporte, avec sa chaîne, de Kaʿb ibn Mālik, quelque chose de semblable. Al-Wāqidī dit : Ibn ʿUmar disait : « Ubayy ibn Khalaf mourut au creux de Rābigh. Je marchais au creux de Rābigh, une partie de la nuit étant passée, et voici un feu qui flambait, et j''en eus crainte. Et voici un homme qui en sortait, tirant une chaîne, agité par la soif, et voici un homme qui disait : "Ne lui donne pas à boire, car c''est celui qu''a tué le Messager d''Allah ﷺ : c''est Ubayy ibn Khalaf." »
+
+
+        Il est établi dans les deux Ṣaḥīḥ, comme il a précédé, avec leur chaîne, d''Abū Hurayra, que le Messager d''Allah ﷺ dit : « La colère d''Allah est rude contre un homme que tue le Messager d''Allah dans le chemin d''Allah. » Et al-Bukhārī le rapporte, avec sa chaîne, d''Ibn ʿAbbās : « La colère d''Allah est rude contre celui que le Messager d''Allah a tué de sa main dans le chemin d''Allah. »'
+      en: 'Al-Waqidi reported, with his chain, from Ka''b ibn Malik, something like that. Al-Waqidi said: Ibn ''Umar used to say: "Ubayy ibn Khalaf died in the hollow of Rabigh. I was travelling in the hollow of Rabigh after a part of the night, when there was a fire blazing up, and I was in awe of it. And there was a man coming out of it, dragging a chain, stirred by thirst, and there was a man saying: ''Do not give him to drink, for he is the one killed by the Messenger of Allah ﷺ: this is Ubayy ibn Khalaf.''"
+
+
+        It is established in the two Sahihs, as has preceded, with their chain, from Abu Hurayra, that the Messenger of Allah ﷺ said: "Severe is the anger of Allah against a man whom the Messenger of Allah kills in the path of Allah." And al-Bukhari reported it, with his chain, from Ibn ''Abbas: "Severe is the anger of Allah against the one whom the Messenger of Allah killed with his hand in the path of Allah."'
+      id: 'Al-Waqidi meriwayatkan, dengan sanadnya, dari Ka''b bin Malik, yang serupa itu. Al-Waqidi berkata: Ibnu ''Umar biasa berkata: "Ubay bin Khalaf mati di lembah Rabigh. Aku sedang berjalan di lembah Rabigh setelah lewat sebagian malam, tiba-tiba ada api berkobar, dan aku gentar terhadapnya. Tiba-tiba ada seorang laki-laki keluar darinya menarik rantai, digelisahkan oleh dahaga, dan tiba-tiba ada seorang laki-laki berkata: ''Janganlah memberinya minum, karena ia orang yang dibunuh Rasulullah ﷺ: ini Ubay bin Khalaf.''"
+
+
+        Telah tetap dalam dua kitab Shahih, sebagaimana telah lalu, dengan sanad keduanya, dari Abu Hurairah, bahwa Rasulullah ﷺ berkata: "Sangat keras kemurkaan Allah atas orang yang dibunuh Rasulullah di jalan Allah." Dan al-Bukhari meriwayatkannya, dengan sanadnya, dari Ibnu ''Abbas: "Sangat keras kemurkaan Allah atas orang yang dibunuh Rasulullah dengan tangannya di jalan Allah."'
+  quiz:
+  - block: 0
+    question:
+      ar: من قتل أبي بن خلف؟
+      fr: Qui tua Ubayy ibn Khalaf ?
+      en: Who killed Ubayy ibn Khalaf?
+      id: Siapa yang membunuh Ubay bin Khalaf?
+    options:
+      ar:
+      - رسول الله ﷺ
+      - مصعب بن عمير
+      - علي بن أبي طالب
+      - الحارث بن الصمة
+      fr:
+      - Le Messager d'Allah ﷺ
+      - Muṣʿab ibn ʿUmayr
+      - ʿAlī ibn Abī Ṭālib
+      - Al-Ḥārith ibn aṣ-Ṣimma
+      en:
+      - The Messenger of Allah ﷺ
+      - Mus'ab ibn 'Umayr
+      - '''Ali ibn Abi Talib'
+      - Al-Harith ibn as-Simma
+      id:
+      - Rasulullah ﷺ
+      - Mush'ab bin 'Umair
+      - '''Ali bin Abi Thalib'
+      - Al-Harits bin ash-Shimmah
+  - block: 0
+    question:
+      ar: ماذا كان أبي بن خلف قد حلف بمكة؟
+      fr: Qu'avait juré Ubayy ibn Khalaf à La Mecque ?
+      en: What had Ubayy ibn Khalaf sworn in Mecca?
+      id: Apa sumpah Ubay bin Khalaf di Makkah?
+    options:
+      ar:
+      - أن يقتل رسول الله ﷺ
+      - أن يهدم الكعبة
+      - أن لا يخرج إلى أحد
+      - أن يعتق عبيده
+      fr:
+      - De tuer le Messager d'Allah ﷺ
+      - De démolir la Kaʿba
+      - De ne pas aller à Uḥud
+      - D'affranchir ses esclaves
+      en:
+      - To kill the Messenger of Allah ﷺ
+      - To tear down the Ka'ba
+      - Not to go to Uhud
+      - To free his slaves
+      id:
+      - Membunuh Rasulullah ﷺ
+      - Meruntuhkan Ka'bah
+      - Tidak keluar ke Uhud
+      - Memerdekakan budak-budaknya
+  - block: 1
+    question:
+      ar: ممن أخذ رسول الله ﷺ الحربة؟
+      fr: Des mains de qui le Messager d'Allah ﷺ prit-il le javelot ?
+      en: From whom did the Messenger of Allah ﷺ take the javelin?
+      id: Dari siapa Rasulullah ﷺ mengambil tombak?
+    options:
+      ar:
+      - من الحارث بن الصمة
+      - من الزبير
+      - من طلحة
+      - من سعد
+      fr:
+      - Al-Ḥārith ibn aṣ-Ṣimma
+      - Az-Zubayr
+      - Ṭalḥa
+      - Saʿd
+      en:
+      - Al-Harith ibn as-Simma
+      - Az-Zubayr
+      - Talha
+      - Sa'd
+      id:
+      - Al-Harits bin ash-Shimmah
+      - Az-Zubair
+      - Thalhah
+      - Sa'd
+- id: blessures.06
+  title:
+    ar: من ذكر شهداء أحد
+    fr: Se souvenir des morts d'Uḥud
+    en: Remembering the slain of Uhud
+    id: Mengenang yang gugur di Uhud
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 33
+    quran_refs: []
+    text_ar: 'وقال البخاري وقال أبو الوليد عن شعبة عن ابن المنكدر سمعت جابرا قال: لما قتل أبى جعلت أبكى وأكشف الثوب عن وجهه، فجعل أصحاب النبي ﷺ ينهونني والنبي ﷺ لم ينه، وقال النبي ﷺ لا تبكه أو ما تبكيه ما زالت الملائكة تظله بأجنحتها حتى رفع. هكذا ذكر هذا الحديث هاهنا معلقا وقد أسنده في الجنائز عن بندار عن غندر عن شعبة. ورواه مسلم والنسائي من طرق عن شعبة به وقال البخاري حدثنا عبدان أخبرنا عبد الله بن المبارك عن شعبة عن سعد بن إبراهيم عن أبيه إبراهيم أن عبد الرحمن ابن عوف أتى بطعام وكان صائما فقال قتل مصعب بن عمير وهو خير منى كفن في بردة إن غطى رأسه بدت رجلاه وإن غطى رجلاه بدا رأسه، وأراه قال وقتل حمزة هو خير منى ثم بسط لنا من الدنيا ما بسط (أو قال أعطينا من الدنيا ما أعطينا) وقد خشينا أن تكون حسناتنا عجلت لنا. ثم جعل يبكى حتى برد الطعام. انفرد به البخاري'
+    text:
+      fr: 'Al-Bukhārī rapporte, avec sa chaîne, de Jābir, qui dit : quand mon père fut tué, je me mis à pleurer et à découvrir le vêtement de son visage. Les compagnons du Prophète ﷺ me l''interdisaient, et le Prophète ﷺ ne l''interdit pas. Le Prophète ﷺ dit : « Ne le pleure pas », ou : « pourquoi le pleures-tu ? Les anges n''ont cessé de l''ombrager de leurs ailes jusqu''à ce qu''il fût élevé. » C''est ainsi qu''il a mentionné ce hadith ici, sans chaîne complète, et il l''a donné avec sa chaîne dans le livre des funérailles. Muslim et an-Nasāʾī le rapportent, avec leur chaîne.
+
+
+        Al-Bukhārī rapporte, avec sa chaîne, d''Ibrāhīm, qu''on apporta un repas à ʿAbd ar-Raḥmān ibn ʿAwf, qui jeûnait. Il dit : « Muṣʿab ibn ʿUmayr fut tué, et il était meilleur que moi ; on l''enveloppa pour linceul dans un manteau rayé : si l''on en couvrait sa tête, ses pieds paraissaient, et si l''on en couvrait ses pieds, sa tête paraissait. » Et je crois qu''il dit : « Et Ḥamza fut tué, et il était meilleur que moi. Puis nous fut étendu de ce bas monde ce qui nous fut étendu », ou il dit : « nous fut donné de ce bas monde ce qui nous fut donné, et nous avons craint que nos bonnes œuvres ne nous aient été payées d''avance. » Puis il se mit à pleurer, jusqu''à ce que le repas refroidît. Al-Bukhārī est seul à le rapporter.'
+      en: 'Al-Bukhari reported, with his chain, from Jabir, who said: when my father was killed, I began to weep and to uncover the garment from his face. The companions of the Prophet ﷺ were forbidding me, and the Prophet ﷺ did not forbid. The Prophet ﷺ said: "Do not weep for him", or: "why do you weep for him? The angels did not cease to shade him with their wings until he was raised up." So he mentioned this hadith here, without a full chain, and he gave it with its chain in the book of funerals. Muslim and an-Nasa''i reported it, with their chain.
+
+
+        Al-Bukhari reported, with his chain, from Ibrahim, that a meal was brought to ''Abd ar-Rahman ibn ''Awf, who was fasting. He said: "Mus''ab ibn ''Umayr was killed, and he was better than I; he was shrouded in a striped cloak: if it covered his head, his feet showed, and if it covered his feet, his head showed." And I think he said: "And Hamza was killed, he was better than I. Then there was spread out for us of this world what was spread out", or he said: "we were given of this world what we were given, and we have feared that our good deeds may have been paid to us in advance." Then he began to weep until the food grew cold. Al-Bukhari alone reported it.'
+      id: 'Al-Bukhari meriwayatkan, dengan sanadnya, dari Jabir, yang berkata: ketika ayahku terbunuh, aku mulai menangis dan menyingkap kain dari wajahnya. Para sahabat Nabi ﷺ melarangku, sedang Nabi ﷺ tidak melarang. Nabi ﷺ berkata: "Janganlah menangisinya", atau: "mengapa engkau menangisinya? Para malaikat terus menaunginya dengan sayap-sayap mereka hingga ia diangkat." Demikianlah ia menyebutkan hadis ini di sini tanpa sanad lengkap, dan ia membawakannya dengan sanadnya dalam kitab jenazah. Muslim dan an-Nasa''i meriwayatkannya, dengan sanad keduanya.
+
+
+        Al-Bukhari meriwayatkan, dengan sanadnya, dari Ibrahim, bahwa dihidangkan makanan kepada ''Abd ar-Rahman bin ''Auf yang sedang berpuasa. Ia berkata: "Mush''ab bin ''Umair terbunuh, dan ia lebih baik daripadaku; ia dikafani dengan selembar kain bergaris: jika kepalanya ditutup dengannya, tampaklah kedua kakinya, dan jika kedua kakinya ditutup, tampaklah kepalanya." Dan aku kira ia berkata: "Dan Hamzah terbunuh, ia lebih baik daripadaku. Kemudian dibentangkan bagi kami dari dunia apa yang dibentangkan", atau ia berkata: "kami diberi dari dunia apa yang kami diberi, dan sungguh kami khawatir kebaikan-kebaikan kami telah disegerakan bagi kami." Kemudian ia mulai menangis hingga makanan itu menjadi dingin. Al-Bukhari sendirian meriwayatkannya.'
+  - kind: text
+    folded: false
+    page: 33
+    quran_refs: []
+    text_ar: 'وقال البخاري حدثنا أحمد بن يونس حدثنا زهير حدثنا الأعمش عن شقيق عن خباب بن الأرت قال: هاجرنا مع النبي ﷺ نبتغى وجه الله فوجب أجرنا على الله فمنا من مضى أو ذهب لم يأكل من أجره شيئا كان منهم مصعب بن عمير قتل يوم أحد لم يترك إلا نمرة كنا إذا غطينا بها رأسه خرجت رجلاه وإذا غطى بها رجلاه خرج رأسه فقال لنا النبي ﷺ غطوا بها رأسه واجعلوا على رجله الإذخر. ومنا من أينعت له ثمرته فهو يهد بها. وأخرجه بقية الجماعة إلا ابن ماجة من طرق عن الأعمش به. وقال البخاري حدثنا عبيد الله بن سعيد حدثنا أبو أسامة عن هشام بن عروة عن أبيه عن عائشة قالت: لما كان يوم أحد هزم المشركون فصرخ إبليس لعنة الله عليه: أي عباد الله أخراكم. فرجعت أولاهم فاجتلدت هي وأخراهم فبصر حذيفة فإذا هو بأبيه اليمان فقال: أي عباد الله أبى أبى. قال قالت فو الله ما احتجزوا حتى قتلوه. فقال حذيفة يغفر الله لكم. قال عروة: فو الله ما زال في حذيفة بقية خير حتى لقي الله عز وجل.'
+    text:
+      fr: 'Al-Bukhārī rapporte, avec sa chaîne, de Khabbāb ibn al-Aratt, qui dit : « Nous émigrâmes avec le Prophète ﷺ, cherchant la face d''Allah, et notre récompense incomba à Allah. Parmi nous, il en est qui passèrent, ou s''en allèrent, sans avoir rien mangé de leur récompense. Parmi eux était Muṣʿab ibn ʿUmayr : il fut tué le jour d''Uḥud et ne laissa qu''un manteau de laine rayé. Quand nous en couvrions sa tête, ses pieds sortaient, et quand on en couvrait ses pieds, sa tête sortait. Le Prophète ﷺ nous dit : "Couvrez-en sa tête, et mettez de l''idhkhir sur son pied." Et parmi nous, il en est pour qui son fruit a mûri, et il le cueille. » Le reste du groupe l''a rapporté, sauf Ibn Māja, avec leur chaîne.
+
+
+        Al-Bukhārī rapporte, avec sa chaîne, de ʿĀʾisha, qui dit : quand ce fut le jour d''Uḥud, les polythéistes furent mis en déroute. Iblīs, que la malédiction d''Allah soit sur lui, cria : « Ô serviteurs d''Allah, vos derniers rangs ! » Les premiers d''entre eux se retournèrent, et ils se frappèrent, eux et les derniers. Ḥudhayfa regarda, et voici que c''était son père, al-Yamān. Il dit : « Ô serviteurs d''Allah, mon père ! Mon père ! » Elle dit : par Allah, ils ne se retinrent pas avant de l''avoir tué. Ḥudhayfa dit : « Qu''Allah vous pardonne. » ʿUrwa dit : par Allah, il ne cessa de rester en Ḥudhayfa un reste de bien, jusqu''à ce qu''il rencontrât Allah, Puissant et Majestueux.'
+      en: 'Al-Bukhari reported, with his chain, from Khabbab ibn al-Aratt, who said: "We emigrated with the Prophet ﷺ seeking the face of Allah, and our reward fell to Allah. Among us are some who passed on, or went away, without eating anything of their reward. Among them was Mus''ab ibn ''Umayr: he was killed on the day of Uhud and left only a striped woollen cloak. When we covered his head with it, his feet came out, and when his feet were covered with it, his head came out. The Prophet ﷺ said to us: ''Cover his head with it, and put idhkhir on his foot.'' And among us are some for whom their fruit has ripened, and they are gathering it." The rest of the group reported it, except Ibn Maja, with their chain.
+
+
+        Al-Bukhari reported, with his chain, from ''A''isha, who said: when it was the day of Uhud, the polytheists were routed. Iblis, may the curse of Allah be upon him, cried out: "O servants of Allah, those behind you!" The first of them turned back, and they and those behind struck one another. Hudhayfa looked, and there was his father, al-Yaman. He said: "O servants of Allah, my father! My father!" She said: by Allah, they did not hold back until they had killed him. Hudhayfa said: "May Allah forgive you." ''Urwa said: by Allah, there did not cease to be in Hudhayfa a remnant of good until he met Allah, Mighty and Majestic.'
+      id: 'Al-Bukhari meriwayatkan, dengan sanadnya, dari Khabbab bin al-Aratt, yang berkata: "Kami berhijrah bersama Nabi ﷺ mencari wajah Allah, maka pahala kami menjadi tanggungan Allah. Di antara kami ada yang telah berlalu, atau pergi, tanpa memakan sesuatu pun dari pahalanya. Di antara mereka adalah Mush''ab bin ''Umair: ia terbunuh pada hari Uhud dan tidak meninggalkan selain sehelai mantel wol bergaris. Jika kami menutup kepalanya dengannya, keluarlah kedua kakinya, dan jika kedua kakinya ditutup dengannya, keluarlah kepalanya. Nabi ﷺ berkata kepada kami: ''Tutuplah kepalanya dengannya, dan letakkanlah rumput idzkhir pada kakinya.'' Dan di antara kami ada yang buahnya telah matang baginya, dan ia memetiknya." Perawi jamaah lainnya meriwayatkannya, kecuali Ibnu Majah, dengan sanad mereka.
+
+
+        Al-Bukhari meriwayatkan, dengan sanadnya, dari ''A''isyah, yang berkata: pada hari Uhud, orang-orang musyrik dikalahkan. Iblis, laknat Allah atasnya, berteriak: "Wahai hamba-hamba Allah, barisan belakang kalian!" Maka barisan depan mereka berbalik, lalu mereka dan barisan belakang saling memukul. Hudzaifah melihat, ternyata itu ayahnya, al-Yaman. Ia berkata: "Wahai hamba-hamba Allah, ayahku! Ayahku!" Ia berkata: demi Allah, mereka tidak menahan diri hingga membunuhnya. Hudzaifah berkata: "Semoga Allah mengampuni kalian." ''Urwah berkata: demi Allah, senantiasa ada pada Hudzaifah sisa kebaikan hingga ia bertemu Allah ''Azza wa Jalla.'
+  - kind: chain
+    folded: true
+    page: 33
+    quran_refs: []
+    text_ar: قلت كان سبب ذلك أن اليمان وثابت بن وقش كانا في الآطام مع النساء لكبرهما وضعفهما فقالا انه لم يبق من آجالنا إلا ظمء حمار فنزلا ليجضرا الحرب فجاء طريقهما ناحية المشركين فأما ثابت فقتله المشركون وأما اليمان فقتله المسلمون خطأ. وتصدق حذيفة بدية أبيه على المسلمين ولم يعاتب أحدا منهم لظهور العذر في ذلك
+    text:
+      fr: 'Je dis : la cause en fut qu''al-Yamān et Thābit ibn Waqsh étaient dans les forts avec les femmes, à cause de leur vieillesse et de leur faiblesse. Ils dirent : « Il ne reste de nos termes que le temps d''une soif d''âne. » Ils descendirent pour assister [le texte porte « li-yajḍurā », lire : li-yaḥḍurā] à la guerre, et leur chemin les mena du côté des polythéistes. Quant à Thābit, les polythéistes le tuèrent ; quant à al-Yamān, les musulmans le tuèrent par erreur. Ḥudhayfa fit aumône aux musulmans du prix du sang de son père et ne fit reproche à aucun d''eux, l''excuse étant manifeste en cela.'
+      en: 'I say: the cause of that was that al-Yaman and Thabit ibn Waqsh were in the forts with the women, because of their old age and their weakness. They said: "There is left of our terms only the time of a donkey''s thirst." They went down to be present [the text has "li-yajdura", read: li-yahdura] at the war, and their road came by the side of the polytheists. As for Thabit, the polytheists killed him; as for al-Yaman, the Muslims killed him by mistake. Hudhayfa gave the blood money of his father as charity to the Muslims and did not reproach any of them, the excuse in that being clear.'
+      id: 'Aku berkata: sebabnya ialah bahwa al-Yaman dan Tsabit bin Waqsy berada di benteng-benteng bersama para perempuan karena usia tua dan kelemahan keduanya. Keduanya berkata: "Tidak tersisa dari ajal kita kecuali selama dahaga seekor keledai." Maka keduanya turun untuk menghadiri [teks memuat "li-yajdhura", baca: li-yahdhura] perang, dan jalan mereka datang dari arah orang-orang musyrik. Adapun Tsabit, orang-orang musyrik membunuhnya; adapun al-Yaman, kaum muslimin membunuhnya karena keliru. Hudzaifah menyedekahkan diat ayahnya kepada kaum muslimin dan tidak mencela seorang pun dari mereka, karena jelasnya uzur dalam hal itu.'
+  quiz:
+  - block: 0
+    question:
+      ar: بم كانت الملائكة تظل والد جابر؟
+      fr: Avec quoi les anges ombrageaient-ils le père de Jābir ?
+      en: With what did the angels shade Jabir's father?
+      id: Dengan apa para malaikat menaungi ayah Jabir?
+    options:
+      ar:
+      - بأجنحتها
+      - بسحابة
+      - بشجرة
+      - بثوب
+      fr:
+      - Leurs ailes
+      - Un nuage
+      - Un arbre
+      - Un vêtement
+      en:
+      - Their wings
+      - A cloud
+      - A tree
+      - A garment
+      id:
+      - Sayap-sayap mereka
+      - Awan
+      - Pohon
+      - Kain
+  - block: 1
+    question:
+      ar: ماذا جعلوا على رجل مصعب بن عمير حين كفن؟
+      fr: Que mit-on sur le pied de Muṣʿab ibn ʿUmayr, dans son linceul ?
+      en: What was put on the foot of Mus'ab ibn 'Umayr when he was shrouded?
+      id: Apa yang diletakkan pada kaki Mush'ab bin 'Umair ketika dikafani?
+    options:
+      ar:
+      - الإذخر
+      - الرمل
+      - سعف النخل
+      - جلد شاة
+      fr:
+      - De l'idhkhir
+      - Du sable
+      - Des palmes
+      - Une peau de mouton
+      en:
+      - Idhkhir
+      - Sand
+      - Palm leaves
+      - A sheepskin
+      id:
+      - Rumput idzkhir
+      - Pasir
+      - Pelepah kurma
+      - Kulit domba
+  - block: 1
+    question:
+      ar: ماذا قال حذيفة للمسلمين الذين قتلوا أباه خطأ؟
+      fr: Que dit Ḥudhayfa aux musulmans qui avaient tué son père par erreur ?
+      en: What did Hudhayfa say to the Muslims who had killed his father by mistake?
+      id: Apa yang dikatakan Hudzaifah kepada kaum muslimin yang membunuh ayahnya karena keliru?
+    options:
+      ar:
+      - يغفر الله لكم
+      - أريد ديته
+      - لا أكلمكم أبدا
+      - سأقتل به رجلا
+      fr:
+      - « Qu'Allah vous pardonne »
+      - « Je veux le prix du sang »
+      - « Je ne vous parlerai plus jamais »
+      - « J'en tuerai un pour lui »
+      en:
+      - '"May Allah forgive you"'
+      - '"I want his blood money"'
+      - '"I will never speak to you"'
+      - '"I will kill a man for him"'
+      id:
+      - '"Semoga Allah mengampuni kalian"'
+      - '"Aku menginginkan diatnya"'
+      - '"Aku tidak akan bicara dengan kalian"'
+      - '"Aku akan membunuh seorang karenanya"'
+- id: blessures.07
+  title:
+    ar: عين قتادة وأم عمارة
+    fr: L'œil de Qatāda et Umm ʿUmāra
+    en: The eye of Qatada and Umm 'Umara
+    id: Mata Qatadah dan Ummu 'Umarah
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 33
+    quran_refs: []
+    text_ar: '§فصل§ قال ابن إسحاق: وأصيب يومئذ عين قتادة بن النعمان حتى. سقطت على وجنته فردها رسول الله ﷺ بيده فكانت أحسن عينيه وأحدّهما. وفي الحديث عن جابر بن عبد الله أن قتادة بن النعمان أصيبت عينه يوم أحد حتى سالت على خده فردها رسول الله ﷺ مكانها فكانت أحسن عينيه وأحدهما وكانت لا تريد إذا رمدت الأخرى.'
+    text:
+      fr: '§Section§
+
+
+        Ibn Isḥāq dit : ce jour-là fut atteint l''œil de Qatāda ibn an-Nuʿmān, au point de tomber sur sa pommette. Le Messager d''Allah ﷺ le remit de sa main, et il fut le plus beau de ses deux yeux et le plus perçant. Et dans le hadith de Jābir ibn ʿAbd Allāh : l''œil de Qatāda ibn an-Nuʿmān fut atteint le jour d''Uḥud, au point de couler sur sa joue. Le Messager d''Allah ﷺ le remit à sa place, et il fut le plus beau de ses deux yeux et le plus perçant, et il n''était pas malade [le texte porte « lā turīdu », lire : lā tarmadu] quand l''autre l''était.'
+      en: '§Section§
+
+
+        Ibn Ishaq said: that day the eye of Qatada ibn an-Nu''man was hit, until it fell on his cheek. The Messenger of Allah ﷺ put it back with his hand, and it was the finer of his two eyes and the keener. And in the hadith from Jabir ibn ''Abd Allah: the eye of Qatada ibn an-Nu''man was hit on the day of Uhud, until it ran down on his cheek. The Messenger of Allah ﷺ put it back in its place, and it was the finer of his two eyes and the keener, and it would not be sore [the text has "la turidu", read: la tarmadu] when the other was sore.'
+      id: '§Pasal§
+
+
+        Ibnu Ishaq berkata: pada hari itu mata Qatadah bin an-Nu''man terkena hingga jatuh ke pipinya. Rasulullah ﷺ mengembalikannya dengan tangannya, dan jadilah ia yang paling bagus dari kedua matanya dan yang paling tajam. Dan dalam hadis dari Jabir bin ''Abdullah: mata Qatadah bin an-Nu''man terkena pada hari Uhud hingga menjulur ke pipinya. Rasulullah ﷺ mengembalikannya ke tempatnya, dan jadilah ia yang paling bagus dari kedua matanya dan yang paling tajam, dan ia tidak sakit [teks memuat "la turidu", baca: la tarmadu] apabila mata yang lain sakit.'
+  - kind: chain
+    folded: true
+    page: 34
+    quran_refs: []
+    text_ar: 'وروى الدارقطنيّ باسناد غريب عن مالك عن محمد بن عبد الله بن أبى صعصعة عن أبيه عن أبى سعيد عن أخيه قتادة ابن النعمان قال: أصيبت عيناي يوم أحد فسقطتا على وجنتي فأتيت بهما رسول الله ﷺ فأعادهما مكانهما وبصق فيهما فعادتا تبرقان. والمشهور الأول أنه أصيبت عينه الواحدة. ولهذا لما وفد ولده على عمر بن عبد العزيز قال له: من أنت؟ فقال له مرتجلا: أنا ابن الّذي سالت على الخد عينه / فردت بكف المصطفى أحسن الرد فعادت كما كانت لأول أمرها / فيا حسنها عينا ويا حسن ما خد فقال عمر بن عبد العزيز عند ذلك: تلك المكارم لا قعبان من لبن / شيبا بماء فعادا بعد أبوالا ثم وصله فأحسن جائزته رضي الله عنه'
+    text:
+      fr: 'Ad-Dāraquṭnī rapporte, avec une chaîne gharīb, d''après Abū Saʿīd, d''après son frère Qatāda ibn an-Nuʿmān, qui dit : « Mes deux yeux furent atteints le jour d''Uḥud et tombèrent sur mes pommettes. Je les apportai au Messager d''Allah ﷺ ; il les remit à leur place et y mit de sa salive, et ils redevinrent brillants. » L''avis connu est le premier : c''est un seul de ses yeux qui fut atteint. C''est pourquoi, quand son fils vint en délégation auprès de ʿUmar ibn ʿAbd al-ʿAzīz, celui-ci lui dit : « Qui es-tu ? » Il lui dit, en improvisant :
+
+
+        Je suis le fils de celui dont l''œil a coulé sur la joue / et fut remis, par la paume de l''Élu, de la plus belle façon.
+
+
+        Il redevint comme il était en son premier état : / ô le bel œil, ô la belle joue !
+
+
+        ʿUmar ibn ʿAbd al-ʿAzīz dit alors :
+
+
+        Voilà les nobles actions, et non deux bols de lait / mêlé d''eau, et devenu ensuite de l''urine !
+
+
+        Puis il lui fit un don et le récompensa largement, qu''Allah l''agrée.'
+      en: 'Ad-Daraqutni reported, with a gharib chain, from Abu Sa''id, from his brother Qatada ibn an-Nu''man, who said: "My two eyes were hit on the day of Uhud and fell on my cheeks. I brought them to the Messenger of Allah ﷺ; he put them back in their place and put some of his saliva in them, and they became bright again." The well-known view is the first, that only one of his eyes was hit. That is why, when his son came in a delegation to ''Umar ibn ''Abd al-''Aziz, he said to him: "Who are you?" He said to him, improvising:
+
+
+        I am the son of the one whose eye ran down on the cheek / and was put back, by the palm of the Chosen One, in the finest way.
+
+
+        It became again as it was in its first state: / O what a fine eye, O what a fine cheek!
+
+
+        ''Umar ibn ''Abd al-''Aziz said at that:
+
+
+        Those are the noble deeds, not two bowls of milk / mixed with water, that afterwards turned to urine!
+
+
+        Then he gave him a gift and rewarded him well, may Allah be pleased with him.'
+      id: 'Ad-Daraquthni meriwayatkan, dengan sanad gharib, dari Abu Sa''id, dari saudaranya Qatadah bin an-Nu''man, yang berkata: "Kedua mataku terkena pada hari Uhud dan jatuh ke kedua pipiku. Aku membawanya kepada Rasulullah ﷺ; beliau mengembalikannya ke tempatnya dan meludahinya, lalu keduanya kembali bersinar." Yang masyhur adalah yang pertama, bahwa hanya satu matanya yang terkena. Karena itulah, ketika anaknya datang dalam delegasi kepada ''Umar bin ''Abd al-''Aziz, ia berkata kepadanya: "Siapa engkau?" Ia menjawabnya dengan spontan:
+
+
+        Aku putra orang yang matanya menjulur di pipinya / lalu dikembalikan oleh telapak tangan al-Mushthafa dengan sebaik-baiknya.
+
+
+        Maka ia kembali seperti keadaannya semula: / alangkah indahnya mata itu, alangkah indahnya pipi itu!
+
+
+        ''Umar bin ''Abd al-''Aziz ketika itu berkata:
+
+
+        Itulah kemuliaan-kemuliaan, bukan dua mangkuk susu / yang dicampur air, lalu kemudian menjadi air kencing!
+
+
+        Kemudian ia memberinya hadiah dan membalasnya dengan baik, semoga Allah meridainya.'
+  - kind: text
+    folded: false
+    page: 34
+    quran_refs: []
+    text_ar: '§فصل§ قال ابن هشام: وقاتلت أم عمارة نسيبة بنت كعب المازنية يوم أحد فذكر سعيد ابن أبى زيد الأنصاري أن أم سعد بنت سعد بن الربيع كانت تقول دخلت على أم عمارة فقلت لها يا خالة أخبرينى خبرك فقالت خرجت أول النهار انظر ما يصنع الناس ومعى سقاء فيه ماء فانتهيت الى رسول الله ﷺ وهو في أصحابه والدولة والريح للمسلمين فلما انهزم المسلمون انحزت الى رسول الله ﷺ فقمت أباشر القتال وأذبّ عنه بالسيف وأرمى عن القوس حتى خلصت الجراح الى. قالت فرأيت على عاتقها جرحا أجوف له غور فقلت لها من أصابك بهذا قالت ابن قمئة أقمأه الله، لما ولى الناس عن رسول الله ﷺ أقبل يقول دلوني على محمد لا نجوت ان نجا فاعترضت له أنا ومصعب بن عمير وأناس ممن ثبت مع رسول الله ﷺ فضربني هذه الضربة. ولقد ضربته على ذلك ضربات ولكن عدو الله كانت عليه درعان.'
+    text:
+      fr: '§Section§
+
+
+        Ibn Hishām dit : Umm ʿUmāra Nusayba bint Kaʿb al-Māziniyya combattit le jour d''Uḥud. Saʿīd ibn Abī Zayd al-Anṣārī a mentionné qu''Umm Saʿd bint Saʿd ibn ar-Rabīʿ disait : j''entrai chez Umm ʿUmāra et lui dis : « Ô ma tante, raconte-moi ton histoire. » Elle dit : « Je sortis au début du jour pour regarder ce que faisaient les gens, avec une outre où il y avait de l''eau. Je parvins au Messager d''Allah ﷺ, qui était parmi ses compagnons ; l''avantage et le vent étaient aux musulmans. Quand les musulmans furent mis en déroute, je me rangeai auprès du Messager d''Allah ﷺ. Je me mis à combattre, à le défendre du sabre et à tirer de l''arc, jusqu''à ce que les blessures m''atteignissent. »
+
+
+        Elle dit : je vis sur son épaule une blessure creuse et profonde. Je lui dis : « Qui t''a fait cela ? » Elle dit : « Ibn Qamiʾa, qu''Allah l''abaisse ! Quand les gens se détournèrent du Messager d''Allah ﷺ, il s''avança en disant : "Montrez-moi Muḥammad ; que je ne sois pas sauvé s''il est sauvé !" Je lui barrai le chemin, avec Muṣʿab ibn ʿUmayr et des gens qui avaient tenu avec le Messager d''Allah ﷺ. Il me frappa de ce coup. Je lui portai pour cela des coups, mais l''ennemi d''Allah avait sur lui deux cuirasses. »'
+      en: '§Section§
+
+
+        Ibn Hisham said: Umm ''Umara Nusayba bint Ka''b al-Maziniyya fought on the day of Uhud. Sa''id ibn Abi Zayd al-Ansari mentioned that Umm Sa''d bint Sa''d ibn ar-Rabi'' used to say: I went in to Umm ''Umara and said to her: "O aunt, tell me your story." She said: "I went out at the start of the day to see what the people were doing, and I had with me a waterskin with water in it. I reached the Messenger of Allah ﷺ, who was among his companions; the upper hand and the wind were with the Muslims. When the Muslims were routed, I drew near to the Messenger of Allah ﷺ. I set about fighting, defending him with the sword and shooting with the bow, until the wounds reached me."
+
+
+        She said: I saw on her shoulder a hollow, deep wound. I said to her: "Who did this to you?" She said: "Ibn Qami''a, may Allah bring him low! When the people turned away from the Messenger of Allah ﷺ, he came forward saying: ''Show me Muhammad; may I not be saved if he is saved!'' I barred his way, I and Mus''ab ibn ''Umayr and some people of those who stood firm with the Messenger of Allah ﷺ. He struck me this blow. I struck him blows for that, but the enemy of Allah had two coats of mail on."'
+      id: '§Pasal§
+
+
+        Ibnu Hisyam berkata: Ummu ''Umarah Nusaibah binti Ka''b al-Maziniyyah berperang pada hari Uhud. Sa''id bin Abi Zaid al-Anshari menyebutkan bahwa Ummu Sa''d binti Sa''d bin ar-Rabi'' biasa berkata: aku masuk menemui Ummu ''Umarah dan berkata kepadanya: "Wahai bibi, ceritakanlah kisahmu kepadaku." Ia berkata: "Aku keluar pada awal siang untuk melihat apa yang dilakukan orang-orang, dan aku membawa kantong berisi air. Aku sampai kepada Rasulullah ﷺ yang berada di tengah para sahabatnya; keunggulan dan angin berada pada kaum muslimin. Ketika kaum muslimin kalah, aku bergabung kepada Rasulullah ﷺ. Aku mulai berperang, membelanya dengan pedang, dan memanah dengan busur, hingga luka-luka mencapaiku."
+
+
+        Ia berkata: aku melihat di bahunya luka yang berlubang dan dalam. Aku berkata kepadanya: "Siapa yang menimpakan ini kepadamu?" Ia berkata: "Ibnu Qami''ah, semoga Allah menghinakannya! Ketika orang-orang berpaling dari Rasulullah ﷺ, ia maju seraya berkata: ''Tunjukkanlah aku kepada Muhammad; semoga aku tidak selamat jika ia selamat!'' Maka aku menghadangnya, aku dan Mush''ab bin ''Umair dan beberapa orang yang bertahan bersama Rasulullah ﷺ. Ia memukulku dengan pukulan ini. Aku pun memukulnya beberapa pukulan karena itu, tetapi musuh Allah itu mengenakan dua baju zirah."'
+  - kind: text
+    folded: false
+    page: 34
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق وترس أبو دجانة دون رسول الله ﷺ بنفسه يقع النبل في ظهره وهو منحن عليه حتى كثر فيه النبل. قال ابن إسحاق وحدثني عاصم بن عمر بن قتادة ان رسول الله ﷺ رمى عن قوسه حتى اندقت سيتها فأخذها قتادة بن النعمان فكانت عنده. قال ابن إسحاق وحدثني القاسم بن عبد الرحمن بن رافع أخو بنى عدي بن النجار قال: انتهى أنس بن النضر عم أنس بن مالك الى عمر بن الخطاب وطلحة بن عبيد الله في رجال من المهاجرين والأنصار وقد ألقوا بأيديهم فقال فما يجلسكم قالوا قتل رسول الله ﷺ قال فما تصنعون بالحياة بعده قوموا فموتوا على ما مات عليه رسول الله ﷺ. ثم استقبل القوم فقاتل حتى قتل وبه سمى أنس بن مالك. فحدثني حميد الطويل عن أنس بن مالك قال: لقد وجدنا بأنس بن النضر يومئذ سبعين ضربة فما عرفه الا أخته، عرفته ببنانه. قال ابن هشام: وحدثني بعض أهل العلم ان عبد الرحمن بن عوف أصيب فوه يومئذ فهتم وجرح عشرين جراحة أو أكثر أصابه بعضها في رجله فعرج'
+    text:
+      fr: 'Ibn Isḥāq dit : Abū Dujāna fit de lui-même un bouclier devant le Messager d''Allah ﷺ : les flèches tombaient dans son dos, alors qu''il était penché sur lui, au point qu''il y eut beaucoup de flèches en lui. Ibn Isḥāq rapporte de ʿĀṣim ibn ʿUmar ibn Qatāda que le Messager d''Allah ﷺ tira avec son arc jusqu''à ce que son extrémité se brisât. Qatāda ibn an-Nuʿmān le prit, et il resta chez lui.
+
+
+        Ibn Isḥāq rapporte d''al-Qāsim ibn ʿAbd ar-Raḥmān ibn Rāfiʿ, frère des Banū ʿAdī ibn an-Najjār, qui dit : Anas ibn an-Naḍr, l''oncle paternel d''Anas ibn Mālik, parvint à ʿUmar ibn al-Khaṭṭāb et à Ṭalḥa ibn ʿUbayd Allāh, parmi des hommes des émigrés et des Anṣār, qui avaient baissé les bras. Il dit : « Qu''est-ce qui vous fait rester assis ? » Ils dirent : « Le Messager d''Allah ﷺ a été tué. » Il dit : « Et que ferez-vous de la vie après lui ? Levez-vous, et mourez pour ce pour quoi est mort le Messager d''Allah ﷺ. » Puis il fit face à ces gens et combattit jusqu''à être tué. C''est de lui qu''Anas ibn Mālik porte le nom. Ḥumayd aṭ-Ṭawīl m''a rapporté d''Anas ibn Mālik, qui dit : nous trouvâmes ce jour-là sur Anas ibn an-Naḍr soixante-dix coups, et personne ne le reconnut, sauf sa sœur, qui le reconnut au bout de ses doigts.
+
+
+        Ibn Hishām dit : un des gens de science m''a rapporté que ʿAbd ar-Raḥmān ibn ʿAwf fut atteint à la bouche ce jour-là : ses dents de devant furent brisées, et il reçut vingt blessures ou plus, dont certaines au pied, et il devint boiteux.'
+      en: 'Ibn Ishaq said: Abu Dujana made of himself a shield before the Messenger of Allah ﷺ: the arrows fell into his back while he was bent over him, until there were many arrows in him. Ibn Ishaq reported from ''Asim ibn ''Umar ibn Qatada that the Messenger of Allah ﷺ shot with his bow until its end broke. Qatada ibn an-Nu''man took it, and it stayed with him.
+
+
+        Ibn Ishaq reported from al-Qasim ibn ''Abd ar-Rahman ibn Rafi'', the brother of the Banu ''Adi ibn an-Najjar, who said: Anas ibn an-Nadr, the paternal uncle of Anas ibn Malik, reached ''Umar ibn al-Khattab and Talha ibn ''Ubayd Allah among men of the emigrants and the Ansar who had given up. He said: "What makes you sit?" They said: "The Messenger of Allah ﷺ has been killed." He said: "And what will you do with life after him? Get up, and die for what the Messenger of Allah ﷺ died for." Then he faced the people and fought until he was killed. It is after him that Anas ibn Malik was named. Humayd at-Tawil reported to me from Anas ibn Malik, who said: we found on Anas ibn an-Nadr that day seventy blows, and no one recognised him except his sister, who recognised him by his fingertips.
+
+
+        Ibn Hisham said: one of the people of knowledge reported to me that ''Abd ar-Rahman ibn ''Awf was hit in his mouth that day: his front teeth were broken, and he received twenty wounds or more, some of which hit him in his foot, and he became lame.'
+      id: 'Ibnu Ishaq berkata: Abu Dujanah menjadikan dirinya perisai di depan Rasulullah ﷺ: anak-anak panah jatuh di punggungnya sedang ia membungkuk di atas beliau, hingga banyak anak panah padanya. Ibnu Ishaq meriwayatkan dari ''Ashim bin ''Umar bin Qatadah bahwa Rasulullah ﷺ memanah dengan busurnya hingga ujungnya patah. Qatadah bin an-Nu''man mengambilnya, dan busur itu tetap ada padanya.
+
+
+        Ibnu Ishaq meriwayatkan dari al-Qasim bin ''Abd ar-Rahman bin Rafi'', saudara Bani ''Adi bin an-Najjar, yang berkata: Anas bin an-Nadhr, paman Anas bin Malik, sampai kepada ''Umar bin al-Khaththab dan Thalhah bin ''Ubaidullah di antara beberapa laki-laki Muhajirin dan Anshar yang telah berpangku tangan. Ia berkata: "Apa yang membuat kalian duduk?" Mereka berkata: "Rasulullah ﷺ telah terbunuh." Ia berkata: "Lalu apa yang akan kalian perbuat dengan hidup sesudahnya? Bangkitlah, dan matilah demi apa yang karenanya Rasulullah ﷺ mati." Kemudian ia menghadapi kaum itu dan berperang hingga terbunuh. Dengan namanyalah Anas bin Malik dinamai. Humaid ath-Thawil menceritakan kepadaku dari Anas bin Malik, yang berkata: kami mendapati pada Anas bin an-Nadhr pada hari itu tujuh puluh pukulan, dan tidak ada yang mengenalinya kecuali saudarinya, yang mengenalinya dari ujung jarinya.
+
+
+        Ibnu Hisyam berkata: sebagian ahli ilmu menceritakan kepadaku bahwa ''Abd ar-Rahman bin ''Auf terkena mulutnya pada hari itu: gigi serinya patah, dan ia terluka dua puluh luka atau lebih, sebagian mengenai kakinya, lalu ia menjadi pincang.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا أصاب قتادة بن النعمان يوم أحد؟
+      fr: Qu'arriva-t-il à Qatāda ibn an-Nuʿmān le jour d'Uḥud ?
+      en: What happened to Qatada ibn an-Nu'man on the day of Uhud?
+      id: Apa yang menimpa Qatadah bin an-Nu'man pada hari Uhud?
+    options:
+      ar:
+      - سقطت عينه فردها رسول الله ﷺ
+      - قطعت يده
+      - كسرت رجله
+      - أسره المشركون
+      fr:
+      - Son œil tomba, et le Messager d'Allah ﷺ le remit
+      - Sa main fut coupée
+      - Son pied fut brisé
+      - Les polythéistes le prirent
+      en:
+      - His eye fell out, and the Messenger of Allah ﷺ put it back
+      - His hand was cut off
+      - His foot was broken
+      - The polytheists captured him
+      id:
+      - Matanya jatuh lalu Rasulullah ﷺ mengembalikannya
+      - Tangannya terpotong
+      - Kakinya patah
+      - Orang-orang musyrik menawannya
+  - block: 2
+    question:
+      ar: من المرأة التي قاتلت بالسيف عن رسول الله ﷺ؟
+      fr: Quelle femme défendit du sabre le Messager d'Allah ﷺ ?
+      en: Which woman defended the Messenger of Allah ﷺ with the sword?
+      id: Perempuan mana yang membela Rasulullah ﷺ dengan pedang?
+    options:
+      ar:
+      - أم عمارة نسيبة بنت كعب
+      - أم سليم
+      - الربيع بنت النضر
+      - أم سعد بنت سعد
+      fr:
+      - Umm ʿUmāra Nusayba bint Kaʿb
+      - Umm Sulaym
+      - Ar-Rubayyiʿ bint an-Naḍr
+      - Umm Saʿd bint Saʿd
+      en:
+      - Umm 'Umara Nusayba bint Ka'b
+      - Umm Sulaym
+      - Ar-Rubayyi' bint an-Nadr
+      - Umm Sa'd bint Sa'd
+      id:
+      - Ummu 'Umarah Nusaibah binti Ka'b
+      - Ummu Sulaim
+      - Ar-Rubayyi' binti an-Nadhr
+      - Ummu Sa'd binti Sa'd
+  - block: 3
+    question:
+      ar: من جعل ظهره ترسا دون رسول الله ﷺ؟
+      fr: Qui fit de son dos un bouclier devant le Messager d'Allah ﷺ ?
+      en: Who made his back a shield before the Messenger of Allah ﷺ?
+      id: Siapa yang menjadikan punggungnya perisai di depan Rasulullah ﷺ?
+    options:
+      ar:
+      - أبو دجانة
+      - سعد بن معاذ
+      - كعب بن مالك
+      - عمر
+      fr:
+      - Abū Dujāna
+      - Saʿd ibn Muʿādh
+      - Kaʿb ibn Mālik
+      - ʿUmar
+      en:
+      - Abu Dujana
+      - Sa'd ibn Mu'adh
+      - Ka'b ibn Malik
+      - '''Umar'
+      id:
+      - Abu Dujanah
+      - Sa'd bin Mu'adz
+      - Ka'b bin Malik
+      - '''Umar'
+- id: blessures.08
+  title:
+    ar: هذا رسول الله ﷺ
+    fr: « Voici le Messager d'Allah ﷺ ! »
+    en: '"This is the Messenger of Allah ﷺ!"'
+    id: '"Ini Rasulullah ﷺ!"'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 35
+    quran_refs: []
+    text_ar: '§فصل§ قال ابن إسحاق: وكان أول من عرف رسول الله ﷺ بعد الهزيمة وقول الناس قتل رسول الله ﷺ كما ذكر لي الزهري - كعب بن مالك قال: رأيت عينيه تزهران من تحت المغفر فناديت بأعلى صوتي: يا معشر المسلمين أبشروا هذا رسول الله ﷺ. فأشار رسول الله ﷺ أن أنصت. قال ابن إسحاق فلما عرف المسلمون رسول الله ﷺ نهضوا به ونهض معهم نحو الشعب معه أبو بكر الصديق وعمر بن الخطاب وعلى بن أبى طالب وطلحة بن عبيد الله والزبير بن العوام والحارث بن الصمة ورهط من المسلمين فلما أسند رسول الله ﷺ في الشعب أدركه أبىّ بن خلف (فذكر قتله عليه السلام أبيا كما تقدم)'
+    text:
+      fr: '§Section§
+
+
+        Ibn Isḥāq dit : le premier qui reconnut le Messager d''Allah ﷺ après la déroute, et après que les gens eurent dit : « Le Messager d''Allah ﷺ a été tué », comme me l''a mentionné az-Zuhrī, fut Kaʿb ibn Mālik. Il dit : « Je vis ses yeux briller sous le casque, et j''appelai de ma voix la plus haute : "Ô assemblée des musulmans, réjouissez-vous ! Voici le Messager d''Allah ﷺ !" Le Messager d''Allah ﷺ me fit signe de me taire. »
+
+
+        Ibn Isḥāq dit : quand les musulmans reconnurent le Messager d''Allah ﷺ, ils se levèrent avec lui, et il se leva avec eux vers le ravin. Avec lui étaient Abū Bakr aṣ-Ṣiddīq, ʿUmar ibn al-Khaṭṭāb, ʿAlī ibn Abī Ṭālib, Ṭalḥa ibn ʿUbayd Allāh, az-Zubayr ibn al-ʿAwwām, al-Ḥārith ibn aṣ-Ṣimma et un groupe des musulmans. Quand le Messager d''Allah ﷺ monta dans le ravin, Ubayy ibn Khalaf le rejoignit (et il mentionna qu''il tua Ubayy, sur lui la paix, comme il a précédé).'
+      en: '§Section§
+
+
+        Ibn Ishaq said: the first who recognised the Messenger of Allah ﷺ after the rout, and after the people had said: "The Messenger of Allah ﷺ has been killed", as az-Zuhri mentioned to me, was Ka''b ibn Malik. He said: "I saw his eyes shining from under the helmet, and I called out at the top of my voice: ''O assembly of Muslims, rejoice! This is the Messenger of Allah ﷺ!'' The Messenger of Allah ﷺ made a sign to me to be silent."
+
+
+        Ibn Ishaq said: when the Muslims recognised the Messenger of Allah ﷺ, they rose with him, and he rose with them toward the ravine. With him were Abu Bakr as-Siddiq, ''Umar ibn al-Khattab, ''Ali ibn Abi Talib, Talha ibn ''Ubayd Allah, az-Zubayr ibn al-''Awwam, al-Harith ibn as-Simma and a group of the Muslims. When the Messenger of Allah ﷺ climbed up in the ravine, Ubayy ibn Khalaf caught up with him (and he mentioned his killing of Ubayy, peace be upon him, as has preceded).'
+      id: '§Pasal§
+
+
+        Ibnu Ishaq berkata: orang pertama yang mengenali Rasulullah ﷺ setelah kekalahan, dan setelah orang-orang berkata: "Rasulullah ﷺ telah terbunuh", sebagaimana disebutkan az-Zuhri kepadaku, adalah Ka''b bin Malik. Ia berkata: "Aku melihat kedua matanya bersinar dari bawah topi besi, lalu aku berseru sekeras suaraku: ''Wahai sekalian kaum muslimin, bergembiralah! Ini Rasulullah ﷺ!'' Rasulullah ﷺ memberi isyarat kepadaku agar diam."
+
+
+        Ibnu Ishaq berkata: ketika kaum muslimin mengenali Rasulullah ﷺ, mereka bangkit bersamanya, dan beliau bangkit bersama mereka menuju celah gunung. Bersamanya Abu Bakr ash-Shiddiq, ''Umar bin al-Khaththab, ''Ali bin Abi Thalib, Thalhah bin ''Ubaidullah, az-Zubair bin al-''Awwam, al-Harits bin ash-Shimmah, dan sekelompok kaum muslimin. Ketika Rasulullah ﷺ naik di celah gunung, Ubay bin Khalaf menyusulnya (lalu ia menyebutkan bahwa beliau membunuh Ubay, semoga keselamatan atasnya, seperti yang telah lalu).'
+  - kind: text
+    folded: false
+    page: 35
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: وكان ابىّ بن خلف كما حدثني صالح بن إبراهيم بن عبد الرحمن بن عوف يلقى رسول الله ﷺ بمكة فيقول: يا محمد ان عندي العود - فرسا - أعلفه كل يوم فرقا من ذرة أقتلك عليه. فيقول رسول الله ﷺ: بل أنا أقتلك ان شاء الله. فلما رجع الى قريش وقد خدشه في عنقه خدشا غير كبير فاحتقن الدم فقال: قتلني والله محمد. فقالوا له ذهب والله فؤادك، والله ان بك بأس. قال انه قد كان قال لي بمكة: أنا أقتلك. فو الله لو بصق عليّ لقتلني. فمات عدو الله بسرف وهم قافلون به الى مكة.'
+    text:
+      fr: 'Ibn Isḥāq dit : Ubayy ibn Khalaf, comme me l''a rapporté Ṣāliḥ ibn Ibrāhīm ibn ʿAbd ar-Raḥmān ibn ʿAwf, rencontrait le Messager d''Allah ﷺ à La Mecque et disait : « Ô Muḥammad, j''ai al-ʿAwd », c''est-à-dire un cheval, « que je nourris chaque jour d''une mesure de sorgho ; je te tuerai monté sur lui. » Le Messager d''Allah ﷺ disait : « C''est plutôt moi qui te tuerai, si Allah le veut. » Quand il revint à Quraysh, égratigné au cou d''une égratignure peu grande où le sang s''était retenu, il dit : « Par Allah, Muḥammad m''a tué ! » Ils lui dirent : « Par Allah, ton cœur s''en est allé ! Par Allah, tu n''as aucun mal. » Il dit : « Il m''avait dit à La Mecque : "Je te tuerai." Par Allah, s''il avait craché sur moi, il m''aurait tué ! » L''ennemi d''Allah mourut à Sarif, alors qu''ils le ramenaient à La Mecque.'
+      en: 'Ibn Ishaq said: Ubayy ibn Khalaf, as Salih ibn Ibrahim ibn ''Abd ar-Rahman ibn ''Awf reported to me, used to meet the Messenger of Allah ﷺ in Mecca and say: "O Muhammad, I have al-''Awd", a horse, "which I feed every day with a measure of sorghum; I will kill you mounted on him." The Messenger of Allah ﷺ would say: "Rather it is I who will kill you, if Allah wills." When he went back to Quraysh, scratched in his neck with a scratch that was not large, in which the blood had been held back, he said: "By Allah, Muhammad has killed me!" They said to him: "By Allah, your heart has gone! By Allah, there is no harm in you." He said: "He had said to me in Mecca: ''I will kill you.'' By Allah, had he spat on me, he would have killed me!" The enemy of Allah died at Sarif while they were taking him back to Mecca.'
+      id: 'Ibnu Ishaq berkata: Ubay bin Khalaf, sebagaimana diceritakan kepadaku oleh Shalih bin Ibrahim bin ''Abd ar-Rahman bin ''Auf, biasa menjumpai Rasulullah ﷺ di Makkah dan berkata: "Wahai Muhammad, aku punya al-''Aud", yakni seekor kuda, "yang kuberi makan setiap hari satu takaran sorgum; aku akan membunuhmu di atasnya." Rasulullah ﷺ berkata: "Justru akulah yang akan membunuhmu, insya Allah." Ketika ia kembali kepada Quraisy, dengan goresan di lehernya yang tidak besar dan darahnya tertahan, ia berkata: "Demi Allah, Muhammad telah membunuhku!" Mereka berkata kepadanya: "Demi Allah, hilanglah hatimu! Demi Allah, tidak ada bahaya padamu." Ia berkata: "Ia telah berkata kepadaku di Makkah: ''Aku akan membunuhmu.'' Demi Allah, seandainya ia meludahiku, pasti ia membunuhku!" Maka matilah musuh Allah itu di Sarif ketika mereka membawanya pulang ke Makkah.'
+  - kind: variant
+    folded: true
+    page: 35
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق فقال حسان بن ثابت في ذلك: لقد ورث الضلالة عن أبيه / أبىّ يوم بارزه الرسول أتيت اليه تحمل رم عظم / وتوعده وأنت به جهول وقد قتلت بنو النجار منكم / أمية إذ يغوّث يا عقيل وتبّ ابنا ربيعة إذ أطاعا / أبا جهل لأمهما الهبول وأفلت حارث لما شغلنا / بأسر القوم أسرته فليل وقال حسان بن ثابت أيضا: ألا من مبلغ عنى أبيا / فقد ألقيت في سحق السعير منى بالضلالة من بعيد / وتقسم ان قدرت مع النذور تمنيك الأماني من بعيد / وقول الكفر يرجع في غرور فقد لاقتك طعنة ذي حفاظ / كريم البيت ليس بذي فجور له فضل على الأحياء طرا / إذا نابت ملمات الأمور'
+    text:
+      fr: 'Ibn Isḥāq dit : Ḥassān ibn Thābit dit là-dessus :
+
+
+        Il a hérité l''égarement de son père, / lui, Ubayy, le jour où le Messager l''affronta en duel.
+
+
+        Tu vins à lui, portant un os pourri, / et tu le menaçais, et tu étais ignorant de lui.
+
+
+        Les Banū an-Najjār ont tué, d''entre vous, / Umayya, quand il criait au secours : « Ô ʿAqīl ! »
+
+
+        Ont péri les deux fils de Rabīʿa, quand ils obéirent / à Abū Jahl : à leur mère le deuil !
+
+
+        Et Ḥārith échappa, quand nous fûmes occupés / à prendre les gens captifs, son clan étant brisé.
+
+
+        Et Ḥassān ibn Thābit dit aussi :
+
+
+        Qui donc portera de ma part à Ubayy ce message : / tu as été jeté au fond de la Fournaise !
+
+
+        Tu souhaitais [le texte porte « munā », lire : tumannī] de loin l''égarement, / et tu jurais, avec les vœux, que tu en aurais le pouvoir.
+
+
+        Ce que tu te souhaitais de loin, / et la parole de mécréance, reviennent en illusion.
+
+
+        T''a atteint le coup d''un homme gardien de son honneur, / de noble maison, sans perversité.
+
+
+        Il a sur tous les vivants l''excellence, / quand surviennent les graves affaires.'
+      en: 'Ibn Ishaq said: Hassan ibn Thabit said on that:
+
+
+        He inherited error from his father, / he, Ubayy, on the day the Messenger met him in single combat.
+
+
+        You came to him carrying a rotten bone, / and you threatened him, and you were ignorant of him.
+
+
+        The Banu an-Najjar killed, from among you, / Umayya, when he was crying for help: "O ''Aqil!"
+
+
+        And the two sons of Rabi''a perished, when they obeyed / Abu Jahl: to their mother bereavement!
+
+
+        And Harith got away, when we were busy / with taking the people captive, his clan being broken.
+
+
+        And Hassan ibn Thabit also said:
+
+
+        Who then will carry from me to Ubayy the message: / you have been cast into the depth of the Blaze!
+
+
+        You wished [the text has "muna", read: tumanni] for error from afar, / and swore, along with the vows, that you would have the power.
+
+
+        Your wishing of wishes from afar, / and the word of unbelief, come back as delusion.
+
+
+        There met you the thrust of a man who guards his honour, / of a noble house, with no wickedness.
+
+
+        He has excellence over all the living, / when grave matters befall.'
+      id: 'Ibnu Ishaq berkata: Hassan bin Tsabit berkata tentang itu:
+
+
+        Sungguh ia mewarisi kesesatan dari ayahnya, / dialah Ubay, pada hari Rasul berduel dengannya.
+
+
+        Engkau datang kepadanya membawa tulang yang lapuk, / dan mengancamnya, sedang engkau jahil tentangnya.
+
+
+        Bani an-Najjar telah membunuh dari kalian / Umayyah, ketika ia berteriak minta tolong: "Wahai ''Aqil!"
+
+
+        Dan binasalah kedua putra Rabi''ah ketika menaati / Abu Jahl: bagi ibu keduanya kehilangan!
+
+
+        Dan Harits lolos ketika kami sibuk / menawan kaum itu, sedang kaumnya telah hancur.
+
+
+        Dan Hassan bin Tsabit berkata pula:
+
+
+        Siapakah yang akan menyampaikan dariku kepada Ubay: / engkau telah dilemparkan ke dasar neraka yang menyala!
+
+
+        Engkau mengangankan [teks memuat "muna", baca: tumanni] kesesatan dari jauh, / dan bersumpah, bersama nazar-nazar, bahwa engkau akan mampu.
+
+
+        Angan-anganmu yang kauangankan dari jauh, / dan ucapan kekafiran, kembali sebagai tipuan.
+
+
+        Engkau telah dijumpai tikaman seorang penjaga kehormatan, / dari rumah yang mulia, tanpa kefasikan.
+
+
+        Baginya keutamaan atas semua yang hidup, / apabila datang perkara-perkara yang berat.'
+  quiz:
+  - block: 0
+    question:
+      ar: من أول من عرف رسول الله ﷺ بعد الهزيمة؟
+      fr: Qui reconnut le premier le Messager d'Allah ﷺ après la déroute ?
+      en: Who was the first to recognise the Messenger of Allah ﷺ after the rout?
+      id: Siapa yang pertama mengenali Rasulullah ﷺ setelah kekalahan?
+    options:
+      ar:
+      - كعب بن مالك
+      - أبو بكر
+      - الزبير
+      - حسان بن ثابت
+      fr:
+      - Kaʿb ibn Mālik
+      - Abū Bakr
+      - Az-Zubayr
+      - Ḥassān ibn Thābit
+      en:
+      - Ka'b ibn Malik
+      - Abu Bakr
+      - Az-Zubayr
+      - Hassan ibn Thabit
+      id:
+      - Ka'b bin Malik
+      - Abu Bakr
+      - Az-Zubair
+      - Hassan bin Tsabit
+  - block: 0
+    question:
+      ar: بم عرفه؟
+      fr: À quoi le reconnut-il ?
+      en: By what did he recognise him?
+      id: Dengan apa ia mengenalinya?
+    options:
+      ar:
+      - بعينيه تحت المغفر
+      - بصوته
+      - بسيفه
+      - بفرسه
+      fr:
+      - À ses yeux, sous le casque
+      - À sa voix
+      - À son sabre
+      - À son cheval
+      en:
+      - By his eyes, under the helmet
+      - By his voice
+      - By his sword
+      - By his horse
+      id:
+      - Kedua matanya di bawah topi besi
+      - Suaranya
+      - Pedangnya
+      - Kudanya
+  - block: 1
+    question:
+      ar: أين مات أبي بن خلف؟
+      fr: Où mourut Ubayy ibn Khalaf, selon Ibn Isḥāq ?
+      en: Where did Ubayy ibn Khalaf die, according to Ibn Ishaq?
+      id: Di mana Ubay bin Khalaf mati menurut Ibnu Ishaq?
+    options:
+      ar:
+      - بسرف
+      - بمكة
+      - بأحد
+      - بالطائف
+      fr:
+      - À Sarif
+      - À La Mecque
+      - À Uḥud
+      - À aṭ-Ṭāʾif
+      en:
+      - At Sarif
+      - In Mecca
+      - At Uhud
+      - In at-Ta'if
+      id:
+      - Di Sarif
+      - Di Makkah
+      - Di Uhud
+      - Di ath-Tha'if

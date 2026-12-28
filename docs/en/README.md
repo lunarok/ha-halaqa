@@ -1014,6 +1014,7 @@ available:
 43. **The march to Uhud** (8 episodes): the dream of the Prophet ﷺ, the consultation, the archers, the sword of Abu Dujana.
 44. **Hamza, Mus'ab and Hanzala** (5 episodes): the killing of Hamza, the Islam of Wahshi, the banner, the one washed by the angels.
 45. **The reverse at Uhud** (7 episodes): the archers leave their post, the wounds, Abu Sufyan and 'Umar, Talha, Sa'd.
+46. **The trials of Uhud** (8 episodes): Abu 'Ubayda, Anas ibn an-Nadr, the end of Ubayy ibn Khalaf, Umm 'Umara.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

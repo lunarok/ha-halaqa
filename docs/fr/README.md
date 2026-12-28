@@ -1036,6 +1036,7 @@ vous avez lu. Chapitres disponibles :
 43. **La sortie vers Uḥud** (8 épisodes) : la vision du Prophète ﷺ, la consultation, les archers, le sabre d'Abū Dujāna.
 44. **Ḥamza, Muṣʿab et Ḥanẓala** (5 épisodes) : la mort de Ḥamza, l'islam de Waḥshī, l'étendard, le Lavé par les anges.
 45. **Le revers d'Uḥud** (7 épisodes) : les archers quittent leur poste, les blessures, Abū Sufyān et ʿUmar, Ṭalḥa, Saʿd.
+46. **Les épreuves d'Uḥud** (8 épisodes) : Abū ʿUbayda, Anas ibn an-Naḍr, la fin d'Ubayy ibn Khalaf, Umm ʿUmāra.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
