@@ -1082,6 +1082,7 @@ available:
 111. **The farewell hajj: from al-Abtah to 'Arafa** (10 episodes): leaving the sacred state, 'Ali arrives from Yemen, the red tent, to Mina, the sermon, the standing, the cup of milk, the best supplication, the pardon and the verse.
 112. **The farewell hajj: the night of al-Muzdalifa** (7 episodes): "Calmly, calmly!", "The prayer is ahead of you", piety is not in haste, the prayers of Jam', the weak leave by night, before the sun rose, the valley of Muhassir.
 113. **The farewell hajj: the day of sacrifice** (8 episodes): seven small pebbles, "Take your rites", the offerings, the shaved head, the perfume, a long day, the water of Zamzam, the return to Mina.
+114. **The farewell hajj: the days of Mina and the farewell to the House** (11 episodes): "What day is this?", the sermons of Mina, "Let the one who is present convey to the one who is absent", the three pillars, the sura of help, the halt at al-Muhassab, the farewell going round, the departure from Mecca.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

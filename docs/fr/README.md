@@ -1104,6 +1104,7 @@ vous avez lu. Chapitres disponibles :
 111. **Le hajj d'adieu : d'al-Abṭaḥ à ʿArafa** (10 épisodes) : la désacralisation, ʿAlī arrive du Yémen, la tente rouge, vers Minā, le discours, la station, la coupe de lait, la meilleure invocation, le pardon et le verset.
 112. **Le hajj d'adieu : la nuit d'al-Muzdalifa** (7 épisodes) : « Le calme, le calme ! », « La prière est devant toi », la piété n'est pas dans la hâte, les prières de Jamʿ, les faibles partent dans la nuit, avant le lever du soleil, la vallée de Muḥassir.
 113. **Le hajj d'adieu : le jour du sacrifice** (8 épisodes) : sept petits cailloux, « Prenez vos rites », les bêtes d'offrande, la tête rasée, le parfum, une longue journée, l'eau de Zamzam, le retour à Minā.
+114. **Le hajj d'adieu : les jours de Minā et l'adieu à la Maison** (11 épisodes) : « Quel jour est-ce ? », les discours de Minā, « Que le présent transmette à l'absent », les trois stèles, la sourate du secours, la halte à al-Muḥaṣṣab, le tour d'adieu, le départ de La Mecque.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

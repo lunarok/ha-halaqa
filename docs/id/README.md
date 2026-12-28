@@ -1092,6 +1092,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 111. **Haji wada': dari al-Abthah ke 'Arafah** (10 episode): bertahalul, 'Ali tiba dari Yaman, kemah merah, menuju Mina, khotbah, wukuf, semangkuk susu, doa yang paling utama, ampunan dan ayat pada petang itu.
 112. **Haji wada': malam Muzdalifah** (7 episode): "Tenanglah, tenanglah!", "Salat ada di depanmu", kebajikan bukan dengan tergesa-gesa, salat di Jam', yang lemah berangkat di malam hari, sebelum matahari terbit, lembah Muhassir.
 113. **Haji wada': hari kurban** (8 episode): tujuh kerikil kecil, "Ambillah manasik kalian", hewan hadyu, kepala yang dicukur, wewangian, hari yang panjang, air Zamzam, kembali ke Mina.
+114. **Haji wada': hari-hari Mina dan perpisahan dengan Baitullah** (11 episode): "Hari apakah ini?", khotbah-khotbah Mina, "Hendaklah yang hadir menyampaikan kepada yang tidak hadir", ketiga jumrah, surah pertolongan, singgah di al-Muhashshab, tawaf wada', keberangkatan dari Makkah.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
