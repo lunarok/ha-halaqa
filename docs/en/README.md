@@ -939,6 +939,8 @@ available:
    to Khadija, the rebuilding of the Ka'ba.
 5. **The announcements of his coming ﷺ** (16 episodes): the prophets, the monks and rabbis,
    Salman al-Farisi, Sayf ibn Dhi Yazan, the voices of the jinn.
+6. **The beginning of revelation** (11 episodes): the cave of Hira', Khadija and Waraqa,
+   the pause, how revelation came, the first prayer.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

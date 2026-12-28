@@ -963,6 +963,8 @@ vous avez lu. Chapitres disponibles :
    mariage avec Khadīja, la reconstruction de la Kaʿba.
 5. **Les annonces de sa venue ﷺ** (16 épisodes) : les prophètes, les moines et les rabbins,
    Salmān al-Fārisī, Sayf ibn Dhī Yazan, les voix des djinns.
+6. **Le début de la révélation** (11 épisodes) : la grotte de Ḥirāʾ, Khadīja et Waraqa,
+   l'interruption, la façon dont la révélation venait, la première prière.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

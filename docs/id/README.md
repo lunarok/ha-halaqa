@@ -951,6 +951,8 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
    dengan Khadijah, pembangunan kembali Ka'bah.
 5. **Kabar gembira tentang kedatangannya ﷺ** (16 episode): para nabi, para rahib dan rabi,
    Salman al-Farisi, Saif bin Dzi Yazan, suara-suara jin.
+6. **Permulaan wahyu** (11 episode): gua Hira', Khadijah dan Waraqah, terputusnya wahyu,
+   cara wahyu datang, salat pertama.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
