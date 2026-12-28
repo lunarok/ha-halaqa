@@ -1062,6 +1062,7 @@ vous avez lu. Chapitres disponibles :
 69. **Khaybar : la conquête** (7 épisodes) : le départ, le chant de ʿĀmir, l'arrivée à l'aube, l'étendard, ʿAlī et Marḥab, les combattants.
 70. **Khaybar : Ṣafiyya, les forteresses et le partage** (8 épisodes) : les interdits, la faim, le mariage avec Ṣafiyya, l'accord, Ibn Rawāḥa, les parts, Fadak et l'héritage.
 71. **Khaybar : Jaʿfar, la brebis empoisonnée et le retour** (8 épisodes) : les femmes, les gens du bateau, Abān, Bishr, Abū Ayyūb, le sommeil avant l'aube, les martyrs.
+72. **Al-Ḥajjāj ibn ʿIlāṭ, Wādī al-Qurā et les détachements** (8 épisodes) : la ruse à La Mecque, Taymāʾ, les gens de Khaybar après la conquête, Usāma, le guetteur d'al-Kadīd, Abū Ḥadrad, Muḥallim, le feu.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

@@ -1050,6 +1050,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 69. **Khaibar: penaklukan** (7 episode): keberangkatan, nyanyian 'Amir, kedatangan saat fajar, panji, 'Ali dan Marhab, para pejuang.
 70. **Khaibar: Shafiyyah, benteng-benteng dan pembagian** (8 episode): larangan-larangan, kelaparan, pernikahan dengan Shafiyyah, perjanjian, Ibnu Rawahah, bagian-bagian, Fadak dan warisan.
 71. **Khaibar: Ja'far, kambing beracun dan kepulangan** (8 episode): para wanita, orang-orang kapal, Aban, Bisyr, Abu Ayyub, tidur sebelum fajar, para syuhada.
+72. **Al-Hajjaj bin 'Ilath, Wadi al-Qura dan pasukan-pasukan** (8 episode): siasat di Makkah, Taima', penduduk Khaibar setelah penaklukan, Usamah, pengintai al-Kadid, Abu Hadrad, Muhallim, api.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
