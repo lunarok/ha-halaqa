@@ -1077,6 +1077,7 @@ vous avez lu. Chapitres disponibles :
 84. **Le séjour à La Mecque et le serment** (6 épisodes) : la durée du séjour, les jugements, le serment et Hind, plus d'émigration après la Conquête, la sourate du secours, le petit imam.
 85. **En marche vers Ḥunayn** (5 épisodes) : Hawāzin se rassemble, l'avis du vieux Durayd, les cuirasses de Ṣafwān, l'arbre aux armes suspendues, le gardien de la nuit.
 86. **La bataille de Ḥunayn** (9 épisodes) : l'embuscade, Umm Sulaym, « Je suis le Prophète, sans mensonge », Abū Qatāda, l'appel d'al-ʿAbbās, la poignée de terre, Shayba, Thaqīf, après la déroute.
+87. **L'expédition d'Awṭās** (5 épisodes) : la mort de Durayd, Abū ʿĀmir et les dix frères, l'invocation du Prophète ﷺ, les martyrs, les poèmes de ʿAbbās ibn Mirdās.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

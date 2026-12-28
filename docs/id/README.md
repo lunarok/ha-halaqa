@@ -1065,6 +1065,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 84. **Tinggal di Makkah dan baiat** (6 episode): lamanya tinggal, putusan-putusan, baiat dan Hindun, tidak ada hijrah setelah Penaklukan, surah pertolongan, imam cilik.
 85. **Perjalanan ke Hunain** (5 episode): Hawazin berkumpul, pendapat Duraid yang tua, baju-baju besi Shafwan, pohon tempat menggantung senjata, penjaga malam.
 86. **Pertempuran Hunain** (9 episode): penyergapan, Ummu Sulaim, "Aku Nabi, tidak dusta", Abu Qatadah, seruan al-'Abbas, segenggam tanah, Syaibah, Tsaqif, setelah kekalahan.
+87. **Ekspedisi Authas** (5 episode): kematian Duraid, Abu 'Amir dan sepuluh bersaudara, doa Nabi ﷺ, para syuhada, syair-syair 'Abbas bin Mirdas.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
