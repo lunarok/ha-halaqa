@@ -1095,6 +1095,7 @@ available:
 124. **"We are not inherited from"** (4 episodes): a charity and not an inheritance, Fadak, 'Ali renews his pledge, 'Umar calls the Companions to witness, Abu Bakr visits Fatima in her illness.
 125. **His wives, the mothers of the believers** (8 episodes): Khadija and her daughters, the nine wives he left, the order of his marriages, Mariya and Rayhana.
 126. **His children** (4 episodes): their number and their order, his four daughters, his son Ibrahim, "the eye sheds tears and the heart grieves".
+127. **His freedmen** (9 episodes): Usama and Zayd, Abu Rafi', Thawban, Safina and the lion, Salman, Shuqran, Abu Bakra, Abu Muwayhiba.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

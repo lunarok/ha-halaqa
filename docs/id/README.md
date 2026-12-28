@@ -1105,6 +1105,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 124. **"Kami tidak diwarisi"** (4 episode): sedekah dan bukan warisan, Fadak, 'Ali memperbarui baiatnya, 'Umar meminta kesaksian para sahabat, Abu Bakar menjenguk Fathimah.
 125. **Istri-istri beliau, Ummahatul Mukminin** (8 episode): Khadijah dan putri-putrinya, sembilan istri yang beliau tinggalkan, urutan pernikahan beliau, Mariyah dan Raihanah.
 126. **Anak-anak beliau** (4 episode): jumlah dan urutan mereka, keempat putrinya, putranya Ibrahim, "mata berlinang dan hati bersedih".
+127. **Para maula beliau** (9 episode): Usamah dan Zaid, Abu Rafi', Tsauban, Safinah dan singa, Salman, Syuqran, Abu Bakrah, Abu Muwaihibah.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

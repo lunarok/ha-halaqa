@@ -1117,6 +1117,7 @@ vous avez lu. Chapitres disponibles :
 124. **« On n'hérite pas de nous »** (4 épisodes) : une aumône et non un héritage, Fadak, ʿAlī renouvelle son allégeance, ʿUmar prend les Compagnons à témoin, Abū Bakr au chevet de Fāṭima.
 125. **Ses épouses, les mères des croyants** (8 épisodes) : Khadīja et ses filles, les neuf épouses qu'il laissa, l'ordre de ses mariages, Māriya et Rayḥāna.
 126. **Ses enfants** (4 épisodes) : leur nombre et leur ordre, ses quatre filles, son fils Ibrāhīm, « l'œil verse des larmes et le cœur s'attriste ».
+127. **Ses affranchis** (9 épisodes) : Usāma et Zayd, Abū Rāfiʿ, Thawbān, Safīna et le lion, Salmān, Shuqrān, Abū Bakra, Abū Muwayhiba.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
