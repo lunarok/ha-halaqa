@@ -969,6 +969,8 @@ available:
     Thaqif, 'Addas, the angel of the mountains, the protection of al-Mut'im.
 20. **The call to the tribes** (7 episodes): the pilgrimage fairs, the refusals, Abu Bakr and the
     young genealogist, the Banu Shayban, the regret of Maysara.
+21. **The first Ansar** (8 episodes): Suwayd and Iyas, the six men of the Khazraj, the first
+    'Aqaba, Mus'ab in Medina, the Islam of Usayd and Sa'd ibn Mu'adh, the hesitation of Abu Qays.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

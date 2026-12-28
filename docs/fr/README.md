@@ -991,6 +991,8 @@ vous avez lu. Chapitres disponibles :
     Thaqīf, ʿAddās, l'ange des montagnes, la protection d'al-Muṭʿim.
 20. **L'appel aux tribus** (7 épisodes) : les foires du pèlerinage, les refus, Abū Bakr et le jeune
     généalogiste, les Banū Shaybān, le regret de Maysara.
+21. **Les premiers Anṣār** (8 épisodes) : Suwayd et Iyās, les six hommes des Khazraj, la première
+    ʿAqaba, Muṣʿab à Médine, l'islam d'Usayd et de Saʿd ibn Muʿādh, l'hésitation d'Abū Qays.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

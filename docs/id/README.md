@@ -979,6 +979,8 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
     'Addas, malaikat gunung, perlindungan al-Muth'im.
 20. **Seruan kepada kabilah-kabilah** (7 episode): musim haji, penolakan, Abu Bakar dan ahli nasab
     muda, Bani Syaiban, penyesalan Maisarah.
+21. **Kaum Anshar yang pertama** (8 episode): Suwaid dan Iyas, enam orang Khazraj, al-'Aqabah
+    pertama, Mush'ab di Madinah, keislaman Usaid dan Sa'd bin Mu'adz, kebimbangan Abu Qais.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
