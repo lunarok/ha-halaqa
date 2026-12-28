@@ -1127,6 +1127,7 @@ vous avez lu. Chapitres disponibles :
 134. **Shamāʾil : décrit par ʿAlī, Umm Maʿbad et Hind** (7 épisodes) : trois longues descriptions, sa parole, sa vie chez lui, son assemblée, al-Ḥasan et al-Ḥusayn.
 135. **Shamāʾil : son caractère** (8 épisodes) : « Son caractère était le Coran », le pardon, la bravoure, Anas, Abū ʿUmayr, l'humilité, la parole, le sourire.
 136. **Shamāʾil : sa générosité, sa modestie, son humour** (6 épisodes) : le vent envoyé, l'argent d'al-Baḥrayn, le travail à la maison, la feuille de Sahl, le petit de la chamelle, Zāhir.
+137. **Shamāʾil : son ascétisme** (11 épisodes) : serviteur et prophète, la natte, le cavalier et l'arbre, le pain d'orge, les deux noires, le lit, les sept dinars, Bilāl et les dettes, assis avec les faibles.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

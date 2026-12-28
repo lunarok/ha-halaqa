@@ -1105,6 +1105,7 @@ available:
 134. **Shama'il: described by 'Ali, Umm Ma'bad and Hind** (7 episodes): three long descriptions, his speech, his life at home, his gathering, al-Hasan and al-Husayn.
 135. **Shama'il: his character** (8 episodes): "His character was the Qur'an", pardon, bravery, Anas, Abu 'Umayr, humility, speech, the smile.
 136. **Shama'il: his generosity, modesty and humour** (6 episodes): the wind sent forth, the money from al-Bahrayn, work at home, Sahl's leaf, the she-camel's young, Zahir.
+137. **Shama'il: his asceticism** (11 episodes): servant and prophet, the mat, the rider and the tree, barley bread, the two black things, the bed, the seven dinars, Bilal and the debts, sitting with the weak.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
