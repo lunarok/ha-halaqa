@@ -1046,6 +1046,7 @@ available:
 75. **The expedition of Mu'ta** (12 episodes): the three commanders, Ma'an, the battle, Khalid, the Prophet's ﷺ account on the pulpit, the return, Ja'far's orphans.
 76. **The commanders and martyrs of Mu'ta** (10 episodes): Zayd, Ja'far, 'Abd Allah ibn Rawaha, the martyrs, the poems of Hassan and Ka'b.
 77. **The letters of the Messenger of Allah ﷺ to the kings** (14 episodes): Heraclius and Abu Sufyan, Chosroes, Badham, al-Muqawqis.
+78. **Dhat as-Salasil and the seashore** (7 episodes): 'Amr and Abu 'Ubayda, the cold night, the army of the khabat, the death of the Negus.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
