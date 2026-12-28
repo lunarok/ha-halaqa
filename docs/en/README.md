@@ -1088,6 +1088,7 @@ available:
 117. **The signs that foretold it and the start of the illness** (9 episodes): "You will die", the night at al-Baqi', "Oh, my head!", the house of 'A'isha, the Thursday, the writing, the last sermon, the door of Abu Bakr, "Here is my back".
 118. **Abu Bakr leads the prayer** (6 episodes): "Where is Abu Bakr?", the companions of Yusuf, "Have the people prayed?", who prayed behind whom, the curtain raised, the last look.
 119. **The last moments and the death of the Prophet ﷺ** (8 episodes): the fever, the prayer enjoined, the siwak, "the highest company", 'Umar cannot believe it, Abu Bakr at his bedside, "Allah is living and does not die".
+120. **The pledge to Abu Bakr and the day of the Saqifa** (9 episodes): between the death and the burial, 'Umar tells the story, "a commander from us", "I am not the best of you", 'Ali and az-Zubayr, the question of the testament.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
