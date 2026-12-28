@@ -1003,6 +1003,8 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
     puasa Ramadan, Id yang pertama.
 32. **Perjalanan ke Badar** (13 episode): kafilah Abu Sufyan, mimpi 'Atikah, musyawarah dengan kaum Anshar,
     hujan, pendapat al-Hubab.
+33. **Badar, barisan dan doa** (10 episode): pondok, 'Utbah dan Abu Jahl, Sawad, duel,
+    para malaikat, 'Umair bin al-Humam.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

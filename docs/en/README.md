@@ -993,6 +993,8 @@ available:
     the fast of Ramadan, the first 'Id.
 32. **The road to Badr** (13 episodes): the caravan of Abu Sufyan, the dream of 'Atika, the counsel of the Ansar,
     the rain, the advice of al-Hubab.
+33. **Badr, the ranks and the prayer** (10 episodes): the shelter, 'Utba and Abu Jahl, Sawad, the single combat,
+    the angels, 'Umayr ibn al-Humam.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
