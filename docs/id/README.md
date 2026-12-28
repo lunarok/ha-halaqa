@@ -957,6 +957,8 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
    Hamzah, Abu Dzar, dan lainnya.
 8. **Dakwah terang-terangan** (11 episode): bukit ash-Shafa, Abu Lahab dan Abu Jahal,
    perlindungan Abu Thalib.
+9. **Ujian kaum yang lemah** (10 episode): tawaran Quraisy, tiga pertanyaan, Bilal,
+   keluarga Yasir, Khabbab.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

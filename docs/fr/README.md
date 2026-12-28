@@ -969,6 +969,8 @@ vous avez lu. Chapitres disponibles :
    Abū Dharr et les autres.
 8. **L'appel public** (11 épisodes) : le mont aṣ-Ṣafā, Abū Lahab et Abū Jahl, la protection
    d'Abū Ṭālib.
+9. **Les épreuves des plus faibles** (10 épisodes) : les offres de Quraysh, les trois questions,
+   Bilāl, la famille de Yāsir, Khabbāb.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

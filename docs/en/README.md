@@ -945,6 +945,8 @@ available:
    Abu Dharr and the others.
 8. **The open call** (11 episodes): the hill of as-Safa, Abu Lahab and Abu Jahl, the protection
    of Abu Talib.
+9. **The trials of the weak** (10 episodes): the offers of Quraysh, the three questions, Bilal,
+   the family of Yasir, Khabbab.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

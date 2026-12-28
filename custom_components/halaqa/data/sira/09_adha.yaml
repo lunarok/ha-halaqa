@@ -1,0 +1,1521 @@
+format: halaqa-sira/1
+chapter:
+  id: adha
+  order: 9
+  title:
+    ar: أذى المستضعفين
+    fr: Les épreuves des plus faibles
+    en: The trials of the weak
+    id: Ujian kaum yang lemah
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 3, p. 49-60, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: adha.01
+  title:
+    ar: بنو هاشم وبنو عبد المطلب
+    fr: Le clan se rassemble
+    en: The clan gathers
+    id: Kaum kerabat bersatu
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 49
+    quran_refs: []
+    text_ar: '§فصل في مبالغتهم في الاذية لآحاد المسلمين المستضعفين§ قال ابن إسحاق: ثم إن قريشا تذامروا بينهم على من في القبائل من أصحاب رسول الله ﷺ الذين أسلموا معه، فوثبت كل قبيلة على من فيها من المسلمين يعذبونهم ويفتنونهم عن دينهم، ومنع الله منهم رسول الله ﷺ بعمه أبى طالب. وقد قام أبو طالب حين رأى قريشا يصنعون ما يصنعون في بنى هاشم وبنى عبد المطلب فدعاهم إلى ما هو عليه من منع رسول الله ﷺ والقيام دونه فاجتمعوا اليه وقاموا معه وأجابوه إلى ما دعاهم إليه، إلا ما كان من أبى لهب عدو الله.'
+    text:
+      fr: '§Section : leur acharnement à faire du mal aux musulmans faibles et isolés§
+
+
+        Ibn Isḥāq dit : puis Quraysh s''excita contre ceux des compagnons du Messager d''Allah ﷺ qui, dans les tribus, avaient embrassé l''islam avec lui. Chaque tribu se jeta sur ceux des siens qui étaient musulmans, les torturant et les éprouvant pour les détourner de leur religion. Allah protégea d''eux le Messager d''Allah ﷺ par son oncle Abū Ṭālib. Quand Abū Ṭālib vit ce que faisait Quraysh, il se leva parmi les Banū Hāshim et les Banū ʿAbd al-Muṭṭalib et les appela à ce que lui-même faisait : protéger le Messager d''Allah ﷺ et se dresser devant lui. Ils se rassemblèrent auprès de lui, se levèrent avec lui et répondirent à son appel, sauf Abū Lahab, l''ennemi d''Allah.'
+      en: '§Section: their going to extremes in harming the weak among the Muslims§
+
+
+        Ibn Ishaq said: then Quraysh stirred one another up against those in the tribes who were companions of the Messenger of Allah ﷺ and had embraced Islam with him. Every tribe fell upon the Muslims in it, torturing them and trying them to turn them from their religion. Allah protected the Messenger of Allah ﷺ from them by his uncle Abu Talib. When Abu Talib saw what Quraysh were doing, he stood up among the Banu Hashim and the Banu ''Abd al-Muttalib and called them to what he himself was doing: protecting the Messenger of Allah ﷺ and standing up before him. They gathered to him, stood with him and answered what he called them to, except Abu Lahab, the enemy of Allah.'
+      id: '§Pasal: tentang berlebih-lebihannya mereka menyakiti kaum muslimin yang lemah§
+
+
+        Ibnu Ishaq berkata: kemudian Quraisy saling menghasut terhadap para sahabat Rasulullah ﷺ di kabilah-kabilah yang masuk Islam bersamanya. Setiap kabilah menerkam kaum muslimin di dalamnya, menyiksa mereka dan menguji mereka agar berpaling dari agama mereka. Allah melindungi Rasulullah ﷺ dari mereka dengan pamannya Abu Thalib. Ketika Abu Thalib melihat apa yang diperbuat Quraisy, ia bangkit di tengah Bani Hasyim dan Bani ''Abdul Muththalib dan mengajak mereka kepada apa yang ia lakukan: melindungi Rasulullah ﷺ dan berdiri membelanya. Mereka berkumpul kepadanya, bangkit bersamanya, dan memenuhi ajakannya, kecuali Abu Lahab, musuh Allah.'
+  - kind: more
+    folded: true
+    page: 49
+    quran_refs: []
+    text_ar: 'فقال في ذلك يمدحهم ويحرضهم على ما وافقوه عليه من الحدب والنصرة لرسول الله ﷺ: إذا اجتمعت يوما قريش لمفخر / فعبد مناف سرها وصميمها وإن حصلت أشراف عبد منافها / ففي هاشم اشرافها وقديمها وإن فخرت يوما فان محمدا / هو المصطفى من سرها وكريمها تداعت قريش غثها وسمينها / علينا فلم تظفر وطاشت حلومها وكنا قديما لا نقر ظلامة / إذ ما ثنوا صعر الرقاب نقيمها وتحمى حماها كل يوم كريهة / ونضرب عن أحجارها من يرومها بنا انتعش العود الزواء وإنما / باكنافنا تندى وتنمى أرومها'
+    text: {}
+  quiz:
+  - block: 0
+    question:
+      ar: بمن منع الله رسوله ﷺ من قريش؟
+      fr: Par qui Allah protégea-t-Il Son Messager ﷺ de Quraysh ?
+      en: By whom did Allah protect His Messenger ﷺ from Quraysh?
+      id: Dengan siapa Allah melindungi Rasul-Nya ﷺ dari Quraisy?
+    options:
+      ar:
+      - عمه أبو طالب
+      - عمه أبو لهب
+      - أمية بن خلف
+      - الوليد بن المغيرة
+      fr:
+      - Son oncle Abū Ṭālib
+      - Son oncle Abū Lahab
+      - Umayya ibn Khalaf
+      - Al-Walīd ibn al-Mughīra
+      en:
+      - His uncle Abu Talib
+      - His uncle Abu Lahab
+      - Umayya ibn Khalaf
+      - Al-Walid ibn al-Mughira
+      id:
+      - Pamannya Abu Thalib
+      - Pamannya Abu Lahab
+      - Umayyah bin Khalaf
+      - Al-Walid bin al-Mughirah
+  - block: 0
+    question:
+      ar: من أبى دعوة أبي طالب من عشيرته؟
+      fr: Qui, dans son clan, refusa l'appel d'Abū Ṭālib ?
+      en: Who in his clan refused the call of Abu Talib?
+      id: Siapa dari kaum kerabatnya yang menolak ajakan Abu Thalib?
+    options:
+      ar:
+      - أبو لهب
+      - حمزة
+      - العباس
+      - جعفر
+      fr:
+      - Abū Lahab
+      - Ḥamza
+      - Al-ʿAbbās
+      - Jaʿfar
+      en:
+      - Abu Lahab
+      - Hamza
+      - Al-'Abbas
+      - Ja'far
+      id:
+      - Abu Lahab
+      - Hamzah
+      - Al-'Abbas
+      - Ja'far
+  - block: 0
+    question:
+      ar: ماذا فعلت كل قبيلة بمن أسلم فيها؟
+      fr: Que fit chaque tribu de ses membres musulmans ?
+      en: What did each tribe do to its Muslims?
+      id: Apa yang dilakukan tiap kabilah terhadap kaum muslimin di dalamnya?
+    options:
+      ar:
+      - عذبوهم ليفتنوهم عن دينهم
+      - أكرموهم
+      - تركوهم وشأنهم
+      - ولوهم الأمر
+      fr:
+      - Elle les tortura pour les détourner de leur religion
+      - Elle les honora
+      - Elle les laissa en paix
+      - Elle leur confia le pouvoir
+      en:
+      - It tortured them to turn them from their religion
+      - It honoured them
+      - It left them alone
+      - It gave them authority
+      id:
+      - Menyiksa mereka agar berpaling dari agama mereka
+      - Memuliakan mereka
+      - Membiarkan mereka
+      - Memberi mereka kekuasaan
+- id: adha.02
+  title:
+    ar: طلب الآيات عنادا
+    fr: Des signes réclamés par défi
+    en: Signs demanded in defiance
+    id: Tanda-tanda yang diminta karena membangkang
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 49
+    quran_refs:
+    - 6:109-111
+    - 10:96-97
+    - '17:59'
+    - 17:90-93
+    text_ar: '§فصل§ فيما اعترض به المشركون على رسول الله ﷺ، وما تعنتوا له في أسئلتهم إياه أنواعا من الآيات وخرق العادات على وجه العناد، لا على وجه طلب الهدى والرشاد. فلهذا لم يجابوا إلى كثير مما طلبوا ولا ما اليه رغبوا، لعلم الحق سبحانه أنهم لو عاينوا وشاهدوا ما أرادوا لاستمروا في طغيانهم يعمهون، ولظلوا في غيهم وضلالهم يتردون. قال الله تعالى: ﴿وَأَقْسَمُوا بِاللهِ جَهْدَ أَيْمانِهِمْ لَئِنْ جاءَتْهُمْ آيَةٌ لَيُؤْمِنُنَّ بِها قُلْ إِنَّمَا الْآياتُ عِنْدَ اللهِ وَما يُشْعِرُكُمْ أَنَّها إِذا جاءَتْ لا يُؤْمِنُونَ، * وَنُقَلِّبُ أَفْئِدَتَهُمْ وَأَبْصارَهُمْ كَما لَمْ يُؤْمِنُوا بِهِ أَوَّلَ مَرَّةٍ وَنَذَرُهُمْ فِي طُغْيانِهِمْ يَعْمَهُونَ، * وَلَوْ أَنَّنا نَزَّلْنا إِلَيْهِمُ الْمَلائِكَةَ وَكَلَّمَهُمُ الْمَوْتى وَحَشَرْنا عَلَيْهِمْ كُلَّ شَيْءٍ قُبُلاً ما كانُوا لِيُؤْمِنُوا إِلاّ أَنْ يَشاءَ اللهُ وَلكِنَّ أَكْثَرَهُمْ يَجْهَلُونَ﴾. وقال تعالى: ﴿إِنَّ الَّذِينَ حَقَّتْ عَلَيْهِمْ كَلِمَتُ رَبِّكَ لا يُؤْمِنُونَ * وَلَوْ جاءَتْهُمْ كُلُّ آيَةٍ حَتّى يَرَوُا الْعَذابَ الْأَلِيمَ﴾. وقال تعالى: ﴿وَما مَنَعَنا أَنْ نُرْسِلَ بِالْآياتِ إِلاّ أَنْ كَذَّبَ بِهَا الْأَوَّلُونَ وَآتَيْنا ثَمُودَ النّاقَةَ مُبْصِرَةً فَظَلَمُوا بِها وَما نُرْسِلُ بِالْآياتِ إِلاّ تَخْوِيفاً﴾. وقال تعالى ﴿وَقالُوا لَنْ نُؤْمِنَ لَكَ حَتّى تَفْجُرَ لَنا مِنَ الْأَرْضِ يَنْبُوعاً * أَوْ تَكُونَ لَكَ جَنَّةٌ مِنْ نَخِيلٍ وَعِنَبٍ فَتُفَجِّرَ الْأَنْهارَ خِلالَها تَفْجِيراً، * أَوْ تُسْقِطَ السَّماءَ كَما زَعَمْتَ عَلَيْنا كِسَفاً أَوْ تَأْتِيَ بِاللهِ وَالْمَلائِكَةِ قَبِيلاً، * أَوْ يَكُونَ لَكَ بَيْتٌ مِنْ زُخْرُفٍ أَوْ تَرْقى فِي السَّماءِ وَلَنْ نُؤْمِنَ لِرُقِيِّكَ حَتّى تُنَزِّلَ عَلَيْنا كِتاباً نَقْرَؤُهُ قُلْ سُبْحانَ رَبِّي هَلْ كُنْتُ إِلاّ بَشَراً رَسُولاً﴾ وقد تكلمنا على هذه الآيات وما يشابهها في أماكنها في التفسير ولله الحمد.'
+    text:
+      fr: '§Section§ sur ce que les associateurs objectèrent au Messager d''Allah ﷺ et sur leur manière de le harceler en lui demandant toutes sortes de signes et de prodiges, par obstination et non pour chercher la guidée et la droiture. C''est pourquoi on ne leur accorda pas une grande part de ce qu''ils demandaient et désiraient. Le Vrai, gloire à Lui, savait que, s''ils avaient vu de leurs yeux ce qu''ils voulaient, ils auraient continué d''errer dans leur démesure et seraient restés à trébucher dans leur égarement. Allah le Très-Haut dit : {Ils ont juré par Allah, de leurs serments les plus forts, que, si un signe leur venait, ils y croiraient. Dis : les signes ne sont qu''auprès d''Allah. Et qu''est-ce qui vous dit que, s''il venait, ils ne croiraient pas ? Nous retournerons leurs cœurs et leurs regards, comme ils n''y ont pas cru la première fois, et Nous les laisserons errer dans leur démesure. Même si Nous faisions descendre vers eux les anges, que les morts leur parlent et que Nous rassemblions devant eux toute chose, face à face, ils ne croiraient pas, à moins qu''Allah ne le veuille. Mais la plupart d''entre eux sont ignorants}. Et le Très-Haut dit : {Ceux contre qui la parole de ton Seigneur s''est réalisée ne croiront pas, quand bien même tous les signes leur viendraient, jusqu''à ce qu''ils voient le châtiment douloureux}. Et le Très-Haut dit : {Rien ne Nous a empêché d''envoyer les signes, sinon que les anciens les ont traités de mensonges. Nous avons donné à Thamūd la chamelle, signe visible, et ils furent injustes envers elle. Nous n''envoyons les signes que pour faire craindre}. Et le Très-Haut dit : {Ils dirent : nous ne te croirons pas avant que tu ne fasses jaillir pour nous une source de la terre, ou que tu n''aies un jardin de palmiers et de vignes, au milieu duquel tu fasses jaillir des fleuves en abondance, ou que tu ne fasses tomber le ciel sur nous en morceaux, comme tu le prétends, ou que tu ne fasses venir Allah et les anges devant nous, ou que tu n''aies une maison d''or, ou que tu ne montes au ciel. Et nous ne croirons pas à ta montée avant que tu ne fasses descendre sur nous un livre que nous lirons. Dis : gloire à mon Seigneur ! Suis-je autre chose qu''un homme, un messager ?}. Nous avons parlé de ces versets et de ceux qui leur ressemblent à leur place dans le Tafsīr, et à Allah la louange.'
+      en: '§Section§ on what the idolaters objected to the Messenger of Allah ﷺ, and how they pressed him by asking him for all kinds of signs and wonders, out of stubbornness and not to seek guidance and right conduct. That is why they were not granted much of what they asked for and desired. The True One, glory be to Him, knew that had they seen with their eyes what they wanted, they would have gone on wandering in their excess and would have kept stumbling in their error and misguidance. Allah the Exalted says: {They swore by Allah their strongest oaths that if a sign came to them they would believe in it. Say: signs are with Allah alone. And what will make you aware that, if it came, they would not believe? We shall turn their hearts and their sight about, as they did not believe in it the first time, and We shall leave them wandering in their excess. Even if We sent the angels down to them, and the dead spoke to them, and We gathered everything before them, face to face, they would not believe, unless Allah willed it. But most of them are ignorant}. And the Exalted says: {Those against whom the word of your Lord has come true will not believe, though every sign should come to them, until they see the painful punishment}. And the Exalted says: {Nothing kept Us from sending the signs but that the ancients called them lies. We gave Thamud the she-camel, a sign plain to see, and they did wrong by her. We send the signs only to instil fear}. And the Exalted says: {They said: we will not believe you until you make a spring gush for us from the earth, or you have a garden of palms and vines, and make rivers gush in abundance through it, or you make the sky fall on us in pieces, as you claim, or bring Allah and the angels before us, or you have a house of gold, or go up into the sky. And we will not believe in your going up until you bring down to us a book that we may read. Say: glory be to my Lord! Am I anything but a man, a messenger?}. We have spoken of these verses and those like them in their places in the Tafsir, and to Allah belongs praise.'
+      id: '§Pasal§ tentang keberatan kaum musyrik terhadap Rasulullah ﷺ dan cara mereka menyusahkannya dengan meminta berbagai tanda dan keajaiban, karena membangkang, bukan untuk mencari petunjuk dan kebenaran. Karena itu mereka tidak dikabulkan dalam banyak hal yang mereka minta dan inginkan. Yang Mahabenar, Mahasuci Dia, mengetahui bahwa seandainya mereka melihat dan menyaksikan apa yang mereka mau, mereka akan terus terombang-ambing dalam kesewenangan dan tetap terjerumus dalam kesesatan mereka. Allah Ta''ala berfirman: {Mereka bersumpah demi Allah dengan sumpah yang paling kuat, bahwa jika datang suatu tanda kepada mereka, mereka akan beriman kepadanya. Katakanlah: tanda-tanda itu hanya di sisi Allah. Dan apa yang memberi tahu kalian bahwa jika tanda itu datang, mereka tidak akan beriman? Kami membolak-balikkan hati dan penglihatan mereka, sebagaimana mereka tidak beriman kepadanya pertama kali, dan Kami biarkan mereka terombang-ambing dalam kesewenangan mereka. Seandainya pun Kami turunkan malaikat kepada mereka, orang mati berbicara dengan mereka, dan Kami kumpulkan segala sesuatu di hadapan mereka, mereka tidak akan beriman, kecuali jika Allah menghendaki. Tetapi kebanyakan mereka tidak mengerti}. Dan Dia Ta''ala berfirman: {Sungguh orang-orang yang telah pasti atas mereka ketetapan Tuhanmu tidak akan beriman, walaupun segala tanda datang kepada mereka, hingga mereka melihat azab yang pedih}. Dan Dia Ta''ala berfirman: {Tidak ada yang mencegah Kami mengirim tanda-tanda selain bahwa orang-orang dahulu mendustakannya. Kami berikan kepada Tsamud unta betina sebagai tanda yang nyata, lalu mereka menzaliminya. Kami mengirim tanda-tanda itu hanya untuk menakuti}. Dan Dia Ta''ala berfirman: {Mereka berkata: kami tidak akan percaya kepadamu sebelum engkau memancarkan mata air dari bumi untuk kami, atau engkau mempunyai kebun kurma dan anggur, lalu engkau alirkan sungai-sungai yang deras di tengahnya, atau engkau jatuhkan langit berkeping-keping atas kami seperti yang engkau nyatakan, atau engkau datangkan Allah dan para malaikat di hadapan kami, atau engkau mempunyai rumah dari emas, atau engkau naik ke langit. Dan kami tidak akan percaya pada kenaikanmu sebelum engkau turunkan kepada kami sebuah kitab yang kami baca. Katakanlah: Mahasuci Tuhanku! Bukankah aku hanya seorang manusia, seorang rasul?}. Kami telah membahas ayat-ayat ini dan yang serupa di tempatnya dalam Tafsir, dan segala puji bagi Allah.'
+  quiz:
+  - block: 0
+    question:
+      ar: لماذا طلب المشركون الآيات؟
+      fr: Pourquoi les associateurs réclamaient-ils des signes ?
+      en: Why did the idolaters demand signs?
+      id: Mengapa kaum musyrik meminta tanda-tanda?
+    options:
+      ar:
+      - عنادا
+      - طلبا للهدى
+      - خوفا على النبي ﷺ
+      - رغبة في السفر
+      fr:
+      - Par obstination
+      - Pour chercher la guidée
+      - Par crainte pour le Prophète ﷺ
+      - Par envie de voyager
+      en:
+      - Out of stubbornness
+      - To seek guidance
+      - Out of fear for the Prophet ﷺ
+      - From a wish to travel
+      id:
+      - Karena membangkang
+      - Untuk mencari petunjuk
+      - Karena khawatir terhadap Nabi ﷺ
+      - Karena ingin bepergian
+  - block: 0
+    question:
+      ar: ما الآية التي أعطيها قوم ثمود؟
+      fr: Quel signe fut donné à Thamūd ?
+      en: What sign was given to Thamud?
+      id: Tanda apa yang diberikan kepada Tsamud?
+    options:
+      ar:
+      - الناقة
+      - العصا
+      - المائدة
+      - السفينة
+      fr:
+      - La chamelle
+      - Le bâton
+      - La table servie
+      - L'arche
+      en:
+      - The she-camel
+      - The staff
+      - The table spread
+      - The ark
+      id:
+      - Unta betina
+      - Tongkat
+      - Hidangan
+      - Bahtera
+  - block: 0
+    question:
+      ar: بم أمر النبي ﷺ أن يجيب من سأله أن يرقى في السماء؟
+      fr: Que reçoit-il ﷺ l'ordre de répondre à ceux qui lui demandent de monter au ciel ?
+      en: What is he ﷺ told to answer those who ask him to go up into the sky?
+      id: Apa yang diperintahkan kepada beliau ﷺ untuk dijawab kepada yang meminta beliau naik ke langit?
+    options:
+      ar:
+      - هل كنت إلا بشرا رسولا
+      - سأفعل غدا
+      - اسألوا الملائكة
+      - لا أدري
+      fr:
+      - Suis-je autre chose qu'un homme, un messager ?
+      - Je le ferai demain
+      - Interrogez les anges
+      - Je ne sais pas
+      en:
+      - Am I anything but a man, a messenger?
+      - I will do it tomorrow
+      - Ask the angels
+      - I do not know
+      id:
+      - Bukankah aku hanya seorang manusia, seorang rasul?
+      - Akan kulakukan besok
+      - Tanyalah para malaikat
+      - Aku tidak tahu
+- id: adha.03
+  title:
+    ar: عرض أشراف قريش
+    fr: L'offre des nobles de Quraysh
+    en: The offer of the nobles of Quraysh
+    id: Tawaran para bangsawan Quraisy
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 50
+    quran_refs: []
+    text_ar: 'وقد روى يونس وزياد عن ابن إسحاق عن بعض أهل العلم - وهو شيخ من أهل مصر يقال له محمد بن أبى محمد - عن سعيد بن جبير وعكرمة عن ابن عباس. قال: اجتمع علية من أشراف قريش - وعدّد أسماءهم - بعد غروب الشمس عند ظهر الكعبة، فقال بعضهم لبعض: ابعثوا إلى محمد فكلموه، وخاصموه حتى تعذروا فيه، فبعثوا اليه إن أشراف قومك قد اجتمعوا لك ليكلموك، فجاءهم رسول الله ﷺ سريعا وهو يظن أنه قد بدا لهم في أمره بدء، وكان حريصا يحب رشدهم ويعز عليه عنتهم، حتى جلس اليهم. فقالوا: يا محمد إنا قد بعثنا إليك لنعذر فيك، وإنا والله لا نعلم رجلا من العرب أدخل على قومه ما أدخلت على قومك، لقد شتمت الآباء، وعبت الدين، وسفهت الأحلام، وشتمت الآلهة وفرقت الجماعة، وما بقي من قبيح إلا وقد جئته فيما بيننا وبينك. فان كنت إنما جئت بهذا الحديث تطلب مالا جمعنا لك من أموالنا حتى تكون أكثرنا مالا، وإن كنت إنما تطلب الشرف فينا سودناك علينا، وإن كنت تريد ملكا ملكناك علينا، وإن كان هذا الّذي يأتيك بما يأتيك رئيا تراه قد غلب عليك - وكان يسمون التابع من الجن الرئى - فربما كان ذلك، بذلنا أموالنا في طلب الطب حتى نبرئك منه أو نعذر فيك؟'
+    text:
+      fr: 'Yūnus et Ziyād rapportent d''Ibn Isḥāq, d''un homme de science, un vieillard d''Égypte appelé Muḥammad ibn Abī Muḥammad, de Saʿīd ibn Jubayr et ʿIkrima, qu''Ibn ʿAbbās dit : les plus hauts parmi les nobles de Quraysh, et il énuméra leurs noms, se réunirent après le coucher du soleil derrière la Kaʿba. Ils se dirent les uns aux autres : envoyez chercher Muḥammad, parlez-lui et débattez avec lui, pour n''avoir rien à vous reprocher à son sujet. Ils envoyèrent lui dire : les nobles de ton peuple se sont réunis pour te parler. Le Messager d''Allah ﷺ vint à eux rapidement, pensant qu''ils avaient changé d''avis sur son affaire. Il désirait leur droiture avec ardeur, et leur égarement lui pesait. Il s''assit auprès d''eux.
+
+
+        Ils dirent : ô Muḥammad, nous t''avons envoyé chercher pour n''avoir rien à nous reprocher à ton sujet. Par Allah, nous ne connaissons pas d''homme parmi les Arabes qui ait introduit chez les siens ce que tu as introduit chez les tiens. Tu as insulté les pères, dénigré la religion, traité les esprits de sots, insulté les divinités et divisé la communauté. Il n''est rien de laid que tu n''aies apporté entre nous et toi. Si tu n''es venu avec ces paroles que pour chercher des biens, nous t''en réunirons des nôtres jusqu''à ce que tu sois le plus riche d''entre nous. Si tu ne cherches que l''honneur parmi nous, nous ferons de toi notre chef. Si tu veux la royauté, nous ferons de toi notre roi. Et si ce qui vient à toi est un esprit que tu vois et qui t''a dominé, et ils appelaient « raʾī » le djinn qui suit un homme, car cela arrive, nous dépenserons nos biens à chercher le remède, jusqu''à ce que nous t''en guérissions ou que nous n''ayons plus rien à nous reprocher.'
+      en: 'Yunus and Ziyad reported from Ibn Ishaq, from one of the people of knowledge, an old man of Egypt called Muhammad ibn Abi Muhammad, from Sa''id ibn Jubayr and ''Ikrima, that Ibn ''Abbas said: the highest of the nobles of Quraysh, and he listed their names, gathered after sunset behind the Ka''ba. They said to one another: send for Muhammad, speak to him and argue with him, so that you have nothing to blame yourselves for about him. They sent to him: the nobles of your people have gathered to speak to you. The Messenger of Allah ﷺ came to them quickly, thinking that they had changed their mind about his affair. He was eager for their right guidance and loved it, and their straying was hard on him. He sat down with them.
+
+
+        They said: O Muhammad, we have sent for you so as to have nothing to blame ourselves for about you. By Allah, we know of no man among the Arabs who has brought upon his people what you have brought upon yours. You have insulted the fathers, found fault with the religion, called the minds foolish, insulted the gods and divided the community. There is nothing ugly that you have not brought between us and you. If you have come with this talk only to seek wealth, we will gather some for you from our wealth until you are the richest of us. If you seek only honour among us, we will make you our chief. If you want kingship, we will make you king over us. And if what comes to you is a spirit that you see and that has overpowered you, and they called the jinn that follows a man "ra''i", for that may be, we will spend our wealth in seeking the cure, until we heal you of it or have nothing to blame ourselves for.'
+      id: 'Yunus dan Ziyad meriwayatkan dari Ibnu Ishaq, dari seorang ahli ilmu, seorang tua dari Mesir bernama Muhammad bin Abi Muhammad, dari Sa''id bin Jubair dan ''Ikrimah, bahwa Ibnu ''Abbas berkata: orang-orang tertinggi dari bangsawan Quraisy, dan ia menyebutkan nama mereka, berkumpul sesudah matahari terbenam di belakang Ka''bah. Mereka berkata satu sama lain: utuslah orang kepada Muhammad, bicaralah dan berdebatlah dengannya, agar kalian tidak lagi dapat disalahkan tentangnya. Mereka mengutus kepadanya: para bangsawan kaummu telah berkumpul untuk berbicara denganmu. Rasulullah ﷺ datang kepada mereka dengan cepat, mengira bahwa mereka telah berubah pikiran tentang perkaranya. Beliau sangat menginginkan petunjuk bagi mereka, dan kesesatan mereka berat baginya. Beliau duduk bersama mereka.
+
+
+        Mereka berkata: wahai Muhammad, kami mengutus kepadamu agar kami tidak lagi dapat disalahkan tentangmu. Demi Allah, kami tidak mengetahui seorang Arab pun yang mendatangkan kepada kaumnya apa yang engkau datangkan kepada kaummu. Engkau mencaci bapak-bapak, mencela agama, menganggap bodoh akal, mencaci tuhan-tuhan, dan memecah belah persatuan. Tidak ada keburukan melainkan telah engkau datangkan antara kami dan engkau. Jika engkau datang dengan ucapan ini hanya untuk mencari harta, kami kumpulkan harta kami untukmu hingga engkau yang terkaya di antara kami. Jika engkau hanya mencari kemuliaan di antara kami, kami jadikan engkau pemuka kami. Jika engkau menginginkan kerajaan, kami jadikan engkau raja kami. Dan jika yang datang kepadamu itu makhluk halus yang engkau lihat dan telah menguasaimu, dan mereka menyebut jin yang mengikuti seseorang "ra''i", karena itu mungkin terjadi, kami akan membelanjakan harta kami untuk mencari obat hingga kami menyembuhkanmu atau kami tidak lagi dapat disalahkan.'
+  - kind: text
+    folded: false
+    page: 50
+    quran_refs: []
+    text_ar: 'فقال رسول الله ﷺ: «ما بى ما تقولون، ما جئتكم بما جئتكم به أطلب أموالكم، ولا الشرف فيكم، ولا الملك عليكم، ولكن الله بعثني إليكم رسولا، وانزل على كتابا، وأمرنى أن أكون لكم بشيرا ونذيرا، فبلغتكم رسالة ربى ونصحت لكم، فان تقبلوا منى ما جئتكم به فهو حظكم من الدنيا والآخرة، وإن تردوه على أصبر لأمر الله حتى يحكم الله بيني وبينكم» - أو كما قال رسول الله ﷺ فقالوا يا محمد فان كنت غير قابل منا ما عرضنا عليك فقد علمت أنه ليس أحد من الناس أضيق بلادا، ولا أقل مالا، ولا أشد عيشا منا. فسل لنا ربك الّذي بعثك بما بعثك به فليسير عنا هذه الجبال التي قد ضيقت علينا، وليبسط لنا بلادنا، وليجر فيها أنهارا كأنهار الشام والعراق، وليبعث لنا من مضى من آبائنا، وليكن فيما يبعث لنا منهم قصي بن كلاب فإنه كان شيخا صدوقا فنسألهم عما تقول أحق هو أم باطل؟ فان فعلت ما سألناك وصدقوك صدقناك وعرفنا به منزلتك عند الله وأنه بعثك رسولا كما تقول. فقال لهم رسول الله ﷺ «ما بهذا بعثت إنما جئتكم من عند الله بما بعثني به فقد بلغتكم ما أرسلت به إليكم، فان تقبلوه فهو حظكم في الدنيا والآخرة، وإن تردوا على أصبر لأمر الله حتى يحكم الله بيني وبينكم»'
+    text:
+      fr: 'Le Messager d''Allah ﷺ dit : « Il n''y a pas en moi ce que vous dites. Je ne vous ai pas apporté ce que je vous apporte pour chercher vos biens, ni l''honneur parmi vous, ni la royauté sur vous. Mais Allah m''a envoyé vers vous comme messager, a fait descendre sur moi un Livre et m''a ordonné d''être pour vous un annonciateur et un avertisseur. Je vous ai transmis le message de mon Seigneur et je vous ai conseillés sincèrement. Si vous acceptez de moi ce que je vous apporte, c''est votre part de ce monde et de l''au-delà. Si vous me le rejetez, je patienterai pour l''ordre d''Allah, jusqu''à ce qu''Allah juge entre moi et vous », ou comme dit le Messager d''Allah ﷺ.
+
+
+        Ils dirent : ô Muḥammad, si tu n''acceptes pas ce que nous te proposons, tu sais que personne n''a un pays plus étroit, moins de biens et une vie plus dure que nous. Demande donc pour nous à ton Seigneur, qui t''a envoyé avec ce avec quoi Il t''a envoyé, qu''Il éloigne de nous ces montagnes qui nous resserrent, qu''Il étende notre pays, qu''Il y fasse couler des fleuves comme ceux du Shām et de l''Irak, et qu''Il ressuscite pour nous nos pères passés. Que parmi ceux qu''Il ressuscitera il y ait Quṣayy ibn Kilāb, car c''était un vieillard véridique. Nous les interrogerons sur ce que tu dis : est-ce vrai ou faux ? Si tu fais ce que nous t''avons demandé et qu''ils te confirment, nous te croirons, et nous connaîtrons par là ton rang auprès d''Allah et qu''Il t''a envoyé comme messager, comme tu le dis.
+
+
+        Le Messager d''Allah ﷺ leur dit : « Ce n''est pas avec cela que j''ai été envoyé. Je ne vous ai apporté, de la part d''Allah, que ce avec quoi Il m''a envoyé, et je vous ai transmis ce avec quoi j''ai été envoyé vers vous. Si vous l''acceptez, c''est votre part de ce monde et de l''au-delà. Si vous me le rejetez, je patienterai pour l''ordre d''Allah, jusqu''à ce qu''Allah juge entre moi et vous. »'
+      en: 'The Messenger of Allah ﷺ said: "There is not in me what you say. I have not brought you what I have brought to seek your wealth, nor honour among you, nor kingship over you. But Allah has sent me to you as a messenger, sent down a Book to me and commanded me to be for you a bringer of good news and a warner. I have conveyed to you the message of my Lord and counselled you sincerely. If you accept from me what I have brought you, it is your share of this world and the hereafter. If you throw it back at me, I will be patient for the command of Allah until Allah judges between me and you", or as the Messenger of Allah ﷺ said.
+
+
+        They said: O Muhammad, if you will not accept from us what we have offered you, you know that no one has a narrower land, less wealth and a harder life than we. So ask your Lord for us, who sent you with what He sent you with, to move away from us these mountains that hem us in, to spread out our land for us, to make rivers run in it like the rivers of Sham and Iraq, and to raise for us those of our fathers who have passed. Let there be among those raised for us Qusayy ibn Kilab, for he was a truthful old man. We will ask them about what you say: is it true or false? If you do what we have asked and they confirm you, we will believe you, and by it we will know your rank with Allah and that He sent you as a messenger, as you say.
+
+
+        The Messenger of Allah ﷺ said to them: "It is not with this that I was sent. I have brought you from Allah only what He sent me with, and I have conveyed to you what I was sent to you with. If you accept it, it is your share in this world and the hereafter. If you throw it back at me, I will be patient for the command of Allah until Allah judges between me and you."'
+      id: 'Rasulullah ﷺ bersabda: "Tidak ada padaku apa yang kalian katakan. Aku tidak membawakan kalian apa yang kubawa untuk mencari harta kalian, atau kemuliaan di antara kalian, atau kerajaan atas kalian. Tetapi Allah mengutusku kepada kalian sebagai rasul, menurunkan kepadaku sebuah Kitab, dan memerintahkanku menjadi pembawa kabar gembira dan pemberi peringatan bagi kalian. Aku telah menyampaikan kepada kalian risalah Tuhanku dan menasihati kalian dengan tulus. Jika kalian menerima dariku apa yang kubawa, itulah bagian kalian dari dunia dan akhirat. Jika kalian menolaknya, aku bersabar atas perintah Allah hingga Allah memutuskan antara aku dan kalian", atau sebagaimana sabda Rasulullah ﷺ.
+
+
+        Mereka berkata: wahai Muhammad, jika engkau tidak menerima apa yang kami tawarkan, engkau tahu bahwa tidak ada orang yang negerinya lebih sempit, hartanya lebih sedikit, dan hidupnya lebih keras daripada kami. Maka mintalah untuk kami kepada Tuhanmu yang mengutusmu dengan apa yang Dia utuskan, agar Dia menjauhkan dari kami gunung-gunung yang menyempitkan kami ini, membentangkan negeri kami, mengalirkan di dalamnya sungai-sungai seperti sungai Syam dan Irak, dan membangkitkan untuk kami bapak-bapak kami yang telah lalu. Hendaklah di antara yang dibangkitkan itu Qushay bin Kilab, karena ia orang tua yang jujur. Kami akan bertanya kepada mereka tentang yang engkau katakan: benarkah atau batil? Jika engkau melakukan apa yang kami minta dan mereka membenarkanmu, kami akan membenarkanmu, dan dengan itu kami mengetahui kedudukanmu di sisi Allah dan bahwa Dia mengutusmu sebagai rasul seperti yang engkau katakan.
+
+
+        Rasulullah ﷺ bersabda kepada mereka: "Bukan dengan ini aku diutus. Aku hanya membawakan kalian dari sisi Allah apa yang dengannya Dia mengutusku, dan aku telah menyampaikan kepada kalian apa yang aku diutus dengannya. Jika kalian menerimanya, itulah bagian kalian di dunia dan akhirat. Jika kalian menolaknya, aku bersabar atas perintah Allah hingga Allah memutuskan antara aku dan kalian."'
+  - kind: text
+    folded: false
+    page: 51
+    quran_refs: []
+    text_ar: 'قالوا فان لم تفعل لنا هذا فخذ لنفسك فسل ربك أن يبعث لنا ملكا يصدقك بما تقول، ويراجعنا عنك، وتسأله فيجعل لنا جنانا وكنوزا وقصورا من ذهب وفضة، ويغنيك عما نراك تبتغي فإنك تقوم في الأسواق وتلتمس المعايش كما نلتمسه حتى نعرف فضل منزلتك من ربك إن كنت رسولا كما تزعم، فقال لهم «ما أنا بفاعل، ما أنا بالذي يسأل ربه هذا، وما بعثت إليكم بهذا، ولكن الله بعثني بشيرا ونذيرا فان تقبلوا ما جئتكم به فهو حظكم في الدنيا والآخرة، وإن تردوه على أصبر لأمر الله حتى يحكم الله بيني وبينكم». قالوا فاسقط السماء كما زعمت أن ربك إن شاء فعل، فانا لن نؤمن لك إلا أن تفعل فقال: «ذلك إلى الله إن شاء فعل بكم ذلك» فقالوا يا محمد ما علم ربك أنا سنجلس معك ونسألك عما سألناك عنه، ونطلب منك ما نطلب، فيتقدم إليك ويعلمك ما تراجعنا به، ويخبرك ما هو صانع في ذلك بنا إذا لم نقبل منك ما جئتنا به؟ فقد بلغنا أنه إنما يعلمك هذا رجل باليمامة يقال له الرحمن، وإنا والله لا نؤمن بالرحمن أبدا فقد أعذرنا إليك يا محمد، أما والله لا نتركك وما فعلت بنا حتى نهلكك أو تهلكنا. وقال قائلهم: نحن نعبد الملائكة وهي بنات الله، وقال قائلهم: لن نؤمن لك حتى تأتينا بالله والملائكة قبيلا.'
+    text:
+      fr: 'Ils dirent : si tu ne fais pas cela pour nous, prends pour toi-même. Demande à ton Seigneur de nous envoyer un ange qui confirme ce que tu dis et nous réponde à ta place, et demande-Lui de nous [lire : te] donner des jardins, des trésors et des palais d''or et d''argent, et de te dispenser de ce que nous te voyons rechercher. Car tu te tiens dans les marchés et tu cherches à gagner ta vie comme nous. Nous connaîtrons ainsi la supériorité de ton rang auprès de ton Seigneur, si tu es un messager comme tu l''affirmes. Il leur dit : « Je ne le ferai pas. Je ne suis pas de ceux qui demandent cela à leur Seigneur, et ce n''est pas avec cela que j''ai été envoyé vers vous. Mais Allah m''a envoyé comme annonciateur et avertisseur. Si vous acceptez ce que je vous apporte, c''est votre part de ce monde et de l''au-delà. Si vous me le rejetez, je patienterai pour l''ordre d''Allah, jusqu''à ce qu''Allah juge entre moi et vous. »
+
+
+        Ils dirent : fais donc tomber le ciel, puisque tu as affirmé que ton Seigneur le ferait s''Il le voulait. Nous ne te croirons que si tu le fais. Il dit : « Cela revient à Allah. S''Il le veut, Il vous le fera. » Ils dirent : ô Muḥammad, ton Seigneur ne savait-Il pas que nous nous assiérions avec toi, que nous t''interrogerions comme nous l''avons fait et que nous te demanderions ce que nous te demandons ? Il t''aurait alors prévenu, t''aurait appris quoi nous répondre et t''aurait informé de ce qu''Il ferait de nous si nous n''acceptions pas ce que tu nous apportes. Il nous est parvenu que celui qui t''enseigne cela n''est qu''un homme de la Yamāma appelé ar-Raḥmān, et par Allah, nous ne croirons jamais en ar-Raḥmān. Nous n''avons plus rien à nous reprocher envers toi, ô Muḥammad. Par Allah, nous ne te laisserons pas, après ce que tu nous as fait, avant de te faire périr ou que tu nous fasses périr. L''un d''eux dit : nous adorons les anges, et elles sont les filles d''Allah. Un autre dit : nous ne te croirons pas avant que tu ne fasses venir Allah et les anges devant nous.'
+      en: 'They said: if you will not do this for us, then take for yourself. Ask your Lord to send us an angel who will confirm what you say and answer us on your behalf, and ask Him to make for us [read: for you] gardens, treasures and palaces of gold and silver, and to free you from what we see you seeking. For you stand in the markets and look for a living as we do. So we shall know the excellence of your rank with your Lord, if you are a messenger as you claim. He said to them: "I will not do it. I am not one to ask his Lord for this, and I was not sent to you with this. But Allah sent me as a bringer of good news and a warner. If you accept what I have brought you, it is your share in this world and the hereafter. If you throw it back at me, I will be patient for the command of Allah until Allah judges between me and you."
+
+
+        They said: then make the sky fall, as you have claimed that your Lord would do it if He willed. We will not believe you unless you do. He said: "That is for Allah. If He wills, He will do that to you." They said: O Muhammad, did your Lord not know that we would sit with you, ask you what we have asked and demand of you what we demand? He would then have come to you beforehand, taught you how to answer us and told you what He would do with us if we did not accept from you what you brought. It has reached us that the one who teaches you this is only a man in the Yamama called ar-Rahman, and by Allah, we will never believe in ar-Rahman. We have nothing left to blame ourselves for towards you, O Muhammad. By Allah, we will not leave you, after what you have done to us, until we destroy you or you destroy us. One of them said: we worship the angels, and they are the daughters of Allah. Another said: we will not believe you until you bring Allah and the angels before us.'
+      id: 'Mereka berkata: jika engkau tidak melakukan ini untuk kami, ambillah untuk dirimu. Mintalah kepada Tuhanmu agar mengutus kepada kami malaikat yang membenarkan apa yang engkau katakan dan menjawab kami untukmu, dan mintalah agar Dia menjadikan bagi kami [baca: bagimu] kebun-kebun, perbendaharaan, dan istana-istana emas dan perak, serta mencukupkanmu dari apa yang kami lihat engkau cari. Karena engkau berdiri di pasar dan mencari penghidupan seperti kami. Dengan begitu kami mengetahui keutamaan kedudukanmu di sisi Tuhanmu, jika engkau rasul seperti yang engkau nyatakan. Beliau bersabda kepada mereka: "Aku tidak akan melakukannya. Aku bukan orang yang meminta ini kepada Tuhannya, dan bukan dengan ini aku diutus kepada kalian. Tetapi Allah mengutusku sebagai pembawa kabar gembira dan pemberi peringatan. Jika kalian menerima apa yang kubawa, itulah bagian kalian di dunia dan akhirat. Jika kalian menolaknya, aku bersabar atas perintah Allah hingga Allah memutuskan antara aku dan kalian."
+
+
+        Mereka berkata: kalau begitu jatuhkanlah langit, seperti yang engkau nyatakan bahwa Tuhanmu akan melakukannya jika Dia mau. Kami tidak akan percaya kepadamu kecuali jika engkau melakukannya. Beliau bersabda: "Itu urusan Allah. Jika Dia menghendaki, Dia akan melakukannya terhadap kalian." Mereka berkata: wahai Muhammad, tidakkah Tuhanmu tahu bahwa kami akan duduk bersamamu, menanyaimu apa yang kami tanyakan, dan meminta darimu apa yang kami minta? Tentu Dia mendahuluimu, mengajarimu jawaban untuk kami, dan memberitahumu apa yang akan Dia perbuat terhadap kami jika kami tidak menerima apa yang engkau bawa. Telah sampai kepada kami bahwa yang mengajarimu ini hanyalah seorang lelaki di Yamamah bernama ar-Rahman, dan demi Allah, kami tidak akan pernah beriman kepada ar-Rahman. Kami tidak lagi dapat disalahkan terhadapmu, wahai Muhammad. Demi Allah, kami tidak akan membiarkanmu, sesudah apa yang engkau perbuat terhadap kami, hingga kami membinasakanmu atau engkau membinasakan kami. Seorang dari mereka berkata: kami menyembah malaikat, dan mereka putri-putri Allah. Yang lain berkata: kami tidak akan percaya kepadamu sebelum engkau mendatangkan Allah dan para malaikat di hadapan kami.'
+  - kind: text
+    folded: false
+    page: 51
+    quran_refs: []
+    text_ar: فلما قالوا ذلك قام رسول الله ﷺ عنهم وقام معه عبد الله بن أبى أمية بن المغيرة بن عبد الله بن عمر بن مخزوم - وهو ابن عمته عاتكة بنت عبد المطلب - فقال يا محمد عرض عليك قومك ما عرضوا فلم تقبله. ثم سألوك لأنفسهم أمورا ليعرفوا بها منزلتك من الله فلم تفعل، ثم سألوك أن تعجل ما تخوفهم به من العذاب، فو الله لا أو من لك أبدا حتى تتخذ إلى السماء سلما ثم ترقى منه وأنا انظر حتى تأتيها وتأتى معك بنسخة منشورة ومعك أربعة من الملائكة يشهدون لك أنك كما تقول. وأيم الله لو فعلت ذلك لظننت أنى لا أصدقك. ثم انصرف عن رسول الله ﷺ وانصرف رسول الله ﷺ إلى أهله حزينا أسفا لما فاته بما طمع فيه من قومه حين دعوه، ولما رأى من مباعدتهم إياه. وهذا المجلس الّذي اجتمع عليه هؤلاء الملأ مجلس ظلم وعدوان وعناد، ولهذا اقتضت الحكمة الإلهية، والرحمة الربانية، الا يجابوا إلى ما سألوا لأن الله علم أنهم لا يؤمنون بذلك فيعاجلهم بالعذاب *
+    text:
+      fr: 'Quand ils eurent dit cela, le Messager d''Allah ﷺ les quitta. ʿAbd Allāh ibn Abī Umayya ibn al-Mughīra ibn ʿAbd Allāh ibn ʿUmar ibn Makhzūm, fils de sa tante paternelle ʿĀtika bint ʿAbd al-Muṭṭalib, se leva avec lui et dit : ô Muḥammad, ton peuple t''a proposé ce qu''il t''a proposé, et tu ne l''as pas accepté. Puis ils t''ont demandé des choses pour eux-mêmes, afin de connaître par là ton rang auprès d''Allah, et tu ne l''as pas fait. Puis ils t''ont demandé de hâter le châtiment dont tu les menaces. Par Allah, je ne te croirai jamais, jusqu''à ce que tu prennes une échelle vers le ciel et que tu y montes, sous mes yeux, jusqu''à l''atteindre, puis que tu apportes avec toi un écrit déployé, avec quatre anges qui attestent que tu es comme tu le dis. Et par Allah, si tu le faisais, je pense que je ne te croirais pas. Puis il quitta le Messager d''Allah ﷺ. Le Messager d''Allah ﷺ s''en alla vers sa famille, triste et désolé d''avoir perdu ce qu''il espérait des siens quand ils l''avaient appelé, et de voir combien ils s''éloignaient de lui.
+
+
+        Cette assemblée où ces notables s''étaient réunis fut une assemblée d''injustice, d''agression et d''obstination. C''est pourquoi la sagesse divine et la miséricorde du Seigneur voulurent qu''on ne leur accorde pas ce qu''ils demandaient, car Allah savait qu''ils n''y croiraient pas et qu''Il hâterait alors pour eux le châtiment.'
+      en: 'When they had said that, the Messenger of Allah ﷺ got up and left them. ''Abd Allah ibn Abi Umayya ibn al-Mughira ibn ''Abd Allah ibn ''Umar ibn Makhzum, the son of his father''s sister ''Atika bint ''Abd al-Muttalib, got up with him and said: O Muhammad, your people offered you what they offered, and you did not accept it. Then they asked you things for themselves, to know by them your rank with Allah, and you did not do it. Then they asked you to hasten the punishment with which you frighten them. By Allah, I will never believe you until you take a ladder to the sky and climb it while I look on, until you reach it, and bring with you an open writing, and with you four angels who bear witness that you are as you say. And by Allah, if you did that, I think I would not believe you. Then he left the Messenger of Allah ﷺ. The Messenger of Allah ﷺ went away to his family, sad and grieved at the loss of what he had hoped for from his people when they called him, and at seeing how they kept away from him.
+
+
+        This gathering at which these leading men met was a gathering of injustice, aggression and stubbornness. That is why divine wisdom and the mercy of the Lord required that they should not be granted what they asked, for Allah knew that they would not believe by it and that He would then hasten the punishment for them.'
+      id: 'Ketika mereka mengatakan itu, Rasulullah ﷺ bangkit meninggalkan mereka. ''Abdullah bin Abi Umayyah bin al-Mughirah bin ''Abdullah bin ''Umar bin Makhzum, putra bibinya dari pihak ayah, ''Atikah binti ''Abdul Muththalib, bangkit bersamanya dan berkata: wahai Muhammad, kaummu telah menawarkan kepadamu apa yang mereka tawarkan, dan engkau tidak menerimanya. Kemudian mereka meminta kepadamu beberapa hal untuk diri mereka, agar dengannya mereka mengetahui kedudukanmu di sisi Allah, dan engkau tidak melakukannya. Kemudian mereka memintamu menyegerakan azab yang engkau takutkan kepada mereka. Demi Allah, aku tidak akan pernah percaya kepadamu hingga engkau mengambil tangga ke langit, lalu menaikinya sementara aku melihat, hingga engkau mencapainya, dan engkau membawa sebuah naskah yang terbuka bersama empat malaikat yang bersaksi bahwa engkau seperti yang engkau katakan. Dan demi Allah, seandainya engkau melakukannya, kukira aku tetap tidak membenarkanmu. Kemudian ia meninggalkan Rasulullah ﷺ. Rasulullah ﷺ pulang kepada keluarganya, sedih dan menyesal karena hilangnya apa yang beliau harapkan dari kaumnya ketika mereka memanggilnya, dan karena melihat mereka menjauhinya.
+
+
+        Majelis tempat para pemuka ini berkumpul adalah majelis kezaliman, permusuhan, dan pembangkangan. Karena itu hikmah ilahi dan rahmat Tuhan menghendaki agar mereka tidak dikabulkan dalam apa yang mereka minta, karena Allah mengetahui bahwa mereka tidak akan beriman dengannya sehingga Dia menyegerakan azab bagi mereka.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا عرضت قريش على النبي ﷺ؟
+      fr: Que proposa Quraysh au Prophète ﷺ ?
+      en: What did Quraysh offer the Prophet ﷺ?
+      id: Apa yang ditawarkan Quraisy kepada Nabi ﷺ?
+    options:
+      ar:
+      - المال والشرف والملك
+      - سيفا وفرسا
+      - أرضا بالشام
+      - مفتاح المدينة
+      fr:
+      - Des biens, l'honneur et la royauté
+      - Une épée et un cheval
+      - Une terre au Shām
+      - La clé de Médine
+      en:
+      - Wealth, honour and kingship
+      - A sword and a horse
+      - Land in Sham
+      - The key of Medina
+      id:
+      - Harta, kemuliaan, dan kerajaan
+      - Pedang dan kuda
+      - Tanah di Syam
+      - Kunci Madinah
+  - block: 1
+    question:
+      ar: من أراد القوم أن يبعث لهم من آبائهم؟
+      fr: Quel ancêtre voulaient-ils voir ressuscité ?
+      en: Which forefather did they want raised?
+      id: Leluhur mana yang mereka minta dibangkitkan?
+    options:
+      ar:
+      - قصي بن كلاب
+      - هاشم
+      - عبد المطلب
+      - عدنان
+      fr:
+      - Quṣayy ibn Kilāb
+      - Hāshim
+      - ʿAbd al-Muṭṭalib
+      - ʿAdnān
+      en:
+      - Qusayy ibn Kilab
+      - Hashim
+      - '''Abd al-Muttalib'
+      - '''Adnan'
+      id:
+      - Qushay bin Kilab
+      - Hasyim
+      - '''Abdul Muththalib'
+      - '''Adnan'
+  - block: 3
+    question:
+      ar: كيف انصرف النبي ﷺ إلى أهله؟
+      fr: Dans quel état le Prophète ﷺ retourna-t-il vers les siens ?
+      en: How did the Prophet ﷺ return to his family?
+      id: Bagaimana keadaan Nabi ﷺ ketika pulang kepada keluarganya?
+    options:
+      ar:
+      - حزينا أسفا
+      - ضاحكا
+      - غاضبا على أبي طالب
+      - مريضا
+      fr:
+      - Triste et désolé
+      - Riant
+      - En colère contre Abū Ṭālib
+      - Malade
+      en:
+      - Sad and grieved
+      - Laughing
+      - Angry with Abu Talib
+      - Ill
+      id:
+      - Sedih dan menyesal
+      - Tertawa
+      - Marah kepada Abu Thalib
+      - Sakit
+- id: adha.04
+  title:
+    ar: الصفا ذهبا
+    fr: Aṣ-Ṣafā changé en or
+    en: As-Safa turned to gold
+    id: Ash-Shafa menjadi emas
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 52
+    quran_refs:
+    - '17:59'
+    text_ar: 'كما قال الامام احمد حدثنا عثمان بن محمد حدثنا جرير عن الأعمش عن جعفر بن إياس عن سعيد بن جبير عن ابن عباس. قال: سأل أهل مكة رسول الله ﷺ أن يجعل لهم الصفا ذهبا، وأن ينحى عنهم الجبال فيزدرعوا، فقيل له إن شئت أن تستأنى بهم، وإن شئت أن تؤتيهم الّذي سألوا فان كفروا هلكوا كما أهلكت من قبلهم الأمم. قال: «لا بل أستأني بهم» فانزل الله تعالى ﴿وَما مَنَعَنا أَنْ نُرْسِلَ بِالْآياتِ إِلاّ أَنْ كَذَّبَ بِهَا الْأَوَّلُونَ، وَآتَيْنا ثَمُودَ النّاقَةَ مُبْصِرَةً فَظَلَمُوا بِها﴾ الآية. وهكذا رواه النسائي من حديث جرير.'
+    text:
+      fr: 'L''imam Aḥmad rapporte ainsi, avec sa chaîne, qu''Ibn ʿAbbās dit : les gens de La Mecque demandèrent au Messager d''Allah ﷺ de leur changer aṣ-Ṣafā en or et d''écarter d''eux les montagnes, pour qu''ils puissent cultiver. On lui dit : si tu veux, tu patienteras avec eux, et si tu veux, tu leur donneras ce qu''ils ont demandé, mais s''ils mécroient, ils périront comme J''ai fait périr les communautés avant eux. Il dit : « Non, je patienterai plutôt avec eux. » Alors Allah le Très-Haut fit descendre : {Rien ne Nous a empêché d''envoyer les signes, sinon que les anciens les ont traités de mensonges. Nous avons donné à Thamūd la chamelle, signe visible, et ils furent injustes envers elle}, le verset. An-Nasāʾī l''a rapporté de même par Jarīr.'
+      en: 'So Imam Ahmad reported, with his chain, that Ibn ''Abbas said: the people of Mecca asked the Messenger of Allah ﷺ to turn as-Safa into gold for them and to remove the mountains from them so that they could farm. It was said to him: if you wish, you will be patient with them, and if you wish, you will give them what they asked, but if they disbelieve they will perish as I destroyed the communities before them. He said: "No, I will rather be patient with them." Then Allah the Exalted sent down: {Nothing kept Us from sending the signs but that the ancients called them lies. We gave Thamud the she-camel, a sign plain to see, and they did wrong by her}, the verse. An-Nasa''i reported it likewise through Jarir.'
+      id: 'Demikianlah Imam Ahmad meriwayatkan, dengan sanadnya, bahwa Ibnu ''Abbas berkata: penduduk Makkah meminta Rasulullah ﷺ menjadikan ash-Shafa emas bagi mereka dan menyingkirkan gunung-gunung dari mereka agar mereka dapat bercocok tanam. Dikatakan kepadanya: jika engkau mau, engkau bersabar terhadap mereka, dan jika engkau mau, engkau beri mereka apa yang mereka minta, tetapi jika mereka kafir, mereka binasa sebagaimana Aku membinasakan umat-umat sebelum mereka. Beliau bersabda: "Tidak, aku lebih memilih bersabar terhadap mereka." Maka Allah Ta''ala menurunkan: {Tidak ada yang mencegah Kami mengirim tanda-tanda selain bahwa orang-orang dahulu mendustakannya. Kami berikan kepada Tsamud unta betina sebagai tanda yang nyata, lalu mereka menzaliminya}, ayat ini. An-Nasa''i meriwayatkannya demikian pula melalui Jarir.'
+  - kind: text
+    folded: false
+    page: 52
+    quran_refs: []
+    text_ar: 'وقال أحمد حدثنا عبد الرحمن حدثنا سفيان عن سلمة بن كهيل عن عمران بن حكيم عن ابن عباس. قال قالت قريش للنّبيّ ﷺ: ادع لنا ربك يجعل لنا الصفا ذهبا ونؤمن بك، وقال وتفعلوا؟ قالوا نعم قال فدعا فأتاه جبريل فقال إن ربك يقرأ عليك السلام ويقول لك إن شئت أصبح الصفا لهم ذهبا. فمن كفر منهم بعد ذلك أعذبه عذابا لا أعذبه أحدا من العالمين، وإن شئت فتحت لهم باب الرحمة والتوبة، قال: «بل التوبة والرحمة». وهذان اسنادان جيدان، وقد جاء مرسلا عن جماعة من التابعين منهم سعيد بن جبير وقتادة وابن جريج وغير واحد.'
+    text:
+      fr: 'Aḥmad rapporte, avec sa chaîne, qu''Ibn ʿAbbās dit : Quraysh dit au Prophète ﷺ : invoque ton Seigneur pour qu''Il change aṣ-Ṣafā en or, et nous croirons en toi. Il dit : le ferez-vous ? Ils dirent : oui. Il invoqua, et Jibrīl vint à lui et dit : ton Seigneur te salue et te dit : si tu veux, aṣ-Ṣafā sera pour eux de l''or au matin, mais celui d''entre eux qui mécroira après cela, Je le châtierai d''un châtiment dont Je ne châtie personne au monde. Et si tu veux, J''ouvrirai pour eux la porte de la miséricorde et du repentir. Il dit : « Plutôt le repentir et la miséricorde. » Ce sont deux bonnes chaînes. Le récit est aussi rapporté, sans mention du compagnon, par un groupe de successeurs, dont Saʿīd ibn Jubayr, Qatāda, Ibn Jurayj et d''autres.'
+      en: 'Ahmad reported, with his chain, that Ibn ''Abbas said: Quraysh said to the Prophet ﷺ: pray to your Lord for us to turn as-Safa into gold for us, and we will believe in you. He said: will you do so? They said: yes. He prayed, and Jibril came to him and said: your Lord gives you greeting of peace and says to you: if you wish, as-Safa will be gold for them in the morning, but whoever of them disbelieves after that, I will punish him with a punishment with which I punish no one in the world. And if you wish, I will open for them the door of mercy and repentance. He said: "Rather repentance and mercy." These are two good chains. It has also come, without mention of the companion, from a group of successors, among them Sa''id ibn Jubayr, Qatada, Ibn Jurayj and others.'
+      id: 'Ahmad meriwayatkan, dengan sanadnya, bahwa Ibnu ''Abbas berkata: Quraisy berkata kepada Nabi ﷺ: berdoalah untuk kami kepada Tuhanmu agar menjadikan ash-Shafa emas bagi kami, dan kami akan beriman kepadamu. Beliau berkata: apakah kalian akan melakukannya? Mereka berkata: ya. Beliau berdoa, lalu Jibril mendatanginya dan berkata: Tuhanmu menyampaikan salam kepadamu dan berfirman kepadamu: jika engkau mau, ash-Shafa menjadi emas bagi mereka esok pagi, tetapi siapa di antara mereka yang kafir sesudah itu, Aku akan mengazabnya dengan azab yang tidak Kutimpakan kepada seorang pun di seluruh alam. Dan jika engkau mau, Kubukakan bagi mereka pintu rahmat dan tobat. Beliau bersabda: "Lebih baik tobat dan rahmat." Ini dua sanad yang baik. Kisah ini juga datang tanpa penyebutan sahabat dari sekelompok tabiin, di antaranya Sa''id bin Jubair, Qatadah, Ibnu Juraij, dan lainnya.'
+  - kind: text
+    folded: false
+    page: 52
+    quran_refs: []
+    text_ar: 'وروى الامام احمد والترمذي من حديث عبد الله بن المبارك حدثنا يحيى بن أيوب عن عبيد الله بن زحر عن على بن يزيد عن القاسم عن [حاشية: في الأصلين: القاسم بن أبى أمامة، وإنما هو القاسم بن عبد الرحمن مولى بنى أمية الدمشقيّ ولم يرو عن أحد من الصحابة إلا عن أبى أمامة. كما في الخلاصة.] أبى أمامة عن النبي ﷺ قال: «عرض على ربى عز وجل أن يجعل لي بطحاء مكة ذهبا، فقلت لا يا رب أشبع يوما وأجوع يوما - أو نحو ذلك - فإذا جعت تضرعت إليك وذكرتك، وإذا شبعت حمدتك وشكرتك» لفظ احمد. وقال الترمذي هذا حديث حسن، وعلى بن يزيد يضعف في الحديث.'
+    text:
+      fr: 'L''imam Aḥmad et at-Tirmidhī rapportent, par ʿAbd Allāh ibn al-Mubārak, avec sa chaîne, d''al-Qāsim, d''Abū Umāma [note de l''édition : les deux originaux portent : al-Qāsim ibn Abī Umāma. C''est en fait al-Qāsim ibn ʿAbd ar-Raḥmān, affranchi des Banū Umayya, de Damas, qui n''a rapporté d''aucun compagnon sauf d''Abū Umāma, comme il est dit dans al-Khulāṣa], que le Prophète ﷺ dit : « Mon Seigneur, Puissant et Majestueux, m''a proposé de changer pour moi la vallée de La Mecque en or. Je dis : non, ô Seigneur ! Que je sois rassasié un jour et que j''aie faim un jour, ou à peu près cela. Quand j''aurai faim, je T''implorerai humblement et je me souviendrai de Toi, et quand je serai rassasié, je Te louerai et je Te remercierai. » C''est le texte d''Aḥmad. At-Tirmidhī dit : c''est un bon hadith, et ʿAlī ibn Yazīd est jugé faible dans le hadith.'
+      en: 'Imam Ahmad and at-Tirmidhi reported, through ''Abd Allah ibn al-Mubarak, with his chain, from al-Qasim, from Abu Umama [note from the edition: the two originals have: al-Qasim ibn Abi Umama. He is in fact al-Qasim ibn ''Abd ar-Rahman, freedman of the Banu Umayya, of Damascus, who reported from no companion except Abu Umama, as is said in al-Khulasa], that the Prophet ﷺ said: "My Lord, Mighty and Majestic, offered to turn the valley of Mecca into gold for me. I said: no, O Lord! Let me have my fill one day and be hungry one day, or something like that. When I am hungry I will implore You humbly and remember You, and when I have my fill I will praise You and thank You." This is the wording of Ahmad. At-Tirmidhi said: this is a good hadith, and ''Ali ibn Yazid is judged weak in hadith.'
+      id: 'Imam Ahmad dan at-Tirmidzi meriwayatkan, melalui ''Abdullah bin al-Mubarak, dengan sanadnya, dari al-Qasim, dari Abu Umamah [catatan edisi: dalam dua naskah asli: al-Qasim bin Abi Umamah. Sebenarnya ia al-Qasim bin ''Abdurrahman, maula Bani Umayyah, dari Damaskus, dan ia tidak meriwayatkan dari seorang sahabat pun selain Abu Umamah, sebagaimana dalam al-Khulashah], bahwa Nabi ﷺ bersabda: "Tuhanku ''Azza wa Jalla menawarkan kepadaku untuk menjadikan lembah Makkah emas bagiku. Aku berkata: tidak, wahai Tuhanku! Biarlah aku kenyang sehari dan lapar sehari, atau kurang lebih demikian. Jika lapar, aku merendahkan diri memohon kepada-Mu dan mengingat-Mu, dan jika kenyang, aku memuji-Mu dan bersyukur kepada-Mu." Ini lafaz Ahmad. At-Tirmidzi berkata: ini hadis hasan, dan ''Ali bin Yazid dinilai lemah dalam hadis.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا سألت قريش أن يصير الصفا؟
+      fr: En quoi demandèrent-ils que fût changé aṣ-Ṣafā ?
+      en: What did they ask as-Safa to be turned into?
+      id: Mereka meminta ash-Shafa dijadikan apa?
+    options:
+      ar:
+      - ذهبا
+      - نهرا
+      - بستانا
+      - فضة
+      fr:
+      - En or
+      - En fleuve
+      - En jardin
+      - En argent
+      en:
+      - Gold
+      - A river
+      - A garden
+      - Silver
+      id:
+      - Emas
+      - Sungai
+      - Kebun
+      - Perak
+  - block: 1
+    question:
+      ar: ماذا اختار النبي ﷺ لقومه؟
+      fr: Que choisit le Prophète ﷺ pour son peuple ?
+      en: What did the Prophet ﷺ choose for his people?
+      id: Apa yang dipilih Nabi ﷺ untuk kaumnya?
+    options:
+      ar:
+      - التوبة والرحمة
+      - الذهب
+      - العذاب
+      - الهجرة
+      fr:
+      - Le repentir et la miséricorde
+      - L'or
+      - Le châtiment
+      - L'émigration
+      en:
+      - Repentance and mercy
+      - Gold
+      - Punishment
+      - Emigration
+      id:
+      - Tobat dan rahmat
+      - Emas
+      - Azab
+      - Hijrah
+  - block: 2
+    question:
+      ar: ماذا يفعل ﷺ إذا شبع؟
+      fr: Que fait-il ﷺ quand il est rassasié ?
+      en: What does he ﷺ do when he has his fill?
+      id: Apa yang beliau ﷺ lakukan ketika kenyang?
+    options:
+      ar:
+      - يحمد ربه ويشكره
+      - ينام
+      - يسافر
+      - يصوم
+      fr:
+      - Il loue son Seigneur et Le remercie
+      - Il dort
+      - Il voyage
+      - Il jeûne
+      en:
+      - He praises his Lord and thanks Him
+      - He sleeps
+      - He travels
+      - He fasts
+      id:
+      - Memuji Tuhannya dan bersyukur
+      - Tidur
+      - Bepergian
+      - Berpuasa
+- id: adha.05
+  title:
+    ar: أسئلة أحبار يهود
+    fr: Les trois questions
+    en: The three questions
+    id: Tiga pertanyaan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 52
+    quran_refs: []
+    text_ar: 'وقال محمد بن إسحاق: حدثني شيخ من أهل مصر - قدم علينا منذ بضع وأربعين سنة - عن عكرمة عن ابن عباس. قال: بعثت قريش النضر بن الحارث وعقبة بن أبى معيط إلى أحبار يهود بالمدينة، فقالوا لهما سلوهم عن محمد وصفا لهم صفته وأخبراهم بقوله فإنهم أهل الكتاب الأول، وعندهم علم ما ليس عندنا من علم الأنبياء. فخرجا حتى قدما المدينة فسألا أحبار يهود عن رسول الله ﷺ ووصفا لهم أمره وبعض قوله، وقالا إنكم أهل التوراة وقد جئنا كم لتخبرونا عن صاحبنا هذا. قال فقالت لهم أحبار يهود: سلوه عن ثلاث نأمركم بهن فان أخبركم بهن فهو نبي مرسل، وإن لم يفعل فهو رجل مقتول فروا فيه رأيكم، سلوه عن فتية ذهبوا في الدهر الأول ما كان من أمرهم؟ فإنه قد كان لهم حديث عجيب، وسلوه عن رجل طواف طاف مشارق الأرض ومغاربها ما كان [نبؤه]، وسلوه عن الروح ما هي؟ فان أخبركم بذلك فهو نبي فاتبعوه، وإن لم يخبر كم فإنه رجل متقول فاصنعوا في أمره ما بدا لكم.'
+    text:
+      fr: 'Muḥammad ibn Isḥāq dit : un vieillard d''Égypte, venu chez nous il y a plus de quarante ans, m''a rapporté, de ʿIkrima, qu''Ibn ʿAbbās dit : Quraysh envoya an-Naḍr ibn al-Ḥārith et ʿUqba ibn Abī Muʿayṭ aux rabbins des juifs à Médine. Ils leur dirent : interrogez-les sur Muḥammad, décrivez-le-leur et informez-les de ses paroles, car ils sont les gens du premier Livre et ont, sur les prophètes, une science que nous n''avons pas. Ils partirent et arrivèrent à Médine. Ils interrogèrent les rabbins des juifs sur le Messager d''Allah ﷺ, leur décrivirent son affaire et une partie de ses paroles, et dirent : vous êtes les gens de la Torah, et nous sommes venus à vous pour que vous nous informiez sur notre compagnon.
+
+
+        Les rabbins des juifs leur dirent : interrogez-le sur trois choses que nous vous indiquerons. S''il vous en informe, il est un prophète envoyé. S''il ne le fait pas, c''est un homme tué [lire : un homme qui invente ses paroles], et voyez alors ce que vous ferez de lui. Interrogez-le sur des jeunes gens partis dans les premiers temps : que leur arriva-t-il ? Car leur récit est étonnant. Interrogez-le sur un homme grand voyageur, qui parcourut l''Orient et l''Occident de la terre : quelle est son histoire ? Et interrogez-le sur l''esprit : qu''est-il ? S''il vous en informe, il est un prophète : suivez-le. S''il ne vous en informe pas, c''est un homme qui invente ses paroles : faites de lui ce que bon vous semble.'
+      en: 'Muhammad ibn Ishaq said: an old man of Egypt, who came to us more than forty years ago, told me, from ''Ikrima, that Ibn ''Abbas said: Quraysh sent an-Nadr ibn al-Harith and ''Uqba ibn Abi Mu''ayt to the rabbis of the Jews in Medina. They said to them: ask them about Muhammad, describe him to them and tell them of his words, for they are the people of the first Book and have knowledge of the prophets that we do not have. They set out and came to Medina. They asked the rabbis of the Jews about the Messenger of Allah ﷺ, described to them his affair and some of his words, and said: you are the people of the Torah, and we have come to you so that you may tell us about this companion of ours.
+
+
+        The rabbis of the Jews said to them: ask him about three things that we shall tell you. If he tells you of them, he is a prophet sent by God. If he does not, he is a man killed [read: a man who invents his words], so see what you will do with him. Ask him about some young men who went away in the first age: what became of them? For theirs is an astonishing account. Ask him about a man, a great traveller, who went through the east and the west of the earth: what is his story? And ask him about the spirit: what is it? If he tells you of that, he is a prophet: follow him. If he does not tell you, he is a man who invents his words: do with him as you see fit.'
+      id: 'Muhammad bin Ishaq berkata: seorang tua dari Mesir, yang datang kepada kami lebih dari empat puluh tahun yang lalu, menceritakan kepadaku, dari ''Ikrimah, bahwa Ibnu ''Abbas berkata: Quraisy mengutus an-Nadhr bin al-Harits dan ''Uqbah bin Abi Mu''aith kepada para rabi Yahudi di Madinah. Mereka berkata kepada keduanya: tanyailah mereka tentang Muhammad, gambarkanlah sifatnya kepada mereka, dan beri tahulah mereka ucapannya, karena mereka ahli Kitab yang pertama dan mempunyai ilmu tentang para nabi yang tidak kita miliki. Keduanya berangkat hingga tiba di Madinah. Mereka bertanya kepada para rabi Yahudi tentang Rasulullah ﷺ, menggambarkan perkaranya dan sebagian ucapannya, dan berkata: kalian ahli Taurat, dan kami datang agar kalian memberi tahu kami tentang orang kami ini.
+
+
+        Para rabi Yahudi berkata kepada mereka: tanyailah ia tentang tiga hal yang kami perintahkan kepada kalian. Jika ia memberitahukannya, ia nabi yang diutus. Jika tidak, ia orang yang dibunuh [baca: orang yang mengada-ada ucapan], maka pikirkanlah pendapat kalian tentangnya. Tanyailah ia tentang para pemuda yang pergi pada zaman pertama: apa yang terjadi dengan mereka? Karena mereka punya kisah yang menakjubkan. Tanyailah ia tentang seorang lelaki pengembara yang menjelajahi timur dan barat bumi: bagaimana kisahnya? Dan tanyailah ia tentang ruh: apa itu? Jika ia memberitahukan itu kepada kalian, ia seorang nabi, maka ikutilah ia. Jika tidak, ia orang yang mengada-ada ucapan, maka perbuatlah terhadapnya apa yang kalian kehendaki.'
+  - kind: text
+    folded: false
+    page: 53
+    quran_refs:
+    - 17:85
+    text_ar: 'فاقبل النضر وعقبة حتى قدما على قريش فقالا: يا معشر قريش قد جئنا كم بفصل ما بينكم وبين محمد، قد أمرنا أحبار يهود أن نسأله عن أمور فأخبراهم بها، فجاءوا رسول الله ﷺ فقالوا: يا محمد أخبرنا فسألوه عما أمروهم به. فقال لهم رسول الله ﷺ: «أخبركم غدا بما سألتم عنه» ولم يستثن. فانصرفوا عنه ومكث رسول الله ﷺ خمس عشرة ليلة لا يحدث له في ذلك وحيا، ولا يأتيه جبريل حتى أرجف أهل مكة وقالوا: وعدنا محمد غدا واليوم خمس عشرة ليلة قد أصبحنا فيها لا يخبرنا بشيء مما سألناه عنه، وحتى أحزن رسول الله ﷺ مكث الوحي عنه وشق عليه ما يتكلم به أهل مكة، ثم جاءه جبريل عليه السلام من الله عز وجل بسورة الكهف فيها معاتبته إياه على حزنه عليهم [وخبر] ما سألوه عنه من أمر الفتية والرجل الطواف، وقال الله تعالى ﴿وَيَسْئَلُونَكَ عَنِ الرُّوحِ قُلِ الرُّوحُ مِنْ أَمْرِ رَبِّي وَما أُوتِيتُمْ مِنَ الْعِلْمِ إِلاّ قَلِيلاً﴾. وقد تكلمنا على ذلك كله في التفسير مطولا فمن أراده فعليه بكشفه من هناك.'
+    text:
+      fr: 'An-Naḍr et ʿUqba revinrent auprès de Quraysh et dirent : ô assemblée de Quraysh, nous vous apportons de quoi trancher entre vous et Muḥammad. Les rabbins des juifs nous ont ordonné de l''interroger sur certaines choses, et ils les leur dirent. Ils vinrent au Messager d''Allah ﷺ et dirent : ô Muḥammad, informe-nous, et ils l''interrogèrent sur ce qu''on leur avait indiqué. Le Messager d''Allah ﷺ leur dit : « Je vous informerai demain de ce que vous m''avez demandé », sans ajouter : si Allah le veut. Ils s''en allèrent. Le Messager d''Allah ﷺ resta quinze nuits sans qu''aucune révélation ne lui vienne à ce sujet et sans que Jibrīl ne vienne à lui, au point que les gens de La Mecque répandirent des rumeurs et dirent : Muḥammad nous a promis pour demain, et voici quinze nuits que nous attendons sans qu''il nous informe de rien de ce que nous lui avons demandé. L''arrêt de la révélation attrista le Messager d''Allah ﷺ, et ce que disaient les gens de La Mecque lui pesa. Puis Jibrīl, sur lui le salut, lui apporta de la part d''Allah, Puissant et Majestueux, la sourate de la Caverne. Il s''y trouve un reproche pour sa tristesse à leur sujet, et l''histoire de ce qu''ils lui avaient demandé, celle des jeunes gens et celle de l''homme grand voyageur. Et Allah le Très-Haut dit : {Ils t''interrogent sur l''esprit. Dis : l''esprit relève de l''ordre de mon Seigneur, et vous n''avez reçu que peu de science}. Nous avons parlé longuement de tout cela dans le Tafsīr. Que celui qui le veut l''y consulte.'
+      en: 'An-Nadr and ''Uqba came back to Quraysh and said: O company of Quraysh, we have brought you what will decide between you and Muhammad. The rabbis of the Jews commanded us to ask him about certain things, and they told them of them. They came to the Messenger of Allah ﷺ and said: O Muhammad, tell us, and they asked him about what they had been told to ask. The Messenger of Allah ﷺ said to them: "I will tell you tomorrow what you have asked about", and he did not add: if Allah wills. They left him. The Messenger of Allah ﷺ remained fifteen nights with no revelation coming to him about that and without Jibril coming to him, until the people of Mecca spread rumours and said: Muhammad promised us for tomorrow, and today it is fifteen nights and he tells us nothing of what we asked him. The holding back of revelation saddened the Messenger of Allah ﷺ, and what the people of Mecca were saying weighed on him. Then Jibril, upon him be peace, brought him from Allah, Mighty and Majestic, the sura of the Cave. In it is a reproach to him for his sadness over them, and the account of what they had asked him, the matter of the young men and of the man who was a great traveller. And Allah the Exalted says: {They ask you about the spirit. Say: the spirit belongs to the command of my Lord, and you have been given but little knowledge}. We have spoken of all this at length in the Tafsir. Let whoever wants it look for it there.'
+      id: 'An-Nadhr dan ''Uqbah kembali hingga tiba di Quraisy dan berkata: wahai kaum Quraisy, kami membawakan kalian pemutus antara kalian dan Muhammad. Para rabi Yahudi memerintahkan kami menanyainya tentang beberapa hal, dan keduanya memberitahukannya. Mereka mendatangi Rasulullah ﷺ dan berkata: wahai Muhammad, beri tahulah kami, lalu mereka menanyainya tentang apa yang diperintahkan. Rasulullah ﷺ bersabda kepada mereka: "Akan kuberitahukan kepada kalian besok apa yang kalian tanyakan", tanpa mengucapkan insya Allah. Mereka pergi. Rasulullah ﷺ tinggal selama lima belas malam tanpa datang wahyu kepadanya tentang itu dan tanpa Jibril mendatanginya, hingga penduduk Makkah menyebarkan desas-desus dan berkata: Muhammad menjanjikan kepada kita besok, dan hari ini sudah lima belas malam ia tidak memberitahukan apa pun tentang yang kita tanyakan. Tertahannya wahyu membuat Rasulullah ﷺ sedih, dan ucapan penduduk Makkah terasa berat baginya. Kemudian Jibril, semoga salam atasnya, membawakannya dari Allah ''Azza wa Jalla surah al-Kahfi. Di dalamnya ada teguran atas kesedihannya terhadap mereka, dan berita tentang apa yang mereka tanyakan, yaitu perihal para pemuda dan lelaki pengembara. Dan Allah Ta''ala berfirman: {Mereka bertanya kepadamu tentang ruh. Katakanlah: ruh itu termasuk urusan Tuhanku, dan kalian hanya diberi sedikit ilmu}. Kami telah membahas semua itu panjang lebar dalam Tafsir. Siapa yang menginginkannya hendaklah mencarinya di sana.'
+  - kind: more
+    folded: true
+    page: 53
+    quran_refs:
+    - '18:9'
+    - 18:23-24
+    - 18:83
+    - 17:85
+    - 17:85
+    text_ar: ونزل قوله ﴿أَمْ حَسِبْتَ أَنَّ أَصْحابَ الْكَهْفِ وَالرَّقِيمِ كانُوا مِنْ آياتِنا عَجَباً﴾ ثم شرع في تفصيل أمرهم واعترض في الوسط بتعليمه الاستثناء تحقيقا لا تعليقا في قوله ﴿وَلا تَقُولَنَّ لِشَيْءٍ إِنِّي فاعِلٌ ذلِكَ غَداً * إِلاّ أَنْ يَشاءَ اللهُ وَاُذْكُرْ رَبَّكَ إِذا نَسِيتَ﴾ ثم ذكر قصة موسى لتعلقها بقصة الخضر، ثم ذي القرنين ثم قال ﴿وَيَسْئَلُونَكَ عَنْ ذِي الْقَرْنَيْنِ قُلْ سَأَتْلُوا عَلَيْكُمْ مِنْهُ ذِكْراً﴾ ثم شرح أمره وحكى خبره. وقال في سورة سبحان ﴿وَيَسْئَلُونَكَ عَنِ الرُّوحِ قُلِ الرُّوحُ مِنْ أَمْرِ رَبِّي﴾ أي خلق عجيب من خلقه، وأمر من أمره، قال لها كوني فكانت. وليس لكم الاطلاع على كل ما خلقه، وتصوير حقيقته في نفس الأمر يصعب عليكم بالنسبة إلى قدرة الله تعالى وحكمته، ولهذا قال ﴿وَما أُوتِيتُمْ مِنَ الْعِلْمِ إِلاّ قَلِيلاً﴾ وقد ثبت في الصحيحين أن اليهود سألوا عن ذلك رسول الله ﷺ بالمدينة، فتلا عليهم هذه الآية - فاما أنها نزلت مرة ثانية أو ذكرها جوابا - وإن كان نزولها متقدما ومن قال إنها إنما نزلت بالمدينة واستثناها من سورة سبحان ففي قوله نظر، والله أعلم.
+    text: {}
+  quiz:
+  - block: 0
+    question:
+      ar: إلى من بعثت قريش رسوليها؟
+      fr: Vers qui Quraysh envoya-t-elle ses deux hommes ?
+      en: To whom did Quraysh send their two men?
+      id: Kepada siapa Quraisy mengutus dua orangnya?
+    options:
+      ar:
+      - أحبار يهود بالمدينة
+      - رهبان الشام
+      - ملك الحبشة
+      - كسرى
+      fr:
+      - Les rabbins des juifs à Médine
+      - Les moines du Shām
+      - Le roi d'Abyssinie
+      - Chosroès
+      en:
+      - The rabbis of the Jews in Medina
+      - The monks of Sham
+      - The king of Abyssinia
+      - Chosroes
+      id:
+      - Para rabi Yahudi di Madinah
+      - Para rahib Syam
+      - Raja Habasyah
+      - Kisra
+  - block: 0
+    question:
+      ar: أي هذه من الأسئلة الثلاثة؟
+      fr: Laquelle de ces questions fait partie des trois ?
+      en: Which of these is one of the three questions?
+      id: Mana yang termasuk tiga pertanyaan itu?
+    options:
+      ar:
+      - ما الروح؟
+      - ما الرعد؟
+      - متى الساعة؟
+      - كم عدد النجوم؟
+      fr:
+      - Qu'est-ce que l'esprit ?
+      - Qu'est-ce que le tonnerre ?
+      - Quand viendra l'Heure ?
+      - Combien y a-t-il d'étoiles ?
+      en:
+      - What is the spirit?
+      - What is thunder?
+      - When is the Hour?
+      - How many stars are there?
+      id:
+      - Apa itu ruh?
+      - Apa itu guruh?
+      - Kapan hari Kiamat?
+      - Berapa jumlah bintang?
+  - block: 1
+    question:
+      ar: كم ليلة تأخر الوحي؟
+      fr: Combien de nuits la révélation tarda-t-elle ?
+      en: How many nights was revelation held back?
+      id: Berapa malam wahyu tertahan?
+    options:
+      ar:
+      - خمس عشرة
+      - ثلاث
+      - سبع
+      - أربعون
+      fr:
+      - Quinze
+      - Trois
+      - Sept
+      - Quarante
+      en:
+      - Fifteen
+      - Three
+      - Seven
+      - Forty
+      id:
+      - Lima belas
+      - Tiga
+      - Tujuh
+      - Empat puluh
+- id: adha.06
+  title:
+    ar: لامية أبي طالب
+    fr: Le grand poème d'Abū Ṭālib
+    en: The great poem of Abu Talib
+    id: Syair agung Abu Thalib
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 53
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: ولما خشي أبو طالب دهم العرب أن يركبوه مع قومه قال قصيدته التي تعوذ فيها بحرم مكة وبمكانه منها، وتودد فيها أشراف قومه وهو على ذلك يخبرهم وغيرهم في شعره أنه غير مسلم لرسول الله ﷺ، ولا تاركه لشيء أبدا حتى يهلك دونه. فقال:'
+    text:
+      fr: 'Ibn Isḥāq dit : quand Abū Ṭālib craignit que la masse des Arabes ne l''assaille avec son propre peuple, il dit son poème, où il cherche protection auprès de l''enceinte sacrée de La Mecque et de la place qu''il y tenait, et où il se montre affectueux envers les nobles de son peuple. Il les y informe pourtant, eux et les autres, dans ses vers, qu''il ne livrera pas le Messager d''Allah ﷺ et ne l''abandonnera jamais pour rien, jusqu''à périr devant lui. Il dit :'
+      en: 'Ibn Ishaq said: when Abu Talib feared that the mass of the Arabs would fall upon him together with his own people, he spoke his poem, in which he sought protection in the sacred precinct of Mecca and in the place he held there, and in which he showed affection to the nobles of his people. Yet in it he told them and others, in his verse, that he would not hand over the Messenger of Allah ﷺ and would never abandon him for anything, until he perished in front of him. He said:'
+      id: 'Ibnu Ishaq berkata: ketika Abu Thalib khawatir orang banyak dari bangsa Arab akan menyerbunya bersama kaumnya sendiri, ia mengucapkan syairnya, yang di dalamnya ia berlindung dengan tanah suci Makkah dan dengan kedudukannya di sana, dan menunjukkan kasih kepada para bangsawan kaumnya. Meskipun begitu ia memberi tahu mereka dan yang lain, dalam syairnya, bahwa ia tidak akan menyerahkan Rasulullah ﷺ dan tidak akan pernah meninggalkannya demi apa pun, hingga ia binasa membelanya. Ia berkata:'
+  - kind: more
+    folded: true
+    page: 53
+    quran_refs: []
+    text_ar: 'ولما رأيت القوم لاود فيهم / وقد قطعوا كل العرى والوسائل وقد صارحونا بالعداوة والأذى / وقد طاوعوا أمر العدو المزايل وقد حالفوا قوما علينا أظنه / يعضون غيظا خلفنا بالأنامل صبرت لهم نفسي بسمراء سمحة / وأبيض عضب من تراث المقاول وأحضرت عند البيت رهطي وإخوتي / وأمسكت من أثوابه بالوصائل قياما معا مستقبلين رتاجه / لدى حيث يقضى حلفه كل نافل وحيث ينيخ الأشعرون ركابهم / بمفضى السيول من إساف ونائل موسمة الاعضاد أو قصراتها / مخيمة بين السديس وبازل ترى الودع فيها والرخام وزينة / بأعناقها معقودة كالعثاكل [حاشية: في الأصل: الفناكل. وصححناه من سيرة ابن هشام والعثكول: العذق.] أعوذ برب الناس من كل طاعن / علينا بسوء أو ملح بباطل ومن كاشح يسعى لنا بمعيبة / ومن ملحق في الدين ما لم نحاول وثور ومن أرسى ثبيرا مكانه / وراق ليرقى في حراء ونازل وبالبيت حق البيت من بطن مكة / وبالله إن الله ليس بغافل وبالحجر المسود إذ يمسحونه / إذا اكتنفوه بالضحى والاصائل وموطئ إبراهيم في الصخر رطبة / على قدميه حافيا غير ناعل وأشواط بين المروتين إلى الصفا / وما فيهما من صورة وتماثل ومن حج بيت الله من كل راكب / ومن كل ذي نذر ومن كل راجل وبالمشعر الأقصى إذا عمدوا له / إلال إلى مفضى الشراج القوابل وتوقافهم فوق الجبال عشية / يقيمون بالأيدي صدور الرواحل وليلة جمع والمنازل من منى / وهل فوقها من حرمة ومنازل وجمع إذا ما المقربات أجزنه / سراعا كما يخرجن من وقع وابل وبالجمرة الكبرى إذا صمدوا لها / يؤمون قذفا رأسها بالجنادل وكندة إذ هم بالحصاب عشية / تجيز بهم حجاج بكر بن وائل حليفان شدا عقد ما احتلفا له / وردا عليه عاطفات الوسائل وحطمهم سمر الرماح وسرحه / وشبرقه وخد النعام الجوافل فهل بعد هذا من معاذ لعائذ / وهل من معيذ يتقى الله عادل يطاع بنا أمر العداوة أننا / يسد بنا أبواب ترك وكابل'
+    text: {}
+  - kind: text
+    folded: false
+    page: 54
+    quran_refs: []
+    text_ar: كذبتم وبيت الله نترك مكة / ونظعن الا أمركم في بلابل كذبتم وبيت الله نبذى محمدا / ولمّا نطاعن دونه ونناضل ونسلمه حتى نصرع حوله / ونذهل عن أبنائنا والحلائل
+    text:
+      fr: 'Vous mentez, par la Maison d''Allah ! Nous quitterions La Mecque et partirions, sans que votre affaire tombe dans le trouble ?
+
+
+        Vous mentez, par la Maison d''Allah ! On nous arracherait Muḥammad, sans que nous ayons combattu pour lui de la lance et de la flèche ?
+
+
+        Nous le livrerions ? Pas avant d''être abattus autour de lui, oubliant nos fils et nos épouses.'
+      en: 'You lie, by the House of Allah! We would leave Mecca and depart, without your affair falling into turmoil?
+
+
+        You lie, by the House of Allah! Muhammad would be wrested from us, before we have fought for him with spear and arrow?
+
+
+        We would hand him over? Not until we are struck down around him, forgetting our sons and our wives.'
+      id: 'Kalian dusta, demi Rumah Allah! Kami akan meninggalkan Makkah dan pergi, tanpa urusan kalian jatuh dalam kekacauan?
+
+
+        Kalian dusta, demi Rumah Allah! Muhammad akan direbut dari kami, padahal kami belum bertempur membelanya dengan tombak dan panah?
+
+
+        Kami akan menyerahkannya? Tidak, sebelum kami bergelimpangan di sekelilingnya, dan lupa akan anak-anak dan istri-istri kami.'
+  - kind: more
+    folded: true
+    page: 54
+    quran_refs: []
+    text_ar: وينهض قوم بالحديد إليكم / نهوض الروايا تحت ذات الصلاصل وحتى نرى ذا الضغن يركب ردعه / من الطعن فعل الأنكب المتحامل وإنا لعمر الله إن جد ما أرى / لتلتبسا أسيافنا بالأماثل بكفى فتى مثل الشهاب سميدع / أخى ثقة حامي الحقيقة باسل شهورا وأياما وحولا محرما / علينا وتأتى حجة بعد قابل
+    text: {}
+  - kind: text
+    folded: false
+    page: 55
+    quran_refs: []
+    text_ar: وما ترك قوم - لا أبا لك - سيدا / يحوط الذمار غير ذرب مواكل وأبيض يستسقى الغمام بوجهه / ثمال اليتامى عصمة للأرامل يلوذ به الهلاك من آل هاشم / فهم عنده في رحمة وفواضل
+    text:
+      fr: 'Qu''est-ce donc, pour un peuple, qu''abandonner un chef, malheureux que tu es, qui protège ce qui doit l''être, sans langue blessante et sans s''en remettre aux autres,
+
+
+        un homme au teint clair, par le visage de qui l''on demande la pluie aux nuages, soutien des orphelins, protection des veuves ?
+
+
+        Les démunis de la famille de Hāshim cherchent refuge auprès de lui, et ils trouvent chez lui miséricorde et bienfaits.'
+      en: 'What is it, then, for a people to abandon a chief, woe to you, who guards what must be guarded, with no hurtful tongue and no leaning on others,
+
+
+        a man of fair face, by whose countenance rain is asked of the clouds, support of the orphans, protection of the widows?
+
+
+        The destitute of the family of Hashim seek refuge with him, and with him they find mercy and bounties.'
+      id: 'Apa artinya bagi suatu kaum meninggalkan seorang pemimpin, celakalah engkau, yang menjaga apa yang wajib dijaga, tidak tajam lidahnya dan tidak bergantung pada orang lain,
+
+
+        seorang yang putih berseri, yang dengan wajahnya dimohonkan hujan dari awan, penopang anak-anak yatim, pelindung para janda?
+
+
+        Orang-orang papa dari keluarga Hasyim berlindung kepadanya, dan di sisinya mereka mendapat rahmat dan karunia.'
+  - kind: more
+    folded: true
+    page: 55
+    quran_refs: []
+    text_ar: 'لعمري لقد أجرى أسيد وبكرة / إلى بغضنا وجزآنا لآكل وعثمان لم يربع علينا وقنفذ / ولكن أطاعا أمر تلك القبائل أطاعا أبيّا وابن عبد يغوثهم / ولم يرقبا فينا مقالة قائل كما قد لقينا من سبيع ونوفل / وكلّ تولى معرضا لم يجامل فان يلفيا أو يمكن الله منهما / نكل لهما صاعا بصاع المكايل وذاك أبو عمرو أبى غير بغضنا / ليظعننا في أهل شاء وجامل يناجي بنا في كل ممسى ومصبح / فناج أبا عمرو بنا ثم خاتل ويؤلى لنا بالله ما أن يغشنا / بلى قد تراه جهرة غير خائل أضاق عليه بغضنا كل تلعة / من الأرض بين أخشب فمجادل وسائل أبا الوليد ماذا حبوتنا / بسعيك فينا معرضا كالمخاتل وكنت امرأ ممن يعاش برأيه / ورحمته فينا ولست بجاهل فعتبة لا تسمع بنا قول كاشح / حسود كذوب مبغض ذي دغاول ومرّ أبو سفيان عنى معرضا / كما مر قيل من عظام المقاول يفر إلى نجد وبرد مياهه / ويزعم أنى لست عنكم بغافل ويخبرنا فعل المناصح أنه / شفيق ويخفى عارمات الدواخل أمطعم لم أخذ لك في يوم نجدة / ولا معظم عند الأمور الجلائل ولا يوم خصم إذ أتوك ألدة / أولى جدل من الخصوم المساجل أمطعم إن القوم ساموك خطة / وإني متى أو كل فلست بوائل جزى الله عنا عبد شمس ونوفلا / عقوبة شر عاجلا غير آجل بميزان قسط لا يخيس شعيرة / له شاهد من نفسه غير عائل لقد سفهت أحلام قوم تبدلوا / بنى خلف قيضا بنا والغياطل ونحن الصميم من ذؤابة هاشم / وآل قصي في الخطوب الأوائل وسهم ومخزوم تمالوا وألبوا / علينا العدي من كل طمل وخامل فعبد مناف أنتم خير قومكم / فلا تشركوا في أمركم كل واغل لعمري لقد وهنتم وعجزتم / وجئتم بأمر مخطئ للمفاصل وكنتم حديثا حطب قدر وأنتم / الآن حطاب أقدر ومراجل ليهن بنى عبد مناف عقوقنا / وخذلاننا وتركنا في المعاقل فان نك قوما نتئر ما صنعتم / وتحتلبوها لقحة غير باهل [[حاشية: لم يرد هذان البيتان في الأصلين، وزدناهما من سيرة ابن هشام.] وسائط كانت في لؤيّ بن غالب / نفاهم إلينا كل صقر حلاحل ورهط نفيل شر من وطئ الحصى / والأم حاف من معد وناعل] فأبلغ قصيا أن سينشر أمرنا / وبشر قصيا بعدنا بالتخاذل ولو طرقت ليلا قصيا عظيمة / إذا ما لجأنا دونهم في المداخل ولو صدقوا ضربا خلال بيوتهم / لكنا أسى عند النساء المطافل فكل صديق وابن أخت نعده / لعمري وجدنا غبه غير طائل سوى أن رهطا من كلاب بن مرة / براء إلينا من معقة خاذل [[حاشية: هذه الأبيات السبعة لم ترد في الأصلين، وزدناها من سيرة ابن هشام.] وهنا لهم حتى تبدد جمعهم / ويحسر عنا كل باغ وجاهل وكان لنا حوض السقاية فيهم / ونحن الكدى من غالب والكواهل شباب من المطيبين وهاشم / كبيض السيوف بين أيدي الصياقل فما أدركوا ذحلا ولا سفكوا دما / ولا حالفوا إلا شرار القبائل بضرب ترى الفتيان فيه كأنهم / ضوارى أسود فوق لحم خرادل بنى أمة محبوبة هند كية / بنى جمح عبيد قيس بن عاقل ولكننا نسل كرام لسادة / بهم نعى الأقوام عند البواطل] ونعم ابن أخت القوم غير مكذب / زهير حساما مفردا من حمائل اشم من الشم البهاليل ينتمى / إلى حسب في حومة المجد فاضل'
+    text: {}
+  - kind: text
+    folded: false
+    page: 56
+    quran_refs: []
+    text_ar: لعمري لقد كلفت وجدا بأحمد / وإخوته دأب المحب المواصل فمن مثله في الناس أي مؤمل / إذا قاسه الحكام عند التفاضل حليم رشيد عادل غير طائش / يوالي إلها ليس عنه بغافل كريم المساعي ماجد وابن ماجد / له إرث مجد ثابت غير ناصل وأيده رب العباد بنصره / وأظهر دينا حقه غير زائل فو الله لولا أن أجيء بسبة / تجر على أشياخنا في المحافل لكنا تبعنا على كل حالة / من الدهر جدا يغر قول التهازل لقد علموا أنّ ابننا لا مكذب / لدينا ولا يعنى بقول الأباطل فأصبح فينا احمد في أرومة / يقصر عنها سورة المتطاول حدبت بنفسي دونه وحميته / ودافعت عنه بالذرى والكلاكل
+    text:
+      fr: 'Par ma vie, je me suis épris d''Aḥmad et de ses frères, à la manière de celui qui aime avec constance.
+
+
+        Qui est comme lui parmi les hommes ? En qui tant espérer, quand les arbitres le mesurent au jour où l''on compare les mérites ?
+
+
+        Longanime, droit, juste, jamais emporté, il est l''allié d''un Dieu qui n''est pas inattentif à lui.
+
+
+        Noble dans ses efforts, glorieux, fils d''un glorieux, il a un héritage de gloire stable et qui ne passe pas.
+
+
+        Le Seigneur des serviteurs l''a soutenu de Son secours et a fait paraître une religion dont la vérité ne cesse pas.
+
+
+        Par Allah, si je ne craignais d''apporter une honte qu''on traînerait sur nos anciens dans les assemblées,
+
+
+        nous l''aurions suivi en toute circonstance du temps, sérieusement, et non en paroles de plaisanterie.
+
+
+        Ils savent bien que notre fils n''est pas tenu pour menteur chez nous et qu''il ne se soucie pas des paroles vaines.
+
+
+        Aḥmad est parmi nous d''une souche que n''atteint pas l''élan de qui veut la dépasser.
+
+
+        Je me suis penché sur lui de tout mon être et je l''ai protégé, et je l''ai défendu de la tête et de la poitrine.'
+      en: 'By my life, I have become devoted in love to Ahmad and his brothers, in the way of one who loves with constancy.
+
+
+        Who is like him among people? In whom is there such hope, when the arbiters measure him on the day merits are compared?
+
+
+        Forbearing, upright, just, never rash, he is the ally of a God who is not heedless of him.
+
+
+        Noble in his efforts, glorious, son of a glorious man, he has an inheritance of glory, firm and unfading.
+
+
+        The Lord of the servants has supported him with His help and has made manifest a religion whose truth does not cease.
+
+
+        By Allah, were it not that I would bring a disgrace to be dragged over our elders in the gatherings,
+
+
+        we would have followed him in every circumstance of time, in earnest and not in words of jest.
+
+
+        They know well that our son is not held to be a liar among us and that he does not care for vain talk.
+
+
+        Ahmad is among us of a stock that the reach of one who would outdo it falls short of.
+
+
+        I have bent over him with my own self and protected him, and I have defended him with head and breast.'
+      id: 'Demi umurku, aku telah jatuh cinta kepada Ahmad dan saudara-saudaranya, seperti kebiasaan pencinta yang setia.
+
+
+        Siapa yang seperti dia di antara manusia? Pada siapa ada harapan sebesar itu, ketika para penengah mengukurnya pada hari keutamaan dibandingkan?
+
+
+        Penyantun, lurus, adil, tidak gegabah, ia berpihak kepada Tuhan yang tidak lalai darinya.
+
+
+        Mulia usahanya, agung, putra orang agung, ia memiliki warisan keagungan yang kokoh dan tidak pudar.
+
+
+        Tuhan para hamba menguatkannya dengan pertolongan-Nya dan menampakkan agama yang kebenarannya tidak sirna.
+
+
+        Demi Allah, seandainya aku tidak akan mendatangkan aib yang diseret atas para tetua kami di majelis-majelis,
+
+
+        tentu kami mengikutinya dalam segala keadaan zaman, dengan sungguh-sungguh dan bukan dengan ucapan gurauan.
+
+
+        Mereka benar-benar tahu bahwa putra kami tidak dianggap pendusta di sisi kami dan tidak peduli pada ucapan batil.
+
+
+        Ahmad di tengah kami berasal dari akar yang tidak tercapai oleh jangkauan orang yang ingin mengunggulinya.
+
+
+        Aku membungkuk melindunginya dengan diriku sendiri dan menjaganya, dan aku membelanya dengan kepala dan dada.'
+  - kind: text
+    folded: false
+    page: 57
+    quran_refs: []
+    text_ar: 'قال ابن هشام: هذا ما صح لي من هذه القصيدة وبعض أهل العلم بالشعر ينكرأ كثرها. قلت: هذه قصيدة عظيمة بليغة جدا لا يستطيع يقولها إلا من نسبت اليه، وهي أفحل من المعلقات السبع، وابلغ في تأدية المعنى فيها جميعا، وقد أوردها الأموي في مغازيه مطولة بزيادات اخر والله أعلم'
+    text:
+      fr: 'Ibn Hishām dit : voilà ce que je tiens pour authentique de ce poème, et certains connaisseurs de la poésie en rejettent la plus grande partie.
+
+
+        Je dis : c''est un poème immense, d''une très grande éloquence, que nul ne pourrait dire sinon celui à qui on l''attribue. Il est plus puissant que les sept Muʿallaqāt et rend mieux le sens qu''elles toutes. Al-Umawī l''a cité longuement dans ses Maghāzī, avec d''autres ajouts. Et Allah sait mieux.'
+      en: 'Ibn Hisham said: this is what I hold to be authentic of this poem, and some of those versed in poetry reject most of it.
+
+
+        I say: it is an immense poem, of very great eloquence, which none could speak except the one to whom it is attributed. It is more powerful than the seven Mu''allaqat and conveys meaning better than all of them. Al-Umawi cited it at length in his Maghazi, with other additions. And Allah knows best.'
+      id: 'Ibnu Hisyam berkata: inilah yang sahih bagiku dari syair ini, dan sebagian ahli syair mengingkari sebagian besarnya.
+
+
+        Aku berkata: ini syair yang agung dan sangat fasih, yang tidak sanggup diucapkan kecuali oleh orang yang kepadanya ia dinisbatkan. Ia lebih kuat daripada tujuh Mu''allaqat dan lebih fasih dalam menyampaikan makna daripada semuanya. Al-Umawi mengutipnya panjang lebar dalam Maghazi-nya dengan tambahan-tambahan lain. Dan Allah lebih mengetahui.'
+  - kind: more
+    folded: true
+    page: 57
+    quran_refs: []
+    text_ar: '[حاشية: في سيرة ابن هشام زيادة على ما أورده المؤلف من هذه القصيدة واختلاف في بعض الألفاظ وتقديم وتأخير ليس هنا محل بسطه ولهذه القصيدة نسخ مطبوعة على حدتها فليرجع اليها من أراد ذلك وزاد ابن هشام هذه الأبيات: فلا زال في الدنيا جمالا لأهلها … وزينا لمن والاه رب المشاكل رجال كرام غير ميل نماهم … إلى الخير آباء كرام المحاصل فان تك كعب من لؤيّ صقيبة … فلا بد يوما مرة من تزايل].'
+    text: {}
+  quiz:
+  - block: 0
+    question:
+      ar: بم تعوذ أبو طالب في قصيدته؟
+      fr: Auprès de quoi Abū Ṭālib cherche-t-il protection dans son poème ?
+      en: In what does Abu Talib seek protection in his poem?
+      id: Dengan apa Abu Thalib berlindung dalam syairnya?
+    options:
+      ar:
+      - بحرم مكة
+      - بملك الروم
+      - بجبال اليمن
+      - بسيفه
+      fr:
+      - L'enceinte sacrée de La Mecque
+      - Le roi des Byzantins
+      - Les montagnes du Yémen
+      - Son épée
+      en:
+      - The sacred precinct of Mecca
+      - The king of the Byzantines
+      - The mountains of Yemen
+      - His sword
+      id:
+      - Tanah suci Makkah
+      - Raja Romawi
+      - Gunung-gunung Yaman
+      - Pedangnya
+  - block: 4
+    question:
+      ar: بم وصف النبي ﷺ في القصيدة لليتامى؟
+      fr: Dans le poème, que dit-on du Prophète ﷺ pour les orphelins ?
+      en: In the poem, what is the Prophet ﷺ to the orphans?
+      id: Dalam syair itu, apakah Nabi ﷺ bagi anak-anak yatim?
+    options:
+      ar:
+      - ثمال
+      - معلم
+      - تاجر
+      - شاعر
+      fr:
+      - Leur soutien
+      - Leur maître d'école
+      - Leur marchand
+      - Leur poète
+      en:
+      - Their support
+      - Their schoolteacher
+      - Their merchant
+      - Their poet
+      id:
+      - Penopang mereka
+      - Guru mereka
+      - Pedagang mereka
+      - Penyair mereka
+  - block: 7
+    question:
+      ar: على أي شعر قدم ابن كثير هذه القصيدة؟
+      fr: À quels poèmes Ibn Kathīr la juge-t-il supérieure ?
+      en: Which poems does Ibn Kathir rank it above?
+      id: Syair mana yang menurut Ibnu Katsir kalah kuat darinya?
+    options:
+      ar:
+      - المعلقات السبع
+      - شعر حسان
+      - شعر الفرس
+      - شعر لبيد وحده
+      fr:
+      - Les sept Muʿallaqāt
+      - Les poèmes de Ḥassān
+      - Les poèmes persans
+      - Ceux de Labīd seulement
+      en:
+      - The seven Mu'allaqat
+      - The poems of Hassan
+      - Persian poems
+      - Those of Labid alone
+      id:
+      - Tujuh Mu'allaqat
+      - Syair Hassan
+      - Syair Persia
+      - Hanya syair Labid
+- id: adha.07
+  title:
+    ar: أحد أحد
+    fr: 'Bilāl : « Un ! Un ! »'
+    en: 'Bilal: "One! One!"'
+    id: 'Bilal: "Esa! Esa!"'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 57
+    quran_refs: []
+    text_ar: '§فصل§ قال ابن إسحاق: ثم إنهم عدوا على من أسلم واتبع رسول الله ﷺ من أصحابه فوثبت كل قبيلة على من فيها من المسلمين فجعلوا يحبسونهم ويعذبونهم بالضرب والجوع والعطش وبرمضاء مكة إذا اشتد الحر من استضعفوه منهم يفتنونهم عن دينهم، فمنهم من يفتن من شدة البلاء الّذي يصيبهم ومنهم من يصلب لهم ويعصمه الله منهم، فكان بلال مولى أبى بكر لبعض بنى جمح مولدا من مولديهم وهو بلال بن رباح، واسم امه حمامة، وكان صادق الإسلام طاهر القلب، وكان أمية بن خلف يخرجه إذا حميت الظهيرة ثم يأمر بالصخرة العظيمة فتوضع على صدره ثم يقول له: لا والله لا تزال هكذا حتى تموت أو تكفر بمحمد ﷺ، وتعبد اللات والعزى فيقول: - وهو في ذلك - أحد أحد.'
+    text:
+      fr: '§Section§
+
+
+        Ibn Isḥāq dit : puis ils s''en prirent à ceux qui avaient embrassé l''islam et suivi le Messager d''Allah ﷺ parmi ses compagnons. Chaque tribu se jeta sur les musulmans qui s''y trouvaient. Ils se mirent à enfermer ceux d''entre eux qu''ils jugeaient faibles et à les torturer par les coups, la faim, la soif et le sol brûlant de La Mecque quand la chaleur était forte, pour les détourner de leur religion. Certains cédaient sous la violence de l''épreuve qui les frappait, et d''autres leur tenaient tête, et Allah les protégeait d''eux.
+
+
+        Bilāl, l''affranchi d''Abū Bakr, appartenait à l''un des Banū Jumaḥ, né parmi leurs esclaves. C''est Bilāl ibn Rabāḥ, et sa mère s''appelait Ḥamāma. Son islam était sincère et son cœur pur. Umayya ibn Khalaf le faisait sortir quand la chaleur de midi devenait brûlante, puis ordonnait qu''on pose un énorme rocher sur sa poitrine et lui disait : non, par Allah, tu resteras ainsi jusqu''à ce que tu meures ou que tu renies Muḥammad ﷺ et adores al-Lāt et al-ʿUzzā. Et lui disait, dans cet état : Un ! Un !'
+      en: '§Section§
+
+
+        Ibn Ishaq said: then they turned against those of his companions who had embraced Islam and followed the Messenger of Allah ﷺ. Every tribe fell upon the Muslims in it. They began to lock up those of them they found weak and to torture them with beating, hunger, thirst and the burning ground of Mecca when the heat was fierce, to turn them from their religion. Some gave way under the harshness of the trial that struck them, and others stood firm against them, and Allah protected them from them.
+
+
+        Bilal, the freedman of Abu Bakr, belonged to one of the Banu Jumah, born among their slaves. He is Bilal ibn Rabah, and his mother''s name was Hamama. He was true in his Islam and pure of heart. Umayya ibn Khalaf used to take him out when the midday heat was burning, then order a huge rock to be placed on his chest and say to him: no, by Allah, you will stay like this until you die or deny Muhammad ﷺ and worship al-Lat and al-''Uzza. And he would say, in that state: One! One!'
+      id: '§Pasal§
+
+
+        Ibnu Ishaq berkata: kemudian mereka menyerang orang-orang yang masuk Islam dan mengikuti Rasulullah ﷺ dari para sahabatnya. Setiap kabilah menerkam kaum muslimin di dalamnya. Mereka mulai mengurung orang-orang yang mereka anggap lemah dan menyiksa mereka dengan pukulan, lapar, haus, dan tanah Makkah yang membara ketika panas menyengat, untuk memalingkan mereka dari agama mereka. Di antara mereka ada yang menyerah karena beratnya cobaan yang menimpanya, dan ada yang teguh menghadapi mereka, dan Allah melindunginya dari mereka.
+
+
+        Bilal, maula Abu Bakar, dahulu milik salah seorang Bani Jumah, lahir di antara budak-budak mereka. Ia Bilal bin Rabah, dan nama ibunya Hamamah. Ia tulus Islamnya dan suci hatinya. Umayyah bin Khalaf biasa mengeluarkannya ketika panas tengah hari membara, lalu memerintahkan agar batu besar diletakkan di atas dadanya, kemudian berkata kepadanya: tidak, demi Allah, engkau akan tetap begini hingga engkau mati atau mengingkari Muhammad ﷺ dan menyembah al-Lat dan al-''Uzza. Dan ia berkata, dalam keadaan itu: Esa! Esa!'
+  - kind: text
+    folded: false
+    page: 58
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: فحدثني هشام بن عروة عن أبيه قال كان ورقة بن نوفل يمر به وهو يعذب لذلك وهو يقول أحد أحد، فيقول أحد أحد والله يا بلال، ثم يقبل على أمية بن خلف ومن يصنع ذلك به من بنى جمح فيقول: أحلف بالله لئن قتلتموه على هذا لأتخذنه حنانا.'
+    text:
+      fr: 'Ibn Isḥāq dit : Hishām ibn ʿUrwa m''a rapporté que son père dit : Waraqa ibn Nawfal passait près de lui quand on le torturait ainsi et qu''il disait : Un ! Un ! Il disait : Un ! Un ! par Allah, ô Bilāl. Puis il se tournait vers Umayya ibn Khalaf et ceux des Banū Jumaḥ qui lui faisaient cela, et disait : je jure par Allah que, si vous le tuez pour cela, je ferai de sa tombe un lieu où l''on implore la miséricorde.'
+      en: 'Ibn Ishaq said: Hisham ibn ''Urwa told me that his father said: Waraqa ibn Nawfal used to pass by him while he was being tortured for that and was saying: One! One! He would say: One! One! by Allah, O Bilal. Then he would turn to Umayya ibn Khalaf and those of the Banu Jumah who were doing this to him and say: I swear by Allah, if you kill him for this, I will make his grave a place where mercy is implored.'
+      id: 'Ibnu Ishaq berkata: Hisyam bin ''Urwah menceritakan kepadaku bahwa ayahnya berkata: Waraqah bin Naufal biasa melewatinya ketika ia disiksa karena itu dan ia berkata: Esa! Esa! Waraqah berkata: Esa! Esa! demi Allah, wahai Bilal. Kemudian ia menghadap Umayyah bin Khalaf dan orang-orang Bani Jumah yang berbuat itu kepadanya dan berkata: aku bersumpah demi Allah, jika kalian membunuhnya karena ini, akan kujadikan kuburnya tempat memohon rahmat.'
+  - kind: chain
+    folded: true
+    page: 58
+    quran_refs:
+    - '74:1'
+    text_ar: 'قلت: قد استشكل بعضهم هذا من جهة أن ورقة توفى بعد البعثة في فترة الوحي، وإسلام من أسلم إنما كان بعد نزول ﴿يا أَيُّهَا الْمُدَّثِّرُ﴾ فكيف يمر ورقة ببلال، وهو يعذب وفيه نظر.'
+    text:
+      fr: 'Je dis : certains ont trouvé cela difficile, car Waraqa mourut après l''envoi du Prophète, pendant l''interruption de la révélation, et ceux qui embrassèrent l''islam ne le firent qu''après la descente de : {Ô toi qui es enveloppé d''un manteau}. Comment donc Waraqa serait-il passé près de Bilāl pendant qu''on le torturait ? Cela est à examiner.'
+      en: 'I say: some have found this difficult, since Waraqa died after the Prophet was sent, during the pause in revelation, and those who embraced Islam did so only after the sending down of: {O you wrapped in a cloak}. How then would Waraqa have passed by Bilal while he was being tortured? This is open to question.'
+      id: 'Aku berkata: sebagian orang menganggap ini sulit, karena Waraqah wafat sesudah pengutusan Nabi, pada masa terhentinya wahyu, dan orang-orang yang masuk Islam baru melakukannya sesudah turun: {Wahai yang berselimut}. Maka bagaimana Waraqah melewati Bilal ketika ia disiksa? Ini perlu ditinjau.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا كان بلال يقول تحت الصخرة؟
+      fr: Que disait Bilāl sous le rocher ?
+      en: What did Bilal say under the rock?
+      id: Apa yang diucapkan Bilal di bawah batu?
+    options:
+      ar:
+      - أحد أحد
+      - الماء الماء
+      - يا أمية
+      - لا أدري
+      fr:
+      - Un ! Un !
+      - De l'eau ! De l'eau !
+      - Ô Umayya !
+      - Je ne sais pas
+      en:
+      - One! One!
+      - Water! Water!
+      - O Umayya!
+      - I do not know
+      id:
+      - Esa! Esa!
+      - Air! Air!
+      - Wahai Umayyah!
+      - Aku tidak tahu
+  - block: 0
+    question:
+      ar: من كان يعذب بلالا؟
+      fr: Qui torturait Bilāl ?
+      en: Who tortured Bilal?
+      id: Siapa yang menyiksa Bilal?
+    options:
+      ar:
+      - أمية بن خلف
+      - العاص بن وائل
+      - أبو سفيان
+      - النضر بن الحارث
+      fr:
+      - Umayya ibn Khalaf
+      - Al-ʿĀṣ ibn Wāʾil
+      - Abū Sufyān
+      - An-Naḍr ibn al-Ḥārith
+      en:
+      - Umayya ibn Khalaf
+      - Al-'As ibn Wa'il
+      - Abu Sufyan
+      - An-Nadr ibn al-Harith
+      id:
+      - Umayyah bin Khalaf
+      - Al-'Ash bin Wa'il
+      - Abu Sufyan
+      - An-Nadhr bin al-Harits
+  - block: 0
+    question:
+      ar: ما اسم أم بلال؟
+      fr: Comment s'appelait la mère de Bilāl ?
+      en: What was the name of Bilal's mother?
+      id: Siapa nama ibu Bilal?
+    options:
+      ar:
+      - حمامة
+      - سمية
+      - عاتكة
+      - النهدية
+      fr:
+      - Ḥamāma
+      - Sumayya
+      - ʿĀtika
+      - An-Nahdiyya
+      en:
+      - Hamama
+      - Sumayya
+      - '''Atika'
+      - An-Nahdiyya
+      id:
+      - Hamamah
+      - Sumayyah
+      - '''Atikah'
+      - An-Nahdiyyah
+- id: adha.08
+  title:
+    ar: أبو بكر يعتق
+    fr: Abū Bakr affranchit
+    en: Abu Bakr sets free
+    id: Abu Bakar memerdekakan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 58
+    quran_refs: []
+    text_ar: 'ثم ذكر ابن إسحاق مرور أبى بكر ببلال وهو يعذب، فاشتراه من أمية بعبد له أسود فأعتقه وأراحه من العذاب وذكر مشتراه لجماعة ممن أسلم من العبيد والإماء، منهم بلال، وعامر بن فهيرة، وأم عميس [حاشية: كذا في الأصلين. والصحيح أن الّذي أصيب بصرها (زنيرة) وضبطها السهيليّ بكسر الزاى وتشديد النون فكأنها سقطت من الناسخ لأن ابن هشام ذكرها بعد أم عميس.] التي أصيب بصرها ثم رده الله تعالى لها، والنهدية وابنتها اشتراها من بنى عبد الدار بعثتهما سيدتهما تطحنان لها فسمعها وهي تقول لهما: والله لا أعتقكما أبدا فقال أبو بكر: حل يا أم فلان، فقالت حل أنت أفسدتهما فاعتقهما. قال فبكم هما؟ قالت بكذا وكذا. قال قد أخذتهما وهما حرتان، أرجعا اليها طحينها. قالتا: أو نفرغ منه يا أبا بكر ثم نرده اليها؟ قال: ذلك إن شئتما. واشترى جارية بنى مؤمل - حي من بنى عدي - كان عمر يضربها على الإسلام.'
+    text:
+      fr: 'Puis Ibn Isḥāq mentionne qu''Abū Bakr passa près de Bilāl pendant qu''on le torturait. Il l''acheta à Umayya contre un esclave noir qu''il avait, l''affranchit et le délivra du supplice. Il mentionne aussi qu''il acheta un groupe d''esclaves, hommes et femmes, qui avaient embrassé l''islam. Parmi eux : Bilāl, ʿĀmir ibn Fuhayra, Umm ʿUmays [note de l''édition : ainsi dans les deux originaux. En vérité, celle qui perdit la vue est Zinnīra, dont as-Suhaylī a précisé la lecture, avec un i après le z et un n redoublé. Le copiste semble l''avoir omise, car Ibn Hishām la mentionne après Umm ʿUmays], qui perdit la vue puis à qui Allah le Très-Haut la rendit, ainsi qu''an-Nahdiyya et sa fille.
+
+
+        Il acheta ces deux dernières aux Banū ʿAbd ad-Dār. Leur maîtresse les avait envoyées moudre pour elle, et il l''entendit leur dire : par Allah, je ne vous affranchirai jamais. Abū Bakr dit : délie-toi de ton serment, ô mère d''untel ! Elle dit : délie-m''en, toi ! C''est toi qui les as gâtées, affranchis-les donc. Il dit : pour combien ? Elle dit : pour tant et tant. Il dit : je les prends, et elles sont libres. Rendez-lui sa farine. Elles dirent : ou bien finissons-nous d''abord, ô Abū Bakr, puis la lui rendons-nous ? Il dit : comme vous voudrez.
+
+
+        Il acheta aussi une esclave des Banū Muʾammal, un clan des Banū ʿAdī, que ʿUmar frappait à cause de l''islam.'
+      en: 'Then Ibn Ishaq mentions that Abu Bakr passed by Bilal while he was being tortured. He bought him from Umayya for a black slave that he had, set him free and relieved him of the torture. He also mentions his buying a group of slaves, men and women, who had embraced Islam. Among them were Bilal, ''Amir ibn Fuhayra, Umm ''Umays [note from the edition: so in the two originals. In truth the one who lost her sight is Zinnira, whose reading as-Suhayli specified, with an i after the z and a doubled n. The copyist seems to have dropped her, for Ibn Hisham mentions her after Umm ''Umays], who lost her sight and then Allah the Exalted gave it back to her, and an-Nahdiyya and her daughter.
+
+
+        He bought these two from the Banu ''Abd ad-Dar. Their mistress had sent them to grind for her, and he heard her say to them: by Allah, I will never set you free. Abu Bakr said: release yourself from your oath, O mother of so-and-so! She said: you release me! It is you who spoiled them, so set them free. He said: for how much? She said: for so much and so much. He said: I take them, and they are free. Give her back her flour. They said: or shall we finish it first, O Abu Bakr, and then give it back to her? He said: as you wish.
+
+
+        He also bought a slave girl of the Banu Mu''ammal, a clan of the Banu ''Adi, whom ''Umar used to beat because of Islam.'
+      id: 'Kemudian Ibnu Ishaq menyebutkan bahwa Abu Bakar melewati Bilal ketika ia disiksa. Ia membelinya dari Umayyah dengan seorang budak hitam miliknya, memerdekakannya, dan membebaskannya dari siksaan. Ia juga menyebutkan pembeliannya atas sekelompok budak, lelaki dan perempuan, yang masuk Islam. Di antaranya Bilal, ''Amir bin Fuhairah, Ummu ''Umais [catatan edisi: demikian dalam dua naskah asli. Yang benar, yang kehilangan penglihatan ialah Zinnirah, yang bacaannya ditetapkan as-Suhaili dengan i sesudah z dan n ganda. Tampaknya penyalin melewatkannya, karena Ibnu Hisyam menyebutnya sesudah Ummu ''Umais], yang kehilangan penglihatannya lalu Allah Ta''ala mengembalikannya, serta an-Nahdiyyah dan putrinya.
+
+
+        Ia membeli kedua orang ini dari Bani ''Abdud Dar. Majikan mereka mengutus mereka menggiling untuknya, dan ia mendengarnya berkata kepada mereka: demi Allah, aku tidak akan pernah memerdekakan kalian. Abu Bakar berkata: lepaskanlah sumpahmu, wahai ibu si fulan! Ia berkata: engkau saja yang melepaskannya! Engkaulah yang merusak mereka, maka merdekakanlah mereka. Ia berkata: berapa harga keduanya? Ia berkata: sekian dan sekian. Ia berkata: aku ambil keduanya, dan mereka merdeka. Kembalikanlah tepungnya kepadanya. Keduanya berkata: atau kami selesaikan dahulu, wahai Abu Bakar, lalu kami kembalikan kepadanya? Ia berkata: terserah kalian.
+
+
+        Ia juga membeli seorang budak perempuan Bani Mu''ammal, satu marga dari Bani ''Adi, yang biasa dipukul ''Umar karena Islam.'
+  - kind: text
+    folded: false
+    page: 58
+    quran_refs:
+    - 92:5-7
+    text_ar: 'قال ابن إسحاق: فحدثني محمد بن عبد الله بن أبى عتيق عن عامر بن عبد الله بن الزبير عن بعض أهله. قال قال أبو قحافة لابنه أبى بكر: يا بنى إني أراك تعتق ضعافا، فلو أنك إذ فعلت ما فعلت أعتقت رجالا جلداء يمنعونك ويقومون دونك؟ قال فقال أبو بكر: يا أبة إني إنما أريد ما أريد. قال: فتحدث أنه ما أنزل هؤلاء الآيات إلا فيه وفيما قال أبوه ﴿فَأَمّا مَنْ أَعْطى وَاِتَّقى * وَصَدَّقَ بِالْحُسْنى * فَسَنُيَسِّرُهُ لِلْيُسْرى﴾ إلى آخر السورة'
+    text:
+      fr: 'Ibn Isḥāq rapporte, avec sa chaîne, de ʿĀmir ibn ʿAbd Allāh ibn az-Zubayr, d''un membre de sa famille : Abū Quḥāfa dit à son fils Abū Bakr : ô mon fils, je te vois affranchir des faibles. Puisque tu agis ainsi, que n''affranchis-tu des hommes robustes, qui te protégeraient et se dresseraient devant toi ? Abū Bakr dit : ô mon père, je ne veux que ce que je veux. On raconte que ces versets ne descendirent qu''à son sujet et au sujet de ce que son père avait dit : {Quant à celui qui donne, qui craint Allah et qui tient pour vrai ce qu''il y a de plus beau, Nous lui faciliterons la voie aisée}, jusqu''à la fin de la sourate.'
+      en: 'Ibn Ishaq reported, with his chain, from ''Amir ibn ''Abd Allah ibn az-Zubayr, from one of his family: Abu Quhafa said to his son Abu Bakr: O my son, I see you freeing the weak. Since you are doing what you do, why not free sturdy men who would protect you and stand up before you? Abu Bakr said: O my father, I want only what I want. It is told that these verses came down only about him and about what his father had said: {As for the one who gives, who fears Allah and who holds true what is most beautiful, We shall ease him to the way of ease}, to the end of the sura.'
+      id: 'Ibnu Ishaq meriwayatkan, dengan sanadnya, dari ''Amir bin ''Abdullah bin az-Zubair, dari salah seorang keluarganya: Abu Quhafah berkata kepada putranya Abu Bakar: wahai anakku, aku melihatmu memerdekakan orang-orang lemah. Karena engkau melakukan apa yang engkau lakukan, mengapa tidak engkau merdekakan lelaki-lelaki kuat yang melindungimu dan berdiri membelamu? Abu Bakar berkata: wahai ayahku, aku hanya menginginkan apa yang aku inginkan. Diceritakan bahwa ayat-ayat ini tidak turun kecuali tentang dirinya dan tentang apa yang dikatakan ayahnya: {Adapun orang yang memberi dan bertakwa dan membenarkan yang terbaik, Kami akan memudahkannya menuju kemudahan}, hingga akhir surah.'
+  - kind: text
+    folded: false
+    page: 58
+    quran_refs: []
+    text_ar: 'وقد تقدم ما رواه الامام احمد وابن ماجة من حديث عاصم بن بهدلة عن زر عن ابن مسعود. قال أول من أظهر الإسلام سبعة، رسول الله ﷺ وأبو بكر، وعمار، وأمه سمية، وصهيب، وبلال، والمقداد فاما رسول الله ﷺ فمنعه الله بعمه، وأبو بكر منعه الله بقومه، وأما سائرهم فأخذهم المشركون فالبسوهم أدرع الحديد وصهروهم في الشمس، فما منهم من أحد إلا وقد واتاهم على ما أرادوا إلا بلالا فإنه هانت عليه نفسه في الله تعالى، وهان على قومه فأخذوه فأعطوه الولدان فجعلوا يطوفون به في شعاب مكة وهو يقول: أحد أحد. ورواه الثوري عن منصور عن مجاهد مرسلا.'
+    text:
+      fr: 'On a vu plus haut ce que rapportent l''imam Aḥmad et Ibn Māja, avec leur chaîne, d''Ibn Masʿūd : les premiers qui montrèrent leur islam furent sept : le Messager d''Allah ﷺ, Abū Bakr, ʿAmmār, sa mère Sumayya, Ṣuhayb, Bilāl et al-Miqdād. Le Messager d''Allah ﷺ, Allah le protégea par son oncle, et Abū Bakr, Allah le protégea par son peuple. Quant aux autres, les associateurs les prirent, leur firent porter des cuirasses de fer et les firent brûler au soleil. Il n''en est aucun qui ne leur ait cédé sur ce qu''ils voulaient, sauf Bilāl. Sa propre personne lui était peu de chose pour Allah le Très-Haut, et il était peu de chose pour son peuple. Ils le prirent et le donnèrent aux enfants, qui se mirent à le promener dans les ravins de La Mecque, tandis qu''il disait : Un ! Un ! Ath-Thawrī l''a rapporté de Manṣūr, de Mujāhid, sans mention du compagnon.'
+      en: 'We have already seen what Imam Ahmad and Ibn Maja reported, with their chain, from Ibn Mas''ud: the first who showed their Islam were seven: the Messenger of Allah ﷺ, Abu Bakr, ''Ammar, his mother Sumayya, Suhayb, Bilal and al-Miqdad. As for the Messenger of Allah ﷺ, Allah protected him by his uncle, and Abu Bakr, Allah protected him by his people. As for the rest, the idolaters seized them, made them wear coats of iron and scorched them in the sun. There was none of them who did not yield to them in what they wanted, except Bilal. His own self was of little worth to him for the sake of Allah the Exalted, and he was of little worth to his people. They took him and gave him to the children, who began to lead him around the ravines of Mecca while he said: One! One! Ath-Thawri reported it from Mansur, from Mujahid, without mention of the companion.'
+      id: 'Telah lalu apa yang diriwayatkan Imam Ahmad dan Ibnu Majah, dengan sanad mereka, dari Ibnu Mas''ud: yang pertama menampakkan Islam ada tujuh: Rasulullah ﷺ, Abu Bakar, ''Ammar, ibunya Sumayyah, Shuhaib, Bilal, dan al-Miqdad. Adapun Rasulullah ﷺ, Allah melindunginya dengan pamannya, dan Abu Bakar, Allah melindunginya dengan kaumnya. Adapun yang lain, kaum musyrik menangkap mereka, memakaikan mereka baju besi, dan memanggang mereka di bawah matahari. Tidak seorang pun dari mereka yang tidak menuruti kehendak mereka, kecuali Bilal. Dirinya sendiri tidak berarti baginya demi Allah Ta''ala, dan ia tidak berarti bagi kaumnya. Mereka mengambilnya dan memberikannya kepada anak-anak, yang mengaraknya berkeliling di lembah-lembah Makkah, sementara ia berkata: Esa! Esa! Ats-Tsauri meriwayatkannya dari Manshur, dari Mujahid, tanpa penyebutan sahabat.'
+  quiz:
+  - block: 0
+    question:
+      ar: من أعتق بلالا؟
+      fr: Qui affranchit Bilāl ?
+      en: Who set Bilal free?
+      id: Siapa yang memerdekakan Bilal?
+    options:
+      ar:
+      - أبو بكر
+      - عمر
+      - أبو طالب
+      - ورقة
+      fr:
+      - Abū Bakr
+      - ʿUmar
+      - Abū Ṭālib
+      - Waraqa
+      en:
+      - Abu Bakr
+      - '''Umar'
+      - Abu Talib
+      - Waraqa
+      id:
+      - Abu Bakar
+      - '''Umar'
+      - Abu Thalib
+      - Waraqah
+  - block: 1
+    question:
+      ar: من نصح أبا بكر أن يعتق رجالا أقوياء؟
+      fr: Qui conseilla à Abū Bakr d'affranchir plutôt des hommes robustes ?
+      en: Who advised Abu Bakr to free sturdy men instead?
+      id: Siapa yang menyarankan Abu Bakar memerdekakan lelaki kuat saja?
+    options:
+      ar:
+      - أبوه أبو قحافة
+      - ابنه عبد الله
+      - بلال
+      - أمية بن خلف
+      fr:
+      - Son père Abū Quḥāfa
+      - Son fils ʿAbd Allāh
+      - Bilāl
+      - Umayya ibn Khalaf
+      en:
+      - His father Abu Quhafa
+      - His son 'Abd Allah
+      - Bilal
+      - Umayya ibn Khalaf
+      id:
+      - Ayahnya, Abu Quhafah
+      - Putranya, 'Abdullah
+      - Bilal
+      - Umayyah bin Khalaf
+  - block: 2
+    question:
+      ar: كم كان أول من أظهر الإسلام؟
+      fr: Combien furent les premiers à montrer leur islam ?
+      en: How many were the first to show their Islam?
+      id: Berapa orang yang pertama menampakkan Islam?
+    options:
+      ar:
+      - سبعة
+      - ثلاثة
+      - اثنا عشر
+      - أربعون
+      fr:
+      - Sept
+      - Trois
+      - Douze
+      - Quarante
+      en:
+      - Seven
+      - Three
+      - Twelve
+      - Forty
+      id:
+      - Tujuh
+      - Tiga
+      - Dua belas
+      - Empat puluh
+- id: adha.09
+  title:
+    ar: صبرا آل ياسر
+    fr: Patience, famille de Yāsir
+    en: Patience, family of Yasir
+    id: Sabarlah, keluarga Yasir
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 58
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: وكانت بنو مخزوم يخرجون بعمار بن ياسر وبأبيه وأمه - وكانوا أهل بيت إسلام - إذا حميت الظهيرة يعذبونهم برمضاء مكة، فيمر بهم رسول الله ﷺ فيقول - فيما بلغني -: «صبرا آل ياسر موعدكم الجنة» وقد روى البيهقي عن الحاكم عن إبراهيم بن عصمة العدل حدثنا السري بن خزيمة حدثنا مسلم بن إبراهيم حدثنا هشام بن أبى عبيد الله عن أبى الزبير عن جابر أن رسول الله ﷺ مر بعمار وأهله وهم يعذبون فقال: «أبشروا آل عمار وآل ياسر فان موعدكم الجنة» فاما أمه فيقتلوها فتأبى الا الإسلام. وقال الامام أحمد حدثنا وكيع عن سفيان عن منصور عن مجاهد. قال أول شهيد كان في أول الإسلام استشهد أم عمار سمية طعنها أبو جهل بحربة في قلبها. وهذا مرسل.'
+    text:
+      fr: 'Ibn Isḥāq dit : les Banū Makhzūm faisaient sortir ʿAmmār ibn Yāsir, son père et sa mère, qui étaient une famille d''islam, quand la chaleur de midi devenait brûlante, et les torturaient sur le sol ardent de La Mecque. Le Messager d''Allah ﷺ passait près d''eux et disait, à ce qui m''est parvenu : « Patience, famille de Yāsir ! Votre rendez-vous est le Paradis. »
+
+
+        Al-Bayhaqī rapporte, avec sa chaîne, de Jābir, que le Messager d''Allah ﷺ passa près de ʿAmmār et des siens pendant qu''on les torturait et dit : « Réjouissez-vous, famille de ʿAmmār et famille de Yāsir, car votre rendez-vous est le Paradis. » Quant à sa mère, ils la tuèrent, alors qu''elle refusait tout sauf l''islam. L''imam Aḥmad rapporte, avec sa chaîne, que Mujāhid dit : le premier martyr des débuts de l''islam fut la mère de ʿAmmār, Sumayya. Abū Jahl la frappa au cœur d''un coup de lance. Ce récit est rapporté sans mention du compagnon.'
+      en: 'Ibn Ishaq said: the Banu Makhzum used to take out ''Ammar ibn Yasir, his father and his mother, who were a household of Islam, when the midday heat was burning, and torture them on the scorching ground of Mecca. The Messenger of Allah ﷺ would pass by them and say, as it has reached me: "Patience, family of Yasir! Your meeting place is Paradise."
+
+
+        Al-Bayhaqi reported, with his chain, from Jabir, that the Messenger of Allah ﷺ passed by ''Ammar and his family while they were being tortured and said: "Rejoice, family of ''Ammar and family of Yasir, for your meeting place is Paradise." As for his mother, they killed her, while she refused anything but Islam. Imam Ahmad reported, with his chain, that Mujahid said: the first martyr in the early days of Islam was the mother of ''Ammar, Sumayya. Abu Jahl stabbed her in the heart with a spear. This is reported without mention of the companion.'
+      id: 'Ibnu Ishaq berkata: Bani Makhzum biasa mengeluarkan ''Ammar bin Yasir, ayahnya, dan ibunya, yang merupakan keluarga Islam, ketika panas tengah hari membara, dan menyiksa mereka di tanah Makkah yang membakar. Rasulullah ﷺ melewati mereka dan bersabda, menurut yang sampai kepadaku: "Sabarlah, keluarga Yasir! Tempat yang dijanjikan bagi kalian adalah surga."
+
+
+        Al-Baihaqi meriwayatkan, dengan sanadnya, dari Jabir, bahwa Rasulullah ﷺ melewati ''Ammar dan keluarganya ketika mereka disiksa dan bersabda: "Bergembiralah, keluarga ''Ammar dan keluarga Yasir, karena tempat yang dijanjikan bagi kalian adalah surga." Adapun ibunya, mereka membunuhnya, sedang ia menolak apa pun selain Islam. Imam Ahmad meriwayatkan, dengan sanadnya, bahwa Mujahid berkata: syahid pertama pada awal Islam adalah ibu ''Ammar, Sumayyah. Abu Jahal menikam jantungnya dengan tombak. Riwayat ini tanpa penyebutan sahabat.'
+  - kind: text
+    folded: false
+    page: 59
+    quran_refs: []
+    text_ar: 'قال محمد بن إسحاق: وكان أبو جهل الفاسق الّذي يغرى بهم في رجال من قريش، إن سمع برجل قد أسلم له شرف ومنعة أنبه وخزّاه وقال: تركت دين أبيك وهو خير منك، لنسفهن حلمك، ولنفلين رأيك، ولنضعن شرفك. وإن كان تاجرا قال والله لنكسدن تجارتك، ولنهلكن مالك. وإن كان ضعيفا ضربه وأغرى به لعنه الله وقبحه.'
+    text:
+      fr: 'Muḥammad ibn Isḥāq dit : c''était Abū Jahl, le pervers, qui excitait contre eux des hommes de Quraysh. S''il entendait qu''un homme avait embrassé l''islam et qu''il avait rang et protection, il le blâmait, l''humiliait et disait : tu as laissé la religion de ton père, qui est meilleur que toi. Nous tiendrons ton esprit pour sot, nous dirons ton avis erroné et nous rabaisserons ton rang. Si c''était un commerçant, il disait : par Allah, nous ferons dépérir ton commerce et nous ruinerons tes biens. Et si c''était un faible, il le frappait et excitait les gens contre lui. Qu''Allah le maudisse et l''enlaidisse.'
+      en: 'Muhammad ibn Ishaq said: it was Abu Jahl, the wicked, who stirred up men of Quraysh against them. If he heard that a man had embraced Islam and had rank and protection, he would blame and shame him and say: you have left the religion of your father, who is better than you. We will declare your mind foolish, we will call your opinion wrong and we will bring down your rank. If he was a merchant, he would say: by Allah, we will make your trade stagnate and ruin your wealth. And if he was weak, he would beat him and stir people up against him. May Allah curse him and make him ugly.'
+      id: 'Muhammad bin Ishaq berkata: Abu Jahal yang fasik itulah yang menghasut orang-orang Quraisy terhadap mereka. Jika ia mendengar seseorang masuk Islam dan orang itu punya kedudukan dan perlindungan, ia mencela dan menghinakannya dan berkata: engkau meninggalkan agama ayahmu, padahal ia lebih baik daripadamu. Kami akan menganggap bodoh akalmu, menyalahkan pendapatmu, dan merendahkan kedudukanmu. Jika orang itu pedagang, ia berkata: demi Allah, kami akan membuat daganganmu lesu dan membinasakan hartamu. Dan jika ia orang lemah, ia memukulnya dan menghasut orang terhadapnya. Semoga Allah melaknatnya dan memburukkannya.'
+  - kind: text
+    folded: false
+    page: 59
+    quran_refs:
+    - 16:106
+    text_ar: 'قال ابن إسحاق: وحدثني حكيم بن جبير عن عن سعيد بن جبير قال قلت لعبد الله بن عباس: أكان المشركون يبلغون من أصحاب رسول الله ﷺ من العذاب ما يعذرون به في ترك دينهم؟ قال نعم والله! إن كانوا ليضربون أحدهم ويجيعونه ويعطشونه حتى ما يقدر أن يستوي جالسا من شدة الضر الّذي به حتى يعطيهم ما سألوه من الفتنة، حتى يقولوا له اللات والعزى إلهان من دون الله فيقول نعم! افتداء منهم بما يبلغون من جهدهم. قلت: وفي مثل هذا أنزل الله تعالى ﴿مَنْ كَفَرَ بِاللهِ مِنْ بَعْدِ إِيمانِهِ إِلاّ مَنْ أُكْرِهَ وَقَلْبُهُ مُطْمَئِنٌّ بِالْإِيمانِ وَلكِنْ مَنْ شَرَحَ بِالْكُفْرِ صَدْراً فَعَلَيْهِمْ غَضَبٌ مِنَ اللهِ وَلَهُمْ عَذابٌ عَظِيمٌ﴾ الآية فهؤلاء كانوا معذورين بما حصل لهم من الإهانة والعذاب البليغ، أجارنا الله من ذلك بحوله وقوته.'
+    text:
+      fr: 'Ibn Isḥāq dit : Ḥakīm ibn Jubayr m''a rapporté que Saʿīd ibn Jubayr dit : je dis à ʿAbd Allāh ibn ʿAbbās : les associateurs infligeaient-ils aux compagnons du Messager d''Allah ﷺ un supplice tel qu''ils étaient excusés de laisser leur religion ? Il dit : oui, par Allah ! Ils frappaient l''un d''eux, l''affamaient et l''assoiffaient au point qu''il ne pouvait plus se tenir assis, tant le mal qu''il endurait était violent, jusqu''à ce qu''il leur accorde ce qu''ils réclamaient de lui pour l''éprouver. Ils lui disaient : al-Lāt et al-ʿUzzā sont-elles deux divinités en dehors d''Allah ? Et il disait oui, pour se racheter d''eux, tant ils le poussaient à bout.
+
+
+        Je dis : c''est à propos de cas semblables qu''Allah le Très-Haut fit descendre : {Celui qui renie Allah après avoir cru, sauf celui qu''on a contraint et dont le cœur reste apaisé dans la foi, mais ceux qui ouvrent leur poitrine au reniement, sur eux tombe une colère d''Allah, et ils auront un châtiment immense}, le verset. Ceux-là étaient excusés, à cause de l''humiliation et du supplice extrême qu''ils avaient subis. Qu''Allah nous en préserve par Sa puissance et Sa force.'
+      en: 'Ibn Ishaq said: Hakim ibn Jubayr told me that Sa''id ibn Jubayr said: I said to ''Abd Allah ibn ''Abbas: did the idolaters inflict on the companions of the Messenger of Allah ﷺ such torture that they were excused for leaving their religion? He said: yes, by Allah! They would beat one of them, starve him and keep him thirsty until he could not sit upright from the harshness of the harm he was in, until he gave them what they asked of him in trying him. They would say to him: are al-Lat and al-''Uzza two gods besides Allah? And he would say yes, to ransom himself from them, because of the distress they drove him to.
+
+
+        I say: it is about cases like this that Allah the Exalted sent down: {Whoever denies Allah after having believed, except one who was forced while his heart stayed at rest in faith, but those who open their breast to denial, upon them is anger from Allah, and theirs is an immense punishment}, the verse. These people were excused, because of the humiliation and extreme torture that had befallen them. May Allah protect us from that by His might and His power.'
+      id: 'Ibnu Ishaq berkata: Hakim bin Jubair menceritakan kepadaku bahwa Sa''id bin Jubair berkata: aku berkata kepada ''Abdullah bin ''Abbas: apakah kaum musyrik menimpakan kepada para sahabat Rasulullah ﷺ siksaan yang membuat mereka dimaafkan jika meninggalkan agama mereka? Ia berkata: ya, demi Allah! Mereka memukul salah seorang dari mereka, membuatnya lapar dan haus hingga ia tidak sanggup duduk tegak karena beratnya derita yang menimpanya, hingga ia memberikan kepada mereka apa yang mereka tuntut darinya dalam ujian itu. Mereka berkata kepadanya: apakah al-Lat dan al-''Uzza dua tuhan selain Allah? Ia berkata ya, untuk menebus diri dari mereka karena kesusahan yang mereka timpakan.
+
+
+        Aku berkata: tentang hal seperti inilah Allah Ta''ala menurunkan: {Siapa yang ingkar kepada Allah sesudah beriman, kecuali orang yang dipaksa sedang hatinya tetap tenang dalam iman, tetapi orang yang melapangkan dadanya untuk kekafiran, atas mereka kemurkaan dari Allah, dan bagi mereka azab yang besar}, ayat ini. Mereka itu dimaafkan karena penghinaan dan siksaan berat yang menimpa mereka. Semoga Allah melindungi kita dari itu dengan daya dan kekuatan-Nya.'
+  quiz:
+  - block: 0
+    question:
+      ar: بم بشر النبي ﷺ آل ياسر؟
+      fr: Que promit le Prophète ﷺ à la famille de Yāsir ?
+      en: What did the Prophet ﷺ promise the family of Yasir?
+      id: Apa yang dijanjikan Nabi ﷺ kepada keluarga Yasir?
+    options:
+      ar:
+      - الجنة
+      - المال
+      - الملك
+      - السفر إلى الشام
+      fr:
+      - Le Paradis
+      - Des biens
+      - La royauté
+      - Un voyage au Shām
+      en:
+      - Paradise
+      - Wealth
+      - Kingship
+      - A journey to Sham
+      id:
+      - Surga
+      - Harta
+      - Kerajaan
+      - Perjalanan ke Syam
+  - block: 0
+    question:
+      ar: من أول شهيد في الإسلام؟
+      fr: Qui fut le premier martyr de l'islam ?
+      en: Who was the first martyr of Islam?
+      id: Siapa syahid pertama dalam Islam?
+    options:
+      ar:
+      - سمية أم عمار
+      - بلال
+      - خباب
+      - صهيب
+      fr:
+      - Sumayya, mère de ʿAmmār
+      - Bilāl
+      - Khabbāb
+      - Ṣuhayb
+      en:
+      - Sumayya, mother of 'Ammar
+      - Bilal
+      - Khabbab
+      - Suhayb
+      id:
+      - Sumayyah, ibu 'Ammar
+      - Bilal
+      - Khabbab
+      - Shuhaib
+  - block: 1
+    question:
+      ar: بم كان أبو جهل يهدد التاجر إذا أسلم؟
+      fr: De quoi Abū Jahl menaçait-il le commerçant devenu musulman ?
+      en: With what did Abu Jahl threaten a merchant who embraced Islam?
+      id: Dengan apa Abu Jahal mengancam pedagang yang masuk Islam?
+    options:
+      ar:
+      - كساد تجارته وهلاك ماله
+      - القتل
+      - النفي إلى اليمن
+      - هدم الكعبة
+      fr:
+      - Ruiner son commerce et ses biens
+      - Le tuer
+      - L'exiler au Yémen
+      - Détruire la Kaʿba
+      en:
+      - Ruining his trade and wealth
+      - Killing him
+      - Exiling him to Yemen
+      - Destroying the Ka'ba
+      id:
+      - Melesukan dagangan dan membinasakan hartanya
+      - Membunuhnya
+      - Mengasingkannya ke Yaman
+      - Merobohkan Ka'bah
+- id: adha.10
+  title:
+    ar: خباب بن الأرت
+    fr: Khabbāb, le forgeron
+    en: Khabbab the smith
+    id: Khabbab, si pandai besi
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 59
+    quran_refs:
+    - 19:77
+    - 19:80
+    text_ar: 'وقال الإمام احمد حدثنا أبو معاوية حدثنا الأعمش عن مسلم عن مسروق عن خباب بن الأرت. قال: كنت رجلا قينا وكان لي على العاص بن وائل دين، فأتيته أتقاضاه فقال لا والله لا أقضيك حتى تكفر بمحمد. فقلت لا والله لا أكفر بمحمد حتى تموت ثم تبعث. قال فانى إذا مت ثم بعثت جئتني ولى ثم مال وولد فأعطيك؟ فانزل الله تعالى ﴿أَفَرَأَيْتَ الَّذِي كَفَرَ بِآياتِنا وَقالَ لَأُوتَيَنَّ مالاً وَوَلَداً﴾ إلى قوله ﴿وَيَأْتِينا فَرْداً﴾ أخرجاه في الصحيحين وغيرهما من طرق عن الأعمش به. وفي لفظ البخاري كنت قينا بمكة، فعملت للعاص بن وائل سيفا فجئت أتقاضاه فذكر الحديث.'
+    text:
+      fr: 'L''imam Aḥmad rapporte, avec sa chaîne, que Khabbāb ibn al-Aratt dit : j''étais forgeron, et al-ʿĀṣ ibn Wāʾil avait une dette envers moi. Je vins à lui pour la réclamer. Il dit : non, par Allah, je ne te paierai pas avant que tu ne renies Muḥammad. Je dis : non, par Allah, je ne renierai pas Muḥammad jusqu''à ce que tu meures puis sois ressuscité. Il dit : quand je serai mort puis ressuscité, tu viendras à moi, j''aurai là-bas des biens et des enfants, et je te paierai. Alors Allah le Très-Haut fit descendre : {As-tu vu celui qui a renié Nos signes et a dit : on me donnera des biens et des enfants ?}, jusqu''à Sa parole : {et il viendra à Nous seul}. Les deux Ṣaḥīḥ et d''autres l''ont rapporté par plusieurs voies, par al-Aʿmash. Dans la version d''al-Bukhārī : j''étais forgeron à La Mecque et je fabriquai une épée pour al-ʿĀṣ ibn Wāʾil, puis je vins lui réclamer mon dû, et il mentionna le hadith.'
+      en: 'Imam Ahmad reported, with his chain, that Khabbab ibn al-Aratt said: I was a smith, and al-''As ibn Wa''il owed me a debt. I came to him to claim it. He said: no, by Allah, I will not pay you until you deny Muhammad. I said: no, by Allah, I will not deny Muhammad until you die and are then raised. He said: when I have died and been raised, you will come to me, I shall have wealth and children there, and I will give it to you. Then Allah the Exalted sent down: {Have you seen the one who denied Our signs and said: I shall be given wealth and children?}, up to His words: {and he will come to Us alone}. The two Sahihs and others reported it by several ways through al-A''mash. In the wording of al-Bukhari: I was a smith in Mecca and I made a sword for al-''As ibn Wa''il, then I came to claim what he owed, and he mentioned the hadith.'
+      id: 'Imam Ahmad meriwayatkan, dengan sanadnya, bahwa Khabbab bin al-Aratt berkata: aku seorang pandai besi, dan al-''Ash bin Wa''il berutang kepadaku. Aku mendatanginya untuk menagihnya. Ia berkata: tidak, demi Allah, aku tidak akan membayarmu sebelum engkau mengingkari Muhammad. Aku berkata: tidak, demi Allah, aku tidak akan mengingkari Muhammad hingga engkau mati lalu dibangkitkan. Ia berkata: jika aku telah mati lalu dibangkitkan, engkau datang kepadaku, di sana aku punya harta dan anak, dan aku akan memberimu. Maka Allah Ta''ala menurunkan: {Sudahkah engkau lihat orang yang mengingkari tanda-tanda Kami dan berkata: pasti aku akan diberi harta dan anak?}, hingga firman-Nya: {dan ia akan datang kepada Kami seorang diri}. Kedua kitab Shahih dan yang lain meriwayatkannya melalui beberapa jalur dari al-A''masy. Dalam lafaz al-Bukhari: aku pandai besi di Makkah dan membuat sebilah pedang untuk al-''Ash bin Wa''il, lalu aku datang menagihnya, dan ia menyebutkan hadis itu.'
+  - kind: text
+    folded: false
+    page: 59
+    quran_refs: []
+    text_ar: 'وقال البخاري حدثنا الحميدي حدثنا سفيان حدثنا بنان وإسماعيل. قالا: سمعنا قيسا يقول سمعت خبابا يقول: أتيت النبي ﷺ وهو متوسد ببردة وهو في ظل الكعبة، وقد لقينا من المشركين شدة، فقلت ألا تدعو الله؟ فقعد وهو محمر وجهه. فقال: «قد كان من كان قبلكم ليمشط بأمشاط الحديد ما دون عظامه من لحم أو عصب ما يصرفه ذلك عن دينه، ويوضع المنشار على مفرق رأسه فيشق باثنتين ما يصرفه ذلك عن دينه، وليتمن الله هذا الأمر حتى يسير الراكب من صنعاء إلى حضر موت ما يخاف إلا الله عز وجل» زاد بنان «والذئب على غنمه» وفي رواية «ولكنكم تستعجلون» انفرد به البخاري دون مسلم. وقد روى من وجه آخر عن خباب وهو مختصر من هذا والله أعلم.'
+    text:
+      fr: 'Al-Bukhārī rapporte, avec sa chaîne, que Khabbāb dit : je vins au Prophète ﷺ alors qu''il était appuyé sur un manteau, à l''ombre de la Kaʿba. Les associateurs nous avaient fait subir de rudes épreuves. Je dis : n''invoqueras-tu pas Allah ? Il s''assit, le visage rouge, et dit : « Parmi ceux qui étaient avant vous, on peignait un homme avec des peignes de fer, arrachant la chair et les nerfs jusqu''aux os, sans que cela le détourne de sa religion. On posait la scie sur la raie de ses cheveux et on le fendait en deux, sans que cela le détourne de sa religion. Allah mènera cette affaire à son terme, si bien que le cavalier ira de Ṣanʿāʾ à Ḥaḍramawt sans craindre qu''Allah, Puissant et Majestueux. » Bunān [lire : Bayān] ajoute : « et le loup pour ses moutons ». Dans une version : « mais vous êtes trop pressés ». Al-Bukhārī est seul à le rapporter, sans Muslim. On le rapporte aussi de Khabbāb par une autre voie, plus abrégée. Et Allah sait mieux.'
+      en: 'Al-Bukhari reported, with his chain, that Khabbab said: I came to the Prophet ﷺ while he was leaning on a cloak, in the shade of the Ka''ba. We had met with hardship from the idolaters. I said: will you not call upon Allah? He sat up, his face red, and said: "Among those who were before you, a man would be combed with combs of iron, tearing the flesh and sinews down to the bones, and that did not turn him from his religion. The saw would be placed on the parting of his hair and he would be split in two, and that did not turn him from his religion. Allah will bring this affair to completion, until the rider goes from San''a'' to Hadramawt fearing none but Allah, Mighty and Majestic." Bunan [read: Bayan] added: "and the wolf for his sheep". In one version: "but you are in haste". Al-Bukhari alone reported it, without Muslim. It has also been reported from Khabbab by another way, shorter than this. And Allah knows best.'
+      id: 'Al-Bukhari meriwayatkan, dengan sanadnya, bahwa Khabbab berkata: aku mendatangi Nabi ﷺ ketika beliau bersandar pada sehelai mantel, di bawah naungan Ka''bah. Kami telah mengalami kesulitan berat dari kaum musyrik. Aku berkata: tidakkah engkau berdoa kepada Allah? Beliau duduk dengan wajah memerah dan bersabda: "Di antara orang-orang sebelum kalian, ada yang disisir dengan sisir besi hingga daging dan uratnya terkelupas sampai ke tulang, dan itu tidak memalingkannya dari agamanya. Gergaji diletakkan pada belahan rambutnya lalu ia dibelah dua, dan itu tidak memalingkannya dari agamanya. Allah sungguh akan menyempurnakan urusan ini, hingga pengendara berjalan dari Shan''a'' ke Hadhramaut tanpa takut kecuali kepada Allah ''Azza wa Jalla." Bunan [baca: Bayan] menambahkan: "dan serigala atas kambing-kambingnya". Dalam satu riwayat: "tetapi kalian tergesa-gesa". Al-Bukhari sendiri yang meriwayatkannya, tanpa Muslim. Hadis ini juga diriwayatkan dari Khabbab melalui jalur lain yang lebih ringkas. Dan Allah lebih mengetahui.'
+  - kind: more
+    folded: true
+    page: 60
+    quran_refs: []
+    text_ar: 'وقال الامام احمد حدثنا عبد الرحمن عن سفيان وابن جعفر حدثنا شعبة عن أبى إسحاق عن سعيد ابن وهب عن خباب. قال شكونا إلى النبي ﷺ شدة الرمضاء فما أشكانا - يعنى في الصلاة - وقال ابن جعفر: فلم يشكنا. وقال أيضا: حدثنا سليمان بن داود حدثنا شعبة عن أبى إسحاق قال سمعت سعيد بن وهب يقول سمعت خبابا يقول: شكونا إلى رسول الله ﷺ الرمضاء فلم يشكنا، قال شعبة يعنى في الظهيرة. ورواه مسلم والنسائي والبيهقي من حديث أبى إسحاق السبيعي عن سعيد بن وهب عن خباب. قال شكونا إلى رسول الله ﷺ حر الرمضاء. - زاد البيهقي في وجوهنا واكفنا - فلم يشكنا. وفي رواية شكونا إلى رسول الله ﷺ الصلاة في الرمضاء فلم يشكنا. ورواه ابن ماجة عن على بن محمد الطنافسي عن وكيع عن الأعمش عن أبى إسحاق عن حارثة بن مضرب العبديّ عن خباب. قال: شكونا إلى رسول الله ﷺ حر الرمضاء فلم يشكنا.'
+    text: {}
+  - kind: chain
+    folded: true
+    page: 60
+    quran_refs: []
+    text_ar: والّذي يقع لي - والله أعلم - أن هذا الحديث مختصر من الأول وهو أنهم شكوا اليه ﷺ ما يلقون من المشركين من التعذيب بحر الرمضاء، وأنهم يسحبونهم على وجوههم فيتقون بأكفهم، وغير ذلك من أنواع العذاب كما تقدم عن ابن إسحاق وغيره، وسألوا منه ﷺ أن يدعو الله لهم على المشركين أو يستنصر عليهم فوعدهم ذلك ولم ينجزه لهم في الحالة الراهنة وأخبرهم عمن كان قبلهم أنهم كانوا يلقون من العذاب ما هو أشد مما أصابهم ولا يصرفهم ذلك عن دينهم، ويبشرهم أن الله سيتم هذا الأمر ويظهره ويعلنه وينشره وينصره في الأقاليم والآفاق حتى يسير الراكب من صنعاء إلى حضر موت لا يخاف إلا الله عز وجل والذئب على غنمه، ولكنكم تستعجلون. ولهذا قال شكونا إلى رسول الله ﷺ حر الرمضاء في وجوهنا واكفنا فلم يشكنا، أي لم يدع لنا في الساعة الراهنة، فمن استدل بهذا الحديث على عدم الإيراد أو على وجوب مباشرة المصلى بالكف كما هو أحد قولي الشافعيّ ففيه نظر والله أعلم.
+    text:
+      fr: 'Ce qu''il me semble, et Allah sait mieux, c''est que ce hadith est un abrégé du premier. Ils se plaignirent à lui ﷺ de ce que les associateurs leur faisaient subir : le supplice du sol brûlant, être traînés sur le visage en se protégeant de leurs mains, et d''autres sortes de tourments, comme on l''a vu d''Ibn Isḥāq et d''autres. Ils lui demandèrent ﷺ d''invoquer Allah contre les associateurs, ou de demander la victoire sur eux. Il la leur promit, sans la leur accorder sur le moment. Il les informa que ceux d''avant eux enduraient un supplice plus dur que le leur sans que cela les détourne de leur religion, et il leur annonça qu''Allah achèverait cette affaire, la ferait paraître, la proclamerait, la répandrait et la secourrait dans les pays et aux horizons, si bien que le cavalier irait de Ṣanʿāʾ à Ḥaḍramawt sans craindre qu''Allah, Puissant et Majestueux, et le loup pour ses moutons, « mais vous êtes trop pressés ».
+
+
+        C''est pourquoi il dit : nous nous plaignîmes au Messager d''Allah ﷺ de la chaleur du sol brûlant sur nos visages et nos mains, et il ne répondit pas à notre plainte, c''est-à-dire qu''il n''invoqua pas pour nous sur le moment. Tirer de ce hadith qu''il ne faut pas attendre la fraîcheur pour prier, ou que celui qui prie doit poser la main à même le sol, comme le dit l''un des deux avis d''ash-Shāfiʿī, est donc discutable. Et Allah sait mieux.'
+      en: 'What seems to me, and Allah knows best, is that this hadith is a shortening of the first. They complained to him ﷺ of what they were meeting from the idolaters: torture by the heat of the burning ground, being dragged on their faces while they shielded themselves with their hands, and other kinds of torment, as has been seen from Ibn Ishaq and others. They asked him ﷺ to call upon Allah against the idolaters, or to ask for victory over them. He promised it to them, without bringing it about for them at that moment. He told them that those before them had met with torture harsher than what had befallen them, and that it did not turn them from their religion, and he gave them the good news that Allah would complete this affair, make it manifest, proclaim it, spread it and help it in the lands and to the horizons, until the rider would go from San''a'' to Hadramawt fearing none but Allah, Mighty and Majestic, and the wolf for his sheep, "but you are in haste".
+
+
+        That is why he said: we complained to the Messenger of Allah ﷺ of the heat of the burning ground on our faces and our hands, and he did not answer our complaint, that is, he did not call upon Allah for us at that moment. To infer from this hadith that one should not wait for the cool to pray, or that the one who prays must place the palm directly on the ground, as is one of the two opinions of ash-Shafi''i, is therefore open to question. And Allah knows best.'
+      id: 'Menurutku, dan Allah lebih mengetahui, hadis ini ringkasan dari yang pertama. Mereka mengadu kepada beliau ﷺ tentang apa yang mereka alami dari kaum musyrik: siksaan dengan panasnya tanah yang membara, diseret di atas wajah mereka sambil melindungi diri dengan telapak tangan, dan jenis siksaan lain, sebagaimana telah lalu dari Ibnu Ishaq dan yang lain. Mereka meminta beliau ﷺ berdoa kepada Allah terhadap kaum musyrik atau memohon kemenangan atas mereka. Beliau menjanjikannya, tetapi tidak mewujudkannya bagi mereka pada saat itu. Beliau memberi tahu mereka bahwa orang-orang sebelum mereka mengalami siksaan yang lebih berat daripada yang menimpa mereka, dan itu tidak memalingkan mereka dari agama mereka, dan memberi mereka kabar gembira bahwa Allah akan menyempurnakan urusan ini, menampakkannya, mengumumkannya, menyebarkannya, dan menolongnya di negeri-negeri dan ufuk-ufuk, hingga pengendara berjalan dari Shan''a'' ke Hadhramaut tanpa takut kecuali kepada Allah ''Azza wa Jalla dan serigala atas kambing-kambingnya, "tetapi kalian tergesa-gesa".
+
+
+        Karena itu ia berkata: kami mengadu kepada Rasulullah ﷺ tentang panasnya tanah yang membara pada wajah dan telapak tangan kami, dan beliau tidak memenuhi pengaduan kami, yaitu beliau tidak berdoa untuk kami pada saat itu. Maka berdalil dengan hadis ini bahwa salat tidak perlu ditunggu hingga sejuk, atau bahwa orang yang salat wajib menempelkan telapak tangan langsung ke tanah, sebagaimana salah satu dari dua pendapat asy-Syafi''i, perlu ditinjau. Dan Allah lebih mengetahui.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا كانت صنعة خباب؟
+      fr: Quel était le métier de Khabbāb ?
+      en: What was Khabbab's trade?
+      id: Apa pekerjaan Khabbab?
+    options:
+      ar:
+      - حداد
+      - نجار
+      - راع
+      - تاجر
+      fr:
+      - Forgeron
+      - Charpentier
+      - Berger
+      - Commerçant
+      en:
+      - Smith
+      - Carpenter
+      - Shepherd
+      - Merchant
+      id:
+      - Pandai besi
+      - Tukang kayu
+      - Penggembala
+      - Pedagang
+  - block: 0
+    question:
+      ar: ماذا اشترط العاص ليقضي دينه؟
+      fr: Quelle condition al-ʿĀṣ mit-il au paiement de sa dette ?
+      en: What condition did al-'As set for paying his debt?
+      id: Syarat apa yang diajukan al-'Ash untuk membayar utangnya?
+    options:
+      ar:
+      - أن يكفر خباب بمحمد ﷺ
+      - أن يصنع له سيفا آخر
+      - أن يهاجر
+      - أن ينتظر سنة
+      fr:
+      - Que Khabbāb renie Muḥammad ﷺ
+      - Qu'il lui fabrique une autre épée
+      - Qu'il émigre
+      - Qu'il attende un an
+      en:
+      - That Khabbab deny Muhammad ﷺ
+      - That he make him another sword
+      - That he emigrate
+      - That he wait a year
+      id:
+      - Khabbab mengingkari Muhammad ﷺ
+      - Ia membuatkan pedang lain
+      - Ia berhijrah
+      - Ia menunggu setahun
+  - block: 1
+    question:
+      ar: من أين إلى أين يسير الراكب آمنا؟
+      fr: De quelle ville à quelle région le cavalier ira-t-il sans crainte ?
+      en: From where to where will the rider go without fear?
+      id: Dari mana ke mana pengendara akan berjalan tanpa takut?
+    options:
+      ar:
+      - من صنعاء إلى حضرموت
+      - من مكة إلى المدينة
+      - من الشام إلى مصر
+      - من نجد إلى العراق
+      fr:
+      - De Ṣanʿāʾ à Ḥaḍramawt
+      - De La Mecque à Médine
+      - Du Shām à l'Égypte
+      - Du Najd à l'Irak
+      en:
+      - From San'a' to Hadramawt
+      - From Mecca to Medina
+      - From Sham to Egypt
+      - From Najd to Iraq
+      id:
+      - Dari Shan'a' ke Hadhramaut
+      - Dari Makkah ke Madinah
+      - Dari Syam ke Mesir
+      - Dari Najd ke Irak
