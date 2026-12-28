@@ -1040,6 +1040,7 @@ vous avez lu. Chapitres disponibles :
 47. **La fin du jour d'Uḥud** (9 épisodes) : Quzmān, al-Uṣayrim, ʿAmr ibn al-Jamūḥ, l'invocation, Saʿd ibn ar-Rabīʿ.
 48. **Les martyrs d'Uḥud** (8 épisodes) : la prière, Ṣafiyya, l'enterrement, le père de Jābir, les oiseaux verts.
 49. **Le retour à Médine et Ḥamrāʾ al-Asad** (7 épisodes) : Ḥamna, les pleurs sur Ḥamza, les blessés qui repartent, Maʿbad.
+50. **Les poèmes d'Uḥud et la fin de l'an 3** (6 épisodes) : Ḥassān, Kaʿb ibn Mālik, ʿAbd Allāh ibn Rawāḥa, Ṣafiyya.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
