@@ -1102,6 +1102,7 @@ available:
 131. **His belongings: ring, weapons and mounts** (7 episodes): the ring, the sword Dhu al-Faqar, the sandals, the cup, the kohl, the mantle, the horses, the mule and the donkey.
 132. **Shama'il: his radiant beauty** (9 episodes): his face, his complexion, 'Ali and the rabbi, his eyes, his gait, his hair.
 133. **Shama'il: his body, his scent and the seal** (6 episodes): his hands, his stature, his scent, Umm Sulaym, the seal of prophethood.
+134. **Shama'il: described by 'Ali, Umm Ma'bad and Hind** (7 episodes): three long descriptions, his speech, his life at home, his gathering, al-Hasan and al-Husayn.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
