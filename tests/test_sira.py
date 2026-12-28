@@ -25,7 +25,7 @@ from custom_components.halaqa.quiz import story_questions
 from custom_components.halaqa.reminder import async_message
 
 # The chapters shipped, in the order of the book, with their number of episodes
-CHAPTERS = {"nasab": 6}
+CHAPTERS = {"nasab": 6, "mawlid": 7}
 
 
 @pytest.fixture(scope="module")
@@ -54,6 +54,8 @@ def test_bundled_chapters(sira: Stories) -> None:
             assert all(len(q.options) == 4 for q in made)
         for block in episode.blocks:
             assert block.page
+            translated = {"fr", "en", "id"} <= set(block.text)
+            assert translated or (block.kind == "more" and not block.text), episode.id
             assert block.folded == (block.kind != "text")
             assert block.text_ar.count("﴿") == block.text_ar.count("﴾")
             for text in block.text.values():

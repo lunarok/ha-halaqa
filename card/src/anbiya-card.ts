@@ -419,8 +419,13 @@ export class HalaqaAnbiyaCard extends LitElement {
   }
 
   private _renderBlock(b: Block, language: string, showAr: boolean, showTr: boolean) {
+    // A side passage not translated yet: its Arabic, whatever the display
+    const pending = showTr && !b.text;
     const texts = html`
-      ${showAr
+      ${pending
+        ? html`<p class="sub">${this._t("more_untranslated")}</p>`
+        : nothing}
+      ${showAr || pending
         ? html`<p class="ar" lang="ar" dir="rtl">${withVerses(b.text_ar)}</p>`
         : nothing}
       ${showTr && b.text

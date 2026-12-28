@@ -955,6 +955,12 @@ vous avez lu. Chapitres disponibles :
 
 1. **Sa noble lignée ﷺ** (6 épisodes) : ses noms, ses aïeux, sa lignée jusqu'à
    ʿAdnān.
+2. **Sa naissance ﷺ** (7 épisodes) : le jour, l'année de l'Éléphant, ses parents,
+   la lumière, son nom, les signes de cette nuit.
+
+Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
+place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
+plus tard.
 
 > ⚠️ Les traductions et les questions sont des **brouillons** faits par une IA, à
 > faire relire par un enseignant.

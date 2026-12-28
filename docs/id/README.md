@@ -943,6 +943,12 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 
 1. **Nasabnya yang mulia ﷺ** (6 episode): nama-namanya, leluhurnya, dan nasabnya
    sampai 'Adnan.
+2. **Kelahirannya ﷺ** (7 episode): harinya, Tahun Gajah, kedua orang tuanya, cahaya,
+   namanya, tanda-tanda malam itu.
+
+Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
+tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
+menyusul.
 
 > ⚠️ Terjemahan dan pertanyaannya masih **draf** buatan AI yang perlu diperiksa
 > oleh guru.

@@ -29,6 +29,8 @@ One YAML file per prophet, in the ``halaqa-anbiya/1`` format, in
 The sira is in ``data/sira/``, one file per chapter: format ``halaqa-sira/1``,
 and ``chapter:`` instead of ``prophet:``.
 
+A block of kind ``more`` may have no translation yet: the card shows its Arabic.
+
 Nothing of the book is left out: long quotations, chains, variants and
 reports from the people of the Book are folded, never removed.
 
@@ -58,6 +60,10 @@ SIRA_DIR: Final = Path(__file__).parent / "data" / "sira"
 # What a file is about: a prophet, or a chapter of the life of the Prophet
 HEADS: Final = {MODULE_ANBIYA: "prophet", MODULE_SIRA: "chapter"}
 
+# A long side passage, kept in Arabic at its place in the book until it is
+# translated. It does not stop the episode from being read in a language.
+MORE: Final = "more"
+
 # What a block is: the story itself, then the passages the card folds
 KINDS: Final = (
     "text",
@@ -67,6 +73,7 @@ KINDS: Final = (
     "variant",
     "discussion",
     "israiliyyat",
+    MORE,
 )
 
 _Loader = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
@@ -125,13 +132,16 @@ class Episode:
 
     def has_language(self, language: str) -> bool:
         """Return True when the whole episode can be read in this language."""
-        return language == "ar" or all(b.text.get(language) for b in self.blocks)
+        return language == "ar" or all(
+            b.text.get(language) or b.kind == MORE for b in self.blocks
+        )
 
     def text_in(self, language: str) -> str:
         """Return the whole text in a language, folded passages included."""
         return "\n\n".join(
-            b.text_ar if language == "ar" else b.text.get(language, "")
+            text
             for b in self.blocks
+            if (text := b.text_ar if language == "ar" else b.text.get(language))
         ).strip()
 
     def quiz_in(self, language: str) -> list[str]:

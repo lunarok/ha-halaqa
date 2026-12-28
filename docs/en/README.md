@@ -931,6 +931,12 @@ available:
 
 1. **His noble lineage ﷺ** (6 episodes): his names, his forefathers, his lineage
    up to 'Adnan.
+2. **His birth ﷺ** (7 episodes): the day, the Year of the Elephant, his parents, the
+   light, his name, the signs of that night.
+
+The main narrative is translated first. The long secondary passages stay in their
+place, folded under "Go further": they are in Arabic, and their translation will come
+later.
 
 > ⚠️ The translations and the questions are **drafts** made by an AI, to be
 > checked by a teacher.
