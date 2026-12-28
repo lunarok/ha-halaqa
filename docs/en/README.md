@@ -991,6 +991,8 @@ available:
     al-Abwa', Hamza at the seashore, Buwat, al-'Ushayra, the first Badr.
 31. **The sacred month, the qibla and the fast** (8 episodes): the letter of 'Abd Allah ibn Jahsh, the change of the qibla,
     the fast of Ramadan, the first 'Id.
+32. **The road to Badr** (13 episodes): the caravan of Abu Sufyan, the dream of 'Atika, the counsel of the Ansar,
+    the rain, the advice of al-Hubab.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

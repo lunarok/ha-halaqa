@@ -1013,6 +1013,8 @@ vous avez lu. Chapitres disponibles :
     al-Abwāʾ, Ḥamza au bord de la mer, Buwāṭ, al-ʿUshayra, la première Badr.
 31. **Le mois sacré, la qibla et le jeûne** (8 épisodes) : la lettre de ʿAbd Allāh ibn Jaḥsh, le changement de qibla,
     le jeûne de Ramaḍān, la première ʿĪd.
+32. **La route de Badr** (13 épisodes) : la caravane d'Abū Sufyān, le rêve de ʿĀtika, la consultation des Anṣār,
+    la pluie, le conseil d'al-Ḥubāb.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
