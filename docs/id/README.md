@@ -968,6 +968,8 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 13. **Piagam dan lembah** (9 episode): surat kepada Najasyi, pemboikotan, rayap, para pengejek.
 14. **Pembatalan piagam** (8 episode): kembali dari Habasyah, Abu Bakar dan Ibnu ad-Dughunnah,
     piagam dirobek.
+15. **Ath-Thufail, para pengejek, dan tahun kelaparan** (10 episode): ath-Thufail dan Daus,
+    Rukanah, akhir para pengejek, taruhan tentang Romawi.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

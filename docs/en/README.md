@@ -957,6 +957,8 @@ available:
     the mockers.
 14. **The pact annulled** (8 episodes): the return from Abyssinia, Abu Bakr and Ibn ad-Dughunna,
     the sheet torn up.
+15. **At-Tufayl, the mockers and the year of famine** (10 episodes): at-Tufayl and Daws, Rukana,
+    the end of the mockers, the wager on the Byzantines.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

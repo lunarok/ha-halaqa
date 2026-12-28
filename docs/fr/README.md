@@ -980,6 +980,8 @@ vous avez lu. Chapitres disponibles :
     railleurs.
 14. **Le pacte annulé** (8 épisodes) : le retour d'Abyssinie, Abū Bakr et Ibn ad-Dughunna, la
     feuille déchirée.
+15. **Aṭ-Ṭufayl, les railleurs et l'année de famine** (10 épisodes) : aṭ-Ṭufayl et Daws,
+    Rukāna, la fin des railleurs, le pari sur les Byzantins.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

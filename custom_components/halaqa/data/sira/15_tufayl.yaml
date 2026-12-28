@@ -1,0 +1,1506 @@
+format: halaqa-sira/1
+chapter:
+  id: tufayl
+  order: 15
+  title:
+    ar: الطفيل والمستهزئون وسنة الجوع
+    fr: Aṭ-Ṭufayl, les railleurs et l'année de famine
+    en: At-Tufayl, the mockers and the year of famine
+    id: Ath-Thufail, para pengejek, dan tahun kelaparan
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 3, p. 98-108, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: tufayl.01
+  title:
+    ar: الطفيل يسمع القرآن
+    fr: Aṭ-Ṭufayl et le coton dans les oreilles
+    en: At-Tufayl and the cotton in his ears
+    id: Ath-Thufail dan kapas di telinganya
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 98
+    quran_refs: []
+    text_ar: §فصل§ وقد ذكر محمد بن إسحاق رحمه الله بعد إبطال الصحيفة قصصا كثيرة تتضمن نصب عداوة قريش لرسول الله ﷺ، وتنفير أحياء العرب والقادمين إلى مكة لحج أو عمرة أو غير ذلك منه، وإظهار الله المعجزات على يديه دلالة على صدقه فيما جاءهم به من البينات والهدى، وتكذيبنا لهم فيما يرمونه من البغي والعدوان والمكر والخداع، ويرمونه من الجنون والسحر والكهانة والتقول، والله غالب على أمره. فذكر قصة الطفيل بن عمرو الدوسيّ مرسلة، وكان سيدا مطاعا شريفا في دوس، وكان قد قدم مكة فاجتمع به أشراف قريش وحذروه من رسول الله ونهوه أن يجتمع به أو يسمع كلامه،
+    text:
+      fr: '§Section§
+
+
+        Muḥammad ibn Isḥāq, qu''Allah lui fasse miséricorde, a mentionné, après l''annulation de la feuille, beaucoup de récits qui montrent comment Quraysh se dressa en ennemie du Messager d''Allah ﷺ et détourna de lui les tribus arabes et ceux qui venaient à La Mecque pour un pèlerinage, une ʿumra ou autre chose, comment Allah fit paraître par ses mains les miracles, preuve de sa véracité dans les évidences et la guidée qu''il leur apportait, et un démenti à ce dont ils l''accusaient, injustice, agression, ruse et tromperie, folie, magie, divination et invention. Et Allah domine Son affaire.
+
+
+        Il a mentionné l''histoire d''aṭ-Ṭufayl ibn ʿAmr ad-Dawsī, sans chaîne complète. C''était un chef obéi et noble chez Daws. Il était venu à La Mecque. Les nobles de Quraysh le rencontrèrent, le mirent en garde contre le Messager d''Allah et lui interdirent de le rencontrer et d''entendre ses paroles.'
+      en: '§Section§
+
+
+        Muhammad ibn Ishaq, may Allah have mercy on him, mentioned, after the annulment of the sheet, many stories that contain how Quraysh set themselves up as enemies of the Messenger of Allah ﷺ and turned away from him the tribes of the Arabs and those who came to Mecca for a pilgrimage, an ''umra or something else, how Allah made miracles appear at his hands as proof of his truthfulness in the clear signs and guidance he brought them, and a denial of what they accused him of, wrongdoing, aggression, plotting and deceit, madness, magic, soothsaying and fabrication. And Allah prevails over His affair.
+
+
+        He mentioned the story of at-Tufayl ibn ''Amr ad-Dawsi, without a complete chain. He was a chief who was obeyed and noble in Daws. He had come to Mecca. The nobles of Quraysh met him, warned him against the Messenger of Allah and forbade him to meet him or hear his words.'
+      id: '§Pasal§
+
+
+        Muhammad bin Ishaq, semoga Allah merahmatinya, menyebutkan sesudah pembatalan piagam banyak kisah yang memuat bagaimana Quraisy memusuhi Rasulullah ﷺ dan menjauhkan darinya kabilah-kabilah Arab dan orang yang datang ke Makkah untuk haji, umrah, atau selain itu, bagaimana Allah menampakkan mukjizat melalui kedua tangannya sebagai bukti kebenarannya dalam keterangan dan petunjuk yang beliau bawa kepada mereka, serta pendustaan atas apa yang mereka tuduhkan kepadanya berupa kezaliman, permusuhan, makar, dan tipu daya, juga kegilaan, sihir, perdukunan, dan kebohongan. Dan Allah berkuasa atas urusan-Nya.
+
+
+        Ia menyebutkan kisah ath-Thufail bin ''Amr ad-Dausi tanpa sanad lengkap. Ia pemimpin yang ditaati dan terpandang di kalangan Daus. Ia telah datang ke Makkah. Para bangsawan Quraisy menemuinya, memperingatkannya terhadap Rasulullah, dan melarangnya bertemu dengannya atau mendengar ucapannya.'
+  - kind: text
+    folded: false
+    page: 99
+    quran_refs: []
+    text_ar: 'قال فو الله ما زالوا بى حتى أجمعت أن لا أسمع منه شيئا ولا أكلمه، حتى حشوت أذنى حين غدوت إلى المسجد كرسفا [حاشية: الكرسف هو القطن كذا في هامش الحلبية والقاموس.] فرقا من أن يبلغني شيء من قوله وأنا لا أريد أن أسمعه. قال فغدوت الى المسجد فإذا رسول الله ﷺ قائم يصلى عند الكعبة، قال فقمت منه قريبا فأبى الله إلا أن يسمعني بعض قوله، قال فسمعت كلاما حسنا، قال فقلت في نفسي وا ثكل أمى والله إني لرجل لبيب شاعر ما يخفى على الحسن من القبيح فما يمنعني أن أسمع من هذا الرجل ما يقول فان كان الّذي يأتى به حسنا قبلته، وإن كان قبيحا تركته. قال: فمكثت حتى انصرف رسول الله ﷺ إلى بيته دخلت عليه فقلت: يا محمد إن قومك قالوا لي كذا وكذا - الّذي قالوا - قال فو الله ما برحوا بى يخوفوننى أمرك حتى سددت أذنى بكرسف لئلا اسمع قولك، ثم أبى الله إلا أن يسمعني قولك فسمعت قولا حسنا، فاعرض على أمرك: قال فعرض عليّ رسول الله ﷺ الإسلام وتلا عليّ القرآن فلا والله ما سمعت قولا قط أحسن منه، ولا أمرا أعدل منه. قال فأسلمت وشهدت شهادة الحق'
+    text:
+      fr: 'Il dit : par Allah, ils ne cessèrent de me presser, au point que je décidai de ne rien entendre de lui et de ne pas lui parler. Je me bourrai même les oreilles de coton [note de l''édition : le « kursuf » est le coton, ainsi en marge de la copie d''Alep et dans al-Qāmūs] quand j''allai à la Mosquée, de crainte que ne me parvienne quelque chose de ses paroles, que je ne voulais pas entendre.
+
+
+        J''allai à la Mosquée, et voici que le Messager d''Allah ﷺ priait debout près de la Kaʿba. Je me tins près de lui, et Allah refusa autre chose que de me faire entendre une partie de ses paroles. J''entendis de belles paroles. Je me dis en moi-même : que ma mère me perde ! Par Allah, je suis un homme sensé et poète, à qui n''échappe pas ce qui est beau de ce qui est laid. Qu''est-ce qui m''empêche d''entendre ce que dit cet homme ? Si ce qu''il apporte est beau, je l''accepterai, et si c''est laid, je le laisserai.
+
+
+        J''attendis que le Messager d''Allah ﷺ rentre dans sa maison, puis j''entrai chez lui et dis : ô Muḥammad, ton peuple m''a dit ceci et cela, ce qu''ils avaient dit. Par Allah, ils n''ont cessé de me faire peur de ton affaire, au point que je me suis bouché les oreilles de coton pour ne pas entendre tes paroles. Puis Allah a refusé autre chose que de me les faire entendre, et j''ai entendu une belle parole. Expose-moi donc ton affaire. Le Messager d''Allah ﷺ m''exposa l''islam et me récita le Coran. Non, par Allah, je n''ai jamais entendu une parole plus belle, ni une chose plus juste. J''embrassai l''islam et j''attestai l''attestation de la vérité.'
+      en: 'He said: by Allah, they kept at me until I resolved to hear nothing from him and not to speak to him. I even stuffed my ears with cotton [note from the edition: "kursuf" is cotton, so in the margin of the Aleppo copy and in al-Qamus] when I went to the Mosque, for fear that something of his speech would reach me when I did not want to hear it.
+
+
+        I went to the Mosque, and there was the Messenger of Allah ﷺ standing in prayer by the Ka''ba. I stood near him, and Allah would have it only that He made me hear some of his speech. I heard beautiful speech. I said to myself: may my mother lose me! By Allah, I am a man of sense and a poet, from whom the beautiful is not hidden from the ugly. What keeps me from hearing what this man says? If what he brings is beautiful, I will accept it, and if it is ugly, I will leave it.
+
+
+        I waited until the Messenger of Allah ﷺ went off to his house, then I went in to him and said: O Muhammad, your people told me such and such, what they had said. By Allah, they did not cease making me afraid of your affair until I stopped my ears with cotton so as not to hear your words. Then Allah would have it only that He made me hear them, and I heard a beautiful saying. So set out your affair to me. The Messenger of Allah ﷺ set out Islam to me and recited the Qur''an to me. No, by Allah, I have never heard a saying more beautiful than it, nor a matter more just. I embraced Islam and bore the witness of truth.'
+      id: 'Ia berkata: demi Allah, mereka terus mendesakku hingga aku bertekad tidak mendengar apa pun darinya dan tidak berbicara dengannya. Aku bahkan menyumbat telingaku dengan kapas [catatan edisi: "kursuf" adalah kapas, demikian di tepi naskah Halab dan dalam al-Qamus] ketika pergi ke Masjid, karena takut sesuatu dari ucapannya sampai kepadaku sedang aku tidak ingin mendengarnya.
+
+
+        Aku pergi ke Masjid, dan ternyata Rasulullah ﷺ berdiri salat di dekat Ka''bah. Aku berdiri di dekatnya, dan Allah tidak menghendaki kecuali memperdengarkan kepadaku sebagian ucapannya. Aku mendengar ucapan yang indah. Aku berkata dalam hati: semoga ibuku kehilanganku! Demi Allah, aku lelaki yang berakal dan penyair, tidak tersembunyi bagiku yang indah dari yang buruk. Apa yang menghalangiku mendengar apa yang dikatakan orang ini? Jika yang ia bawa indah, kuterima, dan jika buruk, kutinggalkan.
+
+
+        Aku menunggu hingga Rasulullah ﷺ pulang ke rumahnya, lalu aku masuk menemuinya dan berkata: wahai Muhammad, kaummu mengatakan kepadaku begini dan begini, yaitu apa yang mereka katakan. Demi Allah, mereka tidak henti menakut-nakutiku akan urusanmu hingga aku menutup telingaku dengan kapas agar tidak mendengar ucapanmu. Kemudian Allah tidak menghendaki kecuali memperdengarkannya kepadaku, dan aku mendengar ucapan yang indah. Maka paparkanlah urusanmu kepadaku. Rasulullah ﷺ memaparkan Islam kepadaku dan membacakan Al-Qur''an kepadaku. Tidak, demi Allah, aku tidak pernah mendengar ucapan yang lebih indah darinya, dan tidak pula perkara yang lebih adil. Aku pun masuk Islam dan bersaksi dengan kesaksian yang benar.'
+  quiz:
+  - block: 1
+    question:
+      ar: بماذا حشا الطفيل أذنيه؟
+      fr: De quoi aṭ-Ṭufayl se bourra-t-il les oreilles ?
+      en: With what did at-Tufayl stuff his ears?
+      id: Dengan apa ath-Thufail menyumbat telinganya?
+    options:
+      ar:
+      - قطن
+      - شمع
+      - طين
+      - ورق شجر
+      fr:
+      - De coton
+      - De cire
+      - D'argile
+      - De feuilles d'arbre
+      en:
+      - Cotton
+      - Wax
+      - Clay
+      - Tree leaves
+      id:
+      - Kapas
+      - Lilin
+      - Tanah liat
+      - Daun pohon
+  - block: 1
+    question:
+      ar: لماذا رأى الطفيل أن يسمع مع ذلك؟
+      fr: Pourquoi décida-t-il d'écouter malgré tout ?
+      en: Why did he decide to listen after all?
+      id: Mengapa ia akhirnya memutuskan untuk mendengar?
+    options:
+      ar:
+      - لأنه لبيب شاعر يميز الحسن من القبيح
+      - لأن قريشا أذنت له
+      - لأن أباه أمره
+      - لأنه نسي تحذيرهم
+      fr:
+      - Il est sensé et poète, et distingue le beau du laid
+      - Quraysh le lui avait permis
+      - Son père le lui avait ordonné
+      - Il avait oublié leur mise en garde
+      en:
+      - He is a man of sense and a poet, who tells the beautiful from the ugly
+      - Quraysh had allowed him
+      - His father had commanded him
+      - He had forgotten their warning
+      id:
+      - Ia berakal dan penyair, dapat membedakan yang indah dan yang buruk
+      - Quraisy mengizinkannya
+      - Ayahnya menyuruhnya
+      - Ia lupa peringatan mereka
+  - block: 0
+    question:
+      ar: من أي قبيلة كان الطفيل بن عمرو؟
+      fr: De quelle tribu était aṭ-Ṭufayl ibn ʿAmr ?
+      en: Of which tribe was at-Tufayl ibn 'Amr?
+      id: Dari kabilah mana ath-Thufail bin 'Amr?
+    options:
+      ar:
+      - دوس
+      - ثقيف
+      - خزاعة
+      - غفار
+      fr:
+      - Daws
+      - Thaqīf
+      - Khuzāʿa
+      - Ghifār
+      en:
+      - Daws
+      - Thaqif
+      - Khuza'a
+      - Ghifar
+      id:
+      - Daus
+      - Tsaqif
+      - Khuza'ah
+      - Ghifar
+- id: tufayl.02
+  title:
+    ar: النور في رأس السوط
+    fr: La lumière au bout du fouet
+    en: The light at the tip of the whip
+    id: Cahaya di ujung cambuk
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 99
+    quran_refs: []
+    text_ar: 'وقلت: يا نبي الله إني امرؤ مطاع في قومي، وإني راجع اليهم وداعيهم إلى الإسلام فادع الله أن يجعل لي آية تكون لي عونا عليهم فيما أدعوهم اليه. قال فقال: «اللهمّ اجعل له آية» قال فخرجت إلى قومي حتى إذا كنت بثنية تطلعني على الحاضر، وقع بين عيني نور مثل المصباح. قال فقلت: اللهمّ في غير وجهي فانى أخشى أن يظنوا بها مثلة وقعت في وجهي لفراقى دينهم، قال فتحول فوقع في رأس سوطي قال فجعل الحاضرون يتراءون ذلك النور في رأس سوطي كالقنديل المعلق وأنا أتهبط عليهم من الثنية حتى جئتهم فأصبحت فيهم،'
+    text:
+      fr: 'Je dis : ô Prophète d''Allah, je suis un homme obéi parmi mon peuple. Je retourne vers eux et je vais les appeler à l''islam. Invoque Allah pour qu''Il me donne un signe qui me soit une aide auprès d''eux dans ce à quoi je les appellerai. Il dit : « Ô Allah, donne-lui un signe. »
+
+
+        Je partis vers mon peuple. Quand je fus à un col d''où je dominais le campement, une lumière semblable à une lampe tomba entre mes yeux. Je dis : ô Allah, ailleurs que sur mon visage, car je crains qu''ils ne la prennent pour un châtiment exemplaire tombé sur mon visage parce que j''ai quitté leur religion. Elle se déplaça et tomba au bout de mon fouet. Les gens du campement se montraient cette lumière au bout de mon fouet, comme une lampe suspendue, tandis que je descendais du col vers eux. J''arrivai chez eux et me trouvai parmi eux au matin.'
+      en: 'I said: O Prophet of Allah, I am a man who is obeyed among my people. I am going back to them and will call them to Islam. Pray to Allah to give me a sign that will be a help to me with them in what I call them to. He said: "O Allah, give him a sign."
+
+
+        I went out to my people. When I was at a pass from which I looked down on the encampment, a light like a lamp fell between my eyes. I said: O Allah, not on my face, for I fear they will think it an exemplary punishment that has fallen on my face because I left their religion. It moved and fell on the tip of my whip. The people of the encampment began to point out to one another that light on the tip of my whip, like a hanging lamp, as I came down to them from the pass, until I came to them and was among them in the morning.'
+      id: 'Aku berkata: wahai Nabi Allah, aku orang yang ditaati di kaumku. Aku akan kembali kepada mereka dan mengajak mereka kepada Islam. Berdoalah kepada Allah agar Dia memberiku tanda yang menjadi penolongku terhadap mereka dalam apa yang kuserukan. Beliau bersabda: "Ya Allah, berilah ia tanda."
+
+
+        Aku keluar menuju kaumku. Ketika aku berada di sebuah celah bukit yang dari sana tampak perkampungan, jatuhlah di antara kedua mataku cahaya seperti pelita. Aku berkata: ya Allah, jangan di wajahku, karena aku khawatir mereka mengiranya hukuman yang menimpa wajahku karena aku meninggalkan agama mereka. Cahaya itu berpindah dan jatuh di ujung cambukku. Orang-orang perkampungan saling menunjukkan cahaya itu di ujung cambukku, seperti lampu yang tergantung, sementara aku turun kepada mereka dari celah bukit, hingga aku sampai kepada mereka dan berada di tengah mereka pada pagi hari.'
+  - kind: text
+    folded: false
+    page: 99
+    quran_refs: []
+    text_ar: 'فلما نزلت أتانى أبى - وكان شيخا كبيرا - فقلت: إليك عنى - يا أبة فلست منك ولست منى، قال ولم يا بنى؟ قال قلت أسلمت وتابعت دين محمد ﷺ. قال: أي بنى فدينك ديني. فقلت فاذهب فاغتسل وطهر ثيابك ثم ائتني حتى أعلمك مما علمت. قال فذهب فاغتسل وطهر ثيابه، ثم جاء فعرضت عليه الإسلام فأسلم، قال ثم أتتنى صاحبتي فقلت إليك عنى فلست منك ولست منى. قالت: ولم؟ بأبي أنت وأمى. قال قلت فرق بيني وبينك الإسلام، وتابعت دين محمد ﷺ. قالت فديني دينك. قال: فقلت فاذهبي إلى حمى ذي الشري فتطهري منه، وكان ذو الشري صنما لدوس وكان الحمى حمى حموه حوله به وشل من ماء يهبط من جبل. قالت: بابي أنت وأمى أتخشى على الصبية من ذي الشري شيئا؟ قلت لا، أنا ضامن لذلك. قال فذهبت فاغتسلت ثم جاءت فعرضت عليها الإسلام فأسلمت، ثم دعوت دوسا إلى الإسلام فأبطئوا على،'
+    text:
+      fr: 'Quand je descendis, mon père vint à moi. C''était un vieillard très âgé. Je dis : éloigne-toi de moi, ô père, tu n''es pas des miens et je ne suis pas des tiens. Il dit : et pourquoi, ô mon fils ? Je dis : j''ai embrassé l''islam et j''ai suivi la religion de Muḥammad ﷺ. Il dit : ô mon fils, ta religion est ma religion. Je dis : va te laver et purifie tes vêtements, puis viens à moi pour que je t''enseigne de ce que j''ai appris. Il alla se laver et purifier ses vêtements, puis il vint. Je lui exposai l''islam et il l''embrassa.
+
+
+        Puis ma compagne vint à moi. Je dis : éloigne-toi de moi, tu n''es pas des miens et je ne suis pas des tiens. Elle dit : et pourquoi ? Que mon père et ma mère te soient rançon ! Je dis : l''islam a séparé entre moi et toi, et j''ai suivi la religion de Muḥammad ﷺ. Elle dit : ma religion est ta religion. Je dis : va donc à l''enclos de Dhū ash-Sharā et purifie-toi de lui. Dhū ash-Sharā était une idole de Daws, et l''enclos, un espace qu''ils avaient réservé autour d''elle, où coulait un filet d''eau descendant d''une montagne. Elle dit : que mon père et ma mère te soient rançon, crains-tu pour les enfants quelque mal de Dhū ash-Sharā ? Je dis : non, je m''en porte garant. Elle alla se laver, puis elle vint. Je lui exposai l''islam et elle l''embrassa. Puis j''appelai Daws à l''islam, mais ils tardèrent à me répondre.'
+      en: 'When I came down, my father came to me. He was a very old man. I said: keep away from me, O father, you are not of me and I am not of you. He said: why, my son? I said: I have embraced Islam and followed the religion of Muhammad ﷺ. He said: my son, your religion is my religion. I said: go and wash and purify your clothes, then come to me so that I may teach you of what I have been taught. He went and washed and purified his clothes, then he came. I set out Islam to him and he embraced it.
+
+
+        Then my companion came to me. I said: keep away from me, you are not of me and I am not of you. She said: why? May my father and mother be your ransom! I said: Islam has parted me and you, and I have followed the religion of Muhammad ﷺ. She said: my religion is your religion. I said: then go to the enclosure of Dhu ash-Shara and purify yourself of him. Dhu ash-Shara was an idol of Daws, and the enclosure was a place they had set apart around it, with a trickle of water coming down from a mountain. She said: may my father and mother be your ransom, do you fear any harm for the children from Dhu ash-Shara? I said: no, I am guarantor of that. She went and washed, then she came. I set out Islam to her and she embraced it. Then I called Daws to Islam, but they were slow to answer me.'
+      id: 'Ketika aku turun, ayahku datang kepadaku. Ia sudah sangat tua. Aku berkata: menjauhlah dariku, wahai ayah, engkau bukan dariku dan aku bukan darimu. Ia berkata: mengapa, wahai anakku? Aku berkata: aku telah masuk Islam dan mengikuti agama Muhammad ﷺ. Ia berkata: wahai anakku, agamamu agamaku. Aku berkata: pergilah mandi dan sucikanlah pakaianmu, kemudian datanglah kepadaku agar kuajarkan kepadamu apa yang telah kupelajari. Ia pergi mandi dan menyucikan pakaiannya, kemudian datang. Aku memaparkan Islam kepadanya dan ia masuk Islam.
+
+
+        Kemudian istriku datang kepadaku. Aku berkata: menjauhlah dariku, engkau bukan dariku dan aku bukan darimu. Ia berkata: mengapa? Ayah dan ibuku tebusanmu! Aku berkata: Islam telah memisahkan antara aku dan engkau, dan aku telah mengikuti agama Muhammad ﷺ. Ia berkata: agamaku agamamu. Aku berkata: pergilah ke tanah larangan Dzu asy-Syara dan bersucilah darinya. Dzu asy-Syara adalah berhala Daus, dan tanah larangan itu tempat yang mereka lindungi di sekelilingnya, di sana ada air sedikit yang turun dari gunung. Ia berkata: ayah dan ibuku tebusanmu, apakah engkau mengkhawatirkan sesuatu dari Dzu asy-Syara terhadap anak-anak? Aku berkata: tidak, aku menjaminnya. Ia pergi mandi, kemudian datang. Aku memaparkan Islam kepadanya dan ia masuk Islam. Kemudian aku mengajak Daus kepada Islam, tetapi mereka lambat menyambutku.'
+  quiz:
+  - block: 0
+    question:
+      ar: أين تحول النور الذي وقع بين عيني الطفيل؟
+      fr: Où se déplaça la lumière tombée entre ses yeux ?
+      en: Where did the light that fell between his eyes move to?
+      id: Ke mana cahaya yang jatuh di antara kedua matanya berpindah?
+    options:
+      ar:
+      - إلى رأس سوطه
+      - إلى سيفه
+      - إلى خيمته
+      - إلى جمله
+      fr:
+      - Au bout de son fouet
+      - Sur son épée
+      - Sur sa tente
+      - Sur son chameau
+      en:
+      - To the tip of his whip
+      - To his sword
+      - To his tent
+      - To his camel
+      id:
+      - Ke ujung cambuknya
+      - Ke pedangnya
+      - Ke kemahnya
+      - Ke untanya
+  - block: 1
+    question:
+      ar: من أول من أسلم من أهله لما نزل إليهم؟
+      fr: Qui, des siens, embrassa l'islam en premier ?
+      en: Who of his family embraced Islam first?
+      id: Siapa dari keluarganya yang pertama masuk Islam?
+    options:
+      ar:
+      - أبوه
+      - أخوه
+      - عمه
+      - سيد دوس
+      fr:
+      - Son père
+      - Son frère
+      - Son oncle
+      - Le chef de Daws
+      en:
+      - His father
+      - His brother
+      - His uncle
+      - The chief of Daws
+      id:
+      - Ayahnya
+      - Saudaranya
+      - Pamannya
+      - Pemimpin Daus
+  - block: 1
+    question:
+      ar: ما ذو الشرى؟
+      fr: Qu'était Dhū ash-Sharā ?
+      en: What was Dhu ash-Shara?
+      id: Apa itu Dzu asy-Syara?
+    options:
+      ar:
+      - صنم لدوس
+      - جبل بمكة
+      - سوق للعرب
+      - اسم فرس الطفيل
+      fr:
+      - Une idole de Daws
+      - Une montagne de La Mecque
+      - Un marché des Arabes
+      - Le cheval d'aṭ-Ṭufayl
+      en:
+      - An idol of Daws
+      - A mountain in Mecca
+      - A market of the Arabs
+      - At-Tufayl's horse
+      id:
+      - Berhala Daus
+      - Gunung di Makkah
+      - Pasar orang Arab
+      - Kuda ath-Thufail
+- id: tufayl.03
+  title:
+    ar: إسلام دوس ورؤيا الطفيل
+    fr: Daws, et le rêve d'aṭ-Ṭufayl
+    en: Daws, and at-Tufayl's dream
+    id: Daus, dan mimpi ath-Thufail
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 99
+    quran_refs: []
+    text_ar: 'ثم جئت رسول الله ﷺ بمكة. فقلت: يا رسول الله إنه قد غلبني على دوس الزنا فادع الله عليهم. قال: «اللهمّ أهد دوسا، ارجع إلى قومك فادعهم وارفق بهم». قال فلم أزل بأرض دوس أدعوهم إلى الإسلام حتى هاجر رسول الله ﷺ إلى المدينة ومضى بدر وأحد والخندق، ثم قدمت على رسول الله ﷺ بمن أسلم معى من قومي ورسول الله ﷺ بخيبر حتى نزلت المدينة بسبعين - أو ثمانين بيتا - من دوس فلحقنا برسول الله ﷺ بخيبر فأسهم لنا مع المسلمين. ثم لم أزل مع رسول الله ﷺ حتى فتح الله عليه مكة. فقلت: يا رسول الله ابعثني إلى ذي الكفين صنم عمرو بن حممة حتى أحرقه. قال ابن إسحاق: فخرج اليه فجعل الطفيل وهو يوقد عليه النار يقول: يا ذا الكفين لست من عبادكا / ميلادنا أقدم من ميلادكا إني حشوت النار في فؤادكا'
+    text:
+      fr: 'Puis je vins au Messager d''Allah ﷺ à La Mecque et dis : ô Messager d''Allah, la fornication l''a emporté sur moi auprès de Daws, invoque Allah contre eux. Il dit : « Ô Allah, guide Daws ! Retourne vers ton peuple, appelle-les et sois doux avec eux. » Je ne cessai d''appeler Daws à l''islam dans leur terre, jusqu''à ce que le Messager d''Allah ﷺ émigre à Médine et que soient passés Badr, Uḥud et le Fossé. Puis je vins au Messager d''Allah ﷺ avec ceux de mon peuple qui avaient embrassé l''islam avec moi, alors que le Messager d''Allah ﷺ était à Khaybar. Je m''installai à Médine avec soixante-dix ou quatre-vingts maisons de Daws, puis nous rejoignîmes le Messager d''Allah ﷺ à Khaybar, et il nous donna une part avec les musulmans.
+
+
+        Puis je restai avec le Messager d''Allah ﷺ jusqu''à ce qu''Allah lui ouvre La Mecque. Je dis : ô Messager d''Allah, envoie-moi à Dhū al-Kaffayn, l''idole de ʿAmr ibn Ḥumama, pour que je la brûle. Ibn Isḥāq dit : il partit vers elle, et aṭ-Ṭufayl disait, en allumant le feu sur elle : « Ô Dhū al-Kaffayn, je ne suis pas de tes adorateurs. Notre naissance est plus ancienne que la tienne. J''ai rempli ton cœur de feu. »'
+      en: 'Then I came to the Messenger of Allah ﷺ in Mecca and said: O Messenger of Allah, fornication has got the better of me with Daws, so pray to Allah against them. He said: "O Allah, guide Daws! Go back to your people, call them and be gentle with them." I did not cease calling Daws to Islam in their land until the Messenger of Allah ﷺ emigrated to Medina and Badr, Uhud and the Trench had passed. Then I came to the Messenger of Allah ﷺ with those of my people who had embraced Islam with me, while the Messenger of Allah ﷺ was at Khaybar. I settled in Medina with seventy or eighty households of Daws, then we joined the Messenger of Allah ﷺ at Khaybar, and he gave us a share with the Muslims.
+
+
+        Then I stayed with the Messenger of Allah ﷺ until Allah opened Mecca to him. I said: O Messenger of Allah, send me to Dhu al-Kaffayn, the idol of ''Amr ibn Humama, to burn it. Ibn Ishaq said: he went out to it, and at-Tufayl was saying as he kindled the fire on it: "O Dhu al-Kaffayn, I am not of your worshippers. Our birth is older than your birth. I have stuffed the fire into your heart."'
+      id: 'Kemudian aku datang kepada Rasulullah ﷺ di Makkah dan berkata: wahai Rasulullah, zina telah mengalahkanku atas Daus, maka berdoalah kepada Allah atas keburukan mereka. Beliau bersabda: "Ya Allah, berilah petunjuk kepada Daus! Kembalilah kepada kaummu, ajaklah mereka, dan bersikaplah lembut kepada mereka." Aku terus mengajak Daus kepada Islam di negeri mereka hingga Rasulullah ﷺ berhijrah ke Madinah dan berlalu Badar, Uhud, dan Khandaq. Kemudian aku datang kepada Rasulullah ﷺ bersama orang-orang dari kaumku yang masuk Islam bersamaku, sedang Rasulullah ﷺ berada di Khaibar. Aku singgah di Madinah bersama tujuh puluh atau delapan puluh rumah dari Daus, lalu kami menyusul Rasulullah ﷺ di Khaibar, dan beliau memberi kami bagian bersama kaum muslimin.
+
+
+        Kemudian aku tetap bersama Rasulullah ﷺ hingga Allah membukakan Makkah baginya. Aku berkata: wahai Rasulullah, utuslah aku kepada Dzu al-Kaffain, berhala ''Amr bin Humamah, agar aku membakarnya. Ibnu Ishaq berkata: ia pergi kepadanya, dan ath-Thufail berkata ketika menyalakan api di atasnya: "Wahai Dzu al-Kaffain, aku bukan dari para penyembahmu. Kelahiran kami lebih dahulu daripada kelahiranmu. Aku telah memenuhi hatimu dengan api."'
+  - kind: text
+    folded: false
+    page: 100
+    quran_refs: []
+    text_ar: 'قال ثم رجع رسول الله ﷺ فكان معه بالمدينة حتى قبض رسول الله ﷺ فلما ارتدت العرب خرج الطفيل مع المسلمين فسار معهم حتى فرغوا من طليحة ومن أرض نجد كلها، ثم سار مع المسلمين إلى اليمامة ومعه ابنه عمرو بن الطفيل، فرأى رؤيا وهو متوجه إلى اليمامة فقال لأصحابه إني قد رأيت رؤيا فاعبروها لي، رأيت أن رأسي حلق وأنه خرج من فمي طائر، وأنه لقيتني امرأة فأدخلتني في فرجها وأرى ابني يطلبني طلبا حثيثا ثم رأيته حبس عنى؟ قالوا: خيرا قال: أما أنا والله فقد أولتها، قالوا ماذا؟ قال أما حلق رأسي فوضعه، وأما الطائر الّذي خرج منه فروحى، وأما المرأة التي أدخلتنى في فرجها فالأرض تحفر لي فاغيب فيها. وأما طلب ابني إياي ثم حبسه عنى فانى أراه سيجتهد أن يصيبه ما أصابنى. فقتل رحمه الله تعالى شهيدا باليمامة وجرح ابنه جراحة شديدة، ثم استبل منها ثم قتل عام اليرموك زمن عمر شهيدا رحمه الله. هكذا ذكر محمد بن إسحاق قصة الطفيل بن عمرو مرسلة بلا اسناد. ولخبره شاهد في الحديث الصحيح.'
+    text:
+      fr: 'Il dit : puis il revint auprès du Messager d''Allah ﷺ et resta avec lui à Médine jusqu''à ce que le Messager d''Allah ﷺ soit rappelé. Quand les Arabes apostasièrent, aṭ-Ṭufayl partit avec les musulmans et marcha avec eux jusqu''à ce qu''ils en aient fini avec Ṭulayḥa et avec toute la terre du Najd. Puis il marcha avec les musulmans vers al-Yamāma, avec son fils ʿAmr ibn aṭ-Ṭufayl. En route vers al-Yamāma, il eut un rêve et dit à ses compagnons : j''ai eu un rêve, interprétez-le-moi. J''ai vu qu''on me rasait la tête, qu''un oiseau sortait de ma bouche, qu''une femme me rencontrait et me faisait entrer dans sa partie intime, et je voyais mon fils me chercher avec empressement, puis je le vis retenu loin de moi. Ils dirent : c''est un bien. Il dit : pour moi, par Allah, je l''ai interprété. Ils dirent : comment ? Il dit : ma tête rasée, c''est qu''elle sera déposée. L''oiseau qui en est sorti, c''est mon âme. La femme qui m''a fait entrer dans sa partie intime, c''est la terre qu''on creusera pour moi et où je disparaîtrai. Et la recherche de mon fils, puis son éloignement, je pense qu''il s''efforcera d''obtenir ce que j''aurai obtenu.
+
+
+        Il fut tué, qu''Allah le Très-Haut lui fasse miséricorde, en martyr à al-Yamāma, et son fils fut grièvement blessé, puis en guérit. Il fut ensuite tué en martyr l''année d''al-Yarmūk, au temps de ʿUmar, qu''Allah lui fasse miséricorde. C''est ainsi que Muḥammad ibn Isḥāq mentionne l''histoire d''aṭ-Ṭufayl ibn ʿAmr, sans chaîne. Son récit a un appui dans le hadith authentique.'
+      en: 'He said: then he returned to the Messenger of Allah ﷺ and was with him in Medina until the Messenger of Allah ﷺ was taken. When the Arabs apostatised, at-Tufayl went out with the Muslims and marched with them until they had finished with Tulayha and with all the land of Najd. Then he marched with the Muslims to al-Yamama, with his son ''Amr ibn at-Tufayl. While heading for al-Yamama he had a dream and said to his companions: I have had a dream, so interpret it for me. I saw that my head was shaved, that a bird came out of my mouth, that a woman met me and took me into her private part, and I saw my son seeking me eagerly, then I saw him held back from me. They said: it is good. He said: as for me, by Allah, I have interpreted it. They said: how? He said: the shaving of my head is its being laid down. The bird that came out of it is my soul. The woman who took me into her private part is the earth that will be dug for me and in which I will be hidden. And my son''s seeking me, then his being held back from me, I think he will strive to meet what I will have met.
+
+
+        He was killed, may Allah the Exalted have mercy on him, as a martyr at al-Yamama, and his son was badly wounded, then recovered. Then he was killed as a martyr in the year of al-Yarmuk, in the time of ''Umar, may Allah have mercy on him. Thus Muhammad ibn Ishaq mentions the story of at-Tufayl ibn ''Amr, without a chain. His report has a support in the authentic hadith.'
+      id: 'Ia berkata: kemudian ia kembali kepada Rasulullah ﷺ dan bersamanya di Madinah hingga Rasulullah ﷺ diwafatkan. Ketika orang-orang Arab murtad, ath-Thufail keluar bersama kaum muslimin dan berjalan bersama mereka hingga mereka selesai dari Thulaihah dan dari seluruh negeri Najd. Kemudian ia berjalan bersama kaum muslimin ke al-Yamamah bersama putranya ''Amr bin ath-Thufail. Ketika menuju al-Yamamah ia bermimpi dan berkata kepada kawan-kawannya: aku bermimpi, maka takwilkanlah untukku. Aku melihat kepalaku dicukur, seekor burung keluar dari mulutku, seorang perempuan bertemu denganku lalu memasukkanku ke dalam kemaluannya, dan aku melihat putraku mencariku dengan sungguh-sungguh, kemudian kulihat ia tertahan dariku. Mereka berkata: itu baik. Ia berkata: adapun aku, demi Allah, telah menakwilkannya. Mereka berkata: apa? Ia berkata: kepalaku yang dicukur berarti kepalaku diletakkan. Burung yang keluar darinya adalah ruhku. Perempuan yang memasukkanku ke dalam kemaluannya adalah bumi yang digali untukku lalu aku lenyap di dalamnya. Dan pencarian putraku lalu tertahannya dariku, aku kira ia akan berusaha memperoleh apa yang kuperoleh.
+
+
+        Ia terbunuh, semoga Allah Ta''ala merahmatinya, sebagai syahid di al-Yamamah, dan putranya terluka parah, kemudian sembuh. Lalu ia terbunuh sebagai syahid pada tahun al-Yarmuk, pada zaman ''Umar, semoga Allah merahmatinya. Demikianlah Muhammad bin Ishaq menyebutkan kisah ath-Thufail bin ''Amr tanpa sanad. Beritanya memiliki penguat dalam hadis sahih.'
+  - kind: hadith
+    folded: true
+    page: 100
+    quran_refs: []
+    text_ar: 'قال الامام احمد حدثنا وكيع حدثنا سفيان عن أبى الزناد عن الأعرج عن أبى هريرة. قال: لما قدم الطفيل وأصحابه على رسول الله ﷺ قال إن دوسا قد استعصت قال: «اللهمّ اهد دوسا وائت بهم» رواه البخاري عن أبى نعيم عن سفيان الثوري. وقال الامام احمد حدثنا يزيد أنبأنا محمد بن عمرو عن أبى سلمة عن أبى هريرة رضي الله عنه. قال: قدم الطفيل بن عمرو الدوسيّ وأصحابه فقالوا يا رسول الله إن دوسا قد عصت وأبت فادع الله عليها. قال أبو هريرة فرفع رسول الله ﷺ يديه فقلت هلكت دوس. فقال: «اللهمّ اهد دوسا، وائت بهم» اسناد جيد ولم يخرجوه. وقال الامام احمد حدثنا سليمان بن حرب حدثنا حماد بن زيد عن حجاج الصواف عن أبى الزبير عن جابر. أن الطفيل بن عمرو الدوسيّ أتى النبي ﷺ فقال: يا رسول الله هل لك في حصن حصين ومنعة؟ - قال حصن كان لدوس في الجاهلية - فأبى ذلك رسول الله ﷺ للذي ذخر الله للأنصار، فلما هاجر النبي ﷺ إلى المدينة هاجر اليه الطفيل بن عمرو وهاجر معه رجل من قومه فاجتووا المدينة فمرض فجزع فاخذ مشاقص فقطع بها براجمه فشخبت يداه فما رقأ الدم حتى مات. فرآه الطفيل بن عمرو في منامه في هيئة حسنة، ورآه مغطيا يديه. فقال له: ما صنع ربك بك فقال غفر لي بهجرتى إلى نبيه ﷺ قال فما لي أراك مغطيا يديك؟ قال قيل لي لن يصلح منك ما أفسدت. قال فقصها الطفيل على رسول الله ﷺ فقال رسول الله ﷺ: «اللهمّ وليديه فاغفر» رواه مسلم عن أبى بكر بن أبى شيبة وإسحاق بن إبراهيم كلاهما عن سليمان ابن حرب به.'
+    text:
+      fr: 'L''imam Aḥmad rapporte, avec sa chaîne, qu''Abū Hurayra dit : quand aṭ-Ṭufayl et ses compagnons vinrent au Messager d''Allah ﷺ, il dit : Daws s''est montrée rebelle. Il dit : « Ô Allah, guide Daws et amène-les. » Al-Bukhārī l''a rapporté d''Abū Nuʿaym, de Sufyān ath-Thawrī.
+
+
+        L''imam Aḥmad rapporte aussi, avec sa chaîne, qu''Abū Hurayra, qu''Allah l''agrée, dit : aṭ-Ṭufayl ibn ʿAmr ad-Dawsī vint avec ses compagnons, et ils dirent : ô Messager d''Allah, Daws a désobéi et refusé, invoque donc Allah contre elle. Abū Hurayra dit : le Messager d''Allah ﷺ leva les mains, et je dis : Daws est perdue ! Il dit : « Ô Allah, guide Daws et amène-les. » C''est une bonne chaîne, et ils ne l''ont pas rapporté.
+
+
+        L''imam Aḥmad rapporte aussi, avec sa chaîne, de Jābir, qu''aṭ-Ṭufayl ibn ʿAmr ad-Dawsī vint au Prophète ﷺ et dit : ô Messager d''Allah, veux-tu une forteresse bien fortifiée et une protection ? Il dit que c''était une forteresse de Daws au temps de l''ignorance. Le Messager d''Allah ﷺ refusa, à cause de ce qu''Allah réservait aux Anṣārs.
+
+
+        Quand le Prophète ﷺ émigra à Médine, aṭ-Ṭufayl ibn ʿAmr émigra vers lui, et avec lui un homme de son peuple. Médine ne leur convint pas. L''homme tomba malade et perdit patience. Il prit des pointes de flèche et s''en coupa les jointures des doigts. Ses mains saignèrent, et le sang ne s''arrêta pas jusqu''à ce qu''il meure. Aṭ-Ṭufayl ibn ʿAmr le vit en rêve, dans une belle apparence, et vit qu''il se couvrait les mains. Il lui dit : qu''a fait de toi ton Seigneur ? Il dit : Il m''a pardonné pour mon émigration vers Son Prophète ﷺ. Il dit : pourquoi te vois-je couvrir tes mains ? Il dit : on m''a dit : Nous ne réparerons pas de toi ce que tu as abîmé. Aṭ-Ṭufayl le raconta au Messager d''Allah ﷺ, et le Messager d''Allah ﷺ dit : « Ô Allah, et à ses mains, pardonne ! » Muslim l''a rapporté.'
+      en: 'Imam Ahmad reported, with his chain, that Abu Hurayra said: when at-Tufayl and his companions came to the Messenger of Allah ﷺ, he said: Daws has been defiant. He said: "O Allah, guide Daws and bring them." Al-Bukhari reported it from Abu Nu''aym, from Sufyan ath-Thawri.
+
+
+        Imam Ahmad also reported, with his chain, that Abu Hurayra, may Allah be pleased with him, said: at-Tufayl ibn ''Amr ad-Dawsi and his companions came and said: O Messenger of Allah, Daws has disobeyed and refused, so pray to Allah against her. Abu Hurayra said: the Messenger of Allah ﷺ raised his hands, and I said: Daws has perished! He said: "O Allah, guide Daws and bring them." A good chain, and they did not report it.
+
+
+        Imam Ahmad also reported, with his chain, from Jabir, that at-Tufayl ibn ''Amr ad-Dawsi came to the Prophet ﷺ and said: O Messenger of Allah, would you have a well-fortified fortress and protection? He said that it was a fortress of Daws in the time of ignorance. The Messenger of Allah ﷺ refused that, because of what Allah had in store for the Ansar.
+
+
+        When the Prophet ﷺ emigrated to Medina, at-Tufayl ibn ''Amr emigrated to him, and with him a man of his people. Medina did not agree with them. The man fell ill and lost patience. He took arrowheads and cut his finger joints with them. His hands bled, and the blood did not stop until he died. At-Tufayl ibn ''Amr saw him in his dream in a fine appearance, and saw him covering his hands. He said to him: what has your Lord done with you? He said: He forgave me for my emigration to His Prophet ﷺ. He said: why do I see you covering your hands? He said: I was told: We will not mend of you what you have spoiled. At-Tufayl told it to the Messenger of Allah ﷺ, and the Messenger of Allah ﷺ said: "O Allah, and his hands, forgive!" Muslim reported it.'
+      id: 'Imam Ahmad meriwayatkan, dengan sanadnya, bahwa Abu Hurairah berkata: ketika ath-Thufail dan kawan-kawannya datang kepada Rasulullah ﷺ, ia berkata: Daus telah membangkang. Beliau bersabda: "Ya Allah, berilah petunjuk kepada Daus dan datangkanlah mereka." Al-Bukhari meriwayatkannya dari Abu Nu''aim, dari Sufyan ats-Tsauri.
+
+
+        Imam Ahmad juga meriwayatkan, dengan sanadnya, bahwa Abu Hurairah, semoga Allah meridainya, berkata: ath-Thufail bin ''Amr ad-Dausi dan kawan-kawannya datang dan berkata: wahai Rasulullah, Daus telah durhaka dan menolak, maka berdoalah kepada Allah atas keburukannya. Abu Hurairah berkata: Rasulullah ﷺ mengangkat kedua tangannya, dan aku berkata: binasalah Daus! Beliau bersabda: "Ya Allah, berilah petunjuk kepada Daus dan datangkanlah mereka." Sanadnya baik, dan mereka tidak meriwayatkannya.
+
+
+        Imam Ahmad juga meriwayatkan, dengan sanadnya, dari Jabir, bahwa ath-Thufail bin ''Amr ad-Dausi datang kepada Nabi ﷺ dan berkata: wahai Rasulullah, maukah engkau benteng yang kokoh dan perlindungan? Ia berkata bahwa itu benteng milik Daus pada masa jahiliah. Rasulullah ﷺ menolaknya, karena apa yang disimpan Allah bagi kaum Anshar.
+
+
+        Ketika Nabi ﷺ berhijrah ke Madinah, ath-Thufail bin ''Amr berhijrah kepadanya, dan bersamanya seorang lelaki dari kaumnya. Madinah tidak cocok bagi mereka. Lelaki itu sakit dan tidak sabar. Ia mengambil mata panah dan memotong ruas-ruas jarinya dengannya. Kedua tangannya mengucurkan darah, dan darah itu tidak berhenti hingga ia mati. Ath-Thufail bin ''Amr melihatnya dalam mimpi dalam keadaan bagus, dan melihatnya menutupi kedua tangannya. Ia berkata kepadanya: apa yang diperbuat Tuhanmu terhadapmu? Ia berkata: Dia mengampuniku karena hijrahku kepada Nabi-Nya ﷺ. Ia berkata: mengapa kulihat engkau menutupi kedua tanganmu? Ia berkata: dikatakan kepadaku: Kami tidak akan memperbaiki darimu apa yang engkau rusakkan. Ath-Thufail menceritakannya kepada Rasulullah ﷺ, dan Rasulullah ﷺ bersabda: "Ya Allah, dan kedua tangannya, ampunilah!" Muslim meriwayatkannya.'
+  - kind: chain
+    folded: true
+    page: 101
+    quran_refs: []
+    text_ar: 'فان قيل فما الجمع بين هذا الحديث وبين ما ثبت في الصحيحين من طريق الحسن عن جندب قال قال رسول الله ﷺ: «كان فيمن كان قبلكم رجل به جرح فجزع، فاخذ سكينا فحز بها يده فما رقأ الدم حتى مات، فقال الله عز وجل عبدي بادرني بنفسه فحرمت عليه الجنة». فالجواب من وجوه، أحدها أنه قد يكون ذاك مشركا وهذا مؤمن، ويكون قد جعل هذا الصنيع سببا مستقلا في دخوله النار وإن كان شركه مستقلا إلا أنه نبه على هذا لتعتبر أمته. الثاني قد يكون هذاك عالما بالتحريم وهذا غير عالم لحداثة عهده بالإسلام. الثالث قد يكون ذاك فعله مستحلا له وهذا لم يكن مستحلا بل مخطئا. الرابع قد يكون أراد ذاك بصنيعه المذكور أن يقتل نفسه بخلاف هذا فإنه يجوز أنه لم يقصد قتل نفسه وإنما أراد غير ذلك. الخامس قد يكون هذاك قليل الحسنات فلم تقاوم كبر ذنبه المذكور فدخل النار، وهذا قد يكون كثير الحسنات فقاومت الذنب فلم يلج النار بل غفر له بالهجرة إلى نبيه ﷺ. ولكن بقي الشين في يده فقط وحسنت هيئة سائره فغطى الشين منه فلما رآه الطفيل بن عمرو مغطيا يديه قال له مالك؟ قال قيل لي لن يصلح منك ما أفسدت فلما قصها الطفيل على رسول الله ﷺ دعا له فقال: «اللهمّ وليديه فاغفر» أي فأصلح منها ما كان فاسدا. والمحقق أن الله استجاب لرسول الله ﷺ في صاحب الطفيل بن عمرو.'
+    text:
+      fr: 'Si l''on dit : comment concilier ce hadith avec ce qui est établi dans les deux Ṣaḥīḥ, de Jundab, que le Messager d''Allah ﷺ dit : « Il y avait parmi ceux qui vous ont précédés un homme blessé, qui perdit patience. Il prit un couteau et s''en entailla la main, et le sang ne s''arrêta pas jusqu''à ce qu''il meure. Allah, Puissant et Majestueux, dit : Mon serviteur M''a devancé pour sa propre âme, et Je lui ai interdit le Paradis » ?
+
+
+        La réponse a plusieurs aspects. Le premier : celui-là était peut-être un associateur et celui-ci un croyant, et cet acte aurait été rendu cause suffisante de son entrée dans le Feu, bien que son association y suffise, mais il l''a signalé pour que sa communauté en tire leçon. Le deuxième : celui-là savait peut-être que c''était interdit, et celui-ci ne le savait pas, étant nouveau dans l''islam. Le troisième : celui-là l''a peut-être fait en le tenant pour licite, et celui-ci ne le tenait pas pour licite, mais s''est trompé. Le quatrième : celui-là a peut-être voulu, par son acte, se tuer, à la différence de celui-ci, qui a pu ne pas vouloir se tuer, mais autre chose. Le cinquième : celui-là avait peut-être peu de bonnes œuvres, qui ne purent balancer l''énormité de son péché, et il entra dans le Feu, tandis que celui-ci avait peut-être beaucoup de bonnes œuvres, qui balancèrent le péché, et il n''entra pas dans le Feu, mais il lui fut pardonné pour son émigration vers Son Prophète ﷺ. Il resta seulement la laideur à sa main, tandis que le reste de son apparence était beau, et il couvrit cette laideur. Quand aṭ-Ṭufayl ibn ʿAmr le vit couvrir ses mains, il lui dit : qu''as-tu ? Il dit : on m''a dit : Nous ne réparerons pas de toi ce que tu as abîmé. Quand aṭ-Ṭufayl le raconta au Messager d''Allah ﷺ, il invoqua pour lui et dit : « Ô Allah, et à ses mains, pardonne », c''est-à-dire répare ce qui y était abîmé. Et ce qui est certain, c''est qu''Allah exauça le Messager d''Allah ﷺ pour le compagnon d''aṭ-Ṭufayl ibn ʿAmr.'
+      en: 'If it is said: how is this hadith to be reconciled with what is established in the two Sahihs, from Jundab, that the Messenger of Allah ﷺ said: "There was among those before you a man who had a wound and lost patience. He took a knife and cut his hand with it, and the blood did not stop until he died. Allah, Mighty and Majestic, said: My servant has hastened to Me with his own soul, so I have forbidden him Paradise"?
+
+
+        The answer has several sides. The first: that man may have been an idolater and this one a believer, and this act would have been made a sufficient cause of his entering the Fire, even though his idolatry sufficed, but he pointed to this so that his community would take warning. The second: that man may have known that it was forbidden, and this one did not know, being new to Islam. The third: that man may have done it holding it lawful, and this one did not hold it lawful but was mistaken. The fourth: that man may have meant by his act to kill himself, unlike this one, who may not have meant to kill himself but meant something else. The fifth: that man may have had few good deeds, which could not balance the greatness of his sin, so he entered the Fire, while this one may have had many good deeds, which balanced the sin, so he did not enter the Fire, but was forgiven for his emigration to His Prophet ﷺ. Only the blemish in his hand remained, while the rest of his appearance was fine, and he covered the blemish. When at-Tufayl ibn ''Amr saw him covering his hands, he said to him: what is the matter with you? He said: I was told: We will not mend of you what you have spoiled. When at-Tufayl told it to the Messenger of Allah ﷺ, he prayed for him and said: "O Allah, and his hands, forgive", that is, mend what was spoiled in them. And what is certain is that Allah answered the Messenger of Allah ﷺ concerning the companion of at-Tufayl ibn ''Amr.'
+      id: 'Jika dikatakan: bagaimana memadukan hadis ini dengan apa yang tetap dalam kedua ash-Shahih, dari Jundab, bahwa Rasulullah ﷺ bersabda: "Di antara orang sebelum kalian ada seorang lelaki yang terluka dan tidak sabar. Ia mengambil pisau dan menyayat tangannya dengannya, dan darah tidak berhenti hingga ia mati. Allah ''Azza wa Jalla berfirman: hamba-Ku mendahului-Ku dengan jiwanya, maka Aku haramkan surga baginya"?
+
+
+        Jawabannya dari beberapa sisi. Pertama, yang itu mungkin seorang musyrik dan yang ini mukmin, dan perbuatan itu dijadikan sebab tersendiri masuknya ia ke neraka, meskipun kemusyrikannya sudah cukup, tetapi beliau mengingatkan hal ini agar umatnya mengambil pelajaran. Kedua, yang itu mungkin tahu akan pengharamannya, dan yang ini tidak tahu karena baru masuk Islam. Ketiga, yang itu mungkin melakukannya dengan menganggapnya halal, dan yang ini tidak menganggapnya halal, tetapi keliru. Keempat, yang itu mungkin bermaksud membunuh dirinya dengan perbuatan itu, berbeda dengan yang ini, yang mungkin tidak bermaksud membunuh dirinya, melainkan bermaksud lain. Kelima, yang itu mungkin sedikit kebaikannya sehingga tidak dapat mengimbangi besarnya dosa itu lalu masuk neraka, dan yang ini mungkin banyak kebaikannya sehingga mengimbangi dosa itu, maka ia tidak masuk neraka, bahkan diampuni karena hijrahnya kepada Nabi-Nya ﷺ. Hanya cacat itu yang tersisa di tangannya, sedang keadaan selebihnya bagus, dan ia menutupi cacat itu. Ketika ath-Thufail bin ''Amr melihatnya menutupi kedua tangannya, ia berkata kepadanya: ada apa denganmu? Ia berkata: dikatakan kepadaku: Kami tidak akan memperbaiki darimu apa yang engkau rusakkan. Ketika ath-Thufail menceritakannya kepada Rasulullah ﷺ, beliau mendoakannya dan bersabda: "Ya Allah, dan kedua tangannya, ampunilah", yaitu perbaikilah apa yang rusak padanya. Dan yang pasti, Allah mengabulkan doa Rasulullah ﷺ untuk kawan ath-Thufail bin ''Amr.'
+  quiz:
+  - block: 0
+    question:
+      ar: بماذا دعا النبي ﷺ لما طلب الطفيل الدعاء على دوس؟
+      fr: Que dit le Prophète ﷺ quand aṭ-Ṭufayl lui demanda d'invoquer Allah contre Daws ?
+      en: What did the Prophet ﷺ say when at-Tufayl asked him to pray against Daws?
+      id: Apa doa Nabi ﷺ ketika ath-Thufail meminta didoakan keburukan atas Daus?
+    options:
+      ar:
+      - اللهم اهد دوسا
+      - اللهم أهلك دوسا
+      - سكت ولم يدع
+      - اللهم فرق دوسا
+      fr:
+      - Ô Allah, guide Daws
+      - Ô Allah, fais périr Daws
+      - Il se tut et n'invoqua pas
+      - Ô Allah, disperse Daws
+      en:
+      - O Allah, guide Daws
+      - O Allah, destroy Daws
+      - He kept silent and did not pray
+      - O Allah, scatter Daws
+      id:
+      - Ya Allah, berilah petunjuk kepada Daus
+      - Ya Allah, binasakanlah Daus
+      - Beliau diam dan tidak berdoa
+      - Ya Allah, cerai-beraikanlah Daus
+  - block: 0
+    question:
+      ar: أين كان النبي ﷺ لما قدم الطفيل بقومه؟
+      fr: Où était le Prophète ﷺ quand aṭ-Ṭufayl vint avec les siens ?
+      en: Where was the Prophet ﷺ when at-Tufayl came with his people?
+      id: Di mana Nabi ﷺ ketika ath-Thufail datang bersama kaumnya?
+    options:
+      ar:
+      - بخيبر
+      - ببدر
+      - بتبوك
+      - بالطائف
+      fr:
+      - À Khaybar
+      - À Badr
+      - À Tabūk
+      - À aṭ-Ṭāʾif
+      en:
+      - At Khaybar
+      - At Badr
+      - At Tabuk
+      - At at-Ta'if
+      id:
+      - Di Khaibar
+      - Di Badar
+      - Di Tabuk
+      - Di Thaif
+  - block: 1
+    question:
+      ar: كيف أول الطفيل الطائر الذي خرج من فمه؟
+      fr: Comment aṭ-Ṭufayl interpréta-t-il l'oiseau sorti de sa bouche ?
+      en: How did at-Tufayl interpret the bird that came out of his mouth?
+      id: Bagaimana ath-Thufail menakwilkan burung yang keluar dari mulutnya?
+    options:
+      ar:
+      - روحه
+      - ابنه
+      - سيفه
+      - ماله
+      fr:
+      - Son âme
+      - Son fils
+      - Son épée
+      - Ses biens
+      en:
+      - His soul
+      - His son
+      - His sword
+      - His wealth
+      id:
+      - Ruhnya
+      - Putranya
+      - Pedangnya
+      - Hartanya
+- id: tufayl.04
+  title:
+    ar: أعشى بن قيس
+    fr: Al-Aʿshā, l'ajournement fatal
+    en: Al-A'sha, the fatal delay
+    id: Al-A'sya, penundaan yang fatal
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 101
+    quran_refs: []
+    text_ar: '§قصة اعشى بن قيس§ قال ابن هشام: حدثني خلاد بن قرة بن خالد السدوسي وغيره من مشايخ بكر بن وائل عن أهل العلم أن أعشى بن قيس بن ثعلبة بن عكابة بن صعب بن على بن بكر بن وائل خرج إلى رسول الله ﷺ يريد الإسلام، فقال يمدح النبي ﷺ:'
+    text:
+      fr: '§Histoire d''Aʿshā ibn Qays§
+
+
+        Ibn Hishām dit : Khallād ibn Qurra ibn Khālid as-Sadūsī et d''autres anciens de Bakr ibn Wāʾil m''ont rapporté, de gens de science, qu''Aʿshā ibn Qays ibn Thaʿlaba ibn ʿUkāba ibn Ṣaʿb ibn ʿAlī ibn Bakr ibn Wāʾil partit vers le Messager d''Allah ﷺ, voulant l''islam. Il dit, faisant l''éloge du Prophète ﷺ :'
+      en: '§The story of A''sha ibn Qays§
+
+
+        Ibn Hisham said: Khallad ibn Qurra ibn Khalid as-Sadusi and other elders of Bakr ibn Wa''il told me, from people of knowledge, that A''sha ibn Qays ibn Tha''laba ibn ''Ukaba ibn Sa''b ibn ''Ali ibn Bakr ibn Wa''il set out for the Messenger of Allah ﷺ wanting Islam. He said, praising the Prophet ﷺ:'
+      id: '§Kisah A''sya bin Qais§
+
+
+        Ibnu Hisyam berkata: Khallad bin Qurrah bin Khalid as-Sadusi dan para tetua lain dari Bakr bin Wa''il menceritakan kepadaku, dari ahli ilmu, bahwa A''sya bin Qais bin Tsa''labah bin ''Ukabah bin Sha''b bin ''Ali bin Bakr bin Wa''il berangkat menuju Rasulullah ﷺ menginginkan Islam. Ia berkata memuji Nabi ﷺ:'
+  - kind: more
+    folded: true
+    page: 101
+    quran_refs: []
+    text_ar: 'ألم تغتمض عيناك ليلة أرمدا / وبت كما بات السليم مسهدا وما ذاك من عشق النساء وإنما / تناسيت قبل اليوم خلة مهددا ولكن أرى الدهر الّذي هو خائن / إذا أصلحت كفاي عاد فأفسدا كهولا وشبانا فقدت وثروة / فلله هذا الدهر كيف ترددا وما زلت أبغى المال مذأنا يافع / وليدا وكهلا حين شبت وأمردا وابتذل العيس المراقيل تعتلى / مسافة ما بين النجير فصرخدا ألا أيهذا السائلى أين يممت / فان لها في أهل يثرب موعدا فان تسألى عنى فيا رب سائل / حفى عن الأعشى به حيث أصعدا أجدت برجليها النجاد وراجعت / يداها خنافا لينا غير أحردا وفيها إذا ما هجّرت عجرفية / إذا خلت حرباء الظهيرة أصيدا وآليت لا أوى لها من كلالة / ولا من حفى حتى تلاقى محمدا متى ما تناخى عند باب ابن هاشم / تراحى وتلقى من فواضله ندي نبي يرى ما لا ترون وذكره / أغار لعمري في البلاد وأنجدا له صدقات ما تغب ونائل / فليس عطاء اليوم مانعه غدا أجدك لم تسمع وصاة محمد / نبي الإله حيث أوصى وأشهدا إذا أنت لم ترحل بزاد من التقى / ولاقيت بعد الموت من قد تزودا ندمت على أن لا تكون كمثله / فترصد للأمر الّذي كان ارصدا فإياك والميتات لا تقربنها / ولا تأخذن سهما حديدا لتقصدا وذا النصب المنصوب لا تنسكنه / ولا تعبد الأوثان والله فاعبدا ولا تقربنّ جارة [حاشية: في المصرية وابن هشام (حرة) وفي ح: مكان سرها (أمرها).] كان سرها / عليك حراما فانكحن أو تأبدا وذا الرحم القربى فلا تقطعنه / لعاقبة ولا الأسير المقيدا وسبح على حين العشية والضحى / ولا تحمد الشيطان والله فاحمدا ولا تسخرن من بائس ذي ضرارة / ولا تحسبن المال للمرء مخلدا'
+    text: {}
+  - kind: text
+    folded: false
+    page: 102
+    quran_refs: []
+    text_ar: 'قال ابن هشام: فلما كان بمكة - أو قريب منها - اعترضه بعض المشركين من قريش فسأله عن أمره فأخبره أنه جاء يريد رسول الله ﷺ ليسلم. فقال له: يا أبا بصير إنه يحرم الزنا. فقال: الأعشى والله إن ذلك لأمر ما لي فيه من أرب. فقال: يا أبا بصير إنه يحرم الخمر. فقال الأعشى: أما هذه فو الله إن في نفسي منها العلالات ولكنى منصرف فاتروى منها عامي هذا، ثم آته فأسلم فانصرف فمات في عامه ذلك ولم يعد إلى النبي ﷺ.'
+    text:
+      fr: 'Ibn Hishām dit : quand il fut à La Mecque, ou près d''elle, un des associateurs de Quraysh se mit sur son chemin et l''interrogea sur son affaire. Il l''informa qu''il venait trouver le Messager d''Allah ﷺ pour embrasser l''islam. Il lui dit : ô Abū Baṣīr, il interdit la fornication. Al-Aʿshā dit : par Allah, c''est une chose dont je n''ai nul besoin. Il dit : ô Abū Baṣīr, il interdit le vin. Al-Aʿshā dit : pour cela, par Allah, il m''en reste des envies dans l''âme. Je m''en retourne donc, je m''en désaltérerai cette année, puis je viendrai à lui et j''embrasserai l''islam. Il s''en retourna et mourut cette année-là, sans être revenu vers le Prophète ﷺ.'
+      en: 'Ibn Hisham said: when he was in Mecca, or near it, one of the idolaters of Quraysh came in his way and asked him about his affair. He told him that he had come to the Messenger of Allah ﷺ to embrace Islam. He said to him: O Abu Basir, he forbids fornication. Al-A''sha said: by Allah, that is a thing I have no need of. He said: O Abu Basir, he forbids wine. Al-A''sha said: as for this, by Allah, there are still cravings for it in my soul. So I will go away and drink my fill of it this year, then come to him and embrace Islam. He went away and died that year, and did not return to the Prophet ﷺ.'
+      id: 'Ibnu Hisyam berkata: ketika ia berada di Makkah, atau dekat dengannya, seorang musyrik Quraisy menghadangnya dan menanyakan urusannya. Ia memberitahunya bahwa ia datang kepada Rasulullah ﷺ untuk masuk Islam. Orang itu berkata kepadanya: wahai Abu Bashir, ia mengharamkan zina. Al-A''sya berkata: demi Allah, itu perkara yang tidak kubutuhkan. Orang itu berkata: wahai Abu Bashir, ia mengharamkan khamar. Al-A''sya berkata: adapun ini, demi Allah, masih ada sisa keinginan akan hal itu dalam jiwaku. Aku akan pergi dan memuaskan diri dengannya tahun ini, kemudian aku datang kepadanya dan masuk Islam. Ia pergi dan mati pada tahun itu, dan tidak kembali kepada Nabi ﷺ.'
+  - kind: chain
+    folded: true
+    page: 102
+    quran_refs: []
+    text_ar: 'هكذا أورد ابن هشام هذه القصة هاهنا وهو كثير المؤاخذات لمحمد بن إسحاق رحمه الله، وهذا مما يؤاخذ به ابن هشام رحمه الله، فان الخمر إنما حرمت بالمدينة بعد وقعة بنى النضير كما سيأتي بيانه فالظاهر أن عزم الأعشى على القدوم للإسلام إنما كان بعد الهجرة وفي شعره ما يدل على ذلك وهو قوله: ألا أيها ذا السائلى أين يممت / فان لها في أهل يثرب موعدا وكان الأنسب والأليق بابن هشام أن يؤخر ذكر هذه القصة الى ما بعد الهجرة ولا يوردها هاهنا والله أعلم. قال السهيليّ: وهذه غفلة من ابن هشام ومن تابعه فان الناس مجمعون على ان الخمر لم ينزل تحريمها إلا في المدينة بعد أحد. وقد قال: وقيل إن القائل للأعشى هو أبو جهل بن هشام في دار عتبة بن ربيعة. وذكر أبو عبيدة أن القائل له ذلك هو عامر بن الطفيل في بلاد قيس وهو مقبل إلى رسول الله ﷺ قال وقوله. ثم آته فأسلم - لا يخرجه عن كفره بلا خلاف والله أعلم.'
+    text:
+      fr: 'Ibn Hishām cite cette histoire ici, lui qui fait beaucoup de reproches à Muḥammad ibn Isḥāq, qu''Allah lui fasse miséricorde, et ceci est de ce qu''on reproche à Ibn Hishām, qu''Allah lui fasse miséricorde. Car le vin ne fut interdit qu''à Médine, après l''affaire des Banū an-Naḍīr, comme cela sera exposé. Il semble donc que la résolution d''al-Aʿshā de venir à l''islam n''eut lieu qu''après l''Hégire, et il y a dans son poème de quoi l''indiquer, dans ses mots : « Ô toi qui me demandes où elle se dirige, elle a rendez-vous chez les gens de Yathrib. » Il aurait mieux convenu à Ibn Hishām de repousser cette histoire après l''Hégire et de ne pas la citer ici, et Allah sait mieux.
+
+
+        As-Suhaylī dit : c''est une inattention d''Ibn Hishām et de ceux qui l''ont suivi, car les gens sont unanimes sur le fait que l''interdiction du vin ne descendit qu''à Médine, après Uḥud. Il dit aussi : on dit que celui qui parla à al-Aʿshā fut Abū Jahl ibn Hishām, dans la maison de ʿUtba ibn Rabīʿa. Abū ʿUbayda mentionne que celui qui le lui dit fut ʿĀmir ibn aṭ-Ṭufayl, au pays de Qays, alors qu''il se rendait auprès du Messager d''Allah ﷺ. Il dit : et ses mots « puis je viendrai à lui et j''embrasserai l''islam » ne le font pas sortir de sa mécréance, sans désaccord, et Allah sait mieux.'
+      en: 'Ibn Hisham cites this story here, he who so often faults Muhammad ibn Ishaq, may Allah have mercy on him, and this is one of the things for which Ibn Hisham is faulted, may Allah have mercy on him. For wine was forbidden only in Medina, after the affair of the Banu an-Nadir, as will be explained. So it appears that al-A''sha''s resolve to come for Islam was only after the Hijra, and in his poem there is something that points to it, his words: "O you who ask me where she is bound, she has an appointment among the people of Yathrib." It would have been more fitting and proper for Ibn Hisham to postpone this story until after the Hijra and not to cite it here, and Allah knows best.
+
+
+        As-Suhayli said: this is an oversight of Ibn Hisham and those who followed him, for people are agreed that the prohibition of wine came down only in Medina, after Uhud. He also said: it is said that the one who spoke to al-A''sha was Abu Jahl ibn Hisham, in the house of ''Utba ibn Rabi''a. Abu ''Ubayda mentions that the one who said that to him was ''Amir ibn at-Tufayl, in the country of Qays, while he was on his way to the Messenger of Allah ﷺ. He said: and his words "then I will come to him and embrace Islam" do not take him out of his unbelief, without disagreement, and Allah knows best.'
+      id: 'Demikianlah Ibnu Hisyam mengutip kisah ini di sini, padahal ia banyak mengkritik Muhammad bin Ishaq, semoga Allah merahmatinya, dan ini termasuk yang dikritik pada Ibnu Hisyam, semoga Allah merahmatinya. Sebab khamar baru diharamkan di Madinah sesudah peristiwa Bani an-Nadhir, sebagaimana akan dijelaskan. Maka tampaknya tekad al-A''sya untuk datang masuk Islam baru terjadi sesudah Hijrah, dan dalam syairnya ada yang menunjukkan itu, yaitu ucapannya: "Wahai yang bertanya kepadaku ke mana ia menuju, sungguh ia punya janji dengan penduduk Yatsrib." Lebih sesuai dan lebih layak bagi Ibnu Hisyam menunda kisah ini hingga sesudah Hijrah dan tidak mengutipnya di sini, dan Allah lebih mengetahui.
+
+
+        As-Suhaili berkata: ini kelalaian Ibnu Hisyam dan orang yang mengikutinya, karena orang-orang sepakat bahwa pengharaman khamar baru turun di Madinah sesudah Uhud. Ia juga berkata: dikatakan bahwa yang berbicara kepada al-A''sya adalah Abu Jahal bin Hisyam di rumah ''Utbah bin Rabi''ah. Abu ''Ubaidah menyebutkan bahwa yang mengatakan itu kepadanya adalah ''Amir bin ath-Thufail di negeri Qais, ketika ia menuju Rasulullah ﷺ. Ia berkata: dan ucapannya "kemudian aku datang kepadanya dan masuk Islam" tidak mengeluarkannya dari kekafirannya, tanpa perselisihan, dan Allah lebih mengetahui.'
+  - kind: text
+    folded: false
+    page: 103
+    quran_refs: []
+    text_ar: ثم ذكر ابن إسحاق هاهنا قصة الإراشي وكيف استعدى إلى رسول الله ﷺ من أبى جهل في ثمن الجمل الّذي ابتاعه منه، وكيف أذل الله أبا جهل وأرغم أنفه حتى أعطاه ثمنه في الساعة الراهنة وقد قدمنا ذلك في ابتداء الوحي وما كان من أذية المشركين عند ذلك.
+    text:
+      fr: 'Puis Ibn Isḥāq mentionne ici l''histoire d''al-Irāshī : comment il demanda au Messager d''Allah ﷺ son aide contre Abū Jahl pour le prix du chameau que celui-ci lui avait acheté, et comment Allah humilia Abū Jahl et lui fit mordre la poussière, si bien qu''il lui en donna le prix sur l''heure. Nous l''avons déjà rapporté au début de la révélation, avec le mal que firent alors les associateurs.'
+      en: 'Then Ibn Ishaq mentions here the story of al-Irashi: how he sought the help of the Messenger of Allah ﷺ against Abu Jahl over the price of the camel that he had bought from him, and how Allah humbled Abu Jahl and rubbed his nose in the dust until he gave him its price that very hour. We have already given that at the beginning of the revelation, with the harm the idolaters did at that time.'
+      id: 'Kemudian Ibnu Ishaq menyebutkan di sini kisah al-Irasyi: bagaimana ia meminta tolong kepada Rasulullah ﷺ terhadap Abu Jahal tentang harga unta yang dibeli Abu Jahal darinya, dan bagaimana Allah merendahkan Abu Jahal dan menghinakannya hingga ia memberikan harganya saat itu juga. Kami telah menyebutkannya pada permulaan wahyu, beserta gangguan kaum musyrik ketika itu.'
+  quiz:
+  - block: 2
+    question:
+      ar: ما الذي أخر الأعشى عن الإسلام؟
+      fr: Qu'est-ce qui fit ajourner à al-Aʿshā son entrée dans l'islam ?
+      en: What made al-A'sha put off embracing Islam?
+      id: Apa yang membuat al-A'sya menunda masuk Islam?
+    options:
+      ar:
+      - رغبته في الخمر
+      - خوفه من قريش
+      - مرض أبيه
+      - تجارته في الشام
+      fr:
+      - Son envie de vin
+      - Sa peur de Quraysh
+      - La maladie de son père
+      - Son commerce au Shām
+      en:
+      - His craving for wine
+      - His fear of Quraysh
+      - His father's illness
+      - His trade in Sham
+      id:
+      - Keinginannya akan khamar
+      - Takutnya kepada Quraisy
+      - Sakit ayahnya
+      - Dagangannya di Syam
+  - block: 2
+    question:
+      ar: ماذا حدث للأعشى بعد انصرافه؟
+      fr: Qu'arriva-t-il à al-Aʿshā après son retour ?
+      en: What happened to al-A'sha after he went away?
+      id: Apa yang terjadi pada al-A'sya sesudah pergi?
+    options:
+      ar:
+      - مات في عامه ذلك ولم يعد
+      - أسلم في العام التالي
+      - هاجر إلى المدينة
+      - حارب مع قريش ببدر
+      fr:
+      - Il mourut cette année-là sans être revenu
+      - Il embrassa l'islam l'année suivante
+      - Il émigra à Médine
+      - Il combattit avec Quraysh à Badr
+      en:
+      - He died that year without returning
+      - He embraced Islam the next year
+      - He emigrated to Medina
+      - He fought with Quraysh at Badr
+      id:
+      - Ia mati pada tahun itu dan tidak kembali
+      - Ia masuk Islam tahun berikutnya
+      - Ia berhijrah ke Madinah
+      - Ia berperang bersama Quraisy di Badar
+  - block: 4
+    question:
+      ar: ماذا طلب الإراشي من رسول الله ﷺ؟
+      fr: Que demanda al-Irāshī au Messager d'Allah ﷺ ?
+      en: What did al-Irashi ask of the Messenger of Allah ﷺ?
+      id: Apa yang diminta al-Irasyi dari Rasulullah ﷺ?
+    options:
+      ar:
+      - أن يأخذ له ثمن جمله من أبي جهل
+      - أن يزوجه
+      - أن يكتب له كتابا
+      - أن يعلمه الشعر
+      fr:
+      - De l'aider à obtenir d'Abū Jahl le prix de son chameau
+      - De le marier
+      - De lui écrire une lettre
+      - De lui apprendre la poésie
+      en:
+      - To help him get the price of his camel from Abu Jahl
+      - To marry him off
+      - To write him a letter
+      - To teach him poetry
+      id:
+      - Membantunya mendapatkan harga untanya dari Abu Jahal
+      - Menikahkannya
+      - Menuliskan surat untuknya
+      - Mengajarinya syair
+- id: tufayl.05
+  title:
+    ar: مصارعة ركانة
+    fr: La lutte avec Rukāna
+    en: The wrestling with Rukana
+    id: Gulat dengan Rukanah
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 103
+    quran_refs: []
+    text_ar: '§قصة مصارعة ركانة وكيف أراه الشجرة التي دعاها فأقبلت ﷺ§ قال ابن إسحاق: وحدثني أبى إسحاق بن يسار قال وكان ركانة بن عبد يزيد بن هاشم بن المطلب بن عبد مناف أشد قريشا، فخلا يوما برسول الله ﷺ في بعض شعاب مكة فقال له رسول الله ﷺ: يا ركانة ألا تتقى الله وتقبل ما أدعوك اليه قال إني لو أعلم أن الّذي تقول حق لاتبعتك فقال له رسول الله: «أفرأيت إن صرعتك أتعلم أن ما أقول حق؟». قال نعم! قال: «فقم حتى أصارعك». قال فقام ركانة اليه فصارعه فلما بطش به رسول الله ﷺ أضجعه لا يملك من نفسه شيئا ثم قال عد يا محمد فعاد فصرعه. فقال يا محمد والله إن هذا للعجب، أتصرعنى؟ قال: «وأعجب من ذلك ان شئت أريكه إن اتقيت الله واتبعت أمرى».؟ قال وما هو؟ قال: «أدعو لك هذه الشجرة التي ترى فتأتيني». قال: فادعها فدعاها فأقبلت حتى وقفت بين يدي رسول الله ﷺ. فقال لها: ارجعي الى مكانك فرجعت الى مكانها قال فذهب ركانة الى قومه فقال يا بنى عبد مناف ساحروا بصاحبكم أهل الأرض فو الله ما رأيت أسحر منه قط، ثم أخبرهم بالذي رأى والّذي صنع.'
+    text:
+      fr: '§Histoire de la lutte avec Rukāna, et comment il lui montra l''arbre qu''il appela et qui vint ﷺ§
+
+
+        Ibn Isḥāq dit : mon père Isḥāq ibn Yasār m''a rapporté : Rukāna ibn ʿAbd Yazīd ibn Hāshim ibn al-Muṭṭalib ibn ʿAbd Manāf était le plus fort de Quraysh. Un jour, il se trouva seul avec le Messager d''Allah ﷺ dans un des ravins de La Mecque. Le Messager d''Allah ﷺ lui dit : ô Rukāna, ne crains-tu pas Allah et n''acceptes-tu pas ce à quoi je t''appelle ? Il dit : si je savais que ce que tu dis est vrai, je te suivrais. Le Messager d''Allah lui dit : « Et si je te terrasse, sauras-tu que ce que je dis est vrai ? » Il dit : oui. Il dit : « Lève-toi donc, que je lutte avec toi. » Rukāna se leva vers lui et lutta avec lui. Quand le Messager d''Allah ﷺ l''empoigna, il le coucha à terre, impuissant. Il dit : recommence, ô Muḥammad. Il recommença et le terrassa. Il dit : ô Muḥammad, par Allah, voilà qui est étonnant ! C''est toi qui me terrasses ?
+
+
+        Il dit : « Plus étonnant que cela, si tu veux, je te le montrerai, si tu crains Allah et suis mon ordre. » Il dit : qu''est-ce ? Il dit : « J''appellerai pour toi cet arbre que tu vois, et il viendra à moi. » Il dit : appelle-le. Il l''appela, et il vint se tenir devant le Messager d''Allah ﷺ. Il lui dit : retourne à ta place, et il retourna à sa place. Rukāna alla vers son peuple et dit : ô Banū ʿAbd Manāf, avec votre compagnon, défiez en magie les gens de la terre. Par Allah, je n''ai jamais vu plus magicien que lui. Puis il leur raconta ce qu''il avait vu et ce qu''il avait fait.'
+      en: '§The story of the wrestling with Rukana, and how he showed him the tree that he called and that came ﷺ§
+
+
+        Ibn Ishaq said: my father Ishaq ibn Yasar told me: Rukana ibn ''Abd Yazid ibn Hashim ibn al-Muttalib ibn ''Abd Manaf was the strongest of Quraysh. One day he was alone with the Messenger of Allah ﷺ in one of the ravines of Mecca. The Messenger of Allah ﷺ said to him: O Rukana, will you not fear Allah and accept what I call you to? He said: if I knew that what you say is true, I would follow you. The Messenger of Allah said to him: "What if I throw you down, will you know that what I say is true?" He said: yes. He said: "Then stand up, that I may wrestle with you." Rukana stood up to him and wrestled with him. When the Messenger of Allah ﷺ seized him, he laid him down with no power over himself. Then he said: again, O Muhammad. He did it again and threw him down. He said: O Muhammad, by Allah, this is astonishing! You throw me down?
+
+
+        He said: "More astonishing than that, if you wish, I will show you, if you fear Allah and follow my command." He said: what is it? He said: "I will call for you this tree that you see, and it will come to me." He said: call it. He called it, and it came until it stood before the Messenger of Allah ﷺ. He said to it: go back to your place, and it went back to its place. Rukana went to his people and said: O Banu ''Abd Manaf, challenge the people of the earth in magic with your companion. By Allah, I have never seen a greater magician than he. Then he told them what he had seen and what he had done.'
+      id: '§Kisah gulat dengan Rukanah, dan bagaimana beliau memperlihatkan kepadanya pohon yang beliau panggil lalu datang ﷺ§
+
+
+        Ibnu Ishaq berkata: ayahku Ishaq bin Yasar menceritakan kepadaku: Rukanah bin ''Abdi Yazid bin Hasyim bin al-Muththalib bin ''Abdi Manaf adalah orang terkuat Quraisy. Suatu hari ia berduaan dengan Rasulullah ﷺ di salah satu lembah Makkah. Rasulullah ﷺ berkata kepadanya: wahai Rukanah, tidakkah engkau bertakwa kepada Allah dan menerima apa yang kuserukan kepadamu? Ia berkata: seandainya aku tahu bahwa apa yang engkau katakan benar, tentu aku mengikutimu. Rasulullah berkata kepadanya: "Bagaimana jika aku membantingmu, apakah engkau tahu bahwa apa yang kukatakan benar?" Ia berkata: ya. Beliau bersabda: "Berdirilah, aku akan bergulat denganmu." Rukanah berdiri kepadanya dan bergulat dengannya. Ketika Rasulullah ﷺ mencengkeramnya, beliau membaringkannya tanpa ia berdaya sedikit pun. Kemudian ia berkata: ulangi, wahai Muhammad. Beliau mengulanginya dan membantingnya. Ia berkata: wahai Muhammad, demi Allah, ini sungguh mengherankan! Engkau membantingku?
+
+
+        Beliau bersabda: "Yang lebih mengherankan dari itu, jika engkau mau, kuperlihatkan kepadamu, jika engkau bertakwa kepada Allah dan mengikuti perintahku." Ia berkata: apa itu? Beliau bersabda: "Kupanggilkan untukmu pohon yang engkau lihat ini, lalu ia datang kepadaku." Ia berkata: panggillah. Beliau memanggilnya, dan pohon itu datang hingga berdiri di hadapan Rasulullah ﷺ. Beliau berkata kepadanya: kembalilah ke tempatmu, maka ia kembali ke tempatnya. Rukanah pergi kepada kaumnya dan berkata: wahai Bani ''Abdi Manaf, tantanglah penduduk bumi dalam sihir dengan orang kalian ini. Demi Allah, aku tidak pernah melihat orang yang lebih pandai sihir darinya. Kemudian ia memberitahu mereka apa yang ia lihat dan apa yang ia lakukan.'
+  - kind: chain
+    folded: true
+    page: 103
+    quran_refs: []
+    text_ar: هكذا روى ابن إسحاق هذه القصة مرسلة بهذا البيان. وقد روى أبو داود والترمذي من حديث أبى الحسن العسقلاني عن أبى جعفر بن محمد بن ركانة عن أبيه. أن ركانة صارع النبي ﷺ فصرعه النبي ﷺ، ثم قال الترمذي غريب ولا نعرف أبا الحسن ولا بن ركانة.
+    text:
+      fr: 'C''est ainsi, avec cet exposé, qu''Ibn Isḥāq rapporte cette histoire sans mention du compagnon. Abū Dāwūd et at-Tirmidhī ont rapporté, du hadith d''Abū al-Ḥasan al-ʿAsqalānī, d''Abū Jaʿfar ibn Muḥammad ibn Rukāna, de son père, que Rukāna lutta avec le Prophète ﷺ et que le Prophète ﷺ le terrassa. Puis at-Tirmidhī dit : c''est un hadith singulier, et nous ne connaissons ni Abū al-Ḥasan ni Ibn Rukāna.'
+      en: 'Ibn Ishaq reports this story thus, without naming a Companion, with this account. Abu Dawud and at-Tirmidhi reported, from the hadith of Abu al-Hasan al-''Asqalani, from Abu Ja''far ibn Muhammad ibn Rukana, from his father, that Rukana wrestled with the Prophet ﷺ and the Prophet ﷺ threw him down. Then at-Tirmidhi said: it is a singular hadith, and we know neither Abu al-Hasan nor Ibn Rukana.'
+      id: 'Demikianlah Ibnu Ishaq meriwayatkan kisah ini, tanpa menyebut sahabat, dengan penjelasan ini. Abu Dawud dan at-Tirmidzi meriwayatkan, dari hadis Abu al-Hasan al-''Asqalani, dari Abu Ja''far bin Muhammad bin Rukanah, dari ayahnya, bahwa Rukanah bergulat dengan Nabi ﷺ dan Nabi ﷺ membantingnya. Kemudian at-Tirmidzi berkata: hadis gharib, dan kami tidak mengenal Abu al-Hasan maupun Ibnu Rukanah.'
+  - kind: hadith
+    folded: true
+    page: 104
+    quran_refs: []
+    text_ar: 'قلت: وقد روى أبو بكر الشافعيّ باسناد جيد عن ابن عباس رضي الله عنهما: أن يزيد بن ركانة صارع النبي ﷺ فصرعه النبي ﷺ ثلاث مرات، كل مرة على مائة من الغنم فلما كان في الثالثة قال يا محمد ما وضع ظهري الى الأرض أحد قبلك، وما كان أحد أبغض الىّ منك. وأنا أشهد أن لا إله الا الله وأنك رسول الله فقام عنه رسول الله ﷺ ورد عليه غنمه.'
+    text:
+      fr: 'Je dis : Abū Bakr ash-Shāfiʿī a rapporté, avec une bonne chaîne, d''Ibn ʿAbbās, qu''Allah les agrée tous deux, que Yazīd ibn Rukāna lutta avec le Prophète ﷺ et que le Prophète ﷺ le terrassa trois fois, chaque fois pour cent moutons. À la troisième, il dit : ô Muḥammad, nul avant toi n''a mis mon dos à terre, et nul ne m''était plus détestable que toi. Et moi, j''atteste qu''il n''est de divinité qu''Allah et que tu es le Messager d''Allah. Le Messager d''Allah ﷺ se releva de lui et lui rendit ses moutons.'
+      en: 'I say: Abu Bakr ash-Shafi''i reported, with a good chain, from Ibn ''Abbas, may Allah be pleased with them both, that Yazid ibn Rukana wrestled with the Prophet ﷺ and the Prophet ﷺ threw him down three times, each time for a hundred sheep. At the third he said: O Muhammad, no one before you has put my back to the ground, and no one was more hateful to me than you. And I bear witness that there is no god but Allah and that you are the Messenger of Allah. The Messenger of Allah ﷺ rose from him and gave him back his sheep.'
+      id: 'Aku berkata: Abu Bakar asy-Syafi''i meriwayatkan, dengan sanad yang baik, dari Ibnu ''Abbas, semoga Allah meridai keduanya, bahwa Yazid bin Rukanah bergulat dengan Nabi ﷺ dan Nabi ﷺ membantingnya tiga kali, setiap kali dengan taruhan seratus kambing. Pada yang ketiga ia berkata: wahai Muhammad, tidak seorang pun sebelummu meletakkan punggungku ke tanah, dan tidak seorang pun lebih kubenci daripadamu. Dan aku bersaksi bahwa tiada tuhan selain Allah dan bahwa engkau Rasulullah. Rasulullah ﷺ bangkit darinya dan mengembalikan kambing-kambingnya.'
+  - kind: chain
+    folded: true
+    page: 104
+    quran_refs: []
+    text_ar: 'وأما قصة دعائه الشجرة فأقبلت فسيأتي في كتاب دلائل النبوة بعد السيرة من طرق جيدة صحيحة في مرات متعددة ان شاء الله وبه الثقة. وقد تقدم عن أبى الاشدين [حاشية: اسمه كلدة بن أسيد الجمحيّ. من السهيليّ.] أنه صارع النبي ﷺ فصرعه رسول الله ﷺ. ثم ذكر ابن إسحاق قصة قدوم النصارى من أهل الحبشة نحوا من عشرين راكبا الى مكة فأسلموا عن آخرهم، وقد تقدم ذلك بعد قصة النجاشي ولله الحمد والمنة.'
+    text:
+      fr: 'Quant à l''histoire de l''arbre qu''il appela et qui vint, elle viendra dans le livre des preuves de la prophétie, après la Sīra, par de bonnes voies authentiques et à plusieurs reprises, si Allah veut, et c''est en Lui qu''est la confiance. On a vu, à propos d''Abū al-Ashaddayn [note de l''édition : son nom est Kalada ibn Usayd al-Jumaḥī, d''après as-Suhaylī], qu''il lutta avec le Prophète ﷺ et que le Messager d''Allah ﷺ le terrassa. Puis Ibn Isḥāq mentionne l''histoire de la venue à La Mecque des chrétiens d''Abyssinie, une vingtaine de cavaliers, qui embrassèrent l''islam jusqu''au dernier. On a vu cela après l''histoire du Négus, et à Allah la louange et la grâce.'
+      en: 'As for the story of his calling the tree and its coming, it will come in the book of the proofs of prophethood, after the Sira, by good, authentic ways and several times, if Allah wills, and in Him is trust. It has been seen of Abu al-Ashaddayn [note from the edition: his name is Kalada ibn Usayd al-Jumahi, from as-Suhayli] that he wrestled with the Prophet ﷺ and the Messenger of Allah ﷺ threw him down. Then Ibn Ishaq mentions the story of the coming to Mecca of the Christians of the people of Abyssinia, about twenty riders, who embraced Islam to the last man. That has been seen after the story of the Negus, and to Allah belong praise and grace.'
+      id: 'Adapun kisah beliau memanggil pohon lalu pohon itu datang, akan datang dalam kitab bukti-bukti kenabian sesudah Sirah, melalui jalan-jalan yang baik lagi sahih, beberapa kali, insya Allah, dan kepada-Nya kepercayaan. Telah lalu tentang Abu al-Asyaddain [catatan edisi: namanya Kaladah bin Usaid al-Jumahi, dari as-Suhaili] bahwa ia bergulat dengan Nabi ﷺ dan Rasulullah ﷺ membantingnya. Kemudian Ibnu Ishaq menyebutkan kisah kedatangan kaum Nasrani dari penduduk Habasyah, sekitar dua puluh penunggang, ke Makkah, lalu mereka masuk Islam hingga orang terakhir. Itu telah lalu sesudah kisah Najasyi, dan segala puji dan karunia milik Allah.'
+  quiz:
+  - block: 0
+    question:
+      ar: من كان أشد قريش؟
+      fr: Qui était le plus fort de Quraysh ?
+      en: Who was the strongest of Quraysh?
+      id: Siapa orang terkuat Quraisy?
+    options:
+      ar:
+      - ركانة بن عبد يزيد
+      - أبو جهل
+      - الوليد بن المغيرة
+      - عمر بن الخطاب
+      fr:
+      - Rukāna ibn ʿAbd Yazīd
+      - Abū Jahl
+      - al-Walīd ibn al-Mughīra
+      - ʿUmar ibn al-Khaṭṭāb
+      en:
+      - Rukana ibn 'Abd Yazid
+      - Abu Jahl
+      - al-Walid ibn al-Mughira
+      - '''Umar ibn al-Khattab'
+      id:
+      - Rukanah bin 'Abdi Yazid
+      - Abu Jahal
+      - al-Walid bin al-Mughirah
+      - '''Umar bin al-Khaththab'
+  - block: 0
+    question:
+      ar: ماذا دعا رسول الله ﷺ بعد أن صرعه؟
+      fr: Qu'appela le Messager d'Allah ﷺ après l'avoir terrassé ?
+      en: What did the Messenger of Allah ﷺ call after throwing him down?
+      id: Apa yang dipanggil Rasulullah ﷺ sesudah membantingnya?
+    options:
+      ar:
+      - شجرة فأقبلت
+      - جبلا فتحرك
+      - غيمة فأمطرت
+      - جملا فتكلم
+      fr:
+      - Un arbre, et il vint
+      - Une montagne, et elle bougea
+      - Un nuage, et il plut
+      - Un chameau, et il parla
+      en:
+      - A tree, and it came
+      - A mountain, and it moved
+      - A cloud, and it rained
+      - A camel, and it spoke
+      id:
+      - Sebuah pohon, lalu datang
+      - Sebuah gunung, lalu bergerak
+      - Awan, lalu hujan
+      - Unta, lalu berbicara
+  - block: 0
+    question:
+      ar: ماذا قال ركانة لقومه في رواية ابن إسحاق؟
+      fr: Que dit Rukāna aux siens, selon Ibn Isḥāq ?
+      en: What did Rukana say to his people, according to Ibn Ishaq?
+      id: Apa kata Rukanah kepada kaumnya menurut Ibnu Ishaq?
+    options:
+      ar:
+      - ما رأيت أسحر منه قط
+      - لقد صرعته
+      - لم يحدث شيء
+      - نقاتله غدا
+      fr:
+      - Je n'ai jamais vu plus magicien que lui
+      - Je l'ai terrassé
+      - Il ne s'est rien passé
+      - Combattons-le demain
+      en:
+      - I have never seen a greater magician than he
+      - I threw him down
+      - Nothing happened
+      - Let us fight him tomorrow
+      id:
+      - Aku tidak pernah melihat orang yang lebih pandai sihir darinya
+      - Aku membantingnya
+      - Tidak terjadi apa-apa
+      - Mari kita perangi besok
+- id: tufayl.06
+  title:
+    ar: المستضعفون حول رسول الله ﷺ
+    fr: Les faibles assis auprès de lui
+    en: The weak seated around him
+    id: Orang-orang lemah yang duduk di dekatnya
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 104
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: وكان رسول الله ﷺ إذا جلس في المسجد يجلس اليه المستضعفون من أصحابه خباب، وعمار، وأبو فكيهة، ويسار مولى صفوان بن أمية، وصهيب، وأشباههم من المسلمين. هزئت بهم قريش وقال بعضهم لبعض هؤلاء أصحابه كما ترون، أهؤلاء من الله عليهم من بيننا بالهدى ودين الحق لو كان ما جاء به محمد خيرا ما سبقنا هؤلاء اليه وما خصهم الله به دوننا. فانزل الله عز وجل فيهم: (ولا تطرد الذين يدعون ربهم بالغدوة والعشي يريدون وجهه ما عليك من حسابهم من شيء وما من حسابك عليهم من شيء فتطردهم فتكون من الظالمين، وكذلك فتنا بعضهم ببعض ليقولوا أهؤلاء من الله عليهم من بيننا أليس الله بأعلم بالشاكرين وإذا جاءك الذين يؤمنون بئايتنا فقل سلام عليكم كتب ربكم على نفسه الرحمة إنه من عمل منكم سوءا بجهالة ثم تاب من بعده وأصلح فإنه غفور رحيم).'
+    text:
+      fr: 'Ibn Isḥāq dit : quand le Messager d''Allah ﷺ s''asseyait dans la Mosquée, s''asseyaient auprès de lui les plus faibles de ses compagnons, Khabbāb, ʿAmmār, Abū Fukayha, Yasār, l''affranchi de Ṣafwān ibn Umayya, Ṣuhayb et leurs semblables parmi les musulmans. Quraysh se moquait d''eux et ils se disaient les uns aux autres : voilà ses compagnons, comme vous le voyez. Est-ce là ceux qu''Allah a favorisés parmi nous de la guidée et de la religion de vérité ? Si ce que Muḥammad a apporté était un bien, ceux-ci ne nous y auraient pas devancés, et Allah ne le leur aurait pas réservé à notre exclusion.
+
+
+        Allah, Puissant et Majestueux, fit alors descendre à leur sujet : {Ne repousse pas ceux qui invoquent leur Seigneur matin et soir, cherchant Sa face. Rien de leur compte ne t''incombe et rien de ton compte ne leur incombe, pour que tu les repousses et sois du nombre des injustes. C''est ainsi que Nous avons éprouvé les uns par les autres, pour qu''ils disent : est-ce là ceux qu''Allah a favorisés parmi nous ? Allah n''est-Il pas Celui qui connaît le mieux les reconnaissants ? Quand viennent à toi ceux qui croient en Nos signes, dis : paix sur vous. Votre Seigneur S''est prescrit la miséricorde : quiconque d''entre vous fait un mal par ignorance, puis se repent ensuite et se réforme, Il est Pardonneur, Très Miséricordieux}'
+      en: 'Ibn Ishaq said: when the Messenger of Allah ﷺ sat in the Mosque, the weak among his companions would sit with him, Khabbab, ''Ammar, Abu Fukayha, Yasar the freedman of Safwan ibn Umayya, Suhayb and their like among the Muslims. Quraysh mocked them and said to one another: these are his companions, as you see. Are these the ones Allah has favoured among us with guidance and the religion of truth? If what Muhammad brought were good, these would not have reached it before us, and Allah would not have singled them out for it over us.
+
+
+        So Allah, Mighty and Majestic, sent down about them: {Do not drive away those who call upon their Lord morning and evening, seeking His face. Nothing of their account falls on you and nothing of your account falls on them, that you should drive them away and be among the wrongdoers. Thus We have tried some of them by others, so that they say: are these the ones Allah has favoured among us? Is not Allah best aware of the thankful? When those who believe in Our signs come to you, say: peace be upon you. Your Lord has prescribed mercy for Himself: whoever of you does evil in ignorance, then repents after that and sets things right, He is Forgiving, Ever-Merciful}'
+      id: 'Ibnu Ishaq berkata: apabila Rasulullah ﷺ duduk di Masjid, duduklah bersamanya orang-orang lemah dari para sahabatnya, Khabbab, ''Ammar, Abu Fukaihah, Yasar maula Shafwan bin Umayyah, Shuhaib, dan orang-orang seperti mereka dari kaum muslimin. Quraisy mengejek mereka dan sebagian berkata kepada sebagian yang lain: inilah para sahabatnya, seperti yang kalian lihat. Inikah orang-orang yang diberi karunia oleh Allah di antara kita dengan petunjuk dan agama yang benar? Seandainya apa yang dibawa Muhammad itu baik, tentu mereka ini tidak mendahului kita kepadanya, dan Allah tidak mengkhususkan mereka dengannya tanpa kita.
+
+
+        Maka Allah ''Azza wa Jalla menurunkan tentang mereka: {Janganlah engkau mengusir orang-orang yang menyeru Tuhan mereka pagi dan petang, mencari wajah-Nya. Tidak ada sedikit pun perhitungan mereka atasmu dan tidak ada sedikit pun perhitunganmu atas mereka, sehingga engkau mengusir mereka lalu termasuk orang-orang zalim. Demikianlah Kami menguji sebagian mereka dengan sebagian yang lain, sehingga mereka berkata: inikah orang-orang yang diberi karunia oleh Allah di antara kita? Bukankah Allah paling mengetahui orang-orang yang bersyukur? Apabila datang kepadamu orang-orang yang beriman kepada ayat-ayat Kami, katakanlah: salam atas kalian. Tuhan kalian telah menetapkan rahmat atas diri-Nya: siapa di antara kalian berbuat buruk karena kebodohan, lalu bertobat sesudah itu dan memperbaiki diri, sungguh Dia Maha Pengampun, Maha Penyayang}'
+  - kind: text
+    folded: false
+    page: 104
+    quran_refs: []
+    text_ar: 'قال وكان رسول الله ﷺ كثيرا ما يجلس عند المروة إلى مبيعة غلام [حاشية: في الأصلين: بيعة وفي ابن هشام والسهيليّ: مبيعة (وزان مفعلة) وقوله: عبد لبني الحضرميّ الّذي في ابن هشام عبد لابن الحضرميّ.] نصراني يقال له جبر، عبد لبني الحضرميّ وكانوا يقولون والله ما يعلم محمدا كثيرا مما يأتى به الأجير، فانزل الله تعالى في ذلك من قولهم (انما يعلمه بشر لسان الّذي يلحدون اليه أعجمى وهذا لسان عربي مبين).'
+    text:
+      fr: 'Il dit : le Messager d''Allah ﷺ s''asseyait souvent, près d''al-Marwa, à l''échoppe d''un jeune chrétien appelé Jabr, esclave des Banū al-Ḥaḍramī [note de l''édition : dans les deux originaux « bayʿa », et chez Ibn Hishām et as-Suhaylī « mabīʿa » ; chez Ibn Hishām : esclave d''Ibn al-Ḥaḍramī]. Ils disaient : par Allah, beaucoup de ce qu''apporte Muḥammad, c''est le salarié [lire : nul autre que Jabr] qui le lui enseigne. Allah le Très-Haut fit alors descendre à ce sujet, à propos de leurs paroles : {Ce n''est qu''un homme qui lui enseigne. La langue de celui auquel ils font allusion est étrangère, et ceci est une langue arabe claire.}'
+      en: 'He said: the Messenger of Allah ﷺ would often sit, by al-Marwa, at the stall of a Christian youth called Jabr, a slave of the Banu al-Hadrami [note from the edition: in the two originals "bay''a", and in Ibn Hisham and as-Suhayli "mabi''a"; in Ibn Hisham: a slave of Ibn al-Hadrami]. They used to say: by Allah, much of what Muhammad brings is taught him by the hired man [read: by none but Jabr]. So Allah the Exalted sent down about that, about their saying: {It is only a man who teaches him. The tongue of the one they hint at is foreign, and this is a clear Arabic tongue.}'
+      id: 'Ia berkata: Rasulullah ﷺ sering duduk di dekat al-Marwah, di tempat berjualan seorang pemuda Nasrani bernama Jabr, budak Bani al-Hadhrami [catatan edisi: dalam dua naskah asli "bai''ah", dan pada Ibnu Hisyam dan as-Suhaili "mabi''ah"; pada Ibnu Hisyam: budak Ibnu al-Hadhrami]. Mereka berkata: demi Allah, banyak dari apa yang dibawa Muhammad diajarkan kepadanya oleh orang upahan itu [baca: tidak lain oleh Jabr]. Maka Allah Ta''ala menurunkan tentang itu, mengenai ucapan mereka: {Sesungguhnya hanya seorang manusia yang mengajarinya. Bahasa orang yang mereka maksudkan itu asing, sedang ini bahasa Arab yang jelas.}'
+  - kind: text
+    folded: false
+    page: 104
+    quran_refs:
+    - '108:3'
+    - '6:8'
+    text_ar: 'ثم ذكر نزول سورة الكوثر في العاص بن وائل حين قال عن رسول الله ﷺ إنه أبتر أي لا عقب له فإذا مات انقطع ذكره. فقال الله تعالى: ﴿إِنَّ شانِئَكَ هُوَ الْأَبْتَرُ﴾ أي المقطوع الذكر بعده، ولو خلف ألوفا من النسل والذرية وليس الذكر والصيت ولسان الصدق بكثرة الأولاد والانسال والعقب، وقد تكلمنا على هذه السورة في التفسير ولله الحمد. وقد روى عن أبى جعفر الباقر: أن العاص بن وائل انما قال ذلك حين مات القاسم بن النبي ﷺ، وكان قد بلغ أن يركب الدابة ويسير على النجيبة. ثم ذكر نزول قوله: ﴿وَقالُوا لَوْلا أُنْزِلَ عَلَيْهِ مَلَكٌ وَلَوْ أَنْزَلْنا مَلَكاً لَقُضِيَ الْأَمْرُ﴾ وذلك بسبب قول أبى بن خلف وزمعة بن الأسود والعاص بن وائل والنضر ابن الحارث، لولا أنزل عليك ملك يكلم الناس عنك.'
+    text:
+      fr: 'Puis il mentionne la descente de la sourate al-Kawthar au sujet d''al-ʿĀṣ ibn Wāʾil, quand il dit du Messager d''Allah ﷺ qu''il était « abtar », c''est-à-dire sans descendance, et que lorsqu''il mourrait, son souvenir s''éteindrait. Allah le Très-Haut dit : {C''est celui qui te hait qui est sans postérité} C''est-à-dire dont le souvenir s''éteint après lui, laisserait-il des milliers d''enfants et de descendants. Le souvenir, le renom et la bonne réputation ne tiennent pas au grand nombre d''enfants, de rejetons et de descendants. Nous avons parlé de cette sourate dans le Tafsīr, et à Allah la louange. On rapporte d''Abū Jaʿfar al-Bāqir qu''al-ʿĀṣ ibn Wāʾil ne dit cela que lorsque mourut al-Qāsim, fils du Prophète ﷺ, qui avait atteint l''âge de monter la bête et d''aller sur la chamelle de race.
+
+
+        Puis il mentionne la descente de Sa parole {Ils dirent : que n''a-t-on fait descendre un ange sur lui ! Si Nous avions fait descendre un ange, l''affaire aurait été décidée, puis ils n''auraient eu aucun répit} Cela, à cause des paroles d''Ubayy ibn Khalaf, de Zamʿa ibn al-Aswad, d''al-ʿĀṣ ibn Wāʾil et d''an-Naḍr ibn al-Ḥārith : que n''a-t-on fait descendre sur toi un ange qui parle aux gens de ta part !'
+      en: 'Then he mentions the coming down of sura al-Kawthar about al-''As ibn Wa''il, when he said of the Messenger of Allah ﷺ that he was "abtar", that is, without offspring, and that when he died, his mention would cease. Allah the Exalted said: {It is the one who hates you who is cut off} That is, whose mention is cut off after him, even if he leaves thousands of descendants and offspring. Mention, renown and good repute do not lie in the number of children, issue and descendants. We have spoken about this sura in the Tafsir, and to Allah belongs praise. It is reported from Abu Ja''far al-Baqir that al-''As ibn Wa''il said that only when al-Qasim, the son of the Prophet ﷺ, died, who had come to the age of riding a mount and travelling on the thoroughbred camel.
+
+
+        Then he mentions the coming down of His saying {They said: why was no angel sent down to him? Had We sent down an angel, the matter would have been decided, then they would be given no respite} That was because of what Ubayy ibn Khalaf, Zam''a ibn al-Aswad, al-''As ibn Wa''il and an-Nadr ibn al-Harith said: why was no angel sent down to you to speak to people for you!'
+      id: 'Kemudian ia menyebutkan turunnya surah al-Kautsar tentang al-''Ash bin Wa''il, ketika ia berkata tentang Rasulullah ﷺ bahwa beliau "abtar", yaitu tidak berketurunan, sehingga jika mati terputuslah sebutannya. Allah Ta''ala berfirman: {Sungguh orang yang membencimu, dialah yang terputus} Yaitu yang terputus sebutannya sesudahnya, meskipun ia meninggalkan ribuan anak cucu. Sebutan, kemasyhuran, dan nama baik tidak terletak pada banyaknya anak, keturunan, dan penerus. Kami telah membicarakan surah ini dalam Tafsir, dan segala puji milik Allah. Diriwayatkan dari Abu Ja''far al-Baqir bahwa al-''Ash bin Wa''il mengatakan itu hanya ketika wafat al-Qasim putra Nabi ﷺ, yang telah mencapai usia menunggang hewan dan berjalan di atas unta pilihan.
+
+
+        Kemudian ia menyebutkan turunnya firman-Nya {Mereka berkata: mengapa tidak diturunkan malaikat kepadanya? Seandainya Kami menurunkan malaikat, tentu perkara itu diputuskan, kemudian mereka tidak diberi tangguh} Hal itu karena ucapan Ubay bin Khalaf, Zam''ah bin al-Aswad, al-''Ash bin Wa''il, dan an-Nadhr bin al-Harits: mengapa tidak diturunkan kepadamu malaikat yang berbicara kepada manusia atas namamu!'
+  quiz:
+  - block: 0
+    question:
+      ar: من كان يجلس إلى رسول الله ﷺ في المسجد فتهزأ بهم قريش؟
+      fr: De qui, assis auprès du Messager d'Allah ﷺ, Quraysh se moquait-elle ?
+      en: Whom, seated with the Messenger of Allah ﷺ, did Quraysh mock?
+      id: Siapa yang duduk bersama Rasulullah ﷺ dan diejek Quraisy?
+    options:
+      ar:
+      - المستضعفون كخباب وعمار وصهيب
+      - كبار التجار
+      - شعراء ثقيف
+      - رهبان نجران
+      fr:
+      - Les faibles, comme Khabbāb, ʿAmmār et Ṣuhayb
+      - Les grands marchands
+      - Les poètes de Thaqīf
+      - Les moines de Najrān
+      en:
+      - The weak, such as Khabbab, 'Ammar and Suhayb
+      - The great merchants
+      - The poets of Thaqif
+      - The monks of Najran
+      id:
+      - Orang-orang lemah seperti Khabbab, 'Ammar, dan Shuhaib
+      - Para pedagang besar
+      - Para penyair Tsaqif
+      - Para rahib Najran
+  - block: 1
+    question:
+      ar: ما الجواب القرآني على زعمهم أن جبرا يعلمه؟
+      fr: Que répond le Coran à ceux qui disaient que Jabr l'instruisait ?
+      en: What does the Qur'an answer those who said that Jabr taught him?
+      id: Apa jawaban Al-Qur'an kepada yang mengatakan bahwa Jabr mengajarinya?
+    options:
+      ar:
+      - لسان ذلك الرجل أعجمي وهذا لسان عربي مبين
+      - جبر لم يولد بعد
+      - جبر لا يعرف مكة
+      - جبر أسلم قبل ذلك
+      fr:
+      - La langue de cet homme est étrangère, et ceci est une langue arabe claire
+      - Jabr n'était pas encore né
+      - Jabr ne connaissait pas La Mecque
+      - Jabr était déjà musulman
+      en:
+      - That man's tongue is foreign, and this is a clear Arabic tongue
+      - Jabr was not yet born
+      - Jabr did not know Mecca
+      - Jabr was already a Muslim
+      id:
+      - Bahasa orang itu asing, sedang ini bahasa Arab yang jelas
+      - Jabr belum lahir
+      - Jabr tidak mengenal Makkah
+      - Jabr sudah muslim
+  - block: 2
+    question:
+      ar: من قال عن رسول الله ﷺ إنه أبتر؟
+      fr: Qui dit du Messager d'Allah ﷺ qu'il était « abtar » ?
+      en: Who said of the Messenger of Allah ﷺ that he was "abtar"?
+      id: Siapa yang mengatakan bahwa Rasulullah ﷺ "abtar"?
+    options:
+      ar:
+      - العاص بن وائل
+      - أبو طالب
+      - ركانة
+      - أبو البختري
+      fr:
+      - al-ʿĀṣ ibn Wāʾil
+      - Abū Ṭālib
+      - Rukāna
+      - Abū al-Bakhtarī
+      en:
+      - al-'As ibn Wa'il
+      - Abu Talib
+      - Rukana
+      - Abu al-Bakhtari
+      id:
+      - al-'Ash bin Wa'il
+      - Abu Thalib
+      - Rukanah
+      - Abu al-Bakhtari
+- id: tufayl.07
+  title:
+    ar: كفاية المستهزئين
+    fr: « Nous te suffisons contre les railleurs »
+    en: '"We suffice you against the mockers"'
+    id: '"Kami mencukupimu terhadap para pengejek"'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 105
+    quran_refs:
+    - '6:10'
+    - '6:34'
+    - 15:95
+    text_ar: 'قال ابن إسحاق: ومر رسول الله ﷺ فيما بلغنا بالوليد بن المغيرة وأمية بن خلف وأبى جهل ابن هشام فهمزوه واستهزءوا به، فغاظه ذلك فأنزل الله تعالى في ذلك من أمرهم ﴿وَلَقَدِ اُسْتُهْزِئَ بِرُسُلٍ مِنْ قَبْلِكَ فَحاقَ بِالَّذِينَ سَخِرُوا مِنْهُمْ ما كانُوا بِهِ يَسْتَهْزِؤُنَ﴾. قلت: وقال الله تعالى ﴿وَلَقَدْ كُذِّبَتْ رُسُلٌ مِنْ قَبْلِكَ فَصَبَرُوا عَلى ما كُذِّبُوا وَأُوذُوا حَتّى أَتاهُمْ نَصْرُنا وَلا مُبَدِّلَ لِكَلِماتِ اللهِ وَلَقَدْ جاءَكَ مِنْ نَبَإِ الْمُرْسَلِينَ﴾ وقال تعالى ﴿إِنّا كَفَيْناكَ الْمُسْتَهْزِئِينَ﴾.'
+    text:
+      fr: 'Ibn Isḥāq dit : à ce qui nous est parvenu, le Messager d''Allah ﷺ passa près d''al-Walīd ibn al-Mughīra, d''Umayya ibn Khalaf et d''Abū Jahl ibn Hishām. Ils le dénigrèrent et se moquèrent de lui, et cela le peina. Allah le Très-Haut fit alors descendre à ce sujet : {On s''est moqué de messagers avant toi, et ceux qui les raillaient furent cernés par ce dont ils se moquaient}
+
+
+        Je dis : Allah le Très-Haut dit aussi : {Des messagers avant toi furent traités de menteurs. Ils endurèrent d''être démentis et maltraités, jusqu''à ce que Notre secours leur vienne. Nul ne change les paroles d''Allah, et il t''est venu des nouvelles des envoyés} Et le Très-Haut dit : {Nous te suffisons contre les railleurs}'
+      en: 'Ibn Ishaq said: according to what has reached us, the Messenger of Allah ﷺ passed by al-Walid ibn al-Mughira, Umayya ibn Khalaf and Abu Jahl ibn Hisham. They slandered him and mocked him, and that angered him. So Allah the Exalted sent down about that affair of theirs: {Messengers before you were mocked, and those who scoffed at them were encompassed by what they used to mock}
+
+
+        I say: Allah the Exalted also said: {Messengers before you were called liars. They bore being denied and harmed until Our help came to them. None can change the words of Allah, and something of the news of the messengers has come to you} And the Exalted said: {We suffice you against the mockers}'
+      id: 'Ibnu Ishaq berkata: menurut yang sampai kepada kami, Rasulullah ﷺ melewati al-Walid bin al-Mughirah, Umayyah bin Khalaf, dan Abu Jahal bin Hisyam. Mereka mencelanya dan mengejeknya, dan hal itu membuatnya kesal. Maka Allah Ta''ala menurunkan tentang perbuatan mereka itu: {Sungguh rasul-rasul sebelummu telah diejek, lalu orang-orang yang mencemooh mereka diliputi oleh apa yang dahulu mereka ejek}
+
+
+        Aku berkata: Allah Ta''ala juga berfirman: {Sungguh rasul-rasul sebelummu telah didustakan. Mereka sabar atas pendustaan dan gangguan terhadap mereka hingga datang pertolongan Kami kepada mereka. Tidak ada yang mengubah kalimat-kalimat Allah, dan telah datang kepadamu sebagian berita para rasul} Dan Dia Ta''ala berfirman: {Sungguh Kami mencukupimu terhadap para pengejek}'
+  - kind: text
+    folded: false
+    page: 105
+    quran_refs: []
+    text_ar: 'قال سفيان عن جعفر بن اياس عن سعيد بن جبير عن ابن عباس. قال: المستهزءون الوليد بن المغيرة، والأسود بن عبد يغوث الزهري، والأسود بن المطلب أبو زمعة، والحارث بن عيطل [حاشية: كذا في الأصلين. وسيأتي انه ابن الطلاطلة وابن الطلاطل وهكذا في ابن هشام والسهيلي وقد اختلف أصحاب السير في ذلك ومنهم من حكى القولين معا.]، والعاص بن وائل السهمي. فأتاه جبريل فشكاهم اليه رسول الله ﷺ فأراه الوليد فاشار جبريل الى أنملة وقال كفيته، ثم أراه الأسود بن المطلب فأومأ الى عنقه وقال كفيته، ثم أراه الأسود بن عبد يغوث فأومأ الى رأسه وقال كفيته، ثم أراه الحارث بن عيطل فأومأ الى بطنه وقال كفيته، ومر به العاص بن وائل فأومأ الى أخمصه وقال كفيته. فاما الوليد فمر برجل من خزاعة وهو يريش نبلا له فأصاب أنمله فقطعها، وأما الأسود بن عبد يغوث فخرج في رأسه قروح فمات منها، وأما الأسود ابن المطلب فعمى. وكان سبب ذلك أنه نزل تحت سمرة فجعل يقول: يا بنى ألا تدفعون عنى قد قتلت فجعلوا يقولون ما نرى شيئا. وجعل يقول يا بنى ألا تمنعون عنى قد هلكت، ها هو ذا الطعن بالشوك في عيني. فجعلوا يقولون ما نرى شيئا. فلم يزل كذلك حتى عميت عيناه. وأما الحارث بن عيطل فأخذه الماء الأصفر في بطنه حتى خرج خرؤه من فيه فمات منها. وأما العاص بن وائل فبينما هو كذلك يوما إذ دخل في رأسه شبرقة حتى امتلأت منها فمات منها. وقال غيره في هذا الحديث: فركب الى الطائف على حمار فربض به على شبرقة - يعنى شوكة - فدخلت في أخمص قدمه شوكة فقتلته. رواه البيهقي بنحو من هذا السياق.'
+    text:
+      fr: 'Sufyān rapporte, avec sa chaîne, qu''Ibn ʿAbbās dit : les railleurs sont al-Walīd ibn al-Mughīra, al-Aswad ibn ʿAbd Yaghūth az-Zuhrī, al-Aswad ibn al-Muṭṭalib Abū Zamʿa, al-Ḥārith ibn ʿAyṭal [note de l''édition : ainsi dans les deux originaux. On verra qu''il est Ibn aṭ-Ṭulāṭila ou Ibn aṭ-Ṭulāṭil, et de même chez Ibn Hishām et as-Suhaylī. Les auteurs de Sīra divergent là-dessus, et certains rapportent les deux avis] et al-ʿĀṣ ibn Wāʾil as-Sahmī. Jibrīl vint à lui, et le Messager d''Allah ﷺ se plaignit d''eux. Il lui montra al-Walīd, et Jibrīl désigna le bout d''un doigt et dit : tu en es délivré. Puis il lui montra al-Aswad ibn al-Muṭṭalib, et il fit un signe vers son cou et dit : tu en es délivré. Puis il lui montra al-Aswad ibn ʿAbd Yaghūth, et il fit un signe vers sa tête et dit : tu en es délivré. Puis il lui montra al-Ḥārith ibn ʿAyṭal, et il fit un signe vers son ventre et dit : tu en es délivré. Al-ʿĀṣ ibn Wāʾil passa près de lui, et il fit un signe vers la plante de son pied et dit : tu en es délivré.
+
+
+        Al-Walīd passa près d''un homme de Khuzāʿa qui empennait ses flèches. L''une atteignit le bout de son doigt et le coupa. Al-Aswad ibn ʿAbd Yaghūth eut à la tête des ulcères dont il mourut. Al-Aswad ibn al-Muṭṭalib devint aveugle. La cause en fut qu''il s''arrêta sous un acacia et se mit à dire : ô mes fils, ne me défendez-vous pas ? On me tue ! Ils disaient : nous ne voyons rien. Il disait : ô mes fils, ne me protégez-vous pas ? Je suis perdu, voilà qu''on me pique les yeux avec des épines ! Ils disaient : nous ne voyons rien. Cela continua jusqu''à ce que ses yeux soient aveugles. Al-Ḥārith ibn ʿAyṭal eut dans le ventre l''eau jaune, au point que ses excréments lui sortirent de la bouche, et il en mourut. Quant à al-ʿĀṣ ibn Wāʾil, un jour qu''il était ainsi, une épine de shibriqa lui entra dans la tête, si bien qu''elle s''emplit, et il en mourut. Un autre que lui dit dans ce hadith : il partit à aṭ-Ṭāʾif sur un âne, qui s''accroupit avec lui sur une shibriqa, c''est-à-dire un épineux. Une épine lui entra dans la plante du pied et le tua. Al-Bayhaqī l''a rapporté à peu près selon cet exposé.'
+      en: 'Sufyan reported, with his chain, that Ibn ''Abbas said: the mockers are al-Walid ibn al-Mughira, al-Aswad ibn ''Abd Yaghuth az-Zuhri, al-Aswad ibn al-Muttalib Abu Zam''a, al-Harith ibn ''Aytal [note from the edition: so in the two originals. It will come that he is Ibn at-Tulatila or Ibn at-Tulatil, and likewise in Ibn Hisham and as-Suhayli. The authors of the Sira differ about it, and some report both views] and al-''As ibn Wa''il as-Sahmi. Jibril came to him, and the Messenger of Allah ﷺ complained of them to him. He showed him al-Walid, and Jibril pointed to a fingertip and said: you are rid of him. Then he showed him al-Aswad ibn al-Muttalib, and he made a sign to his neck and said: you are rid of him. Then he showed him al-Aswad ibn ''Abd Yaghuth, and he made a sign to his head and said: you are rid of him. Then he showed him al-Harith ibn ''Aytal, and he made a sign to his belly and said: you are rid of him. Al-''As ibn Wa''il passed by him, and he made a sign to the sole of his foot and said: you are rid of him.
+
+
+        Al-Walid passed by a man of Khuza''a who was feathering arrows of his. One struck his fingertip and cut it off. Al-Aswad ibn ''Abd Yaghuth had sores come out on his head and died of them. Al-Aswad ibn al-Muttalib went blind. The cause of that was that he stopped under an acacia and began to say: O my sons, will you not defend me? I am being killed! They would say: we see nothing. He would say: O my sons, will you not protect me? I am lost, here I am being stabbed in my eyes with thorns! They would say: we see nothing. It went on like that until his eyes were blind. Al-Harith ibn ''Aytal was seized by the yellow water in his belly until his excrement came out of his mouth, and he died of it. As for al-''As ibn Wa''il, while he was thus one day, a shibriqa thorn entered his head until it filled with it, and he died of it. Another than he said in this hadith: he rode to at-Ta''if on a donkey, and it lay down with him on a shibriqa, that is, a thorn bush. A thorn entered the sole of his foot and killed him. Al-Bayhaqi reported it in much this form.'
+      id: 'Sufyan meriwayatkan, dengan sanadnya, bahwa Ibnu ''Abbas berkata: para pengejek itu al-Walid bin al-Mughirah, al-Aswad bin ''Abdi Yaghuts az-Zuhri, al-Aswad bin al-Muththalib Abu Zam''ah, al-Harits bin ''Aithal [catatan edisi: demikian dalam dua naskah asli. Akan datang bahwa ia Ibnu ath-Thulathilah atau Ibnu ath-Thulathil, dan demikian pula pada Ibnu Hisyam dan as-Suhaili. Para penulis Sirah berselisih tentang itu, dan ada yang meriwayatkan kedua pendapat], dan al-''Ash bin Wa''il as-Sahmi. Jibril datang kepadanya, dan Rasulullah ﷺ mengadukan mereka kepadanya. Beliau memperlihatkan al-Walid kepadanya, dan Jibril menunjuk ke ujung jari dan berkata: engkau telah dicukupi terhadapnya. Kemudian beliau memperlihatkan al-Aswad bin al-Muththalib, dan ia memberi isyarat ke lehernya dan berkata: engkau telah dicukupi terhadapnya. Kemudian beliau memperlihatkan al-Aswad bin ''Abdi Yaghuts, dan ia memberi isyarat ke kepalanya dan berkata: engkau telah dicukupi terhadapnya. Kemudian beliau memperlihatkan al-Harits bin ''Aithal, dan ia memberi isyarat ke perutnya dan berkata: engkau telah dicukupi terhadapnya. Al-''Ash bin Wa''il melewatinya, dan ia memberi isyarat ke telapak kakinya dan berkata: engkau telah dicukupi terhadapnya.
+
+
+        Al-Walid melewati seorang lelaki dari Khuza''ah yang sedang memasang bulu pada anak panahnya. Satu di antaranya mengenai ujung jarinya dan memotongnya. Al-Aswad bin ''Abdi Yaghuts keluar bisul-bisul di kepalanya lalu mati karenanya. Al-Aswad bin al-Muththalib menjadi buta. Sebabnya, ia singgah di bawah pohon samurah dan mulai berkata: wahai anak-anakku, tidakkah kalian membelaku? Aku dibunuh! Mereka berkata: kami tidak melihat apa-apa. Ia berkata: wahai anak-anakku, tidakkah kalian melindungiku? Aku binasa, inilah mataku ditusuk dengan duri! Mereka berkata: kami tidak melihat apa-apa. Hal itu terus demikian hingga kedua matanya buta. Al-Harits bin ''Aithal terkena air kuning dalam perutnya hingga kotorannya keluar dari mulutnya, lalu ia mati karenanya. Adapun al-''Ash bin Wa''il, suatu hari ketika ia demikian, duri syibriqah masuk ke kepalanya hingga penuh karenanya, lalu ia mati karenanya. Selainnya berkata dalam hadis ini: ia pergi ke Thaif menunggang keledai, lalu keledai itu menderum bersamanya di atas syibriqah, yaitu tumbuhan berduri. Sebuah duri masuk ke telapak kakinya dan membunuhnya. Al-Baihaqi meriwayatkannya kira-kira dengan uraian ini.'
+  - kind: variant
+    folded: true
+    page: 105
+    quran_refs: []
+    text_ar: 'وقال ابن إسحاق: وكان عظماء المستهزءين كما حدثني يزيد بن رومان عن عروة بن الزبير خمسة نفر، وكانوا ذوى أسنان وشرف في قومهم، الأسود بن المطلب أبو زمعة دعا عليه رسول الله ﷺ فقال: «اللهمّ أعم بصره وأثكله ولده». والأسود بن عبد يغوث، والوليد بن المغيرة، والعاص بن وائل، والحارث بن الطلاطة. وذكر أن الله تعالى أنزل فيهم (فاصدع بما تؤمر وأعرض عن المشركين إنا كفيناك المستهزءين الذين يجعلون مع الله إلها آخر فسوف يعلمون). وذكر أن جبريل أتى رسول الله ﷺ وهم يطوفون بالبيت فقام وقام رسول الله ﷺ إلى جنبه، فمر به الأسود ابن المطلب فرمى في وجهه بورقة خضراء فعمى، ومر به الأسود بن عبد يغوث فاشار إلى بطنه فاستسقى باطنه فمات منه حبنا. ومر به الوليد بن المغيرة فاشار إلى أثر جرح بأسفل كعبه كان أصابه قبل ذلك بسنين من مروره برجل يريش نبلا له من خزاعة فتعلق سهم بإزاره فخدشه خدشا يسيرا، فانتقض بعد ذلك فمات. ومر به العاص بن وائل فاشار إلى اخمص رجله فخرج على حمار له يريد الطائف فربض به على شبرقة فدخلت في اخمص رجله شوكة فقتلته. ومر به الحارث بن الطلاطل فاشار الى رأسه فامتحض قيحا فقتله.'
+    text:
+      fr: 'Ibn Isḥāq dit : les plus grands des railleurs, selon ce que m''a rapporté Yazīd ibn Rūmān, de ʿUrwa ibn az-Zubayr, étaient cinq hommes, âgés et nobles parmi leur peuple : al-Aswad ibn al-Muṭṭalib Abū Zamʿa, contre qui le Messager d''Allah ﷺ invoqua Allah en disant : « Ô Allah, aveugle-le et prive-le de son enfant », al-Aswad ibn ʿAbd Yaghūth, al-Walīd ibn al-Mughīra, al-ʿĀṣ ibn Wāʾil et al-Ḥārith ibn aṭ-Ṭulāṭila. Il mentionne qu''Allah le Très-Haut fit descendre à leur sujet {Proclame ce qui t''est ordonné et détourne-toi des associateurs. Nous te suffisons contre les railleurs, ceux qui placent avec Allah une autre divinité. Ils sauront bientôt}
+
+
+        Il mentionne que Jibrīl vint au Messager d''Allah ﷺ alors qu''ils faisaient le tour de la Maison. Il se tint debout, et le Messager d''Allah ﷺ se tint à son côté. Al-Aswad ibn al-Muṭṭalib passa près de lui : il lui jeta au visage une feuille verte, et il devint aveugle. Al-Aswad ibn ʿAbd Yaghūth passa : il désigna son ventre, qui se gonfla d''eau, et il mourut d''hydropisie. Al-Walīd ibn al-Mughīra passa : il désigna la trace d''une blessure au bas de sa cheville, qu''il avait reçue des années auparavant en passant près d''un homme de Khuzāʿa qui empennait ses flèches. Une flèche s''était prise dans son pagne et l''avait légèrement égratigné. La blessure se rouvrit ensuite, et il mourut. Al-ʿĀṣ ibn Wāʾil passa : il désigna la plante de son pied. Il partit sur un âne qu''il avait, voulant aller à aṭ-Ṭāʾif. L''âne s''accroupit avec lui sur une shibriqa, une épine lui entra dans la plante du pied et le tua. Al-Ḥārith ibn aṭ-Ṭulāṭil passa : il désigna sa tête, qui se remplit de pus, et cela le tua.'
+      en: 'Ibn Ishaq said: the greatest of the mockers, as Yazid ibn Ruman told me, from ''Urwa ibn az-Zubayr, were five men, advanced in years and noble among their people: al-Aswad ibn al-Muttalib Abu Zam''a, against whom the Messenger of Allah ﷺ prayed, saying: "O Allah, blind his sight and bereave him of his child", al-Aswad ibn ''Abd Yaghuth, al-Walid ibn al-Mughira, al-''As ibn Wa''il and al-Harith ibn at-Tulatila. He mentions that Allah the Exalted sent down about them {Proclaim what you are commanded and turn away from the idolaters. We suffice you against the mockers, those who set up another god with Allah. They will soon know}
+
+
+        He mentions that Jibril came to the Messenger of Allah ﷺ while they were going round the House. He stood, and the Messenger of Allah ﷺ stood at his side. Al-Aswad ibn al-Muttalib passed by him: he threw a green leaf in his face, and he went blind. Al-Aswad ibn ''Abd Yaghuth passed by him: he pointed to his belly, which swelled with water, and he died of dropsy. Al-Walid ibn al-Mughira passed by him: he pointed to the mark of a wound at the bottom of his ankle, which he had received years before when passing by a man of Khuza''a who was feathering arrows of his. An arrow had caught in his waist-wrapper and scratched him slightly. It broke open again after that, and he died. Al-''As ibn Wa''il passed by him: he pointed to the sole of his foot. He went out on a donkey of his making for at-Ta''if. It lay down with him on a shibriqa, a thorn entered the sole of his foot and killed him. Al-Harith ibn at-Tulatil passed by him: he pointed to his head, which filled with pus, and it killed him.'
+      id: 'Ibnu Ishaq berkata: tokoh-tokoh para pengejek, sebagaimana diceritakan kepadaku oleh Yazid bin Ruman, dari ''Urwah bin az-Zubair, ada lima orang, yang berumur dan terpandang di kaumnya: al-Aswad bin al-Muththalib Abu Zam''ah, yang didoakan keburukan oleh Rasulullah ﷺ: "Ya Allah, butakanlah penglihatannya dan jadikanlah ia kehilangan anaknya", al-Aswad bin ''Abdi Yaghuts, al-Walid bin al-Mughirah, al-''Ash bin Wa''il, dan al-Harits bin ath-Thulathilah. Ia menyebutkan bahwa Allah Ta''ala menurunkan tentang mereka {Sampaikanlah dengan terang apa yang diperintahkan kepadamu dan berpalinglah dari kaum musyrik. Sungguh Kami mencukupimu terhadap para pengejek, yaitu yang menjadikan tuhan lain bersama Allah. Kelak mereka akan mengetahui}
+
+
+        Ia menyebutkan bahwa Jibril datang kepada Rasulullah ﷺ ketika mereka tawaf di Ka''bah. Ia berdiri, dan Rasulullah ﷺ berdiri di sampingnya. Al-Aswad bin al-Muththalib melewatinya: ia melemparkan daun hijau ke wajahnya, lalu ia buta. Al-Aswad bin ''Abdi Yaghuts melewatinya: ia menunjuk ke perutnya, lalu perut itu berisi air, dan ia mati karena busung air. Al-Walid bin al-Mughirah melewatinya: ia menunjuk bekas luka di bawah mata kakinya, yang dideritanya bertahun-tahun sebelumnya ketika melewati seorang lelaki dari Khuza''ah yang sedang memasang bulu pada anak panahnya. Sebuah anak panah tersangkut di sarungnya dan menggoresnya sedikit. Sesudah itu lukanya terbuka kembali, dan ia mati. Al-''Ash bin Wa''il melewatinya: ia menunjuk telapak kakinya. Ia pergi dengan seekor keledainya hendak ke Thaif. Keledai itu menderum bersamanya di atas syibriqah, lalu sebuah duri masuk ke telapak kakinya dan membunuhnya. Al-Harits bin ath-Thulathil melewatinya: ia menunjuk kepalanya, lalu kepalanya penuh nanah, dan itu membunuhnya.'
+  quiz:
+  - block: 1
+    question:
+      ar: كم كان عدد المستهزئين في رواية ابن عباس؟
+      fr: Combien de railleurs Ibn ʿAbbās nomme-t-il ?
+      en: How many mockers does Ibn 'Abbas name?
+      id: Berapa pengejek yang disebut Ibnu 'Abbas?
+    options:
+      ar:
+      - خمسة
+      - ثلاثة
+      - عشرة
+      - سبعون
+      fr:
+      - Cinq
+      - Trois
+      - Dix
+      - Soixante-dix
+      en:
+      - Five
+      - Three
+      - Ten
+      - Seventy
+      id:
+      - Lima
+      - Tiga
+      - Sepuluh
+      - Tujuh puluh
+  - block: 1
+    question:
+      ar: من شكا إليه رسول الله ﷺ المستهزئين؟
+      fr: À qui le Messager d'Allah ﷺ se plaignit-il des railleurs ?
+      en: To whom did the Messenger of Allah ﷺ complain of the mockers?
+      id: Kepada siapa Rasulullah ﷺ mengadukan para pengejek?
+    options:
+      ar:
+      - جبريل
+      - أبو طالب
+      - النجاشي
+      - أبو بكر
+      fr:
+      - À Jibrīl
+      - À Abū Ṭālib
+      - Au Négus
+      - À Abū Bakr
+      en:
+      - To Jibril
+      - To Abu Talib
+      - To the Negus
+      - To Abu Bakr
+      id:
+      - Kepada Jibril
+      - Kepada Abu Thalib
+      - Kepada Najasyi
+      - Kepada Abu Bakar
+  - block: 1
+    question:
+      ar: ماذا أصاب الأسود بن المطلب؟
+      fr: Qu'arriva-t-il à al-Aswad ibn al-Muṭṭalib ?
+      en: What befell al-Aswad ibn al-Muttalib?
+      id: Apa yang menimpa al-Aswad bin al-Muththalib?
+    options:
+      ar:
+      - عمي
+      - غرق
+      - احترق بيته
+      - ضاع في الصحراء
+      fr:
+      - Il devint aveugle
+      - Il se noya
+      - Sa maison brûla
+      - Il se perdit dans le désert
+      en:
+      - He went blind
+      - He drowned
+      - His house burned
+      - He was lost in the desert
+      id:
+      - Ia menjadi buta
+      - Ia tenggelam
+      - Rumahnya terbakar
+      - Ia tersesat di gurun
+- id: tufayl.08
+  title:
+    ar: وصية الوليد بن المغيرة
+    fr: Les trois recommandations d'al-Walīd
+    en: The three charges of al-Walid
+    id: Tiga wasiat al-Walid
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 106
+    quran_refs: []
+    text_ar: 'ثم ذكر ابن إسحاق: أن الوليد بن المغيرة لما حضره الموت أوصى بنيه الثلاثة وهم خالد وهشام والوليد. فقال لهم: أي بنى أوصيكم بثلاث، دمي في خزاعة فلا تطلوه، والله إني لأعلم أنهم منه براء ولكنى أخشى أن تسبوا به بعد اليوم، ورباى في ثقيف فلا تدعوه حتى تأخذوه، وعقرى عند أبى أزيهر الدوسيّ فلا يفوتنكم به. وكان أبو أزيهر قد زوج الوليد بنتا له ثم أمسكها عنه فلم يدخلها عليه حتى مات، وكان قد قبض عقرها منه - وهو صداقها - فلما مات الوليد وثبت بنو مخزوم على خزاعة يلتمسون منهم عقل الوليد، وقالوا انما قتله سهم صاحبكم، فأبت عليهم خزاعة ذلك حتى تقاولوا أشعارا وغلظ بينهم الأمر. ثم أعطتهم خزاعة بعض العقل واصطلحوا وتحاجزوا.'
+    text:
+      fr: 'Puis Ibn Isḥāq mentionne que lorsque la mort vint à al-Walīd ibn al-Mughīra, il fit ses recommandations à ses trois fils, Khālid, Hishām et al-Walīd. Il leur dit : ô mes fils, je vous recommande trois choses. Mon sang est chez Khuzāʿa, ne le laissez pas sans vengeance. Par Allah, je sais bien qu''ils en sont innocents, mais je crains qu''on ne vous insulte à cause de lui après ce jour. L''usure qui m''est due est chez Thaqīf, ne la laissez pas avant de l''avoir prise. Et le douaire que j''ai versé est chez Abū Uzayhir ad-Dawsī, qu''il ne vous échappe pas. Abū Uzayhir avait marié à al-Walīd une fille à lui, puis l''avait retenue et ne la lui avait pas amenée jusqu''à sa mort, alors qu''il avait reçu de lui ce qui lui revenait, c''est-à-dire son douaire.
+
+
+        Quand al-Walīd mourut, les Banū Makhzūm se jetèrent sur Khuzāʿa et réclamèrent le prix du sang d''al-Walīd. Ils dirent : c''est la flèche de votre compagnon qui l''a tué. Khuzāʿa le leur refusa. Ils échangèrent même des poèmes, et l''affaire devint grave entre eux. Puis Khuzāʿa leur donna une partie du prix du sang, et ils firent la paix et se séparèrent.'
+      en: 'Then Ibn Ishaq mentions that when death came to al-Walid ibn al-Mughira, he gave a charge to his three sons, Khalid, Hisham and al-Walid. He said to them: O my sons, I charge you with three things. My blood is with Khuza''a, so do not let it go unavenged. By Allah, I know that they are innocent of it, but I fear that you will be insulted for it after today. The usury owed to me is with Thaqif, so do not leave it until you have taken it. And my bride-money is with Abu Uzayhir ad-Dawsi, so do not let him escape you with it. Abu Uzayhir had given al-Walid a daughter of his in marriage, then kept her from him and did not bring her to him until he died, although he had received from him her bride-money, that is, her dower.
+
+
+        When al-Walid died, the Banu Makhzum leapt upon Khuza''a, seeking from them the blood-money of al-Walid. They said: it was only the arrow of your companion that killed him. Khuza''a refused them that, so that they exchanged poems and the matter grew harsh between them. Then Khuza''a gave them part of the blood-money, and they made peace and parted.'
+      id: 'Kemudian Ibnu Ishaq menyebutkan bahwa ketika kematian mendatangi al-Walid bin al-Mughirah, ia berwasiat kepada ketiga putranya, Khalid, Hisyam, dan al-Walid. Ia berkata kepada mereka: wahai anak-anakku, aku wasiatkan kepada kalian tiga hal. Darahku ada pada Khuza''ah, janganlah kalian biarkan tanpa balas. Demi Allah, aku tahu mereka tidak bersalah atasnya, tetapi aku khawatir kalian dicaci karenanya sesudah hari ini. Ribaku ada pada Tsaqif, janganlah kalian tinggalkan hingga kalian mengambilnya. Dan maharku ada pada Abu Uzaihir ad-Dausi, janganlah ia lolos dari kalian dengannya. Abu Uzaihir telah menikahkan al-Walid dengan putrinya, kemudian menahannya darinya dan tidak mempertemukannya dengannya hingga ia mati, padahal ia telah menerima mahar putrinya itu darinya, yaitu maskawinnya.
+
+
+        Ketika al-Walid mati, Bani Makhzum menerjang Khuza''ah menuntut diat al-Walid. Mereka berkata: yang membunuhnya hanyalah panah orang kalian. Khuza''ah menolak itu, hingga mereka saling membalas syair dan perkara memanas di antara mereka. Kemudian Khuza''ah memberi mereka sebagian diat, lalu mereka berdamai dan saling menahan diri.'
+  - kind: text
+    folded: false
+    page: 106
+    quran_refs:
+    - 2:278
+    text_ar: 'قال ابن إسحاق: ثم عدا هشام بن الوليد على أبى أزيهر وهو بسوق ذي المجاز فقتله، وكان شريفا في قومه، وكانت ابنته تحت أبى سفيان - وذلك بعد بدر - فعمد يزيد بن أبى سفيان فجمع الناس لبني مخزوم وكان أبوه غائبا، فلما جاء أبو سفيان غاظه ما صنع ابنه يزيد فلامه على ذلك وضربه وودى أبا أزيهر وقال لابنه: أعمدت إلى أن تقتل قريش بعضها بعضا في رجل من دوس؟ وكتب حسان بن ثابت قصيدة له يحض أبا سفيان في دم أبى أزيهر، فقال بئس ما ظن حسان أن يقتل بعضنا بعضا وقد ذهب اشرافنا يوم بدر. ولما أسلم خالد بن الوليد وشهد الطائف مع رسول الله ﷺ سأله في ربا أبيه من أهل الطائف؟. قال ابن إسحاق: فذكر لي بعض أهل العلم إن هؤلاء الآيات نزلن في ذلك ﴿يا أَيُّهَا الَّذِينَ آمَنُوا اِتَّقُوا اللهَ وَذَرُوا ما بَقِيَ مِنَ الرِّبا إِنْ كُنْتُمْ مُؤْمِنِينَ﴾ وما بعدها.'
+    text:
+      fr: 'Ibn Isḥāq dit : puis Hishām ibn al-Walīd attaqua Abū Uzayhir au marché de Dhū al-Majāz et le tua. C''était un noble parmi son peuple, et sa fille était l''épouse d''Abū Sufyān. Cela eut lieu après Badr. Yazīd ibn Abī Sufyān rassembla les gens contre les Banū Makhzūm, alors que son père était absent. Quand Abū Sufyān revint, il fut irrité de ce qu''avait fait son fils Yazīd, le lui reprocha et le frappa. Il paya le prix du sang d''Abū Uzayhir et dit à son fils : as-tu voulu que Quraysh s''entretue pour un homme de Daws ? Ḥassān ibn Thābit écrivit un poème où il incitait Abū Sufyān au sujet du sang d''Abū Uzayhir. Il dit : quelle mauvaise pensée a eue Ḥassān, que nous nous entretuions, alors que nos nobles ont disparu le jour de Badr !
+
+
+        Quand Khālid ibn al-Walīd eut embrassé l''islam et assisté à aṭ-Ṭāʾif avec le Messager d''Allah ﷺ, il l''interrogea sur l''usure de son père, due par les gens d''aṭ-Ṭāʾif. Ibn Isḥāq dit : des gens de science m''ont mentionné que ces versets descendirent à ce sujet : {Ô vous qui croyez, craignez Allah et renoncez à ce qui reste de l''usure, si vous êtes croyants} et ce qui suit.'
+      en: 'Ibn Ishaq said: then Hisham ibn al-Walid attacked Abu Uzayhir while he was at the market of Dhu al-Majaz and killed him. He was noble among his people, and his daughter was the wife of Abu Sufyan. That was after Badr. Yazid ibn Abi Sufyan set about gathering people against the Banu Makhzum, his father being away. When Abu Sufyan came, he was angered by what his son Yazid had done, blamed him for it and struck him. He paid the blood-money of Abu Uzayhir and said to his son: did you set out to have Quraysh kill one another over a man of Daws? Hassan ibn Thabit wrote a poem of his urging Abu Sufyan on over the blood of Abu Uzayhir. He said: how evil is what Hassan thought, that we should kill one another when our nobles are gone on the day of Badr!
+
+
+        When Khalid ibn al-Walid embraced Islam and was present at at-Ta''if with the Messenger of Allah ﷺ, he asked him about his father''s usury owed by the people of at-Ta''if. Ibn Ishaq said: some people of knowledge mentioned to me that these verses came down about that: {O you who believe, fear Allah and give up what remains of usury, if you are believers} and what follows.'
+      id: 'Ibnu Ishaq berkata: kemudian Hisyam bin al-Walid menyerang Abu Uzaihir ketika ia berada di pasar Dzu al-Majaz dan membunuhnya. Ia orang terpandang di kaumnya, dan putrinya istri Abu Sufyan. Itu terjadi sesudah Badar. Yazid bin Abi Sufyan mengumpulkan orang-orang untuk melawan Bani Makhzum, sedang ayahnya tidak ada. Ketika Abu Sufyan datang, ia marah atas apa yang diperbuat putranya Yazid, mencelanya, dan memukulnya. Ia membayar diat Abu Uzaihir dan berkata kepada putranya: apakah engkau hendak membuat Quraisy saling membunuh karena seorang lelaki dari Daus? Hassan bin Tsabit menulis sebuah kasidah yang menghasut Abu Sufyan tentang darah Abu Uzaihir. Ia berkata: buruk sekali apa yang disangka Hassan, bahwa kami saling membunuh padahal para bangsawan kami telah tiada pada hari Badar!
+
+
+        Ketika Khalid bin al-Walid masuk Islam dan hadir di Thaif bersama Rasulullah ﷺ, ia bertanya kepadanya tentang riba ayahnya pada penduduk Thaif. Ibnu Ishaq berkata: sebagian ahli ilmu menyebutkan kepadaku bahwa ayat-ayat ini turun tentang itu: {Wahai orang-orang yang beriman, bertakwalah kepada Allah dan tinggalkanlah sisa riba, jika kalian orang beriman} dan sesudahnya.'
+  - kind: text
+    folded: false
+    page: 106
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: ولم يكن في بنى أزيهر ثأر نعلمه حتى حجز الإسلام بين الناس، إلا أن ضرار ابن الخطاب بن مرداس الأسلمي خرج في نفر من قريش إلى أرض دوس فنزلوا على امرأة يقال لها أم غيلان مولاة لدوس، وكانت تمشط النساء وتجهز العرائس، فأرادت دوس قتلهم بابي أزيهر فقامت دونه أم غيلان ونسوة كن معها حتى منعتهم. قال السهيليّ: يقال إنها أدخلته بين درعها وبدنها. قال ابن هشام: فلما كانت أيام عمر بن الخطاب أتته أم غيلان وهي ترى أن ضرارا أخوه، فقال لها عمر: لست بأخيه الا في الإسلام، وقد عرفت منتك عليه فأعطاها على أنها بنت سبيل. قال ابن هشام: وكان ضرار بن الخطاب لحق عمر بن الخطاب يوم أحد فجعل يضربه بعرض الرمح ويقول: أنج يا ابن الخطاب لا أقتلك فكان عمر يعرفها له بعد الإسلام رضي الله عنهما.'
+    text:
+      fr: 'Ibn Isḥāq dit : il n''y eut pas, pour les Banū Uzayhir, de vengeance que nous connaissions, jusqu''à ce que l''islam sépare les gens. Mais Ḍirār ibn al-Khaṭṭāb ibn Mirdās al-Aslamī partit avec un groupe de Quraysh vers la terre de Daws. Ils descendirent chez une femme appelée Umm Ghaylān, affranchie de Daws, qui peignait les femmes et préparait les mariées. Daws voulut les tuer pour Abū Uzayhir, mais Umm Ghaylān se dressa devant lui, avec des femmes qui étaient chez elle, et les protégea. As-Suhaylī dit : on dit qu''elle le fit entrer entre sa robe et son corps.
+
+
+        Ibn Hishām dit : aux jours de ʿUmar ibn al-Khaṭṭāb, Umm Ghaylān vint à lui, croyant que Ḍirār était son frère. ʿUmar lui dit : je ne suis son frère que dans l''islam, mais je connais le bienfait que tu lui as accordé. Et il lui donna, comme à une voyageuse de passage. Ibn Hishām dit : Ḍirār ibn al-Khaṭṭāb avait rejoint ʿUmar ibn al-Khaṭṭāb le jour d''Uḥud et s''était mis à le frapper du plat de la lance en disant : sauve-toi, ô Ibn al-Khaṭṭāb, je ne te tuerai pas. ʿUmar lui en était reconnaissant après son entrée dans l''islam, qu''Allah les agrée tous deux.'
+      en: 'Ibn Ishaq said: there was for the Banu Uzayhir no revenge that we know of, until Islam parted the people. But Dirar ibn al-Khattab ibn Mirdas al-Aslami went out with a group of Quraysh to the land of Daws. They stayed with a woman called Umm Ghaylan, a freedwoman of Daws, who used to comb the women''s hair and prepare the brides. Daws wanted to kill them for Abu Uzayhir, but Umm Ghaylan stood up before him, with women who were with her, until she protected them. As-Suhayli said: it is said that she put him between her shift and her body.
+
+
+        Ibn Hisham said: in the days of ''Umar ibn al-Khattab, Umm Ghaylan came to him, thinking that Dirar was his brother. ''Umar said to her: I am his brother only in Islam, but I know your kindness to him. And he gave to her as to a wayfarer. Ibn Hisham said: Dirar ibn al-Khattab had caught up with ''Umar ibn al-Khattab on the day of Uhud and began striking him with the flat of the spear, saying: save yourself, O Ibn al-Khattab, I will not kill you. ''Umar used to acknowledge that to him after he embraced Islam, may Allah be pleased with them both.'
+      id: 'Ibnu Ishaq berkata: tidak ada pembalasan bagi Bani Uzaihir yang kami ketahui, hingga Islam memisahkan antara manusia. Hanya saja Dhirar bin al-Khaththab bin Mirdas al-Aslami pergi bersama sekelompok orang Quraisy ke negeri Daus. Mereka singgah pada seorang perempuan bernama Ummu Ghailan, maula Daus, yang biasa menyisir para perempuan dan mempersiapkan pengantin. Daus ingin membunuh mereka karena Abu Uzaihir, tetapi Ummu Ghailan berdiri melindunginya bersama beberapa perempuan yang ada padanya hingga ia melindungi mereka. As-Suhaili berkata: dikatakan bahwa ia memasukkannya di antara baju dan badannya.
+
+
+        Ibnu Hisyam berkata: pada masa ''Umar bin al-Khaththab, Ummu Ghailan datang kepadanya karena mengira Dhirar saudaranya. ''Umar berkata kepadanya: aku saudaranya hanya dalam Islam, dan aku tahu jasamu kepadanya. Lalu ia memberinya sebagai seorang musafir. Ibnu Hisyam berkata: Dhirar bin al-Khaththab telah menyusul ''Umar bin al-Khaththab pada hari Uhud lalu memukulnya dengan sisi tombak seraya berkata: selamatkanlah dirimu, wahai Ibnu al-Khaththab, aku tidak akan membunuhmu. ''Umar mengenang jasanya itu sesudah ia masuk Islam, semoga Allah meridai keduanya.'
+  quiz:
+  - block: 0
+    question:
+      ar: كم وصية أوصى بها الوليد بنيه؟
+      fr: Combien de choses al-Walīd recommanda-t-il à ses fils ?
+      en: How many things did al-Walid charge his sons with?
+      id: Berapa hal yang diwasiatkan al-Walid kepada putra-putranya?
+    options:
+      ar:
+      - ثلاثا
+      - واحدة
+      - خمسا
+      - سبعا
+      fr:
+      - Trois
+      - Une
+      - Cinq
+      - Sept
+      en:
+      - Three
+      - One
+      - Five
+      - Seven
+      id:
+      - Tiga
+      - Satu
+      - Lima
+      - Tujuh
+  - block: 1
+    question:
+      ar: لماذا لام أبو سفيان ابنه يزيد؟
+      fr: Pourquoi Abū Sufyān blâma-t-il son fils Yazīd ?
+      en: Why did Abu Sufyan blame his son Yazid?
+      id: Mengapa Abu Sufyan mencela putranya Yazid?
+    options:
+      ar:
+      - كاد يجعل قريشا يقتل بعضها بعضا
+      - أسلم سرا
+      - باع سلاحه
+      - هجا حسان بن ثابت
+      fr:
+      - Il avait failli faire s'entretuer Quraysh
+      - Il avait embrassé l'islam en secret
+      - Il avait vendu ses armes
+      - Il avait raillé Ḥassān ibn Thābit
+      en:
+      - He had nearly made Quraysh kill one another
+      - He had embraced Islam in secret
+      - He had sold his weapons
+      - He had lampooned Hassan ibn Thabit
+      id:
+      - Ia hampir membuat Quraisy saling membunuh
+      - Ia masuk Islam diam-diam
+      - Ia menjual senjatanya
+      - Ia mengejek Hassan bin Tsabit
+  - block: 2
+    question:
+      ar: من حمت ضرار بن الخطاب من دوس؟
+      fr: Qui protégea Ḍirār ibn al-Khaṭṭāb de Daws ?
+      en: Who protected Dirar ibn al-Khattab from Daws?
+      id: Siapa yang melindungi Dhirar bin al-Khaththab dari Daus?
+    options:
+      ar:
+      - أم غيلان
+      - هند بنت عتبة
+      - أم سلمة
+      - سودة بنت زمعة
+      fr:
+      - Umm Ghaylān
+      - Hind bint ʿUtba
+      - Umm Salama
+      - Sawda bint Zamʿa
+      en:
+      - Umm Ghaylan
+      - Hind bint 'Utba
+      - Umm Salama
+      - Sawda bint Zam'a
+      id:
+      - Ummu Ghailan
+      - Hindun binti 'Utbah
+      - Ummu Salamah
+      - Saudah binti Zam'ah
+- id: tufayl.09
+  title:
+    ar: سنة الجوع
+    fr: Sept années comme celles de Yūsuf
+    en: Seven years like those of Yusuf
+    id: Tujuh tahun seperti tahun-tahun Yusuf
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 107
+    quran_refs:
+    - '44:15'
+    text_ar: '§فصل§ وذكر البيهقي هاهنا دعاء النبي ﷺ على قريش حين استعصت عليه بسبع مثل سبع يوسف وأورد ما أخرجاه في الصحيحين من طريق الأعمش عن مسلم بن صبيح عن مسروق عن ابن مسعود. قال: خمس مضين، اللزام [حاشية: اللزام: هو يوم بدر ذكر ذلك في النهاية.] والروم، والدخان، والبطشة، والقمر. وفي رواية عن ابن مسعود. قال: إن قريشا، لما استعصت على رسول الله ﷺ وأبطئوا عن الإسلام. قال: «اللهمّ أعنى عليهم بسبع كسبع يوسف» قال فاصابتهم سنة حتى فحصت كل شيء، حتى أكلوا الجيف والميتة وحتى أن أحدهم كان يرى ما بينه وبين السماء كهيئة الدخان من الجوع. ثم دعا فكشف الله عنهم، ثم قرأ عبد الله هذه الآية ﴿إِنّا كاشِفُوا الْعَذابِ قَلِيلاً إِنَّكُمْ عائِدُونَ﴾ قال فعادوا فكفروا فاخروا إلى يوم القيامة - أو قال فاخروا إلى يوم بدر - قال عبد الله: إن ذلك لو كان يوم القيامة كان لا يكشف عنهم (يوم نبطش البطشة الكبرى انا منتقمون) قال: يوم بدر.'
+    text:
+      fr: '§Section§
+
+
+        Al-Bayhaqī mentionne ici l''invocation du Prophète ﷺ contre Quraysh, quand elle lui résista, pour qu''elle soit frappée de sept années semblables aux sept de Yūsuf. Il cite ce que les deux ont rapporté dans les deux Ṣaḥīḥ, d''Ibn Masʿūd, qui dit : cinq signes sont passés, le « lizām » [note de l''édition : le lizām est le jour de Badr, cela est dit dans an-Nihāya], les Byzantins, la fumée, le coup et la lune.
+
+
+        Dans une version, Ibn Masʿūd dit : quand Quraysh résista au Messager d''Allah ﷺ et tarda à venir à l''islam, il dit : « Ô Allah, aide-moi contre eux par sept années comme les sept de Yūsuf. » Une année de disette les frappa, qui fouilla [lire : emporta] toute chose, au point qu''ils mangèrent les charognes et les bêtes mortes, et que l''un d''eux voyait entre lui et le ciel comme une fumée, à cause de la faim. Puis il invoqua Allah, et Allah les en délivra. ʿAbd Allāh récita alors ce verset : {Nous écartons le châtiment un peu, et vous allez recommencer} Il dit : ils recommencèrent et mécrurent, et ils furent repoussés jusqu''au jour de la Résurrection, ou il dit : repoussés jusqu''au jour de Badr. ʿAbd Allāh dit : si c''était le jour de la Résurrection, cela ne serait pas écarté d''eux. {Le jour où Nous porterons le coup suprême, Nous Nous vengerons.} Il dit : c''est le jour de Badr.'
+      en: '§Section§
+
+
+        Al-Bayhaqi mentions here the prayer of the Prophet ﷺ against Quraysh, when they defied him, for seven years like the seven of Yusuf. He cites what the two reported in the two Sahihs, from Ibn Mas''ud, who said: five have passed, the "lizam" [note from the edition: the lizam is the day of Badr, that is stated in an-Nihaya], the Byzantines, the smoke, the blow and the moon.
+
+
+        In one version Ibn Mas''ud said: when Quraysh defied the Messenger of Allah ﷺ and were slow to come to Islam, he said: "O Allah, help me against them with seven like the seven of Yusuf." A year of drought struck them that searched out [read: swept away] everything, until they ate carcasses and dead animals, and until one of them would see between himself and the sky something like smoke, from hunger. Then he prayed, and Allah relieved them. Then ''Abd Allah recited this verse: {We are lifting the punishment a little; you will surely go back} He said: they went back and disbelieved, and they were put off until the Day of Resurrection, or he said: put off until the day of Badr. ''Abd Allah said: had that been the Day of Resurrection, it would not be lifted from them. {The day We strike the greatest blow, We will take vengeance.} He said: the day of Badr.'
+      id: '§Pasal§
+
+
+        Al-Baihaqi menyebutkan di sini doa Nabi ﷺ atas Quraisy ketika mereka membangkang terhadapnya, dengan tujuh tahun seperti tujuh tahun Yusuf. Ia mengutip apa yang diriwayatkan keduanya dalam kedua ash-Shahih, dari Ibnu Mas''ud, yang berkata: lima telah berlalu, "lizam" [catatan edisi: lizam adalah hari Badar, disebutkan dalam an-Nihayah], bangsa Romawi, asap, hantaman, dan bulan.
+
+
+        Dalam satu riwayat Ibnu Mas''ud berkata: ketika Quraisy membangkang terhadap Rasulullah ﷺ dan lambat masuk Islam, beliau bersabda: "Ya Allah, tolonglah aku terhadap mereka dengan tujuh seperti tujuh tahun Yusuf." Mereka pun ditimpa tahun paceklik yang menggali [baca: menghabiskan] segala sesuatu, hingga mereka makan bangkai dan hewan mati, dan hingga seseorang dari mereka melihat antara dirinya dan langit seperti asap karena lapar. Kemudian beliau berdoa, lalu Allah menghilangkannya dari mereka. Kemudian ''Abdullah membaca ayat ini: {Sungguh Kami menyingkapkan azab itu sebentar, dan kalian pasti kembali lagi} Ia berkata: mereka kembali kafir, lalu ditangguhkan hingga hari Kiamat, atau ia berkata: ditangguhkan hingga hari Badar. ''Abdullah berkata: seandainya itu hari Kiamat, tentu tidak dihilangkan dari mereka. {Pada hari Kami menghantam dengan hantaman yang terbesar, Kami membalas.} Ia berkata: hari Badar.'
+  - kind: text
+    folded: false
+    page: 107
+    quran_refs:
+    - '44:15'
+    text_ar: 'وفي رواية عنه. قال: لما رأى رسول الله ﷺ من الناس إدبارا. قال: «اللهمّ سبع كسبع يوسف» فاخذتهم سنة حتى أكلوا الميتة والجلود والعظام. فجاءه أبو سفيان وناس من أهل مكة فقالوا: يا محمد إنك تزعم أنك بعثت رحمة وأن قومك قد هلكوا، فادع الله لهم. فدعا رسول الله ﷺ فسقوا الغيث، فأطبقت عليهم سبعا فشكا الناس كثرة المطر. فقال: «اللهمّ حوالينا ولا علينا» فانجذب السحاب عن رأسه فسقى الناس حولهم، قال لقد مضت آية الدخان - وهو الجوع الّذي أصابهم - وذلك قوله ﴿إِنّا كاشِفُوا الْعَذابِ قَلِيلاً إِنَّكُمْ عائِدُونَ﴾ وآية الروم، والبطشة الكبرى، وانشقاق القمر، وذلك كله يوم بدر. قال البيهقي: يريد - والله أعلم - البطشة الكبرى والدخان وآية اللزام كلها حصلت ببدر.'
+    text:
+      fr: 'Dans une autre version, il dit : quand le Messager d''Allah ﷺ vit que les gens se détournaient, il dit : « Ô Allah, sept années comme les sept de Yūsuf ! » Une disette les saisit, au point qu''ils mangèrent les bêtes mortes, les peaux et les os. Abū Sufyān et des gens de La Mecque vinrent à lui et dirent : ô Muḥammad, tu affirmes avoir été envoyé comme une miséricorde, et ton peuple périt. Invoque Allah pour eux. Le Messager d''Allah ﷺ invoqua Allah, et la pluie leur fut donnée. Elle les couvrit pendant sept jours, et les gens se plaignirent de l''abondance de la pluie. Il dit : « Ô Allah, autour de nous et non sur nous ! » Les nuages s''écartèrent de sa tête, et les gens d''alentour reçurent la pluie.
+
+
+        Il dit : ainsi est passé le signe de la fumée, qui est la faim qui les frappa, et c''est Sa parole : {Nous écartons le châtiment un peu, et vous allez recommencer} Et sont passés le signe des Byzantins, le coup suprême et la fente de la lune, et tout cela le jour de Badr. Al-Bayhaqī dit : il veut dire, et Allah sait mieux, que le coup suprême, la fumée et le signe du lizām eurent tous lieu à Badr.'
+      en: 'In another version from him, he said: when the Messenger of Allah ﷺ saw people turning away, he said: "O Allah, seven like the seven of Yusuf!" A year of drought seized them until they ate dead animals, hides and bones. Abu Sufyan and some people of Mecca came to him and said: O Muhammad, you claim that you were sent as a mercy, and your people have perished. So pray to Allah for them. The Messenger of Allah ﷺ prayed, and they were given rain. It covered them for seven days, and people complained of the abundance of rain. He said: "O Allah, around us and not upon us!" The clouds drew away from over his head, and the people around them were given rain.
+
+
+        He said: so the sign of the smoke has passed, which is the hunger that struck them, and that is His saying: {We are lifting the punishment a little; you will surely go back} And the sign of the Byzantines, the greatest blow and the splitting of the moon, and all of that was on the day of Badr. Al-Bayhaqi said: he means, and Allah knows best, that the greatest blow, the smoke and the sign of the lizam all took place at Badr.'
+      id: 'Dalam riwayat lain darinya, ia berkata: ketika Rasulullah ﷺ melihat orang-orang berpaling, beliau bersabda: "Ya Allah, tujuh seperti tujuh tahun Yusuf!" Mereka pun ditimpa paceklik hingga makan bangkai, kulit, dan tulang. Abu Sufyan dan beberapa orang Makkah datang kepadanya dan berkata: wahai Muhammad, engkau menyatakan bahwa engkau diutus sebagai rahmat, sedang kaummu telah binasa. Berdoalah kepada Allah untuk mereka. Rasulullah ﷺ berdoa, lalu mereka diberi hujan. Hujan itu meliputi mereka selama tujuh hari, dan orang-orang mengeluhkan banyaknya hujan. Beliau bersabda: "Ya Allah, di sekitar kami dan bukan atas kami!" Awan pun menyingkir dari atas kepalanya, dan orang-orang di sekitar mereka diberi hujan.
+
+
+        Ia berkata: maka telah berlalu tanda asap, yaitu lapar yang menimpa mereka, dan itulah firman-Nya: {Sungguh Kami menyingkapkan azab itu sebentar, dan kalian pasti kembali lagi} Juga tanda bangsa Romawi, hantaman yang terbesar, dan terbelahnya bulan, dan semua itu pada hari Badar. Al-Baihaqi berkata: maksudnya, dan Allah lebih mengetahui, hantaman yang terbesar, asap, dan tanda lizam semuanya terjadi di Badar.'
+  - kind: chain
+    folded: true
+    page: 107
+    quran_refs:
+    - 23:76
+    text_ar: 'قال وقد أشار البخاري إلى هذه الرواية ثم أورد من طريق عبد الرزاق عن معمر عن أيوب عن عكرمة عن ابن عباس. قال جاء: أبو سفيان إلى رسول الله ﷺ يستغيث من الجوع لأنهم لم يجدوا شيئا حتى أكلوا العهن، فانزل الله تعالى ﴿وَلَقَدْ أَخَذْناهُمْ بِالْعَذابِ فَمَا اِسْتَكانُوا لِرَبِّهِمْ وَما يَتَضَرَّعُونَ﴾ قال فدعا رسول الله ﷺ حتى فرج الله عنهم. ثم قال الحافظ البيهقي: وقد روى في قصة أبى سفيان ما دل على أن ذلك بعد الهجرة، ولعله كان مرتين والله أعلم.'
+    text:
+      fr: 'Il dit : al-Bukhārī a fait allusion à cette version. Puis il cite, avec sa chaîne, qu''Ibn ʿAbbās dit : Abū Sufyān vint au Messager d''Allah ﷺ lui demander secours contre la faim, car ils ne trouvaient plus rien, au point qu''ils mangèrent la laine teinte. Allah le Très-Haut fit alors descendre : {Nous les avons saisis par le châtiment, mais ils ne se sont pas soumis à leur Seigneur et ne L''implorent pas humblement} Il dit : le Messager d''Allah ﷺ invoqua Allah, jusqu''à ce qu''Allah les soulage. Puis al-Ḥāfiẓ al-Bayhaqī dit : on a rapporté, dans l''histoire d''Abū Sufyān, de quoi indiquer que cela eut lieu après l''Hégire. Peut-être cela arriva-t-il deux fois, et Allah sait mieux.'
+      en: 'He said: al-Bukhari has alluded to this version. Then he cited, with his chain, that Ibn ''Abbas said: Abu Sufyan came to the Messenger of Allah ﷺ seeking help from the hunger, because they could find nothing, until they ate dyed wool. So Allah the Exalted sent down: {We seized them with punishment, but they did not yield to their Lord, nor do they humbly implore} He said: the Messenger of Allah ﷺ prayed until Allah relieved them. Then al-Hafiz al-Bayhaqi said: there has been reported, in the story of Abu Sufyan, something that shows that this was after the Hijra. Perhaps it happened twice, and Allah knows best.'
+      id: 'Ia berkata: al-Bukhari telah mengisyaratkan riwayat ini. Kemudian ia mengutip, dengan sanadnya, bahwa Ibnu ''Abbas berkata: Abu Sufyan datang kepada Rasulullah ﷺ meminta pertolongan dari kelaparan, karena mereka tidak menemukan apa pun hingga makan bulu yang dicelup. Maka Allah Ta''ala menurunkan: {Sungguh Kami telah menimpakan azab kepada mereka, tetapi mereka tidak tunduk kepada Tuhan mereka dan tidak memohon dengan merendahkan diri} Ia berkata: Rasulullah ﷺ berdoa hingga Allah melapangkan mereka. Kemudian al-Hafizh al-Baihaqi berkata: telah diriwayatkan dalam kisah Abu Sufyan apa yang menunjukkan bahwa itu sesudah Hijrah. Mungkin terjadi dua kali, dan Allah lebih mengetahui.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا كان أحدهم يرى بينه وبين السماء من الجوع؟
+      fr: Que voyaient-ils entre eux et le ciel, à cause de la faim ?
+      en: What did they see between themselves and the sky from hunger?
+      id: Apa yang mereka lihat antara mereka dan langit karena lapar?
+    options:
+      ar:
+      - كهيئة الدخان
+      - نارا مشتعلة
+      - طيورا بيضاء
+      - نجوما في النهار
+      fr:
+      - Comme une fumée
+      - Un feu ardent
+      - Des oiseaux blancs
+      - Des étoiles en plein jour
+      en:
+      - Something like smoke
+      - A blazing fire
+      - White birds
+      - Stars by day
+      id:
+      - Seperti asap
+      - Api menyala
+      - Burung-burung putih
+      - Bintang di siang hari
+  - block: 1
+    question:
+      ar: من جاء يطلب من النبي ﷺ أن يدعو لقومه؟
+      fr: Qui vint demander au Prophète ﷺ d'invoquer Allah pour son peuple ?
+      en: Who came to ask the Prophet ﷺ to pray for his people?
+      id: Siapa yang datang meminta Nabi ﷺ berdoa untuk kaumnya?
+    options:
+      ar:
+      - أبو سفيان وناس من مكة
+      - النجاشي
+      - ركانة
+      - بنو هاشم وحدهم
+      fr:
+      - Abū Sufyān et des gens de La Mecque
+      - Le Négus
+      - Rukāna
+      - Les seuls Banū Hāshim
+      en:
+      - Abu Sufyan and some people of Mecca
+      - The Negus
+      - Rukana
+      - The Banu Hashim alone
+      id:
+      - Abu Sufyan dan beberapa orang Makkah
+      - Najasyi
+      - Rukanah
+      - Hanya Bani Hasyim
+  - block: 1
+    question:
+      ar: بماذا دعا لما كثر المطر؟
+      fr: Que dit-il quand la pluie fut trop abondante ?
+      en: What did he say when the rain became too much?
+      id: Apa doanya ketika hujan terlalu banyak?
+    options:
+      ar:
+      - اللهم حوالينا ولا علينا
+      - اللهم زدنا
+      - اللهم سبع كسبع يوسف
+      - لم يدع بشيء
+      fr:
+      - Ô Allah, autour de nous et non sur nous
+      - Ô Allah, donne-nous plus
+      - Ô Allah, sept années comme celles de Yūsuf
+      - Il ne dit rien
+      en:
+      - O Allah, around us and not upon us
+      - O Allah, give us more
+      - O Allah, seven like the seven of Yusuf
+      - He said nothing
+      id:
+      - Ya Allah, di sekitar kami dan bukan atas kami
+      - Ya Allah, tambahkanlah
+      - Ya Allah, tujuh seperti tujuh tahun Yusuf
+      - Beliau tidak berdoa
+- id: tufayl.10
+  title:
+    ar: غلبت الروم
+    fr: Le pari sur les Byzantins
+    en: The wager on the Byzantines
+    id: Taruhan tentang bangsa Romawi
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 108
+    quran_refs:
+    - 30:1-5
+    text_ar: '§فصل§ ثم أورد البيهقي قصة فارس والروم ونزول قوله تعالى ﴿الم * غُلِبَتِ الرُّومُ * فِي أَدْنَى الْأَرْضِ وَهُمْ مِنْ بَعْدِ غَلَبِهِمْ سَيَغْلِبُونَ * فِي بِضْعِ سِنِينَ، لِلّهِ الْأَمْرُ مِنْ قَبْلُ وَمِنْ بَعْدُ وَيَوْمَئِذٍ يَفْرَحُ الْمُؤْمِنُونَ * بِنَصْرِ اللهِ يَنْصُرُ مَنْ يَشاءُ وَهُوَ الْعَزِيزُ الرَّحِيمُ﴾. ثم روى من طريق سفيان الثوري عن حبيب بن أبى عمرو عن سعيد بن جبير عن ابن عباس. قال: كان المسلمون يحبون ان يظهر الروم على فارس لانهم أهل كتاب، وكان المشركون يحبون أن تظهر فارس على الروم لانهم أهل أوثان، فذكر ذلك المسلمون لأبي بكر فذكره أبو بكر للنّبيّ ﷺ فقال: «أما أنهم سيظهرون» فذكر أبو بكر ذلك للمشركين فقالوا: اجعل بيننا وبينك أجلا إن ظهروا كان لك كذا وكذا، وإن ظهرنا كان لنا كذا وكذا فذكر ذلك أبو بكر للنّبيّ ﷺ فقال: «ألا جعلته أداة». قال دون العشر فظهرت الروم بعد ذلك.'
+    text:
+      fr: '§Section§
+
+
+        Puis al-Bayhaqī cite l''histoire des Perses et des Byzantins et la descente de la parole du Très-Haut : {Alif, Lām, Mīm. Les Byzantins ont été vaincus dans la terre la plus proche, et après leur défaite ils vaincront dans quelques années. À Allah appartient l''affaire, avant et après, et ce jour-là les croyants se réjouiront du secours d''Allah. Il secourt qui Il veut, et Il est le Puissant, le Très Miséricordieux} Il rapporte ensuite, avec sa chaîne, qu''Ibn ʿAbbās dit : les musulmans aimaient que les Byzantins l''emportent sur les Perses, parce qu''ils étaient des gens du Livre, et les associateurs aimaient que les Perses l''emportent sur les Byzantins, parce qu''ils étaient des gens d''idoles. Les musulmans le dirent à Abū Bakr, et Abū Bakr le dit au Prophète ﷺ. Il dit : « Certes, ils l''emporteront. » Abū Bakr le dit aux associateurs. Ils dirent : fixe entre nous et toi un terme. S''ils l''emportent, tu auras tant et tant, et si nous l''emportons, nous aurons tant et tant. Abū Bakr le dit au Prophète ﷺ. Il dit : « Que n''en as-tu fait un outil [lire : que ne l''as-tu fixé en deçà] ? » Il dit : moins de dix. Et les Byzantins l''emportèrent après cela.'
+      en: '§Section§
+
+
+        Then al-Bayhaqi cites the story of the Persians and the Byzantines and the coming down of the Exalted''s saying: {Alif, Lam, Mim. The Byzantines have been defeated in the nearest land, and after their defeat they will be victorious within a few years. To Allah belongs the matter before and after, and on that day the believers will rejoice at the help of Allah. He helps whom He wills, and He is the Mighty, the Ever-Merciful} He then reported, with his chain, that Ibn ''Abbas said: the Muslims liked the Byzantines to prevail over the Persians, because they were people of a Book, and the idolaters liked the Persians to prevail over the Byzantines, because they were people of idols. The Muslims mentioned that to Abu Bakr, and Abu Bakr mentioned it to the Prophet ﷺ. He said: "Indeed they will prevail." Abu Bakr mentioned that to the idolaters. They said: set a term between us and you. If they prevail, you shall have such and such, and if we prevail, we shall have such and such. Abu Bakr mentioned that to the Prophet ﷺ. He said: "Why did you not make it a tool [read: set it at less]?" He said: less than ten. And the Byzantines prevailed after that.'
+      id: '§Pasal§
+
+
+        Kemudian al-Baihaqi mengutip kisah Persia dan Romawi serta turunnya firman Allah Ta''ala: {Alif, Lam, Mim. Bangsa Romawi telah dikalahkan di negeri yang terdekat, dan sesudah kekalahan itu mereka akan menang dalam beberapa tahun. Milik Allah urusan itu sebelum dan sesudahnya, dan pada hari itu orang-orang beriman bergembira karena pertolongan Allah. Dia menolong siapa yang Dia kehendaki, dan Dia Mahaperkasa, Maha Penyayang} Ia lalu meriwayatkan, dengan sanadnya, bahwa Ibnu ''Abbas berkata: kaum muslimin suka jika Romawi menang atas Persia, karena mereka ahli Kitab, dan kaum musyrik suka jika Persia menang atas Romawi, karena mereka penyembah berhala. Kaum muslimin menyebutkan itu kepada Abu Bakar, dan Abu Bakar menyebutkannya kepada Nabi ﷺ. Beliau bersabda: "Sungguh mereka akan menang." Abu Bakar menyebutkan itu kepada kaum musyrik. Mereka berkata: tetapkanlah batas waktu antara kami dan engkau. Jika mereka menang, engkau mendapat sekian dan sekian, dan jika kami menang, kami mendapat sekian dan sekian. Abu Bakar menyebutkan itu kepada Nabi ﷺ. Beliau bersabda: "Mengapa tidak engkau jadikan alat [baca: mengapa tidak engkau tetapkan di bawah itu]?" Ia berkata: kurang dari sepuluh. Dan Romawi menang sesudah itu.'
+  - kind: text
+    folded: false
+    page: 108
+    quran_refs: []
+    text_ar: 'وقد أوردنا طرق هذا الحديث في التفسير وذكرنا أن المباحث - أي المراهن - لأبي بكر أمية ابن خلف وأن الرهن كان على خمس قلائص، وأنه كان إلى مدة، فزاد فيها الصديق عن أمر رسول الله ﷺ وفي الرهن. وأن غلبة الروم على فارس كان يوم بدر - أو كان يوم الحديبيّة - فالله أعلم. ثم روى من طريق الوليد بن مسلم حدثنا أسيد الكلابي أنه سمع العلاء بن الزبير الكلابي يحدث عن أبيه. قال: رأيت غلبة فارس الروم، ثم رأيت غلبة الروم فارس، ثم رأيت غلبة المسلمين فارس والروم وظهورهم على الشام والعراق، كل ذلك في خمس عشرة سنة.'
+    text:
+      fr: 'Nous avons cité les voies de ce hadith dans le Tafsīr. Nous y avons mentionné que celui qui débattit avec Abū Bakr, c''est-à-dire celui qui paria, fut Umayya ibn Khalaf, que l''enjeu était de cinq jeunes chamelles et qu''il y avait un terme. Aṣ-Ṣiddīq y ajouta, sur l''ordre du Messager d''Allah ﷺ, et augmenta l''enjeu. La victoire des Byzantins sur les Perses eut lieu le jour de Badr, ou le jour d''al-Ḥudaybiya, et Allah sait mieux.
+
+
+        Puis il rapporte, avec sa chaîne, qu''al-ʿAlāʾ ibn az-Zubayr al-Kilābī rapportait de son père : j''ai vu la victoire des Perses sur les Byzantins, puis j''ai vu la victoire des Byzantins sur les Perses, puis j''ai vu la victoire des musulmans sur les Perses et les Byzantins, et leur domination sur le Shām et l''Irak, tout cela en quinze ans.'
+      en: 'We have cited the ways of this hadith in the Tafsir. We mentioned there that the one who disputed with Abu Bakr, that is, who wagered, was Umayya ibn Khalaf, that the stake was five young she-camels and that it was for a term. As-Siddiq added to it, by the command of the Messenger of Allah ﷺ, and to the stake. The victory of the Byzantines over the Persians was on the day of Badr, or it was on the day of al-Hudaybiya, and Allah knows best.
+
+
+        Then he reported, with his chain, that al-''Ala'' ibn az-Zubayr al-Kilabi related from his father: I saw the victory of the Persians over the Byzantines, then I saw the victory of the Byzantines over the Persians, then I saw the victory of the Muslims over the Persians and the Byzantines, and their dominance over Sham and Iraq, all of that in fifteen years.'
+      id: 'Kami telah mengutip jalan-jalan hadis ini dalam Tafsir. Kami menyebutkan di sana bahwa yang berdebat dengan Abu Bakar, yaitu yang bertaruh, adalah Umayyah bin Khalaf, bahwa taruhannya lima unta betina muda, dan bahwa itu untuk suatu jangka waktu. Ash-Shiddiq menambah jangka itu atas perintah Rasulullah ﷺ, dan juga taruhannya. Kemenangan Romawi atas Persia terjadi pada hari Badar, atau pada hari al-Hudaibiyah, dan Allah lebih mengetahui.
+
+
+        Kemudian ia meriwayatkan, dengan sanadnya, bahwa al-''Ala'' bin az-Zubair al-Kilabi bercerita dari ayahnya: aku melihat kemenangan Persia atas Romawi, kemudian aku melihat kemenangan Romawi atas Persia, kemudian aku melihat kemenangan kaum muslimin atas Persia dan Romawi serta kekuasaan mereka atas Syam dan Irak, semua itu dalam lima belas tahun.'
+  quiz:
+  - block: 0
+    question:
+      ar: لماذا أحب المسلمون أن تغلب الروم؟
+      fr: Pourquoi les musulmans aimaient-ils que les Byzantins l'emportent ?
+      en: Why did the Muslims like the Byzantines to prevail?
+      id: Mengapa kaum muslimin suka jika Romawi menang?
+    options:
+      ar:
+      - لأنهم أهل كتاب
+      - لأنهم جيران مكة
+      - لأنهم أسلموا
+      - لأنهم أغنياء
+      fr:
+      - Parce qu'ils étaient des gens du Livre
+      - Parce qu'ils étaient voisins de La Mecque
+      - Parce qu'ils avaient embrassé l'islam
+      - Parce qu'ils étaient riches
+      en:
+      - Because they were people of a Book
+      - Because they were neighbours of Mecca
+      - Because they had embraced Islam
+      - Because they were rich
+      id:
+      - Karena mereka ahli Kitab
+      - Karena mereka tetangga Makkah
+      - Karena mereka masuk Islam
+      - Karena mereka kaya
+  - block: 1
+    question:
+      ar: من راهن أبا بكر؟
+      fr: Qui paria contre Abū Bakr ?
+      en: Who wagered against Abu Bakr?
+      id: Siapa yang bertaruh melawan Abu Bakar?
+    options:
+      ar:
+      - أمية بن خلف
+      - أبو لهب
+      - العاص بن وائل
+      - أبو سفيان
+      fr:
+      - Umayya ibn Khalaf
+      - Abū Lahab
+      - al-ʿĀṣ ibn Wāʾil
+      - Abū Sufyān
+      en:
+      - Umayya ibn Khalaf
+      - Abu Lahab
+      - al-'As ibn Wa'il
+      - Abu Sufyan
+      id:
+      - Umayyah bin Khalaf
+      - Abu Lahab
+      - al-'Ash bin Wa'il
+      - Abu Sufyan
+  - block: 1
+    question:
+      ar: في كم سنة رأى الزبير الكلابي تلك الغلبات الثلاث؟
+      fr: En combien d'années le père d'al-ʿAlāʾ vit-il ces trois victoires ?
+      en: In how many years did the father of al-'Ala' see these three victories?
+      id: Dalam berapa tahun ayah al-'Ala' melihat ketiga kemenangan itu?
+    options:
+      ar:
+      - خمس عشرة سنة
+      - سنة واحدة
+      - أربعين سنة
+      - مئة سنة
+      fr:
+      - Quinze ans
+      - Un an
+      - Quarante ans
+      - Cent ans
+      en:
+      - Fifteen years
+      - One year
+      - Forty years
+      - A hundred years
+      id:
+      - Lima belas tahun
+      - Satu tahun
+      - Empat puluh tahun
+      - Seratus tahun
