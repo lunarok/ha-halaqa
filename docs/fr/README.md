@@ -1046,6 +1046,7 @@ vous avez lu. Chapitres disponibles :
 53. **Les Banū an-Naḍīr** (6 épisodes) : le rocher, le siège, la sourate al-Ḥashr, ʿAmr ibn Suʿdā.
 54. **Les Banū Liḥyān et Dhāt ar-Riqāʿ** (5 épisodes) : la prière de la peur, Ghawrath, les deux veilleurs, le chameau de Jābir.
 55. **Badr du rendez-vous et la fin de l'an 4** (3 épisodes) : Abū Sufyān ne vient pas, la naissance d'al-Ḥusayn, Umm Salama.
+56. **Le Fossé, on creuse** (7 épisodes) : Dūmat al-Jandal, la coalition, les chants, le repas de Jābir, le rocher et les trois éclairs.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
