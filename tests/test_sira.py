@@ -39,7 +39,7 @@ CHAPTERS = {
     "deroute": 7, "blessures": 8, "finuhud": 9, "martyrs": 8, "hamra": 7, "poemes": 6, "raji": 8, "maouna": 7, "nadir": 6, "riqa": 5, "annee4": 3,
     "khandaq": 7, "siege": 10, "qurayza": 5, "saad": 3, "poemesfosse": 4, "abirafi": 3,
     "najashi2": 3, "zaynabjahsh": 3, "an6": 4, "mustaliq": 4,
-    "ifk": 4}
+    "ifk": 4, "hudaybiya": 8}
 
 
 @pytest.fixture(scope="module")

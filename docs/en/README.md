@@ -1035,6 +1035,7 @@ available:
 64. **The beginning of the year 6 and Dhu Qarad** (4 episodes): the Banu Lihyan, Salama ibn al-Akwa', the verses.
 65. **The expedition of the Banu al-Mustaliq** (4 episodes): al-Muraysi', the saying of Ibn Ubayy and his son, Juwayriya.
 66. **The slander against 'A'isha** (4 episodes): the necklace, the rumor, her innocence, Hassan and Safwan.
+67. **Al-Hudaybiya** (8 episodes): setting out, the she-camel, the envoys, the pledge under the tree, the treaty, Abu Jandal, the victory, the people of the tree.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

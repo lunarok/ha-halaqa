@@ -1045,6 +1045,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 64. **Awal tahun 6 dan Dzu Qarad** (4 episode): Bani Lihyan, Salamah bin al-Akwa', syair.
 65. **Perang Bani al-Mushthaliq** (4 episode): al-Muraisi', ucapan Ibnu Ubay dan putranya, Juwairiyah.
 66. **Berita bohong tentang 'Aisyah** (4 episode): kalung, desas-desus, kebersihannya, Hassan dan Shafwan.
+67. **Al-Hudaibiyah** (8 episode): keberangkatan, unta betina, para utusan, baiat di bawah pohon, perjanjian, Abu Jandal, kemenangan, orang-orang pohon.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
