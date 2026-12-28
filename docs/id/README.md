@@ -1023,6 +1023,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 42. **Awal tahun 3** (9 episode): Dzu Amarr, Bani Qainuqa', pasukan Zaid, Ka'b bin al-Asyraf.
 43. **Keberangkatan ke Uhud** (8 episode): mimpi Nabi ﷺ, musyawarah, para pemanah, pedang Abu Dujanah.
 44. **Hamzah, Mush'ab dan Hanzhalah** (5 episode): terbunuhnya Hamzah, keislaman Wahsyi, panji, yang dimandikan malaikat.
+45. **Kemunduran di Uhud** (7 episode): para pemanah meninggalkan pos, luka-luka, Abu Sufyan dan 'Umar, Thalhah, Sa'd.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

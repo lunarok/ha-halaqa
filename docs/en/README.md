@@ -1013,6 +1013,7 @@ available:
 42. **The start of year 3** (9 episodes): Dhu Amarr, the Banu Qaynuqa', the detachment of Zayd, Ka'b ibn al-Ashraf.
 43. **The march to Uhud** (8 episodes): the dream of the Prophet ﷺ, the consultation, the archers, the sword of Abu Dujana.
 44. **Hamza, Mus'ab and Hanzala** (5 episodes): the killing of Hamza, the Islam of Wahshi, the banner, the one washed by the angels.
+45. **The reverse at Uhud** (7 episodes): the archers leave their post, the wounds, Abu Sufyan and 'Umar, Talha, Sa'd.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
