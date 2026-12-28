@@ -1039,6 +1039,7 @@ available:
 68. **Al-Hudaybiya in al-Bukhari and the end of the year 6** (7 episodes): 'Urwa, the document, Umm Salama, Abu Basir, Surat al-Fath, the detachments, the letters to the kings.
 69. **Khaybar: the conquest** (7 episodes): setting out, 'Amir's song, the arrival at dawn, the banner, 'Ali and Marhab, the fighters.
 70. **Khaybar: Safiyya, the strongholds and the division** (8 episodes): the prohibitions, hunger, the marriage to Safiyya, the agreement, Ibn Rawaha, the shares, Fadak and the inheritance.
+71. **Khaybar: Ja'far, the poisoned sheep and the return** (8 episodes): the women, the people of the ship, Aban, Bishr, Abu Ayyub, the sleep before dawn, the martyrs.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

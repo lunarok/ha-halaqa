@@ -1061,6 +1061,7 @@ vous avez lu. Chapitres disponibles :
 68. **Al-Ḥudaybiya chez al-Bukhārī et la fin de l'an 6** (7 épisodes) : ʿUrwa, l'écrit, Umm Salama, Abū Baṣīr, la sourate al-Fatḥ, les détachements, les lettres aux rois.
 69. **Khaybar : la conquête** (7 épisodes) : le départ, le chant de ʿĀmir, l'arrivée à l'aube, l'étendard, ʿAlī et Marḥab, les combattants.
 70. **Khaybar : Ṣafiyya, les forteresses et le partage** (8 épisodes) : les interdits, la faim, le mariage avec Ṣafiyya, l'accord, Ibn Rawāḥa, les parts, Fadak et l'héritage.
+71. **Khaybar : Jaʿfar, la brebis empoisonnée et le retour** (8 épisodes) : les femmes, les gens du bateau, Abān, Bishr, Abū Ayyūb, le sommeil avant l'aube, les martyrs.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

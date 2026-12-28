@@ -1049,6 +1049,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 68. **Al-Hudaibiyah menurut al-Bukhari dan akhir tahun 6** (7 episode): 'Urwah, dokumen, Ummu Salamah, Abu Bashir, surah al-Fath, pasukan-pasukan, surat kepada para raja.
 69. **Khaibar: penaklukan** (7 episode): keberangkatan, nyanyian 'Amir, kedatangan saat fajar, panji, 'Ali dan Marhab, para pejuang.
 70. **Khaibar: Shafiyyah, benteng-benteng dan pembagian** (8 episode): larangan-larangan, kelaparan, pernikahan dengan Shafiyyah, perjanjian, Ibnu Rawahah, bagian-bagian, Fadak dan warisan.
+71. **Khaibar: Ja'far, kambing beracun dan kepulangan** (8 episode): para wanita, orang-orang kapal, Aban, Bisyr, Abu Ayyub, tidur sebelum fajar, para syuhada.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
