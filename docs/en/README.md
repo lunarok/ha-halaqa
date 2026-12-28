@@ -1036,6 +1036,7 @@ available:
 65. **The expedition of the Banu al-Mustaliq** (4 episodes): al-Muraysi', the saying of Ibn Ubayy and his son, Juwayriya.
 66. **The slander against 'A'isha** (4 episodes): the necklace, the rumor, her innocence, Hassan and Safwan.
 67. **Al-Hudaybiya** (8 episodes): setting out, the she-camel, the envoys, the pledge under the tree, the treaty, Abu Jandal, the victory, the people of the tree.
+68. **Al-Hudaybiya in al-Bukhari and the end of the year 6** (7 episodes): 'Urwa, the document, Umm Salama, Abu Basir, Surat al-Fath, the detachments, the letters to the kings.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
