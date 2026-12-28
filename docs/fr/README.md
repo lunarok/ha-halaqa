@@ -1099,6 +1099,7 @@ vous avez lu. Chapitres disponibles :
 106. **ʿAlī au Yémen** (6 épisodes) : Burayda, l'islam de Hamdān, les chameaux de l'aumône, l'or partagé, le jeune juge, la fosse au lion.
 107. **Le hajj d'adieu : le départ** (8 épisodes) : les noms de ce hajj, les quatre ʿumras, le départ de Médine, la selle usée, le chameau perdu, la vallée d'al-ʿAqīq, le parfum, les offrandes.
 108. **Le hajj d'adieu : l'entrée en sacralisation** (8 épisodes) : le lieu de la talbiya, la monture qui se dresse, hajj séparé, avec intervalle ou joint, les témoignages d'Anas, de Ḥafṣa et de ʿĀʾisha, la conciliation des récits.
+109. **Le hajj d'adieu : la talbiya et le récit de Jābir** (10 épisodes) : les mots de la talbiya, le long récit de Jābir, aṣ-Ṣafā et al-Marwa, Fāṭima et les offrandes, le discours de ʿArafa, de ʿArafa à Zamzam, l'entrée à La Mecque.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

@@ -1087,6 +1087,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 106. **'Ali di Yaman** (6 episode): Buraidah, keislaman Hamdan, unta sedekah, emas yang dibagi, hakim muda, lubang perangkap singa.
 107. **Haji wada': keberangkatan** (8 episode): nama-nama haji ini, empat umrah, keberangkatan dari Madinah, pelana usang, unta yang hilang, lembah al-'Aqiq, wewangian, hewan hadyu.
 108. **Haji wada': memasuki ihram** (8 episode): tempat talbiyah, tunggangan yang tegak, ifrad, tamattu' atau qiran, kesaksian Anas, Hafshah dan 'Aisyah, penggabungan riwayat-riwayat.
+109. **Haji wada': talbiyah dan kisah Jabir** (10 episode): kata-kata talbiyah, kisah panjang Jabir, Shafa dan Marwah, Fathimah dan hewan hadyu, khotbah 'Arafah, dari 'Arafah ke Zamzam, memasuki Makkah.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

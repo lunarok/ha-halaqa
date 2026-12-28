@@ -1077,6 +1077,7 @@ available:
 106. **'Ali in Yemen** (6 episodes): Burayda, the Islam of Hamdan, the camels of the alms, the gold divided, the young judge, the lion pit.
 107. **The farewell hajj: the departure** (8 episodes): the names of this hajj, the four 'umras, the departure from Medina, the worn-out saddle, the lost camel, the valley of al-'Aqiq, the perfume, the offerings.
 108. **The farewell hajj: entering the sacred state** (8 episodes): the place of the talbiya, the mount standing up, the separate hajj, the interval or the joined hajj, the testimony of Anas, Hafsa and 'A'isha, the reconciling of the reports.
+109. **The farewell hajj: the talbiya and the account of Jabir** (10 episodes): the words of the talbiya, the long account of Jabir, as-Safa and al-Marwa, Fatima and the offerings, the sermon at 'Arafa, from 'Arafa to Zamzam, the entry into Mecca.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
