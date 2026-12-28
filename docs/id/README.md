@@ -985,6 +985,8 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
     penangkapan Sa'd bin 'Ubadah, berhala 'Amr bin al-Jamuh.
 23. **Permulaan hijrah** (7 episode): Ummu Salamah, rumah Bani Jahsy, 'Umar dan 'Ayyasy, Shuhaib,
     pertemuan di Dar an-Nadwah, malam persekongkolan.
+24. **Gua Tsur** (6 episode): Abu Bakar menemani Nabi ﷺ, Asma', sarang laba-laba,
+    "dua orang yang Allah menjadi ketiganya".
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

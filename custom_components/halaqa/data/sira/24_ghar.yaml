@@ -1,0 +1,1003 @@
+format: halaqa-sira/1
+chapter:
+  id: ghar
+  order: 24
+  title:
+    ar: الهجرة وغار ثور
+    fr: La grotte de Thawr
+    en: The cave of Thawr
+    id: Gua Tsur
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 3, p. 177-184, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: ghar.01
+  title:
+    ar: الصحبة يا رسول الله
+    fr: « La compagnie, ô Messager d'Allah ? »
+    en: '"Companionship, O Messenger of Allah?"'
+    id: '"Menemanimu, wahai Rasulullah?"'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 177
+    quran_refs: []
+    text_ar: '§باب هجرة رسول الله ﷺ بنفسه الكريمة من مكة الى المدينة ومعه أبو بكر الصديق رضي الله عنه§ وذلك أول التاريخ الإسلامي كما اتفق عليه الصحابة في الدولة العمرية كما بيناه في سيرة عمر رضي الله عنه وعنهم أجمعين. قال البخاري حدثنا مطر بن الفضل ثنا روح ثنا هشام ثنا عكرمة عن ابن عباس. قال: بعث النبي ﷺ لأربعين ستة، فمكث فيها ثلاث عشرة يوحى اليه، ثم أمر بالهجرة فهاجر عشر سنين، ومات وهو ابن ثلاث وستين سنة. وقد كانت هجرته عليه السلام في شهر ربيع الأول سنة ثلاث عشرة من بعثته عليه السلام وذلك في يوم الاثنين كما رواه الامام احمد عن ابن عباس أنه قال: ولد نبيكم يوم الاثنين، وخرج من مكة يوم الاثنين، ونبئ يوم الاثنين، ودخل المدينة يوم الاثنين، وتوفى يوم الاثنين. قال محمد بن إسحاق: وكان أبو بكر حين استأذن رسول الله ﷺ في الهجرة فقال له: لا تعجل لعل الله أن يجعل لك صاحبا، قد طمع بأن يكون رسول الله ﷺ إنما يعنى نفسه، فابتاع راحلتين فحبسهما في داره يعلفهما اعدادا لذلك. قال الواقدي: اشتراهما بثمانمائة درهم.'
+    text:
+      fr: '§Chapitre : l''émigration du Messager d''Allah ﷺ, en sa noble personne, de La Mecque à Médine, avec Abū Bakr aṣ-Ṣiddīq, qu''Allah l''agrée§
+
+
+        C''est le début de la datation islamique, comme les compagnons s''accordèrent là-dessus sous le règne de ʿUmar, ainsi que nous l''avons exposé dans la vie de ʿUmar, qu''Allah l''agrée et les agrée tous. Al-Bukhārī rapporte, avec sa chaîne, qu''Ibn ʿAbbās dit : le Prophète ﷺ fut envoyé à quarante ans [le texte porte « sitta », lire : sana]. Il y demeura treize ans, recevant la révélation, puis reçut l''ordre d''émigrer et émigra dix ans. Il mourut à soixante-trois ans.
+
+
+        Son émigration, sur lui la paix, eut lieu au mois de Rabīʿ al-Awwal de l''an treize de sa mission, sur lui la paix, un lundi, comme l''imam Aḥmad l''a rapporté d''Ibn ʿAbbās, qui dit : votre Prophète naquit un lundi, sortit de La Mecque un lundi, reçut la prophétie un lundi, entra à Médine un lundi et mourut un lundi.
+
+
+        Muḥammad ibn Isḥāq dit : quand Abū Bakr avait demandé au Messager d''Allah ﷺ la permission d''émigrer et que celui-ci lui avait dit : « Ne te hâte pas, peut-être Allah te donnera-t-Il un compagnon », il avait espéré que le Messager d''Allah ﷺ parlait de lui-même. Il acheta donc deux montures et les garda dans sa maison, les nourrissant en préparation de cela. Al-Wāqidī dit : il les acheta huit cents dirhams.'
+      en: '§Chapter: the emigration of the Messenger of Allah ﷺ, in his noble person, from Mecca to Medina, and with him Abu Bakr as-Siddiq, may Allah be pleased with him§
+
+
+        That is the beginning of the Islamic dating, as the companions agreed on it in the reign of ''Umar, as we have explained in the life of ''Umar, may Allah be pleased with him and with them all. Al-Bukhari reported, with his chain, that Ibn ''Abbas said: the Prophet ﷺ was sent at forty years [the text has "sitta", read: sana]. He stayed there thirteen years, receiving revelation, then was commanded to emigrate and emigrated for ten years. He died at the age of sixty-three.
+
+
+        His emigration, peace be upon him, was in the month of Rabi'' al-Awwal of the thirteenth year of his mission, peace be upon him, on a Monday, as Imam Ahmad reported from Ibn ''Abbas, who said: your Prophet was born on a Monday, went out of Mecca on a Monday, was made a prophet on a Monday, entered Medina on a Monday and died on a Monday.
+
+
+        Muhammad ibn Ishaq said: when Abu Bakr had asked the Messenger of Allah ﷺ for permission to emigrate and he had said to him: "Do not hurry, perhaps Allah will give you a companion", he had hoped that the Messenger of Allah ﷺ meant himself. So he bought two mounts and kept them in his house, feeding them in preparation for that. Al-Waqidi said: he bought them for eight hundred dirhams.'
+      id: '§Bab: hijrah Rasulullah ﷺ dengan dirinya yang mulia dari Makkah ke Madinah, bersama Abu Bakar ash-Shiddiq, semoga Allah meridainya§
+
+
+        Itulah awal penanggalan Islam, sebagaimana disepakati para sahabat pada masa pemerintahan ''Umar, seperti telah kami jelaskan dalam riwayat hidup ''Umar, semoga Allah meridainya dan meridai mereka semua. Al-Bukhari meriwayatkan, dengan sanadnya, bahwa Ibnu ''Abbas berkata: Nabi ﷺ diutus pada usia empat puluh tahun [teks memuat "sittah", baca: sanah]. Beliau tinggal di sana tiga belas tahun menerima wahyu, kemudian diperintahkan berhijrah, lalu berhijrah sepuluh tahun. Beliau wafat pada usia enam puluh tiga tahun.
+
+
+        Hijrah beliau, salam atasnya, terjadi pada bulan Rabi''ul Awwal tahun ketiga belas dari pengutusannya, salam atasnya, pada hari Senin, sebagaimana diriwayatkan Imam Ahmad dari Ibnu ''Abbas, yang berkata: Nabi kalian lahir pada hari Senin, keluar dari Makkah pada hari Senin, diangkat menjadi nabi pada hari Senin, masuk Madinah pada hari Senin, dan wafat pada hari Senin.
+
+
+        Muhammad bin Ishaq berkata: ketika Abu Bakar meminta izin kepada Rasulullah ﷺ untuk berhijrah dan beliau berkata kepadanya: "Jangan tergesa-gesa, semoga Allah menjadikan bagimu seorang teman", ia berharap bahwa yang Rasulullah ﷺ maksud adalah dirinya sendiri. Maka ia membeli dua tunggangan dan menahannya di rumahnya, memberinya makan sebagai persiapan untuk itu. Al-Waqidi berkata: ia membelinya dengan delapan ratus dirham.'
+  - kind: text
+    folded: false
+    page: 178
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: فحدثني من لا أتهم عن عروة بن الزبير عن عائشة أم المؤمنين أنها قالت: كان لا يخطئ رسول الله ﷺ أن يأتى بيت أبى بكر أحد طرفي النهار، إما بكرة، وإما عشية. حتى إذا كان اليوم الّذي أذن الله فيه رسوله ﷺ في الهجرة والخروج من مكة من بين ظهري قومه أتانا رسول الله ﷺ بالهاجرة في ساعة كان لا يأتى فيها، قالت فلما رآه أبو بكر قال: ما جاء رسول الله ﷺ في هذه الساعة إلا لأمر حدث! قالت فلما دخل تأخر له أبو بكر عن سريره فجلس رسول الله ﷺ وليس عند رسول الله ﷺ [حاشية: كذا بالأصلين، والّذي في ابن هشام وليس عند أبى بكر إلا أنا وأختى، وهذا ما يقتضيه سياق الكلام.] أحد إلا أنا وأختى أسماء بنت أبى بكر، فقال رسول الله ﷺ: «أخرج عنى من عندك» قال: يا رسول الله إنما هما ابنتاى، وما ذاك فداك أبى وأمى؟ قال: «إن الله قد أذن لي في الخروج والهجرة» قالت فقال أبو بكر: الصحبة يا رسول الله؟ قال: «الصحبة» قالت فو الله ما شعرت قط قبل ذلك اليوم أن أحدا يبكى من الفرح حتى رأيت أبا بكر يومئذ يبكى. ثم قال: يا نبي الله إن هاتين راحلتين كنت أعددتهما لهذا، فاستأجرا عبد الله بن أرقد [حاشية: كذا في المصرية، وفي ح: عبد الله بن أرقأ وصحته: عبد الله بن أريقط.] قال ابن هشام: ويقال عبد الله بن أريقط. رجلا من بنى الدئل بن بكر، وكانت أمه من بنى سهم بن عمرو، وكان مشركا يدلهما على الطريق ودفعا اليه راحلتيهما، فكانتا عنده يرعاهما لميعادهما قال ابن إسحاق: ولم يعلم - فيما بلغني - بخروج رسول الله ﷺ أحد حين خرج إلا على بن أبى طالب وأبو بكر الصديق وآل أبى بكر، أما على فان رسول الله ﷺ أمره أن يتخلف حتى يؤدى عن رسول الله ﷺ الودائع التي كانت عنده للناس، وكان رسول الله ﷺ وليس بمكة أحد عنده شيء يخشى عليه إلا وضعه عنده لما يعلم من صدقه وأمانته. قال ابن إسحاق: فلما أجمع رسول الله ﷺ [الخروج] أتى أبا بكر بن أبى قحافة فخرجا من خوخة لأبى بكر في ظهر بيته. وقد'
+    text:
+      fr: 'Ibn Isḥāq rapporte, avec sa chaîne, que ʿĀʾisha, la mère des croyants, dit : le Messager d''Allah ﷺ ne manquait pas de venir à la maison d''Abū Bakr à l''un des deux bouts du jour, au matin ou au soir. Vint le jour où Allah permit à Son Messager ﷺ d''émigrer et de sortir de La Mecque, du milieu de son peuple. Le Messager d''Allah ﷺ vint à nous en pleine chaleur, à une heure où il ne venait pas. Quand Abū Bakr le vit, il dit : le Messager d''Allah ﷺ n''est venu à cette heure que pour une affaire qui est survenue ! Quand il entra, Abū Bakr lui céda la place sur son lit, et le Messager d''Allah ﷺ s''assit. Il n''y avait auprès du Messager d''Allah ﷺ [note de l''édition : ainsi dans les deux originaux. Chez Ibn Hishām : il n''y avait auprès d''Abū Bakr que moi et ma sœur, et c''est ce que demande la suite du propos] personne que moi et ma sœur Asmāʾ bint Abī Bakr. Le Messager d''Allah ﷺ dit : « Fais sortir ceux qui sont chez toi. » Il dit : ô Messager d''Allah, ce ne sont que mes deux filles. Qu''y a-t-il, que mon père et ma mère te soient une rançon ? Il dit : « Allah m''a permis de sortir et d''émigrer. » Abū Bakr dit : la compagnie, ô Messager d''Allah ? Il dit : « La compagnie. » Elle dit : par Allah, je n''avais jamais su avant ce jour que quelqu''un pleurait de joie, jusqu''à voir Abū Bakr pleurer ce jour-là.
+
+
+        Puis il dit : ô Prophète d''Allah, voici deux montures que j''avais préparées pour cela. Ils prirent à gages ʿAbd Allāh ibn Arqad [note de l''édition : ainsi dans le manuscrit du Caire, et dans Ḥ : ʿAbd Allāh ibn Arqaʾ. La forme juste est ʿAbd Allāh ibn Urayqiṭ]. Ibn Hishām dit : on dit aussi ʿAbd Allāh ibn Urayqiṭ. C''était un homme des Banū ad-Diʾl ibn Bakr, dont la mère était des Banū Sahm ibn ʿAmr. Il était polythéiste et devait les guider sur le chemin. Ils lui remirent leurs deux montures, qui restèrent chez lui, à paître, jusqu''à leur rendez-vous.
+
+
+        Ibn Isḥāq dit : à ce qu''il m''est parvenu, nul ne sut la sortie du Messager d''Allah ﷺ quand il sortit, sauf ʿAlī ibn Abī Ṭālib, Abū Bakr aṣ-Ṣiddīq et la famille d''Abū Bakr. Quant à ʿAlī, le Messager d''Allah ﷺ lui ordonna de rester après lui pour rendre, au nom du Messager d''Allah ﷺ, les dépôts que les gens avaient chez lui. Il n''y avait personne à La Mecque possédant une chose pour laquelle il craignait, sans qu''il la dépose chez le Messager d''Allah ﷺ, pour ce qu''on savait de sa véracité et de sa loyauté. Ibn Isḥāq dit : quand le Messager d''Allah ﷺ eut décidé de sortir, il vint chez Abū Bakr ibn Abī Quḥāfa, et ils sortirent par une lucarne d''Abū Bakr, à l''arrière de sa maison.'
+      en: 'Ibn Ishaq reported, with his chain, that ''A''isha, the mother of the believers, said: the Messenger of Allah ﷺ did not fail to come to the house of Abu Bakr at one of the two ends of the day, either morning or evening. Then came the day on which Allah permitted His Messenger ﷺ to emigrate and go out of Mecca, from among his people. The Messenger of Allah ﷺ came to us in the midday heat, at an hour at which he did not come. When Abu Bakr saw him he said: the Messenger of Allah ﷺ has come at this hour only for some matter that has happened! When he came in, Abu Bakr moved back for him from his couch, and the Messenger of Allah ﷺ sat down. There was with the Messenger of Allah ﷺ [note from the edition: so in the two originals. In Ibn Hisham: there was with Abu Bakr none but me and my sister, and this is what the course of the words requires] no one but me and my sister Asma'' bint Abi Bakr. The Messenger of Allah ﷺ said: "Send out those who are with you." He said: O Messenger of Allah, they are only my two daughters. What is it, may my father and mother be your ransom? He said: "Allah has permitted me to go out and emigrate." Abu Bakr said: companionship, O Messenger of Allah? He said: "Companionship." She said: by Allah, I had never known before that day that anyone wept for joy, until I saw Abu Bakr weeping that day.
+
+
+        Then he said: O Prophet of Allah, these are two mounts that I had made ready for this. They hired ''Abd Allah ibn Arqad [note from the edition: so in the Cairo manuscript, and in H: ''Abd Allah ibn Arqa''. The correct form is ''Abd Allah ibn Urayqit]. Ibn Hisham said: he is also called ''Abd Allah ibn Urayqit. He was a man of the Banu ad-Di''l ibn Bakr, whose mother was of the Banu Sahm ibn ''Amr. He was a polytheist and was to guide them on the way. They handed him their two mounts, and they were with him, he pasturing them, until their appointed time.
+
+
+        Ibn Ishaq said: as has reached me, no one knew of the going out of the Messenger of Allah ﷺ when he went out except ''Ali ibn Abi Talib, Abu Bakr as-Siddiq and the family of Abu Bakr. As for ''Ali, the Messenger of Allah ﷺ commanded him to stay behind to return, on behalf of the Messenger of Allah ﷺ, the deposits that people had with him. There was no one in Mecca with a thing he feared for who did not place it with the Messenger of Allah ﷺ, for what was known of his truthfulness and trustworthiness. Ibn Ishaq said: when the Messenger of Allah ﷺ had decided to go out, he came to Abu Bakr ibn Abi Quhafa, and they went out by a small opening of Abu Bakr''s at the back of his house.'
+      id: 'Ibnu Ishaq meriwayatkan, dengan sanadnya, bahwa ''Aisyah, ibunda kaum mukminin, berkata: Rasulullah ﷺ tidak pernah luput datang ke rumah Abu Bakar pada salah satu dari dua ujung hari, pagi atau petang. Hingga tiba hari ketika Allah mengizinkan Rasul-Nya ﷺ berhijrah dan keluar dari Makkah, dari tengah-tengah kaumnya. Rasulullah ﷺ datang kepada kami di tengah hari yang panas, pada saat yang tidak biasa beliau datang. Ketika Abu Bakar melihatnya, ia berkata: Rasulullah ﷺ tidak datang pada saat ini kecuali karena suatu perkara yang terjadi! Ketika beliau masuk, Abu Bakar bergeser untuknya dari dipannya, dan Rasulullah ﷺ duduk. Tidak ada di sisi Rasulullah ﷺ [catatan edisi: demikian dalam kedua aslinya. Pada Ibnu Hisyam: tidak ada di sisi Abu Bakar kecuali aku dan saudariku, dan itulah yang dituntut oleh alur pembicaraan] seorang pun kecuali aku dan saudariku Asma'' binti Abi Bakar. Rasulullah ﷺ bersabda: "Keluarkanlah orang yang ada di sisimu." Ia berkata: wahai Rasulullah, mereka hanyalah kedua putriku. Ada apakah, ayah dan ibuku menjadi tebusanmu? Beliau bersabda: "Allah telah mengizinkanku keluar dan berhijrah." Abu Bakar berkata: menemanimu, wahai Rasulullah? Beliau bersabda: "Menemaniku." ''Aisyah berkata: demi Allah, sebelum hari itu aku tidak pernah tahu ada orang yang menangis karena gembira, hingga aku melihat Abu Bakar menangis hari itu.
+
+
+        Kemudian ia berkata: wahai Nabi Allah, inilah dua tunggangan yang telah aku siapkan untuk ini. Keduanya menyewa ''Abdullah bin Arqad [catatan edisi: demikian dalam naskah Kairo, dan dalam H: ''Abdullah bin Arqa''. Yang benar: ''Abdullah bin Uraiqith]. Ibnu Hisyam berkata: disebut juga ''Abdullah bin Uraiqith. Ia seorang lelaki Bani ad-Di''l bin Bakr, ibunya dari Bani Sahm bin ''Amr. Ia seorang musyrik dan akan menunjukkan jalan kepada keduanya. Keduanya menyerahkan kedua tunggangan mereka kepadanya, dan keduanya berada padanya, ia menggembalakannya hingga waktu yang dijanjikan.
+
+
+        Ibnu Ishaq berkata: sejauh yang sampai kepadaku, tidak seorang pun mengetahui keluarnya Rasulullah ﷺ ketika beliau keluar kecuali ''Ali bin Abi Thalib, Abu Bakar ash-Shiddiq, dan keluarga Abu Bakar. Adapun ''Ali, Rasulullah ﷺ memerintahkannya tinggal di belakang untuk menunaikan, atas nama Rasulullah ﷺ, titipan orang-orang yang ada padanya. Tidak seorang pun di Makkah yang memiliki sesuatu yang ia khawatirkan kecuali ia menitipkannya kepada Rasulullah ﷺ, karena diketahui kejujuran dan amanahnya. Ibnu Ishaq berkata: ketika Rasulullah ﷺ telah memutuskan untuk keluar, beliau mendatangi Abu Bakar bin Abi Quhafah, lalu keduanya keluar dari sebuah pintu kecil milik Abu Bakar di belakang rumahnya.'
+  - kind: hadith
+    folded: true
+    page: 178
+    quran_refs: []
+    text_ar: 'روى أبو نعيم من طريق إبراهيم بن سعد عن محمد بن إسحاق. قال: بلغني أن رسول الله ﷺ لما خرج من مكة مهاجرا إلى الله يريد المدينة قال: «الحمد لله الّذي خلقني ولم أك شيئا، اللهمّ أعنى على هول الدنيا، وبوائق الدهر، ومصائب الليالي والأيام. اللهمّ اصحبنى في سفري. واخلفني في أهلي، وبارك لي فيما رزقتني ولك فذلّلني. وعلى صالح خلقي فقومني، وإليك رب فحببني، وإلى الناس فلا تكلني، رب المستضعفين وأنت ربى أعوذ بوجهك الكريم الّذي أشرقت له السموات والأرض، وكشفت به الظلمات، وصلح عليه أمر الأولين والآخرين، أن تحل على غضبك، وتنزل بى سخطك، أعوذ بك من زوال نعمتك، وفجأة نقمتك، وتحول عافيتك وجميع سخطك. لك العقبي عندي خير ما استطعت، لا حول ولا قوة إلا بك».'
+    text:
+      fr: 'Abū Nuʿaym a rapporté, par Ibrāhīm ibn Saʿd, que Muḥammad ibn Isḥāq dit : il m''est parvenu que lorsque le Messager d''Allah ﷺ sortit de La Mecque, émigrant vers Allah et voulant Médine, il dit : « Louange à Allah qui m''a créé alors que je n''étais rien. Ô Allah, aide-moi contre l''effroi de ce bas monde, les malheurs du temps et les épreuves des nuits et des jours. Ô Allah, sois mon compagnon dans mon voyage, remplace-moi auprès des miens, bénis-moi dans ce que Tu m''as accordé, rends-moi humble devant Toi, affermis-moi dans mes bons traits, fais-moi aimer de Toi, Seigneur, et ne m''abandonne pas aux gens. Seigneur des faibles, Tu es mon Seigneur ! Je me réfugie auprès de Ta noble Face, par laquelle les cieux et la terre ont resplendi, par laquelle les ténèbres ont été dissipées et sur laquelle s''est établie en bien l''affaire des premiers et des derniers, contre le fait que Ta colère s''abatte sur moi et que Ton courroux descende sur moi. Je me réfugie auprès de Toi contre la disparition de Ton bienfait, la soudaineté de Ton châtiment, le changement du salut que Tu donnes, et tout Ton courroux. À Toi la satisfaction de ma part, au mieux de ce que je peux. Il n''est de force ni de puissance que par Toi. »'
+      en: 'Abu Nu''aym reported, by way of Ibrahim ibn Sa''d, that Muhammad ibn Ishaq said: it has reached me that when the Messenger of Allah ﷺ went out of Mecca, emigrating to Allah and making for Medina, he said: "Praise be to Allah who created me when I was nothing. O Allah, help me against the terror of this world, the calamities of time and the afflictions of the nights and days. O Allah, be my companion in my journey, take my place among my family, bless me in what You have provided me, make me humble to You, set me straight on my good traits, make me beloved to You, my Lord, and do not leave me to the people. Lord of the weak, and You are my Lord! I seek refuge in Your noble Face, by which the heavens and the earth have shone, by which the darknesses have been lifted and upon which the affair of the first and the last has been set right, from Your anger alighting on me and Your wrath descending on me. I seek refuge in You from the passing away of Your favor, the suddenness of Your vengeance, the turning away of the well-being You give, and all Your wrath. To You is satisfaction from me, as best I can. There is no might nor power but by You."'
+      id: 'Abu Nu''aim meriwayatkan, melalui Ibrahim bin Sa''d, bahwa Muhammad bin Ishaq berkata: telah sampai kepadaku bahwa ketika Rasulullah ﷺ keluar dari Makkah berhijrah kepada Allah menuju Madinah, beliau berdoa: "Segala puji bagi Allah yang menciptakanku sedang aku bukan apa-apa. Ya Allah, tolonglah aku menghadapi kengerian dunia, malapetaka zaman, dan musibah malam dan siang. Ya Allah, temanilah aku dalam perjalananku, gantikanlah aku pada keluargaku, berkahilah aku dalam apa yang Engkau rezekikan kepadaku, jadikanlah aku tunduk kepada-Mu, luruskanlah aku di atas akhlakku yang baik, jadikanlah aku dicintai oleh-Mu, wahai Tuhanku, dan janganlah Engkau serahkan aku kepada manusia. Tuhan orang-orang yang lemah, dan Engkaulah Tuhanku! Aku berlindung kepada Wajah-Mu yang mulia, yang dengannya langit dan bumi bersinar, yang dengannya kegelapan tersingkap, dan yang di atasnya menjadi baik urusan orang-orang terdahulu dan kemudian, dari jatuhnya kemarahan-Mu atasku dan turunnya murka-Mu kepadaku. Aku berlindung kepada-Mu dari hilangnya nikmat-Mu, datangnya siksa-Mu yang tiba-tiba, berubahnya keselamatan dari-Mu, dan segala murka-Mu. Bagi-Mu kerelaan dariku, sebaik yang aku mampu. Tidak ada daya dan kekuatan kecuali dengan-Mu."'
+  quiz:
+  - block: 1
+    question:
+      ar: ماذا فعل أبو بكر لما قال له النبي ﷺ «الصحبة»؟
+      fr: 'Que fit Abū Bakr quand le Prophète ﷺ lui répondit : « La compagnie » ?'
+      en: 'What did Abu Bakr do when the Prophet ﷺ answered him: "Companionship"?'
+      id: 'Apa yang dilakukan Abu Bakar ketika Nabi ﷺ menjawab: "Menemaniku"?'
+    options:
+      ar:
+      - بكى من الفرح
+      - ضحك
+      - سكت
+      - خرج إلى السوق
+      fr:
+      - Il pleura de joie
+      - Il rit
+      - Il se tut
+      - Il sortit au marché
+      en:
+      - He wept for joy
+      - He laughed
+      - He fell silent
+      - He went out to the market
+      id:
+      - Ia menangis karena gembira
+      - Ia tertawa
+      - Ia diam
+      - Ia pergi ke pasar
+  - block: 1
+    question:
+      ar: لماذا تخلف علي بمكة؟
+      fr: Pourquoi ʿAlī resta-t-il à La Mecque ?
+      en: Why did 'Ali stay behind in Mecca?
+      id: Mengapa 'Ali tinggal di Makkah?
+    options:
+      ar:
+      - ليؤدي الودائع إلى الناس
+      - لأنه كان مريضا
+      - ليبيع الدار
+      - ليحرس الكعبة
+      fr:
+      - Pour rendre aux gens leurs dépôts
+      - Parce qu'il était malade
+      - Pour vendre la maison
+      - Pour garder la Kaʿba
+      en:
+      - To return people's deposits to them
+      - Because he was ill
+      - To sell the house
+      - To guard the Ka'ba
+      id:
+      - Untuk mengembalikan titipan orang-orang
+      - Karena ia sakit
+      - Untuk menjual rumah
+      - Untuk menjaga Ka'bah
+  - block: 0
+    question:
+      ar: كم سنة أقام النبي ﷺ بمكة يوحى إليه؟
+      fr: Combien d'années le Prophète ﷺ reçut-il la révélation à La Mecque ?
+      en: How many years did the Prophet ﷺ receive revelation in Mecca?
+      id: Berapa tahun Nabi ﷺ menerima wahyu di Makkah?
+    options:
+      ar:
+      - ثلاث عشرة
+      - عشرا
+      - سبعا
+      - أربعين
+      fr:
+      - Treize
+      - Dix
+      - Sept
+      - Quarante
+      en:
+      - Thirteen
+      - Ten
+      - Seven
+      - Forty
+      id:
+      - Tiga belas
+      - Sepuluh
+      - Tujuh
+      - Empat puluh
+- id: ghar.02
+  title:
+    ar: أسماء وأبو قحافة
+    fr: Trois nuits à Thawr, et Asmāʾ
+    en: Three nights at Thawr, and Asma'
+    id: Tiga malam di Tsur, dan Asma'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 179
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: ثم عمدا إلى غار بثور - جبل بأسفل مكة - فدخلاه، وأمر أبو بكر الصديق ابنه عبد الله أن يتسمع لهما ما يقول الناس فيهما نهاره، ثم يأتيهما إذا أمسى بما يكون في ذلك اليوم من الخبر. وأمر عامر بن فهيرة مولاه أن يرعى غنمه نهاره، ثم يريحها عليهما إذا أمسى في الغار. فكان عبد الله بن أبى بكر يكون في قريش نهاره معهم يسمع ما يأتمرون به، وما يقولون في شأن رسول الله ﷺ وأبى بكر، ثم يأتيهما إذا أمسى فيخبرهما الخبر. وكان عامر بن فهيرة يرعى في رعيان أهل مكة، فإذا أمسى أراح عليهما غنم أبى بكر فاحتلبا وذبحا. فإذا غدا عبد الله بن أبى بكر من عندهما إلى مكة أتبع عامر بن فهيرة أثره بالغنم يعفى عليه. وسيأتي في سياق البخاري ما يشهد لهذا.'
+    text:
+      fr: 'Ibn Isḥāq dit : puis ils gagnèrent une grotte à Thawr, une montagne au bas de La Mecque, et y entrèrent. Abū Bakr aṣ-Ṣiddīq ordonna à son fils ʿAbd Allāh d''écouter pour eux, dans sa journée, ce que les gens disaient d''eux, puis de leur apporter le soir les nouvelles du jour. Il ordonna à ʿĀmir ibn Fuhayra, son affranchi, de faire paître ses moutons dans la journée, puis de les ramener vers eux le soir, à la grotte.
+
+
+        ʿAbd Allāh ibn Abī Bakr passait sa journée parmi Quraysh, avec eux, à entendre ce qu''ils complotaient et ce qu''ils disaient du Messager d''Allah ﷺ et d''Abū Bakr, puis il venait à eux le soir et les en informait. ʿĀmir ibn Fuhayra faisait paître avec les bergers des gens de La Mecque, et le soir il ramenait vers eux les moutons d''Abū Bakr. Ils trayaient et égorgeaient. Quand ʿAbd Allāh ibn Abī Bakr partait au matin de chez eux vers La Mecque, ʿĀmir ibn Fuhayra faisait suivre ses traces par les moutons, pour les effacer. Viendra, dans la version d''al-Bukhārī, ce qui en témoigne.'
+      en: 'Ibn Ishaq said: then they made for a cave at Thawr, a mountain below Mecca, and went into it. Abu Bakr as-Siddiq commanded his son ''Abd Allah to listen for them, in his day, to what the people were saying of them, then to bring them in the evening the news of that day. He commanded ''Amir ibn Fuhayra, his freedman, to pasture his sheep in the day, then to bring them back to them in the evening at the cave.
+
+
+        ''Abd Allah ibn Abi Bakr would be among Quraysh in his day, with them, hearing what they plotted and what they said about the Messenger of Allah ﷺ and Abu Bakr, then come to them in the evening and tell them the news. ''Amir ibn Fuhayra pastured among the herdsmen of the people of Mecca, and in the evening he brought back to them the sheep of Abu Bakr. They milked and slaughtered. When ''Abd Allah ibn Abi Bakr went off from them in the morning to Mecca, ''Amir ibn Fuhayra followed his tracks with the sheep to efface them. There will come, in al-Bukhari''s version, what bears witness to this.'
+      id: 'Ibnu Ishaq berkata: kemudian keduanya menuju sebuah gua di Tsur, sebuah gunung di bagian bawah Makkah, dan memasukinya. Abu Bakar ash-Shiddiq memerintahkan putranya ''Abdullah agar pada siang hari mendengarkan bagi keduanya apa yang dikatakan orang tentang mereka, kemudian mendatangi keduanya pada petang hari dengan berita hari itu. Ia memerintahkan ''Amir bin Fuhairah, maulanya, menggembalakan kambingnya pada siang hari, kemudian membawanya kembali kepada keduanya pada petang hari di gua.
+
+
+        ''Abdullah bin Abi Bakar berada di tengah Quraisy pada siang hari, bersama mereka, mendengar apa yang mereka rencanakan dan apa yang mereka katakan tentang Rasulullah ﷺ dan Abu Bakar, kemudian mendatangi keduanya pada petang hari dan menyampaikan berita itu. ''Amir bin Fuhairah menggembala bersama para gembala penduduk Makkah, dan pada petang hari ia membawa kambing Abu Bakar kepada keduanya, lalu keduanya memerah dan menyembelih. Apabila ''Abdullah bin Abi Bakar pergi pada pagi hari dari sisi keduanya ke Makkah, ''Amir bin Fuhairah mengikuti jejaknya dengan kambing untuk menghapusnya. Akan datang dalam riwayat al-Bukhari apa yang menjadi saksi baginya.'
+  - kind: chain
+    folded: true
+    page: 179
+    quran_refs: []
+    text_ar: وقد حكى ابن جرير عن بعضهم أن رسول الله ﷺ سبق الصديق في الذهاب الى غار ثور، وأمر عليا أن يدله على مسيره ليلحقه، فلحقه في أثناء الطريق. وهذا غريب جدا وخلاف المشهور من أنهما خرجا معا.
+    text:
+      fr: Ibn Jarīr a rapporté de certains que le Messager d'Allah ﷺ devança aṣ-Ṣiddīq dans le départ vers la grotte de Thawr, et ordonna à ʿAlī de lui indiquer sa marche pour qu'il le rejoignît, et qu'il le rejoignit en chemin. C'est très étrange, et contraire à ce qui est connu, qu'ils sortirent ensemble.
+      en: Ibn Jarir related from some that the Messenger of Allah ﷺ went ahead of as-Siddiq to the cave of Thawr, and commanded 'Ali to show him his route so that he might join him, and that he joined him on the way. This is very strange, and contrary to what is well known, that they went out together.
+      id: Ibnu Jarir menceritakan dari sebagian orang bahwa Rasulullah ﷺ mendahului ash-Shiddiq pergi ke gua Tsur, dan memerintahkan 'Ali menunjukkan kepadanya arah perjalanannya agar ia menyusulnya, lalu ia menyusulnya di tengah jalan. Ini sangat asing dan bertentangan dengan yang masyhur, bahwa keduanya keluar bersama.
+  - kind: text
+    folded: false
+    page: 179
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: وكانت أسماء بنت أبى بكر رضي الله عنها تأتيهما من الطعام إذا أمست بما يصلحهما، قالت أسماء: ولما خرج رسول الله ﷺ وأبو بكر أتانا نفر من قريش فيهم أبو جهل بن هشام فوقفوا على باب أبى بكر، فخرجت اليهم فقالوا أين أبوك يا ابنة أبى بكر؟ قالت قلت لا أدرى والله أين أبى. قالت فرفع أبو جهل يده - وكان فاحشا خبيثا - فلطم خدي لطمة طرح منها قرطي ثم انصرفوا. قال ابن إسحاق: وحدثني يحيى بن عباد بن عبد الله بن الزبير أن أباه حدثه عن جدته أسماء قالت: لما خرج رسول الله ﷺ وخرج أبو بكر معه، احتمل أبو بكر ماله كله معه خمسة آلاف درهم - أو ستة آلاف درهم - فانطلق بها معه، قالت فدخل علينا جدي أبو قحافة - وقد ذهب بصره - فقال: والله إني لأراه قد فجعكم بماله مع نفسه؟ قالت قلت كلا يا أبة إنه قد ترك لنا خيرا كثيرا، قالت وأخذت أحجارا فوضعتها في كوة في البيت الّذي كان أبى يضع ماله فيها، ثم وضعت عليها ثوبا، ثم أخذت بيده فقلت يا أبة ضع يدك على هذا المال. قالت فوضع يده عليه فقال: لا بأس إذ كان قد ترك لكم هذا فقد أحسن وفي هذا بلاغ لكم، ولا والله ما ترك لنا شيئا ولكن أردت أن اسكن الشيخ بذلك.'
+    text:
+      fr: 'Ibn Isḥāq dit : Asmāʾ bint Abī Bakr, qu''Allah l''agrée, leur apportait le soir la nourriture qui leur convenait. Asmāʾ dit : quand le Messager d''Allah ﷺ et Abū Bakr furent sortis, un groupe de Quraysh vint à nous, avec Abū Jahl ibn Hishām. Ils s''arrêtèrent à la porte d''Abū Bakr, et je sortis vers eux. Ils dirent : où est ton père, ô fille d''Abū Bakr ? Je dis : par Allah, je ne sais pas où est mon père. Abū Jahl leva la main, c''était un homme grossier et mauvais, et me gifla la joue d''un coup qui fit tomber ma boucle d''oreille. Puis ils s''en allèrent.
+
+
+        Ibn Isḥāq rapporte, avec sa chaîne, qu''Asmāʾ dit : quand le Messager d''Allah ﷺ sortit, et Abū Bakr avec lui, Abū Bakr emporta tout son bien, cinq mille dirhams ou six mille, et partit avec. Mon grand-père Abū Quḥāfa entra chez nous, il avait perdu la vue, et dit : par Allah, je crois qu''il vous a affligés par son bien autant que par sa personne ? Je dis : non, ô père, il nous a laissé beaucoup de bien ! Je pris des pierres et les plaçai dans une niche de la maison où mon père mettait son argent, puis je mis dessus une étoffe. Je pris sa main et dis : ô père, pose ta main sur ce bien. Il posa la main dessus et dit : pas de mal, s''il vous a laissé cela, il a bien fait, et il y a là de quoi vous suffire. Mais non, par Allah, il ne nous avait rien laissé. J''ai voulu seulement apaiser le vieillard par cela.'
+      en: 'Ibn Ishaq said: Asma'' bint Abi Bakr, may Allah be pleased with her, used to bring them in the evening the food that suited them. Asma'' said: when the Messenger of Allah ﷺ and Abu Bakr had gone out, a group of Quraysh came to us, among them Abu Jahl ibn Hisham. They stopped at the door of Abu Bakr, and I went out to them. They said: where is your father, O daughter of Abu Bakr? I said: by Allah, I do not know where my father is. Abu Jahl raised his hand, and he was a coarse and wicked man, and slapped my cheek with a slap that threw off my earring. Then they went away.
+
+
+        Ibn Ishaq reported, with his chain, that Asma'' said: when the Messenger of Allah ﷺ went out, and Abu Bakr went out with him, Abu Bakr carried all his wealth with him, five thousand dirhams or six thousand, and went off with it. My grandfather Abu Quhafa came in to us, and his sight had gone, and said: by Allah, I think he has afflicted you by his wealth along with his person? I said: no, O father, he has left us much good! I took stones and put them in a niche of the house in which my father used to put his money, then I put a cloth over them. I took his hand and said: O father, put your hand on this wealth. He put his hand on it and said: no harm, if he has left you this he has done well, and in this there is enough for you. But no, by Allah, he had left us nothing. I only wished to calm the old man by that.'
+      id: 'Ibnu Ishaq berkata: Asma'' binti Abi Bakar, semoga Allah meridainya, mendatangi keduanya pada petang hari dengan makanan yang sesuai bagi keduanya. Asma'' berkata: ketika Rasulullah ﷺ dan Abu Bakar telah keluar, sekelompok orang Quraisy mendatangi kami, di antaranya Abu Jahal bin Hisyam. Mereka berdiri di pintu Abu Bakar, dan aku keluar kepada mereka. Mereka berkata: di mana ayahmu, wahai putri Abu Bakar? Aku berkata: demi Allah, aku tidak tahu di mana ayahku. Abu Jahal mengangkat tangannya, dan ia seorang yang keji dan jahat, lalu menampar pipiku dengan tamparan yang menjatuhkan anting-antingku. Kemudian mereka pergi.
+
+
+        Ibnu Ishaq meriwayatkan, dengan sanadnya, bahwa Asma'' berkata: ketika Rasulullah ﷺ keluar dan Abu Bakar keluar bersamanya, Abu Bakar membawa seluruh hartanya, lima ribu dirham atau enam ribu dirham, dan pergi dengannya. Kakekku Abu Quhafah, yang telah hilang penglihatannya, masuk menemui kami dan berkata: demi Allah, aku kira ia telah menyusahkan kalian dengan hartanya beserta dirinya? Aku berkata: tidak, wahai ayah, ia telah meninggalkan bagi kami kebaikan yang banyak! Aku mengambil batu-batu dan meletakkannya di sebuah ceruk di rumah tempat ayahku biasa meletakkan hartanya, kemudian aku letakkan kain di atasnya. Aku memegang tangannya dan berkata: wahai ayah, letakkanlah tanganmu di atas harta ini. Ia meletakkan tangannya di atasnya dan berkata: tidak mengapa, jika ia telah meninggalkan ini bagi kalian, ia telah berbuat baik, dan di sini ada kecukupan bagi kalian. Tidak, demi Allah, ia tidak meninggalkan apa pun bagi kami. Aku hanya ingin menenangkan orang tua itu dengannya.'
+  quiz:
+  - block: 0
+    question:
+      ar: بماذا كان عامر بن فهيرة يمحو أثر عبد الله بن أبي بكر؟
+      fr: Avec quoi ʿĀmir ibn Fuhayra effaçait-il les traces de ʿAbd Allāh ?
+      en: With what did 'Amir ibn Fuhayra efface 'Abd Allah's tracks?
+      id: Dengan apa 'Amir bin Fuhairah menghapus jejak 'Abdullah?
+    options:
+      ar:
+      - بالغنم
+      - بالماء
+      - بأغصان الشجر
+      - بثوبه
+      fr:
+      - Avec les moutons
+      - Avec de l'eau
+      - Avec des branches
+      - Avec son vêtement
+      en:
+      - With the sheep
+      - With water
+      - With branches
+      - With his garment
+      id:
+      - Dengan kambing
+      - Dengan air
+      - Dengan ranting
+      - Dengan pakaiannya
+  - block: 2
+    question:
+      ar: ماذا فعل أبو جهل بأسماء؟
+      fr: Que fit Abū Jahl à Asmāʾ ?
+      en: What did Abu Jahl do to Asma'?
+      id: Apa yang dilakukan Abu Jahal kepada Asma'?
+    options:
+      ar:
+      - لطم خدها حتى سقط قرطها
+      - حبسها في الدار
+      - أعطاها مالا
+      - أخذ غنمها
+      fr:
+      - Il la gifla et fit tomber sa boucle d'oreille
+      - Il l'enferma dans la maison
+      - Il lui donna de l'argent
+      - Il prit ses moutons
+      en:
+      - He slapped her and threw off her earring
+      - He locked her in the house
+      - He gave her money
+      - He took her sheep
+      id:
+      - Ia menamparnya hingga antingnya jatuh
+      - Ia mengurungnya di rumah
+      - Ia memberinya uang
+      - Ia mengambil kambingnya
+  - block: 2
+    question:
+      ar: ماذا وضعت أسماء في الكوة لتطمئن جدها؟
+      fr: Que mit Asmāʾ dans la niche pour apaiser son grand-père ?
+      en: What did Asma' put in the niche to calm her grandfather?
+      id: Apa yang Asma' letakkan di ceruk untuk menenangkan kakeknya?
+    options:
+      ar:
+      - أحجارا عليها ثوب
+      - دراهم
+      - تمرا
+      - كتابا
+      fr:
+      - Des pierres, couvertes d'une étoffe
+      - Des dirhams
+      - Des dattes
+      - Une lettre
+      en:
+      - Stones, covered with a cloth
+      - Dirhams
+      - Dates
+      - A letter
+      id:
+      - Batu-batu, ditutupi kain
+      - Uang dirham
+      - Kurma
+      - Surat
+- id: ghar.03
+  title:
+    ar: أبو بكر أمامه وخلفه
+    fr: Abū Bakr devant et derrière lui
+    en: Abu Bakr before him and behind him
+    id: Abu Bakar di depan dan di belakangnya
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 179
+    quran_refs: []
+    text_ar: 'وقال ابن هشام: وحدثني بعض أهل العلم أن الحسن بن أبى الحسن البصري. قال: انتهى رسول الله ﷺ وأبو بكر إلى الغار ليلا، فدخل أبو بكر قبل رسول الله ﷺ فلمس الغار لينظر أفيه سبع أو حية، يقي رسول الله ﷺ بنفسه. وهذا فيه انقطاع من طرفيه. وقد قال أبو القاسم البغوي حدثنا داود بن عمرو الضبيّ ثنا نافع بن عمر الجمحيّ عن ابن أبى مليكة: أن النبي ﷺ لما خرج هو وأبو بكر إلى ثور، فجعل أبو بكر يكون أمام النبي ﷺ مرة، وخلفه مرة. فسأله النبي ﷺ عن ذلك فقال: إذا كنت خلفك خشيت أن تؤتى من أمامك، وإذا كنت أمامك خشيت أن تؤتى من خلفك. حتى إذا انتهى إلى الغار من ثور قال أبو بكر: كما أنت حتى أدخل يدي فاحسه وأقصه فان كانت فيه دابة أصابتنى قبلك. قال نافع: فبلغني أنه كان في الغار جحر فألقم أبو بكر رجله ذلك الجحر تخوفا أن يخرج منه دابة أو شيء يؤذى رسول الله ﷺ، وهذا مرسل. وقد ذكرنا له شواهد أخر في سيرة الصديق رضي الله عنه.'
+    text:
+      fr: 'Ibn Hishām dit : un des gens de science m''a rapporté qu''al-Ḥasan ibn Abī al-Ḥasan al-Baṣrī dit : le Messager d''Allah ﷺ et Abū Bakr arrivèrent à la grotte de nuit. Abū Bakr entra avant le Messager d''Allah ﷺ et tâta la grotte pour voir s''il s''y trouvait une bête sauvage ou un serpent, protégeant le Messager d''Allah ﷺ par sa personne. Il y a là une coupure de la chaîne à ses deux bouts.
+
+
+        Abū al-Qāsim al-Baghawī rapporte, avec sa chaîne, d''Ibn Abī Mulayka [sans mention du compagnon] : quand le Prophète ﷺ sortit avec Abū Bakr vers Thawr, Abū Bakr se tenait tantôt devant le Prophète ﷺ, tantôt derrière lui. Le Prophète ﷺ l''interrogea là-dessus, et il dit : quand je suis derrière toi, je crains qu''on ne t''atteigne par devant, et quand je suis devant toi, je crains qu''on ne t''atteigne par derrière. Quand il arriva à la grotte de Thawr, Abū Bakr dit : reste comme tu es, que j''y introduise ma main, que je la tâte et l''explore. S''il y a là une bête, elle m''atteindra avant toi. Nāfiʿ dit : il m''est parvenu qu''il y avait un trou dans la grotte et qu''Abū Bakr y mit le pied pour le boucher, de peur qu''il n''en sortît une bête ou quelque chose qui fît du mal au Messager d''Allah ﷺ. C''est un récit sans mention du compagnon. Nous en avons mentionné d''autres témoins dans la vie d''aṣ-Ṣiddīq, qu''Allah l''agrée.'
+      en: 'Ibn Hisham said: one of the people of knowledge told me that al-Hasan ibn Abi al-Hasan al-Basri said: the Messenger of Allah ﷺ and Abu Bakr reached the cave by night. Abu Bakr went in before the Messenger of Allah ﷺ and felt the cave to see whether there was a wild beast or a snake in it, shielding the Messenger of Allah ﷺ with himself. In this there is a break in the chain at both its ends.
+
+
+        Abu al-Qasim al-Baghawi reported, with his chain, from Ibn Abi Mulayka [without naming a Companion]: when the Prophet ﷺ went out with Abu Bakr to Thawr, Abu Bakr would be in front of the Prophet ﷺ at one time and behind him at another. The Prophet ﷺ asked him about that, and he said: when I am behind you I fear that you may be reached from in front, and when I am in front of you I fear that you may be reached from behind. When he came to the cave of Thawr, Abu Bakr said: stay as you are until I put my hand in and feel it and search it. If there is a beast in it, it will strike me before you. Nafi'' said: it has reached me that there was a hole in the cave and that Abu Bakr stopped that hole with his foot, fearing that a beast or something would come out of it that would harm the Messenger of Allah ﷺ. This is a report without a named Companion. We have mentioned other witnesses to it in the life of as-Siddiq, may Allah be pleased with him.'
+      id: 'Ibnu Hisyam berkata: salah seorang ahli ilmu menceritakan kepadaku bahwa al-Hasan bin Abi al-Hasan al-Bashri berkata: Rasulullah ﷺ dan Abu Bakar tiba di gua pada malam hari. Abu Bakar masuk sebelum Rasulullah ﷺ dan meraba gua itu untuk melihat apakah di dalamnya ada binatang buas atau ular, melindungi Rasulullah ﷺ dengan dirinya. Dalam riwayat ini sanadnya terputus di kedua ujungnya.
+
+
+        Abu al-Qasim al-Baghawi meriwayatkan, dengan sanadnya, dari Ibnu Abi Mulaikah [tanpa menyebut sahabat]: ketika Nabi ﷺ keluar bersama Abu Bakar ke Tsur, Abu Bakar kadang berada di depan Nabi ﷺ dan kadang di belakangnya. Nabi ﷺ bertanya kepadanya tentang itu, dan ia berkata: jika aku di belakangmu, aku khawatir engkau didatangi dari depanmu, dan jika aku di depanmu, aku khawatir engkau didatangi dari belakangmu. Ketika beliau sampai di gua Tsur, Abu Bakar berkata: tetaplah di tempatmu hingga aku memasukkan tanganku, merabanya, dan memeriksanya. Jika di dalamnya ada binatang, ia akan mengenaiku sebelummu. Nafi'' berkata: telah sampai kepadaku bahwa di gua itu ada sebuah lubang, lalu Abu Bakar menyumbat lubang itu dengan kakinya karena khawatir keluar darinya binatang atau sesuatu yang menyakiti Rasulullah ﷺ. Ini riwayat tanpa menyebut sahabat. Kami telah menyebutkan penguat-penguat lain baginya dalam riwayat hidup ash-Shiddiq, semoga Allah meridainya.'
+  - kind: text
+    folded: false
+    page: 180
+    quran_refs: []
+    text_ar: 'وقال البيهقي: أخبرنا أبو عبد الله الحافظ أخبرنا أبو بكر احمد بن إسحاق أنا موسى بن الحسن ثنا عباد ثنا عفان بن مسلم ثنا السري بن يحيى ثنا محمد بن سيرين. قال: ذكر رجال على عهد عمر فكأنهم فضلوا عمر على أبى بكر. فبلغ ذلك عمر فقال: والله ليلة من أبى بكر خير من آل عمر، وليوم من أبى بكر خير من آل عمر. لقد خرج رسول الله ﷺ ليلة انطلق إلى الغار ومعه أبو بكر فجعل يمشى ساعة بين يديه وساعة خلفه، حتى فطن رسول الله ﷺ فقال: «يا أبا بكر مالك تمشى ساعة خلفي وساعة بين يدي؟» فقال: يا رسول الله أذكر الطلب فأمشى خلفك، ثم أذكر الرصد فأمشى بين يديك. فقال: «يا أبا بكر لو كان شيء لأحببت أن يكون بك دوني؟» قال نعم والّذي بعثك بالحق. فلما انتهيا إلى الغار قال أبو بكر: مكانك يا رسول الله حتى أستبرئ لك الغار، فدخل فاستبرأه، حتى إذا كان ذكر أنه لم يستبرئ الجحرة فقال: مكانك يا رسول الله حتى أستبرئ. فدخل فاستبرأ ثم قال: أنزل يا رسول الله، فنزل. ثم قال عمر: والّذي نفسي بيده لتلك الليلة خير من آل عمر. وقد'
+    text:
+      fr: 'Al-Bayhaqī rapporte, avec sa chaîne, que Muḥammad ibn Sīrīn dit : des hommes, au temps de ʿUmar, parlèrent comme s''ils préféraient ʿUmar à Abū Bakr. Cela parvint à ʿUmar, qui dit : par Allah, une nuit d''Abū Bakr vaut mieux que la famille de ʿUmar, et un jour d''Abū Bakr vaut mieux que la famille de ʿUmar ! Le Messager d''Allah ﷺ sortit la nuit où il partit vers la grotte, et Abū Bakr avec lui. Celui-ci marchait un moment devant lui et un moment derrière lui, si bien que le Messager d''Allah ﷺ s''en aperçut et dit : « Ô Abū Bakr, qu''as-tu à marcher un moment derrière moi et un moment devant moi ? » Il dit : ô Messager d''Allah, je pense à ceux qui nous cherchent et je marche derrière toi, puis je pense à ceux qui guettent et je marche devant toi. Il dit : « Ô Abū Bakr, s''il arrivait quelque chose, aimerais-tu que ce soit à toi plutôt qu''à moi ? » Il dit : oui, par Celui qui t''a envoyé avec la vérité !
+
+
+        Quand ils arrivèrent à la grotte, Abū Bakr dit : à ta place, ô Messager d''Allah, que je m''assure pour toi de la grotte. Il entra et s''en assura. Puis il se rappela qu''il ne s''était pas assuré des trous et dit : à ta place, ô Messager d''Allah, que je m''en assure. Il entra et s''en assura, puis dit : descends, ô Messager d''Allah. Et il descendit. Puis ʿUmar dit : par Celui qui tient mon âme dans Sa main, cette nuit-là vaut mieux que la famille de ʿUmar !'
+      en: 'Al-Bayhaqi reported, with his chain, that Muhammad ibn Sirin said: some men in the time of ''Umar spoke as though they preferred ''Umar to Abu Bakr. That reached ''Umar, and he said: by Allah, one night of Abu Bakr is better than the family of ''Umar, and one day of Abu Bakr is better than the family of ''Umar! The Messenger of Allah ﷺ went out on the night he set off for the cave, and Abu Bakr with him. He would walk a while before him and a while behind him, until the Messenger of Allah ﷺ noticed and said: "O Abu Bakr, why do you walk a while behind me and a while before me?" He said: O Messenger of Allah, I think of the pursuers and walk behind you, then I think of those lying in wait and walk before you. He said: "O Abu Bakr, if something were to happen, would you like it to be to you rather than to me?" He said: yes, by Him who sent you with the truth!
+
+
+        When they reached the cave Abu Bakr said: stay where you are, O Messenger of Allah, until I make sure of the cave for you. He went in and made sure of it. Then he remembered that he had not made sure of the holes and said: stay where you are, O Messenger of Allah, until I make sure. He went in and made sure, then said: come down, O Messenger of Allah. And he came down. Then ''Umar said: by Him in whose hand my soul is, that night is better than the family of ''Umar!'
+      id: 'Al-Baihaqi meriwayatkan, dengan sanadnya, bahwa Muhammad bin Sirin berkata: beberapa orang pada masa ''Umar berbincang seakan-akan mereka mengutamakan ''Umar atas Abu Bakar. Hal itu sampai kepada ''Umar, dan ia berkata: demi Allah, satu malam dari Abu Bakar lebih baik daripada keluarga ''Umar, dan satu hari dari Abu Bakar lebih baik daripada keluarga ''Umar! Rasulullah ﷺ keluar pada malam beliau pergi ke gua, dan Abu Bakar bersamanya. Ia berjalan sesaat di depannya dan sesaat di belakangnya, hingga Rasulullah ﷺ menyadarinya dan bersabda: "Wahai Abu Bakar, mengapa engkau berjalan sesaat di belakangku dan sesaat di depanku?" Ia berkata: wahai Rasulullah, aku teringat para pengejar maka aku berjalan di belakangmu, kemudian aku teringat para pengintai maka aku berjalan di depanmu. Beliau bersabda: "Wahai Abu Bakar, seandainya terjadi sesuatu, apakah engkau lebih suka itu menimpamu daripada aku?" Ia berkata: ya, demi Dia yang mengutusmu dengan kebenaran!
+
+
+        Ketika keduanya sampai di gua, Abu Bakar berkata: tetaplah di tempatmu, wahai Rasulullah, hingga aku memastikan gua itu bagimu. Ia masuk dan memastikannya. Kemudian ia teringat bahwa ia belum memastikan lubang-lubangnya, dan berkata: tetaplah di tempatmu, wahai Rasulullah, hingga aku memastikannya. Ia masuk dan memastikannya, kemudian berkata: turunlah, wahai Rasulullah. Beliau pun turun. Kemudian ''Umar berkata: demi Dia yang jiwaku di tangan-Nya, sungguh malam itu lebih baik daripada keluarga ''Umar!'
+  - kind: hadith
+    folded: true
+    page: 180
+    quran_refs: []
+    text_ar: 'رواه البيهقي من وجه آخر عن عمر وفيه: أن أبا بكر جعل يمشى بين يدي رسول الله ﷺ تارة، وخلفه أخرى، وعن يمينه وعن شماله. وفيه أنه لما حفيت رجلا رسول الله ﷺ حمله الصديق على كاهله، وأنه لما دخل الغار سدد تلك الأجحرة كلها وبقي منها جحر واحد، فألقمه كعبه فجعلت الأفاعي تنهشه ودموعه تسيل. فقال له رسول الله ﷺ «لا تَحْزَنْ إِنَّ اللهَ مَعَنا» وفي هذا السياق غرابة ونكارة. وقال البيهقي: أخبرنا أبو عبد الله الحافظ وابو سعيد بن أبى عمرو. قالا: ثنا أبو العباس الأصم ثنا عباس الدوري ثنا اسود بن عامر شاذان ثنا إسرائيل عن الأسود عن جندب بن عبد الله. قال: كان أبو بكر مع رسول الله ﷺ في الغار، فأصاب يده حجر فقال: إن أنت إلا إصبع دميت / وفي سبيل الله ما لقيت'
+    text:
+      fr: 'Al-Bayhaqī l''a rapporté par une autre voie, de ʿUmar, où il est dit qu''Abū Bakr marchait tantôt devant le Messager d''Allah ﷺ, tantôt derrière lui, à sa droite et à sa gauche. Il y est dit que, lorsque les pieds du Messager d''Allah ﷺ furent usés par la marche, aṣ-Ṣiddīq le porta sur ses épaules, et qu''en entrant dans la grotte il boucha tous ces trous. Il en resta un seul, où il mit son talon. Les vipères se mirent à le mordre, et ses larmes coulaient. Le Messager d''Allah ﷺ lui dit : « Ne t''attriste pas, Allah est avec nous. » Il y a dans cette version de l''étrangeté et du réprouvé.
+
+
+        Al-Bayhaqī rapporte, avec sa chaîne, que Jundab ibn ʿAbd Allāh dit : Abū Bakr était avec le Messager d''Allah ﷺ dans la grotte, une pierre atteignit sa main, et il dit : « Tu n''es qu''un doigt qui saigne, et c''est sur la voie d''Allah que tu l''as rencontré. »'
+      en: 'Al-Bayhaqi reported it by another way, from ''Umar, and in it is that Abu Bakr walked at one time before the Messenger of Allah ﷺ and at another behind him, and on his right and on his left. In it is that when the feet of the Messenger of Allah ﷺ were worn by walking, as-Siddiq carried him on his shoulders, and that when he entered the cave he stopped all those holes. One hole of them remained, and he put his heel to it. The vipers began to bite him, and his tears were flowing. The Messenger of Allah ﷺ said to him: "Do not grieve, Allah is with us." In this version there is strangeness and what is disapproved.
+
+
+        Al-Bayhaqi reported, with his chain, that Jundab ibn ''Abd Allah said: Abu Bakr was with the Messenger of Allah ﷺ in the cave, a stone struck his hand, and he said: "You are but a finger that bleeds, and in the way of Allah is what you have met."'
+      id: 'Al-Baihaqi meriwayatkannya melalui jalan lain, dari ''Umar, dan di dalamnya disebutkan bahwa Abu Bakar berjalan kadang di depan Rasulullah ﷺ, kadang di belakangnya, di kanannya, dan di kirinya. Di dalamnya disebutkan bahwa ketika kedua kaki Rasulullah ﷺ lecet karena berjalan, ash-Shiddiq menggendongnya di atas pundaknya, dan bahwa ketika masuk ke gua ia menyumbat semua lubang itu. Tersisa satu lubang, lalu ia menyumbatnya dengan tumitnya. Ular-ular berbisa mulai menggigitnya, dan air matanya mengalir. Rasulullah ﷺ bersabda kepadanya: "Jangan bersedih, Allah bersama kita." Dalam riwayat ini ada keasingan dan kemungkaran.
+
+
+        Al-Baihaqi meriwayatkan, dengan sanadnya, bahwa Jundab bin ''Abdullah berkata: Abu Bakar bersama Rasulullah ﷺ di dalam gua, lalu sebuah batu mengenai tangannya, dan ia berkata: "Engkau hanyalah jari yang berdarah, dan di jalan Allah apa yang engkau temui."'
+  quiz:
+  - block: 0
+    question:
+      ar: لماذا دخل أبو بكر الغار أولا؟
+      fr: Pourquoi Abū Bakr entra-t-il le premier dans la grotte ?
+      en: Why did Abu Bakr go into the cave first?
+      id: Mengapa Abu Bakar masuk ke gua lebih dulu?
+    options:
+      ar:
+      - ليقي النبي ﷺ بنفسه من سبع أو حية
+      - ليشعل نارا
+      - ليبحث عن ماء
+      - ليستريح
+      fr:
+      - Pour protéger le Prophète ﷺ d'une bête ou d'un serpent
+      - Pour allumer un feu
+      - Pour chercher de l'eau
+      - Pour se reposer
+      en:
+      - To shield the Prophet ﷺ from a beast or a snake
+      - To light a fire
+      - To look for water
+      - To rest
+      id:
+      - Untuk melindungi Nabi ﷺ dari binatang buas atau ular
+      - Untuk menyalakan api
+      - Untuk mencari air
+      - Untuk beristirahat
+  - block: 1
+    question:
+      ar: لماذا كان أبو بكر يمشي تارة خلف النبي ﷺ؟
+      fr: Pourquoi Abū Bakr marchait-il parfois derrière le Prophète ﷺ ?
+      en: Why did Abu Bakr sometimes walk behind the Prophet ﷺ?
+      id: Mengapa Abu Bakar kadang berjalan di belakang Nabi ﷺ?
+    options:
+      ar:
+      - لأنه تذكر من يطلبونهما
+      - لأنه تعب
+      - لأنه يجهل الطريق
+      - ليرعى الغنم
+      fr:
+      - Il pensait à ceux qui les cherchaient
+      - Il était fatigué
+      - Il ne connaissait pas le chemin
+      - Il gardait les moutons
+      en:
+      - He thought of those pursuing them
+      - He was tired
+      - He did not know the way
+      - He was herding sheep
+      id:
+      - Ia teringat para pengejar
+      - Ia lelah
+      - Ia tidak tahu jalan
+      - Ia menggembala kambing
+  - block: 1
+    question:
+      ar: ماذا قال عمر عن تلك الليلة؟
+      fr: Que dit ʿUmar de cette nuit d'Abū Bakr ?
+      en: What did 'Umar say of that night of Abu Bakr?
+      id: Apa kata 'Umar tentang malam Abu Bakar itu?
+    options:
+      ar:
+      - أنها خير من آل عمر
+      - أنها كانت باردة
+      - أنه لا يعرفها
+      - أنها كانت في رمضان
+      fr:
+      - Qu'elle vaut mieux que la famille de ʿUmar
+      - Qu'elle était froide
+      - Qu'il n'en savait rien
+      - Que c'était en ramadan
+      en:
+      - That it is better than the family of 'Umar
+      - That it was cold
+      - That he knew nothing of it
+      - That it was in Ramadan
+      id:
+      - Bahwa malam itu lebih baik daripada keluarga 'Umar
+      - Bahwa malam itu dingin
+      - Bahwa ia tidak mengetahuinya
+      - Bahwa itu di bulan Ramadan
+- id: ghar.04
+  title:
+    ar: نسج العنكبوت
+    fr: La toile de l'araignée
+    en: The spider's web
+    id: Sarang laba-laba
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 180
+    quran_refs:
+    - '8:30'
+    text_ar: 'وقال الامام احمد حدثنا عبد الرزاق أخبرنا معمر أخبرنى عثمان الجزري أن مقسما مولى ابن عباس أخبره عن ابن عباس في قوله تعالى ﴿وَإِذْ يَمْكُرُ بِكَ الَّذِينَ كَفَرُوا لِيُثْبِتُوكَ﴾ قال: تشاورت قريش ليلة بمكة، فقال بعضهم إذا أصبح فأثبتوه بالوثاق، يريدون النبي ﷺ. وقال بعضهم بل اقتلوه. وقال بعضهم بل أخرجوه. فأطلع الله نبيه ﷺ على ذلك، فبات عليّ على فراش النبي ﷺ تلك الليلة، وخرج النبي ﷺ حتى لحق بالغار، وبات المشركون يحرسون عليا يحسبونه النبي ﷺ. فلما أصبحوا ثاروا عليه، فلما رأوا عليا رد الله عليهم مكرهم. فقالوا: أين صاحبك هذا؟ فقال: لا أدرى. فاقتفوا أثره فلما بلغوا الجبل اختلط عليهم، فصعدوا الجبل فمروا بالغار، فرأوا على بابه نسج العنكبوت، فقالوا لو دخل هاهنا أحد لم يكن نسج العنكبوت على بابه، فمكث فيه ثلاث ليال. وهذا اسناد حسن وهو من أجود ما روى في قصة نسج العنكبوت على فم الغار، وذلك من حماية الله رسوله ﷺ.'
+    text:
+      fr: 'L''imam Aḥmad rapporte, avec sa chaîne, qu''Ibn ʿAbbās dit de la parole du Très-Haut {Et quand ceux qui ont mécru rusaient contre toi pour te retenir captif} : Quraysh se consulta une nuit à La Mecque. Certains dirent : au matin, attachez-le par des liens, voulant dire le Prophète ﷺ. D''autres dirent : tuez-le plutôt. D''autres dirent : chassez-le plutôt. Allah en informa Son Prophète ﷺ. ʿAlī passa cette nuit-là sur le lit du Prophète ﷺ, et le Prophète ﷺ sortit et gagna la grotte. Les polythéistes passèrent la nuit à surveiller ʿAlī, le prenant pour le Prophète ﷺ. Au matin, ils bondirent sur lui, et quand ils virent ʿAlī, Allah retourna contre eux leur ruse. Ils dirent : où est ton compagnon ? Il dit : je ne sais pas. Ils suivirent ses traces, mais, arrivés à la montagne, elles se brouillèrent pour eux. Ils gravirent la montagne et passèrent devant la grotte. Ils virent à son entrée la toile de l''araignée et dirent : si quelqu''un était entré ici, il n''y aurait pas la toile de l''araignée à son entrée. Il y demeura trois nuits.
+
+
+        C''est une bonne chaîne, et c''est parmi ce qu''on a rapporté de meilleur sur l''histoire de la toile de l''araignée à l''entrée de la grotte. Cela fait partie de la protection d''Allah pour Son Messager ﷺ.'
+      en: 'Imam Ahmad reported, with his chain, that Ibn ''Abbas said of the saying of the Exalted {And when those who disbelieved plotted against you, to hold you captive}: Quraysh consulted one night in Mecca. Some of them said: when morning comes, hold him fast with bonds, meaning the Prophet ﷺ. Some said: kill him rather. Some said: drive him out rather. Allah informed His Prophet ﷺ of that. ''Ali spent that night on the bed of the Prophet ﷺ, and the Prophet ﷺ went out until he reached the cave. The polytheists spent the night watching ''Ali, thinking him to be the Prophet ﷺ. In the morning they leapt at him, and when they saw ''Ali, Allah turned their plot back on them. They said: where is this companion of yours? He said: I do not know. They followed his tracks, and when they reached the mountain, these became confused to them. They climbed the mountain and passed by the cave. They saw at its entrance the web of the spider and said: if anyone had gone in here, there would be no spider''s web at its entrance. He stayed in it three nights.
+
+
+        This is a good chain, and it is among the best of what has been reported on the story of the spider''s web at the mouth of the cave. That is part of Allah''s protection of His Messenger ﷺ.'
+      id: 'Imam Ahmad meriwayatkan, dengan sanadnya, bahwa Ibnu ''Abbas berkata tentang firman-Nya, Yang Mahatinggi {Dan ketika orang-orang yang kafir membuat tipu daya terhadapmu untuk menahanmu}: Quraisy bermusyawarah pada suatu malam di Makkah. Sebagian berkata: jika pagi tiba, ikatlah ia dengan tali, maksudnya Nabi ﷺ. Sebagian berkata: bunuh saja ia. Sebagian berkata: usir saja ia. Allah memberitahukan hal itu kepada Nabi-Nya ﷺ. ''Ali bermalam di tempat tidur Nabi ﷺ pada malam itu, dan Nabi ﷺ keluar hingga sampai di gua. Orang-orang musyrik bermalam menjaga ''Ali, mengiranya Nabi ﷺ. Ketika pagi, mereka menyerbunya, dan ketika mereka melihat ''Ali, Allah mengembalikan tipu daya mereka atas mereka. Mereka berkata: di mana temanmu itu? Ia berkata: aku tidak tahu. Mereka mengikuti jejaknya, dan ketika sampai di gunung, jejak itu menjadi kabur bagi mereka. Mereka mendaki gunung dan melewati gua. Mereka melihat di pintunya sarang laba-laba dan berkata: seandainya ada yang masuk ke sini, tidak akan ada sarang laba-laba di pintunya. Beliau tinggal di dalamnya tiga malam.
+
+
+        Ini sanad yang hasan, dan termasuk yang terbaik dari apa yang diriwayatkan tentang kisah sarang laba-laba di mulut gua. Itu termasuk perlindungan Allah bagi Rasul-Nya ﷺ.'
+  - kind: hadith
+    folded: true
+    page: 181
+    quran_refs: []
+    text_ar: '[وقال الحافظ أبو بكر احمد بن على بن سعيد القاضي في مسند ابى بكر حدثنا بشار الخفاف ثنا جعفر وسليمان [حاشية: كذا في الأصل، ولعله جعفر بن سليمان الضبعي من رجال الخلاصة.] ثنا ابو عمران الجونى حدثنا المعلى بن زياد عن الحسن البصري. قال: انطلق النبي ﷺ وأبو بكر الى الغار، وجاءت قريش يطلبون النبي ﷺ، وكانوا إذا رأوا على باب الغار نسج العنكبوت قالوا: لم يدخل أحد، وكان النبي ﷺ قائما يصلى وأبو بكر يرتقب، فقال أبو بكر للنّبيّ ﷺ: هؤلاء قومك يطلبونك، أما والله ما على نفسي آئل [حاشية: ألّ المريض والحزين أنّ وحنّ ورفع صوته وصرخ عند المصيبة.] ولكن مخافة أن أرى فيك ما أكره. فقال له النبي ﷺ: «يا أبا بكر لا تخف إن الله معنا» وهذا مرسل عن الحسن، وهو حسن بحاله من الشاهد، وفيه زيادة صلاة النبي ﷺ في الغار. وقد كان عليه السلام إذا أحزنه أمر صلى وروى هذا الرجل - اعنى ابو بكر احمد بن على القاضي -[عن] عمرو الناقد عن خلف بن تميم عن موسى بن مطر عن أبيه عن ابى هريرة أن أبا بكر. قال لابنه: يا بنى إذا حدث في الناس حدث فأت الغار الّذي اختبأت فيه أنا ورسول الله ﷺ فكن فيه فإنه سيأتيك رزقك فيه بكرة وعشيا] [حاشية: ما بين المربعين زيادة في النسخة الحلبية، ولم يرد في النسخة المصرية.].'
+    text:
+      fr: 'Al-Ḥāfiẓ Abū Bakr Aḥmad ibn ʿAlī ibn Saʿīd al-Qāḍī rapporte, dans le Musnad d''Abū Bakr, de Bashshār al-Khaffāf, de Jaʿfar et Sulaymān [note de l''édition : ainsi dans l''original, peut-être Jaʿfar ibn Sulaymān aḍ-Ḍubaʿī, l''un des hommes de la Khulāṣa], avec sa chaîne, qu''al-Ḥasan al-Baṣrī dit : le Prophète ﷺ et Abū Bakr partirent vers la grotte, et Quraysh vint à la recherche du Prophète ﷺ. Quand ils voyaient à l''entrée de la grotte la toile de l''araignée, ils disaient : personne n''est entré. Le Prophète ﷺ priait debout, et Abū Bakr guettait. Abū Bakr dit au Prophète ﷺ : voici ton peuple qui te cherche. Par Allah, ce n''est pas sur moi que je gémis [note de l''édition : alla, dit du malade et de l''affligé, c''est gémir, se plaindre, élever la voix et crier dans le malheur], mais par crainte de voir t''arriver ce que je déteste. Le Prophète ﷺ lui dit : « Ô Abū Bakr, n''aie pas peur, Allah est avec nous. » C''est un récit d''al-Ḥasan sans mention du compagnon. Il est bon tel quel, par le témoin qu''il a. Il contient en plus la prière du Prophète ﷺ dans la grotte. Et quand une affaire l''attristait, sur lui la paix, il priait.
+
+
+        Cet homme, je veux dire Abū Bakr Aḥmad ibn ʿAlī al-Qāḍī, rapporte aussi, avec sa chaîne, d''Abū Hurayra, qu''Abū Bakr dit à son fils : ô mon fils, s''il survient chez les gens un événement, va à la grotte où je me suis caché avec le Messager d''Allah ﷺ et restes-y, car ta subsistance t''y viendra matin et soir [note de l''édition : ce qui est entre crochets est un ajout du manuscrit d''Alep et n''est pas dans celui du Caire].'
+      en: 'Al-Hafiz Abu Bakr Ahmad ibn ''Ali ibn Sa''id al-Qadi reported, in the Musnad of Abu Bakr, from Bashshar al-Khaffaf, from Ja''far and Sulayman [note from the edition: so in the original, perhaps Ja''far ibn Sulayman ad-Duba''i, one of the men of the Khulasa], with his chain, that al-Hasan al-Basri said: the Prophet ﷺ and Abu Bakr went off to the cave, and Quraysh came looking for the Prophet ﷺ. When they saw at the entrance of the cave the spider''s web they said: no one has gone in. The Prophet ﷺ was standing in prayer, and Abu Bakr was keeping watch. Abu Bakr said to the Prophet ﷺ: here are your people looking for you. By Allah, it is not for myself that I moan [note from the edition: alla, said of the sick and the sorrowful, is to groan, lament, raise the voice and cry out in affliction], but for fear of seeing in you what I dislike. The Prophet ﷺ said to him: "O Abu Bakr, do not fear, Allah is with us." This is a report from al-Hasan without a named Companion. It is good as it stands, by the witness it has. In it is the addition of the prayer of the Prophet ﷺ in the cave. And when a matter grieved him, peace be upon him, he would pray.
+
+
+        This man, I mean Abu Bakr Ahmad ibn ''Ali al-Qadi, also reported, with his chain, from Abu Hurayra, that Abu Bakr said to his son: O my son, if something happens among the people, go to the cave in which I hid with the Messenger of Allah ﷺ and be in it, for your provision will come to you there morning and evening [note from the edition: what is between the brackets is an addition in the Aleppo manuscript and is not in the Cairo manuscript].'
+      id: 'Al-Hafizh Abu Bakar Ahmad bin ''Ali bin Sa''id al-Qadhi meriwayatkan, dalam Musnad Abu Bakar, dari Basysyar al-Khaffaf, dari Ja''far dan Sulaiman [catatan edisi: demikian dalam aslinya, barangkali Ja''far bin Sulaiman adh-Dhuba''i, salah seorang perawi al-Khulashah], dengan sanadnya, bahwa al-Hasan al-Bashri berkata: Nabi ﷺ dan Abu Bakar pergi ke gua, dan Quraisy datang mencari Nabi ﷺ. Apabila melihat sarang laba-laba di pintu gua, mereka berkata: tidak ada yang masuk. Nabi ﷺ berdiri salat, dan Abu Bakar mengawasi. Abu Bakar berkata kepada Nabi ﷺ: inilah kaummu mencarimu. Demi Allah, bukan atas diriku aku merintih [catatan edisi: alla, dikatakan tentang orang sakit dan orang sedih, yaitu merintih, meratap, mengeraskan suara, dan menjerit ketika musibah], melainkan karena takut melihat padamu apa yang aku benci. Nabi ﷺ bersabda kepadanya: "Wahai Abu Bakar, jangan takut, Allah bersama kita." Ini riwayat dari al-Hasan tanpa menyebut sahabat. Ia hasan dengan keadaannya, karena penguatnya. Di dalamnya ada tambahan tentang salat Nabi ﷺ di dalam gua. Dan apabila suatu perkara menyedihkannya, salam atasnya, beliau salat.
+
+
+        Orang ini, maksudku Abu Bakar Ahmad bin ''Ali al-Qadhi, juga meriwayatkan, dengan sanadnya, dari Abu Hurairah, bahwa Abu Bakar berkata kepada putranya: wahai anakku, jika terjadi suatu peristiwa di tengah manusia, datanglah ke gua tempat aku bersembunyi bersama Rasulullah ﷺ dan tinggallah di sana, karena rezekimu akan datang kepadamu di sana pagi dan petang [catatan edisi: apa yang ada di antara dua kurung siku adalah tambahan dalam naskah Aleppo dan tidak terdapat dalam naskah Kairo].'
+  - kind: hadith
+    folded: true
+    page: 181
+    quran_refs: []
+    text_ar: 'وقد نظم بعضهم هذا في شعره حيث يقول: نسج داود ما حمى صاحب الغار / وكان الفخار للعنكبوت وقد ورد أن حمامتين عششتا على بابه أيضا، وقد نظم ذلك الصرصرى في شعره حيث يقول: فغمى عليه العنكبوت بنسجه / وظل على الباب الحمام يبيض والحديث بذلك رواه الحافظ ابن عساكر من طريق يحيى بن محمد بن صاعد حدثنا عمرو بن على ثنا عون بن عمرو أبو عمرو القيسي - ويلقب عوين - حدثني أبو مصعب المكيّ. قال: أدركت زيد بن أرقم والمغيرة بن شعبة وأنس بن مالك، يذكرون أن النبي ﷺ ليلة الغار أمر الله شجرة فخرجت في وجه النبي ﷺ تستره، وأن الله بعث العنكبوت فنسجت ما بينهما فسترت وجه رسول الله ﷺ وأمر الله حمامتين وحشيتين فأقبلتا يدفان حتى وقعتا بين العنكبوت وبين الشجرة وأقبلت فتيان قريش من كل بطن منهم رجل، معهم عصيهم وقسيهم وهراواتهم، حتى إذا كانوا من رسول الله ﷺ قدر مائتي ذراع قال الدليل - وهو سراقة بن مالك بن جعشم المدلجي - هذا الحجر ثم لا أدرى أين وضع رجله. فقال الفتيان: أنت لم تخطئ منذ الليلة. حتى إذا أصبحن قال: انظروا في الغار، فاستقبه القوم حتى إذا كانوا من النبي ﷺ قدر خمسين ذراعا، فإذا الحمامتان ترجع [حاشية: يظهر أن هنا نقص معناه: فرجع الدليل.] فقالوا ما ردك أن تنظر في الغار؟ قال رأيت حمامتين وحشيتين بفم الغار، فعرفت أن ليس فيه أحد. فسمعها النبي ﷺ فعرف أن الله قد درأ عنهما بهما، فسمت عليهما - أي برّك عليهما - وأحدرهما الله إلى الحرم فأفرخا كما ترى. وهذا حديث غريب جدا من هذا الوجه.'
+    text:
+      fr: 'Quelqu''un a mis cela en vers, où il dit :
+
+
+        « Le tissage de Dāwūd n''a pas protégé l''homme de la grotte, et la gloire en fut à l''araignée. »
+
+
+        On a aussi rapporté que deux colombes firent leur nid à son entrée, et aṣ-Ṣarṣarī l''a mis en vers, où il dit :
+
+
+        « L''araignée le couvrit de sa toile, et les colombes, à la porte, ne cessaient de pondre. »
+
+
+        Al-Ḥāfiẓ Ibn ʿAsākir a rapporté le hadith là-dessus, avec sa chaîne, d''Abū Muṣʿab al-Makkī, qui dit : j''ai connu Zayd ibn Arqam, al-Mughīra ibn Shuʿba et Anas ibn Mālik, qui racontaient que, la nuit de la grotte, Allah ordonna à un arbre de sortir devant le Prophète ﷺ pour le cacher, qu''Allah envoya l''araignée, qui tissa entre les deux et cacha le visage du Messager d''Allah ﷺ, et qu''Allah ordonna à deux colombes sauvages de venir en battant des ailes se poser entre l''araignée et l''arbre. Les jeunes gens de Quraysh vinrent, un homme de chaque clan, avec leurs bâtons, leurs arcs et leurs gourdins. Quand ils furent à deux cents coudées du Messager d''Allah ﷺ, le guide, Surāqa ibn Mālik ibn Juʿshum al-Mudlijī, dit : voici la pierre, puis je ne sais où il a posé le pied. Les jeunes gens dirent : tu ne t''es pas trompé de toute la nuit. Au matin, il dit : regardez dans la grotte. Les gens y allèrent [« fastaqabbahu », mot altéré dans le texte], et quand ils furent à cinquante coudées du Prophète ﷺ, voici les deux colombes, et il revint [note de l''édition : il semble manquer ici un passage dont le sens est : le guide revint]. Ils dirent : qu''est-ce qui t''a empêché de regarder dans la grotte ? Il dit : j''ai vu deux colombes sauvages à l''entrée de la grotte, et j''ai su qu''il n''y avait personne. Le Prophète ﷺ l''entendit et sut qu''Allah avait écarté d''eux le danger par elles. Il les bénit, et Allah les fit descendre au territoire sacré, où elles eurent leurs petits, comme tu vois. C''est un hadith très étrange par cette voie.'
+      en: 'Someone has put this into his verse, where he says:
+
+
+        "The weaving of Dawud did not protect the man of the cave, and the glory was the spider''s."
+
+
+        It has also been reported that two doves nested at its entrance, and as-Sarsari put that into his verse, where he says:
+
+
+        "The spider covered him with its web, and the doves at the door went on laying."
+
+
+        Al-Hafiz Ibn ''Asakir reported the hadith on that, with his chain, from Abu Mus''ab al-Makki, who said: I knew Zayd ibn Arqam, al-Mughira ibn Shu''ba and Anas ibn Malik, who recounted that, on the night of the cave, Allah commanded a tree, and it came out in front of the Prophet ﷺ to hide him, that Allah sent the spider, and it wove between the two and hid the face of the Messenger of Allah ﷺ, and that Allah commanded two wild doves, and they came flapping until they settled between the spider and the tree. The young men of Quraysh came, a man of every clan of them, with their staffs, their bows and their clubs. When they were two hundred cubits from the Messenger of Allah ﷺ, the guide, who was Suraqa ibn Malik ibn Ju''shum al-Mudliji, said: this is the stone, then I do not know where he set his foot. The young men said: you have not made a mistake all night. When morning came he said: look in the cave. The people went to it ["fastaqabbahu", a word corrupted in the text], and when they were fifty cubits from the Prophet ﷺ, there were the two doves, and he came back [note from the edition: it appears that something is missing here, whose sense is: the guide came back]. They said: what turned you back from looking in the cave? He said: I saw two wild doves at the mouth of the cave, and I knew that there was no one in it. The Prophet ﷺ heard it and knew that Allah had warded off harm from the two of them by them. He blessed them, and Allah brought them down to the sacred precinct, where they had young, as you see. This is a very strange hadith by this way.'
+      id: 'Seseorang telah menggubah hal ini dalam syairnya, ketika ia berkata:
+
+
+        "Tenunan Dawud tidak melindungi penghuni gua, dan kebanggaan itu milik laba-laba."
+
+
+        Diriwayatkan pula bahwa dua ekor merpati bersarang di pintunya, dan ash-Sharshari menggubahnya dalam syairnya, ketika ia berkata:
+
+
+        "Laba-laba menutupinya dengan tenunannya, dan merpati di pintu terus bertelur."
+
+
+        Al-Hafizh Ibnu ''Asakir meriwayatkan hadis tentang itu, dengan sanadnya, dari Abu Mush''ab al-Makki, yang berkata: aku menjumpai Zaid bin Arqam, al-Mughirah bin Syu''bah, dan Anas bin Malik, mereka menceritakan bahwa pada malam gua Allah memerintahkan sebuah pohon, lalu ia keluar di hadapan Nabi ﷺ untuk menutupinya, bahwa Allah mengutus laba-laba, lalu ia menenun di antara keduanya dan menutupi wajah Rasulullah ﷺ, dan bahwa Allah memerintahkan dua ekor merpati liar, lalu keduanya datang mengepakkan sayap hingga hinggap di antara laba-laba dan pohon. Para pemuda Quraisy datang, seorang dari setiap marga, dengan tongkat, busur, dan pentungan mereka. Ketika mereka berjarak dua ratus hasta dari Rasulullah ﷺ, si penunjuk jalan, yaitu Suraqah bin Malik bin Ju''syum al-Mudliji, berkata: inilah batunya, kemudian aku tidak tahu di mana ia meletakkan kakinya. Para pemuda berkata: engkau tidak keliru sepanjang malam ini. Ketika pagi ia berkata: lihatlah di dalam gua. Orang-orang mendatanginya ["fastaqabbahu", kata yang rusak dalam teks], dan ketika mereka berjarak lima puluh hasta dari Nabi ﷺ, tampaklah dua ekor merpati itu, dan ia kembali [catatan edisi: tampaknya di sini ada yang kurang, yang maknanya: si penunjuk jalan kembali]. Mereka berkata: apa yang membuatmu kembali dan tidak melihat ke dalam gua? Ia berkata: aku melihat dua ekor merpati liar di mulut gua, maka aku tahu bahwa di dalamnya tidak ada seorang pun. Nabi ﷺ mendengarnya dan tahu bahwa Allah telah menolak bahaya dari keduanya dengan kedua merpati itu. Beliau memberkahi keduanya, dan Allah menurunkan keduanya ke tanah haram, lalu keduanya beranak sebagaimana engkau lihat. Ini hadis yang sangat asing dari jalan ini.'
+  - kind: chain
+    folded: true
+    page: 182
+    quran_refs: []
+    text_ar: 'قد رواه الحافظ أبو نعيم من حديث مسلم بن إبراهيم وغيره عن عون بن عمرو - وهو الملقب بعوين - باسناده مثله. وفيه أن جميع حمام مكة من نسل تيك الحمامتين، وفي هذا الحديث أن القائف الّذي اقتفى لهم الأثر سراقة بن مالك المدلجي وقد روى الواقدي عن موسى بن محمد بن إبراهيم عن أبيه أن الّذي اقتفى لهم الأثر كرز بن علقمة. قلت: ويحتمل أن يكونا جميعا اقتفيا الأثر والله أعلم.'
+    text:
+      fr: 'Al-Ḥāfiẓ Abū Nuʿaym l''a rapporté de même, de Muslim ibn Ibrāhīm et d''autres, de ʿAwn ibn ʿAmr, surnommé ʿUwayn, avec sa chaîne. Il y est dit que toutes les colombes de La Mecque descendent de ces deux colombes. Dans ce hadith, le pisteur qui suivit pour eux les traces est Surāqa ibn Mālik al-Mudlijī. Al-Wāqidī a rapporté, de Mūsā ibn Muḥammad ibn Ibrāhīm, de son père, que celui qui suivit pour eux les traces fut Kurz ibn ʿAlqama.
+
+
+        Je dis : il se peut qu''ils aient tous deux suivi les traces, et Allah sait mieux.'
+      en: 'Al-Hafiz Abu Nu''aym reported it likewise, from Muslim ibn Ibrahim and others, from ''Awn ibn ''Amr, who is the one nicknamed ''Uwayn, with his chain. In it is that all the doves of Mecca are of the offspring of those two doves. In this hadith the tracker who followed the tracks for them is Suraqa ibn Malik al-Mudliji. Al-Waqidi reported, from Musa ibn Muhammad ibn Ibrahim, from his father, that the one who followed the tracks for them was Kurz ibn ''Alqama.
+
+
+        I say: it may be that both of them followed the tracks, and Allah knows best.'
+      id: 'Al-Hafizh Abu Nu''aim meriwayatkannya dengan yang serupa, dari Muslim bin Ibrahim dan lainnya, dari ''Aun bin ''Amr, yang dijuluki ''Uwain, dengan sanadnya. Di dalamnya disebutkan bahwa seluruh merpati Makkah adalah keturunan kedua merpati itu. Dalam hadis ini, pencari jejak yang mengikuti jejak bagi mereka adalah Suraqah bin Malik al-Mudliji. Al-Waqidi meriwayatkan, dari Musa bin Muhammad bin Ibrahim, dari ayahnya, bahwa yang mengikuti jejak bagi mereka adalah Kurz bin ''Alqamah.
+
+
+        Aku berkata: mungkin keduanya sama-sama mengikuti jejak, dan Allah lebih mengetahui.'
+  quiz:
+  - block: 0
+    question:
+      ar: من وجد المشركون على فراش النبي ﷺ صباحا؟
+      fr: Qui les polythéistes trouvèrent-ils au matin sur le lit du Prophète ﷺ ?
+      en: Whom did the polytheists find in the morning on the bed of the Prophet ﷺ?
+      id: Siapa yang didapati orang musyrik pada pagi hari di tempat tidur Nabi ﷺ?
+    options:
+      ar:
+      - عليا
+      - أبا بكر
+      - زيدا
+      - لا أحد
+      fr:
+      - ʿAlī
+      - Abū Bakr
+      - Zayd
+      - Personne
+      en:
+      - '''Ali'
+      - Abu Bakr
+      - Zayd
+      - No one
+      id:
+      - '''Ali'
+      - Abu Bakar
+      - Zaid
+      - Tidak ada
+  - block: 0
+    question:
+      ar: ماذا رأوا على باب الغار؟
+      fr: Que virent-ils à l'entrée de la grotte ?
+      en: What did they see at the entrance of the cave?
+      id: Apa yang mereka lihat di pintu gua?
+    options:
+      ar:
+      - نسج العنكبوت
+      - آثار أقدام
+      - نارا
+      - غنما
+      fr:
+      - La toile de l'araignée
+      - Des traces de pas
+      - Un feu
+      - Des moutons
+      en:
+      - The spider's web
+      - Footprints
+      - A fire
+      - Sheep
+      id:
+      - Sarang laba-laba
+      - Jejak kaki
+      - Api
+      - Kambing
+  - block: 0
+    question:
+      ar: كم ليلة مكث النبي ﷺ في الغار؟
+      fr: Combien de nuits le Prophète ﷺ resta-t-il dans la grotte ?
+      en: How many nights did the Prophet ﷺ stay in the cave?
+      id: Berapa malam Nabi ﷺ tinggal di gua?
+    options:
+      ar:
+      - ثلاث ليال
+      - ليلة واحدة
+      - سبع ليال
+      - أربعين ليلة
+      fr:
+      - Trois nuits
+      - Une seule nuit
+      - Sept nuits
+      - Quarante nuits
+      en:
+      - Three nights
+      - One night only
+      - Seven nights
+      - Forty nights
+      id:
+      - Tiga malam
+      - Satu malam saja
+      - Tujuh malam
+      - Empat puluh malam
+- id: ghar.05
+  title:
+    ar: ثاني اثنين
+    fr: « Deux dont Allah est le troisième »
+    en: '"Two of whom Allah is the third"'
+    id: '"Dua orang yang Allah menjadi ketiganya"'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 182
+    quran_refs:
+    - '9:40'
+    - '9:40'
+    - '9:40'
+    - '9:40'
+    text_ar: 'وقد قال الله تعالى ﴿إِلاّ تَنْصُرُوهُ فَقَدْ نَصَرَهُ اللهُ إِذْ أَخْرَجَهُ الَّذِينَ كَفَرُوا ثانِيَ اِثْنَيْنِ إِذْ هُما فِي الْغارِ إِذْ يَقُولُ لِصاحِبِهِ لا تَحْزَنْ إِنَّ اللهَ مَعَنا فَأَنْزَلَ اللهُ سَكِينَتَهُ عَلَيْهِ وَأَيَّدَهُ بِجُنُودٍ لَمْ تَرَوْها وَجَعَلَ كَلِمَةَ الَّذِينَ كَفَرُوا السُّفْلى وَكَلِمَةُ اللهِ هِيَ الْعُلْيا وَاللهُ عَزِيزٌ حَكِيمٌ﴾ يقول تعالى مؤنبا لمن تخلف عن الجهاد مع الرسول ﴿إِلاّ تَنْصُرُوهُ﴾ أنتم فان الله ناصره ومؤيده ومظفره كما نصره ﴿إِذْ أَخْرَجَهُ الَّذِينَ كَفَرُوا﴾ من أهل مكة هاربا ليس معه غير صاحبه وصديقه أبى بكر ليس غيره ولهذا قال ﴿ثانِيَ اِثْنَيْنِ إِذْ هُما فِي الْغارِ﴾ أي وقد لجئا إلى الغار فأقاما فيه ثلاثة أيام ليسكن الطلب عنهما، وذلك لأن المشركين حين فقدوهما كما تقدم ذهبوا في طلبهما كل مذهب من سائر الجهات، وجعلوا لمن ردهما - أو أحدهما - مائة من الإبل، واقتصوا آثارهما حتى اختلط عليهم، وكان الّذي يقتص الأثر لقريش سراقة بن مالك بن جعشم كما تقدم، فصعدوا الجبل الّذي هما فيه وجعلوا يمرون على باب الغار، فتحاذى أرجلهم لباب الغار ولا يرونهما، حفظا من الله لهما كما قال الامام احمد حدثنا عفان ثنا همام أنا ثابت عن أنس بن مالك أن أبا بكر حدثه. قال قلت للنّبيّ ﷺ ونحن في الغار. لو ان أحدهم نظر إلى قدميه لأبصرنا تحت قدميه؟ فقال: «يا أبا بكر ما ظنك باثنين الله ثالثهما» وأخرجه البخاري ومسلم في صحيحيهما من حديث همام به. وقد'
+    text:
+      fr: 'Allah le Très-Haut a dit : {Si vous ne le secourez pas, Allah l''a déjà secouru, quand ceux qui ont mécru l''ont chassé, deuxième de deux, quand ils étaient tous deux dans la grotte, quand il disait à son compagnon : ne t''attriste pas, Allah est avec nous. Allah fit alors descendre sur lui Sa sérénité et le soutint par des armées que vous ne voyiez pas. Il mit au plus bas la parole de ceux qui ont mécru, et la parole d''Allah est la plus haute. Allah est Puissant et Sage} Le Très-Haut réprimande ceux qui restèrent en arrière du combat avec le Messager : {Si vous ne le secourez pas}, vous, Allah le secourt, le soutient et lui donne la victoire, comme Il l''a secouru {quand ceux qui ont mécru l''ont chassé}, parmi les gens de La Mecque, fuyant, sans autre avec lui que son compagnon et ami Abū Bakr, nul autre que lui. C''est pourquoi Il dit : {deuxième de deux, quand ils étaient tous deux dans la grotte}. C''est-à-dire qu''ils s''étaient réfugiés dans la grotte et y demeurèrent trois jours, pour que la poursuite se calmât.
+
+
+        Car les polythéistes, quand ils ne les trouvèrent plus, comme il a précédé, partirent à leur recherche de tous côtés, dans toutes les directions, et promirent à qui les ramènerait, ou l''un d''eux, cent chameaux. Ils suivirent leurs traces jusqu''à ce qu''elles se brouillent pour eux. Celui qui suivait les traces pour Quraysh était Surāqa ibn Mālik ibn Juʿshum, comme il a précédé. Ils gravirent la montagne où ils étaient et se mirent à passer devant l''entrée de la grotte. Leurs pieds étaient à hauteur de l''entrée de la grotte, et ils ne les voyaient pas, par la garde d''Allah sur eux.
+
+
+        Ainsi l''imam Aḥmad rapporte, avec sa chaîne, d''Anas ibn Mālik, qu''Abū Bakr lui dit : je dis au Prophète ﷺ, quand nous étions dans la grotte : si l''un d''eux regardait ses pieds, il nous verrait sous ses pieds ! Il dit : « Ô Abū Bakr, que penses-tu de deux dont Allah est le troisième ? » Al-Bukhārī et Muslim l''ont rapporté dans leurs deux Ṣaḥīḥ, du hadith de Hammām.'
+      en: 'Allah the Exalted has said: {If you do not support him, Allah has already supported him, when those who disbelieved drove him out, the second of two, when they were both in the cave, when he was saying to his companion: do not grieve, Allah is with us. Then Allah sent down upon him His serenity and strengthened him with armies you did not see. He made the word of those who disbelieved the lowest, and the word of Allah is the highest. Allah is Mighty, Wise} The Exalted reproaches those who stayed behind from the struggle with the Messenger: {If you do not support him}, you, then Allah supports him, strengthens him and makes him victorious, as He supported him {when those who disbelieved drove him out}, of the people of Mecca, fleeing, with none with him but his companion and friend Abu Bakr, none other than he. That is why He said: {the second of two, when they were both in the cave}. That is, they had taken refuge in the cave and stayed in it three days, that the pursuit of them might die down.
+
+
+        That is because the polytheists, when they missed them, as has gone before, went in search of them every way, in all directions, and set for whoever brought them back, or one of them, a hundred camels. They followed their tracks until these became confused to them. The one who followed the tracks for Quraysh was Suraqa ibn Malik ibn Ju''shum, as has gone before. They climbed the mountain on which the two were and began to pass by the entrance of the cave. Their feet were level with the entrance of the cave, and they did not see them, by Allah''s guarding of the two.
+
+
+        So Imam Ahmad reported, with his chain, from Anas ibn Malik, that Abu Bakr told him: I said to the Prophet ﷺ, when we were in the cave: if one of them were to look at his feet, he would see us beneath his feet! He said: "O Abu Bakr, what do you think of two of whom Allah is the third?" Al-Bukhari and Muslim reported it in their two Sahihs, from the hadith of Hammam.'
+      id: 'Allah Ta''ala telah berfirman: {Jika kalian tidak menolongnya, Allah telah menolongnya, ketika orang-orang yang kafir mengusirnya, salah seorang dari dua orang, ketika keduanya berada di dalam gua, ketika ia berkata kepada temannya: jangan bersedih, Allah bersama kita. Lalu Allah menurunkan ketenangan-Nya kepadanya dan menguatkannya dengan bala tentara yang tidak kalian lihat. Dia menjadikan kalimat orang-orang yang kafir paling rendah, dan kalimat Allah itulah yang paling tinggi. Allah Mahaperkasa, Mahabijaksana} Yang Mahatinggi mencela orang yang tertinggal dari jihad bersama Rasul: {Jika kalian tidak menolongnya}, kalian, maka Allah menolongnya, menguatkannya, dan memenangkannya, sebagaimana Dia menolongnya {ketika orang-orang yang kafir mengusirnya}, dari penduduk Makkah, dalam keadaan lari, tidak ada yang bersamanya selain sahabat dan temannya Abu Bakar, tidak ada selainnya. Karena itu Dia berfirman: {salah seorang dari dua orang, ketika keduanya berada di dalam gua}. Yakni keduanya telah berlindung ke gua dan tinggal di sana tiga hari agar pengejaran terhadap keduanya mereda.
+
+
+        Itu karena orang-orang musyrik, ketika kehilangan keduanya, seperti telah lalu, pergi mencari keduanya ke segala jalan dari semua arah, dan menetapkan bagi siapa yang mengembalikan keduanya, atau salah satunya, seratus ekor unta. Mereka mengikuti jejak keduanya hingga menjadi kabur bagi mereka. Yang mengikuti jejak bagi Quraisy adalah Suraqah bin Malik bin Ju''syum, seperti telah lalu. Mereka mendaki gunung tempat keduanya berada dan mulai melewati pintu gua. Kaki mereka sejajar dengan pintu gua, dan mereka tidak melihat keduanya, karena penjagaan Allah atas keduanya.
+
+
+        Sebagaimana Imam Ahmad meriwayatkan, dengan sanadnya, dari Anas bin Malik, bahwa Abu Bakar menceritakan kepadanya: aku berkata kepada Nabi ﷺ ketika kami di dalam gua: seandainya salah seorang dari mereka melihat ke kedua kakinya, niscaya ia melihat kita di bawah kedua kakinya! Beliau bersabda: "Wahai Abu Bakar, apa dugaanmu tentang dua orang yang Allah menjadi ketiganya?" Al-Bukhari dan Muslim meriwayatkannya dalam kedua Shahih mereka, dari hadis Hammam.'
+  - kind: chain
+    folded: true
+    page: 182
+    quran_refs: []
+    text_ar: 'ذكر بعض أهل السير أن أبا بكر لما قال ذلك قال النبي ﷺ: «لو جاءونا من هاهنا لذهبنا من هنا» فنظر الصديق إلى الغار قد انفرج من الجانب الآخر، وإذا البحر قد اتصل به، وسفينة مشدودة إلى جانبه. وهذا ليس بمنكر من حيث القدرة العظيمة، ولكن لم يرد ذلك باسناد قوى ولا ضعيف، ولسنا نثبت شيئا من تلقاء أنفسنا، ولكن ما صح أو حسن سنده قلنا به والله أعلم. وقد قال الحافظ أبو بكر البزار حدثنا الفضل بن سهل ثنا خلف بن تميم ثنا موسى بن مطير القرشي عن أبيه عن أبى هريرة أن أبا بكر قال لابنه: يا بنى إن حدث في الناس حدث فأت الغار الّذي رأيتني اختبأت فيه أنا ورسول الله ﷺ فكن فيه، فإنه سيأتيك فيه رزقك غدوة وعشية. ثم قال البزار: لا نعلم يرويه غير خلف بن تميم. قلت: وموسى بن مطير هذا ضعيف متروك، وكذبه يحيى بن معين فلا يقبل حديثه. وقد ذكر يونس بن بكير عن محمد بن إسحاق أن الصديق قال في دخولهما الغار، وسيرهما بعد ذلك وما كان من قصة سراقة كما سيأتي شعرا. فمنه قوله: قال النبي - ولم أجزع - يوقرنى / ونحن في سدف من ظلمة الغار لا تخش شيئا فان الله ثالثنا / وقد توكل لي منه بإظهار وقد روى أبو نعيم هذه القصيدة من طريق زياد عن محمد بن إسحاق فذكرها مطولة جدا، وذكر معها قصيدة أخرى والله أعلم وقد'
+    text:
+      fr: 'Certains auteurs de sīra ont mentionné que, lorsqu''Abū Bakr dit cela, le Prophète ﷺ dit : « S''ils venaient à nous par ici, nous partirions par là. » Aṣ-Ṣiddīq regarda la grotte : elle s''était ouverte de l''autre côté, et voici que la mer la touchait, avec un navire attaché à son flanc. Cela n''est pas à rejeter du point de vue de l''immense puissance d''Allah, mais ce n''est rapporté par aucune chaîne, ni forte ni faible. Nous n''affirmons rien de nous-mêmes : ce dont la chaîne est authentique ou bonne, nous le disons, et Allah sait mieux.
+
+
+        Al-Ḥāfiẓ Abū Bakr al-Bazzār rapporte, avec sa chaîne, de Khalaf ibn Tamīm, de Mūsā ibn Muṭayr al-Qurashī, de son père, d''Abū Hurayra, qu''Abū Bakr dit à son fils : ô mon fils, s''il survient chez les gens un événement, va à la grotte où tu m''as vu me cacher avec le Messager d''Allah ﷺ et restes-y, car ta subsistance t''y viendra matin et soir. Puis al-Bazzār dit : nous ne connaissons personne qui le rapporte que Khalaf ibn Tamīm.
+
+
+        Je dis : ce Mūsā ibn Muṭayr est faible, délaissé, et Yaḥyā ibn Maʿīn l''a traité de menteur. Son hadith n''est donc pas accepté.
+
+
+        Yūnus ibn Bukayr a mentionné, de Muḥammad ibn Isḥāq, qu''aṣ-Ṣiddīq dit des vers sur leur entrée dans la grotte, leur marche après cela et l''histoire de Surāqa, comme il viendra. En voici :
+
+
+        « Le Prophète dit, et je ne m''étais pas affolé, pour m''apaiser, alors que nous étions dans l''obscurité de la grotte :
+
+
+        ne crains rien, car Allah est notre troisième, et Il s''est porté garant pour moi de la victoire. »
+
+
+        Abū Nuʿaym a rapporté ce poème, par Ziyād, de Muḥammad ibn Isḥāq, et l''a donné très long, avec un autre poème, et Allah sait mieux.'
+      en: 'Some of the authors of sira have mentioned that when Abu Bakr said that, the Prophet ﷺ said: "If they came to us from here, we would go off from there." As-Siddiq looked at the cave: it had opened on the other side, and there was the sea reaching it, and a ship moored at its flank. This is not to be denied as regards the immense power of Allah, but it has not come by any chain, strong or weak. We do not affirm anything from ourselves: that whose chain is sound or good, we say it, and Allah knows best.
+
+
+        Al-Hafiz Abu Bakr al-Bazzar reported, with his chain, from Khalaf ibn Tamim, from Musa ibn Mutayr al-Qurashi, from his father, from Abu Hurayra, that Abu Bakr said to his son: O my son, if something happens among the people, go to the cave in which you saw me hide with the Messenger of Allah ﷺ and be in it, for your provision will come to you there morning and evening. Then al-Bazzar said: we do not know of anyone who reports it but Khalaf ibn Tamim.
+
+
+        I say: this Musa ibn Mutayr is weak, abandoned, and Yahya ibn Ma''in called him a liar. So his hadith is not accepted.
+
+
+        Yunus ibn Bukayr mentioned, from Muhammad ibn Ishaq, that as-Siddiq spoke verse on their entering the cave, their journey after that and what there was of the story of Suraqa, as will come. Of it is his saying:
+
+
+        "The Prophet said, and I had not lost heart, to steady me, while we were in the gloom of the cave''s darkness:
+
+
+        fear nothing, for Allah is our third, and He has pledged me victory from Him."
+
+
+        Abu Nu''aym reported this poem, by way of Ziyad, from Muhammad ibn Ishaq, and gave it at great length, and mentioned with it another poem, and Allah knows best.'
+      id: 'Sebagian penulis sirah menyebutkan bahwa ketika Abu Bakar mengatakan itu, Nabi ﷺ bersabda: "Seandainya mereka datang kepada kita dari sini, kita akan pergi dari sana." Ash-Shiddiq melihat ke gua: gua itu telah terbuka di sisi lain, dan ternyata laut telah sampai kepadanya, dengan sebuah kapal yang tertambat di sampingnya. Ini tidak mungkar dari segi kekuasaan Allah yang agung, tetapi hal itu tidak diriwayatkan dengan sanad yang kuat maupun lemah. Kami tidak menetapkan sesuatu dari diri kami sendiri: apa yang sanadnya sahih atau hasan, kami katakan, dan Allah lebih mengetahui.
+
+
+        Al-Hafizh Abu Bakar al-Bazzar meriwayatkan, dengan sanadnya, dari Khalaf bin Tamim, dari Musa bin Muthair al-Qurasyi, dari ayahnya, dari Abu Hurairah, bahwa Abu Bakar berkata kepada putranya: wahai anakku, jika terjadi suatu peristiwa di tengah manusia, datanglah ke gua tempat engkau melihatku bersembunyi bersama Rasulullah ﷺ dan tinggallah di sana, karena rezekimu akan datang kepadamu di sana pagi dan petang. Kemudian al-Bazzar berkata: kami tidak mengetahui yang meriwayatkannya selain Khalaf bin Tamim.
+
+
+        Aku berkata: Musa bin Muthair ini lemah, ditinggalkan, dan Yahya bin Ma''in menyebutnya pendusta. Maka hadisnya tidak diterima.
+
+
+        Yunus bin Bukair menyebutkan, dari Muhammad bin Ishaq, bahwa ash-Shiddiq mengucapkan syair tentang masuknya mereka ke gua, perjalanan mereka sesudah itu, dan kisah Suraqah, seperti akan datang. Di antaranya ucapannya:
+
+
+        "Nabi berkata, dan aku tidak gelisah, untuk menenangkanku, sedang kami dalam pekatnya kegelapan gua:
+
+
+        jangan takut apa pun, karena Allah ketiga kita, dan Dia telah menjaminkan kemenangan dari-Nya bagiku."
+
+
+        Abu Nu''aim meriwayatkan kasidah ini, melalui Ziyad, dari Muhammad bin Ishaq, dan menyebutkannya sangat panjang, serta menyebutkan bersamanya kasidah lain, dan Allah lebih mengetahui.'
+  - kind: chain
+    folded: true
+    page: 183
+    quran_refs:
+    - '8:30'
+    text_ar: روى ابن لهيعة عن أبى الأسود عن عروة بن الزبير. قال فمكث رسول الله ﷺ بعد الحج - يعنى الّذي بايع فيه الأنصار - بقية ذي الحجة والمحرم وصفر، ثم إن مشركي قريش أجمعوا أمرهم ومكرهم على أن يقتلوا رسول الله ﷺ، أو يحبسوه، أو يخرجوه فأطلعه الله على ذلك فأنزل عليه ﴿وَإِذْ يَمْكُرُ بِكَ الَّذِينَ كَفَرُوا﴾ الآية. فأمر عليا فنام على فراشه، وذهب هو وأبو بكر، فلما أصبحوا ذهبوا في طلبهما في كل وجه يطلبونهما. وهكذا ذكر موسى بن عقبة في مغازيه، وان خروجه هو وابو بكر الى الغار كان ليلا. وقد تقدم عن الحسن البصري فيما ذكره ابن هشام التصريح بذلك أيضا
+    text:
+      fr: 'Ibn Lahīʿa rapporte, d''Abū al-Aswad, que ʿUrwa ibn az-Zubayr dit : le Messager d''Allah ﷺ demeura, après le pèlerinage, c''est-à-dire celui où il reçut l''allégeance des Anṣār, le reste de Dhū al-Ḥijja, Muḥarram et Ṣafar. Puis les polythéistes de Quraysh s''accordèrent, dans leur affaire et leur ruse, pour tuer le Messager d''Allah ﷺ, le retenir captif ou le chasser. Allah l''en informa et fit descendre sur lui {Et quand ceux qui ont mécru rusaient contre toi}, le verset. Il donna ses ordres à ʿAlī, qui dormit sur son lit, et il partit avec Abū Bakr. Au matin, ils partirent à leur recherche de tous côtés. Mūsā ibn ʿUqba l''a mentionné de même dans ses Maghāzī, et que sa sortie avec Abū Bakr vers la grotte eut lieu de nuit. Il a précédé, d''al-Ḥasan al-Baṣrī, dans ce qu''a mentionné Ibn Hishām, que cela aussi est dit clairement.'
+      en: 'Ibn Lahi''a reported, from Abu al-Aswad, that ''Urwa ibn az-Zubayr said: the Messenger of Allah ﷺ stayed, after the pilgrimage, meaning the one in which he took the pledge of the Ansar, the rest of Dhu al-Hijja, Muharram and Safar. Then the polytheists of Quraysh agreed, in their affair and their plot, to kill the Messenger of Allah ﷺ, or hold him captive, or drive him out. Allah informed him of that and sent down to him {And when those who disbelieved plotted against you}, the verse. He gave ''Ali his command, and he slept on his bed, and he went off with Abu Bakr. In the morning they went in search of them every way. So Musa ibn ''Uqba mentioned it in his Maghazi, and that his going out with Abu Bakr to the cave was by night. The plain statement of that too has gone before from al-Hasan al-Basri, in what Ibn Hisham mentioned.'
+      id: 'Ibnu Lahi''ah meriwayatkan, dari Abu al-Aswad, bahwa ''Urwah bin az-Zubair berkata: Rasulullah ﷺ tinggal, sesudah haji, maksudnya haji ketika beliau menerima baiat kaum Anshar, sisa bulan Dzulhijjah, Muharram, dan Shafar. Kemudian orang-orang musyrik Quraisy sepakat, dalam urusan dan tipu daya mereka, untuk membunuh Rasulullah ﷺ, menahannya, atau mengusirnya. Allah memberitahukan hal itu kepadanya dan menurunkan kepadanya {Dan ketika orang-orang yang kafir membuat tipu daya terhadapmu}, sampai akhir ayat. Beliau memerintahkan ''Ali, lalu ia tidur di tempat tidurnya, dan beliau pergi bersama Abu Bakar. Ketika pagi, mereka pergi mencari keduanya ke segala arah. Demikian pula Musa bin ''Uqbah menyebutkannya dalam Maghazi-nya, dan bahwa keluarnya beliau bersama Abu Bakar ke gua terjadi pada malam hari. Telah lalu dari al-Hasan al-Bashri, dalam apa yang disebutkan Ibnu Hisyam, pernyataan jelas tentang itu pula.'
+  quiz:
+  - block: 0
+    question:
+      ar: بماذا أجاب النبي ﷺ أبا بكر الخائف من أن يراهما أحد؟
+      fr: Que répondit le Prophète ﷺ à Abū Bakr, qui craignait qu'on ne les vît ?
+      en: What did the Prophet ﷺ answer Abu Bakr, who feared they would be seen?
+      id: Apa jawaban Nabi ﷺ kepada Abu Bakar yang khawatir mereka terlihat?
+    options:
+      ar:
+      - ما ظنك باثنين الله ثالثهما
+      - اخرج وقاتلهم
+      - ارجع إلى مكة
+      - ناد عليا
+      fr:
+      - « Que penses-tu de deux dont Allah est le troisième ? »
+      - « Sors et combats-les »
+      - « Retourne à La Mecque »
+      - « Appelle ʿAlī »
+      en:
+      - '"What do you think of two of whom Allah is the third?"'
+      - '"Go out and fight them"'
+      - '"Go back to Mecca"'
+      - '"Call ''Ali"'
+      id:
+      - '"Apa dugaanmu tentang dua orang yang Allah menjadi ketiganya?"'
+      - '"Keluarlah dan perangi mereka"'
+      - '"Kembalilah ke Makkah"'
+      - '"Panggillah ''Ali"'
+  - block: 0
+    question:
+      ar: ماذا جعلت قريش لمن ردهما؟
+      fr: Que promit Quraysh à qui les ramènerait ?
+      en: What did Quraysh promise to whoever brought them back?
+      id: Apa yang dijanjikan Quraisy bagi yang mengembalikan keduanya?
+    options:
+      ar:
+      - مائة من الإبل
+      - ألف دينار
+      - دارا بمكة
+      - مفاتيح الكعبة
+      fr:
+      - Cent chameaux
+      - Mille dinars
+      - Une maison à La Mecque
+      - Les clés de la Kaʿba
+      en:
+      - A hundred camels
+      - A thousand dinars
+      - A house in Mecca
+      - The keys of the Ka'ba
+      id:
+      - Seratus ekor unta
+      - Seribu dinar
+      - Rumah di Makkah
+      - Kunci Ka'bah
+  - block: 0
+    question:
+      ar: من هو صاحب النبي ﷺ في الغار المذكور في الآية؟
+      fr: Qui est le compagnon dans la grotte, dont parle le verset ?
+      en: Who is the companion in the cave of whom the verse speaks?
+      id: Siapakah teman di dalam gua yang disebut ayat itu?
+    options:
+      ar:
+      - أبو بكر
+      - عمر
+      - علي
+      - عثمان
+      fr:
+      - Abū Bakr
+      - ʿUmar
+      - ʿAlī
+      - ʿUthmān
+      en:
+      - Abu Bakr
+      - '''Umar'
+      - '''Ali'
+      - '''Uthman'
+      id:
+      - Abu Bakar
+      - '''Umar'
+      - '''Ali'
+      - '''Utsman'
+- id: ghar.06
+  title:
+    ar: ذات النطاقين
+    fr: La femme aux deux ceintures
+    en: The woman of the two girdles
+    id: Pemilik dua ikat pinggang
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 183
+    quran_refs: []
+    text_ar: 'وقال البخاري حدثنا يحيى بن بكير ثنا الليث عن عقيل. قال ابن شهاب فأخبرني عروة بن الزبير عن عائشة زوج النبي ﷺ قالت: لم أعقل أبوي قط إلا وهما يدينان الدين، ولم يمر علينا يوم إلا يأتينا فيه رسول الله ﷺ طرفي النهار بكرة وعشية، فلما ابتلى المسلمون خرج ابو بكر مهاجرا نحو ارض الحبشة، حتى إذا بلغ برك الغماد [حاشية: برك الغماد، بفتح الباء وكسرها وضم الغين وكسرها، موضع باليمن وقيل وراء مكة بخمس ليال.] لقيه ابن الدغنة وهو سيد القارة، فذكرت ما كان من رده لأبى بكر إلى مكة وجواره له كما قدمناه عند هجرة الحبشة، إلى قوله فقال أبو بكر: فانى أرد عليك جوارك وأرضى بجوار الله. قالت والنبي ﷺ يومئذ بمكة. فقال النبي ﷺ للمسلمين: «إني أريت دار هجرتكم ذات نخل بين لابتين» وهما الحرتان. فهاجر من هاجر قبل المدينة، ورجع بعض من كان هاجر قبل الحبشة الى المدينة، وتجهز أبو بكر مهاجرا قبل المدينة. فقال له رسول الله ﷺ «على رسلك فانى أرجو أن يؤذن لي» فقال أبو بكر: وهل ترجو ذلك بأبي أنت وأمى؟ قال نعم. فحبس أبو بكر نفسه على رسول الله ﷺ ليصحبه، وعلف راحلتين كانتا عنده ورق السمر - وهو الخبط - [حاشية: كذا بالأصلين، والّذي في النهاية: السمر بضم الميم ضرب من شجر الطلح، وأما الخبط فهو ضرب الشجرة لتناثر ورقها، واسم الورق الساقط خبط بفتحتين.] أربعة أشهر، وذكر بعضهم أنه علفهما ستة أشهر.'
+    text:
+      fr: 'Al-Bukhārī rapporte, avec sa chaîne, que ʿĀʾisha, l''épouse du Prophète ﷺ, dit : je n''ai jamais connu mes parents que pratiquant la religion, et il ne passait pas de jour où le Messager d''Allah ﷺ ne vînt à nous aux deux bouts du jour, matin et soir. Quand les musulmans furent éprouvés, Abū Bakr sortit pour émigrer vers la terre d''Abyssinie. Arrivé à Bark al-Ghimād [note de l''édition : Bark al-Ghimād, avec le bāʾ en a ou en i et le ghayn en u ou en i, est un lieu du Yémen, et on a dit qu''il est à cinq nuits au-delà de La Mecque], il rencontra Ibn ad-Daghina, le chef d''al-Qāra. Elle mentionna comment il ramena Abū Bakr à La Mecque et lui donna sa protection, comme nous l''avons donné plus haut à propos de l''émigration en Abyssinie, jusqu''à la parole d''Abū Bakr : je te rends ta protection et j''agrée la protection d''Allah.
+
+
+        Elle dit : le Prophète ﷺ était ce jour-là à La Mecque. Le Prophète ﷺ dit aux musulmans : « On m''a montré la demeure de votre émigration, où il y a des palmiers, entre deux terres noires », ce sont les deux champs de lave. Émigra alors vers Médine qui émigra, et une partie de ceux qui avaient émigré vers l''Abyssinie revint à Médine. Abū Bakr s''apprêta à émigrer vers Médine. Le Messager d''Allah ﷺ lui dit : « Doucement, car j''espère qu''on me le permettra. » Abū Bakr dit : l''espères-tu, toi pour qui je donnerais mon père et ma mère ? Il dit : oui. Abū Bakr se retint pour le Messager d''Allah ﷺ, afin de l''accompagner, et nourrit deux montures qu''il avait de feuilles de samur, c''est-à-dire de khabaṭ [note de l''édition : ainsi dans les deux originaux. Dans an-Nihāya : le samur, avec un mīm en u, est une sorte d''acacia. Quant au khabṭ, c''est frapper l''arbre pour que ses feuilles tombent, et le nom des feuilles tombées est khabaṭ, avec deux a], pendant quatre mois. Certains ont mentionné qu''il les nourrit six mois.'
+      en: 'Al-Bukhari reported, with his chain, that ''A''isha, the wife of the Prophet ﷺ, said: I never knew my parents but practising the religion, and no day passed us but the Messenger of Allah ﷺ came to us in it at the two ends of the day, morning and evening. When the Muslims were tried, Abu Bakr went out emigrating towards the land of Abyssinia. When he reached Bark al-Ghimad [note from the edition: Bark al-Ghimad, with a or i on the ba'' and u or i on the ghayn, is a place in Yemen, and it has been said, five nights beyond Mecca], Ibn ad-Daghina met him, who was the chief of al-Qara. She mentioned how he brought Abu Bakr back to Mecca and gave him his protection, as we have given it before at the emigration to Abyssinia, to the saying of Abu Bakr: I return to you your protection and am content with the protection of Allah.
+
+
+        She said: the Prophet ﷺ was that day in Mecca. The Prophet ﷺ said to the Muslims: "I have been shown the abode of your emigration, with palm trees, between two black tracts", which are the two lava tracts. So those who emigrated did so towards Medina, and some of those who had emigrated towards Abyssinia came back to Medina. Abu Bakr made ready to emigrate towards Medina. The Messenger of Allah ﷺ said to him: "Gently, for I hope to be given permission." Abu Bakr said: do you hope for that, may my father and mother be your ransom? He said: yes. Abu Bakr held himself back for the Messenger of Allah ﷺ, to accompany him, and fed two mounts he had on leaves of samur, which is khabat [note from the edition: so in the two originals. In an-Nihaya: samur, with u on the mim, is a kind of acacia. As for khabt, it is striking the tree so that its leaves scatter, and the name of the fallen leaves is khabat, with two a''s], for four months. Some have mentioned that he fed them six months.'
+      id: 'Al-Bukhari meriwayatkan, dengan sanadnya, bahwa ''Aisyah, istri Nabi ﷺ, berkata: aku tidak pernah mengenal kedua orang tuaku kecuali keduanya memeluk agama ini, dan tidak ada hari yang berlalu bagi kami kecuali Rasulullah ﷺ datang kepada kami pada dua ujung hari, pagi dan petang. Ketika kaum muslimin diuji, Abu Bakar keluar berhijrah menuju negeri Habasyah. Ketika sampai di Bark al-Ghimad [catatan edisi: Bark al-Ghimad, dengan fathah atau kasrah pada ba'' dan dhammah atau kasrah pada ghain, sebuah tempat di Yaman, dan dikatakan lima malam di seberang Makkah], ia ditemui Ibnu ad-Daghinah, pemimpin al-Qarah. ''Aisyah menyebutkan bagaimana ia mengembalikan Abu Bakar ke Makkah dan memberinya perlindungan, seperti telah kami sampaikan pada hijrah ke Habasyah, hingga ucapan Abu Bakar: aku kembalikan kepadamu perlindunganmu dan aku rida dengan perlindungan Allah.
+
+
+        Ia berkata: Nabi ﷺ pada hari itu berada di Makkah. Nabi ﷺ bersabda kepada kaum muslimin: "Telah diperlihatkan kepadaku negeri hijrah kalian, yang berpohon kurma, di antara dua tanah hitam", yaitu dua tanah berbatu hitam. Maka berhijrahlah orang yang berhijrah menuju Madinah, dan sebagian orang yang telah berhijrah ke Habasyah kembali ke Madinah. Abu Bakar bersiap berhijrah menuju Madinah. Rasulullah ﷺ bersabda kepadanya: "Tenanglah, karena aku berharap akan diizinkan." Abu Bakar berkata: apakah engkau mengharapkannya, ayah dan ibuku menjadi tebusanmu? Beliau bersabda: ya. Abu Bakar menahan dirinya demi Rasulullah ﷺ agar menemaninya, dan memberi makan dua tunggangan miliknya dengan daun samur, yaitu khabath [catatan edisi: demikian dalam kedua aslinya. Dalam an-Nihayah: samur, dengan dhammah pada mim, sejenis pohon akasia. Adapun khabth adalah memukul pohon agar daunnya berguguran, dan nama daun yang gugur itu khabath, dengan dua fathah], selama empat bulan. Sebagian menyebutkan bahwa ia memberinya makan enam bulan.'
+  - kind: text
+    folded: false
+    page: 184
+    quran_refs: []
+    text_ar: 'قال ابن شهاب قال عروة قالت عائشة: فبينما نحن يوما جلوس في بيت أبى بكر في حر الظهيرة، فقال قائل لأبى بكر: هذا رسول الله ﷺ متقنعا في ساعة لم يكن يأتينا فيها، فقال أبو بكر: فداء له أبى وأمى، والله ما جاء به في هذه الساعة إلا أمر. قالت فجاء رسول الله ﷺ فاستأذن فأذن له، فدخل فقال النبي ﷺ «أخرج من عندك» فقال أبو بكر: إنما هم أهلك بأبي أنت يا رسول الله. قال فإنه قد أذن لي في الخروج. فقال أبو بكر: الصحبة بأبي أنت وأمى، قال النبي ﷺ «نعم»! قال أبو بكر: فخذ أنت يا رسول الله إحدى راحلتي هاتين. فقال رسول الله ﷺ بالثمن. قالت عائشة فجهزنا هما أحث الجهاز فصنعنا لهما سفرة في جراب، فقطعت أسماء بنت أبى بكر قطعة من نطاقها فربطت به على فم الجراب، فلذلك سميت ذات النطاقين. قالت ثم لحق رسول الله ﷺ وأبو بكر بغار في جبل ثور، فمكثا فيه ثلاث ليال يبيت عندهما عبد الله بن أبى بكر وهو غلام شاب ثقف لقن فيدلج من عندهما بسحر فيصبح مع قريش بمكة كبائت، لا يسمع أمرا يكاد ان به إلا وعاه حتى يأتيهما بخبر ذلك حين يختلط الظلام، ويرعى عليهما عامر بن فهيرة مولى أبى بكر منحة [حاشية: أي غنم فيها لبن، وقد تقع المنحة على الهبة مطلقا لا قرضا ولا عارية. من النهاية.] من غنم فيريحها عليهما حين يذهب ساعة من العشاء، فيبيتان في رسل - وهو لبن منحتهما ورضيعهما - حتى [ينعق بها [حاشية: الّذي في الأصلين: حتى ينعو بهما وفي النهاية نعق الراعي بالغنم ينعق إذا دعاها لتعود اليه.]] عامر بن فهيرة بغلس، يفعل ذلك في كل ليلة من تلك الليالي الثلاث. واستأجر رسول الله ﷺ وأبو بكر رجلا من بنى الدئل وهو من بنى عبد ابن عدي هاديا خريتا - والخريت الماهر بالهداية - قد غمس حلفا في آل العاص بن وائل السهمي وهو على دين كفار قريش فأمناه فدفعا اليه راحلتيهما، وواعداه غار ثور بعد ثلاث ليال براحلتيهما صبح ثلاث ليال. وانطلق معهما عامر بن فهيرة والدليل فأخذ بهم طريق السواحل.'
+    text:
+      fr: 'Ibn Shihāb dit : ʿUrwa dit : ʿĀʾisha dit : un jour que nous étions assis dans la maison d''Abū Bakr, dans la chaleur de midi, quelqu''un dit à Abū Bakr : voici le Messager d''Allah ﷺ, la tête couverte, à une heure où il ne venait pas à nous. Abū Bakr dit : que mon père et ma mère lui soient une rançon ! Par Allah, seule une affaire l''amène à cette heure. Le Messager d''Allah ﷺ vint, demanda la permission d''entrer, qu''on lui donna, et entra. Le Prophète ﷺ dit : « Fais sortir ceux qui sont chez toi. » Abū Bakr dit : ce n''est que ta famille, toi pour qui je donnerais mon père, ô Messager d''Allah. Il dit : on m''a permis de sortir. Abū Bakr dit : la compagnie, toi pour qui je donnerais mon père et ma mère ? Le Prophète ﷺ dit : « Oui. » Abū Bakr dit : prends donc, ô Messager d''Allah, l''une de mes deux montures que voici. Le Messager d''Allah ﷺ dit : contre son prix.
+
+
+        ʿĀʾisha dit : nous les équipâmes au plus vite et leur préparâmes des provisions dans un sac. Asmāʾ bint Abī Bakr coupa un morceau de sa ceinture et en lia l''ouverture du sac. C''est pour cela qu''elle fut appelée la femme aux deux ceintures. Puis le Messager d''Allah ﷺ et Abū Bakr gagnèrent une grotte du mont Thawr et y demeurèrent trois nuits. ʿAbd Allāh ibn Abī Bakr passait la nuit auprès d''eux. C''était un jeune homme avisé et vif d''esprit. Il partait de chez eux avant l''aube et se trouvait au matin avec Quraysh à La Mecque, comme s''il y avait passé la nuit. Il n''entendait rien de ce qu''on tramait contre eux [le texte porte « yakādu an bihi », lire : yuktādāni bihi] sans le retenir, pour leur en apporter la nouvelle quand l''obscurité se mêlait. ʿĀmir ibn Fuhayra, affranchi d''Abū Bakr, faisait paître pour eux des moutons à lait [note de l''édition : c''est-à-dire des moutons qui ont du lait. La minḥa peut désigner le don en général, sans prêt ni emprunt. D''après an-Nihāya] et les ramenait vers eux quand une heure de la nuit était passée. Ils passaient la nuit avec du lait frais, celui de leurs moutons, et leur lait chauffé [le texte porte « raḍīʿihimā », lire : raḍīfihimā], jusqu''à ce que ʿĀmir ibn Fuhayra appelât les bêtes avant l''aube [note de l''édition : dans les deux originaux : « ḥattā yanʿū bihimā ». Dans an-Nihāya : le berger naʿaqa ses moutons quand il les appelle pour qu''ils reviennent à lui]. Il fit ainsi chacune de ces trois nuits.
+
+
+        Le Messager d''Allah ﷺ et Abū Bakr prirent à gages un homme des Banū ad-Diʾl, qui est des Banū ʿAbd ibn ʿAdī, comme guide expert, le khirrīt étant celui qui excelle à guider. Il avait un pacte juré avec la famille d''al-ʿĀṣ ibn Wāʾil as-Sahmī et suivait la religion des mécréants de Quraysh. Ils se fièrent à lui, lui remirent leurs deux montures et lui donnèrent rendez-vous à la grotte de Thawr après trois nuits, avec leurs deux montures, au matin de la troisième. ʿĀmir ibn Fuhayra et le guide partirent avec eux, et il les mena par la route des côtes.'
+      en: 'Ibn Shihab said: ''Urwa said: ''A''isha said: one day as we were sitting in the house of Abu Bakr in the heat of midday, someone said to Abu Bakr: here is the Messenger of Allah ﷺ, his head covered, at an hour at which he did not come to us. Abu Bakr said: may my father and mother be his ransom! By Allah, only some matter has brought him at this hour. The Messenger of Allah ﷺ came and asked leave to enter, was given leave, and came in. The Prophet ﷺ said: "Send out those who are with you." Abu Bakr said: they are only your family, may my father be your ransom, O Messenger of Allah. He said: I have been permitted to go out. Abu Bakr said: companionship, may my father and mother be your ransom? The Prophet ﷺ said: "Yes." Abu Bakr said: then take, O Messenger of Allah, one of these two mounts of mine. The Messenger of Allah ﷺ said: for the price.
+
+
+        ''A''isha said: we equipped them with the greatest haste and made provisions for them in a bag. Asma'' bint Abi Bakr cut a piece of her girdle and tied with it the mouth of the bag. For that she was called the woman of the two girdles. Then the Messenger of Allah ﷺ and Abu Bakr reached a cave in Mount Thawr and stayed in it three nights. ''Abd Allah ibn Abi Bakr spent the night with them, and he was a young man, keen and quick of understanding. He would set out from them before dawn and be in the morning with Quraysh in Mecca, like one who had spent the night there. He heard nothing plotted against them [the text has "yakadu an bihi", read: yuktadani bihi] without retaining it, to bring them news of it when the darkness mingled. ''Amir ibn Fuhayra, freedman of Abu Bakr, pastured for them milch sheep [note from the edition: that is, sheep that have milk. The minha may mean a gift in general, neither loan nor lending. From an-Nihaya] and brought them back to them when an hour of the evening had passed. They spent the night on fresh milk, the milk of their sheep, and their heated milk [the text has "radi''ihima", read: radifihima], until ''Amir ibn Fuhayra called to them before dawn [note from the edition: in the two originals: "hatta yan''u bihima". In an-Nihaya: the herdsman na''aqa to the sheep when he calls them to come back to him]. He did that on each of those three nights.
+
+
+        The Messenger of Allah ﷺ and Abu Bakr hired a man of the Banu ad-Di''l, who is of the Banu ''Abd ibn ''Adi, as an expert guide, the khirrit being the one skilled in guiding. He had a sworn pact with the family of al-''As ibn Wa''il as-Sahmi and was on the religion of the disbelievers of Quraysh. They trusted him, handed him their two mounts and gave him an appointment at the cave of Thawr after three nights, with their two mounts, on the morning of the third. ''Amir ibn Fuhayra and the guide set off with them, and he took them by the way of the coasts.'
+      id: 'Ibnu Syihab berkata: ''Urwah berkata: ''Aisyah berkata: pada suatu hari ketika kami duduk di rumah Abu Bakar di tengah panasnya siang, seseorang berkata kepada Abu Bakar: inilah Rasulullah ﷺ, bertutup kepala, pada saat yang beliau tidak biasa datang kepada kami. Abu Bakar berkata: ayah dan ibuku menjadi tebusannya! Demi Allah, tidak ada yang membawanya pada saat ini kecuali suatu perkara. Rasulullah ﷺ datang dan meminta izin, lalu diizinkan, dan beliau masuk. Nabi ﷺ bersabda: "Keluarkanlah orang yang ada di sisimu." Abu Bakar berkata: mereka hanyalah keluargamu, ayahku menjadi tebusanmu, wahai Rasulullah. Beliau bersabda: aku telah diizinkan keluar. Abu Bakar berkata: menemanimu, ayah dan ibuku menjadi tebusanmu? Nabi ﷺ bersabda: "Ya." Abu Bakar berkata: maka ambillah, wahai Rasulullah, salah satu dari dua tungganganku ini. Rasulullah ﷺ bersabda: dengan harganya.
+
+
+        ''Aisyah berkata: kami menyiapkan perlengkapan keduanya secepat mungkin dan membuat bekal bagi keduanya dalam sebuah kantong kulit. Asma'' binti Abi Bakar memotong sepotong ikat pinggangnya dan mengikat dengannya mulut kantong itu. Karena itulah ia dinamai pemilik dua ikat pinggang. Kemudian Rasulullah ﷺ dan Abu Bakar sampai di sebuah gua di gunung Tsur dan tinggal di sana tiga malam. ''Abdullah bin Abi Bakar bermalam di sisi keduanya, dan ia seorang pemuda yang cerdas dan cepat paham. Ia berangkat dari sisi keduanya sebelum fajar dan pada pagi hari telah berada bersama Quraisy di Makkah, seperti orang yang bermalam di sana. Ia tidak mendengar suatu tipu daya terhadap keduanya [teks memuat "yakadu an bihi", baca: yuktadani bihi] kecuali ia mengingatnya, hingga membawa beritanya kepada keduanya ketika kegelapan telah bercampur. ''Amir bin Fuhairah, maula Abu Bakar, menggembalakan bagi keduanya kambing perahan [catatan edisi: yaitu kambing yang ada susunya. Minhah kadang bermakna pemberian secara umum, bukan utang dan bukan pinjaman. Dari an-Nihayah] dan membawanya kembali kepada keduanya ketika telah berlalu sesaat dari malam. Keduanya bermalam dengan susu segar, yaitu susu kambing keduanya, dan susu yang dihangatkan [teks memuat "radhi''ihima", baca: radhifihima], hingga ''Amir bin Fuhairah memanggil kambing itu sebelum fajar [catatan edisi: dalam kedua aslinya: "hatta yan''u bihima". Dalam an-Nihayah: penggembala na''aqa kepada kambingnya apabila memanggilnya agar kembali kepadanya]. Ia melakukan itu pada setiap malam dari ketiga malam itu.
+
+
+        Rasulullah ﷺ dan Abu Bakar menyewa seorang lelaki dari Bani ad-Di''l, yaitu dari Bani ''Abd bin ''Adi, sebagai penunjuk jalan yang ahli, dan khirrit adalah orang yang mahir menunjukkan jalan. Ia mempunyai sumpah persekutuan dengan keluarga al-''Ash bin Wa''il as-Sahmi dan memeluk agama orang-orang kafir Quraisy. Keduanya memercayainya, menyerahkan kedua tunggangan mereka kepadanya, dan berjanji dengannya di gua Tsur sesudah tiga malam, dengan kedua tunggangan mereka, pada pagi malam ketiga. ''Amir bin Fuhairah dan penunjuk jalan itu berangkat bersama keduanya, dan ia membawa mereka melalui jalan pesisir.'
+  quiz:
+  - block: 1
+    question:
+      ar: لماذا سميت أسماء ذات النطاقين؟
+      fr: Pourquoi Asmāʾ fut-elle appelée la femme aux deux ceintures ?
+      en: Why was Asma' called the woman of the two girdles?
+      id: Mengapa Asma' dinamai pemilik dua ikat pinggang?
+    options:
+      ar:
+      - لأنها ربطت الجراب بقطعة من نطاقها
+      - لأنها كانت تبيع الثياب
+      - لأنها أهدت نطاقا للنبي ﷺ
+      - لأنها نسجت كسوة الكعبة
+      fr:
+      - Elle lia le sac de provisions avec un morceau de sa ceinture
+      - Elle vendait des vêtements
+      - Elle offrit une ceinture au Prophète ﷺ
+      - Elle tissa l'étoffe de la Kaʿba
+      en:
+      - She tied the bag of provisions with a piece of her girdle
+      - She sold clothes
+      - She gave a girdle to the Prophet ﷺ
+      - She wove the cloth of the Ka'ba
+      id:
+      - Ia mengikat kantong bekal dengan sepotong ikat pinggangnya
+      - Ia menjual pakaian
+      - Ia menghadiahkan ikat pinggang kepada Nabi ﷺ
+      - Ia menenun kain Ka'bah
+  - block: 1
+    question:
+      ar: كيف قبل النبي ﷺ إحدى الراحلتين؟
+      fr: À quelle condition le Prophète ﷺ prit-il l'une des deux montures ?
+      en: On what condition did the Prophet ﷺ take one of the two mounts?
+      id: Dengan syarat apa Nabi ﷺ menerima salah satu tunggangan?
+    options:
+      ar:
+      - بالثمن
+      - هدية
+      - عارية
+      - بلا شرط
+      fr:
+      - En la payant
+      - En cadeau
+      - En prêt
+      - Sans condition
+      en:
+      - By paying for it
+      - As a gift
+      - As a loan
+      - Without condition
+      id:
+      - Dengan membayarnya
+      - Sebagai hadiah
+      - Sebagai pinjaman
+      - Tanpa syarat
+  - block: 0
+    question:
+      ar: كم أطعم أبو بكر الراحلتين استعدادا للسفر، في رواية البخاري؟
+      fr: Selon al-Bukhārī, combien de temps Abū Bakr nourrit-il les deux montures ?
+      en: According to al-Bukhari, how long did Abu Bakr feed the two mounts?
+      id: Menurut al-Bukhari, berapa lama Abu Bakar memberi makan kedua tunggangan?
+    options:
+      ar:
+      - أربعة أشهر
+      - أسبوعا
+      - سنتين
+      - عشرة أيام
+      fr:
+      - Quatre mois
+      - Une semaine
+      - Deux ans
+      - Dix jours
+      en:
+      - Four months
+      - A week
+      - Two years
+      - Ten days
+      id:
+      - Empat bulan
+      - Seminggu
+      - Dua tahun
+      - Sepuluh hari

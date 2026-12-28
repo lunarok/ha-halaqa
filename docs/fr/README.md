@@ -997,6 +997,8 @@ vous avez lu. Chapitres disponibles :
     douze naqībs, la capture de Saʿd ibn ʿUbāda, l'idole de ʿAmr ibn al-Jamūḥ.
 23. **Le début de l'émigration** (7 épisodes) : Umm Salama, la maison des Banū Jaḥsh, ʿUmar et ʿAyyāsh,
     Ṣuhayb, l'assemblée de Dār an-Nadwa, la nuit du complot.
+24. **La grotte de Thawr** (6 épisodes) : la compagnie d'Abū Bakr, Asmāʾ, la toile de l'araignée,
+    « deux dont Allah est le troisième ».
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
