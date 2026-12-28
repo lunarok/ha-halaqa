@@ -29,7 +29,8 @@ CHAPTERS = {
     "nasab": 6, "mawlid": 7, "rida": 9, "shabab": 9, "bisharat": 16,
     "wahy": 11, "awwalun": 14, "dawa": 11, "adha": 10, "mujadala": 7,
     "habasha": 10, "umar": 6, "hisar": 9, "naqd": 8, "tufayl": 10, "isra": 10, "qamar": 4,
-    "wafat": 7, "taif": 8, "qabail": 7, "ansar": 8}
+    "wafat": 7, "taif": 8, "qabail": 7, "ansar": 8,
+    "aqaba2": 9}
 
 
 @pytest.fixture(scope="module")

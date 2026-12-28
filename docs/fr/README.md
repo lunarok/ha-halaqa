@@ -993,6 +993,8 @@ vous avez lu. Chapitres disponibles :
     généalogiste, les Banū Shaybān, le regret de Maysara.
 21. **Les premiers Anṣār** (8 épisodes) : Suwayd et Iyās, les six hommes des Khazraj, la première
     ʿAqaba, Muṣʿab à Médine, l'islam d'Usayd et de Saʿd ibn Muʿādh, l'hésitation d'Abū Qays.
+22. **La seconde allégeance d'al-ʿAqaba** (9 épisodes) : la qibla d'al-Barāʾ, la nuit du ravin, les
+    douze naqībs, la capture de Saʿd ibn ʿUbāda, l'idole de ʿAmr ibn al-Jamūḥ.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

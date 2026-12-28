@@ -971,6 +971,8 @@ available:
     young genealogist, the Banu Shayban, the regret of Maysara.
 21. **The first Ansar** (8 episodes): Suwayd and Iyas, the six men of the Khazraj, the first
     'Aqaba, Mus'ab in Medina, the Islam of Usayd and Sa'd ibn Mu'adh, the hesitation of Abu Qays.
+22. **The second pledge of al-'Aqaba** (9 episodes): the qibla of al-Bara', the night of the ravine,
+    the twelve naqibs, the capture of Sa'd ibn 'Ubada, the idol of 'Amr ibn al-Jamuh.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
