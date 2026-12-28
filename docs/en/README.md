@@ -1094,6 +1094,7 @@ available:
 123. **The condolences, the elegies and what he left** (6 episodes): "In Allah is a consolation", Suhayl in Mecca, the elegy of Hassan, neither dinar nor dirham, the rider under the tree.
 124. **"We are not inherited from"** (4 episodes): a charity and not an inheritance, Fadak, 'Ali renews his pledge, 'Umar calls the Companions to witness, Abu Bakr visits Fatima in her illness.
 125. **His wives, the mothers of the believers** (8 episodes): Khadija and her daughters, the nine wives he left, the order of his marriages, Mariya and Rayhana.
+126. **His children** (4 episodes): their number and their order, his four daughters, his son Ibrahim, "the eye sheds tears and the heart grieves".
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

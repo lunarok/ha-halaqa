@@ -1104,6 +1104,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 123. **Takziah, syair duka dan apa yang beliau tinggalkan** (6 episode): "Pada Allah ada penghiburan", Suhail di Makkah, syair duka Hassan, tidak dinar tidak dirham, pengendara di bawah pohon.
 124. **"Kami tidak diwarisi"** (4 episode): sedekah dan bukan warisan, Fadak, 'Ali memperbarui baiatnya, 'Umar meminta kesaksian para sahabat, Abu Bakar menjenguk Fathimah.
 125. **Istri-istri beliau, Ummahatul Mukminin** (8 episode): Khadijah dan putri-putrinya, sembilan istri yang beliau tinggalkan, urutan pernikahan beliau, Mariyah dan Raihanah.
+126. **Anak-anak beliau** (4 episode): jumlah dan urutan mereka, keempat putrinya, putranya Ibrahim, "mata berlinang dan hati bersedih".
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
