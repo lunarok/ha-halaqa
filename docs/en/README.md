@@ -1043,6 +1043,7 @@ available:
 72. **Al-Hajjaj ibn 'Ilat, Wadi al-Qura and the detachments** (8 episodes): the ruse in Mecca, Tayma', the people of Khaybar after the conquest, Usama, the scout of al-Kadid, Abu Hadrad, Muhallim, the fire.
 73. **The 'umra of fulfillment** (9 episodes): the names, the brisk walk, Ibn Rawaha's verses, three nights in Mecca, the weapons left at Ya'jaj, Maymuna, Hamza's daughter, the end of the year seven.
 74. **The Islam of 'Amr ibn al-'As and Khalid ibn al-Walid** (5 episodes): 'Amr with the Negus, the road to Medina, Khalid's letter and dream, his pledge, Shuja' and Ka'b.
+75. **The expedition of Mu'ta** (12 episodes): the three commanders, Ma'an, the battle, Khalid, the Prophet's ﷺ account on the pulpit, the return, Ja'far's orphans.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
