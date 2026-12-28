@@ -1041,6 +1041,7 @@ available:
 70. **Khaybar: Safiyya, the strongholds and the division** (8 episodes): the prohibitions, hunger, the marriage to Safiyya, the agreement, Ibn Rawaha, the shares, Fadak and the inheritance.
 71. **Khaybar: Ja'far, the poisoned sheep and the return** (8 episodes): the women, the people of the ship, Aban, Bishr, Abu Ayyub, the sleep before dawn, the martyrs.
 72. **Al-Hajjaj ibn 'Ilat, Wadi al-Qura and the detachments** (8 episodes): the ruse in Mecca, Tayma', the people of Khaybar after the conquest, Usama, the scout of al-Kadid, Abu Hadrad, Muhallim, the fire.
+73. **The 'umra of fulfillment** (9 episodes): the names, the brisk walk, Ibn Rawaha's verses, three nights in Mecca, the weapons left at Ya'jaj, Maymuna, Hamza's daughter, the end of the year seven.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
