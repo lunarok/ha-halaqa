@@ -1081,6 +1081,7 @@ vous avez lu. Chapitres disponibles :
 88. **Le siège d'aṭ-Ṭāʾif** (8 épisodes) : les portes fermées, la tombe d'Abū Righāl, le siège, les esclaves affranchis, le mangonneau, le départ, les martyrs, Ṣakhr al-Aḥmasī.
 89. **Le partage du butin de Hawāzin** (7 épisodes) : la délégation, le manteau, quatre-vingts brebis pour un coup, le reproche et les larmes des Anṣār, ʿAbbās ibn Mirdās, les dons.
 90. **À al-Jiʿrāna** (4 épisodes) : Mālik ibn ʿAwf, celui qui contesta le partage, ash-Shaymāʾ, an-Nuḍayr.
+91. **La ʿumra d'al-Jiʿrāna et Kaʿb ibn Zuhayr** (10 épisodes) : la ʿumra de nuit, l'homme au parfum, ʿAttāb à La Mecque, la lettre de Bujayr, Kaʿb à Médine, « Suʿād s'en est allée », le manteau, l'éloge des Anṣār, l'an huit, Dhū al-Khalaṣa.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

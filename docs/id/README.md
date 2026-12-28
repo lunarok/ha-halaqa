@@ -1069,6 +1069,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 88. **Pengepungan Thaif** (8 episode): gerbang yang ditutup, kubur Abu Righal, pengepungan, budak-budak yang dimerdekakan, manjaniq, keberangkatan, para syuhada, Shakhr al-Ahmasi.
 89. **Pembagian ganimah Hawazin** (7 episode): utusan, jubah, delapan puluh domba untuk satu pukulan, keluhan dan air mata kaum Anshar, 'Abbas bin Mirdas, pemberian-pemberian.
 90. **Di al-Ji'ranah** (4 episode): Malik bin 'Auf, orang yang menentang pembagian, asy-Syaima', an-Nudhair.
+91. **Umrah al-Ji'ranah dan Ka'b bin Zuhair** (10 episode): umrah di malam hari, lelaki yang berwewangian, 'Attab di Makkah, surat Bujair, Ka'b di Madinah, "Su'ad telah pergi", selimut, pujian bagi kaum Anshar, tahun delapan, Dzul Khalashah.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

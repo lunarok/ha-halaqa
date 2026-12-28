@@ -1059,6 +1059,7 @@ available:
 88. **The siege of at-Ta'if** (8 episodes): the shut gates, the grave of Abu Righal, the siege, the freed slaves, the mangonel, the departure, the martyrs, Sakhr al-Ahmasi.
 89. **The sharing of the spoils of Hawazin** (7 episodes): the delegation, the cloak, eighty ewes for one blow, the reproach and the tears of the Ansar, 'Abbas ibn Mirdas, the gifts.
 90. **At al-Ji'rana** (4 episodes): Malik ibn 'Awf, the one who disputed the sharing, ash-Shayma', an-Nudayr.
+91. **The umra of al-Ji'rana and Ka'b ibn Zuhayr** (10 episodes): the umra by night, the man with the perfume, 'Attab in Mecca, Bujayr's letter, Ka'b in Medina, "Su'ad has departed", the cloak, the praise of the Ansar, the year eight, Dhu al-Khalasa.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
