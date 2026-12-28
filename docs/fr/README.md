@@ -959,6 +959,8 @@ vous avez lu. Chapitres disponibles :
    la lumière, son nom, les signes de cette nuit.
 3. **Son allaitement et son enfance ﷺ** (9 épisodes) : Ḥalīma, l'ouverture de la
    poitrine, la mort de sa mère, son grand-père, son oncle, le moine Baḥīrā.
+4. **Sa jeunesse ﷺ** (9 épisodes) : la guerre d'al-Fijār, le pacte d'al-Fuḍūl, son
+   mariage avec Khadīja, la reconstruction de la Kaʿba.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

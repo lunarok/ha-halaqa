@@ -96,6 +96,9 @@ function loadFont(): void {
   document.head.appendChild(style);
 }
 
+/** The titles of the book, marked §…§ in the data, on a line of their own. */
+const titles = (text: string) => text.replace(/\s*§([^§]+)§\s*/g, "\n\n$1\n\n").trim();
+
 /** Colour the verses: ﴿…﴾ in the Arabic, {…} in the translations. */
 function withVerses(text: string) {
   return text
@@ -426,7 +429,7 @@ export class HalaqaAnbiyaCard extends LitElement {
         ? html`<p class="sub">${this._t("more_untranslated")}</p>`
         : nothing}
       ${showAr || pending
-        ? html`<p class="ar" lang="ar" dir="rtl">${withVerses(b.text_ar)}</p>`
+        ? html`<p class="ar" lang="ar" dir="rtl">${withVerses(titles(b.text_ar))}</p>`
         : nothing}
       ${showTr && b.text
         ? html`<p class="tr" lang=${language} dir="ltr">${withVerses(b.text)}</p>`

@@ -947,6 +947,8 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
    namanya, tanda-tanda malam itu.
 3. **Penyusuan dan masa kecilnya ﷺ** (9 episode): Halimah, pembelahan dada, wafatnya
    ibunya, kakeknya, pamannya, rahib Bahira.
+4. **Masa mudanya ﷺ** (9 episode): perang al-Fijar, perjanjian al-Fudhul, pernikahannya
+   dengan Khadijah, pembangunan kembali Ka'bah.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya

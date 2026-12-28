@@ -935,6 +935,8 @@ available:
    light, his name, the signs of that night.
 3. **His nursing and childhood ﷺ** (9 episodes): Halima, the opening of the chest, the
    death of his mother, his grandfather, his uncle, the monk Bahira.
+4. **His youth ﷺ** (9 episodes): the war of al-Fijar, the pact of al-Fudul, his marriage
+   to Khadija, the rebuilding of the Ka'ba.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
