@@ -1022,6 +1022,7 @@ available:
 51. **Year 4: Abu Salama and ar-Raji'** (8 episodes): 'Asim protected by the wasps, Zayd ibn ad-Dathina, the two rak'as of Khubayb.
 52. **'Amr ibn Umayya and Bi'r Ma'una** (7 episodes): the Bedouin with the dagger, the seventy reciters, 'Amir ibn Fuhayra.
 53. **The Banu an-Nadir** (6 episodes): the rock, the siege, the sura al-Hashr, 'Amr ibn Su'da.
+54. **The Banu Lihyan and Dhat ar-Riqa'** (5 episodes): the prayer of fear, Ghawrath, the two watchmen, Jabir's camel.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come

@@ -1032,6 +1032,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 51. **Tahun ke-4: Abu Salamah dan ar-Raji'** (8 episode): 'Ashim dilindungi tawon, Zaid bin ad-Datsinah, dua rakaat Khubaib.
 52. **'Amr bin Umayyah dan Bi'r Ma'unah** (7 episode): orang Badui dengan belati, tujuh puluh qari, 'Amir bin Fuhairah.
 53. **Bani an-Nadhir** (6 episode): batu besar, pengepungan, surah al-Hasyr, 'Amr bin Su'da.
+54. **Bani Lihyan dan Dzatur Riqa'** (5 episode): shalat khauf, Ghaurats, dua penjaga, unta Jabir.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
