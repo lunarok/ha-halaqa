@@ -1122,6 +1122,7 @@ vous avez lu. Chapitres disponibles :
 129. **Ses serviteurs parmi les Compagnons** (6 épisodes) : Anas ibn Mālik, Bilāl, Dhū Mikhmar, Rabīʿa ibn Kaʿb, Ibn Masʿūd, ʿUqba, Qays, al-Mughīra, al-Miqdād et le lait béni.
 130. **Ses scribes et ses hommes de confiance** (10 épisodes) : Ubayy ibn Kaʿb, Khālid ibn al-Walīd, az-Zubayr, Zayd ibn Thābit, ʿĀmir ibn Fuhayra, les quatre califes, Muʿāwiya, l'anneau, le nombre des Compagnons.
 131. **Ses objets : anneau, armes et montures** (7 épisodes) : l'anneau, le sabre Dhū al-Faqār, les sandales, la coupe, le khôl, le manteau, les chevaux, la mule et l'âne.
+132. **Shamāʾil : sa beauté éclatante** (9 épisodes) : son visage, son teint, ʿAlī et le rabbin, ses yeux, sa démarche, ses cheveux.
 
 Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
 place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra

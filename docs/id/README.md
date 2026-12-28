@@ -1110,6 +1110,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 129. **Para pelayan beliau dari kalangan sahabat** (6 episode): Anas bin Malik, Bilal, Dzu Mikhmar, Rabi'ah bin Ka'b, Ibnu Mas'ud, 'Uqbah, Qais, al-Mughirah, al-Miqdad dan susu yang berkah.
 130. **Para penulis dan orang kepercayaan beliau** (10 episode): Ubay bin Ka'b, Khalid bin al-Walid, az-Zubair, Zaid bin Tsabit, 'Amir bin Fuhairah, empat khalifah, Mu'awiyah, cincin, jumlah sahabat.
 131. **Benda milik beliau: cincin, senjata, dan tunggangan** (7 episode): cincin, pedang Dzu al-Faqar, sandal, cawan, celak, mantel, kuda, bagal, dan keledai.
+132. **Syamail: ketampanan beliau yang gemilang** (9 episode): wajah, warna kulit, 'Ali dan rabi Yahudi, mata, cara berjalan, rambut.
 
 Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
 tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
