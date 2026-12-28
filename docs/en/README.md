@@ -1099,6 +1099,7 @@ available:
 128. **His slave girls** (4 episodes): Umm Ayman "my mother after my mother", Khulaysa, Razina, Salma, Shirin, Maymuna, Umm 'Ayyash.
 129. **His servants among the Companions** (6 episodes): Anas ibn Malik, Bilal, Dhu Mikhmar, Rabi'a ibn Ka'b, Ibn Mas'ud, 'Uqba, Qays, al-Mughira, al-Miqdad and the blessed milk.
 130. **His scribes and his trusted men** (10 episodes): Ubayy ibn Ka'b, Khalid ibn al-Walid, az-Zubayr, Zayd ibn Thabit, 'Amir ibn Fuhayra, the four caliphs, Mu'awiya, the ring, the number of the Companions.
+131. **His belongings: ring, weapons and mounts** (7 episodes): the ring, the sword Dhu al-Faqar, the sandals, the cup, the kohl, the mantle, the horses, the mule and the donkey.
 
 The main narrative is translated first. The long secondary passages stay in their
 place, folded under "Go further": they are in Arabic, and their translation will come
