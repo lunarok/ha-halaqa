@@ -1150,6 +1150,7 @@ vous avez lu. Chapitres disponibles :
 157. **Preuves de la prophétie : les discordes et ʿAlī ibn Abī Ṭālib** (8 épisodes) : le sabre de bois, al-Ḥawʾab, ʿAlī et az-Zubayr, ʿAmmār, les Khārijites, le meurtre de ʿAlī.
 158. **Preuves de la prophétie : al-Ḥasan, la mer et les Turcs** (8 épisodes) : la paix d'al-Ḥasan, le Shām, Umm Ḥarām, l'Inde, les Turcs, ʿAbd Allāh ibn Salām, Ḥujr.
 159. **Preuves de la prophétie : al-Ḥusayn, al-Ḥarra et al-Ḥajjāj** (8 épisodes) : la terre rouge, Karbalāʾ, al-Ḥarra, Ibn ʿAbbās, les trente imposteurs, al-Ḥajjāj.
+160. **Preuves de la prophétie : les Banū Umayya et les Banū al-ʿAbbās** (7 épisodes) : ʿUmar ibn ʿAbd al-ʿAzīz, le djinn Surraq, « dans cent ans », les mille mois, les étendards noirs.
 
 Les longs passages secondaires (chaînes de transmission, versions parallèles,
 discussions des savants) restent à leur place, repliés et traduits. Trois passages

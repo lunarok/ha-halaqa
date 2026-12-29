@@ -1138,6 +1138,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 157. **Bukti-bukti Kenabian: fitnah-fitnah dan 'Ali bin Abi Thalib** (8 episode): pedang kayu, al-Hau'ab, 'Ali dan az-Zubair, 'Ammar, Khawarij, pembunuhan 'Ali.
 158. **Bukti-bukti Kenabian: al-Hasan, laut dan bangsa Turk** (8 episode): perdamaian al-Hasan, Syam, Ummu Haram, India, bangsa Turk, 'Abdullah bin Salam, Hujr.
 159. **Bukti-bukti Kenabian: al-Husain, al-Harrah dan al-Hajjaj** (8 episode): tanah merah, Karbala', al-Harrah, Ibnu 'Abbas, tiga puluh pendusta, al-Hajjaj.
+160. **Bukti-bukti Kenabian: Bani Umayyah dan Bani al-'Abbas** (7 episode): 'Umar bin 'Abdul 'Aziz, jin Surraq, "seratus tahun lagi", seribu bulan, panji-panji hitam.
 
 Bagian-bagian sekunder yang panjang (rantai sanad, riwayat paralel, pembahasan para
 ulama) tetap di tempatnya, dilipat dan diterjemahkan. Tiga bagian yang peka, dalam dua
