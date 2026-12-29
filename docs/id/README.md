@@ -1117,6 +1117,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 136. **Syamail: kedermawanan, kerendahan hati dan gurauan beliau** (6 episode): angin yang diembuskan, harta dari al-Bahrain, pekerjaan di rumah, lembaran Sahl, anak unta betina, Zahir.
 137. **Syamail: kezuhudan beliau** (11 episode): hamba dan nabi, tikar, pengendara dan pohon, roti jelai, dua yang hitam, alas tidur, tujuh dinar, Bilal dan utang-utang, duduk bersama kaum lemah.
 138. **Syamail: ibadah, keberanian dan kitab-kitab terdahulu** (10 episode): hamba yang bersyukur, air mata, Badar dan Hunain, gambarannya dalam Taurat, umat Ahmad, gambar para nabi, salam Zaid bin 'Amr.
+139. **Bukti-bukti Kenabian: Al-Qur'an dan riwayat hidupnya** (9 episode): tantangan, Nabi yang ummi, kisah masa lalu, tanda-tanda di segala ufuk, "wahyu", Ibnu Taimiyah tentang riwayat hidup, syariat, umat dan kejujuran beliau.
 
 Bagian-bagian sekunder yang panjang (rantai sanad, riwayat paralel, pembahasan para
 ulama) tetap di tempatnya, dilipat dan diterjemahkan. Tiga bagian yang peka, dalam dua

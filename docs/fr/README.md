@@ -1129,6 +1129,7 @@ vous avez lu. Chapitres disponibles :
 136. **Shamāʾil : sa générosité, sa modestie, son humour** (6 épisodes) : le vent envoyé, l'argent d'al-Baḥrayn, le travail à la maison, la feuille de Sahl, le petit de la chamelle, Zāhir.
 137. **Shamāʾil : son ascétisme** (11 épisodes) : serviteur et prophète, la natte, le cavalier et l'arbre, le pain d'orge, les deux noires, le lit, les sept dinars, Bilāl et les dettes, assis avec les faibles.
 138. **Shamāʾil : son adoration, son courage et les livres anciens** (10 épisodes) : le serviteur reconnaissant, les larmes, Badr et Ḥunayn, sa description dans la Torah, la communauté d'Aḥmad, les images des prophètes, le salut de Zayd ibn ʿAmr.
+139. **Preuves de la prophétie : le Coran et sa vie** (9 épisodes) : le défi, le Prophète illettré, les récits du passé, les signes dans les horizons, « une révélation », Ibn Taymiyya sur sa vie, sa Loi, sa communauté et sa véracité.
 
 Les longs passages secondaires (chaînes de transmission, versions parallèles,
 discussions des savants) restent à leur place, repliés et traduits. Trois passages
