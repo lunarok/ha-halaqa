@@ -1108,6 +1108,7 @@ available:
 137. **Shama'il: his asceticism** (11 episodes): servant and prophet, the mat, the rider and the tree, barley bread, the two black things, the bed, the seven dinars, Bilal and the debts, sitting with the weak.
 138. **Shama'il: his worship, his courage and the earlier books** (10 episodes): the thankful servant, the tears, Badr and Hunayn, his description in the Torah, the community of Ahmad, the images of the prophets, the greeting of Zayd ibn 'Amr.
 139. **Proofs of Prophethood: the Qur'an and his life** (9 episodes): the challenge, the unlettered Prophet, the stories of the past, the signs in the horizons, "a revelation", Ibn Taymiyya on his life, his Law, his community and his truthfulness.
+140. **Proofs of Prophethood: the moon split and the hadith of the sun** (11 episodes): the Companions who saw it, why the whole earth did not know of it, and the hadith of the sun's return, examined route by route and judged forged.
 
 The long secondary passages (chains of transmission, parallel versions, discussions
 of the scholars) stay in their place, folded and translated. Three sensitive passages,
