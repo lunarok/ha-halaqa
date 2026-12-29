@@ -1,13 +1,12 @@
 # Halaqa
 
 Home Assistant integration to **read, memorize and review** the Quran, hadith
-and fiqh, and read the stories of the prophets, at home. Display name « Halaqa », domain `halaqa`.
+and fiqh, and read the stories of the prophets and the sira, at home. Display name « Halaqa », domain `halaqa`.
 
-> Status: the four steps are usable: khatm planning and reading card, hifz
-> (with looped listening), hadith collections (An-Nawawi's 40, Ibn Rajab's
-> additions, Bulugh al-Maram's Kitab al-Jami'), and fiqh (Shafi'i matn,
-> translations still drafts to be checked by a teacher). The stories of the
-> prophets are complete, from Adam to 'Isa (drafts too).
+> Status: **stable (1.0)**. The six modules are complete: khatm, hifz, hadith,
+> fiqh, stories of the prophets and life of the Prophet ﷺ. This is about the
+> software: the AI translations and the Anbiya and Sira quiz questions are
+> still **drafts** to be checked by a teacher.
 
 📖 **User guide**: [Français](docs/fr/README.md) · [English](docs/en/README.md) ·
 [Bahasa Indonesia](docs/id/README.md) · [العربية](docs/ar/README.md)
@@ -396,8 +395,8 @@ The next part of the same book, read exactly like Anbiya: the code is shared
 - One YAML file per chapter in `data/sira/` (format `halaqa-sira/1`: the format of
   Anbiya, with `chapter:` instead of `prophet:`). Keys are `sira:nasab.01`.
 - The card uses the WebSocket commands of Anbiya with `module: sira`.
-- Available: his noble lineage (6 episodes). The other chapters follow, in the
-  order of the book.
+- Complete: 166 chapters and 1,319 episodes, in the order of the book, from his
+  noble lineage to the Proofs of Prophethood.
 
 ## Recordings (every card)
 
