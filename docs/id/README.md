@@ -1127,6 +1127,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 146. **Bukti-bukti Kenabian: pohon-pohon yang patuh dan batang kurma yang merintih** (11 episode): dua pohon di lembah, tandan yang turun dari pohon kurma, pohon yang bersaksi, sembilan hadis tentang batang kurma.
 147. **Bukti-bukti Kenabian: kerikil yang bertasbih dan unta yang mengadu** (11 episode): kerikil di telapak tangan, batu yang memberi salam, unta-unta yang bersujud, perjalanan Ya'la, unta yang meminta perlindungan.
 148. **Bukti-bukti Kenabian: serigala, singa dan kijang** (7 episode): serigala yang berbicara kepada penggembala, utusan para serigala, singa Safinah, kijang yang kembali.
+149. **Bukti-bukti Kenabian: biawak, burung dan tongkat yang bercahaya** (5 episode): orang badui dan biawak, burung yang kehilangan anaknya, tongkat yang menerangi, Tamim ad-Dari dan api.
 
 Bagian-bagian sekunder yang panjang (rantai sanad, riwayat paralel, pembahasan para
 ulama) tetap di tempatnya, dilipat dan diterjemahkan. Tiga bagian yang peka, dalam dua
