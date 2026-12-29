@@ -1129,6 +1129,7 @@ available:
 158. **Proofs of Prophethood: al-Hasan, the sea and the Turks** (8 episodes): the peace of al-Hasan, Sham, Umm Haram, India, the Turks, 'Abd Allah ibn Salam, Hujr.
 159. **Proofs of Prophethood: al-Husayn, al-Harra and al-Hajjaj** (8 episodes): the red earth, Karbala', al-Harra, Ibn 'Abbas, the thirty impostors, al-Hajjaj.
 160. **Proofs of Prophethood: the Banu Umayya and the Banu al-'Abbas** (7 episodes): 'Umar ibn 'Abd al-'Aziz, the jinn Surraq, "in a hundred years", the thousand months, the black banners.
+161. **Proofs of Prophethood: the twelve caliphs and the fire of the Hijaz** (7 episodes): Baghdad, Malik and ash-Shafi'i, the best generation, half a day, the renewal of every century.
 
 The long secondary passages (chains of transmission, parallel versions, discussions
 of the scholars) stay in their place, folded and translated. Three sensitive passages,
