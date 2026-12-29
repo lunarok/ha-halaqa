@@ -1156,6 +1156,7 @@ vous avez lu. Chapitres disponibles :
 163. **Preuves de la prophétie : face à Ibrāhīm** (11 épisodes) : le feu qui ne brûle pas, l'ami intime et le bien-aimé, les voiles, les idoles, le Voyage nocturne.
 164. **Preuves de la prophétie : face à Mūsā, et le soleil retenu** (15 épisodes) : les neuf signes, le tronc qui gémit, la lune fendue, l'eau des doigts, le soleil retenu.
 165. **Preuves de la prophétie : face à Idrīs, Dāwūd et Sulaymān** (11 épisodes) : le renom élevé, les louanges des prophètes, le fer amolli, le vent, l'ʿifrīt, le langage des oiseaux.
+166. **Preuves de la prophétie : face à ʿĪsā** (17 épisodes) : l'épaule qui parla, l'œil de Qatāda, l'aveugle guéri, la Table, le renoncement, le poème d'aṣ-Ṣarṣarī.
 
 Les longs passages secondaires (chaînes de transmission, versions parallèles,
 discussions des savants) restent à leur place, repliés et traduits. Trois passages
