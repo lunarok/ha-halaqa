@@ -949,9 +949,8 @@ C'est la suite du même livre, *al-Bidaya wa-n-Nihaya*, et le module se lit **co
 en arabe avec une traduction, passages secondaires repliés, quiz sur les épisodes
 lus. Les réglages et les entités sont les mêmes, et la progression est séparée.
 
-La sira est longue : elle arrive **chapitre par chapitre**, au fil des mises à
-jour. Les nouveaux épisodes s'ajoutent à la suite, sans rien changer à ce que
-vous avez lu. Chapitres disponibles :
+La sira est longue : 166 chapitres, **1 319 épisodes**. Elle est complète, du
+lignage du Prophète ﷺ à la fin des preuves de sa prophétie. Les chapitres :
 
 1. **Sa noble lignée ﷺ** (6 épisodes) : ses noms, ses aïeux, sa lignée jusqu'à
    ʿAdnān.

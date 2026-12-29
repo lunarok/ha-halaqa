@@ -938,8 +938,8 @@ Katsir**. Ini lanjutan dari kitab yang sama, *al-Bidayah wan-Nihayah*, dan dibac
 bahasa Arab dengan terjemahan, bagian sekunder dilipat, dan kuis tentang episode
 yang sudah dibaca. Pengaturan dan entitasnya sama, dan kemajuannya terpisah.
 
-Sirah ini panjang: isinya datang **bab demi bab** bersama pembaruan. Episode baru
-ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
+Sirah ini panjang: 166 bab, **1.319 episode**. Isinya lengkap, dari nasab Nabi ﷺ
+sampai akhir bukti-bukti kenabiannya. Bab-babnya:
 
 1. **Nasabnya yang mulia ﷺ** (6 episode): nama-namanya, leluhurnya, dan nasabnya
    sampai 'Adnan.

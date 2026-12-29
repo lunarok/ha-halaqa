@@ -925,9 +925,8 @@ reads **like [Anbiya](#15-anbiya-the-stories-of-the-prophets)**: an episode ever
 N days, in Arabic with a translation, secondary passages folded, a quiz on the
 episodes read. The settings and entities are the same, and progress is separate.
 
-The sira is long: it arrives **chapter by chapter**, with the updates. New
-episodes are added at the end and change nothing in what you have read. Chapters
-available:
+The sira is long: 166 chapters, **1,319 episodes**. It is complete, from the
+lineage of the Prophet ﷺ to the end of the proofs of his prophethood. The chapters:
 
 1. **His noble lineage ﷺ** (6 episodes): his names, his forefathers, his lineage
    up to 'Adnan.
