@@ -1130,9 +1130,10 @@ vous avez lu. Chapitres disponibles :
 137. **Shamāʾil : son ascétisme** (11 épisodes) : serviteur et prophète, la natte, le cavalier et l'arbre, le pain d'orge, les deux noires, le lit, les sept dinars, Bilāl et les dettes, assis avec les faibles.
 138. **Shamāʾil : son adoration, son courage et les livres anciens** (10 épisodes) : le serviteur reconnaissant, les larmes, Badr et Ḥunayn, sa description dans la Torah, la communauté d'Aḥmad, les images des prophètes, le salut de Zayd ibn ʿAmr.
 
-Le récit principal est traduit d'abord. Les longs passages secondaires restent à leur
-place, repliés sous « Approfondir » : ils sont en arabe, et leur traduction viendra
-plus tard.
+Les longs passages secondaires (chaînes de transmission, versions parallèles,
+discussions des savants) restent à leur place, repliés et traduits. Trois passages
+sensibles, dans deux épisodes (chapitres 3 et 103), sont laissés en arabe seul, sous
+« Approfondir ».
 
 > ⚠️ Les traductions et les questions sont des **brouillons** faits par une IA, à
 > faire relire par un enseignant.

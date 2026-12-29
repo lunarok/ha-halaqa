@@ -1118,9 +1118,9 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 137. **Syamail: kezuhudan beliau** (11 episode): hamba dan nabi, tikar, pengendara dan pohon, roti jelai, dua yang hitam, alas tidur, tujuh dinar, Bilal dan utang-utang, duduk bersama kaum lemah.
 138. **Syamail: ibadah, keberanian dan kitab-kitab terdahulu** (10 episode): hamba yang bersyukur, air mata, Badar dan Hunain, gambarannya dalam Taurat, umat Ahmad, gambar para nabi, salam Zaid bin 'Amr.
 
-Kisah utama diterjemahkan lebih dahulu. Bagian sekunder yang panjang tetap di
-tempatnya, dilipat di bawah "Pendalaman": masih dalam bahasa Arab, dan terjemahannya
-menyusul.
+Bagian-bagian sekunder yang panjang (rantai sanad, riwayat paralel, pembahasan para
+ulama) tetap di tempatnya, dilipat dan diterjemahkan. Tiga bagian yang peka, dalam dua
+episode (bab 3 dan 103), dibiarkan dalam bahasa Arab saja, di bawah "Pendalaman".
 
 > ⚠️ Terjemahan dan pertanyaannya masih **draf** buatan AI yang perlu diperiksa
 > oleh guru.

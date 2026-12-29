@@ -1108,9 +1108,9 @@ available:
 137. **Shama'il: his asceticism** (11 episodes): servant and prophet, the mat, the rider and the tree, barley bread, the two black things, the bed, the seven dinars, Bilal and the debts, sitting with the weak.
 138. **Shama'il: his worship, his courage and the earlier books** (10 episodes): the thankful servant, the tears, Badr and Hunayn, his description in the Torah, the community of Ahmad, the images of the prophets, the greeting of Zayd ibn 'Amr.
 
-The main narrative is translated first. The long secondary passages stay in their
-place, folded under "Go further": they are in Arabic, and their translation will come
-later.
+The long secondary passages (chains of transmission, parallel versions, discussions
+of the scholars) stay in their place, folded and translated. Three sensitive passages,
+in two episodes (chapters 3 and 103), are left in Arabic alone, under "Go further".
 
 > ⚠️ The translations and the questions are **drafts** made by an AI, to be
 > checked by a teacher.
