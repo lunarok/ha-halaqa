@@ -1113,6 +1113,7 @@ available:
 142. **Proofs of Prophethood: the water multiplied** (9 episodes): the water welling from under his fingers, the well of al-Hudaybiya, the two trees, Jabir's bowl, the woman with the two waterskins, Abu Qatada and his vessel, the seven pebbles.
 143. **Proofs of Prophethood: the milk, the butter and the meal of Abu Talha** (11 episodes): Abu Hurayra and the people of the Suffa, the young shepherd Ibn Mas'ud, Umm Sulaym's skin, "eat and do not measure", the loaf of Anas, Jabir's sheep, Zaynab's wedding.
 144. **Proofs of Prophethood: the shared meals and the provisions of the journeys** (9 episodes): the meal of Abu Ayyub, Fatima's bowl, the dish of the Siddiq, the hundred and thirty and the ewe's liver, the leftover provisions at Tabuk, the dates of the Trench.
+145. **Proofs of Prophethood: Jabir's dates, the bag of Abu Hurayra and the shoulder** (10 episodes): the debt of Jabir's father, the seven dates of al-'Irbad, the measured barley, the mill that turns by itself, the guests of the Prophet ﷺ, 'Umar's room.
 
 The long secondary passages (chains of transmission, parallel versions, discussions
 of the scholars) stay in their place, folded and translated. Three sensitive passages,

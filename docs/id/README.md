@@ -1123,6 +1123,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 142. **Bukti-bukti Kenabian: air yang dilipatgandakan** (9 episode): air yang memancar dari bawah jari-jarinya, sumur al-Hudaibiyah, dua pohon, mangkuk Jabir, perempuan dengan dua kantong air, Abu Qatadah dan wadahnya, tujuh kerikil.
 143. **Bukti-bukti Kenabian: susu, minyak samin dan jamuan Abu Thalhah** (11 episode): Abu Hurairah dan Ahlus Shuffah, gembala muda Ibnu Mas'ud, kantong Ummu Sulaim, "makanlah dan jangan menakar", roti Anas, kambing Jabir, pernikahan Zainab.
 144. **Bukti-bukti Kenabian: jamuan yang diberkahi dan bekal perjalanan** (9 episode): jamuan Abu Ayyub, mangkuk Fathimah, pinggan ash-Shiddiq, seratus tiga puluh orang dan hati kambing, sisa bekal di Tabuk, kurma Khandaq.
+145. **Bukti-bukti Kenabian: kurma Jabir, kantong Abu Hurairah dan lengan kambing** (10 episode): utang ayah Jabir, tujuh butir kurma al-'Irbadh, jelai yang ditakar, gilingan yang berputar sendiri, tamu-tamu Nabi ﷺ, kamar 'Umar.
 
 Bagian-bagian sekunder yang panjang (rantai sanad, riwayat paralel, pembahasan para
 ulama) tetap di tempatnya, dilipat dan diterjemahkan. Tiga bagian yang peka, dalam dua
