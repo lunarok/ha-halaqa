@@ -1143,6 +1143,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 162. **Bukti-bukti Kenabian: dibandingkan dengan Nuh, Hud dan Shalih** (12 episode): al-Qur'an yang kekal, berjalan di atas air, malaikat gunung, air rahmat, angin timur.
 163. **Bukti-bukti Kenabian: dibandingkan dengan Ibrahim** (11 episode): api yang tidak membakar, kekasih karib dan yang dicintai, tabir-tabir, berhala-berhala, Isra.
 164. **Bukti-bukti Kenabian: dibandingkan dengan Musa, dan matahari yang ditahan** (15 episode): sembilan tanda, batang kurma yang merintih, bulan yang terbelah, air dari jemari, matahari yang ditahan.
+165. **Bukti-bukti Kenabian: dibandingkan dengan Idris, Dawud dan Sulaiman** (11 episode): sebutan yang ditinggikan, pujian para nabi, besi yang lunak, angin, 'ifrit, bahasa burung.
 
 Bagian-bagian sekunder yang panjang (rantai sanad, riwayat paralel, pembahasan para
 ulama) tetap di tempatnya, dilipat dan diterjemahkan. Tiga bagian yang peka, dalam dua

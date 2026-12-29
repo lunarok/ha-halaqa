@@ -1133,6 +1133,7 @@ available:
 162. **Proofs of Prophethood: beside Nuh, Hud and Salih** (12 episodes): the Quran that lasts, walking on water, the angel of the mountains, a water of mercy, the east wind.
 163. **Proofs of Prophethood: beside Ibrahim** (11 episodes): the fire that does not burn, the close friend and the beloved, the veils, the idols, the Night Journey.
 164. **Proofs of Prophethood: beside Musa, and the sun held back** (15 episodes): the nine signs, the moaning trunk, the split moon, the water of the fingers, the sun held back.
+165. **Proofs of Prophethood: beside Idris, Dawud and Sulayman** (11 episodes): the raised renown, the praises of the prophets, the softened iron, the wind, the 'ifrit, the speech of birds.
 
 The long secondary passages (chains of transmission, parallel versions, discussions
 of the scholars) stay in their place, folded and translated. Three sensitive passages,
