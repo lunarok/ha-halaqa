@@ -1141,6 +1141,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 160. **Bukti-bukti Kenabian: Bani Umayyah dan Bani al-'Abbas** (7 episode): 'Umar bin 'Abdul 'Aziz, jin Surraq, "seratus tahun lagi", seribu bulan, panji-panji hitam.
 161. **Bukti-bukti Kenabian: dua belas khalifah dan api Hijaz** (7 episode): Baghdad, Malik dan asy-Syafi'i, generasi terbaik, setengah hari, pembaruan setiap abad.
 162. **Bukti-bukti Kenabian: dibandingkan dengan Nuh, Hud dan Shalih** (12 episode): al-Qur'an yang kekal, berjalan di atas air, malaikat gunung, air rahmat, angin timur.
+163. **Bukti-bukti Kenabian: dibandingkan dengan Ibrahim** (11 episode): api yang tidak membakar, kekasih karib dan yang dicintai, tabir-tabir, berhala-berhala, Isra.
 
 Bagian-bagian sekunder yang panjang (rantai sanad, riwayat paralel, pembahasan para
 ulama) tetap di tempatnya, dilipat dan diterjemahkan. Tiga bagian yang peka, dalam dua

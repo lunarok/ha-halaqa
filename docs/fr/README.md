@@ -1153,6 +1153,7 @@ vous avez lu. Chapitres disponibles :
 160. **Preuves de la prophétie : les Banū Umayya et les Banū al-ʿAbbās** (7 épisodes) : ʿUmar ibn ʿAbd al-ʿAzīz, le djinn Surraq, « dans cent ans », les mille mois, les étendards noirs.
 161. **Preuves de la prophétie : les douze califes et le feu du Ḥijāz** (7 épisodes) : Bagdad, Mālik et ash-Shāfiʿī, la meilleure génération, le demi-jour, le renouveau de chaque siècle.
 162. **Preuves de la prophétie : face à Nūḥ, Hūd et Ṣāliḥ** (12 épisodes) : le Coran qui demeure, marcher sur l'eau, l'ange des montagnes, une eau de miséricorde, le vent d'est.
+163. **Preuves de la prophétie : face à Ibrāhīm** (11 épisodes) : le feu qui ne brûle pas, l'ami intime et le bien-aimé, les voiles, les idoles, le Voyage nocturne.
 
 Les longs passages secondaires (chaînes de transmission, versions parallèles,
 discussions des savants) restent à leur place, repliés et traduits. Trois passages
