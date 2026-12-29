@@ -1118,6 +1118,7 @@ available:
 147. **Proofs of Prophethood: the pebbles that glorify and the camel that complains** (11 episodes): the pebbles in the palm, the stones that greet, the camels that prostrate, Ya'la's journey, the camel that asks for refuge.
 148. **Proofs of Prophethood: the wolf, the lion and the gazelle** (7 episodes): the wolf that speaks to the shepherd, the envoy of the wolves, Safina's lion, the gazelle that comes back.
 149. **Proofs of Prophethood: the lizard, the bird and the shining staffs** (5 episodes): the bedouin and the lizard, the bird bereft of its young, the staffs that give light, Tamim ad-Dari and the fire.
+150. **Proofs of Prophethood: the wonders of the saints and the speech of the dead** (8 episodes): the donkey that was raised, the mother who calls on Allah, al-'Ala' and the sea, Zayd ibn Kharija, the newborn who answers.
 
 The long secondary passages (chains of transmission, parallel versions, discussions
 of the scholars) stay in their place, folded and translated. Three sensitive passages,
