@@ -1125,6 +1125,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 144. **Bukti-bukti Kenabian: jamuan yang diberkahi dan bekal perjalanan** (9 episode): jamuan Abu Ayyub, mangkuk Fathimah, pinggan ash-Shiddiq, seratus tiga puluh orang dan hati kambing, sisa bekal di Tabuk, kurma Khandaq.
 145. **Bukti-bukti Kenabian: kurma Jabir, kantong Abu Hurairah dan lengan kambing** (10 episode): utang ayah Jabir, tujuh butir kurma al-'Irbadh, jelai yang ditakar, gilingan yang berputar sendiri, tamu-tamu Nabi ﷺ, kamar 'Umar.
 146. **Bukti-bukti Kenabian: pohon-pohon yang patuh dan batang kurma yang merintih** (11 episode): dua pohon di lembah, tandan yang turun dari pohon kurma, pohon yang bersaksi, sembilan hadis tentang batang kurma.
+147. **Bukti-bukti Kenabian: kerikil yang bertasbih dan unta yang mengadu** (11 episode): kerikil di telapak tangan, batu yang memberi salam, unta-unta yang bersujud, perjalanan Ya'la, unta yang meminta perlindungan.
 
 Bagian-bagian sekunder yang panjang (rantai sanad, riwayat paralel, pembahasan para
 ulama) tetap di tempatnya, dilipat dan diterjemahkan. Tiga bagian yang peka, dalam dua

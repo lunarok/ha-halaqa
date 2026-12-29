@@ -1115,6 +1115,7 @@ available:
 144. **Proofs of Prophethood: the shared meals and the provisions of the journeys** (9 episodes): the meal of Abu Ayyub, Fatima's bowl, the dish of the Siddiq, the hundred and thirty and the ewe's liver, the leftover provisions at Tabuk, the dates of the Trench.
 145. **Proofs of Prophethood: Jabir's dates, the bag of Abu Hurayra and the shoulder** (10 episodes): the debt of Jabir's father, the seven dates of al-'Irbad, the measured barley, the mill that turns by itself, the guests of the Prophet ﷺ, 'Umar's room.
 146. **Proofs of Prophethood: the trees that obey and the trunk that moans** (11 episodes): the two trees of the valley, the cluster that comes down from the palm, the tree that bears witness, the nine hadiths of the trunk.
+147. **Proofs of Prophethood: the pebbles that glorify and the camel that complains** (11 episodes): the pebbles in the palm, the stones that greet, the camels that prostrate, Ya'la's journey, the camel that asks for refuge.
 
 The long secondary passages (chains of transmission, parallel versions, discussions
 of the scholars) stay in their place, folded and translated. Three sensitive passages,
