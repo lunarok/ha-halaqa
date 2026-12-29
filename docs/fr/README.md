@@ -1142,6 +1142,7 @@ vous avez lu. Chapitres disponibles :
 149. **Preuves de la prophétie : le lézard, l'oiseau et les bâtons lumineux** (5 épisodes) : le bédouin et le lézard, l'oiseau privé de ses petits, les bâtons qui éclairent, Tamīm ad-Dārī et le feu.
 150. **Preuves de la prophétie : les prodiges des saints et la parole des morts** (8 épisodes) : l'âne ressuscité, la mère qui invoque Allah, al-ʿAlāʾ et la mer, Zayd ibn Khārija, le nouveau-né qui répond.
 151. **Preuves de la prophétie : les guérisons et les montures bénies** (6 épisodes) : la femme qui choisit le Paradis, la fièvre qui demande la permission, l'aveugle, les yeux et les montures.
+152. **Preuves de la prophétie : les invocations exaucées** (9 épisodes) : Ibn ʿAbbās, Anas, la mère d'Abū Hurayra, Saʿd, les époux réconciliés, le poète, l'homme que la terre rejeta.
 
 Les longs passages secondaires (chaînes de transmission, versions parallèles,
 discussions des savants) restent à leur place, repliés et traduits. Trois passages

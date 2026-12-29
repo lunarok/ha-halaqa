@@ -1130,6 +1130,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 149. **Bukti-bukti Kenabian: biawak, burung dan tongkat yang bercahaya** (5 episode): orang badui dan biawak, burung yang kehilangan anaknya, tongkat yang menerangi, Tamim ad-Dari dan api.
 150. **Bukti-bukti Kenabian: karamah para wali dan perkataan orang mati** (8 episode): keledai yang dihidupkan, ibu yang berdoa kepada Allah, al-'Ala' dan laut, Zaid bin Kharijah, bayi yang menjawab.
 151. **Bukti-bukti Kenabian: kesembuhan dan tunggangan yang diberkahi** (6 episode): wanita yang memilih surga, demam yang meminta izin, orang buta, mata dan tunggangan.
+152. **Bukti-bukti Kenabian: doa-doa yang dikabulkan** (9 episode): Ibnu 'Abbas, Anas, ibu Abu Hurairah, Sa'd, suami istri yang didamaikan, penyair, orang yang ditolak bumi.
 
 Bagian-bagian sekunder yang panjang (rantai sanad, riwayat paralel, pembahasan para
 ulama) tetap di tempatnya, dilipat dan diterjemahkan. Tiga bagian yang peka, dalam dua

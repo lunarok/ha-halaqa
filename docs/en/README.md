@@ -1120,6 +1120,7 @@ available:
 149. **Proofs of Prophethood: the lizard, the bird and the shining staffs** (5 episodes): the bedouin and the lizard, the bird bereft of its young, the staffs that give light, Tamim ad-Dari and the fire.
 150. **Proofs of Prophethood: the wonders of the saints and the speech of the dead** (8 episodes): the donkey that was raised, the mother who calls on Allah, al-'Ala' and the sea, Zayd ibn Kharija, the newborn who answers.
 151. **Proofs of Prophethood: the healings and the blessed mounts** (6 episodes): the woman who chooses Paradise, the fever that asks for leave, the blind man, the eyes and the mounts.
+152. **Proofs of Prophethood: the prayers that were answered** (9 episodes): Ibn 'Abbas, Anas, the mother of Abu Hurayra, Sa'd, the reconciled spouses, the poet, the man the earth cast out.
 
 The long secondary passages (chains of transmission, parallel versions, discussions
 of the scholars) stay in their place, folded and translated. Three sensitive passages,
