@@ -1111,6 +1111,7 @@ available:
 140. **Proofs of Prophethood: the moon split and the hadith of the sun** (11 episodes): the Companions who saw it, why the whole earth did not know of it, and the hadith of the sun's return, examined route by route and judged forged.
 141. **Proofs of Prophethood: the prayers for rain** (8 episodes): the verse of Abu Talib, "around us and not upon us", the bedouin and the Kinani, Banu Fazara, Abu Lubaba, Tabuk, al-'Abbas.
 142. **Proofs of Prophethood: the water multiplied** (9 episodes): the water welling from under his fingers, the well of al-Hudaybiya, the two trees, Jabir's bowl, the woman with the two waterskins, Abu Qatada and his vessel, the seven pebbles.
+143. **Proofs of Prophethood: the milk, the butter and the meal of Abu Talha** (11 episodes): Abu Hurayra and the people of the Suffa, the young shepherd Ibn Mas'ud, Umm Sulaym's skin, "eat and do not measure", the loaf of Anas, Jabir's sheep, Zaynab's wedding.
 
 The long secondary passages (chains of transmission, parallel versions, discussions
 of the scholars) stay in their place, folded and translated. Three sensitive passages,

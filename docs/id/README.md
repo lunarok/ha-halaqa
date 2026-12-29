@@ -1121,6 +1121,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 140. **Bukti-bukti Kenabian: terbelahnya bulan dan hadis matahari** (11 episode): para sahabat yang melihatnya, mengapa tidak diketahui di seluruh bumi, dan hadis kembalinya matahari yang diteliti jalur demi jalur dan dinilai palsu.
 141. **Bukti-bukti Kenabian: doa meminta hujan** (8 episode): bait Abu Thalib, "di sekitar kami, bukan di atas kami", orang badui dan orang Kinanah, Bani Fazarah, Abu Lubabah, Tabuk, al-'Abbas.
 142. **Bukti-bukti Kenabian: air yang dilipatgandakan** (9 episode): air yang memancar dari bawah jari-jarinya, sumur al-Hudaibiyah, dua pohon, mangkuk Jabir, perempuan dengan dua kantong air, Abu Qatadah dan wadahnya, tujuh kerikil.
+143. **Bukti-bukti Kenabian: susu, minyak samin dan jamuan Abu Thalhah** (11 episode): Abu Hurairah dan Ahlus Shuffah, gembala muda Ibnu Mas'ud, kantong Ummu Sulaim, "makanlah dan jangan menakar", roti Anas, kambing Jabir, pernikahan Zainab.
 
 Bagian-bagian sekunder yang panjang (rantai sanad, riwayat paralel, pembahasan para
 ulama) tetap di tempatnya, dilipat dan diterjemahkan. Tiga bagian yang peka, dalam dua
