@@ -1109,6 +1109,7 @@ available:
 138. **Shama'il: his worship, his courage and the earlier books** (10 episodes): the thankful servant, the tears, Badr and Hunayn, his description in the Torah, the community of Ahmad, the images of the prophets, the greeting of Zayd ibn 'Amr.
 139. **Proofs of Prophethood: the Qur'an and his life** (9 episodes): the challenge, the unlettered Prophet, the stories of the past, the signs in the horizons, "a revelation", Ibn Taymiyya on his life, his Law, his community and his truthfulness.
 140. **Proofs of Prophethood: the moon split and the hadith of the sun** (11 episodes): the Companions who saw it, why the whole earth did not know of it, and the hadith of the sun's return, examined route by route and judged forged.
+141. **Proofs of Prophethood: the prayers for rain** (8 episodes): the verse of Abu Talib, "around us and not upon us", the bedouin and the Kinani, Banu Fazara, Abu Lubaba, Tabuk, al-'Abbas.
 
 The long secondary passages (chains of transmission, parallel versions, discussions
 of the scholars) stay in their place, folded and translated. Three sensitive passages,
