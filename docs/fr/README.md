@@ -1132,6 +1132,7 @@ vous avez lu. Chapitres disponibles :
 139. **Preuves de la prophétie : le Coran et sa vie** (9 épisodes) : le défi, le Prophète illettré, les récits du passé, les signes dans les horizons, « une révélation », Ibn Taymiyya sur sa vie, sa Loi, sa communauté et sa véracité.
 140. **Preuves de la prophétie : la lune fendue et le hadith du soleil** (11 épisodes) : les Compagnons qui l'ont vue, pourquoi toute la terre ne l'a pas su, et le hadith du retour du soleil, examiné voie par voie et jugé forgé.
 141. **Preuves de la prophétie : les prières pour la pluie** (8 épisodes) : le vers d'Abū Ṭālib, « autour de nous, et non sur nous », le bédouin et le Kinānī, les Banū Fazāra, Abū Lubāba, Tabūk, al-ʿAbbās.
+142. **Preuves de la prophétie : l'eau multipliée** (9 épisodes) : l'eau sourdant sous ses doigts, le puits d'al-Ḥudaybiya, les deux arbres, la jatte de Jābir, la femme aux deux outres, Abū Qatāda et son vase, les sept cailloux.
 
 Les longs passages secondaires (chaînes de transmission, versions parallèles,
 discussions des savants) restent à leur place, repliés et traduits. Trois passages

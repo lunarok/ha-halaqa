@@ -1120,6 +1120,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 139. **Bukti-bukti Kenabian: Al-Qur'an dan riwayat hidupnya** (9 episode): tantangan, Nabi yang ummi, kisah masa lalu, tanda-tanda di segala ufuk, "wahyu", Ibnu Taimiyah tentang riwayat hidup, syariat, umat dan kejujuran beliau.
 140. **Bukti-bukti Kenabian: terbelahnya bulan dan hadis matahari** (11 episode): para sahabat yang melihatnya, mengapa tidak diketahui di seluruh bumi, dan hadis kembalinya matahari yang diteliti jalur demi jalur dan dinilai palsu.
 141. **Bukti-bukti Kenabian: doa meminta hujan** (8 episode): bait Abu Thalib, "di sekitar kami, bukan di atas kami", orang badui dan orang Kinanah, Bani Fazarah, Abu Lubabah, Tabuk, al-'Abbas.
+142. **Bukti-bukti Kenabian: air yang dilipatgandakan** (9 episode): air yang memancar dari bawah jari-jarinya, sumur al-Hudaibiyah, dua pohon, mangkuk Jabir, perempuan dengan dua kantong air, Abu Qatadah dan wadahnya, tujuh kerikil.
 
 Bagian-bagian sekunder yang panjang (rantai sanad, riwayat paralel, pembahasan para
 ulama) tetap di tempatnya, dilipat dan diterjemahkan. Tiga bagian yang peka, dalam dua
