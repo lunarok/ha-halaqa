@@ -1132,6 +1132,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 151. **Bukti-bukti Kenabian: kesembuhan dan tunggangan yang diberkahi** (6 episode): wanita yang memilih surga, demam yang meminta izin, orang buta, mata dan tunggangan.
 152. **Bukti-bukti Kenabian: doa-doa yang dikabulkan** (9 episode): Ibnu 'Abbas, Anas, ibu Abu Hurairah, Sa'd, suami istri yang didamaikan, penyair, orang yang ditolak bumi.
 153. **Bukti-bukti Kenabian: pertanyaan Ahli Kitab** (11 episode): ruh, sang rabi, empat pertanyaan, anak muda yang sakit, kabar gembira dalam kitab-kitab terdahulu, Wabishah.
+154. **Bukti-bukti Kenabian: apa yang beliau kabarkan dan terjadi** (9 episode): kabar-kabar al-Qur'an, Badar, bangsa Romawi, lembaran yang dimakan rayap, Sa'd dan Umayyah, 'Adi dan al-Hirah, Tsabit bin Qais.
 
 Bagian-bagian sekunder yang panjang (rantai sanad, riwayat paralel, pembahasan para
 ulama) tetap di tempatnya, dilipat dan diterjemahkan. Tiga bagian yang peka, dalam dua

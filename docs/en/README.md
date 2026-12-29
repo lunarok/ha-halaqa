@@ -1122,6 +1122,7 @@ available:
 151. **Proofs of Prophethood: the healings and the blessed mounts** (6 episodes): the woman who chooses Paradise, the fever that asks for leave, the blind man, the eyes and the mounts.
 152. **Proofs of Prophethood: the prayers that were answered** (9 episodes): Ibn 'Abbas, Anas, the mother of Abu Hurayra, Sa'd, the reconciled spouses, the poet, the man the earth cast out.
 153. **Proofs of Prophethood: the questions of the People of the Book** (11 episodes): the spirit, the rabbi, the four questions, the sick youth, the announcements in the earlier Books, Wabisa.
+154. **Proofs of Prophethood: what he foretold and what came to pass** (9 episodes): the announcements of the Quran, Badr, the Byzantines, the sheet eaten away, Sa'd and Umayya, 'Adi and al-Hira, Thabit ibn Qays.
 
 The long secondary passages (chains of transmission, parallel versions, discussions
 of the scholars) stay in their place, folded and translated. Three sensitive passages,

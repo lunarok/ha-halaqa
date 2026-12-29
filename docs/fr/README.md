@@ -1144,6 +1144,7 @@ vous avez lu. Chapitres disponibles :
 151. **Preuves de la prophétie : les guérisons et les montures bénies** (6 épisodes) : la femme qui choisit le Paradis, la fièvre qui demande la permission, l'aveugle, les yeux et les montures.
 152. **Preuves de la prophétie : les invocations exaucées** (9 épisodes) : Ibn ʿAbbās, Anas, la mère d'Abū Hurayra, Saʿd, les époux réconciliés, le poète, l'homme que la terre rejeta.
 153. **Preuves de la prophétie : les questions des gens du Livre** (11 épisodes) : l'esprit, le rabbin, les quatre questions, le jeune malade, les annonces dans les Livres antérieurs, Wābiṣa.
+154. **Preuves de la prophétie : ce qu'il annonça et qui arriva** (9 épisodes) : les annonces du Coran, Badr, les Byzantins, la feuille rongée, Saʿd et Umayya, ʿAdī et al-Ḥīra, Thābit ibn Qays.
 
 Les longs passages secondaires (chaînes de transmission, versions parallèles,
 discussions des savants) restent à leur place, repliés et traduits. Trois passages
