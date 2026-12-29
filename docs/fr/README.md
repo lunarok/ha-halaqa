@@ -1136,6 +1136,7 @@ vous avez lu. Chapitres disponibles :
 143. **Preuves de la prophétie : le lait, le beurre et le repas d'Abū Ṭalḥa** (11 épisodes) : Abū Hurayra et les gens de la Ṣuffa, le jeune berger Ibn Masʿūd, l'outre d'Umm Sulaym, « mangez et ne mesurez pas », la galette d'Anas, la brebis de Jābir, les noces de Zaynab.
 144. **Preuves de la prophétie : les repas partagés et les vivres de voyage** (9 épisodes) : le repas d'Abū Ayyūb, la jatte de Fāṭima, l'écuelle du Ṣiddīq, les cent trente et le foie de la brebis, les restes de vivres à Tabūk, les dattes du Fossé.
 145. **Preuves de la prophétie : les dattes de Jābir, la besace d'Abū Hurayra et l'épaule** (10 épisodes) : la dette du père de Jābir, les sept dattes d'al-ʿIrbāḍ, l'orge mesurée, le moulin qui tourne seul, les hôtes du Prophète ﷺ, la chambre de ʿUmar.
+146. **Preuves de la prophétie : les arbres qui obéissent et le tronc qui gémit** (11 épisodes) : les deux arbres de la vallée, la grappe qui descend du palmier, l'arbre témoin, les neuf hadiths du tronc.
 
 Les longs passages secondaires (chaînes de transmission, versions parallèles,
 discussions des savants) restent à leur place, repliés et traduits. Trois passages
