@@ -1136,6 +1136,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 155. **Bukti-bukti Kenabian: masa depan umat dan para khalifah** (10 episode): Hudzaifah dan keburukan yang akan datang, negeri-negeri yang dibuka, gelang-gelang Kisra, Ibnu Hawalah, kekhalifahan tiga puluh tahun, Abu Bakar, 'Umar dan 'Utsman, 'Ukasyah, Fathimah.
 156. **Bukti-bukti Kenabian: 'Umar, 'Utsman dan pintu fitnah** (8 episode): tangan yang terpanjang, Uwais, Ummu Waraqah, wabah 'Amwas, sumur Aris, batu gilingan Islam, Abu Dzarr.
 157. **Bukti-bukti Kenabian: fitnah-fitnah dan 'Ali bin Abi Thalib** (8 episode): pedang kayu, al-Hau'ab, 'Ali dan az-Zubair, 'Ammar, Khawarij, pembunuhan 'Ali.
+158. **Bukti-bukti Kenabian: al-Hasan, laut dan bangsa Turk** (8 episode): perdamaian al-Hasan, Syam, Ummu Haram, India, bangsa Turk, 'Abdullah bin Salam, Hujr.
 
 Bagian-bagian sekunder yang panjang (rantai sanad, riwayat paralel, pembahasan para
 ulama) tetap di tempatnya, dilipat dan diterjemahkan. Tiga bagian yang peka, dalam dua

@@ -1126,6 +1126,7 @@ available:
 155. **Proofs of Prophethood: the future of the community and the caliphs** (10 episodes): Hudhayfa and the evil to come, the lands opened, the bracelets of Chosroes, Ibn Hawala, the caliphate of thirty years, Abu Bakr, 'Umar and 'Uthman, 'Ukasha, Fatima.
 156. **Proofs of Prophethood: 'Umar, 'Uthman and the door of discord** (8 episodes): the longest hand, Uways, Umm Waraqa, the plague of 'Amwas, the well of Aris, the millstone of Islam, Abu Dharr.
 157. **Proofs of Prophethood: the discords and 'Ali ibn Abi Talib** (8 episodes): the wooden sword, al-Haw'ab, 'Ali and az-Zubayr, 'Ammar, the Kharijites, the killing of 'Ali.
+158. **Proofs of Prophethood: al-Hasan, the sea and the Turks** (8 episodes): the peace of al-Hasan, Sham, Umm Haram, India, the Turks, 'Abd Allah ibn Salam, Hujr.
 
 The long secondary passages (chains of transmission, parallel versions, discussions
 of the scholars) stay in their place, folded and translated. Three sensitive passages,
