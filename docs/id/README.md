@@ -1134,6 +1134,7 @@ ditambahkan di akhir tanpa mengubah apa yang sudah Anda baca. Bab yang tersedia:
 153. **Bukti-bukti Kenabian: pertanyaan Ahli Kitab** (11 episode): ruh, sang rabi, empat pertanyaan, anak muda yang sakit, kabar gembira dalam kitab-kitab terdahulu, Wabishah.
 154. **Bukti-bukti Kenabian: apa yang beliau kabarkan dan terjadi** (9 episode): kabar-kabar al-Qur'an, Badar, bangsa Romawi, lembaran yang dimakan rayap, Sa'd dan Umayyah, 'Adi dan al-Hirah, Tsabit bin Qais.
 155. **Bukti-bukti Kenabian: masa depan umat dan para khalifah** (10 episode): Hudzaifah dan keburukan yang akan datang, negeri-negeri yang dibuka, gelang-gelang Kisra, Ibnu Hawalah, kekhalifahan tiga puluh tahun, Abu Bakar, 'Umar dan 'Utsman, 'Ukasyah, Fathimah.
+156. **Bukti-bukti Kenabian: 'Umar, 'Utsman dan pintu fitnah** (8 episode): tangan yang terpanjang, Uwais, Ummu Waraqah, wabah 'Amwas, sumur Aris, batu gilingan Islam, Abu Dzarr.
 
 Bagian-bagian sekunder yang panjang (rantai sanad, riwayat paralel, pembahasan para
 ulama) tetap di tempatnya, dilipat dan diterjemahkan. Tiga bagian yang peka, dalam dua

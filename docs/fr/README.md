@@ -1146,6 +1146,7 @@ vous avez lu. Chapitres disponibles :
 153. **Preuves de la prophétie : les questions des gens du Livre** (11 épisodes) : l'esprit, le rabbin, les quatre questions, le jeune malade, les annonces dans les Livres antérieurs, Wābiṣa.
 154. **Preuves de la prophétie : ce qu'il annonça et qui arriva** (9 épisodes) : les annonces du Coran, Badr, les Byzantins, la feuille rongée, Saʿd et Umayya, ʿAdī et al-Ḥīra, Thābit ibn Qays.
 155. **Preuves de la prophétie : l'avenir de la communauté et les califes** (10 épisodes) : Ḥudhayfa et le mal à venir, les pays ouverts, les bracelets de Chosroès, Ibn Ḥawāla, le califat de trente ans, Abū Bakr, ʿUmar et ʿUthmān, ʿUkāsha, Fāṭima.
+156. **Preuves de la prophétie : ʿUmar, ʿUthmān et la porte des discordes** (8 épisodes) : la main la plus longue, Uways, Umm Waraqa, l'épidémie d'ʿAmwās, le puits d'Arīs, la meule de l'islam, Abū Dharr.
 
 Les longs passages secondaires (chaînes de transmission, versions parallèles,
 discussions des savants) restent à leur place, repliés et traduits. Trois passages

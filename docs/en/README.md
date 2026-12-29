@@ -1124,6 +1124,7 @@ available:
 153. **Proofs of Prophethood: the questions of the People of the Book** (11 episodes): the spirit, the rabbi, the four questions, the sick youth, the announcements in the earlier Books, Wabisa.
 154. **Proofs of Prophethood: what he foretold and what came to pass** (9 episodes): the announcements of the Quran, Badr, the Byzantines, the sheet eaten away, Sa'd and Umayya, 'Adi and al-Hira, Thabit ibn Qays.
 155. **Proofs of Prophethood: the future of the community and the caliphs** (10 episodes): Hudhayfa and the evil to come, the lands opened, the bracelets of Chosroes, Ibn Hawala, the caliphate of thirty years, Abu Bakr, 'Umar and 'Uthman, 'Ukasha, Fatima.
+156. **Proofs of Prophethood: 'Umar, 'Uthman and the door of discord** (8 episodes): the longest hand, Uways, Umm Waraqa, the plague of 'Amwas, the well of Aris, the millstone of Islam, Abu Dharr.
 
 The long secondary passages (chains of transmission, parallel versions, discussions
 of the scholars) stay in their place, folded and translated. Three sensitive passages,
