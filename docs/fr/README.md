@@ -1154,6 +1154,7 @@ vous avez lu. Chapitres disponibles :
 161. **Preuves de la prophétie : les douze califes et le feu du Ḥijāz** (7 épisodes) : Bagdad, Mālik et ash-Shāfiʿī, la meilleure génération, le demi-jour, le renouveau de chaque siècle.
 162. **Preuves de la prophétie : face à Nūḥ, Hūd et Ṣāliḥ** (12 épisodes) : le Coran qui demeure, marcher sur l'eau, l'ange des montagnes, une eau de miséricorde, le vent d'est.
 163. **Preuves de la prophétie : face à Ibrāhīm** (11 épisodes) : le feu qui ne brûle pas, l'ami intime et le bien-aimé, les voiles, les idoles, le Voyage nocturne.
+164. **Preuves de la prophétie : face à Mūsā, et le soleil retenu** (15 épisodes) : les neuf signes, le tronc qui gémit, la lune fendue, l'eau des doigts, le soleil retenu.
 
 Les longs passages secondaires (chaînes de transmission, versions parallèles,
 discussions des savants) restent à leur place, repliés et traduits. Trois passages
