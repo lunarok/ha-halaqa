@@ -1,0 +1,1118 @@
+format: halaqa-sira/1
+chapter:
+  id: martyrs
+  order: 48
+  title:
+    ar: شهداء أحد
+    fr: Les martyrs d'Uḥud
+    en: The martyrs of Uhud
+    id: Para syuhada Uhud
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 4, p. 40-46, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: martyrs.01
+  title:
+    ar: الصلاة على شهداء أحد
+    fr: La prière sur les morts d'Uḥud
+    en: The prayer over the slain of Uhud
+    id: Shalat atas yang gugur di Uhud
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 40
+    quran_refs: []
+    text_ar: '§ذكر الصلاة على حمزة وقتلى أحد§ وقال ابن إسحاق وحدثني من لا أتهم عن مقسم عن ابن عباس قال: «أمر رسول الله ﷺ بحمزة فسجى ببردة ثم صلّى عليه فكبر سبع تكبيرات ثم أتى بالقتلى يوضعون الى حمزة فصلى عليهم وعليه معهم حتى صلّى عليه ثنتين وسبعين صلاة» وهذا غريب وسنده ضعيف. قال السهيليّ: ولم يقل به أحد من علماء الأمصار.'
+    text:
+      fr: '§Mention de la prière sur Ḥamza et les morts d''Uḥud§
+
+
+        Ibn Isḥāq rapporte, avec sa chaîne, d''Ibn ʿAbbās, qui dit : « Le Messager d''Allah ﷺ donna l''ordre pour Ḥamza, qu''on couvrit d''un manteau. Puis il pria sur lui et prononça sept takbīr. Puis on apporta les morts, qu''on déposait près de Ḥamza, et il pria sur eux, et sur lui avec eux, jusqu''à prier sur lui soixante-douze prières. » C''est gharīb, et sa chaîne est faible. As-Suhaylī dit : aucun des savants des grandes cités n''a soutenu cela.'
+      en: '§Mention of the prayer over Hamza and the slain of Uhud§
+
+
+        Ibn Ishaq reported, with his chain, from Ibn ''Abbas, who said: "The Messenger of Allah ﷺ gave the order concerning Hamza, and he was covered with a cloak. Then he prayed over him and pronounced seven takbirs. Then the slain were brought and laid beside Hamza, and he prayed over them, and over him with them, until he had prayed over him seventy-two prayers." This is gharib, and its chain is weak. As-Suhayli said: none of the scholars of the great cities held this.'
+      id: '§Penyebutan shalat atas Hamzah dan yang terbunuh di Uhud§
+
+
+        Ibnu Ishaq meriwayatkan, dengan sanadnya, dari Ibnu ''Abbas, yang berkata: "Rasulullah ﷺ memerintahkan tentang Hamzah, lalu ia ditutupi dengan sehelai kain. Kemudian beliau menshalatinya dan bertakbir tujuh kali. Kemudian didatangkan orang-orang yang terbunuh, diletakkan di dekat Hamzah, lalu beliau menshalati mereka dan menshalatinya bersama mereka, hingga beliau menshalatinya tujuh puluh dua shalat." Ini gharib dan sanadnya lemah. As-Suhaili berkata: tidak seorang pun ulama negeri-negeri besar berpendapat demikian.'
+  - kind: hadith
+    folded: true
+    page: 40
+    quran_refs:
+    - 3:152
+    text_ar: 'وقد قال الامام أحمد: حدثنا عفان حدثنا حماد حدثنا عطاء بن السائب عن الشعبي عن ابن مسعود قال: إن النساء كن يوم أحد خلف المسلمين يجهزن على جرحى المشركين فلو حلفت يومئذ رجوت أن أبرّ أنا ليس أحد منا يريد الدنيا حتى أنزل الله ﴿مِنْكُمْ مَنْ يُرِيدُ الدُّنْيا وَمِنْكُمْ مَنْ يُرِيدُ الْآخِرَةَ ثُمَّ صَرَفَكُمْ عَنْهُمْ لِيَبْتَلِيَكُمْ﴾ فلما خلف أصحاب رسول الله ﷺ وعصوا ما أمروا به أفرد رسول الله ﷺ في تسعة - سبعة من الأنصار واثنين من قريش وهو عاشرهم - فلما رهقوه قال: رحم الله رجلا ردّهم عنا / فلم يزل يقول ذا حتى قتل السبعة فقال رسول الله ﷺ لصاحبيه: ما أنصفنا أصحابنا، فجاء أبو سفيان فقال: أعل هبل! فقال رسول الله ﷺ: قولوا الله أعلى وأجلّ، فقالوا الله أعلى وأجل. فقال أبو سفيان: لنا العزّى ولا عزّى لكم، فقال رسول الله ﷺ: قولوا الله مولانا ولا مولى لكم. ثم قال أبو سفيان: يوم بيوم بدر، يوم لنا ويوم علينا، ويوم نساء ويوم نسر، حنظلة بحنظلة، وفلان بفلان، فقال رسول الله ﷺ: لا سواء، أما قتلانا فأحياء يرزقون وقتلاكم في النار يعذبون. قال أبو سفيان: قد كانت في القوم مثلة وإن كانت لعن غير ملأ منا، ما أمرت ولا نهيت ولا أحببت ولا كرهت، ولا ساءني ولا سرني، قال فنظروا فإذا حمزة قد بقر بطنه وأخذت هند كبده فلاكتها فلم تستطع أن تأكلها فقال رسول الله ﷺ: أأكلت شيئا؟ قالوا لا، قال ما كان الله ليدخل شيئا من حمزة في النار، قال فوضع رسول الله ﷺ حمزة فصلى عليه وجيء برجل من الأنصار فوضع الى جنبه فصلى عليه فرفع الأنصاري وترك حمزة وجيء بآخر فوضعه الى جنب حمزة فصلى عليه ثم رفع وترك حمزة حتى صلّى عليه يومئذ سبعين صلاة» تفرد به أحمد وهذا اسناد فيه ضعف أيضا من جهة عطاء بن السائب فالله أعلم.'
+    text:
+      fr: 'L''imam Aḥmad rapporte, avec sa chaîne, d''Ibn Masʿūd, qui dit : les femmes, le jour d''Uḥud, étaient derrière les musulmans, achevant les blessés des polythéistes. Si j''avais juré ce jour-là, j''aurais espéré tenir mon serment, qu''aucun d''entre nous ne voulait ce bas monde, jusqu''à ce qu''Allah fît descendre : {Il en est parmi vous qui veulent ce bas monde, et il en est parmi vous qui veulent l''au-delà ; puis Il vous a détournés d''eux afin de vous éprouver}. Quand les compagnons du Messager d''Allah ﷺ s''écartèrent de ce qui leur était ordonné et désobéirent, le Messager d''Allah ﷺ se trouva seul avec neuf hommes, sept des Anṣār et deux de Quraysh, lui étant le dixième. Quand on le serra de près, il dit : « Qu''Allah fasse miséricorde à un homme qui les repousse loin de nous ! » Il ne cessa de dire cela jusqu''à ce que les sept fussent tués. Le Messager d''Allah ﷺ dit à ses deux compagnons : « Nous n''avons pas été équitables envers nos compagnons. »
+
+
+        Abū Sufyān vint et dit : « Élève-toi, Hubal ! » Le Messager d''Allah ﷺ dit : « Dites : Allah est plus haut et plus majestueux. » Ils dirent : « Allah est plus haut et plus majestueux. » Abū Sufyān dit : « Nous avons al-ʿUzzā, et vous n''avez pas de ʿUzzā ! » Le Messager d''Allah ﷺ dit : « Dites : Allah est notre protecteur, et vous n''avez pas de protecteur. » Puis Abū Sufyān dit : « Un jour pour le jour de Badr : un jour pour nous et un jour contre nous, un jour où l''on nous fait du mal et un jour où l''on nous réjouit ; Ḥanẓala pour Ḥanẓala, untel pour untel. » Le Messager d''Allah ﷺ dit : « Pas d''égalité. Nos morts sont vivants et pourvus, et vos morts sont dans le Feu, châtiés. » Abū Sufyān dit : « Il y a eu parmi ces gens des mutilations, mais ce ne fut pas par l''accord de nos notables. Je n''ai ni ordonné ni interdit, ni aimé ni détesté, et cela ne m''a ni attristé ni réjoui. »
+
+
+        Il dit : ils regardèrent, et voici que Ḥamza avait eu le ventre ouvert ; Hind avait pris son foie et l''avait mâché, mais n''avait pu le manger. Le Messager d''Allah ﷺ dit : « En a-t-elle mangé quelque chose ? » Ils dirent : « Non. » Il dit : « Allah n''était pas pour faire entrer dans le Feu quoi que ce soit de Ḥamza. » Il dit : le Messager d''Allah ﷺ déposa Ḥamza et pria sur lui. On apporta un homme des Anṣār, qui fut déposé à son côté, et il pria sur lui. On enleva l''Anṣārī et on laissa Ḥamza. On en apporta un autre, qu''il déposa à côté de Ḥamza, et il pria sur lui, puis on l''enleva et on laissa Ḥamza, jusqu''à ce qu''il eût prié sur lui, ce jour-là, soixante-dix prières. Aḥmad est seul à le rapporter, et cette chaîne a aussi une faiblesse, du côté de ʿAṭāʾ ibn as-Sāʾib. Et Allah sait mieux.'
+      en: 'Imam Ahmad reported, with his chain, from Ibn Mas''ud, who said: the women, on the day of Uhud, were behind the Muslims, finishing off the wounded of the polytheists. If I had sworn that day, I would have hoped to be true to my oath, that not one of us wanted this world, until Allah sent down: {Among you are some who want this world, and among you are some who want the hereafter; then He turned you away from them in order to test you}. When the companions of the Messenger of Allah ﷺ departed from what they had been ordered and disobeyed, the Messenger of Allah ﷺ was left alone with nine men, seven of the Ansar and two of Quraysh, he being the tenth. When they pressed him hard, he said: "May Allah have mercy on a man who drives them back from us!" He did not cease saying that until the seven were killed. The Messenger of Allah ﷺ said to his two companions: "We have not been fair to our companions."
+
+
+        Abu Sufyan came and said: "Be exalted, Hubal!" The Messenger of Allah ﷺ said: "Say: Allah is higher and more majestic." They said: "Allah is higher and more majestic." Abu Sufyan said: "We have al-''Uzza, and you have no ''Uzza!" The Messenger of Allah ﷺ said: "Say: Allah is our protector, and you have no protector." Then Abu Sufyan said: "A day for the day of Badr: a day for us and a day against us, a day when we are made to suffer and a day when we are gladdened; Hanzala for Hanzala, and so-and-so for so-and-so." The Messenger of Allah ﷺ said: "Not equal. As for our slain, they are alive and provided for, and your slain are in the Fire, being punished." Abu Sufyan said: "There has been mutilation among these people, though it was not by the agreement of our chiefs. I did not order nor forbid, I did not like nor dislike, and it neither grieved me nor gladdened me."
+
+
+        He said: they looked, and there was Hamza with his belly cut open; Hind had taken his liver and chewed it, but had not been able to eat it. The Messenger of Allah ﷺ said: "Did she eat anything of it?" They said: "No." He said: "Allah was not one to make anything of Hamza enter the Fire." He said: the Messenger of Allah ﷺ laid Hamza down and prayed over him. A man of the Ansar was brought and laid at his side, and he prayed over him. The Ansari was taken up and Hamza was left. Another was brought, and he laid him beside Hamza and prayed over him, then he was taken up and Hamza was left, until he had prayed over him that day seventy prayers. Ahmad alone reported it, and this chain too has a weakness in it, on the side of ''Ata'' ibn as-Sa''ib. And Allah knows best.'
+      id: 'Imam Ahmad meriwayatkan, dengan sanadnya, dari Ibnu Mas''ud, yang berkata: para perempuan pada hari Uhud berada di belakang kaum muslimin, menghabisi orang-orang musyrik yang terluka. Seandainya aku bersumpah pada hari itu, aku berharap sumpahku benar, bahwa tidak seorang pun dari kami menghendaki dunia, hingga Allah menurunkan: {Di antara kalian ada yang menghendaki dunia dan di antara kalian ada yang menghendaki akhirat; kemudian Dia memalingkan kalian dari mereka untuk menguji kalian}. Ketika para sahabat Rasulullah ﷺ menyelisihi dan mendurhakai apa yang diperintahkan kepada mereka, Rasulullah ﷺ tinggal sendirian bersama sembilan orang, tujuh dari Anshar dan dua dari Quraisy, dan beliau yang kesepuluh. Ketika mereka mendesaknya, beliau berkata: "Semoga Allah merahmati orang yang menghalau mereka dari kami!" Beliau terus mengatakan itu hingga ketujuh orang itu terbunuh. Rasulullah ﷺ berkata kepada kedua sahabatnya: "Kita tidak berlaku adil kepada sahabat-sahabat kita."
+
+
+        Abu Sufyan datang dan berkata: "Jadilah tinggi, Hubal!" Rasulullah ﷺ berkata: "Katakanlah: Allah lebih tinggi dan lebih agung." Mereka berkata: "Allah lebih tinggi dan lebih agung." Abu Sufyan berkata: "Kami punya al-''Uzza, dan kalian tidak punya ''Uzza!" Rasulullah ﷺ berkata: "Katakanlah: Allah pelindung kami, dan kalian tidak punya pelindung." Kemudian Abu Sufyan berkata: "Satu hari untuk hari Badar: satu hari untuk kami dan satu hari atas kami, satu hari kami disusahkan dan satu hari kami digembirakan; Hanzhalah dengan Hanzhalah, dan fulan dengan fulan." Rasulullah ﷺ berkata: "Tidak sama. Adapun orang-orang kami yang terbunuh, mereka hidup dan diberi rezeki, sedang orang-orang kalian yang terbunuh di neraka diazab." Abu Sufyan berkata: "Telah terjadi perusakan jasad pada kaum itu, meskipun bukan atas kesepakatan para pembesar kami. Aku tidak memerintahkan dan tidak melarang, tidak menyukai dan tidak membenci, dan itu tidak menyedihkanku dan tidak pula menggembirakanku."
+
+
+        Ia berkata: mereka melihat, ternyata perut Hamzah telah dibelah; Hindun telah mengambil hatinya dan mengunyahnya, tetapi tidak mampu memakannya. Rasulullah ﷺ berkata: "Apakah ia memakan sesuatu darinya?" Mereka berkata: "Tidak." Beliau berkata: "Allah tidak akan memasukkan sesuatu pun dari Hamzah ke dalam neraka." Ia berkata: Rasulullah ﷺ meletakkan Hamzah dan menshalatinya. Didatangkan seorang laki-laki Anshar dan diletakkan di sampingnya, lalu beliau menshalatinya. Orang Anshar itu diangkat dan Hamzah dibiarkan. Didatangkan yang lain, beliau meletakkannya di samping Hamzah dan menshalatinya, kemudian ia diangkat dan Hamzah dibiarkan, hingga beliau menshalatinya pada hari itu tujuh puluh shalat. Ahmad sendirian meriwayatkannya, dan sanad ini juga mengandung kelemahan dari sisi ''Atha'' bin as-Sa''ib. Dan Allah lebih mengetahui.'
+  - kind: text
+    folded: false
+    page: 41
+    quran_refs: []
+    text_ar: 'والّذي رواه البخاري أثبت حيث قال: حدثنا قتيبة حدثنا الليث عن ابن شهاب عن عبد الرحمن بن كعب بن مالك أن جابر بن عبد الله أخبره أن رسول الله ﷺ كان يجمع بين الرجلين من قتلى أحد في ثوب واحد ثم يقول: أيهم أكثر أخذا لقرآن؟ فإذا أشير له الى أحدهما قدمه في اللحد وقال أنا شهيد على هؤلاء يوم القيامة. وأمر بدفنهم بدمائهم ولم يصل عليهم ولم يغسلوا تفرد به البخاري دون مسلم. ورواه أهل السنن من حديث الليث بن سعد به وقال أحمد حدثنا محمد يعنى ابن جعفر حدثنا شعبة سمعت عبد ربه يحدث عن الزهري عن ابن جابر عن جابر ابن عبد الله عن النبي ﷺ أنه قال في قتلى أحد: فان كل جرح أو كل دم يفوح مسكا يوم القيامة ولم يصلّ عليهم وثبت أنه صلّى عليهم بعد ذلك بسنين عديدة قبل وفاته بيسير كما'
+    text:
+      fr: 'Ce que rapporte al-Bukhārī est mieux établi. Il rapporte, avec sa chaîne, de Jābir ibn ʿAbd Allāh, que le Messager d''Allah ﷺ réunissait deux hommes des morts d''Uḥud dans un seul vêtement, puis disait : « Lequel d''eux avait appris le plus de Coran ? » Quand on lui en désignait un, il le mettait en avant dans la niche de la tombe et disait : « Je suis témoin pour ceux-ci au Jour de la résurrection. » Il ordonna de les enterrer avec leur sang ; il ne pria pas sur eux, et ils ne furent pas lavés. Al-Bukhārī est seul à le rapporter, sans Muslim, et les auteurs des Sunan le rapportent, avec leur chaîne. Aḥmad rapporte, avec sa chaîne, de Jābir ibn ʿAbd Allāh, que le Prophète ﷺ dit des morts d''Uḥud : « Chaque blessure, ou chaque sang, exhalera le musc au Jour de la résurrection. » Et il ne pria pas sur eux. Et il est établi qu''il pria sur eux après cela, de nombreuses années plus tard, peu avant sa mort.'
+      en: 'What al-Bukhari reported is better established. He reported, with his chain, from Jabir ibn ''Abd Allah, that the Messenger of Allah ﷺ would join two men of the slain of Uhud in one garment, then say: "Which of them had learned more of the Qur''an?" When one of the two was pointed out to him, he would put him forward in the niche of the grave and say: "I am a witness for these on the Day of Resurrection." He ordered them to be buried with their blood; he did not pray over them, and they were not washed. Al-Bukhari alone reported it, without Muslim, and the authors of the Sunan reported it, with their chain. Ahmad reported, with his chain, from Jabir ibn ''Abd Allah, that the Prophet ﷺ said of the slain of Uhud: "Every wound, or every blood, will give off the scent of musk on the Day of Resurrection." And he did not pray over them. And it is established that he prayed over them after that, many years later, shortly before his death.'
+      id: 'Yang diriwayatkan al-Bukhari lebih kuat. Ia meriwayatkan, dengan sanadnya, dari Jabir bin ''Abdullah, bahwa Rasulullah ﷺ mengumpulkan dua orang dari yang terbunuh di Uhud dalam satu kain, kemudian berkata: "Siapa di antara mereka yang lebih banyak menghafal Al-Qur''an?" Apabila ditunjukkan kepadanya salah satu dari keduanya, beliau mendahulukannya di liang lahad dan berkata: "Aku menjadi saksi bagi mereka ini pada hari kiamat." Beliau memerintahkan agar mereka dikuburkan dengan darah mereka; beliau tidak menshalati mereka, dan mereka tidak dimandikan. Al-Bukhari sendirian meriwayatkannya tanpa Muslim, dan para penyusun kitab Sunan meriwayatkannya, dengan sanad mereka. Ahmad meriwayatkan, dengan sanadnya, dari Jabir bin ''Abdullah, bahwa Nabi ﷺ berkata tentang yang terbunuh di Uhud: "Setiap luka, atau setiap darah, akan mengeluarkan harum misk pada hari kiamat." Dan beliau tidak menshalati mereka. Dan telah tetap bahwa beliau menshalati mereka sesudah itu, bertahun-tahun kemudian, tidak lama sebelum wafatnya.'
+  - kind: text
+    folded: false
+    page: 41
+    quran_refs: []
+    text_ar: 'قال البخاري: حدثنا محمد بن عبد الرحيم حدثنا زكريا بن عدي أخبرنا المبارك عن حيوة عن يزيد بن أبى حبيب عن أبى الخير عن عقبة بن عامر قال: صلى رسول الله ﷺ على قتلى أحد بعد ثماني سنين كالمودّع للاحياء والأموات، ثم طلع المنبر فقال: انى بين أيديكم فرط وأنا عليكم شهيد وان موعدكم الحوض وانى لأنظر اليه من مقامي هذا وانى لست أخشى عليكم أن تشركوا ولكنى أخشى عليكم الدنيا أن تنافسوها. قال: فكان آخر نظرة نظرتها الى رسول الله ﷺ. ورواه البخاري في مواضع أخر ومسلم وأبو داود والنسائي من حديث يزيد بن أبى حبيب به نحوه.'
+    text:
+      fr: 'Al-Bukhārī rapporte, avec sa chaîne, de ʿUqba ibn ʿĀmir, qui dit : le Messager d''Allah ﷺ pria sur les morts d''Uḥud après huit ans, comme celui qui fait ses adieux aux vivants et aux morts. Puis il monta sur la chaire et dit : « Je vais au-devant de vous en éclaireur, et je suis témoin pour vous. Votre rendez-vous est le Bassin, et je le regarde, d''ici où je me tiens. Je ne crains pas pour vous que vous donniez des associés à Allah ; mais je crains pour vous que vous rivalisiez pour ce bas monde. » Il dit : ce fut le dernier regard que je portai sur le Messager d''Allah ﷺ. Al-Bukhārī le rapporte en d''autres endroits, ainsi que Muslim, Abū Dāwūd et an-Nasāʾī, avec leur chaîne, de façon semblable.'
+      en: 'Al-Bukhari reported, with his chain, from ''Uqba ibn ''Amir, who said: the Messenger of Allah ﷺ prayed over the slain of Uhud after eight years, like one bidding farewell to the living and the dead. Then he went up on the pulpit and said: "I go before you as a forerunner, and I am a witness for you. Your meeting place is the Basin, and I am looking at it from this place where I stand. I do not fear for you that you will associate others with Allah; but I fear for you that you will compete for this world." He said: it was the last look that I had at the Messenger of Allah ﷺ. Al-Bukhari reported it in other places, as did Muslim, Abu Dawud and an-Nasa''i, with their chain, in like manner.'
+      id: 'Al-Bukhari meriwayatkan, dengan sanadnya, dari ''Uqbah bin ''Amir, yang berkata: Rasulullah ﷺ menshalati yang terbunuh di Uhud setelah delapan tahun, seperti orang yang berpamitan kepada yang hidup dan yang mati. Kemudian beliau naik ke mimbar dan berkata: "Aku mendahului kalian, dan aku menjadi saksi atas kalian. Tempat pertemuan kalian adalah telaga, dan sungguh aku melihatnya dari tempatku berdiri ini. Aku tidak khawatir atas kalian bahwa kalian akan berbuat syirik; tetapi aku khawatir atas kalian bahwa kalian berlomba-lomba memperebutkan dunia." Ia berkata: itulah pandangan terakhirku kepada Rasulullah ﷺ. Al-Bukhari meriwayatkannya di tempat-tempat lain, demikian pula Muslim, Abu Dawud, dan an-Nasa''i, dengan sanad mereka, dengan yang serupa.'
+  quiz:
+  - block: 2
+    question:
+      ar: من كان يقدم في اللحد؟
+      fr: Lequel des deux morts mettait-on en avant dans la niche ?
+      en: Which of the two slain was put forward in the niche?
+      id: Siapa di antara keduanya yang didahulukan di liang lahad?
+    options:
+      ar:
+      - أكثرهم أخذا للقرآن
+      - أكبرهم سنا
+      - أكثرهم مالا
+      - أكثرهم جراحا
+      fr:
+      - Celui qui avait appris le plus de Coran
+      - Le plus âgé
+      - Le plus riche
+      - Le plus blessé
+      en:
+      - The one who had learned more of the Qur'an
+      - The older one
+      - The richer one
+      - The more wounded one
+      id:
+      - Yang lebih banyak hafalan Al-Qur'annya
+      - Yang lebih tua
+      - Yang lebih kaya
+      - Yang lebih banyak lukanya
+  - block: 3
+    question:
+      ar: بعد كم سنة صلى عليهم رسول الله ﷺ كالمودع؟
+      fr: Après combien d'années pria-t-il sur eux, comme en faisant ses adieux ?
+      en: After how many years did he pray over them like one bidding farewell?
+      id: Setelah berapa tahun beliau menshalati mereka seperti orang yang berpamitan?
+    options:
+      ar:
+      - ثماني سنين
+      - سنة
+      - ثلاث سنين
+      - عشرين سنة
+      fr:
+      - Huit ans
+      - Un an
+      - Trois ans
+      - Vingt ans
+      en:
+      - Eight years
+      - One year
+      - Three years
+      - Twenty years
+      id:
+      - Delapan tahun
+      - Satu tahun
+      - Tiga tahun
+      - Dua puluh tahun
+  - block: 3
+    question:
+      ar: ماذا خشي رسول الله ﷺ على أصحابه؟
+      fr: Que craignait-il pour ses compagnons ?
+      en: What did he fear for his companions?
+      id: Apa yang beliau khawatirkan atas para sahabatnya?
+    options:
+      ar:
+      - أن يتنافسوا الدنيا
+      - أن يشركوا
+      - أن يقل عددهم
+      - أن يجوعوا
+      fr:
+      - Qu'ils rivalisent pour ce bas monde
+      - Qu'ils donnent des associés à Allah
+      - Qu'ils soient peu nombreux
+      - Qu'ils aient faim
+      en:
+      - That they would compete for this world
+      - That they would associate others with Allah
+      - That they would be few
+      - That they would go hungry
+      id:
+      - Bahwa mereka berlomba-lomba memperebutkan dunia
+      - Bahwa mereka berbuat syirik
+      - Bahwa mereka sedikit
+      - Bahwa mereka kelaparan
+- id: martyrs.02
+  title:
+    ar: صفية وامرأة عمرو بن الجموح
+    fr: Ṣafiyya et l'épouse de ʿAmr ibn al-Jamūḥ
+    en: Safiyya and the wife of 'Amr ibn al-Jamuh
+    id: Shafiyyah dan istri 'Amr bin al-Jamuh
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 41
+    quran_refs: []
+    text_ar: 'وقال الأموي حدثني أبى حدثنا الحسن بن عمارة عن حبيب بن أبى ثابت قال: قالت عائشة: خرجنا من السحر مخرج رسول الله ﷺ الى أحد نستطلع الخبر حتى إذا طلع الفجر إذا رجل محتجر يشتد ويقول: لبّث قليلا يشهد الهيجا حمل قال: فنظرنا فإذا أسيد بن حضير، ثم مكثنا بعد ذلك فإذا بعير قد أقبل، عليه امرأة بين وسقين قالت فدنونا منها فإذا هي امرأة عمرو بن الجموح فقلنا لها ما الخبر قالت دفع الله عن رسول الله ﷺ واتخذ من المؤمنين شهداء ورد الله الذين كفروا بغيظهم لم ينالوا خيرا وكفى الله المؤمنين القتال وكان الله قويا عزيزا. ثم قالت لبعيرها: حل. ثم نزلت، فقلنا لها: ما هذا؟ قالت: أخى وزوجي.'
+    text:
+      fr: 'Al-Umawī rapporte, avec sa chaîne, de Ḥabīb ibn Abī Thābit, que ʿĀʾisha dit : nous sortîmes à la fin de la nuit où le Messager d''Allah ﷺ était parti à Uḥud, en quête de nouvelles. Quand l''aube parut, voici un homme, le vêtement serré à la taille, qui courait en disant :
+
+
+        Attends un peu, que Ḥamal assiste à la mêlée !
+
+
+        Il dit : nous regardâmes, et voici que c''était Usayd ibn Ḥuḍayr. Nous restâmes ensuite, et voici qu''un chameau s''approchait, portant une femme entre deux charges. Elle dit : nous nous approchâmes d''elle, et c''était l''épouse de ʿAmr ibn al-Jamūḥ. Nous lui dîmes : « Quelles nouvelles ? » Elle dit : « Allah a défendu le Messager d''Allah ﷺ ; Il a pris parmi les croyants des martyrs, et Allah a renvoyé ceux qui ont mécru avec leur rage, sans qu''ils aient obtenu aucun bien. Allah a épargné aux croyants le combat, et Allah est fort et puissant. » Puis elle dit à son chameau : « Ḥal ! » Puis elle descendit. Nous lui dîmes : « Qu''est-ce que cela ? » Elle dit : « Mon frère et mon mari. »'
+      en: 'Al-Umawi reported, with his chain, from Habib ibn Abi Thabit, that ''A''isha said: we went out before daybreak, at the time the Messenger of Allah ﷺ had gone out to Uhud, seeking the news. When the dawn broke, there was a man, his garment tied round his waist, running and saying:
+
+
+        Wait a little, for Hamal to be present at the fray!
+
+
+        He said: we looked, and it was Usayd ibn Hudayr. Then we stayed after that, and a camel was approaching, with a woman on it between two loads. She said: we drew near to her, and it was the wife of ''Amr ibn al-Jamuh. We said to her: "What is the news?" She said: "Allah has defended the Messenger of Allah ﷺ; He has taken martyrs from among the believers, and Allah has sent back those who disbelieved with their rage, without their gaining any good. Allah has spared the believers the fighting, and Allah is strong and mighty." Then she said to her camel: "Hal!" Then she got down. We said to her: "What is this?" She said: "My brother and my husband."'
+      id: 'Al-Umawi meriwayatkan, dengan sanadnya, dari Habib bin Abi Tsabit, bahwa ''A''isyah berkata: kami keluar pada waktu sahur, pada saat keluarnya Rasulullah ﷺ ke Uhud, mencari kabar. Ketika fajar terbit, tampak seorang laki-laki yang mengikat kain di pinggangnya berlari seraya berkata:
+
+
+        Tunggulah sebentar, agar Hamal menyaksikan pertempuran!
+
+
+        Ia berkata: kami melihat, ternyata ia Usaid bin Hudhair. Kemudian kami tinggal sesudah itu, dan tiba-tiba seekor unta datang mendekat, di atasnya seorang perempuan di antara dua muatan. Ia berkata: kami mendekatinya, ternyata ia istri ''Amr bin al-Jamuh. Kami berkata kepadanya: "Apa kabarnya?" Ia berkata: "Allah telah membela Rasulullah ﷺ; Dia telah mengambil syuhada dari orang-orang beriman, dan Allah menghalau orang-orang yang kafir dengan kejengkelan mereka tanpa memperoleh kebaikan apa pun. Allah telah mencukupi orang-orang beriman dari peperangan, dan Allah Mahakuat lagi Mahaperkasa." Kemudian ia berkata kepada untanya: "Hal!" Kemudian ia turun. Kami berkata kepadanya: "Apa ini?" Ia berkata: "Saudaraku dan suamiku."'
+  - kind: text
+    folded: false
+    page: 41
+    quran_refs: []
+    text_ar: 'وقال ابن إسحاق: وقد أقبلت صفية بنت عبد المطلب لتنظر اليه وكان أخاها لأبيها وأمها فقال رسول الله ﷺ لابنها الزبير بن العوام: القها فارجعها لا ترى ما بأخيها فقال لها: يا أمه ان رسول الله ﷺ يأمرك أن ترجعى. قالت ولم وقد بلغني انه مثل بأخي وذلك في الله فما أرضانا ما كان من ذلك لأحتسبن ولأصبرن ان شاء الله. فلما جاء الزبير الى رسول الله ﷺ وأخبره بذلك قال خل سبيلها، فأتته فنظرت اليه وصلت عليه واسترجعت واستغفرت. قال ابن إسحاق: ثم أمر به رسول الله ﷺ فدفن ودفن معه ابن أخته عبد الله بن جحش وأمه أميمة بنت عبد المطلب وكان قد مثل به غير انه لم ينقر عن كبده رضي الله عنهما.'
+    text:
+      fr: 'Ibn Isḥāq dit : Ṣafiyya bint ʿAbd al-Muṭṭalib vint pour le regarder ; il était son frère de père et de mère. Le Messager d''Allah ﷺ dit à son fils az-Zubayr ibn al-ʿAwwām : « Va à sa rencontre et ramène-la, qu''elle ne voie pas ce qu''a subi son frère. » Il lui dit : « Ô ma mère, le Messager d''Allah ﷺ t''ordonne de revenir. » Elle dit : « Et pourquoi ? Il m''est parvenu qu''on a mutilé mon frère, et cela est pour Allah ; que nous sommes satisfaits de ce qui en fut ! Je compterai sur la récompense d''Allah et j''endurerai, si Allah le veut. » Quand az-Zubayr vint au Messager d''Allah ﷺ et l''en informa, il dit : « Laisse-la passer. » Elle vint à lui, le regarda, pria sur lui, dit : « À Allah nous appartenons et à Lui nous retournons », et demanda pardon pour lui.
+
+
+        Ibn Isḥāq dit : puis le Messager d''Allah ﷺ donna l''ordre, et il fut enterré, et avec lui fut enterré le fils de sa sœur, ʿAbd Allāh ibn Jaḥsh, dont la mère est Umayma bint ʿAbd al-Muṭṭalib. Il avait été mutilé, mais on ne lui avait pas ouvert le corps pour en prendre le foie, qu''Allah les agrée tous deux.'
+      en: 'Ibn Ishaq said: Safiyya bint ''Abd al-Muttalib came to look at him; he was her brother by father and mother. The Messenger of Allah ﷺ said to her son az-Zubayr ibn al-''Awwam: "Meet her and turn her back, that she may not see what has befallen her brother." He said to her: "O mother, the Messenger of Allah ﷺ orders you to go back." She said: "And why? It has reached me that my brother was mutilated, and that is for Allah; how satisfied we are with what there was of that! I will look to Allah for the reward and I will endure, if Allah wills." When az-Zubayr came to the Messenger of Allah ﷺ and told him of that, he said: "Let her go." She came to him, looked at him, prayed over him, said: "To Allah we belong and to Him we return", and asked forgiveness for him.
+
+
+        Ibn Ishaq said: then the Messenger of Allah ﷺ gave the order concerning him, and he was buried, and with him was buried his sister''s son, ''Abd Allah ibn Jahsh, whose mother is Umayma bint ''Abd al-Muttalib. He had been mutilated, except that he had not been cut open for his liver, may Allah be pleased with them both.'
+      id: 'Ibnu Ishaq berkata: Shafiyyah binti ''Abd al-Muththalib datang untuk melihatnya; ia saudaranya seayah dan seibu. Rasulullah ﷺ berkata kepada putranya, az-Zubair bin al-''Awwam: "Temuilah ia dan suruhlah ia kembali, agar ia tidak melihat apa yang terjadi pada saudaranya." Ia berkata kepadanya: "Wahai ibu, Rasulullah ﷺ memerintahkanmu untuk kembali." Ia berkata: "Mengapa? Telah sampai kepadaku bahwa jasad saudaraku dirusak, dan itu di jalan Allah; alangkah ridanya kami dengan apa yang terjadi itu! Sungguh aku akan mengharap pahala dan bersabar, insya Allah." Ketika az-Zubair datang kepada Rasulullah ﷺ dan memberitahukan itu, beliau berkata: "Biarkanlah ia lewat." Maka ia mendatanginya, melihatnya, menshalatinya, mengucapkan: "Sungguh kami milik Allah dan kepada-Nya kami kembali", dan memohonkan ampun baginya.
+
+
+        Ibnu Ishaq berkata: kemudian Rasulullah ﷺ memerintahkan agar ia dikuburkan, dan bersamanya dikuburkan putra saudarinya, ''Abdullah bin Jahsy, yang ibunya Umaimah binti ''Abd al-Muththalib. Jasadnya telah dirusak, hanya saja tubuhnya tidak dibelah untuk diambil hatinya, semoga Allah meridai keduanya.'
+  - kind: chain
+    folded: true
+    page: 42
+    quran_refs: []
+    text_ar: 'قال السهيليّ: وكان يقال له المجدع في الله قال وذكر سعد انه هو وعبد الله بن جحش دعيا بدعوة فاستجيبت لهما فدعا سعد أن يلقى فارسا من المشركين فيقتله ويستلبه فكان ذلك ودعا عبد الله بن جحش أن يلقاه فارس فيقتله ويجدع أنفه في الله فكان ذلك وذكر الزبير بن بكار ان سيفه يومئذ انقطع فأعطاه رسول الله ﷺ عرجونا فصار في يد عبد الله بن جحش سيفا يقاتل به ثم بيع في تركه بعض ولده بمائتي دينار وهذا كما تقدم لعكاشة في يوم بدر.'
+    text:
+      fr: 'As-Suhaylī dit : on l''appelait « le Mutilé pour Allah ». Il dit : Saʿd a mentionné que lui et ʿAbd Allāh ibn Jaḥsh firent chacun une invocation, qui fut exaucée. Saʿd invoqua de rencontrer un cavalier des polythéistes, de le tuer et de prendre son équipement, et il en fut ainsi. ʿAbd Allāh ibn Jaḥsh invoqua qu''un cavalier le rencontrât, le tuât et lui coupât le nez pour Allah, et il en fut ainsi. Az-Zubayr ibn Bakkār a mentionné que son sabre se rompit ce jour-là. Le Messager d''Allah ﷺ lui donna une tige de palmier, qui devint dans la main de ʿAbd Allāh ibn Jaḥsh un sabre avec lequel il combattit. Il fut vendu ensuite, dans la succession d''un de ses enfants, pour deux cents dinars. Et cela est comme ce qui a précédé pour ʿUkkāsha, le jour de Badr.'
+      en: 'As-Suhayli said: he was called "the Mutilated for Allah". He said: Sa''d mentioned that he and ''Abd Allah ibn Jahsh each made a supplication, which was answered for them. Sa''d prayed to meet a horseman of the polytheists, kill him and take his gear, and so it was. ''Abd Allah ibn Jahsh prayed that a horseman would meet him, kill him and cut off his nose for Allah, and so it was. Az-Zubayr ibn Bakkar mentioned that his sword broke that day. The Messenger of Allah ﷺ gave him a palm stalk, which became in the hand of ''Abd Allah ibn Jahsh a sword with which he fought. Later it was sold, in the estate of one of his children, for two hundred dinars. And this is like what has preceded about ''Ukkasha on the day of Badr.'
+      id: 'As-Suhaili berkata: ia disebut "yang dipotong demi Allah". Ia berkata: Sa''d menyebutkan bahwa ia dan ''Abdullah bin Jahsy masing-masing berdoa, lalu doa keduanya dikabulkan. Sa''d berdoa agar bertemu seorang penunggang kuda musyrik, membunuhnya, dan mengambil perlengkapannya, dan terjadilah itu. ''Abdullah bin Jahsy berdoa agar seorang penunggang kuda menemuinya, membunuhnya, dan memotong hidungnya demi Allah, dan terjadilah itu. Az-Zubair bin Bakkar menyebutkan bahwa pedangnya patah pada hari itu. Rasulullah ﷺ memberinya tangkai tandan kurma, yang di tangan ''Abdullah bin Jahsy berubah menjadi pedang yang dengannya ia berperang. Kemudian pedang itu dijual dalam harta peninggalan salah seorang anaknya seharga dua ratus dinar. Dan ini seperti yang telah lalu tentang ''Ukkasyah pada hari Badar.'
+  quiz:
+  - block: 0
+    question:
+      ar: من كان على بعير امرأة عمرو بن الجموح؟
+      fr: Qui portait le chameau de l'épouse de ʿAmr ibn al-Jamūḥ ?
+      en: Whom was the camel of 'Amr ibn al-Jamuh's wife carrying?
+      id: Siapa yang dibawa unta istri 'Amr bin al-Jamuh?
+    options:
+      ar:
+      - أخوها وزوجها
+      - أبوها وابنها
+      - حمزة وصفية
+      - جريحان من قريش
+      fr:
+      - Son frère et son mari
+      - Son père et son fils
+      - Ḥamza et Ṣafiyya
+      - Deux blessés de Quraysh
+      en:
+      - Her brother and her husband
+      - Her father and her son
+      - Hamza and Safiyya
+      - Two wounded men of Quraysh
+      id:
+      - Saudara dan suaminya
+      - Ayah dan anaknya
+      - Hamzah dan Shafiyyah
+      - Dua orang Quraisy yang terluka
+  - block: 1
+    question:
+      ar: من أرسل رسول الله ﷺ ليرد صفية؟
+      fr: Qui le Messager d'Allah ﷺ envoya-t-il pour ramener Ṣafiyya ?
+      en: Whom did the Messenger of Allah ﷺ send to turn Safiyya back?
+      id: Siapa yang diutus Rasulullah ﷺ untuk menyuruh Shafiyyah kembali?
+    options:
+      ar:
+      - ابنها الزبير
+      - علي
+      - أسيد بن حضير
+      - جابر
+      fr:
+      - Son fils az-Zubayr
+      - ʿAlī
+      - Usayd ibn Ḥuḍayr
+      - Jābir
+      en:
+      - Her son az-Zubayr
+      - '''Ali'
+      - Usayd ibn Hudayr
+      - Jabir
+      id:
+      - Putranya, az-Zubair
+      - '''Ali'
+      - Usaid bin Hudhair
+      - Jabir
+  - block: 1
+    question:
+      ar: من دفن مع حمزة؟
+      fr: Qui fut enterré avec Ḥamza ?
+      en: Who was buried with Hamza?
+      id: Siapa yang dikuburkan bersama Hamzah?
+    options:
+      ar:
+      - عبد الله بن جحش
+      - مصعب بن عمير
+      - عمرو بن الجموح
+      - أنس بن النضر
+      fr:
+      - ʿAbd Allāh ibn Jaḥsh
+      - Muṣʿab ibn ʿUmayr
+      - ʿAmr ibn al-Jamūḥ
+      - Anas ibn an-Naḍr
+      en:
+      - '''Abd Allah ibn Jahsh'
+      - Mus'ab ibn 'Umayr
+      - '''Amr ibn al-Jamuh'
+      - Anas ibn an-Nadr
+      id:
+      - '''Abdullah bin Jahsy'
+      - Mush'ab bin 'Umair
+      - '''Amr bin al-Jamuh'
+      - Anas bin an-Nadhr
+- id: martyrs.03
+  title:
+    ar: دفن الشهداء
+    fr: L'enterrement des martyrs
+    en: The burial of the martyrs
+    id: Penguburan para syuhada
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 42
+    quran_refs: []
+    text_ar: 'وقد تقدم في صحيح البخاري أيضا ان رسول الله ﷺ كان يجمع بين الرجلين والثلاثة في القبر الواحد بل في الكفن الواحد وانما أرخص لهم في ذلك لما بالمسلمين من الجراح التي يشق معها أن يحفروا الكل واحد واحد ويقدم في اللحد أكثرهما أخذا للقرآن وكان يجمع بين الرجلين المتصاحبين في اللحد الواحد كما جمع بين عبد الله بن عمرو بن حرام والد جابر وبين عمرو بن الجموح لأنهما كانا متصاحبين ولم يغسلوا بل تركهم بجراحهم ودمائهم كما روى ابن إسحاق عن الزهري عن عبد الله بن ثعلبة بن صعير أن رسول الله ﷺ لما انصرف عن القتلى يوم أحد قال: أنا شهيد على هؤلاء انه ما من جريح يجرح في سبيل الله إلا والله يبعثه يوم القيامة يدمي جرحه اللون لون دم والريح ريح مسك.'
+    text:
+      fr: 'Il a précédé aussi, dans le Ṣaḥīḥ d''al-Bukhārī, que le Messager d''Allah ﷺ réunissait deux et trois hommes dans une seule tombe, et même dans un seul linceul. Il ne leur accorda cela qu''en raison des blessures des musulmans, qui leur rendaient pénible de creuser pour chacun. On mettait en avant dans la niche celui des deux qui avait appris le plus de Coran. Il réunissait dans une même niche deux hommes liés par la compagnie, comme il réunit ʿAbd Allāh ibn ʿAmr ibn Ḥarām, le père de Jābir, et ʿAmr ibn al-Jamūḥ, car ils étaient compagnons l''un de l''autre. Ils ne furent pas lavés, mais il les laissa avec leurs blessures et leur sang.
+
+
+        Ibn Isḥāq rapporte ainsi, avec sa chaîne, de ʿAbd Allāh ibn Thaʿlaba ibn Ṣuʿayr, que le Messager d''Allah ﷺ, quand il quitta les morts le jour d''Uḥud, dit : « Je suis témoin pour ceux-ci. Il n''est pas de blessé, blessé dans le chemin d''Allah, qu''Allah ne ressuscite au Jour de la résurrection, sa blessure saignant : la couleur est la couleur du sang, et l''odeur est l''odeur du musc. »'
+      en: 'It has also preceded in the Sahih of al-Bukhari that the Messenger of Allah ﷺ would join two and three men in one grave, and even in one shroud. He only allowed them that because of the wounds of the Muslims, which made it hard for them to dig for each one. The one of the two who had learned more of the Qur''an was put forward in the niche. He would join two men who were companions of each other in one niche, as he joined ''Abd Allah ibn ''Amr ibn Haram, the father of Jabir, and ''Amr ibn al-Jamuh, because they were companions of each other. They were not washed; rather he left them with their wounds and their blood.
+
+
+        So Ibn Ishaq reported, with his chain, from ''Abd Allah ibn Tha''laba ibn Su''ayr, that the Messenger of Allah ﷺ, when he left the slain on the day of Uhud, said: "I am a witness for these. There is no wounded man, wounded in the path of Allah, but Allah raises him on the Day of Resurrection with his wound bleeding: the colour is the colour of blood, and the scent is the scent of musk."'
+      id: 'Telah lalu pula dalam Shahih al-Bukhari bahwa Rasulullah ﷺ mengumpulkan dua dan tiga orang dalam satu kubur, bahkan dalam satu kain kafan. Beliau memberi mereka keringanan itu hanya karena luka-luka yang ada pada kaum muslimin, yang membuat mereka berat menggali untuk setiap orang. Di liang lahad didahulukan yang lebih banyak hafalan Al-Qur''annya di antara keduanya. Beliau mengumpulkan dua orang yang bersahabat dalam satu liang lahad, sebagaimana beliau mengumpulkan ''Abdullah bin ''Amr bin Haram, ayah Jabir, dengan ''Amr bin al-Jamuh, karena keduanya bersahabat. Mereka tidak dimandikan, tetapi beliau membiarkan mereka dengan luka-luka dan darah mereka.
+
+
+        Demikianlah Ibnu Ishaq meriwayatkan, dengan sanadnya, dari ''Abdullah bin Tsa''labah bin Shu''air, bahwa Rasulullah ﷺ, ketika meninggalkan yang terbunuh pada hari Uhud, berkata: "Aku menjadi saksi bagi mereka ini. Tidak ada seorang yang terluka di jalan Allah melainkan Allah membangkitkannya pada hari kiamat dengan lukanya mengalirkan darah: warnanya warna darah dan baunya bau misk."'
+  - kind: hadith
+    folded: true
+    page: 42
+    quran_refs: []
+    text_ar: 'قال وحدثني عمى موسى بن يسار أنه سمع أبا هريرة يقول: قال أبو القاسم ﷺ ما من جريح يجرح في الله إلا والله يبعثه يوم القيامة وجرحه يدمي اللون لون الدم والريح ريح المسك وهذا الحديث ثابت في الصحيحين من غير هذا الوجه. وقال الامام احمد حدثنا على بن عاصم عن عطاء بن السائب عن سعيد بن جبير عن ابن عباس قال: أمر رسول الله ﷺ يوم أحد بالشهداء أن ينزع عنهم الحديد والجلود وقال ادفنوهم بدمائهم وثيابهم. رواه أبو داود وابن ماجة من حديث على بن عاصم به. وقال الامام أبو داود في سننه: حدثنا القعنبي أن سليمان بن المغيرة حدثهم عن حميد بن هلال عن هشام بن عامر أنه قال: جاءت الأنصار الى رسول الله ﷺ يوم أحد فقالوا قد أصابنا قرح وجهد فكيف تأمر فقال: احفروا وأوسعوا واجعلوا الرجلين والثلاثة في القبر الواحد. قيل: يا رسول الله فأيهم يقدم؟ قال: أكثرهم قرآنا. ثم رواه من حديث الثوري عن أيوب عن حميد بن هلال عن هشام بن عامر فذكره وزاد واعمقوا.'
+    text:
+      fr: 'Il rapporte aussi, avec sa chaîne, d''Abū Hurayra, qu''Abū al-Qāsim ﷺ dit : « Il n''est pas de blessé, blessé pour Allah, qu''Allah ne ressuscite au Jour de la résurrection, sa blessure saignant : la couleur est la couleur du sang, et l''odeur est l''odeur du musc. » Ce hadith est établi dans les deux Ṣaḥīḥ par une autre voie. L''imam Aḥmad rapporte, avec sa chaîne, d''Ibn ʿAbbās, qui dit : le Messager d''Allah ﷺ ordonna, le jour d''Uḥud, au sujet des martyrs, qu''on leur retirât le fer et le cuir, et dit : « Enterrez-les avec leur sang et leurs vêtements. » Abū Dāwūd et Ibn Māja le rapportent, avec leur chaîne.
+
+
+        L''imam Abū Dāwūd rapporte dans ses Sunan, avec sa chaîne, de Hishām ibn ʿĀmir, qui dit : les Anṣār vinrent au Messager d''Allah ﷺ le jour d''Uḥud et dirent : « Des blessures et de la fatigue nous ont atteints ; qu''ordonnes-tu ? » Il dit : « Creusez, élargissez, et mettez deux et trois hommes dans une même tombe. » On dit : « Ô Messager d''Allah, lequel d''eux met-on en avant ? » Il dit : « Celui d''entre eux qui sait le plus de Coran. » Puis il le rapporte par une autre chaîne et ajoute : « et creusez profond ».'
+      en: 'He also reported, with his chain, from Abu Hurayra, that Abu al-Qasim ﷺ said: "There is no wounded man, wounded for Allah, but Allah raises him on the Day of Resurrection with his wound bleeding: the colour is the colour of blood, and the scent is the scent of musk." This hadith is established in the two Sahihs by another route. Imam Ahmad reported, with his chain, from Ibn ''Abbas, who said: the Messenger of Allah ﷺ ordered on the day of Uhud concerning the martyrs that the iron and the leather be taken off them, and said: "Bury them with their blood and their clothes." Abu Dawud and Ibn Maja reported it, with their chain.
+
+
+        Imam Abu Dawud reported in his Sunan, with his chain, from Hisham ibn ''Amir, who said: the Ansar came to the Messenger of Allah ﷺ on the day of Uhud and said: "Wounds and exhaustion have struck us; what do you order?" He said: "Dig, make it wide, and put two and three men in one grave." It was said: "O Messenger of Allah, which of them is put forward?" He said: "The one of them who knows most of the Qur''an." Then he reported it by another chain and added: "and dig deep".'
+      id: 'Ia juga meriwayatkan, dengan sanadnya, dari Abu Hurairah, bahwa Abu al-Qasim ﷺ berkata: "Tidak ada seorang yang terluka karena Allah melainkan Allah membangkitkannya pada hari kiamat dengan lukanya mengalirkan darah: warnanya warna darah dan baunya bau misk." Hadis ini telah tetap dalam dua kitab Shahih dari jalur lain. Imam Ahmad meriwayatkan, dengan sanadnya, dari Ibnu ''Abbas, yang berkata: Rasulullah ﷺ memerintahkan pada hari Uhud tentang para syuhada agar besi dan kulit dilepaskan dari mereka, dan berkata: "Kuburkanlah mereka dengan darah dan pakaian mereka." Abu Dawud dan Ibnu Majah meriwayatkannya, dengan sanad keduanya.
+
+
+        Imam Abu Dawud meriwayatkan dalam Sunan-nya, dengan sanadnya, dari Hisyam bin ''Amir, yang berkata: orang-orang Anshar datang kepada Rasulullah ﷺ pada hari Uhud dan berkata: "Kami telah tertimpa luka dan kepayahan; apa yang engkau perintahkan?" Beliau berkata: "Galilah, luaskanlah, dan letakkanlah dua dan tiga orang dalam satu kubur." Dikatakan: "Wahai Rasulullah, siapa di antara mereka yang didahulukan?" Beliau berkata: "Yang paling banyak hafalan Al-Qur''annya." Kemudian ia meriwayatkannya dengan sanad lain dan menambahkan: "dan dalamkanlah".'
+  quiz:
+  - block: 0
+    question:
+      ar: لماذا جمع بين الرجلين والثلاثة في قبر واحد؟
+      fr: Pourquoi réunit-on deux et trois hommes dans une tombe ?
+      en: Why were two and three men joined in one grave?
+      id: Mengapa dua dan tiga orang dikumpulkan dalam satu kubur?
+    options:
+      ar:
+      - لما بالمسلمين من الجراح
+      - لضيق المكان
+      - لقلة الأكفان وحدها
+      - لأنهم من بيت واحد
+      fr:
+      - À cause des blessures des musulmans
+      - Par manque de place
+      - Seulement par manque de linceuls
+      - Ils étaient de la même maison
+      en:
+      - Because of the Muslims' wounds
+      - For lack of space
+      - Only for lack of shrouds
+      - They were of one household
+      id:
+      - Karena luka-luka kaum muslimin
+      - Karena sempitnya tempat
+      - Hanya karena kurangnya kafan
+      - Mereka dari satu rumah
+  - block: 0
+    question:
+      ar: من دفن مع عمرو بن الجموح في لحد واحد؟
+      fr: Qui partagea la niche de ʿAmr ibn al-Jamūḥ ?
+      en: Who shared the niche of 'Amr ibn al-Jamuh?
+      id: Siapa yang satu liang lahad dengan 'Amr bin al-Jamuh?
+    options:
+      ar:
+      - عبد الله بن عمرو بن حرام والد جابر
+      - سعد بن الربيع
+      - حمزة
+      - الأصيرم
+      fr:
+      - ʿAbd Allāh ibn ʿAmr ibn Ḥarām, père de Jābir
+      - Saʿd ibn ar-Rabīʿ
+      - Ḥamza
+      - Al-Uṣayrim
+      en:
+      - '''Abd Allah ibn ''Amr ibn Haram, Jabir''s father'
+      - Sa'd ibn ar-Rabi'
+      - Hamza
+      - Al-Usayrim
+      id:
+      - '''Abdullah bin ''Amr bin Haram, ayah Jabir'
+      - Sa'd bin ar-Rabi'
+      - Hamzah
+      - Al-Ushairim
+  - block: 0
+    question:
+      ar: ما ريح جرح الجريح في سبيل الله يوم القيامة؟
+      fr: Quelle sera l'odeur de la blessure du blessé dans le chemin d'Allah ?
+      en: What will be the scent of the wound of one wounded in the path of Allah?
+      id: Bagaimana bau luka orang yang terluka di jalan Allah pada hari kiamat?
+    options:
+      ar:
+      - ريح المسك
+      - ريح الورد
+      - ريح العنبر
+      - لا ريح له
+      fr:
+      - L'odeur du musc
+      - L'odeur de la rose
+      - L'odeur de l'ambre
+      - Aucune odeur
+      en:
+      - The scent of musk
+      - The scent of roses
+      - The scent of ambergris
+      - No scent
+      id:
+      - Bau misk
+      - Bau mawar
+      - Bau ambar
+      - Tidak berbau
+- id: martyrs.04
+  title:
+    ar: والد جابر في مصرعه
+    fr: Le père de Jābir, enterré où il tomba
+    en: Jabir's father, buried where he fell
+    id: Ayah Jabir, dikubur di tempat gugurnya
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 42
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: وقد احتمل ناس من المسلمين قتلاهم الى المدينة فدفنوهم بها ثم نهى رسول الله ﷺ عن ذلك وقال: ادفنوهم حيث صرعوا. وقد قال الامام احمد حدثنا على بن إسحاق حدثنا عبد الله وعتاب حدثنا عبد الله حدثنا عمر بن سلمة بن أبى يزيد المديني حدثني أبى سمعت جابر بن عبد الله يقول: استشهد أبى بأحد فأرسلني أخواتي اليه بناضح لهن فقلن: اذهب فاحتمل أباك على هذا الجمل فادفنه في مقبرة بنى سلمة. فقال فجئته وأعوان لي فبلغ ذلك نبي الله وهو جالس بأحد فدعاني فقال: والّذي نفسي بيده لا يدفن إلا مع اخوته فدفن مع أصحابه بأحد. تفرد به احمد. وقال الامام احمد حدثنا محمد بن جعفر حدثنا شعبة عن الأسود بن قيس عن نبيح عن جابر بن عبد الله أن قتلى أحد حملوا من مكانهم فنادى منادى النبي ﷺ أن ردوا القتلى الى مضاجعهم.'
+    text:
+      fr: 'Ibn Isḥāq dit : des gens parmi les musulmans avaient porté leurs morts à Médine et les y avaient enterrés. Puis le Messager d''Allah ﷺ interdit cela et dit : « Enterrez-les là où ils sont tombés. » L''imam Aḥmad rapporte, avec sa chaîne, de Jābir ibn ʿAbd Allāh, qui dit : mon père mourut martyr à Uḥud. Mes sœurs m''envoyèrent à lui avec un chameau de trait qui leur appartenait, et dirent : « Va, porte ton père sur ce chameau et enterre-le dans le cimetière des Banū Salima. » Il dit : je vins à lui, avec des gens qui m''aidaient. Cela parvint au Prophète d''Allah, assis à Uḥud. Il m''appela et dit : « Par Celui qui tient mon âme en Sa main, il ne sera enterré qu''avec ses frères. » Il fut enterré avec ses compagnons à Uḥud. Aḥmad est seul à le rapporter. L''imam Aḥmad rapporte aussi, avec sa chaîne, de Jābir ibn ʿAbd Allāh, que les morts d''Uḥud furent emportés de leur place, et que le crieur du Prophète ﷺ appela : « Ramenez les morts là où ils reposaient. »'
+      en: 'Ibn Ishaq said: some people among the Muslims had carried their slain to Medina and buried them there. Then the Messenger of Allah ﷺ forbade that and said: "Bury them where they fell." Imam Ahmad reported, with his chain, from Jabir ibn ''Abd Allah, who said: my father was martyred at Uhud. My sisters sent me to him with a draught camel of theirs and said: "Go, carry your father on this camel and bury him in the cemetery of the Banu Salima." He said: I came to him, with some helpers of mine. That reached the Prophet of Allah while he was sitting at Uhud. He called me and said: "By the One in whose hand is my soul, he will not be buried except with his brothers." So he was buried with his companions at Uhud. Ahmad alone reported it. Imam Ahmad also reported, with his chain, from Jabir ibn ''Abd Allah, that the slain of Uhud were carried from their place, and the crier of the Prophet ﷺ called out: "Return the slain to their resting places."'
+      id: 'Ibnu Ishaq berkata: sebagian kaum muslimin telah membawa orang-orang mereka yang terbunuh ke Madinah dan menguburkan mereka di sana. Kemudian Rasulullah ﷺ melarang itu dan berkata: "Kuburkanlah mereka di tempat mereka gugur." Imam Ahmad meriwayatkan, dengan sanadnya, dari Jabir bin ''Abdullah, yang berkata: ayahku gugur sebagai syahid di Uhud. Saudari-saudariku mengutusku kepadanya dengan seekor unta penarik air milik mereka dan berkata: "Pergilah, bawalah ayahmu di atas unta ini dan kuburkanlah ia di pekuburan Bani Salimah." Ia berkata: aku mendatanginya bersama beberapa pembantuku. Hal itu sampai kepada Nabi Allah yang sedang duduk di Uhud. Beliau memanggilku dan berkata: "Demi Yang jiwaku di tangan-Nya, ia tidak akan dikuburkan kecuali bersama saudara-saudaranya." Maka ia dikuburkan bersama teman-temannya di Uhud. Ahmad sendirian meriwayatkannya. Imam Ahmad juga meriwayatkan, dengan sanadnya, dari Jabir bin ''Abdullah, bahwa yang terbunuh di Uhud dibawa dari tempat mereka, lalu penyeru Nabi ﷺ berseru: "Kembalikanlah yang terbunuh ke tempat pembaringan mereka."'
+  - kind: text
+    folded: false
+    page: 43
+    quran_refs: []
+    text_ar: 'وقد رواه أبو داود والنسائي من حديث الثوري والترمذيّ من حديث شعبة والنسائي أيضا وابن ماجة من حديث سفيان بن عيينة كلهم عن الأسود بن قيس عن نبيح العنزي عن جابر بن عبد الله قال: خرج رسول الله ﷺ من المدينة الى المشركين يقاتلهم وقال لي أبى عبد الله يا جابر لا عليك أن تكون في نظارى أهل المدينة حتى تعلم الى ما مصير أمرنا فانى والله لولا أنى أترك بنات لي بعدي لا حببت أن تقتل بين يدي. قال: فبينا أنا في النظارين إذ جاءت عمتي بابي وخالي عادلتهما على ناضح فدخلت بهما المدينة لتدفنهما في مقابرنا إذ لحق رجل ينادى: ألا أن النبي ﷺ يأمركم أن ترجعوا بالقتلى فتدفنوها في مصارعها حيث قتلت فرجعنا بهما فدفناهما حيث قتلا فبينا أنا في خلافة معاوية بن أبى سفيان إذ جاءني رجل فقال يا جابر بن عبد الله والله لقد أثار أباك عمال معاوية فبدا فخرج طائفة منه. فأتيته فوجدته على النحو الّذي دفنته لم يتغير إلا ما لم يدع القتل أو القتيل، ثم ساق الامام قصة وفائه دين أبيه كما هو ثابت في الصحيحين.'
+    text:
+      fr: 'Abū Dāwūd, an-Nasāʾī, at-Tirmidhī et Ibn Māja le rapportent, avec leur chaîne, de Jābir ibn ʿAbd Allāh, qui dit : le Messager d''Allah ﷺ sortit de Médine vers les polythéistes pour les combattre. Mon père ʿAbd Allāh me dit : « Ô Jābir, tu n''as pas de mal à rester parmi ceux qui guettent, des gens de Médine, jusqu''à ce que tu saches ce que devient notre affaire. Par Allah, si je ne laissais pas des filles après moi, j''aurais aimé que tu fusses tué devant moi. » Il dit : tandis que j''étais parmi les guetteurs, ma tante paternelle vint avec mon père et mon oncle maternel, qu''elle avait chargés de part et d''autre d''un chameau de trait. Elle entra avec eux à Médine pour les enterrer dans nos cimetières. Un homme la rejoignit, qui criait : « Le Prophète ﷺ vous ordonne de ramener les morts et de les enterrer là où ils sont tombés, où ils ont été tués. » Nous les ramenâmes et les enterrâmes là où ils avaient été tués.
+
+
+        Et tandis que j''étais au temps du califat de Muʿāwiya ibn Abī Sufyān, un homme vint à moi et dit : « Ô Jābir ibn ʿAbd Allāh, par Allah, les ouvriers de Muʿāwiya ont remué la terre de ton père ; il est apparu, et une partie de lui en est sortie. » J''allai à lui et le trouvai tel que je l''avais enterré : il n''avait pas changé, sauf ce que laisse le fait d''être tué, ou le tué. Puis l''imam a rapporté l''histoire où il acquitta la dette de son père, comme elle est établie dans les deux Ṣaḥīḥ.'
+      en: 'Abu Dawud, an-Nasa''i, at-Tirmidhi and Ibn Maja reported it, with their chain, from Jabir ibn ''Abd Allah, who said: the Messenger of Allah ﷺ went out from Medina to the polytheists to fight them. My father ''Abd Allah said to me: "O Jabir, there is no harm to you in being among those who keep watch, of the people of Medina, until you know what our affair comes to. By Allah, were it not that I leave daughters after me, I would have loved for you to be killed before me." He said: while I was among the watchers, my paternal aunt came with my father and my maternal uncle, whom she had loaded on either side of a draught camel. She entered Medina with them to bury them in our cemeteries. A man caught up, calling out: "The Prophet ﷺ orders you to take back the slain and bury them where they fell, where they were killed." So we took them back and buried them where they had been killed.
+
+
+        And while I was in the caliphate of Mu''awiya ibn Abi Sufyan, a man came to me and said: "O Jabir ibn ''Abd Allah, by Allah, the workers of Mu''awiya have turned up your father; he has appeared, and a part of him has come out." I went to him and found him as I had buried him: he had not changed, except for what being killed leaves, or the one killed. Then the imam related the story of his paying off his father''s debt, as it is established in the two Sahihs.'
+      id: 'Abu Dawud, an-Nasa''i, at-Tirmidzi, dan Ibnu Majah meriwayatkannya, dengan sanad mereka, dari Jabir bin ''Abdullah, yang berkata: Rasulullah ﷺ keluar dari Madinah menuju orang-orang musyrik untuk memerangi mereka. Ayahku, ''Abdullah, berkata kepadaku: "Wahai Jabir, tidak mengapa engkau berada di antara para pengintai dari penduduk Madinah hingga engkau mengetahui bagaimana kesudahan urusan kami. Demi Allah, kalau bukan karena aku meninggalkan anak-anak perempuan sesudahku, niscaya aku suka engkau terbunuh di hadapanku." Ia berkata: ketika aku berada di antara para pengintai, datanglah bibiku membawa ayahku dan pamanku dari pihak ibu, yang ia muatkan di kedua sisi seekor unta penarik air. Ia memasuki Madinah membawa keduanya untuk menguburkan mereka di pekuburan kami. Tiba-tiba seorang laki-laki menyusul seraya berseru: "Ketahuilah, Nabi ﷺ memerintahkan kalian mengembalikan yang terbunuh dan menguburkan mereka di tempat mereka gugur, di mana mereka terbunuh." Maka kami mengembalikan keduanya dan menguburkan mereka di tempat mereka terbunuh.
+
+
+        Dan ketika aku berada pada masa kekhalifahan Mu''awiyah bin Abi Sufyan, seorang laki-laki datang kepadaku dan berkata: "Wahai Jabir bin ''Abdullah, demi Allah, para pekerja Mu''awiyah telah membongkar tanah ayahmu; ia tampak dan sebagian darinya telah keluar." Aku mendatanginya dan mendapatinya sebagaimana aku menguburkannya: tidak berubah, kecuali apa yang ditinggalkan oleh pembunuhan, atau orang yang terbunuh. Kemudian Imam membawakan kisah ia melunasi utang ayahnya, sebagaimana tetap dalam dua kitab Shahih.'
+  - kind: chain
+    folded: true
+    page: 43
+    quran_refs: []
+    text_ar: 'وروى البيهقي من طريق حماد بن زيد عن أيوب عن أبى الزبير عن جابر بن عبد الله قال: لما أجرى معاوية العين عند قتلى أحد بعد أربعين سنة استصرخناهم اليهم فأتيناهم فأخرجناهم فأصابت المسحاة قدم حمزة فانبعث دما. وفي رواية ابن إسحاق عن جابر قال: فأخرجناهم كأنما دفنوا بالأمس. وذكر الواقدي أن معاوية لما أراد أن يجرى العين نادى مناديه من كان له قتيل بأحد فليشهد، قال جابر فحفرنا عنهم فوجدت أبى في قبره كأنما هو نائم على هيئته ووجدنا جاره في قبره عمرو بن الجموح ويده على جرحه فازيلت عنه فانبعث جرحه دما، ويقال انه فاح من قبورهم مثل ريح المسك رضي الله عنهم أجمعين وذلك بعد ست وأربعين سنة من يوم دفنوا.'
+    text:
+      fr: 'Al-Bayhaqī rapporte, avec sa chaîne, de Jābir ibn ʿAbd Allāh, qui dit : quand Muʿāwiya fit couler la source près des morts d''Uḥud, quarante ans après, on nous appela à l''aide vers eux. Nous vînmes à eux et les sortîmes. La pelle toucha le pied de Ḥamza, et il en jaillit du sang. Dans la version d''Ibn Isḥāq, Jābir dit : nous les sortîmes comme s''ils avaient été enterrés la veille. Al-Wāqidī a mentionné que Muʿāwiya, quand il voulut faire couler la source, fit crier par son crieur : « Que celui qui a un mort à Uḥud soit présent ! » Jābir dit : nous creusâmes, et je trouvai mon père dans sa tombe comme s''il dormait, dans sa position. Nous trouvâmes son voisin dans sa tombe, ʿAmr ibn al-Jamūḥ, la main sur sa blessure ; on l''en retira, et le sang jaillit de sa blessure. On dit qu''il s''exhala de leurs tombes comme l''odeur du musc, qu''Allah les agrée tous. Et cela quarante-six ans après le jour où ils furent enterrés.'
+      en: 'Al-Bayhaqi reported, with his chain, from Jabir ibn ''Abd Allah, who said: when Mu''awiya made the spring flow by the slain of Uhud after forty years, we were called to their help. We came to them and took them out. The shovel struck Hamza''s foot, and blood gushed out. In the version of Ibn Ishaq, Jabir said: we took them out as if they had been buried the day before. Al-Waqidi mentioned that Mu''awiya, when he wanted to make the spring flow, had his crier call out: "Whoever has one slain at Uhud, let him be present!" Jabir said: we dug for them, and I found my father in his grave as if he were sleeping, in his position. We found his neighbour in his grave, ''Amr ibn al-Jamuh, with his hand on his wound; it was taken away from it, and his wound gushed blood. It is said that there came from their graves something like the scent of musk, may Allah be pleased with them all. And that was forty-six years after the day they were buried.'
+      id: 'Al-Baihaqi meriwayatkan, dengan sanadnya, dari Jabir bin ''Abdullah, yang berkata: ketika Mu''awiyah mengalirkan mata air di dekat yang terbunuh di Uhud setelah empat puluh tahun, kami dipanggil untuk menolong mereka. Kami mendatangi mereka dan mengeluarkan mereka. Sekop mengenai kaki Hamzah, maka memancarlah darah. Dalam riwayat Ibnu Ishaq, Jabir berkata: kami mengeluarkan mereka seakan-akan mereka baru dikubur kemarin. Al-Waqidi menyebutkan bahwa Mu''awiyah, ketika hendak mengalirkan mata air, menyuruh penyerunya berseru: "Siapa yang mempunyai orang yang terbunuh di Uhud, hendaklah ia hadir!" Jabir berkata: kami menggali untuk mereka, dan aku mendapati ayahku di kuburnya seakan-akan ia tidur dalam keadaannya. Kami mendapati tetangganya di kuburnya, ''Amr bin al-Jamuh, dengan tangannya di atas lukanya; tangan itu dilepaskan darinya, maka lukanya memancarkan darah. Dikatakan bahwa dari kubur-kubur mereka tercium seperti bau misk, semoga Allah meridai mereka semua. Dan itu empat puluh enam tahun setelah hari mereka dikuburkan.'
+  quiz:
+  - block: 0
+    question:
+      ar: أين أمر رسول الله ﷺ بدفن القتلى؟
+      fr: Où le Messager d'Allah ﷺ ordonna-t-il d'enterrer les morts ?
+      en: Where did the Messenger of Allah ﷺ order the slain to be buried?
+      id: Di mana Rasulullah ﷺ memerintahkan yang terbunuh dikuburkan?
+    options:
+      ar:
+      - حيث صرعوا
+      - في المدينة
+      - في مقبرة بني سلمة
+      - بمكة
+      fr:
+      - Là où ils sont tombés
+      - À Médine
+      - Au cimetière des Banū Salima
+      - À La Mecque
+      en:
+      - Where they fell
+      - In Medina
+      - In the cemetery of the Banu Salima
+      - In Mecca
+      id:
+      - Di tempat mereka gugur
+      - Di Madinah
+      - Di pekuburan Bani Salimah
+      - Di Makkah
+  - block: 1
+    question:
+      ar: من حمل والد جابر وخاله إلى المدينة؟
+      fr: Qui ramena à Médine le père et l'oncle de Jābir ?
+      en: Who brought Jabir's father and uncle to Medina?
+      id: Siapa yang membawa ayah dan paman Jabir ke Madinah?
+    options:
+      ar:
+      - عمة جابر
+      - أخت حمزة
+      - الزبير
+      - غلام من الأنصار
+      fr:
+      - La tante de Jābir
+      - La sœur de Ḥamza
+      - Az-Zubayr
+      - Un garçon des Anṣār
+      en:
+      - Jabir's aunt
+      - Hamza's sister
+      - Az-Zubayr
+      - A boy of the Ansar
+      id:
+      - Bibi Jabir
+      - Saudari Hamzah
+      - Az-Zubair
+      - Seorang anak Anshar
+  - block: 1
+    question:
+      ar: كيف وجد جابر أباه في خلافة معاوية؟
+      fr: Comment Jābir trouva-t-il son père, au temps de Muʿāwiya ?
+      en: How did Jabir find his father in the time of Mu'awiya?
+      id: Bagaimana Jabir mendapati ayahnya pada masa Mu'awiyah?
+    options:
+      ar:
+      - لم يتغير
+      - عظاما
+      - لم يجد شيئا
+      - ترابا
+      fr:
+      - Inchangé
+      - Réduit à des os
+      - Il ne trouva rien
+      - Devenu poussière
+      en:
+      - Unchanged
+      - As bones
+      - He found nothing
+      - Turned to dust
+      id:
+      - Tidak berubah
+      - Tinggal tulang
+      - Ia tidak menemukan apa-apa
+      - Menjadi debu
+- id: martyrs.05
+  title:
+    ar: كلام الله لوالد جابر
+    fr: Allah parle au père de Jābir
+    en: Allah speaks to Jabir's father
+    id: Allah berbicara kepada ayah Jabir
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 43
+    quran_refs: []
+    text_ar: 'وقد قال البخاري حدثنا مسدد حدثنا بشر بن المفضل حدثنا حسين المعلم عن عطاء عن جابر قال: لما حضر أحد دعاني أبى من الليل فقال لي ما أرانى إلا مقتولا في أول من يقتل من أصحاب النبي ﷺ وانى لا أترك بعدي أعز عليّ منك غير نفس رسول الله ﷺ وأن عليّ دينا فاقض واستوص بأخواتك خيرا، فأصبحنا وكان أول قتيل فدفنت معه آخر في قبره ثم لم تطب نفسي أن أتركه مع آخر فاستخرجته بعد ستة أشهر فإذا هو كيوم وضعته هيئة غير أذنه.'
+    text:
+      fr: 'Al-Bukhārī rapporte, avec sa chaîne, de Jābir, qui dit : quand Uḥud arriva, mon père m''appela dans la nuit et me dit : « Je me vois tué parmi les premiers des compagnons du Prophète ﷺ qui seront tués. Je ne laisse après moi personne qui me soit plus cher que toi, hormis la personne du Messager d''Allah ﷺ. J''ai une dette : acquitte-la, et prends soin de tes sœurs avec bonté. » Au matin, il fut le premier tué. J''enterrai avec lui un autre dans sa tombe ; puis mon âme ne fut pas en paix de le laisser avec un autre, et je le sortis après six mois. Il était comme le jour où je l''avais déposé, dans le même état, sauf son oreille.'
+      en: 'Al-Bukhari reported, with his chain, from Jabir, who said: when Uhud came, my father called me in the night and said to me: "I see myself only as killed among the first of the companions of the Prophet ﷺ to be killed. I leave after me no one dearer to me than you, except the person of the Messenger of Allah ﷺ. I have a debt: pay it, and take good care of your sisters." In the morning, he was the first one killed. I buried another with him in his grave; then my soul was not content to leave him with another, and I took him out after six months. He was as on the day I had laid him down, in the same state, except for his ear.'
+      id: 'Al-Bukhari meriwayatkan, dengan sanadnya, dari Jabir, yang berkata: ketika Uhud tiba, ayahku memanggilku pada malam hari dan berkata kepadaku: "Aku tidak melihat diriku kecuali terbunuh di antara sahabat Nabi ﷺ yang pertama terbunuh. Aku tidak meninggalkan sesudahku seorang pun yang lebih kusayangi daripadamu, selain diri Rasulullah ﷺ. Aku mempunyai utang: lunasilah, dan perlakukanlah saudari-saudarimu dengan baik." Pagi harinya ia menjadi orang pertama yang terbunuh. Aku menguburkan seorang lain bersamanya di kuburnya; kemudian jiwaku tidak tenteram membiarkannya bersama orang lain, maka aku mengeluarkannya setelah enam bulan. Ternyata ia seperti pada hari aku meletakkannya, dalam keadaan yang sama, selain telinganya.'
+  - kind: chain
+    folded: true
+    page: 44
+    quran_refs: []
+    text_ar: وثبت في الصحيحين من حديث شعبة عن محمد بن المنكدر عن جابر أنه لما قتل أبوه جعل يكشف عن الثوب ويبكى فنهاه الناس فقال رسول الله تبكيه أو لا تبكيه، لم تزل الملائكة تظله حتى رفعتموه. وفي رواية أن عمته هي الباكية.
+    text:
+      fr: 'Il est établi dans les deux Ṣaḥīḥ, avec leur chaîne, de Jābir, que, quand son père fut tué, il se mit à découvrir le vêtement et à pleurer. Les gens le lui interdirent. Le Messager d''Allah dit : « Que tu le pleures ou ne le pleures pas, les anges n''ont cessé de l''ombrager jusqu''à ce que vous l''ayez enlevé. » Dans une version, c''est sa tante paternelle qui pleurait.'
+      en: 'It is established in the two Sahihs, with their chain, from Jabir, that when his father was killed, he began to uncover the garment and weep. The people forbade him. The Messenger of Allah said: "Whether you weep for him or do not weep for him, the angels did not cease to shade him until you lifted him up." In one version, it is his paternal aunt who was weeping.'
+      id: 'Telah tetap dalam dua kitab Shahih, dengan sanad keduanya, dari Jabir, bahwa ketika ayahnya terbunuh, ia mulai menyingkap kain dan menangis. Orang-orang melarangnya. Rasulullah berkata: "Engkau menangisinya atau tidak menangisinya, para malaikat terus menaunginya hingga kalian mengangkatnya." Dalam satu riwayat, bibinyalah yang menangis.'
+  - kind: text
+    folded: false
+    page: 44
+    quran_refs:
+    - 3:169
+    text_ar: 'وقال البيهقي حدثنا أبو عبد الله الحافظ وأبو بكر أحمد بن الحسن القاضي قالا حدثنا أبو العباس محمد بن يعقوب حدثنا محمد بن إسحاق حدثنا فيض بن وثيق البصري حدثنا أبو عبادة الأنصاري عن الزهري عن عروة عن عائشة قالت: قال رسول الله ﷺ لجابر «يا جابر ألا أبشرك؟ قال بلى بشرك الله بالخير، فقال: أشعرت أن الله أحيا أباك فقال تمنّ عليّ عبدي ما شئت أعطكه. قال يا رب عبدتك حق عبادتك أتمنّى عليك أن تردّنى الى الدنيا فأقتل مع نبيك وأقتل فيك مرة أخرى، قال: إنه سلف منى أنه اليها لا يرجع». وقال البيهقي حدثنا أبو الحسن محمد ابن أبى المعروف الأسفراييني حدثنا أبو سهل بشر بن أحمد حدثنا أحمد بن الحسين بن نصر حدثنا على بن المديني حدثنا موسى بن إبراهيم بن كثير بن بشير بن الفاكه الأنصاري قال: سمعت طلحة بن خراش بن عبد الرحمن بن خراش بن الصمة الأنصاري ثم السلمي قال: سمعت جابر بن عبد الله قال: نظر إلى رسول الله ﷺ فقال «ما لي أراك مهتما؟ قال: قلت يا رسول الله قتل أبى وترك دينا وعيالا، فقال: ألا أخبرك ما لكم الله أحدا إلا من وراء حجاب وإنه كلم أباك كفاحا وقال له يا عبدي سلني أعطك. فقال: أسألك أن تردني الى الدنيا فأقتل فيك ثانية، فقال: إنه قد سبق منى القول: انهم اليها لا يرجعون. قال يا رب: فأبلغ من ورائي. فأنزل الله ﴿وَلا تَحْسَبَنَّ الَّذِينَ قُتِلُوا فِي سَبِيلِ اللهِ أَمْواتاً بَلْ أَحْياءٌ عِنْدَ رَبِّهِمْ يُرْزَقُونَ﴾ الآية.'
+    text:
+      fr: 'Al-Bayhaqī rapporte, avec sa chaîne, de ʿĀʾisha, que le Messager d''Allah ﷺ dit à Jābir : « Ô Jābir, ne t''annoncerai-je pas une bonne nouvelle ? » Il dit : « Si ! Qu''Allah t''annonce le bien. » Il dit : « Sais-tu qu''Allah a fait revivre ton père et lui a dit : "Demande-Moi ce que tu souhaites, Mon serviteur, Je te le donnerai" ? Il dit : "Ô Seigneur, je T''ai adoré comme Tu dois l''être. Je souhaite de Toi que Tu me ramènes en ce bas monde, que je sois tué avec Ton Prophète et tué pour Toi une autre fois." Il dit : "Il a été décidé auparavant par Moi qu''on n''y revient pas." »
+
+
+        Al-Bayhaqī rapporte, avec sa chaîne, de Jābir ibn ʿAbd Allāh, qui dit : le Messager d''Allah ﷺ me regarda et dit : « Pourquoi te vois-je soucieux ? » Je dis : « Ô Messager d''Allah, mon père a été tué et a laissé une dette et une famille à charge. » Il dit : « Ne t''informerai-je pas ? Allah n''a parlé [le texte porte « mā lakum », lire : mā kallama] à personne si ce n''est de derrière un voile, et Il a parlé à ton père face à face. Il lui a dit : "Ô Mon serviteur, demande-Moi, Je te donnerai." Il dit : "Je Te demande de me ramener en ce bas monde pour que je sois tué pour Toi une seconde fois." Il dit : "La parole a déjà été dite par Moi : ils n''y reviendront pas." Il dit : "Ô Seigneur, transmets alors à ceux qui sont derrière moi." » Et Allah fit descendre : {Et ne crois surtout pas morts ceux qui ont été tués dans le chemin d''Allah : ils sont vivants, auprès de leur Seigneur, pourvus}, le verset.'
+      en: 'Al-Bayhaqi reported, with his chain, from ''A''isha, that the Messenger of Allah ﷺ said to Jabir: "O Jabir, shall I not give you good news?" He said: "Yes! May Allah give you good news." He said: "Do you know that Allah brought your father to life and said: ''Wish from Me, My servant, whatever you want, I will give it to you''? He said: ''O Lord, I have worshipped You as You should be worshipped. I wish from You that You return me to this world, that I be killed with Your Prophet and be killed for You once more.'' He said: ''It has gone forth from Me already that no one goes back to it.''"
+
+
+        Al-Bayhaqi reported, with his chain, from Jabir ibn ''Abd Allah, who said: the Messenger of Allah ﷺ looked at me and said: "Why do I see you troubled?" I said: "O Messenger of Allah, my father was killed and left a debt and dependants." He said: "Shall I not tell you? Allah has spoken [the text has "ma lakum", read: ma kallama] to no one except from behind a veil, and He spoke to your father face to face. He said to him: ''O My servant, ask Me, I will give you.'' He said: ''I ask You to return me to this world so that I be killed for You a second time.'' He said: ''The word has already gone forth from Me: they will not go back to it.'' He said: ''O Lord, then convey to those who are behind me.''" And Allah sent down: {And do not ever think of those who were killed in the path of Allah as dead: rather they are alive, with their Lord, provided for}, the verse.'
+      id: 'Al-Baihaqi meriwayatkan, dengan sanadnya, dari ''A''isyah, bahwa Rasulullah ﷺ berkata kepada Jabir: "Wahai Jabir, maukah aku sampaikan kabar gembira kepadamu?" Ia berkata: "Tentu! Semoga Allah memberimu kabar gembira dengan kebaikan." Beliau berkata: "Tahukah engkau bahwa Allah menghidupkan ayahmu dan berfirman: ''Mintalah kepada-Ku, hamba-Ku, apa yang engkau kehendaki, Aku memberikannya kepadamu''? Ia berkata: ''Wahai Rabb, aku telah menyembah-Mu dengan sebenar-benar penyembahan. Aku berharap kepada-Mu agar Engkau mengembalikanku ke dunia, lalu aku terbunuh bersama Nabi-Mu dan terbunuh karena-Mu sekali lagi.'' Dia berfirman: ''Telah berlalu dari-Ku bahwa tidak ada yang kembali ke sana.''"
+
+
+        Al-Baihaqi meriwayatkan, dengan sanadnya, dari Jabir bin ''Abdullah, yang berkata: Rasulullah ﷺ memandangku dan berkata: "Mengapa aku melihatmu bersusah hati?" Aku berkata: "Wahai Rasulullah, ayahku terbunuh dan meninggalkan utang serta tanggungan keluarga." Beliau berkata: "Maukah aku beri tahu engkau? Allah tidak berbicara [teks memuat "ma lakum", baca: ma kallama] kepada seorang pun kecuali dari balik tabir, dan Dia berbicara kepada ayahmu berhadapan langsung. Dia berfirman kepadanya: ''Wahai hamba-Ku, mintalah kepada-Ku, Aku memberimu.'' Ia berkata: ''Aku memohon kepada-Mu agar Engkau mengembalikanku ke dunia, lalu aku terbunuh karena-Mu untuk kedua kalinya.'' Dia berfirman: ''Telah berlalu firman dari-Ku: mereka tidak akan kembali ke sana.'' Ia berkata: ''Wahai Rabb, kalau begitu sampaikanlah kepada orang-orang di belakangku.''" Maka Allah menurunkan: {Dan janganlah sekali-kali engkau mengira orang-orang yang terbunuh di jalan Allah itu mati; tetapi mereka hidup, di sisi Rabb mereka, diberi rezeki}, ayat tersebut.'
+  - kind: hadith
+    folded: true
+    page: 44
+    quran_refs: []
+    text_ar: 'وقال ابن إسحاق: وحدثني بعض أصحابنا عن عبد الله بن محمد بن عقيل سمعت جابرا يقول: قال رسول الله ﷺ «ألا أبشرك يا جابر؟ قلت بلى، قال: إن أباك حيث أصيب بأحد أحياه الله ثم قال له: ما تحب يا عبد الله ما تحب أن أفعل بك؟ قال: أي رب أحب أن تردني الى الدنيا فأقاتل فيك فأقتل مرة أخرى» وقد رواه أحمد عن على بن المديني عن سفيان بن عيينة عن محمد بن على بن ربيعة السلمي عن ابن عقيل عن جابر، وزاد: فقال الله إني قضيت أنهم اليها لا يرجعون.'
+    text:
+      fr: 'Ibn Isḥāq rapporte, avec sa chaîne, de Jābir, que le Messager d''Allah ﷺ dit : « Ne t''annoncerai-je pas une bonne nouvelle, ô Jābir ? » Je dis : « Si. » Il dit : « Ton père, quand il fut atteint à Uḥud, Allah le fit revivre, puis lui dit : "Qu''aimes-tu, ô ʿAbd Allāh, qu''aimes-tu que Je fasse pour toi ?" Il dit : "Ô Seigneur, j''aime que Tu me ramènes en ce bas monde, que je combatte pour Toi et sois tué une autre fois." » Aḥmad le rapporte, avec sa chaîne, de Jābir, et il ajoute : Allah dit : « J''ai décrété qu''ils n''y reviendront pas. »'
+      en: 'Ibn Ishaq reported, with his chain, from Jabir, that the Messenger of Allah ﷺ said: "Shall I not give you good news, O Jabir?" I said: "Yes." He said: "Your father, when he was struck at Uhud, Allah brought him to life, then said to him: ''What do you like, O ''Abd Allah, what do you like Me to do for you?'' He said: ''O Lord, I like that You return me to this world, that I fight for You and be killed once more.''" Ahmad reported it, with his chain, from Jabir, and he added: Allah said: "I have decreed that they will not go back to it."'
+      id: 'Ibnu Ishaq meriwayatkan, dengan sanadnya, dari Jabir, bahwa Rasulullah ﷺ berkata: "Maukah aku sampaikan kabar gembira kepadamu, wahai Jabir?" Aku berkata: "Tentu." Beliau berkata: "Sungguh ayahmu, ketika gugur di Uhud, Allah menghidupkannya, kemudian berfirman kepadanya: ''Apa yang engkau sukai, wahai ''Abdullah, apa yang engkau sukai Aku lakukan untukmu?'' Ia berkata: ''Wahai Rabb, aku suka Engkau mengembalikanku ke dunia, lalu aku berperang karena-Mu dan terbunuh sekali lagi.''" Ahmad meriwayatkannya, dengan sanadnya, dari Jabir, dan ia menambahkan: Allah berfirman: "Aku telah menetapkan bahwa mereka tidak akan kembali ke sana."'
+  quiz:
+  - block: 0
+    question:
+      ar: بم أوصى والد جابر ابنه؟
+      fr: Que recommanda à Jābir son père ?
+      en: What did Jabir's father enjoin on him?
+      id: Apa wasiat ayah Jabir kepadanya?
+    options:
+      ar:
+      - بقضاء دينه وبأخواته خيرا
+      - بالثأر له
+      - ببيع نخله
+      - بترك المدينة
+      fr:
+      - D'acquitter sa dette et de bien traiter ses sœurs
+      - De le venger
+      - De vendre ses palmiers
+      - De quitter Médine
+      en:
+      - To pay his debt and treat his sisters well
+      - To avenge him
+      - To sell his palms
+      - To leave Medina
+      id:
+      - Melunasi utangnya dan berbuat baik kepada saudari-saudarinya
+      - Membalaskan dendamnya
+      - Menjual kurmanya
+      - Meninggalkan Madinah
+  - block: 2
+    question:
+      ar: كيف كلم الله والد جابر؟
+      fr: Comment Allah parla-t-Il au père de Jābir ?
+      en: How did Allah speak to Jabir's father?
+      id: Bagaimana Allah berbicara kepada ayah Jabir?
+    options:
+      ar:
+      - كفاحا
+      - من وراء حجاب
+      - في المنام
+      - على لسان ملك
+      fr:
+      - Face à face
+      - De derrière un voile
+      - En songe
+      - Par la bouche d'un ange
+      en:
+      - Face to face
+      - From behind a veil
+      - In a dream
+      - Through an angel
+      id:
+      - Berhadapan langsung
+      - Dari balik tabir
+      - Dalam mimpi
+      - Melalui malaikat
+  - block: 2
+    question:
+      ar: ماذا تمنى والد جابر؟
+      fr: Que souhaita le père de Jābir ?
+      en: What did Jabir's father wish for?
+      id: Apa yang diminta ayah Jabir?
+    options:
+      ar:
+      - أن يرد إلى الدنيا فيقتل مرة أخرى
+      - أن يرى أهله
+      - أن يقضى دينه
+      - أن يدفن بالمدينة
+      fr:
+      - Revenir en ce bas monde et être tué de nouveau
+      - Revoir les siens
+      - Que sa dette soit payée
+      - Être enterré à Médine
+      en:
+      - To return to the world and be killed again
+      - To see his family
+      - For his debt to be paid
+      - To be buried in Medina
+      id:
+      - Kembali ke dunia lalu terbunuh sekali lagi
+      - Melihat keluarganya
+      - Agar utangnya dilunasi
+      - Dikuburkan di Madinah
+- id: martyrs.06
+  title:
+    ar: زيارة قبور الشهداء
+    fr: La visite des tombes
+    en: Visiting the graves
+    id: Ziarah ke kubur para syuhada
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 44
+    quran_refs:
+    - '33:23'
+    text_ar: 'وقال أحمد: حدثنا يعقوب حدثنا أبى عن ابن إسحاق حدّثنى عاصم بن عمر بن قتادة عن عبد الرحمن بن جابر عن عبد الله عن جابر بن عبد الله قال سمعت رسول الله ﷺ يقول إذا ذكر أصحاب أحد «أما والله لوددت أنى غودرت مع أصحابه بحضن الجبل» يعنى سفح الجبل، تفرد به أحمد. وقد روى البيهقي من حديث عبد الأعلى بن عبد الله بن أبى فروة عن قطن بن وهب عن عبيد بن عمير عن أبى هريرة أن رسول الله ﷺ حين انصرف من أحد مرّ على مصعب بن عمير وهو مقتول على طريقة فوقف عليه فدعا له ثم قرأ ﴿مِنَ الْمُؤْمِنِينَ رِجالٌ صَدَقُوا ما عاهَدُوا اللهَ عَلَيْهِ﴾. الآية قال «أشهد أن هؤلاء شهداء عند الله يوم القيامة فأتوهم وزوروهم والّذي نفسي بيده لا يسلم عليهم أحد الى يوم القيامة إلا ردّوا عليه» وهذا حديث غريب، وروى عن عبيد بن عمير مرسلا.'
+    text:
+      fr: 'Aḥmad rapporte, avec sa chaîne, de Jābir ibn ʿAbd Allāh, qui dit : j''entendis le Messager d''Allah ﷺ dire, quand on mentionnait les gens d''Uḥud : « Par Allah, j''aurais aimé être laissé avec ses compagnons au flanc de la montagne », c''est-à-dire au pied de la montagne. Aḥmad est seul à le rapporter.
+
+
+        Al-Bayhaqī rapporte, avec sa chaîne, d''Abū Hurayra, que le Messager d''Allah ﷺ, quand il s''en alla d''Uḥud, passa près de Muṣʿab ibn ʿUmayr, qui gisait tué sur son chemin. Il s''arrêta près de lui et invoqua pour lui, puis récita : {Parmi les croyants, il est des hommes qui ont été véridiques dans ce qu''ils avaient promis à Allah}, le verset. Il dit : « J''atteste que ceux-ci sont des martyrs auprès d''Allah au Jour de la résurrection. Venez à eux et visitez-les. Par Celui qui tient mon âme en Sa main, nul ne les saluera, jusqu''au Jour de la résurrection, sans qu''ils ne lui rendent le salut. » C''est un hadith gharīb.'
+      en: 'Ahmad reported, with his chain, from Jabir ibn ''Abd Allah, who said: I heard the Messenger of Allah ﷺ say, when the people of Uhud were mentioned: "By Allah, I would have loved to be left with his companions in the flank of the mountain", meaning the foot of the mountain. Ahmad alone reported it.
+
+
+        Al-Bayhaqi reported, with his chain, from Abu Hurayra, that the Messenger of Allah ﷺ, when he left Uhud, passed by Mus''ab ibn ''Umayr, who lay killed on his way. He stopped by him and supplicated for him, then recited: {Among the believers are men who were true to what they had pledged to Allah}, the verse. He said: "I bear witness that these are martyrs with Allah on the Day of Resurrection. Come to them and visit them. By the One in whose hand is my soul, no one will greet them, until the Day of Resurrection, without their returning his greeting." This is a gharib hadith.'
+      id: 'Ahmad meriwayatkan, dengan sanadnya, dari Jabir bin ''Abdullah, yang berkata: aku mendengar Rasulullah ﷺ berkata apabila orang-orang Uhud disebut: "Demi Allah, sungguh aku ingin ditinggalkan bersama sahabat-sahabatnya di lereng gunung", yakni kaki gunung. Ahmad sendirian meriwayatkannya.
+
+
+        Al-Baihaqi meriwayatkan, dengan sanadnya, dari Abu Hurairah, bahwa Rasulullah ﷺ, ketika pergi dari Uhud, melewati Mush''ab bin ''Umair yang terbunuh di jalannya. Beliau berhenti di dekatnya dan berdoa untuknya, kemudian membaca: {Di antara orang-orang beriman ada orang-orang yang jujur terhadap apa yang mereka janjikan kepada Allah}, ayat tersebut. Beliau berkata: "Aku bersaksi bahwa mereka ini syuhada di sisi Allah pada hari kiamat. Maka datangilah mereka dan ziarahilah mereka. Demi Yang jiwaku di tangan-Nya, tidak seorang pun memberi salam kepada mereka hingga hari kiamat melainkan mereka menjawab salamnya." Ini hadis gharib.'
+  - kind: text
+    folded: false
+    page: 45
+    quran_refs: []
+    text_ar: 'وروى البيهقي من حديث موسى بن يعقوب عن عباد بن أبى صالح عن أبيه عن أبى هريرة قال: كان النبي ﷺ يأتى قبور الشهداء فإذا أتى فرضة الشعب قال «السلام عليكم بما صبرتم فنعم عقبى الدار» ثم كان أبو بكر بعد النبي ﷺ يفعله وكان عمر بعد أبى بكر يفعله وكان عثمان بعد عمر يفعله.'
+    text:
+      fr: 'Al-Bayhaqī rapporte, avec sa chaîne, d''Abū Hurayra, qui dit : le Prophète ﷺ venait aux tombes des martyrs, et quand il arrivait à l''entrée du ravin, il disait : « Que la paix soit sur vous, pour ce que vous avez enduré ; quelle excellente demeure finale ! » Puis Abū Bakr, après le Prophète ﷺ, le faisait, et ʿUmar, après Abū Bakr, le faisait, et ʿUthmān, après ʿUmar, le faisait.'
+      en: 'Al-Bayhaqi reported, with his chain, from Abu Hurayra, who said: the Prophet ﷺ used to come to the graves of the martyrs, and when he came to the opening of the ravine, he would say: "Peace be upon you for what you endured; how excellent is the final abode!" Then Abu Bakr, after the Prophet ﷺ, used to do it, and ''Umar, after Abu Bakr, used to do it, and ''Uthman, after ''Umar, used to do it.'
+      id: 'Al-Baihaqi meriwayatkan, dengan sanadnya, dari Abu Hurairah, yang berkata: Nabi ﷺ biasa mendatangi kubur para syuhada, dan apabila sampai di mulut celah gunung, beliau berkata: "Salam sejahtera atas kalian karena kesabaran kalian; maka alangkah baiknya tempat kesudahan itu!" Kemudian Abu Bakr, sesudah Nabi ﷺ, melakukannya, dan ''Umar, sesudah Abu Bakr, melakukannya, dan ''Utsman, sesudah ''Umar, melakukannya.'
+  - kind: chain
+    folded: true
+    page: 45
+    quran_refs: []
+    text_ar: 'قال الواقدي: كان النبي ﷺ يزورهم كل حول فإذا بلغ نقرة الشعب يقول «السلام عليكم بما صبرتم فنعم عقبى الدار» ثم كان أبو بكر يفعل ذلك كل حول ثم عمر ثم عثمان، وكانت فاطمة بنت رسول الله ﷺ تأتيهم فتبكى عندهم وتدعو لهم، وكان سعد يسلم ثم يقبل على أصحابه فيقول: ألا تسلمون على قوم يردّون عليكم. ثم حكى زيارتهم عن أبى سعيد وأبى هريرة وعبد الله بن عمر وأم سلمة رضي الله عنهم. وقال ابن أبى الدنيا حدثني إبراهيم حدثني الحكم بن نافع حدثنا العطاف بن خالد حدثتني خالتي قالت: ركبت يوما الى قبور الشهداء - وكانت لا تزال تأتيهم - فنزلت عند حمزة فصليت ما شاء الله ان أصلى وما في الوادي داع ولا مجيب إلا غلاما قائما آخذا برأس دابتي فلما فرغت من صلاتي قلت هكذا بيدي «السلام عليكم» قالت فسمعت ردّ السلام عليّ يخرج من تحت الأرض أعرفه كما أعرف أن الله عز وجل خلقني وكما أعرف الليل والنهار فاقشعرّت كل شعرة منى.'
+    text:
+      fr: 'Al-Wāqidī dit : le Prophète ﷺ les visitait chaque année, et quand il atteignait le creux du ravin, il disait : « Que la paix soit sur vous, pour ce que vous avez enduré ; quelle excellente demeure finale ! » Puis Abū Bakr le faisait chaque année, puis ʿUmar, puis ʿUthmān. Fāṭima, la fille du Messager d''Allah ﷺ, venait à eux, pleurait auprès d''eux et invoquait pour eux. Saʿd les saluait, puis se tournait vers ses compagnons et disait : « Ne saluez-vous pas des gens qui vous rendent le salut ? » Puis il a rapporté leur visite de la part d''Abū Saʿīd, d''Abū Hurayra, de ʿAbd Allāh ibn ʿUmar et d''Umm Salama, qu''Allah les agrée.
+
+
+        Ibn Abī ad-Dunyā rapporte, avec sa chaîne, d''al-ʿAṭṭāf ibn Khālid, dont la tante maternelle dit : je montai un jour vers les tombes des martyrs (elle ne cessait de venir à eux). Je descendis près de Ḥamza et je priai ce qu''Allah voulut que je prie. Il n''y avait dans la vallée personne pour appeler ni répondre, sauf un garçon debout qui tenait la tête de ma monture. Quand j''eus fini ma prière, je dis, en faisant ainsi de la main : « Que la paix soit sur vous. » Elle dit : j''entendis qu''on me rendait le salut, sortant de sous la terre ; je le reconnais comme je sais qu''Allah, Puissant et Majestueux, m''a créée, et comme je distingue la nuit et le jour. Et chaque poil de mon corps se hérissa.'
+      en: 'Al-Waqidi said: the Prophet ﷺ used to visit them every year, and when he reached the hollow of the ravine, he would say: "Peace be upon you for what you endured; how excellent is the final abode!" Then Abu Bakr used to do that every year, then ''Umar, then ''Uthman. Fatima, the daughter of the Messenger of Allah ﷺ, used to come to them, weep beside them and supplicate for them. Sa''d used to greet them, then turn to his companions and say: "Do you not greet people who return your greeting?" Then he related the visiting of them from Abu Sa''id, Abu Hurayra, ''Abd Allah ibn ''Umar and Umm Salama, may Allah be pleased with them.
+
+
+        Ibn Abi ad-Dunya reported, with his chain, from al-''Attaf ibn Khalid, whose maternal aunt said: I rode one day to the graves of the martyrs (she never ceased to come to them). I got down by Hamza and prayed what Allah willed that I pray. There was no one in the valley to call or answer, except a boy standing and holding the head of my mount. When I had finished my prayer, I said, with my hand like this: "Peace be upon you." She said: I heard my greeting being returned, coming out from under the earth; I know it as I know that Allah, Mighty and Majestic, created me, and as I know the night and the day. And every hair of me stood on end.'
+      id: 'Al-Waqidi berkata: Nabi ﷺ biasa menziarahi mereka setiap tahun, dan apabila sampai di cekungan celah gunung, beliau berkata: "Salam sejahtera atas kalian karena kesabaran kalian; maka alangkah baiknya tempat kesudahan itu!" Kemudian Abu Bakr melakukan itu setiap tahun, kemudian ''Umar, kemudian ''Utsman. Fathimah, putri Rasulullah ﷺ, biasa mendatangi mereka, menangis di dekat mereka, dan mendoakan mereka. Sa''d biasa memberi salam, kemudian menghadap kepada teman-temannya dan berkata: "Tidakkah kalian memberi salam kepada kaum yang menjawab salam kalian?" Kemudian ia menceritakan ziarah kepada mereka dari Abu Sa''id, Abu Hurairah, ''Abdullah bin ''Umar, dan Ummu Salamah, semoga Allah meridai mereka.
+
+
+        Ibnu Abi ad-Dunya meriwayatkan, dengan sanadnya, dari al-''Aththaf bin Khalid, yang bibinya berkata: suatu hari aku berkendara ke kubur para syuhada (ia senantiasa mendatangi mereka). Aku turun di dekat Hamzah dan shalat sebanyak yang Allah kehendaki. Tidak ada di lembah itu yang memanggil atau menjawab, kecuali seorang anak laki-laki yang berdiri memegang kepala tungganganku. Ketika selesai shalat, aku berkata sambil berisyarat dengan tanganku begini: "Salam sejahtera atas kalian." Ia berkata: maka aku mendengar jawaban salam kepadaku keluar dari bawah tanah; aku mengenalinya sebagaimana aku mengetahui bahwa Allah ''Azza wa Jalla menciptakanku, dan sebagaimana aku mengenal malam dan siang. Maka merindinglah setiap rambut di tubuhku.'
+  quiz:
+  - block: 0
+    question:
+      ar: أين تمنى رسول الله ﷺ أن يكون ترك؟
+      fr: Où aurait-il aimé être laissé ?
+      en: Where would he have loved to be left?
+      id: Di mana beliau ingin ditinggalkan?
+    options:
+      ar:
+      - مع أصحابه بحضن الجبل
+      - عند الكعبة
+      - ببدر
+      - في داره
+      fr:
+      - Avec ses compagnons au flanc de la montagne
+      - Près de la Kaʿba
+      - À Badr
+      - Dans sa demeure
+      en:
+      - With his companions in the flank of the mountain
+      - By the Ka'ba
+      - At Badr
+      - In his house
+      id:
+      - Bersama sahabat-sahabatnya di lereng gunung
+      - Di dekat Ka'bah
+      - Di Badar
+      - Di rumahnya
+  - block: 0
+    question:
+      ar: عند من وقف رسول الله ﷺ حين انصرف من أحد؟
+      fr: Près de qui s'arrêta-t-il en quittant Uḥud ?
+      en: By whom did he stop when leaving Uhud?
+      id: Di dekat siapa beliau berhenti ketika meninggalkan Uhud?
+    options:
+      ar:
+      - مصعب بن عمير
+      - سعد بن معاذ
+      - قزمان
+      - أبي عزة
+      fr:
+      - Muṣʿab ibn ʿUmayr
+      - Saʿd ibn Muʿādh
+      - Quzmān
+      - Abū ʿAzza
+      en:
+      - Mus'ab ibn 'Umayr
+      - Sa'd ibn Mu'adh
+      - Quzman
+      - Abu 'Azza
+      id:
+      - Mush'ab bin 'Umair
+      - Sa'd bin Mu'adz
+      - Quzman
+      - Abu 'Azzah
+  - block: 1
+    question:
+      ar: ماذا كان النبي ﷺ يقول عند قبور الشهداء؟
+      fr: Que disait le Prophète ﷺ aux tombes des martyrs ?
+      en: What did the Prophet ﷺ say at the graves of the martyrs?
+      id: Apa yang diucapkan Nabi ﷺ di kubur para syuhada?
+    options:
+      ar:
+      - السلام عليكم بما صبرتم فنعم عقبى الدار
+      - الله أكبر ثلاثا
+      - حسبنا الله ونعم الوكيل
+      - لا سواء
+      fr:
+      - « Que la paix soit sur vous, pour ce que vous avez enduré »
+      - « Allah est le plus grand », trois fois
+      - « Allah nous suffit »
+      - « Pas d'égalité »
+      en:
+      - '"Peace be upon you for what you endured"'
+      - '"Allah is the greatest", three times'
+      - '"Allah is enough for us"'
+      - '"Not equal"'
+      id:
+      - '"Salam sejahtera atas kalian karena kesabaran kalian"'
+      - '"Allah Mahabesar", tiga kali'
+      - '"Cukuplah Allah bagi kami"'
+      - '"Tidak sama"'
+- id: martyrs.07
+  title:
+    ar: أرواح الشهداء
+    fr: Les âmes des martyrs
+    en: The souls of the martyrs
+    id: Ruh para syuhada
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 45
+    quran_refs:
+    - 3:169
+    text_ar: 'وقال محمد بن إسحاق عن إسماعيل بن أمية عن أبى الزبير عن سعيد بن جبير عن ابن عباس قال: قال النبي ﷺ «لما أصيب إخوانكم يوم أحد جعل الله أرواحهم في أجواف طير خضر ترد أنهار الجنة وتأكل من ثمارها وتأوى الى قناديل من ذهب معلقة في ظل العرش فلما وجدوا طيب مأكلهم ومشربهم ومقيلهم قالوا من يبلغ إخواننا عنا أنا أحياء في الجنة نرزق لئلا ينكلوا عن الحرب ولا يزهدوا في الجهاد. فقال الله عز وجل: أنا أبلغهم عنكم فأنزل الله في الكتاب قوله تعالى ﴿وَلا تَحْسَبَنَّ الَّذِينَ قُتِلُوا فِي سَبِيلِ اللهِ أَمْواتاً بَلْ أَحْياءٌ عِنْدَ رَبِّهِمْ يُرْزَقُونَ﴾.'
+    text:
+      fr: 'Muḥammad ibn Isḥāq rapporte, avec sa chaîne, d''Ibn ʿAbbās, que le Prophète ﷺ dit : « Quand vos frères furent atteints le jour d''Uḥud, Allah mit leurs âmes à l''intérieur d''oiseaux verts, qui viennent boire aux rivières du Paradis, mangent de ses fruits et se retirent vers des lampes d''or suspendues à l''ombre du Trône. Quand ils trouvèrent combien étaient bons leur nourriture, leur boisson et leur lieu de repos, ils dirent : "Qui transmettra à nos frères, de notre part, que nous sommes vivants au Paradis, pourvus, afin qu''ils ne reculent pas devant la guerre et ne se désintéressent pas du jihad ?" Allah, Puissant et Majestueux, dit : "C''est Moi qui le leur transmettrai de votre part." » Et Allah fit descendre dans le Livre Sa parole, le Très-Haut : {Et ne crois surtout pas morts ceux qui ont été tués dans le chemin d''Allah : ils sont vivants, auprès de leur Seigneur, pourvus}.'
+      en: 'Muhammad ibn Ishaq reported, with his chain, from Ibn ''Abbas, that the Prophet ﷺ said: "When your brothers were struck on the day of Uhud, Allah put their souls inside green birds, which come to drink at the rivers of Paradise, eat of its fruits and retire to lamps of gold hung in the shade of the Throne. When they found how good were their food, their drink and their resting place, they said: ''Who will convey to our brothers from us that we are alive in Paradise, provided for, so that they do not shrink from war nor lose interest in jihad?'' Allah, Mighty and Majestic, said: ''I will convey it to them from you.''" And Allah sent down in the Book His word, the Most High: {And do not ever think of those who were killed in the path of Allah as dead: rather they are alive, with their Lord, provided for}.'
+      id: 'Muhammad bin Ishaq meriwayatkan, dengan sanadnya, dari Ibnu ''Abbas, bahwa Nabi ﷺ berkata: "Ketika saudara-saudara kalian gugur pada hari Uhud, Allah menjadikan ruh mereka di dalam burung-burung hijau yang mendatangi sungai-sungai surga, makan dari buah-buahannya, dan kembali ke pelita-pelita dari emas yang tergantung di naungan ''Arsy. Ketika mereka mendapati betapa baiknya makanan, minuman, dan tempat istirahat mereka, mereka berkata: ''Siapa yang menyampaikan kepada saudara-saudara kami dari kami bahwa kami hidup di surga, diberi rezeki, agar mereka tidak mundur dari perang dan tidak enggan berjihad?'' Allah ''Azza wa Jalla berfirman: ''Akulah yang menyampaikannya kepada mereka dari kalian.''" Maka Allah menurunkan dalam Kitab firman-Nya Ta''ala: {Dan janganlah sekali-kali engkau mengira orang-orang yang terbunuh di jalan Allah itu mati; tetapi mereka hidup, di sisi Rabb mereka, diberi rezeki}.'
+  - kind: text
+    folded: false
+    page: 45
+    quran_refs: []
+    text_ar: 'وروى مسلم والبيهقي من حديث أبى معاوية عن الأعمش عن عبد الله بن مرّة عن مسروق قال: سألنا عبد الله بن مسعود عن هذه الآية ولا تحسبن الذين قتلوا في سبيل الله أمواتا بل أحياء عند ربهم يرزقون. فقال: اما إنا قد سألنا عن ذلك رسول الله ﷺ فقال «أرواحهم في جوف طير خضر تسرح في ايها شاءت ثم تأوى الى قناديل معلقة بالعرش، قال فبينما هم كذلك إذ اطلع عليهم ربك اطلاعة، فقال: اسألونى ما شئتم. فقالوا يا ربنا وما نسألك ونحن نسرح في الجنة في أيها شئنا، ففعل ذلك بهم ثلاث مرات، فلما رأوا أن لن يتركوا من أن يسألوا قالوا: نسألك أن ترد أرواحنا الى أجسادنا في الدنيا نقتل في سبيلك مرة أخرى. قال: فلما رأى أنهم لا يسألون إلا هذا تركوا'
+    text:
+      fr: 'Muslim et al-Bayhaqī rapportent, avec leur chaîne, de Masrūq, qui dit : nous interrogeâmes ʿAbd Allāh ibn Masʿūd sur ce verset : {Et ne crois surtout pas morts ceux qui ont été tués dans le chemin d''Allah : ils sont vivants, auprès de leur Seigneur, pourvus}. Il dit : nous avons interrogé là-dessus le Messager d''Allah ﷺ, et il dit : « Leurs âmes sont à l''intérieur d''oiseaux verts, qui vont librement en lui où ils veulent, puis se retirent vers des lampes suspendues au Trône. » Il dit : « Tandis qu''ils étaient ainsi, ton Seigneur se montra à eux et dit : "Demandez-Moi ce que vous voulez." Ils dirent : "Ô notre Seigneur, que Te demanderions-nous, alors que nous allons librement dans le Paradis, où nous voulons ?" Il fit cela avec eux trois fois. Quand ils virent qu''ils ne seraient pas laissés sans demander, ils dirent : "Nous Te demandons de rendre nos âmes à nos corps dans le bas monde, que nous soyons tués dans Ton chemin une autre fois." » Il dit : « Quand Il vit qu''ils ne demandaient que cela, ils furent laissés. »'
+      en: 'Muslim and al-Bayhaqi reported, with their chain, from Masruq, who said: we asked ''Abd Allah ibn Mas''ud about this verse: {And do not ever think of those who were killed in the path of Allah as dead: rather they are alive, with their Lord, provided for}. He said: we asked the Messenger of Allah ﷺ about that, and he said: "Their souls are inside green birds that roam in it wherever they want, then retire to lamps hung from the Throne." He said: "While they were so, your Lord looked upon them and said: ''Ask Me whatever you want.'' They said: ''O our Lord, what would we ask You, when we roam in Paradise wherever we want?'' He did that with them three times. When they saw that they would not be left without asking, they said: ''We ask You to return our souls to our bodies in the world, that we be killed in Your path once more.''" He said: "When He saw that they asked only for this, they were left."'
+      id: 'Muslim dan al-Baihaqi meriwayatkan, dengan sanad keduanya, dari Masruq, yang berkata: kami bertanya kepada ''Abdullah bin Mas''ud tentang ayat ini: {Dan janganlah sekali-kali engkau mengira orang-orang yang terbunuh di jalan Allah itu mati; tetapi mereka hidup, di sisi Rabb mereka, diberi rezeki}. Ia berkata: sungguh kami telah menanyakan itu kepada Rasulullah ﷺ, maka beliau berkata: "Ruh mereka di dalam burung-burung hijau yang terbang bebas di dalamnya ke mana pun mereka mau, kemudian kembali ke pelita-pelita yang tergantung di ''Arsy." Beliau berkata: "Ketika mereka dalam keadaan demikian, Rabbmu melihat kepada mereka dan berfirman: ''Mintalah kepada-Ku apa yang kalian kehendaki.'' Mereka berkata: ''Wahai Rabb kami, apa yang kami minta kepada-Mu, sedang kami bebas di surga ke mana pun kami mau?'' Dia melakukan itu kepada mereka tiga kali. Ketika mereka melihat bahwa mereka tidak akan dibiarkan tanpa meminta, mereka berkata: ''Kami memohon kepada-Mu agar Engkau mengembalikan ruh kami ke jasad kami di dunia, lalu kami terbunuh di jalan-Mu sekali lagi.''" Beliau berkata: "Ketika Dia melihat bahwa mereka tidak meminta selain ini, mereka pun dibiarkan."'
+  quiz:
+  - block: 0
+    question:
+      ar: أين جعل الله أرواح الشهداء؟
+      fr: Où Allah mit-Il les âmes des martyrs ?
+      en: Where did Allah put the souls of the martyrs?
+      id: Di mana Allah menjadikan ruh para syuhada?
+    options:
+      ar:
+      - في أجواف طير خضر
+      - في النجوم
+      - في السحاب
+      - في جبل أحد
+      fr:
+      - À l'intérieur d'oiseaux verts
+      - Dans les étoiles
+      - Dans les nuages
+      - Dans le mont Uḥud
+      en:
+      - Inside green birds
+      - In the stars
+      - In the clouds
+      - In Mount Uhud
+      id:
+      - Di dalam burung-burung hijau
+      - Di bintang-bintang
+      - Di awan
+      - Di gunung Uhud
+  - block: 0
+    question:
+      ar: إلى أين تأوي؟
+      fr: Où se retirent-elles ?
+      en: Where do they retire to?
+      id: Ke mana mereka kembali?
+    options:
+      ar:
+      - إلى قناديل معلقة في ظل العرش
+      - إلى قبورهم
+      - إلى الكعبة
+      - إلى بيوتهم
+      fr:
+      - Vers des lampes suspendues à l'ombre du Trône
+      - Vers leurs tombes
+      - Vers la Kaʿba
+      - Vers leurs maisons
+      en:
+      - To lamps hung in the shade of the Throne
+      - To their graves
+      - To the Ka'ba
+      - To their houses
+      id:
+      - Ke pelita-pelita yang tergantung di naungan 'Arsy
+      - Ke kubur mereka
+      - Ke Ka'bah
+      - Ke rumah mereka
+  - block: 1
+    question:
+      ar: ماذا سألوا ربهم في الثالثة؟
+      fr: Que demandèrent-ils enfin à leur Seigneur ?
+      en: What did they finally ask of their Lord?
+      id: Apa yang akhirnya mereka minta kepada Rabb mereka?
+    options:
+      ar:
+      - أن ترد أرواحهم إلى أجسادهم فيقتلوا مرة أخرى
+      - أن يزيدهم طعاما
+      - أن يجمعهم بأهليهم
+      - لم يسألوا شيئا
+      fr:
+      - De revenir dans leurs corps et d'être tués de nouveau
+      - Plus de nourriture
+      - De retrouver leur famille
+      - Ils ne demandèrent rien
+      en:
+      - To return to their bodies and be killed again
+      - More food
+      - To be joined with their families
+      - They asked for nothing
+      id:
+      - Dikembalikan ke jasad mereka lalu terbunuh sekali lagi
+      - Tambahan makanan
+      - Dikumpulkan dengan keluarga
+      - Mereka tidak meminta apa-apa
+- id: martyrs.08
+  title:
+    ar: عدد الشهداء
+    fr: Le nombre des martyrs
+    en: The number of the martyrs
+    id: Jumlah para syuhada
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 46
+    quran_refs: []
+    text_ar: §فصل§ في عدد الشهداء. قال موسى بن عقبة جميع من استشهد يوم أحد من المهاجرين والأنصار تسعة وأربعون رجلا وقد ثبت في الحديث الصحيح عند البخاري عن البراء أنهم قتلوا من المسلمين سبعين رجلا فالله أعلم. وقال قتادة عن أنس قتل من الأنصار يوم أحد سبعون ويوم بئر معونة سبعون ويوم اليمامة سبعون.
+    text:
+      fr: '§Section§
+
+
+        Sur le nombre des martyrs. Mūsā ibn ʿUqba dit : tous ceux qui moururent martyrs le jour d''Uḥud, des émigrés et des Anṣār, furent quarante-neuf hommes. Et il est établi dans le hadith authentique, chez al-Bukhārī, d''al-Barāʾ, qu''ils tuèrent des musulmans soixante-dix hommes. Et Allah sait mieux. Qatāda rapporte d''Anas : furent tués des Anṣār, le jour d''Uḥud, soixante-dix, le jour de Biʾr Maʿūna soixante-dix, et le jour d''al-Yamāma soixante-dix.'
+      en: '§Section§
+
+
+        On the number of the martyrs. Musa ibn ''Uqba said: all who were martyred on the day of Uhud, of the emigrants and the Ansar, were forty-nine men. And it is established in the authentic hadith, with al-Bukhari, from al-Bara'', that they killed seventy men of the Muslims. And Allah knows best. Qatada reported from Anas: there were killed of the Ansar on the day of Uhud seventy, on the day of Bi''r Ma''una seventy, and on the day of al-Yamama seventy.'
+      id: '§Pasal§
+
+
+        Tentang jumlah para syuhada. Musa bin ''Uqbah berkata: semua yang gugur sebagai syahid pada hari Uhud, dari Muhajirin dan Anshar, empat puluh sembilan orang. Dan telah tetap dalam hadis sahih pada al-Bukhari, dari al-Bara'', bahwa mereka membunuh tujuh puluh orang dari kaum muslimin. Dan Allah lebih mengetahui. Qatadah meriwayatkan dari Anas: terbunuh dari Anshar pada hari Uhud tujuh puluh, pada hari Bi''r Ma''unah tujuh puluh, dan pada hari al-Yamamah tujuh puluh.'
+  - kind: chain
+    folded: true
+    page: 46
+    quran_refs:
+    - 3:165
+    text_ar: وقال حماد بن سلمة عن ثابت عن أنس انه كان يقول قارب السبعين يوم أحد ويوم بئر معونة ويوم مؤتة ويوم اليمامة. وقال مالك عن يحيى بن سعيد الأنصاري عن سعيد بن المسيب قتل من الأنصار يوم أحد ويوم اليمامة سبعون ويوم جسر أبى عبيد سبعون وهكذا قال عكرمة وعروة والزهري ومحمد بن إسحاق في قتلى أحد ويشهد له قوله تعالى ﴿أَوَلَمّا أَصابَتْكُمْ مُصِيبَةٌ قَدْ أَصَبْتُمْ مِثْلَيْها قُلْتُمْ أَنّى هذا﴾ يعنى أنهم قتلوا يوم بدر سبعين وأسروا سبعين وعن ابن إسحاق قتل من الأنصار - لعله من المسلمين - يوم أحد خمسة وستون أربعة من المهاجرين حمزة وعبد الله بن جحش ومصعب بن عمير وشماس بن عثمان والباقون من الأنصار وسرد أسماءهم على قبائلهم وقد استدرك عليه ابن هشام زيادة على ذلك خمسة آخرين فصاروا سبعين على قول ابن هشام وسرد ابن إسحاق أسماء الذين قتلوا من المشركين وهم اثنان وعشرون رجلا. وعن عروة كان الشهداء يوم أحد أربعة أو قال سبعة وأربعين وقال موسى بن عقبة تسعة وأربعون وقتل من المشركين يومئذ ستة عشر رجلا وقال عروة تسعة عشر وقال ابن إسحاق اثنان وعشرون
+    text:
+      fr: 'Ḥammād ibn Salama rapporte de Thābit, d''Anas, qu''il disait : près de soixante-dix le jour d''Uḥud, le jour de Biʾr Maʿūna, le jour de Muʾta et le jour d''al-Yamāma. Mālik rapporte, avec sa chaîne, de Saʿīd ibn al-Musayyab : furent tués des Anṣār, le jour d''Uḥud et le jour d''al-Yamāma, soixante-dix, et le jour du Pont d''Abū ʿUbayd, soixante-dix. ʿIkrima, ʿUrwa, az-Zuhrī et Muḥammad ibn Isḥāq ont dit de même au sujet des morts d''Uḥud. En témoigne Sa parole, le Très-Haut : {Et quand vous atteint un malheur, alors que vous en aviez infligé le double, vous dites : d''où vient cela ?}, c''est-à-dire qu''ils avaient, le jour de Badr, tué soixante-dix hommes et fait soixante-dix captifs.
+
+
+        D''Ibn Isḥāq : furent tués des Anṣār (peut-être : des musulmans), le jour d''Uḥud, soixante-cinq : quatre des émigrés, Ḥamza, ʿAbd Allāh ibn Jaḥsh, Muṣʿab ibn ʿUmayr et Shammās ibn ʿUthmān, et le reste des Anṣār ; et il a énuméré leurs noms par tribus. Ibn Hishām en a ajouté cinq autres, et ils furent soixante-dix, selon Ibn Hishām. Ibn Isḥāq a énuméré les noms de ceux qui furent tués des polythéistes : vingt-deux hommes. De ʿUrwa : les martyrs, le jour d''Uḥud, furent quarante-quatre, ou il dit : quarante-sept. Mūsā ibn ʿUqba dit : quarante-neuf ; et furent tués des polythéistes, ce jour-là, seize hommes. ʿUrwa dit : dix-neuf ; et Ibn Isḥāq dit : vingt-deux.'
+      en: 'Hammad ibn Salama reported from Thabit, from Anas, that he used to say: close to seventy on the day of Uhud, the day of Bi''r Ma''una, the day of Mu''ta and the day of al-Yamama. Malik reported, with his chain, from Sa''id ibn al-Musayyab: there were killed of the Ansar on the day of Uhud and the day of al-Yamama seventy, and on the day of the Bridge of Abu ''Ubayd seventy. ''Ikrima, ''Urwa, az-Zuhri and Muhammad ibn Ishaq said likewise of the slain of Uhud. His word, the Most High, bears witness to it: {And when a misfortune struck you, though you had inflicted twice its like, you said: from where is this?}, meaning that on the day of Badr they killed seventy and captured seventy.
+
+
+        From Ibn Ishaq: there were killed of the Ansar (perhaps: of the Muslims) on the day of Uhud sixty-five: four of the emigrants, Hamza, ''Abd Allah ibn Jahsh, Mus''ab ibn ''Umayr and Shammas ibn ''Uthman, and the rest of the Ansar; and he listed their names by their tribes. Ibn Hisham added five others to him, and they became seventy, according to Ibn Hisham. Ibn Ishaq listed the names of those killed of the polytheists: twenty-two men. From ''Urwa: the martyrs on the day of Uhud were forty-four, or he said: forty-seven. Musa ibn ''Uqba said: forty-nine; and there were killed of the polytheists that day sixteen men. ''Urwa said: nineteen; and Ibn Ishaq said: twenty-two.'
+      id: 'Hammad bin Salamah meriwayatkan dari Tsabit, dari Anas, bahwa ia biasa berkata: mendekati tujuh puluh pada hari Uhud, hari Bi''r Ma''unah, hari Mu''tah, dan hari al-Yamamah. Malik meriwayatkan, dengan sanadnya, dari Sa''id bin al-Musayyab: terbunuh dari Anshar pada hari Uhud dan hari al-Yamamah tujuh puluh, dan pada hari Jembatan Abu ''Ubaid tujuh puluh. Demikian pula kata ''Ikrimah, ''Urwah, az-Zuhri, dan Muhammad bin Ishaq tentang yang terbunuh di Uhud. Firman-Nya Ta''ala menjadi saksi baginya: {Dan mengapa ketika musibah menimpa kalian, padahal kalian telah menimpakan dua kali lipatnya, kalian berkata: dari mana ini?}, yakni bahwa pada hari Badar mereka membunuh tujuh puluh dan menawan tujuh puluh.
+
+
+        Dari Ibnu Ishaq: terbunuh dari Anshar (barangkali: dari kaum muslimin) pada hari Uhud enam puluh lima: empat dari Muhajirin, yaitu Hamzah, ''Abdullah bin Jahsy, Mush''ab bin ''Umair, dan Syammas bin ''Utsman, dan selebihnya dari Anshar; dan ia menyebutkan nama-nama mereka menurut kabilah mereka. Ibnu Hisyam menambahkan lima orang lagi, sehingga mereka menjadi tujuh puluh menurut Ibnu Hisyam. Ibnu Ishaq menyebutkan nama-nama orang musyrik yang terbunuh: dua puluh dua orang. Dari ''Urwah: para syuhada pada hari Uhud empat puluh empat, atau ia berkata: empat puluh tujuh. Musa bin ''Uqbah berkata: empat puluh sembilan; dan terbunuh dari orang-orang musyrik pada hari itu enam belas orang. ''Urwah berkata: sembilan belas; dan Ibnu Ishaq berkata: dua puluh dua.'
+  - kind: text
+    folded: false
+    page: 46
+    quran_refs: []
+    text_ar: وقال الربيع عن الشافعيّ ولم يؤسر من المشركين سوى أبى عزّة الجمحيّ وقد كان في الأسارى يوم بدر فمن عليه رسول الله ﷺ بلا فدية واشترط عليه ألا يقاتله فلما أسر يوم أحد قال يا محمد امنن على لبناتي وأعاهد أن لا أقاتلك فقال له رسول الله ﷺ لا أدعك تمسح عارضيك بمكة وتقول خدعت محمدا مرتين ثم أمر به فضربت عنقه. وذكر بعضهم أنه يومئذ قال رسول الله ﷺ «لا يلدغ المؤمن من جحر مرتين».
+    text:
+      fr: 'Ar-Rabīʿ rapporte d''ash-Shāfiʿī : il ne fut fait captif, des polythéistes, qu''Abū ʿAzza al-Jumaḥī. Il était parmi les captifs le jour de Badr ; le Messager d''Allah ﷺ lui avait fait grâce sans rançon et avait posé comme condition qu''il ne le combattrait pas. Quand il fut fait captif le jour d''Uḥud, il dit : « Ô Muḥammad, fais-moi grâce pour mes filles, et je m''engage à ne pas te combattre. » Le Messager d''Allah ﷺ lui dit : « Je ne te laisserai pas te caresser les joues à La Mecque en disant : j''ai trompé Muḥammad deux fois. » Puis il donna l''ordre, et on lui trancha le cou. Certains ont mentionné que c''est ce jour-là que le Messager d''Allah ﷺ dit : « Le croyant n''est pas piqué deux fois du même trou. »'
+      en: 'Ar-Rabi'' reported from ash-Shafi''i: none was captured of the polytheists except Abu ''Azza al-Jumahi. He had been among the captives on the day of Badr; the Messenger of Allah ﷺ had set him free without ransom and made it a condition that he would not fight him. When he was captured on the day of Uhud, he said: "O Muhammad, set me free for my daughters, and I pledge not to fight you." The Messenger of Allah ﷺ said to him: "I will not leave you to stroke your cheeks in Mecca and say: I have deceived Muhammad twice." Then he gave the order, and his neck was struck. Some have mentioned that it was on that day that the Messenger of Allah ﷺ said: "The believer is not stung twice from the same hole."'
+      id: 'Ar-Rabi'' meriwayatkan dari asy-Syafi''i: tidak ada yang ditawan dari orang-orang musyrik selain Abu ''Azzah al-Jumahi. Ia termasuk tawanan pada hari Badar; Rasulullah ﷺ telah membebaskannya tanpa tebusan dan mensyaratkan agar ia tidak memeranginya. Ketika ia ditawan pada hari Uhud, ia berkata: "Wahai Muhammad, bebaskanlah aku demi anak-anak perempuanku, dan aku berjanji tidak akan memerangimu." Rasulullah ﷺ berkata kepadanya: "Aku tidak akan membiarkanmu mengusap kedua pipimu di Makkah dan berkata: aku telah menipu Muhammad dua kali." Kemudian beliau memerintahkan, maka dipenggallah lehernya. Sebagian mereka menyebutkan bahwa pada hari itulah Rasulullah ﷺ berkata: "Orang beriman tidak disengat dua kali dari lubang yang sama."'
+  quiz:
+  - block: 0
+    question:
+      ar: كم قتل من المسلمين يوم أحد في حديث البراء عند البخاري؟
+      fr: Combien de musulmans furent tués, selon al-Barāʾ chez al-Bukhārī ?
+      en: How many Muslims were killed, according to al-Bara' in al-Bukhari?
+      id: Berapa muslim yang terbunuh menurut al-Bara' pada al-Bukhari?
+    options:
+      ar:
+      - سبعون
+      - أربعة عشر
+      - ثلاثمائة
+      - سبعة
+      fr:
+      - Soixante-dix
+      - Quatorze
+      - Trois cents
+      - Sept
+      en:
+      - Seventy
+      - Fourteen
+      - Three hundred
+      - Seven
+      id:
+      - Tujuh puluh
+      - Empat belas
+      - Tiga ratus
+      - Tujuh
+  - block: 2
+    question:
+      ar: من الأسير الوحيد من المشركين يوم أحد؟
+      fr: Quel fut le seul captif des polythéistes à Uḥud ?
+      en: Who was the only captive of the polytheists at Uhud?
+      id: Siapa satu-satunya tawanan musyrik pada hari Uhud?
+    options:
+      ar:
+      - أبو عزة الجمحي
+      - أبو سفيان
+      - وحشي
+      - خالد بن الوليد
+      fr:
+      - Abū ʿAzza al-Jumaḥī
+      - Abū Sufyān
+      - Waḥshī
+      - Khālid ibn al-Walīd
+      en:
+      - Abu 'Azza al-Jumahi
+      - Abu Sufyan
+      - Wahshi
+      - Khalid ibn al-Walid
+      id:
+      - Abu 'Azzah al-Jumahi
+      - Abu Sufyan
+      - Wahsyi
+      - Khalid bin al-Walid
+  - block: 2
+    question:
+      ar: ماذا قال رسول الله ﷺ عن المؤمن؟
+      fr: Que dit du croyant le Messager d'Allah ﷺ ?
+      en: What did the Messenger of Allah ﷺ say of the believer?
+      id: Apa kata Rasulullah ﷺ tentang orang beriman?
+    options:
+      ar:
+      - لا يلدغ من جحر مرتين
+      - لا يحزن أبدا
+      - لا يخاف العدو
+      - لا يرد سائلا
+      fr:
+      - Il n'est pas piqué deux fois du même trou
+      - Il n'est jamais triste
+      - Il ne craint pas l'ennemi
+      - Il ne renvoie aucun demandeur
+      en:
+      - He is not stung twice from the same hole
+      - He is never sad
+      - He does not fear the enemy
+      - He turns away no one who asks
+      id:
+      - Ia tidak disengat dua kali dari lubang yang sama
+      - Ia tidak pernah sedih
+      - Ia tidak takut musuh
+      - Ia tidak menolak peminta

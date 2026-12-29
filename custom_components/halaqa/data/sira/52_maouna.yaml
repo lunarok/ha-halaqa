@@ -1,0 +1,1055 @@
+format: halaqa-sira/1
+chapter:
+  id: maouna
+  order: 52
+  title:
+    ar: سرية عمرو بن أمية وبئر معونة
+    fr: ʿAmr ibn Umayya et Biʾr Maʿūna
+    en: '''Amr ibn Umayya and Bi''r Ma''una'
+    id: '''Amr bin Umayyah dan Bi''r Ma''unah'
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 4, p. 69-74, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: maouna.01
+  title:
+    ar: الأعرابي والخنجر
+    fr: Le Bédouin au poignard
+    en: The Bedouin with the dagger
+    id: Orang Badui dengan belati
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 69
+    quran_refs: []
+    text_ar: '§سرية عمرو بن أمية الضمريّ على أثر مقتل خبيب§ قال الواقدي: حدثني إبراهيم بن جعفر عن أبيه وعبد الله بن أبى عبيدة عن جعفر بن [الفضل بن الحسن بن [حاشية: هذه الزيادة وما بعدها من أمثالها منقولة عن الطبري ٣٢:٣]] عمرو بن أمية الضمريّ وعبد الله بن جعفر عن عبد الواحد بن أبى عوف (وزاد بعضهم على بعض) قالوا: كان أبو سفيان بن حرب قد قال لنفر من قريش بمكة: ما أحد يغتال محمدا فإنه يمشى في الأسواق فندرك ثارنا. فأتاه رجل من العرب فدخل عليه منزله وقال له: إن أنت وفيتني خرجت اليه حتى أغتاله، فأنى هاد بالطريق خرّيت، معى خنجر مثل خافية النسر. قال: أنت صاحبنا. وأعطاه بعيرا ونفقه وقال: اطو أمرك فانى لا آمن أن يسمع هذا أحد فينميه الى محمد. قال قال العربيّ لا يعلمه أحد. فخرج ليلا على راحلته فسار خمسا وصبح ظهر الحي يوم سادسه ثم أقبل يسأل عن رسول الله ﷺ حتى أتى المصلى فقال له قائل: قد توجه الى بنى عبد الأشهل فخرج الأعرابي يقود راحلته حتى انتهى الى بنى عبد الأشهل فعقل راحلته ثم أقبل يؤم رسول الله ﷺ فوجده في جماعة من أصحابه يحدث في مسجده. فلما دخل ورآه رسول الله ﷺ قال لأصحابه ان هذا الرجل يريد غدرا والله حائل بينه وبين ما يريده.'
+    text:
+      fr: '§L''expédition de ʿAmr ibn Umayya aḍ-Ḍamrī, à la suite de la mort de Khubayb§
+
+
+        Al-Wāqidī rapporte, avec ses chaînes [note de l''édition : cet ajout et ceux du même genre qui suivent sont repris d''aṭ-Ṭabarī 3:32], les uns ajoutant aux autres, qu''ils dirent : Abū Sufyān ibn Ḥarb avait dit à quelques hommes de Quraysh, à La Mecque : « N''y a-t-il personne pour assassiner Muḥammad ? Il marche dans les marchés, et nous obtiendrions notre vengeance. » Un homme des Arabes vint à lui, entra chez lui dans sa maison et lui dit : « Si tu m''équipes, je partirai vers lui pour l''assassiner. Je connais la route, je suis un guide expert, et j''ai un poignard comme la plume cachée de l''aigle. » Il dit : « Tu es notre homme. » Il lui donna un chameau et de quoi dépenser et dit : « Garde ton affaire secrète, car je ne suis pas sûr que quelqu''un n''entende cela et ne le rapporte à Muḥammad. » L''Arabe dit : « Personne ne le saura. »
+
+
+        Il partit de nuit sur sa monture, marcha cinq jours et arriva au matin sur la hauteur du clan, le sixième jour. Puis il se mit à demander où était le Messager d''Allah ﷺ, jusqu''à arriver au lieu de prière. Quelqu''un lui dit : « Il est allé chez les Banū ʿAbd al-Ashhal. » Le Bédouin sortit, menant sa monture, jusqu''à arriver chez les Banū ʿAbd al-Ashhal. Il entrava sa monture, puis s''avança vers le Messager d''Allah ﷺ et le trouva dans un groupe de ses compagnons, parlant dans sa mosquée. Quand il entra et que le Messager d''Allah ﷺ le vit, il dit à ses compagnons : « Cet homme veut une traîtrise, et Allah s''interpose entre lui et ce qu''il veut. »'
+      en: '§The expedition of ''Amr ibn Umayya ad-Damri, following the killing of Khubayb§
+
+
+        Al-Waqidi reported, with his chains [note from the edition: this addition and those like it that follow are taken from at-Tabari 3:32], some adding to others, that they said: Abu Sufyan ibn Harb had said to some men of Quraysh in Mecca: "Is there no one to assassinate Muhammad? He walks in the markets, and we would obtain our revenge." A man of the Arabs came to him, entered upon him in his house and said to him: "If you equip me, I will go out to him and assassinate him. I know the road, I am an expert guide, and I have a dagger like the hidden feather of the eagle." He said: "You are our man." He gave him a camel and money to spend and said: "Keep your affair hidden, for I am not sure that someone will not hear this and carry it to Muhammad." The Arab said: "No one will know it."
+
+
+        He went out by night on his mount, travelled five days, and in the morning of the sixth day was at the height of the clan. Then he went about asking for the Messenger of Allah ﷺ until he came to the place of prayer. Someone said to him: "He has gone to the Banu ''Abd al-Ashhal." The Bedouin went out leading his mount until he reached the Banu ''Abd al-Ashhal. He hobbled his mount, then came toward the Messenger of Allah ﷺ and found him in a group of his companions, speaking in his mosque. When he entered and the Messenger of Allah ﷺ saw him, he said to his companions: "This man intends treachery, and Allah stands between him and what he intends."'
+      id: '§Pasukan ''Amr bin Umayyah adh-Dhamri menyusul terbunuhnya Khubaib§
+
+
+        Al-Waqidi meriwayatkan, dengan sanad-sanadnya [catatan edisi: tambahan ini dan yang serupa sesudahnya dinukil dari ath-Thabari 3:32], sebagian menambah atas sebagian lain, bahwa mereka berkata: Abu Sufyan bin Harb telah berkata kepada beberapa orang Quraisy di Makkah: "Tidak adakah seseorang yang membunuh Muhammad secara diam-diam? Ia berjalan di pasar-pasar, sehingga kita memperoleh pembalasan kita." Seorang laki-laki Arab datang kepadanya, masuk menemuinya di rumahnya, dan berkata kepadanya: "Jika engkau membekaliku, aku akan pergi kepadanya untuk membunuhnya diam-diam. Aku mengenal jalan, seorang penunjuk jalan yang mahir, dan padaku ada belati seperti bulu tersembunyi burung elang." Ia berkata: "Engkaulah orang kami." Ia memberinya seekor unta dan biaya dan berkata: "Rahasiakanlah urusanmu, karena aku tidak merasa aman bahwa seseorang mendengar ini lalu menyampaikannya kepada Muhammad." Orang Arab itu berkata: "Tidak seorang pun akan mengetahuinya."
+
+
+        Ia keluar malam hari di atas tunggangannya, berjalan lima hari, dan pada pagi hari keenam ia berada di ketinggian kabilah itu. Kemudian ia mulai bertanya tentang Rasulullah ﷺ hingga sampai di tempat shalat. Seseorang berkata kepadanya: "Beliau telah pergi ke Bani ''Abd al-Asyhal." Orang Badui itu keluar menuntun tunggangannya hingga sampai di Bani ''Abd al-Asyhal. Ia menambat tunggangannya, kemudian menuju Rasulullah ﷺ dan menemukannya dalam sekelompok sahabatnya, sedang berbicara di masjidnya. Ketika ia masuk dan Rasulullah ﷺ melihatnya, beliau berkata kepada para sahabatnya: "Orang ini menghendaki pengkhianatan, dan Allah menghalangi antara dia dan apa yang ia kehendaki."'
+  - kind: text
+    folded: false
+    page: 69
+    quran_refs: []
+    text_ar: 'فوقف وقال أيكم ابن عبد المطلب؟ فقال له رسول الله ﷺ: أنا ابن عبد المطلب فذهب ينحنى على رسول الله ﷺ كأنه يسارّه فجبذه أسيد بن حضير وقال: تنح عن رسول الله ﷺ وجذب بداخل إزاره فإذا الخنجر فقال: يا رسول الله هذا غادر. فأسقط في يد الأعرابي وقال: دمي دمي يا محمد. وأخذه أسيد بن حضير يلببه فقال له النبي ﷺ اصدقنى ما أنت وما أقدمك فان صدقتني نفعك الصدق وان كذبتني فقد اطلعت على ما هممت به. قال العربيّ فأنا آمن؟ قال وأنت آمن. فأخبره بخبر أبى سفيان وما جعل له فأمر به فحبس عند أسيد بن حضير ثم دعا به من الغد فقال قد أمنتك فاذهب حيث شئت أو خير لك من ذلك قال وما هو فقال أن تشهد أن لا إله إلا الله وأنى رسول الله فقال أشهد أن لا إله إلا الله وانك أنت رسول الله والله يا محمد ما كنت أفرق من الرجال فما هو إلا أن رأيتك فذهب عقلي وضعفت ثم اطلعت على ما هممت به فما سبقت به الركبان ولم يطلع عليه أحد فعرفت أنك ممنوع وأنك على حق وأن حزب أبى سفيان حزب الشيطان. فجعل النبي ﷺ يتبسم وأقام أياما ثم استأذن النبي ﷺ فخرج من عنده ولم يسمع له بذكر'
+    text:
+      fr: 'Il s''arrêta et dit : « Lequel d''entre vous est le fils de ʿAbd al-Muṭṭalib ? » Le Messager d''Allah ﷺ lui dit : « Je suis le fils de ʿAbd al-Muṭṭalib. » Il alla se pencher sur le Messager d''Allah ﷺ, comme s''il lui parlait en secret. Usayd ibn Ḥuḍayr le tira et dit : « Écarte-toi du Messager d''Allah ﷺ ! » Il tira l''intérieur de son pagne, et voici le poignard. Il dit : « Ô Messager d''Allah, c''est un traître ! » Le Bédouin fut accablé et dit : « Mon sang, mon sang, ô Muḥammad ! » Usayd ibn Ḥuḍayr le saisit au collet. Le Prophète ﷺ lui dit : « Dis-moi la vérité : qui es-tu, et qu''est-ce qui t''amène ? Si tu me dis la vérité, la vérité te sera utile ; et si tu me mens, j''ai été informé de ce que tu projetais. » L''Arabe dit : « Suis-je en sûreté ? » Il dit : « Tu es en sûreté. » Il l''informa alors de l''histoire d''Abū Sufyān et de ce qu''il lui avait promis. Il ordonna qu''il fût retenu chez Usayd ibn Ḥuḍayr.
+
+
+        Puis il l''appela le lendemain et dit : « Je t''ai donné la sûreté ; va où tu veux, ou bien il y a mieux pour toi que cela. » Il dit : « Et qu''est-ce ? » Il dit : « Que tu attestes qu''il n''y a de divinité qu''Allah et que je suis le Messager d''Allah. » Il dit : « J''atteste qu''il n''y a de divinité qu''Allah et que tu es le Messager d''Allah. Par Allah, ô Muḥammad, je ne craignais pas les hommes. Mais dès que je t''ai vu, ma raison s''en est allée et j''ai faibli. Puis tu as été informé de ce que je projetais, alors qu''aucun cavalier ne m''avait devancé avec cela et que personne n''en avait eu connaissance. J''ai su alors que tu es protégé, que tu es dans le vrai, et que le parti d''Abū Sufyān est le parti de Satan. » Le Prophète ﷺ se mit à sourire. Il resta quelques jours, puis demanda congé au Prophète ﷺ et partit de chez lui, et l''on n''entendit plus parler de lui.'
+      en: 'He stopped and said: "Which of you is the son of ''Abd al-Muttalib?" The Messenger of Allah ﷺ said to him: "I am the son of ''Abd al-Muttalib." He went to bend over the Messenger of Allah ﷺ as if to speak to him in secret. Usayd ibn Hudayr pulled him and said: "Move away from the Messenger of Allah ﷺ!" He pulled at the inside of his waist-wrapper, and there was the dagger. He said: "O Messenger of Allah, this is a traitor!" The Bedouin was at a loss and said: "My blood, my blood, O Muhammad!" Usayd ibn Hudayr seized him by the collar. The Prophet ﷺ said to him: "Tell me the truth: what are you, and what has brought you? If you tell me the truth, the truth will benefit you; and if you lie to me, I have been made aware of what you intended." The Arab said: "Am I then safe?" He said: "You are safe." So he told him the story of Abu Sufyan and what he had promised him. He ordered that he be held with Usayd ibn Hudayr.
+
+
+        Then he called him the next day and said: "I have given you safety; go where you wish, or there is something better for you than that." He said: "And what is it?" He said: "That you testify that there is no god but Allah and that I am the Messenger of Allah." He said: "I testify that there is no god but Allah and that you are the Messenger of Allah. By Allah, O Muhammad, I did not use to fear men. But no sooner had I seen you than my reason left me and I grew weak. Then you were made aware of what I intended, though no riders had gone ahead of me with it and no one had come to know it. So I knew that you are protected, that you are upon the truth, and that the party of Abu Sufyan is the party of Satan." The Prophet ﷺ began to smile. He stayed some days, then asked leave of the Prophet ﷺ and went out from him, and no mention of him was heard.'
+      id: 'Ia berhenti dan berkata: "Siapa di antara kalian putra ''Abd al-Muththalib?" Rasulullah ﷺ berkata kepadanya: "Akulah putra ''Abd al-Muththalib." Ia pergi membungkuk kepada Rasulullah ﷺ seakan-akan membisikinya. Usaid bin Hudhair menariknya dan berkata: "Menjauhlah dari Rasulullah ﷺ!" Ia menarik bagian dalam sarungnya, ternyata ada belati. Ia berkata: "Wahai Rasulullah, ini seorang pengkhianat!" Orang Badui itu kebingungan dan berkata: "Darahku, darahku, wahai Muhammad!" Usaid bin Hudhair mencengkeram kerahnya. Nabi ﷺ berkata kepadanya: "Jujurlah kepadaku: apa engkau ini, dan apa yang membawamu datang? Jika engkau jujur kepadaku, kejujuran akan bermanfaat bagimu; dan jika engkau berdusta kepadaku, aku telah diberi tahu tentang apa yang engkau niatkan." Orang Arab itu berkata: "Apakah aku aman?" Beliau berkata: "Engkau aman." Maka ia memberitahukan kepadanya kisah Abu Sufyan dan apa yang dijanjikannya kepadanya. Beliau memerintahkan agar ia ditahan pada Usaid bin Hudhair.
+
+
+        Kemudian beliau memanggilnya keesokan harinya dan berkata: "Aku telah memberimu keamanan; pergilah ke mana engkau mau, atau ada yang lebih baik bagimu daripada itu." Ia berkata: "Apakah itu?" Beliau berkata: "Engkau bersaksi bahwa tidak ada tuhan selain Allah dan bahwa aku utusan Allah." Ia berkata: "Aku bersaksi bahwa tidak ada tuhan selain Allah dan bahwa engkau utusan Allah. Demi Allah, wahai Muhammad, dahulu aku tidak takut kepada orang-orang. Tetapi begitu aku melihatmu, akalku hilang dan aku menjadi lemah. Kemudian engkau diberi tahu tentang apa yang kuniatkan, padahal tidak ada penunggang yang mendahuluiku membawa kabar itu dan tidak seorang pun mengetahuinya. Maka aku tahu bahwa engkau dilindungi, bahwa engkau di atas kebenaran, dan bahwa golongan Abu Sufyan adalah golongan setan." Nabi ﷺ pun tersenyum. Ia tinggal beberapa hari, kemudian meminta izin kepada Nabi ﷺ dan pergi dari sisinya, dan tidak terdengar lagi kabar tentangnya.'
+  quiz:
+  - block: 0
+    question:
+      ar: من أرسل الأعرابي ليغتال النبي ﷺ؟
+      fr: Qui envoya le Bédouin assassiner le Prophète ﷺ ?
+      en: Who sent the Bedouin to assassinate the Prophet ﷺ?
+      id: Siapa yang mengirim orang Badui untuk membunuh Nabi ﷺ?
+    options:
+      ar:
+      - أبو سفيان بن حرب
+      - صفوان بن أمية
+      - عامر بن الطفيل
+      - أبو براء
+      fr:
+      - Abū Sufyān ibn Ḥarb
+      - Ṣafwān ibn Umayya
+      - ʿĀmir ibn aṭ-Ṭufayl
+      - Abū Barāʾ
+      en:
+      - Abu Sufyan ibn Harb
+      - Safwan ibn Umayya
+      - '''Amir ibn at-Tufayl'
+      - Abu Bara'
+      id:
+      - Abu Sufyan bin Harb
+      - Shafwan bin Umayyah
+      - '''Amir bin ath-Thufail'
+      - Abu Bara'
+  - block: 1
+    question:
+      ar: من جذب الأعرابي ووجد الخنجر؟
+      fr: Qui tira le Bédouin et découvrit le poignard ?
+      en: Who pulled the Bedouin and found the dagger?
+      id: Siapa yang menarik orang Badui itu dan menemukan belatinya?
+    options:
+      ar:
+      - أسيد بن حضير
+      - عمرو بن أمية
+      - سلمة بن أسلم
+      - عمر بن الخطاب
+      fr:
+      - Usayd ibn Ḥuḍayr
+      - ʿAmr ibn Umayya
+      - Salama ibn Aslam
+      - ʿUmar ibn al-Khaṭṭāb
+      en:
+      - Usayd ibn Hudayr
+      - '''Amr ibn Umayya'
+      - Salama ibn Aslam
+      - '''Umar ibn al-Khattab'
+      id:
+      - Usaid bin Hudhair
+      - '''Amr bin Umayyah'
+      - Salamah bin Aslam
+      - '''Umar bin al-Khaththab'
+  - block: 1
+    question:
+      ar: كيف انتهى أمر الأعرابي؟
+      fr: Comment finit l'affaire du Bédouin ?
+      en: How did the matter of the Bedouin end?
+      id: Bagaimana akhir perkara orang Badui itu?
+    options:
+      ar:
+      - شهد أن محمدا رسول الله
+      - قتل بخنجره
+      - هرب إلى مكة
+      - بيع أسيرا
+      fr:
+      - Il attesta que Muḥammad est le Messager d'Allah
+      - Il fut tué de son poignard
+      - Il s'enfuit à La Mecque
+      - Il fut vendu comme captif
+      en:
+      - He testified that Muhammad is the Messenger of Allah
+      - He was killed with his dagger
+      - He fled to Mecca
+      - He was sold as a captive
+      id:
+      - Ia bersaksi bahwa Muhammad utusan Allah
+      - Ia dibunuh dengan belatinya
+      - Ia lari ke Makkah
+      - Ia dijual sebagai tawanan
+- id: maouna.02
+  title:
+    ar: عمرو بن أمية بمكة
+    fr: ʿAmr ibn Umayya à La Mecque
+    en: '''Amr ibn Umayya in Mecca'
+    id: '''Amr bin Umayyah di Makkah'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 70
+    quran_refs: []
+    text_ar: 'وقال رسول الله ﷺ لعمرو بن أمية الضمريّ ولسلمة ابن أسلم بن حريش أخرجا حتى تأتيا أبا سفيان بن حرب فان أصبتما منه غرة فاقتلاه. قال عمرو فخرجت أنا وصاحبي حتى أتينا بطن يأجج فقيدنا بعيرنا وقال لي صاحبي: يا عمرو هل لك في أن نأتي مكة فنطوف بالبيت سبعا ونصلي ركعتين فقلت [أنا أعلم بأهل مكة منك انهم إذا أظلموا رشّوا أفنيتهم ثم جلسوا بها و [حاشية: هذه الزيادة وما بعدها من الطبري ٣٢:٣]] انى أعرف بمكة من الفرس الأبلق. فأبى عليّ فانطلقنا فأتينا مكة فطفنا أسبوعا وصلينا ركعتين فلما خرجت لقيني معاوية بن أبى سفيان فعرفني وقال: عمرو بن أمية وا حزناه. فنذر بنا أهل مكة فقالوا ما جاء عمرو في خير. وكان عمرو فاتكا في الجاهلية. فحشد أهل مكة وتجمعوا وهرب عمرو وسلمة وخرجوا في طلبهما واشتدوا في الجبل. قال عمرو فدخلت في غار فتغيبت عنهم حتى أصبحت وباتوا يطلبوننا في الجبل وعمى الله عليهم طريق المدينة أن يهتدوا له'
+    text:
+      fr: 'Le Messager d''Allah ﷺ dit à ʿAmr ibn Umayya aḍ-Ḍamrī et à Salama ibn Aslam ibn Ḥuraysh : « Partez, jusqu''à arriver chez Abū Sufyān ibn Ḥarb ; si vous le surprenez dans un moment d''inattention, tuez-le. » ʿAmr dit : je partis avec mon compagnon, jusqu''à arriver au fond de Yaʾjaj. Nous entravâmes notre chameau, et mon compagnon me dit : « Ô ʿAmr, veux-tu que nous allions à La Mecque, faire sept tours autour de la Maison et prier deux rakʿas ? » Je dis : « [Je connais les gens de La Mecque mieux que toi : quand il fait nuit, ils aspergent leurs cours, puis s''y assoient, et [note de l''édition : cet ajout et ceux du même genre qui suivent sont d''aṭ-Ṭabarī 3:32]] je suis plus reconnaissable à La Mecque que le cheval pie. » Il n''accepta pas mon refus. Nous allâmes donc, arrivâmes à La Mecque, fîmes sept tours et priâmes deux rakʿas. Quand je sortis, Muʿāwiya ibn Abī Sufyān me rencontra, me reconnut et dit : « ʿAmr ibn Umayya ! Ô malheur ! » Les gens de La Mecque furent alertés contre nous et dirent : « ʿAmr n''est pas venu pour un bien. » ʿAmr était, dans l''ignorance, un homme qui frappait par surprise. Les gens de La Mecque s''assemblèrent et se réunirent. ʿAmr et Salama s''enfuirent, et ils sortirent à leur recherche et coururent dans la montagne.
+
+
+        ʿAmr dit : j''entrai dans une grotte et me cachai d''eux jusqu''au matin. Ils passèrent la nuit à nous chercher dans la montagne, et Allah leur voila la route de Médine, de sorte qu''ils ne la trouvèrent pas.'
+      en: 'The Messenger of Allah ﷺ said to ''Amr ibn Umayya ad-Damri and to Salama ibn Aslam ibn Huraysh: "Go out until you come to Abu Sufyan ibn Harb; if you catch him off his guard, kill him." ''Amr said: I went out with my companion until we came to the bottom of Ya''jaj. We hobbled our camel, and my companion said to me: "O ''Amr, would you like us to go to Mecca, go round the House seven times and pray two rak''as?" I said: "[I know the people of Mecca better than you: when it grows dark, they sprinkle their courtyards, then sit in them, and [note from the edition: this addition and those like it that follow are from at-Tabari 3:32]] I am better known in Mecca than the piebald horse." He would not accept it from me. So we went, came to Mecca, went round seven times and prayed two rak''as. When I came out, Mu''awiya ibn Abi Sufyan met me, recognised me and said: "''Amr ibn Umayya! O sorrow!" The people of Mecca were alerted to us and said: "''Amr has not come for any good." ''Amr was, in the time of ignorance, a man who struck by surprise. The people of Mecca assembled and gathered. ''Amr and Salama fled, and they went out in search of them and ran hard in the mountain.
+
+
+        ''Amr said: I entered a cave and hid from them until morning. They spent the night seeking us in the mountain, and Allah made the road to Medina obscure to them, so that they did not find it.'
+      id: 'Rasulullah ﷺ berkata kepada ''Amr bin Umayyah adh-Dhamri dan Salamah bin Aslam bin Huraisy: "Keluarlah hingga kalian sampai kepada Abu Sufyan bin Harb; jika kalian mendapatinya lengah, bunuhlah dia." ''Amr berkata: aku keluar bersama temanku hingga kami sampai di lembah Ya''jaj. Kami menambat unta kami, dan temanku berkata kepadaku: "Wahai ''Amr, maukah engkau kita pergi ke Makkah, berthawaf di Baitullah tujuh kali, dan shalat dua rakaat?" Aku berkata: "[Aku lebih mengenal penduduk Makkah daripada engkau: apabila hari gelap, mereka memerciki halaman mereka, kemudian duduk di sana, dan [catatan edisi: tambahan ini dan yang serupa sesudahnya dari ath-Thabari 3:32]] aku lebih dikenal di Makkah daripada kuda belang." Ia menolak perkataanku. Maka kami pergi, sampai di Makkah, berthawaf tujuh kali, dan shalat dua rakaat. Ketika aku keluar, Mu''awiyah bin Abi Sufyan bertemu denganku, mengenaliku, dan berkata: "''Amr bin Umayyah! Aduhai duka!" Penduduk Makkah pun waspada terhadap kami dan berkata: "''Amr tidak datang untuk kebaikan." Pada masa jahiliah ''Amr adalah orang yang suka menyergap. Penduduk Makkah berhimpun dan berkumpul. ''Amr dan Salamah melarikan diri, dan mereka keluar mencari keduanya dan berlari di gunung.
+
+
+        ''Amr berkata: aku masuk ke sebuah gua dan bersembunyi dari mereka hingga pagi. Mereka bermalam mencari kami di gunung, dan Allah menyamarkan jalan Madinah atas mereka sehingga mereka tidak menemukannya.'
+  - kind: text
+    folded: false
+    page: 70
+    quran_refs: []
+    text_ar: 'فلما كان ضحوة الغد أقبل عثمان بن مالك بن عبيد الله التيمي يختلى لفرسه حشيشا فقلت لسلمة بن أسلم إذا أبصرنا أشعر بنا أهل مكة وقد انفضوا عنا فلم يزل يدنو من باب الغار حتى أشرف علينا، قال فخرجت اليه فطعنته طعنته تحت الثدي بخنجري فسقط وصاح فاجتمع أهل مكة فأقبلوا بعد تفرقهم [ورجعت الى مكاني فدخلت فيه] وقلت لصاحبي لا تتحرك، فأقبلوا حتى أتوه وقالوا من قتلك؟ قال عمرو بن أمية الضمريّ. فقال أبو سفيان قد علمنا أنه لم يأت لخير. ولم يستطع أن يخبرهم بمكاننا فإنه كان بآخر رمق فمات وشغلوا عن طلبنا بصاحبهم فحملوه فمكثنا ليلتين في مكاننا حتى [سكن عنا الطلب ثم] خرجنا [الى التنعيم] فقال صاحبي يا عمرو بن أمية هل لك في خبيب بن عدي ننزله؟ فقلت له: أين هو؟ قال هو ذاك مصلوب حوله الحرس. فقلت أمهلنى وتنح عنى فان خشيت شيئا فانح الى بعيرك فاقعد عليه فأت رسول الله ﷺ فأخبره الخبر ودعني فانى عالم بالمدينة. ثم استدرت عليه حتى وجدته فحملته على ظهري فما مشيت به إلا عشرين ذراعا حتى استيقظوا فخرجوا في أثرى فطرحت الخشبة فما أنسى وجيبها يعنى صوتها ثم أهلت عليه التراب برجلي فأخذت طريق الصفراء فأعيوا ورجعوا وكنت لا أدرى مع بقاء نفسي فانطلق صاحبي الى البعير فركبه وأتى النبي ﷺ فأخبره'
+    text:
+      fr: 'Le lendemain, dans la matinée, ʿUthmān ibn Mālik ibn ʿUbayd Allāh at-Taymī s''approcha, coupant de l''herbe pour son cheval. Je dis à Salama ibn Aslam : « S''il nous voit, il signalera notre présence aux gens de La Mecque, alors qu''ils se sont dispersés loin de nous. » Il ne cessa d''approcher de l''entrée de la grotte jusqu''à la surplomber. Il dit : je sortis vers lui et lui portai un coup sous la poitrine, de mon poignard. Il tomba et cria. Les gens de La Mecque se réunirent et vinrent, après s''être dispersés. [Je retournai à ma place et y entrai] et dis à mon compagnon : « Ne bouge pas. » Ils vinrent à lui et dirent : « Qui t''a tué ? » Il dit : « ʿAmr ibn Umayya aḍ-Ḍamrī. » Abū Sufyān dit : « Nous savions qu''il n''était pas venu pour un bien. » Il ne put leur indiquer notre place, car il était à son dernier souffle ; il mourut, et leur compagnon les occupa et les détourna de notre recherche. Ils l''emportèrent. Nous restâmes deux nuits à notre place, jusqu''à ce que [la poursuite se calmât, puis] nous sortîmes [vers at-Tanʿīm].
+
+
+        Mon compagnon dit : « Ô ʿAmr ibn Umayya, veux-tu que nous descendions Khubayb ibn ʿAdī ? » Je lui dis : « Où est-il ? » Il dit : « Le voilà, crucifié, des gardes autour de lui. » Je dis : « Laisse-moi faire et écarte-toi de moi. Si tu crains quelque chose, gagne ton chameau, monte dessus, va au Messager d''Allah ﷺ et informe-le de la chose. Laisse-moi, je connais Médine. » Puis je le contournai jusqu''à le trouver et le portai sur mon dos. Je n''avais fait avec lui que vingt coudées quand ils se réveillèrent et sortirent sur mes traces. Je jetai le bois, et je n''oublie pas sa chute, c''est-à-dire son bruit. Puis je versai sur lui la terre avec mon pied et pris la route d''aṣ-Ṣafrāʾ. Ils se lassèrent et s''en retournèrent. Je ne savais plus rien, tout en étant encore en vie. Mon compagnon alla au chameau, le monta, arriva chez le Prophète ﷺ et l''informa.'
+      en: 'The next day, in the forenoon, ''Uthman ibn Malik ibn ''Ubayd Allah at-Taymi came along, cutting grass for his horse. I said to Salama ibn Aslam: "If he sees us, he will make us known to the people of Mecca, when they have dispersed from us." He kept drawing near the mouth of the cave until he looked down on us. He said: I went out to him and gave him a stab below the breast with my dagger. He fell and cried out. The people of Mecca gathered and came, after they had scattered. [I went back to my place and entered it] and said to my companion: "Do not move." They came up to him and said: "Who killed you?" He said: "''Amr ibn Umayya ad-Damri." Abu Sufyan said: "We knew that he had not come for any good." He could not tell them our place, for he was at his last breath; he died, and they were taken up with their companion and kept from seeking us. They carried him away. We stayed two nights in our place until [the search for us calmed down, then] we went out [to at-Tan''im].
+
+
+        My companion said: "O ''Amr ibn Umayya, would you like us to take down Khubayb ibn ''Adi?" I said to him: "Where is he?" He said: "There he is, crucified, with guards around him." I said: "Give me time and move away from me. If you fear something, make for your camel, sit on it, go to the Messenger of Allah ﷺ and tell him the news. Leave me, for I know Medina." Then I went round to him until I found him and carried him on my back. I had walked with him only twenty cubits when they woke up and came out on my tracks. I threw down the wood, and I do not forget its thud, meaning its sound. Then I heaped the earth on him with my foot and took the road of as-Safra''. They grew weary and went back. I knew nothing, though I was still alive. My companion went off to the camel, rode it, came to the Prophet ﷺ and informed him.'
+      id: 'Keesokan harinya, pada waktu duha, ''Utsman bin Malik bin ''Ubaidullah at-Taimi datang memotong rumput untuk kudanya. Aku berkata kepada Salamah bin Aslam: "Jika ia melihat kita, ia akan memberitahukan kita kepada penduduk Makkah, padahal mereka telah bubar dari kita." Ia terus mendekati pintu gua hingga melihat kami dari atas. Ia berkata: aku keluar kepadanya dan menikamnya di bawah dada dengan belatiku. Ia jatuh dan berteriak. Penduduk Makkah berkumpul dan datang setelah berpencar. [Aku kembali ke tempatku dan masuk ke dalamnya] dan aku berkata kepada temanku: "Janganlah bergerak." Mereka datang kepadanya dan berkata: "Siapa yang membunuhmu?" Ia berkata: "''Amr bin Umayyah adh-Dhamri." Abu Sufyan berkata: "Kami telah tahu bahwa ia tidak datang untuk kebaikan." Ia tidak mampu memberitahukan tempat kami, karena ia pada napas terakhirnya; lalu ia mati, dan mereka disibukkan oleh teman mereka sehingga tidak mencari kami. Mereka membawanya. Kami tinggal dua malam di tempat kami hingga [pencarian terhadap kami mereda, kemudian] kami keluar [ke at-Tan''im].
+
+
+        Temanku berkata: "Wahai ''Amr bin Umayyah, maukah engkau kita menurunkan Khubaib bin ''Adi?" Aku berkata kepadanya: "Di mana ia?" Ia berkata: "Itu dia, disalib, di sekelilingnya para penjaga." Aku berkata: "Berilah aku waktu dan menjauhlah dariku. Jika engkau takut sesuatu, pergilah ke untamu, naikilah, datanglah kepada Rasulullah ﷺ, dan kabarkanlah beritanya. Biarkanlah aku, karena aku mengenal Madinah." Kemudian aku memutarinya hingga menemukannya dan memikulnya di punggungku. Baru dua puluh hasta aku berjalan dengannya, mereka terbangun dan keluar mengikuti jejakku. Aku melemparkan kayu itu, dan aku tidak lupa debamnya, yakni suaranya. Kemudian aku menimbunkan tanah atasnya dengan kakiku dan mengambil jalan ash-Shafra''. Mereka letih dan kembali. Aku tidak mengetahui apa-apa, padahal aku masih hidup. Temanku pergi ke unta itu, menaikinya, datang kepada Nabi ﷺ, dan memberitahunya.'
+  - kind: text
+    folded: false
+    page: 70
+    quran_refs: []
+    text_ar: 'وأقبلت حتى أشرفت على الغليل غليل ضجنان فدخلت في غار معي قوسى وأسهمي وخنجرى فبينما أنا فيه إذ أقبل رجل من بنى الديل بن بكر أعور طويل يسوق غنما ومعزى فدخل الغار وقال: من الرجل؟ فقلت رجل من بنى بكر فقال وأنا من بنى بكر ثم اتكأ ورفع عقيرته يتغنى ويقول: فلست بمسلم ما دمت حيا / ولست أدين دين المسلمينا فقلت في نفسي والله أنى لأرجو أن أقتلك. فلما نام قمت اليه فقتلته شر قتلة قتلها أحد قط ثم خرجت حتى هبطت فلما أسهلت في الطريق إذا رجلان بعثهما قريش يتجسسان الاخبار فقلت استأسرا فأبى أحدهما فرميته فقتلته فلما رأى ذلك الآخر استأسر فشددته وثاقا ثم أقبلت به الى النبي ﷺ فلما قدمت المدينة أتى صبيان الأنصار وهم يلعبون وسمعوا أشياخهم يقولون هذا عمرو فاشتد الصبيان الى النبي ﷺ فأخبروه وأتيته بالرجل قد ربطت إبهامه بوتر قوسى فلقد رأيت النبي ﷺ وهو يضحك ثم دعا لي بخير. وكان قدوم سلمة قبل قدوم عمرو بثلاثة أيام رواه البيهقي.'
+    text:
+      fr: 'Je m''en vins jusqu''à dominer al-Ghalīl, Ghalīl de Ḍajnān, et j''entrai dans une grotte, avec mon arc, mes flèches et mon poignard. Tandis que j''y étais, s''avança un homme des Banū ad-Dīl ibn Bakr, borgne et grand, poussant des moutons et des chèvres. Il entra dans la grotte et dit : « Qui est l''homme ? » Je dis : « Un homme des Banū Bakr. » Il dit : « Et moi, je suis des Banū Bakr. » Puis il s''allongea et éleva la voix en chantant :
+
+
+        Je ne serai pas musulman tant que je vivrai, / et je ne suivrai pas la religion des musulmans.
+
+
+        Je dis en moi-même : « Par Allah, j''espère bien te tuer ! » Quand il dormit, je me levai vers lui et le tuai de la pire mort dont on ait jamais tué quelqu''un. Puis je sortis et descendis. Quand je fus en plaine, sur la route, voici deux hommes que Quraysh avait envoyés pour épier les nouvelles. Je dis : « Rendez-vous ! » L''un d''eux refusa ; je tirai sur lui et le tuai. Quand l''autre vit cela, il se rendit. Je le liai solidement, puis l''amenai au Prophète ﷺ. Quand j''arrivai à Médine, des enfants des Ansar vinrent, en train de jouer. Ils entendirent leurs anciens dire : « C''est ʿAmr. » Les enfants coururent vers le Prophète ﷺ et l''informèrent. Je lui amenai l''homme, dont j''avais lié le pouce avec la corde de mon arc. Je vis le Prophète ﷺ rire, puis il invoqua le bien pour moi. L''arrivée de Salama eut lieu trois jours avant celle de ʿAmr. Al-Bayhaqī le rapporte.'
+      en: 'I came on until I overlooked al-Ghalil, Ghalil of Dajnan, and entered a cave, with me my bow, my arrows and my dagger. While I was in it, there came along a man of the Banu ad-Dil ibn Bakr, one-eyed and tall, driving sheep and goats. He entered the cave and said: "Who is the man?" I said: "A man of the Banu Bakr." He said: "And I am of the Banu Bakr." Then he lay back and raised his voice singing:
+
+
+        I will not be a Muslim as long as I live, / and I will not follow the religion of the Muslims.
+
+
+        I said to myself: "By Allah, I do hope to kill you!" When he slept, I got up to him and killed him with the worst killing by which anyone was ever killed. Then I went out and came down. When I was on level ground on the road, there were two men whom Quraysh had sent to spy out the news. I said: "Surrender!" One of them refused; I shot at him and killed him. When the other saw that, he surrendered. I bound him fast, then brought him to the Prophet ﷺ. When I reached Medina, some children of the Ansar came, who were playing. They heard their elders say: "This is ''Amr." The children ran to the Prophet ﷺ and told him. I brought him the man, whose thumb I had tied with the string of my bow. I saw the Prophet ﷺ laughing, then he invoked good for me. Salama''s arrival was three days before ''Amr''s arrival. Al-Bayhaqi reported it.'
+      id: 'Aku datang hingga melihat al-Ghalil dari atas, Ghalil Dhajnan, dan masuk ke sebuah gua, bersamaku busurku, anak-anak panahku, dan belatiku. Ketika aku di dalamnya, datanglah seorang laki-laki dari Bani ad-Dil bin Bakr, bermata satu dan tinggi, menggiring domba dan kambing. Ia masuk ke gua dan berkata: "Siapa laki-laki ini?" Aku berkata: "Seorang dari Bani Bakr." Ia berkata: "Aku pun dari Bani Bakr." Kemudian ia berbaring dan mengeraskan suaranya bernyanyi:
+
+
+        Aku tidak akan menjadi muslim selama aku hidup, / dan aku tidak akan menganut agama kaum muslimin.
+
+
+        Aku berkata dalam hatiku: "Demi Allah, sungguh aku berharap membunuhmu!" Ketika ia tidur, aku bangkit kepadanya dan membunuhnya dengan pembunuhan terburuk yang pernah dialami seseorang. Kemudian aku keluar dan turun. Ketika aku berada di tanah datar di jalan, ternyata ada dua orang yang diutus Quraisy untuk memata-matai berita. Aku berkata: "Menyerahlah!" Salah seorang menolak; aku memanahnya dan membunuhnya. Ketika yang lain melihat itu, ia menyerah. Aku mengikatnya erat, kemudian membawanya kepada Nabi ﷺ. Ketika aku tiba di Madinah, anak-anak Anshar datang, mereka sedang bermain. Mereka mendengar orang-orang tua mereka berkata: "Ini ''Amr." Anak-anak itu berlari kepada Nabi ﷺ dan memberitahunya. Aku membawa laki-laki itu kepadanya, ibu jarinya telah kuikat dengan tali busurku. Aku melihat Nabi ﷺ tertawa, kemudian beliau mendoakan kebaikan bagiku. Kedatangan Salamah terjadi tiga hari sebelum kedatangan ''Amr. Al-Baihaqi meriwayatkannya.'
+  - kind: chain
+    folded: true
+    page: 71
+    quran_refs: []
+    text_ar: وقد تقدم أن عمرا لما أهبط خبيبا لم ير له رمة ولا جسدا فلعله دفن مكان سقوطه والله أعلم. وهذه السرية انما استدركها ابن هشام على ابن إسحاق وساقها بنحو من سياق الواقدي لها لكن عنده أن رفيق عمرو بن أمية في هذه السرية جبار بن صخر. فالله أعلم ولله الحمد
+    text:
+      fr: On a vu plus haut que ʿAmr, quand il fit descendre Khubayb, n'en vit ni reste ni corps ; peut-être fut-il enterré à l'endroit de sa chute, et Allah sait mieux. Cette expédition, c'est Ibn Hishām qui l'a ajoutée à Ibn Isḥāq ; il l'a rapportée à peu près comme al-Wāqidī, mais chez lui le compagnon de ʿAmr ibn Umayya dans cette expédition est Jabbār ibn Ṣakhr. Allah sait mieux, et à Allah la louange.
+      en: It has preceded that 'Amr, when he brought Khubayb down, saw neither remains nor a body of his; perhaps he was buried at the place where he fell, and Allah knows best. This expedition was only added by Ibn Hisham to Ibn Ishaq; he related it much as al-Waqidi related it, but with him the companion of 'Amr ibn Umayya in this expedition is Jabbar ibn Sakhr. Allah knows best, and to Allah belongs praise.
+      id: Telah disebutkan bahwa 'Amr, ketika menurunkan Khubaib, tidak melihat sisa ataupun jasadnya; barangkali ia terkubur di tempat jatuhnya, dan Allah lebih mengetahui. Pasukan ini hanya ditambahkan oleh Ibnu Hisyam atas Ibnu Ishaq; ia membawakannya serupa dengan penuturan al-Waqidi, tetapi padanya teman 'Amr bin Umayyah dalam pasukan ini adalah Jabbar bin Shakhr. Allah lebih mengetahui, dan bagi Allah segala puji.
+  quiz:
+  - block: 0
+    question:
+      ar: من خرج مع عمرو بن أمية؟
+      fr: Qui partit avec ʿAmr ibn Umayya ?
+      en: Who went out with 'Amr ibn Umayya?
+      id: Siapa yang keluar bersama 'Amr bin Umayyah?
+    options:
+      ar:
+      - سلمة بن أسلم
+      - خبيب بن عدي
+      - أسيد بن حضير
+      - حرام بن ملحان
+      fr:
+      - Salama ibn Aslam
+      - Khubayb ibn ʿAdī
+      - Usayd ibn Ḥuḍayr
+      - Ḥarām ibn Milḥān
+      en:
+      - Salama ibn Aslam
+      - Khubayb ibn 'Adi
+      - Usayd ibn Hudayr
+      - Haram ibn Milhan
+      id:
+      - Salamah bin Aslam
+      - Khubaib bin 'Adi
+      - Usaid bin Hudhair
+      - Haram bin Milhan
+  - block: 0
+    question:
+      ar: من عرف عمرو بن أمية بمكة؟
+      fr: Qui reconnut ʿAmr ibn Umayya à La Mecque ?
+      en: Who recognised 'Amr ibn Umayya in Mecca?
+      id: Siapa yang mengenali 'Amr bin Umayyah di Makkah?
+    options:
+      ar:
+      - معاوية بن أبي سفيان
+      - أبو سفيان
+      - عثمان بن مالك
+      - عامر بن الطفيل
+      fr:
+      - Muʿāwiya ibn Abī Sufyān
+      - Abū Sufyān
+      - ʿUthmān ibn Mālik
+      - ʿĀmir ibn aṭ-Ṭufayl
+      en:
+      - Mu'awiya ibn Abi Sufyan
+      - Abu Sufyan
+      - '''Uthman ibn Malik'
+      - '''Amir ibn at-Tufayl'
+      id:
+      - Mu'awiyah bin Abi Sufyan
+      - Abu Sufyan
+      - '''Utsman bin Malik'
+      - '''Amir bin ath-Thufail'
+  - block: 1
+    question:
+      ar: من أنزل عمرو بن أمية من خشبته؟
+      fr: Qui ʿAmr ibn Umayya emporta-t-il de son bois ?
+      en: Whom did 'Amr ibn Umayya carry off from the wood?
+      id: Siapa yang dibawa 'Amr bin Umayyah dari kayu salibnya?
+    options:
+      ar:
+      - خبيب بن عدي
+      - زيد بن الدثنة
+      - عاصم بن ثابت
+      - عبد الله بن طارق
+      fr:
+      - Khubayb ibn ʿAdī
+      - Zayd ibn ad-Dathina
+      - ʿĀṣim ibn Thābit
+      - ʿAbd Allāh ibn Ṭāriq
+      en:
+      - Khubayb ibn 'Adi
+      - Zayd ibn ad-Dathina
+      - '''Asim ibn Thabit'
+      - '''Abd Allah ibn Tariq'
+      id:
+      - Khubaib bin 'Adi
+      - Zaid bin ad-Datsinah
+      - '''Ashim bin Tsabit'
+      - '''Abdullah bin Thariq'
+- id: maouna.03
+  title:
+    ar: القراء
+    fr: Les récitateurs
+    en: The reciters
+    id: Para qari
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 71
+    quran_refs: []
+    text_ar: §سرية بئر معونة§ وقد كانت في صفر منها وأغرب مكحول رحمه الله حيث قال انها كانت بعد الخندق. قال البخاري حدثنا أبو معمر حدثنا عبد الوارث حدثنا عبد العزيز عن أنس بن مالك قال بعث رسول الله ﷺ سبعين رجلا لحاجة يقال لهم القراء فعرض لهم حيّان من بنى سليم رعل وذكوان عند بئر يقال لها بئر معونة فقال القوم والله ما إياكم أردنا وانما نحن مجتازون في حاجة للنّبيّ ﷺ فقتلوهم فدعا النبي ﷺ عليهم شهرا في صلاة الغداة وذاك بدء القنوت وما كنا نقنت. ورواه مسلم من حديث حماد بن سلمة عن ثابت عن أنس بنحوه.
+    text:
+      fr: '§L''expédition de Biʾr Maʿūna§
+
+
+        Elle eut lieu en ṣafar de cette année. Makḥūl, qu''Allah lui fasse miséricorde, a tenu un propos singulier en disant qu''elle eut lieu après le Fossé.
+
+
+        Al-Bukhārī rapporte, avec sa chaîne, d''Anas ibn Mālik, qui dit : le Messager d''Allah ﷺ envoya pour une affaire soixante-dix hommes qu''on appelait les récitateurs. Deux clans des Banū Sulaym, Riʿl et Dhakwān, se dressèrent devant eux près d''un puits appelé Biʾr Maʿūna. Les gens dirent : « Par Allah, ce n''est pas vous que nous voulons ; nous ne faisons que passer, pour une affaire du Prophète ﷺ. » Ils les tuèrent. Le Prophète ﷺ invoqua contre eux pendant un mois, dans la prière du matin. Ce fut le début du qunūt, et nous ne faisions pas le qunūt auparavant. Muslim le rapporte de façon semblable, d''Anas.'
+      en: '§The expedition of Bi''r Ma''una§
+
+
+        It was in Safar of this year. Makhul, may Allah have mercy on him, said something strange when he said that it was after the Trench.
+
+
+        Al-Bukhari reported, with his chain, from Anas ibn Malik, who said: the Messenger of Allah ﷺ sent seventy men, called the reciters, on some business. Two clans of the Banu Sulaym, Ri''l and Dhakwan, confronted them at a well called Bi''r Ma''una. The men said: "By Allah, it is not you that we want; we are only passing through on some business of the Prophet ﷺ." They killed them. The Prophet ﷺ invoked against them for a month in the morning prayer. That was the beginning of the qunut, and we did not use to make qunut. Muslim reported something like it from Anas.'
+      id: '§Pasukan Bi''r Ma''unah§
+
+
+        Itu terjadi pada bulan Shafar tahun itu. Makhul, semoga Allah merahmatinya, mengatakan hal yang ganjil ketika berkata bahwa itu terjadi setelah Khandaq.
+
+
+        Al-Bukhari meriwayatkan, dengan sanadnya, dari Anas bin Malik, yang berkata: Rasulullah ﷺ mengutus tujuh puluh orang untuk suatu keperluan, yang disebut para qari. Dua kabilah dari Bani Sulaim, Ri''l dan Dzakwan, menghadang mereka di sebuah sumur yang disebut Bi''r Ma''unah. Orang-orang itu berkata: "Demi Allah, bukan kalian yang kami tuju; kami hanya lewat untuk suatu keperluan Nabi ﷺ." Mereka membunuh orang-orang itu. Nabi ﷺ mendoakan keburukan atas mereka selama sebulan dalam shalat subuh. Itulah awal qunut, dan sebelumnya kami tidak berqunut. Muslim meriwayatkan yang serupa dari Anas.'
+  - kind: text
+    folded: false
+    page: 71
+    quran_refs: []
+    text_ar: ثم قال البخاري حدثنا عبد الأعلى بن حماد حدثنا يزيد بن زريع حدثنا سعيد عن قتادة عن أنس بن مالك ان رعلا وذكوان وعصيّة وبنى لحيان استمدوا رسول الله ﷺ على عدو فأمدهم بسبعين من الأنصار كنا نسميهم القراء في زمانهم كانوا يحتطبون بالنهار ويصلون بالليل حتى إذا كانوا ببئر معونة قتلوهم وغدروا بهم فبلغ النبي ﷺ فقنت شهرا يدعو في الصبح على احياء من العرب على رعل وذكوان وعصيّة وبنى لحيان قال أنس فقرأنا فيهم قرآنا ثم ان ذلك رفع «بلغوا عنا قومنا أنّا قد لقينا ربنا فرضى عنا وأرضانا»
+    text:
+      fr: 'Puis al-Bukhārī rapporte, avec sa chaîne, d''Anas ibn Mālik : Riʿl, Dhakwān, ʿUṣayya et les Banū Liḥyān demandèrent au Messager d''Allah ﷺ du renfort contre un ennemi. Il leur envoya en renfort soixante-dix Ansar, que nous appelions les récitateurs en leur temps. Ils ramassaient du bois le jour et priaient la nuit. Quand ils furent à Biʾr Maʿūna, ces gens les tuèrent et les trahirent. Cela parvint au Prophète ﷺ, qui fit le qunūt pendant un mois, invoquant dans la prière du matin contre des clans des Arabes : Riʿl, Dhakwān, ʿUṣayya et les Banū Liḥyān. Anas dit : nous avons récité à leur sujet un Coran, puis cela fut élevé : « Transmettez à notre peuple, de notre part, que nous avons rencontré notre Seigneur ; Il a été satisfait de nous et nous a satisfaits. »'
+      en: 'Then al-Bukhari reported, with his chain, from Anas ibn Malik: Ri''l, Dhakwan, ''Usayya and the Banu Lihyan asked the Messenger of Allah ﷺ for reinforcement against an enemy. He reinforced them with seventy of the Ansar, whom we used to call the reciters in their time. They gathered firewood by day and prayed by night. When they were at Bi''r Ma''una, those people killed them and betrayed them. That reached the Prophet ﷺ, and he made qunut for a month, invoking in the morning prayer against clans of the Arabs: against Ri''l, Dhakwan, ''Usayya and the Banu Lihyan. Anas said: we recited a Qur''an about them, then that was lifted: "Convey from us to our people that we have met our Lord, and He was pleased with us and has pleased us."'
+      id: 'Kemudian al-Bukhari meriwayatkan, dengan sanadnya, dari Anas bin Malik: Ri''l, Dzakwan, ''Ushayyah, dan Bani Lihyan meminta bala bantuan kepada Rasulullah ﷺ menghadapi musuh. Beliau membantu mereka dengan tujuh puluh orang Anshar yang kami sebut para qari pada zaman mereka. Mereka mengumpulkan kayu bakar pada siang hari dan shalat pada malam hari. Ketika mereka berada di Bi''r Ma''unah, kaum itu membunuh dan mengkhianati mereka. Hal itu sampai kepada Nabi ﷺ, lalu beliau berqunut selama sebulan, mendoakan keburukan dalam shalat subuh atas beberapa kabilah Arab: Ri''l, Dzakwan, ''Ushayyah, dan Bani Lihyan. Anas berkata: kami pernah membaca suatu Al-Qur''an tentang mereka, kemudian itu diangkat: "Sampaikanlah dari kami kepada kaum kami bahwa kami telah bertemu Tuhan kami, lalu Dia rida kepada kami dan menjadikan kami rida."'
+  quiz:
+  - block: 0
+    question:
+      ar: كم كان عدد القراء في رواية البخاري؟
+      fr: Combien étaient les récitateurs, selon al-Bukhārī ?
+      en: How many were the reciters, according to al-Bukhari?
+      id: Berapa jumlah para qari menurut riwayat al-Bukhari?
+    options:
+      ar:
+      - سبعون
+      - عشرة
+      - ثلاثمائة
+      - ستة
+      fr:
+      - Soixante-dix
+      - Dix
+      - Trois cents
+      - Six
+      en:
+      - Seventy
+      - Ten
+      - Three hundred
+      - Six
+      id:
+      - Tujuh puluh
+      - Sepuluh
+      - Tiga ratus
+      - Enam
+  - block: 1
+    question:
+      ar: كيف كان القراء يقضون نهارهم وليلهم؟
+      fr: Que faisaient les récitateurs le jour et la nuit ?
+      en: What did the reciters do by day and by night?
+      id: Apa yang dilakukan para qari pada siang dan malam hari?
+    options:
+      ar:
+      - يحتطبون بالنهار ويصلون بالليل
+      - يتاجرون ويسافرون
+      - يرعون الغنم وينامون
+      - يحرسون المدينة
+      fr:
+      - Ils ramassaient du bois et priaient
+      - Ils commerçaient et voyageaient
+      - Ils gardaient les moutons et dormaient
+      - Ils gardaient Médine
+      en:
+      - They gathered firewood and prayed
+      - They traded and travelled
+      - They herded sheep and slept
+      - They guarded Medina
+      id:
+      - Mengumpulkan kayu bakar dan shalat
+      - Berdagang dan bepergian
+      - Menggembala kambing dan tidur
+      - Menjaga Madinah
+  - block: 1
+    question:
+      ar: كم قنت النبي ﷺ يدعو على من قتلهم؟
+      fr: Combien de temps le Prophète ﷺ fit-il le qunūt contre leurs meurtriers ?
+      en: How long did the Prophet ﷺ make qunut against their killers?
+      id: Berapa lama Nabi ﷺ berqunut mendoakan keburukan atas pembunuh mereka?
+    options:
+      ar:
+      - شهرا
+      - يوما
+      - سنة
+      - أسبوعا
+      fr:
+      - Un mois
+      - Un jour
+      - Un an
+      - Une semaine
+      en:
+      - A month
+      - A day
+      - A year
+      - A week
+      id:
+      - Sebulan
+      - Sehari
+      - Setahun
+      - Seminggu
+- id: maouna.04
+  title:
+    ar: فزت ورب الكعبة
+    fr: « J'ai gagné, par le Seigneur de la Kaʿba ! »
+    en: '"I have won, by the Lord of the Ka''ba!"'
+    id: '"Aku menang, demi Tuhan Ka''bah!"'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 71
+    quran_refs: []
+    text_ar: 'ثم قال البخاري حدثنا موسى بن إسماعيل حدثنا همام عن إسحاق بن عبد الله بن أبى طلحة حدثني أنس ابن مالك ان النبي ﷺ بعث حراما (أخا لأم سليم) في سبعين راكبا وكان رئيس المشركين عامر ابن الطفيل خير رسول الله ﷺ بين ثلاث خصال فقال يكون لك أهل السهل ولى أهل المدر أو أكون خليفتك أو أغزوك بأهل غطفان بألف وألف فطعن عامر في بيت أم فلان فقال غدّة كغدة البكر في بيت امرأة من آل فلان، ائتوني بفرسي فمات على ظهر فرسه فانطلق حرام أخو أم سليم وهو رجل أعرج ورجل من بنى فلان فقال كونا قريبا حتى آتيهم فان آمنونى كنتم قريبا وان قتلوني أتيتم أصحابكم فقال أتؤمنونى حتى أبلغ رسالة رسول الله ﷺ فجعل يحدثهم وأومئوا الى رجل فأتاه من خلفه فطعنه قال همام أحسبه حتى أنفذه بالرمح فقال الله أكبر فزت ورب الكعبة فلحق الرجل فقتلوا كلهم غير الأعرج وكان في رأس جبل فأنزل الله علينا ثم كان من المنسوخ «انا لقد لقينا ربنا فرضى عنا وأرضانا» فدعا النبي ﷺ ثلاثين صباحا على رعل وذكوان وبنى لحيان وعصية الذين عصوا الله ورسوله. وقال البخاري: حدثنا حبّان حدثنا عبد الله أخبرنى معمر حدثني ثمامة بن عبد الله بن أنس انه سمع أنس بن مالك يقول لما طعن حرام بن ملحان - وكان خاله - يوم بئر معونة قال بالدم هكذا فنضحه على وجهه ورأسه وقال فزت ورب الكعبة.'
+    text:
+      fr: 'Puis al-Bukhārī rapporte, avec sa chaîne, d''Anas ibn Mālik, que le Prophète ﷺ envoya Ḥarām (un frère d''Umm Sulaym) avec soixante-dix cavaliers. Le chef des polythéistes était ʿĀmir ibn aṭ-Ṭufayl. Il avait donné au Messager d''Allah ﷺ le choix entre trois choses. Il avait dit : « À toi les gens de la plaine, et à moi les gens des maisons de terre ; ou bien je serai ton successeur ; ou bien je t''attaquerai avec les gens de Ghaṭafān, avec mille et mille. » ʿĀmir fut atteint de la peste dans la maison d''Umm Untel. Il dit : « Une tumeur comme celle du jeune chameau, dans la maison d''une femme des Untel ! Amenez-moi mon cheval ! » Et il mourut sur le dos de son cheval.
+
+
+        Ḥarām, le frère d''Umm Sulaym, partit, et c''était un homme boiteux, ainsi qu''un homme des Banū Untel. Il dit : « Restez tous deux près, jusqu''à ce que j''aille à eux. S''ils me donnent la sûreté, vous serez près ; et s''ils me tuent, vous irez à vos compagnons. » Il dit : « Me donnez-vous la sûreté pour que je transmette le message du Messager d''Allah ﷺ ? » Il se mit à leur parler. Ils firent signe à un homme, qui vint à lui par derrière et le frappa. Hammām dit : « Je pense : jusqu''à le transpercer de la lance. » Il dit : « Allah est le plus grand ! J''ai gagné, par le Seigneur de la Kaʿba ! » L''homme fut rejoint, et ils furent tous tués, sauf le boiteux, qui était au sommet d''une montagne. Allah fit descendre sur nous, puis cela fut parmi l''abrogé : « Nous avons rencontré notre Seigneur ; Il a été satisfait de nous et nous a satisfaits. » Le Prophète ﷺ invoqua pendant trente matins contre Riʿl, Dhakwān, les Banū Liḥyān et ʿUṣayya, qui désobéirent à Allah et à Son Messager.
+
+
+        Al-Bukhārī rapporte aussi, avec sa chaîne, d''Anas ibn Mālik, qui disait : quand Ḥarām ibn Milḥān, qui était son oncle maternel, fut frappé le jour de Biʾr Maʿūna, il fit ainsi avec le sang : il s''en aspergea le visage et la tête et dit : « J''ai gagné, par le Seigneur de la Kaʿba ! »'
+      en: 'Then al-Bukhari reported, with his chain, from Anas ibn Malik, that the Prophet ﷺ sent Haram (a brother of Umm Sulaym) with seventy riders. The chief of the polytheists was ''Amir ibn at-Tufayl. He had given the Messenger of Allah ﷺ a choice between three things. He had said: "You will have the people of the plain, and I the people of the clay houses; or I will be your successor; or I will attack you with the people of Ghatafan, with a thousand and a thousand." ''Amir was struck by the plague in the house of Umm So-and-so. He said: "A swelling like that of the young camel, in the house of a woman of the family of So-and-so! Bring me my horse!" And he died on the back of his horse.
+
+
+        Haram, the brother of Umm Sulaym, set out, and he was a lame man, and a man of the Banu So-and-so. He said: "Stay close, you two, until I go to them. If they give me safety, you will be close; and if they kill me, you will go to your companions." He said: "Will you give me safety so that I may deliver the message of the Messenger of Allah ﷺ?" He began speaking to them. They signalled to a man, who came to him from behind and stabbed him. Hammam said: "I think: until he ran him through with the spear." He said: "Allah is the greatest! I have won, by the Lord of the Ka''ba!" The man was overtaken, and they were all killed except the lame one, who was at the top of a mountain. Allah sent down upon us, then it was among what was abrogated: "We have met our Lord, and He was pleased with us and has pleased us." The Prophet ﷺ invoked for thirty mornings against Ri''l, Dhakwan, the Banu Lihyan and ''Usayya, who disobeyed Allah and His Messenger.
+
+
+        Al-Bukhari also reported, with his chain, from Anas ibn Malik, who said: when Haram ibn Milhan, who was his maternal uncle, was stabbed on the day of Bi''r Ma''una, he did like this with the blood: he sprinkled it on his face and head and said: "I have won, by the Lord of the Ka''ba!"'
+      id: 'Kemudian al-Bukhari meriwayatkan, dengan sanadnya, dari Anas bin Malik, bahwa Nabi ﷺ mengutus Haram (seorang saudara Ummu Sulaim) bersama tujuh puluh penunggang. Pemimpin kaum musyrik adalah ''Amir bin ath-Thufail. Ia telah memberi Rasulullah ﷺ pilihan antara tiga hal. Ia berkata: "Bagimu penduduk dataran dan bagiku penduduk rumah-rumah tanah; atau aku menjadi penggantimu; atau aku memerangimu dengan orang-orang Ghathafan, dengan seribu dan seribu." ''Amir terkena wabah di rumah Ummu Fulan. Ia berkata: "Bengkak seperti bengkak unta muda, di rumah seorang perempuan dari keluarga Fulan! Bawakan kepadaku kudaku!" Lalu ia mati di atas punggung kudanya.
+
+
+        Haram, saudara Ummu Sulaim, berangkat, dan ia seorang yang pincang, beserta seorang laki-laki dari Bani Fulan. Ia berkata: "Tetaplah kalian berdua dekat hingga aku mendatangi mereka. Jika mereka memberiku keamanan, kalian sudah dekat; dan jika mereka membunuhku, kalian datangilah teman-teman kalian." Ia berkata: "Apakah kalian memberiku keamanan agar aku menyampaikan risalah Rasulullah ﷺ?" Ia mulai berbicara kepada mereka. Mereka memberi isyarat kepada seorang laki-laki, yang datang dari belakangnya dan menikamnya. Hammam berkata: "Aku kira: hingga menembusnya dengan tombak." Ia berkata: "Allah Mahabesar! Aku menang, demi Tuhan Ka''bah!" Laki-laki itu disusul, dan mereka semua terbunuh kecuali yang pincang, yang berada di puncak gunung. Allah menurunkan atas kami, kemudian itu termasuk yang dimansukh: "Kami telah bertemu Tuhan kami, lalu Dia rida kepada kami dan menjadikan kami rida." Nabi ﷺ mendoakan keburukan selama tiga puluh pagi atas Ri''l, Dzakwan, Bani Lihyan, dan ''Ushayyah yang durhaka kepada Allah dan Rasul-Nya.
+
+
+        Al-Bukhari juga meriwayatkan, dengan sanadnya, dari Anas bin Malik, yang berkata: ketika Haram bin Milhan, yaitu paman dari pihak ibunya, ditikam pada hari Bi''r Ma''unah, ia berbuat begini dengan darah: ia memercikkannya ke wajah dan kepalanya dan berkata: "Aku menang, demi Tuhan Ka''bah!"'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا قال حرام لما طعن؟
+      fr: Que dit Ḥarām quand il fut frappé ?
+      en: What did Haram say when he was stabbed?
+      id: Apa kata Haram ketika ditikam?
+    options:
+      ar:
+      - فزت ورب الكعبة
+      - هذا أول الغدر
+      - دمي دمي
+      - إني راجع
+      fr:
+      - « J'ai gagné, par le Seigneur de la Kaʿba ! »
+      - « Voici la première traîtrise. »
+      - « Mon sang, mon sang ! »
+      - « Je m'en retourne. »
+      en:
+      - '"I have won, by the Lord of the Ka''ba!"'
+      - '"This is the first treachery."'
+      - '"My blood, my blood!"'
+      - '"I am going back."'
+      id:
+      - '"Aku menang, demi Tuhan Ka''bah!"'
+      - '"Ini pengkhianatan pertama."'
+      - '"Darahku, darahku!"'
+      - '"Aku kembali."'
+  - block: 0
+    question:
+      ar: من كان رئيس المشركين؟
+      fr: Qui était le chef des polythéistes ?
+      en: Who was the chief of the polytheists?
+      id: Siapa pemimpin kaum musyrik?
+    options:
+      ar:
+      - عامر بن الطفيل
+      - أبو براء
+      - أبو سفيان
+      - جبار بن سلمى
+      fr:
+      - ʿĀmir ibn aṭ-Ṭufayl
+      - Abū Barāʾ
+      - Abū Sufyān
+      - Jabbār ibn Sulmā
+      en:
+      - '''Amir ibn at-Tufayl'
+      - Abu Bara'
+      - Abu Sufyan
+      - Jabbar ibn Sulma
+      id:
+      - '''Amir bin ath-Thufail'
+      - Abu Bara'
+      - Abu Sufyan
+      - Jabbar bin Sulma
+  - block: 0
+    question:
+      ar: من نجا منهم في هذه الرواية؟
+      fr: Qui en réchappa, dans ce récit ?
+      en: Who escaped, in this account?
+      id: Siapa yang selamat dalam riwayat ini?
+    options:
+      ar:
+      - الأعرج
+      - حرام
+      - أنس
+      - همام
+      fr:
+      - Le boiteux
+      - Ḥarām
+      - Anas
+      - Hammām
+      en:
+      - The lame man
+      - Haram
+      - Anas
+      - Hammam
+      id:
+      - Orang yang pincang
+      - Haram
+      - Anas
+      - Hammam
+- id: maouna.05
+  title:
+    ar: عامر بن فهيرة
+    fr: ʿĀmir ibn Fuhayra
+    en: '''Amir ibn Fuhayra'
+    id: '''Amir bin Fuhairah'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 72
+    quran_refs: []
+    text_ar: 'وروى البخاري عن عبيد بن إسماعيل عن أبى أسامة عن هشام بن عروة أخبرنى أبى قال لما قتل الذين ببئر معونة وأسر عمرو بن أمية الضمريّ قال له عامر بن الطفيل من هذا وأشار الى قتيل فقال له عمرو بن أمية هذا عامر بن فهيرة قال لقد رأيته بعد ما قتل رفع الى السماء حتى انى لأنظر الى السماء بينه وبين الأرض ثم وضع فأتى النبي ﷺ خبرهم فنعاهم فقال: ان أصحابكم قد أصيبوا وانهم قد سألوا ربهم فقالوا ربنا أخبر عنا إخواننا بما رضينا عنك ورضيت عنا. فأخبرهم عنهم وأصيب يومئذ فيهم عروة بن أسماء بن الصلت فسمى عروة به ومنذر بن عمرو وسمى به منذر.'
+    text:
+      fr: 'Al-Bukhārī rapporte, avec sa chaîne, de Hishām ibn ʿUrwa, de son père, qui dit : quand ceux de Biʾr Maʿūna furent tués et que ʿAmr ibn Umayya aḍ-Ḍamrī fut fait captif, ʿĀmir ibn aṭ-Ṭufayl lui dit, en montrant un tué : « Qui est celui-ci ? » ʿAmr ibn Umayya lui dit : « C''est ʿĀmir ibn Fuhayra. » Il dit : « Je l''ai vu, après qu''il eut été tué, élevé vers le ciel, au point que je regardais le ciel entre lui et la terre ; puis il fut déposé. » La nouvelle parvint au Prophète ﷺ, qui annonça leur mort et dit : « Vos compagnons ont été frappés, et ils ont interrogé leur Seigneur et dit : notre Seigneur, informe nos frères, à notre sujet, que nous sommes satisfaits de Toi et que Tu es satisfait de nous. » Et Il les informa à leur sujet. Ce jour-là furent frappés, parmi eux, ʿUrwa ibn Asmāʾ ibn aṣ-Ṣalt, d''après qui ʿUrwa fut nommé, et Mundhir ibn ʿAmr, d''après qui Mundhir fut nommé.'
+      en: 'Al-Bukhari reported, with his chain, from Hisham ibn ''Urwa, from his father, who said: when those at Bi''r Ma''una were killed and ''Amr ibn Umayya ad-Damri was taken captive, ''Amir ibn at-Tufayl said to him, pointing to one of the slain: "Who is this?" ''Amr ibn Umayya said to him: "This is ''Amir ibn Fuhayra." He said: "I saw him, after he was killed, raised to the sky, so that I was looking at the sky between him and the earth; then he was set down." The news of them came to the Prophet ﷺ, and he announced their death and said: "Your companions have been struck, and they have asked their Lord and said: our Lord, inform our brothers about us, that we are pleased with You and You are pleased with us." So He informed them about them. Among them that day were struck ''Urwa ibn Asma'' ibn as-Salt, after whom ''Urwa was named, and Mundhir ibn ''Amr, after whom Mundhir was named.'
+      id: 'Al-Bukhari meriwayatkan, dengan sanadnya, dari Hisyam bin ''Urwah, dari ayahnya, yang berkata: ketika orang-orang di Bi''r Ma''unah dibunuh dan ''Amr bin Umayyah adh-Dhamri ditawan, ''Amir bin ath-Thufail berkata kepadanya sambil menunjuk seorang yang terbunuh: "Siapa ini?" ''Amr bin Umayyah berkata kepadanya: "Ini ''Amir bin Fuhairah." Ia berkata: "Sungguh aku melihatnya, setelah ia terbunuh, diangkat ke langit, hingga aku melihat langit di antara dia dan bumi; kemudian ia diletakkan." Berita mereka sampai kepada Nabi ﷺ, lalu beliau mengumumkan kematian mereka dan berkata: "Sahabat-sahabat kalian telah gugur, dan mereka telah memohon kepada Tuhan mereka dan berkata: Tuhan kami, kabarkanlah tentang kami kepada saudara-saudara kami bahwa kami rida kepada-Mu dan Engkau rida kepada kami." Maka Dia mengabarkan kepada mereka tentang mereka. Pada hari itu gugur di antara mereka ''Urwah bin Asma'' bin ash-Shalt, yang dengannya ''Urwah dinamai, dan Mundzir bin ''Amr, yang dengannya Mundzir dinamai.'
+  - kind: chain
+    folded: true
+    page: 72
+    quran_refs: []
+    text_ar: هكذا وقع في رواية البخاري مرسلا عن عروة وقد رواه البيهقي من حديث يحيى بن سعيد عن أبى أسامة عن هشام عن أبيه عن عائشة فساق من حديث الهجرة وأدرج في آخره ما ذكره البخاري هاهنا فالله أعلم.
+    text:
+      fr: 'C''est ainsi que cela se trouve dans la version d''al-Bukhārī, sans Compagnon dans la chaîne, de ʿUrwa. Al-Bayhaqī l''a rapporté, avec sa chaîne, de ʿĀʾisha : il a donné une partie du hadith de l''émigration et a inséré à la fin ce qu''al-Bukhārī a mentionné ici, et Allah sait mieux.'
+      en: 'So it occurs in the version of al-Bukhari, without a Companion in the chain, from ''Urwa. Al-Bayhaqi reported it, with his chain, from ''A''isha: he gave some of the hadith of the emigration and inserted at its end what al-Bukhari mentioned here, and Allah knows best.'
+      id: 'Demikianlah terdapat dalam riwayat al-Bukhari, secara mursal, dari ''Urwah. Al-Baihaqi meriwayatkannya, dengan sanadnya, dari ''A''isyah: ia membawakan sebagian hadis hijrah dan menyisipkan pada akhirnya apa yang disebutkan al-Bukhari di sini, dan Allah lebih mengetahui.'
+  - kind: text
+    folded: false
+    page: 72
+    quran_refs: []
+    text_ar: 'وروى الواقدي عن مصعب بن ثابت عن أبى الأسود وعن عروة فذكر القصة وشأن عامر ابن فهيرة واخبار عامر بن الطفيل انه رفع الى السماء وذكر ان الّذي قتله جبار بن سلمى الكلابي قال ولما طعنه بالرمح قال فزت ورب الكعبة ثم سأل جبار بعد ذلك: ما معنى قوله فزت قالوا يعنى بالجنة فقال صدق والله ثم أسلم جبار بعد ذلك لذلك. وفي مغازي موسى بن عقبة عن عروة انه قال لم يوجد جسد عامر بن فهيرة يرون ان الملائكة وارته'
+    text:
+      fr: 'Al-Wāqidī rapporte, avec sa chaîne, de ʿUrwa, et il a mentionné l''histoire, le cas de ʿĀmir ibn Fuhayra et le récit de ʿĀmir ibn aṭ-Ṭufayl, qu''il fut élevé vers le ciel. Il a mentionné que celui qui le tua est Jabbār ibn Sulmā al-Kilābī. Il dit : quand il le frappa de la lance, il dit : « J''ai gagné, par le Seigneur de la Kaʿba ! » Puis Jabbār demanda, après cela : « Que signifie sa parole : j''ai gagné ? » On dit : « Il veut dire : le jardin. » Il dit : « Il a dit vrai, par Allah ! » Puis Jabbār embrassa l''islam après cela, à cause de cela. Dans les Maghāzī de Mūsā ibn ʿUqba, ʿUrwa dit : « On ne trouva pas le corps de ʿĀmir ibn Fuhayra ; ils pensent que les anges l''ont enseveli. »'
+      en: 'Al-Waqidi reported, with his chain, from ''Urwa, and mentioned the story, the matter of ''Amir ibn Fuhayra and the report of ''Amir ibn at-Tufayl that he was raised to the sky. He mentioned that the one who killed him is Jabbar ibn Sulma al-Kilabi. He said: when he stabbed him with the spear, he said: "I have won, by the Lord of the Ka''ba!" Then Jabbar asked after that: "What is the meaning of his words: I have won?" They said: "He means the garden." He said: "He spoke the truth, by Allah!" Then Jabbar accepted Islam after that, because of that. In the Maghazi of Musa ibn ''Uqba, ''Urwa said: "The body of ''Amir ibn Fuhayra was not found; they think that the angels buried it."'
+      id: 'Al-Waqidi meriwayatkan, dengan sanadnya, dari ''Urwah, lalu menyebutkan kisah itu, perihal ''Amir bin Fuhairah, dan kabar ''Amir bin ath-Thufail bahwa ia diangkat ke langit. Ia menyebutkan bahwa yang membunuhnya adalah Jabbar bin Sulma al-Kilabi. Ia berkata: ketika ia menikamnya dengan tombak, ia berkata: "Aku menang, demi Tuhan Ka''bah!" Kemudian Jabbar bertanya sesudah itu: "Apa arti ucapannya: aku menang?" Mereka berkata: "Maksudnya surga." Ia berkata: "Ia benar, demi Allah!" Kemudian Jabbar masuk Islam sesudah itu karena hal itu. Dalam Maghazi Musa bin ''Uqbah, ''Urwah berkata: "Jasad ''Amir bin Fuhairah tidak ditemukan; mereka berpendapat bahwa para malaikat menguburkannya."'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا رأى عامر بن الطفيل من أمر عامر بن فهيرة؟
+      fr: Que vit ʿĀmir ibn aṭ-Ṭufayl au sujet de ʿĀmir ibn Fuhayra ?
+      en: What did 'Amir ibn at-Tufayl see concerning 'Amir ibn Fuhayra?
+      id: Apa yang dilihat 'Amir bin ath-Thufail tentang 'Amir bin Fuhairah?
+    options:
+      ar:
+      - رفع إلى السماء بعد قتله
+      - حمته الدبر
+      - حمله السيل
+      - نزل عليه مطر
+      fr:
+      - Il fut élevé vers le ciel après sa mort
+      - Les guêpes le protégèrent
+      - Le torrent l'emporta
+      - Une pluie tomba sur lui
+      en:
+      - He was raised to the sky after being killed
+      - The wasps protected him
+      - The torrent carried him off
+      - Rain fell on him
+      id:
+      - Ia diangkat ke langit setelah terbunuh
+      - Tawon melindunginya
+      - Banjir membawanya
+      - Hujan turun atasnya
+  - block: 0
+    question:
+      ar: ماذا سأل القتلى ربهم أن يخبر به إخوانهم؟
+      fr: Que demandèrent les tués à leur Seigneur d'apprendre à leurs frères ?
+      en: What did the slain ask their Lord to tell their brothers?
+      id: Apa yang diminta orang-orang yang gugur agar dikabarkan kepada saudara mereka?
+    options:
+      ar:
+      - أنهم رضوا عنه ورضي عنهم
+      - أن يأخذوا بثأرهم
+      - أن يقضوا ديونهم
+      - أن يدفنوهم بالمدينة
+      fr:
+      - Qu'ils étaient satisfaits de Lui, et Lui d'eux
+      - De les venger
+      - De payer leurs dettes
+      - De les enterrer à Médine
+      en:
+      - That they were pleased with Him, and He with them
+      - To avenge them
+      - To pay their debts
+      - To bury them in Medina
+      id:
+      - Bahwa mereka rida kepada-Nya dan Dia rida kepada mereka
+      - Agar membalaskan mereka
+      - Agar membayar utang mereka
+      - Agar menguburkan mereka di Madinah
+  - block: 2
+    question:
+      ar: لماذا أسلم جبار بن سلمى؟
+      fr: Pourquoi Jabbār ibn Sulmā embrassa-t-il l'islam ?
+      en: Why did Jabbar ibn Sulma accept Islam?
+      id: Mengapa Jabbar bin Sulma masuk Islam?
+    options:
+      ar:
+      - لما عرف معنى قوله فزت
+      - لأنه أسر
+      - لما رأى الملائكة
+      - لأن أبا براء أمره
+      fr:
+      - Quand il comprit le sens de « j'ai gagné »
+      - Parce qu'il fut capturé
+      - Quand il vit les anges
+      - Parce qu'Abū Barāʾ le lui ordonna
+      en:
+      - When he learned the meaning of "I have won"
+      - Because he was captured
+      - When he saw the angels
+      - Because Abu Bara' ordered him
+      id:
+      - Ketika mengetahui arti ucapan "aku menang"
+      - Karena ia ditawan
+      - Ketika melihat malaikat
+      - Karena Abu Bara' menyuruhnya
+- id: maouna.06
+  title:
+    ar: جوار أبي براء
+    fr: La protection d'Abū Barāʾ
+    en: The protection of Abu Bara'
+    id: Jaminan Abu Bara'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 72
+    quran_refs: []
+    text_ar: 'وقال يونس عن ابن إسحاق فأقام رسول الله ﷺ يعنى بعد أحد بقية شوال وذا القعدة وذا الحجة والمحرم ثم بعث أصحاب بئر معونة في صفر على رأس أربعة أشهر من أحد فحدثني أبى إسحاق بن يسار عن المغيرة بن عبد الرحمن بن الحارث بن هشام وعبد الرحمن بن أبى بكر بن محمد بن عمرو بن حزم وغيرهما من أهل العلم قالوا: قدم أبو براء عامر بن مالك بن جعفر ملاعب الاسنة على رسول الله ﷺ بالمدينة فعرض عليه الإسلام ودعاه اليه فلم يسلم ولم يبعد وقال: يا محمد لو بعثت رجالا من أصحابك الى أهل نجد فدعوهم الى أمرك رجوت أن يستجيبوا لك. فقال ﷺ انى أخشى عليهم أهل نجد. فقال أبو براء أنا لهم جار. فبعث رسول الله ﷺ المنذر بن عمرو أخا بنى ساعدة المعنق ليموت في أربعين رجلا من أصحابه من خيار المسلمين فيهم الحارث بن الصمة وحرام بن ملحان أخو بنى عدي بن النجار وعروة ابن أسماء بن الصلت السلمي ونافع بن بديل بن ورقاء الخزاعي وعامر بن فهيرة مولى أبى بكر في رجال من خيار المسلمين'
+    text:
+      fr: 'Yūnus rapporte d''Ibn Isḥāq : le Messager d''Allah ﷺ resta, c''est-à-dire après Uḥud, le reste de shawwāl, dhū al-qaʿda, dhū al-ḥijja et muḥarram. Puis il envoya les hommes de Biʾr Maʿūna en ṣafar, au bout de quatre mois après Uḥud. Il rapporte, avec sa chaîne, de gens de science, qui dirent : Abū Barāʾ ʿĀmir ibn Mālik ibn Jaʿfar, celui qui joue avec les lances, vint au Messager d''Allah ﷺ à Médine. Il lui présenta l''islam et l''y appela. Il n''embrassa pas l''islam et ne s''en éloigna pas. Il dit : « Ô Muḥammad, si tu envoyais des hommes de tes compagnons aux gens du Najd, et qu''ils les appelassent à ton affaire, j''espérerais qu''ils te répondent. » Il dit ﷺ : « Je crains pour eux les gens du Najd. » Abū Barāʾ dit : « Je suis leur protecteur. »
+
+
+        Le Messager d''Allah ﷺ envoya al-Mundhir ibn ʿAmr, frère des Banū Sāʿida, celui qui se hâte vers la mort, avec quarante hommes de ses compagnons, des meilleurs musulmans. Parmi eux étaient al-Ḥārith ibn aṣ-Ṣimma, Ḥarām ibn Milḥān, frère des Banū ʿAdī ibn an-Najjār, ʿUrwa ibn Asmāʾ ibn aṣ-Ṣalt as-Sulamī, Nāfiʿ ibn Budayl ibn Warqāʾ al-Khuzāʿī et ʿĀmir ibn Fuhayra, l''affranchi d''Abū Bakr, avec des hommes des meilleurs musulmans.'
+      en: 'Yunus reported from Ibn Ishaq: the Messenger of Allah ﷺ stayed, meaning after Uhud, the rest of Shawwal, Dhu al-Qa''da, Dhu al-Hijja and Muharram. Then he sent the men of Bi''r Ma''una in Safar, at the end of four months from Uhud. He reported, with his chain, from people of knowledge, who said: Abu Bara'' ''Amir ibn Malik ibn Ja''far, the player with spears, came to the Messenger of Allah ﷺ in Medina. He presented Islam to him and called him to it. He did not accept Islam, nor was he far from it. He said: "O Muhammad, if you sent men of your companions to the people of Najd and they called them to your cause, I would hope that they would answer you." He ﷺ said: "I fear the people of Najd for them." Abu Bara'' said: "I am their protector."
+
+
+        The Messenger of Allah ﷺ sent al-Mundhir ibn ''Amr, brother of the Banu Sa''ida, the one who hastens to die, with forty men of his companions, of the best of the Muslims. Among them were al-Harith ibn as-Simma, Haram ibn Milhan, brother of the Banu ''Adi ibn an-Najjar, ''Urwa ibn Asma'' ibn as-Salt as-Sulami, Nafi'' ibn Budayl ibn Warqa'' al-Khuza''i and ''Amir ibn Fuhayra, the freedman of Abu Bakr, among men of the best of the Muslims.'
+      id: 'Yunus meriwayatkan dari Ibnu Ishaq: Rasulullah ﷺ tinggal, yakni setelah Uhud, sisa bulan Syawal, Dzulqa''dah, Dzulhijjah, dan Muharram. Kemudian beliau mengutus orang-orang Bi''r Ma''unah pada bulan Shafar, pada akhir empat bulan setelah Uhud. Ia meriwayatkan, dengan sanadnya, dari ahli ilmu, yang berkata: Abu Bara'' ''Amir bin Malik bin Ja''far, si pemain tombak, datang kepada Rasulullah ﷺ di Madinah. Beliau menawarkan Islam kepadanya dan mengajaknya. Ia tidak masuk Islam dan tidak pula menjauh. Ia berkata: "Wahai Muhammad, seandainya engkau mengutus beberapa orang sahabatmu kepada penduduk Najd lalu mereka mengajak penduduk itu kepada urusanmu, aku berharap mereka akan menyambutmu." Beliau ﷺ berkata: "Aku mengkhawatirkan penduduk Najd atas mereka." Abu Bara'' berkata: "Aku pelindung mereka."
+
+
+        Rasulullah ﷺ mengutus al-Mundzir bin ''Amr, saudara Bani Sa''idah, orang yang bergegas untuk mati, bersama empat puluh orang sahabatnya dari kaum muslimin yang terbaik. Di antara mereka al-Harits bin ash-Shimmah, Haram bin Milhan, saudara Bani ''Adi bin an-Najjar, ''Urwah bin Asma'' bin ash-Shalt as-Sulami, Nafi'' bin Budail bin Warqa'' al-Khuza''i, dan ''Amir bin Fuhairah, maula Abu Bakr, dalam orang-orang dari kaum muslimin yang terbaik.'
+  - kind: text
+    folded: false
+    page: 73
+    quran_refs: []
+    text_ar: 'فساروا حتى نزلوا بئر معونة وهي بين أرض بنى عامر وحرّة بنى سليم فلما نزلوا بعثوا حرام بن ملحان بكتاب رسول الله ﷺ الى عامر بن الطفيل فلما أتاه لم ينظر في الكتاب حتى عدا على الرجل فقتله ثم استصرخ عليهم بنى عامر فأبوا أن يجيبوا الى ما دعاهم وقالوا: لن نخفر أبا براء وقد عقد لهم عقدا وجوارا فاستصرخ عليهم قبائل من بنى سليم - عصيّة ورعلا وذكوان والقارة - فأجابوه الى ذلك فخرجوا حتى غشوا القوم فأحاطوا بهم في رحالهم فلما رأوهم أخذوا أسيافهم ثم قاتلوا القوم حتى قتلوا عن آخرهم الا كعب بن زيد أخا بنى دينار بن النجار فإنهم تركوه به رمق فارتث من بين القتلى فعاش حتى قتل يوم الخندق'
+    text:
+      fr: 'Ils marchèrent jusqu''à camper à Biʾr Maʿūna, qui est entre la terre des Banū ʿĀmir et la plaine de laves des Banū Sulaym. Quand ils eurent campé, ils envoyèrent Ḥarām ibn Milḥān avec la lettre du Messager d''Allah ﷺ à ʿĀmir ibn aṭ-Ṭufayl. Quand il vint à lui, celui-ci ne regarda pas la lettre, mais se jeta sur l''homme et le tua. Puis il appela contre eux les Banū ʿĀmir à l''aide. Ils refusèrent de répondre à ce à quoi il les appelait et dirent : « Nous ne violerons pas l''engagement d''Abū Barāʾ, qui a conclu pour eux un pacte et une protection. » Il appela alors contre eux des tribus des Banū Sulaym, ʿUṣayya, Riʿl, Dhakwān et al-Qāra. Ils lui répondirent, sortirent et assaillirent les gens, les encerclant dans leur campement. Quand ceux-ci les virent, ils prirent leurs sabres, puis les combattirent jusqu''à être tués jusqu''au dernier, sauf Kaʿb ibn Zayd, frère des Banū Dīnār ibn an-Najjār : ils le laissèrent avec un souffle de vie. Il fut relevé blessé d''entre les tués et vécut jusqu''à être tué le jour du Fossé.'
+      en: 'They marched until they camped at Bi''r Ma''una, which is between the land of the Banu ''Amir and the lava field of the Banu Sulaym. When they had camped, they sent Haram ibn Milhan with the letter of the Messenger of Allah ﷺ to ''Amir ibn at-Tufayl. When he came to him, he did not look at the letter but rushed upon the man and killed him. Then he called the Banu ''Amir to help against them. They refused to answer what he called them to and said: "We will not violate the pledge of Abu Bara'', who has concluded for them a pact and a protection." So he called against them tribes of the Banu Sulaym, ''Usayya, Ri''l, Dhakwan and al-Qara. They answered him, went out and came upon the people, surrounding them in their camp. When these saw them, they took their swords, then fought them until they were killed to the last man, except Ka''b ibn Zayd, brother of the Banu Dinar ibn an-Najjar: they left him with a breath of life in him. He was lifted wounded from among the slain and lived until he was killed on the day of the Trench.'
+      id: 'Mereka berjalan hingga singgah di Bi''r Ma''unah, yang terletak antara negeri Bani ''Amir dan tanah lava Bani Sulaim. Ketika mereka singgah, mereka mengutus Haram bin Milhan membawa surat Rasulullah ﷺ kepada ''Amir bin ath-Thufail. Ketika ia mendatanginya, orang itu tidak melihat surat itu, tetapi menyerang laki-laki itu dan membunuhnya. Kemudian ia memanggil Bani ''Amir untuk membantu melawan mereka. Mereka menolak memenuhi ajakannya dan berkata: "Kami tidak akan melanggar jaminan Abu Bara'', ia telah mengikat bagi mereka perjanjian dan perlindungan." Maka ia memanggil kabilah-kabilah dari Bani Sulaim untuk melawan mereka: ''Ushayyah, Ri''l, Dzakwan, dan al-Qarah. Mereka memenuhinya, keluar, dan menyergap kaum itu, mengepung mereka di perkemahan mereka. Ketika melihat mereka, orang-orang itu mengambil pedang mereka, kemudian memerangi mereka hingga terbunuh sampai yang terakhir, kecuali Ka''b bin Zaid, saudara Bani Dinar bin an-Najjar: mereka meninggalkannya dengan sisa napas. Ia diangkat dalam keadaan terluka dari antara yang terbunuh dan hidup hingga terbunuh pada hari Khandaq.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا قال النبي ﷺ لأبي براء عن أهل نجد؟
+      fr: Que dit le Prophète ﷺ à Abū Barāʾ des gens du Najd ?
+      en: What did the Prophet ﷺ say to Abu Bara' about the people of Najd?
+      id: Apa kata Nabi ﷺ kepada Abu Bara' tentang penduduk Najd?
+    options:
+      ar:
+      - أنه يخشاهم على أصحابه
+      - أنهم أسلموا
+      - أنهم قليل
+      - أنه لا يعرفهم
+      fr:
+      - Qu'il les craignait pour ses compagnons
+      - Qu'ils avaient embrassé l'islam
+      - Qu'ils étaient peu nombreux
+      - Qu'il ne les connaissait pas
+      en:
+      - That he feared them for his companions
+      - That they had accepted Islam
+      - That they were few
+      - That he did not know them
+      id:
+      - Bahwa beliau mengkhawatirkan mereka atas para sahabatnya
+      - Bahwa mereka telah masuk Islam
+      - Bahwa mereka sedikit
+      - Bahwa beliau tidak mengenal mereka
+  - block: 1
+    question:
+      ar: لماذا أبى بنو عامر أن يجيبوا ابن الطفيل؟
+      fr: Pourquoi les Banū ʿĀmir refusèrent-ils de suivre Ibn aṭ-Ṭufayl ?
+      en: Why did the Banu 'Amir refuse to follow Ibn at-Tufayl?
+      id: Mengapa Bani 'Amir menolak mengikuti Ibnu ath-Thufail?
+    options:
+      ar:
+      - كي لا يخفروا جوار أبي براء
+      - خوفا من قريش
+      - لأنهم أسلموا
+      - لقلة سلاحهم
+      fr:
+      - Pour ne pas violer la protection d'Abū Barāʾ
+      - Par crainte de Quraysh
+      - Parce qu'ils avaient embrassé l'islam
+      - Faute d'armes
+      en:
+      - So as not to violate the protection of Abu Bara'
+      - Out of fear of Quraysh
+      - Because they had accepted Islam
+      - For lack of weapons
+      id:
+      - Agar tidak melanggar perlindungan Abu Bara'
+      - Karena takut kepada Quraisy
+      - Karena mereka telah masuk Islam
+      - Karena kurang senjata
+  - block: 1
+    question:
+      ar: من عاش منهم حتى قتل يوم الخندق؟
+      fr: Qui survécut jusqu'à être tué le jour du Fossé ?
+      en: Who lived until he was killed on the day of the Trench?
+      id: Siapa yang hidup hingga terbunuh pada hari Khandaq?
+    options:
+      ar:
+      - كعب بن زيد
+      - المنذر بن عمرو
+      - نافع بن بديل
+      - الحارث بن الصمة
+      fr:
+      - Kaʿb ibn Zayd
+      - Al-Mundhir ibn ʿAmr
+      - Nāfiʿ ibn Budayl
+      - Al-Ḥārith ibn aṣ-Ṣimma
+      en:
+      - Ka'b ibn Zayd
+      - Al-Mundhir ibn 'Amr
+      - Nafi' ibn Budayl
+      - Al-Harith ibn as-Simma
+      id:
+      - Ka'b bin Zaid
+      - Al-Mundzir bin 'Amr
+      - Nafi' bin Budail
+      - Al-Harits bin ash-Shimmah
+- id: maouna.07
+  title:
+    ar: عمرو بن أمية والقتيلان
+    fr: ʿAmr ibn Umayya et les deux hommes
+    en: '''Amr ibn Umayya and the two men'
+    id: '''Amr bin Umayyah dan dua orang itu'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 73
+    quran_refs: []
+    text_ar: 'وكان في سرح القوم عمرو بن أمية الضمريّ ورجل من الأنصار من بنى عمرو بن عوف [حاشية: قال ابن هشام: وهو المنذر بن محمد بن عقبة بن أحيحة بن الجلاح] فلم ينبئهما بمصاب القوم الا الطير تحوم حول العسكر فقالا والله ان لهذه الطير لشأنا فأقبلا لينظرا فإذا القوم في دمائهم وإذا الخيل التي أصابتهم واقفة فقال الأنصاري لعمرو بن أمية ماذا ترى؟ فقال أرى ان نلحق برسول الله ﷺ فنخبره الخبر فقال الأنصاري لكنى لم أكن لأرغب بنفسي عن موطن قتل فيه المنذر بن عمرو وما كنت لأخبر عنه الرجال. فقاتل القوم حتى قتل وأخذ عمرو أسيرا فلما أخبرهم انه من مضر أطلقه عامر بن الطفيل وجز ناصيته وأعتقه عن رقبة كانت على أمه فيما زعم.'
+    text:
+      fr: 'Avec les bêtes au pâturage de ces gens se trouvaient ʿAmr ibn Umayya aḍ-Ḍamrī et un homme des Ansar, des Banū ʿAmr ibn ʿAwf [note de l''édition : Ibn Hishām dit : c''est al-Mundhir ibn Muḥammad ibn ʿUqba ibn Uḥayḥa ibn al-Julāḥ]. Rien ne leur annonça le malheur des leurs, sinon les oiseaux qui tournoyaient autour du camp. Ils dirent : « Par Allah, ces oiseaux ont une raison ! » Ils vinrent voir, et voici les leurs dans leur sang, et la troupe à cheval qui les avait frappés encore là. L''Ansar dit à ʿAmr ibn Umayya : « Qu''en penses-tu ? » Il dit : « Je pense que nous devons rejoindre le Messager d''Allah ﷺ et l''informer de la nouvelle. » L''Ansar dit : « Quant à moi, je ne préférerais pas ma personne à un lieu où a été tué al-Mundhir ibn ʿAmr, et je n''irais pas en donner la nouvelle aux hommes. » Il combattit les gens jusqu''à être tué, et ʿAmr fut pris captif. Quand il leur apprit qu''il était de Muḍar, ʿĀmir ibn aṭ-Ṭufayl le relâcha, lui coupa la mèche du front et l''affranchit, pour un esclave que sa mère devait affranchir, à ce qu''il prétendait.'
+      en: 'With the grazing animals of these people were ''Amr ibn Umayya ad-Damri and a man of the Ansar, of the Banu ''Amr ibn ''Awf [note from the edition: Ibn Hisham said: he is al-Mundhir ibn Muhammad ibn ''Uqba ibn Uhayha ibn al-Julah]. Nothing told them of the calamity of their people but the birds hovering around the camp. They said: "By Allah, there is some matter with these birds!" They came to look, and there were their people in their blood, and the horsemen who had struck them standing there. The Ansari said to ''Amr ibn Umayya: "What do you think?" He said: "I think that we should join the Messenger of Allah ﷺ and tell him the news." The Ansari said: "As for me, I would not prefer myself to a place where al-Mundhir ibn ''Amr was killed, and I would not go and tell men the news of him." He fought the people until he was killed, and ''Amr was taken captive. When he told them that he was from Mudar, ''Amir ibn at-Tufayl let him go, cut off his forelock and freed him on account of a slave that his mother owed the freeing of, as he claimed.'
+      id: 'Bersama ternak gembalaan kaum itu ada ''Amr bin Umayyah adh-Dhamri dan seorang laki-laki Anshar dari Bani ''Amr bin ''Auf [catatan edisi: Ibnu Hisyam berkata: dia adalah al-Mundzir bin Muhammad bin ''Uqbah bin Uhaihah bin al-Julah]. Tidak ada yang memberitahukan musibah kaum mereka kepada keduanya selain burung-burung yang berputar di sekitar perkemahan. Keduanya berkata: "Demi Allah, pasti ada sesuatu pada burung-burung ini!" Keduanya datang melihat, ternyata kaum mereka berlumuran darah, dan pasukan berkuda yang menimpa mereka masih berdiri di sana. Orang Anshar itu berkata kepada ''Amr bin Umayyah: "Bagaimana pendapatmu?" Ia berkata: "Aku berpendapat kita menyusul Rasulullah ﷺ dan mengabarkan beritanya." Orang Anshar itu berkata: "Adapun aku, aku tidak akan mengutamakan diriku atas tempat terbunuhnya al-Mundzir bin ''Amr, dan aku tidak akan mengabarkan tentangnya kepada orang-orang." Ia memerangi kaum itu hingga terbunuh, dan ''Amr ditawan. Ketika ia memberi tahu mereka bahwa ia dari Mudhar, ''Amir bin ath-Thufail melepaskannya, memotong jambulnya, dan memerdekakannya sebagai ganti seorang budak yang wajib dimerdekakan ibunya, menurut pengakuannya.'
+  - kind: text
+    folded: false
+    page: 73
+    quran_refs: []
+    text_ar: 'قال وخرج عمرو بن أمية حتى إذا كان بالقرقرة من صدر قناة أقبل رجلان من بنى عامر حتى نزلا في ظل هو فيه وكان مع العامريين عهد من رسول الله ﷺ وجوار لم يعلمه عمرو بن أمية وقد سألهما حين نزلا ممن أنتما قالا من بنى عامر فأمهلهما حتى إذا ناما عدا عليهما وقتلهما وهو يرى أنه قد أصاب بهما ثأرا من بنى عامر فيما أصابوا من أصحاب رسول الله ﷺ فلما قدم عمرو بن أمية على رسول الله ﷺ أخبره بالخبر فقال رسول الله ﷺ: «لقد قتلت قتيلين لأدينّهما» ثم قال رسول الله ﷺ: «هذا عمل أبى براء، قد كنت لهذا كارها متخوّفا» فبلغ ذلك أبا براء فشق عليه اخفار عامر إياه وما أصاب أصحاب رسول الله ﷺ بسببه وجواره،'
+    text:
+      fr: 'Il dit : ʿAmr ibn Umayya partit, et quand il fut à al-Qarqara, en haut de Qanāt, deux hommes des Banū ʿĀmir vinrent s''installer à une ombre où il était. Il y avait, avec les deux hommes des Banū ʿĀmir, un pacte du Messager d''Allah ﷺ et une protection, que ʿAmr ibn Umayya ne connaissait pas. Il leur avait demandé, quand ils s''installèrent : « De qui êtes-vous ? » Ils dirent : « Des Banū ʿĀmir. » Il les laissa jusqu''à ce qu''ils dorment, puis se jeta sur eux et les tua. Il pensait avoir obtenu sur eux une vengeance contre les Banū ʿĀmir, pour ce qu''ils avaient fait subir aux compagnons du Messager d''Allah ﷺ. Quand ʿAmr ibn Umayya arriva chez le Messager d''Allah ﷺ, il l''informa de la nouvelle. Le Messager d''Allah ﷺ dit : « Tu as tué deux hommes dont je paierai le prix du sang. » Puis le Messager d''Allah ﷺ dit : « Ceci est l''œuvre d''Abū Barāʾ. J''y répugnais et je le redoutais. »
+
+
+        Cela parvint à Abū Barāʾ. Il lui fut pénible que ʿĀmir eût violé son engagement, et ce qui avait frappé les compagnons du Messager d''Allah ﷺ à cause de lui et de sa protection.'
+      en: 'He said: ''Amr ibn Umayya went out, and when he was at al-Qarqara, at the top of Qanat, two men of the Banu ''Amir came and settled in a shade where he was. The two men of the Banu ''Amir had with them a covenant from the Messenger of Allah ﷺ and a protection, which ''Amr ibn Umayya did not know of. He had asked them when they settled: "From whom are you?" They said: "From the Banu ''Amir." He left them until they slept, then rushed on them and killed them. He thought that he had obtained by them a revenge on the Banu ''Amir for what they had done to the companions of the Messenger of Allah ﷺ. When ''Amr ibn Umayya came to the Messenger of Allah ﷺ, he told him the news. The Messenger of Allah ﷺ said: "You have killed two men whose blood price I will pay." Then the Messenger of Allah ﷺ said: "This is the work of Abu Bara''. I was averse to this and feared it."
+
+
+        That reached Abu Bara''. It was hard on him that ''Amir had violated his pledge, and what had struck the companions of the Messenger of Allah ﷺ because of him and his protection.'
+      id: 'Ia berkata: ''Amr bin Umayyah keluar, dan ketika berada di al-Qarqarah, di bagian atas Qanat, dua orang dari Bani ''Amir datang dan singgah di sebuah naungan tempat ia berada. Pada kedua orang Bani ''Amir itu ada perjanjian dari Rasulullah ﷺ dan perlindungan yang tidak diketahui ''Amr bin Umayyah. Ia telah bertanya kepada keduanya ketika singgah: "Dari siapa kalian berdua?" Keduanya berkata: "Dari Bani ''Amir." Ia membiarkan keduanya hingga tidur, lalu menyerang dan membunuh keduanya. Ia mengira bahwa dengan keduanya ia telah memperoleh pembalasan atas Bani ''Amir karena apa yang mereka timpakan kepada para sahabat Rasulullah ﷺ. Ketika ''Amr bin Umayyah datang kepada Rasulullah ﷺ, ia mengabarkan beritanya. Rasulullah ﷺ berkata: "Engkau telah membunuh dua orang yang sungguh akan kubayar diatnya." Kemudian Rasulullah ﷺ berkata: "Ini perbuatan Abu Bara''. Sungguh aku dahulu tidak menyukai ini dan mengkhawatirkannya."
+
+
+        Hal itu sampai kepada Abu Bara''. Terasa berat baginya bahwa ''Amir melanggar jaminannya, dan apa yang menimpa para sahabat Rasulullah ﷺ karena dirinya dan perlindungannya.'
+  - kind: variant
+    folded: true
+    page: 73
+    quran_refs: []
+    text_ar: 'فقال حسان بن ثابت في اخفار عامر أبا براء ويحرض بنى أبى براء على عامر: بنى أمّ البنين ألم يرعكم / وأنتم من ذوائب أهل نجد تهكم عامر بأبي براء / ليخفره وما خطأ كعمد ألا أبلغ ربيعة ذا المساعي / فما أحدثت في الحدثان بعدي أبوك أبو الحروب أبو براء / وخالك ماجد حكم بن سعد قال ابن هشام: أم البنين أم أبى براء وهي بنت عمرو بن عامر بن ربيعة بن عامر بن صعصعة. قال فحمل ربيعة بن عامر بن مالك على عامر بن الطفيل فطعنه في فخذه فأشواه ووقع عن فرسه وقال: هذا عمل أبى براء، إن أمت فدمى لعمى فلا يتبعن به، وإن أعش فسأرى رأيي وذكر موسى بن عقبة عن الزهري نحو سياق محمد بن إسحاق، قال موسى وكان أمير القوم المنذر بن عمرو وقيل مرثد بن أبى مرثد وقال حسان بن ثابت يبكى قتلى بئر معونة - فيما ذكره ابن إسحاق رحمه الله والله أعلم: على قتلى معونة فاستهلى / بدمع العين سحا غير نزر على خيل الرسول غداة لاقوا / ولاقتهم مناياهم بقدر أصابهم الفناء بعقد قوم / تخوّن عقد حبلهم بغدر فيا لهفي لمنذر إذ تولى / وأعنق في منيته بصبر وكائن قد أصيب غداة ذاكم / من ابيض ماجد من سر عمرو'
+    text:
+      fr: 'Ḥassān ibn Thābit dit, sur la violation par ʿĀmir de l''engagement d''Abū Barāʾ, excitant les fils d''Abū Barāʾ contre ʿĀmir :
+
+
+        Fils d''Umm al-Banīn, n''avez-vous pas été alarmés, / vous qui êtes des sommets des gens du Najd,
+
+
+        de ʿĀmir se jouant d''Abū Barāʾ / pour violer son engagement ? L''erreur n''est pas comme l''acte voulu.
+
+
+        Va, fais savoir à Rabīʿa, l''homme des hauts faits : / qu''as-tu fait de neuf, dans les événements, après moi ?
+
+
+        Ton père est l''homme des guerres, Abū Barāʾ, / et ton oncle maternel est un homme de gloire, Ḥakam ibn Saʿd.
+
+
+        Ibn Hishām dit : Umm al-Banīn est la mère d''Abū Barāʾ ; c''est la fille de ʿAmr ibn ʿĀmir ibn Rabīʿa ibn ʿĀmir ibn Ṣaʿṣaʿa. Il dit : Rabīʿa ibn ʿĀmir ibn Mālik chargea ʿĀmir ibn aṭ-Ṭufayl et le frappa à la cuisse, sans l''atteindre mortellement. Il tomba de son cheval et dit : « Ceci est l''œuvre d''Abū Barāʾ. Si je meurs, mon sang est à mon oncle paternel, et qu''on ne le poursuive pas pour cela ; et si je vis, j''aviserai. »
+
+
+        Mūsā ibn ʿUqba a rapporté d''az-Zuhrī à peu près le récit de Muḥammad ibn Isḥāq. Mūsā dit : le chef de ces gens était al-Mundhir ibn ʿAmr ; on a dit aussi : Marthad ibn Abī Marthad.
+
+
+        Ḥassān ibn Thābit dit, pleurant les tués de Biʾr Maʿūna, selon ce qu''a mentionné Ibn Isḥāq, qu''Allah lui fasse miséricorde, et Allah sait mieux :
+
+
+        Sur les tués de Maʿūna, laisse couler / les larmes de l''œil à flots, sans mesure,
+
+
+        sur les cavaliers du Messager, au matin où ils rencontrèrent, / et où leur trépas les rencontra selon un décret.
+
+
+        L''anéantissement les frappa par le pacte de gens / dont le lien fut trahi par traîtrise.
+
+
+        Quel regret pour Mundhir, quand il s''en alla / et se hâta vers sa mort avec endurance !
+
+
+        Et combien fut frappé, en ce matin-là, / de brave au visage clair, glorieux, du meilleur de ʿAmr !'
+      en: 'Hassan ibn Thabit said, about ''Amir''s violating the pledge of Abu Bara'', stirring up the sons of Abu Bara'' against ''Amir:
+
+
+        Sons of Umm al-Banin, were you not alarmed, / you who are of the summits of the people of Najd,
+
+
+        by ''Amir making sport of Abu Bara'' / to violate his pledge? A mistake is not like a wilful act.
+
+
+        Come, inform Rabi''a, the man of high deeds: / what have you done, in the events, after me?
+
+
+        Your father is the man of wars, Abu Bara'', / and your maternal uncle a man of glory, Hakam ibn Sa''d.
+
+
+        Ibn Hisham said: Umm al-Banin is the mother of Abu Bara''; she is the daughter of ''Amr ibn ''Amir ibn Rabi''a ibn ''Amir ibn Sa''sa''a. He said: Rabi''a ibn ''Amir ibn Malik charged at ''Amir ibn at-Tufayl and stabbed him in the thigh, without striking a mortal spot. He fell from his horse and said: "This is the work of Abu Bara''. If I die, my blood is my paternal uncle''s, and let him not be pursued for it; and if I live, I will see what I think."
+
+
+        Musa ibn ''Uqba mentioned from az-Zuhri something like the account of Muhammad ibn Ishaq. Musa said: the commander of the people was al-Mundhir ibn ''Amr; and it has been said: Marthad ibn Abi Marthad.
+
+
+        Hassan ibn Thabit said, weeping for the slain of Bi''r Ma''una, according to what Ibn Ishaq, may Allah have mercy on him, mentioned, and Allah knows best:
+
+
+        Over the slain of Ma''una, let flow / the tears of the eye, streaming, not sparing,
+
+
+        over the horsemen of the Messenger, on the morning when they met, / and when their death met them by a decree.
+
+
+        Destruction struck them by the pact of a people / whose bond was betrayed by treachery.
+
+
+        What sorrow for Mundhir, when he went away / and hastened to his death with endurance!
+
+
+        And how many were struck, on that morning, / of bright-faced, glorious men, of the best of ''Amr!'
+      id: 'Hassan bin Tsabit berkata tentang pelanggaran ''Amir terhadap jaminan Abu Bara'', menghasut anak-anak Abu Bara'' terhadap ''Amir:
+
+
+        Wahai putra-putra Ummul Banin, tidakkah mengejutkan kalian, / sedang kalian dari puncak-puncak penduduk Najd,
+
+
+        bahwa ''Amir mempermainkan Abu Bara'' / untuk melanggar jaminannya? Kesalahan tidaklah seperti kesengajaan.
+
+
+        Sampaikanlah kepada Rabi''ah, si pemilik perbuatan luhur: / apa yang telah engkau perbuat dalam peristiwa-peristiwa sesudahku?
+
+
+        Ayahmu si empunya perang-perang, Abu Bara'', / dan paman dari pihak ibumu seorang yang mulia, Hakam bin Sa''d.
+
+
+        Ibnu Hisyam berkata: Ummul Banin adalah ibu Abu Bara''; ia putri ''Amr bin ''Amir bin Rabi''ah bin ''Amir bin Sha''sha''ah. Ia berkata: Rabi''ah bin ''Amir bin Malik menyerang ''Amir bin ath-Thufail dan menikamnya di paha, tanpa mengenai tempat yang mematikan. Ia jatuh dari kudanya dan berkata: "Ini perbuatan Abu Bara''. Jika aku mati, darahku untuk pamanku, maka janganlah ia dituntut karenanya; dan jika aku hidup, aku akan menimbang pendapatku."
+
+
+        Musa bin ''Uqbah menyebutkan dari az-Zuhri serupa dengan penuturan Muhammad bin Ishaq. Musa berkata: pemimpin kaum itu al-Mundzir bin ''Amr; dan dikatakan: Martsad bin Abi Martsad.
+
+
+        Hassan bin Tsabit berkata menangisi orang-orang yang terbunuh di Bi''r Ma''unah, menurut yang disebutkan Ibnu Ishaq, semoga Allah merahmatinya, dan Allah lebih mengetahui:
+
+
+        Atas orang-orang yang terbunuh di Ma''unah, alirkanlah / air mata dengan deras, tanpa menyedikitkan,
+
+
+        atas pasukan berkuda Rasul, pada pagi ketika mereka bertemu, / dan ajal mereka menemui mereka dengan suatu takdir.
+
+
+        Kebinasaan menimpa mereka karena perjanjian suatu kaum / yang ikatan talinya dikhianati dengan pengkhianatan.
+
+
+        Betapa sedihku atas Mundzir ketika ia berpaling / dan bergegas menuju ajalnya dengan kesabaran!
+
+
+        Dan betapa banyak yang gugur pada pagi itu / dari orang yang berwajah cerah, mulia, dari yang terbaik keturunan ''Amr!'
+  quiz:
+  - block: 0
+    question:
+      ar: ما الذي نبه عمرو بن أمية والأنصاري؟
+      fr: Qu'est-ce qui alerta ʿAmr ibn Umayya et l'Ansar ?
+      en: What alerted 'Amr ibn Umayya and the Ansari?
+      id: Apa yang memberi tanda kepada 'Amr bin Umayyah dan orang Anshar itu?
+    options:
+      ar:
+      - الطير تحوم حول العسكر
+      - صوت السيوف
+      - دخان النار
+      - رسول جاءهما
+      fr:
+      - Les oiseaux tournoyant autour du camp
+      - Le bruit des sabres
+      - La fumée d'un feu
+      - Un messager venu à eux
+      en:
+      - The birds hovering around the camp
+      - The sound of swords
+      - The smoke of a fire
+      - A messenger who came to them
+      id:
+      - Burung-burung yang berputar di sekitar perkemahan
+      - Suara pedang
+      - Asap api
+      - Seorang utusan yang datang
+  - block: 1
+    question:
+      ar: ماذا لم يعلم عمرو بن أمية عن الرجلين؟
+      fr: Qu'est-ce que ʿAmr ibn Umayya ignorait des deux hommes ?
+      en: What did 'Amr ibn Umayya not know about the two men?
+      id: Apa yang tidak diketahui 'Amr bin Umayyah tentang kedua orang itu?
+    options:
+      ar:
+      - أن معهما عهدا من رسول الله ﷺ
+      - أنهما من بني عامر
+      - أنهما نائمان
+      - أنهما أخوان
+      fr:
+      - Qu'ils avaient un pacte du Messager d'Allah ﷺ
+      - Qu'ils étaient des Banū ʿĀmir
+      - Qu'ils dormaient
+      - Qu'ils étaient frères
+      en:
+      - That they had a covenant from the Messenger of Allah ﷺ
+      - That they were of the Banu 'Amir
+      - That they were asleep
+      - That they were brothers
+      id:
+      - Bahwa keduanya memiliki perjanjian dari Rasulullah ﷺ
+      - Bahwa keduanya dari Bani 'Amir
+      - Bahwa keduanya tidur
+      - Bahwa keduanya bersaudara
+  - block: 1
+    question:
+      ar: ماذا قال رسول الله ﷺ عن القتيلين؟
+      fr: Que dit le Messager d'Allah ﷺ des deux tués ?
+      en: What did the Messenger of Allah ﷺ say of the two slain?
+      id: Apa kata Rasulullah ﷺ tentang kedua orang yang terbunuh itu?
+    options:
+      ar:
+      - أنه يدفع ديتهما
+      - أنهما يستحقان القتل
+      - أنهما من الشهداء
+      - أنه لا شيء فيهما
+      fr:
+      - Qu'il paierait leur prix du sang
+      - Qu'ils méritaient la mort
+      - Qu'ils étaient des martyrs
+      - Que rien n'était dû pour eux
+      en:
+      - That he would pay their blood price
+      - That they deserved to be killed
+      - That they were martyrs
+      - That nothing was due for them
+      id:
+      - Bahwa beliau akan membayar diat keduanya
+      - Bahwa keduanya pantas dibunuh
+      - Bahwa keduanya syahid
+      - Bahwa tidak ada kewajiban atas keduanya

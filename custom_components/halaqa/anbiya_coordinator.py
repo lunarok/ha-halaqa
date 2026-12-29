@@ -1,4 +1,4 @@
-"""Coordinator of the anbiya module: every reader's status for today."""
+"""Coordinator of the anbiya and sira modules (one each): every reader's status for today."""
 
 from __future__ import annotations
 
@@ -31,6 +31,7 @@ _LOGGER = logging.getLogger(__name__)
 class AnbiyaLearner:
     """Computed state of one reader."""
 
+    module: str
     subentry_id: str
     user_id: str
     name: str
@@ -51,25 +52,27 @@ class AnbiyaCoordinator(DataUpdateCoordinator[dict[str, AnbiyaLearner]]):
         entry: ConfigEntry,
         store: HalaqaStore,
         library: AnbiyaLibrary,
+        module: str = MODULE_ANBIYA,
     ) -> None:
-        """Initialize."""
+        """Initialize for one module and its book."""
         super().__init__(
             hass,
             _LOGGER,
             config_entry=entry,
-            name=f"{DOMAIN}_{MODULE_ANBIYA}",
+            name=f"{DOMAIN}_{module}",
             update_interval=None,
         )
         self.store = store
         self.library = library
+        self.module = module
 
     def module_subentries(self) -> dict[str, ConfigSubentry]:
-        """Return the anbiya subentries, by id."""
+        """Return the subentries of this module, by id."""
         return {
             sub_id: sub
             for sub_id, sub in self.config_entry.subentries.items()
             if sub.subentry_type == SUBENTRY_LEARNER
-            and subentry_module(sub.data) == MODULE_ANBIYA
+            and subentry_module(sub.data) == self.module
         }
 
     async def _async_update_data(self) -> dict[str, AnbiyaLearner]:
@@ -84,9 +87,10 @@ class AnbiyaCoordinator(DataUpdateCoordinator[dict[str, AnbiyaLearner]]):
             user_id = sub.data[CONF_USER_ID]
             days = int(sub.data.get(CONF_DAYS_PER_EPISODE, DEFAULT_DAYS_PER_EPISODE))
             learners[sub_id] = AnbiyaLearner(
+                module=self.module,
                 subentry_id=sub_id,
                 user_id=user_id,
-                name=learner_name(MODULE_ANBIYA, sub.title),
+                name=learner_name(self.module, sub.title),
                 language=sub.data.get(CONF_LANGUAGE, DEFAULT_LANGUAGE),
                 days_per_episode=days,
                 stories=stories,

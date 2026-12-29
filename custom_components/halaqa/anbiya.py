@@ -1,11 +1,14 @@
-"""Anbiya module: read the stories of the prophets, episode by episode.
+"""Anbiya and sira modules: read a story, episode by episode.
+
+Anbiya is the stories of the prophets, sira the life of the Prophet Muhammad
+(peace be upon him). They are read the same way; only the book changes.
 
 The episodes come in the order of the book. A new one is offered every
 ``days_per_episode`` days; the reader can also read ahead or read again.
 
 This is reading, not memorizing: there are no grades and no spaced
 repetition. Only the day each episode was read is stored, per user, keyed
-``anbiya:<episode id>`` (``anbiya:nuh.01``). Changing the pace or the
+``<module>:<episode id>`` (``anbiya:nuh.01``, ``sira:mawlid.01``). Changing the pace or the
 language never loses it, and new stories added by an update simply follow.
 
 This module is pure (no Home Assistant import) so it can be tested alone.
@@ -20,18 +23,12 @@ from typing import Final
 from .anbiya_library import Stories
 from .models import LearnerData
 
-PREFIX: Final = "anbiya:"
 DEFAULT_DAYS_PER_EPISODE: Final = 1
 
 
-def episode_key(episode_id: str) -> str:
-    """Return the storage and validation key of an episode."""
-    return f"{PREFIX}{episode_id}"
-
-
 def episode_id_of(key: str) -> str:
-    """Return the episode id of a key (``anbiya:x`` or ``x``)."""
-    return str(key).removeprefix(PREFIX)
+    """Return the episode id of a key (``anbiya:x``, ``sira:x`` or ``x``)."""
+    return str(key).rpartition(":")[2]
 
 
 @dataclass(frozen=True, slots=True)
@@ -71,7 +68,7 @@ def compute_status(
     days = {
         eid: day
         for eid in order
-        if (day := learner.readings.get(episode_key(eid))) is not None
+        if (day := learner.readings.get(stories.key(eid))) is not None
     }
     following = next((eid for eid in order if eid not in days), None)
     next_date = None
@@ -100,7 +97,7 @@ def mark(
     episode_id = episode_id_of(key)
     if episode_id not in stories.episodes:
         raise ValueError(f"Unknown episode: {key}")
-    key = episode_key(episode_id)
+    key = stories.key(episode_id)
     if not read:
         return learner.readings.pop(key, None) is not None
     if key in learner.readings:

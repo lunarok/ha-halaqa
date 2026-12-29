@@ -1,0 +1,1163 @@
+format: halaqa-sira/1
+chapter:
+  id: marche
+  order: 80
+  title:
+    ar: المسير إلى مكة
+    fr: La marche vers La Mecque
+    en: The march to Mecca
+    id: Perjalanan menuju Makkah
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 4, p. 285-292, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: marche.01
+  title:
+    ar: الخروج في رمضان
+    fr: Le départ en ramadan
+    en: The departure in Ramadan
+    id: Keberangkatan di bulan Ramadhan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 285
+    quran_refs: []
+    text_ar: '§فصل§ قال ابن إسحاق: فحدثني محمد بن مسلم بن شهاب الزهري عن عبيد الله بن عبد الله بن عتبة عن ابن عباس قال: ثم مضى رسول الله ﷺ لسفره واستخلف على المدينة أبارهم كلثوم بن حصين بن عتبة بن خلف الغفاريّ، وخرج لعشر مضين من شهر رمضان فصام وصام الناس معه، حتى إذا كان بالكديد بين عسفان وأمج أفطر، ثم مضى حتى نزل مر الظهران في عشرة آلاف من المسلمين، وقال عروة بن الزبير: كان معه اثنا عشر الفا. وكذا قال الزهري وموسى بن عقبة، فسبعت سليم وبعضهم يقول ألفت سليم وألفت مزينة وفي كل القبائل عدد وإسلام، وأوعب مع رسول الله ﷺ المهاجرون والأنصار فلم يتخلف عنه منهم أحد. وروى البخاري عن محمود عن عبد الرزاق عن معمر عن الزهري نحوه.'
+    text:
+      fr: '§Section§
+
+
+        Ibn Isḥāq dit, avec sa chaîne, d''Ibn ʿAbbās : puis le Messager d''Allah ﷺ partit pour son voyage et laissa à la tête de Médine Abū Ruhm Kulthūm ibn Ḥuṣayn ibn ʿUtba ibn Khalaf al-Ghifārī. Il sortit quand dix jours du mois de ramadan furent passés. Il jeûna, et les gens jeûnèrent avec lui, jusqu''à ce que, arrivé à al-Kadīd, entre ʿUsfān et Amaj, il rompît le jeûne. Puis il avança jusqu''à faire halte à Marr aẓ-Ẓahrān avec dix mille musulmans. ʿUrwa ibn az-Zubayr dit : il y en avait avec lui douze mille. Az-Zuhrī et Mūsā ibn ʿUqba ont dit de même. Les Sulaym étaient sept cents ; certains disent que les Sulaym étaient mille, et que les Muzayna étaient mille. Dans toutes les tribus il y avait du nombre et de l''islam. Les Émigrés et les Anṣār partirent tous avec le Messager d''Allah ﷺ, et aucun d''eux ne resta en arrière. Al-Bukhārī a rapporté, avec sa chaîne, d''az-Zuhrī, quelque chose de semblable.'
+      en: '§Section§
+
+
+        Ibn Ishaq said, with his chain, from Ibn ''Abbas: then the Messenger of Allah ﷺ set out on his journey and left in charge of Medina Abu Ruhm Kulthum ibn Husayn ibn ''Utba ibn Khalaf al-Ghifari. He went out when ten days of the month of Ramadan had passed. He fasted, and the people fasted with him, until, when he was at al-Kadid, between ''Usfan and Amaj, he broke the fast. Then he went on until he halted at Marr az-Zahran with ten thousand Muslims. ''Urwa ibn az-Zubayr said: there were twelve thousand with him. Az-Zuhri and Musa ibn ''Uqba said likewise. Sulaym were seven hundred; some say that Sulaym were a thousand, and that Muzayna were a thousand. In all the tribes there were numbers and Islam. The Emigrants and the Ansar all went out with the Messenger of Allah ﷺ, and not one of them stayed behind. Al-Bukhari reported, with his chain, from az-Zuhri, something like it.'
+      id: '§Bagian§
+
+
+        Ibnu Ishaq berkata, dengan sanadnya, dari Ibnu ''Abbas: kemudian Rasulullah ﷺ berangkat untuk perjalanannya dan meninggalkan sebagai wakilnya di Madinah Abu Ruhm Kultsum bin Hushain bin ''Utbah bin Khalaf al-Ghifari. Beliau keluar ketika sepuluh hari bulan Ramadhan telah berlalu. Beliau berpuasa dan orang-orang berpuasa bersamanya, hingga ketika berada di al-Kadid, antara ''Usfan dan Amaj, beliau berbuka. Kemudian beliau berjalan hingga singgah di Marr azh-Zhahran bersama sepuluh ribu kaum muslimin. ''Urwah bin az-Zubair berkata: bersamanya ada dua belas ribu orang. Demikian pula kata az-Zuhri dan Musa bin ''Uqbah. Sulaim berjumlah tujuh ratus; sebagian mengatakan Sulaim seribu dan Muzainah seribu. Pada semua suku ada jumlah dan keislaman. Kaum Muhajirin dan Anshar semuanya berangkat bersama Rasulullah ﷺ, dan tidak seorang pun dari mereka tertinggal. Al-Bukhari meriwayatkan, dengan sanadnya, dari az-Zuhri, yang serupa dengannya.'
+  - kind: hadith
+    folded: true
+    page: 285
+    quran_refs: []
+    text_ar: وقد روى البيهقي من حديث عاصم بن على عن الليث بن سعد عن عقيل عن الزهري أخبرني عبيد الله بن عبد الله عن ابن عباس أن رسول الله ﷺ غزا غزوة الفتح في رمضان. قال وسمعت سعيد بن المسيب يقول مثل ذلك لا أدرى أخرج في ليال من شعبان فاستقبل رمضان، أو خرج في رمضان بعد ما دخل؟ غير أن عبيد الله بن عبد الله أخبرنى أن ابن عباس قال صام رسول الله ﷺ حتى بلغ الكديد - الماء الّذي بين قديد وعسفان - أفطر، فلم يزل يفطر حتى انصرم الشهر. ورواه البخاري عن عبد الله بن يوسف عن الليث غير أنه لم يذكر الترديد بين شعبان ورمضان.
+    text:
+      fr: 'Al-Bayhaqī a rapporté, avec sa chaîne, d''az-Zuhrī, de ʿUbayd Allāh ibn ʿAbd Allāh, d''Ibn ʿAbbās, que le Messager d''Allah ﷺ fit l''expédition de la Conquête en ramadan. Il dit : et j''ai entendu Saʿīd ibn al-Musayyab dire la même chose. Je ne sais s''il partit quelques nuits avant la fin de shaʿbān et accueillit ramadan, ou s''il partit en ramadan, après que celui-ci fut entré. Mais ʿUbayd Allāh ibn ʿAbd Allāh m''a informé qu''Ibn ʿAbbās dit : le Messager d''Allah ﷺ jeûna jusqu''à atteindre al-Kadīd, l''eau qui est entre Qudayd et ʿUsfān ; il rompit alors le jeûne et ne jeûna plus jusqu''à la fin du mois. Al-Bukhārī l''a rapporté, avec sa chaîne, sauf qu''il n''a pas mentionné l''hésitation entre shaʿbān et ramadan.'
+      en: 'Al-Bayhaqi reported, with his chain, from az-Zuhri, from ''Ubayd Allah ibn ''Abd Allah, from Ibn ''Abbas, that the Messenger of Allah ﷺ went on the expedition of the Conquest in Ramadan. He said: and I heard Sa''id ibn al-Musayyab say the same. I do not know whether he went out in some nights of Sha''ban and met Ramadan, or went out in Ramadan after it had begun. But ''Ubayd Allah ibn ''Abd Allah told me that Ibn ''Abbas said: the Messenger of Allah ﷺ fasted until he reached al-Kadid, the water that is between Qudayd and ''Usfan; then he broke the fast and did not fast again until the month had ended. Al-Bukhari reported it, with his chain, except that he did not mention the hesitation between Sha''ban and Ramadan.'
+      id: 'Al-Baihaqi meriwayatkan, dengan sanadnya, dari az-Zuhri, dari ''Ubaidullah bin ''Abdullah, dari Ibnu ''Abbas, bahwa Rasulullah ﷺ melakukan perang Penaklukan pada bulan Ramadhan. Ia berkata: dan aku mendengar Sa''id bin al-Musayyab mengatakan yang seperti itu. Aku tidak tahu apakah beliau keluar pada beberapa malam dari Sya''ban lalu menyambut Ramadhan, atau keluar pada bulan Ramadhan setelah ia masuk. Hanya saja ''Ubaidullah bin ''Abdullah memberitahuku bahwa Ibnu ''Abbas berkata: Rasulullah ﷺ berpuasa hingga sampai di al-Kadid, mata air yang ada di antara Qudaid dan ''Usfan, lalu beliau berbuka, dan beliau terus tidak berpuasa hingga bulan itu berakhir. Al-Bukhari meriwayatkannya, dengan sanadnya, hanya saja ia tidak menyebutkan keraguan antara Sya''ban dan Ramadhan.'
+  - kind: text
+    folded: false
+    page: 285
+    quran_refs: []
+    text_ar: 'وقال البخاري ثنا على بن عبد الله ثنا جرير عن منصور عن مجاهد عن طاووس عن ابن عباس قال: سافر رسول الله ﷺ في رمضان، فصام حتى بلغ عسفان ثم دعا بإناء فشرب نهارا ليراه الناس، فأفطر حتى قدم مكة. قال وكان ابن عباس يقول: صام رسول الله ﷺ في السفر وأفطر، فمن شاء صام، ومن شاء أفطر.'
+    text:
+      fr: 'Al-Bukhārī dit, avec sa chaîne, d''Ibn ʿAbbās : le Messager d''Allah ﷺ voyagea en ramadan et jeûna jusqu''à atteindre ʿUsfān. Puis il demanda un récipient et but de jour, pour que les gens le vissent. Il ne jeûna plus jusqu''à son arrivée à La Mecque. Il dit : Ibn ʿAbbās disait : le Messager d''Allah ﷺ a jeûné en voyage et n''a pas jeûné ; que celui qui veut jeûne, et que celui qui veut ne jeûne pas.'
+      en: 'Al-Bukhari said, with his chain, from Ibn ''Abbas: the Messenger of Allah ﷺ traveled in Ramadan and fasted until he reached ''Usfan. Then he called for a vessel and drank by day, so that the people would see him. He did not fast until he came to Mecca. He said: Ibn ''Abbas used to say: the Messenger of Allah ﷺ fasted on a journey and did not fast; so let whoever wishes fast, and whoever wishes not fast.'
+      id: 'Al-Bukhari berkata, dengan sanadnya, dari Ibnu ''Abbas: Rasulullah ﷺ bepergian pada bulan Ramadhan dan berpuasa hingga sampai di ''Usfan. Kemudian beliau meminta sebuah bejana dan minum di siang hari agar orang-orang melihatnya. Beliau tidak berpuasa hingga tiba di Makkah. Ia berkata: Ibnu ''Abbas mengatakan: Rasulullah ﷺ berpuasa dalam perjalanan dan juga berbuka; maka siapa yang mau, berpuasalah, dan siapa yang mau, berbukalah.'
+  - kind: hadith
+    folded: true
+    page: 285
+    quran_refs: []
+    text_ar: 'وقال يونس عن ابن إسحاق عن الزهري عن عبيد الله بن عبد الله عن ابن عباس قال: مضى رسول الله ﷺ لسفرة الفتح واستعمل على المدينة أبارهم كلثوم ابن الحصين الغفاريّ وخرج لعشر مضين من رمضان، فصام وصام الناس معه حتى أتى الكديد بين عسفان وأمج فأفطر، ودخل مكة مفطرا فكان الناس يرون آخر الأمرين من رسول الله ﷺ الفطر، وأنه نسخ ما كان قبله. قال البيهقي: فقوله خرج لعشر من رمضان مدرج في الحديث، وكذلك ذكره عبد الله بن إدريس عن ابن إسحاق، ثم روى من طريق يعقوب بن سفيان عن جابر عن يحيى عن صدقة عن ابن إسحاق أنه قال: خرج رسول الله ﷺ لعشر مضين من رمضان سنة ثمان ثم روى البيهقي من حديث أبى إسحاق الفزاري عن محمد بن أبى حفصة عن الزهري عن عبيد الله بن عبد الله عن ابن عباس قال: كان الفتح لثلاث عشر خلت من شهر رمضان قال البيهقي: وهذا الإدراج وهم إنما هو من كلام الزهري، ثم روى من طريق ابن وهب عن يونس عن الزهري قال قال: غزا رسول الله ﷺ غزوة الفتح - فتح - مكة فخرج من المدينة في رمضان ومعه من المسلمين عشرة آلاف، وذلك على رأس ثماني سنين ونصف سنة من مقدمه المدينة. وافتتح مكة لثلاث عشرة بقين من رمضان. وروى البيهقي من طريق عبد الرزاق عن معمر عن الزهري عن عبيد الله بن عبد الله عن ابن عباس أن رسول الله ﷺ خرج في رمضان ومعه عشرة آلاف من المسلمين، فصام حتى بلغ الكديد ثم أفطر. فقال الزهري وإنما يؤخذ بالأحدث فالأحدث. قال الزهري فصبح رسول الله ﷺ مكة لثلاث عشرة ليلة خلت من رمضان، ثم عزاه في الصحيحين من طريق عبد الرزاق والله اعلم. وروى البيهقي من طريق سعيد بن عبد العزيز التنوخي عن عطية بن قيس عن أبى سعيد الخدريّ قال: آذننا رسول الله ﷺ بالرحيل عام الفتح لليلتين خلتا من رمضان فخرجنا صواما حتى بلغنا الكديد فأمرنا رسول الله ﷺ بالفطر فأصبح الناس مرحى منهم الصائم ومنهم المفطر، حتى إذا بلغنا المنزل الّذي نلقى العدو أمرنا بالفطر فأفطرنا أجمعين. وقد رواه الامام احمد عن أبى المغيرة عن سعيد بن عبد العزيز حدثني عطية بن قيس عمن حدثه عن أبى سعيد الخدريّ قال: آذننا رسول الله بالرحيل عام الفتح لليلتين خلتا من رمضان فخرجنا صواما حتى بلغنا الكديد فأمرنا رسول الله بالفطر فأصبح الناس منهم الصائم ومنهم المفطر حتى إذا بلغ أدنى منزل يلقى العدو أمرنا بالفطر فأفطرنا أجمعون.'
+    text:
+      fr: 'Yūnus dit, d''Ibn Isḥāq, avec sa chaîne, d''Ibn ʿAbbās : le Messager d''Allah ﷺ partit pour le voyage de la Conquête et mit à la tête de Médine Abū Ruhm Kulthūm ibn al-Ḥuṣayn al-Ghifārī. Il sortit quand dix jours de ramadan furent passés. Il jeûna, et les gens jeûnèrent avec lui, jusqu''à arriver à al-Kadīd, entre ʿUsfān et Amaj, où il rompit le jeûne. Il entra à La Mecque sans jeûner. Les gens voyaient dans la rupture du jeûne la dernière des deux manières de faire du Messager d''Allah ﷺ, et qu''elle avait abrogé ce qui la précédait.
+
+
+        Al-Bayhaqī dit : sa parole « il sortit au dixième jour de ramadan » est insérée dans le ḥadīth. ʿAbd Allāh ibn Idrīs l''a mentionné de même, d''Ibn Isḥāq. Puis il a rapporté, avec sa chaîne, qu''Ibn Isḥāq dit : le Messager d''Allah ﷺ sortit quand dix jours de ramadan furent passés, l''an huit. Puis al-Bayhaqī a rapporté, avec sa chaîne, d''az-Zuhrī, de ʿUbayd Allāh ibn ʿAbd Allāh, qu''Ibn ʿAbbās dit : la Conquête eut lieu quand treize jours du mois de ramadan furent passés. Al-Bayhaqī dit : cette insertion est une erreur ; ce n''est qu''une parole d''az-Zuhrī. Puis il a rapporté, avec sa chaîne, qu''az-Zuhrī dit : le Messager d''Allah ﷺ fit l''expédition de la Conquête, la conquête de La Mecque ; il sortit de Médine en ramadan avec dix mille musulmans, et c''était au terme de huit ans et demi depuis son arrivée à Médine. Il conquit La Mecque quand il restait treize jours de ramadan.
+
+
+        Al-Bayhaqī a rapporté, avec sa chaîne, d''Ibn ʿAbbās : le Messager d''Allah ﷺ sortit en ramadan avec dix mille musulmans ; il jeûna jusqu''à atteindre al-Kadīd, puis rompit le jeûne. Az-Zuhrī dit : on ne retient que le plus récent, puis le plus récent. Az-Zuhrī dit : et le Messager d''Allah ﷺ fut à La Mecque au matin, quand treize nuits de ramadan furent passées. Puis il l''a attribué aux deux Ṣaḥīḥ, avec leur chaîne. Et Allah sait mieux.
+
+
+        Al-Bayhaqī a rapporté, avec sa chaîne, d''Abū Saʿīd al-Khudrī : le Messager d''Allah ﷺ nous annonça le départ, l''année de la Conquête, quand deux nuits de ramadan furent passées. Nous sortîmes en jeûnant, jusqu''à atteindre al-Kadīd. Le Messager d''Allah ﷺ nous ordonna alors de rompre le jeûne, et les gens furent partagés [le texte porte « marḥā », lire : sharjayn], les uns jeûnant et les autres non. Puis, quand nous atteignîmes l''étape où l''on rencontre l''ennemi, il nous ordonna de rompre le jeûne, et nous le rompîmes tous. L''imam Aḥmad l''a rapporté aussi, avec sa chaîne, d''Abū Saʿīd al-Khudrī, presque dans les mêmes termes : « quand il atteignit l''étape la plus proche où l''on rencontre l''ennemi, il nous ordonna de rompre le jeûne, et nous le rompîmes tous ».'
+      en: 'Yunus said, from Ibn Ishaq, with his chain, from Ibn ''Abbas: the Messenger of Allah ﷺ set out on the journey of the Conquest and put Abu Ruhm Kulthum ibn al-Husayn al-Ghifari in charge of Medina. He went out when ten days of Ramadan had passed. He fasted, and the people fasted with him, until he came to al-Kadid, between ''Usfan and Amaj, where he broke the fast. He entered Mecca not fasting. The people saw in breaking the fast the last of the two practices of the Messenger of Allah ﷺ, and that it had abrogated what was before it.
+
+
+        Al-Bayhaqi said: his words "he went out on the tenth of Ramadan" are inserted into the hadith. ''Abd Allah ibn Idris mentioned it likewise, from Ibn Ishaq. Then he reported, with his chain, that Ibn Ishaq said: the Messenger of Allah ﷺ went out when ten days of Ramadan had passed, in the year eight. Then al-Bayhaqi reported, with his chain, from az-Zuhri, from ''Ubayd Allah ibn ''Abd Allah, that Ibn ''Abbas said: the Conquest was when thirteen days of the month of Ramadan had passed. Al-Bayhaqi said: this insertion is a mistake; it is only the words of az-Zuhri. Then he reported, with his chain, that az-Zuhri said: the Messenger of Allah ﷺ went on the expedition of the Conquest, the conquest of Mecca; he went out from Medina in Ramadan with ten thousand Muslims, and that was at the end of eight and a half years from his coming to Medina. He conquered Mecca when thirteen days of Ramadan remained.
+
+
+        Al-Bayhaqi reported, with his chain, from Ibn ''Abbas: the Messenger of Allah ﷺ went out in Ramadan with ten thousand Muslims; he fasted until he reached al-Kadid, then broke the fast. Az-Zuhri said: one takes only the latest, then the latest. Az-Zuhri said: and the Messenger of Allah ﷺ was at Mecca in the morning when thirteen nights of Ramadan had passed. Then he attributed it to the two Sahihs, with their chain. And Allah knows best.
+
+
+        Al-Bayhaqi reported, with his chain, from Abu Sa''id al-Khudri: the Messenger of Allah ﷺ announced to us the departure, in the year of the Conquest, when two nights of Ramadan had passed. We went out fasting, until we reached al-Kadid. The Messenger of Allah ﷺ then ordered us to break the fast, and the people were divided [the text has "marha", read: sharjayn], some fasting and some not. Then, when we reached the stage where the enemy is met, he ordered us to break the fast, and we all broke it. Imam Ahmad also reported it, with his chain, from Abu Sa''id al-Khudri, in nearly the same words: "when he reached the nearest stage where the enemy is met, he ordered us to break the fast, and we all broke it".'
+      id: 'Yunus berkata, dari Ibnu Ishaq, dengan sanadnya, dari Ibnu ''Abbas: Rasulullah ﷺ berangkat untuk perjalanan Penaklukan dan mengangkat Abu Ruhm Kultsum bin al-Hushain al-Ghifari memimpin Madinah. Beliau keluar ketika sepuluh hari Ramadhan telah berlalu. Beliau berpuasa dan orang-orang berpuasa bersamanya hingga sampai di al-Kadid, antara ''Usfan dan Amaj, lalu beliau berbuka. Beliau memasuki Makkah dalam keadaan tidak berpuasa. Orang-orang memandang berbuka sebagai yang terakhir dari dua perbuatan Rasulullah ﷺ, dan bahwa hal itu menghapus yang sebelumnya.
+
+
+        Al-Baihaqi berkata: ucapannya "beliau keluar pada tanggal sepuluh Ramadhan" adalah sisipan dalam hadits. Demikian pula ''Abdullah bin Idris menyebutkannya dari Ibnu Ishaq. Kemudian ia meriwayatkan, dengan sanadnya, bahwa Ibnu Ishaq berkata: Rasulullah ﷺ keluar ketika sepuluh hari Ramadhan tahun delapan telah berlalu. Kemudian al-Baihaqi meriwayatkan, dengan sanadnya, dari az-Zuhri, dari ''Ubaidullah bin ''Abdullah, bahwa Ibnu ''Abbas berkata: Penaklukan terjadi ketika tiga belas hari bulan Ramadhan telah berlalu. Al-Baihaqi berkata: sisipan ini suatu kekeliruan; itu hanyalah ucapan az-Zuhri. Kemudian ia meriwayatkan, dengan sanadnya, bahwa az-Zuhri berkata: Rasulullah ﷺ melakukan perang Penaklukan, penaklukan Makkah; beliau keluar dari Madinah pada bulan Ramadhan bersama sepuluh ribu kaum muslimin, dan itu pada penghujung delapan setengah tahun sejak kedatangannya di Madinah. Beliau menaklukkan Makkah ketika tersisa tiga belas hari dari Ramadhan.
+
+
+        Al-Baihaqi meriwayatkan, dengan sanadnya, dari Ibnu ''Abbas: Rasulullah ﷺ keluar pada bulan Ramadhan bersama sepuluh ribu kaum muslimin; beliau berpuasa hingga sampai di al-Kadid, kemudian berbuka. Az-Zuhri berkata: yang diambil hanyalah yang terbaru, lalu yang terbaru. Az-Zuhri berkata: dan Rasulullah ﷺ berada di Makkah pada pagi hari ketika tiga belas malam Ramadhan telah berlalu. Kemudian ia menisbahkannya kepada dua kitab Shahih, dengan sanad keduanya. Dan Allah lebih mengetahui.
+
+
+        Al-Baihaqi meriwayatkan, dengan sanadnya, dari Abu Sa''id al-Khudri: Rasulullah ﷺ mengumumkan keberangkatan kepada kami pada tahun Penaklukan ketika dua malam Ramadhan telah berlalu. Kami keluar dalam keadaan berpuasa hingga sampai di al-Kadid. Rasulullah ﷺ memerintahkan kami berbuka, lalu orang-orang terbagi [teks memuat "marha", baca: sharjain], ada yang berpuasa dan ada yang berbuka. Hingga ketika kami sampai di persinggahan tempat bertemu musuh, beliau memerintahkan kami berbuka, maka kami semua berbuka. Imam Ahmad juga meriwayatkannya, dengan sanadnya, dari Abu Sa''id al-Khudri, dengan lafaz yang hampir sama: "ketika beliau sampai di persinggahan terdekat tempat bertemu musuh, beliau memerintahkan kami berbuka, maka kami semua berbuka".'
+  - kind: discussion
+    folded: true
+    page: 286
+    quran_refs: []
+    text_ar: 'قلت: فعلى ما ذكره الزهري من أن الفتح كان يوم الثالث عشر من رمضان، وما ذكره أبو سعيد من أنهم خرجوا من المدينة في ثانى شهر رمضان يقتضي أن مسيرهم كان بين مكة والمدينة في إحدى عشرة ليلة. ولكن روى البيهقي عن أبى الحسين بن الفضل عن عبد الله بن جعفر عن يعقوب ابن سفيان عن الحسن بن الربيع عن ابن إدريس عن محمد بن إسحاق عن الزهري ومحمد بن على ابن الحسين وعاصم بن عمر بن قتادة وعمرو بن شعيب وعبد الله بن أبى بكر وغيرهم قالوا: كان فتح مكة في عشر بقيت من شهر رمضان سنة ثمان.'
+    text:
+      fr: 'Je dis : d''après ce qu''a mentionné az-Zuhrī, que la Conquête eut lieu le treizième jour de ramadan, et ce qu''a mentionné Abū Saʿīd, qu''ils sortirent de Médine le deuxième jour du mois de ramadan, leur marche entre La Mecque et Médine aurait duré onze nuits. Mais al-Bayhaqī a rapporté, avec sa chaîne, d''Ibn Isḥāq, d''az-Zuhrī, de Muḥammad ibn ʿAlī ibn al-Ḥusayn, de ʿĀṣim ibn ʿUmar ibn Qatāda, de ʿAmr ibn Shuʿayb, de ʿAbd Allāh ibn Abī Bakr et d''autres : la conquête de La Mecque eut lieu quand il restait dix jours du mois de ramadan de l''an huit.'
+      en: 'I say: according to what az-Zuhri mentioned, that the Conquest was on the thirteenth day of Ramadan, and what Abu Sa''id mentioned, that they went out from Medina on the second of the month of Ramadan, their march between Mecca and Medina would have been eleven nights. But al-Bayhaqi reported, with his chain, from Ibn Ishaq, from az-Zuhri, Muhammad ibn ''Ali ibn al-Husayn, ''Asim ibn ''Umar ibn Qatada, ''Amr ibn Shu''ayb, ''Abd Allah ibn Abi Bakr and others: the conquest of Mecca was when ten days remained of the month of Ramadan of the year eight.'
+      id: 'Aku berkata: menurut apa yang disebutkan az-Zuhri, bahwa Penaklukan terjadi pada hari ketiga belas Ramadhan, dan apa yang disebutkan Abu Sa''id, bahwa mereka keluar dari Madinah pada tanggal dua bulan Ramadhan, perjalanan mereka antara Makkah dan Madinah berlangsung sebelas malam. Tetapi al-Baihaqi meriwayatkan, dengan sanadnya, dari Ibnu Ishaq, dari az-Zuhri, Muhammad bin ''Ali bin al-Husain, ''Ashim bin ''Umar bin Qatadah, ''Amr bin Syu''aib, ''Abdullah bin Abi Bakar dan lainnya: penaklukan Makkah terjadi ketika tersisa sepuluh hari dari bulan Ramadhan tahun delapan.'
+  - kind: text
+    folded: false
+    page: 286
+    quran_refs: []
+    text_ar: 'قال أبو داود الطيالسي: ثنا وهيب عن جعفر بن محمد عن أبيه عن جابر عن عبد الله قال: خرج رسول الله ﷺ عام الفتح صائما حتى أتى كراع الغميم والناس معه مشاة وركبانا وذلك في شهر رمضان، فقيل يا رسول الله إن الناس قد اشتد عليهم الصوم وإنما ينظرون كيف فعلت؟ فدعا رسول الله ﷺ بقدح فيه ماء فرفعه فشرب والناس ينظرون، فصام بعض الناس وأفطر البعض حتى أخبر النبي ﷺ أن بعضهم صائم فقال رسول الله ﷺ «أولئك العصاة» وقد رواه مسلم من حديث الثقفي والدراوَرْديّ عن جعفر بن محمد. وروى الامام أحمد من حديث محمد بن إسحاق حدثني بشير بن يسار عن ابن عباس قال: خرج رسول الله ﷺ عام الفتح في رمضان فصام وصام المسلمون معه، حتى إذا كان بالكديد دعا بماء في قعب وهو على راحلته فشرب والناس ينظرون يعلمهم أنه قد أفطر، فأفطر المسلمون، تفرد به احمد.'
+    text:
+      fr: 'Abū Dāwūd aṭ-Ṭayālisī dit, avec sa chaîne, de Jābir ibn ʿAbd Allāh : le Messager d''Allah ﷺ sortit en jeûnant, l''année de la Conquête, jusqu''à arriver à Kurāʿ al-Ghamīm, les gens étant avec lui, à pied et montés ; et cela au mois de ramadan. On dit : « Ô Messager d''Allah, le jeûne est devenu dur pour les gens, et ils regardent seulement ce que tu fais. » Le Messager d''Allah ﷺ demanda une coupe où il y avait de l''eau, l''éleva et but, tandis que les gens regardaient. Certains jeûnèrent, et d''autres rompirent le jeûne, jusqu''à ce qu''on informât le Prophète ﷺ que certains jeûnaient. Le Messager d''Allah ﷺ dit : « Ceux-là sont les désobéissants. » Muslim l''a rapporté, avec sa chaîne. L''imam Aḥmad a rapporté, avec sa chaîne, d''Ibn ʿAbbās : le Messager d''Allah ﷺ sortit l''année de la Conquête, en ramadan ; il jeûna, et les musulmans jeûnèrent avec lui, jusqu''à ce que, arrivé à al-Kadīd, il demandât de l''eau dans une écuelle. Il but sur sa monture, tandis que les gens regardaient, pour leur apprendre qu''il avait rompu le jeûne. Et les musulmans rompirent le jeûne. Aḥmad est seul à l''avoir.'
+      en: 'Abu Dawud at-Tayalisi said, with his chain, from Jabir ibn ''Abd Allah: the Messenger of Allah ﷺ went out fasting, in the year of the Conquest, until he came to Kura'' al-Ghamim, the people being with him, on foot and mounted; and that was in the month of Ramadan. It was said: "O Messenger of Allah, the fast has become hard for the people, and they are only looking at what you do." The Messenger of Allah ﷺ called for a cup with water in it, raised it and drank, while the people looked on. Some of the people fasted, and some broke the fast, until the Prophet ﷺ was told that some of them were fasting. The Messenger of Allah ﷺ said: "Those are the disobedient." Muslim reported it, with his chain. Imam Ahmad reported, with his chain, from Ibn ''Abbas: the Messenger of Allah ﷺ went out in the year of the Conquest, in Ramadan; he fasted, and the Muslims fasted with him, until, when he was at al-Kadid, he called for water in a bowl. He drank on his mount, while the people looked on, to let them know that he had broken the fast. And the Muslims broke the fast. Ahmad alone has it.'
+      id: 'Abu Dawud ath-Thayalisi berkata, dengan sanadnya, dari Jabir bin ''Abdullah: Rasulullah ﷺ keluar dalam keadaan berpuasa pada tahun Penaklukan hingga sampai di Kura'' al-Ghamim, dan orang-orang bersamanya, ada yang berjalan kaki dan ada yang berkendaraan; dan itu pada bulan Ramadhan. Dikatakan: "Wahai Rasulullah, puasa telah terasa berat bagi orang-orang, dan mereka hanya melihat apa yang engkau lakukan." Rasulullah ﷺ meminta sebuah cawan berisi air, mengangkatnya dan minum, sementara orang-orang melihat. Sebagian orang berpuasa dan sebagian berbuka, hingga Nabi ﷺ diberi tahu bahwa sebagian mereka berpuasa. Rasulullah ﷺ bersabda: "Mereka itulah orang-orang yang durhaka." Muslim meriwayatkannya, dengan sanadnya. Imam Ahmad meriwayatkan, dengan sanadnya, dari Ibnu ''Abbas: Rasulullah ﷺ keluar pada tahun Penaklukan di bulan Ramadhan; beliau berpuasa dan kaum muslimin berpuasa bersamanya, hingga ketika berada di al-Kadid, beliau meminta air dalam sebuah mangkuk. Beliau minum di atas tunggangannya sementara orang-orang melihat, untuk memberitahu mereka bahwa beliau telah berbuka. Maka kaum muslimin pun berbuka. Ahmad sendirian meriwayatkannya.'
+  quiz:
+  - block: 0
+    question:
+      ar: كم كان مع رسول الله ﷺ من المسلمين عند ابن إسحاق؟
+      fr: Combien de musulmans marchaient avec le Messager d'Allah ﷺ, selon Ibn Isḥāq ?
+      en: How many Muslims marched with the Messenger of Allah ﷺ, according to Ibn Ishaq?
+      id: Berapa kaum muslimin yang berjalan bersama Rasulullah ﷺ menurut Ibnu Ishaq?
+    options:
+      ar:
+      - عشرة آلاف
+      - ألف وأربعمائة
+      - ثلاثة آلاف
+      - ثلاثون ألفا
+      fr:
+      - Dix mille
+      - Mille quatre cents
+      - Trois mille
+      - Trente mille
+      en:
+      - Ten thousand
+      - One thousand four hundred
+      - Three thousand
+      - Thirty thousand
+      id:
+      - Sepuluh ribu
+      - Seribu empat ratus
+      - Tiga ribu
+      - Tiga puluh ribu
+  - block: 2
+    question:
+      ar: لم شرب رسول الله ﷺ نهارا في الطريق؟
+      fr: Pourquoi le Messager d'Allah ﷺ but-il de jour en chemin ?
+      en: Why did the Messenger of Allah ﷺ drink by day on the way?
+      id: Mengapa Rasulullah ﷺ minum di siang hari di jalan?
+    options:
+      ar:
+      - ليراه الناس
+      - لأنه كان مريضا
+      - لأن الشهر قد انقضى
+      - ليكرم وفدا
+      fr:
+      - Pour que les gens le voient
+      - Parce qu'il était malade
+      - Parce que le mois était fini
+      - Pour honorer une délégation
+      en:
+      - So that the people would see him
+      - Because he was ill
+      - Because the month was over
+      - To honor a delegation
+      id:
+      - Agar orang-orang melihatnya
+      - Karena beliau sakit
+      - Karena bulan itu telah berakhir
+      - Untuk menghormati utusan
+  - block: 2
+    question:
+      ar: ماذا كان ابن عباس يقول في صوم المسافر؟
+      fr: Que disait Ibn ʿAbbās du jeûne en voyage ?
+      en: What did Ibn 'Abbas say about fasting on a journey?
+      id: Apa kata Ibnu 'Abbas tentang puasa dalam perjalanan?
+    options:
+      ar:
+      - من شاء صام ومن شاء أفطر
+      - الصوم واجب على كل حال
+      - الفطر واجب على الجميع
+      - يصوم الراكب دون الماشي
+      fr:
+      - Que celui qui veut jeûne, et que celui qui veut ne jeûne pas
+      - Le jeûne reste obligatoire
+      - Tous doivent rompre le jeûne
+      - Seul le cavalier jeûne
+      en:
+      - Let whoever wishes fast and whoever wishes not fast
+      - Fasting remains obligatory
+      - All must break the fast
+      - Only the rider fasts
+      id:
+      - Siapa mau berpuasa, siapa mau berbuka
+      - Puasa tetap wajib
+      - Semua wajib berbuka
+      - Hanya penunggang yang berpuasa
+- id: marche.02
+  title:
+    ar: أبو سفيان بن الحارث
+    fr: Le cousin pardonné
+    en: The cousin forgiven
+    id: Sepupu yang dimaafkan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 287
+    quran_refs: []
+    text_ar: '§فصل في إسلام العباس بن عبد المطلب عم النبي ﷺ وأبى سفيان بن الحارث بن عبد المطلب ابن عم رسول الله ﷺ وعبد الله بن أبى أمية بن المغيرة المخزومي أخى أم سلمة أم المؤمنين وهجرتهم الى رسول الله ﷺ فوجدوه في أثناء الطريق وهو ذاهب الى فتح مكة.§ قال ابن إسحاق: وقد كان العباس بن عبد المطلب لقي رسول الله ﷺ ببعض الطريق، قال ابن هشام: لقيه بالجحفة مهاجرا بعياله وقد كان قبل ذلك مقيما بمكة على سقايته ورسول الله ﷺ عنه راض فيما ذكره ابن شهاب الزهري. قال ابن إسحاق: وقد كان أبو سفيان بن الحارث بن عبد المطلب وعبد الله بن أبى أمية قد لقيا رسول الله ﷺ أيضا بنيق العقاب فيما بين مكة والمدينة والتمسا الدخول عليه، فكلمته أم سلمة فيهما فقالت: يا رسول الله إن ابن عمك وابن عمتك وصهرك قال «لا حاجة لي بهما أما ابن عمى فهتك عرضي، وأما ابن عمتي فهو الّذي قال لي بمكة ما قال» [حاشية: قال السهيليّ: يعنى حين قال له: والله لا آمنت بك حتى تتخذ سلما الى السماء فتعرج فيه وأنا انظر ثم تأتى بصك وأربعة من الملائكة يشهدون أن الله قد أرسلك.] قال فلما خرج اليهما الخبر بذلك ومع أبى سفيان بنى له فقال: والله ليأذنن لي أو لآخذن بيد بنى هذا ثم لنذهبن في الأرض ثم نموت عطشا وجوعا. فلما بلغ ذلك النبي ﷺ رق لهما ثم أذن لهما فدخلا عليه فأسلما،'
+    text:
+      fr: '§Section sur l''islam d''al-ʿAbbās ibn ʿAbd al-Muṭṭalib, l''oncle du Prophète ﷺ, d''Abū Sufyān ibn al-Ḥārith ibn ʿAbd al-Muṭṭalib, le cousin du Messager d''Allah ﷺ, et de ʿAbd Allāh ibn Abī Umayya ibn al-Mughīra al-Makhzūmī, le frère d''Umm Salama, la mère des croyants, et sur leur émigration vers le Messager d''Allah ﷺ : ils le trouvèrent en chemin, alors qu''il allait à la conquête de La Mecque§
+
+
+        Ibn Isḥāq dit : al-ʿAbbās ibn ʿAbd al-Muṭṭalib avait rencontré le Messager d''Allah ﷺ quelque part en chemin. Ibn Hishām dit : il le rencontra à al-Juḥfa, émigrant avec les siens. Avant cela, il demeurait à La Mecque, à sa charge d''abreuver les pèlerins, et le Messager d''Allah ﷺ était satisfait de lui, d''après ce qu''a mentionné Ibn Shihāb az-Zuhrī.
+
+
+        Ibn Isḥāq dit : Abū Sufyān ibn al-Ḥārith ibn ʿAbd al-Muṭṭalib et ʿAbd Allāh ibn Abī Umayya avaient aussi rencontré le Messager d''Allah ﷺ à Nīq al-ʿUqāb, entre La Mecque et Médine, et demandèrent à entrer chez lui. Umm Salama lui parla d''eux et dit : « Ô Messager d''Allah, ce sont le fils de ton oncle paternel, et le fils de ta tante paternelle, ton parent par alliance. » Il dit : « Je n''ai pas besoin d''eux. Quant au fils de mon oncle, il a déchiré mon honneur. Quant au fils de ma tante, c''est lui qui m''a dit à La Mecque ce qu''il a dit. » [note de l''édition : as-Suhaylī dit : il veut dire quand il lui dit : « Par Allah, je ne croirai pas en toi avant que tu ne prennes une échelle vers le ciel, que tu n''y montes pendant que je regarde, puis que tu n''apportes un acte et quatre anges qui témoignent qu''Allah t''a envoyé. »]
+
+
+        Il dit : quand cette nouvelle leur parvint, Abū Sufyān avait avec lui un petit garçon à lui. Il dit : « Par Allah, il m''accordera d''entrer, ou je prendrai la main de mon petit garçon que voici, puis nous nous en irons par la terre et nous mourrons de soif et de faim. » Quand cela parvint au Prophète ﷺ, il s''attendrit pour eux, puis leur accorda d''entrer. Ils entrèrent chez lui et embrassèrent l''islam.'
+      en: '§Section on the Islam of al-''Abbas ibn ''Abd al-Muttalib, the uncle of the Prophet ﷺ, of Abu Sufyan ibn al-Harith ibn ''Abd al-Muttalib, the cousin of the Messenger of Allah ﷺ, and of ''Abd Allah ibn Abi Umayya ibn al-Mughira al-Makhzumi, the brother of Umm Salama, the mother of the believers, and on their emigration to the Messenger of Allah ﷺ: they found him on the way, as he was going to the conquest of Mecca§
+
+
+        Ibn Ishaq said: al-''Abbas ibn ''Abd al-Muttalib had met the Messenger of Allah ﷺ somewhere on the way. Ibn Hisham said: he met him at al-Juhfa, emigrating with his family. Before that he had been staying in Mecca, in his charge of giving water to the pilgrims, and the Messenger of Allah ﷺ was pleased with him, according to what Ibn Shihab az-Zuhri mentioned.
+
+
+        Ibn Ishaq said: Abu Sufyan ibn al-Harith ibn ''Abd al-Muttalib and ''Abd Allah ibn Abi Umayya had also met the Messenger of Allah ﷺ at Niq al-''Uqab, between Mecca and Medina, and asked to come in to him. Umm Salama spoke to him about them and said: "O Messenger of Allah, they are the son of your father''s brother, and the son of your father''s sister, your relative by marriage." He said: "I have no need of them. As for the son of my father''s brother, he tore my honor. As for the son of my father''s sister, it is he who said to me in Mecca what he said." [note from the edition: as-Suhayli said: he means when he said to him: "By Allah, I will not believe in you until you take a ladder to heaven and climb up it while I watch, then bring a deed and four angels who testify that Allah has sent you."]
+
+
+        He said: when that news came out to them, Abu Sufyan had with him a little son of his. He said: "By Allah, he will give me leave, or I will take the hand of this little son of mine, then we will go off into the land and die of thirst and hunger." When that reached the Prophet ﷺ, he was moved with pity for them, then gave them leave. They came in to him and embraced Islam.'
+      id: '§Bagian tentang keislaman al-''Abbas bin ''Abdul Muththalib, paman Nabi ﷺ, Abu Sufyan bin al-Harits bin ''Abdul Muththalib, sepupu Rasulullah ﷺ, dan ''Abdullah bin Abi Umayyah bin al-Mughirah al-Makhzumi, saudara Ummu Salamah ibu kaum mukminin, serta hijrah mereka kepada Rasulullah ﷺ: mereka menjumpainya di tengah jalan ketika beliau pergi menuju penaklukan Makkah§
+
+
+        Ibnu Ishaq berkata: al-''Abbas bin ''Abdul Muththalib telah bertemu Rasulullah ﷺ di suatu tempat di jalan. Ibnu Hisyam berkata: ia bertemu beliau di al-Juhfah, berhijrah bersama keluarganya. Sebelum itu ia tinggal di Makkah memegang tugas memberi minum jamaah haji, dan Rasulullah ﷺ rida kepadanya, menurut apa yang disebutkan Ibnu Syihab az-Zuhri.
+
+
+        Ibnu Ishaq berkata: Abu Sufyan bin al-Harits bin ''Abdul Muththalib dan ''Abdullah bin Abi Umayyah juga telah bertemu Rasulullah ﷺ di Niq al-''Uqab, antara Makkah dan Madinah, dan meminta izin masuk menemuinya. Ummu Salamah berbicara kepadanya tentang keduanya dan berkata: "Wahai Rasulullah, mereka putra pamanmu, dan putra bibimu yang juga iparmu." Beliau bersabda: "Aku tidak membutuhkan keduanya. Adapun putra pamanku, ia telah merobek kehormatanku. Adapun putra bibiku, dialah yang mengatakan kepadaku di Makkah apa yang ia katakan." [catatan edisi: as-Suhaili berkata: maksudnya ketika ia berkata kepadanya: "Demi Allah, aku tidak akan beriman kepadamu hingga engkau mengambil tangga ke langit lalu menaikinya sementara aku melihat, kemudian engkau membawa sebuah akta dan empat malaikat yang bersaksi bahwa Allah telah mengutusmu."]
+
+
+        Ia berkata: ketika berita itu sampai kepada keduanya, Abu Sufyan membawa seorang putra kecilnya. Ia berkata: "Demi Allah, beliau akan mengizinkanku, atau aku akan menggandeng tangan putra kecilku ini, lalu kami pergi di muka bumi hingga mati kehausan dan kelaparan." Ketika hal itu sampai kepada Nabi ﷺ, beliau iba kepada keduanya, lalu mengizinkan mereka. Keduanya masuk menemuinya dan masuk Islam.'
+  - kind: text
+    folded: false
+    page: 287
+    quran_refs: []
+    text_ar: 'وأنشد أبو سفيان قوله في إسلامه واعتذر اليه مما كان مضى منه: لعمرك أنى يوم أحمل راية / لتغلب خيل اللات خيل محمد لكالمدلج الحيران أظلم ليله / فهذا أواني حين أهدى وأهتدى هداني هاد غير نفسي ونالني / مع الله من طردت كل مطرد أصد وأنأى جاهدا عن محمد / وأدعى وإن لم أنتسب من محمد هموا ما هموا من لم يقل بهواهم / وإن كان ذا رأى يلم ويفند أريد لأرضيهم ولست بلائط / مع القوم ما لم أهد في كل مقعد فقل لثقيف لا أريد قتالها / وقل لثقيف تلك عيرى أوعدى فما كنت في الجيش الّذي نال عامر / وما كان عن جرى لساني ولا يدي قبائل جاءت من بلاد بعيدة / نزائع جاءت من سهام وسردد قال ابن إسحاق: فزعموا أنه حين أنشد رسول الله ﷺ ونالني مع الله من طردت كل مطرد، ضرب رسول الله ﷺ بيده في صدره وقال «أنت طردتني كل مطرد».'
+    text:
+      fr: 'Abū Sufyān récita ses vers sur son islam, s''excusant auprès de lui de ce qui avait été de sa part :
+
+
+        Par ta vie, le jour où je portais un étendard / pour que la cavalerie d''al-Lāt vainquît la cavalerie de Muḥammad,
+
+
+        j''étais comme le voyageur de nuit, égaré, dont la nuit s''est obscurcie ; / voici mon heure, où je suis guidé et me laisse guider.
+
+
+        Un guide autre que moi-même m''a guidé, et m''a atteint, / avec Allah, celui que j''avais chassé de toutes parts.
+
+
+        Je me détournais et m''éloignais de toutes mes forces de Muḥammad, / et l''on me disait de Muḥammad, même si je ne m''en réclamais pas.
+
+
+        Eux, ils sont ce qu''ils sont : qui ne parle pas selon leur passion, / fût-il homme de jugement, est blâmé et démenti.
+
+
+        Je voulais les satisfaire, sans m''attacher / à ces gens, tant que je n''étais pas guidé, en toute assemblée.
+
+
+        Dis donc à Thaqīf que je ne veux pas la combattre, / et dis à Thaqīf : menace un autre que moi [le texte porte « ʿīrī », lire : ghayrī].
+
+
+        Je n''étais pas dans l''armée qui frappa ʿĀmir, / et ce ne fut le fait ni de ma langue ni de ma main :
+
+
+        des tribus venues de contrées lointaines, / des étrangères venues de Sahām et de Surdad.
+
+
+        Ibn Isḥāq dit : on prétend que, lorsqu''il récita au Messager d''Allah ﷺ « et m''a atteint, avec Allah, celui que j''avais chassé de toutes parts », le Messager d''Allah ﷺ lui frappa la poitrine de la main et dit : « C''est toi qui m''as chassé de toutes parts ! »'
+      en: 'Abu Sufyan recited his verses on his Islam, apologizing to him for what had come from him:
+
+
+        By your life, the day I carried a banner / so that the horsemen of al-Lat would overcome the horsemen of Muhammad,
+
+
+        I was like the night traveler, bewildered, whose night has grown dark; / this is my time, when I am guided and let myself be guided.
+
+
+        A guide other than myself guided me, and there reached me, / with Allah, the one I had driven away on every side.
+
+
+        I turned away and kept far, with all my strength, from Muhammad, / and I was called one of Muhammad''s, even if I did not claim it.
+
+
+        They are what they are: whoever does not speak by their passion, / though he be a man of judgment, is blamed and belied.
+
+
+        I wanted to please them, without attaching myself / to these people, so long as I was not guided, in every gathering.
+
+
+        So say to Thaqif that I do not want to fight them, / and say to Thaqif: threaten someone other than me [the text has "''iri", read: ghayri].
+
+
+        I was not in the army that struck ''Amir, / and it was the doing neither of my tongue nor of my hand:
+
+
+        tribes that came from distant lands, / strangers that came from Saham and Surdad.
+
+
+        Ibn Ishaq said: they claim that when he recited to the Messenger of Allah ﷺ "and there reached me, with Allah, the one I had driven away on every side", the Messenger of Allah ﷺ struck his chest with his hand and said: "It is you who drove me away on every side!"'
+      id: 'Abu Sufyan melantunkan syairnya tentang keislamannya, meminta maaf kepada beliau atas apa yang telah lalu darinya:
+
+
+        Demi umurmu, pada hari aku membawa panji / agar pasukan berkuda al-Lat mengalahkan pasukan berkuda Muhammad,
+
+
+        aku seperti pejalan malam yang bingung, yang malamnya menjadi gelap; / inilah saatku, ketika aku diberi petunjuk dan mengikuti petunjuk.
+
+
+        Seorang pemberi petunjuk selain diriku menunjukiku, dan sampailah kepadaku, / bersama Allah, orang yang telah kuusir ke segala arah.
+
+
+        Aku berpaling dan menjauh sekuat tenaga dari Muhammad, / dan aku disebut dari kalangan Muhammad, walaupun aku tidak menisbahkan diri.
+
+
+        Mereka adalah mereka: siapa yang tidak berbicara menurut hawa nafsu mereka, / walaupun ia orang yang berpendirian, dicela dan didustakan.
+
+
+        Aku ingin membuat mereka rida, tanpa melekat / pada kaum itu selama aku belum diberi petunjuk, di setiap majelis.
+
+
+        Maka katakanlah kepada Tsaqif bahwa aku tidak ingin memeranginya, / dan katakanlah kepada Tsaqif: ancamlah selain aku [teks memuat "''iri", baca: ghairi].
+
+
+        Aku tidak berada dalam pasukan yang menyerang ''Amir, / dan itu bukan perbuatan lidahku maupun tanganku:
+
+
+        suku-suku yang datang dari negeri-negeri yang jauh, / orang-orang asing yang datang dari Saham dan Surdad.
+
+
+        Ibnu Ishaq berkata: mereka menyatakan bahwa ketika ia melantunkan kepada Rasulullah ﷺ "dan sampailah kepadaku, bersama Allah, orang yang telah kuusir ke segala arah", Rasulullah ﷺ menepuk dadanya dengan tangannya dan bersabda: "Engkaulah yang mengusirku ke segala arah!"'
+  quiz:
+  - block: 0
+    question:
+      ar: من كلم رسول الله ﷺ في شأن الرجلين؟
+      fr: Qui parla au Messager d'Allah ﷺ en faveur des deux hommes ?
+      en: Who spoke to the Messenger of Allah ﷺ for the two men?
+      id: Siapa yang berbicara kepada Rasulullah ﷺ tentang kedua orang itu?
+    options:
+      ar:
+      - أم سلمة
+      - عائشة
+      - أبو بكر
+      - العباس
+      fr:
+      - Umm Salama
+      - ʿĀʾisha
+      - Abū Bakr
+      - Al-ʿAbbās
+      en:
+      - Umm Salama
+      - '''A''isha'
+      - Abu Bakr
+      - Al-'Abbas
+      id:
+      - Ummu Salamah
+      - '''Aisyah'
+      - Abu Bakar
+      - Al-'Abbas
+  - block: 0
+    question:
+      ar: ما الذي قاله أبو سفيان بن الحارث حين لم يؤذن له؟
+      fr: Que dit Abū Sufyān ibn al-Ḥārith devant le refus ?
+      en: What did Abu Sufyan ibn al-Harith say at the refusal?
+      id: Apa kata Abu Sufyan bin al-Harits ketika ditolak?
+    options:
+      ar:
+      - يذهب بابنه في الأرض حتى يموتا جوعا وعطشا
+      - يرجع إلى مكة للقتال
+      - يلحق بالروم
+      - ينتظر حتى الحج
+      fr:
+      - Qu'il s'en irait avec son fils mourir de faim et de soif
+      - Qu'il rentrerait à La Mecque combattre
+      - Qu'il rejoindrait les Byzantins
+      - Qu'il attendrait le pèlerinage
+      en:
+      - That he would go off with his son to die of hunger and thirst
+      - That he would return to Mecca to fight
+      - That he would join the Byzantines
+      - That he would wait for the pilgrimage
+      id:
+      - Ia akan pergi bersama putranya hingga mati lapar dan haus
+      - Ia akan kembali ke Makkah untuk berperang
+      - Ia akan bergabung dengan Romawi
+      - Ia akan menunggu musim haji
+  - block: 1
+    question:
+      ar: ماذا قال له رسول الله ﷺ حين أنشده شعره؟
+      fr: Que lui dit le Messager d'Allah ﷺ en entendant ses vers ?
+      en: What did the Messenger of Allah ﷺ say to him on hearing his verses?
+      id: Apa sabda Rasulullah ﷺ kepadanya ketika mendengar syairnya?
+    options:
+      ar:
+      - أنت طردتني كل مطرد
+      - أحسنت في الشعر
+      - لا تنشد بعد اليوم
+      - ارجع إلى قومك
+      fr:
+      - C'est toi qui m'as chassé de toutes parts
+      - Tes vers sont beaux
+      - Ne récite plus de vers
+      - Retourne chez les tiens
+      en:
+      - It is you who drove me away on every side
+      - Your verses are fine
+      - Recite no more verses
+      - Go back to your people
+      id:
+      - Engkaulah yang mengusirku ke segala arah
+      - Syairmu bagus
+      - Jangan bersyair lagi
+      - Kembalilah kepada kaummu
+- id: marche.03
+  title:
+    ar: مر الظهران
+    fr: La halte de Marr aẓ-Ẓahrān
+    en: The halt at Marr az-Zahran
+    id: Persinggahan Marr azh-Zhahran
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 288
+    quran_refs: []
+    text_ar: '§فصل§ ولما انتهى رسول الله ﷺ الى مر الظهران نزل فيه فأقام كما روى البخاري عن يحيى بن بكير عن الليث ومسلم عن أبى الطاهر عن ابن وهب كلاهما عن يونس عن الزهري عن أبى سلمة عن جابر قال: كنا مع رسول الله ﷺ بمر الظهران نجتنى الكباث، وإن رسول الله ﷺ قال «عليكم بالأسود منه فإنه أطيب» قالوا يا رسول الله أكنت ترعى الغنم؟ قال «نعم وهل من نبي الا وقد رعاها» وقال البيهقي عن الحاكم عن الأصم عن احمد بن عبد الجبار عن يونس بن بكير عن سنان بن إسماعيل عن أبى الوليد سعيد بن مينا قال: لما فرغ أهل مكة ورجعوا أمرهم رسول الله ﷺ بالمسير الى مكة، فلما انتهى الى مر الظهران نزل بالعقبة فأرسل الجناة يجتنون الكباث، فقلت لسعيد وما هو؟ قال ثمر الأراك قال فانطلق ابن مسعود فيمن يجتنى، قال فجعل أحدهم إذا أصاب حبة طيبة قذفها في فيه، وكانوا ينظرون إلى دقة ساقى ابن مسعود وهو يرقى في الشجرة فيضحكون فقال رسول الله ﷺ «تعجبون من دقة ساقيه فو الّذي نفسي بيده لهما أثقل في الميزان من أحد» وكان ابن مسعود ما اجتنى من شيء جاء به وخياره الى رسول الله ﷺ فقال في ذلك: هذا جناي وخياره فيه / إذ كل جان يده الى فيه وفي الصحيحين عن أنس قال: أنفجنا أرنبا ونحن بمر الظهران فسعى القوم فلغبوا فادركتها فأخذتها فأتيت بها أبا طلحة فذبحها، وبعث إلى رسول الله ﷺ بوركها وفخذيها فقبله.'
+    text:
+      fr: '§Section§
+
+
+        Quand le Messager d''Allah ﷺ parvint à Marr aẓ-Ẓahrān, il y fit halte et y resta. Al-Bukhārī et Muslim ont rapporté, avec leur chaîne, de Jābir : nous étions avec le Messager d''Allah ﷺ à Marr aẓ-Ẓahrān, à cueillir des kabāth. Le Messager d''Allah ﷺ dit : « Prenez les noirs, ce sont les meilleurs. » Ils dirent : « Ô Messager d''Allah, gardais-tu les moutons ? » Il dit : « Oui. Et y a-t-il un prophète qui ne les ait gardés ? »
+
+
+        Al-Bayhaqī dit, avec sa chaîne, d''Abū al-Walīd Saʿīd ibn Mīnā, sans citer le Compagnon : quand les gens de La Mecque eurent fini et furent revenus, le Messager d''Allah ﷺ leur ordonna de marcher vers La Mecque. Quand il parvint à Marr aẓ-Ẓahrān, il fit halte à al-ʿAqaba et envoya des cueilleurs cueillir des kabāth. Je dis à Saʿīd : « Qu''est-ce que c''est ? » Il dit : « Les fruits de l''arāk. » Il dit : Ibn Masʿūd alla parmi ceux qui cueillaient. Quand l''un d''eux trouvait un bon grain, il le jetait dans sa bouche. Ils regardaient la minceur des jambes d''Ibn Masʿūd pendant qu''il montait dans l''arbre, et riaient. Le Messager d''Allah ﷺ dit : « Vous étonnez-vous de la minceur de ses jambes ? Par Celui qui tient mon âme dans Sa main, elles sont plus lourdes dans la Balance qu''Uḥud. » Et Ibn Masʿūd apportait au Messager d''Allah ﷺ tout ce qu''il cueillait, avec les meilleurs dedans. Il dit à ce sujet :
+
+
+        Voici ma cueillette, et les meilleurs y sont, / quand tout cueilleur porte la main à sa bouche.
+
+
+        Dans les deux Ṣaḥīḥ, d''après Anas : nous levâmes un lièvre, alors que nous étions à Marr aẓ-Ẓahrān. Les gens coururent et s''épuisèrent ; je le rejoignis et le pris. Je l''apportai à Abū Ṭalḥa, qui l''égorgea et en envoya au Messager d''Allah ﷺ la hanche et les cuisses. Il l''accepta.'
+      en: '§Section§
+
+
+        When the Messenger of Allah ﷺ reached Marr az-Zahran, he halted there and stayed. Al-Bukhari and Muslim reported, with their chain, from Jabir: we were with the Messenger of Allah ﷺ at Marr az-Zahran, picking kabath. The Messenger of Allah ﷺ said: "Take the black ones, for they are the best." They said: "O Messenger of Allah, did you use to herd sheep?" He said: "Yes. And is there any prophet who has not herded them?"
+
+
+        Al-Bayhaqi said, with his chain, from Abu al-Walid Sa''id ibn Mina, without naming the Companion: when the people of Mecca had finished and returned, the Messenger of Allah ﷺ ordered them to march to Mecca. When he reached Marr az-Zahran, he halted at al-''Aqaba and sent pickers to pick kabath. I said to Sa''id: "What is it?" He said: "The fruit of the arak." He said: Ibn Mas''ud went among those who were picking. When one of them came upon a good berry, he threw it into his mouth. They were looking at the thinness of Ibn Mas''ud''s legs as he climbed the tree, and laughing. The Messenger of Allah ﷺ said: "Do you wonder at the thinness of his legs? By Him in whose hand is my soul, they are heavier in the Balance than Uhud." And whatever Ibn Mas''ud picked, he brought it to the Messenger of Allah ﷺ with the best in it. He said about that:
+
+
+        This is my picking, and the best of it is in it, / when every picker has his hand to his mouth.
+
+
+        In the two Sahihs, from Anas: we started a hare while we were at Marr az-Zahran. The people ran and grew exhausted; I caught up with it and took it. I brought it to Abu Talha, who slaughtered it and sent its hip and its thighs to the Messenger of Allah ﷺ. He accepted it.'
+      id: '§Bagian§
+
+
+        Ketika Rasulullah ﷺ sampai di Marr azh-Zhahran, beliau singgah dan tinggal di sana. Al-Bukhari dan Muslim meriwayatkan, dengan sanad keduanya, dari Jabir: kami bersama Rasulullah ﷺ di Marr azh-Zhahran memetik kabats. Rasulullah ﷺ bersabda: "Ambillah yang hitam, karena itu yang paling baik." Mereka berkata: "Wahai Rasulullah, apakah engkau dahulu menggembala kambing?" Beliau bersabda: "Ya. Adakah seorang nabi yang tidak pernah menggembalakannya?"
+
+
+        Al-Baihaqi berkata, dengan sanadnya, dari Abu al-Walid Sa''id bin Mina, tanpa menyebut sahabat: ketika penduduk Makkah selesai dan pulang, Rasulullah ﷺ memerintahkan mereka berjalan ke Makkah. Ketika sampai di Marr azh-Zhahran, beliau singgah di al-''Aqabah dan mengirim para pemetik untuk memetik kabats. Aku berkata kepada Sa''id: "Apa itu?" Ia berkata: "Buah arak." Ia berkata: Ibnu Mas''ud pergi bersama orang-orang yang memetik. Jika salah seorang dari mereka mendapat butir yang bagus, ia melemparkannya ke mulutnya. Mereka memandang kurusnya kedua betis Ibnu Mas''ud ketika ia memanjat pohon, lalu tertawa. Rasulullah ﷺ bersabda: "Apakah kalian heran dengan kurusnya kedua betisnya? Demi Dia yang jiwaku di tangan-Nya, keduanya lebih berat dalam Timbangan daripada Uhud." Apa pun yang dipetik Ibnu Mas''ud, ia membawanya dengan yang terbaik di dalamnya kepada Rasulullah ﷺ. Ia berkata tentang itu:
+
+
+        Inilah petikanku, dan yang terbaik ada di dalamnya, / ketika setiap pemetik tangannya ke mulutnya.
+
+
+        Dalam dua kitab Shahih, dari Anas: kami menghalau seekor kelinci ketika kami berada di Marr azh-Zhahran. Orang-orang berlari hingga kelelahan; aku menyusulnya dan menangkapnya. Aku membawanya kepada Abu Thalhah, yang menyembelihnya dan mengirimkan pinggul dan kedua pahanya kepada Rasulullah ﷺ. Beliau menerimanya.'
+  quiz:
+  - block: 0
+    question:
+      ar: ما العمل الذي عمله كل نبي بحسب الحديث؟
+      fr: Quel travail tout prophète a-t-il fait, selon ce hadith ?
+      en: What work did every prophet do, according to this hadith?
+      id: Pekerjaan apa yang dilakukan setiap nabi menurut hadits ini?
+    options:
+      ar:
+      - رعي الغنم
+      - التجارة
+      - الزراعة
+      - النجارة
+      fr:
+      - Garder les moutons
+      - Le commerce
+      - L'agriculture
+      - La menuiserie
+      en:
+      - Herding sheep
+      - Trade
+      - Farming
+      - Carpentry
+      id:
+      - Menggembala kambing
+      - Berdagang
+      - Bertani
+      - Bertukang kayu
+  - block: 0
+    question:
+      ar: ماذا قال رسول الله ﷺ عن ساقي ابن مسعود؟
+      fr: Que dit le Messager d'Allah ﷺ des jambes d'Ibn Masʿūd ?
+      en: What did the Messenger of Allah ﷺ say of Ibn Mas'ud's legs?
+      id: Apa sabda Rasulullah ﷺ tentang kedua betis Ibnu Mas'ud?
+    options:
+      ar:
+      - هما أثقل في الميزان من أحد
+      - هما أسرع من الخيل
+      - لا تصلحان للقتال
+      - ستقويان بعد حين
+      fr:
+      - Elles sont plus lourdes dans la Balance qu'Uḥud
+      - Elles sont plus rapides que les chevaux
+      - Elles ne valent rien au combat
+      - Elles se renforceront
+      en:
+      - They are heavier in the Balance than Uhud
+      - They are faster than horses
+      - They are no good for fighting
+      - They will grow stronger
+      id:
+      - Keduanya lebih berat dalam Timbangan daripada Uhud
+      - Keduanya lebih cepat dari kuda
+      - Keduanya tidak cocok untuk perang
+      - Keduanya akan menjadi kuat
+  - block: 0
+    question:
+      ar: ماذا كان ابن مسعود يصنع بأطيب الثمر؟
+      fr: Que faisait Ibn Masʿūd des meilleurs fruits ?
+      en: What did Ibn Mas'ud do with the best fruit?
+      id: Apa yang dilakukan Ibnu Mas'ud dengan buah terbaik?
+    options:
+      ar:
+      - يأتي به رسول الله ﷺ
+      - يأكله في الشجرة
+      - يبيعه
+      - يدفنه
+      fr:
+      - Il les apportait au Messager d'Allah ﷺ
+      - Il les mangeait dans l'arbre
+      - Il les vendait
+      - Il les enterrait
+      en:
+      - He brought it to the Messenger of Allah ﷺ
+      - He ate it in the tree
+      - He sold it
+      - He buried it
+      id:
+      - Membawanya kepada Rasulullah ﷺ
+      - Memakannya di pohon
+      - Menjualnya
+      - Menguburnya
+- id: marche.04
+  title:
+    ar: العباس على البغلة
+    fr: Al-ʿAbbās sur la mule blanche
+    en: Al-'Abbas on the white mule
+    id: Al-'Abbas di atas bagal putih
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 288
+    quran_refs: []
+    text_ar: 'وقال ابن إسحاق: ونزل رسول الله ﷺ مر الظهران وقد عميت الاخبار عن قريش فلا يأتيهم خبر عن رسول الله ﷺ ولا يدرون ما رسول الله ﷺ فاعل، وخرج في تلك الليالي أبو سفيان بن حرب وحكيم ابن حزام وبديل بن ورقاء يتجسسون الاخبار وينظرون هل يجدون خبرا أو يسمعون به. وذكره ابن لهيعة عن أبى الأسود عن عروة أن رسول الله ﷺ بعث بين يديه عيونا خيلا يقتصون العيون وخزاعة لا تدع أحدا يمضى وراءها، فلما جاء أبو سفيان وأصحابه أخذتهم خيل المسلمين وقام اليه عمر يجأ في عنقه حتى أجاره العباس بن عبد المطلب وكان صاحبا لأبي سفيان. قال ابن إسحاق: وقال العباس حين نزل رسول الله ﷺ مر الظهران قلت واصباح قريش والله لئن دخل رسول الله ﷺ مكة عنوة قبل أن يأتوه فيستأمنوه إنه لهلاك قريش الى آخر الدهر، قال فجلست على بغلة رسول الله ﷺ البيضاء فخرجت عليها حتى جئت الأراك فقلت لعلى أجد بعض الحطابة أو صاحب لبن أو ذا حاجة يأتى مكة فيخبرهم بمكان رسول الله ﷺ يخرجوا اليه فيستأمنوه قبل أن يدخل عليهم عنوة،'
+    text:
+      fr: 'Ibn Isḥāq dit : le Messager d''Allah ﷺ fit halte à Marr aẓ-Ẓahrān. Les nouvelles avaient été cachées à Quraysh : aucune ne leur venait du Messager d''Allah ﷺ, et ils ne savaient pas ce que ferait le Messager d''Allah ﷺ. Ces nuits-là, Abū Sufyān ibn Ḥarb, Ḥakīm ibn Ḥizām et Budayl ibn Warqāʾ sortirent épier les nouvelles et voir s''ils trouveraient quelque nouvelle ou en entendraient. Ibn Lahīʿa a mentionné, avec sa chaîne, de ʿUrwa, que le Messager d''Allah ﷺ envoya devant lui des éclaireurs à cheval qui suivaient la trace des espions, et que les Khuzāʿa ne laissaient passer personne derrière eux. Quand Abū Sufyān et ses compagnons vinrent, les cavaliers musulmans les prirent. ʿUmar se leva vers lui, le frappant au cou, jusqu''à ce qu''al-ʿAbbās ibn ʿAbd al-Muṭṭalib lui accordât sa protection ; il était ami d''Abū Sufyān.
+
+
+        Ibn Isḥāq dit : al-ʿAbbās dit : quand le Messager d''Allah ﷺ fit halte à Marr aẓ-Ẓahrān, je dis : malheur au matin de Quraysh ! Par Allah, si le Messager d''Allah ﷺ entre à La Mecque de force avant qu''ils ne viennent lui demander la sauvegarde, c''est la perte de Quraysh jusqu''à la fin des temps. Je m''assis sur la mule blanche du Messager d''Allah ﷺ et je partis dessus, jusqu''à arriver à al-Arāk. Je me dis : peut-être trouverai-je un ramasseur de bois, un homme au lait ou quelqu''un qui a affaire et se rend à La Mecque, pour les informer de l''endroit où est le Messager d''Allah ﷺ, afin qu''ils sortent vers lui et lui demandent la sauvegarde avant qu''il n''entre chez eux de force.'
+      en: 'Ibn Ishaq said: the Messenger of Allah ﷺ halted at Marr az-Zahran. The news had been hidden from Quraysh: no news came to them of the Messenger of Allah ﷺ, and they did not know what the Messenger of Allah ﷺ would do. On those nights Abu Sufyan ibn Harb, Hakim ibn Hizam and Budayl ibn Warqa'' went out spying for news and looking to see whether they would find any news or hear of it. Ibn Lahi''a mentioned, with his chain, from ''Urwa, that the Messenger of Allah ﷺ sent before him scouts on horseback who tracked the spies, and that Khuza''a let no one pass behind them. When Abu Sufyan and his companions came, the horsemen of the Muslims took them. ''Umar rose toward him, striking him on the neck, until al-''Abbas ibn ''Abd al-Muttalib granted him protection; he was a friend of Abu Sufyan.
+
+
+        Ibn Ishaq said: al-''Abbas said: when the Messenger of Allah ﷺ halted at Marr az-Zahran, I said: woe to the morning of Quraysh! By Allah, if the Messenger of Allah ﷺ enters Mecca by force before they come to him and ask for safety, it is the ruin of Quraysh until the end of time. I sat on the white mule of the Messenger of Allah ﷺ and went out on it, until I came to al-Arak. I said: perhaps I will find some gatherer of wood, or a man with milk, or someone with an errand going to Mecca, to tell them of the place of the Messenger of Allah ﷺ, so that they come out to him and ask him for safety before he enters upon them by force.'
+      id: 'Ibnu Ishaq berkata: Rasulullah ﷺ singgah di Marr azh-Zhahran. Berita telah tertutup dari Quraisy: tidak ada kabar yang datang kepada mereka tentang Rasulullah ﷺ, dan mereka tidak tahu apa yang akan dilakukan Rasulullah ﷺ. Pada malam-malam itu Abu Sufyan bin Harb, Hakim bin Hizam dan Budail bin Warqa'' keluar mencari-cari berita dan melihat apakah mereka menemukan kabar atau mendengarnya. Ibnu Lahi''ah menyebutkan, dengan sanadnya, dari ''Urwah, bahwa Rasulullah ﷺ mengirim di depannya mata-mata berkuda yang melacak para mata-mata, dan Khuza''ah tidak membiarkan seorang pun lewat di belakang mereka. Ketika Abu Sufyan dan kawan-kawannya datang, pasukan berkuda kaum muslimin menangkap mereka. ''Umar bangkit kepadanya sambil memukul lehernya, hingga al-''Abbas bin ''Abdul Muththalib memberinya perlindungan; ia adalah sahabat Abu Sufyan.
+
+
+        Ibnu Ishaq berkata: al-''Abbas berkata: ketika Rasulullah ﷺ singgah di Marr azh-Zhahran, aku berkata: celakalah pagi Quraisy! Demi Allah, jika Rasulullah ﷺ memasuki Makkah dengan kekuatan sebelum mereka mendatanginya dan meminta keamanan, itulah kebinasaan Quraisy sampai akhir zaman. Aku duduk di atas bagal putih Rasulullah ﷺ dan keluar dengannya hingga sampai di al-Arak. Aku berkata: barangkali aku menemukan pencari kayu bakar, atau pemilik susu, atau orang yang punya keperluan dan datang ke Makkah, sehingga ia memberitahu mereka tentang tempat Rasulullah ﷺ, agar mereka keluar kepadanya dan meminta keamanan sebelum beliau masuk kepada mereka dengan kekuatan.'
+  - kind: text
+    folded: false
+    page: 289
+    quran_refs: []
+    text_ar: 'قال فو الله إني لأسير عليها وألتمس ما خرجت له إذا سمعت كلام أبى سفيان وبديل بن ورقاء وهما يتراجعان وأبو سفيان يقول: ما رأيت كالليلة نيرانا قط ولا عسكرا. قال يقول بديل: هذه والله خزاعة حمشتها الحرب، قال يقول أبو سفيان: خزاعة أذل وأقل من أن تكون هذه نيرانها وعسكرها. قال فعرفت صوته فقلت يأبا حنظلة؟ فعرف صوتي فقال أبو الفضل؟ قال قلت نعم، قال مالك فدى لك أبى وأمى؟ قال قلت ويحك يا أبا سفيان هذا رسول الله ﷺ في الناس فقال واصباح قريش والله، فما الحيلة فداك أبى وأمى؟ قال قلت والله لئن ظفر بك ليضربن عنقك فاركب في عجز هذه البغلة حتى آتى بك رسول الله ﷺ فأستأمنه لك، قال فركب خلفي ورجع صاحباه [حاشية: صاحباه بديل بن ورقاء وحكيم بن حزام.] وقال عروة: بل ذهبا الى النبي ﷺ فأسلما وجعل يستخبرهما عن أهل مكة. وقال الزهري وموسى بن عقبة: بل دخلوا مع العباس على رسول الله ﷺ. [قال ابن إسحاق: قال فجئت به كلما مررت بنار من نيران المسلمين قالوا من هذا؟ فإذا رأوا بغلة رسول الله ﷺ وأنا عليها قالوا عم رسول الله ﷺ على بغلة رسول الله ﷺ، حتى مررت بنار عمر بن الخطاب فقال من هذا؟ وقام الىّ، فلما رأى أبا سفيان على عجز الدابة قال أبو سفيان عدو الله [الحمد لله الّذي أمكن منك بغير عقد ولا عهد؟'
+    text:
+      fr: 'Il dit : par Allah, j''avançais dessus, cherchant ce pour quoi j''étais sorti, quand j''entendis la voix d''Abū Sufyān et de Budayl ibn Warqāʾ, qui échangeaient des paroles. Abū Sufyān disait : « Je n''ai jamais vu de feux comme cette nuit, ni de camp. » Budayl disait : « Par Allah, ce sont les Khuzāʿa, que la guerre a enflammés. » Abū Sufyān disait : « Les Khuzāʿa sont trop vils et trop peu nombreux pour que ce soient là leurs feux et leur camp. » Je reconnus sa voix et dis : « Ô Abū Ḥanẓala ? » Il reconnut ma voix et dit : « Abū al-Faḍl ? » Je dis : « Oui. » Il dit : « Qu''as-tu ? Que mon père et ma mère te servent de rançon ! » Je dis : « Malheur à toi, Abū Sufyān ! Voici le Messager d''Allah ﷺ parmi les gens. » Il dit : « Malheur au matin de Quraysh, par Allah ! Que faire ? Que mon père et ma mère te servent de rançon ! » Je dis : « Par Allah, s''il met la main sur toi, il te fera trancher le cou. Monte donc en croupe de cette mule, que je t''amène au Messager d''Allah ﷺ et que je lui demande la sauvegarde pour toi. »
+
+
+        Il dit : il monta derrière moi, et ses deux compagnons s''en retournèrent [note de l''édition : ses deux compagnons sont Budayl ibn Warqāʾ et Ḥakīm ibn Ḥizām]. ʿUrwa dit : ils allèrent plutôt chez le Prophète ﷺ et embrassèrent l''islam, et il se mit à les interroger sur les gens de La Mecque. Az-Zuhrī et Mūsā ibn ʿUqba dirent : ils entrèrent plutôt avec al-ʿAbbās chez le Messager d''Allah ﷺ.
+
+
+        [Ibn Isḥāq dit : il dit : je l''amenai. Chaque fois que je passais près d''un des feux des musulmans, ils disaient : « Qui est-ce ? » Et quand ils voyaient la mule du Messager d''Allah ﷺ et moi dessus, ils disaient : « L''oncle du Messager d''Allah ﷺ, sur la mule du Messager d''Allah ﷺ. » Je passai enfin près du feu de ʿUmar ibn al-Khaṭṭāb. Il dit : « Qui est-ce ? » et se leva vers moi. Quand il vit Abū Sufyān en croupe de la bête, il dit : « Abū Sufyān, l''ennemi d''Allah ! [Louange à Allah, qui a donné prise sur toi sans pacte ni engagement. »'
+      en: 'He said: by Allah, I was going along on it, looking for what I had come out for, when I heard the voice of Abu Sufyan and Budayl ibn Warqa'', speaking back and forth. Abu Sufyan was saying: "I have never seen fires like tonight, nor a camp." Budayl was saying: "By Allah, these are Khuza''a, whom war has inflamed." Abu Sufyan was saying: "Khuza''a are too low and too few for these to be their fires and their camp." I recognized his voice and said: "O Abu Hanzala?" He recognized my voice and said: "Abu al-Fadl?" I said: "Yes." He said: "What is the matter with you? May my father and my mother be your ransom!" I said: "Woe to you, Abu Sufyan! This is the Messenger of Allah ﷺ among the people." He said: "Woe to the morning of Quraysh, by Allah! What is to be done? May my father and my mother be your ransom!" I said: "By Allah, if he gets hold of you, he will have your neck struck. So ride on the back of this mule, that I may bring you to the Messenger of Allah ﷺ and ask him for safety for you."
+
+
+        He said: he mounted behind me, and his two companions went back [note from the edition: his two companions are Budayl ibn Warqa'' and Hakim ibn Hizam]. ''Urwa said: rather, they went to the Prophet ﷺ and embraced Islam, and he began to question them about the people of Mecca. Az-Zuhri and Musa ibn ''Uqba said: rather, they came in with al-''Abbas to the Messenger of Allah ﷺ.
+
+
+        [Ibn Ishaq said: he said: I brought him. Whenever I passed by one of the fires of the Muslims, they said: "Who is this?" And when they saw the mule of the Messenger of Allah ﷺ and me upon it, they said: "The uncle of the Messenger of Allah ﷺ, on the mule of the Messenger of Allah ﷺ." At last I passed by the fire of ''Umar ibn al-Khattab. He said: "Who is this?" and rose toward me. When he saw Abu Sufyan on the back of the animal, he said: "Abu Sufyan, the enemy of Allah! [Praise be to Allah, who has given power over you without a pact or a covenant."'
+      id: 'Ia berkata: demi Allah, aku berjalan di atasnya mencari apa yang untuknya aku keluar, tiba-tiba aku mendengar suara Abu Sufyan dan Budail bin Warqa'' yang saling berbicara. Abu Sufyan berkata: "Aku tidak pernah melihat api seperti malam ini, dan tidak pula perkemahan." Budail berkata: "Demi Allah, ini Khuza''ah yang telah dibakar oleh perang." Abu Sufyan berkata: "Khuza''ah terlalu hina dan terlalu sedikit untuk memiliki api dan perkemahan ini." Aku mengenali suaranya dan berkata: "Wahai Abu Hanzhalah?" Ia mengenali suaraku dan berkata: "Abu al-Fadhl?" Aku berkata: "Ya." Ia berkata: "Ada apa denganmu? Ayah dan ibuku menjadi tebusanmu!" Aku berkata: "Celaka engkau, Abu Sufyan! Inilah Rasulullah ﷺ di tengah orang-orang." Ia berkata: "Celakalah pagi Quraisy, demi Allah! Apa yang harus dilakukan? Ayah dan ibuku menjadi tebusanmu!" Aku berkata: "Demi Allah, jika beliau menangkapmu, niscaya lehermu dipenggal. Maka naiklah di belakang bagal ini, agar aku membawamu kepada Rasulullah ﷺ dan memintakan keamanan untukmu."
+
+
+        Ia berkata: ia menunggang di belakangku, dan kedua kawannya pulang [catatan edisi: kedua kawannya adalah Budail bin Warqa'' dan Hakim bin Hizam]. ''Urwah berkata: bahkan keduanya pergi kepada Nabi ﷺ dan masuk Islam, dan beliau mulai menanyai mereka tentang penduduk Makkah. Az-Zuhri dan Musa bin ''Uqbah berkata: bahkan mereka masuk bersama al-''Abbas menemui Rasulullah ﷺ.
+
+
+        [Ibnu Ishaq berkata: ia berkata: aku membawanya. Setiap kali aku melewati salah satu api kaum muslimin, mereka berkata: "Siapa ini?" Dan ketika mereka melihat bagal Rasulullah ﷺ dan aku di atasnya, mereka berkata: "Paman Rasulullah ﷺ di atas bagal Rasulullah ﷺ." Hingga aku melewati api ''Umar bin al-Khaththab. Ia berkata: "Siapa ini?" dan bangkit kepadaku. Ketika ia melihat Abu Sufyan di belakang tunggangan itu, ia berkata: "Abu Sufyan, musuh Allah! [Segala puji bagi Allah yang telah memberi kuasa atasmu tanpa ikatan dan tanpa perjanjian."'
+  - kind: variant
+    folded: true
+    page: 289
+    quran_refs: []
+    text_ar: 'وزعم عروة بن الزبير أن عمر وجأ في رقبة أبى سفيان وأراد قتله فمنعه منه العباس. وهكذا ذكر موسى بن عقبة عن الزهري أن عيون رسول الله ﷺ أخذوهم بأزمة جمالهم فقالوا من أنتم؟ قالوا وفد رسول الله ﷺ فلقيهم العباس فدخل بهم على رسول الله فحادثهم عامة الليل ثم دعاهم الى شهادة أن لا إله الا الله فشهدوا وأن محمدا رسول الله فشهد حكيم وبديل وقال أبو سفيان: ما أعلم ذلك ثم أسلم بعد الصبح ثم سألوه أن يؤمن قريشا فقال: «من دخل دار أبى سفيان فهو آمن - وكانت بأعلى مكة - ومن دخل دار حكيم بن حزام فهو آمن - وكانت بأسفل مكة - ومن أغلق بابه فهو آمن» قال العباس:] [حاشية: ما بين المربعين عن المصرية فقط.]'
+    text:
+      fr: 'ʿUrwa ibn az-Zubayr a prétendu que ʿUmar frappa Abū Sufyān à la nuque et voulut le tuer, et qu''al-ʿAbbās l''en empêcha. Et ainsi, Mūsā ibn ʿUqba a mentionné, d''az-Zuhrī, que les éclaireurs du Messager d''Allah ﷺ les prirent par les brides de leurs chameaux et dirent : « Qui êtes-vous ? » Ils dirent : « Une délégation vers le Messager d''Allah ﷺ. » Al-ʿAbbās les rencontra et les fit entrer chez le Messager d''Allah. Il leur parla une grande partie de la nuit, puis les appela à l''attestation qu''il n''y a de divinité qu''Allah, et ils attestèrent ; et que Muḥammad est le Messager d''Allah : Ḥakīm et Budayl attestèrent, et Abū Sufyān dit : « Je ne le sais pas. » Puis il embrassa l''islam après le matin. Puis ils lui demandèrent d''accorder la sauvegarde à Quraysh. Il dit : « Qui entre dans la maison d''Abū Sufyān est en sécurité (elle était en haut de La Mecque) ; qui entre dans la maison de Ḥakīm ibn Ḥizām est en sécurité (elle était en bas de La Mecque) ; et qui ferme sa porte est en sécurité. »
+
+
+        Al-ʿAbbās dit :] [note de l''édition : ce qui est entre crochets vient de la copie égyptienne seulement.]'
+      en: '''Urwa ibn az-Zubayr claimed that ''Umar struck Abu Sufyan on the nape and wanted to kill him, and that al-''Abbas kept him from it. And so Musa ibn ''Uqba mentioned, from az-Zuhri, that the scouts of the Messenger of Allah ﷺ took them by the halters of their camels and said: "Who are you?" They said: "A delegation to the Messenger of Allah ﷺ." Al-''Abbas met them and brought them in to the Messenger of Allah. He spoke with them most of the night, then called them to the testimony that there is no god but Allah, and they testified; and that Muhammad is the Messenger of Allah: Hakim and Budayl testified, and Abu Sufyan said: "I do not know that." Then he embraced Islam after the morning. Then they asked him to grant safety to Quraysh. He said: "Whoever enters the house of Abu Sufyan is safe (it was in the upper part of Mecca); whoever enters the house of Hakim ibn Hizam is safe (it was in the lower part of Mecca); and whoever shuts his door is safe."
+
+
+        Al-''Abbas said:] [note from the edition: what is between brackets is from the Egyptian copy only.]'
+      id: '''Urwah bin az-Zubair menyatakan bahwa ''Umar memukul tengkuk Abu Sufyan dan hendak membunuhnya, lalu al-''Abbas mencegahnya. Demikian pula Musa bin ''Uqbah menyebutkan, dari az-Zuhri, bahwa mata-mata Rasulullah ﷺ menangkap mereka dengan memegang tali kekang unta-unta mereka dan berkata: "Siapa kalian?" Mereka berkata: "Utusan kepada Rasulullah ﷺ." Al-''Abbas bertemu mereka dan membawa mereka masuk menemui Rasulullah. Beliau berbicara dengan mereka hampir sepanjang malam, kemudian menyeru mereka kepada kesaksian bahwa tidak ada tuhan selain Allah, dan mereka bersaksi; dan bahwa Muhammad Rasulullah: Hakim dan Budail bersaksi, sedangkan Abu Sufyan berkata: "Aku tidak mengetahui itu." Kemudian ia masuk Islam setelah subuh. Kemudian mereka meminta beliau memberi keamanan kepada Quraisy. Beliau bersabda: "Siapa yang masuk rumah Abu Sufyan, ia aman (rumah itu di bagian atas Makkah); siapa yang masuk rumah Hakim bin Hizam, ia aman (rumah itu di bagian bawah Makkah); dan siapa yang menutup pintunya, ia aman."
+
+
+        Al-''Abbas berkata:] [catatan edisi: apa yang di antara tanda kurung siku hanya dari salinan Mesir.]'
+  quiz:
+  - block: 0
+    question:
+      ar: لم خرج العباس على البغلة؟
+      fr: Pourquoi al-ʿAbbās sortit-il sur la mule ?
+      en: Why did al-'Abbas go out on the mule?
+      id: Mengapa al-'Abbas keluar dengan bagal?
+    options:
+      ar:
+      - ليجد من يخبر قريشا فيستأمنوا
+      - ليقاتل أبا سفيان
+      - ليرجع إلى بيته
+      - ليجلب الماء
+      fr:
+      - Pour faire dire à Quraysh de venir demander la sauvegarde
+      - Pour combattre Abū Sufyān
+      - Pour rentrer chez lui
+      - Pour chercher de l'eau
+      en:
+      - To get word to Quraysh to come and ask for safety
+      - To fight Abu Sufyan
+      - To go back home
+      - To fetch water
+      id:
+      - Agar Quraisy diberi tahu untuk meminta keamanan
+      - Untuk memerangi Abu Sufyan
+      - Untuk pulang ke rumahnya
+      - Untuk mencari air
+  - block: 1
+    question:
+      ar: ما الذي أدهش أبا سفيان تلك الليلة؟
+      fr: Qu'est-ce qui étonna Abū Sufyān cette nuit-là ?
+      en: What amazed Abu Sufyan that night?
+      id: Apa yang mengejutkan Abu Sufyan pada malam itu?
+    options:
+      ar:
+      - كثرة النيران والعسكر
+      - صوت الأذان
+      - ظلمة الليل
+      - خلو الطريق
+      fr:
+      - Le nombre des feux et l'ampleur du camp
+      - Le son de l'appel à la prière
+      - L'obscurité de la nuit
+      - La route déserte
+      en:
+      - The many fires and the camp
+      - The sound of the call to prayer
+      - The darkness of the night
+      - The empty road
+      id:
+      - Banyaknya api dan perkemahan
+      - Suara azan
+      - Gelapnya malam
+      - Jalan yang sepi
+  - block: 1
+    question:
+      ar: كيف جاء العباس بأبي سفيان؟
+      fr: Comment al-ʿAbbās amena-t-il Abū Sufyān ?
+      en: How did al-'Abbas bring Abu Sufyan?
+      id: Bagaimana al-'Abbas membawa Abu Sufyan?
+    options:
+      ar:
+      - في عجز بغلة رسول الله ﷺ
+      - ماشيا مقيدا
+      - على فرس عمر
+      - مع قافلة
+      fr:
+      - En croupe de la mule du Messager d'Allah ﷺ
+      - À pied et attaché
+      - Sur le cheval de ʿUmar
+      - Avec une caravane
+      en:
+      - On the back of the mule of the Messenger of Allah ﷺ
+      - On foot and bound
+      - On 'Umar's horse
+      - With a caravan
+      id:
+      - Di belakang bagal Rasulullah ﷺ
+      - Berjalan kaki dan terikat
+      - Di atas kuda 'Umar
+      - Bersama kafilah
+- id: marche.05
+  title:
+    ar: ألم يأن لك يا أبا سفيان
+    fr: « N'est-il pas temps pour toi, Abū Sufyān ? »
+    en: '"Has the time not come for you, Abu Sufyan?"'
+    id: '"Belum tibakah waktunya bagimu, Abu Sufyan?"'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 289
+    quran_refs: []
+    text_ar: 'ثم خرج عمر يشتد نحو رسول الله ﷺ وركضت البغلة فسبقته بما تسبق الدابة البطيئة الرجل البطيء، قال فاقتحمت عن البغلة فدخلت على رسول الله ﷺ ودخل عليه عمر، فقال: يا رسول الله هذا أبو سفيان قد أمكن الله منه بغير عقد ولا عهد فدعني فلأضرب عنقه؟ قال قلت يا رسول إني قد أجرته، ثم جلست الى رسول الله ﷺ فأخذت برأسه فقلت والله لا يناجيه الليلة دوني رجل، فلما أكثر عمر في شأنه قال قلت: مهلا يا عمر فو الله أن لو كان من رجال بنى عدي بن كعب ما قلت هذا، ولكنك قد عرفت أنه من رجال بنى عبد مناف، فقال مهلا يا عباس فو الله لا سلامك يوم أسلمت كان أحب الى من إسلام الخطاب لو أسلم، وما بى الا أنى قد عرفت أن إسلامك كان أحب الى رسول الله ﷺ من إسلام الخطاب [لو أسلم]، فقال رسول الله «اذهب به يا عباس الى رحلك فإذا أصبحت فأتنى به» قال فذهبت به الى رحلي فبات عندي فلما أصبح غدوت به الى رسول الله ﷺ، فلما [رآه قال] «ويحك يا أبا سفيان ألم يأن لك أن تعلم أنه لا إله الا الله؟» فقال بأبي أنت وأمى ما أحلمك وأكرمك وأوصلك والله لقد ظننت أن لو كان مع الله غيره لقد أغنى عنى شيئا بعد، قال «ويحك يا أبا سفيان ألم يأن لك أن تعلم أنى رسول الله؟» قال بأبي أنت وأمى ما أحلمك وأكرمك وأوصلك أما هذه والله فان في النفس منها حتى الآن شيئا، فقال له العباس: ويحك أسلم واشهد أن لا إله الا الله وأن محمدا رسول الله قبل أن تضرب عنقك؟ قال فشهد شهادة الحق فأسلم،'
+    text:
+      fr: 'Puis ʿUmar sortit en courant vers le Messager d''Allah ﷺ. La mule galopa, et je le devançai de ce dont la bête lente devance l''homme lent. Il dit : je sautai de la mule et j''entrai chez le Messager d''Allah ﷺ, et ʿUmar entra chez lui. Il dit : « Ô Messager d''Allah, voici Abū Sufyān : Allah a donné prise sur lui sans pacte ni engagement. Laisse-moi donc lui trancher le cou. » Je dis : « Ô Messager d''Allah, je lui ai accordé ma protection. » Puis je m''assis auprès du Messager d''Allah ﷺ, je lui pris la tête et dis : « Par Allah, aucun homme autre que moi ne s''entretiendra avec lui cette nuit. » Quand ʿUmar insista à son sujet, je dis : « Doucement, ô ʿUmar ! Par Allah, s''il était des hommes des Banū ʿAdī ibn Kaʿb, tu n''aurais pas dit cela ; mais tu sais qu''il est des hommes des Banū ʿAbd Manāf. » Il dit : « Doucement, ô ʿAbbās ! Par Allah, ton islam, le jour où tu embrassas l''islam, me fut plus cher que l''islam d''al-Khaṭṭāb, s''il l''avait embrassé. Et c''est seulement que je sais que ton islam était plus cher au Messager d''Allah ﷺ que l''islam d''al-Khaṭṭāb [s''il l''avait embrassé]. » Le Messager d''Allah dit : « Emmène-le, ô ʿAbbās, à ton campement, et, demain matin, amène-le-moi. »
+
+
+        Il dit : je l''emmenai à mon campement, et il passa la nuit chez moi. Quand vint le matin, je le menai au Messager d''Allah ﷺ. Quand [il le vit, il dit :] « Malheur à toi, Abū Sufyān ! N''est-il pas temps pour toi de savoir qu''il n''y a de divinité qu''Allah ? » Il dit : « Que mon père et ma mère te servent de rançon ! Que tu es indulgent, que tu es généreux, et que tu maintiens bien les liens ! Par Allah, j''ai bien pensé que, s''il y avait avec Allah un autre que Lui, il m''aurait déjà servi à quelque chose. » Il dit : « Malheur à toi, Abū Sufyān ! N''est-il pas temps pour toi de savoir que je suis le Messager d''Allah ? » Il dit : « Que mon père et ma mère te servent de rançon ! Que tu es indulgent, que tu es généreux, et que tu maintiens bien les liens ! Quant à cela, par Allah, il en reste jusqu''à présent quelque chose dans l''âme. » Al-ʿAbbās lui dit : « Malheur à toi ! Embrasse l''islam et atteste qu''il n''y a de divinité qu''Allah et que Muḥammad est le Messager d''Allah, avant qu''on ne te tranche le cou. » Il dit : il prononça l''attestation de vérité et embrassa l''islam.'
+      en: 'Then ''Umar went out running toward the Messenger of Allah ﷺ. The mule galloped, and I outran him by as much as a slow animal outruns a slow man. He said: I leapt from the mule and went in to the Messenger of Allah ﷺ, and ''Umar came in to him. He said: "O Messenger of Allah, this is Abu Sufyan: Allah has given power over him without a pact or a covenant. So let me strike his neck." I said: "O Messenger of Allah, I have granted him protection." Then I sat down by the Messenger of Allah ﷺ, took hold of his head and said: "By Allah, no man but me will confer with him tonight." When ''Umar kept on about him, I said: "Gently, O ''Umar! By Allah, if he were one of the men of the Banu ''Adi ibn Ka''b, you would not have said this; but you know that he is one of the men of the Banu ''Abd Manaf." He said: "Gently, O ''Abbas! By Allah, your Islam, on the day you embraced Islam, was dearer to me than the Islam of al-Khattab, had he embraced it. And it is only that I know that your Islam was dearer to the Messenger of Allah ﷺ than the Islam of al-Khattab [had he embraced it]." The Messenger of Allah said: "Take him, O ''Abbas, to your camp, and in the morning bring him to me."
+
+
+        He said: I took him to my camp, and he spent the night with me. When morning came, I brought him to the Messenger of Allah ﷺ. When [he saw him, he said:] "Woe to you, Abu Sufyan! Has the time not come for you to know that there is no god but Allah?" He said: "May my father and my mother be your ransom! How forbearing you are, how generous, and how you keep the ties! By Allah, I did think that, were there another with Allah, he would have availed me something by now." He said: "Woe to you, Abu Sufyan! Has the time not come for you to know that I am the Messenger of Allah?" He said: "May my father and my mother be your ransom! How forbearing you are, how generous, and how you keep the ties! As for this, by Allah, there is something about it in the soul until now." Al-''Abbas said to him: "Woe to you! Embrace Islam and testify that there is no god but Allah and that Muhammad is the Messenger of Allah, before your neck is struck." He said: he pronounced the testimony of truth and embraced Islam.'
+      id: 'Kemudian ''Umar keluar berlari menuju Rasulullah ﷺ. Bagal itu berpacu, dan aku mendahuluinya sejauh binatang yang lambat mendahului orang yang lambat. Ia berkata: aku melompat dari bagal dan masuk menemui Rasulullah ﷺ, dan ''Umar pun masuk menemuinya. Ia berkata: "Wahai Rasulullah, ini Abu Sufyan: Allah telah memberi kuasa atasnya tanpa ikatan dan tanpa perjanjian. Biarkan aku memenggal lehernya." Aku berkata: "Wahai Rasulullah, aku telah memberinya perlindungan." Kemudian aku duduk di dekat Rasulullah ﷺ, memegang kepalanya dan berkata: "Demi Allah, tidak seorang pun selain aku akan berbicara berdua dengannya malam ini." Ketika ''Umar terus mendesak tentangnya, aku berkata: "Perlahan, wahai ''Umar! Demi Allah, seandainya ia dari orang-orang Bani ''Adi bin Ka''b, engkau tidak akan mengatakan ini; tetapi engkau tahu bahwa ia dari orang-orang Bani ''Abdu Manaf." Ia berkata: "Perlahan, wahai ''Abbas! Demi Allah, keislamanmu pada hari engkau masuk Islam lebih kucintai daripada keislaman al-Khaththab seandainya ia masuk Islam. Dan itu hanya karena aku tahu bahwa keislamanmu lebih dicintai Rasulullah ﷺ daripada keislaman al-Khaththab [seandainya ia masuk Islam]." Rasulullah bersabda: "Bawalah ia, wahai ''Abbas, ke tempatmu, dan jika pagi tiba, bawalah ia kepadaku."
+
+
+        Ia berkata: aku membawanya ke tempatku, dan ia bermalam di sisiku. Ketika pagi tiba, aku membawanya kepada Rasulullah ﷺ. Ketika [beliau melihatnya, beliau bersabda:] "Celaka engkau, Abu Sufyan! Belum tibakah waktunya bagimu untuk mengetahui bahwa tidak ada tuhan selain Allah?" Ia berkata: "Ayah dan ibuku menjadi tebusanmu! Alangkah santunnya engkau, alangkah mulianya engkau, dan alangkah baiknya engkau menyambung tali kekerabatan! Demi Allah, aku telah menyangka bahwa seandainya ada yang lain bersama Allah, niscaya ia telah berguna bagiku." Beliau bersabda: "Celaka engkau, Abu Sufyan! Belum tibakah waktunya bagimu untuk mengetahui bahwa aku Rasulullah?" Ia berkata: "Ayah dan ibuku menjadi tebusanmu! Alangkah santunnya engkau, alangkah mulianya engkau, dan alangkah baiknya engkau menyambung tali kekerabatan! Adapun yang ini, demi Allah, di dalam jiwa masih ada sesuatu tentangnya sampai sekarang." Al-''Abbas berkata kepadanya: "Celaka engkau! Masuklah Islam dan bersaksilah bahwa tidak ada tuhan selain Allah dan bahwa Muhammad Rasulullah, sebelum lehermu dipenggal." Ia berkata: ia mengucapkan kesaksian kebenaran dan masuk Islam.'
+  - kind: text
+    folded: false
+    page: 290
+    quran_refs: []
+    text_ar: 'قال العباس فقلت يا رسول الله إن أبا سفيان رجل يحب هذا الفخر فاجعل له شيئا؟ قال: «نعم من دخل دار أبي سفيان فهو آمن» [زاد عروة ومن دخل دار حكيم بن حزام فهو آمن» وهكذا قال موسى بن عقبة عن الزهري] [حاشية: ما بين المربعين لم يرد في النسخة الحلبية.] «ومن أغلق عليه بابه فهو آمن، ومن دخل المسجد فهو آمن»'
+    text:
+      fr: 'Al-ʿAbbās dit : je dis : « Ô Messager d''Allah, Abū Sufyān est un homme qui aime cette fierté : accorde-lui donc quelque chose. » Il dit : « Oui : qui entre dans la maison d''Abū Sufyān est en sécurité » [ʿUrwa a ajouté : « et qui entre dans la maison de Ḥakīm ibn Ḥizām est en sécurité » ; et ainsi a dit Mūsā ibn ʿUqba, d''az-Zuhrī] [note de l''édition : ce qui est entre crochets n''est pas dans la copie d''Alep.] « ; qui ferme sa porte sur lui est en sécurité, et qui entre dans la mosquée est en sécurité. »'
+      en: 'Al-''Abbas said: I said: "O Messenger of Allah, Abu Sufyan is a man who loves this pride: so grant him something." He said: "Yes: whoever enters the house of Abu Sufyan is safe" [''Urwa added: "and whoever enters the house of Hakim ibn Hizam is safe"; and so said Musa ibn ''Uqba, from az-Zuhri] [note from the edition: what is between brackets is not in the Aleppo copy.] "; whoever shuts his door upon himself is safe, and whoever enters the mosque is safe."'
+      id: 'Al-''Abbas berkata: aku berkata: "Wahai Rasulullah, Abu Sufyan orang yang menyukai kebanggaan ini, maka berilah ia sesuatu." Beliau bersabda: "Ya: siapa yang masuk rumah Abu Sufyan, ia aman" [''Urwah menambahkan: "dan siapa yang masuk rumah Hakim bin Hizam, ia aman"; demikian pula kata Musa bin ''Uqbah dari az-Zuhri] [catatan edisi: apa yang di antara tanda kurung siku tidak terdapat dalam salinan Aleppo.] "; siapa yang menutup pintunya, ia aman, dan siapa yang masuk masjid, ia aman."'
+  quiz:
+  - block: 0
+    question:
+      ar: لم كان إسلام العباس أحب إلى عمر من إسلام أبيه الخطاب؟
+      fr: Pourquoi l'islam d'al-ʿAbbās était-il plus cher à ʿUmar que celui d'al-Khaṭṭāb ?
+      en: Why was al-'Abbas's Islam dearer to 'Umar than al-Khattab's?
+      id: Mengapa keislaman al-'Abbas lebih dicintai 'Umar daripada keislaman al-Khaththab?
+    options:
+      ar:
+      - لأنه أحب إلى رسول الله ﷺ
+      - لأن العباس أغنى
+      - لأنه أكبر سنا
+      - لأنه أشجع
+      fr:
+      - Parce qu'il était plus cher au Messager d'Allah ﷺ
+      - Parce qu'al-ʿAbbās était plus riche
+      - Parce qu'il était plus âgé
+      - Parce qu'il était plus brave
+      en:
+      - Because it was dearer to the Messenger of Allah ﷺ
+      - Because al-'Abbas was richer
+      - Because he was older
+      - Because he was braver
+      id:
+      - Karena lebih dicintai Rasulullah ﷺ
+      - Karena al-'Abbas lebih kaya
+      - Karena ia lebih tua
+      - Karena ia lebih berani
+  - block: 0
+    question:
+      ar: بم وصف أبو سفيان رسول الله ﷺ؟
+      fr: En quels termes Abū Sufyān parla-t-il au Messager d'Allah ﷺ ?
+      en: In what terms did Abu Sufyan speak to the Messenger of Allah ﷺ?
+      id: Dengan kata apa Abu Sufyan berbicara kepada Rasulullah ﷺ?
+    options:
+      ar:
+      - ما أحلمك وأكرمك وأوصلك
+      - ما أشد غضبك
+      - ما أكثر مالك
+      - ما أطول حربك
+      fr:
+      - Que tu es indulgent, généreux et fidèle aux liens !
+      - Que ta colère est dure !
+      - Que tes biens sont nombreux !
+      - Que ta guerre est longue !
+      en:
+      - How forbearing, generous and faithful to ties you are!
+      - How hard your anger is!
+      - How great your wealth is!
+      - How long your war is!
+      id:
+      - Alangkah santun, mulia dan penyambung kekerabatannya engkau!
+      - Alangkah keras marahmu!
+      - Alangkah banyak hartamu!
+      - Alangkah lama perangmu!
+  - block: 1
+    question:
+      ar: من طلب أن يجعل لأبي سفيان شيء؟
+      fr: Qui demanda qu'on accordât quelque chose à Abū Sufyān ?
+      en: Who asked that something be granted to Abu Sufyan?
+      id: Siapa yang meminta agar Abu Sufyan diberi sesuatu?
+    options:
+      ar:
+      - العباس
+      - عمر
+      - حكيم بن حزام
+      - هند
+      fr:
+      - Al-ʿAbbās
+      - ʿUmar
+      - Ḥakīm ibn Ḥizām
+      - Hind
+      en:
+      - Al-'Abbas
+      - '''Umar'
+      - Hakim ibn Hizam
+      - Hind
+      id:
+      - Al-'Abbas
+      - '''Umar'
+      - Hakim bin Hizam
+      - Hindun
+- id: marche.06
+  title:
+    ar: الكتيبة الخضراء
+    fr: Le défilé des tribus
+    en: The tribes march past
+    id: Barisan suku-suku
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 290
+    quran_refs: []
+    text_ar: فلما ذهب لينصرف قال رسول الله ﷺ «يا عباس احبسه بمضيق الوادي عند خطم الجبل حتى تمر به جنود الله فيراها»
+    text:
+      fr: 'Quand il s''en alla pour partir, le Messager d''Allah ﷺ dit : « Ô ʿAbbās, retiens-le au défilé de la vallée, près de l''éperon de la montagne, jusqu''à ce que passent devant lui les armées d''Allah et qu''il les voie. »'
+      en: 'When he went to leave, the Messenger of Allah ﷺ said: "O ''Abbas, hold him at the narrow part of the valley, by the spur of the mountain, until the armies of Allah pass by him and he sees them."'
+      id: 'Ketika ia hendak pergi, Rasulullah ﷺ bersabda: "Wahai ''Abbas, tahanlah ia di bagian sempit lembah, di dekat tonjolan gunung, hingga bala tentara Allah melewatinya dan ia melihatnya."'
+  - kind: variant
+    folded: true
+    page: 290
+    quran_refs: []
+    text_ar: '[وذكر موسى بن عقبة عن الزهري أن أبا سفيان وبديلا وحكيم بن حزام كانوا وقوفا مع العباس عند خطم الجبل، وذكر أن سعدا لما قال لأبي سفيان: اليوم يوم الملحمة. اليوم تستحل الحرمة، فشكى أبو سفيان الى رسول الله ﷺ فعزله عن راية الأنصار وأعطاها الزبير بن العوام فدخل بها من أعلا مكة وغرزها بالحجون، ودخل خالد من أسفل مكة فلقيه بنو بكر وهذيل فقتل من بنى بكر عشرين ومن هذيل ثلاثة أو أربعة وانهزموا فقتلوا بالحزورة حتى بلغ قتلهم باب المسجد] [حاشية: ما بين المربعين لم يرد في النسخة الحلبية.]'
+    text:
+      fr: '[Mūsā ibn ʿUqba a mentionné, d''az-Zuhrī, qu''Abū Sufyān, Budayl et Ḥakīm ibn Ḥizām se tenaient debout avec al-ʿAbbās près de l''éperon de la montagne. Il a mentionné que, lorsque Saʿd dit à Abū Sufyān : « Aujourd''hui est le jour du carnage ; aujourd''hui l''interdit est levé », Abū Sufyān se plaignit au Messager d''Allah ﷺ, qui lui retira l''étendard des Anṣār et le donna à az-Zubayr ibn al-ʿAwwām. Celui-ci entra avec par le haut de La Mecque et le planta à al-Ḥajūn. Khālid entra par le bas de La Mecque. Les Banū Bakr et Hudhayl le rencontrèrent ; vingt furent tués des Banū Bakr, et trois ou quatre de Hudhayl. Ils furent mis en déroute et tués à al-Ḥazwara, au point que la tuerie atteignit la porte de la mosquée.] [note de l''édition : ce qui est entre crochets n''est pas dans la copie d''Alep.]'
+      en: '[Musa ibn ''Uqba mentioned, from az-Zuhri, that Abu Sufyan, Budayl and Hakim ibn Hizam were standing with al-''Abbas by the spur of the mountain. He mentioned that when Sa''d said to Abu Sufyan: "Today is the day of slaughter; today what is sacred is made lawful", Abu Sufyan complained to the Messenger of Allah ﷺ, who removed him from the banner of the Ansar and gave it to az-Zubayr ibn al-''Awwam. He entered with it by the upper part of Mecca and planted it at al-Hajun. Khalid entered by the lower part of Mecca. The Banu Bakr and Hudhayl met him; twenty of the Banu Bakr were killed, and three or four of Hudhayl. They were routed and killed at al-Hazwara, until the killing of them reached the door of the mosque.] [note from the edition: what is between brackets is not in the Aleppo copy.]'
+      id: '[Musa bin ''Uqbah menyebutkan, dari az-Zuhri, bahwa Abu Sufyan, Budail dan Hakim bin Hizam berdiri bersama al-''Abbas di dekat tonjolan gunung. Ia menyebutkan bahwa ketika Sa''d berkata kepada Abu Sufyan: "Hari ini hari pembantaian; hari ini yang haram dihalalkan", Abu Sufyan mengadu kepada Rasulullah ﷺ, lalu beliau mencopotnya dari panji Anshar dan memberikannya kepada az-Zubair bin al-''Awwam. Ia masuk dengannya dari bagian atas Makkah dan menancapkannya di al-Hajun. Khalid masuk dari bagian bawah Makkah. Bani Bakr dan Hudzail menghadangnya; dua puluh dari Bani Bakr terbunuh, dan tiga atau empat dari Hudzail. Mereka kalah dan terbunuh di al-Hazwarah, hingga pembunuhan mereka mencapai pintu masjid.] [catatan edisi: apa yang di antara tanda kurung siku tidak terdapat dalam salinan Aleppo.]'
+  - kind: text
+    folded: false
+    page: 290
+    quran_refs: []
+    text_ar: 'قال العباس: فخرجت بأبي سفيان حتى حبسته بمضيق الوادي حيث أمرنى رسول الله ﷺ أن أحبسه، قال ومرت القبائل على راياتها كلما مرت قبيلة قال يا عباس من هؤلاء؟ فأقول سليم فيقول ما لي ولسليم، ثم تمر به القبيلة فيقول يا عباس من هؤلاء؟ فأقول مزينة فيقول ما لي ولمزينة، حتى نفذت القبائل ما ترم به قبيلة إلا سألني عنها فإذا أخبرته قال ما لي ولبني فلان حتى مر رسول الله ﷺ في كتيبته الخضراء وفيها المهاجرون والأنصار لا يرى منهم الا الحدق من الحديد. فقال سبحان الله يا عباس من هؤلاء؟ قال قلت هذا رسول الله ﷺ في المهاجرين والأنصار، قال ما لأحد بهؤلاء من قبل ولا طاقة والله يا أبا الفضل لقد أصبح ملك ابن أخيك الغداة عظيما! قال قلت يأبا سفيان أنها النبوة، قال فنعم إذن، قال قلت النجاء إلى قومك'
+    text:
+      fr: 'Al-ʿAbbās dit : je partis avec Abū Sufyān et le retins au défilé de la vallée, là où le Messager d''Allah ﷺ m''avait ordonné de le retenir. Il dit : les tribus passèrent sous leurs étendards. Chaque fois que passait une tribu, il disait : « Ô ʿAbbās, qui sont ceux-ci ? » Je disais : « Sulaym. » Il disait : « Qu''ai-je à faire avec Sulaym ? » Puis passait une tribu, et il disait : « Ô ʿAbbās, qui sont ceux-ci ? » Je disais : « Muzayna. » Il disait : « Qu''ai-je à faire avec Muzayna ? » Les tribus s''écoulèrent : il n''en passait pas une sans qu''il m''interrogeât sur elle et, quand je l''informais, il disait : « Qu''ai-je à faire avec les Banū untel ? » Enfin passa le Messager d''Allah ﷺ dans son bataillon vert ; les Émigrés et les Anṣār y étaient, et l''on ne voyait d''eux que les prunelles, à cause du fer.
+
+
+        Il dit : « Gloire à Allah ! Ô ʿAbbās, qui sont ceux-ci ? » Je dis : « C''est le Messager d''Allah ﷺ, parmi les Émigrés et les Anṣār. » Il dit : « Personne n''a contre ceux-ci de force ni de pouvoir. Par Allah, ô Abū al-Faḍl, la royauté du fils de ton frère est devenue grande, ce matin ! » Je dis : « Ô Abū Sufyān, c''est la prophétie. » Il dit : « Oui, alors. » Je dis : « Cours vers les tiens ! »'
+      en: 'Al-''Abbas said: I went out with Abu Sufyan and held him at the narrow part of the valley, where the Messenger of Allah ﷺ had ordered me to hold him. He said: the tribes passed under their banners. Whenever a tribe passed, he said: "O ''Abbas, who are these?" I said: "Sulaym." He said: "What have I to do with Sulaym?" Then a tribe would pass, and he would say: "O ''Abbas, who are these?" I said: "Muzayna." He said: "What have I to do with Muzayna?" The tribes went by: not one passed without his asking me about it and, when I told him, he said: "What have I to do with the Banu so-and-so?" At last the Messenger of Allah ﷺ passed in his green battalion; in it were the Emigrants and the Ansar, and nothing was seen of them but the pupils of the eyes, because of the iron.
+
+
+        He said: "Glory be to Allah! O ''Abbas, who are these?" I said: "This is the Messenger of Allah ﷺ, among the Emigrants and the Ansar." He said: "No one has any strength or power against these. By Allah, O Abu al-Fadl, the kingship of your brother''s son has become great this morning!" I said: "O Abu Sufyan, it is prophethood." He said: "Yes, then." I said: "Hurry to your people!"'
+      id: 'Al-''Abbas berkata: aku keluar bersama Abu Sufyan hingga menahannya di bagian sempit lembah, di tempat Rasulullah ﷺ memerintahkanku menahannya. Ia berkata: suku-suku lewat dengan panji-panji mereka. Setiap kali suatu suku lewat, ia berkata: "Wahai ''Abbas, siapa mereka?" Aku berkata: "Sulaim." Ia berkata: "Apa urusanku dengan Sulaim?" Kemudian suatu suku lewat, dan ia berkata: "Wahai ''Abbas, siapa mereka?" Aku berkata: "Muzainah." Ia berkata: "Apa urusanku dengan Muzainah?" Hingga habislah suku-suku itu: tidak satu pun suku lewat kecuali ia menanyakannya kepadaku, dan jika aku memberitahunya, ia berkata: "Apa urusanku dengan Bani fulan?" Hingga lewatlah Rasulullah ﷺ dalam pasukannya yang hijau; di dalamnya ada kaum Muhajirin dan Anshar, dan yang terlihat dari mereka hanya biji mata karena besi.
+
+
+        Ia berkata: "Mahasuci Allah! Wahai ''Abbas, siapa mereka?" Aku berkata: "Ini Rasulullah ﷺ di tengah kaum Muhajirin dan Anshar." Ia berkata: "Tidak seorang pun mempunyai daya dan kekuatan menghadapi mereka. Demi Allah, wahai Abu al-Fadhl, kerajaan putra saudaramu sungguh telah menjadi besar pagi ini!" Aku berkata: "Wahai Abu Sufyan, itu kenabian." Ia berkata: "Ya, kalau begitu." Aku berkata: "Segeralah kepada kaummu!"'
+  - kind: text
+    folded: false
+    page: 290
+    quran_refs: []
+    text_ar: 'حتى إذا جاءهم صرخ بأعلى صوته يا معشر قريش هذا محمد قد جاءكم فيما لا قبل لكم به، فمن دخل دار أبى سفيان فهو آمن، فقامت اليه هند بنت عتبة فأخذت بشار به فقالت اقتلوا الحميت الدسم الأحمس قبح من طليعة قوم، فقال أبو سفيان: ويلكم لا تغرنكم هذه من أنفسكم فإنه قد جاءكم ما لا قبل لكم به، من دخل دار أبى سفيان فهو آمن، قالوا قاتلك الله وما تغني عنا دارك؟ قال ومن أغلق عليه بابه فهو آمن، ومن دخل المسجد فهو آمن. فتفرق الناس الى دورهم وإلى المسجد'
+    text:
+      fr: 'Quand il arriva chez eux, il cria de sa voix la plus forte : « Ô gens de Quraysh, voici Muḥammad, qui est venu à vous avec ce que vous ne pouvez affronter. Qui entre dans la maison d''Abū Sufyān est en sécurité. » Hind bint ʿUtba se leva vers lui, saisit sa moustache et dit : « Tuez cette outre grasse et dure ! Quel laid éclaireur d''un peuple ! » Abū Sufyān dit : « Malheur à vous ! Que celle-ci ne vous abuse pas sur vous-mêmes : est venu à vous ce que vous ne pouvez affronter. Qui entre dans la maison d''Abū Sufyān est en sécurité. » Ils dirent : « Qu''Allah te combatte ! À quoi nous sert ta maison ? » Il dit : « Et qui ferme sa porte sur lui est en sécurité, et qui entre dans la mosquée est en sécurité. » Les gens se dispersèrent vers leurs maisons et vers la mosquée.'
+      en: 'When he came to them, he cried out at the top of his voice: "O people of Quraysh, this is Muhammad, who has come to you with what you cannot face. Whoever enters the house of Abu Sufyan is safe." Hind bint ''Utba rose toward him, seized his moustache and said: "Kill this fat, tough skin! What an ugly scout of a people!" Abu Sufyan said: "Woe to you! Do not let this one deceive you about yourselves: there has come to you what you cannot face. Whoever enters the house of Abu Sufyan is safe." They said: "May Allah fight you! What does your house avail us?" He said: "And whoever shuts his door upon himself is safe, and whoever enters the mosque is safe." The people scattered to their houses and to the mosque.'
+      id: 'Hingga ketika ia sampai kepada mereka, ia berteriak dengan suara yang paling keras: "Wahai kaum Quraisy, inilah Muhammad, ia telah datang kepada kalian dengan apa yang tidak sanggup kalian hadapi. Siapa yang masuk rumah Abu Sufyan, ia aman." Hindun binti ''Utbah bangkit kepadanya, memegang kumisnya dan berkata: "Bunuhlah kantong lemak yang keras ini! Alangkah buruknya pengintai suatu kaum!" Abu Sufyan berkata: "Celaka kalian! Janganlah perempuan ini memperdaya kalian tentang diri kalian: telah datang kepada kalian apa yang tidak sanggup kalian hadapi. Siapa yang masuk rumah Abu Sufyan, ia aman." Mereka berkata: "Semoga Allah memerangimu! Apa gunanya rumahmu bagi kami?" Ia berkata: "Dan siapa yang menutup pintunya, ia aman, dan siapa yang masuk masjid, ia aman." Maka orang-orang berpencar ke rumah-rumah mereka dan ke masjid.'
+  - kind: variant
+    folded: true
+    page: 291
+    quran_refs: []
+    text_ar: '[وذكر عروة بن الزبير أن رسول الله ﷺ لما مر بأبي سفيان قال له: إني لأرى وجوها كثيرة لا أعرفها لقد كثرت هذه الوجوه على؟ فقال له رسول الله: «أنت فعلت هذا وقومك إن هؤلاء صدقونى إذ كذبتموني ونصروني إذ أخرجتمونى» ثم شكى اليه قول سعد بن عبادة حين مر عليه فقال: يا أبا سفيان اليوم يوم الملحمة، اليوم تستحل الحرمة. فقال رسول الله: «كذب سعد بل هذا يوم يعظم الله فيه الكعبة ويوم تكسى فيه الكعبة» وذكر عروة أن أبا سفيان لما أصبح صبيحة تلك الليلة التي كان عند العباس ورأى الناس يجنحون للصلاة وينتشرون في استعمال الطهارة خاف وقال للعباس ما بالهم؟ قال إنهم سمعوا النداء فهم ينتشرون للصلاة، فلما حضرت الصلاة ورآهم يركعون بركوعه ويسجدون بسجوده قال: يا عباس ما يأمرهم بشيء الا فعلوه؟ قال نعم والله لو أمرهم بترك الطعام والشراب لأطاعوه. وذكر موسى بن عقبة عن الزهري أنه لما توضأ رسول الله ﷺ جعلوا يتكففون، فقال يا عباس ما رأيت كالليلة ولا ملك كسرى وقيصر] [حاشية: ما بين المربعين لم يرد في النسخة الحلبية ولا التيمورية.].'
+    text:
+      fr: '[ʿUrwa ibn az-Zubayr a mentionné que, lorsque le Messager d''Allah ﷺ passa devant Abū Sufyān, celui-ci lui dit : « Je vois beaucoup de visages que je ne connais pas. Ces visages sont devenus nombreux contre moi. » Le Messager d''Allah lui dit : « C''est toi qui as fait cela, toi et les tiens. Ceux-ci m''ont cru quand vous m''avez démenti, et m''ont secouru quand vous m''avez chassé. » Puis il se plaignit à lui de la parole de Saʿd ibn ʿUbāda, quand il était passé devant lui et avait dit : « Ô Abū Sufyān, aujourd''hui est le jour du carnage ; aujourd''hui l''interdit est levé. » Le Messager d''Allah dit : « Saʿd a dit faux : c''est plutôt un jour où Allah magnifie la Kaaba, un jour où la Kaaba est revêtue. »
+
+
+        ʿUrwa a mentionné qu''Abū Sufyān, au matin de cette nuit qu''il avait passée chez al-ʿAbbās, vit les gens s''incliner vers la prière et se répandre pour faire leurs ablutions. Il eut peur et dit à al-ʿAbbās : « Qu''ont-ils ? » Il dit : « Ils ont entendu l''appel et se répandent pour la prière. » Quand vint la prière et qu''il les vit s''incliner quand il s''inclinait et se prosterner quand il se prosternait, il dit : « Ô ʿAbbās, ne leur ordonne-t-il rien qu''ils ne le fassent ? » Il dit : « Oui, par Allah ; s''il leur ordonnait de laisser le manger et le boire, ils lui obéiraient. » Mūsā ibn ʿUqba a mentionné, d''az-Zuhrī, que, lorsque le Messager d''Allah ﷺ fit ses ablutions, ils tendirent les mains pour en recueillir l''eau. Il dit : « Ô ʿAbbās, je n''ai rien vu comme cette nuit, pas même la royauté de Chosroès et de César. »] [note de l''édition : ce qui est entre crochets n''est ni dans la copie d''Alep ni dans la Taymūriyya.]'
+      en: '[''Urwa ibn az-Zubayr mentioned that when the Messenger of Allah ﷺ passed by Abu Sufyan, he said to him: "I see many faces that I do not know. These faces have become many against me." The Messenger of Allah said to him: "It is you who did this, you and your people. These believed me when you called me a liar, and helped me when you drove me out." Then he complained to him of the words of Sa''d ibn ''Ubada when he had passed by him and said: "O Abu Sufyan, today is the day of slaughter; today what is sacred is made lawful." The Messenger of Allah said: "Sa''d has spoken falsely: rather this is a day on which Allah magnifies the Kaaba, a day on which the Kaaba is clothed."
+
+
+        ''Urwa mentioned that Abu Sufyan, on the morning of that night he had spent with al-''Abbas, saw the people inclining to the prayer and spreading out to perform their ablutions. He was afraid and said to al-''Abbas: "What is the matter with them?" He said: "They have heard the call and are spreading out for the prayer." When the prayer came and he saw them bowing when he bowed and prostrating when he prostrated, he said: "O ''Abbas, does he order them nothing that they do not do?" He said: "Yes, by Allah; if he ordered them to leave food and drink, they would obey him." Musa ibn ''Uqba mentioned, from az-Zuhri, that when the Messenger of Allah ﷺ performed ablution, they held out their hands to catch the water. He said: "O ''Abbas, I have seen nothing like tonight, not even the kingship of Chosroes and Caesar."] [note from the edition: what is between brackets is neither in the Aleppo copy nor in the Taymuriyya.]'
+      id: '[''Urwah bin az-Zubair menyebutkan bahwa ketika Rasulullah ﷺ melewati Abu Sufyan, ia berkata kepadanya: "Aku melihat banyak wajah yang tidak kukenal. Wajah-wajah ini telah menjadi banyak melawanku." Rasulullah bersabda kepadanya: "Engkaulah yang melakukan ini, engkau dan kaummu. Mereka ini membenarkanku ketika kalian mendustakanku, dan menolongku ketika kalian mengusirku." Kemudian ia mengadukan kepadanya ucapan Sa''d bin ''Ubadah ketika melewatinya dan berkata: "Wahai Abu Sufyan, hari ini hari pembantaian; hari ini yang haram dihalalkan." Rasulullah bersabda: "Sa''d tidak benar: bahkan ini hari Allah mengagungkan Ka''bah, dan hari Ka''bah diberi kain penutup."
+
+
+        ''Urwah menyebutkan bahwa Abu Sufyan, pada pagi malam yang ia lalui di sisi al-''Abbas, melihat orang-orang condong kepada shalat dan bertebaran untuk bersuci. Ia takut dan berkata kepada al-''Abbas: "Ada apa dengan mereka?" Ia berkata: "Mereka mendengar panggilan, maka mereka bertebaran untuk shalat." Ketika shalat tiba dan ia melihat mereka rukuk dengan rukuknya dan sujud dengan sujudnya, ia berkata: "Wahai ''Abbas, tidakkah ia memerintahkan sesuatu kepada mereka kecuali mereka melakukannya?" Ia berkata: "Ya, demi Allah; seandainya beliau memerintahkan mereka meninggalkan makan dan minum, niscaya mereka menaatinya." Musa bin ''Uqbah menyebutkan, dari az-Zuhri, bahwa ketika Rasulullah ﷺ berwudhu, mereka menadahkan tangan menampung airnya. Ia berkata: "Wahai ''Abbas, aku tidak pernah melihat yang seperti malam ini, tidak pula kerajaan Kisra dan Kaisar."] [catatan edisi: apa yang di antara tanda kurung siku tidak terdapat dalam salinan Aleppo maupun at-Taimuriyyah.]'
+  - kind: variant
+    folded: true
+    page: 291
+    quran_refs: []
+    text_ar: 'وقد روى الحافظ البيهقي عن الحاكم وغيره عن الأصم عن أحمد بن الجبار عن يونس بن بكير عن ابن إسحاق حدثني الحسين ابن عبد الله بن عبيد الله بن عباس عن عكرمة عن ابن عباس فذكر هذه القصة بتمامها كما أوردها زياد البكائي عن ابن إسحاق منقطعة فالله اعلم. على أنه قد روى البيهقي من طريق أبى بلال الأشعري عن زياد البكائي عن محمد بن إسحاق عن الزهري عن عبيد الله عن ابن عباس قال: جاء العباس بابي سفيان الى رسول الله ﷺ قال فذكر القصة الا أنه ذكر أنه أسلم ليلته قبل أن يصبح بين يدي رسول الله ﷺ، وأنه لما قال له رسول الله ﷺ «من دخل دار أبى سفيان فهو آمن» قال أبو سفيان وما تسع داري؟ فقال «ومن دخل الكعبة فهو آمن» قال وما تسع الكعبة؟ فقال «ومن دخل المسجد فهو آمن» قال وما يسع المسجد فقال «ومن أغلق عليه بابه فهو آمن» فقال أبو سفيان هذه واسعة.'
+    text:
+      fr: 'Le ḥāfiẓ al-Bayhaqī a rapporté cette histoire en entier, avec sa chaîne, d''Ibn Isḥāq, d''al-Ḥusayn ibn ʿAbd Allāh ibn ʿUbayd Allāh ibn ʿAbbās, de ʿIkrima, d''Ibn ʿAbbās, comme l''a citée Ziyād al-Bakkāʾī, d''Ibn Isḥāq, avec une chaîne interrompue. Et Allah sait mieux.
+
+
+        Toutefois, al-Bayhaqī a rapporté, avec sa chaîne, d''Ibn ʿAbbās : al-ʿAbbās amena Abū Sufyān au Messager d''Allah ﷺ. Il a mentionné l''histoire, sauf qu''il a mentionné qu''il embrassa l''islam cette nuit même, avant le matin, devant le Messager d''Allah ﷺ. Quand le Messager d''Allah ﷺ lui dit : « Qui entre dans la maison d''Abū Sufyān est en sécurité », Abū Sufyān dit : « Et combien ma maison en contient-elle ? » Il dit : « Et qui entre dans la Kaaba est en sécurité. » Il dit : « Et combien la Kaaba en contient-elle ? » Il dit : « Et qui entre dans la mosquée est en sécurité. » Il dit : « Et combien la mosquée en contient-elle ? » Il dit : « Et qui ferme sa porte sur lui est en sécurité. » Abū Sufyān dit : « Voilà qui est large. »'
+      en: 'The hafiz al-Bayhaqi reported this story in full, with his chain, from Ibn Ishaq, from al-Husayn ibn ''Abd Allah ibn ''Ubayd Allah ibn ''Abbas, from ''Ikrima, from Ibn ''Abbas, as Ziyad al-Bakka''i cited it, from Ibn Ishaq, with a broken chain. And Allah knows best.
+
+
+        However, al-Bayhaqi reported, with his chain, from Ibn ''Abbas: al-''Abbas brought Abu Sufyan to the Messenger of Allah ﷺ. He mentioned the story, except that he mentioned that he embraced Islam that very night, before morning, in front of the Messenger of Allah ﷺ. When the Messenger of Allah ﷺ said to him: "Whoever enters the house of Abu Sufyan is safe", Abu Sufyan said: "And how many does my house hold?" He said: "And whoever enters the Kaaba is safe." He said: "And how many does the Kaaba hold?" He said: "And whoever enters the mosque is safe." He said: "And how many does the mosque hold?" He said: "And whoever shuts his door upon himself is safe." Abu Sufyan said: "This is wide."'
+      id: 'Al-Hafizh al-Baihaqi meriwayatkan kisah ini selengkapnya, dengan sanadnya, dari Ibnu Ishaq, dari al-Husain bin ''Abdullah bin ''Ubaidullah bin ''Abbas, dari ''Ikrimah, dari Ibnu ''Abbas, sebagaimana Ziyad al-Bakka''i mengemukakannya dari Ibnu Ishaq dengan sanad terputus. Dan Allah lebih mengetahui.
+
+
+        Namun al-Baihaqi meriwayatkan, dengan sanadnya, dari Ibnu ''Abbas: al-''Abbas membawa Abu Sufyan kepada Rasulullah ﷺ. Ia menyebutkan kisah itu, hanya saja ia menyebutkan bahwa Abu Sufyan masuk Islam pada malam itu juga, sebelum pagi, di hadapan Rasulullah ﷺ. Ketika Rasulullah ﷺ bersabda kepadanya: "Siapa yang masuk rumah Abu Sufyan, ia aman", Abu Sufyan berkata: "Berapa banyak yang muat di rumahku?" Beliau bersabda: "Dan siapa yang masuk Ka''bah, ia aman." Ia berkata: "Berapa banyak yang muat di Ka''bah?" Beliau bersabda: "Dan siapa yang masuk masjid, ia aman." Ia berkata: "Berapa banyak yang muat di masjid?" Beliau bersabda: "Dan siapa yang menutup pintunya, ia aman." Abu Sufyan berkata: "Ini luas."'
+  quiz:
+  - block: 0
+    question:
+      ar: لم حبس أبو سفيان عند خطم الجبل؟
+      fr: Pourquoi retint-on Abū Sufyān près de l'éperon de la montagne ?
+      en: Why was Abu Sufyan held by the spur of the mountain?
+      id: Mengapa Abu Sufyan ditahan di dekat tonjolan gunung?
+    options:
+      ar:
+      - ليرى جنود الله تمر به
+      - ليحرس الطريق
+      - ليرتاح من السفر
+      - ليفاوض القبائل
+      fr:
+      - Pour qu'il voie passer les armées d'Allah
+      - Pour garder la route
+      - Pour se reposer du voyage
+      - Pour négocier avec les tribus
+      en:
+      - So that he see the armies of Allah pass by
+      - To guard the road
+      - To rest from the journey
+      - To negotiate with the tribes
+      id:
+      - Agar ia melihat bala tentara Allah lewat
+      - Untuk menjaga jalan
+      - Untuk beristirahat
+      - Untuk berunding dengan suku-suku
+  - block: 2
+    question:
+      ar: بم أجاب العباس حين ذكر أبو سفيان الملك؟
+      fr: Que répondit al-ʿAbbās quand Abū Sufyān parla de royauté ?
+      en: What did al-'Abbas answer when Abu Sufyan spoke of kingship?
+      id: Apa jawaban al-'Abbas ketika Abu Sufyan menyebut kerajaan?
+    options:
+      ar:
+      - إنها النبوة
+      - هو ملك العرب
+      - صدقت
+      - اسأله أنت
+      fr:
+      - C'est la prophétie
+      - C'est le roi des Arabes
+      - Tu as raison
+      - Demande-le-lui
+      en:
+      - It is prophethood
+      - He is the king of the Arabs
+      - You are right
+      - Ask him yourself
+      id:
+      - Itu kenabian
+      - Ia raja bangsa Arab
+      - Engkau benar
+      - Tanyakan sendiri kepadanya
+  - block: 3
+    question:
+      ar: من أخذت بشارب أبي سفيان؟
+      fr: Qui saisit la moustache d'Abū Sufyān ?
+      en: Who seized Abu Sufyan's moustache?
+      id: Siapa yang memegang kumis Abu Sufyan?
+    options:
+      ar:
+      - هند بنت عتبة
+      - أم حبيبة
+      - سارة
+      - أم هانئ
+      fr:
+      - Hind bint ʿUtba
+      - Umm Ḥabība
+      - Sāra
+      - Umm Hāniʾ
+      en:
+      - Hind bint 'Utba
+      - Umm Habiba
+      - Sara
+      - Umm Hani'
+      id:
+      - Hindun binti 'Utbah
+      - Ummu Habibah
+      - Sarah
+      - Ummu Hani'
+- id: marche.07
+  title:
+    ar: كأنها نيران عرفة
+    fr: Le récit d'al-Bukhārī
+    en: Al-Bukhari's account
+    id: Riwayat al-Bukhari
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 291
+    quran_refs: []
+    text_ar: 'وقال البخاري حدثنا عبيد بن إسماعيل ثنا أبو أسامة عن هشام عن أبيه قال: لما سار رسول الله ﷺ عام الفتح فبلغ ذلك قريشا خرج أبو سفيان بن حرب وحكيم بن حزام وبديل بن ورقاء يلتمسون الخبر عن رسول الله ﷺ فأقبلوا يسيرون حتى أتوا مر الظهران فإذا هم بنيران كأنها نيران عرفة، فقال أبو سفيان ما هذه كأنها نيران عرفة؟ فقال بديل بن ورقاء نيران بنى عمرو، فقال أبو سفيان عمرو أقل من ذلك، فرآهم ناس من حرس رسول الله ﷺ فأدركوهم فأخذوهم فأتوا بهم رسول الله ﷺ فأسلم أبو سفيان فلما سار قال للعباس «احبس أبا سفيان عند خطم الجبل حتى ينظر الى المسلمين» فحبسه العباس فجعلت القبائل تمر مع رسول الله ﷺ تمر كتيبة كتيبة على أبى سفيان، فمرت كتيبة فقال يا عباس من هذه؟ قال هذه غفار قال ما لي ولغفار، ثم مرت جهينة فقال مثل ذلك، ثم مرت سعد بن هذيم فقال مثل ذلك، ومرت سليم فقال مثل ذلك، حتى أقبلت كتيبة لم ير مثلها فقال من هذه؟ قال هؤلاء الأنصار عليهم سعد بن عبادة معه الراية،'
+    text:
+      fr: 'Al-Bukhārī dit, avec sa chaîne, de Hishām, de son père, sans citer le Compagnon : quand le Messager d''Allah ﷺ se mit en marche, l''année de la Conquête, et que cela parvint à Quraysh, Abū Sufyān ibn Ḥarb, Ḥakīm ibn Ḥizām et Budayl ibn Warqāʾ sortirent chercher des nouvelles du Messager d''Allah ﷺ. Ils allèrent jusqu''à arriver à Marr aẓ-Ẓahrān, et voici qu''il y avait des feux pareils aux feux de ʿArafa. Abū Sufyān dit : « Qu''est-ce que c''est ? On dirait les feux de ʿArafa. » Budayl ibn Warqāʾ dit : « Les feux des Banū ʿAmr. » Abū Sufyān dit : « ʿAmr est moins nombreux que cela. » Des hommes de la garde du Messager d''Allah ﷺ les virent, les rejoignirent, les prirent et les amenèrent au Messager d''Allah ﷺ, et Abū Sufyān embrassa l''islam.
+
+
+        Quand il se mit en marche, il dit à al-ʿAbbās : « Retiens Abū Sufyān près de l''éperon de la montagne, qu''il regarde les musulmans. » Al-ʿAbbās le retint, et les tribus se mirent à passer avec le Messager d''Allah ﷺ, bataillon après bataillon, devant Abū Sufyān. Un bataillon passa. Il dit : « Ô ʿAbbās, qui est-ce ? » Il dit : « Ce sont les Ghifār. » Il dit : « Qu''ai-je à faire avec Ghifār ? » Puis passèrent les Juhayna, et il dit de même. Puis passèrent les Saʿd ibn Hudhaym, et il dit de même. Passèrent les Sulaym, et il dit de même. Enfin vint un bataillon dont il n''avait pas vu le pareil. Il dit : « Qui est-ce ? » Il dit : « Ce sont les Anṣār ; à leur tête est Saʿd ibn ʿUbāda, qui a l''étendard. »'
+      en: 'Al-Bukhari said, with his chain, from Hisham, from his father, without naming the Companion: when the Messenger of Allah ﷺ set out in the year of the Conquest and that reached Quraysh, Abu Sufyan ibn Harb, Hakim ibn Hizam and Budayl ibn Warqa'' went out seeking news of the Messenger of Allah ﷺ. They went on until they came to Marr az-Zahran, and there were fires like the fires of ''Arafa. Abu Sufyan said: "What are these? They look like the fires of ''Arafa." Budayl ibn Warqa'' said: "The fires of the Banu ''Amr." Abu Sufyan said: "''Amr are fewer than that." Men of the guard of the Messenger of Allah ﷺ saw them, caught up with them, took them and brought them to the Messenger of Allah ﷺ, and Abu Sufyan embraced Islam.
+
+
+        When he set out, he said to al-''Abbas: "Hold Abu Sufyan by the spur of the mountain, that he may look at the Muslims." Al-''Abbas held him, and the tribes began to pass with the Messenger of Allah ﷺ, battalion after battalion, before Abu Sufyan. A battalion passed. He said: "O ''Abbas, who are these?" He said: "These are Ghifar." He said: "What have I to do with Ghifar?" Then Juhayna passed, and he said the like. Then Sa''d ibn Hudhaym passed, and he said the like. Sulaym passed, and he said the like. At last there came a battalion whose like he had not seen. He said: "Who are these?" He said: "These are the Ansar; at their head is Sa''d ibn ''Ubada, who has the banner."'
+      id: 'Al-Bukhari berkata, dengan sanadnya, dari Hisyam, dari ayahnya, tanpa menyebut sahabat: ketika Rasulullah ﷺ berjalan pada tahun Penaklukan dan hal itu sampai kepada Quraisy, Abu Sufyan bin Harb, Hakim bin Hizam dan Budail bin Warqa'' keluar mencari kabar tentang Rasulullah ﷺ. Mereka berjalan hingga sampai di Marr azh-Zhahran, dan ternyata ada api-api seperti api di ''Arafah. Abu Sufyan berkata: "Apa ini? Seakan-akan api di ''Arafah." Budail bin Warqa'' berkata: "Api Bani ''Amr." Abu Sufyan berkata: "''Amr lebih sedikit daripada itu." Orang-orang dari penjaga Rasulullah ﷺ melihat mereka, menyusul mereka, menangkap mereka dan membawa mereka kepada Rasulullah ﷺ, lalu Abu Sufyan masuk Islam.
+
+
+        Ketika beliau berjalan, beliau bersabda kepada al-''Abbas: "Tahanlah Abu Sufyan di dekat tonjolan gunung agar ia melihat kaum muslimin." Al-''Abbas menahannya, dan suku-suku mulai lewat bersama Rasulullah ﷺ, pasukan demi pasukan, di hadapan Abu Sufyan. Satu pasukan lewat. Ia berkata: "Wahai ''Abbas, siapa ini?" Ia berkata: "Ini Ghifar." Ia berkata: "Apa urusanku dengan Ghifar?" Kemudian Juhainah lewat, dan ia berkata seperti itu. Kemudian Sa''d bin Hudzaim lewat, dan ia berkata seperti itu. Sulaim lewat, dan ia berkata seperti itu. Hingga datanglah satu pasukan yang belum pernah ia lihat tandingannya. Ia berkata: "Siapa ini?" Ia berkata: "Mereka ini Anshar, dipimpin Sa''d bin ''Ubadah yang membawa panji."'
+  - kind: text
+    folded: false
+    page: 292
+    quran_refs: []
+    text_ar: 'فقال سعد بن عبادة: يا أبا سفيان اليوم يوم الملحمة، اليوم تستحل الكعبة. فقال أبو سفيان: يا عباس حبذا يوم الذمار ثم جاءت كتيبة وهي أقل الكتائب فيهم رسول الله ﷺ وأصحابه وراية رسول الله ﷺ مع الزبير بن العوام، فلما مر رسول الله ﷺ بأبي سفيان قال: ألم تعلم ما قال سعد بن عبادة؟ فقال ما قال؟ قال كذا وكذا فقال «كذب سعد ولكن هذا يوم يعظم الله الكعبة، ويوم تكسى فيه الكعبة» وأمر رسول الله ﷺ أن تركز رايته بالحجون. قال عروة أخبرنى نافع بن جبير بن مطعم قال سمعت العباس يقول للزبير بن العوام: هاهنا أمر رسول الله ﷺ أن تركز الراية؟ قال نعم قال وأمر رسول الله ﷺ خالد بن الوليد أن يدخل من أعلا مكة من كداء ودخل رسول الله ﷺ من كدي فقتل من خيل خالد بن الوليد يومئذ رجلان حنيش بن الأشعر وكرز بن جابر الفهري.'
+    text:
+      fr: 'Saʿd ibn ʿUbāda dit : « Ô Abū Sufyān, aujourd''hui est le jour du carnage ; aujourd''hui la Kaaba n''est plus un lieu interdit. » Abū Sufyān dit : « Ô ʿAbbās, quel beau jour pour défendre les siens ! » Puis vint un bataillon, le moins nombreux des bataillons ; le Messager d''Allah ﷺ y était, avec ses compagnons, et l''étendard du Messager d''Allah ﷺ était avec az-Zubayr ibn al-ʿAwwām. Quand le Messager d''Allah ﷺ passa devant Abū Sufyān, celui-ci dit : « Ne sais-tu pas ce qu''a dit Saʿd ibn ʿUbāda ? » Il dit : « Qu''a-t-il dit ? » Il dit : « Ceci et cela. » Il dit : « Saʿd a dit faux ; mais c''est un jour où Allah magnifie la Kaaba, et un jour où la Kaaba est revêtue. » Et le Messager d''Allah ﷺ ordonna de planter son étendard à al-Ḥajūn.
+
+
+        ʿUrwa dit : Nāfiʿ ibn Jubayr ibn Muṭʿim m''a informé qu''il entendit al-ʿAbbās dire à az-Zubayr ibn al-ʿAwwām : « Est-ce ici que le Messager d''Allah ﷺ a ordonné de planter l''étendard ? » Il dit : « Oui. » Il dit : le Messager d''Allah ﷺ ordonna à Khālid ibn al-Walīd d''entrer par le haut de La Mecque, par Kadāʾ, et le Messager d''Allah ﷺ entra par Kudā. Deux hommes de la cavalerie de Khālid ibn al-Walīd furent tués ce jour-là : Ḥunaysh ibn al-Ashʿar et Kurz ibn Jābir al-Fihrī.'
+      en: 'Sa''d ibn ''Ubada said: "O Abu Sufyan, today is the day of slaughter; today the Kaaba is no longer a forbidden place." Abu Sufyan said: "O ''Abbas, what a fine day for defending one''s own!" Then came a battalion, the least numerous of the battalions; in it was the Messenger of Allah ﷺ with his companions, and the banner of the Messenger of Allah ﷺ was with az-Zubayr ibn al-''Awwam. When the Messenger of Allah ﷺ passed by Abu Sufyan, he said: "Do you not know what Sa''d ibn ''Ubada said?" He said: "What did he say?" He said: "Such and such." He said: "Sa''d has spoken falsely; but this is a day on which Allah magnifies the Kaaba, and a day on which the Kaaba is clothed." And the Messenger of Allah ﷺ ordered that his banner be planted at al-Hajun.
+
+
+        ''Urwa said: Nafi'' ibn Jubayr ibn Mut''im told me that he heard al-''Abbas say to az-Zubayr ibn al-''Awwam: "Is it here that the Messenger of Allah ﷺ ordered the banner to be planted?" He said: "Yes." He said: the Messenger of Allah ﷺ ordered Khalid ibn al-Walid to enter by the upper part of Mecca, by Kada'', and the Messenger of Allah ﷺ entered by Kuda. Two men of the cavalry of Khalid ibn al-Walid were killed that day: Hunaysh ibn al-Ash''ar and Kurz ibn Jabir al-Fihri.'
+      id: 'Sa''d bin ''Ubadah berkata: "Wahai Abu Sufyan, hari ini hari pembantaian; hari ini Ka''bah dihalalkan." Abu Sufyan berkata: "Wahai ''Abbas, alangkah baiknya hari untuk membela keluarga!" Kemudian datanglah satu pasukan, pasukan yang paling sedikit; di dalamnya ada Rasulullah ﷺ dan para sahabatnya, dan panji Rasulullah ﷺ dibawa az-Zubair bin al-''Awwam. Ketika Rasulullah ﷺ melewati Abu Sufyan, ia berkata: "Tidakkah engkau tahu apa yang dikatakan Sa''d bin ''Ubadah?" Beliau bersabda: "Apa yang ia katakan?" Ia berkata: "Begini dan begitu." Beliau bersabda: "Sa''d tidak benar; tetapi ini hari Allah mengagungkan Ka''bah, dan hari Ka''bah diberi kain penutup." Dan Rasulullah ﷺ memerintahkan agar panjinya ditancapkan di al-Hajun.
+
+
+        ''Urwah berkata: Nafi'' bin Jubair bin Muth''im memberitahuku bahwa ia mendengar al-''Abbas berkata kepada az-Zubair bin al-''Awwam: "Di sinikah Rasulullah ﷺ memerintahkan panji ditancapkan?" Ia berkata: "Ya." Ia berkata: Rasulullah ﷺ memerintahkan Khalid bin al-Walid masuk dari bagian atas Makkah, dari Kada'', dan Rasulullah ﷺ masuk dari Kuda. Dua orang dari pasukan berkuda Khalid bin al-Walid terbunuh pada hari itu: Hunaisy bin al-Asy''ar dan Kurz bin Jabir al-Fihri.'
+  - kind: text
+    folded: false
+    page: 292
+    quran_refs: []
+    text_ar: وقال أبو داود ثنا عثمان بن أبى شيبة ثنا يحيى بن آدم ثنا إدريس عن محمد بن إسحاق عن الزهري عن عبيد الله بن عبد الله بن عتبة عن ابن عباس أن رسول الله ﷺ عام الفتح جاءه العباس بن عبد المطلب بأبي سفيان بن حرب فأسلم بمر الظهران، فقال له العباس يا رسول الله إن أبا سفيان رجل يحب هذا الفخر فلو جعلت له شيئا؟ قال «نعم من دخل دار أبى سفيان فهو آمن، ومن أغلق بابه فهو آمن».
+    text:
+      fr: 'Abū Dāwūd dit, avec sa chaîne, d''Ibn ʿAbbās : l''année de la Conquête, al-ʿAbbās ibn ʿAbd al-Muṭṭalib amena au Messager d''Allah ﷺ Abū Sufyān ibn Ḥarb, qui embrassa l''islam à Marr aẓ-Ẓahrān. Al-ʿAbbās lui dit : « Ô Messager d''Allah, Abū Sufyān est un homme qui aime cette fierté : si tu lui accordais quelque chose ? » Il dit : « Oui : qui entre dans la maison d''Abū Sufyān est en sécurité, et qui ferme sa porte est en sécurité. »'
+      en: 'Abu Dawud said, with his chain, from Ibn ''Abbas: in the year of the Conquest, al-''Abbas ibn ''Abd al-Muttalib brought to the Messenger of Allah ﷺ Abu Sufyan ibn Harb, who embraced Islam at Marr az-Zahran. Al-''Abbas said to him: "O Messenger of Allah, Abu Sufyan is a man who loves this pride: what if you granted him something?" He said: "Yes: whoever enters the house of Abu Sufyan is safe, and whoever shuts his door is safe."'
+      id: 'Abu Dawud berkata, dengan sanadnya, dari Ibnu ''Abbas: pada tahun Penaklukan, al-''Abbas bin ''Abdul Muththalib membawa kepada Rasulullah ﷺ Abu Sufyan bin Harb, yang masuk Islam di Marr azh-Zhahran. Al-''Abbas berkata kepadanya: "Wahai Rasulullah, Abu Sufyan orang yang menyukai kebanggaan ini, bagaimana jika engkau memberinya sesuatu?" Beliau bersabda: "Ya: siapa yang masuk rumah Abu Sufyan, ia aman, dan siapa yang menutup pintunya, ia aman."'
+  quiz:
+  - block: 0
+    question:
+      ar: بم شبه أبو سفيان النيران؟
+      fr: À quoi Abū Sufyān compara-t-il les feux ?
+      en: What did Abu Sufyan compare the fires to?
+      id: Abu Sufyan menyerupakan api itu dengan apa?
+    options:
+      ar:
+      - بنيران عرفة
+      - بنجوم السماء
+      - ببرق السحاب
+      - بنيران الروم
+      fr:
+      - Aux feux de ʿArafa
+      - Aux étoiles du ciel
+      - À l'éclair des nuages
+      - Aux feux des Byzantins
+      en:
+      - The fires of 'Arafa
+      - The stars of the sky
+      - The lightning of the clouds
+      - The fires of the Byzantines
+      id:
+      - Api di 'Arafah
+      - Bintang di langit
+      - Kilat di awan
+      - Api bangsa Romawi
+  - block: 1
+    question:
+      ar: كيف رد رسول الله ﷺ على قول سعد بن عبادة؟
+      fr: Comment le Messager d'Allah ﷺ corrigea-t-il la parole de Saʿd ibn ʿUbāda ?
+      en: How did the Messenger of Allah ﷺ correct Sa'd ibn 'Ubada's words?
+      id: Bagaimana Rasulullah ﷺ meluruskan ucapan Sa'd bin 'Ubadah?
+    options:
+      ar:
+      - هذا يوم يعظم الله الكعبة
+      - هذا يوم الحساب
+      - هذا يوم الغنيمة
+      - هذا يوم الثأر
+      fr:
+      - C'est un jour où Allah magnifie la Kaaba
+      - C'est le jour des comptes
+      - C'est le jour du butin
+      - C'est le jour de la vengeance
+      en:
+      - This is a day on which Allah magnifies the Kaaba
+      - This is the day of reckoning
+      - This is the day of spoils
+      - This is the day of vengeance
+      id:
+      - Ini hari Allah mengagungkan Ka'bah
+      - Ini hari perhitungan
+      - Ini hari rampasan
+      - Ini hari pembalasan
+  - block: 1
+    question:
+      ar: أين أمر رسول الله ﷺ أن تركز رايته؟
+      fr: Où le Messager d'Allah ﷺ ordonna-t-il de planter son étendard ?
+      en: Where did the Messenger of Allah ﷺ order his banner to be planted?
+      id: Di mana Rasulullah ﷺ memerintahkan panjinya ditancapkan?
+    options:
+      ar:
+      - بالحجون
+      - بعرفة
+      - بالجحفة
+      - على جبل أحد
+      fr:
+      - À al-Ḥajūn
+      - À ʿArafa
+      - À al-Juḥfa
+      - Sur le mont Uḥud
+      en:
+      - At al-Hajun
+      - At 'Arafa
+      - At al-Juhfa
+      - On Mount Uhud
+      id:
+      - Di al-Hajun
+      - Di 'Arafah
+      - Di al-Juhfah
+      - Di Gunung Uhud

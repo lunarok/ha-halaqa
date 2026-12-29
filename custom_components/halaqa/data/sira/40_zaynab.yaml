@@ -1,0 +1,3031 @@
+format: halaqa-sira/1
+chapter:
+  id: zaynab
+  order: 40
+  title:
+    ar: هجرة زينب وأشعار بدر
+    fr: L'émigration de Zaynab et les poèmes de Badr
+    en: The emigration of Zaynab and the poems of Badr
+    id: Hijrah Zainab dan syair-syair Badar
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 3, p. 330-343, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: zaynab.01
+  title:
+    ar: زينب تتجهز
+    fr: Zaynab se prépare
+    en: Zaynab makes ready
+    id: Zainab bersiap-siap
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 330
+    quran_refs: []
+    text_ar: '§فصل في قدوم زينب بنت رسول الله ﷺ مهاجرة من مكة إلى المدينة بعد وقعة بدر بشهر بمقتضى ما كان شرط زوجها أبو العاص للنّبيّ ﷺ كما تقدم§ قال ابن إسحاق: ولما رجع أبو العاص إلى مكة وقد خلى سبيله - يعنى كما تقدم - بعث رسول ﷺ زيد بن حارثة ورجلا من الأنصار مكانه فقال كونا ببطن يأجج حتى تمر بكما زينب فتصحباها فتأتيانى بها، فخرجا مكانهما وذلك بعد بدر بشهر - أو شيعه [حاشية: قوله أو شيعه أي أو نحوا من شهر حكاه في النهاية تفسيرا لهذا الخبر.] - فلما قدم أبو العاص مكة أمرها باللحوق بأبيها فخرجت تجهز: قال ابن إسحاق فحدثني عبد الله بن أبى بكر قال حدثت عن زينب أنها قالت بينا أنا أتجهز لقيتني هند بنت عتبة فقالت يا ابنة محمد ألم يبلغني أنك تريدين اللحوق بأبيك قالت فقلت ما أردت ذلك، فقالت أي ابنة عم لا تفعلي إن كان لك حاجة بمتاع مما يرفق بك في سفرك أو بمال تتبلغين به إلى أبيك فان عندي حاجتك فلا تضطني منى فإنه لا يدخل بين النساء ما بين الرجال، قالت والله ما أراها قالت ذلك إلا لتفعل، قالت ولكنى خفتها فأنكرت أن أكون أريد ذلك.'
+    text:
+      fr: '§Section : Zaynab, fille du Messager d''Allah ﷺ, arrive en émigrée de La Mecque à Médine, un mois après la bataille de Badr, selon ce que son époux Abū al-ʿĀṣ avait garanti au Prophète ﷺ, comme il a précédé§
+
+
+        Ibn Isḥāq dit : quand Abū al-ʿĀṣ revint à La Mecque, relâché, comme il a précédé, le Messager ﷺ envoya sur-le-champ Zayd ibn Ḥāritha et un homme des Anṣār. Il dit : « Tenez-vous dans le creux de Yaʾjaj, jusqu''à ce que Zaynab passe près de vous. Accompagnez-la, et amenez-la-moi. » Ils sortirent sur-le-champ, et cela un mois après Badr, ou à peu près [note de l''édition : sa parole « aw shayʿahu », c''est-à-dire : ou environ un mois, il le rapporte dans an-Nihāya en commentant ce récit]. Quand Abū al-ʿĀṣ arriva à La Mecque, il lui ordonna de rejoindre son père, et elle se mit à se préparer.
+
+
+        Ibn Isḥāq rapporte, de ʿAbd Allāh ibn Abī Bakr, qui dit : on m''a rapporté de Zaynab qu''elle dit : tandis que je me préparais, Hind bint ʿUtba me rencontra et dit : ô fille de Muḥammad, ne m''est-il pas parvenu que tu veux rejoindre ton père ? Elle dit : je dis : je n''ai pas voulu cela. Elle dit : ô fille d''oncle, ne fais pas cela ! Si tu as besoin d''un objet qui te soit utile dans ton voyage, ou d''argent pour parvenir à ton père, j''ai ce dont tu as besoin. N''aie pas honte devant moi, car il n''entre pas entre les femmes ce qu''il y a entre les hommes. Elle dit : par Allah, je ne crois pas qu''elle ait dit cela sinon pour le faire. Elle dit : mais je la craignis, et je niai vouloir cela.'
+      en: '§Section: Zaynab, daughter of the Messenger of Allah ﷺ, comes as an emigrant from Mecca to Medina, a month after the battle of Badr, by what her husband Abu al-''As had pledged to the Prophet ﷺ, as has gone before§
+
+
+        Ibn Ishaq said: when Abu al-''As went back to Mecca, released, as has gone before, the Messenger ﷺ sent at once Zayd ibn Haritha and a man of the Ansar. He said: "Be in the hollow of Ya''jaj until Zaynab passes by you. Go with her, and bring her to me." They went out at once, and that was a month after Badr, or about that [note from the edition: his words "aw shay''ahu", that is, or about a month, he related it in an-Nihaya in explaining this report]. When Abu al-''As arrived in Mecca, he told her to join her father, and she set about making ready.
+
+
+        Ibn Ishaq reported, from ''Abd Allah ibn Abi Bakr, who said: I was told of Zaynab that she said: while I was making ready, Hind bint ''Utba met me and said: O daughter of Muhammad, has it not reached me that you want to join your father? She said: I said: I did not want that. She said: O daughter of my uncle, do not do so! If you have need of some article that will help you on your journey, or of money to reach your father with, I have what you need. Do not be shy of me, for what is between the men does not enter between the women. She said: by Allah, I do not think she said that except to do it. She said: but I feared her, and I denied that I wanted that.'
+      id: '§Pasal: Zainab, putri Rasulullah ﷺ, tiba sebagai muhajirah dari Makkah ke Madinah, sebulan sesudah peristiwa Badar, menurut apa yang dijanjikan suaminya, Abu al-''Ash, kepada Nabi ﷺ, seperti telah lalu§
+
+
+        Ibnu Ishaq berkata: ketika Abu al-''Ash kembali ke Makkah setelah dilepaskan, seperti telah lalu, Rasul ﷺ seketika itu mengutus Zaid bin Haritsah dan seorang lelaki Anshar. Beliau bersabda: "Tinggallah kalian berdua di lembah Ya''jaj hingga Zainab melewati kalian. Temanilah ia, lalu bawalah ia kepadaku." Keduanya keluar seketika itu, dan itu sebulan sesudah Badar, atau kira-kira demikian [catatan edisi: ucapannya "aw syai''ahu", yaitu atau sekitar sebulan, ia menyebutkannya dalam an-Nihayah ketika menafsirkan berita ini]. Ketika Abu al-''Ash tiba di Makkah, ia menyuruhnya menyusul ayahnya, lalu ia mulai bersiap-siap.
+
+
+        Ibnu Ishaq meriwayatkan, dari ''Abdullah bin Abi Bakr, yang berkata: diceritakan kepadaku tentang Zainab bahwa ia berkata: ketika aku sedang bersiap-siap, Hindun binti ''Utbah menemuiku dan berkata: wahai putri Muhammad, bukankah telah sampai kepadaku bahwa engkau hendak menyusul ayahmu? Ia berkata: aku berkata: aku tidak menghendaki itu. Ia berkata: wahai putri pamanku, jangan lakukan! Jika engkau memerlukan suatu barang yang berguna dalam perjalananmu, atau harta untuk sampai kepada ayahmu, padaku ada keperluanmu. Janganlah malu kepadaku, karena apa yang ada di antara lelaki tidak masuk di antara perempuan. Ia berkata: demi Allah, menurutku ia mengatakan itu tidak lain untuk melakukannya. Ia berkata: tetapi aku takut kepadanya, maka aku mengingkari bahwa aku menghendaki itu.'
+  quiz:
+  - block: 0
+    question:
+      ar: من أرسلهما النبي ﷺ ليأتيا بزينب؟
+      fr: Qui le Prophète ﷺ envoya-t-il pour amener Zaynab ?
+      en: Whom did the Prophet ﷺ send to bring Zaynab?
+      id: Siapa yang diutus Nabi ﷺ untuk membawa Zainab?
+    options:
+      ar:
+      - زيد بن حارثة ورجلا من الأنصار
+      - عليا وحمزة
+      - أبا بكر وعمر
+      - أسامة وبلالا
+      fr:
+      - Zayd ibn Ḥāritha et un homme des Anṣār
+      - ʿAlī et Ḥamza
+      - Abū Bakr et ʿUmar
+      - Usāma et Bilāl
+      en:
+      - Zayd ibn Haritha and a man of the Ansar
+      - '''Ali and Hamza'
+      - Abu Bakr and 'Umar
+      - Usama and Bilal
+      id:
+      - Zaid bin Haritsah dan seorang lelaki Anshar
+      - '''Ali dan Hamzah'
+      - Abu Bakr dan 'Umar
+      - Usamah dan Bilal
+  - block: 0
+    question:
+      ar: ماذا عرضت هند على زينب؟
+      fr: Que proposa Hind à Zaynab ?
+      en: What did Hind offer Zaynab?
+      id: Apa yang ditawarkan Hindun kepada Zainab?
+    options:
+      ar:
+      - متاعا أو مالا لسفرها
+      - أن تقيم عندها
+      - رسالة إلى أبيها
+      - دليلا للطريق
+      fr:
+      - Des objets ou de l'argent pour son voyage
+      - De demeurer chez elle
+      - Une lettre pour son père
+      - Un guide pour la route
+      en:
+      - Articles or money for her journey
+      - To stay with her
+      - A letter to her father
+      - A guide for the road
+      id:
+      - Barang atau harta untuk perjalanannya
+      - Tinggal bersamanya
+      - Surat untuk ayahnya
+      - Penunjuk jalan
+  - block: 0
+    question:
+      ar: لماذا أنكرت زينب أنها تريد الخروج؟
+      fr: Pourquoi Zaynab nia-t-elle vouloir partir ?
+      en: Why did Zaynab deny that she wanted to leave?
+      id: Mengapa Zainab mengingkari bahwa ia hendak pergi?
+    options:
+      ar:
+      - خافت هندا
+      - غيرت رأيها
+      - أمرها أبو العاص
+      - لم تفهم السؤال
+      fr:
+      - Elle craignit Hind
+      - Elle avait changé d'avis
+      - Abū al-ʿĀṣ le lui ordonna
+      - Elle n'avait pas compris la question
+      en:
+      - She feared Hind
+      - She had changed her mind
+      - Abu al-'As told her to
+      - She did not understand the question
+      id:
+      - Ia takut kepada Hindun
+      - Ia berubah pikiran
+      - Abu al-'Ash menyuruhnya
+      - Ia tidak memahami pertanyaan itu
+- id: zaynab.02
+  title:
+    ar: خروج زينب من مكة
+    fr: La sortie de Zaynab
+    en: Zaynab goes out
+    id: Keluarnya Zainab
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 330
+    quran_refs: []
+    text_ar: قال ابن إسحاق فتجهزت فلما فرغت من جهازها قدّم اليها أخو زوجها كنانة بن الربيع بعيرا فركبته وأخذ قوسه وكنانته ثم خرج بها نهارا يقود بها وهي في هودج لها وتحدث بذلك رجال من قريش فخرجوا في طلبها حتى أدركوها بذي طوى وكان أول من سبق اليها هبار بن الأسود بن المطلب بن أسد بن عبد العزى الفهري فروعها هبار بالرمح وهي في الهودج وكانت حاملا فيما يزعمون فطرحت وبرك حموها كنانة ونثر كنانته ثم قال والله لا يدنو منى رجل إلا وضعت فيه سهما فتكركر الناس عنه وأتى أبو سفيان في جلة من قريش فقال يا أيها الرجل كف عنا نبلك حتى نكلمك، فكف فاقبل أبو سفيان حتى وقف عليه فقال إنك لم تصب خرجت بالمرأة على رءوس الناس علانية وقد عرفت مصيبتنا ونكبتنا وما دخل علينا من محمد فيظن الناس إذ خرجت بابنته اليه علانية على رءوس الناس من بين أظهرنا إن ذلك عن ذلك أصابنا وإن ذلك ضعف منا ووهن ولعمري ما لنا بحبسها من أبيها من حاجة وما لنا من ثورة. ولكن ارجع بالمرأة حتى إذا هدأت الأصوات وتحدث الناس أن قد رددناها فسلها سرا وألحقها بأبيها، قال ففعل.
+    text:
+      fr: 'Ibn Isḥāq dit : elle se prépara. Quand elle eut fini ses préparatifs, le frère de son époux, Kināna ibn ar-Rabīʿ, lui amena un chameau, et elle le monta. Il prit son arc et son carquois, puis sortit avec elle en plein jour, la conduisant, elle dans son palanquin. Des hommes de Quraysh en parlèrent, sortirent à sa poursuite et l''atteignirent à Dhū Ṭuwā. Le premier qui arriva à elle fut Habbār ibn al-Aswad ibn al-Muṭṭalib ibn Asad ibn ʿAbd al-ʿUzzā al-Fihrī. Habbār l''effraya de sa lance, elle dans le palanquin. Elle était enceinte, à ce qu''ils prétendent, et elle perdit son enfant. Son beau-frère Kināna s''agenouilla, répandit les flèches de son carquois, puis dit : par Allah, aucun homme ne s''approchera de moi sans que je mette en lui une flèche ! Les gens reculèrent devant lui.
+
+
+        Abū Sufyān vint, avec des notables de Quraysh, et dit : ô homme, retiens de nous tes flèches, que nous te parlions. Il les retint. Abū Sufyān s''avança jusqu''à s''arrêter près de lui et dit : tu n''as pas bien agi. Tu es sorti avec cette femme à la tête des gens, publiquement, alors que tu sais notre malheur, notre infortune et ce qui nous est venu de Muḥammad. Les gens penseront, si tu sors vers lui avec sa fille, publiquement, à la tête des gens, du milieu de nous, que c''est par un abaissement qui nous a frappés [le texte porte « ʿan dhālika », lire : ʿan dhull] et que c''est de notre part faiblesse et mollesse. Par ma vie, nous n''avons nul besoin de la retenir loin de son père, et nous n''avons pas de vengeance à prendre. Mais retourne avec cette femme, et quand les voix se seront calmées et que les gens se seront dit que nous l''avons ramenée, fais-la partir en secret et fais-lui rejoindre son père. Il dit : et il le fit.'
+      en: 'Ibn Ishaq said: she made ready. When she had finished her preparations, her husband''s brother, Kinana ibn ar-Rabi'', brought her a camel, and she mounted it. He took his bow and his quiver, then went out with her by day, leading her, she being in a howdah of hers. Men of Quraysh talked of it, and went out in pursuit of her until they overtook her at Dhu Tuwa. The first to get to her was Habbar ibn al-Aswad ibn al-Muttalib ibn Asad ibn ''Abd al-''Uzza al-Fihri. Habbar frightened her with his spear while she was in the howdah. She was pregnant, as they claim, and she miscarried. Her brother-in-law Kinana knelt, scattered the arrows of his quiver, then said: by Allah, no man will come near me but I will put an arrow in him! The people drew back from him.
+
+
+        Abu Sufyan came, with some great men of Quraysh, and said: O man, hold your arrows from us, so that we may speak to you. He held them. Abu Sufyan went up until he stood by him and said: you have not done right. You went out with the woman openly, before the eyes of the people, when you know our calamity, our misfortune and what has come upon us from Muhammad. The people will think, when you have gone out to him with his daughter openly, before the eyes of the people, from our midst, that this is from an abasement that has struck us [the text has "''an dhalika", read: ''an dhull] and that it is weakness and feebleness on our part. By my life, we have no need to hold her back from her father, and we have no revenge to take. But go back with the woman, and when the voices have quieted and the people have said that we turned her back, slip away with her in secret and let her join her father. He said: and he did so.'
+      id: 'Ibnu Ishaq berkata: ia pun bersiap. Ketika ia selesai bersiap, saudara suaminya, Kinanah bin ar-Rabi'', membawakan seekor unta kepadanya, lalu ia menungganginya. Ia mengambil busur dan tabung panahnya, kemudian keluar bersamanya pada siang hari, menuntunnya, sedang ia berada di dalam sekedupnya. Beberapa lelaki Quraisy membicarakannya, lalu mereka keluar mengejarnya hingga menyusulnya di Dzu Thuwa. Yang pertama sampai kepadanya adalah Habbar bin al-Aswad bin al-Muththalib bin Asad bin ''Abdul ''Uzza al-Fihri. Habbar menakut-nakutinya dengan tombak ketika ia berada di dalam sekedup. Ia sedang hamil, menurut yang mereka nyatakan, lalu ia keguguran. Iparnya, Kinanah, berlutut, menebarkan isi tabung panahnya, kemudian berkata: demi Allah, tidak seorang pun mendekatiku kecuali kutancapkan padanya anak panah! Orang-orang pun mundur darinya.
+
+
+        Abu Sufyan datang bersama para pembesar Quraisy dan berkata: wahai lelaki, tahanlah panahmu dari kami agar kami berbicara denganmu. Ia pun menahannya. Abu Sufyan maju hingga berdiri di dekatnya dan berkata: engkau tidak bertindak benar. Engkau keluar membawa perempuan itu terang-terangan di hadapan orang banyak, padahal engkau mengetahui musibah kami, bencana kami, dan apa yang menimpa kami dari Muhammad. Orang-orang akan menyangka, jika engkau keluar membawa putrinya kepadanya terang-terangan di hadapan orang banyak, dari tengah-tengah kami, bahwa itu karena kehinaan yang menimpa kami [teks memuat "''an dzalika", baca: ''an dzull] dan bahwa itu kelemahan dan ketidakberdayaan dari kami. Demi umurku, kami tidak perlu menahannya dari ayahnya, dan kami tidak menuntut balas. Tetapi kembalilah dengan perempuan itu, dan apabila suara-suara telah reda dan orang-orang telah mengatakan bahwa kami mengembalikannya, berangkatkanlah ia diam-diam dan pertemukanlah ia dengan ayahnya. Ia berkata: ia pun melakukannya.'
+  - kind: text
+    folded: false
+    page: 330
+    quran_refs: []
+    text_ar: 'وقد ذكر ابن إسحاق أن أولئك النفر الذين ردوا زينب لما رجعوا إلى مكة قالت هند تذمهم على ذلك: أفي السلم أعيار جفاء وغلظة / وفي الحرب أشباه النساء العوارك وقد قيل إنها قالت ذلك للذين رجعوا من بدر بعد ما قتل منهم الذين قتلوا. قال ابن إسحاق: فأقامت ليال حتى إذا هدأت الأصوات خرج بها ليلا حتى أسلمها إلى زيد بن حارثة وصاحبه فقدما بها ليلا على رسول الله ﷺ. وقد'
+    text:
+      fr: 'Ibn Isḥāq a mentionné que ces gens qui avaient ramené Zaynab, quand ils revinrent à La Mecque, Hind dit, les blâmant de cela :
+
+
+        En temps de paix, des ânes, par la rudesse et la dureté, / et à la guerre, pareils aux femmes en leurs menstrues ?
+
+
+        On a dit qu''elle dit plutôt cela à ceux qui revinrent de Badr, après que furent tués ceux d''entre eux qui furent tués. Ibn Isḥāq dit : elle resta quelques nuits. Quand les voix se furent calmées, il sortit avec elle de nuit, jusqu''à la remettre à Zayd ibn Ḥāritha et à son compagnon. Ils arrivèrent avec elle de nuit auprès du Messager d''Allah ﷺ.'
+      en: 'Ibn Ishaq mentioned that when that band who had turned Zaynab back returned to Mecca, Hind said, blaming them for it:
+
+
+        In peace, asses, in roughness and harshness, / and in war the likes of women in their courses?
+
+
+        It has been said that she said that to those who came back from Badr, after those of them who were killed were killed. Ibn Ishaq said: she stayed some nights. When the voices had quieted, he went out with her by night, until he handed her over to Zayd ibn Haritha and his companion. They brought her by night to the Messenger of Allah ﷺ.'
+      id: 'Ibnu Ishaq menyebutkan bahwa ketika orang-orang yang mengembalikan Zainab itu pulang ke Makkah, Hindun berkata mencela mereka atas itu:
+
+
+        Dalam damai, keledai-keledai, dalam kekasaran dan kekerasan, / dan dalam perang serupa perempuan-perempuan haid?
+
+
+        Dikatakan bahwa ia mengatakan itu kepada orang-orang yang kembali dari Badar, setelah terbunuh dari mereka yang terbunuh. Ibnu Ishaq berkata: ia tinggal beberapa malam. Ketika suara-suara telah reda, ia keluar membawanya pada malam hari hingga menyerahkannya kepada Zaid bin Haritsah dan temannya. Keduanya membawanya pada malam hari kepada Rasulullah ﷺ.'
+  quiz:
+  - block: 0
+    question:
+      ar: من خرج بزينب من مكة نهارا؟
+      fr: Qui sortit de La Mecque avec Zaynab, en plein jour ?
+      en: Who went out of Mecca with Zaynab by day?
+      id: Siapa yang keluar dari Makkah bersama Zainab pada siang hari?
+    options:
+      ar:
+      - كنانة بن الربيع أخو زوجها
+      - هبار بن الأسود
+      - أبو سفيان
+      - زيد بن حارثة
+      fr:
+      - Kināna ibn ar-Rabīʿ, le frère de son époux
+      - Habbār ibn al-Aswad
+      - Abū Sufyān
+      - Zayd ibn Ḥāritha
+      en:
+      - Kinana ibn ar-Rabi', her husband's brother
+      - Habbar ibn al-Aswad
+      - Abu Sufyan
+      - Zayd ibn Haritha
+      id:
+      - Kinanah bin ar-Rabi', saudara suaminya
+      - Habbar bin al-Aswad
+      - Abu Sufyan
+      - Zaid bin Haritsah
+  - block: 0
+    question:
+      ar: من روع زينب بالرمح؟
+      fr: Qui effraya Zaynab de sa lance ?
+      en: Who frightened Zaynab with his spear?
+      id: Siapa yang menakut-nakuti Zainab dengan tombak?
+    options:
+      ar:
+      - هبار بن الأسود
+      - كنانة بن الربيع
+      - صفوان بن أمية
+      - عامر بن الحضرمي
+      fr:
+      - Habbār ibn al-Aswad
+      - Kināna ibn ar-Rabīʿ
+      - Ṣafwān ibn Umayya
+      - ʿĀmir ibn al-Ḥaḍramī
+      en:
+      - Habbar ibn al-Aswad
+      - Kinana ibn ar-Rabi'
+      - Safwan ibn Umayya
+      - '''Amir ibn al-Hadrami'
+      id:
+      - Habbar bin al-Aswad
+      - Kinanah bin ar-Rabi'
+      - Shafwan bin Umayyah
+      - '''Amir bin al-Hadhrami'
+  - block: 0
+    question:
+      ar: بماذا أشار أبو سفيان على كنانة؟
+      fr: Que conseilla Abū Sufyān à Kināna ?
+      en: What did Abu Sufyan advise Kinana?
+      id: Apa saran Abu Sufyan kepada Kinanah?
+    options:
+      ar:
+      - أن يرجع بها ثم يخرج بها سرا
+      - أن يحبسها في داره
+      - أن يبيعها
+      - أن يقاتل قريشا
+      fr:
+      - De revenir avec elle, puis de la faire partir en secret
+      - De l'enfermer chez lui
+      - De la vendre
+      - De combattre Quraysh
+      en:
+      - To go back with her, then slip her away in secret
+      - To shut her up in his house
+      - To sell her
+      - To fight Quraysh
+      id:
+      - Kembali dengannya, lalu memberangkatkannya diam-diam
+      - Mengurungnya di rumahnya
+      - Menjualnya
+      - Memerangi Quraisy
+- id: zaynab.03
+  title:
+    ar: خاتم النبي ﷺ
+    fr: La bague confiée au berger
+    en: The ring given to the shepherd
+    id: Cincin yang dititipkan kepada penggembala
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 330
+    quran_refs: []
+    text_ar: روى البيهقي في الدلائل من طريق عمر بن عبد الله بن عروة ابن الزبير عن عروة عن عائشة فذكر قصة خروجها وردهم لها ووضعها ما في بطنها وإن رسول الله ﷺ بعث زيد بن حارثة وأعطاه خاتمه لتجيء معه فتلطف زيد فأعطاه راعيا من مكة فاعطى الخاتم لزينب فلما رأته عرفته فقالت من دفع إليك هذا؟ قال رجل في ظاهر مكة فخرجت زينب ليلا فركبت وراءه حتى قدم بها المدينة. قال فكان رسول الله ﷺ يقول «هي أفضل بناتي أصيبت فىّ» قال فبلغ ذلك على بن الحسين بن زين العابدين فأتى عروة فقال ما حديث بلغني أنك تحدثته؟ فقال عروة والله ما أحب أن لي ما بين المشرق والمغرب وانى انتقص فاطمة حقا هو لها وأما بعد ذلك أن لا أحدث به أبدا.
+    text:
+      fr: 'Al-Bayhaqī rapporte dans les Dalāʾil, avec sa chaîne, de ʿĀʾisha, qu''elle mentionna l''histoire de sa sortie, comment ils la ramenèrent et comment elle perdit ce qu''elle portait en son sein, et que le Messager d''Allah ﷺ envoya Zayd ibn Ḥāritha et lui donna sa bague, pour qu''elle vînt avec lui. Zayd s''y prit habilement et la donna à un berger de La Mecque, qui donna la bague à Zaynab. Quand elle la vit, elle la reconnut et dit : qui t''a remis ceci ? Il dit : un homme, hors de La Mecque. Zaynab sortit de nuit et monta derrière lui, jusqu''à ce qu''il arrivât avec elle à Médine. Il dit : et le Messager d''Allah ﷺ disait : « Elle est la meilleure de mes filles, elle a été frappée à cause de moi. »
+
+
+        Il dit : cela parvint à ʿAlī ibn al-Ḥusayn Zayn al-ʿĀbidīn [le texte porte « ibn Zayn al-ʿĀbidīn »]. Il vint à ʿUrwa et dit : qu''est-ce que ce hadith dont il m''est parvenu que tu le rapportes ? ʿUrwa dit : par Allah, je n''aimerais pas avoir ce qu''il y a entre l''orient et l''occident et diminuer Fāṭima d''un droit qui est à elle. Quant à l''avenir, je ne le rapporterai plus jamais.'
+      en: 'Al-Bayhaqi reported in the Dala''il, with his chain, from ''A''isha, that she mentioned the story of her going out, their turning her back and her losing what was in her womb, and that the Messenger of Allah ﷺ sent Zayd ibn Haritha and gave him his ring, so that she might come with him. Zayd went about it deftly and gave it to a shepherd from Mecca, who gave the ring to Zaynab. When she saw it, she knew it and said: who handed you this? He said: a man outside Mecca. Zaynab went out by night and rode behind him, until he brought her to Medina. He said: and the Messenger of Allah ﷺ used to say: "She is the best of my daughters, she was struck on my account."
+
+
+        He said: that reached ''Ali ibn al-Husayn Zayn al-''Abidin [the text has "ibn Zayn al-''Abidin"]. He came to ''Urwa and said: what is this hadith that has reached me that you relate? ''Urwa said: by Allah, I would not love to have what is between the east and the west while taking from Fatima a right that is hers. As for after this, I will never relate it again.'
+      id: 'Al-Baihaqi meriwayatkan dalam ad-Dala''il, dengan sanadnya, dari ''Aisyah, bahwa ia menyebutkan kisah keluarnya, dikembalikannya ia oleh mereka, dan keguguran kandungannya, dan bahwa Rasulullah ﷺ mengutus Zaid bin Haritsah dan memberinya cincinnya, agar ia datang bersamanya. Zaid melakukannya dengan halus dan memberikannya kepada seorang penggembala dari Makkah, yang memberikan cincin itu kepada Zainab. Ketika melihatnya, ia mengenalinya dan berkata: siapa yang menyerahkan ini kepadamu? Ia berkata: seorang lelaki di luar Makkah. Zainab keluar pada malam hari dan membonceng di belakangnya, hingga ia membawanya tiba di Madinah. Ia berkata: dan Rasulullah ﷺ bersabda: "Ia yang paling utama di antara putri-putriku, ia tertimpa musibah karena aku."
+
+
+        Ia berkata: itu sampai kepada ''Ali bin al-Husain Zainal ''Abidin [teks memuat "bin Zainal ''Abidin"]. Ia mendatangi ''Urwah dan berkata: hadis apa ini yang sampai kepadaku bahwa engkau menceritakannya? ''Urwah berkata: demi Allah, aku tidak suka memiliki apa yang ada di antara timur dan barat sedang aku mengurangi hak Fathimah yang menjadi miliknya. Adapun sesudah ini, aku tidak akan pernah lagi menceritakannya.'
+  - kind: variant
+    folded: true
+    page: 331
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق فقال في ذلك عبد الله بن رواحة أو أبو خيثمة أخو بنى سالم ابن عوف. قال ابن هشام هي لأبي خيثمة: أنانى الّذي لا يقدر الناس قدره / لزينب فيهم من عقوق ومأثم وإخراجها لم يخز فيها محمد / على مأقط وبيننا عطر منشم وأمسى أبو سفيان من حلف ضمضم / ومن حربنا في رغم أنف ومندم قرنا ابنه عمرا ومولى يمينه / بذي حلق جلد الصلاصل محكم فأقسمت لا تنفك منا كتائب / سراة خميس من لهام مسوم نروع قريش الكفر حتى نعلّها / بخاطمة فوق الأنوف بميسم ننزلهم أكناف نجد ونخلة / وإن يتهموا بالخيل والرجل نتهم يدي الدهر حتى لا يعوّج سربنا / ونلحقهم آثار عاد وجرهم ويندم قوم لم يطيعوا محمدا / على أمرهم وأيّ حين تندم فأبلغ أبا سفيان إما لقيته / لئن أنت لم تخلص سجودا وتسلم فأبشر بخزي في الحياة معجّل / وسر بال قار خالدا في جهنم'
+    text:
+      fr: 'Ibn Isḥāq dit : ʿAbd Allāh ibn Rawāḥa, ou Abū Khaythama, des Banū Sālim ibn ʿAwf, dit là-dessus, et Ibn Hishām dit : c''est d''Abū Khaythama :
+
+
+        Il m''est venu ce dont les gens ne mesurent pas la mesure : / ce qui fut fait à Zaynab, parmi eux, de rupture et de péché,
+
+
+        et sa sortie, dont Muḥammad ne fut pas avili, / au lieu du combat, entre nous le parfum de Manshim.
+
+
+        Abū Sufyān se retrouva, de son pacte avec Ḍamḍam / et de sa guerre contre nous, le nez dans la poussière, plein de regret.
+
+
+        Nous avons enchaîné son fils ʿAmr et son allié juré / d''une chaîne à anneaux, au dur cliquetis, solide.
+
+
+        J''ai juré que ne cesseront pas, venant de nous, des escadrons, / élite d''une armée, d''une troupe immense et marquée.
+
+
+        Nous effraierons Quraysh la mécréante, jusqu''à la soumettre / d''une muselière au-dessus du nez, au fer rouge.
+
+
+        Nous les ferons camper aux flancs de Najd et de Nakhla, / et s''ils vont en Tihāma, à cheval et à pied, nous irons en Tihāma,
+
+
+        à jamais, jusqu''à ce que notre troupe ne dévie plus, / et nous leur ferons suivre les traces de ʿĀd et de Jurhum.
+
+
+        Des gens regretteront, qui n''ont pas obéi à Muḥammad, / leur affaire, et en quel temps regretteront-ils !
+
+
+        Porte à Abū Sufyān, si tu le rencontres : / si tu n''es pas sincère en te prosternant et ne te soumets pas,
+
+
+        attends un avilissement prompt dans cette vie / et une tunique de poix, à jamais, dans la Géhenne.'
+      en: 'Ibn Ishaq said: ''Abd Allah ibn Rawaha, or Abu Khaythama, of the Banu Salim ibn ''Awf, said on that, and Ibn Hisham said: it is by Abu Khaythama:
+
+
+        There came to me that whose measure people do not measure: / what was done to Zaynab among them of breach and of sin,
+
+
+        and her being put out, in which Muhammad was not disgraced, / on the field of strife, with between us the perfume of Manshim.
+
+
+        Abu Sufyan has come, from his pact with Damdam / and from his war with us, to a nose in the dust and to regret.
+
+
+        We bound his son ''Amr and his sworn ally / with a ringed chain, hard of clank, firm.
+
+
+        I have sworn that there will not cease from us squadrons, / the pick of an army, of a vast and marked host.
+
+
+        We will frighten Quraysh of unbelief until we subdue them / with a muzzle above the noses, with a branding iron.
+
+
+        We will make them camp on the flanks of Najd and Nakhla, / and if they go to Tihama with horse and foot, we will go to Tihama,
+
+
+        for all time, until our band does not swerve, / and we will make them follow the tracks of ''Ad and Jurhum.
+
+
+        People who did not obey Muhammad will regret / their affair, and at what a time will they regret!
+
+
+        Tell Abu Sufyan, if you meet him: / if you are not sincere in prostration and do not submit,
+
+
+        then expect a speedy disgrace in life / and a tunic of pitch, forever, in Gehenna.'
+      id: 'Ibnu Ishaq berkata: ''Abdullah bin Rawahah, atau Abu Khaitsamah, dari Bani Salim bin ''Auf, berkata tentang itu, dan Ibnu Hisyam berkata: syair ini milik Abu Khaitsamah:
+
+
+        Datang kepadaku apa yang orang tidak mengukur ukurannya: / apa yang menimpa Zainab di antara mereka, berupa pemutusan dan dosa,
+
+
+        dan dikeluarkannya ia, yang di dalamnya Muhammad tidak terhina, / di medan pertikaian, dan di antara kami minyak wangi Mansyim.
+
+
+        Abu Sufyan, karena sumpah setianya dengan Dhamdham / dan perangnya terhadap kami, menjadi terhina dan menyesal.
+
+
+        Kami telah membelenggu anaknya, ''Amr, dan sekutu sumpahnya / dengan rantai bergelang, keras gemerincingnya, kukuh.
+
+
+        Aku bersumpah tidak akan berhenti dari kami pasukan-pasukan, / pilihan suatu bala tentara, dari pasukan besar yang bertanda.
+
+
+        Kami menakuti Quraisy yang kafir hingga kami tundukkan / dengan berangus di atas hidung, dengan besi cap.
+
+
+        Kami jadikan mereka singgah di sisi-sisi Najd dan Nakhlah, / dan jika mereka ke Tihamah berkuda dan berjalan kaki, kami ke Tihamah,
+
+
+        sepanjang masa, hingga barisan kami tidak menyimpang, / dan kami jadikan mereka mengikuti jejak ''Ad dan Jurhum.
+
+
+        Akan menyesal kaum yang tidak menaati Muhammad / atas perkara mereka, dan pada saat apakah mereka menyesal!
+
+
+        Sampaikanlah kepada Abu Sufyan jika engkau menemuinya: / jika engkau tidak tulus bersujud dan tidak berserah diri,
+
+
+        maka nantikanlah kehinaan yang segera dalam kehidupan / dan pakaian dari ter, kekal, di Jahanam.'
+  - kind: chain
+    folded: true
+    page: 331
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: ومولى يمين أبى سفيان الّذي عناه الشاعر هو عامر بن الحضرميّ. وقال ابن هشام إنما هو عقبة بن عبد الحارث بن الحضرميّ فاما عامر بن الحضرميّ فإنه قتل يوم بدر.'
+    text:
+      fr: 'Ibn Isḥāq dit : l''allié juré d''Abū Sufyān que le poète a voulu dire est ʿĀmir ibn al-Ḥaḍramī. Et Ibn Hishām dit : c''est plutôt ʿUqba ibn ʿAbd al-Ḥārith ibn al-Ḥaḍramī. Quant à ʿĀmir ibn al-Ḥaḍramī, il fut tué le jour de Badr.'
+      en: 'Ibn Ishaq said: the sworn ally of Abu Sufyan whom the poet meant is ''Amir ibn al-Hadrami. And Ibn Hisham said: rather, he is ''Uqba ibn ''Abd al-Harith ibn al-Hadrami. As for ''Amir ibn al-Hadrami, he was killed on the day of Badr.'
+      id: 'Ibnu Ishaq berkata: sekutu sumpah Abu Sufyan yang dimaksud penyair adalah ''Amir bin al-Hadhrami. Dan Ibnu Hisyam berkata: ia adalah ''Uqbah bin ''Abdul Harits bin al-Hadhrami. Adapun ''Amir bin al-Hadhrami, ia terbunuh pada hari Badar.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا أعطى رسول الله ﷺ زيدا لتعرف زينب أنه رسوله؟
+      fr: Que donna le Messager d'Allah ﷺ à Zayd, pour que Zaynab vînt avec lui ?
+      en: What did the Messenger of Allah ﷺ give Zayd, so that Zaynab might come with him?
+      id: Apa yang diberikan Rasulullah ﷺ kepada Zaid agar Zainab datang bersamanya?
+    options:
+      ar:
+      - خاتمه
+      - سيفه
+      - رداءه
+      - كتابا
+      fr:
+      - Sa bague
+      - Son sabre
+      - Son manteau
+      - Une lettre
+      en:
+      - His ring
+      - His sword
+      - His cloak
+      - A letter
+      id:
+      - Cincinnya
+      - Pedangnya
+      - Selendangnya
+      - Surat
+  - block: 0
+    question:
+      ar: من أوصل الخاتم إلى زينب؟
+      fr: Qui porta la bague à Zaynab ?
+      en: Who carried the ring to Zaynab?
+      id: Siapa yang menyampaikan cincin itu kepada Zainab?
+    options:
+      ar:
+      - راع من مكة
+      - هند بنت عتبة
+      - أبو العاص
+      - كنانة
+      fr:
+      - Un berger de La Mecque
+      - Hind bint ʿUtba
+      - Abū al-ʿĀṣ
+      - Kināna
+      en:
+      - A shepherd from Mecca
+      - Hind bint 'Utba
+      - Abu al-'As
+      - Kinana
+      id:
+      - Seorang penggembala dari Makkah
+      - Hindun binti 'Utbah
+      - Abu al-'Ash
+      - Kinanah
+  - block: 0
+    question:
+      ar: 'لماذا قال النبي ﷺ عن زينب: هي أفضل بناتي؟'
+      fr: 'Pour quelle raison le Prophète ﷺ dit-il de Zaynab : « Elle est la meilleure de mes filles » ?'
+      en: 'For what reason did the Prophet ﷺ say of Zaynab: "She is the best of my daughters"?'
+      id: 'Mengapa Nabi ﷺ bersabda tentang Zainab: "Ia yang paling utama di antara putri-putriku"?'
+    options:
+      ar:
+      - لأنها أصيبت فيه
+      - لأنها كانت أكبرهن
+      - لأنها حفظت القرآن
+      - لأنها كانت أغناهن
+      fr:
+      - Parce qu'elle avait été frappée à cause de lui
+      - Parce qu'elle était l'aînée
+      - Parce qu'elle savait le Coran par cœur
+      - Parce qu'elle était la plus riche
+      en:
+      - Because she was struck on his account
+      - Because she was the eldest
+      - Because she knew the Qur'an by heart
+      - Because she was the richest
+      id:
+      - Karena ia tertimpa musibah karena beliau
+      - Karena ia yang sulung
+      - Karena ia hafal Al-Qur'an
+      - Karena ia yang terkaya
+- id: zaynab.04
+  title:
+    ar: لا يعذب بالنار إلا الله
+    fr: Le Feu n'est qu'à Allah
+    en: Fire is for Allah alone
+    id: Api hanya milik Allah
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 331
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق وقد حدثني يزيد بن أبى حبيب عن بكير بن عبد الله بن الأشج عن سليمان بن يسار عن أبى إسحاق الدوسيّ عن أبى هريرة. قال: بعث النبي ﷺ سرية أنا فيها فقال «إن ظفرتم بهبار بن الأسود والرجل الّذي سبق معه إلى زينب فحرقوهما بالنار» فلما كان الغد بعث إلينا فقال «إني قد كنت أمرتكم بتحريق هذين الرجلين إن أخذتموها، ثم رأيت أنه لا ينبغي لأحد أن يحرق بالنار إلا الله عز وجل، فان ظفرتم بهما فاقتلوهما»'
+    text:
+      fr: 'Ibn Isḥāq rapporte, avec sa chaîne, qu''Abū Hurayra dit : le Prophète ﷺ envoya un détachement où j''étais et dit : « Si vous vous emparez de Habbār ibn al-Aswad et de l''homme qui arriva avec lui à Zaynab, brûlez-les tous deux par le feu. » Le lendemain, il envoya vers nous et dit : « Je vous avais ordonné de brûler ces deux hommes, si vous les preniez. Puis j''ai jugé qu''il ne convient à personne de brûler par le feu, sinon à Allah, Puissant et Majestueux. Si vous vous emparez d''eux, tuez-les. »'
+      en: 'Ibn Ishaq reported, with his chain, that Abu Hurayra said: the Prophet ﷺ sent out a detachment in which I was and said: "If you get hold of Habbar ibn al-Aswad and the man who got with him to Zaynab, burn them both with fire." When it was the morrow, he sent to us and said: "I had commanded you to burn these two men, if you took them. Then I thought that it is not fitting for anyone to burn with fire but Allah, Mighty and Majestic. If you get hold of them, kill them."'
+      id: 'Ibnu Ishaq meriwayatkan, dengan sanadnya, bahwa Abu Hurairah berkata: Nabi ﷺ mengutus satu pasukan yang aku berada di dalamnya dan bersabda: "Jika kalian dapat menguasai Habbar bin al-Aswad dan lelaki yang bersamanya mendahului sampai kepada Zainab, bakarlah keduanya dengan api." Keesokan harinya beliau mengirim utusan kepada kami dan bersabda: "Sesungguhnya aku telah memerintahkan kalian membakar kedua lelaki ini, jika kalian menangkapnya. Kemudian aku berpendapat bahwa tidak patut bagi seorang pun membakar dengan api kecuali Allah ''Azza wa Jalla. Jika kalian dapat menguasai keduanya, bunuhlah mereka."'
+  - kind: hadith
+    folded: true
+    page: 331
+    quran_refs: []
+    text_ar: 'تفرد به ابن إسحاق وهو على شرط السنن [حاشية: كذا في المصرية وفي الحلبية على شرط الشيخين.] ولم يخرجوه وقال البخاري حدثنا قتيبة ثنا الليث عن بكير عن سليمان بن يسار عن أبى هريرة أنه قال بعثنا رسول لله ﷺ في بعث فقال «إن وجدتم فلانا وفلانا فاحرقوهما بالنار» ثم قال حين أردنا الخروج «إني أمرتكم أن تحرقوا فلانا وفلانا وأن النار لا يعذب بها إلا الله، فان وجدتموها فاقتلوهما» وقد'
+    text:
+      fr: 'Ibn Isḥāq est seul à l''avoir donné, et il est selon la condition des Sunan [note de l''édition : ainsi dans le manuscrit du Caire, et dans celui d''Alep : selon la condition des deux Shaykhs], et ils ne l''ont pas donné. Al-Bukhārī rapporte, avec sa chaîne, qu''Abū Hurayra dit : le Messager d''Allah ﷺ nous envoya dans une expédition et dit : « Si vous trouvez un tel et un tel, brûlez-les tous deux par le feu. » Puis il dit, quand nous voulûmes sortir : « Je vous ai ordonné de brûler un tel et un tel, mais le feu, nul ne châtie par lui, sinon Allah. Si vous les trouvez, tuez-les. »'
+      en: 'Ibn Ishaq alone gave it, and it is by the condition of the Sunan [note from the edition: so in the Cairo manuscript, and in that of Aleppo: by the condition of the two Shaykhs], and they did not give it. Al-Bukhari reported, with his chain, that Abu Hurayra said: the Messenger of Allah ﷺ sent us on an expedition and said: "If you find so-and-so and so-and-so, burn them both with fire." Then he said, when we were about to go out: "I commanded you to burn so-and-so and so-and-so, but fire, none punishes with it but Allah. If you find them, kill them."'
+      id: 'Hanya Ibnu Ishaq yang meriwayatkannya, dan ia sesuai syarat kitab-kitab Sunan [catatan edisi: demikian dalam naskah Kairo, dan dalam naskah Aleppo: sesuai syarat kedua Syaikh], dan mereka tidak meriwayatkannya. Al-Bukhari meriwayatkan, dengan sanadnya, bahwa Abu Hurairah berkata: Rasulullah ﷺ mengutus kami dalam suatu pengutusan dan bersabda: "Jika kalian menemukan si fulan dan si fulan, bakarlah keduanya dengan api." Kemudian beliau bersabda ketika kami hendak keluar: "Aku telah memerintahkan kalian membakar si fulan dan si fulan, tetapi api, tidak ada yang mengazab dengannya kecuali Allah. Jika kalian menemukan keduanya, bunuhlah mereka."'
+  quiz:
+  - block: 0
+    question:
+      ar: ما الذي رجع عنه النبي ﷺ في شأن الرجلين؟
+      fr: Sur quoi le Prophète ﷺ revint-il, au sujet des deux hommes ?
+      en: What did the Prophet ﷺ go back on, concerning the two men?
+      id: Apa yang ditarik kembali oleh Nabi ﷺ tentang kedua lelaki itu?
+    options:
+      ar:
+      - تحريقهما بالنار
+      - قتلهما
+      - أسرهما
+      - البحث عنهما
+      fr:
+      - Les brûler par le feu
+      - Les tuer
+      - Les faire prisonniers
+      - Les rechercher
+      en:
+      - Burning them with fire
+      - Killing them
+      - Capturing them
+      - Searching for them
+      id:
+      - Membakar mereka dengan api
+      - Membunuh mereka
+      - Menawan mereka
+      - Mencari mereka
+  - block: 0
+    question:
+      ar: لماذا نهى عن تحريقهما؟
+      fr: Pourquoi interdit-il de les brûler ?
+      en: Why did he forbid burning them?
+      id: Mengapa beliau melarang membakar mereka?
+    options:
+      ar:
+      - لا ينبغي لأحد أن يحرق بالنار إلا الله
+      - لأنهما أسلما
+      - لأن زينب شفعت لهما
+      - لأن الحطب قليل
+      fr:
+      - Il ne convient à personne de brûler par le feu, sinon à Allah
+      - Ils avaient embrassé l'islam
+      - Zaynab avait intercédé pour eux
+      - Le bois manquait
+      en:
+      - It is not fitting for anyone to burn with fire but Allah
+      - They had embraced Islam
+      - Zaynab had interceded for them
+      - There was little wood
+      id:
+      - Tidak patut seorang pun membakar dengan api kecuali Allah
+      - Keduanya telah masuk Islam
+      - Zainab memohonkan untuk mereka
+      - Kayu bakarnya sedikit
+  - block: 0
+    question:
+      ar: من الصحابي الذي كان في هذه السرية وروى الخبر؟
+      fr: Quel Compagnon était de ce détachement et rapporta le récit ?
+      en: Which Companion was in this detachment and related the report?
+      id: Sahabat siapa yang berada dalam pasukan ini dan meriwayatkan berita itu?
+    options:
+      ar:
+      - أبو هريرة
+      - أنس بن مالك
+      - ابن عباس
+      - ابن عمر
+      fr:
+      - Abū Hurayra
+      - Anas ibn Mālik
+      - Ibn ʿAbbās
+      - Ibn ʿUmar
+      en:
+      - Abu Hurayra
+      - Anas ibn Malik
+      - Ibn 'Abbas
+      - Ibn 'Umar
+      id:
+      - Abu Hurairah
+      - Anas bin Malik
+      - Ibnu 'Abbas
+      - Ibnu 'Umar
+- id: zaynab.05
+  title:
+    ar: إسلام أبي العاص
+    fr: L'islam d'Abū al-ʿĀṣ
+    en: The Islam of Abu al-'As
+    id: Keislaman Abu al-'Ash
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 332
+    quran_refs: []
+    text_ar: 'ذكر ابن إسحاق أن أبا العاص أقام بمكة على كفره واستمرت زينب عند أبيها بالمدينة حتى إذا كان قبيل الفتح خرج أبو العاص في تجارة لقريش، فلما قفل من الشام لقيته سرية فأخذوا ما معه وأعجزهم هربا وجاء تحت الليل إلى زوجته زينب فاستجار بها فأجارته، فلما خرج رسول الله ﷺ لصلاة الصبح وكبر وكبر الناس صرخت من صفة النساء أيها الناس إني قد أجرت أبا العاص بن الربيع فلما سلّم رسول الله ﷺ أقبل على الناس فقال «أيها الناس هل سمعتم الّذي سمعت» قالوا نعم! قال «أما والّذي نفس محمد بيده ما علمت بشيء حتى سمعت ما سمعتم وإنه بجير على المسلمين أدناهم» ثم انصرف رسول الله ﷺ فدخل على ابنته زينب فقال «أي بنية أكرمى مثواه ولا يخلصن إليك فإنك لا تحلين له» قال وبعث رسول الله ﷺ فحثهم على رد ما كان معه فردوه بأسره لا يفقد منه شيئا فأخذه أبو العاص فرجع به إلى مكة فاعطى كل إنسان ما كان له ثم قال: يا معشر قريش هل بقي لأحد منكم عندي مال لم يأخذه؟ قالوا لا فجزاك الله خيرا فقد وجدناك وفيا كريما، قال فانى أشهد إنما لا إله إلا الله وأن محمدا عبده ورسوله، والله ما منعني عن الإسلام عنده ألا تخوف أن تظنوا أنى إنما أدرت أن آكل أموالكم فلما أداها الله إليكم وفرغت منها أسلمت. ثم خرج حتى قدم على رسول الله ﷺ.'
+    text:
+      fr: 'Ibn Isḥāq mentionna qu''Abū al-ʿĀṣ demeura à La Mecque dans sa mécréance, et que Zaynab resta auprès de son père, à Médine. Peu avant la conquête, Abū al-ʿĀṣ sortit pour un commerce de Quraysh. Quand il s''en revint de Syrie, un détachement le rencontra. Ils prirent ce qu''il avait, et il leur échappa par la fuite. Il vint, sous la nuit, à son épouse Zaynab et lui demanda protection, et elle le protégea. Quand le Messager d''Allah ﷺ sortit pour la prière de l''aube, qu''il dit le takbīr et que les gens dirent le takbīr, elle cria, depuis le banc des femmes : ô gens, j''ai accordé ma protection à Abū al-ʿĀṣ ibn ar-Rabīʿ ! Quand le Messager d''Allah ﷺ eut fait la salutation finale, il se tourna vers les gens et dit : « Ô gens, avez-vous entendu ce que j''ai entendu ? » Ils dirent : oui ! Il dit : « Par Celui qui tient dans Sa main l''âme de Muḥammad, je n''ai rien su avant d''avoir entendu ce que vous avez entendu, et le moindre d''entre les musulmans accorde protection en leur nom. » Puis le Messager d''Allah ﷺ s''en alla, entra chez sa fille Zaynab et dit : « Ô ma petite fille, honore son séjour, mais qu''il ne t''approche pas, car tu ne lui es pas licite. »
+
+
+        Il dit : le Messager d''Allah ﷺ envoya et les incita à rendre ce qu''il avait eu avec lui, et ils le rendirent tout entier, sans qu''il en manquât rien. Abū al-ʿĀṣ le prit et le ramena à La Mecque. Il donna à chaque homme ce qui était à lui, puis dit : ô assemblée de Quraysh, reste-t-il à l''un de vous, chez moi, un bien qu''il n''ait pas pris ? Ils dirent : non, qu''Allah te rétribue en bien, nous t''avons trouvé fidèle et noble. Il dit : alors j''atteste qu''il n''y a de dieu qu''Allah et que Muḥammad est Son serviteur et Son Messager. Par Allah, ne m''a retenu de l''islam, auprès de lui, que la crainte que vous pensiez que je n''avais voulu [le texte porte « adartu », lire : aradtu] que manger vos biens. Maintenant qu''Allah vous les a rendus et que j''en suis quitte, j''ai embrassé l''islam. Puis il sortit, jusqu''à arriver auprès du Messager d''Allah ﷺ.'
+      en: 'Ibn Ishaq mentioned that Abu al-''As stayed in Mecca in his unbelief, and that Zaynab remained with her father in Medina. When it was shortly before the conquest, Abu al-''As went out on a trade of Quraysh. When he was coming back from Syria, a detachment met him. They took what he had, and he escaped them by flight. He came under the night to his wife Zaynab and asked her for protection, and she gave him protection. When the Messenger of Allah ﷺ went out to the morning prayer, and said the takbir and the people said the takbir, she cried out from the bench of the women: O people, I have given protection to Abu al-''As ibn ar-Rabi''! When the Messenger of Allah ﷺ had given the closing greeting, he turned to the people and said: "O people, did you hear what I heard?" They said: yes! He said: "By the One in whose hand is the soul of Muhammad, I knew nothing until I heard what you heard, and the least of the Muslims gives protection on their behalf." Then the Messenger of Allah ﷺ went off, went in to his daughter Zaynab and said: "O my little daughter, honour his stay, but let him not come to you, for you are not lawful to him."
+
+
+        He said: the Messenger of Allah ﷺ sent and urged them to give back what had been with him, and they gave it back entire, with nothing missing. Abu al-''As took it and went back with it to Mecca. He gave every man what was his, then said: O assembly of Quraysh, is there left to any of you with me any money he has not taken? They said: no, may Allah reward you with good, we have found you faithful and noble. He said: then I bear witness that there is no god but Allah and that Muhammad is His servant and His Messenger. By Allah, nothing kept me from Islam while with him but the fear that you would think that I had only wanted [the text has "adartu", read: aradtu] to eat your money. Now that Allah has given it back to you and I am quit of it, I have embraced Islam. Then he went out until he came to the Messenger of Allah ﷺ.'
+      id: 'Ibnu Ishaq menyebutkan bahwa Abu al-''Ash tinggal di Makkah dalam kekafirannya, dan Zainab tetap bersama ayahnya di Madinah. Ketika menjelang penaklukan, Abu al-''Ash keluar dalam perdagangan milik Quraisy. Ketika ia pulang dari Syam, satu pasukan menemuinya. Mereka mengambil apa yang bersamanya, dan ia lolos dari mereka dengan melarikan diri. Ia datang pada malam hari kepada istrinya, Zainab, dan meminta perlindungan kepadanya, lalu ia melindunginya. Ketika Rasulullah ﷺ keluar untuk salat Subuh, dan beliau bertakbir dan orang-orang bertakbir, ia berseru dari serambi perempuan: wahai manusia, aku telah memberi perlindungan kepada Abu al-''Ash bin ar-Rabi''! Ketika Rasulullah ﷺ telah mengucapkan salam, beliau menghadap kepada orang-orang dan bersabda: "Wahai manusia, apakah kalian mendengar apa yang kudengar?" Mereka berkata: ya! Beliau bersabda: "Demi Yang jiwa Muhammad di tangan-Nya, aku tidak mengetahui sesuatu pun hingga aku mendengar apa yang kalian dengar, dan orang yang paling rendah di antara kaum muslimin memberi perlindungan atas nama mereka." Kemudian Rasulullah ﷺ beranjak, masuk menemui putrinya, Zainab, dan bersabda: "Wahai putri kecilku, muliakanlah tempat tinggalnya, tetapi janganlah ia mendekatimu, karena engkau tidak halal baginya."
+
+
+        Ia berkata: Rasulullah ﷺ mengirim utusan dan mendorong mereka mengembalikan apa yang tadinya bersamanya, lalu mereka mengembalikan semuanya tanpa kurang sesuatu pun. Abu al-''Ash mengambilnya dan kembali dengannya ke Makkah. Ia memberikan kepada setiap orang apa yang menjadi miliknya, kemudian berkata: wahai sekalian Quraisy, masih adakah harta salah seorang dari kalian padaku yang belum diambilnya? Mereka berkata: tidak, semoga Allah membalasmu dengan kebaikan, kami telah mendapatimu setia dan mulia. Ia berkata: maka aku bersaksi bahwa tidak ada tuhan selain Allah dan bahwa Muhammad hamba-Nya dan Rasul-Nya. Demi Allah, tidak ada yang menghalangiku dari Islam ketika berada padanya kecuali kekhawatiran kalian akan menyangka bahwa aku hanya ingin [teks memuat "adartu", baca: aradtu] memakan harta kalian. Setelah Allah menunaikannya kepada kalian dan aku telah selesai darinya, aku masuk Islam. Kemudian ia keluar hingga tiba kepada Rasulullah ﷺ.'
+  - kind: hadith
+    folded: true
+    page: 332
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: فحدثني داود بن الحصين عن عكرمة عن ابن عباس قال رد عليه رسول الله ﷺ زينب على النكاح الأول ولم يحدث شيئا، وهذا الحديث قد رواه الامام احمد وأبو داود والترمذي وابن ماجة من حديث محمد بن إسحاق، وقال الترمذي ليس باسناده بأس ولكن لا نعرف وجه هذا الحديث ولعله قد جاء من قبل حفظ داود بن الحصين. وقال السهيليّ لم يقل به أحد من الفقهاء فيما علمت'
+    text:
+      fr: 'Ibn Isḥāq rapporte, avec sa chaîne, qu''Ibn ʿAbbās dit : le Messager d''Allah ﷺ lui rendit Zaynab sur le premier mariage et n''innova rien. Ce hadith, l''imam Aḥmad, Abū Dāwūd, at-Tirmidhī et Ibn Māja l''ont rapporté, du hadith de Muḥammad ibn Isḥāq. At-Tirmidhī dit : il n''y a pas de mal dans sa chaîne, mais nous ne connaissons pas l''explication de ce hadith, et peut-être est-il venu de la mémoire de Dāwūd ibn al-Ḥuṣayn. As-Suhaylī dit : aucun des juristes, à ma connaissance, ne l''a soutenu.'
+      en: 'Ibn Ishaq reported, with his chain, that Ibn ''Abbas said: the Messenger of Allah ﷺ gave Zaynab back to him on the first marriage and made nothing new. This hadith Imam Ahmad, Abu Dawud, at-Tirmidhi and Ibn Maja reported, from the hadith of Muhammad ibn Ishaq. At-Tirmidhi said: there is no harm in its chain, but we do not know the explanation of this hadith, and perhaps it came from the memory of Dawud ibn al-Husayn. As-Suhayli said: none of the jurists, as far as I know, held it.'
+      id: 'Ibnu Ishaq meriwayatkan, dengan sanadnya, bahwa Ibnu ''Abbas berkata: Rasulullah ﷺ mengembalikan Zainab kepadanya atas pernikahan yang pertama dan tidak membuat sesuatu yang baru. Hadis ini diriwayatkan Imam Ahmad, Abu Dawud, at-Tirmidzi, dan Ibnu Majah, dari hadis Muhammad bin Ishaq. At-Tirmidzi berkata: sanadnya tidak mengapa, tetapi kami tidak mengetahui penjelasan hadis ini, dan barangkali ia datang dari segi hafalan Dawud bin al-Hushain. As-Suhaili berkata: tidak seorang pun dari para fukaha, sepengetahuanku, yang berpendapat dengannya.'
+  - kind: chain
+    folded: true
+    page: 332
+    quran_refs: []
+    text_ar: وفي لفظ ردها عليه رسول الله ﷺ بعد ست سنين، وفي رواية بعد سنتين بالنكاح الأول رواه ابن جرير وفي رواية لم يحدث نكاحا وهذا الحديث قد أشكل على كثير من العلماء فان القاعدة عندهم أن المرأة إذا أسلمت وزوجها كافر فان كان قبل الدخول تعجلت الفرقة وإن كان بعده انتظر إلى انقضاء العدة فان أسلم فيها استمر على نكاحها وإن انقضت ولم يسلم انفسخ نكاحها وزينب رضي الله عنها أسلمت حين بعث رسول الله ﷺ وهاجرت بعد بدر بشهر وحرم المسلمات على المشركين عام الحديبيّة سنة ست، وأسلم أبو العاص قبل الفتح سنة ثمان فمن قال ردها عليه بعد ست سنين أي من حين هجرتها فهو صحيح ومن قال بعد سنتين أي من حين حرمت المسلمات على المشركين فهو صحيح أيضا، وعلى كل تقدير فالظاهر انقضاء عدتها في هذه المدة التي أقلها سنتان من حين التحريم أو قريب منها فكيف ردها عليه بالنكاح الأول؟ فقال قائلون يحتمل أن عدتها لم تنقض وهذه قصة يمين يتطرق اليها الاحتمال، وعارض آخرون هذا الحديث بالحديث الأول الّذي رواه احمد والترمذي وابن ماجة من حديث الحجاج بن أرطاة عن عمرو بن شعيب عن أبيه عن جده أن رسول الله ﷺ رد بنته على أبى العاص بن الربيع بمهر جديد ونكاح جديد. قال الامام احمد هذا حديث ضعيف واه ولم يسمعه الحجاج من عمرو بن شعيب إنما سمعه من محمد بن عبيد الله العرزميّ والعرزميّ لا يساوى حديثه شيئا والحديث الصحيح الّذي روى أن النبي ﷺ أقرها على النكاح الأول. وهكذا قال الدارقطنيّ لا يثبت هذا الحديث والصواب حديث ابن عباس أن رسول الله ﷺ ردها بالنكاح الأول وقال الترمذي هذا الحديث في اسناده مقال والعمل عليه عند أهل العلم أن المرأة إذا أسلمت قبل زوجها ثم أسلم زوجها أنه أحق بها ما كانت في العدة وهو قول مالك والأوزاعي والشافعيّ واحمد وإسحاق. وقال آخرون بل الظاهر انقضاء عدتها، ومن روى أنه جدد لها نكاحا فضعيف ففي قضية زينب والحالة هذه دليل على أن المرأة إذا أسلمت وتأخر إسلام زوجها حتى انقضت عدتها فنكاحها لا ينفسخ بمجرد ذلك بل يبقى بالخيار إن شاءت تزوجت غيره وإن شاءت تربصت وانتظرت إسلام زوجها أي وقت كان وهي امرأته ما لم تتزوج وهذا القول فيه قوة وله حظ من جهة الفقه والله أعلم. ويستشهد لذلك بما ذكره البخاري حيث قال نكاح من أسلم من المشركات وعدتهن حدثنا إبراهيم بن موسى ثنا هشام عن ابن جريح عن عطاء عن ابن عباس كان المشركون على منزلتين من رسول الله ﷺ والمؤمنين، كانوا مشركي أهل الحرب يقاتلونهم ويقاتلونه، ومشركي أهل عهد لا يقاتلهم ولا يقاتلونه، فكان إذا هاجرت امرأة من أهل الحرب لم تخطب حتى تحيض وتطهر فإذا طهرت حل لها النكاح، فان هاجر زوجها قبل أن تنكح ردت إليه وإن هاجر عبد منهم أو أمة فهما حران ولهما ما للمهاجرين ثم ذكر من أهل العهد مثل حديث مجاهد هذا لفظه بحروفه، فقوله فكان إذا هاجرت امرأة من أهل الحرب لم تخطب حتى تحيض وتطهر يقتضي أنها كانت تستبرئ بحيضة لا تعتد بثلاثة قروء، وقد ذهب قوم إلى هذا وقوله فان هاجر زوجها قبل أن تنكح ردت اليه يقتضي أنه وإن هاجر بعد انقضاء مدة الاستبراء والعدة أنها ترد إلى زوجها الأول ما لم تنكح زوجا غيره كما هو الظاهر من قصة زينب بنت النبي ﷺ وكما ذهب اليه من ذهب من العلماء والله أعلم.
+    text:
+      fr: 'Dans un énoncé : le Messager d''Allah ﷺ la lui rendit après six ans, et dans une version : après deux ans, par le premier mariage. Ibn Jarīr l''a rapporté, et dans une version : il ne fit pas de nouveau mariage. Ce hadith a embarrassé beaucoup de savants. Car la règle, chez eux, est que, si la femme embrasse l''islam et que son époux est mécréant, la séparation est immédiate si c''est avant la consommation, et que, si c''est après, on attend la fin du délai de viduité : s''il embrasse l''islam pendant ce délai, elle demeure dans son mariage, et si le délai s''achève sans qu''il ait embrassé l''islam, le mariage est dissous. Or Zaynab, qu''Allah l''agrée, embrassa l''islam quand le Messager d''Allah ﷺ fut envoyé et émigra un mois après Badr, les musulmanes furent interdites aux associateurs l''année d''al-Ḥudaybiya, l''an six, et Abū al-ʿĀṣ embrassa l''islam avant la conquête, l''an huit. Celui qui dit qu''il la lui rendit après six ans, c''est-à-dire depuis son émigration, dit juste, et celui qui dit après deux ans, c''est-à-dire depuis que les musulmanes furent interdites aux associateurs, dit juste aussi. En tout cas, l''apparent est que son délai s''était achevé dans cette durée, dont le moins est de deux ans depuis l''interdiction, ou à peu près. Comment donc la lui rendit-il par le premier mariage ?
+
+
+        Certains dirent : il se peut que son délai ne se fût pas achevé, et c''est là un cas particulier [le texte porte « qiṣṣat yamīn », lire : qaḍiyyat ʿayn] où l''éventualité a sa place. D''autres opposèrent à ce hadith le premier hadith, que rapportent Aḥmad, at-Tirmidhī et Ibn Māja, du hadith d''al-Ḥajjāj ibn Arṭāt, de ʿAmr ibn Shuʿayb, de son père, de son grand-père : le Messager d''Allah ﷺ rendit sa fille à Abū al-ʿĀṣ ibn ar-Rabīʿ avec une nouvelle dot et un nouveau mariage. L''imam Aḥmad dit : c''est un hadith faible, débile, et al-Ḥajjāj ne l''a pas entendu de ʿAmr ibn Shuʿayb, il ne l''a entendu que de Muḥammad ibn ʿUbayd Allāh al-ʿArzamī, et le hadith d''al-ʿArzamī ne vaut rien. Le hadith authentique est celui qui rapporte que le Prophète ﷺ la confirma dans le premier mariage. Ad-Dāraquṭnī dit de même : ce hadith n''est pas établi, et le juste est le hadith d''Ibn ʿAbbās, que le Messager d''Allah ﷺ la rendit par le premier mariage. At-Tirmidhī dit : la chaîne de ce hadith est discutée, et la pratique, chez les gens de science, est que, si la femme embrasse l''islam avant son époux, puis que son époux embrasse l''islam, il a plus de droit à elle tant qu''elle est dans le délai. C''est l''avis de Mālik, d''al-Awzāʿī, d''ash-Shāfiʿī, d''Aḥmad et d''Isḥāq.
+
+
+        D''autres dirent : l''apparent est plutôt que son délai s''était achevé, et celui qui a rapporté qu''il renouvela son mariage est faible. Il y a donc dans l''affaire de Zaynab, les choses étant ainsi, une preuve que, si la femme embrasse l''islam et que l''islam de son époux tarde jusqu''à la fin de son délai, son mariage n''est pas dissous par cela seul : elle garde le choix. Si elle veut, elle en épouse un autre, et si elle veut, elle patiente et attend l''islam de son époux, à quelque moment que ce soit, et elle est sa femme tant qu''elle ne s''est pas mariée. Cet avis a de la force et une part du côté du droit, et Allah sait mieux. On peut en prendre pour témoin ce qu''a mentionné al-Bukhārī, quand il dit, au chapitre du mariage de celles des associatrices qui embrassent l''islam et de leur délai, avec sa chaîne, d''Ibn ʿAbbās : les associateurs étaient dans deux situations à l''égard du Messager d''Allah ﷺ et des croyants : les associateurs gens de guerre, qu''ils combattaient et qui les combattaient, et les associateurs gens de pacte, qu''il ne combattait pas et qui ne le combattaient pas. Quand une femme émigrait de chez les gens de guerre, on ne la demandait pas en mariage avant qu''elle eût ses menstrues et se fût purifiée. Une fois purifiée, le mariage lui était licite. Si son époux émigrait avant qu''elle fût mariée, elle lui était rendue. Et si un esclave ou une servante d''entre eux émigrait, ils étaient libres et avaient ce qu''ont les Émigrés. Puis il mentionna, sur les gens de pacte, la même chose que le hadith de Mujāhid. Ce sont là ses termes, à la lettre.
+
+
+        Sa parole « quand une femme émigrait de chez les gens de guerre, on ne la demandait pas en mariage avant qu''elle eût ses menstrues et se fût purifiée » implique qu''elle s''assurait par une seule menstruation, et n''observait pas un délai de trois périodes, et des gens ont suivi cet avis. Et sa parole « si son époux émigrait avant qu''elle fût mariée, elle lui était rendue » implique que, même s''il émigrait après la fin de la durée de vérification et du délai, elle était rendue à son premier époux tant qu''elle n''en avait pas épousé un autre, comme c''est l''apparent de l''histoire de Zaynab, fille du Prophète ﷺ, et comme l''ont soutenu ceux des savants qui l''ont soutenu, et Allah sait mieux.'
+      en: 'In one wording: the Messenger of Allah ﷺ gave her back to him after six years, and in one version: after two years, by the first marriage. Ibn Jarir reported it, and in one version: he made no new marriage. This hadith has perplexed many of the scholars. For the rule with them is that if the woman embraces Islam and her husband is an unbeliever, then if it is before consummation the parting is immediate, and if it is after it, the end of the waiting period is awaited: if he embraces Islam during it, she continues in her marriage, and if it ends and he has not embraced Islam, her marriage is dissolved. Now Zaynab, may Allah be pleased with her, embraced Islam when the Messenger of Allah ﷺ was sent, and emigrated a month after Badr, Muslim women were forbidden to the idolaters in the year of al-Hudaybiya, year six, and Abu al-''As embraced Islam before the conquest, year eight. Whoever says that he gave her back to him after six years, that is, from the time of her emigration, is right, and whoever says after two years, that is, from when Muslim women were forbidden to the idolaters, is right too. In every case, what is apparent is that her waiting period had ended in this time, the least of which is two years from the forbidding, or near it. How then did he give her back to him by the first marriage?
+
+
+        Some said: it may be that her waiting period had not ended, and this is a particular case [the text has "qissat yamin", read: qadiyyat ''ayn] in which such a possibility has its place. Others set against this hadith the first hadith, which Ahmad, at-Tirmidhi and Ibn Maja reported, from the hadith of al-Hajjaj ibn Artat, from ''Amr ibn Shu''ayb, from his father, from his grandfather: the Messenger of Allah ﷺ gave his daughter back to Abu al-''As ibn ar-Rabi'' with a new dower and a new marriage. Imam Ahmad said: this is a weak, feeble hadith, and al-Hajjaj did not hear it from ''Amr ibn Shu''ayb, he heard it only from Muhammad ibn ''Ubayd Allah al-''Arzami, and the hadith of al-''Arzami is worth nothing. The sound hadith is that which reports that the Prophet ﷺ confirmed her in the first marriage. So too ad-Daraqutni said: this hadith is not established, and what is right is the hadith of Ibn ''Abbas, that the Messenger of Allah ﷺ gave her back by the first marriage. At-Tirmidhi said: there is talk about the chain of this hadith, and the practice with the people of knowledge is that if the woman embraces Islam before her husband, then her husband embraces Islam, he has more right to her as long as she is in the waiting period. It is the saying of Malik, al-Awza''i, ash-Shafi''i, Ahmad and Ishaq.
+
+
+        Others said: rather, what is apparent is that her waiting period had ended, and whoever reported that he renewed her marriage is weak. So in the matter of Zaynab, things being so, there is a proof that if the woman embraces Islam and the Islam of her husband is delayed until her waiting period ends, her marriage is not dissolved by that alone: she keeps the choice. If she wishes, she marries another, and if she wishes, she waits and looks for the Islam of her husband, at whatever time it be, and she is his wife as long as she has not married. This saying has strength, and it has a share from the side of the law, and Allah knows best. Witness may be taken for that from what al-Bukhari mentioned, where he said, on the marriage of those idolatresses who embrace Islam and their waiting period, with his chain, from Ibn ''Abbas: the idolaters were in two positions toward the Messenger of Allah ﷺ and the believers: the idolaters who were people of war, whom they fought and who fought them, and the idolaters who were people of covenant, whom he did not fight and who did not fight him. When a woman emigrated from the people of war, she was not asked in marriage until she had her courses and was purified. When she was purified, marriage was lawful for her. If her husband emigrated before she was married, she was given back to him. And if a slave man or woman of theirs emigrated, they were free and had what the Emigrants have. Then he mentioned of the people of covenant the like of the hadith of Mujahid. This is his wording to the letter.
+
+
+        His saying "when a woman emigrated from the people of war, she was not asked in marriage until she had her courses and was purified" implies that she made sure by one course, and did not keep a waiting period of three, and some people have gone to this. And his saying "if her husband emigrated before she was married, she was given back to him" implies that even if he emigrated after the end of the time of making sure and of the waiting period, she was given back to her first husband as long as she had not married another husband, as is what is apparent from the story of Zaynab, daughter of the Prophet ﷺ, and as those of the scholars held who held it, and Allah knows best.'
+      id: 'Dalam satu lafaz: Rasulullah ﷺ mengembalikannya kepadanya sesudah enam tahun, dan dalam satu riwayat: sesudah dua tahun, dengan pernikahan yang pertama. Ibnu Jarir meriwayatkannya, dan dalam satu riwayat: beliau tidak membuat pernikahan baru. Hadis ini telah menyulitkan banyak ulama. Karena kaidah pada mereka adalah bahwa jika perempuan masuk Islam dan suaminya kafir, maka jika itu sebelum digauli, perpisahan terjadi segera, dan jika sesudahnya, ditunggu hingga habis masa idah: jika ia masuk Islam di dalamnya, pernikahannya berlanjut, dan jika idah habis dan ia belum masuk Islam, pernikahannya batal. Sedangkan Zainab, semoga Allah meridainya, masuk Islam ketika Rasulullah ﷺ diutus dan berhijrah sebulan sesudah Badar, perempuan-perempuan muslim diharamkan atas kaum musyrikin pada tahun al-Hudaibiyah, tahun enam, dan Abu al-''Ash masuk Islam sebelum penaklukan, tahun delapan. Siapa yang berkata bahwa beliau mengembalikannya sesudah enam tahun, yaitu sejak hijrahnya, itu benar, dan siapa yang berkata sesudah dua tahun, yaitu sejak perempuan muslim diharamkan atas kaum musyrikin, itu benar pula. Bagaimanapun, yang tampak adalah bahwa idahnya telah habis dalam masa ini, yang paling sedikit dua tahun sejak pengharaman, atau mendekatinya. Lalu bagaimana beliau mengembalikannya dengan pernikahan yang pertama?
+
+
+        Sebagian berkata: mungkin idahnya belum habis, dan ini kasus tertentu [teks memuat "qishshat yamin", baca: qadhiyyat ''ain] yang mengandung kemungkinan. Yang lain mempertentangkan hadis ini dengan hadis pertama, yang diriwayatkan Ahmad, at-Tirmidzi, dan Ibnu Majah, dari hadis al-Hajjaj bin Arthah, dari ''Amr bin Syu''aib, dari ayahnya, dari kakeknya: Rasulullah ﷺ mengembalikan putrinya kepada Abu al-''Ash bin ar-Rabi'' dengan mahar baru dan pernikahan baru. Imam Ahmad berkata: ini hadis lemah, rapuh, dan al-Hajjaj tidak mendengarnya dari ''Amr bin Syu''aib, ia hanya mendengarnya dari Muhammad bin ''Ubaidillah al-''Arzami, dan hadis al-''Arzami tidak bernilai apa pun. Hadis yang sahih adalah yang meriwayatkan bahwa Nabi ﷺ menetapkannya pada pernikahan yang pertama. Demikian pula ad-Daraquthni berkata: hadis ini tidak tetap, dan yang benar adalah hadis Ibnu ''Abbas, bahwa Rasulullah ﷺ mengembalikannya dengan pernikahan yang pertama. At-Tirmidzi berkata: sanad hadis ini diperbincangkan, dan pengamalan pada ahli ilmu adalah bahwa jika perempuan masuk Islam sebelum suaminya, kemudian suaminya masuk Islam, suaminya lebih berhak atasnya selama ia dalam idah. Ini pendapat Malik, al-Auza''i, asy-Syafi''i, Ahmad, dan Ishaq.
+
+
+        Yang lain berkata: bahkan yang tampak adalah habisnya idahnya, dan yang meriwayatkan bahwa beliau memperbarui pernikahannya itu lemah. Maka dalam perkara Zainab, dengan keadaan demikian, ada dalil bahwa jika perempuan masuk Islam dan keislaman suaminya terlambat hingga habis idahnya, pernikahannya tidak batal hanya karena itu: ia tetap mempunyai pilihan. Jika mau, ia menikah dengan yang lain, dan jika mau, ia menanti dan menunggu keislaman suaminya kapan pun itu, dan ia tetap istrinya selama belum menikah. Pendapat ini mempunyai kekuatan dan bagian dari segi fikih, dan Allah lebih mengetahui. Untuk itu dapat diambil kesaksian dari apa yang disebutkan al-Bukhari, ketika ia berkata, tentang pernikahan perempuan musyrik yang masuk Islam dan idah mereka, dengan sanadnya, dari Ibnu ''Abbas: kaum musyrikin berada pada dua kedudukan terhadap Rasulullah ﷺ dan orang-orang beriman: kaum musyrikin ahli perang, yang mereka perangi dan yang memerangi mereka, dan kaum musyrikin ahli perjanjian, yang tidak beliau perangi dan tidak memeranginya. Apabila seorang perempuan berhijrah dari ahli perang, ia tidak dilamar hingga haid dan suci. Apabila telah suci, halal baginya menikah. Jika suaminya berhijrah sebelum ia dinikahi, ia dikembalikan kepadanya. Dan jika seorang budak lelaki atau perempuan dari mereka berhijrah, keduanya merdeka dan bagi keduanya apa yang menjadi hak kaum Muhajirin. Kemudian ia menyebutkan tentang ahli perjanjian seperti hadis Mujahid. Inilah lafaznya huruf demi huruf.
+
+
+        Ucapannya "apabila seorang perempuan berhijrah dari ahli perang, ia tidak dilamar hingga haid dan suci" menunjukkan bahwa ia memastikan kekosongan rahim dengan satu haid, tidak beridah tiga masa, dan sekelompok orang berpendapat demikian. Dan ucapannya "jika suaminya berhijrah sebelum ia dinikahi, ia dikembalikan kepadanya" menunjukkan bahwa meskipun ia berhijrah sesudah habis masa pemastian dan idah, ia dikembalikan kepada suaminya yang pertama selama belum menikah dengan suami lain, seperti yang tampak dari kisah Zainab, putri Nabi ﷺ, dan seperti pendapat ulama yang berpendapat demikian, dan Allah lebih mengetahui.'
+  quiz:
+  - block: 0
+    question:
+      ar: متى أعلنت زينب أنها أجارت أبا العاص؟
+      fr: Quand Zaynab annonça-t-elle avoir protégé Abū al-ʿĀṣ ?
+      en: When did Zaynab announce that she had given Abu al-'As protection?
+      id: Kapan Zainab mengumumkan bahwa ia melindungi Abu al-'Ash?
+    options:
+      ar:
+      - في صلاة الصبح
+      - في صلاة العيد
+      - ليلا في الطريق
+      - بعد صلاة العصر
+      fr:
+      - À la prière de l'aube
+      - À la prière de la fête
+      - De nuit, en chemin
+      - Après la prière de l'après-midi
+      en:
+      - At the morning prayer
+      - At the festival prayer
+      - By night on the road
+      - After the afternoon prayer
+      id:
+      - Pada salat Subuh
+      - Pada salat Id
+      - Malam hari di jalan
+      - Sesudah salat Asar
+  - block: 0
+    question:
+      ar: ماذا فعل أبو العاص بأموال قريش؟
+      fr: Que fit Abū al-ʿĀṣ des biens de Quraysh ?
+      en: What did Abu al-'As do with the money of Quraysh?
+      id: Apa yang dilakukan Abu al-'Ash terhadap harta Quraisy?
+    options:
+      ar:
+      - رد إلى كل إنسان ما كان له
+      - قسمها بالمدينة
+      - أخذها لنفسه
+      - أعطاها زينب
+      fr:
+      - Il rendit à chacun ce qui était à lui
+      - Il les partagea à Médine
+      - Il les garda pour lui
+      - Il les donna à Zaynab
+      en:
+      - He gave back to every man what was his
+      - He divided it in Medina
+      - He kept it for himself
+      - He gave it to Zaynab
+      id:
+      - Ia mengembalikan kepada setiap orang miliknya
+      - Ia membagikannya di Madinah
+      - Ia mengambilnya untuk dirinya
+      - Ia memberikannya kepada Zainab
+  - block: 0
+    question:
+      ar: لماذا لم يسلم أبو العاص وهو بالمدينة؟
+      fr: Pourquoi Abū al-ʿĀṣ n'avait-il pas embrassé l'islam à Médine ?
+      en: Why had Abu al-'As not embraced Islam in Medina?
+      id: Mengapa Abu al-'Ash tidak masuk Islam ketika di Madinah?
+    options:
+      ar:
+      - خاف أن تظن قريش أنه أراد أكل أموالهم
+      - لم يقتنع بعد
+      - منعته زينب
+      - لم يلق رسول الله ﷺ
+      fr:
+      - Il craignait que Quraysh ne pensât qu'il voulait manger leurs biens
+      - Il n'était pas encore convaincu
+      - Zaynab l'en empêcha
+      - Il n'avait pas rencontré le Messager d'Allah ﷺ
+      en:
+      - He feared that Quraysh would think he wanted to eat their money
+      - He was not yet convinced
+      - Zaynab stopped him
+      - He had not met the Messenger of Allah ﷺ
+      id:
+      - Ia khawatir Quraisy menyangka ia ingin memakan harta mereka
+      - Ia belum yakin
+      - Zainab mencegahnya
+      - Ia belum bertemu Rasulullah ﷺ
+- id: zaynab.06
+  title:
+    ar: أشعار بدر
+    fr: Les poèmes de Badr
+    en: The poems of Badr
+    id: Syair-syair Badar
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 333
+    quran_refs: []
+    text_ar: '§فصل فيما قيل من الاشعار في غزوة بدر العظمى§ فمن ذلك ما ذكره ابن إسحاق عن حمزة بن عبد المطلب وأنكرها ابن هشام:'
+    text:
+      fr: '§Section sur les vers qui furent dits de la grande expédition de Badr§
+
+
+        De ceux-là est ce qu''a mentionné Ibn Isḥāq, de Ḥamza ibn ʿAbd al-Muṭṭalib, et qu''Ibn Hishām a désavoué :'
+      en: '§Section on the verses that were spoken of the great expedition of Badr§
+
+
+        Among them is what Ibn Ishaq mentioned, by Hamza ibn ''Abd al-Muttalib, and which Ibn Hisham disavowed:'
+      id: '§Pasal tentang syair-syair yang diucapkan mengenai perang Badar yang besar§
+
+
+        Di antaranya apa yang disebutkan Ibnu Ishaq, dari Hamzah bin ''Abdul Muththalib, dan diingkari Ibnu Hisyam:'
+  - kind: variant
+    folded: true
+    page: 333
+    quran_refs: []
+    text_ar: ألم تر أمرا كان من عجب الدهر / وللحين أسباب مبينة الأمر وما ذاك الا أن قوما أفادهم / فخافوا تواص بالعقوق وبالكفر عشية راحوا نحو بدر بجمعهم / وكانوا رهونا للركية من بدر وكنا طلبنا العير لم نبغ غيرها / فساروا إلينا فالتقينا على قدر فلما التقينا لم تكن مثنوية / لنا غير طعن بالمثقفة السمر وضرب ببيض يختلى الهام حدها / مشهرة الألوان بينّة الأثر ونحن تركنا عتبة الغي ثاويا / وشيبة في قتلى تجرجم في الجفر وعمرو ثوى فيمن ثوى من حماتهم / فشقت جيوب النائحات على عمرو جيوب نساء من لؤيّ بن غالب / كرام تفرعن الذوائب من فهر أولئك قوم قتّلوا في ضلالهم / وخلوا لواء غير محتضر النصر لواء ضلال قاد إبليس أهله / فخاس بهم إن الخبيث إلى غدر وقال لهم إذ عاين الأمر واضحا / برئت إليكم ما بيّ اليوم من صبر فانى أرى ما لا ترون وإنني / أخاف عقاب الله والله ذو قسر فقدّمهم للحين حتى تورطوا / وكان بما لم يخبر القوم ذا خبر فكانوا غداة البئر الفا وجمعنا / ثلاث مئين كالمسدمة الزهر وفينا جنود الله حين يمدنا / بهم في مقام ثمّ مستوضح الذكر فشد بهم جبريل تحت لوائنا / لدا مأزق فيه مناياهم تجرى
+    text:
+      fr: 'N''as-tu pas vu une chose qui fut d''entre les merveilles du temps ? / Et le trépas a des causes dont l''affaire est claire.
+
+
+        Ce n''est que ceci : des gens ont été perdus / par l''exhortation mutuelle à la rupture et à la mécréance, et ils ont trahi,
+
+
+        le soir où ils partirent vers Badr avec leur rassemblement ; / et ils furent les gages du puits de Badr.
+
+
+        Nous étions sortis chercher la caravane, sans rien désirer d''autre ; / ils marchèrent vers nous, et nous nous rencontrâmes selon un destin.
+
+
+        Quand nous nous rencontrâmes, il n''y eut pas de retour / pour nous, sinon les coups des [lances] brunes redressées,
+
+
+        et les coups de [sabres] blancs dont le tranchant fauche les têtes, / aux couleurs éclatantes, au grain visible.
+
+
+        Nous avons laissé ʿUtba, l''homme de l''égarement, gisant, / et Shayba, parmi des tués qui roulaient dans le puits.
+
+
+        ʿAmr gît parmi ceux de leurs défenseurs qui gisent ; / les pleureuses, sur ʿAmr, ont déchiré leurs cols,
+
+
+        les cols de femmes de Luʾayy ibn Ghālib, / nobles, qui dépassent les cimes de Fihr.
+
+
+        Ce sont des gens tués dans leur égarement, / qui ont laissé un étendard auquel la victoire n''est pas venue,
+
+
+        un étendard d''égarement, dont Iblīs a conduit les gens ; / il les a trahis : le méchant va à la trahison.
+
+
+        Il leur dit, quand il vit clairement l''affaire : / je me désavoue de vous ; je n''ai pas aujourd''hui de patience.
+
+
+        Je vois ce que vous ne voyez pas, et moi, / je crains le châtiment d''Allah ; et Allah contraint.
+
+
+        Il les mena au trépas jusqu''à ce qu''ils s''y enlisent ; / et il savait ce qu''il n''avait pas dit à ces gens.
+
+
+        Ils étaient, au matin du puits, mille, et notre rassemblement / trois cents, comme des étalons éclatants.
+
+
+        Parmi nous étaient les armées d''Allah, quand Il nous secourait / par elles, en un lieu dont la mention est désormais claire.
+
+
+        Jibrīl les chargea, sous notre étendard, / dans un passage étroit où couraient leurs morts.'
+      en: 'Did you not see a thing that was of the wonders of time? / And doom has causes whose matter is plain.
+
+
+        It is only this: a people were undone / by urging one another to breach and disbelief, and they betrayed,
+
+
+        the evening they set out for Badr with their gathering; / and they became the pledges of the well of Badr.
+
+
+        We had been seeking the caravan, desiring nothing else; / they marched to us, and we met by a decree.
+
+
+        When we met, there was no turning back / for us but the thrust of the brown straightened [spears],
+
+
+        and the blow of white [swords] whose edge mows heads, / bright in colour, plain in their grain.
+
+
+        We left ''Utba, the man of error, lying, / and Shayba, among slain who tumbled into the well.
+
+
+        ''Amr lies among those of their protectors who lie dead; / the collars of the mourning women were rent over ''Amr,
+
+
+        the collars of women of Lu''ayy ibn Ghalib, / noble, who overtop the summits of Fihr.
+
+
+        Those are a people killed in their error, / and who left a banner to which victory did not come,
+
+
+        a banner of error, whose people Iblis led; / he betrayed them: the wicked one goes to treachery.
+
+
+        He said to them, when he saw the matter plainly: / I am quit of you; I have today no endurance.
+
+
+        I see what you do not see, and I / fear the punishment of Allah; and Allah compels.
+
+
+        He led them to their doom until they were mired in it; / and he knew of what he did not tell the people.
+
+
+        They were, on the morning of the well, a thousand, and our gathering / three hundred, like shining stallions.
+
+
+        Among us were the armies of Allah, when He aided us / with them, in a place whose mention is henceforth clear.
+
+
+        Jibril charged them, under our banner, / in a narrow pass in which their deaths ran.'
+      id: 'Tidakkah engkau melihat perkara yang termasuk keajaiban masa? / Dan kebinasaan memiliki sebab-sebab yang jelas perkaranya.
+
+
+        Itu tidak lain karena suatu kaum dibinasakan / oleh saling berwasiat kepada kedurhakaan dan kekafiran, lalu mereka berkhianat,
+
+
+        pada petang mereka berangkat menuju Badar dengan rombongannya; / dan mereka menjadi tawanan sumur Badar.
+
+
+        Kami dahulu mencari kafilah, tidak menginginkan selainnya; / mereka berjalan kepada kami, lalu kami bertemu menurut takdir.
+
+
+        Ketika kami bertemu, tidak ada jalan kembali / bagi kami selain tikaman [tombak] cokelat yang diluruskan,
+
+
+        dan tebasan [pedang] putih yang matanya memangkas kepala, / cemerlang warnanya, jelas guratannya.
+
+
+        Kami tinggalkan ''Utbah, orang kesesatan, tergeletak, / dan Syaibah di antara orang terbunuh yang berguling di dalam sumur.
+
+
+        ''Amr terbaring di antara para pelindung mereka yang terbaring; / maka dirobeklah kerah para perempuan peratap atas ''Amr,
+
+
+        kerah para perempuan dari Lu''ai bin Ghalib, / yang mulia, yang melampaui puncak-puncak Fihr.
+
+
+        Mereka itulah kaum yang terbunuh dalam kesesatannya / dan meninggalkan panji yang tidak didatangi kemenangan,
+
+
+        panji kesesatan yang pengikutnya dipimpin Iblis; / ia mengkhianati mereka: sungguh yang keji menuju pengkhianatan.
+
+
+        Ia berkata kepada mereka ketika melihat perkara itu jelas: / aku berlepas diri dari kalian; hari ini aku tidak memiliki kesabaran.
+
+
+        Sungguh aku melihat apa yang tidak kalian lihat, dan sungguh aku / takut akan hukuman Allah; dan Allah Maha Memaksa.
+
+
+        Ia membawa mereka kepada kebinasaan hingga mereka terjerumus; / dan ia mengetahui apa yang tidak ia kabarkan kepada kaum itu.
+
+
+        Mereka pada pagi sumur itu seribu, dan kumpulan kami / tiga ratus, seperti pejantan-pejantan yang bersinar.
+
+
+        Pada kami ada bala tentara Allah ketika Dia membantu kami / dengan mereka, di tempat yang kemudian jelas sebutannya.
+
+
+        Jibril menyerbu mereka di bawah panji kami / di tempat sempit yang di dalamnya maut mereka mengalir.'
+  - kind: variant
+    folded: true
+    page: 334
+    quran_refs: []
+    text_ar: 'وقد ذكر ابن إسحاق جوابها من الحارث بن هشام تركناها عمدا. وقال على بن أبى طالب وأنكرها ابن هشام: ألم تر أن الله أبلى رسوله / بلاء عزيز ذي اقتدار وذي فضل بما أنزل الكفار دار مذلة / فلاقوا هوانا من أسار ومن قتل فأمسى رسول الله قد عز نصره / وكان رسول الله أرسل بالعدل فجاء بفرقان من الله منزل / مبينة آياته لذوي العقل فآمن أقوام بذلك وأيقنوا / فامسوا بحمد الله مجتمعي الشمل وأنكر أقوام فزاغت قلوبهم / فزادهم ذو العرش خبلا على خبل وأمكن منهم يوم بدر رسوله / وقوما غضابا فعلهم أحسن الفعل بأيديهم بيض خفاف عصوا بها / وقد حادثوها بالجلاء وبالصقل فكم تركوا من ناشئ ذو حمية / صريعا ومن ذي نجدة منهم كهل تبيت عيون النائحات عليهم / تجود باسبال الرشاش وبالوبل. نوائح تنعى عتبة الغيّ وابنه / وشيبة تنعاه وتنعى أبا جهل وذا الرجل تنعى وابن جدعان فيهم / مسلبة حرى مبيّنة الثكل ثوى منهم في بئر بدر عصابة / ذوو نجدات في الحروب وفي المحل دعا الغي منهم من دعا فأجابه / وللغي أسباب مرمقة الوصل فاضحوا لدى دار الجحيم بمعزل / عن الشغب والعدوان في أسفل السفل [حاشية: كذا في المصرية وفي ابن هشام والحلبية: في أشغل الشغل.]'
+    text:
+      fr: 'Ibn Isḥāq a mentionné la réponse d''al-Ḥārith ibn Hishām à ce poème ; nous l''avons laissée à dessein.
+
+
+        ʿAlī ibn Abī Ṭālib dit (Ibn Hishām a nié que ces vers soient de lui) :
+
+
+        N''as-tu pas vu qu''Allah a donné à Son Messager / la faveur d''un Puissant, plein de pouvoir et de grâce,
+
+
+        en faisant descendre les mécréants dans la demeure de l''humiliation, / où ils rencontrèrent l''avilissement de la captivité et de la mort ?
+
+
+        Le Messager d''Allah vit le soir où son secours était puissant ; / et le Messager d''Allah a été envoyé avec la justice.
+
+
+        Il vint avec un critère descendu d''auprès d''Allah, / dont les versets sont clairs pour les gens de raison.
+
+
+        Des gens crurent en cela et eurent la certitude ; / les voilà, louange à Allah, réunis dans l''union.
+
+
+        D''autres nièrent, et leurs cœurs dévièrent ; / le Maître du Trône leur ajouta trouble sur trouble.
+
+
+        Il donna pouvoir sur eux, le jour de Badr, à Son Messager / et à des gens en colère dont l''acte est le meilleur des actes.
+
+
+        Dans leurs mains étaient des [sabres] blancs, légers, dont ils frappaient, / qu''ils avaient fourbis et polis.
+
+
+        Que de jeunes hommes ardents ils ont laissés / abattus, et que de braves d''entre eux, d''âge mûr !
+
+
+        Les yeux des pleureuses passent sur eux la nuit, / répandant à flots gouttes et averses,
+
+
+        des pleureuses qui annoncent la mort de ʿUtba, l''homme de l''égarement, et de son fils, / et celle de Shayba, et celle d''Abū Jahl,
+
+
+        et celle de l''homme au pied, et d''Ibn Judʿān parmi eux, / en habits de deuil, brûlantes, le deuil visible.
+
+
+        D''eux gît dans le puits de Badr une troupe / de gens de bravoure dans les guerres et la disette.
+
+
+        L''égarement en appela, d''entre eux, qui il appela, et ils lui répondirent ; / et l''égarement a des liens dont l''attache est usée.
+
+
+        Ils se trouvèrent, dans la demeure de la fournaise, à l''écart / du trouble et de l''agression, au plus bas de l''abîme. [Note de l''édition : ainsi dans l''égyptienne ; chez Ibn Hishām et dans celle d''Alep : « dans la plus occupante des occupations ».]'
+      en: 'Ibn Ishaq mentioned the answer to it by al-Harith ibn Hisham; we have left it out on purpose.
+
+
+        ''Ali ibn Abi Talib said (Ibn Hisham denied that it is by him):
+
+
+        Did you not see that Allah granted His Messenger / the favour of a Mighty One, full of power and grace,
+
+
+        by bringing the disbelievers down into the abode of humiliation, / where they met the disgrace of captivity and of death?
+
+
+        The Messenger of Allah came to an evening in which his help was mighty; / and the Messenger of Allah was sent with justice.
+
+
+        He came with a criterion sent down from Allah, / whose verses are clear to people of reason.
+
+
+        Some people believed in that and were certain; / there they are, praise be to Allah, gathered in union.
+
+
+        Others denied, and their hearts swerved; / the Lord of the Throne added for them trouble upon trouble.
+
+
+        He gave power over them, on the day of Badr, to His Messenger / and to angry people whose deed is the best of deeds.
+
+
+        In their hands were white, light [swords] with which they struck, / which they had furbished and polished.
+
+
+        How many an ardent young man they left / struck down, and how many a brave man of them, of ripe years!
+
+
+        The eyes of the mourning women pass the night over them / pouring forth drops and downpour,
+
+
+        mourners who announce the death of ''Utba, the man of error, and his son, / and that of Shayba, and that of Abu Jahl,
+
+
+        and that of the man of the leg, and Ibn Jud''an among them, / in mourning clothes, burning, their bereavement plain.
+
+
+        Of them there lies in the well of Badr a band / of men of bravery in wars and in dearth.
+
+
+        Error called of them whom it called, and they answered it; / and error has cords whose tie is worn.
+
+
+        They came to be, in the abode of the blaze, far / from uproar and aggression, in the lowest of depths. [Note from the edition: so in the Egyptian; in Ibn Hisham and the Aleppo: "in the most occupying of occupations".]'
+      id: 'Ibnu Ishaq menyebutkan jawabannya dari al-Harits bin Hisyam; kami sengaja meninggalkannya.
+
+
+        ''Ali bin Abi Thalib berkata (Ibnu Hisyam mengingkarinya sebagai miliknya):
+
+
+        Tidakkah engkau melihat bahwa Allah menganugerahi Rasul-Nya / anugerah dari Yang Mahaperkasa, Mahakuasa lagi memiliki karunia,
+
+
+        dengan menurunkan orang-orang kafir ke negeri kehinaan, / lalu mereka menjumpai kehinaan berupa penawanan dan pembunuhan?
+
+
+        Maka pada petang itu pertolongan bagi Rasulullah telah perkasa; / dan Rasulullah diutus dengan keadilan.
+
+
+        Ia datang dengan pembeda yang diturunkan dari Allah, / yang ayat-ayatnya jelas bagi orang-orang berakal.
+
+
+        Sebagian orang beriman kepadanya dan yakin; / maka mereka, dengan puji bagi Allah, terhimpun bersatu.
+
+
+        Sebagian lain mengingkari, maka menyimpanglah hati mereka; / Pemilik ''Arsy menambahkan bagi mereka kekacauan di atas kekacauan.
+
+
+        Dia memberi kuasa atas mereka pada hari Badar kepada Rasul-Nya / dan kepada kaum yang marah, yang perbuatannya sebaik-baik perbuatan.
+
+
+        Di tangan mereka [pedang] putih yang ringan, yang dengannya mereka menebas, / yang telah mereka gosok dan mereka asah.
+
+
+        Betapa banyak pemuda yang bersemangat mereka tinggalkan / terkapar, dan betapa banyak pemberani dari mereka yang sudah dewasa!
+
+
+        Mata para perempuan peratap bermalam atas mereka, / mencurahkan rintik dan hujan lebat,
+
+
+        para peratap yang mengabarkan kematian ''Utbah, orang kesesatan, dan putranya, / dan Syaibah, dan mengabarkan kematian Abu Jahl,
+
+
+        dan mengabarkan kematian si pemilik kaki, dan Ibnu Jud''an di antara mereka, / berpakaian berkabung, terbakar, jelas kedukaannya.
+
+
+        Dari mereka terbaring di sumur Badar sekelompok / orang yang berani dalam perang dan pada masa paceklik.
+
+
+        Kesesatan memanggil dari mereka siapa yang dipanggilnya, lalu ia menjawabnya; / dan kesesatan memiliki tali-tali yang usang ikatannya.
+
+
+        Maka mereka di negeri neraka Jahim terpisah / dari keributan dan permusuhan, di dasar yang paling rendah. [Catatan edisi: demikian dalam naskah Mesir; pada Ibnu Hisyam dan naskah Aleppo: "dalam kesibukan yang paling menyibukkan".]'
+  - kind: variant
+    folded: true
+    page: 335
+    quran_refs: []
+    text_ar: 'وقد ذكر ابن إسحاق نقيضها من الحارث أيضا تركناها قصدا وقال كعب بن مالك: عجبت لأمر. الله والله قادر / على ما أراد ليس لله قاهر قضى يوم بدر أن نلاقى معشرا / بغوا وسبيل البغي بالناس جائر وقد حشدوا واستنفروا من يليهم / من الناس حتى جمعهم متكاثر وسارت إلينا لا تحاول غيرنا / بأجمعها كعب جميعا وعامر وفينا رسول الله والأوس حوله / له معقل منهم عزيز وناصر وجمع بنى النجار تحت لوائه / يمشون في الماذي والنقع ثائر فلما لقيناهم وكل مجاهد / لأصحابه مستبسل النفس صابر شهدنا بأنّ الله لا رب غيره / وأنّ رسول الله بالحق ظاهر وقد عريت بيض خفاف كأنها / مقاييس يزهيها لعينيك شاهر بهنّ أبدنا جمعهم فتبددوا / وكان يلاقى الحين من هو فاجر فكب أبو جهل صريعا لوجهه / وعتبة قد غادرته وهو عاثر وشيبة والتيمي غادرت في الوغى / وما منهم إلا بذي العرش كافر فامسوا وقود النار في مستقرها / وكل كفور في جهنم صائر تلظى عليهم وهي قد شب حميها / بزبر الحديد والحجارة ساجر وكان رسول الله قد قال أقبلوا / فولوا وقالوا إنما أنت ساحر لأمر أراد الله أن يهلكوا به / وليس لأمر حمّه الله زاجر'
+    text:
+      fr: 'Ibn Isḥāq a mentionné aussi la réplique d''al-Ḥārith ; nous l''avons laissée à dessein. Kaʿb ibn Mālik dit :
+
+
+        Je m''émerveille de l''ordre d''Allah, et Allah est puissant / sur ce qu''Il veut ; nul ne contraint Allah.
+
+
+        Il a décrété, le jour de Badr, que nous rencontrions un groupe / qui a transgressé ; et le chemin de la transgression égare les gens.
+
+
+        Ils s''étaient rassemblés et avaient appelé ceux des gens / qui leur sont voisins, jusqu''à ce que leur troupe fût nombreuse.
+
+
+        Vers nous marcha, sans viser d''autres que nous, / en entier, Kaʿb tout entière, et ʿĀmir.
+
+
+        Parmi nous était le Messager d''Allah, les Aws autour de lui, / forteresse puissante pour lui, et secours,
+
+
+        et la troupe des Banū an-Najjār, sous son étendard, / marchait dans les cottes souples, la poussière soulevée.
+
+
+        Quand nous les rencontrâmes, chacun luttant / pour ses compagnons, l''âme résolue à mourir, patient,
+
+
+        nous attestâmes qu''il n''y a de seigneur qu''Allah / et que le Messager d''Allah triomphe par la vérité.
+
+
+        On avait dégainé des [sabres] blancs, légers, comme si c''étaient / des tisons qu''agite devant tes yeux celui qui les brandit.
+
+
+        Par eux nous avons détruit leur troupe, et ils furent dispersés ; / et rencontrait le trépas quiconque est pervers.
+
+
+        Abū Jahl tomba, abattu sur son visage, / et ʿUtba, ils l''ont laissé trébuchant.
+
+
+        Shayba et at-Taymī, ils les ont laissés dans la mêlée ; / et il n''est d''eux que mécréant envers le Maître du Trône.
+
+
+        Ils devinrent le combustible du feu, dans le lieu où il demeure ; / et tout mécréant va à la géhenne.
+
+
+        Il flamboie sur eux, quand s''est allumée son ardeur, / attisé de blocs de fer et de pierres.
+
+
+        Le Messager d''Allah avait dit : venez ! / ils tournèrent le dos et dirent : tu n''es qu''un magicien,
+
+
+        pour une chose par laquelle Allah voulait qu''ils périssent ; / et ce qu''Allah a décrété, nul ne l''écarte.'
+      en: 'Ibn Ishaq mentioned also the counter to it by al-Harith; we have left it out on purpose. Ka''b ibn Malik said:
+
+
+        I marvel at the order of Allah, and Allah is able / to do what He wills; there is none who overpowers Allah.
+
+
+        He decreed, on the day of Badr, that we should meet a company / who transgressed; and the path of transgression leads people astray.
+
+
+        They had mustered and called out those near them / of the people, until their gathering was numerous.
+
+
+        To us there marched, aiming at none but us, / Ka''b in its entirety, all together, and ''Amir.
+
+
+        Among us was the Messenger of Allah, the Aws around him, / for him a mighty stronghold of them, and a help,
+
+
+        and the gathering of the Banu an-Najjar, under his banner, / walked in supple mail, the dust rising.
+
+
+        When we met them, each one striving / for his companions, his soul resolved to die, patient,
+
+
+        we bore witness that there is no lord but Allah / and that the Messenger of Allah prevails by the truth.
+
+
+        White, light [swords] had been bared, as though they were / firebrands that one who brandishes them waves before your eyes.
+
+
+        With them we destroyed their gathering, and they were scattered; / and he met his doom who was wicked.
+
+
+        Abu Jahl fell, struck down on his face, / and ''Utba, they left him stumbling.
+
+
+        Shayba and at-Taymi they left in the fray; / and there is none of them but disbelieved in the Lord of the Throne.
+
+
+        They became fuel for the fire, in its abiding place; / and every disbeliever goes to Gehenna.
+
+
+        It blazes upon them, its heat having been kindled, / stoked with blocks of iron and with stones.
+
+
+        The Messenger of Allah had said: come! / they turned their backs and said: you are only a sorcerer,
+
+
+        for a matter by which Allah willed that they perish; / and what Allah has decreed, none can turn back.'
+      id: 'Ibnu Ishaq menyebutkan juga bantahannya dari al-Harits; kami sengaja meninggalkannya. Ka''b bin Malik berkata:
+
+
+        Aku takjub akan perintah Allah, dan Allah Mahakuasa / atas apa yang Dia kehendaki; tiada yang memaksa Allah.
+
+
+        Dia menetapkan pada hari Badar agar kami bertemu suatu golongan / yang melampaui batas; dan jalan pelampauan batas menyimpangkan manusia.
+
+
+        Mereka telah menghimpun dan mengerahkan orang-orang / di dekat mereka, hingga kumpulan mereka menjadi banyak.
+
+
+        Berjalan menuju kami, tidak menginginkan selain kami, / Ka''b seluruhnya, semuanya, dan ''Amir.
+
+
+        Pada kami ada Rasulullah, dan Aus di sekelilingnya, / baginya benteng yang perkasa dari mereka, dan penolong,
+
+
+        dan kumpulan Bani an-Najjar di bawah panjinya / berjalan dengan zirah yang lentur, debu beterbangan.
+
+
+        Ketika kami bertemu mereka, masing-masing berjuang / untuk para sahabatnya, jiwanya siap mati lagi sabar,
+
+
+        kami bersaksi bahwa Allah, tiada tuhan selain Dia, / dan bahwa Rasulullah menang dengan kebenaran.
+
+
+        Telah dihunus [pedang] putih yang ringan, seakan-akan / obor yang digerakkan di depan matamu oleh yang menghunusnya.
+
+
+        Dengannya kami musnahkan kumpulan mereka, dan mereka tercerai-berai; / dan menjumpai kebinasaan siapa yang durjana.
+
+
+        Abu Jahl tersungkur, terkapar pada wajahnya, / dan ''Utbah mereka tinggalkan dalam keadaan tersandung.
+
+
+        Syaibah dan at-Taimi mereka tinggalkan di pertempuran; / dan tiada dari mereka selain yang kafir kepada Pemilik ''Arsy.
+
+
+        Maka mereka menjadi bahan bakar api di tempat menetapnya; / dan setiap orang kafir menuju Jahanam.
+
+
+        Ia menyala atas mereka, panasnya telah berkobar, / dinyalakan dengan bongkahan besi dan batu.
+
+
+        Rasulullah telah bersabda: datanglah! / lalu mereka berpaling dan berkata: engkau hanyalah tukang sihir,
+
+
+        karena suatu perkara yang dengannya Allah menghendaki mereka binasa; / dan perkara yang telah ditetapkan Allah tiada yang menghalaunya.'
+  - kind: variant
+    folded: true
+    page: 335
+    quran_refs: []
+    text_ar: 'وقال كعب في يوم بدر: ألا هل أتى غسان في نأى دارها / وأخبر شيء بالأمور عليمها بان قد رمتنا عن قسى عداوة / معدّ معا جهالها وحليمها لأنا عبدنا الله لم نرج غيره / رجاء الجنان إذ أتانا زعيمها نبي له في قومه إرث عزة / وأعراق صدق هذبتها أرومها فساروا وسرنا فالتقينا كأننا / أسود لقاء لا يرجى كليمها ضربناهم حتى هوى في مكرّنا / لمنخر سوء من لؤيّ عظيمها فولوا ودسناهم ببيض صوارم / سواء علينا حلفها وصميمها وقال كعب أيضا: لعمر أبيكما يا ابني لؤيّ / على زهو لديكم وانتخاء لما حامت فوارسكم ببدر / ولا صبروا به عند اللقاء وردناه ونور الله يجلو / دجى الظلماء عنّا والغطاء رسول الله يقدمنا بأمر / من أمر الله أحكم بالقضاء فما ظفرت فوارسكم ببدر / وما رجعوا إليكم بالسواء فلا تعجل أبا سفيان وارقب / جياد الخيل تطلع من كداء بنصر الله روح القدس فيها / وميكال فيا طيب الملاء'
+    text:
+      fr: 'Et Kaʿb dit au sujet du jour de Badr :
+
+
+        Est-il parvenu à Ghassān, dans l''éloignement de sa demeure / (et c''est qui sait les choses qui en informe le mieux),
+
+
+        que nous ont lancé des traits, des arcs de l''inimitié, / les Maʿadd ensemble, leurs ignorants et leurs sages,
+
+
+        parce que nous avons adoré Allah sans espérer autre que Lui, / dans l''espoir des jardins, quand nous vint leur garant,
+
+
+        un prophète qui a, dans son peuple, l''héritage d''une gloire / et des racines de sincérité que leur souche a purifiées ?
+
+
+        Ils marchèrent, nous marchâmes, et nous nous rencontrâmes, pareils / à des lions en rencontre, dont le blessé est sans espoir.
+
+
+        Nous les frappâmes, jusqu''à ce que tombât, dans notre charge, / d''une chute funeste sur le nez, le plus grand de Luʾayy.
+
+
+        Ils tournèrent le dos, et nous les foulâmes de [sabres] blancs, tranchants ; / égaux nous étaient leurs alliés et leurs purs.
+
+
+        Et Kaʿb dit aussi :
+
+
+        Par la vie de votre père, ô fils de Luʾayy, / malgré l''orgueil qui est chez vous et l''arrogance,
+
+
+        vos cavaliers n''ont pas protégé à Badr / et n''y ont pas été patients à la rencontre.
+
+
+        Nous y descendîmes, et la lumière d''Allah dissipait / pour nous l''obscurité de la nuit et le voile.
+
+
+        Le Messager d''Allah marchait devant nous sur un ordre, / d''entre les ordres d''Allah, arrêté par le décret.
+
+
+        Vos cavaliers n''ont pas triomphé à Badr / et ne sont pas revenus à vous sains et saufs.
+
+
+        Ne te hâte pas, Abū Sufyān, et guette / les chevaux de race montant de Kadāʾ,
+
+
+        avec le secours d''Allah, l''Esprit saint parmi eux, / et Mīkāl : ô l''excellente assemblée !'
+      en: 'And Ka''b said about the day of Badr:
+
+
+        Has it reached Ghassan, in the remoteness of its abode / (and he tells best of matters who knows them),
+
+
+        that there have shot at us, from the bows of enmity, / Ma''add together, its ignorant and its wise,
+
+
+        because we have worshipped Allah, hoping in none but Him, / in hope of the gardens, when their guarantor came to us,
+
+
+        a prophet who has, among his people, an inheritance of glory / and roots of truthfulness which their stock has purified?
+
+
+        They marched and we marched, and we met as though we were / lions at the meeting, whose wounded has no hope.
+
+
+        We struck them until there fell, in our charge, / to an evil fall on the nose, the greatest of Lu''ayy.
+
+
+        They turned their backs, and we trod them with white cutting [swords]; / alike to us were their allies and their purebred.
+
+
+        And Ka''b also said:
+
+
+        By the life of your father, O sons of Lu''ayy, / for all the pride that is with you and the arrogance,
+
+
+        your horsemen did not protect at Badr / and were not patient there at the meeting.
+
+
+        We came down to it, and the light of Allah was clearing / the dark of the night from us, and the veil.
+
+
+        The Messenger of Allah went before us with an order, / of the orders of Allah, made firm by the decree.
+
+
+        Your horsemen did not triumph at Badr / and did not return to you safe and sound.
+
+
+        So do not hasten, Abu Sufyan, and watch / for the fine horses coming up from Kada'',
+
+
+        with the help of Allah, the Holy Spirit among them, / and Mikal: O what an excellent assembly!'
+      id: 'Dan Ka''b berkata tentang hari Badar:
+
+
+        Sudahkah sampai kepada Ghassan di kejauhan negerinya / (dan yang paling mengabarkan perkara adalah yang mengetahuinya)
+
+
+        bahwa telah memanah kami dari busur-busur permusuhan / Ma''add semuanya, yang bodoh dan yang bijaknya,
+
+
+        karena kami menyembah Allah, tidak mengharap selain Dia, / dengan harapan akan surga, ketika datang kepada kami penjaminnya,
+
+
+        seorang nabi yang memiliki pada kaumnya warisan kemuliaan / dan akar-akar kejujuran yang disucikan oleh asalnya?
+
+
+        Mereka berjalan dan kami berjalan, lalu kami bertemu seakan-akan kami / singa-singa dalam pertemuan, yang terluka darinya tidak diharapkan.
+
+
+        Kami menebas mereka hingga jatuh dalam serbuan kami, / dengan jatuh yang buruk pada hidungnya, pembesar Lu''ai.
+
+
+        Mereka berpaling, dan kami menginjak mereka dengan [pedang] putih yang tajam; / sama bagi kami sekutu mereka dan yang asli dari mereka.
+
+
+        Dan Ka''b juga berkata:
+
+
+        Demi umur ayah kalian berdua, wahai kedua putra Lu''ai, / meskipun ada kesombongan pada kalian dan keangkuhan,
+
+
+        para penunggang kuda kalian tidak melindungi di Badar / dan tidak bersabar di sana ketika bertemu.
+
+
+        Kami mendatanginya, dan cahaya Allah menyingkap / dari kami kelamnya malam dan penutup.
+
+
+        Rasulullah memimpin kami dengan suatu perintah, / dari perintah Allah, yang dikukuhkan dengan ketetapan.
+
+
+        Para penunggang kuda kalian tidak menang di Badar / dan tidak kembali kepada kalian dengan selamat.
+
+
+        Maka jangan tergesa, Abu Sufyan, dan tunggulah / kuda-kuda pilihan muncul dari Kada'',
+
+
+        dengan pertolongan Allah, Ruhul Qudus ada padanya, / dan Mikal: alangkah baiknya kumpulan itu!'
+  - kind: variant
+    folded: true
+    page: 336
+    quran_refs: []
+    text_ar: 'وقال حسان بن ثابت قال ابن هشام ويقال هي لعبد الله بن الحارث السهمي: مستشعرى حلق الماذي يقدمهم / جلد النحيزة ماض غير رعديد أعنى رسول إله الخلق فضله / على البرية بالتقوى وبالجود وقد زعمتم بان تحموا ذماركم / وماء بدر زعمتم غير مورود [حاشية: وبعده في ابن هشام: ثم وردناه لم نسمع لقولكم … حتى شربنا رواء غير تصريد] مستعصمين بحبل غير منجذم / مستحكم من حبال الله ممدود فينا الرسول وفينا الحق نتبعه / حتى الممات ونصر غير محدود واف وماض شهاب يستضاء به / بدر أنار على كل الأماجيد وقال حسان بن ثابت أيضا: ألا ليت شعرى هل أتى أهل مكة / إبادتنا الكفّار في ساعة العسر قتلنا سراة القوم عند مجالنا / فلم يرجعوا إلا بقاصمة الظهر قتلنا أبا جهل وعتبة قبله / وشيبة يكبو لليدين وللنحر قتلنا سويدا ثم عتبة بعده / وطعمة أيضا عند ثائرة القتر فكم قد قتلنا من كريم مسودا / له حسب في قومه نابه الذكر تركنا هموا للعاويات ينبنهم [حاشية: ينبنهم معناه يأتونهم مرة بعد مرة. وفي رواية ينشنهم أي يتناولنهم.] / ويصلون نارا بعد حامية القعر لعمرك ما حامت فوارس مالك / وأشياعهم يوم التقينا على بدر'
+    text:
+      fr: 'Et Ḥassān ibn Thābit dit (Ibn Hishām dit : on dit aussi que c''est de ʿAbd Allāh ibn al-Ḥārith as-Sahmī) :
+
+
+        Portant à même la peau les mailles souples, les mène / un homme au naturel ferme, qui va, sans trembler.
+
+
+        Je veux dire le Messager du Dieu de la création, qu''Il a favorisé / sur les créatures par la piété et la générosité.
+
+
+        Vous aviez prétendu que vous protégeriez votre honneur / et prétendu que l''eau de Badr serait inaccessible. [Note de l''édition : et après lui, chez Ibn Hishām : puis nous y sommes venus sans écouter votre parole … jusqu''à boire à notre soif, sans privation.]
+
+
+        Nous tenant à une corde qui n''est pas coupée, / solide, d''entre les cordes d''Allah, tendue,
+
+
+        parmi nous est le Messager, et parmi nous la vérité, que nous suivons / jusqu''à la mort, et un secours sans limite.
+
+
+        Fidèle, qui va, météore dont on s''éclaire, / pleine lune qui a éclairé tous les nobles.
+
+
+        Et Ḥassān ibn Thābit dit aussi :
+
+
+        Ah, si je savais ! est-il parvenu aux gens de La Mecque / que nous avons détruit les mécréants à l''heure de la difficulté ?
+
+
+        Nous avons tué les chefs de ces gens, lors de notre charge, / et ils ne revinrent qu''avec un coup qui brise le dos.
+
+
+        Nous avons tué Abū Jahl, et ʿUtba avant lui, / et Shayba, qui tombe sur les mains et la gorge.
+
+
+        Nous avons tué Suwayd, puis ʿUtba après lui, / et Ṭuʿma aussi, quand s''élevait la poussière.
+
+
+        Que de nobles, faits chefs, nous avons tués, / d''un lignage, dans leur peuple, de grand renom !
+
+
+        Nous les avons laissés aux bêtes hurlantes, qui y viennent et reviennent, [note de l''édition : « yanubnahum » signifie : elles viennent à eux une fois après l''autre ; et dans une version : « yanushnahum », c''est-à-dire : elles se saisissent d''eux.] / et ils brûlent, ensuite, dans un feu au fond ardent.
+
+
+        Par ta vie, les cavaliers de Mālik n''ont pas protégé, / ni leurs partisans, le jour où nous nous rencontrâmes à Badr.'
+      en: 'And Hassan ibn Thabit said (Ibn Hisham said: it is also said to be by ''Abdullah ibn al-Harith as-Sahmi):
+
+
+        Wearing next to the skin the supple mail, there leads them / a man firm of nature, going forward, not trembling.
+
+
+        I mean the Messenger of the God of creation, whom He has favoured / over the creatures with piety and generosity.
+
+
+        You had claimed that you would protect your honour / and claimed that the water of Badr could not be reached. [Note from the edition: and after it, in Ibn Hisham: then we came to it, not listening to your words ... until we drank our fill, without stint.]
+
+
+        Holding fast to a rope that is not cut, / made firm, of the ropes of Allah, stretched out,
+
+
+        among us is the Messenger, and among us the truth, which we follow / until death, and a help without limit.
+
+
+        Faithful, going forward, a meteor by which one has light, / a full moon that has shone on all the noble.
+
+
+        And Hassan ibn Thabit also said:
+
+
+        Ah, would that I knew! has it reached the people of Mecca / that we destroyed the disbelievers in the hour of hardship?
+
+
+        We killed the chiefs of the people at our charge, / and they returned only with a blow that breaks the back.
+
+
+        We killed Abu Jahl, and ''Utba before him, / and Shayba, falling on his hands and his throat.
+
+
+        We killed Suwayd, then ''Utba after him, / and Tu''ma also, at the rising of the dust.
+
+
+        How many a noble man, made chief, have we killed, / with a lineage, among his people, of high renown!
+
+
+        We left them to the howling beasts, which visit them by turns, [note from the edition: "yanubnahum" means: they come to them time after time; and in a version: "yanushnahum", that is: they lay hold of them.] / and they burn afterwards in a fire of scorching depth.
+
+
+        By your life, the horsemen of Malik did not protect, / nor their partisans, the day we met at Badr.'
+      id: 'Dan Hassan bin Tsabit berkata (Ibnu Hisyam berkata: dikatakan pula bahwa ini milik ''Abdullah bin al-Harits as-Sahmi):
+
+
+        Mengenakan di kulit mereka cincin-cincin zirah yang lentur, dipimpin / oleh orang yang teguh tabiatnya, melaju, tidak gemetar.
+
+
+        Kumaksud Rasul Tuhan makhluk, yang Dia utamakan / atas sekalian makhluk dengan ketakwaan dan kemurahan.
+
+
+        Kalian telah mengaku akan melindungi kehormatan kalian / dan mengaku bahwa air Badar tidak dapat didatangi. [Catatan edisi: dan sesudahnya pada Ibnu Hisyam: kemudian kami mendatanginya tanpa mendengar ucapan kalian ... hingga kami minum puas tanpa dikurangi.]
+
+
+        Berpegang pada tali yang tidak terputus, / kukuh, dari tali-tali Allah, terentang,
+
+
+        pada kami ada Rasul dan pada kami kebenaran yang kami ikuti / hingga mati, dan pertolongan tanpa batas.
+
+
+        Setia dan melaju, bintang jatuh yang menerangi, / purnama yang menyinari semua orang mulia.
+
+
+        Dan Hassan bin Tsabit juga berkata:
+
+
+        Andai saja kutahu! sudahkah sampai kepada penduduk Makkah / pemusnahan kami atas orang-orang kafir pada saat yang sulit?
+
+
+        Kami bunuh para pemuka kaum itu dalam serbuan kami, / dan mereka tidak kembali kecuali dengan pukulan yang mematahkan punggung.
+
+
+        Kami bunuh Abu Jahl, dan ''Utbah sebelumnya, / dan Syaibah yang tersungkur pada kedua tangan dan lehernya.
+
+
+        Kami bunuh Suwaid, kemudian ''Utbah sesudahnya, / dan Thu''mah juga ketika debu beterbangan.
+
+
+        Betapa banyak orang mulia yang dijadikan pemimpin telah kami bunuh, / yang bernasab pada kaumnya dan terkenal namanya!
+
+
+        Kami tinggalkan mereka bagi binatang yang melolong, yang datang silih berganti kepada mereka, [catatan edisi: "yanubnahum" maknanya: mendatangi mereka berkali-kali; dan dalam satu riwayat: "yanusynahum", yaitu: menjangkau mereka.] / dan sesudahnya mereka masuk api yang panas dasarnya.
+
+
+        Demi umurmu, para penunggang kuda Malik tidak melindungi, / dan tidak pula para pengikut mereka, pada hari kami bertemu di Badar.'
+  - kind: variant
+    folded: true
+    page: 337
+    quran_refs: []
+    text_ar: 'وقال عبيدة بن الحارث بن عبد المطلب في يوم بدر في قطع رجله في مبارزته هو وحمزة وعلى مع عتبة وشيبة والوليد بن عتبة وأنكرها ابن هشام: ستبلغ عنا أهل مكة وقعة / يهب لها من كان عن ذاك نائيا بعتبة إذ ولى وشيبة بعده / وما كان فيها بكر عتبة راضيا فان تقطعوا رجلي فإنّي مسلم / أرجى بها عيشا من الله دانيا مع الحور أمثال التماثيل أخلصت / من الجنة العليا لمن كان عاليا وبعث بها عيشا تعرفت صفوه / وعاجلته حتى فقدت الأدانيا فأكرمني الرحمن من فضل منّه / بثوب من الإسلام غطى المساويا وما كان مكروها إليّ قتالهم / غداة دعا الأكفاء من كان داعيا ولم يبغ إذ سألوا النبي سواءنا / ثلاثتنا حتى حضرنا المناديا لقيناهم كالأسد تخطر بالقنا / نقاتل في الرحمن من كان عاصيا فما برحت أقدامنا من مقامنا / ثلاثتنا حتى أزيروا المنائيا [حاشية: قال الخشنيّ في غريب السيرة: المنائيا، أراد المنايا فزاد الهمزة وقد تكون منقلبة من الياء الزائدة في منية.]'
+    text:
+      fr: 'Et ʿUbayda ibn al-Ḥārith ibn ʿAbd al-Muṭṭalib dit, au sujet du jour de Badr et de l''amputation de son pied dans le duel que Ḥamza, ʿAlī et lui livrèrent à ʿUtba, Shayba et al-Walīd ibn ʿUtba (Ibn Hishām a nié que ces vers soient de lui) :
+
+
+        Parviendra de nous aux gens de La Mecque un combat / pour lequel s''éveillera qui en était éloigné,
+
+
+        sur ʿUtba, quand il tourna le dos, et Shayba après lui, / et ce dont, là, l''aîné de ʿUtba ne fut pas satisfait.
+
+
+        Si vous coupez ma jambe, je suis musulman, / et j''espère par elle, d''Allah, une vie proche,
+
+
+        avec les houris, pareilles à des statues, réservées, / du Paradis très haut, à qui est élevé.
+
+
+        J''ai vendu pour elle une vie dont j''avais connu la pureté, / et je m''y suis hâté, jusqu''à perdre ce qui est proche.
+
+
+        Le Tout Miséricordieux m''a honoré, d''une faveur venue de Lui, / d''un vêtement d''islam qui a couvert les défauts.
+
+
+        Les combattre ne m''était pas odieux, / le matin où appela ses égaux celui qui appelait.
+
+
+        Quand ils demandèrent au Prophète, il ne voulut pas d''autres que nous, / nous trois, jusqu''à ce que nous fussions présents à l''appel.
+
+
+        Nous les rencontrâmes comme des lions, avançant, lances en main ; / nous combattions, pour le Tout Miséricordieux, qui désobéissait.
+
+
+        Nos pieds n''ont pas quitté notre place, / à nous trois, jusqu''à ce qu''ils visitent les trépas. [Note de l''édition : al-Khushanī dit, dans les mots rares de la Sīra : « al-manāʾiyā » : il a voulu dire « al-manāyā » et a ajouté la hamza ; elle peut aussi venir du yāʾ ajouté dans « maniyya ».]'
+      en: 'And ''Ubayda ibn al-Harith ibn ''Abd al-Muttalib said about the day of Badr and the cutting off of his foot in the single combat that he, Hamza and ''Ali fought with ''Utba, Shayba and al-Walid ibn ''Utba (Ibn Hisham denied that it is by him):
+
+
+        There will reach the people of Mecca from us a battle / at which he will wake who was far from it,
+
+
+        about ''Utba, when he turned away, and Shayba after him, / and that with which ''Utba''s firstborn was not pleased there.
+
+
+        If you cut off my leg, I am a Muslim, / and I hope through it, from Allah, for a life that is near,
+
+
+        with the houris, like statues, set apart, / of the highest Paradise, for one who is exalted.
+
+
+        I sold for it a life whose purity I had known, / and I hastened to it, until I lost what is near.
+
+
+        The Most Merciful honoured me, by a favour from Him, / with a garment of Islam that covered the faults.
+
+
+        Fighting them was not hateful to me / on the morning when he who called called for his equals.
+
+
+        When they asked the Prophet, he did not want others than us, / us three, until we were present at the caller''s call.
+
+
+        We met them like lions, advancing with lances; / we fought, for the Most Merciful, whoever disobeyed.
+
+
+        Our feet did not leave our place, / we three, until they were made to visit their deaths. [Note from the edition: al-Khushani said in the rare words of the Sira: "al-mana''iya": he meant "al-manaya" and added the hamza; it may also be changed from the ya'' added in "maniyya".]'
+      id: 'Dan ''Ubaidah bin al-Harits bin ''Abdul Muththalib berkata tentang hari Badar, tentang terpotongnya kakinya dalam perang tandingnya bersama Hamzah dan ''Ali melawan ''Utbah, Syaibah dan al-Walid bin ''Utbah (Ibnu Hisyam mengingkarinya sebagai miliknya):
+
+
+        Akan sampai dari kami kepada penduduk Makkah suatu pertempuran / yang membangunkan orang yang jauh darinya,
+
+
+        tentang ''Utbah ketika ia berpaling dan Syaibah sesudahnya, / dan apa yang di sana putra sulung ''Utbah tidak rida.
+
+
+        Jika kalian memotong kakiku, sungguh aku seorang muslim, / dengannya kuharapkan dari Allah kehidupan yang dekat,
+
+
+        bersama bidadari-bidadari bagaikan patung, yang dikhususkan / dari surga yang tertinggi bagi siapa yang tinggi.
+
+
+        Kujual untuknya kehidupan yang telah kukenal kejernihannya, / dan aku menyegerakannya hingga kehilangan yang dekat.
+
+
+        Yang Maha Pengasih memuliakanku dengan karunia dari-Nya, / dengan pakaian Islam yang menutupi keburukan.
+
+
+        Tidaklah kubenci memerangi mereka / pada pagi ketika penyeru memanggil orang-orang yang sepadan.
+
+
+        Ketika mereka meminta kepada Nabi, beliau tidak menghendaki selain kami, / kami bertiga, hingga kami menghadiri si penyeru.
+
+
+        Kami menghadapi mereka seperti singa, melangkah dengan tombak; / kami memerangi, demi Yang Maha Pengasih, siapa yang durhaka.
+
+
+        Kaki-kaki kami tidak beranjak dari tempat kami, / kami bertiga, hingga mereka dijadikan mengunjungi maut. [Catatan edisi: al-Khusyani berkata dalam kata-kata asing as-Sirah: "al-mana''iya": yang ia maksud "al-manaya", lalu ia menambahkan hamzah; bisa pula berubah dari ya'' tambahan pada "maniyyah".]'
+  - kind: variant
+    folded: true
+    page: 337
+    quran_refs: []
+    text_ar: 'وقال ابن إسحاق: وقال حسان بن ثابت أيضا يذم الحارث بن هشام على فراره يوم بدر وتركه قومه لا يقاتل دونهم: تبلت فؤادك في المنام خريدة / تشفى الضجيع ببارد بسّام كالمسك تخلطه بماء سحابة / أو عاتق كدم الذبيح مدام نفج الحقيبة بوصها متنضد / بلهاء غير وشيكة الأقسام بنيت على قطن أجم كأنه / فضلا إذا قعدت مداك رخام وتكاد تكسل أن تجيء فراشها / في جسم خرعبة وحسن قوام أما النهار فلا أفتر أذكرها / والليل توزعني بها أحلامى أقسمت أنساها وأترك ذكرها / حتى تغيّب في الضريح عظامي بل من لعاذلة تلوم سفاهة / ولقد عصيت على الهوى لوامى بكرت إليّ بسحرة بعد الكرى / وتقارب من حادث الأيام زعمت بأن المرء معديكرب عمره / عدم لمعتكر من الاصرام إن كنت كاذبة الّذي حدثتني / فنجوت منجى الحارث بن هشام ترك الأحبة أن يقاتل دونهم / ونجا برأس طمرّة ولجام يذر العناجيج الجياد بقفرة / مر الذمول بمحصد ورجام ملأت به الفرجين فارمدّت به / وثوى أحبته بشر مقام وبنو أبيه ورهطه في معرك / نصر الآله به ذوى الإسلام طحنتهم والله ينفذ أمره / حرب يشب سعيرها بضرام لولا الآله وجريها لتركنه / جزر السباع ودسنه بحوام من بين مأسور يشد وثاقه / صقر إذا لاقى الأسنة حام ومجدل لا يستجب الدعوة / حتى تزول شوامخ الأعلام بالعار والذل المبين إذا رأى / بيض السيوف تسوق كل همام بيدي أغر إذا انتمى لم يخزه / نسب القصار سميدع مقدام بيض إذا لاقت حديدا صمّمت / كالبرق تحت ظلال كل غمام قال ابن هشام تركنا في آخرها ثلاث أبيات أقذع فيها.'
+    text:
+      fr: 'Ibn Isḥāq dit : Ḥassān ibn Thābit dit aussi, blâmant al-Ḥārith ibn Hishām pour sa fuite le jour de Badr et pour avoir abandonné son peuple sans combattre pour lui :
+
+
+        T''a ravi le cœur, en songe, une jeune fille pudique / qui guérit le compagnon de couche d''une bouche fraîche et souriante,
+
+
+        comme le musc que tu mêles à l''eau d''un nuage, / ou un vin vieux, comme le sang de la bête égorgée,
+
+
+        aux hanches pleines, aux formes superposées, / candide, qui n''est pas prompte aux serments,
+
+
+        bâtie sur des hanches arrondies, comme si elles étaient, / en tenue légère, quand elle est assise, un mortier de marbre ;
+
+
+        elle est presque trop lasse pour gagner sa couche, / dans un corps souple et une belle stature.
+
+
+        Le jour, je ne cesse de penser à elle, / et la nuit, mes songes m''attachent à elle.
+
+
+        J''ai juré de ne pas l''oublier ni laisser sa mention, / jusqu''à ce que mes os disparaissent dans la tombe.
+
+
+        Ô toi qui blâmes et reproches par sottise, / alors que j''ai désobéi, en amour, à qui me reproche,
+
+
+        elle vint à moi un matin, avant l''aube, après le sommeil, / à l''approche d''un événement des jours,
+
+
+        et prétendit que l''homme, ce qui afflige sa vie, / c''est de manquer d''un troupeau nombreux de chameaux.
+
+
+        Si tu mens dans ce que tu m''as raconté, / échappe donc comme échappa al-Ḥārith ibn Hishām :
+
+
+        il laissa les siens, sans combattre pour eux, / et échappa par la tête d''une jument vive et son mors.
+
+
+        Elle laisse les chevaux de race dans le désert, / comme passent la poulie avec la corde tressée et la pierre du puits.
+
+
+        Elle a rempli l''intervalle de ses jambes, et a filé, / tandis que les siens gisaient au pire des séjours,
+
+
+        et les fils de son père et son clan dans une mêlée / où Dieu a secouru les gens de l''islam.
+
+
+        Les a broyés (et Allah exécute Son ordre) / une guerre dont on attise le brasier avec du petit bois.
+
+
+        Sans Dieu et sa course, elles l''auraient laissé / en pâture aux fauves et l''auraient foulé de leurs sabots,
+
+
+        entre un captif dont serre les liens / un faucon qui, face aux lances, protège,
+
+
+        et un homme abattu, qui ne répond pas à l''appel / jusqu''à ce que s''effacent les hautes montagnes,
+
+
+        dans la honte et l''humiliation évidente, quand il voyait / les sabres blancs pousser devant eux tout seigneur,
+
+
+        aux mains d''un homme éclatant qui, s''il dit sa lignée, n''est pas humilié / par un lignage court, généreux, intrépide,
+
+
+        [des sabres] blancs qui, s''ils rencontrent le fer, tranchent, / comme l''éclair sous l''ombre de chaque nuage.
+
+
+        Ibn Hishām dit : nous avons laissé à la fin trois vers où il a tenu des propos grossiers.'
+      en: 'Ibn Ishaq said: Hassan ibn Thabit also said, blaming al-Harith ibn Hisham for his flight on the day of Badr and for leaving his people, not fighting for them:
+
+
+        There ravished your heart, in a dream, a modest maiden / who heals her bedfellow with a cool, smiling mouth,
+
+
+        like musk that you mingle with the water of a cloud, / or old wine like the blood of the slaughtered beast,
+
+
+        full of hips, her curves laid one on another, / guileless, not quick to swear oaths,
+
+
+        built upon rounded hips, as though they were, / in light dress, when she sits, a mortar of marble;
+
+
+        she is almost too languid to come to her bed, / in a supple body and a fine stature.
+
+
+        By day I do not cease to think of her, / and by night my dreams make me cling to her.
+
+
+        I swore not to forget her nor leave the mention of her, / until my bones disappear in the grave.
+
+
+        O you who blame and reproach out of folly, / when I have disobeyed, in love, those who reproach me,
+
+
+        she came to me one early morning, before dawn, after sleep, / at the approach of an event of the days,
+
+
+        and claimed that what grieves a man''s life / is to lack a numerous herd of camels.
+
+
+        If you are lying in what you have told me, / then escape as al-Harith ibn Hisham escaped:
+
+
+        he left his loved ones, not fighting for them, / and escaped by the head of a swift mare and a bridle.
+
+
+        She leaves the thoroughbred horses in the desert, / as the pulley passes with the twisted rope and the weight-stone.
+
+
+        She filled with it the space between her legs and sped away, / while his loved ones lay in the worst of places,
+
+
+        and the sons of his father and his clan in a fray / in which God helped the people of Islam.
+
+
+        There ground them (and Allah carries out His order) / a war whose blaze is kindled with firewood.
+
+
+        But for God and her running, they would have left him / as food for wild beasts and trodden him with their hooves,
+
+
+        between a captive whose bonds are tightened / by a falcon who, meeting the spearheads, protects,
+
+
+        and a man laid low, who will not answer the call / until the lofty mountains pass away,
+
+
+        in shame and plain humiliation, when he saw / the white swords driving before them every lord,
+
+
+        in the hands of a radiant man who, when he tells his line, is not disgraced / by a short lineage, generous, bold,
+
+
+        white [swords] that, when they meet iron, cut through, / like lightning beneath the shade of every cloud.
+
+
+        Ibn Hisham said: we have left out at its end three verses in which he used foul language.'
+      id: 'Ibnu Ishaq berkata: Hassan bin Tsabit juga berkata, mencela al-Harits bin Hisyam karena larinya pada hari Badar dan karena meninggalkan kaumnya tanpa berperang membela mereka:
+
+
+        Telah menawan hatimu dalam mimpi seorang gadis pemalu / yang menyembuhkan teman tidurnya dengan mulut yang sejuk lagi tersenyum,
+
+
+        seperti kesturi yang engkau campur dengan air awan, / atau arak tua seperti darah hewan sembelihan,
+
+
+        penuh pinggulnya, lekuknya bersusun, / polos, tidak lekas bersumpah,
+
+
+        dibangun di atas pinggul yang bulat, seakan-akan, / dalam pakaian tipis ketika ia duduk, lesung pualam;
+
+
+        hampir ia malas mendatangi tempat tidurnya, / dengan tubuh yang lentur dan perawakan yang indah.
+
+
+        Pada siang hari aku tidak henti mengingatnya, / dan pada malam hari mimpi-mimpiku melekatkanku kepadanya.
+
+
+        Aku bersumpah tidak melupakannya dan tidak meninggalkan menyebutnya / hingga tulang-tulangku lenyap di dalam kubur.
+
+
+        Wahai perempuan pencela yang mencela karena kebodohan, / padahal dalam cinta aku telah mendurhakai para pencelaku,
+
+
+        ia datang kepadaku pada dini hari sesudah tidur, / ketika mendekat suatu peristiwa dari hari-hari,
+
+
+        dan mengaku bahwa yang menyusahkan umur seseorang / adalah ketiadaan kawanan unta yang banyak.
+
+
+        Jika engkau berdusta dalam apa yang engkau ceritakan kepadaku, / maka selamatlah seperti selamatnya al-Harits bin Hisyam:
+
+
+        ia meninggalkan orang-orang tercinta tanpa berperang membela mereka / dan selamat dengan kepala kuda betina yang gesit dan tali kekang.
+
+
+        Ia meninggalkan kuda-kuda pilihan di padang tandus, / seperti berlalunya kerekan dengan tali pilinan dan batu pemberat.
+
+
+        Ia memenuhi sela kaki-kakinya dan melesat, / sedangkan orang-orang tercintanya terbaring di tempat yang terburuk,
+
+
+        dan anak-anak ayahnya serta kelompoknya dalam pertempuran / yang di dalamnya Tuhan menolong para pemeluk Islam.
+
+
+        Mereka digiling (dan Allah melaksanakan perintah-Nya) / oleh perang yang apinya dinyalakan dengan kayu bakar.
+
+
+        Kalau bukan karena Tuhan dan larinya, kuda-kuda itu meninggalkannya / sebagai mangsa binatang buas dan menginjaknya dengan kuku-kukunya,
+
+
+        di antara tawanan yang diikat kuat belenggunya / oleh seekor elang yang melindungi apabila bertemu mata tombak,
+
+
+        dan orang yang terkapar, yang tidak menjawab panggilan / hingga lenyap gunung-gunung yang tinggi,
+
+
+        dengan aib dan kehinaan yang nyata, ketika ia melihat / pedang-pedang putih menggiring setiap pemimpin,
+
+
+        di tangan orang yang bersinar, yang apabila menyebut nasabnya tidak dihinakan / oleh nasab yang pendek, dermawan, pemberani,
+
+
+        [pedang] putih yang apabila bertemu besi menembus, / seperti kilat di bawah naungan setiap awan.
+
+
+        Ibnu Hisyam berkata: kami tinggalkan di akhirnya tiga bait yang di dalamnya ia berkata kotor.'
+  - kind: variant
+    folded: true
+    page: 338
+    quran_refs: []
+    text_ar: 'قال ابن هشام فأجابه الحارث بن هشام أخو أبى جهل عمرو بن هشام فقال: القوم [حاشية: في ابن هشام: الله أعلم.] أعلم ما تركت قتالهم / حتى رموا فرسي [حاشية: كذا في الحلبية، وفي ابن هشام: حتى حبوا مهري، وفي السهيليّ، علوا مهري. وقوله في البيت الثالث «يوم مفسد» الّذي في الشواهد يوم مرصد.] بأشقر مزبد وعرفت أنى إن أقاتل واحدا / أقتل ولا ينكى عدوى مشهدي فصددت عنهم والأحبة فيهم / طمعا لهم بعقاب يوم مفسد وقال حسان أيضا: يا حار قد عولت غير معول / عند الهياج وساعة الاحساب إذ تمتطى سرح اليدين نجيبة / مرطى الجراء طويلة الاقراب والقوم خلفك قد تركت قتالهم / ترجو النجاء وليس حين ذهاب ألا عطفت على ابن أمك إذ ثوى / قعص الاسنة ضائع الاسلاب عجل المليك له فأهلك جمعه / بشنار مخزية وسوء عذاب وقال حسان أيضا: لقد علمت قريش يوم بدر / غداة الأسر والقتل الشديد بأنّا حين تشتجر العوالي / حماة الحرب يوم أبى الوليد قتلنا ابني ربيعة يوم سارا / إلينا في مضاعفة الحديد وفر بها حكيم يوم جالت / بنو النجار تخطر كالأسود وولت عند ذاك جموع فهر / وأسلمها الحويرث من بعيد لتمد لاقيتموا ذلا وقتلا / جهيزا نافذا تحت الوريد وكل القوم قد ولوا جميعا / ولم يلووا على الحسب التليد'
+    text:
+      fr: 'Ibn Hishām dit : al-Ḥārith ibn Hishām, le frère d''Abū Jahl ʿAmr ibn Hishām, lui répondit :
+
+
+        Les gens [note de l''édition : chez Ibn Hishām : Allah] savent mieux : je n''ai cessé de les combattre / que lorsqu''ils ont jeté sur mon cheval [note de l''édition : ainsi dans celle d''Alep ; chez Ibn Hishām : « ḥattā ḥabaw muhrī », et chez as-Suhaylī : « ʿalaw muhrī ». Quant à sa parole, au troisième vers, « yawmin mufsid », ce qu''il y a dans les Shawāhid est « yawmin marṣad ».] un [sang] vermeil, écumant.
+
+
+        J''ai su que si je combattais seul, / je serais tué, et que ma présence ne nuirait pas à mon ennemi.
+
+
+        Je me suis donc détourné d''eux, et ceux que j''aime sont parmi eux, / désirant pour eux la punition d''un jour de ruine.
+
+
+        Et Ḥassān dit aussi :
+
+
+        Ô Ḥārith, tu t''es appuyé sur ce qui n''est pas un appui, / dans la mêlée et à l''heure où l''on compte les nobles actes,
+
+
+        quand tu montais une [jument] aux jambes avant libres, de race, / rapide à la course, longue de flancs,
+
+
+        les gens derrière toi, dont tu avais laissé le combat, / espérant te sauver, quand ce n''était pas le temps de partir.
+
+
+        Que n''es-tu revenu vers le fils de ta mère quand il gisait, / percé par les lances, sa dépouille perdue !
+
+
+        Le Souverain s''est hâté pour lui et a fait périr son rassemblement / dans la honte, l''opprobre et le mal du châtiment.
+
+
+        Et Ḥassān dit aussi :
+
+
+        Quraysh a su, le jour de Badr, / au matin de la captivité et de la tuerie violente,
+
+
+        que nous sommes, quand s''entremêlent les lances, / les protecteurs dans la guerre, au jour d''Abū al-Walīd.
+
+
+        Nous avons tué les deux fils de Rabīʿa, le jour où ils marchèrent / vers nous dans le fer redoublé.
+
+
+        Ḥakīm s''enfuit, le jour où tournoyèrent / les Banū an-Najjār, avançant comme des lions.
+
+
+        Alors tournèrent le dos les troupes de Fihr, / et al-Ḥuwayrith les abandonna de loin.
+
+
+        Vous avez rencontré une humiliation et une mort / rapide, pénétrant sous la veine du cou.
+
+
+        Tous ces gens ont tourné le dos, ensemble, / et ne se sont pas retournés vers la noblesse ancienne.'
+      en: 'Ibn Hisham said: al-Harith ibn Hisham, the brother of Abu Jahl ''Amr ibn Hisham, answered him and said:
+
+
+        The people [note from the edition: in Ibn Hisham: Allah] know best: I did not leave fighting them / until they had cast over my horse [note from the edition: so in the Aleppo; in Ibn Hisham: "hatta habaw muhri", and in as-Suhayli: "''alaw muhri". As for his words in the third verse, "yawmin mufsid", what is in the Shawahid is "yawmin marsad".] a foaming red [blood].
+
+
+        I knew that if I fought alone / I would be killed, and my presence would not hurt my enemy.
+
+
+        So I turned from them, with those I love among them, / desiring for them the punishment of a day of ruin.
+
+
+        And Hassan also said:
+
+
+        O Harith, you have relied on what is no reliance / in the fray and at the hour of reckoning noble deeds,
+
+
+        when you rode one free of foreleg, thoroughbred, / swift in running, long of flank,
+
+
+        the people behind you, whom you had left off fighting, / hoping to be saved, when it was not the time for leaving.
+
+
+        Why did you not turn back to your mother''s son when he lay, / pierced by the spearheads, his spoils lost!
+
+
+        The Sovereign made haste with him and destroyed his gathering / with shame, disgrace and evil punishment.
+
+
+        And Hassan also said:
+
+
+        Quraysh have known, on the day of Badr, / on the morning of captivity and fierce slaughter,
+
+
+        that we are, when the lances are entangled, / the protectors in war, on the day of Abu al-Walid.
+
+
+        We killed the two sons of Rabi''a, the day they marched / towards us in doubled iron.
+
+
+        Hakim fled from it, the day there wheeled about / the Banu an-Najjar, advancing like lions.
+
+
+        Then the troops of Fihr turned away, / and al-Huwayrith forsook them from afar.
+
+
+        You have met with humiliation and a death / swift, piercing beneath the vein of the neck.
+
+
+        All the people turned their backs together / and did not look round at their ancient nobility.'
+      id: 'Ibnu Hisyam berkata: al-Harits bin Hisyam, saudara Abu Jahl ''Amr bin Hisyam, menjawabnya dengan berkata:
+
+
+        Kaum itu [catatan edisi: pada Ibnu Hisyam: Allah] lebih mengetahui: aku tidak berhenti memerangi mereka / hingga mereka menimpakan pada kudaku [catatan edisi: demikian dalam naskah Aleppo; pada Ibnu Hisyam: "hatta habau muhri", dan pada as-Suhaili: "''alau muhri". Adapun ucapannya pada bait ketiga "yaumin mufsid", yang ada dalam asy-Syawahid adalah "yaumin marshad".] [darah] merah yang berbuih.
+
+
+        Aku tahu bahwa jika aku berperang sendirian, / aku akan terbunuh dan kehadiranku tidak merugikan musuhku.
+
+
+        Maka aku berpaling dari mereka, sedangkan orang-orang tercinta ada pada mereka, / mengharapkan bagi mereka hukuman pada hari yang merusak.
+
+
+        Dan Hassan juga berkata:
+
+
+        Wahai Harits, engkau telah bersandar pada yang bukan sandaran / dalam pertempuran dan pada saat perhitungan kemuliaan,
+
+
+        ketika engkau menunggangi kuda yang bebas kaki depannya, yang pilihan, / cepat larinya, panjang lambungnya,
+
+
+        sedangkan kaum itu di belakangmu, engkau tinggalkan memerangi mereka, / mengharap selamat, padahal bukan saatnya pergi.
+
+
+        Mengapa engkau tidak berbalik kepada putra ibumu ketika ia terbaring, / tertikam tombak, hilang harta rampasannya!
+
+
+        Sang Raja menyegerakan baginya dan membinasakan kumpulannya / dengan aib yang menghinakan dan azab yang buruk.
+
+
+        Dan Hassan juga berkata:
+
+
+        Sungguh Quraisy telah mengetahui pada hari Badar, / pada pagi penawanan dan pembunuhan yang dahsyat,
+
+
+        bahwa kami, apabila tombak-tombak saling bersilang, / adalah para pelindung perang pada hari Abu al-Walid.
+
+
+        Kami membunuh kedua putra Rabi''ah pada hari keduanya berjalan / kepada kami dalam besi yang berlapis.
+
+
+        Hakim melarikan diri darinya pada hari berputar / Bani an-Najjar, melangkah seperti singa-singa.
+
+
+        Ketika itu berpalinglah pasukan-pasukan Fihr, / dan al-Huwairits menelantarkannya dari jauh.
+
+
+        Kalian telah menjumpai kehinaan dan pembunuhan / yang cepat, menembus di bawah urat leher.
+
+
+        Seluruh kaum itu telah berpaling semuanya / dan tidak menoleh kepada kemuliaan yang lama.'
+  - kind: variant
+    folded: true
+    page: 339
+    quran_refs: []
+    text_ar: 'وقالت هند بنت أثاثة بن عباد بن المطلب ترثى عبيدة بن الحارث بن المطلب: لقد ضمّن الصفراء مجدا وسؤددا / وحلما أصيلا وافر اللب والعقل عبيدة فابكيه لأضياف غربة / وأرملة تهوى لاشعث كالجذل وبكيه للأقوام في كل شتوة / إذا احمر آفاق السماء من المحل وبكيه للأيتام والريح زفزف / وتشبيب قدر طالما أزبدت تغلي فان تصبح النيران قد مات ضوؤها / فقد كان يذكيهن بالحطب الجزل لطارق ليل أو لملتمس القرى / ومستنبح أضحى لديه على رسل وقال الأموي في مغازيه حدثني سعيد بن قطن قال قالت عاتكة بنت عبد المطلب في رؤياها التي رأت وتذكر بدرا: ألمّا تكن رؤياي حقا ويأتكم / بتأويلها فلّ من القوم هارب رأى فأتاكم باليقين الّذي رأى / بعينيه ما تفري السيوف القواضب فقلتم ولم أكذب عليكم وإنما / يكذبني بالصدق من هو كاذب وما جاء إلا رهبة الموت هاربا / حكيم وقد أعيت عليه المذاهب أقامت سيوف الهند دون رءوسكم / وخطية فيها الشبا والتغالب كأنّ حريق النار لمع ظباتها / إذا ما تعاطتها الليوث المشاغب ألا بأبي يوم اللقاء محمدا / إذا عض من عون الحروب الغوارب مري بالسيوف المرهفات نفوسكم / كفاحا كما تمرى السحاب الجنائب فكم بردت أسيافه من مليكة / وزعزع ورد بعد ذلك صالب فما بال قتلى في القليب ومثلهم / لدى ابن أخى أسرى له ما يضارب فكانوا نساء أم أتى لنفوسهم / من الله حين ساق والحين حالب فكيف رأى عند اللقاء محمدا / بنو عمه والحرب فيها التجارب ألم يغشكم ضربا يحار لوقعه / الجبان وتبدو بالنهار الكواكب حلفت لئن عادوا لنصطلينهم / بحارا تردى تجربتها المقانب كأنّ ضياء الشمس لمع ظباتها / لها من شعاع النور قرن وحاجب'
+    text:
+      fr: 'Et Hind bint Uthātha ibn ʿAbbād ibn al-Muṭṭalib dit, pleurant ʿUbayda ibn al-Ḥārith ibn al-Muṭṭalib :
+
+
+        Aṣ-Ṣafrāʾ a renfermé gloire et seigneurie, / une longanimité foncière, une raison abondante :
+
+
+        ʿUbayda. Pleure-le pour les hôtes de l''exil / et pour une veuve qui se penche vers un [enfant] hirsute, pareil à une souche ;
+
+
+        pleure-le pour les gens, à chaque hiver, / quand rougissent de sécheresse les horizons du ciel ;
+
+
+        pleure-le pour les orphelins, quand le vent est violent, / et pour le feu allumé sous une marmite qui souvent écumait et bouillait.
+
+
+        Si la clarté des feux est morte au matin, / c''est lui qui les attisait de gros bois,
+
+
+        pour le visiteur de la nuit, ou pour qui cherche l''hospitalité, / et pour l''égaré qui fait aboyer les chiens, venu chez lui à son aise.
+
+
+        Al-Umawī dit dans ses Maghāzī : Saʿīd ibn Quṭn me rapporta, qui dit : ʿĀtika bint ʿAbd al-Muṭṭalib dit sur la vision qu''elle avait eue, mentionnant Badr :
+
+
+        Ma vision n''était-elle pas vraie, et ne vous en apporte-t-il pas / l''interprétation, un fuyard, débris de ces gens ?
+
+
+        Il a vu, et il vous a apporté la certitude de ce qu''il a vu / de ses yeux : ce que tranchent les sabres affilés.
+
+
+        Vous avez dit (et je n''ai pas menti contre vous, et / ne me traite de menteuse, quand je dis vrai, que celui qui ment) :
+
+
+        Ḥakīm n''est venu, par effroi de la mort, qu''en fuyard, / et les chemins lui ont manqué.
+
+
+        Se sont dressés, devant vos têtes, les sabres de l''Inde / et des lances de Khaṭṭ, avec leurs pointes et leurs embouts,
+
+
+        comme si l''éclat de leurs tranchants était un incendie, / quand s''en saisissent les lions fauteurs de trouble.
+
+
+        Ah, par mon père, Muḥammad, le jour de la rencontre, / quand la guerre reprise mord les garrots !
+
+
+        Avec les sabres affilés il a trait vos âmes, / face à face, comme les vents du sud traient les nuages.
+
+
+        Que de royaumes ses sabres ont refroidis, / et une fièvre tenace a ensuite secoué !
+
+
+        Qu''en est-il des tués dans le puits, et de leurs pareils, / captifs chez le fils de mon frère, sans qu''on l''affronte ?
+
+
+        Étaient-ils des femmes ? ou est-il venu à leurs âmes / d''Allah un trépas qui pousse, et un trépas qui trait ?
+
+
+        Comment les fils de son oncle ont-ils vu Muḥammad / à la rencontre ? Et dans la guerre sont les épreuves.
+
+
+        Ne vous a-t-il pas couverts d''un coup dont la chute / égare le lâche, et où les étoiles paraissent en plein jour ?
+
+
+        J''ai juré que s''ils reviennent, nous les brûlerons / à des mers que font déborder les escadrons,
+
+
+        comme si l''éclat de leurs tranchants était la clarté du soleil, / ayant, du rayon de la lumière, une corne et un sourcil.'
+      en: 'And Hind bint Uthatha ibn ''Abbad ibn al-Muttalib said, mourning ''Ubayda ibn al-Harith ibn al-Muttalib:
+
+
+        As-Safra'' has enclosed glory and lordship, / a deep-rooted forbearance, abundant in mind and reason:
+
+
+        ''Ubayda. Weep for him for the guests of exile / and for a widow who bends to a dishevelled [child] like a tree stump;
+
+
+        weep for him for the people in every winter, / when the horizons of the sky are red from drought;
+
+
+        weep for him for the orphans, when the wind is violent, / and for the fire kindled under a pot that often foamed and boiled.
+
+
+        If the light of the fires has died, / it was he who stoked them with thick wood,
+
+
+        for the visitor by night, or for him who seeks hospitality, / and for the wanderer who makes the dogs bark, come to him at his ease.
+
+
+        Al-Umawi said in his Maghazi: Sa''id ibn Qutn told me, who said: ''Atika bint ''Abd al-Muttalib said about the vision she had seen, mentioning Badr:
+
+
+        Was not my vision true, and does there not bring you / its interpretation a fugitive, a remnant of the people?
+
+
+        He saw, and he brought you the certainty of what he saw / with his eyes: what the sharp swords cut.
+
+
+        You said (and I did not lie against you, and / none calls me a liar when I tell the truth but one who lies):
+
+
+        Hakim did not come but fleeing, in dread of death, / and the roads had failed him.
+
+
+        There rose before your heads the swords of India / and lances of Khatt, with their points and their shafts,
+
+
+        as though the gleam of their edges were a blaze of fire, / when the lions who stir up trouble take hold of them.
+
+
+        Ah, by my father, Muhammad, on the day of meeting, / when war renewed bites the withers!
+
+
+        With the whetted swords he drew milk from your souls, / face to face, as the south winds milk the clouds.
+
+
+        How many a kingdom have his swords cooled, / and a clinging fever shaken thereafter!
+
+
+        What of the slain in the well, and their like, / captives with my brother''s son, with none to strike at him?
+
+
+        Were they women? or did there come to their souls / from Allah a doom that drives and a doom that milks?
+
+
+        How did the sons of his uncle see Muhammad / at the meeting? And in war are the trials.
+
+
+        Did he not cover you with a blow at whose fall / the coward is bewildered, and the stars appear by day?
+
+
+        I have sworn that if they return, we shall burn them / at seas which the squadrons make to overflow,
+
+
+        as though the gleam of their edges were the light of the sun, / having, of the ray of light, a horn and a brow.'
+      id: 'Dan Hindun binti Utsatsah bin ''Abbad bin al-Muththalib berkata, meratapi ''Ubaidah bin al-Harits bin al-Muththalib:
+
+
+        Ash-Shafra'' telah memuat keagungan dan kepemimpinan, / kesabaran yang berakar, melimpah budi dan akalnya:
+
+
+        ''Ubaidah. Tangisilah ia bagi tamu-tamu perantauan / dan bagi janda yang condong kepada [anak] kusut seperti tunggul kayu;
+
+
+        dan tangisilah ia bagi orang-orang pada setiap musim dingin, / apabila ufuk-ufuk langit memerah karena kemarau;
+
+
+        dan tangisilah ia bagi anak-anak yatim ketika angin bertiup kencang, / dan bagi nyala di bawah periuk yang sering berbuih mendidih.
+
+
+        Jika cahaya api-api itu telah mati, / sungguh dialah dahulu yang menyalakannya dengan kayu tebal,
+
+
+        bagi pengetuk malam, atau bagi pencari jamuan, / dan bagi pengembara yang membuat anjing menggonggong, yang tiba di sisinya dengan tenang.
+
+
+        Al-Umawi berkata dalam Maghazinya: Sa''id bin Quthn menceritakan kepadaku, ia berkata: ''Atikah binti ''Abdul Muththalib berkata tentang mimpi yang dilihatnya dan menyebutkan Badar:
+
+
+        Bukankah mimpiku benar, dan datang kepada kalian / dengan takwilnya seorang pelarian, sisa dari kaum itu?
+
+
+        Ia melihat, lalu membawa kepada kalian kepastian dari yang ia lihat / dengan kedua matanya: apa yang dipotong pedang-pedang tajam.
+
+
+        Kalian berkata (dan aku tidak berdusta atas kalian, dan / tidak mendustakanku ketika aku benar selain orang yang berdusta):
+
+
+        Hakim tidak datang kecuali sebagai pelarian karena gentar akan mati, / dan jalan-jalan telah buntu baginya.
+
+
+        Berdirilah di hadapan kepala kalian pedang-pedang India / dan tombak-tombak Khaththi dengan mata dan ujungnya,
+
+
+        seakan-akan kilau matanya adalah nyala api, / apabila dipegang oleh singa-singa yang membuat keributan.
+
+
+        Ah, demi ayahku, Muhammad, pada hari pertemuan, / apabila perang yang berulang menggigit pundak-pundak!
+
+
+        Dengan pedang-pedang yang diasah ia memerah jiwa kalian / berhadapan, sebagaimana angin selatan memerah awan.
+
+
+        Betapa banyak kerajaan yang didinginkan pedang-pedangnya / dan sesudah itu diguncang demam yang melekat!
+
+
+        Bagaimana dengan orang-orang terbunuh di sumur itu, dan yang serupa mereka / menjadi tawanan pada putra saudaraku, tanpa ada yang melawannya?
+
+
+        Apakah mereka perempuan? atau datang kepada jiwa mereka / dari Allah kebinasaan yang menggiring dan kebinasaan yang memerah?
+
+
+        Bagaimana putra-putra pamannya melihat Muhammad / ketika bertemu? Dan dalam perang ada ujian-ujian.
+
+
+        Tidakkah ia meliputi kalian dengan pukulan yang karena jatuhnya / si pengecut bingung, dan bintang-bintang tampak di siang hari?
+
+
+        Aku bersumpah jika mereka kembali, sungguh kami akan membakar mereka / dengan lautan yang diluapkan pasukan-pasukan,
+
+
+        seakan-akan kilau matanya adalah cahaya matahari, / yang memiliki dari pancaran cahaya tanduk dan alis.'
+  - kind: variant
+    folded: true
+    page: 340
+    quran_refs: []
+    text_ar: 'وقالت عاتكة أيضا فيما نقله الأموي: هلاّ صبرتم للنّبيّ محمد / ببدر ومن يغشى الوغى حق صابر ولم ترجعوا عن مرهفات كأنها / حريق بأيدي المؤمنين بواتر ولم تصبروا للبيض حتى أخذتموا / قليلا بأيدي المؤمنين المشاعر ووليتموا نفرا وما البطل الّذي / يقاتل من وقع السلاح بنافر أتاكم بما جاء النبيون قبله / وما ابن أخى البر الصدوق بشاعر سيكفى الّذي ضيعتموا من نبيكم / وينصره الحيان عمرو وعامر وقال طالب بن أبى طالب يمدح رسول الله ﷺ ويرثى أصحاب القليب من قريش الذين قتلوا يومئذ من قومه وهو بعد على دين قومه إذ ذاك: ألا إن عيني أنفذت دمعها سكبا / تبكّى على كعب وما إن ترى كعبا ألا إن كعبا في الحروب تخاذلوا / وأرداهموا ذا الدهر واجترحوا ذنبا وعامر تبكى للملمات غدوة / فيا ليت شعرى هل أرى لهم قربا [حاشية: وأورد ابن هشام بعد هذا البيت: هما أخواي لم يعدا لغيّة … تعد ولن يستام جارهما غصبا] فيا أخوينا عبد شمس ونوفل / فدى لكما لا تبعثوا بيننا حربا ولا تصبحوا من بعدود وألفة / أحاديث فيها كلكم يشتكي النكبا ألم تعلموا ما كان في حرب داحس / وحرب أبى يكسوم إذ ملئوا الشعبا [حاشية: كذا في الأصلين، وفي ابن هشام: وجيش أبى يكسوم إذ ملأ الشعبا.] فلولا دفاع الله لا شيء غيره / لأصبحتموا لا تمنعون لكم سربا فما إن جنينا في قريش عظيمة / سوى أن حمينا خير من وطئ التربا أخا ثقة في النائبات مرزءا / كريما ثناه لا بخيلا ولا ذربا يطيف به العافون يغشون بابه / يؤمون نهرا لا نزورا ولا صربا فو الله لا تنفك نفسي حزينة / تململ حتى تصدقوا الخزرج الضربا'
+    text:
+      fr: 'Et ʿĀtika dit aussi, selon ce qu''a transmis al-Umawī :
+
+
+        Que n''avez-vous été patients envers le prophète Muḥammad / à Badr ! Et qui affronte la mêlée est vraiment patient.
+
+
+        Vous n''êtes pas revenus de [sabres] affilés, pareils / à un incendie, dans les mains des croyants, tranchants,
+
+
+        et vous n''avez pas tenu devant les [sabres] blancs, si bien que vous fûtes pris, / en petit nombre, par les mains des croyants, de guerre.
+
+
+        Vous avez tourné le dos en fuyant ; et le héros / qui combat ne fuit pas devant la chute des armes.
+
+
+        Il vous a apporté ce qu''ont apporté les prophètes avant lui ; / et le fils de mon frère, pieux et véridique, n''est pas un poète.
+
+
+        Suffira à votre prophète, que vous avez délaissé, / et le secourront, les deux clans, ʿAmr et ʿĀmir.
+
+
+        Et Ṭālib ibn Abī Ṭālib dit, faisant l''éloge du Messager d''Allah ﷺ et pleurant ceux du puits, de Quraysh, qui furent tués ce jour-là d''entre son peuple, alors qu''il était encore, à ce moment, sur la religion de son peuple :
+
+
+        Ah, mon œil a épuisé ses larmes, à flots ; / il pleure Kaʿb, et il ne voit plus Kaʿb.
+
+
+        Ah, Kaʿb se sont abandonnés dans les guerres ; / ce temps les a fait périr, et ils ont commis un péché.
+
+
+        Et ʿĀmir, [mon œil] les pleure pour les malheurs, au matin ; / ah, si je savais : leur verrai-je une proximité ? [Note de l''édition : Ibn Hishām a cité après ce vers : tous deux sont mes frères, on n''a jamais compté de bâtardise … à leur charge, et leur voisin ne sera pas lésé de force.]
+
+
+        Ô nos deux frères, ʿAbd Shams et Nawfal, / rançon soit [mon âme] pour vous deux, ne suscitez pas entre nous de guerre,
+
+
+        et ne devenez pas, après l''affection et l''union, / des récits où chacun de vous se plaint du malheur.
+
+
+        Ne savez-vous pas ce qui fut dans la guerre de Dāḥis / et la guerre d''Abū Yaksūm, quand ils remplirent la gorge ? [Note de l''édition : ainsi dans les deux originaux ; chez Ibn Hishām : et l''armée d''Abū Yaksūm, quand elle remplit la gorge.]
+
+
+        Sans la protection d''Allah, et rien d''autre qu''Elle, / vous n''auriez plus défendu, au matin, un seul troupeau.
+
+
+        Nous n''avons commis envers Quraysh rien d''énorme, / sinon que nous avons protégé le meilleur de ceux qui ont foulé la terre,
+
+
+        un homme sûr dans les épreuves, éprouvé, / généreux, dont l''éloge n''est ni avarice ni langue acerbe.
+
+
+        Les solliciteurs l''entourent, assiégeant sa porte ; / ils vont à un fleuve qui n''est ni maigre ni tari.
+
+
+        Par Allah, mon âme ne cessera d''être triste, / agitée, jusqu''à ce que vous frappiez vraiment les Khazraj.'
+      en: 'And ''Atika also said, according to what al-Umawi transmitted:
+
+
+        Why were you not patient towards the prophet Muhammad / at Badr! And he who enters the fray is truly patient.
+
+
+        You did not return from whetted [swords], as though they were / a blaze, in the hands of the believers, cutting,
+
+
+        and you did not hold out before the white [swords], so that you were taken, / few in number, by the warlike hands of the believers.
+
+
+        You turned away in flight; and the hero / who fights does not flee from the fall of weapons.
+
+
+        He brought you what the prophets brought before him; / and my brother''s son, dutiful, truthful, is not a poet.
+
+
+        There will suffice your prophet, whom you abandoned, / and there will help him the two clans, ''Amr and ''Amir.
+
+
+        And Talib ibn Abi Talib said, praising the Messenger of Allah ﷺ and mourning those of the well, of Quraysh, who were killed that day from his people, while he was still, at that time, on the religion of his people:
+
+
+        Ah, my eye has spent its tears in streams; / it weeps for Ka''b, and it no longer sees Ka''b.
+
+
+        Ah, Ka''b forsook one another in the wars; / this time destroyed them, and they committed a sin.
+
+
+        And ''Amir, it weeps for them, for misfortunes, in the morning; / ah, would that I knew: shall I see for them a nearness? [Note from the edition: Ibn Hisham cited after this verse: they are both my brothers, no bastardy was ever counted ... against them, and their neighbour will not be wronged by force.]
+
+
+        O our two brothers, ''Abd Shams and Nawfal, / may [my soul] be ransom for you, do not stir up war between us,
+
+
+        and do not become, after affection and union, / tales in which each of you complains of misfortune.
+
+
+        Do you not know what there was in the war of Dahis / and the war of Abu Yaksum, when they filled the ravine? [Note from the edition: so in the two originals; in Ibn Hisham: and the army of Abu Yaksum, when it filled the ravine.]
+
+
+        Were it not for Allah''s protection, nothing but it, / you would in the morning not have defended a single herd.
+
+
+        We have committed against Quraysh nothing grave / but that we protected the best of those who have trodden the earth,
+
+
+        a man to be trusted in calamities, much tried, / generous, whose praise is neither avarice nor a sharp tongue.
+
+
+        Those who seek favour go round him, thronging his door; / they make for a river neither scant nor dried up.
+
+
+        By Allah, my soul will not cease to be sad, / restless, until you truly strike the Khazraj.'
+      id: 'Dan ''Atikah juga berkata, menurut yang dinukil al-Umawi:
+
+
+        Mengapa kalian tidak bersabar terhadap Nabi Muhammad / di Badar! Dan siapa yang memasuki pertempuran sungguh orang yang sabar.
+
+
+        Kalian tidak kembali dari [pedang] yang diasah, seakan-akan / nyala api di tangan orang-orang beriman, yang tajam,
+
+
+        dan kalian tidak bertahan terhadap [pedang] putih hingga kalian diambil, / sedikit jumlahnya, oleh tangan orang-orang beriman yang garang.
+
+
+        Kalian berpaling melarikan diri; dan pahlawan / yang berperang tidak lari dari jatuhnya senjata.
+
+
+        Ia membawa kepada kalian apa yang dibawa para nabi sebelumnya; / dan putra saudaraku yang berbakti lagi jujur bukanlah penyair.
+
+
+        Akan mencukupi nabi kalian yang kalian sia-siakan / dan menolongnya kedua kampung, ''Amr dan ''Amir.
+
+
+        Dan Thalib bin Abi Thalib berkata, memuji Rasulullah ﷺ dan meratapi orang-orang sumur itu dari Quraisy yang terbunuh hari itu dari kaumnya, sedangkan ia ketika itu masih di atas agama kaumnya:
+
+
+        Ah, mataku telah menghabiskan air matanya bercucuran; / ia menangisi Ka''b, dan tidak lagi melihat Ka''b.
+
+
+        Ah, Ka''b saling menelantarkan dalam peperangan; / masa ini membinasakan mereka, dan mereka melakukan dosa.
+
+
+        Dan ''Amir, ia menangisi mereka karena musibah pada pagi hari; / andai saja kutahu: akankah kulihat kedekatan mereka? [Catatan edisi: Ibnu Hisyam mengutip sesudah bait ini: keduanya saudaraku, tidak pernah dihitung sebagai anak zina ... dan tetangga keduanya tidak akan dizalimi dengan paksa.]
+
+
+        Wahai kedua saudara kami, ''Abdu Syams dan Naufal, / tebusan [jiwaku] bagi kalian, janganlah membangkitkan perang di antara kita,
+
+
+        dan janganlah kalian, sesudah kasih dan keakraban, menjadi / cerita-cerita yang di dalamnya masing-masing kalian mengeluhkan bencana.
+
+
+        Tidakkah kalian tahu apa yang terjadi pada perang Dahis / dan perang Abu Yaksum ketika mereka memenuhi lembah? [Catatan edisi: demikian dalam kedua naskah asli; pada Ibnu Hisyam: dan pasukan Abu Yaksum ketika memenuhi lembah.]
+
+
+        Kalau bukan karena pembelaan Allah, tiada yang lain, / sungguh kalian pada pagi harinya tidak dapat melindungi satu kawanan pun.
+
+
+        Kami tidak melakukan sesuatu yang besar terhadap Quraisy / selain bahwa kami melindungi sebaik-baik yang menginjak tanah,
+
+
+        orang yang tepercaya dalam bencana, banyak ditimpa cobaan, / dermawan, yang pujiannya bukan kikir dan bukan tajam lidah.
+
+
+        Para peminta mengelilinginya, memadati pintunya; / mereka menuju sungai yang tidak sedikit dan tidak kering.
+
+
+        Demi Allah, jiwaku tidak henti bersedih, / gelisah, hingga kalian sungguh-sungguh menebas Khazraj.'
+  - kind: text
+    folded: false
+    page: 341
+    quran_refs: []
+    text_ar: '§فصل§ وقد ذكر ابن إسحاق اشعارا من جهة المشركين قوية الصنعة يرثون بها قتلاهم يوم بدر فمن ذلك قول ضرار بن الخطاب بن مرداس أخى بنى محارب بن فهر وقد أسلم بعد ذلك، والسهيليّ في روضه يتكلم على أشعار من أسلم منهم بعد ذلك:'
+    text:
+      fr: '§Section§
+
+
+        Ibn Isḥāq a mentionné des vers, du côté des associateurs, d''un art puissant, où ils pleurent leurs tués du jour de Badr. De ceux-là est la parole de Ḍirār ibn al-Khaṭṭāb ibn Mirdās, des Banū Muḥārib ibn Fihr, qui embrassa l''islam après cela, et as-Suhaylī, dans son Rawḍ, parle des vers de ceux d''entre eux qui embrassèrent l''islam après cela :'
+      en: '§Section§
+
+
+        Ibn Ishaq mentioned verses from the side of the idolaters, strong in craft, in which they mourn their slain on the day of Badr. Among them is the saying of Dirar ibn al-Khattab ibn Mirdas, of the Banu Muharib ibn Fihr, who embraced Islam after that, and as-Suhayli, in his Rawd, speaks of the verses of those of them who embraced Islam after that:'
+      id: '§Pasal§
+
+
+        Ibnu Ishaq menyebutkan syair-syair dari pihak kaum musyrikin, yang kuat gubahannya, yang dengannya mereka meratapi orang-orang mereka yang terbunuh pada hari Badar. Di antaranya ucapan Dhirar bin al-Khaththab bin Mirdas, dari Bani Muharib bin Fihr, yang masuk Islam sesudah itu, dan as-Suhaili dalam ar-Raudh-nya berbicara tentang syair orang-orang di antara mereka yang masuk Islam sesudah itu:'
+  - kind: variant
+    folded: true
+    page: 341
+    quran_refs: []
+    text_ar: 'عجبت لفخر الأوس والحين دائر / عليهم غدا والدهر فيه بصائر وفخر بنى النجار إن كان معشر / أصيبوا ببدر كلهم ثمّ صائر فان تك قتلى غودرت من رجالنا / فانّا رجالا بعدهم سنغادر وتردى بنا الجرد العناجيج وسطكم / بنى الأوس حتى يشفى النفس ثائر ووسط بنى النجار سوف نكرها / لها بالقنا والدار عين زوافر فنترك صرعى تعصب الطير حولهم / وليس لهم إلا الأماني ناصر وتبكيهم من أرض يثرب نسوة / لهنّ بها ليل عن النوم ساهر وذلك أنا لا تزال سيوفنا / بهنّ دم ممن يحار بن مائر فان تظفروا في يوم بدر فإنما / بأحمد أمسى جدكم وهو ظاهر وبالنفر الأخيار هم أولياؤه / يحامون في اللأواء والموت حاضر يعد أبو بكر وحمزة فيهم / ويدعى عليّ وسط من أنت ذاكر أولئك لا من نتّجت من ديارها / بنو الأوس والنجار حين تفاخر ولكن أبوهم من لؤيّ بن غالب / إذا عدت الأنساب كعب وعامر هم الطاعنون الخيل في كل معرك / غداة الهياج الأطيبون الأكابر فأجابه كعب بن مالك بقصيدته التي أسلفناها وهي قوله: عجبت لأمر الله والله قادر / على ما أراد ليس لله قاهر'
+    text:
+      fr: 'Je m''étonne de la gloriole des Aws, alors que le trépas tourne / vers eux, demain ; et dans le temps il y a des enseignements,
+
+
+        et de la gloriole des Banū an-Najjār, parce qu''un groupe / fut frappé à Badr, tous, et y reste.
+
+
+        Si des tués, d''entre nos hommes, ont été laissés, / nous laisserons, nous, après eux, des hommes.
+
+
+        Les chevaux à poil ras, de race, nous porteront au milieu de vous, / Banū al-Aws, jusqu''à ce que qui se venge guérisse son âme.
+
+
+        Et au milieu des Banū an-Najjār nous les ferons charger ; / ils auront, avec les lances et ceux qui portent les cottes, à souffler.
+
+
+        Nous laisserons des abattus qu''entourent les oiseaux, / sans autre secours pour eux que les souhaits.
+
+
+        Les pleureront, de la terre de Yathrib, des femmes / qui ont là des nuits veillées, sans sommeil.
+
+
+        C''est que nos sabres ne cessent / de ruisseler du sang de ceux qu''ils combattent.
+
+
+        Si vous avez triomphé le jour de Badr, ce n''est / que par Aḥmad que votre fortune est devenue victorieuse,
+
+
+        et par le groupe d''élite que sont ses proches, / qui protègent dans l''adversité, quand la mort est présente :
+
+
+        Abū Bakr et Ḥamza sont comptés parmi eux, / et l''on appelle ʿAlī au milieu de ceux que tu mentionnes.
+
+
+        Ceux-là, et non celle dont les demeures ont enfanté / les Banū al-Aws et an-Najjār, quand elle se glorifie ;
+
+
+        mais leur père est de Luʾayy ibn Ghālib, / quand on dénombre les lignages, Kaʿb et ʿĀmir.
+
+
+        Ce sont eux qui percent les chevaux dans chaque mêlée, / au matin du combat, les meilleurs, les plus grands.
+
+
+        Kaʿb ibn Mālik lui répondit par son poème que nous avons cité plus haut, et qui est : Je m''émerveille de l''ordre d''Allah, et Allah est puissant / sur ce qu''Il veut ; nul ne contraint Allah.'
+      en: 'I wonder at the boasting of the Aws, when doom is turning / upon them tomorrow, and in time there are lessons,
+
+
+        and at the boasting of the Banu an-Najjar, because a company / were struck down at Badr, all of them, and stay there.
+
+
+        If slain men of ours have been left behind, / we shall, after them, leave men behind.
+
+
+        The short-haired thoroughbreds will bear us into your midst, / Banu al-Aws, until an avenger heals his soul.
+
+
+        And in the midst of the Banu an-Najjar we shall make them charge; / they will pant with the lances and the wearers of mail.
+
+
+        We shall leave men struck down, whom the birds surround, / with no helper for them but wishes.
+
+
+        There will weep for them, from the land of Yathrib, women / who have there nights awake, without sleep.
+
+
+        That is because our swords do not cease / to run with blood of those they fight.
+
+
+        If you triumphed on the day of Badr, it is only / through Ahmad that your fortune came to prevail,
+
+
+        and through the chosen band who are his kin, / who protect in hardship when death is present:
+
+
+        Abu Bakr and Hamza are counted among them, / and ''Ali is called in the midst of those you mention.
+
+
+        Those, and not she from whose dwellings were born / the Banu al-Aws and an-Najjar, when she boasts;
+
+
+        but their father is of Lu''ayy ibn Ghalib, / when lineages are counted, Ka''b and ''Amir.
+
+
+        It is they who pierce the horses in every fray, / on the morning of battle, the best, the greatest.
+
+
+        Ka''b ibn Malik answered him with his poem that we have cited above, which is his saying: I marvel at the order of Allah, and Allah is able / to do what He wills; there is none who overpowers Allah.'
+      id: 'Aku heran akan kesombongan Aus, padahal kebinasaan berputar / atas mereka esok, dan pada masa terdapat pelajaran-pelajaran,
+
+
+        dan akan kesombongan Bani an-Najjar, karena suatu golongan / ditimpa di Badar, semuanya, dan menetap di sana.
+
+
+        Jika orang-orang terbunuh dari laki-laki kami ditinggalkan, / maka sesudah mereka kami pun akan meninggalkan orang-orang.
+
+
+        Kuda-kuda pilihan yang berbulu pendek akan membawa kami ke tengah kalian, / Bani al-Aus, hingga penuntut balas menyembuhkan jiwanya.
+
+
+        Dan di tengah Bani an-Najjar akan kami serbukan ia; / ia terengah-engah dengan tombak dan para pemakai zirah.
+
+
+        Kami akan meninggalkan orang-orang terkapar yang dikelilingi burung-burung, / dan mereka tidak memiliki penolong selain angan-angan.
+
+
+        Akan menangisi mereka dari negeri Yatsrib para perempuan / yang di sana malam-malamnya berjaga tanpa tidur.
+
+
+        Itu karena pedang-pedang kami tidak henti / mengalirkan darah orang yang diperanginya.
+
+
+        Jika kalian menang pada hari Badar, sesungguhnya hanya / dengan Ahmadlah nasib kalian menjadi menang,
+
+
+        dan dengan sekelompok orang pilihan, mereka para kerabatnya, / yang melindungi dalam kesulitan ketika maut hadir:
+
+
+        Abu Bakar dan Hamzah dihitung di antara mereka, / dan ''Ali dipanggil di tengah orang-orang yang engkau sebut.
+
+
+        Mereka itulah, bukan perempuan yang dari rumah-rumahnya lahir / Bani al-Aus dan an-Najjar ketika ia berbangga;
+
+
+        tetapi ayah mereka dari Lu''ai bin Ghalib, / apabila nasab-nasab dihitung, Ka''b dan ''Amir.
+
+
+        Merekalah yang menikam kuda-kuda dalam setiap pertempuran, / pada pagi peperangan, yang terbaik, yang terbesar.
+
+
+        Ka''b bin Malik menjawabnya dengan kasidahnya yang telah kami kutip, yaitu ucapannya: Aku takjub akan perintah Allah, dan Allah Mahakuasa / atas apa yang Dia kehendaki; tiada yang memaksa Allah.'
+  - kind: text
+    folded: false
+    page: 341
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: وقال أبو بكر واسمه شداد بن الأسود بن شعوب. قلت: وقد ذكر البخاري أنه خلف على امرأة أبى بكر الصديق حين طلقها الصديق وذلك لما حرم الله المشركات على المسلمين واسمها أم بكر: تحيى بالسلامة أم بكر / وهل لي بعد قومي من سلام فماذا بالقليب قليب بدر / من القينات والشرب الكرام وماذا بالقليب قليب بدر / من الشيزى تكلل بالسنام وكم لك بالطوي طوى بدر / من الحومات والنعم المسام وكم لك بالطوي طوى بدر / من الغايات والدسع العظام وأصحاب الكريم أبى على / أخى الكأس الكريمة والندام وانك لو رأيت أبا عقيل / وأصحاب الثنية من نعام إذا لظللت من وجد عليهم / كأم السقب جائلة المرام يخبرنا الرسول لسوف نحيا / وكيف حياة أصداء وهام'
+    text:
+      fr: 'Ibn Isḥāq dit : et Abū Bakr, dont le nom est Shaddād ibn al-Aswad ibn Shaʿūb, dit, et je dis : al-Bukhārī a mentionné qu''il épousa après lui la femme d''Abū Bakr aṣ-Ṣiddīq, quand aṣ-Ṣiddīq l''eut répudiée, lorsque Allah interdit les associatrices aux musulmans, et son nom était Umm Bakr :
+
+
+        Umm Bakr me salue de paix. / Y a-t-il pour moi, après mon peuple, une paix ?
+
+
+        Qu''y a-t-il au puits, au puits de Badr, / de chanteuses et de nobles buveurs !
+
+
+        Et qu''y a-t-il au puits, au puits de Badr, / de plats de shīzā couronnés de bosses de chameaux !
+
+
+        Que de choses à toi, au puits maçonné, le puits de Badr : / des troupeaux et des bêtes menées au pâturage !
+
+
+        Que de choses à toi, au puits maçonné, le puits de Badr : / des hauts faits et des dons immenses,
+
+
+        et les compagnons du noble Abū ʿAlī, / le frère de la noble coupe, le convive !
+
+
+        Si tu avais vu Abū ʿAqīl / et les compagnons du col de Naʿām,
+
+
+        tu serais restée, de chagrin pour eux, / comme la mère d''un chamelon, errante en sa quête.
+
+
+        Le Messager nous informe que nous vivrons : / et comment vivraient des hiboux et des crânes ?'
+      en: 'Ibn Ishaq said: and Abu Bakr, whose name is Shaddad ibn al-Aswad ibn Sha''ub, said, and I say: al-Bukhari mentioned that he married after him the wife of Abu Bakr as-Siddiq, when as-Siddiq had divorced her, when Allah forbade idolatresses to the Muslims, and her name was Umm Bakr:
+
+
+        Umm Bakr greets me with peace. / Is there for me, after my people, any peace?
+
+
+        What is there in the well, the well of Badr, / of singing girls and noble drinkers!
+
+
+        And what is there in the well, the well of Badr, / of bowls of shiza wood crowned with camel humps!
+
+
+        How much you have in the lined well, the well of Badr, / of herds and of beasts sent to pasture!
+
+
+        How much you have in the lined well, the well of Badr, / of great aims and immense gifts,
+
+
+        and the companions of the noble Abu ''Ali, / the brother of the noble cup, the drinking companion!
+
+
+        Had you seen Abu ''Aqil / and the companions of the pass of Na''am,
+
+
+        you would have stayed, from grief for them, / like the mother of a camel calf, roaming in her quest.
+
+
+        The Messenger tells us that we shall live: / and how is the life of owls and skulls?'
+      id: 'Ibnu Ishaq berkata: dan Abu Bakr, yang namanya Syaddad bin al-Aswad bin Sya''ub, berkata, dan aku berkata: al-Bukhari menyebutkan bahwa ia menikahi sesudahnya istri Abu Bakr ash-Shiddiq, ketika ash-Shiddiq menceraikannya, ketika Allah mengharamkan perempuan-perempuan musyrik atas kaum muslimin, dan namanya Umm Bakr:
+
+
+        Umm Bakr menyalamiku dengan keselamatan. / Adakah bagiku, sesudah kaumku, keselamatan?
+
+
+        Apa yang ada di dalam sumur, sumur Badar, / berupa biduanita dan para peminum yang mulia!
+
+
+        Dan apa yang ada di dalam sumur, sumur Badar, / berupa mangkuk kayu syiza bermahkota punuk unta!
+
+
+        Betapa banyak milikmu di sumur berdinding, sumur Badar, / berupa kawanan dan ternak yang digembalakan!
+
+
+        Betapa banyak milikmu di sumur berdinding, sumur Badar, / berupa cita-cita luhur dan pemberian yang besar,
+
+
+        dan sahabat-sahabat Abu ''Ali yang mulia, / saudara gelas yang mulia, sang teman minum!
+
+
+        Seandainya engkau melihat Abu ''Aqil / dan sahabat-sahabat celah Na''am,
+
+
+        niscaya engkau, karena duka atas mereka, / seperti induk anak unta yang berkelana mencari.
+
+
+        Rasul mengabarkan kepada kita bahwa kita akan hidup: / dan bagaimana hidupnya burung hantu dan tengkorak?'
+  - kind: text
+    folded: false
+    page: 342
+    quran_refs: []
+    text_ar: 'قلت وقد أورد البخاري بعضها في صحيحه ليعرف به حال قائلها. قال ابن إسحاق وقال أمية بن أبى الصلت يرثى من قتل من قريش يوم بدر:'
+    text:
+      fr: 'Je dis : al-Bukhārī en a cité une partie dans son Ṣaḥīḥ, pour faire connaître par là l''état de celui qui l''a dit. Ibn Isḥāq dit : et Umayya ibn Abī aṣ-Ṣalt dit, pleurant ceux de Quraysh qui furent tués le jour de Badr :'
+      en: 'I say: al-Bukhari cited some of it in his Sahih, to make known by it the state of the one who said it. Ibn Ishaq said: and Umayya ibn Abi as-Salt said, mourning those of Quraysh who were killed on the day of Badr:'
+      id: 'Aku berkata: al-Bukhari mengemukakan sebagiannya dalam Shahihnya, agar dengannya diketahui keadaan orang yang mengucapkannya. Ibnu Ishaq berkata: dan Umayyah bin Abi ash-Shalt berkata, meratapi orang-orang Quraisy yang terbunuh pada hari Badar:'
+  - kind: variant
+    folded: true
+    page: 342
+    quran_refs: []
+    text_ar: ألاّ بكيت على الكرام / بنى الكرام أولى الممادح كبكا الحمام على فروع / الأيك في الغصن الجوانح يبكين حرا مستكينات / يرحن مع الروائح أمثالهن الباكيات / المعولات من النوائح من يبكهم يبكى على / حزن ويصدق كل مادح ماذا ببدر والعقنقل / من مرازبة جحاجح فمدافع البرقين / فالحنان من طرف الاواشح شمط وشبان بها / ليل مغاوير وحاوح ألاّ ترون لما أرى / ولقد أبان لكل لامح أن قد تغير بطن مكة / فهى موحشة الأباطح من كل بطريق لبطريق / نقى الود واضح دعموص أبواب الملوك / وجائب للخرق فاتح ومن السراطمة الخلاجمة / الملاوثة المناجح القائلين الفاعلين / الآمرين بكل صالح المطعمين الشحم فو / ق الخبز شحما كالانافح نقل الجفان مع الجفان / إلى جفان كالمناضح ليست بأصفار لمن / يعفو ولا رح رحارح للضيف ثم الضيف / بعد الضيف والبسط السلاطح وهب المئين من المئين / إلى المئين من اللواقح سوق المؤبل للمؤبل / صادرات عن بلادح لكرامهم فوق الكرام / مزية وزن الرواجح كمثاقل الأرطال بالقسطاس / بالأيدي الموانح خذلتهموا فئة وهم / يحمون عورات الفضائح الضاربين التقدمية / بالمهندة الصفائح ولقد عناني صوتهم / من بين مستسق وصائح لله در بنى علي / أيّم منهم وناكح إن لم يغيروا غارة / شعواء تحجر كل نابح بالمقربات المبعدات / الطامحات مع الطوامح مردا على جرد إلى / أسد مكالبة كوالح ويلاق قرن قرنه / مشى المصافح للمصافح بزهاء ألف ثم ألف / بين ذي بدن ورامح
+    text:
+      fr: 'Que n''as-tu pleuré sur les nobles, / fils des nobles, dignes d''éloges,
+
+
+        comme pleurent les pigeons sur les branches / du bocage, dans le rameau incliné !
+
+
+        Ils pleurent, brûlants, soumis, / rentrant avec ceux qui rentrent le soir.
+
+
+        Pareilles à eux sont celles qui pleurent, / qui crient, d''entre les pleureuses.
+
+
+        Qui les pleure pleure sur / une tristesse, et tout panégyriste dit vrai.
+
+
+        Qu''y a-t-il à Badr et à al-ʿAqanqal, / de chefs, de seigneurs magnanimes,
+
+
+        et aux pentes d''al-Barqayn, / et à al-Ḥannān, du côté d''al-Awāshiḥ,
+
+
+        grisonnants et jeunes, là, / princes, auteurs de raids, courageux !
+
+
+        Ne voyez-vous pas ce que je vois ? / Et cela est clair à quiconque regarde :
+
+
+        le creux de La Mecque a changé, / et ses vallées sont désertées
+
+
+        de tout patrice, fils de patrice, / au teint pur, éclatant,
+
+
+        habitué des portes des rois, / qui traverse le désert et l''ouvre ;
+
+
+        et des hommes grands, robustes, / à qui l''on recourt, qui réussissent,
+
+
+        qui disent, qui font, / qui ordonnent tout ce qui est bon,
+
+
+        qui nourrissent de graisse, sur / le pain, une graisse comme la présure,
+
+
+        qui déplacent les écuelles vers les écuelles, / vers des écuelles comme des bassins,
+
+
+        qui ne sont pas vides, pour qui / demande, ni larges et plates,
+
+
+        pour l''hôte, puis l''hôte, / après l''hôte, et les tapis étendus ;
+
+
+        qui donnent les centaines d''entre les centaines, / jusqu''aux centaines, de chamelles pleines,
+
+
+        poussant les troupeaux vers les troupeaux, / qui reviennent de Balādiḥ.
+
+
+        Leurs nobles ont, sur les nobles, / l''avantage de ce qui pèse le plus,
+
+
+        comme pèsent les livres / à la balance, dans des mains qui donnent.
+
+
+        Une troupe les a abandonnés, alors qu''eux / protègent les côtés exposés aux hontes,
+
+
+        qui frappent l''avant-garde / de sabres indiens, aux larges lames.
+
+
+        Leur voix m''a affligé, / entre qui demande à boire et qui crie.
+
+
+        À Allah la bonté des Banū ʿAlī, / de l''homme sans épouse, d''entre eux, et du marié,
+
+
+        s''ils ne lancent pas un raid / épars, qui fasse se terrer tout ce qui aboie,
+
+
+        avec des [juments] tenues près, qui vont loin, / aux fiers regards, avec les fières,
+
+
+        [montées de] jeunes imberbes, sur des [chevaux] à poil ras, vers / des lions acharnés, au rictus,
+
+
+        et que chaque pair rencontre son pair, / comme marche vers qui lui serre la main celui qui la serre,
+
+
+        avec un millier, puis un millier, / entre qui porte la cuirasse et qui porte la lance !'
+      en: 'Why have you not wept for the noble, / sons of the noble, worthy of praise,
+
+
+        as doves weep on the boughs / of the thicket, on the bending branch!
+
+
+        They weep, burning, submissive, / returning with those that return at evening.
+
+
+        Like them are the women who weep, / who wail, among the mourners.
+
+
+        Whoever weeps for them weeps over / a sorrow, and every eulogist speaks the truth.
+
+
+        What is there at Badr and al-''Aqanqal / of chiefs, of magnanimous lords,
+
+
+        and on the slopes of al-Barqayn, / and al-Hannan, on the side of al-Awashih,
+
+
+        grey-haired and young men, there, / princes, raiders, courageous!
+
+
+        Do you not see what I see? / And it is clear to all who look:
+
+
+        that the hollow of Mecca has changed, / and its valleys are deserted
+
+
+        by every patrician, son of a patrician, / of pure complexion, bright,
+
+
+        a frequenter of the gates of kings, / who crosses the desert and opens it;
+
+
+        and by tall, sturdy men, / to whom one turns, who succeed,
+
+
+        who say, who do, / who bid all that is good,
+
+
+        who feed with fat, over / the bread, fat like rennet,
+
+
+        who move the dishes to the dishes, / to dishes like basins,
+
+
+        that are not empty for him / who asks, nor broad and shallow,
+
+
+        for the guest, then the guest / after the guest, and the carpets spread;
+
+
+        who give the hundreds from the hundreds / to the hundreds, of pregnant camels,
+
+
+        driving the herds to the herds, / returning from Baladih.
+
+
+        Their noble ones have over the noble / the advantage of what weighs most,
+
+
+        as pounds weigh / in the balance, in hands that give.
+
+
+        A troop forsook them, when they / protect the sides exposed to disgrace,
+
+
+        who strike the vanguard / with Indian swords, broad of blade.
+
+
+        Their voice has distressed me, / between one asking for drink and one crying out.
+
+
+        To Allah the goodness of the Banu ''Ali, / of the unwed among them and the wed,
+
+
+        if they do not launch a raid / widespread, that sends all that barks into its hole,
+
+
+        with [mares] kept near, that go far, / proud of glance, with the proud ones,
+
+
+        [ridden by] beardless youths, on short-haired [horses], towards / lions fierce and snarling,
+
+
+        and let each match meet his match, / as one who shakes hands walks to one who shakes hands,
+
+
+        with about a thousand, then a thousand, / between wearers of mail and bearers of lances!'
+      id: 'Mengapa engkau tidak menangisi orang-orang mulia, / anak-anak orang mulia, yang layak dipuji,
+
+
+        seperti tangis merpati di atas dahan-dahan / rimbun, di ranting yang condong!
+
+
+        Mereka menangis, terbakar, tunduk, / pulang bersama yang pulang petang hari.
+
+
+        Serupa mereka para perempuan yang menangis, / yang meraung dari para peratap.
+
+
+        Siapa menangisi mereka, ia menangisi / suatu kesedihan, dan setiap pemuji berkata benar.
+
+
+        Apa yang ada di Badar dan al-''Aqanqal / dari para pemimpin, para tuan yang mulia,
+
+
+        dan di lereng-lereng al-Barqain, / dan al-Hannan dari sisi al-Awasyih,
+
+
+        orang beruban dan para pemuda di sana, / raja-raja, para penyerang, pemberani!
+
+
+        Tidakkah kalian melihat apa yang kulihat? / Dan sungguh jelas bagi setiap yang memandang:
+
+
+        bahwa lembah Makkah telah berubah, / dan dataran-datarannya sunyi
+
+
+        dari setiap bangsawan, putra bangsawan, / bersih warna kulitnya, bersinar,
+
+
+        yang biasa di pintu-pintu raja, / yang mengarungi padang dan membukanya;
+
+
+        dan dari orang-orang yang tinggi, kekar, / tempat orang berlindung, yang berhasil,
+
+
+        yang berkata, yang berbuat, / yang menyuruh kepada setiap kebaikan,
+
+
+        yang memberi makan lemak di atas / roti, lemak seperti rennet,
+
+
+        yang memindahkan mangkuk ke mangkuk, / ke mangkuk-mangkuk seperti kolam,
+
+
+        yang tidak kosong bagi yang / meminta, dan tidak lebar lagi dangkal,
+
+
+        untuk tamu, kemudian tamu / sesudah tamu, dan hamparan yang terbentang;
+
+
+        yang memberi ratusan dari ratusan / kepada ratusan, dari unta-unta bunting,
+
+
+        menggiring kawanan kepada kawanan, / yang kembali dari Baladih.
+
+
+        Orang mulia mereka di atas orang mulia / memiliki kelebihan bobot yang lebih berat,
+
+
+        seperti beratnya kati-kati / pada timbangan, di tangan-tangan yang memberi.
+
+
+        Suatu golongan menelantarkan mereka, padahal mereka / melindungi sisi-sisi yang rawan aib,
+
+
+        yang menebas barisan depan / dengan pedang-pedang India yang lebar.
+
+
+        Suara mereka menyusahkanku, / antara yang meminta minum dan yang berteriak.
+
+
+        Milik Allah kebaikan Bani ''Ali, / yang tidak beristri dari mereka dan yang menikah,
+
+
+        jika mereka tidak melancarkan serangan / yang tersebar, yang membuat setiap penggonggong masuk liang,
+
+
+        dengan [kuda] yang ditambat dekat, yang pergi jauh, / yang tinggi pandangannya, bersama yang tinggi,
+
+
+        [ditunggangi] pemuda belum berjanggut di atas [kuda] berbulu pendek menuju / singa-singa yang ganas dan menyeringai,
+
+
+        dan biarlah setiap lawan bertemu lawannya, / seperti berjalannya penjabat tangan kepada penjabat tangan,
+
+
+        dengan sekitar seribu, kemudian seribu, / antara pemakai zirah dan pembawa tombak!'
+  - kind: text
+    folded: false
+    page: 343
+    quran_refs: []
+    text_ar: 'قال ابن هشام: تركنا منها بيتين نال فيهما من أصحاب رسول الله ﷺ [حاشية: يوجد في بعض هذه القصائد اختلاف وتحريف اعتمدنا في تصحيحه على ابن هشام والخشنيّ.] قلت: هذا شعر المخذول المعكوس المنكوس الّذي حمله كثرة جهله وقلة عقله على أن مدح المشركين وذم المؤمنين واستوحش بمكة من أبى جهل بن هشام وأضرابه من الكفرة اللئام والجهلة الطغام ولم يستوحش بها من عبد الله ورسوله وحبيبه وخليله فخر البشر ومن وجهه أنور من القمر ذي العلم الا كمل والعقل الاشمل ومن صاحبه الصديق المبادر إلى التصديق والسابق إلى الخيرات وفعل المكرمات وبذل الألوف والمئات في طاعة رب الأرض والسموات، وكذلك بقية أصحابه الغر الكرام الذين هاجروا من دار الكفر والجهل إلى دار العلم والإسلام رضى الله عن جميعهم ما اختلط الضياء والظلام، وما تعاقبت الليالي والأيام. وقد تركنا أشعارا كثيرة أوردها ابن إسحاق رحمه الله خوف الاطالة وخشية الملالة وفيما أوردنا كفاية والله الحمد والمنة.'
+    text:
+      fr: 'Ibn Hishām dit : nous en avons laissé deux vers, où il s''en prenait aux compagnons du Messager d''Allah ﷺ [note de l''édition : il y a dans certaines de ces odes des divergences et des altérations, que nous avons corrigées en nous appuyant sur Ibn Hishām et al-Khushanī]. Je dis : ce sont les vers de l''abandonné, du renversé, du retourné, que sa grande ignorance et son peu de raison portèrent à louer les associateurs et à blâmer les croyants. Il sentit la solitude à La Mecque sans Abū Jahl ibn Hishām et ses pareils, des mécréants vils et des ignorants de bas étage, et il ne la sentit pas sans le serviteur d''Allah, Son Messager, Son aimé et Son ami intime, la fierté des humains, celui dont le visage est plus lumineux que la lune, à la science la plus parfaite et à la raison la plus complète, ni sans son compagnon aṣ-Ṣiddīq, le prompt à croire, le premier aux bonnes œuvres, aux nobles actions et à la dépense des milliers et des centaines dans l''obéissance au Seigneur de la terre et des cieux, et de même le reste de ses compagnons, éclatants et nobles, qui émigrèrent de la demeure de la mécréance et de l''ignorance à la demeure de la science et de l''islam, qu''Allah les agrée tous, tant que se mêleront la lumière et les ténèbres et que se succéderont les nuits et les jours. Nous avons laissé beaucoup de vers qu''a cités Ibn Isḥāq, qu''Allah lui fasse miséricorde, de peur d''être long et par crainte de lasser. Ce que nous avons cité suffit, et à Allah la louange et le bienfait.'
+      en: 'Ibn Hisham said: we have left out of it two lines in which he attacked the companions of the Messenger of Allah ﷺ [note from the edition: there are in some of these odes differences and corruptions, which we have relied on Ibn Hisham and al-Khushani to correct]. I say: this is the verse of the forsaken, the overturned, the upended one, whom his great ignorance and small reason led to praise the idolaters and blame the believers. He felt lonely in Mecca without Abu Jahl ibn Hisham and his like, of the base unbelievers and the low ignorant ones, and he did not feel lonely in it without the servant of Allah, His Messenger, His beloved and His intimate friend, the pride of mankind, whose face is more luminous than the moon, of the most perfect knowledge and the fullest reason, nor without his companion as-Siddiq, prompt to believe, foremost in good works, in noble deeds and in spending thousands and hundreds in obedience to the Lord of the earth and the heavens, and so too the rest of his companions, radiant and noble, who emigrated from the abode of unbelief and ignorance to the abode of knowledge and Islam, may Allah be pleased with them all, as long as light and darkness mingle and the nights and days follow one another. We have left out many verses that Ibn Ishaq cited, may Allah have mercy on him, for fear of length and dread of wearying. In what we have cited there is enough, and to Allah belong praise and favour.'
+      id: 'Ibnu Hisyam berkata: kami meninggalkan darinya dua bait yang di dalamnya ia mencela sahabat-sahabat Rasulullah ﷺ [catatan edisi: dalam sebagian kasidah ini terdapat perbedaan dan penyimpangan, yang kami koreksi dengan bersandar pada Ibnu Hisyam dan al-Khusyani]. Aku berkata: ini syair orang yang ditelantarkan, yang terbalik, yang terjungkir, yang karena besarnya kebodohan dan sedikitnya akalnya terdorong memuji kaum musyrikin dan mencela orang-orang beriman. Ia merasa kesepian di Makkah tanpa Abu Jahl bin Hisyam dan orang-orang semisalnya, dari orang kafir yang hina dan orang bodoh yang rendah, dan ia tidak merasa kesepian di sana tanpa hamba Allah, Rasul-Nya, kekasih-Nya, dan sahabat karib-Nya, kebanggaan manusia, yang wajahnya lebih bercahaya daripada bulan, yang ilmunya paling sempurna dan akalnya paling lengkap, dan tanpa sahabatnya ash-Shiddiq, yang bersegera membenarkan, yang terdepan dalam kebaikan, perbuatan mulia, dan membelanjakan ribuan dan ratusan dalam ketaatan kepada Tuhan bumi dan langit, dan demikian pula sahabat-sahabatnya yang lain, yang cemerlang dan mulia, yang berhijrah dari negeri kekafiran dan kebodohan ke negeri ilmu dan Islam, semoga Allah meridai mereka semua, selama cahaya dan kegelapan bercampur dan malam dan siang silih berganti. Kami meninggalkan banyak syair yang dikemukakan Ibnu Ishaq, semoga Allah merahmatinya, karena khawatir berpanjang-panjang dan takut membosankan. Apa yang kami kemukakan sudah cukup, dan bagi Allah segala puji dan karunia.'
+  - kind: hadith
+    folded: true
+    page: 343
+    quran_refs: []
+    text_ar: 'وقد قال الأموي في مغازية سمعت أبى حدثنا سليمان بن أرقم عن ابن سيرين عن أبى هريرة أن رسول الله ﷺ عفا عن شعر الجاهلية. قال سليمان فذكر ذلك الزهري فقال: عفا عنه إلا قصيدتين، كلمة أمية التي ذكر فيها أهل بدر، وكلمة الأعشى التي يذكر فيها الاخوص. وهذا حديث غريب وسليمان بن أرقم هذا متروك والله أعلم.'
+    text:
+      fr: 'Al-Umawī rapporte dans ses Maghāzī, avec sa chaîne, d''Abū Hurayra, que le Messager d''Allah ﷺ toléra la poésie du temps de l''ignorance. Sulaymān dit : je mentionnai cela à az-Zuhrī, et il dit : il la toléra, sauf deux odes : les paroles d''Umayya où il mentionna les gens de Badr, et les paroles d''al-Aʿshā où il mentionne al-Akhwaṣ. C''est un hadith étrange, et ce Sulaymān ibn Arqam est délaissé, et Allah sait mieux.'
+      en: 'Al-Umawi reported in his Maghazi, with his chain, from Abu Hurayra, that the Messenger of Allah ﷺ let pass the poetry of the time of ignorance. Sulayman said: I mentioned that to az-Zuhri, and he said: he let it pass except two odes: the words of Umayya in which he mentioned the people of Badr, and the words of al-A''sha in which he mentions al-Akhwas. This is a strange hadith, and this Sulayman ibn Arqam is abandoned, and Allah knows best.'
+      id: 'Al-Umawi meriwayatkan dalam Maghazinya, dengan sanadnya, dari Abu Hurairah, bahwa Rasulullah ﷺ membiarkan syair jahiliah. Sulaiman berkata: aku menyebutkan itu kepada az-Zuhri, lalu ia berkata: beliau membiarkannya kecuali dua kasidah: ucapan Umayyah yang di dalamnya ia menyebut orang-orang Badar, dan ucapan al-A''sya yang di dalamnya ia menyebut al-Akhwash. Ini hadis yang asing, dan Sulaiman bin Arqam ini ditinggalkan, dan Allah lebih mengetahui.'
+  quiz:
+  - block: 13
+    question:
+      ar: ما اسم أبي بكر الشاعر الذي رثى قتلى قريش؟
+      fr: Quel est le nom d'Abū Bakr, le poète qui pleura les tués de Quraysh ?
+      en: What is the name of Abu Bakr, the poet who mourned the slain of Quraysh?
+      id: Siapa nama Abu Bakr, penyair yang meratapi orang-orang Quraisy yang terbunuh?
+    options:
+      ar:
+      - شداد بن الأسود
+      - عبد الله بن عثمان
+      - أمية بن أبي الصلت
+      - ضرار بن الخطاب
+      fr:
+      - Shaddād ibn al-Aswad
+      - ʿAbd Allāh ibn ʿUthmān
+      - Umayya ibn Abī aṣ-Ṣalt
+      - Ḍirār ibn al-Khaṭṭāb
+      en:
+      - Shaddad ibn al-Aswad
+      - '''Abd Allah ibn ''Uthman'
+      - Umayya ibn Abi as-Salt
+      - Dirar ibn al-Khattab
+      id:
+      - Syaddad bin al-Aswad
+      - '''Abdullah bin ''Utsman'
+      - Umayyah bin Abi ash-Shalt
+      - Dhirar bin al-Khaththab
+  - block: 11
+    question:
+      ar: أي شاعر من المشركين أسلم بعد ذلك؟
+      fr: Quel poète des associateurs embrassa l'islam par la suite ?
+      en: Which poet of the idolaters embraced Islam afterwards?
+      id: Penyair musyrik mana yang masuk Islam sesudah itu?
+    options:
+      ar:
+      - ضرار بن الخطاب
+      - أبو جهل
+      - النضر بن الحارث
+      - عتبة بن ربيعة
+      fr:
+      - Ḍirār ibn al-Khaṭṭāb
+      - Abū Jahl
+      - An-Naḍr ibn al-Ḥārith
+      - ʿUtba ibn Rabīʿa
+      en:
+      - Dirar ibn al-Khattab
+      - Abu Jahl
+      - An-Nadr ibn al-Harith
+      - '''Utba ibn Rabi''a'
+      id:
+      - Dhirar bin al-Khaththab
+      - Abu Jahl
+      - An-Nadhr bin al-Harits
+      - '''Utbah bin Rabi''ah'
+  - block: 16
+    question:
+      ar: لماذا ترك ابن هشام بيتين من قصيدة أمية؟
+      fr: Pourquoi Ibn Hishām laissa-t-il deux vers de l'ode d'Umayya ?
+      en: Why did Ibn Hisham leave out two lines of Umayya's ode?
+      id: Mengapa Ibnu Hisyam meninggalkan dua bait dari kasidah Umayyah?
+    options:
+      ar:
+      - لأنه نال فيهما من أصحاب رسول الله ﷺ
+      - لأنه نسيهما
+      - لأن وزنهما مكسور
+      - لأنهما لغيره
+      fr:
+      - Parce qu'il s'y en prenait aux compagnons du Messager d'Allah ﷺ
+      - Parce qu'il les avait oubliés
+      - Parce que leur mètre était faux
+      - Parce qu'ils étaient d'un autre
+      en:
+      - Because in them he attacked the companions of the Messenger of Allah ﷺ
+      - Because he had forgotten them
+      - Because their metre was broken
+      - Because they were by another
+      id:
+      - Karena di dalamnya ia mencela sahabat-sahabat Rasulullah ﷺ
+      - Karena ia lupa
+      - Karena wazannya rusak
+      - Karena keduanya milik orang lain

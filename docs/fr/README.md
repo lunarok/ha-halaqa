@@ -20,7 +20,8 @@ Halaqa (حلقة, « cercle d'étude ») est une intégration Home Assistant pou
 - [13. Faire valider les contenus par un enseignant](#13-faire-valider-les-contenus-par-un-enseignant)
 - [14. Quiz : tester ce que l'on sait](#14-quiz--tester-ce-que-lon-sait)
 - [15. Anbiya : les histoires des prophètes](#15-anbiya--les-histoires-des-prophètes)
-- [16. Questions fréquentes](#16-questions-fréquentes)
+- [16. Sira : la vie du Prophète ﷺ](#16-sira--la-vie-du-prophète-)
+- [17. Questions fréquentes](#17-questions-fréquentes)
 
 ---
 
@@ -49,6 +50,7 @@ a la sienne. Sur la page de l'intégration, cliquez sur **Ajouter un
    - **Hadith** : un recueil de hadiths (Nawawi, Ibn Rajab, Bulugh al-Maram) ;
    - **Fiqh** : un matn de fiqh chafiite (Safina, Abu Shuja', Hadramiyya) ;
    - **Anbiya** : les histoires des prophètes d'Ibn Kathir ;
+   - **Sira** : la vie du Prophète Muḥammad ﷺ par Ibn Kathir ;
 2. l'**utilisateur** Home Assistant concerné ;
 3. les réglages du module (voir plus bas).
 
@@ -65,7 +67,7 @@ conservée, même si l'on supprime puis recrée l'équipement.
 ### Proposer la portion après une prière
 
 Avec l'intégration [Muslim Calendar](https://github.com/lunarok/muslim_calendar),
-chaque équipement (khatm, hifz, hadith, fiqh, anbiya) peut proposer le travail du
+chaque équipement (khatm, hifz, hadith, fiqh, anbiya, sira) peut proposer le travail du
 jour après une prière. Les réglages sont dans **⋮ → Reconfigurer** :
 
 | Réglage | Rôle |
@@ -847,7 +849,7 @@ data:
 
 ## 14. Quiz : tester ce que l'on sait
 
-Les cartes **Hifz**, **Hadith**, **Fiqh** et **Anbiya** ont un bouton **🎯 Quiz**. Il pose
+Les cartes **Hifz**, **Hadith**, **Fiqh**, **Anbiya** et **Sira** ont un bouton **🎯 Quiz**. Il pose
 5, 10 ou 20 questions sur ce que vous avez **déjà appris**, en donnant plus de
 chances à vos points faibles (oubliés, hésitants).
 
@@ -856,13 +858,13 @@ chances à vos points faibles (oubliés, hésitants).
 | Hifz | le verset suivant, le mot manquant, la sourate d'un verset |
 | Hadith | la suite du hadith, le titre d'un hadith lu en arabe |
 | Fiqh | citer de mémoire les éléments d'une liste (« les obligations du wudû' sont six »), dire combien il y en a, ou réciter le fasl quand il n'a pas de liste |
-| Anbiya | ce que dit le récit, sur les épisodes lus |
+| Anbiya, Sira | ce que dit le récit, sur les épisodes lus |
 
 - Les questions à choix sont corrigées par la carte. Pour une liste ou un
   texte à réciter, c'est vous qui dites ce que vous aviez trouvé, après avoir
   affiché la réponse.
 - En hifz, hadith et fiqh, les questions sont tirées des textes eux-mêmes,
-  sans IA. Pour **Anbiya**, elles ont été écrites à l'avance par une IA, comme
+  sans IA. Pour **Anbiya** et **Sira**, elles ont été écrites à l'avance par une IA, comme
   les traductions : elles sont à faire relire, et la carte de validation les
   montre avec l'épisode. Une liste de fiqh
   n'est posée que si le nombre d'éléments trouvés est celui que le texte
@@ -900,8 +902,7 @@ détruits** (2 épisodes), **Les gens de Yā-Sīn** (3 épisodes), **Yūnus** (7
 épisodes), **Shaʿyā** (2 épisodes), **Irmiyā** (7 épisodes), **Dānyāl** (3
 épisodes), **ʿUzayr** (5 épisodes), **Zakariyyā et Yaḥyā** (8 épisodes) et
 **ʿĪsā** (42 épisodes). La série est complète, d'Ādam à ʿĪsā. La vie du Prophète
-Muḥammad - qu'Allah prie sur lui et le salue - n'en fait pas partie : elle aura
-son propre module.
+Muḥammad ﷺ a son propre module, [Sira](#16-sira--la-vie-du-prophète-).
 
 > ⚠️ Les traductions sont des **brouillons** faits par une IA, à faire relire par
 > un enseignant. La carte l'indique sous chaque épisode, et la
@@ -940,7 +941,236 @@ Le **🎯 Quiz** pose des questions à choix sur les épisodes marqués comme lu
 Pendant le quiz, le texte est masqué. La réponse est donnée avec le passage qui
 la contient, et les épisodes manqués sont listés à la fin pour être relus.
 
-## 16. Questions fréquentes
+## 16. Sira : la vie du Prophète ﷺ
+
+Le module Sira (سيرة) fait lire la vie du Prophète Muḥammad ﷺ par **Ibn Kathir**.
+C'est la suite du même livre, *al-Bidaya wa-n-Nihaya*, et le module se lit **comme
+[Anbiya](#15-anbiya--les-histoires-des-prophètes)** : un épisode tous les N jours,
+en arabe avec une traduction, passages secondaires repliés, quiz sur les épisodes
+lus. Les réglages et les entités sont les mêmes, et la progression est séparée.
+
+La sira est longue : 166 chapitres, **1 319 épisodes**. Elle est complète, du
+lignage du Prophète ﷺ à la fin des preuves de sa prophétie. Les chapitres :
+
+1. **Sa noble lignée ﷺ** (6 épisodes) : ses noms, ses aïeux, sa lignée jusqu'à
+   ʿAdnān.
+2. **Sa naissance ﷺ** (7 épisodes) : le jour, l'année de l'Éléphant, ses parents,
+   la lumière, son nom, les signes de cette nuit.
+3. **Son allaitement et son enfance ﷺ** (9 épisodes) : Ḥalīma, l'ouverture de la
+   poitrine, la mort de sa mère, son grand-père, son oncle, le moine Baḥīrā.
+4. **Sa jeunesse ﷺ** (9 épisodes) : la guerre d'al-Fijār, le pacte d'al-Fuḍūl, son
+   mariage avec Khadīja, la reconstruction de la Kaʿba.
+5. **Les annonces de sa venue ﷺ** (16 épisodes) : les prophètes, les moines et les rabbins,
+   Salmān al-Fārisī, Sayf ibn Dhī Yazan, les voix des djinns.
+6. **Le début de la révélation** (11 épisodes) : la grotte de Ḥirāʾ, Khadīja et Waraqa,
+   l'interruption, la façon dont la révélation venait, la première prière.
+7. **Les premiers musulmans** (14 épisodes) : ʿAlī, Abū Bakr, Bilāl, Ibn Masʿūd, Ḥamza,
+   Abū Dharr et les autres.
+8. **L'appel public** (11 épisodes) : le mont aṣ-Ṣafā, Abū Lahab et Abū Jahl, la protection
+   d'Abū Ṭālib.
+9. **Les épreuves des plus faibles** (10 épisodes) : les offres de Quraysh, les trois questions,
+   Bilāl, la famille de Yāsir, Khabbāb.
+10. **Les débats avec les associateurs** (7 épisodes) : al-Walīd et ʿUtba devant le Coran,
+    les trois nuits d'écoute, l'aveu d'Abū Jahl.
+11. **L'émigration en Abyssinie** (10 épisodes) : le départ, Jaʿfar devant le Négus, l'histoire
+    du Négus et sa mort.
+12. **ʿUmar embrasse l'islam** (6 épisodes) : chez sa sœur, près de la Kaʿba, l'annonce à Quraysh.
+13. **Le pacte et le ravin** (9 épisodes) : la lettre au Négus, le boycott, les termites, les
+    railleurs.
+14. **Le pacte annulé** (8 épisodes) : le retour d'Abyssinie, Abū Bakr et Ibn ad-Dughunna, la
+    feuille déchirée.
+15. **Aṭ-Ṭufayl, les railleurs et l'année de famine** (10 épisodes) : aṭ-Ṭufayl et Daws,
+    Rukāna, la fin des railleurs, le pari sur les Byzantins.
+16. **Le voyage nocturne et l'ascension** (10 épisodes) : al-Burāq, Jérusalem, les cieux,
+    les cinq prières, l'annonce à Quraysh.
+17. **La lune fendue** (4 épisodes) : les récits des Compagnons, les voyageurs interrogés.
+18. **La mort d'Abū Ṭālib et de Khadīja** (7 épisodes) : les derniers mots d'Abū Ṭālib, son
+    enterrement, le souvenir de Khadīja.
+19. **ʿĀʾisha, Sawda et le voyage à aṭ-Ṭāʾif** (8 épisodes) : les deux mariages, le refus de
+    Thaqīf, ʿAddās, l'ange des montagnes, la protection d'al-Muṭʿim.
+20. **L'appel aux tribus** (7 épisodes) : les foires du pèlerinage, les refus, Abū Bakr et le jeune
+    généalogiste, les Banū Shaybān, le regret de Maysara.
+21. **Les premiers Anṣār** (8 épisodes) : Suwayd et Iyās, les six hommes des Khazraj, la première
+    ʿAqaba, Muṣʿab à Médine, l'islam d'Usayd et de Saʿd ibn Muʿādh, l'hésitation d'Abū Qays.
+22. **La seconde allégeance d'al-ʿAqaba** (9 épisodes) : la qibla d'al-Barāʾ, la nuit du ravin, les
+    douze naqībs, la capture de Saʿd ibn ʿUbāda, l'idole de ʿAmr ibn al-Jamūḥ.
+23. **Le début de l'émigration** (7 épisodes) : Umm Salama, la maison des Banū Jaḥsh, ʿUmar et ʿAyyāsh,
+    Ṣuhayb, l'assemblée de Dār an-Nadwa, la nuit du complot.
+24. **La grotte de Thawr** (6 épisodes) : la compagnie d'Abū Bakr, Asmāʾ, la toile de l'araignée,
+    « deux dont Allah est le troisième ».
+25. **La route vers Médine** (7 épisodes) : Surāqa, l'attente à la Ḥarra, l'ombre du rocher, Umm Maʿbad
+    et son portrait du Prophète ﷺ, les bergers.
+26. **L'entrée à Médine** (8 épisodes) : l'attente des Anṣār, « La pleine lune s'est levée sur nous »,
+    Qubāʾ, la chamelle, la maison d'Abū Ayyūb, le mérite des Anṣār et de Médine.
+27. **Les débuts de la première année** (8 épisodes) : le calendrier de l'hégire, la mosquée de Qubāʾ,
+    l'islam de ʿAbd Allāh ibn Salām, Ḥuyayy ibn Akhṭab, les premiers sermons.
+28. **La mosquée du Prophète ﷺ** (8 épisodes) : le terrain, les briques de ʿAmmār, le tronc qui gémit,
+    les demeures, l'arrivée de la famille, la fièvre de Médine.
+29. **Le pacte, la fraternité et l'adhān** (8 épisodes) : le pacte de Médine, les frères deux à deux,
+    la générosité des Anṣār, la naissance d'Ibn az-Zubayr, l'appel à la prière, les premières expéditions.
+30. **La deuxième année, les premières sorties** (9 épisodes) : Mukhayrīq, les hypocrites de Médine,
+    al-Abwāʾ, Ḥamza au bord de la mer, Buwāṭ, al-ʿUshayra, la première Badr.
+31. **Le mois sacré, la qibla et le jeûne** (8 épisodes) : la lettre de ʿAbd Allāh ibn Jaḥsh, le changement de qibla,
+    le jeûne de Ramaḍān, la première ʿĪd.
+32. **La route de Badr** (13 épisodes) : la caravane d'Abū Sufyān, le rêve de ʿĀtika, la consultation des Anṣār,
+    la pluie, le conseil d'al-Ḥubāb.
+33. **Badr, les rangs et l'invocation** (10 épisodes) : l'abri, ʿUtba et Abū Jahl, Sawād, le combat singulier,
+    les anges, ʿUmayr ibn al-Ḥumām.
+34. **Badr, le combat et les anges** (9 épisodes) : le récit de ʿAlī, « En avant, Ḥayzūm ! », Iblīs et Surāqa,
+    la poignée de cailloux, ceux qu'il ne fallait pas tuer.
+35. **Badr, la mort d'Abū Jahl et des chefs** (10 épisodes) : Abū al-Bakhtarī, Umayya et Bilāl, les deux jeunes Anṣār,
+    Ibn Masʿūd, le bâton de ʿUkkāsha, l'œil de Qatāda.
+36. **Le puits de Badr et les prisonniers** (9 épisodes) : « Ô gens du puits », la peine d'Abū Ḥudhayfa,
+    la consultation sur les prisonniers, la rançon d'al-ʿAbbās, l'histoire de Qubāth.
+37. **Le butin et le retour à Médine** (11 épisodes) : le partage du butin, Zayd porteur de la bonne nouvelle,
+    an-Naḍr et ʿUqba, « Traitez-les bien », la joie du Négus, la fin d'Abū Lahab.
+38. **La rançon des prisonniers** (8 épisodes) : Suhayl l'orateur, Abū al-ʿĀṣ et le collier de Khadīja,
+    le poète gracié, le complot et l'islam de ʿUmayr ibn Wahb.
+39. **Les gens de Badr et leur mérite** (8 épisodes) : leurs noms et leur nombre, les quatorze martyrs,
+    les prisonniers qui enseignent l'écriture, Ḥāritha dans al-Firdaws.
+40. **L'émigration de Zaynab et les poèmes de Badr** (6 épisodes) : la sortie de La Mecque, la bague confiée au berger,
+    l'islam d'Abū al-ʿĀṣ.
+41. **La fin de l'an 2** (5 épisodes) : l'expédition du sawīq, les deux chamelles de ʿAlī, le mariage de ʿAlī et Fāṭima.
+42. **Le début de l'an 3** (9 épisodes) : Dhū Amarr, les Banū Qaynuqāʿ, le détachement de Zayd, Kaʿb ibn al-Ashraf.
+43. **La sortie vers Uḥud** (8 épisodes) : la vision du Prophète ﷺ, la consultation, les archers, le sabre d'Abū Dujāna.
+44. **Ḥamza, Muṣʿab et Ḥanẓala** (5 épisodes) : la mort de Ḥamza, l'islam de Waḥshī, l'étendard, le Lavé par les anges.
+45. **Le revers d'Uḥud** (7 épisodes) : les archers quittent leur poste, les blessures, Abū Sufyān et ʿUmar, Ṭalḥa, Saʿd.
+46. **Les épreuves d'Uḥud** (8 épisodes) : Abū ʿUbayda, Anas ibn an-Naḍr, la fin d'Ubayy ibn Khalaf, Umm ʿUmāra.
+47. **La fin du jour d'Uḥud** (9 épisodes) : Quzmān, al-Uṣayrim, ʿAmr ibn al-Jamūḥ, l'invocation, Saʿd ibn ar-Rabīʿ.
+48. **Les martyrs d'Uḥud** (8 épisodes) : la prière, Ṣafiyya, l'enterrement, le père de Jābir, les oiseaux verts.
+49. **Le retour à Médine et Ḥamrāʾ al-Asad** (7 épisodes) : Ḥamna, les pleurs sur Ḥamza, les blessés qui repartent, Maʿbad.
+50. **Les poèmes d'Uḥud et la fin de l'an 3** (6 épisodes) : Ḥassān, Kaʿb ibn Mālik, ʿAbd Allāh ibn Rawāḥa, Ṣafiyya.
+51. **L'an 4 : Abū Salama et ar-Rajīʿ** (8 épisodes) : ʿĀṣim protégé par les guêpes, Zayd ibn ad-Dathina, les deux rakʿas de Khubayb.
+52. **ʿAmr ibn Umayya et Biʾr Maʿūna** (7 épisodes) : le Bédouin au poignard, les soixante-dix récitateurs, ʿĀmir ibn Fuhayra.
+53. **Les Banū an-Naḍīr** (6 épisodes) : le rocher, le siège, la sourate al-Ḥashr, ʿAmr ibn Suʿdā.
+54. **Les Banū Liḥyān et Dhāt ar-Riqāʿ** (5 épisodes) : la prière de la peur, Ghawrath, les deux veilleurs, le chameau de Jābir.
+55. **Badr du rendez-vous et la fin de l'an 4** (3 épisodes) : Abū Sufyān ne vient pas, la naissance d'al-Ḥusayn, Umm Salama.
+56. **Le Fossé, on creuse** (7 épisodes) : Dūmat al-Jandal, la coalition, les chants, le repas de Jābir, le rocher et les trois éclairs.
+57. **Le siège du Fossé et la défaite des Coalisés** (10 épisodes) : les Banū Qurayẓa rompent le pacte, ʿAlī et ʿAmr, Nuʿaym, Ḥudhayfa.
+58. **Les Banū Qurayẓa** (5 épisodes) : l'ordre de Gabriel, le siège, le repentir d'Abū Lubāba, le jugement de Saʿd.
+59. **La mort de Saʿd ibn Muʿādh** (3 épisodes) : le martyre, le Trône qui s'ébranle, les élégies.
+60. **Les poèmes du Fossé et de Qurayẓa** (4 épisodes) : Ḍirār, Kaʿb ibn Mālik, Ḥassān ibn Thābit.
+61. **Abū Rāfiʿ et Khālid ibn Sufyān** (3 épisodes) : les deux missions, le bâton de ʿAbd Allāh ibn Unays.
+62. **ʿAmr chez le Négus, le mariage d'Umm Ḥabība** (3 épisodes) : l'islam de ʿAmr ibn al-ʿĀṣ, le Négus célèbre le mariage.
+63. **Le mariage de Zaynab bint Jaḥsh et le voile** (3 épisodes) : Zayd et Zaynab, la descente du voile, le mérite de Zaynab.
+64. **Le début de l'an 6 et Dhū Qarad** (4 épisodes) : les Banū Liḥyān, Salama ibn al-Akwaʿ, les vers.
+65. **L'expédition des Banū al-Muṣṭaliq** (4 épisodes) : al-Muraysīʿ, la parole d'Ibn Ubayy et son fils, Juwayriya.
+66. **La calomnie contre ʿĀʾisha** (4 épisodes) : le collier, la rumeur, son innocence, Ḥassān et Ṣafwān.
+67. **Al-Ḥudaybiya** (8 épisodes) : le départ, la chamelle, les émissaires, le serment sous l'arbre, le traité, Abū Jandal, la victoire, les gens de l'arbre.
+68. **Al-Ḥudaybiya chez al-Bukhārī et la fin de l'an 6** (7 épisodes) : ʿUrwa, l'écrit, Umm Salama, Abū Baṣīr, la sourate al-Fatḥ, les détachements, les lettres aux rois.
+69. **Khaybar : la conquête** (7 épisodes) : le départ, le chant de ʿĀmir, l'arrivée à l'aube, l'étendard, ʿAlī et Marḥab, les combattants.
+70. **Khaybar : Ṣafiyya, les forteresses et le partage** (8 épisodes) : les interdits, la faim, le mariage avec Ṣafiyya, l'accord, Ibn Rawāḥa, les parts, Fadak et l'héritage.
+71. **Khaybar : Jaʿfar, la brebis empoisonnée et le retour** (8 épisodes) : les femmes, les gens du bateau, Abān, Bishr, Abū Ayyūb, le sommeil avant l'aube, les martyrs.
+72. **Al-Ḥajjāj ibn ʿIlāṭ, Wādī al-Qurā et les détachements** (8 épisodes) : la ruse à La Mecque, Taymāʾ, les gens de Khaybar après la conquête, Usāma, le guetteur d'al-Kadīd, Abū Ḥadrad, Muḥallim, le feu.
+73. **La ʿumra de l'accomplissement** (9 épisodes) : les noms, le pas pressé, les vers d'Ibn Rawāḥa, trois nuits à La Mecque, les armes laissées à Yaʾjaj, Maymūna, la fille de Ḥamza, la fin de l'an sept.
+74. **L'islam de ʿAmr ibn al-ʿĀṣ et de Khālid ibn al-Walīd** (5 épisodes) : ʿAmr chez le Négus, la route de Médine, la lettre et le songe de Khālid, son allégeance, Shujāʿ et Kaʿb.
+75. **L'expédition de Muʾta** (12 épisodes) : les trois chefs, Maʿān, la bataille, Khālid, le récit du Prophète ﷺ sur la chaire, le retour, les orphelins de Jaʿfar.
+76. **Les chefs et les martyrs de Muʾta** (10 épisodes) : Zayd, Jaʿfar, ʿAbd Allāh ibn Rawāḥa, les martyrs, les poèmes de Ḥassān et de Kaʿb.
+77. **Les lettres du Messager d'Allah ﷺ aux rois** (14 épisodes) : Héraclius et Abū Sufyān, Chosroès, Bādhām, al-Muqawqis.
+78. **Dhāt as-Salāsil et le rivage de la mer** (7 épisodes) : ʿAmr et Abū ʿUbayda, la nuit froide, l'armée du khabaṭ, la mort du Négus.
+79. **La Conquête : le pacte rompu** (7 épisodes) : la nuit d'al-Watīr, Abū Sufyān à Médine, la lettre de Ḥāṭib.
+80. **La marche vers La Mecque** (7 épisodes) : le jeûne en route, le cousin pardonné, l'islam d'Abū Sufyān, le défilé des tribus.
+81. **L'entrée à La Mecque** (6 épisodes) : la tête baissée, le père d'Abū Bakr, l'étendard de Saʿd, al-Khandama, les graciés, Umm Hāniʾ.
+82. **La Kaaba et le pardon** (8 épisodes) : « Allez, vous êtes libres », les idoles, l'appel de Bilāl, la cité sacrée, les Anṣār, Faḍāla et Ṣafwān, Ibn az-Zibaʿrā.
+83. **Khālid et les Banū Jadhīma** (6 épisodes) : le poème de Ḥassān, l'idole de ʿAbbās ibn Mirdās, le désaveu du Prophète ﷺ, Ibn ʿUmar et son captif, Ḥubaysh, al-ʿUzzā.
+84. **Le séjour à La Mecque et le serment** (6 épisodes) : la durée du séjour, les jugements, le serment et Hind, plus d'émigration après la Conquête, la sourate du secours, le petit imam.
+85. **En marche vers Ḥunayn** (5 épisodes) : Hawāzin se rassemble, l'avis du vieux Durayd, les cuirasses de Ṣafwān, l'arbre aux armes suspendues, le gardien de la nuit.
+86. **La bataille de Ḥunayn** (9 épisodes) : l'embuscade, Umm Sulaym, « Je suis le Prophète, sans mensonge », Abū Qatāda, l'appel d'al-ʿAbbās, la poignée de terre, Shayba, Thaqīf, après la déroute.
+87. **L'expédition d'Awṭās** (5 épisodes) : la mort de Durayd, Abū ʿĀmir et les dix frères, l'invocation du Prophète ﷺ, les martyrs, les poèmes de ʿAbbās ibn Mirdās.
+88. **Le siège d'aṭ-Ṭāʾif** (8 épisodes) : les portes fermées, la tombe d'Abū Righāl, le siège, les esclaves affranchis, le mangonneau, le départ, les martyrs, Ṣakhr al-Aḥmasī.
+89. **Le partage du butin de Hawāzin** (7 épisodes) : la délégation, le manteau, quatre-vingts brebis pour un coup, le reproche et les larmes des Anṣār, ʿAbbās ibn Mirdās, les dons.
+90. **À al-Jiʿrāna** (4 épisodes) : Mālik ibn ʿAwf, celui qui contesta le partage, ash-Shaymāʾ, an-Nuḍayr.
+91. **La ʿumra d'al-Jiʿrāna et Kaʿb ibn Zuhayr** (10 épisodes) : la ʿumra de nuit, l'homme au parfum, ʿAttāb à La Mecque, la lettre de Bujayr, Kaʿb à Médine, « Suʿād s'en est allée », le manteau, l'éloge des Anṣār, l'an huit, Dhū al-Khalaṣa.
+92. **L'expédition de Tabūk : de Médine à Tabūk** (13 épisodes) : l'ordre de marcher, les préparatifs, ʿUthmān, ceux qui pleurèrent, Abū Mūsā, le départ, Abū Khaythama, Abū Dharr, la soif, les provisions, al-Ḥijr, le vent, la source.
+93. **Le séjour à Tabūk et le retour** (9 épisodes) : le sermon au palmier, la prière sur un absent, l'envoyé d'Héraclius, Ayla, Ukaydir, l'eau de Wādī al-Mushaqqaq, Dhū al-Bijādayn, Abū Ruhm, le complot du défilé.
+94. **La mosquée du Dommage et Kaʿb ibn Mālik** (8 épisodes) : la mosquée brûlée, l'arrivée à Médine, les cinquante nuits de Kaʿb et son repentir, Abū Lubāba et les piliers, le poème d'al-ʿAbbās.
+95. **La délégation de Thaqīf et la démolition d'al-Lāt** (8 épisodes) : le martyre de ʿUrwa ibn Masʿūd, « pas de bien dans une religion sans prière », ʿUthmān ibn Abī al-ʿĀṣ, al-Mughīra et la pioche, l'écrit pour Thaqīf.
+96. **La mort d'Ibn Ubayy et le hajj d'Abū Bakr** (6 épisodes) : la prière sur Ibn Ubayy, les journées des Anṣār par Ḥassān, la sourate Barāʾa, les hérauts de Minā, les événements de l'année neuf.
+97. **Les délégations : Muzayna, Tamīm et ʿAbd al-Qays** (8 épisodes) : l'année des délégations, l'orateur et le poète de Tamīm, « il y a, dans l'éloquence, de la magie », al-Ashajj, al-Jārūd.
+98. **Thumāma, Musaylima et la délégation de Najrān** (9 épisodes) : Thumāma attaché dans la mosquée, le rêve des deux bracelets, la lettre de Musaylima, l'évêque de Najrān, l'échange de malédictions évité.
+99. **ʿĀmir ibn aṭ-Ṭufayl, Arbad et Ḍimām** (6 épisodes) : le complot de ʿĀmir et d'Arbad, la main desséchée sur l'épée, la foudre, les questions de Ḍimām ibn Thaʿlaba.
+100. **Zayd al-Khayl et ʿAdī ibn Ḥātim** (7 épisodes) : la fuite de ʿAdī au Shām, la fille de Ḥātim, le coussin de cuir, la moitié de datte, la voyageuse d'al-Ḥīra.
+101. **Daws, les Ashʿarites, Murād, Zubayd et Kinda** (6 épisodes) : « Ô Allah, guide Daws », « la foi est yéménite », la promesse tenue par Abū Bakr, Farwa ibn Musayk, ʿAmr ibn Maʿdīkarib, al-Ashʿath.
+102. **Les lettres au Yémen, Jarīr et Wāʾil ibn Ḥujr** (7 épisodes) : al-Aʿshā des Banū Māzin, les gens de Jurash, la lettre aux rois de Ḥimyar, la lettre de ʿAmr ibn Ḥazm, Jarīr ibn ʿAbd Allāh.
+103. **Laqīṭ, Ziyād aṣ-Ṣudāʾī et Tamīm ad-Dārī** (8 épisodes) : les cinq clés de l'invisible, le puits de Ṣudāʾ, la vieille femme de Tamīm, Ṭāriq et le chameau roux, Farwa al-Judhāmī, la Jassāsa.
+104. **Les dernières délégations, d'Asad au loup** (11 épisodes) : Asad, ʿAbs, Fazāra et la pluie, Muḥārib, Kilāb, ʿUqayl, Sulaym, Hilāl, Taghlib, Khawlān, les vingt qualités d'al-Azd, le délégué des fauves, les djinns.
+105. **L'an 10 : Khālid, Abū Mūsā et Muʿādh au Yémen** (8 épisodes) : les Banū al-Ḥārith ibn Kaʿb, « facilitez », l'adieu à Muʿādh et ses recommandations, la zakat des vaches, sa dette, le juge.
+106. **ʿAlī au Yémen** (6 épisodes) : Burayda, l'islam de Hamdān, les chameaux de l'aumône, l'or partagé, le jeune juge, la fosse au lion.
+107. **Le hajj d'adieu : le départ** (8 épisodes) : les noms de ce hajj, les quatre ʿumras, le départ de Médine, la selle usée, le chameau perdu, la vallée d'al-ʿAqīq, le parfum, les offrandes.
+108. **Le hajj d'adieu : l'entrée en sacralisation** (8 épisodes) : le lieu de la talbiya, la monture qui se dresse, hajj séparé, avec intervalle ou joint, les témoignages d'Anas, de Ḥafṣa et de ʿĀʾisha, la conciliation des récits.
+109. **Le hajj d'adieu : la talbiya et le récit de Jābir** (10 épisodes) : les mots de la talbiya, le long récit de Jābir, aṣ-Ṣafā et al-Marwa, Fāṭima et les offrandes, le discours de ʿArafa, de ʿArafa à Zamzam, l'entrée à La Mecque.
+110. **Le hajj d'adieu : le tour de la Maison et la course** (7 épisodes) : ʿUmar et la Pierre noire, les angles du Yémen, le trot, à pied ou monté, aṣ-Ṣafā et al-Marwa, la foule, les larmes de ʿĀʾisha.
+111. **Le hajj d'adieu : d'al-Abṭaḥ à ʿArafa** (10 épisodes) : la désacralisation, ʿAlī arrive du Yémen, la tente rouge, vers Minā, le discours, la station, la coupe de lait, la meilleure invocation, le pardon et le verset.
+112. **Le hajj d'adieu : la nuit d'al-Muzdalifa** (7 épisodes) : « Le calme, le calme ! », « La prière est devant toi », la piété n'est pas dans la hâte, les prières de Jamʿ, les faibles partent dans la nuit, avant le lever du soleil, la vallée de Muḥassir.
+113. **Le hajj d'adieu : le jour du sacrifice** (8 épisodes) : sept petits cailloux, « Prenez vos rites », les bêtes d'offrande, la tête rasée, le parfum, une longue journée, l'eau de Zamzam, le retour à Minā.
+114. **Le hajj d'adieu : les jours de Minā et l'adieu à la Maison** (11 épisodes) : « Quel jour est-ce ? », les discours de Minā, « Que le présent transmette à l'absent », les trois stèles, la sourate du secours, la halte à al-Muḥaṣṣab, le tour d'adieu, le départ de La Mecque.
+115. **Ghadīr Khumm** (5 épisodes) : la plainte contre ʿAlī, le discours sur la route du retour, « Celui dont je suis le mawlā », les témoins d'al-Kūfa, ce qui est sûr et ce qui est rejeté.
+116. **L'an onze : le compte des expéditions** (7 épisodes) : l'année s'ouvre à Médine, vingt-sept expéditions, trente-huit détachements, « As-tu fendu son cœur ? », le turban de ʿAbd ar-Raḥmān, l'armée d'Usāma.
+117. **Les signes annonciateurs et le début de la maladie** (9 épisodes) : « Tu mourras », la nuit à al-Baqīʿ, « Oh, ma tête ! », la maison de ʿĀʾisha, le jeudi, l'écrit, le dernier discours, la porte d'Abū Bakr, « Voici mon dos ».
+118. **Abū Bakr dirige la prière** (6 épisodes) : « Où est Abū Bakr ? », les compagnes de Yūsuf, « Les gens ont-ils prié ? », qui priait derrière qui, le rideau levé, le dernier regard.
+119. **Les derniers instants et la mort du Prophète ﷺ** (8 épisodes) : la fièvre, la prière recommandée, le siwāk, « la plus haute compagnie », ʿUmar ne peut y croire, Abū Bakr à son chevet, « Allah est vivant et ne meurt pas ».
+120. **L'allégeance à Abū Bakr et le jour de la Saqīfa** (9 épisodes) : entre la mort et l'enterrement, ʿUmar raconte, « un chef de chez nous », « Je ne suis pas le meilleur d'entre vous », ʿAlī et az-Zubayr, la question du testament.
+121. **L'heure de sa mort, son âge, son lavage et son linceul** (5 épisodes) : un lundi de Rabīʿ al-awwal, soixante-trois ans, lavé dans sa tunique, l'eau du puits de Ghars, trois étoffes blanches.
+122. **La prière sur lui, son enterrement et le deuil** (9 épisodes) : groupe après groupe, sans imam, enterré là où il a été pris, le songe de ʿĀʾisha, l'anneau d'al-Mughīra, sa tombe, les larmes d'Umm Ayman.
+123. **Les condoléances, les élégies et ce qu'il laissa** (6 épisodes) : « En Allah est une consolation », Suhayl à La Mecque, l'élégie de Ḥassān, ni dinar ni dirham, le cavalier sous l'arbre.
+124. **« On n'hérite pas de nous »** (4 épisodes) : une aumône et non un héritage, Fadak, ʿAlī renouvelle son allégeance, ʿUmar prend les Compagnons à témoin, Abū Bakr au chevet de Fāṭima.
+125. **Ses épouses, les mères des croyants** (8 épisodes) : Khadīja et ses filles, les neuf épouses qu'il laissa, l'ordre de ses mariages, Māriya et Rayḥāna.
+126. **Ses enfants** (4 épisodes) : leur nombre et leur ordre, ses quatre filles, son fils Ibrāhīm, « l'œil verse des larmes et le cœur s'attriste ».
+127. **Ses affranchis** (9 épisodes) : Usāma et Zayd, Abū Rāfiʿ, Thawbān, Safīna et le lion, Salmān, Shuqrān, Abū Bakra, Abū Muwayhiba.
+128. **Ses servantes** (4 épisodes) : Umm Ayman « ma mère après ma mère », Khulaysa, Razīna, Salmā, Shīrīn, Maymūna, Umm ʿAyyāsh.
+129. **Ses serviteurs parmi les Compagnons** (6 épisodes) : Anas ibn Mālik, Bilāl, Dhū Mikhmar, Rabīʿa ibn Kaʿb, Ibn Masʿūd, ʿUqba, Qays, al-Mughīra, al-Miqdād et le lait béni.
+130. **Ses scribes et ses hommes de confiance** (10 épisodes) : Ubayy ibn Kaʿb, Khālid ibn al-Walīd, az-Zubayr, Zayd ibn Thābit, ʿĀmir ibn Fuhayra, les quatre califes, Muʿāwiya, l'anneau, le nombre des Compagnons.
+131. **Ses objets : anneau, armes et montures** (7 épisodes) : l'anneau, le sabre Dhū al-Faqār, les sandales, la coupe, le khôl, le manteau, les chevaux, la mule et l'âne.
+132. **Shamāʾil : sa beauté éclatante** (9 épisodes) : son visage, son teint, ʿAlī et le rabbin, ses yeux, sa démarche, ses cheveux.
+133. **Shamāʾil : son corps, son parfum et le sceau** (6 épisodes) : ses mains, sa taille, son odeur, Umm Sulaym, le sceau de la prophétie.
+134. **Shamāʾil : décrit par ʿAlī, Umm Maʿbad et Hind** (7 épisodes) : trois longues descriptions, sa parole, sa vie chez lui, son assemblée, al-Ḥasan et al-Ḥusayn.
+135. **Shamāʾil : son caractère** (8 épisodes) : « Son caractère était le Coran », le pardon, la bravoure, Anas, Abū ʿUmayr, l'humilité, la parole, le sourire.
+136. **Shamāʾil : sa générosité, sa modestie, son humour** (6 épisodes) : le vent envoyé, l'argent d'al-Baḥrayn, le travail à la maison, la feuille de Sahl, le petit de la chamelle, Zāhir.
+137. **Shamāʾil : son ascétisme** (11 épisodes) : serviteur et prophète, la natte, le cavalier et l'arbre, le pain d'orge, les deux noires, le lit, les sept dinars, Bilāl et les dettes, assis avec les faibles.
+138. **Shamāʾil : son adoration, son courage et les livres anciens** (10 épisodes) : le serviteur reconnaissant, les larmes, Badr et Ḥunayn, sa description dans la Torah, la communauté d'Aḥmad, les images des prophètes, le salut de Zayd ibn ʿAmr.
+139. **Preuves de la prophétie : le Coran et sa vie** (9 épisodes) : le défi, le Prophète illettré, les récits du passé, les signes dans les horizons, « une révélation », Ibn Taymiyya sur sa vie, sa Loi, sa communauté et sa véracité.
+140. **Preuves de la prophétie : la lune fendue et le hadith du soleil** (11 épisodes) : les Compagnons qui l'ont vue, pourquoi toute la terre ne l'a pas su, et le hadith du retour du soleil, examiné voie par voie et jugé forgé.
+141. **Preuves de la prophétie : les prières pour la pluie** (8 épisodes) : le vers d'Abū Ṭālib, « autour de nous, et non sur nous », le bédouin et le Kinānī, les Banū Fazāra, Abū Lubāba, Tabūk, al-ʿAbbās.
+142. **Preuves de la prophétie : l'eau multipliée** (9 épisodes) : l'eau sourdant sous ses doigts, le puits d'al-Ḥudaybiya, les deux arbres, la jatte de Jābir, la femme aux deux outres, Abū Qatāda et son vase, les sept cailloux.
+143. **Preuves de la prophétie : le lait, le beurre et le repas d'Abū Ṭalḥa** (11 épisodes) : Abū Hurayra et les gens de la Ṣuffa, le jeune berger Ibn Masʿūd, l'outre d'Umm Sulaym, « mangez et ne mesurez pas », la galette d'Anas, la brebis de Jābir, les noces de Zaynab.
+144. **Preuves de la prophétie : les repas partagés et les vivres de voyage** (9 épisodes) : le repas d'Abū Ayyūb, la jatte de Fāṭima, l'écuelle du Ṣiddīq, les cent trente et le foie de la brebis, les restes de vivres à Tabūk, les dattes du Fossé.
+145. **Preuves de la prophétie : les dattes de Jābir, la besace d'Abū Hurayra et l'épaule** (10 épisodes) : la dette du père de Jābir, les sept dattes d'al-ʿIrbāḍ, l'orge mesurée, le moulin qui tourne seul, les hôtes du Prophète ﷺ, la chambre de ʿUmar.
+146. **Preuves de la prophétie : les arbres qui obéissent et le tronc qui gémit** (11 épisodes) : les deux arbres de la vallée, la grappe qui descend du palmier, l'arbre témoin, les neuf hadiths du tronc.
+147. **Preuves de la prophétie : les cailloux qui glorifient et le chameau qui se plaint** (11 épisodes) : les cailloux dans la paume, les pierres qui saluent, les chameaux qui se prosternent, le voyage de Yaʿlā, le chameau qui demande refuge.
+148. **Preuves de la prophétie : le loup, le lion et la gazelle** (7 épisodes) : le loup qui parle au berger, le délégué des loups, le lion de Safīna, la gazelle qui revient.
+149. **Preuves de la prophétie : le lézard, l'oiseau et les bâtons lumineux** (5 épisodes) : le bédouin et le lézard, l'oiseau privé de ses petits, les bâtons qui éclairent, Tamīm ad-Dārī et le feu.
+150. **Preuves de la prophétie : les prodiges des saints et la parole des morts** (8 épisodes) : l'âne ressuscité, la mère qui invoque Allah, al-ʿAlāʾ et la mer, Zayd ibn Khārija, le nouveau-né qui répond.
+151. **Preuves de la prophétie : les guérisons et les montures bénies** (6 épisodes) : la femme qui choisit le Paradis, la fièvre qui demande la permission, l'aveugle, les yeux et les montures.
+152. **Preuves de la prophétie : les invocations exaucées** (9 épisodes) : Ibn ʿAbbās, Anas, la mère d'Abū Hurayra, Saʿd, les époux réconciliés, le poète, l'homme que la terre rejeta.
+153. **Preuves de la prophétie : les questions des gens du Livre** (11 épisodes) : l'esprit, le rabbin, les quatre questions, le jeune malade, les annonces dans les Livres antérieurs, Wābiṣa.
+154. **Preuves de la prophétie : ce qu'il annonça et qui arriva** (9 épisodes) : les annonces du Coran, Badr, les Byzantins, la feuille rongée, Saʿd et Umayya, ʿAdī et al-Ḥīra, Thābit ibn Qays.
+155. **Preuves de la prophétie : l'avenir de la communauté et les califes** (10 épisodes) : Ḥudhayfa et le mal à venir, les pays ouverts, les bracelets de Chosroès, Ibn Ḥawāla, le califat de trente ans, Abū Bakr, ʿUmar et ʿUthmān, ʿUkāsha, Fāṭima.
+156. **Preuves de la prophétie : ʿUmar, ʿUthmān et la porte des discordes** (8 épisodes) : la main la plus longue, Uways, Umm Waraqa, l'épidémie d'ʿAmwās, le puits d'Arīs, la meule de l'islam, Abū Dharr.
+157. **Preuves de la prophétie : les discordes et ʿAlī ibn Abī Ṭālib** (8 épisodes) : le sabre de bois, al-Ḥawʾab, ʿAlī et az-Zubayr, ʿAmmār, les Khārijites, le meurtre de ʿAlī.
+158. **Preuves de la prophétie : al-Ḥasan, la mer et les Turcs** (8 épisodes) : la paix d'al-Ḥasan, le Shām, Umm Ḥarām, l'Inde, les Turcs, ʿAbd Allāh ibn Salām, Ḥujr.
+159. **Preuves de la prophétie : al-Ḥusayn, al-Ḥarra et al-Ḥajjāj** (8 épisodes) : la terre rouge, Karbalāʾ, al-Ḥarra, Ibn ʿAbbās, les trente imposteurs, al-Ḥajjāj.
+160. **Preuves de la prophétie : les Banū Umayya et les Banū al-ʿAbbās** (7 épisodes) : ʿUmar ibn ʿAbd al-ʿAzīz, le djinn Surraq, « dans cent ans », les mille mois, les étendards noirs.
+161. **Preuves de la prophétie : les douze califes et le feu du Ḥijāz** (7 épisodes) : Bagdad, Mālik et ash-Shāfiʿī, la meilleure génération, le demi-jour, le renouveau de chaque siècle.
+162. **Preuves de la prophétie : face à Nūḥ, Hūd et Ṣāliḥ** (12 épisodes) : le Coran qui demeure, marcher sur l'eau, l'ange des montagnes, une eau de miséricorde, le vent d'est.
+163. **Preuves de la prophétie : face à Ibrāhīm** (11 épisodes) : le feu qui ne brûle pas, l'ami intime et le bien-aimé, les voiles, les idoles, le Voyage nocturne.
+164. **Preuves de la prophétie : face à Mūsā, et le soleil retenu** (15 épisodes) : les neuf signes, le tronc qui gémit, la lune fendue, l'eau des doigts, le soleil retenu.
+165. **Preuves de la prophétie : face à Idrīs, Dāwūd et Sulaymān** (11 épisodes) : le renom élevé, les louanges des prophètes, le fer amolli, le vent, l'ʿifrīt, le langage des oiseaux.
+166. **Preuves de la prophétie : face à ʿĪsā** (17 épisodes) : l'épaule qui parla, l'œil de Qatāda, l'aveugle guéri, la Table, le renoncement, le poème d'aṣ-Ṣarṣarī.
+
+Les longs passages secondaires (chaînes de transmission, versions parallèles,
+discussions des savants) restent à leur place, repliés et traduits. Trois passages
+sensibles, dans deux épisodes (chapitres 3 et 103), sont laissés en arabe seul, sous
+« Approfondir ».
+
+> ⚠️ Les traductions et les questions sont des **brouillons** faits par une IA, à
+> faire relire par un enseignant.
+
+```yaml
+type: custom:halaqa-sira-card
+language: fr # mêmes options que la carte Anbiya
+```
+
+## 17. Questions fréquentes
 
 **La carte dit « Vous n'êtes pas encore lecteur Halaqa ».**
 Ajoutez un équipement du module voulu pour cet utilisateur (§ 2), ou

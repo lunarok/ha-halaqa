@@ -1,0 +1,732 @@
+format: halaqa-sira/1
+chapter:
+  id: khalid
+  order: 74
+  title:
+    ar: إسلام عمرو بن العاص وخالد بن الوليد
+    fr: L'islam de ʿAmr ibn al-ʿĀṣ et de Khālid ibn al-Walīd
+    en: The Islam of 'Amr ibn al-'As and Khalid ibn al-Walid
+    id: Keislaman 'Amr bin al-'Ash dan Khalid bin al-Walid
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 4, p. 236-241, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: khalid.01
+  title:
+    ar: عمرو بن العاص عند النجاشي
+    fr: ʿAmr ibn al-ʿĀṣ chez le Négus
+    en: '''Amr ibn al-''As with the Negus'
+    id: '''Amr bin al-''Ash di hadapan Najasyi'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 236
+    quran_refs: []
+    text_ar: 'بسم الله الرحمن الرحيم رب يسر وأعن بحولك وقوتك §سنة ثمان من الهجرة النبويّة فصل في إسلام عمرو بن العاص، وخالد بن الوليد، وعثمان بن طلحة بن أبى طلحة رضي الله عنهم§ وكان قدومهم في أوائل سنة ثمان على ما سيأتي قد تقدم طرف من ذلك فيما ذكره ابن إسحاق بعد مقتل أبى رافع اليهودي [حاشية: واسمه سلام بن أبى الحقيق أبو رافع الأعور قتله خمسة من أصحاب رسول الله بخيبر.] وذلك في سنة خمس من الهجرة، وإنما ذكره الحافظ البيهقي هاهنا بعد عمرة القضاء فروى من طريق الواقدي أنبأنا عبد الحميد بن جعفر عن أبيه قال عمرو بن العاص: كنت للإسلام مجانبا معاندا، حضرت بدرا مع المشركين فنجوت، ثم حضرت أحدا فنجوت، ثم حضرت الخندق فنجوت، قال فقلت في نفسي كم أوضع والله ليظهرن محمدا على قريش فلحقت بمالي بالرهط وأقللت من الناس - أي من لقائهم - فلما حضر الحديبيّة وانصرف رسول الله ﷺ في الصلح، ورجعت قريش إلى مكة، جعلت أقول يدخل محمد قابلا مكة بأصحابه ما مكة بمنزل ولا الطائف، ولا شيء خير من الخروج، وأنا بعد نائى عن الإسلام، وأرى لو أسلمت قريش كلها لم أسلم، فقدمت مكة وجمعت رجالا من قومي وكانوا يرون رأيي ويسمعون منى ويقدمونني فيما نابهم، فقلت لهم كيف أنا فيكم؟ قالوا ذو رأينا ومدرهنا في يمن نفسه وبركة أمر، قالت قلت تعلمون أنى والله لأرى أمر محمد أمرا يعلو الأمور علوا منكرا، وإني قد رأيت رأيا قالوا وما هو؟ قلت نلحق بالنجاشي فنكون معه، فان يظهر محمد كنا عند النجاشي نكون تحت يد النجاشي أحب إلينا من أن نكون تحت يد محمد، وإن تظهر قريش فنحن من قد عرفوا، قالوا هذا الرأى. قال قلت فاجمعوا ما نهديه له - وكان أحب ما يهدى اليه من أرضنا الأدم - فحملنا أدما كثيرا ثم خرجنا حتى قدمنا على النجاشي، فو الله إنا لعنده إذ جاء عمرو بن أمية الضمريّ وكان رسول الله ﷺ قد بعثه بكتاب كتبه يزوجه أم حبيبة بنت أبى سفيان، [حاشية: هكذا في الأصل، وفي ابن هشام كان قد جاء في شأن جعفر وأصحابه، وفي السهيليّ أنه جاء بكتاب النبي صلى الله عليه وسلم وكان فيه دعوته الى الإسلام.] فدخل عليه ثم خرج من عنده فقلت لأصحابي: هذا عمرو بن أمية ولو قد دخلت على النجاشي فسألته إياه فأعطانيه فضربت عنقه، فإذا فعلت ذلك سرت قريش وكنت قد أجزأت عنها حتى قتلت رسول محمد، فدخلت على النجاشي فسجدت له كما كنت أصنع، فقال مرحبا بصديقى أهديت لي من بلادك شيئا؟ قال قلت نعم أيها الملك أهديت لك أدما كثيرا ثم قدمته فأعجبه وفرق منه شيئا بين بطارقته وأمر بسائره فادخل في موضع وأمر أن يكتب ويحتفظ به، فلما رأيت طيب نفسه قلت أيها الملك إني قد رأيت رجلا خرج من عندك وهو رسول عدو لنا قد وترنا وقتل أشرافنا وخيارنا فأعطنيه فأقتله، فغضب من ذلك ورفع يده فضرب بها أنفى ضربة ظننت أنه كسره، فابتدر منخراي فجعلت أتلقى الدم بثيابى فأصابني من الذل ما لو انشقت بى الأرض دخلت فيها فرقا منه، ثم قلت أيها الملك لو ظننت أنك تكره ما قلت ما سألتك، قال فاستحيا وقال: يا عمرو تسألنى أن أعطيك رسول من يأتيه الناموس الأكبر الّذي كان يأتى موسى والّذي كان يأتى عيسى لتقتله؟ قال عمرو فغير الله قلبي عما كنت عليه، وقلت في نفسي عرف هذا الحق والعرب والعجم وتخالف أنت ثم قلت أتشهد أيها الملك بهذا؟ قال نعم أشهد به عند الله يا عمرو فأطعنى واتبعه فو الله إنه لعلى الحق وليظهرن على من خالفه كما ظهر موسى على فرعون وجنوده، قلت أتبايعنى له على الإسلام؟ قال نعم فبسط يده فبايعني على الإسلام، ثم دعا بطست فغسل عنى الدم وكساني ثيابا - وكانت ثيابي قد امتلأت بالدم فألقيتها - ثم خرجت على أصحابى فلما رأوا كسوة النجاشي سروا بذلك وقالوا هل أدركت من صاحبك ما أردت؟ فقلت لهم كرهت أن أكلمه في أول مرة وقلت أعود اليه، فقالوا الرأى ما رأيت.'
+    text:
+      fr: 'Au nom d''Allah, le Tout Miséricordieux, le Très Miséricordieux. Seigneur, facilite et aide, par Ta puissance et Ta force.
+
+
+        §L''an huit de l''Hégire prophétique. Section sur l''islam de ʿAmr ibn al-ʿĀṣ, de Khālid ibn al-Walīd et de ʿUthmān ibn Ṭalḥa ibn Abī Ṭalḥa, qu''Allah les agrée§
+
+
+        Leur arrivée eut lieu au début de l''an huit, selon ce qui viendra. Une part de cela a précédé, dans ce qu''a mentionné Ibn Isḥāq après le meurtre d''Abū Rāfiʿ le juif [note de l''édition : il s''appelait Sallām ibn Abī al-Ḥuqayq, Abū Rāfiʿ, le borgne ; cinq des compagnons du Messager d''Allah le tuèrent à Khaybar], et cela en l''an cinq de l''Hégire. Mais le ḥāfiẓ al-Bayhaqī ne l''a mentionné qu''ici, après la ʿumra de l''accomplissement. Il a rapporté, par la voie d''al-Wāqidī, avec sa chaîne, que ʿAmr ibn al-ʿĀṣ dit : je me tenais à l''écart de l''islam, obstiné contre lui. J''assistai à Badr avec les polythéistes et j''en réchappai ; puis j''assistai à Uḥud et j''en réchappai ; puis j''assistai au Fossé et j''en réchappai. Il dit : je me dis en moi-même : « Combien je me démène ! Par Allah, Muḥammad l''emportera sur Quraysh. » Je rejoignis mes biens à ar-Rahṭ et réduisis ce que je voyais des gens, c''est-à-dire leur rencontre.
+
+
+        Quand vint al-Ḥudaybiya, que le Messager d''Allah ﷺ s''en retourna avec la trêve et que Quraysh revint à La Mecque, je me mis à dire : « Muḥammad entrera l''an prochain à La Mecque avec ses compagnons. La Mecque n''est pas un lieu où demeurer, ni aṭ-Ṭāʾif, et rien ne vaut mieux que de partir. » J''étais encore loin de l''islam, et je pensais que, si tout Quraysh embrassait l''islam, je ne l''embrasserais pas. J''arrivai à La Mecque et rassemblai des hommes de mon peuple, qui suivaient mon avis, m''écoutaient et me mettaient en avant dans ce qui leur arrivait. Je leur dis : « Que suis-je parmi vous ? » Ils dirent : « L''homme de notre avis et notre porte-parole, à l''âme de bon augure et à l''affaire bénie. » Je dis : « Vous savez que, par Allah, je vois l''affaire de Muḥammad s''élever au-dessus des affaires d''une élévation détestable. J''ai eu une idée. » Ils dirent : « Laquelle ? » Je dis : « Rejoignons le Négus et soyons avec lui. Si Muḥammad l''emporte, nous serons chez le Négus : être sous la main du Négus nous est plus cher que d''être sous la main de Muḥammad ; et si Quraysh l''emporte, nous sommes de ceux qu''ils connaissent. » Ils dirent : « Voilà la bonne idée. » Je dis : « Rassemblez ce que nous lui offrirons. » Ce qu''il aimait le plus qu''on lui offrît de notre terre était le cuir. Nous emportâmes beaucoup de cuir, puis nous sortîmes jusqu''à arriver chez le Négus.
+
+
+        Par Allah, nous étions chez lui quand vint ʿAmr ibn Umayya aḍ-Ḍamrī, que le Messager d''Allah ﷺ avait envoyé avec un écrit qu''il avait écrit, pour qu''il lui donnât en mariage Umm Ḥabība bint Abī Sufyān. [Note de l''édition : ainsi dans l''original ; chez Ibn Hishām, il était venu pour l''affaire de Jaʿfar et de ses compagnons ; chez as-Suhaylī, il apporta l''écrit du Prophète, que la prière et la paix d''Allah soient sur lui, où il l''appelait à l''islam.] Il entra auprès de lui, puis sortit de chez lui. Je dis à mes compagnons : « Voici ʿAmr ibn Umayya. Si j''entrais chez le Négus et le lui demandais, il me le donnerait, et je lui trancherais la tête. Si je fais cela, Quraysh s''en réjouira, et j''aurai agi pour elle, en tuant l''envoyé de Muḥammad. » J''entrai chez le Négus et me prosternai devant lui, comme je le faisais. Il dit : « Bienvenue à mon ami ! M''as-tu offert quelque chose de ton pays ? » Je dis : « Oui, ô roi, je t''ai offert beaucoup de cuir. » Puis je le lui présentai. Il lui plut ; il en répartit une partie entre ses patrices et ordonna que le reste fût mis dans un lieu, consigné par écrit et gardé.
+
+
+        Quand je vis sa bonne humeur, je dis : « Ô roi, j''ai vu un homme sortir de chez toi ; c''est l''envoyé d''un ennemi à nous, qui a versé notre sang et tué nos nobles et les meilleurs d''entre nous. Donne-le-moi, que je le tue. » Il s''en mit en colère, leva la main et en frappa mon nez d''un coup dont je crus qu''il l''avait cassé. Mes narines se mirent à couler, et je recueillais le sang avec mes vêtements. J''éprouvai une humiliation telle que, si la terre s''était fendue sous moi, j''y serais entré, de peur de lui. Puis je dis : « Ô roi, si j''avais pensé que tu détesterais ce que j''ai dit, je ne te l''aurais pas demandé. » Il eut honte et dit : « Ô ʿAmr, me demandes-tu de te donner, pour que tu le tues, l''envoyé de celui à qui vient le plus grand Nāmūs, qui venait à Moïse et qui venait à Jésus ? » ʿAmr dit : Allah changea mon cœur de ce qu''il était, et je me dis en moi-même : « Les Arabes et les non-Arabes ont reconnu cette vérité, et toi, tu t''y opposes ! » Puis je dis : « L''attestes-tu, ô roi ? » Il dit : « Oui, je l''atteste devant Allah, ô ʿAmr. Obéis-moi et suis-le, car, par Allah, il est sur la vérité, et il l''emportera sur ceux qui s''opposent à lui, comme Moïse l''a emporté sur Pharaon et ses soldats. » Je dis : « Reçois-tu pour lui mon allégeance sur l''islam ? » Il dit : « Oui. » Il étendit la main et reçut mon allégeance sur l''islam. Puis il fit apporter une bassine, lava le sang de moi et me vêtit d''habits, car mes habits s''étaient remplis de sang et je les avais jetés.
+
+
+        Puis je sortis vers mes compagnons. Quand ils virent les habits du Négus, ils s''en réjouirent et dirent : « As-tu obtenu de ton ami ce que tu voulais ? » Je leur dis : « Je n''ai pas voulu lui en parler la première fois, et j''ai dit : je reviendrai à lui. » Ils dirent : « L''avis est ce que tu as pensé. »'
+      en: 'In the name of Allah, the All-Merciful, the Most Merciful. Lord, make it easy and help, by Your might and Your strength.
+
+
+        §The year eight of the Prophetic Hijra. Section on the Islam of ''Amr ibn al-''As, Khalid ibn al-Walid and ''Uthman ibn Talha ibn Abi Talha, may Allah be pleased with them§
+
+
+        Their coming was in the first part of the year eight, by what will come. Part of that has gone before, in what Ibn Ishaq mentioned after the killing of Abu Rafi'' the Jew [note from the edition: his name was Sallam ibn Abi al-Huqayq, Abu Rafi'', the one-eyed; five of the companions of the Messenger of Allah killed him at Khaybar], and that was in the year five of the Hijra. But the hafiz al-Bayhaqi mentioned it only here, after the ''umra of fulfillment. He reported by the route of al-Waqidi, with his chain, that ''Amr ibn al-''As said: I kept away from Islam, stubborn against it. I was present at Badr with the polytheists and escaped; then I was present at Uhud and escaped; then I was present at the Trench and escaped. He said: I said to myself: "How I labor! By Allah, Muhammad will prevail over Quraysh." I went off to my property at ar-Raht and saw less of the people, that is, of meeting them.
+
+
+        When al-Hudaybiya came, and the Messenger of Allah ﷺ went off with the truce, and Quraysh went back to Mecca, I began to say: "Next year Muhammad will enter Mecca with his companions. Mecca is no place to stay, nor is at-Ta''if, and nothing is better than leaving." I was still far from Islam, and I thought that, if all Quraysh embraced Islam, I would not embrace it. I came to Mecca and gathered some men of my people, who used to follow my view, listen to me and put me forward in what befell them. I said to them: "What am I among you?" They said: "The man of our counsel and our spokesman, with a soul of good omen and a blessed affair." I said: "You know that, by Allah, I see the affair of Muhammad rising above affairs in a detestable way. I have had an idea." They said: "What is it?" I said: "Let us join the Negus and be with him. If Muhammad prevails, we will be with the Negus: to be under the hand of the Negus is dearer to us than to be under the hand of Muhammad; and if Quraysh prevail, we are people they know." They said: "This is the right idea." I said: "Then gather what we will give him." What he most liked to be given from our land was leather. We carried much leather, then went out until we came to the Negus.
+
+
+        By Allah, we were with him when ''Amr ibn Umayya ad-Damri came, whom the Messenger of Allah ﷺ had sent with a letter that he had written, for him to give him in marriage Umm Habiba bint Abi Sufyan. [Note from the edition: thus in the original; in Ibn Hisham, he had come about the matter of Ja''far and his companions; in as-Suhayli, he brought the letter of the Prophet, may Allah''s blessing and peace be upon him, in which was his call to Islam.] He went in to him, then went out from him. I said to my companions: "This is ''Amr ibn Umayya. If I went in to the Negus and asked him for him, he would give him to me, and I would strike off his head. If I do that, Quraysh will be glad, and I will have acted for them by killing the envoy of Muhammad." I went in to the Negus and prostrated to him, as I used to do. He said: "Welcome to my friend! Have you brought me some gift from your land?" I said: "Yes, O king, I have brought you much leather as a gift." Then I presented it to him. It pleased him; he shared out some of it among his patricians and ordered that the rest be put in a place, recorded in writing and kept.
+
+
+        When I saw his good mood, I said: "O king, I saw a man go out from you; he is the envoy of an enemy of ours who has shed our blood and killed our nobles and our best men. Give him to me, that I may kill him." He became angry at that, raised his hand and struck my nose with it a blow that I thought had broken it. My nostrils started to run, and I was catching the blood with my clothes. Such humiliation came upon me that, had the earth split under me, I would have entered it out of fear of him. Then I said: "O king, had I thought that you would hate what I said, I would not have asked you." He was ashamed and said: "O ''Amr, do you ask me to give you, so that you may kill him, the envoy of one to whom comes the greatest Namus, who used to come to Moses and who used to come to Jesus?" ''Amr said: Allah changed my heart from what it had been, and I said to myself: "The Arabs and the non-Arabs have recognized this truth, and you oppose it!" Then I said: "Do you bear witness to this, O king?" He said: "Yes, I bear witness to it before Allah, O ''Amr. Obey me and follow him, for by Allah he is upon the truth, and he will prevail over those who oppose him, as Moses prevailed over Pharaoh and his hosts." I said: "Will you take my pledge to him upon Islam?" He said: "Yes." He stretched out his hand and took my pledge upon Islam. Then he called for a basin, washed the blood off me and dressed me in clothes, for my clothes had become filled with blood and I had thrown them away.
+
+
+        Then I went out to my companions. When they saw the clothing of the Negus, they were glad of it and said: "Did you get from your friend what you wanted?" I said to them: "I did not like to speak to him the first time, and I said: I will come back to him." They said: "The right view is what you have seen."'
+      id: 'Dengan nama Allah Yang Maha Pengasih, Maha Penyayang. Wahai Tuhanku, mudahkanlah dan tolonglah dengan daya dan kekuatan-Mu.
+
+
+        §Tahun kedelapan Hijrah Nabi. Bagian tentang keislaman ''Amr bin al-''Ash, Khalid bin al-Walid dan ''Utsman bin Thalhah bin Abi Thalhah, semoga Allah meridai mereka§
+
+
+        Kedatangan mereka terjadi pada awal tahun delapan, menurut yang akan datang. Sebagian dari itu telah lalu, dalam apa yang disebutkan Ibnu Ishaq setelah terbunuhnya Abu Rafi'' si Yahudi [catatan edisi: namanya Sallam bin Abi al-Huqaiq, Abu Rafi'', yang bermata satu; lima sahabat Rasulullah membunuhnya di Khaibar], dan itu pada tahun lima Hijriah. Tetapi al-Hafizh al-Baihaqi menyebutkannya hanya di sini, setelah umrah qadha. Ia meriwayatkan melalui jalur al-Waqidi, dengan sanadnya, bahwa ''Amr bin al-''Ash berkata: aku menjauhi Islam dan menentangnya. Aku hadir di Badr bersama kaum musyrikin dan selamat; kemudian hadir di Uhud dan selamat; kemudian hadir di Khandaq dan selamat. Ia berkata: aku berkata dalam hati: "Betapa aku bersusah payah! Demi Allah, Muhammad akan menang atas Quraisy." Aku pergi ke hartaku di ar-Rahth dan mengurangi orang-orang, yakni pertemuan dengan mereka.
+
+
+        Ketika tiba Hudaibiyah, dan Rasulullah ﷺ pergi dengan perdamaian, dan Quraisy kembali ke Makkah, aku mulai berkata: "Tahun depan Muhammad akan memasuki Makkah bersama sahabat-sahabatnya. Makkah bukan tempat tinggal, begitu pula Tha''if, dan tidak ada yang lebih baik daripada pergi." Aku masih jauh dari Islam, dan aku berpandangan bahwa seandainya seluruh Quraisy masuk Islam, aku tidak akan masuk Islam. Aku tiba di Makkah dan mengumpulkan beberapa orang kaumku, yang mengikuti pendapatku, mendengarkanku dan mendahulukanku dalam apa yang menimpa mereka. Aku berkata kepada mereka: "Bagaimana kedudukanku di antara kalian?" Mereka berkata: "Pemilik pendapat kami dan juru bicara kami, dengan jiwa yang membawa keberuntungan dan urusan yang diberkahi." Aku berkata: "Kalian tahu bahwa, demi Allah, aku melihat urusan Muhammad meninggi di atas segala urusan dengan ketinggian yang dibenci. Aku punya suatu pendapat." Mereka berkata: "Apa itu?" Aku berkata: "Kita bergabung dengan Najasyi dan tinggal bersamanya. Jika Muhammad menang, kita berada di sisi Najasyi: berada di bawah tangan Najasyi lebih kita sukai daripada berada di bawah tangan Muhammad; dan jika Quraisy menang, kita adalah orang yang telah mereka kenal." Mereka berkata: "Inilah pendapat yang tepat." Aku berkata: "Kumpulkanlah apa yang akan kita hadiahkan kepadanya." Yang paling ia sukai untuk dihadiahkan kepadanya dari negeri kami adalah kulit. Kami membawa banyak kulit, lalu keluar hingga tiba pada Najasyi.
+
+
+        Demi Allah, kami berada di sisinya ketika datang ''Amr bin Umayyah adh-Dhamri, yang diutus Rasulullah ﷺ dengan surat yang beliau tulis, agar ia menikahkan beliau dengan Ummu Habibah binti Abi Sufyan. [Catatan edisi: demikian dalam naskah asli; dalam Ibnu Hisyam, ia datang mengenai urusan Ja''far dan kawan-kawannya; dalam as-Suhaili, ia membawa surat Nabi, semoga shalawat dan salam Allah atasnya, yang berisi seruannya kepada Islam.] Ia masuk kepadanya, lalu keluar dari sisinya. Aku berkata kepada teman-temanku: "Ini ''Amr bin Umayyah. Seandainya aku masuk kepada Najasyi dan memintanya darinya, ia akan memberikannya kepadaku, lalu kupenggal lehernya. Jika aku melakukan itu, Quraisy akan gembira, dan aku telah berjasa bagi mereka dengan membunuh utusan Muhammad." Aku masuk kepada Najasyi dan sujud kepadanya sebagaimana biasa kulakukan. Ia berkata: "Selamat datang temanku! Apakah engkau menghadiahkan kepadaku sesuatu dari negerimu?" Aku berkata: "Ya, wahai raja, aku menghadiahkan kepadamu banyak kulit." Lalu aku menyodorkannya. Ia menyukainya; ia membagikan sebagiannya di antara para pembesarnya dan memerintahkan agar sisanya dimasukkan ke suatu tempat, dicatat dan dijaga.
+
+
+        Ketika aku melihat hatinya senang, aku berkata: "Wahai raja, aku melihat seorang laki-laki keluar dari sisimu; ia utusan musuh kami yang telah menumpahkan darah kami dan membunuh pembesar dan orang-orang terbaik kami. Berikanlah ia kepadaku agar aku membunuhnya." Ia marah karena itu, mengangkat tangannya dan memukul hidungku dengan pukulan yang kukira telah mematahkannya. Lubang hidungku mengalirkan darah, dan aku menadahi darah itu dengan pakaianku. Aku ditimpa kehinaan yang seandainya bumi terbelah, tentu aku masuk ke dalamnya karena takut kepadanya. Kemudian aku berkata: "Wahai raja, seandainya aku mengira engkau membenci apa yang kukatakan, tentu aku tidak memintanya kepadamu." Ia merasa malu dan berkata: "Wahai ''Amr, apakah engkau memintaku memberikan kepadamu, agar engkau membunuhnya, utusan orang yang didatangi Namus yang paling agung, yang dahulu datang kepada Musa dan yang dahulu datang kepada ''Isa?" ''Amr berkata: Allah mengubah hatiku dari keadaanku semula, dan aku berkata dalam hati: "Orang Arab dan bukan Arab telah mengenal kebenaran ini, sedangkan engkau menyelisihinya!" Kemudian aku berkata: "Apakah engkau bersaksi atas ini, wahai raja?" Ia berkata: "Ya, aku bersaksi atasnya di hadapan Allah, wahai ''Amr. Taatilah aku dan ikutilah dia, karena demi Allah ia berada di atas kebenaran, dan ia akan menang atas orang yang menyelisihinya sebagaimana Musa menang atas Fir''aun dan bala tentaranya." Aku berkata: "Maukah engkau menerima baiatku untuknya atas Islam?" Ia berkata: "Ya." Ia mengulurkan tangannya dan menerima baiatku atas Islam. Kemudian ia meminta sebuah baskom, membasuh darah dariku dan memberiku pakaian, karena pakaianku telah penuh darah dan kubuang.
+
+
+        Kemudian aku keluar kepada teman-temanku. Ketika mereka melihat pakaian Najasyi, mereka gembira karenanya dan berkata: "Apakah engkau memperoleh dari temanmu apa yang engkau inginkan?" Aku berkata kepada mereka: "Aku tidak suka membicarakannya kepadanya pada kali pertama, dan aku berkata: aku akan kembali kepadanya." Mereka berkata: "Pendapat yang tepat adalah apa yang engkau lihat."'
+  quiz:
+  - block: 0
+    question:
+      ar: لماذا أراد عمرو أن يلحق بالنجاشي؟
+      fr: Pourquoi ʿAmr veut-il rejoindre le Négus ?
+      en: Why does 'Amr want to join the Negus?
+      id: Mengapa 'Amr ingin bergabung dengan Najasyi?
+    options:
+      ar:
+      - كي لا يكون تحت يد محمد ﷺ إن ظهر
+      - للتجارة
+      - ليرد جعفرا
+      - ليتعلم دينه
+      fr:
+      - pour ne pas être sous la main de Muḥammad ﷺ s'il l'emporte
+      - pour commercer
+      - pour ramener Jaʿfar
+      - pour apprendre sa religion
+      en:
+      - so as not to be under the hand of Muhammad ﷺ if he prevails
+      - to trade
+      - to bring back Ja'far
+      - to learn his religion
+      id:
+      - agar tidak berada di bawah tangan Muhammad ﷺ bila beliau menang
+      - untuk berdagang
+      - untuk membawa pulang Ja'far
+      - untuk mempelajari agamanya
+  - block: 0
+    question:
+      ar: ماذا طلب عمرو من النجاشي؟
+      fr: Que demande ʿAmr au Négus ?
+      en: What does 'Amr ask of the Negus?
+      id: Apa yang diminta 'Amr kepada Najasyi?
+    options:
+      ar:
+      - أن يعطيه عمرو بن أمية ليقتله
+      - أن يعطيه سفينة
+      - أن يحارب المدينة
+      - أن يعطيه مالا
+      fr:
+      - de lui livrer ʿAmr ibn Umayya pour le tuer
+      - de lui donner un bateau
+      - d'attaquer Médine
+      - de lui donner de l'argent
+      en:
+      - to hand over 'Amr ibn Umayya so he can kill him
+      - to give him a ship
+      - to attack Medina
+      - to give him money
+      id:
+      - menyerahkan 'Amr bin Umayyah untuk dibunuhnya
+      - memberinya kapal
+      - menyerang Madinah
+      - memberinya uang
+  - block: 0
+    question:
+      ar: ماذا فعل عمرو بعد كلام النجاشي؟
+      fr: Que fait ʿAmr après les paroles du Négus ?
+      en: What does 'Amr do after the Negus's words?
+      id: Apa yang dilakukan 'Amr setelah ucapan Najasyi?
+    options:
+      ar:
+      - بايع على الإسلام
+      - رجع إلى مكة غاضبا
+      - سأله مرة ثانية
+      - أخبر أصحابه بإسلامه
+      fr:
+      - il prête allégeance sur l'islam
+      - il rentre à La Mecque en colère
+      - il redemande l'envoyé
+      - il annonce son islam à ses compagnons
+      en:
+      - he gives the pledge upon Islam
+      - he goes back to Mecca angry
+      - he asks for the envoy again
+      - he tells his companions of his Islam
+      id:
+      - ia berbaiat atas Islam
+      - ia kembali ke Makkah dengan marah
+      - ia meminta utusan itu lagi
+      - ia memberitahukan keislamannya kepada teman-temannya
+- id: khalid.02
+  title:
+    ar: عمرو على طريق المدينة
+    fr: ʿAmr sur la route de Médine
+    en: '''Amr on the road to Medina'
+    id: '''Amr di jalan menuju Madinah'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 237
+    quran_refs: []
+    text_ar: 'قال ففارقتهم وكأنى أعمد الى حاجة فعمدت الى موضع السفن فأجد سفينة قد شحنت تدفع، قال فركبت معهم ودفعوها حتى انتهوا الى الشعبة وخرجت من السفينة ومعى نفقة، فابتعت بعيرا وخرجت أريد المدينة حتى مررت على مر الظهران، ثم مضيت حتى إذا كنت بالهدة فإذا رجلان قد سبقاني بغير كثير يريدان منزلا وأحدهما داخل في الخيمة والآخر يمسك الراحلتين، قال فنظرت فإذا خالد بن الوليد، قال قلت أين تريد؟ قال محمدا، دخل الناس في الإسلام فلم يبق أحد به طعم، والله لو أقمت لاخذ برقابنا كما يؤخذ برقبة الضبع في مغارتها، قلت وأنا الله قد أردت محمدا وأردت الإسلام، فخرج عثمان بن طلحة فرحب بى فنزلنا جميعا في المنزل. ثم اتفقنا حتى أتينا المدينة فما أنس قول رجل لقيناه ببئر أبى عتبة يصيح: يا رباح يا رباح يا رباح، فتفاءلنا بقوله وسرنا، ثم نظر إلينا فأسمعه يقول: قد أعطت مكة المقادة بعد هذين، وظننت أنه يعنيني ويعنى خالد بن الوليد وولى مدبرا الى المسجد سريعا فظننت أنه بشر رسول الله ﷺ بقدومنا فكان كما ظننت، وأنخنا بالحرة فلبسنا من صالح ثيابنا، ثم نودي بالعصر فانطلقنا على أظلعنا عليه، وإن لوجهه تهللا والمسلمون حوله قد سروا بإسلامنا فتقدم خالد بن الوليد فبايع، ثم تقدم عثمان بن طلحة فبايع، ثم تقدمت فو الله ما هو إلا أن جلست بين يديه فما استطعت أن أرفع طرفي حياء منه. قال فبايعته على أن يغفر لى ما تقدم من ذنبي ولم يحضرني ما تأخر، فقال «إن الإسلام يجب ما كان قبله، والهجرة تجب ما كان قبلها» قال فو الله ما عدل بى رسول الله ﷺ وبخالد بن الوليد أحدا من أصحابه في أمر حزبه منذ أسلمنا، ولقد كنا عند أبى بكر بتلك المنزلة، ولقد كنت عند عمر بتلك الحالة وكان عمر على خالد كالعاتب.'
+    text:
+      fr: 'Il dit : je les quittai, comme si je me rendais à une affaire, et je me dirigeai vers le lieu des bateaux. J''y trouvai un bateau chargé qui partait. Il dit : je montai avec eux, et ils le poussèrent jusqu''à arriver à ash-Shuʿba. Je sortis du bateau, ayant avec moi de quoi dépenser. J''achetai un chameau et partis, voulant Médine, jusqu''à passer par Marr aẓ-Ẓahrān. Puis je continuai et, quand je fus à al-Hadda, voilà deux hommes qui m''y avaient devancé de peu, cherchant une halte ; l''un entrait dans la tente et l''autre tenait les deux montures. Il dit : je regardai, et c''était Khālid ibn al-Walīd. Je dis : « Où veux-tu aller ? » Il dit : « Vers Muḥammad. Les gens sont entrés dans l''islam, et il ne reste personne qui ait de la saveur. Par Allah, si je restais, il nous saisirait par le cou, comme on saisit l''hyène par le cou dans sa tanière. » Je dis : « Et moi, par Allah, je veux Muḥammad et je veux l''islam. » ʿUthmān ibn Ṭalḥa sortit et me souhaita la bienvenue, et nous fîmes halte tous ensemble à cette étape.
+
+
+        Puis nous allâmes d''accord jusqu''à arriver à Médine. Je n''oublie pas la parole d''un homme que nous rencontrâmes au puits d''Abū ʿUtba et qui criait : « Ô Rabāḥ ! Ô Rabāḥ ! Ô Rabāḥ ! » Nous prîmes sa parole pour un bon augure et avançâmes. Puis il nous regarda, et je l''entendis dire : « La Mecque a donné sa bride, après ces deux-là. » Je pensai qu''il me désignait, moi et Khālid ibn al-Walīd. Il s''en retourna vite vers la mosquée, et je pensai qu''il annonçait au Messager d''Allah ﷺ la bonne nouvelle de notre arrivée ; et ce fut comme je l''avais pensé.
+
+
+        Nous fîmes agenouiller nos montures à al-Ḥarra et revêtîmes de nos bons habits. Puis on appela à la prière du ʿaṣr, et nous allâmes jusqu''à paraître devant lui [le texte porte « ʿalā aẓlaʿnā », lire : ḥattā iṭṭalaʿnā]. Son visage rayonnait, et les musulmans autour de lui se réjouissaient de notre islam. Khālid ibn al-Walīd s''avança et prêta allégeance ; puis ʿUthmān ibn Ṭalḥa s''avança et prêta allégeance ; puis je m''avançai et, par Allah, à peine fus-je assis devant lui que je ne pus lever le regard, par pudeur devant lui. Il dit : je lui prêtai allégeance à condition qu''il me fût pardonné ce qui avait précédé de mes péchés, et ce qui était à venir ne me vint pas à l''esprit. Il dit : « L''islam efface ce qui était avant lui, et l''émigration efface ce qui était avant elle. » Il dit : par Allah, depuis que nous embrassâmes l''islam, le Messager d''Allah ﷺ n''égala à moi et à Khālid ibn al-Walīd aucun de ses compagnons, dans une affaire qui le préoccupait. Nous eûmes ce même rang auprès d''Abū Bakr ; j''eus auprès de ʿUmar cette même place, et ʿUmar était envers Khālid comme quelqu''un qui fait des reproches.'
+      en: 'He said: I left them, as if I were going about some business, and made for the place of the ships. I found a ship that had been loaded and was setting off. He said: I got on with them, and they pushed it off until they came to ash-Shu''ba. I got off the ship, having money with me. I bought a camel and went out making for Medina, until I passed by Marr az-Zahran. Then I went on and, when I was at al-Hadda, there were two men who had got there not long before me, wanting a halting place; one of them was entering the tent and the other was holding the two mounts. He said: I looked, and it was Khalid ibn al-Walid. I said: "Where do you mean to go?" He said: "To Muhammad. The people have entered Islam, and no one with any savor is left. By Allah, if I stayed, he would seize us by the neck as the hyena is seized by the neck in its den." I said: "And I, by Allah, mean to go to Muhammad and want Islam." ''Uthman ibn Talha came out and welcomed me, and we all halted at that place.
+
+
+        Then we went on in agreement until we came to Medina. I do not forget the words of a man we met at the well of Abu ''Utba, shouting: "O Rabah! O Rabah! O Rabah!" We took his words as a good omen and went on. Then he looked at us, and I heard him say: "Mecca has given up its rein, after these two." I thought that he meant me and Khalid ibn al-Walid. He turned back quickly to the mosque, and I thought that he was giving the Messenger of Allah ﷺ the good news of our coming; and it was as I thought.
+
+
+        We made our mounts kneel at al-Harra and put on some of our good clothes. Then the call was given for ''asr, and we went until we appeared before him [the text has "''ala azla''na", read: hatta ittala''na]. His face was beaming, and the Muslims around him were glad of our Islam. Khalid ibn al-Walid went forward and gave the pledge; then ''Uthman ibn Talha went forward and gave the pledge; then I went forward and, by Allah, no sooner had I sat before him than I could not raise my gaze, out of modesty before him. He said: I gave him the pledge on condition that what had gone before of my sins be forgiven me, and what was to come did not occur to me. He said: "Islam cuts off what was before it, and the emigration cuts off what was before it." He said: by Allah, since we embraced Islam, the Messenger of Allah ﷺ did not hold any of his companions equal to me and Khalid ibn al-Walid in a matter that concerned him. We had that same rank with Abu Bakr; I had that same standing with ''Umar, and ''Umar was toward Khalid like one who reproaches.'
+      id: 'Ia berkata: aku berpisah dari mereka, seakan-akan aku menuju suatu keperluan, dan aku menuju tempat kapal-kapal. Aku mendapati sebuah kapal yang telah dimuati dan akan berangkat. Ia berkata: aku naik bersama mereka, dan mereka mendorongnya hingga sampai di asy-Syu''bah. Aku keluar dari kapal, dan padaku ada bekal uang. Aku membeli unta dan keluar menuju Madinah hingga melewati Marr azh-Zhahran. Kemudian aku berjalan, dan ketika berada di al-Haddah, ada dua orang yang mendahuluiku tidak lama, mencari tempat singgah; salah satunya masuk ke kemah dan yang lain memegang kedua tunggangan. Ia berkata: aku memandang, ternyata Khalid bin al-Walid. Aku berkata: "Ke mana engkau hendak pergi?" Ia berkata: "Kepada Muhammad. Orang-orang telah masuk Islam, dan tidak tersisa seorang pun yang berasa. Demi Allah, seandainya aku tetap tinggal, ia akan menangkap leher kita sebagaimana leher dubuk ditangkap di dalam liangnya." Aku berkata: "Aku pun, demi Allah, menuju Muhammad dan menginginkan Islam." ''Utsman bin Thalhah keluar dan menyambutku, dan kami semua singgah di tempat itu.
+
+
+        Kemudian kami berjalan bersepakat hingga sampai di Madinah. Aku tidak lupa ucapan seorang laki-laki yang kami temui di sumur Abu ''Utbah, yang berteriak: "Wahai Rabah! Wahai Rabah! Wahai Rabah!" Kami menganggap ucapannya pertanda baik dan berjalan. Kemudian ia memandang kami, dan aku mendengarnya berkata: "Makkah telah menyerahkan tali kendalinya setelah kedua orang ini." Aku mengira ia memaksudkan aku dan Khalid bin al-Walid. Ia berbalik dengan cepat ke masjid, dan aku mengira ia menyampaikan kabar gembira kepada Rasulullah ﷺ tentang kedatangan kami; dan ternyata sebagaimana kukira.
+
+
+        Kami menderumkan unta di al-Harrah dan memakai pakaian kami yang bagus. Kemudian diserukan azan Ashar, dan kami pergi hingga tampak di hadapan beliau [teks memuat "''ala azhla''na", baca: hatta iththala''na]. Wajahnya berseri-seri, dan kaum muslimin di sekelilingnya gembira dengan keislaman kami. Khalid bin al-Walid maju dan berbaiat; kemudian ''Utsman bin Thalhah maju dan berbaiat; kemudian aku maju dan, demi Allah, baru saja aku duduk di hadapan beliau, aku tidak mampu mengangkat pandanganku karena malu kepadanya. Ia berkata: aku membaiatnya dengan syarat diampuni dosaku yang telah lalu, dan yang akan datang tidak terlintas padaku. Beliau bersabda: "Sesungguhnya Islam menghapus apa yang sebelumnya, dan hijrah menghapus apa yang sebelumnya." Ia berkata: demi Allah, sejak kami masuk Islam Rasulullah ﷺ tidak menyamakan seorang pun dari sahabatnya denganku dan Khalid bin al-Walid dalam perkara yang merisaukannya. Kami mempunyai kedudukan itu pula di sisi Abu Bakar; dan aku di sisi ''Umar dalam keadaan itu, sedangkan ''Umar terhadap Khalid seperti orang yang mencela.'
+  - kind: hadith
+    folded: true
+    page: 238
+    quran_refs: []
+    text_ar: 'قال عبد الحميد بن جعفر شيخ الواقدي: فذكرت هذا الحديث ليزيد بن حبيب فقال: أخبرنى راشد مولى حبيب بن أبى أوس الثقفي عن مولاه حبيب عن عمرو بن العاص نحو ذلك. قلت: كذلك رواه محمد بن إسحاق عن يزيد بن أبى حبيب عن راشد عن مولاه حبيب [قال] حدثني عمرو بن العاص من فيه، فذكر ما تقدم في سنة خمس بعد مقتل أبى رافع، وسياق الواقدي أبسط وأحسن. قال الواقدي عن شيخه عبد الحميد: فقلت ليزيد بن أبى حبيب وقّت لك متى قدم عمرو وخالد؟ قال لا إلا أنه قال قبل الفتح، قلت فان أبى أخبرنى ان عمرا وخالدا وعثمان بن طلحة قدموا لهلال صفر سنة ثمان، وسيأتي عند وفاة عمرو من صحيح مسلم ما يشهد لسياق إسلامه وكيفية حسن صحبته لرسول الله ﷺ مدة حياته، وكيف مات وهو يتأسف على ما كان منه في مدة مباشرته الامارة بعده عليه الصلاة والسلام، وصفة موته رضي الله عنه.'
+    text:
+      fr: 'ʿAbd al-Ḥamīd ibn Jaʿfar, le maître d''al-Wāqidī, dit : je mentionnai ce ḥadīth à Yazīd ibn Ḥabīb [plus bas : ibn Abī Ḥabīb], et il dit : Rāshid, l''affranchi de Ḥabīb ibn Abī Aws ath-Thaqafī, m''a informé, de son maître Ḥabīb, de ʿAmr ibn al-ʿĀṣ, à peu près de même.
+
+
+        Je dis : ainsi l''a rapporté Muḥammad ibn Isḥāq, avec sa chaîne, de ʿAmr ibn al-ʿĀṣ, de sa propre bouche, et il a mentionné ce qui a précédé en l''an cinq, après le meurtre d''Abū Rāfiʿ ; le récit d''al-Wāqidī est plus développé et meilleur. Al-Wāqidī dit, de son maître ʿAbd al-Ḥamīd : je dis à Yazīd ibn Abī Ḥabīb : « T''a-t-il fixé quand arrivèrent ʿAmr et Khālid ? » Il dit : « Non, sinon qu''il a dit : avant la conquête. » Je dis : « Mon père m''a informé que ʿAmr, Khālid et ʿUthmān ibn Ṭalḥa arrivèrent à la nouvelle lune de Ṣafar de l''an huit. » Viendra, à la mort de ʿAmr, tiré du Ṣaḥīḥ de Muslim, ce qui témoigne pour le récit de son islam, et la manière dont il fut un bon compagnon du Messager d''Allah ﷺ tout le temps de sa vie, et comment il mourut en regrettant ce qui avait été de lui pendant le temps où il exerça le commandement après lui, que la prière et la paix soient sur lui, et la description de sa mort, qu''Allah l''agrée.'
+      en: '''Abd al-Hamid ibn Ja''far, the shaykh of al-Waqidi, said: I mentioned this hadith to Yazid ibn Habib [below: ibn Abi Habib], and he said: Rashid, the freedman of Habib ibn Abi Aws ath-Thaqafi, told me, from his patron Habib, from ''Amr ibn al-''As, much the same.
+
+
+        I say: thus Muhammad ibn Ishaq reported it, with his chain, from ''Amr ibn al-''As, from his own mouth, and he mentioned what has gone before in the year five, after the killing of Abu Rafi''; al-Waqidi''s account is fuller and better. Al-Waqidi said, from his shaykh ''Abd al-Hamid: I said to Yazid ibn Abi Habib: "Did he set a time for you when ''Amr and Khalid came?" He said: "No, except that he said: before the conquest." I said: "My father told me that ''Amr, Khalid and ''Uthman ibn Talha came at the new moon of Safar of the year eight." There will come, at the death of ''Amr, from the Sahih of Muslim, what bears witness to the account of his Islam, and how good a companion he was to the Messenger of Allah ﷺ all his life, and how he died regretting what had been from him in the time when he exercised command after him, may blessing and peace be upon him, and the description of his death, may Allah be pleased with him.'
+      id: '''Abdul Hamid bin Ja''far, guru al-Waqidi, berkata: aku menyebutkan hadits ini kepada Yazid bin Habib [di bawah: bin Abi Habib], dan ia berkata: Rasyid, maula Habib bin Abi Aus ats-Tsaqafi, memberitahuku, dari tuannya Habib, dari ''Amr bin al-''Ash, serupa dengan itu.
+
+
+        Aku berkata: demikianlah Muhammad bin Ishaq meriwayatkannya, dengan sanadnya, dari ''Amr bin al-''Ash, dari mulutnya sendiri, dan ia menyebutkan apa yang telah lalu pada tahun lima, setelah terbunuhnya Abu Rafi''; penuturan al-Waqidi lebih luas dan lebih baik. Al-Waqidi berkata, dari gurunya ''Abdul Hamid: aku berkata kepada Yazid bin Abi Habib: "Apakah ia menentukan bagimu kapan ''Amr dan Khalid datang?" Ia berkata: "Tidak, hanya saja ia berkata: sebelum penaklukan." Aku berkata: "Ayahku memberitahuku bahwa ''Amr, Khalid dan ''Utsman bin Thalhah datang pada hilal Shafar tahun delapan." Akan datang pada bahasan wafatnya ''Amr, dari Shahih Muslim, apa yang menguatkan penuturan keislamannya, dan bagaimana baiknya persahabatannya dengan Rasulullah ﷺ sepanjang hidupnya, dan bagaimana ia wafat dengan menyesali apa yang terjadi darinya selama ia memegang kepemimpinan sepeninggal beliau, semoga shalawat dan salam atasnya, dan gambaran kematiannya, semoga Allah meridainya.'
+  quiz:
+  - block: 0
+    question:
+      ar: من لقي عمرو بالهدة؟
+      fr: Qui ʿAmr rencontre-t-il à al-Hadda ?
+      en: Whom does 'Amr meet at al-Hadda?
+      id: Siapa yang ditemui 'Amr di al-Haddah?
+    options:
+      ar:
+      - خالد بن الوليد وعثمان بن طلحة
+      - صفوان وعكرمة
+      - أبا سفيان
+      - سهيل بن عمرو
+      fr:
+      - Khālid ibn al-Walīd et ʿUthmān ibn Ṭalḥa
+      - Ṣafwān et ʿIkrima
+      - Abū Sufyān
+      - Suhayl ibn ʿAmr
+      en:
+      - Khalid ibn al-Walid and 'Uthman ibn Talha
+      - Safwan and 'Ikrima
+      - Abu Sufyan
+      - Suhayl ibn 'Amr
+      id:
+      - Khalid bin al-Walid dan 'Utsman bin Thalhah
+      - Shafwan dan 'Ikrimah
+      - Abu Sufyan
+      - Suhail bin 'Amr
+  - block: 0
+    question:
+      ar: لماذا لم يرفع عمرو طرفه؟
+      fr: Pourquoi ʿAmr ne peut-il lever le regard devant le Messager d'Allah ﷺ ?
+      en: Why can 'Amr not raise his gaze before the Messenger of Allah ﷺ?
+      id: Mengapa 'Amr tidak mampu mengangkat pandangannya di hadapan Rasulullah ﷺ?
+    options:
+      ar:
+      - حياء منه
+      - لتعب السفر
+      - لوجع في عينيه
+      - لأنه كان غاضبا
+      fr:
+      - par pudeur
+      - par fatigue du voyage
+      - par mal aux yeux
+      - par colère
+      en:
+      - out of modesty
+      - from the fatigue of travel
+      - from pain in his eyes
+      - out of anger
+      id:
+      - karena malu
+      - karena lelah perjalanan
+      - karena sakit mata
+      - karena marah
+  - block: 0
+    question:
+      ar: ماذا يفعل الإسلام والهجرة بما قبلهما؟
+      fr: Que font l'islam et l'émigration à ce qui était avant eux ?
+      en: What do Islam and the emigration do to what was before them?
+      id: Apa yang dilakukan Islam dan hijrah terhadap apa yang sebelumnya?
+    options:
+      ar:
+      - يجبانه
+      - يزيدانه
+      - يؤخرانه
+      - لا يغيرانه
+      fr:
+      - ils l'effacent
+      - ils l'augmentent
+      - ils le retardent
+      - ils n'y changent rien
+      en:
+      - they cut it off
+      - they increase it
+      - they delay it
+      - they change nothing of it
+      id:
+      - menghapusnya
+      - menambahnya
+      - menundanya
+      - tidak mengubahnya
+- id: khalid.03
+  title:
+    ar: طريق إسلام خالد بن الوليد
+    fr: 'Khālid : la lettre et le songe'
+    en: 'Khalid: the letter and the dream'
+    id: 'Khalid: surat dan mimpi'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 238
+    quran_refs: []
+    text_ar: '§طريق إسلام خالد بن الوليد§ قال الواقدي: حدثني يحيى بن المغيرة بن عبد الرحمن بن الحارث بن هشام قال سمعت أبى يحدث عن خالد بن الوليد قال: لما أراد الله بى ما أراد من الخير قذف في قلبي الإسلام وحضرني رشدي، فقلت قد شهدت هذه المواطن كلها على محمد ﷺ، فليس في موطن أشهده الا انصرف وأنا أرى في نفسي أنى موضع في غير شيء، وأن محمدا سيظهر، فلما خرج رسول الله ﷺ الى الحديبيّة خرجت في خيل من المشركين فلقيت رسول الله ﷺ في أصحابه بعسفان، فقمت بإزائه وتعرضت له فصلّى بأصحابه الظهر أمامنا فهممنا أن نغير عليهم ثم لم يعزم لنا - وكانت فيه خيرة - فاطلع على ما في أنفسنا من الهم به فصلّى بأصحابه صلاة العصر صلاة الخوف، فوقع ذلك منا موقعا وقلت الرجل ممنوع فاعتزلنا، وعدل عن سير خيلنا وأخذ ذات اليمين، فلما صالح قريشا بالحديبية ودافعته قريش بالرواح قلت في نفسي أي شيء بقي؟ أين أذهب الى النجاشي! فقد اتبع محمد وأصحابه عنده آمنون، فاخرج الى هرقل فأخرج من ديني الى نصرانية أو يهودية، فأقيم في عجم، فأقيم في داري بمن بقي فانا في ذلك إذ دخل رسول الله ﷺ مكة في عمرة القضية فتغيبت ولم أشهد دخوله، وكان أخى الوليد بن الوليد قد دخل مع النبي ﷺ في عمرة القضية، فطلبني فلم يجدني فكتب الى كتابا فإذا فيه: بسم الله الرحمن الرحيم أما بعد، فانى لم أر أعجب من ذهاب رأيك عن الإسلام وعقلك عقلك! ومثل الإسلام جهله أحد؟ وقد سألني رسول الله ﷺ عنك وقال أين خالد؟ فقلت يأتى الله به، فقال «مثله جهل الإسلام؟ ولو كان جعل نكايته وجده مع المسلمين كان خيرا له، ولقدمناه على غيره» فاستدرك يا أخى ما قد فاتك [من] مواطن صالحة. قال فلما جاءني كتابه نشطت للخروج وزادني رغبة في الإسلام وسرني سؤال رسول الله ﷺ عنى، وأرى في النوم كأنى في بلاد ضيقة مجدبة فخرجت في بلاد خضراء واسعة فقلت إن هذه لرؤيا، فلما أن قدمت المدينة قلت لأذكرنها لأبي بكر، فقال مخرجك الّذي هداك الله للإسلام، والضيق الّذي كنت فيه من الشرك،'
+    text:
+      fr: '§Le chemin de l''islam de Khālid ibn al-Walīd§
+
+
+        Al-Wāqidī dit, avec sa chaîne, de Khālid ibn al-Walīd : quand Allah voulut pour moi le bien qu''Il voulut, Il jeta l''islam dans mon cœur, et mon bon sens me vint. Je dis : « J''ai assisté à toutes ces batailles contre Muḥammad ﷺ, et il n''est pas de bataille à laquelle j''aie assisté dont je ne sois revenu en voyant en moi-même que je me démenais pour rien, et que Muḥammad l''emporterait. » Quand le Messager d''Allah ﷺ sortit vers al-Ḥudaybiya, je sortis avec des cavaliers des polythéistes et je rencontrai le Messager d''Allah ﷺ parmi ses compagnons à ʿUsfān. Je me tins en face de lui et me présentai à lui. Il pria le ẓuhr avec ses compagnons devant nous. Nous fûmes sur le point de les attaquer, puis cela ne fut pas résolu pour nous, et il y avait là un bien. Il sut ce qu''il y avait en nous d''intention contre lui, et il pria avec ses compagnons la prière du ʿaṣr comme prière de la peur. Cela fit sur nous une impression, et je dis : « Cet homme est protégé. » Nous nous écartâmes ; il se détourna du chemin de nos chevaux et prit vers la droite.
+
+
+        Quand il eut conclu la trêve avec Quraysh à al-Ḥudaybiya, et que Quraysh l''eut repoussé pour qu''il parte, je me dis en moi-même : « Que reste-t-il ? Où aller ? Chez le Négus ? Il a suivi Muḥammad, et ses compagnons sont en sécurité chez lui. Partir chez Héraclius ? Je sortirais de ma religion vers le christianisme ou le judaïsme, et je demeurerais parmi des non-Arabes. Ou demeurer dans ma maison avec ceux qui restent ? » J''en étais là quand le Messager d''Allah ﷺ entra à La Mecque, lors de la ʿumra du Pacte. Je m''absentai et n''assistai pas à son entrée. Mon frère, al-Walīd ibn al-Walīd, était entré avec le Prophète ﷺ lors de la ʿumra du Pacte. Il me chercha et ne me trouva pas. Il m''écrivit une lettre, où il y avait :
+
+
+        « Au nom d''Allah, le Tout Miséricordieux, le Très Miséricordieux. Ensuite : je n''ai rien vu de plus étonnant que ton avis qui s''en va loin de l''islam, alors que ton intelligence est ce qu''elle est ! Quelqu''un ignore-t-il une chose telle que l''islam ? Le Messager d''Allah ﷺ m''a interrogé sur toi et a dit : Où est Khālid ? J''ai dit : Allah l''amènera. Il a dit : Un homme tel que lui ignorerait l''islam ? S''il avait mis son ardeur au combat et son effort avec les musulmans, ce serait mieux pour lui, et nous l''aurions mis en avant sur d''autres. Rattrape donc, ô mon frère, ce qui t''a échappé [de] belles occasions. »
+
+
+        Il dit : quand sa lettre me parvint, j''eus de l''élan pour partir ; elle augmenta mon désir de l''islam, et la question du Messager d''Allah ﷺ à mon sujet me réjouit. Je vis en songe que j''étais dans un pays étroit et aride, et que je sortais vers un pays vert et vaste. Je dis : « C''est là un songe véritable. » Quand j''arrivai à Médine, je dis : « Je le mentionnerai à Abū Bakr. » Il dit : « C''est ta sortie, par laquelle Allah t''a guidé vers l''islam ; et l''étroitesse où tu étais, c''est le polythéisme. »'
+      en: '§The way of the Islam of Khalid ibn al-Walid§
+
+
+        Al-Waqidi said, with his chain, from Khalid ibn al-Walid: when Allah willed for me the good that He willed, He cast Islam into my heart, and my good sense came to me. I said: "I have been present at all these battles against Muhammad ﷺ, and there is no battle at which I was present from which I did not come away seeing in myself that I was laboring for nothing, and that Muhammad would prevail." When the Messenger of Allah ﷺ went out to al-Hudaybiya, I went out with horsemen of the polytheists and met the Messenger of Allah ﷺ among his companions at ''Usfan. I stood facing him and presented myself before him. He prayed the zuhr with his companions in front of us. We were about to attack them, then it was not resolved for us, and there was good in it. He knew what was in us of intent against him, and he prayed the ''asr prayer with his companions as the prayer of fear. That made an impression on us, and I said: "The man is protected." We drew aside; he turned away from the path of our horses and took to the right.
+
+
+        When he had made the truce with Quraysh at al-Hudaybiya, and Quraysh had put him off so that he would leave, I said to myself: "What is left? Where shall I go? To the Negus? He has followed Muhammad, and his companions are safe with him. Shall I go out to Heraclius? I would leave my religion for Christianity or Judaism, and I would stay among non-Arabs. Or stay in my house with those who are left?" I was in that state when the Messenger of Allah ﷺ entered Mecca in the ''umra of the Pact. I stayed away and did not witness his entry. My brother, al-Walid ibn al-Walid, had entered with the Prophet ﷺ in the ''umra of the Pact. He looked for me and did not find me. He wrote me a letter, in which was:
+
+
+        "In the name of Allah, the All-Merciful, the Most Merciful. To proceed: I have seen nothing more astonishing than your judgment straying from Islam, when your intelligence is what it is! Is anyone ignorant of such a thing as Islam? The Messenger of Allah ﷺ asked me about you and said: Where is Khalid? I said: Allah will bring him. He said: Is such a man ignorant of Islam? Had he put his fierceness and his effort with the Muslims, it would have been better for him, and we would have put him ahead of others. So make up, O my brother, for what has escaped you [of] good occasions."
+
+
+        He said: when his letter came to me, I felt eager to go out; it increased my desire for Islam, and the Messenger of Allah''s ﷺ question about me gladdened me. I saw in a dream that I was in a narrow, barren land, and that I went out into a green, wide land. I said: "This is indeed a vision." When I came to Medina, I said: "I will mention it to Abu Bakr." He said: "It is your going out, by which Allah guided you to Islam; and the narrowness you were in is polytheism."'
+      id: '§Jalan keislaman Khalid bin al-Walid§
+
+
+        Al-Waqidi berkata, dengan sanadnya, dari Khalid bin al-Walid: ketika Allah menghendaki bagiku kebaikan yang Dia kehendaki, Dia menanamkan Islam ke dalam hatiku, dan datanglah akal sehatku. Aku berkata: "Aku telah menghadiri semua medan ini melawan Muhammad ﷺ, dan tidak ada medan yang kuhadiri kecuali aku pulang dengan melihat dalam diriku bahwa aku bersusah payah tanpa hasil, dan bahwa Muhammad akan menang." Ketika Rasulullah ﷺ keluar ke Hudaibiyah, aku keluar dengan pasukan berkuda kaum musyrikin dan bertemu Rasulullah ﷺ di tengah para sahabatnya di ''Usfan. Aku berdiri berhadapan dengannya dan menampakkan diri kepadanya. Beliau shalat Zuhur bersama para sahabatnya di depan kami. Kami hendak menyerang mereka, kemudian hal itu tidak ditetapkan bagi kami, dan padanya ada kebaikan. Beliau mengetahui niat yang ada pada diri kami terhadapnya, maka beliau shalat Ashar bersama para sahabatnya dengan shalat khauf. Hal itu berkesan pada kami, dan aku berkata: "Orang ini terlindungi." Kami menyingkir; beliau berbelok dari jalan kuda-kuda kami dan mengambil arah kanan.
+
+
+        Ketika beliau telah berdamai dengan Quraisy di Hudaibiyah, dan Quraisy menolaknya agar pergi, aku berkata dalam hati: "Apa lagi yang tersisa? Ke mana aku pergi? Kepada Najasyi? Ia telah mengikuti Muhammad, dan sahabat-sahabatnya aman di sisinya. Keluar kepada Heraklius? Aku akan keluar dari agamaku menuju agama Nasrani atau Yahudi, dan tinggal di tengah orang-orang bukan Arab. Atau tinggal di rumahku bersama orang yang tersisa?" Aku dalam keadaan itu ketika Rasulullah ﷺ memasuki Makkah dalam umrah Perjanjian. Aku menghilang dan tidak menyaksikan masuknya. Saudaraku, al-Walid bin al-Walid, telah masuk bersama Nabi ﷺ dalam umrah Perjanjian. Ia mencariku dan tidak menemukanku. Ia menulis surat kepadaku, yang isinya:
+
+
+        "Dengan nama Allah Yang Maha Pengasih, Maha Penyayang. Amma ba''du: aku tidak melihat yang lebih mengherankan daripada pendapatmu yang menjauh dari Islam, padahal akalmu adalah akalmu! Apakah ada orang yang tidak mengenal hal seperti Islam? Rasulullah ﷺ telah bertanya kepadaku tentangmu dan bersabda: Di mana Khalid? Aku berkata: Allah akan mendatangkannya. Beliau bersabda: Orang sepertinya tidak mengenal Islam? Seandainya ia menjadikan kegigihan dan kesungguhannya bersama kaum muslimin, tentu lebih baik baginya, dan kami akan mendahulukannya atas yang lain. Maka kejarlah, wahai saudaraku, apa yang telah luput darimu [dari] medan-medan yang baik."
+
+
+        Ia berkata: ketika suratnya sampai kepadaku, aku bersemangat untuk keluar; ia menambah keinginanku terhadap Islam, dan pertanyaan Rasulullah ﷺ tentang diriku menggembirakanku. Aku melihat dalam tidur seakan-akan aku berada di negeri yang sempit dan gersang, lalu aku keluar ke negeri yang hijau dan luas. Aku berkata: "Sungguh ini mimpi yang benar." Ketika aku tiba di Madinah, aku berkata: "Akan kusebutkan kepada Abu Bakar." Ia berkata: "Itulah jalan keluarmu yang dengannya Allah memberimu petunjuk kepada Islam; dan kesempitan yang engkau berada di dalamnya adalah kemusyrikan."'
+  quiz:
+  - block: 0
+    question:
+      ar: من كتب إلى خالد؟
+      fr: Qui écrit à Khālid ?
+      en: Who writes to Khalid?
+      id: Siapa yang menulis surat kepada Khalid?
+    options:
+      ar:
+      - أخوه الوليد
+      - عمرو بن العاص
+      - أبو بكر
+      - عثمان بن طلحة
+      fr:
+      - son frère al-Walīd
+      - ʿAmr ibn al-ʿĀṣ
+      - Abū Bakr
+      - ʿUthmān ibn Ṭalḥa
+      en:
+      - his brother al-Walid
+      - '''Amr ibn al-''As'
+      - Abu Bakr
+      - '''Uthman ibn Talha'
+      id:
+      - saudaranya al-Walid
+      - '''Amr bin al-''Ash'
+      - Abu Bakar
+      - '''Utsman bin Thalhah'
+  - block: 0
+    question:
+      ar: ماذا رأى خالد في النوم؟
+      fr: Que voit Khālid en songe ?
+      en: What does Khalid see in his dream?
+      id: Apa yang dilihat Khalid dalam mimpi?
+    options:
+      ar:
+      - أنه خرج من بلاد ضيقة إلى بلاد خضراء واسعة
+      - سفينة في البحر
+      - نارا على جبل
+      - سيفا مكسورا
+      fr:
+      - il sort d'un pays étroit vers un pays vert et vaste
+      - un bateau sur la mer
+      - un feu sur une montagne
+      - un sabre brisé
+      en:
+      - he goes out of a narrow land into a green, wide land
+      - a ship at sea
+      - a fire on a mountain
+      - a broken sword
+      id:
+      - ia keluar dari negeri sempit ke negeri hijau dan luas
+      - kapal di laut
+      - api di atas gunung
+      - pedang patah
+  - block: 0
+    question:
+      ar: كيف عبر أبو بكر الضيق في الرؤيا؟
+      fr: Comment Abū Bakr interprète-t-il l'étroitesse du songe ?
+      en: How does Abu Bakr interpret the narrowness in the dream?
+      id: Bagaimana Abu Bakar menafsirkan kesempitan dalam mimpi itu?
+    options:
+      ar:
+      - الشرك
+      - الفقر
+      - السجن
+      - القبر
+      fr:
+      - le polythéisme
+      - la pauvreté
+      - la prison
+      - la tombe
+      en:
+      - polytheism
+      - poverty
+      - prison
+      - the grave
+      id:
+      - kemusyrikan
+      - kemiskinan
+      - penjara
+      - kubur
+- id: khalid.04
+  title:
+    ar: خالد إلى رسول الله
+    fr: Khālid en route vers le Messager d'Allah ﷺ
+    en: Khalid on the way to the Messenger of Allah ﷺ
+    id: Khalid menuju Rasulullah ﷺ
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 239
+    quran_refs: []
+    text_ar: 'قال فلما أجمعت الخروج الى رسول الله ﷺ قلت من أصاحب الى رسول الله ﷺ؟ فلقيت صفوان بن أمية فقلت يا أبا وهب أما ترى ما نحن فيه إنما نحن كاضراس وقد ظهر محمد على العرب والعجم، فلو قدمنا على محمد واتبعناه فان شرف محمد لنا شرف؟ فأبى أشد الاباء فقال: لو لم يبق غيري ما اتبعته أبدا. فافترقنا وقلت هذا رجل قتل أخوه وأبوه ببدر، فلقيت عكرمة بن أبى جهل فقلت له مثل ما قلت لصفوان بن أمية فقال لي مثل ما قال صفوان بن أمية، قلت فأكتم على قال لا أذكره، فخرجت الى منزلي فأمرت براحلتى فخرجت بها الى أن لقيت عثمان بن طلحة فقلت إن هذا لي صديق فلو ذكرت له ما أرجو، ثم ذكرت من قتل من آبائه فكرهت أن أذكره، ثم قلت وما على وأنا راحل من ساعتي فذكرت له ما صار الأمر اليه فقلت إنما نحن بمنزلة ثعلب في جحر لوصب فيه ذنوب من ماء لخرج، وقلت له نحوا مما قلت لصاحبي فأسرع الاجابة، وقلت له انى غدوت اليوم وأنا أريد أن أغدو وهذه راحلتي بفج مناخة، قال فاتعدت أنا وهو يأجج إن سبقني أقام وإن سبقته أقمت عليه، قال فادلجنا سحرا فلم يطلع الفجر حتى التقينا بيأجج، فغدونا حتى انتهينا الى الهدة فنجد عمرو بن العاص بها، قال مرحبا بالقوم فقلنا وبك، فقال إلى أين مسيركم؟ فقلنا وما أخرجك؟ فقال وما أخرجكم؟ قلنا الدخول في الإسلام واتباع محمد ﷺ، قال وذاك الّذي أقدمنى، فاصطحبنا جميعا حتى دخلنا المدينة فأنخنا بظهر الحرة ركابنا فأخبر بنا رسول الله ﷺ فسر بنا، فلبست من صالح ثيابي ثم عمدت الى رسول الله ﷺ فلقيني أخى: فقال أسرع فان رسول الله ﷺ قد أخبر بك فسر بقدومك وهو ينتظركم، فأسرعنا المشي فاطلعت عليه فما زال يتبسم الىّ حتى وقفت عليه، فسلمت عليه بالنّبوّة فرد على السلام بوجه طلق، فقلت إني أشهد أن لا إله إلا الله وأنك رسول الله، فقال «تعال» ثم قال رسول الله ﷺ «الحمد لله الّذي هداك قد كنت أرى لك عقلا رجوت أن لا يسلمك الا الى خير» قلت يا رسول الله أنى قد رأيت ما كنت أشهد من تلك المواطن عليك معاندا للحق فادعو الله أن يغفرها لي، فقال رسول الله ﷺ «الإسلام يجب ما كان قبله» قلت يا رسول الله على ذلك، قال «اللهمّ اغفر لخالد بن الوليد كل ما أوضع فيه من صدّ عن سبيل الله» قال خالد: وتقدّم عثمان وعمرو فبايعا رسول الله ﷺ، قال وكان قدومنا في صفر سنة ثمان، قال والله ما كان رسول الله ﷺ يعدل بى أحدا من أصحابه فيما حزبه.'
+    text:
+      fr: 'Il dit : quand je fus résolu à partir vers le Messager d''Allah ﷺ, je dis : « Qui prendrai-je pour compagnon vers le Messager d''Allah ﷺ ? » Je rencontrai Ṣafwān ibn Umayya et dis : « Ô Abū Wahb, ne vois-tu pas où nous en sommes ? Nous ne sommes plus que comme des molaires. Muḥammad l''a emporté sur les Arabes et les non-Arabes. Si nous allions à Muḥammad et le suivions, l''honneur de Muḥammad serait pour nous un honneur. » Il refusa du refus le plus ferme et dit : « S''il ne restait que moi, je ne le suivrais jamais. » Nous nous séparâmes, et je dis : « Voilà un homme dont le frère et le père ont été tués à Badr. » Je rencontrai ʿIkrima ibn Abī Jahl et lui dis ce que j''avais dit à Ṣafwān ibn Umayya. Il me dit ce qu''avait dit Ṣafwān ibn Umayya. Je dis : « Garde-moi le secret. » Il dit : « Je n''en parlerai pas. »
+
+
+        Je sortis vers ma demeure et donnai l''ordre pour ma monture. Je sortis avec elle jusqu''à rencontrer ʿUthmān ibn Ṭalḥa. Je dis : « Celui-ci est un ami à moi ; si je lui parlais de ce que j''espère ? » Puis je me rappelai ceux de ses pères qui avaient été tués, et je n''aimai pas lui en parler. Puis je dis : « Que m''importe, puisque je pars à l''instant ? » Je lui dis où en était venue l''affaire et dis : « Nous ne sommes plus que comme un renard dans un terrier : si l''on y versait un seau d''eau, il sortirait. » Je lui dis à peu près ce que j''avais dit à mes deux compagnons, et il répondit vite. Je lui dis : « Je suis sorti ce matin, et je veux partir ce matin ; voici ma monture, agenouillée à Fajj. » Il dit : nous nous donnâmes rendez-vous, lui et moi, à Yaʾjaj : s''il me devançait, il resterait, et si je le devançais, je l''attendrais. Il dit : nous partîmes à la fin de la nuit, et l''aube ne s''était pas levée que nous nous rencontrâmes à Yaʾjaj.
+
+
+        Nous marchâmes au matin jusqu''à arriver à al-Hadda, où nous trouvâmes ʿAmr ibn al-ʿĀṣ. Il dit : « Bienvenue à vous ! » Nous dîmes : « Et à toi ! » Il dit : « Où allez-vous ? » Nous dîmes : « Et toi, qu''est-ce qui t''a fait sortir ? » Il dit : « Et vous, qu''est-ce qui vous a fait sortir ? » Nous dîmes : « Entrer dans l''islam et suivre Muḥammad ﷺ. » Il dit : « C''est aussi ce qui m''a fait venir. » Nous fîmes route tous ensemble jusqu''à entrer à Médine, et nous fîmes agenouiller nos montures derrière al-Ḥarra. On informa le Messager d''Allah ﷺ de notre venue, et il se réjouit de nous.
+
+
+        Je revêtis de mes bons habits, puis me dirigeai vers le Messager d''Allah ﷺ. Mon frère me rencontra et dit : « Hâte-toi, car le Messager d''Allah ﷺ a été informé de ta venue, il s''est réjoui de ton arrivée et il vous attend. » Nous hâtâmes le pas. Je parus devant lui, et il ne cessa de me sourire jusqu''à ce que je me tinsse devant lui. Je le saluai du salut dû à un prophète, et il me rendit le salut avec un visage épanoui. Je dis : « J''atteste qu''il n''y a de divinité qu''Allah et que tu es le Messager d''Allah. » Il dit : « Approche. » Puis le Messager d''Allah ﷺ dit : « Louange à Allah qui t''a guidé ! Je te voyais une intelligence dont j''espérais qu''elle ne te livrerait qu''à un bien. » Je dis : « Ô Messager d''Allah, tu as vu ce à quoi j''assistais de ces batailles contre toi, obstiné contre la vérité. Invoque Allah pour qu''Il me les pardonne. » Le Messager d''Allah ﷺ dit : « L''islam efface ce qui était avant lui. » Je dis : « Ô Messager d''Allah, malgré cela ? » Il dit : « Ô Allah, pardonne à Khālid ibn al-Walīd tout ce où il s''est démené pour détourner du chemin d''Allah. » Khālid dit : ʿUthmān et ʿAmr s''avancèrent et prêtèrent allégeance au Messager d''Allah ﷺ. Il dit : notre arrivée eut lieu en Ṣafar de l''an huit. Il dit : par Allah, le Messager d''Allah ﷺ n''égalait à moi aucun de ses compagnons dans ce qui le préoccupait.'
+      en: 'He said: when I had resolved to go out to the Messenger of Allah ﷺ, I said: "Whom shall I take as a companion to the Messenger of Allah ﷺ?" I met Safwan ibn Umayya and said: "O Abu Wahb, do you not see what we have come to? We are only like molars. Muhammad has prevailed over the Arabs and the non-Arabs. If we went to Muhammad and followed him, the honor of Muhammad would be an honor for us." He refused with the firmest refusal and said: "If none but me were left, I would never follow him." We parted, and I said: "This is a man whose brother and father were killed at Badr." I met ''Ikrima ibn Abi Jahl and said to him what I had said to Safwan ibn Umayya. He said to me what Safwan ibn Umayya had said. I said: "Then keep it secret for me." He said: "I will not mention it."
+
+
+        I went out to my house and gave the order for my mount. I went out with it until I met ''Uthman ibn Talha. I said: "This man is a friend of mine; what if I mentioned to him what I hope for?" Then I remembered those of his fathers who had been killed, and I did not like to mention it to him. Then I said: "What does it matter to me, when I am leaving this very hour?" I mentioned to him what the affair had come to and said: "We are only like a fox in a burrow: if a bucket of water were poured into it, it would come out." I said to him much of what I had said to my two companions, and he was quick to answer. I said to him: "I set out this morning, and I mean to go this morning; this is my mount, kneeling at Fajj." He said: we agreed, he and I, to meet at Ya''jaj: if he got there before me, he would stay, and if I got there before him, I would wait for him. He said: we set out at the end of the night, and the dawn had not broken when we met at Ya''jaj.
+
+
+        We went on in the morning until we came to al-Hadda, and found ''Amr ibn al-''As there. He said: "Welcome to you!" We said: "And to you!" He said: "Where are you going?" We said: "And what has brought you out?" He said: "And what has brought you out?" We said: "Entering Islam and following Muhammad ﷺ." He said: "That is what has brought me here too." We all went on together until we entered Medina, and we made our mounts kneel behind al-Harra. The Messenger of Allah ﷺ was told of us, and he was glad of us.
+
+
+        I put on some of my good clothes, then made for the Messenger of Allah ﷺ. My brother met me and said: "Hurry, for the Messenger of Allah ﷺ has been told of you, he was glad of your coming, and he is waiting for you all." We quickened our walk. I appeared before him, and he kept smiling at me until I stood before him. I greeted him with the greeting of prophethood, and he returned the greeting to me with a cheerful face. I said: "I bear witness that there is no god but Allah and that you are the Messenger of Allah." He said: "Come." Then the Messenger of Allah ﷺ said: "Praise be to Allah who has guided you! I used to see in you an intelligence that I hoped would deliver you only to good." I said: "O Messenger of Allah, you saw those battles against you at which I was present, stubborn against the truth. Pray to Allah to forgive me them." The Messenger of Allah ﷺ said: "Islam cuts off what was before it." I said: "O Messenger of Allah, even so?" He said: "O Allah, forgive Khalid ibn al-Walid everything in which he labored to turn people from the way of Allah." Khalid said: ''Uthman and ''Amr went forward and gave the pledge to the Messenger of Allah ﷺ. He said: our coming was in Safar of the year eight. He said: by Allah, the Messenger of Allah ﷺ did not hold any of his companions equal to me in what concerned him.'
+      id: 'Ia berkata: ketika aku telah bertekad keluar kepada Rasulullah ﷺ, aku berkata: "Siapa yang kutemani menuju Rasulullah ﷺ?" Aku bertemu Shafwan bin Umayyah dan berkata: "Wahai Abu Wahb, tidakkah engkau melihat keadaan kita? Kita hanyalah seperti gigi-gigi geraham. Muhammad telah menang atas orang Arab dan bukan Arab. Seandainya kita mendatangi Muhammad dan mengikutinya, kemuliaan Muhammad adalah kemuliaan bagi kita." Ia menolak dengan penolakan paling keras dan berkata: "Seandainya tidak tersisa selain aku, aku tidak akan pernah mengikutinya." Kami berpisah, dan aku berkata: "Ini orang yang saudara dan ayahnya terbunuh di Badr." Aku bertemu ''Ikrimah bin Abi Jahl dan mengatakan kepadanya seperti yang kukatakan kepada Shafwan bin Umayyah. Ia mengatakan kepadaku seperti yang dikatakan Shafwan bin Umayyah. Aku berkata: "Rahasiakanlah dariku." Ia berkata: "Aku tidak akan menyebutkannya."
+
+
+        Aku keluar ke rumahku dan memerintahkan agar tungganganku disiapkan. Aku keluar dengannya hingga bertemu ''Utsman bin Thalhah. Aku berkata: "Orang ini temanku; bagaimana jika kusebutkan kepadanya apa yang kuharapkan?" Kemudian aku teringat nenek moyangnya yang terbunuh, dan aku tidak suka menyebutkannya. Kemudian aku berkata: "Apa salahnya bagiku, sedangkan aku berangkat saat ini juga?" Aku menyebutkan kepadanya keadaan yang telah terjadi dan berkata: "Kita hanyalah seperti rubah dalam liang: seandainya dituangkan ke dalamnya seember air, tentu ia keluar." Aku mengatakan kepadanya serupa dengan yang kukatakan kepada kedua temanku, dan ia cepat menyambut. Aku berkata kepadanya: "Aku berangkat pagi ini dan aku ingin pergi pagi ini; ini tungganganku menderum di Fajj." Ia berkata: aku dan dia berjanji bertemu di Ya''jaj: jika ia mendahuluiku, ia menunggu, dan jika aku mendahuluinya, aku menunggunya. Ia berkata: kami berangkat pada akhir malam, dan fajar belum terbit ketika kami bertemu di Ya''jaj.
+
+
+        Kami berjalan pagi hingga sampai di al-Haddah dan mendapati ''Amr bin al-''Ash di sana. Ia berkata: "Selamat datang kalian!" Kami berkata: "Dan engkau juga!" Ia berkata: "Ke mana perjalanan kalian?" Kami berkata: "Dan apa yang membuatmu keluar?" Ia berkata: "Dan apa yang membuat kalian keluar?" Kami berkata: "Masuk Islam dan mengikuti Muhammad ﷺ." Ia berkata: "Itu pula yang membawaku datang." Kami semua berjalan bersama hingga memasuki Madinah, dan kami menderumkan tunggangan kami di belakang al-Harrah. Rasulullah ﷺ diberitahu tentang kami, dan beliau gembira dengan kami.
+
+
+        Aku memakai pakaianku yang bagus, lalu menuju Rasulullah ﷺ. Saudaraku menemuiku dan berkata: "Cepatlah, karena Rasulullah ﷺ telah diberitahu tentangmu, beliau gembira dengan kedatanganmu dan sedang menunggu kalian." Kami mempercepat langkah. Aku tampak di hadapannya, dan beliau terus tersenyum kepadaku hingga aku berdiri di hadapannya. Aku mengucapkan salam kepadanya dengan salam kenabian, dan beliau membalas salamku dengan wajah berseri. Aku berkata: "Sesungguhnya aku bersaksi bahwa tidak ada tuhan selain Allah dan bahwa engkau Rasulullah." Beliau bersabda: "Kemarilah." Kemudian Rasulullah ﷺ bersabda: "Segala puji bagi Allah yang memberimu petunjuk! Aku melihat padamu akal yang kuharapkan hanya akan menyerahkanmu kepada kebaikan." Aku berkata: "Wahai Rasulullah, engkau telah melihat medan-medan melawanmu yang kuhadiri, menentang kebenaran. Berdoalah kepada Allah agar Dia mengampuninya bagiku." Rasulullah ﷺ bersabda: "Islam menghapus apa yang sebelumnya." Aku berkata: "Wahai Rasulullah, meskipun demikian?" Beliau bersabda: "Ya Allah, ampunilah Khalid bin al-Walid atas segala yang ia bersusah payah di dalamnya untuk menghalangi dari jalan Allah." Khalid berkata: ''Utsman dan ''Amr maju dan membaiat Rasulullah ﷺ. Ia berkata: kedatangan kami pada Shafar tahun delapan. Ia berkata: demi Allah, Rasulullah ﷺ tidak menyamakan seorang pun dari sahabatnya denganku dalam apa yang merisaukannya.'
+  quiz:
+  - block: 0
+    question:
+      ar: بماذا أجاب صفوان بن أمية خالدا؟
+      fr: Que répond Ṣafwān ibn Umayya à Khālid ?
+      en: What does Safwan ibn Umayya answer Khalid?
+      id: Apa jawaban Shafwan bin Umayyah kepada Khalid?
+    options:
+      ar:
+      - لو لم يبق غيري ما اتبعته أبدا
+      - أخرج معك غدا
+      - أستشير قريشا
+      - سبقتك إليه
+      fr:
+      - « S'il ne restait que moi, je ne le suivrais jamais »
+      - « Je pars demain avec toi »
+      - « Je consulte Quraysh »
+      - « Je t'y ai devancé »
+      en:
+      - '"If none but me were left, I would never follow him"'
+      - '"I will leave with you tomorrow"'
+      - '"I will consult Quraysh"'
+      - '"I went before you"'
+      id:
+      - '"Seandainya tidak tersisa selain aku, aku tidak akan pernah mengikutinya"'
+      - '"Aku keluar bersamamu besok"'
+      - '"Aku akan meminta pendapat Quraisy"'
+      - '"Aku telah mendahuluimu"'
+  - block: 0
+    question:
+      ar: بماذا شبه خالد حالهم لعثمان بن طلحة؟
+      fr: À quoi Khālid compare-t-il leur situation devant ʿUthmān ibn Ṭalḥa ?
+      en: To what does Khalid compare their situation to 'Uthman ibn Talha?
+      id: Dengan apa Khalid mengumpamakan keadaan mereka kepada 'Utsman bin Thalhah?
+    options:
+      ar:
+      - ثعلب في جحر
+      - سفينة بلا شراع
+      - أسد في غابة
+      - طائر بلا جناح
+      fr:
+      - un renard dans un terrier
+      - un bateau sans voile
+      - un lion dans une forêt
+      - un oiseau sans aile
+      en:
+      - a fox in a burrow
+      - a ship without a sail
+      - a lion in a forest
+      - a bird without a wing
+      id:
+      - rubah dalam liang
+      - kapal tanpa layar
+      - singa di hutan
+      - burung tanpa sayap
+  - block: 0
+    question:
+      ar: كيف استقبل رسول الله ﷺ خالدا؟
+      fr: Comment le Messager d'Allah ﷺ accueille-t-il Khālid ?
+      en: How does the Messenger of Allah ﷺ receive Khalid?
+      id: Bagaimana Rasulullah ﷺ menyambut Khalid?
+    options:
+      ar:
+      - ما زال يتبسم إليه
+      - أعرض عنه
+      - أمره أن يرجع غدا
+      - سأله عن أهل مكة
+      fr:
+      - il ne cesse de lui sourire
+      - il se détourne de lui
+      - il lui dit de revenir le lendemain
+      - il l'interroge sur les Mecquois
+      en:
+      - he keeps smiling at him
+      - he turns away from him
+      - he tells him to come back the next day
+      - he asks him about the people of Mecca
+      id:
+      - beliau terus tersenyum kepadanya
+      - beliau berpaling darinya
+      - beliau menyuruhnya kembali besok
+      - beliau bertanya tentang penduduk Makkah
+- id: khalid.05
+  title:
+    ar: سريتا شجاع وكعب
+    fr: Les détachements de Shujāʿ et de Kaʿb
+    en: The detachments of Shuja' and Ka'b
+    id: Pasukan Syuja' dan Ka'b
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 240
+    quran_refs: []
+    text_ar: '§سرية شجاع بن وهب الأسدي الى نفر من هوازن§ قال الواقدي: حدثني ابن أبى سبرة عن إسحاق بن عبد الله بن أبى فروة عن عمر بن الحكم قال بعث رسول الله ﷺ شجاع بن وهب في أربعة وعشرين رجلا الى جمع من هوازن وأمره أن يغير عليهم، فخرج وكان يسير الليل ويكمن النهار حتى جاءهم وهم غارّين، وقد أوعز الى أصحابه أن لا تمعنوا في الطلب، فأصابوا نعما كثيرا وشاء فاستاقوا ذلك حتى إذا قدموا المدينة فكانت سهامهم خمسة عشر بعيرا كل رجل'
+    text:
+      fr: '§Détachement de Shujāʿ ibn Wahb al-Asadī vers un groupe de Hawāzin§
+
+
+        Al-Wāqidī dit, avec sa chaîne, de ʿUmar ibn al-Ḥakam, sans citer le Compagnon : le Messager d''Allah ﷺ envoya Shujāʿ ibn Wahb, avec vingt-quatre hommes, vers un rassemblement de Hawāzin, et lui ordonna de lancer l''assaut contre eux. Il sortit ; il marchait la nuit et se cachait le jour, jusqu''à venir à eux par surprise. Il avait donné pour consigne à ses compagnons : « N''allez pas loin dans la poursuite. » Ils prirent beaucoup de chameaux et des moutons, et les emmenèrent jusqu''à arriver à Médine. Leurs parts furent de quinze chameaux pour chaque homme.'
+      en: '§Detachment of Shuja'' ibn Wahb al-Asadi to a group of Hawazin§
+
+
+        Al-Waqidi said, with his chain, from ''Umar ibn al-Hakam, without naming the Companion: the Messenger of Allah ﷺ sent Shuja'' ibn Wahb with twenty-four men to a gathering of Hawazin and ordered him to raid them. He went out; he traveled by night and hid by day, until he came upon them unawares. He had instructed his companions: "Do not go far in the pursuit." They took many camels, and sheep, and drove them off until they came to Medina. Their shares were fifteen camels for each man.'
+      id: '§Pasukan Syuja'' bin Wahb al-Asadi ke sekelompok Hawazin§
+
+
+        Al-Waqidi berkata, dengan sanadnya, dari ''Umar bin al-Hakam, tanpa menyebut sahabat: Rasulullah ﷺ mengutus Syuja'' bin Wahb dengan dua puluh empat orang ke sekumpulan orang Hawazin dan memerintahkannya menyerang mereka. Ia keluar; ia berjalan pada malam hari dan bersembunyi pada siang hari hingga mendatangi mereka ketika mereka lengah. Ia telah berpesan kepada kawan-kawannya: "Janganlah kalian jauh-jauh dalam pengejaran." Mereka memperoleh banyak unta dan kambing, lalu menggiringnya hingga tiba di Madinah. Bagian mereka lima belas unta bagi setiap orang.'
+  - kind: hadith
+    folded: true
+    page: 240
+    quran_refs: []
+    text_ar: '[وزعم غيره أنهم أصابوا سبيا أيضا وأن الأمير اصطفى عنهم جارية وضيئة] ثم قدم أهلوهم مسلمين فشاور النبي ﷺ أميرهم في ردهن اليهم، فقال نعم فردوهن وخير التي عنده الجارية فاختارت المقام عنده، وقد تكون هذه السرية هي المذكورة فيما رواه الشافعيّ عن مالك عن نافع عن ابن عمر أن رسول الله ﷺ بعث سرية قبل نجد فكان فيهم عبد الله بن عمر، قال فأصبنا إبلا كثيرا فبلغت سهامنا اثنا عشر بعيرا ونفلنا رسول الله ﷺ بعيرا بعيرا أخرجاه في الصحيحين من حديث مالك، ورواه مسلم أيضا من حديث الليث ومن حديث عبد الله كلهم عن نافع عن ابن عمر بنحوه [وقال أبو داود حدثنا هناد حدثنا عبدة عن محمد بن إسحاق عن نافع عن ابن عمر] قال بعث رسول الله ﷺ سرية الى نجد فخرجت فيها فأصبنا نعما كثيرا فنفلنا أميرنا بعيرا بعيرا لكل إنسان، ثم قدمنا على رسول الله ﷺ فقسم بيننا غنيمتنا فأصاب كل رجل منا اثنا عشر بعيرا بعد الخمس وما حاسبنا رسول الله ﷺ بالذي أعطانا صاحبنا ولا عاب عليه ما صنع مكان لكل منا ثلاثة عشر بعيرا بنفله.'
+    text:
+      fr: '[Un autre a prétendu qu''ils prirent aussi des captives, et que le chef choisit pour lui parmi elles une jeune femme belle.] Puis leurs familles vinrent, musulmanes. Le Prophète ﷺ consulta leur chef pour qu''on les leur rendît. Il dit : « Oui. » Ils les rendirent, et l''on donna le choix à la jeune femme qui était chez lui ; elle choisit de rester chez lui.
+
+
+        Ce détachement est peut-être celui qui est mentionné dans ce qu''a rapporté ash-Shāfiʿī, avec sa chaîne, d''Ibn ʿUmar : le Messager d''Allah ﷺ envoya un détachement du côté du Najd, où se trouvait ʿAbd Allāh ibn ʿUmar. Il dit : nous prîmes beaucoup de chameaux ; nos parts atteignirent douze chameaux, et le Messager d''Allah ﷺ nous donna en supplément un chameau chacun. Tous deux l''ont cité dans les deux Ṣaḥīḥ, avec leur chaîne ; Muslim l''a aussi rapporté, avec ses chaînes, d''Ibn ʿUmar, de façon semblable. [Abū Dāwūd dit, avec sa chaîne, d''Ibn ʿUmar] : le Messager d''Allah ﷺ envoya un détachement vers le Najd, et j''y sortis. Nous prîmes beaucoup de chameaux, et notre chef nous donna en supplément un chameau à chacun. Puis nous arrivâmes auprès du Messager d''Allah ﷺ, et il partagea entre nous notre butin. Chaque homme d''entre nous eut douze chameaux après le quint, et le Messager d''Allah ﷺ ne nous décompta pas ce que notre chef nous avait donné ni ne le blâma de ce qu''il avait fait. Chacun de nous eut donc [le texte porte « makāna », lire : fa-kāna] treize chameaux avec son supplément.'
+      en: '[Another claimed that they took captives too, and that the commander chose for himself from them a beautiful young woman.] Then their families came as Muslims. The Prophet ﷺ consulted their commander about giving them back to them. He said: "Yes." They gave them back, and the young woman who was with him was given the choice; she chose to stay with him.
+
+
+        This detachment may be the one mentioned in what ash-Shafi''i reported, with his chain, from Ibn ''Umar: the Messenger of Allah ﷺ sent a detachment toward Najd, in which was ''Abd Allah ibn ''Umar. He said: we took many camels; our shares came to twelve camels, and the Messenger of Allah ﷺ gave us an extra camel each. Both cited it in the two Sahihs, with their chain; Muslim also reported it, with his chains, from Ibn ''Umar, in like manner. [Abu Dawud said, with his chain, from Ibn ''Umar]: the Messenger of Allah ﷺ sent a detachment to Najd, and I went out in it. We took many camels, and our commander gave us an extra camel for each person. Then we came to the Messenger of Allah ﷺ, and he divided our spoils among us. Each man of us got twelve camels after the fifth, and the Messenger of Allah ﷺ did not count against us what our leader had given us, nor did he fault him for what he had done. So each of us had [the text has "makana", read: fa-kana] thirteen camels with his extra one.'
+      id: '[Selainnya menyatakan bahwa mereka memperoleh tawanan wanita juga, dan bahwa sang pemimpin memilih untuk dirinya dari mereka seorang wanita muda yang cantik.] Kemudian keluarga mereka datang sebagai muslim. Nabi ﷺ bermusyawarah dengan pemimpin mereka tentang mengembalikan para wanita itu kepada mereka. Ia berkata: "Ya." Mereka mengembalikannya, dan wanita muda yang ada padanya diberi pilihan; ia memilih tinggal bersamanya.
+
+
+        Barangkali pasukan ini adalah yang disebutkan dalam apa yang diriwayatkan asy-Syafi''i, dengan sanadnya, dari Ibnu ''Umar: Rasulullah ﷺ mengutus pasukan ke arah Najd, dan di dalamnya ada ''Abdullah bin ''Umar. Ia berkata: kami memperoleh banyak unta; bagian kami mencapai dua belas unta, dan Rasulullah ﷺ memberi kami tambahan masing-masing seekor unta. Keduanya mengeluarkannya dalam kedua kitab Shahih, dengan sanad keduanya; Muslim meriwayatkannya juga, dengan sanad-sanadnya, dari Ibnu ''Umar, serupa dengannya. [Abu Dawud berkata, dengan sanadnya, dari Ibnu ''Umar]: Rasulullah ﷺ mengutus pasukan ke Najd, dan aku keluar di dalamnya. Kami memperoleh banyak unta, dan pemimpin kami memberi kami tambahan seekor unta bagi setiap orang. Kemudian kami datang kepada Rasulullah ﷺ, dan beliau membagi rampasan kami di antara kami. Setiap orang dari kami mendapat dua belas unta setelah seperlima, dan Rasulullah ﷺ tidak memperhitungkan atas kami apa yang diberikan pemimpin kami, dan tidak mencelanya atas apa yang ia lakukan. Maka bagi setiap kami [teks memuat "makana", baca: fa-kana] tiga belas unta beserta tambahannya.'
+  - kind: text
+    folded: false
+    page: 241
+    quran_refs: []
+    text_ar: '§سرية كعب بن عمير الى بنى قضاعة من أرض الشام§ قال الواقدي: حدثنا محمد بن عبد الله الزهري قال بعث رسول الله ﷺ كعب بن عمير الغفاريّ في خمسة عشر رجلا حتى انتهوا الى ذات اطلاع من الشام، فوجدوا جمعا من جمعهم كثيرا فدعوهم إلى الإسلام فلم يستجيبوا لهم ورشقوهم بالنبل، فلما رأى ذلك أصحاب رسول الله ﷺ قاتلوهم أشد القتال حتى قتلوا، فارتث منهم رجل جريح في القتلى، فلما أن برد عليه الليل تحامل حتى أتى رسول الله ﷺ، فهم بالبعثة اليهم فبلغه انهم ساروا إلى موضع آخر.'
+    text:
+      fr: '§Détachement de Kaʿb ibn ʿUmayr vers les Banū Quḍāʿa, de la terre du Shām§
+
+
+        Al-Wāqidī dit, de Muḥammad ibn ʿAbd Allāh az-Zuhrī : le Messager d''Allah ﷺ envoya Kaʿb ibn ʿUmayr al-Ghifārī, avec quinze hommes, jusqu''à ce qu''ils arrivent à Dhāt Aṭlāḥ, du Shām. Ils y trouvèrent un rassemblement nombreux des leurs. Ils les appelèrent à l''islam ; ils ne leur répondirent pas et les criblèrent de flèches. Quand les compagnons du Messager d''Allah ﷺ virent cela, ils les combattirent du combat le plus rude, jusqu''à être tués. L''un d''eux fut relevé, blessé, parmi les tués. Quand la nuit fut fraîche sur lui, il se traîna jusqu''à arriver auprès du Messager d''Allah ﷺ. Il songea à envoyer des troupes contre eux, puis il lui parvint qu''ils étaient partis ailleurs.'
+      en: '§Detachment of Ka''b ibn ''Umayr to the Banu Quda''a, of the land of ash-Sham§
+
+
+        Al-Waqidi said, from Muhammad ibn ''Abd Allah az-Zuhri: the Messenger of Allah ﷺ sent Ka''b ibn ''Umayr al-Ghifari with fifteen men until they came to Dhat Atlah, of ash-Sham. They found there a numerous gathering of theirs. They called them to Islam; they did not respond to them and showered them with arrows. When the companions of the Messenger of Allah ﷺ saw that, they fought them with the hardest fighting until they were killed. One man of them was carried off wounded from among the slain. When the night grew cool on him, he dragged himself until he came to the Messenger of Allah ﷺ. He thought of sending a force against them, then it reached him that they had gone to another place.'
+      id: '§Pasukan Ka''b bin ''Umair ke Bani Qudha''ah dari tanah Syam§
+
+
+        Al-Waqidi berkata, dari Muhammad bin ''Abdullah az-Zuhri: Rasulullah ﷺ mengutus Ka''b bin ''Umair al-Ghifari dengan lima belas orang hingga mereka sampai di Dzat Athlah dari Syam. Mereka mendapati sekumpulan besar dari orang-orang itu. Mereka menyeru mereka kepada Islam; mereka tidak menyambutnya dan menghujani para sahabat dengan panah. Ketika para sahabat Rasulullah ﷺ melihat itu, mereka memerangi mereka dengan peperangan yang paling hebat hingga terbunuh. Seorang dari mereka terluka dan terbaring di antara yang terbunuh. Ketika malam terasa dingin baginya, ia bersusah payah hingga mendatangi Rasulullah ﷺ. Beliau berniat mengirim pasukan kepada mereka, lalu sampai kepadanya bahwa mereka telah pergi ke tempat lain.'
+  quiz:
+  - block: 0
+    question:
+      ar: كم رجلا كانوا مع شجاع بن وهب؟
+      fr: Combien d'hommes accompagnent Shujāʿ ibn Wahb ?
+      en: How many men go with Shuja' ibn Wahb?
+      id: Berapa orang yang menyertai Syuja' bin Wahb?
+    options:
+      ar:
+      - أربعة وعشرون
+      - خمسة عشر
+      - ثلاثمائة
+      - سبعون
+      fr:
+      - vingt-quatre
+      - quinze
+      - trois cents
+      - soixante-dix
+      en:
+      - twenty-four
+      - fifteen
+      - three hundred
+      - seventy
+      id:
+      - dua puluh empat
+      - lima belas
+      - tiga ratus
+      - tujuh puluh
+  - block: 2
+    question:
+      ar: إلى أين وصلت سرية كعب بن عمير؟
+      fr: Jusqu'où va le détachement de Kaʿb ibn ʿUmayr ?
+      en: How far does the detachment of Ka'b ibn 'Umayr go?
+      id: Sampai di mana pasukan Ka'b bin 'Umair?
+    options:
+      ar:
+      - ذات أطلاح من الشام
+      - يأجج
+      - فدك
+      - تيماء
+      fr:
+      - Dhāt Aṭlāḥ, au Shām
+      - Yaʾjaj
+      - Fadak
+      - Taymāʾ
+      en:
+      - Dhat Atlah, in ash-Sham
+      - Ya'jaj
+      - Fadak
+      - Tayma'
+      id:
+      - Dzat Athlah di Syam
+      - Ya'jaj
+      - Fadak
+      - Taima'
+  - block: 2
+    question:
+      ar: من رجع من سرية كعب بن عمير؟
+      fr: Qui revient du détachement de Kaʿb ibn ʿUmayr ?
+      en: Who returns from the detachment of Ka'b ibn 'Umayr?
+      id: Siapa yang kembali dari pasukan Ka'b bin 'Umair?
+    options:
+      ar:
+      - رجل واحد جريح
+      - كلهم
+      - نصفهم
+      - عشرة رجال
+      fr:
+      - un seul homme, blessé
+      - tous
+      - la moitié
+      - dix hommes
+      en:
+      - one man, wounded
+      - all of them
+      - half of them
+      - ten men
+      id:
+      - satu orang, terluka
+      - semuanya
+      - separuhnya
+      - sepuluh orang

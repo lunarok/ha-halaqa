@@ -14,7 +14,7 @@ import { vt, type ValidationKey } from "./validation-i18n";
 
 const FONT_FAMILY = "Halaqa Amiri Quran";
 const LANGUAGES = ["ar", "fr", "en", "id"] as const;
-const MODULES = ["fiqh", "anbiya", "tafsir", "hadith", "tajweed"] as const;
+const MODULES = ["fiqh", "anbiya", "sira", "tafsir", "hadith", "tajweed"] as const;
 
 type Counts = Record<Status, number> & { total: number | null };
 

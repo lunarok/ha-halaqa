@@ -1,0 +1,1441 @@
+format: halaqa-sira/1
+chapter:
+  id: hisar
+  order: 13
+  title:
+    ar: الصحيفة والشعب
+    fr: Le pacte et le ravin
+    en: The pact and the ravine
+    id: Piagam dan lembah
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 3, p. 83-90, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: hisar.01
+  title:
+    ar: كتاب إلى النجاشي
+    fr: Une lettre au Négus
+    en: A letter to the Negus
+    id: Surat kepada Najasyi
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 83
+    quran_refs:
+    - 3:64
+    text_ar: '§فصل§ قال البيهقي في الدلائل: باب ما جاء في كتاب النبي ﷺ الى النجاشي، ثم روى عن الحاكم عن الأصم عن احمد بن عبد الجبار عن يونس عن ابن إسحاق. قال: هذا كتاب من رسول الله ﷺ إلى النجاشي [حاشية: في المصرية: بسم الله الرحمن الرحيم، هذا كتاب من محمد رسول الله الى إلخ وقوله الأصحم كذا في الأصلين وتقدم في ص ٧٧ أنه أصحمة.] الأصحم عظيم الحبشة، سلام على من اتبع الهدى، وآمن بالله ورسوله وشهد أن لا إله إلا الله وحده لا شريك له، لم يتخذ صاحبة ولا ولدا، وأن محمدا عبده ورسوله، وأدعوك بدعاية الله فانى أنا رسوله فأسلم تسلم ﴿يا أَهْلَ الْكِتابِ تَعالَوْا إِلى كَلِمَةٍ سَواءٍ بَيْنَنا وَبَيْنَكُمْ أَلاّ نَعْبُدَ إِلاَّ اللهَ وَلا نُشْرِكَ بِهِ شَيْئاً، وَلا يَتَّخِذَ بَعْضُنا بَعْضاً أَرْباباً مِنْ دُونِ اللهِ فَإِنْ تَوَلَّوْا فَقُولُوا اِشْهَدُوا بِأَنّا مُسْلِمُونَ﴾ فان أبيت فعليك إثم النصارى من قومك.'
+    text:
+      fr: '§Section§
+
+
+        Al-Bayhaqī dit dans les Dalāʾil : chapitre de ce qui est rapporté de la lettre du Prophète ﷺ au Négus. Puis il rapporte, avec sa chaîne, qu''Ibn Isḥāq dit : voici une lettre du Messager d''Allah ﷺ au Négus [note de l''édition : dans la copie égyptienne : Au nom d''Allah, le Tout Miséricordieux, le Très Miséricordieux, voici une lettre de Muḥammad, le Messager d''Allah, à, etc. Quant à « al-Aṣḥam », ainsi dans les deux originaux, et on a vu à la p. 77 que c''est Aṣḥama] al-Aṣḥam, le grand d''Abyssinie. Paix sur celui qui suit la guidée, croit en Allah et en Son messager et atteste qu''il n''est de divinité qu''Allah, seul, sans associé, qui n''a pris ni compagne ni enfant, et que Muḥammad est Son serviteur et Son messager. Je t''appelle de l''appel d''Allah, car je suis Son messager. Embrasse l''islam, tu seras sauf. {Ô gens du Livre, venez à une parole égale entre nous et vous : n''adorer qu''Allah, ne rien Lui associer et ne pas nous prendre les uns les autres pour seigneurs en dehors d''Allah. S''ils se détournent, dites : soyez témoins que nous sommes soumis} Si tu refuses, le péché des chrétiens de ton peuple est sur toi.'
+      en: '§Section§
+
+
+        Al-Bayhaqi said in the Dala''il: chapter on what has come about the letter of the Prophet ﷺ to the Negus. Then he reported, with his chain, that Ibn Ishaq said: this is a letter from the Messenger of Allah ﷺ to the Negus [note from the edition: in the Egyptian copy: In the name of Allah, the All-Merciful, the Ever-Merciful, this is a letter from Muhammad, the Messenger of Allah, to, etc. As for "al-Asham", so in the two originals, and it was seen on p. 77 that he is Ashama] al-Asham, the great one of Abyssinia. Peace be upon whoever follows guidance, believes in Allah and His messenger and bears witness that there is no god but Allah, alone, without partner, who has taken neither consort nor child, and that Muhammad is His servant and messenger. I call you with the call of Allah, for I am His messenger. Embrace Islam, and you will be safe. {O people of the Book, come to a word that is equal between us and you: that we worship none but Allah, associate nothing with Him and not take one another as lords besides Allah. If they turn away, say: bear witness that we have submitted} If you refuse, upon you is the sin of the Christians of your people.'
+      id: '§Pasal§
+
+
+        Al-Baihaqi berkata dalam ad-Dala''il: bab tentang surat Nabi ﷺ kepada Najasyi. Kemudian ia meriwayatkan, dengan sanadnya, bahwa Ibnu Ishaq berkata: ini surat dari Rasulullah ﷺ kepada Najasyi [catatan edisi: dalam naskah Mesir: Dengan nama Allah Yang Maha Pengasih, Maha Penyayang, ini surat dari Muhammad Rasulullah kepada, dan seterusnya. Adapun "al-Ashham", demikian dalam dua naskah asli, dan telah lalu di hlm. 77 bahwa ia Ashhamah] al-Ashham, pembesar Habasyah. Salam atas siapa yang mengikuti petunjuk, beriman kepada Allah dan rasul-Nya, dan bersaksi bahwa tiada tuhan selain Allah semata, tanpa sekutu bagi-Nya, yang tidak mengambil istri dan tidak pula anak, dan bahwa Muhammad hamba dan rasul-Nya. Aku mengajakmu dengan ajakan Allah, karena aku rasul-Nya. Masuklah Islam, engkau akan selamat. {Wahai ahli Kitab, marilah kepada suatu kalimat yang sama antara kami dan kalian: bahwa kita tidak menyembah selain Allah, tidak menyekutukan-Nya dengan sesuatu pun, dan tidak menjadikan satu sama lain sebagai tuhan selain Allah. Jika mereka berpaling, katakanlah: saksikanlah bahwa kami berserah diri} Jika engkau menolak, atasmu dosa kaum Nasrani dari kaummu.'
+  - kind: chain
+    folded: true
+    page: 83
+    quran_refs: []
+    text_ar: 'هكذا ذكره البيهقي بعد قصة هجرة الحبشة وفي ذكره هاهنا نظر، فان الظاهر أن هذا الكتاب انما هو إلى النجاشي الّذي كان بعد المسلم صاحب جعفر وأصحابه، وذلك حين كتب الى ملوك الأرض يدعوهم إلى الله عز وجل قبيل الفتح كما كتب الى هرقل عظيم الروم قيصر الشام، وإلى كسرى ملك الفرس، والى صاحب مصر، وإلى النجاشي. قال الزهري: كانت كتب النبي ﷺ اليهم واحدة، يعنى نسخة واحدة، وكلها فيها هذه الآية وهي من سورة آل عمران، وهي مدنية بلا خلاف فإنه من صدر السورة، وقد نزل ثلاث وثمانون آية من أولها في وفد نجران كما قررنا ذلك في التفسير ولله الحمد والمنة، فهذا الكتاب إلى الثاني لا إلى الأول، وقوله فيه إلى النجاشي الأصحم لعل الأصحم مقحم من الراويّ بحسب ما فهم والله أعلم.'
+    text:
+      fr: 'Al-Bayhaqī la mentionne ainsi, après l''histoire de l''émigration en Abyssinie, et sa place ici est discutable. Il semble en effet que cette lettre s''adresse au Négus qui vint après le musulman, l''hôte de Jaʿfar et de ses compagnons, quand il ﷺ écrivit aux rois de la terre pour les appeler à Allah, Puissant et Majestueux, peu avant la Conquête, comme il écrivit à Héraclius, le grand des Byzantins, César du Shām, à Chosroès, roi des Perses, au maître de l''Égypte et au Négus. Az-Zuhrī dit : les lettres du Prophète ﷺ à ceux-ci étaient une seule, c''est-à-dire une seule copie, et toutes contenaient ce verset. Il est de la sourate de la Famille de ʿImrān, médinoise sans désaccord, et c''est du début de la sourate, dont les quatre-vingt-trois premiers versets descendirent au sujet de la délégation de Najrān, comme nous l''avons établi dans le Tafsīr, et à Allah la louange et la grâce. Cette lettre s''adresse donc au second et non au premier. Quant à ses mots « au Négus al-Aṣḥam », peut-être « al-Aṣḥam » a-t-il été ajouté par le transmetteur, selon ce qu''il avait compris, et Allah sait mieux.'
+      en: 'Al-Bayhaqi mentions it thus after the story of the emigration to Abyssinia, and mentioning it here is open to question. For it appears that this letter is to the Negus who came after the Muslim one, the host of Ja''far and his companions, when he ﷺ wrote to the kings of the earth calling them to Allah, Mighty and Majestic, shortly before the Conquest, as he wrote to Heraclius, the great one of the Byzantines, Caesar of Sham, to Chosroes, king of the Persians, to the lord of Egypt and to the Negus. Az-Zuhri said: the letters of the Prophet ﷺ to them were one, that is, one text, and all of them contained this verse. It is from the sura of the Family of ''Imran, which is Medinan without disagreement, for it is from the opening of the sura, and eighty-three verses from its beginning came down about the delegation of Najran, as we have established in the Tafsir, and to Allah belong praise and grace. So this letter is to the second and not to the first. As for his words in it "to the Negus al-Asham", perhaps "al-Asham" was inserted by the transmitter according to what he understood, and Allah knows best.'
+      id: 'Demikianlah al-Baihaqi menyebutkannya sesudah kisah hijrah ke Habasyah, dan penyebutannya di sini perlu ditinjau. Tampaknya surat ini ditujukan kepada Najasyi yang datang sesudah Najasyi yang muslim, tuan rumah Ja''far dan kawan-kawannya, yaitu ketika beliau ﷺ menulis kepada raja-raja di bumi mengajak mereka kepada Allah ''Azza wa Jalla, tidak lama sebelum Penaklukan, sebagaimana beliau menulis kepada Heraklius, pembesar Romawi, kaisar Syam, kepada Kisra raja Persia, kepada penguasa Mesir, dan kepada Najasyi. Az-Zuhri berkata: surat-surat Nabi ﷺ kepada mereka satu, yaitu satu naskah, dan semuanya memuat ayat ini. Ayat itu dari surah Ali ''Imran, yang Madaniyah tanpa perselisihan, karena termasuk permulaan surah, dan delapan puluh tiga ayat dari awalnya turun tentang utusan Najran, sebagaimana telah kami tetapkan dalam Tafsir, dan segala puji dan karunia milik Allah. Maka surat ini kepada yang kedua, bukan kepada yang pertama. Adapun ucapannya "kepada Najasyi al-Ashham", mungkin kata "al-Ashham" disisipkan oleh perawi menurut pemahamannya, dan Allah lebih mengetahui.'
+  - kind: text
+    folded: false
+    page: 83
+    quran_refs: []
+    text_ar: 'وأنسب من هذا هاهنا ما ذكره البيهقي أيضا عن الحاكم عن أبى الحسن محمد بن عبد الله الفقيه - بمرو - حدثنا حماد بن احمد حدثنا محمد بن حميد حدثنا سلمة بن الفضل عن محمد بن إسحاق. قال: بعث رسول الله ﷺ عمرو بن أمية الضمريّ إلى النجاشي في شأن جعفر بن أبى طالب وأصحابه وكتب معه كتابا: بسم الله الرحمن الرحيم من محمد رسول الله إلى النجاشي الأصحم ملك الحبشة، سلام عليك، فانى احمد إليك الله الملك القدوس المؤمن المهيمن، وأشهد أن عيسى روح الله وكلمته ألقاها إلى مريم البتول الطاهرة الطيبة الحصينة، فحملت بعيسى فحلقه من روحه ونفخته كما خلق آدم بيده ونفخه، وإني أدعوك إلى الله وحده لا شريك له والموالاة على طاعته وأن تتبعني فتؤمن بى وبالذي جاءني فانى رسول الله وقد بعثت إليك ابن عمى جعفرا ومعه نفر من المسلمين، فإذا جاءوك فاقرهم ودع التجبر فانى أدعوك وجنودك إلى الله عز وجل، وقد بلغت ونصحت فاقبلوا نصيحتي، والسلام على من اتبع الهدى. فكتب النجاشي إلى رسول الله ﷺ: بسم الله الرحمن الرحيم، إلى محمد رسول الله من النجاشي الأصحم بن أبجر سلام عليك يا نبي الله من الله ورحمة الله وبركاته لا إله إلا هو الّذي هداني إلى الإسلام فقد بلغني كتابك يا رسول الله فيما ذكرت من أمر عيسى، فو رب السماء والأرض إن عيسى ما يزيد على ما ذكرت، وقد عرفنا ما بعثت به إلينا وقرينا ابن عمك وأصحابه فاشهد أنك رسول الله صادقا ومصدقا وقد بايعتك وبايعت ابن عمك وأسلمت على يديه لله رب العالمين، وقد بعثت إليك يا نبي الله باريحا بن الأصحم بن أبجر فانى لا أملك إلا نفسي وإن شئت أن آتيك فعلت يا رسول الله، فانى أشهد أن ما تقول حق.'
+    text:
+      fr: 'Plus à sa place ici est ce qu''al-Bayhaqī rapporte aussi, avec sa chaîne, de Muḥammad ibn Isḥāq : le Messager d''Allah ﷺ envoya ʿAmr ibn Umayya aḍ-Ḍamrī au Négus au sujet de Jaʿfar ibn Abī Ṭālib et de ses compagnons, et lui remit une lettre : Au nom d''Allah, le Tout Miséricordieux, le Très Miséricordieux. De Muḥammad, le Messager d''Allah, au Négus al-Aṣḥam, roi d''Abyssinie. Paix sur toi. Je loue auprès de toi Allah, le Roi, le Très Saint, le Garant de la foi, le Gardien. J''atteste que ʿĪsā est l''esprit d''Allah et Sa parole, qu''Il lança vers Maryam, la vierge retirée du monde, pure, bonne et chaste. Elle fut enceinte de ʿĪsā : Il le créa de Son esprit et de Son souffle, comme Il créa Ādam de Sa main et de Son souffle. Je t''appelle à Allah seul, sans associé, à la fidélité dans Son obéissance, à me suivre et à croire en moi et en ce qui m''est venu, car je suis le Messager d''Allah. Je t''ai envoyé mon cousin Jaʿfar avec quelques musulmans. Quand ils viendront à toi, accueille-les en hôtes et laisse l''orgueil, car je t''appelle, toi et tes soldats, à Allah, Puissant et Majestueux. J''ai transmis et conseillé, acceptez donc mon conseil. Paix sur celui qui suit la guidée.
+
+
+        Le Négus écrivit au Messager d''Allah ﷺ : Au nom d''Allah, le Tout Miséricordieux, le Très Miséricordieux. À Muḥammad, le Messager d''Allah, du Négus al-Aṣḥam ibn Abjar. Paix sur toi, ô Prophète d''Allah, de la part d''Allah, ainsi que la miséricorde d''Allah et Ses bénédictions. Il n''est de divinité que Lui, qui m''a guidé vers l''islam. Ta lettre m''est parvenue, ô Messager d''Allah, avec ce que tu y dis de ʿĪsā. Par le Seigneur du ciel et de la terre, ʿĪsā n''est rien de plus que ce que tu as dit. Nous avons connu ce avec quoi tu nous as été envoyé, et nous avons reçu en hôtes ton cousin et ses compagnons. J''atteste donc que tu es le Messager d''Allah, véridique et confirmé. Je t''ai prêté serment, j''ai prêté serment à ton cousin et j''ai embrassé l''islam entre ses mains, pour Allah, Seigneur des mondes. Je t''ai envoyé, ô Prophète d''Allah, Bārīḥā ibn al-Aṣḥam ibn Abjar, car je ne possède que moi-même. Si tu veux que je vienne à toi, je le ferai, ô Messager d''Allah, car j''atteste que ce que tu dis est vrai.'
+      en: 'More fitting here than this is what al-Bayhaqi also reported, with his chain, from Muhammad ibn Ishaq: the Messenger of Allah ﷺ sent ''Amr ibn Umayya ad-Damri to the Negus about Ja''far ibn Abi Talib and his companions, and wrote a letter with him: In the name of Allah, the All-Merciful, the Ever-Merciful. From Muhammad, the Messenger of Allah, to the Negus al-Asham, king of Abyssinia. Peace be upon you. I praise to you Allah, the King, the Most Holy, the Giver of faith, the Guardian. I bear witness that ''Isa is the spirit of Allah and His word, which He cast to Maryam, the virgin withdrawn from the world, pure, good and chaste. She conceived ''Isa: He created him of His spirit and His breath, as He created Adam with His hand and His breath. I call you to Allah alone, without partner, to loyalty in obeying Him, and to follow me and believe in me and in what has come to me, for I am the Messenger of Allah. I have sent you my cousin Ja''far, with some of the Muslims. When they come to you, receive them as guests and leave arrogance, for I call you and your soldiers to Allah, Mighty and Majestic. I have conveyed and counselled, so accept my counsel. Peace be upon whoever follows guidance.
+
+
+        The Negus wrote to the Messenger of Allah ﷺ: In the name of Allah, the All-Merciful, the Ever-Merciful. To Muhammad, the Messenger of Allah, from the Negus al-Asham ibn Abjar. Peace be upon you, O Prophet of Allah, from Allah, and the mercy of Allah and His blessings. There is no god but He, who guided me to Islam. Your letter has reached me, O Messenger of Allah, with what you mention of ''Isa. By the Lord of the heaven and the earth, ''Isa is nothing more than what you mentioned. We have known what you were sent to us with, and we have received as guests your cousin and his companions. So I bear witness that you are the Messenger of Allah, truthful and confirmed. I have pledged allegiance to you, I have pledged allegiance to your cousin and I have embraced Islam at his hands, for Allah, Lord of the worlds. I have sent you, O Prophet of Allah, Bariha ibn al-Asham ibn Abjar, for I possess only myself. If you wish me to come to you, I will do so, O Messenger of Allah, for I bear witness that what you say is true.'
+      id: 'Yang lebih sesuai di sini adalah apa yang juga diriwayatkan al-Baihaqi, dengan sanadnya, dari Muhammad bin Ishaq: Rasulullah ﷺ mengutus ''Amr bin Umayyah adh-Dhamri kepada Najasyi tentang Ja''far bin Abi Thalib dan kawan-kawannya, dan menulis surat bersamanya: Dengan nama Allah Yang Maha Pengasih, Maha Penyayang. Dari Muhammad Rasulullah kepada Najasyi al-Ashham, raja Habasyah. Salam atasmu. Aku memuji Allah kepadamu, Sang Raja, Yang Mahasuci, Pemberi keamanan, Maha Mengawasi. Aku bersaksi bahwa ''Isa ruh Allah dan kalimat-Nya yang Dia sampaikan kepada Maryam, perawan yang menjauhi dunia, yang suci, baik, dan menjaga kehormatan. Ia mengandung ''Isa: Dia menciptakannya dari ruh-Nya dan tiupan-Nya, sebagaimana Dia menciptakan Adam dengan tangan-Nya dan tiupan-Nya. Aku mengajakmu kepada Allah semata, tanpa sekutu bagi-Nya, kepada kesetiaan dalam menaati-Nya, dan agar engkau mengikutiku lalu beriman kepadaku dan kepada apa yang datang kepadaku, karena aku Rasulullah. Aku telah mengutus kepadamu sepupuku Ja''far bersama beberapa muslim. Jika mereka datang kepadamu, jamulah mereka dan tinggalkanlah kesombongan, karena aku mengajakmu dan bala tentaramu kepada Allah ''Azza wa Jalla. Aku telah menyampaikan dan menasihati, maka terimalah nasihatku. Salam atas siapa yang mengikuti petunjuk.
+
+
+        Najasyi menulis kepada Rasulullah ﷺ: Dengan nama Allah Yang Maha Pengasih, Maha Penyayang. Kepada Muhammad Rasulullah, dari Najasyi al-Ashham bin Abjar. Salam atasmu, wahai Nabi Allah, dari Allah, serta rahmat Allah dan berkah-Nya. Tiada tuhan selain Dia, yang memberiku petunjuk kepada Islam. Suratmu telah sampai kepadaku, wahai Rasulullah, tentang apa yang engkau sebutkan mengenai ''Isa. Demi Tuhan langit dan bumi, ''Isa tidak lebih dari apa yang engkau sebutkan. Kami telah mengetahui apa yang engkau diutus dengannya kepada kami, dan kami telah menjamu sepupumu dan kawan-kawannya. Maka aku bersaksi bahwa engkau Rasulullah, yang benar dan dibenarkan. Aku telah berbaiat kepadamu, berbaiat kepada sepupumu, dan masuk Islam di tangannya, untuk Allah, Tuhan semesta alam. Aku telah mengutus kepadamu, wahai Nabi Allah, Bariha bin al-Ashham bin Abjar, karena aku hanya memiliki diriku sendiri. Jika engkau ingin aku datang kepadamu, akan kulakukan, wahai Rasulullah, karena aku bersaksi bahwa apa yang engkau katakan benar.'
+  quiz:
+  - block: 2
+    question:
+      ar: من حمل كتاب رسول الله ﷺ إلى النجاشي؟
+      fr: Qui porta la lettre du Messager d'Allah ﷺ au Négus ?
+      en: Who carried the letter of the Messenger of Allah ﷺ to the Negus?
+      id: Siapa yang membawa surat Rasulullah ﷺ kepada Najasyi?
+    options:
+      ar:
+      - عمرو بن أمية الضمري
+      - جعفر بن أبي طالب
+      - عثمان بن عفان
+      - الزبير بن العوام
+      fr:
+      - ʿAmr ibn Umayya aḍ-Ḍamrī
+      - Jaʿfar ibn Abī Ṭālib
+      - ʿUthmān ibn ʿAffān
+      - az-Zubayr ibn al-ʿAwwām
+      en:
+      - '''Amr ibn Umayya ad-Damri'
+      - Ja'far ibn Abi Talib
+      - '''Uthman ibn ''Affan'
+      - az-Zubayr ibn al-'Awwam
+      id:
+      - '''Amr bin Umayyah adh-Dhamri'
+      - Ja'far bin Abi Thalib
+      - '''Utsman bin ''Affan'
+      - az-Zubair bin al-'Awwam
+  - block: 2
+    question:
+      ar: بماذا وصف الكتاب عيسى؟
+      fr: Comment la lettre décrit-elle ʿĪsā ?
+      en: How does the letter describe 'Isa?
+      id: Bagaimana surat itu menyebut 'Isa?
+    options:
+      ar:
+      - روح الله وكلمته ألقاها إلى مريم
+      - ملك من الملائكة
+      - ملك الحبشة
+      - حواري من الحواريين
+      fr:
+      - L'esprit d'Allah et Sa parole, qu'Il lança vers Maryam
+      - Un ange parmi les anges
+      - Un roi d'Abyssinie
+      - Un apôtre parmi les apôtres
+      en:
+      - The spirit of Allah and His word, which He cast to Maryam
+      - One of the angels
+      - A king of Abyssinia
+      - One of the disciples
+      id:
+      - Ruh Allah dan kalimat-Nya yang Dia sampaikan kepada Maryam
+      - Salah satu malaikat
+      - Raja Habasyah
+      - Salah seorang hawari
+  - block: 2
+    question:
+      ar: من أرسل النجاشي إلى رسول الله ﷺ في جوابه؟
+      fr: Qui le Négus envoya-t-il au Messager d'Allah ﷺ, selon sa réponse ?
+      en: Whom did the Negus send to the Messenger of Allah ﷺ, according to his reply?
+      id: Siapa yang diutus Najasyi kepada Rasulullah ﷺ menurut jawabannya?
+    options:
+      ar:
+      - باريحا بن الأصحم
+      - هرقل
+      - عمارة بن الوليد
+      - عمرو بن العاص
+      fr:
+      - Bārīḥā ibn al-Aṣḥam
+      - Héraclius
+      - ʿUmāra ibn al-Walīd
+      - ʿAmr ibn al-ʿĀṣ
+      en:
+      - Bariha ibn al-Asham
+      - Heraclius
+      - '''Umara ibn al-Walid'
+      - '''Amr ibn al-''As'
+      id:
+      - Bariha bin al-Ashham
+      - Heraklius
+      - '''Umarah bin al-Walid'
+      - '''Amr bin al-''Ash'
+- id: hisar.02
+  title:
+    ar: دخول الشعب
+    fr: Trois ans dans le ravin
+    en: Three years in the ravine
+    id: Tiga tahun di lembah
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 84
+    quran_refs: []
+    text_ar: '§فصل§ في ذكر مخالفة قبائل قريش بنى هاشم وبنى عبد المطلب في نصر رسول الله ﷺ وتحالفهم فيما بينهم عليهم، على أن لا يبايعوهم ولا يناكحوهم حتى يسلموا اليهم رسول الله ﷺ، وحصرهم إياهم في شعب أبى طالب مدة طويلة، وكتابتهم بذلك صحيفة ظالمة فاجرة، وما ظهر في ذلك كله من آيات النبوة ودلائل الصدق. قال موسى بن عقبة عن الزهري: ثم إن المشركين اشتدوا على المسلمين كأشد ما كانوا حتى بلغ المسلمين الجهد، واشتد عليهم البلاء، وجمعت قريش في مكرها أن يقتلوا رسول الله ﷺ علانية. فلما رأى أبو طالب عمل القوم جمع بنى عبد المطلب وأمرهم أن يدخلوا رسول الله ﷺ شعبهم، وأمرهم أن يمنعوه ممن أرادوا قتله. فاجتمع على ذلك مسلمهم وكافرهم، فمنهم من فعله حمية، ومنهم من فعله إيمانا ويقينا. فلما عرفت قريش أن القوم قد منعوا رسول الله ﷺ، وأجمعوا على ذلك اجتمع المشركون من قريش فاجمعوا أمرهم أن لا يجالسوهم ولا يبايعوهم ولا يدخلوا بيوتهم حتى يسلموا رسول الله ﷺ للقتل، وكتبوا في مكرهم صحيفة وعهودا ومواثيق لا يقبلوا من بنى هاشم صلحا أبدا ولا يأخذهم بهم رأفة حتى يسلموه للقتل.'
+    text:
+      fr: '§Section§ où l''on mentionne comment les tribus de Quraysh s''opposèrent aux Banū Hāshim et aux Banū ʿAbd al-Muṭṭalib, qui soutenaient le Messager d''Allah ﷺ, se liguèrent entre elles contre eux, pour ne pas commercer avec eux ni se marier avec eux avant qu''ils ne leur livrent le Messager d''Allah ﷺ, et les bloquèrent longtemps dans le ravin d''Abū Ṭālib, comment elles écrivirent à ce sujet une feuille injuste et inique, et les signes de la prophétie et les preuves de véracité qui apparurent en tout cela.
+
+
+        Mūsā ibn ʿUqba rapporte qu''az-Zuhrī dit : puis les associateurs devinrent plus durs que jamais envers les musulmans, au point que les musulmans furent à bout et que l''épreuve pesa lourdement sur eux. Quraysh s''accorda, dans sa ruse, pour tuer le Messager d''Allah ﷺ ouvertement. Quand Abū Ṭālib vit ce que faisaient ces gens, il réunit les Banū ʿAbd al-Muṭṭalib et leur ordonna de faire entrer le Messager d''Allah ﷺ dans leur ravin et de le protéger de ceux qui voulaient le tuer. Ils s''y accordèrent tous, musulmans et mécréants, les uns par solidarité de clan, les autres par foi et certitude.
+
+
+        Quand Quraysh sut que ces gens avaient protégé le Messager d''Allah ﷺ et s''y étaient accordés, les associateurs de Quraysh se réunirent et décidèrent de ne plus s''asseoir avec eux, de ne plus commercer avec eux et de ne plus entrer dans leurs maisons avant qu''ils ne livrent le Messager d''Allah ﷺ pour être tué. Ils écrivirent dans leur ruse une feuille, des engagements et des serments : ils n''accepteraient jamais des Banū Hāshim aucune paix et n''auraient pour eux aucune pitié avant qu''ils ne le livrent pour être tué.'
+      en: '§Section§ on how the tribes of Quraysh opposed the Banu Hashim and the Banu ''Abd al-Muttalib in their support of the Messenger of Allah ﷺ, and allied among themselves against them, not to trade or intermarry with them until they handed over to them the Messenger of Allah ﷺ, and hemmed them in for a long time in the ravine of Abu Talib, and how they wrote about it an unjust and wicked sheet, and the signs of prophethood and proofs of truthfulness that appeared in all of that.
+
+
+        Musa ibn ''Uqba reported that az-Zuhri said: then the idolaters became as harsh to the Muslims as they had ever been, until the Muslims were at the end of their strength and the affliction weighed hard on them. Quraysh agreed in their plotting to kill the Messenger of Allah ﷺ openly. When Abu Talib saw what these people were doing, he gathered the Banu ''Abd al-Muttalib and commanded them to bring the Messenger of Allah ﷺ into their ravine and to protect him from those who wanted to kill him. They agreed on that, Muslim and unbeliever among them, some doing it out of loyalty to the clan and some out of faith and certainty.
+
+
+        When Quraysh knew that these people had protected the Messenger of Allah ﷺ and were agreed on it, the idolaters of Quraysh gathered and resolved not to sit with them, not to trade with them and not to enter their houses until they handed over the Messenger of Allah ﷺ to be killed. In their plotting they wrote a sheet, pledges and covenants: they would never accept any peace from the Banu Hashim nor be taken by any pity for them until they handed him over to be killed.'
+      id: '§Pasal§ tentang bagaimana kabilah-kabilah Quraisy menentang Bani Hasyim dan Bani ''Abdul Muththalib dalam membela Rasulullah ﷺ, bersekutu di antara mereka terhadap mereka, untuk tidak berjual beli dan tidak menikah dengan mereka hingga mereka menyerahkan Rasulullah ﷺ, dan mengepung mereka lama di lembah Abu Thalib, dan bagaimana mereka menulis tentang itu piagam yang zalim dan jahat, serta tanda-tanda kenabian dan bukti-bukti kebenaran yang tampak dalam semua itu.
+
+
+        Musa bin ''Uqbah meriwayatkan bahwa az-Zuhri berkata: kemudian kaum musyrik bersikap paling keras terhadap kaum muslimin, hingga kaum muslimin kepayahan dan cobaan berat menimpa mereka. Quraisy bersepakat dalam makarnya untuk membunuh Rasulullah ﷺ secara terang-terangan. Ketika Abu Thalib melihat perbuatan orang-orang itu, ia mengumpulkan Bani ''Abdul Muththalib dan memerintahkan mereka memasukkan Rasulullah ﷺ ke lembah mereka dan melindunginya dari orang yang ingin membunuhnya. Mereka bersepakat atas itu, yang muslim dan yang kafir, ada yang melakukannya karena kesetiaan kaum dan ada yang karena iman dan keyakinan.
+
+
+        Ketika Quraisy tahu bahwa mereka melindungi Rasulullah ﷺ dan bersepakat atas itu, kaum musyrik Quraisy berkumpul dan memutuskan untuk tidak duduk bersama mereka, tidak berjual beli dengan mereka, dan tidak memasuki rumah mereka hingga mereka menyerahkan Rasulullah ﷺ untuk dibunuh. Dalam makarnya mereka menulis sebuah piagam, janji, dan ikatan: mereka tidak akan pernah menerima perdamaian dari Bani Hasyim dan tidak akan berbelas kasihan kepada mereka hingga mereka menyerahkannya untuk dibunuh.'
+  - kind: text
+    folded: false
+    page: 84
+    quran_refs: []
+    text_ar: فلبث بنو هاشم في شعبهم ثلاث سنين، واشتد عليهم البلاء والجهد وقطعوا عنهم الأسواق فلا يتركوا لهم طعاما يقدم مكة ولا بيعا إلا بادروهم اليه فاشتروه يريدون بذلك أن يدركوا سفك دم رسول الله ﷺ، فكان أبو طالب إذا أخذ الناس مضاجعهم أمر رسول الله ﷺ فاضطجع على فراشه حتى يرى ذلك من أراد به مكرا واغتيالا له، فإذا نام الناس أمرا أحد بنيه أو إخوته أو بنى عمه فاضطجعوا على فراش رسول الله ﷺ وأمر رسول الله ﷺ أن يأتى بعض فرشهم فينام عليه،
+    text:
+      fr: 'Les Banū Hāshim restèrent trois ans dans leur ravin. L''épreuve et la peine pesèrent lourdement sur eux. On leur coupa les marchés : on ne laissait aucune nourriture arriver à La Mecque, ni aucune marchandise, sans les devancer et l''acheter, pour parvenir par là à verser le sang du Messager d''Allah ﷺ.
+
+
+        Quand les gens gagnaient leurs couches, Abū Ṭālib ordonnait au Messager d''Allah ﷺ de s''étendre sur son lit, pour que le voie quiconque voulait user de ruse et l''assassiner. Puis, quand les gens dormaient, il ordonnait à l''un de ses fils, de ses frères ou de ses cousins de s''étendre sur le lit du Messager d''Allah ﷺ, et il ordonnait au Messager d''Allah ﷺ d''aller dormir sur l''un de leurs lits.'
+      en: 'The Banu Hashim remained in their ravine three years. The affliction and hardship weighed hard on them. They cut the markets off from them: they let no food come to Mecca, nor any goods, without getting to it first and buying it, seeking by that to manage to shed the blood of the Messenger of Allah ﷺ.
+
+
+        When people took to their beds, Abu Talib would order the Messenger of Allah ﷺ to lie down on his bed, so that whoever wanted to plot against him and murder him should see it. Then, when people were asleep, he would order one of his sons, brothers or cousins to lie down on the bed of the Messenger of Allah ﷺ, and he would order the Messenger of Allah ﷺ to go to one of their beds and sleep on it.'
+      id: 'Bani Hasyim tinggal di lembah mereka tiga tahun. Cobaan dan kesusahan berat menimpa mereka. Mereka memutuskan pasar dari mereka: tidak ada makanan yang datang ke Makkah atau barang dagangan yang mereka biarkan tanpa mendahului dan membelinya, karena dengan itu mereka ingin dapat menumpahkan darah Rasulullah ﷺ.
+
+
+        Jika orang-orang telah pergi ke tempat tidur, Abu Thalib memerintahkan Rasulullah ﷺ berbaring di tempat tidurnya, agar dilihat oleh orang yang ingin berbuat makar dan membunuhnya diam-diam. Kemudian, jika orang-orang telah tidur, ia memerintahkan salah seorang putranya, saudaranya, atau sepupunya berbaring di tempat tidur Rasulullah ﷺ, dan memerintahkan Rasulullah ﷺ pergi ke salah satu tempat tidur mereka dan tidur di atasnya.'
+  quiz:
+  - block: 0
+    question:
+      ar: بماذا أمر أبو طالب بني عبد المطلب؟
+      fr: Qu'ordonna Abū Ṭālib aux Banū ʿAbd al-Muṭṭalib ?
+      en: What did Abu Talib command the Banu 'Abd al-Muttalib to do?
+      id: Apa yang diperintahkan Abu Thalib kepada Bani 'Abdul Muththalib?
+    options:
+      ar:
+      - أن يدخلوا رسول الله ﷺ شعبهم ويمنعوه
+      - أن يهاجروا إلى الحبشة
+      - أن يقاتلوا قريشا عند الكعبة
+      - أن يرحلوا إلى الشام
+      fr:
+      - De faire entrer le Messager d'Allah ﷺ dans leur ravin et de le protéger
+      - D'émigrer en Abyssinie
+      - De combattre Quraysh près de la Kaʿba
+      - De partir pour le Shām
+      en:
+      - To bring the Messenger of Allah ﷺ into their ravine and protect him
+      - To emigrate to Abyssinia
+      - To fight Quraysh at the Ka'ba
+      - To leave for Sham
+      id:
+      - Memasukkan Rasulullah ﷺ ke lembah mereka dan melindunginya
+      - Berhijrah ke Habasyah
+      - Memerangi Quraisy di dekat Ka'bah
+      - Pergi ke Syam
+  - block: 1
+    question:
+      ar: كم لبث بنو هاشم في شعبهم في رواية الزهري؟
+      fr: Combien de temps les Banū Hāshim restèrent-ils dans leur ravin, selon az-Zuhrī ?
+      en: How long did the Banu Hashim stay in their ravine, according to az-Zuhri?
+      id: Berapa lama Bani Hasyim tinggal di lembah mereka menurut az-Zuhri?
+    options:
+      ar:
+      - ثلاث سنين
+      - ثلاثة أشهر
+      - سبع سنين
+      - أربعين يوما
+      fr:
+      - Trois ans
+      - Trois mois
+      - Sept ans
+      - Quarante jours
+      en:
+      - Three years
+      - Three months
+      - Seven years
+      - Forty days
+      id:
+      - Tiga tahun
+      - Tiga bulan
+      - Tujuh tahun
+      - Empat puluh hari
+  - block: 1
+    question:
+      ar: كيف كان أبو طالب يحمي رسول الله ﷺ ليلا؟
+      fr: Comment Abū Ṭālib protégeait-il le Messager d'Allah ﷺ la nuit ?
+      en: How did Abu Talib protect the Messenger of Allah ﷺ at night?
+      id: Bagaimana Abu Thalib melindungi Rasulullah ﷺ pada malam hari?
+    options:
+      ar:
+      - يأمر أحد بنيه أو إخوته أن يضطجع على فراشه
+      - يغلق عليه باب الكعبة
+      - يوقد النار حول الشعب
+      - يخرج به من مكة
+      fr:
+      - Il faisait coucher l'un de ses fils ou de ses frères à sa place
+      - Il l'enfermait dans la Kaʿba
+      - Il allumait des feux autour du ravin
+      - Il le faisait sortir de La Mecque
+      en:
+      - He had one of his sons or brothers lie on his bed
+      - He locked him in the Ka'ba
+      - He lit fires around the ravine
+      - He took him out of Mecca
+      id:
+      - Ia menyuruh salah seorang putranya atau saudaranya berbaring di tempat tidurnya
+      - Ia menguncinya di Ka'bah
+      - Ia menyalakan api di sekeliling lembah
+      - Ia membawanya keluar dari Makkah
+- id: hisar.03
+  title:
+    ar: الأرضة
+    fr: Les termites et la feuille
+    en: The termites and the sheet
+    id: Rayap dan piagam
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 84
+    quran_refs: []
+    text_ar: 'فلما كان رأس ثلاث سنين تلاوم رجال من بنى عبد مناف ومن قصي ورجال من سواهم من قريش قد ولدتهم نساء من بنى هاشم، ورأوا أنهم قد قطعوا الرحم واستخفوا بالحق، واجتمع أمرهم من ليلتهم على نقض ما تعاهدوا عليه من الغدر والبراءة منه، وبعث الله على صحيفتهم الارضة فلحست كلما كان فيها من عهد وميثاق. ويقال كانت معلقة في سقف البيت فلم تترك اسما لله فيها إلا لحسته، وبقي ما كان فيها من شرك وظلم وقطيعة رحم، وأطلع الله عز وجل رسوله على الّذي صنع بصحيفتهم فذكر ذلك رسول الله ﷺ لأبي طالب. فقال أبو طالب: لا والثواقب ما كذبني فانطلق يمشى بعصابته من بنى عبد المطلب حتى أتى المسجد وهو حافل من قريش، فلما رأوهم عامدين لجماعتهم أنكروا ذلك وظنوا أنهم خرجوا من شدة البلاء فاتوهم ليعطوهم رسول الله ﷺ. فتكلم أبو طالب فقال قد حدثت أمور بينكم لم نذكرها لكم، فاتوا بصحيفتكم التي تعاهدتم عليها فعله أن يكون بيننا وبينكم صلح، وإنما قال ذلك خشية أن ينظروا في الصحيفة قبل أن يأتوا بها. فاتوا بصحيفتهم معجبين بها لا يشكون أن رسول الله ﷺ مدفوعا اليهم فوضعوها بينهم. وقالوا: قد آن لكم أن تقبلوا وترجعوا إلى أمر يجمع قومكم فإنما قطع بيننا وبينكم رجل واحد جعلتموه خطرا لهلكة قومكم وعشيرتكم وفسادهم.'
+    text:
+      fr: 'Au bout de trois ans, des hommes des Banū ʿAbd Manāf, de Quṣayy et d''autres de Quraysh, nés de femmes des Banū Hāshim, se firent des reproches. Ils virent qu''ils avaient rompu les liens du sang et méprisé le droit. Ils s''accordèrent, cette nuit-là, pour rompre ce sur quoi ils s''étaient engagés, la trahison et le désaveu à son égard. Et Allah envoya contre leur feuille les termites, qui rongèrent tout ce qui s''y trouvait d''engagement et de serment. On dit qu''elle était suspendue au plafond de la Maison et qu''ils n''y laissèrent aucun nom d''Allah sans le ronger, tandis que resta ce qu''elle contenait d''association, d''injustice et de rupture des liens du sang.
+
+
+        Allah, Puissant et Majestueux, fit connaître à Son messager ce qui était arrivé à leur feuille. Le Messager d''Allah ﷺ le dit à Abū Ṭālib. Abū Ṭālib dit : non, par les étoiles perçantes, il ne m''a pas menti. Il partit à pied avec un groupe des Banū ʿAbd al-Muṭṭalib et arriva à la Mosquée, remplie de gens de Quraysh. Quand ceux-ci les virent se diriger vers leur assemblée, ils s''en étonnèrent et pensèrent qu''ils étaient sortis à cause de la dureté de l''épreuve, pour leur livrer le Messager d''Allah ﷺ.
+
+
+        Abū Ṭālib parla et dit : il est arrivé entre vous des choses que nous ne vous avons pas dites. Apportez la feuille sur laquelle vous vous êtes engagés. Peut-être y aura-t-il une paix entre nous et vous. Il ne dit cela que de peur qu''ils ne regardent la feuille avant de l''apporter. Ils apportèrent leur feuille, fiers d''elle, ne doutant pas que le Messager d''Allah ﷺ leur serait livré, et la posèrent entre eux. Ils dirent : il est temps pour vous d''accepter et de revenir à ce qui rassemblera votre peuple. Un seul homme nous a coupés les uns des autres, et vous avez fait de lui un danger de ruine et de corruption pour votre peuple et votre clan.'
+      en: 'At the end of three years, some men of the Banu ''Abd Manaf, of Qusayy and others of Quraysh, born of women of the Banu Hashim, blamed one another. They saw that they had cut the ties of kinship and made light of what is right. They agreed that very night to break what they had pledged, the treachery and the disowning of him. And Allah sent termites against their sheet, and they ate away all that was in it of pledge and covenant. It is said that it was hanging from the ceiling of the House and that they left no name of Allah in it without eating it away, while there remained what was in it of idolatry, injustice and cutting of kinship.
+
+
+        Allah, Mighty and Majestic, let His messenger know what had been done to their sheet. The Messenger of Allah ﷺ mentioned that to Abu Talib. Abu Talib said: no, by the piercing stars, he has not lied to me. He set out walking with a band of the Banu ''Abd al-Muttalib until he came to the Mosque, which was full of Quraysh. When they saw them making for their gathering, they found it strange and thought that they had come out because of the harshness of the affliction and had come to give them the Messenger of Allah ﷺ.
+
+
+        Abu Talib spoke and said: things have happened among you that we have not mentioned to you. Bring your sheet on which you made your pledges. Perhaps there will be peace between us and you. He said that only for fear that they would look at the sheet before bringing it. They brought their sheet, proud of it, not doubting that the Messenger of Allah ﷺ would be handed over to them, and put it down between them. They said: it is time for you to accept and return to what will bring your people together. Only one man has cut us off from you, and you have made of him a danger of ruin and corruption for your people and your clan.'
+      id: 'Pada akhir tiga tahun, beberapa lelaki dari Bani ''Abdi Manaf, dari Qushay, dan lelaki lain dari Quraisy yang dilahirkan perempuan Bani Hasyim, saling mencela. Mereka melihat bahwa mereka telah memutus hubungan darah dan meremehkan kebenaran. Mereka bersepakat malam itu juga untuk membatalkan apa yang mereka janjikan, yaitu pengkhianatan dan pelepasan diri darinya. Dan Allah mengirim rayap kepada piagam mereka, lalu rayap itu melahap semua janji dan ikatan di dalamnya. Dikatakan bahwa piagam itu tergantung di atap Ka''bah dan rayap tidak meninggalkan satu nama Allah pun di dalamnya tanpa melahapnya, sedang yang tersisa adalah kemusyrikan, kezaliman, dan pemutusan hubungan darah.
+
+
+        Allah ''Azza wa Jalla memberitahukan kepada Rasul-Nya apa yang diperbuat terhadap piagam mereka. Rasulullah ﷺ menyebutkannya kepada Abu Thalib. Abu Thalib berkata: tidak, demi bintang-bintang yang menembus, ia tidak berdusta kepadaku. Ia berangkat berjalan bersama sekelompok Bani ''Abdul Muththalib hingga sampai ke Masjid yang penuh dengan orang Quraisy. Ketika mereka melihat rombongan itu menuju kumpulan mereka, mereka heran dan mengira rombongan itu keluar karena beratnya cobaan dan datang untuk menyerahkan Rasulullah ﷺ.
+
+
+        Abu Thalib berbicara dan berkata: telah terjadi beberapa hal di antara kalian yang tidak kami sebutkan kepada kalian. Bawalah piagam kalian yang kalian ikat janji di atasnya. Mungkin akan ada perdamaian antara kami dan kalian. Ia mengatakan itu hanya karena khawatir mereka melihat piagam itu sebelum membawanya. Mereka membawa piagam mereka dengan bangga, tidak ragu bahwa Rasulullah ﷺ akan diserahkan kepada mereka, lalu meletakkannya di tengah mereka. Mereka berkata: sudah saatnya kalian menerima dan kembali kepada perkara yang mempersatukan kaum kalian. Hanya satu orang yang memutuskan kami dari kalian, dan kalian menjadikannya bahaya kebinasaan dan kerusakan bagi kaum dan kerabat kalian.'
+  - kind: text
+    folded: false
+    page: 85
+    quran_refs: []
+    text_ar: 'فقالوا أبو طالب: إنما أتيتكم لاعطيكم أمرا لكم فيه نصف، إن ابن أخى أخبرنى - ولم يكذبني - إن الله بريء من هذه الصحيفة التي في أيديكم ومحا كل اسم هو له فيها وترك فيها غدركم وقطيعتكم إيانا وتظاهركم علينا بالظلم. فان كان الحديث الّذي قال ابن أخى كما قال فافيقوا فو الله لا نسلمه أبدا حتى يموت من عندنا آخرنا، وإن كان الّذي قال باطلا دفعناه إليكم فقتلتموه أو استحييتم. قالوا: قد رضينا بالذي تقول ففتحوا الصحيفة فوجدوا الصادق المصدوق ﷺ قد أخبر خبرها، فلما رأتها قريش كالذي قال أبو طالب قالوا والله إن كان هذا قط إلا سحر من صاحبكم فارتكسوا وعادوا بشر ما كانوا عليه من كفرهم، والشدة على رسول الله ﷺ والقيام على رهطه بما تعاهدوا عليه. فقال أولئك النفر من بنى عبد المطلب: إن أولى بالكذب والسحر غيرنا فكيف ترون فانا نعلم إن الّذي اجتمعتم عليه من قطيعتنا أقرب إلى الجبت والسحر من أمرنا، ولولا أنكم اجتمعتم على السحر لم تفسد صحيفتكم وهي في أيديكم طمس ما كان فيها من اسمه وما كان فيها من بغى تركه أفنحن السحرة أم أنتم؟ فقال عند ذلك النفر من بنى عبد مناف وبنى قصي ورجال من قريش ولدتهم نساء من بنى هاشم منهم أبو البختري والمطعم بن عدي وزهير بن أبى أمية بن المغيرة وزمعة بن الأسود وهشام بن عمرو وكانت الصحيفة عنده وهو من بنى عامر بن لؤيّ - في رجال من اشرافهم ووجوههم: نحن برءاء مما في هذه الصحيفة. فقال أبو جهل لعنه الله: هذا أمر قضى بليل وأنشأ أبو طالب يقول الشعر في شأن صحيفتهم ويمدح النفر الذين تبرءوا منها ونقضوا ما كان فيها من عهد ويمتدح النجاشي.'
+    text:
+      fr: 'Abū Ṭālib dit : je ne suis venu à vous que pour vous proposer une chose équitable. Mon neveu m''a informé, et il ne m''a pas menti, qu''Allah désavoue cette feuille que vous avez entre les mains, qu''Il y a effacé tout nom qui est le Sien et qu''Il y a laissé votre trahison, votre rupture envers nous et votre entraide injuste contre nous. Si ce qu''a dit mon neveu est comme il l''a dit, revenez à vous. Par Allah, nous ne le livrerons jamais, jusqu''à ce que meure le dernier d''entre nous. Et si ce qu''il a dit est faux, nous vous le remettrons, et vous le tuerez ou le laisserez vivre. Ils dirent : nous acceptons ce que tu dis.
+
+
+        Ils ouvrirent la feuille et trouvèrent que le Véridique, le Confirmé ﷺ en avait donné la nouvelle. Quand Quraysh vit qu''elle était comme l''avait dit Abū Ṭālib, ils dirent : par Allah, ce ne peut être que de la magie de votre compagnon. Ils retombèrent et revinrent au pire de leur mécréance, à la dureté envers le Messager d''Allah ﷺ et à ce dont ils avaient convenu contre son clan.
+
+
+        Ce groupe des Banū ʿAbd al-Muṭṭalib dit : d''autres que nous méritent mieux le reproche de mensonge et de magie. Qu''en pensez-vous ? Nous savons que ce dont vous êtes convenus, rompre avec nous, est plus proche de l''idolâtrie et de la magie que notre affaire. Si vous ne vous étiez pas accordés sur de la magie, votre feuille ne se serait pas gâtée entre vos mains : Il a effacé ce qui s''y trouvait de Son nom et a laissé ce qui s''y trouvait d''injustice. Est-ce nous, les magiciens, ou vous ?
+
+
+        Alors le groupe des Banū ʿAbd Manāf, des Banū Quṣayy et des hommes de Quraysh nés de femmes des Banū Hāshim, dont Abū al-Bakhtarī, al-Muṭʿim ibn ʿAdī, Zuhayr ibn Abī Umayya ibn al-Mughīra, Zamʿa ibn al-Aswad et Hishām ibn ʿAmr, qui était des Banū ʿĀmir ibn Luʾayy et chez qui se trouvait la feuille, parmi leurs nobles et leurs notables, dirent : nous désavouons ce qu''il y a dans cette feuille. Abū Jahl, qu''Allah le maudisse, dit : voilà une affaire décidée de nuit. Abū Ṭālib se mit à dire des vers sur leur feuille, faisant l''éloge de ceux qui l''avaient désavouée et avaient rompu l''engagement qu''elle contenait, et l''éloge du Négus.'
+      en: 'Abu Talib said: I have come to you only to give you something fair to you. My nephew has told me, and he has not lied to me, that Allah disowns this sheet that is in your hands, that He has effaced in it every name that is His and has left in it your treachery, your cutting us off and your helping one another in injustice against us. If what my nephew said is as he said, then come to your senses. By Allah, we will never hand him over until the last of us dies. And if what he said is false, we will deliver him to you, and you will kill him or let him live. They said: we accept what you say.
+
+
+        They opened the sheet and found that the Truthful, the Confirmed ﷺ had told what was in it. When Quraysh saw that it was as Abu Talib had said, they said: by Allah, this can only be magic from your companion. They relapsed and went back to the worst of their unbelief, to harshness against the Messenger of Allah ﷺ and to what they had pledged against his clan.
+
+
+        That group of the Banu ''Abd al-Muttalib said: others than we deserve more to be charged with lying and magic. What do you think? We know that what you have agreed on, cutting us off, is nearer to idolatry and magic than our affair. Had you not agreed on magic, your sheet would not have been spoiled while in your hands: He effaced what was in it of His name and left what was in it of injustice. Are we the magicians, or you?
+
+
+        Then the group from the Banu ''Abd Manaf, the Banu Qusayy and men of Quraysh born of women of the Banu Hashim, among them Abu al-Bakhtari, al-Mut''im ibn ''Adi, Zuhayr ibn Abi Umayya ibn al-Mughira, Zam''a ibn al-Aswad and Hisham ibn ''Amr, who was of the Banu ''Amir ibn Lu''ayy and with whom the sheet was, among men of their nobles and notables, said: we disown what is in this sheet. Abu Jahl, may Allah curse him, said: this is an affair decided by night. Abu Talib began to speak verse about their sheet, praising the group who had disowned it and broken the pledge that was in it, and praising the Negus.'
+      id: 'Abu Thalib berkata: aku datang kepada kalian hanya untuk memberi kalian sesuatu yang adil bagi kalian. Keponakanku memberitahuku, dan ia tidak berdusta kepadaku, bahwa Allah berlepas diri dari piagam yang ada di tangan kalian ini, bahwa Dia menghapus setiap nama-Nya di dalamnya dan meninggalkan pengkhianatan kalian, pemutusan kalian terhadap kami, dan kerja sama kalian dalam menzalimi kami. Jika apa yang dikatakan keponakanku benar seperti yang ia katakan, sadarlah. Demi Allah, kami tidak akan pernah menyerahkannya hingga orang terakhir dari kami mati. Dan jika yang ia katakan batil, kami serahkan ia kepada kalian, lalu kalian membunuhnya atau membiarkannya hidup. Mereka berkata: kami menerima apa yang engkau katakan.
+
+
+        Mereka membuka piagam itu dan mendapati bahwa Yang Benar lagi Dibenarkan ﷺ telah memberitahukan isinya. Ketika Quraisy melihatnya seperti yang dikatakan Abu Thalib, mereka berkata: demi Allah, ini tidak lain sihir dari orang kalian. Mereka kembali terjerumus kepada seburuk-buruk kekafiran mereka, kepada kekerasan terhadap Rasulullah ﷺ dan kepada apa yang mereka janjikan terhadap kaumnya.
+
+
+        Kelompok Bani ''Abdul Muththalib itu berkata: selain kami lebih pantas dituduh dusta dan sihir. Bagaimana menurut kalian? Kami tahu bahwa apa yang kalian sepakati, yaitu memutuskan kami, lebih dekat kepada berhala dan sihir daripada perkara kami. Seandainya kalian tidak bersepakat atas sihir, tentu piagam kalian tidak rusak di tangan kalian: Dia menghapus nama-Nya yang ada di dalamnya dan meninggalkan kezaliman yang ada di dalamnya. Kamikah tukang sihir itu atau kalian?
+
+
+        Ketika itu kelompok Bani ''Abdi Manaf, Bani Qushay, dan lelaki Quraisy yang dilahirkan perempuan Bani Hasyim, di antaranya Abu al-Bakhtari, al-Muth''im bin ''Adi, Zuhair bin Abi Umayyah bin al-Mughirah, Zam''ah bin al-Aswad, dan Hisyam bin ''Amr dari Bani ''Amir bin Lu''ay, yang menyimpan piagam itu, bersama orang-orang mulia dan terkemuka mereka, berkata: kami berlepas diri dari apa yang ada dalam piagam ini. Abu Jahal, semoga Allah melaknatnya, berkata: ini perkara yang diputuskan pada malam hari. Abu Thalib mulai mengucapkan syair tentang piagam mereka, memuji kelompok yang berlepas diri darinya dan membatalkan janji yang ada di dalamnya, serta memuji Najasyi.'
+  - kind: chain
+    folded: true
+    page: 85
+    quran_refs: []
+    text_ar: 'قال البيهقي: وهكذا روى شيخنا أبو عبد الله الحافظ - يعنى من طريق ابن لهيعة عن أبى الأسود عن عروة بن الزبير - يعنى كسياق موسى بن عقبة رحمه الله وقد تقدم عن موسى بن عقبة أنه قال: إنما كانت هجرة الحبشة بعد دخولهم إلى الشعب عن أمر رسول الله ﷺ لهم في ذلك فالله أعلم. قلت: والأشبه أن أبا طالب إنما قال قصيدته اللامية التي قدمنا ذكرها بعد دخولهم الشعب أيضا فذكرها هاهنا أنسب والله أعلم.'
+    text:
+      fr: 'Al-Bayhaqī dit : notre maître Abū ʿAbd Allāh al-Ḥāfiẓ l''a rapporté de même, c''est-à-dire par Ibn Lahīʿa, d''Abū al-Aswad, de ʿUrwa ibn az-Zubayr, comme le récit de Mūsā ibn ʿUqba, qu''Allah lui fasse miséricorde. On a vu que Mūsā ibn ʿUqba dit : l''émigration en Abyssinie n''eut lieu qu''après leur entrée dans le ravin, sur l''ordre que leur en donna le Messager d''Allah ﷺ, et Allah sait mieux.
+
+
+        Je dis : il est plus vraisemblable qu''Abū Ṭālib ne dit son poème en lām, que nous avons cité plus haut, qu''après leur entrée dans le ravin, lui aussi. Le citer ici serait donc plus à sa place, et Allah sait mieux.'
+      en: 'Al-Bayhaqi said: our teacher Abu ''Abd Allah al-Hafiz reported it likewise, that is, through Ibn Lahi''a, from Abu al-Aswad, from ''Urwa ibn az-Zubayr, like the account of Musa ibn ''Uqba, may Allah have mercy on him. We have seen that Musa ibn ''Uqba said: the emigration to Abyssinia took place only after their entry into the ravine, by the command of the Messenger of Allah ﷺ to them about it, and Allah knows best.
+
+
+        I say: it is more likely that Abu Talib spoke his poem in lam, which we cited earlier, only after their entry into the ravine too. So citing it here would be more fitting, and Allah knows best.'
+      id: 'Al-Baihaqi berkata: guru kami Abu ''Abdullah al-Hafizh meriwayatkannya demikian pula, yaitu melalui Ibnu Lahi''ah, dari Abu al-Aswad, dari ''Urwah bin az-Zubair, seperti kisah Musa bin ''Uqbah, semoga Allah merahmatinya. Telah lalu bahwa Musa bin ''Uqbah berkata: hijrah ke Habasyah baru terjadi sesudah mereka masuk ke lembah, atas perintah Rasulullah ﷺ kepada mereka tentang itu, dan Allah lebih mengetahui.
+
+
+        Aku berkata: yang lebih mungkin, Abu Thalib mengucapkan syairnya yang berakhiran lam, yang telah kami kutip, sesudah mereka masuk ke lembah juga. Maka mengutipnya di sini lebih sesuai, dan Allah lebih mengetahui.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا بعث الله على صحيفة قريش؟
+      fr: Qu'envoya Allah contre la feuille de Quraysh ?
+      en: What did Allah send against the sheet of Quraysh?
+      id: Apa yang dikirim Allah kepada piagam Quraisy?
+    options:
+      ar:
+      - الأرضة
+      - النار
+      - السيل
+      - الريح
+      fr:
+      - Les termites
+      - Le feu
+      - Une inondation
+      - Le vent
+      en:
+      - Termites
+      - Fire
+      - A flood
+      - The wind
+      id:
+      - Rayap
+      - Api
+      - Banjir
+      - Angin
+  - block: 0
+    question:
+      ar: ماذا بقي في الصحيفة في هذه الرواية؟
+      fr: Que resta-t-il sur la feuille dans ce récit ?
+      en: What remained on the sheet in this account?
+      id: Apa yang tersisa dalam piagam menurut riwayat ini?
+    options:
+      ar:
+      - ما فيها من شرك وظلم وقطيعة رحم
+      - أسماء الله وحدها
+      - أسماء بني هاشم
+      - لم يبق فيها شيء
+      fr:
+      - L'association, l'injustice et la rupture des liens du sang
+      - Les seuls noms d'Allah
+      - Les noms des Banū Hāshim
+      - Rien du tout
+      en:
+      - Idolatry, injustice and the cutting of kinship
+      - Only the names of Allah
+      - The names of the Banu Hashim
+      - Nothing at all
+      id:
+      - Kemusyrikan, kezaliman, dan pemutusan hubungan darah
+      - Hanya nama-nama Allah
+      - Nama-nama Bani Hasyim
+      - Tidak ada sama sekali
+  - block: 1
+    question:
+      ar: ماذا قالت قريش لما رأت الصحيفة كما قال أبو طالب؟
+      fr: Que dit Quraysh en voyant la feuille telle que l'avait dit Abū Ṭālib ?
+      en: What did Quraysh say when they saw the sheet as Abu Talib had said?
+      id: Apa kata Quraisy ketika melihat piagam seperti yang dikatakan Abu Thalib?
+    options:
+      ar:
+      - ما هذا إلا سحر من صاحبكم
+      - آمنا بالله ورسوله
+      - نكتب صحيفة أخرى
+      - هذا فعل النجاشي
+      fr:
+      - Ce n'est que de la magie de votre compagnon
+      - Nous croyons en Allah et en Son messager
+      - Nous écrirons une autre feuille
+      - C'est l'œuvre du Négus
+      en:
+      - This is only magic from your companion
+      - We believe in Allah and His messenger
+      - We will write another sheet
+      - This is the Negus's doing
+      id:
+      - Ini tidak lain sihir dari orang kalian
+      - Kami beriman kepada Allah dan Rasul-Nya
+      - Kami akan menulis piagam lain
+      - Ini perbuatan Najasyi
+- id: hisar.04
+  title:
+    ar: كتابة الصحيفة
+    fr: La feuille suspendue dans la Kaʿba
+    en: The sheet hung in the Ka'ba
+    id: Piagam yang digantung di Ka'bah
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 86
+    quran_refs:
+    - '33:11'
+    text_ar: 'ثم روى البيهقي من طريق يونس عن محمد بن إسحاق. قال: لما مضى رسول الله ﷺ على الّذي بعث به وقامت بنو هاشم وبنو المطلب دونه، وأبوا أن يسلموه وهم من خلافه على مثل ما قومهم عليه إلا أنهم اتقوا أن يستذلوا ويسلموا أخاهم لما قارفه من قومه. فلما فعلت ذلك بنو هاشم وبنو المطلب وعرفت قريش أن لا سبيل إلى محمد، اجتمعوا على أن يكتبوا فيما بينهم على بنى هاشم وبنى عبد المطلب أن لا يناكحوهم ولا ينكحوا اليهم وبايعوهم ولا يبتاعوا منهم وكتبوا صحيفة في ذلك وعلقوها بالكعبة، ثم عدوا على من أسلم فأوثقوهم وآذوهم واشتد عليهم البلاء وعظمت الفتنة ﴿وزُلْزِلُوا زِلْزالاً شَدِيداً﴾ ثم ذكر القصة بطولها في دخولهم شعب أبى طالب وما بلغوا فيه من فتنة الجهد الشديد حتى كان يسمع أصوات صبياتهم يتضاغون من وراء الشعب من الجوع حتى كره عامة قريش ما أصابهم وأظهروا كراهيتهم لصحيفتهم الظالمة، وذكروا أن الله برحمته أرسل على صحيفة قريش الارضة فلم تدع فيها اسما هو لله إلا أكلته وبقي فيها الظلم والقطيعة والبهتان فأخبر الله تعالى بذلك رسول الله ﷺ فأخبر بذلك عمه أبو طالب، ثم ذكر بقية القصة كرواية موسى بن عقبة وأتم.'
+    text:
+      fr: 'Puis al-Bayhaqī rapporte, par Yūnus, que Muḥammad ibn Isḥāq dit : quand le Messager d''Allah ﷺ poursuivit ce avec quoi il avait été envoyé, les Banū Hāshim et les Banū al-Muṭṭalib se dressèrent devant lui et refusèrent de le livrer. Ils étaient en désaccord avec lui, comme leur peuple, mais ils se gardaient d''être humiliés et de livrer leur frère à cause de ce qu''il avait fait à l''égard de son peuple.
+
+
+        Quand les Banū Hāshim et les Banū al-Muṭṭalib eurent fait cela et que Quraysh sut qu''il n''y avait pas de voie vers Muḥammad, ils convinrent d''écrire entre eux, contre les Banū Hāshim et les Banū ʿAbd al-Muṭṭalib, qu''ils ne leur donneraient ni ne prendraient chez eux d''épouse, qu''ils commerceraient avec eux [lire : qu''ils ne leur vendraient rien] et ne leur achèteraient rien. Ils écrivirent une feuille à ce sujet et la suspendirent dans la Kaʿba. Puis ils s''en prirent à ceux qui avaient embrassé l''islam, les attachèrent et leur firent du mal. L''épreuve devint dure pour eux et le trouble immense, {et ils furent secoués d''une violente secousse}.
+
+
+        Il raconte ensuite l''histoire au long : leur entrée dans le ravin d''Abū Ṭālib et l''extrême peine qu''ils y connurent, au point qu''on entendait de derrière le ravin les cris de leurs enfants qui hurlaient de faim, si bien que la plupart de Quraysh détestèrent ce qui les frappait et montrèrent leur aversion pour leur feuille injuste. On mentionne qu''Allah, par Sa miséricorde, envoya contre la feuille de Quraysh les termites, qui n''y laissèrent aucun nom d''Allah sans le manger. Il y resta l''injustice, la rupture et la calomnie. Allah le Très-Haut en informa le Messager d''Allah ﷺ, qui en informa son oncle Abū Ṭālib. Puis il mentionne le reste de l''histoire comme dans le récit de Mūsā ibn ʿUqba, et plus complètement.'
+      en: 'Then al-Bayhaqi reported, through Yunus, that Muhammad ibn Ishaq said: when the Messenger of Allah ﷺ went on with what he had been sent with, the Banu Hashim and the Banu al-Muttalib stood up before him and refused to hand him over. They disagreed with him as their people did, but they were on their guard against being humiliated and handing over their brother for what he had done as regards his people.
+
+
+        When the Banu Hashim and the Banu al-Muttalib had done that and Quraysh knew that there was no way to Muhammad, they agreed to write among themselves against the Banu Hashim and the Banu ''Abd al-Muttalib that they would neither give them wives nor take wives from them, that they would trade with them [read: that they would sell them nothing] and would buy nothing from them. They wrote a sheet about it and hung it in the Ka''ba. Then they turned against those who had embraced Islam, bound them and harmed them. The affliction grew hard for them and the trouble immense, {and they were shaken with a severe shaking}.
+
+
+        Then he tells the story at length: their entry into the ravine of Abu Talib and the trial of extreme hardship they reached in it, until the voices of their children were heard screaming with hunger from behind the ravine, so that most of Quraysh disliked what had befallen them and showed their aversion to their unjust sheet. They mention that Allah, in His mercy, sent termites against the sheet of Quraysh, and they left in it no name that was Allah''s without eating it. There remained in it injustice, cutting off and slander. Allah the Exalted told the Messenger of Allah ﷺ of that, and he told his uncle Abu Talib of it. Then he mentions the rest of the story like the account of Musa ibn ''Uqba, and more fully.'
+      id: 'Kemudian al-Baihaqi meriwayatkan, melalui Yunus, bahwa Muhammad bin Ishaq berkata: ketika Rasulullah ﷺ meneruskan apa yang beliau diutus dengannya, Bani Hasyim dan Bani al-Muththalib berdiri membelanya dan menolak menyerahkannya. Mereka berselisih dengannya seperti kaum mereka, tetapi mereka menjaga diri agar tidak dihinakan dan tidak menyerahkan saudara mereka karena apa yang ia lakukan terhadap kaumnya.
+
+
+        Ketika Bani Hasyim dan Bani al-Muththalib melakukan itu dan Quraisy tahu bahwa tidak ada jalan kepada Muhammad, mereka bersepakat menulis di antara mereka terhadap Bani Hasyim dan Bani ''Abdul Muththalib bahwa mereka tidak akan menikahkan dan tidak menikahi dari mereka, bahwa mereka berjual beli dengan mereka [baca: bahwa mereka tidak menjual kepada mereka] dan tidak membeli dari mereka. Mereka menulis piagam tentang itu dan menggantungkannya di Ka''bah. Kemudian mereka menyerang orang-orang yang masuk Islam, mengikat mereka dan menyakiti mereka. Cobaan menjadi berat bagi mereka dan ujian menjadi besar, {dan mereka diguncangkan dengan guncangan yang dahsyat}.
+
+
+        Kemudian ia menyebutkan kisah itu panjang lebar: masuknya mereka ke lembah Abu Thalib dan kesusahan berat yang mereka alami di sana, hingga terdengar suara anak-anak mereka menjerit kelaparan dari balik lembah, sehingga kebanyakan Quraisy tidak suka akan apa yang menimpa mereka dan menampakkan kebencian mereka kepada piagam mereka yang zalim. Mereka menyebutkan bahwa Allah dengan rahmat-Nya mengirim rayap kepada piagam Quraisy, dan rayap itu tidak meninggalkan satu nama Allah pun di dalamnya tanpa memakannya. Yang tersisa di dalamnya kezaliman, pemutusan, dan kebohongan. Allah Ta''ala memberitahukan itu kepada Rasulullah ﷺ, dan beliau memberitahukannya kepada pamannya Abu Thalib. Kemudian ia menyebutkan sisa kisah seperti riwayat Musa bin ''Uqbah, dan lebih lengkap.'
+  - kind: text
+    folded: false
+    page: 86
+    quran_refs: []
+    text_ar: 'وقال ابن هشام عن زياد عن محمد بن إسحاق: فلما رأت قريش أن أصحاب رسول الله ﷺ قد نزلوا بلدا أصابوا منه أمنا وقرارا، وأن النجاشي قد منع من لجأ اليه منهم، وأن عمر قد أسلم فكان هو وحمزة مع رسول الله ﷺ وأصحابه، وجعل الإسلام يفشو في القبائل فاجتمعوا وائتمروا على أن يكتبوا كتابا يتعاقدون فيه على بنى هاشم وبنى عبد المطلب على أن لا ينكحوا اليهم ولا ينكحوهم ولا يبيعوهم شيئا ولا يبتاعوا منهم فلما اجتمعوا لذلك كتبوا في صحيفة ثم تعاهدوا وتواثقوا على ذلك ثم علقوا الصحيفة في جوف الكعبة توكيدا على أنفسهم، وكان كاتب الصحيفة منصور ابن عكرمة بن عامر بن هاشم بن عبد مناف بن عبد الدار بن قصي. قال ابن هشام: ويقال النضر ابن الحارث، فدعا عليه رسول الله ﷺ فشل بعض أصابعه. وقال الواقدي: كان الّذي كتب الصحيفة طلحة بن أبى طلحة العبدوي. قلت: والمشهور أنه منصور بن عكرمة كما ذكره ابن إسحاق، وهو الّذي شلت يده فما كان ينتفع بها وكانت قريش تقول بينها: انظروا إلى منصور بن عكرمة. قال الواقدي: وكانت الصحيفة مطلقة في جوف الكعبة.'
+    text:
+      fr: 'Ibn Hishām rapporte, par Ziyād, que Muḥammad ibn Isḥāq dit : Quraysh vit que les compagnons du Messager d''Allah ﷺ s''étaient installés dans un pays où ils avaient trouvé sûreté et stabilité, que le Négus avait protégé ceux d''entre eux qui s''étaient réfugiés chez lui, que ʿUmar avait embrassé l''islam et se trouvait, avec Ḥamza, auprès du Messager d''Allah ﷺ et de ses compagnons, et que l''islam se répandait dans les tribus. Ils se réunirent et délibérèrent d''écrire un pacte par lequel ils s''engageraient, contre les Banū Hāshim et les Banū ʿAbd al-Muṭṭalib, à ne pas prendre chez eux ni leur donner d''épouse, à ne rien leur vendre et à ne rien leur acheter. Quand ils se furent réunis pour cela, ils l''écrivirent sur une feuille, puis s''y engagèrent et s''y lièrent, et suspendirent la feuille à l''intérieur de la Kaʿba, pour s''y obliger plus fortement.
+
+
+        Celui qui écrivit la feuille fut Manṣūr ibn ʿIkrima ibn ʿĀmir ibn Hāshim ibn ʿAbd Manāf ibn ʿAbd ad-Dār ibn Quṣayy. Ibn Hishām dit : on dit aussi an-Naḍr ibn al-Ḥārith. Le Messager d''Allah ﷺ invoqua contre lui, et certains de ses doigts se paralysèrent. Al-Wāqidī dit : celui qui écrivit la feuille fut Ṭalḥa ibn Abī Ṭalḥa al-ʿAbdawī.
+
+
+        Je dis : ce qui est connu, c''est que ce fut Manṣūr ibn ʿIkrima, comme le mentionne Ibn Isḥāq. C''est lui dont la main se paralysa, si bien qu''il ne s''en servait plus. Quraysh disait entre eux : voyez Manṣūr ibn ʿIkrima ! Al-Wāqidī dit : la feuille était détachée [lire : suspendue] à l''intérieur de la Kaʿba.'
+      en: 'Ibn Hisham reported, through Ziyad, that Muhammad ibn Ishaq said: Quraysh saw that the companions of the Messenger of Allah ﷺ had settled in a country where they had found safety and stability, that the Negus had protected those of them who took refuge with him, that ''Umar had embraced Islam and was, with Hamza, beside the Messenger of Allah ﷺ and his companions, and that Islam was spreading in the tribes. They gathered and took counsel to write a document in which they would pledge, against the Banu Hashim and the Banu ''Abd al-Muttalib, not to take wives from them nor give them wives, to sell them nothing and to buy nothing from them. When they had gathered for that, they wrote it on a sheet, then pledged and bound themselves to it, then hung the sheet inside the Ka''ba, to make it more binding on themselves.
+
+
+        The writer of the sheet was Mansur ibn ''Ikrima ibn ''Amir ibn Hashim ibn ''Abd Manaf ibn ''Abd ad-Dar ibn Qusayy. Ibn Hisham said: it is also said an-Nadr ibn al-Harith. The Messenger of Allah ﷺ prayed against him, and some of his fingers were paralysed. Al-Waqidi said: the one who wrote the sheet was Talha ibn Abi Talha al-''Abdawi.
+
+
+        I say: what is well known is that he was Mansur ibn ''Ikrima, as Ibn Ishaq mentions. He is the one whose hand was paralysed, so that he had no use of it. Quraysh used to say among themselves: look at Mansur ibn ''Ikrima! Al-Waqidi said: the sheet was loose [read: hanging] inside the Ka''ba.'
+      id: 'Ibnu Hisyam meriwayatkan, melalui Ziyad, bahwa Muhammad bin Ishaq berkata: Quraisy melihat bahwa para sahabat Rasulullah ﷺ telah menetap di negeri tempat mereka memperoleh keamanan dan ketenteraman, bahwa Najasyi melindungi orang yang berlindung kepadanya di antara mereka, bahwa ''Umar telah masuk Islam dan bersama Hamzah mendampingi Rasulullah ﷺ dan para sahabatnya, dan bahwa Islam mulai tersebar di kabilah-kabilah. Mereka berkumpul dan bermusyawarah untuk menulis surat perjanjian terhadap Bani Hasyim dan Bani ''Abdul Muththalib bahwa mereka tidak menikahi dan tidak menikahkan dengan mereka, tidak menjual apa pun kepada mereka, dan tidak membeli dari mereka. Setelah berkumpul untuk itu, mereka menulisnya dalam sebuah piagam, lalu berjanji dan mengikatkan diri atasnya, kemudian menggantungkan piagam itu di dalam Ka''bah untuk menguatkannya atas diri mereka.
+
+
+        Penulis piagam itu Manshur bin ''Ikrimah bin ''Amir bin Hasyim bin ''Abdi Manaf bin ''Abdud Dar bin Qushay. Ibnu Hisyam berkata: dikatakan pula an-Nadhr bin al-Harits. Rasulullah ﷺ mendoakan keburukan atasnya, lalu sebagian jarinya lumpuh. Al-Waqidi berkata: yang menulis piagam itu Thalhah bin Abi Thalhah al-''Abdawi.
+
+
+        Aku berkata: yang masyhur ia Manshur bin ''Ikrimah, sebagaimana disebutkan Ibnu Ishaq. Dialah yang tangannya lumpuh sehingga tidak dapat ia gunakan. Quraisy biasa berkata di antara mereka: lihatlah Manshur bin ''Ikrimah! Al-Waqidi berkata: piagam itu terlepas [baca: tergantung] di dalam Ka''bah.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا كان يسمع من وراء الشعب؟
+      fr: Qu'entendait-on de derrière le ravin ?
+      en: What was heard from behind the ravine?
+      id: Apa yang terdengar dari balik lembah?
+    options:
+      ar:
+      - أصوات الصبيان من الجوع
+      - أصوات السيوف
+      - أناشيد القوافل
+      - صهيل الخيل
+      fr:
+      - Les cris des enfants qui avaient faim
+      - Le bruit des épées
+      - Les chants des caravanes
+      - Le hennissement des chevaux
+      en:
+      - The cries of children from hunger
+      - The sound of swords
+      - The songs of the caravans
+      - The neighing of horses
+      id:
+      - Jeritan anak-anak karena lapar
+      - Suara pedang
+      - Nyanyian kafilah
+      - Ringkikan kuda
+  - block: 1
+    question:
+      ar: أين علقت قريش الصحيفة؟
+      fr: Où Quraysh suspendit-elle la feuille ?
+      en: Where did Quraysh hang the sheet?
+      id: Di mana Quraisy menggantungkan piagam itu?
+    options:
+      ar:
+      - في جوف الكعبة
+      - على باب أبي طالب
+      - في دار الندوة
+      - على جبل أبي قبيس
+      fr:
+      - À l'intérieur de la Kaʿba
+      - Sur la porte d'Abū Ṭālib
+      - Dans la maison du conseil
+      - Sur le mont Abū Qubays
+      en:
+      - Inside the Ka'ba
+      - On Abu Talib's door
+      - In the council house
+      - On Mount Abu Qubays
+      id:
+      - Di dalam Ka'bah
+      - Di pintu Abu Thalib
+      - Di rumah permusyawaratan
+      - Di gunung Abu Qubais
+  - block: 1
+    question:
+      ar: من المشهور أنه كتب الصحيفة، وما الذي أصابه؟
+      fr: Qui écrivit la feuille, selon l'avis connu, et que lui arriva-t-il ?
+      en: Who wrote the sheet, by the well-known view, and what happened to him?
+      id: Siapa penulis piagam menurut yang masyhur, dan apa yang menimpanya?
+    options:
+      ar:
+      - منصور بن عكرمة، وشلت يده
+      - النضر بن الحارث، وعمي
+      - طلحة بن أبي طلحة، وأسلم
+      - هشام بن عمرو، ومات
+      fr:
+      - Manṣūr ibn ʿIkrima, et sa main se paralysa
+      - an-Naḍr ibn al-Ḥārith, et il devint aveugle
+      - Ṭalḥa ibn Abī Ṭalḥa, et il embrassa l'islam
+      - Hishām ibn ʿAmr, et il mourut
+      en:
+      - Mansur ibn 'Ikrima, and his hand was paralysed
+      - an-Nadr ibn al-Harith, and he went blind
+      - Talha ibn Abi Talha, and he embraced Islam
+      - Hisham ibn 'Amr, and he died
+      id:
+      - Manshur bin 'Ikrimah, dan tangannya lumpuh
+      - an-Nadhr bin al-Harits, dan ia menjadi buta
+      - Thalhah bin Abi Thalhah, dan ia masuk Islam
+      - Hisyam bin 'Amr, dan ia mati
+- id: hisar.05
+  title:
+    ar: أبو لهب يفارق قومه
+    fr: Abū Lahab quitte les siens
+    en: Abu Lahab leaves his people
+    id: Abu Lahab meninggalkan kaumnya
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 87
+    quran_refs:
+    - '111:1'
+    text_ar: 'قال ابن إسحاق: فلما فعلت ذلك قريش انحازت بنو هاشم وبنو المطلب إلى أبى طالب فدخلوا معه في شعبه واجتمعوا اليه، وخرج من بنى هاشم أبو لهب عبد العزى بن عبد المطلب إلى قريش فظاهرهم. وحدثني حسين بن عبد الله: أن أبا لهب لقي هند بنت عتبة ابن ربيعة حين فارق قومه وظاهر عليهم قريشا. فقال: يا ابنة عتبة هل نصرت اللات والعزى وفارقت من فارقها وظاهر عليها؟ قالت: نعم! فجزاك الله خيرا يا أبا عتبة. قال ابن إسحاق: وحدثت أنه كان يقول - في بعض ما يقول - يعدني محمد أشياء لا أراها يزعم أنها كائنة بعد الموت، فماذا وضع في يدي بعد ذلك، ثم ينفخ في يديه فيقول تبالكما لا أرى فيكما شيئا مما يقول محمد. فانزل الله تعالى ﴿تَبَّتْ يَدا أَبِي لَهَبٍ وَتَبَّ﴾.'
+    text:
+      fr: 'Ibn Isḥāq dit : quand Quraysh eut fait cela, les Banū Hāshim et les Banū al-Muṭṭalib se rangèrent auprès d''Abū Ṭālib. Ils entrèrent avec lui dans son ravin et se rassemblèrent autour de lui. Des Banū Hāshim, Abū Lahab ʿAbd al-ʿUzzā ibn ʿAbd al-Muṭṭalib sortit rejoindre Quraysh et les soutint. Ḥusayn ibn ʿAbd Allāh m''a rapporté qu''Abū Lahab rencontra Hind bint ʿUtba ibn Rabīʿa quand il eut quitté son peuple et soutenu Quraysh contre eux. Il dit : ô fille de ʿUtba, as-tu secouru al-Lāt et al-ʿUzzā et quitté qui les a quittées et s''est ligué contre elles ? Elle dit : oui, qu''Allah te récompense en bien, ô Abū ʿUtba.
+
+
+        Ibn Isḥāq dit : on m''a rapporté qu''il disait, entre autres paroles : Muḥammad me promet des choses que je ne vois pas. Il affirme qu''elles seront après la mort. Qu''a-t-il mis dans mes mains après cela ? Puis il soufflait dans ses mains et disait : périssez toutes deux ! Je ne vois en vous rien de ce que dit Muḥammad. Alors Allah le Très-Haut fit descendre : {Que périssent les deux mains d''Abū Lahab, et qu''il périsse !}'
+      en: 'Ibn Ishaq said: when Quraysh had done that, the Banu Hashim and the Banu al-Muttalib went over to Abu Talib. They entered his ravine with him and gathered around him. From the Banu Hashim, Abu Lahab ''Abd al-''Uzza ibn ''Abd al-Muttalib went out to Quraysh and backed them. Husayn ibn ''Abd Allah told me that Abu Lahab met Hind bint ''Utba ibn Rabi''a when he had left his people and backed Quraysh against them. He said: O daughter of ''Utba, have you helped al-Lat and al-''Uzza and left whoever left them and joined against them? She said: yes, may Allah reward you with good, O Abu ''Utba.
+
+
+        Ibn Ishaq said: I was told that he used to say, among other things: Muhammad promises me things I do not see. He claims that they will be after death. What has he put in my hands after that? Then he would blow into his hands and say: may you both perish! I see in you nothing of what Muhammad says. Then Allah the Exalted sent down: {May the two hands of Abu Lahab perish, and may he perish!}'
+      id: 'Ibnu Ishaq berkata: ketika Quraisy melakukan itu, Bani Hasyim dan Bani al-Muththalib bergabung kepada Abu Thalib. Mereka masuk bersamanya ke lembahnya dan berkumpul di sekelilingnya. Dari Bani Hasyim, Abu Lahab ''Abdul ''Uzza bin ''Abdul Muththalib keluar kepada Quraisy dan mendukung mereka. Husain bin ''Abdullah menceritakan kepadaku bahwa Abu Lahab bertemu Hindun binti ''Utbah bin Rabi''ah ketika ia telah meninggalkan kaumnya dan mendukung Quraisy terhadap mereka. Ia berkata: wahai putri ''Utbah, apakah engkau telah menolong al-Lat dan al-''Uzza dan meninggalkan orang yang meninggalkan keduanya dan bersekutu melawannya? Ia berkata: ya, semoga Allah membalasmu dengan kebaikan, wahai Abu ''Utbah.
+
+
+        Ibnu Ishaq berkata: diceritakan kepadaku bahwa di antara ucapannya ia berkata: Muhammad menjanjikan kepadaku hal-hal yang tidak kulihat. Ia menyatakan bahwa itu akan ada sesudah mati. Apa yang ia letakkan di tanganku sesudah itu? Kemudian ia meniup kedua tangannya dan berkata: binasalah kalian berdua! Aku tidak melihat pada kalian sesuatu pun dari apa yang dikatakan Muhammad. Maka Allah Ta''ala menurunkan: {Binasalah kedua tangan Abu Lahab, dan binasalah ia!}'
+  - kind: variant
+    folded: true
+    page: 87
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: فلما اجتمعت على ذلك قريش وصنعوا فيه الّذي صنعوا قال أبو طالب: ألا أبلغا عنى على ذات بيننا / لؤيا وخصا من لؤيّ بنى كعب ألم تعلموا أنا وجدنا محمدا / نبيا كموسى خط في أول الكتب وأن عليه في العباد محبة / ولا خير ممن خصه الله بالحب [حاشية: قال السهيليّ قوله: ولا خير البيت. هو مشكل جدا. وأشبه ما يقال في البيت أن خير مخفف من خير كهين وميت. وقوله ممن من متعلقة بمحذوف كأنه قال لا خير أخير ممن خصه الله إلخ.] وأن الّذي الصقتموا من كتابكم / لكم كائن نحسا كراغية السقب أفيقوا أفيقوا قبل أن يحفر الثرى / ويصبح من لم يجن ذنبا كذي الذنب ولا تتبعوا أمر الوشاة وتقطعوا / أواصرنا بعد المودة والقرب وتستجلبوا حربا عوانا وربما / أمر على من ذاقه حلب الحرب فلسنا ورب البيت نسلم أحمدا / لعزاء من عض الزمان ولا كرب ولما تبن منا ومنكم سوالف / وأيد أترت بالقساسية الشهب بمعترك ضيق ترى كسر القنا / به والنسور الطخم يعكفن كالشرب كأنّ ضحال الخيل في حجراته / ومعمعة الابطال معركة الحرب أليس أبونا هاشم شد أزره / وأوصى بنيه بالطعان وبالضرب ولسنا نمل الحرب حتى تملنا / ولا نشتكى ما قد ينوب من النكب ولكننا أهل الحفائظ والنهى / إذا طار أرواح الكماة من الرعب'
+    text:
+      fr: 'Ibn Isḥāq dit : quand Quraysh se fut accordée là-dessus et y eut fait ce qu''elle fit, Abū Ṭālib dit :
+
+
+        Faites donc savoir de ma part, malgré ce qui est entre nous, / à Luʾayy, et de Luʾayy, en particulier, aux Banū Kaʿb :
+
+
+        ne savez-vous pas que nous avons trouvé Muḥammad / prophète comme Mūsā, écrit au début des Livres,
+
+
+        qu''il y a pour lui, parmi les serviteurs, une affection, / et qu''il n''y a pas mieux que celui qu''Allah a distingué par l''amour ? [Note de l''édition : as-Suhaylī dit : sa parole « et pas de bien », etc., est très difficile. Le plus vraisemblable qu''on puisse en dire est que « khayr » y est allégé de « khayyir », comme « hayn » et « mayt ». Et « mimman » : le « min » se rattache à un terme omis, comme s''il disait : pas de meilleur qui soit meilleur que celui qu''Allah a distingué, etc.]
+
+
+        et que ce que vous avez collé de votre écrit / vous sera de mauvais augure, comme le cri du chamelon.
+
+
+        Réveillez-vous, réveillez-vous, avant que la terre ne soit creusée / et que celui qui n''a pas péché ne devienne comme le pécheur.
+
+
+        Ne suivez pas l''ordre des délateurs et ne coupez pas / nos liens, après l''affection et la proximité.
+
+
+        Vous attireriez une guerre reprise, et souvent / elle est plus amère, pour qui y goûte, la traite de la guerre.
+
+
+        Par le Seigneur de la Maison, nous ne livrerons pas Aḥmad / à un malheur, à une morsure du temps, ni à une angoisse,
+
+
+        tant que ne se sépareront pas, de nous et de vous, des cous / et des mains tranchées par les [sabres] de Qusās, gris,
+
+
+        dans une mêlée étroite où tu vois les tronçons des lances, / et où les vautours à tête noire s''attroupent comme des buveurs,
+
+
+        comme si la course des chevaux sur ses côtés / et la clameur des braves étaient le champ de bataille de la guerre.
+
+
+        Notre père Hāshim n''a-t-il pas ceint ses reins / et recommandé à ses fils les coups de lance et de sabre ?
+
+
+        Nous ne nous lassons pas de la guerre avant qu''elle ne se lasse de nous, / et ne nous plaignons pas des malheurs qui peuvent survenir ;
+
+
+        mais nous sommes les gens de la garde et de la raison / quand s''envolent d''effroi les âmes des hommes en armes.'
+      en: 'Ibn Ishaq said: when Quraysh had agreed on that and had done in it what they did, Abu Talib said:
+
+
+        Convey then from me, in spite of what is between us, / to Lu''ayy, and of Lu''ayy, in particular, to the Banu Ka''b:
+
+
+        do you not know that we have found Muhammad / a prophet like Musa, written in the first of the Books,
+
+
+        that there is for him, among the servants, an affection, / and that there is none better than him whom Allah has singled out with love? [Note from the edition: as-Suhayli said: his words "and no good", etc., are very difficult. The likeliest thing to be said of the verse is that "khayr" is lightened from "khayyir", like "hayn" and "mayt". And in "mimman" the "min" is attached to something omitted, as if he said: no better one who is better than him whom Allah has singled out, etc.]
+
+
+        and that what you have stuck up of your writing / will be for you an ill omen, like the cry of the camel calf.
+
+
+        Wake up, wake up, before the earth is dug / and he who has committed no sin becomes like the sinner.
+
+
+        Do not follow the bidding of informers and do not cut / our ties, after affection and nearness.
+
+
+        You would draw on yourselves a war renewed, and often / more bitter, for one who tastes it, is the milking of war.
+
+
+        By the Lord of the House, we shall not give up Ahmad / to a calamity, to a bite of time, nor to an anguish,
+
+
+        until there part, from us and from you, necks / and hands cut off by the grey [swords] of Qusas,
+
+
+        in a narrow fight where you see the broken pieces of spears, / and the black-headed vultures gathering like drinkers,
+
+
+        as though the coursing of the horses on its sides / and the clamour of the brave were the battlefield of war.
+
+
+        Did not our father Hashim gird up his loins / and enjoin on his sons the thrust and the blow?
+
+
+        We do not tire of war until it tires of us, / nor do we complain of the misfortunes that may befall;
+
+
+        but we are the people of guarding and of reason / when the souls of armed men fly from fright.'
+      id: 'Ibnu Ishaq berkata: ketika Quraisy telah bersepakat atas itu dan melakukan padanya apa yang mereka lakukan, Abu Thalib berkata:
+
+
+        Sampaikanlah dariku, meskipun ada apa yang ada di antara kita, / kepada Lu''ai, dan dari Lu''ai khususnya kepada Bani Ka''b:
+
+
+        tidakkah kalian tahu bahwa kami mendapati Muhammad / seorang nabi seperti Musa, tertulis di awal kitab-kitab,
+
+
+        dan bahwa baginya kasih sayang di antara para hamba, / dan tiada yang lebih baik daripada orang yang Allah khususkan dengan cinta? [Catatan edisi: as-Suhaili berkata: ucapannya "dan tiada kebaikan", dan seterusnya, sangat sulit. Yang paling mirip dikatakan tentang bait itu adalah bahwa "khair" diringankan dari "khayyir", seperti "hain" dan "mait". Dan pada "mimman", kata "min" terkait dengan yang dibuang, seakan ia berkata: tiada yang baik yang lebih baik daripada orang yang Allah khususkan, dan seterusnya.]
+
+
+        dan bahwa apa yang kalian tempelkan dari tulisan kalian / akan menjadi kesialan bagi kalian seperti jeritan anak unta.
+
+
+        Sadarlah, sadarlah, sebelum tanah digali / dan orang yang tidak berdosa menjadi seperti yang berdosa.
+
+
+        Janganlah kalian ikuti perintah para pengadu domba dan memutuskan / ikatan-ikatan kita sesudah kasih dan kedekatan.
+
+
+        Kalian akan mendatangkan perang yang berulang, dan sering kali / lebih pahit bagi yang merasakannya perahan perang itu.
+
+
+        Demi Tuhan Rumah itu, kami tidak akan menyerahkan Ahmad / kepada bencana, kepada gigitan zaman, dan tidak pula kepada kesusahan,
+
+
+        selama belum terpisah dari kami dan dari kalian leher-leher / dan tangan-tangan yang ditebas [pedang] Qusas yang kelabu,
+
+
+        di medan yang sempit, engkau lihat pecahan tombak / di situ, dan burung-burung nasar berkepala hitam berkerumun seperti para peminum,
+
+
+        seakan-akan larian kuda di sisi-sisinya / dan hiruk-pikuk para pemberani adalah medan peperangan.
+
+
+        Bukankah ayah kami Hasyim mengencangkan ikat pinggangnya / dan mewasiatkan kepada anak-anaknya tikaman dan pukulan?
+
+
+        Kami tidak bosan dengan perang hingga ia bosan dengan kami, / dan tidak mengeluhkan musibah yang mungkin menimpa;
+
+
+        tetapi kami adalah ahli menjaga dan berakal / apabila nyawa para prajurit terbang karena takut.'
+  quiz:
+  - block: 0
+    question:
+      ar: من خرج من بني هاشم إلى قريش؟
+      fr: Qui, des Banū Hāshim, sortit rejoindre Quraysh ?
+      en: Who of the Banu Hashim went out to Quraysh?
+      id: Siapa dari Bani Hasyim yang keluar kepada Quraisy?
+    options:
+      ar:
+      - أبو لهب
+      - حمزة
+      - العباس
+      - أبو طالب
+      fr:
+      - Abū Lahab
+      - Ḥamza
+      - al-ʿAbbās
+      - Abū Ṭālib
+      en:
+      - Abu Lahab
+      - Hamza
+      - al-'Abbas
+      - Abu Talib
+      id:
+      - Abu Lahab
+      - Hamzah
+      - al-'Abbas
+      - Abu Thalib
+  - block: 0
+    question:
+      ar: 'لمن قال أبو لهب: هل نصرت اللات والعزى؟'
+      fr: 'À qui Abū Lahab demanda-t-il : as-tu secouru al-Lāt et al-ʿUzzā ?'
+      en: 'Whom did Abu Lahab ask: have you helped al-Lat and al-''Uzza?'
+      id: 'Kepada siapa Abu Lahab berkata: apakah engkau telah menolong al-Lat dan al-''Uzza?'
+    options:
+      ar:
+      - هند بنت عتبة
+      - خديجة بنت خويلد
+      - أم سلمة
+      - فاطمة بنت الخطاب
+      fr:
+      - Hind bint ʿUtba
+      - Khadīja bint Khuwaylid
+      - Umm Salama
+      - Fāṭima bint al-Khaṭṭāb
+      en:
+      - Hind bint 'Utba
+      - Khadija bint Khuwaylid
+      - Umm Salama
+      - Fatima bint al-Khattab
+      id:
+      - Hindun binti 'Utbah
+      - Khadijah binti Khuwailid
+      - Ummu Salamah
+      - Fathimah binti al-Khaththab
+  - block: 0
+    question:
+      ar: ماذا كان يفعل أبو لهب بيديه وهو ينكر ما بعد الموت؟
+      fr: Que faisait Abū Lahab de ses mains en niant ce qui suit la mort ?
+      en: What did Abu Lahab do with his hands when denying what comes after death?
+      id: Apa yang dilakukan Abu Lahab dengan tangannya ketika mengingkari apa yang sesudah mati?
+    options:
+      ar:
+      - 'ينفخ فيهما ويقول: تبا لكما'
+      - يرفعهما إلى السماء
+      - يضرب بهما الجدار
+      - يغسلهما بالماء
+      fr:
+      - 'Il soufflait dedans et disait : périssez toutes deux !'
+      - Il les levait vers le ciel
+      - Il en frappait le mur
+      - Il les lavait à l'eau
+      en:
+      - 'He blew into them and said: may you both perish!'
+      - He raised them to the sky
+      - He struck the wall with them
+      - He washed them with water
+      id:
+      - 'Ia meniupnya dan berkata: binasalah kalian berdua!'
+      - Ia mengangkatnya ke langit
+      - Ia memukulkannya ke dinding
+      - Ia mencucinya dengan air
+- id: hisar.06
+  title:
+    ar: حكيم بن حزام والقمح
+    fr: Du blé pour Khadīja
+    en: Wheat for Khadija
+    id: Gandum untuk Khadijah
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 87
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: فأقاموا على ذلك سنتين أو ثلاثا حتى جهدوا ولم يصل اليهم شيء الا سرا مستخفيا به من أراد صلتهم من قريش، وقد كان أبو جهل بن هشام - فيما يذكرون - لقي حكيم بن حزام بن خويلد بن أسد معه غلام يحمل قمحا يريد به عمته خديجة بنت خويلد وهي عند رسول الله ﷺ في الشعب فتعلق به وقال أتذهب بالطعام إلى بنى هاشم؟ والله لا تذهب أنت وطعامك حتى أفضحك بمكة، فجاءه أبو البختري بن هشام بن الحارث بن أسد. فقال: مالك وله. فقال: يحمل الطعام إلى بنى هاشم فقال له أبو البختري طعام كان لعمته عنده بعثت به اليه أتمنعه أن يأتيها بطعامها؟ خل سبيل الرجل قال فأبى أبو جهل لعنه الله حتى نال أحدهما من صاحبه فاخذ أبو البختري لحي بعير فضربه فشجه ووطئه وطئا شديدا، وحمزة بن عبد المطلب قريب يرى ذلك وهم يكرهون أن يبلغ ذلك رسول الله ﷺ وأصحابه فيشمتون بهم ورسول الله ﷺ على ذلك يدعو قومه ليلا ونهارا وسرا وجهارا مناديا بأمر الله تعالى لا يتقى فيه أحدا من الناس.'
+    text:
+      fr: 'Ibn Isḥāq dit : ils restèrent ainsi deux ou trois ans, jusqu''à être à bout. Rien ne leur parvenait, sinon en secret et en cachette, par ceux de Quraysh qui voulaient maintenir les liens avec eux. Abū Jahl ibn Hishām, à ce qu''on rapporte, rencontra Ḥakīm ibn Ḥizām ibn Khuwaylid ibn Asad, avec un garçon qui portait du blé. Il le destinait à sa tante Khadīja bint Khuwaylid, qui était auprès du Messager d''Allah ﷺ dans le ravin. Il s''accrocha à lui et dit : tu portes de la nourriture aux Banū Hāshim ? Par Allah, tu ne partiras pas, toi et ta nourriture, avant que je ne te couvre de honte à La Mecque.
+
+
+        Abū al-Bakhtarī ibn Hishām ibn al-Ḥārith ibn Asad vint à lui et dit : qu''as-tu avec lui ? Il dit : il porte de la nourriture aux Banū Hāshim. Abū al-Bakhtarī lui dit : c''est une nourriture de sa tante, qui était chez lui et qu''elle lui avait envoyée. L''empêcherais-tu de lui apporter sa nourriture ? Laisse passer cet homme. Abū Jahl, qu''Allah le maudisse, refusa, jusqu''à ce qu''ils en viennent aux mains. Abū al-Bakhtarī prit une mâchoire de chameau, l''en frappa, le blessa à la tête et le piétina violemment, tandis que Ḥamza ibn ʿAbd al-Muṭṭalib, tout près, voyait cela. Ils détestaient que la nouvelle en parvienne au Messager d''Allah ﷺ et à ses compagnons, qui se réjouiraient de leur malheur.
+
+
+        Pendant ce temps, le Messager d''Allah ﷺ appelait son peuple nuit et jour, en secret et en public, proclamant l''ordre d''Allah le Très-Haut sans craindre personne parmi les hommes.'
+      en: 'Ibn Ishaq said: they stayed like that two or three years, until they were at the end of their strength. Nothing reached them except secretly and in hiding, from those of Quraysh who wanted to keep ties with them. Abu Jahl ibn Hisham, as they relate, met Hakim ibn Hizam ibn Khuwaylid ibn Asad, with a boy carrying wheat. He meant it for his aunt Khadija bint Khuwaylid, who was with the Messenger of Allah ﷺ in the ravine. He clung to him and said: are you taking food to the Banu Hashim? By Allah, you will not go, you and your food, until I disgrace you in Mecca.
+
+
+        Abu al-Bakhtari ibn Hisham ibn al-Harith ibn Asad came to him and said: what is it between you and him? He said: he is carrying food to the Banu Hashim. Abu al-Bakhtari said to him: it is food of his aunt''s that was with him, which she had sent to him. Would you keep him from bringing her her food? Let the man go his way. Abu Jahl, may Allah curse him, refused, until they came to blows. Abu al-Bakhtari took the jawbone of a camel, struck him with it, wounded him on the head and trampled him hard, while Hamza ibn ''Abd al-Muttalib, close by, was seeing it. They disliked that this should reach the Messenger of Allah ﷺ and his companions, who would gloat over them.
+
+
+        All this while the Messenger of Allah ﷺ was calling his people night and day, in secret and in public, proclaiming the command of Allah the Exalted, fearing none among people in it.'
+      id: 'Ibnu Ishaq berkata: mereka tetap demikian dua atau tiga tahun hingga kepayahan. Tidak ada yang sampai kepada mereka kecuali dengan rahasia dan sembunyi-sembunyi dari orang Quraisy yang ingin menjaga hubungan dengan mereka. Abu Jahal bin Hisyam, menurut yang mereka sebutkan, bertemu Hakim bin Hizam bin Khuwailid bin Asad bersama seorang anak yang membawa gandum. Ia hendak membawanya kepada bibinya Khadijah binti Khuwailid, yang berada bersama Rasulullah ﷺ di lembah. Ia memegangnya erat dan berkata: engkau membawa makanan kepada Bani Hasyim? Demi Allah, engkau dan makananmu tidak akan pergi sebelum aku mempermalukanmu di Makkah.
+
+
+        Abu al-Bakhtari bin Hisyam bin al-Harits bin Asad datang kepadanya dan berkata: ada apa engkau dengannya? Ia berkata: ia membawa makanan kepada Bani Hasyim. Abu al-Bakhtari berkata kepadanya: itu makanan milik bibinya yang ada padanya, yang dikirimkan bibinya kepadanya. Apakah engkau menghalanginya membawakan makanannya? Biarkanlah orang itu. Abu Jahal, semoga Allah melaknatnya, menolak, hingga mereka berkelahi. Abu al-Bakhtari mengambil tulang rahang unta, memukulnya, melukai kepalanya, dan menginjaknya dengan keras, sementara Hamzah bin ''Abdul Muththalib di dekat situ melihatnya. Mereka tidak suka hal itu sampai kepada Rasulullah ﷺ dan para sahabatnya sehingga mereka bergembira atas kemalangan mereka.
+
+
+        Sementara itu Rasulullah ﷺ menyeru kaumnya malam dan siang, sembunyi dan terang-terangan, mengumandangkan perintah Allah Ta''ala tanpa takut kepada seorang manusia pun.'
+  quiz:
+  - block: 0
+    question:
+      ar: إلى من كان حكيم بن حزام يحمل القمح؟
+      fr: À qui Ḥakīm ibn Ḥizām portait-il du blé ?
+      en: To whom was Hakim ibn Hizam taking wheat?
+      id: Kepada siapa Hakim bin Hizam membawa gandum?
+    options:
+      ar:
+      - إلى عمته خديجة
+      - إلى أبي لهب
+      - إلى الوليد بن المغيرة
+      - إلى النجاشي
+      fr:
+      - À sa tante Khadīja
+      - À Abū Lahab
+      - À al-Walīd ibn al-Mughīra
+      - Au Négus
+      en:
+      - To his aunt Khadija
+      - To Abu Lahab
+      - To al-Walid ibn al-Mughira
+      - To the Negus
+      id:
+      - Kepada bibinya Khadijah
+      - Kepada Abu Lahab
+      - Kepada al-Walid bin al-Mughirah
+      - Kepada Najasyi
+  - block: 0
+    question:
+      ar: من دافع عن حكيم وضرب أبا جهل؟
+      fr: Qui défendit Ḥakīm et frappa Abū Jahl ?
+      en: Who defended Hakim and struck Abu Jahl?
+      id: Siapa yang membela Hakim dan memukul Abu Jahal?
+    options:
+      ar:
+      - أبو البختري بن هشام
+      - حمزة بن عبد المطلب
+      - عمر بن الخطاب
+      - المطعم بن عدي
+      fr:
+      - Abū al-Bakhtarī ibn Hishām
+      - Ḥamza ibn ʿAbd al-Muṭṭalib
+      - ʿUmar ibn al-Khaṭṭāb
+      - al-Muṭʿim ibn ʿAdī
+      en:
+      - Abu al-Bakhtari ibn Hisham
+      - Hamza ibn 'Abd al-Muttalib
+      - '''Umar ibn al-Khattab'
+      - al-Mut'im ibn 'Adi
+      id:
+      - Abu al-Bakhtari bin Hisyam
+      - Hamzah bin 'Abdul Muththalib
+      - '''Umar bin al-Khaththab'
+      - al-Muth'im bin 'Adi
+  - block: 0
+    question:
+      ar: ماذا كان رسول الله ﷺ يفعل في تلك المدة؟
+      fr: Que faisait le Messager d'Allah ﷺ pendant ce temps ?
+      en: What was the Messenger of Allah ﷺ doing during that time?
+      id: Apa yang dilakukan Rasulullah ﷺ selama itu?
+    options:
+      ar:
+      - يدعو قومه ليلا ونهارا، سرا وجهارا
+      - سكت حتى نقضت الصحيفة
+      - هاجر إلى الحبشة
+      - كان يكتب إلى قريش فقط
+      fr:
+      - Il appelait son peuple nuit et jour, en secret et en public
+      - Il se tut jusqu'à l'annulation du pacte
+      - Il émigra en Abyssinie
+      - Il écrivait seulement à Quraysh
+      en:
+      - He called his people night and day, in secret and in public
+      - He kept silent until the pact was annulled
+      - He emigrated to Abyssinia
+      - He only wrote to Quraysh
+      id:
+      - Menyeru kaumnya malam dan siang, sembunyi dan terang-terangan
+      - Diam hingga piagam dibatalkan
+      - Berhijrah ke Habasyah
+      - Hanya menulis surat kepada Quraisy
+- id: hisar.07
+  title:
+    ar: المستهزئون وما نزل فيهم
+    fr: Les railleurs et ce qui descendit à leur sujet
+    en: The mockers and what came down about them
+    id: Para pengejek dan ayat yang turun tentang mereka
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 88
+    quran_refs:
+    - '104:1'
+    - 19:77
+    - 6:108
+    text_ar: فجعلت قريش حين منعه الله منها وقام عمه وقومه من بنى هاشم وبنى عبد المطلب دونه وحالوا بينهم وبين ما أرادوا من البطش به يهمزونه ويستهزءون به ويخاصمونه وجعل القرآن ينزل في قريش باحداثهم وفيمن نصب لعداوته، منهم من سمى لنا ومنهم من نزل القرآن في عامة من ذكر الله من الكفار. فذكر ابن إسحاق أبا لهب ونزول السورة فيه، وأمية بن خلف ونزول قوله تعالى ﴿وَيْلٌ لِكُلِّ هُمَزَةٍ لُمَزَةٍ﴾ السورة بكمالها فيه. والعاص بن وائل ونزول قوله ﴿أَفَرَأَيْتَ الَّذِي كَفَرَ بِآياتِنا وَقالَ لَأُوتَيَنَّ مالاً وَوَلَداً﴾ فيه. وقد تقدم شيء من ذلك. وأبا جهل بن هشام وقوله للنّبيّ ﷺ لتتركن سب آلهتنا أو لنسبن آلهتك ونزول قول الله فيه ﴿وَلا تَسُبُّوا الَّذِينَ يَدْعُونَ مِنْ دُونِ اللهِ فَيَسُبُّوا اللهَ عَدْواً بِغَيْرِ عِلْمٍ﴾ الآية.
+    text:
+      fr: 'Quand Allah l''eut protégé d''eux et que son oncle et son clan, parmi les Banū Hāshim et les Banū ʿAbd al-Muṭṭalib, se furent dressés devant lui et eurent empêché la violence qu''ils voulaient exercer contre lui, Quraysh se mit à le dénigrer, à se moquer de lui et à disputer avec lui. Le Coran descendait au sujet de Quraysh et de leurs actes, et au sujet de ceux qui s''étaient dressés en ennemis contre lui. Certains nous ont été nommés, et pour d''autres le Coran descendit parmi l''ensemble des mécréants qu''Allah a mentionnés.
+
+
+        Ibn Isḥāq mentionne Abū Lahab et la descente de la sourate à son sujet, Umayya ibn Khalaf et la descente de la parole du Très-Haut {Malheur à tout railleur, tout médisant !}, la sourate entière étant à son sujet, et al-ʿĀṣ ibn Wāʾil et la descente à son sujet de Sa parole {As-tu vu celui qui a renié Nos signes et a dit : on me donnera des biens et des enfants ?}. On a déjà vu une partie de cela.
+
+
+        Il mentionne aussi Abū Jahl ibn Hishām et ce qu''il dit au Prophète ﷺ : tu cesseras d''insulter nos divinités ou nous insulterons ton Dieu, et la descente à son sujet de la parole d''Allah {N''insultez pas ceux qu''ils invoquent en dehors d''Allah, car ils insulteraient Allah par hostilité, sans savoir}, le verset.'
+      en: 'When Allah had protected him from them, and his uncle and his people of the Banu Hashim and the Banu ''Abd al-Muttalib had stood up before him and come between them and the violence they wanted against him, Quraysh began to slander him, mock him and argue with him. The Qur''an was coming down about Quraysh and their deeds and about those who had set themselves up as his enemies. Some of them were named to us, and about others the Qur''an came down within the whole of the unbelievers whom Allah mentioned.
+
+
+        Ibn Ishaq mentions Abu Lahab and the coming down of the sura about him, Umayya ibn Khalaf and the coming down of the Exalted''s saying {Woe to every mocker, every slanderer!}, the whole sura being about him, and al-''As ibn Wa''il and the coming down about him of His saying {Have you seen the one who denied Our signs and said: I shall be given wealth and children?}. Something of that has been seen already.
+
+
+        He also mentions Abu Jahl ibn Hisham and his saying to the Prophet ﷺ: you will stop insulting our gods or we will insult your God, and the coming down about him of Allah''s saying {Do not insult those they call upon besides Allah, lest they insult Allah in hostility, without knowledge}, the verse.'
+      id: 'Ketika Allah telah melindunginya dari mereka, dan pamannya serta kaumnya dari Bani Hasyim dan Bani ''Abdul Muththalib berdiri membelanya dan menghalangi mereka dari kekerasan yang mereka inginkan terhadapnya, Quraisy mulai mencelanya, mengejeknya, dan membantahnya. Al-Qur''an turun tentang Quraisy dan perbuatan-perbuatan mereka serta tentang orang yang memusuhinya. Di antara mereka ada yang disebutkan namanya kepada kita, dan ada yang Al-Qur''an turun tentangnya di dalam keseluruhan orang kafir yang disebutkan Allah.
+
+
+        Ibnu Ishaq menyebutkan Abu Lahab dan turunnya surah tentangnya, Umayyah bin Khalaf dan turunnya firman Allah Ta''ala {Celakalah setiap pengejek, setiap pencela!}, seluruh surah itu tentangnya, dan al-''Ash bin Wa''il dan turunnya firman-Nya tentangnya {Sudahkah engkau lihat orang yang mengingkari tanda-tanda Kami dan berkata: pasti aku akan diberi harta dan anak?}. Sebagian dari itu telah lalu.
+
+
+        Ia juga menyebutkan Abu Jahal bin Hisyam dan ucapannya kepada Nabi ﷺ: engkau akan berhenti mencaci tuhan-tuhan kami atau kami akan mencaci Tuhanmu, dan turunnya firman Allah tentangnya {Janganlah kalian mencaci yang mereka seru selain Allah, karena mereka akan mencaci Allah dengan permusuhan tanpa ilmu}, ayat itu.'
+  - kind: text
+    folded: false
+    page: 88
+    quran_refs:
+    - '25:5'
+    - '45:7'
+    text_ar: 'والنضر بن الحارث بن كلدة بن علقمة - ومنهم من يقول علقمة بن كلدة قاله السهيليّ - وجلوسه بعد النبي ﷺ في مجالسه حيث يتلو القرآن ويدعو إلى الله، فيتلو عليهم النضر شيئا من أخبار رستم وإسفنديار وما جرى بينهما من الحروب في زمن الفرس، ثم يقول: والله ما محمد باحسن حديثا منى، وما حديثه إلا أساطير الأولين اكتتبها كما اكتتبها، فانزل الله تعالى ﴿وَقالُوا أَساطِيرُ الْأَوَّلِينَ اِكْتَتَبَها فَهِيَ تُمْلى عَلَيْهِ بُكْرَةً وَأَصِيلاً﴾ وقوله ﴿وَيْلٌ لِكُلِّ أَفّاكٍ أَثِيمٍ﴾.'
+    text:
+      fr: 'Il mentionne an-Naḍr ibn al-Ḥārith ibn Kalada ibn ʿAlqama, certains disant ʿAlqama ibn Kalada, comme le dit as-Suhaylī. Il s''asseyait après le Prophète ﷺ aux endroits où celui-ci s''était assis pour réciter le Coran et appeler à Allah. An-Naḍr leur récitait alors des récits de Rustam et d''Isfandiyār et des guerres qui eurent lieu entre eux au temps des Perses. Puis il disait : par Allah, Muḥammad n''a pas de plus beaux récits que moi. Ses récits ne sont que des légendes des anciens, qu''il s''est fait écrire comme je me les suis fait écrire. Allah le Très-Haut fit alors descendre {Ils disent : ce sont des légendes des anciens, qu''il s''est fait écrire. On les lui dicte matin et soir} et Sa parole {Malheur à tout imposteur, tout pécheur !}'
+      en: 'He mentions an-Nadr ibn al-Harith ibn Kalada ibn ''Alqama, though some say ''Alqama ibn Kalada, as as-Suhayli said. He would sit, after the Prophet ﷺ, in the places where he had sat reciting the Qur''an and calling to Allah. An-Nadr would then recite to them some of the tales of Rustam and Isfandiyar and the wars that took place between them in the time of the Persians. Then he would say: by Allah, Muhammad has no better tales than I. His tales are only legends of the ancients, which he has had written down as I have had them written down. So Allah the Exalted sent down {They say: legends of the ancients, which he has had written down. They are dictated to him morning and evening} and His saying {Woe to every liar, every sinner!}'
+      id: 'Ia menyebutkan an-Nadhr bin al-Harits bin Kaladah bin ''Alqamah, dan ada yang mengatakan ''Alqamah bin Kaladah, seperti dikatakan as-Suhaili. Ia duduk sesudah Nabi ﷺ di tempat-tempat duduk beliau, tempat beliau membaca Al-Qur''an dan menyeru kepada Allah. An-Nadhr lalu membacakan kepada mereka beberapa kisah Rustam dan Isfandiyar dan perang yang terjadi antara keduanya pada zaman Persia. Kemudian ia berkata: demi Allah, Muhammad tidak lebih bagus ceritanya daripada aku. Ceritanya tidak lain dongeng orang-orang dahulu yang ia minta dituliskan seperti aku meminta dituliskan. Maka Allah Ta''ala menurunkan {Mereka berkata: dongeng orang-orang dahulu yang ia minta dituliskan. Dongeng itu didiktekan kepadanya pagi dan petang} dan firman-Nya {Celakalah setiap pendusta, setiap pendosa!}'
+  quiz:
+  - block: 0
+    question:
+      ar: فيمن نزل ﴿ويل لكل همزة لمزة﴾ عند ابن إسحاق؟
+      fr: Selon Ibn Isḥāq, au sujet de qui descendit « Malheur à tout railleur, tout médisant » ?
+      en: According to Ibn Ishaq, about whom did "Woe to every mocker, every slanderer" come down?
+      id: Menurut Ibnu Ishaq, tentang siapa turun "Celakalah setiap pengejek, setiap pencela"?
+    options:
+      ar:
+      - أمية بن خلف
+      - أبو لهب
+      - العاص بن وائل
+      - أبو البختري
+      fr:
+      - Umayya ibn Khalaf
+      - Abū Lahab
+      - al-ʿĀṣ ibn Wāʾil
+      - Abū al-Bakhtarī
+      en:
+      - Umayya ibn Khalaf
+      - Abu Lahab
+      - al-'As ibn Wa'il
+      - Abu al-Bakhtari
+      id:
+      - Umayyah bin Khalaf
+      - Abu Lahab
+      - al-'Ash bin Wa'il
+      - Abu al-Bakhtari
+  - block: 0
+    question:
+      ar: بماذا هدد أبو جهل النبي ﷺ؟
+      fr: De quoi Abū Jahl menaça-t-il le Prophète ﷺ ?
+      en: What did Abu Jahl threaten the Prophet ﷺ with?
+      id: Dengan apa Abu Jahal mengancam Nabi ﷺ?
+    options:
+      ar:
+      - لنسبن إلهك إن لم تترك سب آلهتنا
+      - لنهدمن الكعبة
+      - لنخرجنك إلى الشام
+      - لنمنعنك من التجارة
+      fr:
+      - D'insulter son Dieu s'il ne cessait d'insulter leurs divinités
+      - De démolir la Kaʿba
+      - De l'exiler au Shām
+      - De lui interdire le commerce
+      en:
+      - To insult his God if he did not stop insulting their gods
+      - To pull down the Ka'ba
+      - To banish him to Sham
+      - To bar him from trade
+      id:
+      - Mencaci Tuhannya jika ia tidak berhenti mencaci tuhan-tuhan mereka
+      - Merobohkan Ka'bah
+      - Mengusirnya ke Syam
+      - Melarangnya berdagang
+  - block: 1
+    question:
+      ar: ماذا كان النضر بن الحارث يقص على الناس؟
+      fr: Que racontait an-Naḍr ibn al-Ḥārith aux gens ?
+      en: What did an-Nadr ibn al-Harith tell people?
+      id: Apa yang diceritakan an-Nadhr bin al-Harits kepada orang-orang?
+    options:
+      ar:
+      - أخبار رستم وإسفنديار
+      - أخبار عاد وثمود
+      - أخبار ملوك اليمن
+      - أخبار أصحاب الفيل
+      fr:
+      - Les récits de Rustam et d'Isfandiyār
+      - Les récits de ʿĀd et de Thamūd
+      - Les récits des rois du Yémen
+      - Les récits des gens de l'éléphant
+      en:
+      - The tales of Rustam and Isfandiyar
+      - The tales of 'Ad and Thamud
+      - The tales of the kings of Yemen
+      - The tales of the people of the elephant
+      id:
+      - Kisah Rustam dan Isfandiyar
+      - Kisah 'Ad dan Tsamud
+      - Kisah raja-raja Yaman
+      - Kisah pasukan gajah
+- id: hisar.08
+  title:
+    ar: جدال ابن الزبعرى
+    fr: L'argument d'Ibn az-Zibaʿrā
+    en: The argument of Ibn az-Ziba'ra
+    id: Bantahan Ibnu az-Ziba'ra
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 88
+    quran_refs:
+    - 21:98-100
+    text_ar: 'قال ابن إسحاق: وجلس رسول الله ﷺ فيما بلغنا - يوما مع الوليد بن المغيرة في المسجد فجاء النضر بن الحارث حتى جلس معهم، وفي المجلس غير واحد من رجال قريش فتكلم رسول الله ﷺ فعرض له النضر، فكلمه رسول الله ﷺ حتى أفحمه، ثم تلا عليه وعليهم ﴿إِنَّكُمْ وَما تَعْبُدُونَ مِنْ دُونِ اللهِ حَصَبُ جَهَنَّمَ أَنْتُمْ لَها وارِدُونَ * لَوْ كانَ هؤُلاءِ آلِهَةً ما وَرَدُوها وَكُلٌّ فِيها خالِدُونَ * لَهُمْ فِيها زَفِيرٌ وَهُمْ فِيها لا يَسْمَعُونَ﴾. ثم قام رسول الله ﷺ وأقبل عبد الله بن الزبعري السهمي حتى جلس. فقال الوليد بن المغيرة له: والله ما قام والله ما قام النضر بن الحارث لابن عبد المطلب آنفا وما قعد، وقد زعم محمد أنا وما نعبد من آلهتنا هذه حصب جهنم. فقال عبد الله بن الزبعري: أما والله لو وجدته لخصمته، فسلوا محمدا أكل من نعبد من دون الله حصب جهنم مع من عبده؟ فنحن نعبد الملائكة واليهود تعبد عزيزا والنصارى تعبد عيسى. فعجب الوليد ومن كان معه في المجلس من قول ابن الزبعري ورأوا أنه قد احتج وخاصم [حاشية: كذا في الأصلين وفي ابن هشام ولعل الصواب (وخصم).] فذكر ذلك لرسول الله ﷺ.'
+    text:
+      fr: 'Ibn Isḥāq dit : à ce qui nous est parvenu, le Messager d''Allah ﷺ s''assit un jour avec al-Walīd ibn al-Mughīra dans la Mosquée. An-Naḍr ibn al-Ḥārith vint s''asseoir avec eux, et il y avait dans l''assemblée plusieurs hommes de Quraysh. Le Messager d''Allah ﷺ parla, et an-Naḍr l''interrompit. Le Messager d''Allah ﷺ lui parla jusqu''à le réduire au silence, puis il lui récita, à lui et à eux : {Vous et ce que vous adorez en dehors d''Allah, vous êtes le combustible de l''Enfer. Vous y arriverez. Si ceux-là étaient des divinités, ils n''y arriveraient pas. Tous y demeureront à jamais. Ils y pousseront des gémissements, et ils n''y entendront pas}
+
+
+        Puis le Messager d''Allah ﷺ se leva, et ʿAbd Allāh ibn az-Zibaʿrā as-Sahmī vint s''asseoir. Al-Walīd ibn al-Mughīra lui dit : par Allah, an-Naḍr ibn al-Ḥārith n''a tenu ni debout ni assis tout à l''heure devant le fils de ʿAbd al-Muṭṭalib. Muḥammad a affirmé que nous et ces divinités que nous adorons sommes le combustible de l''Enfer. ʿAbd Allāh ibn az-Zibaʿrā dit : par Allah, si je l''avais trouvé, je l''aurais vaincu dans la dispute. Demandez à Muḥammad : tout ce que l''on adore en dehors d''Allah est-il combustible de l''Enfer avec ceux qui l''ont adoré ? Nous adorons les anges, les juifs adorent ʿUzayr et les chrétiens adorent ʿĪsā. Al-Walīd et ceux qui étaient avec lui dans l''assemblée admirèrent les paroles d''Ibn az-Zibaʿrā et virent qu''il avait argumenté et disputé [note de l''édition : ainsi dans les deux originaux et chez Ibn Hishām, et peut-être le bon texte est-il « et l''avait emporté »]. On le rapporta au Messager d''Allah ﷺ.'
+      en: 'Ibn Ishaq said: according to what has reached us, the Messenger of Allah ﷺ sat one day with al-Walid ibn al-Mughira in the Mosque. An-Nadr ibn al-Harith came and sat with them, and there were several men of Quraysh in the gathering. The Messenger of Allah ﷺ spoke, and an-Nadr interrupted him. The Messenger of Allah ﷺ spoke to him until he silenced him, then recited to him and to them: {You and what you worship besides Allah are the fuel of Hell. You will come to it. Had these been gods, they would not have come to it. All will abide in it forever. In it they will groan, and in it they will not hear}
+
+
+        Then the Messenger of Allah ﷺ rose, and ''Abd Allah ibn az-Ziba''ra as-Sahmi came and sat down. Al-Walid ibn al-Mughira said to him: by Allah, an-Nadr ibn al-Harith could neither stand nor sit just now before the son of ''Abd al-Muttalib. Muhammad has claimed that we and these gods of ours that we worship are the fuel of Hell. ''Abd Allah ibn az-Ziba''ra said: by Allah, had I found him, I would have defeated him in argument. Ask Muhammad: is everything that is worshipped besides Allah fuel of Hell along with those who worshipped it? We worship the angels, the Jews worship ''Uzayr and the Christians worship ''Isa. Al-Walid and those with him in the gathering admired what Ibn az-Ziba''ra said and saw that he had argued and disputed [note from the edition: so in the two originals and in Ibn Hisham, and perhaps the correct text is "and had won"]. That was mentioned to the Messenger of Allah ﷺ.'
+      id: 'Ibnu Ishaq berkata: menurut yang sampai kepada kami, suatu hari Rasulullah ﷺ duduk bersama al-Walid bin al-Mughirah di Masjid. An-Nadhr bin al-Harits datang lalu duduk bersama mereka, dan di majelis itu ada beberapa lelaki Quraisy. Rasulullah ﷺ berbicara, lalu an-Nadhr menyelanya. Rasulullah ﷺ berbicara kepadanya hingga membungkamnya, kemudian membacakan kepadanya dan kepada mereka: {Kalian dan apa yang kalian sembah selain Allah adalah bahan bakar Jahanam. Kalian akan mendatanginya. Seandainya mereka itu tuhan, tentu mereka tidak mendatanginya. Semuanya kekal di dalamnya. Di dalamnya mereka merintih, dan di dalamnya mereka tidak mendengar}
+
+
+        Kemudian Rasulullah ﷺ berdiri, dan ''Abdullah bin az-Ziba''ra as-Sahmi datang lalu duduk. Al-Walid bin al-Mughirah berkata kepadanya: demi Allah, an-Nadhr bin al-Harits tadi tidak dapat berdiri dan tidak dapat duduk menghadapi putra ''Abdul Muththalib. Muhammad menyatakan bahwa kita dan tuhan-tuhan kita yang kita sembah ini bahan bakar Jahanam. ''Abdullah bin az-Ziba''ra berkata: demi Allah, seandainya aku menemuinya, tentu aku mengalahkannya dalam perdebatan. Tanyakanlah kepada Muhammad: apakah setiap yang disembah selain Allah menjadi bahan bakar Jahanam bersama yang menyembahnya? Kita menyembah malaikat, orang Yahudi menyembah ''Uzair, dan orang Nasrani menyembah ''Isa. Al-Walid dan orang yang bersamanya di majelis kagum akan ucapan Ibnu az-Ziba''ra dan melihat bahwa ia telah berhujah dan berdebat [catatan edisi: demikian dalam dua naskah asli dan pada Ibnu Hisyam, dan mungkin yang benar "dan telah menang"]. Hal itu disebutkan kepada Rasulullah ﷺ.'
+  - kind: text
+    folded: false
+    page: 89
+    quran_refs:
+    - 21:101-102
+    - '21:26'
+    - 43:57-58
+    text_ar: 'فقال: «كل من أحب أن يعبد من دون الله فهو مع من عبده في النار، انهم إنما يعبدون الشياطين ومن أمرتهم بعبادته» فانزل الله تعالى: ﴿إِنَّ الَّذِينَ سَبَقَتْ لَهُمْ مِنَّا الْحُسْنى أُولئِكَ عَنْها مُبْعَدُونَ * لا يَسْمَعُونَ حَسِيسَها وَهُمْ فِي مَا اِشْتَهَتْ أَنْفُسُهُمْ خالِدُونَ﴾ أي عيسى وعزير ومن عبد من الأحبار والرهبان الذين مضوا على طاعة الله تعالى. ونزل فيما يذكرون أنهم يعبدون الملائكة وأنها بنات الله ﴿وَقالُوا اِتَّخَذَ الرَّحْمنُ وَلَداً سُبْحانَهُ بَلْ عِبادٌ مُكْرَمُونَ﴾ والآيات بعدها. ونزل في إعجاب المشركين بقول بن الزبعري ﴿وَلَمّا ضُرِبَ اِبْنُ مَرْيَمَ مَثَلاً إِذا قَوْمُكَ مِنْهُ يَصِدُّونَ * وَقالُوا أَآلِهَتُنا خَيْرٌ أَمْ هُوَ ما ضَرَبُوهُ لَكَ إِلاّ جَدَلاً بَلْ هُمْ قَوْمٌ خَصِمُونَ﴾'
+    text:
+      fr: 'Il dit : « Quiconque a aimé être adoré en dehors d''Allah est avec ceux qui l''ont adoré, dans le Feu. Ils n''adorent que les diables et ceux que ceux-ci leur ont ordonné d''adorer. » Allah le Très-Haut fit alors descendre : {Ceux pour qui la plus belle part a déjà été décidée par Nous, ceux-là en seront écartés. Ils n''en entendront pas le moindre bruit, et ils demeureront à jamais dans ce que leurs âmes désirent} C''est-à-dire ʿĪsā, ʿUzayr et ceux des docteurs et des moines qui furent adorés et qui avaient vécu dans l''obéissance à Allah le Très-Haut.
+
+
+        Et au sujet de ce qu''ils disent, qu''ils adorent les anges et que ceux-ci sont les filles d''Allah, descendit {Ils ont dit : le Tout Miséricordieux a pris un enfant. Gloire à Lui ! Ce sont plutôt des serviteurs honorés} et les versets qui suivent. Et au sujet de l''admiration des associateurs pour les paroles d''Ibn az-Zibaʿrā descendit : {Quand le fils de Maryam est donné en exemple, voilà que ton peuple pousse des clameurs. Ils disent : nos divinités valent-elles mieux, ou lui ? Ils ne te l''opposent que pour disputer. Ce sont plutôt des gens querelleurs}'
+      en: 'He said: "Whoever loved to be worshipped besides Allah is with those who worshipped him, in the Fire. They worship only the devils and those whom these commanded them to worship." So Allah the Exalted sent down: {Those for whom the best has already gone forth from Us, these will be kept far from it. They will not hear its faintest sound, and they will abide forever in what their souls desire} That is, ''Isa, ''Uzayr and those of the rabbis and monks who were worshipped and who had lived in obedience to Allah the Exalted.
+
+
+        And about their saying that they worship the angels and that these are the daughters of Allah, there came down {They said: the All Merciful has taken a child. Glory be to Him! Rather, they are honoured servants} and the verses after it. And about the idolaters'' admiration for what Ibn az-Ziba''ra said, there came down: {When the son of Maryam is put forward as an example, at once your people raise a clamour over it. They say: are our gods better, or he? They put him to you only for argument. Rather, they are a quarrelsome people}'
+      id: 'Beliau bersabda: "Setiap yang suka disembah selain Allah, ia bersama yang menyembahnya di dalam neraka. Sesungguhnya mereka hanya menyembah setan-setan dan siapa yang diperintahkan setan-setan itu untuk disembah." Maka Allah Ta''ala menurunkan: {Orang-orang yang telah ada ketetapan terbaik dari Kami bagi mereka, mereka itu dijauhkan darinya. Mereka tidak mendengar desisnya, dan mereka kekal dalam apa yang diinginkan jiwa mereka} Yaitu ''Isa, ''Uzair, dan orang-orang alim dan rahib yang disembah, yang telah hidup dalam ketaatan kepada Allah Ta''ala.
+
+
+        Dan tentang apa yang mereka sebutkan, bahwa mereka menyembah malaikat dan bahwa malaikat itu putri-putri Allah, turun {Mereka berkata: Yang Maha Pengasih telah mengambil anak. Mahasuci Dia! Bahkan mereka hamba-hamba yang dimuliakan} dan ayat-ayat sesudahnya. Dan tentang kekaguman kaum musyrik akan ucapan Ibnu az-Ziba''ra, turun: {Ketika putra Maryam dijadikan perumpamaan, tiba-tiba kaummu bersorak karenanya. Mereka berkata: tuhan-tuhan kami yang lebih baik atau dia? Mereka mengemukakannya kepadamu hanya untuk membantah. Bahkan mereka kaum yang suka bertengkar}'
+  - kind: chain
+    folded: true
+    page: 89
+    quran_refs:
+    - 21:98
+    - '43:58'
+    - '43:59'
+    - '43:59'
+    - '19:21'
+    - '19:21'
+    text_ar: 'وهذا الجدل الّذي سلكوه باطل وهم يعلمون ذلك لأنهم قوم عرب ومن لغتهم أن ما لما لا يعقل، فقوله: ﴿إِنَّكُمْ وَما تَعْبُدُونَ مِنْ دُونِ اللهِ حَصَبُ جَهَنَّمَ أَنْتُمْ لَها وارِدُونَ﴾ إنما أريد بذلك ما كانوا يعبدونه من الأحجار التي كانت صور أصنام، ولا يتناول ذلك الملائكة الذين زعموا أنهم يعبدونهم في هذه الصور، ولا المسيح، ولا عزيرا، ولا أحدا من الصالحين لأن اللفظ لا يتناولهم لا لفظا ولا معنى. فهم يعلمون أن ما ضربوه بعيسى بن مريم من المثل جدل باطل كما قال الله تعالى ﴿ما ضَرَبُوهُ لَكَ إِلاّ جَدَلاً بَلْ هُمْ قَوْمٌ خَصِمُونَ﴾ ثم قال ﴿إِنْ هُوَ﴾ أي عيسى ﴿إِلاّ عَبْدٌ أَنْعَمْنا عَلَيْهِ﴾ أي بنبوتنا ﴿وَجَعَلْناهُ مَثَلاً لِبَنِي إِسْرائِيلَ﴾ أي دليلا على تمام قدرتنا على ما نشاء حيث خلقناه من أنثى بلا ذكر، وقد خلقنا حواء من ذكر بلا أنثى، وخلقنا آدم لا من هذا ولا من هذا، وخلقنا سائر بنى آدم من ذكر وأنثى كما قال في الآية الأخرى ﴿وَلِنَجْعَلَهُ آيَةً لِلنّاسِ﴾ أي أمارة ودليلا على قدرتنا الباهرة ﴿وَرَحْمَةً مِنّا﴾ نرحم بها من نشاء.'
+    text:
+      fr: 'Cette dispute dans laquelle ils s''engagèrent est vaine, et ils le savent, car c''est un peuple arabe, et dans leur langue « mā » (ce que) s''emploie pour ce qui n''est pas doué de raison. Sa parole {Vous et ce que vous adorez en dehors d''Allah, vous êtes le combustible de l''Enfer. Vous y arriverez} ne vise donc que les pierres qu''ils adoraient et qui étaient des figures d''idoles. Elle ne concerne ni les anges qu''ils prétendaient adorer dans ces figures, ni le Messie, ni ʿUzayr, ni aucun des vertueux, car l''expression ne les concerne ni dans ses mots ni dans son sens. Ils savent donc que l''exemple de ʿĪsā, fils de Maryam, qu''ils opposèrent, est une vaine dispute, comme le dit Allah le Très-Haut : {Ils ne te l''opposent que pour disputer. Ce sont plutôt des gens querelleurs.}
+
+
+        Puis Il dit {Il n''est}, c''est-à-dire ʿĪsā, {qu''un serviteur que Nous avons comblé de Notre bienfait}, c''est-à-dire de Notre prophétie, {et dont Nous avons fait un exemple pour les enfants d''Israël}, c''est-à-dire une preuve de Notre pouvoir parfait sur ce que Nous voulons, puisque Nous l''avons créé d''une femme sans homme, comme Nous avons créé Ḥawwāʾ d''un homme sans femme, créé Ādam ni de l''un ni de l''autre, et créé le reste des fils d''Ādam d''un homme et d''une femme. Il dit de même dans l''autre verset {et pour faire de lui un signe pour les gens}, c''est-à-dire une marque et une preuve de Notre pouvoir éclatant, {et une miséricorde de Notre part}, par laquelle Nous faisons miséricorde à qui Nous voulons.'
+      en: 'This argument they took up is false, and they know it, for they are an Arab people, and in their language "ma" (what) is for that which has no reason. So His saying {You and what you worship besides Allah are the fuel of Hell. You will come to it} means only the stones they worshipped, which were figures of idols. It does not cover the angels they claimed to worship in these figures, nor the Messiah, nor ''Uzayr, nor any of the righteous, for the expression does not cover them either in wording or in meaning. So they know that the example of ''Isa son of Maryam that they put forward is a false argument, as Allah the Exalted said: {They put him to you only for argument. Rather, they are a quarrelsome people.}
+
+
+        Then He said {He is}, that is, ''Isa, {only a servant whom We favoured}, that is, with Our prophethood, {and whom We made an example for the children of Israel}, that is, a proof of Our complete power over what We will, since We created him from a female without a male, as We created Hawwa from a male without a female, created Adam from neither, and created the rest of the children of Adam from male and female. As He said in the other verse {and to make him a sign for people}, that is, a mark and a proof of Our dazzling power, {and a mercy from Us}, by which We have mercy on whom We will.'
+      id: 'Bantahan yang mereka tempuh ini batil, dan mereka mengetahuinya, karena mereka kaum Arab, dan dalam bahasa mereka "ma" (apa) dipakai untuk yang tidak berakal. Maka firman-Nya {Kalian dan apa yang kalian sembah selain Allah adalah bahan bakar Jahanam. Kalian akan mendatanginya} yang dimaksud hanyalah batu-batu yang mereka sembah, yang berupa patung berhala. Ayat itu tidak mencakup malaikat yang mereka nyatakan mereka sembah dalam patung-patung itu, tidak pula al-Masih, tidak ''Uzair, dan tidak seorang pun dari orang saleh, karena ungkapan itu tidak mencakup mereka, baik lafaz maupun makna. Maka mereka tahu bahwa perumpamaan ''Isa putra Maryam yang mereka kemukakan adalah bantahan yang batil, sebagaimana firman Allah Ta''ala: {Mereka mengemukakannya kepadamu hanya untuk membantah. Bahkan mereka kaum yang suka bertengkar.}
+
+
+        Kemudian Dia berfirman {Ia}, yaitu ''Isa, {hanyalah seorang hamba yang Kami beri nikmat}, yaitu dengan kenabian dari Kami, {dan Kami jadikan ia perumpamaan bagi Bani Israil}, yaitu bukti atas kesempurnaan kuasa Kami atas apa yang Kami kehendaki, karena Kami menciptakannya dari perempuan tanpa laki-laki, sebagaimana Kami menciptakan Hawwa dari laki-laki tanpa perempuan, menciptakan Adam bukan dari ini dan bukan dari itu, dan menciptakan seluruh anak Adam dari laki-laki dan perempuan. Sebagaimana firman-Nya dalam ayat lain {dan agar Kami menjadikannya tanda bagi manusia}, yaitu tanda dan bukti atas kuasa Kami yang gemilang, {dan rahmat dari Kami}, yang dengannya Kami merahmati siapa yang Kami kehendaki.'
+  quiz:
+  - block: 0
+    question:
+      ar: بمن احتج ابن الزبعرى؟
+      fr: Qui Ibn az-Zibaʿrā invoqua-t-il comme argument ?
+      en: Whom did Ibn az-Ziba'ra bring up as an argument?
+      id: Siapa yang dijadikan hujah oleh Ibnu az-Ziba'ra?
+    options:
+      ar:
+      - الملائكة وعزير وعيسى
+      - نوح وإبراهيم
+      - هرقل وكسرى
+      - رستم وإسفنديار
+      fr:
+      - Les anges, ʿUzayr et ʿĪsā
+      - Nūḥ et Ibrāhīm
+      - Héraclius et Chosroès
+      - Rustam et Isfandiyār
+      en:
+      - The angels, 'Uzayr and 'Isa
+      - Nuh and Ibrahim
+      - Heraclius and Chosroes
+      - Rustam and Isfandiyar
+      id:
+      - Malaikat, 'Uzair, dan 'Isa
+      - Nuh dan Ibrahim
+      - Heraklius dan Kisra
+      - Rustam dan Isfandiyar
+  - block: 1
+    question:
+      ar: بماذا أجاب النبي ﷺ؟
+      fr: Que répondit le Prophète ﷺ ?
+      en: What did the Prophet ﷺ answer?
+      id: Apa jawaban Nabi ﷺ?
+    options:
+      ar:
+      - كل من أحب أن يعبد من دون الله فهو مع من عبده
+      - لا علم لي بذلك
+      - سأسأل أهل الكتاب
+      - عيسى لم يعبده أحد
+      fr:
+      - Quiconque a aimé être adoré en dehors d'Allah est avec ceux qui l'ont adoré
+      - Je n'en sais rien
+      - Je demanderai aux gens du Livre
+      - Personne n'a adoré ʿĪsā
+      en:
+      - Whoever loved to be worshipped besides Allah is with those who worshipped him
+      - I have no knowledge of that
+      - I will ask the people of the Book
+      - No one worshipped 'Isa
+      id:
+      - Setiap yang suka disembah selain Allah, ia bersama yang menyembahnya
+      - Aku tidak tahu tentang itu
+      - Aku akan bertanya kepada ahli Kitab
+      - Tidak ada yang menyembah 'Isa
+  - block: 1
+    question:
+      ar: من المبعدون عن النار الذين ذكروا في تفسير الآية؟
+      fr: Qui sont, d'après l'explication du verset, ceux qui sont écartés du Feu ?
+      en: Who, in the explanation of the verse, are those kept far from the Fire?
+      id: Siapa yang dijauhkan dari neraka menurut penjelasan ayat itu?
+    options:
+      ar:
+      - عيسى وعزير ومن عبد من الأحبار والرهبان المطيعين لله
+      - الأصنام
+      - الشياطين
+      - ملوك الفرس
+      fr:
+      - ʿĪsā, ʿUzayr et les docteurs et moines adorés qui obéissaient à Allah
+      - Les idoles
+      - Les diables
+      - Les rois des Perses
+      en:
+      - '''Isa, ''Uzayr and the worshipped rabbis and monks who obeyed Allah'
+      - The idols
+      - The devils
+      - The kings of the Persians
+      id:
+      - '''Isa, ''Uzair, serta orang alim dan rahib yang disembah dan taat kepada Allah'
+      - Berhala-berhala
+      - Setan-setan
+      - Raja-raja Persia
+- id: hisar.09
+  title:
+    ar: عظم بال، وابن أم مكتوم
+    fr: L'os friable, l'arbre de Zaqqūm et l'aveugle
+    en: The crumbling bone, the tree of Zaqqum and the blind man
+    id: Tulang yang rapuh, pohon Zaqqum, dan orang buta
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 89
+    quran_refs:
+    - '68:10'
+    - '43:31'
+    - '25:27'
+    - 25:27-28
+    - 36:78-79
+    text_ar: 'وذكر ابن إسحاق: الأخنس بن شريق ونزول قوله تعالى فيه ﴿وَلا تُطِعْ كُلَّ حَلاّفٍ مَهِينٍ﴾ الآيات، وذكر الوليد بن المغيرة حيث. قال: أينزل على محمد وأترك وأنا كبير قريش وسيدها، ويترك أبو مسعود عمرو بن عمرو [حاشية: كذا في ح. وفي المصرية: عمرو بن عمر. وفي ابن هشام: عمر بن عمير.] الثقفي سيد ثقيف فنحن عظيما القريتين. ونزل قوله فيه ﴿وَقالُوا لَوْلا نُزِّلَ هذَا الْقُرْآنُ عَلى رَجُلٍ مِنَ الْقَرْيَتَيْنِ عَظِيمٍ﴾ والتي بعدها، وذكر أبى بن خلف حين قال لعقبة بن أبى معيط: ألم يبلغني أنك جالست محمدا وسمعت منه وجهي من وجهك حرام إلا أن تتفل في وجهه ففعل ذلك عدو الله عقبة لعنه الله، فانزل الله ﴿وَيَوْمَ يَعَضُّ الظّالِمُ عَلى يَدَيْهِ يَقُولُ يا لَيْتَنِي﴾ ﴿اِتَّخَذْتُ مَعَ الرَّسُولِ سَبِيلاً، * يا وَيْلَتى لَيْتَنِي لَمْ أَتَّخِذْ فُلاناً خَلِيلاً﴾ والتي بعدها. قال ومشى أبى بن خلف بعظم بال قد أرم. فقال: يا محمد أنت تزعم أن الله يبعث هذا بعد ما أرم، ثم فته بيده ثم نفخه في الريح نحو رسول الله ﷺ. فقال: نعم! أنا أقول ذلك يبعثه الله وإياك بعد ما تكونان هكذا ثم يدخلك النار. وأنزل الله تعالى ﴿وَضَرَبَ لَنا مَثَلاً وَنَسِيَ خَلْقَهُ قالَ مَنْ يُحْيِ الْعِظامَ وَهِيَ رَمِيمٌ * قُلْ يُحْيِيهَا الَّذِي أَنْشَأَها أَوَّلَ مَرَّةٍ وَهُوَ بِكُلِّ خَلْقٍ عَلِيمٌ﴾ إلى آخر السورة.'
+    text:
+      fr: 'Ibn Isḥāq mentionne al-Akhnas ibn Sharīq et la descente à son sujet de la parole du Très-Haut {N''obéis pas à celui qui jure sans cesse, méprisable}, et les versets suivants. Il mentionne al-Walīd ibn al-Mughīra, quand il dit : on ferait descendre une révélation sur Muḥammad et on me laisserait, moi, le grand de Quraysh et leur seigneur ? Et on laisserait Abū Masʿūd ʿAmr ibn ʿAmr [note de l''édition : ainsi dans le manuscrit Ḥ ; dans la copie égyptienne : ʿAmr ibn ʿUmar ; chez Ibn Hishām : ʿUmar ibn ʿUmayr] ath-Thaqafī, seigneur de Thaqīf ? C''est nous, les deux grands des deux cités. À son sujet descendit Sa parole {Ils dirent : que n''a-t-on fait descendre ce Coran sur un grand homme de l''une des deux cités !} et le verset qui la suit.
+
+
+        Il mentionne Ubayy ibn Khalaf, quand il dit à ʿUqba ibn Abī Muʿayṭ : n''ai-je pas appris que tu t''es assis avec Muḥammad et que tu l''as écouté ? Mon visage est interdit au tien, à moins que tu ne lui craches au visage. L''ennemi d''Allah, ʿUqba, qu''Allah le maudisse, le fit. Allah fit alors descendre {Le jour où l''injuste se mordra les mains en disant : si seulement j''avais pris un chemin avec le Messager ! Malheur à moi ! Si seulement je n''avais pas pris un tel pour ami intime !} et le verset qui suit.
+
+
+        Il dit : Ubayy ibn Khalaf vint avec un vieil os tombé en poussière et dit : ô Muḥammad, tu affirmes qu''Allah ressuscitera ceci après sa décomposition ? Puis il l''émietta de sa main et le souffla au vent en direction du Messager d''Allah ﷺ. Il dit : « Oui, je le dis. Allah le ressuscitera, et toi aussi, après que vous serez devenus ainsi, puis Il te fera entrer dans le Feu. » Et Allah le Très-Haut fit descendre {Il Nous oppose un exemple et oublie sa propre création. Il dit : qui donnera vie aux os quand ils sont poussière ? Dis : leur donnera vie Celui qui les a produits la première fois. Il connaît toute création}, jusqu''à la fin de la sourate.'
+      en: 'Ibn Ishaq mentions al-Akhnas ibn Shariq and the coming down about him of the Exalted''s saying {Do not obey any constant swearer of oaths, contemptible}, and the verses after it. He mentions al-Walid ibn al-Mughira, when he said: is revelation sent down to Muhammad while I am left out, I who am the great one of Quraysh and their chief? And is Abu Mas''ud ''Amr ibn ''Amr [note from the edition: so in manuscript H; in the Egyptian copy: ''Amr ibn ''Umar; in Ibn Hisham: ''Umar ibn ''Umayr] ath-Thaqafi, chief of Thaqif, left out? We are the two great men of the two cities. About him came down His saying {They said: why was this Qur''an not sent down to a great man of the two cities?} and the one after it.
+
+
+        He mentions Ubayy ibn Khalaf, when he said to ''Uqba ibn Abi Mu''ayt: have I not been told that you sat with Muhammad and listened to him? My face is forbidden to your face unless you spit in his face. The enemy of Allah ''Uqba, may Allah curse him, did so. Then Allah sent down {The day when the wrongdoer will bite his hands, saying: would that I had taken a path with the Messenger! Woe to me! Would that I had not taken so-and-so as a close friend!} and the one after it.
+
+
+        He said: Ubayy ibn Khalaf came with an old bone that had crumbled and said: O Muhammad, you claim that Allah will raise this after it has decayed? Then he crushed it in his hand and blew it into the wind towards the Messenger of Allah ﷺ. He said: "Yes, I say that. Allah will raise it, and you too, after you have both become like this, then He will make you enter the Fire." And Allah the Exalted sent down {He puts forward an example to Us and forgets his own creation. He says: who will give life to bones when they are dust? Say: He who brought them forth the first time will give them life. He knows all creation}, to the end of the sura.'
+      id: 'Ibnu Ishaq menyebutkan al-Akhnas bin Syariq dan turunnya firman Allah Ta''ala tentangnya {Janganlah engkau menaati setiap orang yang banyak bersumpah lagi hina}, dan ayat-ayat sesudahnya. Ia menyebutkan al-Walid bin al-Mughirah ketika berkata: apakah wahyu diturunkan kepada Muhammad sedang aku ditinggalkan, padahal aku pembesar dan pemimpin Quraisy? Dan Abu Mas''ud ''Amr bin ''Amr [catatan edisi: demikian dalam naskah H; dalam naskah Mesir: ''Amr bin ''Umar; pada Ibnu Hisyam: ''Umar bin ''Umair] ats-Tsaqafi, pemimpin Tsaqif, ditinggalkan? Kamilah dua orang besar dari dua kota. Turun tentangnya firman-Nya {Mereka berkata: mengapa Al-Qur''an ini tidak diturunkan kepada seorang besar dari dua kota?} dan ayat sesudahnya.
+
+
+        Ia menyebutkan Ubay bin Khalaf ketika berkata kepada ''Uqbah bin Abi Mu''aith: bukankah telah sampai kepadaku bahwa engkau duduk bersama Muhammad dan mendengarkannya? Wajahku haram bagi wajahmu, kecuali engkau meludahi wajahnya. Musuh Allah ''Uqbah, semoga Allah melaknatnya, melakukannya. Maka Allah menurunkan {Pada hari orang zalim menggigit kedua tangannya, seraya berkata: seandainya dahulu aku mengambil jalan bersama Rasul! Celakalah aku! Seandainya dahulu aku tidak menjadikan si fulan teman karib!} dan ayat sesudahnya.
+
+
+        Ia berkata: Ubay bin Khalaf berjalan membawa tulang tua yang telah hancur dan berkata: wahai Muhammad, engkau menyatakan bahwa Allah akan membangkitkan ini sesudah hancur? Kemudian ia meremukkannya dengan tangannya dan meniupnya ke angin ke arah Rasulullah ﷺ. Beliau bersabda: "Ya, aku mengatakan itu. Allah akan membangkitkannya dan engkau juga, sesudah kalian berdua menjadi seperti ini, kemudian Dia memasukkanmu ke neraka." Dan Allah Ta''ala menurunkan {Ia mengemukakan perumpamaan kepada Kami dan lupa akan penciptaannya. Ia berkata: siapa yang menghidupkan tulang ketika telah hancur? Katakanlah: yang menghidupkannya adalah Dia yang menciptakannya pertama kali. Dia mengetahui segala ciptaan}, hingga akhir surah.'
+  - kind: text
+    folded: false
+    page: 90
+    quran_refs:
+    - 109:1-2
+    - 44:43-44
+    text_ar: 'قال واعترض رسول الله ﷺ فيما بلغني وهو يطوف عند باب الكعبة - الأسود بن المطلب، والوليد بن المغيرة، وأمية بن خلف، والعاص بن وائل. فقالوا: يا محمد هلم فلنعبد ما تعبد وتعبد ما نعبد فنشترك نحن وأنت في الأمر. فانزل الله فيهم ﴿قُلْ يا أَيُّهَا الْكافِرُونَ * لا أَعْبُدُ ما تَعْبُدُونَ﴾ إلى آخرها. ولما سمع أبو جهل بشجرة الزقوم. قال: أتدرون ما الزقوم؟ هو تمر يضرب بالزبد ثم قال هلموا فلنتزقم فانزل الله تعالى ﴿إِنَّ شَجَرَةَ الزَّقُّومِ * طَعامُ الْأَثِيمِ﴾'
+    text:
+      fr: 'Il dit : à ce qui m''est parvenu, pendant que le Messager d''Allah ﷺ faisait les tours, à la porte de la Kaʿba, se mirent sur son chemin al-Aswad ibn al-Muṭṭalib, al-Walīd ibn al-Mughīra, Umayya ibn Khalaf et al-ʿĀṣ ibn Wāʾil. Ils dirent : ô Muḥammad, viens, adorons ce que tu adores et adore ce que nous adorons. Nous serons ainsi associés, nous et toi, dans cette affaire. Allah fit alors descendre à leur sujet {Dis : ô vous les mécréants, je n''adore pas ce que vous adorez}, jusqu''à la fin.
+
+
+        Quand Abū Jahl entendit parler de l''arbre de Zaqqūm, il dit : savez-vous ce qu''est le Zaqqūm ? Ce sont des dattes battues avec du beurre. Puis il dit : venez, mangeons-en ! Allah le Très-Haut fit alors descendre {L''arbre de Zaqqūm est la nourriture du pécheur}'
+      en: 'He said: according to what has reached me, while the Messenger of Allah ﷺ was going round at the door of the Ka''ba, al-Aswad ibn al-Muttalib, al-Walid ibn al-Mughira, Umayya ibn Khalaf and al-''As ibn Wa''il came in his way. They said: O Muhammad, come, let us worship what you worship and you worship what we worship, so that we and you share in the matter. Then Allah sent down about them {Say: O you unbelievers, I do not worship what you worship}, to its end.
+
+
+        When Abu Jahl heard of the tree of Zaqqum, he said: do you know what Zaqqum is? It is dates beaten with butter. Then he said: come, let us eat Zaqqum! Then Allah the Exalted sent down {The tree of Zaqqum is the food of the sinner}'
+      id: 'Ia berkata: menurut yang sampai kepadaku, ketika Rasulullah ﷺ sedang tawaf di dekat pintu Ka''bah, al-Aswad bin al-Muththalib, al-Walid bin al-Mughirah, Umayyah bin Khalaf, dan al-''Ash bin Wa''il menghadangnya. Mereka berkata: wahai Muhammad, marilah, kami menyembah apa yang engkau sembah dan engkau menyembah apa yang kami sembah, sehingga kami dan engkau bersekutu dalam perkara ini. Maka Allah menurunkan tentang mereka {Katakanlah: wahai orang-orang kafir, aku tidak menyembah apa yang kalian sembah}, hingga akhirnya.
+
+
+        Ketika Abu Jahal mendengar tentang pohon Zaqqum, ia berkata: tahukah kalian apa itu Zaqqum? Itu kurma yang diaduk dengan mentega. Kemudian ia berkata: marilah kita makan Zaqqum! Maka Allah Ta''ala menurunkan {Pohon Zaqqum adalah makanan pendosa}'
+  - kind: text
+    folded: false
+    page: 90
+    quran_refs:
+    - 80:1-2
+    - '80:14'
+    text_ar: 'قال: ووقف الوليد بن المغيرة فكلم رسول الله ﷺ ورسول الله ﷺ يكلمه وقد طمع في إسلامه فمر به ابن أم مكتوم - عاتكة بنت عبد الله بن عنكثة - الأعمى فكلم رسول الله ﷺ وجعل يستقريه القرآن، فشق ذلك عليه حتى أضجره وذلك أنه شغله عما كان فيه من أمر الوليد وما طمع فيه من إسلامه، فلما أكثر عليه انصرف عنه عابسا، وتركه فانزل الله تعالى ﴿عَبَسَ وَتَوَلّى * أَنْ جاءَهُ الْأَعْمى﴾ إلى قوله ﴿مَرْفُوعَةٍ مُطَهَّرَةٍ﴾ وقد قيل إن الّذي كان يحدث رسول الله ﷺ حين جاءه ابن أم مكتوم أمية بن خلف فالله أعلم.'
+    text:
+      fr: 'Il dit : al-Walīd ibn al-Mughīra s''arrêta et parla au Messager d''Allah ﷺ, et le Messager d''Allah ﷺ lui parlait, ayant l''espoir qu''il embrasse l''islam. Ibn Umm Maktūm, l''aveugle, sa mère étant ʿĀtika bint ʿAbd Allāh ibn ʿAnkatha, passa près de lui. Il parla au Messager d''Allah ﷺ et se mit à lui demander de lui réciter le Coran. Cela lui fut pénible, au point de le contrarier, car il le détournait de ce qui l''occupait avec al-Walīd et de l''espoir qu''il avait de le voir embrasser l''islam. Quand il insista, il se détourna de lui en se renfrognant et le laissa. Allah le Très-Haut fit alors descendre {Il s''est renfrogné et s''est détourné, parce que l''aveugle est venu à lui}, jusqu''à Sa parole {élevées, purifiées}. On a dit aussi que celui à qui parlait le Messager d''Allah ﷺ quand Ibn Umm Maktūm vint à lui était Umayya ibn Khalaf, et Allah sait mieux.'
+      en: 'He said: al-Walid ibn al-Mughira stopped and spoke to the Messenger of Allah ﷺ, and the Messenger of Allah ﷺ was speaking to him, hoping that he would embrace Islam. Ibn Umm Maktum, the blind man, whose mother was ''Atika bint ''Abd Allah ibn ''Ankatha, passed by him. He spoke to the Messenger of Allah ﷺ and began asking him to recite the Qur''an to him. That was hard on him, so much that it vexed him, because it distracted him from what he was engaged in with al-Walid and from his hope that he would embrace Islam. When he pressed him, he turned away from him frowning and left him. Then Allah the Exalted sent down {He frowned and turned away, because the blind man came to him}, to His saying {exalted, purified}. It has also been said that the one to whom the Messenger of Allah ﷺ was speaking when Ibn Umm Maktum came to him was Umayya ibn Khalaf, and Allah knows best.'
+      id: 'Ia berkata: al-Walid bin al-Mughirah berhenti dan berbicara kepada Rasulullah ﷺ, dan Rasulullah ﷺ berbicara kepadanya dengan harapan ia masuk Islam. Ibnu Ummi Maktum yang buta, yang ibunya ''Atikah binti ''Abdullah bin ''Ankatsah, melewatinya. Ia berbicara kepada Rasulullah ﷺ dan mulai meminta beliau membacakan Al-Qur''an kepadanya. Hal itu terasa berat bagi beliau hingga membuatnya jengkel, karena itu menyibukkannya dari urusannya dengan al-Walid dan dari harapannya akan keislamannya. Ketika ia terus mendesak, beliau berpaling darinya dengan bermuka masam dan meninggalkannya. Maka Allah Ta''ala menurunkan {Ia bermuka masam dan berpaling, karena orang buta datang kepadanya}, hingga firman-Nya {yang ditinggikan lagi disucikan}. Dikatakan pula bahwa yang sedang berbicara dengan Rasulullah ﷺ ketika Ibnu Ummi Maktum datang kepadanya adalah Umayyah bin Khalaf, dan Allah lebih mengetahui.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا فعل أبي بن خلف بالعظم البالي؟
+      fr: Que fit Ubayy ibn Khalaf du vieil os ?
+      en: What did Ubayy ibn Khalaf do with the old bone?
+      id: Apa yang dilakukan Ubay bin Khalaf dengan tulang tua itu?
+    options:
+      ar:
+      - فته بيده ونفخه في الريح نحو رسول الله ﷺ
+      - دفنه عند الكعبة
+      - ألقاه في زمزم
+      - أحرقه بالنار
+      fr:
+      - Il l'émietta et le souffla au vent vers le Messager d'Allah ﷺ
+      - Il l'enterra près de la Kaʿba
+      - Il le jeta dans Zamzam
+      - Il le brûla
+      en:
+      - He crushed it and blew it into the wind towards the Messenger of Allah ﷺ
+      - He buried it by the Ka'ba
+      - He threw it into Zamzam
+      - He burned it
+      id:
+      - Meremukkannya dan meniupnya ke angin ke arah Rasulullah ﷺ
+      - Menguburnya di dekat Ka'bah
+      - Melemparkannya ke Zamzam
+      - Membakarnya
+  - block: 1
+    question:
+      ar: ماذا نزل حين عرضوا عليه أن يعبدوا ما يعبد ويعبد ما يعبدون؟
+      fr: Que descendit-il quand ils lui proposèrent de partager les adorations ?
+      en: What came down when they proposed to him to share their worship?
+      id: Apa yang turun ketika mereka menawarkan berbagi ibadah kepadanya?
+    options:
+      ar:
+      - سورة الكافرون
+      - سورة المسد
+      - سورة الكوثر
+      - سورة الفيل
+      fr:
+      - La sourate al-Kāfirūn
+      - La sourate al-Masad
+      - La sourate al-Kawthar
+      - La sourate al-Fīl
+      en:
+      - Sura al-Kafirun
+      - Sura al-Masad
+      - Sura al-Kawthar
+      - Sura al-Fil
+      id:
+      - Surah al-Kafirun
+      - Surah al-Masad
+      - Surah al-Kautsar
+      - Surah al-Fil
+  - block: 2
+    question:
+      ar: ماذا كان ابن أم مكتوم يطلب؟
+      fr: Que demandait Ibn Umm Maktūm ?
+      en: What was Ibn Umm Maktum asking for?
+      id: Apa yang diminta Ibnu Ummi Maktum?
+    options:
+      ar:
+      - أن يقرئه القرآن
+      - أن يعطيه طعاما
+      - أن يدعو على الوليد
+      - أن يأذن له في الهجرة
+      fr:
+      - Qu'on lui récite le Coran
+      - Qu'on lui donne de la nourriture
+      - Qu'on invoque contre al-Walīd
+      - Qu'on l'autorise à émigrer
+      en:
+      - To have the Qur'an recited to him
+      - To be given food
+      - To have al-Walid prayed against
+      - To be allowed to emigrate
+      id:
+      - Agar dibacakan Al-Qur'an
+      - Agar diberi makanan
+      - Agar al-Walid didoakan keburukan
+      - Agar diizinkan berhijrah

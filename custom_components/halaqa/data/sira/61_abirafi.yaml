@@ -1,0 +1,607 @@
+format: halaqa-sira/1
+chapter:
+  id: abirafi
+  order: 61
+  title:
+    ar: مقتل أبي رافع وخالد بن سفيان
+    fr: Abū Rāfiʿ et Khālid ibn Sufyān
+    en: Abu Rafi' and Khalid ibn Sufyan
+    id: Abu Rafi' dan Khalid bin Sufyan
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 4, p. 137-141, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: abirafi.01
+  title:
+    ar: رواية ابن إسحاق
+    fr: Abū Rāfiʿ, selon Ibn Isḥāq
+    en: Abu Rafi', according to Ibn Ishaq
+    id: Abu Rafi' menurut Ibnu Ishaq
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 137
+    quran_refs: []
+    text_ar: '§مقتل أبى رافع سلام بن أبى الحقيق اليهودي لعنه الله§ في قصر له في أرض خيبر - وكان تاجرا مشهورا بأرض الحجاز قال ابن إسحاق: ولما انقضى شأن الخندق وأمر بنى قريظة وكان سلام بن أبى الحقيق - وهو أبو رافع - فيمن حزّب الأحزاب على رسول الله ﷺ وكانت الأوس قبل أحد قد قتلت كعب بن الأشرف فاستأذن الخزرج رسول الله ﷺ في قتل سلام بن أبى الحقيق وهو بخيبر فأذن لهم. قال ابن إسحاق: فحدثني محمد بن مسلم الزهري عن عبد الله بن كعب بن مالك قال: وكان مما صنع الله لرسوله ﷺ أن هذين الحيين من الأنصار الأوس والخزرج كانا يتصاولان مع رسول الله ﷺ تصاول الفحلين لا تصنع الأوس شيئا فيه غناء عن رسول الله ﷺ الا وقالت الخزرج والله لا يذهبون بهذه فضلا علينا عند رسول الله ﷺ فلا ينتهون حتى يوقعوا مثلها وإذا فعلت الخزرج شيئا قالت الأوس مثل ذلك. قال: ولما أصابت الأوس كعب بن الأشرف في عداوته لرسول الله ﷺ قالت الخزرج والله لا يذهبون بها فضلا علينا أبدا. قال: فتذاكروا من رجل لرسول الله ﷺ في العداوة كابن الأشرف فذكروا ابن أبى الحقيق وهو بخيبر فاستأذنوا الرسول ﷺ في قتله فأذن لهم فخرج من الخزرج من بنى سلمة خمسة نفر عبد الله بن عتيك ومسعود بن سنان وعبد الله بن أنيس وأبو قتادة الحارث ابن ربعي وخزاعيّ بن أسود حليف لهم من أسلم فخرجوا وأمرّ عليهم رسول الله ﷺ عبد الله بن عتيك ونهاهم أن يقتلوا وليدا أو امرأة، فخرجوا حتى إذا قدموا خيبر أتوا دار ابن أبى الحقيق ليلا فلم يدعوا بيتا في الدار حتى أغلقوه عفى أهله'
+    text:
+      fr: '§La mort d''Abū Rāfiʿ Sallām ibn Abī al-Ḥuqayq le juif, qu''Allah le maudisse§
+
+
+        Dans un château à lui, sur la terre de Khaybar ; c''était un marchand connu sur la terre du Ḥijāz. Ibn Isḥāq dit : quand l''affaire du Fossé et celle des Banū Qurayẓa furent achevées, Sallām ibn Abī al-Ḥuqayq, qui est Abū Rāfiʿ, étant de ceux qui avaient coalisé les Coalisés contre le Messager d''Allah ﷺ, et al-Aws ayant tué, avant Uḥud, Kaʿb ibn al-Ashraf, al-Khazraj demandèrent au Messager d''Allah ﷺ la permission de tuer Sallām ibn Abī al-Ḥuqayq, qui était à Khaybar, et il la leur donna.
+
+
+        Ibn Isḥāq dit, avec sa chaîne, de ʿAbd Allāh ibn Kaʿb ibn Mālik, qui dit : parmi ce qu''Allah fit pour Son Messager ﷺ, il y eut que ces deux clans des Auxiliaires, al-Aws et al-Khazraj, rivalisaient auprès du Messager d''Allah ﷺ comme rivalisent deux étalons. Al-Aws ne faisaient rien qui fût utile au Messager d''Allah ﷺ sans qu''al-Khazraj ne dissent : « Par Allah, ils n''emporteront pas cela comme un mérite sur nous auprès du Messager d''Allah ﷺ », et ils n''avaient de cesse qu''ils n''eussent fait la pareille. Et quand al-Khazraj faisaient une chose, al-Aws disaient de même. Il dit : quand al-Aws eurent frappé Kaʿb ibn al-Ashraf, pour son hostilité envers le Messager d''Allah ﷺ, al-Khazraj dirent : « Par Allah, ils n''emporteront jamais cela comme un mérite sur nous. » Il dit : ils se demandèrent quel homme était, en hostilité envers le Messager d''Allah ﷺ, comme Ibn al-Ashraf, et ils mentionnèrent Ibn Abī al-Ḥuqayq, qui était à Khaybar. Ils demandèrent au Messager ﷺ la permission de le tuer, et il la leur donna.
+
+
+        Cinq hommes d''al-Khazraj, des Banū Salima, sortirent : ʿAbd Allāh ibn ʿAtīk, Masʿūd ibn Sinān, ʿAbd Allāh ibn Unays, Abū Qatāda al-Ḥārith ibn Ribʿī et Khuzāʿī ibn Aswad, un allié à eux, d''Aslam. Ils sortirent, et le Messager d''Allah ﷺ mit à leur tête ʿAbd Allāh ibn ʿAtīk et leur interdit de tuer un enfant ou une femme. Arrivés à Khaybar, ils vinrent de nuit à la demeure d''Ibn Abī al-Ḥuqayq et ne laissèrent aucune chambre de la demeure sans la fermer sur ses gens [le texte porte « ʿafā », lire : ʿalā].'
+      en: '§The killing of Abu Rafi'' Sallam ibn Abi al-Huqayq the Jew, may Allah curse him§
+
+
+        In a castle of his in the land of Khaybar; he was a well-known merchant in the land of the Hijaz. Ibn Ishaq said: when the matter of the Trench and the affair of the Banu Qurayza were over, Sallam ibn Abi al-Huqayq, who is Abu Rafi'', being one of those who had banded the Confederates together against the Messenger of Allah ﷺ, and al-Aws having killed Ka''b ibn al-Ashraf before Uhud, al-Khazraj asked the Messenger of Allah ﷺ for permission to kill Sallam ibn Abi al-Huqayq, who was at Khaybar, and he gave it to them.
+
+
+        Ibn Ishaq said, with his chain, from ''Abd Allah ibn Ka''b ibn Malik, who said: among what Allah did for His Messenger ﷺ was that these two clans of the Helpers, al-Aws and al-Khazraj, used to vie with each other beside the Messenger of Allah ﷺ as two stallions vie. Al-Aws would not do a thing of use to the Messenger of Allah ﷺ but al-Khazraj said: "By Allah, they will not carry this off as a merit over us with the Messenger of Allah ﷺ", and they would not stop until they had brought about the like of it. And when al-Khazraj did a thing, al-Aws said the like of that. He said: when al-Aws struck down Ka''b ibn al-Ashraf for his enmity toward the Messenger of Allah ﷺ, al-Khazraj said: "By Allah, they will never carry it off as a merit over us." He said: they asked one another what man was, in enmity toward the Messenger of Allah ﷺ, like Ibn al-Ashraf, and they mentioned Ibn Abi al-Huqayq, who was at Khaybar. They asked the Messenger ﷺ for permission to kill him, and he gave it to them.
+
+
+        There went out of al-Khazraj, of the Banu Salima, five men: ''Abd Allah ibn ''Atik, Mas''ud ibn Sinan, ''Abd Allah ibn Unays, Abu Qatada al-Harith ibn Rib''i and Khuza''i ibn Aswad, an ally of theirs from Aslam. They went out, and the Messenger of Allah ﷺ put ''Abd Allah ibn ''Atik in command of them and forbade them to kill a child or a woman. When they reached Khaybar, they came by night to the house of Ibn Abi al-Huqayq and left no room in the house without locking it upon its people [the text has "''afa", read: ''ala].'
+      id: '§Terbunuhnya Abu Rafi'' Sallam bin Abi al-Huqaiq si Yahudi, semoga Allah melaknatnya§
+
+
+        Di istananya di tanah Khaibar; ia seorang pedagang yang terkenal di tanah Hijaz. Ibnu Ishaq berkata: ketika urusan Khandaq dan perkara Bani Quraizhah selesai, sedangkan Sallam bin Abi al-Huqaiq, yaitu Abu Rafi'', termasuk orang yang menghimpun al-Ahzab melawan Rasulullah ﷺ, dan al-Aus sebelum Uhud telah membunuh Ka''b bin al-Asyraf, maka al-Khazraj meminta izin kepada Rasulullah ﷺ untuk membunuh Sallam bin Abi al-Huqaiq, yang berada di Khaibar, dan beliau mengizinkan mereka.
+
+
+        Ibnu Ishaq berkata, dengan sanadnya, dari ''Abdullah bin Ka''b bin Malik, yang berkata: di antara apa yang Allah perbuat bagi Rasul-Nya ﷺ adalah bahwa kedua kabilah Anshar ini, al-Aus dan al-Khazraj, saling bersaing di sisi Rasulullah ﷺ seperti persaingan dua pejantan. Al-Aus tidak melakukan sesuatu yang berguna bagi Rasulullah ﷺ kecuali al-Khazraj berkata: "Demi Allah, mereka tidak akan membawa ini sebagai keutamaan atas kami di sisi Rasulullah ﷺ", dan mereka tidak berhenti sebelum melakukan yang serupa. Dan apabila al-Khazraj melakukan sesuatu, al-Aus berkata seperti itu pula. Ia berkata: ketika al-Aus menewaskan Ka''b bin al-Asyraf karena permusuhannya kepada Rasulullah ﷺ, al-Khazraj berkata: "Demi Allah, mereka tidak akan pernah membawanya sebagai keutamaan atas kami." Ia berkata: mereka saling bertanya siapa orang yang permusuhannya kepada Rasulullah ﷺ seperti Ibnu al-Asyraf, dan mereka menyebut Ibnu Abi al-Huqaiq, yang berada di Khaibar. Mereka meminta izin kepada Rasul ﷺ untuk membunuhnya, dan beliau mengizinkan mereka.
+
+
+        Keluarlah dari al-Khazraj, dari Bani Salimah, lima orang: ''Abdullah bin ''Atik, Mas''ud bin Sinan, ''Abdullah bin Unais, Abu Qatadah al-Harits bin Rib''i, dan Khuza''i bin Aswad, sekutu mereka dari Aslam. Mereka keluar, dan Rasulullah ﷺ mengangkat ''Abdullah bin ''Atik sebagai pemimpin mereka dan melarang mereka membunuh anak kecil atau perempuan. Ketika sampai di Khaibar, mereka mendatangi rumah Ibnu Abi al-Huqaiq pada malam hari dan tidak membiarkan satu kamar pun di rumah itu tanpa menguncinya atas penghuninya [teks memuat "''afa", baca: ''ala].'
+  - kind: text
+    folded: false
+    page: 137
+    quran_refs: []
+    text_ar: 'قال: وكان في علية له اليها عجلة قال: فأسندوا اليها حتى قاموا على بابه فاستأذنوا فخرجت اليهم امرأته، فقالت: من أنتم؟ قالوا: أناس من العرب نلتمس الميرة. قالت: ذاكم صاحبكم فادخلوا عليه. فلما دخلنا أغلقنا علينا وعليه الحجرة تخوفا أن يكون دونه مجاولة تحول بيننا وبينه. قال: فصاحت امرأته فنوهت بنا فابتدرناه وهو على فراشه بأسيافنا فو الله ما يدلنا عليه في سواد الليل إلا بياضه كأنه قبطية ملقاة. قال: فلما صاحت بنا امرأته جعل الرجل منا يرفع عليها سيفه ثم يذكر نهى رسول الله ﷺ فيكف يده ولولا ذلك لفرغنا منها بليل. قال فلما ضربناه بأسيافنا تحامل عليه عبد الله بن أنيس بسيفه في بطنه حتى أنفذه وهو يقول: قطنى قطنى أي حسبي حسبي. قال: وخرجنا وكان عبد الله بن عتيك سيئ البصر قال فوقع من الدرجة فوثبت يده وثبا شديدا وحملناه حتى نأتي به منهرا من عيونهم فندخل فيه فأوقدوا النيران واشتدّوا في كل وجه يطلبونا حتى إذا يئسوا رجعوا اليه فاكتنفوه وهو يقضى قال فقلنا: كيف لنا بأن نعلم بأن عدو الله قد مات؟ قال فقال رجل منا: أنا أذهب فأنظر لكم. فانطلق حتى دخل في الناس قال: فوجدتها - يعنى امرأته - ورجال يهود حوله وفي يدها المصباح تنظر في وجهه وتحدثهم وتقول: أما والله قد سمعت صوت ابن عتيك ثم أكذبت نفسي وقلت: أنى ابن عتيك بهذه البلاد. ثم أقبلت عليه تنظر في وجهه فقالت: فاظ وإله يهود، فما سمعت كلمة كانت ألذّ على نفسي منها. قال: ثم جاءنا فأخبرنا فاحتملنا صاحبنا وقدمنا على رسول الله ﷺ فأخبرناه بقتل عدوّ الله واختلفنا عنده في قتله كلنا يدّعيه. قال فقال: هاتوا أسيافكم. فجئنا بها فنظر اليها فقال لسيف عبد الله بن أنيس: هذا قتله، أرى فيه أثر الطعام.'
+    text:
+      fr: 'Il dit : il était dans une chambre haute à lui, à laquelle menait un escalier de bois. Ils y montèrent jusqu''à se tenir à sa porte, et demandèrent à entrer. Sa femme sortit vers eux et dit : « Qui êtes-vous ? » Ils dirent : « Des gens des Arabes, qui cherchons des vivres. » Elle dit : « Voilà votre homme, entrez chez lui. » Quand nous fûmes entrés, nous fermâmes la chambre sur nous et sur lui, de peur qu''il n''y eût pour lui une lutte qui nous séparât de lui. Il dit : sa femme cria et nous dénonça. Nous nous précipitâmes sur lui avec nos sabres, alors qu''il était sur son lit ; par Allah, rien ne nous guidait vers lui, dans le noir de la nuit, que sa blancheur, comme une étoffe d''Égypte jetée là. Il dit : quand sa femme cria contre nous, l''un de nous levait sur elle son sabre, puis se rappelait l''interdiction du Messager d''Allah ﷺ et retenait sa main ; sans cela, nous en aurions fini avec elle cette nuit. Il dit : quand nous l''eûmes frappé de nos sabres, ʿAbd Allāh ibn Unays pesa sur lui de son sabre, dans son ventre, jusqu''à le transpercer, tandis qu''il disait : « Qaṭnī, qaṭnī », c''est-à-dire : cela me suffit, cela me suffit.
+
+
+        Il dit : nous sortîmes. ʿAbd Allāh ibn ʿAtīk avait une mauvaise vue ; il tomba de l''escalier et se foula violemment la main. Nous le portâmes jusqu''à un canal de leurs sources, où nous entrâmes. Ils allumèrent les feux et coururent de tous côtés à notre recherche. Quand ils désespérèrent, ils retournèrent à lui et l''entourèrent, tandis qu''il expirait. Il dit : nous dîmes : « Comment saurons-nous que l''ennemi d''Allah est mort ? » L''un de nous dit : « Je vais aller voir pour vous. » Il partit et se mêla aux gens. Il dit : je la trouvai, c''est-à-dire sa femme, avec les hommes des juifs autour de lui, la lampe à la main, regardant son visage, leur parlant et disant : « Par Allah, j''ai entendu la voix d''Ibn ʿAtīk, puis je me suis démentie moi-même et j''ai dit : que ferait Ibn ʿAtīk dans ce pays ? » Puis elle se tourna vers lui, regardant son visage, et dit : « Il est mort, par la Divinité des juifs. » Je n''ai pas entendu de parole qui fût plus douce à mon âme que celle-là. Il dit : puis il vint à nous et nous informa. Nous portâmes notre compagnon et arrivâmes auprès du Messager d''Allah ﷺ. Nous l''informâmes de la mort de l''ennemi d''Allah, et nous fûmes en désaccord devant lui sur celui qui l''avait tué, chacun de nous y prétendant. Il dit : « Apportez vos sabres. » Nous les lui apportâmes, il les regarda et dit du sabre de ʿAbd Allāh ibn Unays : « C''est celui-ci qui l''a tué, j''y vois la trace de la nourriture. »'
+      en: 'He said: he was in an upper room of his, to which led a wooden ladder. They climbed up to it until they stood at his door and asked to enter. His wife came out to them and said: "Who are you?" They said: "Some people of the Arabs seeking provisions." She said: "There is your man, go in to him." When we had entered, we locked the chamber upon ourselves and upon him, fearing that there might be a struggle over him that would come between us and him. He said: his wife screamed and gave us away. We rushed upon him with our swords while he was on his bed; by Allah, nothing guided us to him in the blackness of the night but his whiteness, as if he were an Egyptian cloth thrown down. He said: when his wife screamed at us, one of us would raise his sword over her, then remember the prohibition of the Messenger of Allah ﷺ and hold back his hand; were it not for that, we would have been done with her that night. He said: when we had struck him with our swords, ''Abd Allah ibn Unays bore down on him with his sword in his belly until he ran him through, while he was saying: "Qatni, qatni", that is: enough for me, enough for me.
+
+
+        He said: we went out. ''Abd Allah ibn ''Atik had bad sight; he fell from the stairs and sprained his hand severely. We carried him until we came with him to a channel of their springs and went into it. They lit the fires and ran in every direction looking for us. When they despaired, they went back to him and surrounded him while he was expiring. He said: we said: "How can we know that the enemy of Allah has died?" One of us said: "I will go and look for you." He went off and entered among the people. He said: I found her, meaning his wife, with the men of the Jews around him, the lamp in her hand, looking into his face, talking to them and saying: "By Allah, I heard the voice of Ibn ''Atik, then I called myself a liar and said: how would Ibn ''Atik be in this land?" Then she turned to him, looking into his face, and said: "He has died, by the God of the Jews." I have not heard a word that was sweeter to my soul than it. He said: then he came to us and informed us. We carried our companion and came to the Messenger of Allah ﷺ. We informed him of the killing of the enemy of Allah, and we differed before him about who had killed him, each of us claiming it. He said: "Bring your swords." We brought them, he looked at them and said of the sword of ''Abd Allah ibn Unays: "This killed him, I see on it the trace of the food."'
+      id: 'Ia berkata: ia berada di kamar atasnya, yang dituju dengan tangga kayu. Mereka menaikinya hingga berdiri di pintunya dan meminta izin masuk. Istrinya keluar kepada mereka dan berkata: "Siapa kalian?" Mereka berkata: "Orang-orang Arab yang mencari bahan makanan." Ia berkata: "Itu orang yang kalian cari, masuklah kepadanya." Ketika kami masuk, kami mengunci kamar itu atas kami dan atasnya, karena khawatir terjadi pergumulan yang menghalangi antara kami dan dia. Ia berkata: istrinya berteriak dan membuka keberadaan kami. Kami menyerbunya dengan pedang kami ketika ia di atas tempat tidurnya; demi Allah, tidak ada yang menunjukkan kami kepadanya dalam gelapnya malam selain putihnya, seakan ia kain Mesir yang tergeletak. Ia berkata: ketika istrinya berteriak kepada kami, seorang dari kami mengangkat pedangnya kepadanya, kemudian teringat larangan Rasulullah ﷺ dan menahan tangannya; kalau bukan karena itu, tentu kami telah menyelesaikannya malam itu. Ia berkata: ketika kami telah memukulnya dengan pedang kami, ''Abdullah bin Unais menekankan pedangnya di perutnya hingga menembusnya, sedang ia berkata: "Qathni, qathni", yakni: cukup bagiku, cukup bagiku.
+
+
+        Ia berkata: kami keluar. ''Abdullah bin ''Atik buruk penglihatannya; ia jatuh dari tangga dan tangannya terkilir parah. Kami memikulnya hingga sampai di sebuah saluran dari mata air mereka, lalu kami masuk ke dalamnya. Mereka menyalakan api dan berlari ke segala arah mencari kami. Ketika putus asa, mereka kembali kepadanya dan mengelilinginya ketika ia sedang sekarat. Ia berkata: kami berkata: "Bagaimana kita mengetahui bahwa musuh Allah telah mati?" Seorang dari kami berkata: "Aku akan pergi dan melihat untuk kalian." Ia pergi hingga masuk di tengah orang-orang. Ia berkata: aku mendapatinya, yakni istrinya, dan kaum lelaki Yahudi di sekelilingnya, dengan pelita di tangannya, memandang wajahnya, berbicara kepada mereka dan berkata: "Demi Allah, aku telah mendengar suara Ibnu ''Atik, kemudian aku mendustakan diriku dan berkata: bagaimana Ibnu ''Atik ada di negeri ini?" Kemudian ia menghadap kepadanya, memandang wajahnya, dan berkata: "Ia telah mati, demi Tuhan orang Yahudi." Aku tidak pernah mendengar kata yang lebih nikmat bagi jiwaku daripada itu. Ia berkata: kemudian ia mendatangi kami dan memberi tahu kami. Kami memikul teman kami dan datang kepada Rasulullah ﷺ. Kami memberitahunya tentang terbunuhnya musuh Allah, dan kami berselisih di hadapannya tentang siapa yang membunuhnya, masing-masing dari kami mengakuinya. Beliau berkata: "Bawalah pedang-pedang kalian." Kami membawanya, beliau memandangnya dan berkata tentang pedang ''Abdullah bin Unais: "Ini yang membunuhnya, aku melihat padanya bekas makanan."'
+  - kind: text
+    folded: false
+    page: 138
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: فقال حسان بن ثابت في ذلك: لله در عصابة لاقيتهم / يا ابن الحقيق وأنت يا ابن الأشرف يسرون بالبيض الخفاف إليكم / مرحا كاسد في عرين مغرف حتى أتوكم في محل بلادكم / فسقوكم حتفا ببيض ذفّف مستبصرين لنصر دين نبيهم / مستصغرين لكل أمر مجحف هكذا أورد هذه القصة الامام محمد بن إسحاق رحمه الله.'
+    text:
+      fr: 'Ibn Isḥāq dit : Ḥassān ibn Thābit dit à ce sujet :
+
+
+        Quelle admirable troupe tu as rencontrée, / ô fils d''al-Ḥuqayq, et toi, ô fils d''al-Ashraf !
+
+
+        Ils marchent de nuit vers vous avec les lames blanches et légères, / alertes, comme des lions dans un repaire touffu,
+
+
+        jusqu''à venir à vous au lieu de votre pays / et vous abreuver de trépas avec des lames promptes,
+
+
+        voyant clair pour secourir la religion de leur Prophète, / tenant pour petite toute affaire ruineuse.
+
+
+        Ainsi l''imam Muḥammad ibn Isḥāq, qu''Allah lui fasse miséricorde, a rapporté cette histoire.'
+      en: 'Ibn Ishaq said: Hassan ibn Thabit said about that:
+
+
+        What an admirable band you met, / O son of al-Huqayq, and you, O son of al-Ashraf!
+
+
+        They travel by night to you with the white, light blades, / lively, like lions in a dense den,
+
+
+        until they came to you in the place of your land / and gave you death to drink with swift blades,
+
+
+        clear-sighted to help the religion of their Prophet, / holding small every ruinous matter.
+
+
+        So Imam Muhammad ibn Ishaq, may Allah have mercy on him, reported this story.'
+      id: 'Ibnu Ishaq berkata: Hassan bin Tsabit berkata tentang itu:
+
+
+        Alangkah hebat kelompok yang engkau jumpai, / wahai putra al-Huqaiq, dan engkau, wahai putra al-Asyraf!
+
+
+        Mereka berjalan malam menuju kalian dengan pedang putih yang ringan, / lincah, seperti singa-singa di sarang yang lebat,
+
+
+        hingga mereka mendatangi kalian di tempat negeri kalian / dan memberi kalian minum kematian dengan pedang yang cepat,
+
+
+        berpandangan terang untuk menolong agama Nabi mereka, / menganggap kecil setiap perkara yang membinasakan.
+
+
+        Demikian Imam Muhammad bin Ishaq, semoga Allah merahmatinya, membawakan kisah ini.'
+  quiz:
+  - block: 0
+    question:
+      ar: من أمره رسول الله ﷺ على الخمسة؟
+      fr: Qui le Messager d'Allah ﷺ mit-il à la tête des cinq hommes ?
+      en: Whom did the Messenger of Allah ﷺ put in command of the five men?
+      id: Siapa yang diangkat Rasulullah ﷺ sebagai pemimpin kelima orang itu?
+    options:
+      ar:
+      - عبد الله بن عتيك
+      - أبو قتادة
+      - مسعود بن سنان
+      - سعد بن عبادة
+      fr:
+      - ʿAbd Allāh ibn ʿAtīk
+      - Abū Qatāda
+      - Masʿūd ibn Sinān
+      - Saʿd ibn ʿUbāda
+      en:
+      - '''Abd Allah ibn ''Atik'
+      - Abu Qatada
+      - Mas'ud ibn Sinan
+      - Sa'd ibn 'Ubada
+      id:
+      - '''Abdullah bin ''Atik'
+      - Abu Qatadah
+      - Mas'ud bin Sinan
+      - Sa'd bin 'Ubadah
+  - block: 0
+    question:
+      ar: عن ماذا نهاهم رسول الله ﷺ؟
+      fr: Que leur interdit le Messager d'Allah ﷺ ?
+      en: What did the Messenger of Allah ﷺ forbid them?
+      id: Apa yang dilarang Rasulullah ﷺ kepada mereka?
+    options:
+      ar:
+      - أن يقتلوا وليدا أو امرأة
+      - أن يدخلوا ليلا
+      - أن يحملوا سيوفا
+      - أن يتكلموا في الطريق
+      fr:
+      - De tuer un enfant ou une femme
+      - D'entrer de nuit
+      - De porter des sabres
+      - De parler en route
+      en:
+      - To kill a child or a woman
+      - To enter by night
+      - To carry swords
+      - To speak on the way
+      id:
+      - Membunuh anak kecil atau perempuan
+      - Masuk pada malam hari
+      - Membawa pedang
+      - Berbicara di jalan
+  - block: 1
+    question:
+      ar: كيف عرف النبي ﷺ السيف الذي قتله؟
+      fr: À quoi le Prophète ﷺ reconnut-il le sabre qui l'avait tué ?
+      en: By what did the Prophet ﷺ recognize the sword that killed him?
+      id: Dengan apa Nabi ﷺ mengenali pedang yang membunuhnya?
+    options:
+      ar:
+      - بأثر الطعام
+      - بطوله
+      - بلونه
+      - باسم مكتوب عليه
+      fr:
+      - À la trace de la nourriture
+      - À sa longueur
+      - À sa couleur
+      - À un nom gravé dessus
+      en:
+      - By the trace of the food
+      - By its length
+      - By its colour
+      - By a name written on it
+      id:
+      - Dengan bekas makanan
+      - Dengan panjangnya
+      - Dengan warnanya
+      - Dengan nama yang tertulis padanya
+- id: abirafi.02
+  title:
+    ar: رواية البخاري
+    fr: Abū Rāfiʿ, selon al-Bukhārī
+    en: Abu Rafi', according to al-Bukhari
+    id: Abu Rafi' menurut al-Bukhari
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 138
+    quran_refs: []
+    text_ar: 'وقد قال الامام أبو عبد الله البخاري حدّثنا إسحاق بن نصر حدّثنا يحيى بن آدم حدّثنا ابن أبى زائدة عن أبيه عن أبى إسحاق عن البراء بن عازب قال: بعث النبي ﷺ رهطا الى أبى رافع فدخل عليه عبد الله بن عتيك بيته ليلا وهو نائم فقتله.'
+    text:
+      fr: 'L''imam Abū ʿAbd Allāh al-Bukhārī dit, avec sa chaîne, d''al-Barāʾ ibn ʿĀzib, qui dit : le Prophète ﷺ envoya un groupe à Abū Rāfiʿ. ʿAbd Allāh ibn ʿAtīk entra de nuit chez lui, dans sa maison, alors qu''il dormait, et le tua.'
+      en: 'Imam Abu ''Abd Allah al-Bukhari said, with his chain, from al-Bara'' ibn ''Azib, who said: the Prophet ﷺ sent a group to Abu Rafi''. ''Abd Allah ibn ''Atik went in to him in his house by night while he was asleep and killed him.'
+      id: 'Imam Abu ''Abdillah al-Bukhari berkata, dengan sanadnya, dari al-Bara'' bin ''Azib, yang berkata: Nabi ﷺ mengutus sekelompok orang kepada Abu Rafi''. ''Abdullah bin ''Atik masuk kepadanya di rumahnya pada malam hari ketika ia tidur dan membunuhnya.'
+  - kind: text
+    folded: false
+    page: 138
+    quran_refs: []
+    text_ar: 'قال البخاري: حدّثنا يوسف بن موسى حدّثنا عبد الله بن موسى عن إسرائيل عن أبى إسحاق عن البراء قال: بعث رسول الله ﷺ الى أبى رافع اليهودي رجالا من الأنصار وأمرّ عليهم عبد الله بن عتيك وكان أبو رافع يؤذى رسول الله ﷺ ويعين عليه وكان في حصن له بأرض الحجاز فلما دنوا منه وقد غربت الشمس وراح الناس بسرحهم قال عبد الله: اجلسوا مكانكم فانى منطلق متلطف للبواب لعلى أن أدخل، فأقبل حتى دنا من الباب ثم تقنع بثوبه كأنه يقضى حاجته وقد دخل الناس فهتف به البواب يا عبد الله إن كنت تريد أن تدخل فادخل فانى أريد أن أغلق الباب. فدخلت فكمنت فلما دخل الناس أغلق الباب ثم علق الأغاليق على ودّ قال: فقمت الى الأقاليد وأخذتها وفتحت الباب وكان أبو رافع يسمر عنده وكان في علالي له فلما ذهب عنه أهل سمره صعدت اليه فجعلت كلما فتحت بابا أغلقت عليّ من داخل فقلت ان القوم سدروا لي لم يخلصوا الىّ حتى أقتله. فانتهيت اليه فإذا هو في بيت مظلم وسط عياله لا أدرى أين هو من البيت قلت أبا رافع. قال من هذا. فأهويت نحو الصوت فأضربه بالسيف ضربة وأنا دهش فما أغنيت شيئا وصاح فخرجت من البيت فأمكث غير بعيد ثم دخلت اليه فقلت ما هذا الصوت يا أبا رافع فقال لأمك الويل ان رجلا في البيت قتل بالسيف. قال فأضربه ضربة أثخنته ولم أقتله ثم وضعت صبيب السيف في بطنه حتى أخذ في ظهره فعرفت أنى قتلته فجعلت أفتح الأبواب بابا بابا حتى انتهيت الى درجة له فوضعت رجلي وأنا أرى أنى قد انتهيت فوقعت في ليلة مقمرة فانكسرت ساقى فعصبتها بعمامة حتى انطلقت حتى جلست على الباب فقلت لا أخرج الليلة حتى أعلم أقتلته فلما صاح الديك قام الناعي على السور فقال أنعى أبا رافع ناصر أهل الحجاز فانطلقت الى أصحابى فقلت النجاء فقد قتل الله أبا رافع فانتهيت الى النبي ﷺ فحدثته فقال ابسط رجلك فبسطت رجلي فمسحها فكأنما لم اشتكها قط.'
+    text:
+      fr: 'Al-Bukhārī dit, avec sa chaîne, d''al-Barāʾ, qui dit : le Messager d''Allah ﷺ envoya à Abū Rāfiʿ le juif des hommes des Auxiliaires et mit à leur tête ʿAbd Allāh ibn ʿAtīk. Abū Rāfiʿ nuisait au Messager d''Allah ﷺ et aidait contre lui ; il était dans une forteresse à lui, sur la terre du Ḥijāz. Quand ils en approchèrent, alors que le soleil s''était couché et que les gens étaient rentrés avec leurs troupeaux, ʿAbd Allāh dit : « Restez assis à votre place ; je pars et je vais ruser avec le portier, peut-être entrerai-je. » Il avança jusqu''à approcher de la porte, puis se couvrit de son vêtement, comme s''il faisait ses besoins. Les gens étaient entrés, et le portier l''appela : « Ô serviteur d''Allah, si tu veux entrer, entre, car je veux fermer la porte. »
+
+
+        J''entrai et me cachai. Quand les gens furent entrés, il ferma la porte, puis suspendit les clefs à un piquet. Il dit : je me levai vers les clefs, les pris et ouvris la porte. On passait la veillée chez Abū Rāfiʿ, qui était dans des chambres hautes à lui. Quand ceux de sa veillée furent partis de chez lui, je montai vers lui, et chaque fois que j''ouvrais une porte, je la fermais sur moi de l''intérieur. Je me dis : si les gens s''aperçoivent de moi [le texte porte « sadirū lī », lire : nadhirū bī], ils ne parviendront pas à moi avant que je ne le tue. J''arrivai à lui : il était dans une pièce obscure, au milieu de sa famille, et je ne savais où il était dans la pièce. Je dis : « Abū Rāfiʿ ! » Il dit : « Qui est-ce ? » Je me dirigeai vers la voix et le frappai d''un coup de sabre, troublé que j''étais, et cela ne servit à rien. Il cria, et je sortis de la pièce, attendis non loin, puis entrai vers lui et dis : « Quel est ce cri, ô Abū Rāfiʿ ? » Il dit : « Malheur à ta mère ! Un homme dans la maison a été tué par le sabre. » Il dit : je le frappai d''un coup qui l''accabla, sans le tuer, puis je posai la pointe du sabre dans son ventre jusqu''à ce qu''elle atteignît son dos, et je sus que je l''avais tué.
+
+
+        Je me mis à ouvrir les portes, porte après porte, jusqu''à arriver à un escalier à lui. Je posai le pied, croyant être arrivé, et je tombai, par une nuit de lune. Ma jambe se cassa, je la bandai avec un turban et j''allai m''asseoir à la porte. Je dis : « Je ne sortirai pas cette nuit avant de savoir si je l''ai tué. » Quand le coq chanta, l''annonceur de mort se dressa sur la muraille et dit : « J''annonce la mort d''Abū Rāfiʿ, le défenseur des gens du Ḥijāz. » J''allai à mes compagnons et dis : « Sauvons-nous, Allah a tué Abū Rāfiʿ. » J''arrivai auprès du Prophète ﷺ et le lui racontai. Il dit : « Étends ta jambe. » J''étendis ma jambe, il passa la main dessus, et ce fut comme si je n''en avais jamais souffert.'
+      en: 'Al-Bukhari said, with his chain, from al-Bara'', who said: the Messenger of Allah ﷺ sent to Abu Rafi'' the Jew some men of the Helpers and put ''Abd Allah ibn ''Atik in command of them. Abu Rafi'' used to harm the Messenger of Allah ﷺ and help against him; he was in a stronghold of his in the land of the Hijaz. When they drew near it, the sun having set and the people having come home with their herds, ''Abd Allah said: "Sit where you are; I am going, and I will use a ruse with the gatekeeper, perhaps I will enter." He came forward until he was near the gate, then covered himself with his garment as if he were relieving himself. The people had entered, and the gatekeeper called to him: "O servant of Allah, if you want to enter, enter, for I want to close the gate."
+
+
+        I entered and hid. When the people had entered, he closed the gate, then hung the keys on a peg. He said: I rose to the keys, took them and opened the gate. People used to spend the evening talking with Abu Rafi'', who was in upper rooms of his. When the people of his evening had left him, I went up to him, and each time I opened a door I closed it upon me from inside. I said to myself: if the people become aware of me [the text has "sadiru li", read: nadhiru bi], they will not get to me before I kill him. I reached him: he was in a dark room, in the midst of his family, and I did not know where he was in the room. I said: "Abu Rafi''!" He said: "Who is this?" I made toward the voice and struck him a blow with the sword, being bewildered, and it was of no use. He shouted, and I went out of the room, waited not far off, then went in to him and said: "What is this shout, O Abu Rafi''?" He said: "Woe to your mother! A man in the house has been killed with the sword." He said: I struck him a blow that wore him down without killing him, then I put the point of the sword in his belly until it reached his back, and I knew that I had killed him.
+
+
+        I began to open the doors, door by door, until I came to a stairway of his. I put down my foot, thinking that I had reached the end, and fell, on a moonlit night. My leg broke, I bound it with a turban and went and sat at the gate. I said: "I will not go out tonight until I know whether I have killed him." When the cock crowed, the announcer of death stood on the wall and said: "I announce the death of Abu Rafi'', the defender of the people of the Hijaz." I went to my companions and said: "Let us escape, Allah has killed Abu Rafi''." I came to the Prophet ﷺ and told him. He said: "Stretch out your leg." I stretched out my leg, he passed his hand over it, and it was as if I had never suffered from it.'
+      id: 'Al-Bukhari berkata, dengan sanadnya, dari al-Bara'', yang berkata: Rasulullah ﷺ mengutus kepada Abu Rafi'' si Yahudi beberapa orang Anshar dan mengangkat ''Abdullah bin ''Atik sebagai pemimpin mereka. Abu Rafi'' menyakiti Rasulullah ﷺ dan membantu melawannya; ia berada di bentengnya di tanah Hijaz. Ketika mereka mendekatinya, matahari telah terbenam dan orang-orang telah pulang dengan ternak mereka, ''Abdullah berkata: "Duduklah di tempat kalian; aku akan pergi dan bersiasat terhadap penjaga pintu, semoga aku dapat masuk." Ia maju hingga mendekati pintu, kemudian menutupi dirinya dengan pakaiannya seakan ia sedang buang hajat. Orang-orang telah masuk, dan penjaga pintu memanggilnya: "Wahai hamba Allah, jika engkau ingin masuk, masuklah, karena aku ingin menutup pintu."
+
+
+        Aku masuk dan bersembunyi. Ketika orang-orang telah masuk, ia menutup pintu, kemudian menggantungkan kunci-kunci pada sebuah pasak. Ia berkata: aku bangkit menuju kunci-kunci itu, mengambilnya, dan membuka pintu. Orang-orang biasa begadang di tempat Abu Rafi'', yang berada di kamar-kamar atasnya. Ketika teman-teman begadangnya telah pergi, aku naik kepadanya, dan setiap kali membuka satu pintu, aku menguncinya atasku dari dalam. Aku berkata dalam hati: jika orang-orang mengetahui keberadaanku [teks memuat "sadiru li", baca: nadziru bi], mereka tidak akan sampai kepadaku sebelum aku membunuhnya. Aku sampai kepadanya: ternyata ia di ruangan gelap, di tengah keluarganya, dan aku tidak tahu di mana ia di ruangan itu. Aku berkata: "Abu Rafi''!" Ia berkata: "Siapa ini?" Aku menuju suara itu dan memukulnya dengan pedang satu pukulan, sedang aku gugup, dan itu tidak berguna. Ia berteriak, dan aku keluar dari ruangan, menunggu tidak jauh, kemudian masuk kepadanya dan berkata: "Suara apa ini, wahai Abu Rafi''?" Ia berkata: "Celaka ibumu! Seorang laki-laki di rumah ini telah dibunuh dengan pedang." Ia berkata: aku memukulnya satu pukulan yang melumpuhkannya tetapi tidak membunuhnya, kemudian aku menaruh ujung pedang di perutnya hingga mencapai punggungnya, dan aku tahu bahwa aku telah membunuhnya.
+
+
+        Aku mulai membuka pintu-pintu, satu demi satu, hingga sampai ke sebuah tangganya. Aku menapakkan kakiku, mengira telah sampai, dan aku jatuh, pada malam terang bulan. Betisku patah, aku membalutnya dengan serban dan pergi hingga duduk di pintu. Aku berkata: "Aku tidak akan keluar malam ini sebelum mengetahui apakah aku telah membunuhnya." Ketika ayam berkokok, pengabar kematian berdiri di atas tembok dan berkata: "Aku mengabarkan kematian Abu Rafi'', penolong penduduk Hijaz." Aku pergi kepada teman-temanku dan berkata: "Selamatkan diri, Allah telah membunuh Abu Rafi''." Aku sampai kepada Nabi ﷺ dan menceritakannya. Beliau berkata: "Julurkan kakimu." Aku menjulurkan kakiku, beliau mengusapnya, dan seakan aku tidak pernah sakit karenanya.'
+  - kind: hadith
+    folded: true
+    page: 139
+    quran_refs: []
+    text_ar: 'قال البخاري حدّثنا أحمد بن عثمان بن حكيم الأودي حدّثنا شريح حدّثنا إبراهيم بن يوسف عن أبيه عن أبى إسحاق سمعت البراء قال بعث رسول الله ﷺ الى أبى رافع عبد الله بن عتيك وعبد الله بن عتيبة في ناس معهم فانطلقوا حتى دنوا من الحصن فقال لهم عبد الله ابن عتيك امكثوا أنتم حتى أنطلق أنا فانظر قال: فتلطفت حتى أدخل الحصن ففقدوا حمارا لهم فخرجوا بقبس يطلبونه قال: فخشيت أن أعرف قال: فغطيت رأسي وجلست كأني أقضى حاجة فقال: من أراد أن يدخل فليدخل قبل أن أغلقه. فدخلت ثم اختبأت في مربط حمار عند باب الحصن فتعشوا عند أبى رافع وتحدثوا حتى ذهب ساعة من الليل ثم رجعوا الى بيوتهم فلما هدأت الأصوات ولا أسمع حركة خرجت قال ورأيت صاحب الباب حيث وضع مفتاح الحصن في كوة فأخذته ففتحت به باب الحصن قال قلت ان نذر بى القوم انطلقت على مهل ثم عمدت الى أبواب بيوتهم فغلقتها عليهم من ظاهر ثم صعدت الى أبى رافع في سلّم فإذا البيت مظلم قد طفئ سراجه فلم أدر أين الرجل فقلت يا أبا رافع قال من هذا فعمدت نحو الصوت فاضربه وصاح فلم تغن شيئا قال ثم جئته كأني أغيثه فقلت مالك يا أبا رافع وغيرت صوتي قال لا أعجبك لأمك الويل دخل عليّ رجل فضربني بالسيف قال فعمدت اليه أيضا فأضربه اخرى فلم تغن شيئا فصاح وقام أهله ثم جئت وغيرت صوتي كهيئة المغيث فإذا هو مستلق على ظهره فأضع السيف في بطنه ثم انكفئ عليه حتى سمعت صوت العظم ثم خرجت دهشا حتى أتيت السلم أريد أن أنزل فاسقط منه فانخلعت رجلي فعصبتها ثم أتيت أصحابى أحجل فقلت انطلقوا فبشروا رسول الله ﷺ فانى لا أبرح حتى أسمع الناعية فلما كان في وجه الصبح صعد الناعية فقال أنعى أبا رافع قال فقمت أمشى ما بى قلبه فأدركت أصحابى قبل أن يأتوا رسول الله ﷺ فبشرته. تفرد به البخاري بهذه السياقات من بين أصحاب الكتب الستة ثم قال: قال الزهري قال أبىّ بن كعب فقدموا على رسول الله ﷺ وهو على المنبر فقال أفلحت الوجوه قال أفلح وجهك يا رسول الله قال أفتكتموه قالوا نعم قال ناولني السيف فسله فقال أجل هذا طعامه في ذباب السيف.'
+    text:
+      fr: 'Al-Bukhārī dit, avec sa chaîne, d''al-Barāʾ, qui dit : le Messager d''Allah ﷺ envoya à Abū Rāfiʿ ʿAbd Allāh ibn ʿAtīk et ʿAbd Allāh ibn ʿUtayba, avec des gens. Ils partirent et approchèrent de la forteresse. ʿAbd Allāh ibn ʿAtīk leur dit : « Restez, vous, que j''aille voir. » Il dit : je rusai pour entrer dans la forteresse. Ils perdirent un âne à eux et sortirent avec un tison pour le chercher. Il dit : je craignis d''être reconnu ; je me couvris la tête et m''assis comme si je faisais mes besoins. Il dit : « Que celui qui veut entrer entre avant que je ne ferme. » J''entrai, puis me cachai dans l''enclos d''un âne, près de la porte de la forteresse. Ils dînèrent chez Abū Rāfiʿ et parlèrent jusqu''à ce qu''une heure de la nuit fût passée, puis ils rentrèrent dans leurs maisons. Quand les voix se turent et que je n''entendis plus de mouvement, je sortis. Il dit : j''avais vu où le portier avait posé la clef de la forteresse, dans une niche. Je la pris et en ouvris la porte de la forteresse. Il dit : je me dis : si les gens s''aperçoivent de moi, je partirai à mon aise. Puis j''allai aux portes de leurs maisons et les fermai sur eux du dehors, puis je montai vers Abū Rāfiʿ par une échelle. La pièce était obscure, sa lampe éteinte, et je ne savais où était l''homme. Je dis : « Ô Abū Rāfiʿ ! » Il dit : « Qui est-ce ? » J''allai vers la voix et le frappai ; il cria, et cela ne servit à rien.
+
+
+        Il dit : puis je vins à lui comme pour le secourir et dis : « Qu''as-tu, ô Abū Rāfiʿ ? », en changeant ma voix. Il dit : « Ne vais-je pas t''étonner ? Malheur à ta mère ! Un homme est entré chez moi et m''a frappé avec le sabre. » Il dit : j''allai encore à lui et le frappai une autre fois, et cela ne servit à rien. Il cria, et ses gens se levèrent. Puis je vins en changeant ma voix, à la manière de celui qui secourt : il était étendu sur le dos. Je mis le sabre dans son ventre, puis m''appuyai dessus jusqu''à entendre le bruit de l''os. Puis je sortis, troublé, et vins à l''échelle, voulant descendre ; j''en tombai, et mon pied se démit. Je le bandai, puis vins à mes compagnons en sautillant et dis : « Allez annoncer la bonne nouvelle au Messager d''Allah ﷺ ; pour moi, je ne bougerai pas avant d''avoir entendu l''annonceuse de mort. » Quand ce fut le point du jour, l''annonceuse de mort monta et dit : « J''annonce la mort d''Abū Rāfiʿ. » Il dit : je me levai, marchant sans aucun mal, et je rejoignis mes compagnons avant qu''ils n''arrivassent au Messager d''Allah ﷺ, et je lui annonçai la bonne nouvelle. Al-Bukhārī est seul à le rapporter dans ces récits, parmi les auteurs des six livres.
+
+
+        Puis il dit : az-Zuhrī dit : Ubayy ibn Kaʿb dit : ils arrivèrent auprès du Messager d''Allah ﷺ, qui était sur la chaire. Il dit : « Que ces visages réussissent ! » Il dit : « Que ton visage réussisse, ô Messager d''Allah ! » Il dit : « L''avez-vous frappé par surprise ? » Ils dirent : « Oui. » Il dit : « Passe-moi le sabre. » Il le dégaina et dit : « Oui, voici sa nourriture, sur le tranchant du sabre. »'
+      en: 'Al-Bukhari said, with his chain, from al-Bara'', who said: the Messenger of Allah ﷺ sent to Abu Rafi'' ''Abd Allah ibn ''Atik and ''Abd Allah ibn ''Utayba, with some people. They went off and drew near the stronghold. ''Abd Allah ibn ''Atik said to them: "Stay, you, while I go and look." He said: I used a ruse to enter the stronghold. They missed a donkey of theirs and came out with a firebrand to look for it. He said: I feared that I would be recognized; I covered my head and sat as if I were relieving myself. He said: "Whoever wants to enter, let him enter before I close it." I entered, then hid in the stall of a donkey near the gate of the stronghold. They dined with Abu Rafi'' and talked until an hour of the night had gone, then they went back to their houses. When the voices were still and I heard no movement, I went out. He said: I had seen where the gatekeeper put the key of the stronghold, in a niche. I took it and opened the gate of the stronghold with it. He said: I said to myself: if the people become aware of me, I will go off at my ease. Then I went to the doors of their houses and closed them upon them from outside, then I went up to Abu Rafi'' by a ladder. The room was dark, its lamp put out, and I did not know where the man was. I said: "O Abu Rafi''!" He said: "Who is this?" I went toward the voice and struck him; he shouted, and it was of no use.
+
+
+        He said: then I came to him as if to help him and said: "What is the matter with you, O Abu Rafi''?", changing my voice. He said: "Shall I not amaze you? Woe to your mother! A man came in to me and struck me with the sword." He said: I went to him again and struck him another time, and it was of no use. He shouted, and his people rose. Then I came, changing my voice in the manner of one who helps: he was lying on his back. I put the sword in his belly, then leaned on it until I heard the sound of the bone. Then I went out, bewildered, and came to the ladder, wanting to go down; I fell from it, and my foot was dislocated. I bound it, then came to my companions hopping and said: "Go and give the good news to the Messenger of Allah ﷺ; as for me, I will not move until I hear the announcer of death." When it was the face of the morning, the announcer of death went up and said: "I announce the death of Abu Rafi''." He said: I rose and walked with nothing wrong with me, and I overtook my companions before they came to the Messenger of Allah ﷺ, and I gave him the good news. Al-Bukhari is alone in reporting it in these accounts among the authors of the six books.
+
+
+        Then he said: az-Zuhri said: Ubayy ibn Ka''b said: they came to the Messenger of Allah ﷺ while he was on the pulpit. He said: "May these faces succeed!" He said: "May your face succeed, O Messenger of Allah!" He said: "Did you strike him by surprise?" They said: "Yes." He said: "Hand me the sword." He drew it and said: "Yes, this is his food, on the edge of the sword."'
+      id: 'Al-Bukhari berkata, dengan sanadnya, dari al-Bara'', yang berkata: Rasulullah ﷺ mengutus kepada Abu Rafi'' ''Abdullah bin ''Atik dan ''Abdullah bin ''Utaibah, bersama beberapa orang. Mereka pergi hingga mendekati benteng. ''Abdullah bin ''Atik berkata kepada mereka: "Tinggallah kalian, sampai aku pergi dan melihat." Ia berkata: aku bersiasat untuk masuk ke benteng. Mereka kehilangan seekor keledai dan keluar dengan obor mencarinya. Ia berkata: aku takut dikenali; aku menutup kepalaku dan duduk seakan sedang buang hajat. Ia berkata: "Siapa yang ingin masuk, masuklah sebelum aku menutupnya." Aku masuk, kemudian bersembunyi di kandang keledai dekat pintu benteng. Mereka makan malam di tempat Abu Rafi'' dan berbincang hingga berlalu satu saat dari malam, kemudian mereka kembali ke rumah masing-masing. Ketika suara-suara telah reda dan aku tidak mendengar gerakan, aku keluar. Ia berkata: aku telah melihat di mana penjaga pintu meletakkan kunci benteng, di sebuah ceruk. Aku mengambilnya dan membuka pintu benteng dengannya. Ia berkata: aku berkata dalam hati: jika orang-orang mengetahui keberadaanku, aku akan pergi dengan tenang. Kemudian aku menuju pintu-pintu rumah mereka dan menguncinya atas mereka dari luar, kemudian naik kepada Abu Rafi'' dengan tangga. Ternyata ruangan itu gelap, pelitanya telah padam, dan aku tidak tahu di mana orang itu. Aku berkata: "Wahai Abu Rafi''!" Ia berkata: "Siapa ini?" Aku menuju suara itu dan memukulnya; ia berteriak, dan itu tidak berguna.
+
+
+        Ia berkata: kemudian aku mendatanginya seakan hendak menolongnya dan berkata: "Ada apa denganmu, wahai Abu Rafi''?", dengan mengubah suaraku. Ia berkata: "Tidakkah aku membuatmu heran? Celaka ibumu! Seorang laki-laki masuk kepadaku dan memukulku dengan pedang." Ia berkata: aku menuju kepadanya lagi dan memukulnya sekali lagi, dan itu tidak berguna. Ia berteriak, dan keluarganya bangun. Kemudian aku datang dengan mengubah suaraku seperti orang yang menolong: ternyata ia terlentang. Aku menaruh pedang di perutnya, kemudian bertumpu di atasnya hingga mendengar suara tulang. Kemudian aku keluar dalam keadaan gugup hingga sampai ke tangga, ingin turun; aku jatuh darinya, dan kakiku terkilir lepas. Aku membalutnya, kemudian mendatangi teman-temanku dengan melompat-lompat dan berkata: "Pergilah dan sampaikan kabar gembira kepada Rasulullah ﷺ; adapun aku, aku tidak akan beranjak sebelum mendengar pengabar kematian." Ketika menjelang subuh, pengabar kematian naik dan berkata: "Aku mengabarkan kematian Abu Rafi''." Ia berkata: aku bangkit berjalan tanpa sakit apa pun, dan aku menyusul teman-temanku sebelum mereka sampai kepada Rasulullah ﷺ, dan aku menyampaikan kabar gembira kepadanya. Al-Bukhari sendirian meriwayatkannya dengan redaksi-redaksi ini di antara penulis enam kitab.
+
+
+        Kemudian ia berkata: az-Zuhri berkata: Ubay bin Ka''b berkata: mereka datang kepada Rasulullah ﷺ ketika beliau di atas mimbar. Beliau berkata: "Beruntunglah wajah-wajah ini!" Ia berkata: "Beruntunglah wajahmu, wahai Rasulullah!" Beliau berkata: "Apakah kalian menyergapnya?" Mereka berkata: "Ya." Beliau berkata: "Berikan pedang itu kepadaku." Beliau menghunusnya dan berkata: "Ya, ini makanannya, di mata pedang."'
+  - kind: chain
+    folded: true
+    page: 139
+    quran_refs: []
+    text_ar: قلت يحتمل أن عبد الله بن عتيك لما سقط من تلك الدرجة انفكت قدمه وانكسرت ساقه ووثبت رجله فلما عصبها استكن ما به لما هو فيه من الأمر الباهر ولما أراد المشي أعين على ذلك لما هو فيه من الجهاد النافع ثم لما وصل الى رسول الله ﷺ واستقرت نفسه ثاوره الوجع في رجله فلما بسط رجله ومسح رسول الله ﷺ ذهب ما كان بها من بأس في الماضي ولم يبق بها وجع يتوقع حصوله في المستقبل جمعا بين هذه الرواية والتي تقدمت والله أعلم. هذا وقد ذكر موسى بن عقبة في مغازيه مثل سياق محمد بن إسحاق وسمى الجماعة الذين ذهبوا اليه كما ذكره ابن إسحاق وإبراهيم وأبو عبيد
+    text:
+      fr: 'Je dis : il se peut que ʿAbd Allāh ibn ʿAtīk, quand il tomba de cet escalier, ait eu le pied démis, la jambe cassée et le pied foulé. Quand il l''eut bandé, son mal s''apaisa, à cause de l''affaire éclatante où il était ; quand il voulut marcher, il y fut aidé, à cause du combat utile où il était. Puis, quand il arriva auprès du Messager d''Allah ﷺ et que son âme se calma, la douleur se réveilla dans son pied. Quand il étendit son pied et que le Messager d''Allah ﷺ y passa la main, ce qu''il y avait de mal dans le passé s''en alla, et il n''y resta aucune douleur à attendre pour l''avenir. Ainsi l''on concilie cette version et la précédente, et Allah sait mieux. Mūsā ibn ʿUqba a mentionné dans ses Maghāzī un récit pareil à celui de Muḥammad ibn Isḥāq et a nommé le groupe de ceux qui allèrent à lui, comme l''ont mentionné Ibn Isḥāq, Ibrāhīm et Abū ʿUbayd.'
+      en: 'I say: it may be that ''Abd Allah ibn ''Atik, when he fell from that stairway, had his foot dislocated, his leg broken and his foot sprained. When he had bound it, what was in him was stilled, because of the dazzling matter he was engaged in; when he wanted to walk, he was helped to it, because of the useful striving he was engaged in. Then, when he reached the Messenger of Allah ﷺ and his soul settled, the pain rose up in his foot. When he stretched out his foot and the Messenger of Allah ﷺ passed his hand over it, what harm had been in it in the past went away, and there remained in it no pain to be expected in the future. Thus this version is reconciled with the one that preceded, and Allah knows best. Musa ibn ''Uqba mentioned in his Maghazi an account like that of Muhammad ibn Ishaq and named the group of those who went to him, as Ibn Ishaq, Ibrahim and Abu ''Ubayd mentioned.'
+      id: 'Aku berkata: mungkin ''Abdullah bin ''Atik, ketika jatuh dari tangga itu, telapak kakinya lepas, betisnya patah, dan kakinya terkilir. Ketika ia telah membalutnya, tenanglah apa yang ada padanya karena perkara gemilang yang sedang ia jalani; dan ketika ia hendak berjalan, ia ditolong untuk itu karena jihad yang bermanfaat yang sedang ia jalani. Kemudian ketika ia sampai kepada Rasulullah ﷺ dan jiwanya tenang, rasa sakit bangkit di kakinya. Ketika ia menjulurkan kakinya dan Rasulullah ﷺ mengusapnya, hilanglah penyakit yang ada padanya di masa lalu, dan tidak tersisa rasa sakit yang dikhawatirkan muncul di masa depan. Dengan demikian riwayat ini dipadukan dengan yang telah lalu, dan Allah lebih mengetahui. Musa bin ''Uqbah menyebutkan dalam Maghazi-nya seperti kisah Muhammad bin Ishaq dan menyebut nama kelompok yang pergi kepadanya, sebagaimana disebutkan Ibnu Ishaq, Ibrahim, dan Abu ''Ubaid.'
+  quiz:
+  - block: 1
+    question:
+      ar: أين كان حصن أبي رافع في رواية البراء؟
+      fr: Dans la version d'al-Barāʾ, où était la forteresse d'Abū Rāfiʿ ?
+      en: In al-Bara's version, where was Abu Rafi's stronghold?
+      id: Dalam riwayat al-Bara', di mana benteng Abu Rafi'?
+    options:
+      ar:
+      - بأرض الحجاز
+      - بالشام
+      - باليمن
+      - بنجد
+      fr:
+      - Sur la terre du Ḥijāz
+      - Au Shām
+      - Au Yémen
+      - Au Najd
+      en:
+      - In the land of the Hijaz
+      - In Sham
+      - In Yemen
+      - In Najd
+      id:
+      - Di tanah Hijaz
+      - Di Syam
+      - Di Yaman
+      - Di Najd
+  - block: 1
+    question:
+      ar: ماذا أصاب عبد الله بن عتيك وهو ينزل؟
+      fr: Qu'arriva-t-il à ʿAbd Allāh ibn ʿAtīk en descendant ?
+      en: What happened to 'Abd Allah ibn 'Atik on the way down?
+      id: Apa yang menimpa 'Abdullah bin 'Atik ketika turun?
+    options:
+      ar:
+      - انكسرت ساقه
+      - فقد سيفه
+      - أصابه سهم
+      - ضل الطريق
+      fr:
+      - Sa jambe se cassa
+      - Il perdit son sabre
+      - Une flèche l'atteignit
+      - Il s'égara
+      en:
+      - His leg broke
+      - He lost his sword
+      - An arrow hit him
+      - He lost his way
+      id:
+      - Betisnya patah
+      - Ia kehilangan pedangnya
+      - Ia terkena panah
+      - Ia tersesat
+  - block: 1
+    question:
+      ar: ماذا فعل النبي ﷺ برجله؟
+      fr: Que fit le Prophète ﷺ de sa jambe ?
+      en: What did the Prophet ﷺ do with his leg?
+      id: Apa yang dilakukan Nabi ﷺ pada kakinya?
+    options:
+      ar:
+      - مسحها فكأنه لم يشتكها قط
+      - كواها بالنار
+      - ربطها بحبل
+      - أرسله إلى طبيب
+      fr:
+      - Il passa la main dessus, et ce fut comme s'il n'en avait jamais souffert
+      - Il la cautérisa
+      - Il l'attacha avec une corde
+      - Il l'envoya chez un médecin
+      en:
+      - He passed his hand over it, and it was as if he had never suffered from it
+      - He cauterized it
+      - He tied it with a rope
+      - He sent him to a physician
+      id:
+      - Mengusapnya, dan seakan ia tidak pernah sakit
+      - Membakarnya dengan api
+      - Mengikatnya dengan tali
+      - Mengirimnya ke tabib
+- id: abirafi.03
+  title:
+    ar: عبد الله بن أنيس والعصا
+    fr: ʿAbd Allāh ibn Unays et le bâton
+    en: '''Abd Allah ibn Unays and the staff'
+    id: '''Abdullah bin Unais dan tongkat'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 140
+    quran_refs: []
+    text_ar: '§مقتل خالد بن سفيان بن نبيح الهذلي§ ذكره الحافظ البيهقي في الدلائل تلو مقتل أبى رافع. قال الامام أحمد حدّثنا يعقوب حدثنا أبى عن ابن إسحاق حدثني محمد بن جعفر بن الزبير عن ابن عبد الله بن أنيس عن أبيه قال: دعاني رسول الله ﷺ فقال: انه قد بلغني ان خالد بن سفيان بن نبيح الهذلي يجمع لي الناس ليغزونى وهو بعرنة فائته فأقتله. قال قلت يا رسول الله انعته لي حتى أعرفه. قال إذا رأيته وجدت له قشعريرة قال فخرجت متوشحا سيفي حتى وقعت عليه وهو بعرنة مع عن يرتاد لهن منزلا وحين كان وقت العصر فلما رأيته وجدت ما وصف لي رسول الله ﷺ من القشعريرة فأقبلت نحوه وخشيت أن يكون بيني وبينه مجاولة تشغلني عن الصلاة فصليت وأنا أمشى نحوه أومئ برأسى للركوع والسجود فلما انتهيت اليه قال: من الرجل؟ قلت رجل من العرب سمع بك وبجمعك لهذا الرجل فجاءك لذلك. قال أجل انا في ذلك قال فمشيت معه شيئا حتى إذا أمكننى حملت عليه السيف حتى قتلته ثم خرجت وتركت ظعائنه مكبات عليه فلما قدمت على رسول الله ﷺ فرآني قال أفلح الوجه قال قلت قتلته يا رسول الله قال صدقت قال ثم قام معى رسول الله ﷺ فدخل في بيته فأعطانى عصا فقال: أمسك هذه عندك يا عبد الله بن أنيس. قال فخرجت بها على الناس فقالوا ما هذه العصا؟ قال قلت أعطانيها رسول الله ﷺ وأمرنى أن أمسكها قالوا أولا ترجع الى رسول الله ﷺ فتسأله عن ذلك. قال فرجعت الى رسول الله ﷺ فقلت يا رسول الله لم أعطيتنى هذه العصا؟ قال آية بيني وبينك يوم القيامة ان أقل الناس المنحصرون يومئذ. قال فقرنها عبد الله بسيفه فلم تزل معه حتى إذا مات أمر بها فضمت في كفنه ثم دفنا جميعا'
+    text:
+      fr: '§La mort de Khālid ibn Sufyān ibn Nubayḥ al-Hudhalī§
+
+
+        Le Ḥāfiẓ al-Bayhaqī l''a mentionnée dans les Dalāʾil à la suite de la mort d''Abū Rāfiʿ. L''imam Aḥmad dit, avec sa chaîne, de ʿAbd Allāh ibn Unays, qui dit : le Messager d''Allah ﷺ m''appela et dit : « Il m''est parvenu que Khālid ibn Sufyān ibn Nubayḥ al-Hudhalī rassemble les gens contre moi pour m''attaquer. Il est à ʿUrana ; va à lui et tue-le. » Il dit : je dis : « Ô Messager d''Allah, décris-le-moi, que je le reconnaisse. » Il dit : « Quand tu le verras, tu ressentiras à son sujet un frisson. »
+
+
+        Il dit : je sortis, ceint de mon sabre, jusqu''à tomber sur lui, à ʿUrana, avec des femmes en litière [le texte porte « ʿan », lire : ẓuʿun] pour qui il cherchait un campement, alors que c''était l''heure du ʿaṣr. Quand je le vis, je ressentis ce que le Messager d''Allah ﷺ m''avait décrit de frisson. J''avançai vers lui et craignis qu''il n''y eût entre lui et moi une lutte qui me détournât de la prière ; je priai donc en marchant vers lui, indiquant de la tête l''inclinaison et la prosternation. Quand j''arrivai à lui, il dit : « Qui est l''homme ? » Je dis : « Un homme des Arabes qui a entendu parler de toi et de ton rassemblement contre cet homme, et qui est venu à toi pour cela. » Il dit : « Oui, je m''y emploie. » Il dit : je marchai un peu avec lui, puis, quand il me fut accessible, je chargeai sur lui avec le sabre jusqu''à le tuer. Puis je sortis et laissai ses femmes penchées sur lui.
+
+
+        Quand j''arrivai auprès du Messager d''Allah ﷺ et qu''il me vit, il dit : « Que ce visage réussisse ! » Je dis : « Je l''ai tué, ô Messager d''Allah. » Il dit : « Tu dis vrai. » Il dit : puis le Messager d''Allah ﷺ se leva avec moi, entra dans sa maison, me donna un bâton et dit : « Garde ceci auprès de toi, ô ʿAbd Allāh ibn Unays. » Il dit : je sortis avec lui vers les gens. Ils dirent : « Qu''est-ce que ce bâton ? » Je dis : « Le Messager d''Allah ﷺ me l''a donné et m''a ordonné de le garder. » Ils dirent : « Ne retournes-tu pas au Messager d''Allah ﷺ pour l''interroger là-dessus ? » Il dit : je retournai au Messager d''Allah ﷺ et dis : « Ô Messager d''Allah, pourquoi m''as-tu donné ce bâton ? » Il dit : « Un signe entre toi et moi le Jour de la résurrection ; les gens les moins nombreux, ce jour-là, seront ceux qui s''appuient sur un bâton [le texte porte « al-munḥaṣirūn », lire : al-mutakhaṣṣirūn]. » Il dit : ʿAbd Allāh l''attacha à son sabre, et il ne cessa d''être avec lui jusqu''à sa mort ; il ordonna alors qu''on le mît dans son linceul, puis ils furent enterrés ensemble.'
+      en: '§The killing of Khalid ibn Sufyan ibn Nubayh al-Hudhali§
+
+
+        The Hafiz al-Bayhaqi mentioned it in the Dala''il following the killing of Abu Rafi''. Imam Ahmad said, with his chain, from ''Abd Allah ibn Unays, who said: the Messenger of Allah ﷺ called me and said: "It has reached me that Khalid ibn Sufyan ibn Nubayh al-Hudhali is gathering the people against me to attack me. He is at ''Urana; go to him and kill him." He said: I said: "O Messenger of Allah, describe him to me, so that I may know him." He said: "When you see him, you will feel a shiver at him."
+
+
+        He said: I went out girt with my sword until I came upon him at ''Urana, with women in litters [the text has "''an", read: zu''un] for whom he was seeking a halting place, when it was the time of ''asr. When I saw him, I felt what the Messenger of Allah ﷺ had described to me of the shiver. I went toward him and feared that there would be between me and him a struggle that would distract me from the prayer; so I prayed while walking toward him, indicating with my head the bowing and the prostration. When I reached him, he said: "Who is the man?" I said: "A man of the Arabs who heard of you and of your gathering against this man, and who has come to you for that." He said: "Yes, I am about that." He said: I walked with him a little, then, when he was within my reach, I attacked him with the sword until I killed him. Then I went out and left his women bent over him.
+
+
+        When I came to the Messenger of Allah ﷺ and he saw me, he said: "May this face succeed!" I said: "I have killed him, O Messenger of Allah." He said: "You speak the truth." He said: then the Messenger of Allah ﷺ rose with me, entered his house, gave me a staff and said: "Keep this with you, O ''Abd Allah ibn Unays." He said: I went out with it to the people. They said: "What is this staff?" I said: "The Messenger of Allah ﷺ gave it to me and ordered me to keep it." They said: "Will you not go back to the Messenger of Allah ﷺ and ask him about that?" He said: I went back to the Messenger of Allah ﷺ and said: "O Messenger of Allah, why did you give me this staff?" He said: "A sign between me and you on the Day of Resurrection; the fewest of people on that day will be those who lean on a staff [the text has "al-munhasirun", read: al-mutakhassirun]." He said: ''Abd Allah fastened it to his sword, and it did not cease to be with him until he died; he then ordered that it be put in his shroud, then they were buried together.'
+      id: '§Terbunuhnya Khalid bin Sufyan bin Nubaih al-Hudzali§
+
+
+        Al-Hafizh al-Baihaqi menyebutkannya dalam ad-Dala''il setelah terbunuhnya Abu Rafi''. Imam Ahmad berkata, dengan sanadnya, dari ''Abdullah bin Unais, yang berkata: Rasulullah ﷺ memanggilku dan berkata: "Telah sampai kepadaku bahwa Khalid bin Sufyan bin Nubaih al-Hudzali mengumpulkan orang-orang terhadapku untuk menyerangku. Ia berada di ''Uranah; datangilah ia dan bunuhlah." Ia berkata: aku berkata: "Wahai Rasulullah, gambarkanlah ia kepadaku agar aku mengenalinya." Beliau berkata: "Apabila engkau melihatnya, engkau akan merasakan gigil karenanya."
+
+
+        Ia berkata: aku keluar menyandang pedangku hingga menjumpainya di ''Uranah, bersama perempuan-perempuan dalam tandu [teks memuat "''an", baca: zhu''un] yang ia carikan tempat singgah, dan saat itu waktu ashar. Ketika melihatnya, aku merasakan gigil yang digambarkan Rasulullah ﷺ kepadaku. Aku menuju kepadanya dan khawatir terjadi antara aku dan dia pergumulan yang menyibukkanku dari shalat; maka aku shalat sambil berjalan ke arahnya, berisyarat dengan kepalaku untuk rukuk dan sujud. Ketika aku sampai kepadanya, ia berkata: "Siapa orang ini?" Aku berkata: "Seorang laki-laki Arab yang mendengar tentangmu dan himpunanmu terhadap orang ini, lalu datang kepadamu untuk itu." Ia berkata: "Ya, aku sedang mengurusnya." Ia berkata: aku berjalan sedikit bersamanya, hingga ketika ia dapat kujangkau, aku menyerangnya dengan pedang hingga membunuhnya. Kemudian aku keluar dan meninggalkan perempuan-perempuannya tertelungkup di atasnya.
+
+
+        Ketika aku datang kepada Rasulullah ﷺ dan beliau melihatku, beliau berkata: "Beruntunglah wajah ini!" Aku berkata: "Aku telah membunuhnya, wahai Rasulullah." Beliau berkata: "Engkau benar." Ia berkata: kemudian Rasulullah ﷺ bangkit bersamaku, masuk ke rumahnya, memberiku sebuah tongkat dan berkata: "Simpanlah ini padamu, wahai ''Abdullah bin Unais." Ia berkata: aku keluar dengannya kepada orang-orang. Mereka berkata: "Tongkat apa ini?" Aku berkata: "Rasulullah ﷺ memberikannya kepadaku dan memerintahkanku menyimpannya." Mereka berkata: "Tidakkah engkau kembali kepada Rasulullah ﷺ dan menanyakannya?" Ia berkata: aku kembali kepada Rasulullah ﷺ dan berkata: "Wahai Rasulullah, mengapa engkau memberiku tongkat ini?" Beliau berkata: "Tanda antara aku dan engkau pada hari kiamat; orang yang paling sedikit pada hari itu adalah mereka yang bertelekan pada tongkat [teks memuat "al-munhashirun", baca: al-mutakhashshirun]." Ia berkata: ''Abdullah mengikatnya pada pedangnya, dan tongkat itu terus bersamanya hingga ia wafat; ia memerintahkan agar tongkat itu dimasukkan ke dalam kafannya, kemudian keduanya dikuburkan bersama.'
+  - kind: chain
+    folded: true
+    page: 140
+    quran_refs: []
+    text_ar: ثم رواه الامام احمد عن يحيى بن آدم عن عبد الله بن إدريس عن محمد ابن إسحاق عن محمد بن جعفر بن الزبير عن بعض ولد عبد الله بن أنيس - أو قال عن عبد الله بن عبد الله بن أنيس - عن عبد الله بن أنيس فذكر نحوه. وهكذا رواه أبو داود عن أبى معمر عن عبد الوارث عن محمد بن إسحاق عن محمد بن جعفر عن عبد الله بن أنيس عن أبيه فذكر نحوه ورواه الحافظ البيهقي من طريق محمد بن سلمة عن محمد بن إسحاق عن محمد بن جعفر بن الزبير عن عبد الله بن عبد الله بن أنيس عن أبيه فذكره. وقد ذكر قصة عروة بن الزبير وموسى بن عقبة في مغازيهما مرسلة فالله أعلم.
+    text:
+      fr: Puis l'imam Aḥmad l'a rapporté, avec sa chaîne, de l'un des enfants de ʿAbd Allāh ibn Unays, ou, a-t-il dit, de ʿAbd Allāh ibn ʿAbd Allāh ibn Unays, de ʿAbd Allāh ibn Unays, et l'a mentionné de façon semblable. Ainsi l'a rapporté Abū Dāwūd, avec sa chaîne, de ʿAbd Allāh ibn Unays, de son père, et l'a mentionné de façon semblable. Le Ḥāfiẓ al-Bayhaqī l'a rapporté, avec sa chaîne, de ʿAbd Allāh ibn ʿAbd Allāh ibn Unays, de son père, et l'a mentionné. ʿUrwa ibn az-Zubayr et Mūsā ibn ʿUqba ont mentionné son histoire dans leurs Maghāzī, sans mention du Compagnon, et Allah sait mieux.
+      en: Then Imam Ahmad reported it, with his chain, from one of the children of 'Abd Allah ibn Unays, or, he said, from 'Abd Allah ibn 'Abd Allah ibn Unays, from 'Abd Allah ibn Unays, and mentioned the like of it. So Abu Dawud reported it, with his chain, from 'Abd Allah ibn Unays, from his father, and mentioned the like of it. The Hafiz al-Bayhaqi reported it, with his chain, from 'Abd Allah ibn 'Abd Allah ibn Unays, from his father, and mentioned it. 'Urwa ibn az-Zubayr and Musa ibn 'Uqba mentioned his story in their Maghazi, without mention of the Companion, and Allah knows best.
+      id: Kemudian Imam Ahmad meriwayatkannya, dengan sanadnya, dari salah seorang anak 'Abdullah bin Unais, atau ia berkata, dari 'Abdullah bin 'Abdullah bin Unais, dari 'Abdullah bin Unais, dan menyebutkan yang serupa. Demikian diriwayatkan Abu Dawud, dengan sanadnya, dari 'Abdullah bin Unais, dari ayahnya, dan menyebutkan yang serupa. Al-Hafizh al-Baihaqi meriwayatkannya, dengan sanadnya, dari 'Abdullah bin 'Abdullah bin Unais, dari ayahnya, dan menyebutkannya. 'Urwah bin az-Zubair dan Musa bin 'Uqbah menyebutkan kisahnya dalam Maghazi keduanya tanpa menyebut Sahabat, dan Allah lebih mengetahui.
+  - kind: text
+    folded: false
+    page: 141
+    quran_refs: []
+    text_ar: 'قال ابن هشام وقال عبد الله بن أنيس في قتله خالد بن سفيان: تركت ابن ثور كالحوار وحوله / نوائح تفري كل جيب معدد تناولته والظعن خلفي وخلفه / بأبيض من ماء الحديد المهند عجوم لهام الدارعين كأنه / شهاب غضى من ملهب متوقد أقول له والسيف يعجم رأسه / أنا ابن أنيس فارس غير قعدد أنا ابن الّذي لم ينزل الدهر قدره / رحيب فناء الدار غير مزند وقلت له خذها بضربة ماجد / خفيف على دين النبي محمد وكنت إذا همّ النبي بكافر / سبقت اليه باللسان وباليد'
+    text:
+      fr: 'Ibn Hishām dit : et ʿAbd Allāh ibn Unays dit au sujet du fait qu''il avait tué Khālid ibn Sufyān :
+
+
+        J''ai laissé Ibn Thawr comme un chamelon, et autour de lui / des pleureuses qui fendaient tout col déchiré [le texte porte « muʿaddad », lire : muqaddad].
+
+
+        Je l''ai atteint, les femmes en litière derrière moi et derrière lui, / d''une lame blanche, de l''eau du fer indien,
+
+
+        qui mord les têtes des hommes en cuirasse, comme si elle était / la flamme d''un bois de ghaḍā ardent, embrasé.
+
+
+        Je lui dis, tandis que le sabre lui mord la tête : / je suis le fils d''Unays, un cavalier qui n''est pas lâche ;
+
+
+        je suis le fils de celui dont le temps n''a pas descendu la marmite, / à la large cour de demeure, sans avarice.
+
+
+        Et je lui dis : prends-la, d''un coup d''homme glorieux, / prompt pour la religion du Prophète Muḥammad.
+
+
+        Et quand le Prophète visait un mécréant, / je le devançais vers lui, par la langue et par la main.'
+      en: 'Ibn Hisham said: and ''Abd Allah ibn Unays said about his killing of Khalid ibn Sufyan:
+
+
+        I left Ibn Thawr like a camel calf, and around him / wailing women who rent every torn collar [the text has "mu''addad", read: muqaddad].
+
+
+        I reached him, the women in litters behind me and behind him, / with a white blade, of the water of Indian iron,
+
+
+        that bites the heads of the mailed men, as if it were / the flame of a blazing, kindled ghada wood.
+
+
+        I say to him, while the sword bites his head: / I am the son of Unays, a horseman, no coward;
+
+
+        I am the son of the one whose pot time has not taken down, / with a wide courtyard, not miserly.
+
+
+        And I said to him: take it, with the stroke of a glorious man, / swift for the religion of the Prophet Muhammad.
+
+
+        And when the Prophet aimed at a disbeliever, / I went before to him, with the tongue and with the hand.'
+      id: 'Ibnu Hisyam berkata: dan ''Abdullah bin Unais berkata tentang ia membunuh Khalid bin Sufyan:
+
+
+        Aku meninggalkan Ibnu Tsaur seperti anak unta, dan di sekelilingnya / perempuan-perempuan peratap yang merobek setiap kerah yang terbelah [teks memuat "mu''addad", baca: muqaddad].
+
+
+        Aku menjangkaunya, para perempuan bertandu di belakangku dan di belakangnya, / dengan pedang putih dari air besi India,
+
+
+        yang menggigit kepala orang-orang berbaju zirah, seakan ia / nyala kayu ghadha yang membara dan berkobar.
+
+
+        Aku berkata kepadanya ketika pedang menggigit kepalanya: / aku putra Unais, penunggang kuda yang bukan pengecut;
+
+
+        aku putra orang yang periuknya tidak diturunkan oleh zaman, / yang luas halaman rumahnya, tidak kikir.
+
+
+        Dan aku berkata kepadanya: terimalah, dengan pukulan orang yang mulia, / yang cepat demi agama Nabi Muhammad.
+
+
+        Dan apabila Nabi berniat terhadap seorang kafir, / aku mendahului menuju kepadanya, dengan lisan dan tangan.'
+  - kind: chain
+    folded: true
+    page: 141
+    quran_refs: []
+    text_ar: قلت عبد الله بن أنيس بن حرام أبو يحيى الجهنيّ صحابى مشهور كبير القدر كان فيمن شهد العقبة وشهد أحدا والخندق وما بعد ذلك وتأخر موته بالشام الى سنة ثمانين على المشهور وقيل توفى سنة أربع وخمسين والله أعلم. وقد فرق على بن الزبير وخليفة بن خياط بينه وبين عبد الله بن أنيس ابى عيسى الأنصاري الّذي روى عن النبي ﷺ أنه دعا يوم أحد باداوة فيها ماء فحل فمها وشرب منها كما رواه أبو داود والترمذي من طريق عبد الله العمرى عن عيسى بن عبد الله بن أنيس عن أبيه ثم قال الترمذي وليس اسناده يصح وعبد الله العمرى ضعيف من قبل حفظه
+    text:
+      fr: 'Je dis : ʿAbd Allāh ibn Unays ibn Ḥarām, Abū Yaḥyā al-Juhanī, est un Compagnon connu, de grande valeur. Il fut parmi ceux qui assistèrent à al-ʿAqaba, et il assista à Uḥud, au Fossé et à ce qui suivit. Sa mort tarda, au Shām, jusqu''à l''an quatre-vingts, selon l''avis le plus connu ; et l''on dit : il mourut en l''an cinquante-quatre, et Allah sait mieux. ʿAlī ibn az-Zubayr et Khalīfa ibn Khayyāṭ l''ont distingué de ʿAbd Allāh ibn Unays Abū ʿĪsā al-Anṣārī, qui a rapporté du Prophète ﷺ que, le jour d''Uḥud, il demanda une outre contenant de l''eau, en délia l''embouchure et en but, comme l''ont rapporté Abū Dāwūd et at-Tirmidhī, par la voie de ʿAbd Allāh al-ʿUmarī, de ʿĪsā ibn ʿAbd Allāh ibn Unays, de son père. Puis at-Tirmidhī dit : sa chaîne n''est pas authentique, et ʿAbd Allāh al-ʿUmarī est faible du côté de sa mémoire.'
+      en: 'I say: ''Abd Allah ibn Unays ibn Haram, Abu Yahya al-Juhani, is a well-known Companion of great worth. He was among those who were present at al-''Aqaba, and he was present at Uhud, the Trench and what came after that. His death was delayed, in Sham, until the year eighty, according to the well-known view; and it is said: he died in the year fifty-four, and Allah knows best. ''Ali ibn az-Zubayr and Khalifa ibn Khayyat distinguished him from ''Abd Allah ibn Unays Abu ''Isa al-Ansari, who reported from the Prophet ﷺ that on the day of Uhud he called for a waterskin with water in it, undid its mouth and drank from it, as Abu Dawud and at-Tirmidhi reported by way of ''Abd Allah al-''Umari, from ''Isa ibn ''Abd Allah ibn Unays, from his father. Then at-Tirmidhi said: its chain is not authentic, and ''Abd Allah al-''Umari is weak on account of his memory.'
+      id: 'Aku berkata: ''Abdullah bin Unais bin Haram, Abu Yahya al-Juhani, adalah seorang Sahabat yang terkenal dan besar kedudukannya. Ia termasuk orang yang menghadiri al-''Aqabah, dan ia menghadiri Uhud, Khandaq, dan apa yang sesudahnya. Wafatnya tertunda, di Syam, hingga tahun delapan puluh menurut pendapat yang terkenal; dan dikatakan: ia wafat pada tahun lima puluh empat, dan Allah lebih mengetahui. ''Ali bin az-Zubair dan Khalifah bin Khayyath membedakannya dari ''Abdullah bin Unais Abu ''Isa al-Anshari, yang meriwayatkan dari Nabi ﷺ bahwa pada hari Uhud beliau meminta sebuah kantong kulit berisi air, membuka ikatan mulutnya, dan minum darinya, sebagaimana diriwayatkan Abu Dawud dan at-Tirmidzi melalui jalan ''Abdullah al-''Umari, dari ''Isa bin ''Abdullah bin Unais, dari ayahnya. Kemudian at-Tirmidzi berkata: sanadnya tidak sahih, dan ''Abdullah al-''Umari lemah dari segi hafalannya.'
+  quiz:
+  - block: 0
+    question:
+      ar: ما العلامة التي وصفها النبي ﷺ لعبد الله بن أنيس؟
+      fr: Quel signe le Prophète ﷺ décrivit-il à ʿAbd Allāh ibn Unays ?
+      en: What sign did the Prophet ﷺ describe to 'Abd Allah ibn Unays?
+      id: Tanda apa yang digambarkan Nabi ﷺ kepada 'Abdullah bin Unais?
+    options:
+      ar:
+      - أنه يجد له قشعريرة
+      - أن عمامته حمراء
+      - أن على وجهه جرحا
+      - أنه يركب فرسا أبيض
+      fr:
+      - Qu'il ressentirait un frisson
+      - Que son turban était rouge
+      - Qu'il avait une cicatrice au visage
+      - Qu'il montait un cheval blanc
+      en:
+      - That he would feel a shiver
+      - That his turban was red
+      - That he had a scar on his face
+      - That he rode a white horse
+      id:
+      - Bahwa ia akan merasakan gigil
+      - Bahwa serbannya merah
+      - Bahwa ada luka di wajahnya
+      - Bahwa ia menunggang kuda putih
+  - block: 0
+    question:
+      ar: كيف صلى عبد الله بن أنيس العصر؟
+      fr: Comment ʿAbd Allāh ibn Unays pria-t-il ?
+      en: How did 'Abd Allah ibn Unays pray?
+      id: Bagaimana 'Abdullah bin Unais shalat?
+    options:
+      ar:
+      - وهو يمشي يومئ برأسه
+      - جماعة مع أصحابه
+      - بعد العشاء
+      - على ظهر جمل
+      fr:
+      - En marchant, indiquant de la tête
+      - En groupe avec ses compagnons
+      - Après la nuit tombée
+      - Sur le dos d'un chameau
+      en:
+      - While walking, indicating with his head
+      - In congregation with his companions
+      - After nightfall
+      - On the back of a camel
+      id:
+      - Sambil berjalan, berisyarat dengan kepala
+      - Berjamaah dengan teman-temannya
+      - Setelah malam tiba
+      - Di atas punggung unta
+  - block: 0
+    question:
+      ar: لماذا أعطاه النبي ﷺ العصا؟
+      fr: Pourquoi le Prophète ﷺ lui donna-t-il le bâton ?
+      en: Why did the Prophet ﷺ give him the staff?
+      id: Mengapa Nabi ﷺ memberinya tongkat?
+    options:
+      ar:
+      - آية بينهما يوم القيامة
+      - ليسوق بها الغنم
+      - ليبيعها
+      - ليحارب بها
+      fr:
+      - Comme signe entre eux le Jour de la résurrection
+      - Pour mener ses moutons
+      - Pour le vendre
+      - Pour combattre avec
+      en:
+      - As a sign between them on the Day of Resurrection
+      - To drive his sheep
+      - To sell it
+      - To fight with it
+      id:
+      - Sebagai tanda antara keduanya pada hari kiamat
+      - Untuk menggiring kambing
+      - Untuk dijual
+      - Untuk berperang

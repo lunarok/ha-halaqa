@@ -4,4 +4,5 @@ import "./hifz-card";
 import "./hadith-card";
 import "./fiqh-card";
 import "./anbiya-card";
+import "./sira-card";
 import "./validation-card";

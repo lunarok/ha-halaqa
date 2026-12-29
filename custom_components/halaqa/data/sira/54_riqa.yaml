@@ -1,0 +1,836 @@
+format: halaqa-sira/1
+chapter:
+  id: riqa
+  order: 54
+  title:
+    ar: غزوة بني لحيان وذات الرقاع
+    fr: Les Banū Liḥyān et Dhāt ar-Riqāʿ
+    en: The Banu Lihyan and Dhat ar-Riqa'
+    id: Bani Lihyan dan Dzatur Riqa'
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 4, p. 81-87, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: riqa.01
+  title:
+    ar: صلاة الخوف بعسفان
+    fr: La prière de la peur à ʿUsfān
+    en: The prayer of fear at 'Usfan
+    id: Shalat khauf di 'Usfan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 81
+    quran_refs: []
+    text_ar: '§غزوة بنى لحيان§ التي صلّى فيها صلاة الخوف بعسفان ذكرها البيهقي في الدلائل، وانما ذكرها ابن إسحاق فيما رأيته من طريق هشام عن زياد عنه في جمادى الاولى من سنة ثنتين من الهجرة بعد الخندق وبنى قريظة وهو أشبه مما ذكره البيهقي والله أعلم. وقال الحافظ البيهقي: أخبرنا أبو عبد الله الحافظ حدثنا أبو العباس الأصم حدثنا أحمد بن عبد الجبار وغيره قالوا: لما أصيب خبيب وأصحابه خرج رسول الله ﷺ طالبا بدمائهم ليصيب من بنى لحيان غرة، فسلك طريق الشام ليرى انه لا يريد بنى لحيان، حتى نزل بأرضهم فوجدهم قد حذروا وتمنعوا في رءوس الجبال، فقال رسول الله ﷺ: «لو انا هبطنا عسفان لرأت قريش أنا قد جئنا مكة» فخرج في مائتي راكب حتى نزل عسفان ثم بعث فارسين حتى جاءا كراع الغميم ثم انصرفا، فذكر أبو عياش الزرقيّ ان رسول الله ﷺ صلّى بعسفان صلاة الخوف.'
+    text:
+      fr: '§L''expédition des Banū Liḥyān§
+
+
+        durant laquelle il fit la prière de la peur à ʿUsfān. Al-Bayhaqī l''a mentionnée dans les Dalāʾil. Ibn Isḥāq, lui, dans ce que j''ai vu, par la voie de Hishām, de Ziyād, ne l''a mentionnée qu''en jumādā al-ūlā de l''an deux [le texte porte « thintayn », lire : sitt] de l''émigration, après le Fossé et les Banū Qurayẓa. C''est plus vraisemblable que ce qu''a mentionné al-Bayhaqī, et Allah sait mieux.
+
+
+        Le ḥāfiẓ al-Bayhaqī rapporte, avec sa chaîne : quand Khubayb et ses compagnons furent frappés, le Messager d''Allah ﷺ sortit, réclamant leur sang, pour surprendre les Banū Liḥyān. Il prit la route du Shām, pour laisser voir qu''il ne visait pas les Banū Liḥyān, jusqu''à camper dans leur terre. Il trouva qu''ils s''étaient mis en garde et retranchés aux sommets des montagnes. Le Messager d''Allah ﷺ dit : « Si nous descendions à ʿUsfān, Quraysh verrait que nous sommes venus à La Mecque. » Il sortit avec deux cents cavaliers jusqu''à camper à ʿUsfān, puis envoya deux cavaliers, qui allèrent jusqu''à Kurāʿ al-Ghamīm, puis s''en retournèrent. Abū ʿAyyāsh az-Zuraqī a mentionné que le Messager d''Allah ﷺ fit à ʿUsfān la prière de la peur.'
+      en: '§The expedition of the Banu Lihyan§
+
+
+        in which he prayed the prayer of fear at ''Usfan. Al-Bayhaqi mentioned it in the Dala''il. Ibn Ishaq, in what I have seen by the way of Hisham, from Ziyad, only mentioned it in Jumada al-Ula of the year two [the text has "thintayn", read: sitt] of the emigration, after the Trench and the Banu Qurayza. That is more likely than what al-Bayhaqi mentioned, and Allah knows best.
+
+
+        The hafiz al-Bayhaqi reported, with his chain: when Khubayb and his companions were struck, the Messenger of Allah ﷺ went out seeking their blood, to catch the Banu Lihyan off guard. He took the road to Sham, to make it seem that he was not aiming at the Banu Lihyan, until he camped in their land. He found that they had taken warning and fortified themselves on the mountain tops. The Messenger of Allah ﷺ said: "If we went down to ''Usfan, Quraysh would see that we have come to Mecca." He went out with two hundred riders until he camped at ''Usfan, then sent two horsemen, who went as far as Kura'' al-Ghamim, then turned back. Abu ''Ayyash az-Zuraqi mentioned that the Messenger of Allah ﷺ prayed the prayer of fear at ''Usfan.'
+      id: '§Perang Bani Lihyan§
+
+
+        yang di dalamnya beliau melaksanakan shalat khauf di ''Usfan. Al-Baihaqi menyebutkannya dalam ad-Dala''il. Adapun Ibnu Ishaq, menurut yang kulihat melalui jalur Hisyam dari Ziyad, hanya menyebutkannya pada Jumadal Ula tahun kedua [teks memuat "tsintain", baca: sitt] hijrah, sesudah Khandaq dan Bani Quraizhah. Itu lebih mendekati daripada yang disebutkan al-Baihaqi, dan Allah lebih mengetahui.
+
+
+        Al-Hafizh al-Baihaqi meriwayatkan, dengan sanadnya: ketika Khubaib dan teman-temannya gugur, Rasulullah ﷺ keluar menuntut darah mereka, untuk mendapati Bani Lihyan dalam keadaan lengah. Beliau menempuh jalan Syam agar terlihat bahwa beliau tidak menuju Bani Lihyan, hingga berkemah di negeri mereka. Beliau mendapati mereka telah waspada dan bertahan di puncak-puncak gunung. Rasulullah ﷺ berkata: "Seandainya kita turun ke ''Usfan, tentu Quraisy melihat bahwa kita telah datang ke Makkah." Beliau keluar dengan dua ratus penunggang hingga berkemah di ''Usfan, kemudian mengutus dua penunggang kuda yang sampai ke Kura'' al-Ghamim, lalu keduanya kembali. Abu ''Ayyasy az-Zuraqi menyebutkan bahwa Rasulullah ﷺ melaksanakan shalat khauf di ''Usfan.'
+  - kind: text
+    folded: false
+    page: 81
+    quran_refs:
+    - 4:102
+    text_ar: 'وقد قال الامام أحمد: حدثنا عبد الرزاق حدثنا الثوري عن منصور عن مجاهد عن ابن عياش قال: كنا مع رسول الله ﷺ بعسفان فاستقبلنا المشركون عليهم خالد بن الوليد وهم بيننا وبين القبلة فصلى بنا رسول الله ﷺ صلاة الظهر فقالوا: قد كانوا على حالي لو أصبنا غرتهم. ثم قالوا تأتى الآن عليهم صلاة هي أحب اليهم من أبنائهم وأنفسهم. قال فنزل جبريل بهذه الآيات بين الظهر والعصر ﴿وَإِذا كُنْتَ فِيهِمْ فَأَقَمْتَ لَهُمُ الصَّلاةَ﴾ قال فحضرت فأمرهم رسول الله ﷺ فأخذوا السلاح فصففنا خلفه صفين ثم ركع فركعنا جميعا ثم رفع فرفعنا جميعا ثم سجد بالصف الّذي يليه والآخرون قيام يحرسونهم فلما سجدوا وقاموا جلس الآخرون فسجدوا في مكانهم ثم تقدم هؤلاء الى مصاف هؤلاء وجاء هؤلاء الى مصاف هؤلاء قال ثم ركع فركعوا جميعا ثم رفع فرفعوا جميعا ثم سجد الصف الّذي يليه والآخرون قيام يحرسونهم فلما جلسوا جلس الآخرون فسجدوا ثم سلّم عليهم ثم انصرف. قال فصلاها رسول الله ﷺ مرتين مرة بأرض عسفان ومرة بأرض بنى سليم.'
+    text:
+      fr: 'L''imam Aḥmad rapporte, avec sa chaîne, d''Ibn ʿAyyāsh [lire : Abū ʿAyyāsh], qui dit : nous étions avec le Messager d''Allah ﷺ à ʿUsfān. Les polythéistes nous firent face, commandés par Khālid ibn al-Walīd, et ils étaient entre nous et la qibla. Le Messager d''Allah ﷺ dirigea pour nous la prière de midi. Ils dirent : « Ils étaient dans un état où nous aurions pu les surprendre. » Puis ils dirent : « Voici que vient pour eux une prière qu''ils aiment plus que leurs fils et qu''eux-mêmes. » Il dit : Gabriel descendit avec ces versets entre midi et l''après-midi : {Et quand tu es parmi eux et que tu établis pour eux la prière}. Il dit : l''heure de la prière vint. Le Messager d''Allah ﷺ leur donna un ordre, et ils prirent les armes. Nous nous rangeâmes derrière lui en deux rangs. Puis il s''inclina, et nous nous inclinâmes tous ; puis il se releva, et nous nous relevâmes tous. Puis il se prosterna avec le rang qui le suivait, tandis que les autres, debout, les gardaient. Quand ils se furent prosternés et relevés, les autres s''assirent et se prosternèrent à leur place. Puis ceux-ci avancèrent à la place de ceux-là, et ceux-là vinrent à la place de ceux-ci.
+
+
+        Il dit : puis il s''inclina, et ils s''inclinèrent tous ; puis il se releva, et ils se relevèrent tous. Puis le rang qui le suivait se prosterna, tandis que les autres, debout, les gardaient. Quand ils s''assirent, les autres s''assirent et se prosternèrent. Puis il prononça le salut, puis il s''en alla. Il dit : le Messager d''Allah ﷺ la fit deux fois, une fois dans la terre de ʿUsfān et une fois dans la terre des Banū Sulaym.'
+      en: 'Imam Ahmad reported, with his chain, from Ibn ''Ayyash [read: Abu ''Ayyash], who said: we were with the Messenger of Allah ﷺ at ''Usfan. The polytheists faced us, under Khalid ibn al-Walid, and they were between us and the qibla. The Messenger of Allah ﷺ led us in the noon prayer. They said: "They were in a state in which we could have caught them off guard." Then they said: "Now there comes to them a prayer dearer to them than their sons and their own selves." He said: Gabriel came down with these verses between noon and the afternoon: {And when you are among them and establish the prayer for them}. He said: its time came, and the Messenger of Allah ﷺ ordered them, and they took up arms. We lined up behind him in two rows. Then he bowed, and we all bowed; then he rose, and we all rose. Then he prostrated with the row next to him, while the others stood guarding them. When they had prostrated and stood up, the others sat down and prostrated in their place. Then these moved forward to the place of those, and those came to the place of these.
+
+
+        He said: then he bowed, and they all bowed; then he rose, and they all rose. Then the row next to him prostrated, while the others stood guarding them. When they sat, the others sat and prostrated. Then he gave the salam to them, then he left. He said: the Messenger of Allah ﷺ prayed it twice, once in the land of ''Usfan and once in the land of the Banu Sulaym.'
+      id: 'Imam Ahmad meriwayatkan, dengan sanadnya, dari Ibnu ''Ayyasy [baca: Abu ''Ayyasy], yang berkata: kami bersama Rasulullah ﷺ di ''Usfan. Kaum musyrik menghadap kami, dipimpin Khalid bin al-Walid, dan mereka berada di antara kami dan kiblat. Rasulullah ﷺ mengimami kami shalat zuhur. Mereka berkata: "Mereka tadi dalam keadaan yang kita dapat menyergap kelengahan mereka." Kemudian mereka berkata: "Sekarang akan datang kepada mereka suatu shalat yang lebih mereka cintai daripada anak-anak dan diri mereka sendiri." Ia berkata: maka Jibril turun dengan ayat-ayat ini antara zuhur dan asar: {Dan apabila engkau berada di tengah mereka lalu engkau mendirikan shalat bagi mereka}. Ia berkata: tibalah waktunya, dan Rasulullah ﷺ memerintahkan mereka, lalu mereka mengambil senjata. Kami berbaris di belakangnya dua saf. Kemudian beliau rukuk dan kami semua rukuk; kemudian beliau bangkit dan kami semua bangkit. Kemudian beliau sujud bersama saf yang di dekatnya, sedang yang lain berdiri menjaga mereka. Setelah mereka sujud dan berdiri, yang lain duduk lalu sujud di tempat mereka. Kemudian yang ini maju ke tempat saf yang itu, dan yang itu datang ke tempat saf yang ini.
+
+
+        Ia berkata: kemudian beliau rukuk dan mereka semua rukuk; kemudian beliau bangkit dan mereka semua bangkit. Kemudian saf yang di dekatnya sujud, sedang yang lain berdiri menjaga mereka. Ketika mereka duduk, yang lain duduk lalu sujud. Kemudian beliau mengucapkan salam kepada mereka, lalu pergi. Ia berkata: Rasulullah ﷺ melaksanakannya dua kali, sekali di negeri ''Usfan dan sekali di negeri Bani Sulaim.'
+  - kind: hadith
+    folded: true
+    page: 81
+    quran_refs: []
+    text_ar: 'ثم رواه أحمد عن غندر عن شعبة عن منصور به نحوه. وقد رواه أبو داود عن سعيد بن منصور عن جرير بن عبد الحميد والنسائي عن الفلاس عن عبد العزيز بن عبد الصمد عن محمد بن المثنى وبندار عن غندر عن شعبة ثلاثتهم عن منصور به. وهذا اسناد على شرط الصحيحين ولم يخرجه واحد منهما لكن روى مسلم من طريق أبى خيثمة زهير بن معاوية عن أبى الزبير عن جابر قال غزونا مع رسول الله ﷺ قوما من جهينة فقاتلوا قتالا شديدا فلما أن صلّى الظهر قال المشركون لو ملنا عليهم ميلة لاقتطعناهم فأخبر جبريل رسول الله ﷺ بذلك وذكر لنا رسول الله ﷺ قال: «وقالوا انه ستأتيهم صلاة هي أحب اليهم من الأولاد» فذكر الحديث كنحو ما تقدم وقال أبو داود الطيالسي: حدثنا هشام عن أبى الزبير عن جابر بن عبد الله قال: «صلى رسول الله ﷺ بأصحابه الظهر بنخل فهمّ به المشركون ثم قالوا دعوهم فان لهم صلاة بعد هذه الصلاة هي أحب اليهم من أبنائهم، قال فنزل جبريل على رسول الله ﷺ فأخبره فصلى بأصحابه صلاة العصر فصفهم صفين بين أيديهم رسول الله والعدو بين يدي رسول الله ﷺ فكبّر وكبروا جميعا وركعوا جميعا ثم سجد الذين يلونهم والآخرون قيام فلما رفعوا رءوسهم سجد الآخرون ثم تقدم هؤلاء وتأخر هؤلاء فكبروا جميعا وركعوا جميعا ثم سجد الذين يلونه والآخرون قيام فلما رفعوا رءوسهم سجد الآخرون، وقد استشهد البخاري في صحيحه برواية هشام هذه عن أبى الزبير عن جابر وقال الامام أحمد حدّثنا عبد الصمد حدثنا سعيد بن عبيد الهنائى حدثنا عبد الله بن شقيق حدثنا أبو هريرة أن رسول الله ﷺ نزل بين ضجنان وعسفان فقال المشركون إن لهؤلاء صلاة هي أحب اليهم من أبنائهم وأبكارهم وهي العصر فأجمعوا أمركم فميلوا عليهم ميلة واحدة. وإن جبريل أتى رسول الله ﷺ وأمره أن يقيم أصحابه شطرين فيصلي ببعضهم ويقدم الطائفة الأخرى وراءهم وليأخذوا حذرهم وأسلحتهم ثم تأتى الأخرى فيصلون معه ويأخذ هؤلاء حذرهم وأسلحتهم ليكون لهم ركعة ركعة مع رسول الله ﷺ ولرسول الله ركعتان. ورواه الترمذي والنسائي من حديث عبد الصمد به وقال الترمذي حسن صحيح.'
+    text:
+      fr: 'Puis Aḥmad l''a rapporté par une autre voie, de Manṣūr, de façon semblable. Abū Dāwūd et an-Nasāʾī l''ont rapporté aussi, avec leurs chaînes, de Manṣūr. C''est une chaîne qui remplit la condition des deux Ṣaḥīḥ, mais aucun des deux ne l''a donné.
+
+
+        Muslim, toutefois, a rapporté, avec sa chaîne, de Jābir, qui dit : nous combattîmes avec le Messager d''Allah ﷺ des gens de Juhayna, et ils combattirent durement. Quand il eut fait la prière de midi, les polythéistes dirent : « Si nous fondions sur eux d''un seul coup, nous les taillerions en pièces. » Gabriel en informa le Messager d''Allah ﷺ, et le Messager d''Allah ﷺ nous le mentionna. Il dit : « Et ils ont dit : il leur viendra une prière qu''ils aiment plus que les enfants. » Et il a mentionné le hadith à peu près comme ce qui précède.
+
+
+        Abū Dāwūd aṭ-Ṭayālisī rapporte, avec sa chaîne, de Jābir ibn ʿAbd Allāh : le Messager d''Allah ﷺ dirigea pour ses compagnons la prière de midi à Nakhl. Les polythéistes songèrent à l''attaquer, puis dirent : « Laissez-les, car ils ont, après cette prière, une prière qu''ils aiment plus que leurs fils. » Il dit : Gabriel descendit vers le Messager d''Allah ﷺ et l''en informa. Il dirigea pour ses compagnons la prière de l''après-midi et les rangea en deux rangs, le Messager d''Allah devant eux et l''ennemi devant le Messager d''Allah ﷺ. Il dit le takbīr, et ils dirent tous le takbīr, et ils s''inclinèrent tous. Puis ceux qui les suivaient se prosternèrent, les autres étant debout. Quand ils relevèrent la tête, les autres se prosternèrent. Puis ceux-ci avancèrent et ceux-là reculèrent. Ils dirent tous le takbīr et s''inclinèrent tous. Puis ceux qui le suivaient se prosternèrent, les autres étant debout. Quand ils relevèrent la tête, les autres se prosternèrent. Al-Bukhārī a cité à l''appui, dans son Ṣaḥīḥ, cette version de Hishām.
+
+
+        L''imam Aḥmad rapporte, avec sa chaîne, d''Abū Hurayra, que le Messager d''Allah ﷺ campa entre Ḍajnān et ʿUsfān. Les polythéistes dirent : « Ces gens ont une prière qu''ils aiment plus que leurs fils et leurs premiers-nés, c''est celle de l''après-midi. Unissez votre affaire et fondez sur eux d''un seul coup. » Gabriel vint au Messager d''Allah ﷺ et lui ordonna de placer ses compagnons en deux moitiés : il prierait avec les uns, tandis que l''autre groupe se tiendrait derrière eux, et qu''ils prennent leurs précautions et leurs armes ; puis les autres viendraient prier avec lui, et ceux-ci prendraient leurs précautions et leurs armes, afin que chacun eût une rakʿa avec le Messager d''Allah ﷺ, et que le Messager d''Allah en eût deux. At-Tirmidhī et an-Nasāʾī le rapportent, et at-Tirmidhī dit : bon, authentique.'
+      en: 'Then Ahmad reported it by another way, from Mansur, in similar form. Abu Dawud and an-Nasa''i reported it too, with their chains, from Mansur. This is a chain that meets the condition of the two Sahihs, but neither of them gave it.
+
+
+        Muslim, however, reported, with his chain, from Jabir, who said: we fought with the Messenger of Allah ﷺ some people of Juhayna, and they fought hard. When he had prayed noon, the polytheists said: "If we swooped on them at one go, we would cut them to pieces." Gabriel informed the Messenger of Allah ﷺ of that, and the Messenger of Allah ﷺ mentioned it to us. He said: "And they said: there will come to them a prayer dearer to them than their children." And he mentioned the hadith much like what has preceded.
+
+
+        Abu Dawud at-Tayalisi reported, with his chain, from Jabir ibn ''Abd Allah: the Messenger of Allah ﷺ led his companions in the noon prayer at Nakhl. The polytheists thought of attacking him, then said: "Leave them, for they have after this prayer a prayer dearer to them than their sons." He said: Gabriel came down to the Messenger of Allah ﷺ and informed him. He led his companions in the afternoon prayer and lined them up in two rows, the Messenger of Allah in front of them and the enemy in front of the Messenger of Allah ﷺ. He said the takbir, and they all said the takbir, and they all bowed. Then those next to them prostrated, while the others stood. When they raised their heads, the others prostrated. Then these moved forward and those moved back. They all said the takbir and all bowed. Then those next to him prostrated, while the others stood. When they raised their heads, the others prostrated. Al-Bukhari cited in support, in his Sahih, this version of Hisham.
+
+
+        Imam Ahmad reported, with his chain, from Abu Hurayra, that the Messenger of Allah ﷺ camped between Dajnan and ''Usfan. The polytheists said: "These people have a prayer dearer to them than their sons and their firstborn, which is the afternoon prayer. Agree on your plan and swoop on them at one go." Gabriel came to the Messenger of Allah ﷺ and ordered him to set his companions in two halves: he would pray with some of them, while he put the other group behind them, and let them take their precautions and their arms; then the others would come and pray with him, and these would take their precautions and their arms, so that each should have one rak''a with the Messenger of Allah ﷺ, and the Messenger of Allah two rak''as. At-Tirmidhi and an-Nasa''i reported it, and at-Tirmidhi said: good, authentic.'
+      id: 'Kemudian Ahmad meriwayatkannya melalui jalur lain, dari Manshur, dengan yang serupa. Abu Dawud dan an-Nasa''i juga meriwayatkannya, dengan sanad keduanya, dari Manshur. Ini sanad yang memenuhi syarat kedua Shahih, tetapi tidak seorang pun dari keduanya mengeluarkannya.
+
+
+        Namun Muslim meriwayatkan, dengan sanadnya, dari Jabir, yang berkata: kami berperang bersama Rasulullah ﷺ melawan suatu kaum dari Juhainah, dan mereka berperang dengan sengit. Ketika beliau telah shalat zuhur, kaum musyrik berkata: "Seandainya kita menyerbu mereka sekali serbu, tentu kita menghabisi mereka." Jibril mengabarkan hal itu kepada Rasulullah ﷺ, dan Rasulullah ﷺ menyebutkannya kepada kami. Ia berkata: "Dan mereka berkata: akan datang kepada mereka suatu shalat yang lebih mereka cintai daripada anak-anak." Lalu ia menyebutkan hadis itu serupa dengan yang telah lalu.
+
+
+        Abu Dawud ath-Thayalisi meriwayatkan, dengan sanadnya, dari Jabir bin ''Abdullah: Rasulullah ﷺ mengimami para sahabatnya shalat zuhur di Nakhl. Kaum musyrik berniat menyerangnya, kemudian berkata: "Biarkanlah mereka, karena setelah shalat ini mereka mempunyai shalat yang lebih mereka cintai daripada anak-anak mereka." Ia berkata: maka Jibril turun kepada Rasulullah ﷺ dan mengabarkannya. Beliau mengimami para sahabatnya shalat asar dan membariskan mereka dua saf, Rasulullah di depan mereka dan musuh di depan Rasulullah ﷺ. Beliau bertakbir dan mereka semua bertakbir, dan mereka semua rukuk. Kemudian yang di dekat mereka sujud, sedang yang lain berdiri. Ketika mereka mengangkat kepala, yang lain sujud. Kemudian yang ini maju dan yang itu mundur. Mereka semua bertakbir dan semua rukuk. Kemudian yang di dekatnya sujud, sedang yang lain berdiri. Ketika mereka mengangkat kepala, yang lain sujud. Al-Bukhari menjadikan riwayat Hisyam ini sebagai penguat dalam Shahih-nya.
+
+
+        Imam Ahmad meriwayatkan, dengan sanadnya, dari Abu Hurairah, bahwa Rasulullah ﷺ berkemah antara Dhajnan dan ''Usfan. Kaum musyrik berkata: "Orang-orang ini mempunyai shalat yang lebih mereka cintai daripada anak-anak dan anak-anak sulung mereka, yaitu shalat asar. Bulatkanlah urusan kalian dan serbulah mereka sekali serbu." Jibril datang kepada Rasulullah ﷺ dan memerintahkannya membagi para sahabatnya menjadi dua bagian: beliau shalat bersama sebagian, sedang kelompok yang lain ditempatkan di belakang mereka, dan hendaklah mereka bersiaga dan memegang senjata; kemudian yang lain datang dan shalat bersamanya, sedang yang ini bersiaga dan memegang senjata, sehingga masing-masing mendapat satu rakaat bersama Rasulullah ﷺ, dan bagi Rasulullah dua rakaat. At-Tirmidzi dan an-Nasa''i meriwayatkannya, dan at-Tirmidzi berkata: hasan sahih.'
+  - kind: chain
+    folded: true
+    page: 82
+    quran_refs: []
+    text_ar: 'قلت إن كان أبو هريرة شهد هذا فهو بعد خبير وإلا فهو من مرسلات الصحابي ولا يضر ذلك عند الجمهور والله أعلم. ولم يذكر في سياق حديث جابر عند مسلم ولا عند أبى داود الطيالسي أمر عسفان ولا خالد بن الوليد لكن الظاهر أنها واحدة. بقي الشأن في أن غزوة عسفان قبل الخندق أو بعدها، فان من العلماء منهم الشافعيّ من يزعم أن صلاة الخوف إنما شرعت بعد يوم الخندق فإنهم أخّروا الصلاة يومئذ عن ميقاتها لعذر القتال ولو كانت صلاة الخوف مشروعة إذ ذاك لفعلوها ولم يؤخروها، ولهذا قال بعض أهل المغازي: إن غزوة بنى لحيان التي صلى فيها صلاة الخوف بعسفان كانت بعد بنى قريظة. وقد ذكر الواقدي بإسناده عن خالد بن الوليد قال: لما خرج رسول الله ﷺ الى الحديبيّة لقيته بعسفان فوقفت بإزائه وتعرضت له فصلى بأصحابه الظهر أمامنا فهممنا أن نغير عليه ثم لم يعزم لنا فأطلعه الله على ما في أنفسنا من الهمّ به فصلى بأصحابه صلاة العصر صلاة الخوف. قلت: وعمرة الحديبيّة كانت في ذي القعدة سنة ست بعد الخندق وبنى قريظة كما سيأتي. وفي سياق حديث أبى عياش الزرقيّ ما يقتضي أن آية صلاة الخوف نزلت في هذه الغزوة يوم عسفان فاقتضى ذلك أنها أول صلاة خوف صلاها والله أعلم. وسنذكر إن شاء الله تعالى كيفية صلاة الخوف واختلاف الروايات فيها في كتاب الأحكام الكبير إن شاء الله وبه الثقة وعليه التكلان'
+    text:
+      fr: 'Je dis : si Abū Hurayra y a assisté, c''est après Khaybar [le texte porte « Khabīr », lire : Khaybar] ; sinon, c''est de ce qu''un Compagnon rapporte sans nommer son intermédiaire, et cela ne nuit pas, selon la majorité, et Allah sait mieux. Dans le hadith de Jābir, chez Muslim comme chez Abū Dāwūd aṭ-Ṭayālisī, il n''est fait mention ni de ʿUsfān ni de Khālid ibn al-Walīd, mais il semble que ce soit la même affaire. Reste à savoir si l''expédition de ʿUsfān eut lieu avant le Fossé ou après. Des savants, parmi lesquels ash-Shāfiʿī, soutiennent que la prière de la peur ne fut prescrite qu''après le jour du Fossé, car ils retardèrent ce jour-là la prière hors de son temps, à cause du combat ; si la prière de la peur avait été alors prescrite, ils l''auraient faite et n''auraient pas retardé la prière. C''est pourquoi certains des auteurs de Maghāzī ont dit : l''expédition des Banū Liḥyān, durant laquelle il fit la prière de la peur à ʿUsfān, eut lieu après les Banū Qurayẓa.
+
+
+        Al-Wāqidī a rapporté, avec sa chaîne, de Khālid ibn al-Walīd, qui dit : quand le Messager d''Allah ﷺ sortit vers al-Ḥudaybiya, je le rencontrai à ʿUsfān, je me tins en face de lui et me mis sur son chemin. Il dirigea pour ses compagnons la prière de midi devant nous. Nous songeâmes à l''attaquer, puis nous ne nous y résolûmes pas. Allah lui fit connaître ce que nous avions en nous-mêmes de ce projet, et il dirigea pour ses compagnons la prière de l''après-midi en prière de la peur.
+
+
+        Je dis : la ʿumra d''al-Ḥudaybiya eut lieu en dhū al-qaʿda de l''an six, après le Fossé et les Banū Qurayẓa, comme on le verra. Il y a dans le hadith d''Abū ʿAyyāsh az-Zuraqī de quoi conclure que le verset de la prière de la peur descendit durant cette expédition, le jour de ʿUsfān. Cela implique que ce fut la première prière de la peur qu''il fit, et Allah sait mieux. Nous mentionnerons, si Allah le Très-Haut le veut, la manière de faire la prière de la peur et les divergences des versions à son sujet dans le grand livre des Règles, si Allah le veut ; en Lui est la confiance, et sur Lui l''on s''appuie.'
+      en: 'I say: if Abu Hurayra was present at this, then it is after Khaybar [the text has "Khabir", read: Khaybar]; otherwise it is of what a Companion reports without naming his source, and that does no harm according to the majority, and Allah knows best. The hadith of Jabir, both with Muslim and with Abu Dawud at-Tayalisi, mentions neither ''Usfan nor Khalid ibn al-Walid, but it appears that it is one event. There remains the question whether the expedition of ''Usfan was before the Trench or after it. Some of the scholars, among them ash-Shafi''i, hold that the prayer of fear was only legislated after the day of the Trench, for they delayed the prayer that day beyond its time because of the fighting; had the prayer of fear been legislated then, they would have done it and not delayed the prayer. That is why some of the people of the Maghazi said: the expedition of the Banu Lihyan, in which he prayed the prayer of fear at ''Usfan, was after the Banu Qurayza.
+
+
+        Al-Waqidi mentioned, with his chain, from Khalid ibn al-Walid, who said: when the Messenger of Allah ﷺ went out to al-Hudaybiya, I met him at ''Usfan, stood opposite him and put myself in his way. He led his companions in the noon prayer in front of us. We thought of attacking him, then we were not resolved on it. Allah made known to him the plan we had within ourselves, and he led his companions in the afternoon prayer as the prayer of fear.
+
+
+        I say: the ''umra of al-Hudaybiya was in Dhu al-Qa''da of the year six, after the Trench and the Banu Qurayza, as will come. In the hadith of Abu ''Ayyash az-Zuraqi there is what entails that the verse of the prayer of fear came down in this expedition, on the day of ''Usfan. That entails that it was the first prayer of fear he prayed, and Allah knows best. We will mention, if Allah the Most High wills, the manner of the prayer of fear and the differences of the versions on it in the large book of Rulings, if Allah wills; in Him is the trust and on Him the reliance.'
+      id: 'Aku berkata: jika Abu Hurairah menyaksikan ini, maka itu sesudah Khaibar [teks memuat "Khabir", baca: Khaibar]; jika tidak, maka itu termasuk mursal sahabat, dan hal itu tidak merusak menurut jumhur, dan Allah lebih mengetahui. Dalam hadis Jabir pada Muslim maupun pada Abu Dawud ath-Thayalisi tidak disebutkan perihal ''Usfan ataupun Khalid bin al-Walid, tetapi tampaknya itu satu peristiwa. Tinggal persoalan apakah perang ''Usfan sebelum Khandaq atau sesudahnya. Di antara ulama, termasuk asy-Syafi''i, ada yang berpendapat bahwa shalat khauf baru disyariatkan setelah hari Khandaq, karena pada hari itu mereka mengakhirkan shalat dari waktunya karena uzur peperangan; seandainya shalat khauf telah disyariatkan ketika itu, tentu mereka melakukannya dan tidak mengakhirkannya. Karena itu sebagian ahli Maghazi berkata: perang Bani Lihyan, yang di dalamnya beliau melaksanakan shalat khauf di ''Usfan, terjadi sesudah Bani Quraizhah.
+
+
+        Al-Waqidi menyebutkan, dengan sanadnya, dari Khalid bin al-Walid, yang berkata: ketika Rasulullah ﷺ keluar menuju al-Hudaibiyah, aku menemuinya di ''Usfan, berdiri berhadapan dengannya, dan menghadangnya. Beliau mengimami para sahabatnya shalat zuhur di depan kami. Kami berniat menyerangnya, tetapi kemudian kami tidak membulatkan tekad. Allah memperlihatkan kepadanya niat yang ada dalam diri kami, lalu beliau mengimami para sahabatnya shalat asar sebagai shalat khauf.
+
+
+        Aku berkata: umrah al-Hudaibiyah terjadi pada Dzulqa''dah tahun keenam, sesudah Khandaq dan Bani Quraizhah, sebagaimana akan datang. Dalam hadis Abu ''Ayyasy az-Zuraqi ada yang menunjukkan bahwa ayat shalat khauf turun dalam perang ini, pada hari ''Usfan. Itu menunjukkan bahwa inilah shalat khauf pertama yang beliau laksanakan, dan Allah lebih mengetahui. Kami akan menyebutkan, insya Allah Ta''ala, tata cara shalat khauf dan perbedaan riwayat tentangnya dalam kitab besar tentang hukum-hukum, insya Allah; kepada-Nya kepercayaan dan kepada-Nya sandaran.'
+  quiz:
+  - block: 0
+    question:
+      ar: لماذا سلك النبي ﷺ طريق الشام؟
+      fr: Pourquoi le Prophète ﷺ prit-il la route du Shām ?
+      en: Why did the Prophet ﷺ take the road to Sham?
+      id: Mengapa Nabi ﷺ menempuh jalan Syam?
+    options:
+      ar:
+      - ليرى أنه لا يريد بني لحيان
+      - لأنه أقصر
+      - ليشتري طعاما
+      - ليلقى الروم
+      fr:
+      - Pour laisser croire qu'il ne visait pas les Banū Liḥyān
+      - Parce qu'elle est plus courte
+      - Pour acheter des vivres
+      - Pour rencontrer les Byzantins
+      en:
+      - To make it seem he was not aiming at the Banu Lihyan
+      - Because it is shorter
+      - To buy food
+      - To meet the Byzantines
+      id:
+      - Agar terlihat tidak menuju Bani Lihyan
+      - Karena lebih pendek
+      - Untuk membeli makanan
+      - Untuk menemui bangsa Romawi
+  - block: 1
+    question:
+      ar: من كان على المشركين بعسفان؟
+      fr: Qui commandait les polythéistes à ʿUsfān ?
+      en: Who commanded the polytheists at 'Usfan?
+      id: Siapa pemimpin kaum musyrik di 'Usfan?
+    options:
+      ar:
+      - خالد بن الوليد
+      - أبو سفيان
+      - غورث بن الحارث
+      - صفوان بن أمية
+      fr:
+      - Khālid ibn al-Walīd
+      - Abū Sufyān
+      - Ghawrath ibn al-Ḥārith
+      - Ṣafwān ibn Umayya
+      en:
+      - Khalid ibn al-Walid
+      - Abu Sufyan
+      - Ghawrath ibn al-Harith
+      - Safwan ibn Umayya
+      id:
+      - Khalid bin al-Walid
+      - Abu Sufyan
+      - Ghaurats bin al-Harits
+      - Shafwan bin Umayyah
+  - block: 1
+    question:
+      ar: ماذا كان الصف الثاني يفعل حين يسجد الأول؟
+      fr: Que faisait le second rang pendant que le premier se prosternait ?
+      en: What did the second row do while the first prostrated?
+      id: Apa yang dilakukan saf kedua ketika saf pertama sujud?
+    options:
+      ar:
+      - يقوم يحرسهم
+      - يقاتل العدو
+      - يسجد معه
+      - ينصرف
+      fr:
+      - Il restait debout à les garder
+      - Il combattait l'ennemi
+      - Il se prosternait avec lui
+      - Il s'en allait
+      en:
+      - It stood guarding them
+      - It fought the enemy
+      - It prostrated with it
+      - It left
+      id:
+      - Berdiri menjaga mereka
+      - Memerangi musuh
+      - Sujud bersamanya
+      - Pergi
+- id: riqa.02
+  title:
+    ar: ذات الرقاع
+    fr: Dhāt ar-Riqāʿ
+    en: Dhat ar-Riqa'
+    id: Dzatur Riqa'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 83
+    quran_refs: []
+    text_ar: '§غزوة ذات الرقاع§ قال ابن إسحاق ثم أقام رسول الله ﷺ بالمدينة بعد غزوة بنى النضير شهري ربيع وبعض جمادى ثم غزا نجدا يريد بنى محارب وبنى ثعلبة من غطفان واستعمل على المدينة أبا ذر. قال ابن هشام: ويقال عثمان بن عفان، قال ابن إسحاق فسار حتى نزل نخلا وهي غزوة ذات الرقاع. قال ابن هشام لانهم رقّعوا فيها راياتهم، ويقال لشجرة هناك اسمها ذات الرقاع، وقال الواقدي بجبل فيه بقع حمر وسود وبيض. وفي حديث أبى موسى: انما سميت بذلك لما كانوا يربطون على أرجلهم من الخرق من شدة الحر. قال ابن إسحاق: فلقى بها جمعا من غطفان فتقارب الناس ولم يكن بينهم حرب وقد خاف الناس بعضهم بعضا حتى صلّى رسول الله ﷺ بالناس صلاة الخوف،'
+    text:
+      fr: '§L''expédition de Dhāt ar-Riqāʿ§
+
+
+        Ibn Isḥāq dit : puis le Messager d''Allah ﷺ resta à Médine, après l''expédition des Banū an-Naḍīr, les deux mois de rabīʿ et une partie de jumādā. Puis il fit une expédition au Najd, visant les Banū Muḥārib et les Banū Thaʿlaba de Ghaṭafān. Il préposa Abū Dharr à Médine. Ibn Hishām dit : on dit aussi ʿUthmān ibn ʿAffān. Ibn Isḥāq dit : il marcha jusqu''à camper à Nakhl, et c''est l''expédition de Dhāt ar-Riqāʿ. Ibn Hishām dit : parce qu''ils y rapiécèrent leurs étendards ; on dit aussi que c''est à cause d''un arbre qui était là et qui s''appelait Dhāt ar-Riqāʿ. Al-Wāqidī dit : à cause d''une montagne où il y a des taches rouges, noires et blanches. Dans le hadith d''Abū Mūsā : elle ne fut appelée ainsi qu''à cause des bandes d''étoffe qu''ils attachaient à leurs pieds, tant la chaleur était forte.
+
+
+        Ibn Isḥāq dit : il y rencontra une troupe de Ghaṭafān. Les gens s''approchèrent les uns des autres, et il n''y eut pas de guerre entre eux. Les gens eurent peur les uns des autres, au point que le Messager d''Allah ﷺ dirigea pour les gens la prière de la peur.'
+      en: '§The expedition of Dhat ar-Riqa''§
+
+
+        Ibn Ishaq said: then the Messenger of Allah ﷺ stayed in Medina, after the expedition of the Banu an-Nadir, the two months of Rabi'' and part of Jumada. Then he made an expedition to Najd, aiming at the Banu Muharib and the Banu Tha''laba of Ghatafan. He put Abu Dharr in charge of Medina. Ibn Hisham said: and it is said ''Uthman ibn ''Affan. Ibn Ishaq said: he marched until he camped at Nakhl, and it is the expedition of Dhat ar-Riqa''. Ibn Hisham said: because they patched their banners in it; and it is said that it is because of a tree there named Dhat ar-Riqa''. Al-Waqidi said: because of a mountain in which there are red, black and white patches. In the hadith of Abu Musa: it was only named so because of the rags they used to tie on their feet from the intensity of the heat.
+
+
+        Ibn Ishaq said: he met there a troop of Ghatafan. The people drew near one another, and there was no war between them. The people feared one another, so that the Messenger of Allah ﷺ led the people in the prayer of fear.'
+      id: '§Perang Dzatur Riqa''§
+
+
+        Ibnu Ishaq berkata: kemudian Rasulullah ﷺ tinggal di Madinah, setelah perang Bani an-Nadhir, selama dua bulan Rabi'' dan sebagian Jumada. Kemudian beliau berperang ke Najd, menuju Bani Muharib dan Bani Tsa''labah dari Ghathafan. Beliau mengangkat Abu Dzar atas Madinah. Ibnu Hisyam berkata: dikatakan pula ''Utsman bin ''Affan. Ibnu Ishaq berkata: beliau berjalan hingga berkemah di Nakhl, dan itulah perang Dzatur Riqa''. Ibnu Hisyam berkata: karena di sana mereka menambal panji-panji mereka; dikatakan pula karena sebuah pohon di sana yang bernama Dzatur Riqa''. Al-Waqidi berkata: karena sebuah gunung yang di dalamnya ada bercak-bercak merah, hitam, dan putih. Dalam hadis Abu Musa: dinamakan demikian hanya karena kain-kain yang mereka ikatkan pada kaki mereka karena sangat panasnya.
+
+
+        Ibnu Ishaq berkata: beliau bertemu di sana dengan sekumpulan orang Ghathafan. Orang-orang saling mendekat, dan tidak terjadi perang di antara mereka. Orang-orang saling takut, hingga Rasulullah ﷺ mengimami orang-orang shalat khauf.'
+  - kind: chain
+    folded: true
+    page: 83
+    quran_refs: []
+    text_ar: 'وقد أسند ابن هشام حديث صلاة الخوف هاهنا عن عبد الوارث بن سعيد التنوري عن يونس بن عبيد عن الحسن عن جابر بن عبد الله وعن عبد الوارث عن أيوب عن أبى الزبير عن جابر وعن عبد الوارث عن أيوب عن نافع عن ابن عمر ولكن لم يذكر في هذه الطرق غزوة نجد ولا ذات الرقاع ولم يتعرض لزمان ولا مكان وفي كون غزوة ذات الرقاع التي كانت بنجد لقتال بنى محارب وبنى ثعلبة بن غطفان قبل الخندق نظر. وقد ذهب البخاري الى أن ذلك كان بعد خيبر واستدل على ذلك بأن أبا موسى الأشعري شهدها كما سيأتي وقدومه انما كان ليالي خيبر صحبة جعفر وأصحابه وكذلك أبو هريرة وقد قال صليت مع رسول الله ﷺ في غزوة نجد صلاة الخوف، ومما يدل على أنها بعد الخندق أن ابن عمر انما أجازه رسول الله ﷺ في القتال أول ما أجازه يوم الخندق. وقد ثبت عنه في الصحيح أنه قال: غزوت مع رسول الله ﷺ قبل نجد فذكر صلاة الخوف، وقول الواقدي انه عليه السلام خرج الى ذات الرقاع في أربعمائة ويقال سبعمائة من أصحابه ليلة السبت لعشر خلون من المحرم سنة خمس فيه نظر، ثم لا يحصل به نجاة من أن صلاة الخوف انما شرعت بعد الخندق لان الخندق كان في شوال سنة خمس على المشهور، وقيل في شوال سنة أربع، فتحصل على هذا القول مخلص من حديث ابن عمر، فأما حديث أبى موسى وأبى هريرة فلا'
+    text:
+      fr: 'Ibn Hishām a rapporté ici le hadith de la prière de la peur, avec ses chaînes, de Jābir ibn ʿAbd Allāh et d''Ibn ʿUmar, mais dans ces voies il n''est fait mention ni de l''expédition du Najd ni de Dhāt ar-Riqāʿ, et il n''y est question ni de temps ni de lieu. Que l''expédition de Dhāt ar-Riqāʿ, qui eut lieu au Najd pour combattre les Banū Muḥārib et les Banū Thaʿlaba ibn Ghaṭafān, soit avant le Fossé est à examiner. Al-Bukhārī a été d''avis que cela eut lieu après Khaybar. Il en a donné pour preuve qu''Abū Mūsā al-Ashʿarī y assista, comme on le verra, or il n''arriva qu''aux nuits de Khaybar, en compagnie de Jaʿfar et de ses compagnons ; et de même Abū Hurayra, qui dit : « J''ai fait avec le Messager d''Allah ﷺ, dans l''expédition du Najd, la prière de la peur. » Ce qui indique aussi qu''elle est après le Fossé, c''est qu''Ibn ʿUmar ne fut autorisé par le Messager d''Allah ﷺ au combat, la première fois qu''il l''autorisa, que le jour du Fossé. Or il est établi de lui, dans le Ṣaḥīḥ, qu''il dit : « J''ai fait une expédition avec le Messager d''Allah ﷺ du côté du Najd », et il a mentionné la prière de la peur.
+
+
+        La parole d''al-Wāqidī, que, sur lui la paix, il sortit vers Dhāt ar-Riqāʿ avec quatre cents de ses compagnons, et l''on dit sept cents, la nuit du samedi, dix nuits passées de muḥarram de l''an cinq, est à examiner. De plus, on n''échappe pas par là au fait que la prière de la peur ne fut prescrite qu''après le Fossé, car le Fossé eut lieu en shawwāl de l''an cinq, selon l''avis connu ; on a dit aussi : en shawwāl de l''an quatre. Selon cet avis, on trouve une issue pour le hadith d''Ibn ʿUmar ; quant au hadith d''Abū Mūsā et d''Abū Hurayra, non.'
+      en: 'Ibn Hisham reported here the hadith of the prayer of fear, with his chains, from Jabir ibn ''Abd Allah and Ibn ''Umar, but in these ways there is no mention of the expedition to Najd or of Dhat ar-Riqa'', and he does not touch on time or place. That the expedition of Dhat ar-Riqa'', which was in Najd to fight the Banu Muharib and the Banu Tha''laba ibn Ghatafan, was before the Trench is open to question. Al-Bukhari held that it was after Khaybar. He took as evidence for that that Abu Musa al-Ash''ari was present at it, as will come, while his arrival was only in the nights of Khaybar, in the company of Ja''far and his companions; and likewise Abu Hurayra, who said: "I prayed with the Messenger of Allah ﷺ, in the expedition to Najd, the prayer of fear." Among what indicates that it is after the Trench is that the Messenger of Allah ﷺ only allowed Ibn ''Umar to fight, the first time he allowed him, on the day of the Trench. Yet it is established from him in the Sahih that he said: "I went on an expedition with the Messenger of Allah ﷺ toward Najd", and he mentioned the prayer of fear.
+
+
+        The saying of al-Waqidi that he, peace be upon him, went out to Dhat ar-Riqa'' with four hundred, and it is said seven hundred, of his companions, on the night of Saturday, ten nights having passed of Muharram of the year five, is open to question. Besides, one does not escape by it from the fact that the prayer of fear was only legislated after the Trench, for the Trench was in Shawwal of the year five, according to the well-known view; and it has been said: in Shawwal of the year four. On this view one finds a way out for the hadith of Ibn ''Umar; as for the hadith of Abu Musa and Abu Hurayra, no.'
+      id: 'Ibnu Hisyam meriwayatkan di sini hadis shalat khauf, dengan sanad-sanadnya, dari Jabir bin ''Abdullah dan Ibnu ''Umar, tetapi dalam jalur-jalur ini tidak disebutkan perang Najd ataupun Dzatur Riqa'', dan tidak disinggung waktu ataupun tempat. Bahwa perang Dzatur Riqa'', yang terjadi di Najd untuk memerangi Bani Muharib dan Bani Tsa''labah bin Ghathafan, terjadi sebelum Khandaq perlu ditinjau. Al-Bukhari berpendapat bahwa itu terjadi sesudah Khaibar. Ia berdalil bahwa Abu Musa al-Asy''ari menyaksikannya, sebagaimana akan datang, padahal kedatangannya hanyalah pada malam-malam Khaibar, bersama Ja''far dan teman-temannya; demikian pula Abu Hurairah, yang berkata: "Aku shalat khauf bersama Rasulullah ﷺ dalam perang Najd." Di antara yang menunjukkan bahwa itu sesudah Khandaq adalah bahwa Rasulullah ﷺ baru mengizinkan Ibnu ''Umar berperang, pertama kali beliau mengizinkannya, pada hari Khandaq. Padahal telah tetap darinya dalam ash-Shahih bahwa ia berkata: "Aku berperang bersama Rasulullah ﷺ ke arah Najd", lalu ia menyebutkan shalat khauf.
+
+
+        Perkataan al-Waqidi bahwa beliau ''alaihis salam keluar menuju Dzatur Riqa'' dengan empat ratus, dan dikatakan tujuh ratus, sahabatnya pada malam Sabtu, sepuluh malam berlalu dari Muharram tahun kelima, perlu ditinjau. Lagi pula, dengan itu tidak terlepas dari kenyataan bahwa shalat khauf baru disyariatkan sesudah Khandaq, karena Khandaq terjadi pada Syawal tahun kelima menurut pendapat yang masyhur; dan dikatakan pada Syawal tahun keempat. Menurut pendapat ini didapat jalan keluar untuk hadis Ibnu ''Umar; adapun hadis Abu Musa dan Abu Hurairah, tidak.'
+  quiz:
+  - block: 0
+    question:
+      ar: إلى أين كانت غزوة ذات الرقاع؟
+      fr: Où se dirigea l'expédition de Dhāt ar-Riqāʿ ?
+      en: Where was the expedition of Dhat ar-Riqa' directed?
+      id: Ke mana perang Dzatur Riqa' diarahkan?
+    options:
+      ar:
+      - إلى نجد
+      - إلى اليمن
+      - إلى مكة
+      - إلى خيبر
+      fr:
+      - Vers le Najd
+      - Vers le Yémen
+      - Vers La Mecque
+      - Vers Khaybar
+      en:
+      - To Najd
+      - To Yemen
+      - To Mecca
+      - To Khaybar
+      id:
+      - Ke Najd
+      - Ke Yaman
+      - Ke Makkah
+      - Ke Khaibar
+  - block: 0
+    question:
+      ar: لم سميت ذات الرقاع في حديث أبي موسى؟
+      fr: Pourquoi ce nom, selon le hadith d'Abū Mūsā ?
+      en: Why this name, according to the hadith of Abu Musa?
+      id: Mengapa dinamakan demikian menurut hadis Abu Musa?
+    options:
+      ar:
+      - للخرق التي ربطوها على أرجلهم
+      - لشجرة هناك
+      - لجبل ملون
+      - لراياتهم
+      fr:
+      - À cause des étoffes attachées à leurs pieds
+      - À cause d'un arbre
+      - À cause d'une montagne tachetée
+      - À cause de leurs étendards
+      en:
+      - Because of the rags tied on their feet
+      - Because of a tree
+      - Because of a mountain with patches
+      - Because of their banners
+      id:
+      - Karena kain yang diikatkan pada kaki mereka
+      - Karena sebuah pohon
+      - Karena gunung berbercak
+      - Karena panji mereka
+  - block: 0
+    question:
+      ar: هل وقع قتال مع غطفان؟
+      fr: Y eut-il combat avec Ghaṭafān ?
+      en: Was there fighting with Ghatafan?
+      id: Apakah terjadi peperangan dengan Ghathafan?
+    options:
+      ar:
+      - لم يكن بينهم حرب
+      - قتل منهم سبعون
+      - أسروا جميعا
+      - دام القتال شهرا
+      fr:
+      - Il n'y eut pas de guerre entre eux
+      - Soixante-dix des leurs furent tués
+      - Ils furent tous capturés
+      - Le combat dura un mois
+      en:
+      - There was no war between them
+      - Seventy of them were killed
+      - They were all captured
+      - The fighting lasted a month
+      id:
+      - Tidak terjadi perang di antara mereka
+      - Tujuh puluh dari mereka terbunuh
+      - Mereka semua ditawan
+      - Peperangan berlangsung sebulan
+- id: riqa.03
+  title:
+    ar: غورث بن الحارث
+    fr: Ghawrath ibn al-Ḥārith
+    en: Ghawrath ibn al-Harith
+    id: Ghaurats bin al-Harits
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 84
+    quran_refs:
+    - '5:11'
+    text_ar: '§قصة غورث بن الحارث§ قال ابن إسحاق في هذه الغزوة: حدّثنى عمرو بن عبيد عن الحسن عن جابر بن عبد الله أن رجلا من بنى محارب يقال له غورث قال لقومه من غطفان ومحارب: ألا أقتل لكم محمدا؟ قالوا بلى وكيف تقتله؟ قال: أفتك به. قال: فأقبل الى رسول الله ﷺ وهو جالس، وسيف رسول الله ﷺ في حجره. فقال يا محمد، انظر الى سيفك هذا؟ قال: نعم، فأخذه ثم جعل يهزه ويهم، فكبته الله. ثم قال: يا محمد، أما تخافنى؟ قال: لا، ما أخاف منك؟ قال: أما تخافنى وفي يدي السيف. قال: لا، يمنعني الله منك. ثم عمد الى سيف النبي ﷺ فرده عليه فأنزل الله عز وجل ﴿يا أَيُّهَا الَّذِينَ آمَنُوا اُذْكُرُوا نِعْمَتَ اللهِ عَلَيْكُمْ إِذْ هَمَّ قَوْمٌ أَنْ يَبْسُطُوا إِلَيْكُمْ أَيْدِيَهُمْ فَكَفَّ أَيْدِيَهُمْ عَنْكُمْ وَاِتَّقُوا اللهَ وَعَلَى اللهِ فَلْيَتَوَكَّلِ الْمُؤْمِنُونَ﴾. قال ابن إسحاق: وحدّثنى يزيد بن رومان أنها انما أنزلت في عمرو بن جحاش أخى بنى النضير وما همّ به.'
+    text:
+      fr: '§L''histoire de Ghawrath ibn al-Ḥārith§
+
+
+        Ibn Isḥāq rapporte, au sujet de cette expédition, avec sa chaîne, de Jābir ibn ʿAbd Allāh, qu''un homme des Banū Muḥārib, appelé Ghawrath, dit à son peuple, de Ghaṭafān et de Muḥārib : « Ne vous tuerai-je pas Muḥammad ? » Ils dirent : « Mais si, et comment le tueras-tu ? » Il dit : « Je le prendrai par surprise. » Il s''avança vers le Messager d''Allah ﷺ, qui était assis, le sabre du Messager d''Allah ﷺ dans son giron. Il dit : « Ô Muḥammad, puis-je regarder ton sabre que voici ? » Il dit : « Oui. » Il le prit, puis se mit à le brandir et à vouloir frapper, mais Allah le réprima. Puis il dit : « Ô Muḥammad, ne me crains-tu pas ? » Il dit : « Non, que craindrais-je de toi ? » Il dit : « Ne me crains-tu pas, alors que le sabre est dans ma main ? » Il dit : « Non, Allah me protège de toi. » Puis il prit le sabre du Prophète ﷺ et le lui rendit. Allah, Puissant et Majestueux, fit descendre : {Ô vous qui avez cru, rappelez-vous le bienfait d''Allah sur vous, quand des gens se proposèrent d''étendre leurs mains vers vous, et qu''Il retint leurs mains loin de vous. Et craignez Allah ; et c''est à Allah que les croyants doivent s''en remettre}. Ibn Isḥāq dit : Yazīd ibn Rūmān m''a rapporté qu''il ne descendit qu''au sujet de ʿAmr ibn Jiḥāsh, frère des Banū an-Naḍīr, et de ce qu''il avait projeté.'
+      en: '§The story of Ghawrath ibn al-Harith§
+
+
+        Ibn Ishaq reported, about this expedition, with his chain, from Jabir ibn ''Abd Allah, that a man of the Banu Muharib called Ghawrath said to his people, of Ghatafan and Muharib: "Shall I not kill Muhammad for you?" They said: "Yes, and how will you kill him?" He said: "I will take him by surprise." He came up to the Messenger of Allah ﷺ, who was sitting with the sword of the Messenger of Allah ﷺ in his lap. He said: "O Muhammad, may I look at this sword of yours?" He said: "Yes." He took it, then began brandishing it and meaning to strike, but Allah checked him. Then he said: "O Muhammad, do you not fear me?" He said: "No, what would I fear from you?" He said: "Do you not fear me with the sword in my hand?" He said: "No, Allah protects me from you." Then he took the sword of the Prophet ﷺ and gave it back to him. Allah, Mighty and Majestic, sent down: {O you who believe, remember the favour of Allah upon you, when a people meant to stretch out their hands toward you and He held back their hands from you. And fear Allah; and on Allah let the believers rely}. Ibn Ishaq said: Yazid ibn Ruman reported to me that it was only sent down about ''Amr ibn Jihash, brother of the Banu an-Nadir, and what he had intended.'
+      id: '§Kisah Ghaurats bin al-Harits§
+
+
+        Ibnu Ishaq meriwayatkan tentang perang ini, dengan sanadnya, dari Jabir bin ''Abdullah, bahwa seorang laki-laki dari Bani Muharib yang disebut Ghaurats berkata kepada kaumnya dari Ghathafan dan Muharib: "Maukah kalian kubunuhkan Muhammad?" Mereka berkata: "Tentu, dan bagaimana engkau membunuhnya?" Ia berkata: "Aku akan menyergapnya." Ia datang kepada Rasulullah ﷺ yang sedang duduk, dan pedang Rasulullah ﷺ di pangkuannya. Ia berkata: "Wahai Muhammad, bolehkah aku melihat pedangmu ini?" Beliau berkata: "Ya." Ia mengambilnya, kemudian mengayun-ayunkannya dan berniat menyerang, tetapi Allah menahannya. Kemudian ia berkata: "Wahai Muhammad, tidakkah engkau takut kepadaku?" Beliau berkata: "Tidak, apa yang kutakutkan darimu?" Ia berkata: "Tidakkah engkau takut kepadaku, sedang pedang di tanganku?" Beliau berkata: "Tidak, Allah melindungiku darimu." Kemudian ia mengambil pedang Nabi ﷺ dan mengembalikannya kepadanya. Maka Allah ''Azza wa Jalla menurunkan: {Wahai orang-orang yang telah beriman, ingatlah nikmat Allah atas kalian, ketika suatu kaum berniat mengulurkan tangan mereka kepada kalian, lalu Dia menahan tangan mereka dari kalian. Dan bertakwalah kepada Allah; dan hanya kepada Allah hendaklah orang-orang mukmin bertawakal}. Ibnu Ishaq berkata: Yazid bin Ruman menceritakan kepadaku bahwa ayat itu hanya diturunkan tentang ''Amr bin Jihasy, saudara Bani an-Nadhir, dan apa yang ia niatkan.'
+  - kind: chain
+    folded: true
+    page: 84
+    quran_refs: []
+    text_ar: هكذا ذكر ابن إسحاق قصة غورث هذا عن عمرو بن عبيد القدري رأس الفرقة الضالة وهو وان كان لا يتهم بتعمد الكذب في الحديث إلا أنه ممن لا ينبغي أن يروى عنه لبدعته ودعائه اليها، وهذا الحديث ثابت في الصحيحين من غير هذا الوجه ولله الحمد. فقد أورد الحافظ البيهقي هاهنا طرقا لهذا الحديث من عدة أماكن،
+    text:
+      fr: C'est ainsi qu'Ibn Isḥāq a mentionné l'histoire de ce Ghawrath, d'après ʿAmr ibn ʿUbayd le qadarite, chef du groupe égaré. Même si on ne le soupçonne pas de mentir volontairement dans le hadith, il est de ceux dont il ne convient pas de rapporter, à cause de son innovation et de son appel à la suivre. Ce hadith est établi dans les deux Ṣaḥīḥ par une autre voie que celle-ci, et à Allah la louange. Le ḥāfiẓ al-Bayhaqī a donné ici des voies de ce hadith, en plusieurs endroits.
+      en: So Ibn Ishaq mentioned the story of this Ghawrath, from 'Amr ibn 'Ubayd the Qadari, head of the astray group. Even if he is not suspected of lying deliberately in hadith, he is one of those from whom one ought not to report, because of his innovation and his calling to it. This hadith is established in the two Sahihs by another way than this one, and to Allah belongs praise. The hafiz al-Bayhaqi gave here ways of this hadith from several places.
+      id: Demikianlah Ibnu Ishaq menyebutkan kisah Ghaurats ini, dari 'Amr bin 'Ubaid al-Qadari, kepala golongan yang sesat. Walaupun ia tidak dituduh sengaja berdusta dalam hadis, ia termasuk orang yang tidak sepatutnya diambil riwayatnya karena bidahnya dan ajakannya kepadanya. Hadis ini tetap dalam kedua Shahih melalui jalur selain ini, dan bagi Allah segala puji. Al-Hafizh al-Baihaqi membawakan di sini jalur-jalur hadis ini dari beberapa tempat.
+  - kind: text
+    folded: false
+    page: 84
+    quran_refs: []
+    text_ar: 'وهي ثابتة في الصحيحين من حديث الزهري عن سنان بن أبى سنان وأبى سلمة عن جابر أنه غزا مع رسول الله ﷺ غزوة نجد فلما قفل رسول الله ﷺ أدركته القائلة في واد كثير العضاة فتفرق الناس يستظلون بالشجر وكان رسول الله ﷺ تحت ظل شجرة فعلق بها سيفه. قال جابر: فنمنا نومة فإذا رسول الله ﷺ يدعونا فأجبناه وإذا عنده أعرابي جالس فقال رسول الله ﷺ: ان هذا اخترط سيفي وأنا نائم فاستيقظت وهو في يده صلتا فقال من يمنعك منى؟ قلت: الله. فقال من يمنعك منى؟ قلت الله. فشام السيف وجلس ولم يعاقبه رسول الله ﷺ وقد فعل ذلك،'
+    text:
+      fr: 'Il est établi dans les deux Ṣaḥīḥ, dans le hadith d''az-Zuhrī, avec sa chaîne, de Jābir, qu''il fit avec le Messager d''Allah ﷺ l''expédition du Najd. Quand le Messager d''Allah ﷺ s''en retourna, l''heure de la sieste le surprit dans une vallée où il y avait beaucoup d''arbres épineux. Les gens se dispersèrent pour s''abriter à l''ombre des arbres, et le Messager d''Allah ﷺ était à l''ombre d''un arbre, auquel il avait suspendu son sabre. Jābir dit : nous dormîmes un moment, et voici que le Messager d''Allah ﷺ nous appelait. Nous lui répondîmes, et voici un Bédouin assis auprès de lui. Le Messager d''Allah ﷺ dit : « Celui-ci a tiré mon sabre tandis que je dormais. Je me suis réveillé, et il l''avait à la main, dégainé. Il a dit : qui te protégera de moi ? J''ai dit : Allah. Il a dit : qui te protégera de moi ? J''ai dit : Allah. Il a rengainé le sabre et s''est assis. » Le Messager d''Allah ﷺ ne le punit pas, alors qu''il avait fait cela.'
+      en: 'It is established in the two Sahihs, in the hadith of az-Zuhri, with his chain, from Jabir, that he went on the expedition to Najd with the Messenger of Allah ﷺ. When the Messenger of Allah ﷺ turned back, the time of the midday rest overtook him in a valley with many thorn trees. The people scattered to take shade under the trees, and the Messenger of Allah ﷺ was in the shade of a tree on which he had hung his sword. Jabir said: we slept a while, and there was the Messenger of Allah ﷺ calling us. We answered him, and there was a Bedouin sitting with him. The Messenger of Allah ﷺ said: "This man drew my sword while I was asleep. I woke up, and it was in his hand, bare. He said: who will protect you from me? I said: Allah. He said: who will protect you from me? I said: Allah. He sheathed the sword and sat down." The Messenger of Allah ﷺ did not punish him, though he had done that.'
+      id: 'Hadis itu tetap dalam kedua Shahih, dalam hadis az-Zuhri, dengan sanadnya, dari Jabir, bahwa ia ikut perang Najd bersama Rasulullah ﷺ. Ketika Rasulullah ﷺ kembali, waktu istirahat siang mendapatinya di sebuah lembah yang banyak pohon berdurinya. Orang-orang berpencar berteduh di bawah pepohonan, dan Rasulullah ﷺ berada di bawah naungan sebuah pohon yang padanya beliau gantungkan pedangnya. Jabir berkata: kami tidur sebentar, tiba-tiba Rasulullah ﷺ memanggil kami. Kami menjawabnya, dan ternyata di dekatnya ada seorang Badui yang sedang duduk. Rasulullah ﷺ berkata: "Orang ini menghunus pedangku ketika aku tidur. Aku terbangun, dan pedang itu di tangannya, terhunus. Ia berkata: siapa yang melindungimu dariku? Aku berkata: Allah. Ia berkata: siapa yang melindungimu dariku? Aku berkata: Allah. Ia menyarungkan pedang itu dan duduk." Rasulullah ﷺ tidak menghukumnya, padahal ia telah melakukan itu.'
+  - kind: hadith
+    folded: true
+    page: 84
+    quran_refs: []
+    text_ar: 'وقد رواه مسلم أيضا عن أبى بكر بن أبى شيبة عن عفان عن أبان عن يحيى بن أبى كثير عن أبى سلمة عن جابر قال: أقبلنا مع رسول الله ﷺ حتى إذا كنا بذات الرقاع، وكنا إذا أتينا على شجرة ظليلة تركناها لرسول الله ﷺ فجاءه رجل من المشركين وسيف رسول الله ﷺ معلق بشجرة، فأخذ سيف رسول الله فاخترطه وقال لرسول الله ﷺ تخافنى؟ قال: لا. قال فمن يمنعك منى؟ قال: الله يمنعني منك قال: فهدده أصحاب رسول الله ﷺ فأغمد السيف وعلقه. قال: ونودي بالصلاة فصلى بطائفة ركعتين ثم تأخروا وصلّى بالطائفة الأخرى ركعتين قال: فكانت لرسول الله ﷺ أربع ركعات وللقوم ركعتان وقد علقه البخاري بصيغة الجزم عن أبان به. قال البخاري وقال مسدد عن أبى عوانة عن أبى بشر أن اسم الرجل غورث بن الحارث. وأسند البيهقي من طريق أبى عوانة عن أبى بشر عن سليمان بن قيس عن جابر قال: قاتل رسول الله ﷺ محارب وغطفان بنخل فرأوا من المسلمين غره فجاء رجل منهم يقال له غورث بن الحارث حتى قام على رأس رسول الله ﷺ بالسيف وقال من يمنعك من قال الله فسقط السيف من يده فأخذ رسول الله ﷺ السيف وقال من يمنعك منى فقال كن خير آخذ. قال: تشهد أن لا إله إلا الله؟ قال: لا ولكن أعاهدك على أن لا أقاتلك ولا أكون مع قوم يقاتلونك، فخلى سبيله فأتى أصحابه وقال: جئتكم من عند خير الناس. ثم ذكر صلاة الخوف وانه صلّى أربع ركعات بكل طائفة ركعتين. وقد أورد البيهقي هنا طرق صلاة الخوف بذات الرقاع عن صالح بن خوات بن جبير عن سهل بن أبى حثمة، وحديث الزهري عن سالم عن أبيه في صلاة الخوف بنجد وموضع ذلك كتاب الأحكام. والله أعلم'
+    text:
+      fr: 'Muslim le rapporte aussi, avec sa chaîne, de Jābir, qui dit : nous revenions avec le Messager d''Allah ﷺ, et quand nous fûmes à Dhāt ar-Riqāʿ... Quand nous arrivions à un arbre ombreux, nous le laissions au Messager d''Allah ﷺ. Un homme des polythéistes vint à lui, le sabre du Messager d''Allah ﷺ étant suspendu à un arbre. Il prit le sabre du Messager d''Allah, le tira et dit au Messager d''Allah ﷺ : « Me crains-tu ? » Il dit : « Non. » Il dit : « Qui te protégera de moi ? » Il dit : « Allah me protège de toi. » Il dit : les compagnons du Messager d''Allah ﷺ le menacèrent. Il rengaina le sabre et le suspendit. Il dit : on appela à la prière, et il pria deux rakʿas avec un groupe, puis ils reculèrent, et il pria avec l''autre groupe deux rakʿas. Il dit : il y eut pour le Messager d''Allah ﷺ quatre rakʿas, et pour les gens deux. Al-Bukhārī l''a cité sans chaîne complète, sur le mode affirmatif, d''Abān. Al-Bukhārī dit que, d''après Musaddad, avec sa chaîne, le nom de l''homme est Ghawrath ibn al-Ḥārith.
+
+
+        Al-Bayhaqī rapporte, avec sa chaîne, de Jābir, qui dit : le Messager d''Allah ﷺ combattit Muḥārib et Ghaṭafān à Nakhl. Ils virent chez les musulmans un moment d''inattention. Un homme d''entre eux, appelé Ghawrath ibn al-Ḥārith, vint se tenir au-dessus de la tête du Messager d''Allah ﷺ avec le sabre et dit : « Qui te protégera de moi ? » Il dit : « Allah. » Le sabre tomba de sa main. Le Messager d''Allah ﷺ prit le sabre et dit : « Qui te protégera de moi ? » Il dit : « Sois le meilleur de ceux qui saisissent. » Il dit : « Attestes-tu qu''il n''y a de divinité qu''Allah ? » Il dit : « Non, mais je prends envers toi l''engagement de ne pas te combattre et de ne pas être avec des gens qui te combattent. » Il le laissa aller. Il vint à ses compagnons et dit : « Je viens à vous de chez le meilleur des gens. » Puis il a mentionné la prière de la peur, et qu''il pria quatre rakʿas, deux avec chaque groupe.
+
+
+        Al-Bayhaqī a donné ici les voies de la prière de la peur à Dhāt ar-Riqāʿ, de Ṣāliḥ ibn Khawwāt ibn Jubayr, de Sahl ibn Abī Ḥathma, et le hadith d''az-Zuhrī, de Sālim, de son père, sur la prière de la peur au Najd. La place de cela est le livre des Règles, et Allah sait mieux.'
+      en: 'Muslim also reported it, with his chain, from Jabir, who said: we came back with the Messenger of Allah ﷺ, until, when we were at Dhat ar-Riqa''... When we came upon a shady tree, we used to leave it to the Messenger of Allah ﷺ. A man of the polytheists came to him while the sword of the Messenger of Allah ﷺ was hanging on a tree. He took the sword of the Messenger of Allah, drew it and said to the Messenger of Allah ﷺ: "Do you fear me?" He said: "No." He said: "Who will protect you from me?" He said: "Allah protects me from you." He said: the companions of the Messenger of Allah ﷺ threatened him. He sheathed the sword and hung it up. He said: the call to prayer was given, and he prayed two rak''as with one group, then they moved back, and he prayed two rak''as with the other group. He said: so there were four rak''as for the Messenger of Allah ﷺ and two for the people. Al-Bukhari cited it without a full chain, in the affirmative form, from Aban. Al-Bukhari said that, from Musaddad, with his chain, the man''s name is Ghawrath ibn al-Harith.
+
+
+        Al-Bayhaqi reported, with his chain, from Jabir, who said: the Messenger of Allah ﷺ fought Muharib and Ghatafan at Nakhl. They saw the Muslims off their guard. A man of them called Ghawrath ibn al-Harith came and stood over the head of the Messenger of Allah ﷺ with the sword and said: "Who will protect you from me?" He said: "Allah." The sword fell from his hand. The Messenger of Allah ﷺ took the sword and said: "Who will protect you from me?" He said: "Be the best of those who seize." He said: "Do you testify that there is no god but Allah?" He said: "No, but I pledge to you that I will not fight you and will not be with people who fight you." He let him go. He came to his companions and said: "I have come to you from the best of people." Then he mentioned the prayer of fear, and that he prayed four rak''as, two with each group.
+
+
+        Al-Bayhaqi gave here the ways of the prayer of fear at Dhat ar-Riqa'', from Salih ibn Khawwat ibn Jubayr, from Sahl ibn Abi Hathma, and the hadith of az-Zuhri, from Salim, from his father, on the prayer of fear in Najd. The place of that is the book of Rulings, and Allah knows best.'
+      id: 'Muslim juga meriwayatkannya, dengan sanadnya, dari Jabir, yang berkata: kami datang bersama Rasulullah ﷺ hingga ketika kami berada di Dzatur Riqa''... Apabila kami mendapati pohon yang rindang, kami membiarkannya untuk Rasulullah ﷺ. Seorang laki-laki dari kaum musyrik datang kepadanya, sedang pedang Rasulullah ﷺ tergantung di sebuah pohon. Ia mengambil pedang Rasulullah, menghunusnya, dan berkata kepada Rasulullah ﷺ: "Apakah engkau takut kepadaku?" Beliau berkata: "Tidak." Ia berkata: "Siapa yang melindungimu dariku?" Beliau berkata: "Allah melindungiku darimu." Ia berkata: para sahabat Rasulullah ﷺ mengancamnya. Ia menyarungkan pedang itu dan menggantungkannya. Ia berkata: dikumandangkanlah panggilan shalat, dan beliau shalat dua rakaat dengan satu kelompok, kemudian mereka mundur, dan beliau shalat dua rakaat dengan kelompok yang lain. Ia berkata: maka bagi Rasulullah ﷺ empat rakaat dan bagi orang-orang dua rakaat. Al-Bukhari menyebutkannya secara mu''allaq dengan bentuk yang pasti dari Aban. Al-Bukhari berkata bahwa, dari Musaddad, dengan sanadnya, nama orang itu Ghaurats bin al-Harits.
+
+
+        Al-Baihaqi meriwayatkan, dengan sanadnya, dari Jabir, yang berkata: Rasulullah ﷺ memerangi Muharib dan Ghathafan di Nakhl. Mereka melihat kelengahan pada kaum muslimin. Seorang laki-laki dari mereka yang disebut Ghaurats bin al-Harits datang hingga berdiri di atas kepala Rasulullah ﷺ dengan pedang dan berkata: "Siapa yang melindungimu dariku?" Beliau berkata: "Allah." Pedang itu jatuh dari tangannya. Rasulullah ﷺ mengambil pedang itu dan berkata: "Siapa yang melindungimu dariku?" Ia berkata: "Jadilah sebaik-baik orang yang menangkap." Beliau berkata: "Apakah engkau bersaksi bahwa tidak ada tuhan selain Allah?" Ia berkata: "Tidak, tetapi aku berjanji kepadamu bahwa aku tidak akan memerangimu dan tidak akan bersama kaum yang memerangimu." Beliau melepaskannya. Ia mendatangi teman-temannya dan berkata: "Aku datang kepada kalian dari sisi sebaik-baik manusia." Kemudian ia menyebutkan shalat khauf, dan bahwa beliau shalat empat rakaat, dua rakaat dengan setiap kelompok.
+
+
+        Al-Baihaqi membawakan di sini jalur-jalur shalat khauf di Dzatur Riqa'', dari Shalih bin Khawwat bin Jubair, dari Sahl bin Abi Hatsmah, dan hadis az-Zuhri, dari Salim, dari ayahnya, tentang shalat khauf di Najd. Tempatnya adalah kitab hukum-hukum, dan Allah lebih mengetahui.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا طلب غورث من النبي ﷺ؟
+      fr: Que demanda Ghawrath au Prophète ﷺ ?
+      en: What did Ghawrath ask of the Prophet ﷺ?
+      id: Apa yang diminta Ghaurats dari Nabi ﷺ?
+    options:
+      ar:
+      - أن ينظر إلى سيفه
+      - أن يعطيه مالا
+      - أن يعلمه القرآن
+      - أن يطلق أسيرا
+      fr:
+      - De regarder son sabre
+      - De lui donner de l'argent
+      - De lui enseigner le Coran
+      - De libérer un captif
+      en:
+      - To look at his sword
+      - To give him money
+      - To teach him the Qur'an
+      - To free a captive
+      id:
+      - Melihat pedangnya
+      - Memberinya harta
+      - Mengajarinya Al-Qur'an
+      - Membebaskan seorang tawanan
+  - block: 2
+    question:
+      ar: أين علق النبي ﷺ سيفه عند القائلة؟
+      fr: Où le Prophète ﷺ avait-il suspendu son sabre à l'heure de la sieste ?
+      en: Where had the Prophet ﷺ hung his sword at the midday rest?
+      id: Di mana Nabi ﷺ menggantungkan pedangnya saat istirahat siang?
+    options:
+      ar:
+      - بشجرة
+      - على باب خيمة
+      - على ناقته
+      - عند جابر
+      fr:
+      - À un arbre
+      - À l'entrée d'une tente
+      - Sur sa chamelle
+      - Chez Jābir
+      en:
+      - On a tree
+      - At the door of a tent
+      - On his she-camel
+      - With Jabir
+      id:
+      - Pada sebuah pohon
+      - Pada pintu kemah
+      - Pada untanya
+      - Pada Jabir
+  - block: 2
+    question:
+      ar: ماذا فعل النبي ﷺ بالأعرابي؟
+      fr: Que fit le Prophète ﷺ au Bédouin ?
+      en: What did the Prophet ﷺ do to the Bedouin?
+      id: Apa yang dilakukan Nabi ﷺ terhadap orang Badui itu?
+    options:
+      ar:
+      - لم يعاقبه
+      - أمر بقتله
+      - حبسه
+      - أخذ سلاحه
+      fr:
+      - Il ne le punit pas
+      - Il ordonna de le tuer
+      - Il l'emprisonna
+      - Il prit ses armes
+      en:
+      - He did not punish him
+      - He ordered him killed
+      - He imprisoned him
+      - He took his weapons
+      id:
+      - Beliau tidak menghukumnya
+      - Beliau memerintahkan membunuhnya
+      - Beliau memenjarakannya
+      - Beliau mengambil senjatanya
+- id: riqa.04
+  title:
+    ar: الحارسان
+    fr: Les deux veilleurs
+    en: The two watchmen
+    id: Dua penjaga
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 85
+    quran_refs: []
+    text_ar: '§قصة الّذي أصيبت امرأته في هذه الغزوة§ قال محمد بن إسحاق حدّثنى عمى صدقة بن يسار عن عقيل بن جابر عن جابر بن عبد الله قال: خرجنا مع رسول الله ﷺ في غزوة ذات الرقاع من نخل فأصاب رجل امرأة رجل من المشركين فلما انصرف رسول الله ﷺ قافلا، أتى زوجها وكان غائبا، فلما أخبر الخبر حلف لا ينتهي حتى يهريق في أصحاب محمد دما فخرج يتبع إثر رسول الله ﷺ فنزل رسول الله ﷺ منزلا فقال من رجل يكلؤنا ليلتنا فانتدب رجل من المهاجرين ورجل من الأنصار. فقالا: نحن يا رسول الله، قال: فكونا بفم الشعب من الوادي، وهما عمار بن ياسر وعباد بن بشر فلما خرجا الى فم الشعب قال الأنصاري للمهاجرى: أي الليل تحب أن أكفيكه أوله أم آخره؟ قال: بل اكفني أوله، فاضطجع المهاجري فنام وقام الأنصاري يصلى،'
+    text:
+      fr: '§L''histoire de celui dont la femme fut atteinte durant cette expédition§
+
+
+        Muḥammad ibn Isḥāq rapporte, avec sa chaîne, de Jābir ibn ʿAbd Allāh, qui dit : nous sortîmes avec le Messager d''Allah ﷺ dans l''expédition de Dhāt ar-Riqāʿ, depuis Nakhl. Un homme atteignit la femme d''un homme des polythéistes. Quand le Messager d''Allah ﷺ s''en retourna, son mari, qui était absent, arriva. Quand on lui apprit la nouvelle, il jura de ne pas s''arrêter avant d''avoir versé du sang parmi les compagnons de Muḥammad. Il sortit, suivant les traces du Messager d''Allah ﷺ. Le Messager d''Allah ﷺ s''arrêta à une halte et dit : « Quel homme nous gardera cette nuit ? » Un homme des Émigrés et un homme des Ansar s''offrirent et dirent : « Nous, ô Messager d''Allah. » Il dit : « Soyez à l''entrée du défilé, dans la vallée. » C''étaient ʿAmmār ibn Yāsir et ʿAbbād ibn Bishr.
+
+
+        Quand ils furent sortis vers l''entrée du défilé, l''Ansar dit à l''Émigré : « Quelle partie de la nuit aimes-tu que je t''épargne, le début ou la fin ? » Il dit : « Épargne-moi plutôt le début. » L''Émigré se coucha et dormit, et l''Ansar se leva pour prier.'
+      en: '§The story of the man whose wife was struck in this expedition§
+
+
+        Muhammad ibn Ishaq reported, with his chain, from Jabir ibn ''Abd Allah, who said: we went out with the Messenger of Allah ﷺ in the expedition of Dhat ar-Riqa'', from Nakhl. A man struck the wife of a man of the polytheists. When the Messenger of Allah ﷺ was on his way back, her husband, who had been absent, came. When he was told the news, he swore not to stop until he had shed blood among the companions of Muhammad. He went out following the tracks of the Messenger of Allah ﷺ. The Messenger of Allah ﷺ stopped at a halting place and said: "What man will guard us tonight?" A man of the Emigrants and a man of the Ansar volunteered and said: "We will, O Messenger of Allah." He said: "Be at the mouth of the pass, in the valley." They were ''Ammar ibn Yasir and ''Abbad ibn Bishr.
+
+
+        When they had gone out to the mouth of the pass, the Ansari said to the Emigrant: "Which part of the night would you like me to spare you, its beginning or its end?" He said: "Spare me its beginning, rather." The Emigrant lay down and slept, and the Ansari stood up to pray.'
+      id: '§Kisah orang yang istrinya tertimpa dalam perang ini§
+
+
+        Muhammad bin Ishaq meriwayatkan, dengan sanadnya, dari Jabir bin ''Abdullah, yang berkata: kami keluar bersama Rasulullah ﷺ dalam perang Dzatur Riqa'' dari Nakhl. Seorang laki-laki mengenai istri seorang laki-laki dari kaum musyrik. Ketika Rasulullah ﷺ dalam perjalanan pulang, suaminya yang tadinya tidak ada datang. Ketika diberi tahu beritanya, ia bersumpah tidak akan berhenti hingga menumpahkan darah di antara sahabat-sahabat Muhammad. Ia keluar mengikuti jejak Rasulullah ﷺ. Rasulullah ﷺ singgah di suatu tempat dan berkata: "Siapa orang yang akan menjaga kita malam ini?" Seorang dari Muhajirin dan seorang dari Anshar menawarkan diri dan berkata: "Kami, wahai Rasulullah." Beliau berkata: "Beradalah kalian berdua di mulut celah gunung, di lembah itu." Keduanya adalah ''Ammar bin Yasir dan ''Abbad bin Bisyr.
+
+
+        Ketika keduanya telah keluar ke mulut celah itu, orang Anshar berkata kepada orang Muhajirin: "Bagian malam mana yang engkau suka aku cukupkan bagimu, awalnya atau akhirnya?" Ia berkata: "Cukupkanlah bagiku awalnya." Orang Muhajirin itu berbaring lalu tidur, dan orang Anshar itu berdiri shalat.'
+  - kind: text
+    folded: false
+    page: 85
+    quran_refs: []
+    text_ar: 'قال: وأتى الرجل فلما رأى شخص الرجل عرف أنه ربيئة القوم فرمى بسهم فوضعه فيه فانتزعه ووضعه وثبت قائما قال: ثم رمى بسهم آخر فوضعه فيه فنزعه فوضعه وثبت قائما قال ثم عاد له بالثالث فوضعه فيه فنزعه فوضعه ثم ركع وسجد ثم أهبّ صاحبه فقال: اجلس فقد أثبت قال: فوثب الرجل فلما رآهما عرف أنه قد نذرا به فهرب قال: ولما رأى المهاجري ما بالأنصاري من الدماء قال سبحان الله أفلا أهببتنى أول ما رماك قال كنت في سورة أقرؤها فلم أحب أن أقطعها حتى أنفذها فلما تابع على الرمي ركعت فآذنتك وأيم الله لولا أن أضيع ثعرا أمرنى رسول الله ﷺ بحفظه لقطع نفسي قبل أن أقطعها أو أنفذها.'
+    text:
+      fr: 'Il dit : l''homme arriva. Quand il vit la silhouette de l''homme, il sut que c''était le guetteur des gens. Il tira une flèche et la planta en lui. Il l''arracha, la posa et resta debout. Il dit : puis il tira une autre flèche et la planta en lui. Il l''arracha, la posa et resta debout. Il dit : puis il recommença une troisième fois et la planta en lui. Il l''arracha, la posa, puis s''inclina et se prosterna. Puis il réveilla son compagnon et dit : « Assieds-toi, je suis touché. » Il dit : l''homme bondit. Quand l''autre les vit tous deux, il sut qu''ils étaient alertés contre lui, et il s''enfuit.
+
+
+        Il dit : quand l''Émigré vit le sang qui était sur l''Ansar, il dit : « Gloire à Allah ! Que ne m''as-tu réveillé dès qu''il a tiré sur toi ? » Il dit : « J''étais dans une sourate que je récitais, et je n''ai pas aimé la couper avant de l''achever. Quand il a tiré sur moi coup sur coup, je me suis incliné et je t''ai averti. Par Allah, si ce n''était de peur de perdre un poste [le texte porte « thaʿr », lire : thaghr] que le Messager d''Allah ﷺ m''a ordonné de garder, il aurait coupé mon souffle avant que je la coupe ou que je l''achève. »'
+      en: 'He said: the man came. When he saw the figure of the man, he knew that he was the lookout of the people. He shot an arrow and planted it in him. He pulled it out, put it down and stayed standing. He said: then he shot another arrow at him and planted it in him. He pulled it out, put it down and stayed standing. He said: then he came back at him with the third and planted it in him. He pulled it out, put it down, then bowed and prostrated. Then he woke his companion and said: "Sit up, for I have been hit." He said: the man leapt up. When the other saw the two of them, he knew that they were alerted to him, and he fled.
+
+
+        He said: when the Emigrant saw the blood on the Ansari, he said: "Glory be to Allah! Why did you not wake me when he first shot at you?" He said: "I was in a sura that I was reciting, and I did not like to break it off until I finished it. When he kept shooting at me, I bowed and let you know. By Allah, were it not that I would lose a post [the text has "tha''r", read: thaghr] that the Messenger of Allah ﷺ ordered me to guard, he would have cut off my breath before I broke it off or finished it."'
+      id: 'Ia berkata: laki-laki itu datang. Ketika melihat sosok orang itu, ia tahu bahwa ia pengintai kaum itu. Ia melepaskan anak panah dan menancapkannya padanya. Orang itu mencabutnya, meletakkannya, dan tetap berdiri. Ia berkata: kemudian ia melepaskan anak panah lain dan menancapkannya padanya. Orang itu mencabutnya, meletakkannya, dan tetap berdiri. Ia berkata: kemudian ia mengulanginya dengan yang ketiga dan menancapkannya padanya. Orang itu mencabutnya, meletakkannya, kemudian rukuk dan sujud. Kemudian ia membangunkan temannya dan berkata: "Duduklah, aku telah terkena." Ia berkata: orang itu melompat bangun. Ketika melihat keduanya, laki-laki itu tahu bahwa keduanya telah waspada terhadapnya, lalu ia lari.
+
+
+        Ia berkata: ketika orang Muhajirin melihat darah pada orang Anshar itu, ia berkata: "Mahasuci Allah! Mengapa engkau tidak membangunkanku sejak pertama ia memanahmu?" Ia berkata: "Aku sedang dalam surah yang kubaca, dan aku tidak suka memutusnya hingga menyelesaikannya. Ketika ia memanahku bertubi-tubi, aku rukuk lalu memberitahumu. Demi Allah, seandainya bukan karena aku akan menyia-nyiakan pos [teks memuat "tsa''r", baca: tsaghr] yang diperintahkan Rasulullah ﷺ kepadaku untuk menjaganya, tentu ia telah memutus nyawaku sebelum aku memutusnya atau menyelesaikannya."'
+  - kind: chain
+    folded: true
+    page: 85
+    quran_refs: []
+    text_ar: هكذا ذكره ابن إسحاق في المغازي وقد رواه أبو داود عن أبى توبة عن عبد الله بن المبارك عن ابن إسحاق به. وقد ذكر الواقدي عن عبد الله العمرى عن أخيه عبيد الله عن القاسم بن محمد عن صالح بن خوات عن أبيه حديث صلاة الخوف بطوله قال وكان رسول الله ﷺ قد أصاب في محالهم نسوة، وكان في السبي جارية وضيئة وكان زوجها يحبها فحلف ليطلبن محمدا ولا يرجع حتى يصيب دما أو يخلص صاحبته ثم ذكر من السياق نحو ما أورده محمد بن إسحاق.
+    text:
+      fr: 'C''est ainsi qu''Ibn Isḥāq l''a mentionné dans les Maghāzī ; Abū Dāwūd l''a rapporté, avec sa chaîne, d''Ibn Isḥāq. Al-Wāqidī a mentionné, avec sa chaîne, de Ṣāliḥ ibn Khawwāt, de son père, le hadith de la prière de la peur tout au long. Il dit : le Messager d''Allah ﷺ avait pris des femmes dans leurs campements, et parmi les captives était une jeune femme belle, que son mari aimait. Il jura de poursuivre Muḥammad et de ne pas revenir avant d''avoir versé du sang ou délivré sa compagne. Puis il a mentionné un récit semblable à celui de Muḥammad ibn Isḥāq.'
+      en: 'So Ibn Ishaq mentioned it in the Maghazi; Abu Dawud reported it, with his chain, from Ibn Ishaq. Al-Waqidi mentioned, with his chain, from Salih ibn Khawwat, from his father, the hadith of the prayer of fear at length. He said: the Messenger of Allah ﷺ had taken women in their encampments, and among the captives was a beautiful young woman whose husband loved her. He swore that he would pursue Muhammad and not return until he had shed blood or freed his companion. Then he mentioned an account like the one given by Muhammad ibn Ishaq.'
+      id: 'Demikianlah Ibnu Ishaq menyebutkannya dalam al-Maghazi; Abu Dawud meriwayatkannya, dengan sanadnya, dari Ibnu Ishaq. Al-Waqidi menyebutkan, dengan sanadnya, dari Shalih bin Khawwat, dari ayahnya, hadis shalat khauf selengkapnya. Ia berkata: Rasulullah ﷺ telah mendapatkan beberapa perempuan di tempat-tempat tinggal mereka, dan di antara tawanan ada seorang perempuan muda yang cantik, yang dicintai suaminya. Ia bersumpah akan mengejar Muhammad dan tidak kembali hingga menumpahkan darah atau membebaskan pasangannya. Kemudian ia menyebutkan penuturan serupa dengan yang dibawakan Muhammad bin Ishaq.'
+  - kind: text
+    folded: false
+    page: 86
+    quran_refs: []
+    text_ar: قال الواقدي وكان جابر بن عبد الله يقول بينا أنا مع رسول الله ﷺ إذ جاء رجل من أصحابه بفرخ طائر ورسول الله ﷺ ينظر اليه فأقبل اليه أبواه أو أحدهما حتى طرح نفسه في يدي الّذي أخذ فرخه فرأيت أن الناس عجبوا من ذلك فقال رسول الله ﷺ أتعجبون من هذا الطائر أخذتم فرخه فطرح نفسه رحمة لفرخه فو الله لربكم أرحم بكم من هذا الطائر بفرخه
+    text:
+      fr: 'Al-Wāqidī dit : Jābir ibn ʿAbd Allāh disait : tandis que j''étais avec le Messager d''Allah ﷺ, un homme de ses compagnons vint avec un petit d''oiseau, et le Messager d''Allah ﷺ le regardait. Ses deux parents, ou l''un d''eux, vinrent vers lui, jusqu''à se jeter dans les mains de celui qui avait pris son petit. Je vis que les gens s''en étonnaient. Le Messager d''Allah ﷺ dit : « Vous étonnez-vous de cet oiseau ? Vous avez pris son petit, et il s''est jeté, par miséricorde pour son petit. Par Allah, votre Seigneur est plus miséricordieux envers vous que cet oiseau envers son petit ! »'
+      en: 'Al-Waqidi said: Jabir ibn ''Abd Allah used to say: while I was with the Messenger of Allah ﷺ, a man of his companions came with a young bird, and the Messenger of Allah ﷺ was looking at it. Its two parents, or one of them, came to it, until it threw itself into the hands of the one who had taken its young. I saw that the people marvelled at that. The Messenger of Allah ﷺ said: "Do you marvel at this bird? You took its young, and it threw itself down out of mercy for its young. By Allah, your Lord is more merciful to you than this bird is to its young!"'
+      id: 'Al-Waqidi berkata: Jabir bin ''Abdullah biasa berkata: ketika aku bersama Rasulullah ﷺ, seorang laki-laki dari sahabatnya datang membawa seekor anak burung, dan Rasulullah ﷺ melihatnya. Kedua induknya, atau salah satunya, datang kepadanya hingga menjatuhkan diri ke tangan orang yang mengambil anaknya. Aku melihat orang-orang heran akan hal itu. Rasulullah ﷺ berkata: "Apakah kalian heran akan burung ini? Kalian mengambil anaknya, lalu ia menjatuhkan dirinya karena kasih sayang kepada anaknya. Demi Allah, Tuhan kalian lebih menyayangi kalian daripada burung ini terhadap anaknya!"'
+  quiz:
+  - block: 0
+    question:
+      ar: من حرس المسلمين تلك الليلة؟
+      fr: Qui garda les musulmans cette nuit-là ?
+      en: Who guarded the Muslims that night?
+      id: Siapa yang menjaga kaum muslimin malam itu?
+    options:
+      ar:
+      - عمار بن ياسر وعباد بن بشر
+      - أبو بكر وعمر
+      - جابر وبلال
+      - أبو ذر وعثمان
+      fr:
+      - ʿAmmār ibn Yāsir et ʿAbbād ibn Bishr
+      - Abū Bakr et ʿUmar
+      - Jābir et Bilāl
+      - Abū Dharr et ʿUthmān
+      en:
+      - '''Ammar ibn Yasir and ''Abbad ibn Bishr'
+      - Abu Bakr and 'Umar
+      - Jabir and Bilal
+      - Abu Dharr and 'Uthman
+      id:
+      - '''Ammar bin Yasir dan ''Abbad bin Bisyr'
+      - Abu Bakr dan 'Umar
+      - Jabir dan Bilal
+      - Abu Dzar dan 'Utsman
+  - block: 1
+    question:
+      ar: لماذا لم يوقظ الأنصاري صاحبه أول ما رمي؟
+      fr: Pourquoi l'Ansar n'éveilla-t-il pas son compagnon à la première flèche ?
+      en: Why did the Ansari not wake his companion at the first arrow?
+      id: Mengapa orang Anshar itu tidak membangunkan temannya pada panah pertama?
+    options:
+      ar:
+      - كره أن يقطع السورة
+      - لم يشعر بالسهم
+      - ظنه ميتا
+      - خاف العدو
+      fr:
+      - Il n'aimait pas couper sa sourate
+      - Il ne sentit pas la flèche
+      - Il le croyait mort
+      - Il craignait l'ennemi
+      en:
+      - He did not like to break off his sura
+      - He did not feel the arrow
+      - He thought him dead
+      - He feared the enemy
+      id:
+      - Ia tidak suka memutus surahnya
+      - Ia tidak merasakan panah
+      - Ia mengira temannya mati
+      - Ia takut kepada musuh
+  - block: 3
+    question:
+      ar: ماذا قال النبي ﷺ عن الطائر وفرخه؟
+      fr: Que dit le Prophète ﷺ à propos de l'oiseau et de son petit ?
+      en: What did the Prophet ﷺ say about the bird and its young?
+      id: Apa kata Nabi ﷺ tentang burung dan anaknya?
+    options:
+      ar:
+      - لربكم أرحم بكم منه بفرخه
+      - لا تصيدوا الطير
+      - إنه من الجنة
+      - إنه رسول إليكم
+      fr:
+      - Que notre Seigneur est plus miséricordieux envers nous
+      - De ne pas chasser les oiseaux
+      - Qu'il vient du jardin
+      - Qu'il est un messager
+      en:
+      - That our Lord is more merciful to us than it is to its young
+      - Not to hunt birds
+      - That it is from the garden
+      - That it is a messenger
+      id:
+      - Bahwa Tuhan kita lebih menyayangi kita
+      - Agar tidak berburu burung
+      - Bahwa ia dari surga
+      - Bahwa ia seorang utusan
+- id: riqa.05
+  title:
+    ar: جمل جابر
+    fr: Le chameau de Jābir
+    en: Jabir's camel
+    id: Unta Jabir
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 86
+    quran_refs: []
+    text_ar: '§قصة جمل جابر في هذه الغزوة§ قال محمد بن إسحاق: حدثني وهب بن كيسان عن جابر بن عبد الله قال: خرجت مع رسول الله ﷺ الى غزوة ذات الرقاع من نخل على جمل لي ضعيف فلما قفل رسول الله ﷺ جعلت الرفاق تمضى وجعلت أتخلف حتى أدركنى رسول الله ﷺ فقال: مالك يا جابر؟ قلت يا رسول الله أبطأ بى جملي هذا. قال: أنخه، قال فأنخته وأناخ رسول الله ﷺ ثم قال: أعطنى هذه العصا من يدك أو اقطع عصا من شجرة ففعلت فأخذها رسول الله ﷺ فنخسه بها نخسات ثم قال: اركب فركبت فخرج والّذي بعثه بالحق يواهق ناقته مواهقة. قال: وتحدثت مع رسول الله ﷺ فقال: أتبيعني جملك هذا يا جابر؟ قال: قلت بل أهبه لك قال: لا ولكن بعنيه، قال: قلت فسمنيه، قال: قد أخذته بدرهم، قال قلت: لا إذا تغبننى يا رسول الله، قال: فبدرهمين، قال: قلت لا، قال: فلم يزل يرفع لي رسول الله ﷺ حتى بلغ الاوقية، قال فقلت: أفقد رضيت؟ قال: نعم، قلت فهو لك، قال: قد أخذته'
+    text:
+      fr: '§L''histoire du chameau de Jābir durant cette expédition§
+
+
+        Muḥammad ibn Isḥāq rapporte, avec sa chaîne, de Jābir ibn ʿAbd Allāh, qui dit : je sortis avec le Messager d''Allah ﷺ vers l''expédition de Dhāt ar-Riqāʿ, depuis Nakhl, sur un chameau faible que j''avais. Quand le Messager d''Allah ﷺ s''en retourna, les compagnons de route avançaient et je restais en arrière, jusqu''à ce que le Messager d''Allah ﷺ me rejoignît. Il dit : « Qu''as-tu, ô Jābir ? » Je dis : « Ô Messager d''Allah, ce chameau à moi m''a retardé. » Il dit : « Fais-le s''agenouiller. » Je le fis s''agenouiller, et le Messager d''Allah ﷺ fit s''agenouiller le sien. Puis il dit : « Donne-moi ce bâton que tu as à la main », ou « coupe-moi un bâton à un arbre ». Je le fis. Le Messager d''Allah ﷺ le prit et l''en piqua quelques fois, puis dit : « Monte. » Je montai, et il partit, par Celui qui l''a envoyé avec la vérité, en rivalisant d''allure avec sa chamelle.
+
+
+        Je parlai avec le Messager d''Allah ﷺ. Il dit : « Me vends-tu ton chameau que voici, ô Jābir ? » Je dis : « Je te le donne plutôt. » Il dit : « Non, mais vends-le-moi. » Je dis : « Alors fixe-m''en le prix. » Il dit : « Je le prends pour un dirham. » Je dis : « Non, alors tu me léserais, ô Messager d''Allah ! » Il dit : « Pour deux dirhams. » Je dis : « Non. » Le Messager d''Allah ﷺ ne cessa de monter pour moi jusqu''à atteindre l''once. Je dis : « En es-tu satisfait ? » Il dit : « Oui. » Je dis : « Il est à toi. » Il dit : « Je l''ai pris. »'
+      en: '§The story of Jabir''s camel in this expedition§
+
+
+        Muhammad ibn Ishaq reported, with his chain, from Jabir ibn ''Abd Allah, who said: I went out with the Messenger of Allah ﷺ to the expedition of Dhat ar-Riqa'', from Nakhl, on a weak camel of mine. When the Messenger of Allah ﷺ turned back, the companions kept going on and I kept falling behind, until the Messenger of Allah ﷺ caught up with me. He said: "What is the matter, O Jabir?" I said: "O Messenger of Allah, this camel of mine has slowed me down." He said: "Make it kneel." I made it kneel, and the Messenger of Allah ﷺ made his kneel. Then he said: "Give me this stick from your hand", or "cut me a stick from a tree". I did so. The Messenger of Allah ﷺ took it and prodded it with it a few times, then said: "Mount." I mounted, and it went off, by the One who sent him with the truth, keeping pace with his she-camel.
+
+
+        I talked with the Messenger of Allah ﷺ. He said: "Will you sell me this camel of yours, O Jabir?" I said: "Rather, I give it to you." He said: "No, but sell it to me." I said: "Then name me a price for it." He said: "I take it for a dirham." I said: "No, then you would be cheating me, O Messenger of Allah!" He said: "Then for two dirhams." I said: "No." The Messenger of Allah ﷺ kept raising it for me until he reached the ounce. I said: "Are you then satisfied?" He said: "Yes." I said: "It is yours." He said: "I have taken it."'
+      id: '§Kisah unta Jabir dalam perang ini§
+
+
+        Muhammad bin Ishaq meriwayatkan, dengan sanadnya, dari Jabir bin ''Abdullah, yang berkata: aku keluar bersama Rasulullah ﷺ ke perang Dzatur Riqa'' dari Nakhl di atas seekor untaku yang lemah. Ketika Rasulullah ﷺ kembali, teman-teman seperjalanan terus maju dan aku tertinggal, hingga Rasulullah ﷺ menyusulku. Beliau berkata: "Ada apa denganmu, wahai Jabir?" Aku berkata: "Wahai Rasulullah, untaku ini melambatkanku." Beliau berkata: "Derumkanlah ia." Aku menderumkannya, dan Rasulullah ﷺ menderumkan untanya. Kemudian beliau berkata: "Berikan kepadaku tongkat di tanganmu itu", atau "potonglah untukku sebatang tongkat dari pohon". Aku melakukannya. Rasulullah ﷺ mengambilnya dan mencocok unta itu dengannya beberapa kali, kemudian berkata: "Naiklah." Aku naik, dan ia berjalan, demi Yang mengutusnya dengan kebenaran, menyamai laju unta betinanya.
+
+
+        Aku berbincang dengan Rasulullah ﷺ. Beliau berkata: "Maukah engkau menjual untamu ini kepadaku, wahai Jabir?" Aku berkata: "Aku hadiahkan saja kepadamu." Beliau berkata: "Tidak, tetapi juallah kepadaku." Aku berkata: "Kalau begitu, sebutkanlah harganya kepadaku." Beliau berkata: "Aku mengambilnya dengan satu dirham." Aku berkata: "Tidak, kalau begitu engkau merugikanku, wahai Rasulullah!" Beliau berkata: "Dengan dua dirham." Aku berkata: "Tidak." Rasulullah ﷺ terus menaikkannya untukku hingga mencapai satu uqiyah. Aku berkata: "Sudahkah engkau rida?" Beliau berkata: "Ya." Aku berkata: "Ia milikmu." Beliau berkata: "Aku telah mengambilnya."'
+  - kind: text
+    folded: false
+    page: 86
+    quran_refs: []
+    text_ar: 'ثم قال: يا جابر هل تزوجت بعد، قال قلت: نعم يا رسول الله، قال: أثيبا أم بكرا، قال: قلت بل ثيبا، قال: أفلا جارية تلاعبها وتلاعبك، قال: قلت يا رسول الله ان أبى أصيب يوم أحد وترك بنات له سبعا فنكحت امرأة جامعة تجمع رءوسهن فتقوم عليهنّ. قال: أصبت ان شاء الله، أما انا لو جئنا صرارا أمرنا بجزور فنحرت فأقمنا عليها يومنا ذلك وسمعت بنا فنفضت نمارقها، قال: فقلت والله يا رسول الله ما لنا نمارق، قال: انها ستكون فإذا أنت قدمت فاعمل عملا كيسا، قال: فلما جئنا صرارا أمر رسول الله ﷺ بجزور فنحرت وأقمنا عليها ذلك اليوم، فلما أمسى رسول الله ﷺ دخل ودخلنا. قال: فحدثت المرأة الحديث وما قال لي رسول الله ﷺ، قالت: فدونك فسمع وطاعة فلما أصبحت أخذت برأس الجمل فأقبلت به حتى أنخته على باب رسول الله ﷺ ثم جلست في المسجد قريبا منه، قال: وخرج رسول الله ﷺ فرأى الجمل فقال: ما هذا، قالوا: يا رسول الله هذا جمل جاء به جابر، قال: فأين جابر، فدعيت له، قال فقال: يا ابن أخى خذ برأس جملك فهو لك، قال: ودعا بلالا فقال: اذهب بجابر فأعطه أوقية، قال: فذهبت معه فأعطانى أوقية وزادني شيئا يسيرا، قال: فو الله ما زال ينمى عندي ويرى مكانه من بيننا حتى أصيب أمس فيما أصيب لنا. يعنى يوم الحرة.'
+    text:
+      fr: 'Puis il dit : « Ô Jābir, t''es-tu déjà marié ? » Je dis : « Oui, ô Messager d''Allah. » Il dit : « Une femme déjà mariée ou une vierge ? » Je dis : « Une femme déjà mariée. » Il dit : « Que n''est-ce une jeune fille, avec qui tu jouerais et qui jouerait avec toi ? » Je dis : « Ô Messager d''Allah, mon père a été frappé le jour d''Uḥud et a laissé sept filles à lui. J''ai épousé une femme rassembleuse, qui les réunisse et s''occupe d''elles. » Il dit : « Tu as bien fait, si Allah le veut. Quant à nous, si nous arrivions à Ṣirār, nous ordonnerions qu''un chameau soit égorgé, et nous y resterions ce jour-là ; elle entendrait parler de nous et secouerait ses coussins. » Je dis : « Par Allah, ô Messager d''Allah, nous n''avons pas de coussins ! » Il dit : « Il y en aura. Quand tu arriveras, agis en homme avisé. »
+
+
+        Il dit : quand nous arrivâmes à Ṣirār, le Messager d''Allah ﷺ ordonna un chameau, qui fut égorgé, et nous y restâmes ce jour-là. Quand vint le soir, le Messager d''Allah ﷺ entra, et nous entrâmes. Je racontai à la femme l''affaire et ce que m''avait dit le Messager d''Allah ﷺ. Elle dit : « Fais donc, j''entends et j''obéis. » Au matin, je pris la tête du chameau et l''amenai jusqu''à le faire s''agenouiller à la porte du Messager d''Allah ﷺ. Puis je m''assis dans la mosquée, près de lui. Le Messager d''Allah ﷺ sortit, vit le chameau et dit : « Qu''est-ce que cela ? » On dit : « Ô Messager d''Allah, c''est un chameau que Jābir a amené. » Il dit : « Où est donc Jābir ? » On m''appela à lui. Il dit : « Ô fils de mon frère, prends la tête de ton chameau, il est à toi. » Il appela Bilāl et dit : « Va avec Jābir et donne-lui une once. » J''allai avec lui, et il me donna une once et m''ajouta un petit quelque chose. Il dit : par Allah, il ne cessa de croître chez moi, et l''on voyait sa place parmi nous, jusqu''à ce qu''il fût frappé hier avec ce qui nous a été frappé, c''est-à-dire le jour d''al-Ḥarra.'
+      en: 'Then he said: "O Jabir, have you married yet?" I said: "Yes, O Messenger of Allah." He said: "A woman married before or a virgin?" I said: "A woman married before." He said: "Why not a young girl, with whom you would play and who would play with you?" I said: "O Messenger of Allah, my father was struck on the day of Uhud and left seven daughters of his. So I married a woman who gathers, who would bring them together and look after them." He said: "You have done right, if Allah wills. As for us, if we came to Sirar, we would order a camel to be slaughtered and stay there that day; she would hear of us and shake out her cushions." I said: "By Allah, O Messenger of Allah, we have no cushions!" He said: "There will be some. When you arrive, act wisely."
+
+
+        He said: when we came to Sirar, the Messenger of Allah ﷺ ordered a camel, which was slaughtered, and we stayed there that day. When evening came, the Messenger of Allah ﷺ went in, and we went in. I told the woman the story and what the Messenger of Allah ﷺ had said to me. She said: "Go ahead, I hear and obey." In the morning I took the camel by the head and brought it until I made it kneel at the door of the Messenger of Allah ﷺ. Then I sat in the mosque near him. The Messenger of Allah ﷺ came out, saw the camel and said: "What is this?" They said: "O Messenger of Allah, this is a camel that Jabir brought." He said: "Where then is Jabir?" I was called to him. He said: "O son of my brother, take your camel by the head, it is yours." He called Bilal and said: "Go with Jabir and give him an ounce." I went with him, and he gave me an ounce and added me a little something. He said: by Allah, it kept growing with me, and its place among us was seen, until it was struck yesterday among what was struck of ours, meaning on the day of al-Harra.'
+      id: 'Kemudian beliau berkata: "Wahai Jabir, sudahkah engkau menikah?" Aku berkata: "Ya, wahai Rasulullah." Beliau berkata: "Janda atau perawan?" Aku berkata: "Janda." Beliau berkata: "Mengapa bukan gadis muda yang engkau bermain dengannya dan ia bermain denganmu?" Aku berkata: "Wahai Rasulullah, ayahku gugur pada hari Uhud dan meninggalkan tujuh anak perempuannya. Maka aku menikahi seorang perempuan yang mengumpulkan, yang menghimpun mereka dan mengurus mereka." Beliau berkata: "Engkau benar, insya Allah. Adapun kita, seandainya kita sampai di Shirar, kita akan memerintahkan seekor unta disembelih dan tinggal di sana hari itu; ia mendengar tentang kita dan mengibaskan bantal-bantalnya." Aku berkata: "Demi Allah, wahai Rasulullah, kami tidak punya bantal!" Beliau berkata: "Sungguh akan ada. Apabila engkau tiba, berbuatlah dengan bijak."
+
+
+        Ia berkata: ketika kami sampai di Shirar, Rasulullah ﷺ memerintahkan seekor unta, lalu disembelih, dan kami tinggal di sana hari itu. Ketika petang, Rasulullah ﷺ masuk dan kami pun masuk. Aku menceritakan kepada perempuan itu perihalnya dan apa yang dikatakan Rasulullah ﷺ kepadaku. Ia berkata: "Lakukanlah, aku mendengar dan taat." Pada pagi hari aku memegang kepala unta itu dan membawanya hingga menderumkannya di pintu Rasulullah ﷺ. Kemudian aku duduk di masjid dekat beliau. Rasulullah ﷺ keluar, melihat unta itu, dan berkata: "Apa ini?" Mereka berkata: "Wahai Rasulullah, ini unta yang dibawa Jabir." Beliau berkata: "Di mana Jabir?" Aku dipanggil menghadapnya. Beliau berkata: "Wahai putra saudaraku, peganglah kepala untamu, ia milikmu." Beliau memanggil Bilal dan berkata: "Pergilah bersama Jabir dan berilah ia satu uqiyah." Aku pergi bersamanya, dan ia memberiku satu uqiyah dan menambahiku sedikit. Ia berkata: demi Allah, unta itu terus berkembang padaku dan terlihat kedudukannya di antara kami, hingga ia terkena kemarin bersama apa yang menimpa kami, yakni pada hari al-Harrah.'
+  - kind: chain
+    folded: true
+    page: 87
+    quran_refs:
+    - 9:111
+    - '10:26'
+    - 3:169
+    text_ar: 'وقد أخرجه صاحب الصحيح من حديث عبيد الله بن عمر العمرى عن وهب بن كيسان عن جابر بنحوه. قال السهيليّ: في هذا الحديث اشارة الى ما كان أخبر به رسول الله ﷺ جابر بن عبد الله أن الله أحياء والده وكلمه فقال له تمنّ عليّ. وذلك أنه شهيد وقد قال الله تعالى ﴿إِنَّ اللهَ اِشْتَرى مِنَ الْمُؤْمِنِينَ أَنْفُسَهُمْ وَأَمْوالَهُمْ﴾ وزادهم على ذلك في قوله ﴿لِلَّذِينَ أَحْسَنُوا الْحُسْنى وَزِيادَةٌ﴾ ثم جمع لهم بين العوض والمعوض فرد عليهم أرواحهم التي اشتراها منهم فقال ﴿وَلا تَحْسَبَنَّ الَّذِينَ قُتِلُوا فِي سَبِيلِ اللهِ أَمْواتاً بَلْ أَحْياءٌ عِنْدَ رَبِّهِمْ يُرْزَقُونَ﴾ والروح للإنسان بمنزلة المطية كما قال ذلك عمر بن عبد العزيز. قال: فلذلك اشترى رسول الله ﷺ من جابر جمله وهو مطيته فأعطاه ثمنه ثم رده عليه وزاده مع ذلك. قال ففيه تحقيق لما كان أخبره به عن أبيه. وهذا الّذي سلكه السهيليّ هاهنا اشارة غريبة وتخيّل بديع والله سبحانه وتعالى أعلم. وقد ترجم الحافظ البيهقي في كتابه (دلائل النبوة) على هذا الحديث في هذه الغزوة فقال: باب ما كان ظهر في غزاته هذه من بركاته وآياته في جمل جابر بن عبد الله رضي الله عنه. وهذا الحديث له طرق عن جابر وألفاظ كثيرة وفيه اختلاف كثير في كمية ثمن الجمل وكيفية ما اشترط في البيع. وتحرير ذلك واستقصاؤه لائق بكتاب البيع من الأحكام والله أعلم. وقد جاء تقييده بهذه الغزوة وجاء تقييده بغيرها كما سيأتي ومستبعد تعداد ذلك والله أعلم'
+    text:
+      fr: 'L''auteur du Ṣaḥīḥ l''a donné, avec sa chaîne, de Jābir, de façon semblable. As-Suhaylī dit : dans ce hadith il y a une allusion à ce que le Messager d''Allah ﷺ avait appris à Jābir ibn ʿAbd Allāh : qu''Allah avait rendu la vie à son père, lui avait parlé et lui avait dit : « Souhaite auprès de Moi. » C''est qu''il est un martyr, et Allah le Très-Haut a dit : {Allah a acheté aux croyants leurs personnes et leurs biens}. Et Il leur a ajouté à cela, dans Sa parole : {À ceux qui ont bien agi, la plus belle récompense, et un surcroît}. Puis Il a réuni pour eux le prix et ce dont il est le prix : Il leur a rendu leurs âmes, qu''Il leur avait achetées, et a dit : {Et ne crois surtout pas morts ceux qui ont été tués dans le chemin d''Allah : ils sont vivants, auprès de leur Seigneur, pourvus}. L''âme est pour l''homme comme la monture, ainsi que l''a dit ʿUmar ibn ʿAbd al-ʿAzīz. Il dit : c''est pourquoi le Messager d''Allah ﷺ acheta à Jābir son chameau, qui est sa monture, lui en donna le prix, puis le lui rendit, et lui ajouta encore avec cela. Il dit : il y a là la confirmation de ce qu''il lui avait appris de son père.
+
+
+        Cette voie qu''a suivie as-Suhaylī ici est une allusion singulière et une belle imagination, et Allah, glorifié et exalté, sait mieux. Le ḥāfiẓ al-Bayhaqī, dans son livre (Dalāʾil an-nubuwwa), a donné un titre à ce hadith, dans cette expédition ; il a dit : « Chapitre de ce qui parut, dans cette expédition à lui, de ses bénédictions et de ses signes, au sujet du chameau de Jābir ibn ʿAbd Allāh, qu''Allah l''agrée. » Ce hadith a, de Jābir, des voies et des termes nombreux, avec beaucoup de divergences sur le montant du prix du chameau et sur la manière dont fut posée la condition dans la vente. Établir cela et l''épuiser convient au livre de la vente, dans les Règles, et Allah sait mieux. Il est venu rattaché à cette expédition, et il est venu rattaché à une autre, comme on le verra ; il est improbable que cela se soit répété, et Allah sait mieux.'
+      en: 'The author of the Sahih gave it, with his chain, from Jabir, in similar form. As-Suhayli said: in this hadith there is an allusion to what the Messenger of Allah ﷺ had told Jabir ibn ''Abd Allah: that Allah had given life to his father, had spoken to him and said to him: "Make a wish of Me." That is because he is a martyr, and Allah the Most High said: {Allah has bought from the believers their selves and their wealth}. And He gave them more than that in His word: {For those who did good is the best reward, and an increase}. Then He joined for them the price and what it is the price of: He gave them back their souls, which He had bought from them, and said: {And do not ever think of those who were killed in the path of Allah as dead: rather they are alive, with their Lord, provided for}. The soul is to man like the mount, as ''Umar ibn ''Abd al-''Aziz said. He said: that is why the Messenger of Allah ﷺ bought from Jabir his camel, which is his mount, gave him its price, then gave it back to him and gave him more besides. He said: in this is a confirmation of what he had told him about his father.
+
+
+        This path that as-Suhayli took here is a singular allusion and a fine fancy, and Allah, glorified and exalted, knows best. The hafiz al-Bayhaqi, in his book (Dala''il an-nubuwwa), gave this hadith a heading in this expedition; he said: "Chapter of what appeared, in this expedition of his, of his blessings and signs, concerning the camel of Jabir ibn ''Abd Allah, may Allah be pleased with him." This hadith has, from Jabir, many ways and wordings, with much difference on the amount of the camel''s price and on how the condition was set in the sale. Settling this and going through it all befits the book of sale, in the Rulings, and Allah knows best. It has come tied to this expedition, and it has come tied to another, as will come; it is unlikely that it happened more than once, and Allah knows best.'
+      id: 'Penulis ash-Shahih mengeluarkannya, dengan sanadnya, dari Jabir, dengan yang serupa. As-Suhaili berkata: dalam hadis ini ada isyarat kepada apa yang telah dikabarkan Rasulullah ﷺ kepada Jabir bin ''Abdullah: bahwa Allah menghidupkan ayahnya, berbicara kepadanya, dan berkata kepadanya: "Mintalah kepada-Ku." Itu karena ia seorang syahid, dan Allah Ta''ala telah berfirman: {Sungguh Allah telah membeli dari orang-orang mukmin diri dan harta mereka}. Dan Dia menambahkan bagi mereka lebih dari itu dalam firman-Nya: {Bagi orang-orang yang berbuat baik ada yang terbaik dan tambahan}. Kemudian Dia menghimpun bagi mereka antara harga dan yang dihargai: Dia mengembalikan kepada mereka ruh mereka yang telah Dia beli dari mereka, dan berfirman: {Dan janganlah sekali-kali engkau mengira orang-orang yang terbunuh di jalan Allah itu mati; tetapi mereka hidup, di sisi Rabb mereka, diberi rezeki}. Ruh bagi manusia seperti tunggangan, sebagaimana dikatakan ''Umar bin ''Abd al-''Aziz. Ia berkata: karena itulah Rasulullah ﷺ membeli dari Jabir untanya, yang merupakan tunggangannya, memberinya harganya, kemudian mengembalikannya kepadanya, dan menambahinya pula. Ia berkata: di dalamnya ada pembenaran atas apa yang telah beliau kabarkan tentang ayahnya.
+
+
+        Jalan yang ditempuh as-Suhaili di sini adalah isyarat yang ganjil dan khayalan yang indah, dan Allah Subhanahu wa Ta''ala lebih mengetahui. Al-Hafizh al-Baihaqi, dalam kitabnya (Dala''il an-Nubuwwah), memberi judul atas hadis ini dalam perang ini; ia berkata: "Bab apa yang tampak dalam perangnya ini dari berkah-berkah dan tanda-tandanya pada unta Jabir bin ''Abdullah, semoga Allah meridainya." Hadis ini mempunyai banyak jalur dan lafaz dari Jabir, dan di dalamnya banyak perbedaan tentang jumlah harga unta itu dan bagaimana syarat dalam jual beli itu. Penelitian dan penelusurannya layak bagi kitab jual beli dalam hukum-hukum, dan Allah lebih mengetahui. Telah datang keterangan yang mengaitkannya dengan perang ini, dan telah datang yang mengaitkannya dengan yang lain, sebagaimana akan datang; kecil kemungkinan itu terjadi berulang, dan Allah lebih mengetahui.'
+  quiz:
+  - block: 0
+    question:
+      ar: بكم اشترى النبي ﷺ جمل جابر أخيرا؟
+      fr: À quel prix le Prophète ﷺ acheta-t-il finalement le chameau ?
+      en: For what price did the Prophet ﷺ finally buy the camel?
+      id: Dengan harga berapa Nabi ﷺ akhirnya membeli unta itu?
+    options:
+      ar:
+      - بأوقية
+      - بدرهم
+      - بدرهمين
+      - بمائة دينار
+      fr:
+      - Une once
+      - Un dirham
+      - Deux dirhams
+      - Cent dinars
+      en:
+      - An ounce
+      - A dirham
+      - Two dirhams
+      - A hundred dinars
+      id:
+      - Satu uqiyah
+      - Satu dirham
+      - Dua dirham
+      - Seratus dinar
+  - block: 1
+    question:
+      ar: لماذا تزوج جابر امرأة ثيبا؟
+      fr: Pourquoi Jābir épousa-t-il une femme déjà mariée ?
+      en: Why did Jabir marry a woman married before?
+      id: Mengapa Jabir menikahi seorang janda?
+    options:
+      ar:
+      - لتقوم على أخواته السبع
+      - لأنها غنية
+      - بأمر أبيه
+      - لأنها من قريش
+      fr:
+      - Pour qu'elle s'occupe de ses sept sœurs
+      - Parce qu'elle était riche
+      - Sur l'ordre de son père
+      - Parce qu'elle était de Quraysh
+      en:
+      - So that she would look after his seven sisters
+      - Because she was rich
+      - By order of his father
+      - Because she was of Quraysh
+      id:
+      - Agar mengurus ketujuh saudarinya
+      - Karena ia kaya
+      - Atas perintah ayahnya
+      - Karena ia dari Quraisy
+  - block: 1
+    question:
+      ar: ماذا فعل النبي ﷺ بالجمل في المدينة؟
+      fr: Que fit le Prophète ﷺ du chameau à Médine ?
+      en: What did the Prophet ﷺ do with the camel in Medina?
+      id: Apa yang dilakukan Nabi ﷺ dengan unta itu di Madinah?
+    options:
+      ar:
+      - رده إلى جابر مع ثمنه
+      - نحره
+      - أعطاه بلالا
+      - باعه
+      fr:
+      - Il le rendit à Jābir avec son prix
+      - Il l'égorgea
+      - Il le donna à Bilāl
+      - Il le vendit
+      en:
+      - He gave it back to Jabir with its price
+      - He slaughtered it
+      - He gave it to Bilal
+      - He sold it
+      id:
+      - Beliau mengembalikannya kepada Jabir beserta harganya
+      - Beliau menyembelihnya
+      - Beliau memberikannya kepada Bilal
+      - Beliau menjualnya

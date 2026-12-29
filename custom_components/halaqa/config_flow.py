@@ -1,7 +1,7 @@
 """Config flow for Halaqa.
 
 One Halaqa entry per Home Assistant instance. Each subentry follows one
-module (khatm, hifz, hadith, fiqh, anbiya) for one Home Assistant user,
+module (khatm, hifz, hadith, fiqh, anbiya, sira) for one Home Assistant user,
 with its own settings. Adding one starts with a menu: which module to add.
 """
 
@@ -39,47 +39,49 @@ from homeassistant.helpers.selector import (
 )
 from homeassistant.util import dt as dt_util
 
+from .anbiya import DEFAULT_DAYS_PER_EPISODE
+from .audio import DEFAULT_RECITER, DEFAULT_REPEAT, MODE_PASSAGE, MODES, RECITERS
 from .const import (
+    CONF_BOOK,
+    CONF_COLLECTION,
+    CONF_DAILY_AMOUNT,
+    CONF_DAYS,
+    CONF_DAYS_PER_EPISODE,
+    CONF_DAYS_PER_HADITH,
+    CONF_DAYS_PER_UNIT,
+    CONF_DIRECTION,
+    CONF_END_DATE,
+    CONF_EXCLUDE_TAGS,
+    CONF_KITABS,
+    CONF_KNOWN_HADITHS,
+    CONF_KNOWN_KITABS,
+    CONF_KNOWN_SURAHS,
+    CONF_LANGUAGE,
+    CONF_MAX_INTERVAL,
+    CONF_MEDIA_PLAYER,
+    CONF_MODULE,
+    CONF_NEW_PER_DAY,
+    CONF_PACE,
+    CONF_PLAY_MODE,
+    CONF_RECITER,
     CONF_RECORDING_RETENTION,
     CONF_REMINDER_DELAY,
     CONF_REMINDER_NOTIFY,
     CONF_REMINDER_PRAYER,
-    CONF_USTADH_PHONE,
-    DEFAULT_RECORDING_RETENTION,
-    DEFAULT_REMINDER_DELAY,
-    CONF_BOOK,
-    CONF_DAILY_AMOUNT,
-    CONF_DAYS_PER_EPISODE,
-    CONF_DAYS_PER_UNIT,
-    CONF_EXCLUDE_TAGS,
-    CONF_KITABS,
-    CONF_KNOWN_KITABS,
-    CONF_DAYS,
-    CONF_DAYS_PER_HADITH,
-    CONF_COLLECTION,
-    CONF_KNOWN_HADITHS,
-    CONF_LANGUAGE,
-    CONF_DIRECTION,
-    CONF_END_DATE,
-    CONF_KNOWN_SURAHS,
-    CONF_MAX_INTERVAL,
-    CONF_MODULE,
-    CONF_MEDIA_PLAYER,
-    CONF_NEW_PER_DAY,
-    CONF_PLAY_MODE,
-    CONF_RECITER,
     CONF_REPEAT,
     CONF_SEGMENT,
-    CONF_VERSES_PER_PASSAGE,
-    CONF_PACE,
     CONF_TAJWEED_THEME,
     CONF_UNIT,
     CONF_USER_ID,
+    CONF_USTADH_PHONE,
     CONF_VALIDATORS,
+    CONF_VERSES_PER_PASSAGE,
     DEFAULT_DAILY_AMOUNT,
     DEFAULT_DAYS,
     DEFAULT_MAX_INTERVAL,
     DEFAULT_NEW_PER_DAY,
+    DEFAULT_RECORDING_RETENTION,
+    DEFAULT_REMINDER_DELAY,
     DEFAULT_VERSES_PER_PASSAGE,
     DOMAIN,
     MODULE_ANBIYA,
@@ -87,46 +89,43 @@ from .const import (
     MODULE_HADITH,
     MODULE_HIFZ,
     MODULE_KHATM,
+    MODULE_SIRA,
     MODULES,
     PACE_DAILY,
     PACE_DAYS,
     PACE_END_DATE,
     PACES,
+    STORY_MODULES,
     SUBENTRY_LEARNER,
     UNIT_PAGE,
     UNITS,
     subentry_module,
     subentry_title,
 )
-from .audio import DEFAULT_REPEAT, DEFAULT_RECITER, MODE_PASSAGE, MODES, RECITERS
-from .anbiya import DEFAULT_DAYS_PER_EPISODE
-from .fiqh import (
-    DEFAULT_DAYS_PER_UNIT,
-    DEFAULT_MAX_INTERVAL as DEFAULT_FIQH_MAX_INTERVAL,
-)
+from .fiqh import DEFAULT_DAYS_PER_UNIT, expand, unit_key
+from .fiqh import DEFAULT_MAX_INTERVAL as DEFAULT_FIQH_MAX_INTERVAL
 from .fiqh_library import (
     DEFAULT_BOOK,
-    LANGUAGES as FIQH_LANGUAGES,
-    TAGS as FIQH_TAGS,
     FiqhBook,
     async_get_fiqh_library,
     localized,
 )
-from .fiqh import expand, unit_key
+from .fiqh_library import LANGUAGES as FIQH_LANGUAGES
+from .fiqh_library import TAGS as FIQH_TAGS
 from .hadith import (
     DEFAULT_DAYS_PER_HADITH,
-    DEFAULT_MAX_INTERVAL as DEFAULT_HADITH_MAX_INTERVAL,
     hadith_key,
 )
+from .hadith import DEFAULT_MAX_INTERVAL as DEFAULT_HADITH_MAX_INTERVAL
 from .hadith_coordinator import hadith_title
 from .hadith_library import (
     COLLECTIONS,
     DEFAULT_COLLECTION,
     DEFAULT_LANGUAGE,
-    LANGUAGES as HADITH_LANGUAGES,
     CollectionIndex,
 )
-from .hifz import DIRECTION_REVERSE, DIRECTIONS, DEFAULT_SEGMENT, SEGMENTS
+from .hadith_library import LANGUAGES as HADITH_LANGUAGES
+from .hifz import DEFAULT_SEGMENT, DIRECTION_REVERSE, DIRECTIONS, SEGMENTS
 from .reminder import prayer_sensors
 from .source import BundledMadaniSource
 from .tajweed import BUILTIN_THEMES, DEFAULT_THEME
@@ -1119,24 +1118,35 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
         self, user_input: dict[str, Any] | None = None
     ) -> SubentryFlowResult:
         """Add the stories of the prophets for a user: language and pace."""
-        options = await self._user_options(MODULE_ANBIYA)
+        return await self._add_stories(MODULE_ANBIYA, user_input)
+
+    async def async_step_sira(
+        self, user_input: dict[str, Any] | None = None
+    ) -> SubentryFlowResult:
+        """Add the life of the Prophet for a user: language and pace."""
+        return await self._add_stories(MODULE_SIRA, user_input)
+
+    async def _add_stories(
+        self, module: str, user_input: dict[str, Any] | None
+    ) -> SubentryFlowResult:
+        options = await self._user_options(module)
         if not options:
-            return self.async_abort(reason="no_user_available_anbiya")
+            return self.async_abort(reason=f"no_user_available_{module}")
         if user_input is not None:
             user_id = user_input[CONF_USER_ID]
             label = next(o["label"] for o in options if o["value"] == user_id)
             return self.async_create_entry(
-                title=subentry_title(MODULE_ANBIYA, label),
+                title=subentry_title(module, label),
                 data={
-                    CONF_MODULE: MODULE_ANBIYA,
+                    CONF_MODULE: module,
                     CONF_USER_ID: user_id,
                     **_anbiya_data(user_input),
                     **_reminder_data(self.hass, user_input),
                 },
-                unique_id=f"{MODULE_ANBIYA}:{user_id}",
+                unique_id=f"{module}:{user_id}",
             )
         return self.async_show_form(
-            step_id="anbiya",
+            step_id=module,
             data_schema=vol.Schema(
                 {
                     vol.Required(CONF_USER_ID): SelectSelector(
@@ -1152,20 +1162,32 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
         self, user_input: dict[str, Any] | None = None
     ) -> SubentryFlowResult:
         """Change the language or the pace. Episodes read are kept."""
+        return await self._reconfigure_stories(user_input)
+
+    async def async_step_reconfigure_sira(
+        self, user_input: dict[str, Any] | None = None
+    ) -> SubentryFlowResult:
+        """Change the language or the pace. Episodes read are kept."""
+        return await self._reconfigure_stories(user_input)
+
+    async def _reconfigure_stories(
+        self, user_input: dict[str, Any] | None
+    ) -> SubentryFlowResult:
         subentry = self._get_reconfigure_subentry()
+        module = subentry_module(subentry.data)
         if user_input is not None:
             return self.async_update_and_abort(
                 self._get_entry(),
                 subentry,
                 data={
-                    CONF_MODULE: MODULE_ANBIYA,
+                    CONF_MODULE: module,
                     CONF_USER_ID: subentry.data[CONF_USER_ID],
                     **_anbiya_data(user_input),
                     **_reminder_data(self.hass, user_input, subentry.data),
                 },
             )
         return self.async_show_form(
-            step_id="reconfigure_anbiya",
+            step_id=f"reconfigure_{module}",
             data_schema=vol.Schema(
                 {
                     **_anbiya_schema(subentry.data),
@@ -1181,8 +1203,8 @@ class LearnerSubentryFlow(ConfigSubentryFlow):
         subentry = self._get_reconfigure_subentry()
         if subentry_module(subentry.data) == MODULE_FIQH:
             return await self.async_step_reconfigure_fiqh(user_input)
-        if subentry_module(subentry.data) == MODULE_ANBIYA:
-            return await self.async_step_reconfigure_anbiya(user_input)
+        if subentry_module(subentry.data) in STORY_MODULES:
+            return await self._reconfigure_stories(user_input)
         if subentry_module(subentry.data) == MODULE_HIFZ:
             return await self.async_step_reconfigure_hifz(user_input)
         if subentry_module(subentry.data) == MODULE_HADITH:

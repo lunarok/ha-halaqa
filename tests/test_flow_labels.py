@@ -88,6 +88,8 @@ async def test_add_and_reconfigure_labels(
           "days_per_unit": 3, "max_interval": 60}, "reconfigure_fiqh"),
         ({"module": "anbiya", "language": "fr", "days_per_episode": 1},
          "reconfigure_anbiya"),
+        ({"module": "sira", "language": "fr", "days_per_episode": 1},
+         "reconfigure_sira"),
     ],
 )
 async def test_reconfigure_labels(

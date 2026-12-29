@@ -21,7 +21,8 @@ kecepatannya.
 - [13. Pengesahan konten oleh guru](#13-pengesahan-konten-oleh-guru)
 - [14. Kuis: menguji yang sudah dipelajari](#14-kuis-menguji-yang-sudah-dipelajari)
 - [15. Anbiya: kisah para nabi](#15-anbiya-kisah-para-nabi)
-- [16. Pertanyaan umum](#16-pertanyaan-umum)
+- [16. Sira: riwayat hidup Nabi ﷺ](#16-sira-riwayat-hidup-nabi-)
+- [17. Pertanyaan umum](#17-pertanyaan-umum)
 
 ---
 
@@ -50,6 +51,7 @@ pilih:
    - **Hadits**: kumpulan hadits (Nawawi, Ibnu Rajab, Bulughul Maram);
    - **Fikih**: matan fikih Syafi'i (Safinah, Abu Syuja', Hadhramiyyah);
    - **Anbiya**: kisah para nabi karya Ibnu Katsir;
+   - **Sira**: riwayat hidup Nabi Muhammad ﷺ karya Ibnu Katsir;
 2. **pengguna** Home Assistant;
 3. pengaturan modul (lihat di bawah).
 
@@ -65,7 +67,7 @@ meskipun perangkat dihapus lalu ditambahkan kembali.
 ### Mengingatkan bacaan setelah salat
 
 Dengan integrasi [Muslim Calendar](https://github.com/lunarok/muslim_calendar),
-setiap perangkat (khatam, hifz, hadits, fikih, anbiya) dapat mengingatkan tugas hari
+setiap perangkat (khatam, hifz, hadits, fikih, anbiya, sira) dapat mengingatkan tugas hari
 ini setelah salat. Pengaturannya ada di **⋮ → Konfigurasi ulang**:
 
 | Pengaturan | Fungsi |
@@ -840,7 +842,7 @@ data:
 
 ## 14. Kuis: menguji yang sudah dipelajari
 
-Kartu **Hifz**, **Hadith**, **Fiqh** dan **Anbiya** memiliki tombol **🎯 Kuis**. Kuis
+Kartu **Hifz**, **Hadith**, **Fiqh**, **Anbiya** dan **Sira** memiliki tombol **🎯 Kuis**. Kuis
 memberi 5, 10 atau 20 pertanyaan tentang apa yang **sudah dipelajari**, lebih
 sering tentang yang masih lemah (lupa, ragu-ragu).
 
@@ -849,12 +851,12 @@ sering tentang yang masih lemah (lupa, ragu-ragu).
 | Hifz | ayat berikutnya, kata yang hilang, nama surah dari sebuah ayat |
 | Hadith | kelanjutan hadits, judul hadits yang dibaca dalam bahasa Arab |
 | Fiqh | menyebutkan di luar kepala isi sebuah daftar (« fardhu wudhu ada enam »), menyebutkan jumlahnya, atau membacakan pasal yang tidak memiliki daftar |
-| Anbiya | apa yang dikatakan kisahnya, dari episode yang sudah dibaca |
+| Anbiya, Sira | apa yang dikatakan kisahnya, dari episode yang sudah dibaca |
 
 - Pertanyaan pilihan ganda dikoreksi oleh kartu. Untuk daftar atau teks yang
   dibacakan, Anda sendiri yang menilai setelah jawaban ditampilkan.
 - Pada hifz, hadits, dan fikih, pertanyaan diambil dari teksnya sendiri, tanpa
-  AI. Pada **Anbiya**, pertanyaan ditulis sebelumnya oleh AI, seperti
+  AI. Pada **Anbiya** dan **Sira**, pertanyaan ditulis sebelumnya oleh AI, seperti
   terjemahannya: ini juga perlu diperiksa, dan kartu pengesahan menampilkannya
   bersama episodenya. Daftar fikih hanya
   ditanyakan jika jumlah isinya sama dengan jumlah yang disebut dalam teks.
@@ -888,8 +890,8 @@ episode), **Hizqil** (2 episode), **al-Yasa'** (2 episode), **Syamwil** (5
 episode), **Dawud** (11 episode), **Sulaiman** (16 episode), **Sya'ya** (2
 episode), **Irmiya** (7 episode), **Danyal** (3 episode), **'Uzair** (5
 episode), **Zakariyya dan Yahya** (8 episode), dan **'Isa** (42 episode).
-Rangkaian ini lengkap, dari Adam sampai 'Isa. Kehidupan Nabi Muhammad
-shallallahu 'alaihi wa sallam tidak termasuk: akan ada modul tersendiri.
+Rangkaian ini lengkap, dari Adam sampai 'Isa. Riwayat hidup Nabi
+Muhammad ﷺ ada di modul tersendiri, [Sira](#16-sira-riwayat-hidup-nabi-).
 
 > ⚠️ Terjemahannya masih **draf** buatan AI yang perlu diperiksa oleh guru. Kartu
 > menampilkannya di bawah setiap episode, dan
@@ -928,7 +930,235 @@ dibaca. Selama kuis, teksnya disembunyikan. Jawaban ditampilkan bersama bagian
 teks yang memuatnya, dan episode yang salah dijawab didaftar di akhir untuk dibaca
 lagi.
 
-## 16. Pertanyaan umum
+## 16. Sira: riwayat hidup Nabi ﷺ
+
+Modul Sira (سيرة) mengajak membaca riwayat hidup Nabi Muhammad ﷺ karya **Ibnu
+Katsir**. Ini lanjutan dari kitab yang sama, *al-Bidayah wan-Nihayah*, dan dibaca
+**seperti [Anbiya](#15-anbiya-kisah-para-nabi)**: satu episode setiap N hari, dalam
+bahasa Arab dengan terjemahan, bagian sekunder dilipat, dan kuis tentang episode
+yang sudah dibaca. Pengaturan dan entitasnya sama, dan kemajuannya terpisah.
+
+Sirah ini panjang: 166 bab, **1.319 episode**. Isinya lengkap, dari nasab Nabi ﷺ
+sampai akhir bukti-bukti kenabiannya. Bab-babnya:
+
+1. **Nasabnya yang mulia ﷺ** (6 episode): nama-namanya, leluhurnya, dan nasabnya
+   sampai 'Adnan.
+2. **Kelahirannya ﷺ** (7 episode): harinya, Tahun Gajah, kedua orang tuanya, cahaya,
+   namanya, tanda-tanda malam itu.
+3. **Penyusuan dan masa kecilnya ﷺ** (9 episode): Halimah, pembelahan dada, wafatnya
+   ibunya, kakeknya, pamannya, rahib Bahira.
+4. **Masa mudanya ﷺ** (9 episode): perang al-Fijar, perjanjian al-Fudhul, pernikahannya
+   dengan Khadijah, pembangunan kembali Ka'bah.
+5. **Kabar gembira tentang kedatangannya ﷺ** (16 episode): para nabi, para rahib dan rabi,
+   Salman al-Farisi, Saif bin Dzi Yazan, suara-suara jin.
+6. **Permulaan wahyu** (11 episode): gua Hira', Khadijah dan Waraqah, terputusnya wahyu,
+   cara wahyu datang, salat pertama.
+7. **Orang-orang pertama yang masuk Islam** (14 episode): 'Ali, Abu Bakar, Bilal, Ibnu Mas'ud,
+   Hamzah, Abu Dzar, dan lainnya.
+8. **Dakwah terang-terangan** (11 episode): bukit ash-Shafa, Abu Lahab dan Abu Jahal,
+   perlindungan Abu Thalib.
+9. **Ujian kaum yang lemah** (10 episode): tawaran Quraisy, tiga pertanyaan, Bilal,
+   keluarga Yasir, Khabbab.
+10. **Perdebatan dengan kaum musyrik** (7 episode): al-Walid dan 'Utbah di hadapan Al-Qur'an,
+    tiga malam mendengarkan, pengakuan Abu Jahal.
+11. **Hijrah ke Habasyah** (10 episode): keberangkatan, Ja'far di hadapan Najasyi, kisah Najasyi
+    dan wafatnya.
+12. **'Umar masuk Islam** (6 episode): di rumah saudarinya, di dekat Ka'bah, pengumuman kepada
+    Quraisy.
+13. **Piagam dan lembah** (9 episode): surat kepada Najasyi, pemboikotan, rayap, para pengejek.
+14. **Pembatalan piagam** (8 episode): kembali dari Habasyah, Abu Bakar dan Ibnu ad-Dughunnah,
+    piagam dirobek.
+15. **Ath-Thufail, para pengejek, dan tahun kelaparan** (10 episode): ath-Thufail dan Daus,
+    Rukanah, akhir para pengejek, taruhan tentang Romawi.
+16. **Isra dan Mikraj** (10 episode): Buraq, Baitulmaqdis, langit, salat lima waktu,
+    pemberitahuan kepada Quraisy.
+17. **Terbelahnya bulan** (4 episode): riwayat para sahabat, para musafir yang ditanya.
+18. **Wafatnya Abu Thalib dan Khadijah** (7 episode): kata-kata terakhir Abu Thalib,
+    pemakamannya, kenangan tentang Khadijah.
+19. **'Aisyah, Saudah, dan perjalanan ke Thaif** (8 episode): dua pernikahan, penolakan Tsaqif,
+    'Addas, malaikat gunung, perlindungan al-Muth'im.
+20. **Seruan kepada kabilah-kabilah** (7 episode): musim haji, penolakan, Abu Bakar dan ahli nasab
+    muda, Bani Syaiban, penyesalan Maisarah.
+21. **Kaum Anshar yang pertama** (8 episode): Suwaid dan Iyas, enam orang Khazraj, al-'Aqabah
+    pertama, Mush'ab di Madinah, keislaman Usaid dan Sa'd bin Mu'adz, kebimbangan Abu Qais.
+22. **Baiat al-'Aqabah yang kedua** (9 episode): kiblat al-Bara', malam di lembah, dua belas naqib,
+    penangkapan Sa'd bin 'Ubadah, berhala 'Amr bin al-Jamuh.
+23. **Permulaan hijrah** (7 episode): Ummu Salamah, rumah Bani Jahsy, 'Umar dan 'Ayyasy, Shuhaib,
+    pertemuan di Dar an-Nadwah, malam persekongkolan.
+24. **Gua Tsur** (6 episode): Abu Bakar menemani Nabi ﷺ, Asma', sarang laba-laba,
+    "dua orang yang Allah menjadi ketiganya".
+25. **Perjalanan menuju Madinah** (7 episode): Suraqah, penantian di Harrah, naungan batu besar, Ummu
+    Ma'bad dan gambarannya tentang Nabi ﷺ, para gembala.
+26. **Memasuki Madinah** (8 episode): penantian kaum Anshar, "Telah terbit purnama atas kami", Quba',
+    unta yang diperintah, rumah Abu Ayyub, keutamaan kaum Anshar dan Madinah.
+27. **Awal tahun pertama** (8 episode): penanggalan hijriah, masjid Quba', Islamnya 'Abdullah bin Salam,
+    Huyai bin Akhthab, khutbah-khutbah pertama.
+28. **Masjid Nabi ﷺ** (8 episode): tanahnya, bata 'Ammar, batang yang merintih, kediaman,
+    kedatangan keluarga, demam Madinah.
+29. **Piagam, persaudaraan, dan azan** (8 episode): piagam Madinah, bersaudara berdua-dua, kemurahan kaum
+    Anshar, kelahiran Ibnu az-Zubair, azan, ekspedisi-ekspedisi pertama.
+30. **Tahun kedua, peperangan-peperangan pertama** (9 episode): Mukhairiq, orang-orang munafik Madinah,
+    al-Abwa', Hamzah di tepi laut, Buwath, al-'Usyairah, Badar yang pertama.
+31. **Bulan haram, kiblat, dan puasa** (8 episode): surat 'Abdullah bin Jahsy, pemindahan kiblat,
+    puasa Ramadan, Id yang pertama.
+32. **Perjalanan ke Badar** (13 episode): kafilah Abu Sufyan, mimpi 'Atikah, musyawarah dengan kaum Anshar,
+    hujan, pendapat al-Hubab.
+33. **Badar, barisan dan doa** (10 episode): pondok, 'Utbah dan Abu Jahl, Sawad, duel,
+    para malaikat, 'Umair bin al-Humam.
+34. **Badar, pertempuran dan malaikat** (9 episode): kisah 'Ali, "Majulah, Haizum!", Iblis dan Suraqah,
+    segenggam kerikil, mereka yang tidak boleh dibunuh.
+35. **Badar, terbunuhnya Abu Jahl dan para pemuka** (10 episode): Abu al-Bakhtari, Umayyah dan Bilal, dua pemuda Anshar,
+    Ibnu Mas'ud, tongkat 'Ukkasyah, mata Qatadah.
+36. **Sumur Badar dan para tawanan** (9 episode): "Wahai penghuni sumur", kesedihan Abu Hudzaifah,
+    musyawarah tentang tawanan, tebusan al-'Abbas, kisah Qubats.
+37. **Rampasan dan kembali ke Madinah** (11 episode): pembagian rampasan, Zaid membawa kabar gembira,
+    an-Nadhr dan 'Uqbah, "Berbuat baiklah kepada mereka", kegembiraan an-Najasyi, akhir Abu Lahab.
+38. **Tebusan para tawanan** (8 episode): Suhail sang orator, Abu al-'Ash dan kalung Khadijah,
+    penyair yang diampuni, persekongkolan dan keislaman 'Umair bin Wahb.
+39. **Orang-orang Badar dan keutamaan mereka** (8 episode): nama dan jumlah mereka, empat belas syuhada,
+    tawanan yang mengajarkan tulisan, Haritsah di al-Firdaus.
+40. **Hijrah Zainab dan syair-syair Badar** (6 episode): keluar dari Makkah, cincin yang dititipkan kepada penggembala,
+    keislaman Abu al-'Ash.
+41. **Akhir tahun 2** (5 episode): perang Sawiq, kedua unta 'Ali, pernikahan 'Ali dan Fathimah.
+42. **Awal tahun 3** (9 episode): Dzu Amarr, Bani Qainuqa', pasukan Zaid, Ka'b bin al-Asyraf.
+43. **Keberangkatan ke Uhud** (8 episode): mimpi Nabi ﷺ, musyawarah, para pemanah, pedang Abu Dujanah.
+44. **Hamzah, Mush'ab dan Hanzhalah** (5 episode): terbunuhnya Hamzah, keislaman Wahsyi, panji, yang dimandikan malaikat.
+45. **Kemunduran di Uhud** (7 episode): para pemanah meninggalkan pos, luka-luka, Abu Sufyan dan 'Umar, Thalhah, Sa'd.
+46. **Cobaan di Uhud** (8 episode): Abu 'Ubaidah, Anas bin an-Nadhr, akhir Ubay bin Khalaf, Ummu 'Umarah.
+47. **Akhir hari Uhud** (9 episode): Quzman, al-Ushairim, 'Amr bin al-Jamuh, doa, Sa'd bin ar-Rabi'.
+48. **Para syuhada Uhud** (8 episode): shalat, Shafiyyah, penguburan, ayah Jabir, burung-burung hijau.
+49. **Kembali ke Madinah dan Hamra' al-Asad** (7 episode): Hamnah, tangisan atas Hamzah, para terluka yang berangkat lagi, Ma'bad.
+50. **Syair-syair Uhud dan akhir tahun ke-3** (6 episode): Hassan, Ka'b bin Malik, 'Abdullah bin Rawahah, Shafiyyah.
+51. **Tahun ke-4: Abu Salamah dan ar-Raji'** (8 episode): 'Ashim dilindungi tawon, Zaid bin ad-Datsinah, dua rakaat Khubaib.
+52. **'Amr bin Umayyah dan Bi'r Ma'unah** (7 episode): orang Badui dengan belati, tujuh puluh qari, 'Amir bin Fuhairah.
+53. **Bani an-Nadhir** (6 episode): batu besar, pengepungan, surah al-Hasyr, 'Amr bin Su'da.
+54. **Bani Lihyan dan Dzatur Riqa'** (5 episode): shalat khauf, Ghaurats, dua penjaga, unta Jabir.
+55. **Badar al-Mau'id dan akhir tahun ke-4** (3 episode): Abu Sufyan tidak datang, kelahiran al-Husain, Ummu Salamah.
+56. **Khandaq, penggalian** (7 episode): Daumatul Jandal, persekutuan, nyanyian, hidangan Jabir, batu besar dan tiga kilatan.
+57. **Pengepungan Khandaq dan kekalahan al-Ahzab** (10 episode): Bani Quraizhah melanggar perjanjian, 'Ali dan 'Amr, Nu'aim, Hudzaifah.
+58. **Bani Quraizhah** (5 episode): perintah Jibril, pengepungan, tobat Abu Lubabah, keputusan Sa'd.
+59. **Wafatnya Sa'd bin Mu'adz** (3 episode): kesyahidan, 'Arasy yang berguncang, syair duka.
+60. **Syair Khandaq dan Quraizhah** (4 episode): Dhirar, Ka'b bin Malik, Hassan bin Tsabit.
+61. **Abu Rafi' dan Khalid bin Sufyan** (3 episode): dua misi, tongkat 'Abdullah bin Unais.
+62. **'Amr di sisi Najasyi, pernikahan Ummu Habibah** (3 episode): keislaman 'Amr bin al-'Ash, Najasyi melangsungkan pernikahan.
+63. **Pernikahan Zainab binti Jahsy dan hijab** (3 episode): Zaid dan Zainab, turunnya hijab, keutamaan Zainab.
+64. **Awal tahun 6 dan Dzu Qarad** (4 episode): Bani Lihyan, Salamah bin al-Akwa', syair.
+65. **Perang Bani al-Mushthaliq** (4 episode): al-Muraisi', ucapan Ibnu Ubay dan putranya, Juwairiyah.
+66. **Berita bohong tentang 'Aisyah** (4 episode): kalung, desas-desus, kebersihannya, Hassan dan Shafwan.
+67. **Al-Hudaibiyah** (8 episode): keberangkatan, unta betina, para utusan, baiat di bawah pohon, perjanjian, Abu Jandal, kemenangan, orang-orang pohon.
+68. **Al-Hudaibiyah menurut al-Bukhari dan akhir tahun 6** (7 episode): 'Urwah, dokumen, Ummu Salamah, Abu Bashir, surah al-Fath, pasukan-pasukan, surat kepada para raja.
+69. **Khaibar: penaklukan** (7 episode): keberangkatan, nyanyian 'Amir, kedatangan saat fajar, panji, 'Ali dan Marhab, para pejuang.
+70. **Khaibar: Shafiyyah, benteng-benteng dan pembagian** (8 episode): larangan-larangan, kelaparan, pernikahan dengan Shafiyyah, perjanjian, Ibnu Rawahah, bagian-bagian, Fadak dan warisan.
+71. **Khaibar: Ja'far, kambing beracun dan kepulangan** (8 episode): para wanita, orang-orang kapal, Aban, Bisyr, Abu Ayyub, tidur sebelum fajar, para syuhada.
+72. **Al-Hajjaj bin 'Ilath, Wadi al-Qura dan pasukan-pasukan** (8 episode): siasat di Makkah, Taima', penduduk Khaibar setelah penaklukan, Usamah, pengintai al-Kadid, Abu Hadrad, Muhallim, api.
+73. **Umrah qadha** (9 episode): nama-namanya, jalan cepat, syair Ibnu Rawahah, tiga malam di Makkah, senjata yang ditinggalkan di Ya'jaj, Maimunah, putri Hamzah, akhir tahun tujuh.
+74. **Keislaman 'Amr bin al-'Ash dan Khalid bin al-Walid** (5 episode): 'Amr di hadapan Najasyi, jalan ke Madinah, surat dan mimpi Khalid, baiatnya, Syuja' dan Ka'b.
+75. **Perang Mu'tah** (12 episode): tiga pemimpin, Ma'an, pertempuran, Khalid, penuturan Nabi ﷺ di atas mimbar, kepulangan, anak-anak yatim Ja'far.
+76. **Para pemimpin dan syuhada Mu'tah** (10 episode): Zaid, Ja'far, 'Abdullah bin Rawahah, para syuhada, syair Hassan dan Ka'b.
+77. **Surat-surat Rasulullah ﷺ kepada para raja** (14 episode): Heraklius dan Abu Sufyan, Kisra, Badzam, al-Muqauqis.
+78. **Dzatus Salasil dan tepi laut** (7 episode): 'Amr dan Abu 'Ubaidah, malam yang dingin, pasukan khabath, wafatnya Najasyi.
+79. **Penaklukan: perjanjian yang dilanggar** (7 episode): malam al-Watir, Abu Sufyan di Madinah, surat Hathib.
+80. **Perjalanan menuju Makkah** (7 episode): puasa di jalan, sepupu yang dimaafkan, keislaman Abu Sufyan, barisan suku-suku.
+81. **Masuk ke Makkah** (6 episode): kepala yang tertunduk, ayah Abu Bakar, panji Sa'd, al-Khandamah, mereka yang diberi ampun, Ummu Hani'.
+82. **Ka'bah dan pengampunan** (8 episode): "Pergilah, kalian bebas", berhala-berhala, azan Bilal, kota yang suci, kaum Anshar, Fadhalah dan Shafwan, Ibnu az-Ziba'ra.
+83. **Khalid dan Bani Jadzimah** (6 episode): syair Hassan, berhala 'Abbas bin Mirdas, Nabi ﷺ berlepas diri, Ibnu 'Umar dan tawanannya, Hubaisy, al-'Uzza.
+84. **Tinggal di Makkah dan baiat** (6 episode): lamanya tinggal, putusan-putusan, baiat dan Hindun, tidak ada hijrah setelah Penaklukan, surah pertolongan, imam cilik.
+85. **Perjalanan ke Hunain** (5 episode): Hawazin berkumpul, pendapat Duraid yang tua, baju-baju besi Shafwan, pohon tempat menggantung senjata, penjaga malam.
+86. **Pertempuran Hunain** (9 episode): penyergapan, Ummu Sulaim, "Aku Nabi, tidak dusta", Abu Qatadah, seruan al-'Abbas, segenggam tanah, Syaibah, Tsaqif, setelah kekalahan.
+87. **Ekspedisi Authas** (5 episode): kematian Duraid, Abu 'Amir dan sepuluh bersaudara, doa Nabi ﷺ, para syuhada, syair-syair 'Abbas bin Mirdas.
+88. **Pengepungan Thaif** (8 episode): gerbang yang ditutup, kubur Abu Righal, pengepungan, budak-budak yang dimerdekakan, manjaniq, keberangkatan, para syuhada, Shakhr al-Ahmasi.
+89. **Pembagian ganimah Hawazin** (7 episode): utusan, jubah, delapan puluh domba untuk satu pukulan, keluhan dan air mata kaum Anshar, 'Abbas bin Mirdas, pemberian-pemberian.
+90. **Di al-Ji'ranah** (4 episode): Malik bin 'Auf, orang yang menentang pembagian, asy-Syaima', an-Nudhair.
+91. **Umrah al-Ji'ranah dan Ka'b bin Zuhair** (10 episode): umrah di malam hari, lelaki yang berwewangian, 'Attab di Makkah, surat Bujair, Ka'b di Madinah, "Su'ad telah pergi", selimut, pujian bagi kaum Anshar, tahun delapan, Dzul Khalashah.
+92. **Perang Tabuk: dari Madinah ke Tabuk** (13 episode): perintah berangkat, persiapan, 'Utsman, orang-orang yang menangis, Abu Musa, keberangkatan, Abu Khaitsamah, Abu Dzar, kehausan, bekal, al-Hijr, angin, mata air.
+93. **Tinggal di Tabuk dan perjalanan pulang** (9 episode): khutbah di dekat pohon kurma, shalat atas orang yang jauh, utusan Heraklius, Ailah, Ukaidir, air Wadi al-Musyaqqaq, Dzul Bijadain, Abu Ruhm, makar di jalan bukit.
+94. **Masjid Dhirar dan Ka'b bin Malik** (8 episode): masjid yang dibakar, tiba di Madinah, lima puluh malam Ka'b dan tobatnya, Abu Lubabah dan tiang-tiang masjid, syair al-'Abbas.
+95. **Utusan Tsaqif dan penghancuran al-Lat** (8 episode): kesyahidan 'Urwah bin Mas'ud, "tidak ada kebaikan dalam agama tanpa shalat", 'Utsman bin Abil 'Ash, al-Mughirah dan beliung, surat untuk Tsaqif.
+96. **Wafatnya Ibnu Ubay dan haji Abu Bakar** (6 episode): shalat atas Ibnu Ubay, hari-hari Anshar oleh Hassan, surah Bara'ah, para penyeru di Mina, peristiwa tahun kesembilan.
+97. **Para utusan: Muzainah, Tamim dan 'Abdul Qais** (8 episode): tahun para utusan, orator dan penyair Tamim, "pada kefasihan ada sihir", al-Asyajj, al-Jarud.
+98. **Tsumamah, Musailimah dan utusan Najran** (9 episode): Tsumamah diikat di masjid, mimpi dua gelang, surat Musailimah, uskup Najran, saling melaknat yang dihindari.
+99. **'Amir bin ath-Thufail, Arbad dan Dhimam** (6 episode): persekongkolan 'Amir dan Arbad, tangan yang kaku di atas pedang, petir, pertanyaan Dhimam bin Tsa'labah.
+100. **Zaid al-Khail dan 'Adi bin Hatim** (7 episode): pelarian 'Adi ke Syam, putri Hatim, bantal kulit, separuh kurma, perempuan pengelana dari al-Hirah.
+101. **Daus, kaum Asy'ari, Murad, Zubaid dan Kindah** (6 episode): "Ya Allah, berilah petunjuk kepada Daus", "iman itu Yaman", janji yang ditepati Abu Bakar, Farwah bin Musaik, 'Amr bin Ma'dikarib, al-Asy'ats.
+102. **Surat-surat ke Yaman, Jarir dan Wa'il bin Hujr** (7 episode): al-A'sya dari Bani Mazin, penduduk Jurasy, surat kepada raja-raja Himyar, surat 'Amr bin Hazm, Jarir bin 'Abdullah.
+103. **Laqith, Ziyad ash-Shuda'i dan Tamim ad-Dari** (8 episode): lima kunci kegaiban, sumur Shuda', perempuan tua dari Tamim, Thariq dan unta merah, Farwah al-Judzami, al-Jassasah.
+104. **Delegasi-delegasi terakhir, dari Asad hingga serigala** (11 episode): Asad, 'Abs, Fazarah dan hujan, Muharib, Kilab, 'Uqail, Sulaim, Hilal, Taghlib, Khaulan, dua puluh perkara al-Azd, utusan binatang buas, jin.
+105. **Tahun 10: Khalid, Abu Musa dan Mu'adz ke Yaman** (8 episode): Bani al-Harits bin Ka'b, "permudahlah", perpisahan dengan Mu'adz dan wasiat-wasiat kepadanya, zakat sapi, utangnya, sang hakim.
+106. **'Ali di Yaman** (6 episode): Buraidah, keislaman Hamdan, unta sedekah, emas yang dibagi, hakim muda, lubang perangkap singa.
+107. **Haji wada': keberangkatan** (8 episode): nama-nama haji ini, empat umrah, keberangkatan dari Madinah, pelana usang, unta yang hilang, lembah al-'Aqiq, wewangian, hewan hadyu.
+108. **Haji wada': memasuki ihram** (8 episode): tempat talbiyah, tunggangan yang tegak, ifrad, tamattu' atau qiran, kesaksian Anas, Hafshah dan 'Aisyah, penggabungan riwayat-riwayat.
+109. **Haji wada': talbiyah dan kisah Jabir** (10 episode): kata-kata talbiyah, kisah panjang Jabir, Shafa dan Marwah, Fathimah dan hewan hadyu, khotbah 'Arafah, dari 'Arafah ke Zamzam, memasuki Makkah.
+110. **Haji wada': tawaf dan sai** (7 episode): 'Umar dan Hajar Aswad, Rukun Yamani, lari kecil, berjalan kaki atau berkendara, Shafa dan Marwah, kerumunan orang, air mata 'Aisyah.
+111. **Haji wada': dari al-Abthah ke 'Arafah** (10 episode): bertahalul, 'Ali tiba dari Yaman, kemah merah, menuju Mina, khotbah, wukuf, semangkuk susu, doa yang paling utama, ampunan dan ayat pada petang itu.
+112. **Haji wada': malam Muzdalifah** (7 episode): "Tenanglah, tenanglah!", "Salat ada di depanmu", kebajikan bukan dengan tergesa-gesa, salat di Jam', yang lemah berangkat di malam hari, sebelum matahari terbit, lembah Muhassir.
+113. **Haji wada': hari kurban** (8 episode): tujuh kerikil kecil, "Ambillah manasik kalian", hewan hadyu, kepala yang dicukur, wewangian, hari yang panjang, air Zamzam, kembali ke Mina.
+114. **Haji wada': hari-hari Mina dan perpisahan dengan Baitullah** (11 episode): "Hari apakah ini?", khotbah-khotbah Mina, "Hendaklah yang hadir menyampaikan kepada yang tidak hadir", ketiga jumrah, surah pertolongan, singgah di al-Muhashshab, tawaf wada', keberangkatan dari Makkah.
+115. **Ghadir Khum** (5 episode): keluhan terhadap 'Ali, khotbah di jalan pulang, "Siapa yang aku adalah maulanya", para saksi di Kufah, yang pasti dan yang tertolak.
+116. **Tahun kesebelas: hitungan peperangan dan pengiriman pasukan** (7 episode): tahun dibuka di Madinah, dua puluh tujuh peperangan, tiga puluh delapan pasukan, "Apakah engkau membelah hatinya?", serban 'Abdurrahman, pasukan Usamah.
+117. **Tanda-tanda yang mengisyaratkan dan awal sakitnya** (9 episode): "Sungguh engkau akan mati", malam di Baqi', "Aduh, kepalaku!", rumah 'Aisyah, hari Kamis, tulisan itu, khotbah terakhir, pintu Abu Bakar, "Inilah punggungku".
+118. **Abu Bakar mengimami salat** (6 episode): "Di mana Abu Bakar?", perempuan-perempuan Yusuf, "Apakah orang-orang sudah salat?", siapa salat di belakang siapa, tirai yang tersingkap, pandangan terakhir.
+119. **Saat-saat terakhir dan wafatnya Nabi ﷺ** (8 episode): demam, wasiat salat, siwak, "ar-Rafiq al-A'la", 'Umar tidak dapat memercayainya, Abu Bakar di sisinya, "Allah hidup dan tidak mati".
+120. **Baiat kepada Abu Bakar dan hari Saqifah** (9 episode): antara wafat dan pemakaman, 'Umar bercerita, "seorang amir dari kami", "Aku bukan yang terbaik di antara kalian", 'Ali dan az-Zubair, persoalan wasiat.
+121. **Waktu wafatnya, usianya, pemandiannya dan kafannya** (5 episode): hari Senin di bulan Rabiul Awal, enam puluh tiga tahun, dimandikan dengan gamisnya, air sumur Ghars, tiga kain putih.
+122. **Salat jenazahnya, pemakamannya dan duka cita** (9 episode): rombongan demi rombongan tanpa imam, dimakamkan di tempat beliau diwafatkan, mimpi 'Aisyah, cincin al-Mughirah, kuburnya, air mata Ummu Aiman.
+123. **Takziah, syair duka dan apa yang beliau tinggalkan** (6 episode): "Pada Allah ada penghiburan", Suhail di Makkah, syair duka Hassan, tidak dinar tidak dirham, pengendara di bawah pohon.
+124. **"Kami tidak diwarisi"** (4 episode): sedekah dan bukan warisan, Fadak, 'Ali memperbarui baiatnya, 'Umar meminta kesaksian para sahabat, Abu Bakar menjenguk Fathimah.
+125. **Istri-istri beliau, Ummahatul Mukminin** (8 episode): Khadijah dan putri-putrinya, sembilan istri yang beliau tinggalkan, urutan pernikahan beliau, Mariyah dan Raihanah.
+126. **Anak-anak beliau** (4 episode): jumlah dan urutan mereka, keempat putrinya, putranya Ibrahim, "mata berlinang dan hati bersedih".
+127. **Para maula beliau** (9 episode): Usamah dan Zaid, Abu Rafi', Tsauban, Safinah dan singa, Salman, Syuqran, Abu Bakrah, Abu Muwaihibah.
+128. **Para budak perempuan beliau** (4 episode): Ummu Aiman "ibuku setelah ibuku", Khulaisah, Razinah, Salma, Syirin, Maimunah, Ummu 'Ayyasy.
+129. **Para pelayan beliau dari kalangan sahabat** (6 episode): Anas bin Malik, Bilal, Dzu Mikhmar, Rabi'ah bin Ka'b, Ibnu Mas'ud, 'Uqbah, Qais, al-Mughirah, al-Miqdad dan susu yang berkah.
+130. **Para penulis dan orang kepercayaan beliau** (10 episode): Ubay bin Ka'b, Khalid bin al-Walid, az-Zubair, Zaid bin Tsabit, 'Amir bin Fuhairah, empat khalifah, Mu'awiyah, cincin, jumlah sahabat.
+131. **Benda milik beliau: cincin, senjata, dan tunggangan** (7 episode): cincin, pedang Dzu al-Faqar, sandal, cawan, celak, mantel, kuda, bagal, dan keledai.
+132. **Syamail: ketampanan beliau yang gemilang** (9 episode): wajah, warna kulit, 'Ali dan rabi Yahudi, mata, cara berjalan, rambut.
+133. **Syamail: tubuh, keharuman, dan cap kenabian** (6 episode): tangan, perawakan, keharuman, Ummu Sulaim, cap kenabian.
+134. **Syamail: digambarkan 'Ali, Ummu Ma'bad, dan Hind** (7 episode): tiga gambaran panjang, tutur kata, kehidupan di rumah, majelis, al-Hasan dan al-Husain.
+135. **Syamail: akhlak beliau** (8 episode): "Akhlaknya adalah Al-Qur'an", pemaafan, keberanian, Anas, Abu 'Umair, kerendahan hati, ucapan, senyuman.
+136. **Syamail: kedermawanan, kerendahan hati dan gurauan beliau** (6 episode): angin yang diembuskan, harta dari al-Bahrain, pekerjaan di rumah, lembaran Sahl, anak unta betina, Zahir.
+137. **Syamail: kezuhudan beliau** (11 episode): hamba dan nabi, tikar, pengendara dan pohon, roti jelai, dua yang hitam, alas tidur, tujuh dinar, Bilal dan utang-utang, duduk bersama kaum lemah.
+138. **Syamail: ibadah, keberanian dan kitab-kitab terdahulu** (10 episode): hamba yang bersyukur, air mata, Badar dan Hunain, gambarannya dalam Taurat, umat Ahmad, gambar para nabi, salam Zaid bin 'Amr.
+139. **Bukti-bukti Kenabian: Al-Qur'an dan riwayat hidupnya** (9 episode): tantangan, Nabi yang ummi, kisah masa lalu, tanda-tanda di segala ufuk, "wahyu", Ibnu Taimiyah tentang riwayat hidup, syariat, umat dan kejujuran beliau.
+140. **Bukti-bukti Kenabian: terbelahnya bulan dan hadis matahari** (11 episode): para sahabat yang melihatnya, mengapa tidak diketahui di seluruh bumi, dan hadis kembalinya matahari yang diteliti jalur demi jalur dan dinilai palsu.
+141. **Bukti-bukti Kenabian: doa meminta hujan** (8 episode): bait Abu Thalib, "di sekitar kami, bukan di atas kami", orang badui dan orang Kinanah, Bani Fazarah, Abu Lubabah, Tabuk, al-'Abbas.
+142. **Bukti-bukti Kenabian: air yang dilipatgandakan** (9 episode): air yang memancar dari bawah jari-jarinya, sumur al-Hudaibiyah, dua pohon, mangkuk Jabir, perempuan dengan dua kantong air, Abu Qatadah dan wadahnya, tujuh kerikil.
+143. **Bukti-bukti Kenabian: susu, minyak samin dan jamuan Abu Thalhah** (11 episode): Abu Hurairah dan Ahlus Shuffah, gembala muda Ibnu Mas'ud, kantong Ummu Sulaim, "makanlah dan jangan menakar", roti Anas, kambing Jabir, pernikahan Zainab.
+144. **Bukti-bukti Kenabian: jamuan yang diberkahi dan bekal perjalanan** (9 episode): jamuan Abu Ayyub, mangkuk Fathimah, pinggan ash-Shiddiq, seratus tiga puluh orang dan hati kambing, sisa bekal di Tabuk, kurma Khandaq.
+145. **Bukti-bukti Kenabian: kurma Jabir, kantong Abu Hurairah dan lengan kambing** (10 episode): utang ayah Jabir, tujuh butir kurma al-'Irbadh, jelai yang ditakar, gilingan yang berputar sendiri, tamu-tamu Nabi ﷺ, kamar 'Umar.
+146. **Bukti-bukti Kenabian: pohon-pohon yang patuh dan batang kurma yang merintih** (11 episode): dua pohon di lembah, tandan yang turun dari pohon kurma, pohon yang bersaksi, sembilan hadis tentang batang kurma.
+147. **Bukti-bukti Kenabian: kerikil yang bertasbih dan unta yang mengadu** (11 episode): kerikil di telapak tangan, batu yang memberi salam, unta-unta yang bersujud, perjalanan Ya'la, unta yang meminta perlindungan.
+148. **Bukti-bukti Kenabian: serigala, singa dan kijang** (7 episode): serigala yang berbicara kepada penggembala, utusan para serigala, singa Safinah, kijang yang kembali.
+149. **Bukti-bukti Kenabian: biawak, burung dan tongkat yang bercahaya** (5 episode): orang badui dan biawak, burung yang kehilangan anaknya, tongkat yang menerangi, Tamim ad-Dari dan api.
+150. **Bukti-bukti Kenabian: karamah para wali dan perkataan orang mati** (8 episode): keledai yang dihidupkan, ibu yang berdoa kepada Allah, al-'Ala' dan laut, Zaid bin Kharijah, bayi yang menjawab.
+151. **Bukti-bukti Kenabian: kesembuhan dan tunggangan yang diberkahi** (6 episode): wanita yang memilih surga, demam yang meminta izin, orang buta, mata dan tunggangan.
+152. **Bukti-bukti Kenabian: doa-doa yang dikabulkan** (9 episode): Ibnu 'Abbas, Anas, ibu Abu Hurairah, Sa'd, suami istri yang didamaikan, penyair, orang yang ditolak bumi.
+153. **Bukti-bukti Kenabian: pertanyaan Ahli Kitab** (11 episode): ruh, sang rabi, empat pertanyaan, anak muda yang sakit, kabar gembira dalam kitab-kitab terdahulu, Wabishah.
+154. **Bukti-bukti Kenabian: apa yang beliau kabarkan dan terjadi** (9 episode): kabar-kabar al-Qur'an, Badar, bangsa Romawi, lembaran yang dimakan rayap, Sa'd dan Umayyah, 'Adi dan al-Hirah, Tsabit bin Qais.
+155. **Bukti-bukti Kenabian: masa depan umat dan para khalifah** (10 episode): Hudzaifah dan keburukan yang akan datang, negeri-negeri yang dibuka, gelang-gelang Kisra, Ibnu Hawalah, kekhalifahan tiga puluh tahun, Abu Bakar, 'Umar dan 'Utsman, 'Ukasyah, Fathimah.
+156. **Bukti-bukti Kenabian: 'Umar, 'Utsman dan pintu fitnah** (8 episode): tangan yang terpanjang, Uwais, Ummu Waraqah, wabah 'Amwas, sumur Aris, batu gilingan Islam, Abu Dzarr.
+157. **Bukti-bukti Kenabian: fitnah-fitnah dan 'Ali bin Abi Thalib** (8 episode): pedang kayu, al-Hau'ab, 'Ali dan az-Zubair, 'Ammar, Khawarij, pembunuhan 'Ali.
+158. **Bukti-bukti Kenabian: al-Hasan, laut dan bangsa Turk** (8 episode): perdamaian al-Hasan, Syam, Ummu Haram, India, bangsa Turk, 'Abdullah bin Salam, Hujr.
+159. **Bukti-bukti Kenabian: al-Husain, al-Harrah dan al-Hajjaj** (8 episode): tanah merah, Karbala', al-Harrah, Ibnu 'Abbas, tiga puluh pendusta, al-Hajjaj.
+160. **Bukti-bukti Kenabian: Bani Umayyah dan Bani al-'Abbas** (7 episode): 'Umar bin 'Abdul 'Aziz, jin Surraq, "seratus tahun lagi", seribu bulan, panji-panji hitam.
+161. **Bukti-bukti Kenabian: dua belas khalifah dan api Hijaz** (7 episode): Baghdad, Malik dan asy-Syafi'i, generasi terbaik, setengah hari, pembaruan setiap abad.
+162. **Bukti-bukti Kenabian: dibandingkan dengan Nuh, Hud dan Shalih** (12 episode): al-Qur'an yang kekal, berjalan di atas air, malaikat gunung, air rahmat, angin timur.
+163. **Bukti-bukti Kenabian: dibandingkan dengan Ibrahim** (11 episode): api yang tidak membakar, kekasih karib dan yang dicintai, tabir-tabir, berhala-berhala, Isra.
+164. **Bukti-bukti Kenabian: dibandingkan dengan Musa, dan matahari yang ditahan** (15 episode): sembilan tanda, batang kurma yang merintih, bulan yang terbelah, air dari jemari, matahari yang ditahan.
+165. **Bukti-bukti Kenabian: dibandingkan dengan Idris, Dawud dan Sulaiman** (11 episode): sebutan yang ditinggikan, pujian para nabi, besi yang lunak, angin, 'ifrit, bahasa burung.
+166. **Bukti-bukti Kenabian: dibandingkan dengan 'Isa** (17 episode): paha depan yang berbicara, mata Qatadah, orang buta yang sembuh, Hidangan, kezuhudan, syair ash-Sharshari.
+
+Bagian-bagian sekunder yang panjang (rantai sanad, riwayat paralel, pembahasan para
+ulama) tetap di tempatnya, dilipat dan diterjemahkan. Tiga bagian yang peka, dalam dua
+episode (bab 3 dan 103), dibiarkan dalam bahasa Arab saja, di bawah "Pendalaman".
+
+> ⚠️ Terjemahan dan pertanyaannya masih **draf** buatan AI yang perlu diperiksa
+> oleh guru.
+
+```yaml
+type: custom:halaqa-sira-card
+language: id # opsi yang sama dengan kartu Anbiya
+```
+
+## 17. Pertanyaan umum
 
 **Kartu menampilkan « Anda belum menjadi pembaca Halaqa ».**
 Tambahkan perangkat modul tersebut untuk pengguna ini (§ 2), atau pilih

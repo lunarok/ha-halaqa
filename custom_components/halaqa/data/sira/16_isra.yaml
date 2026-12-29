@@ -1,0 +1,1501 @@
+format: halaqa-sira/1
+chapter:
+  id: isra
+  order: 16
+  title:
+    ar: الإسراء والمعراج
+    fr: Le voyage nocturne et l'ascension
+    en: The night journey and the ascension
+    id: Isra dan Mikraj
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 3, p. 108-118, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: isra.01
+  title:
+    ar: متى كان الإسراء
+    fr: Quand eut lieu le voyage nocturne
+    en: When the night journey took place
+    id: Kapan Isra terjadi
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 108
+    quran_refs: []
+    text_ar: '§فصل§ في الاسراء برسول الله ﷺ من مكة إلى بيت المقدس ثم عروجه من هناك إلى السموات وما رأى هنالك من الآيات ذكر ابن عساكر أحاديث الاسراء في أوائل البعثة، وأما ابن إسحاق فذكرها في هذا الموطن بعد البعثة بنحو من عشر سنين، وروى البيهقي من طريق موسى بن عقبة عن الزهري أنه قال: أسرى برسول الله ﷺ قبل خروجه إلى المدينة بسنة. قال: وكذلك ذكره ابن لهيعة عن أبى الأسود عن عروة.'
+    text:
+      fr: '§Section§
+
+
+        Sur le voyage nocturne du Messager d''Allah ﷺ de La Mecque à Jérusalem, puis son ascension de là vers les cieux et les signes qu''il y vit. Ibn ʿAsākir a mentionné les hadiths du voyage nocturne au début de la mission. Ibn Isḥāq, lui, les a mentionnés à cette place, une dizaine d''années après la mission. Al-Bayhaqī rapporte, par Mūsā ibn ʿUqba, qu''az-Zuhrī dit : on fit voyager de nuit le Messager d''Allah ﷺ un an avant son départ pour Médine. Il dit : Ibn Lahīʿa l''a mentionné de même, d''Abū al-Aswad, de ʿUrwa.'
+      en: '§Section§
+
+
+        On the night journey of the Messenger of Allah ﷺ from Mecca to Jerusalem, then his ascension from there to the heavens and the signs he saw there. Ibn ''Asakir mentioned the hadiths of the night journey at the beginning of the mission. As for Ibn Ishaq, he mentioned them at this place, about ten years after the mission. Al-Bayhaqi reported, through Musa ibn ''Uqba, that az-Zuhri said: the Messenger of Allah ﷺ was taken on the night journey a year before his departure to Medina. He said: Ibn Lahi''a mentioned it likewise, from Abu al-Aswad, from ''Urwa.'
+      id: '§Pasal§
+
+
+        Tentang Isra Rasulullah ﷺ dari Makkah ke Baitulmaqdis, kemudian Mikrajnya dari sana ke langit, dan tanda-tanda yang beliau lihat di sana. Ibnu ''Asakir menyebutkan hadis-hadis Isra pada awal kenabian. Adapun Ibnu Ishaq menyebutkannya di tempat ini, sekitar sepuluh tahun sesudah kenabian. Al-Baihaqi meriwayatkan, melalui Musa bin ''Uqbah, bahwa az-Zuhri berkata: Rasulullah ﷺ diisrakan setahun sebelum keluarnya ke Madinah. Ia berkata: demikian pula disebutkan Ibnu Lahi''ah, dari Abu al-Aswad, dari ''Urwah.'
+  - kind: chain
+    folded: true
+    page: 108
+    quran_refs: []
+    text_ar: 'ثم روى الحاكم عن الأصم عن احمد بن عبد الجبار عن يونس بن بكير عن أسباط بن نصر عن إسماعيل السدي. أنه قال: فرض على رسول الله ﷺ الخمس ببيت المقدس ليلة أسرى به قبل مهاجره بستة عشر شهرا، فعلى قول السدي يكون الاسراء في شهر ذي القعدة، وعلى قول الزهري وعروة يكون في ربيع الأول. وقال أبو بكر بن أبى شيبة حدثنا عثمان عن سعيد ابن مينا عن جابر وابن عباس. قالا: ولد رسول الله ﷺ عام الفيل يوم الاثنين الثاني عشر من ربيع الأول. وفيه بعث، وفيه عرج به إلى السماء، وفيه هاجر، وفيه مات. فيه انقطاع. وقد اختاره الحافظ عبد الغنى بن سرور المقدسي في سيرته وقد أورد حديثا لا يصح سنده ذكرناه في فضائل شهر رجب أن الاسراء كان ليلة السابع والعشرين من رجب والله أعلم. ومن الناس من يزعم أن الاسراء كان أول ليلة جمعة من شهر رجب وهي ليلة الرغائب التي أحدثت فيها الصلاة المشهورة ولا أصل لذلك والله أعلم. وينشد بعضهم في ذلك: ليلة الجمعة عرج بالنبيّ / ليلة الجمعة أول رجب وهذا الشعر عليه ركاكة وانما ذكرناه استشهادا لمن يقول به.'
+    text:
+      fr: 'Puis al-Ḥākim rapporte, avec sa chaîne, qu''Ismāʿīl as-Suddī dit : les cinq prières furent prescrites au Messager d''Allah ﷺ à Jérusalem, la nuit où on le fit voyager, seize mois avant son émigration. Selon les mots d''as-Suddī, le voyage nocturne serait donc au mois de Dhū al-Qaʿda, et selon les mots d''az-Zuhrī et de ʿUrwa, il serait en Rabīʿ al-Awwal.
+
+
+        Abū Bakr ibn Abī Shayba rapporte, avec sa chaîne, que Jābir et Ibn ʿAbbās dirent : le Messager d''Allah ﷺ naquit l''année de l''éléphant, le lundi douze de Rabīʿ al-Awwal. C''est ce jour-là qu''il fut envoyé, ce jour-là qu''on le fit monter au ciel, ce jour-là qu''il émigra et ce jour-là qu''il mourut. Il y a dans la chaîne une coupure. Al-Ḥāfiẓ ʿAbd al-Ghanī ibn Surūr al-Maqdisī a retenu cela dans sa Sīra. Il a aussi cité un hadith dont la chaîne n''est pas authentique, que nous avons mentionné dans les mérites du mois de Rajab, selon lequel le voyage nocturne eut lieu la nuit du vingt-sept Rajab, et Allah sait mieux.
+
+
+        Certains affirment que le voyage nocturne eut lieu la première nuit de vendredi du mois de Rajab, qui est la nuit des Raghāʾib, où fut inventée la prière bien connue. Cela n''a aucun fondement, et Allah sait mieux. Certains récitent à ce sujet : « La nuit du vendredi, on fit monter le Prophète, la nuit du vendredi, au début de Rajab. » Ce vers est faible, et nous ne l''avons cité que comme témoin de ceux qui tiennent cet avis.'
+      en: 'Then al-Hakim reported, with his chain, that Isma''il as-Suddi said: the five prayers were made obligatory on the Messenger of Allah ﷺ in Jerusalem, the night he was taken on the journey, sixteen months before his emigration. So by the words of as-Suddi the night journey would be in the month of Dhu al-Qa''da, and by the words of az-Zuhri and ''Urwa it would be in Rabi'' al-Awwal.
+
+
+        Abu Bakr ibn Abi Shayba reported, with his chain, that Jabir and Ibn ''Abbas said: the Messenger of Allah ﷺ was born in the year of the elephant, on Monday the twelfth of Rabi'' al-Awwal. On it he was sent, on it he was taken up to heaven, on it he emigrated and on it he died. There is a break in the chain. Al-Hafiz ''Abd al-Ghani ibn Surur al-Maqdisi chose this in his Sira. He also cited a hadith whose chain is not authentic, which we have mentioned in the merits of the month of Rajab, that the night journey was on the night of the twenty-seventh of Rajab, and Allah knows best.
+
+
+        Some people claim that the night journey was on the first Friday night of the month of Rajab, which is the night of ar-Ragha''ib, in which the well-known prayer was invented. That has no basis, and Allah knows best. Some recite about it: "On the night of Friday the Prophet was taken up, the night of Friday, the first of Rajab." This verse is feeble, and we mentioned it only as a witness for those who hold that view.'
+      id: 'Kemudian al-Hakim meriwayatkan, dengan sanadnya, bahwa Isma''il as-Suddi berkata: salat lima waktu diwajibkan atas Rasulullah ﷺ di Baitulmaqdis pada malam beliau diisrakan, enam belas bulan sebelum hijrahnya. Maka menurut ucapan as-Suddi, Isra terjadi pada bulan Dzulqa''dah, dan menurut ucapan az-Zuhri dan ''Urwah, terjadi pada Rabi''ul Awwal.
+
+
+        Abu Bakr bin Abi Syaibah meriwayatkan, dengan sanadnya, bahwa Jabir dan Ibnu ''Abbas berkata: Rasulullah ﷺ lahir pada tahun Gajah, hari Senin tanggal dua belas Rabi''ul Awwal. Pada hari itu beliau diutus, pada hari itu beliau dinaikkan ke langit, pada hari itu beliau berhijrah, dan pada hari itu beliau wafat. Pada sanadnya ada keterputusan. Al-Hafizh ''Abdul Ghani bin Surur al-Maqdisi memilihnya dalam Sirahnya. Ia juga mengutip hadis yang sanadnya tidak sahih, yang telah kami sebutkan dalam keutamaan bulan Rajab, bahwa Isra terjadi pada malam dua puluh tujuh Rajab, dan Allah lebih mengetahui.
+
+
+        Sebagian orang menyatakan bahwa Isra terjadi pada malam Jumat pertama bulan Rajab, yaitu malam Ragha''ib, yang di dalamnya diada-adakan salat yang terkenal itu. Hal itu tidak ada dasarnya, dan Allah lebih mengetahui. Sebagian melantunkan tentang itu: "Malam Jumat Nabi dinaikkan, malam Jumat, awal Rajab." Syair ini lemah, dan kami menyebutkannya hanya sebagai bukti bagi yang berpendapat demikian.'
+  - kind: text
+    folded: false
+    page: 109
+    quran_refs:
+    - '17:1'
+    text_ar: 'وقد ذكرنا الأحاديث الواردة في ذلك مستقصاة عند قوله تعالى ﴿سُبْحانَ الَّذِي أَسْرى بِعَبْدِهِ لَيْلاً مِنَ الْمَسْجِدِ الْحَرامِ إِلَى الْمَسْجِدِ الْأَقْصَى الَّذِي بارَكْنا حَوْلَهُ لِنُرِيَهُ مِنْ آياتِنا إِنَّهُ هُوَ السَّمِيعُ الْبَصِيرُ﴾ فلتكتب من هناك على ما هي عليه من الأسانيد والعزو، والكلام عليها ومعها ففيها مقنع وكفاية ولله الحمد والمنة. ولنذكر ملخص كلام ابن إسحاق رحمه الله فإنه قال بعد ذكر ما تقدم من الفصول: ثم أسرى برسول الله ﷺ من المسجد الحرام إلى المسجد الأقصى - وهو بيت المقدس من إيلياء - وقد فشا الإسلام بمكة في قريش وفي القبائل كلها. قال وكان من الحديث فيما بلغني عن مسراه ﷺ عن ابن مسعود وأبى سعيد وعائشة ومعاوية وأم هانئ بنت أبى طالب رضي الله عنهم والحسن بن أبى الحسن وابن شهاب الزهري وقتادة وغيرهم من أهل العلم ما اجتمع في هذا الحديث كل يحدث عنه بعض ما ذكر لي من أمره وكان في مسراه ﷺ وما ذكر لي منه بلاء، وتمحيص وأمر من أمر الله وقدرته وسلطانه فيه عبرة لأولى الألباب، وهدى ورحمة وثبات لمن آمن وصدق وكان من أمر الله على يقين، فاسرى به كيف شاء وكما شاء ليريه من آياته ما أراد حتى عاين ما عاين من أمره وسلطانه العظيم وقدرته التي يصنع بها ما يريد.'
+    text:
+      fr: 'Nous avons cité en entier les hadiths rapportés à ce sujet à propos de la parole du Très-Haut : {Gloire à Celui qui fit voyager de nuit Son serviteur, de la Mosquée sacrée à la Mosquée la plus éloignée, dont Nous avons béni les alentours, pour lui montrer de Nos signes. C''est Lui l''Audient, le Clairvoyant} Qu''on les écrive d''après cela, avec leurs chaînes, leurs références et ce qui en est dit, car il y a là de quoi convaincre et suffire, et à Allah la louange et la grâce.
+
+
+        Donnons le résumé des paroles d''Ibn Isḥāq, qu''Allah lui fasse miséricorde. Il dit, après les sections précédentes : puis on fit voyager de nuit le Messager d''Allah ﷺ de la Mosquée sacrée à la Mosquée la plus éloignée, qui est Jérusalem, d''Īliyāʾ, alors que l''islam s''était répandu à La Mecque, chez Quraysh et dans toutes les tribus. Il dit : ce qui m''est parvenu de son voyage nocturne ﷺ vient d''Ibn Masʿūd, d''Abū Saʿīd, de ʿĀʾisha, de Muʿāwiya et d''Umm Hāniʾ bint Abī Ṭālib, qu''Allah les agrée, d''al-Ḥasan ibn Abī al-Ḥasan, d''Ibn Shihāb az-Zuhrī, de Qatāda et d''autres gens de science. Cela est réuni dans ce récit, chacun rapportant une partie de ce qui m''a été dit de son affaire.
+
+
+        Dans son voyage nocturne ﷺ et dans ce qui m''en a été dit, il y eut une épreuve, une purification et une chose de l''ordre d''Allah, de Sa puissance et de Son autorité. Il y a là une leçon pour les doués d''intelligence, et une guidée, une miséricorde et un affermissement pour celui qui croit, tient pour vrai et a la certitude de l''ordre d''Allah. Il le fit voyager comme Il voulut et de la manière qu''Il voulut, pour lui montrer de Ses signes ce qu''Il voulait, jusqu''à ce qu''il voie de ses yeux ce qu''il vit de Son ordre, de Son immense autorité et de Sa puissance, par laquelle Il fait ce qu''Il veut.'
+      en: 'We have cited in full the hadiths reported on this at the Exalted''s saying: {Glory to Him who carried His servant by night from the Sacred Mosque to the Farthest Mosque, whose surroundings We have blessed, to show him of Our signs. He is the All-Hearing, the All-Seeing} Let them be written from there, with their chains, their attributions and what is said of them, for there is in them what convinces and suffices, and to Allah belong praise and grace.
+
+
+        Let us give the summary of the words of Ibn Ishaq, may Allah have mercy on him. He said, after the sections already given: then the Messenger of Allah ﷺ was taken on the night journey from the Sacred Mosque to the Farthest Mosque, which is Jerusalem, of Iliya'', when Islam had spread in Mecca among Quraysh and in all the tribes. He said: what has reached me of his night journey ﷺ is from Ibn Mas''ud, Abu Sa''id, ''A''isha, Mu''awiya and Umm Hani'' bint Abi Talib, may Allah be pleased with them, al-Hasan ibn Abi al-Hasan, Ibn Shihab az-Zuhri, Qatada and other people of knowledge. It is gathered in this account, each relating some of what was mentioned to me of his affair.
+
+
+        In his night journey ﷺ and in what was mentioned to me of it there was a trial, a purification and a matter of the command of Allah, His power and His authority. In it is a lesson for people of understanding, and guidance, mercy and firmness for whoever believes, holds it true and is certain of the command of Allah. He took him by night as He willed and in the way He willed, to show him of His signs what He wanted, until he saw with his eyes what he saw of His command, His immense authority and His power, by which He does what He wills.'
+      id: 'Kami telah menyebutkan secara lengkap hadis-hadis yang datang tentang itu pada firman Allah Ta''ala: {Mahasuci Dia yang memperjalankan hamba-Nya pada malam hari dari Masjidilharam ke Masjidilaqsa yang Kami berkahi sekelilingnya, untuk memperlihatkan kepadanya sebagian tanda-tanda Kami. Sungguh Dialah Yang Maha Mendengar, Maha Melihat} Hendaklah ditulis dari sana, dengan sanad-sanadnya, rujukannya, dan pembicaraan tentangnya, karena di dalamnya ada yang meyakinkan dan mencukupi, dan segala puji dan karunia milik Allah.
+
+
+        Mari kita sebutkan ringkasan ucapan Ibnu Ishaq, semoga Allah merahmatinya. Ia berkata sesudah pasal-pasal yang telah lalu: kemudian Rasulullah ﷺ diisrakan dari Masjidilharam ke Masjidilaqsa, yaitu Baitulmaqdis dari Iliya'', sedang Islam telah tersebar di Makkah di kalangan Quraisy dan di semua kabilah. Ia berkata: yang sampai kepadaku tentang Isranya ﷺ berasal dari Ibnu Mas''ud, Abu Sa''id, ''Aisyah, Mu''awiyah, dan Ummu Hani'' binti Abi Thalib, semoga Allah meridai mereka, al-Hasan bin Abi al-Hasan, Ibnu Syihab az-Zuhri, Qatadah, dan ahli ilmu lainnya. Semuanya terkumpul dalam kisah ini, masing-masing menceritakan sebagian dari apa yang disebutkan kepadaku tentang urusannya.
+
+
+        Dalam Isranya ﷺ dan apa yang disebutkan kepadaku tentangnya terdapat ujian, penyaringan, dan perkara dari urusan Allah, kuasa-Nya, dan kekuasaan-Nya. Di dalamnya ada pelajaran bagi orang-orang yang berakal, serta petunjuk, rahmat, dan keteguhan bagi yang beriman, membenarkan, dan yakin akan urusan Allah. Dia memperjalankannya sebagaimana Dia kehendaki dan dengan cara yang Dia kehendaki, untuk memperlihatkan kepadanya tanda-tanda-Nya yang Dia inginkan, hingga ia menyaksikan apa yang ia saksikan dari urusan-Nya, kekuasaan-Nya yang agung, dan kuasa-Nya yang dengannya Dia berbuat apa yang Dia kehendaki.'
+  quiz:
+  - block: 0
+    question:
+      ar: كم كان بين الإسراء والخروج إلى المدينة عند الزهري؟
+      fr: Selon az-Zuhrī, combien de temps sépare le voyage nocturne du départ pour Médine ?
+      en: According to az-Zuhri, how long was it between the night journey and the departure to Medina?
+      id: Menurut az-Zuhri, berapa lama antara Isra dan keluarnya ke Madinah?
+    options:
+      ar:
+      - سنة
+      - شهر
+      - خمس سنين
+      - عشر سنين
+      fr:
+      - Un an
+      - Un mois
+      - Cinq ans
+      - Dix ans
+      en:
+      - One year
+      - One month
+      - Five years
+      - Ten years
+      id:
+      - Satu tahun
+      - Satu bulan
+      - Lima tahun
+      - Sepuluh tahun
+  - block: 2
+    question:
+      ar: من أين وإلى أين أسري برسول الله ﷺ؟
+      fr: D'où à où fit-on voyager de nuit le Messager d'Allah ﷺ ?
+      en: From where to where was the Messenger of Allah ﷺ taken by night?
+      id: Dari mana ke mana Rasulullah ﷺ diisrakan?
+    options:
+      ar:
+      - من المسجد الحرام إلى المسجد الأقصى
+      - من المدينة إلى مكة
+      - من حراء إلى الطائف
+      - من مكة إلى الحبشة
+      fr:
+      - De la Mosquée sacrée à la Mosquée la plus éloignée
+      - De Médine à La Mecque
+      - De Ḥirāʾ à aṭ-Ṭāʾif
+      - De La Mecque à l'Abyssinie
+      en:
+      - From the Sacred Mosque to the Farthest Mosque
+      - From Medina to Mecca
+      - From Hira' to at-Ta'if
+      - From Mecca to Abyssinia
+      id:
+      - Dari Masjidilharam ke Masjidilaqsa
+      - Dari Madinah ke Makkah
+      - Dari Hira' ke Thaif
+      - Dari Makkah ke Habasyah
+  - block: 2
+    question:
+      ar: لماذا أسري به كما تقول الآية؟
+      fr: Pourquoi, selon le verset, le fit-on voyager ?
+      en: Why, according to the verse, was he taken by night?
+      id: Untuk apa beliau diisrakan menurut ayat itu?
+    options:
+      ar:
+      - ليريه الله من آياته
+      - ليلتقي بالنجاشي
+      - ليشتري تجارة
+      - ليهرب من قريش
+      fr:
+      - Pour qu'Allah lui montre de Ses signes
+      - Pour rencontrer le Négus
+      - Pour faire du commerce
+      - Pour fuir Quraysh
+      en:
+      - For Allah to show him of His signs
+      - To meet the Negus
+      - To trade
+      - To flee Quraysh
+      id:
+      - Agar Allah memperlihatkan kepadanya sebagian tanda-tanda-Nya
+      - Untuk bertemu Najasyi
+      - Untuk berdagang
+      - Untuk lari dari Quraisy
+- id: isra.02
+  title:
+    ar: البراق وبيت المقدس
+    fr: Al-Burāq et Jérusalem
+    en: Al-Buraq and Jerusalem
+    id: Buraq dan Baitulmaqdis
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 109
+    quran_refs: []
+    text_ar: 'وكان عبد الله بن مسعود فيما بلغني يقول: أتى رسول الله ﷺ بالبراق وهي الدابة التي كانت تحمل عليها الأنبياء قبله، تضع حافرها في موضع منتهى طرفها فحمل عليها ثم خرج به صاحبه يرى الآيات فيما بين السماء والأرض حتى انتهى إلى بيت المقدس فوجد فيه إبراهيم وموسى وعيسى في نفر من الأنبياء قد جمعوا له فصلى بهم ثم أتى بثلاثة آنية من لبن وخمر، وماء. فذكر أنه شرب إناء اللبن، فقال لي جبريل هديت وهديت أمتك.'
+    text:
+      fr: 'À ce qui m''est parvenu, ʿAbd Allāh ibn Masʿūd disait : on amena au Messager d''Allah ﷺ al-Burāq, qui est la bête sur laquelle étaient portés les prophètes avant lui, et qui pose son sabot là où s''arrête son regard. On l''y fit monter, puis son compagnon sortit avec lui. Il voyait les signes entre le ciel et la terre, jusqu''à ce qu''il arrive à Jérusalem. Il y trouva Ibrāhīm, Mūsā et ʿĪsā, avec un groupe de prophètes réunis pour lui, et il pria avec eux. Puis on lui apporta trois récipients, de lait, de vin et d''eau. Il mentionna qu''il but le récipient de lait : « Jibrīl me dit alors : tu as été guidé, et ta communauté a été guidée. »'
+      en: 'According to what has reached me, ''Abd Allah ibn Mas''ud used to say: al-Buraq was brought to the Messenger of Allah ﷺ, the mount on which the prophets were carried before him, which sets its hoof where its sight ends. He was mounted on it, then his companion went out with him. He saw the signs between the heaven and the earth until he came to Jerusalem. He found in it Ibrahim, Musa and ''Isa, with a group of the prophets who had been gathered for him, and he prayed with them. Then three vessels were brought to him, of milk, of wine and of water. He mentioned that he drank the vessel of milk: "Jibril then said to me: you have been guided, and your community has been guided."'
+      id: 'Menurut yang sampai kepadaku, ''Abdullah bin Mas''ud berkata: didatangkan kepada Rasulullah ﷺ Buraq, yaitu hewan yang membawa para nabi sebelumnya, yang meletakkan kukunya di tempat ujung pandangannya. Beliau dinaikkan di atasnya, kemudian kawannya keluar bersamanya. Beliau melihat tanda-tanda antara langit dan bumi hingga sampai ke Baitulmaqdis. Beliau mendapati di sana Ibrahim, Musa, dan ''Isa bersama sekelompok nabi yang telah dikumpulkan untuknya, lalu beliau salat bersama mereka. Kemudian didatangkan kepadanya tiga bejana, berisi susu, khamar, dan air. Beliau menyebutkan bahwa beliau minum bejana susu: "Lalu Jibril berkata kepadaku: engkau diberi petunjuk, dan umatmu diberi petunjuk."'
+  - kind: text
+    folded: false
+    page: 109
+    quran_refs: []
+    text_ar: 'وذكر ابن إسحاق في سياق الحسن البصري مرسلا أن جبريل أيقظه ثم خرج به إلى باب المسجد الحرام فأركبه البراق وهو دابة أبيض بين البغل والحمار وفي فخذيه جناحان يحفز بهما رجليه يضع حافره في منتهى طرفه، ثم حملني عليه ثم خرج معى لا يفوتني ولا أفوته. قلت: وفي الحديث وهو عن قتادة فيما ذكره ابن إسحاق أن رسول الله ﷺ لما أراد ركوب البراق شمس به فوضع جبريل يده على معرفته ثم قال ألا تستحي يا براق مما تصنع، فو الله ما ركبك عبد لله قبل محمد أكرم عليه منه. قال فاستحى حتى ارفض عرقا ثم قر حتى ركبته.'
+    text:
+      fr: 'Ibn Isḥāq mentionne, dans le récit d''al-Ḥasan al-Baṣrī, sans mention du compagnon, que Jibrīl le réveilla, puis le fit sortir à la porte de la Mosquée sacrée et le fit monter sur al-Burāq. C''est une bête blanche, entre le mulet et l''âne, avec aux cuisses deux ailes par lesquelles elle pousse ses pattes, et qui pose son sabot au bout de son regard. « Puis il me fit monter dessus et sortit avec moi, sans me devancer et sans que je le devance. »
+
+
+        Je dis : dans le hadith, qui est de Qatāda selon ce que mentionne Ibn Isḥāq, le Messager d''Allah ﷺ voulut monter al-Burāq, qui se cabra. Jibrīl posa la main sur sa crinière et dit : n''as-tu pas honte de ce que tu fais, ô Burāq ? Par Allah, nul serviteur d''Allah ne t''a monté avant Muḥammad qui soit plus honoré que lui auprès de Lui. Il dit : il eut honte au point de ruisseler de sueur, puis il se tint tranquille, et je le montai.'
+      en: 'Ibn Ishaq mentions in the account of al-Hasan al-Basri, without naming a Companion, that Jibril woke him, then took him out to the gate of the Sacred Mosque and mounted him on al-Buraq. It is a white animal, between the mule and the donkey, with two wings on its thighs with which it drives its legs, and it sets its hoof at the end of its sight. "Then he mounted me on it and went out with me, not outstripping me nor I him."
+
+
+        I say: in the hadith, which is from Qatada according to what Ibn Ishaq mentions, when the Messenger of Allah ﷺ wanted to ride al-Buraq, it shied. Jibril put his hand on its mane and said: are you not ashamed of what you do, O Buraq? By Allah, no servant of Allah has ridden you before Muhammad who is more honoured with Him than he. He said: it was so ashamed that it streamed with sweat, then it stood still until I mounted it.'
+      id: 'Ibnu Ishaq menyebutkan dalam riwayat al-Hasan al-Bashri, tanpa menyebut sahabat, bahwa Jibril membangunkannya, kemudian membawanya keluar ke pintu Masjidilharam dan menaikkannya ke atas Buraq. Ia hewan putih, antara bagal dan keledai, pada kedua pahanya ada dua sayap yang dengannya ia mendorong kakinya, dan ia meletakkan kukunya di ujung pandangannya. "Kemudian ia menaikkanku ke atasnya lalu keluar bersamaku, tidak mendahuluiku dan aku tidak mendahuluinya."
+
+
+        Aku berkata: dalam hadis, yaitu dari Qatadah menurut yang disebutkan Ibnu Ishaq, bahwa ketika Rasulullah ﷺ hendak menunggangi Buraq, ia meronta. Jibril meletakkan tangannya di surainya dan berkata: tidakkah engkau malu, wahai Buraq, akan apa yang engkau perbuat? Demi Allah, tidak ada hamba Allah yang menunggangimu sebelum Muhammad yang lebih mulia di sisi-Nya daripadanya. Beliau berkata: ia malu hingga bercucuran keringat, kemudian tenang hingga aku menungganginya.'
+  - kind: text
+    folded: false
+    page: 110
+    quran_refs:
+    - 17:60
+    text_ar: قال الحسن في حديثه فمضى رسول الله ﷺ ومضى معه جبريل حتى انتهى به إلى بيت المقدس فوجد فيه إبراهيم وموسى وعيسى في نفر من الأنبياء فأمهم رسول الله ﷺ فصلى بهم، ثم ذكر اختياره إناء اللبن على إناء الخمر وقول جبريل له هديت وهديت أمتك، وحرمت عليكم الخمر. قال ثم انصرف رسول الله ﷺ إلى مكة فأصبح يخبر قريشا بذلك فذكر أنه كذبه أكثر الناس وارتدت طائفة بعد إسلامها، وبادر الصديق إلى التصديق وقال إني لا صدقه في خبر السماء بكرة وعشية أفلا أصدقه في بيت المقدس وذكر أن الصديق سأله عن صفة بيت المقدس فذكرها له رسول الله ﷺ قال فيومئذ سمى أبو بكر الصديق. قال الحسن وأنزل الله في ذلك ﴿وَما جَعَلْنَا الرُّؤْيَا الَّتِي أَرَيْناكَ إِلاّ فِتْنَةً لِلنّاسِ﴾ الآية.
+    text:
+      fr: 'Al-Ḥasan dit dans son récit : le Messager d''Allah ﷺ s''en alla, et Jibrīl avec lui, jusqu''à ce qu''il l''amène à Jérusalem. Il y trouva Ibrāhīm, Mūsā et ʿĪsā avec un groupe de prophètes. Le Messager d''Allah ﷺ se mit à leur tête et pria avec eux. Puis il mentionne qu''il choisit le récipient de lait plutôt que celui de vin, et que Jibrīl lui dit : tu as été guidé, ta communauté a été guidée, et le vin vous a été interdit.
+
+
+        Il dit : puis le Messager d''Allah ﷺ retourna à La Mecque et, au matin, en informa Quraysh. Il mentionne que la plupart des gens le traitèrent de menteur et qu''un groupe apostasia après avoir embrassé l''islam. Aṣ-Ṣiddīq s''empressa de le tenir pour vrai et dit : je le tiens pour vrai dans les nouvelles du ciel, matin et soir, et je ne le tiendrais pas pour vrai au sujet de Jérusalem ? Il mentionne qu''aṣ-Ṣiddīq l''interrogea sur la description de Jérusalem, et que le Messager d''Allah ﷺ la lui décrivit. Il dit : c''est ce jour-là qu''Abū Bakr fut appelé aṣ-Ṣiddīq. Al-Ḥasan dit : Allah fit descendre à ce sujet {Nous n''avons fait de la vision que Nous t''avons montrée qu''une épreuve pour les gens}, le verset.'
+      en: 'Al-Hasan said in his account: the Messenger of Allah ﷺ went on, and Jibril went with him, until he brought him to Jerusalem. He found in it Ibrahim, Musa and ''Isa with a group of the prophets. The Messenger of Allah ﷺ led them and prayed with them. Then he mentions his choosing the vessel of milk over the vessel of wine and Jibril''s saying to him: you have been guided, your community has been guided, and wine has been forbidden to you.
+
+
+        He said: then the Messenger of Allah ﷺ went back to Mecca and in the morning told Quraysh of that. He mentions that most of the people called him a liar and that a group apostatised after having embraced Islam. As-Siddiq hastened to believe and said: I believe him in the news of heaven morning and evening, so shall I not believe him about Jerusalem? He mentions that as-Siddiq asked him for the description of Jerusalem, and the Messenger of Allah ﷺ gave it to him. He said: on that day Abu Bakr was named as-Siddiq. Al-Hasan said: Allah sent down about that {We made the vision that We showed you only a trial for people}, the verse.'
+      id: 'Al-Hasan berkata dalam hadisnya: Rasulullah ﷺ berjalan, dan Jibril berjalan bersamanya, hingga membawanya sampai ke Baitulmaqdis. Beliau mendapati di sana Ibrahim, Musa, dan ''Isa bersama sekelompok nabi. Rasulullah ﷺ mengimami mereka dan salat bersama mereka. Kemudian ia menyebutkan bahwa beliau memilih bejana susu daripada bejana khamar dan ucapan Jibril kepadanya: engkau diberi petunjuk, umatmu diberi petunjuk, dan khamar diharamkan atas kalian.
+
+
+        Ia berkata: kemudian Rasulullah ﷺ kembali ke Makkah dan pada pagi hari memberitahukan itu kepada Quraisy. Ia menyebutkan bahwa kebanyakan orang mendustakannya dan sekelompok orang murtad sesudah masuk Islam. Ash-Shiddiq segera membenarkannya dan berkata: aku membenarkannya dalam berita langit pagi dan petang, maka tidakkah aku membenarkannya tentang Baitulmaqdis? Ia menyebutkan bahwa ash-Shiddiq menanyakan kepadanya sifat Baitulmaqdis, lalu Rasulullah ﷺ menyebutkannya kepadanya. Ia berkata: pada hari itulah Abu Bakar dinamai ash-Shiddiq. Al-Hasan berkata: Allah menurunkan tentang itu {Kami tidak menjadikan penglihatan yang Kami perlihatkan kepadamu melainkan sebagai ujian bagi manusia}, ayat itu.'
+  quiz:
+  - block: 0
+    question:
+      ar: أين يضع البراق حافره؟
+      fr: Où al-Burāq pose-t-il son sabot ?
+      en: Where does al-Buraq set its hoof?
+      id: Di mana Buraq meletakkan kukunya?
+    options:
+      ar:
+      - عند منتهى طرفه
+      - على رؤوس الجبال
+      - على الماء
+      - في موضع واحد
+      fr:
+      - Là où s'arrête son regard
+      - Sur le sommet des montagnes
+      - Sur l'eau
+      - Toujours au même endroit
+      en:
+      - Where its sight ends
+      - On the mountain tops
+      - On water
+      - Always in the same place
+      id:
+      - Di ujung pandangannya
+      - Di puncak gunung
+      - Di atas air
+      - Selalu di tempat yang sama
+  - block: 0
+    question:
+      ar: أي إناء اختار رسول الله ﷺ؟
+      fr: Quel récipient le Messager d'Allah ﷺ choisit-il ?
+      en: Which vessel did the Messenger of Allah ﷺ choose?
+      id: Bejana mana yang dipilih Rasulullah ﷺ?
+    options:
+      ar:
+      - اللبن
+      - الخمر
+      - الماء
+      - لم يشرب شيئا
+      fr:
+      - Le lait
+      - Le vin
+      - L'eau
+      - Aucun
+      en:
+      - The milk
+      - The wine
+      - The water
+      - None
+      id:
+      - Susu
+      - Khamar
+      - Air
+      - Tidak satu pun
+  - block: 2
+    question:
+      ar: لماذا سمي أبو بكر الصديق ذلك اليوم؟
+      fr: Pourquoi Abū Bakr fut-il appelé aṣ-Ṣiddīq ce jour-là ?
+      en: Why was Abu Bakr named as-Siddiq that day?
+      id: Mengapa Abu Bakar dinamai ash-Shiddiq pada hari itu?
+    options:
+      ar:
+      - لأنه بادر إلى تصديق خبر الإسراء
+      - لأنه رد مالا
+      - لأنه وصف بيت المقدس
+      - لأنه رأى البراق
+      fr:
+      - Il s'empressa de tenir pour vrai le récit du voyage
+      - Il rendit un bien
+      - Il décrivit Jérusalem
+      - Il vit al-Burāq
+      en:
+      - He hastened to believe the account of the journey
+      - He returned some property
+      - He described Jerusalem
+      - He saw al-Buraq
+      id:
+      - Ia segera membenarkan berita Isra
+      - Ia mengembalikan harta
+      - Ia menggambarkan Baitulmaqdis
+      - Ia melihat Buraq
+- id: isra.03
+  title:
+    ar: أم هانئ والعير
+    fr: Umm Hāniʾ et la caravane
+    en: Umm Hani' and the caravan
+    id: Ummu Hani' dan kafilah
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 110
+    quran_refs: []
+    text_ar: 'وذكر ابن إسحاق فيما بلغه عن أم هانئ. أنها قالت: ما أسرى برسول الله ﷺ الا من بيتي نام عندي تلك الليلة بعد ما صلّى العشاء الآخرة فلما كان قبيل الفجر أهبنا فلما كان الصبح وصلينا معه. قال: «يا أم هاني لقد صليت معكم العشاء الآخرة في هذا الوادي ثم جئت بيت المقدس فصليت فيه ثم قد صليت الغداة معكم الآن كما ترين» ثم قام ليخرج فأخذت بطرف ردائه فقلت يا نبي الله لا تحدث بهذا الحديث الناس فيكذبونك ويؤذونك. قال: «والله لأحدثنهموه» فأخبرهم فكذبوه. فقال وآية ذلك أنى مررت بعير بنى فلان بوادي كذا وكذا، فانفرهم حس الدابة فندلّهم بعير فدللتهم عليه وأنا متوجه إلى الشام، ثم أقبلت حتى إذا كنت بصحنان مررت بعير بنى فلان فوجدت القوم نياما ولهم إناء فيه ماء قد غطوا عليه بشيء فكشفت غطاءه وشربت ما فيه، ثم غطيت عليه كما كان. وآية ذلك أن عيرهم تصوب الآن من ثنية التنعيم البيضاء يقدمها جمل أورق عليه غرارتان إحداهما سوداء والأخرى برقاء. قال فابتدر القوم الثنية فلم يلقهم أول من الجمل الّذي وصف لهم، وسألوهم عن الإناء وعن البعير فأخبروهم كما ذكر صلوات الله وسلامه عليه.'
+    text:
+      fr: 'Ibn Isḥāq mentionne, selon ce qui lui est parvenu d''Umm Hāniʾ, qu''elle dit : on ne fit voyager de nuit le Messager d''Allah ﷺ que depuis ma maison. Il dormit chez moi cette nuit-là, après avoir prié la dernière prière du soir. Un peu avant l''aube, il nous réveilla. Quand vint le matin et que nous eûmes prié avec lui, il dit : « Ô Umm Hāniʾ, j''ai prié avec vous la dernière prière du soir dans cette vallée, puis je suis allé à Jérusalem et j''y ai prié, puis voici que j''ai prié avec vous la prière du matin, comme vous voyez. »
+
+
+        Puis il se leva pour sortir. Je saisis le bord de son manteau et dis : ô Prophète d''Allah, ne rapporte pas ce récit aux gens, car ils te traiteront de menteur et te feront du mal. Il dit : « Par Allah, je le leur rapporterai. » Il les en informa, et ils le traitèrent de menteur. Il dit : le signe de cela, c''est que je suis passé près de la caravane des Banū untel, dans telle et telle vallée. Le bruit de la bête les a effarouchés, et un chameau leur a échappé. Je leur ai indiqué où il était, alors que je me dirigeais vers le Shām. Puis je suis revenu. Arrivé à Ṣaḥnān [lire : Ḍajnān], je suis passé près de la caravane des Banū untel et j''ai trouvé les gens endormis. Ils avaient un récipient plein d''eau, qu''ils avaient couvert de quelque chose. J''ai ôté le couvercle, j''ai bu ce qu''il contenait, puis je l''ai recouvert comme il était. Et le signe de cela, c''est que leur caravane descend en ce moment du col blanc d''at-Tanʿīm, précédée d''un chameau gris qui porte deux sacs, l''un noir et l''autre bigarré.
+
+
+        Les gens se précipitèrent vers le col, et ce qu''ils rencontrèrent en premier fut le chameau qu''il leur avait décrit. Ils les interrogèrent sur le récipient et sur le chameau, et ils les informèrent comme il l''avait dit, sur lui les prières et la paix d''Allah.'
+      en: 'Ibn Ishaq mentions, according to what reached him from Umm Hani'', that she said: the Messenger of Allah ﷺ was taken on the night journey only from my house. He slept at my house that night, after he had prayed the last evening prayer. A little before dawn he woke us. When morning came and we had prayed with him, he said: "O Umm Hani'', I prayed the last evening prayer with you in this valley, then I came to Jerusalem and prayed in it, then I have prayed the morning prayer with you now, as you see."
+
+
+        Then he rose to go out. I took hold of the edge of his cloak and said: O Prophet of Allah, do not tell this account to people, for they will call you a liar and harm you. He said: "By Allah, I will tell it to them." He told them, and they called him a liar. He said: the sign of that is that I passed by the caravan of the Banu so-and-so in such and such a valley. The sound of the mount startled them, and a camel strayed from them. I showed them where it was, while I was heading for Sham. Then I came back until, when I was at Sahnan [read: Dajnan], I passed by the caravan of the Banu so-and-so and found the people asleep. They had a vessel with water in it, which they had covered with something. I took off its cover and drank what was in it, then covered it as it had been. And the sign of that is that their caravan is now coming down from the white pass of at-Tan''im, led by a grey camel carrying two sacks, one black and the other motley.
+
+
+        The people hurried to the pass, and the first thing they met was the camel he had described to them. They asked them about the vessel and about the camel, and they told them just as he had mentioned, the prayers and peace of Allah be upon him.'
+      id: 'Ibnu Ishaq menyebutkan, menurut yang sampai kepadanya dari Ummu Hani'', bahwa ia berkata: Rasulullah ﷺ diisrakan tidak lain dari rumahku. Beliau tidur di tempatku malam itu sesudah salat Isya. Menjelang fajar beliau membangunkan kami. Ketika pagi tiba dan kami telah salat bersamanya, beliau bersabda: "Wahai Ummu Hani'', aku telah salat Isya bersama kalian di lembah ini, kemudian aku datang ke Baitulmaqdis dan salat di sana, kemudian aku salat Subuh bersama kalian sekarang seperti yang kalian lihat."
+
+
+        Kemudian beliau berdiri hendak keluar. Aku memegang ujung selendangnya dan berkata: wahai Nabi Allah, janganlah engkau menceritakan hal ini kepada orang-orang, karena mereka akan mendustakanmu dan menyakitimu. Beliau bersabda: "Demi Allah, sungguh akan kuceritakan kepada mereka." Beliau memberitahu mereka, lalu mereka mendustakannya. Beliau berkata: tandanya, aku melewati kafilah Bani fulan di lembah ini dan itu. Suara hewan tunggangan mengejutkan mereka, lalu seekor unta mereka lepas. Aku menunjukkan kepada mereka tempatnya, ketika aku menuju Syam. Kemudian aku kembali, dan ketika berada di Shahnan [baca: Dhajnan] aku melewati kafilah Bani fulan dan mendapati orang-orang itu tidur. Mereka memiliki bejana berisi air yang mereka tutup dengan sesuatu. Aku membuka tutupnya dan meminum isinya, kemudian menutupnya kembali seperti semula. Dan tandanya, kafilah mereka sekarang sedang turun dari celah putih at-Tan''im, didahului unta kelabu yang membawa dua karung, yang satu hitam dan yang lain belang.
+
+
+        Orang-orang bergegas ke celah itu, dan yang pertama mereka temui adalah unta yang beliau gambarkan kepada mereka. Mereka bertanya kepada rombongan itu tentang bejana dan tentang unta itu, lalu mereka memberitahu seperti yang beliau sebutkan, semoga rahmat dan salam Allah atasnya.'
+  - kind: chain
+    folded: true
+    page: 110
+    quran_refs: []
+    text_ar: وذكر يونس بن بكير عن أسباط عن إسماعيل السيد أن الشمس كادت أن تغرب قبل أن يقدم ذلك العير، فدعا الله عز وجل فحبسها حتى قدموا كما وصف لهم. قال فلم تحتبس الشمس على أحد إلا عليه ذلك اليوم وعلى يوشع بن نون. رواه البيهقي.
+    text:
+      fr: 'Yūnus ibn Bukayr mentionne, d''Asbāṭ, d''Ismāʿīl as-Sayyid [lire : as-Suddī], que le soleil allait se coucher avant l''arrivée de cette caravane. Il invoqua Allah, Puissant et Majestueux, qui le retint jusqu''à ce qu''ils arrivent, comme il le leur avait décrit. Il dit : le soleil ne fut retenu pour personne, sauf pour lui ce jour-là et pour Yūshaʿ ibn Nūn. Al-Bayhaqī l''a rapporté.'
+      en: 'Yunus ibn Bukayr mentions, from Asbat, from Isma''il as-Sayyid [read: as-Suddi], that the sun was about to set before that caravan arrived. He prayed to Allah, Mighty and Majestic, and He held it back until they arrived as he had described to them. He said: the sun was not held back for anyone except for him that day and for Yusha'' ibn Nun. Al-Bayhaqi reported it.'
+      id: 'Yunus bin Bukair menyebutkan, dari Asbath, dari Isma''il as-Sayyid [baca: as-Suddi], bahwa matahari hampir terbenam sebelum kafilah itu tiba. Beliau berdoa kepada Allah ''Azza wa Jalla, lalu Dia menahannya hingga mereka tiba seperti yang beliau gambarkan kepada mereka. Ia berkata: matahari tidak ditahan bagi seorang pun kecuali baginya pada hari itu dan bagi Yusya'' bin Nun. Al-Baihaqi meriwayatkannya.'
+  quiz:
+  - block: 0
+    question:
+      ar: أين نام رسول الله ﷺ تلك الليلة في رواية أم هانئ؟
+      fr: Où dormit le Messager d'Allah ﷺ cette nuit-là, selon Umm Hāniʾ ?
+      en: Where did the Messenger of Allah ﷺ sleep that night, according to Umm Hani'?
+      id: Di mana Rasulullah ﷺ tidur malam itu menurut Ummu Hani'?
+    options:
+      ar:
+      - في بيتها
+      - في الشعب
+      - في غار حراء
+      - في دار الأرقم
+      fr:
+      - Dans sa maison à elle
+      - Dans le ravin
+      - Dans la grotte de Ḥirāʾ
+      - Dans la maison d'al-Arqam
+      en:
+      - In her house
+      - In the ravine
+      - In the cave of Hira'
+      - In the house of al-Arqam
+      id:
+      - Di rumahnya
+      - Di lembah
+      - Di gua Hira'
+      - Di rumah al-Arqam
+  - block: 0
+    question:
+      ar: ماذا نصحته أم هانئ؟
+      fr: Que lui conseilla Umm Hāniʾ ?
+      en: What did Umm Hani' advise him?
+      id: Apa nasihat Ummu Hani' kepadanya?
+    options:
+      ar:
+      - ألا يحدث الناس بذلك
+      - أن يخبر أبا جهل أولا
+      - أن يهاجر فورا
+      - أن يكتبه
+      fr:
+      - De ne pas le raconter aux gens
+      - D'en informer d'abord Abū Jahl
+      - D'émigrer aussitôt
+      - De l'écrire
+      en:
+      - Not to tell people of it
+      - To tell Abu Jahl first
+      - To emigrate at once
+      - To write it down
+      id:
+      - Agar tidak menceritakannya kepada orang-orang
+      - Agar memberitahu Abu Jahal dahulu
+      - Agar segera berhijrah
+      - Agar menuliskannya
+  - block: 0
+    question:
+      ar: ما أول ما لقي القوم عند ثنية التنعيم؟
+      fr: Que rencontrèrent d'abord les gens au col d'at-Tanʿīm ?
+      en: What did the people first meet at the pass of at-Tan'im?
+      id: Apa yang pertama ditemui orang-orang di celah at-Tan'im?
+    options:
+      ar:
+      - الجمل الذي وصفه لهم
+      - جيش من الروم
+      - رجل من ثقيف
+      - قطيع من الغنم
+      fr:
+      - Le chameau qu'il leur avait décrit
+      - Une armée de Byzantins
+      - Un homme de Thaqīf
+      - Un troupeau de moutons
+      en:
+      - The camel he had described to them
+      - An army of Byzantines
+      - A man of Thaqif
+      - A flock of sheep
+      id:
+      - Unta yang beliau gambarkan kepada mereka
+      - Pasukan Romawi
+      - Seorang lelaki Tsaqif
+      - Sekawanan kambing
+- id: isra.04
+  title:
+    ar: المعراج
+    fr: L'ascension jusqu'au Lotus de la limite
+    en: The ascension to the Lote Tree of the limit
+    id: Mikraj hingga Sidratul Muntaha
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 110
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: وأخبرنى من لا أنهم عن أبى سعيد قال سمعت رسول الله ﷺ يقول: «لما فرغت مما كان في بيت المقدس أتى بالمعراج ولم أر شيئا قط أحسن منه وهو الّذي يمد اليه ميتكم عينيه إذا حضر، فاصعدنى فيه صاحبي حتى انتهى بى إلى باب من أبواب السماء يقال له باب الحفظة عليه بريد من الملائكة يقال له إسماعيل تحت يده اثنا عشر ألف ملك تحت يد كل ملك منهم اثنا عشر ألف ملك، قال يقول رسول الله ﷺ إذا حدث بهذا الحديث (وما يعلم جنود ربك الا هو).'
+    text:
+      fr: 'Ibn Isḥāq dit : quelqu''un que je ne soupçonne pas [lire : لا أتهم] m''a informé, d''Abū Saʿīd, qui dit : j''entendis le Messager d''Allah ﷺ dire : « Quand j''en eus fini avec ce qui se passa à Jérusalem, on amena l''échelle de l''ascension. Je n''ai jamais rien vu de plus beau. C''est vers elle que votre mourant tend les yeux quand vient sa mort. Mon compagnon m''y fit monter jusqu''à ce qu''il arrive avec moi à l''une des portes du ciel, appelée la porte des Gardiens. S''y tient un messager d''entre les anges appelé Ismāʿīl. Il a sous sa main douze mille anges, et chacun d''eux a sous sa main douze mille anges. » Il dit : quand le Messager d''Allah ﷺ rapportait ce récit, il disait {et nul ne connaît les armées de ton Seigneur, sinon Lui}.'
+      en: 'Ibn Ishaq said: one whom I do not suspect [read: لا أتهم] informed me, from Abu Sa''id, who said: I heard the Messenger of Allah ﷺ say: "When I had finished with what took place in Jerusalem, the ladder of ascension was brought. I have never seen anything more beautiful than it. It is what your dying one stretches his eyes towards when death comes to him. My companion took me up on it until he brought me to one of the gates of heaven called the gate of the Guardians. Over it is a messenger from among the angels called Isma''il. Under his hand are twelve thousand angels, and under the hand of each of them are twelve thousand angels." He said: when the Messenger of Allah ﷺ told this account he would say {and none knows the armies of your Lord but He}.'
+      id: 'Ibnu Ishaq berkata: orang yang tidak kucurigai [baca: لا أتهم] memberitahuku, dari Abu Sa''id, yang berkata: aku mendengar Rasulullah ﷺ bersabda: "Setelah aku selesai dari apa yang terjadi di Baitulmaqdis, didatangkan tangga Mikraj. Aku tidak pernah melihat sesuatu yang lebih indah darinya. Kepadanyalah orang yang sekarat di antara kalian menatapkan kedua matanya ketika ajalnya tiba. Kawanku menaikkanku padanya hingga membawaku sampai ke salah satu pintu langit yang disebut pintu para Penjaga. Di sana ada utusan dari para malaikat bernama Isma''il. Di bawah tangannya dua belas ribu malaikat, dan di bawah tangan setiap malaikat dari mereka dua belas ribu malaikat." Ia berkata: apabila Rasulullah ﷺ menceritakan hadis ini, beliau bersabda {dan tidak ada yang mengetahui bala tentara Tuhanmu kecuali Dia}.'
+  - kind: chain
+    folded: true
+    page: 111
+    quran_refs: []
+    text_ar: 'ثم ذكر بقية الحديث وهو مطول جدا وقد سقناه باسناده ولفظه بكماله في التفسير وتكلمنا عليه فإنه من غرائب الأحاديث وفي اسناده ضعف، وكذا في سياق حديث أم هانئ فان الثابت في الصحيحين من رواية شريك بن أبى نمر عن أنس أن الاسراء كان من المسجد من عند الحجر وفي سياقه غرابة أيضا من وجوه قد تكلمنا عليها هناك ومنها قوله: وذلك قبل أن يوحى اليه، والجواب أن مجيئهم أول مرة كان قبل ان يوحى اليه فكانت تلك الليلة ولم يكن فيها شيء ثم جاءه الملائكة ليلة أخرى ولم يقل في ذلك، وذلك قبل أن يوحى اليه بل جاءه بعد ما أوحى اليه فكان الاسراء قطعا بعد الإيحاء إما بقليل كما زعمه طائفة، أو بكثير نحو من عشر سنين كما زعمه آخرون وهو الأظهر، وغسل صدره تلك الليلة قبل الاسراء غسلا ثانيا - أو ثالثا - على قول أنه مطلوب إلى الملأ الأعلى والحضرة الإلهية ثم ركب البراق رفعة له وتعظيما وتكريما فلما جاء بيت المقدس ربطه بالحلقة التي كانت تربط بها الأنبياء ثم دخل بيت المقدس فصلى في قبلته تحية المسجد. وأنكر حذيفة رضي الله عنه دخوله إلى بيت المقدس وربطه الدابة وصلاته فيه وهذا غريب، والنص المثبت مقدم على النافي. ثم اختلفوا في اجتماعه بالأنبياء وصلاته بهم أكان قبل عروجه إلى السماء كما دل عليه ما تقدم أو بعد نزوله منها كما دل عليه بعض السياقات وهو أنسب كما سنذكره على قولين فالله أعلم. وقيل إن صلاته بالأنبياء كانت في السماء، وهكذا تخيره من الآنية اللبن والخمر والماء هل كانت ببيت المقدس كما تقدم أو في السماء كما ثبت في الحديث الصحيح'
+    text:
+      fr: 'Puis il mentionne le reste du hadith, qui est très long. Nous l''avons cité dans le Tafsīr avec sa chaîne et ses termes en entier, et nous en avons parlé, car il est des hadiths étranges, et il y a dans sa chaîne une faiblesse. Il en va de même du récit d''Umm Hāniʾ, car ce qui est établi dans les deux Ṣaḥīḥ, par Sharīk ibn Abī Namir, d''Anas, c''est que le voyage nocturne partit de la Mosquée, d''auprès du Ḥijr. Dans ce récit aussi il y a de l''étrange à plusieurs égards, dont nous avons parlé là-bas. Ainsi ses mots : « et cela avant qu''il ne reçoive la révélation ». La réponse est que leur première venue eut lieu avant qu''il ne reçoive la révélation, et il n''y eut rien cette nuit-là. Puis les anges vinrent à lui une autre nuit, dont il n''est pas dit « et cela avant qu''il ne reçoive la révélation ». Ils vinrent au contraire à lui après qu''il eut reçu la révélation. Le voyage nocturne eut donc lieu, avec certitude, après la révélation, soit peu après, comme l''affirme un groupe, soit longtemps après, une dizaine d''années, comme l''affirment d''autres, et c''est le plus apparent.
+
+
+        On lava sa poitrine cette nuit-là, avant le voyage, une deuxième fois, ou une troisième selon un avis, car il était convoqué vers l''Assemblée suprême et la Présence divine. Puis il monta al-Burāq, pour l''élever, le magnifier et l''honorer. Arrivé à Jérusalem, il l''attacha à l''anneau auquel les prophètes attachaient leur monture, puis il entra à Jérusalem et pria, dans sa qibla, la prière de salutation de la mosquée. Ḥudhayfa, qu''Allah l''agrée, a nié qu''il soit entré à Jérusalem, qu''il y ait attaché la bête et qu''il y ait prié. Cela est étrange, et le texte qui affirme passe avant celui qui nie.
+
+
+        Puis ils ont divergé sur sa réunion avec les prophètes et sa prière avec eux. Eut-elle lieu avant sa montée au ciel, comme l''indique ce qui précède, ou après qu''il en fut descendu, comme l''indiquent certains récits, ce qui convient mieux, comme nous le dirons ? Il y a deux avis, et Allah sait mieux. On a dit que sa prière avec les prophètes eut lieu au ciel. De même pour son choix parmi les récipients, le lait, le vin et l''eau : eut-il lieu à Jérusalem, comme on l''a vu, ou au ciel, comme il est établi dans le hadith authentique ?'
+      en: 'Then he mentions the rest of the hadith, which is very long. We have cited it in the Tafsir with its chain and its wording in full, and we have spoken about it, for it is one of the strange hadiths, and there is weakness in its chain. The same is true of the account of Umm Hani'', for what is established in the two Sahihs, through Sharik ibn Abi Namir, from Anas, is that the night journey was from the Mosque, from by the Hijr. In this account too there is strangeness in several respects, of which we have spoken there. Among them are his words: "and that was before he received revelation". The answer is that their first coming was before he received revelation, and there was nothing in that night. Then the angels came to him on another night, of which he did not say "and that was before he received revelation". Rather, they came to him after he had received revelation. So the night journey was certainly after the revelation, either shortly after, as one group claims, or long after, about ten years, as others claim, and that is the more apparent.
+
+
+        His chest was washed that night before the journey, a second time, or a third by one view, because he was summoned to the Highest Assembly and the Divine Presence. Then he rode al-Buraq, to raise, magnify and honour him. When he came to Jerusalem, he tied it to the ring to which the prophets used to tie their mounts, then he entered Jerusalem and prayed, in its qibla, the prayer of greeting the mosque. Hudhayfa, may Allah be pleased with him, denied that he entered Jerusalem, tied the animal and prayed in it. That is strange, and the text that affirms comes before the one that denies.
+
+
+        Then they differed about his gathering with the prophets and his prayer with them. Was it before his ascent to heaven, as what precedes indicates, or after he came down from it, as some accounts indicate, which is more fitting, as we will mention? There are two views, and Allah knows best. It has been said that his prayer with the prophets was in heaven. Likewise for his choosing among the vessels, the milk, the wine and the water: was it in Jerusalem, as was seen, or in heaven, as is established in the authentic hadith?'
+      id: 'Kemudian ia menyebutkan sisa hadis itu, dan hadis itu panjang sekali. Kami telah mengutipnya dalam Tafsir dengan sanad dan lafaznya selengkapnya serta membicarakannya, karena ia termasuk hadis yang asing, dan pada sanadnya ada kelemahan. Demikian pula riwayat Ummu Hani'', karena yang tetap dalam kedua ash-Shahih, melalui Syarik bin Abi Namir, dari Anas, adalah bahwa Isra itu dari Masjid, dari dekat al-Hijr. Dalam riwayat ini pun ada keasingan dari beberapa sisi yang telah kami bicarakan di sana. Di antaranya ucapannya: "dan itu sebelum beliau diberi wahyu". Jawabannya, kedatangan mereka yang pertama itu sebelum beliau diberi wahyu, dan pada malam itu tidak terjadi apa-apa. Kemudian para malaikat datang kepadanya pada malam lain, dan tentangnya ia tidak berkata "dan itu sebelum beliau diberi wahyu". Bahkan mereka datang kepadanya sesudah beliau diberi wahyu. Maka Isra pasti terjadi sesudah turunnya wahyu, mungkin tidak lama sesudahnya, seperti dinyatakan sekelompok orang, atau lama sesudahnya, sekitar sepuluh tahun, seperti dinyatakan yang lain, dan inilah yang lebih jelas.
+
+
+        Dadanya dibasuh pada malam itu sebelum Isra, untuk kedua kalinya, atau ketiga kalinya menurut satu pendapat, karena beliau dipanggil ke Majelis Tertinggi dan Hadirat Ilahi. Kemudian beliau menunggangi Buraq, untuk meninggikan, mengagungkan, dan memuliakannya. Ketika tiba di Baitulmaqdis, beliau mengikatnya pada gelang tempat para nabi biasa mengikat tunggangan mereka, kemudian memasuki Baitulmaqdis dan salat di kiblatnya, salat tahiyatul masjid. Hudzaifah, semoga Allah meridainya, mengingkari bahwa beliau memasuki Baitulmaqdis, mengikat hewan itu, dan salat di dalamnya. Ini asing, dan teks yang menetapkan didahulukan atas yang meniadakan.
+
+
+        Kemudian mereka berselisih tentang pertemuannya dengan para nabi dan salatnya bersama mereka. Apakah itu sebelum naiknya ke langit, seperti ditunjukkan oleh apa yang telah lalu, atau sesudah turunnya dari sana, seperti ditunjukkan sebagian riwayat, dan ini lebih sesuai sebagaimana akan kami sebutkan? Ada dua pendapat, dan Allah lebih mengetahui. Dikatakan pula bahwa salatnya bersama para nabi terjadi di langit. Demikian pula pilihannya di antara bejana-bejana, susu, khamar, dan air: apakah di Baitulmaqdis seperti telah lalu, atau di langit seperti yang tetap dalam hadis sahih?'
+  - kind: text
+    folded: false
+    page: 111
+    quran_refs: []
+    text_ar: 'والمقصود أنه ﷺ لما فرغ من أمر بيت المقدس نصب له المعراج وهو السلم فصعد فيه إلى السماء ولم يكن الصعود على البراق كما قد يتوهمه بعض الناس بل كان البراق مربوطا على باب مسجد بيت المقدس ليرجع عليه إلى مكة، فصعد من سماء إلى سماء في المعراج حتى جاوز السابعة وكلما جاء سماء تلقته منها مقربوها ومن فيها من أكابر الملائكة والأنبياء وذكر أعيان من رآه من المرسلين كآدم في سماء الدنيا، ويحيى وعيسى في الثانية [حاشية: كذا في الأصلين ولم يذكر الثالثة ولا الخامسة. وفي ابن هشام: أنه رأى في الثالثة يوسف الصديق وفي الخامسة هارون.] وإدريس في الرابعة، وموسى في السادسة - على الصحيح - وإبراهيم في السابعة مسندا ظهره إلى البيت المعمور الّذي يدخله كل يوم سبعون الفا من الملائكة يتعبدون فيه صلاة وطوافا ثم لا يعودون اليه إلى يوم القيامة،'
+    text:
+      fr: 'Ce qu''il faut retenir, c''est que lorsqu''il ﷺ eut terminé à Jérusalem, on dressa pour lui le miʿrāj, qui est l''échelle, et il y monta au ciel. La montée ne se fit pas sur al-Burāq, comme certains peuvent se l''imaginer. Al-Burāq était au contraire attaché à la porte de la mosquée de Jérusalem, pour qu''il revienne dessus à La Mecque. Il monta de ciel en ciel, par le miʿrāj, jusqu''à dépasser le septième. Chaque fois qu''il arrivait à un ciel, l''accueillaient ses rapprochés et ceux qui s''y trouvaient des plus grands des anges et des prophètes. Il a mentionné précisément ceux des envoyés qu''il vit, comme Ādam au ciel le plus proche, Yaḥyā et ʿĪsā au deuxième [note de l''édition : ainsi dans les deux originaux, il n''a mentionné ni le troisième ni le cinquième. Chez Ibn Hishām, il vit au troisième Yūsuf le véridique et au cinquième Hārūn], Idrīs au quatrième, Mūsā au sixième, selon ce qui est authentique, et Ibrāhīm au septième, le dos appuyé à la Maison peuplée, où entrent chaque jour soixante-dix mille anges qui y adorent en priant et en tournant, puis n''y reviennent plus jusqu''au jour de la Résurrection.'
+      en: 'The point is that when he ﷺ had finished in Jerusalem, the mi''raj, which is the ladder, was set up for him, and he went up on it to heaven. The ascent was not on al-Buraq, as some people may imagine. Rather, al-Buraq was tied at the gate of the mosque of Jerusalem, so that he would return on it to Mecca. He went up from heaven to heaven on the mi''raj until he passed the seventh. Whenever he came to a heaven, those brought near in it received him, and those in it of the greatest of the angels and the prophets. He mentioned by name the messengers he saw, such as Adam in the lowest heaven, Yahya and ''Isa in the second [note from the edition: so in the two originals, he did not mention the third or the fifth. In Ibn Hisham, he saw in the third Yusuf the truthful and in the fifth Harun], Idris in the fourth, Musa in the sixth, by the authentic view, and Ibrahim in the seventh, leaning his back against the Frequented House, which seventy thousand angels enter every day, worshipping in it by prayer and by going round, then they do not return to it until the Day of Resurrection.'
+      id: 'Yang dimaksud, setelah beliau ﷺ selesai dari urusan Baitulmaqdis, dipasanglah untuknya mikraj, yaitu tangga, lalu beliau naik padanya ke langit. Naiknya itu bukan di atas Buraq, seperti yang mungkin dibayangkan sebagian orang. Buraq justru terikat di pintu masjid Baitulmaqdis agar beliau kembali ke Makkah di atasnya. Beliau naik dari langit ke langit dengan mikraj hingga melewati yang ketujuh. Setiap kali tiba di suatu langit, beliau disambut oleh para penghuninya yang didekatkan dan yang ada di sana dari para pembesar malaikat dan para nabi. Beliau menyebutkan satu per satu para rasul yang beliau lihat, seperti Adam di langit terdekat, Yahya dan ''Isa di langit kedua [catatan edisi: demikian dalam dua naskah asli, tidak disebutkan yang ketiga dan yang kelima. Pada Ibnu Hisyam, beliau melihat di langit ketiga Yusuf yang jujur dan di langit kelima Harun], Idris di langit keempat, Musa di langit keenam, menurut yang sahih, dan Ibrahim di langit ketujuh, menyandarkan punggungnya pada Baitulmakmur, yang setiap hari dimasuki tujuh puluh ribu malaikat yang beribadah di dalamnya dengan salat dan tawaf, kemudian tidak kembali lagi kepadanya hingga hari Kiamat.'
+  - kind: text
+    folded: false
+    page: 112
+    quran_refs:
+    - 53:13-17
+    text_ar: ثم جاوز مراتبهم كلهم حتى ظهر لمستوى يسمع فيه صريف الأقلام، ورفعت لرسول الله ﷺ سدرة المنتهى وإذا ورقها كآذان الفيلة، ونبقها كقلال هجر، وغشيها عند ذلك أمور عظيمة ألوان متعددة باهرة وركبتها الملائكة مثل الغربان على الشجرة كثرة وفراش من ذهب وغشيها من نور الرب جل جلاله ورأى هناك جبريل عليه السلام له ستمائة جناح ما بين كل جناحين كما بين السماء والأرض وهو الّذي يقول الله تعالى ﴿وَلَقَدْ رَآهُ نَزْلَةً أُخْرى * عِنْدَ سِدْرَةِ الْمُنْتَهى * عِنْدَها جَنَّةُ الْمَأْوى * إِذْ يَغْشَى السِّدْرَةَ ما يَغْشى * ما زاغَ الْبَصَرُ وَما طَغى﴾ أي ما زاغ يمينا ولا شمالا ولا ارتفع عن المكان الّذي حد له النظر اليه. وهذا هو الثبات العظيم والأدب الكريم وهذه الرؤيا الثانية لجبريل عليه السلام على الصفة التي خلقه الله تعالى عليها كما نقله ابن مسعود وأبو هريرة وأبو ذر وعائشة رضي الله عنهم أجمعين.
+    text:
+      fr: 'Puis il dépassa tous leurs rangs, jusqu''à apparaître en un lieu où l''on entendait le grincement des calames. Le Lotus de la limite fut élevé devant le Messager d''Allah ﷺ. Ses feuilles étaient comme des oreilles d''éléphants, et ses fruits comme les jarres de Hajar. Le couvrirent alors des choses immenses, des couleurs multiples et éblouissantes. Les anges s''y posèrent, nombreux comme des corbeaux sur un arbre, ainsi que des papillons d''or, et de la lumière du Seigneur, que Sa majesté soit exaltée, le couvrit. Il vit là Jibrīl, sur lui la paix, avec six cents ailes, et entre chaque paire d''ailes comme entre le ciel et la terre.
+
+
+        C''est de lui qu''Allah le Très-Haut dit : {Il l''a vu, une autre fois, près du Lotus de la limite, près duquel est le Jardin du refuge, quand couvrait le Lotus ce qui le couvrait. Le regard ne dévia pas et n''outrepassa pas} C''est-à-dire : il ne dévia ni à droite ni à gauche et ne s''éleva pas au-delà de l''endroit qu''on lui avait fixé pour le regarder. Voilà la fermeté immense et la noble politesse. C''est la deuxième fois qu''il voyait Jibrīl, sur lui la paix, sous la forme dans laquelle Allah le Très-Haut l''a créé, comme l''ont rapporté Ibn Masʿūd, Abū Hurayra, Abū Dharr et ʿĀʾisha, qu''Allah les agrée tous.'
+      en: 'Then he passed beyond all their ranks until he appeared at a level where the scratching of the pens is heard. The Lote Tree of the limit was raised before the Messenger of Allah ﷺ. Its leaves were like the ears of elephants, and its fruits like the jars of Hajar. Immense things covered it then, many dazzling colours. The angels settled on it, as many as crows on a tree, and moths of gold, and some of the light of the Lord, exalted is His majesty, covered it. He saw there Jibril, peace be upon him, with six hundred wings, and between each two wings was as between the heaven and the earth.
+
+
+        He is the one of whom Allah the Exalted says: {He saw him another time, by the Lote Tree of the limit, near which is the Garden of refuge, when there covered the Lote Tree that which covered it. The sight did not swerve, nor did it go beyond} That is, it did not swerve to the right or left, nor rise beyond the place that had been set for him to look at. This is the immense firmness and the noble courtesy. This is the second time he saw Jibril, peace be upon him, in the form in which Allah the Exalted created him, as Ibn Mas''ud, Abu Hurayra, Abu Dharr and ''A''isha reported, may Allah be pleased with them all.'
+      id: 'Kemudian beliau melewati semua tingkatan mereka hingga muncul di suatu tempat yang di sana terdengar goresan pena-pena. Sidratul Muntaha ditinggikan di hadapan Rasulullah ﷺ. Daunnya seperti telinga gajah, dan buahnya seperti tempayan Hajar. Ketika itu ia diliputi perkara-perkara agung, warna-warna beragam yang menyilaukan. Para malaikat hinggap di atasnya sebanyak burung gagak di atas pohon, juga laron-laron emas, dan ia diliputi sebagian cahaya Tuhan, Mahaagung keagungan-Nya. Di sana beliau melihat Jibril, salam atasnya, dengan enam ratus sayap, dan antara setiap dua sayap seperti antara langit dan bumi.
+
+
+        Dialah yang tentangnya Allah Ta''ala berfirman: {Sungguh ia telah melihatnya pada kali yang lain, di dekat Sidratul Muntaha, di dekatnya ada surga tempat tinggal, ketika Sidrah itu diliputi oleh apa yang meliputinya. Penglihatannya tidak berpaling dan tidak melampaui} Yaitu, tidak berpaling ke kanan dan ke kiri, dan tidak naik melebihi tempat yang ditetapkan baginya untuk dilihat. Inilah keteguhan yang agung dan adab yang mulia. Inilah kali kedua beliau melihat Jibril, salam atasnya, dalam rupa yang Allah Ta''ala menciptakannya, sebagaimana dinukil Ibnu Mas''ud, Abu Hurairah, Abu Dzar, dan ''Aisyah, semoga Allah meridai mereka semua.'
+  - kind: chain
+    folded: true
+    page: 112
+    quran_refs:
+    - 53:5-10
+    text_ar: والاولى هي قوله تعالى ﴿عَلَّمَهُ شَدِيدُ الْقُوى * ذُو مِرَّةٍ فَاسْتَوى * وَهُوَ بِالْأُفُقِ الْأَعْلى * ثُمَّ دَنا فَتَدَلّى * فَكانَ قابَ قَوْسَيْنِ أَوْ أَدْنى * فَأَوْحى إِلى عَبْدِهِ ما أَوْحى﴾ وكان ذلك بالأبطح، تدلى جبريل على رسول الله ﷺ سادا عظم خلقه ما بين السماء والأرض حتى كان بينه وبينه قاب قوسين أو أدنى، هذا هو الصحيح في التفسير كما دل عليه كلام أكابر الصحابة المتقدم ذكرهم رضي الله عنهم. فاما قول شريك عن أنس في حديث الاسراء ثم دنا الجبار رب العزة فتدلى فكان قاب قوسين أو أدنى فقد يكون من فهم الراويّ فاقحمه في الحديث والله أعلم. وإن كان محفوظا فليس بتفسير للآية الكريمة بل هو شيء آخر غير ما دلت عليه الآية الكريمة والله أعلم.
+    text:
+      fr: 'La première est dans la parole du Très-Haut : {Le lui a enseigné un être aux forces immenses, doué de vigueur. Il se tint dressé, alors qu''il était à l''horizon le plus haut. Puis il s''approcha et descendit, et il fut à deux longueurs d''arc, ou plus près. Il révéla alors à Son serviteur ce qu''il révéla} Cela eut lieu à al-Abṭaḥ : Jibrīl descendit vers le Messager d''Allah ﷺ, l''immensité de son corps emplissant ce qui est entre le ciel et la terre, jusqu''à ce qu''il y ait entre lui et lui deux longueurs d''arc, ou plus près. C''est ce qui est juste dans l''exégèse, comme l''indiquent les paroles des grands Compagnons déjà mentionnés, qu''Allah les agrée. Quant aux mots de Sharīk, d''Anas, dans le hadith du voyage nocturne, « puis le Contraignant, le Seigneur de la puissance, s''approcha et descendit, et Il fut à deux longueurs d''arc, ou plus près », cela vient peut-être de ce qu''a compris le transmetteur, qui l''a inséré dans le hadith, et Allah sait mieux. Et si cela est bien conservé, ce n''est pas une explication du noble verset, mais une autre chose, différente de ce qu''indique le noble verset, et Allah sait mieux.'
+      en: 'The first is in the Exalted''s saying: {One of mighty powers taught him, possessed of strength. He stood upright, while he was at the highest horizon. Then he drew near and came down, and he was two bow-lengths away, or nearer. Then He revealed to His servant what He revealed} That was at al-Abtah: Jibril came down to the Messenger of Allah ﷺ, the greatness of his frame filling what is between the heaven and the earth, until there were between him and him two bow-lengths, or nearer. This is what is correct in the exegesis, as is shown by the words of the great Companions already mentioned, may Allah be pleased with them. As for the words of Sharik, from Anas, in the hadith of the night journey, "then the Compeller, the Lord of might, drew near and came down, and He was two bow-lengths away, or nearer", that may be from the understanding of the transmitter, who inserted it into the hadith, and Allah knows best. And if it is well preserved, it is not an explanation of the noble verse, but something else, other than what the noble verse indicates, and Allah knows best.'
+      id: 'Yang pertama adalah firman Allah Ta''ala: {Yang mengajarinya adalah yang sangat kuat, yang memiliki keteguhan. Ia berdiri tegak, sedang ia di ufuk yang tertinggi. Kemudian ia mendekat dan turun, maka jaraknya dua busur panah atau lebih dekat. Lalu Dia mewahyukan kepada hamba-Nya apa yang Dia wahyukan} Itu terjadi di al-Abthah: Jibril turun kepada Rasulullah ﷺ, besarnya rupanya memenuhi antara langit dan bumi, hingga antara dia dan beliau dua busur panah atau lebih dekat. Inilah yang benar dalam tafsir, seperti ditunjukkan ucapan para pembesar sahabat yang telah disebutkan, semoga Allah meridai mereka. Adapun ucapan Syarik, dari Anas, dalam hadis Isra, "kemudian Yang Mahaperkasa, Tuhan kemuliaan, mendekat dan turun, maka jaraknya dua busur panah atau lebih dekat", mungkin itu dari pemahaman perawi lalu ia menyisipkannya ke dalam hadis, dan Allah lebih mengetahui. Dan jika itu terpelihara, maka bukan tafsir ayat yang mulia itu, melainkan sesuatu yang lain dari apa yang ditunjukkan ayat yang mulia itu, dan Allah lebih mengetahui.'
+  quiz:
+  - block: 2
+    question:
+      ar: أين كان البراق أثناء الصعود إلى السماء؟
+      fr: Où était al-Burāq pendant la montée au ciel ?
+      en: Where was al-Buraq during the ascent to heaven?
+      id: Di mana Buraq ketika beliau naik ke langit?
+    options:
+      ar:
+      - مربوطا على باب مسجد بيت المقدس
+      - في السماء السابعة
+      - عاد إلى مكة
+      - صعد به إلى السماء
+      fr:
+      - Attaché à la porte de la mosquée de Jérusalem
+      - Au septième ciel
+      - Revenu à La Mecque
+      - Il le portait au ciel
+      en:
+      - Tied at the gate of the mosque of Jerusalem
+      - In the seventh heaven
+      - Back in Mecca
+      - It carried him up to heaven
+      id:
+      - Terikat di pintu masjid Baitulmaqdis
+      - Di langit ketujuh
+      - Sudah kembali ke Makkah
+      - Membawanya naik ke langit
+  - block: 2
+    question:
+      ar: من كان مسندا ظهره إلى البيت المعمور؟
+      fr: Qui était adossé à la Maison peuplée ?
+      en: Who was leaning his back against the Frequented House?
+      id: Siapa yang menyandarkan punggungnya pada Baitulmakmur?
+    options:
+      ar:
+      - إبراهيم
+      - موسى
+      - آدم
+      - يوسف
+      fr:
+      - Ibrāhīm
+      - Mūsā
+      - Ādam
+      - Yūsuf
+      en:
+      - Ibrahim
+      - Musa
+      - Adam
+      - Yusuf
+      id:
+      - Ibrahim
+      - Musa
+      - Adam
+      - Yusuf
+  - block: 3
+    question:
+      ar: كم جناحا كان لجبريل حين رآه عند السدرة؟
+      fr: Combien d'ailes avait Jibrīl quand il le vit près du Lotus ?
+      en: How many wings did Jibril have when he saw him by the Lote Tree?
+      id: Berapa sayap Jibril ketika beliau melihatnya di dekat Sidrah?
+    options:
+      ar:
+      - ستمائة
+      - جناحان
+      - سبعون
+      - ألف
+      fr:
+      - Six cents
+      - Deux
+      - Soixante-dix
+      - Mille
+      en:
+      - Six hundred
+      - Two
+      - Seventy
+      - A thousand
+      id:
+      - Enam ratus
+      - Dua
+      - Tujuh puluh
+      - Seribu
+- id: isra.05
+  title:
+    ar: فرض الصلوات والعودة
+    fr: Les cinq prières et le retour
+    en: The five prayers and the return
+    id: Salat lima waktu dan kepulangan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 112
+    quran_refs: []
+    text_ar: وفرض الله سبحانه وتعالى على عبده محمد ﷺ وعلى أمته الصلوات ليلتئذ خمسين صلاة في كل يوم وليلة، ثم لم يزل يختلف بين موسى وبين ربه عز وجل حتى وضعها الرب جل جلاله وله الحمد والمنة إلى خمس. وقال هي خمس وهي خمسون الحسنة بعشر أمثالها، فحصل له التكليم من الرب عز جل ليلتئذ، وأئمة السنة كالمطبقين على هذا،
+    text:
+      fr: 'Allah, gloire à Lui, le Très-Haut, prescrivit cette nuit-là à Son serviteur Muḥammad ﷺ et à sa communauté les prières : cinquante prières chaque jour et chaque nuit. Puis il ne cessa d''aller et venir entre Mūsā et son Seigneur, Puissant et Majestueux, jusqu''à ce que le Seigneur, que Sa majesté soit exaltée, à Lui la louange et la grâce, les réduise à cinq. Il dit : elles sont cinq, et elles sont cinquante, la bonne œuvre comptant pour dix. Ainsi le Seigneur, Puissant et Majestueux, lui parla cette nuit-là, et les imams de la Sunna sont comme unanimes là-dessus.'
+      en: 'Allah, glorified and exalted, made the prayers obligatory that night on His servant Muhammad ﷺ and on his community: fifty prayers in each day and night. Then he did not cease going between Musa and his Lord, Mighty and Majestic, until the Lord, exalted is His majesty, and to Him belong praise and grace, reduced them to five. He said: they are five, and they are fifty, the good deed counting for ten like it. So the Lord, Mighty and Majestic, spoke to him that night, and the imams of the Sunna are as if unanimous on this.'
+      id: 'Allah Subhanahu wa Ta''ala mewajibkan pada malam itu atas hamba-Nya Muhammad ﷺ dan atas umatnya salat: lima puluh salat setiap hari dan malam. Kemudian beliau terus bolak-balik antara Musa dan Tuhannya ''Azza wa Jalla hingga Tuhan, Mahaagung keagungan-Nya, dan milik-Nya segala puji dan karunia, menguranginya menjadi lima. Dia berfirman: itu lima, dan itu lima puluh, kebaikan dibalas sepuluh kali lipatnya. Maka Tuhan ''Azza wa Jalla berbicara kepadanya pada malam itu, dan para imam Sunnah seakan-akan sepakat atas hal ini.'
+  - kind: discussion
+    folded: true
+    page: 112
+    quran_refs: []
+    text_ar: 'واختلفوا في الرؤية فقال بعضهم رآه بفؤاده مرتين، قاله ابن عباس وطائفة، وأطلق ابن عباس وغيره الرؤية وهو محمول على التقييد، وممن أطلق الرؤية أبو هريرة وأحمد بن حنبل رضي الله عنهما، وصرح بعضهم بالرؤية بالعينين واختاره ابن جرير وبالغ فيه وتبعه على ذلك آخرون من المتأخرين. وممن نص على الرؤية بعيني رأسه الشيخ أبو الحسن الأشعري فيما نقله السهيليّ عنه، واختاره الشيخ أبو زكريا النووي في فتاويه. وقالت طائفة لم يقع ذلك لحديث أبى ذر في صحيح مسلم. قلت: يا رسول الله هل رأيت ربك؟ فقال: «نوراني أراه» وفي رواية «رأيت نورا». قالوا ولم يكن رؤية الباقي بالعين الفانية ولهذا قال الله تعالى لموسى فيما روى في بعض الكتب الإلهية يا موسى إن لا يراني حي إلا مات، ولا يابس إلا تدهده والخلاف في هذه المسألة مشهور بين السلف والخلف والله أعلم.'
+    text:
+      fr: 'Mais ils ont divergé sur la vision. Certains disent qu''il Le vit deux fois avec son cœur. C''est ce que dirent Ibn ʿAbbās et un groupe. Ibn ʿAbbās et d''autres ont parlé de la vision sans préciser, et cela s''entend avec cette précision. Parmi ceux qui ont parlé de la vision sans préciser se trouvent Abū Hurayra et Aḥmad ibn Ḥanbal, qu''Allah les agrée tous deux. Certains ont dit clairement que la vision fut celle des yeux. C''est l''avis qu''a choisi Ibn Jarīr, avec insistance, suivi en cela par d''autres parmi les tardifs. Parmi ceux qui ont affirmé la vision par les yeux de sa tête se trouve le shaykh Abū al-Ḥasan al-Ashʿarī, selon ce qu''as-Suhaylī rapporte de lui, et c''est l''avis qu''a choisi le shaykh Abū Zakariyyā an-Nawawī dans ses Fatāwā.
+
+
+        Un groupe dit que cela n''eut pas lieu, à cause du hadith d''Abū Dharr dans le Ṣaḥīḥ de Muslim : je dis : ô Messager d''Allah, as-tu vu ton Seigneur ? Il dit : « Lumineux, je Le vois [lire : une lumière, comment Le verrais-je ?] », et dans une version : « J''ai vu une lumière. » Ils disent : la vision du Permanent ne peut avoir lieu par l''œil périssable. C''est pourquoi Allah le Très-Haut dit à Mūsā, selon ce qu''on rapporte dans certains livres divins : ô Mūsā, nul vivant ne Me voit sans mourir, ni rien de sec sans dégringoler. Le désaccord sur cette question est bien connu chez les anciens et les tardifs, et Allah sait mieux.'
+      en: 'But they differed about the vision. Some of them say that he saw Him twice with his heart. That is what Ibn ''Abbas and a group said. Ibn ''Abbas and others spoke of the vision without qualification, and it is understood with that qualification. Among those who spoke of the vision without qualification are Abu Hurayra and Ahmad ibn Hanbal, may Allah be pleased with them both. Some stated plainly that the vision was with the two eyes. Ibn Jarir chose that and insisted on it, and others among the later scholars followed him in it. Among those who affirmed the vision with the eyes of his head is the shaykh Abu al-Hasan al-Ash''ari, according to what as-Suhayli reported from him, and the shaykh Abu Zakariyya an-Nawawi chose it in his Fatawa.
+
+
+        One group said that this did not take place, because of the hadith of Abu Dharr in the Sahih of Muslim: I said: O Messenger of Allah, did you see your Lord? He said: "Luminous, I see Him [read: a light, how could I see Him?]", and in one version: "I saw a light." They said: the vision of the Everlasting cannot be with the perishing eye. That is why Allah the Exalted said to Musa, according to what is reported in some of the divine books: O Musa, no living thing sees Me without dying, nor any dry thing without tumbling down. The disagreement on this question is well known among the early and the later generations, and Allah knows best.'
+      id: 'Akan tetapi mereka berselisih tentang penglihatan. Sebagian berkata bahwa beliau melihat-Nya dengan hatinya dua kali. Itu dikatakan Ibnu ''Abbas dan sekelompok orang. Ibnu ''Abbas dan lainnya menyebut penglihatan secara mutlak, dan itu dipahami dengan batasan tersebut. Di antara yang menyebut penglihatan secara mutlak adalah Abu Hurairah dan Ahmad bin Hanbal, semoga Allah meridai keduanya. Sebagian menyatakan dengan tegas bahwa penglihatan itu dengan kedua mata. Ini dipilih Ibnu Jarir, dan ia bersikeras dengannya, dan diikuti oleh yang lain dari ulama belakangan. Di antara yang menegaskan penglihatan dengan kedua mata kepalanya adalah Syaikh Abu al-Hasan al-Asy''ari, menurut yang dinukil as-Suhaili darinya, dan dipilih Syaikh Abu Zakariyya an-Nawawi dalam Fatawanya.
+
+
+        Sekelompok orang berkata bahwa itu tidak terjadi, karena hadis Abu Dzar dalam Shahih Muslim: aku berkata: wahai Rasulullah, apakah engkau melihat Tuhanmu? Beliau bersabda: "Bercahaya, aku melihat-Nya [baca: cahaya, bagaimana aku melihat-Nya?]", dan dalam satu riwayat: "Aku melihat cahaya." Mereka berkata: penglihatan terhadap Yang Kekal tidak mungkin dengan mata yang fana. Karena itu Allah Ta''ala berfirman kepada Musa, menurut yang diriwayatkan dalam sebagian kitab ilahi: wahai Musa, tidak ada yang hidup melihat-Ku melainkan mati, dan tidak ada yang kering melainkan terguling. Perselisihan dalam masalah ini masyhur di kalangan salaf dan khalaf, dan Allah lebih mengetahui.'
+  - kind: text
+    folded: false
+    page: 112
+    quran_refs: []
+    text_ar: 'ثم هبط رسول الله ﷺ إلى بيت المقدس والظاهر أن الأنبياء هبطوا معه تكريما له وتعظيما عند رجوعه من الحضرة الإلهية العظيمة كما هي عادة الوافدين لا يجتمعون بأحد قبل الّذي طلبوا اليه، ولهذا كان كلما مر على واحد منهم يقول له جبريل - عند ما يتقدم ذاك السلام عليه - هذا فلان فسلم عليه، فلو كان قد اجتمع بهم قبل صعوده لما احتاج إلى تعرف بهم مرة ثانية. ومما يدل على ذلك أنه قال فلما حانت الصلاة: أممتهم. ولم يحن وقت إذ ذاك إلا صلاة الفجر فتقدمهم إماما بهم عن أمر جبريل فيما يرويه عن ربه عز وجل، فاستفاد بعضهم من هذا أن الامام الأعظم يقدم في الإمامة على رب المنزل حيث كان بيت المقدس محلتهم ودار إقامتهم، ثم خرج منه فركب البراق وعاد إلى مكة فأصبح بها وهو في غاية الثبات والسكينة والوقار.'
+    text:
+      fr: 'Puis le Messager d''Allah ﷺ descendit à Jérusalem. Il apparaît que les prophètes descendirent avec lui, pour l''honorer et le magnifier à son retour de la Présence divine immense, comme c''est l''habitude de ceux qui viennent en visite : ils ne rencontrent personne avant celui qui les a demandés. C''est pourquoi, chaque fois qu''il passait près de l''un d''eux, Jibrīl lui disait, quand celui-là s''avançait pour le saluer : c''est untel, salue-le. S''il les avait rencontrés avant sa montée, il n''aurait pas eu besoin qu''on les lui présente une deuxième fois. Ce qui l''indique aussi, c''est qu''il dit : quand vint l''heure de la prière, je dirigeai leur prière. Or l''heure n''était alors venue que pour la prière de l''aube. Il se mit donc à leur tête comme imam, sur l''ordre de Jibrīl, selon ce que celui-ci rapportait de son Seigneur, Puissant et Majestueux. Certains en ont tiré que le plus grand imam passe avant le maître de maison pour diriger la prière, puisque Jérusalem était leur demeure et le lieu de leur séjour.
+
+
+        Puis il en sortit, monta al-Burāq et revint à La Mecque. Au matin il s''y trouvait, dans la plus grande fermeté, sérénité et gravité.'
+      en: 'Then the Messenger of Allah ﷺ came down to Jerusalem. It appears that the prophets came down with him, to honour and magnify him on his return from the immense Divine Presence, as is the custom of those who come on a visit: they meet no one before the one who has asked for them. That is why, whenever he passed by one of them, Jibril would say to him, when that one came forward to greet him: this is so-and-so, greet him. Had he met them before his ascent, he would not have needed to be introduced to them a second time. What also points to it is that he said: when the time of prayer came, I led them. And no time had come then but that of the dawn prayer. So he went before them as their imam, by the command of Jibril, according to what he reported from his Lord, Mighty and Majestic. Some have drawn from this that the greatest imam comes before the master of the house in leading the prayer, since Jerusalem was their place and the home where they dwelt.
+
+
+        Then he went out of it, mounted al-Buraq and returned to Mecca. In the morning he was there, in the utmost firmness, serenity and dignity.'
+      id: 'Kemudian Rasulullah ﷺ turun ke Baitulmaqdis. Tampaknya para nabi turun bersamanya untuk memuliakan dan mengagungkannya ketika kembali dari Hadirat Ilahi yang agung, seperti kebiasaan orang yang datang bertamu: mereka tidak bertemu seorang pun sebelum yang memanggil mereka. Karena itu, setiap kali beliau melewati salah seorang dari mereka, Jibril berkata kepadanya, ketika yang itu maju untuk memberi salam kepadanya: ini fulan, berilah salam kepadanya. Seandainya beliau telah bertemu mereka sebelum naiknya, tentu tidak perlu diperkenalkan kepada mereka untuk kedua kalinya. Yang juga menunjukkan itu adalah sabdanya: ketika tiba waktu salat, aku mengimami mereka. Dan ketika itu tidak ada waktu yang tiba selain salat Subuh. Maka beliau maju sebagai imam mereka atas perintah Jibril, menurut yang ia riwayatkan dari Tuhannya ''Azza wa Jalla. Sebagian mengambil faedah dari ini bahwa imam tertinggi didahulukan menjadi imam atas tuan rumah, karena Baitulmaqdis adalah tempat dan kediaman mereka.
+
+
+        Kemudian beliau keluar darinya, menunggangi Buraq, dan kembali ke Makkah. Pada pagi hari beliau berada di sana dalam keteguhan, ketenangan, dan kewibawaan yang sempurna.'
+  quiz:
+  - block: 0
+    question:
+      ar: كم صلاة فرضت أول الأمر؟
+      fr: Combien de prières furent d'abord prescrites ?
+      en: How many prayers were first made obligatory?
+      id: Berapa salat yang mula-mula diwajibkan?
+    options:
+      ar:
+      - خمسون
+      - خمس
+      - عشر
+      - مئة
+      fr:
+      - Cinquante
+      - Cinq
+      - Dix
+      - Cent
+      en:
+      - Fifty
+      - Five
+      - Ten
+      - A hundred
+      id:
+      - Lima puluh
+      - Lima
+      - Sepuluh
+      - Seratus
+  - block: 0
+    question:
+      ar: لماذا الخمس بأجر خمسين؟
+      fr: Pourquoi les cinq valent-elles cinquante ?
+      en: Why do the five count as fifty?
+      id: Mengapa yang lima bernilai lima puluh?
+    options:
+      ar:
+      - لأن الحسنة بعشر أمثالها
+      - لأنها طويلة
+      - لأنها في الجماعة
+      - لأنها في المسجد الأقصى
+      fr:
+      - Parce que la bonne œuvre compte pour dix
+      - Parce qu'elles sont longues
+      - Parce qu'elles sont en groupe
+      - Parce qu'elles sont faites à Jérusalem
+      en:
+      - Because the good deed counts for ten
+      - Because they are long
+      - Because they are in congregation
+      - Because they are prayed in Jerusalem
+      id:
+      - Karena kebaikan dibalas sepuluh kali lipat
+      - Karena panjang
+      - Karena berjamaah
+      - Karena dilakukan di Baitulmaqdis
+  - block: 2
+    question:
+      ar: من أم الأنبياء في بيت المقدس؟
+      fr: Qui dirigea la prière des prophètes à Jérusalem ?
+      en: Who led the prophets in prayer in Jerusalem?
+      id: Siapa yang mengimami para nabi di Baitulmaqdis?
+    options:
+      ar:
+      - محمد ﷺ
+      - إبراهيم
+      - جبريل
+      - موسى
+      fr:
+      - Muḥammad ﷺ
+      - Ibrāhīm
+      - Jibrīl
+      - Mūsā
+      en:
+      - Muhammad ﷺ
+      - Ibrahim
+      - Jibril
+      - Musa
+      id:
+      - Muhammad ﷺ
+      - Ibrahim
+      - Jibril
+      - Musa
+- id: isra.06
+  title:
+    ar: إخبار قريش
+    fr: L'annonce à Quraysh
+    en: The news told to Quraysh
+    id: Pemberitahuan kepada Quraisy
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 113
+    quran_refs: []
+    text_ar: 'وقد عاين في تلك الليلة من الآيات والأمور التي لو رآها - أو بعضها - غيره لأصبح مندهشا أو طائش العقل، ولكنه ﷺ أصبح واجما - أي ساكنا - يخشى إن بدأ فأخبر قومه بما رأى أن يبادروا الى تكذيبه، فتلطف باخبارهم أولا بانه جاء بيت المقدس في تلك الليلة وذلك أن أبا جهل لعنه الله - رأى رسول الله ﷺ في المسجد الحرام وهو جالس وأجم. فقال له: هل من خبر؟ فقال نعم! فقال: وما هو؟ فقال انى أسرى بى الليلة الى بيت المقدس. قال الى بيت المقدس؟ قال نعم! قال أرأيت إن دعوت قومك لك لتخبرهم أتخبرهم بما أخبرتني به؟ قال نعم! فأراد أبو جهل جمع قريش ليسمعوا منه ذلك وأراد رسول الله ﷺ جمعهم ليخبرهم ذلك ويبلغهم. فقال أبو جهل: هيا معشر قريش وقد اجتمعوا من أنديتهم فقال أخبر قومك بما أخبرتنى به، فقص عليهم رسول الله ﷺ خبر ما رأى وأنه جاء بيت المقدس هذه الليلة وصلّى فيه، فمن بين مصفق وبين مصفر تكذيبا له واستبعادا لخبره وطار الخبر بمكة وجاء الناس الى أبى بكر رضي الله عنه فأخبروه أن محمدا ﷺ يقول كذا وكذا. فقال: انكم تكذبون عليه فقالوا والله إنه ليقوله. فقال: ان كان قاله فلقد صدق.'
+    text:
+      fr: 'Il avait vu de ses yeux, cette nuit-là, des signes et des choses tels que, si un autre les avait vus, ou en partie, il se serait trouvé au matin stupéfait ou égaré dans sa raison. Mais lui ﷺ se trouva au matin silencieux, c''est-à-dire calme. Il craignait, s''il commençait à informer son peuple de ce qu''il avait vu, qu''ils ne s''empressent de le démentir. Il usa donc de douceur et les informa d''abord qu''il était allé à Jérusalem cette nuit-là.
+
+
+        Abū Jahl, qu''Allah le maudisse, vit en effet le Messager d''Allah ﷺ assis, silencieux, dans la Mosquée sacrée. Il lui dit : y a-t-il une nouvelle ? Il dit : oui. Il dit : et laquelle ? Il dit : on m''a fait voyager cette nuit à Jérusalem. Il dit : à Jérusalem ? Il dit : oui. Il dit : que dis-tu, si j''appelle ton peuple pour que tu les informes, les informeras-tu de ce dont tu m''as informé ? Il dit : oui. Abū Jahl voulait réunir Quraysh pour qu''ils entendent cela de lui, et le Messager d''Allah ﷺ voulait les réunir pour les en informer et leur transmettre.
+
+
+        Abū Jahl dit : venez, ô gens de Quraysh ! Ils se réunirent, venant de leurs assemblées. Il dit : informe ton peuple de ce dont tu m''as informé. Le Messager d''Allah ﷺ leur raconta ce qu''il avait vu, et qu''il était allé à Jérusalem cette nuit-là et y avait prié. Les uns applaudirent, les autres sifflèrent, pour le démentir et parce qu''ils jugeaient sa nouvelle invraisemblable. La nouvelle s''envola dans La Mecque. Les gens vinrent à Abū Bakr, qu''Allah l''agrée, et l''informèrent que Muḥammad ﷺ disait telle et telle chose. Il dit : vous mentez sur lui. Ils dirent : par Allah, il le dit. Il dit : s''il l''a dit, il a dit vrai.'
+      en: 'He had seen with his eyes that night such signs and things that, had another seen them, or some of them, he would have been in the morning astounded or out of his mind. But he ﷺ was in the morning silent, that is, calm. He feared that if he began by telling his people what he had seen, they would hasten to deny him. So he was gentle and told them first that he had been to Jerusalem that night.
+
+
+        For Abu Jahl, may Allah curse him, saw the Messenger of Allah ﷺ in the Sacred Mosque sitting silent. He said to him: is there any news? He said: yes. He said: what is it? He said: I was taken on a journey tonight to Jerusalem. He said: to Jerusalem? He said: yes. He said: what do you say, if I call your people for you to tell them, will you tell them what you told me? He said: yes. Abu Jahl wanted to gather Quraysh so that they would hear that from him, and the Messenger of Allah ﷺ wanted to gather them to tell them that and convey it to them.
+
+
+        Abu Jahl said: come, O people of Quraysh! They gathered from their assemblies. He said: tell your people what you told me. The Messenger of Allah ﷺ told them the news of what he had seen, and that he had come to Jerusalem that night and prayed in it. Some clapped and some whistled, denying him and holding his news to be far-fetched. The news flew through Mecca. People came to Abu Bakr, may Allah be pleased with him, and told him that Muhammad ﷺ was saying such and such. He said: you are lying about him. They said: by Allah, he is saying it. He said: if he said it, he has spoken the truth.'
+      id: 'Pada malam itu beliau telah menyaksikan tanda-tanda dan perkara-perkara yang seandainya dilihat orang lain, atau sebagiannya saja, tentu pada pagi hari ia tercengang atau hilang akal. Tetapi beliau ﷺ pada pagi hari diam, yaitu tenang. Beliau khawatir, jika mulai memberitahu kaumnya apa yang beliau lihat, mereka segera mendustakannya. Maka beliau bersikap lembut dan memberitahu mereka lebih dahulu bahwa beliau telah mendatangi Baitulmaqdis pada malam itu.
+
+
+        Abu Jahal, semoga Allah melaknatnya, melihat Rasulullah ﷺ duduk diam di Masjidilharam. Ia berkata kepadanya: apakah ada berita? Beliau berkata: ya. Ia berkata: apa itu? Beliau berkata: aku diisrakan malam ini ke Baitulmaqdis. Ia berkata: ke Baitulmaqdis? Beliau berkata: ya. Ia berkata: bagaimana jika kupanggil kaummu agar engkau memberitahu mereka, apakah engkau akan memberitahu mereka apa yang engkau beritahukan kepadaku? Beliau berkata: ya. Abu Jahal ingin mengumpulkan Quraisy agar mereka mendengar itu darinya, dan Rasulullah ﷺ ingin mengumpulkan mereka untuk memberitahukan itu dan menyampaikannya kepada mereka.
+
+
+        Abu Jahal berkata: kemarilah, wahai kaum Quraisy! Mereka berkumpul dari majelis-majelis mereka. Ia berkata: beritahukanlah kepada kaummu apa yang engkau beritahukan kepadaku. Rasulullah ﷺ menceritakan kepada mereka apa yang beliau lihat, dan bahwa beliau mendatangi Baitulmaqdis malam itu dan salat di dalamnya. Ada yang bertepuk tangan dan ada yang bersiul, mendustakannya dan menganggap beritanya mustahil. Berita itu menyebar di Makkah. Orang-orang datang kepada Abu Bakar, semoga Allah meridainya, dan memberitahunya bahwa Muhammad ﷺ berkata begini dan begini. Ia berkata: kalian berdusta tentangnya. Mereka berkata: demi Allah, ia mengatakannya. Ia berkata: jika ia mengatakannya, maka sungguh ia benar.'
+  - kind: text
+    folded: false
+    page: 113
+    quran_refs:
+    - 17:60
+    text_ar: 'ثم جاء الى رسول الله ﷺ وحوله مشركي قريش فسأله عن ذلك فأخبره فاستعلمه عن صفات بيت المقدس ليسمع المشركون ويعلموا صدقه فيما أخبرهم به. وفي الصحيح: أن المشركين هم الذين سألوا رسول الله ﷺ عن ذلك. قال: فجعلت أخبرهم عن آياته فالتبس على بعض الشيء، فجلى الله لي بيت المقدس حتى جعلت انظر اليه دون دار عقيل وأنعته لهم. فقال: أما الصفة فقد أصاب. وذكر ابن إسحاق ما تقدم من إخباره لهم بمروره بعيرهم وما كان من شربه مائهم، فأقام الله عليهم الحجة واستنارت لهم المحجة، فآمن من آمن على يقين من ربه وكفر من كفر بعد قيام الحجة عليه. كما قال الله تعالى ﴿وَما جَعَلْنَا الرُّؤْيَا الَّتِي أَرَيْناكَ إِلاّ فِتْنَةً لِلنّاسِ﴾ أي اختبارا لهم وامتحانا.'
+    text:
+      fr: 'Puis il vint au Messager d''Allah ﷺ, autour duquel se trouvaient les associateurs de Quraysh, et l''interrogea là-dessus. Il l''en informa, et il lui demanda la description de Jérusalem, pour que les associateurs entendent et sachent qu''il disait vrai dans ce dont il les informait. Dans le Ṣaḥīḥ, ce sont les associateurs qui interrogèrent le Messager d''Allah ﷺ là-dessus. Il dit : je me mis à les informer de ses signes, et une chose devint confuse pour moi. Allah me dévoila alors Jérusalem, si bien que je la regardais, en deçà de la maison de ʿAqīl, et la leur décrivais. Il dit : pour la description, il a dit juste.
+
+
+        Ibn Isḥāq mentionne ce qu''on a vu : qu''il les informa de son passage près de leur caravane et de ce qu''il but de leur eau. Allah établit ainsi l''argument contre eux, et la voie s''éclaira pour eux. Crut qui crut, avec certitude venant de son Seigneur, et mécrut qui mécrut, une fois l''argument établi contre lui, comme Allah le Très-Haut l''a dit : {Nous n''avons fait de la vision que Nous t''avons montrée qu''une épreuve pour les gens}, c''est-à-dire pour les éprouver et les mettre à l''essai.'
+      en: 'Then he came to the Messenger of Allah ﷺ, with the idolaters of Quraysh around him, and asked him about that. He told him, and he asked him for the description of Jerusalem, so that the idolaters would hear and know that he spoke the truth in what he told them. In the Sahih, it is the idolaters who asked the Messenger of Allah ﷺ about that. He said: I began to tell them of its signs, and something became confused for me. Then Allah unveiled Jerusalem to me, so that I was looking at it, on this side of the house of ''Aqil, and describing it to them. He said: as for the description, he has got it right.
+
+
+        Ibn Ishaq mentions what has been seen: his telling them of his passing by their caravan and of his drinking their water. So Allah established the argument against them, and the road was lit for them. Whoever believed, believed with certainty from his Lord, and whoever disbelieved, disbelieved after the argument was established against him. As Allah the Exalted said: {We made the vision that We showed you only a trial for people}, that is, to test them and try them.'
+      id: 'Kemudian ia datang kepada Rasulullah ﷺ, yang dikelilingi kaum musyrik Quraisy, dan bertanya kepadanya tentang itu. Beliau memberitahunya, lalu ia menanyakan sifat-sifat Baitulmaqdis agar kaum musyrik mendengar dan mengetahui kebenarannya dalam apa yang beliau beritahukan kepada mereka. Dalam ash-Shahih, kaum musyriklah yang bertanya kepada Rasulullah ﷺ tentang itu. Beliau bersabda: aku mulai memberitahu mereka tentang tanda-tandanya, lalu ada sesuatu yang samar bagiku. Maka Allah menampakkan Baitulmaqdis kepadaku hingga aku melihatnya, di sebelah sini rumah ''Aqil, dan menggambarkannya kepada mereka. Ia berkata: adapun gambarannya, ia tepat.
+
+
+        Ibnu Ishaq menyebutkan apa yang telah lalu, yaitu pemberitahuannya kepada mereka bahwa beliau melewati kafilah mereka dan minum air mereka. Maka Allah menegakkan hujah atas mereka, dan jalan menjadi terang bagi mereka. Berimanlah yang beriman dengan keyakinan dari Tuhannya, dan kafirlah yang kafir sesudah hujah tegak atasnya. Sebagaimana firman Allah Ta''ala: {Kami tidak menjadikan penglihatan yang Kami perlihatkan kepadamu melainkan sebagai ujian bagi manusia}, yaitu untuk menguji dan mencoba mereka.'
+  quiz:
+  - block: 0
+    question:
+      ar: من دعا قريشا ليسمعوا الخبر؟
+      fr: Qui appela Quraysh à venir entendre la nouvelle ?
+      en: Who called Quraysh to hear the news?
+      id: Siapa yang memanggil Quraisy untuk mendengar berita itu?
+    options:
+      ar:
+      - أبو جهل
+      - أبو بكر
+      - أبو طالب
+      - عمر
+      fr:
+      - Abū Jahl
+      - Abū Bakr
+      - Abū Ṭālib
+      - ʿUmar
+      en:
+      - Abu Jahl
+      - Abu Bakr
+      - Abu Talib
+      - '''Umar'
+      id:
+      - Abu Jahal
+      - Abu Bakar
+      - Abu Thalib
+      - '''Umar'
+  - block: 0
+    question:
+      ar: ماذا قال أبو بكر لما أخبروه؟
+      fr: Que dit Abū Bakr quand on l'informa ?
+      en: What did Abu Bakr say when he was told?
+      id: Apa kata Abu Bakar ketika diberitahu?
+    options:
+      ar:
+      - إن كان قاله فلقد صدق
+      - لا أصدق هذا
+      - سأفكر في الأمر
+      - اسألوا أبا طالب
+      fr:
+      - S'il l'a dit, il a dit vrai
+      - Je ne crois pas cela
+      - J'y réfléchirai
+      - Demandez à Abū Ṭālib
+      en:
+      - If he said it, he has spoken the truth
+      - I do not believe this
+      - I will think about it
+      - Ask Abu Talib
+      id:
+      - Jika ia mengatakannya, sungguh ia benar
+      - Aku tidak percaya ini
+      - Aku akan memikirkannya
+      - Tanyakan kepada Abu Thalib
+  - block: 1
+    question:
+      ar: كيف وصف رسول الله ﷺ بيت المقدس للمشركين؟
+      fr: Comment le Messager d'Allah ﷺ décrivit-il Jérusalem aux associateurs ?
+      en: How did the Messenger of Allah ﷺ describe Jerusalem to the idolaters?
+      id: Bagaimana Rasulullah ﷺ menggambarkan Baitulmaqdis kepada kaum musyrik?
+    options:
+      ar:
+      - جلاه الله له فوصفه وهو ينظر إليه
+      - قرأ وصفه في كتاب
+      - وصفه له أبو بكر
+      - رسمه على الأرض
+      fr:
+      - Allah la lui dévoila, et il la décrivit en la regardant
+      - Il lut sa description dans un livre
+      - Abū Bakr la lui décrivit
+      - Il la dessina par terre
+      en:
+      - Allah unveiled it to him, and he described it while looking at it
+      - He read its description in a book
+      - Abu Bakr described it to him
+      - He drew it on the ground
+      id:
+      - Allah menampakkannya kepadanya, lalu beliau menggambarkannya sambil melihatnya
+      - Beliau membacanya dalam kitab
+      - Abu Bakar menggambarkannya kepadanya
+      - Beliau melukisnya di tanah
+- id: isra.07
+  title:
+    ar: بالروح والجسد
+    fr: Corps et âme, éveillé
+    en: Body and soul, awake
+    id: Dengan jasad dan ruh, dalam keadaan jaga
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 113
+    quran_refs:
+    - '17:1'
+    text_ar: 'قال ابن عباس: هي رؤيا عين أريها رسول الله ﷺ وهذا مذهب جمهور السلف والخلف من أن الاسراء كان ببدنه وروحه صلوات الله وسلامه عليه كما دل على ذلك ظاهر السياقات من ركوبه وصعوده في المعراج وغير ذلك. ولهذا قال فقال: ﴿سُبْحانَ الَّذِي أَسْرى بِعَبْدِهِ لَيْلاً مِنَ الْمَسْجِدِ الْحَرامِ إِلَى الْمَسْجِدِ الْأَقْصَى الَّذِي بارَكْنا حَوْلَهُ لِنُرِيَهُ﴾ والتسبيح إنما يكون عند الآيات العظيمة الخارقة فدل على أنه بالروح والجسد والعبد عبارة عنهما وأيضا فلو كان مناما لما بادر كفار قريش إلى التكذيب به والاستبعاد له إذ ليس في ذلك كبير أمر، فدل على أنه أخبرهم بانه أسرى به يقظة لا مناما.'
+    text:
+      fr: 'Ibn ʿAbbās dit : c''est une vision des yeux qui fut montrée au Messager d''Allah ﷺ. C''est la voie de la grande majorité des anciens et des tardifs : le voyage nocturne se fit avec son corps et son âme, sur lui les prières et la paix d''Allah, comme l''indique le sens apparent des récits, puisqu''il monta la bête, s''éleva par l''échelle, et le reste. C''est pourquoi Il dit : {Gloire à Celui qui fit voyager de nuit Son serviteur, de la Mosquée sacrée à la Mosquée la plus éloignée, dont Nous avons béni les alentours, pour lui montrer}. Or on ne proclame la gloire que devant les signes immenses et extraordinaires, ce qui indique que ce fut avec l''âme et le corps, et « le serviteur » désigne les deux.
+
+
+        De plus, si ç''avait été un rêve, les mécréants de Quraysh ne se seraient pas empressés de le démentir et de le juger invraisemblable, car il n''y a pas là grand-chose. Cela indique qu''il les informa qu''on l''avait fait voyager éveillé, et non en rêve.'
+      en: 'Ibn ''Abbas said: it is a vision of the eye that was shown to the Messenger of Allah ﷺ. This is the way of the great majority of the early and later generations: that the night journey was with his body and his soul, the prayers and peace of Allah be upon him, as is shown by the apparent sense of the accounts, his riding, his ascending the ladder and so on. That is why He said: {Glory to Him who carried His servant by night from the Sacred Mosque to the Farthest Mosque, whose surroundings We have blessed, to show him}. And glorification is only at immense and extraordinary signs, which shows that it was with the soul and the body, and "the servant" means both of them.
+
+
+        Moreover, had it been a dream, the unbelievers of Quraysh would not have hastened to deny it and to hold it far-fetched, for there is no great matter in that. This shows that he told them that he had been taken by night awake and not in a dream.'
+      id: 'Ibnu ''Abbas berkata: itu penglihatan mata yang diperlihatkan kepada Rasulullah ﷺ. Inilah mazhab jumhur salaf dan khalaf, bahwa Isra terjadi dengan badan dan ruhnya, semoga rahmat dan salam Allah atasnya, seperti ditunjukkan oleh makna lahir riwayat-riwayat, yaitu beliau menunggangi hewan, naik melalui tangga, dan selain itu. Karena itu Dia berfirman: {Mahasuci Dia yang memperjalankan hamba-Nya pada malam hari dari Masjidilharam ke Masjidilaqsa yang Kami berkahi sekelilingnya, untuk memperlihatkan kepadanya}. Tasbih hanya diucapkan pada tanda-tanda agung yang luar biasa, maka itu menunjukkan bahwa Isra dengan ruh dan jasad, dan kata "hamba" mencakup keduanya.
+
+
+        Juga, seandainya itu mimpi, tentu kaum kafir Quraisy tidak segera mendustakannya dan menganggapnya mustahil, karena dalam hal itu tidak ada perkara besar. Maka itu menunjukkan bahwa beliau memberitahu mereka bahwa beliau diisrakan dalam keadaan jaga, bukan dalam mimpi.'
+  - kind: chain
+    folded: true
+    page: 114
+    quran_refs:
+    - 37:102
+    text_ar: 'وقوله في حديث شريك عن أنس: ثم استيقظت فإذا أنا في الحجر معدود في غلطات شريك أو محمول على أن الانتقال من حال إلى حال يسمى يقظة كما سيأتي في حديث عائشة رضي الله عنها حين ذهب رسول الله ﷺ الطائف فكذبوه، قال فرجعت مهموما فلم استفق إلا بقرن الثعالب، وفي حديث أبى أسيد حين جاء بابنه إلى رسول الله ﷺ ليحنكه فوضعه على فخذ رسول الله ﷺ واشتغل رسول الله ﷺ بالحديث مع الناس فرفع أبو أسيد ابنه، ثم استيقظ رسول الله ﷺ فلم يجد الصبى فسأل عنه فقالوا رفع فسماه المنذر. وهذا الحمل أحسن من التغليط والله أعلم. وقد حكى ابن إسحاق فقال حدثني بعض آل أبى بكر عن عائشة أم المؤمنين أنها كانت تقول: ما فقد جسد رسول الله ﷺ ولكن الله أسرى بروجه. قال وحدثني يعقوب بن عتبة: أن معاوية كان إذا سئل عن مسرى رسول الله ﷺ قال: كانت رؤيا من الله صادقة. قال ابن إسحاق: فلم ينكر ذلك من قولهما لقول الحسن إن هذه الآية نزلت في ذلك (وما جعلنا الرؤيا التي أريناك إلا فتنة للناس) وكما قال إبراهيم عليه السلام ﴿يا بُنَيَّ إِنِّي أَرى فِي الْمَنامِ أَنِّي أَذْبَحُكَ﴾ وفي الحديث: «تنام عيني وقلبي يقظان».'
+    text:
+      fr: 'Quant à ses mots dans le hadith de Sharīk, d''Anas, « puis je me réveillai, et voici que j''étais dans le Ḥijr », on les compte parmi les erreurs de Sharīk, ou bien on les comprend en ce sens que le passage d''un état à un autre s''appelle réveil. On le verra dans le hadith de ʿĀʾisha, qu''Allah l''agrée, quand le Messager d''Allah ﷺ alla à aṭ-Ṭāʾif et qu''ils le traitèrent de menteur. Il dit : je revins accablé de souci et ne repris conscience qu''à Qarn ath-Thaʿālib. De même dans le hadith d''Abū Usayd, quand il apporta son fils au Messager d''Allah ﷺ pour qu''il lui frotte le palais. Il le posa sur la cuisse du Messager d''Allah ﷺ. Le Messager d''Allah ﷺ s''absorba dans la conversation avec les gens, et Abū Usayd reprit son fils. Puis le Messager d''Allah ﷺ « se réveilla », ne trouva pas l''enfant et demanda où il était. Ils dirent : on l''a repris. Il le nomma al-Mundhir. Cette interprétation vaut mieux que d''y voir une erreur, et Allah sait mieux.
+
+
+        Ibn Isḥāq rapporte : quelqu''un de la famille d''Abū Bakr m''a rapporté que ʿĀʾisha, la mère des croyants, disait : le corps du Messager d''Allah ﷺ ne fut pas absent, mais Allah fit voyager son âme [lire : بروحه]. Il dit : Yaʿqūb ibn ʿUtba m''a rapporté que Muʿāwiya, quand on l''interrogeait sur le voyage nocturne du Messager d''Allah ﷺ, disait : ce fut une vision véridique venant d''Allah. Ibn Isḥāq dit : on n''a pas rejeté leurs paroles, à cause de ce que dit al-Ḥasan, que ce verset descendit à ce sujet, {Nous n''avons fait de la vision que Nous t''avons montrée qu''une épreuve pour les gens}, et comme dit Ibrāhīm, sur lui la paix, {Ô mon fils, je vois en rêve que je t''immole}. Et dans le hadith : « Mon œil dort, et mon cœur est éveillé. »'
+      en: 'As for his words in the hadith of Sharik, from Anas, "then I woke up, and there I was in the Hijr", they are counted among the errors of Sharik, or taken to mean that passing from one state to another is called waking. This will come in the hadith of ''A''isha, may Allah be pleased with her, when the Messenger of Allah ﷺ went to at-Ta''if and they called him a liar. He said: I went back laden with care and did not come to myself until Qarn ath-Tha''alib. Likewise in the hadith of Abu Usayd, when he brought his son to the Messenger of Allah ﷺ for him to rub his palate. He put him on the thigh of the Messenger of Allah ﷺ. The Messenger of Allah ﷺ was taken up with talking to people, and Abu Usayd lifted up his son. Then the Messenger of Allah ﷺ "woke", did not find the child and asked about him. They said: he has been taken up. He named him al-Mundhir. This reading is better than calling it an error, and Allah knows best.
+
+
+        Ibn Ishaq reported: one of the family of Abu Bakr told me that ''A''isha, the mother of the believers, used to say: the body of the Messenger of Allah ﷺ was not missing, but Allah took his soul by night [read: بروحه]. He said: Ya''qub ibn ''Utba told me that Mu''awiya, when asked about the night journey of the Messenger of Allah ﷺ, would say: it was a true vision from Allah. Ibn Ishaq said: that saying of theirs was not rejected, because of what al-Hasan said, that this verse came down about it, {We made the vision that We showed you only a trial for people}, and as Ibrahim, peace be upon him, said, {O my son, I see in a dream that I am sacrificing you}. And in the hadith: "My eye sleeps, and my heart is awake."'
+      id: 'Adapun ucapannya dalam hadis Syarik, dari Anas, "kemudian aku terbangun, dan ternyata aku berada di al-Hijr", itu dihitung sebagai kekeliruan Syarik, atau dipahami bahwa berpindah dari satu keadaan ke keadaan lain disebut bangun. Hal itu akan datang dalam hadis ''Aisyah, semoga Allah meridainya, ketika Rasulullah ﷺ pergi ke Thaif lalu mereka mendustakannya. Beliau bersabda: aku kembali dalam kesedihan dan tidak tersadar kecuali di Qarn ats-Tsa''alib. Juga dalam hadis Abu Usaid, ketika ia membawa putranya kepada Rasulullah ﷺ agar beliau mentahniknya. Ia meletakkannya di atas paha Rasulullah ﷺ. Rasulullah ﷺ sibuk berbicara dengan orang-orang, lalu Abu Usaid mengangkat putranya. Kemudian Rasulullah ﷺ "terbangun", tidak menemukan anak itu, dan menanyakannya. Mereka berkata: ia telah diangkat. Beliau menamainya al-Mundzir. Pemahaman ini lebih baik daripada menganggapnya keliru, dan Allah lebih mengetahui.
+
+
+        Ibnu Ishaq meriwayatkan: salah seorang keluarga Abu Bakar menceritakan kepadaku bahwa ''Aisyah, ibu kaum mukminin, berkata: jasad Rasulullah ﷺ tidak hilang, tetapi Allah memperjalankan ruhnya [baca: بروحه]. Ia berkata: Ya''qub bin ''Utbah menceritakan kepadaku bahwa Mu''awiyah, jika ditanya tentang Isra Rasulullah ﷺ, berkata: itu mimpi yang benar dari Allah. Ibnu Ishaq berkata: ucapan keduanya itu tidak diingkari, karena ucapan al-Hasan bahwa ayat ini turun tentang itu, {Kami tidak menjadikan penglihatan yang Kami perlihatkan kepadamu melainkan sebagai ujian bagi manusia}, dan sebagaimana kata Ibrahim, salam atasnya, {Wahai anakku, aku melihat dalam mimpi bahwa aku menyembelihmu}. Dan dalam hadis: "Mataku tidur, dan hatiku terjaga."'
+  - kind: text
+    folded: false
+    page: 114
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: فالله أعلم أي ذلك كان. قد جاءه وعاين فيه ما عاين من أمر الله تعالى على أي حاله كان نائما أو يقظانا كل ذلك حق وصدق. قلت: وقد توقف ابن إسحاق في ذلك وجوز كلاّ من الأمرين من حيث الجملة، ولكن الّذي لا يشك فيه ولا يتمارى أنه كان يقظانا لا محالة لما تقدم وليس مقتضى كلام عائشة رضي الله عنها أن جسده ﷺ ما فقد وإنما كان الاسراء بروحه أن يكون مناما كما فهمه ابن إسحاق، بل قد يكون وقع الاسراء بروحه حقيقة وهو يقظان لا نائم وركب البراق وجاء بيت المقدس وصعد السموات وعاين ما عاين حقيقة ويقظة لا مناما. لعل هذا مراد عائشة أم المؤمنين رضي الله عنها، ومراد من تابعها على ذلك. لا ما فهمه ابن إسحاق من أنهم أرادوا بذلك المنام والله أعلم.'
+    text:
+      fr: 'Ibn Isḥāq dit : Allah sait mieux ce qu''il en fut. Cela lui est venu, et il y a vu de ses yeux ce qu''il a vu de l''ordre d''Allah le Très-Haut, dans quelque état qu''il fût, endormi ou éveillé. Tout cela est vérité et véracité.
+
+
+        Je dis : Ibn Isḥāq s''est abstenu de trancher et a admis les deux choses comme possibles dans l''ensemble. Mais ce dont on ne doute pas et qu''on ne discute pas, c''est qu''il était éveillé, sans aucun doute, à cause de ce qui précède. Et ce qu''impliquent les paroles de ʿĀʾisha, qu''Allah l''agrée, que son corps ﷺ ne fut pas absent et que le voyage se fit avec son âme, n''est pas que ce fut un rêve, comme l''a compris Ibn Isḥāq. Il se peut au contraire que le voyage ait eu lieu avec son âme, réellement, alors qu''il était éveillé et non endormi, qu''il ait monté al-Burāq, soit allé à Jérusalem, soit monté aux cieux et ait vu ce qu''il a vu, réellement et éveillé, et non en rêve. Peut-être est-ce là ce que voulait dire ʿĀʾisha, la mère des croyants, qu''Allah l''agrée, et ce que voulaient dire ceux qui l''ont suivie là-dessus, et non ce qu''a compris Ibn Isḥāq, qu''ils entendaient par là le rêve, et Allah sait mieux.'
+      en: 'Ibn Ishaq said: Allah knows best which it was. It came to him, and he saw in it with his eyes what he saw of the command of Allah the Exalted, in whatever state he was, asleep or awake. All of that is true and truthful.
+
+
+        I say: Ibn Ishaq refrained from deciding on that and allowed both as possible in general. But what is not doubted or disputed is that he was awake without question, because of what has preceded. And what is implied by the words of ''A''isha, may Allah be pleased with her, that his body ﷺ was not missing and that the journey was only with his soul, is not that it was a dream, as Ibn Ishaq understood. Rather, it may be that the journey took place with his soul in reality, while he was awake and not asleep, and that he rode al-Buraq, came to Jerusalem, went up to the heavens and saw what he saw in reality and awake, not in a dream. Perhaps this is what ''A''isha, the mother of the believers, may Allah be pleased with her, meant, and what those who followed her in that meant, and not what Ibn Ishaq understood, that they meant by it the dream, and Allah knows best.'
+      id: 'Ibnu Ishaq berkata: Allah lebih mengetahui yang mana dari itu yang terjadi. Hal itu telah datang kepadanya, dan beliau menyaksikan di dalamnya apa yang beliau saksikan dari urusan Allah Ta''ala, dalam keadaan apa pun beliau, tidur atau jaga. Semua itu hak dan benar.
+
+
+        Aku berkata: Ibnu Ishaq tidak memutuskan dalam hal itu dan membolehkan kedua hal secara umum. Akan tetapi yang tidak diragukan dan tidak diperdebatkan adalah bahwa beliau pasti dalam keadaan jaga, karena apa yang telah lalu. Dan yang ditunjukkan ucapan ''Aisyah, semoga Allah meridainya, bahwa jasadnya ﷺ tidak hilang dan bahwa Isra itu dengan ruhnya, bukanlah bahwa itu mimpi seperti dipahami Ibnu Ishaq. Bahkan mungkin Isra terjadi dengan ruhnya secara nyata, sedang beliau jaga dan tidak tidur, menunggangi Buraq, datang ke Baitulmaqdis, naik ke langit, dan menyaksikan apa yang beliau saksikan secara nyata dan dalam keadaan jaga, bukan mimpi. Mungkin inilah maksud ''Aisyah, ibu kaum mukminin, semoga Allah meridainya, dan maksud orang yang mengikutinya dalam hal itu, bukan apa yang dipahami Ibnu Ishaq bahwa mereka memaksudkan mimpi, dan Allah lebih mengetahui.'
+  - kind: chain
+    folded: true
+    page: 114
+    quran_refs: []
+    text_ar: 'تنبيه: ونحن لا ننكر وقوع منام قبل الاسراء طبق ما وقع بعد ذلك، فإنه ﷺ كان لا يرى رؤيا إلا جاءت مثل فلق الصبح، وقد تقدم مثل ذلك في حديث بدء الوحي أنه رأى مثل ما وقع له يقظة مناما قبله ليكون ذلك من باب الإرهاص والتوطئة والتثبت والإيناس والله أعلم.'
+    text:
+      fr: 'Remarque : nous ne nions pas qu''un rêve ait eu lieu avant le voyage nocturne, conforme à ce qui arriva ensuite. Car il ﷺ ne voyait pas de vision qui ne vienne pareille à la clarté de l''aube. On a vu la même chose dans le hadith du début de la révélation : il vit en rêve, auparavant, la même chose que ce qui lui arriva éveillé, comme signe avant-coureur, préparation, affermissement et apaisement, et Allah sait mieux.'
+      en: 'Note: we do not deny that a dream took place before the night journey, matching what took place after it. For he ﷺ would see no vision but that it came like the break of dawn. The like of that has been seen in the hadith of the beginning of revelation: he saw in a dream beforehand the like of what happened to him awake, as a foretoken, a preparation, a strengthening and a comfort, and Allah knows best.'
+      id: 'Catatan: kami tidak mengingkari terjadinya mimpi sebelum Isra yang sesuai dengan apa yang terjadi sesudahnya. Sebab beliau ﷺ tidak melihat suatu mimpi kecuali datang seperti terangnya fajar. Yang serupa telah lalu dalam hadis permulaan wahyu: beliau melihat dalam mimpi sebelumnya seperti apa yang terjadi padanya dalam keadaan jaga, sebagai pertanda, persiapan, peneguhan, dan penenangan, dan Allah lebih mengetahui.'
+  - kind: discussion
+    folded: true
+    page: 115
+    quran_refs:
+    - '17:1'
+    - '17:1'
+    text_ar: 'ثم قد اختلف العلماء في أن الاسراء والمعراج هل كانا في ليلة واحدة أو كل في ليلة على حدة؟ فمنهم من يزعم أن الاسراء في اليقظة، والمعراج في المنام. وقد حكى المهلب بن أبى صفرة في شرحه البخاري عن طائفة أنهم ذهبوا إلى أن الاسراء مرتين، مرة بروحه مناما، ومرة ببدنه وروحه يقظة وقد حكاه الحافظ أبو القاسم السهيليّ عن شيخه أبى بكر بن العربيّ الفقيه. قال السهيليّ: وهذا القول يجمع الأحاديث فان في حديث شريك عن أنس وذلك فيما يرى قلبه وتنام عيناه ولا ينام قلبه، وقال في آخره: ثم استيقظت فإذا أنا في الحجر وهذا منام. ودل غيره على اليقظة، ومنهم عن يدعى تعدد الاسراء في اليقظة أيضا حتى قال بعضهم: إنها أربع اسراءات، وزعم بعضهم أن بعضها كان بالمدينة وقد حاول الشيخ شهاب الدين أبو شامة رحمه الله أن يوفق بين اختلاف ما وقع في روايات حديث الاسراء بالجمع المتعدد فجعل ثلاث اسراءات، مرة من مكة إلى البيت المقدس فقط على البراق، ومرة من مكة الى السماء على البراق أيضا لحديث حذيفة، ومرة من مكة الى بيت المقدس ثم الى السموات. فنقول: ان كان انما حمله على القول بهذه الثلاث اختلاف الروايات فقد اختلف لفظ الحديث في ذلك على أكثر من هذه الثلاث صفات ومن أراد الوقوف على ذلك فلينظر فيما جمعناه مستقصيا في كتابنا التفسير عند قوله تعالى ﴿سُبْحانَ الَّذِي أَسْرى بِعَبْدِهِ لَيْلاً﴾ وان كان انما حمله أن التقسيم انحصر في ثلاث صفات بالنسبة الى بيت المقدس والى السموات فلا يلزم من الحصر العقلي والوقوع كذلك في الخارج الا بدليل والله أعلم. والعجب أن الامام أبا عبد الله البخاري رحمه الله ذكر الاسراء بعد ذكره موت أبى طالب فوافق ابن إسحاق في ذكره المعراج في أواخر الأمر، وخالفه في ذكره بعد موت أبى طالب، وابن إسحاق أخر ذكر موت أبى طالب على الاسراء، فالله أعلم أي ذلك كان. والمقصود أن البخاري فرق بين الاسراء وبين المعراج فبوب لكل واحد منهما بابا على حدة فقال: باب حديث الاسراء وقول الله سبحانه وتعالى ﴿سُبْحانَ الَّذِي أَسْرى بِعَبْدِهِ لَيْلاً﴾'
+    text:
+      fr: 'Puis les savants ont divergé : le Voyage nocturne et l''Ascension eurent-ils lieu dans une même nuit, ou chacun dans une nuit à part ? Certains prétendent que le Voyage nocturne eut lieu à l''état de veille et l''Ascension en songe. Al-Muhallab ibn Abī Ṣufra a rapporté, dans son commentaire d''al-Bukhārī, qu''un groupe était d''avis que le Voyage nocturne eut lieu deux fois, une fois par son âme, en songe, et une fois par son corps et son âme, à l''état de veille. Le ḥāfiẓ Abū al-Qāsim as-Suhaylī l''a rapporté de son maître Abū Bakr ibn al-ʿArabī le juriste. As-Suhaylī dit : cet avis réunit les hadiths, car il y a dans le hadith de Sharīk, d''Anas : « et cela, dans ce que voit son cœur ; ses yeux dorment et son cœur ne dort pas », et il dit à la fin : « puis je me réveillai, et voici que j''étais dans le Ḥijr » ; et c''est un songe. Les autres indiquent l''état de veille. Certains soutiennent que le Voyage nocturne se répéta aussi à l''état de veille, au point que l''un d''eux a dit : ce sont quatre voyages nocturnes ; et un autre a prétendu que certains eurent lieu à Médine. Le cheikh Shihāb ad-Dīn Abū Shāma, qu''Allah lui fasse miséricorde, a tenté d''accorder les divergences des versions du hadith du Voyage nocturne en admettant qu''il se répéta : il en a fait trois voyages nocturnes, une fois de La Mecque à Jérusalem seulement, sur al-Burāq ; une fois de La Mecque au ciel, sur al-Burāq aussi, à cause du hadith de Ḥudhayfa ; et une fois de La Mecque à Jérusalem puis aux cieux.
+
+
+        Nous disons : si ce qui l''a porté à dire qu''il y en eut trois n''est que la divergence des versions, les termes du hadith à ce sujet diffèrent en plus de ces trois manières ; que celui qui veut s''en rendre compte regarde ce que nous avons réuni de façon exhaustive dans notre livre, le Tafsīr, à Sa parole, exalté soit-Il : {Gloire à Celui qui fit voyager de nuit Son serviteur}. Et si ce qui l''y a porté n''est que la division, limitée à trois cas au regard de Jérusalem et des cieux, il ne s''ensuit pas de la limitation par la raison que la chose soit ainsi arrivée en réalité, sinon par une preuve, et Allah sait mieux.
+
+
+        Il est étonnant que l''imam Abū ʿAbd Allāh al-Bukhārī, qu''Allah lui fasse miséricorde, ait mentionné le Voyage nocturne après avoir mentionné la mort d''Abū Ṭālib : il s''accorde avec Ibn Isḥāq en mentionnant l''Ascension vers la fin de l''affaire, et s''en écarte en la mentionnant après la mort d''Abū Ṭālib, alors qu''Ibn Isḥāq a placé la mention de la mort d''Abū Ṭālib après le Voyage nocturne. Allah sait mieux ce qu''il en fut. Ce qu''on veut dire, c''est qu''al-Bukhārī a distingué entre le Voyage nocturne et l''Ascension et a consacré à chacun un chapitre à part. Il dit : chapitre du hadith du Voyage nocturne et de la parole d''Allah, gloire à Lui, le Très-Haut : {Gloire à Celui qui fit voyager de nuit Son serviteur}'
+      en: 'Then the scholars have differed: did the Night Journey and the Ascension take place in one night, or each in a night of its own? Some claim that the Night Journey was in the waking state and the Ascension in a dream. Al-Muhallab ibn Abi Sufra related, in his commentary on al-Bukhari, that a group held that the Night Journey took place twice, once with his spirit, in a dream, and once with his body and his spirit, in the waking state. The hafiz Abu al-Qasim as-Suhayli related it from his teacher Abu Bakr ibn al-''Arabi the jurist. As-Suhayli said: this view brings the hadiths together, for there is in the hadith of Sharik, from Anas: "and that in what his heart sees; his eyes sleep and his heart does not sleep", and he said at its end: "then I woke up, and there I was in the Hijr"; and that is a dream. Others indicate the waking state. Some maintain that the Night Journey was repeated in the waking state also, to the point that one of them said: they are four night journeys; and another claimed that some of them took place in Medina. The shaykh Shihab ad-Din Abu Shama, may Allah have mercy on him, tried to reconcile the differences found in the versions of the hadith of the Night Journey by holding that it was repeated: he made three night journeys, once from Mecca to Jerusalem only, on al-Buraq; once from Mecca to heaven, on al-Buraq also, because of the hadith of Hudhayfa; and once from Mecca to Jerusalem and then to the heavens.
+
+
+        We say: if what led him to speak of these three is only the difference of the versions, the wording of the hadith on that differs in more than these three ways; let whoever wishes to see it look at what we have gathered exhaustively in our book, the Tafsir, at His words, exalted is He: {Glory to the One who made His servant travel by night}. And if what led him to it is only that the division is confined to three cases with regard to Jerusalem and the heavens, it does not follow from the confinement by reason that it so occurred in reality, except by a proof, and Allah knows best.
+
+
+        It is a wonder that Imam Abu ''Abdullah al-Bukhari, may Allah have mercy on him, mentioned the Night Journey after mentioning the death of Abu Talib: he agrees with Ibn Ishaq in mentioning the Ascension towards the end of the affair, and differs from him in mentioning it after the death of Abu Talib, while Ibn Ishaq placed the mention of the death of Abu Talib after the Night Journey. Allah knows best which of these it was. What is meant is that al-Bukhari distinguished between the Night Journey and the Ascension and gave each of them a chapter of its own. He said: chapter of the hadith of the Night Journey and the word of Allah, glorified and exalted is He: {Glory to the One who made His servant travel by night}'
+      id: 'Kemudian para ulama berselisih: apakah Isra dan Mikraj terjadi dalam satu malam, atau masing-masing pada malam tersendiri? Di antara mereka ada yang menyangka bahwa Isra terjadi dalam keadaan jaga dan Mikraj dalam mimpi. Al-Muhallab bin Abi Shufrah menceritakan dalam syarahnya atas al-Bukhari bahwa sekelompok orang berpendapat Isra terjadi dua kali, sekali dengan ruhnya dalam mimpi, dan sekali dengan badan dan ruhnya dalam keadaan jaga. Al-hafizh Abu al-Qasim as-Suhaili menceritakannya dari gurunya, Abu Bakar bin al-''Arabi sang ahli fikih. As-Suhaili berkata: pendapat ini menggabungkan hadis-hadis, karena dalam hadis Syarik dari Anas ada: "dan itu dalam apa yang dilihat hatinya; kedua matanya tidur dan hatinya tidak tidur", dan ia berkata di akhirnya: "kemudian aku terbangun, ternyata aku berada di al-Hijr"; dan ini mimpi. Yang lain menunjukkan keadaan jaga. Di antara mereka ada yang mengatakan Isra terjadi berulang kali juga dalam keadaan jaga, hingga sebagian berkata: sesungguhnya ada empat isra; dan sebagian menyangka bahwa sebagiannya terjadi di Madinah. Syekh Syihabuddin Abu Syamah, semoga Allah merahmatinya, berusaha menyelaraskan perbedaan dalam riwayat-riwayat hadis Isra dengan mengatakan bahwa ia berulang: ia menjadikannya tiga isra, sekali dari Makkah ke Baitul Maqdis saja, di atas al-Buraq; sekali dari Makkah ke langit, di atas al-Buraq juga, karena hadis Hudzaifah; dan sekali dari Makkah ke Baitul Maqdis kemudian ke langit-langit.
+
+
+        Kami katakan: jika yang membawanya berpendapat tiga ini hanyalah perbedaan riwayat, maka lafal hadis tentang itu berbeda dalam lebih dari tiga bentuk ini; siapa yang ingin mengetahuinya hendaklah melihat apa yang kami kumpulkan secara menyeluruh dalam kitab kami, at-Tafsir, pada firman-Nya Ta''ala: {Mahasuci Dia yang memperjalankan hamba-Nya pada malam hari}. Dan jika yang membawanya hanyalah bahwa pembagian itu terbatas pada tiga bentuk dilihat dari Baitul Maqdis dan langit-langit, maka dari pembatasan secara akal tidak mesti terjadinya demikian dalam kenyataan kecuali dengan dalil, dan Allah lebih mengetahui.
+
+
+        Yang mengherankan, Imam Abu ''Abdullah al-Bukhari, semoga Allah merahmatinya, menyebutkan Isra setelah menyebutkan wafatnya Abu Thalib: ia sependapat dengan Ibnu Ishaq dalam menyebutkan Mikraj pada akhir-akhir perkara, dan menyelisihinya dengan menyebutkannya setelah wafatnya Abu Thalib, sedangkan Ibnu Ishaq mengakhirkan penyebutan wafatnya Abu Thalib setelah Isra. Allah lebih mengetahui yang mana yang terjadi. Maksudnya, al-Bukhari membedakan antara Isra dan Mikraj dan membuat bagi masing-masing bab tersendiri. Ia berkata: bab hadis Isra dan firman Allah Subhanahu wa Ta''ala: {Mahasuci Dia yang memperjalankan hamba-Nya pada malam hari}'
+  quiz:
+  - block: 0
+    question:
+      ar: ما قول جمهور السلف والخلف في الإسراء؟
+      fr: Que disent la plupart des anciens et des tardifs du voyage nocturne ?
+      en: What do most of the early and later scholars say of the night journey?
+      id: Apa pendapat jumhur salaf dan khalaf tentang Isra?
+    options:
+      ar:
+      - كان ببدنه وروحه
+      - كان مناما فقط
+      - لم يقع
+      - وقع بالمدينة
+      fr:
+      - Il eut lieu avec son corps et son âme
+      - Ce ne fut qu'un rêve
+      - Il n'eut pas lieu
+      - Il eut lieu à Médine
+      en:
+      - It was with his body and soul
+      - It was only a dream
+      - It did not take place
+      - It took place in Medina
+      id:
+      - Terjadi dengan badan dan ruhnya
+      - Hanya mimpi
+      - Tidak terjadi
+      - Terjadi di Madinah
+  - block: 0
+    question:
+      ar: كيف يدل تكذيب قريش على أنه كان يقظة؟
+      fr: En quoi le démenti de Quraysh montre-t-il qu'il était éveillé ?
+      en: How does the denial of Quraysh show that he was awake?
+      id: Bagaimana pendustaan Quraisy menunjukkan bahwa beliau jaga?
+    options:
+      ar:
+      - لو كان مناما لما استبعدوه
+      - لأنهم رأوه خارجا
+      - لأنهم لم يناموا
+      - لأنه أيقظهم
+      fr:
+      - Ils n'auraient pas jugé un rêve invraisemblable
+      - Ils l'avaient vu sortir
+      - Ils n'avaient pas dormi
+      - Il les avait réveillés
+      en:
+      - They would not have held a dream far-fetched
+      - They had seen him go out
+      - They had not slept
+      - He had woken them
+      id:
+      - Mereka tidak akan menganggap mimpi mustahil
+      - Mereka melihatnya keluar
+      - Mereka tidak tidur
+      - Beliau membangunkan mereka
+  - block: 2
+    question:
+      ar: ماذا قال ابن إسحاق في كونه نائما أو يقظانا؟
+      fr: Que dit Ibn Isḥāq sur le fait qu'il dormait ou veillait ?
+      en: What did Ibn Ishaq say about whether he was asleep or awake?
+      id: Apa kata Ibnu Ishaq tentang tidur atau jaganya beliau?
+    options:
+      ar:
+      - الله أعلم، وكل ذلك حق وصدق
+      - كان نائما بلا شك
+      - لم يقع شيء
+      - لا يجوز السؤال عنه
+      fr:
+      - Allah sait mieux, et tout cela est vérité
+      - Il dormait sans aucun doute
+      - Rien n'eut lieu
+      - Il est interdit d'en parler
+      en:
+      - Allah knows best, and all of that is true
+      - He was asleep without doubt
+      - Nothing took place
+      - It is forbidden to ask about it
+      id:
+      - Allah lebih mengetahui, dan semua itu benar
+      - Beliau pasti tidur
+      - Tidak terjadi apa-apa
+      - Tidak boleh ditanyakan
+- id: isra.08
+  title:
+    ar: حديث المعراج في البخاري
+    fr: De ciel en ciel, chez al-Bukhārī
+    en: From heaven to heaven, in al-Bukhari
+    id: Dari langit ke langit, dalam al-Bukhari
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 115
+    quran_refs: []
+    text_ar: 'حدثنا يحيى بن بكير حدثنا الليث عن عقيل عن ابن شهاب حدثني أبو سلمة بن عبد الرحمن قال سمعت جابر بن عبد الله أنه سمع رسول الله ﷺ يقول: «لما كذبتني قريش كنت في الحجر فجلى الله لي بيت المقدس فطفقت أحدثهم عن آياته وأنا انظر اليه». وقد رواه مسلم والترمذي والنسائي من حديث الزهري عن أبى سلمة عن جابر به. ورواه مسلم والنسائي والترمذي من حديث عبد الله بن الفضل عن أبى سلمة عن أبى هريرة عن النبي ﷺ بنحوه. ثم'
+    text:
+      fr: 'Al-Bukhārī rapporte, avec sa chaîne, que Jābir ibn ʿAbd Allāh entendit le Messager d''Allah ﷺ dire : « Quand Quraysh me traita de menteur, j''étais dans le Ḥijr. Allah me dévoila Jérusalem, et je me mis à leur parler de ses signes en la regardant. » Muslim, at-Tirmidhī et an-Nasāʾī l''ont rapporté du hadith d''az-Zuhrī, d''Abū Salama, de Jābir. Muslim, an-Nasāʾī et at-Tirmidhī l''ont rapporté à peu près de même du hadith de ʿAbd Allāh ibn al-Faḍl, d''Abū Salama, d''Abū Hurayra, du Prophète ﷺ.'
+      en: 'Al-Bukhari reported, with his chain, that Jabir ibn ''Abd Allah heard the Messenger of Allah ﷺ say: "When Quraysh called me a liar, I was in the Hijr. Allah unveiled Jerusalem to me, and I began to tell them of its signs while looking at it." Muslim, at-Tirmidhi and an-Nasa''i reported it from the hadith of az-Zuhri, from Abu Salama, from Jabir. Muslim, an-Nasa''i and at-Tirmidhi reported much the same from the hadith of ''Abd Allah ibn al-Fadl, from Abu Salama, from Abu Hurayra, from the Prophet ﷺ.'
+      id: 'Al-Bukhari meriwayatkan, dengan sanadnya, bahwa Jabir bin ''Abdullah mendengar Rasulullah ﷺ bersabda: "Ketika Quraisy mendustakanku, aku berada di al-Hijr. Allah menampakkan Baitulmaqdis kepadaku, lalu aku mulai menceritakan kepada mereka tentang tanda-tandanya sambil melihatnya." Muslim, at-Tirmidzi, dan an-Nasa''i meriwayatkannya dari hadis az-Zuhri, dari Abu Salamah, dari Jabir. Muslim, an-Nasa''i, dan at-Tirmidzi meriwayatkan yang serupa dari hadis ''Abdullah bin al-Fadhl, dari Abu Salamah, dari Abu Hurairah, dari Nabi ﷺ.'
+  - kind: text
+    folded: false
+    page: 115
+    quran_refs: []
+    text_ar: 'قال البخاري باب حديث المعراج: حدثنا هدبة بن خالد حدثنا همام حدثنا قتادة عن أنس بن مالك عن مالك بن صعصعة أن النبي ﷺ حدثهم عن ليلة أسرى به. قال: «بينما أنا في الحطيم - وربما قال في الحجر - مضجعا إذ أتانى آت» فقال وسمعته يقول: «فشق ما بين هذه الى هذه» فقلت للجارود وهو الى جنبي ما يعنى به. قال من نقرة نحره الى شعرته وسمعته يقول من قصه الى شعرته. «فاستخرج قلبي ثم أتيت بطست من ذهب مملوءة ايمانا فغسل قلبي ثم حشى ثم أعيد، ثم أتيت بدابة دون البغل وفوق الحمار أبيض» فقال الجارود: وهو البراق يا أبا حمزة؟ قال: أنس نعم!: «يضع خطوه عند أقصى طرفه. فحملت عليه فانطلق بى جبرائيل حتى أتى السماء الدنيا فاستفتح قيل من هذا؟ قال جبرائيل قيل ومن معك؟ قال محمد قيل وقد أرسل اليه؟ قال نعم! قيل مرحبا به فنعم المجيء جاء، ففتح فلما خلصت فإذا فيها آدم فقال هذا أبوك آدم فسلم عليه فسلمت عليه فرد السلام ثم قال: مرحبا بالابن الصالح والنبي الصالح، ثم صعد بى الى السماء الثانية فاستفتح قيل من هذا؟ قال جبرائيل قيل ومن معك؟ قال محمد قيل وقد أرسل اليه [قال نعم!] قيل: مرحبا به فنعم المجيء جاء، ففتح فلما خلصت إذا يحيى وعيسى وهما ابنا خالة، قال هذا يحيى وعيسى فسلم عليهما فسلمت عليهما فردا ثم قالا: مرحبا بالأخ الصالح والنبي الصالح.'
+    text:
+      fr: 'Puis al-Bukhārī dit : chapitre du hadith de l''ascension. Il rapporte, avec sa chaîne, d''Anas ibn Mālik, de Mālik ibn Ṣaʿṣaʿa, que le Prophète ﷺ leur parla de la nuit où on le fit voyager. Il dit : « Pendant que j''étais étendu dans al-Ḥaṭīm », et peut-être dit-il « dans le Ḥijr », « voici que quelqu''un vint à moi ». Il dit, et je l''entendis dire : « et fendit ce qui est entre ceci et cela ». Je dis à al-Jārūd, qui était à côté de moi : que veut-il dire par là ? Il dit : du creux de sa gorge jusqu''à son bas-ventre. Et je l''entendis dire : de son sternum jusqu''à son bas-ventre. « Il sortit mon cœur. Puis on m''apporta un bassin d''or rempli de foi. On lava mon cœur, puis on le remplit, puis on le remit en place. Puis on m''amena une bête, plus petite que le mulet et plus grande que l''âne, blanche. » Al-Jārūd dit : c''est al-Burāq, ô Abū Ḥamza ? Anas dit : oui. « Elle pose son pas au bout de son regard.
+
+
+        On me fit monter dessus, et Jibrāʾīl m''emmena jusqu''à ce qu''il arrive au ciel le plus proche. Il demanda qu''on ouvre. On dit : qui est-ce ? Il dit : Jibrāʾīl. On dit : et qui est avec toi ? Il dit : Muḥammad. On dit : l''a-t-on envoyé chercher ? Il dit : oui. On dit : bienvenue à lui, quelle excellente venue ! On ouvrit. Quand j''y fus, voici que s''y trouvait Ādam. Il dit : c''est ton père Ādam, salue-le. Je le saluai, et il rendit le salut, puis il dit : bienvenue au fils vertueux et au prophète vertueux. Puis il me fit monter au deuxième ciel et demanda qu''on ouvre. On dit : qui est-ce ? Il dit : Jibrāʾīl. On dit : et qui est avec toi ? Il dit : Muḥammad. On dit : l''a-t-on envoyé chercher ? [Il dit : oui.] On dit : bienvenue à lui, quelle excellente venue ! On ouvrit. Quand j''y fus, voici Yaḥyā et ʿĪsā, qui sont fils de tantes maternelles. Il dit : c''est Yaḥyā et ʿĪsā, salue-les. Je les saluai, et ils répondirent, puis ils dirent : bienvenue au frère vertueux et au prophète vertueux.'
+      en: 'Then al-Bukhari said: chapter of the hadith of the ascension. He reported, with his chain, from Anas ibn Malik, from Malik ibn Sa''sa''a, that the Prophet ﷺ told them of the night he was taken on the journey. He said: "While I was lying in al-Hatim", and perhaps he said "in the Hijr", "someone came to me". He said, and I heard him say: "and split what is between this and this". I said to al-Jarud, who was beside me: what does he mean by it? He said: from the hollow of his throat to his lower belly. And I heard him say: from his breastbone to his lower belly. "He took out my heart. Then I was brought a basin of gold filled with faith. My heart was washed, then it was filled, then it was put back. Then I was brought an animal, smaller than the mule and larger than the donkey, white." Al-Jarud said: is it al-Buraq, O Abu Hamza? Anas said: yes. "It sets its step at the end of its sight.
+
+
+        I was mounted on it, and Jibra''il set out with me until he came to the lowest heaven. He asked for it to be opened. It was said: who is this? He said: Jibra''il. It was said: and who is with you? He said: Muhammad. It was said: has he been sent for? He said: yes. It was said: welcome to him, how excellent a coming! It was opened. When I came through, there in it was Adam. He said: this is your father Adam, greet him. I greeted him, and he returned the greeting, then said: welcome to the righteous son and the righteous prophet. Then he took me up to the second heaven and asked for it to be opened. It was said: who is this? He said: Jibra''il. It was said: and who is with you? He said: Muhammad. It was said: has he been sent for? [He said: yes.] It was said: welcome to him, how excellent a coming! It was opened. When I came through, there were Yahya and ''Isa, who are sons of maternal aunts. He said: these are Yahya and ''Isa, greet them. I greeted them, and they answered, then said: welcome to the righteous brother and the righteous prophet.'
+      id: 'Kemudian al-Bukhari berkata: bab hadis Mikraj. Ia meriwayatkan, dengan sanadnya, dari Anas bin Malik, dari Malik bin Sha''sha''ah, bahwa Nabi ﷺ menceritakan kepada mereka tentang malam beliau diisrakan. Beliau bersabda: "Ketika aku berbaring di al-Hathim", dan mungkin beliau bersabda "di al-Hijr", "tiba-tiba datang seseorang kepadaku". Ia berkata, dan aku mendengarnya berkata: "lalu ia membelah antara ini hingga ini". Aku berkata kepada al-Jarud yang di sampingku: apa maksudnya? Ia berkata: dari lekuk lehernya hingga perut bawahnya. Dan aku mendengarnya berkata: dari tulang dadanya hingga perut bawahnya. "Ia mengeluarkan hatiku. Kemudian didatangkan kepadaku bejana emas yang penuh iman. Hatiku dibasuh, kemudian diisi, kemudian dikembalikan. Kemudian didatangkan kepadaku hewan, lebih kecil dari bagal dan lebih besar dari keledai, putih." Al-Jarud berkata: itukah Buraq, wahai Abu Hamzah? Anas berkata: ya. "Ia meletakkan langkahnya di ujung pandangannya.
+
+
+        Aku dinaikkan di atasnya, lalu Jibra''il membawaku pergi hingga sampai ke langit terdekat. Ia meminta dibukakan. Dikatakan: siapa ini? Ia berkata: Jibra''il. Dikatakan: siapa bersamamu? Ia berkata: Muhammad. Dikatakan: apakah ia telah diutus untuk dijemput? Ia berkata: ya. Dikatakan: selamat datang baginya, sebaik-baik yang datang! Lalu dibukakan. Ketika aku masuk, ternyata di sana ada Adam. Ia berkata: ini ayahmu Adam, berilah salam kepadanya. Aku memberi salam kepadanya, dan ia menjawab salam, kemudian berkata: selamat datang anak yang saleh dan nabi yang saleh. Kemudian ia menaikkanku ke langit kedua dan meminta dibukakan. Dikatakan: siapa ini? Ia berkata: Jibra''il. Dikatakan: siapa bersamamu? Ia berkata: Muhammad. Dikatakan: apakah ia telah diutus untuk dijemput? [Ia berkata: ya.] Dikatakan: selamat datang baginya, sebaik-baik yang datang! Lalu dibukakan. Ketika aku masuk, ternyata ada Yahya dan ''Isa, keduanya putra dari dua bersaudara perempuan. Ia berkata: ini Yahya dan ''Isa, berilah salam kepada keduanya. Aku memberi salam kepada keduanya, dan keduanya menjawab, kemudian berkata: selamat datang saudara yang saleh dan nabi yang saleh.'
+  - kind: text
+    folded: false
+    page: 116
+    quran_refs: []
+    text_ar: 'ثم صعد بى الى السماء الثالثة فاستفتح جبرائيل قيل من هذا؟ قال جبرائيل قال ومن معك؟ قال محمد قيل وقد أرسل اليه؟ قال نعم! قيل مرحبا به فنعم المجيء جاء، ففتح فلما خلصت إذا يوسف قال هذا يوسف فسلم عليه فسلمت عليه فرد ثم قال: مرحبا بالأخ الصالح والنبي الصالح. ثم صعد بى حتى أتى السماء الرابعة فاستفتح قيل من هذا؟ قال جبرائيل قال ومن معك؟ قال محمد قيل وقد أرسل اليه؟ قال نعم! قيل مرحبا به فنعم المجيء جاء. فلما خلصت إذا إدريس قال هذا إدريس فسلم عليه فسلمت عليه فرد، ثم قال: مرحبا بالأخ الصالح والنبي الصالح. ثم صعد بى حتى أتى السماء الخامسة فاستفتح قيل من هذا؟ قال جبرائيل قيل ومن معك؟ قال محمد قيل وقد أرسل اليه؟ قال نعم! قيل مرحبا به فنعم المجيء جاء. فلما خلصت إذا هارون قال هذا هارون فسلم عليه فسلمت عليه فرد ثم قال: مرحبا بالأخ الصالح والنبي الصالح. ثم صعد بى حتى أتى السلماء السادسة فاستفتح فقيل من هذا؟ قال جبرائيل قيل ومن معك؟ قال محمد قيل وقد أرسل اليه؟ قال نعم! قيل مرحبا به فنعم المجيء جاء. فلما خلصت إذا موسى قال هذا موسى فسلم عليه، فسلمت عليه فرد ثم قال: مرحبا بالأخ الصالح والنبي الصالح. فلما تجاوزت بكى، فقيل له ما يبكيك؟ قال: أبكى لأن غلاما بعث بعدي يدخل الجنة من أمته أكثر من يدخلها من أمتى. ثم صعد بى الى السماء السابعة فاستفتح جبرائيل قيل من هذا؟ قال جبرائيل قيل ومن معك؟ قال محمد. قيل وقد بعث اليه؟ قال نعم! قيل مرحبا به فنعم المجيء جاء. فلما خلصت إذا إبراهيم قال هذا أبوك إبراهيم فسلم عليه، فسلمت عليه فرد السلام ثم قال: مرحبا بالابن الصالح والنبي الصالح.'
+    text:
+      fr: 'Puis il me fit monter au troisième ciel. Jibrāʾīl demanda qu''on ouvre. On dit : qui est-ce ? Il dit : Jibrāʾīl. On dit : et qui est avec toi ? Il dit : Muḥammad. On dit : l''a-t-on envoyé chercher ? Il dit : oui. On dit : bienvenue à lui, quelle excellente venue ! On ouvrit. Quand j''y fus, voici Yūsuf. Il dit : c''est Yūsuf, salue-le. Je le saluai, et il répondit, puis il dit : bienvenue au frère vertueux et au prophète vertueux. Puis il me fit monter jusqu''au quatrième ciel et demanda qu''on ouvre. On dit : qui est-ce ? Il dit : Jibrāʾīl. On dit : et qui est avec toi ? Il dit : Muḥammad. On dit : l''a-t-on envoyé chercher ? Il dit : oui. On dit : bienvenue à lui, quelle excellente venue ! Quand j''y fus, voici Idrīs. Il dit : c''est Idrīs, salue-le. Je le saluai, et il répondit, puis il dit : bienvenue au frère vertueux et au prophète vertueux. Puis il me fit monter jusqu''au cinquième ciel et demanda qu''on ouvre. On dit : qui est-ce ? Il dit : Jibrāʾīl. On dit : et qui est avec toi ? Il dit : Muḥammad. On dit : l''a-t-on envoyé chercher ? Il dit : oui. On dit : bienvenue à lui, quelle excellente venue ! Quand j''y fus, voici Hārūn. Il dit : c''est Hārūn, salue-le. Je le saluai, et il répondit, puis il dit : bienvenue au frère vertueux et au prophète vertueux.
+
+
+        Puis il me fit monter jusqu''au sixième ciel et demanda qu''on ouvre. On dit : qui est-ce ? Il dit : Jibrāʾīl. On dit : et qui est avec toi ? Il dit : Muḥammad. On dit : l''a-t-on envoyé chercher ? Il dit : oui. On dit : bienvenue à lui, quelle excellente venue ! Quand j''y fus, voici Mūsā. Il dit : c''est Mūsā, salue-le. Je le saluai, et il répondit, puis il dit : bienvenue au frère vertueux et au prophète vertueux. Quand je le dépassai, il pleura. On lui dit : qu''est-ce qui te fait pleurer ? Il dit : je pleure parce qu''un jeune homme fut envoyé après moi, et il entrera au Paradis plus de gens de sa communauté que de la mienne. Puis il me fit monter au septième ciel. Jibrāʾīl demanda qu''on ouvre. On dit : qui est-ce ? Il dit : Jibrāʾīl. On dit : et qui est avec toi ? Il dit : Muḥammad. On dit : l''a-t-on mandé ? Il dit : oui. On dit : bienvenue à lui, quelle excellente venue ! Quand j''y fus, voici Ibrāhīm. Il dit : c''est ton père Ibrāhīm, salue-le. Je le saluai, et il rendit le salut, puis il dit : bienvenue au fils vertueux et au prophète vertueux.'
+      en: 'Then he took me up to the third heaven. Jibra''il asked for it to be opened. It was said: who is this? He said: Jibra''il. It was said: and who is with you? He said: Muhammad. It was said: has he been sent for? He said: yes. It was said: welcome to him, how excellent a coming! It was opened. When I came through, there was Yusuf. He said: this is Yusuf, greet him. I greeted him, and he answered, then said: welcome to the righteous brother and the righteous prophet. Then he took me up until he came to the fourth heaven and asked for it to be opened. It was said: who is this? He said: Jibra''il. It was said: and who is with you? He said: Muhammad. It was said: has he been sent for? He said: yes. It was said: welcome to him, how excellent a coming! When I came through, there was Idris. He said: this is Idris, greet him. I greeted him, and he answered, then said: welcome to the righteous brother and the righteous prophet. Then he took me up until he came to the fifth heaven and asked for it to be opened. It was said: who is this? He said: Jibra''il. It was said: and who is with you? He said: Muhammad. It was said: has he been sent for? He said: yes. It was said: welcome to him, how excellent a coming! When I came through, there was Harun. He said: this is Harun, greet him. I greeted him, and he answered, then said: welcome to the righteous brother and the righteous prophet.
+
+
+        Then he took me up until he came to the sixth heaven and asked for it to be opened. It was said: who is this? He said: Jibra''il. It was said: and who is with you? He said: Muhammad. It was said: has he been sent for? He said: yes. It was said: welcome to him, how excellent a coming! When I came through, there was Musa. He said: this is Musa, greet him. I greeted him, and he answered, then said: welcome to the righteous brother and the righteous prophet. When I passed on, he wept. It was said to him: what makes you weep? He said: I weep because a young man was sent after me, and more of his community will enter Paradise than of mine. Then he took me up to the seventh heaven. Jibra''il asked for it to be opened. It was said: who is this? He said: Jibra''il. It was said: and who is with you? He said: Muhammad. It was said: has he been summoned? He said: yes. It was said: welcome to him, how excellent a coming! When I came through, there was Ibrahim. He said: this is your father Ibrahim, greet him. I greeted him, and he returned the greeting, then said: welcome to the righteous son and the righteous prophet.'
+      id: 'Kemudian ia menaikkanku ke langit ketiga. Jibra''il meminta dibukakan. Dikatakan: siapa ini? Ia berkata: Jibra''il. Dikatakan: siapa bersamamu? Ia berkata: Muhammad. Dikatakan: apakah ia telah diutus untuk dijemput? Ia berkata: ya. Dikatakan: selamat datang baginya, sebaik-baik yang datang! Lalu dibukakan. Ketika aku masuk, ternyata ada Yusuf. Ia berkata: ini Yusuf, berilah salam kepadanya. Aku memberi salam kepadanya, dan ia menjawab, kemudian berkata: selamat datang saudara yang saleh dan nabi yang saleh. Kemudian ia menaikkanku hingga sampai ke langit keempat dan meminta dibukakan. Dikatakan: siapa ini? Ia berkata: Jibra''il. Dikatakan: siapa bersamamu? Ia berkata: Muhammad. Dikatakan: apakah ia telah diutus untuk dijemput? Ia berkata: ya. Dikatakan: selamat datang baginya, sebaik-baik yang datang! Ketika aku masuk, ternyata ada Idris. Ia berkata: ini Idris, berilah salam kepadanya. Aku memberi salam kepadanya, dan ia menjawab, kemudian berkata: selamat datang saudara yang saleh dan nabi yang saleh. Kemudian ia menaikkanku hingga sampai ke langit kelima dan meminta dibukakan. Dikatakan: siapa ini? Ia berkata: Jibra''il. Dikatakan: siapa bersamamu? Ia berkata: Muhammad. Dikatakan: apakah ia telah diutus untuk dijemput? Ia berkata: ya. Dikatakan: selamat datang baginya, sebaik-baik yang datang! Ketika aku masuk, ternyata ada Harun. Ia berkata: ini Harun, berilah salam kepadanya. Aku memberi salam kepadanya, dan ia menjawab, kemudian berkata: selamat datang saudara yang saleh dan nabi yang saleh.
+
+
+        Kemudian ia menaikkanku hingga sampai ke langit keenam dan meminta dibukakan. Dikatakan: siapa ini? Ia berkata: Jibra''il. Dikatakan: siapa bersamamu? Ia berkata: Muhammad. Dikatakan: apakah ia telah diutus untuk dijemput? Ia berkata: ya. Dikatakan: selamat datang baginya, sebaik-baik yang datang! Ketika aku masuk, ternyata ada Musa. Ia berkata: ini Musa, berilah salam kepadanya. Aku memberi salam kepadanya, dan ia menjawab, kemudian berkata: selamat datang saudara yang saleh dan nabi yang saleh. Ketika aku melewatinya, ia menangis. Dikatakan kepadanya: apa yang membuatmu menangis? Ia berkata: aku menangis karena seorang pemuda diutus sesudahku, dan yang masuk surga dari umatnya lebih banyak daripada yang masuk dari umatku. Kemudian ia menaikkanku ke langit ketujuh. Jibra''il meminta dibukakan. Dikatakan: siapa ini? Ia berkata: Jibra''il. Dikatakan: siapa bersamamu? Ia berkata: Muhammad. Dikatakan: apakah ia telah dipanggil? Ia berkata: ya. Dikatakan: selamat datang baginya, sebaik-baik yang datang! Ketika aku masuk, ternyata ada Ibrahim. Ia berkata: ini ayahmu Ibrahim, berilah salam kepadanya. Aku memberi salam kepadanya, dan ia menjawab salam, kemudian berkata: selamat datang anak yang saleh dan nabi yang saleh.'
+  quiz:
+  - block: 1
+    question:
+      ar: بماذا كان الطست الذهبي مملوءا؟
+      fr: De quoi était rempli le bassin d'or ?
+      en: With what was the basin of gold filled?
+      id: Dengan apa bejana emas itu terisi?
+    options:
+      ar:
+      - إيمانا
+      - لبنا
+      - ماء زمزم
+      - عسلا
+      fr:
+      - De foi
+      - De lait
+      - D'eau de Zamzam
+      - De miel
+      en:
+      - With faith
+      - With milk
+      - With Zamzam water
+      - With honey
+      id:
+      - Iman
+      - Susu
+      - Air Zamzam
+      - Madu
+  - block: 2
+    question:
+      ar: من لقي في السماء الثالثة؟
+      fr: Qui rencontra-t-il au troisième ciel ?
+      en: Whom did he meet in the third heaven?
+      id: Siapa yang beliau temui di langit ketiga?
+    options:
+      ar:
+      - يوسف
+      - إدريس
+      - هارون
+      - موسى
+      fr:
+      - Yūsuf
+      - Idrīs
+      - Hārūn
+      - Mūsā
+      en:
+      - Yusuf
+      - Idris
+      - Harun
+      - Musa
+      id:
+      - Yusuf
+      - Idris
+      - Harun
+      - Musa
+  - block: 2
+    question:
+      ar: لماذا بكى موسى؟
+      fr: Pourquoi Mūsā pleura-t-il ?
+      en: Why did Musa weep?
+      id: Mengapa Musa menangis?
+    options:
+      ar:
+      - لأن من يدخل الجنة من أمة محمد ﷺ أكثر
+      - لأنه لم يسلم عليه
+      - لأنه أراد العودة
+      - خوفا من فرعون
+      fr:
+      - Il entrera au Paradis plus de gens de la communauté de Muḥammad ﷺ que de la sienne
+      - On ne l'avait pas salué
+      - Il voulait revenir sur terre
+      - Par crainte de Pharaon
+      en:
+      - More of the community of Muhammad ﷺ will enter Paradise than of his
+      - He had not been greeted
+      - He wanted to return to earth
+      - For fear of Pharaoh
+      id:
+      - Karena lebih banyak umat Muhammad ﷺ yang masuk surga daripada umatnya
+      - Karena tidak diberi salam
+      - Karena ingin kembali ke bumi
+      - Karena takut kepada Fir'aun
+- id: isra.09
+  title:
+    ar: من خمسين إلى خمس
+    fr: De cinquante prières à cinq
+    en: From fifty prayers to five
+    id: Dari lima puluh salat menjadi lima
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 116
+    quran_refs: []
+    text_ar: 'ثم رفعت الى سدرة المنتهى وإذا أربعة أنهار، نهران ظاهران، ونهران باطنان. فقلت: ما هذا يا جبرائيل؟ قال: أما الباطنان فنهران في الجنة، وأما الظاهران فالنيل والفرات، ثم رفع لي البيت المعمور يدخله كل يوم سبعون ألف ملك، ثم أتيت بإناء من خمر وإناء من لبن وإناء من عسل، فأخذت اللبن قال: هي الفطرة التي أنت عليها وأمتك. ثم فرض على الصلوات خمسون صلاة كل يوم، فرجعت فمررت على موسى فقال بما أمرت؟ قال أمرت بخمسين صلاة كل يوم. قال: إن أمتك لا تستطيع خمسين صلاة كل يوم، وإني والله قد جربت الناس قبلك وعالجت بنى إسرائيل أشد المعالجة، فارجع الى ربك فسله التخفيف لأمتك، فرجعت فوضع عنى عشرا. فرجعت الى موسى فقال مثله فرجعت فوضع عنى عشرا. فرجعت الى موسى فقال مثله، فرجعت فوضع عنى عشرا. فرجعت الى موسى فقال مثله، فرجعت فأمرت بعشر صلوات كل يوم، فقال مثله، فرجعت فأمرت بخمس صلوات كل يوم، فرجعت الى موسى فقال: بم أمرت؟ فقلت بخمس صلوات كل يوم. قال إن أمتك لا تستطيع خمس صلوات كل يوم، وإني قد جربت الناس قبلك وعالجت بنى إسرائيل أشد المعالجة فارجع الى ربك فسله التخفيف لأمتك. قال: سألت ربى حتى استحييت ولكن أرضى وأسلم. قال فلما جاوزت ناداني مناد أمضيت فريضتي، وخففت عن عبادي».'
+    text:
+      fr: 'Puis je fus élevé jusqu''au Lotus de la limite, et voici quatre fleuves, deux fleuves apparents et deux fleuves cachés. Je dis : qu''est-ce, ô Jibrāʾīl ? Il dit : les deux cachés sont deux fleuves au Paradis, et les deux apparents sont le Nil et l''Euphrate. Puis fut élevée devant moi la Maison peuplée, où entrent chaque jour soixante-dix mille anges. Puis on m''apporta un récipient de vin, un récipient de lait et un récipient de miel, et je pris le lait. Il dit : c''est la nature première, sur laquelle tu es, toi et ta communauté.
+
+
+        Puis on me prescrivit les prières, cinquante prières chaque jour. Je revins et passai près de Mūsā. Il dit : que t''a-t-on ordonné ? Je dis : on m''a ordonné cinquante prières chaque jour. Il dit : ta communauté n''est pas capable de cinquante prières chaque jour. Par Allah, j''ai éprouvé les gens avant toi et j''ai traité les enfants d''Israël avec la plus grande peine. Retourne donc vers ton Seigneur et demande-Lui un allègement pour ta communauté. Je retournai, et Il m''en ôta dix. Je revins vers Mūsā, qui dit de même. Je retournai, et Il m''en ôta dix. Je revins vers Mūsā, qui dit de même. Je retournai, et Il m''en ôta dix. Je revins vers Mūsā, qui dit de même. Je retournai, et on m''ordonna dix prières chaque jour. Il dit de même. Je retournai, et on m''ordonna cinq prières chaque jour. Je revins vers Mūsā. Il dit : que t''a-t-on ordonné ? Je dis : cinq prières chaque jour. Il dit : ta communauté n''est pas capable de cinq prières chaque jour. J''ai éprouvé les gens avant toi et j''ai traité les enfants d''Israël avec la plus grande peine. Retourne donc vers ton Seigneur et demande-Lui un allègement pour ta communauté. Il dit : j''ai demandé à mon Seigneur jusqu''à en avoir honte, mais j''accepte et je me soumets. Il dit : quand je passai, une voix me cria : J''ai établi Mon obligation et J''ai allégé Mes serviteurs. »'
+      en: 'Then I was raised to the Lote Tree of the limit, and there were four rivers, two apparent rivers and two hidden rivers. I said: what is this, O Jibra''il? He said: as for the two hidden ones, they are two rivers in Paradise, and as for the two apparent ones, they are the Nile and the Euphrates. Then the Frequented House was raised before me, which seventy thousand angels enter every day. Then I was brought a vessel of wine, a vessel of milk and a vessel of honey, and I took the milk. He said: it is the original nature which you are upon, you and your community.
+
+
+        Then the prayers were made obligatory on me, fifty prayers every day. I went back and passed by Musa. He said: what have you been commanded? I said: I have been commanded fifty prayers every day. He said: your community is not able for fifty prayers every day. By Allah, I have tried people before you and dealt with the children of Israel with the greatest effort. So go back to your Lord and ask Him to lighten it for your community. I went back, and He took off ten for me. I returned to Musa, and he said the like. I went back, and He took off ten for me. I returned to Musa, and he said the like. I went back, and He took off ten for me. I returned to Musa, and he said the like. I went back, and I was commanded ten prayers every day. He said the like. I went back, and I was commanded five prayers every day. I returned to Musa. He said: what have you been commanded? I said: five prayers every day. He said: your community is not able for five prayers every day. I have tried people before you and dealt with the children of Israel with the greatest effort. So go back to your Lord and ask Him to lighten it for your community. He said: I have asked my Lord until I am ashamed, but I am content and I submit. He said: when I went on, a voice called to me: I have carried through My obligation and I have lightened it for My servants."'
+      id: 'Kemudian aku dinaikkan ke Sidratul Muntaha, dan ternyata ada empat sungai, dua sungai yang tampak dan dua sungai yang tersembunyi. Aku berkata: apa ini, wahai Jibra''il? Ia berkata: adapun yang tersembunyi, dua sungai di surga, dan adapun yang tampak, sungai Nil dan Efrat. Kemudian Baitulmakmur ditinggikan di hadapanku, setiap hari dimasuki tujuh puluh ribu malaikat. Kemudian didatangkan kepadaku bejana berisi khamar, bejana berisi susu, dan bejana berisi madu, lalu aku mengambil susu. Ia berkata: itulah fitrah yang engkau dan umatmu berada di atasnya.
+
+
+        Kemudian diwajibkan atasku salat, lima puluh salat setiap hari. Aku kembali dan melewati Musa. Ia berkata: apa yang diperintahkan kepadamu? Aku berkata: aku diperintahkan lima puluh salat setiap hari. Ia berkata: umatmu tidak akan mampu lima puluh salat setiap hari. Demi Allah, aku telah mencoba manusia sebelummu dan menangani Bani Israil dengan sangat berat. Kembalilah kepada Tuhanmu dan mintalah keringanan bagi umatmu. Aku kembali, lalu Dia mengurangi sepuluh dariku. Aku kembali kepada Musa, dan ia berkata seperti itu. Aku kembali, lalu Dia mengurangi sepuluh dariku. Aku kembali kepada Musa, dan ia berkata seperti itu. Aku kembali, lalu Dia mengurangi sepuluh dariku. Aku kembali kepada Musa, dan ia berkata seperti itu. Aku kembali, lalu aku diperintahkan sepuluh salat setiap hari. Ia berkata seperti itu. Aku kembali, lalu aku diperintahkan lima salat setiap hari. Aku kembali kepada Musa. Ia berkata: apa yang diperintahkan kepadamu? Aku berkata: lima salat setiap hari. Ia berkata: umatmu tidak akan mampu lima salat setiap hari. Aku telah mencoba manusia sebelummu dan menangani Bani Israil dengan sangat berat. Kembalilah kepada Tuhanmu dan mintalah keringanan bagi umatmu. Beliau berkata: aku telah meminta kepada Tuhanku hingga aku malu, tetapi aku rela dan berserah diri. Beliau berkata: ketika aku berlalu, ada penyeru menyeruku: Aku telah menetapkan kewajiban-Ku dan meringankan hamba-hamba-Ku."'
+  - kind: chain
+    folded: true
+    page: 117
+    quran_refs:
+    - 17:60
+    text_ar: 'هكذا روى البخاري هذا الحديث هاهنا. وقد رواه في مواضع أخر من صحيحه ومسلم والترمذي والنسائي من طرق عن قتادة عن أنس عن مالك بن صعصعة. ورويناه من حديث أنس بن مالك عن أبى بن كعب. ومن حديث أنس عن أبى ذر. ومن طرق كثيرة عن أنس عن النبي ﷺ. وقد ذكرنا ذلك مستقصى بطرقه وألفاظه في التفسير، ولم يقع في هذا السياق ذكر بيت المقدس، وكان بعض الرواة يحذف بعض الخبر للعلم به، أو ينساه أو يذكر ما هو الأهم عنده، أو يبسط تارة فيسوقه كله، وتارة يحذف عن مخاطبه بما هو الانفع عنده. ومن جعل كل رواية اسراد على حدة كما تقدم عن بعضهم فقد أبعد جدا. وذلك أن كل السياقات فيها السلام على الأنبياء، وفي كل منها يعرفه بهم، وفي كلها يفرض عليه الصلوات. فكيف يمكن أن يدعى تعدد ذلك؟ هذا في غاية البعد والاستحالة والله أعلم. ثم قال البخاري حدثنا الحميدي حدثنا سفيان عن عمرو عن عكرمة عن ابن عباس في قوله تعالى ﴿وَما جَعَلْنَا الرُّؤْيَا الَّتِي أَرَيْناكَ إِلاّ فِتْنَةً لِلنّاسِ﴾. قال: هي رؤيا عين أريها رسول الله ﷺ ليلة أسرى به الى بيت المقدس، والشجرة الملعونة في القرآن. قال: هي شجرة الزقوم.'
+    text:
+      fr: 'C''est ainsi qu''al-Bukhārī rapporte ce hadith ici. Il l''a rapporté en d''autres endroits de son Ṣaḥīḥ, ainsi que Muslim, at-Tirmidhī et an-Nasāʾī, par plusieurs voies, de Qatāda, d''Anas, de Mālik ibn Ṣaʿṣaʿa. Nous l''avons rapporté du hadith d''Anas ibn Mālik, d''Ubayy ibn Kaʿb, du hadith d''Anas, d''Abū Dharr, et par de nombreuses voies d''Anas, du Prophète ﷺ. Nous avons mentionné cela en entier, avec ses voies et ses termes, dans le Tafsīr. Dans ce récit, il n''est pas fait mention de Jérusalem. Certains transmetteurs omettaient une partie du récit parce qu''elle était connue, ou l''oubliaient, ou mentionnaient ce qui était le plus important à leurs yeux. Tantôt ils développaient et le citaient en entier, tantôt ils omettaient pour leur auditeur, selon ce qui leur semblait lui être le plus utile.
+
+
+        Quiconque fait de chaque version un voyage nocturne [lire : إسراء] à part, comme on l''a vu chez certains, s''est beaucoup éloigné. Car dans tous les récits se trouve le salut aux prophètes, dans chacun on les lui présente, et dans tous on lui prescrit les prières. Comment donc prétendre que cela eut lieu plusieurs fois ? C''est au plus haut point invraisemblable et impossible, et Allah sait mieux.
+
+
+        Puis al-Bukhārī rapporte, avec sa chaîne, qu''Ibn ʿAbbās dit de la parole du Très-Haut {Nous n''avons fait de la vision que Nous t''avons montrée qu''une épreuve pour les gens} : c''est une vision des yeux qui fut montrée au Messager d''Allah ﷺ la nuit où on le fit voyager à Jérusalem. Et l''arbre maudit dans le Coran, il dit : c''est l''arbre de Zaqqūm.'
+      en: 'Thus al-Bukhari reported this hadith here. He reported it in other places of his Sahih, as did Muslim, at-Tirmidhi and an-Nasa''i, by several ways, from Qatada, from Anas, from Malik ibn Sa''sa''a. We have reported it from the hadith of Anas ibn Malik, from Ubayy ibn Ka''b, from the hadith of Anas, from Abu Dharr, and by many ways from Anas, from the Prophet ﷺ. We have mentioned that in full, with its ways and wordings, in the Tafsir. In this account there is no mention of Jerusalem. Some of the transmitters would omit part of the report because it was known, or forget it, or mention what was most important to them. Sometimes they would expand and cite it all, and sometimes omit for their hearer according to what they thought most useful to him.
+
+
+        Whoever makes each version a separate night journey [read: إسراء], as was seen of some, has gone very far off. For in all the accounts there is the greeting of the prophets, in each of them he is introduced to them, and in all of them the prayers are made obligatory on him. So how can it be claimed that this took place several times? That is utterly far-fetched and impossible, and Allah knows best.
+
+
+        Then al-Bukhari reported, with his chain, that Ibn ''Abbas said of the Exalted''s saying {We made the vision that We showed you only a trial for people}: it is a vision of the eye that was shown to the Messenger of Allah ﷺ the night he was taken to Jerusalem. And the tree cursed in the Qur''an, he said: it is the tree of Zaqqum.'
+      id: 'Demikianlah al-Bukhari meriwayatkan hadis ini di sini. Ia meriwayatkannya di tempat-tempat lain dalam Shahihnya, juga Muslim, at-Tirmidzi, dan an-Nasa''i, melalui beberapa jalan, dari Qatadah, dari Anas, dari Malik bin Sha''sha''ah. Kami meriwayatkannya dari hadis Anas bin Malik, dari Ubay bin Ka''b, dari hadis Anas, dari Abu Dzar, dan melalui banyak jalan dari Anas, dari Nabi ﷺ. Kami telah menyebutkannya secara lengkap dengan jalan-jalan dan lafaz-lafaznya dalam Tafsir. Dalam riwayat ini tidak disebutkan Baitulmaqdis. Sebagian perawi menghilangkan sebagian berita karena sudah diketahui, atau lupa, atau menyebutkan apa yang lebih penting baginya. Kadang ia menguraikan dan membawakan seluruhnya, dan kadang menghilangkan sesuai dengan yang menurutnya lebih bermanfaat bagi lawan bicaranya.
+
+
+        Siapa yang menjadikan setiap riwayat sebagai Isra [baca: إسراء] tersendiri, seperti telah lalu dari sebagian orang, ia telah jauh sekali menyimpang. Sebab dalam semua riwayat ada salam kepada para nabi, dalam setiap riwayat beliau diperkenalkan kepada mereka, dan dalam semuanya salat diwajibkan atasnya. Maka bagaimana mungkin diklaim bahwa itu terjadi berkali-kali? Ini sangat jauh dan mustahil, dan Allah lebih mengetahui.
+
+
+        Kemudian al-Bukhari meriwayatkan, dengan sanadnya, bahwa Ibnu ''Abbas berkata tentang firman Allah Ta''ala {Kami tidak menjadikan penglihatan yang Kami perlihatkan kepadamu melainkan sebagai ujian bagi manusia}: itu penglihatan mata yang diperlihatkan kepada Rasulullah ﷺ pada malam beliau diisrakan ke Baitulmaqdis. Dan pohon yang dilaknat dalam Al-Qur''an, ia berkata: itu pohon Zaqqum.'
+  quiz:
+  - block: 0
+    question:
+      ar: من نصح النبي ﷺ أن يسأل ربه التخفيف؟
+      fr: Qui conseilla au Prophète ﷺ de demander un allègement ?
+      en: Who advised the Prophet ﷺ to ask for lightening?
+      id: Siapa yang menasihati Nabi ﷺ agar meminta keringanan?
+    options:
+      ar:
+      - موسى
+      - إبراهيم
+      - جبريل
+      - آدم
+      fr:
+      - Mūsā
+      - Ibrāhīm
+      - Jibrīl
+      - Ādam
+      en:
+      - Musa
+      - Ibrahim
+      - Jibril
+      - Adam
+      id:
+      - Musa
+      - Ibrahim
+      - Jibril
+      - Adam
+  - block: 0
+    question:
+      ar: ما النهران الظاهران عند السدرة؟
+      fr: Quels sont les deux fleuves apparents près du Lotus ?
+      en: What are the two apparent rivers by the Lote Tree?
+      id: Apa dua sungai yang tampak di dekat Sidrah?
+    options:
+      ar:
+      - النيل والفرات
+      - دجلة والأردن
+      - سيحان وجيحان
+      - زمزم والكوثر
+      fr:
+      - Le Nil et l'Euphrate
+      - Le Tigre et le Jourdain
+      - Sayḥān et Jayḥān
+      - Zamzam et al-Kawthar
+      en:
+      - The Nile and the Euphrates
+      - The Tigris and the Jordan
+      - Sayhan and Jayhan
+      - Zamzam and al-Kawthar
+      id:
+      - Nil dan Efrat
+      - Tigris dan Yordan
+      - Saihan dan Jaihan
+      - Zamzam dan al-Kautsar
+  - block: 0
+    question:
+      ar: لماذا لم يرجع بعد أن صارت خمسا؟
+      fr: Pourquoi ne retourna-t-il pas une fois qu'elles furent cinq ?
+      en: Why did he not go back once they were five?
+      id: Mengapa beliau tidak kembali lagi setelah menjadi lima?
+    options:
+      ar:
+      - استحيا من ربه ورضي وسلم
+      - منعه جبريل
+      - نسي ذلك
+      - قال موسى إنها تكفي
+      fr:
+      - Il eut honte devant son Seigneur, accepta et se soumit
+      - Jibrīl l'en empêcha
+      - Il oublia
+      - Mūsā dit que cela suffisait
+      en:
+      - He was ashamed before his Lord, was content and submitted
+      - Jibril prevented him
+      - He forgot
+      - Musa said it was enough
+      id:
+      - Beliau malu kepada Tuhannya, rela, dan berserah diri
+      - Jibril mencegahnya
+      - Beliau lupa
+      - Musa berkata itu cukup
+- id: isra.10
+  title:
+    ar: جبريل يعلم الصلاة
+    fr: Jibrīl enseigne les heures de la prière
+    en: Jibril teaches the times of prayer
+    id: Jibril mengajarkan waktu-waktu salat
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 117
+    quran_refs: []
+    text_ar: '§فصل§ ولما أصبح رسول الله ﷺ من صبيحة ليلة الأسرى جاءه جبرائيل عند الزوال فبين له كيفية الصلاة وأوقاتها، وأمر رسول الله ﷺ أصحابه فاجتمعوا وصلّى به جبرائيل في ذلك اليوم الى الغد والمسلمون يأتمون بالنبيّ ﷺ وهو يقتدى بجبرائيل كما جاء في الحديث عن ابن عباس وجابر: «أمنى جبرائيل عند البيت مرتين». فبين له الوقتين الأول والآخر، فهما وما بينهما الوقت الموسع، ولم يذكر توسعة في وقت المغرب.'
+    text:
+      fr: '§Section§
+
+
+        Au matin qui suivit la nuit du voyage, Jibrāʾīl vint au Messager d''Allah ﷺ au déclin du soleil et lui montra la manière de prier et les heures de la prière. Le Messager d''Allah ﷺ donna l''ordre à ses compagnons, qui se réunirent, et Jibrāʾīl pria avec lui ce jour-là jusqu''au lendemain. Les musulmans suivaient le Prophète ﷺ, et lui suivait Jibrāʾīl, comme cela est rapporté dans le hadith d''Ibn ʿAbbās et de Jābir : « Jibrāʾīl dirigea ma prière près de la Maison deux fois. » Il lui montra ainsi les deux moments, le premier et le dernier. Ces deux moments et ce qui est entre eux forment le temps étendu. Et il ne mentionna pas d''étendue pour le temps du coucher du soleil.'
+      en: '§Section§
+
+
+        On the morning after the night of the journey, Jibra''il came to the Messenger of Allah ﷺ at the declining of the sun and showed him how to pray and the times of prayer. The Messenger of Allah ﷺ gave the command to his companions, and they gathered, and Jibra''il led him in prayer that day until the next. The Muslims followed the Prophet ﷺ, and he followed Jibra''il, as came in the hadith from Ibn ''Abbas and Jabir: "Jibra''il led me in prayer by the House twice." So he showed him the two times, the first and the last. These two and what is between them are the extended time. And he did not mention any extension in the time of sunset.'
+      id: '§Pasal§
+
+
+        Pada pagi hari sesudah malam Isra, Jibra''il datang kepada Rasulullah ﷺ ketika matahari tergelincir dan menjelaskan kepadanya tata cara salat dan waktu-waktunya. Rasulullah ﷺ memerintahkan para sahabatnya, lalu mereka berkumpul, dan Jibra''il mengimaminya pada hari itu hingga esok harinya. Kaum muslimin bermakmum kepada Nabi ﷺ, dan beliau mengikuti Jibra''il, seperti datang dalam hadis dari Ibnu ''Abbas dan Jabir: "Jibra''il mengimamiku di dekat Ka''bah dua kali." Ia menjelaskan kepadanya dua waktu, yang pertama dan yang terakhir. Keduanya dan yang di antara keduanya adalah waktu yang luas. Dan ia tidak menyebutkan keluasan pada waktu Magrib.'
+  - kind: chain
+    folded: true
+    page: 118
+    quran_refs:
+    - 4:101
+    text_ar: 'وقد ثبت ذلك في حديث أبى موسى وبريدة وعبد الله بن عمرو وكلها في صحيح مسلم. وموضع بسط ذلك في كتابنا الأحكام ولله الحمد. فأما ما ثبت في صحيح البخاري عن معمر عن الزهري عن عروة عن عائشة قالت: فرضت الصلاة أول ما فرضت ركعتين فأقرت صلاة السفر وزيد في صلاة الحضر. وكذا رواه الأوزاعي عن الزهري، ورواه الشعبي عن مسروق عنها وهذا مشكل من جهة أن عائشة كانت تتم الصلاة في السفر، وكذا عثمان بن عفان وقد تكلمنا على ذلك عند قوله تعالى: ﴿وَإِذا ضَرَبْتُمْ فِي الْأَرْضِ فَلَيْسَ عَلَيْكُمْ جُناحٌ أَنْ تَقْصُرُوا مِنَ الصَّلاةِ إِنْ خِفْتُمْ أَنْ يَفْتِنَكُمُ الَّذِينَ كَفَرُوا﴾. قال البيهقي: وقد ذهب الحسن البصري الى أن صلاة الحضر أول ما فرضت أربعا كما ذكره مرسلا من صلاته عليه السلام صبيحة الاسراء الظهر أربعا، والعصر أربعا والمغرب ثلاثا يجهر في الأوليين، والعشاء أربعا يجهر في الأوليين. والصبح ركعتين يجهر فيهما. قلت: فلعل عائشة أرادت أن الصلاة كانت قبل الاسراء تكون ركعتين ركعتين ثم لما فرضت الخمس فرضت حضرا على ما هي عليه، ورخص في السفر أن يصلى ركعتين كما كان الأمر عليه قديما وعلى هذا لا يبقى إشكال بالكلية والله أعلم.'
+    text:
+      fr: 'Mais cela est établi dans les hadiths d''Abū Mūsā, de Burayda et de ʿAbd Allāh ibn ʿAmr, tous dans le Ṣaḥīḥ de Muslim. Le lieu pour développer cela est notre livre des Aḥkām, et à Allah la louange. Quant à ce qui est établi dans le Ṣaḥīḥ d''al-Bukhārī, de Maʿmar, d''az-Zuhrī, de ʿUrwa, que ʿĀʾisha dit : la prière fut d''abord prescrite en deux rakʿa, puis la prière du voyage fut maintenue ainsi et l''on ajouta à la prière du résident. Al-Awzāʿī l''a rapporté de même d''az-Zuhrī, et ash-Shaʿbī l''a rapporté de Masrūq, d''elle. Cela fait difficulté, en ce que ʿĀʾisha priait en entier dans le voyage, de même que ʿUthmān ibn ʿAffān. Nous en avons parlé à propos de la parole du Très-Haut : {Quand vous parcourez la terre, il n''y a pas de faute pour vous à raccourcir la prière, si vous craignez que les mécréants ne vous éprouvent} Al-Bayhaqī dit : al-Ḥasan al-Baṣrī tenait que la prière du résident fut d''abord prescrite en quatre, comme il le mentionne sans citer de compagnon : sur lui la paix, il pria, au matin du voyage nocturne, le midi quatre, l''après-midi quatre, le coucher du soleil trois, à haute voix dans les deux premières, le soir quatre, à haute voix dans les deux premières, et l''aube deux rakʿa, à haute voix dans les deux.
+
+
+        Je dis : peut-être ʿĀʾisha a-t-elle voulu dire que la prière était, avant le voyage nocturne, de deux rakʿa chaque fois. Puis, quand les cinq furent prescrites, elles le furent pour le résident telles qu''elles sont, et l''on permit dans le voyage de prier deux rakʿa, comme il en était auparavant. Ainsi il ne reste plus de difficulté du tout, et Allah sait mieux.'
+      en: 'But that is established in the hadiths of Abu Musa, Burayda and ''Abd Allah ibn ''Amr, all of them in the Sahih of Muslim. The place to expand on that is our book of the Ahkam, and to Allah belongs praise. As for what is established in the Sahih of al-Bukhari, from Ma''mar, from az-Zuhri, from ''Urwa, that ''A''isha said: prayer was first made obligatory as two rak''as, then the prayer of travel was kept so and the prayer of residence was increased. Al-Awza''i reported it likewise from az-Zuhri, and ash-Sha''bi reported it from Masruq from her. This is difficult in that ''A''isha used to pray in full when travelling, as did ''Uthman ibn ''Affan. We have spoken of that at the Exalted''s saying: {When you travel in the land, there is no blame on you if you shorten the prayer, if you fear that the unbelievers may try you} Al-Bayhaqi said: al-Hasan al-Basri held that the prayer of residence was first made obligatory as four, as he mentions, without naming a Companion, of his praying, peace be upon him, on the morning after the night journey, noon four, afternoon four, sunset three, aloud in the first two, evening four, aloud in the first two, and dawn two rak''as, aloud in both.
+
+
+        I say: perhaps ''A''isha meant that prayer was, before the night journey, two rak''as each time. Then, when the five were made obligatory, they were made so for residence as they are, and leave was given in travel to pray two rak''as as the matter was before. With this no difficulty remains at all, and Allah knows best.'
+      id: 'Akan tetapi hal itu tetap dalam hadis Abu Musa, Buraidah, dan ''Abdullah bin ''Amr, semuanya dalam Shahih Muslim. Tempat menguraikan itu adalah kitab kami al-Ahkam, dan segala puji milik Allah. Adapun yang tetap dalam Shahih al-Bukhari, dari Ma''mar, dari az-Zuhri, dari ''Urwah, bahwa ''Aisyah berkata: salat pertama kali diwajibkan dua rakaat, lalu salat safar ditetapkan demikian dan salat orang yang mukim ditambah. Demikian pula al-Auza''i meriwayatkannya dari az-Zuhri, dan asy-Sya''bi meriwayatkannya dari Masruq dari ''Aisyah. Ini musykil dari sisi bahwa ''Aisyah menyempurnakan salat dalam safar, demikian pula ''Utsman bin ''Affan. Kami telah membicarakan itu pada firman Allah Ta''ala: {Apabila kalian bepergian di bumi, tidak ada dosa atas kalian mengqasar salat, jika kalian takut orang-orang kafir memfitnah kalian} Al-Baihaqi berkata: al-Hasan al-Bashri berpendapat bahwa salat orang mukim pertama kali diwajibkan empat rakaat, sebagaimana ia sebutkan tanpa menyebut sahabat, tentang salat beliau, salam atasnya, pada pagi sesudah Isra: Zuhur empat, Asar empat, Magrib tiga dengan suara keras pada dua rakaat pertama, Isya empat dengan suara keras pada dua rakaat pertama, dan Subuh dua rakaat dengan suara keras pada keduanya.
+
+
+        Aku berkata: mungkin ''Aisyah bermaksud bahwa salat sebelum Isra dua rakaat dua rakaat, kemudian ketika yang lima diwajibkan, diwajibkan bagi orang mukim seperti adanya, dan diberi keringanan dalam safar untuk salat dua rakaat seperti keadaannya dahulu. Dengan ini tidak tersisa kemusykilan sama sekali, dan Allah lebih mengetahui.'
+  quiz:
+  - block: 0
+    question:
+      ar: متى جاء جبريل ليعلمه الصلاة؟
+      fr: Quand Jibrīl vint-il lui montrer la prière ?
+      en: When did Jibril come to teach him the prayer?
+      id: Kapan Jibril datang mengajarinya salat?
+    options:
+      ar:
+      - عند الزوال من صبيحة الإسراء
+      - بعد الهجرة
+      - قبل الإسراء بسنة
+      - ليلة بدر
+      fr:
+      - Au déclin du soleil, le lendemain du voyage
+      - Après l'Hégire
+      - Un an avant le voyage
+      - La nuit de Badr
+      en:
+      - At the sun's decline, the day after the journey
+      - After the Hijra
+      - A year before the journey
+      - The night of Badr
+      id:
+      - Ketika matahari tergelincir, sehari sesudah Isra
+      - Sesudah Hijrah
+      - Setahun sebelum Isra
+      - Malam Badar
+  - block: 0
+    question:
+      ar: كم مرة أمه جبريل عند البيت؟
+      fr: Combien de fois Jibrīl dirigea-t-il sa prière près de la Maison ?
+      en: How many times did Jibril lead him in prayer by the House?
+      id: Berapa kali Jibril mengimaminya di dekat Ka'bah?
+    options:
+      ar:
+      - مرتين
+      - مرة
+      - خمسا
+      - سبعا
+      fr:
+      - Deux fois
+      - Une fois
+      - Cinq fois
+      - Sept fois
+      en:
+      - Twice
+      - Once
+      - Five times
+      - Seven times
+      id:
+      - Dua kali
+      - Sekali
+      - Lima kali
+      - Tujuh kali
+  - block: 0
+    question:
+      ar: بمن كان المسلمون يأتمون ذلك اليوم؟
+      fr: Qui les musulmans suivaient-ils ce jour-là dans la prière ?
+      en: Whom did the Muslims follow in prayer that day?
+      id: Kepada siapa kaum muslimin bermakmum pada hari itu?
+    options:
+      ar:
+      - بالنبي ﷺ وهو يقتدي بجبريل
+      - بأبي بكر
+      - بعمر
+      - صلوا فرادى
+      fr:
+      - Le Prophète ﷺ, qui suivait lui-même Jibrīl
+      - Abū Bakr
+      - ʿUmar
+      - Ils priaient chacun seul
+      en:
+      - The Prophet ﷺ, who himself followed Jibril
+      - Abu Bakr
+      - '''Umar'
+      - They prayed each alone
+      id:
+      - Nabi ﷺ, yang mengikuti Jibril
+      - Abu Bakar
+      - '''Umar'
+      - Mereka salat sendiri-sendiri

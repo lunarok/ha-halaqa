@@ -1,0 +1,1169 @@
+format: halaqa-sira/1
+chapter:
+  id: tawaf
+  order: 110
+  title:
+    ar: 'حجة الوداع: الطواف والسعي بين الصفا والمروة'
+    fr: 'Le hajj d''adieu : le tour de la Maison et la course'
+    en: 'The farewell hajj: going round the House and the running'
+    id: 'Haji wada'': tawaf dan sai'
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 5, p. 152-165, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: tawaf.01
+  title:
+    ar: تقبيل الحجر الأسود
+    fr: « Je sais que tu es une pierre »
+    en: '"I know that you are a stone"'
+    id: '"Aku tahu engkau hanyalah batu"'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 152
+    quran_refs: []
+    text_ar: '§صفة طوافه صلوات الله وسلامه عليه§ قال البخاري حدثنا أصبغ بن الفرج عن ابن وهب أخبرنى عمرو بن محمد عن محمد بن عبد الرحمن. قال ذكرت لعروة قال أخبرتنى عائشة: أن أول شيء بدأ به حين قدم النبي ﷺ أنه توضأ ثم طاف ثم لم تكن عمرة ثم حج أبو بكر وعمر مثله. ثم حججت مع أبى الزبير فأول شيء بدأ به الطواف. ثم رأيت المهاجرين والأنصار يفعلونه. وقد أخبرتنى أمى أنها أهلت هي وأختها والزبير وفلان وفلان بعمرة فلما مسحوا الركن حلوا. هذا لفظه. وقد رواه في موضع آخر عن احمد بن عيسى ومسلم عن هارون بن سعيد ثلاثتهم عن ابن وهب به. وقولها ثم لم تكن عمرة يدل على أنه عليه السلام لم يتحلل بين النسكين ثم كان أول ما ابتدأ به عليه السلام استلام الحجر الأسود قبل الطواف كما قال جابر: حتى إذا أتينا البيت معه استلم الركن فرمل ثلاثا ومشى أربعا.'
+    text:
+      fr: '§Comment il fit le tour de la Maison, qu''Allah prie sur lui et le salue§
+
+
+        Al-Bukhārī rapporte, avec sa chaîne, de Muḥammad ibn ʿAbd ar-Raḥmān : j''en parlai à ʿUrwa, et il dit : ʿĀʾisha m''a informé que la première chose par laquelle commença le Prophète ﷺ en arrivant fut de faire ses ablutions, puis de faire le tour de la Maison ; puis ce ne fut pas une ʿumra. Puis Abū Bakr et ʿUmar firent le hajj de la même façon. Puis je fis le hajj avec mon père, az-Zubayr, et la première chose par laquelle il commença fut le tour de la Maison. Puis je vis les Émigrés et les Anṣār le faire. Ma mère m''a informé qu''elle avait prononcé la talbiya, elle, sa sœur, az-Zubayr, untel et untel, pour une ʿumra, et que, quand ils eurent touché l''Angle, ils se désacralisèrent. Ce sont ses mots. Al-Bukhārī l''a rapporté en un autre endroit, et Muslim aussi, avec leur chaîne. Sa parole, « puis ce ne fut pas une ʿumra », indique qu''il ne se désacralisa pas, sur lui la paix, entre les deux rites. Puis la première chose par laquelle il commença, sur lui la paix, fut de toucher la Pierre noire, avant le tour, comme l''a dit Jābir : « Quand nous vînmes à la Maison avec lui, il toucha l''Angle, puis trotta trois [tours] et marcha quatre [tours]. »'
+      en: '§How he went round the House, may Allah bless him and grant him peace§
+
+
+        Al-Bukhari reports, with his chain, from Muhammad ibn ''Abd ar-Rahman: I mentioned it to ''Urwa, and he said: ''A''isha informed me that the first thing with which the Prophet ﷺ began when he arrived was to perform ablution, then go round the House; then it was not an ''umra. Then Abu Bakr and ''Umar made the hajj in the same way. Then I made the hajj with my father, az-Zubayr, and the first thing with which he began was going round the House. Then I saw the Emigrants and the Ansar doing it. My mother informed me that she had raised the talbiya, she, her sister, az-Zubayr, So-and-so and So-and-so, for an ''umra, and that when they had touched the Corner they left the sacred state. These are his words. Al-Bukhari reported it in another place, and Muslim too, with their chain. Her words, "then it was not an ''umra", indicate that he did not leave the sacred state, peace be upon him, between the two rites. Then the first thing with which he began, peace be upon him, was touching the Black Stone, before the circling, as Jabir said: "When we came to the House with him, he touched the Corner, then trotted three [rounds] and walked four."'
+      id: '§Tata cara tawaf beliau, semoga selawat dan salam Allah atasnya§
+
+
+        Al-Bukhari meriwayatkan, dengan sanadnya, dari Muhammad bin ''Abdurrahman: aku menyebutkannya kepada ''Urwah, dan ia berkata: ''Aisyah memberitahuku bahwa hal pertama yang dimulai Nabi ﷺ ketika tiba adalah berwudu, kemudian tawaf; kemudian itu bukan umrah. Kemudian Abu Bakar dan ''Umar berhaji seperti itu pula. Kemudian aku berhaji bersama ayahku, az-Zubair, dan hal pertama yang ia mulai adalah tawaf. Kemudian aku melihat kaum Muhajirin dan Anshar melakukannya. Ibuku memberitahuku bahwa ia bertalbiyah, ia, saudarinya, az-Zubair, si fulan dan si fulan, untuk umrah, dan ketika mereka telah mengusap Rukun, mereka bertahalul. Ini lafaznya. Al-Bukhari meriwayatkannya di tempat lain, demikian pula Muslim, dengan sanad mereka. Perkataan ''Aisyah, "kemudian itu bukan umrah", menunjukkan bahwa beliau ''alaihissalam tidak bertahalul di antara kedua ibadah itu. Kemudian yang pertama dimulai beliau ''alaihissalam adalah menyentuh Hajar Aswad sebelum tawaf, sebagaimana dikatakan Jabir: "Ketika kami tiba di Baitullah bersamanya, beliau menyentuh Rukun, lalu berlari kecil tiga [putaran] dan berjalan empat."'
+  - kind: text
+    folded: false
+    page: 153
+    quran_refs: []
+    text_ar: وقال البخاري ثنا محمد ابن كثير ثنا سفيان عن الأعمش عن إبراهيم عن عابس بن ربيعة عن عمر أنه جاء إلى الحجر فقبله وقال إني لأعلم أنك حجر لا تضر ولا تنفع ولولا أنى رأيت رسول الله ﷺ يقبلك ما قبلتك.
+    text:
+      fr: 'Al-Bukhārī rapporte, avec sa chaîne, de ʿUmar, qu''il vint à la Pierre, l''embrassa et dit : « Je sais bien que tu es une pierre, tu ne nuis ni ne profites. Et si je n''avais vu le Messager d''Allah ﷺ t''embrasser, je ne t''aurais pas embrassée. »'
+      en: 'Al-Bukhari reports, with his chain, from ''Umar, that he came to the Stone, kissed it and said: "I know well that you are a stone, you neither harm nor benefit. And had I not seen the Messenger of Allah ﷺ kiss you, I would not have kissed you."'
+      id: 'Al-Bukhari meriwayatkan, dengan sanadnya, dari ''Umar, bahwa ia mendatangi Hajar, menciumnya dan berkata: "Sungguh aku tahu bahwa engkau hanyalah batu, tidak mendatangkan mudarat dan tidak pula manfaat. Seandainya aku tidak melihat Rasulullah ﷺ menciummu, niscaya aku tidak menciummu."'
+  - kind: chain
+    folded: true
+    page: 153
+    quran_refs: []
+    text_ar: 'ورواه مسلم عن يحيى بن يحيى وأبى بكر بن أبى شيبة وزهير بن حرب وابن أبى نمير جميعا عن أبى معاوية عن الأعمش عن إبراهيم عن عابس بن ربيعة قال: رأيت عمر يقبل الحجر ويقول إني لأعلم أنك حجر لا تضر ولا تنفع ولولا أنى رأيت رسول الله ﷺ يقبلك ما قبلتك. وقال الامام احمد حدثنا محمد بن عبيد وأبو معاوية. قالا: حدثنا الأعمش عن إبراهيم بن عابس بن ربيعة. قال: رأيت عمر أتى الحجر فقال أما والله لأعلم أنك حجر لا تضر ولا تنفع ولولا أنى رأيت رسول الله قبلك ما قبلتك ثم دنا فقبله. فهذا السياق يقتضي أنه قال ما قال ثم قبله بعد ذلك بخلاف سياق صاحبي الصحيح فالله أعلم. وقال احمد ثنا وكيع ويحيى واللفظ لوكيع عن هشام عن أبيه أن عمر بن الخطاب أتى الحجر فقال إني لأعلم أنك حجر لا تضر ولا تنفع ولولا أنى رأيت رسول الله يقبلك ما قبلتك وقال ثم قبله. وهذا منقطع بين عروة بن الزبير وبين عمر.'
+    text:
+      fr: 'Muslim l''a rapporté, avec sa chaîne, de ʿĀbis ibn Rabīʿa : je vis ʿUmar embrasser la Pierre et dire : « Je sais bien que tu es une pierre, tu ne nuis ni ne profites. Et si je n''avais vu le Messager d''Allah ﷺ t''embrasser, je ne t''aurais pas embrassée. » L''imam Aḥmad rapporte, avec sa chaîne, d''Ibrāhīm, de ʿĀbis ibn Rabīʿa [le texte porte « Ibrāhīm ibn ʿĀbis »] : je vis ʿUmar venir à la Pierre et dire : « Par Allah, je sais bien que tu es une pierre, tu ne nuis ni ne profites. Et si je n''avais vu le Messager d''Allah t''embrasser, je ne t''aurais pas embrassée. » Puis il s''approcha et l''embrassa. Ce récit implique qu''il dit ce qu''il dit, puis l''embrassa après cela, à la différence du récit des auteurs des deux Ṣaḥīḥ, et Allah sait mieux. Aḥmad rapporte, avec sa chaîne, les mots étant de Wakīʿ, du père de Hishām : ʿUmar ibn al-Khaṭṭāb vint à la Pierre et dit : « Je sais bien que tu es une pierre, tu ne nuis ni ne profites. Et si je n''avais vu le Messager d''Allah t''embrasser, je ne t''aurais pas embrassée. » Il dit : puis il l''embrassa. Cela est coupé entre ʿUrwa ibn az-Zubayr et ʿUmar.'
+      en: 'Muslim reported it, with his chain, from ''Abis ibn Rabi''a: I saw ''Umar kissing the Stone and saying: "I know well that you are a stone, you neither harm nor benefit. And had I not seen the Messenger of Allah ﷺ kiss you, I would not have kissed you." Imam Ahmad reports, with his chain, from Ibrahim, from ''Abis ibn Rabi''a [the text has "Ibrahim ibn ''Abis"]: I saw ''Umar come to the Stone and say: "By Allah, I know well that you are a stone, you neither harm nor benefit. And had I not seen the Messenger of Allah kiss you, I would not have kissed you." Then he drew near and kissed it. This account implies that he said what he said, then kissed it after that, unlike the account of the authors of the two Sahihs, and Allah knows best. Ahmad reports, with his chain, the wording being Waki''''s, from the father of Hisham: ''Umar ibn al-Khattab came to the Stone and said: "I know well that you are a stone, you neither harm nor benefit. And had I not seen the Messenger of Allah kiss you, I would not have kissed you." He said: then he kissed it. This is broken between ''Urwa ibn az-Zubayr and ''Umar.'
+      id: 'Muslim meriwayatkannya, dengan sanadnya, dari ''Abis bin Rabi''ah: aku melihat ''Umar mencium Hajar dan berkata: "Sungguh aku tahu bahwa engkau batu, tidak mendatangkan mudarat dan tidak pula manfaat. Seandainya aku tidak melihat Rasulullah ﷺ menciummu, niscaya aku tidak menciummu." Imam Ahmad meriwayatkan, dengan sanadnya, dari Ibrahim, dari ''Abis bin Rabi''ah [teks memuat "Ibrahim bin ''Abis"]: aku melihat ''Umar mendatangi Hajar lalu berkata: "Demi Allah, sungguh aku tahu bahwa engkau batu, tidak mendatangkan mudarat dan tidak pula manfaat. Seandainya aku tidak melihat Rasulullah menciummu, niscaya aku tidak menciummu." Kemudian ia mendekat dan menciumnya. Paparan ini menuntut bahwa ia mengatakan apa yang ia katakan kemudian menciumnya sesudah itu, berbeda dengan paparan kedua penulis kitab Shahih, dan Allah lebih mengetahui. Ahmad meriwayatkan, dengan sanadnya, lafaznya milik Waki'', dari ayah Hisyam: ''Umar bin al-Khaththab mendatangi Hajar lalu berkata: "Sungguh aku tahu bahwa engkau batu, tidak mendatangkan mudarat dan tidak pula manfaat. Seandainya aku tidak melihat Rasulullah menciummu, niscaya aku tidak menciummu." Ia berkata: kemudian ia menciumnya. Ini terputus antara ''Urwah bin az-Zubair dan ''Umar.'
+  - kind: text
+    folded: false
+    page: 153
+    quran_refs: []
+    text_ar: 'وقال البخاري أيضا ثنا سعيد بن أبى مريم ثنا محمد بن جعفر بن أبى كثير أخبرنى زيد بن أسلم عن أبيه أن عمر بن الخطاب. قال للركن: أما والله إني لأعلم أنك حجر لا تضر ولا تنفع ولولا أنى رأيت رسول الله ﷺ استلمك ما استلمتك فاستلمه. ثم قال وما لنا والرمل إنما كنا راءينا به المشركين ولقد أهلكهم الله. ثم قال: شيء صنعه رسول الله ﷺ فلا نحب أن نتركه. وهذا يدل على أن الاستلام تأخر عن القول.'
+    text:
+      fr: 'Al-Bukhārī rapporte aussi, avec sa chaîne, du père de Zayd ibn Aslam : ʿUmar ibn al-Khaṭṭāb dit à l''Angle : « Par Allah, je sais bien que tu es une pierre, tu ne nuis ni ne profites. Et si je n''avais vu le Messager d''Allah ﷺ te toucher, je ne t''aurais pas touché. » Et il le toucha. Puis il dit : « Qu''avons-nous à faire du trot ? Nous ne le faisions que pour nous montrer aux polythéistes, et Allah les a fait périr. » Puis il dit : « C''est une chose que le Messager d''Allah ﷺ a faite ; nous n''aimons donc pas la laisser. » Cela indique qu''il le toucha après avoir parlé.'
+      en: 'Al-Bukhari also reports, with his chain, from the father of Zayd ibn Aslam: ''Umar ibn al-Khattab said to the Corner: "By Allah, I know well that you are a stone, you neither harm nor benefit. And had I not seen the Messenger of Allah ﷺ touch you, I would not have touched you." And he touched it. Then he said: "What have we to do with the trotting? We only did it to show ourselves to the polytheists, and Allah has destroyed them." Then he said: "It is a thing that the Messenger of Allah ﷺ did, so we do not like to leave it." This indicates that the touching came after the words.'
+      id: 'Al-Bukhari juga meriwayatkan, dengan sanadnya, dari ayah Zaid bin Aslam: ''Umar bin al-Khaththab berkata kepada Rukun: "Demi Allah, sungguh aku tahu bahwa engkau hanyalah batu, tidak mendatangkan mudarat dan tidak pula manfaat. Seandainya aku tidak melihat Rasulullah ﷺ menyentuhmu, niscaya aku tidak menyentuhmu." Lalu ia menyentuhnya. Kemudian ia berkata: "Apa perlunya kita berlari kecil? Dahulu kita melakukannya hanya untuk memperlihatkan diri kepada kaum musyrikin, dan Allah telah membinasakan mereka." Kemudian ia berkata: "Itu sesuatu yang dilakukan Rasulullah ﷺ, maka kami tidak suka meninggalkannya." Ini menunjukkan bahwa menyentuhnya terjadi setelah perkataan itu.'
+  - kind: chain
+    folded: true
+    page: 153
+    quran_refs: []
+    text_ar: 'وقال البخاري ثنا احمد بن سنان ثنا يزيد بن هارون ثنا ورقاء ثنا زيد بن أسلم عن أبيه. قال: رأيت عمر بن الخطاب قبل الحجر وقال لولا أنى رأيت رسول الله ﷺ يقبلك ما قبلتك. وقال مسلم بن الحجاج ثنا حرملة ثنا ابن وهب أخبرنى يونس هو - ابن يزيد الأيلي - وعمرو - هو - ابن دينار. وحدثنا هارون بن سعيد الأيلي أنبأنا ابن وهب أخبرنى عمرو عن ابن شهاب عن سالم أن أباه حدثه أنه قال قبل عمر بن الخطاب الحجر. ثم قال: أما والله لقد علمت أنك حجر ولولا أنى رأيت رسول الله ﷺ يقبلك ما قبلتك. زاد هارون في روايته قال عمرو وحدثني بمثلها زيد بن أسلم عن أبيه أسلم - يعنى - عن عمر به. وهذا صريح في أن التقبيل يقدم على القول فالله أعلم. وقال الامام احمد ثنا عبد الرزاق أنبأنا عبد الله عن نافع عن ابن عمر أن عمر قبل الحجر. ثم قال: قد علمت أنك حجر ولولا أنى رأيت رسول الله ﷺ قبلك ما قبلتك. هكذا رواه الامام احمد. وقد أخرجه مسلم في صحيحه عن محمد بن أبى بكر المقدمي عن حماد بن زيد عن أيوب عن نافع عن ابن عمر أن عمر قبل الحجر وقال: إني لأقبلك وإني لأعلم أنك حجر ولكنى رأيت رسول الله ﷺ يقبلك. ثم قال: مسلم ثنا خلف ابن هشام والمقدمي وأبو كامل وقتيبة كلهم عن حماد قال خلف ثنا حماد بن زيد عن عاصم الأحول عن عبد الله بن سرجس. قال: رأيت الأصلع - يعنى - عمر يقبل الحجر ويقول والله إني لأقبلك وإني لأعلم أنك حجر وأنك لا تضر ولا تنفع، ولولا أنى رأيت رسول الله ﷺ يقبلك ما قبلتك. وفي رواية المقدمي وأبى كامل رأيت الأصلع وهذا من أفراد مسلم دون البخاري وقد رواه الامام احمد عن أبى معاوية عن عاصم الأحول عن عبد الله بن سرجس به. ورواه احمد أيضا عن غندر عن شعبة عن عاصم الأحول به.'
+    text:
+      fr: 'Al-Bukhārī rapporte, avec sa chaîne, du père de Zayd ibn Aslam : je vis ʿUmar ibn al-Khaṭṭāb embrasser la Pierre et dire : « Si je n''avais vu le Messager d''Allah ﷺ t''embrasser, je ne t''aurais pas embrassée. » Muslim ibn al-Ḥajjāj rapporte, avec ses chaînes, du père de Sālim : ʿUmar ibn al-Khaṭṭāb embrassa la Pierre, puis il dit : « Par Allah, je sais bien que tu es une pierre. Et si je n''avais vu le Messager d''Allah ﷺ t''embrasser, je ne t''aurais pas embrassée. » Hārūn ajoute dans sa version : ʿAmr dit : et Zayd ibn Aslam me rapporta la même chose, de son père Aslam, c''est-à-dire de ʿUmar. Cela dit clairement que le baiser précède la parole, et Allah sait mieux. L''imam Aḥmad rapporte, avec sa chaîne, d''Ibn ʿUmar : ʿUmar embrassa la Pierre, puis il dit : « Je sais bien que tu es une pierre. Et si je n''avais vu le Messager d''Allah ﷺ t''embrasser, je ne t''aurais pas embrassée. » C''est ainsi que l''a rapporté l''imam Aḥmad. Muslim l''a cité dans son Ṣaḥīḥ, avec sa chaîne, d''Ibn ʿUmar : ʿUmar embrassa la Pierre et dit : « Je t''embrasse, et je sais bien que tu es une pierre, mais j''ai vu le Messager d''Allah ﷺ t''embrasser. »
+
+
+        Puis Muslim rapporte, avec sa chaîne, de ʿAbd Allāh ibn Sarjis : je vis le chauve (c''est-à-dire ʿUmar) embrasser la Pierre et dire : « Par Allah, je t''embrasse, et je sais bien que tu es une pierre, et que tu ne nuis ni ne profites. Et si je n''avais vu le Messager d''Allah ﷺ t''embrasser, je ne t''aurais pas embrassée. » Dans la version d''al-Muqaddamī et d''Abū Kāmil : je vis le petit chauve [le texte porte de nouveau « le chauve »]. C''est de ce que Muslim est seul à rapporter, sans al-Bukhārī. L''imam Aḥmad l''a rapporté d''Abū Muʿāwiya, de ʿĀṣim al-Aḥwal, de ʿAbd Allāh ibn Sarjis. Aḥmad l''a aussi rapporté de Ghundar, de Shuʿba, de ʿĀṣim al-Aḥwal.'
+      en: 'Al-Bukhari reports, with his chain, from the father of Zayd ibn Aslam: I saw ''Umar ibn al-Khattab kiss the Stone and say: "Had I not seen the Messenger of Allah ﷺ kiss you, I would not have kissed you." Muslim ibn al-Hajjaj reports, with his chains, from the father of Salim: ''Umar ibn al-Khattab kissed the Stone, then said: "By Allah, I know well that you are a stone. And had I not seen the Messenger of Allah ﷺ kiss you, I would not have kissed you." Harun adds in his version: ''Amr said: and Zayd ibn Aslam related the like of it to me, from his father Aslam, that is, from ''Umar. This says clearly that the kissing comes before the words, and Allah knows best. Imam Ahmad reports, with his chain, from Ibn ''Umar: ''Umar kissed the Stone, then said: "I know well that you are a stone. And had I not seen the Messenger of Allah ﷺ kiss you, I would not have kissed you." Thus Imam Ahmad reported it. Muslim cited it in his Sahih, with his chain, from Ibn ''Umar: ''Umar kissed the Stone and said: "I kiss you, and I know well that you are a stone, but I saw the Messenger of Allah ﷺ kiss you."
+
+
+        Then Muslim reports, with his chain, from ''Abd Allah ibn Sarjis: I saw the bald man (that is, ''Umar) kissing the Stone and saying: "By Allah, I kiss you, and I know well that you are a stone, and that you neither harm nor benefit. And had I not seen the Messenger of Allah ﷺ kiss you, I would not have kissed you." In the version of al-Muqaddami and Abu Kamil: I saw the little bald man [the text again has "the bald man"]. This is among what Muslim alone reports, without al-Bukhari. Imam Ahmad reported it from Abu Mu''awiya, from ''Asim al-Ahwal, from ''Abd Allah ibn Sarjis. Ahmad also reported it from Ghundar, from Shu''ba, from ''Asim al-Ahwal.'
+      id: 'Al-Bukhari meriwayatkan, dengan sanadnya, dari ayah Zaid bin Aslam: aku melihat ''Umar bin al-Khaththab mencium Hajar dan berkata: "Seandainya aku tidak melihat Rasulullah ﷺ menciummu, niscaya aku tidak menciummu." Muslim bin al-Hajjaj meriwayatkan, dengan sanad-sanadnya, dari ayah Salim: ''Umar bin al-Khaththab mencium Hajar, kemudian berkata: "Demi Allah, sungguh aku tahu bahwa engkau batu. Seandainya aku tidak melihat Rasulullah ﷺ menciummu, niscaya aku tidak menciummu." Harun menambahkan dalam riwayatnya: ''Amr berkata: dan Zaid bin Aslam menceritakan kepadaku yang semisalnya, dari ayahnya Aslam, yaitu dari ''Umar. Ini tegas menunjukkan bahwa ciuman mendahului ucapan, dan Allah lebih mengetahui. Imam Ahmad meriwayatkan, dengan sanadnya, dari Ibnu ''Umar: ''Umar mencium Hajar, kemudian berkata: "Sungguh aku tahu bahwa engkau batu. Seandainya aku tidak melihat Rasulullah ﷺ menciummu, niscaya aku tidak menciummu." Demikianlah Imam Ahmad meriwayatkannya. Muslim telah mengeluarkannya dalam Shahih-nya, dengan sanadnya, dari Ibnu ''Umar: ''Umar mencium Hajar dan berkata: "Sungguh aku menciummu, dan sungguh aku tahu bahwa engkau batu, tetapi aku melihat Rasulullah ﷺ menciummu."
+
+
+        Kemudian Muslim meriwayatkan, dengan sanadnya, dari ''Abdullah bin Sarjis: aku melihat si botak (yaitu ''Umar) mencium Hajar dan berkata: "Demi Allah, sungguh aku menciummu, dan sungguh aku tahu bahwa engkau batu, dan bahwa engkau tidak mendatangkan mudarat dan tidak pula manfaat. Seandainya aku tidak melihat Rasulullah ﷺ menciummu, niscaya aku tidak menciummu." Dalam riwayat al-Muqaddami dan Abu Kamil: aku melihat si botak kecil [teks kembali memuat "si botak"]. Ini termasuk yang diriwayatkan Muslim sendirian tanpa al-Bukhari. Imam Ahmad telah meriwayatkannya dari Abu Mu''awiyah, dari ''Ashim al-Ahwal, dari ''Abdullah bin Sarjis. Ahmad juga meriwayatkannya dari Ghundar, dari Syu''bah, dari ''Ashim al-Ahwal.'
+  - kind: text
+    folded: false
+    page: 154
+    quran_refs: []
+    text_ar: 'وقال الامام احمد ثنا عبد الرحمن بن مهدي عن سفيان عن إبراهيم ابن عبد الأعلى عن سويد بن غفلة قال رأيت عمر يقبل الحجر ويقول: إني لأعلم أنك حجر لا تضر ولا تنفع ولكنى رأيت أبا القاسم ﷺ بك حفيا. ثم رواه احمد عن وكيع عن سفيان الثوري به. وزاد فقبله والتزمه'
+    text:
+      fr: 'L''imam Aḥmad rapporte, avec sa chaîne, de Suwayd ibn Ghafala : je vis ʿUmar embrasser la Pierre et dire : « Je sais bien que tu es une pierre, tu ne nuis ni ne profites. Mais j''ai vu Abū al-Qāsim ﷺ te faire bon accueil. » Aḥmad l''a aussi rapporté, avec une autre chaîne, et il ajoute : « Il l''embrassa et la serra contre lui. »'
+      en: 'Imam Ahmad reports, with his chain, from Suwayd ibn Ghafala: I saw ''Umar kiss the Stone and say: "I know well that you are a stone, you neither harm nor benefit. But I saw Abu al-Qasim ﷺ greet you warmly." Ahmad also reported it, with another chain, and he adds: "He kissed it and held it close."'
+      id: 'Imam Ahmad meriwayatkan, dengan sanadnya, dari Suwaid bin Ghafalah: aku melihat ''Umar mencium Hajar dan berkata: "Sungguh aku tahu bahwa engkau hanyalah batu, tidak mendatangkan mudarat dan tidak pula manfaat. Tetapi aku melihat Abul Qasim ﷺ ramah kepadamu." Ahmad juga meriwayatkannya, dengan sanad lain, dan menambahkan: "Ia menciumnya dan mendekapnya."'
+  - kind: chain
+    folded: true
+    page: 154
+    quran_refs:
+    - '33:21'
+    text_ar: 'وهكذا رواه مسلم من حديث عبد الرحمن بن مهدي بلا زيادة. ومن حديث وكيع بهذه الزيادة قبّل الحجر والتزمه. وقال رأيت رسول الله ﷺ بك حفيا. وقال الامام احمد ثنا عفان ثنا وهيب ثنا عبد الله بن عثمان بن خثيم عن سعيد بن جبير عن ابن عباس أن عمر ابن الخطاب أكب على الركن: وقال إني لأعلم أنك حجر ولو لم أر حبيبي ﷺ قبلك واستلمك ما استلمتك ولا قبلتك ﴿لَقَدْ كانَ لَكُمْ فِي رَسُولِ اللهِ أُسْوَةٌ حَسَنَةٌ﴾ وهذا إسناد جيد قوى ولم يخرجوه'
+    text:
+      fr: 'Muslim l''a rapporté de même de ʿAbd ar-Raḥmān ibn Mahdī, sans ajout, et de Wakīʿ avec cet ajout : « Il embrassa la Pierre et la serra contre lui », et il dit : « J''ai vu le Messager d''Allah ﷺ te faire bon accueil. » L''imam Aḥmad rapporte, avec sa chaîne, d''Ibn ʿAbbās, que ʿUmar ibn al-Khaṭṭāb se pencha sur l''Angle et dit : « Je sais bien que tu es une pierre. Et si je n''avais vu mon bien-aimé ﷺ t''embrasser et te toucher, je ne t''aurais ni touché ni embrassé. "Vous avez, dans le Messager d''Allah, un beau modèle." » C''est une chaîne bonne et solide, et ils ne l''ont pas rapporté.'
+      en: 'Muslim reported it likewise from ''Abd ar-Rahman ibn Mahdi, without addition, and from Waki'' with this addition: "He kissed the Stone and held it close," and he said: "I saw the Messenger of Allah ﷺ greet you warmly." Imam Ahmad reports, with his chain, from Ibn ''Abbas, that ''Umar ibn al-Khattab bent over the Corner and said: "I know well that you are a stone. And had I not seen my beloved ﷺ kiss you and touch you, I would neither have touched you nor kissed you. ''You have a good example in the Messenger of Allah.''" This is a good and strong chain, and they did not report it.'
+      id: 'Muslim meriwayatkannya demikian pula dari ''Abdurrahman bin Mahdi, tanpa tambahan, dan dari Waki'' dengan tambahan ini: "Ia mencium Hajar dan mendekapnya," dan ia berkata: "Aku melihat Rasulullah ﷺ ramah kepadamu." Imam Ahmad meriwayatkan, dengan sanadnya, dari Ibnu ''Abbas, bahwa ''Umar bin al-Khaththab membungkuk di atas Rukun dan berkata: "Sungguh aku tahu bahwa engkau hanyalah batu. Seandainya aku tidak melihat kekasihku ﷺ menciummu dan menyentuhmu, niscaya aku tidak menyentuhmu dan tidak pula menciummu. ''Sungguh bagi kalian pada diri Rasulullah ada teladan yang baik.''" Ini sanad yang baik lagi kuat, dan mereka tidak meriwayatkannya.'
+  - kind: chain
+    folded: true
+    page: 154
+    quran_refs: []
+    text_ar: 'وقال أبو داود الطيالسي ثنا جعفر بن عثمان القرشي من أهل مكة قال رأيت محمد بن عباد بن جعفر قبل الحجر وسجد عليه. ثم قال: رأيت خالك ابن عباس قبله وسجد عليه. وقال ابن عباس رأيت عمر بن الخطاب قبله وسجد عليه. ثم قال عمر لو لم أر النبي ﷺ قبله ما قبلته. وهذا أيضا إسناد حسن ولم يخرجه إلا النسائي عن عمرو بن عثمان عن الوليد بن مسلم عن حنظلة بن أبى سفيان عن طاوس عن ابن عباس عن عمر فذكر نحوه. وقد روى هذا الحديث عن عمر الامام احمد أيضا من حديث يعلى بن أمية عنه. وأبو يعلى الموصلي في مسندة من طريق هشام بن حشيش [حاشية: في جميع النسخ ابن حشيش ولعله عن حشيش إلخ.] بن الأشقر عن عمر. وقد أوردنا ذلك كله بطرقه وألفاظه وعزوه وعلله في الكتاب الّذي جمعناه في مسند أمير المؤمنين عمر بن الخطاب رضي الله عنه ولله الحمد والمنة. وبالجملة فهذا الحديث مروى من طرق متعددة عن أمير المؤمنين عمر بن الخطاب رضي الله عنه وهي تفيد القطع عند كثير من أئمة هذا الشأن وليس في هذه الروايات أنه عليه السلام سجد على الحجر إلا ما أشعر به رواية أبى داود الطيالسي عن جعفر بن عثمان وليست صريحة في الرفع. ولكن رواه الحافظ البيهقي من طريق أبى عاصم النبيل ثنا جعفر بن عبد الله. قال: رأيت محمد بن عباد بن جعفر قبل الحجر وسجد عليه ثم قال: رأيت خالك ابن عباس قبله وسجد عليه. وقال ابن عباس رأيت عمر قبله وسجد عليه. ثم قال: رأيت رسول الله ﷺ فعل هكذا ففعلت. وقال الحافظ البيهقي أنبأنا أبو الحسن على بن احمد بن عبدان أنبأنا الطبراني أنبأنا أبو الزنباع ثنا يحيى بن سليمان الجعفي ثنا يحيى بن يمان ثنا سفيان بن أبى حسين عن عكرمة عن ابن عباس. قال: رأيت رسول الله ﷺ سجد على الحجر. قال الطبراني لم يروه عن سفيان إلا يحيى بن يمان.'
+    text:
+      fr: 'Abū Dāwūd aṭ-Ṭayālisī rapporte, avec sa chaîne, de Jaʿfar ibn ʿUthmān al-Qurashī, des gens de La Mecque : je vis Muḥammad ibn ʿAbbād ibn Jaʿfar embrasser la Pierre et se prosterner sur elle. Puis il dit : je vis ton oncle maternel Ibn ʿAbbās l''embrasser et se prosterner sur elle. Ibn ʿAbbās dit : je vis ʿUmar ibn al-Khaṭṭāb l''embrasser et se prosterner sur elle ; puis ʿUmar dit : « Si je n''avais vu le Prophète ﷺ l''embrasser, je ne l''aurais pas embrassée. » C''est aussi une bonne chaîne ; seul an-Nasāʾī l''a cité, de ʿAmr ibn ʿUthmān, d''al-Walīd ibn Muslim, de Ḥanẓala ibn Abī Sufyān, de Ṭāwūs, d''Ibn ʿAbbās, de ʿUmar, et il a mentionné un texte proche. L''imam Aḥmad a aussi rapporté ce hadith de ʿUmar, du hadith de Yaʿlā ibn Umayya, de lui, et Abū Yaʿlā al-Mawṣilī dans son Musnad, par la voie de Hishām ibn Ḥushaysh [note de l''édition : dans toutes les copies : Ibn Ḥushaysh ; peut-être : de Ḥushaysh, etc.] ibn al-Ashqar, de ʿUmar. Nous avons cité tout cela, avec ses voies, ses mots, ses références et ses défauts, dans le livre que nous avons composé sur le Musnad du commandeur des croyants ʿUmar ibn al-Khaṭṭāb, qu''Allah l''agrée ; à Allah la louange et la faveur. En somme, ce hadith est rapporté par des voies multiples du commandeur des croyants ʿUmar ibn al-Khaṭṭāb, qu''Allah l''agrée, et elles donnent la certitude, chez beaucoup des imams de cette science.
+
+
+        Il n''y a pas, dans ces versions, qu''il se prosterna, sur lui la paix, sur la Pierre, sinon ce que laisse entendre la version d''Abū Dāwūd aṭ-Ṭayālisī, de Jaʿfar ibn ʿUthmān ; et elle n''est pas claire pour le faire remonter [au Prophète]. Mais le ḥāfiẓ al-Bayhaqī l''a rapporté, avec sa chaîne, de Jaʿfar ibn ʿAbd Allāh : je vis Muḥammad ibn ʿAbbād ibn Jaʿfar embrasser la Pierre et se prosterner sur elle, puis il dit : je vis ton oncle maternel Ibn ʿAbbās l''embrasser et se prosterner sur elle. Ibn ʿAbbās dit : je vis ʿUmar l''embrasser et se prosterner sur elle, puis il dit : « J''ai vu le Messager d''Allah ﷺ faire ainsi, et je l''ai fait. » Le ḥāfiẓ al-Bayhaqī rapporte, avec sa chaîne, d''Ibn ʿAbbās : je vis le Messager d''Allah ﷺ se prosterner sur la Pierre. Aṭ-Ṭabarānī dit : nul ne l''a rapporté de Sufyān, sinon Yaḥyā ibn Yamān.'
+      en: 'Abu Dawud at-Tayalisi reports, with his chain, from Ja''far ibn ''Uthman al-Qurashi, of the people of Mecca: I saw Muhammad ibn ''Abbad ibn Ja''far kiss the Stone and prostrate upon it. Then he said: I saw your mother''s brother Ibn ''Abbas kiss it and prostrate upon it. Ibn ''Abbas said: I saw ''Umar ibn al-Khattab kiss it and prostrate upon it; then ''Umar said: "Had I not seen the Prophet ﷺ kiss it, I would not have kissed it." This too is a good chain; only an-Nasa''i cited it, from ''Amr ibn ''Uthman, from al-Walid ibn Muslim, from Hanzala ibn Abi Sufyan, from Tawus, from Ibn ''Abbas, from ''Umar, and mentioned something similar. Imam Ahmad also reported this hadith from ''Umar, from the hadith of Ya''la ibn Umayya, from him, and Abu Ya''la al-Mawsili in his Musnad, by way of Hisham ibn Hushaysh [note from the edition: in all the copies: Ibn Hushaysh; perhaps: from Hushaysh, etc.] ibn al-Ashqar, from ''Umar. We have cited all of that, with its routes, its wordings, its references and its defects, in the book we compiled on the Musnad of the commander of the believers ''Umar ibn al-Khattab, may Allah be pleased with him; to Allah belong praise and favour. In sum, this hadith is reported by many routes from the commander of the believers ''Umar ibn al-Khattab, may Allah be pleased with him, and they give certainty, in the view of many of the imams of this science.
+
+
+        There is not in these versions that he prostrated, peace be upon him, upon the Stone, except what is suggested by the version of Abu Dawud at-Tayalisi, from Ja''far ibn ''Uthman; and it is not explicit in raising it [to the Prophet]. But the hafiz al-Bayhaqi reported it, with his chain, from Ja''far ibn ''Abd Allah: I saw Muhammad ibn ''Abbad ibn Ja''far kiss the Stone and prostrate upon it, then he said: I saw your mother''s brother Ibn ''Abbas kiss it and prostrate upon it. Ibn ''Abbas said: I saw ''Umar kiss it and prostrate upon it, then he said: "I saw the Messenger of Allah ﷺ do thus, so I did it." The hafiz al-Bayhaqi reports, with his chain, from Ibn ''Abbas: I saw the Messenger of Allah ﷺ prostrate upon the Stone. At-Tabarani said: none reported it from Sufyan but Yahya ibn Yaman.'
+      id: 'Abu Dawud ath-Thayalisi meriwayatkan, dengan sanadnya, dari Ja''far bin ''Utsman al-Qurasyi, dari penduduk Makkah: aku melihat Muhammad bin ''Abbad bin Ja''far mencium Hajar dan sujud di atasnya. Kemudian ia berkata: aku melihat pamanmu dari ibu, Ibnu ''Abbas, menciumnya dan sujud di atasnya. Ibnu ''Abbas berkata: aku melihat ''Umar bin al-Khaththab menciumnya dan sujud di atasnya; kemudian ''Umar berkata: "Seandainya aku tidak melihat Nabi ﷺ menciumnya, aku tidak menciumnya." Ini juga sanad yang hasan; tidak ada yang mengeluarkannya selain an-Nasa''i, dari ''Amr bin ''Utsman, dari al-Walid bin Muslim, dari Hanzhalah bin Abi Sufyan, dari Thawus, dari Ibnu ''Abbas, dari ''Umar, lalu menyebutkan yang semisalnya. Imam Ahmad juga telah meriwayatkan hadis ini dari ''Umar, dari hadis Ya''la bin Umayyah darinya, dan Abu Ya''la al-Maushili dalam Musnad-nya, melalui jalur Hisyam bin Husyaisy [catatan edisi: dalam semua naskah: Ibnu Husyaisy; barangkali: dari Husyaisy, dst.] bin al-Asyqar, dari ''Umar. Kami telah membawakan semua itu dengan jalur-jalurnya, lafaz-lafaznya, rujukannya dan cacat-cacatnya dalam kitab yang kami himpun tentang Musnad Amirul Mukminin ''Umar bin al-Khaththab, semoga Allah meridainya; milik Allah segala puji dan anugerah. Ringkasnya, hadis ini diriwayatkan melalui jalur-jalur yang banyak dari Amirul Mukminin ''Umar bin al-Khaththab, semoga Allah meridainya, dan ia memberi kepastian menurut banyak imam dalam ilmu ini.
+
+
+        Tidak ada dalam riwayat-riwayat ini bahwa beliau ''alaihissalam sujud di atas Hajar, selain apa yang diisyaratkan riwayat Abu Dawud ath-Thayalisi dari Ja''far bin ''Utsman; dan ia tidak tegas dalam mengangkatnya [kepada Nabi]. Tetapi al-hafizh al-Baihaqi meriwayatkannya, dengan sanadnya, dari Ja''far bin ''Abdullah: aku melihat Muhammad bin ''Abbad bin Ja''far mencium Hajar dan sujud di atasnya, kemudian berkata: aku melihat pamanmu dari ibu, Ibnu ''Abbas, menciumnya dan sujud di atasnya. Ibnu ''Abbas berkata: aku melihat ''Umar menciumnya dan sujud di atasnya, kemudian berkata: "Aku melihat Rasulullah ﷺ melakukan demikian, maka aku melakukannya." Al-hafizh al-Baihaqi meriwayatkan, dengan sanadnya, dari Ibnu ''Abbas: aku melihat Rasulullah ﷺ sujud di atas Hajar. Ath-Thabarani berkata: tidak ada yang meriwayatkannya dari Sufyan selain Yahya bin Yaman.'
+  quiz:
+  - block: 1
+    question:
+      ar: ماذا قال عمر للحجر الأسود؟
+      fr: Que dit ʿUmar à la Pierre noire ?
+      en: What did 'Umar say to the Black Stone?
+      id: Apa yang dikatakan 'Umar kepada Hajar Aswad?
+    options:
+      ar:
+      - إني لأعلم أنك حجر لا تضر ولا تنفع
+      - إنك تشفي المرضى
+      - إنك أفضل من البيت
+      - إنك تسمع الدعاء
+      fr:
+      - « Je sais bien que tu es une pierre, tu ne nuis ni ne profites »
+      - « Tu guéris les malades »
+      - « Tu vaux mieux que la Maison »
+      - « Tu entends les invocations »
+      en:
+      - '"I know well that you are a stone, you neither harm nor benefit"'
+      - '"You heal the sick"'
+      - '"You are better than the House"'
+      - '"You hear supplications"'
+      id:
+      - '"Sungguh aku tahu bahwa engkau hanyalah batu, tidak mendatangkan mudarat dan tidak pula manfaat"'
+      - '"Engkau menyembuhkan orang sakit"'
+      - '"Engkau lebih baik daripada Baitullah"'
+      - '"Engkau mendengar doa"'
+  - block: 1
+    question:
+      ar: لم قبل عمر الحجر؟
+      fr: Pourquoi ʿUmar embrassa-t-il la Pierre ?
+      en: Why did 'Umar kiss the Stone?
+      id: Mengapa 'Umar mencium Hajar?
+    options:
+      ar:
+      - لأنه رأى رسول الله ﷺ يقبله
+      - لأن قريشا كانت تفعله
+      - ليشفى من مرض
+      - لأن أصحابه طلبوا منه ذلك
+      fr:
+      - Parce qu'il avait vu le Messager d'Allah ﷺ l'embrasser
+      - Parce que Quraysh le faisait
+      - Pour guérir d'une maladie
+      - Parce que ses compagnons le lui demandèrent
+      en:
+      - Because he had seen the Messenger of Allah ﷺ kiss it
+      - Because Quraysh used to do it
+      - To be cured of an illness
+      - Because his companions asked him to
+      id:
+      - Karena ia melihat Rasulullah ﷺ menciumnya
+      - Karena Quraisy melakukannya
+      - Agar sembuh dari penyakit
+      - Karena para sahabatnya memintanya
+  - block: 3
+    question:
+      ar: لم لم يترك عمر الرمل بعد هلاك المشركين؟
+      fr: Pourquoi ʿUmar ne laissa-t-il pas le trot, les polythéistes ayant péri ?
+      en: Why did 'Umar not leave the trotting once the polytheists had been destroyed?
+      id: Mengapa 'Umar tidak meninggalkan lari kecil setelah kaum musyrikin binasa?
+    options:
+      ar:
+      - لأنه شيء صنعه رسول الله ﷺ
+      - لأنه أسرع
+      - لأن الناس كانوا ينظرون
+      - لأنه نذره
+      fr:
+      - Parce que c'est une chose que le Messager d'Allah ﷺ a faite
+      - Parce que c'était plus rapide
+      - Parce que les gens regardaient
+      - Parce qu'il en avait fait le vœu
+      en:
+      - Because it is a thing that the Messenger of Allah ﷺ did
+      - Because it was faster
+      - Because the people were watching
+      - Because he had vowed it
+      id:
+      - Karena itu sesuatu yang dilakukan Rasulullah ﷺ
+      - Karena lebih cepat
+      - Karena orang-orang melihat
+      - Karena ia telah menazarkannya
+- id: tawaf.02
+  title:
+    ar: الركنان اليمانيان
+    fr: Les deux angles du Yémen
+    en: The two Yemeni corners
+    id: Dua Rukun Yamani
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 155
+    quran_refs: []
+    text_ar: 'وقال البخاري ثنا مسدد ثنا حماد عن الزبير ابن عربي قال سأل رجل ابن عمر عن استلام الحجر. قال: رأيت رسول الله ﷺ يستلمه ويقبله قال أرأيت إن زحمت أرأيت إن غلبت؟ قال اجعل أرأيت باليمن. رأيت رسول الله ﷺ يستلمه ويقبله تفرد به دون مسلم وقال البخاري ثنا مسدد ثنا يحيى عن عبيد الله عن نافع عن ابن عمر قال ما تركت استلام هذين الركنين في شدة ولا رخاء منذ رأيت رسول الله ﷺ يستلمهما فقلت لنافع أكان ابن عمر يمشى بين الركنين قال إنما كان يمشى ليكون أيسر لاستلامه.'
+    text:
+      fr: 'Al-Bukhārī rapporte, avec sa chaîne, d''az-Zubayr ibn ʿArabī : un homme interrogea Ibn ʿUmar sur le fait de toucher la Pierre. Il dit : « J''ai vu le Messager d''Allah ﷺ la toucher et l''embrasser. » Il dit : « Et si l''on me presse ? Et si je n''y arrive pas ? » Il dit : « Laisse tes "et si" au Yémen ! J''ai vu le Messager d''Allah ﷺ la toucher et l''embrasser. » Il est seul, sans Muslim, à l''avoir rapporté. Al-Bukhārī rapporte, avec sa chaîne, d''Ibn ʿUmar : « Je n''ai pas laissé de toucher ces deux angles, dans la gêne ni dans l''aisance, depuis que j''ai vu le Messager d''Allah ﷺ les toucher. » Je dis à Nāfiʿ : « Ibn ʿUmar marchait-il entre les deux angles ? » Il dit : « Il ne marchait que pour qu''il lui fût plus facile de le toucher. »'
+      en: 'Al-Bukhari reports, with his chain, from az-Zubayr ibn ''Arabi: a man asked Ibn ''Umar about touching the Stone. He said: "I saw the Messenger of Allah ﷺ touch it and kiss it." He said: "What if I am crowded? What if I am overpowered?" He said: "Leave your ''what if'' in Yemen! I saw the Messenger of Allah ﷺ touch it and kiss it." He alone, without Muslim, reported it. Al-Bukhari reports, with his chain, from Ibn ''Umar: "I have not left off touching these two corners, in hardship or in ease, since I saw the Messenger of Allah ﷺ touch them." I said to Nafi'': "Did Ibn ''Umar walk between the two corners?" He said: "He only walked so that it would be easier for him to touch it."'
+      id: 'Al-Bukhari meriwayatkan, dengan sanadnya, dari az-Zubair bin ''Arabi: seorang lelaki bertanya kepada Ibnu ''Umar tentang menyentuh Hajar. Ia berkata: "Aku melihat Rasulullah ﷺ menyentuhnya dan menciumnya." Ia berkata: "Bagaimana jika aku berdesakan? Bagaimana jika aku terdesak?" Ia berkata: "Tinggalkan ''bagaimana jika''-mu di Yaman! Aku melihat Rasulullah ﷺ menyentuhnya dan menciumnya." Ia sendirian meriwayatkannya tanpa Muslim. Al-Bukhari meriwayatkan, dengan sanadnya, dari Ibnu ''Umar: "Aku tidak pernah meninggalkan menyentuh kedua rukun ini, dalam kesulitan maupun kelapangan, sejak aku melihat Rasulullah ﷺ menyentuh keduanya." Aku berkata kepada Nafi'': "Apakah Ibnu ''Umar berjalan di antara kedua rukun?" Ia berkata: "Ia berjalan hanya agar lebih mudah baginya menyentuhnya."'
+  - kind: text
+    folded: false
+    page: 155
+    quran_refs: []
+    text_ar: 'وروى أبو داود والنسائي من حديث يحيى بن سعيد القطان عن عبد العزيز بن أبى رواد عن نافع عن ابن عمر أن رسول الله ﷺ «كان لا يدع أن يستلم الركن اليماني والحجر في كل طوفه». وقال. البخاري ثنا أبو الوليد ثنا ليث عن ابن شهاب عن سالم بن عبد الله عن أبيه. قال: لم أر النبي ﷺ يستلم من البيت إلا الركنين اليمانيين. ورواه مسلم عن يحيى بن يحيى وقتيبة عن الليث بن سعد به. وفي رواية عنه أنه قال ما أرى النبي ﷺ ترك استلام الركنين الشاميين إلا أنهما لم يتمما على قواعد إبراهيم.'
+    text:
+      fr: 'Abū Dāwūd et an-Nasāʾī rapportent, avec leur chaîne, d''Ibn ʿUmar : le Messager d''Allah ﷺ « ne laissait pas de toucher l''angle du Yémen et la Pierre à chacun de ses tours ». Al-Bukhārī rapporte, avec sa chaîne, du père de Sālim : « Je n''ai vu le Prophète ﷺ toucher de la Maison que les deux angles du Yémen. » Muslim l''a aussi rapporté. Dans une version de lui, il dit : « Je ne pense pas que le Prophète ﷺ ait laissé de toucher les deux angles du Shām, sinon parce qu''ils n''ont pas été achevés sur les fondations d''Ibrāhīm. »'
+      en: 'Abu Dawud and an-Nasa''i report, with their chain, from Ibn ''Umar: the Messenger of Allah ﷺ "would not leave off touching the Yemeni corner and the Stone in each of his rounds". Al-Bukhari reports, with his chain, from the father of Salim: "I did not see the Prophet ﷺ touch any of the House but the two Yemeni corners." Muslim also reported it. In a version from him, he said: "I do not think the Prophet ﷺ left off touching the two Syrian corners except because they were not completed on the foundations of Ibrahim."'
+      id: 'Abu Dawud dan an-Nasa''i meriwayatkan, dengan sanad mereka, dari Ibnu ''Umar: Rasulullah ﷺ "tidak meninggalkan menyentuh Rukun Yamani dan Hajar dalam setiap putarannya". Al-Bukhari meriwayatkan, dengan sanadnya, dari ayah Salim: "Aku tidak melihat Nabi ﷺ menyentuh bagian Baitullah kecuali dua Rukun Yamani." Muslim juga meriwayatkannya. Dalam satu riwayat darinya, ia berkata: "Menurutku Nabi ﷺ tidak meninggalkan menyentuh dua Rukun Syami kecuali karena keduanya tidak disempurnakan di atas fondasi Ibrahim."'
+  - kind: hadith
+    folded: true
+    page: 155
+    quran_refs: []
+    text_ar: 'وقال البخاري وقال محمد بن بكر أنبأنا ابن جريج أخبرنى عمرو بن دينار عن أبى الشعثاء أنه قال: ومن يتقى شيئا من البيت. وكان معاوية يستلم الأركان فقال له ابن عباس إنه لا يستلم هذان الركنان فقال له ليس من البيت شيء مهجورا وكان ابن الزبير يستلمهن كلهن. انفرد بروايته البخاري رحمه الله تعالى. وقال مسلم في صحيحه حدثني أبو الطاهر ثنا ابن وهب أخبرنى عمرو بن الحارث أن قتادة بن دعامة حدثه أن أبا الطفيل البكري حدثه أنه سمع ابن عباس يقول لم أر رسول الله ﷺ يستلم غير الركنين اليمانيين.'
+    text:
+      fr: 'Al-Bukhārī rapporte, avec sa chaîne, d''Abū ash-Shaʿthāʾ : « Et qui s''abstiendrait de quoi que ce soit de la Maison ? » Muʿāwiya touchait [tous] les angles. Ibn ʿAbbās lui dit : « On ne touche pas ces deux angles. » Il lui dit : « Rien de la Maison n''est à délaisser. » Et Ibn az-Zubayr les touchait tous. Al-Bukhārī, qu''Allah le Très-Haut lui fasse miséricorde, est seul à l''avoir rapporté. Muslim rapporte dans son Ṣaḥīḥ, avec sa chaîne, d''Ibn ʿAbbās : « Je n''ai pas vu le Messager d''Allah ﷺ toucher d''autres angles que les deux angles du Yémen. »'
+      en: 'Al-Bukhari reports, with his chain, from Abu ash-Sha''tha'': "And who would shun anything of the House?" Mu''awiya used to touch [all] the corners. Ibn ''Abbas said to him: "These two corners are not to be touched." He said to him: "Nothing of the House is to be forsaken." And Ibn az-Zubayr used to touch them all. Al-Bukhari, may Allah Most High have mercy on him, alone reported it. Muslim reports in his Sahih, with his chain, from Ibn ''Abbas: "I did not see the Messenger of Allah ﷺ touch any but the two Yemeni corners."'
+      id: 'Al-Bukhari meriwayatkan, dengan sanadnya, dari Abu asy-Sya''tsa'': "Siapa yang akan menghindari sesuatu dari Baitullah?" Mu''awiyah menyentuh [semua] rukun. Ibnu ''Abbas berkata kepadanya: "Kedua rukun ini tidak disentuh." Ia berkata kepadanya: "Tidak ada sesuatu pun dari Baitullah yang ditinggalkan." Dan Ibnu az-Zubair menyentuh semuanya. Al-Bukhari, semoga Allah Ta''ala merahmatinya, sendirian meriwayatkannya. Muslim meriwayatkan dalam Shahih-nya, dengan sanadnya, dari Ibnu ''Abbas: "Aku tidak melihat Rasulullah ﷺ menyentuh selain dua Rukun Yamani."'
+  - kind: text
+    folded: false
+    page: 155
+    quran_refs: []
+    text_ar: انفرد به مسلم فالذي رواه ابن عمر موافق لما قاله ابن عباس أنه لا يستلم الركنان الشاميان لأنهما لم يتمما على قواعد إبراهيم لأن قريشا قصرت بهم النفقة فأخرجوا الحجر من البيت حين بنوه كما تقدم بيانه. وود النبي ﷺ أن لو بناه فتممه على قواعد إبراهيم ولكن خشي من حداثة عهد الناس بالجاهلية فتنكره قلوبهم فلما كانت إمرة عبد الله بن الزبير هدم الكعبة وبناها على ما أشار اليه ﷺ كما أخبرته خالته أم المؤمنين عائشة بنت الصديق. فان كان ابن الزبير استلم الأركان كلها بعد بنائه إياها على قواعد إبراهيم فحسن جدا وهو والله المظنون به.
+    text:
+      fr: 'Muslim est seul à l''avoir rapporté. Ce qu''a rapporté Ibn ʿUmar s''accorde donc avec ce qu''a dit Ibn ʿAbbās : on ne touche pas les deux angles du Shām, car ils n''ont pas été achevés sur les fondations d''Ibrāhīm. En effet, l''argent manqua à Quraysh, et ils laissèrent le Ḥijr hors de la Maison quand ils la bâtirent, comme cela a été exposé. Le Prophète ﷺ aurait aimé la rebâtir et l''achever sur les fondations d''Ibrāhīm, mais il craignit, parce que les gens étaient sortis depuis peu du temps de l''ignorance, que leurs cœurs ne le réprouvent. Quand vint le gouvernement de ʿAbd Allāh ibn az-Zubayr, il démolit la Kaʿba et la bâtit selon ce qu''avait indiqué ﷺ, comme l''en avait informé sa tante maternelle, la Mère des croyants ʿĀʾisha, fille d''aṣ-Ṣiddīq. Si Ibn az-Zubayr toucha tous les angles après l''avoir bâtie sur les fondations d''Ibrāhīm, c''est très bien, et c''est, par Allah, ce qu''on doit penser de lui.'
+      en: 'Muslim alone reported it. So what Ibn ''Umar reported agrees with what Ibn ''Abbas said: the two Syrian corners are not touched, because they were not completed on the foundations of Ibrahim. For Quraysh ran short of money, and they left the Hijr out of the House when they built it, as was set out before. The Prophet ﷺ would have liked to rebuild it and complete it on the foundations of Ibrahim, but he feared, because the people had only lately left the time of ignorance, that their hearts would disapprove of it. When the rule of ''Abd Allah ibn az-Zubayr came, he tore down the Ka''ba and built it according to what he had indicated ﷺ, as his maternal aunt, the Mother of the Believers ''A''isha, daughter of as-Siddiq, had informed him. If Ibn az-Zubayr touched all the corners after building it on the foundations of Ibrahim, that is very good, and it is, by Allah, what one should think of him.'
+      id: 'Muslim sendirian meriwayatkannya. Jadi apa yang diriwayatkan Ibnu ''Umar sesuai dengan apa yang dikatakan Ibnu ''Abbas: dua Rukun Syami tidak disentuh karena keduanya tidak disempurnakan di atas fondasi Ibrahim. Sebab Quraisy kekurangan biaya, lalu mereka mengeluarkan Hijr dari Baitullah ketika membangunnya, sebagaimana telah dijelaskan. Nabi ﷺ ingin seandainya beliau membangunnya dan menyempurnakannya di atas fondasi Ibrahim, tetapi beliau khawatir, karena orang-orang baru saja meninggalkan masa jahiliah, hati mereka akan mengingkarinya. Ketika tiba pemerintahan ''Abdullah bin az-Zubair, ia merobohkan Ka''bah dan membangunnya sesuai dengan yang diisyaratkan beliau ﷺ, sebagaimana diberitahukan kepadanya oleh bibinya, Ummul Mukminin ''Aisyah binti ash-Shiddiq. Jika Ibnu az-Zubair menyentuh semua rukun setelah membangunnya di atas fondasi Ibrahim, itu sangat baik, dan itulah, demi Allah, yang patut disangkakan kepadanya.'
+  - kind: text
+    folded: false
+    page: 156
+    quran_refs:
+    - 2:201
+    text_ar: 'وقال: أبو داود ثنا مسدد ثنا يحيى عن عبد العزيز بن أبى رواد عن نافع عن ابن عمر قال كان رسول الله ﷺ «لا يدع أن يستلم الركن اليماني والحجر في كل طوافه» ورواه النسائي عن محمد بن المثنى عن يحيى وقال النسائي ثنا يعقوب بن إبراهيم الدورقي ثنا يحيى بن سعيد القطان عن ابن جريج عن يحيى بن عبيد عن أبيه عن عبد الله بن السائب. قال سمعت رسول الله ﷺ يقول: بين الركن اليماني والحجر ﴿رَبَّنا آتِنا فِي الدُّنْيا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنا عَذابَ النّارِ﴾. ورواه أبو داود عن مسدد عن عيسى بن يونس عن ابن جريج به.'
+    text:
+      fr: 'Abū Dāwūd rapporte, avec sa chaîne, d''Ibn ʿUmar : le Messager d''Allah ﷺ « ne laissait pas de toucher l''angle du Yémen et la Pierre à chacun de ses tours ». An-Nasāʾī l''a aussi rapporté. An-Nasāʾī rapporte, avec sa chaîne, de ʿAbd Allāh ibn as-Sāʾib : j''ai entendu le Messager d''Allah ﷺ dire, entre l''angle du Yémen et la Pierre : « Notre Seigneur, donne-nous en ce monde un bien et dans l''au-delà un bien, et garde-nous du châtiment du Feu. » Abū Dāwūd l''a aussi rapporté.'
+      en: 'Abu Dawud reports, with his chain, from Ibn ''Umar: the Messenger of Allah ﷺ "would not leave off touching the Yemeni corner and the Stone in each of his circlings". An-Nasa''i also reported it. An-Nasa''i reports, with his chain, from ''Abd Allah ibn as-Sa''ib: I heard the Messenger of Allah ﷺ say, between the Yemeni corner and the Stone: "Our Lord, give us good in this world and good in the hereafter, and guard us from the punishment of the Fire." Abu Dawud also reported it.'
+      id: 'Abu Dawud meriwayatkan, dengan sanadnya, dari Ibnu ''Umar: Rasulullah ﷺ "tidak meninggalkan menyentuh Rukun Yamani dan Hajar dalam setiap tawafnya". An-Nasa''i juga meriwayatkannya. An-Nasa''i meriwayatkan, dengan sanadnya, dari ''Abdullah bin as-Sa''ib: aku mendengar Rasulullah ﷺ mengucapkan di antara Rukun Yamani dan Hajar: "Wahai Tuhan kami, berilah kami kebaikan di dunia dan kebaikan di akhirat, dan lindungilah kami dari azab Neraka." Abu Dawud juga meriwayatkannya.'
+  - kind: chain
+    folded: true
+    page: 156
+    quran_refs:
+    - 2:125
+    - 2:158
+    text_ar: 'وقال الترمذي ثنا محمود بن غيلان ثنا يحيى بن آدم ثنا سفيان عن جعفر بن محمد عن أبيه عن جابر. قال: لما قدم النبي ﷺ مكة دخل المسجد فاستلم الحجر ثم مضى على يمينه فرمل ثلاثا ومشى أربعا ثم أتى المقام فقال ﴿وَاِتَّخِذُوا مِنْ مَقامِ إِبْراهِيمَ مُصَلًّى﴾ فصلى ركعتين والمقام بينه وبين البيت، ثم أتى الحجر بعد الركعتين فاستلمه ثم خرج إلى الصفا أظنه. قال: ﴿إِنَّ الصَّفا وَالْمَرْوَةَ مِنْ شَعائِرِ اللهِ﴾ هذا حديث حسن صحيح والعمل على هذا عند أهل العلم. وهكذا رواه إسحاق بن راهويه عن يحيى بن آدم. ورواه الطبراني عن النسائي وغيره عن عبد الأعلى بن واصل عن يحيى بن آدم به.'
+    text:
+      fr: 'At-Tirmidhī rapporte, avec sa chaîne, de Jābir : quand le Prophète ﷺ arriva à La Mecque, il entra dans la mosquée et toucha la Pierre, puis il s''en alla sur sa droite, trotta trois [tours] et marcha quatre [tours]. Puis il vint à la Station et dit : « Prenez de la station d''Ibrāhīm un lieu de prière », et il pria deux unités, la Station étant entre lui et la Maison. Puis il vint à la Pierre après les deux unités et la toucha. Puis il sortit vers aṣ-Ṣafā ; je pense qu''il dit : « Aṣ-Ṣafā et al-Marwa sont parmi les symboles d''Allah. » C''est un hadith bon et authentique, et les gens de science agissent selon lui. Isḥāq ibn Rāhawayh l''a rapporté de même, et aṭ-Ṭabarānī, avec sa chaîne.'
+      en: 'At-Tirmidhi reports, with his chain, from Jabir: when the Prophet ﷺ came to Mecca, he entered the mosque and touched the Stone, then went off to his right, trotted three [rounds] and walked four. Then he came to the Station and said: "Take from the station of Ibrahim a place of prayer," and prayed two units with the Station between him and the House. Then he came to the Stone after the two units and touched it. Then he went out to as-Safa; I think he said: "As-Safa and al-Marwa are among the symbols of Allah." This is a good and authentic hadith, and the people of knowledge act on it. Ishaq ibn Rahawayh reported it likewise, and at-Tabarani, with his chain.'
+      id: 'At-Tirmidzi meriwayatkan, dengan sanadnya, dari Jabir: ketika Nabi ﷺ tiba di Makkah, beliau memasuki masjid dan menyentuh Hajar, kemudian berjalan ke arah kanannya, berlari kecil tiga [putaran] dan berjalan empat. Kemudian beliau mendatangi Maqam dan membaca: "Jadikanlah sebagian Maqam Ibrahim tempat salat," lalu salat dua rakaat dengan Maqam di antara beliau dan Baitullah. Kemudian beliau mendatangi Hajar setelah dua rakaat itu dan menyentuhnya. Kemudian beliau keluar ke Shafa; aku mengira beliau membaca: "Sesungguhnya Shafa dan Marwah termasuk syiar-syiar Allah." Ini hadis hasan sahih, dan para ahli ilmu mengamalkannya. Ishaq bin Rahawaih meriwayatkannya demikian pula, dan ath-Thabarani, dengan sanadnya.'
+  quiz:
+  - block: 0
+    question:
+      ar: 'بم أجاب ابن عمر من قال: أرأيت إن زحمت؟'
+      fr: 'Que répondit Ibn ʿUmar à celui qui disait : « Et si l''on me presse ? » ?'
+      en: 'What did Ibn ''Umar answer the one who said: "What if I am crowded?"'
+      id: 'Apa jawaban Ibnu ''Umar kepada orang yang berkata: "Bagaimana jika aku berdesakan?"'
+    options:
+      ar:
+      - اجعل أرأيت باليمن
+      - ارجع من قابل
+      - اترك الحجر
+      - ادفع الناس
+      fr:
+      - « Laisse tes "et si" au Yémen ! »
+      - « Reviens l'an prochain »
+      - « Laisse la Pierre »
+      - « Pousse les gens »
+      en:
+      - '"Leave your ''what if'' in Yemen!"'
+      - '"Come back next year"'
+      - '"Leave the Stone"'
+      - '"Push the people"'
+      id:
+      - '"Tinggalkan ''bagaimana jika''-mu di Yaman!"'
+      - '"Kembalilah tahun depan"'
+      - '"Tinggalkan Hajar"'
+      - '"Doronglah orang-orang"'
+  - block: 3
+    question:
+      ar: لم لا يستلم الركنان الشاميان؟
+      fr: Pourquoi ne touche-t-on pas les deux angles du Shām ?
+      en: Why are the two Syrian corners not touched?
+      id: Mengapa dua Rukun Syami tidak disentuh?
+    options:
+      ar:
+      - لأنهما لم يتمما على قواعد إبراهيم
+      - لأنهما مرتفعان
+      - لأنهما من خشب
+      - لأنهما خارج المسجد
+      fr:
+      - Parce qu'ils n'ont pas été achevés sur les fondations d'Ibrāhīm
+      - Parce qu'ils sont trop hauts
+      - Parce qu'ils sont en bois
+      - Parce qu'ils sont hors de la mosquée
+      en:
+      - Because they were not completed on the foundations of Ibrahim
+      - Because they are too high
+      - Because they are of wood
+      - Because they are outside the mosque
+      id:
+      - Karena keduanya tidak disempurnakan di atas fondasi Ibrahim
+      - Karena keduanya terlalu tinggi
+      - Karena keduanya dari kayu
+      - Karena keduanya di luar masjid
+  - block: 4
+    question:
+      ar: بم كان النبي ﷺ يدعو بين الركن اليماني والحجر؟
+      fr: Quelle invocation le Prophète ﷺ disait-il entre l'angle du Yémen et la Pierre ?
+      en: What supplication did the Prophet ﷺ say between the Yemeni corner and the Stone?
+      id: Doa apa yang diucapkan Nabi ﷺ antara Rukun Yamani dan Hajar?
+    options:
+      ar:
+      - ربنا آتنا في الدنيا حسنة وفي الآخرة حسنة وقنا عذاب النار
+      - لبيك اللهم لبيك
+      - اللهم اشهد
+      - إنا لله وإنا إليه راجعون
+      fr:
+      - « Notre Seigneur, donne-nous en ce monde un bien et dans l'au-delà un bien, et garde-nous du châtiment du Feu »
+      - « Me voici, ô Allah, me voici »
+      - « Ô Allah, sois témoin »
+      - « Nous appartenons à Allah, et c'est à Lui que nous retournons »
+      en:
+      - '"Our Lord, give us good in this world and good in the hereafter, and guard us from the punishment of the Fire"'
+      - '"Here I am, O Allah, here I am"'
+      - '"O Allah, bear witness"'
+      - '"We belong to Allah, and to Him we return"'
+      id:
+      - '"Wahai Tuhan kami, berilah kami kebaikan di dunia dan kebaikan di akhirat, dan lindungilah kami dari azab Neraka"'
+      - '"Aku penuhi panggilan-Mu ya Allah, aku penuhi panggilan-Mu"'
+      - '"Ya Allah, saksikanlah"'
+      - '"Sesungguhnya kami milik Allah dan kepada-Nya kami kembali"'
+- id: tawaf.03
+  title:
+    ar: الرمل والاضطباع
+    fr: Le trot et l'épaule découverte
+    en: The trotting and the bare shoulder
+    id: Berlari kecil dan bahu terbuka
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 156
+    quran_refs: []
+    text_ar: '§ذكر رمله عليه الصلاة والسلام في طوافه واضطباعه§ قال البخاري حدثنا أصبغ بن الفرج أخبرنى ابن وهب عن يونس عن ابن شهاب عن سالم عن أبيه. قال: رأيت رسول الله ﷺ حين يقدم مكة إذا استلم الركن الأسود أول ما يطوف يخب ثلاثة أشواط من السبع. ورواه مسلم عن أبى الطاهر بن السرح وحرملة كلاهما عن ابن وهب به. وقال البخاري ثنا محمد بن سلام ثنا شريح بن النعمان ثنا فليح عن نافع عن ابن عمر. قال: سعى النبي ﷺ ثلاثة أشواط ومشى أربعة في الحج والعمرة'
+    text:
+      fr: '§Mention du trot qu''il fit, sur lui la prière et la paix, dans son tour, et de son épaule découverte§
+
+
+        Al-Bukhārī rapporte, avec sa chaîne, du père de Sālim : je vis le Messager d''Allah ﷺ, en arrivant à La Mecque, quand il toucha l''Angle noir, au début de son tour, trotter trois tours sur les sept. Muslim l''a aussi rapporté. Al-Bukhārī rapporte, avec sa chaîne, d''Ibn ʿUmar : le Prophète ﷺ pressa le pas pendant trois tours et marcha pendant quatre, au hajj et à la ʿumra.'
+      en: '§Mention of his trotting, blessings and peace be upon him, in his circling, and of his baring the shoulder§
+
+
+        Al-Bukhari reports, with his chain, from the father of Salim: I saw the Messenger of Allah ﷺ, on arriving in Mecca, when he touched the Black Corner at the start of his circling, trot three rounds of the seven. Muslim also reported it. Al-Bukhari reports, with his chain, from Ibn ''Umar: the Prophet ﷺ quickened his pace for three rounds and walked for four, in the hajj and the ''umra.'
+      id: '§Penyebutan lari kecil beliau, atasnya selawat dan salam, dalam tawafnya, dan bahunya yang terbuka§
+
+
+        Al-Bukhari meriwayatkan, dengan sanadnya, dari ayah Salim: aku melihat Rasulullah ﷺ, ketika tiba di Makkah, apabila menyentuh Rukun Hitam pada awal tawafnya, berlari kecil tiga putaran dari tujuh. Muslim juga meriwayatkannya. Al-Bukhari meriwayatkan, dengan sanadnya, dari Ibnu ''Umar: Nabi ﷺ mempercepat langkah pada tiga putaran dan berjalan pada empat, dalam haji dan umrah.'
+  - kind: chain
+    folded: true
+    page: 156
+    quran_refs: []
+    text_ar: 'تابعه الليث. حدثني كثير بن فرقد عن نافع عن ابن عمر عن النبي ﷺ انفرد به البخاري. وقد روى النسائي عن محمد وعبد الرحمن ابني عبد الله بن عبد الحكم كلاهما عن شعيب بن الليث عن أبيه الليث بن سعد عن كثير بن فرقد عن نافع عن ابن عمر به. وقال البخاري ثنا إبراهيم بن المنذر ثنا أبو ضمرة أنس بن عياض ثنا موسى بن عقبة عن نافع عن عبد الله بن عمر. أن رسول الله ﷺ كان إذا طاف في الحج أو العمرة أول ما يقدم سعى ثلاثة أطواف ومشى أربعة ثم سجد سجدتين ثم يطوف بين الصفا والمروة. ورواه مسلم من حديث موسى بن عقبة. وقال البخاري ثنا إبراهيم بن المنذر ثنا أنس عن عبيد الله بن عمر عن نافع عن ابن عمر. أن رسول الله ﷺ: «كان إذا طاف بالبيت الطواف الأول يخب ثلاثة أطواف ويمشى أربعة، وأنه كان يسعى بطن المسيل إذا طاف بين الصفا والمروة». ورواه مسلم من حديث عبيد الله بن عمر قال مسلم أنبأنا عبد الله بن عمر بن أبان الجعفي أنبأنا ابن المبارك أنبأنا عبيد الله عن نافع عن ابن عمر. قال: رمل رسول الله ﷺ من الحجر الى الحجر ثلاثا ومشى أربعا. ثم رواه من حديث سليم بن أخضر عن عبيد الله بنحوه.'
+    text:
+      fr: 'Al-Layth l''a suivi : Kathīr ibn Farqad me rapporta, de Nāfiʿ, d''Ibn ʿUmar, du Prophète ﷺ ; al-Bukhārī est seul à l''avoir rapporté. An-Nasāʾī l''a rapporté de Muḥammad et de ʿAbd ar-Raḥmān, les deux fils de ʿAbd Allāh ibn ʿAbd al-Ḥakam, tous deux de Shuʿayb ibn al-Layth, de son père al-Layth ibn Saʿd, de Kathīr ibn Farqad, de Nāfiʿ, d''Ibn ʿUmar. Al-Bukhārī rapporte, avec sa chaîne, de ʿAbd Allāh ibn ʿUmar : quand le Messager d''Allah ﷺ faisait le tour, pour le hajj ou la ʿumra, dès son arrivée, il courait pendant trois tours et marchait pendant quatre, puis il faisait deux prosternations, puis il faisait le parcours entre aṣ-Ṣafā et al-Marwa. Muslim l''a rapporté du hadith de Mūsā ibn ʿUqba. Al-Bukhārī rapporte, avec sa chaîne, d''Ibn ʿUmar : « Quand le Messager d''Allah ﷺ faisait le premier tour de la Maison, il trottait pendant trois tours et marchait pendant quatre, et il courait au fond du lit du torrent quand il faisait le parcours entre aṣ-Ṣafā et al-Marwa. » Muslim l''a rapporté du hadith de ʿUbayd Allāh ibn ʿUmar. Muslim rapporte, avec sa chaîne, d''Ibn ʿUmar : le Messager d''Allah ﷺ trotta de la Pierre à la Pierre trois [tours] et marcha quatre [tours]. Puis il l''a rapporté du hadith de Sulaym ibn Akhḍar, de ʿUbayd Allāh, de façon proche.'
+      en: 'Al-Layth followed him: Kathir ibn Farqad related to me, from Nafi'', from Ibn ''Umar, from the Prophet ﷺ; al-Bukhari alone reported it. An-Nasa''i reported it from Muhammad and ''Abd ar-Rahman, the two sons of ''Abd Allah ibn ''Abd al-Hakam, both from Shu''ayb ibn al-Layth, from his father al-Layth ibn Sa''d, from Kathir ibn Farqad, from Nafi'', from Ibn ''Umar. Al-Bukhari reports, with his chain, from ''Abd Allah ibn ''Umar: when the Messenger of Allah ﷺ went round, in the hajj or the ''umra, on first arriving, he would run for three rounds and walk for four, then make two prostrations, then go between as-Safa and al-Marwa. Muslim reported it from the hadith of Musa ibn ''Uqba. Al-Bukhari reports, with his chain, from Ibn ''Umar: "When the Messenger of Allah ﷺ made the first going round of the House, he would trot for three rounds and walk for four, and he would run in the bottom of the torrent bed when he went between as-Safa and al-Marwa." Muslim reported it from the hadith of ''Ubayd Allah ibn ''Umar. Muslim reports, with his chain, from Ibn ''Umar: the Messenger of Allah ﷺ trotted from the Stone to the Stone three [rounds] and walked four. Then he reported it from the hadith of Sulaym ibn Akhdar, from ''Ubayd Allah, similarly.'
+      id: 'Al-Laits mengikutinya: Katsir bin Farqad menceritakan kepadaku, dari Nafi'', dari Ibnu ''Umar, dari Nabi ﷺ; al-Bukhari sendirian meriwayatkannya. An-Nasa''i telah meriwayatkannya dari Muhammad dan ''Abdurrahman, dua putra ''Abdullah bin ''Abdul Hakam, keduanya dari Syu''aib bin al-Laits, dari ayahnya al-Laits bin Sa''d, dari Katsir bin Farqad, dari Nafi'', dari Ibnu ''Umar. Al-Bukhari meriwayatkan, dengan sanadnya, dari ''Abdullah bin ''Umar: apabila Rasulullah ﷺ tawaf dalam haji atau umrah ketika pertama tiba, beliau berlari tiga putaran dan berjalan empat, kemudian sujud dua kali, kemudian berkeliling antara Shafa dan Marwah. Muslim meriwayatkannya dari hadis Musa bin ''Uqbah. Al-Bukhari meriwayatkan, dengan sanadnya, dari Ibnu ''Umar: "Apabila Rasulullah ﷺ tawaf di Baitullah pada tawaf pertama, beliau berlari kecil tiga putaran dan berjalan empat, dan beliau berlari di dasar aliran air apabila berkeliling antara Shafa dan Marwah." Muslim meriwayatkannya dari hadis ''Ubaidullah bin ''Umar. Muslim meriwayatkan, dengan sanadnya, dari Ibnu ''Umar: Rasulullah ﷺ berlari kecil dari Hajar ke Hajar tiga [putaran] dan berjalan empat. Kemudian ia meriwayatkannya dari hadis Sulaim bin Akhdhar, dari ''Ubaidullah, semisalnya.'
+  - kind: text
+    folded: false
+    page: 157
+    quran_refs: []
+    text_ar: 'وقال مسلم أيضا حدثني أبو طاهر حدثني عبد الله ابن وهب أخبرنى مالك وابن جريج عن جعفر بن محمد عن أبيه عن جابر بن عبد الله. أن رسول الله ﷺ: رمل ثلاثة أشواط من الحجر إلى الحجر. وقال: عمر بن الخطاب فيم الرملان [حاشية: وفي التيمورية فيم الرمل.] والكشف عن المناكب، وقد أطد الله الإسلام ونفى الكفر ومع ذلك لا نترك شيئا كنا نفعله مع رسول الله ﷺ. رواه احمد وأبو داود وابن ماجة والبيهقي من حديث هشام بن سعيد عن زيد بن أسلم عن أبيه عنه.'
+    text:
+      fr: 'Muslim rapporte aussi, avec sa chaîne, de Jābir ibn ʿAbd Allāh, que le Messager d''Allah ﷺ trotta trois tours, de la Pierre à la Pierre. ʿUmar ibn al-Khaṭṭāb dit : « Pourquoi ce trot [note de l''édition : dans la Taymūriyya : « ar-raml »] et ces épaules découvertes, alors qu''Allah a affermi l''islam et banni la mécréance ? Et malgré cela, nous ne laissons rien de ce que nous faisions avec le Messager d''Allah ﷺ. » Aḥmad, Abū Dāwūd, Ibn Māja et al-Bayhaqī l''ont rapporté, avec leur chaîne.'
+      en: 'Muslim also reports, with his chain, from Jabir ibn ''Abd Allah, that the Messenger of Allah ﷺ trotted three rounds, from the Stone to the Stone. ''Umar ibn al-Khattab said: "Why this trotting [note from the edition: in the Taymuriyya: "ar-raml"] and this baring of the shoulders, when Allah has made Islam firm and banished disbelief? And for all that, we do not leave anything we used to do with the Messenger of Allah ﷺ." Ahmad, Abu Dawud, Ibn Maja and al-Bayhaqi reported it, with their chain.'
+      id: 'Muslim juga meriwayatkan, dengan sanadnya, dari Jabir bin ''Abdullah, bahwa Rasulullah ﷺ berlari kecil tiga putaran, dari Hajar ke Hajar. ''Umar bin al-Khaththab berkata: "Untuk apa lari kecil ini [catatan edisi: dalam Taimuriyyah: "ar-raml"] dan membuka bahu, padahal Allah telah mengokohkan Islam dan menyingkirkan kekafiran? Meskipun demikian, kami tidak meninggalkan sesuatu pun yang dahulu kami lakukan bersama Rasulullah ﷺ." Ahmad, Abu Dawud, Ibnu Majah dan al-Baihaqi meriwayatkannya, dengan sanad mereka.'
+  - kind: chain
+    folded: true
+    page: 157
+    quran_refs: []
+    text_ar: وهذا كله رد على ابن عباس ومن تابعه من أن المرسل ليس بسنة لأن رسول الله إنما فعله لما قدم هو وأصحابه صبيحة رابعة - يعنى في عمرة القضاء - وقال المشركون إنه يقدم عليكم وفد وهنتهم حمى يثرب فأمرهم رسول الله ﷺ أن يرملوا الأشواط الثلاثة وأن يمشوا ما بين الركنين ولم يمنعهم أن يرملوا الأشواط كلها إلا خشية الإبقاء عليهم. وهذا ثابت عنه في الصحيحين وتصريحه لعذر سببه في صحيح مسلم أظهر فكان ابن عباس ينكر وقوع الرمل في حجة الوداع. وقد صح بالنقل الثابت كما تقدم بل فيه زيادة تكميل الرمل من الحجر الى الحجر ولم يمش ما بين الركنين اليمانيين لزوال تلك العلة المشار اليها وهي الضعف. وقد ورد في الحديث الصحيح عن ابن عباس أنهم رملوا في عمرة الجعرانة واضطبعوا وهو رد عليه فإن عمرة الجعرانة لم يبق في أيامها خوف لأنها بعد الفتح كما تقدم.
+    text:
+      fr: 'Tout cela répond à Ibn ʿAbbās et à ceux qui l''ont suivi, pour qui le trot [le texte porte « al-mursal », lire : ar-ramal] n''est pas une sunna, parce que le Messager d''Allah ne le fit qu''à son arrivée avec ses Compagnons, au matin du quatrième jour, c''est-à-dire lors de la ʿumra de l''accomplissement. Les polythéistes dirent : « Il arrive à vous une délégation que la fièvre de Yathrib a affaiblie. » Le Messager d''Allah ﷺ leur ordonna de trotter aux trois tours et de marcher entre les deux angles ; et ce qui l''empêcha de leur ordonner de trotter à tous les tours, ce fut seulement le souci de les ménager. Cela est établi de lui dans les deux Ṣaḥīḥ, et la raison qu''il en donne expressément est plus claire dans le Ṣaḥīḥ de Muslim. Ibn ʿAbbās niait donc que le trot eût eu lieu au hajj d''adieu. Or cela est authentique, par une transmission établie, comme il a précédé, et avec en plus l''achèvement du trot, de la Pierre à la Pierre : il ne marcha pas entre les deux angles du Yémen, car la raison indiquée, la faiblesse, avait disparu. Il est rapporté dans le hadith authentique, d''Ibn ʿAbbās, qu''ils trottèrent et se découvrirent l''épaule lors de la ʿumra d''al-Jiʿrāna ; cela lui répond, car lors de la ʿumra d''al-Jiʿrāna il ne restait plus de crainte, puisqu''elle eut lieu après la Conquête, comme il a précédé.'
+      en: 'All this answers Ibn ''Abbas and those who followed him, who held that the trotting [the text has "al-mursal", read: ar-ramal] is not a sunna, because the Messenger of Allah only did it when he arrived with his Companions on the morning of the fourth day, that is, at the ''umra of the fulfillment. The polytheists said: "There is coming to you a delegation that the fever of Yathrib has weakened." The Messenger of Allah ﷺ ordered them to trot in the three rounds and to walk between the two corners; and only the wish to spare them kept him from having them trot in all the rounds. This is established from him in the two Sahihs, and his express statement of the reason is clearer in the Sahih of Muslim. So Ibn ''Abbas used to deny that the trotting took place at the farewell hajj. But it is authentic by an established transmission, as came before, and with in addition the completing of the trotting, from the Stone to the Stone: he did not walk between the two Yemeni corners, because the reason indicated, the weakness, had gone. It has come in the authentic hadith, from Ibn ''Abbas, that they trotted and bared the shoulder at the ''umra of al-Ji''rana; and this answers him, for in the days of the ''umra of al-Ji''rana no fear remained, since it was after the Conquest, as came before.'
+      id: 'Semua ini merupakan bantahan terhadap Ibnu ''Abbas dan orang yang mengikutinya, bahwa lari kecil [teks memuat "al-mursal", baca: ar-ramal] bukan sunah, karena Rasulullah hanya melakukannya ketika beliau dan para sahabatnya tiba pada pagi hari keempat, yakni pada umrah qadha''. Kaum musyrikin berkata: "Akan datang kepada kalian rombongan yang telah dilemahkan demam Yatsrib." Rasulullah ﷺ memerintahkan mereka berlari kecil pada tiga putaran dan berjalan di antara kedua rukun; dan tidak ada yang mencegah beliau memerintahkan mereka berlari kecil pada semua putaran selain rasa kasihan kepada mereka. Ini tetap darinya dalam kedua kitab Shahih, dan pernyataan tegasnya tentang sebab itu lebih jelas dalam Shahih Muslim. Maka Ibnu ''Abbas mengingkari terjadinya lari kecil pada haji wada''. Padahal itu sahih dengan penukilan yang tetap, sebagaimana telah lalu, bahkan ada tambahan penyempurnaan lari kecil dari Hajar ke Hajar: beliau tidak berjalan di antara dua Rukun Yamani, karena telah hilang sebab yang diisyaratkan itu, yaitu kelemahan. Telah datang dalam hadis sahih dari Ibnu ''Abbas bahwa mereka berlari kecil dan membuka bahu pada umrah al-Ji''ranah; ini membantahnya, karena pada hari-hari umrah al-Ji''ranah tidak tersisa rasa takut, sebab itu terjadi setelah Penaklukan, sebagaimana telah lalu.'
+  - kind: text
+    folded: false
+    page: 157
+    quran_refs: []
+    text_ar: 'رواه حماد بن سلمة عن عبد الله بن عثمان بن خثيم عن سعيد بن جبير عن ابن عباس أن رسول الله ﷺ وأصحابه اعتمروا من الجعرانة فرملوا بالبيت واضطبعوا ووضعوا أرديتهم تحت آباطهم وعلى عواتقهم. ورواه أبو داود من حديث حماد بنحوه. ومن حديث عبد الله بن خثيم عن أبى الطفيل عن ابن عباس به فأما الاضطباع في حجة الوداع فقد قال قبيصة والفريابي عن سفيان الثوري عن ابن جريج عن عبد الحميد بن جبير بن شيبة عن يعلى بن أمية عن أمية. قال: رأيت رسول الله ﷺ يطوف بالبيت مضطبعا. رواه الترمذي من حديث الثوري وقال حسن صحيح. وقال أبو داود ثنا محمد بن كثير ثنا سفيان عن ابن جريج عن ابن يعلى عن أبيه. قال: طاف رسول الله مضطبعا برداء أخضر.'
+    text:
+      fr: 'Ḥammād ibn Salama rapporte, avec sa chaîne, d''Ibn ʿAbbās, que le Messager d''Allah ﷺ et ses Compagnons firent une ʿumra depuis al-Jiʿrāna. Ils trottèrent autour de la Maison et se découvrirent l''épaule : ils mirent leurs manteaux sous leurs aisselles et sur leurs épaules. Abū Dāwūd l''a aussi rapporté, avec sa chaîne. Quant à l''épaule découverte au hajj d''adieu, on rapporte, avec une chaîne, d''Umayya : je vis le Messager d''Allah ﷺ faire le tour de la Maison l''épaule découverte. At-Tirmidhī l''a rapporté et a dit : « Bon et authentique. » Abū Dāwūd rapporte, avec sa chaîne, du père d''Ibn Yaʿlā : le Messager d''Allah fit le tour l''épaule découverte, avec un manteau vert.'
+      en: 'Hammad ibn Salama reports, with his chain, from Ibn ''Abbas, that the Messenger of Allah ﷺ and his Companions made an ''umra from al-Ji''rana. They trotted round the House and bared the shoulder: they put their cloaks under their armpits and over their shoulders. Abu Dawud also reported it, with his chain. As for baring the shoulder at the farewell hajj, it is reported, with a chain, from Umayya: I saw the Messenger of Allah ﷺ going round the House with his shoulder bared. At-Tirmidhi reported it and said: "Good and authentic." Abu Dawud reports, with his chain, from the father of Ibn Ya''la: the Messenger of Allah went round with his shoulder bared, in a green cloak.'
+      id: 'Hammad bin Salamah meriwayatkan, dengan sanadnya, dari Ibnu ''Abbas, bahwa Rasulullah ﷺ dan para sahabatnya berumrah dari al-Ji''ranah. Mereka berlari kecil mengelilingi Baitullah dan membuka bahu: mereka meletakkan selendang mereka di bawah ketiak dan di atas bahu mereka. Abu Dawud juga meriwayatkannya, dengan sanadnya. Adapun membuka bahu pada haji wada'', diriwayatkan, dengan sebuah sanad, dari Umayyah: aku melihat Rasulullah ﷺ tawaf di Baitullah dengan bahu terbuka. At-Tirmidzi meriwayatkannya dan berkata: "Hasan sahih." Abu Dawud meriwayatkan, dengan sanadnya, dari ayah Ibnu Ya''la: Rasulullah tawaf dengan bahu terbuka, memakai selendang hijau.'
+  - kind: chain
+    folded: true
+    page: 157
+    quran_refs:
+    - 2:125
+    text_ar: وهكذا رواه الامام احمد عن وكيع عن الثوري عن ابن جريج عن ابن يعلى عن أبيه. أن النبي ﷺ لما قدم طاف بالبيت وهو مضطبع ببرد له أخضر. وقال جابر في حديثه المتقدم حتى إذا أتينا البيت معه استلم الركن فرمل ثلاثا ومشى أربعا. ثم تقدم الى مقام إبراهيم فقرأ ﴿وَاِتَّخِذُوا مِنْ مَقامِ إِبْراهِيمَ مُصَلًّى﴾ فجعل المقام بينه وبين البيت فذكر أنه صلى ركعتين قرأ فيهما قل هو الله أحد. وقل يا أيها الكافرون
+    text:
+      fr: 'L''imam Aḥmad l''a rapporté de même, avec sa chaîne, du père d''Ibn Yaʿlā : quand le Prophète ﷺ arriva, il fit le tour de la Maison l''épaule découverte, dans un manteau rayé vert qu''il avait. Jābir dit dans son hadith, qui a précédé : quand nous vînmes à la Maison avec lui, il toucha l''Angle, puis trotta trois [tours] et marcha quatre [tours]. Puis il s''avança vers la station d''Ibrāhīm et récita : « Prenez de la station d''Ibrāhīm un lieu de prière. » Il mit la Station entre lui et la Maison, et il mentionna qu''il pria deux unités, où il récita « Dis : Il est Allah, Unique » et « Dis : ô mécréants ».'
+      en: 'Imam Ahmad reported it likewise, with his chain, from the father of Ibn Ya''la: when the Prophet ﷺ arrived, he went round the House with his shoulder bared, in a green striped cloak that he had. Jabir said in his hadith, which came before: when we came to the House with him, he touched the Corner, then trotted three [rounds] and walked four. Then he went forward to the station of Ibrahim and recited: "Take from the station of Ibrahim a place of prayer." He put the Station between him and the House, and he mentioned that he prayed two units in which he recited "Say: He is Allah, One" and "Say: O disbelievers".'
+      id: 'Imam Ahmad meriwayatkannya demikian pula, dengan sanadnya, dari ayah Ibnu Ya''la: ketika Nabi ﷺ tiba, beliau tawaf di Baitullah dengan bahu terbuka, memakai kain bergaris hijau miliknya. Jabir berkata dalam hadisnya yang telah lalu: ketika kami tiba di Baitullah bersamanya, beliau menyentuh Rukun, lalu berlari kecil tiga [putaran] dan berjalan empat. Kemudian beliau maju ke Maqam Ibrahim dan membaca: "Jadikanlah sebagian Maqam Ibrahim tempat salat." Beliau menjadikan Maqam di antara beliau dan Baitullah, dan ia menyebutkan bahwa beliau salat dua rakaat dengan membaca di dalamnya "Katakanlah: Dialah Allah, Yang Maha Esa" dan "Katakanlah: wahai orang-orang kafir".'
+  quiz:
+  - block: 0
+    question:
+      ar: كيف طاف النبي ﷺ الأشواط الأربعة الأخيرة؟
+      fr: Comment le Prophète ﷺ fit-il les quatre derniers tours ?
+      en: How did the Prophet ﷺ make the last four rounds?
+      id: Bagaimana Nabi ﷺ melakukan empat putaran terakhir?
+    options:
+      ar:
+      - ماشيا
+      - مسرعا
+      - على فرس
+      - لم يطفها
+      fr:
+      - En marchant
+      - En trottant
+      - À cheval
+      - Il ne les fit pas
+      en:
+      - Walking
+      - Trotting
+      - On a horse
+      - He did not make them
+      id:
+      - Dengan berjalan
+      - Dengan berlari kecil
+      - Di atas kuda
+      - Beliau tidak melakukannya
+  - block: 2
+    question:
+      ar: من أين الى أين رمل النبي ﷺ في حديث جابر؟
+      fr: D'où à où le Prophète ﷺ trotta-t-il, selon Jābir ?
+      en: From where to where did the Prophet ﷺ trot, according to Jabir?
+      id: Dari mana ke mana Nabi ﷺ berlari kecil menurut Jabir?
+    options:
+      ar:
+      - من الحجر الى الحجر
+      - من الركن اليماني الى المقام
+      - من الباب الى زمزم
+      - من الصفا الى المروة
+      fr:
+      - De la Pierre à la Pierre
+      - De l'angle du Yémen à la Station
+      - De la porte à Zamzam
+      - D'aṣ-Ṣafā à al-Marwa
+      en:
+      - From the Stone to the Stone
+      - From the Yemeni corner to the Station
+      - From the door to Zamzam
+      - From as-Safa to al-Marwa
+      id:
+      - Dari Hajar ke Hajar
+      - Dari Rukun Yamani ke Maqam
+      - Dari pintu ke Zamzam
+      - Dari Shafa ke Marwah
+  - block: 4
+    question:
+      ar: ما لون الرداء الذي اضطبع به رسول الله في رواية أبى داود؟
+      fr: De quelle couleur était le manteau, dans la version d'Abū Dāwūd ?
+      en: What color was the cloak in the version of Abu Dawud?
+      id: Apa warna selendang dalam riwayat Abu Dawud?
+    options:
+      ar:
+      - أخضر
+      - أسود
+      - أحمر
+      - أبيض
+      fr:
+      - Vert
+      - Noir
+      - Rouge
+      - Blanc
+      en:
+      - Green
+      - Black
+      - Red
+      - White
+      id:
+      - Hijau
+      - Hitam
+      - Merah
+      - Putih
+- id: tawaf.04
+  title:
+    ar: طاف راكبا أو ماشيا؟
+    fr: À pied ou monté ?
+    en: On foot or riding?
+    id: Berjalan kaki atau berkendara?
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 158
+    quran_refs: []
+    text_ar: 'فان قيل فهل كان عليه السلام في هذا الطواف راكبا أو ماشيا؟ فالجواب أنه قد ورد نقلان قد يظن أنهما متعارضان ونحن نذكرهما ونشير إلى التوفيق بينهما ورفع اللبس عند من يتوهم فيهما تعارضا وبالله التوفيق وعليه الاستعانة وهو حسبنا ونعم الوكيل. قال البخاري رحمه الله حدثنا احمد بن صالح ويحيى بن سليمان قالا ثنا ابن وهب أخبرنى يونس عن ابن شهاب عن عبيد الله بن عبد الله عن ابن عباس. قال: طاف النبي ﷺ على بعيره في حجة الوداع يستلم الركن بمحجن.'
+    text:
+      fr: 'Si l''on dit : était-il, sur lui la paix, monté ou à pied dans ce tour ? La réponse est que deux récits ont été transmis, dont on peut penser qu''ils se contredisent. Nous les mentionnons et indiquons comment les accorder et lever la confusion chez celui qui y imagine une contradiction. C''est d''Allah que vient le succès, c''est à Lui qu''on demande l''aide, Il nous suffit et quel excellent garant ! Al-Bukhārī, qu''Allah lui fasse miséricorde, rapporte, avec sa chaîne, d''Ibn ʿAbbās : le Prophète ﷺ fit le tour sur son chameau au hajj d''adieu, touchant l''Angle avec un bâton recourbé.'
+      en: 'If it is said: was he riding, peace be upon him, or walking in this circling? The answer is that two reports have been transmitted that may be thought to contradict each other. We mention them and point out how to bring them into agreement and lift the confusion of whoever imagines a contradiction in them. It is from Allah that success comes, it is He whose help is sought, He is sufficient for us, and what an excellent guardian! Al-Bukhari, may Allah have mercy on him, reports, with his chain, from Ibn ''Abbas: the Prophet ﷺ made the circling on his camel at the farewell hajj, touching the Corner with a crooked stick.'
+      id: 'Jika dikatakan: apakah beliau ''alaihissalam dalam tawaf ini berkendara atau berjalan kaki? Jawabannya: telah datang dua riwayat yang mungkin disangka bertentangan. Kami menyebutkan keduanya dan menunjukkan cara menyelaraskannya serta menghilangkan kerancuan pada orang yang membayangkan pertentangan di dalamnya. Dari Allah taufik, kepada-Nya dimohon pertolongan, Dialah yang mencukupi kami dan sebaik-baik pelindung. Al-Bukhari, semoga Allah merahmatinya, meriwayatkan, dengan sanadnya, dari Ibnu ''Abbas: Nabi ﷺ tawaf di atas untanya pada haji wada'', menyentuh Rukun dengan tongkat bengkok.'
+  - kind: chain
+    folded: true
+    page: 158
+    quran_refs: []
+    text_ar: وأخرجه بقية الجماعة إلا الترمذي من طرق عن ابن وهب. قال البخاري تابعه الدراوَرْديّ عن ابن أخى الزهري عن عمه. وهذه المتابعة غريبة جدا. وقال البخاري ثنا محمد بن المثنى ثنا عبد الوهاب ثنا خالد الحذاء عن عكرمة عن ابن عباس. قال طاف النبي ﷺ بالبيت على بعير كلما أتى الركن أشار اليه. وقد رواه الترمذي من حديث عبد الوهاب بن عبد المجيد الثقفي وعبد الوارث كلاهما عن خالد بن مهران الحذاء عن عكرمة عن ابن عباس. قال طاف رسول الله ﷺ على راحلته فإذا انتهى إلى الركن أشار اليه. وقال حسن صحيح ثم قال البخاري ثنا مسدد ثنا خالد بن عبد الله عن خالد الحذاء عن عكرمة عن ابن عباس قال طاف النبي ﷺ بالبيت على بعير فلما أتى الركن أشار اليه بشيء كان عنده وكبر. تابعه إبراهيم بن طهمان عن خالد الحذاء. وقد أسند هذا التعليق ها هنا في كتاب الطواف عن عبد الله بن محمد عن أبى عامر عن إبراهيم بن طهمان به.
+    text:
+      fr: 'Les autres du groupe [des six], sauf at-Tirmidhī, l''ont cité par plusieurs voies, d''Ibn Wahb. Al-Bukhārī dit : ad-Darāwardī l''a suivi, du fils du frère d''az-Zuhrī, de son oncle paternel. Cette version concordante est très étrange. Al-Bukhārī rapporte, avec sa chaîne, d''Ibn ʿAbbās : le Prophète ﷺ fit le tour de la Maison sur un chameau ; chaque fois qu''il arrivait à l''Angle, il lui faisait signe. At-Tirmidhī l''a rapporté, avec sa chaîne, d''Ibn ʿAbbās : le Messager d''Allah ﷺ fit le tour sur sa monture ; quand il parvenait à l''Angle, il lui faisait signe. Il dit : bon, authentique. Puis al-Bukhārī rapporte, avec sa chaîne, d''Ibn ʿAbbās : le Prophète ﷺ fit le tour de la Maison sur un chameau ; quand il arriva à l''Angle, il lui fit signe avec quelque chose qu''il avait, et proclama la grandeur d''Allah. Ibrāhīm ibn Ṭahmān l''a suivi, de Khālid al-Ḥadhdhāʾ. Il a donné la chaîne complète de cette citation ici, dans le livre du tour, de ʿAbd Allāh ibn Muḥammad, d''Abū ʿĀmir, d''Ibrāhīm ibn Ṭahmān.'
+      en: 'The rest of the group [of the six], except at-Tirmidhi, cited it by several routes, from Ibn Wahb. Al-Bukhari said: ad-Darawardi followed him, from the son of az-Zuhri''s brother, from his father''s brother. This concurring version is very strange. Al-Bukhari reports, with his chain, from Ibn ''Abbas: the Prophet ﷺ went round the House on a camel; every time he came to the Corner he made a sign to it. At-Tirmidhi reported it, with his chain, from Ibn ''Abbas: the Messenger of Allah ﷺ went round on his mount; when he reached the Corner he made a sign to it. He said: good, authentic. Then al-Bukhari reports, with his chain, from Ibn ''Abbas: the Prophet ﷺ went round the House on a camel; when he came to the Corner he made a sign to it with something he had, and proclaimed the greatness of Allah. Ibrahim ibn Tahman followed him, from Khalid al-Hadhdha''. He gave the full chain of this citation here, in the book of the going round, from ''Abd Allah ibn Muhammad, from Abu ''Amir, from Ibrahim ibn Tahman.'
+      id: 'Selebihnya dari jamaah [enam imam], selain at-Tirmidzi, mengeluarkannya melalui beberapa jalur, dari Ibnu Wahb. Al-Bukhari berkata: ad-Darawardi mengikutinya, dari putra saudara az-Zuhri, dari pamannya. Riwayat penyerta ini sangat gharib. Al-Bukhari meriwayatkan, dengan sanadnya, dari Ibnu ''Abbas: Nabi ﷺ tawaf di Baitullah di atas unta; setiap kali sampai di Rukun beliau berisyarat kepadanya. At-Tirmidzi telah meriwayatkannya, dengan sanadnya, dari Ibnu ''Abbas: Rasulullah ﷺ tawaf di atas tunggangannya; apabila sampai di Rukun beliau berisyarat kepadanya. Ia berkata: hasan sahih. Kemudian al-Bukhari meriwayatkan, dengan sanadnya, dari Ibnu ''Abbas: Nabi ﷺ tawaf di Baitullah di atas unta; ketika sampai di Rukun beliau berisyarat kepadanya dengan sesuatu yang ada pada beliau dan bertakbir. Ibrahim bin Thahman mengikutinya, dari Khalid al-Hadzdza''. Ia telah menyebutkan sanad lengkap kutipan ini di sini dalam kitab tawaf, dari ''Abdullah bin Muhammad, dari Abu ''Amir, dari Ibrahim bin Thahman.'
+  - kind: text
+    folded: false
+    page: 158
+    quran_refs: []
+    text_ar: وروى مسلم عن الحكم بن موسى عن شعيب بن إسحاق عن هشام بن عروة عن أبيه عن عائشة أن رسول الله ﷺ طاف في حجة الوداع حول الكعبة على بعير يستلم الركن كراهية أن يضرب عنه الناس. فهذا إثبات أنه عليه السلام طاف في حجة الوداع على بعير ولكن حجة الوداع كان فيها ثلاثة أطواف الأول طواف القدوم والثاني طواف الافاضة وهو طواف الفرض وكان يوم النحر والثالث طواف الوداع فلعل ركوبه ﷺ كان في أحد الآخرين أو في كليهما. فأما الأول وهو طواف القدوم فكان ماشيا فيه. وقد نص الشافعيّ على هذا كله والله أعلم وأحكم.
+    text:
+      fr: 'Muslim rapporte, avec sa chaîne, de ʿĀʾisha, que le Messager d''Allah ﷺ fit le tour de la Kaʿba, au hajj d''adieu, sur un chameau, touchant l''Angle, car il n''aimait pas qu''on repoussât les gens de lui. Cela établit qu''il fit le tour, sur lui la paix, au hajj d''adieu sur un chameau. Mais il y eut trois tours au hajj d''adieu : le premier est celui de l''arrivée ; le deuxième, celui du déversement, qui est l''obligatoire et eut lieu le jour du sacrifice ; le troisième, celui de l''adieu. Peut-être était-il monté ﷺ dans l''un des deux derniers, ou dans les deux. Quant au premier, celui de l''arrivée, il y était à pied. Ash-Shāfiʿī a dit tout cela expressément, et Allah sait mieux et juge mieux.'
+      en: 'Muslim reports, with his chain, from ''A''isha, that the Messenger of Allah ﷺ went round the Ka''ba at the farewell hajj on a camel, touching the Corner, because he disliked that the people should be beaten back from him. This establishes that he made the circling, peace be upon him, at the farewell hajj on a camel. But there were three circlings at the farewell hajj: the first is that of arrival; the second, that of the pouring forth, which is the obligatory one and took place on the day of sacrifice; the third, that of farewell. Perhaps he was riding ﷺ in one of the last two, or in both. As for the first, that of arrival, he was on foot in it. Ash-Shafi''i stated all this expressly, and Allah knows best and judges best.'
+      id: 'Muslim meriwayatkan, dengan sanadnya, dari ''Aisyah, bahwa Rasulullah ﷺ pada haji wada'' tawaf mengelilingi Ka''bah di atas unta sambil menyentuh Rukun, karena beliau tidak suka orang-orang dipukul agar menjauh darinya. Ini menetapkan bahwa beliau ''alaihissalam tawaf pada haji wada'' di atas unta. Tetapi pada haji wada'' ada tiga tawaf: yang pertama tawaf qudum; yang kedua tawaf ifadhah, yaitu tawaf fardu, dan itu pada hari kurban; yang ketiga tawaf wada''. Mungkin beliau ﷺ berkendara pada salah satu dari dua yang terakhir, atau pada keduanya. Adapun yang pertama, yaitu tawaf qudum, beliau berjalan kaki. Asy-Syafi''i telah menyatakan semua ini, dan Allah lebih mengetahui dan lebih bijaksana.'
+  - kind: text
+    folded: false
+    page: 158
+    quran_refs: []
+    text_ar: 'والدليل على ذلك ما قال الحافظ أبو بكر البيهقي في كتابه السنن الكبير أخبرنا أبو عبد الله الحافظ أخبرنى أبو بكر محمد بن المؤمل بن الحسن بن عيسى ثنا الفضل بن محمد بن المسيب ثنا نعيم بن حماد ثنا عيسى بن يونس عن محمد بن إسحاق هو - ابن يسار رحمه الله عن أبى جعفر وهو محمد بن على ابن الحسين عن جابر بن عبد الله قال: دخلنا مكة عند ارتفاع الضحى فأتى النبي ﷺ باب المسجد فأناخ راحلته ثم دخل المسجد فبدأ بالحجر فاستلمه وفاضت عيناه بالبكاء ثم رمل ثلاثا ومشى أربعا حتى فرغ فلما فرغ قبل الحجر ووضع يده عليه ومسح بهما وجهه. وهذا إسناد جيد.'
+    text:
+      fr: 'La preuve en est ce que rapporte le hafiz Abū Bakr al-Bayhaqī, dans son livre as-Sunan al-Kabīr, avec sa chaîne, de Jābir ibn ʿAbd Allāh : nous entrâmes à La Mecque quand le jour était haut. Le Prophète ﷺ vint à la porte de la mosquée, fit agenouiller sa monture, puis entra dans la mosquée. Il commença par la Pierre et la toucha, et ses yeux débordèrent de larmes. Puis il trotta trois [tours] et en marcha quatre, jusqu''à avoir fini. Quand il eut fini, il embrassa la Pierre, posa la main sur elle et s''en essuya le visage. C''est une bonne chaîne.'
+      en: 'The proof of that is what the hafiz Abu Bakr al-Bayhaqi reports in his book as-Sunan al-Kabir, with his chain, from Jabir ibn ''Abd Allah: we entered Mecca when the day was high. The Prophet ﷺ came to the gate of the mosque, made his mount kneel, then entered the mosque. He began with the Stone and touched it, and his eyes overflowed with weeping. Then he trotted three [rounds] and walked four, until he had finished. When he had finished, he kissed the Stone, put his hand on it and wiped his face with it. This is a good chain.'
+      id: 'Dalilnya adalah apa yang diriwayatkan al-Hafizh Abu Bakr al-Baihaqi dalam kitabnya as-Sunan al-Kabir, dengan sanadnya, dari Jabir bin ''Abdullah: kami memasuki Makkah ketika hari telah tinggi. Nabi ﷺ mendatangi pintu masjid, menderumkan tunggangannya, kemudian memasuki masjid. Beliau memulai dengan Hajar dan menyentuhnya, dan kedua matanya berlinang air mata. Kemudian beliau berlari kecil tiga [putaran] dan berjalan empat hingga selesai. Ketika selesai, beliau mencium Hajar, meletakkan tangannya di atasnya dan mengusapkannya ke wajahnya. Ini sanad yang baik.'
+  - kind: chain
+    folded: true
+    page: 159
+    quran_refs: []
+    text_ar: 'فأما ما رواه أبو داود حدثنا مسدد ثنا خالد بن عبد الله ثنا يزيد بن أبى زياد عن عكرمة عن ابن عباس. أن رسول الله ﷺ قدم مكة وهو يشتكي فطاف على راحلته فلما أتى على الركن استلمه بمحجن فلما فرغ من طوافه أناخ فصلى ركعتين. تفرد به يزيد بن أبى زياد وهو ضعيف. ثم لم يذكر أنه في حجة الوداع ولا ذكر أنه في الطواف الأول من حجة الوداع ولم يذكر ابن عباس في الحديث الصحيح عنه عند مسلم. وكذا جابر أن النبي ﷺ ركب في طوافه لضعفه. وإنما ذكر لكثرة الناس وغشيانهم له وكان لا يحب أن يضربوا بين يديه كما سيأتي تقريره قريبا إن شاء الله. ثم هذا التقبيل الثاني الّذي ذكره ابن إسحاق في روايته بعد الطواف وبعد ركعتيه أيضا ثابت في صحيح مسلم من حديث جابر. قال: فيه بعد ذكر صلاة ركعتي الطواف ثم رجع إلى الركن فاستلمه. وقد قال مسلم بن الحاج في صحيحه حدثنا أبو بكر بن أبى شيبة وابن نمير جميعا عن أبى خالد قال أبو بكر حدثنا أبو خالد الأحمر عن عبيد الله عن نافع. قال: رأيت ابن عمر يستلم الحجر بيده ثم قبل يده قال وما تركته منذ رأيت رسول الله ﷺ يفعله. فهذا يحتمل أنه رأى رسول الله ﷺ في بعض الطوافات أو في آخر استلام فعل هذا لما ذكرنا. أو أن ابن عمر لم يصل الى الحجر لضعف كان به أو لئلا يزاحم غيره فيحصل لغيره أذى به.'
+    text:
+      fr: 'Quant à ce que rapporte Abū Dāwūd, avec sa chaîne, d''Ibn ʿAbbās : le Messager d''Allah ﷺ arriva à La Mecque, souffrant, et fit le tour sur sa monture ; quand il arriva à l''Angle, il le toucha avec un bâton recourbé ; quand il eut achevé son tour, il fit agenouiller [sa monture] et pria deux unités, Yazīd ibn Abī Ziyād est seul à l''avoir rapporté, et il est faible. De plus, il n''a pas mentionné que ce fût au hajj d''adieu, ni que ce fût lors du premier tour du hajj d''adieu ; et Ibn ʿAbbās, dans le hadith authentique de lui chez Muslim, et de même Jābir, n''ont pas mentionné que le Prophète ﷺ fût monté pour son tour à cause de sa faiblesse. Il n''a mentionné que le grand nombre des gens et leur affluence vers lui ; et il n''aimait pas qu''on les frappât devant lui, comme l''exposé en viendra bientôt, si Allah le veut.
+
+
+        Ensuite, ce second baiser que mentionne Ibn Isḥāq dans sa version, après le tour et après ses deux unités, est aussi établi dans le Ṣaḥīḥ de Muslim, du hadith de Jābir, où il dit, après avoir mentionné la prière des deux unités du tour : puis il revint à l''Angle et le toucha. Muslim ibn al-Ḥajjāj rapporte dans son Ṣaḥīḥ, avec sa chaîne, de Nāfiʿ : je vis Ibn ʿUmar toucher la Pierre de sa main, puis embrasser sa main ; il dit : « Je ne l''ai pas laissé depuis que j''ai vu le Messager d''Allah ﷺ le faire. » Il se peut donc qu''il ait vu le Messager d''Allah ﷺ, dans l''un des tours ou lors du dernier toucher, faire cela, pour ce que nous avons mentionné ; ou qu''Ibn ʿUmar ne soit pas parvenu jusqu''à la Pierre, à cause d''une faiblesse qu''il avait, ou pour ne pas presser les autres et ne pas leur causer de tort.'
+      en: 'As for what Abu Dawud reports, with his chain, from Ibn ''Abbas: the Messenger of Allah ﷺ arrived in Mecca ailing, and went round on his mount; when he came to the Corner he touched it with a hooked stick; when he had finished his going round, he made [his mount] kneel and prayed two units, Yazid ibn Abi Ziyad alone reported it, and he is weak. Moreover he did not mention that it was at the farewell hajj, nor that it was in the first going round of the farewell hajj; and Ibn ''Abbas, in the authentic hadith from him in Muslim, and likewise Jabir, did not mention that the Prophet ﷺ rode in his going round because of his weakness. He mentioned only the great number of people and their crowding upon him; and he did not like them to be beaten before him, as the explanation of it will come shortly, if Allah wills.
+
+
+        Then, this second kissing that Ibn Ishaq mentions in his version, after the going round and after its two units, is also established in the Sahih of Muslim, from the hadith of Jabir, in which he said, after mentioning the prayer of the two units of the going round: then he went back to the Corner and touched it. Muslim ibn al-Hajjaj reports in his Sahih, with his chain, from Nafi'': I saw Ibn ''Umar touch the Stone with his hand, then kiss his hand; he said: "I have not left it since I saw the Messenger of Allah ﷺ do it." So it may be that he saw the Messenger of Allah ﷺ, in one of the goings round or at the last touching, do this, for what we have mentioned; or that Ibn ''Umar did not reach the Stone, because of a weakness he had, or so as not to press upon others and cause them hurt.'
+      id: 'Adapun apa yang diriwayatkan Abu Dawud, dengan sanadnya, dari Ibnu ''Abbas: Rasulullah ﷺ tiba di Makkah dalam keadaan sakit, lalu tawaf di atas tunggangannya; ketika sampai di Rukun beliau menyentuhnya dengan tongkat bengkok; ketika selesai dari tawafnya beliau menderumkan [tunggangannya] dan salat dua rakaat, maka Yazid bin Abi Ziyad sendirian meriwayatkannya, dan ia daif. Lagi pula ia tidak menyebutkan bahwa itu pada haji wada'', dan tidak menyebutkan bahwa itu pada tawaf pertama dari haji wada''; dan Ibnu ''Abbas dalam hadis yang sahih darinya pada Muslim, demikian pula Jabir, tidak menyebutkan bahwa Nabi ﷺ berkendara dalam tawafnya karena kelemahannya. Yang disebutkan hanyalah banyaknya orang dan berkerumunnya mereka kepada beliau; dan beliau tidak suka mereka dipukul di hadapannya, sebagaimana akan segera datang penjelasannya, insya Allah.
+
+
+        Kemudian ciuman kedua yang disebutkan Ibnu Ishaq dalam riwayatnya, setelah tawaf dan setelah dua rakaatnya, juga tetap dalam Shahih Muslim dari hadis Jabir, yang di dalamnya ia berkata setelah menyebutkan salat dua rakaat tawaf: kemudian beliau kembali ke Rukun dan menyentuhnya. Muslim bin al-Hajjaj telah meriwayatkan dalam Shahih-nya, dengan sanadnya, dari Nafi'': aku melihat Ibnu ''Umar menyentuh Hajar dengan tangannya kemudian mencium tangannya; ia berkata: "Aku tidak meninggalkannya sejak melihat Rasulullah ﷺ melakukannya." Maka ini mungkin berarti bahwa ia melihat Rasulullah ﷺ pada sebagian tawaf atau pada sentuhan terakhir melakukan ini karena apa yang telah kami sebutkan; atau bahwa Ibnu ''Umar tidak sampai ke Hajar karena kelemahan yang ada padanya, atau agar tidak mendesak orang lain sehingga menimbulkan gangguan bagi mereka.'
+  - kind: text
+    folded: false
+    page: 159
+    quran_refs: []
+    text_ar: 'وقد قال رسول الله ﷺ لوالده ما رواه احمد في مسندة حدثنا وكيع ثنا سفيان عن أبى يعفور العبديّ. قال: سمعت شيخا بمكة في إمارة الحجاج يحدث عن عمر بن الخطاب. أن رسول الله ﷺ قال له: يا عمر إنك رجل قوى لا تزاحم على الحجر فتؤذى الضعيف إن وجدت خلوة فاستلمه وإلا فاستقبله وكبر. وهذا إسناد جيد لكن راويه عن عمر مهم لم يسم والظاهر أنه ثقة جليل.'
+    text:
+      fr: 'Le Messager d''Allah ﷺ avait dit à son père ce que rapporte Aḥmad dans son Musnad, avec sa chaîne, de ʿUmar ibn al-Khaṭṭāb : le Messager d''Allah ﷺ lui dit : « Ô ʿUmar, tu es un homme fort. Ne te presse pas sur la Pierre, tu ferais mal au faible. Si tu trouves un espace libre, touche-la ; sinon, fais-lui face et dis : Allah est le plus grand. » C''est une bonne chaîne, mais celui qui le rapporte de ʿUmar est anonyme [le texte porte « muhimm », lire : mubham], il n''est pas nommé ; il apparaît que c''est un homme sûr et éminent.'
+      en: 'The Messenger of Allah ﷺ had said to his father what Ahmad reports in his Musnad, with his chain, from ''Umar ibn al-Khattab: the Messenger of Allah ﷺ said to him: "O ''Umar, you are a strong man. Do not press in upon the Stone, for you would hurt the weak. If you find a clear space, touch it; if not, face it and say: Allah is the greatest." This is a good chain, but the one who reports it from ''Umar is anonymous [the text has "muhimm", read: mubham], he is not named; it appears that he is trustworthy and eminent.'
+      id: 'Rasulullah ﷺ telah bersabda kepada ayahnya apa yang diriwayatkan Ahmad dalam Musnad-nya, dengan sanadnya, dari ''Umar bin al-Khaththab: Rasulullah ﷺ bersabda kepadanya: "Wahai ''Umar, engkau lelaki yang kuat. Janganlah berdesakan di Hajar sehingga menyakiti yang lemah. Jika engkau mendapati tempat lowong, sentuhlah; jika tidak, menghadaplah kepadanya dan bertakbirlah." Ini sanad yang baik, tetapi perawinya dari ''Umar tidak dikenal [teks memuat "muhimm", baca: mubham], tidak disebut namanya; tampaknya ia tepercaya lagi mulia.'
+  - kind: chain
+    folded: true
+    page: 159
+    quran_refs: []
+    text_ar: 'فقد رواه الشافعيّ عن سفيان بن عيينة عن أبى يعفور العبديّ واسمه وقدان سمعت رجلا من خزاعة حين قتل ابن الزبير وكان أميرا على مكة يقول: قال رسول الله لعمر يا أبا حفص إنك رجل قوى فلا تزاحم على الركن فإنك تؤذى الضعيف ولكن إن وجدت خلوة فاستلمه وإلا فكبر وامض. قال سفيان بن عيينة هو عبد الرحمن بن الحارث كان الحجاج استعمله عليها منصرفه منها حين قتل ابن الزبير. قلت وقد كان عبد الرحمن هذا جليلا نبيلا كبير القدر وكان أحد النفر الأربعة الذين ندبهم عثمان بن عفان في كتابة المصاحف التي نفذها إلى الآفاق ووقع على ما فعله الإجماع والاتفاق.'
+    text:
+      fr: 'Ash-Shāfiʿī l''a rapporté de Sufyān ibn ʿUyayna, d''Abū Yaʿfūr al-ʿAbdī, dont le nom est Waqdān : j''entendis un homme des Khuzāʿa, quand Ibn az-Zubayr fut tué et alors qu''il gouvernait La Mecque, dire : le Messager d''Allah dit à ʿUmar : « Ô Abū Ḥafṣ, tu es un homme fort. Ne te presse donc pas sur l''Angle, car tu ferais mal au faible. Mais si tu trouves un espace libre, touche-le ; sinon, dis : Allah est le plus grand, et passe. » Sufyān ibn ʿUyayna dit : c''est ʿAbd ar-Raḥmān ibn al-Ḥārith ; al-Ḥajjāj l''avait nommé à sa tête en la quittant, quand Ibn az-Zubayr fut tué. Je dis : ce ʿAbd ar-Raḥmān était éminent, noble et de grande valeur. Il fut l''un des quatre hommes que ʿUthmān ibn ʿAffān désigna pour écrire les exemplaires [du Coran] qu''il envoya aux contrées, et ce qu''il fit reçut l''accord et le consensus.'
+      en: 'Ash-Shafi''i reported it from Sufyan ibn ''Uyayna, from Abu Ya''fur al-''Abdi, whose name is Waqdan: I heard a man of Khuza''a, when Ibn az-Zubayr was killed and while he was governor over Mecca, say: the Messenger of Allah said to ''Umar: "O Abu Hafs, you are a strong man. So do not press in upon the Corner, for you hurt the weak. But if you find a clear space, touch it; if not, say: Allah is the greatest, and pass on." Sufyan ibn ''Uyayna said: he is ''Abd ar-Rahman ibn al-Harith; al-Hajjaj had put him in charge of it on leaving it, when Ibn az-Zubayr was killed. I say: this ''Abd ar-Rahman was eminent, noble and of great worth. He was one of the four men whom ''Uthman ibn ''Affan appointed to write the copies [of the Quran] that he sent out to the regions, and what he did met with consensus and agreement.'
+      id: 'Asy-Syafi''i meriwayatkannya dari Sufyan bin ''Uyainah, dari Abu Ya''fur al-''Abdi, yang namanya Waqdan: aku mendengar seorang lelaki dari Khuza''ah, ketika Ibnu az-Zubair terbunuh dan ketika ia menjadi amir Makkah, berkata: Rasulullah bersabda kepada ''Umar: "Wahai Abu Hafsh, engkau lelaki yang kuat. Maka janganlah berdesakan di Rukun, karena engkau menyakiti yang lemah. Tetapi jika engkau mendapati tempat lowong, sentuhlah; jika tidak, bertakbirlah dan berlalulah." Sufyan bin ''Uyainah berkata: ia adalah ''Abdurrahman bin al-Harits; al-Hajjaj mengangkatnya atas Makkah ketika meninggalkannya, saat Ibnu az-Zubair terbunuh. Aku berkata: ''Abdurrahman ini seorang yang mulia, luhur dan besar kedudukannya. Ia salah seorang dari empat orang yang ditugaskan ''Utsman bin ''Affan menulis mushaf-mushaf yang ia kirimkan ke berbagai penjuru, dan apa yang dilakukannya mendapat ijmak dan kesepakatan.'
+  quiz:
+  - block: 2
+    question:
+      ar: كم طوافا كان في حجة الوداع؟
+      fr: Combien y eut-il de tours de la Maison, au sens de rites distincts, au hajj d'adieu ?
+      en: How many separate circlings of the House were there at the farewell hajj?
+      id: Berapa tawaf yang berbeda pada haji wada'?
+    options:
+      ar:
+      - 'ثلاثة: القدوم والإفاضة والوداع'
+      - واحد
+      - سبعة
+      - اثنان
+      fr:
+      - 'Trois : l''arrivée, le déversement, l''adieu'
+      - Un
+      - Sept
+      - Deux
+      en:
+      - 'Three: arrival, pouring forth, farewell'
+      - One
+      - Seven
+      - Two
+      id:
+      - 'Tiga: qudum, ifadhah, wada'''
+      - Satu
+      - Tujuh
+      - Dua
+  - block: 3
+    question:
+      ar: ماذا حدث حين استلم النبي ﷺ الحجر أول دخوله؟
+      fr: Qu'arriva-t-il quand le Prophète ﷺ toucha la Pierre en entrant ?
+      en: What happened when the Prophet ﷺ touched the Stone on entering?
+      id: Apa yang terjadi ketika Nabi ﷺ menyentuh Hajar saat masuk?
+    options:
+      ar:
+      - فاضت عيناه بالبكاء
+      - تبسم
+      - سقط الحجر
+      - نادى أصحابه
+      fr:
+      - Ses yeux débordèrent de larmes
+      - Il sourit
+      - La Pierre tomba
+      - Il appela ses Compagnons
+      en:
+      - His eyes overflowed with weeping
+      - He smiled
+      - The Stone fell
+      - He called his Companions
+      id:
+      - Kedua matanya berlinang air mata
+      - Beliau tersenyum
+      - Hajar jatuh
+      - Beliau memanggil para sahabatnya
+  - block: 5
+    question:
+      ar: لم نهى النبي ﷺ عمر عن المزاحمة على الحجر؟
+      fr: Pourquoi le Prophète ﷺ dit-il à ʿUmar de ne pas se presser sur la Pierre ?
+      en: Why did the Prophet ﷺ tell 'Umar not to press in upon the Stone?
+      id: Mengapa Nabi ﷺ melarang 'Umar berdesakan di Hajar?
+    options:
+      ar:
+      - لأنه رجل قوى فيؤذى الضعيف
+      - لأنه كان مريضا
+      - لأن الحجر كان مكسورا
+      - لأنه كان محرما
+      fr:
+      - Parce qu'il était fort et ferait mal au faible
+      - Parce qu'il était malade
+      - Parce que la Pierre était cassée
+      - Parce qu'il était en sacralisation
+      en:
+      - Because he was strong and would hurt the weak
+      - Because he was ill
+      - Because the Stone was broken
+      - Because he was in the sacred state
+      id:
+      - Karena ia kuat dan akan menyakiti yang lemah
+      - Karena ia sakit
+      - Karena Hajar pecah
+      - Karena ia sedang berihram
+- id: tawaf.05
+  title:
+    ar: السعي بين الصفا والمروة
+    fr: Entre aṣ-Ṣafā et al-Marwa
+    en: Between as-Safa and al-Marwa
+    id: Antara Shafa dan Marwah
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 159
+    quran_refs:
+    - 2:158
+    text_ar: §ذكر طوافه عليه السلام بين الصفا والمروة§ روى مسلم في صحيحه عن جابر في حديثه الطويل المتقدم بعد ذكره طوافه عليه السلام بالبيت سبعا وصلاته عند المقام ركعتين. قال ثم رجع الى الركن فاستلمه ثم خرج من الباب الى الصفا فلما دنا من الصفا قرأ ﴿إِنَّ الصَّفا وَالْمَرْوَةَ مِنْ شَعائِرِ اللهِ﴾ أبدأ بما بدأ الله به. فبدأ بالصفا فرقى عليه حتى رأى البيت فاستقبل القبلة فوحد الله وكبره وقال لا إله إلا الله وحده لا شريك له له الملك وله الحمد وهو على كل شيء قدير. لا إله إلا الله أنجز وعده ونصر عبده وهزم الأحزاب وحده. ثم دعا بين ذلك فقال مثل هذا ثلاث مرات ثم نزل حتى إذا انصبت قدماه في الوادي رمل حتى إذا صعد مشى حتى أتى المروة فرقى عليها حتى نظر الى البيت فقال عليها كما قال على الصفا.
+    text:
+      fr: '§Mention de son parcours, sur lui la paix, entre aṣ-Ṣafā et al-Marwa§
+
+
+        Muslim rapporte dans son Ṣaḥīḥ, de Jābir, dans son long hadith qui a précédé, après avoir mentionné qu''il fit, sur lui la paix, sept fois le tour de la Maison et pria deux unités près de la Station : puis il revint à l''Angle et le toucha, puis il sortit par la porte vers aṣ-Ṣafā. Quand il approcha d''aṣ-Ṣafā, il récita : « Aṣ-Ṣafā et al-Marwa sont parmi les symboles d''Allah. » « Je commence par ce par quoi Allah a commencé. » Il commença par aṣ-Ṣafā et y monta jusqu''à voir la Maison. Il fit face à la qibla, proclama l''unicité d''Allah et Sa grandeur et dit : « Il n''y a de divinité qu''Allah, seul, sans associé. À Lui la royauté et à Lui la louange, et Il est capable de toute chose. Il n''y a de divinité qu''Allah. Il a accompli Sa promesse, a secouru Son serviteur et a mis en déroute les Coalisés à Lui seul. » Puis il invoqua entre cela, et il dit la même chose trois fois. Puis il descendit. Quand ses pieds s''engagèrent dans la vallée, il trotta, et quand il remonta, il marcha, jusqu''à arriver à al-Marwa. Il y monta jusqu''à voir la Maison et y dit ce qu''il avait dit sur aṣ-Ṣafā.'
+      en: '§Mention of his going, peace be upon him, between as-Safa and al-Marwa§
+
+
+        Muslim reports in his Sahih, from Jabir, in his long hadith that came before, after mentioning that he went round the House, peace be upon him, seven times and prayed two units by the Station: then he returned to the Corner and touched it, then he went out by the gate to as-Safa. When he drew near to as-Safa, he recited: "As-Safa and al-Marwa are among the symbols of Allah." "I begin with what Allah began with." He began with as-Safa and climbed it until he saw the House. He faced the qibla, proclaimed the oneness of Allah and His greatness and said: "There is no god but Allah, alone, without partner. To Him belongs dominion and to Him belongs praise, and He is able to do all things. There is no god but Allah. He fulfilled His promise, helped His servant and routed the Confederates alone." Then he made supplication in between, and he said the like of this three times. Then he came down. When his feet went down into the valley he trotted, and when he climbed he walked, until he came to al-Marwa. He climbed it until he saw the House and said on it what he had said on as-Safa.'
+      id: '§Penyebutan sai beliau ''alaihissalam antara Shafa dan Marwah§
+
+
+        Muslim meriwayatkan dalam Shahih-nya, dari Jabir, dalam hadisnya yang panjang yang telah lalu, setelah menyebutkan tawaf beliau ''alaihissalam di Baitullah tujuh kali dan salatnya dua rakaat di dekat Maqam: kemudian beliau kembali ke Rukun dan menyentuhnya, kemudian keluar dari pintu menuju Shafa. Ketika mendekati Shafa, beliau membaca: "Sesungguhnya Shafa dan Marwah termasuk syiar-syiar Allah." "Aku mulai dengan apa yang Allah mulai dengannya." Beliau memulai dengan Shafa dan menaikinya hingga melihat Baitullah. Beliau menghadap kiblat, mengesakan Allah dan bertakbir, dan mengucapkan: "Tidak ada tuhan selain Allah semata, tiada sekutu bagi-Nya. Milik-Nya kerajaan dan milik-Nya segala puji, dan Dia Mahakuasa atas segala sesuatu. Tidak ada tuhan selain Allah. Dia telah melaksanakan janji-Nya, menolong hamba-Nya dan mengalahkan golongan-golongan yang bersekutu sendirian." Kemudian beliau berdoa di antara itu, dan mengucapkan seperti ini tiga kali. Kemudian beliau turun. Ketika kedua kakinya memasuki dasar lembah, beliau berlari kecil, dan ketika menanjak beliau berjalan, hingga tiba di Marwah. Beliau menaikinya hingga melihat Baitullah dan mengucapkan di atasnya seperti yang diucapkannya di atas Shafa.'
+  - kind: text
+    folded: false
+    page: 160
+    quran_refs: []
+    text_ar: 'وقال الامام احمد ثنا عمر ابن هارون البلخي أبو حفص ثنا ابن جريج عن بعض بنى يعلى بن أمية عن أبيه. قال: رأيت النبي ﷺ مضطبعا بين الصفا والمروة ببرد له نجرانى. وقال الامام احمد ثنا يونس ثنا عبد الله بن المؤمل عن عمر بن عبد الرحمن ثنا عطية عن حبيبة بنت أبى تجزأة قالت دخلت دار حصين في نسوة من قريش [حاشية: وفي نسخة من قيس.] والنبي ﷺ يطوف بين الصفا والمروة قالت وهو يسعى يدور به إزاره من شدة السعي وهو يقول لأصحابه اسعوا إن الله كتب عليكم السعي.'
+    text:
+      fr: 'L''imam Aḥmad rapporte, avec sa chaîne, de quelqu''un des fils de Yaʿlā ibn Umayya, de son père : je vis le Prophète ﷺ entre aṣ-Ṣafā et al-Marwa, l''épaule découverte, dans un manteau rayé de Najrān qu''il avait. L''imam Aḥmad rapporte, avec sa chaîne, de Ḥabība bint Abī Tajzaʾa : j''entrai dans la maison de Ḥuṣayn avec des femmes de Quraysh [note de l''édition : dans une copie : « de Qays »], tandis que le Prophète ﷺ faisait le parcours entre aṣ-Ṣafā et al-Marwa. Elle dit : il courait, et son pagne tournait autour de lui tant il courait fort, et il disait à ses Compagnons : « Courez, car Allah vous a prescrit la course. »'
+      en: 'Imam Ahmad reports, with his chain, from one of the sons of Ya''la ibn Umayya, from his father: I saw the Prophet ﷺ between as-Safa and al-Marwa, his shoulder bared, in a striped cloak of Najran that he had. Imam Ahmad reports, with his chain, from Habiba bint Abi Tajza''a: I entered the house of Husayn with some women of Quraysh [note from the edition: in one copy: "of Qays"], while the Prophet ﷺ was going between as-Safa and al-Marwa. She said: he was running, and his waist cloth was turning about him from the force of the running, and he was saying to his Companions: "Run, for Allah has prescribed the running for you."'
+      id: 'Imam Ahmad meriwayatkan, dengan sanadnya, dari salah seorang putra Ya''la bin Umayyah, dari ayahnya: aku melihat Nabi ﷺ di antara Shafa dan Marwah dengan bahu terbuka, memakai kain bergaris Najran miliknya. Imam Ahmad meriwayatkan, dengan sanadnya, dari Habibah binti Abi Tajza''ah: aku memasuki rumah Hushain bersama beberapa perempuan Quraisy [catatan edisi: dalam satu naskah: "dari Qais"], sedang Nabi ﷺ berjalan antara Shafa dan Marwah. Ia berkata: beliau berlari, dan kainnya berputar di sekelilingnya karena kencangnya lari, dan beliau bersabda kepada para sahabatnya: "Bersailah, karena Allah telah mewajibkan sai atas kalian."'
+  - kind: chain
+    folded: true
+    page: 160
+    quran_refs: []
+    text_ar: 'وقال احمد أيضا ثنا شريح ثنا عبد الله ابن المؤمل ثنا عطاء بن أبى رباح عن صفية بنت شيبة عن حبيبة بنت أبى تجزأة قالت رأيت النبي ﷺ يطوف بين الصفا والمروة والناس بين يديه وهو وراءهم وهو يسعى حتى أرى ركبتيه من شدة السعي يكور به إزاره وهو يقول اسعوا فإن الله كتب عليكم السعي. تفرد به احمد. وقد رواه احمد أيضا عن عبد الرزاق عن معمر عن واصل مولى أبى عيينة عن موسى بن عبيدة عن صفية بنت شيبة. أن امرأة أخبرتها أنها سمعت النبي ﷺ بين الصفا والمروة يقول: كتب عليكم السعي فاسعوا. وهذه المرأة هي حبيبة بنت أبى تجزأة المصرح بذكرها في الاسنادين الأولين وعن أم ولد شيبة بن عثمان. أنها أبصرت النبي ﷺ وهو يسعى بين الصفا والمروة وهو يقول: «لا يقطع الأبطح الأسدا». رواه النسائي'
+    text:
+      fr: 'Aḥmad rapporte aussi, avec sa chaîne, de Ḥabība bint Abī Tajzaʾa : je vis le Prophète ﷺ faire le parcours entre aṣ-Ṣafā et al-Marwa. Les gens étaient devant lui, et lui derrière eux, et il courait, au point que je voyais ses genoux tant il courait fort et que son pagne tournait sur lui. Il disait : « Courez, car Allah vous a prescrit la course. » Aḥmad est seul à l''avoir rapporté. Aḥmad l''a aussi rapporté, avec sa chaîne, de Ṣafiyya bint Shayba : une femme l''informa qu''elle avait entendu le Prophète ﷺ dire, entre aṣ-Ṣafā et al-Marwa : « La course vous a été prescrite, courez donc. » Cette femme est Ḥabība bint Abī Tajzaʾa, nommée expressément dans les deux premières chaînes. D''une mère d''enfants de Shayba ibn ʿUthmān : elle aperçut le Prophète ﷺ courir entre aṣ-Ṣafā et al-Marwa et dire : « On ne traverse le fond de la vallée qu''en courant [le texte porte « al-asadā », lire : illā shaddan]. » An-Nasāʾī l''a rapporté.'
+      en: 'Ahmad also reports, with his chain, from Habiba bint Abi Tajza''a: I saw the Prophet ﷺ going between as-Safa and al-Marwa. The people were in front of him, and he was behind them, and he was running, so that I saw his knees from the force of the running and his waist cloth turning on him. He was saying: "Run, for Allah has prescribed the running for you." Ahmad alone reported it. Ahmad also reported it, with his chain, from Safiyya bint Shayba: a woman informed her that she had heard the Prophet ﷺ say, between as-Safa and al-Marwa: "The running has been prescribed for you, so run." This woman is Habiba bint Abi Tajza''a, who is expressly named in the first two chains. From a mother of children of Shayba ibn ''Uthman: she caught sight of the Prophet ﷺ running between as-Safa and al-Marwa and saying: "The bed of the valley is not crossed except at a run [the text has "al-asada", read: illa shaddan]." An-Nasa''i reported it.'
+      id: 'Ahmad juga meriwayatkan, dengan sanadnya, dari Habibah binti Abi Tajza''ah: aku melihat Nabi ﷺ berjalan antara Shafa dan Marwah. Orang-orang berada di depannya, sedang beliau di belakang mereka, dan beliau berlari hingga aku melihat kedua lututnya karena kencangnya lari dan kainnya berputar padanya. Beliau bersabda: "Bersailah, karena Allah telah mewajibkan sai atas kalian." Ahmad sendirian meriwayatkannya. Ahmad juga meriwayatkannya, dengan sanadnya, dari Shafiyyah binti Syaibah: seorang perempuan memberitahunya bahwa ia mendengar Nabi ﷺ bersabda antara Shafa dan Marwah: "Telah diwajibkan sai atas kalian, maka bersailah." Perempuan ini adalah Habibah binti Abi Tajza''ah, yang disebut dengan jelas dalam dua sanad pertama. Dari seorang ummu walad Syaibah bin ''Utsman: ia melihat Nabi ﷺ berlari antara Shafa dan Marwah sambil bersabda: "Dasar lembah tidak dilintasi kecuali dengan berlari [teks memuat "al-asada", baca: illa syaddan]." An-Nasa''i meriwayatkannya.'
+  - kind: text
+    folded: false
+    page: 160
+    quran_refs: []
+    text_ar: 'والمراد بالسعي ها هنا هو الذهاب من الصفا الى والمروة ومنها اليها وليس المراد بالسعي هاهنا الهرولة والاسراع فإن الله لم يكتبه علينا حتما بل لو مشى الإنسان على هينة في السبع الطوافات بينهما ولم يرمل في المسيل أجزأه ذلك عند جماعة العلماء لا نعرف بينهم اختلافا في ذلك. وقد نقله الترمذي رحمه الله عن أهل العلم. ثم قال ثنا يوسف بن عيسى ثنا ابن فضيل عن عطاء بن السائب عن كثير بن جهمان قال رأيت ابن عمر يمشى في المسعى فقلت أتمشي في السعي بين الصفا والمروة فقال لئن سعيت فقد رأيت رسول الله ﷺ يسعى ولئن مشيت لقد رأيت رسول الله ﷺ يمشى وأنا شيخ كبير. ثم قال: هذا حديث حسن صحيح.'
+    text:
+      fr: 'Par « course » (saʿy), il faut entendre ici le fait d''aller d''aṣ-Ṣafā à al-Marwa et de celle-ci à celle-là. Il ne s''agit pas ici de trotter ni de se hâter, car Allah ne nous l''a pas prescrit comme une obligation. Si même un homme marchait doucement pendant les sept parcours entre les deux, sans trotter dans le lit du torrent, cela lui suffirait, selon l''ensemble des savants ; nous ne connaissons pas de divergence entre eux là-dessus. At-Tirmidhī, qu''Allah lui fasse miséricorde, l''a transmis des gens de science. Puis il rapporte, avec sa chaîne, de Kathīr ibn Jumhān : je vis Ibn ʿUmar marcher sur le lieu de la course. Je dis : « Marches-tu, dans la course entre aṣ-Ṣafā et al-Marwa ? » Il dit : « Si je cours, j''ai vu le Messager d''Allah ﷺ courir ; et si je marche, j''ai vu le Messager d''Allah ﷺ marcher. Et je suis un vieil homme âgé. » Puis il dit : c''est un hadith bon et authentique.'
+      en: 'What is meant here by "running" (sa''y) is going from as-Safa to al-Marwa and from the latter to the former. What is meant here is not trotting or hurrying, for Allah has not prescribed that to us as an obligation. Indeed, if a person walked gently in the seven courses between the two and did not trot in the bed of the torrent, that would be enough for him in the view of the body of scholars; we know of no disagreement among them about it. At-Tirmidhi, may Allah have mercy on him, transmitted it from the people of knowledge. Then he reports, with his chain, from Kathir ibn Jumhan: I saw Ibn ''Umar walking in the place of the running. I said: "Do you walk, in the running between as-Safa and al-Marwa?" He said: "If I run, I have seen the Messenger of Allah ﷺ run; and if I walk, I have seen the Messenger of Allah ﷺ walk. And I am an old man." Then he said: this is a good and authentic hadith.'
+      id: 'Yang dimaksud dengan sai di sini adalah pergi dari Shafa ke Marwah dan dari sana kembali ke sini. Yang dimaksud dengan sai di sini bukanlah berlari kecil dan bergegas, karena Allah tidak mewajibkannya atas kita secara mutlak. Bahkan seandainya seseorang berjalan perlahan dalam tujuh putaran di antara keduanya dan tidak berlari kecil di dasar lembah, itu mencukupinya menurut jamaah ulama; kami tidak mengetahui perbedaan di antara mereka tentang itu. At-Tirmidzi, semoga Allah merahmatinya, menukilnya dari para ahli ilmu. Kemudian ia meriwayatkan, dengan sanadnya, dari Katsir bin Jumhan: aku melihat Ibnu ''Umar berjalan di tempat sai. Aku berkata: "Apakah engkau berjalan dalam sai antara Shafa dan Marwah?" Ia berkata: "Jika aku berlari, sungguh aku telah melihat Rasulullah ﷺ berlari; dan jika aku berjalan, sungguh aku telah melihat Rasulullah ﷺ berjalan. Dan aku seorang yang sudah tua renta." Kemudian ia berkata: ini hadis hasan sahih.'
+  - kind: chain
+    folded: true
+    page: 160
+    quran_refs: []
+    text_ar: 'وقد روى سعيد ابن جبير عن ابن عباس نحو هذا. وقد رواه أبو داود والنسائي وابن ماجة من حديث عطاء بن السائب عن كثير بن جهمان السلمي الكوفي عن ابن عمر فقول ابن عمر إنه شاهد الحالين منه ﷺ يحتمل شيئين أحدهما أنه رآه يسعى في وقت ماشيا لم يمزجه برمل فيه بالكلية، والثاني أنه رآه يسعى في بعض الطريق ويمشى في بعضه، وهذا له قوة لأنه قد روى البخاري ومسلم من حديث عبيد الله بن عمر العمرى عن نافع عن ابن عمر أن رسول الله ﷺ كان يسعى بطن المسيل إذا طاف بين الصفا والمروة. وتقدم في حديث جابر أنه عليه السلام: نزل من الصفا فلما انصبت قدماه في الوادي رمل حتى إذا صعد مشى حتى أتى المروة'
+    text:
+      fr: Saʿīd ibn Jubayr a rapporté d'Ibn ʿAbbās quelque chose de semblable. Abū Dāwūd, an-Nasāʾī et Ibn Māja l'ont rapporté, avec leur chaîne, d'Ibn ʿUmar. La parole d'Ibn ʿUmar, qu'il a vu de lui ﷺ les deux états, peut s'entendre de deux façons. La première est qu'il l'a vu faire la course, une fois, en marchant, sans y mêler aucun trot. La seconde est qu'il l'a vu courir sur une partie du chemin et marcher sur une autre. Cette lecture a de la force, car al-Bukhārī et Muslim rapportent, avec leur chaîne, d'Ibn ʿUmar, que le Messager d'Allah ﷺ courait au fond du lit du torrent quand il allait entre aṣ-Ṣafā et al-Marwa. Il a précédé, dans le hadith de Jābir, qu'il descendit, sur lui la paix, d'aṣ-Ṣafā ; quand ses pieds s'engagèrent dans la vallée, il trotta, et quand il remonta, il marcha, jusqu'à arriver à al-Marwa.
+      en: Sa'id ibn Jubayr reported from Ibn 'Abbas something like this. Abu Dawud, an-Nasa'i and Ibn Maja reported it, with their chain, from Ibn 'Umar. The words of Ibn 'Umar, that he witnessed both states from him ﷺ, may mean two things. The first is that he saw him making the running at one time by walking, without mixing any trotting in it at all. The second is that he saw him running over part of the way and walking over part of it. This has strength, for al-Bukhari and Muslim report, with their chain, from Ibn 'Umar, that the Messenger of Allah ﷺ used to run in the bed of the torrent when he went between as-Safa and al-Marwa. It came before in the hadith of Jabir that he came down, peace be upon him, from as-Safa; when his feet went down into the valley he trotted, and when he climbed he walked, until he came to al-Marwa.
+      id: Sa'id bin Jubair meriwayatkan dari Ibnu 'Abbas yang serupa dengan ini. Abu Dawud, an-Nasa'i dan Ibnu Majah meriwayatkannya, dengan sanad mereka, dari Ibnu 'Umar. Perkataan Ibnu 'Umar bahwa ia menyaksikan kedua keadaan dari beliau ﷺ mengandung dua kemungkinan. Pertama, ia melihat beliau pada suatu waktu bersai dengan berjalan, tanpa mencampurinya dengan lari kecil sama sekali. Kedua, ia melihat beliau berlari di sebagian jalan dan berjalan di sebagiannya. Ini memiliki kekuatan, karena al-Bukhari dan Muslim meriwayatkan, dengan sanad mereka, dari Ibnu 'Umar, bahwa Rasulullah ﷺ berlari di dasar aliran lembah apabila bersai antara Shafa dan Marwah. Telah lalu dalam hadis Jabir bahwa beliau 'alaihissalam turun dari Shafa; ketika kedua kakinya memasuki dasar lembah, beliau berlari kecil, dan ketika menanjak beliau berjalan, hingga tiba di Marwah.
+  - kind: text
+    folded: false
+    page: 161
+    quran_refs: []
+    text_ar: 'وهذا هو الّذي تستحبه العلماء قاطبة أن الساعي بين الصفا والمروة - وتقدم في حديث جابر - يستحب له أن يرمل في بطن الوادي في كل طوافه في بطن المسيل الّذي بينهما وحددوا ذلك بما بين الأميال الخضر فواحد مفرد من ناحية الصفا مما يلي المسجد واثنان مجتمعان من ناحية المروة مما يلي المسجد أيضا. وقال بعض العلماء ما بين هذه الأميال اليوم أوسع من بطن المسيل الّذي رمل فيه رسول الله ﷺ فالله اعلم:'
+    text:
+      fr: 'C''est ce que recommandent tous les savants : à celui qui fait la course entre aṣ-Ṣafā et al-Marwa – et cela a précédé dans le hadith de Jābir –, il est recommandé de trotter au fond de la vallée à chaque parcours, dans le lit du torrent qui est entre les deux. Ils l''ont délimité par ce qui est entre les bornes vertes : une, isolée, du côté d''aṣ-Ṣafā, près de la mosquée, et deux, réunies, du côté d''al-Marwa, près de la mosquée aussi. Certains savants ont dit : l''espace entre ces bornes est aujourd''hui plus large que le lit du torrent où trotta le Messager d''Allah ﷺ, et Allah sait mieux.'
+      en: 'This is what all the scholars recommend: for the one who runs between as-Safa and al-Marwa – and it came before in the hadith of Jabir –, it is recommended to trot in the bed of the valley in every course, in the bed of the torrent that lies between the two. They have marked it out by what lies between the green posts: one, on its own, on the side of as-Safa, next to the mosque, and two, together, on the side of al-Marwa, next to the mosque as well. Some scholars have said: the space between these posts today is wider than the bed of the torrent in which the Messenger of Allah ﷺ trotted, and Allah knows best.'
+      id: 'Inilah yang dianjurkan oleh seluruh ulama: bagi orang yang bersai antara Shafa dan Marwah – dan telah lalu dalam hadis Jabir –, dianjurkan berlari kecil di dasar lembah pada setiap putarannya, di dasar aliran yang ada di antara keduanya. Mereka membatasinya dengan apa yang ada di antara tiang-tiang hijau: satu yang tunggal di sisi Shafa yang berdekatan dengan masjid, dan dua yang berdampingan di sisi Marwah yang juga berdekatan dengan masjid. Sebagian ulama berkata: jarak antara tiang-tiang ini pada hari ini lebih lebar daripada dasar aliran tempat Rasulullah ﷺ berlari kecil, dan Allah lebih mengetahui.'
+  - kind: discussion
+    folded: true
+    page: 161
+    quran_refs: []
+    text_ar: 'وأما قول محمد بن حزم في الكتاب الّذي جمعه في حجة الوداع ثم خرج عليه السلام إلى الصفا فقرأ إن الصفا والمروة من شعائر الله، أبدأ بما بدأ الله به فطاف بين الصفا والمروة أيضا سبعا راكبا على بعير يخب ثلاثا ويمشى أربعا فإنه لم يتابع على هذا القول ولم يتفوه به أحد قبله من أنه عليه السلام خب ثلاثة أشواط بين الصفا والمروة ومشى أربعا ثم مع هذا الغلط الفاحش لم يذكر عليه دليلا بالكلية بل لما انتهى إلى موضع الاستدلال عليه قال ولم نجد عدد الرمل بين الصفا والمروة منصوصا ولكنه متفق عليه هذا لفظه. فان أراد بأن الرمل في الثلاث التطوافات الأول على ما ذكر متفق عليه فليس بصحيح بل لم يقله أحد، وان أراد أن الرمل في الثلاث الأول في الجملة متفق عليه فلا يجدي له شيئا ولا يحصل له شيئا مقصودا، فإنهم كما اتفقوا على الرمل في الثلاث الأول في بعضها على ما ذكرناه كذلك اتفقوا على استحبابه في الأربع الأخر أيضا. فتخصيص ابن حزم الثلاث الأول باستحباب الرمل فيها مخالف لما ذكره العلماء والله اعلم. وأما قول ابن حزم انه عليه السلام كان راكبا بين الصفا والمروة فقد تقدم عن ابن عمر أن رسول الله ﷺ كان يسعى بطن المسيل أخرجاه وللترمذي عنه إن أسعى فقد رأيت رسول الله يسعى وإن مشيت فقد رأيت رسول الله يمشى. وقال جابر: فلما انصبت قدماه في الوادي رمل حتى إذا صعد مشى رواه مسلم. وقالت حبيبة بنت أبى مجزأة يسعى يدور به إزاره من شدة السعي رواه احمد. وفي صحيح مسلم عن جابر كما تقدم أنه رقى على الصفا حتى رأى البيت. وكذلك على المروة. وقد قدمنا من حديث محمد بن إسحاق عن أبى جعفر الباقر عن جابر أن رسول الله ﷺ أناخ بعيره على باب المسجد يعنى حتى طاف ثم لم يذكر أنه ركبه حال ما خرج الى الصفا'
+    text:
+      fr: 'Quant à la parole de Muḥammad ibn Ḥazm, dans le livre qu''il a composé sur le hajj d''adieu : « Puis il sortit, sur lui la paix, vers aṣ-Ṣafā et récita : “Aṣ-Ṣafā et al-Marwa sont parmi les symboles d''Allah ; je commence par ce par quoi Allah a commencé” ; et il fit aussi le parcours entre aṣ-Ṣafā et al-Marwa sept fois, monté sur un chameau, trottant trois [fois] et marchant quatre [fois] », nul ne l''a suivi dans cette parole, et nul ne l''a prononcée avant lui : qu''il ait trotté, sur lui la paix, trois parcours entre aṣ-Ṣafā et al-Marwa et marché quatre. De plus, avec cette erreur énorme, il n''en a mentionné aucune preuve ; bien plus, quand il est arrivé à l''endroit où il devait en donner la preuve, il a dit : « Nous n''avons pas trouvé le nombre des trots entre aṣ-Ṣafā et al-Marwa énoncé dans un texte, mais on s''accorde là-dessus. » Tels sont ses mots. S''il veut dire que le trot, dans les trois premiers parcours, comme il l''a mentionné, fait l''objet d''un accord, ce n''est pas juste : au contraire, nul ne l''a dit. Et s''il veut dire que le trot, dans les trois premiers dans l''ensemble, fait l''objet d''un accord, cela ne lui sert à rien et ne lui fait rien obtenir de ce qu''il cherche ; car, de même qu''ils s''accordent sur le trot dans une partie des trois premiers, comme nous l''avons mentionné, ils s''accordent aussi pour le recommander dans les quatre autres. Qu''Ibn Ḥazm réserve donc aux trois premiers la recommandation du trot est contraire à ce qu''ont mentionné les savants, et Allah sait mieux.
+
+
+        Quant à la parole d''Ibn Ḥazm, qu''il fut monté, sur lui la paix, entre aṣ-Ṣafā et al-Marwa, il a précédé, d''Ibn ʿUmar, que le Messager d''Allah ﷺ courait au fond du lit du torrent ; tous deux l''ont cité. Et at-Tirmidhī, de lui : si je cours, c''est que j''ai vu le Messager d''Allah courir ; et si je marche, c''est que j''ai vu le Messager d''Allah marcher. Jābir dit : quand ses pieds descendirent dans la vallée, il trotta, et quand il remonta, il marcha ; Muslim l''a rapporté. Ḥabība bint Abī Mujzāʾa [lire : Tajrāt] dit : il courait, son pagne tournant autour de lui, tant sa course était forte ; Aḥmad l''a rapporté. Et dans le Ṣaḥīḥ de Muslim, de Jābir, comme il a précédé, il monta sur aṣ-Ṣafā jusqu''à voir la Maison, et de même sur al-Marwa. Nous avons cité, du hadith de Muḥammad ibn Isḥāq, d''Abū Jaʿfar al-Bāqir, de Jābir, que le Messager d''Allah ﷺ fit agenouiller son chameau à la porte de la mosquée, c''est-à-dire jusqu''à ce qu''il eût fait le tour ; puis il n''a pas mentionné qu''il le montât quand il sortit vers aṣ-Ṣafā.'
+      en: 'As for the words of Muhammad ibn Hazm, in the book he composed on the farewell hajj: "Then he went out, peace be upon him, to as-Safa and recited: ''As-Safa and al-Marwa are among the symbols of Allah; I begin with what Allah began with''; and he also went between as-Safa and al-Marwa seven times, riding on a camel, trotting three and walking four," no one has followed him in these words, and no one uttered them before him: that he trotted, peace be upon him, three courses between as-Safa and al-Marwa and walked four. Moreover, with this gross error, he mentioned no evidence for it at all; rather, when he came to the place for giving evidence for it, he said: "We have not found the number of the trottings between as-Safa and al-Marwa set down in a text, but it is agreed upon." These are his words. If he means that the trotting in the first three goings, as he mentioned, is agreed upon, that is not right: rather, no one has said it. And if he means that the trotting in the first three on the whole is agreed upon, it avails him nothing and gains him nothing of what is sought; for just as they agree on the trotting in part of the first three, as we have mentioned, so too they agree in recommending it in the other four. So Ibn Hazm''s restricting the recommendation of trotting to the first three is contrary to what the scholars have mentioned, and Allah knows best.
+
+
+        As for the words of Ibn Hazm, that he was riding, peace be upon him, between as-Safa and al-Marwa, it has gone before, from Ibn ''Umar, that the Messenger of Allah ﷺ used to run in the bottom of the torrent bed; both cited it. And at-Tirmidhi, from him: if I run, I have seen the Messenger of Allah run; and if I walk, I have seen the Messenger of Allah walk. Jabir said: when his feet came down into the valley he trotted, and when he went up he walked; Muslim reported it. Habiba bint Abi Mujza''a [read: Tajrat] said: he was running, his waist cloth swinging round him from the force of the running; Ahmad reported it. And in the Sahih of Muslim, from Jabir, as has gone before, he climbed as-Safa until he saw the House, and likewise al-Marwa. We have cited, from the hadith of Muhammad ibn Ishaq, from Abu Ja''far al-Baqir, from Jabir, that the Messenger of Allah ﷺ made his camel kneel at the door of the mosque, meaning until he had gone round; then he did not mention that he mounted it when he went out to as-Safa.'
+      id: 'Adapun ucapan Muhammad bin Hazm dalam kitab yang dihimpunnya tentang haji wada'': "Kemudian beliau ''alaihissalam keluar ke Shafa dan membaca: ''Sesungguhnya Shafa dan Marwah termasuk syiar-syiar Allah; aku memulai dengan apa yang Allah mulai dengannya''; lalu beliau juga berkeliling antara Shafa dan Marwah tujuh kali dengan berkendara di atas unta, berlari kecil tiga dan berjalan empat," maka tidak ada yang mengikutinya dalam ucapan ini, dan tidak seorang pun mengucapkannya sebelum dia: bahwa beliau ''alaihissalam berlari kecil tiga kali lintasan antara Shafa dan Marwah dan berjalan empat. Lagi pula, dengan kesalahan yang keterlaluan ini, ia tidak menyebutkan dalil atasnya sama sekali; bahkan ketika sampai pada tempat mendalilinya ia berkata: "Kami tidak mendapati jumlah lari kecil antara Shafa dan Marwah dinyatakan dalam nas, tetapi itu disepakati." Ini lafaznya. Jika yang ia maksud bahwa lari kecil dalam tiga lintasan pertama, sebagaimana ia sebutkan, disepakati, maka itu tidak benar; bahkan tidak seorang pun mengatakannya. Dan jika yang ia maksud bahwa lari kecil dalam tiga yang pertama secara keseluruhan disepakati, maka itu tidak berguna baginya sedikit pun dan tidak menghasilkan baginya apa yang dimaksud; karena sebagaimana mereka sepakat atas lari kecil pada sebagian dari tiga yang pertama, seperti yang telah kami sebutkan, demikian pula mereka sepakat menganjurkannya pada empat yang lain. Maka pengkhususan Ibnu Hazm atas tiga yang pertama dengan anjuran lari kecil bertentangan dengan apa yang disebutkan para ulama, dan Allah lebih mengetahui.
+
+
+        Adapun ucapan Ibnu Hazm bahwa beliau ''alaihissalam berkendara antara Shafa dan Marwah, telah lalu dari Ibnu ''Umar bahwa Rasulullah ﷺ berlari di dasar aliran air; keduanya mengeluarkannya. Dan pada at-Tirmidzi darinya: jika aku berlari, sungguh aku telah melihat Rasulullah berlari; dan jika aku berjalan, sungguh aku telah melihat Rasulullah berjalan. Jabir berkata: ketika kedua kakinya turun di lembah beliau berlari kecil, hingga ketika naik beliau berjalan; Muslim meriwayatkannya. Habibah binti Abi Mujza''ah [baca: Tajrat] berkata: beliau berlari, kainnya berputar pada beliau karena kerasnya lari; Ahmad meriwayatkannya. Dan dalam Shahih Muslim dari Jabir, sebagaimana telah lalu, beliau naik ke Shafa hingga melihat Baitullah, dan demikian pula di Marwah. Kami telah membawakan dari hadis Muhammad bin Ishaq, dari Abu Ja''far al-Baqir, dari Jabir, bahwa Rasulullah ﷺ menderumkan untanya di pintu masjid, yaitu hingga beliau tawaf; kemudian ia tidak menyebutkan bahwa beliau menaikinya ketika keluar ke Shafa.'
+  quiz:
+  - block: 1
+    question:
+      ar: 'من روت أن النبي ﷺ قال: إن الله كتب عليكم السعي؟'
+      fr: Qui rapporte la parole « Allah vous a prescrit la course » ?
+      en: Who reports the words "Allah has prescribed the running for you"?
+      id: Siapa yang meriwayatkan sabda "Allah telah mewajibkan sai atas kalian"?
+    options:
+      ar:
+      - حبيبة بنت أبى تجزأة
+      - حفصة
+      - أسماء
+      - فاطمة
+      fr:
+      - Ḥabība bint Abī Tajzaʾa
+      - Ḥafṣa
+      - Asmāʾ
+      - Fāṭima
+      en:
+      - Habiba bint Abi Tajza'a
+      - Hafsa
+      - Asma'
+      - Fatima
+      id:
+      - Habibah binti Abi Tajza'ah
+      - Hafshah
+      - Asma'
+      - Fathimah
+  - block: 3
+    question:
+      ar: ما حكم من مشى ولم يرمل في المسيل؟
+      fr: Qu'en est-il de celui qui marche sans trotter dans le lit du torrent ?
+      en: What of the one who walks without trotting in the bed of the torrent?
+      id: Bagaimana orang yang berjalan tanpa berlari kecil di dasar lembah?
+    options:
+      ar:
+      - يجزئه ذلك
+      - عليه بدنة
+      - بطل حجه
+      - يعيد السعي
+      fr:
+      - Cela lui suffit
+      - Il doit offrir une chamelle
+      - Son hajj est nul
+      - Il refait la course
+      en:
+      - It is enough for him
+      - He owes a camel
+      - His hajj is void
+      - He repeats the running
+      id:
+      - Itu mencukupinya
+      - Ia wajib menyembelih unta
+      - Hajinya batal
+      - Ia mengulangi sai
+  - block: 5
+    question:
+      ar: بم حدد العلماء موضع الرمل بين الصفا والمروة؟
+      fr: Par quoi les savants ont-ils délimité l'endroit où l'on trotte ?
+      en: By what did the scholars mark out the place for trotting?
+      id: Dengan apa para ulama membatasi tempat berlari kecil?
+    options:
+      ar:
+      - بالأميال الخضر
+      - بخيط أبيض
+      - بباب المسجد
+      - بشجرة
+      fr:
+      - Par les bornes vertes
+      - Par un fil blanc
+      - Par la porte de la mosquée
+      - Par un arbre
+      en:
+      - By the green posts
+      - By a white thread
+      - By the gate of the mosque
+      - By a tree
+      id:
+      - Dengan tiang-tiang hijau
+      - Dengan benang putih
+      - Dengan pintu masjid
+      - Dengan sebuah pohon
+- id: tawaf.06
+  title:
+    ar: ركب حين كثر الناس
+    fr: Quand la foule se pressa
+    en: When the crowd pressed in
+    id: Ketika orang-orang berdesakan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 161
+    quran_refs: []
+    text_ar: وهذا كله مما يقتضي أنه عليه السلام سعى بين الصفا والمروة ماشيا ولكن قال مسلم ثنا عبد بن حميد ثنا محمد - يعنى ابن بكر - انا ابن جريج أخبرنى أبو الزبير أنه سمع جابر بن عبد الله يقول طاف النبي ﷺ في حجة الوداع على راحلته بالبيت وبين الصفا والمروة على بعير ليراه الناس وليشرف وليسألوه فان الناس غشوه، ولم يطف النبي ﷺ ولا أصحابه بين الصفا والمروة الا طوافا واحدا.
+    text:
+      fr: 'Tout cela implique qu''il fit, sur lui la paix, la course entre aṣ-Ṣafā et al-Marwa à pied. Mais Muslim rapporte, avec sa chaîne, de Jābir ibn ʿAbd Allāh : le Prophète ﷺ fit, au hajj d''adieu, le tour de la Maison sur sa monture, et alla entre aṣ-Ṣafā et al-Marwa sur un chameau, pour que les gens le voient, pour qu''il les domine du regard et pour qu''ils l''interrogent, car les gens se pressaient autour de lui. Et le Prophète ﷺ et ses Compagnons ne firent entre aṣ-Ṣafā et al-Marwa qu''un seul parcours.'
+      en: 'All this implies that he made the running, peace be upon him, between as-Safa and al-Marwa on foot. But Muslim reports, with his chain, from Jabir ibn ''Abd Allah: the Prophet ﷺ went round the House at the farewell hajj on his mount, and between as-Safa and al-Marwa on a camel, so that the people should see him, and he should overlook them, and they should ask him, for the people were thronging him. And the Prophet ﷺ and his Companions made only a single course between as-Safa and al-Marwa.'
+      id: 'Semua ini menunjukkan bahwa beliau ''alaihissalam bersai antara Shafa dan Marwah dengan berjalan kaki. Tetapi Muslim meriwayatkan, dengan sanadnya, dari Jabir bin ''Abdullah: pada haji wada'' Nabi ﷺ tawaf di Baitullah di atas tunggangannya, dan antara Shafa dan Marwah di atas unta, agar orang-orang melihatnya, agar beliau dapat memandang mereka dari atas dan agar mereka bertanya kepadanya, karena orang-orang mengerumuninya. Dan Nabi ﷺ serta para sahabatnya tidak bersai antara Shafa dan Marwah kecuali satu kali sai.'
+  - kind: chain
+    folded: true
+    page: 162
+    quran_refs: []
+    text_ar: 'ورواه مسلم أيضا عن أبى بكر بن أبى شيبة عن على بن مسهر وعن على بن خشرم عن عيسى بن يونس وعن محمد بن حاتم عن يحيى بن سعيد كلهم عن ابن جريج به وليس في بعضها وبين الصفا والمروة. وقد رواه أبو داود عن احمد بن حنبل عن يحيى بن سعيد القطان عن ابن جريج أخبرنى أبو الزبير أنه سمع جابر بن عبد الله يقول: طاف النبي ﷺ في حجة الوداع على راحلته بالبيت وبين الصفا والمروة. ورواه النسائي عن الفلاس عن يحيى، وعن عمران بن يزيد عن سعيد بن إسحاق كلاهما عن ابن جريج به. فهذا محفوظ من حديث ابن جريج وهو مشكل جدا لأن. بقية الروايات عن جابر وغيره تدل على أنه عليه السلام كان ماشيا بين الصفا والمروة، وقد تكون رواية أبى الزبير عن جابر وغيره تدل على أنه عليه السلام كان ماشيا بين الصفا والمروة، وقد تكون رواية أبى الزبير عن جابر لهذه الزيادة وهي قوله وبين الصفا والمروة مقحمة أو مدرجة ممن بعد الصجابى والله اعلم. أو أنه عليه السلام طاف بين الصفا والمروة بعض الطوفان على قدميه وشوهد منه ما ذكر فلما ازدحم الناس عليه وكثروا ركب كما يدل عليه حديث ابن عباس الآتي قريبا وقد سلم ابن حزم أن طوافه الأول بالبيت كان ماشيا وحمل ركوبه في الطواف على ما بعد ذلك وادعى أنه كان راكبا في السعي بين الصفا والمروة قال: لأنه لم يطف بينهما الامرة واحدة ثم تأول قول جابر حتى إذا انصبت قدماه في الوادي رمل بأنه لم يصدق ذلك وان كان راكبا فإنه إذا انصب بعيره فقد انصب كله وانصبت قدماه مع سائر جسده. قال وكذلك ذكر الرمل يعنى به رمل الدابة براكبها وهذا التأويل بعيد جدا والله اعلم.'
+    text:
+      fr: 'Muslim l''a aussi rapporté d''Abū Bakr ibn Abī Shayba, de ʿAlī ibn Mus''hir ; de ʿAlī ibn Khashram, de ʿĪsā ibn Yūnus ; et de Muḥammad ibn Ḥātim, de Yaḥyā ibn Saʿīd ; tous d''Ibn Jurayj. Il n''y a pas, dans certaines de ces versions : « et entre aṣ-Ṣafā et al-Marwa ». Abū Dāwūd l''a rapporté d''Aḥmad ibn Ḥanbal, de Yaḥyā ibn Saʿīd al-Qaṭṭān, d''Ibn Jurayj : Abū az-Zubayr m''informa qu''il entendit Jābir ibn ʿAbd Allāh dire : le Prophète ﷺ fit le tour de la Maison, au hajj d''adieu, sur sa monture, et [le parcours] entre aṣ-Ṣafā et al-Marwa. An-Nasāʾī l''a rapporté d''al-Fallās, de Yaḥyā ; et de ʿImrān ibn Yazīd, de Saʿīd ibn Isḥāq [lire : Shuʿayb ibn Isḥāq], tous deux d''Ibn Jurayj. Cela est donc bien retenu du hadith d''Ibn Jurayj, et cela fait grande difficulté, car les autres versions de Jābir et d''autres indiquent qu''il était à pied, sur lui la paix, entre aṣ-Ṣafā et al-Marwa. Il se peut que la version d''Abū az-Zubayr, de Jābir [passage répété par erreur dans le texte : « et d''autres indiquent qu''il était à pied, sur lui la paix, entre aṣ-Ṣafā et al-Marwa. Il se peut que la version d''Abū az-Zubayr, de Jābir »], avec cet ajout, qui est sa parole « et entre aṣ-Ṣafā et al-Marwa », soit une insertion ou un ajout de quelqu''un venu après le Compagnon, et Allah sait mieux. Ou bien il fit, sur lui la paix, une partie du parcours entre aṣ-Ṣafā et al-Marwa sur ses pieds, et l''on vit de lui ce qui a été mentionné ; puis, quand les gens se pressèrent vers lui et furent nombreux, il monta, comme l''indique le hadith d''Ibn ʿAbbās qui va venir. Ibn Ḥazm a concédé que son premier tour de la Maison fut à pied, et il a rapporté sa montée, dans le tour, à ce qui est après cela. Il a prétendu qu''il était monté dans la course entre aṣ-Ṣafā et al-Marwa ; il dit : car il n''a fait le parcours entre elles qu''une seule fois. Puis il a interprété la parole de Jābir, « et quand ses pieds descendirent dans la vallée, il trotta », en disant que cela est vrai même s''il était monté : car si son chameau descend, il descend tout entier, et ses pieds descendent avec le reste de son corps. Il dit : de même pour la mention du trot : il veut dire le trot de la bête avec son cavalier. Cette interprétation est très lointaine, et Allah sait mieux.'
+      en: 'Muslim also reported it from Abu Bakr ibn Abi Shayba, from ''Ali ibn Mus''hir; from ''Ali ibn Khashram, from ''Isa ibn Yunus; and from Muhammad ibn Hatim, from Yahya ibn Sa''id; all of them from Ibn Jurayj. There is not in some of them: "and between as-Safa and al-Marwa". Abu Dawud reported it from Ahmad ibn Hanbal, from Yahya ibn Sa''id al-Qattan, from Ibn Jurayj: Abu az-Zubayr informed me that he heard Jabir ibn ''Abd Allah say: the Prophet ﷺ went round the House, at the farewell hajj, on his mount, and between as-Safa and al-Marwa. An-Nasa''i reported it from al-Fallas, from Yahya; and from ''Imran ibn Yazid, from Sa''id ibn Ishaq [read: Shu''ayb ibn Ishaq], both from Ibn Jurayj. So this is well preserved from the hadith of Ibn Jurayj, and it raises a great difficulty, for the other versions from Jabir and others indicate that he was on foot, peace be upon him, between as-Safa and al-Marwa. It may be that the version of Abu az-Zubayr, from Jabir [passage repeated by mistake in the text: "and others indicate that he was on foot, peace be upon him, between as-Safa and al-Marwa. It may be that the version of Abu az-Zubayr, from Jabir"], with this addition, which is his words "and between as-Safa and al-Marwa", is an insertion or an addition by someone after the Companion, and Allah knows best. Or he made, peace be upon him, part of the going between as-Safa and al-Marwa on his feet, and there was seen of him what has been mentioned; then, when people crowded upon him and were many, he rode, as is indicated by the hadith of Ibn ''Abbas that will come shortly. Ibn Hazm granted that his first going round of the House was on foot, and he referred his riding, in the going round, to what came after that. He claimed that he was riding in the running between as-Safa and al-Marwa; he said: for he went between them only once. Then he interpreted the words of Jabir, "and when his feet came down into the valley he trotted," by saying that this is true even if he was riding: for if his camel comes down, he comes down entirely, and his feet come down with the rest of his body. He said: likewise the mention of the trotting: he means by it the trotting of the beast with its rider. This interpretation is very far-fetched, and Allah knows best.'
+      id: 'Muslim juga meriwayatkannya dari Abu Bakar bin Abi Syaibah, dari ''Ali bin Mus-hir; dari ''Ali bin Khasyram, dari ''Isa bin Yunus; dan dari Muhammad bin Hatim, dari Yahya bin Sa''id; semuanya dari Ibnu Juraij. Dalam sebagiannya tidak ada "dan antara Shafa dan Marwah". Abu Dawud telah meriwayatkannya dari Ahmad bin Hanbal, dari Yahya bin Sa''id al-Qaththan, dari Ibnu Juraij: Abuz Zubair mengabarkan kepadaku bahwa ia mendengar Jabir bin ''Abdullah berkata: Nabi ﷺ pada haji wada'' tawaf di atas tunggangannya di Baitullah dan antara Shafa dan Marwah. An-Nasa''i meriwayatkannya dari al-Fallas, dari Yahya; dan dari ''Imran bin Yazid, dari Sa''id bin Ishaq [baca: Syu''aib bin Ishaq], keduanya dari Ibnu Juraij. Maka ini terjaga dari hadis Ibnu Juraij, dan ia sangat menimbulkan kesulitan, karena riwayat-riwayat lainnya dari Jabir dan selainnya menunjukkan bahwa beliau ''alaihissalam berjalan kaki antara Shafa dan Marwah. Mungkin riwayat Abuz Zubair dari Jabir [bagian yang terulang karena keliru dalam teks: "dan selainnya menunjukkan bahwa beliau ''alaihissalam berjalan kaki antara Shafa dan Marwah. Mungkin riwayat Abuz Zubair dari Jabir"] dengan tambahan ini, yaitu ucapannya "dan antara Shafa dan Marwah", disisipkan atau ditambahkan oleh orang sesudah sahabat, dan Allah lebih mengetahui. Atau beliau ''alaihissalam menempuh sebagian lintasan antara Shafa dan Marwah dengan kedua kakinya, dan terlihatlah darinya apa yang disebutkan; kemudian ketika orang-orang berdesakan kepada beliau dan menjadi banyak, beliau berkendara, sebagaimana ditunjukkan hadis Ibnu ''Abbas yang segera datang. Ibnu Hazm telah mengakui bahwa tawaf pertama beliau di Baitullah dengan berjalan kaki, dan ia membawa berkendaranya beliau dalam tawaf pada apa yang sesudah itu. Ia mengklaim bahwa beliau berkendara dalam sai antara Shafa dan Marwah; ia berkata: karena beliau hanya berkeliling di antara keduanya satu kali. Kemudian ia menakwilkan ucapan Jabir "hingga ketika kedua kakinya turun di lembah beliau berlari kecil" bahwa itu benar meskipun beliau berkendara: karena jika untanya turun, maka beliau turun seluruhnya, dan kedua kakinya turun bersama seluruh tubuhnya. Ia berkata: demikian pula penyebutan lari kecil, maksudnya lari kecil hewan dengan penunggangnya. Takwil ini sangat jauh, dan Allah lebih mengetahui.'
+  - kind: text
+    folded: false
+    page: 162
+    quran_refs: []
+    text_ar: 'وقال أبو داود ثنا أبو سلمة موسى ثنا حماد أنبأنا أبو عاصم الغنوي عن أبى الطفيل قال قلت لابن عباس: يزعم قومك أن رسول الله ﷺ قد رمل بالبيت وأن ذلك من سنته قال صدقوا وكذبوا فقلت ما صدقوا وما كذبوا؟ قال صدقوا رمل رسول الله وكذبوا ليس بسنة: ان قريشا قالت زمن الحديبيّة دعوا محمدا وأصحابه حتى يموتوا موت النغف، فلما صالحوه على ان يحجوا من العام المقبل فيقيموا بمكة ثلاثة أيام فقدم رسول الله ﷺ والمشركون من قبل قعيقعان فقال رسول الله لأصحابه ارملوا بالبيت ثلاثا وليس بسنة. قالت: يزعم قومك أن رسول الله طاف بين الصفا والمروة على بعير وأن ذلك سنة قال صدقوا وكذبوا قلت ما صدقوا وما كذبوا قال صدقوا قد طاف رسول الله ﷺ بين الصفا والمروة على بعير، وكذبوا ليست بسنة، كان الناس لا يدفعون عن رسول الله ﷺ ولا يصرفون عنه فطاف على بعير ليسمعوا كلامه وليروا مكانه ولا تناله أيديهم هكذا رواه أبو داود'
+    text:
+      fr: 'Abū Dāwūd rapporte, avec sa chaîne, d''Abū aṭ-Ṭufayl : je dis à Ibn ʿAbbās : « Les tiens prétendent que le Messager d''Allah ﷺ trotta autour de la Maison et que cela fait partie de sa sunna. » Il dit : « Ils ont dit vrai et ils ont dit faux. » Je dis : « En quoi ont-ils dit vrai et en quoi ont-ils dit faux ? » Il dit : « Ils ont dit vrai : le Messager d''Allah a trotté. Ils ont dit faux : ce n''est pas une sunna. Quraysh avait dit, au temps d''al-Ḥudaybiya : "Laissez Muḥammad et ses Compagnons, jusqu''à ce qu''ils meurent de la mort des vers !" Quand ils eurent conclu avec lui la paix, à condition qu''ils fassent le hajj l''année suivante et restent à La Mecque trois jours, le Messager d''Allah ﷺ arriva, tandis que les polythéistes étaient du côté de Quʿayqiʿān. Le Messager d''Allah dit à ses Compagnons : "Trottez trois fois autour de la Maison." Et ce n''est pas une sunna. » [Le texte porte « elle dit », lire : je dis] : « Les tiens prétendent que le Messager d''Allah alla entre aṣ-Ṣafā et al-Marwa sur un chameau et que cela est une sunna. » Il dit : « Ils ont dit vrai et ils ont dit faux. » Je dis : « En quoi ont-ils dit vrai et en quoi ont-ils dit faux ? » Il dit : « Ils ont dit vrai : le Messager d''Allah ﷺ est allé entre aṣ-Ṣafā et al-Marwa sur un chameau. Ils ont dit faux : ce n''est pas une sunna. Les gens n''étaient ni repoussés du Messager d''Allah ﷺ ni écartés de lui ; il fit donc le parcours sur un chameau, pour qu''ils entendent ses paroles, qu''ils voient où il était et que leurs mains ne l''atteignent pas. » C''est ainsi que l''a rapporté Abū Dāwūd.'
+      en: 'Abu Dawud reports, with his chain, from Abu at-Tufayl: I said to Ibn ''Abbas: "Your people claim that the Messenger of Allah ﷺ trotted round the House and that this is part of his sunna." He said: "They have told the truth and they have told an untruth." I said: "In what have they told the truth and in what an untruth?" He said: "They have told the truth: the Messenger of Allah trotted. They have told an untruth: it is not a sunna. Quraysh had said, at the time of al-Hudaybiya: ''Leave Muhammad and his Companions, until they die the death of worms!'' When they made peace with him on condition that they make the hajj the next year and stay in Mecca three days, the Messenger of Allah ﷺ arrived while the polytheists were on the side of Qu''ayqi''an. The Messenger of Allah said to his Companions: ''Trot three times round the House.'' And it is not a sunna." [The text has "she said", read: I said]: "Your people claim that the Messenger of Allah went between as-Safa and al-Marwa on a camel and that this is a sunna." He said: "They have told the truth and they have told an untruth." I said: "In what have they told the truth and in what an untruth?" He said: "They have told the truth: the Messenger of Allah ﷺ did go between as-Safa and al-Marwa on a camel. They have told an untruth: it is not a sunna. The people were neither pushed back from the Messenger of Allah ﷺ nor turned away from him; so he made the course on a camel, so that they should hear his words and see where he was, and their hands should not reach him." Thus Abu Dawud reported it.'
+      id: 'Abu Dawud meriwayatkan, dengan sanadnya, dari Abu ath-Thufail: aku berkata kepada Ibnu ''Abbas: "Kaummu menyangka bahwa Rasulullah ﷺ berlari kecil di Baitullah dan bahwa itu termasuk sunahnya." Ia berkata: "Mereka benar dan mereka keliru." Aku berkata: "Dalam hal apa mereka benar dan dalam hal apa mereka keliru?" Ia berkata: "Mereka benar: Rasulullah memang berlari kecil. Mereka keliru: itu bukan sunah. Quraisy berkata pada masa al-Hudaibiyah: ''Biarkan Muhammad dan para sahabatnya hingga mereka mati seperti matinya ulat!'' Ketika mereka berdamai dengannya dengan syarat mereka berhaji pada tahun berikutnya dan tinggal di Makkah tiga hari, Rasulullah ﷺ datang, sedang kaum musyrikin berada di arah Qu''aiqi''an. Rasulullah bersabda kepada para sahabatnya: ''Berlari kecillah di Baitullah tiga kali.'' Dan itu bukan sunah." [Teks memuat "ia (perempuan) berkata", baca: aku berkata]: "Kaummu menyangka bahwa Rasulullah bersai antara Shafa dan Marwah di atas unta dan bahwa itu sunah." Ia berkata: "Mereka benar dan mereka keliru." Aku berkata: "Dalam hal apa mereka benar dan dalam hal apa mereka keliru?" Ia berkata: "Mereka benar: Rasulullah ﷺ memang bersai antara Shafa dan Marwah di atas unta. Mereka keliru: itu bukan sunah. Orang-orang tidak didorong menjauh dari Rasulullah ﷺ dan tidak pula dipalingkan darinya; maka beliau bersai di atas unta agar mereka mendengar perkataannya, melihat tempatnya dan tangan mereka tidak menjangkaunya." Demikianlah Abu Dawud meriwayatkannya.'
+  - kind: text
+    folded: false
+    page: 162
+    quran_refs: []
+    text_ar: 'وقد رواه مسلم عن أبى كامل عن عبد الواحد بن زياد عن الجريريّ عن أبى الطفيل عن ابن عباس فذكر فضل الطواف بالبيت بنحو ما تقدم. ثم قال قلت لابن عباس: أخبرنى عن الطواف بين الصفا والمروة راكبا أسنة هو فإن قومك يزعمون أنه سنة قال صدقوا وكذبوا. قلت: فما قولك صدقوا وكذبوا؟ قال إن رسول الله كثر عليه الناس يقولون هذا محمد هذا محمد! حتى خرج العواتق من البيوت وكان رسول الله لا يضرب الناس بين يديه فلما كثر عليه الناس ركب. قال ابن عباس: والمشي والسعي أفضل. هذا لفظ مسلم وهو يقتضي أنه إنما ركب في أثناء الحال. وبه يحصل الجمع بين الأحاديث والله اعلم.'
+    text:
+      fr: 'Muslim l''a rapporté, avec sa chaîne, d''Abū aṭ-Ṭufayl, d''Ibn ʿAbbās, et il a mentionné le mérite du tour de la Maison, de façon semblable à ce qui a précédé. Puis il dit : je dis à Ibn ʿAbbās : « Informe-moi du parcours entre aṣ-Ṣafā et al-Marwa sur une monture : est-ce une sunna ? Car les tiens prétendent que c''est une sunna. » Il dit : « Ils ont dit vrai et ils ont dit faux. » Je dis : « Que veut dire ta parole : ils ont dit vrai et ils ont dit faux ? » Il dit : « Les gens devinrent nombreux autour du Messager d''Allah, disant : "Voici Muḥammad ! Voici Muḥammad !", au point que les jeunes filles sortirent des maisons. Et le Messager d''Allah ne faisait pas frapper les gens devant lui. Quand les gens furent nombreux autour de lui, il monta. » Ibn ʿAbbās dit : « Marcher et courir est meilleur. » Ce sont les mots de Muslim. Cela implique qu''il ne monta qu''en cours de route, et c''est ainsi que s''accordent les hadiths, et Allah sait mieux.'
+      en: 'Muslim reported it, with his chain, from Abu at-Tufayl, from Ibn ''Abbas, and he mentioned the merit of going round the House in like manner to what came before. Then he said: I said to Ibn ''Abbas: "Inform me about going between as-Safa and al-Marwa riding: is it a sunna? For your people claim that it is a sunna." He said: "They have told the truth and they have told an untruth." I said: "What do your words mean: they have told the truth and they have told an untruth?" He said: "The people became many around the Messenger of Allah, saying: ''This is Muhammad! This is Muhammad!'', so that the young girls came out of the houses. And the Messenger of Allah would not have the people beaten in front of him. When the people became many around him, he rode." Ibn ''Abbas said: "Walking and running is better." These are the words of Muslim. It implies that he rode only in the course of it, and by this the hadiths are brought together, and Allah knows best.'
+      id: 'Muslim meriwayatkannya, dengan sanadnya, dari Abu ath-Thufail, dari Ibnu ''Abbas, dan ia menyebutkan keutamaan tawaf di Baitullah serupa dengan yang telah lalu. Kemudian ia berkata: aku berkata kepada Ibnu ''Abbas: "Beri tahu aku tentang sai antara Shafa dan Marwah dengan berkendara: apakah itu sunah? Karena kaummu menyangka bahwa itu sunah." Ia berkata: "Mereka benar dan mereka keliru." Aku berkata: "Apa maksud perkataanmu: mereka benar dan mereka keliru?" Ia berkata: "Orang-orang menjadi banyak di sekeliling Rasulullah, mereka berkata: ''Ini Muhammad! Ini Muhammad!'', hingga gadis-gadis keluar dari rumah-rumah. Dan Rasulullah tidak membiarkan orang-orang dipukul di hadapannya. Ketika orang-orang menjadi banyak di sekelilingnya, beliau berkendara." Ibnu ''Abbas berkata: "Berjalan dan berlari lebih utama." Ini lafaz Muslim. Ini menunjukkan bahwa beliau baru berkendara di tengah-tengah sai, dan dengan itulah hadis-hadis dapat digabungkan, dan Allah lebih mengetahui.'
+  - kind: chain
+    folded: true
+    page: 163
+    quran_refs: []
+    text_ar: 'وأما ما رواه مسلم في صحيحه حيث قال ثنا محمد بن رافع ثنا يحيى بن آدم ثنا زهير عن عبد الملك بن سعيد عن أبى الطفيل قال قلت لابن عباس أرانى قد رأيت رسول الله ﷺ قال فصفه لي قلت رأيته عند المروة على ناقة وقد كثر الناس عليه فقال ابن عباس ذاك رسول الله ﷺ إنهم كانوا لا يضربون عنه ولا يكرهون. فقد تفرد به مسلم وليس فيه دلالة على انه عليه السلام سعى بين الصفا والمروة راكبا إذ لم يقيد ذلك بحجة الوداع ولا غيرها وبتقدير أن يكون ذلك في حجة الوداع فمن الجائز أنه عليه السلام بعد فراغه من السعي وجلوسه على المروة وخطبته الناس وأمره إياهم من لم يسق الهدى منهم أن يفسخ الحج إلى العمرة فحل الناس كلهم إلا من ساق الهدى كما تقدم في حديث جابر. ثم بعد هذا كله أتى بناقته فركبها وسار إلى منزله بالأبطح كما سنذكره قريبا وحينئذ رآه أبو الطفيل عامر بن واثلة البكري وهو معدود في صغار الصحابة. قلت قد ذهب طائفة من العراقيين كأبى حنيفة وأصحابه والثوري الى أن القارن يطوف طوافين ويسعى سعيين وهو مروى عن عليّ وابن مسعود ومجاهد والشعبي. ولهم أن يحتجوا بحديث جابر الطويل ودلالة على أنه سعى بين الصفا والمروة ماشيا وحديثه هذا أن النبي ﷺ سعى بينهما راكبا على تعداد الطواف بينهما مرة ماشيا ومرة راكبا. وقد روى سعيد بن منصور في سند عن على رضي الله عنه أنه أهل بحجة وعمرة فلما قدم مكة طاف بالبيت وبالصفا والمروة لعمرته ثم عاد فطاف بالبيت وبالصفا والمروة لحجته ثم أقام حراما إلى يوم النحر هذا لفظه. ورواه أبو ذر الهروي في مناسكه عن على أنه جمع بين الحج والعمرة فطاف لهما طوافين وسعى لهما سعيين وقال هكذا رأيت رسول الله ﷺ فعل. وكذلك رواه البيهقي والدار قطنى والنسائي في خصائص على فقال البيهقي في سننه أنبأنا أبو بكر بن الحارث الفقيه أنبأنا على بن عمر الحافظ أنبأنا أبو محمد بن صاعد ثنا محمد بن زنبور ثنا فضيل بن عياض عن منصور عن إبراهيم عن مالك بن الحارث أو منصور عن مالك بن الحارث عن أبى نصر قال لقيت عليا وقد أهللت بالحج وأهل هو بالحج والعمرة فقلت هل أستطيع أن أفعل كما فعلت قال ذلك لو كنت بدأت بالعمرة قلت كيف أفعل إذا أردت ذلك؟ قال تأخذ إداوة من ماء فتفيضها عليك ثم تهل بهما جميعا ثم تطوف لهما طوافين وتسعى لهما سعيين ولا يحل لك حرام دون يوم النحر. قال منصور: فذكرت ذلك لمجاهد قال ما كنا نفئ الا بطواف واحد، فأما الآن فلا نفعل. قال الحافظ البيهقي وقد رواه سفيان بن عيينة وسفيان الثوري وشعبة عن منصور فلم يذكر فيه السعي. قال وأبو نصر هذا مجهول وإن صح فيحتمل أنه أراد طواف القدوم وطواف الزيارة قال وقد روى بأسانيد أخر عن على مرفوعا وموقوفا ومدارها على الحسن بن عمارة وحفص ابن أبى داود وعيسى بن عبد الله وحماد بن عبد الرحمن وكلهم ضعيف لا يحتج بشيء مما رووه في ذلك والله اعلم. قلت والمنقول في الأحاديث الصحاح خلاف ذلك فقد قدمنا عن ابن عمر في صحيح البخاري أنه أهل بعمرة وأدخل عليها الحج فصار قارنا وطاف لهما طوافا واحدا بين الحج والعمرة وقال هكذا فعل رسول الله ﷺ.'
+    text:
+      fr: 'Quant à ce que rapporte Muslim dans son Ṣaḥīḥ, avec sa chaîne, d''Abū aṭ-Ṭufayl : je dis à Ibn ʿAbbās : « Je pense avoir vu le Messager d''Allah ﷺ. » Il dit : « Décris-le-moi. » Je dis : « Je l''ai vu près d''al-Marwa, sur une chamelle, et les gens étaient nombreux autour de lui. » Ibn ʿAbbās dit : « C''est bien le Messager d''Allah ﷺ : on ne les frappait pas pour les écarter de lui, et on ne les repoussait pas » [le texte porte « yukrahūn », lire : yuk''harūn], Muslim est seul à l''avoir rapporté. Il n''y a pas là de preuve qu''il fit, sur lui la paix, la course entre aṣ-Ṣafā et al-Marwa monté, puisqu''il n''a pas rattaché cela au hajj d''adieu, ni à autre chose. Et à supposer que ce fût au hajj d''adieu, il est possible qu''après avoir achevé la course, s''être assis sur al-Marwa, avoir prêché aux gens et leur avoir ordonné que ceux d''entre eux qui n''avaient pas amené d''offrande changent le hajj en ʿumra (et tous les gens se désacralisèrent, sauf ceux qui avaient amené l''offrande, comme il a précédé dans le hadith de Jābir), puis, après tout cela, on lui ait amené sa chamelle, qu''il l''ait montée et qu''il soit allé vers sa demeure à al-Abṭaḥ, comme nous le mentionnerons bientôt ; c''est alors que le vit Abū aṭ-Ṭufayl ʿĀmir ibn Wāthila al-Bakrī, qui est compté parmi les plus jeunes des Compagnons.
+
+
+        Je dis : un groupe de gens d''Irak, comme Abū Ḥanīfa et ses compagnons, et ath-Thawrī, a soutenu que celui qui joint fait deux tours et deux courses ; cela est rapporté de ʿAlī, d''Ibn Masʿūd, de Mujāhid et d''ash-Shaʿbī. Ils peuvent tirer argument du long hadith de Jābir, qui indique qu''il fit la course entre aṣ-Ṣafā et al-Marwa à pied, et de cet autre hadith de lui, que le Prophète ﷺ fit la course entre elles monté, pour dire que le parcours entre elles fut multiple : une fois à pied, et une fois monté. Saʿīd ibn Manṣūr a rapporté, dans ses Sunan [le texte porte « sanad »], de ʿAlī, qu''Allah l''agrée : il prononça la talbiya pour un hajj et une ʿumra ; quand il arriva à La Mecque, il fit le tour de la Maison et [la course] d''aṣ-Ṣafā et al-Marwa pour sa ʿumra, puis il recommença et fit le tour de la Maison et [la course] d''aṣ-Ṣafā et al-Marwa pour son hajj, puis il resta sacralisé jusqu''au jour du sacrifice. Tels sont ses mots. Abū Dharr al-Harawī l''a rapporté dans ses Manāsik, de ʿAlī : il réunit le hajj et la ʿumra, fit pour les deux deux tours et deux courses, et dit : « C''est ainsi que j''ai vu faire le Messager d''Allah ﷺ. » De même l''ont rapporté al-Bayhaqī, ad-Dāraquṭnī, et an-Nasāʾī dans les Khaṣāʾiṣ de ʿAlī. Al-Bayhaqī rapporte dans ses Sunan, avec sa chaîne, d''Abū Naṣr : je rencontrai ʿAlī, alors que j''avais prononcé la talbiya pour le hajj, et que lui avait prononcé la talbiya pour le hajj et la ʿumra. Je dis : « Puis-je faire comme tu as fait ? » Il dit : « Cela, si tu avais commencé par la ʿumra. » Je dis : « Comment ferai-je, si je veux cela ? » Il dit : « Tu prends une outre d''eau et la verses sur toi, puis tu prononces la talbiya pour les deux ensemble, puis tu fais pour les deux deux tours et deux courses, et rien de ce qui t''est interdit ne t''est licite avant le jour du sacrifice. » Manṣūr dit : je mentionnai cela à Mujāhid, et il dit : « Nous ne donnions comme avis qu''un seul tour ; mais à présent, nous ne le faisons plus. » Le ḥāfiẓ al-Bayhaqī dit : Sufyān ibn ʿUyayna, Sufyān ath-Thawrī et Shuʿba l''ont rapporté de Manṣūr, sans y mentionner la course. Il dit : et cet Abū Naṣr est inconnu ; et si c''est authentique, il se peut qu''il ait voulu dire le tour de l''arrivée et le tour de la visite. Il dit : cela a été rapporté, par d''autres chaînes, de ʿAlī, remontant [au Prophète] ou s''arrêtant à lui ; elles tournent autour d''al-Ḥasan ibn ʿUmāra, de Ḥafṣ ibn Abī Dāwūd, de ʿĪsā ibn ʿAbd Allāh et de Ḥammād ibn ʿAbd ar-Raḥmān, tous faibles : on ne tire argument de rien de ce qu''ils ont rapporté là-dessus, et Allah sait mieux.
+
+
+        Je dis : ce qui est transmis dans les hadiths authentiques est contraire à cela. Nous avons cité, d''Ibn ʿUmar, dans le Ṣaḥīḥ d''al-Bukhārī : il prononça la talbiya pour une ʿumra et y fit entrer le hajj, et devint quelqu''un qui joint ; il fit pour les deux un seul tour, pour le hajj et la ʿumra, et il dit : « Ainsi fit le Messager d''Allah ﷺ. »'
+      en: 'As for what Muslim reports in his Sahih, with his chain, from Abu at-Tufayl: I said to Ibn ''Abbas: "I think I have seen the Messenger of Allah ﷺ." He said: "Describe him to me." I said: "I saw him by al-Marwa, on a she-camel, and the people were many about him." Ibn ''Abbas said: "That was the Messenger of Allah ﷺ: they were not beaten away from him, and they were not driven off" [the text has "yukrahun", read: yuk''harun], Muslim alone reported it. There is no indication in it that he made, peace be upon him, the running between as-Safa and al-Marwa riding, since he did not tie that to the farewell hajj nor to anything else. And supposing that it was at the farewell hajj, it is possible that after finishing the running, sitting on al-Marwa, addressing the people and ordering them that those of them who had not driven an offering should change the hajj to an ''umra (and all the people left the sacred state except those who had driven the offering, as has gone before in the hadith of Jabir), then, after all this, his she-camel was brought and he rode it and went to his lodging at al-Abtah, as we shall mention shortly; and it was then that Abu at-Tufayl ''Amir ibn Wathila al-Bakri saw him, who is counted among the youngest of the Companions.
+
+
+        I say: a group of people of Iraq, such as Abu Hanifa and his companions, and ath-Thawri, have held that the one who joins makes two goings round and two runnings; this is reported from ''Ali, Ibn Mas''ud, Mujahid and ash-Sha''bi. They may argue from the long hadith of Jabir, which indicates that he made the running between as-Safa and al-Marwa on foot, and from this other hadith of his, that the Prophet ﷺ made the running between them riding, for there having been more than one going between them: once on foot and once riding. Sa''id ibn Mansur reported, in his Sunan [the text has "sanad"], from ''Ali, may Allah be pleased with him: he raised the talbiya for a hajj and an ''umra; when he arrived in Mecca he went round the House and [between] as-Safa and al-Marwa for his ''umra, then he started again and went round the House and [between] as-Safa and al-Marwa for his hajj, then he remained in the sacred state until the day of sacrifice. These are his words. Abu Dharr al-Harawi reported it in his Manasik, from ''Ali: he brought together the hajj and the ''umra, made for both two goings round and two runnings, and said: "Thus I saw the Messenger of Allah ﷺ do." Likewise al-Bayhaqi, ad-Daraqutni, and an-Nasa''i in the Khasa''is of ''Ali, reported it. Al-Bayhaqi reports in his Sunan, with his chain, from Abu Nasr: I met ''Ali, when I had raised the talbiya for the hajj and he had raised the talbiya for the hajj and the ''umra. I said: "Can I do as you have done?" He said: "That, if you had begun with the ''umra." I said: "How shall I do it, if I want that?" He said: "You take a skin of water and pour it over yourself, then you raise the talbiya for both together, then you make for both two goings round and two runnings, and nothing that is forbidden to you is lawful to you before the day of sacrifice." Mansur said: I mentioned that to Mujahid, and he said: "We used to give as our opinion only a single going round; but now, we do not do so." The hafiz al-Bayhaqi said: Sufyan ibn ''Uyayna, Sufyan ath-Thawri and Shu''ba reported it from Mansur without mentioning the running in it. He said: and this Abu Nasr is unknown; and if it is authentic, it may be that he meant the going round of arrival and the going round of the visit. He said: this has been reported by other chains from ''Ali, raised [to the Prophet] or stopping at him; they turn on al-Hasan ibn ''Umara, Hafs ibn Abi Dawud, ''Isa ibn ''Abd Allah and Hammad ibn ''Abd ar-Rahman, all of them weak: nothing of what they reported on this is used as an argument, and Allah knows best.
+
+
+        I say: what is transmitted in the authentic hadiths is contrary to that. We have cited, from Ibn ''Umar, in the Sahih of al-Bukhari: he raised the talbiya for an ''umra and brought the hajj into it, and became one who joins; he made for both a single going round, for the hajj and the ''umra, and he said: "Thus did the Messenger of Allah ﷺ do."'
+      id: 'Adapun apa yang diriwayatkan Muslim dalam Shahih-nya, dengan sanadnya, dari Abuth Thufail: aku berkata kepada Ibnu ''Abbas: "Aku kira aku telah melihat Rasulullah ﷺ." Ia berkata: "Gambarkanlah beliau kepadaku." Aku berkata: "Aku melihat beliau di dekat Marwah di atas unta, dan orang-orang banyak di sekitarnya." Ibnu ''Abbas berkata: "Itulah Rasulullah ﷺ: mereka tidak dipukul untuk dijauhkan darinya, dan tidak dihardik" [teks memuat "yukrahun", baca: yuk-harun], maka Muslim sendirian meriwayatkannya. Di dalamnya tidak ada petunjuk bahwa beliau ''alaihissalam sai antara Shafa dan Marwah dengan berkendara, karena ia tidak mengaitkan itu dengan haji wada'' ataupun lainnya. Dan andaikan itu pada haji wada'', boleh jadi setelah beliau ''alaihissalam selesai dari sai, duduk di Marwah, berkhotbah kepada orang-orang dan memerintahkan siapa di antara mereka yang tidak membawa hadyu agar mengubah haji menjadi umrah (maka bertahalullah semua orang selain yang membawa hadyu, sebagaimana telah lalu dalam hadis Jabir), kemudian setelah semua ini didatangkan untanya lalu beliau menaikinya dan berjalan ke tempat tinggalnya di al-Abthah, sebagaimana akan segera kami sebutkan; dan ketika itulah beliau dilihat Abuth Thufail ''Amir bin Watsilah al-Bakri, yang terhitung di antara sahabat yang paling muda.
+
+
+        Aku katakan: sekelompok orang Irak, seperti Abu Hanifah dan para pengikutnya serta ats-Tsauri, berpendapat bahwa orang yang berqiran melakukan dua tawaf dan dua sai; itu diriwayatkan dari ''Ali, Ibnu Mas''ud, Mujahid dan asy-Sya''bi. Mereka dapat berhujah dengan hadis Jabir yang panjang, yang menunjukkan bahwa beliau sai antara Shafa dan Marwah dengan berjalan kaki, dan hadisnya yang ini, bahwa Nabi ﷺ sai antara keduanya dengan berkendara, atas berbilangnya lintasan antara keduanya: sekali berjalan dan sekali berkendara. Sa''id bin Manshur telah meriwayatkan dalam Sunan-nya [teks memuat "sanad"], dari ''Ali, semoga Allah meridainya: ia bertalbiyah untuk haji dan umrah; ketika tiba di Makkah ia tawaf di Baitullah dan [sai di] Shafa dan Marwah untuk umrahnya, kemudian mengulang lalu tawaf di Baitullah dan [sai di] Shafa dan Marwah untuk hajinya, kemudian tetap dalam ihram hingga hari kurban. Ini lafaznya. Abu Dzarr al-Harawi meriwayatkannya dalam Manasik-nya dari ''Ali: ia mengumpulkan haji dan umrah, melakukan untuk keduanya dua tawaf dan dua sai, dan berkata: "Demikianlah aku melihat Rasulullah ﷺ melakukannya." Demikian pula al-Baihaqi, ad-Daraquthni, dan an-Nasa''i dalam Khasha''ish ''Ali meriwayatkannya. Al-Baihaqi meriwayatkan dalam Sunan-nya, dengan sanadnya, dari Abu Nashr: aku menjumpai ''Ali, sedangkan aku telah bertalbiyah untuk haji dan ia bertalbiyah untuk haji dan umrah. Aku berkata: "Dapatkah aku melakukan seperti yang engkau lakukan?" Ia berkata: "Itu seandainya engkau memulai dengan umrah." Aku berkata: "Bagaimana aku melakukannya jika aku menginginkan itu?" Ia berkata: "Engkau mengambil sekantong air lalu menuangkannya padamu, kemudian bertalbiyah untuk keduanya sekaligus, kemudian melakukan untuk keduanya dua tawaf dan dua sai, dan tidak halal bagimu yang diharamkan sebelum hari kurban." Manshur berkata: aku menyebutkan itu kepada Mujahid, lalu ia berkata: "Dahulu kami hanya berfatwa dengan satu tawaf; adapun sekarang, kami tidak melakukannya." Al-hafizh al-Baihaqi berkata: Sufyan bin ''Uyainah, Sufyan ats-Tsauri dan Syu''bah telah meriwayatkannya dari Manshur tanpa menyebutkan sai di dalamnya. Ia berkata: dan Abu Nashr ini tidak dikenal; dan jika itu sahih, mungkin yang ia maksud tawaf kedatangan dan tawaf ziarah. Ia berkata: itu telah diriwayatkan dengan sanad-sanad lain dari ''Ali, yang terangkat [kepada Nabi] maupun yang terhenti padanya; porosnya pada al-Hasan bin ''Umarah, Hafsh bin Abi Dawud, ''Isa bin ''Abdullah dan Hammad bin ''Abdurrahman, dan semuanya daif: tidak dijadikan hujah sedikit pun dari apa yang mereka riwayatkan tentang itu, dan Allah lebih mengetahui.
+
+
+        Aku katakan: yang dinukil dalam hadis-hadis sahih berlawanan dengan itu. Kami telah membawakan dari Ibnu ''Umar dalam Shahih al-Bukhari: ia bertalbiyah untuk umrah dan memasukkan haji ke dalamnya, sehingga menjadi orang yang berqiran; ia melakukan untuk keduanya satu tawaf, bagi haji dan umrah, dan berkata: "Demikianlah Rasulullah ﷺ melakukan."'
+  quiz:
+  - block: 0
+    question:
+      ar: لم ركب النبي ﷺ في حديث جابر؟
+      fr: Selon Jābir, pourquoi le Prophète ﷺ était-il monté ?
+      en: According to Jabir, why was the Prophet ﷺ riding?
+      id: Menurut Jabir, mengapa Nabi ﷺ berkendara?
+    options:
+      ar:
+      - ليراه الناس وليسألوه
+      - لأنه كان مستعجلا
+      - لأن الأرض كانت موحلة
+      - لأنه كره المشي
+      fr:
+      - Pour que les gens le voient et l'interrogent
+      - Parce qu'il était pressé
+      - Parce que le sol était boueux
+      - Parce qu'il n'aimait pas marcher
+      en:
+      - So that the people should see him and ask him
+      - Because he was in a hurry
+      - Because the ground was muddy
+      - Because he disliked walking
+      id:
+      - Agar orang-orang melihatnya dan bertanya kepadanya
+      - Karena beliau tergesa-gesa
+      - Karena tanahnya berlumpur
+      - Karena beliau tidak suka berjalan
+  - block: 3
+    question:
+      ar: ماذا كان الناس يقولون حين خرج العواتق؟
+      fr: Que disaient les gens quand les jeunes filles sortirent des maisons ?
+      en: What were the people saying when the young girls came out of the houses?
+      id: Apa yang dikatakan orang-orang ketika gadis-gadis keluar dari rumah?
+    options:
+      ar:
+      - هذا محمد هذا محمد
+      - جاء الحجاج
+      - افتحوا الباب
+      - أين أبو بكر
+      fr:
+      - « Voici Muḥammad ! Voici Muḥammad ! »
+      - « Les pèlerins sont là ! »
+      - « Ouvrez la porte ! »
+      - « Où est Abū Bakr ? »
+      en:
+      - '"This is Muhammad! This is Muhammad!"'
+      - '"The pilgrims have come!"'
+      - '"Open the door!"'
+      - '"Where is Abu Bakr?"'
+      id:
+      - '"Ini Muhammad! Ini Muhammad!"'
+      - '"Para jamaah haji telah datang!"'
+      - '"Bukalah pintu!"'
+      - '"Di mana Abu Bakar?"'
+  - block: 3
+    question:
+      ar: أيهما أفضل في السعي عند ابن عباس؟
+      fr: Selon Ibn ʿAbbās, qu'est-ce qui est meilleur dans la course ?
+      en: According to Ibn 'Abbas, what is better in the running?
+      id: Menurut Ibnu 'Abbas, mana yang lebih utama dalam sai?
+    options:
+      ar:
+      - المشي والسعي
+      - الركوب
+      - الجلوس
+      - كل ذلك سواء
+      fr:
+      - Marcher et courir
+      - Être monté
+      - S'asseoir
+      - Tout se vaut
+      en:
+      - Walking and running
+      - Riding
+      - Sitting
+      - All are equal
+      id:
+      - Berjalan dan berlari
+      - Berkendara
+      - Duduk
+      - Semuanya sama
+- id: tawaf.07
+  title:
+    ar: بكاء عائشة
+    fr: Les larmes de ʿĀʾisha
+    en: The tears of 'A'isha
+    id: Air mata 'Aisyah
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 164
+    quran_refs: []
+    text_ar: 'وقد روى الترمذي وابن ماجة والبيهقي من حديث الدراوَرْديّ عن عبيد الله عن نافع عن ابن عمر. قال قال رسول الله ﷺ: من جمع بين الحج والعمرة طاف لهما طوافا واحدا وسعى لهما سعيا واحدا. قال الترمذي وهذا حديث حسن غريب. قلت اسناده على شرط مسلم. وهكذا جرى لعائشة أم المؤمنين فإنّها كانت ممن أهل بعمرة لعدم سوق الهدى معها فلما حاضت أمرها رسول الله ﷺ أن تغتسل وتهل بحج مع عمرتها فصارت قارنة فلما رجعوا من منى طلبت أن يعمرها من بعد الحج فأعمرها تطييبا لقلبها كما جاء مصرحا به في الحديث.'
+    text:
+      fr: 'At-Tirmidhī, Ibn Māja et al-Bayhaqī rapportent, avec leur chaîne, d''Ibn ʿUmar : le Messager d''Allah ﷺ dit : « Celui qui réunit le hajj et la ʿumra fait pour les deux un seul tour et une seule course. » At-Tirmidhī dit : « C''est un hadith bon et étrange. » Je dis : sa chaîne est selon les conditions de Muslim. Il en alla de même pour ʿĀʾisha, la Mère des croyants. Elle était de ceux qui avaient prononcé la talbiya pour une ʿumra, car elle n''avait pas amené d''offrande avec elle. Quand elle eut ses règles, le Messager d''Allah ﷺ lui ordonna de se laver et de prononcer la talbiya pour un hajj avec sa ʿumra, et elle joignit donc les deux. Quand ils revinrent de Minā, elle demanda qu''il lui fît faire une ʿumra après le hajj, et il lui en fit faire une pour apaiser son cœur, comme cela est dit expressément dans le hadith.'
+      en: 'At-Tirmidhi, Ibn Maja and al-Bayhaqi report, with their chain, from Ibn ''Umar: the Messenger of Allah ﷺ said: "Whoever joins the hajj and the ''umra makes for both a single circling and a single running." At-Tirmidhi said: "This is a good and strange hadith." I say: its chain meets the conditions of Muslim. So it went with ''A''isha, the Mother of the Believers. She was one of those who had raised the talbiya for an ''umra, because she had driven no offering with her. When she menstruated, the Messenger of Allah ﷺ ordered her to wash and to raise the talbiya for a hajj with her ''umra, and so she joined the two. When they came back from Mina, she asked that he have her make an ''umra after the hajj, and he had her make one to set her heart at ease, as is expressly said in the hadith.'
+      id: 'At-Tirmidzi, Ibnu Majah dan al-Baihaqi meriwayatkan, dengan sanad mereka, dari Ibnu ''Umar: Rasulullah ﷺ bersabda: "Siapa yang menggabungkan haji dan umrah, ia melakukan untuk keduanya satu tawaf dan satu sai." At-Tirmidzi berkata: "Ini hadis hasan gharib." Aku berkata: sanadnya sesuai syarat Muslim. Demikian pula yang terjadi pada ''Aisyah, Ummul Mukminin. Ia termasuk orang yang bertalbiyah untuk umrah karena tidak membawa hadyu. Ketika ia haid, Rasulullah ﷺ memerintahkannya mandi dan bertalbiyah untuk haji bersama umrahnya, maka ia menjadi orang yang qiran. Ketika mereka kembali dari Mina, ia meminta agar beliau membuatnya berumrah setelah haji, lalu beliau membuatnya berumrah untuk menyenangkan hatinya, sebagaimana disebutkan dengan jelas dalam hadis.'
+  - kind: chain
+    folded: true
+    page: 164
+    quran_refs: []
+    text_ar: وقد قال الامام أبو عبد الله الشافعيّ أنبأنا مسلم - هو ابن خالد - الزنجي عن ابن جريج عن عطاء أن رسول الله قال لعائشة طوافك بالبيت وبين الصفا والمروة يكفيك لحجك وعمرتك. وهذا ظاهره الإرسال وهو مسند في المعنى بدليل ما قال الشافعيّ أيضا أخبرنا ابن عيينة عن ابن أبى نجيح عن عطاء عن عائشة عن النبي ﷺ قال الشافعيّ وربما قال سفيان عن عطاء عن عائشة وربما قال عن عطاء أن النبي ﷺ قال لعائشة فذكره قال الحافظ البيهقي ورواه ابن أبى عمر عن سفيان بن عيينة موصولا. وقد رواه مسلم من حديث وهيب عن ابن طاوس عن ابن عباس عن أبيه عن عائشة بمثله.
+    text:
+      fr: 'L''imam Abū ʿAbd Allāh ash-Shāfiʿī a rapporté, avec sa chaîne, de ʿAṭāʾ : le Messager d''Allah dit à ʿĀʾisha : « Ton tour de la Maison et entre aṣ-Ṣafā et al-Marwa te suffit pour ton hajj et ta ʿumra. » En apparence, il n''y a pas de Compagnon dans la chaîne ; mais elle est complète par le sens, à preuve ce que rapporte aussi ash-Shāfiʿī, avec sa chaîne, de ʿAṭāʾ, de ʿĀʾisha, du Prophète ﷺ. Ash-Shāfiʿī dit : parfois Sufyān disait : de ʿAṭāʾ, de ʿĀʾisha, et parfois il disait : de ʿAṭāʾ, que le Prophète ﷺ dit à ʿĀʾisha ; et il l''a mentionné. Le ḥāfiẓ al-Bayhaqī dit : Ibn Abī ʿUmar l''a rapporté de Sufyān ibn ʿUyayna, avec une chaîne continue. Muslim l''a rapporté du hadith de Wuhayb, d''Ibn Ṭāwūs, [mots en trop dans le texte : « d''Ibn ʿAbbās »,] de son père, de ʿĀʾisha, de même.'
+      en: 'Imam Abu ''Abd Allah ash-Shafi''i reported, with his chain, from ''Ata'': the Messenger of Allah said to ''A''isha: "Your going round the House and between as-Safa and al-Marwa suffices you for your hajj and your ''umra." On its face there is no Companion in the chain; but it is complete in meaning, as is shown by what ash-Shafi''i also reports, with his chain, from ''Ata'', from ''A''isha, from the Prophet ﷺ. Ash-Shafi''i said: sometimes Sufyan would say: from ''Ata'', from ''A''isha, and sometimes he would say: from ''Ata'', that the Prophet ﷺ said to ''A''isha; and he mentioned it. The hafiz al-Bayhaqi said: Ibn Abi ''Umar reported it from Sufyan ibn ''Uyayna, with a continuous chain. Muslim reported it from the hadith of Wuhayb, from Ibn Tawus, [extra words in the text: "from Ibn ''Abbas",] from his father, from ''A''isha, likewise.'
+      id: 'Imam Abu ''Abdullah asy-Syafi''i telah meriwayatkan, dengan sanadnya, dari ''Atha'': Rasulullah bersabda kepada ''Aisyah: "Tawafmu di Baitullah dan antara Shafa dan Marwah mencukupimu untuk hajimu dan umrahmu." Lahirnya ini mursal, tetapi ia bersambung secara makna, dengan bukti apa yang juga diriwayatkan asy-Syafi''i, dengan sanadnya, dari ''Atha'', dari ''Aisyah, dari Nabi ﷺ. Asy-Syafi''i berkata: kadang Sufyan berkata: dari ''Atha'', dari ''Aisyah, dan kadang ia berkata: dari ''Atha'', bahwa Nabi ﷺ bersabda kepada ''Aisyah; lalu ia menyebutkannya. Al-hafizh al-Baihaqi berkata: Ibnu Abi ''Umar meriwayatkannya dari Sufyan bin ''Uyainah secara bersambung. Muslim telah meriwayatkannya dari hadis Wuhaib, dari Ibnu Thawus, [kata berlebih dalam teks: "dari Ibnu ''Abbas",] dari ayahnya, dari ''Aisyah, semisalnya.'
+  - kind: text
+    folded: false
+    page: 164
+    quran_refs: []
+    text_ar: وروى مسلم من حديث ابن جريج أخبرنى أبو الزبير أنه سمع جابرا يقول دخل رسول الله على عائشة وهي تبكى فقال مالك تبكين قالت أبكى إن الناس حلوا ولم أحل وطافوا بالبيت ولم أطف وهذا الحج قد حضر قال إن هذا أمر قد كتبه الله على بنات آدم فاغتسلي وأهلي بحج قالت ففعلت ذلك، فلما طهرت قال طوفي بالبيت وبين الصفا والمروة ثم قد حللت من حجك وعمرتك قالت يا رسول الله انى أجد في نفسي من عمرتي أنى لم أكن طفت حتى حججت قال اذهب بها يا عبد الرحمن فأعمرها من التنعيم.
+    text:
+      fr: 'Muslim rapporte, avec sa chaîne, de Jābir : le Messager d''Allah entra auprès de ʿĀʾisha, qui pleurait. Il dit : « Qu''as-tu à pleurer ? » Elle dit : « Je pleure de ce que les gens se sont désacralisés et que je ne l''ai pas fait, qu''ils ont fait le tour de la Maison et que je ne l''ai pas fait, et voici que le hajj est là. » Il dit : « C''est une chose qu''Allah a prescrite aux filles d''Ādam. Lave-toi et prononce la talbiya pour un hajj. » Elle dit : je le fis. Quand elle fut pure, il dit : « Fais le tour de la Maison et [la course] entre aṣ-Ṣafā et al-Marwa, puis tu seras désacralisée de ton hajj et de ta ʿumra. » Elle dit : « Ô Messager d''Allah, j''ai dans l''âme quelque chose au sujet de ma ʿumra : je n''avais pas fait le tour avant de faire le hajj. » Il dit : « Va avec elle, ô ʿAbd ar-Raḥmān, et fais-lui faire une ʿumra depuis at-Tanʿīm. »'
+      en: 'Muslim reports, with his chain, from Jabir: the Messenger of Allah came in to ''A''isha, who was weeping. He said: "Why are you weeping?" She said: "I am weeping because the people have left the sacred state and I have not, and they have gone round the House and I have not, and now the hajj is here." He said: "This is a thing that Allah has prescribed for the daughters of Adam. Wash and raise the talbiya for a hajj." She said: I did so. When she was pure, he said: "Go round the House and between as-Safa and al-Marwa, then you will have left the sacred state of your hajj and your ''umra." She said: "O Messenger of Allah, I find in my soul something about my ''umra: I had not gone round until I made the hajj." He said: "Go with her, O ''Abd ar-Rahman, and have her make an ''umra from at-Tan''im."'
+      id: 'Muslim meriwayatkan, dengan sanadnya, dari Jabir: Rasulullah masuk menemui ''Aisyah yang sedang menangis. Beliau bersabda: "Mengapa engkau menangis?" Ia berkata: "Aku menangis karena orang-orang telah bertahalul sedang aku belum, mereka telah tawaf di Baitullah sedang aku belum, dan kini haji telah tiba." Beliau bersabda: "Ini perkara yang telah Allah tetapkan atas anak-anak perempuan Adam. Mandilah dan bertalbiyahlah untuk haji." Ia berkata: aku melakukannya. Ketika ia telah suci, beliau bersabda: "Tawaflah di Baitullah dan [bersailah] antara Shafa dan Marwah, kemudian engkau telah bertahalul dari haji dan umrahmu." Ia berkata: "Wahai Rasulullah, aku merasakan sesuatu dalam diriku tentang umrahku: aku belum tawaf hingga aku berhaji." Beliau bersabda: "Pergilah dengannya, wahai ''Abdurrahman, dan umrahkanlah ia dari at-Tan''im."'
+  - kind: chain
+    folded: true
+    page: 164
+    quran_refs: []
+    text_ar: 'وله من حديث ابن جريج أيضا أخبرنى أبو الزبير سمعت جابرا قال لم يطف النبي ﷺ وأصحابه بين الصفا والمروة إلا طوافا واحدا، وعند أصحاب أبى حنيفة رحمه الله أن النبي ﷺ وأصحابه الذين ساقوا الهدى كانوا قد قرنوا بين الحج والعمرة كما دل عليه الأحاديث المتقدمة والله اعلم. وقال الشافعيّ أنبأنا إبراهيم بن محمد عن جعفر بن محمد عن أبيه عن على قال في القارن يطوف طوافين ويسعى سعيين، قال الشافعيّ وقال بعض الناس طوافان وسعيان واحتج فيه برواية ضعيفة عن على قال جعفر يروى عن على قولنا رويناه عن النبي ﷺ لكن قال أبو داود ثنا هارون بن عبد الله ومحمد بن رافع. قالا: ثنا أبو عاصم عن معروف يعنى ابن خربوذ المكيّ حدثنا أبو الطفيل قال رأيت النبي ﷺ يطوف بالبيت على راحلته يستلم الركن بمحجن ثم يقبله، زاد محمد بن رافع ثم خرج الى الصفا والمروة فطاف سبعا على راحلته وقد رواه مسلم في صحيحه من حديث أبى داود الطيالسي عن معروف بن خربوذ به بدون الزيادة التي ذكرها محمد بن رافع وكذلك رواه عبيد الله بن موسى عن معروف بدونها ورواه الحافظ البيهقي عن أبى سعيد بن أبى عمرو عن الأصم عن يحيى بن أبى طالب عن يزيد بن أبى حكيم عن يزيد بن مالك عن أبى الطفيل بدونها فالله أعلم.'
+    text:
+      fr: 'Et il rapporte aussi, du hadith d''Ibn Jurayj : Abū az-Zubayr m''informa : j''entendis Jābir dire : le Prophète ﷺ et ses Compagnons ne firent qu''un seul parcours entre aṣ-Ṣafā et al-Marwa. Selon les compagnons d''Abū Ḥanīfa, qu''Allah lui fasse miséricorde, le Prophète ﷺ et ceux de ses Compagnons qui avaient amené l''offrande avaient joint le hajj et la ʿumra, comme l''indiquent les hadiths précédents, et Allah sait mieux. Ash-Shāfiʿī rapporte, avec sa chaîne, de ʿAlī, qui dit, au sujet de celui qui joint : il fait deux tours et deux courses. Ash-Shāfiʿī dit : certains ont dit : deux tours et deux courses, et en ont tiré argument par une version faible de ʿAlī. Il dit : Jaʿfar rapporte de ʿAlī notre avis, et nous l''avons rapporté du Prophète ﷺ. Mais Abū Dāwūd rapporte, avec sa chaîne, d''Abū aṭ-Ṭufayl : je vis le Prophète ﷺ faire le tour de la Maison sur sa monture, touchant l''Angle avec un bâton recourbé, puis embrassant celui-ci. Muḥammad ibn Rāfiʿ ajoute : puis il sortit vers aṣ-Ṣafā et al-Marwa et fit sept parcours sur sa monture. Muslim l''a rapporté dans son Ṣaḥīḥ du hadith d''Abū Dāwūd aṭ-Ṭayālisī, de Maʿrūf ibn Kharrabūdh, sans l''ajout que mentionne Muḥammad ibn Rāfiʿ. De même, ʿUbayd Allāh ibn Mūsā l''a rapporté de Maʿrūf sans lui, et le ḥāfiẓ al-Bayhaqī l''a rapporté d''Abū Saʿīd ibn Abī ʿAmr, d''al-Aṣamm, de Yaḥyā ibn Abī Ṭālib, de Yazīd ibn Abī Ḥakīm, de Yazīd ibn Mālik, d''Abū aṭ-Ṭufayl, sans lui, et Allah sait mieux.'
+      en: 'And he also reports, from the hadith of Ibn Jurayj: Abu az-Zubayr informed me: I heard Jabir say: the Prophet ﷺ and his Companions went between as-Safa and al-Marwa only a single time. According to the companions of Abu Hanifa, may Allah have mercy on him, the Prophet ﷺ and those of his Companions who had driven the offering had joined the hajj and the ''umra, as the hadiths that have gone before indicate, and Allah knows best. Ash-Shafi''i reports, with his chain, from ''Ali, that he said of the one who joins: he makes two goings round and two runnings. Ash-Shafi''i said: some people have said: two goings round and two runnings, and have argued for it by a weak version from ''Ali. He said: Ja''far reports from ''Ali our view, and we have reported it from the Prophet ﷺ. But Abu Dawud reports, with his chain, from Abu at-Tufayl: I saw the Prophet ﷺ going round the House on his mount, touching the Corner with a hooked stick, then kissing it. Muhammad ibn Rafi'' adds: then he went out to as-Safa and al-Marwa and went seven times on his mount. Muslim reported it in his Sahih from the hadith of Abu Dawud at-Tayalisi, from Ma''ruf ibn Kharrabudh, without the addition that Muhammad ibn Rafi'' mentions. Likewise ''Ubayd Allah ibn Musa reported it from Ma''ruf without it, and the hafiz al-Bayhaqi reported it from Abu Sa''id ibn Abi ''Amr, from al-Asamm, from Yahya ibn Abi Talib, from Yazid ibn Abi Hakim, from Yazid ibn Malik, from Abu at-Tufayl, without it, and Allah knows best.'
+      id: 'Dan ia juga meriwayatkan dari hadis Ibnu Juraij: Abuz Zubair mengabarkan kepadaku: aku mendengar Jabir berkata: Nabi ﷺ dan para sahabatnya tidak berkeliling antara Shafa dan Marwah selain satu kali. Menurut para pengikut Abu Hanifah, semoga Allah merahmatinya, Nabi ﷺ dan para sahabatnya yang membawa hadyu telah menggabungkan haji dan umrah, sebagaimana ditunjukkan hadis-hadis yang telah lalu, dan Allah lebih mengetahui. Asy-Syafi''i meriwayatkan, dengan sanadnya, dari ''Ali, yang berkata tentang orang yang berqiran: ia melakukan dua tawaf dan dua sai. Asy-Syafi''i berkata: sebagian orang berkata: dua tawaf dan dua sai, dan berhujah untuknya dengan riwayat yang lemah dari ''Ali. Ia berkata: Ja''far meriwayatkan dari ''Ali pendapat kami, dan kami telah meriwayatkannya dari Nabi ﷺ. Tetapi Abu Dawud meriwayatkan, dengan sanadnya, dari Abuth Thufail: aku melihat Nabi ﷺ tawaf di Baitullah di atas tunggangannya, menyentuh Rukun dengan tongkat bengkok kemudian menciumnya. Muhammad bin Rafi'' menambahkan: kemudian beliau keluar ke Shafa dan Marwah lalu berkeliling tujuh kali di atas tunggangannya. Muslim telah meriwayatkannya dalam Shahih-nya dari hadis Abu Dawud ath-Thayalisi, dari Ma''ruf bin Kharrabudz, tanpa tambahan yang disebutkan Muhammad bin Rafi''. Demikian pula ''Ubaidullah bin Musa meriwayatkannya dari Ma''ruf tanpanya, dan al-hafizh al-Baihaqi meriwayatkannya dari Abu Sa''id bin Abi ''Amr, dari al-Asham, dari Yahya bin Abi Thalib, dari Yazid bin Abi Hakim, dari Yazid bin Malik, dari Abuth Thufail, tanpanya, dan Allah lebih mengetahui.'
+  - kind: text
+    folded: false
+    page: 165
+    quran_refs: []
+    text_ar: وقال الحافظ البيهقي أنبأنا أبو بكر بن الحسن وأبو زكريا بن أبى إسحاق قالا ثنا أبو جعفر محمد بن على بن رحيم ثنا احمد ابن حازم أنبأنا عبيد الله بن موسى وجعفر بن عون قالا أنبأنا أيمن بن نابل عن قدامة بن عبد الله ابن عمار قال رأيت رسول الله ﷺ يسعى بين الصفا والمروة على بعير لا ضرب ولا طرد ولا إليك إليك. وقال البيهقي كذا قالا. وقد رواه جماعة غير أيمن فقالوا يرمى الجمرة يوم النحر قال ويحتمل أن يكونا صحيحين قلت رواه الامام احمد في مسندة عن وكيع وقران بن تمام وأبى قرة موسى بن طارف قاضى أهل اليمن وأبى احمد محمد بن عبد الله الزبيري ومعتمر بن سليمان عن أيمن بن نابل الحبشي أبى عمران المكيّ نزيل عسقلان مولى أبى بكر الصديق وهو ثقة جليل من رجال البخاري عن قدامة بن عبد الله بن عمار الكلابي أنه رأى رسول الله ﷺ يرمى الجمرة يوم النحر من بطن الوادي على ناقة صهباء لا ضرب ولا طرد ولا إليك إليك.
+    text:
+      fr: 'Le hafiz al-Bayhaqī rapporte, avec sa chaîne, de Qudāma ibn ʿAbd Allāh ibn ʿAmmār : je vis le Messager d''Allah ﷺ faire la course entre aṣ-Ṣafā et al-Marwa sur un chameau, sans que l''on frappe, sans que l''on chasse, et sans « Écarte-toi ! Écarte-toi ! » Al-Bayhaqī dit : tous deux ont dit ainsi. Un groupe, autre qu''Ayman, l''a rapporté en disant : « lapider la stèle le jour du sacrifice ». Il dit : il se peut que les deux soient authentiques. Je dis : l''imam Aḥmad l''a rapporté dans son Musnad, avec sa chaîne, de Qudāma ibn ʿAbd Allāh ibn ʿAmmār al-Kilābī, qu''il vit le Messager d''Allah ﷺ lapider la stèle le jour du sacrifice, depuis le fond de la vallée, sur une chamelle fauve, sans que l''on frappe, sans que l''on chasse, et sans « Écarte-toi ! Écarte-toi ! »'
+      en: 'The hafiz al-Bayhaqi reports, with his chain, from Qudama ibn ''Abd Allah ibn ''Ammar: I saw the Messenger of Allah ﷺ making the running between as-Safa and al-Marwa on a camel, with no beating, no driving off, and no "Out of the way! Out of the way!" Al-Bayhaqi said: both of them said it so. A group other than Ayman reported it saying: "stoning the pillar on the day of sacrifice". He said: it may be that both are authentic. I say: Imam Ahmad reported it in his Musnad, with his chain, from Qudama ibn ''Abd Allah ibn ''Ammar al-Kilabi, that he saw the Messenger of Allah ﷺ stoning the pillar on the day of sacrifice, from the bed of the valley, on a tawny she-camel, with no beating, no driving off, and no "Out of the way! Out of the way!"'
+      id: 'Al-Hafizh al-Baihaqi meriwayatkan, dengan sanadnya, dari Qudamah bin ''Abdullah bin ''Ammar: aku melihat Rasulullah ﷺ bersai antara Shafa dan Marwah di atas unta, tanpa pukulan, tanpa pengusiran, dan tanpa "Minggir! Minggir!" Al-Baihaqi berkata: demikian keduanya berkata. Sekelompok orang selain Aiman meriwayatkannya dengan mengatakan: "melempar jumrah pada hari kurban". Ia berkata: mungkin keduanya sahih. Aku berkata: Imam Ahmad meriwayatkannya dalam Musnad-nya, dengan sanadnya, dari Qudamah bin ''Abdullah bin ''Ammar al-Kilabi, bahwa ia melihat Rasulullah ﷺ melempar jumrah pada hari kurban dari dasar lembah di atas unta betina kekuningan, tanpa pukulan, tanpa pengusiran, dan tanpa "Minggir! Minggir!"'
+  - kind: chain
+    folded: true
+    page: 165
+    quran_refs: []
+    text_ar: وهكذا رواه الترمذي عن احمد بن منيع عن مروان بن معاوية وأخرجه النسائي عن إسحاق بن راهويه وابن ماجة عن أبى بكر بن أبى شيبة كلاهما عن وكيع كلاهما عن أيمن بن نابل عن قدامة كما رواه الامام احمد وقال الترمذي حسن صحيح
+    text:
+      fr: 'At-Tirmidhī l''a rapporté de même, avec sa chaîne, ainsi qu''an-Nasāʾī et Ibn Māja, avec leur chaîne, d''Ayman ibn Nābil, de Qudāma, comme l''a rapporté l''imam Aḥmad. At-Tirmidhī dit : « Bon et authentique. »'
+      en: 'At-Tirmidhi reported it likewise, with his chain, as did an-Nasa''i and Ibn Maja, with their chain, from Ayman ibn Nabil, from Qudama, as Imam Ahmad reported it. At-Tirmidhi said: "Good and authentic."'
+      id: 'At-Tirmidzi meriwayatkannya demikian pula, dengan sanadnya, dan juga an-Nasa''i serta Ibnu Majah, dengan sanad mereka, dari Aiman bin Nabil, dari Qudamah, sebagaimana diriwayatkan Imam Ahmad. At-Tirmidzi berkata: "Hasan sahih."'
+  quiz:
+  - block: 0
+    question:
+      ar: كم يطوف من جمع بين الحج والعمرة في حديث ابن عمر؟
+      fr: Selon le hadith d'Ibn ʿUmar, que fait celui qui réunit le hajj et la ʿumra ?
+      en: According to the hadith of Ibn 'Umar, what does the one who joins the hajj and the 'umra do?
+      id: Menurut hadis Ibnu 'Umar, apa yang dilakukan orang yang menggabungkan haji dan umrah?
+    options:
+      ar:
+      - طوافا واحدا وسعيا واحدا
+      - طوافين وسعيين
+      - ثلاثة أطواف
+      - لا طواف عليه
+      fr:
+      - Un seul tour et une seule course
+      - Deux tours et deux courses
+      - Trois tours
+      - Aucun tour
+      en:
+      - A single circling and a single running
+      - Two circlings and two runnings
+      - Three circlings
+      - No circling
+      id:
+      - Satu tawaf dan satu sai
+      - Dua tawaf dan dua sai
+      - Tiga tawaf
+      - Tanpa tawaf
+  - block: 2
+    question:
+      ar: ماذا قال النبي ﷺ لعائشة وهي تبكى؟
+      fr: Que dit le Prophète ﷺ à ʿĀʾisha qui pleurait ?
+      en: What did the Prophet ﷺ say to 'A'isha as she wept?
+      id: Apa yang dikatakan Nabi ﷺ kepada 'Aisyah yang sedang menangis?
+    options:
+      ar:
+      - إن هذا أمر قد كتبه الله على بنات آدم
+      - ارجعي الى المدينة
+      - لا حج لك هذا العام
+      - اسألى أباك
+      fr:
+      - « C'est une chose qu'Allah a prescrite aux filles d'Ādam »
+      - « Retourne à Médine »
+      - « Pas de hajj pour toi cette année »
+      - « Interroge ton père »
+      en:
+      - '"This is a thing that Allah has prescribed for the daughters of Adam"'
+      - '"Go back to Medina"'
+      - '"No hajj for you this year"'
+      - '"Ask your father"'
+      id:
+      - '"Ini perkara yang telah Allah tetapkan atas anak-anak perempuan Adam"'
+      - '"Kembalilah ke Madinah"'
+      - '"Tidak ada haji bagimu tahun ini"'
+      - '"Tanyalah ayahmu"'
+  - block: 4
+    question:
+      ar: كيف كان الناس حول النبي ﷺ كما رأى قدامة؟
+      fr: Qu'est-ce que Qudāma remarqua autour du Prophète ﷺ ?
+      en: What did Qudama notice around the Prophet ﷺ?
+      id: Apa yang diperhatikan Qudamah di sekeliling Nabi ﷺ?
+    options:
+      ar:
+      - لا ضرب ولا طرد ولا إليك إليك
+      - حراس كثيرون
+      - طبول تضرب
+      - لا أحد حوله
+      fr:
+      - On ne frappait ni ne chassait personne
+      - De nombreux gardes
+      - Des tambours
+      - Personne
+      en:
+      - No beating, no driving off
+      - Many guards
+      - Drums being beaten
+      - No one
+      id:
+      - Tidak ada pukulan dan tidak ada pengusiran
+      - Banyak pengawal
+      - Genderang yang ditabuh
+      - Tidak ada seorang pun

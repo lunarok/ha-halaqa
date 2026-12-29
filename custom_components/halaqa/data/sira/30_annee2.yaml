@@ -1,0 +1,1764 @@
+format: halaqa-sira/1
+chapter:
+  id: annee2
+  order: 30
+  title:
+    ar: السنة الثانية وأول المغازي
+    fr: La deuxième année, les premières sorties
+    en: The second year, the first campaigns
+    id: Tahun kedua, ekspedisi-ekspedisi awal
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 3, p. 236-248, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: annee2.01
+  title:
+    ar: أحبار يهود ومخيريق
+    fr: Les docteurs des juifs, et Mukhayrīq
+    en: The rabbis of the Jews, and Mukhayriq
+    id: Para rabi Yahudi, dan Mukhairiq
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 236
+    quran_refs: []
+    text_ar: §ذكر ما وقع في السنة الثانية من الهجرة§ وقع فيها كثير من المغازي والسرايا ومن أعظمها وأجلها بدر الكبرى التي كانت في رمضان منها، وقد فرق الله بها بين الحق والباطل، والهدى والغي. وهذا أوان ذكر المغازي والبعوث فنقول وبالله المستعان
+    text:
+      fr: '§Mention de ce qui se produisit la deuxième année de l''hégire§
+
+
+        Il s''y produisit beaucoup d''expéditions et de détachements. La plus immense et la plus illustre fut la grande Badr, qui eut lieu en Ramaḍān de cette année, et par laquelle Allah sépara la vérité du faux et la guidée de l''égarement. C''est ici le temps de mentionner les expéditions et les envois. Nous disons donc, et c''est Allah dont on implore l''aide.'
+      en: '§Mention of what happened in the second year of the hijra§
+
+
+        There happened in it many campaigns and expeditions. The greatest and most illustrious of them was the great Badr, which was in Ramadan of it, and by which Allah parted the truth from falsehood and guidance from error. This is the time to mention the campaigns and the sendings out. So we say, and it is Allah whose help is sought.'
+      id: '§Penyebutan apa yang terjadi pada tahun kedua hijrah§
+
+
+        Pada tahun itu terjadi banyak peperangan dan ekspedisi. Yang paling agung dan paling mulia adalah Badar yang besar, yang terjadi pada bulan Ramadan tahun itu, dan dengannya Allah memisahkan antara kebenaran dan kebatilan, serta petunjuk dan kesesatan. Inilah saatnya menyebutkan peperangan dan pengutusan. Maka kami katakan, dan Allah-lah tempat memohon pertolongan.'
+  - kind: discussion
+    folded: true
+    page: 236
+    quran_refs: []
+    text_ar: '§كتاب المغازي§ قال الامام محمد بن إسحاق بن يسار في كتاب السيرة بعد ذكر أحبار اليهود ونصبهم العداوة للإسلام وأهله وما نزل فيهم من الآيات، فمنهم حيي بن أخطب وأخواه أبو ياسر وجدي، وسلام بن مشكم، وكنانة بن الربيع بن أبى الحقيق، وسلام بن أبى الحقيق وهو أبو رافع الأعور، تاجر أهل الحجاز وهو الّذي قتله الصحابة بأرض خيبر كما سيأتي، والربيع بن الربيع بن أبى الحقيق، وعمرو ابن جحاش، وكعب بن الأشرف وهو من طيِّئ ثم أحد بنى نبهان وأمه من بنى النضير، وقد قتله الصحابة قبل أبى رافع كما سيأتي، وحليفاه الحجاج بن عمرو وكردم بن قيس لعنهم الله فهؤلاء من بنى النضير، ومن بنى ثعلبة بن الفطيون عبد الله بن صوريا، ولم يكن بالحجاز - بعد - أعلم بالتوراة منه. قلت: وقد قيل إنه أسلم، وابن صلوبا ومخيريق وقد أسلما يوم أحد كما سيأتي وكان حبر قومه، ومن بنى قينقاع زيد بن اللصيت، وسعد بن حنيف، ومحمود بن شيخان [حاشية: كذا في الأصلين شيخان: وفي ابن هشام: محمود بن سبحان.] وعزيز بن أبى عزيز [حاشية: كذا في النسخة الحلبية وابن هشام والسهيليّ، وفي المصرية: عزير بن أبى عزير بالراء] وعبد الله بن ضيف، وسويد بن الحارث، ورفاعة بن قيس، وفنحاص وأشيع ونعمان بن أضا، وبحري بن عمرو، وشاش بن عدي، وشاش بن قيس، وزيد بن الحارث، ونعمان بن عمير [حاشية: كذا في المصرية وفي الحلبية: عمر، وفي ابن هشام عمرو.] وسكين بن أبى سكين، وعدي بن زيد، ونعمان بن أبى أو في أبو أنس، ومحمود بن دحية، ومالك ابن صيف [حاشية: وقال ابن هشام: يقال ابن الضيف بالمعجمة.] وكعب بن راشد، وعازر ورافع بن أبى رافع، وخالد وإزار بن أبى إزار. قال ابن هشام: ويقال آزر بن أبى آزر، ورافع بن حارثة، ورافع بن حريملة، ورافع بن خارجة، ومالك ابن عوف، ورفاعة بن زيد بن التابوت، وعبد الله بن سلام. قلت: وقد تقدم إسلامه رضي الله عنه. قال ابن إسحاق: وكان حبرهم وأعلمهم، وكان اسمه الحصين فلما أسلم سماه رسول الله ﷺ عبد الله. قال ابن إسحاق: ومن بنى قريظة الزبير بن باطا ابن وهب، وعزال بن شموال [حاشية: في الحلبية: شمويل، وفي ابن هشام سموال بالسين المهملة.] وكعب بن أسد وهو صاحب عقدهم الّذي نقصوه عام الأحزاب وشمويل بن زيد، وجبل بن عمرو بن سكينة، والنحام بن زيد، وكردم بن كعب [حاشية: وفي ابن هشام: قردم بالقاف.] ووهب بن زيد ونافع بن أبى نافع، وعدي بن زيد، والحارث بن عوف، وكردم بن زيد، وأسامة بن حبيب، ورافع بن زميلة، وجبل بن أبى قشير، ووهب بن يهوذا. قال ومن بنى زريق، لبيد بن أعصم وهو الّذي سحر رسول الله ﷺ، ومن يهود بنى حارثة، كنانة بن صوريا، ومن يهود بنى عمرو بن عوف قردم بن عمرو، ومن يهود بنى النجار، سلسلة بن برهام.'
+    text:
+      fr: '§Livre des Maghāzī§
+
+
+        L''imam Muḥammad ibn Isḥāq ibn Yasār, dans le livre de la Sīra, après avoir mentionné les rabbins des juifs, l''inimitié qu''ils dressèrent contre l''islam et ses gens et les versets descendus à leur sujet, dit : d''entre eux, Ḥuyayy ibn Akhṭab et ses deux frères Abū Yāsir et Juday ; Sallām ibn Mishkam ; Kināna ibn ar-Rabīʿ ibn Abī al-Ḥuqayq ; Sallām ibn Abī al-Ḥuqayq, qui est Abū Rāfiʿ al-Aʿwar, le marchand des gens du Ḥijāz, celui que les Compagnons tuèrent en terre de Khaybar, comme on le verra ; ar-Rabīʿ ibn ar-Rabīʿ ibn Abī al-Ḥuqayq ; ʿAmr ibn Jaḥḥāsh ; Kaʿb ibn al-Ashraf, qui est de Ṭayyiʾ, puis d''entre les Banū Nabhān, et dont la mère est des Banū an-Naḍīr (les Compagnons le tuèrent avant Abū Rāfiʿ, comme on le verra), et ses deux alliés al-Ḥajjāj ibn ʿAmr et Kardam ibn Qays, qu''Allah les maudisse. Ceux-là sont des Banū an-Naḍīr. Des Banū Thaʿlaba ibn al-Fiṭyawn : ʿAbd Allāh ibn Ṣūriyā ; il n''y eut ensuite au Ḥijāz personne de plus savant que lui dans la Torah. Je dis : on a dit qu''il embrassa l''islam. Et Ibn Ṣalūbā et Mukhayrīq, qui embrassèrent l''islam le jour d''Uḥud, comme on le verra ; ce dernier était le rabbin de son peuple.
+
+
+        Des Banū Qaynuqāʿ : Zayd ibn al-Laṣīt ; Saʿd ibn Ḥunayf ; Maḥmūd ibn Shaykhān [note de l''édition : ainsi dans les deux originaux, Shaykhān ; et chez Ibn Hishām : Maḥmūd ibn Subḥān.] ; ʿAzīz ibn Abī ʿAzīz [note de l''édition : ainsi dans la copie d''Alep, chez Ibn Hishām et as-Suhaylī ; dans l''égyptienne : ʿUzayr ibn Abī ʿUzayr, avec un rāʾ] ; ʿAbd Allāh ibn Ḍayf ; Suwayd ibn al-Ḥārith ; Rifāʿa ibn Qays ; Finḥāṣ ; Ashyaʿ ; Nuʿmān ibn Aḍā ; Baḥrī ibn ʿAmr ; Shāsh ibn ʿAdī ; Shāsh ibn Qays ; Zayd ibn al-Ḥārith ; Nuʿmān ibn ʿUmayr [note de l''édition : ainsi dans l''égyptienne ; dans celle d''Alep : ʿUmar, et chez Ibn Hishām : ʿAmr.] ; Sukayn ibn Abī Sukayn ; ʿAdī ibn Zayd ; Nuʿmān ibn Abī Awfā Abū Anas ; Maḥmūd ibn Diḥya ; Mālik ibn Ṣayf [note de l''édition : et Ibn Hishām dit : on dit Ibn aḍ-Ḍayf, avec la lettre pointée.] ; Kaʿb ibn Rāshid ; ʿĀzar ; Rāfiʿ ibn Abī Rāfiʿ ; Khālid et Izār ibn Abī Izār (Ibn Hishām dit : et l''on dit Āzar ibn Abī Āzar) ; Rāfiʿ ibn Ḥāritha ; Rāfiʿ ibn Ḥuraymila ; Rāfiʿ ibn Khārija ; Mālik ibn ʿAwf ; Rifāʿa ibn Zayd ibn at-Tābūt ; et ʿAbd Allāh ibn Salām. Je dis : son islam a été mentionné plus haut, qu''Allah l''agrée. Ibn Isḥāq dit : il était leur rabbin et le plus savant d''entre eux ; son nom était al-Ḥuṣayn, et quand il embrassa l''islam, le Messager d''Allah ﷺ le nomma ʿAbd Allāh.
+
+
+        Ibn Isḥāq dit : et des Banū Qurayẓa : az-Zubayr ibn Bāṭā ibn Wahb ; ʿAzzāl ibn Shamwāl [note de l''édition : dans celle d''Alep : Shamwīl, et chez Ibn Hishām Samawʾal, avec le sīn sans points.] ; Kaʿb ibn Asad, qui est le maître de leur pacte, celui qu''ils rompirent l''année des Coalisés ; Shamwīl ibn Zayd ; Jabal ibn ʿAmr ibn Sukayna ; an-Naḥḥām ibn Zayd ; Kardam ibn Kaʿb [note de l''édition : et chez Ibn Hishām : Qardam, avec un qāf.] ; Wahb ibn Zayd ; Nāfiʿ ibn Abī Nāfiʿ ; ʿAdī ibn Zayd ; al-Ḥārith ibn ʿAwf ; Kardam ibn Zayd ; Usāma ibn Ḥabīb ; Rāfiʿ ibn Zumayla ; Jabal ibn Abī Qushayr ; et Wahb ibn Yahūdhā. Il dit : et des Banū Zurayq : Labīd ibn Aʿṣam, qui est celui qui ensorcela le Messager d''Allah ﷺ. Des juifs des Banū Ḥāritha : Kināna ibn Ṣūriyā. Des juifs des Banū ʿAmr ibn ʿAwf : Qardam ibn ʿAmr. Et des juifs des Banū an-Najjār : Silsila ibn Barhām.'
+      en: '§Book of the Maghazi§
+
+
+        Imam Muhammad ibn Ishaq ibn Yasar said in the book of the Sira, after mentioning the rabbis of the Jews, the enmity they set up against Islam and its people and the verses that came down about them: among them are Huyayy ibn Akhtab and his two brothers Abu Yasir and Juday; Sallam ibn Mishkam; Kinana ibn ar-Rabi'' ibn Abi al-Huqayq; Sallam ibn Abi al-Huqayq, who is Abu Rafi'' al-A''war, the merchant of the people of the Hijaz, the one whom the Companions killed in the land of Khaybar, as will come; ar-Rabi'' ibn ar-Rabi'' ibn Abi al-Huqayq; ''Amr ibn Jahhash; Ka''b ibn al-Ashraf, who is of Tayyi'', then one of the Banu Nabhan, and whose mother is of the Banu an-Nadir (the Companions killed him before Abu Rafi'', as will come), and his two allies al-Hajjaj ibn ''Amr and Kardam ibn Qays, may Allah curse them. Those are of the Banu an-Nadir. Of the Banu Tha''laba ibn al-Fityawn: ''Abdullah ibn Suriya; there was not in the Hijaz, afterwards, anyone more learned in the Torah than he. I say: it has been said that he embraced Islam. And Ibn Saluba and Mukhayriq, who embraced Islam on the day of Uhud, as will come; he was the rabbi of his people.
+
+
+        Of the Banu Qaynuqa'': Zayd ibn al-Lasit; Sa''d ibn Hunayf; Mahmud ibn Shaykhan [note from the edition: so in the two originals, Shaykhan; and in Ibn Hisham: Mahmud ibn Subhan.]; ''Aziz ibn Abi ''Aziz [note from the edition: so in the Aleppo copy, in Ibn Hisham and as-Suhayli; in the Egyptian: ''Uzayr ibn Abi ''Uzayr, with a ra'']; ''Abdullah ibn Dayf; Suwayd ibn al-Harith; Rifa''a ibn Qays; Finhas; Ashya''; Nu''man ibn Ada; Bahri ibn ''Amr; Shash ibn ''Adi; Shash ibn Qays; Zayd ibn al-Harith; Nu''man ibn ''Umayr [note from the edition: so in the Egyptian; in the Aleppo: ''Umar, and in Ibn Hisham: ''Amr.]; Sukayn ibn Abi Sukayn; ''Adi ibn Zayd; Nu''man ibn Abi Awfa Abu Anas; Mahmud ibn Dihya; Malik ibn Sayf [note from the edition: and Ibn Hisham said: it is said Ibn ad-Dayf, with the dotted letter.]; Ka''b ibn Rashid; ''Azar; Rafi'' ibn Abi Rafi''; Khalid and Izar ibn Abi Izar (Ibn Hisham said: and it is said Azar ibn Abi Azar); Rafi'' ibn Haritha; Rafi'' ibn Huraymila; Rafi'' ibn Kharija; Malik ibn ''Awf; Rifa''a ibn Zayd ibn at-Tabut; and ''Abdullah ibn Salam. I say: his Islam has been mentioned above, may Allah be pleased with him. Ibn Ishaq said: he was their rabbi and the most learned of them; his name was al-Husayn, and when he embraced Islam the Messenger of Allah ﷺ named him ''Abdullah.
+
+
+        Ibn Ishaq said: and of the Banu Qurayza: az-Zubayr ibn Bata ibn Wahb; ''Azzal ibn Shamwal [note from the edition: in the Aleppo: Shamwil, and in Ibn Hisham Samaw''al, with the undotted sin.]; Ka''b ibn Asad, who is the holder of their pact, which they broke in the year of the Confederates; Shamwil ibn Zayd; Jabal ibn ''Amr ibn Sukayna; an-Nahham ibn Zayd; Kardam ibn Ka''b [note from the edition: and in Ibn Hisham: Qardam, with a qaf.]; Wahb ibn Zayd; Nafi'' ibn Abi Nafi''; ''Adi ibn Zayd; al-Harith ibn ''Awf; Kardam ibn Zayd; Usama ibn Habib; Rafi'' ibn Zumayla; Jabal ibn Abi Qushayr; and Wahb ibn Yahudha. He said: and of the Banu Zurayq: Labid ibn A''sam, who is the one who bewitched the Messenger of Allah ﷺ. Of the Jews of the Banu Haritha: Kinana ibn Suriya. Of the Jews of the Banu ''Amr ibn ''Awf: Qardam ibn ''Amr. And of the Jews of the Banu an-Najjar: Silsila ibn Barham.'
+      id: '§Kitab al-Maghazi§
+
+
+        Imam Muhammad bin Ishaq bin Yasar berkata dalam kitab as-Sirah, setelah menyebutkan para pendeta Yahudi, permusuhan yang mereka tegakkan terhadap Islam dan pemeluknya serta ayat-ayat yang turun tentang mereka: di antara mereka Huyai bin Akhthab dan kedua saudaranya Abu Yasir dan Judai; Sallam bin Misykam; Kinanah bin ar-Rabi'' bin Abi al-Huqaiq; Sallam bin Abi al-Huqaiq, yaitu Abu Rafi'' al-A''war, pedagang penduduk Hijaz, yang dibunuh para sahabat di negeri Khaibar sebagaimana akan datang; ar-Rabi'' bin ar-Rabi'' bin Abi al-Huqaiq; ''Amr bin Jahhasy; Ka''b bin al-Asyraf, yang berasal dari Thayyi'', lalu salah seorang Bani Nabhan, dan ibunya dari Bani an-Nadhir (para sahabat membunuhnya sebelum Abu Rafi'' sebagaimana akan datang), dan kedua sekutunya al-Hajjaj bin ''Amr dan Kardam bin Qais, semoga Allah melaknat mereka. Mereka ini dari Bani an-Nadhir. Dari Bani Tsa''labah bin al-Fithyaun: ''Abdullah bin Shuriya; tidak ada di Hijaz sesudahnya orang yang lebih mengetahui Taurat daripadanya. Aku katakan: dikatakan bahwa ia masuk Islam. Dan Ibnu Shaluba dan Mukhairiq, yang masuk Islam pada hari Uhud sebagaimana akan datang; ia pendeta kaumnya.
+
+
+        Dari Bani Qainuqa'': Zaid bin al-Lashit; Sa''d bin Hunaif; Mahmud bin Syaikhan [catatan edisi: demikian dalam kedua naskah asli, Syaikhan; dan pada Ibnu Hisyam: Mahmud bin Subhan.]; ''Aziz bin Abi ''Aziz [catatan edisi: demikian dalam naskah Aleppo, Ibnu Hisyam dan as-Suhaili; dalam naskah Mesir: ''Uzair bin Abi ''Uzair, dengan ra'']; ''Abdullah bin Dhaif; Suwaid bin al-Harits; Rifa''ah bin Qais; Finhash; Asyya''; Nu''man bin Adha; Bahri bin ''Amr; Syasy bin ''Adi; Syasy bin Qais; Zaid bin al-Harits; Nu''man bin ''Umair [catatan edisi: demikian dalam naskah Mesir; dalam naskah Aleppo: ''Umar, dan pada Ibnu Hisyam: ''Amr.]; Sukain bin Abi Sukain; ''Adi bin Zaid; Nu''man bin Abi Aufa Abu Anas; Mahmud bin Dihyah; Malik bin Shaif [catatan edisi: dan Ibnu Hisyam berkata: dikatakan Ibnu adh-Dhaif, dengan huruf bertitik.]; Ka''b bin Rasyid; ''Azar; Rafi'' bin Abi Rafi''; Khalid dan Izar bin Abi Izar (Ibnu Hisyam berkata: dan dikatakan Azar bin Abi Azar); Rafi'' bin Haritsah; Rafi'' bin Huraimilah; Rafi'' bin Kharijah; Malik bin ''Auf; Rifa''ah bin Zaid bin at-Tabut; dan ''Abdullah bin Salam. Aku katakan: keislamannya telah disebutkan terdahulu, semoga Allah meridainya. Ibnu Ishaq berkata: ia pendeta mereka dan yang paling berilmu di antara mereka; namanya al-Hushain, dan ketika ia masuk Islam, Rasulullah ﷺ menamainya ''Abdullah.
+
+
+        Ibnu Ishaq berkata: dan dari Bani Quraizhah: az-Zubair bin Batha bin Wahb; ''Azzal bin Syamwal [catatan edisi: dalam naskah Aleppo: Syamwil, dan pada Ibnu Hisyam Samau''al, dengan sin tanpa titik.]; Ka''b bin Asad, yaitu pemegang perjanjian mereka yang mereka batalkan pada tahun al-Ahzab; Syamwil bin Zaid; Jabal bin ''Amr bin Sukainah; an-Nahham bin Zaid; Kardam bin Ka''b [catatan edisi: dan pada Ibnu Hisyam: Qardam, dengan qaf.]; Wahb bin Zaid; Nafi'' bin Abi Nafi''; ''Adi bin Zaid; al-Harits bin ''Auf; Kardam bin Zaid; Usamah bin Habib; Rafi'' bin Zumailah; Jabal bin Abi Qusyair; dan Wahb bin Yahudza. Ia berkata: dan dari Bani Zuraiq: Labid bin A''sham, yaitu yang menyihir Rasulullah ﷺ. Dari orang Yahudi Bani Haritsah: Kinanah bin Shuriya. Dari orang Yahudi Bani ''Amr bin ''Auf: Qardam bin ''Amr. Dan dari orang Yahudi Bani an-Najjar: Silsilah bin Barham.'
+  - kind: text
+    folded: false
+    page: 237
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: فهؤلاء أحبار يهود وأهل الشرور والعداوة لرسول الله ﷺ، وأصحابه رضي الله عنهم، وأصحاب المسألة الذين يكثرون الأسئلة لرسول الله ﷺ على وجه التعنت والعناد والكفر قال وأصحاب النصب لأمر الإسلام ليطفئوه إلا ما كان من عبد الله بن سلام ومخيريق، ثم ذكر إسلام عبد الله بن سلام وإسلام عمته خالدة كما قدمناه وذكر إسلام مخيريق يوم أحد كما سيأتي وأنه قال لقومه - وكان يوم السبت - يا معشر يهود والله إنكم لتعلمون أن نصر محمد عليكم لحق، قالوا إن اليوم يوم السبت، قال لا سبت لكم. ثم أخذ سلاحه وخرج وعهد إلى من وراءه من قومه إن قتلت هذا اليوم فأموالى لمحمد يرى فيها ما أراه الله - وكان كثير الأموال - ثم لحق برسول الله ﷺ فقاتل حتى قتل رضي الله عنه، قال فكان رسول الله ﷺ يقول فيما بلغني «مخيريق خير يهود».'
+    text:
+      fr: 'Ibn Isḥāq dit : tels sont les docteurs des juifs, les gens du mal et de l''inimitié envers le Messager d''Allah ﷺ et ses compagnons, qu''Allah les agrée, les gens des questions, qui multipliaient les demandes au Messager d''Allah ﷺ par chicane, obstination et mécréance. Il dit : et les gens dressés contre l''affaire de l''islam pour l''éteindre, sauf ʿAbd Allāh ibn Salām et Mukhayrīq. Puis il mentionna l''islam de ʿAbd Allāh ibn Salām et l''islam de sa tante Khālida, comme nous l''avons donné.
+
+
+        Il mentionna l''islam de Mukhayrīq le jour d''Uḥud, comme cela viendra, et qu''il dit à son peuple, et c''était le jour du sabbat : ô assemblée des juifs, par Allah, vous savez bien que secourir Muḥammad est pour vous un devoir. Ils dirent : aujourd''hui est le jour du sabbat. Il dit : pas de sabbat pour vous. Puis il prit ses armes et sortit, et il recommanda à ceux de son peuple qu''il laissait derrière lui : si je suis tué ce jour, mes biens sont à Muḥammad, qu''il en décide selon ce qu''Allah lui montre. Il avait beaucoup de biens. Puis il rejoignit le Messager d''Allah ﷺ et combattit jusqu''à être tué, qu''Allah l''agrée. Il dit : le Messager d''Allah ﷺ disait, à ce qui m''est parvenu : « Mukhayrīq est le meilleur des juifs. »'
+      en: 'Ibn Ishaq said: these are the rabbis of the Jews, the people of evil and enmity to the Messenger of Allah ﷺ and his companions, may Allah be pleased with them, the people of questions, who multiplied their asking of the Messenger of Allah ﷺ out of quibbling, obstinacy and unbelief. He said: and the people set against the affair of Islam to put it out, except ''Abd Allah ibn Salam and Mukhayriq. Then he mentioned the Islam of ''Abd Allah ibn Salam and the Islam of his aunt Khalida, as we have given.
+
+
+        He mentioned the Islam of Mukhayriq on the day of Uhud, as will come, and that he said to his people, and it was the day of the Sabbath: O assembly of Jews, by Allah, you surely know that to help Muhammad is a duty upon you. They said: today is the day of the Sabbath. He said: there is no Sabbath for you. Then he took his weapons and went out, and he charged those of his people he left behind: if I am killed this day, my property is for Muhammad, let him decide on it as Allah shows him. He had much property. Then he joined the Messenger of Allah ﷺ and fought until he was killed, may Allah be pleased with him. He said: the Messenger of Allah ﷺ used to say, by what has reached me: "Mukhayriq is the best of the Jews."'
+      id: 'Ibnu Ishaq berkata: mereka inilah para rabi Yahudi, orang-orang yang jahat dan memusuhi Rasulullah ﷺ dan para sahabatnya, semoga Allah meridai mereka, orang-orang yang suka bertanya, yang memperbanyak pertanyaan kepada Rasulullah ﷺ karena mencari-cari kesulitan, keras kepala, dan kekafiran. Ia berkata: dan orang-orang yang menentang urusan Islam untuk memadamkannya, kecuali ''Abdullah bin Salam dan Mukhairiq. Kemudian ia menyebutkan Islamnya ''Abdullah bin Salam dan Islamnya bibinya Khalidah, seperti telah kami sampaikan.
+
+
+        Ia menyebutkan Islamnya Mukhairiq pada hari Uhud, seperti akan datang, dan bahwa ia berkata kepada kaumnya, dan itu hari Sabat: wahai golongan Yahudi, demi Allah, kalian sungguh mengetahui bahwa menolong Muhammad adalah kewajiban atas kalian. Mereka berkata: hari ini hari Sabat. Ia berkata: tidak ada Sabat bagi kalian. Kemudian ia mengambil senjatanya dan keluar, dan berpesan kepada orang-orang kaumnya yang ditinggalkannya: jika aku terbunuh hari ini, hartaku untuk Muhammad, ia memutuskannya menurut apa yang Allah perlihatkan kepadanya. Ia banyak hartanya. Kemudian ia menyusul Rasulullah ﷺ dan bertempur hingga terbunuh, semoga Allah meridainya. Ia berkata: Rasulullah ﷺ bersabda, menurut apa yang sampai kepadaku: "Mukhairiq adalah sebaik-baik orang Yahudi."'
+  quiz:
+  - block: 0
+    question:
+      ar: ما أعظم مغازي السنة الثانية وأجلها؟
+      fr: Quelle fut la plus immense et la plus illustre des expéditions de la deuxième année ?
+      en: What was the greatest and most illustrious of the campaigns of the second year?
+      id: Apa peperangan terbesar dan termulia pada tahun kedua?
+    options:
+      ar:
+      - بدر الكبرى
+      - غزوة الأبواء
+      - غزوة العشيرة
+      - غزوة بواط
+      fr:
+      - La grande Badr
+      - L'expédition d'al-Abwāʾ
+      - L'expédition d'al-ʿUshayra
+      - L'expédition de Buwāṭ
+      en:
+      - The great Badr
+      - The campaign of al-Abwa'
+      - The campaign of al-'Ushayra
+      - The campaign of Buwat
+      id:
+      - Badar yang besar
+      - Perang al-Abwa'
+      - Perang al-'Usyairah
+      - Perang Buwath
+  - block: 2
+    question:
+      ar: بم أوصى مخيريق إن قتل؟
+      fr: Que recommanda Mukhayrīq pour le cas où il serait tué ?
+      en: What did Mukhayriq instruct should he be killed?
+      id: Apa wasiat Mukhairiq bila ia terbunuh?
+    options:
+      ar:
+      - أن أمواله لمحمد يرى فيها ما أراه الله
+      - أن أمواله لقومه
+      - أن تباع أمواله
+      - أن يدفن بمكة
+      fr:
+      - Que ses biens soient à Muḥammad, selon ce qu'Allah lui montre
+      - Que ses biens soient à son peuple
+      - Que ses biens soient vendus
+      - Qu'on l'enterre à La Mecque
+      en:
+      - That his wealth be Muhammad's, to decide as Allah shows him
+      - That his wealth be his people's
+      - That his wealth be sold
+      - That he be buried in Mecca
+      id:
+      - Hartanya untuk Muhammad, menurut apa yang Allah tunjukkan kepadanya
+      - Hartanya untuk kaumnya
+      - Hartanya dijual
+      - Ia dikubur di Makkah
+  - block: 2
+    question:
+      ar: ماذا كان رسول الله يقول في مخيريق فيما بلغ ابن إسحاق؟
+      fr: Que disait le Messager d'Allah de Mukhayrīq, à ce qui parvint à Ibn Isḥāq ?
+      en: What did the Messenger of Allah say of Mukhayriq, by what reached Ibn Ishaq?
+      id: Apa yang dikatakan Rasulullah tentang Mukhairiq, menurut yang sampai kepada Ibnu Ishaq?
+    options:
+      ar:
+      - مخيريق خير يهود
+      - مخيريق حبر الحجاز
+      - مخيريق أغنى يهود
+      - مخيريق سيد قومه
+      fr:
+      - Mukhayrīq est le meilleur des juifs
+      - Mukhayrīq est le docteur du Ḥijāz
+      - Mukhayrīq est le plus riche des juifs
+      - Mukhayrīq est le chef de son peuple
+      en:
+      - Mukhayriq is the best of the Jews
+      - Mukhayriq is the rabbi of the Hijaz
+      - Mukhayriq is the richest of the Jews
+      - Mukhayriq is the chief of his people
+      id:
+      - Mukhairiq adalah yang terbaik dari kaum Yahudi
+      - Mukhairiq adalah rabi Hijaz
+      - Mukhairiq adalah yang terkaya dari kaum Yahudi
+      - Mukhairiq adalah pemimpin kaumnya
+- id: annee2.02
+  title:
+    ar: المنافقون من الأوس
+    fr: Les hypocrites des Aws
+    en: The hypocrites of the Aws
+    id: Orang-orang munafik suku Aus
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 237
+    quran_refs:
+    - 9:74
+    text_ar: '§فصل§ ثم ذكر ابن إسحاق من مال إلى هؤلاء الاضداد من اليهود من المنافقين من الأوس والخزرج فمن الأوس زوى [حاشية: وفي ابن هشام: زرى بالراء بدل الواو.] بن الحارث، وجلاس بن سويد بن الصامت الأنصاري وفيه نزل ﴿يَحْلِفُونَ بِاللهِ ما قالُوا وَلَقَدْ قالُوا كَلِمَةَ الْكُفْرِ وَكَفَرُوا بَعْدَ إِسْلامِهِمْ﴾ وذلك أنه قال حين تخلف عن غزوة تبوك لئن كان هذا الرجل صادقا لنحن شر من الحمر، فنماها ابن امرأته عمير بن سعد إلى رسول الله ﷺ فأنكر الجلاس ذلك وحلف ما قال فنزل فيه ذلك. قال وقد زعموا أنه تاب وحسنت توبته حتى عرف منه الإسلام والخير'
+    text:
+      fr: '§Section§
+
+
+        Puis Ibn Isḥāq mentionna ceux des hypocrites, parmi les Aws et les Khazraj, qui penchèrent vers ces adversaires parmi les juifs. Parmi les Aws : Zuwayy [note de l''édition : chez Ibn Hishām : Zurayy, avec un rāʾ au lieu du wāw] ibn al-Ḥārith et Julās ibn Suwayd ibn aṣ-Ṣāmit l''Anṣārī. C''est sur lui que descendit {Ils jurent par Allah qu''ils n''ont rien dit. Ils ont pourtant dit la parole de la mécréance et ont mécru après leur islam}. C''est qu''il dit, quand il resta en arrière de l''expédition de Tabūk : si cet homme est véridique, nous sommes pires que les ânes. Le fils de sa femme, ʿUmayr ibn Saʿd, le rapporta au Messager d''Allah ﷺ. Al-Julās le nia et jura qu''il ne l''avait pas dit, et cela descendit sur lui. Il dit : on a prétendu qu''il se repentit et que son repentir fut beau, au point qu''on reconnut de lui l''islam et le bien.'
+      en: '§Section§
+
+
+        Then Ibn Ishaq mentioned those of the hypocrites, among the Aws and the Khazraj, who leaned to these adversaries among the Jews. Of the Aws: Zuwayy [note from the edition: in Ibn Hisham: Zurayy, with a ra'' in place of the waw] ibn al-Harith and Julas ibn Suwayd ibn as-Samit the Ansari. It was about him that there came down {They swear by Allah that they said nothing. Yet they did say the word of unbelief, and disbelieved after their Islam}. That was because he said, when he stayed behind from the campaign of Tabuk: if this man is truthful, we are worse than donkeys. The son of his wife, ''Umayr ibn Sa''d, carried it to the Messenger of Allah ﷺ. Al-Julas denied that and swore that he had not said it, and that came down about him. He said: they have claimed that he repented and that his repentance was fine, until Islam and good were known of him.'
+      id: '§Pasal§
+
+
+        Kemudian Ibnu Ishaq menyebutkan orang-orang munafik dari suku Aus dan Khazraj yang condong kepada para penentang dari kaum Yahudi ini. Dari suku Aus: Zuwai [catatan edisi: pada Ibnu Hisyam: Zurai, dengan ra sebagai ganti wau] bin al-Harits dan Julas bin Suwaid bin ash-Shamit al-Anshari. Tentangnya turun {Mereka bersumpah demi Allah bahwa mereka tidak mengatakan apa-apa. Padahal mereka telah mengatakan perkataan kekafiran dan kafir sesudah Islam mereka}. Itu karena ia berkata, ketika tertinggal dari perang Tabuk: jika lelaki ini benar, sungguh kami lebih buruk daripada keledai. Anak istrinya, ''Umair bin Sa''d, menyampaikannya kepada Rasulullah ﷺ. Al-Julas mengingkarinya dan bersumpah bahwa ia tidak mengatakannya, lalu turunlah ayat itu tentangnya. Ia berkata: mereka menyatakan bahwa ia bertobat dan tobatnya baik, hingga dikenal darinya Islam dan kebaikan.'
+  - kind: hadith
+    folded: true
+    page: 237
+    quran_refs:
+    - 3:86
+    text_ar: 'قال وأخوه الحارث بن سويد، وهو الّذي قتل المجذر بن ذياد البلوى وقيس ابن زيد أحد بنى ضبيعة يوم أحد، خرج مع المسلمين وكان منافقا فلما التقى الناس. عدا عليهما فقتلهما ثم لحق بقريش. قال ابن هشام: وكان المجذر قد قتل أباه سويد بن الصامت في بعض حروب الجاهلية فاخذ بثأر أبيه منه يوم أحد، كذا قال ابن هشام. وقد ذكر ابن إسحاق أن الّذي قتل سويد بن الصامت إنما هو معاذ بن عفراء قتله في غير حرب قبل يوم بعاث رماه بسهم فقتله. وأنكر ابن هشام أن يكون الحارث قتل قيس بن زيد، قال لأن ابن إسحاق لم يذكره في قتلى أحد. قال ابن إسحاق: وقد كان رسول الله ﷺ. أمر عمر بن الخطاب بقتله ان هو ظفر به، فبعث الحارث إلى أخيه الجلاس يطلب له التوبة ليرجع إلى قومه، فانزل الله - فيما بلعني عن ابن عباس - ﴿كَيْفَ يَهْدِي اللهُ قَوْماً كَفَرُوا بَعْدَ إِيمانِهِمْ وَشَهِدُوا أَنَّ الرَّسُولَ حَقٌّ وَجاءَهُمُ الْبَيِّناتُ وَاللهُ لا يَهْدِي الْقَوْمَ الظّالِمِينَ﴾ إلى آخر القصة.'
+    text:
+      fr: 'Il dit : et son frère al-Ḥārith ibn Suwayd. C''est lui qui tua al-Mujadhdhar ibn Dhiyād al-Balawī et Qays ibn Zayd, l''un des Banū Ḍubayʿa, le jour d''Uḥud. Il sortit avec les musulmans, et c''était un hypocrite. Quand les gens se rencontrèrent, il se jeta sur les deux, les tua, puis rejoignit Quraysh. Ibn Hishām dit : al-Mujadhdhar avait tué son père, Suwayd ibn aṣ-Ṣāmit, dans l''une des guerres du temps de l''ignorance, et il vengea son père sur lui le jour d''Uḥud. Ainsi a dit Ibn Hishām. Ibn Isḥāq a mentionné que celui qui tua Suwayd ibn aṣ-Ṣāmit est plutôt Muʿādh ibn ʿAfrāʾ. Il le tua hors de toute guerre, avant le jour de Buʿāth, en lui tirant une flèche qui le tua. Ibn Hishām a nié qu''al-Ḥārith ait tué Qays ibn Zayd, car, dit-il, Ibn Isḥāq ne l''a pas mentionné parmi les tués d''Uḥud.
+
+
+        Ibn Isḥāq dit : le Messager d''Allah ﷺ avait ordonné à ʿUmar ibn al-Khaṭṭāb de le tuer s''il s''emparait de lui. Al-Ḥārith envoya demander à son frère al-Julās le repentir, pour revenir à son peuple. Allah fit descendre, à ce qui m''est parvenu d''Ibn ʿAbbās : {Comment Allah guiderait-il un peuple qui a mécru après avoir cru, après avoir témoigné que le Messager est vérité et après que les preuves leur sont venues ? Allah ne guide pas le peuple injuste}, jusqu''à la fin du récit.'
+      en: 'He said: and his brother al-Harith ibn Suwayd. It is he who killed al-Mujadhdhar ibn Dhiyad al-Balawi and Qays ibn Zayd, one of the Banu Dubay''a, on the day of Uhud. He went out with the Muslims, and he was a hypocrite. When the people met, he fell on the two of them and killed them, then joined Quraysh. Ibn Hisham said: al-Mujadhdhar had killed his father, Suwayd ibn as-Samit, in one of the wars of the time of ignorance, and he took revenge for his father on him on the day of Uhud. So said Ibn Hisham. Ibn Ishaq mentioned that the one who killed Suwayd ibn as-Samit was rather Mu''adh ibn ''Afra''. He killed him outside any war, before the day of Bu''ath, shooting him with an arrow that killed him. Ibn Hisham denied that al-Harith killed Qays ibn Zayd, because, he said, Ibn Ishaq did not mention him among the slain of Uhud.
+
+
+        Ibn Ishaq said: the Messenger of Allah ﷺ had commanded ''Umar ibn al-Khattab to kill him if he got hold of him. Al-Harith sent to his brother al-Julas seeking repentance, so as to come back to his people. Allah sent down, by what has reached me from Ibn ''Abbas: {How would Allah guide a people who disbelieved after they had believed, and had borne witness that the Messenger is truth, and the clear proofs had come to them? Allah does not guide the wrongdoing people}, to the end of the story.'
+      id: 'Ia berkata: dan saudaranya al-Harits bin Suwaid. Dialah yang membunuh al-Mujadzdzar bin Dziyad al-Balawi dan Qais bin Zaid, salah seorang Bani Dhubai''ah, pada hari Uhud. Ia keluar bersama kaum muslimin, dan ia seorang munafik. Ketika orang-orang bertemu, ia menyerang keduanya dan membunuh keduanya, kemudian bergabung dengan Quraisy. Ibnu Hisyam berkata: al-Mujadzdzar telah membunuh ayahnya, Suwaid bin ash-Shamit, dalam salah satu perang masa jahiliah, lalu ia membalaskan ayahnya atasnya pada hari Uhud. Demikian kata Ibnu Hisyam. Ibnu Ishaq menyebutkan bahwa yang membunuh Suwaid bin ash-Shamit justru Mu''adz bin ''Afra''. Ia membunuhnya di luar perang, sebelum hari Bu''ats, dengan memanahnya dengan sebatang anak panah yang membunuhnya. Ibnu Hisyam mengingkari bahwa al-Harits membunuh Qais bin Zaid, karena, katanya, Ibnu Ishaq tidak menyebutkannya di antara korban Uhud.
+
+
+        Ibnu Ishaq berkata: Rasulullah ﷺ telah memerintahkan ''Umar bin al-Khaththab untuk membunuhnya jika ia menangkapnya. Al-Harits mengutus kepada saudaranya al-Julas meminta tobat agar kembali kepada kaumnya. Allah menurunkan, menurut apa yang sampai kepadaku dari Ibnu ''Abbas: {Bagaimana Allah memberi petunjuk kepada kaum yang kafir sesudah mereka beriman, dan telah bersaksi bahwa Rasul itu benar, dan bukti-bukti yang nyata telah datang kepada mereka? Allah tidak memberi petunjuk kepada kaum yang zalim}, hingga akhir kisah.'
+  - kind: text
+    folded: false
+    page: 238
+    quran_refs:
+    - 9:61
+    - '33:12'
+    text_ar: 'قال: وبجاد بن عثمان بن عامر، ونبتل بن الحارث وهو الّذي قال فيه رسول الله ﷺ: «من أحب أن ينظر إلى شيطان فلينظر إلى هذا» وكان جسيما أدلم ثائر شعر الرأس أحمر العينين أسفع الخدين، وكان يسمع الكلام من رسول الله ﷺ ثم ينقله إلى المنافقين وهو الّذي قال. إنما محمد أذن، من حدثه بشيء صدقه. فانزل الله فيه ﴿وَمِنْهُمُ الَّذِينَ يُؤْذُونَ النَّبِيَّ وَيَقُولُونَ هُوَ أُذُنٌ﴾ الآية. قال: وأبو حبيبة بن الأزعر وكان ممن بنى مسجد الضرار، وثعلبة بن حاطب ومعتب بن قشير، وهما اللذان عاهدا الله لئن آتانا من فضله لنصدقن ثم نكثا، فنزل فيهما ذلك، ومعتب هو الّذي قال يوم أحد: لو كان لنا من الأمر شيء ما قتلنا هاهنا فنزل فيه الآية. وهو الّذي قال يوم الأحزاب كان محمد يعدنا أنا نأكل كنوز كسرى وقيصر، واحدنا لا يؤمن أن يذهب إلى الغائط فنزل فيه ﴿وَإِذْ يَقُولُ الْمُنافِقُونَ وَالَّذِينَ فِي قُلُوبِهِمْ مَرَضٌ ما وَعَدَنَا اللهُ وَرَسُولُهُ إِلاّ غُرُوراً﴾.'
+    text:
+      fr: 'Il dit : et Bijād ibn ʿUthmān ibn ʿĀmir, et Nabtal ibn al-Ḥārith. C''est de lui que le Messager d''Allah ﷺ dit : « Qui aime regarder un diable, qu''il regarde celui-ci. » Il était corpulent, de teint sombre, les cheveux de la tête ébouriffés, les yeux rouges, les joues noirâtres. Il écoutait les paroles du Messager d''Allah ﷺ, puis les rapportait aux hypocrites. C''est lui qui dit : Muḥammad n''est qu''une oreille, qui lui raconte une chose, il le croit. Allah fit descendre à son sujet {Parmi eux il en est qui offensent le Prophète et disent : il est une oreille}, le verset.
+
+
+        Il dit : et Abū Ḥabība ibn al-Azʿar, qui fut de ceux qui bâtirent la mosquée du tort, Thaʿlaba ibn Ḥāṭib et Muʿattib ibn Qushayr. Ces deux-là prirent engagement envers Allah : s''Il nous donne de Sa grâce, nous ferons l''aumône, puis ils rompirent, et cela descendit sur eux. Muʿattib est celui qui dit, le jour d''Uḥud : si nous avions quelque part à l''affaire, nous n''aurions pas été tués ici, et le verset descendit sur lui. C''est lui qui dit, le jour des Coalisés : Muḥammad nous promettait que nous mangerions les trésors de Kisrā et de César, et l''un de nous n''est pas en sûreté quand il va faire ses besoins. Sur lui descendit {Quand les hypocrites et ceux qui ont une maladie dans le cœur disaient : Allah et Son messager ne nous ont promis que tromperie}.'
+      en: 'He said: and Bijad ibn ''Uthman ibn ''Amir, and Nabtal ibn al-Harith. It is of him that the Messenger of Allah ﷺ said: "Whoever likes to look at a devil, let him look at this one." He was big-bodied, dark of color, the hair of his head disheveled, red-eyed, his cheeks blackish. He would listen to the talk of the Messenger of Allah ﷺ, then carry it to the hypocrites. It is he who said: Muhammad is but an ear, whoever tells him a thing, he believes him. Allah sent down about him {Among them are those who hurt the Prophet and say: he is an ear}, the verse.
+
+
+        He said: and Abu Habiba ibn al-Az''ar, who was of those who built the mosque of harm, Tha''laba ibn Hatib and Mu''attib ibn Qushayr. These two made a pledge to Allah: if He gives us of His bounty, we shall give alms, then they broke it, and that came down about them. Mu''attib is the one who said on the day of Uhud: had we any part in the affair, we would not have been killed here, and the verse came down about him. It is he who said on the day of the Confederates: Muhammad used to promise us that we would eat the treasures of Kisra and Caesar, and one of us is not safe in going to relieve himself. About him came down {When the hypocrites and those in whose hearts is a sickness were saying: Allah and His messenger promised us nothing but delusion}.'
+      id: 'Ia berkata: dan Bijad bin ''Utsman bin ''Amir, dan Nabtal bin al-Harits. Tentangnya Rasulullah ﷺ bersabda: "Siapa yang suka melihat setan, lihatlah orang ini." Ia bertubuh besar, berkulit gelap, rambut kepalanya kusut, matanya merah, pipinya kehitam-hitaman. Ia mendengarkan pembicaraan Rasulullah ﷺ, kemudian menyampaikannya kepada orang-orang munafik. Dialah yang berkata: Muhammad itu hanyalah telinga, siapa yang menceritakan sesuatu kepadanya, ia mempercayainya. Allah menurunkan tentangnya {Di antara mereka ada yang menyakiti Nabi dan berkata: ia adalah telinga}, ayat itu.
+
+
+        Ia berkata: dan Abu Habibah bin al-Az''ar, yang termasuk pembangun masjid dhirar, Tsa''labah bin Hathib, dan Mu''attib bin Qusyair. Dua orang inilah yang berjanji kepada Allah: jika Dia memberi kami dari karunia-Nya, kami akan bersedekah, kemudian keduanya melanggar, lalu ayat itu turun tentang keduanya. Mu''attib-lah yang berkata pada hari Uhud: seandainya kami mempunyai bagian dalam urusan ini, kami tidak akan terbunuh di sini, lalu ayat turun tentangnya. Dialah yang berkata pada hari Ahzab: Muhammad menjanjikan kepada kami bahwa kami akan memakan perbendaharaan Kisra dan Kaisar, sedangkan seorang dari kami tidak aman pergi buang hajat. Tentangnya turun {Ketika orang-orang munafik dan orang-orang yang dalam hatinya ada penyakit berkata: Allah dan Rasul-Nya tidak menjanjikan kepada kami selain tipu daya}.'
+  - kind: chain
+    folded: true
+    page: 238
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: والحارث بن حاطب. قال ابن هشام. ومعتب بن قشير وثعلبة والحارث ابنا حاطب، وهما من بنى أمية بن زيد من أهل بدر وليسوا من المنافقين فيما ذكر لي من أثق به من أهل العلم. قال وقد ذكر ابن إسحاق ثعلبة والحارث في بنى أمية بن زيد في أسماء أهل بدر.'
+    text:
+      fr: 'Ibn Isḥāq dit : et al-Ḥārith ibn Ḥāṭib. Ibn Hishām dit : Muʿattib ibn Qushayr, Thaʿlaba et al-Ḥārith, les deux fils de Ḥāṭib, qui sont des Banū Umayya ibn Zayd, sont des gens de Badr et ne sont pas des hypocrites, d''après ce que m''a mentionné quelqu''un en qui j''ai confiance parmi les gens de science. Il dit : Ibn Isḥāq a mentionné Thaʿlaba et al-Ḥārith, chez les Banū Umayya ibn Zayd, parmi les noms des gens de Badr.'
+      en: 'Ibn Ishaq said: and al-Harith ibn Hatib. Ibn Hisham said: Mu''attib ibn Qushayr, Tha''laba and al-Harith, the two sons of Hatib, who are of the Banu Umayya ibn Zayd, are of the people of Badr and are not of the hypocrites, by what one whom I trust of the people of knowledge mentioned to me. He said: Ibn Ishaq mentioned Tha''laba and al-Harith, among the Banu Umayya ibn Zayd, in the names of the people of Badr.'
+      id: 'Ibnu Ishaq berkata: dan al-Harits bin Hathib. Ibnu Hisyam berkata: Mu''attib bin Qusyair, Tsa''labah, dan al-Harits, dua putra Hathib, yang termasuk Bani Umayyah bin Zaid, adalah ahli Badar dan bukan orang munafik, menurut apa yang disebutkan kepadaku oleh orang yang kupercaya dari ahli ilmu. Ia berkata: Ibnu Ishaq telah menyebutkan Tsa''labah dan al-Harits pada Bani Umayyah bin Zaid di antara nama-nama ahli Badar.'
+  quiz:
+  - block: 0
+    question:
+      ar: من نقل كلمة الجلاس إلى رسول الله؟
+      fr: Qui rapporta la parole d'al-Julās au Messager d'Allah ?
+      en: Who carried the words of al-Julas to the Messenger of Allah?
+      id: Siapa yang menyampaikan ucapan al-Julas kepada Rasulullah?
+    options:
+      ar:
+      - ابن امرأته عمير بن سعد
+      - أخوه الحارث
+      - عمر بن الخطاب
+      - نبتل بن الحارث
+      fr:
+      - Le fils de sa femme, ʿUmayr ibn Saʿd
+      - Son frère al-Ḥārith
+      - ʿUmar ibn al-Khaṭṭāb
+      - Nabtal ibn al-Ḥārith
+      en:
+      - His wife's son, 'Umayr ibn Sa'd
+      - His brother al-Harith
+      - '''Umar ibn al-Khattab'
+      - Nabtal ibn al-Harith
+      id:
+      - Anak istrinya, 'Umair bin Sa'd
+      - Saudaranya al-Harits
+      - '''Umar bin al-Khaththab'
+      - Nabtal bin al-Harits
+  - block: 0
+    question:
+      ar: ماذا قيل عن الجلاس بعد ذلك؟
+      fr: Que dit-on d'al-Julās après cela ?
+      en: What is said of al-Julas after that?
+      id: Apa yang dikatakan tentang al-Julas sesudah itu?
+    options:
+      ar:
+      - تاب وحسنت توبته
+      - لحق بقريش
+      - قتل يوم أحد
+      - خرج إلى الشام
+      fr:
+      - Il se repentit et son repentir fut beau
+      - Il rejoignit Quraysh
+      - Il fut tué le jour d'Uḥud
+      - Il partit au Shām
+      en:
+      - He repented and his repentance was good
+      - He joined Quraysh
+      - He was killed on the day of Uhud
+      - He left for Sham
+      id:
+      - Ia bertobat dan tobatnya baik
+      - Ia bergabung dengan Quraisy
+      - Ia terbunuh pada hari Uhud
+      - Ia pergi ke Syam
+  - block: 2
+    question:
+      ar: ماذا كان نبتل بن الحارث يفعل بكلام رسول الله؟
+      fr: Que faisait Nabtal ibn al-Ḥārith des paroles du Messager d'Allah ?
+      en: What did Nabtal ibn al-Harith do with the words of the Messenger of Allah?
+      id: Apa yang dilakukan Nabtal bin al-Harits dengan ucapan Rasulullah?
+    options:
+      ar:
+      - يسمعه ثم ينقله إلى المنافقين
+      - يكتبه لقومه
+      - ينشده شعرا
+      - ينساه
+      fr:
+      - Il les écoutait, puis les rapportait aux hypocrites
+      - Il les écrivait pour son peuple
+      - Il les mettait en vers
+      - Il les oubliait
+      en:
+      - He listened, then carried them to the hypocrites
+      - He wrote them for his people
+      - He put them into verse
+      - He forgot them
+      id:
+      - Ia mendengarnya, lalu menyampaikannya kepada orang-orang munafik
+      - Ia menuliskannya untuk kaumnya
+      - Ia menjadikannya syair
+      - Ia melupakannya
+- id: annee2.03
+  title:
+    ar: مجمع وقزمان وابن أبي
+    fr: Mujammiʿ, Quzmān, Ibn Ubayy
+    en: Mujammi', Quzman, Ibn Ubayy
+    id: Mujammi', Quzman, Ibnu Ubay
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 238
+    quran_refs:
+    - '33:13'
+    text_ar: 'قال ابن إسحاق: وعباد بن حنيف أخو سهل بن حنيف وبخرج وكان ممن بنى مسجد الضرار وعمرو بن حرام [حاشية: كذا في الحلبية، والمصرية: عمر بن حزام، وابن هشام عمرو بن خذام.] وعبد الله بن نبتل، وجارية بن عامر بن العطاف، وابناه يزيد [حاشية: وفي ابن هشام. زيد.] ومجمع ابنا جارية وهم ممن اتخذ مسجد الضرار، وكان مجمع غلاما حدثا قد جمع أكثر القرآن و [كان] يصلى بهم فيه، فلما خرب مسجد الضرار كما سيأتي بيانه بعد غزوة تبوك وكان في أيام عمر سأل أهل قباء عمر أن يصلى بهم مجمع فقال: لا والله، أو ليس امام المنافقين في مسجد الضرار؟ فحلف بالله ما علمت بشيء من أمرهم فزعموا أن عمر تركه فصلى بهم. قال ووديعة بن ثابت وكان ممن بنى مسجد الضرار وهو الّذي قال: إنما كنا نخوض ونلعب فنزل فيه ذلك. قال وخذام بن خالد وهو الّذي أخرج مسجد الضرار من داره. قال ابن هشام مستدركا على ابن إسحاق في منافقي بنى النبيت من الأوس وبشر ورافع ابنا زيد. قال ابن إسحاق: ومربع بن قيظى - وكان أعمى - وهو الّذي قال لرسول الله ﷺ حين أجاز في حائطه وهو ذاهب إلى أحد: لا أحل لك إن كنت نبيا أن تمر في حائطي وأخذ في يده حفنة من تراب ثم قال: والله لو أعلم أنى لا أصيب بها غيرك لرميتك بها، فابتدره القوم ليقتلوه فقال رسول الله ﷺ: «دعوه فهذا الأعمى أعمى القلب أعمى البصر» وقد ضربه سعد ابن زيد الأشهلي بالقوس فشجه. قال وأخوه أوس بن قيظى وهو الّذي قال: إن بيوتنا عورة. قال الله ﴿وَما هِيَ بِعَوْرَةٍ إِنْ يُرِيدُونَ إِلاّ فِراراً﴾ قال وحاطب بن أمية بن رافع وكان شيخا جسيما قد عسا [حاشية: عسا أي كبر وأسن من عسا القضيب إذا يبس، وعشا بالشين ضعف بصره. عن النهاية.] في جاهليته، وكان له ابن من خيار المسلمين يقال له يزيد بن حاطب أصيب يوم أحد حتى أثبتته الجراحات، فحمل إلى دار بنى ظفر. فحدثني عاصم بن عمر بن قتادة أنه اجتمع اليه من بها من رجال المسلمين ونسائهم وهو يموت فجعلوا يقولون: أبشر بالجنة يا ابن حاطب. قال فنجم نفاق أبيه فجعل يقول: أجل جنة من حرمل، غررتم والله هذا المسكين من نفسه.'
+    text:
+      fr: 'Ibn Isḥāq dit : et ʿAbbād ibn Ḥunayf, le frère de Sahl ibn Ḥunayf, Bakhraj, qui fut de ceux qui bâtirent la mosquée du tort, ʿAmr ibn Ḥarām [note de l''édition : ainsi dans le manuscrit d''Alep, et dans celui du Caire : ʿUmar ibn Ḥizām, et chez Ibn Hishām : ʿAmr ibn Khidhām], ʿAbd Allāh ibn Nabtal, et Jāriya ibn ʿĀmir ibn al-ʿAṭṭāf avec ses deux fils, Yazīd [note de l''édition : chez Ibn Hishām : Zayd] et Mujammiʿ, qui sont de ceux qui établirent la mosquée du tort. Mujammiʿ était un tout jeune garçon qui avait appris la plus grande partie du Coran, et il y dirigeait leur prière. Quand la mosquée du tort fut détruite, comme l''exposé en viendra après l''expédition de Tabūk, et qu''on fut aux jours de ʿUmar, les gens de Qubāʾ demandèrent à ʿUmar que Mujammiʿ dirigeât leur prière. Il dit : non, par Allah ! N''est-il pas l''imam des hypocrites dans la mosquée du tort ? Il jura par Allah : je n''ai rien su de leur affaire. On prétend que ʿUmar le laissa, et il dirigea leur prière.
+
+
+        Il dit : et Wadīʿa ibn Thābit, qui fut de ceux qui bâtirent la mosquée du tort. C''est lui qui dit : nous ne faisions que bavarder et jouer, et cela descendit sur lui. Il dit : et Khidhām ibn Khālid, qui fit sortir la mosquée du tort de sa maison. Ibn Hishām dit, complétant Ibn Isḥāq sur les hypocrites des Banū an-Nabīt, des Aws : et Bishr et Rāfiʿ, les deux fils de Zayd.
+
+
+        Ibn Isḥāq dit : et Mirbaʿ ibn Qayẓī, qui était aveugle. C''est lui qui dit au Messager d''Allah ﷺ, quand il traversa son enclos en allant à Uḥud : je ne te permets pas, si tu es un prophète, de passer dans mon enclos. Il prit dans sa main une poignée de terre, puis dit : par Allah, si je savais que je n''en atteindrais que toi, je te la jetterais. Les gens se précipitèrent vers lui pour le tuer, et le Messager d''Allah ﷺ dit : « Laissez-le, cet aveugle est aveugle du cœur, aveugle de la vue. » Saʿd ibn Zayd al-Ashhalī l''avait frappé de son arc et lui avait fendu la tête. Il dit : et son frère Aws ibn Qayẓī, qui dit : nos maisons sont sans défense. Allah dit : {Elles n''étaient pas sans défense. Ils ne voulaient que fuir}.
+
+
+        Il dit : et Ḥāṭib ibn Umayya ibn Rāfiʿ, un vieil homme corpulent, qui avait vieilli [note de l''édition : ʿasā : c''est-à-dire vieillit et prit de l''âge, du rameau qui ʿasā quand il sèche, et ʿashā, avec shīn, c''est avoir la vue faible, d''après la Nihāya] dans son ignorance. Il avait un fils parmi les meilleurs des musulmans, appelé Yazīd ibn Ḥāṭib. Il fut atteint le jour d''Uḥud, au point que les blessures l''immobilisèrent, et on le porta à la maison des Banū Ẓafar. ʿĀṣim ibn ʿUmar ibn Qatāda m''a rapporté que les hommes et les femmes des musulmans qui étaient là se réunirent autour de lui alors qu''il mourait, et ils se mirent à dire : réjouis-toi du Paradis, ô fils de Ḥāṭib. Alors apparut l''hypocrisie de son père, qui se mit à dire : oui, un jardin de rue sauvage ! Par Allah, vous avez trompé ce malheureux sur lui-même.'
+      en: 'Ibn Ishaq said: and ''Abbad ibn Hunayf, the brother of Sahl ibn Hunayf, Bakhraj, who was of those who built the mosque of harm, ''Amr ibn Haram [note from the edition: so in the Aleppo manuscript, and in that of Cairo: ''Umar ibn Hizam, and in Ibn Hisham: ''Amr ibn Khidham], ''Abd Allah ibn Nabtal, and Jariya ibn ''Amir ibn al-''Attaf with his two sons, Yazid [note from the edition: in Ibn Hisham: Zayd] and Mujammi'', who are of those who set up the mosque of harm. Mujammi'' was a young lad who had gathered the greater part of the Qur''an, and he used to lead them in prayer in it. When the mosque of harm was destroyed, as its account will come after the campaign of Tabuk, and it was the days of ''Umar, the people of Quba'' asked ''Umar that Mujammi'' lead them in prayer. He said: no, by Allah! Is he not the imam of the hypocrites in the mosque of harm? He swore by Allah: I knew nothing of their affair. They claim that ''Umar let him be, and he led them in prayer.
+
+
+        He said: and Wadi''a ibn Thabit, who was of those who built the mosque of harm. It is he who said: we were only chattering and playing, and that came down about him. He said: and Khidham ibn Khalid, who took the mosque of harm out of his house. Ibn Hisham said, adding to Ibn Ishaq on the hypocrites of the Banu an-Nabit, of the Aws: and Bishr and Rafi'', the two sons of Zayd.
+
+
+        Ibn Ishaq said: and Mirba'' ibn Qayzi, who was blind. It is he who said to the Messenger of Allah ﷺ, when he crossed his enclosure on his way to Uhud: I do not permit you, if you are a prophet, to pass through my enclosure. He took in his hand a handful of earth, then said: by Allah, if I knew that I would strike none with it but you, I would throw it at you. The people rushed at him to kill him, and the Messenger of Allah ﷺ said: "Leave him, for this blind man is blind of heart, blind of sight." Sa''d ibn Zayd al-Ashhali had struck him with his bow and split his head. He said: and his brother Aws ibn Qayzi, who said: our houses are exposed. Allah said: {They were not exposed. They wanted only to flee}.
+
+
+        He said: and Hatib ibn Umayya ibn Rafi'', a big-bodied old man, who had grown old [note from the edition: ''asa: that is, grew old and advanced in years, from the twig that ''asa when it dries, and ''asha, with shin, is to have weak sight, from the Nihaya] in his ignorance. He had a son among the best of the Muslims, called Yazid ibn Hatib. He was struck on the day of Uhud until the wounds laid him low, and he was carried to the house of the Banu Zafar. ''Asim ibn ''Umar ibn Qatada told me that the men and women of the Muslims who were there gathered to him as he was dying, and they began to say: rejoice in Paradise, O son of Hatib. Then the hypocrisy of his father came out, and he began to say: yes, a garden of wild rue! By Allah, you have deceived this poor man about himself.'
+      id: 'Ibnu Ishaq berkata: dan ''Abbad bin Hunaif, saudara Sahl bin Hunaif, Bakhraj, yang termasuk pembangun masjid dhirar, ''Amr bin Haram [catatan edisi: demikian dalam naskah Aleppo, dan dalam naskah Kairo: ''Umar bin Hizam, dan pada Ibnu Hisyam: ''Amr bin Khidzam], ''Abdullah bin Nabtal, dan Jariyah bin ''Amir bin al-''Aththaf dengan kedua putranya, Yazid [catatan edisi: pada Ibnu Hisyam: Zaid] dan Mujammi'', yang termasuk orang-orang yang mendirikan masjid dhirar. Mujammi'' adalah anak muda yang telah menghimpun sebagian besar Al-Qur''an, dan ia mengimami mereka di dalamnya. Ketika masjid dhirar dirobohkan, seperti akan datang penjelasannya sesudah perang Tabuk, dan tibalah masa ''Umar, penduduk Quba'' meminta ''Umar agar Mujammi'' mengimami mereka. Ia berkata: tidak, demi Allah! Bukankah ia imam orang-orang munafik di masjid dhirar? Ia bersumpah demi Allah: aku tidak mengetahui apa pun tentang urusan mereka. Mereka menyatakan bahwa ''Umar membiarkannya, lalu ia mengimami mereka.
+
+
+        Ia berkata: dan Wadi''ah bin Tsabit, yang termasuk pembangun masjid dhirar. Dialah yang berkata: kami hanya bersenda gurau dan bermain-main, lalu ayat itu turun tentangnya. Ia berkata: dan Khidzam bin Khalid, yang mengeluarkan masjid dhirar dari rumahnya. Ibnu Hisyam berkata, melengkapi Ibnu Ishaq tentang orang-orang munafik Bani an-Nabit dari suku Aus: dan Bisyr dan Rafi'', dua putra Zaid.
+
+
+        Ibnu Ishaq berkata: dan Mirba'' bin Qaizhi, yang buta. Dialah yang berkata kepada Rasulullah ﷺ, ketika beliau melintasi kebunnya menuju Uhud: aku tidak mengizinkanmu, jika engkau seorang nabi, melewati kebunku. Ia mengambil segenggam tanah dengan tangannya, kemudian berkata: demi Allah, seandainya aku tahu bahwa aku tidak akan mengenai selain engkau, aku akan melemparmu dengannya. Orang-orang bergegas kepadanya untuk membunuhnya, dan Rasulullah ﷺ bersabda: "Biarkanlah dia, orang buta ini buta hatinya, buta penglihatannya." Sa''d bin Zaid al-Asyhali telah memukulnya dengan busur hingga melukai kepalanya. Ia berkata: dan saudaranya Aus bin Qaizhi, yang berkata: rumah-rumah kami terbuka. Allah berfirman: {Rumah-rumah itu tidak terbuka. Mereka hanya ingin lari}.
+
+
+        Ia berkata: dan Hathib bin Umayyah bin Rafi'', seorang tua bertubuh besar, yang telah menua [catatan edisi: ''asa: yaitu menua dan lanjut usia, dari ranting yang ''asa jika mengering, dan ''asya, dengan syin, artinya lemah penglihatannya, dari an-Nihayah] dalam kejahiliahannya. Ia mempunyai putra dari kalangan muslim terbaik, bernama Yazid bin Hathib. Ia terkena pada hari Uhud hingga luka-luka melumpuhkannya, lalu ia dibawa ke rumah Bani Zhafar. ''Ashim bin ''Umar bin Qatadah menceritakan kepadaku bahwa para lelaki dan perempuan muslim yang ada di sana berkumpul kepadanya ketika ia sekarat, dan mereka mulai berkata: bergembiralah dengan surga, wahai putra Hathib. Maka tampaklah kemunafikan ayahnya, yang mulai berkata: ya, kebun tumbuhan harmal! Demi Allah, kalian telah menipu orang malang ini tentang dirinya.'
+  - kind: text
+    folded: false
+    page: 239
+    quran_refs:
+    - 4:107
+    - '59:12'
+    text_ar: 'قال وبشير بن أبيرق أبو طعمة سارق الدرعين الّذي أنزل الله فيه ﴿وَلا تُجادِلْ عَنِ الَّذِينَ يَخْتانُونَ أَنْفُسَهُمْ﴾ الآيات. قال وقزمان حليف لبني ظفر الّذي قتل يوم أحد سبعة نفر، ثم لما آلمته الجراحة قتل نفسه وقال: والله ما قاتلت إلا حمية على قومي ثم مات لعنه الله. قال ابن إسحاق: ولم يكن في بنى عبد الأشهل منافق ولا منافقة يعلم إلا أن الضحاك بن ثابت كان يتهم بالنفاق وحب يهود. فهؤلاء كلهم من الأوس. قال ابن إسحاق: ومن الخزرج رافع بن وديعة، وزيد بن عمرو، وعمرو بن قيس، وقيس بن عمرو ابن سهل، والجد بن قيس وهو الّذي قال: ائذن لي ولا تفتني، وعبد الله بن أبى بن سلول، وكان رأس المنافقين ورئيس الخزرج والأوس أيضا، كانوا قد أجمعوا على أن يملكوه عليهم في الجاهلية، فلما هداهم الله للإسلام قبل ذلك شرق اللعين بريقه وغاظه ذلك جدا، وهو الّذي قال: لئن رجعنا إلى المدينة ليخرجن الاعز منها الأذل. وقد نزلت فيه آيات كثيرة جدا، وفيه وفي وديعة - رجل من بنى عوف - ومالك بن أبى قوقل وسويد وداعس وهم من رهطه نزل قوله تعالى ﴿لَئِنْ أُخْرِجُوا لا يَخْرُجُونَ مَعَهُمْ﴾ الآيات حين مالوا في الباطن إلى بنى النضير.'
+    text:
+      fr: 'Il dit : et Bashīr ibn Ubayriq Abū Ṭuʿma, le voleur des deux cuirasses, au sujet de qui Allah fit descendre {Ne dispute pas en faveur de ceux qui se trahissent eux-mêmes}, les versets. Il dit : et Quzmān, allié des Banū Ẓafar, qui tua sept hommes le jour d''Uḥud. Puis, quand la blessure le fit souffrir, il se tua et dit : par Allah, je n''ai combattu que par zèle pour mon peuple. Puis il mourut, qu''Allah le maudisse. Ibn Isḥāq dit : il n''y avait chez les Banū ʿAbd al-Ashhal ni hypocrite homme ni hypocrite femme que l''on connût, sauf qu''aḍ-Ḍaḥḥāk ibn Thābit était soupçonné d''hypocrisie et d''amour des juifs. Tous ceux-là sont des Aws.
+
+
+        Ibn Isḥāq dit : et parmi les Khazraj : Rāfiʿ ibn Wadīʿa, Zayd ibn ʿAmr, ʿAmr ibn Qays, Qays ibn ʿAmr ibn Sahl, al-Jadd ibn Qays, qui est celui qui dit : permets-moi et ne me tente pas, et ʿAbd Allāh ibn Ubayy ibn Salūl. Il était la tête des hypocrites et le chef des Khazraj, et des Aws aussi. Ils étaient convenus de le faire roi sur eux au temps de l''ignorance. Quand Allah les guida à l''islam avant cela, le maudit s''étrangla de sa salive et en fut très irrité. C''est lui qui dit : si nous retournons à Médine, le plus puissant en fera sortir le plus vil. De très nombreux versets sont descendus à son sujet. Sur lui, sur Wadīʿa, un homme des Banū ʿAwf, sur Mālik ibn Abī Qawqal, Suwayd et Dāʿis, qui sont de son groupe, est descendue la parole du Très-Haut {S''ils sont expulsés, ils ne sortiront pas avec eux}, les versets, quand ils penchèrent en secret vers les Banū an-Naḍīr.'
+      en: 'He said: and Bashir ibn Ubayriq Abu Tu''ma, the thief of the two coats of mail, about whom Allah sent down {Do not argue for those who betray themselves}, the verses. He said: and Quzman, an ally of the Banu Zafar, who killed seven men on the day of Uhud. Then, when the wound pained him, he killed himself and said: by Allah, I fought only out of zeal for my people. Then he died, may Allah curse him. Ibn Ishaq said: there was among the Banu ''Abd al-Ashhal no hypocrite man or hypocrite woman that was known, except that ad-Dahhak ibn Thabit was suspected of hypocrisy and love of the Jews. All these are of the Aws.
+
+
+        Ibn Ishaq said: and of the Khazraj: Rafi'' ibn Wadi''a, Zayd ibn ''Amr, ''Amr ibn Qays, Qays ibn ''Amr ibn Sahl, al-Jadd ibn Qays, who is the one who said: give me leave and do not tempt me, and ''Abd Allah ibn Ubayy ibn Salul. He was the head of the hypocrites and the chief of the Khazraj, and of the Aws too. They had agreed to make him king over them in the time of ignorance. When Allah guided them to Islam before that, the accursed one choked on his spittle and was greatly angered by it. It is he who said: if we go back to Medina, the mightier will drive out of it the lowlier. Very many verses came down about him. About him, about Wadi''a, a man of the Banu ''Awf, about Malik ibn Abi Qawqal, Suwayd and Da''is, who are of his party, came down the saying of the Exalted {If they are driven out, they will not go out with them}, the verses, when they leaned in secret to the Banu an-Nadir.'
+      id: 'Ia berkata: dan Basyir bin Ubairiq Abu Thu''mah, pencuri dua baju besi, yang tentangnya Allah menurunkan {Janganlah engkau berdebat membela orang-orang yang mengkhianati diri mereka sendiri}, ayat-ayat itu. Ia berkata: dan Quzman, sekutu Bani Zhafar, yang membunuh tujuh orang pada hari Uhud. Kemudian, ketika luka menyakitinya, ia membunuh dirinya dan berkata: demi Allah, aku hanya berperang karena fanatik kepada kaumku. Kemudian ia mati, semoga Allah melaknatnya. Ibnu Ishaq berkata: di Bani ''Abdul Asyhal tidak ada munafik lelaki maupun munafik perempuan yang diketahui, kecuali bahwa adh-Dhahhak bin Tsabit dicurigai munafik dan mencintai kaum Yahudi. Mereka ini semua dari suku Aus.
+
+
+        Ibnu Ishaq berkata: dan dari suku Khazraj: Rafi'' bin Wadi''ah, Zaid bin ''Amr, ''Amr bin Qais, Qais bin ''Amr bin Sahl, al-Jadd bin Qais, yang berkata: izinkanlah aku dan jangan menjerumuskanku dalam fitnah, dan ''Abdullah bin Ubay bin Salul. Ia kepala orang-orang munafik dan pemimpin suku Khazraj, dan juga suku Aus. Mereka telah sepakat menjadikannya raja atas mereka pada masa jahiliah. Ketika Allah memberi mereka petunjuk kepada Islam sebelum itu, si terlaknat tersedak ludahnya dan sangat marah karenanya. Dialah yang berkata: jika kita kembali ke Madinah, yang lebih mulia pasti mengusir darinya yang lebih hina. Ayat-ayat yang sangat banyak turun tentangnya. Tentangnya, tentang Wadi''ah, seorang dari Bani ''Auf, tentang Malik bin Abi Qauqal, Suwaid, dan Da''is, yang termasuk kelompoknya, turun firman-Nya, Yang Mahatinggi {Jika mereka diusir, mereka tidak akan keluar bersama mereka}, ayat-ayat itu, ketika mereka dalam batin condong kepada Bani an-Nadhir.'
+  quiz:
+  - block: 0
+    question:
+      ar: لماذا أبى عمر أولا أن يصلي مجمع بأهل قباء؟
+      fr: Pourquoi ʿUmar refusa-t-il d'abord que Mujammiʿ dirigeât la prière des gens de Qubāʾ ?
+      en: Why did 'Umar first refuse that Mujammi' lead the people of Quba' in prayer?
+      id: Mengapa 'Umar semula menolak Mujammi' mengimami penduduk Quba'?
+    options:
+      ar:
+      - لأنه كان إمام المنافقين في مسجد الضرار
+      - لأنه كان صغير السن
+      - لأنه لم يحفظ القرآن
+      - لأنه كان أعمى
+      fr:
+      - Il avait été l'imam des hypocrites dans la mosquée du tort
+      - Il était trop jeune
+      - Il ne connaissait pas le Coran
+      - Il était aveugle
+      en:
+      - He had been the imam of the hypocrites in the mosque of harm
+      - He was too young
+      - He did not know the Qur'an
+      - He was blind
+      id:
+      - Ia pernah menjadi imam orang-orang munafik di masjid dhirar
+      - Ia terlalu muda
+      - Ia tidak hafal Al-Qur'an
+      - Ia buta
+  - block: 0
+    question:
+      ar: ماذا قال رسول الله حين ابتدر القوم مربع بن قيظي ليقتلوه؟
+      fr: Que dit le Messager d'Allah quand les gens se précipitèrent pour tuer Mirbaʿ ibn Qayẓī ?
+      en: What did the Messenger of Allah say when the people rushed to kill Mirba' ibn Qayzi?
+      id: Apa sabda Rasulullah ketika orang-orang bergegas hendak membunuh Mirba' bin Qaizhi?
+    options:
+      ar:
+      - دعوه فهذا الأعمى أعمى القلب أعمى البصر
+      - أخرجوه من المدينة
+      - خذوا حائطه
+      - قيدوه
+      fr:
+      - Laissez-le, cet aveugle est aveugle du cœur, aveugle de la vue
+      - Faites-le sortir de Médine
+      - Prenez son enclos
+      - Enchaînez-le
+      en:
+      - Leave him, this blind man is blind of heart, blind of sight
+      - Drive him out of Medina
+      - Take his garden
+      - Bind him
+      id:
+      - Biarkan dia, orang buta ini buta hati dan buta penglihatan
+      - Usirlah ia dari Madinah
+      - Ambillah kebunnya
+      - Ikatlah ia
+  - block: 1
+    question:
+      ar: ماذا كان القوم قد أجمعوا عليه لابن أبي في الجاهلية؟
+      fr: De quoi les gens étaient-ils convenus pour Ibn Ubayy au temps de l'ignorance ?
+      en: What had the people agreed on for Ibn Ubayy in the time of ignorance?
+      id: Apa yang telah disepakati kaum itu bagi Ibnu Ubay pada masa jahiliah?
+    options:
+      ar:
+      - أن يملكوه عليهم
+      - أن يخرجوه من بلدهم
+      - أن يبعثوه إلى قريش
+      - أن يولوه الكعبة
+      fr:
+      - De le faire roi sur eux
+      - De l'expulser de leur pays
+      - De l'envoyer à Quraysh
+      - De lui confier la Kaʿba
+      en:
+      - To make him king over them
+      - To drive him from their land
+      - To send him to Quraysh
+      - To give him charge of the Ka'ba
+      id:
+      - Menjadikannya raja atas mereka
+      - Mengusirnya dari negeri mereka
+      - Mengutusnya kepada Quraisy
+      - Menyerahkan Ka'bah kepadanya
+- id: annee2.04
+  title:
+    ar: إخراج المنافقين من المسجد
+    fr: Chassés de la mosquée
+    en: Driven out of the mosque
+    id: Diusir dari masjid
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 240
+    quran_refs: []
+    text_ar: '§فصل§ ثم ذكر ابن إسحاق من أسلم من أحبار اليهود على سبيل التقية فكانوا كفارا في الباطن فاتبعهم بصنف المنافقين وهم من شرهم، سعد بن حنيف، وزيد بن اللصيت، وهو الّذي قال حين ضلت ناقة رسول الله ﷺ يزعم محمد أنه يأتيه خبر السماء وهو لا يدرى أين ناقته؟ فقال رسول الله ﷺ والله لا أعلم إلا ما علمني الله، وقد دلني الله عليها فهي في هذا الشعب قد حبستها شجرة بزمامها» فذهب رجال من المسلمين فوجدوها كذلك. قال ونعمان بن أوفى، وعثمان بن أوفى، ورافع بن حريملة، وهو الّذي قال فيه رسول الله ﷺ يوم مات - فيما بلغنا -: «قد مات اليوم عظيم من عظماء المنافقين» ورفاعة بن زيد بن التابوت، وهو الّذي هبت الريح الشديدة يوم موته عند مرجع رسول الله ﷺ من تبوك فقال: «إنها هبت لموت عظيم من عظماء الكفار» فلما قدموا المدينة وجدوا رفاعة قد مات في ذلك اليوم وسلسلة بن برهام وكنانة بن صوريا. فهؤلاء ممن أسلم من منافقي اليهود'
+    text:
+      fr: '§Section§
+
+
+        Puis Ibn Isḥāq mentionna ceux des docteurs des juifs qui embrassèrent l''islam par précaution et étaient des mécréants dans leur for intérieur. Il les joignit à la catégorie des hypocrites, et ils sont parmi les pires d''entre eux : Saʿd ibn Ḥunayf et Zayd ibn al-Luṣayt. C''est ce dernier qui dit, quand la chamelle du Messager d''Allah ﷺ s''égara : Muḥammad prétend que lui vient la nouvelle du ciel, et il ne sait pas où est sa chamelle ? Le Messager d''Allah ﷺ dit : « Par Allah, je ne sais que ce qu''Allah m''a enseigné, et Allah me l''a indiquée : elle est dans ce ravin-ci, un arbre l''a retenue par sa bride. » Des hommes parmi les musulmans allèrent et la trouvèrent ainsi.
+
+
+        Il dit : et Nuʿmān ibn Awfā, ʿUthmān ibn Awfā et Rāfiʿ ibn Ḥuraymila, de qui le Messager d''Allah ﷺ dit, le jour de sa mort, à ce qui nous est parvenu : « Aujourd''hui est mort un grand d''entre les grands des hypocrites. » Et Rifāʿa ibn Zayd ibn at-Tābūt : c''est pour lui que souffla le vent violent, le jour de sa mort, au retour du Messager d''Allah ﷺ de Tabūk. Il dit : « Il a soufflé pour la mort d''un grand d''entre les grands des mécréants. » Quand ils arrivèrent à Médine, ils trouvèrent que Rifāʿa était mort ce jour-là. Et Silsila ibn Burhām et Kināna ibn Ṣūriyā. Tels sont, parmi les hypocrites des juifs, ceux qui embrassèrent l''islam.'
+      en: '§Section§
+
+
+        Then Ibn Ishaq mentioned those of the rabbis of the Jews who embraced Islam by way of precaution and were unbelievers within. He joined them to the class of the hypocrites, and they are among the worst of them: Sa''d ibn Hunayf and Zayd ibn al-Lusayt. It is the latter who said, when the she-camel of the Messenger of Allah ﷺ strayed: Muhammad claims that the news of heaven comes to him, and he does not know where his she-camel is? The Messenger of Allah ﷺ said: "By Allah, I know only what Allah has taught me, and Allah has shown me to it: it is in this ravine, a tree has held it by its halter." Some men of the Muslims went and found it so.
+
+
+        He said: and Nu''man ibn Awfa, ''Uthman ibn Awfa and Rafi'' ibn Huraymila, of whom the Messenger of Allah ﷺ said on the day he died, by what has reached us: "Today has died a great one of the great ones of the hypocrites." And Rifa''a ibn Zayd ibn at-Tabut: it is for him that the violent wind blew on the day of his death, at the return of the Messenger of Allah ﷺ from Tabuk. He said: "It has blown for the death of a great one of the great ones of the unbelievers." When they came to Medina they found that Rifa''a had died on that day. And Silsila ibn Burham and Kinana ibn Suriya. These are those of the hypocrites of the Jews who embraced Islam.'
+      id: '§Pasal§
+
+
+        Kemudian Ibnu Ishaq menyebutkan para rabi Yahudi yang masuk Islam karena berjaga-jaga dan dalam batin tetap kafir. Ia menggabungkan mereka dengan golongan orang-orang munafik, dan mereka termasuk yang terburuk: Sa''d bin Hunaif dan Zaid bin al-Lushait. Dialah yang berkata, ketika unta betina Rasulullah ﷺ hilang: Muhammad menyatakan bahwa berita langit datang kepadanya, sedangkan ia tidak tahu di mana untanya? Rasulullah ﷺ bersabda: "Demi Allah, aku tidak mengetahui kecuali apa yang Allah ajarkan kepadaku, dan Allah telah menunjukkannya kepadaku: ia berada di celah bukit ini, sebatang pohon menahannya pada tali kekangnya." Beberapa lelaki muslim pergi dan mendapatinya demikian.
+
+
+        Ia berkata: dan Nu''man bin Aufa, ''Utsman bin Aufa, dan Rafi'' bin Huraimilah, yang tentangnya Rasulullah ﷺ bersabda pada hari ia mati, menurut apa yang sampai kepada kami: "Hari ini telah mati seorang pembesar dari pembesar-pembesar orang munafik." Dan Rifa''ah bin Zaid bin at-Tabut: karenanyalah angin kencang bertiup pada hari kematiannya, ketika Rasulullah ﷺ kembali dari Tabuk. Beliau bersabda: "Ia bertiup karena kematian seorang pembesar dari pembesar-pembesar orang kafir." Ketika mereka tiba di Madinah, mereka mendapati bahwa Rifa''ah telah mati pada hari itu. Dan Silsilah bin Burham dan Kinanah bin Shuriya. Mereka inilah orang-orang munafik Yahudi yang masuk Islam.'
+  - kind: text
+    folded: false
+    page: 240
+    quran_refs: []
+    text_ar: 'قال فكان هؤلاء المنافقون يحضرون المسجد ويسمعون أحاديث المسلمين ويسخرون ويستهزءون بدينهم، فاجتمع في المسجد يوما منهم أناس فرآهم رسول الله ﷺ يتحدثون بينهم خافضى أصواتهم قد لصق بعضهم إلى بعض، فأمر بهم رسول الله ﷺ فأخرجوا من المسجد إخراجا عنيفا، فقام أبو أيوب إلى عمرو ابن قيس أحد بنى النجار - وكان صاحب آلهتهم في الجاهلية - فاخذ برجله فسحبه حتى أخرجه وهو يقول - لعنه الله - أتخرجين يا أبا أيوب من مربد بنى ثعلبة؟ ثم أقبل أبو أيوب إلى رافع بن وديعة النجاري فلببه بردائه، ثم نتره نترا شديدا [حاشية: النتر: جذب فيه قوة وجفوة عن النهاية.] ولطم وجهه فأخرجه من المسجد وهو يقول: أف لك منافقا خبيثا. وقام عمارة بن حزم إلى زيد بن عمرو - وكان طويل اللحية - فاخذ بلحيته وقاده بها قودا عنيفا حتى أخرجه من المسجد، ثم جمع عمارة يديه جميعا فلدمه بهما لدمة [حاشية: أي ضربه ودفعه، واللدم الضرب ببطن الكف.] في صدره خر منها قال يقول: خدشتنى يا عمارة، فقال عمارة: أبعدك الله يا منافق، فما أعد الله لك من العذاب أشد من ذلك فلا تقربن مسجد رسول الله ﷺ وقام أبو محمد مسعود بن أوس بن زيد بن أصرم بن زيد بن ثعلبة بن غنم بن مالك بن النجار - وكان بدريا - إلى قيس بن عمرو بن سهل وكان شابا - وليس في المنافقين شاب سواه - فجعل يدفع في قفاه حتى أخرجه. وقام رجل من بنى خدرة [حاشية: كذا في الأصلين، وفي ابن هشام. من بلخدرة.] إلى رجل يقال له الحارث بن عمرو - وكان ذا جمة - فاخذ بجمته فسحبه بها سحبا عنيفا على ما مر به من الأرض حتى أخرجه، فجعل يقول المنافق: قد أغلظت يا أبا الحارث، فقال: إنك أهل لذلك أي عدو الله لما أنزل فيك، فلا تقربن مسجد رسول الله ﷺ فإنك نجس، وقام رجل من بنى عمرو بن عوف إلى أخيه زوى بن الحارث فأخرجه إخراجا عنيفا وأفف [حاشية: أي ألقى طرف ثوبه على أنفه وقال أف أف استقذارا.] منه وقال: غلب عليك الشيطان وأمره ثم ذكر ابن إسحاق ما نزل فيهم من الآيات من سورة البقرة، ومن سورة التوبة، وتكلم على تفسير ذلك فأجاد وأفاد رحمه الله.'
+    text:
+      fr: 'Il dit : ces hypocrites étaient présents à la mosquée, écoutaient les propos des musulmans, et raillaient et moquaient leur religion. Un jour, quelques-uns d''entre eux se réunirent dans la mosquée, et le Messager d''Allah ﷺ les vit se parler entre eux à voix basse, serrés les uns contre les autres. Le Messager d''Allah ﷺ donna un ordre à leur sujet, et on les fit sortir de la mosquée avec rudesse. Abū Ayyūb se leva vers ʿAmr ibn Qays, l''un des Banū an-Najjār, qui avait eu la garde de leurs divinités au temps de l''ignorance. Il le prit par le pied et le traîna jusqu''à le faire sortir, tandis que l''autre disait, qu''Allah le maudisse : me fais-tu sortir, ô Abū Ayyūb, de l''aire des Banū Thaʿlaba ? Puis Abū Ayyūb alla vers Rāfiʿ ibn Wadīʿa an-Najjārī, le saisit au col par son manteau, puis le tira violemment [note de l''édition : an-natr : tirer avec force et rudesse, d''après la Nihāya], le gifla et le fit sortir de la mosquée en disant : fi de toi, vil hypocrite !
+
+
+        ʿUmāra ibn Ḥazm se leva vers Zayd ibn ʿAmr, qui avait une longue barbe. Il le prit par la barbe et l''y conduisit rudement jusqu''à le faire sortir de la mosquée. Puis ʿUmāra joignit ses deux mains et lui en porta dans la poitrine un coup [note de l''édition : c''est-à-dire le frappa et le repoussa, et al-ladm est de frapper du plat de la main] dont il tomba. Il disait : tu m''as écorché, ô ʿUmāra. ʿUmāra dit : qu''Allah t''éloigne, ô hypocrite ! Ce qu''Allah a préparé pour toi de châtiment est plus dur que cela, ne t''approche donc plus de la mosquée du Messager d''Allah ﷺ. Abū Muḥammad Masʿūd ibn Aws ibn Zayd ibn Aṣram ibn Zayd ibn Thaʿlaba ibn Ghanm ibn Mālik ibn an-Najjār, qui était de Badr, se leva vers Qays ibn ʿAmr ibn Sahl, qui était un jeune homme, et il n''y avait pas d''autre jeune homme parmi les hypocrites. Il se mit à le pousser par la nuque jusqu''à le faire sortir.
+
+
+        Un homme des Banū Khudra [note de l''édition : ainsi dans les deux originaux, et chez Ibn Hishām : de Balkhudra] se leva vers un homme appelé al-Ḥārith ibn ʿAmr, qui avait une longue chevelure. Il le prit par la chevelure et l''en traîna rudement sur le sol où il passait, jusqu''à le faire sortir. L''hypocrite disait : tu as été rude, ô Abū al-Ḥārith. Il dit : tu le mérites, ennemi d''Allah, pour ce qui a été descendu à ton sujet. Ne t''approche donc plus de la mosquée du Messager d''Allah ﷺ, car tu es une souillure. Un homme des Banū ʿAmr ibn ʿAwf se leva vers son frère Zuwayy ibn al-Ḥārith, le fit sortir avec rudesse, lui dit fi [note de l''édition : c''est-à-dire qu''il se mit le bout de son vêtement sur le nez et dit : fi, fi, par dégoût] et dit : le diable et son affaire t''ont vaincu. Puis Ibn Isḥāq mentionna les versets de la sourate al-Baqara et de la sourate at-Tawba qui sont descendus à leur sujet, et parla de leur explication, bien et utilement, qu''Allah lui fasse miséricorde.'
+      en: 'He said: these hypocrites used to be present in the mosque, listen to the talk of the Muslims, and mock and jeer at their religion. One day some of them gathered in the mosque, and the Messenger of Allah ﷺ saw them talking among themselves in lowered voices, pressed close to one another. The Messenger of Allah ﷺ gave command about them, and they were put out of the mosque roughly. Abu Ayyub stood up to ''Amr ibn Qays, one of the Banu an-Najjar, who had been the keeper of their gods in the time of ignorance. He took him by the foot and dragged him until he put him out, while he was saying, may Allah curse him: do you put me out, O Abu Ayyub, from the drying floor of the Banu Tha''laba? Then Abu Ayyub went to Rafi'' ibn Wadi''a an-Najjari, seized him at the collar by his cloak, then pulled him violently [note from the edition: an-natr: a pull with strength and roughness, from the Nihaya], slapped his face and put him out of the mosque, saying: fie on you, foul hypocrite!
+
+
+        ''Umara ibn Hazm stood up to Zayd ibn ''Amr, who had a long beard. He took him by his beard and led him by it roughly until he put him out of the mosque. Then ''Umara joined his two hands together and struck him with them in his chest a blow [note from the edition: that is, struck him and pushed him, and al-ladm is striking with the palm of the hand] from which he fell. He was saying: you have scratched me, O ''Umara. ''Umara said: may Allah put you far, O hypocrite! What Allah has prepared for you of punishment is harder than that, so do not come near the mosque of the Messenger of Allah ﷺ. Abu Muhammad Mas''ud ibn Aws ibn Zayd ibn Asram ibn Zayd ibn Tha''laba ibn Ghanm ibn Malik ibn an-Najjar, who was a man of Badr, stood up to Qays ibn ''Amr ibn Sahl, who was a young man, and there was no young man among the hypocrites other than him. He began to push him by the nape of his neck until he put him out.
+
+
+        A man of the Banu Khudra [note from the edition: so in the two originals, and in Ibn Hisham: of Balkhudra] stood up to a man called al-Harith ibn ''Amr, who had long hair. He took him by his hair and dragged him by it roughly over the ground he passed until he put him out. The hypocrite was saying: you have been harsh, O Abu al-Harith. He said: you deserve that, enemy of Allah, for what has been sent down about you. So do not come near the mosque of the Messenger of Allah ﷺ, for you are an uncleanness. A man of the Banu ''Amr ibn ''Awf stood up to his brother Zuwayy ibn al-Harith, put him out roughly, said fie at him [note from the edition: that is, put the end of his garment to his nose and said: fie, fie, in disgust] and said: the devil and his affair have overcome you. Then Ibn Ishaq mentioned the verses that came down about them of Surat al-Baqara and Surat at-Tawba, and spoke on their explanation, well and usefully, may Allah have mercy on him.'
+      id: 'Ia berkata: orang-orang munafik ini hadir di masjid, mendengarkan pembicaraan kaum muslimin, serta mengejek dan memperolok agama mereka. Suatu hari beberapa orang dari mereka berkumpul di masjid, dan Rasulullah ﷺ melihat mereka berbicara di antara mereka dengan suara pelan, saling merapat satu sama lain. Rasulullah ﷺ memerintahkan tentang mereka, lalu mereka dikeluarkan dari masjid dengan kasar. Abu Ayyub berdiri menuju ''Amr bin Qais, salah seorang Bani an-Najjar, yang dahulu penjaga tuhan-tuhan mereka pada masa jahiliah. Ia memegang kakinya dan menyeretnya hingga mengeluarkannya, sedangkan orang itu berkata, semoga Allah melaknatnya: apakah engkau mengeluarkanku, wahai Abu Ayyub, dari tempat penjemuran kurma Bani Tsa''labah? Kemudian Abu Ayyub mendatangi Rafi'' bin Wadi''ah an-Najjari, mencengkeram lehernya dengan selendangnya, kemudian menariknya dengan keras [catatan edisi: an-natr: tarikan yang kuat dan kasar, dari an-Nihayah], menampar wajahnya, dan mengeluarkannya dari masjid seraya berkata: cih engkau, munafik yang keji!
+
+
+        ''Umarah bin Hazm berdiri menuju Zaid bin ''Amr, yang berjanggut panjang. Ia memegang janggutnya dan menuntunnya dengan itu secara kasar hingga mengeluarkannya dari masjid. Kemudian ''Umarah menggabungkan kedua tangannya dan memukul dadanya dengan satu pukulan [catatan edisi: yaitu memukulnya dan mendorongnya, dan al-ladm adalah memukul dengan telapak tangan] yang membuatnya jatuh. Ia berkata: engkau telah melukaiku, wahai ''Umarah. ''Umarah berkata: semoga Allah menjauhkanmu, wahai munafik! Azab yang Allah siapkan untukmu lebih keras daripada itu, maka jangan mendekati masjid Rasulullah ﷺ. Abu Muhammad Mas''ud bin Aus bin Zaid bin Ashram bin Zaid bin Tsa''labah bin Ghanm bin Malik bin an-Najjar, yang termasuk ahli Badar, berdiri menuju Qais bin ''Amr bin Sahl, yang masih muda, dan tidak ada anak muda di antara orang-orang munafik selain dia. Ia mulai mendorongnya pada tengkuknya hingga mengeluarkannya.
+
+
+        Seorang lelaki Bani Khudrah [catatan edisi: demikian dalam kedua naskah asli, dan pada Ibnu Hisyam: dari Balkhudrah] berdiri menuju seorang lelaki bernama al-Harits bin ''Amr, yang berambut panjang. Ia memegang rambutnya dan menyeretnya dengan itu secara kasar di atas tanah yang dilewatinya hingga mengeluarkannya. Si munafik berkata: engkau telah berbuat kasar, wahai Abu al-Harits. Ia berkata: engkau pantas mendapatkannya, wahai musuh Allah, karena apa yang diturunkan tentangmu. Maka jangan mendekati masjid Rasulullah ﷺ, karena engkau najis. Seorang lelaki Bani ''Amr bin ''Auf berdiri menuju saudaranya Zuwai bin al-Harits, mengeluarkannya dengan kasar, mengucapkan cih kepadanya [catatan edisi: yaitu meletakkan ujung bajunya pada hidungnya dan berkata: cih, cih, karena jijik], dan berkata: setan dan urusannya telah menguasaimu. Kemudian Ibnu Ishaq menyebutkan ayat-ayat yang turun tentang mereka dari surah al-Baqarah dan surah at-Taubah, dan membicarakan penafsirannya dengan baik dan bermanfaat, semoga Allah merahmatinya.'
+  quiz:
+  - block: 0
+    question:
+      ar: أين وجدت ناقة رسول الله حين ضلت؟
+      fr: Où trouva-t-on la chamelle du Messager d'Allah quand elle s'égara ?
+      en: Where was the she-camel of the Messenger of Allah found when she strayed?
+      id: Di mana unta Rasulullah ditemukan ketika hilang?
+    options:
+      ar:
+      - في الشعب حبستها شجرة بزمامها
+      - عند بئر بني النجار
+      - في مربد بني ثعلبة
+      - على ساحل البحر
+      fr:
+      - Dans le ravin, retenue par un arbre par sa bride
+      - Près d'un puits des Banū an-Najjār
+      - Dans l'aire des Banū Thaʿlaba
+      - Au rivage de la mer
+      en:
+      - In the ravine, held by a tree by her bridle
+      - By a well of the Banu an-Najjar
+      - In the yard of the Banu Tha'laba
+      - On the seashore
+      id:
+      - Di celah gunung, tertahan pohon pada tali kekangnya
+      - Di dekat sumur Bani an-Najjar
+      - Di tempat penjemuran Bani Tsa'labah
+      - Di tepi laut
+  - block: 1
+    question:
+      ar: ماذا كان المنافقون يفعلون في المسجد؟
+      fr: Que faisaient les hypocrites à la mosquée ?
+      en: What did the hypocrites do in the mosque?
+      id: Apa yang dilakukan orang-orang munafik di masjid?
+    options:
+      ar:
+      - يسمعون أحاديث المسلمين ويستهزئون بدينهم
+      - يعلمون الصبيان
+      - يبيعون الثياب
+      - يصلحون السقف
+      fr:
+      - Ils écoutaient les propos des musulmans et moquaient leur religion
+      - Ils instruisaient les enfants
+      - Ils vendaient des vêtements
+      - Ils réparaient le toit
+      en:
+      - They listened to the talk of the Muslims and mocked their religion
+      - They taught the children
+      - They sold clothes
+      - They mended the roof
+      id:
+      - Mereka mendengarkan pembicaraan kaum muslimin dan mengejek agama mereka
+      - Mereka mengajar anak-anak
+      - Mereka menjual pakaian
+      - Mereka memperbaiki atap
+  - block: 1
+    question:
+      ar: من أخرج عمرو بن قيس ورافع بن وديعة من المسجد؟
+      fr: Qui fit sortir ʿAmr ibn Qays et Rāfiʿ ibn Wadīʿa de la mosquée ?
+      en: Who put 'Amr ibn Qays and Rafi' ibn Wadi'a out of the mosque?
+      id: Siapa yang mengeluarkan 'Amr bin Qais dan Rafi' bin Wadi'ah dari masjid?
+    options:
+      ar:
+      - أبو أيوب
+      - عمر بن الخطاب
+      - سعد بن معاذ
+      - حمزة
+      fr:
+      - Abū Ayyūb
+      - ʿUmar ibn al-Khaṭṭāb
+      - Saʿd ibn Muʿādh
+      - Ḥamza
+      en:
+      - Abu Ayyub
+      - '''Umar ibn al-Khattab'
+      - Sa'd ibn Mu'adh
+      - Hamza
+      id:
+      - Abu Ayyub
+      - '''Umar bin al-Khaththab'
+      - Sa'd bin Mu'adz
+      - Hamzah
+- id: annee2.05
+  title:
+    ar: عدد المغازي
+    fr: Combien d'expéditions ?
+    en: How many campaigns?
+    id: Berapa banyak peperangan?
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 241
+    quran_refs: []
+    text_ar: '§ذكر أول المغازي وهي غزوة الأبواء ويقال لها غزوة ودّان وأول البعوث§ وهو بعث حمزة بن عبد المطلب أو عبيدة بن الحارث كما سيأتي في المغازي. قال البخاري كتاب المغازي. قال ابن إسحاق: أول ما غزا رسول الله ﷺ الأبواء. ثم بواط، ثم العشيرة. ثم روى عن زيد بن أرقم أنه سئل كم غزا رسول الله ﷺ؟ قال: تسع عشرة شهد منها سبع عشرة أولهن العسيرة - أو العشيرة -. وسيأتي الحديث باسناده ولفظه والكلام عليه عند غزوة العشيرة إن شاء الله وبه الثقة.'
+    text:
+      fr: '§Mention de la première des expéditions, qui est l''expédition d''al-Abwāʾ, appelée aussi l''expédition de Waddān, et du premier des envois§
+
+
+        C''est l''envoi de Ḥamza ibn ʿAbd al-Muṭṭalib, ou de ʿUbayda ibn al-Ḥārith, comme cela viendra dans les expéditions. Al-Bukhārī dit : « Livre des expéditions. Ibn Isḥāq dit : la première expédition que mena le Messager d''Allah ﷺ fut al-Abwāʾ, puis Buwāṭ, puis al-ʿUshayra. » Puis il rapporta de Zayd ibn Arqam qu''on lui demanda : combien d''expéditions mena le Messager d''Allah ﷺ ? Il dit : dix-neuf. Il en vécut dix-sept, dont la première fut al-ʿUsayra, ou al-ʿUshayra. Le hadith viendra avec sa chaîne, ses termes et ce qu''on en dit, à propos de l''expédition d''al-ʿUshayra, si Allah veut, et en Lui est la confiance.'
+      en: '§Mention of the first of the campaigns, which is the campaign of al-Abwa'', called also the campaign of Waddan, and the first of the sendings out§
+
+
+        It is the sending of Hamza ibn ''Abd al-Muttalib, or of ''Ubayda ibn al-Harith, as will come in the campaigns. Al-Bukhari said: "Book of the campaigns. Ibn Ishaq said: the first campaign of the Messenger of Allah ﷺ was al-Abwa'', then Buwat, then al-''Ushayra." Then he reported from Zayd ibn Arqam that he was asked: how many campaigns did the Messenger of Allah ﷺ make? He said: nineteen. He was present at seventeen of them, the first of them al-''Usayra, or al-''Ushayra. The hadith will come with its chain, its wording and the talk on it at the campaign of al-''Ushayra, if Allah wills, and in Him is trust.'
+      id: '§Penyebutan peperangan yang pertama, yaitu perang al-Abwa'', yang disebut juga perang Waddan, dan pengutusan yang pertama§
+
+
+        Itu pengutusan Hamzah bin ''Abdul Muththalib, atau ''Ubaidah bin al-Harits, seperti akan datang dalam peperangan. Al-Bukhari berkata: "Kitab peperangan. Ibnu Ishaq berkata: perang pertama yang dilakukan Rasulullah ﷺ adalah al-Abwa'', kemudian Buwath, kemudian al-''Usyairah." Kemudian ia meriwayatkan dari Zaid bin Arqam bahwa ia ditanya: berapa kali Rasulullah ﷺ berperang? Ia berkata: sembilan belas. Ia menghadiri tujuh belas darinya, yang pertama al-''Usairah, atau al-''Usyairah. Hadis itu akan datang dengan sanadnya, lafaznya, dan pembicaraan tentangnya pada perang al-''Usyairah, insya Allah, dan kepada-Nya kepercayaan.'
+  - kind: hadith
+    folded: true
+    page: 241
+    quran_refs:
+    - '22:39'
+    text_ar: 'وفي صحيح البخاري عن بريدة قال: غزا رسول الله ﷺ ست عشرة غزوة ولمسلم عنه أنه غزا مع رسول الله ﷺ ست عشرة غزوة، وفي رواية له عنه أن رسول الله ﷺ غزا تسع عشرة غزوة، وقاتل في ثماني منهن. وقال الحسين بن واقد عن ابن بريدة عن أبيه أن رسول الله ﷺ غزا سبع عشرة غزوة وقاتل في ثمان، يوم بدر، وأحد، والأحزاب، والمريسيع، وقديد وخيبر، ومكة، وحنين. وبعث أربعا وعشرين سرية وقال يعقوب بن سفيان حدثنا محمد بن عثمان الدمشقيّ التنوخي ثنا الهيثم بن حميد أخبرنى النعمان عن مكحول أن رسول الله ﷺ غزا ثمانية عشر غزوة، قاتل في ثمان غزوات، أو لهن بدر، ثم أحد، ثم الأحزاب، ثم قريظة، ثم بئر معونة ثم غزوة بنى المصطلق من خزاعة، ثم غزوة خيبر، ثم غزوة مكة، ثم حنين والطائف [حاشية: الغزوات المذكورة تسع لا ثمانية فليحرر.] قوله بئر معونة بعد قريظة فيه نظر، والصحيح أنها بعد أحد كما سيأتي. قال يعقوب حدثنا سلمة بن شبيب ثنا عبد الرزاق أخبرنا معمر عن الزهري سمعت سعيد بن المسيب يقول: غزا رسول الله ﷺ ثماني عشرة غزوة، وسمعته مرة أخرى يقول أربعا وعشرين. فلا أدرى أكان ذلك وهما أو شيئا سمعه بعد ذلك. وقد روى الطبراني عن الدبرى [حاشية: في الأصلين الدري والديري وانما هو إسحاق بن إبراهيم الدبرى بالباء.] عن عبد الرزاق عن معمر عن الزهري. قال: غزا رسول الله ﷺ أربعا وعشرين غزوة وقال عبد الرحمن بن حميد في مسندة حدثنا سعيد بن سلام ثنا زكريا ابن إسحاق حدثنا أبو الزبير عن جابر. قال: غزا رسول الله ﷺ إحدى وعشرين غزوة. وقد روى الحاكم من طريق هشام عن قتادة أن مغازي رسول الله ﷺ وسراياه كانت ثلاثا وأربعين. ثم قال الحاكم: لعله أراد السرايا دون الغزوات، فقد ذكرت في الإكليل على الترتيب بعوث رسول الله ﷺ وسراياه زيادة على المائة. قال وأخبرنى الثقة من أصحابنا ببخارى أنه قرأ في كتاب أبى عبد الله محمد بن نصر، السرايا والبعوث دون الحروب نيفا وسبعين. وهذا الّذي ذكره الحاكم غريب جدا، وحمله كلام قتادة على ما قال فيه نظر. وقد روى الامام احمد عن أزهر بن القاسم الراسبي عن هشام الدستوائى عن قتادة أن مغازي رسول الله ﷺ وسراياه ثلاث وأربعون، أربع وعشرون بعثا، وتسع عشرة غزوة. خرج في ثمان منها بنفسه، بدر، وأحد، والأحزاب، والمريسيع، وخيبر، وفتح مكة، وحنين. وقال موسى بن عقبة عن الزهري: هذه مغازي رسول ﷺ التي قاتل فيها، يوم بدر في رمضان سنة ثنتين، ثم قاتل يوم أحد في شوال سنة ثلاث، ثم قاتل يوم الخندق - وهو يوم الأحزاب وبنى قريظة - في شوال من سنة أربع، ثم قاتل بنى المصطلق وبنى لحيان في شعبان سنة خمس، ثم قاتل يوم خيبر سنة ست، ثم قاتل يوم الفتح في رمضان سنة ثمان، ثم قاتل يوم حنين وحاصر أهل الطائف في شوال سنة ثمان، ثم حج أبو بكر سنة تسع، ثم حج رسول الله ﷺ حجة الوداع سنة عشر، وغزا ثنتى عشرة غزوة ولم يكن فيها قتال، وكانت أول غزاة غزاها الأبواء. وقال حنبل بن هلال عن إسحاق بن العلاء عن عبد الله بن جعفر الرقى عن مطرف بن مازن اليماني عن معمر عن الزهري قال: أول آية نزلت في القتال ﴿أُذِنَ لِلَّذِينَ يُقاتَلُونَ بِأَنَّهُمْ ظُلِمُوا﴾ الآية بعد مقدم رسول الله ﷺ المدينة، فكان أول مشهد شهده رسول الله ﷺ يوم بدر يوم الجمعة لسبع عشرة من رمضان، إلى أن قال ثم غزا بنى النضير، ثم غزا أحدا في شوال - يعنى من سنة ثلاث - ثم قاتل يوم الخندق في شوال سنة أربع، ثم قاتل بنى لحيان في شعبان سنة خمس، ثم قاتل يوم خيبر سنة ست، ثم قاتل يوم الفتح في شعبان سنة ثمان، وكانت حنين في رمضان سنة ثمان. وغزا رسول الله ﷺ إحدى عشرة غزوة لم يقاتل فيها، فكانت أول غزوة غزا رسول الله ﷺ الأبواء، ثم العشيرة، ثم غزوة غطفان، ثم غزوة بنى سليم، ثم غزوة الأبواء [حاشية: كذا بالأصلين مكررا غزوة الأبواء والّذي في ابن هشام: الأبواء، بواط، العشيرة إلخ.] ثم غزوة بدر الاولى، ثم غزوة الطائف، ثم غزوة الحديبيّة، ثم غزوة الصفراء، ثم غزوة تبوك آخر غزوة. ثم ذكر البعوث، هكذا كتبته من تاريخ الحافظ ابن عساكر وهو غريب جدا، والصواب ما سنذكره فيما بعد إن شاء الله مرتبا.'
+    text:
+      fr: 'Dans le Ṣaḥīḥ d''al-Bukhārī, Burayda dit : le Messager d''Allah ﷺ mena seize expéditions. Chez Muslim, de lui : il fit avec le Messager d''Allah ﷺ seize expéditions. Dans une version de lui, chez le même : le Messager d''Allah ﷺ mena dix-neuf expéditions et combattit dans huit d''entre elles. Al-Ḥusayn ibn Wāqid rapporte, d''Ibn Burayda, de son père, que le Messager d''Allah ﷺ mena dix-sept expéditions et combattit dans huit : le jour de Badr, d''Uḥud, des Coalisés, d''al-Muraysīʿ, de Qudayd, de Khaybar, de La Mecque et de Ḥunayn. Il envoya vingt-quatre détachements.
+
+
+        Yaʿqūb ibn Sufyān rapporte, avec sa chaîne, de Makḥūl, que le Messager d''Allah ﷺ mena dix-huit expéditions et combattit dans huit : la première fut Badr, puis Uḥud, puis les Coalisés, puis Qurayẓa, puis Biʾr Maʿūna, puis l''expédition des Banū al-Muṣṭaliq, de Khuzāʿa, puis l''expédition de Khaybar, puis l''expédition de La Mecque, puis Ḥunayn et Ṭāʾif [note de l''édition : les expéditions mentionnées sont neuf et non huit, que cela soit vérifié]. Sa parole « Biʾr Maʿūna après Qurayẓa » est à examiner. Ce qui est authentique, c''est qu''elle vint après Uḥud, comme cela viendra.
+
+
+        Yaʿqūb rapporte, avec sa chaîne, qu''az-Zuhrī dit : j''ai entendu Saʿīd ibn al-Musayyab dire : le Messager d''Allah ﷺ mena dix-huit expéditions. Et je l''ai entendu une autre fois dire : vingt-quatre. Je ne sais si cela était une erreur ou une chose qu''il entendit après cela. Aṭ-Ṭabarānī rapporte, d''ad-Dabarī [note de l''édition : dans les deux originaux : ad-Durrī et ad-Dīrī, et c''est Isḥāq ibn Ibrāhīm ad-Dabarī, avec un bāʾ], avec sa chaîne, qu''az-Zuhrī dit : le Messager d''Allah ﷺ mena vingt-quatre expéditions. ʿAbd ar-Raḥmān ibn Ḥumayd rapporte dans son Musnad, avec sa chaîne, que Jābir dit : le Messager d''Allah ﷺ mena vingt et une expéditions.
+
+
+        Al-Ḥākim rapporte, par la voie de Hishām, de Qatāda, que les expéditions du Messager d''Allah ﷺ et ses détachements furent quarante-trois. Puis al-Ḥākim dit : peut-être voulait-il dire les détachements sans les expéditions, car j''ai mentionné dans al-Iklīl, dans l''ordre, les envois et les détachements du Messager d''Allah ﷺ, au-delà de cent. Il dit : quelqu''un de confiance parmi nos compagnons, à Bukhārā, m''a informé qu''il avait lu dans le livre d''Abū ʿAbd Allāh Muḥammad ibn Naṣr les détachements et les envois, sans les guerres : soixante-dix et quelques. Ce qu''a mentionné al-Ḥākim est très étrange, et sa façon de comprendre les propos de Qatāda est à examiner. L''imam Aḥmad a rapporté, avec sa chaîne, de Qatāda, que les expéditions du Messager d''Allah ﷺ et ses détachements furent quarante-trois : vingt-quatre envois et dix-neuf expéditions. Il sortit lui-même dans huit d''entre elles : Badr, Uḥud, les Coalisés, al-Muraysīʿ, Khaybar, la conquête de La Mecque et Ḥunayn.
+
+
+        Mūsā ibn ʿUqba dit, d''az-Zuhrī : voici les expéditions du Messager ﷺ où il combattit : le jour de Badr, en Ramaḍān de l''an deux ; puis il combattit le jour d''Uḥud, en Shawwāl de l''an trois ; puis il combattit le jour du Fossé, qui est le jour des Coalisés et des Banū Qurayẓa, en Shawwāl de l''an quatre ; puis il combattit les Banū al-Muṣṭaliq et les Banū Liḥyān en Shaʿbān de l''an cinq ; puis il combattit le jour de Khaybar en l''an six ; puis il combattit le jour de la Conquête, en Ramaḍān de l''an huit ; puis il combattit le jour de Ḥunayn et assiégea les gens de Ṭāʾif en Shawwāl de l''an huit. Puis Abū Bakr fit le pèlerinage en l''an neuf, puis le Messager d''Allah ﷺ fit le pèlerinage d''adieu en l''an dix. Il mena douze expéditions où il n''y eut pas de combat, et la première expédition qu''il mena fut al-Abwāʾ.
+
+
+        Ḥanbal ibn Hilāl rapporte, avec sa chaîne, qu''az-Zuhrī dit : le premier verset descendu sur le combat est {Permission est donnée à ceux qui sont combattus, parce qu''ils ont été lésés}, le verset, après l''arrivée du Messager d''Allah ﷺ à Médine. La première bataille où fut présent le Messager d''Allah ﷺ fut le jour de Badr, un vendredi, le dix-sept de Ramaḍān, jusqu''à dire : puis il mena l''expédition des Banū an-Naḍīr, puis celle d''Uḥud en Shawwāl, c''est-à-dire de l''an trois, puis il combattit le jour du Fossé, en Shawwāl de l''an quatre, puis il combattit les Banū Liḥyān en Shaʿbān de l''an cinq, puis il combattit le jour de Khaybar en l''an six, puis il combattit le jour de la Conquête, en Shaʿbān de l''an huit, et Ḥunayn fut en Ramaḍān de l''an huit. Le Messager d''Allah ﷺ mena onze expéditions où il ne combattit pas : la première expédition que mena le Messager d''Allah ﷺ fut al-Abwāʾ, puis al-ʿUshayra, puis l''expédition de Ghaṭafān, puis celle des Banū Sulaym, puis celle d''al-Abwāʾ [note de l''édition : ainsi dans les deux originaux, l''expédition d''al-Abwāʾ répétée, et ce qui est chez Ibn Hishām : al-Abwāʾ, Buwāṭ, al-ʿUshayra, etc.], puis la première Badr, puis Ṭāʾif, puis al-Ḥudaybiya, puis aṣ-Ṣafrāʾ, puis Tabūk, dernière expédition. Puis il mentionna les envois. Je l''ai écrit ainsi du Taʾrīkh du ḥāfiẓ Ibn ʿAsākir, et c''est très étrange. Ce qui est juste est ce que nous mentionnerons par la suite, si Allah veut, en ordre.'
+      en: 'In the Sahih of al-Bukhari, Burayda said: the Messenger of Allah ﷺ made sixteen campaigns. In Muslim, from him: he went with the Messenger of Allah ﷺ on sixteen campaigns. In a version from him, in the same: the Messenger of Allah ﷺ made nineteen campaigns and fought in eight of them. Al-Husayn ibn Waqid reported, from Ibn Burayda, from his father, that the Messenger of Allah ﷺ made seventeen campaigns and fought in eight: the day of Badr, Uhud, the Confederates, al-Muraysi'', Qudayd, Khaybar, Mecca and Hunayn. He sent out twenty-four expeditions.
+
+
+        Ya''qub ibn Sufyan reported, with his chain, from Makhul, that the Messenger of Allah ﷺ made eighteen campaigns and fought in eight campaigns: the first of them Badr, then Uhud, then the Confederates, then Qurayza, then Bi''r Ma''una, then the campaign of the Banu al-Mustaliq of Khuza''a, then the campaign of Khaybar, then the campaign of Mecca, then Hunayn and Ta''if [note from the edition: the campaigns mentioned are nine, not eight, let it be checked]. His saying "Bi''r Ma''una after Qurayza" is open to question. What is sound is that it was after Uhud, as will come.
+
+
+        Ya''qub reported, with his chain, that az-Zuhri said: I heard Sa''id ibn al-Musayyab say: the Messenger of Allah ﷺ made eighteen campaigns. And I heard him another time say: twenty-four. I do not know whether that was a mistake or a thing he heard after that. At-Tabarani reported, from ad-Dabari [note from the edition: in the two originals: ad-Durri and ad-Diri, and he is Ishaq ibn Ibrahim ad-Dabari, with a ba''], with his chain, that az-Zuhri said: the Messenger of Allah ﷺ made twenty-four campaigns. ''Abd ar-Rahman ibn Humayd reported in his Musnad, with his chain, that Jabir said: the Messenger of Allah ﷺ made twenty-one campaigns.
+
+
+        Al-Hakim reported, by the way of Hisham, from Qatada, that the campaigns of the Messenger of Allah ﷺ and his expeditions were forty-three. Then al-Hakim said: perhaps he meant the expeditions without the campaigns, for I have mentioned in al-Iklil, in order, the sendings out and the expeditions of the Messenger of Allah ﷺ, beyond a hundred. He said: a trustworthy one of our companions in Bukhara informed me that he had read in the book of Abu ''Abd Allah Muhammad ibn Nasr the expeditions and the sendings out, without the wars: seventy and some. What al-Hakim mentioned is very strange, and his taking the words of Qatada in this way is open to question. Imam Ahmad reported, with his chain, from Qatada, that the campaigns of the Messenger of Allah ﷺ and his expeditions were forty-three: twenty-four sendings out and nineteen campaigns. He went out himself in eight of them: Badr, Uhud, the Confederates, al-Muraysi'', Khaybar, the conquest of Mecca and Hunayn.
+
+
+        Musa ibn ''Uqba said, from az-Zuhri: these are the campaigns of the Messenger ﷺ in which he fought: the day of Badr, in Ramadan of the year two; then he fought on the day of Uhud, in Shawwal of the year three; then he fought on the day of the Trench, which is the day of the Confederates and the Banu Qurayza, in Shawwal of the year four; then he fought the Banu al-Mustaliq and the Banu Lihyan in Sha''ban of the year five; then he fought on the day of Khaybar in the year six; then he fought on the day of the Conquest in Ramadan of the year eight; then he fought on the day of Hunayn and besieged the people of Ta''if in Shawwal of the year eight. Then Abu Bakr made the pilgrimage in the year nine, then the Messenger of Allah ﷺ made the farewell pilgrimage in the year ten. He made twelve campaigns in which there was no fighting, and the first campaign he made was al-Abwa''.
+
+
+        Hanbal ibn Hilal reported, with his chain, that az-Zuhri said: the first verse that came down on fighting is {Permission is given to those who are fought, because they have been wronged}, the verse, after the coming of the Messenger of Allah ﷺ to Medina. The first battle at which the Messenger of Allah ﷺ was present was the day of Badr, a Friday, the seventeenth of Ramadan, until he said: then he campaigned against the Banu an-Nadir, then at Uhud in Shawwal, that is, of the year three, then he fought on the day of the Trench in Shawwal of the year four, then he fought the Banu Lihyan in Sha''ban of the year five, then he fought on the day of Khaybar in the year six, then he fought on the day of the Conquest in Sha''ban of the year eight, and Hunayn was in Ramadan of the year eight. The Messenger of Allah ﷺ made eleven campaigns in which he did not fight: the first campaign the Messenger of Allah ﷺ made was al-Abwa'', then al-''Ushayra, then the campaign of Ghatafan, then the campaign of the Banu Sulaym, then the campaign of al-Abwa'' [note from the edition: so in the two originals, the campaign of al-Abwa'' repeated, and what is in Ibn Hisham: al-Abwa'', Buwat, al-''Ushayra, etc.], then the first Badr, then Ta''if, then al-Hudaybiya, then as-Safra'', then Tabuk, the last campaign. Then he mentioned the sendings out. I have written it so from the Ta''rikh of the hafiz Ibn ''Asakir, and it is very strange. What is right is what we shall mention afterwards, if Allah wills, in order.'
+      id: 'Dalam Shahih al-Bukhari, Buraidah berkata: Rasulullah ﷺ berperang enam belas kali. Pada Muslim, darinya: ia berperang bersama Rasulullah ﷺ enam belas kali. Dalam satu riwayat darinya, pada kitab yang sama: Rasulullah ﷺ berperang sembilan belas kali dan bertempur dalam delapan darinya. Al-Husain bin Waqid meriwayatkan, dari Ibnu Buraidah, dari ayahnya, bahwa Rasulullah ﷺ berperang tujuh belas kali dan bertempur dalam delapan: hari Badar, Uhud, Ahzab, al-Muraisi'', Qudaid, Khaibar, Makkah, dan Hunain. Beliau mengirim dua puluh empat ekspedisi.
+
+
+        Ya''qub bin Sufyan meriwayatkan, dengan sanadnya, dari Makhul, bahwa Rasulullah ﷺ berperang delapan belas kali dan bertempur dalam delapan peperangan: yang pertama Badar, kemudian Uhud, kemudian Ahzab, kemudian Quraizhah, kemudian Bi''r Ma''unah, kemudian perang Bani al-Mushthaliq dari Khuza''ah, kemudian perang Khaibar, kemudian perang Makkah, kemudian Hunain dan Tha''if [catatan edisi: peperangan yang disebutkan ada sembilan, bukan delapan, hendaklah diteliti]. Ucapannya "Bi''r Ma''unah sesudah Quraizhah" perlu ditinjau. Yang sahih, itu sesudah Uhud, seperti akan datang.
+
+
+        Ya''qub meriwayatkan, dengan sanadnya, bahwa az-Zuhri berkata: aku mendengar Sa''id bin al-Musayyab berkata: Rasulullah ﷺ berperang delapan belas kali. Dan aku mendengarnya pada kali lain berkata: dua puluh empat. Aku tidak tahu apakah itu kekeliruan atau sesuatu yang didengarnya sesudah itu. Ath-Thabarani meriwayatkan, dari ad-Dabari [catatan edisi: dalam kedua naskah asli: ad-Durri dan ad-Diri, dan ia Ishaq bin Ibrahim ad-Dabari, dengan ba], dengan sanadnya, bahwa az-Zuhri berkata: Rasulullah ﷺ berperang dua puluh empat kali. ''Abdurrahman bin Humaid meriwayatkan dalam Musnadnya, dengan sanadnya, bahwa Jabir berkata: Rasulullah ﷺ berperang dua puluh satu kali.
+
+
+        Al-Hakim meriwayatkan, dari jalan Hisyam, dari Qatadah, bahwa peperangan Rasulullah ﷺ dan ekspedisi-ekspedisinya ada empat puluh tiga. Kemudian al-Hakim berkata: barangkali yang dimaksudnya ekspedisi tanpa peperangan, karena aku telah menyebutkan dalam al-Iklil, secara berurutan, pengutusan dan ekspedisi Rasulullah ﷺ lebih dari seratus. Ia berkata: orang tepercaya dari sahabat-sahabat kami di Bukhara memberitahuku bahwa ia membaca dalam kitab Abu ''Abdillah Muhammad bin Nashr ekspedisi dan pengutusan, tanpa peperangan: tujuh puluh lebih. Apa yang disebutkan al-Hakim ini sangat asing, dan pemahamannya atas ucapan Qatadah seperti yang dikatakannya perlu ditinjau. Imam Ahmad meriwayatkan, dengan sanadnya, dari Qatadah, bahwa peperangan Rasulullah ﷺ dan ekspedisinya ada empat puluh tiga: dua puluh empat pengutusan dan sembilan belas peperangan. Beliau keluar sendiri dalam delapan darinya: Badar, Uhud, Ahzab, al-Muraisi'', Khaibar, penaklukan Makkah, dan Hunain.
+
+
+        Musa bin ''Uqbah berkata, dari az-Zuhri: inilah peperangan Rasul ﷺ yang beliau bertempur di dalamnya: hari Badar, pada bulan Ramadan tahun kedua; kemudian beliau bertempur pada hari Uhud, pada bulan Syawal tahun ketiga; kemudian beliau bertempur pada hari Khandaq, yaitu hari Ahzab dan Bani Quraizhah, pada bulan Syawal tahun keempat; kemudian beliau memerangi Bani al-Mushthaliq dan Bani Lihyan pada bulan Sya''ban tahun kelima; kemudian beliau bertempur pada hari Khaibar tahun keenam; kemudian beliau bertempur pada hari Penaklukan pada bulan Ramadan tahun kedelapan; kemudian beliau bertempur pada hari Hunain dan mengepung penduduk Tha''if pada bulan Syawal tahun kedelapan. Kemudian Abu Bakar berhaji pada tahun kesembilan, kemudian Rasulullah ﷺ berhaji wada'' pada tahun kesepuluh. Beliau berperang dua belas kali tanpa pertempuran, dan perang pertama yang beliau lakukan adalah al-Abwa''.
+
+
+        Hanbal bin Hilal meriwayatkan, dengan sanadnya, bahwa az-Zuhri berkata: ayat pertama yang turun tentang perang adalah {Telah diizinkan bagi orang-orang yang diperangi, karena mereka telah dizalimi}, ayat itu, sesudah kedatangan Rasulullah ﷺ di Madinah. Pertempuran pertama yang dihadiri Rasulullah ﷺ adalah hari Badar, hari Jumat, tujuh belas Ramadan, hingga ia berkata: kemudian beliau memerangi Bani an-Nadhir, kemudian berperang di Uhud pada bulan Syawal, yaitu dari tahun ketiga, kemudian bertempur pada hari Khandaq pada bulan Syawal tahun keempat, kemudian memerangi Bani Lihyan pada bulan Sya''ban tahun kelima, kemudian bertempur pada hari Khaibar tahun keenam, kemudian bertempur pada hari Penaklukan pada bulan Sya''ban tahun kedelapan, dan Hunain terjadi pada bulan Ramadan tahun kedelapan. Rasulullah ﷺ berperang sebelas kali tanpa bertempur di dalamnya: perang pertama yang dilakukan Rasulullah ﷺ adalah al-Abwa'', kemudian al-''Usyairah, kemudian perang Ghathafan, kemudian perang Bani Sulaim, kemudian perang al-Abwa'' [catatan edisi: demikian dalam kedua naskah asli, perang al-Abwa'' terulang, dan yang ada pada Ibnu Hisyam: al-Abwa'', Buwath, al-''Usyairah, dst.], kemudian Badar pertama, kemudian Tha''if, kemudian al-Hudaibiyah, kemudian ash-Shafra'', kemudian Tabuk, perang terakhir. Kemudian ia menyebutkan pengutusan-pengutusan. Demikian aku menuliskannya dari Tarikh al-hafizh Ibnu ''Asakir, dan itu sangat asing. Yang benar adalah apa yang akan kami sebutkan sesudah ini, insya Allah, secara berurutan.'
+  - kind: text
+    folded: false
+    page: 242
+    quran_refs: []
+    text_ar: 'وهذا الفن مما ينبغي الاعتناء به والاعتبار بأمره والتهيؤ له كما رواه محمد بن عمر الواقدي عن عبد الله بن عمر بن على عن أبيه سمعت على بن الحسين يقول: كنا نعلم مغازي النبي ﷺ كما نعلم السورة من القرآن. قال الواقدي: وسمعت محمد بن عبد الله يقول سمعت عمى الزهري يقول: في علم المغازي علم الآخرة والدنيا'
+    text:
+      fr: 'Cette science est de celles dont il faut avoir soin, dont il faut considérer l''affaire et à laquelle il faut se préparer, comme l''a rapporté Muḥammad ibn ʿUmar al-Wāqidī, avec sa chaîne, que ʿAlī ibn al-Ḥusayn disait : on nous apprenait les expéditions du Prophète ﷺ comme on nous apprenait la sourate du Coran. Al-Wāqidī dit : j''ai entendu Muḥammad ibn ʿAbd Allāh dire : j''ai entendu mon oncle az-Zuhrī dire : dans la science des expéditions est la science de l''au-delà et de ce bas monde.'
+      en: 'This science is one that ought to be cared for, whose matter ought to be considered and for which one ought to make ready, as Muhammad ibn ''Umar al-Waqidi reported, with his chain, that ''Ali ibn al-Husayn used to say: we were taught the campaigns of the Prophet ﷺ as we were taught the sura of the Qur''an. Al-Waqidi said: I heard Muhammad ibn ''Abd Allah say: I heard my uncle az-Zuhri say: in the knowledge of the campaigns is the knowledge of the hereafter and of this world.'
+      id: 'Ilmu ini termasuk yang patut diperhatikan, dipertimbangkan urusannya, dan dipersiapkan untuknya, seperti diriwayatkan Muhammad bin ''Umar al-Waqidi, dengan sanadnya, bahwa ''Ali bin al-Husain berkata: kami diajari peperangan Nabi ﷺ sebagaimana kami diajari surah dari Al-Qur''an. Al-Waqidi berkata: aku mendengar Muhammad bin ''Abdullah berkata: aku mendengar pamanku az-Zuhri berkata: dalam ilmu tentang peperangan ada ilmu akhirat dan dunia.'
+  quiz:
+  - block: 0
+    question:
+      ar: كم غزوة غزاها رسول الله عند زيد بن أرقم؟
+      fr: Combien d'expéditions mena le Messager d'Allah, selon Zayd ibn Arqam ?
+      en: How many campaigns did the Messenger of Allah make, according to Zayd ibn Arqam?
+      id: Berapa kali Rasulullah berperang menurut Zaid bin Arqam?
+    options:
+      ar:
+      - تسع عشرة
+      - ثمان
+      - أربعون
+      - ست
+      fr:
+      - Dix-neuf
+      - Huit
+      - Quarante
+      - Six
+      en:
+      - Nineteen
+      - Eight
+      - Forty
+      - Six
+      id:
+      - Sembilan belas
+      - Delapan
+      - Empat puluh
+      - Enam
+  - block: 0
+    question:
+      ar: ما أول المغازي عند ابن إسحاق؟
+      fr: Quelle fut la première expédition selon Ibn Isḥāq ?
+      en: What was the first campaign according to Ibn Ishaq?
+      id: Apa perang pertama menurut Ibnu Ishaq?
+    options:
+      ar:
+      - الأبواء
+      - بواط
+      - العشيرة
+      - بدر
+      fr:
+      - Al-Abwāʾ
+      - Buwāṭ
+      - Al-ʿUshayra
+      - Badr
+      en:
+      - Al-Abwa'
+      - Buwat
+      - Al-'Ushayra
+      - Badr
+      id:
+      - Al-Abwa'
+      - Buwath
+      - Al-'Usyairah
+      - Badar
+  - block: 2
+    question:
+      ar: كيف كان علي بن الحسين وأهله يعلمون المغازي؟
+      fr: Comment apprenait-on les expéditions du Prophète, selon ʿAlī ibn al-Ḥusayn ?
+      en: How were the campaigns of the Prophet taught, according to 'Ali ibn al-Husayn?
+      id: Bagaimana peperangan Nabi diajarkan menurut 'Ali bin al-Husain?
+    options:
+      ar:
+      - كما تعلم السورة من القرآن
+      - كما يعلم الشعر
+      - كما يعلم الحساب
+      - كما تعلم الأنساب
+      fr:
+      - Comme on apprend la sourate du Coran
+      - Comme on apprend la poésie
+      - Comme on apprend le calcul
+      - Comme on apprend les généalogies
+      en:
+      - As the sura of the Qur'an is taught
+      - As poetry is taught
+      - As reckoning is taught
+      - As genealogies are taught
+      id:
+      - Seperti surah Al-Qur'an diajarkan
+      - Seperti syair diajarkan
+      - Seperti berhitung diajarkan
+      - Seperti nasab diajarkan
+- id: annee2.06
+  title:
+    ar: غزوة الأبواء وبعث عبيدة
+    fr: Al-Abwāʾ, et l'envoi de ʿUbayda
+    en: Al-Abwa', and the sending of 'Ubayda
+    id: Al-Abwa', dan pengutusan 'Ubaidah
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 242
+    quran_refs: []
+    text_ar: 'وقال محمد بن إسحاق رحمه الله في المغازي بعد ذكره ما تقدم مما سقناه عنه من تعيين رءوس الكفر من اليهود والمنافقين لعنهم الله أجمعين وجمعهم في أسفل سافلين. ثم إن رسول الله ﷺ تهيأ لحربه وقام فيما أمره الله به من جهاد عدوه وقتال من أمره به ممن يليه من المشركين، قال وقد قدم رسول الله ﷺ المدينة يوم الاثنين حين اشتد الضحاء وكادت الشمس تعتدل لثنتى عشرة ليلة مضت من شهر ربيع الأول، ورسول الله ﷺ يومئذ ابن ثلاث وخمسين سنة، وذلك بعد أن بعثه الله بثلاث عشرة سنة فأقام بقية شهر ربيع الأول وشهر ربيع الآخر وجمادين ورجبا وشعبان وشهر رمضان وشوالا وذا القعدة وذا الحجة وولى تلك الحجة المشركون، والمحرم، ثم خرج رسول الله ﷺ غازيا في صفر على رأس اثنى عشر شهرا من مقدمه المدينة. قال ابن هشام: واستعمل على المدينة سعد بن عبادة. قال ابن إسحاق: حتى بلغ ودان وهي غزوة الأبواء، قال ابن جرير: ويقال لها غزوة ودان أيضا، يريد قريشا وبنى ضمرة بن بكر بن عبد مناة بن كنانة، فوادعته فيها بنو ضمرة وكان الّذي وادعه منهم مخشى بن عمرو الضمريّ، وكان سيدهم في زمانه ذلك. ورجع رسول الله ﷺ إلى المدينة ولم يلق كيدا فأقام بها بقية صفر وصدرا من شهر ربيع الأول. قال ابن هشام: وهي أول غزوة غزاها عليه السلام. قال الواقدي وكان لواؤه مع عمه حمزة، وكان أبيض. قال ابن إسحاق: وبعث رسول الله ﷺ في مقامه ذلك بالمدينة عبيدة بن الحارث بن المطلب بن عبد مناف بن قصي في ستين - أو ثمانين - راكبا من المهاجرين ليس فيهم من الأنصار أحد، فسار حتى بلغ ماء بالحجاز بأسفل ثنية المرة فلقى بها جمعا عظيما من قريش، فلم يكن بينهم قتال إلا أن سعد بن أبى وقاص قد رمى يومئذ بسهم، فكان أول سهم رمى به في سبيل الله في الإسلام. ثم انصرف القوم عن القوم وللمسلمين حامية وفر من المشركين إلى المسلمين المقداد بن عمرو البهراني حليف بنى زهرة، وعتبة بن غزوان بن جابر المازني حليف بنى نوفل بن عبد مناف، وكانا مسلمين ولكنهما خرجا ليتوصلا بالكفار. قال ابن إسحاق: وكان على المشركين يومئذ عكرمة بن أبى جهل وروى ابن هشام عن أبى عمرو بن العلاء [حاشية: في ابن هشام: حدثني ابن أبى عمرو بن العلاء.] عن أبى عمرو المدني أنه قال: كان عليهم مكرز بن حفص.'
+    text:
+      fr: 'Muḥammad ibn Isḥāq, qu''Allah lui fasse miséricorde, dit dans les expéditions, après avoir mentionné ce qui a précédé et que nous avons donné de lui, la désignation des têtes de la mécréance parmi les juifs et les hypocrites, qu''Allah les maudisse tous et les réunisse au plus bas des bas : puis le Messager d''Allah ﷺ se prépara à sa guerre et se leva pour ce qu''Allah lui avait ordonné, lutter contre Son ennemi et combattre ceux des associateurs proches de lui qu''Il lui avait ordonné de combattre.
+
+
+        Il dit : le Messager d''Allah ﷺ était arrivé à Médine un lundi, quand la matinée était devenue chaude et que le soleil allait être au milieu de sa course, douze nuits étant passées du mois de Rabīʿ al-Awwal. Le Messager d''Allah ﷺ avait ce jour-là cinquante-trois ans, et c''était treize ans après qu''Allah l''eut envoyé. Il demeura le reste du mois de Rabīʿ al-Awwal, le mois de Rabīʿ al-Ākhir, les deux Jumādā, Rajab, Shaʿbān, le mois de Ramaḍān, Shawwāl, Dhū al-Qaʿda et Dhū al-Ḥijja, et les associateurs eurent la charge de ce pèlerinage, puis al-Muḥarram. Puis le Messager d''Allah ﷺ sortit en expédition en Ṣafar, à la fin de douze mois de son arrivée à Médine. Ibn Hishām dit : il laissa le gouvernement de Médine à Saʿd ibn ʿUbāda.
+
+
+        Ibn Isḥāq dit : jusqu''à atteindre Waddān, et c''est l''expédition d''al-Abwāʾ. Ibn Jarīr dit : on l''appelle aussi l''expédition de Waddān. Il cherchait Quraysh et les Banū Ḍamra ibn Bakr ibn ʿAbd Manāt ibn Kināna. Les Banū Ḍamra y firent la paix avec lui, et celui d''entre eux qui fit la paix avec lui était Makhshī ibn ʿAmr aḍ-Ḍamrī, qui était leur chef en ce temps. Le Messager d''Allah ﷺ revint à Médine sans avoir rencontré de mal, et il y demeura le reste de Ṣafar et le début du mois de Rabīʿ al-Awwal. Ibn Hishām dit : c''est la première expédition qu''il mena, sur lui la paix. Al-Wāqidī dit : sa bannière était avec son oncle Ḥamza, et elle était blanche.
+
+
+        Ibn Isḥāq dit : durant ce séjour à Médine, le Messager d''Allah ﷺ envoya ʿUbayda ibn al-Ḥārith ibn al-Muṭṭalib ibn ʿAbd Manāf ibn Quṣayy, avec soixante ou quatre-vingts cavaliers des émigrés, parmi lesquels il n''y avait aucun des Anṣār. Il marcha jusqu''à atteindre une eau dans le Ḥijāz, au bas de Thaniyyat al-Murra, et il y rencontra une troupe immense de Quraysh. Il n''y eut pas de combat entre eux, sauf que Saʿd ibn Abī Waqqāṣ tira ce jour-là une flèche, et ce fut la première flèche tirée dans la voie d''Allah en islam. Puis les gens se retirèrent les uns des autres, et les musulmans avaient une arrière-garde. S''enfuirent des associateurs vers les musulmans al-Miqdād ibn ʿAmr al-Bahrānī, allié des Banū Zuhra, et ʿUtba ibn Ghazwān ibn Jābir al-Māzinī, allié des Banū Nawfal ibn ʿAbd Manāf. Tous deux étaient musulmans, mais ils étaient sortis pour parvenir à destination par le moyen des mécréants. Ibn Isḥāq dit : ʿIkrima ibn Abī Jahl conduisait les associateurs ce jour-là. Ibn Hishām rapporte, d''Abū ʿAmr ibn al-ʿAlāʾ [note de l''édition : chez Ibn Hishām : Ibn Abī ʿAmr ibn al-ʿAlāʾ m''a rapporté], d''Abū ʿAmr al-Madanī, que Mikraz ibn Ḥafṣ les conduisait.'
+      en: 'Muhammad ibn Ishaq, may Allah have mercy on him, said in the campaigns, after mentioning what has gone before and that we have given from him, the naming of the heads of unbelief among the Jews and the hypocrites, may Allah curse them all and gather them in the lowest of the low: then the Messenger of Allah ﷺ made ready for his war and stood up for what Allah had commanded him, striving against His enemy and fighting those of the idolaters near him whom He had commanded him to fight.
+
+
+        He said: the Messenger of Allah ﷺ had come to Medina on a Monday, when the forenoon had grown hot and the sun was about to stand at its middle, twelve nights having passed of the month of Rabi'' al-Awwal. The Messenger of Allah ﷺ was that day fifty-three years old, and that was thirteen years after Allah had sent him. He stayed the rest of the month of Rabi'' al-Awwal, the month of Rabi'' al-Akhir, the two Jumadas, Rajab, Sha''ban, the month of Ramadan, Shawwal, Dhu al-Qa''da and Dhu al-Hijja, and the idolaters had charge of that pilgrimage, and al-Muharram. Then the Messenger of Allah ﷺ went out on campaign in Safar, at the end of twelve months from his coming to Medina. Ibn Hisham said: he left Sa''d ibn ''Ubada in charge of Medina.
+
+
+        Ibn Ishaq said: until he reached Waddan, and it is the campaign of al-Abwa''. Ibn Jarir said: it is called also the campaign of Waddan. He was seeking Quraysh and the Banu Damra ibn Bakr ibn ''Abd Manat ibn Kinana. The Banu Damra made peace with him there, and the one of them who made peace with him was Makhshi ibn ''Amr ad-Damri, who was their chief in that time. The Messenger of Allah ﷺ went back to Medina without having met harm, and stayed there the rest of Safar and the beginning of the month of Rabi'' al-Awwal. Ibn Hisham said: it is the first campaign he made, peace be upon him. Al-Waqidi said: his banner was with his uncle Hamza, and it was white.
+
+
+        Ibn Ishaq said: during that stay of his in Medina, the Messenger of Allah ﷺ sent ''Ubayda ibn al-Harith ibn al-Muttalib ibn ''Abd Manaf ibn Qusayy with sixty, or eighty, riders of the emigrants, among whom there was none of the Ansar. He marched until he reached a water in the Hijaz, below Thaniyyat al-Murra, and met there a great gathering of Quraysh. There was no fighting between them, except that Sa''d ibn Abi Waqqas shot an arrow that day, and it was the first arrow shot in the way of Allah in Islam. Then the people withdrew from one another, and the Muslims had a rearguard. There fled from the idolaters to the Muslims al-Miqdad ibn ''Amr al-Bahrani, the ally of the Banu Zuhra, and ''Utba ibn Ghazwan ibn Jabir al-Mazini, the ally of the Banu Nawfal ibn ''Abd Manaf. They were both Muslims, but they had gone out to make their way through by means of the unbelievers. Ibn Ishaq said: over the idolaters that day was ''Ikrima ibn Abi Jahl. Ibn Hisham reported, from Abu ''Amr ibn al-''Ala'' [note from the edition: in Ibn Hisham: Ibn Abi ''Amr ibn al-''Ala'' told me], from Abu ''Amr al-Madani, that over them was Mikraz ibn Hafs.'
+      id: 'Muhammad bin Ishaq, semoga Allah merahmatinya, berkata dalam al-Maghazi, sesudah menyebutkan apa yang telah lalu dan yang telah kami sampaikan darinya, yaitu penunjukan kepala-kepala kekafiran dari kaum Yahudi dan orang-orang munafik, semoga Allah melaknat mereka semua dan mengumpulkan mereka di tempat yang paling rendah: kemudian Rasulullah ﷺ bersiap untuk perangnya dan bangkit melaksanakan apa yang Allah perintahkan kepadanya, berjuang melawan musuh-Nya dan memerangi orang-orang musyrik yang dekat dengannya yang Dia perintahkan untuk diperangi.
+
+
+        Ia berkata: Rasulullah ﷺ telah tiba di Madinah pada hari Senin, ketika waktu duha telah panas dan matahari hampir tegak, dua belas malam telah berlalu dari bulan Rabi''ul Awwal. Rasulullah ﷺ ketika itu berusia lima puluh tiga tahun, dan itu tiga belas tahun sesudah Allah mengutusnya. Beliau tinggal sisa bulan Rabi''ul Awwal, bulan Rabi''ul Akhir, kedua Jumadi, Rajab, Sya''ban, bulan Ramadan, Syawal, Dzulqa''dah, dan Dzulhijjah, dan kaum musyrikin mengurus haji itu, serta al-Muharram. Kemudian Rasulullah ﷺ keluar berperang pada bulan Shafar, pada akhir dua belas bulan dari kedatangannya di Madinah. Ibnu Hisyam berkata: beliau mengangkat Sa''d bin ''Ubadah atas Madinah.
+
+
+        Ibnu Ishaq berkata: hingga beliau mencapai Waddan, dan itulah perang al-Abwa''. Ibnu Jarir berkata: disebut juga perang Waddan. Beliau menuju Quraisy dan Bani Dhamrah bin Bakr bin ''Abdi Manat bin Kinanah. Bani Dhamrah berdamai dengannya di sana, dan yang berdamai dengannya dari mereka adalah Makhsyi bin ''Amr adh-Dhamri, yang menjadi pemimpin mereka pada masa itu. Rasulullah ﷺ kembali ke Madinah tanpa menjumpai bahaya, dan tinggal di sana sisa bulan Shafar dan awal bulan Rabi''ul Awwal. Ibnu Hisyam berkata: itu perang pertama yang beliau lakukan, salam atasnya. Al-Waqidi berkata: panjinya dibawa pamannya Hamzah, dan warnanya putih.
+
+
+        Ibnu Ishaq berkata: selama tinggal di Madinah itu, Rasulullah ﷺ mengutus ''Ubaidah bin al-Harits bin al-Muththalib bin ''Abdi Manaf bin Qushai bersama enam puluh, atau delapan puluh, penunggang dari kaum Muhajirin, tidak ada seorang pun dari kaum Anshar di antara mereka. Ia berjalan hingga mencapai sebuah air di Hijaz, di bawah Tsaniyyah al-Murrah, dan di sana bertemu rombongan besar Quraisy. Tidak terjadi pertempuran di antara mereka, hanya saja Sa''d bin Abi Waqqash memanahkan sebatang anak panah pada hari itu, dan itulah anak panah pertama yang dilepaskan di jalan Allah dalam Islam. Kemudian kedua kelompok berpisah, dan kaum muslimin mempunyai pasukan pelindung. Dari kaum musyrikin lari kepada kaum muslimin al-Miqdad bin ''Amr al-Bahrani, sekutu Bani Zuhrah, dan ''Utbah bin Ghazwan bin Jabir al-Mazini, sekutu Bani Naufal bin ''Abdi Manaf. Keduanya muslim, tetapi keduanya keluar agar dapat sampai ke tujuan dengan perantaraan orang-orang kafir. Ibnu Ishaq berkata: yang memimpin kaum musyrikin ketika itu ''Ikrimah bin Abi Jahl. Ibnu Hisyam meriwayatkan, dari Abu ''Amr bin al-''Ala'' [catatan edisi: pada Ibnu Hisyam: Ibnu Abi ''Amr bin al-''Ala'' menceritakan kepadaku], dari Abu ''Amr al-Madani, bahwa yang memimpin mereka Mikraz bin Hafsh.'
+  - kind: chain
+    folded: true
+    page: 243
+    quran_refs: []
+    text_ar: 'قلت: وقد تقدم عن حكاية الواقدي قولان، أحدهما أنه مكرز، والثاني أنه أبو سفيان صخر بن حرب وأنه رجح أنه أبو سفيان فالله أعلم.'
+    text:
+      fr: 'Je dis : il a précédé, de ce que relate al-Wāqidī, deux paroles, l''une que c''était Mikraz, et l''autre que c''était Abū Sufyān Ṣakhr ibn Ḥarb, et qu''il préféra que ce fût Abū Sufyān, et Allah sait mieux.'
+      en: 'I say: there have gone before, of what al-Waqidi related, two sayings, one that it was Mikraz, and the second that it was Abu Sufyan Sakhr ibn Harb, and that he preferred that it was Abu Sufyan, and Allah knows best.'
+      id: 'Aku berkata: telah lalu dari cerita al-Waqidi dua pendapat, yang satu bahwa itu Mikraz, dan yang kedua bahwa itu Abu Sufyan Shakhr bin Harb, dan bahwa ia menguatkan bahwa itu Abu Sufyan, dan Allah lebih mengetahui.'
+  - kind: variant
+    folded: true
+    page: 243
+    quran_refs: []
+    text_ar: 'ثم ذكر ابن إسحاق القصيدة المنسوبة إلى أبى [بكر] الصديق في هذه السرية التي أولها: أمن طيف سلمى بالبطاح الدمائث / أرقت وأمر في العشيرة حادث ترى من لؤيّ فرقة لا يصدها / عن الكفر تذكير ولا بعث باعث رسول أتاهم صادق فتكذبوا / عليه وقالوا لست فينا بما كث إذا ما دعوناهم إلى الحق أدبروا / وهروا هرير المحجرات اللواهث القصيدة إلى آخرها، وذكر جواب عبد الله بن الزبعري في مناقضتها التي أولها: أمن رسم دار أقفرت بالعثاعث / بكيت بعين دمعها غير لابث ومن عجب الأيام - والدهر كله / له عجب - من سابقات وحادث لجيش أتانا ذي عرام يقوده / عبيدة يدعى في الهياج ابن حارث لنترك أصناما بمكة عكّفا / مواريث موروث كريم لوارث وذكر تمام القصيدة وما منعنا من إيرادها بتمامها إلا أن الامام عبد الملك بن هشام رحمه الله وكان إماما في اللغة ذكر أن أكثر أهل العلم بالشعر ينكر هاتين القصيدتين. قال ابن إسحاق وقال سعد ابن أبى وقاص في رميته تلك فيما يذكرون: ألا هل أتى رسول الله أنى / حميت صحابتي بصدور نبلى أذود بها أوائلهم ذيادا / بكل حزونة وبكل سهل فما يعتد رام في عدوّ / بسهم يا رسول الله قبلي وذلك أن دينك دين صدق / وذو حق أتيت به وفضل [حاشية: الّذي في ابن إسحاق: وعدل.] ينجى المؤمنون به ويخزي / به الكفار عند مقام مهل [حاشية: وفي ابن هشام بدل مهل سهل ومهل: إمهال وتثبت.] فمهلا قد غويت فلا تعبنى / غوىّ الحي ويحك يا ابن جهل قال ابن هشام: وأكثر أهل العلم بالشعر ينكرها لسعد.'
+    text:
+      fr: 'Puis Ibn Isḥāq mentionna le poème attribué à Abū [Bakr] le Véridique sur ce détachement, dont voici le début :
+
+
+        Est-ce à cause de l''image de Salmā, dans les vallons au sol doux, / que tu n''as pas dormi, et d''une affaire survenue dans la tribu ?
+
+
+        Tu vois, de Luʾayy, un groupe que ne détournent / de la mécréance ni rappel ni mission d''un envoyeur.
+
+
+        Un messager véridique leur vint ; ils mentirent / contre lui et dirent : tu ne resteras pas parmi nous.
+
+
+        Quand nous les appelâmes à la vérité, ils tournèrent le dos / et grondèrent comme grondent les [chiennes] acculées, haletantes.
+
+
+        Le poème jusqu''à sa fin. Et il mentionna la réponse de ʿAbd Allāh ibn az-Zibaʿrā pour le réfuter, dont voici le début :
+
+
+        Est-ce pour la trace d''une demeure désertée, dans les buttes de sable, / que tu as pleuré d''un œil dont les larmes n''attendent pas ?
+
+
+        Des merveilles des jours (et le temps tout entier / a ses merveilles), choses passées et choses nouvelles :
+
+
+        une armée est venue à nous, pleine d''ardeur, que mène / ʿUbayda, qu''on appelle dans la mêlée Ibn Ḥārith,
+
+
+        pour que nous abandonnions des idoles honorées à La Mecque, / héritage légué par un noble à un héritier.
+
+
+        Il mentionna le poème en entier. Ce qui nous a empêché de le citer en entier, c''est que l''imam ʿAbd al-Malik ibn Hishām, qu''Allah lui fasse miséricorde, qui était un imam dans la langue, a mentionné que la plupart des connaisseurs de la poésie rejettent ces deux poèmes.
+
+
+        Ibn Isḥāq dit : Saʿd ibn Abī Waqqāṣ dit de ce tir qu''il fit, à ce qu''on rapporte :
+
+
+        Est-il parvenu au Messager d''Allah que j''ai / protégé mes compagnons de la pointe de mes flèches ?
+
+
+        J''en repoussai les premiers d''entre eux, vivement, / sur tout terrain rude et sur toute plaine.
+
+
+        Aucun tireur, contre un ennemi, ne compte / de flèche, ô Messager d''Allah, avant moi.
+
+
+        Et cela, parce que ta religion est une religion de sincérité, / que tu as apporté ce qui est vrai, et de la faveur. [Note de l''édition : chez Ibn Isḥāq on trouve : et de la justice.]
+
+
+        Par elle les croyants sont sauvés, et sont couverts de honte / par elle les mécréants, au lieu où l''on attend. [Note de l''édition : et chez Ibn Hishām, au lieu de « mahl » : « sahl » ; « mahl » : délai et constance.]
+
+
+        Doucement ! tu t''es égaré, ne me blâme donc pas, / égaré du clan ; malheur à toi, ô fils de Jahl !
+
+
+        Ibn Hishām dit : la plupart des connaisseurs de la poésie nient qu''il soit de Saʿd.'
+      en: 'Then Ibn Ishaq mentioned the poem attributed to Abu [Bakr] the Truthful about this detachment, which begins:
+
+
+        Is it for the vision of Salma, in the valleys of soft ground, / that you did not sleep, and for a matter that has arisen in the tribe?
+
+
+        You see, of Lu''ayy, a group whom there turns away / from disbelief neither reminder nor the mission of one who sends.
+
+
+        A truthful messenger came to them; they lied / against him and said: you will not stay among us.
+
+
+        When we called them to the truth, they turned their backs / and growled as growl the cornered [bitches], panting.
+
+
+        The poem to its end. And he mentioned the answer of ''Abdullah ibn az-Ziba''ra, refuting it, which begins:
+
+
+        Is it for the trace of a dwelling left empty, in the sand hills, / that you wept with an eye whose tears do not wait?
+
+
+        Among the wonders of the days (and time, all of it, / has wonders), things gone by and things new:
+
+
+        an army came to us, full of ardour, led by / ''Ubayda, who is called in the fray Ibn Harith,
+
+
+        that we should leave idols attended in Mecca, / an inheritance left by a noble man to an heir.
+
+
+        He mentioned the poem in full. What kept us from citing it in full is only that Imam ''Abd al-Malik ibn Hisham, may Allah have mercy on him, who was an imam in the language, mentioned that most people with knowledge of poetry reject these two poems.
+
+
+        Ibn Ishaq said: Sa''d ibn Abi Waqqas said about that shooting of his, as they mention:
+
+
+        Has it reached the Messenger of Allah that I / protected my companions with the points of my arrows?
+
+
+        With them I drove back the foremost of them, vigorously, / on every rough ground and on every plain.
+
+
+        No shooter at an enemy counts / an arrow, O Messenger of Allah, before me.
+
+
+        And that is because your religion is a religion of truthfulness, / and you have brought what is true, and favour. [Note from the edition: what is in Ibn Ishaq is: and justice.]
+
+
+        Through it the believers are saved, and there are disgraced / through it the disbelievers, at the place of waiting. [Note from the edition: and in Ibn Hisham, in place of "mahl": "sahl"; "mahl": respite and steadiness.]
+
+
+        Gently! you have gone astray, so do not blame me, / astray one of the clan; woe to you, O son of Jahl!
+
+
+        Ibn Hisham said: most people with knowledge of poetry deny that it is by Sa''d.'
+      id: 'Kemudian Ibnu Ishaq menyebutkan kasidah yang dinisbahkan kepada Abu [Bakar] ash-Shiddiq tentang pasukan ini, yang awalnya:
+
+
+        Apakah karena bayangan Salma di lembah-lembah yang lembut tanahnya / engkau tidak tidur, dan karena perkara yang terjadi pada kabilah?
+
+
+        Engkau melihat dari Lu''ai suatu golongan yang tidak dihalangi / dari kekafiran oleh peringatan maupun pengutusan seorang pengutus.
+
+
+        Seorang rasul yang jujur datang kepada mereka; mereka berdusta / atasnya dan berkata: engkau tidak akan tinggal di antara kami.
+
+
+        Apabila kami menyeru mereka kepada kebenaran, mereka berpaling / dan menggeram seperti geraman [anjing betina] yang terpojok, terengah-engah.
+
+
+        Kasidah itu sampai akhirnya. Dan ia menyebutkan jawaban ''Abdullah bin az-Ziba''ra yang membantahnya, yang awalnya:
+
+
+        Apakah karena bekas rumah yang kosong di bukit-bukit pasir / engkau menangis dengan mata yang air matanya tidak tertahan?
+
+
+        Di antara keajaiban hari-hari (dan masa seluruhnya / memiliki keajaiban), yang telah lalu dan yang baru:
+
+
+        sebuah pasukan datang kepada kami, penuh semangat, dipimpin / ''Ubaidah, yang dalam pertempuran dipanggil Ibnu Harits,
+
+
+        agar kami meninggalkan berhala-berhala yang dipuja di Makkah, / warisan yang diwariskan orang mulia kepada seorang pewaris.
+
+
+        Ia menyebutkan kasidah itu selengkapnya. Yang menghalangi kami mengutipnya selengkapnya hanyalah bahwa Imam ''Abdul Malik bin Hisyam, semoga Allah merahmatinya, yang adalah imam dalam bahasa, menyebutkan bahwa kebanyakan ahli syair mengingkari kedua kasidah ini.
+
+
+        Ibnu Ishaq berkata: Sa''d bin Abi Waqqash berkata tentang panahannya itu, menurut yang mereka sebutkan:
+
+
+        Sudahkah sampai kepada Rasulullah bahwa aku / melindungi para sahabatku dengan ujung anak-anak panahku?
+
+
+        Dengannya kuhalau barisan terdepan mereka dengan keras / di setiap tanah yang kasar dan di setiap dataran.
+
+
+        Tidak terhitung seorang pemanah pada musuh / dengan anak panah, wahai Rasulullah, sebelum aku.
+
+
+        Itu karena agamamu agama yang benar, / dan engkau membawa yang hak, dan karunia. [Catatan edisi: yang ada pada Ibnu Ishaq: dan keadilan.]
+
+
+        Dengannya orang-orang beriman diselamatkan, dan dihinakan / dengannya orang-orang kafir, di tempat penantian. [Catatan edisi: dan pada Ibnu Hisyam, sebagai ganti "mahl": "sahl"; "mahl": penangguhan dan keteguhan.]
+
+
+        Perlahan! engkau telah sesat, maka jangan mencelaku, / wahai yang sesat dari kampung itu; celakalah engkau, wahai putra Jahl!
+
+
+        Ibnu Hisyam berkata: kebanyakan ahli syair mengingkarinya sebagai milik Sa''d.'
+  - kind: chain
+    folded: true
+    page: 244
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: فكانت راية عبيدة - فيما بلغنا - أول راية عقدها رسول الله ﷺ في الإسلام لأحد من للمسلمين. وقد خالفه الزهري وموسى بن عقبة والواقدي فذهبوا إلى أن بعث حمزة قبل بعث عبيدة بن الحارث والله أعلم وسيأتي في حديث سعد بن أبى وقاص أن أول امرئ السرايا عبد الله بن جحش الأسدي. قال ابن إسحاق: وبعض العلماء يزعم أن رسول الله ﷺ بعثه حين أقبل من غزوة الأبواء قبل أن يصل إلى المدينة. وهكذا حكى موسى بن عقبة عن الزهري.'
+    text:
+      fr: 'Ibn Isḥāq dit : l''étendard de ʿUbayda fut, à ce qui nous est parvenu, le premier étendard que noua le Messager d''Allah ﷺ en islam pour l''un des musulmans. Az-Zuhrī, Mūsā ibn ʿUqba et al-Wāqidī l''ont contredit et ont tenu que l''envoi de Ḥamza précéda l''envoi de ʿUbayda ibn al-Ḥārith, et Allah sait mieux. Il viendra, dans le hadith de Saʿd ibn Abī Waqqāṣ, que le premier des émirs [le texte porte « imriʾ », lire : umarāʾ] des détachements fut ʿAbd Allāh ibn Jaḥsh al-Asadī. Ibn Isḥāq dit : certains savants prétendent que le Messager d''Allah ﷺ l''envoya quand il revint de l''expédition d''al-Abwāʾ, avant d''arriver à Médine. Mūsā ibn ʿUqba l''a relaté ainsi d''az-Zuhrī.'
+      en: 'Ibn Ishaq said: the standard of ''Ubayda was, by what has reached us, the first standard that the Messenger of Allah ﷺ tied in Islam for any of the Muslims. Az-Zuhri, Musa ibn ''Uqba and al-Waqidi differed from him and held that the sending of Hamza was before the sending of ''Ubayda ibn al-Harith, and Allah knows best. It will come, in the hadith of Sa''d ibn Abi Waqqas, that the first of the commanders [the text has "imri''", read: umara''] of the expeditions was ''Abd Allah ibn Jahsh al-Asadi. Ibn Ishaq said: some of the scholars claim that the Messenger of Allah ﷺ sent him when he came back from the campaign of al-Abwa'', before he reached Medina. So Musa ibn ''Uqba related from az-Zuhri.'
+      id: 'Ibnu Ishaq berkata: bendera ''Ubaidah adalah, menurut apa yang sampai kepada kami, bendera pertama yang diikatkan Rasulullah ﷺ dalam Islam untuk seorang dari kaum muslimin. Az-Zuhri, Musa bin ''Uqbah, dan al-Waqidi menyelisihinya dan berpendapat bahwa pengutusan Hamzah sebelum pengutusan ''Ubaidah bin al-Harits, dan Allah lebih mengetahui. Akan datang dalam hadis Sa''d bin Abi Waqqash bahwa yang pertama dari para pemimpin [teks memuat "imri''", baca: umara''] ekspedisi adalah ''Abdullah bin Jahsy al-Asadi. Ibnu Ishaq berkata: sebagian ulama menyatakan bahwa Rasulullah ﷺ mengutusnya ketika beliau kembali dari perang al-Abwa'', sebelum sampai di Madinah. Demikian pula Musa bin ''Uqbah menceritakan dari az-Zuhri.'
+  quiz:
+  - block: 0
+    question:
+      ar: من وادع رسول الله في غزوة الأبواء؟
+      fr: Qui fit la paix avec le Messager d'Allah lors de l'expédition d'al-Abwāʾ ?
+      en: Who made peace with the Messenger of Allah in the campaign of al-Abwa'?
+      id: Siapa yang berdamai dengan Rasulullah dalam perang al-Abwa'?
+    options:
+      ar:
+      - بنو ضمرة
+      - قريش
+      - بنو النضير
+      - هوازن
+      fr:
+      - Les Banū Ḍamra
+      - Quraysh
+      - Les Banū an-Naḍīr
+      - Hawāzin
+      en:
+      - The Banu Damra
+      - Quraysh
+      - The Banu an-Nadir
+      - Hawazin
+      id:
+      - Bani Dhamrah
+      - Quraisy
+      - Bani an-Nadhir
+      - Hawazin
+  - block: 0
+    question:
+      ar: من رمى أول سهم في سبيل الله في الإسلام؟
+      fr: Qui tira la première flèche dans la voie d'Allah en islam ?
+      en: Who shot the first arrow in the way of Allah in Islam?
+      id: Siapa yang melepaskan anak panah pertama di jalan Allah dalam Islam?
+    options:
+      ar:
+      - سعد بن أبي وقاص
+      - عبيدة بن الحارث
+      - المقداد بن عمرو
+      - عتبة بن غزوان
+      fr:
+      - Saʿd ibn Abī Waqqāṣ
+      - ʿUbayda ibn al-Ḥārith
+      - Al-Miqdād ibn ʿAmr
+      - ʿUtba ibn Ghazwān
+      en:
+      - Sa'd ibn Abi Waqqas
+      - '''Ubayda ibn al-Harith'
+      - Al-Miqdad ibn 'Amr
+      - '''Utba ibn Ghazwan'
+      id:
+      - Sa'd bin Abi Waqqash
+      - '''Ubaidah bin al-Harits'
+      - Al-Miqdad bin 'Amr
+      - '''Utbah bin Ghazwan'
+  - block: 0
+    question:
+      ar: من فر من المشركين إلى المسلمين يومئذ؟
+      fr: Qui s'enfuit ce jour-là des associateurs vers les musulmans ?
+      en: Who fled that day from the idolaters to the Muslims?
+      id: Siapa yang lari dari kaum musyrikin kepada kaum muslimin pada hari itu?
+    options:
+      ar:
+      - المقداد بن عمرو وعتبة بن غزوان
+      - عكرمة ومكرز
+      - سعد وعبيدة
+      - مخشي بن عمرو
+      fr:
+      - Al-Miqdād ibn ʿAmr et ʿUtba ibn Ghazwān
+      - ʿIkrima et Mikraz
+      - Saʿd et ʿUbayda
+      - Makhshī ibn ʿAmr
+      en:
+      - Al-Miqdad ibn 'Amr and 'Utba ibn Ghazwan
+      - '''Ikrima and Mikraz'
+      - Sa'd and 'Ubayda
+      - Makhshi ibn 'Amr
+      id:
+      - Al-Miqdad bin 'Amr dan 'Utbah bin Ghazwan
+      - '''Ikrimah dan Mikraz'
+      - Sa'd dan 'Ubaidah
+      - Makhsyi bin 'Amr
+- id: annee2.07
+  title:
+    ar: بعث حمزة وغزوة بواط
+    fr: Ḥamza au bord de la mer, Buwāṭ
+    en: Hamza at the seashore, Buwat
+    id: Hamzah di tepi laut, Buwath
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 244
+    quran_refs: []
+    text_ar: '§فصل§ قال ابن إسحاق: وبعث رسول الله ﷺ في مقامه ذلك حمزة بن عبد المطلب بن هاشم إلى سيف البحر من ناحية العيص في ثلاثين راكبا من المهاجرين ليس فيهم من الأنصار أحد فلقى أبا جهل بن هشام بذلك الساحل في ثلاثمائة راكب من أهل مكة فحجز بينهم مجدي بن عمرو الجهنيّ وكان موادعا للفريقين جميعا، فانصرف بعض القوم عن بعض ولم يكن بينهم قتال.'
+    text:
+      fr: '§Section§
+
+
+        Ibn Isḥāq dit : durant ce séjour, le Messager d''Allah ﷺ envoya Ḥamza ibn ʿAbd al-Muṭṭalib ibn Hāshim au rivage de la mer, du côté d''al-ʿĪṣ, avec trente cavaliers des émigrés, parmi lesquels il n''y avait aucun des Anṣār. Il rencontra sur ce rivage Abū Jahl ibn Hishām, avec trois cents cavaliers des gens de La Mecque. Majdī ibn ʿAmr al-Juhanī s''interposa entre eux, car il était en paix avec les deux groupes ensemble. Les gens se retirèrent les uns des autres, et il n''y eut pas de combat entre eux.'
+      en: '§Section§
+
+
+        Ibn Ishaq said: during that stay of his, the Messenger of Allah ﷺ sent Hamza ibn ''Abd al-Muttalib ibn Hashim to the seashore, in the region of al-''Is, with thirty riders of the emigrants, among whom there was none of the Ansar. He met Abu Jahl ibn Hisham on that shore with three hundred riders of the people of Mecca. Majdi ibn ''Amr al-Juhani stood between them, for he was at peace with both groups together. The people withdrew from one another, and there was no fighting between them.'
+      id: '§Pasal§
+
+
+        Ibnu Ishaq berkata: selama tinggal itu, Rasulullah ﷺ mengutus Hamzah bin ''Abdul Muththalib bin Hasyim ke tepi laut, di arah al-''Ish, bersama tiga puluh penunggang dari kaum Muhajirin, tidak ada seorang pun dari kaum Anshar di antara mereka. Ia bertemu Abu Jahl bin Hisyam di pantai itu bersama tiga ratus penunggang dari penduduk Makkah. Majdi bin ''Amr al-Juhani menengahi mereka, karena ia berdamai dengan kedua kelompok semuanya. Kedua kelompok berpisah, dan tidak terjadi pertempuran di antara mereka.'
+  - kind: chain
+    folded: true
+    page: 245
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: وبعض الناس يقول كانت راية حمزة أول راية عقدها رسول الله ﷺ لأحد من المسلمين، وذلك أن بعثه وبعث عبيدة كانا معا فشبه ذلك على الناس. قلت: وقد حكى موسى بن عقبة عن الزهري أن بعث حمزة قبل عبيدة بن الحارث، ونص على أن بعث حمزة كان قبل غزوة الأبواء، فلما قفل عليه السلام من الأبواء بعث عبيدة بن الحارث في ستين من المهاجرين، وذكر نحو ما تقدم. وقد تقدم عن الواقدي أنه قال: كانت سرية حمزة في رمضان من السنة الاولى، وبعدها سرية عبيدة في شوال منها والله أعلم. وقد أورد ابن إسحاق عن حمزة رضي الله عنه شعرا يدل على أن رأيته أول راية عقدت في الإسلام، لكن قال ابن إسحاق: فان كان حمزة قال ذلك فهو كما قال، لم يكن يقول إلا حقا، والله أعلم أي ذلك كان. فاما ما سمعنا من أهل العلم عندنا فعبيدة أول،'
+    text:
+      fr: 'Ibn Isḥāq dit : certaines gens disent que l''étendard de Ḥamza fut le premier étendard que noua le Messager d''Allah ﷺ pour l''un des musulmans. C''est que son envoi et l''envoi de ʿUbayda eurent lieu ensemble, et cela se confondit pour les gens. Je dis : Mūsā ibn ʿUqba a relaté d''az-Zuhrī que l''envoi de Ḥamza précéda celui de ʿUbayda ibn al-Ḥārith, et il a précisé que l''envoi de Ḥamza eut lieu avant l''expédition d''al-Abwāʾ. Quand il revint d''al-Abwāʾ, sur lui la paix, il envoya ʿUbayda ibn al-Ḥārith avec soixante émigrés, et il mentionna à peu près ce qui a précédé. Il a précédé qu''al-Wāqidī dit : l''expédition de Ḥamza eut lieu en Ramaḍān de la première année, et après elle l''expédition de ʿUbayda, en Shawwāl de la même année, et Allah sait mieux.
+
+
+        Ibn Isḥāq a donné de Ḥamza, qu''Allah l''agrée, des vers qui indiquent que son étendard [le texte porte « raʾyatahu », lire : rāyatahu] fut le premier étendard noué en islam. Mais Ibn Isḥāq dit : si Ḥamza a dit cela, il en est comme il a dit, car il ne disait que la vérité, et Allah sait mieux ce qu''il en fut. Quant à ce que nous avons entendu des gens de science chez nous, ʿUbayda fut le premier.'
+      en: 'Ibn Ishaq said: some people say that the standard of Hamza was the first standard that the Messenger of Allah ﷺ tied for any of the Muslims. That is because his sending and the sending of ''Ubayda were together, and that was confused for people. I say: Musa ibn ''Uqba related from az-Zuhri that the sending of Hamza was before ''Ubayda ibn al-Harith, and he stated that the sending of Hamza was before the campaign of al-Abwa''. When he came back from al-Abwa'', peace be upon him, he sent ''Ubayda ibn al-Harith with sixty of the emigrants, and he mentioned much the same as what has gone before. It has gone before that al-Waqidi said: the expedition of Hamza was in Ramadan of the first year, and after it the expedition of ''Ubayda, in Shawwal of it, and Allah knows best.
+
+
+        Ibn Ishaq gave from Hamza, may Allah be pleased with him, verses that show that his standard [the text has "ra''yatahu", read: rayatahu] was the first standard tied in Islam. But Ibn Ishaq said: if Hamza said that, it is as he said, for he said nothing but the truth, and Allah knows best which it was. As for what we have heard from the people of knowledge among us, ''Ubayda was first.'
+      id: 'Ibnu Ishaq berkata: sebagian orang berkata bahwa bendera Hamzah adalah bendera pertama yang diikatkan Rasulullah ﷺ untuk seorang dari kaum muslimin. Itu karena pengutusannya dan pengutusan ''Ubaidah terjadi bersamaan, lalu hal itu rancu bagi orang-orang. Aku berkata: Musa bin ''Uqbah menceritakan dari az-Zuhri bahwa pengutusan Hamzah sebelum ''Ubaidah bin al-Harits, dan ia menegaskan bahwa pengutusan Hamzah terjadi sebelum perang al-Abwa''. Ketika beliau, salam atasnya, kembali dari al-Abwa'', beliau mengutus ''Ubaidah bin al-Harits bersama enam puluh orang Muhajirin, dan ia menyebutkan kurang lebih seperti yang telah lalu. Telah lalu bahwa al-Waqidi berkata: ekspedisi Hamzah terjadi pada bulan Ramadan tahun pertama, dan sesudahnya ekspedisi ''Ubaidah pada bulan Syawal tahun itu, dan Allah lebih mengetahui.
+
+
+        Ibnu Ishaq menyampaikan dari Hamzah, semoga Allah meridainya, syair yang menunjukkan bahwa benderanya [teks memuat "ra''yatahu", baca: rayatahu] adalah bendera pertama yang diikatkan dalam Islam. Tetapi Ibnu Ishaq berkata: jika Hamzah mengatakan itu, maka seperti yang dikatakannya, ia tidak mengatakan kecuali kebenaran, dan Allah lebih mengetahui mana yang terjadi. Adapun apa yang kami dengar dari ahli ilmu di tempat kami, ''Ubaidah-lah yang pertama.'
+  - kind: variant
+    folded: true
+    page: 245
+    quran_refs: []
+    text_ar: 'والقصيدة هي قوله: ألا يا لقومي للتحلم والجهل / وللنقض من رأى الرجال وللعقل وللراكبينا بالمظالم لم نطأ / لهم حرمات من سوام ولا أهل كأنا بتلناهم ولا بتل [حاشية: كذا في المصرية، ومعنى البتل القطع، وفي الحلبية وابن هشام: نبلناهم بالنون ومعناها رميناهم بالنبل، ولكن الخشنيّ ذكرها في شرحه تبلناهم وقال معناه عاديناهم، والتبل العداوة وطلب الثأر.] عندنا / لهم غير أمر بالعفاف وبالعدل وأمر بإسلام فلا يقبلونه / وينزل منهم مثل منزلة الهزل فما برحوا حتى انتدبت لغارة / لهم حيث حلوا أبتغي راحة الفضل بأمر رسول الله أول خافق / عليه لواء لم يكن لاح من قبل لواء لديه النصر من ذي كرامة / إله عزيز فعله أفضل الفعل عشية ساروا حاشدين وكلنا / مراجله من غيظ أصحابه تغلي فلما تراءينا أناخوا فعقّلوا / مطايا وعقّلنا مدى غرض النبل وقلنا لهم حبل الآله نصيرنا / وما لكم إلا الضلالة من حبل فثار أبو جهل هنالك باغيا / فخاب ورد الله كيد أبى جهل وما نحن إلا في ثلاثين راكبا / وهم مائتان بعد واحدة فضل فيال لؤيّ لا تطيعوا غواتكم / وفيئوا إلى الإسلام والمنهج السهل فانى أخاف أن يصب عليكم / عذاب فتدعوا بالندامة والثكل قال فأجابه أبو جهل بن هشام لعنه الله فقال: عجبت لاسباب الحفيظة والجهل / وللشاغبين بالخلاف وبالبطل وللتاركين ما وجدنا جدودنا / عليه ذوى الاحساب والسؤدد الجزل ثم ذكر تمامها. قال ابن هشام وأكثر أهل العلم بالشعر ينكر هاتين القصيدتين لحمزة رضي الله عنه ولأبي جهل لعنه الله.'
+    text:
+      fr: 'Et voici le poème :
+
+
+        Ô mon peuple, voyez la raison et l''ignorance, / et le défaut de jugement des hommes, et leur sens,
+
+
+        et ceux qui commettent contre nous des injustices, alors que nous n''avons foulé / rien de sacré à eux, ni bêtes ni famille.
+
+
+        Comme si nous avions rompu avec eux ; or il n''y a pas de rupture [note de l''édition : ainsi dans l''égyptienne, et le sens de « batl » est la coupure ; dans celle d''Alep et chez Ibn Hishām : « nabalnāhum », avec un nūn, dont le sens est : nous leur avons lancé des flèches ; mais al-Khushanī l''a mentionné dans son commentaire « tabalnāhum » et a dit que son sens est : nous leur avons été hostiles ; « tabl » : l''inimitié et la recherche de la vengeance.] de notre part, / sinon l''ordre d''être chastes et justes,
+
+
+        et l''ordre d''embrasser l''islam, qu''ils n''acceptent pas, / et qui est tenu par eux pour une plaisanterie.
+
+
+        Ils n''ont cessé, jusqu''à ce que je me portasse volontaire pour une incursion / contre eux, là où ils campent, cherchant le repos de la faveur,
+
+
+        sur l''ordre du Messager d''Allah, le premier sur qui flotte / un étendard qui n''avait pas paru avant moi,
+
+
+        un étendard auprès duquel est la victoire, venu d''un Maître généreux, / Dieu puissant dont l''acte est le meilleur des actes,
+
+
+        le soir où ils marchèrent en se rassemblant, et chacun de nous / avait ses chaudrons bouillant de colère contre son adversaire.
+
+
+        Quand nous nous vîmes, ils firent agenouiller et entravèrent / leurs montures, et nous entravâmes, à portée de flèche.
+
+
+        Nous leur dîmes : la corde de Dieu est notre soutien, / et vous n''avez de corde que l''égarement.
+
+
+        Alors Abū Jahl se leva, agresseur ; / il fut déçu, et Allah repoussa la ruse d''Abū Jahl.
+
+
+        Nous n''étions que trente cavaliers, / et eux deux cents, avec un de surplus.
+
+
+        Ô Luʾayy, n''obéissez pas à vos égarés ; / revenez à l''islam et au chemin facile,
+
+
+        car je crains que ne soit versé sur vous / un châtiment, et que vous n''appeliez dans le regret et le deuil.
+
+
+        Il dit : Abū Jahl ibn Hishām, qu''Allah le maudisse, lui répondit en disant :
+
+
+        Je m''étonne des causes de la fureur et de l''ignorance, / et de ceux qui sèment le trouble par la discorde et le faux,
+
+
+        et de ceux qui laissent ce que nous avons trouvé suivi par nos aïeux, / hommes de noblesse et de haute seigneurie.
+
+
+        Puis il le mentionna en entier. Ibn Hishām dit : la plupart des connaisseurs de la poésie rejettent ces deux poèmes comme n''étant pas de Ḥamza, qu''Allah l''agrée, ni d''Abū Jahl, qu''Allah le maudisse.'
+      en: 'The poem is his saying:
+
+
+        O my people, look at forbearance and ignorance, / and at the flaw in men''s judgment, and at reason,
+
+
+        and at those who commit wrongs against us, when we have trodden / on nothing sacred of theirs, neither beasts nor family.
+
+
+        As though we had cut them off; and there is no cutting off [note from the edition: so in the Egyptian, and the meaning of "batl" is cutting; in the Aleppo and in Ibn Hisham: "nabalnahum", with a nun, whose meaning is: we shot arrows at them; but al-Khushani mentioned it in his commentary as "tabalnahum" and said its meaning is: we were hostile to them; "tabl": enmity and seeking revenge.] with us / for them, except the bidding to chastity and to justice,
+
+
+        and the bidding to Islam, which they do not accept, / and which is held by them as a jest.
+
+
+        They did not cease until I came forward for a raid / on them, where they had halted, seeking the ease of favour,
+
+
+        by order of the Messenger of Allah, the first over whom there flutters / a banner that had not appeared before me,
+
+
+        a banner with which is victory, from One generous, / a mighty God whose deed is the best of deeds,
+
+
+        the evening they marched, gathering, and each of us / had his cauldrons boiling with rage at his adversary.
+
+
+        When we saw each other, they made their mounts kneel and hobbled / them, and we hobbled ours, within the range of arrows.
+
+
+        We said to them: the rope of God is our support, / and you have no rope but error.
+
+
+        There Abu Jahl rose up, an aggressor; / he was disappointed, and Allah turned back the guile of Abu Jahl.
+
+
+        We were but thirty riders, / and they two hundred, with one over.
+
+
+        O Lu''ayy, do not obey those of you who are astray; / return to Islam and the easy path,
+
+
+        for I fear that there may be poured upon you / a punishment, and that you may call out in regret and bereavement.
+
+
+        He said: Abu Jahl ibn Hisham, may Allah curse him, answered him and said:
+
+
+        I marvel at the causes of fury and ignorance, / and at those who stir up trouble by dissension and falsehood,
+
+
+        and at those who leave what we found our forefathers / upon, men of nobility and great lordship.
+
+
+        Then he mentioned it in full. Ibn Hisham said: most people with knowledge of poetry reject these two poems as being by Hamza, may Allah be pleased with him, and by Abu Jahl, may Allah curse him.'
+      id: 'Kasidah itu adalah ucapannya:
+
+
+        Wahai kaumku, lihatlah kesabaran dan kebodohan, / cacat pendapat orang-orang, dan akal,
+
+
+        dan orang-orang yang menzalimi kami, padahal kami tidak menginjak / sesuatu yang haram milik mereka, baik ternak maupun keluarga.
+
+
+        Seakan-akan kami memutuskan mereka; padahal tiada pemutusan [catatan edisi: demikian dalam naskah Mesir, dan makna "batl" adalah pemotongan; dalam naskah Aleppo dan Ibnu Hisyam: "nabalnahum", dengan nun, yang maknanya: kami memanah mereka; tetapi al-Khusyani menyebutkannya dalam syarahnya "tabalnahum" dan berkata bahwa maknanya: kami memusuhi mereka; "tabl": permusuhan dan menuntut balas.] pada kami / terhadap mereka, selain perintah menjaga kehormatan dan berlaku adil,
+
+
+        dan perintah masuk Islam, tetapi mereka tidak menerimanya, / dan di sisi mereka ia seperti senda gurau.
+
+
+        Mereka tidak berhenti hingga aku tampil untuk suatu serangan / terhadap mereka di tempat mereka singgah, mencari ketenteraman karunia,
+
+
+        atas perintah Rasulullah, orang pertama yang di atasnya berkibar / panji yang belum pernah tampak sebelumku,
+
+
+        panji yang bersamanya kemenangan, dari Yang Mahamulia, / Tuhan Yang Mahaperkasa, perbuatan-Nya sebaik-baik perbuatan,
+
+
+        pada petang mereka berjalan berhimpun, dan masing-masing kami / kuali-kualinya mendidih karena marah kepada lawannya.
+
+
+        Ketika kami saling melihat, mereka menderumkan dan mengikat / tunggangan mereka, dan kami mengikat, sejauh jangkauan anak panah.
+
+
+        Kami berkata kepada mereka: tali Tuhan adalah penolong kami, / dan kalian tidak memiliki tali selain kesesatan.
+
+
+        Di sanalah Abu Jahl bangkit melampaui batas; / ia kecewa, dan Allah menolak tipu daya Abu Jahl.
+
+
+        Kami hanyalah tiga puluh penunggang, / sedangkan mereka dua ratus lebih satu.
+
+
+        Wahai Lu''ai, janganlah menaati orang-orang sesat kalian; / kembalilah kepada Islam dan jalan yang mudah,
+
+
+        karena aku takut akan dicurahkan atas kalian / azab, lalu kalian berseru dengan penyesalan dan kedukaan.
+
+
+        Ia berkata: Abu Jahl bin Hisyam, semoga Allah melaknatnya, menjawabnya dengan berkata:
+
+
+        Aku heran akan sebab-sebab kemarahan dan kebodohan, / dan akan para perusuh dengan perselisihan dan kebatilan,
+
+
+        dan akan orang-orang yang meninggalkan apa yang kami dapati nenek moyang kami / berada di atasnya, orang-orang yang bernasab mulia dan berkepemimpinan besar.
+
+
+        Kemudian ia menyebutkannya selengkapnya. Ibnu Hisyam berkata: kebanyakan ahli syair mengingkari kedua kasidah ini sebagai milik Hamzah, semoga Allah meridainya, dan Abu Jahl, semoga Allah melaknatnya.'
+  - kind: text
+    folded: false
+    page: 246
+    quran_refs: []
+    text_ar: '§غزوة بواط من ناحية رضوى§ قال ابن إسحاق: ثم غزا رسول الله ﷺ في شهر ربيع الأول - يعنى من السنة الثانية - يريد قريشا. قال ابن هشام: واستعمل على المدينة السائب بن عثمان بن مظعون. وقال الواقدي: استخلف عليها سعد بن معاذ. وكان رسول الله ﷺ في مائتي راكب، وكان لواؤه مع سعد بن أبى وقاص وكان مقصده أن يعترض لعير قريش وكان فيه أمية بن خلف ومائة رجل وألفان وخمسمائة بعير. قال ابن إسحاق: حتى بلغ بواط من ناحية رضوى، ثم رجع إلى المدينة ولم يلق كيدا فلبث بها بقية شهر ربيع الآخر وبعض جمادى [الاولى].'
+    text:
+      fr: '§L''expédition de Buwāṭ, du côté de Raḍwā§
+
+
+        Ibn Isḥāq dit : puis le Messager d''Allah ﷺ partit en expédition au mois de Rabīʿ al-Awwal, c''est-à-dire de la deuxième année, cherchant Quraysh. Ibn Hishām dit : il laissa le gouvernement de Médine à as-Sāʾib ibn ʿUthmān ibn Maẓʿūn. Al-Wāqidī dit : il y laissa pour le remplacer Saʿd ibn Muʿādh. Le Messager d''Allah ﷺ était avec deux cents cavaliers, et sa bannière était avec Saʿd ibn Abī Waqqāṣ. Son but était d''intercepter une caravane de Quraysh, où étaient Umayya ibn Khalaf, cent hommes et deux mille cinq cents chameaux. Ibn Isḥāq dit : jusqu''à atteindre Buwāṭ, du côté de Raḍwā. Puis il revint à Médine sans avoir rencontré de mal, et il y demeura le reste du mois de Rabīʿ al-Ākhir et une partie de Jumādā al-Ūlā.'
+      en: '§The campaign of Buwat, in the region of Radwa§
+
+
+        Ibn Ishaq said: then the Messenger of Allah ﷺ went on campaign in the month of Rabi'' al-Awwal, that is, of the second year, seeking Quraysh. Ibn Hisham said: he left as-Sa''ib ibn ''Uthman ibn Maz''un in charge of Medina. Al-Waqidi said: he left Sa''d ibn Mu''adh in his place over it. The Messenger of Allah ﷺ was with two hundred riders, and his banner was with Sa''d ibn Abi Waqqas. His aim was to intercept a caravan of Quraysh, in which were Umayya ibn Khalaf, a hundred men and two thousand five hundred camels. Ibn Ishaq said: until he reached Buwat, in the region of Radwa. Then he went back to Medina without having met harm, and stayed there the rest of the month of Rabi'' al-Akhir and part of Jumada al-Ula.'
+      id: '§Perang Buwath, dari arah Radhwa§
+
+
+        Ibnu Ishaq berkata: kemudian Rasulullah ﷺ berperang pada bulan Rabi''ul Awwal, yaitu dari tahun kedua, menuju Quraisy. Ibnu Hisyam berkata: beliau mengangkat as-Sa''ib bin ''Utsman bin Mazh''un atas Madinah. Al-Waqidi berkata: beliau meninggalkan Sa''d bin Mu''adz sebagai penggantinya atas Madinah. Rasulullah ﷺ bersama dua ratus penunggang, dan panjinya dibawa Sa''d bin Abi Waqqash. Tujuannya mencegat kafilah Quraisy, yang di dalamnya ada Umayyah bin Khalaf, seratus orang, dan dua ribu lima ratus unta. Ibnu Ishaq berkata: hingga beliau mencapai Buwath, dari arah Radhwa. Kemudian beliau kembali ke Madinah tanpa menjumpai bahaya, dan tinggal di sana sisa bulan Rabi''ul Akhir dan sebagian Jumadil Ula.'
+  quiz:
+  - block: 0
+    question:
+      ar: من لقي حمزة عند ساحل البحر؟
+      fr: Qui Ḥamza rencontra-t-il au rivage de la mer ?
+      en: Whom did Hamza meet at the seashore?
+      id: Siapa yang ditemui Hamzah di tepi laut?
+    options:
+      ar:
+      - أبا جهل في ثلاثمائة راكب
+      - أبا سفيان في مائة
+      - أمية بن خلف وحده
+      - كرز بن جابر
+      fr:
+      - Abū Jahl, avec trois cents cavaliers
+      - Abū Sufyān, avec cent hommes
+      - Umayya ibn Khalaf, seul
+      - Kurz ibn Jābir
+      en:
+      - Abu Jahl, with three hundred riders
+      - Abu Sufyan, with a hundred
+      - Umayya ibn Khalaf, alone
+      - Kurz ibn Jabir
+      id:
+      - Abu Jahl bersama tiga ratus penunggang
+      - Abu Sufyan bersama seratus orang
+      - Umayyah bin Khalaf seorang diri
+      - Kurz bin Jabir
+  - block: 0
+    question:
+      ar: لماذا لم يكن بين الفريقين قتال؟
+      fr: Pourquoi n'y eut-il pas de combat entre les deux groupes ?
+      en: Why was there no fighting between the two groups?
+      id: Mengapa tidak terjadi pertempuran di antara kedua kelompok?
+    options:
+      ar:
+      - حجز بينهم مجدي بن عمرو الجهني
+      - هبت ريح شديدة
+      - غربت الشمس
+      - فر أبو جهل ليلا
+      fr:
+      - Majdī ibn ʿAmr al-Juhanī s'interposa entre eux
+      - Un vent violent souffla
+      - Le soleil se coucha
+      - Abū Jahl s'enfuit de nuit
+      en:
+      - Majdi ibn 'Amr al-Juhani stood between them
+      - A fierce wind blew
+      - The sun set
+      - Abu Jahl fled by night
+      id:
+      - Majdi bin 'Amr al-Juhani menengahi mereka
+      - Angin kencang bertiup
+      - Matahari terbenam
+      - Abu Jahl lari malam hari
+  - block: 3
+    question:
+      ar: ما كان مقصد رسول الله في غزوة بواط؟
+      fr: Quel était le but du Messager d'Allah dans l'expédition de Buwāṭ ?
+      en: What was the aim of the Messenger of Allah in the campaign of Buwat?
+      id: Apa tujuan Rasulullah dalam perang Buwath?
+    options:
+      ar:
+      - أن يعترض لعير قريش
+      - أن يفتح مكة
+      - أن يطلب كرز بن جابر
+      - أن يصالح جهينة
+      fr:
+      - Intercepter une caravane de Quraysh
+      - Conquérir La Mecque
+      - Poursuivre Kurz ibn Jābir
+      - Faire la paix avec Juhayna
+      en:
+      - To intercept a caravan of Quraysh
+      - To conquer Mecca
+      - To pursue Kurz ibn Jabir
+      - To make peace with Juhayna
+      id:
+      - Mencegat kafilah Quraisy
+      - Menaklukkan Makkah
+      - Mengejar Kurz bin Jabir
+      - Berdamai dengan Juhainah
+- id: annee2.08
+  title:
+    ar: غزوة العشيرة وأبو تراب
+    fr: Al-ʿUshayra, « Ô Abū Turāb »
+    en: Al-'Ushayra, "O Abu Turab"
+    id: Al-'Usyairah, "Wahai Abu Turab"
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 246
+    quran_refs: []
+    text_ar: '§غزوة العشيرة§ ثم غزا قريشا يعنى بذلك الغزوة التي يقال لها غزوة العشيرة وبالمهملة والعشير وبالمهملة والعشيراء وبالمهملة قال ابن هشام: واستعمل على المدينة أبا سلمة بن عبد الأسد. قال الواقدي: وكان لواؤه مع حمزة بن عبد المطلب. قال وخرج عليه السلام يتعرض لعيرات قريش ذاهبة إلى الشام. قال ابن إسحاق: فسلك على نقب بنى دينار، ثم على فيفاء الخيار، فنزل تحت شجرة ببطحاء ابن أزهر يقال لها ذات الساق فصلى عندها فثم مسجده، فصنع له عندها طعام فأكل منه وأكل الناس معه، فرسوم أثافى البرمة معلوم هناك، واستسقى له من ماء يقال له المشيرب ثم ارتحل فترك الخلائق [حاشية: الخلائق بالخاء المعجمة: البئر التي لا ماء فيها. وقال السهيليّ: بالحاء المهملة آبار معلومة ورجح الرواية الاولى.] بيسار وسلك شعبة عبد الله، ثم صب للشاد [حاشية: صب للشاد كذا في المصرية وابن هشام. وقال الخشنيّ صب للساد (بالسين المهملة) ثم قال وصوابه لليسار وصحفه في الحلبية فقال: صب المسار.] حتى هبط ملل، فنزل بمجتمعه ومجتمع الضبوعة ثم سلك فرش ملل حتى لقي الطريق بصخيرات اليمام ثم اعتدل به الطريق حتى نزل العشيرة من بطن ينبع فأقام بها جمادى الاولى وليال من جمادى الآخرة ووادع فيها بنى مدلج وحلفاءهم من بنى ضمرة ثم رجع إلى المدينة ولم يلق كيدا.'
+    text:
+      fr: '§L''expédition d''al-ʿUshayra§
+
+
+        Puis il partit en expédition contre Quraysh, c''est-à-dire l''expédition qu''on appelle l''expédition d''al-ʿUshayra, et aussi, avec la lettre non pointée, al-ʿUsayra, al-ʿUshayr et al-ʿUsayr, al-ʿUshayrāʾ et al-ʿUsayrāʾ. Ibn Hishām dit : il laissa le gouvernement de Médine à Abū Salama ibn ʿAbd al-Asad. Al-Wāqidī dit : sa bannière était avec Ḥamza ibn ʿAbd al-Muṭṭalib. Il dit : il sortit, sur lui la paix, pour intercepter les caravanes de Quraysh qui allaient au Shām.
+
+
+        Ibn Isḥāq dit : il prit par Naqb Banī Dīnār, puis par Fayfāʾ al-Khiyār [lire : al-Khabār], et descendit sous un arbre, à Baṭḥāʾ Ibn Azhar, appelé Dhāt as-Sāq. Il pria auprès de lui, et c''est là sa mosquée. On lui prépara auprès de lui un repas, il en mangea, et les gens mangèrent avec lui. Les traces des pierres du foyer de la marmite y sont connues. On lui apporta à boire d''une eau appelée al-Mushayrib. Puis il partit, laissa al-Khalāʾiq [note de l''édition : al-Khalāʾiq, avec khāʾ : le puits où il n''y a pas d''eau. As-Suhaylī dit : avec ḥāʾ, ce sont des puits connus, et il préféra la première version] à gauche, prit Shuʿbat ʿAbd Allāh, puis descendit vers ash-Shād [note de l''édition : ṣabba li-sh-Shād : ainsi dans le manuscrit du Caire et chez Ibn Hishām. Al-Khushanī dit : li-s-sād, puis dit : ce qui est juste est li-l-yasār, vers la gauche. Le manuscrit d''Alep l''a altéré en : ṣabba al-masār], jusqu''à descendre à Malal. Il descendit là où il se joint à aḍ-Ḍabūʿa, puis prit Farsh Malal jusqu''à rencontrer la route à Ṣukhayrāt al-Yamām. Puis la route alla droit avec lui jusqu''à ce qu''il descendît à al-ʿUshayra, dans la vallée de Yanbuʿ. Il y demeura Jumādā al-Ūlā et des nuits de Jumādā al-Ākhira, et y fit la paix avec les Banū Mudlij et leurs alliés des Banū Ḍamra. Puis il revint à Médine sans avoir rencontré de mal.'
+      en: '§The campaign of al-''Ushayra§
+
+
+        Then he campaigned against Quraysh, meaning by that the campaign that is called the campaign of al-''Ushayra, and also, with the undotted letter, al-''Usayra, al-''Ushayr and al-''Usayr, al-''Ushayra'' and al-''Usayra''. Ibn Hisham said: he left Abu Salama ibn ''Abd al-Asad in charge of Medina. Al-Waqidi said: his banner was with Hamza ibn ''Abd al-Muttalib. He said: he went out, peace be upon him, to intercept the caravans of Quraysh going to Sham.
+
+
+        Ibn Ishaq said: he went by Naqb Bani Dinar, then by Fayfa'' al-Khiyar [read: al-Khabar], and alighted under a tree, at Batha'' Ibn Azhar, called Dhat as-Saq. He prayed by it, and there is his mosque. Food was made for him by it, and he ate of it and the people ate with him. The traces of the hearthstones of the pot are known there. Drink was brought for him from a water called al-Mushayrib. Then he set out, left al-Khala''iq [note from the edition: al-Khala''iq, with kha'': the well in which there is no water. As-Suhayli said: with ha'', they are known wells, and he preferred the first version] on the left, took Shu''bat ''Abd Allah, then went down to ash-Shad [note from the edition: sabba li-sh-Shad: so in the Cairo manuscript and Ibn Hisham. Al-Khushani said: li-s-sad, then said: what is right is li-l-yasar, to the left. The Aleppo manuscript corrupted it to: sabba al-masar], until he came down to Malal. He alighted where it joins ad-Dabu''a, then took Farsh Malal until he met the road at Sukhayrat al-Yamam. Then the road went straight with him until he alighted at al-''Ushayra, in the valley of Yanbu''. He stayed there Jumada al-Ula and some nights of Jumada al-Akhira, and made peace there with the Banu Mudlij and their allies of the Banu Damra. Then he went back to Medina without having met harm.'
+      id: '§Perang al-''Usyairah§
+
+
+        Kemudian beliau berperang menuju Quraisy, yang dimaksud perang yang disebut perang al-''Usyairah, dan juga, dengan huruf tanpa titik, al-''Usairah, al-''Usyair dan al-''Usair, al-''Usyaira'' dan al-''Usaira''. Ibnu Hisyam berkata: beliau mengangkat Abu Salamah bin ''Abdul Asad atas Madinah. Al-Waqidi berkata: panjinya dibawa Hamzah bin ''Abdul Muththalib. Ia berkata: beliau, salam atasnya, keluar untuk mencegat kafilah-kafilah Quraisy yang pergi ke Syam.
+
+
+        Ibnu Ishaq berkata: beliau menempuh Naqb Bani Dinar, kemudian Faifa'' al-Khiyar [baca: al-Khabar], dan singgah di bawah sebatang pohon di Bathha'' Ibnu Azhar, yang disebut Dzatus Saq. Beliau salat di dekatnya, dan di sanalah masjidnya. Dibuatkan makanan untuknya di dekatnya, lalu beliau memakannya dan orang-orang makan bersamanya. Bekas-bekas batu tungku periuk itu dikenal di sana. Diambilkan minum untuknya dari sebuah air yang disebut al-Musyairib. Kemudian beliau berangkat, meninggalkan al-Khala''iq [catatan edisi: al-Khala''iq, dengan kha: sumur yang tidak ada airnya. As-Suhaili berkata: dengan ha, itu sumur-sumur yang dikenal, dan ia menguatkan riwayat pertama] di sebelah kiri, menempuh Syu''bah ''Abdullah, kemudian turun ke asy-Syad [catatan edisi: shabba lisy-Syad: demikian dalam naskah Kairo dan Ibnu Hisyam. Al-Khusyani berkata: lis-sad, kemudian berkata: yang benar lil-yasar, ke kiri. Naskah Aleppo mengubahnya menjadi: shabba al-masar], hingga turun ke Malal. Beliau singgah di pertemuannya dengan adh-Dhabu''ah, kemudian menempuh Farsy Malal hingga bertemu jalan di Shukhairat al-Yamam. Kemudian jalan lurus bersamanya hingga beliau singgah di al-''Usyairah, di lembah Yanbu''. Beliau tinggal di sana Jumadil Ula dan beberapa malam Jumadil Akhirah, dan berdamai di sana dengan Bani Mudlij dan sekutu mereka dari Bani Dhamrah. Kemudian beliau kembali ke Madinah tanpa menjumpai bahaya.'
+  - kind: chain
+    folded: true
+    page: 247
+    quran_refs: []
+    text_ar: 'وقد قال البخاري حدثنا عبد الله ثنا وهب ثنا شعبة عن أبى إسحاق. قال: كنت إلى جنب زيد بن أرقم فقيل له كم غزا رسول الله ﷺ من غزوة؟ قال: تسع عشرة. قلت كم غزوت أنت معه؟ قال سبع عشرة غزوة، قلت فأيهن كان أول؟ قال العشير - أو العسير - فذكرت لقتادة فقال: العشير. وهذا الحديث ظاهر في أن أول الغزوات العشيرة، ويقال بالسين وبهما مع حذف التاء، وبهما مع المد اللهمّ إلا أن يكون المراد غزاة شهدها مع النبي ﷺ زيد بن أرقم العشيرة وحينئذ لا ينفى أن يكون قبلها غيرها لم يشهدها زيد بن أرقم وبهذا يحصل الجمع بين ما ذكره محمد بن إسحاق وبين هذا الحديث والله أعلم.'
+    text:
+      fr: 'Al-Bukhārī rapporte, avec sa chaîne, qu''Abū Isḥāq dit : j''étais à côté de Zayd ibn Arqam, et on lui dit : combien d''expéditions mena le Messager d''Allah ﷺ ? Il dit : dix-neuf. Je dis : combien en fis-tu avec lui ? Il dit : dix-sept expéditions. Je dis : laquelle fut la première ? Il dit : al-ʿUshayr, ou al-ʿUsayr. Je le mentionnai à Qatāda, qui dit : al-ʿUshayr. Ce hadith montre que la première des expéditions fut al-ʿUshayra, qu''on dit aussi avec sīn, et des deux façons sans le tāʾ, et des deux façons avec l''allongement. À moins qu''on ne veuille dire la première expédition que Zayd ibn Arqam vécut avec le Prophète ﷺ, al-ʿUshayra, et alors cela n''exclut pas qu''il y en ait eu d''autres avant, que Zayd ibn Arqam ne vécut pas. Ainsi s''accordent ce qu''a mentionné Muḥammad ibn Isḥāq et ce hadith, et Allah sait mieux.'
+      en: 'Al-Bukhari reported, with his chain, that Abu Ishaq said: I was beside Zayd ibn Arqam, and it was said to him: how many campaigns did the Messenger of Allah ﷺ make? He said: nineteen. I said: how many did you make with him? He said: seventeen campaigns. I said: which of them was first? He said: al-''Ushayr, or al-''Usayr. I mentioned it to Qatada, and he said: al-''Ushayr. This hadith shows that the first of the campaigns was al-''Ushayra, which is said also with sin, and both ways without the ta'', and both ways with the lengthening. Unless what is meant is the first campaign at which Zayd ibn Arqam was present with the Prophet ﷺ, al-''Ushayra, and then it does not exclude that there were others before it at which Zayd ibn Arqam was not present. In this way what Muhammad ibn Ishaq mentioned and this hadith are brought together, and Allah knows best.'
+      id: 'Al-Bukhari meriwayatkan, dengan sanadnya, bahwa Abu Ishaq berkata: aku berada di samping Zaid bin Arqam, lalu dikatakan kepadanya: berapa kali Rasulullah ﷺ berperang? Ia berkata: sembilan belas. Aku berkata: berapa kali engkau berperang bersamanya? Ia berkata: tujuh belas kali. Aku berkata: yang mana yang pertama? Ia berkata: al-''Usyair, atau al-''Usair. Aku menyebutkannya kepada Qatadah, dan ia berkata: al-''Usyair. Hadis ini menunjukkan bahwa perang yang pertama adalah al-''Usyairah, yang diucapkan juga dengan sin, dan keduanya tanpa ta, dan keduanya dengan pemanjangan. Kecuali jika yang dimaksud adalah perang pertama yang dihadiri Zaid bin Arqam bersama Nabi ﷺ, yaitu al-''Usyairah, dan dengan demikian tidak menafikan adanya yang lain sebelumnya yang tidak dihadiri Zaid bin Arqam. Dengan ini bertemulah apa yang disebutkan Muhammad bin Ishaq dan hadis ini, dan Allah lebih mengetahui.'
+  - kind: text
+    folded: false
+    page: 247
+    quran_refs: []
+    text_ar: 'قال محمد بن إسحاق: ويومئذ قال رسول الله ﷺ لعلى ما قال فحدثني يزيد بن محمد بن خشيم عن محمد بن كعب القرظي حدثني أبو يزيد محمد بن خثيم عن عمار بن ياسر. قال كنت أنا وعلى بن أبى طالب رفيقين في غزوة العشيرة من بطن ينبع، فلما نزلها رسول الله ﷺ أقام بها شهرا فصالح بها نبي مدلج وحلفاءهم من بنى ضمرة فوادعهم، فقال لي على بن أبى طالب: هل لك يا أبا اليقظان أن نأتي هؤلاء النفر - من بنى مدلج يعملون في عين لهم - ننظر كيف يعملون؟ فأتيناهم فنظرنا اليهم ساعة فغشينا النوم فعمدنا إلى صور من النخل في دقعاء من الأرض فنمنا فيه، فو الله ما أهبنا إلا ورسول الله ﷺ يحركنا بقدمه فجلسنا وقد تتربنا من تلك الدقعاء فيومئذ قال رسول الله ﷺ لعلى: «يا أبا تراب» لما عليه من التراب، فأخبرناه بما كان من أمرنا فقال: «ألا أخبركم بأشقى الناس رجلين؟» قلنا بلى يا رسول الله فقال «أحيمر ثمود الّذي عقر الناقة والّذي يضربك يا على على هذه - ووضع رسول الله ﷺ يده على رأسه - حتى تبل منها هذه - ووضع يده على لحيته -» وهذا حديث غريب من هذا الوجه له شاهد من وجه آخر في تسمية على أبا تراب كما في صحيح البخاري أن عليا خرج مغاضبا فاطمة، فجاء المسجد فنام فيه فدخل رسول الله ﷺ فسألها عنه فقالت خرج مغاضبا فجاء إلى المسجد فأيقظه وجعل يمسح التراب عنه ويقول: «قم أبا تراب قم أبا تراب».'
+    text:
+      fr: 'Muḥammad ibn Isḥāq dit : c''est ce jour-là que le Messager d''Allah ﷺ dit à ʿAlī ce qu''il dit. Il rapporte, avec sa chaîne, que ʿAmmār ibn Yāsir dit : ʿAlī ibn Abī Ṭālib et moi étions compagnons de route dans l''expédition d''al-ʿUshayra, de la vallée de Yanbuʿ. Quand le Messager d''Allah ﷺ y descendit, il y demeura un mois, y fit la paix avec les Banū Mudlij et leurs alliés des Banū Ḍamra et conclut une trêve avec eux. ʿAlī ibn Abī Ṭālib me dit : voudrais-tu, ô Abū al-Yaqẓān, que nous allions voir ces gens, des Banū Mudlij qui travaillaient à une source à eux, regarder comment ils travaillent ? Nous allâmes à eux et les regardâmes un moment. Puis le sommeil nous gagna, et nous allâmes à un bouquet de palmiers, sur une terre poussiéreuse, et nous y dormîmes. Par Allah, rien ne nous réveilla que le Messager d''Allah ﷺ nous remuant de son pied. Nous nous assîmes, couverts de la poussière de cette terre.
+
+
+        C''est ce jour-là que le Messager d''Allah ﷺ dit à ʿAlī : « Ô Abū Turāb », à cause de la poussière qui était sur lui. Nous l''informâmes de ce qu''il en était de nous, et il dit : « Ne vous informerai-je pas des deux hommes les plus malheureux d''entre les gens ? » Nous dîmes : si, ô Messager d''Allah. Il dit : « Le petit rougeaud de Thamūd, qui coupa les jarrets de la chamelle, et celui qui te frappera, ô ʿAlī, sur ceci », et le Messager d''Allah ﷺ posa sa main sur sa tête, « jusqu''à ce que ceci en soit mouillé », et il posa sa main sur sa barbe. C''est un hadith étrange par cette voie, qui a un témoin par une autre voie sur le fait que ʿAlī fut nommé Abū Turāb. Ainsi, dans le Ṣaḥīḥ d''al-Bukhārī : ʿAlī sortit, fâché avec Fāṭima, vint à la mosquée et y dormit. Le Messager d''Allah ﷺ entra et l''interrogea sur lui. Elle dit : il est sorti fâché. Il vint à la mosquée, le réveilla et se mit à essuyer la poussière de lui en disant : « Lève-toi, Abū Turāb, lève-toi, Abū Turāb. »'
+      en: 'Muhammad ibn Ishaq said: on that day the Messenger of Allah ﷺ said to ''Ali what he said. He reported, with his chain, that ''Ammar ibn Yasir said: ''Ali ibn Abi Talib and I were companions in the campaign of al-''Ushayra, of the valley of Yanbu''. When the Messenger of Allah ﷺ alighted there, he stayed there a month, made peace there with the Banu Mudlij and their allies of the Banu Damra and concluded a truce with them. ''Ali ibn Abi Talib said to me: would you like, O Abu al-Yaqzan, that we go to those people, some of the Banu Mudlij working at a spring of theirs, to see how they work? We went to them and watched them for a while. Then sleep came over us, and we went to a cluster of palms, on dusty ground, and slept in it. By Allah, nothing woke us but the Messenger of Allah ﷺ moving us with his foot. We sat up, covered with the dust of that ground.
+
+
+        On that day the Messenger of Allah ﷺ said to ''Ali: "O Abu Turab", for the dust that was on him. We told him how it had been with us, and he said: "Shall I not tell you of the two most wretched men of people?" We said: yes, O Messenger of Allah. He said: "The little ruddy one of Thamud, who hamstrung the she-camel, and the one who will strike you, O ''Ali, upon this", and the Messenger of Allah ﷺ put his hand on his head, "until this is wet from it", and he put his hand on his beard. This is a hadith strange by this way, which has a witness by another way for the naming of ''Ali Abu Turab. So in the Sahih of al-Bukhari: ''Ali went out angry with Fatima, came to the mosque and slept in it. The Messenger of Allah ﷺ came in and asked her about him. She said: he went out angry. He came to the mosque, woke him and began to wipe the dust from him, saying: "Get up, Abu Turab, get up, Abu Turab."'
+      id: 'Muhammad bin Ishaq berkata: pada hari itulah Rasulullah ﷺ mengatakan kepada ''Ali apa yang dikatakannya. Ia meriwayatkan, dengan sanadnya, bahwa ''Ammar bin Yasir berkata: aku dan ''Ali bin Abi Thalib adalah teman seperjalanan dalam perang al-''Usyairah, dari lembah Yanbu''. Ketika Rasulullah ﷺ singgah di sana, beliau tinggal di sana sebulan, berdamai di sana dengan Bani Mudlij dan sekutu mereka dari Bani Dhamrah, dan mengikat gencatan senjata dengan mereka. ''Ali bin Abi Thalib berkata kepadaku: maukah engkau, wahai Abu al-Yaqzhan, kita mendatangi orang-orang itu, beberapa orang Bani Mudlij yang bekerja di sebuah mata air milik mereka, untuk melihat bagaimana mereka bekerja? Kami mendatangi mereka dan memandang mereka sesaat. Kemudian kantuk menguasai kami, lalu kami menuju serumpun pohon kurma di tanah yang berdebu dan tidur di dalamnya. Demi Allah, tidak ada yang membangunkan kami kecuali Rasulullah ﷺ yang menggerakkan kami dengan kakinya. Kami duduk, berlumuran debu dari tanah itu.
+
+
+        Pada hari itulah Rasulullah ﷺ bersabda kepada ''Ali: "Wahai Abu Turab", karena debu yang ada padanya. Kami memberitahunya apa yang terjadi pada kami, dan beliau bersabda: "Maukah kuberitahukan kepada kalian dua lelaki yang paling celaka di antara manusia?" Kami berkata: ya, wahai Rasulullah. Beliau bersabda: "Si kecil kemerahan dari Tsamud, yang memotong urat kaki unta betina itu, dan orang yang memukulmu, wahai ''Ali, pada ini", dan Rasulullah ﷺ meletakkan tangannya di atas kepalanya, "hingga ini basah karenanya", dan beliau meletakkan tangannya di atas janggutnya. Ini hadis yang asing dari jalan ini, yang mempunyai penguat dari jalan lain tentang penamaan ''Ali sebagai Abu Turab. Seperti dalam Shahih al-Bukhari: ''Ali keluar dalam keadaan marah kepada Fathimah, datang ke masjid, dan tidur di dalamnya. Rasulullah ﷺ masuk dan menanyainya tentang dia. Ia berkata: ia keluar dalam keadaan marah. Beliau datang ke masjid, membangunkannya, dan mulai mengusap debu darinya seraya bersabda: "Bangunlah, Abu Turab, bangunlah, Abu Turab."'
+  quiz:
+  - block: 0
+    question:
+      ar: من وادع رسول الله بالعشيرة؟
+      fr: Avec qui le Messager d'Allah fit-il la paix à al-ʿUshayra ?
+      en: With whom did the Messenger of Allah make peace at al-'Ushayra?
+      id: Dengan siapa Rasulullah berdamai di al-'Usyairah?
+    options:
+      ar:
+      - بني مدلج وحلفاءهم من بني ضمرة
+      - قريشا وحلفاءها
+      - بني قينقاع
+      - ثقيفا
+      fr:
+      - Les Banū Mudlij et leurs alliés des Banū Ḍamra
+      - Quraysh et ses alliés
+      - Les Banū Qaynuqāʿ
+      - Thaqīf
+      en:
+      - The Banu Mudlij and their allies of the Banu Damra
+      - Quraysh and its allies
+      - The Banu Qaynuqa'
+      - Thaqif
+      id:
+      - Bani Mudlij dan sekutu mereka dari Bani Dhamrah
+      - Quraisy dan sekutunya
+      - Bani Qainuqa'
+      - Tsaqif
+  - block: 2
+    question:
+      ar: لماذا قال رسول الله لعلي «يا أبا تراب»؟
+      fr: Pourquoi le Messager d'Allah dit-il à ʿAlī « Ô Abū Turāb » ?
+      en: Why did the Messenger of Allah say to 'Ali "O Abu Turab"?
+      id: Mengapa Rasulullah berkata kepada 'Ali "Wahai Abu Turab"?
+    options:
+      ar:
+      - لما عليه من التراب
+      - لأنه كان يزرع
+      - لأن له ابنا بهذا الاسم
+      - لأنه بنى جدارا
+      fr:
+      - À cause de la poussière qui était sur lui
+      - Parce qu'il cultivait la terre
+      - Parce qu'il avait un fils de ce nom
+      - Parce qu'il avait bâti un mur
+      en:
+      - For the dust that was on him
+      - Because he tilled the land
+      - Because he had a son of that name
+      - Because he had built a wall
+      id:
+      - Karena debu yang ada padanya
+      - Karena ia bercocok tanam
+      - Karena ia mempunyai anak bernama itu
+      - Karena ia membangun tembok
+  - block: 2
+    question:
+      ar: من أشقى الناس رجلين؟
+      fr: Qui sont les deux hommes les plus malheureux d'entre les gens ?
+      en: Who are the two most wretched men of people?
+      id: Siapa dua lelaki yang paling celaka di antara manusia?
+    options:
+      ar:
+      - عاقر ناقة ثمود والذي يضرب عليا
+      - أبو جهل وأبو لهب
+      - فرعون وهامان
+      - قارون والسامري
+      fr:
+      - Celui de Thamūd qui coupa les jarrets de la chamelle, et celui qui frappera ʿAlī
+      - Abū Jahl et Abū Lahab
+      - Pharaon et Hāmān
+      - Qārūn et as-Sāmirī
+      en:
+      - The one of Thamud who hamstrung the she-camel, and the one who will strike 'Ali
+      - Abu Jahl and Abu Lahab
+      - Pharaoh and Haman
+      - Qarun and as-Samiri
+      id:
+      - Orang Tsamud yang memotong urat kaki unta betina, dan orang yang memukul 'Ali
+      - Abu Jahl dan Abu Lahab
+      - Fir'aun dan Haman
+      - Qarun dan as-Samiri
+- id: annee2.09
+  title:
+    ar: غزوة بدر الأولى
+    fr: La première Badr
+    en: The first Badr
+    id: Badar yang pertama
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 247
+    quran_refs: []
+    text_ar: '§غزوة بدر الاولى§ قال ابن إسحاق: ثم لم يقم رسول الله ﷺ بالمدينة حين رجع من العشيرة إلا ليال قلائل لا تبلغ العشرة حتى أغار كرز بن جابر الفهري على سرح المدينة، فخرج رسول الله ﷺ في طلبه حتى بلغ واديا يقال له سفوان من ناحية بدر، وهي غزوة بدر الاولى، وفاته كرز فلم يدركه. وقال الواقدي: وكان لواؤه مع على بن أبى طالب. قال ابن هشام والواقدي: وكان قد استخلف على المدينة زيد بن حارثة. قال ابن إسحاق: فرجع رسول الله ﷺ فأقام جمادى ورجبا وشعبان وقد كان بعث بين يدي ذلك سعدا في ثمانية رهط من المهاجرين، فخرج حتى بلغ الخرار من أرض الحجاز. قال ابن هشام: ذكر بعض أهل العلم أن بعث سعد هذا كان بعد حمزة ثم رجع ولم يلق كيدا. هكذا ذكره ابن إسحاق مختصرا وقد تقدم ذكر الواقدي لهذه البعوث الثلاثة، أعنى بعث حمزة في رمضان، وبعث عبيدة في شوال، وبعث سعد في ذي القعدة كلها في السنة الاولى.'
+    text:
+      fr: '§La première expédition de Badr§
+
+
+        Ibn Isḥāq dit : puis le Messager d''Allah ﷺ ne demeura à Médine, quand il revint d''al-ʿUshayra, que quelques nuits, qui n''atteignaient pas dix, avant que Kurz ibn Jābir al-Fihrī ne razziât les troupeaux de Médine. Le Messager d''Allah ﷺ sortit à sa poursuite, jusqu''à atteindre une vallée appelée Safawān, du côté de Badr, et c''est la première expédition de Badr. Kurz lui échappa, et il ne le rattrapa pas. Al-Wāqidī dit : sa bannière était avec ʿAlī ibn Abī Ṭālib. Ibn Hishām et al-Wāqidī disent : il avait laissé pour le remplacer à Médine Zayd ibn Ḥāritha.
+
+
+        Ibn Isḥāq dit : le Messager d''Allah ﷺ revint et demeura Jumādā, Rajab et Shaʿbān. Il avait envoyé, avant cela, Saʿd avec huit hommes des émigrés. Il sortit jusqu''à atteindre al-Kharrār, en terre du Ḥijāz. Ibn Hishām dit : des gens de science ont mentionné que cet envoi de Saʿd eut lieu après Ḥamza. Puis il revint sans avoir rencontré de mal. Ibn Isḥāq l''a mentionné ainsi, en abrégé. Il a précédé qu''al-Wāqidī mentionna ces trois envois, je veux dire l''envoi de Ḥamza en Ramaḍān, l''envoi de ʿUbayda en Shawwāl et l''envoi de Saʿd en Dhū al-Qaʿda, tous dans la première année.'
+      en: '§The first campaign of Badr§
+
+
+        Ibn Ishaq said: then the Messenger of Allah ﷺ stayed in Medina, when he came back from al-''Ushayra, only a few nights, not reaching ten, before Kurz ibn Jabir al-Fihri raided the grazing herds of Medina. The Messenger of Allah ﷺ went out in pursuit of him until he reached a valley called Safawan, in the region of Badr, and this is the first campaign of Badr. Kurz escaped him, and he did not catch him. Al-Waqidi said: his banner was with ''Ali ibn Abi Talib. Ibn Hisham and al-Waqidi said: he had left Zayd ibn Haritha in his place over Medina.
+
+
+        Ibn Ishaq said: the Messenger of Allah ﷺ went back and stayed Jumada, Rajab and Sha''ban. He had sent, before that, Sa''d with eight men of the emigrants. He went out until he reached al-Kharrar, in the land of the Hijaz. Ibn Hisham said: some of the people of knowledge mentioned that this sending of Sa''d was after Hamza. Then he went back without having met harm. So Ibn Ishaq mentioned it, in short form. It has gone before that al-Waqidi mentioned these three sendings, I mean the sending of Hamza in Ramadan, the sending of ''Ubayda in Shawwal and the sending of Sa''d in Dhu al-Qa''da, all in the first year.'
+      id: '§Perang Badar yang pertama§
+
+
+        Ibnu Ishaq berkata: kemudian Rasulullah ﷺ, ketika kembali dari al-''Usyairah, tinggal di Madinah hanya beberapa malam, tidak sampai sepuluh, hingga Kurz bin Jabir al-Fihri menyerbu ternak gembalaan Madinah. Rasulullah ﷺ keluar mengejarnya hingga mencapai sebuah lembah yang disebut Safawan, dari arah Badar, dan itulah perang Badar yang pertama. Kurz lolos darinya, dan beliau tidak menyusulnya. Al-Waqidi berkata: panjinya dibawa ''Ali bin Abi Thalib. Ibnu Hisyam dan al-Waqidi berkata: beliau telah meninggalkan Zaid bin Haritsah sebagai penggantinya atas Madinah.
+
+
+        Ibnu Ishaq berkata: Rasulullah ﷺ kembali dan tinggal Jumadi, Rajab, dan Sya''ban. Sebelum itu beliau telah mengutus Sa''d bersama delapan orang Muhajirin. Ia keluar hingga mencapai al-Kharrar, di tanah Hijaz. Ibnu Hisyam berkata: sebagian ahli ilmu menyebutkan bahwa pengutusan Sa''d ini terjadi sesudah Hamzah. Kemudian ia kembali tanpa menjumpai bahaya. Demikian Ibnu Ishaq menyebutkannya secara ringkas. Telah lalu bahwa al-Waqidi menyebutkan ketiga pengutusan ini, maksudku pengutusan Hamzah pada bulan Ramadan, pengutusan ''Ubaidah pada bulan Syawal, dan pengutusan Sa''d pada bulan Dzulqa''dah, semuanya pada tahun pertama.'
+  - kind: text
+    folded: false
+    page: 248
+    quran_refs: []
+    text_ar: 'وقد قال الامام احمد: حدثني عبد المتعال بن عبد الوهاب حدثني يحيى بن سعيد. وقال عبد الله بن الامام احمد وحدثني سعيد بن يحيى بن سعيد الأموي حدثنا أبى ثنا المجالد عن زياد ابن علاقة عن سعد بن أبى وقاص. قال لما قدم رسول الله ﷺ المدينة جاءته جهينة فقالوا إنك قد نزلت بين أظهرنا فأوثق حتى نأتيك وقومنا، فأوثق لهم فأسلموا قال فبعثنا رسول الله ﷺ في رجب ولا نكون مائة وأمرنا أن نغير على حي من بنى كنانة إلى جنب جهينة فاغرنا عليهم وكانوا كثيرا فلجأنا إلى جهينة فمنعونا وقالوا لمن تقاتلون في الشهر الحرام؟ فقال بعضنا لبعض ما ترون؟ فقال بعضنا نأتي نبي الله فنخبره، وقال قوم لا بل نقيم هاهنا، وقلت أنا في أناس معى لا بل نأتي عير قريش فنقتطعها. وكان الفيء إذ ذاك من أخذ شيئا فهو له، فانطلقنا إلى العير وانطلق أصحابنا إلى النبي ﷺ فأخبروه الخبر فقام غضبان محمر الوجه. فقال: «أذهبتم من عندي جميعا ورجعتم متفرقين إنما أهلك من كان قبلكم الفرقة، لأبعثن عليكم رجلا ليس بخيركم أصبركم على الجوع والعطش» فبعث علينا عبد الله بن جحش الأسدي فكان أول أمير في الإسلام.'
+    text:
+      fr: 'L''imam Aḥmad rapporte, avec sa chaîne, que Saʿd ibn Abī Waqqāṣ dit : quand le Messager d''Allah ﷺ arriva à Médine, Juhayna vint à lui, et ils dirent : tu t''es établi parmi nous, donne-nous donc un engagement, que nous venions à toi, nous et notre peuple. Il leur donna un engagement, et ils embrassèrent l''islam. Le Messager d''Allah ﷺ nous envoya en Rajab, et nous n''étions pas cent, et nous ordonna de razzier un clan des Banū Kināna, à côté de Juhayna. Nous les razziâmes, et ils étaient nombreux. Nous nous réfugiâmes chez Juhayna, qui nous protégèrent et dirent : pourquoi [le texte porte « li-man », lire : lima] combattez-vous dans le mois sacré ? Nous nous dîmes les uns aux autres : qu''en pensez-vous ? Certains dirent : allons au Prophète d''Allah et informons-le. D''autres dirent : non, restons plutôt ici. Et je dis, avec des gens qui étaient avec moi : non, allons plutôt à la caravane de Quraysh et coupons-lui la route. Le butin, en ce temps-là, était à celui qui prenait une chose.
+
+
+        Nous partîmes vers la caravane, et nos compagnons partirent vers le Prophète ﷺ et l''informèrent. Il se leva en colère, le visage rouge, et dit : « Êtes-vous partis d''auprès de moi ensemble pour revenir divisés ? Ce qui a fait périr ceux qui étaient avant vous n''est que la division. J''enverrai à votre tête un homme qui n''est pas le meilleur d''entre vous, mais le plus endurant d''entre vous à la faim et à la soif. » Il envoya à notre tête ʿAbd Allāh ibn Jaḥsh al-Asadī, et ce fut le premier émir en islam.'
+      en: 'Imam Ahmad reported, with his chain, that Sa''d ibn Abi Waqqas said: when the Messenger of Allah ﷺ came to Medina, Juhayna came to him and said: you have settled among us, so give us a pledge, that we may come to you, we and our people. He gave them a pledge, and they embraced Islam. The Messenger of Allah ﷺ sent us out in Rajab, and we were not a hundred, and commanded us to raid a clan of the Banu Kinana beside Juhayna. We raided them, and they were many. We took refuge with Juhayna, who protected us and said: why [the text has "li-man", read: lima] do you fight in the sacred month? We said to one another: what do you think? Some of us said: let us go to the Prophet of Allah and tell him. Others said: no, rather let us stay here. And I said, with some people who were with me: no, rather let us go to the caravan of Quraysh and cut it off. The spoils in that time belonged to whoever took a thing.
+
+
+        We set out for the caravan, and our companions set out for the Prophet ﷺ and told him. He stood up angry, his face red, and said: "Did you go from me together and come back divided? What destroyed those who were before you is only division. I shall send over you a man who is not the best of you, but the most enduring of you in hunger and thirst." He sent over us ''Abd Allah ibn Jahsh al-Asadi, and he was the first commander in Islam.'
+      id: 'Imam Ahmad meriwayatkan, dengan sanadnya, bahwa Sa''d bin Abi Waqqash berkata: ketika Rasulullah ﷺ tiba di Madinah, Juhainah datang kepadanya dan berkata: engkau telah menetap di tengah kami, maka berilah kami ikatan janji, agar kami datang kepadamu, kami dan kaum kami. Beliau memberi mereka ikatan janji, lalu mereka masuk Islam. Rasulullah ﷺ mengutus kami pada bulan Rajab, dan kami tidak sampai seratus, dan memerintahkan kami menyerbu sebuah kabilah Bani Kinanah di samping Juhainah. Kami menyerbu mereka, dan mereka banyak. Kami berlindung kepada Juhainah, yang melindungi kami dan berkata: mengapa [teks memuat "li-man", baca: lima] kalian berperang pada bulan haram? Kami berkata satu sama lain: bagaimana pendapat kalian? Sebagian kami berkata: kita mendatangi Nabi Allah dan memberitahunya. Yang lain berkata: tidak, kita tinggal di sini saja. Dan aku berkata, bersama beberapa orang yang bersamaku: tidak, kita mendatangi kafilah Quraisy dan memotongnya. Harta rampasan ketika itu milik siapa yang mengambil sesuatu.
+
+
+        Kami berangkat menuju kafilah, dan teman-teman kami berangkat menuju Nabi ﷺ dan memberitahunya. Beliau berdiri dalam keadaan marah, wajahnya merah, dan bersabda: "Apakah kalian pergi dari sisiku bersama-sama dan kembali terpecah? Yang membinasakan orang-orang sebelum kalian hanyalah perpecahan. Aku akan mengutus atas kalian seorang lelaki yang bukan yang terbaik di antara kalian, tetapi yang paling sabar di antara kalian atas lapar dan dahaga." Beliau mengutus atas kami ''Abdullah bin Jahsy al-Asadi, dan ia pemimpin pertama dalam Islam.'
+  - kind: chain
+    folded: true
+    page: 248
+    quran_refs: []
+    text_ar: 'وقد رواه البيهقي في الدلائل من حديث يحيى بن أبى زائدة عن مجالد به نحوه وزاد بعد قولهم لأصحابه: لم تقاتلون في الشهر الحرام فقالوا نقاتل في الشهر الحرام من أخرجنا من البلد الحرام ثم رواه من حديث أبى أسامة عن مجالد عن زياد بن علاقة عن قطبة بن مالك عن سعد بن أبى وقاص فذكر نحوه فادخل بين سعد وزياد قطبة بن مالك وهذا أنسب والله أعلم. وهذا الحديث يقتضي أن أول السرايا عبد الله بن جحش الأسدي وهو خلاف ما ذكره ابن إسحاق أن أول الرايات عقدت لعبيدة بن الحارث بن المطلب، وللواقدي حديث زعم أن أول الرايات عقدت لحمزة بن عبد المطلب والله أعلم.'
+    text:
+      fr: 'Al-Bayhaqī l''a rapporté dans les Dalāʾil, du hadith de Yaḥyā ibn Abī Zāʾida, de Mujālid, avec lui, à peu près ainsi, et il ajouta, après leur parole à ses compagnons « pourquoi combattez-vous dans le mois sacré ? » : ils dirent : nous combattons dans le mois sacré ceux qui nous ont fait sortir de la cité sacrée. Puis il l''a rapporté du hadith d''Abū Usāma, de Mujālid, de Ziyād ibn ʿIlāqa, de Quṭba ibn Mālik, de Saʿd ibn Abī Waqqāṣ, à peu près ainsi, et il a fait entrer entre Saʿd et Ziyād Quṭba ibn Mālik, ce qui convient mieux, et Allah sait mieux.
+
+
+        Ce hadith demande que le premier des détachements ait été celui de ʿAbd Allāh ibn Jaḥsh al-Asadī, et c''est contraire à ce qu''a mentionné Ibn Isḥāq, que le premier étendard fut noué pour ʿUbayda ibn al-Ḥārith ibn al-Muṭṭalib. Et al-Wāqidī a un hadith selon lequel il prétend que le premier étendard fut noué pour Ḥamza ibn ʿAbd al-Muṭṭalib, et Allah sait mieux.'
+      en: 'Al-Bayhaqi reported it in the Dala''il, from the hadith of Yahya ibn Abi Za''ida, from Mujalid, with it, near to this, and he added, after their saying to his companions "why do you fight in the sacred month?": they said: we fight in the sacred month those who drove us out of the sacred city. Then he reported it from the hadith of Abu Usama, from Mujalid, from Ziyad ibn ''Ilaqa, from Qutba ibn Malik, from Sa''d ibn Abi Waqqas, near to this, and he brought in Qutba ibn Malik between Sa''d and Ziyad, and this is more fitting, and Allah knows best.
+
+
+        This hadith requires that the first of the expeditions was that of ''Abd Allah ibn Jahsh al-Asadi, and it is contrary to what Ibn Ishaq mentioned, that the first standard was tied for ''Ubayda ibn al-Harith ibn al-Muttalib. And al-Waqidi has a hadith by which he claims that the first standard was tied for Hamza ibn ''Abd al-Muttalib, and Allah knows best.'
+      id: 'Al-Baihaqi meriwayatkannya dalam ad-Dala''il, dari hadis Yahya bin Abi Za''idah, dari Mujalid, dengannya, kurang lebih demikian, dan ia menambahkan, sesudah ucapan mereka kepada kawan-kawannya "mengapa kalian berperang pada bulan haram?": mereka berkata: kami memerangi pada bulan haram orang yang mengeluarkan kami dari negeri haram. Kemudian ia meriwayatkannya dari hadis Abu Usamah, dari Mujalid, dari Ziyad bin ''Ilaqah, dari Quthbah bin Malik, dari Sa''d bin Abi Waqqash, kurang lebih demikian, dan ia memasukkan Quthbah bin Malik di antara Sa''d dan Ziyad, dan ini lebih sesuai, dan Allah lebih mengetahui.
+
+
+        Hadis ini menuntut bahwa ekspedisi yang pertama adalah ''Abdullah bin Jahsy al-Asadi, dan itu berbeda dengan apa yang disebutkan Ibnu Ishaq, bahwa bendera pertama diikatkan untuk ''Ubaidah bin al-Harits bin al-Muththalib. Dan al-Waqidi mempunyai sebuah hadis yang menyatakan bahwa bendera pertama diikatkan untuk Hamzah bin ''Abdul Muththalib, dan Allah lebih mengetahui.'
+  quiz:
+  - block: 0
+    question:
+      ar: لماذا خرج رسول الله إلى سفوان؟
+      fr: Pourquoi le Messager d'Allah sortit-il jusqu'à Safawān ?
+      en: Why did the Messenger of Allah go out as far as Safawan?
+      id: Mengapa Rasulullah keluar hingga Safawan?
+    options:
+      ar:
+      - في طلب كرز بن جابر الذي أغار على سرح المدينة
+      - ليلقى جهينة
+      - ليعترض أبا سفيان
+      - ليبني مسجدا
+      fr:
+      - À la poursuite de Kurz ibn Jābir, qui avait razzié les troupeaux de Médine
+      - Pour rencontrer Juhayna
+      - Pour intercepter Abū Sufyān
+      - Pour bâtir une mosquée
+      en:
+      - In pursuit of Kurz ibn Jabir, who had raided the herds of Medina
+      - To meet Juhayna
+      - To intercept Abu Sufyan
+      - To build a mosque
+      id:
+      - Mengejar Kurz bin Jabir yang menyerbu ternak Madinah
+      - Untuk menemui Juhainah
+      - Untuk mencegat Abu Sufyan
+      - Untuk membangun masjid
+  - block: 1
+    question:
+      ar: ما الذي أهلك من كان قبلنا في هذا الحديث؟
+      fr: Selon ce hadith, qu'est-ce qui fit périr ceux d'avant ?
+      en: According to this hadith, what destroyed those who came before?
+      id: Menurut hadis ini, apa yang membinasakan orang-orang terdahulu?
+    options:
+      ar:
+      - الفرقة
+      - الجوع
+      - الريح
+      - الفقر
+      fr:
+      - La division
+      - La faim
+      - Le vent
+      - La pauvreté
+      en:
+      - Division
+      - Hunger
+      - The wind
+      - Poverty
+      id:
+      - Perpecahan
+      - Kelaparan
+      - Angin
+      - Kemiskinan
+  - block: 1
+    question:
+      ar: بم وصف رسول الله الرجل الذي يبعثه عليهم؟
+      fr: Comment le Messager d'Allah décrivit-il l'homme qu'il enverrait à leur tête ?
+      en: How did the Messenger of Allah describe the man he would send over them?
+      id: Bagaimana Rasulullah menggambarkan lelaki yang akan diutusnya atas mereka?
+    options:
+      ar:
+      - أصبرهم على الجوع والعطش
+      - أكبرهم سنا
+      - أكثرهم مالا
+      - أعلمهم بالطريق
+      fr:
+      - Le plus endurant à la faim et à la soif
+      - Le plus âgé
+      - Le plus riche
+      - Le plus savant du chemin
+      en:
+      - The most enduring in hunger and thirst
+      - The oldest
+      - The richest
+      - The one who best knew the road
+      id:
+      - Yang paling sabar atas lapar dan dahaga
+      - Yang paling tua
+      - Yang paling kaya
+      - Yang paling tahu jalan

@@ -28,9 +28,9 @@ explains everyday use step by step.
 Add the integration once, then **add a device** from its page. Halaqa first
 asks which module the device follows, then for which Home Assistant user:
 each device is one module for one user, with its own settings and progress.
-Five modules exist, **khatm** (complete reading), **hifz** (memorization),
-**hadith** (a hadith collection), **fiqh** (a Shafi'i matn) and **anbiya**
-(stories of the prophets).
+Six modules exist, **khatm** (complete reading), **hifz** (memorization),
+**hadith** (a hadith collection), **fiqh** (a Shafi'i matn), **anbiya**
+(stories of the prophets) and **sira** (life of the Prophet Muhammad ﷺ).
 
 ### Reminder after a prayer
 
@@ -386,7 +386,18 @@ the day each episode (`anbiya:nuh.01`) was read.
   Isma'il, Ishaq, Yusuf, Ayyub, Dhu l-Kifl, The destroyed peoples, The people of
   Ya-Sin, Yunus, Musa, Yusha', al-Khadir, Ilyas, Hizqil, al-Yasa', Shamwil,
   Dawud, Sulayman, Sha'ya, Irmiya, Danyal, 'Uzayr, Zakariyya and Yahya, 'Isa.
-  The life of the Prophet Muhammad will be a separate module.
+  The life of the Prophet Muhammad ﷺ is a separate module, below.
+
+## Sira (life of the Prophet ﷺ)
+
+The next part of the same book, read exactly like Anbiya: the code is shared
+(`STORY_MODULES` in `const.py`), only the book and a few labels change.
+
+- One YAML file per chapter in `data/sira/` (format `halaqa-sira/1`: the format of
+  Anbiya, with `chapter:` instead of `prophet:`). Keys are `sira:nasab.01`.
+- The card uses the WebSocket commands of Anbiya with `module: sira`.
+- Available: his noble lineage (6 episodes). The other chapters follow, in the
+  order of the book.
 
 ## Recordings (every card)
 
@@ -409,7 +420,7 @@ the built-in agent (with the sentences of
 
 | Intent | Slots (all optional) |
 |---|---|
-| `HalaqaGetProgress` | `module` (`khatm`, `hifz`, `hadith`, `fiqh`, `anbiya`), `person` |
+| `HalaqaGetProgress` | `module` (`khatm`, `hifz`, `hadith`, `fiqh`, `anbiya`, `sira`), `person` |
 | `HalaqaPlayRecitation` | `surah` (number or name), `start_verse`, `end_verse`, `repeat`, `reciter`, `person`, `player`, `area` |
 | `HalaqaStopRecitation` | `player`, `area` |
 
@@ -471,6 +482,7 @@ sources (checked by SHA-256):
 | Fiqh matn (step 4) | [al-Maktaba al-Shamela](https://shamela.ws) books 11370 (Abu Shuja') and 6125 (Hadramiyya); the institute's booklet (Safina) | public domain (authors died centuries ago) |
 | Fiqh translations (FR, EN, ID) | made by Claude (AI) in December 2026, drafts to be checked by a teacher | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (see `data/fiqh/LICENSE.md`); the code stays GPL-3.0 |
 | Stories of the prophets | Ibn Kathir, al-Bidaya wa-n-Nihaya, Cairo ed. 1348-1351 H, transcribed by [Arabic Wikisource](https://ar.wikisource.org); translations and quiz questions made by Claude (AI), drafts | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (see `data/anbiya/LICENSE.md`) |
+| Life of the Prophet ﷺ | Same book, vol. 2 onwards, same transcription; translations and quiz questions made by Claude (AI), drafts | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) (see `data/sira/LICENSE.md`) |
 
 The **text is never modified**: the card only wraps runs of it in coloured
 spans, and the Tanzil copyright block ships in the data file. The tajweed

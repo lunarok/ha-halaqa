@@ -1,0 +1,1177 @@
+format: halaqa-sira/1
+chapter:
+  id: entree
+  order: 81
+  title:
+    ar: دخول مكة
+    fr: L'entrée à La Mecque
+    en: The entry into Mecca
+    id: Masuk ke Makkah
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 4, p. 292-300, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: entree.01
+  title:
+    ar: تواضعا لله
+    fr: La tête baissée
+    en: The bowed head
+    id: Kepala yang tertunduk
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 292
+    quran_refs: []
+    text_ar: §صفة دخوله عليه السلام مكة§ ثبت في الصحيحين من حديث مالك عن الزهري عن أنس أن رسول الله ﷺ دخل مكة وعلى رأسه المغفر،
+    text:
+      fr: '§Comment il entra à La Mecque, sur lui la paix§
+
+
+        Il est établi dans les deux Ṣaḥīḥ, d''après Anas, avec leur chaîne, que le Messager d''Allah ﷺ entra à La Mecque avec un casque sur la tête.'
+      en: '§How he entered Mecca, peace be upon him§
+
+
+        It is established in the two Sahihs, from Anas, with their chain, that the Messenger of Allah ﷺ entered Mecca with a helmet on his head.'
+      id: '§Bagaimana beliau memasuki Makkah, semoga salam atasnya§
+
+
+        Telah tetap dalam dua kitab Shahih, dari Anas, dengan sanad keduanya, bahwa Rasulullah ﷺ memasuki Makkah dengan topi besi di kepalanya.'
+  - kind: hadith
+    folded: true
+    page: 292
+    quran_refs: []
+    text_ar: 'فلما نزعه جاءه رجل فقال: إن ابن خطل متعلق بأستار الكعبة فقال «اقتلوه» قال مالك ولم يكن رسول الله ﷺ فيما نرى والله أعلم محرما.'
+    text:
+      fr: 'Quand il l''ôta, un homme vint à lui et dit : « Ibn Khaṭal est accroché aux voiles de la Kaaba. » Il dit : « Tuez-le. » Mālik dit : et le Messager d''Allah ﷺ n''était pas, à ce que nous pensons, en état de sacralisation ; et Allah sait mieux.'
+      en: 'When he took it off, a man came to him and said: "Ibn Khatal is clinging to the coverings of the Kaaba." He said: "Kill him." Malik said: and the Messenger of Allah ﷺ was not, as we think, in the state of consecration; and Allah knows best.'
+      id: 'Ketika beliau melepasnya, seorang laki-laki datang kepadanya dan berkata: "Ibnu Khathal bergantung pada kain penutup Ka''bah." Beliau bersabda: "Bunuhlah ia." Malik berkata: dan Rasulullah ﷺ, menurut dugaan kami, tidak dalam keadaan ihram; dan Allah lebih mengetahui.'
+  - kind: text
+    folded: false
+    page: 292
+    quran_refs: []
+    text_ar: 'وقال أحمد ثنا عفان ثنا حماد انبأ أبو الزبير عن جابر أن رسول الله ﷺ دخل يوم فتح مكة وعليه عمامة سوداء. ورواه أهل السنن الأربعة من حديث حماد بن سلمة وقال الترمذي حسن صحيح. ورواه مسلم عن قتيبة ويحيى بن يحيى عن معاوية بن عمار الدهني عن أبى الزبير عن جابر أن رسول الله ﷺ دخل مكة وعليه عمامة سوداء من غير إحرام. وروى مسلم من حديث أبى أسامة عن مساور الوراق عن جعفر بن عمرو بن حريث عن أبيه قال: كأنى انظر الى رسول الله ﷺ يوم فتح مكة وعليه عمامة حرقانية سوداء قد أرخى طرفها بين كتفيه. وروى مسلم في صحيحه والترمذي والنسائي من حديث عمار الدهني عن أبى الزبير عن جابر أن رسول الله ﷺ دخل مكة وعليه عمامة سوداء. وروى أهل السنن الأربعة من حديث يحيى بن آدم عن شريك القاضي عن عمار الدهني عن أبى الزبير عن جابر قال: كان لواء رسول الله ﷺ يوم دخل مكة ابيض. وقال ابن إسحاق عن عبد الله بن أبى بكر عن عائشة: كان لواء رسول الله ﷺ يوم الفتح أبيض ورايته سوداء تسمى العقاب، وكانت قطعة من مرط مرجل.'
+    text:
+      fr: 'Aḥmad dit, avec sa chaîne, de Jābir : le Messager d''Allah ﷺ entra le jour de la conquête de La Mecque avec un turban noir. Les auteurs des quatre Sunan l''ont rapporté, et at-Tirmidhī dit : bon et authentique. Muslim l''a rapporté, avec sa chaîne, de Jābir : le Messager d''Allah ﷺ entra à La Mecque avec un turban noir, sans être en état de sacralisation. Muslim a rapporté, avec sa chaîne, de ʿAmr ibn Ḥurayth : c''est comme si je regardais le Messager d''Allah ﷺ, le jour de la conquête de La Mecque, avec un turban noir ḥaraqānī dont il avait laissé pendre le bout entre ses épaules. Muslim, dans son Ṣaḥīḥ, at-Tirmidhī et an-Nasāʾī ont rapporté, avec leur chaîne, de Jābir, que le Messager d''Allah ﷺ entra à La Mecque avec un turban noir. Les auteurs des quatre Sunan ont rapporté, avec leur chaîne, de Jābir : le drapeau du Messager d''Allah ﷺ, le jour où il entra à La Mecque, était blanc. Ibn Isḥāq dit, avec sa chaîne, de ʿĀʾisha : le drapeau du Messager d''Allah ﷺ, le jour de la Conquête, était blanc, et son étendard était noir et s''appelait al-ʿUqāb ; c''était un morceau d''un manteau à motifs.'
+      en: 'Ahmad said, with his chain, from Jabir: the Messenger of Allah ﷺ entered on the day of the conquest of Mecca wearing a black turban. The authors of the four Sunan reported it, and at-Tirmidhi said: good and authentic. Muslim reported it, with his chain, from Jabir: the Messenger of Allah ﷺ entered Mecca wearing a black turban, without being in the state of consecration. Muslim reported, with his chain, from ''Amr ibn Hurayth: it is as if I were looking at the Messenger of Allah ﷺ on the day of the conquest of Mecca, wearing a black haraqani turban, the end of which he had let hang between his shoulders. Muslim in his Sahih, at-Tirmidhi and an-Nasa''i reported, with their chain, from Jabir, that the Messenger of Allah ﷺ entered Mecca wearing a black turban. The authors of the four Sunan reported, with their chain, from Jabir: the flag of the Messenger of Allah ﷺ, on the day he entered Mecca, was white. Ibn Ishaq said, with his chain, from ''A''isha: the flag of the Messenger of Allah ﷺ on the day of the Conquest was white, and his banner was black and was called al-''Uqab; it was a piece of a patterned cloak.'
+      id: 'Ahmad berkata, dengan sanadnya, dari Jabir: Rasulullah ﷺ masuk pada hari penaklukan Makkah dengan mengenakan serban hitam. Para penyusun empat kitab Sunan meriwayatkannya, dan at-Tirmidzi berkata: hasan sahih. Muslim meriwayatkannya, dengan sanadnya, dari Jabir: Rasulullah ﷺ memasuki Makkah dengan serban hitam tanpa ihram. Muslim meriwayatkan, dengan sanadnya, dari ''Amr bin Huraits: seakan-akan aku melihat Rasulullah ﷺ pada hari penaklukan Makkah mengenakan serban haraqani hitam yang ujungnya beliau julurkan di antara kedua bahunya. Muslim dalam Shahihnya, at-Tirmidzi dan an-Nasa''i meriwayatkan, dengan sanad mereka, dari Jabir, bahwa Rasulullah ﷺ memasuki Makkah dengan serban hitam. Para penyusun empat kitab Sunan meriwayatkan, dengan sanad mereka, dari Jabir: bendera Rasulullah ﷺ pada hari beliau memasuki Makkah berwarna putih. Ibnu Ishaq berkata, dengan sanadnya, dari ''Aisyah: bendera Rasulullah ﷺ pada hari Penaklukan berwarna putih, dan panjinya hitam, bernama al-''Uqab; itu sepotong dari jubah bermotif.'
+  - kind: text
+    folded: false
+    page: 293
+    quran_refs: []
+    text_ar: 'وقال البخاري ثنا أبو الوليد ثنا شعبة عن عبد الله بن قرة قال سمعت عبد الله بن مغفل يقول: رأيت رسول الله ﷺ يوم فتح مكة على ناقته وهو يقرأ سورة الفتح يرجع وقال لولا أن يجتمع الناس حولي لرجعت كما رجع. وقال محمد بن إسحاق: حدثني عبد الله بن أبى بكر أن رسول الله ﷺ لما انتهى إلى ذي طوى وقف على راحلته معتجرا بشقة برد حبرة حمراء، وأن رسول الله ﷺ ليضع رأسه تواضعا لله حين رأى ما أكرمه الله به من الفتح حتى أن عثنونه ليكاد يمس واسطة الرحل. وقال الحافظ البيهقي أنبأ أبو عبد الله الحافظ أنبا دعلج بن احمد ثنا احمد بن على الأبار ثنا عبد الله بن أبى بكر المقدسي ثنا جعفر بن سليمان عن ثابت عن أنس قال: دخل رسول الله ﷺ مكة يوم الفتح وذقنه على راحلته متخشعا. وقال أنبأ أبو عبد الله الحافظ ثنا أبو بكر بن بالويه ثنا أحمد بن صاعد ثنا إسماعيل بن أبى الحارث ثنا جعفر بن عون ثنا إسماعيل بن أبى خالد عن قيس عن ابن مسعود أن رجلا كلم رسول الله ﷺ يوم الفتح فأخذته الرعدة، فقال «هون عليك فإنما أنا ابن امرأة من قريش تأكل القديد» قال وهكذا رواه محمد بن سليمان بن فارس وأحمد بن يحيى ابن زهير عن إسماعيل بن أبى الحارث موصولا. ثم رواه عن أبى زكريا المزكي عن أبى عبد الله محمد ابن يعقوب عن محمد بن عبد الوهاب عن جعفر بن عون عن إسماعيل بن قيس مرسلا وهو المحفوظ'
+    text:
+      fr: 'Al-Bukhārī dit, avec sa chaîne, de ʿAbd Allāh ibn Mughaffal : je vis le Messager d''Allah ﷺ, le jour de la conquête de La Mecque, sur sa chamelle, récitant la sourate de la Conquête en modulant sa voix. Et il dit : si je ne craignais que les gens ne s''assemblent autour de moi, je modulerais comme il a modulé. Muḥammad ibn Isḥāq dit, de ʿAbd Allāh ibn Abī Bakr, sans citer le Compagnon : quand le Messager d''Allah ﷺ parvint à Dhū Ṭuwā, il s''arrêta sur sa monture, la tête enveloppée d''un pan d''étoffe rayée rouge du Yémen. Et le Messager d''Allah ﷺ baissait la tête par humilité envers Allah, en voyant la conquête dont Allah l''avait honoré, au point que la barbe de son menton touchait presque le devant de la selle. Le ḥāfiẓ al-Bayhaqī dit, avec sa chaîne, d''Anas : le Messager d''Allah ﷺ entra à La Mecque, le jour de la Conquête, le menton sur sa monture, en toute humilité.
+
+
+        Il dit, avec sa chaîne, d''Ibn Masʿūd : un homme parla au Messager d''Allah ﷺ, le jour de la Conquête, et fut pris de tremblement. Il dit : « Calme-toi : je ne suis que le fils d''une femme de Quraysh qui mangeait de la viande séchée. » Il dit : d''autres l''ont rapporté ainsi, avec une chaîne continue. Puis il l''a rapporté, avec sa chaîne, de Qays, sans citer le Compagnon, et c''est la version retenue.'
+      en: 'Al-Bukhari said, with his chain, from ''Abd Allah ibn Mughaffal: I saw the Messenger of Allah ﷺ, on the day of the conquest of Mecca, on his she-camel, reciting the sura of the Conquest with a quavering voice. And he said: were it not that the people would gather around me, I would quaver as he quavered. Muhammad ibn Ishaq said, from ''Abd Allah ibn Abi Bakr, without naming the Companion: when the Messenger of Allah ﷺ reached Dhu Tuwa, he stopped on his mount, his head wrapped in a length of red striped Yemeni cloth. And the Messenger of Allah ﷺ was lowering his head in humility before Allah, on seeing the conquest with which Allah had honored him, until the beard of his chin almost touched the front of the saddle. The hafiz al-Bayhaqi said, with his chain, from Anas: the Messenger of Allah ﷺ entered Mecca, on the day of the Conquest, with his chin on his mount, in humility.
+
+
+        He said, with his chain, from Ibn Mas''ud: a man spoke to the Messenger of Allah ﷺ on the day of the Conquest and was seized with trembling. He said: "Be at ease: I am only the son of a woman of Quraysh who used to eat dried meat." He said: others reported it thus, with a continuous chain. Then he reported it, with his chain, from Qays, without naming the Companion, and that is the preserved version.'
+      id: 'Al-Bukhari berkata, dengan sanadnya, dari ''Abdullah bin Mughaffal: aku melihat Rasulullah ﷺ pada hari penaklukan Makkah di atas untanya membaca surah al-Fath dengan suara mengalun. Dan ia berkata: seandainya orang-orang tidak akan berkumpul di sekelilingku, niscaya aku mengalunkannya sebagaimana beliau mengalunkannya. Muhammad bin Ishaq berkata, dari ''Abdullah bin Abi Bakar, tanpa menyebut sahabat: ketika Rasulullah ﷺ sampai di Dzu Thuwa, beliau berhenti di atas tunggangannya, kepalanya terbalut sepotong kain bergaris merah dari Yaman. Dan Rasulullah ﷺ merendahkan kepalanya karena tawaduk kepada Allah ketika melihat penaklukan yang dengannya Allah memuliakannya, hingga janggut dagunya hampir menyentuh bagian depan pelana. Al-Hafizh al-Baihaqi berkata, dengan sanadnya, dari Anas: Rasulullah ﷺ memasuki Makkah pada hari Penaklukan dengan dagunya di atas tunggangannya, dalam kekhusyukan.
+
+
+        Ia berkata, dengan sanadnya, dari Ibnu Mas''ud: seorang laki-laki berbicara kepada Rasulullah ﷺ pada hari Penaklukan lalu gemetar. Beliau bersabda: "Tenanglah: aku hanyalah putra seorang perempuan Quraisy yang makan daging kering." Ia berkata: yang lain meriwayatkannya demikian dengan sanad bersambung. Kemudian ia meriwayatkannya, dengan sanadnya, dari Qais, tanpa menyebut sahabat, dan itulah riwayat yang terjaga.'
+  - kind: discussion
+    folded: true
+    page: 293
+    quran_refs: []
+    text_ar: وهذا التواضع في هذا الموطن عند دخوله ﷺ مكة في مثل هذا الجيش الكثيف العرمرم بخلاف ما أعتمده سفهاء بنى إسرائيل حين أمروا أن يدخلوا باب بيت المقدس وهم سجود - أي ركع - يقولون حطة فدخلوا يزحفون على أستاههم وهم يقولون حنطة في شعرة. وقال البخاري ثنا القاسم بن خارجة ثنا حفص بن ميسرة عن هشام بن عروة عن أبيه أن عائشة أخبرته أن رسول الله ﷺ دخل عام الفتح من كداء التي بأعلى مكة، تابعه أبو أسامة ووهب في كداء. حدثنا عبيد بن إسماعيل ثنا أبو أسامة عن هشام عن أبيه دخل رسول الله ﷺ عام الفتح من أعلا مكة من كداء وهو أصح إن أراد أن المرسل أصح من المسند المتقدم انتظم الكلام والا فكداء بالمدهى المذكورة في الروايتين وهي في أعلا مكة وكدي مقصور في أسفل مكة وهذا هو المشهور والأنسب وقد تقدم أنه عليه السلام بعث خالد بن الوليد من أعلا مكة ودخل هو عليه السلام من أسفلها من كدي وهو في صحيح البخاري والله أعلم. وقد
+    text:
+      fr: 'Cette humilité, en ce lieu, quand il entra ﷺ à La Mecque avec une armée si dense et si immense, est à l''opposé de ce que firent les insensés des Banū Isrāʾīl quand il leur fut ordonné d''entrer par la porte de Jérusalem prosternés, c''est-à-dire inclinés, en disant : rémission. Ils entrèrent en se traînant sur leur derrière et en disant : du blé dans un poil.
+
+
+        Al-Bukhārī dit, avec sa chaîne, de ʿĀʾisha : le Messager d''Allah ﷺ entra, l''année de la Conquête, par Kadāʾ, qui est en haut de La Mecque. Abū Usāma et Wahb l''ont suivi pour Kadāʾ. Puis, avec sa chaîne, de Hishām, de son père, sans citer le Compagnon : le Messager d''Allah ﷺ entra, l''année de la Conquête, par le haut de La Mecque, par Kadāʾ ; et c''est plus authentique. S''il veut dire que la version sans Compagnon est plus authentique que la version à chaîne complète qui précède, le propos se tient. Sinon, Kadāʾ, avec la voyelle longue [le texte porte « bi-l-mudhā », lire : bi-l-madd], est celle que mentionnent les deux versions, et elle est en haut de La Mecque ; Kudā, avec la finale courte, est en bas de La Mecque. C''est ce qui est connu et le plus approprié. On a vu qu''il envoya, sur lui la paix, Khālid ibn al-Walīd par le haut de La Mecque et qu''il entra lui-même, sur lui la paix, par le bas, par Kudā ; et cela est dans le Ṣaḥīḥ d''al-Bukhārī. Et Allah sait mieux.'
+      en: 'This humility in this place, as he entered ﷺ Mecca with so dense and vast an army, is the opposite of what the fools of the Banu Isra''il did when they were ordered to enter the gate of Jerusalem prostrate, that is, bowing, saying: remission. They entered crawling on their backsides, saying: wheat in a hair.
+
+
+        Al-Bukhari said, with his chain, from ''A''isha: the Messenger of Allah ﷺ entered, in the year of the Conquest, by Kada'', which is in the upper part of Mecca. Abu Usama and Wahb followed him as to Kada''. Then, with his chain, from Hisham, from his father, without naming the Companion: the Messenger of Allah ﷺ entered, in the year of the Conquest, by the upper part of Mecca, by Kada''; and that is more authentic. If he means that the version without a Companion is more authentic than the preceding one with a full chain, the statement holds together. Otherwise, Kada'', with the long vowel [the text has "bi-l-mudha", read: bi-l-madd], is the one mentioned in the two versions, and it is in the upper part of Mecca; Kuda, with the short ending, is in the lower part of Mecca. That is what is well known and most fitting. It has gone before that he, peace be upon him, sent Khalid ibn al-Walid by the upper part of Mecca and that he himself, peace be upon him, entered by the lower part, by Kuda; and that is in the Sahih of al-Bukhari. And Allah knows best.'
+      id: 'Ketawadukan ini di tempat ini, ketika beliau ﷺ memasuki Makkah dengan pasukan yang begitu padat dan besar, berlawanan dengan apa yang dilakukan orang-orang bodoh Bani Israil ketika mereka diperintahkan memasuki pintu Baitul Maqdis dalam keadaan sujud, yaitu rukuk, sambil mengucapkan: ampunan. Mereka masuk dengan merangkak di atas pantat mereka sambil mengucapkan: gandum dalam sehelai rambut.
+
+
+        Al-Bukhari berkata, dengan sanadnya, dari ''Aisyah: Rasulullah ﷺ masuk pada tahun Penaklukan dari Kada'', yang ada di bagian atas Makkah. Abu Usamah dan Wahb mengikutinya tentang Kada''. Kemudian, dengan sanadnya, dari Hisyam, dari ayahnya, tanpa menyebut sahabat: Rasulullah ﷺ masuk pada tahun Penaklukan dari bagian atas Makkah, dari Kada''; dan itu lebih sahih. Jika yang ia maksud adalah bahwa riwayat tanpa sahabat lebih sahih daripada riwayat bersanad lengkap yang terdahulu, ucapan itu runtut. Jika tidak, Kada'' dengan vokal panjang [teks memuat "bil-mudha", baca: bil-madd] adalah yang disebutkan dalam kedua riwayat, dan ia ada di bagian atas Makkah; Kuda dengan akhiran pendek ada di bagian bawah Makkah. Itulah yang masyhur dan paling sesuai. Telah lalu bahwa beliau, semoga salam atasnya, mengirim Khalid bin al-Walid dari bagian atas Makkah dan beliau sendiri, semoga salam atasnya, masuk dari bagian bawahnya, dari Kuda; dan itu ada dalam Shahih al-Bukhari. Dan Allah lebih mengetahui.'
+  - kind: text
+    folded: false
+    page: 294
+    quran_refs: []
+    text_ar: 'قال البيهقي أنبا أبو الحسين بن عبدان أنبا أحمد بن عبيد الصفار ثنا عبد الله بن إبراهيم بن المنذر الحزامي ثنا معن ثنا عبد الله بن عمر بن حفص عن نافع عن ابن عمر قال: لما دخل رسول الله ﷺ عام الفتح وأتى النساء يلطمن وجوه الخيل فتبسم إلى أبى بكر وقال: «يا أبا بكر كيف قال حسان؟» فأنشده أبو بكر رضي الله عنه: عدمت بنيتي إن لم تزوها / تثير النقع من كنفى كداء ينازعن الأعنة مسرجات / يلطمهن بالخمر النساء فقال رسول الله ﷺ «ادخلوها من حيث قال حسان».'
+    text:
+      fr: 'Al-Bayhaqī dit, avec sa chaîne, d''Ibn ʿUmar : quand le Messager d''Allah ﷺ entra, l''année de la Conquête, il vit les femmes qui frappaient les chevaux au visage. Il sourit à Abū Bakr et dit : « Ô Abū Bakr, comment a dit Ḥassān ? » Abū Bakr, qu''Allah l''agrée, lui récita :
+
+
+        Que je perde ma petite fille, si vous ne les voyez [le texte porte « tazūhā », lire : tarawhā] / soulever la poussière des deux flancs de Kadāʾ,
+
+
+        tirant sur les rênes, sellées, / tandis que les femmes les frappent de leurs voiles.
+
+
+        Le Messager d''Allah ﷺ dit : « Faites-les entrer par où l''a dit Ḥassān. »'
+      en: 'Al-Bayhaqi said, with his chain, from Ibn ''Umar: when the Messenger of Allah ﷺ entered, in the year of the Conquest, he saw the women striking the horses in the face. He smiled at Abu Bakr and said: "O Abu Bakr, how did Hassan say it?" Abu Bakr, may Allah be pleased with him, recited to him:
+
+
+        May I lose my little daughter if you do not see them [the text has "tazuha", read: tarawha] / raising the dust from the two sides of Kada'',
+
+
+        pulling at the reins, saddled, / while the women strike them with their veils.
+
+
+        The Messenger of Allah ﷺ said: "Bring them in from where Hassan said."'
+      id: 'Al-Baihaqi berkata, dengan sanadnya, dari Ibnu ''Umar: ketika Rasulullah ﷺ masuk pada tahun Penaklukan, beliau melihat para perempuan memukul wajah kuda-kuda. Beliau tersenyum kepada Abu Bakar dan bersabda: "Wahai Abu Bakar, bagaimana kata Hassan?" Abu Bakar, semoga Allah meridainya, melantunkan kepadanya:
+
+
+        Semoga aku kehilangan putri kecilku jika kalian tidak melihatnya [teks memuat "tazuha", baca: tarauha] / menerbangkan debu dari kedua sisi Kada'',
+
+
+        menarik tali kekang, berpelana, / sementara para perempuan memukulnya dengan kerudung.
+
+
+        Rasulullah ﷺ bersabda: "Masukkanlah ia dari tempat yang dikatakan Hassan."'
+  quiz:
+  - block: 3
+    question:
+      ar: لم كان رسول الله ﷺ يضع رأسه حتى كاد عثنونه يمس الرحل؟
+      fr: Pourquoi le Messager d'Allah ﷺ baissait-il la tête jusqu'à toucher presque la selle ?
+      en: Why did the Messenger of Allah ﷺ lower his head until it almost touched the saddle?
+      id: Mengapa Rasulullah ﷺ menundukkan kepala hingga hampir menyentuh pelana?
+    options:
+      ar:
+      - تواضعا لله على ما أكرمه به من الفتح
+      - من شدة التعب
+      - ليتقي السهام
+      - ليقرأ كتابا
+      fr:
+      - Par humilité envers Allah qui lui accordait la conquête
+      - Par grande fatigue
+      - Pour éviter les flèches
+      - Pour lire une lettre
+      en:
+      - In humility before Allah for the conquest
+      - From great fatigue
+      - To avoid the arrows
+      - To read a letter
+      id:
+      - Karena tawaduk kepada Allah atas penaklukan
+      - Karena sangat lelah
+      - Untuk menghindari panah
+      - Untuk membaca surat
+  - block: 3
+    question:
+      ar: ماذا قال ﷺ للرجل الذي أخذته الرعدة؟
+      fr: Que dit-il ﷺ à l'homme pris de tremblement ?
+      en: What did he ﷺ say to the man seized with trembling?
+      id: Apa sabda beliau ﷺ kepada orang yang gemetar?
+    options:
+      ar:
+      - إنما أنا ابن امرأة من قريش تأكل القديد
+      - قم فأنت آمن من السيف
+      - لا تكلمني اليوم
+      - اجلس مع أصحابي
+      fr:
+      - Je ne suis que le fils d'une femme de Quraysh qui mangeait de la viande séchée
+      - Lève-toi, le sabre t'épargne
+      - Ne me parle pas aujourd'hui
+      - Assieds-toi avec mes compagnons
+      en:
+      - I am only the son of a woman of Quraysh who used to eat dried meat
+      - Get up, the sword spares you
+      - Do not speak to me today
+      - Sit with my companions
+      id:
+      - Aku hanyalah putra seorang perempuan Quraisy yang makan daging kering
+      - Bangunlah, engkau aman dari pedang
+      - Jangan bicara denganku hari ini
+      - Duduklah bersama sahabatku
+  - block: 5
+    question:
+      ar: قول من ذكره النبي ﷺ حين رأى النساء يلطمن الخيل؟
+      fr: De qui le Prophète ﷺ rappela-t-il les vers en voyant les femmes frapper les chevaux ?
+      en: Whose verses did the Prophet ﷺ recall on seeing the women strike the horses?
+      id: Syair siapa yang diingat Nabi ﷺ ketika melihat para perempuan memukul kuda?
+    options:
+      ar:
+      - حسان
+      - كعب بن مالك
+      - عبد الله بن رواحة
+      - أبي سفيان بن الحارث
+      fr:
+      - Ḥassān
+      - Kaʿb ibn Mālik
+      - ʿAbd Allāh ibn Rawāḥa
+      - Abū Sufyān ibn al-Ḥārith
+      en:
+      - Hassan
+      - Ka'b ibn Malik
+      - '''Abd Allah ibn Rawaha'
+      - Abu Sufyan ibn al-Harith
+      id:
+      - Hassan
+      - Ka'b bin Malik
+      - '''Abdullah bin Rawahah'
+      - Abu Sufyan bin al-Harits
+- id: entree.02
+  title:
+    ar: إسلام أبي قحافة
+    fr: Le vieux père d'Abū Bakr
+    en: Abu Bakr's old father
+    id: Ayah tua Abu Bakar
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 294
+    quran_refs: []
+    text_ar: 'وقال محمد بن إسحاق: حدثني يحيى ابن عباد بن عبد الله بن الزبير عن أبيه عن جدته أسماء بنت أبى بكر قالت: لما وقف رسول الله ﷺ بذي طوى قال أبو قحافة لابنة له من أصغر ولده أي بنية أظهر بى على أبى قبيس، قالت وقد كف بصره، قالت فأشرفت به عليه فقال أي بنية ماذا ترين؟ قالت أرى سوادا مجتمعا قال تلك الخيل، قالت وأرى رجلا يسعى بين يدي ذلك السواد مقبلا ومدبرا، قال أي بنية ذلك الوازع - يعنى الّذي يأمر الخيل ويتقدم اليها - ثم قالت قد والله انتشر السواد، فقال قد والله إذن دفعت الخيل فاسرعى بى الى بيتي فانحطت به وتلقاه الخيل قبل أن يصل الى بيته، قالت وفي عنق الجارية طوق من ورق فيلقاها رجل فيقتطعه من عنقها قالت فلما دخل رسول الله ﷺ مكة ودخل المسجد أتى أبو بكر بابيه يقوده فلما رآه رسول الله ﷺ قال «هلا تركت الشيخ في بيته حتى أكون أنا آتيه فيه؟» قال أبو بكر يا رسول الله هو أحق أن يمشى إليك من أن تمشى أنت اليه. فأجلسه بين يديه ثم مسح صدره ثم قال أسلم فأسلم، قالت ودخل به أبو بكر وكان رأسه كالثغامة بياضا فقال رسول الله ﷺ «غيروا هذا من شعره» ثم قام أبو بكر فاخذ بيد أخته وقال: أنشد الله والإسلام طوق أختى؟ فلم يجبه أحد قال فقال أي أخية احتسبي طوقك فو الله إن الأمانة في الناس اليوم القليل.'
+    text:
+      fr: 'Muḥammad ibn Isḥāq dit, avec sa chaîne, d''Asmāʾ bint Abī Bakr : quand le Messager d''Allah ﷺ s''arrêta à Dhū Ṭuwā, Abū Quḥāfa dit à l''une de ses filles, la plus jeune de ses enfants : « Ma fille, monte avec moi sur Abū Qubays. » Elle dit : et il avait perdu la vue. Elle dit : je montai avec lui, et il dit : « Ma fille, que vois-tu ? » Elle dit : « Je vois une masse noire rassemblée. » Il dit : « Ce sont les cavaliers. » Elle dit : « Et je vois un homme qui court devant cette masse, allant et venant. » Il dit : « Ma fille, c''est celui qui ordonne », c''est-à-dire celui qui commande aux cavaliers et s''avance vers eux. Puis elle dit : « Par Allah, la masse s''est déployée. » Il dit : « Alors, par Allah, les cavaliers sont lancés. Ramène-moi vite à ma maison. » Elle redescendit avec lui, et les cavaliers le rencontrèrent avant qu''il n''arrivât à sa maison. Elle dit : la jeune fille avait au cou un collier d''argent ; un homme la rencontra et le lui arracha du cou.
+
+
+        Elle dit : quand le Messager d''Allah ﷺ entra à La Mecque et entra dans la mosquée, Abū Bakr amena son père en le conduisant. Quand le Messager d''Allah ﷺ le vit, il dit : « Que n''as-tu laissé le vieil homme dans sa maison, pour que ce soit moi qui aille l''y voir ? » Abū Bakr dit : « Ô Messager d''Allah, il lui revient plus de marcher vers toi qu''à toi de marcher vers lui. » Il le fit asseoir devant lui, puis lui passa la main sur la poitrine et dit : « Embrasse l''islam. » Et il embrassa l''islam. Elle dit : quand Abū Bakr entra avec lui, sa tête était blanche comme la fleur de thaghām. Le Messager d''Allah ﷺ dit : « Changez cela de ses cheveux. » Puis Abū Bakr se leva, prit sa sœur par la main et dit : « Je demande, au nom d''Allah et de l''islam, le collier de ma sœur. » Personne ne lui répondit. Il dit : il dit : « Ma petite sœur, espère la récompense d''Allah pour ton collier : par Allah, l''honnêteté est rare parmi les gens, aujourd''hui. »'
+      en: 'Muhammad ibn Ishaq said, with his chain, from Asma'' bint Abi Bakr: when the Messenger of Allah ﷺ stopped at Dhu Tuwa, Abu Quhafa said to a daughter of his, the youngest of his children: "My daughter, climb with me up Abu Qubays." She said: and he had lost his sight. She said: she climbed it with him, and he said: "My daughter, what do you see?" She said: "I see a black mass gathered." He said: "Those are the horsemen." She said: "And I see a man running before that mass, coming and going." He said: "My daughter, that is the one who gives the orders", meaning the one who commands the horsemen and goes forward to them. Then she said: "By Allah, the mass has spread out." He said: "Then, by Allah, the horsemen have been sent forth. Take me quickly to my house." She came down with him, and the horsemen met him before he reached his house. She said: on the girl''s neck was a collar of silver; a man met her and tore it from her neck.
+
+
+        She said: when the Messenger of Allah ﷺ entered Mecca and entered the mosque, Abu Bakr brought his father, leading him. When the Messenger of Allah ﷺ saw him, he said: "Why did you not leave the old man in his house, so that it would be I who went to him there?" Abu Bakr said: "O Messenger of Allah, it is more fitting that he walk to you than that you walk to him." He sat him down before him, then passed his hand over his chest and said: "Embrace Islam." And he embraced Islam. She said: when Abu Bakr came in with him, his head was as white as the thagham flower. The Messenger of Allah ﷺ said: "Change this in his hair." Then Abu Bakr stood up, took his sister by the hand and said: "I ask, by Allah and by Islam, for my sister''s collar." No one answered him. He said: he said: "My little sister, hope for the reward of Allah for your collar: by Allah, honesty among the people is rare today."'
+      id: 'Muhammad bin Ishaq berkata, dengan sanadnya, dari Asma'' binti Abi Bakar: ketika Rasulullah ﷺ berhenti di Dzu Thuwa, Abu Quhafah berkata kepada seorang putrinya, anaknya yang paling kecil: "Putriku, naiklah bersamaku ke Abu Qubais." Ia berkata: dan penglihatannya telah hilang. Ia berkata: ia naik bersamanya, dan Abu Quhafah berkata: "Putriku, apa yang engkau lihat?" Ia berkata: "Aku melihat kerumunan hitam berkumpul." Ia berkata: "Itulah pasukan berkuda." Ia berkata: "Dan aku melihat seorang laki-laki berlari di depan kerumunan itu, maju dan mundur." Ia berkata: "Putriku, itulah pengaturnya", maksudnya yang memerintah pasukan berkuda dan maju kepada mereka. Kemudian ia berkata: "Demi Allah, kerumunan itu telah menyebar." Ia berkata: "Kalau begitu, demi Allah, pasukan berkuda telah dilepas. Bawalah aku segera ke rumahku." Ia turun bersamanya, dan pasukan berkuda bertemu dengannya sebelum ia sampai di rumahnya. Ia berkata: di leher gadis itu ada kalung perak; seorang laki-laki bertemu dengannya dan merenggutnya dari lehernya.
+
+
+        Ia berkata: ketika Rasulullah ﷺ memasuki Makkah dan memasuki masjid, Abu Bakar membawa ayahnya sambil menuntunnya. Ketika Rasulullah ﷺ melihatnya, beliau bersabda: "Mengapa tidak engkau biarkan orang tua itu di rumahnya, sehingga akulah yang mendatanginya di sana?" Abu Bakar berkata: "Wahai Rasulullah, ia lebih pantas berjalan kepadamu daripada engkau berjalan kepadanya." Beliau mendudukkannya di hadapannya, kemudian mengusap dadanya dan bersabda: "Masuklah Islam." Maka ia masuk Islam. Ia berkata: ketika Abu Bakar masuk bersamanya, kepalanya putih seperti bunga tsagham. Rasulullah ﷺ bersabda: "Ubahlah ini dari rambutnya." Kemudian Abu Bakar berdiri, memegang tangan saudarinya dan berkata: "Aku meminta, demi Allah dan Islam, kalung saudariku." Tidak seorang pun menjawabnya. Ia berkata: ia berkata: "Adikku, harapkanlah pahala Allah untuk kalungmu: demi Allah, amanah di tengah manusia hari ini sungguh sedikit."'
+  - kind: discussion
+    folded: true
+    page: 294
+    quran_refs: []
+    text_ar: يعنى به الصديق ذلك اليوم على التعيين لان الجيش فيه كثرة ولا يكاد أحد يلوى على أحد مع انتشار الناس ولعل الّذي أخذه تأول أنه من حربي والله اعلم.
+    text:
+      fr: Aṣ-Ṣiddīq veut dire ce jour-là précisément, car l'armée était nombreuse et presque personne ne se retournait vers personne, les gens étant dispersés. Et peut-être celui qui l'avait pris l'avait-il interprété comme venant d'un ennemi en guerre. Et Allah sait mieux.
+      en: As-Siddiq means that day specifically, for the army was numerous and hardly anyone turned back for anyone, the people being scattered. And perhaps the one who had taken it had interpreted it as coming from an enemy at war. And Allah knows best.
+      id: Yang dimaksud ash-Shiddiq adalah hari itu secara khusus, karena pasukan berjumlah banyak dan hampir tidak ada yang menoleh kepada siapa pun, sedangkan orang-orang tersebar. Dan barangkali orang yang mengambilnya menafsirkan bahwa itu dari musuh yang berperang. Dan Allah lebih mengetahui.
+  - kind: text
+    folded: false
+    page: 294
+    quran_refs: []
+    text_ar: وقال الحافظ البيهقي أنبأ عبد الله الحافظ أنبأ أبو العباس الأصم أنبأ بحر بن نصرانبا ابن وهب أخبرني ابن جريج عن أبى الزبير عن جابر أن عمر بن الخطاب أخذ بيد أبى قحافة فأتى به النبي ﷺ، فلما وقف به على رسول الله ﷺ قال «غيروه ولا تقربوه سوادا» قال ابن وهب وأخبرنى عمر بن محمد عن زيد بن أسلم أن رسول الله ﷺ هنأ أبا بكر بإسلام أبيه
+    text:
+      fr: 'Le ḥāfiẓ al-Bayhaqī dit, avec sa chaîne, de Jābir : ʿUmar ibn al-Khaṭṭāb prit Abū Quḥāfa par la main et l''amena au Prophète ﷺ. Quand il fut devant le Messager d''Allah ﷺ, il dit : « Changez-la, mais n''en approchez pas de noir. » Ibn Wahb dit, de ʿUmar ibn Muḥammad, de Zayd ibn Aslam, sans citer le Compagnon : le Messager d''Allah ﷺ félicita Abū Bakr de l''islam de son père.'
+      en: 'The hafiz al-Bayhaqi said, with his chain, from Jabir: ''Umar ibn al-Khattab took Abu Quhafa by the hand and brought him to the Prophet ﷺ. When he stood with him before the Messenger of Allah ﷺ, he said: "Change it, but do not bring black near it." Ibn Wahb said, from ''Umar ibn Muhammad, from Zayd ibn Aslam, without naming the Companion: the Messenger of Allah ﷺ congratulated Abu Bakr on the Islam of his father.'
+      id: 'Al-Hafizh al-Baihaqi berkata, dengan sanadnya, dari Jabir: ''Umar bin al-Khaththab memegang tangan Abu Quhafah dan membawanya kepada Nabi ﷺ. Ketika ia berhenti bersamanya di hadapan Rasulullah ﷺ, beliau bersabda: "Ubahlah ia, dan janganlah kalian mendekatkan warna hitam kepadanya." Ibnu Wahb berkata, dari ''Umar bin Muhammad, dari Zaid bin Aslam, tanpa menyebut sahabat: Rasulullah ﷺ mengucapkan selamat kepada Abu Bakar atas keislaman ayahnya.'
+  quiz:
+  - block: 0
+    question:
+      ar: لم صعدت ابنة أبي قحافة معه الجبل؟
+      fr: Pourquoi Abū Quḥāfa monta-t-il avec sa fille sur la montagne ?
+      en: Why did Abu Quhafa climb the mountain with his daughter?
+      id: Mengapa Abu Quhafah naik gunung bersama putrinya?
+    options:
+      ar:
+      - لتصف له ما ترى وقد كف بصره
+      - ليرعيا الغنم
+      - ليختبئا في غار
+      - ليجمعا الحطب
+      fr:
+      - Pour qu'elle lui décrive ce qu'elle voit, car il était aveugle
+      - Pour garder les moutons
+      - Pour se cacher dans une grotte
+      - Pour ramasser du bois
+      en:
+      - So that she would describe what she saw, for he was blind
+      - To herd the sheep
+      - To hide in a cave
+      - To gather wood
+      id:
+      - Agar ia menceritakan apa yang dilihatnya, karena ayahnya buta
+      - Untuk menggembala kambing
+      - Untuk bersembunyi di gua
+      - Untuk mengumpulkan kayu
+  - block: 0
+    question:
+      ar: ماذا قال رسول الله ﷺ لأبي بكر حين جاء بأبيه؟
+      fr: Que dit le Messager d'Allah ﷺ quand Abū Bakr amena son père ?
+      en: What did the Messenger of Allah ﷺ say when Abu Bakr brought his father?
+      id: Apa sabda Rasulullah ﷺ ketika Abu Bakar membawa ayahnya?
+    options:
+      ar:
+      - هلا تركت الشيخ في بيته حتى آتيه
+      - لم تأخرت به؟
+      - أين كان يوم بدر؟
+      - ليرجع إلى داره
+      fr:
+      - Que n'as-tu laissé le vieil homme chez lui, que j'aille le voir ?
+      - Pourquoi viens-tu si tard ?
+      - Où était-il le jour de Badr ?
+      - Qu'il rentre chez lui
+      en:
+      - Why did you not leave the old man at home for me to go to him?
+      - Why have you come so late?
+      - Where was he on the day of Badr?
+      - Let him go home
+      id:
+      - Mengapa tidak engkau biarkan orang tua itu di rumahnya agar aku mendatanginya?
+      - Mengapa engkau terlambat?
+      - Di mana ia pada hari Badar?
+      - Biarlah ia pulang
+  - block: 2
+    question:
+      ar: بم هنأ رسول الله ﷺ أبا بكر؟
+      fr: De quoi le Messager d'Allah ﷺ félicita-t-il Abū Bakr ?
+      en: On what did the Messenger of Allah ﷺ congratulate Abu Bakr?
+      id: Atas apa Rasulullah ﷺ mengucapkan selamat kepada Abu Bakar?
+    options:
+      ar:
+      - بإسلام أبيه
+      - بعودة الطوق
+      - بولد جديد
+      - بقيادة الجيش
+      fr:
+      - De l'islam de son père
+      - Du retour du collier
+      - D'un nouveau-né
+      - Du commandement de l'armée
+      en:
+      - On his father's Islam
+      - On the return of the collar
+      - On a newborn
+      - On commanding the army
+      id:
+      - Atas keislaman ayahnya
+      - Atas kembalinya kalung
+      - Atas kelahiran anak
+      - Atas kepemimpinan pasukan
+- id: entree.03
+  title:
+    ar: راية سعد بن عبادة
+    fr: L'étendard retiré à Saʿd
+    en: The banner taken from Sa'd
+    id: Panji yang diambil dari Sa'd
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 294
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: فحدثني عبد الله بن أبى نجيح أن رسول الله ﷺ حين فرق جيشه من ذي طوى أمر الزبير بن العوام أن يدخل في بعض الناس من كداء، وكان الزبير على المجنبة اليسرى، وأمر سعد بن عبادة أن يدخل في بعض الناس من كدي، قال ابن إسحاق [من المهاجرين]: فزعم بعض أهل العلم أن سعدا حين وجه داخلا قال: اليوم يوم الملحمة، اليوم تستحل الحرمة فسمعها رجل. قال ابن هشام يقال إنه عمر بن الخطاب، فقال يا رسول الله أتسمع ما يقول سعد بن عبادة؟ ما نأمن أن يكون له في قريش صولة فقال رسول الله ﷺ لعلىّ «أدركه فخذ الراية منه فكن أنت تدخل بها». قلت: وذكر غير محمد بن إسحاق أن رسول الله ﷺ لما شكى اليه أبو سفيان قول سعد بن عبادة حين مر به، وقال يأبا سفيان اليوم يوم الملحمة، اليوم تستحل الحرمة - يعنى الكعبة - فقال النبي ﷺ «بل هذا يوم تعظم فيه الكعبة» وأمر بالراية - راية الأنصار - أن تؤخذ من سعد بن عبادة كالتأديب له، ويقال إنها دفعت الى ابنه قيس بن سعد. وقال موسى بن عقبة عن الزهري دفعها الى الزبير بن العوام فالله اعلم.'
+    text:
+      fr: 'Ibn Isḥāq dit, de ʿAbd Allāh ibn Abī Najīḥ, sans citer le Compagnon : quand le Messager d''Allah ﷺ répartit son armée depuis Dhū Ṭuwā, il ordonna à az-Zubayr ibn al-ʿAwwām d''entrer avec une partie des gens par Kadāʾ ; az-Zubayr était à la tête de l''aile gauche. Et il ordonna à Saʿd ibn ʿUbāda d''entrer avec une partie des gens par Kudā.
+
+
+        Ibn Isḥāq dit [des Émigrés] : certains des gens de science ont prétendu que Saʿd, quand il fut envoyé pour entrer, dit : « Aujourd''hui est le jour du carnage ; aujourd''hui l''interdit est levé. » Un homme l''entendit. Ibn Hishām dit : on dit que c''est ʿUmar ibn al-Khaṭṭāb. Il dit : « Ô Messager d''Allah, entends-tu ce que dit Saʿd ibn ʿUbāda ? Nous ne sommes pas sûrs qu''il ne fasse pas un assaut contre Quraysh. » Le Messager d''Allah ﷺ dit à ʿAlī : « Rejoins-le, prends-lui l''étendard, et que ce soit toi qui entres avec. »
+
+
+        Je dis : d''autres que Muḥammad ibn Isḥāq ont mentionné que, lorsque Abū Sufyān se plaignit au Messager d''Allah ﷺ de la parole de Saʿd ibn ʿUbāda, qui était passé devant lui et avait dit : « Ô Abū Sufyān, aujourd''hui est le jour du carnage ; aujourd''hui l''interdit est levé », c''est-à-dire la Kaaba, le Prophète ﷺ dit : « C''est plutôt un jour où la Kaaba est magnifiée. » Et il ordonna que l''étendard, l''étendard des Anṣār, fût pris à Saʿd ibn ʿUbāda, comme pour le corriger. On dit qu''il fut remis à son fils Qays ibn Saʿd. Mūsā ibn ʿUqba dit, d''az-Zuhrī : il le remit à az-Zubayr ibn al-ʿAwwām. Et Allah sait mieux.'
+      en: 'Ibn Ishaq said, from ''Abd Allah ibn Abi Najih, without naming the Companion: when the Messenger of Allah ﷺ divided his army from Dhu Tuwa, he ordered az-Zubayr ibn al-''Awwam to enter with some of the people by Kada''; az-Zubayr was in command of the left wing. And he ordered Sa''d ibn ''Ubada to enter with some of the people by Kuda.
+
+
+        Ibn Ishaq said [of the Emigrants]: some of the people of knowledge claimed that Sa''d, when he was sent to enter, said: "Today is the day of slaughter; today what is sacred is made lawful." A man heard it. Ibn Hisham said: it is said that it was ''Umar ibn al-Khattab. He said: "O Messenger of Allah, do you hear what Sa''d ibn ''Ubada says? We do not feel sure that he will not make an assault on Quraysh." The Messenger of Allah ﷺ said to ''Ali: "Catch up with him, take the banner from him, and let it be you who enters with it."
+
+
+        I say: others than Muhammad ibn Ishaq mentioned that when Abu Sufyan complained to the Messenger of Allah ﷺ of the words of Sa''d ibn ''Ubada, who had passed by him and said: "O Abu Sufyan, today is the day of slaughter; today what is sacred is made lawful", meaning the Kaaba, the Prophet ﷺ said: "Rather this is a day on which the Kaaba is magnified." And he ordered that the banner, the banner of the Ansar, be taken from Sa''d ibn ''Ubada, as if to discipline him. It is said that it was handed to his son Qays ibn Sa''d. Musa ibn ''Uqba said, from az-Zuhri: he handed it to az-Zubayr ibn al-''Awwam. And Allah knows best.'
+      id: 'Ibnu Ishaq berkata, dari ''Abdullah bin Abi Najih, tanpa menyebut sahabat: ketika Rasulullah ﷺ membagi pasukannya dari Dzu Thuwa, beliau memerintahkan az-Zubair bin al-''Awwam masuk bersama sebagian orang dari Kada''; az-Zubair memimpin sayap kiri. Dan beliau memerintahkan Sa''d bin ''Ubadah masuk bersama sebagian orang dari Kuda.
+
+
+        Ibnu Ishaq berkata [dari kaum Muhajirin]: sebagian ahli ilmu menyatakan bahwa Sa''d, ketika diutus untuk masuk, berkata: "Hari ini hari pembantaian; hari ini yang haram dihalalkan." Seorang laki-laki mendengarnya. Ibnu Hisyam berkata: dikatakan bahwa ia ''Umar bin al-Khaththab. Ia berkata: "Wahai Rasulullah, apakah engkau mendengar apa yang dikatakan Sa''d bin ''Ubadah? Kami tidak merasa aman bahwa ia akan menyerang Quraisy." Rasulullah ﷺ bersabda kepada ''Ali: "Susullah ia, ambillah panji darinya, dan jadilah engkau yang masuk dengannya."
+
+
+        Aku berkata: selain Muhammad bin Ishaq menyebutkan bahwa ketika Abu Sufyan mengadukan kepada Rasulullah ﷺ ucapan Sa''d bin ''Ubadah yang melewatinya dan berkata: "Wahai Abu Sufyan, hari ini hari pembantaian; hari ini yang haram dihalalkan", maksudnya Ka''bah, Nabi ﷺ bersabda: "Bahkan ini hari Ka''bah diagungkan." Dan beliau memerintahkan agar panji itu, panji Anshar, diambil dari Sa''d bin ''Ubadah sebagai semacam pelajaran baginya. Dikatakan bahwa panji itu diserahkan kepada putranya, Qais bin Sa''d. Musa bin ''Uqbah berkata, dari az-Zuhri: beliau menyerahkannya kepada az-Zubair bin al-''Awwam. Dan Allah lebih mengetahui.'
+  - kind: variant
+    folded: true
+    page: 295
+    quran_refs: []
+    text_ar: '[وذكر الحافظ ابن عساكر في ترجمة يعقوب بن إسحاق بن دينار ثنا عبد الله بن السري الأنطاكي ثنا عبد الرحمن بن أبى الزناد. وحدثني موسى بن عقبة عن أبى الزبير عن جابر بن عبد الله قال: دفع رسول الله ﷺ الراية يوم فتح مكة الى سعد بن عبادة فجعل يهزها ويقول: اليوم يوم الملحمة يوم تستحل الحرمة. قال فشق ذلك على قريش وكبر في نفوسهم، قال فعارضت امرأة رسول الله ﷺ في مسيره وأنشأت تقول: يا نبي الهدى إليك لجاحىّ / قريش ولات حين لجاء حين ضاقت عليهم سعة الأرض / وعاداهم آله السماء [والتقت حلقتا البطان على القوم / ونودوا بالصيلم الصلعاء [حاشية: هذا البيت لم يرد في الأصل وإنما أورده السهيليّ في الروض الأنف ونسب الشعر الى ضرار بن الخطاب. ولم يورد البيتين المشار اليهما بعد هذا بمربعين. مع تحوير بعض ألفاظ منها.]] إن سعدا يريد قاصمة الظهر / بأهل الحجون والبطحاء خزرجيّ لو يستطيع من الغيظ / رمانا بالنسر والعواء [فانهينه فإنه الأسد الأسود / والليث والغ في الدماء] فلئن أقحم اللواء ونادى / يا حماة اللواء أهل اللواء لتكونن بالبطاح قريش / بقعة القاع في أكف الإماء [إنه مصلت يريد لها الرأى / صموت كالحية الصماء] قال فلما سمع رسول الله ﷺ هذا الشعر دخله رحمة لهم ورأفة بهم، وأمر بالراية فأخذت من سعد بن عبادة ودفعت إلى ابنه قيس بن سعد، قال فيروي أنه عليه الصلاة والسلام أحب أن لا يخيبها إذ رغبت اليه واستغاثت به، وأحب أن لا يغضب سعد فأخذ الراية منه فدفعها الى ابنه قال ابن إسحاق] [حاشية: ما بين المربعين المروي عن ابن عساكر لم يرد في نسخة دار الكتب المصرية.]'
+    text:
+      fr: '[Le ḥāfiẓ Ibn ʿAsākir a mentionné, avec sa chaîne, de Jābir ibn ʿAbd Allāh : le Messager d''Allah ﷺ remit l''étendard, le jour de la conquête de La Mecque, à Saʿd ibn ʿUbāda, qui se mit à le secouer en disant : « Aujourd''hui est le jour du carnage, le jour où l''interdit est levé. » Il dit : cela fut dur pour Quraysh et pesa à leurs âmes. Une femme aborda le Messager d''Allah ﷺ pendant sa marche et se mit à dire :
+
+
+        Ô Prophète de la guidée, vers toi s''est réfugié le clan / de Quraysh, quand il n''est plus temps de se réfugier,
+
+
+        quand la terre, si vaste, leur est devenue étroite / et que le Dieu du ciel leur est devenu ennemi.
+
+
+        [Les deux anneaux de la sangle se sont rejoints sur ces gens, / et l''on a crié contre eux le malheur sans pareil. [note de l''édition : ce vers n''est pas dans l''original ; c''est as-Suhaylī qui l''a cité dans ar-Rawḍ al-Unuf, et il a attribué le poème à Ḍirār ibn al-Khaṭṭāb. Il n''a pas cité les deux vers signalés ci-après entre crochets. Avec quelques mots changés.]]
+
+
+        Saʿd veut briser le dos / aux gens d''al-Ḥajūn et de la Vallée.
+
+
+        C''est un Khazrajī qui, s''il le pouvait, de rage, / nous lancerait l''Aigle et le Bouvier.
+
+
+        [Arrête-le, car c''est le lion noir, / le lion qui lape le sang.]
+
+
+        S''il pousse en avant le drapeau et crie : / « Ô défenseurs du drapeau, gens du drapeau ! »,
+
+
+        Quraysh sera, dans les vallées, / le champignon de la plaine [le texte porte « buqʿa », lire : faqʿa] aux mains des servantes.
+
+
+        [Il a dégainé contre elle, il veut l''emporter par son avis, / silencieux comme le serpent sourd.]
+
+
+        Il dit : quand le Messager d''Allah ﷺ entendit ce poème, il fut pris pour eux de miséricorde et de compassion. Il ordonna que l''étendard fût pris à Saʿd ibn ʿUbāda et remis à son fils Qays ibn Saʿd. Il dit : on rapporte qu''il aima, sur lui la prière et la paix, ne pas la décevoir, puisqu''elle l''avait supplié et lui avait demandé secours, et qu''il aima que Saʿd ne se fâchât pas ; il lui prit donc l''étendard et le remit à son fils.
+
+
+        Ibn Isḥāq dit] [note de l''édition : ce qui est entre crochets, rapporté d''Ibn ʿAsākir, n''est pas dans la copie de la Bibliothèque nationale d''Égypte.]'
+      en: '[The hafiz Ibn ''Asakir mentioned, with his chain, from Jabir ibn ''Abd Allah: the Messenger of Allah ﷺ handed the banner, on the day of the conquest of Mecca, to Sa''d ibn ''Ubada, who began to shake it and say: "Today is the day of slaughter, the day on which what is sacred is made lawful." He said: that was hard on Quraysh and weighed on their souls. A woman approached the Messenger of Allah ﷺ on his march and began to say:
+
+
+        O Prophet of guidance, to you the clan of Quraysh / has fled for refuge, when it is no longer time to seek refuge,
+
+
+        when the earth, for all its breadth, has become narrow for them / and the God of heaven has become their enemy.
+
+
+        [The two rings of the girth have met upon these people, / and matchless calamity has been cried against them. [note from the edition: this verse is not in the original; it was as-Suhayli who cited it in ar-Rawd al-Unuf, and he attributed the poem to Dirar ibn al-Khattab. He did not cite the two verses marked below between brackets. With some of its words altered.]]
+
+
+        Sa''d wants to break the back / of the people of al-Hajun and the Valley.
+
+
+        He is a Khazraji who, if he could, out of rage, / would hurl at us the Eagle and the Herdsman.
+
+
+        [Restrain him, for he is the black lion, / the lion that laps up blood.]
+
+
+        If he drives the flag forward and cries: / "O defenders of the flag, people of the flag!",
+
+
+        Quraysh will be, in the valleys, / the mushroom of the plain [the text has "buq''a", read: faq''a] in the hands of the slave girls.
+
+
+        [He has drawn his sword against them, he wants to carry his view, / silent as the deaf serpent.]
+
+
+        He said: when the Messenger of Allah ﷺ heard this poem, mercy and compassion for them came over him. He ordered that the banner be taken from Sa''d ibn ''Ubada and handed to his son Qays ibn Sa''d. He said: it is reported that he, prayer and peace be upon him, liked not to disappoint her, since she had implored him and asked him for help, and liked that Sa''d should not be angry; so he took the banner from him and handed it to his son.
+
+
+        Ibn Ishaq said] [note from the edition: what is between brackets, reported from Ibn ''Asakir, is not in the copy of the Egyptian National Library.]'
+      id: '[Al-Hafizh Ibnu ''Asakir menyebutkan, dengan sanadnya, dari Jabir bin ''Abdullah: Rasulullah ﷺ menyerahkan panji pada hari penaklukan Makkah kepada Sa''d bin ''Ubadah, lalu ia mengguncang-guncangkannya sambil berkata: "Hari ini hari pembantaian, hari yang haram dihalalkan." Ia berkata: hal itu terasa berat bagi Quraisy dan besar di dalam jiwa mereka. Seorang perempuan mencegat Rasulullah ﷺ dalam perjalanannya dan mulai berkata:
+
+
+        Wahai Nabi petunjuk, kepadamu berlindung kabilah / Quraisy, ketika tidak ada lagi waktu untuk berlindung,
+
+
+        ketika bumi yang luas menjadi sempit bagi mereka / dan Tuhan langit memusuhi mereka.
+
+
+        [Kedua cincin tali pelana telah bertemu atas kaum itu, / dan malapetaka yang tiada tara diserukan atas mereka. [catatan edisi: bait ini tidak terdapat dalam naskah asli; as-Suhaili yang mengemukakannya dalam ar-Raudh al-Unuf, dan ia menisbahkan syair itu kepada Dhirar bin al-Khaththab. Ia tidak mengemukakan dua bait yang ditandai sesudah ini dengan kurung siku. Dengan perubahan sebagian lafaznya.]]
+
+
+        Sungguh Sa''d hendak mematahkan punggung / penduduk al-Hajun dan Lembah.
+
+
+        Seorang Khazraj yang, seandainya mampu, karena murka / akan melempar kami dengan bintang Elang dan Penggembala.
+
+
+        [Cegahlah ia, karena ia singa hitam, / singa yang menjilat darah.]
+
+
+        Jika ia mendorong bendera ke depan dan berseru: / "Wahai pembela bendera, wahai pemilik bendera!",
+
+
+        niscaya Quraisy di lembah-lembah menjadi / jamur dataran [teks memuat "buq''ah", baca: faq''ah] di telapak tangan para budak perempuan.
+
+
+        [Ia telah menghunus pedang terhadapnya, menghendaki pendapatnya, / diam seperti ular yang tuli.]
+
+
+        Ia berkata: ketika Rasulullah ﷺ mendengar syair ini, beliau diliputi rahmat dan belas kasihan kepada mereka. Beliau memerintahkan agar panji itu diambil dari Sa''d bin ''Ubadah dan diserahkan kepada putranya, Qais bin Sa''d. Ia berkata: diriwayatkan bahwa beliau, semoga shalawat dan salam atasnya, ingin tidak mengecewakannya karena ia telah berharap dan meminta tolong kepadanya, dan ingin agar Sa''d tidak marah; maka beliau mengambil panji itu darinya dan menyerahkannya kepada putranya.
+
+
+        Ibnu Ishaq berkata] [catatan edisi: apa yang di antara tanda kurung siku, yang diriwayatkan dari Ibnu ''Asakir, tidak terdapat dalam naskah Perpustakaan Nasional Mesir.]'
+  quiz:
+  - block: 0
+    question:
+      ar: لم أخذت الراية من سعد بن عبادة؟
+      fr: Pourquoi l'étendard fut-il retiré à Saʿd ibn ʿUbāda ?
+      en: Why was the banner taken from Sa'd ibn 'Ubada?
+      id: Mengapa panji diambil dari Sa'd bin 'Ubadah?
+    options:
+      ar:
+      - 'لقوله: اليوم يوم الملحمة'
+      - لأنه كان جريحا
+      - لأنه ضل الطريق
+      - لأنه طلب ذلك
+      fr:
+      - 'Pour avoir dit : « Aujourd''hui est le jour du carnage »'
+      - Parce qu'il était blessé
+      - Parce qu'il s'était égaré
+      - Parce qu'il l'avait demandé
+      en:
+      - 'For having said: "Today is the day of slaughter"'
+      - Because he was wounded
+      - Because he had lost the way
+      - Because he had asked for it
+      id:
+      - 'Karena berkata: "Hari ini hari pembantaian"'
+      - Karena ia terluka
+      - Karena ia tersesat
+      - Karena ia memintanya
+  - block: 0
+    question:
+      ar: على أي مجنبة كان الزبير بن العوام؟
+      fr: Quelle aile commandait az-Zubayr ibn al-ʿAwwām ?
+      en: Which wing did az-Zubayr ibn al-'Awwam command?
+      id: Sayap mana yang dipimpin az-Zubair bin al-'Awwam?
+    options:
+      ar:
+      - اليسرى
+      - اليمنى
+      - المؤخرة
+      - القلب
+      fr:
+      - La gauche
+      - La droite
+      - L'arrière-garde
+      - Le centre
+      en:
+      - The left
+      - The right
+      - The rearguard
+      - The center
+      id:
+      - Kiri
+      - Kanan
+      - Barisan belakang
+      - Tengah
+  - block: 0
+    question:
+      ar: إلى من دفعت الراية في أحد الأقوال؟
+      fr: À qui l'étendard fut-il remis, selon l'un des avis ?
+      en: To whom was the banner handed, in one of the opinions?
+      id: Kepada siapa panji diserahkan menurut salah satu pendapat?
+    options:
+      ar:
+      - إلى ابنه قيس
+      - إلى أبي سفيان
+      - إلى بلال
+      - إلى عثمان
+      fr:
+      - À son fils Qays
+      - À Abū Sufyān
+      - À Bilāl
+      - À ʿUthmān
+      en:
+      - To his son Qays
+      - To Abu Sufyan
+      - To Bilal
+      - To 'Uthman
+      id:
+      - Kepada putranya Qais
+      - Kepada Abu Sufyan
+      - Kepada Bilal
+      - Kepada 'Utsman
+- id: entree.04
+  title:
+    ar: يوم الخندمة
+    fr: Le jour d'al-Khandama
+    en: The day of al-Khandama
+    id: Hari al-Khandamah
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 296
+    quran_refs: []
+    text_ar: 'وذكر ابن أبى نجيح في حديثه أن رسول الله ﷺ أمر خالد بن الوليد فدخل من الليط أسفل مكة في بعض الناس، وكان خالد على المجنبة اليمنى وفيها أسلم وسليم وغفار ومزينة وجهينة وقبائل من قبائل العرب، وأقبل أبو عبيدة بن الجراح بالصف من المسلمين ينصب لمكة بين يدي رسول الله ﷺ ودخل رسول الله ﷺ من أذاخر حتى نزل بأعلى مكة فضربت له هنالك قبته. وروى البخاري من حديث الزهري عن على بن الحسين عن عمرو بن عثمان عن أسامة بن زيد أنه قال زمن الفتح: يا رسول الله أين تنزل غدا؟ فقال «وهل ترك لنا عقيل من رباع» ثم قال «لا يرث الكافر المؤمن ولا المؤمن الكافر». ثم قال البخاري ثنا أبو اليمان ثنا شعيب ثنا أبو الزبير عن عبد الرحمن عن أبى هريرة عن النبي ﷺ قال «منزلنا غدا إن شاء الله إذا فتح الله، الخيف حيث تقاصموا على الكفر» وقال الامام أحمد ثنا يونس ثنا إبراهيم - يعنى ابن سعد - عن الزهري عن أبى سلمة عن أبى هريرة قال قال رسول الله ﷺ «منزلنا غدا إن شاء الله بخيف بنى كنانة حيث تقاسموا على الكفر» ورواه البخاري من حديث إبراهيم بن سعد به نحوه.'
+    text:
+      fr: 'Ibn Abī Najīḥ a mentionné dans son récit que le Messager d''Allah ﷺ donna l''ordre à Khālid ibn al-Walīd, qui entra par al-Līṭ, en bas de La Mecque, avec une partie des gens. Khālid était à la tête de l''aile droite, où étaient Aslam, Sulaym, Ghifār, Muzayna, Juhayna et des tribus parmi les tribus des Arabes. Abū ʿUbayda ibn al-Jarrāḥ s''avança avec le rang des musulmans, se dirigeant vers La Mecque devant le Messager d''Allah ﷺ. Le Messager d''Allah ﷺ entra par Adhākhir jusqu''à faire halte en haut de La Mecque, où l''on dressa sa tente.
+
+
+        Al-Bukhārī a rapporté, avec sa chaîne, d''Usāma ibn Zayd, qu''il dit au temps de la Conquête : « Ô Messager d''Allah, où feras-tu halte demain ? » Il dit : « ʿAqīl nous a-t-il laissé des demeures ? » Puis il dit : « Le mécréant n''hérite pas du croyant, ni le croyant du mécréant. » Puis al-Bukhārī dit, avec sa chaîne, d''Abū Hurayra, du Prophète ﷺ : « Notre halte, demain, si Allah le veut, quand Allah aura donné la conquête, sera al-Khayf, là où ils se jurèrent la mécréance. » L''imam Aḥmad dit, avec sa chaîne, d''Abū Hurayra : le Messager d''Allah ﷺ dit : « Notre halte, demain, si Allah le veut, sera au Khayf des Banū Kināna, là où ils se jurèrent la mécréance. » Al-Bukhārī l''a rapporté, avec sa chaîne, de façon semblable.'
+      en: 'Ibn Abi Najih mentioned in his account that the Messenger of Allah ﷺ gave the order to Khalid ibn al-Walid, who entered by al-Lit, in the lower part of Mecca, with some of the people. Khalid was in command of the right wing, in which were Aslam, Sulaym, Ghifar, Muzayna, Juhayna and tribes from among the tribes of the Arabs. Abu ''Ubayda ibn al-Jarrah advanced with the rank of the Muslims, making for Mecca before the Messenger of Allah ﷺ. The Messenger of Allah ﷺ entered by Adhakhir until he halted in the upper part of Mecca, where his tent was pitched.
+
+
+        Al-Bukhari reported, with his chain, from Usama ibn Zayd, that he said at the time of the Conquest: "O Messenger of Allah, where will you halt tomorrow?" He said: "Did ''Aqil leave us any dwellings?" Then he said: "The disbeliever does not inherit from the believer, nor the believer from the disbeliever." Then al-Bukhari said, with his chain, from Abu Hurayra, from the Prophet ﷺ: "Our halt tomorrow, if Allah wills, when Allah has given the conquest, will be al-Khayf, where they swore to one another upon disbelief." Imam Ahmad said, with his chain, from Abu Hurayra: the Messenger of Allah ﷺ said: "Our halt tomorrow, if Allah wills, will be at the Khayf of the Banu Kinana, where they swore to one another upon disbelief." Al-Bukhari reported it, with his chain, in like manner.'
+      id: 'Ibnu Abi Najih menyebutkan dalam haditsnya bahwa Rasulullah ﷺ memerintahkan Khalid bin al-Walid, lalu ia masuk dari al-Lith, bagian bawah Makkah, bersama sebagian orang. Khalid memimpin sayap kanan, yang di dalamnya ada Aslam, Sulaim, Ghifar, Muzainah, Juhainah dan suku-suku dari kabilah Arab. Abu ''Ubaidah bin al-Jarrah maju dengan barisan kaum muslimin menuju Makkah di depan Rasulullah ﷺ. Rasulullah ﷺ masuk dari Adzakhir hingga singgah di bagian atas Makkah, dan di sana kemahnya didirikan.
+
+
+        Al-Bukhari meriwayatkan, dengan sanadnya, dari Usamah bin Zaid, bahwa ia berkata pada masa Penaklukan: "Wahai Rasulullah, di mana engkau singgah besok?" Beliau bersabda: "Apakah ''Aqil menyisakan rumah-rumah bagi kami?" Kemudian beliau bersabda: "Orang kafir tidak mewarisi orang beriman, dan orang beriman tidak mewarisi orang kafir." Kemudian al-Bukhari berkata, dengan sanadnya, dari Abu Hurairah, dari Nabi ﷺ: "Persinggahan kita besok, insya Allah, jika Allah memberi penaklukan, adalah al-Khaif, tempat mereka saling bersumpah di atas kekafiran." Imam Ahmad berkata, dengan sanadnya, dari Abu Hurairah: Rasulullah ﷺ bersabda: "Persinggahan kita besok, insya Allah, di Khaif Bani Kinanah, tempat mereka saling bersumpah di atas kekafiran." Al-Bukhari meriwayatkannya, dengan sanadnya, serupa dengannya.'
+  - kind: text
+    folded: false
+    page: 296
+    quran_refs: []
+    text_ar: 'وقال ابن إسحاق: وحدثني عبد الله ابن أبى نجيح وعبد الله بن أبى بكر أن صفوان بن أمية وعكرمة بن أبى جهل وسهيل بن عمرو كانوا قد جمعوا ناسا بالخندمة ليقاتلوا، وكان حماس بن قيس بن خالد أخو بنى بكر يعد سلاحا قبل قدوم رسول الله ﷺ ويصلح منه، فقالت له امرأته لماذا تعد ما أرى؟ قال لمحمد وأصحابه، فقالت والله ما أرى يقوم لمحمد وأصحابه شيء، قال والله إني لأرجو أن أخدمك بعضهم. ثم قال: إن يقبلوا اليوم فما لي عله / هذا سلاح كامل وألّه وذو غرارين سريع السلة قال ثم شهد الخندمة مع صفوان وعكرمة وسهيل فلما لقيهم المسلمون من أصحاب خالد ناوشوهم شيئا من قتال فقتل كرز بن جابر أحد بنى محارب بن فهر وحنيش [حاشية: في الأصل حنيش وفي ابن هشام والتيمورية خنيس وقال السهيليّ إن الصواب حبيش.] بن خالد بن ربيعة بن أصرم حليف بنى منقذ وكانا في جيش خالد، فشذا عنه فسلكا غير طريقه فقتلا جميعا، وكان قتل كرز قبل حنيش [حاشية: وفي ابن هشام: أن خنيس بن خالد قتل فأخذه كرز فجعله بين رجليه ثم قاتل عنه حتى قتل.] قالا: وقتل من خيل خالد أيضا سلمة بن الميلاء الجهنيّ وأصيب من المشركين قريب من اثنى عشر أو ثلاثة عشر ثم انهزموا'
+    text:
+      fr: 'Ibn Isḥāq dit, de ʿAbd Allāh ibn Abī Najīḥ et ʿAbd Allāh ibn Abī Bakr, sans citer le Compagnon : Ṣafwān ibn Umayya, ʿIkrima ibn Abī Jahl et Suhayl ibn ʿAmr avaient rassemblé des gens à al-Khandama pour combattre. Ḥimās ibn Qays ibn Khālid, des Banū Bakr, apprêtait des armes avant l''arrivée du Messager d''Allah ﷺ et les réparait. Sa femme lui dit : « Pourquoi apprêtes-tu ce que je vois ? » Il dit : « Pour Muḥammad et ses compagnons. » Elle dit : « Par Allah, je ne vois rien qui tienne devant Muḥammad et ses compagnons. » Il dit : « Par Allah, j''espère bien te donner l''un d''eux pour serviteur. » Puis il dit :
+
+
+        S''ils viennent aujourd''hui, je n''ai pas d''excuse : / voici des armes complètes et une lance,
+
+
+        et un sabre à deux tranchants, prompt à dégainer.
+
+
+        Il dit : puis il fut présent à al-Khandama avec Ṣafwān, ʿIkrima et Suhayl. Quand les musulmans des compagnons de Khālid les rencontrèrent, ils eurent quelque escarmouche. Furent tués Kurz ibn Jābir, des Banū Muḥārib ibn Fihr, et Ḥunaysh [note de l''édition : dans l''original « Ḥunaysh » ; chez Ibn Hishām et dans la Taymūriyya « Khunays » ; as-Suhaylī dit que le juste est « Ḥubaysh »] ibn Khālid ibn Rabīʿa ibn Aṣram, allié des Banū Munqidh. Tous deux étaient dans l''armée de Khālid ; ils s''en écartèrent, prirent un autre chemin que le sien et furent tués tous deux. Kurz fut tué avant Ḥunaysh [note de l''édition : chez Ibn Hishām : Khunays ibn Khālid fut tué ; Kurz le prit, le mit entre ses jambes, puis combattit pour lui jusqu''à être tué]. Tous deux dirent : et fut tué aussi, de la cavalerie de Khālid, Salama ibn al-Maylāʾ al-Juhanī. Des polythéistes, près de douze ou treize furent atteints, puis ils furent mis en déroute.'
+      en: 'Ibn Ishaq said, from ''Abd Allah ibn Abi Najih and ''Abd Allah ibn Abi Bakr, without naming the Companion: Safwan ibn Umayya, ''Ikrima ibn Abi Jahl and Suhayl ibn ''Amr had gathered people at al-Khandama to fight. Himas ibn Qays ibn Khalid, of the Banu Bakr, was preparing weapons before the coming of the Messenger of Allah ﷺ and repairing them. His wife said to him: "Why are you preparing what I see?" He said: "For Muhammad and his companions." She said: "By Allah, I do not see anything standing before Muhammad and his companions." He said: "By Allah, I do hope to give you one of them as a servant." Then he said:
+
+
+        If they come today, I have no excuse: / here are complete weapons and a lance,
+
+
+        and a two-edged sword, quick to draw.
+
+
+        He said: then he was present at al-Khandama with Safwan, ''Ikrima and Suhayl. When the Muslims of Khalid''s companions met them, they had some skirmishing. There were killed Kurz ibn Jabir, of the Banu Muharib ibn Fihr, and Hunaysh [note from the edition: in the original "Hunaysh"; in Ibn Hisham and the Taymuriyya "Khunays"; as-Suhayli said that the correct form is "Hubaysh"] ibn Khalid ibn Rabi''a ibn Asram, an ally of the Banu Munqidh. Both were in Khalid''s army; they strayed from him, took a road other than his and were both killed. Kurz was killed before Hunaysh [note from the edition: in Ibn Hisham: Khunays ibn Khalid was killed; Kurz took him, put him between his legs, then fought for him until he was killed]. Both said: and there was also killed, of Khalid''s cavalry, Salama ibn al-Mayla'' al-Juhani. Of the polytheists, nearly twelve or thirteen were struck down, then they were routed.'
+      id: 'Ibnu Ishaq berkata, dari ''Abdullah bin Abi Najih dan ''Abdullah bin Abi Bakar, tanpa menyebut sahabat: Shafwan bin Umayyah, ''Ikrimah bin Abi Jahl dan Suhail bin ''Amr telah mengumpulkan orang-orang di al-Khandamah untuk berperang. Himas bin Qais bin Khalid, dari Bani Bakr, menyiapkan senjata sebelum kedatangan Rasulullah ﷺ dan memperbaikinya. Istrinya berkata kepadanya: "Untuk apa engkau menyiapkan apa yang kulihat ini?" Ia berkata: "Untuk Muhammad dan para sahabatnya." Istrinya berkata: "Demi Allah, aku tidak melihat ada sesuatu yang sanggup bertahan menghadapi Muhammad dan para sahabatnya." Ia berkata: "Demi Allah, aku sungguh berharap memberimu sebagian mereka sebagai pelayan." Kemudian ia berkata:
+
+
+        Jika mereka datang hari ini, aku tidak punya alasan: / inilah senjata yang lengkap dan sebuah tombak,
+
+
+        dan pedang bermata dua yang cepat dihunus.
+
+
+        Ia berkata: kemudian ia hadir di al-Khandamah bersama Shafwan, ''Ikrimah dan Suhail. Ketika kaum muslimin dari pasukan Khalid bertemu mereka, terjadilah sedikit pertempuran kecil. Terbunuhlah Kurz bin Jabir, dari Bani Muharib bin Fihr, dan Hunaisy [catatan edisi: dalam naskah asli "Hunaisy"; pada Ibnu Hisyam dan at-Taimuriyyah "Khunais"; as-Suhaili berkata bahwa yang benar "Hubaisy"] bin Khalid bin Rabi''ah bin Ashram, sekutu Bani Munqidz. Keduanya berada dalam pasukan Khalid; mereka menyimpang darinya, menempuh jalan selain jalannya dan keduanya terbunuh. Kurz terbunuh sebelum Hunaisy [catatan edisi: pada Ibnu Hisyam: Khunais bin Khalid terbunuh; Kurz mengambilnya, meletakkannya di antara kedua kakinya, lalu berperang membelanya hingga terbunuh]. Keduanya berkata: dan terbunuh pula dari pasukan berkuda Khalid Salamah bin al-Maila'' al-Juhani. Dari kaum musyrikin sekitar dua belas atau tiga belas orang terkena, kemudian mereka kalah.'
+  - kind: text
+    folded: false
+    page: 296
+    quran_refs: []
+    text_ar: 'فخرج حماس منهزما حتى دخل بيته ثم قال لامرأته اغلقى على بابي، قالت فأين ما كنت تقول؟ فقال: إنك لو شهدت يوم الخندمة / إذ فر صفوان وفر عكرمة وأبو يزيد قائم كالمؤتمه / واستقبلتهم بالسيوف المسلمة يقطعن كل ساعد وجمجمة / ضربا فلا يسمع إلا غمغمه لهم نهيت خلفنا وهمهمه / لم تنطقى في اللوم أدنى كلمه قال ابن هشام: وتروى هذه الأبيات للرعاش الهذلي، قال وكان شعار المهاجرين يوم الفتح وحنين والطائف يا بنى عبد الرحمن، وشعار الخزرج يا بنى عبد الله، وشعار الأوس يا بنى عبيد الله.'
+    text:
+      fr: 'Ḥimās s''enfuit jusqu''à entrer dans sa maison, puis il dit à sa femme : « Ferme ma porte sur moi. » Elle dit : « Où est donc ce que tu disais ? » Il dit :
+
+
+        Si tu avais vu le jour d''al-Khandama, / quand Ṣafwān s''enfuit et que s''enfuit ʿIkrima,
+
+
+        et qu''Abū Yazīd restait debout comme une veuve chargée d''orphelins, / quand les musulmans les reçurent avec les sabres
+
+
+        qui tranchaient tout avant-bras et tout crâne, / de coups où l''on n''entendait que des clameurs confuses,
+
+
+        et qu''ils grondaient derrière nous et grognaient, / tu ne dirais pas le moindre mot de blâme.
+
+
+        Ibn Hishām dit : on rapporte ces vers d''ar-Raʿʿāsh al-Hudhalī. Il dit : le cri de ralliement des Émigrés, le jour de la Conquête, de Ḥunayn et d''aṭ-Ṭāʾif, était « Ô Banū ʿAbd ar-Raḥmān ! », celui des Khazraj « Ô Banū ʿAbd Allāh ! » et celui des Aws « Ô Banū ʿUbayd Allāh ! »'
+      en: 'Himas fled until he entered his house, then said to his wife: "Shut my door on me." She said: "Where is what you used to say?" He said:
+
+
+        If you had seen the day of al-Khandama, / when Safwan fled and ''Ikrima fled,
+
+
+        and Abu Yazid stood like a widow with orphans, / when the Muslims met them with the swords
+
+
+        that cut every forearm and skull, / with blows in which only confused cries were heard,
+
+
+        and they were growling behind us and roaring, / you would not speak the least word of blame.
+
+
+        Ibn Hisham said: these verses are also reported from ar-Ra''''ash al-Hudhali. He said: the battle cry of the Emigrants on the day of the Conquest, of Hunayn and of at-Ta''if was "O Banu ''Abd ar-Rahman!", that of Khazraj "O Banu ''Abd Allah!" and that of Aws "O Banu ''Ubayd Allah!"'
+      id: 'Himas lari hingga masuk ke rumahnya, lalu berkata kepada istrinya: "Tutuplah pintuku." Istrinya berkata: "Mana apa yang dahulu engkau katakan?" Ia berkata:
+
+
+        Seandainya engkau menyaksikan hari al-Khandamah, / ketika Shafwan lari dan ''Ikrimah lari,
+
+
+        dan Abu Yazid berdiri seperti janda yang menanggung anak yatim, / ketika kaum muslimin menyambut mereka dengan pedang
+
+
+        yang memotong setiap lengan dan tengkorak, / dengan pukulan yang di dalamnya hanya terdengar suara gemuruh,
+
+
+        dan mereka menggeram di belakang kami dan mengaum, / engkau tidak akan mengucapkan sepatah pun kata celaan.
+
+
+        Ibnu Hisyam berkata: bait-bait ini diriwayatkan pula dari ar-Ra''''asy al-Hudzali. Ia berkata: seruan kaum Muhajirin pada hari Penaklukan, Hunain dan Thaif adalah "Wahai Bani ''Abdurrahman!", seruan Khazraj "Wahai Bani ''Abdullah!" dan seruan Aus "Wahai Bani ''Ubaidullah!"'
+  quiz:
+  - block: 0
+    question:
+      ar: أين نزل رسول الله ﷺ بمكة وضربت قبته؟
+      fr: Où le Messager d'Allah ﷺ fit-il halte, et où dressa-t-on sa tente ?
+      en: Where did the Messenger of Allah ﷺ halt and where was his tent pitched?
+      id: Di mana Rasulullah ﷺ singgah dan kemahnya didirikan?
+    options:
+      ar:
+      - بأعلى مكة
+      - داخل المسجد
+      - في دار أبي سفيان
+      - بعرفة
+      fr:
+      - En haut de La Mecque
+      - Dans la mosquée
+      - Chez Abū Sufyān
+      - À ʿArafa
+      en:
+      - In the upper part of Mecca
+      - Inside the mosque
+      - In Abu Sufyan's house
+      - At 'Arafa
+      id:
+      - Di bagian atas Makkah
+      - Di dalam masjid
+      - Di rumah Abu Sufyan
+      - Di 'Arafah
+  - block: 1
+    question:
+      ar: ماذا كان حماس بن قيس يرجو قبل القتال؟
+      fr: Qu'espérait Ḥimās ibn Qays avant le combat ?
+      en: What did Himas ibn Qays hope for before the fighting?
+      id: Apa yang diharapkan Himas bin Qais sebelum pertempuran?
+    options:
+      ar:
+      - أن يخدم امرأته بعض المسلمين
+      - أن يعقد صلحا
+      - أن يهرب إلى اليمن
+      - أن يسلم سرا
+      fr:
+      - Donner à sa femme un musulman pour serviteur
+      - Conclure une paix
+      - Fuir au Yémen
+      - Embrasser l'islam en secret
+      en:
+      - To give his wife a Muslim as a servant
+      - To make a peace
+      - To flee to Yemen
+      - To embrace Islam in secret
+      id:
+      - Memberi istrinya seorang muslim sebagai pelayan
+      - Mengadakan perdamaian
+      - Lari ke Yaman
+      - Masuk Islam diam-diam
+  - block: 2
+    question:
+      ar: ماذا طلب حماس من امرأته لما رجع؟
+      fr: Que demanda Ḥimās à sa femme à son retour ?
+      en: What did Himas ask his wife on his return?
+      id: Apa yang diminta Himas kepada istrinya ketika kembali?
+    options:
+      ar:
+      - أن تغلق عليه بابه
+      - أن تصلح سيفه
+      - أن تدعو الجيران
+      - أن تعد الطعام
+      fr:
+      - De fermer la porte sur lui
+      - De réparer son sabre
+      - D'appeler les voisins
+      - De préparer le repas
+      en:
+      - To shut the door on him
+      - To mend his sword
+      - To call the neighbors
+      - To prepare food
+      id:
+      - Agar menutup pintunya
+      - Agar memperbaiki pedangnya
+      - Agar memanggil tetangga
+      - Agar menyiapkan makanan
+- id: entree.05
+  title:
+    ar: من أمن ومن أهدر دمه
+    fr: Ceux qui furent graciés
+    en: Those who were spared
+    id: Mereka yang diberi ampun
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 297
+    quran_refs: []
+    text_ar: 'وقال الطبراني ثنا على بن سعيد الرازيّ ثنا أبو حسان الزيادي ثنا شعيب بن صفوان عن عطاء بن السائب عن طاووس عن ابن عباس عن رسول الله ﷺ قال: «إن الله حرم هذا البلد يوم خلق السموات والأرض وصاغه يوم صاغ الشمس والقمر وما حياله من السماء حرام وأنه لا يحل لأحد قبلي وإنما حل لي ساعة من نهار ثم عاد كما كان»'
+    text:
+      fr: 'Aṭ-Ṭabarānī dit, avec sa chaîne, d''Ibn ʿAbbās, du Messager d''Allah ﷺ : « Allah a rendu cette cité sacrée le jour où Il a créé les cieux et la terre, et Il l''a façonnée le jour où Il a façonné le soleil et la lune. Ce qui lui fait face dans le ciel est sacré. Elle n''a été permise à personne avant moi ; elle ne m''a été permise qu''une heure d''un jour, puis elle est redevenue comme elle était. »'
+      en: 'At-Tabarani said, with his chain, from Ibn ''Abbas, from the Messenger of Allah ﷺ: "Allah made this land sacred on the day He created the heavens and the earth, and He fashioned it on the day He fashioned the sun and the moon. What faces it in the heaven is sacred. It was not made lawful to anyone before me; it was made lawful to me only for an hour of a day, then it returned to what it was."'
+      id: 'Ath-Thabarani berkata, dengan sanadnya, dari Ibnu ''Abbas, dari Rasulullah ﷺ: "Sesungguhnya Allah menjadikan negeri ini haram pada hari Dia menciptakan langit dan bumi, dan Dia membentuknya pada hari Dia membentuk matahari dan bulan. Apa yang berhadapan dengannya dari langit adalah haram. Negeri ini tidak halal bagi seorang pun sebelumku; ia hanya dihalalkan bagiku sesaat dari satu hari, kemudian kembali sebagaimana semula."'
+  - kind: hadith
+    folded: true
+    page: 297
+    quran_refs: []
+    text_ar: فقيل له هذا خالد بن الوليد يقتل؟ فقال «قم يا فلان فأت خالد بن الوليد فقل له فليرفع يديه من القتل» فأتاه الرجل فقال إن النبي ﷺ يقول أقتل من قدرت عليه، فقتل سبعين إنسانا فأتى النبي ﷺ فذكر ذلك له، فأرسل الى خالد فقال «ألم أنهك عن القتل؟» فقال جاءني فلان فأمرنى أن أقتل من قدرت عليه، فأرسل اليه «ألم آمرك؟» قال أردت أمرا وأراد الله أمرا فكان أمر الله فوق أمرك، وما استطعت إلا الّذي كان. فسكت عنه النبي ﷺ فما رد عليه شيئا.
+    text:
+      fr: 'On lui dit : « Voici Khālid ibn al-Walīd qui tue. » Il dit : « Lève-toi, ô untel, va trouver Khālid ibn al-Walīd et dis-lui de cesser de tuer. » L''homme alla le trouver et dit : « Le Prophète ﷺ te dit : tue qui tu pourras. » Il tua soixante-dix personnes. On vint au Prophète ﷺ et on le lui mentionna. Il envoya vers Khālid et dit : « Ne t''avais-je pas interdit de tuer ? » Il dit : « Untel est venu à moi et m''a ordonné de tuer qui je pourrais. » Il envoya vers cet homme : « Ne te l''avais-je pas ordonné ? » Il dit : « Tu as voulu une chose et Allah a voulu une chose, et l''ordre d''Allah fut au-dessus de ton ordre ; je n''ai pu que ce qui a été. » Le Prophète ﷺ se tut et ne lui répondit rien.'
+      en: 'It was said to him: "Here is Khalid ibn al-Walid killing." He said: "Get up, O so-and-so, go to Khalid ibn al-Walid and tell him to lift his hands from killing." The man went to him and said: "The Prophet ﷺ says to you: kill whom you can." He killed seventy people. Someone came to the Prophet ﷺ and mentioned that to him. He sent to Khalid and said: "Did I not forbid you to kill?" He said: "So-and-so came to me and ordered me to kill whom I could." He sent to that man: "Did I not order you?" He said: "You wanted one thing and Allah wanted another, and the command of Allah was above your command; I could do only what came to be." The Prophet ﷺ was silent and gave him no reply.'
+      id: 'Dikatakan kepadanya: "Ini Khalid bin al-Walid sedang membunuh." Beliau bersabda: "Bangkitlah, wahai fulan, datangilah Khalid bin al-Walid dan katakan kepadanya agar mengangkat tangannya dari pembunuhan." Orang itu mendatanginya dan berkata: "Nabi ﷺ berkata: bunuhlah siapa yang engkau mampu." Maka ia membunuh tujuh puluh orang. Seseorang mendatangi Nabi ﷺ dan menyebutkan hal itu kepadanya. Beliau mengirim orang kepada Khalid dan bersabda: "Bukankah aku telah melarangmu membunuh?" Ia berkata: "Fulan datang kepadaku dan memerintahkanku membunuh siapa yang kumampu." Beliau mengirim orang kepadanya: "Bukankah aku telah memerintahkanmu?" Ia berkata: "Engkau menghendaki satu hal dan Allah menghendaki satu hal, dan perintah Allah di atas perintahmu; aku tidak mampu selain apa yang telah terjadi." Nabi ﷺ diam dan tidak menjawabnya sedikit pun.'
+  - kind: text
+    folded: false
+    page: 297
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: وقد كان رسول الله ﷺ عهد الى أمرائه أن لا يقاتلوا إلا من قاتلهم'
+    text:
+      fr: 'Ibn Isḥāq dit : le Messager d''Allah ﷺ avait enjoint à ses chefs de ne combattre que ceux qui les combattraient,'
+      en: 'Ibn Ishaq said: the Messenger of Allah ﷺ had enjoined on his commanders to fight only those who fought them,'
+      id: 'Ibnu Ishaq berkata: Rasulullah ﷺ telah berpesan kepada para panglimanya agar tidak memerangi kecuali orang yang memerangi mereka,'
+  - kind: hadith
+    folded: true
+    page: 297
+    quran_refs: []
+    text_ar: 'غير أنه أهدر دم نفر سماهم وإن وجدوا تحت أستار الكعبة وهم، عبد الله بن سعد بن أبى سرح كان قد أسلم وكتب الوحي ثم ارتد، فلما دخل رسول الله ﷺ مكة وقد أهدر دمه فر الى عثمان وكان أخاه من الرضاعة، فلما جاء به ليستأمن له صمت عنه رسول الله ﷺ طويلا ثم قال «نعم» فلما انصرف مع عثمان قال رسول الله ﷺ لمن حوله «أما كان فيكم رجل رشيد يقوم الى هذا حين رآني قد صمت فيقتله» فقالوا يا رسول الله هلا أومأت إلينا؟ فقال «إن النبي لا يقتل بالإشارة» وفي رواية «إنه لا ينبغي لنبي أن تكون له خائنة الأعين» قال ابن هشام: وقد حسن إسلامه بعد ذلك وولاه عمر بعض أعماله ثم ولاه عثمان. قلت: ومات وهو ساجد في صلاة الصبح أو بعد انقضاء صلاتها في بيته كما سيأتي بيانه. قال ابن إسحاق: وعبد الله بن خطل رجل من بنى تيم بن غالب. قلت: ويقال إن اسمه عبد العزى بن خطل ويحتمل أنه كان كذلك ثم لما أسلم سمى عبد الله [حاشية: وقال السهيليّ: وقد قيل في اسمه هلال وقيل إن هلالا كان أخاه وكان يقال لهما الخطلان.] ولما أسلم بعثه رسول الله ﷺ مصدقا وبعث معه رجلا من الأنصار، وكان معه مولى له فغضب عليه غضبة فقتله، ثم ارتد مشركا، وكان له قينتان فرتنى وصاحبتها فكانتا تغنيان بهجاء رسول الله ﷺ والمسلمين، فلهذا أهدر دمه ودم قينتيه فقتل وهو متعلق بأستار الكعبة، اشترك في قتله أبو برزة الأسلمي وسعيد بن حريث المخزومي وقتلت إحدى قينتيه واستؤمن للأخرى. قال والحويرث ابن نقيذ بن وهب بن عبد قصي وكان ممن يؤذى رسول الله ﷺ بمكة، ولما تحمل العباس بفاطمة وأم كلثوم ليذهب بهما الى المدينة يلحقهما برسول الله ﷺ أول الهجرة نخس بهما الحويرث هذا الجمل الّذي هما عليه فسقطتا الى الأرض، فلما أهدر دمه قتله على بن أبى طالب، قال ومقيس بن صبابة لأنه قتل قاتل أخيه خطأ بعد ما أخذ الدية ثم ارتد مشركا، قتله رجل من قومه يقال له نميلة بن عبد الله قال وسارة مولاة لبني عبد المطلب ولعكرمة بن أبى جهل لأنها كانت تؤذى رسول الله ﷺ وهي بمكة.'
+    text:
+      fr: 'sauf qu''il déclara licite le sang de quelques personnes qu''il nomma, même si on les trouvait sous les voiles de la Kaaba. Ce sont : ʿAbd Allāh ibn Saʿd ibn Abī Sarḥ. Il avait embrassé l''islam et écrit la révélation, puis il avait apostasié. Quand le Messager d''Allah ﷺ entra à La Mecque, son sang ayant été déclaré licite, il s''enfuit chez ʿUthmān, dont il était le frère de lait. Quand celui-ci l''amena pour demander sa sauvegarde, le Messager d''Allah ﷺ garda longtemps le silence, puis dit : « Oui. » Quand il s''en alla avec ʿUthmān, le Messager d''Allah ﷺ dit à ceux qui l''entouraient : « N''y avait-il pas parmi vous un homme sensé qui se levât vers lui, quand il me vit garder le silence, et le tuât ? » Ils dirent : « Ô Messager d''Allah, que ne nous as-tu fait signe ? » Il dit : « Un prophète ne tue pas par signe. » Et dans une version : « Il ne convient pas à un prophète d''avoir la trahison des yeux. » Ibn Hishām dit : son islam fut bon après cela ; ʿUmar lui confia une de ses charges, puis ʿUthmān lui en confia. Je dis : et il mourut prosterné dans la prière du matin, ou après l''avoir achevée, dans sa maison, comme on l''exposera.
+
+
+        Ibn Isḥāq dit : et ʿAbd Allāh ibn Khaṭal, un homme des Banū Taym ibn Ghālib. Je dis : on dit que son nom était ʿAbd al-ʿUzzā ibn Khaṭal. Il se peut qu''il en fût ainsi, puis qu''on l''ait nommé ʿAbd Allāh quand il embrassa l''islam [note de l''édition : as-Suhaylī dit : on a dit aussi que son nom était Hilāl ; et l''on a dit que Hilāl était son frère, et qu''on les appelait les deux Khaṭal]. Quand il embrassa l''islam, le Messager d''Allah ﷺ l''envoya percevoir l''aumône et envoya avec lui un homme des Anṣār. Il avait avec lui un affranchi à lui ; il se mit en colère contre lui et le tua, puis il apostasia et redevint polythéiste. Il avait deux chanteuses, Fartanā et sa compagne, qui chantaient des satires contre le Messager d''Allah ﷺ et les musulmans. C''est pourquoi il déclara licites son sang et celui de ses deux chanteuses. Il fut tué alors qu''il était accroché aux voiles de la Kaaba ; Abū Barza al-Aslamī et Saʿīd ibn Ḥurayth al-Makhzūmī le tuèrent ensemble. L''une de ses deux chanteuses fut tuée, et l''on demanda la sauvegarde pour l''autre.
+
+
+        Il dit : et al-Ḥuwayrith ibn Nuqaydh ibn Wahb ibn ʿAbd Quṣayy, qui était de ceux qui nuisaient au Messager d''Allah ﷺ à La Mecque. Quand al-ʿAbbās avait emmené Fāṭima et Umm Kulthūm à Médine, pour les mener au Messager d''Allah ﷺ, au début de l''Hégire, cet al-Ḥuwayrith avait piqué le chameau qui les portait, et elles étaient tombées à terre. Quand son sang eut été déclaré licite, ʿAlī ibn Abī Ṭālib le tua. Il dit : et Miqyas ibn Ṣubāba, parce qu''il avait tué celui qui avait tué son frère par erreur, après avoir pris le prix du sang, puis avait apostasié et était redevenu polythéiste. Un homme des siens, appelé Numayla ibn ʿAbd Allāh, le tua. Il dit : et Sāra, une affranchie des Banū ʿAbd al-Muṭṭalib et de ʿIkrima ibn Abī Jahl, parce qu''elle nuisait au Messager d''Allah ﷺ à La Mecque.'
+      en: 'except that he declared licit the blood of some persons whom he named, even if they were found under the coverings of the Kaaba. They are: ''Abd Allah ibn Sa''d ibn Abi Sarh. He had embraced Islam and written the revelation, then apostatized. When the Messenger of Allah ﷺ entered Mecca, his blood having been declared licit, he fled to ''Uthman, whose foster brother he was. When he brought him to ask for his safety, the Messenger of Allah ﷺ kept silent for a long time, then said: "Yes." When he left with ''Uthman, the Messenger of Allah ﷺ said to those around him: "Was there not among you a sensible man who would rise to this one, when he saw that I had kept silent, and kill him?" They said: "O Messenger of Allah, why did you not signal to us?" He said: "A prophet does not kill by signaling." And in one version: "It does not befit a prophet to have treachery of the eyes." Ibn Hisham said: his Islam was good after that; ''Umar entrusted him with one of his charges, then ''Uthman entrusted him with one. I say: and he died prostrating in the morning prayer, or after it was finished, in his house, as will be explained.
+
+
+        Ibn Ishaq said: and ''Abd Allah ibn Khatal, a man of the Banu Taym ibn Ghalib. I say: it is said that his name was ''Abd al-''Uzza ibn Khatal. It may be that it was so, then that he was named ''Abd Allah when he embraced Islam [note from the edition: as-Suhayli said: it has also been said that his name was Hilal; and it has been said that Hilal was his brother, and that they were called the two Khatals]. When he embraced Islam, the Messenger of Allah ﷺ sent him to collect the alms and sent with him a man of the Ansar. He had with him a freedman of his; he flew into a rage at him and killed him, then apostatized and became a polytheist again. He had two singing girls, Fartana and her companion, who used to sing satires against the Messenger of Allah ﷺ and the Muslims. That is why he declared licit his blood and that of his two singing girls. He was killed while clinging to the coverings of the Kaaba; Abu Barza al-Aslami and Sa''id ibn Hurayth al-Makhzumi shared in killing him. One of his two singing girls was killed, and safety was asked for the other.
+
+
+        He said: and al-Huwayrith ibn Nuqaydh ibn Wahb ibn ''Abd Qusayy, who was of those who used to harm the Messenger of Allah ﷺ in Mecca. When al-''Abbas had carried Fatima and Umm Kulthum to take them to Medina, to bring them to the Messenger of Allah ﷺ at the beginning of the Hijra, this al-Huwayrith had goaded the camel that was carrying them, and they had fallen to the ground. When his blood had been declared licit, ''Ali ibn Abi Talib killed him. He said: and Miqyas ibn Subaba, because he had killed the one who had killed his brother by mistake, after taking the blood-price, then had apostatized and become a polytheist again. A man of his people, called Numayla ibn ''Abd Allah, killed him. He said: and Sara, a freedwoman of the Banu ''Abd al-Muttalib and of ''Ikrima ibn Abi Jahl, because she used to harm the Messenger of Allah ﷺ in Mecca.'
+      id: 'hanya saja beliau menghalalkan darah beberapa orang yang beliau sebut namanya, walaupun mereka ditemukan di bawah kain penutup Ka''bah. Mereka adalah: ''Abdullah bin Sa''d bin Abi Sarh. Ia telah masuk Islam dan menulis wahyu, kemudian murtad. Ketika Rasulullah ﷺ memasuki Makkah sedang darahnya telah dihalalkan, ia lari kepada ''Utsman, saudara sesusuannya. Ketika ''Utsman membawanya untuk memintakan keamanan baginya, Rasulullah ﷺ diam lama, kemudian bersabda: "Ya." Ketika ia pergi bersama ''Utsman, Rasulullah ﷺ bersabda kepada orang-orang di sekelilingnya: "Tidak adakah di antara kalian seorang yang bijak yang bangkit kepada orang ini ketika melihatku diam lalu membunuhnya?" Mereka berkata: "Wahai Rasulullah, mengapa engkau tidak memberi isyarat kepada kami?" Beliau bersabda: "Seorang nabi tidak membunuh dengan isyarat." Dan dalam suatu riwayat: "Tidak pantas bagi seorang nabi memiliki pengkhianatan mata." Ibnu Hisyam berkata: keislamannya baik setelah itu; ''Umar menyerahinya salah satu tugasnya, kemudian ''Utsman menyerahinya pula. Aku berkata: dan ia meninggal dalam keadaan sujud pada shalat Subuh, atau setelah selesai shalatnya, di rumahnya, sebagaimana akan dijelaskan.
+
+
+        Ibnu Ishaq berkata: dan ''Abdullah bin Khathal, seorang laki-laki dari Bani Taim bin Ghalib. Aku berkata: dikatakan bahwa namanya ''Abdul ''Uzza bin Khathal. Mungkin memang demikian, kemudian ketika masuk Islam ia dinamai ''Abdullah [catatan edisi: as-Suhaili berkata: ada yang mengatakan namanya Hilal, dan ada yang mengatakan Hilal adalah saudaranya, dan keduanya disebut dua Khathal]. Ketika ia masuk Islam, Rasulullah ﷺ mengutusnya memungut zakat dan mengutus bersamanya seorang laki-laki Anshar. Ia membawa seorang maula miliknya; ia murka kepadanya lalu membunuhnya, kemudian murtad dan kembali menjadi musyrik. Ia mempunyai dua penyanyi perempuan, Fartana dan temannya, yang menyanyikan ejekan terhadap Rasulullah ﷺ dan kaum muslimin. Karena itu beliau menghalalkan darahnya dan darah kedua penyanyinya. Ia dibunuh ketika bergantung pada kain penutup Ka''bah; Abu Barzah al-Aslami dan Sa''id bin Huraits al-Makhzumi bersama-sama membunuhnya. Salah satu dari kedua penyanyinya dibunuh, dan untuk yang lain dimintakan keamanan.
+
+
+        Ia berkata: dan al-Huwairits bin Nuqaidz bin Wahb bin ''Abd Qushay, yang termasuk orang yang menyakiti Rasulullah ﷺ di Makkah. Ketika al-''Abbas membawa Fathimah dan Ummu Kultsum pergi ke Madinah untuk mengantarkan keduanya kepada Rasulullah ﷺ pada awal Hijrah, al-Huwairits ini menusuk unta yang membawa keduanya sehingga keduanya jatuh ke tanah. Ketika darahnya dihalalkan, ''Ali bin Abi Thalib membunuhnya. Ia berkata: dan Miqyas bin Shubabah, karena ia membunuh orang yang membunuh saudaranya secara tidak sengaja setelah mengambil diatnya, kemudian murtad dan kembali menjadi musyrik. Seorang laki-laki dari kaumnya yang bernama Numailah bin ''Abdullah membunuhnya. Ia berkata: dan Sarah, maula Bani ''Abdul Muththalib dan ''Ikrimah bin Abi Jahl, karena ia menyakiti Rasulullah ﷺ ketika di Makkah.'
+  - kind: text
+    folded: false
+    page: 298
+    quran_refs: []
+    text_ar: 'قلت: وقد تقدم عن بعضهم أنها التي تحملت الكتاب من حاطب بن أبى بلتعة وكأنها عفى عنها أو هربت ثم أهدر دمها والله أعلم. فهربت حتى استؤمن لها من رسول الله ﷺ فأمنها فعاشت الى زمن عمر فأوطأها رجل فرسا فماتت. وذكر السهيليّ أن فرتنى أسلمت أيضا. قال ابن إسحاق: وأما عكرمة بن أبى جهل فهرب الى اليمن وأسلمت امرأته أم حكيم بنت الحارث بن هشام واستأمنت له من رسول الله ﷺ فأمنه فذهبت في طلبه حتى أتت به رسول الله ﷺ فأسلم.'
+    text:
+      fr: 'Je dis : on a vu, d''après certains, que c''est elle qui avait porté la lettre de Ḥāṭib ibn Abī Baltaʿa. Il semble qu''on lui ait pardonné, ou qu''elle se soit enfuie, puis que son sang ait été déclaré licite. Et Allah sait mieux. Elle s''enfuit jusqu''à ce qu''on demandât pour elle la sauvegarde au Messager d''Allah ﷺ. Il la lui accorda, et elle vécut jusqu''au temps de ʿUmar ; un homme la fit piétiner par un cheval, et elle mourut. As-Suhaylī a mentionné que Fartanā embrassa aussi l''islam.
+
+
+        Ibn Isḥāq dit : quant à ʿIkrima ibn Abī Jahl, il s''enfuit au Yémen. Sa femme Umm Ḥakīm bint al-Ḥārith ibn Hishām embrassa l''islam et demanda pour lui la sauvegarde au Messager d''Allah ﷺ, qui la lui accorda. Elle partit à sa recherche jusqu''à l''amener au Messager d''Allah ﷺ, et il embrassa l''islam.'
+      en: 'I say: it has gone before, from some of them, that it was she who had carried the letter of Hatib ibn Abi Balta''a. It seems that she was pardoned, or that she fled, then that her blood was declared licit. And Allah knows best. She fled until safety was asked for her from the Messenger of Allah ﷺ. He granted it to her, and she lived until the time of ''Umar; a man had a horse trample her, and she died. As-Suhayli mentioned that Fartana also embraced Islam.
+
+
+        Ibn Ishaq said: as for ''Ikrima ibn Abi Jahl, he fled to Yemen. His wife Umm Hakim bint al-Harith ibn Hisham embraced Islam and asked the Messenger of Allah ﷺ for safety for him, and he granted it to him. She went in search of him until she brought him to the Messenger of Allah ﷺ, and he embraced Islam.'
+      id: 'Aku berkata: telah lalu dari sebagian mereka bahwa dialah yang membawa surat dari Hathib bin Abi Balta''ah. Tampaknya ia dimaafkan, atau ia lari, kemudian darahnya dihalalkan. Dan Allah lebih mengetahui. Ia lari hingga dimintakan keamanan baginya dari Rasulullah ﷺ. Beliau memberinya keamanan, dan ia hidup sampai masa ''Umar; seorang laki-laki menginjakkan kuda kepadanya, lalu ia meninggal. As-Suhaili menyebutkan bahwa Fartana juga masuk Islam.
+
+
+        Ibnu Ishaq berkata: adapun ''Ikrimah bin Abi Jahl, ia lari ke Yaman. Istrinya, Ummu Hakim binti al-Harits bin Hisyam, masuk Islam dan memintakan keamanan baginya dari Rasulullah ﷺ, dan beliau memberinya keamanan. Ia pergi mencarinya hingga membawanya kepada Rasulullah ﷺ, lalu ia masuk Islam.'
+  - kind: hadith
+    folded: true
+    page: 298
+    quran_refs: []
+    text_ar: 'وقال البيهقي أنبأ أبو طاهر محمد بن محمد بن محمش الفقيه أنبأ أبو بكر محمد بن الحسين القطان أنبا احمد بن يوسف السلمي ثنا احمد بن المفضل ثنا أسباط بن نصر الهمدانيّ قال زعم السدي عن مصعب بن سعد عن أبيه قال: لما كان يوم مكة أمن رسول الله ﷺ الناس الا أربعة نفر وامرأتين. وقال «اقتلوهم وإن وجدتموهم متعلقين بأستار الكعبة» وهم عكرمة بن أبى جهل، وعبد الله بن خطل، ومقيس بن صبابة، وعبد الله ابن سعد بن أبى سرح. فاما عبد الله بن خطل فأدرك وهو متعلق بأستار الكعبة فاستبق اليه سعيد ابن حريث وعمار بن ياسر فسبق سعيد عمارا وكان أشب الرجلين فقتله. وأما مقيس فأدركه الناس في السوق فقتلوه،'
+    text:
+      fr: 'Al-Bayhaqī dit, avec sa chaîne, de Muṣʿab ibn Saʿd, de son père : quand ce fut le jour de La Mecque, le Messager d''Allah ﷺ accorda la sauvegarde aux gens, sauf à quatre hommes et deux femmes. Il dit : « Tuez-les, même si vous les trouvez accrochés aux voiles de la Kaaba. » Ce sont : ʿIkrima ibn Abī Jahl, ʿAbd Allāh ibn Khaṭal, Miqyas ibn Ṣubāba et ʿAbd Allāh ibn Saʿd ibn Abī Sarḥ. Quant à ʿAbd Allāh ibn Khaṭal, on l''atteignit accroché aux voiles de la Kaaba. Saʿīd ibn Ḥurayth et ʿAmmār ibn Yāsir coururent à qui l''atteindrait le premier ; Saʿīd, le plus jeune des deux, devança ʿAmmār et le tua. Quant à Miqyas, les gens l''atteignirent au marché et le tuèrent.'
+      en: 'Al-Bayhaqi said, with his chain, from Mus''ab ibn Sa''d, from his father: when it was the day of Mecca, the Messenger of Allah ﷺ granted safety to the people, except four men and two women. He said: "Kill them, even if you find them clinging to the coverings of the Kaaba." They are: ''Ikrima ibn Abi Jahl, ''Abd Allah ibn Khatal, Miqyas ibn Subaba and ''Abd Allah ibn Sa''d ibn Abi Sarh. As for ''Abd Allah ibn Khatal, he was caught while clinging to the coverings of the Kaaba. Sa''id ibn Hurayth and ''Ammar ibn Yasir raced to him; Sa''id, the younger of the two, outran ''Ammar and killed him. As for Miqyas, the people caught him in the market and killed him.'
+      id: 'Al-Baihaqi berkata, dengan sanadnya, dari Mush''ab bin Sa''d, dari ayahnya: ketika tiba hari Makkah, Rasulullah ﷺ memberi keamanan kepada orang-orang, kecuali empat laki-laki dan dua perempuan. Beliau bersabda: "Bunuhlah mereka walaupun kalian menemukan mereka bergantung pada kain penutup Ka''bah." Mereka adalah: ''Ikrimah bin Abi Jahl, ''Abdullah bin Khathal, Miqyas bin Shubabah dan ''Abdullah bin Sa''d bin Abi Sarh. Adapun ''Abdullah bin Khathal, ia tertangkap ketika bergantung pada kain penutup Ka''bah. Sa''id bin Huraits dan ''Ammar bin Yasir berlomba kepadanya; Sa''id, yang lebih muda di antara keduanya, mendahului ''Ammar dan membunuhnya. Adapun Miqyas, orang-orang menemukannya di pasar dan membunuhnya.'
+  - kind: text
+    folded: false
+    page: 298
+    quran_refs: []
+    text_ar: 'وأما عكرمة فركب البحر فأصابتهم قاصف فقال أهل السفينة لأهل السفينة: أخلصوا فان آلهتكم لا تغني عنكم شيئا هاهنا، فقال عكرمة: والله لئن لم ينج في البحر الا الإخلاص فإنه لا ينجى في البر غيره، اللهمّ إن لك على عهدا إن أنت عافيتني مما أنا فيه أن آتى محمدا حتى أضع يدي في يده فلأجدنه عفوا كريما، فجاء فأسلم،'
+    text:
+      fr: 'Quant à ʿIkrima, il prit la mer. Une tempête les atteignit, et les gens du bateau se dirent entre eux : « Soyez sincères envers Allah seul, car vos dieux ne vous servent à rien ici. » ʿIkrima dit : « Par Allah, si seule la sincérité envers Lui sauve en mer, rien d''autre qu''elle ne sauve sur terre. Ô Allah, je m''engage envers Toi, si Tu me préserves de ce où je suis, à aller vers Muḥammad mettre ma main dans la sienne ; je le trouverai certes indulgent et généreux. » Il vint et embrassa l''islam.'
+      en: 'As for ''Ikrima, he took to the sea. A storm struck them, and the people of the ship said to one another: "Be sincere to Allah alone, for your gods avail you nothing here." ''Ikrima said: "By Allah, if nothing saves at sea but sincerity, then nothing else saves on land. O Allah, I make You a pledge, if You deliver me from what I am in, to go to Muhammad and put my hand in his; I will surely find him forgiving and generous." He came and embraced Islam.'
+      id: 'Adapun ''Ikrimah, ia mengarungi laut. Badai menimpa mereka, dan para penumpang kapal berkata satu sama lain: "Ikhlaslah kepada Allah, karena tuhan-tuhan kalian tidak berguna sedikit pun bagi kalian di sini." ''Ikrimah berkata: "Demi Allah, jika tidak ada yang menyelamatkan di laut kecuali keikhlasan, maka tidak ada selainnya yang menyelamatkan di darat. Ya Allah, aku berjanji kepada-Mu, jika Engkau menyelamatkanku dari keadaanku ini, aku akan mendatangi Muhammad hingga meletakkan tanganku di tangannya; niscaya aku akan mendapatinya pemaaf dan mulia." Maka ia datang dan masuk Islam.'
+  - kind: hadith
+    folded: true
+    page: 298
+    quran_refs: []
+    text_ar: 'وأما عبد الله بن سعد بن أبى سرح فإنه اختبأ عند عثمان بن عفان فلما دعا رسول الله ﷺ الناس الى البيعة جاء به حتى أوقفه على النبي ﷺ فقال: يا رسول الله بايع عبد الله، فرفع رأسه فنظر اليه ثلاثا كل ذلك يأبى، فبايعه بعد ثلاث ثم أقبل على أصحابه فقال «أما كان فيكم رجل رشيد يقوم الى هذا حين رآني كففت يدي عن بيعته فيقتله؟» فقالوا ما يدرينا يا رسول الله ما في نفسك هلا أومأت إلينا بعينك؟ فقال «إنه لا ينبغي لنبي أن تكون له خائنة الأعين». ورواه أبو داود والنسائي من حديث أحمد بن المفضل به نحوه. وقال البيهقي أنبأ أبو عبد الله الحافظ أنبأ أبو العباس الأصم أنبأ أبو زرعة الدمشقيّ ثنا الحسن بن بشر الكوفي ثنا الحكم بن عبد الملك عن قتادة عن أنس بن مالك قال: أمن رسول الله ﷺ الناس يوم فتح مكة الا أربعة، عبد العزى بن خطل، ومقيس بن صبابة، وعبد الله بن سعد بن أبى سرح، وأم سارة، فاما عبد العزى بن خطل فإنه قتل وهو متعلق بأستار الكعبة، قال ونذر رجل أن يقتل عبد الله بن سعد بن أبى سرح إذا رآه وكان أخا عثمان بن عفان من الرضاعة فأتى به رسول الله ﷺ ليشفع له، فلما أبصر به الأنصاري اشتمل على السيف ثم أتاه فوجده في حلقة رسول الله ﷺ فجعل يتردد ويكره أن يقدم عليه، فبسط النبي ﷺ فبايعه، ثم قال للأنصاري «قد انتظرتك أن توفى بنذرك؟» قال يا رسول الله هبتك أفلا أو مضت الىّ؟ قال «إنه ليس للنّبيّ أن يومض». وأما مقيس بن صبابه فذكر قصته في قتله رجلا مسلما بعد إسلامه ثم ارتداده بعد ذلك، قال وأما أم سارة فكانت مولاة لقريش فأتت النبي ﷺ فشكت إليه الحاجة فأعطاها شيئا، ثم بعث معها رجل بكتاب الى أهل مكة فذكر قصة حاطب بن أبى بلتعة. وروى محمد بن إسحاق عن عبد الله ابن أبى بكر بن محمد بن عمرو بن حزم أن مقيس بن صبابه قتل أخوه هشام يوم بنى المصطلق قتله رجل من المسلمين وهو يظنه مشركا فقدم مقيس مظهرا للإسلام ليطلب دية أخيه، فلما أخذها عدا على قاتل أخيه فقتله ورجع الى مكة مشركا، فلما أهدر رسول الله ﷺ دمه قتل وهو بين الصفا والمروة وقد ذكر ابن إسحاق والبيهقي شعره حين قتل قاتل أخيه وهو قوله: شفى النفس من قد بات بالقاع مسندا / يضرج ثوبيه دماء الاخادع وكانت هموم النفس من قبل قتله / تلم وتنسيني وطاء المضاجع قتلت به فهرا وغرمت عقله / سراة بنى النجار أرباب فارع حللت به نذرى وأدركت ثورتى / وكنت الى الأوثان أول راجع قلت: وقيل إن القينتين اللتين أهدر دمهما كانتا لمقيس بن صبابة هذا وأن ابن عمه قتله بين الصفا والمروة. وقال بعضهم: قتل ابن خطل الزبير بن العوام رضي الله عنه.'
+    text:
+      fr: 'Quant à ʿAbd Allāh ibn Saʿd ibn Abī Sarḥ, il se cacha chez ʿUthmān ibn ʿAffān. Quand le Messager d''Allah ﷺ appela les gens à l''allégeance, celui-ci l''amena, le plaça devant le Prophète ﷺ et dit : « Ô Messager d''Allah, reçois l''allégeance de ʿAbd Allāh. » Il leva la tête et le regarda, trois fois, refusant à chaque fois, puis il reçut son allégeance après la troisième. Puis il se tourna vers ses compagnons et dit : « N''y avait-il pas parmi vous un homme sensé qui se levât vers lui, quand il me vit retenir ma main de son allégeance, et le tuât ? » Ils dirent : « Qu''en savions-nous, ô Messager d''Allah, de ce qu''il y avait en toi ? Que ne nous as-tu fait signe de l''œil ? » Il dit : « Il ne convient pas à un prophète d''avoir la trahison des yeux. » Abū Dāwūd et an-Nasāʾī l''ont rapporté, avec leur chaîne, de façon semblable.
+
+
+        Al-Bayhaqī dit, avec sa chaîne, d''Anas ibn Mālik : le Messager d''Allah ﷺ accorda la sauvegarde aux gens, le jour de la conquête de La Mecque, sauf à quatre : ʿAbd al-ʿUzzā ibn Khaṭal, Miqyas ibn Ṣubāba, ʿAbd Allāh ibn Saʿd ibn Abī Sarḥ et Umm Sāra. Quant à ʿAbd al-ʿUzzā ibn Khaṭal, il fut tué alors qu''il était accroché aux voiles de la Kaaba. Il dit : un homme avait fait vœu de tuer ʿAbd Allāh ibn Saʿd ibn Abī Sarḥ s''il le voyait. Celui-ci était le frère de lait de ʿUthmān ibn ʿAffān, qui l''amena au Messager d''Allah ﷺ pour intercéder pour lui. Quand l''Anṣārī l''aperçut, il ceignit son sabre, puis vint à lui et le trouva dans le cercle du Messager d''Allah ﷺ. Il se mit à hésiter, répugnant à s''avancer vers lui. Le Prophète ﷺ tendit la main et reçut son allégeance, puis dit à l''Anṣārī : « J''ai attendu que tu accomplisses ton vœu. » Il dit : « Ô Messager d''Allah, je t''ai craint. Que ne m''as-tu fait un clin d''œil ? » Il dit : « Il ne revient pas au Prophète de faire des clins d''œil. »
+
+
+        Quant à Miqyas ibn Ṣubāba, il a mentionné son histoire : il tua un musulman après avoir embrassé l''islam, puis il apostasia. Il dit : quant à Umm Sāra, c''était une affranchie de Quraysh. Elle vint au Prophète ﷺ et se plaignit à lui de son besoin ; il lui donna quelque chose. Puis un homme envoya avec elle une lettre aux gens de La Mecque ; et il a mentionné l''histoire de Ḥāṭib ibn Abī Baltaʿa.
+
+
+        Muḥammad ibn Isḥāq a rapporté, de ʿAbd Allāh ibn Abī Bakr ibn Muḥammad ibn ʿAmr ibn Ḥazm, que le frère de Miqyas ibn Ṣubāba, Hishām, fut tué le jour des Banū al-Muṣṭaliq : un musulman le tua en le croyant polythéiste. Miqyas vint en affichant l''islam pour réclamer le prix du sang de son frère. Quand il l''eut pris, il assaillit celui qui avait tué son frère, le tua et retourna à La Mecque en polythéiste. Quand le Messager d''Allah ﷺ déclara son sang licite, il fut tué entre aṣ-Ṣafā et al-Marwa. Ibn Isḥāq et al-Bayhaqī ont mentionné les vers qu''il dit quand il tua celui qui avait tué son frère :
+
+
+        Mon âme est guérie par celui qui a passé la nuit dans la plaine, étendu, / les veines du cou ensanglantant ses deux vêtements.
+
+
+        Les soucis de l''âme, avant qu''il ne fût tué, / venaient à moi et me faisaient oublier la douceur des lits.
+
+
+        Par lui j''ai tué pour Fihr et j''ai fait porter son prix du sang / aux chefs des Banū an-Najjār, les maîtres de Fāriʿ.
+
+
+        J''ai dénoué par lui mon vœu et j''ai atteint ma vengeance, / et je fus le premier à revenir aux idoles.
+
+
+        Je dis : on a dit que les deux chanteuses dont le sang fut déclaré licite étaient à ce Miqyas ibn Ṣubāba, et que son cousin le tua entre aṣ-Ṣafā et al-Marwa. Certains dirent : c''est az-Zubayr ibn al-ʿAwwām, qu''Allah l''agrée, qui tua Ibn Khaṭal.'
+      en: 'As for ''Abd Allah ibn Sa''d ibn Abi Sarh, he hid with ''Uthman ibn ''Affan. When the Messenger of Allah ﷺ called the people to the pledge, he brought him, made him stand before the Prophet ﷺ and said: "O Messenger of Allah, accept the pledge of ''Abd Allah." He raised his head and looked at him, three times, refusing each time, then accepted his pledge after the third. Then he turned to his companions and said: "Was there not among you a sensible man who would rise to this one, when he saw me hold back my hand from his pledge, and kill him?" They said: "How should we know, O Messenger of Allah, what was in your mind? Why did you not signal to us with your eye?" He said: "It does not befit a prophet to have treachery of the eyes." Abu Dawud and an-Nasa''i reported it, with their chain, in like manner.
+
+
+        Al-Bayhaqi said, with his chain, from Anas ibn Malik: the Messenger of Allah ﷺ granted safety to the people on the day of the conquest of Mecca, except four: ''Abd al-''Uzza ibn Khatal, Miqyas ibn Subaba, ''Abd Allah ibn Sa''d ibn Abi Sarh and Umm Sara. As for ''Abd al-''Uzza ibn Khatal, he was killed while clinging to the coverings of the Kaaba. He said: a man had vowed to kill ''Abd Allah ibn Sa''d ibn Abi Sarh if he saw him. He was the foster brother of ''Uthman ibn ''Affan, who brought him to the Messenger of Allah ﷺ to intercede for him. When the Ansari caught sight of him, he girded on his sword, then came to him and found him in the circle of the Messenger of Allah ﷺ. He began to waver, loath to go forward to him. The Prophet ﷺ stretched out his hand and accepted his pledge, then said to the Ansari: "I waited for you to fulfill your vow." He said: "O Messenger of Allah, I was in awe of you. Why did you not wink at me?" He said: "It is not for the Prophet to wink."
+
+
+        As for Miqyas ibn Subaba, he mentioned his story: he killed a Muslim man after embracing Islam, then apostatized. He said: as for Umm Sara, she was a freedwoman of Quraysh. She came to the Prophet ﷺ and complained to him of her need; he gave her something. Then a man sent with her a letter to the people of Mecca; and he mentioned the story of Hatib ibn Abi Balta''a.
+
+
+        Muhammad ibn Ishaq reported, from ''Abd Allah ibn Abi Bakr ibn Muhammad ibn ''Amr ibn Hazm, that the brother of Miqyas ibn Subaba, Hisham, was killed on the day of the Banu al-Mustaliq: a Muslim killed him, thinking him a polytheist. Miqyas came making a show of Islam to claim the blood-price of his brother. When he had taken it, he assaulted his brother''s killer, killed him and went back to Mecca as a polytheist. When the Messenger of Allah ﷺ declared his blood licit, he was killed between as-Safa and al-Marwa. Ibn Ishaq and al-Bayhaqi mentioned the verses he spoke when he killed his brother''s killer:
+
+
+        My soul is healed by the one who spent the night in the plain, laid out, / the blood of the neck veins staining his two garments.
+
+
+        Before he was killed the cares of the soul / would come and make me forget the softness of beds.
+
+
+        By him I killed for Fihr and loaded his blood-price / on the chiefs of the Banu an-Najjar, the lords of Fari''.
+
+
+        I loosed by him my vow and attained my revenge, / and I was the first to go back to the idols.
+
+
+        I say: it has been said that the two singing girls whose blood was declared licit belonged to this Miqyas ibn Subaba, and that his cousin killed him between as-Safa and al-Marwa. Some said: it was az-Zubayr ibn al-''Awwam, may Allah be pleased with him, who killed Ibn Khatal.'
+      id: 'Adapun ''Abdullah bin Sa''d bin Abi Sarh, ia bersembunyi di tempat ''Utsman bin ''Affan. Ketika Rasulullah ﷺ menyeru orang-orang kepada baiat, ''Utsman membawanya, menghadapkannya kepada Nabi ﷺ dan berkata: "Wahai Rasulullah, terimalah baiat ''Abdullah." Beliau mengangkat kepalanya dan memandangnya tiga kali, setiap kali menolak, kemudian menerima baiatnya setelah yang ketiga. Lalu beliau menghadap para sahabatnya dan bersabda: "Tidak adakah di antara kalian seorang yang bijak yang bangkit kepada orang ini ketika melihatku menahan tanganku dari baiatnya lalu membunuhnya?" Mereka berkata: "Bagaimana kami tahu, wahai Rasulullah, apa yang ada dalam hatimu? Mengapa engkau tidak memberi isyarat kepada kami dengan matamu?" Beliau bersabda: "Tidak pantas bagi seorang nabi memiliki pengkhianatan mata." Abu Dawud dan an-Nasa''i meriwayatkannya, dengan sanad mereka, serupa dengannya.
+
+
+        Al-Baihaqi berkata, dengan sanadnya, dari Anas bin Malik: Rasulullah ﷺ memberi keamanan kepada orang-orang pada hari penaklukan Makkah, kecuali empat: ''Abdul ''Uzza bin Khathal, Miqyas bin Shubabah, ''Abdullah bin Sa''d bin Abi Sarh dan Ummu Sarah. Adapun ''Abdul ''Uzza bin Khathal, ia dibunuh ketika bergantung pada kain penutup Ka''bah. Ia berkata: seorang laki-laki bernazar akan membunuh ''Abdullah bin Sa''d bin Abi Sarh jika melihatnya. Ia adalah saudara sesusuan ''Utsman bin ''Affan, yang membawanya kepada Rasulullah ﷺ untuk memberi syafaat baginya. Ketika orang Anshar itu melihatnya, ia menyandang pedangnya, lalu mendatanginya dan mendapatinya di majelis Rasulullah ﷺ. Ia pun ragu-ragu dan enggan maju kepadanya. Nabi ﷺ mengulurkan tangannya dan menerima baiatnya, kemudian bersabda kepada orang Anshar itu: "Aku telah menunggumu memenuhi nazarmu." Ia berkata: "Wahai Rasulullah, aku segan kepadamu. Mengapa engkau tidak mengedipkan mata kepadaku?" Beliau bersabda: "Tidaklah patut bagi Nabi mengedipkan mata."
+
+
+        Adapun Miqyas bin Shubabah, ia menyebutkan kisahnya: ia membunuh seorang muslim setelah masuk Islam, kemudian murtad. Ia berkata: adapun Ummu Sarah, ia maula Quraisy. Ia mendatangi Nabi ﷺ dan mengeluhkan kebutuhannya; beliau memberinya sesuatu. Kemudian seorang laki-laki mengirim surat bersamanya kepada penduduk Makkah; dan ia menyebutkan kisah Hathib bin Abi Balta''ah.
+
+
+        Muhammad bin Ishaq meriwayatkan, dari ''Abdullah bin Abi Bakar bin Muhammad bin ''Amr bin Hazm, bahwa saudara Miqyas bin Shubabah, Hisyam, terbunuh pada hari Bani al-Musthaliq: seorang muslim membunuhnya karena mengiranya musyrik. Miqyas datang dengan menampakkan Islam untuk menuntut diat saudaranya. Ketika telah mengambilnya, ia menyerang orang yang membunuh saudaranya, membunuhnya dan kembali ke Makkah sebagai musyrik. Ketika Rasulullah ﷺ menghalalkan darahnya, ia dibunuh di antara ash-Shafa dan al-Marwah. Ibnu Ishaq dan al-Baihaqi menyebutkan syairnya ketika ia membunuh orang yang membunuh saudaranya:
+
+
+        Jiwaku sembuh oleh orang yang bermalam di dataran, terbaring, / darah urat leher melumuri kedua pakaiannya.
+
+
+        Kegelisahan jiwa, sebelum ia terbunuh, / mendatangiku dan membuatku lupa akan lembutnya tempat tidur.
+
+
+        Dengannya aku membunuh untuk Fihr dan membebankan diatnya / kepada para pembesar Bani an-Najjar, para penguasa Fari''.
+
+
+        Dengannya aku melepas nazarku dan mencapai pembalasanku, / dan akulah yang pertama kembali kepada berhala-berhala.
+
+
+        Aku berkata: dikatakan bahwa kedua penyanyi yang darahnya dihalalkan adalah milik Miqyas bin Shubabah ini, dan bahwa sepupunya membunuhnya di antara ash-Shafa dan al-Marwah. Sebagian berkata: az-Zubair bin al-''Awwam, semoga Allah meridainya, yang membunuh Ibnu Khathal.'
+  quiz:
+  - block: 0
+    question:
+      ar: كم أحلت مكة لرسول الله ﷺ؟
+      fr: Combien de temps La Mecque fut-elle permise au Messager d'Allah ﷺ ?
+      en: How long was Mecca made lawful to the Messenger of Allah ﷺ?
+      id: Berapa lama Makkah dihalalkan bagi Rasulullah ﷺ?
+    options:
+      ar:
+      - ساعة من نهار
+      - ثلاثة أيام
+      - شهر رمضان
+      - سنة كاملة
+      fr:
+      - Une heure d'un jour
+      - Trois jours
+      - Le mois de ramadan
+      - Une année entière
+      en:
+      - An hour of a day
+      - Three days
+      - The month of Ramadan
+      - A whole year
+      id:
+      - Sesaat dari satu hari
+      - Tiga hari
+      - Bulan Ramadhan
+      - Setahun penuh
+  - block: 2
+    question:
+      ar: بم عهد رسول الله ﷺ إلى أمرائه؟
+      fr: Que recommanda le Messager d'Allah ﷺ à ses chefs ?
+      en: What did the Messenger of Allah ﷺ enjoin on his commanders?
+      id: Apa pesan Rasulullah ﷺ kepada para panglimanya?
+    options:
+      ar:
+      - ألا يقاتلوا إلا من قاتلهم
+      - أن يدخلوا ليلا
+      - أن يهدموا الدور
+      - أن يأسروا الجميع
+      fr:
+      - De ne combattre que ceux qui les combattraient
+      - D'entrer de nuit
+      - De détruire les maisons
+      - De capturer tout le monde
+      en:
+      - To fight only those who fought them
+      - To enter by night
+      - To destroy the houses
+      - To capture everyone
+      id:
+      - Agar hanya memerangi yang memerangi mereka
+      - Agar masuk di malam hari
+      - Agar merobohkan rumah-rumah
+      - Agar menawan semua orang
+  - block: 6
+    question:
+      ar: ما الذي عاهد عليه عكرمة ربه في البحر؟
+      fr: Quel engagement ʿIkrima prit-il en pleine mer ?
+      en: What pledge did 'Ikrima make at sea?
+      id: Janji apa yang dibuat 'Ikrimah di tengah laut?
+    options:
+      ar:
+      - أن يضع يده في يد محمد ﷺ
+      - أن يرحل إلى الحبشة
+      - أن يعتزل الناس
+      - أن يبني سفينة
+      fr:
+      - Aller mettre sa main dans celle de Muḥammad ﷺ
+      - Partir en Abyssinie
+      - S'isoler des gens
+      - Construire un bateau
+      en:
+      - To put his hand in the hand of Muhammad ﷺ
+      - To leave for Abyssinia
+      - To withdraw from people
+      - To build a ship
+      id:
+      - Meletakkan tangannya di tangan Muhammad ﷺ
+      - Pergi ke Habasyah
+      - Mengasingkan diri
+      - Membangun kapal
+- id: entree.06
+  title:
+    ar: قد أجرنا من أجرت
+    fr: La protection d'Umm Hāniʾ
+    en: The protection of Umm Hani'
+    id: Perlindungan Ummu Hani'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 299
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: حدثني سعيد بن أبى هند عن أبى مرة مولى عقيل بن أبى طالب أن أم هانئ ابنة أبى طالب قالت: لما نزل رسول الله ﷺ بأعلى مكة فر إليّ رجلان من أحمائى من بنى مخزوم - قال ابن هشام: هما الحارث بن هشام وزهير بن أبى أمية بن المغيرة - قال ابن إسحاق: وكانت عند هبيرة بن أبى وهب المخزومي، قالت فدخل على أخى على بن أبى طالب فقال والله لأقتلهما فأغلقت عليهما باب بيتي ثم جئت رسول الله ﷺ وهو بأعلى مكة فوجدته يغتسل من جفنة إن فيها لأثر العجين، وفاطمة ابنته تستره بثوبه، فلما اغتسل أخذ ثوبه فتوشح به ثم صلّى ثماني ركعات من الضحى ثم انصرف الى فقال «مرحبا وأهلا بأم هانئ ما جاء بك؟» فأخبرته خبر الرجلين وخبر على، فقال «قد أجرنا من أجرت وأمنا من أمنت فلا يقتلهما»'
+    text:
+      fr: 'Ibn Isḥāq dit, avec sa chaîne, d''Umm Hāniʾ, la fille d''Abū Ṭālib : quand le Messager d''Allah ﷺ fit halte en haut de La Mecque, deux hommes de ma belle-famille, des Banū Makhzūm, s''enfuirent chez moi. Ibn Hishām dit : ce sont al-Ḥārith ibn Hishām et Zuhayr ibn Abī Umayya ibn al-Mughīra. Ibn Isḥāq dit : elle était mariée à Hubayra ibn Abī Wahb al-Makhzūmī. Elle dit : mon frère ʿAlī ibn Abī Ṭālib entra chez moi et dit : « Par Allah, je les tuerai. » Je fermai sur eux la porte de ma maison, puis je vins au Messager d''Allah ﷺ, en haut de La Mecque. Je le trouvai qui se lavait dans une écuelle où il y avait des traces de pâte, tandis que Fāṭima, sa fille, le cachait avec son vêtement. Quand il se fut lavé, il prit son vêtement, s''en drapa et pria huit rakʿas du matin, puis se tourna vers moi et dit : « Bienvenue à Umm Hāniʾ, qu''est-ce qui t''amène ? » Je l''informai des deux hommes et de ʿAlī. Il dit : « Nous protégeons qui tu as protégé, et nous accordons la sauvegarde à qui tu l''as accordée. Qu''il ne les tue pas. »'
+      en: 'Ibn Ishaq said, with his chain, from Umm Hani'', the daughter of Abu Talib: when the Messenger of Allah ﷺ halted in the upper part of Mecca, two men of my husband''s family, of the Banu Makhzum, fled to me. Ibn Hisham said: they are al-Harith ibn Hisham and Zuhayr ibn Abi Umayya ibn al-Mughira. Ibn Ishaq said: she was married to Hubayra ibn Abi Wahb al-Makhzumi. She said: my brother ''Ali ibn Abi Talib came in to me and said: "By Allah, I will kill them." I shut the door of my house on them, then came to the Messenger of Allah ﷺ in the upper part of Mecca. I found him washing from a bowl in which there were traces of dough, while Fatima, his daughter, was screening him with his garment. When he had washed, he took his garment, wrapped himself in it and prayed eight rak''as of the forenoon, then turned to me and said: "Welcome to Umm Hani'', what brings you?" I told him about the two men and about ''Ali. He said: "We protect whom you have protected, and we grant safety to whom you have granted it. Let him not kill them."'
+      id: 'Ibnu Ishaq berkata, dengan sanadnya, dari Ummu Hani'', putri Abu Thalib: ketika Rasulullah ﷺ singgah di bagian atas Makkah, dua laki-laki dari keluarga suamiku, dari Bani Makhzum, lari kepadaku. Ibnu Hisyam berkata: keduanya adalah al-Harits bin Hisyam dan Zuhair bin Abi Umayyah bin al-Mughirah. Ibnu Ishaq berkata: ia istri Hubairah bin Abi Wahb al-Makhzumi. Ia berkata: saudaraku ''Ali bin Abi Thalib masuk menemuiku dan berkata: "Demi Allah, aku akan membunuh keduanya." Aku menutup pintu rumahku atas keduanya, lalu mendatangi Rasulullah ﷺ di bagian atas Makkah. Aku mendapatinya sedang mandi dari sebuah bejana yang di dalamnya ada bekas adonan, sementara Fathimah putrinya menutupinya dengan pakaiannya. Setelah mandi, beliau mengambil pakaiannya, menyelimutkannya, lalu shalat delapan rakaat dhuha, kemudian berpaling kepadaku dan bersabda: "Selamat datang, Ummu Hani'', apa yang membawamu?" Aku memberitahukan kepadanya tentang kedua laki-laki itu dan tentang ''Ali. Beliau bersabda: "Kami melindungi orang yang engkau lindungi dan memberi keamanan kepada orang yang engkau beri keamanan. Janganlah ia membunuh keduanya."'
+  - kind: text
+    folded: false
+    page: 300
+    quran_refs: []
+    text_ar: 'وقال البخاري ثنا أبو الوليد ثنا شعبة عن عمرو بن مرة عن ابن أبى ليلى قال: ما أخبرنا أحد أنه رأى النبي ﷺ يصلّى الضحى غير أم هانئ فإنها ذكرت يوم فتح مكة [أن النبي ﷺ] اغتسل في بيتها ثم صلّى ثمان ركعات، قالت ولم أره صلّى صلاة أخف منها غير أنه يتم الركوع والسجود. وفي صحيح مسلم من حديث الليث عن يزيد بن أبى حبيب عن سعد بن أبى هند أن أبا مرة مولى عقيل حدثه أن أم هانئ بنت أبى طالب حدثته أنه لما كان عام الفتح فرّ اليها رجلان من بنى مخزوم فأجارتهما، قالت فدخل على عليّ فقال أقتلهما، فلما سمعته أتيت رسول الله ﷺ وهو بأعلى مكة فلما رآني وقال «ما جاء بك؟» قلت يا نبي الله كنت أمنت رجلين من أحمائى فأراد على قتلهما، فقال رسول الله ﷺ «قد أجرنا من أجرت يا أم هانئ» ثم قام رسول الله ﷺ الى غسله فسترت عليه فاطمة ثم أخذ ثوبا فالتحف به ثم صلّى ثماني ركعات سبحة الضحى.'
+    text:
+      fr: 'Al-Bukhārī dit, avec sa chaîne, d''Ibn Abī Laylā : personne ne nous a informés qu''il ait vu le Prophète ﷺ prier la prière du matin (ḍuḥā), sauf Umm Hāniʾ. Elle a mentionné que, le jour de la conquête de La Mecque, [le Prophète ﷺ] se lava dans sa maison, puis pria huit rakʿas. Elle dit : je ne l''ai pas vu prier de prière plus légère que celle-là, sinon qu''il accomplissait pleinement l''inclinaison et la prosternation.
+
+
+        Et dans le Ṣaḥīḥ de Muslim, avec sa chaîne, d''Umm Hāniʾ bint Abī Ṭālib : l''année de la Conquête, deux hommes des Banū Makhzūm s''enfuirent chez elle, et elle leur accorda sa protection. Elle dit : ʿAlī entra chez moi et dit : « Je les tuerai. » Quand je l''entendis, je vins au Messager d''Allah ﷺ, en haut de La Mecque. Quand il me vit, il dit : « Qu''est-ce qui t''amène ? » Je dis : « Ô Prophète d''Allah, j''avais accordé la sauvegarde à deux hommes de ma belle-famille, et ʿAlī a voulu les tuer. » Le Messager d''Allah ﷺ dit : « Nous protégeons qui tu as protégé, ô Umm Hāniʾ. » Puis le Messager d''Allah ﷺ se leva pour se laver, et Fāṭima le cacha. Puis il prit un vêtement, s''en enveloppa et pria huit rakʿas, la prière surérogatoire du matin.'
+      en: 'Al-Bukhari said, with his chain, from Ibn Abi Layla: no one has told us that he saw the Prophet ﷺ pray the forenoon prayer (duha), except Umm Hani''. She mentioned that on the day of the conquest of Mecca [the Prophet ﷺ] washed in her house, then prayed eight rak''as. She said: I have not seen him pray a prayer lighter than that, except that he completed the bowing and the prostration.
+
+
+        And in the Sahih of Muslim, with his chain, from Umm Hani'' bint Abi Talib: in the year of the Conquest, two men of the Banu Makhzum fled to her, and she granted them protection. She said: ''Ali came in to me and said: "I will kill them." When I heard him, I came to the Messenger of Allah ﷺ in the upper part of Mecca. When he saw me, he said: "What brings you?" I said: "O Prophet of Allah, I had granted safety to two men of my husband''s family, and ''Ali wanted to kill them." The Messenger of Allah ﷺ said: "We protect whom you have protected, O Umm Hani''." Then the Messenger of Allah ﷺ got up to wash, and Fatima screened him. Then he took a garment, wrapped himself in it and prayed eight rak''as, the voluntary prayer of the forenoon.'
+      id: 'Al-Bukhari berkata, dengan sanadnya, dari Ibnu Abi Laila: tidak seorang pun memberitahu kami bahwa ia melihat Nabi ﷺ shalat Dhuha, kecuali Ummu Hani''. Ia menyebutkan bahwa pada hari penaklukan Makkah [Nabi ﷺ] mandi di rumahnya, lalu shalat delapan rakaat. Ia berkata: aku tidak pernah melihatnya mengerjakan shalat yang lebih ringan daripada itu, hanya saja beliau menyempurnakan rukuk dan sujud.
+
+
+        Dan dalam Shahih Muslim, dengan sanadnya, dari Ummu Hani'' binti Abi Thalib: pada tahun Penaklukan, dua laki-laki dari Bani Makhzum lari kepadanya, lalu ia memberi keduanya perlindungan. Ia berkata: ''Ali masuk menemuiku dan berkata: "Aku akan membunuh keduanya." Ketika aku mendengarnya, aku mendatangi Rasulullah ﷺ di bagian atas Makkah. Ketika melihatku, beliau bersabda: "Apa yang membawamu?" Aku berkata: "Wahai Nabi Allah, aku telah memberi keamanan kepada dua laki-laki dari keluarga suamiku, dan ''Ali hendak membunuh keduanya." Rasulullah ﷺ bersabda: "Kami melindungi orang yang engkau lindungi, wahai Ummu Hani''." Kemudian Rasulullah ﷺ berdiri untuk mandi, dan Fathimah menutupinya. Kemudian beliau mengambil pakaian, berselimut dengannya dan shalat delapan rakaat, shalat sunnah dhuha.'
+  - kind: discussion
+    folded: true
+    page: 300
+    quran_refs: []
+    text_ar: وفي رواية أنها دخلت عليه وهو يغتسل وفاطمة ابنته تستره بثوب، فقال «من هذه؟» قالت أم هانئ قال «مرحبا بأمّ هانئ» قالت يا رسول الله زعم ابن أم على بن أبى طالب أنه قاتل رجلين قد أجرتهما؟ فقال «قد أجرنا من أجرت يا أم هانئ» قالت ثم صلّى ثماني ركعات وذلك ضحى فظن كثير من العلماء أن هذه كانت صلاة الضحى. وقال آخرون بل كانت هذه صلاة الفتح وجاء التصريح بانه كان يسلم من كل ركعتين وهو يرد على السهيليّ وغيره ممن يزعم أن صلاة الفتح تكون ثمانيا بتسليمة واحدة، وقد صلّى سعد بن أبى وقاص يوم فتح المدائن في إيوان كسرى ثماني ركعات يسلم من كل ركعتين ولله الحمد.
+    text:
+      fr: 'Dans une version, elle entra chez lui alors qu''il se lavait et que sa fille Fāṭima le cachait avec un vêtement. Il dit : « Qui est-ce ? » Elle dit : « Umm Hāniʾ. » Il dit : « Bienvenue à Umm Hāniʾ. » Elle dit : « Ô Messager d''Allah, le fils de ma mère, ʿAlī ibn Abī Ṭālib, prétend qu''il va tuer deux hommes à qui j''ai accordé ma protection. » Il dit : « Nous protégeons qui tu as protégé, ô Umm Hāniʾ. » Elle dit : puis il pria huit rakʿas, et c''était le matin. Beaucoup de savants ont pensé que c''était la prière du ḍuḥā. D''autres ont dit : c''était plutôt la prière de la Conquête. Il est venu en termes explicites qu''il saluait toutes les deux rakʿas ; et cela répond à as-Suhaylī et à d''autres qui prétendent que la prière de la Conquête est de huit rakʿas avec une seule salutation. Saʿd ibn Abī Waqqāṣ pria, le jour de la conquête d''al-Madāʾin, dans l''īwān de Chosroès, huit rakʿas en saluant toutes les deux rakʿas. Louange à Allah.'
+      en: 'In one version, she came in to him while he was washing and his daughter Fatima was screening him with a garment. He said: "Who is this?" She said: "Umm Hani''." He said: "Welcome to Umm Hani''." She said: "O Messenger of Allah, my mother''s son, ''Ali ibn Abi Talib, claims that he will kill two men to whom I have granted protection." He said: "We protect whom you have protected, O Umm Hani''." She said: then he prayed eight rak''as, and that was in the forenoon. Many of the scholars thought that this was the duha prayer. Others said: rather this was the prayer of the Conquest. It has come in explicit terms that he used to give the salutation after every two rak''as; and that answers as-Suhayli and others who claim that the prayer of the Conquest is eight with a single salutation. Sa''d ibn Abi Waqqas prayed, on the day of the conquest of al-Mada''in, in the iwan of Chosroes, eight rak''as, giving the salutation after every two rak''as. Praise be to Allah.'
+      id: 'Dalam suatu riwayat, ia masuk menemuinya ketika beliau sedang mandi dan putrinya, Fathimah, menutupinya dengan pakaian. Beliau bersabda: "Siapa ini?" Ia berkata: "Ummu Hani''." Beliau bersabda: "Selamat datang, Ummu Hani''." Ia berkata: "Wahai Rasulullah, putra ibuku, ''Ali bin Abi Thalib, menyatakan bahwa ia akan membunuh dua laki-laki yang telah kuberi perlindungan." Beliau bersabda: "Kami melindungi orang yang engkau lindungi, wahai Ummu Hani''." Ia berkata: kemudian beliau shalat delapan rakaat, dan itu pada waktu dhuha. Banyak ulama mengira bahwa ini shalat Dhuha. Yang lain berkata: bahkan ini shalat Penaklukan. Telah datang secara tegas bahwa beliau mengucapkan salam setiap dua rakaat; dan ini membantah as-Suhaili dan lainnya yang menyatakan bahwa shalat Penaklukan delapan rakaat dengan satu salam. Sa''d bin Abi Waqqash, pada hari penaklukan al-Mada''in, shalat di iwan Kisra delapan rakaat dengan salam setiap dua rakaat. Segala puji bagi Allah.'
+  quiz:
+  - block: 0
+    question:
+      ar: من أجارت أم هانئ؟
+      fr: Qui Umm Hāniʾ protégea-t-elle ?
+      en: Whom did Umm Hani' protect?
+      id: Siapa yang dilindungi Ummu Hani'?
+    options:
+      ar:
+      - رجلين من بني مخزوم
+      - أبا سفيان وابنه
+      - وفدا من ثقيف
+      - عبدين هاربين
+      fr:
+      - Deux hommes des Banū Makhzūm
+      - Abū Sufyān et son fils
+      - Une délégation de Thaqīf
+      - Deux esclaves en fuite
+      en:
+      - Two men of the Banu Makhzum
+      - Abu Sufyan and his son
+      - A delegation of Thaqif
+      - Two runaway slaves
+      id:
+      - Dua laki-laki dari Bani Makhzum
+      - Abu Sufyan dan putranya
+      - Utusan Tsaqif
+      - Dua budak yang lari
+  - block: 0
+    question:
+      ar: بم أجابها رسول الله ﷺ؟
+      fr: Que lui répondit le Messager d'Allah ﷺ ?
+      en: What did the Messenger of Allah ﷺ answer her?
+      id: Apa jawaban Rasulullah ﷺ kepadanya?
+    options:
+      ar:
+      - قد أجرنا من أجرت
+      - لا جوار لامرأة
+      - اسألي عليا
+      - ليخرجا من مكة
+      fr:
+      - Nous protégeons qui tu as protégé
+      - Une femme n'accorde pas protection
+      - Demande à ʿAlī
+      - Qu'ils quittent La Mecque
+      en:
+      - We protect whom you have protected
+      - A woman grants no protection
+      - Ask 'Ali
+      - Let them leave Mecca
+      id:
+      - Kami melindungi orang yang engkau lindungi
+      - Perempuan tidak memberi perlindungan
+      - Tanyalah 'Ali
+      - Biarlah keduanya keluar dari Makkah
+  - block: 1
+    question:
+      ar: كم ركعة صلى النبي ﷺ يومئذ؟
+      fr: Combien de rakʿas le Prophète ﷺ pria-t-il ce jour-là ?
+      en: How many rak'as did the Prophet ﷺ pray that day?
+      id: Berapa rakaat Nabi ﷺ shalat pada hari itu?
+    options:
+      ar:
+      - ثماني ركعات
+      - ركعتين
+      - أربع ركعات
+      - اثنتي عشرة ركعة
+      fr:
+      - Huit
+      - Deux
+      - Quatre
+      - Douze
+      en:
+      - Eight
+      - Two
+      - Four
+      - Twelve
+      id:
+      - Delapan
+      - Dua
+      - Empat
+      - Dua belas

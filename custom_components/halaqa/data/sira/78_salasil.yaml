@@ -1,0 +1,940 @@
+format: halaqa-sira/1
+chapter:
+  id: salasil
+  order: 78
+  title:
+    ar: ذات السلاسل وسيف البحر
+    fr: Dhāt as-Salāsil et le rivage de la mer
+    en: Dhat as-Salasil and the seashore
+    id: Dzatus Salasil dan tepi laut
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 4, p. 273-277, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: salasil.01
+  title:
+    ar: غزوة ذات السلاسل
+    fr: L'expédition de Dhāt as-Salāsil
+    en: The expedition of Dhat as-Salasil
+    id: Perang Dzatus Salasil
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 273
+    quran_refs: []
+    text_ar: '§غزوة ذات السلاسل§ ذكرها الحافظ البيهقي هاهنا قبل غزوة الفتح، فساق من طريق موسى بن عقبة وعروة بن الزبير قالا: بعث رسول الله ﷺ عمرو بن العاص الى ذات السلاسل من مشارف الشام في بلىّ وعبد الله ومن يليهم من قضاعة. قال عروة بن الزبير وبنو بلى أخوال العاص بن وائل، فلما صار الى هناك خاف من كثرة عدوه فبعث الى رسول الله ﷺ يستمده، فندب رسول الله ﷺ المهاجرين الأولين فانتدب أبو بكر وعمر في جماعة من سراة المهاجرين رضي الله عنهم أجمعين، وأمّر عليهم رسول الله ﷺ أبا عبيدة بن الجراح. قال موسى بن عقبة فلما قدموا على عمرو قال أنا أميركم وأنا أرسلت الى رسول الله ﷺ أستمده بكم، فقال المهاجرون بل أنت أمير أصحابك وأبو عبيدة أمير المهاجرين، فقال عمرو إنما أنتم مدد أمددته، فلما رأى ذلك أبو عبيدة - وكان رجل حسن الخلق لين الشيمة - قال: تعلم يا عمرو أن آخر ما عهد الى رسول الله ﷺ أن قال: «إذا قدمت على صاحبك فتطاوعا» وإنك إن عصيتني لأطيعنك. فسلم أبو عبيدة الامارة لعمرو بن العاص.'
+    text:
+      fr: '§L''expédition de Dhāt as-Salāsil§
+
+
+        Le ḥāfiẓ al-Bayhaqī l''a mentionnée ici, avant l''expédition de la Conquête. Il a cité, par la voie de Mūsā ibn ʿUqba et de ʿUrwa ibn az-Zubayr, sans citer le Compagnon : le Messager d''Allah ﷺ envoya ʿAmr ibn al-ʿĀṣ à Dhāt as-Salāsil, aux abords du Shām, chez Balī, ʿAbd Allāh et ceux de Quḍāʿa qui les avoisinent. ʿUrwa ibn az-Zubayr dit : les Banū Balī étaient les oncles maternels d''al-ʿĀṣ ibn Wāʾil. Quand il fut là-bas, il eut peur du grand nombre de ses ennemis et envoya demander du renfort au Messager d''Allah ﷺ. Le Messager d''Allah ﷺ appela les premiers Émigrés, et Abū Bakr et ʿUmar répondirent, avec un groupe des nobles des Émigrés, qu''Allah les agrée tous. Le Messager d''Allah ﷺ mit à leur tête Abū ʿUbayda ibn al-Jarrāḥ.
+
+
+        Mūsā ibn ʿUqba dit : quand ils arrivèrent chez ʿAmr, il dit : « Je suis votre chef, et c''est moi qui ai envoyé vers le Messager d''Allah ﷺ demander votre renfort. » Les Émigrés dirent : « Non, tu es le chef de tes compagnons, et Abū ʿUbayda est le chef des Émigrés. » ʿAmr dit : « Vous n''êtes qu''un renfort qu''on m''a envoyé. » Quand Abū ʿUbayda vit cela (c''était un homme de bon caractère et de nature douce), il dit : « Sache, ô ʿAmr, que la dernière chose que m''a recommandée le Messager d''Allah ﷺ est qu''il a dit : “Quand tu arriveras chez ton compagnon, obéissez-vous l''un à l''autre.” Et si tu me désobéis, moi, je t''obéirai. » Et Abū ʿUbayda remit le commandement à ʿAmr ibn al-ʿĀṣ.'
+      en: '§The expedition of Dhat as-Salasil§
+
+
+        The hafiz al-Bayhaqi mentioned it here, before the expedition of the Conquest. He cited, by way of Musa ibn ''Uqba and ''Urwa ibn az-Zubayr, without naming the Companion: the Messenger of Allah ﷺ sent ''Amr ibn al-''As to Dhat as-Salasil, on the approaches of ash-Sham, among Bali, ''Abd Allah and those of Quda''a who neighbor them. ''Urwa ibn az-Zubayr said: the Banu Bali were the maternal uncles of al-''As ibn Wa''il. When he was there, he feared the great number of his enemies and sent to the Messenger of Allah ﷺ asking for reinforcement. The Messenger of Allah ﷺ called on the first Emigrants, and Abu Bakr and ''Umar answered, with a group of the nobles of the Emigrants, may Allah be pleased with them all. The Messenger of Allah ﷺ put Abu ''Ubayda ibn al-Jarrah in command of them.
+
+
+        Musa ibn ''Uqba said: when they came to ''Amr, he said: "I am your commander, and it is I who sent to the Messenger of Allah ﷺ asking to be reinforced with you." The Emigrants said: "No, you are the commander of your companions, and Abu ''Ubayda is the commander of the Emigrants." ''Amr said: "You are only a reinforcement sent to me." When Abu ''Ubayda saw that (he was a man of good character and gentle nature), he said: "Know, O ''Amr, that the last thing the Messenger of Allah ﷺ enjoined on me is that he said: ‘When you come to your companion, obey one another.’ And if you disobey me, I will obey you." And Abu ''Ubayda handed over the command to ''Amr ibn al-''As.'
+      id: '§Perang Dzatus Salasil§
+
+
+        Al-Hafizh al-Baihaqi menyebutkannya di sini, sebelum perang Penaklukan. Ia mengemukakan, melalui jalur Musa bin ''Uqbah dan ''Urwah bin az-Zubair, tanpa menyebut sahabat: Rasulullah ﷺ mengutus ''Amr bin al-''Ash ke Dzatus Salasil di pinggiran Syam, pada Bali, ''Abdullah dan yang berdekatan dengan mereka dari Qudha''ah. ''Urwah bin az-Zubair berkata: Bani Bali adalah paman-paman dari pihak ibu bagi al-''Ash bin Wa''il. Ketika sampai di sana, ia takut akan banyaknya musuh, lalu mengirim orang kepada Rasulullah ﷺ meminta bala bantuan. Rasulullah ﷺ menyeru kaum Muhajirin yang pertama, lalu Abu Bakar dan ''Umar menyambutnya bersama sekelompok pembesar Muhajirin, semoga Allah meridai mereka semua. Rasulullah ﷺ mengangkat Abu ''Ubaidah bin al-Jarrah memimpin mereka.
+
+
+        Musa bin ''Uqbah berkata: ketika mereka datang kepada ''Amr, ia berkata: "Aku pemimpin kalian, dan akulah yang mengirim orang kepada Rasulullah ﷺ meminta bantuan dengan kalian." Kaum Muhajirin berkata: "Tidak, engkau pemimpin kawan-kawanmu, dan Abu ''Ubaidah pemimpin kaum Muhajirin." ''Amr berkata: "Kalian hanyalah bala bantuan yang dikirim kepadaku." Ketika Abu ''Ubaidah melihat hal itu (ia seorang yang baik akhlaknya dan lembut perangainya), ia berkata: "Ketahuilah, wahai ''Amr, bahwa hal terakhir yang dipesankan Rasulullah ﷺ kepadaku adalah beliau bersabda: ‘Jika engkau sampai kepada kawanmu, hendaklah kalian saling menaati.’ Dan jika engkau tidak menaatiku, sungguh aku akan menaatimu." Maka Abu ''Ubaidah menyerahkan kepemimpinan kepada ''Amr bin al-''Ash.'
+  - kind: text
+    folded: false
+    page: 273
+    quran_refs: []
+    text_ar: 'وقال محمد بن إسحاق حدثني محمد ابن عبد الرحمن بن عبد الله بن الحصين التميمي قال: بعث رسول الله ﷺ عمرو بن العاص يستنفر العرب الى الإسلام [حاشية: في ابن هشام: الى الشام وأحسبه خطأ.] وذلك أن أم العاص بن وائل كانت من بنى بلى فبعثه رسول الله ﷺ اليهم يتألفهم بذلك، حتى إذا كان على ماء بأرض جذام يقال له السلاسل - وبه سميت تلك الغزوة ذات السلاسل - قال فلما كان عليه وخاف بعث الى رسول الله ﷺ يستمده فبعث اليه أبا عبيدة بن الجراح في المهاجرين الأولين فيهم أبو بكر وعمر، وقال لأبى عبيدة حين وجهه «لا تختلفا» فخرج أبو عبيدة حتى إذا قدم عليه قال له عمرو: إنما جئت مددا لي، فقال له أبو عبيدة لا ولكنى على ما أنا عليه وأنت على ما أنت عليه. وكان أبو عبيدة رجلا لينا سهلا، هينا عليه أمر الدنيا. فقال له عمرو أنت مددى فقال له أبو عبيدة يا عمرو إن رسول الله ﷺ قد قال لي «لا تختلفا» وإنك إن عصيتني أطعتك، فقال له عمرو فانى أمير عليك وإنما أنت مدد لي، قال فدونك فصلّى عمرو بن العاص بالناس.'
+    text:
+      fr: 'Muḥammad ibn Isḥāq dit, de Muḥammad ibn ʿAbd ar-Raḥmān ibn ʿAbd Allāh ibn al-Ḥuṣayn at-Tamīmī : le Messager d''Allah ﷺ envoya ʿAmr ibn al-ʿĀṣ appeler les Arabes à l''islam [note de l''édition : chez Ibn Hishām : vers le Shām, et je pense que c''est une erreur]. C''est que la mère d''al-ʿĀṣ ibn Wāʾil était des Banū Balī ; le Messager d''Allah ﷺ l''envoya donc vers eux pour gagner ainsi leurs cœurs. Il fut près d''une eau, dans la terre de Judhām, appelée as-Salāsil, et c''est d''elle que cette expédition a tiré son nom de Dhāt as-Salāsil. Il dit : quand il y fut, il eut peur et envoya demander du renfort au Messager d''Allah ﷺ. Il lui envoya Abū ʿUbayda ibn al-Jarrāḥ avec les premiers Émigrés, dont Abū Bakr et ʿUmar, et dit à Abū ʿUbayda, quand il l''envoya : « Ne soyez pas en désaccord. »
+
+
+        Abū ʿUbayda partit et, quand il arriva chez lui, ʿAmr lui dit : « Tu n''es venu qu''en renfort pour moi. » Abū ʿUbayda lui dit : « Non, mais je suis sur ce qui m''a été confié, et tu es sur ce qui t''a été confié. » Abū ʿUbayda était un homme doux et facile, pour qui l''affaire de ce bas monde comptait peu. ʿAmr lui dit : « Tu es mon renfort. » Abū ʿUbayda lui dit : « Ô ʿAmr, le Messager d''Allah ﷺ m''a dit : “Ne soyez pas en désaccord.” Si tu me désobéis, je t''obéis. » ʿAmr lui dit : « Alors je suis ton chef, et tu n''es qu''un renfort pour moi. » Il dit : « À toi. » Et ʿAmr ibn al-ʿĀṣ dirigea la prière des gens.'
+      en: 'Muhammad ibn Ishaq said, from Muhammad ibn ''Abd ar-Rahman ibn ''Abd Allah ibn al-Husayn at-Tamimi: the Messenger of Allah ﷺ sent ''Amr ibn al-''As to call the Arabs out to Islam [note from the edition: in Ibn Hisham: to ash-Sham, and I think it is a mistake]. That is because the mother of al-''As ibn Wa''il was of the Banu Bali; so the Messenger of Allah ﷺ sent him to them to win their hearts by that. He was at a water in the land of Judham called as-Salasil, and it is from it that this expedition was named Dhat as-Salasil. He said: when he was at it, he was afraid and sent to the Messenger of Allah ﷺ asking for reinforcement. He sent him Abu ''Ubayda ibn al-Jarrah with the first Emigrants, among them Abu Bakr and ''Umar, and said to Abu ''Ubayda when he sent him off: "Do not disagree."
+
+
+        Abu ''Ubayda went out and, when he came to him, ''Amr said to him: "You have come only as reinforcement for me." Abu ''Ubayda said to him: "No, but I am over what I am over, and you are over what you are over." Abu ''Ubayda was a gentle, easygoing man, to whom the affair of this world mattered little. ''Amr said to him: "You are my reinforcement." Abu ''Ubayda said to him: "O ''Amr, the Messenger of Allah ﷺ said to me: ‘Do not disagree.’ If you disobey me, I obey you." ''Amr said to him: "Then I am commander over you, and you are only a reinforcement for me." He said: "It is yours." And ''Amr ibn al-''As led the people in prayer.'
+      id: 'Muhammad bin Ishaq berkata, dari Muhammad bin ''Abdurrahman bin ''Abdullah bin al-Hushain at-Tamimi: Rasulullah ﷺ mengutus ''Amr bin al-''Ash untuk menyeru orang-orang Arab kepada Islam [catatan edisi: pada Ibnu Hisyam: ke Syam, dan kukira itu keliru]. Itu karena ibu al-''Ash bin Wa''il berasal dari Bani Bali; maka Rasulullah ﷺ mengutusnya kepada mereka untuk melunakkan hati mereka dengan itu. Ia berada di suatu mata air di tanah Judzam yang disebut as-Salasil, dan dengan nama itulah perang tersebut disebut Dzatus Salasil. Ia berkata: ketika berada di sana, ia takut dan mengirim orang kepada Rasulullah ﷺ meminta bala bantuan. Beliau mengirimkan kepadanya Abu ''Ubaidah bin al-Jarrah bersama kaum Muhajirin yang pertama, di antaranya Abu Bakar dan ''Umar, dan bersabda kepada Abu ''Ubaidah ketika mengutusnya: "Janganlah kalian berselisih."
+
+
+        Abu ''Ubaidah berangkat, dan ketika ia sampai kepadanya, ''Amr berkata kepadanya: "Engkau datang hanya sebagai bala bantuan untukku." Abu ''Ubaidah berkata kepadanya: "Tidak, tetapi aku atas apa yang ada padaku dan engkau atas apa yang ada padamu." Abu ''Ubaidah seorang yang lembut dan mudah, urusan dunia ringan baginya. ''Amr berkata kepadanya: "Engkau bala bantuanku." Abu ''Ubaidah berkata kepadanya: "Wahai ''Amr, Rasulullah ﷺ telah bersabda kepadaku: ‘Janganlah kalian berselisih.’ Jika engkau tidak menaatiku, aku menaatimu." ''Amr berkata kepadanya: "Kalau begitu aku pemimpin atasmu, dan engkau hanyalah bala bantuan bagiku." Ia berkata: "Silakan." Maka ''Amr bin al-''Ash mengimami orang-orang.'
+  - kind: text
+    folded: false
+    page: 274
+    quran_refs: []
+    text_ar: 'وقال الواقدي: حدثني ربيعة بن عثمان عن يزيد بن رومان أن أبا عبيدة لما آب الى عمرو ابن العاص فصاروا خمسمائة فساروا الليل والنهار حتى وطئ بلاد بلى ودوخها، وكلما انتهى الى موضع بلغه أنه قد كان بهذا الموضع جمع فلما سمعوا بك تفرقوا حتى انتهى الى أقصى بلاد بلى وعذرة وبلقين ولقي في آخر ذلك جمعا ليس بالكثير فاقتتلوا ساعة، وتراموا بالنبل ساعة، ورمى يومئذ عامر بن ربيعة وأصيب ذراعه، وحمل المسلمون عليهم فهزموا وأعجزوا هربا في البلاد وتفرقوا ودوخ عمرو ما هناك أو قام أياما لا يسمع لهم بجمع ولا مكان صاروا فيه، وكان يبعث أصحاب الخيل فيأتون بالشاء والنعم فكانوا ينحرون ويذبحون ولم يكن في ذلك أكثر من ذلك، ولم تكن غنائم تقسم.'
+    text:
+      fr: 'Al-Wāqidī dit, avec sa chaîne, de Yazīd ibn Rūmān : quand Abū ʿUbayda se rendit chez ʿAmr ibn al-ʿĀṣ, ils furent cinq cents. Ils marchèrent nuit et jour, jusqu''à ce qu''il foulât le pays de Balī et le soumît. Chaque fois qu''il arrivait à un endroit, il apprenait qu''une troupe s''y était trouvée et qu''« en entendant parler de toi, ils se sont dispersés ». Il arriva ainsi au bout du pays de Balī, de ʿUdhra et de Balqayn, et rencontra à la fin une troupe qui n''était pas nombreuse. Ils se combattirent un moment et se tirèrent des flèches un moment. ʿĀmir ibn Rabīʿa tira ce jour-là et fut atteint au bras. Les musulmans les chargèrent, et ils furent mis en déroute, échappèrent en fuyant dans le pays et se dispersèrent. ʿAmr soumit ce qu''il y avait là et resta quelques jours sans entendre parler d''une troupe à eux, ni d''un endroit où ils se fussent rendus. Il envoyait les cavaliers, qui ramenaient des moutons et des chameaux ; ils les égorgeaient, et il n''y eut pas plus que cela, et il n''y eut pas de butin à partager.'
+      en: 'Al-Waqidi said, with his chain, from Yazid ibn Ruman: when Abu ''Ubayda came to ''Amr ibn al-''As, they were five hundred. They marched night and day, until he trod the land of Bali and subdued it. Whenever he came to a place, he learned that there had been a gathering in that place and that "when they heard of you, they scattered". So he came to the farthest part of the land of Bali, ''Udhra and Balqayn, and met at the end of that a gathering that was not numerous. They fought for a while and shot arrows at one another for a while. ''Amir ibn Rabi''a shot that day and was hit in his arm. The Muslims charged them, and they were routed, escaped by fleeing into the land and scattered. ''Amr subdued what was there and stayed some days without hearing of any gathering of theirs, nor of a place they had gone to. He would send out the horsemen, who would bring sheep and camels; they would slaughter them, and there was no more than that, and there were no spoils to be divided.'
+      id: 'Al-Waqidi berkata, dengan sanadnya, dari Yazid bin Ruman: ketika Abu ''Ubaidah sampai kepada ''Amr bin al-''Ash, jumlah mereka menjadi lima ratus. Mereka berjalan siang dan malam hingga ia menginjak negeri Bali dan menundukkannya. Setiap kali sampai di suatu tempat, sampai kepadanya berita bahwa di tempat itu pernah ada kumpulan orang, dan "ketika mereka mendengar tentangmu, mereka berpencar". Hingga ia sampai ke ujung negeri Bali, ''Udzrah dan Balqain, dan di akhir itu bertemu suatu kumpulan yang tidak banyak. Mereka bertempur sesaat dan saling memanah sesaat. ''Amir bin Rabi''ah memanah pada hari itu dan lengannya terkena. Kaum muslimin menyerbu mereka, lalu mereka kalah, meloloskan diri dengan lari ke negeri-negeri dan berpencar. ''Amr menundukkan apa yang ada di sana dan tinggal beberapa hari tanpa mendengar kumpulan mereka maupun tempat yang mereka tuju. Ia mengirim para penunggang kuda, lalu mereka membawa domba dan unta; mereka menyembelihnya, dan tidak ada yang lebih dari itu, dan tidak ada rampasan yang dibagi.'
+  quiz:
+  - block: 0
+    question:
+      ar: من أمّر رسول الله ﷺ على المدد الذي بعثه إلى عمرو؟
+      fr: Qui le Messager d'Allah ﷺ mit-il à la tête du renfort envoyé à ʿAmr ?
+      en: Whom did the Messenger of Allah ﷺ put in command of the reinforcement sent to 'Amr?
+      id: Siapa yang diangkat Rasulullah ﷺ memimpin bala bantuan untuk 'Amr?
+    options:
+      ar:
+      - أبا عبيدة بن الجراح
+      - خالد بن الوليد
+      - أسامة بن زيد
+      - سعد بن عبادة
+      fr:
+      - Abū ʿUbayda ibn al-Jarrāḥ
+      - Khālid ibn al-Walīd
+      - Usāma ibn Zayd
+      - Saʿd ibn ʿUbāda
+      en:
+      - Abu 'Ubayda ibn al-Jarrah
+      - Khalid ibn al-Walid
+      - Usama ibn Zayd
+      - Sa'd ibn 'Ubada
+      id:
+      - Abu 'Ubaidah bin al-Jarrah
+      - Khalid bin al-Walid
+      - Usamah bin Zaid
+      - Sa'd bin 'Ubadah
+  - block: 1
+    question:
+      ar: بم أوصى رسول الله ﷺ أبا عبيدة حين وجهه؟
+      fr: Que recommanda le Messager d'Allah ﷺ à Abū ʿUbayda en l'envoyant ?
+      en: What did the Messenger of Allah ﷺ enjoin on Abu 'Ubayda when he sent him off?
+      id: Apa pesan Rasulullah ﷺ kepada Abu 'Ubaidah ketika mengutusnya?
+    options:
+      ar:
+      - لا تختلفا
+      - لا تقاتلا ليلا
+      - لا تقسما الغنائم
+      - لا ترجعا قبل شهر
+      fr:
+      - Ne soyez pas en désaccord
+      - Ne combattez pas de nuit
+      - Ne partagez pas le butin
+      - Ne revenez pas avant un mois
+      en:
+      - Do not disagree
+      - Do not fight at night
+      - Do not divide the spoils
+      - Do not return before a month
+      id:
+      - Janganlah kalian berselisih
+      - Janganlah berperang di malam hari
+      - Janganlah membagi rampasan
+      - Janganlah kembali sebelum sebulan
+  - block: 1
+    question:
+      ar: لم سميت الغزوة ذات السلاسل عند ابن إسحاق؟
+      fr: D'où vient, selon Ibn Isḥāq, le nom de Dhāt as-Salāsil ?
+      en: Where does the name Dhat as-Salasil come from, according to Ibn Ishaq?
+      id: Dari mana nama Dzatus Salasil menurut Ibnu Ishaq?
+    options:
+      ar:
+      - من ماء بأرض جذام يقال له السلاسل
+      - من سلاسل الأسرى
+      - من اسم جبل بالمدينة
+      - من اسم قائد العدو
+      fr:
+      - D'une eau appelée as-Salāsil, dans la terre de Judhām
+      - Des chaînes des captifs
+      - Du nom d'une montagne de Médine
+      - Du nom du chef ennemi
+      en:
+      - From a water called as-Salasil in the land of Judham
+      - From the chains of the captives
+      - From the name of a mountain in Medina
+      - From the name of the enemy's leader
+      id:
+      - Dari mata air bernama as-Salasil di tanah Judzam
+      - Dari rantai para tawanan
+      - Dari nama gunung di Madinah
+      - Dari nama pemimpin musuh
+- id: salasil.02
+  title:
+    ar: تيمم عمرو في ليلة باردة
+    fr: La nuit froide de ʿAmr
+    en: '''Amr''s cold night'
+    id: Malam dingin 'Amr
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 274
+    quran_refs:
+    - '4:29'
+    text_ar: 'وقال ابو داود ثنا ابن المثنى ثنا وهب بن جرير ثنا أبى سمعت يحيى بن أيوب يحدث عن يزيد بن أبى حبيب عن عمران بن أبى أنس عن عبد الرحمن بن جبير عن عمرو بن العاص. قال: احتلمت في ليلة باردة في غزوة ذات السلاسل فأشفقت إن اغتسلت أن أهلك، قال فتيممت ثم صليت بأصحابي الصبح فذكروا ذلك لرسول الله ﷺ فقال «يا عمرو صليت بأصحابك وأنت جنب؟» قال فأخبرته بالذي منعني من الاغتسال وقلت إني سمعت الله يقول ﴿وَلا تَقْتُلُوا أَنْفُسَكُمْ إِنَّ اللهَ كانَ بِكُمْ رَحِيماً﴾ فضحك نبي الله ﷺ ولم يقل شيئا. حدثنا محمد بن سلمة ثنا ابن لهيعة وعمرو بن الحارث عن يزيد ابن أبى حبيب عن عمران بن أبى انس عن عبد الرحمن بن جبير عن أبى قيس مولى عمرو بن العاص - وكان على سرية - فذكر الحديث بنحوه قال فغسل مغابنه وتوضأ وضوءه للصلاة ثم صلّى بهم فذكر نحوه ولم يذكر التيمم. قال ابو داود: وروى هذه القصة عن الأوزاعي عن حسان بن عطية وقال فيه فتيمم.'
+    text:
+      fr: 'Abū Dāwūd dit, avec sa chaîne, de ʿAmr ibn al-ʿĀṣ : je me trouvai en état d''impureté majeure, en dormant, par une nuit froide, dans l''expédition de Dhāt as-Salāsil. Je craignis, si je me lavais, de périr. Je fis donc le tayammum, puis je dirigeai pour mes compagnons la prière du matin. Ils le mentionnèrent au Messager d''Allah ﷺ, qui dit : « Ô ʿAmr, as-tu dirigé la prière de tes compagnons en état d''impureté majeure ? » Je l''informai de ce qui m''avait empêché de me laver et je dis : « J''ai entendu Allah dire : “Et ne vous tuez pas vous-mêmes : Allah est miséricordieux envers vous.” » Le Prophète d''Allah ﷺ rit et ne dit rien.
+
+
+        Avec une autre chaîne, d''Abū Qays, l''affranchi de ʿAmr ibn al-ʿĀṣ, qui était à la tête d''un détachement ; il a mentionné le ḥadīth de façon semblable. Il dit : il se lava les replis du corps, fit ses ablutions comme pour la prière, puis dirigea leur prière. Il a mentionné quelque chose de semblable et n''a pas mentionné le tayammum. Abū Dāwūd dit : cette histoire a été rapportée d''al-Awzāʿī, de Ḥassān ibn ʿAṭiyya, qui y a dit : « et il fit le tayammum ».'
+      en: 'Abu Dawud said, with his chain, from ''Amr ibn al-''As: I found myself in a state of major impurity, while sleeping, on a cold night, in the expedition of Dhat as-Salasil. I feared that, if I washed, I would perish. So I performed tayammum, then led my companions in the morning prayer. They mentioned that to the Messenger of Allah ﷺ, who said: "O ''Amr, did you lead your companions in prayer while in a state of major impurity?" I told him what had kept me from washing and said: "I heard Allah say: ‘And do not kill yourselves: Allah is merciful to you.’" The Prophet of Allah ﷺ laughed and said nothing.
+
+
+        With another chain, from Abu Qays, the freedman of ''Amr ibn al-''As, who was in command of a detachment; he mentioned the hadith in like manner. He said: he washed the folds of his body, performed ablution as for the prayer, then led them in prayer. He mentioned the like of it and did not mention the tayammum. Abu Dawud said: this story was reported from al-Awza''i, from Hassan ibn ''Atiyya, who said in it: "and he performed tayammum".'
+      id: 'Abu Dawud berkata, dengan sanadnya, dari ''Amr bin al-''Ash: aku mengalami junub dalam tidur pada suatu malam yang dingin dalam perang Dzatus Salasil. Aku khawatir, jika mandi, aku akan binasa. Maka aku bertayammum, lalu mengimami kawan-kawanku shalat Subuh. Mereka menyebutkan hal itu kepada Rasulullah ﷺ, dan beliau bersabda: "Wahai ''Amr, engkau mengimami kawan-kawanmu dalam keadaan junub?" Aku memberitahukan kepadanya apa yang menghalangiku mandi dan aku berkata: "Aku mendengar Allah berfirman: ‘Dan janganlah kalian membunuh diri kalian; sesungguhnya Allah Maha Penyayang kepada kalian.’" Nabi Allah ﷺ tertawa dan tidak mengatakan apa-apa.
+
+
+        Dengan sanad lain, dari Abu Qais, maula ''Amr bin al-''Ash, yang memimpin suatu pasukan; ia menyebutkan hadits itu serupa dengannya. Ia berkata: ia membasuh lipatan-lipatan tubuhnya, berwudhu seperti wudhu untuk shalat, lalu mengimami mereka. Ia menyebutkan yang serupa dan tidak menyebutkan tayammum. Abu Dawud berkata: kisah ini diriwayatkan dari al-Auza''i, dari Hassan bin ''Athiyyah, dan ia berkata di dalamnya: "lalu ia bertayammum".'
+  - kind: hadith
+    folded: true
+    page: 274
+    quran_refs:
+    - '4:29'
+    text_ar: 'وقال الواقدي حدثني أفلح بن سعيد عن ابن عبد الرحمن بن رقيش عن أبى بكر بن حزم قال: كان عمرو بن العاص حين قفلوا احتلم في ليلة باردة كأشد ما يكون من البرد، فقال لأصحابه ما ترون والله احتلمت فان اغتسلت مت، فدعا بماء فتوضأ وغسل فرجه وتيمم ثم قام فصلّى بهم، فكان أول من بعث عوف بن مالك بريدا، قال عوف فقدمت على رسول الله ﷺ في السحر وهو يصلّى في بيته فسلمت عليه فقال رسول الله ﷺ «عوف بن مالك؟» فقلت عوف بن مالك يا رسول الله، قال «صاحب الجزور؟» قلت نعم ولم يزد على هذا بعد ذلك شيئا ثم قال «أخبرنى» فأخبرته بما كان من مسيرنا وما كان من أبى عبيدة وعمرو ومطاوعة أبى عبيدة، فقال رسول الله ﷺ «يرحم الله أبا عبيدة بن الجراح» قال ثم أخبرته أن عمرا صلّى بالناس وهو جنب ومعه ماء لم يزد على أن غسل فرجه وتوضأ، فسكت رسول الله ﷺ فلما قدم عمرو على رسول الله ﷺ سأله عن صلاته فأخبره فقال: والّذي بعثك بالحق إني لو اغتسلت لمت لم أجد بردا قط مثله. وقد قال تعالى ﴿وَلا تَقْتُلُوا أَنْفُسَكُمْ إِنَّ اللهَ كانَ بِكُمْ رَحِيماً﴾ قال فضحك رسول الله ﷺ ولم يبلغنا أنه قال شيئا.'
+    text:
+      fr: 'Al-Wāqidī dit, avec sa chaîne, d''Abū Bakr ibn Ḥazm, sans citer le Compagnon : ʿAmr ibn al-ʿĀṣ, quand ils revinrent, se trouva en état d''impureté majeure, en dormant, par une nuit froide, du froid le plus dur qui soit. Il dit à ses compagnons : « Qu''en pensez-vous ? Par Allah, je suis en état d''impureté majeure, et si je me lave, je mourrai. » Il demanda de l''eau, fit ses ablutions, se lava les parties et fit le tayammum, puis il se leva et dirigea leur prière. Le premier qu''il envoya fut ʿAwf ibn Mālik, comme messager. ʿAwf dit : j''arrivai auprès du Messager d''Allah ﷺ avant l''aube, alors qu''il priait dans sa maison. Je le saluai. Le Messager d''Allah ﷺ dit : « ʿAwf ibn Mālik ? » Je dis : « ʿAwf ibn Mālik, ô Messager d''Allah. » Il dit : « L''homme au chameau égorgé ? » Je dis : « Oui. » Il n''ajouta rien à cela, puis il dit : « Informe-moi. »
+
+
+        Je l''informai de ce qu''il en fut de notre marche, d''Abū ʿUbayda et de ʿAmr, et de l''obéissance d''Abū ʿUbayda. Le Messager d''Allah ﷺ dit : « Qu''Allah fasse miséricorde à Abū ʿUbayda ibn al-Jarrāḥ. » Il dit : puis je l''informai que ʿAmr avait dirigé la prière des gens en état d''impureté majeure, alors qu''il avait de l''eau, sans faire plus que se laver les parties et faire ses ablutions. Le Messager d''Allah ﷺ se tut. Quand ʿAmr arriva auprès du Messager d''Allah ﷺ, il l''interrogea sur sa prière. Il l''informa et dit : « Par Celui qui t''a envoyé avec la vérité, si je m''étais lavé, je serais mort : je n''ai jamais trouvé un froid pareil. Et Il a dit, le Très-Haut : “Et ne vous tuez pas vous-mêmes : Allah est miséricordieux envers vous.” » Il dit : le Messager d''Allah ﷺ rit, et il ne nous est pas parvenu qu''il ait dit quelque chose.'
+      en: 'Al-Waqidi said, with his chain, from Abu Bakr ibn Hazm, without naming the Companion: ''Amr ibn al-''As, when they came back, found himself in a state of major impurity, while sleeping, on a cold night, of the hardest cold there can be. He said to his companions: "What do you think? By Allah, I am in a state of major impurity, and if I wash, I will die." He called for water, performed ablution, washed his private parts and performed tayammum, then he stood up and led them in prayer. The first he sent was ''Awf ibn Malik, as a messenger. ''Awf said: I came to the Messenger of Allah ﷺ before dawn, while he was praying in his house. I greeted him. The Messenger of Allah ﷺ said: "''Awf ibn Malik?" I said: "''Awf ibn Malik, O Messenger of Allah." He said: "The man of the slaughtered camel?" I said: "Yes." He added nothing to that, then said: "Tell me."
+
+
+        I told him what had happened on our march, with Abu ''Ubayda and ''Amr, and of the obedience of Abu ''Ubayda. The Messenger of Allah ﷺ said: "May Allah have mercy on Abu ''Ubayda ibn al-Jarrah." He said: then I told him that ''Amr had led the people in prayer while in a state of major impurity, when he had water, doing no more than wash his private parts and perform ablution. The Messenger of Allah ﷺ was silent. When ''Amr came to the Messenger of Allah ﷺ, he asked him about his prayer. He told him and said: "By Him who sent you with the truth, had I washed, I would have died: I have never found cold like it. And He, the Exalted, has said: ‘And do not kill yourselves: Allah is merciful to you.’" He said: the Messenger of Allah ﷺ laughed, and it has not reached us that he said anything.'
+      id: 'Al-Waqidi berkata, dengan sanadnya, dari Abu Bakar bin Hazm, tanpa menyebut sahabat: ''Amr bin al-''Ash, ketika mereka pulang, mengalami junub dalam tidur pada malam yang dingin, sedingin-dinginnya. Ia berkata kepada kawan-kawannya: "Bagaimana pendapat kalian? Demi Allah, aku junub, dan jika aku mandi, aku mati." Ia meminta air, berwudhu, membasuh kemaluannya dan bertayammum, lalu berdiri dan mengimami mereka. Yang pertama ia kirim adalah ''Auf bin Malik sebagai utusan. ''Auf berkata: aku tiba di hadapan Rasulullah ﷺ pada waktu sahur, ketika beliau shalat di rumahnya. Aku memberi salam kepadanya. Rasulullah ﷺ bersabda: "''Auf bin Malik?" Aku berkata: "''Auf bin Malik, wahai Rasulullah." Beliau bersabda: "Pemilik unta sembelihan itu?" Aku berkata: "Ya." Beliau tidak menambahkan apa pun, lalu bersabda: "Kabarilah aku."
+
+
+        Aku mengabarkan kepadanya apa yang terjadi dalam perjalanan kami, tentang Abu ''Ubaidah dan ''Amr, dan ketaatan Abu ''Ubaidah. Rasulullah ﷺ bersabda: "Semoga Allah merahmati Abu ''Ubaidah bin al-Jarrah." Ia berkata: kemudian aku mengabarkan kepadanya bahwa ''Amr mengimami orang-orang dalam keadaan junub, padahal ada air bersamanya, dan ia hanya membasuh kemaluannya dan berwudhu. Rasulullah ﷺ diam. Ketika ''Amr datang kepada Rasulullah ﷺ, beliau bertanya kepadanya tentang shalatnya. Ia memberitahunya dan berkata: "Demi Dia yang mengutusmu dengan kebenaran, seandainya aku mandi, niscaya aku mati: aku tidak pernah merasakan dingin seperti itu. Dan Dia Yang Mahatinggi telah berfirman: ‘Dan janganlah kalian membunuh diri kalian; sesungguhnya Allah Maha Penyayang kepada kalian.’" Ia berkata: Rasulullah ﷺ tertawa, dan tidak sampai kepada kami bahwa beliau mengatakan sesuatu.'
+  quiz:
+  - block: 0
+    question:
+      ar: لم ترك عمرو الاغتسال تلك الليلة؟
+      fr: Pourquoi ʿAmr ne se lava-t-il pas cette nuit-là ?
+      en: Why did 'Amr not wash that night?
+      id: Mengapa 'Amr tidak mandi pada malam itu?
+    options:
+      ar:
+      - خشي أن يهلك من البرد
+      - لم يجد ماء
+      - كان جريحا
+      - فاجأه العدو
+      fr:
+      - Il craignit de périr de froid
+      - Il ne trouva pas d'eau
+      - Il était blessé
+      - L'ennemi le surprit
+      en:
+      - He feared perishing from the cold
+      - He found no water
+      - He was wounded
+      - The enemy surprised him
+      id:
+      - Ia khawatir binasa karena dingin
+      - Ia tidak menemukan air
+      - Ia terluka
+      - Musuh mengejutkannya
+  - block: 0
+    question:
+      ar: بأي شيء احتج عمرو؟
+      fr: Sur quoi ʿAmr s'appuya-t-il pour se justifier ?
+      en: What did 'Amr rely on to justify himself?
+      id: Dengan apa 'Amr memberikan alasan?
+    options:
+      ar:
+      - بآية ﴿ولا تقتلوا أنفسكم﴾
+      - بأمر أبي بكر
+      - برؤيا رآها
+      - بعادة قومه
+      fr:
+      - Sur le verset « Et ne vous tuez pas vous-mêmes »
+      - Sur un ordre d'Abū Bakr
+      - Sur un songe qu'il avait vu
+      - Sur la coutume de son peuple
+      en:
+      - On the verse "And do not kill yourselves"
+      - On an order from Abu Bakr
+      - On a dream he had seen
+      - On the custom of his people
+      id:
+      - Dengan ayat "Dan janganlah kalian membunuh diri kalian"
+      - Dengan perintah Abu Bakar
+      - Dengan mimpi yang dilihatnya
+      - Dengan kebiasaan kaumnya
+  - block: 0
+    question:
+      ar: ما كان جواب النبي ﷺ؟
+      fr: Quelle fut la réaction du Prophète ﷺ ?
+      en: What was the reaction of the Prophet ﷺ?
+      id: Bagaimana tanggapan Nabi ﷺ?
+    options:
+      ar:
+      - ضحك ولم يقل شيئا
+      - أمرهم بإعادة الصلاة
+      - عزله عن الإمارة
+      - أمره بصيام ثلاثة أيام
+      fr:
+      - Il rit et ne dit rien
+      - Il leur ordonna de refaire la prière
+      - Il lui retira le commandement
+      - Il lui ordonna de jeûner trois jours
+      en:
+      - He laughed and said nothing
+      - He ordered them to repeat the prayer
+      - He removed him from command
+      - He ordered him to fast three days
+      id:
+      - Beliau tertawa dan tidak mengatakan apa-apa
+      - Beliau menyuruh mereka mengulang shalat
+      - Beliau mencopotnya dari kepemimpinan
+      - Beliau menyuruhnya berpuasa tiga hari
+- id: salasil.03
+  title:
+    ar: صاحب الجزور
+    fr: ʿAwf et la part de viande
+    en: '''Awf and the share of meat'
+    id: '''Auf dan bagian daging'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 275
+    quran_refs: []
+    text_ar: 'وقال ابن إسحاق: حدثني يزيد بن أبى حبيب عن عوف بن مالك الأشجعي قال كنت في الغزوة التي بعث فيها رسول الله ﷺ عمرو بن العاص وهي غزوة ذات السلاسل فصحبت أبا بكر وعمر فمررت بقوم وهم على جزور قد نحروها وهم لا يقدرون على أن يبعضوها وكنت امرأ جازرا، فقلت لهم تعطوني منها عشرا على أن أقسمها بينكم؟ قالوا نعم فأخذت الشفرة فجزأتها مكاني وأخذت منها جزءا فحملته إلى أصحابى فاطبخناه وأكلناه، فقال أبو بكر وعمر: أنى لك هذا اللحم يا عوف؟ فأخبرتهما فقالا لا والله ما أحسنت حين أطعمتنا هذا، ثم قاما يتقيّئان ما في بطونهما منه، فلما أن قفل الناس من ذلك السفر كنت أول قادم على رسول الله ﷺ فجئته وهو يصلّى في بيته فقلت السلام عليك يا رسول الله ورحمة الله وبركاته، فقال «أعوف بن مالك؟» فقلت نعم بأبي أنت وأمى فقال «صاحب الجزور؟» ولم يزدني على ذلك شيئا.'
+    text:
+      fr: 'Ibn Isḥāq dit, de Yazīd ibn Abī Ḥabīb, de ʿAwf ibn Mālik al-Ashjaʿī : j''étais dans l''expédition où le Messager d''Allah ﷺ envoya ʿAmr ibn al-ʿĀṣ, et c''est l''expédition de Dhāt as-Salāsil. J''accompagnai Abū Bakr et ʿUmar. Je passai près de gens qui étaient autour d''un chameau qu''ils avaient égorgé et qu''ils n''arrivaient pas à découper. J''étais boucher. Je leur dis : « M''en donnerez-vous un dixième, à condition que je le partage entre vous ? » Ils dirent : « Oui. » Je pris la lame, le découpai sur-le-champ, en pris une part et la portai à mes compagnons ; nous la cuisîmes et la mangeâmes. Abū Bakr et ʿUmar dirent : « D''où te vient cette viande, ô ʿAwf ? » Je les en informai. Ils dirent : « Non, par Allah, tu n''as pas bien fait de nous donner cela à manger. » Puis ils se levèrent et vomirent ce qu''ils en avaient dans le ventre.
+
+
+        Quand les gens revinrent de ce voyage, je fus le premier à arriver auprès du Messager d''Allah ﷺ. Je vins à lui alors qu''il priait dans sa maison et dis : « Que la paix soit sur toi, ô Messager d''Allah, ainsi que la miséricorde d''Allah et Ses bénédictions. » Il dit : « Est-ce ʿAwf ibn Mālik ? » Je dis : « Oui, que mon père et ma mère te servent de rançon. » Il dit : « L''homme au chameau égorgé ? » Et il ne me dit rien de plus que cela.'
+      en: 'Ibn Ishaq said, from Yazid ibn Abi Habib, from ''Awf ibn Malik al-Ashja''i: I was in the expedition in which the Messenger of Allah ﷺ sent ''Amr ibn al-''As, and it is the expedition of Dhat as-Salasil. I kept company with Abu Bakr and ''Umar. I passed by people who were around a camel they had slaughtered and that they were not able to cut up. I was a butcher. I said to them: "Will you give me a tenth of it, on condition that I divide it among you?" They said: "Yes." I took the blade, cut it up on the spot, took a part of it and carried it to my companions; we cooked it and ate it. Abu Bakr and ''Umar said: "Where did you get this meat, O ''Awf?" I told them. They said: "No, by Allah, you did not do well to feed us this." Then they got up and vomited what they had of it in their bellies.
+
+
+        When the people came back from that journey, I was the first to come to the Messenger of Allah ﷺ. I came to him while he was praying in his house and said: "Peace be upon you, O Messenger of Allah, and the mercy of Allah and His blessings." He said: "Is it ''Awf ibn Malik?" I said: "Yes, may my father and my mother be your ransom." He said: "The man of the slaughtered camel?" And he said nothing more to me than that.'
+      id: 'Ibnu Ishaq berkata, dari Yazid bin Abi Habib, dari ''Auf bin Malik al-Asyja''i: aku berada dalam perang yang di dalamnya Rasulullah ﷺ mengutus ''Amr bin al-''Ash, yaitu perang Dzatus Salasil. Aku menyertai Abu Bakar dan ''Umar. Aku melewati suatu kaum yang mengelilingi seekor unta yang telah mereka sembelih dan tidak mampu mereka potong-potong. Aku seorang tukang jagal. Aku berkata kepada mereka: "Maukah kalian memberiku sepersepuluhnya, dengan syarat aku membaginya di antara kalian?" Mereka berkata: "Ya." Aku mengambil pisau, memotong-motongnya di tempat itu juga, mengambil satu bagian darinya dan membawanya kepada kawan-kawanku; kami memasaknya dan memakannya. Abu Bakar dan ''Umar berkata: "Dari mana daging ini, wahai ''Auf?" Aku memberitahu keduanya. Keduanya berkata: "Tidak, demi Allah, engkau tidak berbuat baik ketika memberi kami makan ini." Kemudian keduanya berdiri dan memuntahkan apa yang ada di perut mereka darinya.
+
+
+        Ketika orang-orang pulang dari perjalanan itu, akulah yang pertama tiba di hadapan Rasulullah ﷺ. Aku mendatanginya ketika beliau shalat di rumahnya dan berkata: "Semoga salam atasmu, wahai Rasulullah, beserta rahmat Allah dan berkah-Nya." Beliau bersabda: "Apakah ''Auf bin Malik?" Aku berkata: "Ya, ayah dan ibuku menjadi tebusanmu." Beliau bersabda: "Pemilik unta sembelihan itu?" Dan beliau tidak menambahkan apa pun kepadaku.'
+  - kind: discussion
+    folded: true
+    page: 275
+    quran_refs: []
+    text_ar: 'هكذا رواه محمد بن إسحاق عن يزيد بن أبى حبيب عن عوف بن مالك وهو منقطع بل معضل. قال الحافظ البيهقي: وقد رواه ابن لهيعة وسعيد بن أبى أيوب عن يزيد بن أبى حبيب عن ربيعة بن لقيط عن مالك بن زهدم أظنه عن عوف بن مالك فذكر نحوه إلا أنه قال: فعرضته على عمر فسألني عنه فأخبرته فقال قد تعجلت أجرك ولم يأكله. ثم حكى عن أبى عبيدة مثله ولم يذكر فيه أبا بكر وتمامه كنحو ما تقدم.'
+    text:
+      fr: 'Ainsi l''a rapporté Muḥammad ibn Isḥāq, de Yazīd ibn Abī Ḥabīb, de ʿAwf ibn Mālik, et la chaîne en est interrompue, et même en deux endroits de suite. Le ḥāfiẓ al-Bayhaqī dit : Ibn Lahīʿa et Saʿīd ibn Abī Ayyūb l''ont rapporté, avec leur chaîne, de Mālik ibn Zahdam, je pense, de ʿAwf ibn Mālik. Il l''a mentionné de façon semblable, sauf qu''il a dit : je la proposai à ʿUmar ; il m''interrogea à son sujet, et je l''en informai. Il dit : « Tu as hâté ta récompense », et il n''en mangea pas. Puis il a raconté la même chose d''Abū ʿUbayda, et n''y a pas mentionné Abū Bakr ; et la fin en est à peu près comme on l''a vu.'
+      en: 'Thus Muhammad ibn Ishaq reported it, from Yazid ibn Abi Habib, from ''Awf ibn Malik, and its chain is broken, and even in two places in a row. The hafiz al-Bayhaqi said: Ibn Lahi''a and Sa''id ibn Abi Ayyub reported it, with their chain, from Malik ibn Zahdam, I think, from ''Awf ibn Malik. He mentioned it in like manner, except that he said: I offered it to ''Umar; he asked me about it, and I told him. He said: "You have hastened your reward", and he did not eat it. Then he told the same of Abu ''Ubayda, and did not mention Abu Bakr in it; and the end of it is much as has gone before.'
+      id: 'Demikianlah Muhammad bin Ishaq meriwayatkannya, dari Yazid bin Abi Habib, dari ''Auf bin Malik, dan sanadnya terputus, bahkan di dua tempat berturut-turut. Al-Hafizh al-Baihaqi berkata: Ibnu Lahi''ah dan Sa''id bin Abi Ayyub meriwayatkannya, dengan sanad keduanya, dari Malik bin Zahdam, kukira, dari ''Auf bin Malik. Ia menyebutkannya serupa, hanya saja ia berkata: aku menawarkannya kepada ''Umar; ia bertanya kepadaku tentangnya, dan aku memberitahunya. Ia berkata: "Engkau telah menyegerakan upahmu", dan ia tidak memakannya. Kemudian ia menceritakan yang seperti itu dari Abu ''Ubaidah, dan tidak menyebutkan Abu Bakar di dalamnya; dan kelanjutannya kurang lebih seperti yang telah lalu.'
+  quiz:
+  - block: 0
+    question:
+      ar: ما الذي عرضه عوف على القوم؟
+      fr: Que proposa ʿAwf aux gens qui avaient égorgé un chameau ?
+      en: What did 'Awf offer the people who had slaughtered a camel?
+      id: Apa yang ditawarkan 'Auf kepada kaum yang menyembelih unta?
+    options:
+      ar:
+      - أن يقسمها بينهم على أن يعطوه عشرا
+      - أن يشتريها كلها
+      - أن يطبخها لهم
+      - أن يحملها إلى المدينة
+      fr:
+      - De la partager entre eux contre un dixième
+      - De l'acheter tout entière
+      - De la cuire pour eux
+      - De la porter à Médine
+      en:
+      - To divide it among them for a tenth
+      - To buy all of it
+      - To cook it for them
+      - To carry it to Medina
+      id:
+      - Membaginya di antara mereka dengan upah sepersepuluh
+      - Membeli semuanya
+      - Memasaknya untuk mereka
+      - Membawanya ke Madinah
+  - block: 0
+    question:
+      ar: ماذا فعل أبو بكر وعمر لما علما مصدر اللحم؟
+      fr: Que firent Abū Bakr et ʿUmar en apprenant d'où venait la viande ?
+      en: What did Abu Bakr and 'Umar do on learning where the meat came from?
+      id: Apa yang dilakukan Abu Bakar dan 'Umar ketika mengetahui asal daging itu?
+    options:
+      ar:
+      - قاما يتقيئان ما أكلا
+      - شكرا عوفا
+      - دفعا ثمنه للقوم
+      - قسما الباقي على الجيش
+      fr:
+      - Ils se levèrent et vomirent ce qu'ils avaient mangé
+      - Ils remercièrent ʿAwf
+      - Ils en payèrent le prix
+      - Ils partagèrent le reste à l'armée
+      en:
+      - They got up and vomited what they had eaten
+      - They thanked 'Awf
+      - They paid its price
+      - They divided the rest among the army
+      id:
+      - Keduanya berdiri dan memuntahkan yang dimakan
+      - Keduanya berterima kasih kepada 'Auf
+      - Keduanya membayar harganya
+      - Keduanya membagikan sisanya kepada pasukan
+  - block: 0
+    question:
+      ar: بم نادى رسول الله ﷺ عوفا لما قدم؟
+      fr: Comment le Messager d'Allah ﷺ désigna-t-il ʿAwf à son arrivée ?
+      en: How did the Messenger of Allah ﷺ refer to 'Awf when he arrived?
+      id: Bagaimana Rasulullah ﷺ menyebut 'Auf ketika ia tiba?
+    options:
+      ar:
+      - صاحب الجزور
+      - صاحب السيف
+      - صاحب الراية
+      - صاحب الماء
+      fr:
+      - L'homme au chameau égorgé
+      - L'homme au sabre
+      - L'homme à l'étendard
+      - L'homme à l'eau
+      en:
+      - The man of the slaughtered camel
+      - The man of the sword
+      - The man of the banner
+      - The man of the water
+      id:
+      - Pemilik unta sembelihan
+      - Pemilik pedang
+      - Pemilik panji
+      - Pemilik air
+- id: salasil.04
+  title:
+    ar: من أحب الناس إليك؟
+    fr: « Qui aimes-tu le plus ? »
+    en: '"Whom do you love most?"'
+    id: '"Siapa yang paling engkau cintai?"'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 275
+    quran_refs: []
+    text_ar: 'وقال الحافظ البيهقي أنبأ أبو عبد الله الحافظ وأبو سعيد بن أبى عمرو قالا: حدثنا أبو العباس محمد بن يعقوب الأصم ثنا يحيى ابن أبى طالب ثنا على بن عاصم ثنا خالد الحذاء عن أبى عثمان النهدي سمعت عمرو بن العاص يقول بعثني رسول الله ﷺ على جيش ذات السلاسل وفي القوم أبو بكر وعمر، فحدثت نفسي أنه لم يبعثني على أبى بكر وعمر الا لمنزلة لي عنده، قال فأتيته حتى قعدت بين يديه فقلت يا رسول الله من أحب الناس إليك قال «عائشة»؟ قلت إني لست أسألك عن أهلك قال «فأبوها» قلت ثم من؟ قال «عمر» قلت ثم من؟ حتى عدد رهطا قال قلت في نفسي لا أعود أسأل عن هذا، وهذا الحديث مخرج في الصحيحين من طريق خالد بن مهران الحذاء عن أبى عثمان النهدي واسمه عبد الرحمن بن مل حدثني عمرو بن العاص أن رسول الله ﷺ بعثه على جيش ذات السلاسل، فأتيته فقلت أي الناس أحب إليك؟ قال «عائشة» قلت فمن الرجال؟ قال «أبوها» قلت ثم من؟ قال «ثم عمر بن الخطاب» فعدد رجالا. وهذا لفظ البخاري وفي رواية قال عمرو: فسكت مخافة أن يجعلني في آخرهم.'
+    text:
+      fr: 'Le ḥāfiẓ al-Bayhaqī dit, avec sa chaîne, de ʿAmr ibn al-ʿĀṣ : le Messager d''Allah ﷺ m''envoya à la tête de l''armée de Dhāt as-Salāsil, alors qu''il y avait parmi les gens Abū Bakr et ʿUmar. Je me dis en moi-même qu''il ne m''avait envoyé à la tête d''Abū Bakr et de ʿUmar que pour un rang que j''avais auprès de lui. Je vins à lui, m''assis devant lui et dis : « Ô Messager d''Allah, qui, de tous les gens, aimes-tu le plus ? » Il dit : « ʿĀʾisha. » Je dis : « Je ne t''interroge pas sur les tiens. » Il dit : « Alors son père. » Je dis : « Puis qui ? » Il dit : « ʿUmar. » Je dis : « Puis qui ? », jusqu''à ce qu''il eût énuméré un groupe. Je me dis en moi-même : je ne le questionnerai plus là-dessus.
+
+
+        Ce ḥadīth est cité dans les deux Ṣaḥīḥ, avec leur chaîne, d''Abū ʿUthmān an-Nahdī, dont le nom est ʿAbd ar-Raḥmān ibn Mall : ʿAmr ibn al-ʿĀṣ m''a rapporté que le Messager d''Allah ﷺ l''envoya à la tête de l''armée de Dhāt as-Salāsil. « Je vins à lui et dis : Qui, de tous les gens, aimes-tu le plus ? Il dit : ʿĀʾisha. Je dis : Et parmi les hommes ? Il dit : Son père. Je dis : Puis qui ? Il dit : Puis ʿUmar ibn al-Khaṭṭāb. » Et il énuméra des hommes. C''est la formulation d''al-Bukhārī. Dans une version, ʿAmr dit : « Je me tus, de peur qu''il ne me mît au dernier d''entre eux. »'
+      en: 'The hafiz al-Bayhaqi said, with his chain, from ''Amr ibn al-''As: the Messenger of Allah ﷺ sent me in command of the army of Dhat as-Salasil, while among the people were Abu Bakr and ''Umar. I said to myself that he had sent me over Abu Bakr and ''Umar only because of a standing I had with him. I came to him, sat down before him and said: "O Messenger of Allah, whom of all people do you love most?" He said: "''A''isha." I said: "I am not asking you about your family." He said: "Then her father." I said: "Then who?" He said: "''Umar." I said: "Then who?", until he had listed a group. I said to myself: I will not ask about this again.
+
+
+        This hadith is cited in the two Sahihs, with their chain, from Abu ''Uthman an-Nahdi, whose name is ''Abd ar-Rahman ibn Mall: ''Amr ibn al-''As told me that the Messenger of Allah ﷺ sent him in command of the army of Dhat as-Salasil. "I came to him and said: Whom of all people do you love most? He said: ''A''isha. I said: And among the men? He said: Her father. I said: Then who? He said: Then ''Umar ibn al-Khattab." And he listed some men. This is the wording of al-Bukhari. In one version, ''Amr said: "I fell silent, for fear that he would put me last among them."'
+      id: 'Al-Hafizh al-Baihaqi berkata, dengan sanadnya, dari ''Amr bin al-''Ash: Rasulullah ﷺ mengutusku memimpin pasukan Dzatus Salasil, sedangkan di antara orang-orang itu ada Abu Bakar dan ''Umar. Aku berkata dalam hatiku bahwa beliau tidak mengutusku memimpin Abu Bakar dan ''Umar kecuali karena kedudukanku di sisinya. Aku mendatanginya, duduk di hadapannya dan berkata: "Wahai Rasulullah, siapakah di antara manusia yang paling engkau cintai?" Beliau bersabda: "''Aisyah." Aku berkata: "Aku tidak bertanya kepadamu tentang keluargamu." Beliau bersabda: "Kalau begitu, ayahnya." Aku berkata: "Lalu siapa?" Beliau bersabda: "''Umar." Aku berkata: "Lalu siapa?", hingga beliau menyebutkan sekelompok orang. Aku berkata dalam hatiku: aku tidak akan bertanya lagi tentang ini.
+
+
+        Hadits ini dikeluarkan dalam dua kitab Shahih, dengan sanad keduanya, dari Abu ''Utsman an-Nahdi, yang bernama ''Abdurrahman bin Mall: ''Amr bin al-''Ash menceritakan kepadaku bahwa Rasulullah ﷺ mengutusnya memimpin pasukan Dzatus Salasil. "Aku mendatanginya dan berkata: Siapakah di antara manusia yang paling engkau cintai? Beliau bersabda: ''Aisyah. Aku berkata: Dan dari kaum laki-laki? Beliau bersabda: Ayahnya. Aku berkata: Lalu siapa? Beliau bersabda: Lalu ''Umar bin al-Khaththab." Dan beliau menyebutkan beberapa laki-laki. Ini lafaz al-Bukhari. Dalam suatu riwayat, ''Amr berkata: "Aku diam karena takut beliau menempatkanku di urutan terakhir mereka."'
+  quiz:
+  - block: 0
+    question:
+      ar: من ذكر النبي ﷺ أولا حين سأله عمرو؟
+      fr: Qui le Prophète ﷺ nomma-t-il en premier quand ʿAmr l'interrogea ?
+      en: Whom did the Prophet ﷺ name first when 'Amr asked him?
+      id: Siapa yang pertama disebut Nabi ﷺ ketika 'Amr bertanya?
+    options:
+      ar:
+      - عائشة
+      - فاطمة
+      - أبا بكر
+      - عليا
+      fr:
+      - ʿĀʾisha
+      - Fāṭima
+      - Abū Bakr
+      - ʿAlī
+      en:
+      - '''A''isha'
+      - Fatima
+      - Abu Bakr
+      - '''Ali'
+      id:
+      - '''Aisyah'
+      - Fathimah
+      - Abu Bakar
+      - '''Ali'
+  - block: 0
+    question:
+      ar: ومن أحب الرجال إليه ﷺ في هذا الحديث؟
+      fr: Et, parmi les hommes, qui nomma-t-il d'abord ?
+      en: And, among the men, whom did he name first?
+      id: Dan dari kaum laki-laki, siapa yang disebut lebih dahulu?
+    options:
+      ar:
+      - أبو بكر
+      - عمر بن الخطاب
+      - عمرو بن العاص
+      - أبو عبيدة
+      fr:
+      - Abū Bakr
+      - ʿUmar ibn al-Khaṭṭāb
+      - ʿAmr ibn al-ʿĀṣ
+      - Abū ʿUbayda
+      en:
+      - Abu Bakr
+      - '''Umar ibn al-Khattab'
+      - '''Amr ibn al-''As'
+      - Abu 'Ubayda
+      id:
+      - Abu Bakar
+      - '''Umar bin al-Khaththab'
+      - '''Amr bin al-''Ash'
+      - Abu 'Ubaidah
+  - block: 0
+    question:
+      ar: لم سكت عمرو في إحدى الروايات؟
+      fr: Pourquoi ʿAmr finit-il par se taire, selon une version ?
+      en: Why did 'Amr finally fall silent, in one version?
+      id: Mengapa 'Amr akhirnya diam, menurut suatu riwayat?
+    options:
+      ar:
+      - مخافة أن يجعله في آخرهم
+      - لأن الصلاة أقيمت
+      - لأن عمر نهاه
+      - لأنه نسي سؤاله
+      fr:
+      - De peur d'être mis au dernier d'entre eux
+      - Parce que la prière commençait
+      - Parce que ʿUmar le lui interdit
+      - Parce qu'il oublia sa question
+      en:
+      - For fear of being put last among them
+      - Because the prayer was starting
+      - Because 'Umar forbade him
+      - Because he forgot his question
+      id:
+      - Karena takut ditempatkan di urutan terakhir
+      - Karena shalat dimulai
+      - Karena 'Umar melarangnya
+      - Karena ia lupa pertanyaannya
+- id: salasil.05
+  title:
+    ar: سيف البحر
+    fr: Une datte par jour
+    en: One date a day
+    id: Sebutir kurma sehari
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 276
+    quran_refs: []
+    text_ar: '§سرية أبى عبيدة الى سيف البحر§ قال الامام مالك عن وهب بن كيسان عن جابر قال: بعث رسول الله ﷺ بعثا قبل الساحل وأمّر عليهم أبا عبيدة بن الجراح وهم ثلاثمائة قال جابر وأنا فيهم، فخرجنا حتى إذا كنا ببعض الطريق فنى الزاد فأتوا أبا عبيدة بأزواد ذلك الجيش فجمع كله فكان مزودي تمر، فكان يقوتنا كل يوم قليلا قليلا حتى فنى ولم يكن يصيبنا الا تمرة تمرة، قال فقلت وما تغني تمرة؟ فقال لقد وجدنا فقدها حين فنيت. قال ثم انتهينا الى البحر فإذا حوت مثل الظرب، قال فأكل منه ذلك الجيش ثماني عشرة ليلة ثم أمر أبو عبيدة بضلعين من أضلاعه فنصبا ثم أمر براحلته فرحلت ثم مر تحتها فلم يصبهما. أخرجاه في الصحيحين من حديث مالك بنحوه'
+    text:
+      fr: '§Le détachement d''Abū ʿUbayda vers le rivage de la mer§
+
+
+        L''imam Mālik dit, avec sa chaîne, de Jābir : le Messager d''Allah ﷺ envoya une expédition vers la côte et mit à sa tête Abū ʿUbayda ibn al-Jarrāḥ. Ils étaient trois cents. Jābir dit : et j''étais parmi eux. Nous partîmes et, quand nous fûmes à une partie du chemin, les provisions s''épuisèrent. On apporta à Abū ʿUbayda les provisions de cette armée, et tout fut réuni : cela fit deux sacs de dattes. Il nous en nourrissait chaque jour, peu à peu, jusqu''à ce qu''elles fussent épuisées, et il ne nous en revenait qu''une datte chacun. Je dis : « Et à quoi sert une datte ? » Il dit : « Nous avons ressenti son manque quand il n''y en eut plus. »
+
+
+        Il dit : puis nous arrivâmes à la mer, et voici un poisson pareil à une colline. Il dit : cette armée en mangea dix-huit nuits. Puis Abū ʿUbayda fit dresser deux de ses côtes ; puis il donna un ordre au sujet de sa monture, qu''on sella, puis elle passa dessous sans les toucher. Ils l''ont rapporté tous deux dans les deux Ṣaḥīḥ, du ḥadīth de Mālik, de façon semblable.'
+      en: '§The detachment of Abu ''Ubayda to the seashore§
+
+
+        Imam Malik said, with his chain, from Jabir: the Messenger of Allah ﷺ sent out an expedition toward the coast and put Abu ''Ubayda ibn al-Jarrah in command of it. They were three hundred. Jabir said: and I was among them. We went out and, when we were part of the way, the provisions ran out. The provisions of that army were brought to Abu ''Ubayda, and all of it was gathered: it came to two sacks of dates. He used to feed us from it every day, little by little, until it ran out, and only a date each came to us. I said: "And what use is one date?" He said: "We felt the lack of it when it ran out."
+
+
+        He said: then we came to the sea, and there was a fish like a hill. He said: that army ate of it for eighteen nights. Then Abu ''Ubayda had two of its ribs set up; then he gave an order about his mount, which was saddled, then it passed under them without touching them. They both reported it in the two Sahihs, from the hadith of Malik, in like manner.'
+      id: '§Pasukan Abu ''Ubaidah ke tepi laut§
+
+
+        Imam Malik berkata, dengan sanadnya, dari Jabir: Rasulullah ﷺ mengirim suatu pasukan ke arah pantai dan mengangkat Abu ''Ubaidah bin al-Jarrah memimpin mereka. Mereka berjumlah tiga ratus. Jabir berkata: dan aku di antara mereka. Kami berangkat, dan ketika kami berada di sebagian perjalanan, bekal habis. Bekal pasukan itu dibawa kepada Abu ''Ubaidah, lalu semuanya dikumpulkan: jadilah dua kantong kurma. Ia memberi kami makan setiap hari sedikit demi sedikit hingga habis, dan yang sampai kepada kami hanya sebutir kurma demi sebutir kurma. Aku berkata: "Apa gunanya sebutir kurma?" Ia berkata: "Sungguh kami merasakan kehilangannya ketika ia habis."
+
+
+        Ia berkata: kemudian kami sampai di laut, dan tampaklah seekor ikan seperti bukit. Ia berkata: pasukan itu memakannya selama delapan belas malam. Kemudian Abu ''Ubaidah memerintahkan agar dua tulang rusuknya ditegakkan; kemudian ia memerintahkan agar tunggangannya dipasangi pelana, lalu ia lewat di bawahnya tanpa menyentuh keduanya. Keduanya meriwayatkannya dalam dua kitab Shahih dari hadits Malik, serupa dengannya.'
+  - kind: text
+    folded: false
+    page: 276
+    quran_refs: []
+    text_ar: 'وهو في الصحيحين أيضا من طريق سفيان بن عيينة عن عمرو بن دينار عن جابر قال: بعثنا رسول الله ﷺ في ثلاثمائة راكب وأميرنا أبو عبيدة بن الجراح ترصد عيرا لقريش، فأصابنا جوع شديد حتى أكلنا الخبط، فسمى ذلك الجيش جيش الخبط قال ونحر رجل ثلاث جزائر ثم نحر ثلاث جزائر ثم ثلاثا فنهاه أبو عبيدة، قال وألقى البحر دابة يقال لها العنبر فأكلنا منها نصف شهر وادّهنا حتى ثابت إلينا أجسامنا وصلحت ثم ذكر قصة الضلع. فقوله في الحديث نرصد عيرا لقريش دليل على أن هذه السرية كانت قبل صلح الحديبيّة والله أعلم والرجل الّذي نحر لهم الجزائر هو قيس بن سعد بن عبادة رضي الله عنهما.'
+    text:
+      fr: 'Il est aussi dans les deux Ṣaḥīḥ, par la voie de Sufyān ibn ʿUyayna, avec sa chaîne, de Jābir : le Messager d''Allah ﷺ nous envoya, trois cents cavaliers, notre chef étant Abū ʿUbayda ibn al-Jarrāḥ, guetter une caravane de Quraysh. Une faim terrible nous atteignit, au point que nous mangeâmes les feuilles battues (khabaṭ) ; et l''on appela cette armée l''armée du khabaṭ. Il dit : un homme égorgea trois chameaux, puis trois chameaux, puis trois ; puis Abū ʿUbayda le lui interdit. Il dit : la mer rejeta une bête appelée al-ʿanbar. Nous en mangeâmes un demi-mois et nous nous en enduisîmes, au point que nos corps revinrent à eux et se rétablirent. Puis il a mentionné l''histoire de la côte.
+
+
+        Sa parole, dans le ḥadīth, « guetter une caravane de Quraysh », montre que ce détachement eut lieu avant la paix d''al-Ḥudaybiya. Et Allah sait mieux. L''homme qui égorgea pour eux les chameaux est Qays ibn Saʿd ibn ʿUbāda, qu''Allah les agrée tous deux.'
+      en: 'It is also in the two Sahihs, by way of Sufyan ibn ''Uyayna, with his chain, from Jabir: the Messenger of Allah ﷺ sent us, three hundred riders, our commander being Abu ''Ubayda ibn al-Jarrah, to watch for a caravan of Quraysh. A terrible hunger struck us, until we ate the beaten-down leaves (khabat); and that army was called the army of the khabat. He said: a man slaughtered three camels, then slaughtered three camels, then three; then Abu ''Ubayda forbade him. He said: the sea cast up a beast called al-''anbar. We ate of it for half a month and anointed ourselves with it, until our bodies came back to themselves and were restored. Then he mentioned the story of the rib.
+
+
+        His words in the hadith, "to watch for a caravan of Quraysh", show that this detachment was before the peace of al-Hudaybiya. And Allah knows best. The man who slaughtered the camels for them is Qays ibn Sa''d ibn ''Ubada, may Allah be pleased with them both.'
+      id: 'Ia juga ada dalam dua kitab Shahih, melalui jalur Sufyan bin ''Uyainah, dengan sanadnya, dari Jabir: Rasulullah ﷺ mengutus kami tiga ratus penunggang, dengan pemimpin kami Abu ''Ubaidah bin al-Jarrah, untuk mengintai kafilah Quraisy. Kelaparan yang hebat menimpa kami, hingga kami memakan daun-daun yang dirontokkan (khabath); maka pasukan itu disebut pasukan khabath. Ia berkata: seorang laki-laki menyembelih tiga unta, lalu menyembelih tiga unta, lalu tiga; kemudian Abu ''Ubaidah melarangnya. Ia berkata: laut melemparkan seekor binatang yang disebut al-''anbar. Kami memakannya setengah bulan dan berminyak dengannya, hingga tubuh kami pulih dan baik kembali. Kemudian ia menyebutkan kisah tulang rusuk itu.
+
+
+        Ucapannya dalam hadits itu, "mengintai kafilah Quraisy", menunjukkan bahwa pasukan ini terjadi sebelum perdamaian Hudaibiyah. Dan Allah lebih mengetahui. Laki-laki yang menyembelih unta untuk mereka adalah Qais bin Sa''d bin ''Ubadah, semoga Allah meridai keduanya.'
+  quiz:
+  - block: 0
+    question:
+      ar: كم كان عدد جيش أبي عبيدة؟
+      fr: Combien étaient-ils avec Abū ʿUbayda ?
+      en: How many were they with Abu 'Ubayda?
+      id: Berapa jumlah pasukan Abu 'Ubaidah?
+    options:
+      ar:
+      - ثلاثمائة
+      - سبعون
+      - ألف
+      - ثلاثة آلاف
+      fr:
+      - Trois cents
+      - Soixante-dix
+      - Mille
+      - Trois mille
+      en:
+      - Three hundred
+      - Seventy
+      - One thousand
+      - Three thousand
+      id:
+      - Tiga ratus
+      - Tujuh puluh
+      - Seribu
+      - Tiga ribu
+  - block: 1
+    question:
+      ar: لم سمي جيش الخبط؟
+      fr: Pourquoi fut-elle appelée l'armée du khabaṭ ?
+      en: Why was it called the army of the khabat?
+      id: Mengapa disebut pasukan khabath?
+    options:
+      ar:
+      - لأنهم أكلوا الخبط من الجوع
+      - لأنهم حملوا العصي
+      - لأنهم ساروا في غابة
+      - لأن قائدهم لقب بذلك
+      fr:
+      - Parce que la faim leur fit manger les feuilles battues
+      - Parce qu'ils portaient des bâtons
+      - Parce qu'ils traversèrent une forêt
+      - Parce que c'était le surnom de leur chef
+      en:
+      - Because hunger made them eat beaten-down leaves
+      - Because they carried sticks
+      - Because they crossed a forest
+      - Because it was their commander's nickname
+      id:
+      - Karena lapar, mereka memakan daun yang dirontokkan
+      - Karena mereka membawa tongkat
+      - Karena mereka melewati hutan
+      - Karena itu julukan pemimpin mereka
+  - block: 1
+    question:
+      ar: من الذي نحر الجزائر للجيش؟
+      fr: Qui égorgea les chameaux pour l'armée ?
+      en: Who slaughtered the camels for the army?
+      id: Siapa yang menyembelih unta untuk pasukan?
+    options:
+      ar:
+      - قيس بن سعد بن عبادة
+      - جابر بن عبد الله
+      - عوف بن مالك
+      - عمر بن الخطاب
+      fr:
+      - Qays ibn Saʿd ibn ʿUbāda
+      - Jābir ibn ʿAbd Allāh
+      - ʿAwf ibn Mālik
+      - ʿUmar ibn al-Khaṭṭāb
+      en:
+      - Qays ibn Sa'd ibn 'Ubada
+      - Jabir ibn 'Abd Allah
+      - '''Awf ibn Malik'
+      - '''Umar ibn al-Khattab'
+      id:
+      - Qais bin Sa'd bin 'Ubadah
+      - Jabir bin 'Abdullah
+      - '''Auf bin Malik'
+      - '''Umar bin al-Khaththab'
+- id: salasil.06
+  title:
+    ar: رزق أخرجه الله لكم
+    fr: Le poisson rejeté par la mer
+    en: The fish cast up by the sea
+    id: Ikan yang dilemparkan laut
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 276
+    quran_refs: []
+    text_ar: 'وقال الحافظ البيهقي أنبأنا أبو بكر بن إسحاق ثنا إسماعيل بن قتيبة ثنا يحيى بن يحيى ثنا أبو خيثمة وهو زهير بن معاوية عن أبى الزبير عن جابر قال: بعثنا رسول الله ﷺ وأمّر علينا أبا عبيدة نتلقى عيرا لقريش وزودنا جرابا من تمر لم يجد لنا غيره، فكان أبو عبيدة يعطينا تمرة تمرة. قال فقلت كيف كنتم تصنعون بها؟ قال كنا نمصها كما يمص الصبى ثم نشرب عليها الماء فتكفينا يومنا الى الليل. وكنا نضرب بعصينا الخبط ثم نبله بالماء فنأكله، قال فانطلقنا الى ساحل البحر فرفع لنا على ساحل البحر كهيئة الكثيب الضخم، فأتيناه فإذا به دابة تدعى العنبر، فقال أبو عبيدة: ميتة، ثم قال لا بل نحن رسل رسول الله ﷺ وفي سبيل الله وقد اضطررتم فكلوا، قال فأقمنا عليه شهرا ونحن ثلاثمائة حتى سمنا ولقد كنا نغرف من وقب عينه بالقلال الدهن، ونقتطع منه القدر كالثور أو كقدر الثور، ولقد أخذ منا أبو عبيدة ثلاثة عشر رجلا فاقعدهم في عينه، وأخذ ضلعا من أضلاعه فأقامها ثم رحّل أعظم بعير منها فمرّ تحتها وتزودنا من لحمها وشايق فلما قدمنا المدينة أتينا رسول الله ﷺ فذكرنا ذلك له فقال «هو رزق أخرجه الله لكم فهل معكم شيء من لحمه تطعمونا؟» قال فأرسلنا الى رسول الله ﷺ فأكل منه. ورواه مسلم عن يحيى بن يحيى وأحمد بن يونس وأبو داود عن النفيلى ثلاثتهم عن أبى خيثمة زهير بن معاوية الجعفي الكوفي عن أبى الزبير محمد بن مسلم بن تدرس المكيّ عن جابر بن عبد الله الأنصاري به.'
+    text:
+      fr: 'Le ḥāfiẓ al-Bayhaqī dit, avec sa chaîne, de Jābir : le Messager d''Allah ﷺ nous envoya et mit à notre tête Abū ʿUbayda, pour intercepter une caravane de Quraysh. Il nous donna comme provision un sac de dattes ; il ne trouva pour nous rien d''autre. Abū ʿUbayda nous donnait une datte chacun. Il dit : je dis : « Comment faisiez-vous avec cela ? » Il dit : « Nous la sucions, comme suce l''enfant, puis nous buvions de l''eau par-dessus, et cela nous suffisait pour notre journée, jusqu''à la nuit. Nous frappions de nos bâtons le khabaṭ, puis nous le mouillions d''eau et le mangions. »
+
+
+        Il dit : nous allâmes vers le rivage de la mer, et il s''éleva à nos yeux, sur le rivage, quelque chose comme une énorme dune. Nous y vînmes, et voici que c''était une bête appelée al-ʿanbar. Abū ʿUbayda dit : « Une bête morte. » Puis il dit : « Non, nous sommes plutôt les envoyés du Messager d''Allah ﷺ, dans la voie d''Allah, et vous y êtes contraints : mangez donc. » Il dit : nous restâmes auprès d''elle un mois, et nous étions trois cents, au point d''engraisser. Nous puisions la graisse à pleines jarres dans l''orbite de son œil, et nous y découpions des morceaux gros comme un taureau, ou de la taille d''un taureau. Abū ʿUbayda prit treize hommes d''entre nous et les fit asseoir dans son œil. Il prit une de ses côtes et la dressa, puis il sella le plus grand chameau que nous avions, et il passa dessous. Nous emportâmes de sa viande, séchée, comme provision.
+
+
+        Quand nous arrivâmes à Médine, nous vînmes au Messager d''Allah ﷺ et le lui mentionnâmes. Il dit : « C''est une subsistance qu''Allah a fait sortir pour vous. Avez-vous avec vous un peu de sa viande, pour nous en donner à manger ? » Il dit : nous en envoyâmes au Messager d''Allah ﷺ, et il en mangea. Muslim et Abū Dāwūd l''ont rapporté, avec leur chaîne, de Jābir ibn ʿAbd Allāh al-Anṣārī.'
+      en: 'The hafiz al-Bayhaqi said, with his chain, from Jabir: the Messenger of Allah ﷺ sent us and put Abu ''Ubayda in command of us, to intercept a caravan of Quraysh. He gave us as provision a bag of dates; he found nothing else for us. Abu ''Ubayda used to give us a date each. He said: I said: "What did you do with it?" He said: "We sucked it, as a child sucks, then we drank water on top of it, and it sufficed us for our day, until night. We used to beat down the khabat with our sticks, then we wetted it with water and ate it."
+
+
+        He said: we went on to the shore of the sea, and there rose before us, on the shore, something like a huge dune. We came to it, and there was a beast called al-''anbar. Abu ''Ubayda said: "A dead beast." Then he said: "No, rather we are the envoys of the Messenger of Allah ﷺ, in the way of Allah, and you are under necessity: so eat." He said: we stayed by it a month, and we were three hundred, until we grew fat. We used to ladle the fat by the jarful from the socket of its eye, and cut from it pieces like a bull, or the size of a bull. Abu ''Ubayda took thirteen men from among us and had them sit in its eye. He took one of its ribs and set it up, then he saddled the largest camel we had, and it passed under it. We took some of its meat, dried, as provision.
+
+
+        When we came to Medina, we came to the Messenger of Allah ﷺ and mentioned that to him. He said: "It is sustenance that Allah brought out for you. Do you have some of its meat with you, to feed us?" He said: we sent some to the Messenger of Allah ﷺ, and he ate of it. Muslim and Abu Dawud reported it, with their chain, from Jabir ibn ''Abd Allah al-Ansari.'
+      id: 'Al-Hafizh al-Baihaqi berkata, dengan sanadnya, dari Jabir: Rasulullah ﷺ mengutus kami dan mengangkat Abu ''Ubaidah memimpin kami untuk mencegat kafilah Quraisy. Beliau membekali kami sekantong kurma; beliau tidak menemukan yang lain untuk kami. Abu ''Ubaidah memberi kami sebutir kurma demi sebutir kurma. Ia berkata: aku berkata: "Apa yang kalian lakukan dengannya?" Ia berkata: "Kami mengisapnya sebagaimana anak kecil mengisap, lalu kami minum air di atasnya, dan itu mencukupi kami untuk hari itu sampai malam. Kami merontokkan khabath dengan tongkat-tongkat kami, lalu membasahinya dengan air dan memakannya."
+
+
+        Ia berkata: kami berangkat ke tepi laut, lalu tampak menjulang bagi kami di tepi laut sesuatu seperti bukit pasir yang besar. Kami mendatanginya, dan ternyata itu seekor binatang yang disebut al-''anbar. Abu ''Ubaidah berkata: "Bangkai." Kemudian ia berkata: "Tidak, bahkan kita utusan Rasulullah ﷺ dan di jalan Allah, dan kalian dalam keadaan terpaksa, maka makanlah." Ia berkata: kami tinggal di dekatnya sebulan, dan kami tiga ratus orang, hingga kami menjadi gemuk. Kami menciduk minyak dengan kendi-kendi dari rongga matanya, dan memotong darinya potongan-potongan seperti sapi jantan, atau seukuran sapi jantan. Abu ''Ubaidah mengambil tiga belas orang dari kami dan mendudukkan mereka di dalam matanya. Ia mengambil salah satu tulang rusuknya dan menegakkannya, lalu memasangi pelana unta yang paling besar di antara kami, dan unta itu lewat di bawahnya. Kami berbekal dagingnya yang dikeringkan.
+
+
+        Ketika kami tiba di Madinah, kami mendatangi Rasulullah ﷺ dan menyebutkan hal itu kepadanya. Beliau bersabda: "Itu rezeki yang Allah keluarkan untuk kalian. Adakah pada kalian sebagian dagingnya untuk memberi kami makan?" Ia berkata: kami mengirimkannya kepada Rasulullah ﷺ, dan beliau memakannya. Muslim dan Abu Dawud meriwayatkannya, dengan sanad keduanya, dari Jabir bin ''Abdullah al-Anshari.'
+  - kind: discussion
+    folded: true
+    page: 277
+    quran_refs: []
+    text_ar: 'قلت: ومقتضى أكثر هذه السياقات أن هذه السرية كانت قبل صلح الحديبيّة ولكن أوردناها هاهنا تبعا للحافظ البيهقي رحمه الله فإنه أوردها بعد مؤتة وقبل غزوة الفتح والله أعلم.'
+    text:
+      fr: 'Je dis : ce qu''impliquent la plupart de ces récits, c''est que ce détachement eut lieu avant la paix d''al-Ḥudaybiya. Mais nous l''avons cité ici en suivant le ḥāfiẓ al-Bayhaqī, qu''Allah lui fasse miséricorde, qui l''a cité après Muʾta et avant l''expédition de la Conquête. Et Allah sait mieux.'
+      en: 'I say: what most of these accounts imply is that this detachment was before the peace of al-Hudaybiya. But we have cited it here following the hafiz al-Bayhaqi, may Allah have mercy on him, who cited it after Mu''ta and before the expedition of the Conquest. And Allah knows best.'
+      id: 'Aku berkata: yang ditunjukkan kebanyakan penuturan ini adalah bahwa pasukan ini terjadi sebelum perdamaian Hudaibiyah. Tetapi kami mengemukakannya di sini mengikuti al-Hafizh al-Baihaqi, semoga Allah merahmatinya, yang mengemukakannya setelah Mu''tah dan sebelum perang Penaklukan. Dan Allah lebih mengetahui.'
+  quiz:
+  - block: 0
+    question:
+      ar: كيف كانوا يصنعون بالتمرة؟
+      fr: Que faisaient-ils de leur unique datte ?
+      en: What did they do with their single date?
+      id: Apa yang mereka lakukan dengan sebutir kurma itu?
+    options:
+      ar:
+      - يمصونها ثم يشربون عليها الماء
+      - يدقونها مع الخبط
+      - يدخرونها لليل
+      - يقسمونها نصفين
+      fr:
+      - Ils la suçaient puis buvaient de l'eau
+      - Ils la pilaient avec les feuilles
+      - Ils la gardaient pour la nuit
+      - Ils la coupaient en deux
+      en:
+      - They sucked it, then drank water
+      - They pounded it with the leaves
+      - They kept it for the night
+      - They cut it in two
+      id:
+      - Mengisapnya lalu minum air
+      - Menumbuknya dengan daun
+      - Menyimpannya untuk malam
+      - Membelahnya menjadi dua
+  - block: 0
+    question:
+      ar: كم رجلا أقعد أبو عبيدة في عين الدابة؟
+      fr: Combien d'hommes Abū ʿUbayda fit-il asseoir dans l'œil de la bête ?
+      en: How many men did Abu 'Ubayda have sit in the beast's eye?
+      id: Berapa orang yang didudukkan Abu 'Ubaidah di dalam mata binatang itu?
+    options:
+      ar:
+      - ثلاثة عشر
+      - ثلاثة
+      - أربعون
+      - سبعون
+      fr:
+      - Treize
+      - Trois
+      - Quarante
+      - Soixante-dix
+      en:
+      - Thirteen
+      - Three
+      - Forty
+      - Seventy
+      id:
+      - Tiga belas
+      - Tiga
+      - Empat puluh
+      - Tujuh puluh
+  - block: 0
+    question:
+      ar: ماذا قال رسول الله ﷺ عن هذا الحوت؟
+      fr: Que dit le Messager d'Allah ﷺ de cette bête ?
+      en: What did the Messenger of Allah ﷺ say of this beast?
+      id: Apa sabda Rasulullah ﷺ tentang binatang itu?
+    options:
+      ar:
+      - هو رزق أخرجه الله لكم
+      - ميتة لا تحل
+      - اتركوا ما بقي منه
+      - لا تعودوا لمثلها
+      fr:
+      - C'est une subsistance qu'Allah a fait sortir pour vous
+      - Une bête morte, non permise
+      - Laissez ce qu'il en reste
+      - Ne recommencez pas
+      en:
+      - It is sustenance that Allah brought out for you
+      - A dead beast, not permitted
+      - Leave what remains of it
+      - Do not do the like again
+      id:
+      - Itu rezeki yang Allah keluarkan untuk kalian
+      - Bangkai yang tidak halal
+      - Tinggalkan sisanya
+      - Jangan ulangi yang seperti itu
+- id: salasil.07
+  title:
+    ar: موت النجاشي
+    fr: Usāma chez al-Ḥuraqa ; la mort du Négus
+    en: Usama at al-Huraqa; the death of the Negus
+    id: Usamah di al-Huraqah; wafatnya Najasyi
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 277
+    quran_refs: []
+    text_ar: 'وقد ذكر البخاري بعد غزوة مؤتة سرية أسامة بن زيد الى الحرقات من جهينة فقال حدثنا عمرو بن محمد ثنا هشيم انبأنا حصين بن جندب ثنا أبو ظبيان قال سمعت أسامة بن زيد يقول: بعثنا رسول الله ﷺ الى الحرقة فصبحنا القوم فهزمناهم، ولحقت أنا ورجل من الأنصار رجلا منهم فلما غشيناه قال لا إله الا الله، فكف الأنصاري وطعنته برمحي حتى قتلته، فلما قدمنا بلغ النبي ﷺ فقال «يا أسامة أقتلته بعد ما قال لا إله الا الله؟» قلت كان متعوذا، فما زال يكررها حتى تمنيت أنى لم أكن أسلمت قبل ذلك اليوم. وقد تقدم هذا الحديث والكلام عليه فيما سلف. ثم روى البخاري من حديث يزيد بن أبى عبيد عن سلمة بن الأكوع قال: غزوت مع رسول الله ﷺ سبع غزوات وخرجت فيما يبعث من البعوث تسع غزوات علينا مرة أبو بكر ومرة أسامة بن زيد رضي الله عنهما.'
+    text:
+      fr: 'Al-Bukhārī a mentionné, après l''expédition de Muʾta, le détachement d''Usāma ibn Zayd vers al-Ḥuraqāt, de Juhayna. Il dit, avec sa chaîne, d''Usāma ibn Zayd : le Messager d''Allah ﷺ nous envoya vers al-Ḥuraqa. Nous fondîmes sur ces gens au matin et les mîmes en déroute. Un homme des Anṣār et moi rattrapâmes un homme d''entre eux. Quand nous fûmes sur lui, il dit : « Il n''y a de divinité qu''Allah. » L''Anṣārī s''abstint de le frapper, et je le frappai de ma lance jusqu''à le tuer. Quand nous arrivâmes, cela parvint au Prophète ﷺ, qui dit : « Ô Usāma, l''as-tu tué après qu''il eut dit : il n''y a de divinité qu''Allah ? » Je dis : « Il cherchait à se protéger. » Il ne cessa de la répéter, au point que je souhaitai n''avoir pas embrassé l''islam avant ce jour-là. On a déjà vu ce ḥadīth et ce qu''on en dit.
+
+
+        Puis al-Bukhārī a rapporté, avec sa chaîne, de Salama ibn al-Akwaʿ : je fis avec le Messager d''Allah ﷺ sept expéditions, et je partis, dans les troupes qu''il envoyait, en neuf expéditions, avec à notre tête une fois Abū Bakr et une fois Usāma ibn Zayd, qu''Allah les agrée tous deux.'
+      en: 'Al-Bukhari mentioned, after the expedition of Mu''ta, the detachment of Usama ibn Zayd to al-Huraqat, of Juhayna. He said, with his chain, from Usama ibn Zayd: the Messenger of Allah ﷺ sent us to al-Huraqa. We came upon these people in the morning and routed them. A man of the Ansar and I caught up with a man of them. When we were upon him, he said: "There is no god but Allah." The Ansari held back, and I thrust at him with my spear until I killed him. When we came back, it reached the Prophet ﷺ, who said: "O Usama, did you kill him after he said: there is no god but Allah?" I said: "He was seeking to protect himself." He did not cease repeating it, until I wished that I had not embraced Islam before that day. This hadith and what is said about it have gone before.
+
+
+        Then al-Bukhari reported, with his chain, from Salama ibn al-Akwa'': I went on seven expeditions with the Messenger of Allah ﷺ, and I went out, in the troops he used to send, on nine expeditions, with Abu Bakr in command of us once and Usama ibn Zayd once, may Allah be pleased with them both.'
+      id: 'Al-Bukhari menyebutkan, setelah perang Mu''tah, pasukan Usamah bin Zaid ke al-Huraqat dari Juhainah. Ia berkata, dengan sanadnya, dari Usamah bin Zaid: Rasulullah ﷺ mengutus kami ke al-Huraqah. Kami mendatangi kaum itu di pagi hari dan mengalahkan mereka. Aku dan seorang laki-laki Anshar mengejar seorang laki-laki dari mereka. Ketika kami menguasainya, ia berkata: "Tidak ada tuhan selain Allah." Orang Anshar itu menahan diri, sedangkan aku menikamnya dengan tombakku hingga membunuhnya. Ketika kami tiba, hal itu sampai kepada Nabi ﷺ, dan beliau bersabda: "Wahai Usamah, apakah engkau membunuhnya setelah ia mengucapkan: tidak ada tuhan selain Allah?" Aku berkata: "Ia hanya mencari perlindungan." Beliau terus mengulanginya hingga aku berharap seandainya aku belum masuk Islam sebelum hari itu. Hadits ini dan pembicaraan tentangnya telah lalu.
+
+
+        Kemudian al-Bukhari meriwayatkan, dengan sanadnya, dari Salamah bin al-Akwa'': aku berperang bersama Rasulullah ﷺ tujuh kali, dan aku keluar dalam pasukan-pasukan yang beliau kirim sembilan kali, sekali dipimpin Abu Bakar dan sekali Usamah bin Zaid, semoga Allah meridai keduanya.'
+  - kind: text
+    folded: false
+    page: 277
+    quran_refs: []
+    text_ar: ثم ذكر الحافظ البيهقي هاهنا موت النجاشي صاحب الحبشة على الإسلام ونعى رسول الله ﷺ له الى المسلمين وصلاته عليه. فروى من طريق مالك عن الزهري عن سعيد بن المسيب عن أبى هريرة أن رسول الله ﷺ نعى الى الناس النجاشي في اليوم الّذي مات فيه، وخرج بهم الى المصلّى فصف بهم وكبر أربع تكبيرات أخرجاه من حديث مالك وأخرجاه أيضا من حديث الليث عن عقيل عن الزهري عن سعيد وأبى سلمة عن أبى هريرة بنحوه. وأخرجاه من حديث ابن جريج عن عطاء عن جابر قال قال رسول الله ﷺ «مات اليوم رجل صالح فصلوا على أصخمة» وقد تقدمت هذه الأحاديث أيضا والكلام عليها ولله الحمد.
+    text:
+      fr: 'Puis le ḥāfiẓ al-Bayhaqī a mentionné ici la mort du Négus, le maître de l''Abyssinie, sur l''islam, l''annonce que le Messager d''Allah ﷺ en fit aux musulmans et la prière qu''il fit sur lui. Il a rapporté, avec sa chaîne, d''Abū Hurayra : le Messager d''Allah ﷺ annonça aux gens la mort du Négus, le jour où il mourut, sortit avec eux au lieu de prière, les mit en rangs et prononça quatre takbīr. Ils l''ont rapporté tous deux, avec leur chaîne, d''Abū Hurayra. Ils ont aussi rapporté, avec leur chaîne, de Jābir, que le Messager d''Allah ﷺ dit : « Il est mort aujourd''hui un homme vertueux : priez donc sur Aṣkhama. » On a aussi déjà vu ces ḥadīths et ce qu''on en dit, louange à Allah.'
+      en: 'Then the hafiz al-Bayhaqi mentioned here the death of the Negus, the master of Abyssinia, upon Islam, the announcement of it that the Messenger of Allah ﷺ made to the Muslims and his prayer over him. He reported, with his chain, from Abu Hurayra: the Messenger of Allah ﷺ announced to the people the death of the Negus, on the day he died, went out with them to the place of prayer, put them in rows and pronounced four takbirs. They both reported it, with their chain, from Abu Hurayra. They also reported, with their chain, from Jabir, that the Messenger of Allah ﷺ said: "A righteous man has died today: so pray over Askhama." These hadiths and what is said about them have also gone before, praise be to Allah.'
+      id: 'Kemudian al-Hafizh al-Baihaqi menyebutkan di sini wafatnya Najasyi, penguasa Habasyah, di atas Islam, pengumuman Rasulullah ﷺ tentangnya kepada kaum muslimin dan shalat beliau atasnya. Ia meriwayatkan, dengan sanadnya, dari Abu Hurairah: Rasulullah ﷺ mengumumkan kepada orang-orang wafatnya Najasyi pada hari ia wafat, keluar bersama mereka ke tempat shalat, membariskan mereka dan bertakbir empat kali. Keduanya meriwayatkannya, dengan sanad mereka, dari Abu Hurairah. Keduanya juga meriwayatkan, dengan sanad mereka, dari Jabir, bahwa Rasulullah ﷺ bersabda: "Hari ini telah wafat seorang laki-laki saleh, maka shalatilah Ashkhamah." Hadits-hadits ini dan pembicaraan tentangnya juga telah lalu, segala puji bagi Allah.'
+  - kind: discussion
+    folded: true
+    page: 277
+    quran_refs: []
+    text_ar: 'قلت: والظاهر أن موت النجاشي كان قبل الفتح بكثير فان في صحيح مسلم أنه لما كتب إلى ملوك الآفاق كتب إلى النجاشي وليس هو بالمسلم، وزعم آخرون كالواقدى أنه هو والله أعلم.'
+    text:
+      fr: 'Je dis : il paraît que la mort du Négus eut lieu bien avant la Conquête ; car, dans le Ṣaḥīḥ de Muslim, quand il écrivit aux rois des contrées, il écrivit au Négus, et celui-ci n''est pas le musulman. D''autres, comme al-Wāqidī, ont prétendu que c''est lui. Et Allah sait mieux.'
+      en: 'I say: it appears that the death of the Negus was long before the Conquest; for, in the Sahih of Muslim, when he wrote to the kings of the regions, he wrote to the Negus, and this is not the Muslim one. Others, such as al-Waqidi, claimed that it is he. And Allah knows best.'
+      id: 'Aku berkata: tampaknya wafatnya Najasyi terjadi jauh sebelum Penaklukan; karena dalam Shahih Muslim disebutkan bahwa ketika beliau menulis kepada raja-raja penjuru negeri, beliau menulis kepada Najasyi, dan ia bukan yang muslim itu. Yang lain, seperti al-Waqidi, menyatakan bahwa ialah orangnya. Dan Allah lebih mengetahui.'
+  - kind: text
+    folded: false
+    page: 277
+    quran_refs: []
+    text_ar: 'وروى الحافظ البيهقي من طريق مسلم بن خالد الزنجي عن موسى بن عقبة عن أبيه عن أم كلثوم قالت: لما تزوج النبي ﷺ أم سلمة قال «قد أهديت الى النجاشي أواق من مسك وحلة وإني لأراه قد مات، ولا أرى الهدية إلا سترد على فان ردت على - أظنه قال - قسمتها بينكن أو فهي لك» قال فكان كما قال رسول الله ﷺ، مات النجاشي وردت الهدية فلما ردت عليه أعطى امرأة من نسائه أوقية، من ذلك المسك، وأعطى سائره أم سلمة، وأعطاها الحلة والله أعلم.'
+    text:
+      fr: 'Le ḥāfiẓ al-Bayhaqī a rapporté, avec sa chaîne, d''Umm Kulthūm : quand le Prophète ﷺ épousa Umm Salama, il dit : « J''ai offert au Négus des onces de musc et un habit, et je le vois bien déjà mort ; et je vois bien que le présent me sera rendu. S''il m''est rendu, (je pense qu''il dit :) je le partagerai entre vous, ou : il sera à toi. » Il dit : il en fut comme l''avait dit le Messager d''Allah ﷺ : le Négus mourut et le présent fut rendu. Quand il lui fut rendu, il donna à chacune de ses épouses [le texte porte « imraʾa », une épouse] une once de ce musc, donna tout le reste à Umm Salama et lui donna l''habit. Et Allah sait mieux.'
+      en: 'The hafiz al-Bayhaqi reported, with his chain, from Umm Kulthum: when the Prophet ﷺ married Umm Salama, he said: "I have sent the Negus as a gift some ounces of musk and a suit of clothes, and I do see that he has already died; and I do see that the gift will be returned to me. If it is returned to me, (I think he said:) I will divide it among you, or: it is yours." He said: it was as the Messenger of Allah ﷺ had said: the Negus died and the gift was returned. When it was returned to him, he gave each of his wives [the text has "imra''a", a wife] an ounce of that musk, gave all the rest to Umm Salama and gave her the suit of clothes. And Allah knows best.'
+      id: 'Al-Hafizh al-Baihaqi meriwayatkan, dengan sanadnya, dari Ummu Kultsum: ketika Nabi ﷺ menikahi Ummu Salamah, beliau bersabda: "Aku telah menghadiahkan kepada Najasyi beberapa uqiyah kesturi dan sepasang pakaian, dan aku memandang bahwa ia telah wafat; dan aku memandang bahwa hadiah itu akan dikembalikan kepadaku. Jika dikembalikan kepadaku, (kukira beliau bersabda:) aku akan membaginya di antara kalian, atau: itu untukmu." Ia berkata: terjadilah sebagaimana yang dikatakan Rasulullah ﷺ: Najasyi wafat dan hadiah itu dikembalikan. Ketika dikembalikan kepadanya, beliau memberi setiap istrinya [teks memuat "imra''ah", seorang istri] satu uqiyah dari kesturi itu, memberikan semua sisanya kepada Ummu Salamah, dan memberinya pakaian itu. Dan Allah lebih mengetahui.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا قال النبي ﷺ لأسامة؟
+      fr: Que dit le Prophète ﷺ à Usāma ?
+      en: What did the Prophet ﷺ say to Usama?
+      id: Apa yang dikatakan Nabi ﷺ kepada Usamah?
+    options:
+      ar:
+      - أقتلته بعد ما قال لا إله إلا الله؟
+      - أحسنت يا أسامة
+      - لم تأخرت عن الجيش؟
+      - أين سلبه؟
+      fr:
+      - 'L''as-tu tué après qu''il eut dit : il n''y a de divinité qu''Allah ?'
+      - Tu as bien fait, Usāma
+      - Pourquoi as-tu tardé derrière l'armée ?
+      - Où est sa dépouille ?
+      en:
+      - 'Did you kill him after he said: there is no god but Allah?'
+      - You did well, Usama
+      - Why did you lag behind the army?
+      - Where are his spoils?
+      id:
+      - 'Apakah engkau membunuhnya setelah ia mengucapkan: tidak ada tuhan selain Allah?'
+      - Engkau berbuat baik, Usamah
+      - Mengapa engkau tertinggal dari pasukan?
+      - Di mana harta rampasannya?
+  - block: 1
+    question:
+      ar: كم تكبيرة كبر النبي ﷺ على النجاشي؟
+      fr: Combien de takbīr le Prophète ﷺ prononça-t-il sur le Négus ?
+      en: How many takbirs did the Prophet ﷺ pronounce over the Negus?
+      id: Berapa takbir Nabi ﷺ atas Najasyi?
+    options:
+      ar:
+      - أربع
+      - اثنتين
+      - ثلاثا
+      - سبعا
+      fr:
+      - Quatre
+      - Deux
+      - Trois
+      - Sept
+      en:
+      - Four
+      - Two
+      - Three
+      - Seven
+      id:
+      - Empat
+      - Dua
+      - Tiga
+      - Tujuh
+  - block: 3
+    question:
+      ar: لمن أعطى النبي ﷺ الحلة لما ردت الهدية؟
+      fr: À qui le Prophète ﷺ donna-t-il l'habit quand le présent fut rendu ?
+      en: To whom did the Prophet ﷺ give the suit of clothes when the gift was returned?
+      id: Kepada siapa Nabi ﷺ memberikan pakaian itu ketika hadiah dikembalikan?
+    options:
+      ar:
+      - لأم سلمة
+      - لعائشة
+      - لأسامة بن زيد
+      - لأم كلثوم
+      fr:
+      - À Umm Salama
+      - À ʿĀʾisha
+      - À Usāma ibn Zayd
+      - À Umm Kulthūm
+      en:
+      - To Umm Salama
+      - To 'A'isha
+      - To Usama ibn Zayd
+      - To Umm Kulthum
+      id:
+      - Kepada Ummu Salamah
+      - Kepada 'Aisyah
+      - Kepada Usamah bin Zaid
+      - Kepada Ummu Kultsum

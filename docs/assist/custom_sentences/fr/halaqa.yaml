@@ -35,3 +35,5 @@ lists:
         out: fiqh
       - in: "(anbiya|histoires des prophètes|récits des prophètes)"
         out: anbiya
+      - in: "(sira|vie du prophète|vie du prophète muhammad)"
+        out: sira

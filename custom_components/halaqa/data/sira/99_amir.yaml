@@ -1,0 +1,992 @@
+format: halaqa-sira/1
+chapter:
+  id: amir
+  order: 99
+  title:
+    ar: عامر بن الطفيل وأربد وضمام بن ثعلبة
+    fr: ʿĀmir ibn aṭ-Ṭufayl, Arbad et Ḍimām
+    en: '''Amir ibn at-Tufayl, Arbad and Dimam'
+    id: '''Amir bin ath-Thufail, Arbad dan Dhimam'
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 5, p. 56-63, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: amir.01
+  title:
+    ar: غدر عامر وأربد
+    fr: Le complot de ʿĀmir et d'Arbad
+    en: The plot of 'Amir and Arbad
+    id: Persekongkolan 'Amir dan Arbad
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 56
+    quran_refs: []
+    text_ar: '§وفد بنى عامر * وقصة عامر بن الطفيل * وأربد بن مقيس§ [حاشية: كذا في الأصول: وفي ابن هشام اربد بن قيس.] قال ابن إسحاق وقدم على رسول الله ﷺ وفد بنى عامر فيهم عامر بن الطفيل وأربد بن مقيس ابن جزء بن جعفر بن خالد وجبار [حاشية: في الأصل حيان] بن سلمى بن مالك بن جعفر وكان هؤلاء الثلاثة رؤساء القوم وشياطينهم وقدم عامر بن الطفيل عدو الله على رسول الله ﷺ وهو يريد الغدر به، وقد قال له قومه يا أبا عامر ان الناس قد أسلموا فأسلم. قال والله لقد كنت آليت ألا أنتهي حتى تتبع العرب عقبى فانا أتبع عقب هذا الفتى من قريش؟ ثم قال لأربد ان قدمنا على الرجل فانى سأشغل عنك وجهه فإذا فعلت ذلك فأعله بالسيف، فلما قدموا على رسول الله ﷺ. قال عامر بن الطفيل: يا محمد خالني قال: «لا والله حتى تؤمن بالله وحده» قال يا محمد خالني، قال وجعل يكلمه وينتظر من أربد ما كان أمره به فجعل أربد لا يحير شيئا، فلما رأى عامر ما يصنع أربد قال يا محمد خالني، قال «لا حتى تؤمن بالله وحده لا شريك له» فلما أبى عليه رسول الله ﷺ. قال: أما والله لاملأنها عليك خيلا ورجالا فلما ولى قال رسول الله ﷺ «اللهمّ اكفني عامر بن الطفيل» فلما خرجوا من عند رسول الله ﷺ قال عامر بن الطفيل لأربد أين ما كنت أمرتك به والله ما كان على ظهر الأرض رجل أخوف على نفسي منك، وأيم الله لا أخافك بعد اليوم أبدا. قال: لا أبا لك لا تعجل على والله ما هممت بالذي أمرتنى به إلا دخلت بيني وبين الرجل حتى ما أرى غيرك أفأضربك بالسيف.'
+    text:
+      fr: '§La délégation des Banū ʿĀmir, et l''histoire de ʿĀmir ibn aṭ-Ṭufayl et d''Arbad ibn Muqays§ [note de l''édition : ainsi dans les originaux ; chez Ibn Hishām : Arbad ibn Qays.]
+
+
+        Ibn Isḥāq dit : la délégation des Banū ʿĀmir arriva auprès du Messager d''Allah ﷺ. Parmi eux étaient ʿĀmir ibn aṭ-Ṭufayl, Arbad ibn Muqays ibn Jazʾ ibn Jaʿfar ibn Khālid et Jabbār [note de l''édition : dans l''original : Ḥayyān] ibn Sulmā ibn Mālik ibn Jaʿfar. Ces trois étaient les chefs des gens et leurs démons. ʿĀmir ibn aṭ-Ṭufayl, l''ennemi d''Allah, vint au Messager d''Allah ﷺ en voulant le trahir. Son peuple lui avait dit : « Ô Abū ʿĀmir, les gens ont embrassé l''islam. Embrasse donc l''islam. » Il dit : « Par Allah, j''avais juré de ne pas cesser avant que les Arabes ne marchent sur mes talons. Et moi, je marcherais sur les talons de ce jeune homme de Quraysh ? » Puis il dit à Arbad : « Quand nous arriverons auprès de l''homme, je détournerai de toi son visage. Quand je l''aurai fait, abats sur lui l''épée. »
+
+
+        Quand ils arrivèrent auprès du Messager d''Allah ﷺ, ʿĀmir ibn aṭ-Ṭufayl dit : « Ô Muḥammad, prends-moi pour ami intime. » Il dit : « Non, par Allah, pas avant que tu ne croies en Allah, Lui seul. » Il dit : « Ô Muḥammad, prends-moi pour ami intime. » Il se mit à lui parler, attendant d''Arbad ce qu''il lui avait ordonné, et Arbad ne faisait rien. Quand ʿĀmir vit ce que faisait Arbad, il dit : « Ô Muḥammad, prends-moi pour ami intime. » Il dit : « Non, pas avant que tu ne croies en Allah, Lui seul, sans associé. » Quand le Messager d''Allah ﷺ le lui eut refusé, il dit : « Par Allah, je remplirai contre toi [le pays] de chevaux et d''hommes. » Quand il eut tourné le dos, le Messager d''Allah ﷺ dit : « Ô Allah, délivre-moi de ʿĀmir ibn aṭ-Ṭufayl. »
+
+
+        Quand ils furent sortis de chez le Messager d''Allah ﷺ, ʿĀmir ibn aṭ-Ṭufayl dit à Arbad : « Où est ce que je t''avais ordonné ? Par Allah, il n''y avait pas sur la face de la terre un homme que je craignais pour moi plus que toi. Et par Allah, je ne te craindrai plus jamais après ce jour. » Il dit : « Que tu n''aies pas de père ! Ne te hâte pas contre moi. Par Allah, je n''ai pas songé à faire ce que tu m''avais ordonné sans que tu n''entres entre moi et l''homme, au point que je ne voyais que toi. Allais-je te frapper de l''épée ? »'
+      en: '§The delegation of the Banu ''Amir, and the story of ''Amir ibn at-Tufayl and Arbad ibn Muqays§ [note from the edition: so in the originals; in Ibn Hisham: Arbad ibn Qays.]
+
+
+        Ibn Ishaq said: the delegation of the Banu ''Amir came to the Messenger of Allah ﷺ. Among them were ''Amir ibn at-Tufayl, Arbad ibn Muqays ibn Jaz'' ibn Ja''far ibn Khalid and Jabbar [note from the edition: in the original: Hayyan] ibn Sulma ibn Malik ibn Ja''far. These three were the chiefs of the people and their devils. ''Amir ibn at-Tufayl, the enemy of Allah, came to the Messenger of Allah ﷺ meaning to betray him. His people had said to him: "O Abu ''Amir, the people have embraced Islam, so embrace Islam." He said: "By Allah, I had sworn not to stop until the Arabs walk at my heels. And I should walk at the heels of this young man of Quraysh?" Then he said to Arbad: "When we come to the man, I will turn his face away from you. When I have done that, bring the sword down on him."
+
+
+        When they came to the Messenger of Allah ﷺ, ''Amir ibn at-Tufayl said: "O Muhammad, take me as an intimate friend." He said: "No, by Allah, not until you believe in Allah alone." He said: "O Muhammad, take me as an intimate friend." He began to speak to him, waiting for Arbad to do what he had ordered him, and Arbad did nothing. When ''Amir saw what Arbad was doing, he said: "O Muhammad, take me as an intimate friend." He said: "No, not until you believe in Allah alone, without partner." When the Messenger of Allah ﷺ had refused him, he said: "By Allah, I will fill it [the land] against you with horses and men." When he had turned his back, the Messenger of Allah ﷺ said: "O Allah, rid me of ''Amir ibn at-Tufayl."
+
+
+        When they had gone out from the Messenger of Allah ﷺ, ''Amir ibn at-Tufayl said to Arbad: "Where is what I had ordered you? By Allah, there was not on the face of the earth a man I feared for myself more than you. And by Allah, I will never fear you after this day." He said: "May you have no father! Do not be hasty against me. By Allah, I did not think of doing what you had ordered me but you came between me and the man, until I saw no one but you. Was I to strike you with the sword?"'
+      id: '§Utusan Bani ''Amir, dan kisah ''Amir bin ath-Thufail dan Arbad bin Muqais§ [catatan edisi: demikian dalam naskah-naskah asli; pada Ibnu Hisyam: Arbad bin Qais.]
+
+
+        Ibnu Ishaq berkata: utusan Bani ''Amir datang kepada Rasulullah ﷺ. Di antara mereka ''Amir bin ath-Thufail, Arbad bin Muqais bin Jaz'' bin Ja''far bin Khalid dan Jabbar [catatan edisi: dalam naskah asli: Hayyan] bin Sulma bin Malik bin Ja''far. Ketiga orang ini adalah para pemimpin kaum itu dan setan-setan mereka. ''Amir bin ath-Thufail, musuh Allah, datang kepada Rasulullah ﷺ dengan maksud mengkhianatinya. Kaumnya telah berkata kepadanya: "Wahai Abu ''Amir, orang-orang telah masuk Islam, maka masuklah Islam." Ia berkata: "Demi Allah, aku telah bersumpah tidak akan berhenti hingga orang Arab mengikuti jejakku. Lalu aku mengikuti jejak pemuda Quraisy ini?" Kemudian ia berkata kepada Arbad: "Bila kita sampai kepada orang itu, aku akan memalingkan wajahnya darimu. Bila aku telah melakukannya, tebaslah ia dengan pedang."
+
+
+        Ketika mereka sampai kepada Rasulullah ﷺ, ''Amir bin ath-Thufail berkata: "Wahai Muhammad, jadikanlah aku sahabat karib." Beliau berkata: "Tidak, demi Allah, hingga engkau beriman kepada Allah semata." Ia berkata: "Wahai Muhammad, jadikanlah aku sahabat karib." Ia mulai berbicara kepadanya sambil menunggu dari Arbad apa yang ia perintahkan, dan Arbad tidak berbuat apa-apa. Ketika ''Amir melihat apa yang diperbuat Arbad, ia berkata: "Wahai Muhammad, jadikanlah aku sahabat karib." Beliau berkata: "Tidak, hingga engkau beriman kepada Allah semata, tanpa sekutu bagi-Nya." Ketika Rasulullah ﷺ menolaknya, ia berkata: "Demi Allah, akan kupenuhi [negeri] ini dengan kuda dan orang untuk melawanmu." Ketika ia telah berpaling, Rasulullah ﷺ berkata: "Ya Allah, cukupkanlah aku dari ''Amir bin ath-Thufail."
+
+
+        Ketika mereka telah keluar dari Rasulullah ﷺ, ''Amir bin ath-Thufail berkata kepada Arbad: "Mana yang kuperintahkan kepadamu? Demi Allah, dahulu tidak ada di muka bumi orang yang lebih kutakuti atas diriku daripada engkau. Dan demi Allah, aku tidak akan takut kepadamu lagi selamanya sesudah hari ini." Ia berkata: "Semoga engkau tak berayah! Jangan tergesa-gesa terhadapku. Demi Allah, setiap kali aku berniat melakukan yang engkau perintahkan, engkau masuk di antara aku dan orang itu, hingga aku tidak melihat selain engkau. Apakah aku harus menebasmu dengan pedang?"'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا كان على أربد أن يفعل؟
+      fr: Que devait faire Arbad ?
+      en: What was Arbad to do?
+      id: Apa yang harus dilakukan Arbad?
+    options:
+      ar:
+      - أن يضرب رسول الله ﷺ بالسيف
+      - أن يسرق ناقته
+      - أن يكتب معاهدة
+      - أن يحرس الرواحل
+      fr:
+      - Frapper le Messager d'Allah ﷺ de l'épée
+      - Voler sa chamelle
+      - Écrire un traité
+      - Garder les montures
+      en:
+      - Strike the Messenger of Allah ﷺ with the sword
+      - Steal his she-camel
+      - Write a treaty
+      - Guard the mounts
+      id:
+      - Menebas Rasulullah ﷺ dengan pedang
+      - Mencuri untanya
+      - Menulis perjanjian
+      - Menjaga tunggangan
+  - block: 0
+    question:
+      ar: 'بم أجاب رسول الله ﷺ عامرا لما قال: خالني؟'
+      fr: Que répondit le Messager d'Allah ﷺ à ʿĀmir, qui voulait être son ami intime ?
+      en: What did the Messenger of Allah ﷺ answer 'Amir, who wanted to be his intimate friend?
+      id: Apa jawaban Rasulullah ﷺ kepada 'Amir yang ingin menjadi sahabat karibnya?
+    options:
+      ar:
+      - لا، حتى تؤمن بالله وحده
+      - نعم، على شرط
+      - لا، حتى يأتي قومك
+      - انتظر إلى الغد
+      fr:
+      - Non, pas avant que tu ne croies en Allah, Lui seul
+      - Oui, à une condition
+      - Non, pas avant que ton peuple ne vienne
+      - Attends demain
+      en:
+      - No, not until you believe in Allah alone
+      - Yes, on one condition
+      - No, not until your people come
+      - Wait until tomorrow
+      id:
+      - Tidak, hingga engkau beriman kepada Allah semata
+      - Ya, dengan satu syarat
+      - Tidak, hingga kaummu datang
+      - Tunggulah hingga besok
+  - block: 0
+    question:
+      ar: لماذا لم يضرب أربد بحسب قوله؟
+      fr: Pourquoi Arbad n'a-t-il pas frappé, selon lui ?
+      en: Why did Arbad not strike, by his own account?
+      id: Mengapa Arbad tidak menebas, menurut ucapannya?
+    options:
+      ar:
+      - كان عامر يدخل بينه وبين الرجل
+      - نسي سيفه
+      - خاف من الأنصار
+      - ندم وأسلم
+      fr:
+      - ʿĀmir entrait entre lui et l'homme
+      - Il avait oublié son épée
+      - Il avait peur des Anṣār
+      - Il regretta et embrassa l'islam
+      en:
+      - '''Amir came between him and the man'
+      - He had forgotten his sword
+      - He was afraid of the Ansar
+      - He regretted it and embraced Islam
+      id:
+      - '''Amir masuk di antara ia dan orang itu'
+      - Ia lupa pedangnya
+      - Ia takut kepada Anshar
+      - Ia menyesal dan masuk Islam
+- id: amir.02
+  title:
+    ar: موت عامر بن الطفيل
+    fr: La mort de ʿĀmir ibn aṭ-Ṭufayl
+    en: The death of 'Amir ibn at-Tufayl
+    id: Kematian 'Amir bin ath-Thufail
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 57
+    quran_refs: []
+    text_ar: 'وخرجوا راجعين إلى بلادهم حتى إذا كانوا ببعض الطريق بعث الله عز وجل على عامر بن الطفيل الطاعون في عنقه فقتله الله في بيت امرأة من بنى سلول، فجعل يقول: يا بنى عامر أغدّة كغدة البكر في بيت امرأة من بنى سلول؟ قال ابن هشام: ويقال أغدّة كغدة الإبل وموت في بيت سلولية.'
+    text:
+      fr: 'Ils partirent, retournant vers leur pays. Quand ils furent à un endroit du chemin, Allah, Puissant et Majestueux, envoya sur ʿĀmir ibn aṭ-Ṭufayl la peste, dans son cou, et Allah le tua dans la maison d''une femme des Banū Salūl. Il se mit à dire : « Ô Banū ʿĀmir, un bubon comme le bubon du jeune chameau, dans la maison d''une femme des Banū Salūl ? » Ibn Hishām dit : on dit aussi : « Un bubon comme le bubon des chameaux, et une mort dans la maison d''une Salūlite ! »'
+      en: 'They set out, returning to their country. When they were somewhere on the road, Allah, Mighty and Majestic, sent upon ''Amir ibn at-Tufayl the plague, in his neck, and Allah killed him in the house of a woman of the Banu Salul. He began to say: "O Banu ''Amir, a swelling like the swelling of the young camel, in the house of a woman of the Banu Salul?" Ibn Hisham said: it is also said: "A swelling like the swelling of camels, and a death in the house of a Saluli woman!"'
+      id: 'Mereka berangkat kembali ke negeri mereka. Ketika mereka berada di suatu tempat di jalan, Allah ''Azza wa Jalla mengirimkan kepada ''Amir bin ath-Thufail wabah tha''un di lehernya, dan Allah mematikannya di rumah seorang perempuan Bani Salul. Ia mulai berkata: "Wahai Bani ''Amir, bengkak seperti bengkak unta muda, di rumah seorang perempuan Bani Salul?" Ibnu Hisyam berkata: dikatakan pula: "Bengkak seperti bengkak unta, dan mati di rumah seorang perempuan Salul!"'
+  - kind: text
+    folded: false
+    page: 57
+    quran_refs: []
+    text_ar: 'وروى الحافظ البيهقي من طريق الزبير بن بكار حدثتني فاطمة بنت عبد العزيز بن موءلة عن أبيها عن جدها موءلة بن حميل [حاشية: في القاموس: موءلة بن كثيف بن حمل وفي الاصابة ابن حميل.] قال أتى عامر بن الطفيل رسول الله ﷺ فقال له «يا عامر أسلم» فقال أسلم على أن لي الوبر ولك المدر: قال «لا» ثم قال أسلم فقال أسلم على أن لي الوبر ولك المدر قال لا فولى وهو يقول: والله يا محمد لأملأنها عليك خيلا جردا ورجالا مردا ولأربطن بكل نخلة فرسا. فقال رسول الله ﷺ: اللهمّ اكفني عامرا وأهد قومه. فخرج حتى إذا كان بظهر المدنية صادف امرأة من قومه يقال لها سلولية فنزل عن فرسه ونام في بيتها فأخذته غدة في حلقه فوثب على فرسه وأخذ رمحه وأقبل يجول وهو يقول غدة كغدة البكر وموت في بيت سلولية، فلم تزل تلك حاله حتى سقط عن فرسه ميتا. وذكر الحافظ أبو عمر بن عبد البر في الإستيعاب في أسماء الصحابة موءلة هذا فقال هو موءلة بن كثيف الضبابي الكلابي العامري من بنى عامر بن صعصعة أنى رسول الله ﷺ وهو ابن عشرين سنة فأسلم وعاش في الإسلام مائة سنة وكان يدعى ذا اللسانين من فصاحته، روى عنه ابنه عبد العزيز وهو الّذي روى قصة عامر بن الطفيل غدة كغدة البعير وموت في بيت سلولية. قال الزبير بن بكار: حدثتني ظمياء بنت عبد العزيز بن موءلة بن كثيف بن حميل بن خالد بن عمرو بن معاوية وهو الضباب بن كلاب بن ربيعة بن عامر بن صعصعة قالت حدثني أبى عن أبيه عن موءلة أنه أتى رسول الله ﷺ فأسلم وهو ابن عشرين سنة وبايع رسول الله ﷺ ومسح يمينه وساق أبله إلى رسول الله ﷺ فصدقها بنت لبون ثم صحب أبا هريرة بعد رسول الله ﷺ وعاش في الإسلام مائة سنة وكان يسمى ذا اللسانين من فصاحته.'
+    text:
+      fr: 'Le ḥāfiẓ al-Bayhaqī rapporta, par la voie d''az-Zubayr ibn Bakkār, avec sa chaîne, de Mawʾala ibn Ḥumayl [note de l''édition : dans al-Qāmūs : Mawʾala ibn Kuthayf ibn Ḥaml ; dans al-Iṣāba : Ibn Ḥumayl] : ʿĀmir ibn aṭ-Ṭufayl vint au Messager d''Allah ﷺ, qui lui dit : « Ô ʿĀmir, embrasse l''islam. » Il dit : « J''embrasse l''islam, à condition qu''à moi soient les tentes de poil et à toi les maisons de terre. » Il dit : « Non. » Puis il dit : « Embrasse l''islam. » Il dit : « J''embrasse l''islam, à condition qu''à moi soient les tentes de poil et à toi les maisons de terre. » Il dit : « Non. » Il tourna le dos en disant : « Par Allah, ô Muḥammad, je la remplirai contre toi de chevaux à poil ras et d''hommes imberbes, et j''attacherai à chaque palmier un cheval. » Le Messager d''Allah ﷺ dit : « Ô Allah, délivre-moi de ʿĀmir et guide son peuple. » Il partit. Quand il fut aux abords de Médine, il rencontra une femme de son peuple appelée Salūliyya. Il descendit de son cheval et dormit dans sa maison. Un bubon le prit à la gorge. Il sauta sur son cheval, prit sa lance et se mit à tourner en disant : « Un bubon comme le bubon du jeune chameau, et une mort dans la maison d''une Salūlite ! » Tel ne cessa d''être son état, jusqu''à ce qu''il tombât mort de son cheval.
+
+
+        Le ḥāfiẓ Abū ʿUmar ibn ʿAbd al-Barr a mentionné ce Mawʾala dans al-Istīʿāb, sur les noms des Compagnons, et dit : c''est Mawʾala ibn Kuthayf aḍ-Ḍibābī al-Kilābī al-ʿĀmirī, des Banū ʿĀmir ibn Ṣaʿṣaʿa. Il vint au Messager d''Allah ﷺ à l''âge de vingt ans, embrassa l''islam et vécut cent ans dans l''islam. On l''appelait l''homme aux deux langues, pour son éloquence. Son fils ʿAbd al-ʿAzīz rapporta de lui, et c''est lui qui a rapporté l''histoire de ʿĀmir ibn aṭ-Ṭufayl : « Un bubon comme le bubon du chameau, et une mort dans la maison d''une Salūlite ! »
+
+
+        Az-Zubayr ibn Bakkār dit, avec sa chaîne, de Mawʾala ibn Kuthayf ibn Ḥumayl ibn Khālid ibn ʿAmr ibn Muʿāwiya, qui est aḍ-Ḍibāb ibn Kilāb ibn Rabīʿa ibn ʿĀmir ibn Ṣaʿṣaʿa : il vint au Messager d''Allah ﷺ et embrassa l''islam à l''âge de vingt ans. Il prêta allégeance au Messager d''Allah ﷺ et lui toucha la main droite. Il mena ses chameaux au Messager d''Allah ﷺ, qui en prit pour aumône une chamelle de deux ans. Puis il accompagna Abū Hurayra après le Messager d''Allah ﷺ et vécut cent ans dans l''islam. On le nommait l''homme aux deux langues, pour son éloquence.'
+      en: 'The hafiz al-Bayhaqi narrated, by way of az-Zubayr ibn Bakkar, with his chain, from Maw''ala ibn Humayl [note from the edition: in al-Qamus: Maw''ala ibn Kuthayf ibn Haml; in al-Isaba: Ibn Humayl]: ''Amir ibn at-Tufayl came to the Messenger of Allah ﷺ, who said to him: "O ''Amir, embrace Islam." He said: "I embrace Islam on condition that the tents of hair are mine and the houses of clay are yours." He said: "No." Then he said: "Embrace Islam." He said: "I embrace Islam on condition that the tents of hair are mine and the houses of clay are yours." He said: "No." He turned his back, saying: "By Allah, O Muhammad, I will fill it against you with short-haired horses and beardless men, and I will tie a horse to every palm tree." The Messenger of Allah ﷺ said: "O Allah, rid me of ''Amir and guide his people." He went out. When he was on the outskirts of Medina, he met a woman of his people called Saluliyya. He got down from his horse and slept in her house. A swelling took him in the throat. He leapt on his horse, took his spear and began to wheel about, saying: "A swelling like the swelling of the young camel, and a death in the house of a Saluli woman!" That did not cease to be his state until he fell dead from his horse.
+
+
+        The hafiz Abu ''Umar ibn ''Abd al-Barr mentioned this Maw''ala in al-Isti''ab, on the names of the Companions, and said: he is Maw''ala ibn Kuthayf ad-Dibabi al-Kilabi al-''Amiri, of the Banu ''Amir ibn Sa''sa''a. He came to the Messenger of Allah ﷺ at the age of twenty, embraced Islam and lived a hundred years in Islam. He was called the man of two tongues, for his eloquence. His son ''Abd al-''Aziz narrated from him, and it is he who narrated the story of ''Amir ibn at-Tufayl: "A swelling like the swelling of the camel, and a death in the house of a Saluli woman!"
+
+
+        Az-Zubayr ibn Bakkar said, with his chain, from Maw''ala ibn Kuthayf ibn Humayl ibn Khalid ibn ''Amr ibn Mu''awiya, who is ad-Dibab ibn Kilab ibn Rabi''a ibn ''Amir ibn Sa''sa''a: he came to the Messenger of Allah ﷺ and embraced Islam at the age of twenty. He pledged allegiance to the Messenger of Allah ﷺ and touched his right hand. He drove his camels to the Messenger of Allah ﷺ, who took from them as alms a she-camel of two years. Then he kept company with Abu Hurayra after the Messenger of Allah ﷺ and lived a hundred years in Islam. He was named the man of two tongues, for his eloquence.'
+      id: 'Al-Hafizh al-Baihaqi meriwayatkan melalui az-Zubair bin Bakkar, dengan sanadnya, dari Maw''alah bin Humail [catatan edisi: dalam al-Qamus: Maw''alah bin Kutsaif bin Haml; dalam al-Ishabah: Ibnu Humail]: ''Amir bin ath-Thufail mendatangi Rasulullah ﷺ, dan beliau berkata kepadanya: "Wahai ''Amir, masuklah Islam." Ia berkata: "Aku masuk Islam dengan syarat bagiku tenda-tenda bulu dan bagimu rumah-rumah tanah." Beliau berkata: "Tidak." Kemudian beliau berkata: "Masuklah Islam." Ia berkata: "Aku masuk Islam dengan syarat bagiku tenda-tenda bulu dan bagimu rumah-rumah tanah." Beliau berkata: "Tidak." Ia berpaling sambil berkata: "Demi Allah, wahai Muhammad, akan kupenuhi ia untuk melawanmu dengan kuda berbulu pendek dan orang-orang tak berjanggut, dan akan kuikat seekor kuda pada setiap pohon kurma." Rasulullah ﷺ berkata: "Ya Allah, cukupkanlah aku dari ''Amir dan berilah petunjuk kepada kaumnya." Ia keluar. Ketika berada di pinggir Madinah, ia bertemu seorang perempuan kaumnya bernama Saluliyah. Ia turun dari kudanya dan tidur di rumahnya. Bengkak menyerangnya di tenggorokan. Ia melompat ke atas kudanya, mengambil tombaknya dan mulai berputar-putar sambil berkata: "Bengkak seperti bengkak unta muda, dan mati di rumah seorang perempuan Salul!" Demikianlah terus keadaannya hingga ia jatuh mati dari kudanya.
+
+
+        Al-Hafizh Abu ''Umar bin ''Abdil Barr menyebutkan Maw''alah ini dalam al-Isti''ab tentang nama-nama para sahabat dan berkata: ia Maw''alah bin Kutsaif adh-Dhibabi al-Kilabi al-''Amiri, dari Bani ''Amir bin Sha''sha''ah. Ia mendatangi Rasulullah ﷺ pada umur dua puluh tahun, masuk Islam dan hidup seratus tahun dalam Islam. Ia disebut orang yang berlidah dua karena kefasihannya. Putranya, ''Abdul ''Aziz, meriwayatkan darinya, dan dialah yang meriwayatkan kisah ''Amir bin ath-Thufail: "Bengkak seperti bengkak unta, dan mati di rumah seorang perempuan Salul!"
+
+
+        Az-Zubair bin Bakkar berkata, dengan sanadnya, dari Maw''alah bin Kutsaif bin Humail bin Khalid bin ''Amr bin Mu''awiyah, yaitu adh-Dhibab bin Kilab bin Rabi''ah bin ''Amir bin Sha''sha''ah: ia mendatangi Rasulullah ﷺ dan masuk Islam pada umur dua puluh tahun. Ia berbaiat kepada Rasulullah ﷺ dan menyentuh tangan kanannya. Ia menggiring untanya kepada Rasulullah ﷺ, dan beliau mengambil sedekahnya seekor unta betina berumur dua tahun. Kemudian ia menyertai Abu Hurairah sesudah Rasulullah ﷺ dan hidup seratus tahun dalam Islam. Ia dinamai orang yang berlidah dua karena kefasihannya.'
+  - kind: hadith
+    folded: true
+    page: 58
+    quran_refs: []
+    text_ar: 'قلت والظاهر أن قصة عامر بن الطفيل متقدمة على الفتح، وإن كان ابن إسحاق والبيهقي قد ذكرها بعد الفتح وذلك لما رواه الحافظ البيهقي عن الحاكم عن الأصم أنبأنا محمد بن إسحاق أنبأنا معاوية بن عمرو ثنا أبو إسحاق الفزاري عن الأوزاعي عن إسحاق بن عبد الله بن أبى طلحة عن أنس في قصة بئر معونة وقتل عامر بن الطفيل حرام بن ملحان خال أنس بن مالك وغدره بأصحاب بئر معونة حتى قتلوا عن آخرهم سوى عمرو بن أمية كما تقدم. قال الأوزاعي قال يحيى: فمكث رسول الله ﷺ يدعو على عامر بن الطفيل ثلاثين صباحا اللهمّ اكفني عامر بن الطفيل بما شئت وابعث عليه ما يقتله فبعث الله عليه الطاعون. وروى عن همام عن إسحاق ابن عبد الله عن أنس في قصة ابن ملحان قال وكان عامر بن الطفيل قد أتى رسول الله ﷺ فقال أخيرك بين ثلاث خصال يكون لك أهل السهل ويكون لي أهل الوبر وأكون خليفتك من بعدك أو أغزوك بغطفان بألف أشقر وألف شقراء، قال فطعن في بيت امرأة فقال غدة كغدة البعير وموت في بيت امرأة من بنى فلان ائتوني بفرسي فركب فمات على ظهر فرسه.'
+    text:
+      fr: 'Je dis : il ressort que l''histoire de ʿĀmir ibn aṭ-Ṭufayl est antérieure à la Conquête, même si Ibn Isḥāq et al-Bayhaqī l''ont mentionnée après la Conquête. Cela d''après ce que le ḥāfiẓ al-Bayhaqī a rapporté, avec sa chaîne, d''Anas, sur l''histoire du puits de Maʿūna, le meurtre par ʿĀmir ibn aṭ-Ṭufayl de Ḥarām ibn Milḥān, l''oncle maternel d''Anas ibn Mālik, et sa trahison envers les gens du puits de Maʿūna, jusqu''à ce qu''ils fussent tués jusqu''au dernier, sauf ʿAmr ibn Umayya, comme on l''a vu. Al-Awzāʿī dit : Yaḥyā dit : le Messager d''Allah ﷺ resta à invoquer contre ʿĀmir ibn aṭ-Ṭufayl trente matins : « Ô Allah, délivre-moi de ʿĀmir ibn aṭ-Ṭufayl par ce que Tu veux, et envoie sur lui ce qui le tuera. » Allah envoya sur lui la peste.
+
+
+        Il rapporta de Hammām, avec sa chaîne, d''Anas, sur l''histoire d''Ibn Milḥān : ʿĀmir ibn aṭ-Ṭufayl était venu au Messager d''Allah ﷺ et avait dit : « Je te donne le choix entre trois choses : à toi les gens de la plaine et à moi les gens des tentes de poil ; ou que je sois ton successeur après toi ; ou que je t''attaque avec Ghaṭafān, avec mille alezans et mille alezanes. » Il dit : il fut frappé de la peste dans la maison d''une femme et dit : « Un bubon comme le bubon du chameau, et une mort dans la maison d''une femme des Banū Untel ! Amenez-moi mon cheval. » Il monta et mourut sur le dos de son cheval.'
+      en: 'I say: it appears that the story of ''Amir ibn at-Tufayl is earlier than the Conquest, even if Ibn Ishaq and al-Bayhaqi mentioned it after the Conquest. That is from what the hafiz al-Bayhaqi narrated, with his chain, from Anas, on the story of the well of Ma''una, ''Amir ibn at-Tufayl''s killing of Haram ibn Milhan, the maternal uncle of Anas ibn Malik, and his betrayal of the people of the well of Ma''una, until they were killed to the last one, except ''Amr ibn Umayya, as was seen. Al-Awza''i said: Yahya said: the Messenger of Allah ﷺ kept invoking against ''Amir ibn at-Tufayl for thirty mornings: "O Allah, rid me of ''Amir ibn at-Tufayl by what You will, and send upon him what will kill him." Allah sent the plague upon him.
+
+
+        He narrated from Hammam, with his chain, from Anas, on the story of Ibn Milhan: ''Amir ibn at-Tufayl had come to the Messenger of Allah ﷺ and said: "I give you the choice between three things: that the people of the plain be yours and the people of the tents of hair be mine; or that I be your successor after you; or that I attack you with Ghatafan, with a thousand chestnut horses and a thousand chestnut mares." He said: he was struck by the plague in a woman''s house and said: "A swelling like the swelling of the camel, and a death in the house of a woman of the Banu So-and-so! Bring me my horse." He mounted and died on his horse''s back.'
+      id: 'Aku berkata: yang tampak ialah bahwa kisah ''Amir bin ath-Thufail lebih dahulu daripada Penaklukan, meskipun Ibnu Ishaq dan al-Baihaqi menyebutkannya sesudah Penaklukan. Itu karena apa yang diriwayatkan al-Hafizh al-Baihaqi, dengan sanadnya, dari Anas, tentang kisah sumur Ma''unah, pembunuhan Haram bin Milhan, paman Anas bin Malik dari pihak ibu, oleh ''Amir bin ath-Thufail, dan pengkhianatannya terhadap orang-orang sumur Ma''unah hingga mereka terbunuh sampai yang terakhir, kecuali ''Amr bin Umayyah, sebagaimana telah lalu. Al-Auza''i berkata: Yahya berkata: Rasulullah ﷺ terus mendoakan keburukan atas ''Amir bin ath-Thufail selama tiga puluh pagi: "Ya Allah, cukupkanlah aku dari ''Amir bin ath-Thufail dengan apa yang Engkau kehendaki, dan kirimkanlah kepadanya apa yang membunuhnya." Maka Allah mengirimkan wabah tha''un kepadanya.
+
+
+        Ia meriwayatkan dari Hammam, dengan sanadnya, dari Anas, tentang kisah Ibnu Milhan: ''Amir bin ath-Thufail pernah mendatangi Rasulullah ﷺ dan berkata: "Aku memberimu pilihan di antara tiga hal: bagimu penduduk dataran dan bagiku penduduk tenda-tenda bulu; atau aku menjadi penggantimu sesudahmu; atau aku menyerangmu bersama Ghathafan dengan seribu kuda jantan merah dan seribu kuda betina merah." Ia berkata: ia terkena wabah tha''un di rumah seorang perempuan dan berkata: "Bengkak seperti bengkak unta, dan mati di rumah seorang perempuan Bani Fulan! Bawakan kudaku." Ia naik lalu mati di atas punggung kudanya.'
+  quiz:
+  - block: 0
+    question:
+      ar: بم مات عامر بن الطفيل؟
+      fr: De quoi mourut ʿĀmir ibn aṭ-Ṭufayl ?
+      en: What did 'Amir ibn at-Tufayl die of?
+      id: Karena apa 'Amir bin ath-Thufail mati?
+    options:
+      ar:
+      - بالطاعون في عنقه
+      - بصاعقة
+      - بضربة سيف
+      - بالعطش في الطريق
+      fr:
+      - De la peste, dans son cou
+      - De la foudre
+      - D'un coup d'épée
+      - De soif en chemin
+      en:
+      - Of the plague, in his neck
+      - Of a thunderbolt
+      - Of a sword blow
+      - Of thirst on the road
+      id:
+      - Karena wabah tha'un di lehernya
+      - Karena petir
+      - Karena tebasan pedang
+      - Karena haus di jalan
+  - block: 0
+    question:
+      ar: في بيت من نزل به الموت في رواية ابن إسحاق؟
+      fr: Dans la maison de qui la mort l'atteignit-elle, selon Ibn Isḥāq ?
+      en: In whose house did death reach him, according to Ibn Ishaq?
+      id: Di rumah siapa kematian menimpanya, menurut Ibnu Ishaq?
+    options:
+      ar:
+      - امرأة من بنى سلول
+      - أخيه أربد
+      - رجل من قريش
+      - رجل من الأنصار
+      fr:
+      - D'une femme des Banū Salūl
+      - De son frère Arbad
+      - D'un homme de Quraysh
+      - D'un homme des Anṣār
+      en:
+      - A woman of the Banu Salul
+      - His brother Arbad
+      - A man of Quraysh
+      - A man of the Ansar
+      id:
+      - Seorang perempuan Bani Salul
+      - Saudaranya, Arbad
+      - Seorang lelaki Quraisy
+      - Seorang lelaki Anshar
+  - block: 1
+    question:
+      ar: بم دعا رسول الله ﷺ لقوم عامر؟
+      fr: Que demanda le Messager d'Allah ﷺ pour le peuple de ʿĀmir ?
+      en: What did the Messenger of Allah ﷺ ask for 'Amir's people?
+      id: Apa yang dimohonkan Rasulullah ﷺ bagi kaum 'Amir?
+    options:
+      ar:
+      - أن يهديهم الله
+      - أن يهلكهم الله
+      - أن يغنيهم الله
+      - أن يفرقهم الله
+      fr:
+      - Qu'Allah les guide
+      - Qu'Allah les fasse périr
+      - Qu'Allah les enrichisse
+      - Qu'Allah les disperse
+      en:
+      - That Allah guide them
+      - That Allah destroy them
+      - That Allah make them rich
+      - That Allah scatter them
+      id:
+      - Agar Allah memberi mereka petunjuk
+      - Agar Allah membinasakan mereka
+      - Agar Allah memperkaya mereka
+      - Agar Allah mencerai-beraikan mereka
+- id: amir.03
+  title:
+    ar: الصاعقة على أربد
+    fr: La foudre sur Arbad
+    en: The thunderbolt on Arbad
+    id: Petir menyambar Arbad
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 58
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق ثم خرج أصحابه حين رأوه حتى قدموا أرض بنى عامر شاتين فلما قدموا أتاهم قومهم: فقالوا وما وراءك يا أربد؟ قال لا شيء: والله لقد دعانا إلى عبادة شيء لوددت لو أنه عندي الآن فأرميه بالنبل حتى أقتله الآن فخرج بعد مقالته بيوم أو يومين معه جمل له يبيعه فأرسل الله عليه وعلى جمله صاعقة فأحرقتهما. قال ابن إسحاق: وكان أربد بن قيس أخا لبيد بن ربيعة لامه فقال لبيد يبكى أربد:'
+    text:
+      fr: 'Ibn Isḥāq dit : puis ses compagnons partirent quand ils l''eurent vu [mort], jusqu''à arriver au pays des Banū ʿĀmir, en hiver. Quand ils arrivèrent, leur peuple vint à eux et dit : « Qu''y a-t-il derrière toi, ô Arbad ? » Il dit : « Rien. Par Allah, il nous a appelés à adorer une chose dont j''aimerais qu''elle fût maintenant près de moi, que je lui lance des flèches jusqu''à la tuer. » Un jour ou deux après cette parole, il sortit avec un chameau à lui pour le vendre. Allah envoya sur lui et sur son chameau une foudre qui les brûla tous deux. Ibn Isḥāq dit : Arbad ibn Qays était le frère de Labīd ibn Rabīʿa par sa mère. Labīd dit, pleurant Arbad :'
+      en: 'Ibn Ishaq said: then his companions set out when they had seen him [dead], until they came to the land of the Banu ''Amir, in winter. When they arrived, their people came to them and said: "What is behind you, O Arbad?" He said: "Nothing. By Allah, he called us to worship a thing that I would wish were near me now, so that I might shoot it with arrows until I killed it." A day or two after these words he went out with a camel of his to sell it. Allah sent on him and on his camel a thunderbolt that burned them both. Ibn Ishaq said: Arbad ibn Qays was the brother of Labid ibn Rabi''a by his mother. Labid said, weeping for Arbad:'
+      id: 'Ibnu Ishaq berkata: kemudian kawan-kawannya berangkat ketika telah melihatnya [mati], hingga tiba di negeri Bani ''Amir di musim dingin. Ketika mereka tiba, kaum mereka mendatangi mereka dan berkata: "Apa kabar di belakangmu, wahai Arbad?" Ia berkata: "Tidak ada apa-apa. Demi Allah, ia menyeru kami menyembah sesuatu yang ingin kiranya ada di dekatku sekarang agar kupanah hingga kubunuh." Sehari atau dua hari sesudah ucapannya itu, ia keluar bersama seekor untanya untuk menjualnya. Allah mengirimkan kepadanya dan untanya petir yang membakar keduanya. Ibnu Ishaq berkata: Arbad bin Qais adalah saudara Labid bin Rabi''ah seibu. Labid berkata menangisi Arbad:'
+  - kind: variant
+    folded: true
+    page: 58
+    quran_refs: []
+    text_ar: 'ما أن تعرى [حاشية: في الأصل: تعزى بالزاي وفي ابن هشام بالراء، وفي الخشنيّ بالدال المهملة وقال معناه هنا تترك.] المنون من أحد / لا والد مشفق ولا ولد أخشى على أربد الحتوف ولا / أرهب نوء السماك والأسد فعين هلاّ بكيت أربد إذ / قمنا وقام النساء في كبد إن يشغبوا لا يبال شغبهم / أو يقصدوا في الحكوم يقتصد حلو أريب وفي حلاوته / مر لصيق الأحشاء والكبد وعين هلاّ بكيت أربد إذ / ألوت رياح الشتاء بالعضد وأصبحت لاقحا مصرّمة / حتى تجلت غوابر المدد أشجع من ليث غابة لحم / ذو نهمة في العلا ومنتقد لا تبلغ العين كلّ نهمتها / ليلة تمسى الجياد كالفدد الباعث النوح في مآتمه / مثل الظباء الأبكار بالجرد فجعني البرق والصواعق بالفارس / يوم الكريهة النجد والحارب الجابر الحريب إذا / جاء نكيبا وإن يعد يعد يعفو على الجهد والسؤال كما / ينبت غيث الربيع ذو الرصد كل بنى حرة مصيرهم / قل وإن كثروا من العدد إن يغبطوا يهبطوا وإن / أمروا يوما فهم للهلاك والنفد'
+    text:
+      fr: 'Le trépas n''épargne [note de l''édition : dans l''original, « tuʿazzī », avec zāy ; dans Ibn Hishām, avec rāʾ ; dans al-Khushanī, avec dāl sans point, et il dit que son sens est ici : laisse] personne, / ni père attentionné, ni enfant.
+
+
+        Je craignais pour Arbad la mort, et je ne / redoutais pas l''étoile du Simāk et du Lion.
+
+
+        Œil, que n''as-tu pleuré Arbad, quand / nous nous sommes levés, et les femmes, dans la peine ?
+
+
+        S''ils font tumulte, il ne se soucie pas de leur tumulte, / et s''ils sont mesurés dans les jugements, il est mesuré,
+
+
+        doux, avisé, et dans sa douceur / une amertume, collée aux entrailles et au foie.
+
+
+        Œil, que n''as-tu pleuré Arbad, quand / les vents de l''hiver ont emporté les branches coupées,
+
+
+        et que sont devenues pleines, sans lait, [les chamelles], / jusqu''à ce que se dissipent les restes de la durée ?
+
+
+        Plus brave qu''un lion de forêt, avide de chair, / plein d''ardeur vers les hauteurs, et de discernement ;
+
+
+        l''œil n''atteint pas tout ce qu''il désire, / la nuit où les coursiers deviennent comme des lanières [le texte porte « كالفدد », lire : كالقدد],
+
+
+        lui qui fait se lever les pleureuses dans ses funérailles, / comme de jeunes gazelles sur la terre nue.
+
+
+        L''éclair et les foudres m''ont frappé [en m''ôtant] le cavalier / au jour de l''épreuve, le vaillant,
+
+
+        le guerrier, qui relève le dépouillé, quand / il vient, affligé ; et s''il revient, il revient.
+
+
+        Il donne, malgré la gêne et les demandes, comme / la pluie du printemps, attendue, fait pousser.
+
+
+        Tous les fils d''une femme libre ont pour fin / le petit nombre, si nombreux qu''ils soient.
+
+
+        S''ils sont enviés, ils descendent ; et s''ils / se multiplient un jour, ils vont à la perte et à la fin.'
+      en: 'Death spares [note from the edition: in the original, "tu''azzi", with zay; in Ibn Hisham, with ra''; in al-Khushani, with undotted dal, and he said that its meaning here is: leaves] no one, / neither a tender father nor a child.
+
+
+        I feared death for Arbad, and I did not / dread the star of the Simak and the Lion.
+
+
+        Eye, why did you not weep for Arbad when / we stood up, and the women stood up, in distress?
+
+
+        If they raise a tumult, he does not care for their tumult, / and if they are moderate in judgments, he is moderate,
+
+
+        sweet, shrewd, and in his sweetness / a bitterness, clinging to the entrails and the liver.
+
+
+        Eye, why did you not weep for Arbad when / the winds of winter carried off the cut branches,
+
+
+        and [the she-camels] became pregnant, without milk, / until the remnants of the span cleared away?
+
+
+        Braver than a lion of the thicket, hungry for flesh, / with an eagerness for the heights, and discernment;
+
+
+        the eye does not attain all that it is eager for, / on the night when the steeds become like thongs [the text has "كالفدد", read: كالقدد],
+
+
+        he who raises the mourning women at his funerals / like young gazelles on the bare ground.
+
+
+        Lightning and thunderbolts struck me [by taking] the horseman / on the day of hardship, the valiant,
+
+
+        the warrior, who restores the despoiled when / he comes afflicted; and if he returns, he returns.
+
+
+        He gives, in spite of strain and asking, as / the awaited rain of spring makes grow.
+
+
+        All the sons of a free woman have as their end / fewness, though they be many in number.
+
+
+        If they are envied, they come down; and if they / multiply one day, they are for ruin and an end.'
+      id: 'Kematian tidak menyisakan [catatan edisi: dalam naskah asal "tu''azzi" dengan zai; dalam Ibnu Hisyam dengan ra''; dalam al-Khusyani dengan dal tanpa titik, dan ia berkata bahwa maknanya di sini: meninggalkan] seorang pun, / tidak ayah yang penyayang dan tidak pula anak.
+
+
+        Aku mengkhawatirkan kematian atas Arbad, dan aku tidak / takut akan bintang Simak dan Singa.
+
+
+        Wahai mata, mengapa engkau tidak menangisi Arbad ketika / kami berdiri dan para perempuan berdiri dalam kesusahan?
+
+
+        Jika mereka berbuat gaduh, ia tidak memedulikan kegaduhan mereka, / dan jika mereka lurus dalam keputusan, ia lurus,
+
+
+        manis, cerdik, dan dalam manisnya / ada pahit yang melekat pada isi perut dan hati.
+
+
+        Wahai mata, mengapa engkau tidak menangisi Arbad ketika / angin-angin musim dingin membawa pergi ranting-ranting yang terpotong,
+
+
+        dan [unta-unta] menjadi bunting, tanpa susu, / hingga tersingkap sisa-sisa masa?
+
+
+        Lebih berani daripada singa rimba yang haus daging, / yang memiliki hasrat akan ketinggian dan ketajaman menilai;
+
+
+        mata tidak mencapai seluruh hasratnya / pada malam ketika kuda-kuda menjadi seperti tali kulit [teks memuat "كالفدد", baca: كالقدد],
+
+
+        yang membangkitkan para peratap di perkabungannya / seperti kijang-kijang muda di tanah gundul.
+
+
+        Kilat dan petir menimpakan duka padaku [dengan mengambil] penunggang kuda / pada hari kesulitan, yang gagah,
+
+
+        sang pejuang, pemulih orang yang dirampas apabila / ia datang tertimpa musibah; dan jika ia kembali, ia kembali.
+
+
+        Ia memberi meskipun susah dan diminta, sebagaimana / hujan musim semi yang dinanti menumbuhkan.
+
+
+        Semua putra perempuan merdeka kesudahannya / sedikit, meskipun banyak jumlahnya.
+
+
+        Jika mereka diirikan, mereka turun; dan jika / suatu hari mereka menjadi banyak, mereka menuju kebinasaan dan kehabisan.'
+  - kind: text
+    folded: false
+    page: 59
+    quran_refs:
+    - 13:11-13
+    text_ar: 'وقد روى ابن إسحاق: عن لبيد أشعارا كثيرة في رثاء أخيه لامه أربد بن قيس تركناها اختصارا واكتفاء بما أوردناه والله الموفق للصواب. قال ابن هشام وذكر زيد بن أسلم عن عطاء بن يسار عن ابن عباس قال فانزل الله عز وجل في عامر وأربد «الله يعلم ما تحمل كل أنثى وما تغيض الأرحام وما تزداد وكل شيء عنده بمقدار عالم الغيب والشهادة الكبير المتعال سواء منكم من أسر القول ومن جهر به ومن هو مستخف بالليل وسارب بالنهار له معقبات من بين يده ومن خلفه يحفظونه من أمر الله» يعنى محمدا ﷺ ثم ذكر أربد وقتله فقال الله تعالى ﴿وَإِذا أَرادَ اللهُ بِقَوْمٍ سُوْءاً فَلا مَرَدَّ لَهُ وَما لَهُمْ مِنْ دُونِهِ مِنْ والٍ * هُوَ الَّذِي يُرِيكُمُ الْبَرْقَ خَوْفاً وَطَمَعاً وَيُنْشِئُ السَّحابَ الثِّقالَ * وَيُسَبِّحُ الرَّعْدُ بِحَمْدِهِ وَالْمَلائِكَةُ مِنْ خِيفَتِهِ وَيُرْسِلُ الصَّواعِقَ فَيُصِيبُ بِها مَنْ يَشاءُ وَهُمْ يُجادِلُونَ فِي اللهِ وَهُوَ شَدِيدُ الْمِحالِ﴾.'
+    text:
+      fr: 'Ibn Isḥāq a rapporté de Labīd de nombreux poèmes en élégie de son frère de mère, Arbad ibn Qays. Nous les avons laissés par souci de brièveté, nous contentant de ce que nous avons cité. C''est Allah qui guide vers le juste.
+
+
+        Ibn Hishām dit : Zayd ibn Aslam a mentionné, avec sa chaîne, d''Ibn ʿAbbās : Allah, Puissant et Majestueux, fit descendre au sujet de ʿĀmir et d''Arbad : {Allah sait ce que porte chaque femelle, ce dont les matrices se réduisent et ce dont elles augmentent. Et toute chose, auprès de Lui, est selon une mesure. Connaisseur de l''invisible et du visible, le Grand, le Très-Haut. Il est égal, parmi vous, que l''un garde secrète sa parole ou la dise tout haut, qu''il se cache la nuit ou aille au grand jour} « Il a des [anges] qui se relaient, devant lui et derrière lui, et le gardent par l''ordre d''Allah », voulant dire Muḥammad ﷺ. Puis Il mentionna Arbad et sa mort, et Allah Très-Haut dit : « Et quand Allah veut un mal pour un peuple, nul ne peut le repousser, et ils n''ont en dehors de Lui aucun protecteur. » {C''est Lui qui vous fait voir l''éclair, crainte et espoir, et qui fait naître les nuages lourds. Le tonnerre Le glorifie par Sa louange, et les anges aussi, par crainte de Lui. Il envoie les foudres et en frappe qui Il veut, tandis qu''ils disputent au sujet d''Allah, et Il est redoutable en Sa force}'
+      en: 'Ibn Ishaq narrated from Labid many poems in elegy of his brother by his mother, Arbad ibn Qays. We have left them for brevity, contenting ourselves with what we have cited. It is Allah who guides to what is right.
+
+
+        Ibn Hisham said: Zayd ibn Aslam mentioned, with his chain, from Ibn ''Abbas: Allah, Mighty and Majestic, sent down about ''Amir and Arbad: {Allah knows what every female carries, what the wombs lose and what they gain. And everything with Him is by measure. Knower of the unseen and the seen, the Great, the Most High. It is the same, among you, whether one keeps his word secret or says it aloud, whether he hides by night or goes about by day} "He has [angels] who take turns, before him and behind him, guarding him by the command of Allah", meaning Muhammad ﷺ. Then He mentioned Arbad and his killing, and Allah Most High said: "And when Allah wills harm for a people, none can repel it, and they have no protector besides Him." {It is He who shows you the lightning, in fear and in hope, and brings forth the heavy clouds. The thunder glorifies Him with His praise, and the angels too, in fear of Him. He sends the thunderbolts and strikes with them whom He wills, while they dispute about Allah, and He is severe in might}'
+      id: 'Ibnu Ishaq meriwayatkan dari Labid banyak syair ratapan atas saudaranya seibu, Arbad bin Qais. Kami meninggalkannya demi ringkas dan mencukupkan diri dengan yang telah kami kutip. Allah yang memberi taufik kepada yang benar.
+
+
+        Ibnu Hisyam berkata: Zaid bin Aslam menyebutkan, dengan sanadnya, dari Ibnu ''Abbas: Allah ''Azza wa Jalla menurunkan tentang ''Amir dan Arbad: {Allah mengetahui apa yang dikandung setiap betina, apa yang berkurang dari rahim dan apa yang bertambah. Dan segala sesuatu di sisi-Nya menurut ukuran. Yang mengetahui yang gaib dan yang nyata, Yang Mahabesar, Yang Mahatinggi. Sama saja di antara kalian siapa yang merahasiakan ucapan dan siapa yang mengeraskannya, siapa yang bersembunyi di malam hari dan siapa yang berjalan di siang hari} "Baginya [malaikat-malaikat] yang bergiliran, di depannya dan di belakangnya, menjaganya atas perintah Allah", maksudnya Muhammad ﷺ. Kemudian Dia menyebutkan Arbad dan kematiannya, dan Allah Ta''ala berfirman: "Dan apabila Allah menghendaki keburukan bagi suatu kaum, tidak ada yang dapat menolaknya, dan mereka tidak punya pelindung selain Dia." {Dialah yang memperlihatkan kilat kepada kalian, sebagai ketakutan dan harapan, dan menimbulkan awan-awan yang berat. Guruh bertasbih memuji-Nya, dan para malaikat pun karena takut kepada-Nya. Dia mengirim petir-petir lalu menimpakannya kepada siapa yang Dia kehendaki, sedangkan mereka berbantah tentang Allah, dan Dia dahsyat kekuatan-Nya}'
+  quiz:
+  - block: 0
+    question:
+      ar: كيف هلك أربد؟
+      fr: Comment Arbad périt-il ?
+      en: How did Arbad perish?
+      id: Bagaimana Arbad binasa?
+    options:
+      ar:
+      - أحرقته صاعقة مع جمله
+      - مات بالطاعون
+      - غرق في سيل
+      - قتله قومه
+      fr:
+      - Une foudre le brûla avec son chameau
+      - Il mourut de la peste
+      - Il se noya dans une crue
+      - Son peuple le tua
+      en:
+      - A thunderbolt burned him with his camel
+      - He died of the plague
+      - He drowned in a flood
+      - His people killed him
+      id:
+      - Petir membakarnya bersama untanya
+      - Ia mati karena wabah
+      - Ia tenggelam dalam banjir
+      - Kaumnya membunuhnya
+  - block: 0
+    question:
+      ar: من الشاعر الذي بكى أربد؟
+      fr: Quel poète pleura Arbad ?
+      en: Which poet wept for Arbad?
+      id: Penyair mana yang menangisi Arbad?
+    options:
+      ar:
+      - أخوه لأمه لبيد بن ربيعة
+      - حسان بن ثابت
+      - كعب بن زهير
+      - الزبرقان بن بدر
+      fr:
+      - Son frère de mère, Labīd ibn Rabīʿa
+      - Ḥassān ibn Thābit
+      - Kaʿb ibn Zuhayr
+      - Az-Zibriqān ibn Badr
+      en:
+      - His brother by his mother, Labid ibn Rabi'a
+      - Hassan ibn Thabit
+      - Ka'b ibn Zuhayr
+      - Az-Zibriqan ibn Badr
+      id:
+      - Saudaranya seibu, Labid bin Rabi'ah
+      - Hassan bin Tsabit
+      - Ka'b bin Zuhair
+      - Az-Zibriqan bin Badr
+  - block: 2
+    question:
+      ar: من يعنى بقوله ﴿له معقبات﴾ في هذه الرواية؟
+      fr: Dans ce récit, de qui parle « Il a des [anges] qui se relaient » ?
+      en: In this account, of whom does "He has [angels] who take turns" speak?
+      id: Dalam riwayat ini, siapa yang dimaksud "Baginya [malaikat-malaikat] yang bergiliran"?
+    options:
+      ar:
+      - محمد ﷺ
+      - عامر
+      - أربد
+      - لبيد
+      fr:
+      - Muḥammad ﷺ
+      - ʿĀmir
+      - Arbad
+      - Labīd
+      en:
+      - Muhammad ﷺ
+      - '''Amir'
+      - Arbad
+      - Labid
+      id:
+      - Muhammad ﷺ
+      - '''Amir'
+      - Arbad
+      - Labid
+- id: amir.04
+  title:
+    ar: رواية ابن عباس
+    fr: La main paralysée sur l'épée
+    en: The hand withered on the sword
+    id: Tangan yang kaku di atas pedang
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 59
+    quran_refs:
+    - '13:8'
+    - '13:11'
+    - '13:13'
+    text_ar: 'قلت: وقد تكلمنا على هذه الآيات الكريمات في سورة الرعد ولله الحمد والمنة وقد وقع لنا إسناد ما علقه ابن هشام رحمه الله فروينا من طريق الحافظ أبى القاسم سليمان بن احمد الطبراني في معجمه الكبير حيث قال حدثنا مسعدة بن سعد العطار حدثنا إبراهيم بن المنذر الحزامي حدثني عبد العزيز بن عمران حدثني عبد الرحمن وعبد الله ابنا زيد بن أسلم عن أبيهما عن عطاء بن يسار عن ابن عباس: أن أربد بن قيس بن جزء بن خالد بن جعفر بن كلاب وعامر بن الطفيل بن مالك قدما المدينة على رسول الله ﷺ فانتهيا اليه وهو جالس فجلسا بين يديه: فقال عامر بن الطفيل: يا محمد ما تجعل لي إن أسلمت فقال رسول الله ﷺ «مالك ما للمسلمين وعليك ما عليهم». قال: عامر أتجعل لي الأمر إن أسلمت من بعدك. فقال رسول الله ﷺ: «ليس ذلك لك ولا لقومك ولكن لك أعنة الخيل». قال أنا الآن في أعنة خيل نجد، اجعل لي الوبر ولك المدر. قال رسول الله ﷺ: «لا» فلما قفا من عنده، قال عامر أما والله لاملأنها عليك خيلا ورجالا، فقال رسول الله ﷺ: «يمنعك الله» فلما خرج أربد وعامر قال عامر يا أربد أنا أشغل عنك محمدا بالحديث فاضربه بالسيف فان الناس إذا قتلت محمدا لم يزيدوا على أن يرضوا بالدية ويكرهوا الحرب فسنعطيهم الدية، قال أربد افعل. فأقبلا راجعين اليه، فقال عامر: يا محمد قم معى أكلمك فقام معه رسول الله ﷺ فخليا الى الجدار ووقف معه رسول الله ﷺ يكلمه، وسل أربد السيف فلما وضع يده على السيف يبست يده على قائم السيف، فلم يستطع سل السيف فأبطأ أربد على عامر بالضرب، فالتفت رسول الله ﷺ فرأى أربد وما يصنع فانصرف عنهما، فلما خرج أربد وعامر من عند رسول الله ﷺ حتى إذا كانا بالحرة حرة وأقم نزلا فخرج اليهما سعد بن معاذ وأسيد بن الحضير فقالا: أشخصا يا عدوا الله لعنكما الله، فقال عامر من هذا يا سعد؟ قال أسيد بن حضير الكتائب فخرجا حتى إذا كانا بالرقم أرسل الله على أربد صاعقة فقتلته وخرج عامر حتى إذا كان بالحرة أرسل الله قرحة فأخذته فأدركه الليل في بيت امرأة من بنى سلول فجعل يمس قرحته في حلقه ويقول غدة كغدة الجمل في بيت سلولية يرغب [عن] أن يموت في بيتها ثم ركب فرسه فأحضرها حتى مات عليه راجعا فانزل الله فيهما ﴿اللهُ يَعْلَمُ ما تَحْمِلُ كُلُّ أُنْثى وَما تَغِيضُ الْأَرْحامُ وَما تَزْدادُ﴾ (إلى قوله) ﴿لَهُ مُعَقِّباتٌ مِنْ بَيْنِ يَدَيْهِ وَمِنْ خَلْفِهِ﴾ يعنى محمدا ﷺ ثم ذكر أربد وما قتله به فقال ﴿وَيُرْسِلُ الصَّواعِقَ فَيُصِيبُ بِها مَنْ يَشاءُ﴾ الآية،'
+    text:
+      fr: 'Je dis : nous avons parlé de ces nobles versets dans la sourate ar-Raʿd. À Allah la louange et la grâce. La chaîne de ce qu''Ibn Hishām, qu''Allah lui fasse miséricorde, a cité sans chaîne nous est parvenue. Nous l''avons rapporté par la voie du ḥāfiẓ Abū al-Qāsim Sulaymān ibn Aḥmad aṭ-Ṭabarānī, dans son grand recueil, avec sa chaîne, d''Ibn ʿAbbās : Arbad ibn Qays ibn Jazʾ ibn Khālid ibn Jaʿfar ibn Kilāb et ʿĀmir ibn aṭ-Ṭufayl ibn Mālik vinrent à Médine auprès du Messager d''Allah ﷺ. Ils arrivèrent à lui alors qu''il était assis et s''assirent devant lui. ʿĀmir ibn aṭ-Ṭufayl dit : « Ô Muḥammad, que me donnes-tu si j''embrasse l''islam ? » Le Messager d''Allah ﷺ dit : « À toi ce qui est aux musulmans, et sur toi ce qui est sur eux. » ʿĀmir dit : « Me donnes-tu l''affaire après toi, si j''embrasse l''islam ? » Le Messager d''Allah ﷺ dit : « Cela n''est ni à toi ni à ton peuple. Mais à toi les rênes des chevaux. » Il dit : « Je tiens dès maintenant les rênes des chevaux du Najd. Donne-moi les tentes de poil, et à toi les maisons de terre. » Le Messager d''Allah ﷺ dit : « Non. » Quand il s''en retourna de chez lui, ʿĀmir dit : « Par Allah, je la remplirai contre toi de chevaux et d''hommes. » Le Messager d''Allah ﷺ dit : « Allah t''en empêchera. »
+
+
+        Quand Arbad et ʿĀmir furent sortis, ʿĀmir dit : « Ô Arbad, j''occuperai Muḥammad par la conversation, loin de toi ; frappe-le de l''épée. Car, si tu tues Muḥammad, les gens ne feront pas plus que d''accepter le prix du sang, et ils répugneront à la guerre. Nous leur donnerons le prix du sang. » Arbad dit : « Je le ferai. » Ils revinrent vers lui. ʿĀmir dit : « Ô Muḥammad, lève-toi avec moi, que je te parle. » Le Messager d''Allah ﷺ se leva avec lui, et ils se retirèrent près du mur. Le Messager d''Allah ﷺ se tint avec lui, lui parlant. Arbad tira l''épée. Quand il posa la main sur l''épée, sa main se dessécha sur la poignée, et il ne put tirer l''épée. Arbad tarda à frapper, pour ʿĀmir. Le Messager d''Allah ﷺ se retourna, vit Arbad et ce qu''il faisait, et les quitta.
+
+
+        Arbad et ʿĀmir sortirent de chez le Messager d''Allah ﷺ. Quand ils furent à la Ḥarra, la Ḥarra de Wāqim, ils firent halte. Saʿd ibn Muʿādh et Usayd ibn al-Ḥuḍayr sortirent vers eux et dirent : « Partez, ô ennemis d''Allah, qu''Allah vous maudisse ! » ʿĀmir dit : « Qui est celui-ci, ô Saʿd ? » Il dit : « Usayd ibn Ḥuḍayr des Escadrons. » Ils partirent. Quand ils furent à ar-Raqam, Allah envoya sur Arbad une foudre qui le tua. ʿĀmir partit. Quand il fut à la Ḥarra, Allah envoya un ulcère qui le prit. La nuit le rejoignit dans la maison d''une femme des Banū Salūl. Il se mit à toucher l''ulcère de sa gorge en disant : « Un bubon comme le bubon du chameau, dans la maison d''une Salūlite ! », ne voulant pas mourir dans sa maison. Puis il monta son cheval et le fit galoper, jusqu''à mourir dessus en s''en retournant. Allah fit descendre à leur sujet : « Allah sait ce que porte chaque femelle, ce dont les matrices se réduisent et ce dont elles augmentent », jusqu''à Sa parole : « Il a des [anges] qui se relaient, devant lui et derrière lui », voulant dire Muḥammad ﷺ. Puis Il mentionna Arbad et ce par quoi Il le tua, et dit : « Il envoie les foudres et en frappe qui Il veut », le verset.'
+      en: 'I say: we have spoken of these noble verses in the surah ar-Ra''d. To Allah belong praise and grace. The chain of what Ibn Hisham, may Allah have mercy on him, cited without a chain has come to us. We have narrated it by way of the hafiz Abu al-Qasim Sulayman ibn Ahmad at-Tabarani, in his great compendium, with his chain, from Ibn ''Abbas: Arbad ibn Qays ibn Jaz'' ibn Khalid ibn Ja''far ibn Kilab and ''Amir ibn at-Tufayl ibn Malik came to Medina to the Messenger of Allah ﷺ. They reached him while he was sitting and sat down before him. ''Amir ibn at-Tufayl said: "O Muhammad, what will you give me if I embrace Islam?" The Messenger of Allah ﷺ said: "Yours is what is the Muslims'', and upon you is what is upon them." ''Amir said: "Will you give me the matter after you if I embrace Islam?" The Messenger of Allah ﷺ said: "That is neither yours nor your people''s. But yours are the reins of the horses." He said: "I already hold the reins of the horses of Najd. Give me the tents of hair, and yours are the houses of clay." The Messenger of Allah ﷺ said: "No." When he turned back from him, ''Amir said: "By Allah, I will fill it against you with horses and men." The Messenger of Allah ﷺ said: "Allah will prevent you."
+
+
+        When Arbad and ''Amir had gone out, ''Amir said: "O Arbad, I will keep Muhammad busy with talk, away from you, so strike him with the sword. For if you kill Muhammad, the people will do no more than accept the blood money, and they will be averse to war. We will give them the blood money." Arbad said: "I will do it." They came back to him. ''Amir said: "O Muhammad, rise with me, that I may speak to you." The Messenger of Allah ﷺ rose with him, and they withdrew to the wall. The Messenger of Allah ﷺ stood with him, speaking to him. Arbad drew the sword. When he put his hand on the sword, his hand withered on the hilt, and he could not draw the sword. Arbad was slow in striking, for ''Amir. The Messenger of Allah ﷺ turned round, saw Arbad and what he was doing, and left them.
+
+
+        Arbad and ''Amir went out from the Messenger of Allah ﷺ. When they were at the Harra, the Harra of Waqim, they halted. Sa''d ibn Mu''adh and Usayd ibn al-Hudayr came out to them and said: "Be off, O enemies of Allah, may Allah curse you!" ''Amir said: "Who is this, O Sa''d?" He said: "Usayd ibn Hudayr of the Squadrons." They set out. When they were at ar-Raqam, Allah sent on Arbad a thunderbolt that killed him. ''Amir went on. When he was at the Harra, Allah sent an ulcer that took him. Night overtook him in the house of a woman of the Banu Salul. He began to touch the ulcer in his throat, saying: "A swelling like the swelling of the camel, in the house of a Saluli woman!", unwilling to die in her house. Then he mounted his horse and made it gallop, until he died on it on his way back. Allah sent down about them: "Allah knows what every female carries, what the wombs lose and what they gain", to His words: "He has [angels] who take turns, before him and behind him", meaning Muhammad ﷺ. Then He mentioned Arbad and that by which He killed him, and said: "He sends the thunderbolts and strikes with them whom He wills", the verse.'
+      id: 'Aku berkata: kami telah membicarakan ayat-ayat mulia ini dalam surah ar-Ra''d. Milik Allah segala puji dan anugerah. Sanad dari apa yang dikutip Ibnu Hisyam, semoga Allah merahmatinya, tanpa sanad telah sampai kepada kami. Kami meriwayatkannya melalui al-Hafizh Abul Qasim Sulaiman bin Ahmad ath-Thabarani, dalam Mu''jam-nya yang besar, dengan sanadnya, dari Ibnu ''Abbas: Arbad bin Qais bin Jaz'' bin Khalid bin Ja''far bin Kilab dan ''Amir bin ath-Thufail bin Malik datang ke Madinah kepada Rasulullah ﷺ. Keduanya sampai kepadanya ketika beliau duduk, lalu duduk di hadapannya. ''Amir bin ath-Thufail berkata: "Wahai Muhammad, apa yang engkau berikan kepadaku jika aku masuk Islam?" Rasulullah ﷺ berkata: "Bagimu apa yang bagi kaum muslimin, dan atasmu apa yang atas mereka." ''Amir berkata: "Apakah engkau memberikan urusan ini kepadaku sesudahmu jika aku masuk Islam?" Rasulullah ﷺ berkata: "Itu bukan bagimu dan bukan bagi kaummu. Tetapi bagimu tali kekang kuda-kuda." Ia berkata: "Sekarang pun aku memegang tali kekang kuda-kuda Najd. Berikanlah kepadaku tenda-tenda bulu, dan bagimu rumah-rumah tanah." Rasulullah ﷺ berkata: "Tidak." Ketika ia berbalik dari sisinya, ''Amir berkata: "Demi Allah, akan kupenuhi ia untuk melawanmu dengan kuda dan orang." Rasulullah ﷺ berkata: "Allah akan mencegahmu."
+
+
+        Ketika Arbad dan ''Amir telah keluar, ''Amir berkata: "Wahai Arbad, aku akan menyibukkan Muhammad darimu dengan pembicaraan, maka tebaslah ia dengan pedang. Sebab jika engkau membunuh Muhammad, orang-orang tidak akan berbuat lebih daripada menerima diyat, dan mereka tidak menyukai perang. Kita akan memberi mereka diyat." Arbad berkata: "Akan kulakukan." Keduanya kembali kepadanya. ''Amir berkata: "Wahai Muhammad, berdirilah bersamaku, aku hendak berbicara denganmu." Rasulullah ﷺ berdiri bersamanya, dan keduanya menyendiri ke dekat dinding. Rasulullah ﷺ berdiri bersamanya berbicara dengannya. Arbad menghunus pedang. Ketika ia meletakkan tangannya pada pedang, tangannya menjadi kaku di atas gagang pedang, dan ia tidak mampu menghunus pedang. Arbad terlambat menebas bagi ''Amir. Rasulullah ﷺ menoleh, melihat Arbad dan apa yang ia perbuat, lalu meninggalkan keduanya.
+
+
+        Arbad dan ''Amir keluar dari sisi Rasulullah ﷺ. Ketika berada di Harrah, Harrah Waqim, keduanya singgah. Sa''d bin Mu''adz dan Usaid bin al-Hudhair keluar kepada mereka dan berkata: "Pergilah, wahai musuh-musuh Allah, semoga Allah melaknat kalian!" ''Amir berkata: "Siapa ini, wahai Sa''d?" Ia berkata: "Usaid bin Hudhair dari pasukan-pasukan." Keduanya berangkat. Ketika berada di ar-Raqam, Allah mengirimkan kepada Arbad petir yang membunuhnya. ''Amir berangkat. Ketika ia berada di Harrah, Allah mengirimkan borok yang menyerangnya. Malam mendapatinya di rumah seorang perempuan Bani Salul. Ia mulai meraba borok di tenggorokannya sambil berkata: "Bengkak seperti bengkak unta, di rumah seorang perempuan Salul!", enggan mati di rumahnya. Kemudian ia menaiki kudanya dan memacunya hingga mati di atasnya dalam perjalanan pulang. Allah menurunkan tentang keduanya: "Allah mengetahui apa yang dikandung setiap betina, apa yang berkurang dari rahim dan apa yang bertambah", hingga firman-Nya: "Baginya [malaikat-malaikat] yang bergiliran, di depannya dan di belakangnya", maksudnya Muhammad ﷺ. Kemudian Dia menyebutkan Arbad dan dengan apa Dia membunuhnya, dan berfirman: "Dia mengirim petir-petir lalu menimpakannya kepada siapa yang Dia kehendaki", ayat itu.'
+  - kind: hadith
+    folded: true
+    page: 60
+    quran_refs: []
+    text_ar: وفي هذا السياق دلالة على ما تقدم [من] قصة عامر وأربد وذلك لذكر سعد بن معاذ فيه والله أعلم. وقد تقدم وفود الطفيل بن عامر الدوسيّ رضى عنه على رسول الله ﷺ بمكة وإسلامه وكيف جعل الله له نورا بين عينيه ثم سأل الله فحوله له الى طرف سوطه وبسطنا ذلك لك فلا حاجة الى إعادته ها هنا كما صنع البيهقي وغيره.
+    text:
+      fr: 'Ce récit contient une indication de ce qui a précédé sur l''histoire de ʿĀmir et d''Arbad, du fait que Saʿd ibn Muʿādh y est mentionné. Allah sait mieux. On a déjà vu la venue d''aṭ-Ṭufayl ibn ʿĀmir [lire : ʿAmr] ad-Dawsī, qu''Allah l''agrée, auprès du Messager d''Allah ﷺ à La Mecque, son islam, et comment Allah lui mit une lumière entre les yeux ; puis il demanda à Allah, qui la lui déplaça au bout de son fouet. Nous t''avons développé cela, et il n''est pas besoin de le répéter ici, comme l''ont fait al-Bayhaqī et d''autres.'
+      en: 'In this account there is an indication of what has gone before on the story of ''Amir and Arbad, since Sa''d ibn Mu''adh is mentioned in it. Allah knows best. There has already been the coming of at-Tufayl ibn ''Amir [read: ''Amr] ad-Dawsi, may Allah be pleased with him, to the Messenger of Allah ﷺ in Mecca, his Islam, and how Allah placed a light between his eyes; then he asked Allah, who moved it for him to the tip of his whip. We have set that out for you at length, and there is no need to repeat it here, as al-Bayhaqi and others did.'
+      id: 'Dalam penuturan ini ada petunjuk atas apa yang telah lalu tentang kisah ''Amir dan Arbad, karena Sa''d bin Mu''adz disebut di dalamnya. Allah lebih mengetahui. Telah lalu kedatangan ath-Thufail bin ''Amir [baca: ''Amr] ad-Dausi, semoga Allah meridainya, kepada Rasulullah ﷺ di Makkah, keislamannya, dan bagaimana Allah menjadikan cahaya baginya di antara kedua matanya; kemudian ia memohon kepada Allah, lalu Dia memindahkannya ke ujung cambuknya. Kami telah menguraikannya untukmu, maka tidak perlu mengulanginya di sini sebagaimana dilakukan al-Baihaqi dan lainnya.'
+  quiz:
+  - block: 0
+    question:
+      ar: 'بم أجاب رسول الله ﷺ لما سأل عامر: ما تجعل لي إن أسلمت؟'
+      fr: Que répondit le Messager d'Allah ﷺ quand ʿĀmir demanda ce qu'il aurait en embrassant l'islam ?
+      en: What did the Messenger of Allah ﷺ answer when 'Amir asked what he would have if he embraced Islam?
+      id: Apa jawaban Rasulullah ﷺ ketika 'Amir bertanya apa yang ia peroleh jika masuk Islam?
+    options:
+      ar:
+      - لك ما للمسلمين وعليك ما عليهم
+      - لك نصف الأمر
+      - لك مال كثير
+      - لك إمارة نجد
+      fr:
+      - À toi ce qui est aux musulmans, et sur toi ce qui est sur eux
+      - À toi la moitié de l'affaire
+      - À toi beaucoup de biens
+      - À toi le commandement du Najd
+      en:
+      - Yours is what is the Muslims', and upon you is what is upon them
+      - Yours is half the matter
+      - Yours is much wealth
+      - Yours is the command of Najd
+      id:
+      - Bagimu apa yang bagi kaum muslimin, dan atasmu apa yang atas mereka
+      - Bagimu setengah urusan
+      - Bagimu banyak harta
+      - Bagimu kepemimpinan Najd
+  - block: 0
+    question:
+      ar: ماذا حدث لأربد لما وضع يده على السيف؟
+      fr: Qu'arriva-t-il à Arbad quand il posa la main sur l'épée ?
+      en: What happened to Arbad when he put his hand on the sword?
+      id: Apa yang terjadi pada Arbad ketika meletakkan tangannya pada pedang?
+    options:
+      ar:
+      - يبست يده على قائمه
+      - انكسر السيف
+      - أمسكه عمر
+      - سقط مغشيا عليه
+      fr:
+      - Sa main se dessécha sur la poignée
+      - L'épée se brisa
+      - ʿUmar le saisit
+      - Il tomba évanoui
+      en:
+      - His hand withered on the hilt
+      - The sword broke
+      - '''Umar seized him'
+      - He fell in a faint
+      id:
+      - Tangannya menjadi kaku di atas gagang
+      - Pedang itu patah
+      - '''Umar menangkapnya'
+      - Ia jatuh pingsan
+  - block: 0
+    question:
+      ar: من خرج إلى عامر وأربد بالحرة؟
+      fr: Qui sortit vers ʿĀmir et Arbad à la Ḥarra ?
+      en: Who came out to 'Amir and Arbad at the Harra?
+      id: Siapa yang keluar kepada 'Amir dan Arbad di Harrah?
+    options:
+      ar:
+      - سعد بن معاذ وأسيد بن الحضير
+      - أبو بكر وعمر
+      - علي والزبير
+      - ثابت بن قيس وحسان
+      fr:
+      - Saʿd ibn Muʿādh et Usayd ibn al-Ḥuḍayr
+      - Abū Bakr et ʿUmar
+      - ʿAlī et az-Zubayr
+      - Thābit ibn Qays et Ḥassān
+      en:
+      - Sa'd ibn Mu'adh and Usayd ibn al-Hudayr
+      - Abu Bakr and 'Umar
+      - '''Ali and az-Zubayr'
+      - Thabit ibn Qays and Hassan
+      id:
+      - Sa'd bin Mu'adz dan Usaid bin al-Hudhair
+      - Abu Bakar dan 'Umar
+      - '''Ali dan az-Zubair'
+      - Tsabit bin Qais dan Hassan
+- id: amir.05
+  title:
+    ar: ضمام بن ثعلبة
+    fr: Ḍimām ibn Thaʿlaba
+    en: Dimam ibn Tha'laba
+    id: Dhimam bin Tsa'labah
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 60
+    quran_refs: []
+    text_ar: '§قدوم ضمام بن ثعلبة على رسول الله ﷺ وافدا عن قومه بنى سعد بن بكر§ قال ابن إسحاق حدثني محمد بن الوليد بن نويفع عن كريب عن ابن عباس. قال: بعث بنو سعد ابن بكر ضمام بن ثعلبة وافدا الى رسول الله ﷺ فقدم اليه وأناخ بعيره على باب المسجد ثم عقله ثم دخل المسجد ورسول الله ﷺ جالس في أصحابه. وكان ضمام رجلا جلدا أشعر ذا غديرتين فأقبل حتى وقف على رسول الله ﷺ في أصحابه. فقال: أيكم ابن عبد المطلب؟ فقال رسول الله ﷺ «أنا ابن عبد المطلب» فقال: يا محمد قال! نعم. قال: يا بن عبد المطلب إني سائلك ومغلظ عليك في المسألة فلا تجدن في نفسك. قال «لا أجد في نفسي فسل عما بدا لك» فقال: أنشدك إلهك وإله من كان قبلك وإله من هو كائن بعدك آلله بعثك إلينا رسولا. قال: «اللهمّ نعم!» قال: فأنشدك الله إلهك وإله من كان قبلك وإله من هو كائن بعدك آلله أمرك أن تأمرنا أن نعبده وحده ولا نشرك به شيئا وان نخلع هذه الأنداد التي كان آباؤنا يعبدون. قال: اللهمّ نعم! قال: فأنشدك الله إلهك وإله من كان قبلك وإله من هو كائن بعدك آلله أمرك أن نصلي هذه الصلوات الخمس. قال «نعم!» قال: ثم جعل يذكر فرائض الإسلام فريضة فريضة الزكاة، والصيام، والحج، وشرائع الإسلام كلها ينشده عند كل فريضة منها كما ينشده في التي قبلها حتى إذا فرغ قال: فانى أشهد أن لا إله إلا الله وأشهد أن محمدا رسول الله وسأؤدّي هذه الفرائض واجتنب ما نهيتني عنه ثم لا أزيد ولا أنقص ثم انصرف الى بعيره راجعا. قال: فقال رسول الله ﷺ «إن صدق ذو العقيصتين دخل الجنة» قال: فأتى بعيره فأطلق عقاله ثم خرج حتى قدم على قومه فاجتمعوا اليه فكان أول ما تكلم أن قال بئست اللاّت والعزى. فقالوا: مه يا ضمام اتّق البرص، اتّق الجذام، اتّق الجنون. فقال: ويلكم إنهما والله لا يضران ولا ينفعان إن الله قد بعث رسولا وأنزل عليه كتابا استنقذكم به مما كنتم فيه. وانى أشهد أن لا إله إلا الله وحده لا شريك له وأن محمدا عبده ورسوله. وقد جئتكم من عنده بما أمركم به وما نهاكم عنه. قال: فو الله ما أمسى من ذلك اليوم وفي حاضره رجل ولا امرأة إلا مسلما. قال: يقول ابن عباس فما سمعنا بوافد قوم كان أفضل من ضمام بن ثعلبة.'
+    text:
+      fr: '§L''arrivée de Ḍimām ibn Thaʿlaba auprès du Messager d''Allah ﷺ, en délégué de son peuple, les Banū Saʿd ibn Bakr§
+
+
+        Ibn Isḥāq dit, avec sa chaîne, d''Ibn ʿAbbās : les Banū Saʿd ibn Bakr envoyèrent Ḍimām ibn Thaʿlaba en délégué auprès du Messager d''Allah ﷺ. Il arriva à lui, fit agenouiller son chameau à la porte de la mosquée, l''entrava, puis entra dans la mosquée, tandis que le Messager d''Allah ﷺ était assis parmi ses Compagnons. Ḍimām était un homme robuste, velu, avec deux tresses. Il s''avança jusqu''à s''arrêter devant le Messager d''Allah ﷺ, parmi ses Compagnons, et dit : « Lequel de vous est le fils de ʿAbd al-Muṭṭalib ? » Le Messager d''Allah ﷺ dit : « Je suis le fils de ʿAbd al-Muṭṭalib. » Il dit : « Ô Muḥammad. » Il dit : « Oui. » Il dit : « Ô fils de ʿAbd al-Muṭṭalib, je vais t''interroger et être rude avec toi dans la question. Ne m''en veuille pas. » Il dit : « Je ne t''en voudrai pas. Demande ce qui te vient. »
+
+
+        Il dit : « Je t''adjure par ton Dieu, le Dieu de ceux qui furent avant toi et le Dieu de ceux qui seront après toi : est-ce Allah qui t''a envoyé à nous comme messager ? » Il dit : « Par Allah, oui ! » Il dit : « Je t''adjure par Allah, ton Dieu, le Dieu de ceux qui furent avant toi et le Dieu de ceux qui seront après toi : est-ce Allah qui t''a ordonné de nous ordonner de L''adorer, Lui seul, sans rien Lui associer, et de rejeter ces égaux que nos pères adoraient ? » Il dit : « Par Allah, oui ! » Il dit : « Je t''adjure par Allah, ton Dieu, le Dieu de ceux qui furent avant toi et le Dieu de ceux qui seront après toi : est-ce Allah qui t''a ordonné que nous priions ces cinq prières ? » Il dit : « Oui ! » Puis il se mit à mentionner les obligations de l''islam, une obligation après l''autre, la zakat, le jeûne, le hajj et toutes les prescriptions de l''islam, l''adjurant à chacune comme il l''adjurait à la précédente. Quand il eut fini, il dit : « J''atteste donc qu''il n''y a de dieu qu''Allah, et j''atteste que Muḥammad est le Messager d''Allah. J''accomplirai ces obligations et j''éviterai ce que tu m''as interdit. Puis je n''ajouterai rien et ne retrancherai rien. » Puis il s''en retourna vers son chameau. Le Messager d''Allah ﷺ dit : « S''il dit vrai, l''homme aux deux tresses entrera au Paradis. »
+
+
+        Il alla à son chameau, défit son entrave, puis partit, jusqu''à arriver chez son peuple. Ils se rassemblèrent autour de lui. La première chose qu''il dit fut : « Quelles mauvaises choses qu''al-Lāt et al-ʿUzzā ! » Ils dirent : « Tais-toi, ô Ḍimām ! Crains la lèpre blanche, crains la lèpre, crains la folie ! » Il dit : « Malheur à vous ! Par Allah, elles ne nuisent ni ne profitent. Allah a envoyé un messager et fait descendre sur lui un Livre, par lequel Il vous a sauvés de ce où vous étiez. J''atteste qu''il n''y a de dieu qu''Allah, Lui seul, sans associé, et que Muḥammad est Son serviteur et Son messager. Je suis venu à vous de chez lui avec ce qu''il vous a ordonné et ce qu''il vous a interdit. » Il dit : par Allah, au soir de ce jour, il n''y avait dans son campement ni homme ni femme qui ne fût musulman. Ibn ʿAbbās disait : nous n''avons pas entendu parler d''un délégué d''un peuple qui fût meilleur que Ḍimām ibn Thaʿlaba.'
+      en: '§The coming of Dimam ibn Tha''laba to the Messenger of Allah ﷺ as delegate of his people, the Banu Sa''d ibn Bakr§
+
+
+        Ibn Ishaq said, with his chain, from Ibn ''Abbas: the Banu Sa''d ibn Bakr sent Dimam ibn Tha''laba as delegate to the Messenger of Allah ﷺ. He came to him, made his camel kneel at the door of the mosque, hobbled it, then entered the mosque, while the Messenger of Allah ﷺ was sitting among his Companions. Dimam was a sturdy, hairy man with two plaits. He came forward until he stopped before the Messenger of Allah ﷺ among his Companions and said: "Which of you is the son of ''Abd al-Muttalib?" The Messenger of Allah ﷺ said: "I am the son of ''Abd al-Muttalib." He said: "O Muhammad." He said: "Yes." He said: "O son of ''Abd al-Muttalib, I am going to question you and be harsh with you in the question. Do not hold it against me." He said: "I will not hold it against you. Ask what occurs to you."
+
+
+        He said: "I adjure you by your God, the God of those who were before you and the God of those who will be after you: is it Allah who sent you to us as a messenger?" He said: "By Allah, yes!" He said: "I adjure you by Allah, your God, the God of those who were before you and the God of those who will be after you: is it Allah who ordered you to order us to worship Him alone, associate nothing with Him, and cast off these equals that our fathers used to worship?" He said: "By Allah, yes!" He said: "I adjure you by Allah, your God, the God of those who were before you and the God of those who will be after you: is it Allah who ordered you that we should pray these five prayers?" He said: "Yes!" Then he began to mention the obligations of Islam, one obligation after another, the zakat, the fast, the hajj and all the prescriptions of Islam, adjuring him at each one as he adjured him at the one before it. When he had finished, he said: "I testify then that there is no god but Allah, and I testify that Muhammad is the Messenger of Allah. I will fulfil these obligations and avoid what you have forbidden me. Then I will neither add nor take away." Then he went back to his camel. The Messenger of Allah ﷺ said: "If he speaks the truth, the man with the two plaits will enter Paradise."
+
+
+        He went to his camel, untied its hobble, then set out until he came to his people. They gathered round him. The first thing he said was: "What evil things are al-Lat and al-''Uzza!" They said: "Hush, O Dimam! Beware of white leprosy, beware of leprosy, beware of madness!" He said: "Woe to you! By Allah, the two neither harm nor benefit. Allah has sent a messenger and sent down on him a Book, by which He has saved you from what you were in. I testify that there is no god but Allah alone, without partner, and that Muhammad is His servant and His messenger. I have come to you from him with what he has ordered you and what he has forbidden you." He said: by Allah, by the evening of that day there was in his encampment neither man nor woman who was not Muslim. Ibn ''Abbas used to say: we have not heard of a delegate of a people who was better than Dimam ibn Tha''laba.'
+      id: '§Kedatangan Dhimam bin Tsa''labah kepada Rasulullah ﷺ sebagai utusan kaumnya, Bani Sa''d bin Bakr§
+
+
+        Ibnu Ishaq berkata, dengan sanadnya, dari Ibnu ''Abbas: Bani Sa''d bin Bakr mengirim Dhimam bin Tsa''labah sebagai utusan kepada Rasulullah ﷺ. Ia datang kepadanya, menderumkan untanya di pintu masjid, mengikatnya, kemudian masuk masjid, sedangkan Rasulullah ﷺ duduk di tengah para sahabatnya. Dhimam seorang lelaki yang kuat, berbulu lebat, berkepang dua. Ia maju hingga berhenti di hadapan Rasulullah ﷺ di tengah para sahabatnya dan berkata: "Yang mana di antara kalian putra ''Abdul Muththalib?" Rasulullah ﷺ berkata: "Akulah putra ''Abdul Muththalib." Ia berkata: "Wahai Muhammad." Beliau berkata: "Ya." Ia berkata: "Wahai putra ''Abdul Muththalib, aku akan bertanya kepadamu dan bersikap keras kepadamu dalam bertanya. Janganlah engkau gusar kepadaku." Beliau berkata: "Aku tidak akan gusar. Tanyakanlah apa yang terlintas bagimu."
+
+
+        Ia berkata: "Aku menyumpahmu demi Tuhanmu, Tuhan orang-orang sebelummu dan Tuhan orang-orang yang akan ada sesudahmu: apakah Allah yang mengutusmu kepada kami sebagai rasul?" Beliau berkata: "Demi Allah, ya!" Ia berkata: "Aku menyumpahmu demi Allah, Tuhanmu, Tuhan orang-orang sebelummu dan Tuhan orang-orang yang akan ada sesudahmu: apakah Allah yang memerintahkanmu agar memerintahkan kami menyembah-Nya semata, tidak mempersekutukan-Nya dengan sesuatu pun, dan melepaskan tandingan-tandingan yang disembah bapak-bapak kami ini?" Beliau berkata: "Demi Allah, ya!" Ia berkata: "Aku menyumpahmu demi Allah, Tuhanmu, Tuhan orang-orang sebelummu dan Tuhan orang-orang yang akan ada sesudahmu: apakah Allah yang memerintahkanmu agar kami shalat lima waktu ini?" Beliau berkata: "Ya!" Kemudian ia mulai menyebutkan kewajiban-kewajiban Islam satu demi satu, zakat, puasa, haji dan semua syariat Islam, menyumpahnya pada setiap kewajiban sebagaimana ia menyumpahnya pada yang sebelumnya. Setelah selesai, ia berkata: "Maka aku bersaksi bahwa tidak ada tuhan selain Allah, dan aku bersaksi bahwa Muhammad utusan Allah. Aku akan menunaikan kewajiban-kewajiban ini dan menjauhi apa yang engkau larang kepadaku. Kemudian aku tidak menambah dan tidak mengurangi." Kemudian ia kembali ke untanya. Rasulullah ﷺ berkata: "Jika ia jujur, orang yang berkepang dua itu akan masuk surga."
+
+
+        Ia mendatangi untanya, melepaskan ikatannya, kemudian berangkat hingga tiba pada kaumnya. Mereka berkumpul kepadanya. Yang pertama ia ucapkan ialah: "Betapa buruknya al-Lat dan al-''Uzza!" Mereka berkata: "Diamlah, wahai Dhimam! Takutlah akan penyakit belang, takutlah akan kusta, takutlah akan gila!" Ia berkata: "Celakalah kalian! Demi Allah, keduanya tidak merugikan dan tidak memberi manfaat. Allah telah mengutus seorang rasul dan menurunkan kepadanya Kitab yang dengannya Dia menyelamatkan kalian dari keadaan kalian. Aku bersaksi bahwa tidak ada tuhan selain Allah semata, tanpa sekutu bagi-Nya, dan bahwa Muhammad hamba dan utusan-Nya. Aku datang kepada kalian dari sisinya dengan apa yang ia perintahkan kepada kalian dan apa yang ia larang bagi kalian." Ia berkata: demi Allah, pada sore hari itu tidak ada di perkampungannya seorang lelaki atau perempuan pun melainkan muslim. Ibnu ''Abbas berkata: kami tidak pernah mendengar utusan suatu kaum yang lebih utama daripada Dhimam bin Tsa''labah.'
+  - kind: hadith
+    folded: true
+    page: 61
+    quran_refs: []
+    text_ar: 'وهكذا رواه الامام احمد عن يعقوب بن إبراهيم الزهري عن أبيه عن ابن إسحاق فذكره، وقد روى هذا الحديث أبو داود من طريق سلمة بن الفضل عن محمد بن إسحاق عن سلمة بن كهيل ومحمد بن الوليد بن نويفع عن كريب عن ابن عباس بنحوه وفي هذا السياق ما يدل على أنه رجع الى قومه قبل الفتح لأن العزى خربها خالد بن الوليد أيام الفتح. وقد قال الواقدي حدثني أبو بكر بن عبد الله بن أبى سبرة عن شريك بن عبد الله بن أبى نمر عن كريب عن ابن عباس. قال: بعثت بنو سعد بن بكر في رجب سنة خمس ضمام بن ثعلبة وكان جلدا أشعر ذا عذارتين وافدا الى رسول الله ﷺ فاقبل حتى وقف على رسول الله ﷺ فسأله فاغلظ في المسألة سأله عمن أرسله وبما أرسله؟ وسأله عن شرائع الإسلام فأجابه رسول الله ﷺ في ذلك كله فرجع الى قومه مسلما قد خلع الأنداد فأخبرهم بما أمرهم به ونهاهم عنه، فما أمسى في ذلك اليوم في حاضره رجل ولا امرأة إلا مسلما وبنو المساجد وأذنوا بالصلاة.'
+    text:
+      fr: 'Ainsi l''a rapporté l''imam Aḥmad, avec sa chaîne, d''Ibn Isḥāq. Abū Dāwūd a rapporté ce hadith, avec sa chaîne, d''Ibn ʿAbbās, de façon semblable. Dans ce récit, il y a de quoi indiquer qu''il retourna vers son peuple avant la Conquête, car Khālid ibn al-Walīd détruisit al-ʿUzzā aux jours de la Conquête.
+
+
+        Al-Wāqidī dit, avec sa chaîne, d''Ibn ʿAbbās : les Banū Saʿd ibn Bakr envoyèrent en rajab de l''année cinq Ḍimām ibn Thaʿlaba, qui était robuste, velu, avec deux mèches, en délégué auprès du Messager d''Allah ﷺ. Il s''avança jusqu''à s''arrêter devant le Messager d''Allah ﷺ et l''interrogea, et fut rude dans la question. Il lui demanda qui l''avait envoyé et avec quoi il l''avait envoyé, et l''interrogea sur les prescriptions de l''islam. Le Messager d''Allah ﷺ lui répondit sur tout cela. Il retourna vers son peuple, musulman, ayant rejeté les égaux, et les informa de ce qu''il leur avait ordonné et interdit. Au soir de ce jour, il n''y avait dans son campement ni homme ni femme qui ne fût musulman. Ils bâtirent les mosquées et firent l''appel à la prière.'
+      en: 'So the imam Ahmad narrated it, with his chain, from Ibn Ishaq. Abu Dawud narrated this hadith, with his chain, from Ibn ''Abbas, in a similar way. In this account there is what shows that he went back to his people before the Conquest, for Khalid ibn al-Walid destroyed al-''Uzza in the days of the Conquest.
+
+
+        Al-Waqidi said, with his chain, from Ibn ''Abbas: in Rajab of the year five the Banu Sa''d ibn Bakr sent Dimam ibn Tha''laba, who was sturdy, hairy, with two locks, as delegate to the Messenger of Allah ﷺ. He came forward until he stopped before the Messenger of Allah ﷺ and questioned him, and was harsh in the question. He asked him who had sent him and with what he had sent him, and asked him about the prescriptions of Islam. The Messenger of Allah ﷺ answered him on all of that. He went back to his people a Muslim, having cast off the equals, and told them what he had ordered them and forbidden them. By the evening of that day there was in his encampment neither man nor woman who was not Muslim. They built the mosques and gave the call to prayer.'
+      id: 'Demikianlah Imam Ahmad meriwayatkannya, dengan sanadnya, dari Ibnu Ishaq. Abu Dawud meriwayatkan hadis ini, dengan sanadnya, dari Ibnu ''Abbas, dengan makna serupa. Dalam penuturan ini ada yang menunjukkan bahwa ia kembali kepada kaumnya sebelum Penaklukan, sebab Khalid bin al-Walid menghancurkan al-''Uzza pada hari-hari Penaklukan.
+
+
+        Al-Waqidi berkata, dengan sanadnya, dari Ibnu ''Abbas: pada Rajab tahun kelima Bani Sa''d bin Bakr mengirim Dhimam bin Tsa''labah, yang kuat, berbulu lebat, dengan dua jambul, sebagai utusan kepada Rasulullah ﷺ. Ia maju hingga berhenti di hadapan Rasulullah ﷺ dan bertanya kepadanya dengan keras. Ia bertanya siapa yang mengutusnya dan dengan apa ia mengutusnya, dan bertanya tentang syariat Islam. Rasulullah ﷺ menjawabnya dalam semua itu. Ia kembali kepada kaumnya sebagai muslim, setelah melepaskan tandingan-tandingan, dan mengabarkan kepada mereka apa yang beliau perintahkan dan larang. Pada sore hari itu tidak ada di perkampungannya seorang lelaki atau perempuan pun melainkan muslim. Mereka membangun masjid-masjid dan mengumandangkan azan shalat.'
+  quiz:
+  - block: 0
+    question:
+      ar: من أي قوم كان ضمام وافدا؟
+      fr: De quel peuple Ḍimām était-il le délégué ?
+      en: Of which people was Dimam the delegate?
+      id: Dhimam utusan kaum mana?
+    options:
+      ar:
+      - بني سعد بن بكر
+      - بني حنيفة
+      - بني عامر
+      - بني تميم
+      fr:
+      - Les Banū Saʿd ibn Bakr
+      - Les Banū Ḥanīfa
+      - Les Banū ʿĀmir
+      - Les Banū Tamīm
+      en:
+      - The Banu Sa'd ibn Bakr
+      - The Banu Hanifa
+      - The Banu 'Amir
+      - The Banu Tamim
+      id:
+      - Bani Sa'd bin Bakr
+      - Bani Hanifah
+      - Bani 'Amir
+      - Bani Tamim
+  - block: 0
+    question:
+      ar: ماذا قال رسول الله ﷺ لما انصرف ضمام؟
+      fr: Que dit le Messager d'Allah ﷺ quand Ḍimām s'en alla ?
+      en: What did the Messenger of Allah ﷺ say when Dimam left?
+      id: Apa kata Rasulullah ﷺ ketika Dhimam pergi?
+    options:
+      ar:
+      - إن صدق ذو العقيصتين دخل الجنة
+      - ردوه إلي
+      - لم يفهم ما قلت
+      - أعطوه جائزة
+      fr:
+      - « S'il dit vrai, l'homme aux deux tresses entrera au Paradis. »
+      - « Ramenez-le-moi. »
+      - « Il n'a pas compris ce que j'ai dit. »
+      - « Donnez-lui un présent. »
+      en:
+      - '"If he speaks the truth, the man with the two plaits will enter Paradise."'
+      - '"Bring him back to me."'
+      - '"He did not understand what I said."'
+      - '"Give him a gift."'
+      id:
+      - '"Jika ia jujur, orang yang berkepang dua itu akan masuk surga."'
+      - '"Kembalikan ia kepadaku."'
+      - '"Ia tidak memahami ucapanku."'
+      - '"Berilah ia hadiah."'
+  - block: 0
+    question:
+      ar: ماذا كان من قوم ضمام مساء ذلك اليوم؟
+      fr: Qu'en fut-il du peuple de Ḍimām, au soir de ce jour ?
+      en: What became of Dimam's people by the evening of that day?
+      id: Bagaimana keadaan kaum Dhimam pada sore hari itu?
+    options:
+      ar:
+      - لم يبق في حاضره رجل ولا امرأة إلا مسلما
+      - أخرجوه من ديارهم
+      - انقسموا فريقين
+      - طلبوا مهلة سنة
+      fr:
+      - Tous, hommes et femmes, étaient musulmans dans son campement
+      - Ils le chassèrent de chez eux
+      - Ils se divisèrent en deux camps
+      - Ils demandèrent un délai d'un an
+      en:
+      - All, men and women, were Muslims in his encampment
+      - They drove him out
+      - They split into two camps
+      - They asked for a year's delay
+      id:
+      - Semua lelaki dan perempuan di perkampungannya muslim
+      - Mereka mengusirnya
+      - Mereka terbagi dua kelompok
+      - Mereka meminta tenggang setahun
+- id: amir.06
+  title:
+    ar: سؤال رجل البادية
+    fr: Les questions de l'homme du désert
+    en: The questions of the man from the desert
+    id: Pertanyaan lelaki dari pedalaman
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 61
+    quran_refs: []
+    text_ar: 'وقال الامام احمد حدثنا هاشم بن القاسم ثنا سليمان - يعنى ابن المغيرة - عن ثابت عن أنس ابن مالك. قال: كنا نهينا أن نسأل رسول الله ﷺ عن شيء فكان يعجبنا أن يجيء الرجل من أهل البادية العاقل يسأله ونحن نسمع، فجاء رجل من أهل البادية فقال يا محمد أتانا رسولك فزعم لنا أنك تزعم أن الله أرسلك قال صدق! قال فمن خلق السموات قال الله قال فمن خلق الأرض قال الله قال فمن نصب هذه الجبال وجعل فيها ما جعل قال الله. قال فبالذي خلق السماء وخلق الأرض ونصب هذه الجبال آلله أرسلك قال نعم! قال وزعم رسولك أن علينا خمس صلوات في يومنا وليلتنا قال صدق قال فبالذي أرسلك آلله أمرك بهذا قال نعم! قال وزعم رسولك أن علينا زكاة في أموالنا قال صدق قال فبالذي أرسلك الله آلله أمرك بهذا قال نعم! قال وزعم رسولك أن علينا صوم شهر في سنتنا قال صدق قال فبالذي أرسلك آلله أمرك بهذا قال نعم! قال وزعم رسولك أن علينا حج البيت من استطاع اليه سبيلا. قال صدق قال ثم ولى فقال والّذي بعثك بالحق لا أزيد عليهنّ شيئا ولا أنقص عليهنّ شيئا. فقال النبي ﷺ «إن صدق ليدخلن الجنة». وهذا الحديث مخرج في الصحيحين وغيرهما بأسانيد وألفاظ كثيرة عن أنس بن مالك رضي الله عنه. وقد رواه مسلم من حديث أبى النضر هاشم بن القاسم عن سليمان بن المغيرة وعلقه البخاري من طريقه وأخرجه من وجه آخر بنحوه.'
+    text:
+      fr: 'L''imam Aḥmad dit, avec sa chaîne, d''Anas ibn Mālik : il nous avait été interdit d''interroger le Messager d''Allah ﷺ sur quoi que ce soit. Il nous plaisait donc que vînt un homme sensé, des gens du désert, et qu''il l''interrogeât tandis que nous écoutions. Un homme des gens du désert vint et dit : « Ô Muḥammad, ton messager est venu à nous et a prétendu que tu prétends qu''Allah t''a envoyé. » Il dit : « Il a dit vrai. » Il dit : « Qui a créé les cieux ? » Il dit : « Allah. » Il dit : « Qui a créé la terre ? » Il dit : « Allah. » Il dit : « Qui a dressé ces montagnes et y a mis ce qu''Il y a mis ? » Il dit : « Allah. » Il dit : « Par Celui qui a créé le ciel, créé la terre et dressé ces montagnes, est-ce Allah qui t''a envoyé ? » Il dit : « Oui ! »
+
+
+        Il dit : « Ton messager a prétendu que nous devons cinq prières, dans notre jour et notre nuit. » Il dit : « Il a dit vrai. » Il dit : « Par Celui qui t''a envoyé, est-ce Allah qui t''a ordonné cela ? » Il dit : « Oui ! » Il dit : « Ton messager a prétendu que nous devons une zakat sur nos biens. » Il dit : « Il a dit vrai. » Il dit : « Par Celui qui t''a envoyé, est-ce Allah qui t''a ordonné cela ? » Il dit : « Oui ! » Il dit : « Ton messager a prétendu que nous devons le jeûne d''un mois dans notre année. » Il dit : « Il a dit vrai. » Il dit : « Par Celui qui t''a envoyé, est-ce Allah qui t''a ordonné cela ? » Il dit : « Oui ! » Il dit : « Ton messager a prétendu que nous devons le hajj de la Maison, pour qui en a la possibilité. » Il dit : « Il a dit vrai. » Puis il tourna le dos et dit : « Par Celui qui t''a envoyé avec la vérité, je n''y ajouterai rien et n''en retrancherai rien. » Le Prophète ﷺ dit : « S''il dit vrai, il entrera certes au Paradis. »
+
+
+        Ce hadith est rapporté dans les deux Ṣaḥīḥ et ailleurs, avec de nombreuses chaînes et formulations, d''Anas ibn Mālik, qu''Allah l''agrée. Muslim l''a rapporté du hadith d''Abū an-Naḍr Hāshim ibn al-Qāsim, de Sulaymān ibn al-Mughīra. Al-Bukhārī l''a cité sans chaîne par sa voie, et l''a rapporté par un autre chemin, de façon semblable.'
+      en: 'The imam Ahmad said, with his chain, from Anas ibn Malik: we had been forbidden to ask the Messenger of Allah ﷺ about anything. So it pleased us that a sensible man of the people of the desert should come and question him while we listened. A man of the people of the desert came and said: "O Muhammad, your messenger came to us and claimed to us that you claim that Allah has sent you." He said: "He spoke the truth." He said: "Who created the heavens?" He said: "Allah." He said: "Who created the earth?" He said: "Allah." He said: "Who set up these mountains and put in them what He put?" He said: "Allah." He said: "By Him who created the heaven, created the earth and set up these mountains, is it Allah who sent you?" He said: "Yes!"
+
+
+        He said: "Your messenger claimed that we owe five prayers in our day and our night." He said: "He spoke the truth." He said: "By Him who sent you, is it Allah who ordered you this?" He said: "Yes!" He said: "Your messenger claimed that we owe a zakat on our wealth." He said: "He spoke the truth." He said: "By Him who sent you, is it Allah who ordered you this?" He said: "Yes!" He said: "Your messenger claimed that we owe the fast of a month in our year." He said: "He spoke the truth." He said: "By Him who sent you, is it Allah who ordered you this?" He said: "Yes!" He said: "Your messenger claimed that we owe the hajj of the House, for whoever is able to make his way to it." He said: "He spoke the truth." Then he turned his back and said: "By Him who sent you with the truth, I will add nothing to them and take nothing away from them." The Prophet ﷺ said: "If he speaks the truth, he will surely enter Paradise."
+
+
+        This hadith is recorded in the two Sahihs and elsewhere, with many chains and wordings, from Anas ibn Malik, may Allah be pleased with him. Muslim narrated it from the hadith of Abu an-Nadr Hashim ibn al-Qasim, from Sulayman ibn al-Mughira. Al-Bukhari cited it without a chain by his way, and recorded it by another path in a similar way.'
+      id: 'Imam Ahmad berkata, dengan sanadnya, dari Anas bin Malik: kami dilarang bertanya kepada Rasulullah ﷺ tentang sesuatu. Karena itu kami senang bila datang seorang yang berakal dari penduduk pedalaman bertanya kepadanya sedangkan kami mendengarkan. Datanglah seorang lelaki dari penduduk pedalaman dan berkata: "Wahai Muhammad, utusanmu datang kepada kami dan menyatakan kepada kami bahwa engkau menyatakan Allah mengutusmu." Beliau berkata: "Ia benar." Ia berkata: "Siapa yang menciptakan langit?" Beliau berkata: "Allah." Ia berkata: "Siapa yang menciptakan bumi?" Beliau berkata: "Allah." Ia berkata: "Siapa yang menegakkan gunung-gunung ini dan menjadikan padanya apa yang Dia jadikan?" Beliau berkata: "Allah." Ia berkata: "Demi Dia yang menciptakan langit, menciptakan bumi dan menegakkan gunung-gunung ini, apakah Allah yang mengutusmu?" Beliau berkata: "Ya!"
+
+
+        Ia berkata: "Utusanmu menyatakan bahwa kami wajib shalat lima waktu dalam sehari semalam." Beliau berkata: "Ia benar." Ia berkata: "Demi Dia yang mengutusmu, apakah Allah yang memerintahkanmu ini?" Beliau berkata: "Ya!" Ia berkata: "Utusanmu menyatakan bahwa kami wajib zakat atas harta kami." Beliau berkata: "Ia benar." Ia berkata: "Demi Dia yang mengutusmu, apakah Allah yang memerintahkanmu ini?" Beliau berkata: "Ya!" Ia berkata: "Utusanmu menyatakan bahwa kami wajib puasa sebulan dalam setahun kami." Beliau berkata: "Ia benar." Ia berkata: "Demi Dia yang mengutusmu, apakah Allah yang memerintahkanmu ini?" Beliau berkata: "Ya!" Ia berkata: "Utusanmu menyatakan bahwa kami wajib haji ke Baitullah bagi yang mampu menempuh jalan ke sana." Beliau berkata: "Ia benar." Kemudian ia berpaling dan berkata: "Demi Dia yang mengutusmu dengan kebenaran, aku tidak akan menambah sesuatu pun atasnya dan tidak mengurangi sesuatu pun darinya." Nabi ﷺ berkata: "Jika ia jujur, sungguh ia akan masuk surga."
+
+
+        Hadis ini diriwayatkan dalam kedua Shahih dan lainnya dengan banyak sanad dan lafaz dari Anas bin Malik, semoga Allah meridainya. Muslim meriwayatkannya dari hadis Abun Nadhr Hasyim bin al-Qasim, dari Sulaiman bin al-Mughirah. Al-Bukhari mengutipnya tanpa sanad melalui jalannya, dan meriwayatkannya dari jalan lain dengan makna serupa.'
+  - kind: text
+    folded: false
+    page: 62
+    quran_refs: []
+    text_ar: 'فقال الامام احمد حدثنا حجاج ثنا ليث حدثني سعيد بن أبى سعيد عن شريك بن عبد الله ابن أبى نمرانه سمع أنس بن مالك يقول: بينا نحن عند رسول الله ﷺ جلوس في المسجد دخل رجل على جمل فاناخه في المسجد ثم عقله ثم قال. أيكم محمد؟ ورسول الله ﷺ متكئ بين ظهرانيهم قال فقلنا هذا الرجل الأبيض المتكئ. فقال الرجل: يا ابن عبد المطلب فقال رسول الله ﷺ قد أجبتك فقال الرجل يا محمد انى سائلك فمشتد عليك في المسألة فلا تجد عليّ في نفسك فقال سل ما بدا لك. فقال الرجل: أسألك بربك ورب من كان قبلك الله أرسلك الى الناس كلهم، فقال رسول الله ﷺ «اللهمّ نعم!» قال فأنشدك الله. آلله أمرك أن نصوم هذا الشهر من السنة فقال رسول الله ﷺ «اللهمّ نعم!» قال الرجل آمنت بما جئت به وأنا رسول من ورائي من قومي وأنا ضمام بن ثعلبة أخو بنى سعد بن بكر.'
+    text:
+      fr: 'L''imam Aḥmad dit, avec sa chaîne, d''Anas ibn Mālik : tandis que nous étions assis auprès du Messager d''Allah ﷺ dans la mosquée, un homme entra sur un chameau. Il le fit agenouiller dans la mosquée, puis l''entrava, puis dit : « Lequel de vous est Muḥammad ? » Le Messager d''Allah ﷺ était accoudé au milieu d''eux. Nous dîmes : « Cet homme blanc, accoudé. » L''homme dit : « Ô fils de ʿAbd al-Muṭṭalib. » Le Messager d''Allah ﷺ dit : « Je t''ai répondu. » L''homme dit : « Ô Muḥammad, je vais t''interroger et être sévère avec toi dans la question. Ne m''en veuille pas. » Il dit : « Demande ce qui te vient. » L''homme dit : « Je te demande par ton Seigneur et le Seigneur de ceux qui furent avant toi : est-ce Allah qui t''a envoyé à tous les gens ? » Le Messager d''Allah ﷺ dit : « Par Allah, oui ! » Il dit : « Je t''adjure par Allah : est-ce Allah qui t''a ordonné que nous jeûnions ce mois de l''année ? » Le Messager d''Allah ﷺ dit : « Par Allah, oui ! » L''homme dit : « Je crois en ce que tu as apporté. Je suis le messager de ceux de mon peuple qui sont derrière moi. Je suis Ḍimām ibn Thaʿlaba, le frère des Banū Saʿd ibn Bakr. »'
+      en: 'The imam Ahmad said, with his chain, from Anas ibn Malik: while we were sitting with the Messenger of Allah ﷺ in the mosque, a man came in on a camel. He made it kneel in the mosque, then hobbled it, then said: "Which of you is Muhammad?" The Messenger of Allah ﷺ was reclining in their midst. We said: "This white man, reclining." The man said: "O son of ''Abd al-Muttalib." The Messenger of Allah ﷺ said: "I have answered you." The man said: "O Muhammad, I am going to question you and be severe with you in the question. Do not hold it against me." He said: "Ask what occurs to you." The man said: "I ask you by your Lord and the Lord of those who were before you: is it Allah who sent you to all the people?" The Messenger of Allah ﷺ said: "By Allah, yes!" He said: "I adjure you by Allah: is it Allah who ordered you that we should fast this month of the year?" The Messenger of Allah ﷺ said: "By Allah, yes!" The man said: "I believe in what you have brought. I am the messenger of those of my people who are behind me. I am Dimam ibn Tha''laba, the brother of the Banu Sa''d ibn Bakr."'
+      id: 'Imam Ahmad berkata, dengan sanadnya, dari Anas bin Malik: ketika kami duduk bersama Rasulullah ﷺ di masjid, seorang lelaki masuk di atas unta. Ia menderumkannya di masjid, kemudian mengikatnya, kemudian berkata: "Yang mana di antara kalian Muhammad?" Rasulullah ﷺ sedang bersandar di tengah-tengah mereka. Kami berkata: "Lelaki putih yang bersandar ini." Lelaki itu berkata: "Wahai putra ''Abdul Muththalib." Rasulullah ﷺ berkata: "Aku telah menjawabmu." Lelaki itu berkata: "Wahai Muhammad, aku akan bertanya kepadamu dan bersikap keras kepadamu dalam bertanya. Janganlah engkau gusar kepadaku." Beliau berkata: "Tanyakanlah apa yang terlintas bagimu." Lelaki itu berkata: "Aku bertanya kepadamu demi Tuhanmu dan Tuhan orang-orang sebelummu: apakah Allah yang mengutusmu kepada seluruh manusia?" Rasulullah ﷺ berkata: "Demi Allah, ya!" Ia berkata: "Aku menyumpahmu demi Allah: apakah Allah yang memerintahkanmu agar kami berpuasa bulan ini dalam setahun?" Rasulullah ﷺ berkata: "Demi Allah, ya!" Lelaki itu berkata: "Aku beriman kepada apa yang engkau bawa. Aku utusan orang-orang di belakangku dari kaumku. Aku Dhimam bin Tsa''labah, saudara Bani Sa''d bin Bakr."'
+  - kind: hadith
+    folded: true
+    page: 62
+    quran_refs: []
+    text_ar: 'وقد رواه البخاري عن عبد الله بن يوسف عن الليث بن سعد عن سعيد المقبري به وهكذا رواه أبو داود والنسائي وابن ماجة عن الليث به. والعجب أن النسائي رواه من طريق آخر عن الليث قال حدثني ابن عجلان وغيره من أصحابنا عن سعيد المقبري عن شريك عن أنس بن مالك فذكره وقد رواه النسائي أيضا من حديث عبيد الله العمرى عن سعيد المقبري عن أبى هريرة فلعله عن سعيد المقبري من الوجهين جميعا. §فصل§ وقد قدمنا ما رواه الامام احمد عن يحيى بن آدم عن حفص بن غياث عن داود بن أبى هند عن سعيد بن جبير عن ابن عباس في قدوم ضماد الأزدي [حاشية: كذا في الأصول والاصابة (ضماد بن ثعلبة الأزدي) والّذي بوب له ابن هشام ضمام (بالميم ابن ثعلبة السعدي وقد ذكره أيضا في الاصابة بعد الأول.] على رسول الله ﷺ بمكة قبل الهجرة وإسلامه وإسلام قومه كما ذكرنا مبسوطا بما أغنى عن إعادته ها هنا ولله الحمد والمنة.'
+    text:
+      fr: 'Al-Bukhārī l''a rapporté, avec sa chaîne, d''al-Layth ibn Saʿd, de Saʿīd al-Maqburī. Ainsi l''ont rapporté Abū Dāwūd, an-Nasāʾī et Ibn Māja, d''al-Layth. L''étonnant est qu''an-Nasāʾī l''a rapporté par une autre voie d''al-Layth, qui dit : Ibn ʿAjlān et d''autres de nos compagnons m''ont rapporté, de Saʿīd al-Maqburī, de Sharīk, d''Anas ibn Mālik ; et il le mentionna. An-Nasāʾī l''a aussi rapporté du hadith de ʿUbayd Allāh al-ʿUmarī, de Saʿīd al-Maqburī, d''Abū Hurayra. Peut-être vient-il de Saʿīd al-Maqburī par les deux chemins à la fois.
+
+
+        §Section§
+
+
+        Nous avons déjà cité ce que l''imam Aḥmad a rapporté, avec sa chaîne, d''Ibn ʿAbbās, sur la venue de Ḍimād al-Azdī [note de l''édition : ainsi dans les originaux et al-Iṣāba (Ḍimād ibn Thaʿlaba al-Azdī). Celui à qui Ibn Hishām a consacré un chapitre est Ḍimām, avec un mīm, ibn Thaʿlaba as-Saʿdī, mentionné aussi dans al-Iṣāba après le premier] auprès du Messager d''Allah ﷺ à La Mecque, avant l''Hégire, son islam et l''islam de son peuple, comme nous l''avons mentionné au long, ce qui dispense de le répéter ici. À Allah la louange et la grâce.'
+      en: 'Al-Bukhari narrated it, with his chain, from al-Layth ibn Sa''d, from Sa''id al-Maqburi. So Abu Dawud, an-Nasa''i and Ibn Maja narrated it, from al-Layth. The wonder is that an-Nasa''i narrated it by another way from al-Layth, who said: Ibn ''Ajlan and others of our companions told me, from Sa''id al-Maqburi, from Sharik, from Anas ibn Malik; and he mentioned it. An-Nasa''i also narrated it from the hadith of ''Ubayd Allah al-''Umari, from Sa''id al-Maqburi, from Abu Hurayra. Perhaps it is from Sa''id al-Maqburi by both paths together.
+
+
+        §Section§
+
+
+        We have already cited what the imam Ahmad narrated, with his chain, from Ibn ''Abbas, on the coming of Dimad al-Azdi [note from the edition: so in the originals and al-Isaba (Dimad ibn Tha''laba al-Azdi). The one to whom Ibn Hisham devoted a chapter is Dimam, with a mim, ibn Tha''laba as-Sa''di, also mentioned in al-Isaba after the first] to the Messenger of Allah ﷺ in Mecca before the Hijra, his Islam and the Islam of his people, as we mentioned at length, which makes it needless to repeat it here. To Allah belong praise and grace.'
+      id: 'Al-Bukhari meriwayatkannya, dengan sanadnya, dari al-Laits bin Sa''d, dari Sa''id al-Maqburi. Demikian pula Abu Dawud, an-Nasa''i dan Ibnu Majah meriwayatkannya dari al-Laits. Yang mengherankan, an-Nasa''i meriwayatkannya dari jalan lain dari al-Laits, yang berkata: Ibnu ''Ajlan dan lainnya dari kawan-kawan kami menceritakan kepadaku, dari Sa''id al-Maqburi, dari Syarik, dari Anas bin Malik; lalu ia menyebutkannya. An-Nasa''i juga meriwayatkannya dari hadis ''Ubaidullah al-''Umari, dari Sa''id al-Maqburi, dari Abu Hurairah. Barangkali itu dari Sa''id al-Maqburi melalui kedua jalan sekaligus.
+
+
+        §Pasal§
+
+
+        Kami telah menyebutkan apa yang diriwayatkan Imam Ahmad, dengan sanadnya, dari Ibnu ''Abbas, tentang kedatangan Dhimad al-Azdi [catatan edisi: demikian dalam naskah-naskah asli dan al-Ishabah (Dhimad bin Tsa''labah al-Azdi). Yang dibuatkan bab oleh Ibnu Hisyam ialah Dhimam, dengan mim, bin Tsa''labah as-Sa''di, yang juga disebutkan dalam al-Ishabah sesudah yang pertama] kepada Rasulullah ﷺ di Makkah sebelum Hijrah, keislamannya dan keislaman kaumnya, sebagaimana telah kami sebutkan panjang lebar, sehingga tidak perlu mengulanginya di sini. Milik Allah segala puji dan anugerah.'
+  quiz:
+  - block: 0
+    question:
+      ar: لماذا كان الصحابة يعجبهم مجيء رجل من البادية؟
+      fr: Pourquoi la venue d'un homme du désert plaisait-elle aux Compagnons ?
+      en: Why did the coming of a man from the desert please the Companions?
+      id: Mengapa para sahabat senang dengan kedatangan orang pedalaman?
+    options:
+      ar:
+      - لأنه يسأل وهم يسمعون
+      - لأنه يأتي بهدايا
+      - لأنه يعرف الشعر
+      - لأنه يخبرهم عن العدو
+      fr:
+      - Il interrogeait, et ils écoutaient
+      - Il apportait des cadeaux
+      - Il connaissait la poésie
+      - Il les informait sur l'ennemi
+      en:
+      - He would ask while they listened
+      - He would bring gifts
+      - He knew poetry
+      - He told them about the enemy
+      id:
+      - Ia bertanya sedangkan mereka mendengarkan
+      - Ia membawa hadiah
+      - Ia mengetahui syair
+      - Ia mengabarkan tentang musuh
+  - block: 0
+    question:
+      ar: بم حلف الرجل في آخر كلامه؟
+      fr: Que jura l'homme à la fin ?
+      en: What did the man swear at the end?
+      id: Apa sumpah lelaki itu pada akhirnya?
+    options:
+      ar:
+      - ألا يزيد عليهن ولا ينقص
+      - أن يعود كل سنة
+      - أن يغزو معهم
+      - أن يتصدق بماله كله
+      fr:
+      - De n'y rien ajouter et de n'en rien retrancher
+      - De revenir chaque année
+      - De combattre avec eux
+      - De donner tous ses biens en aumône
+      en:
+      - To add nothing to them and take nothing away
+      - To come back every year
+      - To fight with them
+      - To give all his wealth in alms
+      id:
+      - Tidak menambah dan tidak mengurangi
+      - Kembali setiap tahun
+      - Berperang bersama mereka
+      - Menyedekahkan seluruh hartanya
+  - block: 1
+    question:
+      ar: كيف وصف الصحابة رسول الله ﷺ لضمام؟
+      fr: Comment les Compagnons désignèrent-ils le Messager d'Allah ﷺ à Ḍimām ?
+      en: How did the Companions point out the Messenger of Allah ﷺ to Dimam?
+      id: Bagaimana para sahabat menunjukkan Rasulullah ﷺ kepada Dhimam?
+    options:
+      ar:
+      - هذا الرجل الأبيض المتكئ
+      - صاحب العمامة السوداء
+      - الجالس على المنبر
+      - الواقف عند الباب
+      fr:
+      - Cet homme blanc, accoudé
+      - Celui au turban noir
+      - Celui qui est assis sur la chaire
+      - Celui qui est debout à la porte
+      en:
+      - This white man, reclining
+      - The one with the black turban
+      - The one sitting on the pulpit
+      - The one standing at the door
+      id:
+      - Lelaki putih yang bersandar ini
+      - Yang berserban hitam
+      - Yang duduk di mimbar
+      - Yang berdiri di pintu

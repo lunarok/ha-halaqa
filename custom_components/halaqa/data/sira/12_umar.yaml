@@ -1,0 +1,810 @@
+format: halaqa-sira/1
+chapter:
+  id: umar
+  order: 12
+  title:
+    ar: إسلام عمر بن الخطاب
+    fr: ʿUmar embrasse l'islam
+    en: '''Umar embraces Islam'
+    id: '''Umar masuk Islam'
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 3, p. 79-82, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: umar.01
+  title:
+    ar: رقة عمر
+    fr: ʿUmar attendri
+    en: '''Umar softened'
+    id: Luluhnya 'Umar
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 79
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: ولما قدم عمرو بن العاص وعبد الله بن أبى ربيعة على قريش ولم يدركوا ما طلبوا من أصحاب رسول الله ﷺ، وردهم النجاشي بما يكرهون، وأسلم عمر بن الخطاب وكان رجلا ذا شكيمة لا يرام ما وراء ظهره امتنع به أصحاب رسول الله ﷺ وبحمزة حتى غاظوا قريشا فكان عبد الله بن مسعود يقول: ما كنا نقدر على أن نصلي عند الكعبة حتى أسلم عمر فلما أسلم عمر قاتل قريشا حتى صلى عند الكعبة وصلينا معه. قلت: وثبت في صحيح البخاري عن ابن مسعود أنه قال: ما زلنا أعزة منذ أسلم عمر بن الخطاب وقال زياد البكائي حدثني مسعر بن كدام عن سعد بن إبراهيم. قال قال ابن مسعود: إن إسلام عمر كان فتحا، وإن هجرته كانت نصرا، وإن إمارته كانت رحمة، ولقد كنا وما نصلي عند الكعبة حتى أسلم عمر، فلما أسلم عمر قاتل قريشا حتى صلّى عند الكعبة وصلينا معه.'
+    text:
+      fr: 'Ibn Isḥāq dit : quand ʿAmr ibn al-ʿĀṣ et ʿAbd Allāh ibn Abī Rabīʿa revinrent vers Quraysh sans avoir obtenu ce qu''ils demandaient au sujet des compagnons du Messager d''Allah ﷺ, et que le Négus les eut renvoyés avec ce qu''ils détestaient, et que ʿUmar ibn al-Khaṭṭāb eut embrassé l''islam, lui, un homme de caractère dont nul n''osait attaquer ce qu''il avait derrière son dos, les compagnons du Messager d''Allah ﷺ furent protégés par lui et par Ḥamza, au point d''irriter Quraysh. ʿAbd Allāh ibn Masʿūd disait : nous ne pouvions pas prier près de la Kaʿba avant que ʿUmar n''embrasse l''islam. Quand ʿUmar embrassa l''islam, il combattit Quraysh jusqu''à prier près de la Kaʿba, et nous priâmes avec lui.
+
+
+        Je dis : il est établi dans le Ṣaḥīḥ d''al-Bukhārī qu''Ibn Masʿūd dit : nous n''avons cessé d''être puissants depuis que ʿUmar ibn al-Khaṭṭāb a embrassé l''islam. Ziyād al-Bakkāʾī rapporte, avec sa chaîne, qu''Ibn Masʿūd dit : l''islam de ʿUmar fut une conquête, son émigration fut une victoire et son gouvernement fut une miséricorde. Nous ne priions pas près de la Kaʿba avant que ʿUmar n''embrasse l''islam. Quand il l''embrassa, il combattit Quraysh jusqu''à prier près de la Kaʿba, et nous priâmes avec lui.'
+      en: 'Ibn Ishaq said: when ''Amr ibn al-''As and ''Abd Allah ibn Abi Rabi''a came back to Quraysh without having obtained what they sought about the companions of the Messenger of Allah ﷺ, and the Negus had sent them back with what they disliked, and ''Umar ibn al-Khattab had embraced Islam, a man of strong character whom none dared attack in what was behind his back, the companions of the Messenger of Allah ﷺ were protected by him and by Hamza, until they enraged Quraysh. ''Abd Allah ibn Mas''ud used to say: we could not pray at the Ka''ba until ''Umar embraced Islam. When ''Umar embraced Islam, he fought Quraysh until he prayed at the Ka''ba, and we prayed with him.
+
+
+        I say: it is established in the Sahih of al-Bukhari that Ibn Mas''ud said: we have not ceased to be mighty since ''Umar ibn al-Khattab embraced Islam. Ziyad al-Bakka''i reported, with his chain, that Ibn Mas''ud said: the Islam of ''Umar was a conquest, his emigration was a victory and his rule was a mercy. We did not pray at the Ka''ba until ''Umar embraced Islam. When he embraced Islam, he fought Quraysh until he prayed at the Ka''ba, and we prayed with him.'
+      id: 'Ibnu Ishaq berkata: ketika ''Amr bin al-''Ash dan ''Abdullah bin Abi Rabi''ah kembali kepada Quraisy tanpa memperoleh apa yang mereka tuntut tentang para sahabat Rasulullah ﷺ, dan Najasyi memulangkan mereka dengan apa yang mereka benci, dan ''Umar bin al-Khaththab masuk Islam, seorang yang keras wataknya yang tidak ada orang berani menyerang apa yang di belakang punggungnya, para sahabat Rasulullah ﷺ terlindungi olehnya dan oleh Hamzah, hingga membuat Quraisy geram. ''Abdullah bin Mas''ud biasa berkata: kami tidak sanggup salat di dekat Ka''bah hingga ''Umar masuk Islam. Ketika ''Umar masuk Islam, ia melawan Quraisy hingga ia salat di dekat Ka''bah, dan kami salat bersamanya.
+
+
+        Aku berkata: telah tetap dalam Shahih al-Bukhari bahwa Ibnu Mas''ud berkata: kami senantiasa kuat sejak ''Umar bin al-Khaththab masuk Islam. Ziyad al-Bakka''i meriwayatkan, dengan sanadnya, bahwa Ibnu Mas''ud berkata: Islamnya ''Umar adalah penaklukan, hijrahnya adalah kemenangan, dan pemerintahannya adalah rahmat. Kami dahulu tidak salat di dekat Ka''bah hingga ''Umar masuk Islam. Ketika ia masuk Islam, ia melawan Quraisy hingga ia salat di dekat Ka''bah, dan kami salat bersamanya.'
+  - kind: text
+    folded: false
+    page: 79
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: وكان إسلام عمر بعد خروج من خرج من أصحاب رسول الله ﷺ إلى الحبشة. حدثني عبد الرحمن بن الحارث بن عبد الله بن عياش بن أبى ربيعة عن عبد العزيز بن عبد الله بن عامر بن ربيعة عن أمه أم عبد الله بنت أبى حثمة قالت: والله إنا لنترحل إلى أرض الحبشة وقد ذهب عامر في بعض حاجتنا، إذ أقبل عمر فوقف على وهو على شركه، فقالت وكنا نلقى منه أذى لنا وشدة علينا قالت فقال إنه الانطلاق يا أم عبد الله، قلت نعم! والله لنخرجن في أرض من أرض الله إذ آذيتمونا وقهرتمونا؟ حتى يجعل الله لنا مخرجا. قالت فقال صحبكم الله ورأيت له رقة لم أكن أراها ثم انصرف وقد أحزنه فيما ارى خروجنا قالت فجاء عامر بحاجتنا تلك فقلت له يا أبا عبد الله لو رأيت عمر آنفا ورقته وحزنه علينا قال: أطمعت في إسلامه قالت قلت نعم! قال لا يسلم الّذي رأيت حتى يسلم حمار الخطاب، قالت يأسا منه لما كان يرى من غلظته وقسوته على الإسلام.'
+    text:
+      fr: 'Ibn Isḥāq dit : ʿUmar embrassa l''islam après le départ de ceux des compagnons du Messager d''Allah ﷺ qui partirent en Abyssinie. Il rapporte, avec sa chaîne, qu''Umm ʿAbd Allāh bint Abī Ḥathma dit : par Allah, nous nous apprêtions à partir pour la terre d''Abyssinie, et ʿĀmir était allé chercher une chose dont nous avions besoin, quand ʿUmar arriva et s''arrêta devant moi. Il était encore associateur, et nous subissions de lui du mal et de la dureté. Il dit : c''est donc le départ, ô Umm ʿAbd Allāh ? Je dis : oui, par Allah, nous partirons sur une terre de la terre d''Allah, puisque vous nous avez maltraités et accablés, jusqu''à ce qu''Allah nous donne une issue. Il dit : qu''Allah vous accompagne ! Je vis en lui un attendrissement que je ne lui voyais pas. Puis il s''en alla, et notre départ, à ce que je vis, l''avait attristé.
+
+
+        Elle dit : ʿĀmir revint avec ce dont nous avions besoin. Je lui dis : ô Abū ʿAbd Allāh, si tu avais vu ʿUmar tout à l''heure, son attendrissement et sa tristesse pour nous ! Il dit : espères-tu qu''il embrasse l''islam ? Je dis : oui. Il dit : celui que tu as vu n''embrassera pas l''islam avant que l''âne d''al-Khaṭṭāb ne l''embrasse. Elle dit : il désespérait de lui, à cause de la rudesse et de la dureté qu''il lui voyait contre l''islam.'
+      en: 'Ibn Ishaq said: ''Umar embraced Islam after the going out of those companions of the Messenger of Allah ﷺ who went out to Abyssinia. He reported, with his chain, that Umm ''Abd Allah bint Abi Hathma said: by Allah, we were getting ready to leave for the land of Abyssinia, and ''Amir had gone for something we needed, when ''Umar came up and stopped before me. He was still an idolater, and we used to meet with harm and harshness from him. He said: so it is departure, O Umm ''Abd Allah? I said: yes, by Allah, we will go out to a land of Allah''s earth, since you have harmed us and crushed us, until Allah grants us a way out. He said: may Allah accompany you! I saw in him a tenderness that I had not been used to see. Then he went away, and our going out, as I saw it, had saddened him.
+
+
+        She said: ''Amir came with what we needed. I said to him: O Abu ''Abd Allah, if you had seen ''Umar just now, his tenderness and his sadness for us! He said: do you hope that he will embrace Islam? I said: yes. He said: the one you saw will not embrace Islam until the donkey of al-Khattab does. She said: he despaired of him because of the roughness and hardness he saw in him against Islam.'
+      id: 'Ibnu Ishaq berkata: Islamnya ''Umar terjadi sesudah keberangkatan para sahabat Rasulullah ﷺ yang berangkat ke Habasyah. Ia meriwayatkan, dengan sanadnya, bahwa Ummu ''Abdullah binti Abi Hatsmah berkata: demi Allah, kami sedang bersiap berangkat ke negeri Habasyah, dan ''Amir pergi untuk suatu keperluan kami, ketika ''Umar datang dan berhenti di hadapanku. Ia masih musyrik, dan kami biasa menerima gangguan dan kekerasan darinya. Ia berkata: jadi ini keberangkatan, wahai Ummu ''Abdullah? Aku berkata: ya, demi Allah, kami akan pergi ke suatu negeri di bumi Allah, karena kalian telah menyakiti dan menindas kami, hingga Allah memberi kami jalan keluar. Ia berkata: semoga Allah menyertai kalian! Aku melihat padanya kelembutan yang tidak biasa kulihat. Kemudian ia pergi, dan keberangkatan kami, menurut penglihatanku, membuatnya sedih.
+
+
+        Ia berkata: ''Amir datang membawa keperluan kami. Aku berkata kepadanya: wahai Abu ''Abdullah, seandainya engkau melihat ''Umar tadi, kelembutannya dan kesedihannya atas kami! Ia berkata: apakah engkau berharap ia masuk Islam? Aku berkata: ya. Ia berkata: orang yang engkau lihat itu tidak akan masuk Islam sebelum keledai al-Khaththab masuk Islam. Ia berkata: ia putus asa darinya karena kekasaran dan kekerasannya terhadap Islam yang ia lihat.'
+  - kind: chain
+    folded: true
+    page: 79
+    quran_refs: []
+    text_ar: 'قلت: هذا يرد قول من زعم أنه كان تمام الأربعين من المسلمين فان المهاجرين إلى الحبشة كانوا فوق الثمانين، اللهمّ إلا أن يقال إنه كان تمام الأربعين بعد خروج المهاجرين ويؤيد هذا ما ذكره ابن إسحاق هاهنا في قصة إسلام عمر وحده رضي الله عنه،'
+    text:
+      fr: 'Je dis : cela réfute la parole de ceux qui affirment qu''il compléta le nombre de quarante musulmans, car les émigrants en Abyssinie étaient plus de quatre-vingts. À moins qu''on ne dise qu''il compléta les quarante après le départ des émigrants. C''est ce qu''appuie ce qu''Ibn Isḥāq mentionne ici dans l''histoire de l''islam de ʿUmar seul, qu''Allah l''agrée.'
+      en: 'I say: this refutes the words of those who claim that he completed the number of forty Muslims, for the emigrants to Abyssinia were above eighty. Unless it be said that he completed the forty after the emigrants had gone out. This is supported by what Ibn Ishaq mentions here in the story of the Islam of ''Umar alone, may Allah be pleased with him.'
+      id: 'Aku berkata: ini membantah ucapan orang yang menyatakan bahwa ia menggenapkan empat puluh kaum muslimin, karena para muhajir ke Habasyah lebih dari delapan puluh. Kecuali jika dikatakan bahwa ia menggenapkan empat puluh sesudah keberangkatan para muhajir. Hal ini dikuatkan oleh apa yang disebutkan Ibnu Ishaq di sini dalam kisah Islamnya ''Umar seorang diri, semoga Allah meridainya.'
+  quiz:
+  - block: 0
+    question:
+      ar: أين صلى المسلمون بعد إسلام عمر؟
+      fr: Où les musulmans purent-ils prier après l'islam de ʿUmar ?
+      en: Where could the Muslims pray after 'Umar embraced Islam?
+      id: Di mana kaum muslimin dapat salat sesudah 'Umar masuk Islam?
+    options:
+      ar:
+      - عند الكعبة
+      - في حراء
+      - في الطائف
+      - في السوق
+      fr:
+      - Près de la Kaʿba
+      - À Ḥirāʾ
+      - À aṭ-Ṭāʾif
+      - Au marché
+      en:
+      - At the Ka'ba
+      - At Hira'
+      - At at-Ta'if
+      - In the market
+      id:
+      - Di dekat Ka'bah
+      - Di Hira'
+      - Di Thaif
+      - Di pasar
+  - block: 0
+    question:
+      ar: بم وصف ابن مسعود إسلام عمر؟
+      fr: Comment Ibn Masʿūd qualifie-t-il l'islam de ʿUmar ?
+      en: What does Ibn Mas'ud call the Islam of 'Umar?
+      id: Bagaimana Ibnu Mas'ud menyebut Islamnya 'Umar?
+    options:
+      ar:
+      - فتحا
+      - هجرة
+      - صلحا
+      - سرا
+      fr:
+      - Une conquête
+      - Une émigration
+      - Une trêve
+      - Un secret
+      en:
+      - A conquest
+      - An emigration
+      - A truce
+      - A secret
+      id:
+      - Penaklukan
+      - Hijrah
+      - Perdamaian
+      - Rahasia
+  - block: 1
+    question:
+      ar: لماذا يئس عامر من إسلام عمر؟
+      fr: Pourquoi ʿĀmir désespérait-il de ʿUmar ?
+      en: Why did 'Amir despair of 'Umar?
+      id: Mengapa 'Amir putus asa dari 'Umar?
+    options:
+      ar:
+      - لغلظته على الإسلام
+      - لأنه مسافر
+      - لكبر سنه
+      - لأنه فقير
+      fr:
+      - À cause de sa dureté contre l'islam
+      - Il était en voyage
+      - Il était trop âgé
+      - Il était pauvre
+      en:
+      - Because of his hardness against Islam
+      - He was travelling
+      - He was too old
+      - He was poor
+      id:
+      - Karena kekerasannya terhadap Islam
+      - Ia sedang bepergian
+      - Ia terlalu tua
+      - Ia miskin
+- id: umar.02
+  title:
+    ar: عمر عند أخته
+    fr: Chez sa sœur
+    en: At his sister's house
+    id: Di rumah saudarinya
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 79
+    quran_refs: []
+    text_ar: 'وسياقها فإنه قال: وكان إسلام عمر فيما بلغني أن أخته فاطمة بنت الخطاب وكانت عند سعيد بن زيد بن عمرو بن نفيل كانت قد أسلمت وأسلم زوجها سعيد بن زيد وهم مستخفون بإسلامهم من عمر، وكان نعيم بن عبد الله النحام رجل من بنى عدي قد أسلم أيضا مستخفيا بإسلامه من قومه، وكان خباب بن الأرت يختلف إلى فاطمة بنت الخطاب يقرئها القرآن فخرج عمر يوما متوشحا سيفه يريد رسول الله ﷺ ورهطا من أصحابه فذكروا له أنهم قد اجتمعوا في بيت عند الصفا وهم قريب من أربعين من بين رجال ونساء ومع رسول الله ﷺ عمه حمزة وأبو بكر بن أبى قحافة الصديق وعلى بن أبى طالب رضي الله عنهم، في رجال من المسلمين ممن كان أقام مع رسول الله ﷺ بمكة ولم يخرج فيمن خرج إلى أرض الحبشة. فلقيه نعيم بن عبد الله فقال أين تريد يا عمر؟ قال أريد محمدا هذا الصابي الّذي فرق أمر قريش وسفه أحلامها وعاب دينها وسب آلهتها فأقتله. فقال له نعيم: والله لقد غرتك نفسك يا عمر، أترى بنى عبد مناف تاركيك تمشى على الأرض وقد قتلت محمدا؟ أفلا ترجع إلى أهل بيتك فتقيم أمرهم قال: وأي أهل بيتي، قال ختنك وابن عمك سعيد بن زيد وأختك فاطمة فقد والله أسلما وتابعا محمدا ﷺ على دينه، فعليك بهما'
+    text:
+      fr: 'Voici son récit. Il dit : ʿUmar embrassa l''islam, à ce qui m''est parvenu, ainsi : sa sœur Fāṭima bint al-Khaṭṭāb, épouse de Saʿīd ibn Zayd ibn ʿAmr ibn Nufayl, avait embrassé l''islam, de même que son époux Saʿīd ibn Zayd, et ils cachaient leur islam à ʿUmar. Nuʿaym ibn ʿAbd Allāh an-Naḥḥām, un homme des Banū ʿAdī, l''avait aussi embrassé et le cachait à son peuple. Khabbāb ibn al-Aratt venait souvent chez Fāṭima bint al-Khaṭṭāb lui apprendre à réciter le Coran.
+
+
+        Un jour, ʿUmar sortit, son épée en bandoulière, à la recherche du Messager d''Allah ﷺ et d''un groupe de ses compagnons. On lui avait dit qu''ils s''étaient réunis dans une maison près d''aṣ-Ṣafā, et qu''ils étaient près de quarante, hommes et femmes. Avec le Messager d''Allah ﷺ se trouvaient son oncle Ḥamza, Abū Bakr ibn Abī Quḥāfa aṣ-Ṣiddīq et ʿAlī ibn Abī Ṭālib, qu''Allah les agrée, parmi des musulmans qui étaient restés avec le Messager d''Allah ﷺ à La Mecque et n''étaient pas partis pour la terre d''Abyssinie.
+
+
+        Nuʿaym ibn ʿAbd Allāh le rencontra et dit : où vas-tu, ô ʿUmar ? Il dit : je cherche Muḥammad, ce renégat qui a divisé l''affaire de Quraysh, traité ses esprits de sots, dénigré sa religion et insulté ses divinités, pour le tuer. Nuʿaym lui dit : par Allah, ton âme t''a trompé, ô ʿUmar. Crois-tu que les Banū ʿAbd Manāf te laisseraient marcher sur la terre après que tu aurais tué Muḥammad ? Ne reviens-tu pas plutôt vers les gens de ta maison pour redresser leur affaire ? Il dit : lesquels des gens de ma maison ? Il dit : ton beau-frère et cousin Saʿīd ibn Zayd, et ta sœur Fāṭima. Par Allah, ils ont embrassé l''islam et suivi Muḥammad ﷺ dans sa religion. Occupe-toi d''eux.'
+      en: 'Here is its telling. He said: ''Umar''s Islam, as it has reached me, was like this: his sister Fatima bint al-Khattab, wife of Sa''id ibn Zayd ibn ''Amr ibn Nufayl, had embraced Islam, and her husband Sa''id ibn Zayd had embraced it, and they were hiding their Islam from ''Umar. Nu''aym ibn ''Abd Allah an-Nahham, a man of the Banu ''Adi, had also embraced it and was hiding it from his people. Khabbab ibn al-Aratt used to come often to Fatima bint al-Khattab to teach her to recite the Qur''an.
+
+
+        One day ''Umar went out, girt with his sword, seeking the Messenger of Allah ﷺ and a group of his companions. He had been told that they had gathered in a house at as-Safa, and that they were near forty, men and women. With the Messenger of Allah ﷺ were his uncle Hamza, Abu Bakr ibn Abi Quhafa as-Siddiq and ''Ali ibn Abi Talib, may Allah be pleased with them, among men of the Muslims who had stayed with the Messenger of Allah ﷺ in Mecca and had not gone out with those who went to the land of Abyssinia.
+
+
+        Nu''aym ibn ''Abd Allah met him and said: where are you going, O ''Umar? He said: I am seeking Muhammad, this renegade who has divided the affair of Quraysh, called their minds foolish, found fault with their religion and insulted their gods, to kill him. Nu''aym said to him: by Allah, your self has deceived you, O ''Umar. Do you think that the Banu ''Abd Manaf would leave you walking on the earth when you had killed Muhammad? Will you not go back to the people of your own house and set their affair right? He said: which of the people of my house? He said: your brother-in-law and cousin Sa''id ibn Zayd, and your sister Fatima. By Allah, they have embraced Islam and followed Muhammad ﷺ in his religion. See to them.'
+      id: 'Beginilah kisahnya. Ia berkata: Islamnya ''Umar, menurut yang sampai kepadaku, demikian: saudarinya Fathimah binti al-Khaththab, istri Sa''id bin Zaid bin ''Amr bin Nufail, telah masuk Islam, dan suaminya Sa''id bin Zaid telah masuk Islam, dan mereka menyembunyikan Islam mereka dari ''Umar. Nu''aim bin ''Abdullah an-Nahham, seorang dari Bani ''Adi, juga telah masuk Islam dan menyembunyikannya dari kaumnya. Khabbab bin al-Aratt sering datang kepada Fathimah binti al-Khaththab untuk mengajarinya membaca Al-Qur''an.
+
+
+        Suatu hari ''Umar keluar dengan pedang terselempang, mencari Rasulullah ﷺ dan sekelompok sahabatnya. Disebutkan kepadanya bahwa mereka berkumpul di sebuah rumah dekat ash-Shafa, dan bahwa mereka hampir empat puluh orang, lelaki dan perempuan. Bersama Rasulullah ﷺ ada pamannya Hamzah, Abu Bakar bin Abi Quhafah ash-Shiddiq, dan ''Ali bin Abi Thalib, semoga Allah meridai mereka, di antara kaum muslimin yang tinggal bersama Rasulullah ﷺ di Makkah dan tidak ikut berangkat ke negeri Habasyah.
+
+
+        Nu''aim bin ''Abdullah menemuinya dan berkata: hendak ke mana engkau, wahai ''Umar? Ia berkata: aku mencari Muhammad, si murtad yang memecah belah urusan Quraisy, menganggap bodoh akal mereka, mencela agama mereka, dan mencaci tuhan-tuhan mereka, untuk membunuhnya. Nu''aim berkata kepadanya: demi Allah, dirimu telah menipumu, wahai ''Umar. Apakah engkau mengira Bani ''Abdi Manaf akan membiarkanmu berjalan di muka bumi setelah engkau membunuh Muhammad? Tidakkah engkau kembali kepada keluargamu sendiri dan meluruskan urusan mereka? Ia berkata: keluargaku yang mana? Ia berkata: iparmu dan sepupumu Sa''id bin Zaid, dan saudarimu Fathimah. Demi Allah, keduanya telah masuk Islam dan mengikuti Muhammad ﷺ dalam agamanya. Uruslah mereka.'
+  - kind: text
+    folded: false
+    page: 80
+    quran_refs:
+    - 56:79
+    text_ar: 'فرجع عمر عائدا إلى أخته فاطمة وعندها خباب بن الأرت معه صحيفة فيها طه يقريها إياها فلما سمعوا حس عمر تغيب خباب في مخدع لهم - أو في بعض البيت - وأخذت فاطمة بنت الخطاب الصحيفة فجعلتها تحت فخذها وقد سمع عمر حين دنا إلى الباب قراءة خباب عليها: فلما دخل قال ما هذه الهينمة التي سمعت؟ قالا له ما سمعت شيئا. قال بلى والله لقد أخبرت أنكما تابعتما محمدا على دينه وبطش بختنه سعيد بن زيد. فقامت اليه أخته فاطمة بنت الخطاب لتكفه عن زوجها فضربها فشجها، فلما فعل ذلك قالت له أخته وختنه نعم قد أسلمنا وآمنا بالله ورسوله فاصنع ما بدا لك، فلما رأى عمر ما بأخته من الدم ندم على ما صنع وارعوى، وقال لأخته أعطينى هذه الصحيفة التي كنتم تقرءون آنفا انظر ما هذا الّذي جاء به محمدا؟ وكان عمر كاتبا فلما قال ذلك قالت له أخته إنا نخشاك عليها، قال لا تخافي وحلف لها بآلهته ليردنها إذا قرأها اليها، فلما قال ذلك طمعت في إسلامه فقالت يا أخى انك نجس على شركك، وإنه ﴿لا يَمَسُّهُ إِلاَّ الْمُطَهَّرُونَ﴾ فقام عمر فاغتسل فأعطته الصحيفة وفيها طه فقرأها فلما قرأ منها صدرا. قال: ما أحسن هذا الكلام وأكرمه.'
+    text:
+      fr: 'ʿUmar revint donc vers sa sœur Fāṭima. Khabbāb ibn al-Aratt était chez elle, avec un feuillet où se trouvait Ṭā Hā, qu''il lui faisait réciter. Quand ils entendirent le bruit de ʿUmar, Khabbāb se cacha dans une petite pièce, ou quelque part dans la maison. Fāṭima bint al-Khaṭṭāb prit le feuillet et le mit sous sa cuisse. Mais en approchant de la porte, ʿUmar avait entendu Khabbāb le lui réciter. En entrant, il dit : qu''est-ce que ce murmure que j''ai entendu ? Ils lui dirent : tu n''as rien entendu. Il dit : si, par Allah ! On m''a informé que vous avez suivi Muḥammad dans sa religion. Et il se jeta sur son beau-frère Saʿīd ibn Zayd. Sa sœur Fāṭima bint al-Khaṭṭāb se leva pour l''écarter de son époux. Il la frappa et la blessa à la tête.
+
+
+        Quand il eut fait cela, sa sœur et son beau-frère lui dirent : oui, nous avons embrassé l''islam et nous croyons en Allah et en Son messager. Fais ce que bon te semble. Quand ʿUmar vit le sang sur sa sœur, il regretta ce qu''il avait fait et se retint. Il dit à sa sœur : donne-moi ce feuillet que vous récitiez tout à l''heure, que je voie ce qu''a apporté Muḥammad. ʿUmar savait écrire. Sa sœur lui dit : nous craignons pour lui, de ta part. Il dit : n''aie pas peur, et il lui jura par ses divinités qu''il le lui rendrait quand il l''aurait lu. Elle espéra alors qu''il embrasserait l''islam et dit : ô mon frère, tu es impur par ton association, et {Seuls le touchent les purifiés} ʿUmar se leva et se lava. Elle lui donna le feuillet, où se trouvait Ṭā Hā, et il le lut. Quand il en eut lu le début, il dit : que ces paroles sont belles et nobles !'
+      en: 'So ''Umar went back to his sister Fatima. Khabbab ibn al-Aratt was with her, with a sheet on which was Ta Ha, which he was having her recite. When they heard the sound of ''Umar, Khabbab hid in a small room of theirs, or somewhere in the house. Fatima bint al-Khattab took the sheet and put it under her thigh. But when he came near the door, ''Umar had heard Khabbab reciting to her. When he went in, he said: what is this murmuring that I heard? They said to him: you heard nothing. He said: yes I did, by Allah! I have been told that you have followed Muhammad in his religion. And he fell upon his brother-in-law Sa''id ibn Zayd. His sister Fatima bint al-Khattab got up to keep him from her husband. He struck her and wounded her on the head.
+
+
+        When he had done that, his sister and his brother-in-law said to him: yes, we have embraced Islam and we believe in Allah and His messenger. Do as you see fit. When ''Umar saw the blood on his sister, he regretted what he had done and held back. He said to his sister: give me this sheet that you were reciting just now, so that I may see what Muhammad has brought. ''Umar could write. His sister said to him: we fear for it from you. He said: do not be afraid, and he swore to her by his gods that he would give it back to her when he had read it. She then hoped that he would embrace Islam and said: O my brother, you are impure in your idolatry, and {None touches it but the purified} ''Umar got up and washed. She gave him the sheet, on which was Ta Ha, and he read it. When he had read the beginning of it, he said: how beautiful and noble these words are!'
+      id: 'Maka ''Umar kembali kepada saudarinya Fathimah. Khabbab bin al-Aratt ada di rumahnya, membawa lembaran berisi Tha Ha yang ia ajarkan kepadanya. Ketika mereka mendengar suara ''Umar, Khabbab bersembunyi di bilik mereka, atau di suatu tempat dalam rumah. Fathimah binti al-Khaththab mengambil lembaran itu dan meletakkannya di bawah pahanya. Tetapi ketika mendekati pintu, ''Umar telah mendengar bacaan Khabbab kepadanya. Ketika masuk, ia berkata: gumaman apa yang kudengar ini? Keduanya berkata kepadanya: engkau tidak mendengar apa-apa. Ia berkata: benar aku dengar, demi Allah! Aku telah diberi tahu bahwa kalian mengikuti Muhammad dalam agamanya. Dan ia menerkam iparnya Sa''id bin Zaid. Saudarinya Fathimah binti al-Khaththab bangkit untuk menahannya dari suaminya. Ia memukulnya hingga melukai kepalanya.
+
+
+        Setelah ia melakukan itu, saudarinya dan iparnya berkata kepadanya: ya, kami telah masuk Islam dan beriman kepada Allah dan rasul-Nya. Perbuatlah apa yang engkau kehendaki. Ketika ''Umar melihat darah pada saudarinya, ia menyesali perbuatannya dan menahan diri. Ia berkata kepada saudarinya: berikanlah kepadaku lembaran yang kalian baca tadi, agar kulihat apa yang dibawa Muhammad. ''Umar bisa menulis. Saudarinya berkata kepadanya: kami mengkhawatirkan lembaran itu darimu. Ia berkata: jangan takut, dan ia bersumpah kepadanya demi tuhan-tuhannya bahwa ia akan mengembalikannya setelah membacanya. Maka ia berharap ''Umar masuk Islam dan berkata: wahai saudaraku, engkau najis dalam kemusyrikanmu, dan {Tidak menyentuhnya selain orang-orang yang disucikan} ''Umar bangkit lalu mandi. Ia memberinya lembaran itu, yang berisi Tha Ha, dan ia membacanya. Ketika telah membaca permulaannya, ia berkata: alangkah indah dan mulianya perkataan ini!'
+  quiz:
+  - block: 0
+    question:
+      ar: لماذا خرج عمر متوشحا سيفه؟
+      fr: Pourquoi ʿUmar sortit-il avec son épée ?
+      en: Why did 'Umar go out with his sword?
+      id: Mengapa 'Umar keluar dengan pedangnya?
+    options:
+      ar:
+      - ليقتل النبي ﷺ
+      - ليصيد
+      - ليبيع سيفه
+      - ليحرس الكعبة
+      fr:
+      - Pour tuer le Prophète ﷺ
+      - Pour chasser
+      - Pour vendre son épée
+      - Pour garder la Kaʿba
+      en:
+      - To kill the Prophet ﷺ
+      - To hunt
+      - To sell his sword
+      - To guard the Ka'ba
+      id:
+      - Untuk membunuh Nabi ﷺ
+      - Untuk berburu
+      - Untuk menjual pedangnya
+      - Untuk menjaga Ka'bah
+  - block: 1
+    question:
+      ar: أي سورة كانت في الصحيفة؟
+      fr: Quelle sourate était sur le feuillet ?
+      en: Which sura was on the sheet?
+      id: Surah apa yang ada di lembaran itu?
+    options:
+      ar:
+      - طه
+      - يس
+      - الكهف
+      - المدثر
+      fr:
+      - Ṭā Hā
+      - Yā Sīn
+      - La Caverne
+      - Al-Muddaththir
+      en:
+      - Ta Ha
+      - Ya Sin
+      - The Cave
+      - Al-Muddaththir
+      id:
+      - Tha Ha
+      - Ya Sin
+      - Al-Kahfi
+      - Al-Muddatstsir
+  - block: 1
+    question:
+      ar: ماذا فعل عمر قبل أن يأخذ الصحيفة؟
+      fr: Que fit ʿUmar avant de recevoir le feuillet ?
+      en: What did 'Umar do before being given the sheet?
+      id: Apa yang dilakukan 'Umar sebelum menerima lembaran itu?
+    options:
+      ar:
+      - اغتسل
+      - نام
+      - أكل
+      - خرج إلى السوق
+      fr:
+      - Il se lava
+      - Il dormit
+      - Il mangea
+      - Il alla au marché
+      en:
+      - He washed
+      - He slept
+      - He ate
+      - He went to the market
+      id:
+      - Mandi
+      - Tidur
+      - Makan
+      - Pergi ke pasar
+- id: umar.03
+  title:
+    ar: عمر عند الباب
+    fr: ʿUmar à la porte
+    en: '''Umar at the door'
+    id: '''Umar di depan pintu'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 80
+    quran_refs: []
+    text_ar: 'فلما سمع ذلك خباب بن الأرت خرج اليه فقال له: والله يا عمر إني لأرجو أن يكون الله قد خصك بدعوة نبيه ﷺ، فانى سمعته أمس وهو يقول: اللهمّ أيد الإسلام بابي الحكم بن هشام - أو بعمر بن الخطاب - فالله الله يا عمر فقال عند ذلك: فدلني يا خباب على محمد حتى آتيه فأسلم. فقال له خباب: هو في بيت عند الصفا معه نفر من أصحابه، فاخذ عمر سيفه فتوشحه ثم عمد إلى رسول الله ﷺ وأصحابه فضرب عليهم الباب، فلما سمعوا صوته قام رجل من أصحاب رسول الله ﷺ فنظر من خلل الباب فإذا هو بعمر متوشح بالسيف فرجع إلى رسول الله ﷺ وهو فزع فقال: يا رسول الله هذا عمر بن الخطاب متوشحا بالسيف، فقال حمزة فاذن له فان كان جاء يريد خيرا بذلناه وإن كان يريد شرا قتلناه بسيفه. فقال رسول الله ﷺ «ايذن له» فاذن له الرجل ونهض اليه رسول الله ﷺ حتى لقيه في الحجرة فاخذ بحجزته أو بمجمع ردائه ثم جذبه جذبة شديدة فقال ما جاء بك يا ابن الخطاب؟ فو الله ما أرى أن تنتهي حتى ينزل الله بك قارعة، فقال عمر يا رسول الله جئتك لأومن بالله ورسوله وبما جاء من عند الله، قال فكبر رسول الله ﷺ تكبيرة فعرف أهل البيت أن عمر قد أسلم، فتفرق أصحاب رسول الله ﷺ من مكانهم وقد عزوا في أنفسهم حين أسلم عمر مع إسلام حمزة وعلموا أنهما سيمنعان رسول الله ﷺ، وينتصفون بهما من عدوهم قال ابن إسحاق فهذا حديث الرواة من أهل المدينة عن إسلام عمر حين أسلم رضي الله عنه.'
+    text:
+      fr: 'Quand Khabbāb ibn al-Aratt entendit cela, il sortit vers lui et dit : par Allah, ô ʿUmar, j''espère qu''Allah t''a distingué par l''invocation de Son Prophète ﷺ. Je l''ai entendu dire hier : ô Allah, soutiens l''islam par Abū al-Ḥakam ibn Hishām ou par ʿUmar ibn al-Khaṭṭāb. Allah, Allah, ô ʿUmar ! Il dit alors : conduis-moi, ô Khabbāb, vers Muḥammad, que j''aille à lui et que j''embrasse l''islam. Khabbāb lui dit : il est dans une maison près d''aṣ-Ṣafā, avec quelques-uns de ses compagnons.
+
+
+        ʿUmar prit son épée, la mit en bandoulière, puis se dirigea vers le Messager d''Allah ﷺ et ses compagnons et frappa à leur porte. Quand ils entendirent sa voix, un des compagnons du Messager d''Allah ﷺ se leva, regarda par une fente de la porte, et voilà que c''était ʿUmar, l''épée en bandoulière. Il revint effrayé vers le Messager d''Allah ﷺ et dit : ô Messager d''Allah, c''est ʿUmar ibn al-Khaṭṭāb, l''épée en bandoulière. Ḥamza dit : laisse-le entrer. S''il vient pour un bien, nous le lui accorderons, et s''il veut du mal, nous le tuerons avec son épée. Le Messager d''Allah ﷺ dit : « Laisse-le entrer. » L''homme le laissa entrer.
+
+
+        Le Messager d''Allah ﷺ se leva vers lui et le rencontra dans la pièce. Il le saisit par la ceinture, ou par le haut de son manteau, le tira avec force et dit : qu''est-ce qui t''amène, ô fils d''al-Khaṭṭāb ? Par Allah, je ne crois pas que tu cesseras avant qu''Allah ne fasse descendre sur toi une calamité. ʿUmar dit : ô Messager d''Allah, je viens à toi pour croire en Allah, en Son messager et en ce qui est venu d''Allah. Le Messager d''Allah ﷺ dit un takbīr, et les gens de la maison surent que ʿUmar avait embrassé l''islam. Les compagnons du Messager d''Allah ﷺ se dispersèrent, se sentant plus forts, maintenant que ʿUmar avait embrassé l''islam après Ḥamza. Ils savaient que tous deux protégeraient le Messager d''Allah ﷺ et que, par eux, ils obtiendraient justice de leur ennemi. Ibn Isḥāq dit : voilà le récit des transmetteurs de Médine sur l''islam de ʿUmar, qu''Allah l''agrée.'
+      en: 'When Khabbab ibn al-Aratt heard that, he came out to him and said: by Allah, O ''Umar, I hope that Allah has singled you out by the prayer of His Prophet ﷺ. I heard him yesterday saying: O Allah, support Islam by Abu al-Hakam ibn Hisham or by ''Umar ibn al-Khattab. Allah, Allah, O ''Umar! He then said: lead me, O Khabbab, to Muhammad, so that I may go to him and embrace Islam. Khabbab said to him: he is in a house at as-Safa, with some of his companions.
+
+
+        ''Umar took his sword, girt himself with it, then made for the Messenger of Allah ﷺ and his companions and knocked at their door. When they heard his voice, one of the companions of the Messenger of Allah ﷺ got up and looked through a gap in the door, and there was ''Umar girt with the sword. He went back to the Messenger of Allah ﷺ in alarm and said: O Messenger of Allah, this is ''Umar ibn al-Khattab, girt with the sword. Hamza said: let him in. If he has come wanting good, we will grant it to him, and if he wants evil, we will kill him with his own sword. The Messenger of Allah ﷺ said: "Let him in." The man let him in.
+
+
+        The Messenger of Allah ﷺ rose towards him and met him in the room. He took him by the waistband, or by the gathering of his cloak, pulled him hard and said: what brings you, O son of al-Khattab? By Allah, I do not think you will stop until Allah sends down a calamity on you. ''Umar said: O Messenger of Allah, I have come to you to believe in Allah, in His messenger and in what has come from Allah. The Messenger of Allah ﷺ said a takbir, and the people of the house knew that ''Umar had embraced Islam. The companions of the Messenger of Allah ﷺ dispersed from where they were, feeling mighty in themselves, now that ''Umar had embraced Islam along with the Islam of Hamza. They knew that the two would protect the Messenger of Allah ﷺ and that by them they would get justice from their enemy. Ibn Ishaq said: this is the account of the transmitters of Medina about the Islam of ''Umar, may Allah be pleased with him.'
+      id: 'Ketika Khabbab bin al-Aratt mendengar itu, ia keluar menemuinya dan berkata: demi Allah, wahai ''Umar, aku berharap Allah telah mengkhususkanmu dengan doa Nabi-Nya ﷺ. Aku mendengarnya kemarin berdoa: ya Allah, kuatkanlah Islam dengan Abu al-Hakam bin Hisyam atau dengan ''Umar bin al-Khaththab. Allah, Allah, wahai ''Umar! Maka ia berkata: tunjukkanlah aku, wahai Khabbab, kepada Muhammad, agar aku mendatanginya dan masuk Islam. Khabbab berkata kepadanya: ia di sebuah rumah dekat ash-Shafa bersama beberapa sahabatnya.
+
+
+        ''Umar mengambil pedangnya, menyelempangkannya, lalu menuju Rasulullah ﷺ dan para sahabatnya dan mengetuk pintu mereka. Ketika mereka mendengar suaranya, seorang sahabat Rasulullah ﷺ bangkit dan melihat dari celah pintu, ternyata ''Umar dengan pedang terselempang. Ia kembali kepada Rasulullah ﷺ dengan ketakutan dan berkata: wahai Rasulullah, ini ''Umar bin al-Khaththab dengan pedang terselempang. Hamzah berkata: izinkanlah ia masuk. Jika ia datang menginginkan kebaikan, kita berikan kepadanya, dan jika ia menginginkan keburukan, kita bunuh ia dengan pedangnya. Rasulullah ﷺ bersabda: "Izinkanlah ia." Orang itu pun mengizinkannya.
+
+
+        Rasulullah ﷺ bangkit menyambutnya hingga menemuinya di ruangan itu. Beliau memegang ikat pinggangnya, atau pertemuan mantelnya, menariknya dengan keras, dan berkata: apa yang membawamu, wahai putra al-Khaththab? Demi Allah, kukira engkau tidak akan berhenti hingga Allah menurunkan bencana kepadamu. ''Umar berkata: wahai Rasulullah, aku datang kepadamu untuk beriman kepada Allah, kepada rasul-Nya, dan kepada apa yang datang dari sisi Allah. Rasulullah ﷺ bertakbir, dan penghuni rumah pun tahu bahwa ''Umar telah masuk Islam. Para sahabat Rasulullah ﷺ berpencar dari tempat mereka dengan merasa kuat, karena ''Umar masuk Islam menyusul Islamnya Hamzah. Mereka tahu bahwa keduanya akan melindungi Rasulullah ﷺ dan bahwa dengan keduanya mereka akan memperoleh keadilan dari musuh mereka. Ibnu Ishaq berkata: inilah riwayat para perawi Madinah tentang Islamnya ''Umar, semoga Allah meridainya.'
+  quiz:
+  - block: 0
+    question:
+      ar: بمن دعا النبي ﷺ أن يؤيد الإسلام؟
+      fr: Par qui le Prophète ﷺ demanda-t-il que l'islam soit soutenu ?
+      en: By whom did the Prophet ﷺ pray that Islam be supported?
+      id: Dengan siapa Nabi ﷺ berdoa agar Islam dikuatkan?
+    options:
+      ar:
+      - بأبي الحكم بن هشام أو بعمر
+      - بأبي لهب أو أبي سفيان
+      - بالوليد أو عتبة
+      - بالنجاشي
+      fr:
+      - Abū al-Ḥakam ibn Hishām ou ʿUmar
+      - Abū Lahab ou Abū Sufyān
+      - Al-Walīd ou ʿUtba
+      - Le Négus
+      en:
+      - Abu al-Hakam ibn Hisham or 'Umar
+      - Abu Lahab or Abu Sufyan
+      - Al-Walid or 'Utba
+      - The Negus
+      id:
+      - Abu al-Hakam bin Hisyam atau 'Umar
+      - Abu Lahab atau Abu Sufyan
+      - Al-Walid atau 'Utbah
+      - Najasyi
+  - block: 0
+    question:
+      ar: 'من قال: ائذن له، فإن أراد شرا قتلناه بسيفه؟'
+      fr: 'Qui dit : s''il veut du mal, nous le tuerons avec son épée ?'
+      en: 'Who said: if he wants evil, we will kill him with his own sword?'
+      id: 'Siapa yang berkata: jika ia menginginkan keburukan, kita bunuh ia dengan pedangnya?'
+    options:
+      ar:
+      - حمزة
+      - أبو بكر
+      - علي
+      - خباب
+      fr:
+      - Ḥamza
+      - Abū Bakr
+      - ʿAlī
+      - Khabbāb
+      en:
+      - Hamza
+      - Abu Bakr
+      - '''Ali'
+      - Khabbab
+      id:
+      - Hamzah
+      - Abu Bakar
+      - '''Ali'
+      - Khabbab
+  - block: 0
+    question:
+      ar: كيف عرف أهل البيت أن عمر أسلم؟
+      fr: Comment les gens de la maison surent-ils que ʿUmar avait embrassé l'islam ?
+      en: How did the people of the house know that 'Umar had embraced Islam?
+      id: Bagaimana penghuni rumah tahu bahwa 'Umar masuk Islam?
+    options:
+      ar:
+      - كبر النبي ﷺ
+      - رمى عمر سيفه
+      - بكى حمزة
+      - أذن بلال
+      fr:
+      - Le Prophète ﷺ dit un takbīr
+      - ʿUmar jeta son épée
+      - Ḥamza pleura
+      - Bilāl fit l'appel
+      en:
+      - The Prophet ﷺ said a takbir
+      - '''Umar threw down his sword'
+      - Hamza wept
+      - Bilal gave the call
+      id:
+      - Nabi ﷺ bertakbir
+      - '''Umar melempar pedangnya'
+      - Hamzah menangis
+      - Bilal berazan
+- id: umar.04
+  title:
+    ar: عمر تحت ثياب الكعبة
+    fr: La nuit près de la Kaʿba
+    en: The night at the Ka'ba
+    id: Malam di dekat Ka'bah
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 81
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: وحدثنى عبد الله بن أبى نجيح المكيّ عن أصحابه عطاء ومجاهد وعمن روى ذلك: أن إسلام عمر فيما تحدثوا به عنه أنه كان يقول كنت للإسلام مباعدا وكنت صاحب خمر في الجاهلية أحبها وأشربها، وكان لنا مجلس يجتمع فيه رجال من قريش بالحزورة فخرجت ليلة أريد جلسائي أولئك فلم أجد فيه منهم أحدا فقلت لو أنى جئت فلانا الخمار لعلى أجد عنده خمرا فاشرب منها، فخرجت فجئته فلم أجده قال فقلت لو انى جئت الكعبة فطفت سبعا أو سبعين، قال فجئت المسجد فإذا رسول الله ﷺ قائم يصلى، وكان إذا صلّى استقبل الشام وجعل الكعبة بينه وبين الشام وكان مصلاه بين الركنين الأسود واليماني، قال فقلت حين رأيته والله لو انى استمعت لمحمد الليلة حتى اسمع ما يقول فقلت لئن دنوت منه لاستمع منه لاروعنه. فجئت من قبل الحجر فدخلت تحت ثيابها فجعلت أمشى رويدا ورسول الله ﷺ قائم يصلى يقرأ القرآن، حتى قمت في قبلته مستقبله ما بيني وبينه إلا ثياب الكعبة. قال: فلما سمعت القرآن رق له قلبي وبكيت ودخلني الإسلام،'
+    text:
+      fr: 'Ibn Isḥāq dit : ʿAbd Allāh ibn Abī Najīḥ al-Makkī m''a rapporté, de ses compagnons ʿAṭāʾ et Mujāhid et d''autres qui l''ont transmis, que ʿUmar, d''après ce qu''on racontait de lui, disait de son islam : j''étais éloigné de l''islam. J''aimais le vin au temps de l''ignorance, et j''en buvais. Nous avions un lieu où des hommes de Quraysh se réunissaient, à al-Ḥazwara. Je sortis une nuit chercher ces compagnons et n''y trouvai aucun d''eux. Je me dis : si j''allais chez untel, le marchand de vin, peut-être trouverais-je chez lui du vin à boire. J''y allai et ne le trouvai pas. Je me dis : si j''allais à la Kaʿba en faire sept fois le tour, ou soixante-dix fois.
+
+
+        Je vins à la Mosquée, et voilà que le Messager d''Allah ﷺ s''y tenait debout en prière. Quand il priait, il se tournait vers le Shām et mettait la Kaʿba entre lui et le Shām. Le lieu où il priait était entre les deux angles, celui de la Pierre noire et l''angle yéménite. En le voyant, je me dis : par Allah, si j''écoutais Muḥammad cette nuit, pour entendre ce qu''il dit ? Puis je me dis : si je m''approche de lui pour l''écouter, je l''effraierai. Je vins donc du côté du Ḥijr, j''entrai sous les étoffes de la Kaʿba et me mis à marcher doucement, tandis que le Messager d''Allah ﷺ, debout en prière, récitait le Coran. Je me tins enfin devant lui, face à lui : il n''y avait entre lui et moi que les étoffes de la Kaʿba. Quand j''entendis le Coran, mon cœur s''attendrit, je pleurai, et l''islam entra en moi.'
+      en: 'Ibn Ishaq said: ''Abd Allah ibn Abi Najih al-Makki told me, from his companions ''Ata'' and Mujahid and others who transmitted it, that ''Umar, by what was told of him, used to say about his Islam: I was far from Islam. I was a man of wine in the time of ignorance, I loved it and drank it. We had a gathering place where men of Quraysh met, at al-Hazwara. I went out one night seeking those companions of mine and found none of them there. I said to myself: if I went to so-and-so, the wine seller, perhaps I would find wine with him to drink. I went to him and did not find him. I said to myself: if I went to the Ka''ba and went round it seven times, or seventy.
+
+
+        I came to the Mosque, and there was the Messenger of Allah ﷺ standing in prayer. When he prayed, he faced Sham and put the Ka''ba between himself and Sham. His place of prayer was between the two corners, that of the Black Stone and the Yemeni one. When I saw him I said to myself: by Allah, what if I listened to Muhammad tonight, to hear what he says? Then I said: if I come near him to listen to him, I will startle him. So I came from the side of the Hijr, went under the cloths of the Ka''ba and began to walk softly, while the Messenger of Allah ﷺ stood in prayer reciting the Qur''an, until I stood before him, facing him, with nothing between me and him but the cloths of the Ka''ba. When I heard the Qur''an, my heart softened to it, I wept, and Islam entered into me.'
+      id: 'Ibnu Ishaq berkata: ''Abdullah bin Abi Najih al-Makki menceritakan kepadaku, dari kawan-kawannya ''Atha'' dan Mujahid serta orang yang meriwayatkannya, bahwa ''Umar, menurut yang diceritakan darinya, berkata tentang Islamnya: aku dahulu jauh dari Islam. Aku pecinta khamar pada masa jahiliah, aku menyukainya dan meminumnya. Kami punya tempat berkumpul orang-orang Quraisy di al-Hazwarah. Suatu malam aku keluar mencari kawan-kawan dudukku itu dan tidak menemukan seorang pun dari mereka. Aku berkata: seandainya aku mendatangi si fulan, penjual khamar, mungkin kudapati khamar padanya untuk kuminum. Aku pergi mendatanginya dan tidak menemukannya. Aku berkata: seandainya aku mendatangi Ka''bah lalu bertawaf tujuh kali atau tujuh puluh kali.
+
+
+        Aku datang ke Masjid, ternyata Rasulullah ﷺ sedang berdiri salat. Jika salat, beliau menghadap ke Syam dan menjadikan Ka''bah di antara dirinya dan Syam. Tempat salatnya di antara dua sudut, sudut Hajar Aswad dan sudut Yamani. Ketika melihatnya aku berkata: demi Allah, bagaimana jika malam ini aku mendengarkan Muhammad, agar kudengar apa yang ia katakan? Lalu aku berkata: jika aku mendekatinya untuk mendengarkannya, aku akan mengejutkannya. Maka aku datang dari arah Hijir, masuk ke bawah kain-kain Ka''bah, dan berjalan pelan-pelan, sedang Rasulullah ﷺ berdiri salat membaca Al-Qur''an, hingga aku berdiri di arah kiblatnya, menghadapnya, dan tidak ada di antara aku dan beliau selain kain Ka''bah. Ketika aku mendengar Al-Qur''an, hatiku luluh karenanya, aku menangis, dan Islam masuk ke dalam diriku.'
+  - kind: text
+    folded: false
+    page: 81
+    quran_refs: []
+    text_ar: 'فلم أزل في مكاني قائما حتى قضى رسول الله ﷺ صلاته ثم انصرف وكان إذا انصرف خرج على دار ابن أبى حسين - وكان مسكنه في الدار الرقطاء التي كانت بيده معاوية -. قال عمر: فتبعته حتى إذا دخل بين دار عباس ودار ابن أزهر أدركته، فلما سمع حسي عرفني فظن أنى انما اتبعته لاوذيه، فنهمنى [حاشية: النهم: الزجر والنهيم زجر الأسد. حكاه السهيليّ.] ثم قال ما جاء بك يا ابن الخطاب هذه الساعة؟ قال قلت جئت لأومن بالله وبرسوله وبما جاء من عند الله. قال فحمد الله رسول الله ﷺ ثم قال: «قد هداك الله يا عمر» ثم مسح صدري ودعا لي بالثبات ثم انصرفت ودخل رسول الله ﷺ بيته. قال ابن إسحاق فالله أعلم أي ذلك كان. قلت: وقد استقصيت كيفية إسلام عمر رضي الله عنه وما ورد في ذلك من الأحاديث والآثار مطولا في أول سيرته التي أفردتها على حدة ولله الحمد والمنة.'
+    text:
+      fr: 'Je restai debout à ma place jusqu''à ce que le Messager d''Allah ﷺ achève sa prière, puis s''en aille. En s''en allant, il passait par la maison d''Ibn Abī Ḥusayn, et il habitait la maison bigarrée, qui fut ensuite aux mains de Muʿāwiya. ʿUmar dit : je le suivis, et quand il fut entre la maison de ʿAbbās et la maison d''Ibn Azhar, je le rejoignis. Entendant mon bruit, il me reconnut et pensa que je ne l''avais suivi que pour lui faire du mal. Il me rabroua [note de l''édition : an-nahm : rabrouer, et an-nahīm : gronder comme pour chasser le lion. Rapporté par as-Suhaylī], puis dit : qu''est-ce qui t''amène à cette heure, ô fils d''al-Khaṭṭāb ? Je dis : je viens pour croire en Allah, en Son messager et en ce qui est venu d''Allah. Le Messager d''Allah ﷺ loua Allah, puis dit : « Allah t''a guidé, ô ʿUmar. » Puis il passa la main sur ma poitrine et invoqua pour moi la fermeté. Je m''en allai, et le Messager d''Allah ﷺ entra dans sa maison.
+
+
+        Ibn Isḥāq dit : Allah sait mieux lequel des deux récits eut lieu. Je dis : j''ai exposé en détail comment ʿUmar, qu''Allah l''agrée, embrassa l''islam, avec les hadiths et les récits rapportés à ce sujet, au début de sa biographie, à laquelle j''ai consacré un ouvrage à part. À Allah la louange et la grâce.'
+      en: 'I stayed standing in my place until the Messenger of Allah ﷺ finished his prayer and then went away. When he went away, he would go out by the house of Ibn Abi Husayn, and his dwelling was in the speckled house, which was later in the hands of Mu''awiya. ''Umar said: I followed him, and when he came between the house of ''Abbas and the house of Ibn Azhar, I caught up with him. When he heard my sound, he knew me and thought that I had followed him only to harm him. He rebuked me [note from the edition: an-nahm: rebuking, and an-nahim is scolding the lion. Reported by as-Suhayli], then said: what brings you at this hour, O son of al-Khattab? I said: I have come to believe in Allah, in His messenger and in what has come from Allah. The Messenger of Allah ﷺ praised Allah, then said: "Allah has guided you, O ''Umar." Then he passed his hand over my chest and prayed for firmness for me. Then I went away, and the Messenger of Allah ﷺ entered his house.
+
+
+        Ibn Ishaq said: Allah knows best which of these it was. I say: I have set out in full how ''Umar, may Allah be pleased with him, embraced Islam, with the hadiths and reports that have come about it, at length at the beginning of his biography, to which I have devoted a separate work. To Allah belong praise and grace.'
+      id: 'Aku tetap berdiri di tempatku hingga Rasulullah ﷺ menyelesaikan salatnya, kemudian pergi. Jika pergi, beliau keluar melewati rumah Ibnu Abi Husain, dan tempat tinggalnya di rumah belang yang kemudian berada di tangan Mu''awiyah. ''Umar berkata: aku mengikutinya, hingga ketika beliau berada di antara rumah ''Abbas dan rumah Ibnu Azhar, aku menyusulnya. Ketika mendengar suaraku, beliau mengenaliku dan mengira aku mengikutinya hanya untuk menyakitinya. Beliau menghardikku [catatan edisi: an-nahm: menghardik, dan an-nahim: menghardik singa. Dinukil oleh as-Suhaili], lalu berkata: apa yang membawamu pada saat ini, wahai putra al-Khaththab? Aku berkata: aku datang untuk beriman kepada Allah, kepada rasul-Nya, dan kepada apa yang datang dari sisi Allah. Rasulullah ﷺ memuji Allah, kemudian bersabda: "Allah telah memberimu petunjuk, wahai ''Umar." Kemudian beliau mengusap dadaku dan mendoakan keteguhan bagiku. Lalu aku pergi, dan Rasulullah ﷺ masuk ke rumahnya.
+
+
+        Ibnu Ishaq berkata: Allah lebih mengetahui mana yang terjadi. Aku berkata: aku telah menguraikan bagaimana ''Umar, semoga Allah meridainya, masuk Islam, dengan hadis-hadis dan riwayat yang datang tentang itu, secara panjang lebar pada awal biografinya yang kususun tersendiri. Segala puji dan karunia milik Allah.'
+  quiz:
+  - block: 0
+    question:
+      ar: أين اختبأ عمر ليستمع؟
+      fr: Où ʿUmar se cacha-t-il pour écouter ?
+      en: Where did 'Umar hide to listen?
+      id: Di mana 'Umar bersembunyi untuk mendengarkan?
+    options:
+      ar:
+      - تحت ثياب الكعبة
+      - خلف شجرة
+      - في بئر زمزم
+      - على سطح دار
+      fr:
+      - Sous les étoffes de la Kaʿba
+      - Derrière un arbre
+      - Dans le puits de Zamzam
+      - Sur le toit d'une maison
+      en:
+      - Under the cloths of the Ka'ba
+      - Behind a tree
+      - In the well of Zamzam
+      - On the roof of a house
+      id:
+      - Di bawah kain Ka'bah
+      - Di balik pohon
+      - Di sumur Zamzam
+      - Di atap rumah
+  - block: 0
+    question:
+      ar: ماذا فعل عمر حين سمع القرآن؟
+      fr: Que fit ʿUmar en entendant le Coran ?
+      en: What did 'Umar do on hearing the Qur'an?
+      id: Apa yang dilakukan 'Umar ketika mendengar Al-Qur'an?
+    options:
+      ar:
+      - رق قلبه وبكى
+      - ضحك
+      - هرب
+      - صاح
+      fr:
+      - Son cœur s'attendrit et il pleura
+      - Il rit
+      - Il s'enfuit
+      - Il cria
+      en:
+      - His heart softened and he wept
+      - He laughed
+      - He fled
+      - He shouted
+      id:
+      - Hatinya luluh dan ia menangis
+      - Tertawa
+      - Lari
+      - Berteriak
+  - block: 1
+    question:
+      ar: بم دعا له النبي ﷺ؟
+      fr: Que demanda pour lui le Prophète ﷺ ?
+      en: What did the Prophet ﷺ pray for him?
+      id: Apa yang didoakan Nabi ﷺ untuknya?
+    options:
+      ar:
+      - الثبات
+      - المال
+      - طول العمر
+      - الملك
+      fr:
+      - La fermeté
+      - Des biens
+      - Une longue vie
+      - La royauté
+      en:
+      - Firmness
+      - Wealth
+      - Long life
+      - Kingship
+      id:
+      - Keteguhan
+      - Harta
+      - Umur panjang
+      - Kerajaan
+- id: umar.05
+  title:
+    ar: إعلان إسلام عمر
+    fr: L'annonce à toute La Mecque
+    en: The news told to all Mecca
+    id: Diumumkan ke seluruh Makkah
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 81
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق وحدثني نافع مولى ابن عمر عن ابن عمر. قال: لما أسلم عمر قال: أي قريش انقل للحديث؟ فقيل له جميل بن معمر الجمحيّ فغدا عليه، قال عبد الله وغدوت أتبع أثره وانظر ما يفعل - وأنا غلام أعقل كلما رأيت - حتى جاءه فقال له: أعلمت يا جميل انى أسلمت ودخلت في دين محمد ﷺ؟ قال فو الله ما راجعه حتى قام يجر رداءه واتبعه عمر واتبعته أنا حتى قام على باب المسجد صرخ بأعلى صوته يا معشر قريش - وهم في أنديتهم حول الكعبة - ألا إن ابن الخطاب قد صبا. قال يقول عمر من خلفه كذب ولكنى قد أسلمت وشهدت أن لا إله إلا الله وان محمدا رسول الله وثاروا اليه فما برح يقاتلهم ويقاتلونه حتى قامت الشمس على رءوسهم. قال وطلح [حاشية: وطلح: أي أعيى كذا في النهاية في تفسيره هذا الخبر.] فقعد وقاموا على رأسه وهو يقول: افعلوا ما بدا لكم فاحلف بالله ان لو قد كنا ثلاثمائة رجل لقد تركناها لكم أو تركتموها لنا. قال فبينما هم على ذلك إذ أقبل شيخ من قريش عليه حلة حبرة وقميص موشى حتى وقف عليهم فقال ما شأنكم؟ فقالوا صبأ عمر، قال فمه؟ رجل اختار لنفسه امرا فماذا تريدون؟ أترون بنى عدي يسلمون لكم صاحبهم هكذا؟ خلوا عن الرجل. قال فو الله لكأنما كانوا ثوبا كشط عنه. قال فقلت لأبى بعد أن هاجر الى المدينة: يا أبة من الرجل الّذي زجر القوم عنك بمكة يوم أسلمت وهم يقاتلونك؟ قال: ذاك أي بنى العاص بن وائل السهمي، وهذا اسناد جيد قوى،'
+    text:
+      fr: 'Ibn Isḥāq dit : Nāfiʿ, l''affranchi d''Ibn ʿUmar, m''a rapporté qu''Ibn ʿUmar dit : quand ʿUmar embrassa l''islam, il dit : lequel de Quraysh transmet le mieux les nouvelles ? On lui dit : Jamīl ibn Maʿmar al-Jumaḥī. Il alla chez lui au matin. ʿAbd Allāh dit : j''allai sur ses traces pour voir ce qu''il ferait. J''étais un garçon qui comprenait tout ce qu''il voyait. Il vint à lui et dit : sais-tu, ô Jamīl, que j''ai embrassé l''islam et que je suis entré dans la religion de Muḥammad ﷺ ? Par Allah, il ne lui répliqua pas : il se leva en traînant son manteau. ʿUmar le suivit, et je suivis ʿUmar. Arrivé à la porte de la Mosquée, il cria de toute sa voix : ô assemblée de Quraysh, et ils étaient à leurs assemblées autour de la Kaʿba, le fils d''al-Khaṭṭāb a renié !
+
+
+        ʿUmar disait derrière lui : il ment. J''ai embrassé l''islam, et j''ai attesté qu''il n''est de divinité qu''Allah et que Muḥammad est le Messager d''Allah. Ils se jetèrent sur lui. Il ne cessa de les combattre et ils ne cessèrent de le combattre, jusqu''à ce que le soleil fût au-dessus de leurs têtes. Épuisé [note de l''édition : ṭaluḥa, c''est-à-dire : il se fatigua, ainsi dans an-Nihāya à l''explication de ce récit], il s''assit. Ils se tinrent au-dessus de lui, et il disait : faites ce que bon vous semble. Je jure par Allah que, si nous étions trois cents hommes, nous vous l''aurions laissée, ou vous nous l''auriez laissée.
+
+
+        Ils en étaient là quand arriva un vieillard de Quraysh, vêtu d''un habit rayé du Yémen et d''une chemise brodée. Il s''arrêta devant eux et dit : qu''avez-vous ? Ils dirent : ʿUmar a renié. Il dit : et alors ? Un homme a choisi une chose pour lui-même. Que voulez-vous donc ? Croyez-vous que les Banū ʿAdī vous livreront ainsi leur compagnon ? Laissez cet homme. Par Allah, ce fut comme un vêtement qu''on lui aurait ôté.
+
+
+        Je dis à mon père, après qu''il eut émigré à Médine : ô mon père, qui est l''homme qui chassa les gens loin de toi à La Mecque, le jour où tu embrassas l''islam, alors qu''ils te combattaient ? Il dit : celui-là, mon fils, c''était al-ʿĀṣ ibn Wāʾil as-Sahmī. C''est une bonne et forte chaîne.'
+      en: 'Ibn Ishaq said: Nafi'', the freedman of Ibn ''Umar, told me that Ibn ''Umar said: when ''Umar embraced Islam, he said: who of Quraysh is best at passing on news? He was told: Jamil ibn Ma''mar al-Jumahi. He went to him in the morning. ''Abd Allah said: I went following his track to see what he would do. I was a boy who understood all that he saw. He came to him and said: do you know, O Jamil, that I have embraced Islam and entered the religion of Muhammad ﷺ? By Allah, he made him no reply but got up dragging his cloak. ''Umar followed him, and I followed ''Umar. When he stood at the door of the Mosque, he shouted at the top of his voice: O company of Quraysh, and they were in their gatherings around the Ka''ba, the son of al-Khattab has turned renegade!
+
+
+        ''Umar was saying behind him: he lies. I have embraced Islam and have borne witness that there is no god but Allah and that Muhammad is the Messenger of Allah. They leapt upon him. He did not cease fighting them and they fighting him until the sun stood above their heads. Worn out [note from the edition: taluha, that is, he grew tired, so in an-Nihaya in the explanation of this report], he sat down. They stood over him, and he was saying: do as you see fit. I swear by Allah, if we were three hundred men, we would have left it to you, or you would have left it to us.
+
+
+        They were at that when an old man of Quraysh came up, wearing a striped Yemeni robe and an embroidered shirt. He stopped by them and said: what is the matter with you? They said: ''Umar has turned renegade. He said: so what? A man has chosen a thing for himself. What is it you want? Do you think that the Banu ''Adi will hand their companion over to you like this? Leave the man alone. By Allah, it was as if they were a garment stripped off him.
+
+
+        I said to my father after he had emigrated to Medina: O my father, who was the man who drove the people away from you in Mecca, the day you embraced Islam, when they were fighting you? He said: that one, my son, was al-''As ibn Wa''il as-Sahmi. This is a good, strong chain.'
+      id: 'Ibnu Ishaq berkata: Nafi'', maula Ibnu ''Umar, menceritakan kepadaku bahwa Ibnu ''Umar berkata: ketika ''Umar masuk Islam, ia berkata: siapa di antara Quraisy yang paling pandai menyebarkan berita? Dikatakan kepadanya: Jamil bin Ma''mar al-Jumahi. Ia mendatanginya pagi-pagi. ''Abdullah berkata: aku pergi mengikuti jejaknya untuk melihat apa yang akan ia lakukan. Aku anak yang sudah mengerti segala yang kulihat. Ia mendatanginya dan berkata: tahukah engkau, wahai Jamil, bahwa aku telah masuk Islam dan masuk ke dalam agama Muhammad ﷺ? Demi Allah, ia tidak menjawabnya, langsung bangkit menyeret mantelnya. ''Umar mengikutinya, dan aku mengikuti ''Umar. Ketika berdiri di pintu Masjid, ia berteriak sekeras-kerasnya: wahai kaum Quraisy, dan mereka sedang di majelis-majelis mereka di sekitar Ka''bah, putra al-Khaththab telah murtad!
+
+
+        ''Umar berkata di belakangnya: ia dusta. Aku telah masuk Islam dan bersaksi bahwa tiada tuhan selain Allah dan bahwa Muhammad Rasulullah. Mereka menerkamnya. Ia terus melawan mereka dan mereka melawannya hingga matahari tegak di atas kepala mereka. Karena letih [catatan edisi: thaluha, yaitu kelelahan, demikian dalam an-Nihayah ketika menjelaskan riwayat ini], ia duduk. Mereka berdiri di atasnya, dan ia berkata: perbuatlah apa yang kalian kehendaki. Aku bersumpah demi Allah, seandainya kami tiga ratus orang, kami tinggalkan ini untuk kalian, atau kalian tinggalkan ini untuk kami.
+
+
+        Ketika mereka dalam keadaan itu, datang seorang tua Quraisy yang memakai jubah bergaris dari Yaman dan baju berhias, hingga berhenti di dekat mereka dan berkata: ada apa dengan kalian? Mereka berkata: ''Umar telah murtad. Ia berkata: lalu mengapa? Seseorang memilih sesuatu untuk dirinya. Apa yang kalian mau? Apakah kalian mengira Bani ''Adi akan menyerahkan orang mereka kepada kalian begitu saja? Biarkanlah orang itu. Demi Allah, mereka seakan-akan pakaian yang ditanggalkan darinya.
+
+
+        Aku berkata kepada ayahku sesudah ia berhijrah ke Madinah: wahai ayahku, siapa orang yang menghalau kaum itu darimu di Makkah pada hari engkau masuk Islam, ketika mereka melawanmu? Ia berkata: dia itu, wahai anakku, al-''Ash bin Wa''il as-Sahmi. Ini sanad yang baik dan kuat.'
+  - kind: chain
+    folded: true
+    page: 82
+    quran_refs: []
+    text_ar: وهو يدل على تأخر إسلام عمر لأن ابن عمر عرض يوم أحد وهو ابن أربع عشرة سنة وكانت أحد في سنة ثلاث من الهجرة وقد كان مميزا يوم أسلم أبوه، فيكون إسلامه قبل الهجرة بنحو من أربع سنين، وذلك بعد البعثة بنحو تسع سنين والله أعلم.
+    text:
+      fr: Cela indique que ʿUmar embrassa l'islam tardivement, car Ibn ʿUmar fut présenté le jour d'Uḥud alors qu'il avait quatorze ans, et Uḥud eut lieu en l'an trois de l'hégire. Or il avait l'âge de discernement le jour où son père embrassa l'islam. Son islam serait donc d'environ quatre ans avant l'hégire, soit environ neuf ans après l'envoi du Prophète, et Allah sait mieux.
+      en: It indicates that 'Umar embraced Islam late, for Ibn 'Umar was presented on the day of Uhud when he was fourteen years old, and Uhud was in the third year of the hijra. Yet he was of the age of discernment on the day his father embraced Islam. His Islam would thus be about four years before the hijra, that is, about nine years after the sending of the Prophet, and Allah knows best.
+      id: Ini menunjukkan bahwa Islamnya 'Umar terjadi belakangan, karena Ibnu 'Umar diperiksa pada hari Uhud ketika berumur empat belas tahun, dan Uhud terjadi pada tahun ketiga hijrah. Padahal ia sudah mumayiz pada hari ayahnya masuk Islam. Maka Islamnya sekitar empat tahun sebelum hijrah, yaitu sekitar sembilan tahun sesudah pengutusan Nabi, dan Allah lebih mengetahui.
+  quiz:
+  - block: 0
+    question:
+      ar: لماذا اختار عمر جميل بن معمر؟
+      fr: Pourquoi ʿUmar choisit-il Jamīl ibn Maʿmar ?
+      en: Why did 'Umar choose Jamil ibn Ma'mar?
+      id: Mengapa 'Umar memilih Jamil bin Ma'mar?
+    options:
+      ar:
+      - لأنه أنقل قريش للحديث
+      - لأنه أخوه
+      - لأنه مسلم
+      - لأنه غني
+      fr:
+      - C'est lui qui transmettait le mieux les nouvelles
+      - C'était son frère
+      - Il était musulman
+      - Il était riche
+      en:
+      - He was the best at passing on news
+      - He was his brother
+      - He was a Muslim
+      - He was rich
+      id:
+      - Ia paling pandai menyebarkan berita
+      - Ia saudaranya
+      - Ia muslim
+      - Ia kaya
+  - block: 0
+    question:
+      ar: من روى هذا الخبر وكان غلاما؟
+      fr: Quel garçon assista à la scène et la raconta ?
+      en: Which boy saw the scene and told of it?
+      id: Anak siapa yang menyaksikan dan menceritakannya?
+    options:
+      ar:
+      - عبد الله بن عمر
+      - أنس بن مالك
+      - علي
+      - عبد الله بن جعفر
+      fr:
+      - ʿAbd Allāh ibn ʿUmar
+      - Anas ibn Mālik
+      - ʿAlī
+      - ʿAbd Allāh ibn Jaʿfar
+      en:
+      - '''Abd Allah ibn ''Umar'
+      - Anas ibn Malik
+      - '''Ali'
+      - '''Abd Allah ibn Ja''far'
+      id:
+      - '''Abdullah bin ''Umar'
+      - Anas bin Malik
+      - '''Ali'
+      - '''Abdullah bin Ja''far'
+  - block: 0
+    question:
+      ar: من زجر القوم عن عمر؟
+      fr: Qui chassa les gens loin de ʿUmar ?
+      en: Who drove the people away from 'Umar?
+      id: Siapa yang menghalau orang-orang dari 'Umar?
+    options:
+      ar:
+      - العاص بن وائل
+      - أبو جهل
+      - أبو لهب
+      - الوليد
+      fr:
+      - Al-ʿĀṣ ibn Wāʾil
+      - Abū Jahl
+      - Abū Lahab
+      - Al-Walīd
+      en:
+      - Al-'As ibn Wa'il
+      - Abu Jahl
+      - Abu Lahab
+      - Al-Walid
+      id:
+      - Al-'Ash bin Wa'il
+      - Abu Jahal
+      - Abu Lahab
+      - Al-Walid
+- id: umar.06
+  title:
+    ar: وفد النصارى
+    fr: Vingt chrétiens à La Mecque
+    en: Twenty Christians in Mecca
+    id: Dua puluh orang Nasrani di Makkah
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 82
+    quran_refs:
+    - 28:52-55
+    text_ar: 'وقال البيهقي: حدثنا الحاكم أخبرنا الأصم أخبرنا احمد بن عبد الجبار حدثنا يونس عن ابن إسحاق. قال ثم قدم على رسول الله ﷺ عشرون رجلا وهو بمكة - أو قريب من ذلك - من النصارى حين ظهر خبره من أرض الحبشة فوجدوه في المجلس، فكلموه وسألوه ورجال من قريش في أنديتهم حول الكعبة فلما فرغوا من مساءلتهم رسول الله ﷺ عما أرادوا، دعاهم رسول الله ﷺ الى الله عز وجل وتلا عليهم القرآن، فلما سمعوا فاضت أعينهم من الدمع ثم استجابوا له وآمنوا به وصدقوه وعرفوا منه ما كان يوصف لهم في كتابهم من أمره، فلما قاموا من عنده اعترضهم أبو جهل في نفر من قريش فقال: خيبكم الله من ركب بعثكم من وراءكم من أهل دينكم ترتادون لهم فتأتونهم بخبر الرجل، فلم تطمئن مجالسكم عنده حتى فارقتم دينكم وصدقتموه بما قال لكم، ما نعلم ركبا أحمق منكم - أو كما قال - قالوا لهم: لا نجاهلكم سلام عليكم لنا أعمالنا ولكم أعمالكم لا نألون أنفسنا خيرا. فيقال إن النفر من نصارى نجران، والله أعلم أي ذلك كان. ويقال والله أعلم أن فيهم نزلت هذه الآيات: ﴿الَّذِينَ آتَيْناهُمُ الْكِتابَ مِنْ قَبْلِهِ هُمْ بِهِ يُؤْمِنُونَ * وَإِذا يُتْلى عَلَيْهِمْ قالُوا آمَنّا بِهِ إِنَّهُ الْحَقُّ مِنْ رَبِّنا إِنّا كُنّا مِنْ قَبْلِهِ مُسْلِمِينَ، * أُولئِكَ يُؤْتَوْنَ أَجْرَهُمْ مَرَّتَيْنِ بِما صَبَرُوا وَيَدْرَؤُنَ بِالْحَسَنَةِ السَّيِّئَةَ وَمِمّا رَزَقْناهُمْ يُنْفِقُونَ، * وَإِذا سَمِعُوا اللَّغْوَ أَعْرَضُوا عَنْهُ وَقالُوا لَنا أَعْمالُنا وَلَكُمْ أَعْمالُكُمْ سَلامٌ عَلَيْكُمْ لا نَبْتَغِي الْجاهِلِينَ﴾.'
+    text:
+      fr: 'Al-Bayhaqī rapporte, avec sa chaîne, qu''Ibn Isḥāq dit : puis vinrent au Messager d''Allah ﷺ, alors qu''il était à La Mecque, vingt hommes, ou à peu près, parmi les chrétiens, quand la nouvelle de lui se fut répandue depuis la terre d''Abyssinie. Ils le trouvèrent là où il siégeait, lui parlèrent et l''interrogèrent, tandis que des hommes de Quraysh étaient à leurs assemblées autour de la Kaʿba. Quand ils eurent fini d''interroger le Messager d''Allah ﷺ sur ce qu''ils voulaient, le Messager d''Allah ﷺ les appela à Allah, Puissant et Majestueux, et leur récita le Coran. En l''entendant, leurs yeux débordèrent de larmes. Ils lui répondirent, crurent en lui, le tinrent pour véridique et reconnurent en lui ce qui leur était décrit de son affaire dans leur livre.
+
+
+        Quand ils le quittèrent, Abū Jahl, avec quelques hommes de Quraysh, leur barra la route et dit : qu''Allah déçoive une telle caravane ! Les gens de votre religion, derrière vous, vous ont envoyés en éclaireurs pour leur rapporter la nouvelle de cet homme. À peine étiez-vous assis tranquillement chez lui que vous vous êtes séparés de votre religion et l''avez cru dans ce qu''il vous disait. Nous ne connaissons pas de caravane plus sotte que vous, ou comme il dit. Ils leur dirent : nous ne rivaliserons pas de sottise avec vous. Paix sur vous. À nous nos actes, à vous les vôtres. Nous ne négligeons aucun bien pour nous-mêmes.
+
+
+        On dit que ce groupe était des chrétiens de Najrān, et Allah sait mieux ce qu''il en fut. On dit aussi, et Allah sait mieux, que c''est à leur sujet que descendirent ces versets : {Ceux à qui Nous avons donné le Livre avant lui y croient. Quand on le leur récite, ils disent : nous y croyons, c''est la vérité venue de notre Seigneur. Avant lui déjà, nous étions soumis. Ceux-là recevront leur récompense deux fois, pour avoir patienté. Ils repoussent le mal par le bien et dépensent de ce que Nous leur avons accordé. Quand ils entendent des paroles vaines, ils s''en détournent et disent : à nous nos actes, à vous les vôtres. Paix sur vous ! Nous ne recherchons pas les ignorants}.'
+      en: 'Al-Bayhaqi reported, with his chain, that Ibn Ishaq said: then there came to the Messenger of Allah ﷺ, while he was in Mecca, twenty men, or near that, of the Christians, when news of him had spread from the land of Abyssinia. They found him where he was sitting, spoke to him and questioned him, while men of Quraysh were in their gatherings around the Ka''ba. When they had finished questioning the Messenger of Allah ﷺ about what they wanted, the Messenger of Allah ﷺ called them to Allah, Mighty and Majestic, and recited the Qur''an to them. When they heard it, their eyes overflowed with tears. They answered him, believed in him, held him to be truthful and recognised in him what was described to them of his affair in their book.
+
+
+        When they got up to leave him, Abu Jahl, with some men of Quraysh, stood in their way and said: may Allah disappoint such a party of riders! The people of your religion behind you sent you to scout for them and bring them news of the man. You had hardly settled in your seats with him before you parted from your religion and believed him in what he told you. We know of no party of riders more foolish than you, or as he said. They said to them: we will not vie with you in folly. Peace be upon you. To us our deeds, to you yours. We spare no good for ourselves.
+
+
+        It is said that the group was of the Christians of Najran, and Allah knows best which it was. It is also said, and Allah knows best, that about them these verses came down: {Those to whom We gave the Book before it believe in it. When it is recited to them, they say: we believe in it, it is the truth from our Lord. Even before it we had submitted. These will be given their reward twice, because they were patient. They drive off evil with good and spend of what We have provided them. When they hear idle talk, they turn away from it and say: to us our deeds, to you yours. Peace be upon you! We do not seek the ignorant}.'
+      id: 'Al-Baihaqi meriwayatkan, dengan sanadnya, bahwa Ibnu Ishaq berkata: kemudian datang kepada Rasulullah ﷺ, ketika beliau di Makkah, dua puluh lelaki, atau mendekati itu, dari kaum Nasrani, ketika kabar tentangnya tersebar dari negeri Habasyah. Mereka mendapati beliau di tempat duduknya, berbicara dengannya dan bertanya kepadanya, sementara orang-orang Quraisy berada di majelis-majelis mereka di sekitar Ka''bah. Setelah mereka selesai menanyai Rasulullah ﷺ tentang apa yang mereka inginkan, Rasulullah ﷺ mengajak mereka kepada Allah ''Azza wa Jalla dan membacakan Al-Qur''an kepada mereka. Ketika mendengarnya, mata mereka berlinang air mata. Mereka memenuhi ajakannya, beriman kepadanya, membenarkannya, dan mengenali padanya apa yang digambarkan tentang perkaranya dalam kitab mereka.
+
+
+        Ketika mereka bangkit meninggalkannya, Abu Jahal bersama beberapa orang Quraisy menghadang mereka dan berkata: semoga Allah mengecewakan rombongan seperti kalian! Orang-orang seagama kalian di belakang kalian mengutus kalian untuk mencari tahu dan membawa kabar tentang orang itu. Belum lagi kalian duduk tenang di sisinya, kalian telah memisahkan diri dari agama kalian dan membenarkan apa yang ia katakan kepada kalian. Kami tidak tahu rombongan yang lebih dungu daripada kalian, atau sebagaimana yang ia katakan. Mereka berkata kepada mereka: kami tidak akan beradu kebodohan dengan kalian. Salam atas kalian. Bagi kami amal kami, bagi kalian amal kalian. Kami tidak menyia-nyiakan kebaikan bagi diri kami.
+
+
+        Dikatakan bahwa kelompok itu dari Nasrani Najran, dan Allah lebih mengetahui mana yang terjadi. Dikatakan pula, dan Allah lebih mengetahui, bahwa tentang merekalah turun ayat-ayat ini: {Orang-orang yang Kami beri Kitab sebelumnya beriman kepadanya. Apabila dibacakan kepada mereka, mereka berkata: kami beriman kepadanya, itulah kebenaran dari Tuhan kami. Sebelumnya pun kami telah berserah diri. Mereka itu diberi pahala dua kali karena kesabaran mereka. Mereka menolak keburukan dengan kebaikan dan menginfakkan sebagian rezeki yang Kami berikan. Apabila mendengar ucapan sia-sia, mereka berpaling darinya dan berkata: bagi kami amal kami, bagi kalian amal kalian. Salam atas kalian! Kami tidak mencari orang-orang jahil}.'
+  quiz:
+  - block: 0
+    question:
+      ar: كم كان عدد النصارى الذين قدموا؟
+      fr: Combien de chrétiens vinrent ?
+      en: How many Christians came?
+      id: Berapa orang Nasrani yang datang?
+    options:
+      ar:
+      - عشرون أو قريب
+      - ثلاثة
+      - مائة
+      - أربعون
+      fr:
+      - Vingt environ
+      - Trois
+      - Cent
+      - Quarante
+      en:
+      - About twenty
+      - Three
+      - A hundred
+      - Forty
+      id:
+      - Sekitar dua puluh
+      - Tiga
+      - Seratus
+      - Empat puluh
+  - block: 0
+    question:
+      ar: ماذا فعلوا حين سمعوا القرآن؟
+      fr: Que firent-ils en entendant le Coran ?
+      en: What did they do on hearing the Qur'an?
+      id: Apa yang mereka lakukan ketika mendengar Al-Qur'an?
+    options:
+      ar:
+      - بكوا وآمنوا
+      - ضحكوا
+      - انصرفوا
+      - جادلوا
+      fr:
+      - Ils pleurèrent et crurent
+      - Ils rirent
+      - Ils s'en allèrent
+      - Ils disputèrent
+      en:
+      - They wept and believed
+      - They laughed
+      - They went away
+      - They argued
+      id:
+      - Menangis dan beriman
+      - Tertawa
+      - Pergi
+      - Membantah
+  - block: 0
+    question:
+      ar: بم أجابوا أبا جهل؟
+      fr: Que répondirent-ils à Abū Jahl ?
+      en: What did they answer Abu Jahl?
+      id: Apa jawaban mereka kepada Abu Jahal?
+    options:
+      ar:
+      - سلام عليكم، لنا أعمالنا ولكم أعمالكم
+      - سنقاتلكم
+      - سنعود إلى ديننا
+      - أعطونا مالا
+      fr:
+      - Paix sur vous, à nous nos actes, à vous les vôtres
+      - Nous vous combattrons
+      - Nous reviendrons à notre religion
+      - Donnez-nous des biens
+      en:
+      - Peace be upon you, to us our deeds, to you yours
+      - We will fight you
+      - We will go back to our religion
+      - Give us wealth
+      id:
+      - Salam atas kalian, bagi kami amal kami, bagi kalian amal kalian
+      - Kami akan memerangi kalian
+      - Kami akan kembali ke agama kami
+      - Berilah kami harta

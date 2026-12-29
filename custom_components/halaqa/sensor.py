@@ -18,8 +18,8 @@ from homeassistant.core import HomeAssistant
 from homeassistant.helpers.entity_platform import AddConfigEntryEntitiesCallback
 
 from . import HalaqaConfigEntry
-from .anbiya import episode_key
 from .anbiya_coordinator import AnbiyaLearner
+from .const import MODULE_ANBIYA, STORY_MODULES
 from .coordinator import LearnerStatus
 from .entity import (
     HalaqaAnbiyaEntity,
@@ -331,7 +331,10 @@ FIQH_SENSORS: tuple[FiqhSensorDescription, ...] = (
 
 @dataclass(frozen=True, kw_only=True)
 class AnbiyaSensorDescription(SensorEntityDescription):
-    """Describe an anbiya sensor. Only called when the stories are read."""
+    """Describe an anbiya or sira sensor. Only called when the stories are read.
+
+    ``key`` has no module: the entity adds it (``anbiya_read``, ``sira_read``).
+    """
 
     value_fn: Callable[[AnbiyaLearner], int | float | str | None]
     attrs_fn: Callable[[AnbiyaLearner], dict[str, Any]] | None = None
@@ -341,17 +344,20 @@ def _episode_attrs(a: AnbiyaLearner) -> dict[str, Any]:
     status = a.status
     episode = a.stories.episodes[status.new] if status.new else None
     return {
-        "item": episode_key(episode.id) if episode else None,
-        "prophet": episode.prophet if episode else None,
+        "item": a.stories.key(episode.id) if episode else None,
+        # The prophet, or the chapter of the sira
+        "prophet" if a.module == MODULE_ANBIYA else "chapter": (
+            episode.prophet if episode else None
+        ),
         "next_new": status.next_date.isoformat() if status.next_date else None,
         "days_per_episode": a.days_per_episode,
         "finished": status.finished,
     }
 
 
-ANBIYA_SENSORS: tuple[AnbiyaSensorDescription, ...] = (
+STORY_SENSORS: tuple[AnbiyaSensorDescription, ...] = (
     AnbiyaSensorDescription(
-        key="anbiya_new_today",
+        key="new_today",
         # « Nuh (Noah): The flood », in the reader's language
         value_fn=lambda a: (
             a.stories.titles(a.status.new, a.language)[:255] if a.status.new else None
@@ -359,7 +365,7 @@ ANBIYA_SENSORS: tuple[AnbiyaSensorDescription, ...] = (
         attrs_fn=_episode_attrs,
     ),
     AnbiyaSensorDescription(
-        key="anbiya_read",
+        key="read",
         state_class=SensorStateClass.MEASUREMENT,
         value_fn=lambda a: len(a.status.read),
         attrs_fn=lambda a: {
@@ -369,7 +375,7 @@ ANBIYA_SENSORS: tuple[AnbiyaSensorDescription, ...] = (
         },
     ),
     AnbiyaSensorDescription(
-        key="anbiya_progress",
+        key="progress",
         native_unit_of_measurement=PERCENTAGE,
         state_class=SensorStateClass.MEASUREMENT,
         suggested_display_precision=0,
@@ -408,12 +414,13 @@ async def async_setup_entry(
             [FiqhSensor(fiqh, subentry_id, desc) for desc in FIQH_SENSORS],
             config_subentry_id=subentry_id,
         )
-    anbiya = entry.runtime_data.anbiya
-    for subentry_id in anbiya.module_subentries():
-        async_add_entities(
-            [AnbiyaSensor(anbiya, subentry_id, desc) for desc in ANBIYA_SENSORS],
-            config_subentry_id=subentry_id,
-        )
+    for module in STORY_MODULES:
+        reading = getattr(entry.runtime_data, module)
+        for subentry_id in reading.module_subentries():
+            async_add_entities(
+                [AnbiyaSensor(reading, subentry_id, desc) for desc in STORY_SENSORS],
+                config_subentry_id=subentry_id,
+            )
 
 
 class HalaqaSensor(HalaqaLearnerEntity, SensorEntity):
@@ -511,13 +518,15 @@ class FiqhSensor(HalaqaFiqhEntity, SensorEntity):
 
 
 class AnbiyaSensor(HalaqaAnbiyaEntity, SensorEntity):
-    """An anbiya sensor."""
+    """An anbiya or sira sensor."""
 
     entity_description: AnbiyaSensorDescription
 
     def __init__(self, coordinator, subentry_id: str, description) -> None:
         """Initialize."""
-        super().__init__(coordinator, subentry_id, description.key)
+        super().__init__(
+            coordinator, subentry_id, f"{coordinator.module}_{description.key}"
+        )
         self.entity_description = description
 
     @property

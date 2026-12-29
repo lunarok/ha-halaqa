@@ -18,13 +18,17 @@ MODULE_HIFZ: Final = "hifz"
 MODULE_HADITH: Final = "hadith"
 MODULE_FIQH: Final = "fiqh"
 MODULE_ANBIYA: Final = "anbiya"
+MODULE_SIRA: Final = "sira"
 MODULES: Final = [
     MODULE_KHATM,
     MODULE_HIFZ,
     MODULE_HADITH,
     MODULE_FIQH,
     MODULE_ANBIYA,
+    MODULE_SIRA,
 ]
+# Modules that are read episode by episode, without reviews: same code, other book
+STORY_MODULES: Final = (MODULE_ANBIYA, MODULE_SIRA)
 # Name of each module in titles (« Khatm Cédric »): Arabic terms, the same
 # in every language.
 MODULE_NAMES: Final = {
@@ -33,6 +37,7 @@ MODULE_NAMES: Final = {
     MODULE_HADITH: "Hadith",
     MODULE_FIQH: "Fiqh",
     MODULE_ANBIYA: "Anbiya",
+    MODULE_SIRA: "Sira",
 }
 
 
@@ -97,7 +102,7 @@ CONF_KITABS: Final = "kitabs"
 CONF_EXCLUDE_TAGS: Final = "exclude_tags"
 CONF_KNOWN_KITABS: Final = "known_kitabs"
 
-# Anbiya subentry data key (language as above)
+# Anbiya and sira subentry data key (language as above)
 CONF_DAYS_PER_EPISODE: Final = "days_per_episode"
 
 DEFAULT_VERSES_PER_PASSAGE: Final = 5

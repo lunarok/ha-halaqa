@@ -1,0 +1,723 @@
+format: halaqa-sira/1
+chapter:
+  id: sawiq
+  order: 41
+  title:
+    ar: أواخر سنة ثنتين
+    fr: La fin de l'an 2
+    en: The end of year 2
+    id: Akhir tahun 2
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 3, p. 344-347, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: sawiq.01
+  title:
+    ar: غزوة بني سليم
+    fr: L'expédition des Banū Sulaym
+    en: The expedition of the Banu Sulaym
+    id: Perang Bani Sulaim
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 344
+    quran_refs: []
+    text_ar: '§فصل في غزوة بنى سليم في سنة ثنتين من الهجرة النبويّة§ قال ابن إسحاق: وكان فراغ رسول الله ﷺ من بدر في عقب شهر رمضان - أو في شوال - ولما قدم المدينة لم يقم بها إلا سبع ليال حتى غزا بنفسه يريد بنى سليم، قال ابن هشام: واستعمل على المدينة سباع بن عرفطة الغفاريّ - أو ابن أم مكتوم الأعمى - قال ابن إسحاق: فبلغ ماء من مياههم يقال له الكدر فأقام عليه ثلاث ليال ثم رجع إلى المدينة ولم يلق كيدا فأقام بها بقية شوال وذا العقدة وأفدى في إقامته تلك جل الأسارى من قريش.'
+    text:
+      fr: '§Section sur l''expédition des Banū Sulaym, en l''an deux de l''Hégire prophétique§
+
+
+        Ibn Isḥāq dit : le Messager d''Allah ﷺ eut fini avec Badr à la fin du mois de Ramaḍān, ou en Shawwāl. Quand il arriva à Médine, il n''y demeura que sept nuits, avant de partir lui-même en expédition contre les Banū Sulaym. Ibn Hishām dit : il préposa à Médine Sibāʿ ibn ʿUrfuṭa al-Ghifārī, ou Ibn Umm Maktūm l''aveugle. Ibn Isḥāq dit : il parvint à un de leurs points d''eau, appelé al-Kudr. Il y demeura trois nuits, puis revint à Médine sans avoir rencontré d''hostilité. Il y demeura le reste de Shawwāl et Dhū al-Qaʿda, et, durant ce séjour, la plupart des prisonniers de Quraysh furent rançonnés.'
+      en: '§Section on the expedition of the Banu Sulaym, in the year two of the prophetic Hijra§
+
+
+        Ibn Ishaq said: the Messenger of Allah ﷺ was done with Badr at the end of the month of Ramadan, or in Shawwal. When he arrived at Medina, he stayed there only seven nights before he went out himself on an expedition against the Banu Sulaym. Ibn Hisham said: he set over Medina Siba'' ibn ''Urfuta al-Ghifari, or Ibn Umm Maktum the blind. Ibn Ishaq said: he reached one of their waters, called al-Kudr. He stayed at it three nights, then went back to Medina without meeting any hostility. He stayed there the rest of Shawwal and Dhu al-Qa''da, and in that stay most of the prisoners of Quraysh were ransomed.'
+      id: '§Pasal tentang perang Bani Sulaim, pada tahun dua Hijriah§
+
+
+        Ibnu Ishaq berkata: Rasulullah ﷺ selesai dari Badar pada akhir bulan Ramadan, atau pada bulan Syawal. Ketika tiba di Madinah, beliau tidak tinggal di sana kecuali tujuh malam sebelum berangkat sendiri berperang menuju Bani Sulaim. Ibnu Hisyam berkata: beliau mengangkat atas Madinah Siba'' bin ''Urfuthah al-Ghifari, atau Ibnu Umm Maktum yang buta. Ibnu Ishaq berkata: beliau sampai di salah satu mata air mereka, yang disebut al-Kudr. Beliau tinggal di sana tiga malam, kemudian kembali ke Madinah tanpa menemui perlawanan. Beliau tinggal di sana selama sisa Syawal dan Dzulkaidah, dan selama tinggal itu kebanyakan tawanan Quraisy ditebus.'
+  quiz:
+  - block: 0
+    question:
+      ar: كم ليلة أقام رسول الله ﷺ بالمدينة قبل أن يغزو بني سليم؟
+      fr: Combien de nuits le Messager d'Allah ﷺ demeura-t-il à Médine avant l'expédition des Banū Sulaym ?
+      en: How many nights did the Messenger of Allah ﷺ stay in Medina before the expedition of the Banu Sulaym?
+      id: Berapa malam Rasulullah ﷺ tinggal di Madinah sebelum perang Bani Sulaim?
+    options:
+      ar:
+      - سبع ليال
+      - ليلة واحدة
+      - أربعين ليلة
+      - ثلاث ليال
+      fr:
+      - Sept nuits
+      - Une nuit
+      - Quarante nuits
+      - Trois nuits
+      en:
+      - Seven nights
+      - One night
+      - Forty nights
+      - Three nights
+      id:
+      - Tujuh malam
+      - Satu malam
+      - Empat puluh malam
+      - Tiga malam
+  - block: 0
+    question:
+      ar: ما اسم الماء الذي بلغه؟
+      fr: Quel est le nom du point d'eau où il parvint ?
+      en: What is the name of the water he reached?
+      id: Apa nama mata air yang dicapainya?
+    options:
+      ar:
+      - الكدر
+      - الأثيل
+      - الروحاء
+      - زمزم
+      fr:
+      - Al-Kudr
+      - Al-Uthayl
+      - Ar-Rawḥāʾ
+      - Zamzam
+      en:
+      - Al-Kudr
+      - Al-Uthayl
+      - Ar-Rawha'
+      - Zamzam
+      id:
+      - Al-Kudr
+      - Al-Utsail
+      - Ar-Rauha'
+      - Zamzam
+  - block: 0
+    question:
+      ar: هل لقي كيدا في هذه الغزوة؟
+      fr: Rencontra-t-il de l'hostilité dans cette expédition ?
+      en: Did he meet hostility on this expedition?
+      id: Apakah beliau menemui perlawanan dalam perang ini?
+    options:
+      ar:
+      - لم يلق كيدا
+      - قتل فيها سبعون
+      - أسر فيها أربعون
+      - جرح فيها رسول الله ﷺ
+      fr:
+      - Il n'en rencontra pas
+      - Soixante-dix y furent tués
+      - Quarante y furent pris
+      - Le Messager d'Allah ﷺ y fut blessé
+      en:
+      - He met none
+      - Seventy were killed in it
+      - Forty were captured in it
+      - The Messenger of Allah ﷺ was wounded in it
+      id:
+      - Beliau tidak menemuinya
+      - Tujuh puluh terbunuh
+      - Empat puluh tertawan
+      - Rasulullah ﷺ terluka
+- id: sawiq.02
+  title:
+    ar: غزوة السويق
+    fr: L'expédition du sawīq
+    en: The expedition of the sawiq
+    id: Perang Sawiq
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 344
+    quran_refs: []
+    text_ar: '§فصل غزوة السويق في ذي الحجة منها وهي غزوة قرقرة الكدر§ قال السهيليّ: والقرقرة الأرض الملساء، والكدر طير في ألوانها كدرة. قال ابن إسحاق: وكان أبو سفيان كما حدثني محمد بن جعفر بن الزبير ويزيد بن رومان ومن لا أتهم عن عبد الله بن كعب بن مالك - وكان من أعلم الأنصار - حين رجع إلى مكة ورجع فل قريش من بدر نذر أن لا يمس رأسه ماء من جنابة حتى يغزو محمدا، فخرج في مائتي راكب من قريش لتبر يمينه فسلك النجدية حتى نزل بصدر قناة إلى جبل يقال له نيب من المدينة على بريد أو نحوه، ثم خرج من الليل حتى أتى بنى النضير تحت الليل فأتى حيي بن أخطب فضرب عليه بابه فأبى أن يفتح له وخافه فانصرف عنه إلى سلام بن مشكم وكان سيد بنى النضير في زمانه ذلك وصاحب كنزهم، فاستأذن عليه فأذن له فقراه وسقاه وبطن له من خبر الناس ثم خرج في عقب ليلته حتى أتى أصحابه فبعث رجالا من قريش فأتوا ناحية منها يقال لها العريض فحرقوا في أصوار من نخل بها ووجدوا رجلا من الأنصار وحليفا له في حرث لهما فقتلوهما وانصرفوا راجعين، فنذر بهم الناس فخرج رسول الله ﷺ في طلبهم. قال ابن هشام واستعمل على المدينة أبا لبابة بشير بن عبد المنذر،'
+    text:
+      fr: '§Section : l''expédition du sawīq, en Dhū al-Ḥijja de cette année, et c''est l''expédition de Qarqarat al-Kudr§
+
+
+        As-Suhaylī dit : al-qarqara est la terre unie, et al-kudr des oiseaux dont les couleurs ont une teinte trouble.
+
+
+        Ibn Isḥāq rapporte, avec sa chaîne, de ʿAbd Allāh ibn Kaʿb ibn Mālik, qui était parmi les plus savants des Anṣār : quand Abū Sufyān revint à La Mecque et que revinrent de Badr les débris de Quraysh, il fit vœu que l''eau ne toucherait pas sa tête, pour se purifier, avant d''être parti en expédition contre Muḥammad. Il sortit avec deux cents cavaliers de Quraysh, pour s''acquitter de son serment. Il prit la route de Najd, jusqu''à faire halte au haut d''un canal, vers une montagne appelée Nīb, à un relais de Médine ou environ. Puis il sortit de nuit et vint aux Banū an-Naḍīr sous la nuit. Il vint à Ḥuyayy ibn Akhṭab et frappa à sa porte. Celui-ci refusa de lui ouvrir, car il le craignit. Il s''en alla chez Sallām ibn Mishkam, qui était le chef des Banū an-Naḍīr en ce temps-là et le gardien de leur trésor. Il lui demanda la permission d''entrer, et il la lui donna, l''accueillit, lui donna à boire et lui confia les nouvelles des gens.
+
+
+        Puis il sortit à la fin de cette nuit et revint à ses compagnons. Il envoya des hommes de Quraysh, qui vinrent en un endroit de Médine appelé al-ʿUrayḍ. Ils y brûlèrent des bouquets de palmiers, trouvèrent un homme des Anṣār et un allié à lui dans un champ à eux, les tuèrent et s''en retournèrent. Les gens furent avertis d''eux, et le Messager d''Allah ﷺ sortit à leur poursuite. Ibn Hishām dit : il préposa à Médine Abū Lubāba Bashīr ibn ʿAbd al-Mundhir.'
+      en: '§Section: the expedition of the sawiq, in Dhu al-Hijja of that year, and it is the expedition of Qarqarat al-Kudr§
+
+
+        As-Suhayli said: al-qarqara is the smooth land, and al-kudr are birds in whose colours there is a dusky tint.
+
+
+        Ibn Ishaq reported, with his chain, from ''Abd Allah ibn Ka''b ibn Malik, who was among the most learned of the Ansar: when Abu Sufyan went back to Mecca and the remnants of Quraysh came back from Badr, he vowed that no water would touch his head for purification until he had gone on an expedition against Muhammad. He went out with two hundred riders of Quraysh, to fulfil his oath. He took the Najd road, until he halted at the upper part of a channel, toward a mountain called Nib, a post stage from Medina or about that. Then he went out by night and came to the Banu an-Nadir under the night. He came to Huyayy ibn Akhtab and knocked at his door. He refused to open to him, for he feared him. He went off to Sallam ibn Mishkam, who was the chief of the Banu an-Nadir at that time and the keeper of their treasure. He asked leave to enter, and he gave him leave, gave him hospitality and drink, and confided to him the news of the people.
+
+
+        Then he went out at the end of that night, until he came to his companions. He sent men of Quraysh, who came to a part of it called al-''Urayd. They burned some clumps of palm trees there, found a man of the Ansar and an ally of his in a field of theirs, killed them and turned back. The people were warned of them, and the Messenger of Allah ﷺ went out in pursuit of them. Ibn Hisham said: he set over Medina Abu Lubaba Bashir ibn ''Abd al-Mundhir.'
+      id: '§Pasal: perang Sawiq, pada bulan Dzulhijah tahun itu, dan ia adalah perang Qarqarah al-Kudr§
+
+
+        As-Suhaili berkata: al-qarqarah adalah tanah yang rata, dan al-kudr adalah burung yang warnanya keruh.
+
+
+        Ibnu Ishaq meriwayatkan, dengan sanadnya, dari ''Abdullah bin Ka''b bin Malik, yang termasuk orang Anshar yang paling berilmu: ketika Abu Sufyan kembali ke Makkah dan sisa-sisa Quraisy kembali dari Badar, ia bernazar bahwa kepalanya tidak akan tersentuh air untuk mandi junub hingga ia memerangi Muhammad. Ia keluar dengan dua ratus penunggang dari Quraisy untuk memenuhi sumpahnya. Ia menempuh jalan Najd hingga singgah di hulu sebuah saluran, ke arah gunung yang disebut Nib, sejauh satu barid dari Madinah atau sekitar itu. Kemudian ia keluar pada malam hari dan mendatangi Bani an-Nadhir dalam gelap malam. Ia mendatangi Huyai bin Akhthab dan mengetuk pintunya. Ia menolak membukakan pintu karena takut kepadanya. Ia pergi kepada Sallam bin Misykam, yang merupakan pemimpin Bani an-Nadhir pada masa itu dan pemegang simpanan mereka. Ia meminta izin masuk, lalu ia mengizinkannya, menjamunya, memberinya minum, dan membisikkan kepadanya berita orang-orang.
+
+
+        Kemudian ia keluar pada akhir malam itu hingga mendatangi teman-temannya. Ia mengutus beberapa lelaki Quraisy, yang mendatangi suatu bagian darinya yang disebut al-''Uraidh. Mereka membakar rumpun-rumpun kurma di sana, mendapati seorang lelaki Anshar dan sekutunya di ladang mereka, membunuh keduanya, dan pulang kembali. Orang-orang pun diperingatkan tentang mereka, dan Rasulullah ﷺ keluar mengejar mereka. Ibnu Hisyam berkata: beliau mengangkat atas Madinah Abu Lubabah Basyir bin ''Abdul Mundzir.'
+  - kind: text
+    folded: false
+    page: 344
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: فبلغ قرقرة الكدر ثم انصرف راجعا وقد فاته أبو سفيان وأصحابه ووجد أصحاب رسول الله ﷺ أزوادا كثيرة قد ألقاها المشركون يتخففون منها وعامتها سويق، فسميت غزوة السويق. قال المسلمون: يا رسول الله أنطمع أن تكون هذه لنا غزوة؟ قال نعم.'
+    text:
+      fr: 'Ibn Isḥāq dit : il parvint à Qarqarat al-Kudr, puis s''en revint, Abū Sufyān et ses compagnons lui ayant échappé. Les compagnons du Messager d''Allah ﷺ trouvèrent beaucoup de provisions que les associateurs avaient jetées pour s''alléger, et c''était surtout du sawīq. On l''appela donc l''expédition du sawīq. Les musulmans dirent : ô Messager d''Allah, pouvons-nous espérer que cela nous soit une expédition ? Il dit : oui.'
+      en: 'Ibn Ishaq said: he reached Qarqarat al-Kudr, then turned back, Abu Sufyan and his companions having escaped him. The companions of the Messenger of Allah ﷺ found many provisions that the idolaters had thrown away to lighten themselves, and most of it was sawiq. So it was called the expedition of the sawiq. The Muslims said: O Messenger of Allah, may we hope that this will be an expedition for us? He said: yes.'
+      id: 'Ibnu Ishaq berkata: beliau sampai di Qarqarah al-Kudr, kemudian kembali pulang, sedang Abu Sufyan dan teman-temannya telah lolos darinya. Sahabat-sahabat Rasulullah ﷺ mendapati banyak bekal yang dibuang kaum musyrikin untuk meringankan diri, dan kebanyakannya sawiq. Maka ia dinamai perang Sawiq. Kaum muslimin berkata: wahai Rasulullah, bolehkah kami berharap ini menjadi suatu perang bagi kami? Beliau bersabda: ya.'
+  - kind: variant
+    folded: true
+    page: 344
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق وقال أبو سفيان فيما كان من أمره هذا ويمدح سلام بن مشكم اليهودي: وإني تخيرت المدينة واحدا / لحلف فلم أندم ولم أتلوم سقاني فروّاني كميتا مدامة / على عجل منى سلام بن مشكم ولما تولى الجيش قلت ولم أكن / لافرجه أبشر بعز ومغنم تأمل فإن القوم سر وإنهم / صريح لؤيّ لا شماطيط جرهم وما كان إلا بعض ليلة راكب / أتى ساعيا من غير خلة معدم'
+    text:
+      fr: 'Ibn Isḥāq dit : et Abū Sufyān dit, sur cette affaire qui fut la sienne, louant Sallām ibn Mishkam le juif :
+
+
+        J''ai choisi à Médine un homme entre tous / pour un pacte : je n''ai ni regretté ni été blâmé.
+
+
+        Il m''a donné à boire et m''a abreuvé d''un vin brun et pur, / malgré ma hâte, Sallām ibn Mishkam.
+
+
+        Quand la troupe s''en alla, je dis, et je n''étais pas / à vouloir l''accabler [le texte porte « li-afrijahu », lire : li-ufriḥahu] : réjouis-toi de puissance et de butin !
+
+
+        Réfléchis, car ces gens sont la moelle, et ils sont / le pur sang de Luʾayy, non les débris de Jurhum.
+
+
+        Ce ne fut qu''une part de la nuit d''un cavalier / venu en hâte, sans besoin d''indigent.'
+      en: 'Ibn Ishaq said: and Abu Sufyan said, on this affair of his, praising Sallam ibn Mishkam the Jew:
+
+
+        I chose in Medina one man / for a pact, and I did not regret nor was I blamed.
+
+
+        He gave me drink and filled me with dark, mellow wine, / for all my haste, Sallam ibn Mishkam.
+
+
+        When the troop went off I said, and I was not one / to burden him [the text has "li-afrijahu", read: li-ufrihahu]: rejoice in might and spoils!
+
+
+        Consider, for these people are the core, and they are / the pure stock of Lu''ayy, not the scattered bands of Jurhum.
+
+
+        It was but part of a night for a rider / who came in haste, not from the need of the destitute.'
+      id: 'Ibnu Ishaq berkata: dan Abu Sufyan berkata tentang urusannya ini, memuji Sallam bin Misykam si Yahudi:
+
+
+        Aku memilih di Madinah seorang saja / untuk bersekutu, dan aku tidak menyesal dan tidak tercela.
+
+
+        Ia memberiku minum dan memuaskanku dengan arak merah tua yang murni, / meskipun aku tergesa, Sallam bin Misykam.
+
+
+        Ketika pasukan berlalu, aku berkata, dan aku tidak hendak / memberatinya [teks memuat "li-afrijahu", baca: li-ufrihahu]: bergembiralah dengan kemuliaan dan rampasan!
+
+
+        Renungkanlah, karena kaum itu inti, dan mereka / keturunan murni Lu''ay, bukan pecahan-pecahan Jurhum.
+
+
+        Itu tidak lain sebagian malam seorang penunggang / yang datang bergegas, bukan karena kebutuhan orang papa.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا نذر أبو سفيان بعد بدر؟
+      fr: Quel vœu fit Abū Sufyān après Badr ?
+      en: What vow did Abu Sufyan make after Badr?
+      id: Nazar apa yang diucapkan Abu Sufyan sesudah Badar?
+    options:
+      ar:
+      - أن لا يمس رأسه ماء من جنابة حتى يغزو محمدا
+      - أن لا يأكل لحما
+      - أن يحج كل سنة
+      - أن يعتق عبيده
+      fr:
+      - Que l'eau ne toucherait pas sa tête, pour se purifier, avant une expédition contre Muḥammad
+      - Ne plus manger de viande
+      - Faire le pèlerinage chaque année
+      - Affranchir ses esclaves
+      en:
+      - That no water would touch his head for purification until he went on an expedition against Muhammad
+      - To eat no meat
+      - To make the pilgrimage every year
+      - To free his slaves
+      id:
+      - Kepalanya tidak akan tersentuh air untuk mandi junub hingga ia memerangi Muhammad
+      - Tidak makan daging
+      - Berhaji setiap tahun
+      - Memerdekakan budaknya
+  - block: 0
+    question:
+      ar: من سيد بني النضير الذي استقبل أبا سفيان؟
+      fr: Quel chef des Banū an-Naḍīr reçut Abū Sufyān ?
+      en: Which chief of the Banu an-Nadir received Abu Sufyan?
+      id: Pemimpin Bani an-Nadhir mana yang menerima Abu Sufyan?
+    options:
+      ar:
+      - سلام بن مشكم
+      - حيي بن أخطب
+      - كعب بن الأشرف
+      - أبو لبابة
+      fr:
+      - Sallām ibn Mishkam
+      - Ḥuyayy ibn Akhṭab
+      - Kaʿb ibn al-Ashraf
+      - Abū Lubāba
+      en:
+      - Sallam ibn Mishkam
+      - Huyayy ibn Akhtab
+      - Ka'b ibn al-Ashraf
+      - Abu Lubaba
+      id:
+      - Sallam bin Misykam
+      - Huyai bin Akhthab
+      - Ka'b bin al-Asyraf
+      - Abu Lubabah
+  - block: 1
+    question:
+      ar: لماذا سميت غزوة السويق؟
+      fr: Pourquoi l'appela-t-on l'expédition du sawīq ?
+      en: Why was it called the expedition of the sawiq?
+      id: Mengapa dinamai perang Sawiq?
+    options:
+      ar:
+      - لأن المشركين ألقوا أزوادا عامتها سويق
+      - لأن المكان اسمه السويق
+      - لأنهم صاموا فيها
+      - لأنها كانت وقت الحصاد
+      fr:
+      - Parce que les associateurs jetèrent des provisions, surtout du sawīq
+      - Parce que le lieu s'appelait ainsi
+      - Parce qu'ils y jeûnèrent
+      - Parce que c'était la moisson
+      en:
+      - Because the idolaters threw away provisions, mostly sawiq
+      - Because the place had that name
+      - Because they fasted in it
+      - Because it was harvest time
+      id:
+      - Karena kaum musyrikin membuang bekal yang kebanyakannya sawiq
+      - Karena tempatnya bernama demikian
+      - Karena mereka berpuasa
+      - Karena waktu itu musim panen
+- id: sawiq.03
+  title:
+    ar: شارفا علي وحمزة
+    fr: Les deux chamelles de ʿAlī
+    en: The two she-camels of 'Ali
+    id: Kedua unta 'Ali
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 345
+    quran_refs: []
+    text_ar: '§فصل§ في دخول على بن أبى طالب رضي الله عنه على زوجته فاطمة بنت رسول الله ﷺ وذلك في سنة ثنتين بعد وقعة بدر لما رواه البخاري ومسلم من طريق الزهري عن على بن الحسين عن أبيه الحسين بن على عن على بن أبى طالب قال: كانت لي شارف من نصيبي من المغنم يوم بدر، وكان النبي ﷺ أعطانى شارفا مما أفاء الله من الخمس يومئذ فلما أردت ابتنى فاطمة بنت النبي ﷺ وأعدت رجلا صوّاغا من بنى قينقاع أن يرتحل معى فنأتى بإذخر فأردت أن أبيعه من الصواغين فاستعين به في وليمة عرسي فبينا أنا أجمع لشارفيّ من الاقتاب والغرائر والحبال وشارفاى مناختان إلى جنب حجرة رجل من الأنصار حتى جمعت ما جمعت، فإذا أنا بشار في قد أجبت أسنمتهما وبقرت خواصرهما وأخذ من أكبادهما، فلم أملك عيني حين رأت المنظر فقلت من فعل هذا؟ قالوا فعله حمزة بن عبد المطلب وهو في هذا البيت وهو في شرب من الأنصار وعنده قينته وأصحابه، فقالت في غنائها: ألا يا حمز للشّرف النواء فوثب حمزة إلى السيف فأجب أسنمتهما وبقر خواصرهما وأخذ من أكبادهما، قال على فانطلقت حتى أدخل على النبي ﷺ وعنده زيد بن حارثة فعرف النبي ﷺ الّذي لقيت فقال مالك؟ فقلت يا رسول الله ما رأيت كاليوم عدا حمزة على ناقتي فأجب أسنمتهما وبقر خواصرهما وها هو ذا في البيت معه شرب فدعا النبي ﷺ بردائه فارتداه ثم انطلق يمشى واتبعته أنا وزيد بن حارثة حتى جاء البيت الّذي فيه حمزة فاستأذن عليه فاذن له فطفق النبي ﷺ يلوم حمزة فيما فعل فإذا حمزة ثمل محمرة عيناه فنظر حمزة إلى النبي ﷺ ثم صعد النظر فنظر إلى ركبتيه ثم صعد النظر فنظر الى وجهه ثم قال حمزة: وهل أنتم الا عبيدا لأبي فعرف النبي ﷺ أنه ثمل فنكص رسول الله ﷺ على عقبيه القهقرى فخرج وخرجنا معه.'
+    text:
+      fr: '§Section§ sur l''entrée de ʿAlī ibn Abī Ṭālib, qu''Allah l''agrée, auprès de son épouse Fāṭima, fille du Messager d''Allah ﷺ, et cela en l''an deux, après la bataille de Badr, d''après ce qu''al-Bukhārī et Muslim rapportent, avec leur chaîne, de ʿAlī ibn Abī Ṭālib, qui dit : j''avais une vieille chamelle, ma part du butin du jour de Badr, et le Prophète ﷺ m''avait donné une vieille chamelle, de ce qu''Allah avait accordé du cinquième, ce jour-là. Quand je voulus consommer mon mariage avec Fāṭima, fille du Prophète ﷺ, je convins avec un orfèvre des Banū Qaynuqāʿ qu''il partirait avec moi et que nous rapporterions du jonc odorant : je voulais le vendre aux orfèvres et m''en aider pour le repas de mes noces. Tandis que je rassemblais pour mes deux chamelles des bâts, des sacs et des cordes, elles étant agenouillées à côté de la chambre d''un homme des Anṣār, et que j''avais rassemblé ce que j''avais rassemblé, voici que mes deux chamelles avaient eu leurs bosses tranchées et leurs flancs ouverts, et l''on avait pris de leurs foies. Je ne pus retenir mes yeux, quand je vis ce spectacle. Je dis : qui a fait cela ? Ils dirent : c''est Ḥamza ibn ʿAbd al-Muṭṭalib. Il est dans cette maison, avec des buveurs des Anṣār, et il a chez lui sa chanteuse et ses compagnons. Elle avait dit dans son chant : « Or çà, Ḥamza, aux vieilles chamelles bien grasses ! » Ḥamza bondit alors sur le sabre, trancha leurs bosses, ouvrit leurs flancs et prit de leurs foies.
+
+
+        ʿAlī dit : je partis, jusqu''à entrer chez le Prophète ﷺ, et chez lui était Zayd ibn Ḥāritha. Le Prophète ﷺ reconnut ce que j''avais éprouvé et dit : qu''as-tu ? Je dis : ô Messager d''Allah, je n''ai jamais rien vu de tel qu''aujourd''hui ! Ḥamza s''en est pris à mes deux chamelles, a tranché leurs bosses et ouvert leurs flancs, et le voilà dans une maison, avec des buveurs. Le Prophète ﷺ demanda son manteau, le revêtit, puis partit à pied, et je le suivis avec Zayd ibn Ḥāritha, jusqu''à ce qu''il arrivât à la maison où était Ḥamza. Il demanda la permission d''entrer, et on la lui donna. Le Prophète ﷺ se mit à blâmer Ḥamza de ce qu''il avait fait, et voici que Ḥamza était ivre, les yeux rouges. Ḥamza regarda le Prophète ﷺ, puis leva le regard et regarda ses genoux, puis leva le regard et regarda son visage, puis Ḥamza dit : êtes-vous autre chose que des esclaves de mon père ? Le Prophète ﷺ reconnut qu''il était ivre. Le Messager d''Allah ﷺ s''en retourna à reculons et sortit, et nous sortîmes avec lui.'
+      en: '§Section§ on the going in of ''Ali ibn Abi Talib, may Allah be pleased with him, to his wife Fatima, daughter of the Messenger of Allah ﷺ, and that in the year two, after the battle of Badr, from what al-Bukhari and Muslim reported, with their chain, from ''Ali ibn Abi Talib, who said: I had an old she-camel, my share of the spoils of the day of Badr, and the Prophet ﷺ had given me an old she-camel out of what Allah granted of the fifth that day. When I wanted to go in to Fatima, daughter of the Prophet ﷺ, I agreed with a goldsmith of the Banu Qaynuqa'' that he would set out with me and we would bring sweet rush: I wanted to sell it to the goldsmiths and help myself with it for my wedding feast. While I was gathering saddles, sacks and ropes for my two she-camels, which were kneeling beside the chamber of a man of the Ansar, and had gathered what I had gathered, there were my two she-camels with their humps cut off and their flanks ripped open, and some of their livers had been taken. I could not master my eyes when I saw the sight. I said: who did this? They said: Hamza ibn ''Abd al-Muttalib did it. He is in this house, among drinkers of the Ansar, and with him are his singing girl and his companions. She had said in her song: "Come now, Hamza, to the old fat she-camels!" So Hamza sprang to the sword, cut off their humps, ripped open their flanks and took some of their livers.
+
+
+        ''Ali said: I set off until I went in to the Prophet ﷺ, and with him was Zayd ibn Haritha. The Prophet ﷺ knew what I had met with and said: what is the matter with you? I said: O Messenger of Allah, I have never seen the like of today! Hamza fell on my two she-camels, cut off their humps and ripped open their flanks, and there he is in a house, with drinkers with him. The Prophet ﷺ called for his cloak, put it on, then set off walking, and I followed him with Zayd ibn Haritha, until he came to the house in which Hamza was. He asked leave to enter, and leave was given him. The Prophet ﷺ began to blame Hamza for what he had done, and there was Hamza, drunk, his eyes red. Hamza looked at the Prophet ﷺ, then raised his gaze and looked at his knees, then raised his gaze and looked at his face, then Hamza said: are you anything but slaves of my father? The Prophet ﷺ knew that he was drunk. The Messenger of Allah ﷺ went back on his heels and went out, and we went out with him.'
+      id: '§Pasal§ tentang masuknya ''Ali bin Abi Thalib, semoga Allah meridainya, kepada istrinya, Fathimah, putri Rasulullah ﷺ, dan itu pada tahun dua, sesudah peristiwa Badar, menurut apa yang diriwayatkan al-Bukhari dan Muslim, dengan sanad mereka, dari ''Ali bin Abi Thalib, yang berkata: aku mempunyai seekor unta tua, bagianku dari rampasan hari Badar, dan Nabi ﷺ telah memberiku seekor unta tua dari apa yang Allah karuniakan dari seperlima pada hari itu. Ketika aku hendak menggauli Fathimah, putri Nabi ﷺ, aku berjanji dengan seorang tukang emas dari Bani Qainuqa'' bahwa ia akan berangkat bersamaku dan kami akan membawa rumput idzkhir: aku ingin menjualnya kepada para tukang emas dan memanfaatkannya untuk walimah pernikahanku. Ketika aku sedang mengumpulkan pelana, karung, dan tali untuk kedua untaku, yang sedang menderum di samping bilik seorang lelaki Anshar, dan telah kukumpulkan apa yang kukumpulkan, ternyata kedua untaku telah dipotong punuknya dan dibelah lambungnya, dan diambil sebagian hatinya. Aku tidak dapat menahan mataku ketika melihat pemandangan itu. Aku berkata: siapa yang melakukan ini? Mereka berkata: Hamzah bin ''Abdul Muththalib yang melakukannya. Ia berada di rumah ini, di tengah para peminum dari Anshar, dan padanya ada biduanitanya dan teman-temannya. Biduanita itu berkata dalam nyanyiannya: "Ayolah, Hamzah, kepada unta-unta tua yang gemuk!" Maka Hamzah melompat ke pedang, memotong punuk keduanya, membelah lambungnya, dan mengambil sebagian hatinya.
+
+
+        ''Ali berkata: aku berangkat hingga masuk menemui Nabi ﷺ, dan di sisinya ada Zaid bin Haritsah. Nabi ﷺ mengetahui apa yang kualami dan bersabda: ada apa denganmu? Aku berkata: wahai Rasulullah, aku tidak pernah melihat seperti hari ini! Hamzah menyerang kedua untaku, memotong punuknya dan membelah lambungnya, dan itu dia di sebuah rumah bersama para peminum. Nabi ﷺ meminta selendangnya, memakainya, kemudian berangkat berjalan kaki, dan aku mengikutinya bersama Zaid bin Haritsah, hingga beliau sampai di rumah tempat Hamzah berada. Beliau meminta izin masuk, lalu diizinkan. Nabi ﷺ mulai mencela Hamzah atas apa yang diperbuatnya, dan ternyata Hamzah mabuk, kedua matanya merah. Hamzah memandang Nabi ﷺ, kemudian menaikkan pandangan dan melihat lututnya, kemudian menaikkan pandangan dan melihat wajahnya, kemudian Hamzah berkata: bukankah kalian hanya budak-budak ayahku? Nabi ﷺ mengetahui bahwa ia mabuk. Rasulullah ﷺ mundur ke belakang lalu keluar, dan kami keluar bersamanya.'
+  - kind: chain
+    folded: true
+    page: 345
+    quran_refs: []
+    text_ar: هذا لفظ البخاري في كتاب المغازي وقد رواه في أماكن أخر من صحيحه بألفاظ كثيرة وفي هذا دليل على ما قدمناه من أن غنائم بدر قد خمست لا كما زعمه أبو عبيد القاسم بن سلام في كتاب الأموال من أن الخمس انما نزل بعد قسمتها وقد خالفه في ذلك جماعة منهم البخاري وابن جرير وبينا غلطه في ذلك في التفسير وفيما تقدم والله أعلم. وكان هذا الصنع من حمزة وأصحابه رضي الله عنهم قبل أن تحرم الخمر بل قد قتل حمزة يوم أحد كما سيأتي وذلك قبل تحريم الخمر والله أعلم وقد يستدل بهذا الحديث من يرى أن عبادة السكران مسلوبة لا تأثير لها لا في طلاق ولا إقرار ولا غير ذلك كما ذهب اليه من ذهب من العلماء كما هو مقرر في كتاب الأحكام
+    text:
+      fr: 'Ce sont là les termes d''al-Bukhārī dans le livre des Maghāzī, et il l''a rapporté en d''autres endroits de son Ṣaḥīḥ, en de nombreux termes. Il y a là une preuve de ce que nous avons avancé, que le cinquième fut prélevé du butin de Badr, et non comme l''a prétendu Abū ʿUbayd al-Qāsim ibn Sallām, dans le livre des Biens, que le cinquième ne descendit qu''après son partage. Un groupe l''a contredit là-dessus, dont al-Bukhārī et Ibn Jarīr, et nous avons montré son erreur dans le Tafsīr et dans ce qui a précédé, et Allah sait mieux. Cet acte de Ḥamza et de ses compagnons, qu''Allah les agrée, eut lieu avant que le vin fût interdit. Bien plus, Ḥamza fut tué le jour d''Uḥud, comme cela viendra, et cela avant l''interdiction du vin, et Allah sait mieux. Peut tirer preuve de ce hadith celui qui est d''avis que la parole [le texte porte « ʿibāda », lire : ʿibāra] de l''homme ivre est annulée et n''a d''effet ni pour le divorce, ni pour l''aveu, ni pour autre chose, comme l''ont soutenu ceux des savants qui l''ont soutenu, ainsi que cela est établi dans le livre des Aḥkām.'
+      en: 'This is the wording of al-Bukhari in the book of the Maghazi, and he reported it in other places of his Sahih in many wordings. In this is a proof of what we put forward, that the fifth was taken of the spoils of Badr, not as Abu ''Ubayd al-Qasim ibn Sallam claimed in the Book of Property, that the fifth came down only after its division. A group went against him in that, among them al-Bukhari and Ibn Jarir, and we have shown his error in that in the Tafsir and in what has gone before, and Allah knows best. This deed of Hamza and his companions, may Allah be pleased with them, was before wine was forbidden. Indeed, Hamza was killed on the day of Uhud, as will come, and that was before the forbidding of wine, and Allah knows best. This hadith may be taken as proof by those who hold that the utterance [the text has "''ibada", read: ''ibara] of the drunk is annulled and has no effect, neither in divorce, nor in avowal, nor in anything else, as those of the scholars held who held it, as is set down in the book of the Ahkam.'
+      id: 'Ini lafaz al-Bukhari dalam kitab al-Maghazi, dan ia meriwayatkannya di tempat-tempat lain dalam Shahihnya dengan banyak lafaz. Dalam hal ini ada dalil atas apa yang telah kami kemukakan, bahwa rampasan Badar telah diambil seperlimanya, bukan seperti yang dinyatakan Abu ''Ubaid al-Qasim bin Sallam dalam kitab al-Amwal, bahwa seperlima baru turun sesudah pembagiannya. Sekelompok ulama menyelisihinya dalam hal itu, di antaranya al-Bukhari dan Ibnu Jarir, dan kami telah menjelaskan kekeliruannya dalam at-Tafsir dan dalam apa yang telah lalu, dan Allah lebih mengetahui. Perbuatan Hamzah dan teman-temannya ini, semoga Allah meridai mereka, terjadi sebelum khamar diharamkan. Bahkan Hamzah terbunuh pada hari Uhud, seperti akan datang, dan itu sebelum pengharaman khamar, dan Allah lebih mengetahui. Hadis ini dapat dijadikan dalil oleh orang yang berpendapat bahwa ucapan [teks memuat "''ibadah", baca: ''ibarah] orang mabuk itu gugur dan tidak berpengaruh, baik dalam talak, pengakuan, maupun lainnya, seperti pendapat ulama yang berpendapat demikian, sebagaimana ditetapkan dalam kitab al-Ahkam.'
+  quiz:
+  - block: 0
+    question:
+      ar: لماذا أراد علي أن يأتي بالإذخر؟
+      fr: Pourquoi ʿAlī voulait-il rapporter du jonc odorant ?
+      en: Why did 'Ali want to bring sweet rush?
+      id: Mengapa 'Ali hendak membawa rumput idzkhir?
+    options:
+      ar:
+      - ليبيعه ويستعين به في وليمة عرسه
+      - ليطعم به ناقتيه
+      - ليبني به بيتا
+      - ليهديه لحمزة
+      fr:
+      - Pour le vendre et s'en aider pour le repas de ses noces
+      - Pour nourrir ses chamelles
+      - Pour bâtir une maison
+      - Pour l'offrir à Ḥamza
+      en:
+      - To sell it and help himself for his wedding feast
+      - To feed his she-camels
+      - To build a house
+      - To give it to Hamza
+      id:
+      - Untuk dijual dan membantu walimah pernikahannya
+      - Untuk memberi makan untanya
+      - Untuk membangun rumah
+      - Untuk dihadiahkan kepada Hamzah
+  - block: 0
+    question:
+      ar: من أين كانت شارفا علي؟
+      fr: D'où venaient les deux chamelles de ʿAlī ?
+      en: Where did 'Ali's two she-camels come from?
+      id: Dari mana kedua unta 'Ali?
+    options:
+      ar:
+      - من نصيبه من المغنم ومن الخمس
+      - اشتراهما من السوق
+      - ورثهما عن أبيه
+      - أهداهما له حمزة
+      fr:
+      - De sa part du butin et du cinquième
+      - Il les avait achetées au marché
+      - Il les tenait de son père
+      - Ḥamza les lui avait offertes
+      en:
+      - From his share of the spoils and from the fifth
+      - He bought them in the market
+      - He inherited them from his father
+      - Hamza gave them to him
+      id:
+      - Dari bagiannya dalam rampasan dan dari seperlima
+      - Ia membelinya di pasar
+      - Ia mewarisinya dari ayahnya
+      - Hamzah menghadiahkannya
+  - block: 0
+    question:
+      ar: ماذا فعل رسول الله ﷺ لما عرف أن حمزة ثمل؟
+      fr: Que fit le Messager d'Allah ﷺ quand il reconnut que Ḥamza était ivre ?
+      en: What did the Messenger of Allah ﷺ do when he knew that Hamza was drunk?
+      id: Apa yang dilakukan Rasulullah ﷺ ketika mengetahui Hamzah mabuk?
+    options:
+      ar:
+      - رجع القهقرى وخرج
+      - ضربه
+      - أخذ سيفه
+      - جلس معه
+      fr:
+      - Il s'en retourna à reculons et sortit
+      - Il le frappa
+      - Il prit son sabre
+      - Il s'assit avec lui
+      en:
+      - He went back on his heels and went out
+      - He struck him
+      - He took his sword
+      - He sat with him
+      id:
+      - Beliau mundur ke belakang lalu keluar
+      - Beliau memukulnya
+      - Beliau mengambil pedangnya
+      - Beliau duduk bersamanya
+- id: sawiq.04
+  title:
+    ar: زواج علي وفاطمة
+    fr: Le mariage de ʿAlī et Fāṭima
+    en: The marriage of 'Ali and Fatima
+    id: Pernikahan 'Ali dan Fathimah
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 346
+    quran_refs: []
+    text_ar: 'وقال الامام احمد حدثنا سفيان عن ابن أبى نجيح عن أبيه عن رجل سمع عليا يقول: أردت أن أخطب الى رسول الله ﷺ ابنته فقلت ما لي من شيء ثم ذكرت عائدته وصلته فخطبتها اليه فقال «هل لك من شيء؟» قلت لا قال «فأين درعك الخطمية التي أعطيتك يوم كذا وكذا؟ قال هي عندي قال فأعطنيها قال فأعطيتها إياه. هكذا رواه احمد في مسندة وفيه رجل مبهم وقد'
+    text:
+      fr: 'L''imam Aḥmad rapporte, avec sa chaîne, d''un homme qui entendit ʿAlī dire : je voulus demander au Messager d''Allah ﷺ la main de sa fille, et je dis : je n''ai rien. Puis je me rappelai sa bonté et sa générosité, et je la lui demandai. Il dit : « As-tu quelque chose ? » Je dis : non. Il dit : « Où est donc ta cotte de mailles ḥuṭamiyya [le texte porte « al-khaṭmiyya »], que je t''ai donnée tel et tel jour ? » Il dit : elle est chez moi. Il dit : « Donne-la-moi. » Il dit : et je la lui donnai. Ainsi l''a rapporté Aḥmad dans son Musnad, et il y a dans la chaîne un homme non nommé.'
+      en: 'Imam Ahmad reported, with his chain, from a man who heard ''Ali say: I wanted to ask the Messenger of Allah ﷺ for his daughter''s hand, and I said: I have nothing. Then I remembered his kindness and his bounty, and I asked him for her. He said: "Have you anything?" I said: no. He said: "Where then is your hutamiyya coat of mail [the text has "al-khatmiyya"], that I gave you on such and such a day?" He said: it is with me. He said: "Then give it to me." He said: and I gave it to him. So Ahmad reported it in his Musnad, and in it is an unnamed man.'
+      id: 'Imam Ahmad meriwayatkan, dengan sanadnya, dari seorang lelaki yang mendengar ''Ali berkata: aku hendak meminang putri Rasulullah ﷺ kepadanya, lalu aku berkata: aku tidak mempunyai apa-apa. Kemudian aku teringat kebaikan dan kemurahannya, lalu aku meminangnya kepadanya. Beliau bersabda: "Apakah engkau mempunyai sesuatu?" Aku berkata: tidak. Beliau bersabda: "Lalu di mana baju zirah huthamiyyahmu [teks memuat "al-khathmiyyah"], yang kuberikan kepadamu pada hari anu dan anu?" Ia berkata: ada padaku. Beliau bersabda: "Berikanlah kepadaku." Ia berkata: maka aku memberikannya kepadanya. Demikianlah Ahmad meriwayatkannya dalam Musnadnya, dan di dalamnya ada seorang lelaki yang tidak disebut namanya.'
+  - kind: hadith
+    folded: true
+    page: 346
+    quran_refs: []
+    text_ar: 'قال أبو داود حدثنا إسحاق بن إسماعيل الطالقانيّ ثنا عبدة ثنا سعيد عن أيوب عن عكرمة عن ابن عباس قال: لما تزوج على فاطمة رضي الله عنهما قال له رسول الله ﷺ أعطها شيئا قال ما عندي شيء. قال أين درعك الخطمية؟ ورواه النسائي عن هارون بن إسحاق عن عبدة بن سليمان عن سعيد بن أبى عروبة عن أيوب السختياني به. وقال أبو داود حدثنا كثير بن عبيد الحمصي ثنا أبو حيوة عن شعيب بن أبى حمزة حدثني غيلان بن أنس من أهل حمص حدثني محمد بن عبد الرحمن بن ثوبان عن رجل من أصحاب النبي ﷺ أن عليا لما تزوج فاطمة بنت رسول الله ﷺ أراد أن يدخل بها فمنعه رسول الله ﷺ حتى يعطيها شيئا فقال يا رسول الله ليس لي شيء فقال له النبي ﷺ «أعطها درعك» فأعطاها درعه ثم دخل بها.'
+    text:
+      fr: 'Abū Dāwūd rapporte, avec sa chaîne, qu''Ibn ʿAbbās dit : quand ʿAlī épousa Fāṭima, qu''Allah les agrée tous deux, le Messager d''Allah ﷺ lui dit : donne-lui quelque chose. Il dit : je n''ai rien. Il dit : où est ta cotte de mailles ḥuṭamiyya [le texte porte « al-khaṭmiyya »] ? An-Nasāʾī l''a rapporté, de Hārūn ibn Isḥāq, avec sa chaîne. Abū Dāwūd rapporte, avec sa chaîne, d''un homme des compagnons du Prophète ﷺ, que ʿAlī, quand il épousa Fāṭima, fille du Messager d''Allah ﷺ, voulut entrer auprès d''elle. Le Messager d''Allah ﷺ l''en empêcha jusqu''à ce qu''il lui donnât quelque chose. Il dit : ô Messager d''Allah, je n''ai rien. Le Prophète ﷺ lui dit : « Donne-lui ta cotte de mailles. » Il lui donna sa cotte de mailles, puis entra auprès d''elle.'
+      en: 'Abu Dawud reported, with his chain, that Ibn ''Abbas said: when ''Ali married Fatima, may Allah be pleased with them both, the Messenger of Allah ﷺ said to him: give her something. He said: I have nothing. He said: where is your hutamiyya coat of mail [the text has "al-khatmiyya"]? An-Nasa''i reported it, from Harun ibn Ishaq, with his chain. Abu Dawud reported, with his chain, from a man of the companions of the Prophet ﷺ, that when ''Ali married Fatima, daughter of the Messenger of Allah ﷺ, he wanted to go in to her. The Messenger of Allah ﷺ held him back until he gave her something. He said: O Messenger of Allah, I have nothing. The Prophet ﷺ said to him: "Give her your coat of mail." He gave her his coat of mail, then went in to her.'
+      id: 'Abu Dawud meriwayatkan, dengan sanadnya, bahwa Ibnu ''Abbas berkata: ketika ''Ali menikahi Fathimah, semoga Allah meridai keduanya, Rasulullah ﷺ bersabda kepadanya: berilah ia sesuatu. Ia berkata: aku tidak mempunyai apa-apa. Beliau bersabda: di mana baju zirah huthamiyyahmu [teks memuat "al-khathmiyyah"]? An-Nasa''i meriwayatkannya, dari Harun bin Ishaq, dengan sanadnya. Abu Dawud meriwayatkan, dengan sanadnya, dari seorang lelaki sahabat Nabi ﷺ, bahwa ketika ''Ali menikahi Fathimah, putri Rasulullah ﷺ, ia hendak masuk kepadanya. Rasulullah ﷺ mencegahnya hingga ia memberinya sesuatu. Ia berkata: wahai Rasulullah, aku tidak mempunyai apa-apa. Nabi ﷺ bersabda kepadanya: "Berilah ia baju zirahmu." Ia memberinya baju zirahnya, kemudian masuk kepadanya.'
+  - kind: text
+    folded: false
+    page: 346
+    quran_refs: []
+    text_ar: 'وقال البيهقي في الدلائل: أخبرنا أبو عبد الله الحافظ ثنا أبو العباس محمد بن يعقوب الأصم ثنا احمد بن عبد الجبار ثنا يونس بن بكير عن ابن إسحاق حدثني عبد الله بن أبى نجيح عن مجاهد عن على قال: خطبت فاطمة إلى رسول الله ﷺ فقالت مولاة لي هل علمت أن فاطمة قد خطبت إلى رسول الله ﷺ قلت لا، قالت فقد خطبت فما يمنعك أن تأتى رسول الله ﷺ فيزوجك، فقلت وعندي شيء أتزوج به؟ فقالت انك إن جئت رسول الله ﷺ زوجك، قال فو الله ما زالت ترجيني حتى دخلت على رسول الله ﷺ فلما أن قعدت بين يديه أفحمت فو الله ما استطعت أن أتكلم جلالة وهيبة فقال رسول الله ﷺ «ما جاء بك ألك حاجة؟» فسكت فقال لعلك جئت تخطب فاطمة، فقلت نعم! فقال «وهل عندك من شيء تستحلها به» فقلت لا والله يا رسول الله فقال «ما فعلت درع سلحتكها» فو الّذي نفس على بيده أنها لخطمية ما قيمتها أربعة دراهم فقلت عندي. فقال قد زوجتكها فابعث إليها بها فاستحلها بها، فان كانت لصداق فاطمة بنت رسول الله ﷺ. قال ابن إسحاق: فولدت فاطمة لعلى حسنا وحسينا ومحسنا - مات صغيرا - وأم كلثوم وزينب ثم روى البيهقي من طريق عطاء بن السائب عن أبيه عن على قال جهز رسول الله ﷺ فاطمة في خميل وقربة ووسادة أدم حشوها اذخر.'
+    text:
+      fr: 'Al-Bayhaqī rapporte dans les Dalāʾil, avec sa chaîne, que ʿAlī dit : Fāṭima fut demandée en mariage au Messager d''Allah ﷺ. Une affranchie à moi me dit : sais-tu que Fāṭima a été demandée au Messager d''Allah ﷺ ? Je dis : non. Elle dit : elle a été demandée. Qu''est-ce qui t''empêche d''aller au Messager d''Allah ﷺ, pour qu''il te marie ? Je dis : ai-je de quoi me marier ? Elle dit : si tu vas au Messager d''Allah ﷺ, il te mariera. Il dit : par Allah, elle ne cessa de me donner espoir, jusqu''à ce que j''entre chez le Messager d''Allah ﷺ. Quand je fus assis devant lui, je restai muet. Par Allah, je ne pus parler, par vénération et par crainte. Le Messager d''Allah ﷺ dit : « Qu''est-ce qui t''amène ? As-tu un besoin ? » Je me tus. Il dit : peut-être es-tu venu demander Fāṭima ? Je dis : oui ! Il dit : « As-tu quelque chose par quoi te la rendre licite ? » Je dis : non, par Allah, ô Messager d''Allah. Il dit : « Qu''est devenue une cotte de mailles dont je t''avais armé ? » Par Celui qui tient dans Sa main l''âme de ʿAlī, c''est une ḥuṭamiyya [le texte porte « la-khaṭmiyya »] dont la valeur n''est pas de quatre dirhams. Je dis : elle est chez moi. Il dit : je te la donne en mariage. Envoie-la-lui donc, et rends-la-toi licite par elle. Et ce fut là la dot de Fāṭima, fille du Messager d''Allah ﷺ.
+
+
+        Ibn Isḥāq dit : Fāṭima donna à ʿAlī Ḥasan, Ḥusayn, Muḥsin, qui mourut petit, Umm Kulthūm et Zaynab. Puis al-Bayhaqī rapporte, avec sa chaîne, que ʿAlī dit : le Messager d''Allah ﷺ équipa Fāṭima d''une étoffe de velours, d''une outre et d''un coussin de cuir rembourré de jonc odorant.'
+      en: 'Al-Bayhaqi reported in the Dala''il, with his chain, that ''Ali said: Fatima was asked for in marriage from the Messenger of Allah ﷺ. A freedwoman of mine said to me: do you know that Fatima has been asked for from the Messenger of Allah ﷺ? I said: no. She said: she has been asked for. What keeps you from going to the Messenger of Allah ﷺ, that he may marry you to her? I said: have I anything to marry with? She said: if you go to the Messenger of Allah ﷺ, he will marry you to her. He said: by Allah, she did not cease to give me hope until I went in to the Messenger of Allah ﷺ. When I had sat down before him, I was struck dumb. By Allah, I could not speak, for reverence and awe. The Messenger of Allah ﷺ said: "What has brought you? Have you some need?" I was silent. He said: perhaps you have come to ask for Fatima? I said: yes! He said: "And have you anything by which to make her lawful to you?" I said: no, by Allah, O Messenger of Allah. He said: "What has become of a coat of mail with which I armed you?" By the One in whose hand is the soul of ''Ali, it is a hutamiyya [the text has "la-khatmiyya"] whose value is not four dirhams. I said: it is with me. He said: I marry you to her. So send it to her, and make her lawful to you by it. And that was the dower of Fatima, daughter of the Messenger of Allah ﷺ.
+
+
+        Ibn Ishaq said: Fatima bore ''Ali Hasan, Husayn, Muhsin, who died small, Umm Kulthum and Zaynab. Then al-Bayhaqi reported, with his chain, that ''Ali said: the Messenger of Allah ﷺ fitted Fatima out with a velvet cloth, a waterskin and a leather cushion stuffed with sweet rush.'
+      id: 'Al-Baihaqi meriwayatkan dalam ad-Dala''il, dengan sanadnya, bahwa ''Ali berkata: Fathimah dipinang kepada Rasulullah ﷺ. Seorang maulaku berkata kepadaku: tahukah engkau bahwa Fathimah telah dipinang kepada Rasulullah ﷺ? Aku berkata: tidak. Ia berkata: ia telah dipinang. Apa yang menghalangimu mendatangi Rasulullah ﷺ agar beliau menikahkanmu? Aku berkata: apakah aku mempunyai sesuatu untuk menikah? Ia berkata: jika engkau mendatangi Rasulullah ﷺ, beliau akan menikahkanmu. Ia berkata: demi Allah, ia tidak henti-hentinya memberiku harapan hingga aku masuk menemui Rasulullah ﷺ. Ketika aku telah duduk di hadapannya, aku terdiam. Demi Allah, aku tidak dapat berbicara karena hormat dan segan. Rasulullah ﷺ bersabda: "Apa yang membawamu? Apakah engkau mempunyai keperluan?" Aku diam. Beliau bersabda: barangkali engkau datang meminang Fathimah? Aku berkata: ya! Beliau bersabda: "Apakah engkau mempunyai sesuatu untuk menghalalkannya?" Aku berkata: tidak, demi Allah, wahai Rasulullah. Beliau bersabda: "Apa yang terjadi dengan baju zirah yang kupersenjatai engkau dengannya?" Demi Yang jiwa ''Ali di tangan-Nya, itu sebuah huthamiyyah [teks memuat "la-khathmiyyah"] yang nilainya tidak sampai empat dirham. Aku berkata: ada padaku. Beliau bersabda: aku menikahkanmu dengannya. Maka kirimkanlah itu kepadanya, dan halalkanlah ia dengannya. Dan itulah mahar Fathimah, putri Rasulullah ﷺ.
+
+
+        Ibnu Ishaq berkata: Fathimah melahirkan bagi ''Ali Hasan, Husain, Muhsin, yang wafat ketika kecil, Umm Kultsum, dan Zainab. Kemudian al-Baihaqi meriwayatkan, dengan sanadnya, bahwa ''Ali berkata: Rasulullah ﷺ membekali Fathimah dengan kain beludru, sebuah kantong air, dan sebuah bantal kulit yang isinya rumput idzkhir.'
+  - kind: chain
+    folded: true
+    page: 346
+    quran_refs: []
+    text_ar: ونقل البيهقي عن كتاب المعرفة لأبي عبد الله بن مندة أن عليا تزوج فاطمة بعد سنة من الهجرة وابتنى بها بعد ذلك بسنة أخرى. قلت فعلى هذا يكون دخوله بها في أوائل السنة الثالثة من الهجرة فظاهر سياق حديث الشارفين يقتضي أن ذلك عقب وقعة بدر بيسير فيكون ذلك كما ذكرناه في أواخر السنة الثانية والله أعلم.
+    text:
+      fr: 'Al-Bayhaqī a transmis, du livre al-Maʿrifa d''Abū ʿAbd Allāh ibn Manda, que ʿAlī épousa Fāṭima un an après l''Hégire et consomma son mariage un an encore après cela. Je dis : selon cela, il serait entré auprès d''elle au début de l''an trois de l''Hégire. Mais l''apparent de la suite du hadith des deux chamelles implique que ce fut peu après la bataille de Badr. Ce serait donc, comme nous l''avons mentionné, à la fin de l''an deux, et Allah sait mieux.'
+      en: 'Al-Bayhaqi transmitted, from the book al-Ma''rifa of Abu ''Abd Allah ibn Manda, that ''Ali married Fatima a year after the Hijra and went in to her a further year after that. I say: by this, his going in to her would be at the beginning of the year three of the Hijra. But what is apparent from the run of the hadith of the two she-camels implies that it was a little after the battle of Badr. So it would be, as we mentioned, at the end of the year two, and Allah knows best.'
+      id: 'Al-Baihaqi menukil, dari kitab al-Ma''rifah karya Abu ''Abdullah bin Mandah, bahwa ''Ali menikahi Fathimah setahun sesudah hijrah dan menggaulinya setahun lagi sesudah itu. Aku berkata: menurut ini, masuknya ia kepadanya pada awal tahun ketiga Hijriah. Tetapi yang tampak dari rangkaian hadis kedua unta itu menunjukkan bahwa itu tidak lama sesudah peristiwa Badar. Maka itu terjadi, seperti kami sebutkan, pada akhir tahun kedua, dan Allah lebih mengetahui.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا كان مهر فاطمة؟
+      fr: Quelle fut la dot de Fāṭima ?
+      en: What was the dower of Fatima?
+      id: Apa mahar Fathimah?
+    options:
+      ar:
+      - درع علي الحطمية
+      - مائة من الإبل
+      - شارفان
+      - أربعمائة دينار
+      fr:
+      - La cotte de mailles ḥuṭamiyya de ʿAlī
+      - Cent chameaux
+      - Deux chamelles
+      - Quatre cents dinars
+      en:
+      - '''Ali''s hutamiyya coat of mail'
+      - A hundred camels
+      - Two she-camels
+      - Four hundred dinars
+      id:
+      - Baju zirah huthamiyyah milik 'Ali
+      - Seratus unta
+      - Dua ekor unta
+      - Empat ratus dinar
+  - block: 2
+    question:
+      ar: كيف كان علي حين جلس ليخطب فاطمة؟
+      fr: Comment était ʿAlī quand il fut assis pour demander Fāṭima ?
+      en: How was 'Ali when he sat down to ask for Fatima?
+      id: Bagaimana 'Ali ketika duduk untuk meminang Fathimah?
+    options:
+      ar:
+      - لم يستطع أن يتكلم جلالة وهيبة
+      - خطب خطبة طويلة
+      - أرسل من يتكلم عنه
+      - أنشد شعرا
+      fr:
+      - Il ne put parler, par vénération et par crainte
+      - Il fit un long discours
+      - Il fit parler un autre
+      - Il récita des vers
+      en:
+      - He could not speak, for reverence and awe
+      - He made a long speech
+      - He had another speak for him
+      - He recited verses
+      id:
+      - Ia tidak dapat berbicara karena hormat dan segan
+      - Ia berpidato panjang
+      - Ia mengutus orang berbicara untuknya
+      - Ia membacakan syair
+  - block: 2
+    question:
+      ar: بم جهز رسول الله ﷺ فاطمة؟
+      fr: De quoi le Messager d'Allah ﷺ équipa-t-il Fāṭima ?
+      en: With what did the Messenger of Allah ﷺ fit Fatima out?
+      id: Dengan apa Rasulullah ﷺ membekali Fathimah?
+    options:
+      ar:
+      - خميل وقربة ووسادة أدم حشوها إذخر
+      - حلي من ذهب
+      - دار وخادم
+      - ناقتين
+      fr:
+      - Une étoffe de velours, une outre et un coussin de cuir rembourré de jonc odorant
+      - Des bijoux d'or
+      - Une maison et un serviteur
+      - Deux chamelles
+      en:
+      - A velvet cloth, a waterskin and a leather cushion stuffed with sweet rush
+      - Gold jewellery
+      - A house and a servant
+      - Two she-camels
+      id:
+      - Kain beludru, kantong air, dan bantal kulit berisi rumput idzkhir
+      - Perhiasan emas
+      - Rumah dan pelayan
+      - Dua ekor unta
+- id: sawiq.05
+  title:
+    ar: جمل من حوادث سنة ثنتين
+    fr: Les événements de l'an 2
+    en: The events of year 2
+    id: Peristiwa-peristiwa tahun 2
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 347
+    quran_refs: []
+    text_ar: §فصل في ذكر جمل من الحوادث في سنة ثنتين من الهجرة§ تقدم ما ذكرناه من تزويجه عليه السلام بعائشة أم المؤمنين رضي الله عنها وذكرنا ما سلف من الغزوات المشهورة وقد تضمن ذلك وفيات أعيان من المشاهير من المؤمنين والمشركين، فكان ممن توفى فيها الشهداء يوم بدر وهم أربعة عشر ما بين مهاجري وأنصارى تقدم تسميتهم، والرؤساء من مشركي قريش وقد كانوا سبعين رجلا على المشهور، وتوفى بعد الوقعة بيسير أبو لهب عبد العزى ابن عبد المطلب لعنه الله كما تقدم، ولما جاءت البشارة إلى المؤمنين من أهل المدينة مع زيد حارثة وعبد الله بن رواحة بما أحل الله بالمشركين وبما فتح على المؤمنين وجدوا رقية بنت رسول الله ﷺ قد توفيت وساووا عليها التراب، وكان زوجها عثمان بن عفان قد أقام عندها يمرضها بأمر النبي ﷺ له بذلك. ولهذا ضرب له بسهمه في مغانم بدر وأجره عند الله يوم القيامة، ثم زوجه بأختها الأخرى أم كلثوم بنت رسول الله ﷺ ولهذا كان يقال لعثمان بن عفان ذو النورين ويقال إنه لم يغلق أحد على ابنتي نبي واحدة بعد الأخرى غيره رضي الله عنه وأرضاه. وفيها حولت القبلة كما تقدم وزيد في صلاة الحضر على ما سلف، وفيها فرض الصيام صيام رمضان كما تقدم وفيها فرضت الزكاة ذات النصب وفرضت زكاة الفطر وفيها خضع المشركون من أهل المدينة واليهود الذين هم بها من بنى قينقاع وبنى النضير وبنى قريظة ويهود بنى حارثة وصانعوا المسلمين وأظهر الإسلام طائفة كثيرة من المشركين واليهود وهم في الباطن منافقون منهم من هو على ما كان عليه ومنهم من انحل بالكلية فبقي مذبذبا لا إلى هؤلاء ولا إلى هؤلاء كما وصفهم الله في كتابه.
+    text:
+      fr: '§Section sur l''ensemble des événements de l''an deux de l''Hégire§
+
+
+        Il a précédé ce que nous avons mentionné de son mariage, sur lui la paix, avec ʿĀʾisha, la mère des croyants, qu''Allah l''agrée, et nous avons mentionné les expéditions célèbres qui ont eu lieu. Cela comprenait la mort de personnages illustres, croyants et associateurs. Parmi ceux qui y moururent sont les martyrs du jour de Badr, quatorze, Émigrés et Anṣār, dont les noms ont précédé, et les chefs des associateurs de Quraysh, qui étaient soixante-dix hommes, selon ce qui est connu. Peu après la bataille mourut Abū Lahab ʿAbd al-ʿUzzā ibn ʿAbd al-Muṭṭalib, qu''Allah le maudisse, comme il a précédé.
+
+
+        Quand la bonne nouvelle vint aux croyants de Médine, avec Zayd ibn Ḥāritha et ʿAbd Allāh ibn Rawāḥa, de ce qu''Allah avait fait subir aux associateurs et de la victoire donnée aux croyants, ils trouvèrent que Ruqayya, fille du Messager d''Allah ﷺ, était morte, et l''on avait aplani sur elle la terre. Son époux ʿUthmān ibn ʿAffān était resté auprès d''elle à la soigner, sur l''ordre que lui en avait donné le Prophète ﷺ. C''est pourquoi il lui attribua sa part du butin de Badr, et sa récompense est auprès d''Allah, au Jour de la Résurrection. Puis il le maria à son autre sœur, Umm Kulthūm, fille du Messager d''Allah ﷺ. C''est pourquoi l''on appelait ʿUthmān ibn ʿAffān Dhū an-Nūrayn. On dit que nul autre que lui n''eut pour épouses deux filles d''un prophète, l''une après l''autre, qu''Allah l''agrée et le satisfasse.
+
+
+        En cette année la qibla fut changée, comme il a précédé, et la prière du résident fut augmentée, comme on l''a vu. En cette année fut prescrit le jeûne, le jeûne de Ramaḍān, comme il a précédé. En cette année fut prescrite la zakāt à seuils, et fut prescrite la zakāt de la rupture du jeûne. En cette année se soumirent les associateurs de Médine et les juifs qui y étaient, des Banū Qaynuqāʿ, des Banū an-Naḍīr, des Banū Qurayẓa et les juifs des Banū Ḥāritha, et ils ménagèrent les musulmans. Un groupe nombreux d''associateurs et de juifs montra l''islam, et ils étaient au-dedans des hypocrites. Il y en eut qui restèrent sur ce qu''ils étaient, et il y en eut qui se défirent de tout et restèrent hésitants, ni avec ceux-ci ni avec ceux-là, comme Allah les a décrits dans Son Livre.'
+      en: '§Section on the sum of the events of the year two of the Hijra§
+
+
+        There has gone before what we mentioned of his marriage, peace be upon him, with ''A''isha, the mother of the believers, may Allah be pleased with her, and we have mentioned the well-known expeditions that took place. That included the deaths of eminent persons, believers and idolaters. Among those who died in it are the martyrs of the day of Badr, fourteen, Emigrants and Ansar, whose names have gone before, and the chiefs of the idolaters of Quraysh, who were seventy men by what is well known. A little after the battle died Abu Lahab ''Abd al-''Uzza ibn ''Abd al-Muttalib, may Allah curse him, as has gone before.
+
+
+        When the good news came to the believers of the people of Medina, with Zayd ibn Haritha and ''Abd Allah ibn Rawaha, of what Allah had brought upon the idolaters and the victory He had given the believers, they found that Ruqayya, daughter of the Messenger of Allah ﷺ, had died, and they had levelled the earth over her. Her husband ''Uthman ibn ''Affan had stayed with her, nursing her, by the command the Prophet ﷺ had given him. This is why he allotted him his share in the spoils of Badr, and his reward is with Allah on the Day of Resurrection. Then he married him to her other sister, Umm Kulthum, daughter of the Messenger of Allah ﷺ. This is why ''Uthman ibn ''Affan was called Dhu an-Nurayn. It is said that none but he ever had two daughters of a prophet in marriage, one after the other, may Allah be pleased with him and please him.
+
+
+        In it the qibla was changed, as has gone before, and the prayer of the resident was increased, as we have seen. In it fasting was prescribed, the fast of Ramadan, as has gone before. In it the zakat with its thresholds was prescribed, and the zakat of the breaking of the fast was prescribed. In it the idolaters of the people of Medina submitted, and the Jews who were in it, of the Banu Qaynuqa'', the Banu an-Nadir, the Banu Qurayza and the Jews of the Banu Haritha, and they humoured the Muslims. A large group of the idolaters and the Jews showed Islam while inwardly they were hypocrites. Some of them were on what they had been on, and some of them came loose altogether and stayed wavering, neither with these nor with those, as Allah described them in His Book.'
+      id: '§Pasal tentang sejumlah peristiwa pada tahun dua Hijriah§
+
+
+        Telah lalu apa yang kami sebutkan tentang pernikahannya, salam atasnya, dengan ''Aisyah, ibu orang-orang beriman, semoga Allah meridainya, dan kami telah menyebutkan perang-perang terkenal yang telah lalu. Itu mencakup wafatnya tokoh-tokoh terkenal dari orang-orang beriman dan kaum musyrikin. Di antara yang wafat di dalamnya adalah para syuhada hari Badar, empat belas orang, Muhajirin dan Anshar, yang telah lalu penyebutan nama mereka, dan para pemimpin musyrikin Quraisy, yang berjumlah tujuh puluh orang menurut yang masyhur. Tidak lama sesudah pertempuran itu matilah Abu Lahab ''Abdul ''Uzza bin ''Abdul Muththalib, semoga Allah melaknatnya, seperti telah lalu.
+
+
+        Ketika kabar gembira datang kepada orang-orang beriman dari penduduk Madinah, bersama Zaid bin Haritsah dan ''Abdullah bin Rawahah, tentang apa yang Allah timpakan kepada kaum musyrikin dan kemenangan yang Dia berikan kepada orang-orang beriman, mereka mendapati Ruqayyah, putri Rasulullah ﷺ, telah wafat, dan mereka telah meratakan tanah di atasnya. Suaminya, ''Utsman bin ''Affan, tinggal di sisinya untuk merawatnya, atas perintah Nabi ﷺ kepadanya. Karena itu beliau menetapkan baginya bagiannya dalam rampasan Badar, dan pahalanya di sisi Allah pada hari Kiamat. Kemudian beliau menikahkannya dengan saudarinya yang lain, Umm Kultsum, putri Rasulullah ﷺ. Karena itu ''Utsman bin ''Affan disebut Dzu an-Nurain. Dikatakan bahwa tidak seorang pun selain dia yang memperistri dua putri seorang nabi, satu sesudah yang lain, semoga Allah meridainya dan menjadikannya rida.
+
+
+        Pada tahun itu kiblat dialihkan, seperti telah lalu, dan salat orang yang mukim ditambah, seperti yang telah lalu. Pada tahun itu diwajibkan puasa, puasa Ramadan, seperti telah lalu. Pada tahun itu diwajibkan zakat yang bernisab, dan diwajibkan zakat fitrah. Pada tahun itu tunduklah kaum musyrikin dari penduduk Madinah dan orang-orang Yahudi yang berada di sana, dari Bani Qainuqa'', Bani an-Nadhir, Bani Quraizhah, dan Yahudi Bani Haritsah, dan mereka bersikap baik kepada kaum muslimin. Sekelompok besar kaum musyrikin dan Yahudi menampakkan Islam, sedang di dalam batin mereka munafik. Di antara mereka ada yang tetap pada keadaannya semula, dan ada yang lepas sama sekali sehingga terombang-ambing, tidak kepada yang ini dan tidak kepada yang itu, seperti Allah menggambarkan mereka dalam Kitab-Nya.'
+  - kind: chain
+    folded: true
+    page: 347
+    quran_refs: []
+    text_ar: قال ابن جرير وفيها كتب رسول الله ﷺ المعاقل وكانت معلقة بسيفه قال ابن جرير وقيل إن الحسن بن على ولد فيها، قال وأما الواقدي فإنه زعم أن ابن أبى سبرة حدثه عن إسحاق بن عبد الله عن أبى جعفر أن على بن أبى طالب بنى بفاطمة في ذي الحجة منها قال فان كانت هذه الرواية صحيحه فالقول الأول باطل ثم الجزء الثالث من كتاب البداية والنهاية ويليه الجزء الرابع وأوله سنة ثلاث من الهجرة
+    text:
+      fr: 'Ibn Jarīr dit : en cette année le Messager d''Allah ﷺ écrivit les prix du sang, et l''écrit était suspendu à son sabre. Ibn Jarīr dit : et l''on a dit qu''al-Ḥasan ibn ʿAlī y naquit. Il dit : quant à al-Wāqidī, il a prétendu qu''Ibn Abī Sabra lui rapporta, d''Isḥāq ibn ʿAbd Allāh, d''Abū Jaʿfar, que ʿAlī ibn Abī Ṭālib consomma son mariage avec Fāṭima en Dhū al-Ḥijja de cette année. Il dit : si cette version est authentique, la première parole est vaine. Fin de la troisième partie du livre al-Bidāya wa-n-Nihāya. La suit la quatrième partie, dont le début est l''an trois de l''Hégire.'
+      en: 'Ibn Jarir said: in it the Messenger of Allah ﷺ wrote the blood-prices, and the writing was hung on his sword. Ibn Jarir said: and it has been said that al-Hasan ibn ''Ali was born in it. He said: as for al-Waqidi, he claimed that Ibn Abi Sabra told him, from Ishaq ibn ''Abd Allah, from Abu Ja''far, that ''Ali ibn Abi Talib went in to Fatima in Dhu al-Hijja of it. He said: if this report is sound, the first saying is void. Here ends the third part of the book al-Bidaya wa-n-Nihaya. There follows it the fourth part, whose beginning is the year three of the Hijra.'
+      id: 'Ibnu Jarir berkata: pada tahun itu Rasulullah ﷺ menulis ketentuan diat, dan tulisan itu tergantung pada pedangnya. Ibnu Jarir berkata: dan dikatakan bahwa al-Hasan bin ''Ali lahir pada tahun itu. Ia berkata: adapun al-Waqidi, ia menyatakan bahwa Ibnu Abi Sabrah menceritakan kepadanya, dari Ishaq bin ''Abdullah, dari Abu Ja''far, bahwa ''Ali bin Abi Thalib menggauli Fathimah pada bulan Dzulhijah tahun itu. Ia berkata: jika riwayat ini sahih, maka pendapat pertama batal. Selesailah bagian ketiga dari kitab al-Bidayah wa an-Nihayah, dan sesudahnya bagian keempat, yang awalnya tahun tiga Hijriah.'
+  quiz:
+  - block: 0
+    question:
+      ar: لماذا سمي عثمان ذا النورين؟
+      fr: Pourquoi ʿUthmān fut-il appelé Dhū an-Nūrayn ?
+      en: Why was 'Uthman called Dhu an-Nurayn?
+      id: Mengapa 'Utsman disebut Dzu an-Nurain?
+    options:
+      ar:
+      - لأنه تزوج ابنتي رسول الله ﷺ رقية ثم أم كلثوم
+      - لأنه هاجر مرتين
+      - لأنه جمع القرآن
+      - لأنه جهز الجيش
+      fr:
+      - Parce qu'il épousa deux filles du Messager d'Allah ﷺ, Ruqayya puis Umm Kulthūm
+      - Parce qu'il émigra deux fois
+      - Parce qu'il réunit le Coran
+      - Parce qu'il équipa l'armée
+      en:
+      - Because he married two daughters of the Messenger of Allah ﷺ, Ruqayya then Umm Kulthum
+      - Because he emigrated twice
+      - Because he gathered the Qur'an
+      - Because he equipped the army
+      id:
+      - Karena ia menikahi dua putri Rasulullah ﷺ, Ruqayyah lalu Umm Kultsum
+      - Karena ia berhijrah dua kali
+      - Karena ia mengumpulkan Al-Qur'an
+      - Karena ia membekali pasukan
+  - block: 0
+    question:
+      ar: أي صيام فرض في سنة ثنتين؟
+      fr: Quel jeûne fut prescrit en l'an 2 ?
+      en: Which fast was prescribed in year 2?
+      id: Puasa apa yang diwajibkan pada tahun 2?
+    options:
+      ar:
+      - صيام رمضان
+      - صيام عاشوراء
+      - صيام الاثنين
+      - صيام داود
+      fr:
+      - Le jeûne de Ramaḍān
+      - Le jeûne de ʿĀshūrāʾ
+      - Le jeûne du lundi
+      - Le jeûne de Dāwūd
+      en:
+      - The fast of Ramadan
+      - The fast of 'Ashura'
+      - The Monday fast
+      - The fast of Dawud
+      id:
+      - Puasa Ramadan
+      - Puasa Asyura
+      - Puasa Senin
+      - Puasa Dawud
+  - block: 0
+    question:
+      ar: ماذا فرض أيضا في سنة ثنتين؟
+      fr: Que fut-il aussi prescrit en l'an 2 ?
+      en: What else was prescribed in year 2?
+      id: Apa lagi yang diwajibkan pada tahun 2?
+    options:
+      ar:
+      - الزكاة ذات النصب وزكاة الفطر
+      - الحج
+      - الصلوات الخمس
+      - تحريم الخمر
+      fr:
+      - La zakāt à seuils et la zakāt de la rupture du jeûne
+      - Le pèlerinage
+      - Les cinq prières
+      - L'interdiction du vin
+      en:
+      - The zakat with its thresholds and the zakat of the breaking of the fast
+      - The pilgrimage
+      - The five prayers
+      - The forbidding of wine
+      id:
+      - Zakat yang bernisab dan zakat fitrah
+      - Haji
+      - Salat lima waktu
+      - Pengharaman khamar

@@ -12,12 +12,14 @@ from homeassistant.helpers.event import async_track_time_change
 from homeassistant.helpers.typing import ConfigType
 
 from .anbiya_coordinator import AnbiyaCoordinator
-from .anbiya_library import async_get_anbiya_library
+from .anbiya_library import async_get_story_library
 from .anbiya_websocket import async_setup_anbiya_websocket
 from .const import (
     CONF_USER_ID,
     DOMAIN,
+    MODULE_ANBIYA,
     MODULE_NAMES,
+    MODULE_SIRA,
     SUBENTRY_LEARNER,
     subentry_module,
     subentry_title,
@@ -60,11 +62,12 @@ class HalaqaRuntimeData:
     source: QuranDataSource
     coordinator: HalaqaCoordinator
     # One coordinator per module: the khatm one above, then hifz, hadith, fiqh,
-    # anbiya
+    # anbiya and sira (the last two share their code)
     hifz: HifzCoordinator
     hadith: HadithCoordinator
     fiqh: FiqhCoordinator
     anbiya: AnbiyaCoordinator
+    sira: AnbiyaCoordinator
     # Reminders after a prayer, by subentry ID (only the devices that have one)
     reminders: dict[str, PrayerReminder]
 
@@ -108,8 +111,14 @@ async def async_setup_entry(hass: HomeAssistant, entry: HalaqaConfigEntry) -> bo
     fiqh = FiqhCoordinator(hass, entry, store, await async_get_fiqh_library(hass))
     await fiqh.async_import_known_kitabs()
     await fiqh.async_config_entry_first_refresh()
-    anbiya = AnbiyaCoordinator(hass, entry, store, await async_get_anbiya_library(hass))
+    anbiya, sira = [
+        AnbiyaCoordinator(
+            hass, entry, store, await async_get_story_library(hass, module), module
+        )
+        for module in (MODULE_ANBIYA, MODULE_SIRA)
+    ]
     await anbiya.async_config_entry_first_refresh()
+    await sira.async_config_entry_first_refresh()
     entry.runtime_data = HalaqaRuntimeData(
         store,
         source,
@@ -118,6 +127,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: HalaqaConfigEntry) -> bo
         hadith,
         fiqh,
         anbiya,
+        sira,
         async_setup_reminders(hass, entry),
     )
 
@@ -127,6 +137,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: HalaqaConfigEntry) -> bo
         await hadith.async_refresh()
         await fiqh.async_refresh()
         await anbiya.async_refresh()
+        await sira.async_refresh()
         hadith.async_download_texts()  # a new download once a month
         await recordings(hass).async_purge(retention_by_user(hass))
 

@@ -1,0 +1,2806 @@
+format: halaqa-sira/1
+chapter:
+  id: poemes
+  order: 50
+  title:
+    ar: أشعار أحد وختام السنة الثالثة
+    fr: Les poèmes d'Uḥud et la fin de l'an 3
+    en: The poems of Uhud and the end of year 3
+    id: Syair-syair Uhud dan akhir tahun ke-3
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 4, p. 52-61, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: poemes.01
+  title:
+    ar: جواب حسان لهبيرة
+    fr: La réponse de Ḥassān à Hubayra
+    en: Hassan's answer to Hubayra
+    id: Jawaban Hassan kepada Hubairah
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 52
+    quran_refs: []
+    text_ar: '§فصل فيما تقاول به المؤمنون والكفار في وقعة أحد من الاشعار§ وانما نورد شعر الكفار لنذكر جوابها من شعر الإسلام ليكون أبلغ في وقعها من الأسماع والافهام وأقطع لشبهة الكفرة الطغام. قال الامام محمد بن إسحاق رحمه الله وكان مما قيل من الشعر يوم أحد قول هبيرة بن أبى وهب المخزومي وهو على دين قومه من قريش فقال:'
+    text:
+      fr: '§Section sur les poèmes que les croyants et les mécréants échangèrent au sujet de la bataille d''Uḥud§
+
+
+        Nous ne rapportons la poésie des mécréants que pour en mentionner la réponse, tirée de la poésie de l''islam, afin que celle-ci pénètre mieux les oreilles et les esprits et tranche mieux l''argument trompeur des vils mécréants. L''imam Muḥammad ibn Isḥāq, qu''Allah lui fasse miséricorde, dit : parmi les poèmes dits sur le jour d''Uḥud, il y a la parole de Hubayra ibn Abī Wahb al-Makhzūmī, qui suivait la religion de son peuple, Quraysh. Il dit :'
+      en: '§Section on the poems that the believers and the disbelievers exchanged about the battle of Uhud§
+
+
+        We cite the poetry of the disbelievers only to mention its answer from the poetry of Islam, so that this may strike the ears and the minds more deeply and cut off more surely the false argument of the base disbelievers. Imam Muhammad ibn Ishaq, may Allah have mercy on him, said: among the poetry said on the day of Uhud is the word of Hubayra ibn Abi Wahb al-Makhzumi, who was on the religion of his people, Quraysh. He said:'
+      id: '§Pasal tentang syair-syair yang diucapkan orang-orang beriman dan orang-orang kafir satu sama lain mengenai perang Uhud§
+
+
+        Kami membawakan syair orang-orang kafir hanya untuk menyebutkan jawabannya dari syair Islam, agar jawaban itu lebih mengena di telinga dan pikiran serta lebih memutus syubhat orang-orang kafir yang hina. Imam Muhammad bin Ishaq, semoga Allah merahmatinya, berkata: di antara syair yang diucapkan tentang hari Uhud adalah ucapan Hubairah bin Abi Wahb al-Makhzumi, yang masih menganut agama kaumnya, Quraisy. Ia berkata:'
+  - kind: variant
+    folded: true
+    page: 52
+    quran_refs: []
+    text_ar: ما بال همّ عميد بات يطرقني / بالود من هند إذ تعدو عواديها باتت تعاتبني هند وتعذلنى / والحرب قد شغلت عنى مواليها مهلا فلا تعذلينى ان من خلقي / ما قد علمت وما ان لست أخفيها مساعف لبني كعب بما كلفوا / حمال عبء وأثقال أعانيها وقد حملت سلاحي فوق مشترف / ساط سبوح إذا يجرى يباريها كأنه إذ جرى عير بفدفدة / مكدّم لاحق بالعون يحميها من آل أعوج يرتاح الندىّ له / كجذع شعراء مستعل مراقيها أعددته ورقاق الحدّ منتخلا / ومارنا لخطوب قد ألاقيها هذا وبيضاء مثل النهى محكمة / لظّت عليّ فما تبدو مساويها سقنا كنانة من أطراف ذي يمن / عرض البلاد على ما كان يزجيها قالت كنانة أنّى تذهبون بنا / قلنا النخيل فأموها ومن فيها نحن الفوارس يوم الجرّ من أحد / هابت معد فقلنا نحن نأتيها هابوا ضرابا وطعنا صادقا خذما / مما يرون وقد ضمت قواصيها ثمت رحنا كانا عارض برد / وقام هام بنى النجار يبكيها كأن هامهم عند الوغى فلق / من فيض ربد نفته عن أداحيها أو حنظل دعدعته الريح في غصن / بال تعاوره منها سوافيها قد نبذل المال سحا لا حساب له / ونطعن الخيل شزرا في مآقيها وليلة يصطلى بالفرث جازرها / يختص بالنقرى المثرين داعيها وليلة من جمادى ذات أندية / جربا جمادية قد بت أسريها لا ينبح الكلب فيها غير واحدة / من القريس ولا تسرى أفاعيها أوقدت فيها لذي الضراء جاحمة / كالبرق ذاكية الأركان أحميها أورثني ذلكم عمرو ووالده / من قبله كان بالمشتى يغاليها كانوا يبارون أنواء النجوم فما / دنت عن السورة العليا مساعيها
+    text:
+      fr: 'Qu''a donc ce souci accablant, venu la nuit me visiter / avec l''affection de Hind, quand accourent ses traverses ?
+
+
+        Hind a passé la nuit à me faire des reproches et à me blâmer, / alors que la guerre a détourné de moi ses maîtres.
+
+
+        Doucement, ne me blâme pas : il est de mon caractère / ce que tu sais, et que je ne cache pas :
+
+
+        je seconde les Banū Kaʿb dans ce dont on les charge, / porteur de fardeaux et de poids que j''endure.
+
+
+        J''ai porté mes armes sur un [cheval] haut, / à la longue foulée, nageant, qui rivalise quand il court ;
+
+
+        quand il court, on dirait un onagre dans un désert, / mordu, qui suit les femelles et les protège,
+
+
+        de la race d''Aʿwaj ; l''assemblée se réjouit de lui, / comme d''un tronc [de palmier] touffu aux degrés élevés.
+
+
+        Je l''ai préparé, avec un [sabre] au fin tranchant, choisi, / et une [lance] souple, pour les malheurs que je puis rencontrer,
+
+
+        avec une [cotte] blanche comme l''étang, bien faite, / qui adhère à moi, sans que paraissent ses défauts.
+
+
+        Nous avons mené Kināna des confins de Dhū Yaman, / à travers les pays, avec ce qui la poussait.
+
+
+        Kināna dit : où nous emmenez-vous ? / Nous dîmes : à an-Nukhayl ! Ils s''y dirigèrent, et vers ceux qui y sont.
+
+
+        Nous sommes les cavaliers au jour du pied de la montagne, à Uḥud ; / Maʿadd eut peur, et nous dîmes : nous y allons.
+
+
+        Ils craignirent des coups de sabre et de lance vrais, tranchants, / de ce qu''ils voyaient, quand se rassemblèrent ses confins.
+
+
+        Puis nous partîmes, comme une nuée de grêle, / et la chouette des Banū an-Najjār se leva pour la pleurer.
+
+
+        On dirait que leurs têtes, dans la mêlée, sont les éclats / d''[œufs] d''autruches grises qui les ont rejetés de leurs nids,
+
+
+        ou des coloquintes que le vent a secouées, sur une branche / usée, que se relaient ses rafales.
+
+
+        Nous donnons les biens à flots, sans compte, / et frappons les chevaux de biais, aux coins de leurs yeux.
+
+
+        Que de nuits où celui qui égorge la bête se chauffe à ses entrailles, / où celui qui invite réserve son appel aux riches,
+
+
+        que de nuits de Jumādā, pleines de rosée, / nuits glacées de Jumādā, j''ai marché !
+
+
+        Le chien n''y aboie qu''une seule fois, / de froid, et les vipères n''y rampent pas.
+
+
+        J''y ai allumé, pour l''homme dans la détresse, un brasier / pareil à l''éclair, aux côtés ardents, que j''attise.
+
+
+        Cela, ʿAmr me l''a légué, et son père ; / avant lui, il en faisait grand cas dans les séjours d''hiver.
+
+
+        Ils rivalisaient avec les pluies des étoiles, et / leurs efforts ne sont pas restés en dessous de la plus haute gloire.'
+      en: 'What ails this heavy care, that came by night to visit me / with the affection of Hind, when her hindrances come running?
+
+
+        Hind passed the night reproaching me and blaming me, / when war has turned her masters away from me.
+
+
+        Gently, do not blame me: it is of my nature, / what you know, and what I do not hide:
+
+
+        I help the Banu Ka''b in what they are burdened with, / a bearer of loads and of weights that I endure.
+
+
+        I have carried my weapons upon a high [horse], / long of stride, swimming, who vies when he runs;
+
+
+        when he runs, he is as a wild ass in a desert, / bitten, following the females and protecting them,
+
+
+        of the race of A''waj; the assembly rejoices in him, / as in a leafy [palm] trunk with lofty steps.
+
+
+        I have made him ready, and a fine-edged [sword], chosen, / and a supple [lance], for misfortunes that I may meet,
+
+
+        this, and a white [coat of mail] like a pool, well made, / that clings to me, its faults not showing.
+
+
+        We drove Kinana from the borders of Dhu Yaman, / across the lands, with what was urging it on.
+
+
+        Kinana said: where are you taking us? / We said: to an-Nukhayl! So they made for it and those who are in it.
+
+
+        We are the horsemen on the day of the mountain''s foot at Uhud; / Ma''add took fright, and we said: we are going to it.
+
+
+        They feared sword blows and spear thrusts true and cutting, / from what they saw, when its farthest parts drew together.
+
+
+        Then we went off as though we were a cloud of hail, / and the owl of the Banu an-Najjar rose to weep for it.
+
+
+        It is as if their heads, in the fray, were pieces / of [eggs] of grey ostriches that had cast them out of their nests,
+
+
+        or colocynths that the wind has shaken, on a branch / worn out, visited in turn by its gusts.
+
+
+        We give wealth in streams, with no reckoning, / and thrust at the horses from the side, in the corners of their eyes.
+
+
+        How many a night when he who slaughters the beast warms himself with its dung, / when he who invites keeps his call for the wealthy,
+
+
+        and how many a night of Jumada, full of dew, / freezing night of Jumada, have I travelled!
+
+
+        The dog barks in it but once, / from the cold, and its vipers do not creep.
+
+
+        I have lit in it, for the man in distress, a blaze / like lightning, bright on its sides, which I stoke.
+
+
+        That, ''Amr bequeathed to me, and his father; / before him, he set great store by it in the winter quarters.
+
+
+        They used to vie with the rains of the stars, and / their efforts did not fall short of the highest glory.'
+      id: 'Ada apa dengan kegundahan yang berat ini, yang datang malam mengunjungiku / dengan kasih Hindun, ketika halangan-halangannya berlari?
+
+
+        Hindun bermalam menegurku dan mencelaku, / padahal perang telah menyibukkan para tuannya dariku.
+
+
+        Perlahan, janganlah engkau mencelaku: sungguh termasuk tabiatku / apa yang engkau ketahui dan yang tidak kusembunyikan:
+
+
+        aku membantu Bani Ka''b dalam apa yang dibebankan kepada mereka, / pemikul beban dan muatan yang kutanggung.
+
+
+        Aku telah membawa senjataku di atas [kuda] yang tinggi, / panjang langkahnya, berenang, yang berlomba ketika berlari;
+
+
+        ketika berlari ia seperti keledai liar di padang tandus, / penuh gigitan, menyusul para betina dan melindunginya,
+
+
+        dari keturunan A''waj; majelis bergembira karenanya, / seperti batang [kurma] yang rimbun lagi tinggi tangganya.
+
+
+        Aku menyiapkannya, dan [pedang] yang tipis matanya, pilihan, / dan [tombak] yang lentur untuk musibah yang mungkin kujumpai,
+
+
+        ini, dan [zirah] putih seperti telaga, rapi buatannya, / melekat padaku, tidak tampak cacatnya.
+
+
+        Kami menggiring Kinanah dari pinggiran Dzu Yaman, / melintasi negeri-negeri, dengan apa yang mendorongnya.
+
+
+        Kinanah berkata: ke mana kalian membawa kami? / Kami berkata: ke an-Nukhail! Maka mereka menujunya dan orang-orang di dalamnya.
+
+
+        Kamilah para penunggang kuda pada hari kaki gunung di Uhud; / Ma''add gentar, dan kami berkata: kami mendatanginya.
+
+
+        Mereka gentar akan tebasan dan tikaman yang benar lagi memotong / dari apa yang mereka lihat, ketika ujung-ujungnya terhimpun.
+
+
+        Kemudian kami berangkat seakan awan hujan es, / dan burung hantu Bani an-Najjar bangkit menangisinya.
+
+
+        Seakan kepala-kepala mereka dalam pertempuran adalah pecahan / dari [telur] burung unta kelabu yang membuangnya dari sarangnya,
+
+
+        atau labu pahit yang diguncang angin di dahan / yang usang, silih berganti didatangi embusannya.
+
+
+        Kami mencurahkan harta berlimpah tanpa hitungan, / dan menikam kuda-kuda dari samping di sudut matanya.
+
+
+        Betapa banyak malam ketika penyembelih menghangatkan diri dengan isi perut sembelihannya, / dan pengundangnya mengkhususkan panggilannya bagi orang kaya,
+
+
+        dan betapa banyak malam bulan Jumada yang berembun, / malam Jumada yang membeku, telah kutempuh perjalanannya!
+
+
+        Anjing tidak menggonggong padanya selain sekali, / karena dingin, dan ular-ularnya tidak merayap.
+
+
+        Aku menyalakan padanya bagi orang yang kesulitan bara besar / seperti kilat, menyala sisi-sisinya, yang kupanaskan.
+
+
+        Itu diwariskan kepadaku oleh ''Amr dan ayahnya; / sebelumnya ia menghargainya tinggi di tempat musim dingin.
+
+
+        Mereka dahulu berlomba dengan hujan bintang-bintang, dan / usaha mereka tidak kurang dari kemuliaan yang tertinggi.'
+  - kind: text
+    folded: false
+    page: 53
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق فأجابه حسان بن ثابت رضي الله عنه فقال (قال ابن هشام: وتروى لكعب ابن مالك وغيره. قلت وقول ابن إسحاق أشهر وأكثر والله أعلم): سقتم كنانة جهلا من سفاهتكم / الى الرسول فجند الله مخزيها أوردتموها حياض الموت ضاحية / فالنار موعدها والقتل لاقيها جمعتموهم أحابيشا بلا حسب / أئمة الكفر غرّتكم طواغيها ألا اعتبرتم بخيل الله إذ قتلت / أهل القليب ومن ألقيته فيها كم من أسير فككناه بلا ثمن / وجزّ ناصية كنا مواليها'
+    text:
+      fr: 'Ibn Isḥāq dit : Ḥassān ibn Thābit, qu''Allah l''agrée, lui répondit et dit (Ibn Hishām dit : on les rapporte aussi de Kaʿb ibn Mālik et d''autres. Je dis : l''avis d''Ibn Isḥāq est plus connu et plus répandu, et Allah sait mieux) :
+
+
+        Vous avez mené les Kināna, par ignorance, dans votre sottise, / vers le Messager : l''armée d''Allah les couvre d''opprobre.
+
+
+        Vous les avez menés boire aux bassins de la mort, au grand jour : / le Feu est leur rendez-vous, et la mort les rencontre.
+
+
+        Vous les avez rassemblés, une foule mêlée, sans noblesse, / chefs de la mécréance, que leurs rebelles ont trompés.
+
+
+        N''avez-vous pas tiré leçon des chevaux d''Allah, quand ils tuèrent / les gens du puits, et ceux que j''y jetai ?
+
+
+        Que de captifs nous avons libérés sans prix, / et de toupets coupés, dont nous étions les maîtres !'
+      en: 'Ibn Ishaq said: Hassan ibn Thabit, may Allah be pleased with him, answered him and said (Ibn Hisham said: they are also reported from Ka''b ibn Malik and others. I say: the view of Ibn Ishaq is better known and more widespread, and Allah knows best):
+
+
+        You drove the Kinana, in ignorance, out of your foolishness, / to the Messenger: the army of Allah puts them to shame.
+
+
+        You led them to drink at the basins of death, in broad day: / the Fire is their appointment, and killing meets them.
+
+
+        You gathered them, a mixed crowd without nobility, / leaders of unbelief, whom their rebels deceived.
+
+
+        Did you not take a lesson from the horses of Allah, when they killed / the people of the well, and those whom I threw into it?
+
+
+        How many a captive we freed without price, / and forelocks cut, whose masters we were!'
+      id: 'Ibnu Ishaq berkata: Hassan bin Tsabit, semoga Allah meridainya, menjawabnya dan berkata (Ibnu Hisyam berkata: syair ini juga diriwayatkan dari Ka''b bin Malik dan yang lain. Aku berkata: pendapat Ibnu Ishaq lebih masyhur dan lebih banyak, dan Allah lebih mengetahui):
+
+
+        Kalian menggiring Kinanah karena kejahilan, dari kebodohan kalian, / kepada Rasul: tentara Allah menghinakan mereka.
+
+
+        Kalian membawa mereka minum ke telaga-telaga maut, terang-terangan: / neraka tempat yang dijanjikan bagi mereka, dan pembunuhan menemui mereka.
+
+
+        Kalian mengumpulkan mereka, kelompok campuran tanpa kemuliaan, / wahai pemimpin-pemimpin kekafiran, yang diperdaya para pendurhakanya.
+
+
+        Tidakkah kalian mengambil pelajaran dari pasukan berkuda Allah ketika membunuh / penghuni sumur itu dan orang yang kulemparkan ke dalamnya?
+
+
+        Betapa banyak tawanan yang kami bebaskan tanpa harga, / dan ubun-ubun yang dipotong, yang kami tuan mereka!'
+  quiz:
+  - block: 0
+    question:
+      ar: لماذا أورد ابن كثير شعر الكفار؟
+      fr: Pourquoi l'auteur rapporte-t-il la poésie des mécréants ?
+      en: Why does the author cite the poetry of the disbelievers?
+      id: Mengapa penulis membawakan syair orang-orang kafir?
+    options:
+      ar:
+      - ليذكر جوابها من شعر الإسلام
+      - لأنها أجمل
+      - ليطيل الكتاب
+      - لأنه لم يجد غيرها
+      fr:
+      - Pour en mentionner la réponse
+      - Parce qu'elle est plus belle
+      - Pour allonger le livre
+      - Faute d'en trouver d'autre
+      en:
+      - To mention its answer
+      - Because it is finer
+      - To lengthen the book
+      - For lack of any other
+      id:
+      - Untuk menyebutkan jawabannya
+      - Karena lebih indah
+      - Untuk memperpanjang kitab
+      - Karena tidak ada yang lain
+  - block: 2
+    question:
+      ar: من أجاب هبيرة عند ابن إسحاق؟
+      fr: Selon Ibn Isḥāq, qui répondit à Hubayra ?
+      en: According to Ibn Ishaq, who answered Hubayra?
+      id: Menurut Ibnu Ishaq, siapa yang menjawab Hubairah?
+    options:
+      ar:
+      - حسان بن ثابت
+      - عمر بن الخطاب
+      - أبو سفيان
+      - الحكم بن سعيد
+      fr:
+      - Ḥassān ibn Thābit
+      - ʿUmar ibn al-Khaṭṭāb
+      - Abū Sufyān
+      - Al-Ḥakam ibn Saʿīd
+      en:
+      - Hassan ibn Thabit
+      - '''Umar ibn al-Khattab'
+      - Abu Sufyan
+      - Al-Hakam ibn Sa'id
+      id:
+      - Hassan bin Tsabit
+      - '''Umar bin al-Khaththab'
+      - Abu Sufyan
+      - Al-Hakam bin Sa'id
+  - block: 2
+    question:
+      ar: إلى أين ساق المشركون كنانة في قول حسان؟
+      fr: Vers qui, dit Ḥassān, les Kināna furent-ils menés ?
+      en: To whom, says Hassan, were the Kinana driven?
+      id: Kepada siapa Kinanah digiring, menurut Hassan?
+    options:
+      ar:
+      - إلى الرسول
+      - إلى مكة
+      - إلى النجاشي
+      - إلى الشام
+      fr:
+      - Vers le Messager
+      - Vers La Mecque
+      - Vers le Négus
+      - Vers le Shām
+      en:
+      - To the Messenger
+      - To Mecca
+      - To the Negus
+      - To Sham
+      id:
+      - Kepada Rasul
+      - Ke Makkah
+      - Kepada Najasyi
+      - Ke Syam
+- id: poemes.02
+  title:
+    ar: كعب بن مالك
+    fr: Kaʿb ibn Mālik
+    en: Ka'b ibn Malik
+    id: Ka'b bin Malik
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 53
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: وقال كعب بن مالك يجيب هبيرة بن أبى وهب المخزومي أيضا:'
+    text:
+      fr: 'Ibn Isḥāq dit : Kaʿb ibn Mālik dit aussi, en réponse à Hubayra ibn Abī Wahb al-Makhzūmī :'
+      en: 'Ibn Ishaq said: Ka''b ibn Malik also said, answering Hubayra ibn Abi Wahb al-Makhzumi:'
+      id: 'Ibnu Ishaq berkata: Ka''b bin Malik juga berkata, menjawab Hubairah bin Abi Wahb al-Makhzumi:'
+  - kind: variant
+    folded: true
+    page: 53
+    quran_refs: []
+    text_ar: ألا هل أتى غسان عنا ودونهم / من الأرض خرق سيره متنعنع صحارى وأعلام كأنّ قتامها / من البعد نقع هامد متقطع تظل به البزل العراميس رزّحا / ويحلو به غيث السنين فيمرع به جيف الحسرى يلوح صليها / كما لاح كتّان التجار الموضّع به العين والآرام يمشين خلفة / وبيض نعام قيضه يتفلع مجالدنا عن ديننا كل فخمة / مذربة فيها القوانس تلمع وكل صموت في الصوان كأنها / إذا لبست نهى من الماء مترع ولكن ببدر سائلوا من لقيتم / من الناس والأنباء بالغيب تنفع وانا بأرض الخوف لو كان أهلها / سوانا لقد أجلوا بليل فاقشعوا إذا جاء منّا راكب كان قوله / أعدّوا لما يزجى ابن حرب ويجمع فمهما يهمّ الناس مما يكيدنا / فنحن له من سائر الناس أوسع فلو غيرنا كانت جميعا تكيده / البرية قد أعطوا يدا وتوزّعوا تجالد لا تبقى علينا قبيلة / من الناس إلاّ أن يهابوا ويفظعوا
+    text:
+      fr: 'Est-il parvenu de nous [des nouvelles] à Ghassān, quand devant eux / est, de la terre, un désert dont la marche est tremblante,
+
+
+        des étendues et des monts dont la poussière semble / de loin une nuée immobile et déchirée ?
+
+
+        Les chameaux robustes, endurants, y tombent d''épuisement ; / la pluie des années y passe, et il verdit.
+
+
+        Là, les charognes des bêtes épuisées, dont la moelle brille / comme brille le lin étalé des marchands.
+
+
+        Là, les vaches sauvages et les gazelles marchent l''une après l''autre, / et les œufs d''autruche dont la coque se fend.
+
+
+        Combat pour notre religion toute [troupe] énorme, / affilée, où brillent les sommets des casques,
+
+
+        et toute [cotte] silencieuse dans son sac, pareille, / quand on la revêt, à un étang d''eau rempli.
+
+
+        Mais à Badr, demandez à qui vous avez rencontré / des gens ; et les nouvelles, sur ce qu''on n''a pas vu, sont utiles.
+
+
+        Nous sommes sur une terre de peur ; si ses gens / étaient d''autres que nous, ils seraient partis de nuit et se seraient dispersés.
+
+
+        Quand un cavalier vient à nous, il dit : / préparez-vous à ce que pousse et rassemble Ibn Ḥarb.
+
+
+        Quelle que soit la chose, d''entre ce qui nous trame du mal, dont les gens se soucient, / nous sommes pour elle, plus que les autres gens, au large.
+
+
+        Si d''autres que nous étaient visés par la ruse de toutes / les créatures, ils auraient tendu la main et se seraient dispersés.
+
+
+        Nous combattons ; il ne reste contre nous aucune tribu / des gens qui ne craigne et ne s''épouvante.'
+      en: 'Has there come from us [news] to Ghassan, when before them / is, of the earth, a desert whose crossing is a trembling,
+
+
+        wastes and landmarks whose dust seems / from afar a cloud, still and torn?
+
+
+        The sturdy, hardy camels there drop from exhaustion; / the rain of the years passes over it, and it grows green.
+
+
+        There lie the carcasses of worn-out beasts, whose marrow gleams / as gleams the merchants'' spread-out linen.
+
+
+        There the wild cows and the white antelopes walk one after another, / and the eggs of ostriches whose shells split.
+
+
+        Fighting for our religion is every huge [troop], / sharpened, in which the helmet tops gleam,
+
+
+        and every [coat of mail] silent in its bag, like, / when it is put on, a brimming pool of water.
+
+
+        But of Badr ask whom you have met / of people; and tidings of what is unseen are of use.
+
+
+        We are in a land of fear; if its people / were others than us, they would have left by night and scattered.
+
+
+        When a rider comes to us, his word is: / make ready for what Ibn Harb is driving on and gathering.
+
+
+        Whatever troubles people of what plots against us, / we are ampler for it than all other people.
+
+
+        Were it others than us whom all the creatures plotted against, / they would have given their hand and scattered.
+
+
+        We fight; there does not remain against us a tribe / of people but that they fear and are terrified.'
+      id: 'Sudahkah sampai kepada Ghassan [kabar] tentang kami, sedangkan di hadapan mereka / ada dari bumi padang luas yang perjalanannya gemetar,
+
+
+        gurun-gurun dan tanda-tanda jalan yang debunya seakan / dari jauh awan yang diam lagi terkoyak?
+
+
+        Di sana unta-unta kuat yang tabah jatuh kelelahan; / hujan tahun-tahun melewatinya lalu ia menghijau.
+
+
+        Di sana bangkai hewan yang kelelahan, sumsumnya berkilau / seperti berkilaunya kain linen pedagang yang dihamparkan.
+
+
+        Di sana sapi liar dan kijang putih berjalan silih berganti, / dan telur burung unta yang kulitnya terbelah.
+
+
+        Berperang membela agama kami setiap [pasukan] yang besar, / yang terasah, yang di dalamnya puncak-puncak topi besi berkilau,
+
+
+        dan setiap [zirah] yang diam di dalam sarungnya, seakan, / apabila dipakai, telaga yang penuh air.
+
+
+        Tetapi tentang Badar, tanyakanlah kepada siapa yang kalian jumpai / dari manusia; dan berita tentang yang gaib berguna.
+
+
+        Kami berada di negeri ketakutan; seandainya penduduknya / selain kami, tentu mereka telah pergi malam hari dan tercerai-berai.
+
+
+        Apabila seorang penunggang datang kepada kami, ucapannya: / bersiaplah untuk apa yang digiring dan dikumpulkan Ibnu Harb.
+
+
+        Apa pun yang merisaukan manusia dari yang memperdaya kami, / kami lebih lapang menghadapinya daripada manusia lainnya.
+
+
+        Seandainya selain kami yang diperdaya seluruh / makhluk, tentu mereka telah menyerahkan tangan dan tercerai-berai.
+
+
+        Kami berperang; tidak tersisa terhadap kami satu kabilah pun / dari manusia melainkan mereka gentar dan ngeri.'
+  - kind: text
+    folded: false
+    page: 54
+    quran_refs: []
+    text_ar: ولما ابتنوا بالعرض قالت سراتنا / علام إذا لم نمنع العرض نزرع وفينا رسول الله نتبع أمره / إذا قال فينا القول لا نتظلع تدلى عليه الروح من عند ربه / ينزّل من جوّ السماء ويرفع نشاوره فيما نريد وقصرنا / إذا ما اشتهى أنّا نطيع ونسمع وقال رسول الله لما بدوا لنا / ذروا عنكم هول المنيّات واطمعوا وكونوا كمن يشرى الحياة تقرّبا / الى ملك يحيا لديه ويرجع ولكن خذوا أسيافكم وتوكلوا / على الله إن الأمر لله أجمع
+    text:
+      fr: 'Quand ils dressèrent leurs tentes à al-ʿIrḍ, nos chefs dirent : / pourquoi semer, si nous ne défendons pas al-ʿIrḍ ?
+
+
+        Le Messager d''Allah est parmi nous, nous suivons son ordre ; / quand il dit parmi nous la parole, nous ne traînons pas.
+
+
+        L''Esprit descend sur lui de chez son Seigneur, / envoyé du haut du ciel, puis élevé.
+
+
+        Nous le consultons sur ce que nous voulons, et tout ce que nous faisons, / quand il désire quelque chose, c''est obéir et écouter.
+
+
+        Le Messager d''Allah dit, quand ils nous apparurent : / laissez l''effroi des trépas, et désirez.
+
+
+        Soyez comme celui qui vend la vie pour se rapprocher / d''un Roi auprès de qui il vit et à qui il retourne.
+
+
+        Mais prenez vos sabres et placez votre confiance / en Allah ; l''affaire appartient tout entière à Allah.'
+      en: 'When they pitched their tents at al-''Ird, our chiefs said: / why do we sow, if we do not defend al-''Ird?
+
+
+        The Messenger of Allah is among us, we follow his order; / when he says the word among us, we do not lag.
+
+
+        The Spirit descends upon him from his Lord, / sent down from the height of the sky, then raised.
+
+
+        We consult him on what we want, and all that we do, / when he desires a thing, is to obey and listen.
+
+
+        The Messenger of Allah said, when they appeared to us: / leave off the terror of deaths, and long.
+
+
+        Be like the one who sells life to draw near / to a King with whom he lives and to whom he returns.
+
+
+        But take your swords and put your trust / in Allah; the affair belongs all of it to Allah.'
+      id: 'Ketika mereka mendirikan kemah di al-''Irdh, para pemimpin kami berkata: / untuk apa kita bertanam, jika kita tidak membela al-''Irdh?
+
+
+        Di tengah kami ada Rasulullah, kami mengikuti perintahnya; / apabila beliau mengucapkan perkataan di tengah kami, kami tidak berlambat-lambat.
+
+
+        Ruh turun kepadanya dari sisi Rabbnya, / diturunkan dari ketinggian langit, lalu diangkat.
+
+
+        Kami bermusyawarah dengannya tentang apa yang kami inginkan, dan puncak perbuatan kami, / apabila beliau menghendaki sesuatu, adalah taat dan mendengar.
+
+
+        Rasulullah berkata ketika mereka tampak kepada kami: / tinggalkanlah kengerian maut, dan berharaplah.
+
+
+        Jadilah seperti orang yang menjual kehidupan untuk mendekat / kepada Raja yang di sisi-Nya ia hidup dan kepada-Nya ia kembali.
+
+
+        Tetapi ambillah pedang-pedang kalian dan bertawakallah / kepada Allah; sungguh urusan itu seluruhnya milik Allah.'
+  - kind: variant
+    folded: true
+    page: 54
+    quran_refs: []
+    text_ar: فسرنا اليهم جهرة في رحالهم / ضحيّا علينا البيض لا نتخشع بملمومة فيها السنوّر والقنا / إذا ضربوا أقدامها لا تورّع فجئنا الى موج من البحر وسطه / أحابيش منهم حاسر ومقنّع ثلاثة آلاف ونحن نصيّة / ثلاث مئين إن كثرنا فأربع نغاورهم تجرى المنية بيننا / نشارعهم حوض المنايا ونشرع تهادى قسى النبع فينا وفيهم / وما هو إلا اليثربي المقطع ومنجوفة حرمية صاعديه / يذرّ عليها السمّ ساعة تصنع تصوب بأبدان الرجال وتارة / تمرّ بأعراض البصار تقعقع وخيل تراها بالفضاء كأنها / جراد صبا في قرّة يتريّع فلما تلاقينا ودارت بنا الرحا / وليس لأمر حمّه الله مدفع ضربناهم حتى تركنا سراتهم / كأنهم بالقاع خشب مصرع لدن غدوة حتى استفقنا عشية / كأن ذكانا حرّ نار تلفع وراحوا سراعا موجعين كأنهم / جهام هراقت ماءه الريح مقلع ورحنا وأخرانا بطاء كأننا / أسود على لحم ببيشه ضلع فنلنا ونال القوم منّا وربما / فعلنا ولكن ما لدى الله أوسع ودارت رحانا واستدارت رحاهم / وقد جعلوا كل من الشرّ يشبع ونحن أناس لا نرى القتل سبّة / على كل من يحمى الذمار ويمنع جلاد على ريب الحوادث لا نرى / على هالك عينا لنا الدهر تدمع بنو الحرب لا نعيا بشيء نقوله / ولا نحن ما جرّت الحرب نجزع بنو الحرب إن نظفر فلسنا بفحش / ولا نحن من أظفارنا نتوجع وكنا شهابا يتقى الناس حرّه / ويفرج عنه من يليه ويسفع فخرت عليّ ابن الزبعري وقد سرى / لكم طلب من آخر الليل متبع فسل عنك في عليا معد وغيرها / من الناس من أخزى مقاما وأشنع ومن هو لم يترك له الحرب مفخرا / ومن خده يوم الكريهة أضرع شددنا بحول الله والنصر شدة / عليكم وأطراف الأسنّة شرّع تكرّ القنا فيكم كأنّ فروعها / عزالي مزاد ماؤها يتهزّع عمدنا الى أهل اللواء ومن يطر / بذكر اللواء فهو في الحمد أسرع فحانوا وقد أعطوا يدا وتخاذلوا / أبى الله إلا أمره وهو أصنع
+    text:
+      fr: 'Nous marchâmes vers eux au grand jour, à leurs campements, / en pleine matinée, casques blancs en tête, sans nous soumettre,
+
+
+        avec un [escadron] serré où sont les cottes et les lances ; / quand ils frappent du pied, il n''est pas retenu.
+
+
+        Nous arrivâmes à une vague de la mer, au milieu de laquelle / étaient des Aḥābīsh, les uns tête nue, les autres casqués,
+
+
+        trois mille, et nous une élite : / trois cents, si nous sommes nombreux, ou quatre.
+
+
+        Nous les attaquions, la mort courant entre nous ; / nous les menions au bassin des trépas, et nous y buvions.
+
+
+        Les arcs de nabʿ se faisaient des présents, chez nous et chez eux, / et ce n''étaient que les [flèches] taillées de Yathrib,
+
+
+        et des [flèches] creusées, de la Ḥarma, de Ṣāʿid, / sur qui l''on répand le poison au moment de les faire.
+
+
+        Elles visent les corps des hommes, et parfois / passent, contre les pierres tendres, en claquant.
+
+
+        Des chevaux que tu vois dans l''espace, comme / des sauterelles du vent d''est qui vont et viennent dans le froid.
+
+
+        Quand nous nous rencontrâmes et que la meule tourna avec nous / (et il n''y a rien pour repousser ce qu''Allah a décrété),
+
+
+        nous les frappâmes, jusqu''à laisser leurs chefs, / dans la plaine, comme des troncs abattus,
+
+
+        du matin, jusqu''à revenir à nous le soir, / comme si notre ardeur était la chaleur d''un feu qui brûle.
+
+
+        Ils partirent en hâte, douloureux, comme / un nuage dont le vent a répandu l''eau, et qui s''en va.
+
+
+        Nous partîmes, notre arrière-garde lente, comme / des lions rassasiés de viande, à Bīsha.
+
+
+        Nous avons eu d''eux, et ces gens ont eu de nous ; et souvent / nous l''avons fait, mais ce qui est auprès d''Allah est plus vaste.
+
+
+        Notre meule tourna, et leur meule tourna, / et chacun fut rassasié de mal.
+
+
+        Nous sommes des gens qui ne voient pas la mort comme une honte / pour quiconque protège son honneur et le défend,
+
+
+        endurants aux coups du sort ; nous ne voyons / jamais, sur un mort, un œil de nous verser de larmes,
+
+
+        fils de la guerre, que rien n''embarrasse de ce que nous disons, / et que n''afflige pas ce qu''entraîne la guerre,
+
+
+        fils de la guerre : si nous triomphons, nous ne sommes pas grossiers, / et de ses griffes nous ne nous plaignons pas.
+
+
+        Nous étions un météore dont les gens craignent la chaleur, / dont s''écarte celui qui en est proche, et qui brûle.
+
+
+        Tu t''es glorifié contre moi, Ibn az-Zibaʿrā, alors que marchait / vers vous un poursuivant, à la fin de la nuit, sur vos traces.
+
+
+        Interroge donc, sur toi, dans les hauteurs de Maʿadd et chez d''autres / des gens : qui est dans la place la plus honteuse et la plus laide ?
+
+
+        À qui la guerre n''a-t-elle laissé aucun sujet de gloire, / et de qui la joue, au jour du malheur, est-elle la plus basse ?
+
+
+        Nous avons chargé, par la puissance d''Allah et la victoire, / contre vous, les pointes des lances braquées.
+
+
+        Les lances reviennent en vous, comme si leurs [plaies] / étaient les bouches d''outres dont l''eau jaillit.
+
+
+        Nous nous sommes dirigés vers les gens de l''étendard, et qui s''envole / à la mention de l''étendard est plus prompt à la louange.
+
+
+        Ils périrent, après avoir tendu la main et s''être abandonnés ; / Allah ne veut que Son ordre, et Il est le plus habile.'
+      en: 'We marched to them openly, at their camps, / in the forenoon, white helmets upon us, not humbling ourselves,
+
+
+        with a compact [squadron] in which are mail and lances; / when they strike with their feet, it is not held back.
+
+
+        We came to a wave of the sea, in whose midst / were Ahabish, some bareheaded and some helmeted,
+
+
+        three thousand, and we a chosen band: / three hundred, if we are many, or four.
+
+
+        We were attacking them, death running between us; / we led them to the basin of doom, and we drank from it.
+
+
+        The bows of nab'' exchanged gifts, among us and among them, / and these were only the cut [arrows] of Yathrib,
+
+
+        and hollowed ones, of the Harma, of Sa''id, / on which poison is scattered at the hour they are made.
+
+
+        They aim at the bodies of men, and at times / pass along the soft stones, clattering.
+
+
+        Horses that you see in the open as though they were / locusts of the east wind, coming and going in the cold.
+
+
+        When we met and the millstone turned with us / (and there is nothing to repel what Allah has decreed),
+
+
+        we struck them until we left their chiefs / in the plain like felled timber,
+
+
+        from morning until we recovered in the evening, / as though our ardour were the heat of a burning fire.
+
+
+        They went off in haste, in pain, as though they were / a cloud whose water the wind has poured out, departing.
+
+
+        We went off, our rearmost slow, as though we were / lions heavy with meat, at Bisha.
+
+
+        We had from them, and the people had from us; and often / we have done so, but what is with Allah is ampler.
+
+
+        Our millstone turned, and their millstone turned round, / and each was sated with evil.
+
+
+        We are people who do not see being killed as a disgrace / for anyone who protects his honour and defends it,
+
+
+        enduring under the blows of events; we do not see / ever, over one who has perished, an eye of ours shed tears,
+
+
+        sons of war, at a loss for nothing that we say, / nor grieved at what war brings on,
+
+
+        sons of war: if we triumph, we are not foul, / nor do we complain of its claws.
+
+
+        We were a meteor whose heat people fear, / from which he who is near it draws away, and which burns.
+
+
+        You boasted against me, Ibn az-Ziba''ra, when there travelled / after you a pursuer, at the end of the night, on your tracks.
+
+
+        Ask then of yourself, among the heights of Ma''add and others / of the people: who is in the most shameful place, and the ugliest?
+
+
+        And to whom has war left no cause for pride, / and whose cheek, on the day of trouble, is the most abased?
+
+
+        We charged, by the power of Allah and the victory, / upon you, the points of the spears levelled.
+
+
+        The lances return in you, as though their [wounds] / were the mouths of water-skins whose water spurts.
+
+
+        We made for the people of the banner, and whoever flies / at the mention of the banner is quicker to praise.
+
+
+        They perished, having given their hand and forsaken one another; / Allah wills only His order, and He is the most skilful.'
+      id: 'Kami berjalan kepada mereka terang-terangan di perkemahan mereka, / di waktu duha, memakai topi besi putih, tidak merendah,
+
+
+        dengan [pasukan] yang rapat, di dalamnya zirah dan tombak; / apabila mereka mengentakkan kaki-kakinya, ia tidak tertahan.
+
+
+        Kami datang kepada gelombang laut yang di tengahnya / orang-orang Ahabisy, ada yang tak bertopi besi dan ada yang bertopi,
+
+
+        tiga ribu, sedangkan kami orang-orang pilihan: / tiga ratus, jika kami banyak, atau empat.
+
+
+        Kami menyerang mereka, maut berjalan di antara kami; / kami membawa mereka ke telaga kebinasaan, dan kami pun meminumnya.
+
+
+        Busur-busur nab'' saling memberi hadiah pada kami dan pada mereka, / dan itu tidak lain [anak panah] Yatsrib yang dipotong,
+
+
+        dan yang dilubangi, dari Harm, buatan Sha''id, / yang ditaburi racun pada saat dibuat.
+
+
+        Ia mengarah ke tubuh orang-orang, dan kadang / lewat di sisi batu-batu lunak dengan bergemeretak.
+
+
+        Dan kuda-kuda yang engkau lihat di tanah lapang seakan / belalang angin timur yang bolak-balik dalam udara dingin.
+
+
+        Ketika kami bertemu dan batu kilangan berputar bersama kami / (dan tiada penolak bagi perkara yang telah ditetapkan Allah),
+
+
+        kami menebas mereka hingga kami tinggalkan para pemuka mereka / di dataran seperti kayu-kayu yang tumbang,
+
+
+        sejak pagi hingga kami sadar pada petang hari, / seakan nyala kami panas api yang membakar.
+
+
+        Mereka pergi dengan cepat, kesakitan, seakan / awan yang airnya ditumpahkan angin, lalu pergi.
+
+
+        Kami pergi, barisan akhir kami lambat, seakan kami / singa-singa yang kenyang daging di Bisyah.
+
+
+        Kami memperoleh dari mereka dan kaum itu memperoleh dari kami; dan sering / kami melakukannya, tetapi apa yang di sisi Allah lebih luas.
+
+
+        Batu kilangan kami berputar dan batu kilangan mereka berputar, / dan masing-masing telah kenyang dengan keburukan.
+
+
+        Kami orang-orang yang tidak memandang terbunuh sebagai aib / bagi setiap yang melindungi kehormatan dan membelanya,
+
+
+        tabah atas bencana-bencana masa; kami tidak pernah melihat / mata kami menitikkan air mata atas orang yang binasa,
+
+
+        putra-putra perang, yang tidak kesulitan dengan sesuatu yang kami ucapkan, / dan tidak bersedih atas apa yang dibawa perang,
+
+
+        putra-putra perang: jika menang, kami tidak berkata keji, / dan terhadap cakar-cakarnya kami tidak mengeluh.
+
+
+        Kami adalah bintang jatuh yang panasnya ditakuti manusia, / yang menjauh darinya siapa yang di dekatnya, dan ia menghanguskan.
+
+
+        Engkau berbangga atasku, Ibnu az-Ziba''ra, padahal telah berjalan / kepada kalian pengejar dari akhir malam, mengikuti jejak.
+
+
+        Maka tanyakanlah tentang dirimu di kalangan tinggi Ma''add dan selainnya / dari manusia: siapa yang paling hina dan paling buruk kedudukannya?
+
+
+        Dan siapa yang tidak disisakan perang baginya suatu kebanggaan, / dan siapa yang pipinya pada hari kesulitan paling rendah?
+
+
+        Kami menyerbu dengan daya Allah dan pertolongan-Nya suatu serbuan / terhadap kalian, sedangkan ujung-ujung tombak terarah.
+
+
+        Tombak-tombak kembali pada kalian, seakan [lukanya] / mulut-mulut kantong air yang airnya memancar.
+
+
+        Kami menuju para pemegang panji, dan siapa yang terbang / dengan penyebutan panji, ia lebih cepat dalam pujian.
+
+
+        Mereka binasa setelah menyerahkan tangan dan saling menelantarkan; / Allah tidak menghendaki selain perintah-Nya, dan Dia yang paling pandai berbuat.'
+  - kind: variant
+    folded: true
+    page: 55
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: وقال عبد الله بن الزبعري في يوم أحد وهو يومئذ مشرك بعد: يا غراب البين أسمعت فقل / إنما تنطق شيئا قد فعل إن للخير وللشرّ مدى / وكلا ذلك وجه وقبل والعطيّات خساس بينهم / وسواء قبر مثر ومقلّ كلّ عيش ونعيم زائل / وبنات الدهر يلعبن بكل أبلغا حسّان عنى آية / فقريض الشعر يشفى ذا الغلل كم ترى بالجر من جمجمة / وأكفّ قد أترّت ورجل وسرابيل حسان سرّيت / عن كماة أهلكوا في المنتزل كم قتلنا من كريم سيّد / ماجد الجدّين مقدام بطل صادق النجدة قرم بارع / غير ملتاث لدى وقع الأسل فسل المهراس ما ساكنه / بين أقحاف وهام كالحجل ليت أشياخى ببدر شهدوا / جزع الخزرج من وقع الأسل حين حكت بقباء بركها / واستحرّ القتل في عبد الأشل ثم خفّوا عند ذاكم رقّصا / رقص الحفّان يعلوا في الجبل فقتلنا الضعف من أشرافهم / وعدلنا ميل بدر فاعتدل لا ألوم النفس الا أننا / لو كررنا لفعلنا المفتعل بسيوف الهند تعلو هامهم / عللا تعلوهم بعد نهل'
+    text:
+      fr: 'Ibn Isḥāq dit : ʿAbd Allāh ibn az-Zibaʿrā dit au sujet du jour d''Uḥud, étant encore ce jour-là polythéiste :
+
+
+        Ô corbeau de la séparation, tu as fait entendre ; parle donc : / tu ne prononces que ce qui est déjà accompli.
+
+
+        Le bien et le mal ont un terme, / et tous deux ont un visage et une face.
+
+
+        Les dons sont, entre eux, chose vile ; / et pareille est la tombe du riche et du pauvre.
+
+
+        Toute vie, tout bonheur passe, / et les filles du temps se jouent de chacun.
+
+
+        Transmettez de moi à Ḥassān un signe, / car la poésie guérit qui a soif :
+
+
+        que de crânes tu vois au pied de la montagne, / de mains tranchées et de pieds,
+
+
+        de belles cuirasses ôtées / à des guerriers qui ont péri là où ils descendirent !
+
+
+        Que de nobles, de seigneurs, nous avons tués, / glorieux par leurs deux aïeux, intrépides, héros,
+
+
+        vrais dans la bravoure, chefs excellents, / non mous quand tombent les lances !
+
+
+        Interroge al-Mihrās : qui l''habite, / entre des crânes et des têtes comme des perdrix ?
+
+
+        Ah, si mes anciens, à Badr, avaient vu / les Khazraj gémir de la chute des lances,
+
+
+        quand, à Qubāʾ, [la guerre] s''accroupit / et que la tuerie s''échauffa parmi ʿAbd al-Ashal !
+
+
+        Alors ils furent légers, en dansant, / comme dansent les autruchons qui montent dans la montagne.
+
+
+        Nous avons tué le double de leurs nobles / et redressé le penchant de Badr, et il fut droit.
+
+
+        Je ne me blâme de rien, sinon / que si nous étions revenus, nous aurions fait la chose jusqu''au bout,
+
+
+        avec des sabres de l''Inde qui s''élèvent sur leurs têtes, / second abreuvement qui vient sur eux après un premier.'
+      en: 'Ibn Ishaq said: ''Abdullah ibn az-Ziba''ra said about the day of Uhud, being still on that day a polytheist:
+
+
+        O raven of parting, you have made yourself heard; speak then: / you utter only a thing already done.
+
+
+        Good and evil have a term, / and both of them have a face and a front.
+
+
+        Gifts are, among them, a paltry thing; / and alike are the grave of the rich and of the poor.
+
+
+        Every life and every bliss passes away, / and the daughters of time make sport of everyone.
+
+
+        Convey from me to Hassan a sign, / for the making of verse heals him who thirsts:
+
+
+        how many a skull you see at the mountain''s foot, / and hands cut off, and feet,
+
+
+        and fine coats of mail stripped / from warriors who perished where they alighted!
+
+
+        How many a noble man, a lord, have we killed, / glorious in both his grandfathers, bold, a hero,
+
+
+        true in bravery, an excellent chief, / not slack at the fall of the spears!
+
+
+        Ask al-Mihras who dwells in it, / between skulls and heads like partridges.
+
+
+        Ah, would that my elders at Badr had witnessed / the grief of the Khazraj at the fall of the spears,
+
+
+        when at Quba'' [war] knelt down / and the killing grew hot among ''Abd al-Ashal!
+
+
+        Then they were light, dancing, / as dance the young ostriches climbing the mountain.
+
+
+        We killed double the number of their nobles / and set straight the tilt of Badr, and it became even.
+
+
+        I blame myself for nothing, except / that had we returned, we would have done the deed in full,
+
+
+        with swords of India rising over their heads, / a second draught coming over them after a first.'
+      id: 'Ibnu Ishaq berkata: ''Abdullah bin az-Ziba''ra berkata tentang hari Uhud, ketika itu ia masih musyrik:
+
+
+        Wahai gagak perpisahan, engkau telah memperdengarkan, maka berkatalah: / engkau hanya mengucapkan sesuatu yang telah terjadi.
+
+
+        Sungguh kebaikan dan keburukan memiliki batas akhir, / dan keduanya memiliki wajah dan hadapan.
+
+
+        Pemberian-pemberian itu hina di antara mereka; / dan sama saja kubur orang kaya dan orang miskin.
+
+
+        Setiap kehidupan dan kenikmatan lenyap, / dan putri-putri masa mempermainkan setiap orang.
+
+
+        Sampaikanlah kepada Hassan dariku suatu tanda, / karena gubahan syair menyembuhkan orang yang haus:
+
+
+        betapa banyak tengkorak engkau lihat di kaki gunung, / dan telapak tangan yang terpotong, dan kaki,
+
+
+        dan zirah-zirah indah yang dilucuti / dari para prajurit yang dibinasakan di tempat mereka turun!
+
+
+        Betapa banyak orang mulia, pemimpin, telah kami bunuh, / agung kedua kakeknya, pemberani, pahlawan,
+
+
+        benar keberaniannya, pemuka yang unggul, / tidak lemah ketika tombak-tombak berjatuhan!
+
+
+        Tanyalah al-Mihras siapa penghuninya, / di antara tengkorak dan kepala seperti burung puyuh.
+
+
+        Andai para sesepuhku di Badar menyaksikan / keluh kesah Khazraj karena jatuhnya tombak,
+
+
+        ketika di Quba'' [perang] itu menderum / dan pembunuhan memanas di ''Abdul Asyal!
+
+
+        Kemudian ketika itu mereka menjadi ringan, menari, / seperti tarian anak burung unta yang naik di gunung.
+
+
+        Kami membunuh dua kali lipat dari para bangsawan mereka / dan meluruskan condongnya Badar, maka ia pun lurus.
+
+
+        Aku tidak mencela diriku, kecuali bahwa / seandainya kami berbalik, tentu kami melakukan perbuatan itu tuntas,
+
+
+        dengan pedang-pedang India yang menjulang di atas kepala mereka, / minuman kedua yang menimpa mereka sesudah yang pertama.'
+  - kind: variant
+    folded: true
+    page: 56
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: فأجابه حسّان بن ثابت رضي الله عنه: ذهبت بابن الزبعري وقعة / كان منا الفضل فيها لو عدل ولقد نلتم ونلنا منكم / وكذاك الحرب أحيانا دول نضع الأسياف في أكتافكم / حيث نهوى عللا بعد نهل نخرج الأصبح من أستاهكم / كسلاح النيب يأكلن العصل إذ تولّون على أعقابكم / هربا في الشعب أشباه الرسل إذ شددنا شدّة صادقة / فأجأناكم الى سفح الجبل يخناطيل كأشداق الملا / من يلاقوه من الناس يهل ضاق عنا الشعب إذ نجزعه / وملأنا الفرط منه والرجل برجال لستم أمثالهم / أيدوا جبريل نصرا فنزل وعلونا يوم بدر بالتقى / طاعة الله وتصديق الرسل وقتلنا كل رأس منهم / وقتلنا كل جحجاح رفل وتركتا في قريش عورة / يوم بدر وأحاديث المثل ورسول الله حقا شاهدا / يوم بدر والتنابيل الهبل في قريش من جموع جمعوا / مثل ما يجمع في الخصب الهمل نحن لا أمثالكم ولد استها / نحضر البأس إذا البأس نزل'
+    text:
+      fr: 'Ibn Isḥāq dit : Ḥassān ibn Thābit, qu''Allah l''agrée, lui répondit :
+
+
+        Une bataille a emporté Ibn az-Zibaʿrā, / où l''avantage eût été à nous, s''il avait été juste.
+
+
+        Vous avez eu [de nous], et nous avons eu de vous ; / ainsi la guerre, parfois, va tour à tour.
+
+
+        Nous posons les sabres sur vos épaules, / là où nous désirons, second abreuvement après un premier ;
+
+
+        nous faisons sortir de vos derrières l''[eau] trouble, / comme la fiente des vieilles chamelles qui mangent le ʿaṣal,
+
+
+        quand vous tournez les talons, / fuyant dans le ravin, pareils à des troupeaux,
+
+
+        quand nous avons chargé d''une charge vraie / et vous avons acculés au pied de la montagne,
+
+
+        avec des bandes comme les commissures du désert ; / quiconque des gens les rencontre est épouvanté.
+
+
+        Le ravin fut étroit pour nous quand nous le traversâmes, / et nous emplîmes de nous ses hauteurs et ses fonds,
+
+
+        d''hommes dont vous n''êtes pas les pareils, / soutenus : Jibrīl est descendu en secours.
+
+
+        Nous l''avons emporté, le jour de Badr, par la piété, / l''obéissance à Allah et la foi dans les messagers.
+
+
+        Nous avons tué chacun de leurs chefs / et tué chacun de leurs seigneurs à la longue traîne,
+
+
+        et laissé dans Quraysh une honte, / le jour de Badr, et des récits passés en proverbe,
+
+
+        le Messager d''Allah étant vraiment présent, / le jour de Badr, et les nains stupides,
+
+
+        chez Quraysh, d''entre les troupes qu''ils rassemblèrent, / comme on rassemble, dans l''abondance, les bêtes laissées libres.
+
+
+        C''est nous, et non vos pareils, les enfants de son derrière, / qui sommes présents au combat quand descend le combat.'
+      en: 'Ibn Ishaq said: Hassan ibn Thabit, may Allah be pleased with him, answered him:
+
+
+        A battle has carried off Ibn az-Ziba''ra, / in which the advantage would have been ours, had he been just.
+
+
+        You have had [from us], and we have had from you; / thus war, at times, goes by turns.
+
+
+        We lay the swords upon your shoulders, / where we desire, a second draught after a first;
+
+
+        we bring out from your behinds the turbid [water], / like the dung of old she-camels that eat the ''asal,
+
+
+        when you turn upon your heels, / fleeing into the ravine, like herds,
+
+
+        when we charged with a true charge / and drove you back to the foot of the mountain,
+
+
+        with bands like the corners of the desert; / whoever of people meets them is terrified.
+
+
+        The ravine was too narrow for us when we crossed it, / and we filled with us its heights and its beds,
+
+
+        with men whose like you are not, / supported: Jibril came down in help.
+
+
+        We prevailed on the day of Badr by piety, / obedience to Allah and belief in the messengers.
+
+
+        We killed every chief of them / and killed every lord with trailing robe,
+
+
+        and left in Quraysh a shame, / on the day of Badr, and stories told as proverbs,
+
+
+        the Messenger of Allah being truly present, / on the day of Badr, and the stupid dwarfs,
+
+
+        among Quraysh, of the troops they gathered, / as there are gathered in abundance the beasts left loose.
+
+
+        It is we, and not your like, children of her behind, / who are present at the fight when the fight comes down.'
+      id: 'Ibnu Ishaq berkata: Hassan bin Tsabit, semoga Allah meridainya, menjawabnya:
+
+
+        Suatu pertempuran telah membawa pergi Ibnu az-Ziba''ra, / yang keunggulan di dalamnya milik kami seandainya ia adil.
+
+
+        Kalian telah memperoleh [dari kami] dan kami memperoleh dari kalian; / demikianlah perang, kadang bergilir.
+
+
+        Kami meletakkan pedang-pedang di pundak kalian, / di tempat yang kami inginkan, minuman kedua sesudah yang pertama;
+
+
+        kami mengeluarkan dari dubur kalian [air] yang keruh, / seperti kotoran unta tua yang memakan ''ashal,
+
+
+        ketika kalian berbalik di atas tumit kalian, / lari di jurang, serupa kawanan ternak,
+
+
+        ketika kami menyerbu dengan serbuan yang benar / dan mendesak kalian ke kaki gunung,
+
+
+        dengan rombongan seperti sudut-sudut padang; / siapa dari manusia yang menjumpainya menjadi ngeri.
+
+
+        Jurang itu sempit bagi kami ketika kami melintasinya, / dan kami memenuhi dengan kami ketinggian dan alirannya,
+
+
+        dengan orang-orang yang kalian bukan tandingannya, / dikuatkan: Jibril turun sebagai pertolongan.
+
+
+        Kami unggul pada hari Badar dengan ketakwaan, / ketaatan kepada Allah dan pembenaran para rasul.
+
+
+        Kami membunuh setiap kepala dari mereka / dan membunuh setiap tuan yang panjang jubahnya,
+
+
+        dan meninggalkan pada Quraisy suatu aib / pada hari Badar, dan cerita-cerita yang menjadi perumpamaan,
+
+
+        sedangkan Rasulullah sungguh hadir / pada hari Badar, dan orang-orang kerdil yang dungu,
+
+
+        pada Quraisy, dari kumpulan yang mereka himpun, / seperti dihimpunnya ternak lepas pada masa subur.
+
+
+        Kamilah, bukan yang serupa kalian, anak-anak duburnya, / yang hadir dalam pertempuran apabila pertempuran turun.'
+  quiz:
+  - block: 2
+    question:
+      ar: ماذا يفعل الصحابة إذا أراد رسول الله ﷺ شيئا في قول كعب؟
+      fr: Que font-ils, dit Kaʿb, quand le Messager d'Allah ﷺ désire une chose ?
+      en: What do they do, says Ka'b, when the Messenger of Allah ﷺ desires a thing?
+      id: Apa yang mereka lakukan, kata Ka'b, apabila Rasulullah ﷺ menghendaki sesuatu?
+    options:
+      ar:
+      - يطيعون ويسمعون
+      - يتأخرون
+      - يختلفون
+      - يسألون المال
+      fr:
+      - Ils obéissent et écoutent
+      - Ils traînent
+      - Ils se disputent
+      - Ils demandent de l'argent
+      en:
+      - They obey and listen
+      - They lag
+      - They dispute
+      - They ask for money
+      id:
+      - Mereka taat dan mendengar
+      - Mereka berlambat-lambat
+      - Mereka berselisih
+      - Mereka meminta harta
+  - block: 2
+    question:
+      ar: لمن الأمر أجمع في آخر الأبيات؟
+      fr: À qui appartient l'affaire tout entière ?
+      en: To whom does the whole affair belong?
+      id: Milik siapa urusan itu seluruhnya?
+    options:
+      ar:
+      - لله
+      - لقريش
+      - للأنصار
+      - للسيوف
+      fr:
+      - À Allah
+      - À Quraysh
+      - Aux Anṣār
+      - Aux sabres
+      en:
+      - To Allah
+      - To Quraysh
+      - To the Ansar
+      - To the swords
+      id:
+      - Milik Allah
+      - Milik Quraisy
+      - Milik Anshar
+      - Milik pedang
+  - block: 2
+    question:
+      ar: ماذا قال سراتهم لما نزل المشركون بالعرض؟
+      fr: Que dirent leurs chefs quand l'ennemi campa à al-ʿIrḍ ?
+      en: What did their chiefs say when the enemy camped at al-'Ird?
+      id: Apa kata para pemimpin mereka ketika musuh berkemah di al-'Irdh?
+    options:
+      ar:
+      - علام نزرع إذا لم نمنع العرض
+      - نترك المدينة
+      - نصالحهم
+      - ننتظر العام المقبل
+      fr:
+      - « Pourquoi semer, si nous ne le défendons pas ? »
+      - « Quittons Médine »
+      - « Faisons la paix »
+      - « Attendons l'an prochain »
+      en:
+      - '"Why do we sow, if we do not defend it?"'
+      - '"Let us leave Medina"'
+      - '"Let us make peace"'
+      - '"Let us wait for next year"'
+      id:
+      - '"Untuk apa bertanam jika tidak membelanya?"'
+      - '"Kita tinggalkan Madinah"'
+      - '"Kita berdamai"'
+      - '"Kita tunggu tahun depan"'
+- id: poemes.03
+  title:
+    ar: كعب يبكي شهداء أحد
+    fr: Kaʿb pleure les martyrs
+    en: Ka'b weeps for the martyrs
+    id: Ka'b menangisi para syuhada
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 56
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق وقال كعب يبكى حمزة ومن قتل من المسلمين يوم أحد رضي الله عنهم: نشجت وهل لك من منشج / وكنت متى تدّكر تلجج تذكر قوم أتانى لهم / أحاديث في الزمن الأعوج فقلبك من ذكرهم خافق / من الشوق والحزن المنضج وقتلاهم في جنان النعيم / كرام المداخل والمخرج بما صبروا تحت ظل اللواء / لواء الرسول بذي الاضوج غداة أجابت بأسيافها / جميعا بنو الأوس والخزرج وأشياع احمد إذ شايعوا / على الحق ذي النور والمنهج فما برحوا يضربون الكماة / ويمضون في القسطل المرهج كذلك حتى دعاهم مليك / الى جنة دوحة المولج وكلهم مات حر البلاء / على ملة الله لم يحرج كحمزة لما وفي صادقا / بذي هبة صارم سلجج فلاقاه عبد بنى نوفل / يبربر كالجمل الأدعج فأوجره حربة كالشهاب / تلهب في اللهب الموهج ونعمان أوفى بميثاقه / وحنظلة الخير لم يحنج عن الحق حتى غدت روحه / الى منزل فاخر الزبرج أولئك لا من ثوى منكم / من النار في الدرك المرتج'
+    text:
+      fr: 'Ibn Isḥāq dit : Kaʿb dit, pleurant Ḥamza et ceux des musulmans qui furent tués le jour d''Uḥud, qu''Allah les agrée :
+
+
+        Tu as sangloté : as-tu donc de quoi sangloter ? / Quand le souvenir te vient, tu ne le lâches plus.
+
+
+        Souvenir de gens dont me sont parvenus / des récits, en ce temps tortueux.
+
+
+        Ton cœur, à leur souvenir, palpite / de désir et de tristesse brûlante.
+
+
+        Leurs morts sont dans les jardins de la félicité, / nobles par leurs entrées et par leur sortie,
+
+
+        pour avoir enduré à l''ombre de l''étendard, / l''étendard du Messager, à Dhū al-Aḍwaj,
+
+
+        au matin où répondirent, de leurs sabres, / tous ensemble, les Banū al-Aws et les Khazraj,
+
+
+        et les partisans d''Aḥmad, quand ils le suivirent / sur la vérité, qui a la lumière et la voie.
+
+
+        Ils ne cessèrent de frapper les braves / et d''avancer dans la poussière soulevée,
+
+
+        jusqu''à ce qu''un Roi les appelât / vers un Paradis aux grands arbres à l''entrée.
+
+
+        Chacun d''eux mourut, pur dans l''épreuve, / sur la religion d''Allah, sans faute,
+
+
+        comme Ḥamza, quand il tint parole, véridique, / avec un sabre vif, tranchant, effilé.
+
+
+        L''esclave des Banū Nawfal le rencontra, / grondant comme le chameau noir,
+
+
+        et lui planta un javelot comme un météore / qui flambe dans la flamme ardente.
+
+
+        Nuʿmān fut fidèle à son pacte, / et Ḥanẓala le bon ne se détourna pas
+
+
+        de la vérité, jusqu''à ce que son âme partît / vers une demeure aux splendides ornements.
+
+
+        Ceux-là, et non ceux d''entre vous qui demeurent / au plus bas degré du Feu, verrouillé.'
+      en: 'Ibn Ishaq said: Ka''b said, weeping for Hamza and those of the Muslims who were killed on the day of Uhud, may Allah be pleased with them:
+
+
+        You sobbed: have you then cause to sob? / When remembrance comes to you, you do not let it go.
+
+
+        Remembrance of people of whom there reached me / tales, in this crooked time.
+
+
+        Your heart, at their remembrance, throbs / with longing and burning grief.
+
+
+        Their slain are in the gardens of bliss, / noble in their entrances and their exit,
+
+
+        for having endured in the shade of the banner, / the banner of the Messenger, at Dhu al-Adwaj,
+
+
+        on the morning when there answered with their swords, / all together, the Banu al-Aws and the Khazraj,
+
+
+        and the followers of Ahmad, when they followed him / upon the truth, which has the light and the way.
+
+
+        They did not cease to strike the brave / and to advance in the raised dust,
+
+
+        until a King called them / to a Paradise with great trees at its entrance.
+
+
+        Each of them died, pure in the trial, / upon the religion of Allah, without fault,
+
+
+        like Hamza, when he kept his word, truthful, / with a quick sword, cutting, sharp.
+
+
+        The slave of the Banu Nawfal met him, / growling like the black camel,
+
+
+        and drove into him a javelin like a meteor / that blazes in the burning flame.
+
+
+        Nu''man was faithful to his pact, / and Hanzala the good did not turn aside
+
+
+        from the truth, until his soul went / to a dwelling of splendid ornament.
+
+
+        Those, and not the ones of you who dwell / in the lowest level of the Fire, locked.'
+      id: 'Ibnu Ishaq berkata: Ka''b berkata menangisi Hamzah dan kaum muslimin yang terbunuh pada hari Uhud, semoga Allah meridai mereka:
+
+
+        Engkau terisak: adakah bagimu alasan untuk terisak? / Apabila engkau teringat, engkau tidak melepaskannya.
+
+
+        Kenangan akan orang-orang yang tentang mereka sampai kepadaku / kisah-kisah pada zaman yang bengkok ini.
+
+
+        Maka hatimu berdebar karena mengingat mereka, / karena rindu dan kesedihan yang membakar.
+
+
+        Yang terbunuh dari mereka di surga-surga kenikmatan, / mulia tempat masuk dan tempat keluarnya,
+
+
+        karena mereka bersabar di bawah naungan panji, / panji Rasul di Dzu al-Adhwaj,
+
+
+        pada pagi ketika menjawab dengan pedang-pedang mereka, / seluruhnya, Bani al-Aus dan al-Khazraj,
+
+
+        dan para pengikut Ahmad, ketika mereka mengikutinya / di atas kebenaran yang memiliki cahaya dan jalan.
+
+
+        Mereka terus memukul para pemberani / dan maju di tengah debu yang beterbangan,
+
+
+        hingga seorang Raja memanggil mereka / ke surga yang pepohonan besarnya di pintu masuk.
+
+
+        Masing-masing mereka mati, murni dalam ujian, / di atas agama Allah, tanpa dosa,
+
+
+        seperti Hamzah ketika menepati janji dengan jujur, / dengan pedang yang gesit, tajam, runcing.
+
+
+        Budak Bani Naufal menemuinya, / menggeram seperti unta hitam,
+
+
+        lalu menancapkan kepadanya tombak bagaikan meteor / yang menyala dalam nyala api yang berkobar.
+
+
+        Nu''man setia kepada perjanjiannya, / dan Hanzhalah yang baik tidak berpaling
+
+
+        dari kebenaran, hingga ruhnya pergi / ke tempat tinggal yang indah perhiasannya.
+
+
+        Merekalah, bukan orang-orang dari kalian yang menetap / di tingkat terbawah neraka yang terkunci.'
+  - kind: variant
+    folded: true
+    page: 57
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق وقال حسان بن ثابت يبكى حمزة ومن أصيب من المسلمين يوم أحد وهي على رويّ قصيدة أمية بن أبى الصلت في قتلى المشركين يوم بدر. قال ابن هشام: ومن أهل العلم بالشعر من ينكر هذه لحسان والله أعلم: يامى قومي فاندبى بسحيرة شجو النوائح / كالحاملات الوقر بالثقل الملحات الدوالح المعولات الخامشات وجوه حرات صحائح / وكأن سيل دموعها الأنصاب تخضب بالذبائح ينقضن أشعارا لهن هناك بادية المسائح / وكأنها أذناب خيل بالضحى شمس روامح من بين مشرور ومجزور يذعذع بالبوارح / يبكين شجو مسلبات كدحتهن الكوادح ولقد أصاب قلوبها مجل له جلب قوارح / إذ أقصد الحدثان من كنا نرجى إذ نشايح أصحاب أحد غالهم دهر ألم له جوارح / من كان فارسنا وحامينا إذا بعث المسالح يا حمز لا والله لا أنساك ما صر اللقائح / لمناخ أيتام وأضياف وأرملة تلامح ولما ينوب الدهر في حرب لحرب وهي لاقح / يا فارسا يا مدرها يا حمز قد كنت المصامح عنا شديدات الخطوب إذا ينوب لهن فادح / ذكرتني أسد الرسول وذاك مدرهنا المنافح عنا وكان يعدّ إذ عد الشريفون الجحاجح / يعلو القماقم جهرة سبط اليدين أغرّ واضح لا طائش رعش ولا ذو علة بالحمل آنح / بحر فليس يغبّ جارا منه سيب أو منادح أودى شباب الى الحفائظ والثقيلون المراجح / المطعمون إذا المشاتي ما يصفقهن ناضح لحم الجلاد وفوقه من شحمة شطب شرائح / ليدافعوا عن جارهم ما رام ذو الضغن المكاشح لهفي لشبان رزئناهم كأنهم المصابح / شم بطارقة غطارفة خضارمة مسامح المشترون الحمد بالأموال ان الحمد رابح / والجامزون بلجمهم يوما إذا ما صاح صائح من كان يرمى بالنواقر من زمان غير صالح / ما ان تزال ركابه يرسمن في غبر صحاصح راحت تباري وهو في كرب صدورهم رواشح / حتى تئوب له المعالي ليس من فوز السفائح يا حمز قد أوحدتنى كالعود شذبه الكوافح / أشكو إليك وفوقك الترب المكوّر والصفائح من جندل يلقيه فوقك إذ أجاد الضرح ضارح / في واسع يحشونه بالترب سوّته المماسح فعزاؤنا أنا نقول وقولنا برح بوارح / من كان أمسى وهو عما أوقع الحدثان جانح فليأتنا فلتبك عيناه لهلكانا النوافح / القائلين الفاعلين ذوى السماحة والممادح من لا يزال ندي يديه له طوال الدهر مائح قال ابن هشام وأكثر أهل العلم بالشعر ينكرها لحسان.'
+    text:
+      fr: 'Ibn Isḥāq dit : et Ḥassān ibn Thābit dit, pleurant Ḥamza et ceux des musulmans qui furent atteints le jour d''Uḥud, sur la rime du poème d''Umayya ibn Abī aṣ-Ṣalt sur les tués polythéistes du jour de Badr. Ibn Hishām dit : il y a des connaisseurs de la poésie qui nient que ce poème soit de Ḥassān, et Allah sait mieux :
+
+
+        Ô Mayya, lève-toi et lamente, au point du jour, / de la peine des pleureuses,
+
+
+        comme celles qui portent la charge, sous le poids, / tenaces, accablées,
+
+
+        qui crient et se griffent le visage, / de femmes libres, intactes.
+
+
+        Le flot de leurs larmes est comme les pierres dressées / que teint le [sang] des victimes.
+
+
+        Elles y défont leurs cheveux, / les tresses découvertes,
+
+
+        comme des queues de chevaux, au matin, / rétifs, qui ruent,
+
+
+        [cheveux] en partie tressés, en partie coupés, / qu''éparpillent les vents contraires.
+
+
+        Elles pleurent leur peine, en habits de deuil, / meurtries par ce qui meurtrit.
+
+
+        Leurs cœurs ont été atteints d''une blessure / aux croûtes douloureuses,
+
+
+        quand le sort a frappé ceux en qui / nous espérions quand nous étions sur nos gardes,
+
+
+        les compagnons d''Uḥud, que détruisit / un temps funeste, qui a des griffes :
+
+
+        celui qui était notre cavalier et notre protecteur / quand on envoyait les hommes d''armes.
+
+
+        Ô Ḥamza, non, par Allah, je ne t''oublierai pas, / tant qu''on liera le pis des chamelles,
+
+
+        pour la halte des orphelins, des hôtes, / de la veuve au regard furtif,
+
+
+        et pour ce qu''amène le temps, dans une guerre / qui suit une guerre, et qui est féconde.
+
+
+        Ô cavalier, ô orateur, / ô Ḥamza, tu étais celui qui repoussait
+
+
+        loin de nous les graves affaires, / quand il en survenait une accablante.
+
+
+        Tu m''as rappelé le Lion du Messager, / lui, notre champion, qui nous défendait,
+
+
+        et il était compté, quand on comptait / les nobles, les seigneurs.
+
+
+        Il dépasse les grands, au grand jour, / aux mains généreuses, éclatant, lumineux,
+
+
+        ni léger, ni tremblant, / ni soufflant, malade, sous la charge,
+
+
+        une mer : ne manque pas à un voisin / son don, ou ses largesses.
+
+
+        Ont péri les jeunes hommes de l''honneur gardé, / les graves, les pondérés,
+
+
+        qui nourrissent, quand les hivers / n''ont pas de quoi presser le lait,
+
+
+        de la chair des chameaux solides, sur laquelle / il y a, de graisse, des bandes tranchées,
+
+
+        pour défendre leur voisin / contre ce que veut l''homme de haine, l''ennemi.
+
+
+        Ah, je soupire sur des jeunes hommes que nous avons perdus, / comme s''ils étaient des lampes,
+
+
+        hauts, patrices, magnanimes, / larges, généreux,
+
+
+        qui achètent la louange par leurs biens : / la louange est un gain,
+
+
+        et qui bondissent avec leurs mors, / un jour, quand crie celui qui crie.
+
+
+        Quelqu''un était frappé des traits / d''un temps sans bonté :
+
+
+        ses montures ne cessent de marcher, / dans les étendues poudreuses,
+
+
+        rivalisant, lui en peine, / leurs poitrails ruisselants,
+
+
+        jusqu''à ce que lui reviennent les hauteurs ; / ce n''est pas le gain des flèches de hasard.
+
+
+        Ô Ḥamza, tu m''as laissé seul comme le rameau / qu''ont ébranché les coups.
+
+
+        Je me plains à toi, alors que sur toi / est la terre amassée, et les dalles
+
+
+        de pierre qu''a jetées sur toi, / quand il a bien creusé la fosse, celui qui creuse,
+
+
+        dans un [lieu] vaste qu''on remplit / de terre, et que lissent les truelles.
+
+
+        Notre consolation est que nous disons, / et notre parole est dure peine :
+
+
+        que celui qui, au soir, se trouve détourné / de ce que le sort a fait arriver
+
+
+        vienne à nous, et que ses yeux pleurent / nos morts, bons,
+
+
+        qui disent, qui font, / hommes de largesse et de louanges,
+
+
+        celui dont la générosité des deux mains, / tout au long du temps, fait puiser.
+
+
+        Ibn Hishām dit : la plupart des connaisseurs de la poésie nient qu''il soit de Ḥassān.'
+      en: 'Ibn Ishaq said: and Hassan ibn Thabit said, mourning Hamza and those of the Muslims who were struck on the day of Uhud, on the rhyme of the poem of Umayya ibn Abi as-Salt about the slain polytheists of the day of Badr. Ibn Hisham said: there are among those with knowledge of poetry some who deny that this is by Hassan, and Allah knows best:
+
+
+        O Mayya, rise and lament, before dawn, / with the grief of the mourners,
+
+
+        like those who carry the load, beneath the weight, / persistent, burdened,
+
+
+        who wail and scratch the faces / of free women, unblemished.
+
+
+        The flow of their tears is as the set-up stones / dyed with [the blood of] victims.
+
+
+        They undo there their hair, / the locks uncovered,
+
+
+        as though they were tails of horses, in the forenoon, / restive, kicking,
+
+
+        some plaited and some cut, / scattered by the contrary winds.
+
+
+        They weep their grief, in mourning clothes, / bruised by what bruises.
+
+
+        Their hearts have been struck with a sore / whose scabs are painful,
+
+
+        when fate hit those in whom / we hoped when we were on our guard,
+
+
+        the companions of Uhud, whom there destroyed / a time that befell, which has claws:
+
+
+        him who was our horseman and our protector / when the armed men were sent out.
+
+
+        O Hamza, no, by Allah, I shall not forget you, / as long as the udders of she-camels are tied,
+
+
+        for the halting place of orphans, guests / and the widow of furtive glance,
+
+
+        and for what time brings, in a war / after a war, and it is fertile.
+
+
+        O horseman, O spokesman, / O Hamza, you were the one who repelled
+
+
+        from us the grave affairs, / when there came of them a crushing one.
+
+
+        You have reminded me of the Lion of the Messenger, / who was our champion, defending
+
+
+        us, and was counted, when there were counted / the noble, the lords.
+
+
+        He overtops the great, openly, / free of hand, radiant, bright,
+
+
+        not light, not trembling, / not one who, ailing, groans beneath the load,
+
+
+        a sea: there does not fail a neighbour / a gift from him, or bounties.
+
+
+        Gone are the young men of guarded honour, / the grave, the weighty,
+
+
+        who feed, when the winters / have none to press out the milk,
+
+
+        with the flesh of sturdy camels, over which / are, of its fat, sliced strips,
+
+
+        to defend their neighbour / from what is sought by the man of rancour, the foe.
+
+
+        Ah, I sigh for young men we have lost, / as though they were lamps,
+
+
+        lofty, patricians, magnanimous, / ample, generous,
+
+
+        who buy praise with wealth: / praise is a gain,
+
+
+        and who leap with their bridles / one day, when he who cries cries out.
+
+
+        Whoever was shot with the hitting arrows / of a time that is not good,
+
+
+        his mounts do not cease to pace / in dusty wastes,
+
+
+        vying, he in distress, / their breasts sweating,
+
+
+        until the heights return to him; / it is not of the winning of the lot-arrows.
+
+
+        O Hamza, you have left me alone like the bough / trimmed by the blows.
+
+
+        I complain to you, when over you / is the heaped earth, and the slabs
+
+
+        of stone that he cast over you, / when he dug the grave well, the digger,
+
+
+        in a wide [place] that they fill / with earth, levelled by the trowels.
+
+
+        Our consolation is that we say, / and our saying is a sore distress:
+
+
+        whoever has come to evening turned aside / from what fate has made to happen,
+
+
+        let him come to us, and let his eyes weep / for our good dead,
+
+
+        who say, who do, / men of bounty and praises,
+
+
+        him the generosity of whose hands / through the length of time gives to draw.
+
+
+        Ibn Hisham said: most people with knowledge of poetry deny that it is by Hassan.'
+      id: 'Ibnu Ishaq berkata: dan Hassan bin Tsabit berkata, menangisi Hamzah dan kaum muslimin yang tertimpa pada hari Uhud, dengan rima kasidah Umayyah bin Abi ash-Shalt tentang orang-orang musyrik yang terbunuh pada hari Badar. Ibnu Hisyam berkata: di antara ahli syair ada yang mengingkari ini sebagai milik Hassan, dan Allah lebih mengetahui:
+
+
+        Wahai Mayya, bangkitlah dan merataplah menjelang fajar / dengan kesedihan para peratap,
+
+
+        seperti yang memikul muatan dengan berat, / yang bersikeras, yang terbebani,
+
+
+        yang meraung dan mencakar wajah / para perempuan merdeka yang bersih.
+
+
+        Seakan aliran air mata mereka batu-batu tegak / yang diwarnai dengan [darah] sembelihan.
+
+
+        Mereka mengurai rambut mereka di sana, / tersingkap kepangnya,
+
+
+        seakan-akan ekor-ekor kuda di waktu duha, / yang binal, yang menendang,
+
+
+        ada yang dikepang dan ada yang dipotong, / diserakkan angin yang berlawanan.
+
+
+        Mereka menangisi kesedihan, berpakaian berkabung, / dilukai oleh yang melukai.
+
+
+        Hati mereka telah ditimpa lepuh / yang keropengnya menyakitkan,
+
+
+        ketika bencana mengenai orang-orang yang / kami harapkan ketika kami berjaga-jaga,
+
+
+        para sahabat Uhud yang dihancurkan / masa yang menimpa, yang memiliki cakar:
+
+
+        orang yang dahulu penunggang kuda dan pelindung kami / apabila orang-orang bersenjata diutus.
+
+
+        Wahai Hamzah, tidak, demi Allah, aku tidak akan melupakanmu / selama ambing unta-unta perahan diikat,
+
+
+        untuk persinggahan anak yatim, para tamu / dan janda yang melirik,
+
+
+        dan untuk apa yang ditimpakan masa dalam perang / sesudah perang, dan ia subur.
+
+
+        Wahai penunggang kuda, wahai juru bicara, / wahai Hamzah, dahulu engkaulah yang menolak
+
+
+        dari kami perkara-perkara berat / apabila datang yang memberatkan darinya.
+
+
+        Engkau mengingatkanku akan Singa Rasul, / dan dialah juru bicara kami yang membela
+
+
+        kami, dan ia dihitung apabila dihitung / orang-orang mulia, para tuan.
+
+
+        Ia melampaui para pembesar secara terang, / dermawan kedua tangannya, bersinar, cerah,
+
+
+        tidak ringan, tidak gemetar, / dan tidak sakit, yang mengerang karena beban,
+
+
+        lautan: tidak putus bagi tetangga / pemberian darinya, atau kelapangan.
+
+
+        Telah binasa para pemuda penjaga kehormatan, / yang berat, yang berbobot,
+
+
+        yang memberi makan apabila musim-musim dingin / tidak ada yang memeras susunya,
+
+
+        daging unta-unta kuat, dan di atasnya / dari lemaknya irisan-irisan panjang,
+
+
+        untuk membela tetangga mereka / dari apa yang diinginkan orang pendendam, musuh.
+
+
+        Alangkah pilunya aku atas para pemuda yang hilang dari kami, / seakan mereka pelita-pelita,
+
+
+        tinggi, bangsawan, mulia, / lapang, pemurah,
+
+
+        yang membeli pujian dengan harta: / sungguh pujian itu keuntungan,
+
+
+        dan yang melompat dengan kendali mereka / suatu hari apabila berteriak si peneriak.
+
+
+        Siapa yang dipanah dengan panah-panah yang mengena / dari masa yang tidak baik,
+
+
+        tunggangan-tunggangannya tidak henti melangkah / di padang-padang berdebu,
+
+
+        berlomba, sedangkan ia dalam kesusahan, / dada-dadanya berkeringat,
+
+
+        hingga kembali kepadanya kemuliaan-kemuliaan; / bukan dari kemenangan panah undian.
+
+
+        Wahai Hamzah, engkau meninggalkanku sendirian seperti dahan / yang dipangkas oleh pukulan-pukulan.
+
+
+        Aku mengadu kepadamu, sedangkan di atasmu / tanah yang ditimbun dan lempengan
+
+
+        dari batu yang dilemparkan di atasmu / ketika penggali menggali kubur dengan baik,
+
+
+        di [tempat] luas yang mereka penuhi / dengan tanah, yang diratakan oleh sendok semen.
+
+
+        Penghiburan kami adalah kami berkata, / dan ucapan kami kesusahan yang berat:
+
+
+        siapa yang pada petang hari berpaling / dari apa yang ditimpakan bencana,
+
+
+        hendaklah ia datang kepada kami dan menangislah kedua matanya / atas orang-orang mati kami yang baik,
+
+
+        yang berkata, yang berbuat, / pemilik kemurahan dan pujian,
+
+
+        orang yang kemurahan kedua tangannya / sepanjang masa senantiasa memberi.
+
+
+        Ibnu Hisyam berkata: kebanyakan ahli syair mengingkarinya sebagai milik Hassan.'
+  - kind: variant
+    folded: true
+    page: 58
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق وقال كعب بن مالك يبكى حمزة وأصحابه: طرقت همومك فالرقاد مسهد / وجزعت أن سلخ الشباب الأغيد ودعت فؤادك للهوى ضمرية / فهواك غورى وصحوك منجد فدع التمادي في الغواية سادرا / قد كنت في طلب الغواية تفند ولقد أنى لك أن تناهى طائعا / أو تستفيق إذا نهاك المرشد ولقد هددت لفقد حمزة هدة / ظلت بنات الجوف منها ترعد ولو أنه فجعت حراء بمثله / لرأيت راسى صخرها يتبدد قرم تمكن في ذؤابة هاشم / حيث النبوّة والندى والسؤدد والعاقر الكوم الجلاد إذا غدت / ريح يكاد الماء منها يجمد والتارك القرن الكمي مجدّلا / يوم الكريهة والقنا يتقصد وتراه يرفل في الحديد كأنه / ذو لبدة شثن البراثن أربد عمّ النبي محمد وصفيّه / ورد الحمام فطاب ذاك المورد وأتى المنية معلما في أسرة / نصروا النبي ومنهم المستشهد ولقد إخال بذاك هندا بشرت / لتميت داخل غصة لا تبرد مما صبحنا بالعقنقل قومها / يوما تغيب فيه عنها الأسعد وببئر بدر إذ يردّ وجوههم / جبريل تحت لوائنا ومحمد حتى رأيت لدى النبي سراتهم / قسمين نقتل من نشاء ونطرد فأقام بالعطن المعطّن منهم / سبعون عتبة منهم والأسود وابن المغيرة قد ضربنا ضربة / فوق الوريد لها رشاش مزبد وأمية الجمحيّ قوّم ميله / عضب بأيدي المؤمنين مهند فأتاك فل المشركين كأنهم / والخيل تثفنهم نعام شرّد شتان من هو في جهنم ثاويا / أبدا ومن هو في الجنان مخلد'
+    text:
+      fr: 'Ibn Isḥāq dit : et Kaʿb ibn Mālik dit, pleurant Ḥamza et ses compagnons :
+
+
+        Tes soucis sont venus la nuit, et le sommeil est chassé ; / tu t''es affligé qu''ait été ôtée la tendre jeunesse.
+
+
+        Une femme de Ḍamra a appelé ton cœur à la passion ; / ta passion est au Ghawr, et ton réveil au Najd.
+
+
+        Laisse la persistance dans l''égarement, insouciant : / on te blâmait de rechercher l''égarement.
+
+
+        Il est temps que tu t''arrêtes, obéissant, / ou que tu te réveilles, quand te l''interdit le guide.
+
+
+        J''ai été brisé, à la perte de Ḥamza, d''un coup / dont ce que j''ai au-dedans s''est mis à trembler.
+
+
+        Si Ḥirāʾ avait été frappé d''un pareil malheur, / tu aurais vu ses rochers ancrés se fendre.
+
+
+        Un chef, établi au sommet de Hāshim, / là où sont la prophétie, la largesse et la seigneurie,
+
+
+        qui abat les [chamelles] à haute bosse, robustes, quand souffle / un vent dont l''eau est près de geler,
+
+
+        qui laisse son pair en armes, abattu, / au jour du malheur, quand se brisent les lances.
+
+
+        Tu le vois s''avancer dans le fer, comme / un [lion] à crinière, aux griffes rudes, gris,
+
+
+        oncle du prophète Muḥammad et son élu ; / il est venu au trépas, et bonne fut cette venue.
+
+
+        Il est venu à la mort, portant une marque, dans un groupe / qui a secouru le Prophète, et parmi eux des martyrs.
+
+
+        J''imagine que Hind en a été réjouie, / pour faire mourir au-dedans un sanglot qui ne refroidit pas,
+
+
+        du matin que nous fîmes à son peuple, à al-ʿAqanqal, / un jour où l''astre du bonheur était loin d''elle,
+
+
+        et au puits de Badr, quand repoussaient leurs visages / Jibrīl, sous notre étendard, et Muḥammad,
+
+
+        jusqu''à ce que je visse, près du Prophète, leurs chefs / en deux parts : nous tuons qui nous voulons, et nous chassons.
+
+
+        Restèrent, dans l''enclos où l''on s''agenouille, d''entre eux / soixante-dix, dont ʿUtba, et al-Aswad.
+
+
+        Et Ibn al-Mughīra, nous l''avons frappé d''un coup / au-dessus de la veine du cou, d''où giclait [le sang], écumant.
+
+
+        Et Umayya al-Jumaḥī, a redressé son inclination / un sabre tranchant de l''Inde, aux mains des croyants.
+
+
+        Le débris des polythéistes vint à toi, comme si c''étaient, / les chevaux les poussant, des autruches en fuite.
+
+
+        Quelle distance entre celui qui est dans la géhenne, demeurant / à jamais, et celui qui est dans les jardins, éternel !'
+      en: 'Ibn Ishaq said: and Ka''b ibn Malik said, mourning Hamza and his companions:
+
+
+        Your cares came by night, and sleep is driven off; / you grieved that tender youth has been stripped away.
+
+
+        A woman of Damra has called your heart to passion; / your passion is in the Ghawr, and your waking in Najd.
+
+
+        Leave persistence in error, heedless one: / you were blamed for seeking error.
+
+
+        It is time for you to desist, obedient, / or to awake when the guide forbids you.
+
+
+        I was shattered, at the loss of Hamza, by a blow / at which what is within me began to tremble.
+
+
+        Had Hira'' been bereaved of his like, / you would have seen its anchored rocks break apart.
+
+
+        A chief, established at the summit of Hashim, / where are prophethood, bounty and lordship,
+
+
+        who fells the high-humped, sturdy [camels], when there comes / a wind at which water all but freezes,
+
+
+        who leaves his armed match laid low / on the day of trouble, when the lances break.
+
+
+        You see him sweeping along in iron, as though he were / a maned [lion], rough of claw, grey,
+
+
+        uncle of the prophet Muhammad and his chosen one; / he came down to death, and good was that coming.
+
+
+        He came to his fate, wearing a mark, in a band / who helped the Prophet, and among them are martyrs.
+
+
+        I fancy that Hind was gladdened by it, / to put to death within her a choking that does not cool,
+
+
+        from the morning we gave her people at al-''Aqanqal, / a day when the star of good fortune was absent from her,
+
+
+        and at the well of Badr, when their faces were turned back / by Jibril, beneath our banner, and Muhammad,
+
+
+        until I saw, by the Prophet, their chiefs / in two parts: we kill whom we will, and drive away.
+
+
+        There stayed in the kneeling-place of the camels, of them, / seventy, ''Utba of them, and al-Aswad.
+
+
+        And Ibn al-Mughira, we struck him a blow / above the vein of the neck, spurting, foaming.
+
+
+        And Umayya al-Jumahi, there straightened his leaning / a cutting sword of India in the hands of the believers.
+
+
+        The remnant of the polytheists came to you as though they were, / the horses driving them, ostriches in flight.
+
+
+        How far apart are he who is in Gehenna, abiding / for ever, and he who is in the gardens, eternal!'
+      id: 'Ibnu Ishaq berkata: dan Ka''b bin Malik berkata, menangisi Hamzah dan para sahabatnya:
+
+
+        Kegundahanmu datang malam, maka tidur pun terusir; / engkau berkeluh kesah karena masa muda yang lembut telah ditanggalkan.
+
+
+        Seorang perempuan Dhamrah memanggil hatimu kepada cinta; / cintamu di Ghaur dan sadarmu di Najd.
+
+
+        Tinggalkanlah terus-menerus dalam kesesatan, wahai yang lalai: / engkau dahulu dicela karena mencari kesesatan.
+
+
+        Telah tiba saatnya engkau berhenti dengan taat, / atau sadar apabila si pembimbing melarangmu.
+
+
+        Aku telah diruntuhkan karena kehilangan Hamzah oleh keruntuhan / yang membuat isi dadaku gemetar.
+
+
+        Seandainya Hira'' ditimpa kehilangan yang serupa dengannya, / tentu engkau lihat batu-batunya yang kokoh pecah berserakan.
+
+
+        Seorang pemuka yang teguh di puncak Hasyim, / tempat kenabian, kemurahan dan kepemimpinan,
+
+
+        yang menyembelih [unta] berpunuk tinggi yang kuat apabila datang / angin yang air hampir membeku karenanya,
+
+
+        yang meninggalkan lawannya yang bersenjata terkapar / pada hari kesulitan ketika tombak-tombak patah.
+
+
+        Engkau melihatnya melangkah dalam besi seakan / [singa] bersurai, kasar cakarnya, kelabu,
+
+
+        paman Nabi Muhammad dan pilihannya; / ia mendatangi kematian, dan baiklah kedatangan itu.
+
+
+        Ia mendatangi maut dengan memakai tanda, dalam golongan / yang menolong Nabi, dan di antara mereka ada yang syahid.
+
+
+        Kusangka Hindun diberi kabar gembira dengan itu / untuk mematikan di dalam dirinya sedu yang tidak mendingin,
+
+
+        dari apa yang kami lakukan pagi hari di al-''Aqanqal kepada kaumnya, / pada hari bintang keberuntungan tidak hadir baginya,
+
+
+        dan di sumur Badar ketika wajah-wajah mereka dihalau / oleh Jibril di bawah panji kami, dan Muhammad,
+
+
+        hingga kulihat di sisi Nabi para pemuka mereka / dua bagian: kami bunuh siapa yang kami mau dan kami usir.
+
+
+        Tinggallah di tempat menderum itu, dari mereka, / tujuh puluh, ''Utbah di antaranya, dan al-Aswad.
+
+
+        Dan Ibnu al-Mughirah telah kami tebas dengan tebasan / di atas urat leher, yang memancar lagi berbuih.
+
+
+        Dan Umayyah al-Jumahi, condongnya diluruskan / oleh pedang India yang tajam di tangan orang-orang beriman.
+
+
+        Maka datanglah kepadamu sisa kaum musyrikin seakan, / ketika kuda-kuda mendorong mereka, burung unta yang lari.
+
+
+        Alangkah jauhnya antara orang yang di Jahanam menetap / selamanya dan orang yang di surga-surga kekal!'
+  quiz:
+  - block: 0
+    question:
+      ar: أين قتلى المسلمين في شعر كعب؟
+      fr: Où sont les morts des musulmans, dans le poème de Kaʿb ?
+      en: Where are the slain of the Muslims, in Ka'b's poem?
+      id: Di mana yang terbunuh dari kaum muslimin dalam syair Ka'b?
+    options:
+      ar:
+      - في جنان النعيم
+      - في بطون السباع
+      - في مكة
+      - في البحر
+      fr:
+      - Dans les jardins de la félicité
+      - Dans le ventre des fauves
+      - À La Mecque
+      - Dans la mer
+      en:
+      - In the gardens of bliss
+      - In the bellies of beasts
+      - In Mecca
+      - In the sea
+      id:
+      - Di surga-surga kenikmatan
+      - Di perut binatang buas
+      - Di Makkah
+      - Di laut
+  - block: 0
+    question:
+      ar: من يبكي كعب في هذه القصيدة؟
+      fr: Qui Kaʿb pleure-t-il dans ce poème ?
+      en: For whom does Ka'b weep in this poem?
+      id: Siapa yang ditangisi Ka'b dalam syair ini?
+    options:
+      ar:
+      - حمزة وشهداء أحد
+      - قتلى بدر من المشركين
+      - أباه
+      - عثمان بن مظعون
+      fr:
+      - Ḥamza et les martyrs d'Uḥud
+      - Les morts polythéistes de Badr
+      - Son père
+      - ʿUthmān ibn Maẓʿūn
+      en:
+      - Hamza and the martyrs of Uhud
+      - The polytheist slain of Badr
+      - His father
+      - '''Uthman ibn Maz''un'
+      id:
+      - Hamzah dan para syuhada Uhud
+      - Orang musyrik yang terbunuh di Badar
+      - Ayahnya
+      - '''Utsman bin Mazh''un'
+  - block: 0
+    question:
+      ar: من الذي لم يعدل عن الحق حتى خرجت روحه؟
+      fr: Qui, dit Kaʿb, ne se détourna pas de la vérité jusqu'à la mort ?
+      en: Who, says Ka'b, did not turn aside from the truth until his death?
+      id: Siapa, kata Ka'b, yang tidak berpaling dari kebenaran hingga mati?
+    options:
+      ar:
+      - حنظلة
+      - هبيرة
+      - ابن الزبعري
+      - أبو عزة
+      fr:
+      - Ḥanẓala
+      - Hubayra
+      - Ibn az-Zibaʿrā
+      - Abū ʿAzza
+      en:
+      - Hanzala
+      - Hubayra
+      - Ibn az-Ziba'ra
+      - Abu 'Azza
+      id:
+      - Hanzhalah
+      - Hubairah
+      - Ibnu az-Ziba'ra
+      - Abu 'Azzah
+- id: poemes.04
+  title:
+    ar: بكت عيني وحق لها بكاها
+    fr: « Mon œil a pleuré »
+    en: '"My eye has wept"'
+    id: '"Mataku menangis"'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 59
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: وقال عبد الله بن رواحة يبكى حمزة وأصحابه يوم أحد. قال ابن هشام: وأنشدنيها أبو زيد لكعب بن مالك فالله أعلم: بكت عيني وحقّ لها بكاها / وما يغنى البكاء ولا العويل على أسد الإله غداة قالوا / أحمزة ذاكم الرجل القتيل أصيب المسلمون به جميعا / هناك وقد أصيب به الرسول أبا يعلى لك الأركان هدّت / وأنت الماجد البرّ الوصول عليك سلام ربك في جنان / مخالطها نعيم لا يزول ألا يا هاشم الأخيار صبرا / فكلّ فعالكم حسن جميل رسول الله مصطبر كريم / بأمر الله ينطق إذ يقول ألا من مبلغ عنى لؤيا / فبعد اليوم دائلة تدول'
+    text:
+      fr: 'Ibn Isḥāq dit : ʿAbd Allāh ibn Rawāḥa dit, pleurant Ḥamza et ses compagnons, le jour d''Uḥud (Ibn Hishām dit : Abū Zayd me les a récités comme étant de Kaʿb ibn Mālik, et Allah sait mieux) :
+
+
+        Mon œil a pleuré, et il lui revient de pleurer ; / mais à quoi servent les pleurs et la plainte ?
+
+
+        Pour le lion de Dieu, au matin où ils dirent : / est-ce Ḥamza, cet homme tué ?
+
+
+        Tous les musulmans furent atteints par sa perte, / là-bas, et le Messager en fut atteint.
+
+
+        Abū Yaʿlā, pour toi les piliers se sont effondrés, / toi, le glorieux, le bon, fidèle aux liens du sang.
+
+
+        Sur toi le salut de ton Seigneur, dans des jardins / où se mêle une félicité qui ne cesse pas.
+
+
+        Ô Hāshim, les meilleurs, de l''endurance ! / Toutes vos actions sont bonnes et belles.
+
+
+        Le Messager d''Allah est endurant et noble ; / c''est par l''ordre d''Allah qu''il parle quand il dit.
+
+
+        Qui portera de ma part à Luʾayy ce message : / après ce jour, la fortune tournera.'
+      en: 'Ibn Ishaq said: ''Abd Allah ibn Rawaha said, weeping for Hamza and his companions on the day of Uhud (Ibn Hisham said: Abu Zayd recited them to me as being by Ka''b ibn Malik, and Allah knows best):
+
+
+        My eye has wept, and it is right that it weep; / but what use are weeping and wailing?
+
+
+        For the lion of God, on the morning when they said: / is it Hamza, that slain man?
+
+
+        All the Muslims were struck by his loss, / there, and the Messenger was struck by it.
+
+
+        Abu Ya''la, for you the pillars have crumbled, / you, the glorious, the good, true to the ties of kin.
+
+
+        Upon you the peace of your Lord, in gardens / with which is mingled a bliss that does not cease.
+
+
+        O Hashim, the best of people, endure! / All your deeds are good and beautiful.
+
+
+        The Messenger of Allah is enduring and noble; / it is by the order of Allah that he speaks when he says.
+
+
+        Who will carry from me to Lu''ayy the message: / after this day, fortune will turn.'
+      id: 'Ibnu Ishaq berkata: ''Abdullah bin Rawahah berkata menangisi Hamzah dan teman-temannya pada hari Uhud (Ibnu Hisyam berkata: Abu Zaid membacakannya kepadaku sebagai karya Ka''b bin Malik, dan Allah lebih mengetahui):
+
+
+        Mataku menangis, dan pantas baginya menangis; / tetapi apa gunanya tangisan dan ratapan?
+
+
+        Atas singa Tuhan, pada pagi ketika mereka berkata: / Hamzahkah laki-laki yang terbunuh itu?
+
+
+        Kaum muslimin seluruhnya tertimpa kehilangannya / di sana, dan Rasul pun tertimpa olehnya.
+
+
+        Abu Ya''la, karena engkau tiang-tiang telah runtuh, / engkau yang mulia, yang baik, penyambung kekerabatan.
+
+
+        Atasmu salam Rabbmu di surga-surga / yang bercampur dengan kenikmatan yang tidak hilang.
+
+
+        Wahai Hasyim, orang-orang terbaik, bersabarlah! / Semua perbuatan kalian baik lagi indah.
+
+
+        Rasulullah penyabar lagi mulia; / dengan perintah Allah beliau berbicara apabila berkata.
+
+
+        Siapakah yang menyampaikan dariku kepada Lu''ay: / sesudah hari ini, giliran akan berputar.'
+  - kind: variant
+    folded: true
+    page: 59
+    quran_refs: []
+    text_ar: وقبل اليوم ما عرفوا وذاقوا / وقائعنا بها يشفى الغليل نسيتم ضربنا بقليب بدر / غداة أتاكم الموت العجيل غداة ثوى أبو جهل صريعا / عليه الطير حائمة تجول وعتبة وابنه خرّا جميعا / وشيبة عضه السيف الصقيل ومتركنا أمية مجلعبّا / وفي حيزومه لدن نبيل وهام بنى ربيعة سائلوها / ففي أسيافنا منها فلول ألا يا هند فابكى لا تملّى / فأنت الواله العبري الهبول ألا يا هند لا تبدي شماتا / بحمزة إنّ عزّكم ذليل
+    text:
+      fr: 'Et avant ce jour, ils connurent et goûtèrent / nos combats, par quoi se guérit la soif de vengeance.
+
+
+        Vous avez oublié nos coups, au puits de Badr, / au matin où vint à vous la mort hâtive,
+
+
+        au matin où Abū Jahl gisait, abattu, / les oiseaux planant sur lui en cercle.
+
+
+        ʿUtba et son fils tombèrent ensemble, / et Shayba, que mordit le sabre poli.
+
+
+        Et nous laissâmes Umayya étendu, / une lance souple et noble dans la poitrine.
+
+
+        Les crânes des Banū Rabīʿa, interrogez-les : / nos sabres en gardent des brèches.
+
+
+        Ô Hind, pleure donc, sans te lasser : / c''est toi l''éplorée, en larmes, l''endeuillée.
+
+
+        Ô Hind, ne montre pas de joie mauvaise / pour Ḥamza : votre puissance est humiliée.'
+      en: 'And before this day they knew and tasted / our battles, by which the thirst for vengeance is healed.
+
+
+        You have forgotten our blows at the well of Badr, / on the morning when swift death came to you,
+
+
+        on the morning when Abu Jahl lay struck down, / the birds hovering over him in circles.
+
+
+        ''Utba and his son fell together, / and Shayba, whom the polished sword bit.
+
+
+        And we left Umayya stretched out, / a supple and noble spear in his chest.
+
+
+        The skulls of the Banu Rabi''a, ask them: / our swords have notches from them.
+
+
+        O Hind, weep then, do not tire: / it is you who are distraught, in tears, bereaved.
+
+
+        O Hind, do not show malicious joy / over Hamza: your might is humbled.'
+      id: 'Dan sebelum hari ini mereka telah mengenal dan merasakan / pertempuran-pertempuran kami, yang dengannya sembuh dahaga dendam.
+
+
+        Kalian telah melupakan pukulan kami di sumur Badar, / pada pagi ketika maut yang cepat mendatangi kalian,
+
+
+        pada pagi ketika Abu Jahal tergeletak, / burung-burung berputar-putar di atasnya.
+
+
+        ''Utbah dan anaknya jatuh bersama, / dan Syaibah, yang digigit pedang yang mengilap.
+
+
+        Dan kami meninggalkan Umayyah terbujur, / dengan tombak yang lentur lagi bagus di dadanya.
+
+
+        Tanyailah tengkorak-tengkorak Bani Rabi''ah: / pada pedang-pedang kami ada sumbing karenanya.
+
+
+        Wahai Hindun, menangislah, jangan bosan: / engkaulah yang kalut, berurai air mata, kehilangan.
+
+
+        Wahai Hindun, jangan tampakkan kegembiraan jahat / atas Hamzah: sungguh kekuatan kalian terhina.'
+  quiz:
+  - block: 0
+    question:
+      ar: من هو «أسد الإله» في هذه الأبيات؟
+      fr: Qui est « le lion de Dieu » dans ces vers ?
+      en: Who is "the lion of God" in these verses?
+      id: Siapa "singa Tuhan" dalam bait-bait ini?
+    options:
+      ar:
+      - حمزة
+      - علي
+      - خالد
+      - سعد
+      fr:
+      - Ḥamza
+      - ʿAlī
+      - Khālid
+      - Saʿd
+      en:
+      - Hamza
+      - '''Ali'
+      - Khalid
+      - Sa'd
+      id:
+      - Hamzah
+      - '''Ali'
+      - Khalid
+      - Sa'd
+  - block: 0
+    question:
+      ar: بأي كنية ناداه الشاعر؟
+      fr: Par quel surnom le poète s'adresse-t-il à lui ?
+      en: By what name of honour does the poet address him?
+      id: Dengan kunyah apa penyair menyapanya?
+    options:
+      ar:
+      - أبا يعلى
+      - أبا بكر
+      - أبا حفص
+      - أبا الحسن
+      fr:
+      - Abū Yaʿlā
+      - Abū Bakr
+      - Abū Ḥafṣ
+      - Abū al-Ḥasan
+      en:
+      - Abu Ya'la
+      - Abu Bakr
+      - Abu Hafs
+      - Abu al-Hasan
+      id:
+      - Abu Ya'la
+      - Abu Bakr
+      - Abu Hafsh
+      - Abu al-Hasan
+  - block: 0
+    question:
+      ar: بم أوصى الشاعر بني هاشم؟
+      fr: À quoi le poète appelle-t-il les Hāshim ?
+      en: To what does the poet call the Hashim?
+      id: Kepada apa penyair menyeru Bani Hasyim?
+    options:
+      ar:
+      - بالصبر
+      - بالرحيل
+      - بالصلح
+      - بالصمت
+      fr:
+      - À l'endurance
+      - Au départ
+      - À la paix
+      - Au silence
+      en:
+      - To endurance
+      - To departure
+      - To peace
+      - To silence
+      id:
+      - Bersabar
+      - Pergi
+      - Berdamai
+      - Diam
+- id: poemes.05
+  title:
+    ar: صفية ونعم
+    fr: Ṣafiyya et Nuʿm
+    en: Safiyya and Nu'm
+    id: Shafiyyah dan Nu'm
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 59
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: وقالت صفية بنت عبد المطلب تبكى أخاها حمزة بن عبد المطلب وهي أم الزبير عمّة النبي ﷺ ورضى الله عنهم أجمعين: أسائلة أصحاب أحد مخافة / بنات أبى من أعجم وخبير فقال الخبير إن حمزة قد ثوى / وزير رسول الله خير وزير دعاه إله الحق ذو العرش دعوة / الى جنة يحيا بها وسرور فذلك ما كنا نرجى ونرتجى / لحمزة يوم الحشر خير مصير فو الله لا أنساك ما هبّت الصبا / بكاء وحزنا محضرى ومسيري على أسد الله الّذي كان مدرها / يذود عن الإسلام كل كفور فيا ليت شلوي عند ذاك وأعظمى / لدى أضبع تعتادنى ونسور أقول وقد أعلى النعىّ عشيرتي / جزى الله خيرا من أخ ونصير'
+    text:
+      fr: 'Ibn Isḥāq dit : Ṣafiyya bint ʿAbd al-Muṭṭalib dit, pleurant son frère Ḥamza ibn ʿAbd al-Muṭṭalib ; elle est la mère d''az-Zubayr et la tante paternelle du Prophète ﷺ, qu''Allah les agrée tous :
+
+
+        Interrogent-elles avec crainte les compagnons d''Uḥud, / les filles de mon père, celui qui ne sait dire et celui qui sait ?
+
+
+        Celui qui sait dit : Ḥamza est tombé, / le vizir du Messager d''Allah, le meilleur des vizirs.
+
+
+        Le Dieu de vérité, le Maître du Trône, l''a appelé / vers un Paradis où il vit, et vers la joie.
+
+
+        C''est cela que nous attendions et espérions / pour Ḥamza, au jour du rassemblement : le meilleur devenir.
+
+
+        Par Allah, je ne t''oublierai pas, tant que soufflera le vent d''est, / en pleurs et en tristesse, chez moi et en chemin,
+
+
+        pour le lion d''Allah, qui était le défenseur / repoussant de l''islam tout mécréant.
+
+
+        Ah, que mes restes et mes os ne sont-ils, avec cela, / auprès d''hyènes et de vautours qui me fréquentent !
+
+
+        Je dis, tandis que l''annonce de la mort s''est élevée parmi les miens : / qu''Allah récompense en bien un frère et un secoureur !'
+      en: 'Ibn Ishaq said: Safiyya bint ''Abd al-Muttalib said, weeping for her brother Hamza ibn ''Abd al-Muttalib; she is the mother of az-Zubayr and the paternal aunt of the Prophet ﷺ, may Allah be pleased with them all:
+
+
+        Do they ask in fear the companions of Uhud, / my father''s daughters, the one who cannot tell and the one who knows?
+
+
+        The one who knows said: Hamza has fallen, / the vizier of the Messenger of Allah, the best of viziers.
+
+
+        The God of truth, the Lord of the Throne, called him / to a Paradise where he lives, and to joy.
+
+
+        That is what we were awaiting and hoping / for Hamza, on the day of gathering: the best outcome.
+
+
+        By Allah, I will not forget you, as long as the east wind blows, / in weeping and grief, at home and on my way,
+
+
+        for the lion of Allah, who was the defender / driving away from Islam every disbeliever.
+
+
+        Would that my remains and my bones were, at that, / with hyenas and vultures that frequent me!
+
+
+        I say, when the news of the death has been raised among my kin: / may Allah reward with good a brother and a helper!'
+      id: 'Ibnu Ishaq berkata: Shafiyyah binti ''Abd al-Muththalib berkata menangisi saudaranya, Hamzah bin ''Abd al-Muththalib; ia adalah ibu az-Zubair dan bibi Nabi ﷺ, semoga Allah meridai mereka semua:
+
+
+        Apakah mereka bertanya dengan cemas kepada para sahabat Uhud, / putri-putri ayahku, kepada yang tidak dapat berkata dan yang tahu?
+
+
+        Yang tahu berkata: sungguh Hamzah telah gugur, / pembantu Rasulullah, sebaik-baik pembantu.
+
+
+        Tuhan yang hak, Pemilik ''Arsy, memanggilnya / ke surga tempat ia hidup, dan kepada kegembiraan.
+
+
+        Itulah yang kami nantikan dan kami harapkan / bagi Hamzah pada hari pengumpulan: sebaik-baik tempat kembali.
+
+
+        Demi Allah, aku tidak akan melupakanmu selama angin timur berhembus, / dalam tangis dan duka, di tempatku dan dalam perjalananku,
+
+
+        atas singa Allah yang menjadi pembela, / menghalau dari Islam setiap orang kafir.
+
+
+        Duhai, seandainya sisa tubuhku dan tulang-tulangku ketika itu / berada pada dubuk-dubuk dan burung-burung nasar yang mendatangiku!
+
+
+        Aku berkata, sedang berita kematian telah diserukan di kalangan kerabatku: / semoga Allah membalas dengan kebaikan seorang saudara dan penolong!'
+  - kind: text
+    folded: false
+    page: 60
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: وقالت نعم امرأة شماس بن عثمان تبكى زوجها والله أعلم ولله الحمد والمنة: يا عين جودي بفيض غير ابساس / على كريم من الفتيان لباس صعب البديهة ميمون نقيبته / حمال ألوية ركاب أفراس أقول لما أتى الناعي له جزعا / أودى الجواد وأودى المطعم الكاسي وقلت لما خلت منه مجالسه / لا يبعد الله منا قرب شماس قال فأجابها أخوها الحكم بن سعيد بن يربوع يعزيها فقال: اقنى حياءك في ستر وفي كرم / فإنما كان شماس من الناس لا تقتلي النفس إذ حانت منيته / في طاعة الله يوم الروع والباس قد كان حمزة ليث الله فاصطبرى / فذاق يومئذ من كأس شماس'
+    text:
+      fr: 'Ibn Isḥāq dit : Nuʿm, l''épouse de Shammās ibn ʿUthmān, dit, pleurant son mari, et Allah sait mieux, à Allah la louange et la grâce :
+
+
+        Ô œil, sois généreux d''un flot qu''on n''a pas à solliciter, / pour un noble d''entre les jeunes, aux beaux vêtements,
+
+
+        redoutable à l''improviste, d''heureuse nature, / porteur d''étendards, monteur de chevaux.
+
+
+        Je dis, dans mon désarroi, quand vint celui qui annonçait sa mort : / il a péri, le généreux, il a péri, celui qui nourrit et qui vêt.
+
+
+        Et je dis, quand furent vides de lui les lieux où il s''asseyait : / qu''Allah n''éloigne pas de nous la présence de Shammās !
+
+
+        Il dit : son frère, al-Ḥakam ibn Saʿīd ibn Yarbūʿ, lui répondit pour la consoler et dit :
+
+
+        Garde ta pudeur, sous le voile et avec noblesse : / Shammās n''était qu''un homme parmi les gens.
+
+
+        Ne te tue pas, parce que son trépas est venu / dans l''obéissance à Allah, au jour de l''effroi et du combat.
+
+
+        Ḥamza était le lion d''Allah : endure donc ; / lui aussi a goûté ce jour-là à la coupe de Shammās.'
+      en: 'Ibn Ishaq said: Nu''m, the wife of Shammas ibn ''Uthman, said, weeping for her husband, and Allah knows best, to Allah belong praise and favour:
+
+
+        O eye, be generous with a flow that needs no coaxing, / for a noble one of the young men, finely clothed,
+
+
+        formidable when taken unawares, of happy nature, / a bearer of banners, a rider of horses.
+
+
+        I say, in distress, when there came the one announcing his death: / he has perished, the generous one, he has perished, the one who feeds and clothes.
+
+
+        And I said, when the places where he sat were empty of him: / may Allah not put far from us the nearness of Shammas!
+
+
+        He said: her brother, al-Hakam ibn Sa''id ibn Yarbu'', answered her to console her and said:
+
+
+        Keep your modesty, under cover and with nobility: / Shammas was only a man among people.
+
+
+        Do not kill yourself because his death came / in obedience to Allah, on the day of dread and battle.
+
+
+        Hamza was the lion of Allah: so endure; / he too tasted that day of the cup of Shammas.'
+      id: 'Ibnu Ishaq berkata: Nu''m, istri Syammas bin ''Utsman, berkata menangisi suaminya, dan Allah lebih mengetahui, bagi Allah segala puji dan karunia:
+
+
+        Wahai mata, bermurahlah dengan aliran yang tidak perlu dipancing, / untuk seorang mulia dari para pemuda, yang indah pakaiannya,
+
+
+        dahsyat dalam keadaan mendadak, diberkahi tabiatnya, / pembawa panji-panji, penunggang kuda-kuda.
+
+
+        Aku berkata dengan gelisah ketika datang pembawa berita kematiannya: / telah binasa si dermawan, telah binasa pemberi makan dan pakaian.
+
+
+        Dan aku berkata ketika tempat-tempat duduknya kosong darinya: / semoga Allah tidak menjauhkan dari kami kedekatan Syammas!
+
+
+        Ia berkata: saudaranya, al-Hakam bin Sa''id bin Yarbu'', menjawabnya untuk menghiburnya dan berkata:
+
+
+        Jagalah rasa malumu, dalam penutup dan dengan kemuliaan: / Syammas hanyalah seorang manusia di antara manusia.
+
+
+        Janganlah membunuh dirimu karena ajalnya tiba / dalam ketaatan kepada Allah, pada hari ketakutan dan peperangan.
+
+
+        Hamzah adalah singa Allah, maka bersabarlah; / ia pun pada hari itu telah merasakan cawan Syammas.'
+  - kind: variant
+    folded: true
+    page: 60
+    quran_refs: []
+    text_ar: 'وقالت هند بنت عتبة امرأة أبى سفيان حين رجعوا من أحد: رجعت وفي نفسي بلابل جمة / وقد فاتنى بعض الّذي كان مطلبي من أصحاب بدر من قريش وغيرهم / بنى هاشم منهم ومن أهل يثرب ولكنني قد نلت شيئا ولم يكن / كما كنت أرجو في مسيري ومركبي'
+    text:
+      fr: 'Hind bint ʿUtba, l''épouse d''Abū Sufyān, dit, quand ils revinrent d''Uḥud :
+
+
+        Je suis revenue, avec dans l''âme bien des tourments ; / une part de ce que je cherchais m''a échappé,
+
+
+        des compagnons de Badr, de Quraysh et d''autres, / des Banū Hāshim, et des gens de Yathrib.
+
+
+        Mais j''ai obtenu quelque chose, et ce ne fut pas / comme je l''espérais, dans ma marche et ma chevauchée.'
+      en: 'Hind bint ''Utba, the wife of Abu Sufyan, said when they came back from Uhud:
+
+
+        I came back with many torments in my soul; / a part of what I was seeking has escaped me,
+
+
+        of the companions of Badr, from Quraysh and others, / of the Banu Hashim, and of the people of Yathrib.
+
+
+        But I have obtained something, and it was not / as I was hoping in my march and my riding.'
+      id: 'Hindun binti ''Utbah, istri Abu Sufyan, berkata ketika mereka kembali dari Uhud:
+
+
+        Aku kembali dengan banyak kegelisahan di jiwaku; / telah luput dariku sebagian dari yang kucari,
+
+
+        dari para sahabat Badar, dari Quraisy dan yang lain, / dari Bani Hasyim, dan dari penduduk Yatsrib.
+
+
+        Tetapi aku telah memperoleh sesuatu, dan itu tidak / seperti yang kuharapkan dalam perjalanan dan kendaraanku.'
+  - kind: chain
+    folded: true
+    page: 60
+    quran_refs: []
+    text_ar: 'وقد أورد ابن إسحاق في هذا أشعارا كثيرة تركنا كثيرا منها خشية الاطالة وخوف الملالة وفيما ذكرنا كفاية ولله الحمد. وقد أورد الأموي في مغازيه من الاشعار أكثر مما ذكره ابن إسحاق كما جرت عادته ولا سيما هاهنا فمن ذلك ما ذكره لحسان بن ثابت أنه قال: أنه قال في غزوة أحد فالله أعلم: طاوعوا الشيطان إذ أخزاهم / فاستبان الخزي فيهم والفشل حين صاحوا صيحة واحدة / مع أبى سفيان قالوا أعل هبل فأجبناهم جميعا كلنا / ربنا الرحمن أعلى وأجل اثبتوا تستعملوها مرة / من حياض الموت والموت نهل واعلموا أنا إذا ما نضحت / عن خيال الموت قدر تشتعل وكأن هذه الأبيات قطعة من جوابه لعبد الله بن الزبعري والله أعلم «آخر الكلام على وقعة أحد»'
+    text:
+      fr: 'Ibn Isḥāq a rapporté là-dessus beaucoup de poèmes, dont nous avons laissé une grande part, de crainte d''être long et de lasser ; ce que nous avons mentionné suffit, et à Allah la louange. Al-Umawī a rapporté dans ses Maghāzī plus de poèmes que n''en a mentionné Ibn Isḥāq, selon son habitude, et surtout ici. Parmi eux, ce qu''il a mentionné de Ḥassān ibn Thābit, qui aurait dit au sujet de l''expédition d''Uḥud, et Allah sait mieux :
+
+
+        Ils obéirent au diable, quand il les couvrit d''opprobre ; / en eux parurent l''opprobre et la défaillance,
+
+
+        quand ils crièrent d''un seul cri, / avec Abū Sufyān, et dirent : élève-toi, Hubal !
+
+
+        Et nous leur répondîmes, nous tous ensemble : / notre Seigneur, le Tout Miséricordieux, est plus haut et plus majestueux.
+
+
+        Tenez ferme, vous en userez une fois, / des bassins de la mort, et la mort est un breuvage.
+
+
+        Et sachez que nous, quand déborde / du fantôme de la mort une marmite qui flambe...
+
+
+        Ces vers semblent être un morceau de sa réponse à ʿAbd Allāh ibn az-Zibaʿrā, et Allah sait mieux. « Fin de la parole sur la bataille d''Uḥud. »'
+      en: 'Ibn Ishaq cited many poems on this, a great part of which we have left out for fear of being long and of wearying; what we have mentioned is enough, and to Allah belongs the praise. Al-Umawi cited in his Maghazi more poems than Ibn Ishaq mentioned, as was his habit, and especially here. Among them is what he mentioned of Hassan ibn Thabit, that he said about the expedition of Uhud, and Allah knows best:
+
+
+        They obeyed the devil, when he put them to shame; / in them there showed shame and failing,
+
+
+        when they cried with a single cry, / with Abu Sufyan, and said: be exalted, Hubal!
+
+
+        And we answered them, all of us together: / our Lord, the Most Merciful, is higher and more majestic.
+
+
+        Stand firm, you will use it once, / of the basins of death, and death is a drink.
+
+
+        And know that we, when there overflows / from the phantom of death a pot that blazes...
+
+
+        These verses seem to be a piece of his answer to ''Abd Allah ibn az-Ziba''ra, and Allah knows best. "End of the discourse on the battle of Uhud."'
+      id: 'Ibnu Ishaq membawakan tentang ini banyak syair, yang sebagian besarnya kami tinggalkan karena khawatir memanjang dan membosankan; apa yang kami sebutkan sudah cukup, dan bagi Allah segala puji. Al-Umawi membawakan dalam Maghazi-nya lebih banyak syair daripada yang disebutkan Ibnu Ishaq, sebagaimana kebiasaannya, terlebih di sini. Di antaranya apa yang ia sebutkan dari Hassan bin Tsabit, bahwa ia berkata tentang perang Uhud, dan Allah lebih mengetahui:
+
+
+        Mereka menaati setan ketika ia menghinakan mereka; / maka tampaklah kehinaan dan kelemahan pada mereka,
+
+
+        ketika mereka berteriak dengan satu teriakan, / bersama Abu Sufyan, dan berkata: jadilah tinggi, Hubal!
+
+
+        Maka kami menjawab mereka, kami semuanya: / Rabb kami, Yang Maha Pengasih, lebih tinggi dan lebih agung.
+
+
+        Teguhlah, kalian akan menggunakannya sekali, / dari telaga-telaga maut, dan maut itu minuman.
+
+
+        Dan ketahuilah bahwa kami, apabila meluap / dari bayangan maut sebuah periuk yang berkobar...
+
+
+        Bait-bait ini tampaknya bagian dari jawabannya kepada ''Abdullah bin az-Ziba''ra, dan Allah lebih mengetahui. "Akhir pembicaraan tentang perang Uhud."'
+  quiz:
+  - block: 0
+    question:
+      ar: من هي صفية بالنسبة إلى الزبير؟
+      fr: Qui est Ṣafiyya pour az-Zubayr ?
+      en: Who is Safiyya to az-Zubayr?
+      id: Siapa Shafiyyah bagi az-Zubair?
+    options:
+      ar:
+      - أمه
+      - أخته
+      - زوجته
+      - ابنته
+      fr:
+      - Sa mère
+      - Sa sœur
+      - Son épouse
+      - Sa fille
+      en:
+      - His mother
+      - His sister
+      - His wife
+      - His daughter
+      id:
+      - Ibunya
+      - Saudarinya
+      - Istrinya
+      - Putrinya
+  - block: 1
+    question:
+      ar: على من بكت نعم؟
+      fr: Qui Nuʿm pleurait-elle ?
+      en: For whom did Nu'm weep?
+      id: Siapa yang ditangisi Nu'm?
+    options:
+      ar:
+      - زوجها شماس بن عثمان
+      - أخيها الحكم
+      - أبيها
+      - ابنها
+      fr:
+      - Son mari, Shammās ibn ʿUthmān
+      - Son frère al-Ḥakam
+      - Son père
+      - Son fils
+      en:
+      - Her husband, Shammas ibn 'Uthman
+      - Her brother al-Hakam
+      - Her father
+      - Her son
+      id:
+      - Suaminya, Syammas bin 'Utsman
+      - Saudaranya, al-Hakam
+      - Ayahnya
+      - Anaknya
+  - block: 1
+    question:
+      ar: بمن ذكرها أخوها لتصبر؟
+      fr: De qui son frère lui parla-t-il pour l'appeler à endurer ?
+      en: Whom did her brother mention to call her to endure?
+      id: Siapa yang disebut saudaranya agar ia bersabar?
+    options:
+      ar:
+      - حمزة
+      - مصعب
+      - جابر
+      - عثمان
+      fr:
+      - Ḥamza
+      - Muṣʿab
+      - Jābir
+      - ʿUthmān
+      en:
+      - Hamza
+      - Mus'ab
+      - Jabir
+      - '''Uthman'
+      id:
+      - Hamzah
+      - Mush'ab
+      - Jabir
+      - '''Utsman'
+- id: poemes.06
+  title:
+    ar: ختام السنة الثالثة
+    fr: La fin de l'an 3
+    en: The end of year 3
+    id: Akhir tahun ke-3
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 61
+    quran_refs: []
+    text_ar: '§فصل§ قد تقدم ما وقع في هذه السنة الثالثة من الحوادث والغزوات والسرايا، ومن أشهرها وقعة أحد كانت في النصف من شوال منها، وقد تقدم بسطها ولله الحمد. وفيها في أحد توفى شهيدا أبو يعلى ويقال أبو عمارة أيضا حمزة بن عبد المطلب عم رسول الله ﷺ الملقب بأسد الله وأسد رسوله وكان رضيع النبي ﷺ هو وأبو سلمة بن عبد الأسد أرضعتهم ثويبة مولاة أبى لهب كما ثبت ذلك في الحديث المتفق عليه، فعلى هذا يكون قد جاوز الخمسين من السنين يوم قتل رضي الله عنهم فإنه كان من الشجعان الابطال ومن الصديقين الكبار وقتل معه يومئذ تمام السبعين رضي الله عنهم أجمعين وفيها عقد عثمان بن عفان على أم كلثوم بنت رسول الله ﷺ بعد وفاة أختها رقية وكان عقده عليها في ربيع الأول منها وبنى بها في جمادى الآخرة منها كما تقدم فيها ذكره الواقدي وفيها قال ابن جرير: ولد لفاطمة بنت رسول الله ﷺ الحسن بن على بن أبى طالب قال: وفيها علقت بالحسين رضي الله عنهم.'
+    text:
+      fr: '§Section§
+
+
+        A précédé ce qui arriva, en cette troisième année, d''événements, d''expéditions et de détachements. Le plus connu est la bataille d''Uḥud, qui eut lieu à la mi-shawwāl de cette année ; l''exposé en a précédé, et à Allah la louange.
+
+
+        En cette année, à Uḥud, mourut martyr Abū Yaʿlā, dit aussi Abū ʿUmāra, Ḥamza ibn ʿAbd al-Muṭṭalib, l''oncle paternel du Messager d''Allah ﷺ, surnommé le lion d''Allah et le lion de Son Messager. Il était le frère de lait du Prophète ﷺ, lui et Abū Salama ibn ʿAbd al-Asad : Thuwayba, l''affranchie d''Abū Lahab, les allaita, comme cela est établi dans le hadith sur lequel il y a accord. D''après cela, il avait dépassé les cinquante ans le jour où il fut tué, qu''Allah les agrée. Il était des courageux, des héros, et des grands véridiques. Furent tués avec lui, ce jour-là, ceux qui complètent les soixante-dix, qu''Allah les agrée tous.
+
+
+        En cette année, ʿUthmān ibn ʿAffān conclut le mariage avec Umm Kulthūm, la fille du Messager d''Allah ﷺ, après la mort de sa sœur Ruqayya. Il le conclut en rabīʿ al-awwal de cette année et l''épousa en jumādā al-ākhira, comme il a précédé ; al-Wāqidī l''a mentionné. En cette année, dit Ibn Jarīr, naquit à Fāṭima, la fille du Messager d''Allah ﷺ, al-Ḥasan ibn ʿAlī ibn Abī Ṭālib. Il dit : et en cette année, elle conçut al-Ḥusayn, qu''Allah les agrée.'
+      en: '§Section§
+
+
+        There has preceded what happened in this third year of events, expeditions and detachments. The best known of them is the battle of Uhud, which was in the middle of Shawwal of it; its exposition has preceded, and to Allah belongs the praise.
+
+
+        In it, at Uhud, died as a martyr Abu Ya''la, also called Abu ''Umara, Hamza ibn ''Abd al-Muttalib, the paternal uncle of the Messenger of Allah ﷺ, surnamed the lion of Allah and the lion of His Messenger. He was the milk brother of the Prophet ﷺ, he and Abu Salama ibn ''Abd al-Asad: Thuwayba, the freedwoman of Abu Lahab, nursed them, as is established in the hadith that is agreed upon. According to this, he had passed fifty years on the day he was killed, may Allah be pleased with them. He was of the courageous, the heroes, and of the great truthful ones. There were killed with him that day those who complete the seventy, may Allah be pleased with them all.
+
+
+        In it, ''Uthman ibn ''Affan contracted marriage with Umm Kulthum, the daughter of the Messenger of Allah ﷺ, after the death of her sister Ruqayya. He contracted it in Rabi'' al-Awwal of it and consummated it in Jumada al-Akhira of it, as has preceded; al-Waqidi mentioned it. In it, said Ibn Jarir, there was born to Fatima, the daughter of the Messenger of Allah ﷺ, al-Hasan ibn ''Ali ibn Abi Talib. He said: and in it she conceived al-Husayn, may Allah be pleased with them.'
+      id: '§Pasal§
+
+
+        Telah lalu apa yang terjadi pada tahun ketiga ini berupa peristiwa, peperangan, dan pengiriman pasukan. Yang paling masyhur di antaranya adalah perang Uhud, yang terjadi pada pertengahan Syawal tahun itu; penjelasannya telah lalu, dan bagi Allah segala puji.
+
+
+        Pada tahun itu, di Uhud, wafat sebagai syahid Abu Ya''la, disebut juga Abu ''Umarah, Hamzah bin ''Abd al-Muththalib, paman Rasulullah ﷺ, yang bergelar singa Allah dan singa Rasul-Nya. Ia saudara sesusuan Nabi ﷺ, ia dan Abu Salamah bin ''Abd al-Asad: Tsuwaibah, maula Abu Lahab, menyusui mereka, sebagaimana tetap dalam hadis yang disepakati. Berdasarkan ini, ia telah melewati lima puluh tahun pada hari ia terbunuh, semoga Allah meridai mereka. Ia termasuk para pemberani, para pahlawan, dan termasuk orang-orang shiddiq yang besar. Terbunuh bersamanya pada hari itu mereka yang menggenapkan tujuh puluh, semoga Allah meridai mereka semua.
+
+
+        Pada tahun itu ''Utsman bin ''Affan mengadakan akad nikah dengan Ummu Kultsum, putri Rasulullah ﷺ, setelah wafatnya saudarinya, Ruqayyah. Akadnya pada bulan Rabi''ul Awwal tahun itu dan ia menggaulinya pada bulan Jumadal Akhirah tahun itu, sebagaimana telah lalu; al-Waqidi menyebutkannya. Pada tahun itu, kata Ibnu Jarir, lahir bagi Fathimah, putri Rasulullah ﷺ, al-Hasan bin ''Ali bin Abi Thalib. Ia berkata: dan pada tahun itu ia mengandung al-Husain, semoga Allah meridai mereka.'
+  quiz:
+  - block: 0
+    question:
+      ar: من تزوج عثمان بن عفان في هذه السنة؟
+      fr: Qui ʿUthmān ibn ʿAffān épousa-t-il cette année-là ?
+      en: Whom did 'Uthman ibn 'Affan marry that year?
+      id: Siapa yang dinikahi 'Utsman bin 'Affan pada tahun itu?
+    options:
+      ar:
+      - أم كلثوم بنت رسول الله ﷺ
+      - فاطمة
+      - زينب
+      - حفصة
+      fr:
+      - Umm Kulthūm, fille du Messager d'Allah ﷺ
+      - Fāṭima
+      - Zaynab
+      - Ḥafṣa
+      en:
+      - Umm Kulthum, daughter of the Messenger of Allah ﷺ
+      - Fatima
+      - Zaynab
+      - Hafsa
+      id:
+      - Ummu Kultsum, putri Rasulullah ﷺ
+      - Fathimah
+      - Zainab
+      - Hafshah
+  - block: 0
+    question:
+      ar: من ولد لفاطمة في السنة الثالثة؟
+      fr: Qui naquit à Fāṭima en l'an 3 ?
+      en: Who was born to Fatima in year 3?
+      id: Siapa yang lahir bagi Fathimah pada tahun ke-3?
+    options:
+      ar:
+      - الحسن
+      - زينب
+      - أم كلثوم
+      - محمد
+      fr:
+      - Al-Ḥasan
+      - Zaynab
+      - Umm Kulthūm
+      - Muḥammad
+      en:
+      - Al-Hasan
+      - Zaynab
+      - Umm Kulthum
+      - Muhammad
+      id:
+      - Al-Hasan
+      - Zainab
+      - Ummu Kultsum
+      - Muhammad
+  - block: 0
+    question:
+      ar: كم كان عمر حمزة يوم قتل؟
+      fr: Quel âge avait Ḥamza le jour où il fut tué ?
+      en: How old was Hamza on the day he was killed?
+      id: Berapa umur Hamzah pada hari ia terbunuh?
+    options:
+      ar:
+      - جاوز الخمسين
+      - ثلاثون
+      - أربعون
+      - سبعون
+      fr:
+      - Plus de cinquante ans
+      - Trente ans
+      - Quarante ans
+      - Soixante-dix ans
+      en:
+      - Past fifty
+      - Thirty
+      - Forty
+      - Seventy
+      id:
+      - Lebih dari lima puluh
+      - Tiga puluh
+      - Empat puluh
+      - Tujuh puluh

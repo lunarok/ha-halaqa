@@ -1,0 +1,823 @@
+format: halaqa-sira/1
+chapter:
+  id: sejour
+  order: 84
+  title:
+    ar: الإقامة بمكة والبيعة
+    fr: Le séjour à La Mecque et le serment
+    en: The stay in Mecca and the pledge
+    id: Tinggal di Makkah dan baiat
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 4, p. 316-322, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: sejour.01
+  title:
+    ar: مدة الإقامة بمكة
+    fr: La durée du séjour
+    en: The length of the stay
+    id: Lamanya tinggal
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 316
+    quran_refs: []
+    text_ar: '§فصل في مدة إقامته عليه السلام بمكة§ لا خلاف أنه عليه الصلاة والسلام أقام بقية شهر رمضان يقصر الصلاة ويفطر، وهذا دليل من قال من العلماء إن المسافر إذا لم يجمع الاقامة فله أن يقصر ويفطر الى ثماني عشر يوما في أحد القولين وفي القول الآخر كما هو مقرر في موضعه. قال البخاري ثنا أبو نعيم ثنا سفيان ح وحدثنا قبيصة ثنا سفيان عن يحيى بن أبى إسحاق عن أنس بن مالك قال: أقمنا مع رسول الله ﷺ عشرا يقصر الصلاة وقد رواه بقية الجماعة من طرق متعددة عن يحيى بن أبى إسحاق الحضرميّ البصري عن أنس به نحوه. قال البخاري ثنا عبدان ثنا عبد الله انبأ عاصم عن عكرمة عن ابن عباس قال: أقام رسول الله ﷺ تسعة عشر يوما يصلّى ركعتين. ورواه البخاري أيضا من وجه آخر زاد البخاري وأبو حصين كلاهما وأبو داود والترمذي وابن ماجة من حديث عاصم بن سليمان الأحول عن عكرمة عن ابن عباس به وفي لفظ لأبي داود سبعة عشر يوما وحدثنا أحمد بن يونس ثنا أحمد بن شهاب عن عاصم عن عكرمة عن ابن عباس قال أقمنا مع رسول الله ﷺ في سفر تسع عشرة نقصر الصلاة. قال ابن عباس: فنحن نقصر ما بقينا بين تسع عشرة، فإذا زدنا أتمنا.'
+    text:
+      fr: '§Section : la durée de son séjour, sur lui la paix, à La Mecque§
+
+
+        Il n''y a pas de divergence sur ce qu''il resta, sur lui la prière et la paix, le reste du mois de ramadan, raccourcissant la prière et ne jeûnant pas. C''est la preuve de ceux des savants qui disent que le voyageur, s''il n''a pas résolu de séjourner, peut raccourcir et ne pas jeûner jusqu''à dix-huit jours, selon l''un des deux avis, et selon l''autre avis comme cela est établi à sa place.
+
+
+        Al-Bukhārī dit, avec sa chaîne, d''Anas ibn Mālik : nous restâmes avec le Messager d''Allah ﷺ dix jours, où il raccourcissait la prière. Le reste du groupe l''a rapporté par de nombreuses voies, d''Anas, de façon semblable. Al-Bukhārī dit, avec sa chaîne, d''Ibn ʿAbbās : le Messager d''Allah ﷺ resta dix-neuf jours, priant deux rakʿas. Al-Bukhārī l''a rapporté aussi par une autre voie, ainsi qu''Abū Dāwūd, at-Tirmidhī et Ibn Māja, d''Ibn ʿAbbās ; et dans un énoncé d''Abū Dāwūd : dix-sept jours. Et avec sa chaîne, d''Ibn ʿAbbās : nous restâmes avec le Messager d''Allah ﷺ, en voyage, dix-neuf jours, raccourcissant la prière. Ibn ʿAbbās dit : nous raccourcissons donc tant que nous restons jusqu''à dix-neuf ; si nous dépassons, nous complétons.'
+      en: '§Section: the length of his stay, peace be upon him, in Mecca§
+
+
+        There is no disagreement that he, prayer and peace be upon him, stayed the rest of the month of Ramadan, shortening the prayer and not fasting. This is the proof of those among the scholars who say that the traveler, if he has not resolved to stay, may shorten and not fast up to eighteen days, according to one of the two views, and according to the other view as is established in its place.
+
+
+        Al-Bukhari said, with his chain, from Anas ibn Malik: we stayed with the Messenger of Allah ﷺ ten days, during which he shortened the prayer. The rest of the group reported it by numerous ways, from Anas, in like manner. Al-Bukhari said, with his chain, from Ibn ''Abbas: the Messenger of Allah ﷺ stayed nineteen days, praying two rak''as. Al-Bukhari also reported it by another way, as did Abu Dawud, at-Tirmidhi and Ibn Maja, from Ibn ''Abbas; and in a wording of Abu Dawud: seventeen days. And with his chain, from Ibn ''Abbas: we stayed with the Messenger of Allah ﷺ on a journey nineteen days, shortening the prayer. Ibn ''Abbas said: so we shorten as long as we stay up to nineteen; if we go beyond, we complete it.'
+      id: '§Pasal: lamanya beliau, semoga salam atasnya, tinggal di Makkah§
+
+
+        Tidak ada perselisihan bahwa beliau, semoga shalawat dan salam atasnya, tinggal selama sisa bulan Ramadhan dengan mengqashar shalat dan tidak berpuasa. Ini dalil ulama yang berkata bahwa musafir, jika belum bertekad menetap, boleh mengqashar dan tidak berpuasa sampai delapan belas hari menurut salah satu dari dua pendapat, dan menurut pendapat yang lain sebagaimana ditetapkan pada tempatnya.
+
+
+        Al-Bukhari berkata, dengan sanadnya, dari Anas bin Malik: kami tinggal bersama Rasulullah ﷺ sepuluh hari, beliau mengqashar shalat. Anggota jamaah yang lain meriwayatkannya melalui banyak jalur, dari Anas, serupa dengannya. Al-Bukhari berkata, dengan sanadnya, dari Ibnu ''Abbas: Rasulullah ﷺ tinggal sembilan belas hari dengan shalat dua rakaat. Al-Bukhari juga meriwayatkannya dari jalur lain, demikian pula Abu Dawud, at-Tirmidzi dan Ibnu Majah, dari Ibnu ''Abbas; dan dalam satu lafaz Abu Dawud: tujuh belas hari. Dan dengan sanadnya, dari Ibnu ''Abbas: kami tinggal bersama Rasulullah ﷺ dalam perjalanan sembilan belas hari, mengqashar shalat. Ibnu ''Abbas berkata: maka kami mengqashar selama kami tinggal sampai sembilan belas hari; jika lebih, kami menyempurnakan.'
+  - kind: variant
+    folded: true
+    page: 317
+    quran_refs: []
+    text_ar: 'وقال أبو داود ثنا إبراهيم بن موسى ثنا ابن علية ثنا على بن زيد عن أبى نضرة عن عمران بن حصين قال: غزوت مع رسول الله ﷺ وشهدت معه الفتح فأقام ثماني عشر ليلة لا يصلّى الا ركعتين يقول «يا أهل البلد صلوا أربعا فانا سفر» وهكذا رواه الترمذي من حديث على بن زيد بن جدعان وقال هذا حديث حسن. ثم رواه من حديث محمد بن إسحاق عن الزهري عن عبيد الله بن عبد الله عن ابن عباس قال: أقام رسول الله ﷺ عام الفتح خمس عشرة ليلة يقصر الصلاة ثم قال رواه غير واحد عن ابن إسحاق لم يذكروا ابن عباس. وقال ابن إدريس عن محمد بن إسحاق عن الزهري ومحمد بن على ابن الحسين وعاصم بن عمرو بن قتادة وعبد الله بن أبى بكر وعمرو بن شعيب وغيرهم قالوا: أقام رسول الله ﷺ بمكة خمس عشرة ليلة.'
+    text:
+      fr: 'Abū Dāwūd dit, avec sa chaîne, de ʿImrān ibn Ḥuṣayn : je fis des expéditions avec le Messager d''Allah ﷺ et je fus présent avec lui à la Conquête. Il resta dix-huit nuits, ne priant que deux rakʿas et disant : « Ô gens de la cité, priez quatre, car nous sommes des voyageurs. » At-Tirmidhī l''a rapporté ainsi, et dit : c''est un bon ḥadīth. Puis il a rapporté, avec sa chaîne, d''Ibn ʿAbbās : le Messager d''Allah ﷺ resta, l''année de la Conquête, quinze nuits, raccourcissant la prière. Puis il dit : plus d''un l''ont rapporté d''Ibn Isḥāq sans mentionner Ibn ʿAbbās. Ibn Idrīs dit, d''Ibn Isḥāq, d''az-Zuhrī, de Muḥammad ibn ʿAlī ibn al-Ḥusayn et d''autres : le Messager d''Allah ﷺ resta à La Mecque quinze nuits.'
+      en: 'Abu Dawud said, with his chain, from ''Imran ibn Husayn: I went on expeditions with the Messenger of Allah ﷺ and was present with him at the Conquest. He stayed eighteen nights, praying only two rak''as and saying: "O people of the city, pray four, for we are travelers." At-Tirmidhi reported it thus and said: this is a good hadith. Then he reported, with his chain, from Ibn ''Abbas: the Messenger of Allah ﷺ stayed, in the year of the Conquest, fifteen nights, shortening the prayer. Then he said: more than one reported it from Ibn Ishaq without mentioning Ibn ''Abbas. Ibn Idris said, from Ibn Ishaq, from az-Zuhri, Muhammad ibn ''Ali ibn al-Husayn and others: the Messenger of Allah ﷺ stayed in Mecca fifteen nights.'
+      id: 'Abu Dawud berkata, dengan sanadnya, dari ''Imran bin Hushain: aku berperang bersama Rasulullah ﷺ dan menyaksikan Penaklukan bersamanya. Beliau tinggal delapan belas malam, hanya shalat dua rakaat dan bersabda: "Wahai penduduk negeri, shalatlah empat rakaat, karena kami musafir." Demikianlah at-Tirmidzi meriwayatkannya dan berkata: ini hadits hasan. Kemudian ia meriwayatkan, dengan sanadnya, dari Ibnu ''Abbas: Rasulullah ﷺ tinggal pada tahun Penaklukan lima belas malam, mengqashar shalat. Kemudian ia berkata: lebih dari seorang meriwayatkannya dari Ibnu Ishaq tanpa menyebutkan Ibnu ''Abbas. Ibnu Idris berkata, dari Ibnu Ishaq, dari az-Zuhri, Muhammad bin ''Ali bin al-Husain dan lainnya: Rasulullah ﷺ tinggal di Makkah lima belas malam.'
+  quiz:
+  - block: 0
+    question:
+      ar: كم يوما أقام ﷺ في حديث أنس؟
+      fr: Combien de jours resta-t-il ﷺ, d'après Anas ?
+      en: How many days did he ﷺ stay, according to Anas?
+      id: Berapa hari beliau ﷺ tinggal menurut Anas?
+    options:
+      ar:
+      - عشرا
+      - أربعين
+      - ثلاثة
+      - ثلاثين
+      fr:
+      - Dix
+      - Quarante
+      - Trois
+      - Trente
+      en:
+      - Ten
+      - Forty
+      - Three
+      - Thirty
+      id:
+      - Sepuluh
+      - Empat puluh
+      - Tiga
+      - Tiga puluh
+  - block: 0
+    question:
+      ar: كم يوما أقام ﷺ في حديث ابن عباس عند البخاري؟
+      fr: Combien de jours resta-t-il ﷺ, d'après Ibn ʿAbbās chez al-Bukhārī ?
+      en: How many days did he ﷺ stay, according to Ibn 'Abbas in al-Bukhari?
+      id: Berapa hari beliau ﷺ tinggal menurut Ibnu 'Abbas pada al-Bukhari?
+    options:
+      ar:
+      - تسعة عشر
+      - سبعة
+      - ثلاثين
+      - خمسين
+      fr:
+      - Dix-neuf
+      - Sept
+      - Trente
+      - Cinquante
+      en:
+      - Nineteen
+      - Seven
+      - Thirty
+      - Fifty
+      id:
+      - Sembilan belas
+      - Tujuh
+      - Tiga puluh
+      - Lima puluh
+  - block: 0
+    question:
+      ar: كيف كان ﷺ يصلي مدة إقامته؟
+      fr: Comment priait-il ﷺ pendant ce séjour ?
+      en: How did he ﷺ pray during this stay?
+      id: Bagaimana beliau ﷺ shalat selama tinggal itu?
+    options:
+      ar:
+      - يقصر الصلاة
+      - يتم الصلاة
+      - يصلي مرة في اليوم
+      - يصلي في بيته فقط
+      fr:
+      - Il raccourcissait la prière
+      - Il la complétait
+      - Il priait une fois par jour
+      - Il ne priait que chez lui
+      en:
+      - He shortened the prayer
+      - He completed it
+      - He prayed once a day
+      - He prayed only at home
+      id:
+      - Mengqashar shalat
+      - Menyempurnakannya
+      - Shalat sekali sehari
+      - Hanya shalat di rumahnya
+- id: sejour.02
+  title:
+    ar: أحكام مكة
+    fr: Les jugements rendus
+    en: The judgments given
+    id: Putusan-putusan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 317
+    quran_refs: []
+    text_ar: '§فصل ومما حكم عليه السلام بمكة من الأحكام§ قال البخاري: حدثنا عبد الله بن مسلم عن مالك بن شهاب عن عروة عن عائشة عن النبي ﷺ وقال الليث حدثني يونس عن ابن شهاب أخبرنى عروة بن الزبير أن عائشة قالت: كان عتبة بن أبى وقاص عهد الى أخيه سعد أن يقبض ابن وليدة زمعة، وقال عتبة إنه ابني، فلما قدم رسول الله ﷺ مكة في الفتح أخذ سعد بن أبى وقاص ابن وليدة زمعة فاقبل به الى رسول الله ﷺ وأقبل معه عبد بن زمعة فقال سعد بن أبى وقاص: هذا ابن أخي عهد الى أنه ابنه، قال عبد بن زمعة يا رسول الله هذا أخى هذا ابن زمعة ولد على فراشه، فنظر رسول الله ﷺ الى ابن وليدة زمعة فإذا هو أشبه الناس بعتبة بن أبى وقاص، فقال رسول الله ﷺ «هو لك هو أخوك يا عبد بن زمعة من أجل أنه ولد على فراشه» وقال رسول الله ﷺ «احتجبى منه يا سودة» لما رأى من شبه عتبة ابن أبى وقاص. قال ابن شهاب قالت عائشة قال رسول الله ﷺ «الولد للفراش وللعاهر الحجر». قال ابن شهاب وكان أبو هريرة يصرح بذلك. وقد رواه البخاري أيضا ومسلم وأبو داود والترمذي جميعا عن قتيبة عن الليث به. وابن ماجة من حديثه وانفرد البخاري بروايته له من حديث مالك عن الزهري. ثم'
+    text:
+      fr: '§Section : parmi les jugements qu''il rendit, sur lui la paix, à La Mecque§
+
+
+        Al-Bukhārī dit, avec sa chaîne, de ʿĀʾisha : ʿUtba ibn Abī Waqqāṣ avait chargé son frère Saʿd de prendre le fils de la servante de Zamʿa ; ʿUtba avait dit : « C''est mon fils. » Quand le Messager d''Allah ﷺ arriva à La Mecque, lors de la Conquête, Saʿd ibn Abī Waqqāṣ prit le fils de la servante de Zamʿa et l''amena au Messager d''Allah ﷺ. ʿAbd ibn Zamʿa vint avec lui. Saʿd ibn Abī Waqqāṣ dit : « C''est le fils de mon frère, qui m''a déclaré que c''était son fils. » ʿAbd ibn Zamʿa dit : « Ô Messager d''Allah, c''est mon frère, c''est le fils de Zamʿa, il est né sur son lit. » Le Messager d''Allah ﷺ regarda le fils de la servante de Zamʿa, et voici qu''il était, de tous les gens, le plus ressemblant à ʿUtba ibn Abī Waqqāṣ. Le Messager d''Allah ﷺ dit : « Il est à toi, il est ton frère, ô ʿAbd ibn Zamʿa, parce qu''il est né sur son lit. » Et le Messager d''Allah ﷺ dit : « Voile-toi devant lui, ô Sawda », à cause de la ressemblance qu''il vit avec ʿUtba ibn Abī Waqqāṣ. Ibn Shihāb dit : ʿĀʾisha dit : le Messager d''Allah ﷺ dit : « L''enfant est au lit, et à l''adultère la pierre. » Ibn Shihāb dit : Abū Hurayra le déclarait ouvertement. Al-Bukhārī l''a rapporté aussi, ainsi que Muslim, Abū Dāwūd, at-Tirmidhī et Ibn Māja.'
+      en: '§Section: among the judgments he gave, peace be upon him, in Mecca§
+
+
+        Al-Bukhari said, with his chain, from ''A''isha: ''Utba ibn Abi Waqqas had charged his brother Sa''d to take the son of the slave woman of Zam''a; ''Utba had said: "He is my son." When the Messenger of Allah ﷺ came to Mecca at the Conquest, Sa''d ibn Abi Waqqas took the son of the slave woman of Zam''a and brought him to the Messenger of Allah ﷺ. ''Abd ibn Zam''a came with him. Sa''d ibn Abi Waqqas said: "This is the son of my brother, who declared to me that he was his son." ''Abd ibn Zam''a said: "O Messenger of Allah, this is my brother, this is the son of Zam''a, he was born on his bed." The Messenger of Allah ﷺ looked at the son of the slave woman of Zam''a, and he was, of all people, the one most resembling ''Utba ibn Abi Waqqas. The Messenger of Allah ﷺ said: "He is yours, he is your brother, O ''Abd ibn Zam''a, because he was born on his bed." And the Messenger of Allah ﷺ said: "Veil yourself from him, O Sawda", because of the resemblance to ''Utba ibn Abi Waqqas that he saw. Ibn Shihab said: ''A''isha said: the Messenger of Allah ﷺ said: "The child belongs to the bed, and for the adulterer is the stone." Ibn Shihab said: Abu Hurayra used to declare that openly. Al-Bukhari also reported it, as did Muslim, Abu Dawud, at-Tirmidhi and Ibn Maja.'
+      id: '§Pasal: di antara putusan yang beliau, semoga salam atasnya, tetapkan di Makkah§
+
+
+        Al-Bukhari berkata, dengan sanadnya, dari ''Aisyah: ''Utbah bin Abi Waqqash telah berpesan kepada saudaranya, Sa''d, agar mengambil anak budak perempuan Zam''ah; ''Utbah berkata: "Ia anakku." Ketika Rasulullah ﷺ tiba di Makkah pada Penaklukan, Sa''d bin Abi Waqqash mengambil anak budak perempuan Zam''ah dan membawanya kepada Rasulullah ﷺ. ''Abd bin Zam''ah datang bersamanya. Sa''d bin Abi Waqqash berkata: "Ini anak saudaraku, ia berpesan kepadaku bahwa ini anaknya." ''Abd bin Zam''ah berkata: "Wahai Rasulullah, ini saudaraku, ini anak Zam''ah, ia dilahirkan di atas ranjangnya." Rasulullah ﷺ melihat anak budak perempuan Zam''ah itu, dan ternyata ia orang yang paling mirip dengan ''Utbah bin Abi Waqqash. Rasulullah ﷺ bersabda: "Ia milikmu, ia saudaramu, wahai ''Abd bin Zam''ah, karena ia dilahirkan di atas ranjangnya." Dan Rasulullah ﷺ bersabda: "Berhijablah darinya, wahai Saudah", karena kemiripan dengan ''Utbah bin Abi Waqqash yang beliau lihat. Ibnu Syihab berkata: ''Aisyah berkata: Rasulullah ﷺ bersabda: "Anak itu milik ranjang, dan bagi pezina adalah batu." Ibnu Syihab berkata: Abu Hurairah menyatakan hal itu dengan terang. Al-Bukhari juga meriwayatkannya, demikian pula Muslim, Abu Dawud, at-Tirmidzi dan Ibnu Majah.'
+  - kind: text
+    folded: false
+    page: 318
+    quran_refs: []
+    text_ar: 'قال البخاري ثنا محمد بن مقاتل أنبأ عبد الله أنا يونس عن ابن شهاب أخبرني عروة ابن الزبير أن امرأة سرقت في عهد رسول الله ﷺ في غزوة الفتح ففزع قومها الى أسامة بن زيد يستشفعونه قال عروة: فلما كلمه أسامة فيها تلون وجه رسول الله ﷺ وقال «أتكلمني في حد من حدود الله؟» فقال أسامة استغفر لي يا رسول الله، فلما كان العشي قام رسول الله ﷺ خطيبا فأثنى على الله بما هو أهله ثم قال «أما بعد فإنما هلك الناس قبلكم أنهم كانوا إذا سرق فيهم الشريف تركوه، وإذا سرق فيهم الضعيف أقاموا عليه الحد، والّذي نفس محمد بيده لو ان فاطمة بنت محمد سرقت لقطعت يدها» ثم أمر رسول الله ﷺ بتلك المرأة فقطعت يدها فحسنت توبتها بعد ذلك وتزوجت، قالت عائشة: كانت تأتى بعد ذلك فأرفع حاجتها الى رسول الله ﷺ. وقد رواه البخاري في موضع آخر ومسلم من حديث ابن وهب عن يونس عن الزهري عن عروة عن عائشة به'
+    text:
+      fr: 'Puis al-Bukhārī dit, avec sa chaîne, de ʿUrwa ibn az-Zubayr : une femme vola, du temps du Messager d''Allah ﷺ, lors de l''expédition de la Conquête. Les siens, effrayés, se réfugièrent auprès d''Usāma ibn Zayd pour lui demander d''intercéder. ʿUrwa dit : quand Usāma lui parla d''elle, le visage du Messager d''Allah ﷺ changea de couleur, et il dit : « Me parles-tu au sujet d''une des peines fixées par Allah ? » Usāma dit : « Demande pardon pour moi, ô Messager d''Allah. » Le soir venu, le Messager d''Allah ﷺ se leva pour prêcher. Il fit l''éloge d''Allah comme Il en est digne, puis dit : « Ensuite : les gens d''avant vous n''ont péri que parce que, lorsque le noble volait parmi eux, ils le laissaient, et lorsque le faible volait parmi eux, ils lui appliquaient la peine. Par Celui qui tient l''âme de Muḥammad dans Sa main, si Fāṭima, fille de Muḥammad, volait, je lui couperais la main. » Puis le Messager d''Allah ﷺ donna l''ordre au sujet de cette femme, et on lui coupa la main. Son repentir fut beau après cela, et elle se maria. ʿĀʾisha dit : elle venait après cela, et je portais son besoin au Messager d''Allah ﷺ. Al-Bukhārī l''a rapporté à un autre endroit, et Muslim, avec leur chaîne, de ʿĀʾisha.'
+      en: 'Then al-Bukhari said, with his chain, from ''Urwa ibn az-Zubayr: a woman stole in the time of the Messenger of Allah ﷺ, during the expedition of the Conquest. Her people, alarmed, turned to Usama ibn Zayd, asking him to intercede. ''Urwa said: when Usama spoke to him about her, the face of the Messenger of Allah ﷺ changed color, and he said: "Do you speak to me about one of the penalties set by Allah?" Usama said: "Ask forgiveness for me, O Messenger of Allah." When evening came, the Messenger of Allah ﷺ stood up to preach. He praised Allah as He is worthy of, then said: "Now then: the people before you perished only because, when the noble among them stole, they left him, and when the weak among them stole, they carried out the penalty on him. By Him in whose hand is the soul of Muhammad, if Fatima, daughter of Muhammad, stole, I would cut off her hand." Then the Messenger of Allah ﷺ gave the order about that woman, and her hand was cut off. Her repentance was good after that, and she married. ''A''isha said: she used to come after that, and I would convey her need to the Messenger of Allah ﷺ. Al-Bukhari reported it in another place, and Muslim, with their chain, from ''A''isha.'
+      id: 'Kemudian al-Bukhari berkata, dengan sanadnya, dari ''Urwah bin az-Zubair: seorang perempuan mencuri pada masa Rasulullah ﷺ dalam ekspedisi Penaklukan. Kaumnya yang ketakutan mendatangi Usamah bin Zaid agar ia memberi syafaat. ''Urwah berkata: ketika Usamah berbicara kepadanya tentang perempuan itu, wajah Rasulullah ﷺ berubah warna, dan beliau bersabda: "Apakah engkau berbicara kepadaku tentang salah satu hukuman yang ditetapkan Allah?" Usamah berkata: "Mohonkanlah ampun bagiku, wahai Rasulullah." Pada petang harinya Rasulullah ﷺ berdiri berkhutbah. Beliau memuji Allah dengan pujian yang layak bagi-Nya, kemudian bersabda: "Amma ba''du: sungguh orang-orang sebelum kalian binasa hanyalah karena apabila orang mulia di antara mereka mencuri, mereka membiarkannya, dan apabila orang lemah di antara mereka mencuri, mereka menegakkan hukuman atasnya. Demi Dia yang jiwa Muhammad di tangan-Nya, seandainya Fathimah putri Muhammad mencuri, niscaya kupotong tangannya." Kemudian Rasulullah ﷺ memerintahkan mengenai perempuan itu, lalu tangannya dipotong. Setelah itu tobatnya baik, dan ia menikah. ''Aisyah berkata: setelah itu ia biasa datang, dan aku menyampaikan keperluannya kepada Rasulullah ﷺ. Al-Bukhari meriwayatkannya di tempat lain, juga Muslim, dengan sanad mereka, dari ''Aisyah.'
+  - kind: discussion
+    folded: true
+    page: 318
+    quran_refs: []
+    text_ar: 'وفي صحيح مسلم من حديث سبرة بن معبد الجهنيّ قال: أمرنا رسول الله ﷺ بالمتعة عام الفتح حين دخل مكة ثم لم يخرج حتى نهى عنها. وفي رواية فقال «ألا إنها حرام حرام من يومكم هذا الى يوم القيامة» وفي رواية في مسند احمد والسنن أن ذلك كان في حجة الوداع فالله أعلم. وفي صحيح مسلم عن أبى بكر بن أبى شيبة عن يونس بن محمد عن عبد الواحد بن زياد عن أبى العميس عن إياس بن سلمة بن الأكوع عن أبيه أنه قال: رخص لنا رسول الله ﷺ عام أوطاس في متعة النساء ثلاثا ثم نهانا عنه. قال البيهقي: وعام أوطاس هو عام الفتح فهو وحديث سبرة سواء. قلت: من أثبت النهى عنها في غزوة خيبر قال إنها أبيحت مرتين، وحرمت مرتين، وقد نص على ذلك الشافعيّ وغيره. وقد قيل إنها أبيحت وحرمت أكثر من مرتين فالله أعلم. وقيل إنها إنما حرمت مرة واحدة وهي هذه المرة في غزوة الفتح، وقيل إنها إنما أبيحت للضرورة فعلى هذا إذا وجدت ضرورة أبيحت وهذا رواية عن الامام احمد وقيل بل لم تحرم مطلقا وهي على الاباحة هذا هو المشهور عن ابن عباس وأصحابه وطائفة من الصحابة وموضع تحرير ذلك في الأحكام.'
+    text:
+      fr: 'Dans le Ṣaḥīḥ de Muslim, d''après le ḥadīth de Sabra ibn Maʿbad al-Juhanī : le Messager d''Allah ﷺ nous ordonna le mariage temporaire (mutʿa), l''année de la Conquête, quand il entra à La Mecque, puis il n''en sortit pas qu''il ne l''eût interdit. Dans une version, il dit : « Il est interdit, interdit, de ce jour-ci jusqu''au Jour de la Résurrection. » Et dans une version, dans le Musnad d''Aḥmad et les Sunan, cela eut lieu lors du pèlerinage d''adieu. Et Allah sait mieux. Dans le Ṣaḥīḥ de Muslim, avec sa chaîne, de Salama ibn al-Akwaʿ : le Messager d''Allah ﷺ nous permit, l''année d''Awṭās, le mariage temporaire avec les femmes trois [jours], puis il nous l''interdit. Al-Bayhaqī dit : l''année d''Awṭās est l''année de la Conquête ; ce ḥadīth et celui de Sabra reviennent donc au même.
+
+
+        Je dis : ceux qui établissent son interdiction lors de l''expédition de Khaybar disent qu''il fut permis deux fois et interdit deux fois. Ash-Shāfiʿī et d''autres l''ont énoncé. On a dit qu''il fut permis et interdit plus de deux fois, et Allah sait mieux. On a dit qu''il ne fut interdit qu''une seule fois, et c''est cette fois-ci, lors de l''expédition de la Conquête. On a dit qu''il ne fut permis que par nécessité : selon cela, s''il se trouve une nécessité, il est permis, et c''est une version rapportée de l''imam Aḥmad. Et on a dit : au contraire, il n''a pas été interdit absolument et il reste permis ; c''est ce qui est connu d''Ibn ʿAbbās, de ses compagnons et d''un groupe de Compagnons. L''endroit où traiter cela avec précision est dans les Jugements.'
+      en: 'In the Sahih of Muslim, from the hadith of Sabra ibn Ma''bad al-Juhani: the Messenger of Allah ﷺ ordered us temporary marriage (mut''a) in the year of the Conquest, when he entered Mecca, then he did not leave until he had forbidden it. In one version he said: "It is forbidden, forbidden, from this day of yours until the Day of Resurrection." And in a version in the Musnad of Ahmad and the Sunan, that was at the Farewell Pilgrimage. And Allah knows best. In the Sahih of Muslim, with his chain, from Salama ibn al-Akwa'': the Messenger of Allah ﷺ allowed us, in the year of Awtas, temporary marriage with women for three [days], then he forbade it to us. Al-Bayhaqi said: the year of Awtas is the year of the Conquest; so this hadith and that of Sabra are the same.
+
+
+        I say: those who affirm its prohibition at the expedition of Khaybar say that it was permitted twice and forbidden twice. Ash-Shafi''i and others have stated that. It has been said that it was permitted and forbidden more than twice, and Allah knows best. It has been said that it was forbidden only once, and it is this time, at the expedition of the Conquest. It has been said that it was permitted only out of necessity: according to this, if a necessity is found, it is permitted, and this is a version reported from Imam Ahmad. And it has been said: rather, it was not forbidden absolutely and it remains permitted; this is what is well known from Ibn ''Abbas, his companions and a group of the Companions. The place to treat that precisely is in the Rulings.'
+      id: 'Dalam Shahih Muslim, dari hadits Sabrah bin Ma''bad al-Juhani: Rasulullah ﷺ memerintahkan kami nikah mut''ah pada tahun Penaklukan ketika memasuki Makkah, kemudian beliau tidak keluar hingga melarangnya. Dalam satu riwayat beliau bersabda: "Ketahuilah, ia haram, haram, dari hari kalian ini sampai hari Kiamat." Dan dalam satu riwayat dalam Musnad Ahmad dan kitab-kitab Sunan, hal itu terjadi pada Haji Wada''. Dan Allah lebih mengetahui. Dalam Shahih Muslim, dengan sanadnya, dari Salamah bin al-Akwa'': Rasulullah ﷺ memberi kami keringanan pada tahun Authas dalam nikah mut''ah dengan perempuan selama tiga [hari], kemudian melarang kami darinya. Al-Baihaqi berkata: tahun Authas adalah tahun Penaklukan; maka hadits ini dan hadits Sabrah sama saja.
+
+
+        Aku berkata: orang yang menetapkan larangannya pada ekspedisi Khaibar berkata bahwa ia dibolehkan dua kali dan diharamkan dua kali. Asy-Syafi''i dan lainnya telah menyatakan hal itu. Ada yang berkata bahwa ia dibolehkan dan diharamkan lebih dari dua kali, dan Allah lebih mengetahui. Ada yang berkata bahwa ia hanya diharamkan satu kali, yaitu kali ini dalam ekspedisi Penaklukan. Ada yang berkata bahwa ia hanya dibolehkan karena darurat: menurut ini, bila ada darurat, ia dibolehkan, dan ini satu riwayat dari Imam Ahmad. Dan ada yang berkata: bahkan ia tidak diharamkan secara mutlak dan tetap dibolehkan; inilah yang masyhur dari Ibnu ''Abbas, para sahabatnya dan sekelompok sahabat Nabi. Tempat menguraikan hal itu adalah dalam kitab hukum.'
+  quiz:
+  - block: 0
+    question:
+      ar: لمن قضى ﷺ بابن وليدة زمعة؟
+      fr: À qui attribua-t-il ﷺ le fils de la servante de Zamʿa ?
+      en: To whom did he ﷺ award the son of Zam'a's slave woman?
+      id: Kepada siapa beliau ﷺ memutuskan anak budak perempuan Zam'ah?
+    options:
+      ar:
+      - عبد بن زمعة
+      - سعد بن أبي وقاص
+      - أسامة بن زيد
+      - أبو هريرة
+      fr:
+      - ʿAbd ibn Zamʿa
+      - Saʿd ibn Abī Waqqāṣ
+      - Usāma ibn Zayd
+      - Abū Hurayra
+      en:
+      - '''Abd ibn Zam''a'
+      - Sa'd ibn Abi Waqqas
+      - Usama ibn Zayd
+      - Abu Hurayra
+      id:
+      - '''Abd bin Zam''ah'
+      - Sa'd bin Abi Waqqash
+      - Usamah bin Zaid
+      - Abu Hurairah
+  - block: 1
+    question:
+      ar: من شفع في المرأة التي سرقت؟
+      fr: Qui intercéda pour la femme qui avait volé ?
+      en: Who interceded for the woman who had stolen?
+      id: Siapa yang memberi syafaat bagi perempuan yang mencuri?
+    options:
+      ar:
+      - أسامة بن زيد
+      - بلال
+      - عمر بن الخطاب
+      - أبو سفيان
+      fr:
+      - Usāma ibn Zayd
+      - Bilāl
+      - ʿUmar ibn al-Khaṭṭāb
+      - Abū Sufyān
+      en:
+      - Usama ibn Zayd
+      - Bilal
+      - '''Umar ibn al-Khattab'
+      - Abu Sufyan
+      id:
+      - Usamah bin Zaid
+      - Bilal
+      - '''Umar bin al-Khaththab'
+      - Abu Sufyan
+  - block: 1
+    question:
+      ar: بم هلك من كان قبلنا؟
+      fr: Pourquoi les gens d'avant nous ont-ils péri ?
+      en: Why did the people before us perish?
+      id: Mengapa orang-orang sebelum kita binasa?
+    options:
+      ar:
+      - تركوا الشريف وعاقبوا الضعيف
+      - قل مالهم
+      - كثر أولادهم
+      - تركوا التجارة
+      fr:
+      - Ils laissaient le noble et punissaient le faible
+      - Ils avaient peu de biens
+      - Ils avaient trop d'enfants
+      - Ils avaient délaissé le commerce
+      en:
+      - They left the noble and punished the weak
+      - They had little wealth
+      - They had too many children
+      - They had given up trade
+      id:
+      - Mereka membiarkan yang mulia dan menghukum yang lemah
+      - Harta mereka sedikit
+      - Anak mereka terlalu banyak
+      - Mereka meninggalkan perdagangan
+- id: sejour.03
+  title:
+    ar: البيعة
+    fr: Le serment
+    en: The pledge
+    id: Baiat
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 318
+    quran_refs: []
+    text_ar: §فصل§ قال الامام أحمد حدثنا عبد الرزاق ثنا ابن جريج أنبأ عبد الله بن عثمان بن خثيم أن محمد بن الأسود بن خلف أخبره أن أباه الأسود رأى رسول الله ﷺ يبايع الناس يوم الفتح، قال جلس عند قرن مستقبله فبايع الناس على الإسلام والشهادة قلت وما الشهادة؟ قال أخبرنى محمد بن الأسود ابن خلف أنه بايعهم على الايمان بالله وشهادة أن لا إله الا الله وأن محمدا عبده ورسوله تفرد به احمد وعند البيهقي فجاءه الناس الكبار والصغار والرجال والنساء فبايعهم على الإسلام والشهادة.
+    text:
+      fr: '§Section§
+
+
+        L''imam Aḥmad dit, avec sa chaîne, d''al-Aswad ibn Khalaf : il vit le Messager d''Allah ﷺ recevoir le serment des gens, le jour de la Conquête. Il dit : il s''assit près de Qarn, lui faisant face, et reçut le serment des gens sur l''islam et l''attestation. Je dis : « Et qu''est-ce que l''attestation ? » Il dit : Muḥammad ibn al-Aswad ibn Khalaf m''a informé qu''il reçut leur serment sur la foi en Allah et l''attestation qu''il n''est de divinité qu''Allah et que Muḥammad est Son serviteur et Son messager. Aḥmad est seul à l''avoir. Et chez al-Bayhaqī : les gens vinrent à lui, grands et petits, hommes et femmes, et il reçut leur serment sur l''islam et l''attestation.'
+      en: '§Section§
+
+
+        Imam Ahmad said, with his chain, from al-Aswad ibn Khalaf: he saw the Messenger of Allah ﷺ receiving the pledge of the people on the day of the Conquest. He said: he sat near Qarn, facing it, and received the pledge of the people on Islam and the testimony. I said: "And what is the testimony?" He said: Muhammad ibn al-Aswad ibn Khalaf informed me that he received their pledge on faith in Allah and the testimony that there is no god but Allah and that Muhammad is His servant and His messenger. Ahmad alone has it. And in al-Bayhaqi: the people came to him, old and young, men and women, and he received their pledge on Islam and the testimony.'
+      id: '§Pasal§
+
+
+        Imam Ahmad berkata, dengan sanadnya, dari al-Aswad bin Khalaf: ia melihat Rasulullah ﷺ membaiat orang-orang pada hari Penaklukan. Ia berkata: beliau duduk di dekat Qarn, menghadapnya, dan membaiat orang-orang atas Islam dan syahadat. Aku berkata: "Apakah syahadat itu?" Ia berkata: Muhammad bin al-Aswad bin Khalaf memberitahuku bahwa beliau membaiat mereka atas iman kepada Allah dan kesaksian bahwa tidak ada tuhan selain Allah dan bahwa Muhammad hamba dan utusan-Nya. Ahmad sendirian meriwayatkannya. Dan pada al-Baihaqi: orang-orang datang kepadanya, tua dan muda, laki-laki dan perempuan, lalu beliau membaiat mereka atas Islam dan syahadat.'
+  - kind: text
+    folded: false
+    page: 318
+    quran_refs: []
+    text_ar: 'وقال ابن جرير: ثم اجتمع الناس بمكة لبيعة رسول الله ﷺ على الإسلام فجلس لهم - فيما بلغني - على الصفا وعمر بن الخطاب أسفل من مجلسه، فأخذ على الناس السمع والطاعة لله ولرسوله فيما استطاعوا قال فلما فرغ من بيعة الرجال بايع النساء وفيهن هند بنت عتبة متنقبة متنكرة لحدثها لما كان من صنيعها بحمزة [فهي تخاف أن يأخذها رسول الله ﷺ بحدثها ذلك، فلما دنين من رسول الله ﷺ ليبايعهن قال «بايعننى على أن لا تشركن بالله شيئا» فقالت هند والله إنك لتأخذ علينا ما لا تأخذه من الرجال؟ «ولا تسرقن» فقالت والله إني كنت أصبت من مال أبى سفيان الهنة بعد الهنة وما كنت أدرى أكان ذلك علينا حلالا أم لا؟ فقال أبو سفيان - وكان شاهدا لما تقول - أما ما أصبت فيما مضى فأنت منه في حل، فقال رسول الله ﷺ «وإنك لهند بنت عتبة؟» قالت نعم فاعف عما سلف عفا الله عنك ثم قال «ولا يزنين» فقالت يا رسول الله وهل تزني الحرة؟ ثم قال «ولا تقتلن أولادكن» قالت قد ربيناهم صغارا حتى قتلتهم أنت وأصحابك ببدر كبارا [حاشية: هذه رواية السهيليّ وفي الأصول: أفتقتلهم كبارا فأنت وهم أعلم.] فضحك عمر بن الخطاب حتى استغرق ثم قال «ولا يأتين ببهتان يفترينه بين أيديهن وأرجلهن» فقالت والله إن إتيان البهتان لقبيح، ولبعض التجاوز أمثل ثم قال «ولا يعصيننى» فقالت في معروف، فقال رسول الله ﷺ لعمر «بايعهن واستغفر لهن الله إن الله غفور رحيم» فبايعهن عمر وكان رسول الله ﷺ لا يصافح النساء ولا يمس الا امرأة أحلها الله له أو ذات محرم منه. وثبت في الصحيحين عن عائشة رضي الله عنها أنها قالت: لا والله ما مست يد رسول الله ﷺ يد امرأة قط وفي رواية ما كان يبايعهن الا كلاما ويقول «إنما قولي لامرأة واحدة كقولي لمائة امرأة»'
+    text:
+      fr: 'Ibn Jarīr dit : puis les gens se réunirent à La Mecque pour prêter serment au Messager d''Allah ﷺ sur l''islam. Il s''assit pour eux, d''après ce qui m''est parvenu, sur aṣ-Ṣafā, ʿUmar ibn al-Khaṭṭāb étant plus bas que son siège. Il fit s''engager les gens à écouter et à obéir à Allah et à Son Messager, dans ce qu''ils pourraient. Quand il en eut fini avec le serment des hommes, il reçut celui des femmes. Parmi elles était Hind bint ʿUtba, voilée au visage et déguisée à cause de ce qu''elle avait fait à Ḥamza ; [elle craignait que le Messager d''Allah ﷺ ne la saisît pour cet acte. Quand elles s''approchèrent du Messager d''Allah ﷺ pour qu''il reçût leur serment, il dit : « Prêtez-moi serment de ne rien associer à Allah. » Hind dit : « Par Allah, tu exiges de nous ce que tu n''exiges pas des hommes. » « Et de ne pas voler. » Elle dit : « Par Allah, je prenais du bien d''Abū Sufyān petite chose après petite chose, et je ne savais pas si cela nous était permis ou non. » Abū Sufyān, qui était témoin de ce qu''elle disait, dit : « Ce que tu as pris par le passé, tu en es quitte. » Le Messager d''Allah ﷺ dit : « C''est donc toi, Hind bint ʿUtba ? » Elle dit : « Oui. Pardonne ce qui est passé, qu''Allah te pardonne. »
+
+
+        Puis il dit : « Et de ne pas commettre l''adultère. » Elle dit : « Ô Messager d''Allah, la femme libre commet-elle l''adultère ? » Puis il dit : « Et de ne pas tuer vos enfants. » Elle dit : « Nous les avons élevés petits, jusqu''à ce que tu les tues à Badr, grands, toi et tes compagnons [note de l''édition : c''est la version d''as-Suhaylī ; dans les originaux : les tueras-tu grands ? toi et eux savez mieux]. » ʿUmar ibn al-Khaṭṭāb rit aux éclats. Puis il dit : « Et de ne pas apporter de calomnie forgée entre vos mains et vos pieds. » Elle dit : « Par Allah, apporter une calomnie est laid, et passer sur certaines choses est meilleur. » Puis il dit : « Et de ne pas me désobéir. » Elle dit : « En ce qui est convenable. » Le Messager d''Allah ﷺ dit à ʿUmar : « Reçois leur serment et demande pour elles pardon à Allah ; Allah est pardonneur, miséricordieux. » ʿUmar reçut leur serment. Le Messager d''Allah ﷺ ne serrait pas la main des femmes et ne touchait qu''une femme qu''Allah lui avait permise ou une proche parente interdite au mariage. Il est établi, dans les deux Ṣaḥīḥ, que ʿĀʾisha, qu''Allah l''agrée, dit : « Non, par Allah, la main du Messager d''Allah ﷺ n''a jamais touché la main d''une femme. » Et dans une version : il ne recevait leur serment qu''en paroles, en disant : « Ma parole à une seule femme est comme ma parole à cent femmes. »'
+      en: 'Ibn Jarir said: then the people gathered in Mecca to pledge themselves to the Messenger of Allah ﷺ on Islam. He sat for them, from what has reached me, on as-Safa, with ''Umar ibn al-Khattab lower than his seat. He bound the people to hear and obey Allah and His Messenger in what they were able. When he had finished with the pledge of the men, he received that of the women. Among them was Hind bint ''Utba, her face veiled and disguised because of what she had done to Hamza; [she feared that the Messenger of Allah ﷺ would seize her for that deed of hers. When they came near to the Messenger of Allah ﷺ for him to receive their pledge, he said: "Pledge to me that you will not associate anything with Allah." Hind said: "By Allah, you demand of us what you do not demand of the men." "And that you will not steal." She said: "By Allah, I used to take from Abu Sufyan''s wealth one little thing after another, and I did not know whether that was lawful for us or not." Abu Sufyan, who was witness to what she said, said: "As for what you took in the past, you are free of it." The Messenger of Allah ﷺ said: "So you are Hind bint ''Utba?" She said: "Yes. Pardon what is past, may Allah pardon you."
+
+
+        Then he said: "And that you will not commit adultery." She said: "O Messenger of Allah, does the free woman commit adultery?" Then he said: "And that you will not kill your children." She said: "We raised them when small, until you killed them at Badr when grown, you and your companions [note from the edition: this is the version of as-Suhayli; in the originals: will you kill them when grown? you and they know best]." ''Umar ibn al-Khattab laughed heartily. Then he said: "And that you will not bring a slander forged between your hands and your feet." She said: "By Allah, bringing slander is ugly, and passing over some things is better." Then he said: "And that you will not disobey me." She said: "In what is right." The Messenger of Allah ﷺ said to ''Umar: "Receive their pledge and ask Allah''s forgiveness for them; Allah is forgiving, merciful." ''Umar received their pledge. The Messenger of Allah ﷺ did not shake hands with women, nor touch any but a woman whom Allah had made lawful to him or a close relative forbidden to him in marriage. It is established in the two Sahihs that ''A''isha, may Allah be pleased with her, said: "No, by Allah, the hand of the Messenger of Allah ﷺ never touched the hand of a woman." And in one version: he received their pledge only in words, saying: "My words to one woman are like my words to a hundred women."'
+      id: 'Ibnu Jarir berkata: kemudian orang-orang berkumpul di Makkah untuk berbaiat kepada Rasulullah ﷺ atas Islam. Beliau duduk untuk mereka, menurut yang sampai kepadaku, di atas ash-Shafa, dan ''Umar bin al-Khaththab lebih rendah dari tempat duduknya. Beliau mengambil janji orang-orang untuk mendengar dan taat kepada Allah dan Rasul-Nya semampu mereka. Setelah selesai membaiat laki-laki, beliau membaiat perempuan. Di antara mereka ada Hindun binti ''Utbah yang bercadar dan menyamar karena perbuatannya terhadap Hamzah; [ia takut Rasulullah ﷺ menghukumnya karena perbuatannya itu. Ketika mereka mendekat kepada Rasulullah ﷺ agar beliau membaiat mereka, beliau bersabda: "Berbaiatlah kepadaku untuk tidak mempersekutukan Allah dengan sesuatu pun." Hindun berkata: "Demi Allah, engkau mengambil atas kami apa yang tidak engkau ambil dari laki-laki." "Dan tidak mencuri." Ia berkata: "Demi Allah, aku dahulu mengambil dari harta Abu Sufyan sedikit demi sedikit, dan aku tidak tahu apakah itu halal bagi kami atau tidak." Abu Sufyan, yang menyaksikan ucapannya, berkata: "Adapun yang telah engkau ambil pada masa lalu, engkau telah dihalalkan darinya." Rasulullah ﷺ bersabda: "Jadi engkau Hindun binti ''Utbah?" Ia berkata: "Ya. Maafkanlah apa yang telah lalu, semoga Allah memaafkanmu."
+
+
+        Kemudian beliau bersabda: "Dan tidak berzina." Ia berkata: "Wahai Rasulullah, apakah perempuan merdeka berzina?" Kemudian beliau bersabda: "Dan tidak membunuh anak-anak kalian." Ia berkata: "Kami telah membesarkan mereka ketika kecil, hingga engkau membunuh mereka di Badar ketika besar, engkau dan sahabat-sahabatmu [catatan edisi: ini riwayat as-Suhaili; dalam naskah-naskah asli: apakah engkau membunuh mereka ketika besar? engkau dan mereka lebih tahu]." ''Umar bin al-Khaththab tertawa terbahak-bahak. Kemudian beliau bersabda: "Dan tidak mendatangkan kebohongan yang diada-adakan di antara tangan dan kaki kalian." Ia berkata: "Demi Allah, mendatangkan kebohongan itu sungguh buruk, dan memaafkan sebagian hal lebih baik." Kemudian beliau bersabda: "Dan tidak mendurhakaiku." Ia berkata: "Dalam hal yang makruf." Rasulullah ﷺ bersabda kepada ''Umar: "Baiatlah mereka dan mohonkanlah ampun kepada Allah bagi mereka; sungguh Allah Maha Pengampun, Maha Penyayang." ''Umar membaiat mereka. Rasulullah ﷺ tidak berjabat tangan dengan perempuan dan tidak menyentuh kecuali perempuan yang dihalalkan Allah baginya atau mahramnya. Telah tetap dalam kedua Shahih bahwa ''Aisyah, semoga Allah meridainya, berkata: "Tidak, demi Allah, tangan Rasulullah ﷺ sama sekali tidak pernah menyentuh tangan seorang perempuan." Dan dalam satu riwayat: beliau membaiat mereka hanya dengan ucapan, dan bersabda: "Ucapanku kepada satu perempuan sama seperti ucapanku kepada seratus perempuan."'
+  - kind: text
+    folded: false
+    page: 319
+    quran_refs: []
+    text_ar: 'وفي الصحيحين عن عائشة أن هندا بنت عتبة امرأة أبى سفيان أتت رسول الله ﷺ فقالت: يا رسول الله إن أبا سفيان رجل شحيح لا يعطيني من النفقة ما يكفيني ويكفى بنى فهل على من حرج إذا أخذت من ماله بغير علمه؟ قال خذي من ماله بالمعروف ما يكفيك ويكفى بنيك [حاشية: ما بين المربعين لم يرد في نسخة دار الكتب المصرية.]]'
+    text:
+      fr: 'Et dans les deux Ṣaḥīḥ, de ʿĀʾisha : Hind bint ʿUtba, la femme d''Abū Sufyān, vint au Messager d''Allah ﷺ et dit : « Ô Messager d''Allah, Abū Sufyān est un homme avare. Il ne me donne pas, pour la dépense, de quoi me suffire et suffire à mes enfants. Y a-t-il un mal pour moi si je prends de son bien à son insu ? » Il dit : « Prends de son bien, selon ce qui est convenable, de quoi te suffire et suffire à tes enfants. »] [note de l''édition : ce qui est entre crochets n''est pas dans la copie de la Bibliothèque nationale d''Égypte.]'
+      en: 'And in the two Sahihs, from ''A''isha: Hind bint ''Utba, the wife of Abu Sufyan, came to the Messenger of Allah ﷺ and said: "O Messenger of Allah, Abu Sufyan is a miserly man. He does not give me for expenses what suffices me and my children. Is there any blame on me if I take from his wealth without his knowledge?" He said: "Take from his wealth, in what is right, what suffices you and your children."] [note from the edition: what is between brackets is not in the copy of the Egyptian National Library.]'
+      id: 'Dan dalam kedua Shahih, dari ''Aisyah: Hindun binti ''Utbah, istri Abu Sufyan, datang kepada Rasulullah ﷺ dan berkata: "Wahai Rasulullah, Abu Sufyan seorang yang kikir. Ia tidak memberiku nafkah yang mencukupiku dan anak-anakku. Apakah aku berdosa jika mengambil dari hartanya tanpa sepengetahuannya?" Beliau bersabda: "Ambillah dari hartanya secara makruf apa yang mencukupimu dan anak-anakmu."] [catatan edisi: apa yang di antara tanda kurung siku tidak terdapat dalam naskah Perpustakaan Nasional Mesir.]'
+  - kind: hadith
+    folded: true
+    page: 319
+    quran_refs: []
+    text_ar: '[وروى البيهقي من طريق يحيى بن بكير عن الليث عن يونس عن ابن شهاب عن عروة عن عائشة أن هند بنت عتبة قالت يا رسول الله ما كان مما على وجه الأرض أخباء أو خباء - الشك من أبى بكر - أحب الى من أن يذلوا من أهل أخبائك - أو خبائك - ثم ما أصبح اليوم على ظهر الأرض أهل أخباء أو خباء أحب إلى من أن يعزوا من أهل أخبائك أو خبائك فقال رسول الله ﷺ «وأيضا والّذي نفس محمد بيده» قالت يا رسول الله إن أبا سفيان رجل شحيح فهل على حرج أن اطعم من الّذي له؟ قال «لا بالمعروف» ورواه البخاري عن يحيى بن بكير بنحوه وتقدم ما يتعلق بإسلام أبى سفيان] [حاشية: ما بين المربعين عن النسخة التيمورية ولم يرد في غيرها.]'
+    text:
+      fr: '[Al-Bayhaqī a rapporté, avec sa chaîne, de ʿĀʾisha, que Hind bint ʿUtba dit : « Ô Messager d''Allah, il n''y avait pas, sur la face de la terre, de tentes ou de tente (le doute vient d''Abū Bakr) dont j''aimais plus voir les gens humiliés que les gens de tes tentes, ou de ta tente. Puis il n''y a plus aujourd''hui, sur le dos de la terre, de gens de tentes ou de tente dont j''aime plus voir la puissance que les gens de tes tentes, ou de ta tente. » Le Messager d''Allah ﷺ dit : « Et encore, par Celui qui tient l''âme de Muḥammad dans Sa main. » Elle dit : « Ô Messager d''Allah, Abū Sufyān est un homme avare. Y a-t-il un mal pour moi à nourrir [les miens] de ce qui est à lui ? » Il dit : « Non, selon ce qui est convenable. » Al-Bukhārī l''a rapporté de façon semblable. Ce qui touche à l''islam d''Abū Sufyān a précédé.] [note de l''édition : ce qui est entre crochets vient de la copie Taymūriyya et n''est pas dans les autres.]'
+      en: '[Al-Bayhaqi reported, with his chain, from ''A''isha, that Hind bint ''Utba said: "O Messenger of Allah, there were not on the face of the earth any tents, or tent (the doubt is from Abu Bakr), whose people I more loved to see humbled than the people of your tents, or your tent. Then today there are not on the back of the earth people of tents or of a tent whom I more love to see mighty than the people of your tents, or your tent." The Messenger of Allah ﷺ said: "And yet more, by Him in whose hand is the soul of Muhammad." She said: "O Messenger of Allah, Abu Sufyan is a miserly man. Is there any blame on me if I feed [my own] from what is his?" He said: "No, in what is right." Al-Bukhari reported it in like manner. What concerns the Islam of Abu Sufyan has gone before.] [note from the edition: what is between brackets is from the Taymuriyya copy and is not in others.]'
+      id: '[Al-Baihaqi meriwayatkan, dengan sanadnya, dari ''Aisyah, bahwa Hindun binti ''Utbah berkata: "Wahai Rasulullah, dahulu tidak ada di muka bumi kemah-kemah atau kemah (keraguan dari Abu Bakar) yang penghuninya lebih kusukai menjadi hina daripada penghuni kemah-kemahmu atau kemahmu. Kemudian hari ini tidak ada di atas bumi penghuni kemah-kemah atau kemah yang lebih kusukai menjadi mulia daripada penghuni kemah-kemahmu atau kemahmu." Rasulullah ﷺ bersabda: "Dan lebih lagi, demi Dia yang jiwa Muhammad di tangan-Nya." Ia berkata: "Wahai Rasulullah, Abu Sufyan seorang yang kikir. Apakah aku berdosa jika memberi makan [keluargaku] dari miliknya?" Beliau bersabda: "Tidak, secara makruf." Al-Bukhari meriwayatkannya serupa dengannya. Apa yang berkaitan dengan keislaman Abu Sufyan telah lalu.] [catatan edisi: apa yang di antara tanda kurung siku dari naskah Taimuriyyah dan tidak terdapat dalam yang lain.]'
+  quiz:
+  - block: 1
+    question:
+      ar: أين جلس ﷺ لبيعة الناس؟
+      fr: Où s'assit-il ﷺ pour recevoir le serment, d'après Ibn Jarīr ?
+      en: Where did he ﷺ sit to receive the pledge, according to Ibn Jarir?
+      id: Di mana beliau ﷺ duduk untuk menerima baiat menurut Ibnu Jarir?
+    options:
+      ar:
+      - على الصفا
+      - على المروة
+      - على ظهر الكعبة
+      - بمنى
+      fr:
+      - Sur aṣ-Ṣafā
+      - Sur al-Marwa
+      - Sur le toit de la Kaaba
+      - À Minā
+      en:
+      - On as-Safa
+      - On al-Marwa
+      - On the roof of the Kaaba
+      - At Mina
+      id:
+      - Di atas ash-Shafa
+      - Di atas al-Marwah
+      - Di atas atap Ka'bah
+      - Di Mina
+  - block: 1
+    question:
+      ar: لماذا كانت هند متنكرة؟
+      fr: Pourquoi Hind était-elle déguisée ?
+      en: Why was Hind disguised?
+      id: Mengapa Hindun menyamar?
+    options:
+      ar:
+      - لصنيعها بحمزة
+      - لدين عليها
+      - لأنها كانت مريضة
+      - لأنها هربت من زوجها
+      fr:
+      - À cause de ce qu'elle avait fait à Ḥamza
+      - À cause d'une dette
+      - Parce qu'elle était malade
+      - Parce qu'elle fuyait son mari
+      en:
+      - Because of what she had done to Hamza
+      - Because of a debt
+      - Because she was ill
+      - Because she was fleeing her husband
+      id:
+      - Karena perbuatannya terhadap Hamzah
+      - Karena utang
+      - Karena ia sakit
+      - Karena ia lari dari suaminya
+  - block: 2
+    question:
+      ar: ماذا أذن ﷺ لهند أن تأخذ من مال أبي سفيان؟
+      fr: Que permit-il ﷺ à Hind de prendre du bien d'Abū Sufyān ?
+      en: What did he ﷺ allow Hind to take from Abu Sufyan's wealth?
+      id: Apa yang beliau ﷺ izinkan Hindun ambil dari harta Abu Sufyan?
+    options:
+      ar:
+      - ما يكفيها وبنيها بالمعروف
+      - نصف ماله
+      - لا شيء
+      - كل ما تريد
+      fr:
+      - De quoi lui suffire et suffire à ses enfants, selon ce qui est convenable
+      - La moitié
+      - Rien
+      - Tout ce qu'elle veut
+      en:
+      - What suffices her and her children, in what is right
+      - Half
+      - Nothing
+      - All she wants
+      id:
+      - Apa yang mencukupinya dan anak-anaknya secara makruf
+      - Separuh
+      - Tidak ada
+      - Semua yang ia mau
+- id: sejour.04
+  title:
+    ar: لا هجرة بعد الفتح
+    fr: Plus d'émigration après la Conquête
+    en: No emigration after the Conquest
+    id: Tidak ada hijrah setelah Penaklukan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 320
+    quran_refs: []
+    text_ar: 'وقال أبو داود ثنا عثمان بن أبى شيبة ثنا جرير عن منصور عن مجاهد عن طاوس عن ابن عباس قال قال رسول الله ﷺ يوم فتح مكة: «لا هجرة ولكن جهاد ونية، وإذا استنفرتم الا فانفروا» ورواه البخاري عن عثمان بن أبى شيبة ومسلم عن يحيى بن يحيى عن جرير. وقال الامام أحمد ثنا عفان ثنا وهب ثنا ابن طاوس عن أبيه عن صفوان بن أمية أنه قيل له إنه لا يدخل الجنة الا من هاجر فقلت له لا أدخل منزلي حتى أسأل رسول الله ما سأله فأتيته فذكرت له فقال «لا هجرة بعد فتح مكة ولكن جهاد ونية وإذا استنفرتم فانفروا» تفرد به أحمد وقال البخاري ثنا محمد بن أبى بكر ثنا الفضيل بن سليمان ثنا عاصم عن أبى عثمان النهدي عن مجاشع بن مسعود قال: انطلقت بابي معبد الى النبي ﷺ ليبايعه على الهجرة فقال «مضت الهجرة لأهلها أبايعه على الإسلام والجهاد» فلقيت ابا معبد فسألته فقال صدق مجاشع. وقال خالد عن أبى عثمان عن مجاشع أنه جاء بأخيه مجالد. وقال البخاري ثنا عمرو بن خالد ثنا زهير ثنا عاصم عن أبى عثمان قال حدثني مجاشع قال: أتيت رسول الله بأخي بعد يوم الفتح فقلت يا رسول الله جئتك بأخي لتبايعه على الهجرة قال «ذهب أهل الهجرة بما فيها» فقلت على أي شيء تبايعه؟ قال «أبايعه على الإسلام والايمان والجهاد» فلقيت أبا معبد بعد وكان أكبر هما سنا فسألته فقال: صدق مجاشع'
+    text:
+      fr: 'Abū Dāwūd dit, avec sa chaîne, d''Ibn ʿAbbās : le Messager d''Allah ﷺ dit, le jour de la conquête de La Mecque : « Plus d''émigration, mais un jihad et une intention ; et si l''on vous appelle à partir, partez. » Al-Bukhārī et Muslim l''ont rapporté, avec leur chaîne. L''imam Aḥmad dit, avec sa chaîne, de Ṣafwān ibn Umayya : on lui dit que n''entre au Paradis que celui qui a émigré. Je lui dis : je n''entrerai pas chez moi que je n''aie interrogé le Messager d''Allah sur ce qu''il a demandé. Je vins à lui et le lui mentionnai. Il dit : « Plus d''émigration après la conquête de La Mecque, mais un jihad et une intention ; et si l''on vous appelle à partir, partez. » Aḥmad est seul à l''avoir.
+
+
+        Al-Bukhārī dit, avec sa chaîne, de Mujāshiʿ ibn Masʿūd : j''emmenai Abū Maʿbad au Prophète ﷺ pour qu''il reçût son serment d''émigrer. Il dit : « L''émigration est passée pour ses gens ; je reçois son serment sur l''islam et le jihad. » Je rencontrai Abū Maʿbad et l''interrogeai. Il dit : « Mujāshiʿ a dit vrai. » Et Khālid dit, avec sa chaîne, de Mujāshiʿ, qu''il amena son frère Mujālid. Al-Bukhārī dit, avec sa chaîne, de Mujāshiʿ : je vins au Messager d''Allah avec mon frère, après le jour de la Conquête, et je dis : « Ô Messager d''Allah, je t''amène mon frère pour que tu reçoives son serment d''émigrer. » Il dit : « Les gens de l''émigration ont emporté ce qu''elle contenait. » Je dis : « Sur quoi reçois-tu son serment ? » Il dit : « Je reçois son serment sur l''islam, la foi et le jihad. » Je rencontrai ensuite Abū Maʿbad, qui était le plus âgé des deux, et l''interrogeai. Il dit : « Mujāshiʿ a dit vrai. »'
+      en: 'Abu Dawud said, with his chain, from Ibn ''Abbas: the Messenger of Allah ﷺ said on the day of the conquest of Mecca: "No emigration, but jihad and intention; and if you are called to go out, go out." Al-Bukhari and Muslim reported it, with their chain. Imam Ahmad said, with his chain, from Safwan ibn Umayya: he was told that only one who has emigrated enters Paradise. I said to him: I will not enter my house until I ask the Messenger of Allah about what he asked. I came to him and mentioned it to him. He said: "No emigration after the conquest of Mecca, but jihad and intention; and if you are called to go out, go out." Ahmad alone has it.
+
+
+        Al-Bukhari said, with his chain, from Mujashi'' ibn Mas''ud: I took Abu Ma''bad to the Prophet ﷺ for him to receive his pledge to emigrate. He said: "Emigration has passed for its people; I receive his pledge on Islam and jihad." I met Abu Ma''bad and asked him. He said: "Mujashi'' has told the truth." And Khalid said, with his chain, from Mujashi'', that he brought his brother Mujalid. Al-Bukhari said, with his chain, from Mujashi'': I came to the Messenger of Allah with my brother after the day of the Conquest and said: "O Messenger of Allah, I have brought you my brother for you to receive his pledge to emigrate." He said: "The people of emigration have gone off with what was in it." I said: "On what do you receive his pledge?" He said: "I receive his pledge on Islam, faith and jihad." Afterward I met Abu Ma''bad, who was the elder of the two, and asked him. He said: "Mujashi'' has told the truth."'
+      id: 'Abu Dawud berkata, dengan sanadnya, dari Ibnu ''Abbas: Rasulullah ﷺ bersabda pada hari penaklukan Makkah: "Tidak ada hijrah, tetapi jihad dan niat; dan jika kalian diseru untuk berangkat, berangkatlah." Al-Bukhari dan Muslim meriwayatkannya, dengan sanad mereka. Imam Ahmad berkata, dengan sanadnya, dari Shafwan bin Umayyah: dikatakan kepadanya bahwa tidak masuk surga kecuali orang yang berhijrah. Aku berkata kepadanya: aku tidak akan masuk rumahku hingga menanyakan kepada Rasulullah apa yang ia tanyakan. Aku mendatangi beliau dan menyebutkannya kepadanya. Beliau bersabda: "Tidak ada hijrah setelah penaklukan Makkah, tetapi jihad dan niat; dan jika kalian diseru untuk berangkat, berangkatlah." Ahmad sendirian meriwayatkannya.
+
+
+        Al-Bukhari berkata, dengan sanadnya, dari Mujasyi'' bin Mas''ud: aku membawa Abu Ma''bad kepada Nabi ﷺ agar beliau membaiatnya untuk berhijrah. Beliau bersabda: "Hijrah telah berlalu bagi para pelakunya; aku membaiatnya atas Islam dan jihad." Aku bertemu Abu Ma''bad dan menanyainya. Ia berkata: "Mujasyi'' benar." Dan Khalid berkata, dengan sanadnya, dari Mujasyi'', bahwa ia datang membawa saudaranya, Mujalid. Al-Bukhari berkata, dengan sanadnya, dari Mujasyi'': aku mendatangi Rasulullah bersama saudaraku setelah hari Penaklukan dan berkata: "Wahai Rasulullah, aku membawa saudaraku kepadamu agar engkau membaiatnya untuk berhijrah." Beliau bersabda: "Para pelaku hijrah telah pergi membawa apa yang ada di dalamnya." Aku berkata: "Atas apa engkau membaiatnya?" Beliau bersabda: "Aku membaiatnya atas Islam, iman dan jihad." Setelah itu aku bertemu Abu Ma''bad, yang lebih tua dari keduanya, dan menanyainya. Ia berkata: "Mujasyi'' benar."'
+  - kind: text
+    folded: false
+    page: 320
+    quran_refs: []
+    text_ar: 'وقال البخاري ثنا محمد بن بشار ثنا غندر ثنا شعبة عن أبى بشر عن مجاهد قال قلت لابن عمر: أريد أن أهاجر الى الشام؟ فقال: لا هجرة ولكن انطلق فاعرض نفسك فان وجدت شيئا والا رجعت. وقال أبو النصر أنا شعبة أنا أبو بشر سمعت مجاهدا قال: قلت لابن عمر فقال لا هجرة اليوم - أو بعد رسول الله ﷺ مثله. حدثنا إسحاق ابن يزيد ثنا يحيى بن حمزة حدثني أبو عمرو الأوزاعي عن عبدة بن أبى لبابة عن مجاهد بن جبير أن عبد الله بن عمر قال: لا هجرة بعد الفتح. وقال البخاري ثنا إسحاق بن يزيد أنا يحيى بن حمزة أنا الأوزاعي عن عطاء بن أبى رباح قال: زرت عائشة مع عبيد بن عمير فسألها عن الهجرة فقالت لا هجرة اليوم. وكان المؤمنون يفر أحدهم بدينه الى الله عز وجل والى رسوله مخافة أن يفتن عليه، فاما اليوم فقد أظهر الله الإسلام فالمؤمن يعبد ربه حيث يشاء ولكن جهاد ونية.'
+    text:
+      fr: 'Al-Bukhārī dit, avec sa chaîne, de Mujāhid : je dis à Ibn ʿUmar : « Je veux émigrer au Shām. » Il dit : « Plus d''émigration ; mais va, présente-toi : si tu trouves quelque chose, [bien], sinon reviens. » Et dans une autre version, de Mujāhid : je le dis à Ibn ʿUmar, et il dit : « Plus d''émigration aujourd''hui », ou « après le Messager d''Allah ﷺ », de même. Et avec sa chaîne : ʿAbd Allāh ibn ʿUmar dit : « Plus d''émigration après la Conquête. »
+
+
+        Al-Bukhārī dit, avec sa chaîne, de ʿAṭāʾ ibn Abī Rabāḥ : je rendis visite à ʿĀʾisha avec ʿUbayd ibn ʿUmayr, qui l''interrogea sur l''émigration. Elle dit : « Plus d''émigration aujourd''hui. Les croyants fuyaient, l''un d''eux emportant sa religion vers Allah, Puissant et Majestueux, et vers Son Messager, par crainte d''être éprouvé. Mais aujourd''hui, Allah a rendu l''islam apparent, et le croyant adore son Seigneur où il veut ; mais un jihad et une intention. »'
+      en: 'Al-Bukhari said, with his chain, from Mujahid: I said to Ibn ''Umar: "I want to emigrate to Syria." He said: "No emigration; but go and offer yourself: if you find something, [good], and if not, come back." And in another version, from Mujahid: I said it to Ibn ''Umar, and he said: "No emigration today", or "after the Messenger of Allah ﷺ", the same. And with his chain: ''Abd Allah ibn ''Umar said: "No emigration after the Conquest."
+
+
+        Al-Bukhari said, with his chain, from ''Ata'' ibn Abi Rabah: I visited ''A''isha with ''Ubayd ibn ''Umayr, who asked her about emigration. She said: "No emigration today. The believers used to flee, one of them with his religion to Allah, Mighty and Majestic, and to His Messenger, for fear of being put to trial. But today Allah has made Islam manifest, and the believer worships his Lord where he wishes; but jihad and intention."'
+      id: 'Al-Bukhari berkata, dengan sanadnya, dari Mujahid: aku berkata kepada Ibnu ''Umar: "Aku ingin berhijrah ke Syam." Ia berkata: "Tidak ada hijrah; tetapi pergilah dan tawarkanlah dirimu: jika engkau menemukan sesuatu, [baiklah], dan jika tidak, kembalilah." Dan dalam riwayat lain, dari Mujahid: aku mengatakannya kepada Ibnu ''Umar, lalu ia berkata: "Tidak ada hijrah hari ini", atau "setelah Rasulullah ﷺ", semisalnya. Dan dengan sanadnya: ''Abdullah bin ''Umar berkata: "Tidak ada hijrah setelah Penaklukan."
+
+
+        Al-Bukhari berkata, dengan sanadnya, dari ''Atha'' bin Abi Rabah: aku mengunjungi ''Aisyah bersama ''Ubaid bin ''Umair, lalu ia bertanya kepadanya tentang hijrah. Ia berkata: "Tidak ada hijrah hari ini. Dahulu kaum mukminin, seorang dari mereka lari membawa agamanya kepada Allah ''Azza wa Jalla dan kepada Rasul-Nya karena takut mendapat cobaan. Adapun hari ini, Allah telah menampakkan Islam, maka seorang mukmin menyembah Tuhannya di mana ia kehendaki; tetapi jihad dan niat."'
+  - kind: discussion
+    folded: true
+    page: 320
+    quran_refs:
+    - '57:10'
+    text_ar: وهذه الأحاديث والآثار دالة على أن الهجرة إما الكاملة أو مطلقا قد انقطعت بعد فتح مكة لان الناس دخلوا في دين الله أفواجا وظهر الإسلام وثبتت أركانه ودعائمه فلم تبق هجرة اللهمّ الا أن يعرض حال يقتضي الهجرة بسبب مجاورة أهل الحرب وعدم القدرة على إظهار الدين عندهم فتجب الهجرة الى دار الإسلام وهذا مالا خلاف فيه بين العلماء ولكن هذه الهجرة ليست كالهجرة قبل الفتح، كما أن كلا من الجهاد والإنفاق في سبيل الله مشروع ورغب فيه الى يوم القيامة وليس كالانفاق ولا الجهاد قبل الفتح فتح مكة. قال الله تعالى ﴿لا يَسْتَوِي مِنْكُمْ مَنْ أَنْفَقَ مِنْ قَبْلِ الْفَتْحِ﴾ وَقاتَلَ أُولئِكَ أَعْظَمُ دَرَجَةً مِنَ الَّذِينَ أَنْفَقُوا مِنْ بَعْدُ وَقاتَلُوا وَكُلاًّ وَعَدَ اللهُ الْحُسْنى الآية. وقد
+    text:
+      fr: 'Ces ḥadīths et ces récits indiquent que l''émigration, soit parfaite, soit absolument, a cessé après la conquête de La Mecque : les gens sont entrés dans la religion d''Allah par foules, l''islam est devenu apparent, ses piliers et ses appuis se sont affermis, et il n''est plus resté d''émigration. À moins que ne se présente une situation qui exige l''émigration, à cause du voisinage de gens en guerre et de l''incapacité de manifester la religion chez eux : l''émigration vers la terre d''islam est alors obligatoire, et c''est ce sur quoi il n''y a pas de divergence entre les savants. Mais cette émigration n''est pas comme l''émigration d''avant la Conquête. De même, le jihad et la dépense dans la voie d''Allah sont prescrits et encouragés jusqu''au Jour de la Résurrection, sans être comme la dépense ni le jihad d''avant la Conquête, la conquête de La Mecque. Allah le Très-Haut a dit : « Ne sont pas égaux ceux d''entre vous qui ont dépensé avant la Conquête et combattu : ceux-là sont d''un degré plus élevé que ceux qui ont dépensé après et combattu. Et à chacun Allah a promis la plus belle part », le verset.'
+      en: 'These hadiths and reports show that emigration, either in its perfect form or absolutely, ceased after the conquest of Mecca: the people entered the religion of Allah in crowds, Islam became manifest, its pillars and supports were made firm, and no emigration remained. Unless there arises a situation that requires emigration, because of living near people at war and being unable to manifest the religion among them: then emigration to the land of Islam is obligatory, and on this there is no disagreement among the scholars. But this emigration is not like emigration before the Conquest. Likewise, jihad and spending in the way of Allah are both prescribed and encouraged until the Day of Resurrection, without being like the spending or the jihad before the Conquest, the conquest of Mecca. Allah Most High said: "Not equal are those of you who spent before the Conquest and fought: those are higher in degree than those who spent afterward and fought. And to each Allah has promised the best", the verse.'
+      id: 'Hadits-hadits dan riwayat-riwayat ini menunjukkan bahwa hijrah, baik yang sempurna maupun secara mutlak, telah terputus setelah penaklukan Makkah: orang-orang telah masuk ke dalam agama Allah berbondong-bondong, Islam telah tampak, dan rukun-rukun serta tiang-tiangnya telah kukuh, maka tidak ada lagi hijrah. Kecuali bila muncul keadaan yang menuntut hijrah karena bertetangga dengan orang-orang yang berperang dan tidak mampu menampakkan agama di tengah mereka: maka wajib berhijrah ke negeri Islam, dan ini tidak ada perselisihan di antara para ulama. Tetapi hijrah ini tidak seperti hijrah sebelum Penaklukan. Demikian pula jihad dan infak di jalan Allah, keduanya disyariatkan dan dianjurkan sampai hari Kiamat, dan tidak seperti infak maupun jihad sebelum Penaklukan, penaklukan Makkah. Allah Ta''ala berfirman: "Tidak sama di antara kalian orang yang berinfak sebelum Penaklukan dan berperang: mereka lebih tinggi derajatnya daripada orang-orang yang berinfak sesudahnya dan berperang. Dan kepada masing-masing Allah menjanjikan yang terbaik", ayat itu.'
+  - kind: hadith
+    folded: true
+    page: 321
+    quran_refs:
+    - '110:1'
+    text_ar: 'قال الامام أحمد: ثنا محمد بن جعفر ثنا شعبة عن عمرو بن مرة عن أبى البختري الطائي عن أبى سعيد الخدريّ عن رسول الله ﷺ أنه قال لما نزلت هذه السورة ﴿إِذا جاءَ نَصْرُ اللهِ وَالْفَتْحُ﴾ قرأها رسول الله حتى ختمها وقال: «الناس خير وأنا وأصحابى خير» وقال «لا هجرة بعد الفتح ولكن جهاد ونية» فقال له مروان كذبت، وعنده] [حاشية: ما بين المربعين لم يرد في الحلبية. وفي نسخة دار الكتب والتيمورية بهذا السياق.]. رافع بن خديج وزيد بن ثابت قاعدان معه على السرير، فقال أبو سعيد: لو شاء هذان لحدثاك ولكن هذا يخاف أن تنزعه عن عرافة قومه، وهذا يخشى أن تنزعه عن الصدقة، فرفع مروان عليه الدرة ليضربه فلما رأيا ذلك. قالا: صدق. تفرد به احمد.'
+    text:
+      fr: 'L''imam Aḥmad dit, avec sa chaîne, d''Abū Saʿīd al-Khudrī : quand descendit cette sourate, {Quand viennent le secours d''Allah et la conquête}, le Messager d''Allah la récita jusqu''à la terminer et dit : « Les gens sont un bien, et moi et mes compagnons sommes un bien. » Et il dit : « Plus d''émigration après la Conquête, mais un jihad et une intention. » Marwān lui dit : « Tu mens. » Il y avait chez lui [note de l''édition : ce qui est entre crochets n''est pas dans la copie d''Alep ; il est dans celle de la Bibliothèque nationale et dans la Taymūriyya sous cette forme] Rāfiʿ ibn Khadīj et Zayd ibn Thābit, assis avec lui sur l''estrade. Abū Saʿīd dit : « Si ces deux-là voulaient, ils te le rapporteraient. Mais celui-ci craint que tu ne lui ôtes la charge des siens, et celui-ci redoute que tu ne lui ôtes l''aumône. » Marwān leva sur lui le fouet pour le frapper. Quand tous deux virent cela, ils dirent : « Il a dit vrai. » Aḥmad est seul à l''avoir.'
+      en: 'Imam Ahmad said, with his chain, from Abu Sa''id al-Khudri: when this sura came down, {When the help of Allah comes, and the conquest}, the Messenger of Allah recited it until he finished it and said: "The people are a good, and I and my companions are a good." And he said: "No emigration after the Conquest, but jihad and intention." Marwan said to him: "You lie." There were with him [note from the edition: what is between brackets is not in the Aleppo copy; it is in that of the National Library and in the Taymuriyya in this form] Rafi'' ibn Khadij and Zayd ibn Thabit, sitting with him on the couch. Abu Sa''id said: "If these two wished, they would tell you of it. But this one fears that you will take from him the charge of his people, and this one is afraid that you will take from him the alms." Marwan raised the whip over him to strike him. When the two saw that, they said: "He has told the truth." Ahmad alone has it.'
+      id: 'Imam Ahmad berkata, dengan sanadnya, dari Abu Sa''id al-Khudri: ketika surah ini turun, {Apabila datang pertolongan Allah dan penaklukan}, Rasulullah membacanya hingga menyelesaikannya dan bersabda: "Orang-orang adalah kebaikan, dan aku serta sahabat-sahabatku adalah kebaikan." Dan beliau bersabda: "Tidak ada hijrah setelah Penaklukan, tetapi jihad dan niat." Marwan berkata kepadanya: "Engkau dusta." Di sisinya ada [catatan edisi: apa yang di antara tanda kurung siku tidak terdapat dalam naskah Halab; ia ada dalam naskah Perpustakaan Nasional dan Taimuriyyah dengan bentuk ini] Rafi'' bin Khadij dan Zaid bin Tsabit yang duduk bersamanya di atas dipan. Abu Sa''id berkata: "Seandainya kedua orang ini mau, niscaya mereka menceritakannya kepadamu. Tetapi yang ini takut engkau mencabut darinya kepemimpinan atas kaumnya, dan yang ini khawatir engkau mencabut darinya urusan sedekah." Marwan mengangkat cambuk untuk memukulnya. Ketika keduanya melihat hal itu, mereka berkata: "Ia benar." Ahmad sendirian meriwayatkannya.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا بقي بعد الفتح مكان الهجرة؟
+      fr: Que reste-t-il, après la Conquête, à la place de l'émigration ?
+      en: What remains after the Conquest in place of emigration?
+      id: Apa yang tetap ada setelah Penaklukan sebagai ganti hijrah?
+    options:
+      ar:
+      - جهاد ونية
+      - صدقة وحج
+      - تجارة وعلم
+      - لا شيء
+      fr:
+      - Un jihad et une intention
+      - Une aumône et un pèlerinage
+      - Un commerce et une science
+      - Rien
+      en:
+      - Jihad and intention
+      - Alms and pilgrimage
+      - Trade and knowledge
+      - Nothing
+      id:
+      - Jihad dan niat
+      - Sedekah dan haji
+      - Perdagangan dan ilmu
+      - Tidak ada
+  - block: 0
+    question:
+      ar: من جاء بأخيه ليبايع على الهجرة؟
+      fr: Qui amena son frère pour prêter serment d'émigrer ?
+      en: Who brought his brother to pledge to emigrate?
+      id: Siapa yang membawa saudaranya untuk berbaiat hijrah?
+    options:
+      ar:
+      - مجاشع بن مسعود
+      - صفوان بن أمية
+      - ابن عمر
+      - عطاء بن أبي رباح
+      fr:
+      - Mujāshiʿ ibn Masʿūd
+      - Ṣafwān ibn Umayya
+      - Ibn ʿUmar
+      - ʿAṭāʾ ibn Abī Rabāḥ
+      en:
+      - Mujashi' ibn Mas'ud
+      - Safwan ibn Umayya
+      - Ibn 'Umar
+      - '''Ata'' ibn Abi Rabah'
+      id:
+      - Mujasyi' bin Mas'ud
+      - Shafwan bin Umayyah
+      - Ibnu 'Umar
+      - '''Atha'' bin Abi Rabah'
+  - block: 1
+    question:
+      ar: لماذا كان المؤمن يفر بدينه قبل ذلك عند عائشة؟
+      fr: Selon ʿĀʾisha, pourquoi le croyant fuyait-il auparavant ?
+      en: According to 'A'isha, why did the believer flee before that?
+      id: Menurut 'Aisyah, mengapa dahulu orang mukmin lari?
+    options:
+      ar:
+      - مخافة أن يفتن عليه
+      - طلبا للتجارة
+      - هربا من الدين
+      - طلبا للماء
+      fr:
+      - Par crainte d'être éprouvé dans sa religion
+      - Pour le commerce
+      - Pour fuir une dette
+      - Pour chercher de l'eau
+      en:
+      - For fear of being put to trial over his religion
+      - For trade
+      - To flee a debt
+      - To look for water
+      id:
+      - Karena takut dicoba dalam agamanya
+      - Untuk berdagang
+      - Untuk lari dari utang
+      - Untuk mencari air
+- id: sejour.05
+  title:
+    ar: إذا جاء نصر الله والفتح
+    fr: La sourate du secours
+    en: The sura of help
+    id: Surah pertolongan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 321
+    quran_refs:
+    - '110:1'
+    - '110:1'
+    - '110:3'
+    text_ar: 'وقال البخاري ثنا موسى بن إسماعيل ثنا أبو عوانة عن أبى بشر عن سعيد بن جبير عن ابن عباس قال: كان عمر يدخلني مع أشياخ بدر، فكأنّ بعضهم وجد في نفسه فقال لم تدخل هذا معنا ولنا أبناء مثله؟ فقال عمر: إنه ممن قد علمتم فدعاهم ذات يوم فأدخله معهم فما رأيت أنه أدخلنى فيهم يومئذ إلا ليريهم، فقال ما تقولون في قول الله عز وجل ﴿إِذا جاءَ نَصْرُ اللهِ وَالْفَتْحُ﴾ فقال بعضهم: أمرنا أن نحمد الله ونستغفره إذا نصرنا وفتح علينا، وسكت بعضهم فلم يقل شيئا، فقال لي: أكذاك تقول يا ابن عباس؟ فقلت لا، فقال ما تقول؟ فقلت هو أجل رسول الله ﷺ أعلمه له قال ﴿إِذا جاءَ نَصْرُ اللهِ وَالْفَتْحُ﴾ فذلك علامة أجلك ﴿فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاِسْتَغْفِرْهُ إِنَّهُ كانَ تَوّاباً﴾ قال عمر بن الخطاب: لا أعلم منها الا ما يقول. تفرد به البخاري'
+    text:
+      fr: 'Al-Bukhārī dit, avec sa chaîne, d''Ibn ʿAbbās : ʿUmar me faisait entrer avec les anciens de Badr. L''un d''eux en fut comme contrarié et dit : « Pourquoi fais-tu entrer celui-ci avec nous, alors que nous avons des fils comme lui ? » ʿUmar dit : « Il est de ceux que vous savez. » Un jour, il les appela et me fit entrer avec eux. Je ne vis dans mon entrée parmi eux, ce jour-là, que le dessein de leur montrer. Il dit : « Que dites-vous de la parole d''Allah, Puissant et Majestueux : {Quand viennent le secours d''Allah et la conquête} ? » L''un d''eux dit : « Il nous est ordonné de louer Allah et de Lui demander pardon quand nous sommes secourus et que la conquête nous est accordée. » D''autres se turent et ne dirent rien. Il me dit : « Est-ce ainsi que tu dis, ô Ibn ʿAbbās ? » Je dis : « Non. » Il dit : « Que dis-tu ? » Je dis : « C''est le terme de la vie du Messager d''Allah ﷺ, qu''Il lui a fait connaître. Il a dit : {Quand viennent le secours d''Allah et la conquête} C''est là le signe de ton terme. {alors célèbre la gloire de ton Seigneur par Sa louange et demande-Lui pardon : Il est Celui qui accueille sans cesse le repentir} » ʿUmar ibn al-Khaṭṭāb dit : « Je n''en sais que ce que tu dis. » Al-Bukhārī est seul à l''avoir.'
+      en: 'Al-Bukhari said, with his chain, from Ibn ''Abbas: ''Umar used to admit me with the elders of Badr. One of them seemed displeased at it and said: "Why do you admit this one with us, when we have sons like him?" ''Umar said: "He is of those you know." One day he called them and admitted me with them. I saw that he had admitted me among them that day only to show them. He said: "What do you say about the word of Allah, Mighty and Majestic: {When the help of Allah comes, and the conquest}?" One of them said: "We are commanded to praise Allah and ask His forgiveness when we are helped and conquest is granted us." Others were silent and said nothing. He said to me: "Is this what you say, O Ibn ''Abbas?" I said: "No." He said: "What do you say?" I said: "It is the term of the life of the Messenger of Allah ﷺ, which He made known to him. He said: {When the help of Allah comes, and the conquest} That is the sign of your term. {then glorify your Lord with His praise and ask His forgiveness: He is ever accepting of repentance}" ''Umar ibn al-Khattab said: "I know of it only what you say." Al-Bukhari alone has it.'
+      id: 'Al-Bukhari berkata, dengan sanadnya, dari Ibnu ''Abbas: ''Umar biasa memasukkanku bersama para sesepuh Badar. Seorang dari mereka seakan tidak senang dan berkata: "Mengapa engkau memasukkan anak ini bersama kami, padahal kami punya anak-anak seperti dia?" ''Umar berkata: "Ia termasuk orang yang kalian ketahui." Pada suatu hari ia memanggil mereka dan memasukkanku bersama mereka. Aku melihat bahwa ia memasukkanku di antara mereka hari itu hanya untuk memperlihatkan kepada mereka. Ia berkata: "Apa pendapat kalian tentang firman Allah ''Azza wa Jalla: {Apabila datang pertolongan Allah dan penaklukan}?" Seorang dari mereka berkata: "Kami diperintahkan memuji Allah dan memohon ampun kepada-Nya apabila kami ditolong dan diberi penaklukan." Sebagian mereka diam dan tidak berkata apa-apa. Ia berkata kepadaku: "Apakah demikian pendapatmu, wahai Ibnu ''Abbas?" Aku berkata: "Tidak." Ia berkata: "Apa pendapatmu?" Aku berkata: "Itu adalah ajal Rasulullah ﷺ yang Dia beritahukan kepadanya. Dia berfirman: {Apabila datang pertolongan Allah dan penaklukan} Itulah tanda ajalmu. {maka bertasbihlah dengan memuji Tuhanmu dan mohonlah ampun kepada-Nya: sungguh Dia Maha Penerima tobat}" ''Umar bin al-Khaththab berkata: "Aku tidak mengetahui tentangnya kecuali apa yang engkau katakan." Al-Bukhari sendirian meriwayatkannya.'
+  - kind: discussion
+    folded: true
+    page: 321
+    quran_refs:
+    - '110:1'
+    text_ar: 'وهكذا روى من غير وجه عن ابن عباس أنه فسر ذلك بنعي رسول الله ﷺ في أجله، وبه قال مجاهد وأبو العالية والضحاك وغير واحد كما قال ابن عباس وعمر بن الخطاب رضي الله عنهما. فأما الحديث الّذي قال الامام أحمد ثنا محمد بن فضيل ثنا عطاء عن سعيد بن جبير عن ابن عباس قال لما: نزلت ﴿إِذا جاءَ نَصْرُ اللهِ وَالْفَتْحُ﴾ قال رسول الله ﷺ «نعيت الى نفسي» بانه مقبوض في تلك السنة تفرد به الامام أحمد وفي إسناده عطاء بن أبى مسلم الخراساني وفيه ضعف تكلم فيه غير واحد من الأئمة وفي لفظه نكارة شديدة وهو قوله بأنه مقبوض في تلك السنة، وهذا باطل فان الفتح كان في سنة ثمان في رمضان منها كما تقدم بيانه وهذا مالا خلاف فيه. وقد توفى رسول الله ﷺ في ربيع الأول من سنة إحدى عشرة بلا خلاف أيضا، وهكذا الحديث الّذي رواه الحافظ أبو القاسم الطبراني رحمه الله ثنا إبراهيم بن أحمد بن عمر الوكيعى ثنا أبى ثنا جعفر بن عون عن أبى العميس عن أبى بكر بن أبى الجهم عن عبيد الله بن عبد الله بن عتبة عن ابن عباس قال: آخر سورة نزلت من القرآن جميعا إذا جاء نصر الله والفتح. فيه نكارة أيضا وفي إسناده نظر أيضا ويحتمل أن يكون أنها آخر سورة نزلت جميعها كما قال والله أعلم. وقد تكلمنا على تفسير هذه السورة الكريمة بما فيه كفاية ولله الحمد والمنة.'
+    text:
+      fr: 'Il a été rapporté ainsi, par plus d''une voie, d''Ibn ʿAbbās, qu''il expliqua cela par l''annonce au Messager d''Allah ﷺ de son terme. C''est ce que dirent Mujāhid, Abū al-ʿĀliya, aḍ-Ḍaḥḥāk et plus d''un, comme l''ont dit Ibn ʿAbbās et ʿUmar ibn al-Khaṭṭāb, qu''Allah les agrée tous deux. Quant au ḥadīth que l''imam Aḥmad a rapporté, avec sa chaîne, d''Ibn ʿAbbās : quand descendit {Quand viennent le secours d''Allah et la conquête}, le Messager d''Allah ﷺ dit : « On m''a annoncé ma mort », qu''il serait repris cette année-là, Aḥmad est seul à l''avoir. Il y a dans sa chaîne ʿAṭāʾ ibn Abī Muslim al-Khurāsānī, qui a une faiblesse et dont plus d''un des imams ont parlé, et dans son énoncé une étrangeté grave : c''est sa parole qu''il serait repris cette année-là. Cela est faux, car la Conquête eut lieu en l''an huit, en ramadan, comme on l''a exposé, et il n''y a pas de divergence là-dessus, tandis que le Messager d''Allah ﷺ mourut en rabīʿ al-awwal de l''an onze, sans divergence non plus.
+
+
+        De même, le ḥadīth que le ḥāfiẓ Abū al-Qāsim aṭ-Ṭabarānī, qu''Allah lui fasse miséricorde, a rapporté, avec sa chaîne, d''Ibn ʿAbbās : la dernière sourate du Coran à être descendue en entier est « Quand viennent le secours d''Allah et la conquête ». Il y a en lui aussi une étrangeté, et sa chaîne aussi est à examiner. Il se peut qu''elle soit la dernière sourate descendue tout entière, comme il l''a dit, et Allah sait mieux. Nous avons parlé de l''explication de cette noble sourate de façon suffisante. À Allah la louange et la grâce.'
+      en: 'It has been reported thus, by more than one way, from Ibn ''Abbas, that he explained this as the announcement to the Messenger of Allah ﷺ of his term. Mujahid, Abu al-''Aliya, ad-Dahhak and more than one said so, as Ibn ''Abbas and ''Umar ibn al-Khattab, may Allah be pleased with them both, said. As for the hadith that Imam Ahmad reported, with his chain, from Ibn ''Abbas: when {When the help of Allah comes, and the conquest} came down, the Messenger of Allah ﷺ said: "My death has been announced to me", that he would be taken in that year, Ahmad alone has it. In its chain is ''Ata'' ibn Abi Muslim al-Khurasani, in whom there is weakness and about whom more than one of the imams have spoken, and in its wording is a grave oddity, which is his saying that he would be taken in that year. This is false, for the Conquest was in the year eight, in Ramadan, as has been set out, and there is no disagreement about that, while the Messenger of Allah ﷺ died in Rabi'' al-Awwal of the year eleven, without disagreement either.
+
+
+        Likewise the hadith that the hafiz Abu al-Qasim at-Tabarani, may Allah have mercy on him, reported, with his chain, from Ibn ''Abbas: the last sura of the Quran to come down whole is "When the help of Allah comes, and the conquest". In it too there is an oddity, and its chain too is open to question. It may be that it is the last sura that came down in its entirety, as he said, and Allah knows best. We have spoken of the explanation of this noble sura sufficiently. To Allah belong praise and grace.'
+      id: 'Demikianlah diriwayatkan melalui lebih dari satu jalur dari Ibnu ''Abbas bahwa ia menafsirkannya sebagai pemberitahuan kepada Rasulullah ﷺ tentang ajalnya. Demikian pula pendapat Mujahid, Abu al-''Aliyah, adh-Dhahhak dan lebih dari seorang, sebagaimana dikatakan Ibnu ''Abbas dan ''Umar bin al-Khaththab, semoga Allah meridai keduanya. Adapun hadits yang diriwayatkan Imam Ahmad, dengan sanadnya, dari Ibnu ''Abbas: ketika turun {Apabila datang pertolongan Allah dan penaklukan}, Rasulullah ﷺ bersabda: "Kematianku telah diberitahukan kepadaku", bahwa beliau akan diwafatkan pada tahun itu, Ahmad sendirian meriwayatkannya. Dalam sanadnya ada ''Atha'' bin Abi Muslim al-Khurasani, padanya ada kelemahan dan lebih dari seorang imam membicarakannya, dan dalam lafaznya ada keganjilan yang berat, yaitu ucapannya bahwa beliau akan diwafatkan pada tahun itu. Ini batil, karena Penaklukan terjadi pada tahun delapan, di bulan Ramadhan, sebagaimana telah dijelaskan, dan tidak ada perselisihan tentang ini, sedangkan Rasulullah ﷺ wafat pada Rabi''ul Awwal tahun sebelas, tanpa perselisihan pula.
+
+
+        Demikian pula hadits yang diriwayatkan al-Hafizh Abu al-Qasim ath-Thabrani, semoga Allah merahmatinya, dengan sanadnya, dari Ibnu ''Abbas: surah terakhir dari Al-Qur''an yang turun seluruhnya adalah "Apabila datang pertolongan Allah dan penaklukan". Padanya juga ada keganjilan, dan sanadnya juga perlu ditinjau. Mungkin ia surah terakhir yang turun seluruhnya sebagaimana dikatakannya, dan Allah lebih mengetahui. Kami telah membicarakan tafsir surah yang mulia ini secara memadai. Bagi Allah segala puji dan karunia.'
+  quiz:
+  - block: 0
+    question:
+      ar: من كان يدخل ابن عباس مع أشياخ بدر؟
+      fr: Qui faisait entrer Ibn ʿAbbās avec les anciens de Badr ?
+      en: Who used to admit Ibn 'Abbas with the elders of Badr?
+      id: Siapa yang memasukkan Ibnu 'Abbas bersama para sesepuh Badar?
+    options:
+      ar:
+      - عمر
+      - علي
+      - عثمان
+      - أبو سفيان
+      fr:
+      - ʿUmar
+      - ʿAlī
+      - ʿUthmān
+      - Abū Sufyān
+      en:
+      - '''Umar'
+      - '''Ali'
+      - '''Uthman'
+      - Abu Sufyan
+      id:
+      - '''Umar'
+      - '''Ali'
+      - '''Utsman'
+      - Abu Sufyan
+  - block: 0
+    question:
+      ar: بماذا فسر ابن عباس السورة؟
+      fr: Comment Ibn ʿAbbās explique-t-il la sourate ?
+      en: How does Ibn 'Abbas explain the sura?
+      id: Bagaimana Ibnu 'Abbas menafsirkan surah itu?
+    options:
+      ar:
+      - أجل رسول الله ﷺ
+      - فتح خيبر
+      - رحلة قريش
+      - نزول المطر
+      fr:
+      - Le terme de la vie du Messager d'Allah ﷺ
+      - La conquête de Khaybar
+      - Le voyage de Quraysh
+      - La venue de la pluie
+      en:
+      - The term of the life of the Messenger of Allah ﷺ
+      - The conquest of Khaybar
+      - The journey of Quraysh
+      - The coming of rain
+      id:
+      - Ajal Rasulullah ﷺ
+      - Penaklukan Khaibar
+      - Perjalanan Quraisy
+      - Turunnya hujan
+  - block: 0
+    question:
+      ar: ماذا قال عمر بعد جواب ابن عباس؟
+      fr: Que dit ʿUmar après la réponse d'Ibn ʿAbbās ?
+      en: What did 'Umar say after Ibn 'Abbas's answer?
+      id: Apa kata 'Umar setelah jawaban Ibnu 'Abbas?
+    options:
+      ar:
+      - لا أعلم منها إلا ما تقول
+      - أخطأت يا ابن عباس
+      - سل أشياخ بدر
+      - اخرج من المجلس
+      fr:
+      - Je n'en sais que ce que tu dis
+      - Tu te trompes, Ibn ʿAbbās
+      - Interroge les anciens de Badr
+      - Quitte l'assemblée
+      en:
+      - I know of it only what you say
+      - You are wrong, Ibn 'Abbas
+      - Ask the elders of Badr
+      - Leave the gathering
+      id:
+      - Aku hanya mengetahui apa yang engkau katakan
+      - Engkau salah, Ibnu 'Abbas
+      - Tanyalah para sesepuh Badar
+      - Keluarlah dari majelis
+- id: sejour.06
+  title:
+    ar: الإمام الصغير
+    fr: Le petit imam
+    en: The little imam
+    id: Imam cilik
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 322
+    quran_refs: []
+    text_ar: 'وقال البخاري ثنا سليمان بن حرب ثنا حماد بن زيد عن أيوب عن أبى قلابة عن عمرو ابن سلمة - قال لي أبو قلابة: ألا تلقاه فتسأله فلقيته فسألته - قال كنا بماء ممر الناس، وكان يمر بنا الركبان فنسألهم ما للناس ما للناس؟ ما هذا الرجل؟ فيقولون يزعم أن الله أرسله وأوحى اليه كذا، فكنت أحفظ ذاك الكلام فكأنما يغرى في صدري، وكانت العرب تلوّم بإسلامهم الفتح فيقولون اتركوه وقومه فإنه إن ظهر عليهم فهو نبي صادق، فلما كانت وقعة أهل الفتح بادر كل قوم بإسلامهم، وبدر أبى قومي بإسلامهم، فلما قدم قال: جئتكم والله من عند النبي حقا. قال صلوا صلاة كذا في حين كذا، وصلاة كذا في حين كذا، فإذا حضرت الصلاة فليؤذن أحدكم وليؤمكم أكثركم قرآنا فنظروا فلم يكن أحد أكثر قرآنا منى لما كنت أتلقى من الركبان، فقدموني بين أيديهم وأنا ابن ست أو سبع سنين، وكانت على بردة إذا سجدت تقلصت عنى، فقالت امرأة من الحي: ألا تغطون عنا است قارئكم؟ فاشتروا فقطعوا لي قميصا فما فرحت بشيء فرحي بذلك القميص. تفرد به البخاري دون مسلم.'
+    text:
+      fr: 'Al-Bukhārī dit, avec sa chaîne, de ʿAmr ibn Salima (Abū Qilāba m''a dit : « N''iras-tu pas le rencontrer pour l''interroger ? » Je le rencontrai et l''interrogeai). Il dit : nous étions près d''un point d''eau où passaient les gens. Les cavaliers passaient près de nous et nous les interrogions : « Qu''ont les gens ? Qu''ont les gens ? Qui est cet homme ? » Ils disaient : « Il prétend qu''Allah l''a envoyé et lui a révélé ceci. » Je retenais ces paroles, et c''était comme si elles se collaient dans ma poitrine. Les Arabes attendaient la Conquête pour embrasser l''islam. Ils disaient : « Laissez-le avec les siens : s''il l''emporte sur eux, c''est un prophète véridique. » Quand eut lieu l''affaire des gens de la Conquête, chaque tribu se hâta d''embrasser l''islam, et mon père devança les miens dans leur islam.
+
+
+        Quand il revint, il dit : « Par Allah, je viens à vous de chez le Prophète, en vérité. Il a dit : priez telle prière à tel moment, et telle prière à tel moment. Quand vient l''heure de la prière, que l''un de vous fasse l''appel, et que celui d''entre vous qui sait le plus de Coran vous dirige. » Ils regardèrent, et il n''y avait personne qui sût plus de Coran que moi, à cause de ce que je recueillais des cavaliers. Ils me mirent devant eux, alors que j''avais six ou sept ans. J''avais sur moi un manteau qui, lorsque je me prosternais, se rétractait. Une femme de la tribu dit : « Ne couvrirez-vous pas pour nous le derrière de votre récitant ? » Ils achetèrent [de l''étoffe] et me taillèrent une tunique. Rien ne m''a réjoui comme cette tunique. Al-Bukhārī est seul à l''avoir, sans Muslim.'
+      en: 'Al-Bukhari said, with his chain, from ''Amr ibn Salima (Abu Qilaba said to me: "Will you not go to meet him and ask him?" I met him and asked him). He said: we were at a watering place where people passed. The riders would pass by us and we would ask them: "What is it with the people? What is it with the people? Who is this man?" They would say: "He claims that Allah has sent him and revealed to him such and such." I would memorize those words, and it was as if they were being glued in my chest. The Arabs were waiting for the Conquest to embrace Islam. They said: "Leave him with his people: if he prevails over them, he is a truthful prophet." When the affair of the people of the Conquest took place, every tribe hastened to embrace Islam, and my father was ahead of my people in their Islam.
+
+
+        When he came back, he said: "By Allah, I come to you from the Prophet, in truth. He said: pray such a prayer at such a time, and such a prayer at such a time. When the prayer comes due, let one of you give the call, and let the one of you who knows the most Quran lead you." They looked, and there was no one who knew more Quran than I, because of what I used to receive from the riders. They put me in front of them when I was six or seven years old. I had on me a cloak which, when I prostrated, would shrink up from me. A woman of the tribe said: "Will you not cover from us the behind of your reciter?" They bought [cloth] and cut me a shirt. Nothing made me as happy as that shirt. Al-Bukhari alone has it, without Muslim.'
+      id: 'Al-Bukhari berkata, dengan sanadnya, dari ''Amr bin Salimah (Abu Qilabah berkata kepadaku: "Tidakkah engkau menemuinya dan bertanya kepadanya?" Aku menemuinya dan bertanya kepadanya). Ia berkata: kami berada di sebuah mata air tempat orang-orang lewat. Para penunggang melewati kami dan kami bertanya kepada mereka: "Ada apa dengan orang-orang? Ada apa dengan orang-orang? Siapa orang ini?" Mereka berkata: "Ia menyatakan bahwa Allah mengutusnya dan mewahyukan kepadanya begini." Aku menghafal ucapan itu, dan seakan-akan ia melekat di dadaku. Orang-orang Arab menunggu Penaklukan untuk masuk Islam. Mereka berkata: "Biarkanlah ia dengan kaumnya: jika ia mengalahkan mereka, ia seorang nabi yang benar." Ketika terjadi peristiwa penduduk Penaklukan, setiap kaum bersegera masuk Islam, dan ayahku mendahului kaumku dalam keislaman mereka.
+
+
+        Ketika ia datang, ia berkata: "Demi Allah, aku datang kepada kalian dari sisi Nabi dengan sebenarnya. Beliau bersabda: shalatlah shalat ini pada waktu ini, dan shalat ini pada waktu ini. Apabila waktu shalat tiba, hendaklah seorang dari kalian mengumandangkan azan, dan hendaklah yang paling banyak hafal Al-Qur''an di antara kalian mengimami kalian." Mereka memperhatikan, dan tidak ada seorang pun yang lebih banyak hafal Al-Qur''an daripada aku, karena apa yang kuterima dari para penunggang. Mereka menempatkanku di depan mereka, padahal aku berumur enam atau tujuh tahun. Aku memakai sehelai kain yang apabila aku sujud, tersingkap dariku. Seorang perempuan dari kabilah berkata: "Tidakkah kalian menutupi dari kami pantat pembaca Al-Qur''an kalian?" Mereka membeli [kain] dan memotongkan sebuah gamis untukku. Tidak ada sesuatu yang membuatku gembira seperti gamis itu. Al-Bukhari sendirian meriwayatkannya tanpa Muslim.'
+  quiz:
+  - block: 0
+    question:
+      ar: ممن كان عمرو بن سلمة يحفظ القرآن؟
+      fr: De qui ʿAmr ibn Salima apprenait-il le Coran ?
+      en: From whom did 'Amr ibn Salima learn the Quran?
+      id: Dari siapa 'Amr bin Salimah menghafal Al-Qur'an?
+    options:
+      ar:
+      - من الركبان المارين
+      - من أبيه بالمدينة
+      - من ابن عباس
+      - من كتاب عنده
+      fr:
+      - Des cavaliers de passage
+      - De son père à Médine
+      - D'Ibn ʿAbbās
+      - D'un livre qu'il avait
+      en:
+      - From the passing riders
+      - From his father in Medina
+      - From Ibn 'Abbas
+      - From a book he had
+      id:
+      - Dari para penunggang yang lewat
+      - Dari ayahnya di Madinah
+      - Dari Ibnu 'Abbas
+      - Dari kitab yang ia miliki
+  - block: 0
+    question:
+      ar: كم كان عمره حين أم قومه؟
+      fr: Quel âge avait-il quand il dirigea la prière des siens ?
+      en: How old was he when he led his people in prayer?
+      id: Berapa umurnya ketika mengimami kaumnya?
+    options:
+      ar:
+      - ست أو سبع سنين
+      - اثنتا عشرة سنة
+      - عشرون سنة
+      - أربعون سنة
+      fr:
+      - Six ou sept ans
+      - Douze ans
+      - Vingt ans
+      - Quarante ans
+      en:
+      - Six or seven years
+      - Twelve years
+      - Twenty years
+      - Forty years
+      id:
+      - Enam atau tujuh tahun
+      - Dua belas tahun
+      - Dua puluh tahun
+      - Empat puluh tahun
+  - block: 0
+    question:
+      ar: ما الذي فرح به عمرو أشد الفرح؟
+      fr: Qu'est-ce qui réjouit ʿAmr plus que tout ?
+      en: What made 'Amr happier than anything?
+      id: Apa yang paling menggembirakan 'Amr?
+    options:
+      ar:
+      - قميص قطع له
+      - فرس أهدي إليه
+      - سيف أبيه
+      - كيس من التمر
+      fr:
+      - Une tunique taillée pour lui
+      - Un cheval offert
+      - Le sabre de son père
+      - Un sac de dattes
+      en:
+      - A shirt cut for him
+      - A horse given to him
+      - His father's sword
+      - A bag of dates
+      id:
+      - Gamis yang dipotongkan untuknya
+      - Kuda yang dihadiahkan
+      - Pedang ayahnya
+      - Sekantong kurma

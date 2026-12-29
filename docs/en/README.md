@@ -20,7 +20,8 @@ memorize and review the Quran** at home, everyone at their own pace.
 - [13. Have the contents validated by a teacher](#13-have-the-contents-validated-by-a-teacher)
 - [14. Quiz: test what you know](#14-quiz-test-what-you-know)
 - [15. Anbiya: the stories of the prophets](#15-anbiya-the-stories-of-the-prophets)
-- [16. FAQ](#16-faq)
+- [16. Sira: the life of the Prophet ﷺ](#16-sira-the-life-of-the-prophet-)
+- [17. FAQ](#17-faq)
 
 ---
 
@@ -48,6 +49,7 @@ integration page, click **Add a device**, then choose:
    - **Hadith**: a hadith collection (Nawawi, Ibn Rajab, Bulugh al-Maram);
    - **Fiqh**: a Shafi'i fiqh matn (Safina, Abu Shuja', Hadramiyya);
    - **Anbiya**: the stories of the prophets by Ibn Kathir;
+   - **Sira**: the life of the Prophet Muhammad ﷺ by Ibn Kathir;
 2. the Home Assistant **user**;
 3. the module's settings (see below).
 
@@ -63,7 +65,7 @@ and added again.
 ### Offer the portion after a prayer
 
 With the [Muslim Calendar](https://github.com/lunarok/muslim_calendar)
-integration, each device (khatm, hifz, hadith, fiqh, anbiya) can offer today's work
+integration, each device (khatm, hifz, hadith, fiqh, anbiya, sira) can offer today's work
 after a prayer. The settings are in **⋮ → Reconfigure**:
 
 | Setting | What it does |
@@ -826,7 +828,7 @@ data:
 
 ## 14. Quiz: test what you know
 
-The **Hifz**, **Hadith**, **Fiqh** and **Anbiya** cards have a **🎯 Quiz** button. It asks
+The **Hifz**, **Hadith**, **Fiqh**, **Anbiya** and **Sira** cards have a **🎯 Quiz** button. It asks
 5, 10 or 20 questions on what you have **already learned**, more often on your
 weak points (forgotten, hesitant).
 
@@ -835,12 +837,12 @@ weak points (forgotten, hesitant).
 | Hifz | the next verse, the missing word, the surah of a verse |
 | Hadith | how the hadith goes on, the title of a hadith read in Arabic |
 | Fiqh | name from memory the elements of a list (« the obligations of wudu' are six »), say how many there are, or recite the section when it has no list |
-| Anbiya | what the story says, on the episodes read |
+| Anbiya, Sira | what the story says, on the episodes read |
 
 - Multiple-choice questions are corrected by the card. For a list or a text to
   recite, you say yourself what you had found, once the answer is shown.
 - In hifz, hadith and fiqh, the questions come from the texts themselves,
-  without AI. For **Anbiya**, they were written beforehand by an AI, like the
+  without AI. For **Anbiya** and **Sira**, they were written beforehand by an AI, like the
   translations: they are to be checked too, and the validation card shows them
   with the episode. A fiqh list is
   only asked when the number of elements found is the one the text announces.
@@ -876,8 +878,7 @@ episodes), **Shamwil** (5 episodes), **Dawud** (11 episodes), **Sulayman** (16
 episodes), **Sha'ya** (2 episodes), **Irmiya** (7 episodes), **Danyal** (3
 episodes), **'Uzayr** (5 episodes), **Zakariyya and Yahya** (8 episodes) and
 **'Isa** (42 episodes). The series is complete, from Adam to 'Isa. The life of
-the Prophet Muhammad - may Allah bless him and grant him peace - is not part of
-it: it will have its own module.
+the Prophet Muhammad ﷺ has its own module, [Sira](#16-sira-the-life-of-the-prophet-).
 
 > ⚠️ The translations are **drafts** made by an AI, to be checked by a teacher.
 > The card says so under each episode, and
@@ -916,7 +917,237 @@ The **🎯 Quiz** asks multiple-choice questions on the episodes marked as read.
 The text is hidden during the quiz. The answer comes with the passage that holds
 it, and the episodes missed are listed at the end, to be read again.
 
-## 16. FAQ
+## 16. Sira: the life of the Prophet ﷺ
+
+The Sira module (سيرة) has you read the life of the Prophet Muhammad ﷺ by **Ibn
+Kathir**. It is the next part of the same book, *al-Bidaya wa-n-Nihaya*, and it
+reads **like [Anbiya](#15-anbiya-the-stories-of-the-prophets)**: an episode every
+N days, in Arabic with a translation, secondary passages folded, a quiz on the
+episodes read. The settings and entities are the same, and progress is separate.
+
+The sira is long: 166 chapters, **1,319 episodes**. It is complete, from the
+lineage of the Prophet ﷺ to the end of the proofs of his prophethood. The chapters:
+
+1. **His noble lineage ﷺ** (6 episodes): his names, his forefathers, his lineage
+   up to 'Adnan.
+2. **His birth ﷺ** (7 episodes): the day, the Year of the Elephant, his parents, the
+   light, his name, the signs of that night.
+3. **His nursing and childhood ﷺ** (9 episodes): Halima, the opening of the chest, the
+   death of his mother, his grandfather, his uncle, the monk Bahira.
+4. **His youth ﷺ** (9 episodes): the war of al-Fijar, the pact of al-Fudul, his marriage
+   to Khadija, the rebuilding of the Ka'ba.
+5. **The announcements of his coming ﷺ** (16 episodes): the prophets, the monks and rabbis,
+   Salman al-Farisi, Sayf ibn Dhi Yazan, the voices of the jinn.
+6. **The beginning of revelation** (11 episodes): the cave of Hira', Khadija and Waraqa,
+   the pause, how revelation came, the first prayer.
+7. **The first Muslims** (14 episodes): 'Ali, Abu Bakr, Bilal, Ibn Mas'ud, Hamza,
+   Abu Dharr and the others.
+8. **The open call** (11 episodes): the hill of as-Safa, Abu Lahab and Abu Jahl, the protection
+   of Abu Talib.
+9. **The trials of the weak** (10 episodes): the offers of Quraysh, the three questions, Bilal,
+   the family of Yasir, Khabbab.
+10. **Debating the idolaters** (7 episodes): al-Walid and 'Utba before the Qur'an, the three
+    nights of listening, the admission of Abu Jahl.
+11. **The emigration to Abyssinia** (10 episodes): the departure, Ja'far before the Negus, the
+    story of the Negus and his death.
+12. **'Umar embraces Islam** (6 episodes): at his sister's house, at the Ka'ba, the news told to
+    Quraysh.
+13. **The pact and the ravine** (9 episodes): the letter to the Negus, the boycott, the termites,
+    the mockers.
+14. **The pact annulled** (8 episodes): the return from Abyssinia, Abu Bakr and Ibn ad-Dughunna,
+    the sheet torn up.
+15. **At-Tufayl, the mockers and the year of famine** (10 episodes): at-Tufayl and Daws, Rukana,
+    the end of the mockers, the wager on the Byzantines.
+16. **The night journey and the ascension** (10 episodes): al-Buraq, Jerusalem, the heavens,
+    the five prayers, the news told to Quraysh.
+17. **The splitting of the moon** (4 episodes): the accounts of the Companions, the travellers
+    questioned.
+18. **The death of Abu Talib and of Khadija** (7 episodes): the last words of Abu Talib, his
+    burial, the memory of Khadija.
+19. **'A'isha, Sawda and the journey to at-Ta'if** (8 episodes): the two marriages, the refusal of
+    Thaqif, 'Addas, the angel of the mountains, the protection of al-Mut'im.
+20. **The call to the tribes** (7 episodes): the pilgrimage fairs, the refusals, Abu Bakr and the
+    young genealogist, the Banu Shayban, the regret of Maysara.
+21. **The first Ansar** (8 episodes): Suwayd and Iyas, the six men of the Khazraj, the first
+    'Aqaba, Mus'ab in Medina, the Islam of Usayd and Sa'd ibn Mu'adh, the hesitation of Abu Qays.
+22. **The second pledge of al-'Aqaba** (9 episodes): the qibla of al-Bara', the night of the ravine,
+    the twelve naqibs, the capture of Sa'd ibn 'Ubada, the idol of 'Amr ibn al-Jamuh.
+23. **The beginning of the emigration** (7 episodes): Umm Salama, the house of the Banu Jahsh, 'Umar and
+    'Ayyash, Suhayb, the assembly at Dar an-Nadwa, the night of the plot.
+24. **The cave of Thawr** (6 episodes): the companionship of Abu Bakr, Asma', the spider's web,
+    "two of whom Allah is the third".
+25. **The road to Medina** (7 episodes): Suraqa, the wait at the lava tract, the shade of the rock, Umm
+    Ma'bad and her description of the Prophet ﷺ, the shepherds.
+26. **The entry into Medina** (8 episodes): the waiting of the Ansar, "The full moon has risen upon us",
+    Quba', the she-camel, the house of Abu Ayyub, the merit of the Ansar and of Medina.
+27. **The opening of the first year** (8 episodes): the hijra calendar, the mosque of Quba',
+    the Islam of 'Abd Allah ibn Salam, Huyayy ibn Akhtab, the first sermons.
+28. **The mosque of the Prophet ﷺ** (8 episodes): the land, the bricks of 'Ammar, the trunk that moaned,
+    the dwellings, the coming of the family, the fever of Medina.
+29. **The covenant, the brotherhood and the adhan** (8 episodes): the covenant of Medina, brothers two by two,
+    the generosity of the Ansar, the birth of Ibn az-Zubayr, the call to prayer, the first expeditions.
+30. **The second year, the first campaigns** (9 episodes): Mukhayriq, the hypocrites of Medina,
+    al-Abwa', Hamza at the seashore, Buwat, al-'Ushayra, the first Badr.
+31. **The sacred month, the qibla and the fast** (8 episodes): the letter of 'Abd Allah ibn Jahsh, the change of the qibla,
+    the fast of Ramadan, the first 'Id.
+32. **The road to Badr** (13 episodes): the caravan of Abu Sufyan, the dream of 'Atika, the counsel of the Ansar,
+    the rain, the advice of al-Hubab.
+33. **Badr, the ranks and the prayer** (10 episodes): the shelter, 'Utba and Abu Jahl, Sawad, the single combat,
+    the angels, 'Umayr ibn al-Humam.
+34. **Badr, the battle and the angels** (9 episodes): 'Ali's account, "Forward, Hayzum!", Iblis and Suraqa,
+    the handful of pebbles, those who were not to be killed.
+35. **Badr, the death of Abu Jahl and the chiefs** (10 episodes): Abu al-Bakhtari, Umayya and Bilal, the two young Ansar,
+    Ibn Mas'ud, the stick of 'Ukkasha, the eye of Qatada.
+36. **The well of Badr and the prisoners** (9 episodes): "O people of the well", the grief of Abu Hudhayfa,
+    the counsel on the prisoners, the ransom of al-'Abbas, the story of Qubath.
+37. **The spoils and the return to Medina** (11 episodes): the sharing of the spoils, Zayd with the good news,
+    an-Nadr and 'Uqba, "Treat them well", the joy of the Negus, the end of Abu Lahab.
+38. **The ransom of the prisoners** (8 episodes): Suhayl the orator, Abu al-'As and the necklace of Khadija,
+    the poet shown grace, the plot and the Islam of 'Umayr ibn Wahb.
+39. **The people of Badr and their merit** (8 episodes): their names and number, the fourteen martyrs,
+    the prisoners who teach writing, Haritha in al-Firdaws.
+40. **The emigration of Zaynab and the poems of Badr** (6 episodes): the leaving of Mecca, the ring given to the shepherd,
+    the Islam of Abu al-'As.
+41. **The end of year 2** (5 episodes): the expedition of the sawiq, the two she-camels of 'Ali, the marriage of 'Ali and Fatima.
+42. **The start of year 3** (9 episodes): Dhu Amarr, the Banu Qaynuqa', the detachment of Zayd, Ka'b ibn al-Ashraf.
+43. **The march to Uhud** (8 episodes): the dream of the Prophet ﷺ, the consultation, the archers, the sword of Abu Dujana.
+44. **Hamza, Mus'ab and Hanzala** (5 episodes): the killing of Hamza, the Islam of Wahshi, the banner, the one washed by the angels.
+45. **The reverse at Uhud** (7 episodes): the archers leave their post, the wounds, Abu Sufyan and 'Umar, Talha, Sa'd.
+46. **The trials of Uhud** (8 episodes): Abu 'Ubayda, Anas ibn an-Nadr, the end of Ubayy ibn Khalaf, Umm 'Umara.
+47. **The end of the day of Uhud** (9 episodes): Quzman, al-Usayrim, 'Amr ibn al-Jamuh, the supplication, Sa'd ibn ar-Rabi'.
+48. **The martyrs of Uhud** (8 episodes): the prayer, Safiyya, the burial, Jabir's father, the green birds.
+49. **The return to Medina and Hamra' al-Asad** (7 episodes): Hamna, the weeping for Hamza, the wounded setting out again, Ma'bad.
+50. **The poems of Uhud and the end of year 3** (6 episodes): Hassan, Ka'b ibn Malik, 'Abd Allah ibn Rawaha, Safiyya.
+51. **Year 4: Abu Salama and ar-Raji'** (8 episodes): 'Asim protected by the wasps, Zayd ibn ad-Dathina, the two rak'as of Khubayb.
+52. **'Amr ibn Umayya and Bi'r Ma'una** (7 episodes): the Bedouin with the dagger, the seventy reciters, 'Amir ibn Fuhayra.
+53. **The Banu an-Nadir** (6 episodes): the rock, the siege, the sura al-Hashr, 'Amr ibn Su'da.
+54. **The Banu Lihyan and Dhat ar-Riqa'** (5 episodes): the prayer of fear, Ghawrath, the two watchmen, Jabir's camel.
+55. **Badr of the appointment and the end of year 4** (3 episodes): Abu Sufyan does not come, the birth of al-Husayn, Umm Salama.
+56. **The Trench, the digging** (7 episodes): Dumat al-Jandal, the coalition, the songs, Jabir's meal, the rock and the three flashes.
+57. **The siege of the Trench and the defeat of the Confederates** (10 episodes): the Banu Qurayza break the pact, 'Ali and 'Amr, Nu'aym, Hudhayfa.
+58. **The Banu Qurayza** (5 episodes): Gabriel's order, the siege, Abu Lubaba's repentance, Sa'd's judgement.
+59. **The death of Sa'd ibn Mu'adh** (3 episodes): the martyrdom, the Throne that shook, the elegies.
+60. **The poems of the Trench and Qurayza** (4 episodes): Dirar, Ka'b ibn Malik, Hassan ibn Thabit.
+61. **Abu Rafi' and Khalid ibn Sufyan** (3 episodes): the two missions, the staff of 'Abd Allah ibn Unays.
+62. **'Amr with the Negus, the marriage of Umm Habiba** (3 episodes): the Islam of 'Amr ibn al-'As, the Negus holds the marriage.
+63. **The marriage of Zaynab bint Jahsh and the veil** (3 episodes): Zayd and Zaynab, the coming down of the veil, the merit of Zaynab.
+64. **The beginning of the year 6 and Dhu Qarad** (4 episodes): the Banu Lihyan, Salama ibn al-Akwa', the verses.
+65. **The expedition of the Banu al-Mustaliq** (4 episodes): al-Muraysi', the saying of Ibn Ubayy and his son, Juwayriya.
+66. **The slander against 'A'isha** (4 episodes): the necklace, the rumor, her innocence, Hassan and Safwan.
+67. **Al-Hudaybiya** (8 episodes): setting out, the she-camel, the envoys, the pledge under the tree, the treaty, Abu Jandal, the victory, the people of the tree.
+68. **Al-Hudaybiya in al-Bukhari and the end of the year 6** (7 episodes): 'Urwa, the document, Umm Salama, Abu Basir, Surat al-Fath, the detachments, the letters to the kings.
+69. **Khaybar: the conquest** (7 episodes): setting out, 'Amir's song, the arrival at dawn, the banner, 'Ali and Marhab, the fighters.
+70. **Khaybar: Safiyya, the strongholds and the division** (8 episodes): the prohibitions, hunger, the marriage to Safiyya, the agreement, Ibn Rawaha, the shares, Fadak and the inheritance.
+71. **Khaybar: Ja'far, the poisoned sheep and the return** (8 episodes): the women, the people of the ship, Aban, Bishr, Abu Ayyub, the sleep before dawn, the martyrs.
+72. **Al-Hajjaj ibn 'Ilat, Wadi al-Qura and the detachments** (8 episodes): the ruse in Mecca, Tayma', the people of Khaybar after the conquest, Usama, the scout of al-Kadid, Abu Hadrad, Muhallim, the fire.
+73. **The 'umra of fulfillment** (9 episodes): the names, the brisk walk, Ibn Rawaha's verses, three nights in Mecca, the weapons left at Ya'jaj, Maymuna, Hamza's daughter, the end of the year seven.
+74. **The Islam of 'Amr ibn al-'As and Khalid ibn al-Walid** (5 episodes): 'Amr with the Negus, the road to Medina, Khalid's letter and dream, his pledge, Shuja' and Ka'b.
+75. **The expedition of Mu'ta** (12 episodes): the three commanders, Ma'an, the battle, Khalid, the Prophet's ﷺ account on the pulpit, the return, Ja'far's orphans.
+76. **The commanders and martyrs of Mu'ta** (10 episodes): Zayd, Ja'far, 'Abd Allah ibn Rawaha, the martyrs, the poems of Hassan and Ka'b.
+77. **The letters of the Messenger of Allah ﷺ to the kings** (14 episodes): Heraclius and Abu Sufyan, Chosroes, Badham, al-Muqawqis.
+78. **Dhat as-Salasil and the seashore** (7 episodes): 'Amr and Abu 'Ubayda, the cold night, the army of the khabat, the death of the Negus.
+79. **The Conquest: the broken pact** (7 episodes): the night of al-Watir, Abu Sufyan in Medina, Hatib's letter.
+80. **The march to Mecca** (7 episodes): the fast on the way, the cousin forgiven, Abu Sufyan's Islam, the tribes march past.
+81. **The entry into Mecca** (6 episodes): the bowed head, Abu Bakr's father, Sa'd's banner, al-Khandama, those who were spared, Umm Hani'.
+82. **The Kaaba and the pardon** (8 episodes): "Go, you are free", the idols, Bilal's call, the sacred city, the Ansar, Fadala and Safwan, Ibn az-Ziba'ra.
+83. **Khalid and the Banu Jadhima** (6 episodes): Hassan's poem, the idol of 'Abbas ibn Mirdas, the Prophet's ﷺ disavowal, Ibn 'Umar and his captive, Hubaysh, al-'Uzza.
+84. **The stay in Mecca and the pledge** (6 episodes): the length of the stay, the judgments, the pledge and Hind, no emigration after the Conquest, the sura of help, the little imam.
+85. **The march to Hunayn** (5 episodes): Hawazin gathers, old Durayd's advice, Safwan's coats of mail, the tree of hung weapons, the guard of the night.
+86. **The battle of Hunayn** (9 episodes): the ambush, Umm Sulaym, "I am the Prophet, no lie", Abu Qatada, the call of al-'Abbas, the handful of earth, Shayba, Thaqif, after the rout.
+87. **The expedition of Awtas** (5 episodes): the death of Durayd, Abu 'Amir and the ten brothers, the prayer of the Prophet ﷺ, the martyrs, the poems of 'Abbas ibn Mirdas.
+88. **The siege of at-Ta'if** (8 episodes): the shut gates, the grave of Abu Righal, the siege, the freed slaves, the mangonel, the departure, the martyrs, Sakhr al-Ahmasi.
+89. **The sharing of the spoils of Hawazin** (7 episodes): the delegation, the cloak, eighty ewes for one blow, the reproach and the tears of the Ansar, 'Abbas ibn Mirdas, the gifts.
+90. **At al-Ji'rana** (4 episodes): Malik ibn 'Awf, the one who disputed the sharing, ash-Shayma', an-Nudayr.
+91. **The umra of al-Ji'rana and Ka'b ibn Zuhayr** (10 episodes): the umra by night, the man with the perfume, 'Attab in Mecca, Bujayr's letter, Ka'b in Medina, "Su'ad has departed", the cloak, the praise of the Ansar, the year eight, Dhu al-Khalasa.
+92. **The expedition of Tabuk: from Medina to Tabuk** (13 episodes): the order to march, the preparations, 'Uthman, those who wept, Abu Musa, the departure, Abu Khaythama, Abu Dharr, the thirst, the provisions, al-Hijr, the wind, the spring.
+93. **The stay at Tabuk and the return** (9 episodes): the sermon by the palm tree, the prayer over an absent man, the envoy of Heraclius, Ayla, Ukaydir, the water of Wadi al-Mushaqqaq, Dhu al-Bijadayn, Abu Ruhm, the plot at the pass.
+94. **The Mosque of Harm and Ka'b ibn Malik** (8 episodes): the mosque burned, the arrival in Medina, Ka'b's fifty nights and his repentance, Abu Lubaba and the pillars, the poem of al-'Abbas.
+95. **The delegation of Thaqif and the demolition of al-Lat** (8 episodes): the martyrdom of 'Urwa ibn Mas'ud, "no good in a religion without prayer", 'Uthman ibn Abi al-'As, al-Mughira and the pickaxe, the document for Thaqif.
+96. **The death of Ibn Ubayy and the hajj of Abu Bakr** (6 episodes): the prayer over Ibn Ubayy, the days of the Ansar by Hassan, the surah Bara'a, the heralds of Mina, the events of the year nine.
+97. **The delegations: Muzayna, Tamim and 'Abd al-Qays** (8 episodes): the year of the delegations, the orator and the poet of Tamim, "in eloquence there is magic", al-Ashajj, al-Jarud.
+98. **Thumama, Musaylima and the delegation of Najran** (9 episodes): Thumama tied in the mosque, the dream of the two bracelets, Musaylima's letter, the bishop of Najran, the exchange of curses avoided.
+99. **'Amir ibn at-Tufayl, Arbad and Dimam** (6 episodes): the plot of 'Amir and Arbad, the hand withered on the sword, the thunderbolt, the questions of Dimam ibn Tha'laba.
+100. **Zayd al-Khayl and 'Adi ibn Hatim** (7 episodes): 'Adi's flight to Syria, the daughter of Hatim, the leather cushion, half a date, the traveller from al-Hira.
+101. **Daws, the Ash'aris, Murad, Zubayd and Kinda** (6 episodes): "O Allah, guide Daws", "faith is Yemeni", the promise kept by Abu Bakr, Farwa ibn Musayk, 'Amr ibn Ma'dikarib, al-Ash'ath.
+102. **The letters to Yemen, Jarir and Wa'il ibn Hujr** (7 episodes): al-A'sha of the Banu Mazin, the people of Jurash, the letter to the kings of Himyar, the letter of 'Amr ibn Hazm, Jarir ibn 'Abd Allah.
+103. **Laqit, Ziyad as-Suda'i and Tamim ad-Dari** (8 episodes): the five keys of the unseen, the well of Suda', the old woman of Tamim, Tariq and the red camel, Farwa al-Judhami, the Jassasa.
+104. **The last delegations, from Asad to the wolf** (11 episodes): Asad, 'Abs, Fazara and the rain, Muharib, Kilab, 'Uqayl, Sulaym, Hilal, Taghlib, Khawlan, the twenty qualities of al-Azd, the envoy of the wild beasts, the jinn.
+105. **The year 10: Khalid, Abu Musa and Mu'adh to Yemen** (8 episodes): the Banu al-Harith ibn Ka'b, "make things easy", the farewell to Mu'adh and the counsels to him, the zakat on cows, his debt, the judge.
+106. **'Ali in Yemen** (6 episodes): Burayda, the Islam of Hamdan, the camels of the alms, the gold divided, the young judge, the lion pit.
+107. **The farewell hajj: the departure** (8 episodes): the names of this hajj, the four 'umras, the departure from Medina, the worn-out saddle, the lost camel, the valley of al-'Aqiq, the perfume, the offerings.
+108. **The farewell hajj: entering the sacred state** (8 episodes): the place of the talbiya, the mount standing up, the separate hajj, the interval or the joined hajj, the testimony of Anas, Hafsa and 'A'isha, the reconciling of the reports.
+109. **The farewell hajj: the talbiya and the account of Jabir** (10 episodes): the words of the talbiya, the long account of Jabir, as-Safa and al-Marwa, Fatima and the offerings, the sermon at 'Arafa, from 'Arafa to Zamzam, the entry into Mecca.
+110. **The farewell hajj: going round the House and the running** (7 episodes): 'Umar and the Black Stone, the Yemeni corners, the trotting, on foot or riding, as-Safa and al-Marwa, the crowd, the tears of 'A'isha.
+111. **The farewell hajj: from al-Abtah to 'Arafa** (10 episodes): leaving the sacred state, 'Ali arrives from Yemen, the red tent, to Mina, the sermon, the standing, the cup of milk, the best supplication, the pardon and the verse.
+112. **The farewell hajj: the night of al-Muzdalifa** (7 episodes): "Calmly, calmly!", "The prayer is ahead of you", piety is not in haste, the prayers of Jam', the weak leave by night, before the sun rose, the valley of Muhassir.
+113. **The farewell hajj: the day of sacrifice** (8 episodes): seven small pebbles, "Take your rites", the offerings, the shaved head, the perfume, a long day, the water of Zamzam, the return to Mina.
+114. **The farewell hajj: the days of Mina and the farewell to the House** (11 episodes): "What day is this?", the sermons of Mina, "Let the one who is present convey to the one who is absent", the three pillars, the sura of help, the halt at al-Muhassab, the farewell going round, the departure from Mecca.
+115. **Ghadir Khumm** (5 episodes): the complaint against 'Ali, the sermon on the road back, "Whoever has me as his mawla", the witnesses of al-Kufa, what is certain and what is rejected.
+116. **The year eleven: the count of the expeditions** (7 episodes): the year opens in Medina, twenty-seven expeditions, thirty-eight detachments, "Did you split open his heart?", the turban of 'Abd ar-Rahman, the army of Usama.
+117. **The signs that foretold it and the start of the illness** (9 episodes): "You will die", the night at al-Baqi', "Oh, my head!", the house of 'A'isha, the Thursday, the writing, the last sermon, the door of Abu Bakr, "Here is my back".
+118. **Abu Bakr leads the prayer** (6 episodes): "Where is Abu Bakr?", the companions of Yusuf, "Have the people prayed?", who prayed behind whom, the curtain raised, the last look.
+119. **The last moments and the death of the Prophet ﷺ** (8 episodes): the fever, the prayer enjoined, the siwak, "the highest company", 'Umar cannot believe it, Abu Bakr at his bedside, "Allah is living and does not die".
+120. **The pledge to Abu Bakr and the day of the Saqifa** (9 episodes): between the death and the burial, 'Umar tells the story, "a commander from us", "I am not the best of you", 'Ali and az-Zubayr, the question of the testament.
+121. **The time of his death, his age, his washing and his shroud** (5 episodes): a Monday in Rabi' al-Awwal, sixty-three years, washed in his shirt, the water of the well of Ghars, three white cloths.
+122. **The prayer over him, his burial and the grief** (9 episodes): group after group, without an imam, buried where he was taken, the dream of 'A'isha, the ring of al-Mughira, his grave, the tears of Umm Ayman.
+123. **The condolences, the elegies and what he left** (6 episodes): "In Allah is a consolation", Suhayl in Mecca, the elegy of Hassan, neither dinar nor dirham, the rider under the tree.
+124. **"We are not inherited from"** (4 episodes): a charity and not an inheritance, Fadak, 'Ali renews his pledge, 'Umar calls the Companions to witness, Abu Bakr visits Fatima in her illness.
+125. **His wives, the mothers of the believers** (8 episodes): Khadija and her daughters, the nine wives he left, the order of his marriages, Mariya and Rayhana.
+126. **His children** (4 episodes): their number and their order, his four daughters, his son Ibrahim, "the eye sheds tears and the heart grieves".
+127. **His freedmen** (9 episodes): Usama and Zayd, Abu Rafi', Thawban, Safina and the lion, Salman, Shuqran, Abu Bakra, Abu Muwayhiba.
+128. **His slave girls** (4 episodes): Umm Ayman "my mother after my mother", Khulaysa, Razina, Salma, Shirin, Maymuna, Umm 'Ayyash.
+129. **His servants among the Companions** (6 episodes): Anas ibn Malik, Bilal, Dhu Mikhmar, Rabi'a ibn Ka'b, Ibn Mas'ud, 'Uqba, Qays, al-Mughira, al-Miqdad and the blessed milk.
+130. **His scribes and his trusted men** (10 episodes): Ubayy ibn Ka'b, Khalid ibn al-Walid, az-Zubayr, Zayd ibn Thabit, 'Amir ibn Fuhayra, the four caliphs, Mu'awiya, the ring, the number of the Companions.
+131. **His belongings: ring, weapons and mounts** (7 episodes): the ring, the sword Dhu al-Faqar, the sandals, the cup, the kohl, the mantle, the horses, the mule and the donkey.
+132. **Shama'il: his radiant beauty** (9 episodes): his face, his complexion, 'Ali and the rabbi, his eyes, his gait, his hair.
+133. **Shama'il: his body, his scent and the seal** (6 episodes): his hands, his stature, his scent, Umm Sulaym, the seal of prophethood.
+134. **Shama'il: described by 'Ali, Umm Ma'bad and Hind** (7 episodes): three long descriptions, his speech, his life at home, his gathering, al-Hasan and al-Husayn.
+135. **Shama'il: his character** (8 episodes): "His character was the Qur'an", pardon, bravery, Anas, Abu 'Umayr, humility, speech, the smile.
+136. **Shama'il: his generosity, modesty and humour** (6 episodes): the wind sent forth, the money from al-Bahrayn, work at home, Sahl's leaf, the she-camel's young, Zahir.
+137. **Shama'il: his asceticism** (11 episodes): servant and prophet, the mat, the rider and the tree, barley bread, the two black things, the bed, the seven dinars, Bilal and the debts, sitting with the weak.
+138. **Shama'il: his worship, his courage and the earlier books** (10 episodes): the thankful servant, the tears, Badr and Hunayn, his description in the Torah, the community of Ahmad, the images of the prophets, the greeting of Zayd ibn 'Amr.
+139. **Proofs of Prophethood: the Qur'an and his life** (9 episodes): the challenge, the unlettered Prophet, the stories of the past, the signs in the horizons, "a revelation", Ibn Taymiyya on his life, his Law, his community and his truthfulness.
+140. **Proofs of Prophethood: the moon split and the hadith of the sun** (11 episodes): the Companions who saw it, why the whole earth did not know of it, and the hadith of the sun's return, examined route by route and judged forged.
+141. **Proofs of Prophethood: the prayers for rain** (8 episodes): the verse of Abu Talib, "around us and not upon us", the bedouin and the Kinani, Banu Fazara, Abu Lubaba, Tabuk, al-'Abbas.
+142. **Proofs of Prophethood: the water multiplied** (9 episodes): the water welling from under his fingers, the well of al-Hudaybiya, the two trees, Jabir's bowl, the woman with the two waterskins, Abu Qatada and his vessel, the seven pebbles.
+143. **Proofs of Prophethood: the milk, the butter and the meal of Abu Talha** (11 episodes): Abu Hurayra and the people of the Suffa, the young shepherd Ibn Mas'ud, Umm Sulaym's skin, "eat and do not measure", the loaf of Anas, Jabir's sheep, Zaynab's wedding.
+144. **Proofs of Prophethood: the shared meals and the provisions of the journeys** (9 episodes): the meal of Abu Ayyub, Fatima's bowl, the dish of the Siddiq, the hundred and thirty and the ewe's liver, the leftover provisions at Tabuk, the dates of the Trench.
+145. **Proofs of Prophethood: Jabir's dates, the bag of Abu Hurayra and the shoulder** (10 episodes): the debt of Jabir's father, the seven dates of al-'Irbad, the measured barley, the mill that turns by itself, the guests of the Prophet ﷺ, 'Umar's room.
+146. **Proofs of Prophethood: the trees that obey and the trunk that moans** (11 episodes): the two trees of the valley, the cluster that comes down from the palm, the tree that bears witness, the nine hadiths of the trunk.
+147. **Proofs of Prophethood: the pebbles that glorify and the camel that complains** (11 episodes): the pebbles in the palm, the stones that greet, the camels that prostrate, Ya'la's journey, the camel that asks for refuge.
+148. **Proofs of Prophethood: the wolf, the lion and the gazelle** (7 episodes): the wolf that speaks to the shepherd, the envoy of the wolves, Safina's lion, the gazelle that comes back.
+149. **Proofs of Prophethood: the lizard, the bird and the shining staffs** (5 episodes): the bedouin and the lizard, the bird bereft of its young, the staffs that give light, Tamim ad-Dari and the fire.
+150. **Proofs of Prophethood: the wonders of the saints and the speech of the dead** (8 episodes): the donkey that was raised, the mother who calls on Allah, al-'Ala' and the sea, Zayd ibn Kharija, the newborn who answers.
+151. **Proofs of Prophethood: the healings and the blessed mounts** (6 episodes): the woman who chooses Paradise, the fever that asks for leave, the blind man, the eyes and the mounts.
+152. **Proofs of Prophethood: the prayers that were answered** (9 episodes): Ibn 'Abbas, Anas, the mother of Abu Hurayra, Sa'd, the reconciled spouses, the poet, the man the earth cast out.
+153. **Proofs of Prophethood: the questions of the People of the Book** (11 episodes): the spirit, the rabbi, the four questions, the sick youth, the announcements in the earlier Books, Wabisa.
+154. **Proofs of Prophethood: what he foretold and what came to pass** (9 episodes): the announcements of the Quran, Badr, the Byzantines, the sheet eaten away, Sa'd and Umayya, 'Adi and al-Hira, Thabit ibn Qays.
+155. **Proofs of Prophethood: the future of the community and the caliphs** (10 episodes): Hudhayfa and the evil to come, the lands opened, the bracelets of Chosroes, Ibn Hawala, the caliphate of thirty years, Abu Bakr, 'Umar and 'Uthman, 'Ukasha, Fatima.
+156. **Proofs of Prophethood: 'Umar, 'Uthman and the door of discord** (8 episodes): the longest hand, Uways, Umm Waraqa, the plague of 'Amwas, the well of Aris, the millstone of Islam, Abu Dharr.
+157. **Proofs of Prophethood: the discords and 'Ali ibn Abi Talib** (8 episodes): the wooden sword, al-Haw'ab, 'Ali and az-Zubayr, 'Ammar, the Kharijites, the killing of 'Ali.
+158. **Proofs of Prophethood: al-Hasan, the sea and the Turks** (8 episodes): the peace of al-Hasan, Sham, Umm Haram, India, the Turks, 'Abd Allah ibn Salam, Hujr.
+159. **Proofs of Prophethood: al-Husayn, al-Harra and al-Hajjaj** (8 episodes): the red earth, Karbala', al-Harra, Ibn 'Abbas, the thirty impostors, al-Hajjaj.
+160. **Proofs of Prophethood: the Banu Umayya and the Banu al-'Abbas** (7 episodes): 'Umar ibn 'Abd al-'Aziz, the jinn Surraq, "in a hundred years", the thousand months, the black banners.
+161. **Proofs of Prophethood: the twelve caliphs and the fire of the Hijaz** (7 episodes): Baghdad, Malik and ash-Shafi'i, the best generation, half a day, the renewal of every century.
+162. **Proofs of Prophethood: beside Nuh, Hud and Salih** (12 episodes): the Quran that lasts, walking on water, the angel of the mountains, a water of mercy, the east wind.
+163. **Proofs of Prophethood: beside Ibrahim** (11 episodes): the fire that does not burn, the close friend and the beloved, the veils, the idols, the Night Journey.
+164. **Proofs of Prophethood: beside Musa, and the sun held back** (15 episodes): the nine signs, the moaning trunk, the split moon, the water of the fingers, the sun held back.
+165. **Proofs of Prophethood: beside Idris, Dawud and Sulayman** (11 episodes): the raised renown, the praises of the prophets, the softened iron, the wind, the 'ifrit, the speech of birds.
+166. **Proofs of Prophethood: beside 'Isa** (17 episodes): the shoulder that spoke, the eye of Qatada, the blind man healed, the Table, the renunciation, the poem of as-Sarsari.
+
+The long secondary passages (chains of transmission, parallel versions, discussions
+of the scholars) stay in their place, folded and translated. Three sensitive passages,
+in two episodes (chapters 3 and 103), are left in Arabic alone, under "Go further".
+
+> ⚠️ The translations and the questions are **drafts** made by an AI, to be
+> checked by a teacher.
+
+```yaml
+type: custom:halaqa-sira-card
+language: en # same options as the Anbiya card
+```
+
+## 17. FAQ
 
 **The card says « You are not a Halaqa learner yet ».**
 Add a device of that module for this user (§ 2), or pick a learner in the

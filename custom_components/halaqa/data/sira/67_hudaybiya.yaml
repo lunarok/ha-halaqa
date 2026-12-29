@@ -1,0 +1,1413 @@
+format: halaqa-sira/1
+chapter:
+  id: hudaybiya
+  order: 67
+  title:
+    ar: غزوة الحديبية
+    fr: Al-Ḥudaybiya
+    en: Al-Hudaybiya
+    id: Al-Hudaibiyah
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 4, p. 164-173, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: hudaybiya.01
+  title:
+    ar: الخروج معتمرا
+    fr: Le départ pour la ʿumra
+    en: Setting out for the 'umra
+    id: Berangkat untuk umrah
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 164
+    quran_refs: []
+    text_ar: §غزوة الحديبيّة§ وقد كانت في ذي القعدة سنة ست بلا خلاف. وممن نص على ذلك الزهري ونافع مولى ابن عمر وقتادة وموسى بن عقبة ومحمد بن إسحاق بن يسار وغيرهم. وهو الّذي رواه ابن لهيعة عن أبى الأسود عن عروة انها كانت في ذي القعدة سنة ست. وقال يعقوب بن سفيان حدّثنا إسماعيل ابن الخليل على على بن مسهر أخبرنى هشام بن عروة عن أبيه قال خرج رسول الله ﷺ الى الحديبيّة في رمضان وكانت الحديبيّة في شوال. وهذا غريب جدا عن عروة. وقد روى البخاري ومسلم جميعا عن هدبة عن همّام عن قتادة أن أنس بن مالك أخبره ان رسول الله ﷺ اعتمر أربع عمر في ذي القعدة الا العمرة التي مع حجته عمرة من الحديبيّة في ذي القعدة وعمرة من العام المقبل في ذي القعدة ومن الجعرانة في ذي القعدة حيث قسم غنائم حنين وعمرة مع حجته. وهذا لفظ البخاري.
+    text:
+      fr: '§L''expédition d''al-Ḥudaybiya§
+
+
+        Elle eut lieu en dhū al-qaʿda de l''an six, sans divergence. Parmi ceux qui l''ont dit expressément : az-Zuhrī, Nāfiʿ, l''affranchi d''Ibn ʿUmar, Qatāda, Mūsā ibn ʿUqba, Muḥammad ibn Isḥāq ibn Yasār et d''autres. C''est ce qu''a rapporté Ibn Lahīʿa, avec sa chaîne, de ʿUrwa : elle eut lieu en dhū al-qaʿda de l''an six. Yaʿqūb ibn Sufyān rapporta, avec sa chaîne, de ʿUrwa : « Le Messager d''Allah ﷺ sortit vers al-Ḥudaybiya en ramaḍān, et al-Ḥudaybiya eut lieu en shawwāl. » Ceci est très étrange de la part de ʿUrwa.
+
+
+        Al-Bukhārī et Muslim ont tous deux rapporté, avec leur chaîne, qu''Anas ibn Mālik informa Qatāda que le Messager d''Allah ﷺ accomplit quatre ʿumra, toutes en dhū al-qaʿda, sauf celle qui fut avec son pèlerinage : une ʿumra depuis al-Ḥudaybiya en dhū al-qaʿda, une ʿumra l''année suivante en dhū al-qaʿda, une depuis al-Jiʿrāna en dhū al-qaʿda, là où il partagea le butin de Ḥunayn, et une ʿumra avec son pèlerinage. Ceci est la formulation d''al-Bukhārī.'
+      en: '§The expedition of al-Hudaybiya§
+
+
+        It was in Dhu al-Qa''da of the year six, without disagreement. Among those who stated this are az-Zuhri, Nafi'', the freedman of Ibn ''Umar, Qatada, Musa ibn ''Uqba, Muhammad ibn Ishaq ibn Yasar and others. It is what Ibn Lahi''a reported, with his chain, from ''Urwa: that it was in Dhu al-Qa''da of the year six. Ya''qub ibn Sufyan reported, with his chain, from ''Urwa: "The Messenger of Allah ﷺ went out to al-Hudaybiya in Ramadan, and al-Hudaybiya was in Shawwal." This is very strange from ''Urwa.
+
+
+        Al-Bukhari and Muslim both reported, with their chain, that Anas ibn Malik informed Qatada that the Messenger of Allah ﷺ performed four ''umras, all in Dhu al-Qa''da, except the one that was with his pilgrimage: an ''umra from al-Hudaybiya in Dhu al-Qa''da, an ''umra the following year in Dhu al-Qa''da, one from al-Ji''rana in Dhu al-Qa''da, where he divided the spoils of Hunayn, and an ''umra with his pilgrimage. This is the wording of al-Bukhari.'
+      id: '§Perang al-Hudaibiyah§
+
+
+        Peristiwa itu terjadi pada Dzulqa''dah tahun enam, tanpa perselisihan. Di antara yang menegaskannya adalah az-Zuhri, Nafi'' maula Ibnu ''Umar, Qatadah, Musa bin ''Uqbah, Muhammad bin Ishaq bin Yasar dan selain mereka. Itulah yang diriwayatkan Ibnu Lahi''ah, dengan sanadnya, dari ''Urwah: bahwa itu terjadi pada Dzulqa''dah tahun enam. Ya''qub bin Sufyan meriwayatkan, dengan sanadnya, dari ''Urwah: "Rasulullah ﷺ keluar ke al-Hudaibiyah pada Ramadan, dan al-Hudaibiyah terjadi pada Syawal." Ini sangat ganjil dari ''Urwah.
+
+
+        Al-Bukhari dan Muslim sama-sama meriwayatkan, dengan sanad keduanya, bahwa Anas bin Malik memberitahu Qatadah bahwa Rasulullah ﷺ melakukan umrah empat kali, semuanya pada Dzulqa''dah, kecuali umrah yang bersama hajinya: umrah dari al-Hudaibiyah pada Dzulqa''dah, umrah tahun berikutnya pada Dzulqa''dah, dan dari al-Ji''ranah pada Dzulqa''dah, ketika beliau membagi rampasan Hunain, dan umrah bersama hajinya. Ini lafaz al-Bukhari.'
+  - kind: text
+    folded: false
+    page: 164
+    quran_refs: []
+    text_ar: وقال ابن إسحاق ثم أقام رسول الله ﷺ بالمدينة رمضان وشوال وخرج في ذي القعدة معتمرا لا يريد حربا قال ابن هشام واستعمل على المدينة نميلة بن عبد الله الليثي. قال ابن إسحاق واستنفر العرب ومن حوله من أهل البوادي من الاعراب ليخرجوا معه وهو يخشى من قريش أن يعرضوا له بحرب أو يصدوه عن البيت فأبطأ عليه كثير من الاعراب وخرج رسول الله ﷺ بمن معه من المهاجرين والأنصار ومن لحق به من العرب وساق معه الهدى وأحرم بالعمرة ليأمن الناس من حربه وليعلم الناس انه انما خرج زائرا لهذا البيت ومعظما له. قال ابن إسحاق وحدثني محمد بن مسلم بن شهاب الزهري عن عروة بن الزبير عن المسور بن مخرمة ومروان بن الحكم انهما حدثاه قالا خرج رسول الله ﷺ عام الحديبيّة يريد زيارة البيت لا يريد قتالا وساق معه الهدى سبعين بدنة وكان الناس سبعمائة رجل وكانت كل بدنة عن عشرة نفر وكان جابر بن عبد الله فيما بلغني يقول كنا أصحاب الحديبيّة أربع عشرة مائة.
+    text:
+      fr: 'Ibn Isḥāq dit : puis le Messager d''Allah ﷺ demeura à Médine en ramaḍān et shawwāl, et il sortit en dhū al-qaʿda pour accomplir une ʿumra, sans vouloir de guerre. Ibn Hishām dit : il établit sur Médine Numayla ibn ʿAbd Allāh al-Laythī. Ibn Isḥāq dit : il appela les Arabes et les bédouins des campagnes d''alentour à sortir avec lui, car il craignait que Quraysh ne lui opposât la guerre ou ne le repoussât de la Maison. Beaucoup de bédouins tardèrent à le rejoindre. Le Messager d''Allah ﷺ sortit avec les Émigrés et les Anṣār qui étaient avec lui et ceux des Arabes qui l''avaient rejoint. Il mena avec lui les bêtes d''offrande et se mit en état sacré pour la ʿumra, afin que les gens fussent à l''abri d''une guerre de sa part, et afin qu''ils sachent qu''il n''était sorti que pour visiter cette Maison et la magnifier.
+
+
+        Ibn Isḥāq dit : Muḥammad ibn Muslim ibn Shihāb az-Zuhrī m''a rapporté, de ʿUrwa ibn az-Zubayr, d''al-Miswar ibn Makhrama et de Marwān ibn al-Ḥakam, qui le lui rapportèrent tous deux : le Messager d''Allah ﷺ sortit, l''année d''al-Ḥudaybiya, voulant visiter la Maison et ne voulant pas de combat. Il mena avec lui, comme offrandes, soixante-dix chameaux. Les gens étaient sept cents hommes, et chaque chameau valait pour dix personnes. Jābir ibn ʿAbd Allāh, selon ce qui m''est parvenu, disait : « Nous, les gens d''al-Ḥudaybiya, étions quatorze cents. »'
+      en: 'Ibn Ishaq said: then the Messenger of Allah ﷺ stayed in Medina in Ramadan and Shawwal, and he went out in Dhu al-Qa''da to perform an ''umra, not wanting war. Ibn Hisham said: he put Numayla ibn ''Abd Allah al-Laythi in charge of Medina. Ibn Ishaq said: he called on the Arabs and the bedouins of the desert around him to go out with him, as he feared that Quraysh would meet him with war or bar him from the House. Many of the bedouins were slow to join him. The Messenger of Allah ﷺ went out with those who were with him of the Emigrants and the Ansar and those of the Arabs who had joined him. He drove the offering animals with him and entered the sacred state for the ''umra, so that people would be safe from war on his part, and so that people would know that he had gone out only to visit this House and to honor it.
+
+
+        Ibn Ishaq said: Muhammad ibn Muslim ibn Shihab az-Zuhri told me, from ''Urwa ibn az-Zubayr, from al-Miswar ibn Makhrama and Marwan ibn al-Hakam, who both told him: the Messenger of Allah ﷺ went out in the year of al-Hudaybiya wanting to visit the House and not wanting fighting. He drove with him as offerings seventy camels. The people were seven hundred men, and each camel was for ten persons. Jabir ibn ''Abd Allah, as has reached me, used to say: "We, the people of al-Hudaybiya, were fourteen hundred."'
+      id: 'Ibnu Ishaq berkata: kemudian Rasulullah ﷺ tinggal di Madinah pada Ramadan dan Syawal, dan beliau keluar pada Dzulqa''dah untuk umrah, tidak menghendaki perang. Ibnu Hisyam berkata: beliau menugaskan Numailah bin ''Abdullah al-Laitsi atas Madinah. Ibnu Ishaq berkata: beliau menyeru orang-orang Arab dan orang-orang Badui di pedalaman sekitarnya agar keluar bersamanya, karena beliau khawatir Quraisy menghadapinya dengan perang atau menghalanginya dari Baitullah. Banyak orang Badui berlambat-lambat. Rasulullah ﷺ keluar bersama orang-orang Muhajirin dan Anshar yang bersamanya dan orang-orang Arab yang menyusulnya. Beliau menggiring hewan hadyu bersamanya dan berihram untuk umrah, agar orang-orang merasa aman dari peperangan darinya, dan agar orang-orang tahu bahwa beliau keluar hanya untuk mengunjungi Rumah ini dan mengagungkannya.
+
+
+        Ibnu Ishaq berkata: Muhammad bin Muslim bin Syihab az-Zuhri menceritakan kepadaku, dari ''Urwah bin az-Zubair, dari al-Miswar bin Makhramah dan Marwan bin al-Hakam, yang keduanya menceritakan kepadanya: Rasulullah ﷺ keluar pada tahun al-Hudaibiyah ingin mengunjungi Baitullah, tidak menghendaki peperangan. Beliau menggiring bersamanya hadyu tujuh puluh ekor unta. Orang-orang berjumlah tujuh ratus laki-laki, dan setiap unta untuk sepuluh orang. Jabir bin ''Abdullah, menurut yang sampai kepadaku, berkata: "Kami, orang-orang al-Hudaibiyah, berjumlah seribu empat ratus."'
+  quiz:
+  - block: 1
+    question:
+      ar: لماذا خرج النبي ﷺ عام الحديبية؟
+      fr: Pourquoi le Prophète ﷺ sortit-il l'année d'al-Ḥudaybiya ?
+      en: Why did the Prophet ﷺ go out in the year of al-Hudaybiya?
+      id: Mengapa Nabi ﷺ keluar pada tahun al-Hudaibiyah?
+    options:
+      ar:
+      - لزيارة البيت معتمرا
+      - لقتال قريش
+      - لاعتراض قافلة
+      - لنصرة بني بكر
+      fr:
+      - Pour visiter la Maison et faire une ʿumra
+      - Pour combattre Quraysh
+      - Pour arrêter une caravane
+      - Pour secourir les Banū Bakr
+      en:
+      - To visit the House and perform an 'umra
+      - To fight Quraysh
+      - To intercept a caravan
+      - To help the Banu Bakr
+      id:
+      - Untuk mengunjungi Baitullah dan berumrah
+      - Untuk memerangi Quraisy
+      - Untuk menghadang kafilah
+      - Untuk menolong Bani Bakr
+  - block: 1
+    question:
+      ar: كم بدنة ساق النبي ﷺ معه؟
+      fr: Combien de chameaux d'offrande le Prophète ﷺ mena-t-il avec lui ?
+      en: How many offering camels did the Prophet ﷺ drive with him?
+      id: Berapa unta hadyu yang digiring Nabi ﷺ bersamanya?
+    options:
+      ar:
+      - سبعون
+      - عشر
+      - ثلاثون
+      - ألف
+      fr:
+      - Soixante-dix
+      - Dix
+      - Trente
+      - Mille
+      en:
+      - Seventy
+      - Ten
+      - Thirty
+      - A thousand
+      id:
+      - Tujuh puluh
+      - Sepuluh
+      - Tiga puluh
+      - Seribu
+  - block: 0
+    question:
+      ar: في أي شهر كانت الحديبية بلا خلاف عند المؤلف؟
+      fr: En quel mois eut lieu al-Ḥudaybiya, « sans divergence » selon l'auteur ?
+      en: In which month was al-Hudaybiya, "without disagreement" according to the author?
+      id: Pada bulan apa al-Hudaibiyah terjadi, "tanpa perselisihan" menurut penulis?
+    options:
+      ar:
+      - ذو القعدة
+      - رمضان
+      - محرم
+      - رجب
+      fr:
+      - Dhū al-qaʿda
+      - Ramaḍān
+      - Muḥarram
+      - Rajab
+      en:
+      - Dhu al-Qa'da
+      - Ramadan
+      - Muharram
+      - Rajab
+      id:
+      - Dzulqa'dah
+      - Ramadan
+      - Muharram
+      - Rajab
+- id: hudaybiya.02
+  title:
+    ar: ناقة النبي والبئر
+    fr: La chamelle et le puits
+    en: The she-camel and the well
+    id: Unta betina dan sumur
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 165
+    quran_refs: []
+    text_ar: 'قال الزهري وخرج رسول الله ﷺ حتى إذا كان بعسفان لقيه بشر [حاشية: قال ابن هشام: ويقال «بسر»] بن سفيان الكعبي فقال يا رسول الله هذه قريش قد سمعت بمسيرك فخرجوا معهم العوذ المطافيل قد لبسوا جنود النمور وقد نزلوا بذي طوى يعاهدون الله لا تدخلها عليهم أبدا وهذا خالد بن الوليد في خيلهم قد قدموا الى كراع الغميم. قال فقال رسول الله ﷺ يا ويح قريش قد أكلتهم الحرب ماذا عليهم لو خلوا بيني وبين سائر العرب فان هم أصابونى كان ذلك الّذي أرادوا وان أظهرنى الله عليهم دخلوا في الإسلام وافرين وان لم يفعلوا قاتلوا وبهم قوة فما تظن قريش فو الله لا أزال أجاهد على هذا الّذي بعثني الله به حتى يظهره الله أو تنفرد هذه السالفة ثم قال من رجل يخرج بنا على طريق غير طريقهم التي هم بها. قال ابن إسحاق: فحدثني عبد الله ابن أبى بكر ان رجلا من أسلم قال أنا يا رسول الله فسلك بهم طريقا وعرا أجرل بين شعاب فلما خرجوا منه وقد شق ذلك على المسلمين فأفضوا الى أرض سهلة عند منقطع الوادي قال رسول الله قولوا نستغفر الله ونتوب اليه فقالوا ذلك فقال والله انها للحطّة التي عرضت على بنى إسرائيل فلم يقولوها.'
+    text:
+      fr: 'Az-Zuhrī dit : le Messager d''Allah ﷺ sortit et, quand il fut à ʿUsfān, Bishr [note de l''édition : Ibn Hishām dit : on dit aussi « Busr »] ibn Sufyān al-Kaʿbī le rencontra et dit : « Ô Messager d''Allah, voici que Quraysh a appris ta marche. Ils sont sortis avec les chamelles mères et leurs petits ; ils ont revêtu les peaux de panthères [le texte porte « junūd », lire : julūd] et ils ont fait halte à Dhū Ṭuwā, prenant Allah à témoin que tu n''y entreras jamais malgré eux. Et voici Khālid ibn al-Walīd avec leurs chevaux, qu''ils ont envoyés en avant jusqu''à Kurāʿ al-Ghamīm. »
+
+
+        Le Messager d''Allah ﷺ dit : « Malheureux Quraysh ! La guerre les a dévorés. Que leur en coûterait-il de me laisser avec le reste des Arabes ? Si ceux-ci m''atteignaient, ce serait ce qu''ils ont voulu ; et si Allah me donnait le dessus sur eux, ils entreraient dans l''islam au complet ; et s''ils ne le faisaient pas, ils combattraient alors qu''ils ont de la force. Que croit donc Quraysh ? Par Allah, je ne cesserai de lutter pour ce avec quoi Allah m''a envoyé, jusqu''à ce qu''Allah le fasse triompher ou que ce cou soit tranché. » Puis il dit : « Quel homme nous fera sortir par un autre chemin que le leur, celui où ils sont ? »
+
+
+        Ibn Isḥāq dit : ʿAbd Allāh ibn Abī Bakr m''a rapporté qu''un homme d''Aslam dit : « Moi, ô Messager d''Allah. » Il les mena par un chemin rude et pierreux, entre des ravins. Quand ils en furent sortis, après que cela eut été pénible aux musulmans, et qu''ils débouchèrent sur une terre plane, au bout de la vallée, le Messager d''Allah dit : « Dites : nous demandons pardon à Allah et nous nous repentons à Lui. » Ils le dirent. Il dit : « Par Allah, c''est la parole de décharge qui fut proposée aux Enfants d''Israël, et ils ne la dirent pas. »'
+      en: 'Az-Zuhri said: the Messenger of Allah ﷺ went out, and when he was at ''Usfan, Bishr [note from the edition: Ibn Hisham said: it is also said "Busr"] ibn Sufyan al-Ka''bi met him and said: "O Messenger of Allah, here is Quraysh: they have heard of your march. They have come out with the milch camels and their young; they have put on leopard skins [the text has "junud", read: julud] and have halted at Dhu Tuwa, vowing to Allah that you shall never enter it against their will. And here is Khalid ibn al-Walid with their horses, which they have sent ahead to Kura'' al-Ghamim."
+
+
+        The Messenger of Allah ﷺ said: "Alas for Quraysh! War has devoured them. What would it cost them if they left me to the rest of the Arabs? If those struck me down, that would be what they wanted; and if Allah made me prevail over them, they would enter Islam in full number; and if they did not, they would fight while they have strength. What does Quraysh think? By Allah, I will not cease to strive for that with which Allah has sent me, until Allah makes it prevail or this neck is severed." Then he said: "What man will take us out by a road other than theirs, the one they are on?"
+
+
+        Ibn Ishaq said: ''Abd Allah ibn Abi Bakr told me that a man of Aslam said: "I, O Messenger of Allah." He took them by a rough, stony road among ravines. When they had come out of it, after it had been hard on the Muslims, and they came out onto level ground at the end of the valley, the Messenger of Allah said: "Say: we ask forgiveness of Allah and repent to Him." They said that. He said: "By Allah, it is the word of unburdening that was offered to the Children of Israel, and they did not say it."'
+      id: 'Az-Zuhri berkata: Rasulullah ﷺ keluar, hingga ketika berada di ''Usfan, Bisyr [catatan edisi: Ibnu Hisyam berkata: dikatakan pula "Busr"] bin Sufyan al-Ka''bi menemui beliau dan berkata: "Wahai Rasulullah, inilah Quraisy, mereka telah mendengar perjalananmu. Mereka keluar membawa unta-unta betina beserta anak-anaknya; mereka telah mengenakan kulit macan tutul [teks memuat "junud", baca: julud] dan telah singgah di Dzu Thuwa, berjanji kepada Allah bahwa engkau tidak akan pernah memasukinya terhadap mereka. Dan inilah Khalid bin al-Walid bersama kuda-kuda mereka, yang telah mereka kirim ke depan ke Kura'' al-Ghamim."
+
+
+        Rasulullah ﷺ bersabda: "Malangnya Quraisy! Perang telah memakan mereka. Apa ruginya bagi mereka seandainya mereka membiarkan aku dengan orang-orang Arab lainnya? Jika mereka itu mengalahkanku, itulah yang mereka inginkan; dan jika Allah memenangkanku atas mereka, mereka masuk Islam dalam jumlah penuh; dan jika mereka tidak melakukannya, mereka berperang sementara mereka punya kekuatan. Apa yang disangka Quraisy? Demi Allah, aku akan terus berjuang demi apa yang dengannya Allah mengutusku, hingga Allah memenangkannya atau leher ini terputus." Kemudian beliau bersabda: "Siapa orang yang mau membawa kita keluar melalui jalan selain jalan mereka yang mereka tempati?"
+
+
+        Ibnu Ishaq berkata: ''Abdullah bin Abi Bakr menceritakan kepadaku bahwa seorang dari Aslam berkata: "Aku, wahai Rasulullah." Ia membawa mereka menempuh jalan yang kasar dan berbatu di antara celah-celah gunung. Ketika mereka keluar darinya, setelah hal itu berat bagi kaum muslimin, dan mereka sampai ke tanah datar di ujung lembah, Rasulullah bersabda: "Ucapkanlah: kami memohon ampun kepada Allah dan bertobat kepada-Nya." Mereka pun mengucapkannya. Beliau bersabda: "Demi Allah, itulah kata penghapus dosa yang ditawarkan kepada Bani Israil, namun mereka tidak mengucapkannya."'
+  - kind: text
+    folded: false
+    page: 165
+    quran_refs: []
+    text_ar: قال ابن شهاب فأمر رسول الله ﷺ الناس فقال اسلكوا ذات اليمين بين ظهري الحمض في طريق يخرجه على ثنية المرار مهبط الحديبيّة من أسفل مكة. قال فسلك الجيش ذلك الطريق فلما رأت خيل قريش قترة الجيش قد خالفوا عن طريقهم ركضوا راجعين الى قريش. وخرج رسول الله ﷺ حتى إذا سلك في ثنية المرار بركت ناقته فقال الناس خلأت فقال ما خلأت وما هو لها بخلق ولكن حبسها حابس الفيل عن مكة لا تدعوني قريش اليوم الى خطة يسألونى فيها صلة الرحم الا أعطيتهم إياها. ثم قال للناس انزلوا. قيل له يا رسول الله ما بالوادي ماء ينزل عليه. فأخرج سهما من كنانته فأعطاه رجلا من أصحابه فنزل به في قليب من تلك القلب فغرزه في جوفه فجاش بالرواء حتى ضرب الناس عنه بعطن.
+    text:
+      fr: 'Ibn Shihāb dit : le Messager d''Allah ﷺ donna ses ordres aux gens et dit : « Prenez à droite, au milieu des plantes salées, par un chemin qui débouche sur le col d''al-Murār, la descente d''al-Ḥudaybiya, au bas de La Mecque. » L''armée prit ce chemin. Quand les cavaliers de Quraysh virent la poussière de l''armée, qui s''était écartée de leur chemin, ils retournèrent au galop vers Quraysh.
+
+
+        Le Messager d''Allah ﷺ sortit et, quand il prit par le col d''al-Murār, sa chamelle s''agenouilla. Les gens dirent : « Elle s''est butée ! » Il dit : « Elle ne s''est pas butée, et ce n''est pas dans son caractère ; mais l''a retenue Celui qui retint l''éléphant loin de La Mecque. Quraysh ne m''invitera pas aujourd''hui à une chose où elle me demande de maintenir les liens de parenté, sans que je la lui accorde. »
+
+
+        Puis il dit aux gens : « Faites halte. » On lui dit : « Ô Messager d''Allah, il n''y a pas dans la vallée d''eau près de laquelle faire halte. » Il tira une flèche de son carquois et la donna à l''un de ses compagnons, qui descendit avec elle dans l''un de ces puits et la planta au fond. L''eau jaillit en abondance, au point que les gens, désaltérés, firent coucher leurs chameaux autour.'
+      en: 'Ibn Shihab said: the Messenger of Allah ﷺ gave the people their orders and said: "Take the right, through the midst of the salt-plants, by a road that comes out onto the pass of al-Murar, the descent of al-Hudaybiya, below Mecca." The army took that road. When the horsemen of Quraysh saw the dust of the army, which had turned away from their road, they galloped back to Quraysh.
+
+
+        The Messenger of Allah ﷺ went out, and when he took the pass of al-Murar, his she-camel knelt down. The people said: "She has balked!" He said: "She has not balked, and that is not in her nature; but He who held back the elephant from Mecca has held her back. Quraysh will not call me today to any matter in which they ask me to uphold the ties of kinship but I will grant it to them."
+
+
+        Then he said to the people: "Halt." It was said to him: "O Messenger of Allah, there is no water in the valley by which to halt." He took an arrow from his quiver and gave it to one of his companions, who went down with it into one of those wells and planted it in its bottom. The water surged up abundantly, until the people, having drunk their fill, settled their camels around it.'
+      id: 'Ibnu Syihab berkata: Rasulullah ﷺ memerintahkan orang-orang dan bersabda: "Ambillah arah kanan, di tengah tanaman-tanaman asin, melalui jalan yang keluar ke celah al-Murar, tempat turun ke al-Hudaibiyah, di bawah Makkah." Pasukan pun menempuh jalan itu. Ketika pasukan berkuda Quraisy melihat debu pasukan yang telah menyimpang dari jalan mereka, mereka memacu kembali kepada Quraisy.
+
+
+        Rasulullah ﷺ keluar, dan ketika menempuh celah al-Murar, unta betinanya menderum. Orang-orang berkata: "Ia mogok!" Beliau bersabda: "Ia tidak mogok, dan itu bukan tabiatnya; tetapi ia ditahan oleh Dia yang menahan gajah dari Makkah. Tidaklah Quraisy hari ini mengajakku kepada suatu perkara yang di dalamnya mereka meminta kepadaku menyambung kekerabatan, melainkan aku memberikannya kepada mereka."
+
+
+        Kemudian beliau bersabda kepada orang-orang: "Singgahlah." Dikatakan kepada beliau: "Wahai Rasulullah, di lembah ini tidak ada air untuk tempat singgah." Maka beliau mengeluarkan sebatang anak panah dari tabungnya dan memberikannya kepada salah seorang sahabatnya, yang turun membawanya ke salah satu sumur itu dan menancapkannya di dasarnya. Air pun memancar melimpah, hingga orang-orang yang telah puas minum menderumkan unta-unta mereka di sekitarnya.'
+  - kind: text
+    folded: false
+    page: 165
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: فحدثني بعض أهل العلم عن رجال من أسلم ان الّذي نزل في القليب بسهم رسول الله ﷺ ناجية بن جندب [حاشية: تمامه عند ابن هشام: ناجية بن جندب بن عمير بن يعمر بن دارم بن عمرو بن وائلة بن سهم بن مازن بن سلامان بن أسلم بن أفصى بن أبى حارثة] سائق بدن رسول الله ﷺ. قال ابن إسحاق وقد زعم بعض أهل العلم أن البراء بن عازب كان يقول: أنا الّذي نزلت بسهم رسول الله ﷺ فالله أعلم أي ذلك كان. ثم استدل ابن إسحاق للأول ان جارية من الأنصار جاءت البئر وناجية أسفله يميح فقالت: يا أيها المائح دلوي دونكا / انى رأيت الناس يحمدونكا يثنون خيرا ويمجدونكا فأجابها فقال: قد علمت جارية يمانية / انى أنا المائح واسمى ناجية وطعنة ذات رشاش واهيه / طعنتها عند صدور العادية'
+    text:
+      fr: 'Ibn Isḥāq dit : des gens de science m''ont rapporté, d''hommes d''Aslam, que celui qui descendit dans le puits avec la flèche du Messager d''Allah ﷺ fut Nājiya ibn Jundub [note de l''édition : au complet chez Ibn Hishām : Nājiya ibn Jundub ibn ʿUmayr ibn Yaʿmar ibn Dārim ibn ʿAmr ibn Wāʾila ibn Sahm ibn Māzin ibn Salāmān ibn Aslam ibn Afṣā ibn Abī Ḥāritha], le conducteur des chameaux d''offrande du Messager d''Allah ﷺ. Ibn Isḥāq dit : l''un des gens de science a prétendu qu''al-Barāʾ ibn ʿĀzib disait : « C''est moi qui suis descendu avec la flèche du Messager d''Allah ﷺ. » Et Allah sait mieux lequel des deux ce fut.
+
+
+        Puis Ibn Isḥāq tira argument, en faveur du premier, de ce qu''une jeune fille des Anṣār vint au puits, alors que Nājiya était en bas à remplir les seaux, et dit :
+
+
+        Ô toi qui remplis en bas, voici pour toi mon seau, / j''ai vu les gens te louer ;
+
+
+        ils disent du bien de toi / et te glorifient.
+
+
+        Il lui répondit en disant :
+
+
+        Une jeune fille yéménite sait bien / que c''est moi qui remplis, et mon nom est Nājiya.
+
+
+        Et combien de coups de lance béants, au sang giclant, / ai-je portés à la poitrine des assaillants !'
+      en: 'Ibn Ishaq said: some of the people of knowledge told me, from men of Aslam, that the one who went down into the well with the arrow of the Messenger of Allah ﷺ was Najiya ibn Jundub [note from the edition: in full in Ibn Hisham: Najiya ibn Jundub ibn ''Umayr ibn Ya''mar ibn Darim ibn ''Amr ibn Wa''ila ibn Sahm ibn Mazin ibn Salaman ibn Aslam ibn Afsa ibn Abi Haritha], the driver of the offering camels of the Messenger of Allah ﷺ. Ibn Ishaq said: one of the people of knowledge claimed that al-Bara'' ibn ''Azib used to say: "It is I who went down with the arrow of the Messenger of Allah ﷺ." And Allah knows best which of the two it was.
+
+
+        Then Ibn Ishaq argued for the first from the fact that a girl of the Ansar came to the well while Najiya was at its bottom filling the buckets, and said:
+
+
+        O you who fill the buckets, here is my bucket for you, / I have seen the people praising you;
+
+
+        they speak well of you / and glorify you.
+
+
+        He answered her, saying:
+
+
+        A Yemeni girl knows well / that I am the one who fills, and my name is Najiya.
+
+
+        And many a gaping thrust, spattering blood, / have I dealt at the breasts of the assailants!'
+      id: 'Ibnu Ishaq berkata: sebagian ahli ilmu menceritakan kepadaku, dari orang-orang Aslam, bahwa yang turun ke sumur dengan anak panah Rasulullah ﷺ adalah Najiyah bin Jundub [catatan edisi: lengkapnya pada Ibnu Hisyam: Najiyah bin Jundub bin ''Umair bin Ya''mar bin Darim bin ''Amr bin Wa''ilah bin Sahm bin Mazin bin Salaman bin Aslam bin Afsha bin Abi Haritsah], penggiring unta-unta hadyu Rasulullah ﷺ. Ibnu Ishaq berkata: seorang ahli ilmu menyatakan bahwa al-Bara'' bin ''Azib berkata: "Akulah yang turun dengan anak panah Rasulullah ﷺ." Dan Allah lebih mengetahui mana dari keduanya yang terjadi.
+
+
+        Kemudian Ibnu Ishaq berdalil untuk yang pertama bahwa seorang gadis Anshar datang ke sumur sementara Najiyah di dasarnya sedang mengisi timba, lalu berkata:
+
+
+        Wahai pengisi timba di bawah, inilah timbaku untukmu, / aku melihat orang-orang memujimu;
+
+
+        mereka menyebut kebaikanmu / dan mengagungkanmu.
+
+
+        Ia menjawabnya dengan berkata:
+
+
+        Seorang gadis Yaman telah tahu / bahwa akulah pengisi timba, dan namaku Najiyah.
+
+
+        Dan betapa banyak tikaman menganga yang memercikkan darah / telah kutikamkan ke dada para penyerang!'
+  quiz:
+  - block: 1
+    question:
+      ar: ماذا قال النبي ﷺ لما بركت ناقته؟
+      fr: Que dit le Prophète ﷺ quand sa chamelle s'agenouilla ?
+      en: What did the Prophet ﷺ say when his she-camel knelt?
+      id: Apa sabda Nabi ﷺ ketika unta betinanya menderum?
+    options:
+      ar:
+      - حبسها حابس الفيل
+      - قد تعبت
+      - اضربوها
+      - انحروها
+      fr:
+      - L'a retenue Celui qui retint l'éléphant
+      - Elle est fatiguée
+      - Frappez-la
+      - Sacrifiez-la
+      en:
+      - He who held back the elephant has held her back
+      - She is tired
+      - Strike her
+      - Slaughter her
+      id:
+      - Ia ditahan oleh Dia yang menahan gajah
+      - Ia lelah
+      - Pukullah ia
+      - Sembelihlah ia
+  - block: 1
+    question:
+      ar: بماذا فار الماء في القليب؟
+      fr: Avec quoi l'eau jaillit-elle dans le puits ?
+      en: With what did the water surge up in the well?
+      id: Dengan apa air memancar di sumur itu?
+    options:
+      ar:
+      - سهم من كنانة النبي ﷺ
+      - عصا
+      - رمح
+      - حجر
+      fr:
+      - Une flèche du carquois du Prophète ﷺ
+      - Un bâton
+      - Une lance
+      - Une pierre
+      en:
+      - An arrow from the quiver of the Prophet ﷺ
+      - A staff
+      - A spear
+      - A stone
+      id:
+      - Anak panah dari tabung Nabi ﷺ
+      - Tongkat
+      - Tombak
+      - Batu
+  - block: 0
+    question:
+      ar: ماذا أمر النبي ﷺ الناس أن يقولوا بعد الطريق الوعر؟
+      fr: Que le Prophète ﷺ dit-il aux gens de dire après le chemin rude ?
+      en: What did the Prophet ﷺ tell the people to say after the rough road?
+      id: Apa yang Nabi ﷺ suruh orang-orang ucapkan setelah jalan yang kasar?
+    options:
+      ar:
+      - نستغفر الله ونتوب إليه
+      - الله أكبر
+      - لبيك اللهم
+      - حسبنا الله
+      fr:
+      - Nous demandons pardon à Allah et nous nous repentons à Lui
+      - Allah est le plus grand
+      - Me voici, ô Allah
+      - Allah nous suffit
+      en:
+      - We ask forgiveness of Allah and repent to Him
+      - Allah is the greatest
+      - Here I am, O Allah
+      - Allah suffices us
+      id:
+      - Kami memohon ampun kepada Allah dan bertobat kepada-Nya
+      - Allah Mahabesar
+      - Aku penuhi panggilan-Mu, ya Allah
+      - Cukuplah Allah bagi kami
+- id: hudaybiya.03
+  title:
+    ar: رسل قريش
+    fr: Les émissaires de Quraysh
+    en: The envoys of Quraysh
+    id: Para utusan Quraisy
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 166
+    quran_refs: []
+    text_ar: 'قال الزهري في حديثه: فلما اطمأن رسول الله ﷺ أتاه بديل بن ورقاء في رجال من خزاعة فكلموه وسألوه ما الّذي جاء به؟ فأخبرهم أنه لم يأت يريد حربا وانما جاء زائرا للبيت ومعظما لحرمته. ثم قال لهم نحو ما قال لبشر بن سفيان فرجعوا الى قريش فقالوا: يا معشر قريش انكم تعجلون على محمد، وان محمدا لم يأت لقتال انما جاء زائرا لهذا البيت. فاتهموهم وجبهوهم وقالوا وإن جاء ولا يريد قتالا فو الله لا يدخلها علينا عنوة ولا تحدث بذلك عنا العرب. قال الزهري: وكانت خزاعة عيبة نصح رسول الله ﷺ مسلمها ومشركها لا يخفون عنه شيئا كان بمكة. قال: ثم بعثوا اليه مكرز بن حفص بن الاخيف أخا بنى عامر بن لؤيّ فلما رآه رسول الله ﷺ مقبلا قال هذا رجل غادر فلما انتهى الى رسول الله ﷺ وكلمه قال له رسول الله ﷺ نحوا مما قال لبديل وأصحابه فرجع الى قريش فأخبرهم بما قال له رسول الله ﷺ'
+    text:
+      fr: 'Az-Zuhrī dit dans son récit : quand le Messager d''Allah ﷺ fut installé, Budayl ibn Warqāʾ vint à lui avec des hommes de Khuzāʿa. Ils lui parlèrent et lui demandèrent ce qui l''amenait. Il les informa qu''il n''était pas venu en voulant la guerre, mais seulement pour visiter la Maison et magnifier son caractère sacré. Puis il leur dit à peu près ce qu''il avait dit à Bishr ibn Sufyān. Ils retournèrent à Quraysh et dirent : « Ô assemblée de Quraysh, vous vous hâtez contre Muḥammad. Muḥammad n''est pas venu pour combattre ; il n''est venu que pour visiter cette Maison. » Ils les soupçonnèrent, les reçurent mal et dirent : « Même s''il est venu sans vouloir de combat, par Allah, il n''y entrera jamais de force malgré nous, et les Arabes ne raconteront pas cela de nous. »
+
+
+        Az-Zuhrī dit : les Khuzāʿa étaient les confidents sincères du Messager d''Allah ﷺ, leurs musulmans comme leurs polythéistes ; ils ne lui cachaient rien de ce qui se passait à La Mecque.
+
+
+        Il dit : puis ils lui envoyèrent Mikraz ibn Ḥafṣ ibn al-Akhyaf, frère des Banū ʿĀmir ibn Luʾayy. Quand le Messager d''Allah ﷺ le vit venir, il dit : « Voici un homme traître. » Quand il fut arrivé au Messager d''Allah ﷺ et lui eut parlé, le Messager d''Allah ﷺ lui dit à peu près ce qu''il avait dit à Budayl et à ses compagnons. Il retourna à Quraysh et les informa de ce que lui avait dit le Messager d''Allah ﷺ.'
+      en: 'Az-Zuhri said in his account: when the Messenger of Allah ﷺ was settled, Budayl ibn Warqa'' came to him with men of Khuza''a. They spoke to him and asked him what had brought him. He informed them that he had not come wanting war, but only to visit the House and honor its sanctity. Then he told them something like what he had said to Bishr ibn Sufyan. They went back to Quraysh and said: "O assembly of Quraysh, you are being hasty against Muhammad. Muhammad has not come to fight; he has only come to visit this House." They suspected them and rebuffed them, and said: "Even if he has come not wanting to fight, by Allah, he shall never enter it by force against us, nor shall the Arabs talk of that about us."
+
+
+        Az-Zuhri said: Khuza''a were the sincere confidants of the Messenger of Allah ﷺ, both their Muslims and their polytheists; they hid from him nothing that was in Mecca.
+
+
+        He said: then they sent to him Mikraz ibn Hafs ibn al-Akhyaf, a brother of the Banu ''Amir ibn Lu''ayy. When the Messenger of Allah ﷺ saw him coming, he said: "This is a treacherous man." When he reached the Messenger of Allah ﷺ and spoke to him, the Messenger of Allah ﷺ told him something like what he had told Budayl and his companions. He went back to Quraysh and informed them of what the Messenger of Allah ﷺ had said to him.'
+      id: 'Az-Zuhri berkata dalam kisahnya: ketika Rasulullah ﷺ telah tenang, datanglah kepada beliau Budail bin Warqa'' bersama beberapa orang Khuza''ah. Mereka berbicara kepada beliau dan menanyakan apa yang membawanya datang. Beliau memberitahu mereka bahwa beliau tidak datang untuk menghendaki perang, tetapi hanya datang untuk mengunjungi Baitullah dan mengagungkan kehormatannya. Lalu beliau mengatakan kepada mereka serupa dengan apa yang beliau katakan kepada Bisyr bin Sufyan. Mereka kembali kepada Quraisy dan berkata: "Wahai kaum Quraisy, kalian tergesa-gesa terhadap Muhammad. Muhammad tidak datang untuk berperang; ia hanya datang mengunjungi Rumah ini." Mereka mencurigai dan memperlakukan mereka dengan kasar, dan berkata: "Sekalipun ia datang tanpa menghendaki perang, demi Allah, ia tidak akan pernah memasukinya secara paksa terhadap kita, dan orang Arab tidak akan membicarakan itu tentang kita."
+
+
+        Az-Zuhri berkata: Khuza''ah adalah orang-orang kepercayaan yang tulus bagi Rasulullah ﷺ, baik yang muslim maupun yang musyrik di antara mereka; mereka tidak menyembunyikan dari beliau apa pun yang ada di Makkah.
+
+
+        Ia berkata: kemudian mereka mengutus kepada beliau Mikraz bin Hafsh bin al-Akhyaf, saudara Bani ''Amir bin Lu''ai. Ketika Rasulullah ﷺ melihatnya datang, beliau bersabda: "Ini orang yang khianat." Ketika ia sampai kepada Rasulullah ﷺ dan berbicara kepadanya, Rasulullah ﷺ mengatakan kepadanya serupa dengan apa yang beliau katakan kepada Budail dan kawan-kawannya. Ia pun kembali kepada Quraisy dan memberitahu mereka apa yang dikatakan Rasulullah ﷺ kepadanya.'
+  - kind: text
+    folded: false
+    page: 166
+    quran_refs: []
+    text_ar: 'ثم بعثوا بحليس بن علقمة أو ابن زبان وكان يومئذ سيد الأحابيش وهو أحد بنى الحارث بن عبد مناة بن كنانة فلما رآه رسول الله ﷺ قال: ان هذا من قوم يتألهون فابعثوا الهدى في وجهه حتى يراه. فلما رأى الهدى يسيل عليه من عرض الوادي في قلائده قد أكل أوباره من طول الحبس عن محله رجع الى قريش ولم يصل الى رسول الله ﷺ إعظاما لما رأى فقال لهم ذلك. قال فقالوا له: اجلس فإنما أنت أعرابي لا علم لك. قال ابن إسحاق: فحدثني عبد الله بن أبى بكر أن الحليس غضب عند ذلك وقال يا معشر قريش والله ما على هذا حالفنا كم ولا على هذا عاهدناكم، أيصد عن بيت الله من جاءه معظما له؟ والّذي نفس الحليس بيده لتخلن بين محمد وبين ما جاء له أو لانفرن بالأحابيش نفرة رجل واحد قالوا: مه كف عنا حتى نأخذ لأنفسنا ما نرضى به.'
+    text:
+      fr: 'Puis ils envoyèrent Ḥulays ibn ʿAlqama, ou Ibn Zabbān, qui était alors le seigneur des Aḥābīsh, et l''un des Banū al-Ḥārith ibn ʿAbd Manāt ibn Kināna. Quand le Messager d''Allah ﷺ le vit, il dit : « Celui-ci est de gens qui s''adonnent au culte. Envoyez donc les offrandes au-devant de lui, pour qu''il les voie. » Quand il vit les offrandes couler vers lui depuis le flanc de la vallée avec leurs colliers, ayant mangé leur poil tant elles avaient été longtemps retenues loin du lieu de leur sacrifice, il retourna à Quraysh sans aller jusqu''au Messager d''Allah ﷺ, par respect pour ce qu''il avait vu, et il le leur dit. Ils lui dirent : « Assieds-toi ! Tu n''es qu''un bédouin sans savoir. »
+
+
+        Ibn Isḥāq dit : ʿAbd Allāh ibn Abī Bakr m''a rapporté qu''al-Ḥulays se mit alors en colère et dit : « Ô assemblée de Quraysh, par Allah, ce n''est pas pour cela que nous nous sommes alliés à vous, ni pour cela que nous avons fait un pacte avec vous. Repousse-t-on de la Maison d''Allah celui qui y vient pour la magnifier ? Par Celui qui tient en Sa main l''âme d''al-Ḥulays, ou vous laisserez Muḥammad faire ce pour quoi il est venu, ou je partirai avec les Aḥābīsh comme un seul homme. » Ils dirent : « Allons, laisse-nous, le temps que nous obtenions pour nous-mêmes ce qui nous satisfait. »'
+      en: 'Then they sent Hulays ibn ''Alqama, or Ibn Zabban, who was at that time the lord of the Ahabish, and one of the Banu al-Harith ibn ''Abd Manat ibn Kinana. When the Messenger of Allah ﷺ saw him, he said: "This one is of a people who devote themselves to worship. So send the offerings to meet him, that he may see them." When he saw the offerings streaming toward him from the side of the valley in their garlands, having eaten their own hair from being held back so long from the place of their sacrifice, he went back to Quraysh without reaching the Messenger of Allah ﷺ, out of reverence for what he had seen, and he told them that. They said to him: "Sit down! You are only a bedouin with no knowledge."
+
+
+        Ibn Ishaq said: ''Abd Allah ibn Abi Bakr told me that al-Hulays grew angry at that and said: "O assembly of Quraysh, by Allah, it was not for this that we allied ourselves with you, nor for this that we made a pact with you. Is one who comes to the House of Allah to honor it to be barred from it? By Him in whose hand is the soul of al-Hulays, you will leave Muhammad to what he has come for, or I will go off with the Ahabish as one man." They said: "Hush, leave us alone until we obtain for ourselves what satisfies us."'
+      id: 'Kemudian mereka mengutus Hulais bin ''Alqamah, atau Ibnu Zabban, yang ketika itu adalah pemimpin Ahabisy, dan salah seorang Bani al-Harits bin ''Abd Manat bin Kinanah. Ketika Rasulullah ﷺ melihatnya, beliau bersabda: "Orang ini dari kaum yang tekun beribadah. Maka kirimkanlah hewan-hewan hadyu ke hadapannya agar ia melihatnya." Ketika ia melihat hewan-hewan hadyu mengalir kepadanya dari sisi lembah dengan kalung-kalungnya, telah memakan bulu-bulunya sendiri karena lama tertahan dari tempat penyembelihannya, ia kembali kepada Quraisy dan tidak sampai kepada Rasulullah ﷺ, karena mengagungkan apa yang dilihatnya, lalu ia menyampaikan itu kepada mereka. Mereka berkata kepadanya: "Duduklah! Engkau hanyalah seorang Badui yang tidak punya ilmu."
+
+
+        Ibnu Ishaq berkata: ''Abdullah bin Abi Bakr menceritakan kepadaku bahwa al-Hulais marah karena itu dan berkata: "Wahai kaum Quraisy, demi Allah, bukan untuk ini kami bersekutu dengan kalian, dan bukan untuk ini kami mengikat janji dengan kalian. Apakah orang yang datang untuk mengagungkan Rumah Allah dihalangi darinya? Demi Dia yang jiwa al-Hulais di tangan-Nya, kalian biarkan Muhammad dengan apa yang ia datang untuknya, atau aku akan pergi bersama Ahabisy bagaikan satu orang." Mereka berkata: "Sudahlah, tahanlah dirimu dari kami hingga kami mendapatkan untuk diri kami apa yang kami ridai."'
+  - kind: text
+    folded: false
+    page: 166
+    quran_refs: []
+    text_ar: 'قال الزهري في حديثه: ثم بعثوا الى رسول الله ﷺ عروة بن مسعود الثقفي فقال: يا معشر قريش انى قد رأيت ما يلقى منكم من بعثتموه الى محمد إذ جاءكم من التعنيف وسوء اللفظ وقد عرفتم أنكم والد وانى ولد وكان عروة لسبيعة بنت عبد شمس وقد سمعت بالذي نابكم فجمعت من أطاعنى من قومي ثم جئتكم حتى آسيتكم بنفسي. قالوا: صدقت ما أنت عندنا بمتهم. فخرج حتى أتى رسول الله ﷺ فجلس بين يديه ثم قال يا محمد أجمعت أوشاب الناس ثم جئت بهم الى بيضتك لتفضها بهم انها قريش قد خرجت معها العوذ المطافيل قد لبسوا جلود النمور يعاهدون الله لا تدخلها عليهم عنوة أبدا، وايم الله لكأنّي بهؤلاء قد انكشفوا عنك غدا.'
+    text:
+      fr: 'Az-Zuhrī dit dans son récit : puis ils envoyèrent au Messager d''Allah ﷺ ʿUrwa ibn Masʿūd ath-Thaqafī. Il dit : « Ô assemblée de Quraysh, j''ai vu ce que rencontrent de votre part ceux que vous envoyez à Muḥammad, quand ils vous reviennent : rudesse et mauvaises paroles. Or vous savez que vous êtes un père et que je suis un fils » (ʿUrwa était le fils de Subayʿa bint ʿAbd Shams). « J''ai appris ce qui vous arrivait, j''ai réuni ceux de mon peuple qui m''ont obéi, puis je suis venu à vous pour vous soutenir de ma personne. » Ils dirent : « Tu dis vrai, nous ne te soupçonnons pas. »
+
+
+        Il sortit et, arrivé au Messager d''Allah ﷺ, il s''assit devant lui, puis dit : « Ô Muḥammad, as-tu rassemblé un ramassis de gens, puis es-tu venu avec eux vers ta propre souche pour la briser par eux ? Voici Quraysh : ils sont sortis avec les chamelles mères et leurs petits, ils ont revêtu les peaux de panthères, prenant Allah à témoin que tu n''y entreras jamais de force malgré eux. Par Allah, il me semble voir ceux-ci t''abandonner demain. »'
+      en: 'Az-Zuhri said in his account: then they sent to the Messenger of Allah ﷺ ''Urwa ibn Mas''ud ath-Thaqafi. He said: "O assembly of Quraysh, I have seen what those whom you sent to Muhammad meet with from you when they come back to you: harshness and bad words. You know that you are a father and I am a son" (''Urwa was the son of Subay''a bint ''Abd Shams). "I heard of what had befallen you, so I gathered those of my people who obeyed me, then I came to you to support you with my own person." They said: "You speak the truth; you are not suspect with us."
+
+
+        He went out until he came to the Messenger of Allah ﷺ and sat before him, then said: "O Muhammad, have you gathered a rabble of people and then come with them to your own stock to break it by them? This is Quraysh: they have come out with the milch camels and their young, they have put on leopard skins, vowing to Allah that you shall never enter it by force against them. By Allah, it is as if I see these men deserting you tomorrow."'
+      id: 'Az-Zuhri berkata dalam kisahnya: kemudian mereka mengutus kepada Rasulullah ﷺ ''Urwah bin Mas''ud ats-Tsaqafi. Ia berkata: "Wahai kaum Quraisy, aku telah melihat apa yang dijumpai dari kalian oleh orang-orang yang kalian utus kepada Muhammad ketika mereka kembali kepada kalian: kekasaran dan kata-kata buruk. Kalian tahu bahwa kalian adalah ayah dan aku adalah anak" (''Urwah adalah putra Subai''ah binti ''Abd Syams). "Aku telah mendengar apa yang menimpa kalian, lalu kukumpulkan orang-orang kaumku yang menaatiku, kemudian aku datang kepada kalian untuk membantu kalian dengan diriku." Mereka berkata: "Engkau benar, engkau tidak kami curigai."
+
+
+        Ia keluar hingga sampai kepada Rasulullah ﷺ dan duduk di hadapannya, lalu berkata: "Wahai Muhammad, apakah engkau mengumpulkan orang-orang campuran lalu datang dengan mereka kepada asal-usulmu sendiri untuk memecahkannya dengan mereka? Inilah Quraisy: mereka keluar membawa unta-unta betina beserta anak-anaknya, mereka telah mengenakan kulit macan tutul, berjanji kepada Allah bahwa engkau tidak akan pernah memasukinya secara paksa terhadap mereka. Demi Allah, seakan-akan kulihat orang-orang ini meninggalkanmu besok."'
+  - kind: hadith
+    folded: true
+    page: 166
+    quran_refs: []
+    text_ar: 'قال وأبو بكر الصديق رضي الله عنه خلف رسول الله ﷺ فقال: امصص بظر اللات أنحن ننكشف عنه؟ قال من هذا يا محمد؟ قال هذا ابن أبى قحافة. قال اما والله لولا يد كانت لك عندي لكافأتك بها ولكن هذه بهذه'
+    text:
+      fr: 'Il dit : Abū Bakr aṣ-Ṣiddīq, qu''Allah l''agrée, était derrière le Messager d''Allah ﷺ. Il dit : « Suce le clitoris d''al-Lāt ! Est-ce nous qui l''abandonnerions ? » Il dit : « Qui est-ce, ô Muḥammad ? » Il dit : « C''est le fils d''Abū Quḥāfa. » Il dit : « Par Allah, s''il n''y avait un bienfait que je te dois, je te l''aurais rendu ; mais ceci compense cela. »'
+      en: 'He said: Abu Bakr as-Siddiq, may Allah be pleased with him, was behind the Messenger of Allah ﷺ. He said: "Suck the clitoris of al-Lat! Would we desert him?" He said: "Who is this, O Muhammad?" He said: "This is the son of Abu Quhafa." He said: "By Allah, were it not for a favor I owe you, I would have paid you back for it; but this is for that."'
+      id: 'Ia berkata: Abu Bakr ash-Shiddiq, semoga Allah meridainya, berada di belakang Rasulullah ﷺ. Ia berkata: "Isaplah kelentit al-Lat! Kamikah yang akan meninggalkannya?" Ia berkata: "Siapa ini, wahai Muhammad?" Beliau bersabda: "Ini putra Abu Quhafah." Ia berkata: "Demi Allah, seandainya bukan karena suatu jasamu padaku, tentu aku membalasmu karenanya; tetapi ini untuk itu."'
+  - kind: text
+    folded: false
+    page: 167
+    quran_refs: []
+    text_ar: 'قال: ثم جعل يتناول لحية رسول الله ﷺ وهو يكلمه والمغيرة ابن شعبة واقف على رأس رسول الله ﷺ في الحديد، قال: فجعل يقرع يده إذ يتناول لحية رسول الله ﷺ ويقول اكفف يدك عن وجه رسول الله ﷺ قبل أن لا تصل إليك قال فيقول عروة ويحك ما أفظك وأغلظك. قال: فتبسم رسول الله ﷺ فقال له عروة من هذا يا محمد؟ قال هذا ابن أخيك المغيرة بن شعبة قال أي غدر وهل غسلت سوأتك إلا بالأمس. قال الزهري فكلمه رسول الله ﷺ الله بنحو مما كلم به أصحابه وأخبره أنه لم يأت يريد حربا فقام من عند رسول الله ﷺ وقد رأى ما يصنع به أصحابه لا يتوضأ إلا ابتدروا وضوءه ولا يبصق بصاقا إلا ابتدروه ولا يسقط من شعره شيء إلا أخذوه فرجع الى قريش فقال: يا معشر قريش انى قد جئت كسرى في ملكه وقيصر في ملكه والنجاشي في ملكه وانى والله ما رأيت ملكا في قومه قط مثل محمد في أصحابه ولقد رأيت قوما لا يسلمونه لشيء أبدا فروا رأيكم.'
+    text:
+      fr: 'Il dit : puis il se mit à saisir la barbe du Messager d''Allah ﷺ tout en lui parlant. Al-Mughīra ibn Shuʿba se tenait debout, près de la tête du Messager d''Allah ﷺ, couvert de fer. Il se mit à lui frapper la main chaque fois qu''il saisissait la barbe du Messager d''Allah ﷺ, en disant : « Écarte ta main du visage du Messager d''Allah ﷺ avant qu''elle ne te revienne pas. » ʿUrwa disait : « Malheur à toi ! Que tu es rude et grossier ! » Le Messager d''Allah ﷺ sourit. ʿUrwa lui dit : « Qui est-ce, ô Muḥammad ? » Il dit : « C''est le fils de ton frère, al-Mughīra ibn Shuʿba. » Il dit : « Ô traître ! N''est-ce pas hier seulement que tu as lavé ta honte ? »
+
+
+        Az-Zuhrī dit : le Messager d''Allah ﷺ lui parla à peu près comme il avait parlé à ses compagnons et l''informa qu''il n''était pas venu en voulant la guerre. Il se leva d''auprès du Messager d''Allah ﷺ après avoir vu comment ses compagnons agissaient envers lui : il ne faisait pas ses ablutions sans qu''ils se précipitassent vers l''eau de ses ablutions, il ne crachait pas une salive sans qu''ils se précipitassent vers elle, et il ne tombait rien de ses cheveux sans qu''ils le prissent.
+
+
+        Il retourna à Quraysh et dit : « Ô assemblée de Quraysh, je suis allé chez Chosroès dans son royaume, chez César dans son royaume et chez le Négus dans son royaume. Par Allah, je n''ai jamais vu un roi parmi les siens comme Muḥammad parmi ses compagnons. J''ai vu des gens qui ne le livreront jamais, pour quoi que ce soit. Voyez donc ce que vous en pensez. »'
+      en: 'He said: then he began to take hold of the beard of the Messenger of Allah ﷺ while speaking to him. Al-Mughira ibn Shu''ba was standing by the head of the Messenger of Allah ﷺ, clad in iron. He began to strike his hand whenever he took hold of the beard of the Messenger of Allah ﷺ, saying: "Keep your hand from the face of the Messenger of Allah ﷺ before it does not come back to you." ''Urwa would say: "Woe to you, how rude and coarse you are!" The Messenger of Allah ﷺ smiled. ''Urwa said to him: "Who is this, O Muhammad?" He said: "This is your brother''s son, al-Mughira ibn Shu''ba." He said: "O traitor! Was it not only yesterday that you washed away your disgrace?"
+
+
+        Az-Zuhri said: the Messenger of Allah ﷺ spoke to him much as he had spoken to his companions and informed him that he had not come wanting war. He rose from the Messenger of Allah ﷺ having seen how his companions acted with him: he did not perform ablution but they rushed for the water of his ablution, he did not spit but they rushed for it, and nothing of his hair fell but they took it.
+
+
+        He went back to Quraysh and said: "O assembly of Quraysh, I have been to Chosroes in his kingdom, to Caesar in his kingdom and to the Negus in his kingdom. By Allah, I have never seen a king among his people like Muhammad among his companions. I have seen a people who will never surrender him for anything. So consider your opinion."'
+      id: 'Ia berkata: kemudian ia mulai memegang janggut Rasulullah ﷺ sambil berbicara kepadanya. Al-Mughirah bin Syu''bah berdiri di dekat kepala Rasulullah ﷺ, berpakaian besi. Ia mulai memukul tangannya setiap kali ia memegang janggut Rasulullah ﷺ, sambil berkata: "Tahanlah tanganmu dari wajah Rasulullah ﷺ sebelum tangan itu tidak kembali kepadamu." ''Urwah berkata: "Celaka engkau, betapa kasar dan kerasnya engkau!" Rasulullah ﷺ tersenyum. ''Urwah berkata kepadanya: "Siapa ini, wahai Muhammad?" Beliau bersabda: "Ini putra saudaramu, al-Mughirah bin Syu''bah." Ia berkata: "Wahai pengkhianat! Bukankah baru kemarin engkau mencuci aibmu?"
+
+
+        Az-Zuhri berkata: Rasulullah ﷺ berbicara kepadanya serupa dengan apa yang beliau bicarakan kepada kawan-kawannya dan memberitahunya bahwa beliau tidak datang menghendaki perang. Ia bangkit dari sisi Rasulullah ﷺ setelah melihat apa yang dilakukan para sahabat beliau terhadapnya: beliau tidak berwudu melainkan mereka berebut air wudunya, beliau tidak meludah melainkan mereka berebut kepadanya, dan tidak ada sesuatu pun dari rambutnya yang jatuh melainkan mereka mengambilnya.
+
+
+        Ia kembali kepada Quraisy dan berkata: "Wahai kaum Quraisy, aku telah mendatangi Kisra di kerajaannya, Kaisar di kerajaannya dan Najasyi di kerajaannya. Demi Allah, aku tidak pernah melihat seorang raja di tengah kaumnya seperti Muhammad di tengah para sahabatnya. Aku telah melihat kaum yang tidak akan pernah menyerahkannya demi apa pun. Maka pertimbangkanlah pendapat kalian."'
+  quiz:
+  - block: 1
+    question:
+      ar: لماذا رجع الحليس إلى قريش دون أن يصل إلى النبي ﷺ؟
+      fr: Pourquoi al-Ḥulays retourna-t-il à Quraysh sans aller jusqu'au Prophète ﷺ ?
+      en: Why did al-Hulays go back to Quraysh without reaching the Prophet ﷺ?
+      id: Mengapa al-Hulais kembali kepada Quraisy tanpa sampai kepada Nabi ﷺ?
+    options:
+      ar:
+      - إعظاما لما رأى من الهدي
+      - خوفا من القتال
+      - لأنه ضل الطريق
+      - لأنه مرض
+      fr:
+      - Par respect, après avoir vu les offrandes
+      - Par peur du combat
+      - Parce qu'il s'était perdu
+      - Parce qu'il était tombé malade
+      en:
+      - Out of reverence, having seen the offerings
+      - Out of fear of fighting
+      - Because he lost his way
+      - Because he fell ill
+      id:
+      - Karena mengagungkan hewan hadyu yang dilihatnya
+      - Karena takut berperang
+      - Karena tersesat
+      - Karena jatuh sakit
+  - block: 4
+    question:
+      ar: من كان يضرب يد عروة عن لحية النبي ﷺ؟
+      fr: Qui frappait la main de ʿUrwa, qui saisissait la barbe du Prophète ﷺ ?
+      en: Who struck 'Urwa's hand away from the beard of the Prophet ﷺ?
+      id: Siapa yang memukul tangan 'Urwah dari janggut Nabi ﷺ?
+    options:
+      ar:
+      - المغيرة بن شعبة
+      - عمر بن الخطاب
+      - علي بن أبي طالب
+      - خراش بن أمية
+      fr:
+      - Al-Mughīra ibn Shuʿba
+      - ʿUmar ibn al-Khaṭṭāb
+      - ʿAlī ibn Abī Ṭālib
+      - Khirāsh ibn Umayya
+      en:
+      - Al-Mughira ibn Shu'ba
+      - '''Umar ibn al-Khattab'
+      - '''Ali ibn Abi Talib'
+      - Khirash ibn Umayya
+      id:
+      - Al-Mughirah bin Syu'bah
+      - '''Umar bin al-Khaththab'
+      - '''Ali bin Abi Thalib'
+      - Khirasy bin Umayyah
+  - block: 4
+    question:
+      ar: بمن قارن عروة النبي ﷺ حين رجع إلى قريش؟
+      fr: À qui ʿUrwa compara-t-il le Prophète ﷺ en revenant à Quraysh ?
+      en: With whom did 'Urwa compare the Prophet ﷺ on returning to Quraysh?
+      id: Dengan siapa 'Urwah membandingkan Nabi ﷺ ketika kembali kepada Quraisy?
+    options:
+      ar:
+      - كسرى وقيصر والنجاشي
+      - سادة ثقيف
+      - ملوك اليمن
+      - فرعون وهامان
+      fr:
+      - Chosroès, César et le Négus
+      - Les chefs de Thaqīf
+      - Les rois du Yémen
+      - Pharaon et Hāmān
+      en:
+      - Chosroes, Caesar and the Negus
+      - The chiefs of Thaqif
+      - The kings of Yemen
+      - Pharaoh and Haman
+      id:
+      - Kisra, Kaisar dan Najasyi
+      - Para pemuka Tsaqif
+      - Raja-raja Yaman
+      - Fir'aun dan Haman
+- id: hudaybiya.04
+  title:
+    ar: بيعة الرضوان
+    fr: Le serment sous l'arbre
+    en: The pledge under the tree
+    id: Baiat di bawah pohon
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 167
+    quran_refs: []
+    text_ar: قال ابن إسحاق وحدثني بعض أهل العلم أن رسول الله ﷺ دعا خراش بن أمية الخزاعي فبعثه الى قريش بمكة وحمله على بعير له يقال له الثعلب ليبلغ أشرافهم عنه ما جاء له فعقروا به جمل رسول الله ﷺ وأرادوا قتله فمنعه الأحابيش فخلوا سبيله حتى أتى رسول الله ﷺ. قال ابن إسحاق وحدثني بعض من لا أتهم عن عكرمة عن ابن عباس أن قريشا كانوا بعثوا أربعين رجلا منهم أو خمسين أمروهم أن يطيفوا بعسكر رسول الله ﷺ ليصيبوا لهم من أصحابه أحدا فأخذوا فأتى بهم رسول الله ﷺ فعفا عنهم وخلى سبيلهم وقد كانوا رموا في عسكر رسول الله ﷺ بالحجارة والنبل ثم دعا عمر بن الخطاب ليبعثه الى مكة فيبلغ عنه أشراف قريش ما جاء له فقال يا رسول الله انى أخاف قريشا على نفسي وليس بمكة من بنى عدي أحد يمنعني وقد عرفت قريش عداوتي إياها وغلظتي عليها ولكنى أدلك على رجل أعز بها منى عثمان ابن عفان
+    text:
+      fr: 'Ibn Isḥāq dit : des gens de science m''ont rapporté que le Messager d''Allah ﷺ appela Khirāsh ibn Umayya al-Khuzāʿī et l''envoya à Quraysh, à La Mecque. Il le fit monter sur un chameau à lui, appelé ath-Thaʿlab, pour qu''il fît savoir de sa part à leurs notables ce pour quoi il était venu. Ils tranchèrent les jarrets du chameau du Messager d''Allah ﷺ et voulurent tuer l''homme. Les Aḥābīsh le protégèrent, et ils le laissèrent aller, jusqu''à ce qu''il revînt au Messager d''Allah ﷺ.
+
+
+        Ibn Isḥāq dit, avec sa chaîne, d''Ibn ʿAbbās : Quraysh avait envoyé quarante ou cinquante de ses hommes, avec l''ordre de tourner autour du camp du Messager d''Allah ﷺ, pour s''emparer pour eux de l''un de ses compagnons. Ils furent pris et amenés au Messager d''Allah ﷺ, qui leur pardonna et les laissa aller, alors qu''ils avaient lancé des pierres et des flèches dans le camp du Messager d''Allah ﷺ.
+
+
+        Puis il appela ʿUmar ibn al-Khaṭṭāb pour l''envoyer à La Mecque faire savoir de sa part aux notables de Quraysh ce pour quoi il était venu. Il dit : « Ô Messager d''Allah, je crains Quraysh pour moi-même. Il n''y a à La Mecque aucun des Banū ʿAdī pour me protéger, et Quraysh connaît mon hostilité et ma rudesse envers elle. Mais je t''indique un homme qui y est plus puissant que moi : ʿUthmān ibn ʿAffān. »'
+      en: 'Ibn Ishaq said: some of the people of knowledge told me that the Messenger of Allah ﷺ called Khirash ibn Umayya al-Khuza''i and sent him to Quraysh in Mecca. He mounted him on a camel of his called ath-Tha''lab, to convey to their nobles from him what he had come for. They hamstrung the camel of the Messenger of Allah ﷺ and wanted to kill the man. The Ahabish protected him, and they let him go, until he came to the Messenger of Allah ﷺ.
+
+
+        Ibn Ishaq said, with his chain, from Ibn ''Abbas: Quraysh had sent forty or fifty of their men and ordered them to circle the camp of the Messenger of Allah ﷺ, to seize for them one of his companions. They were taken and brought to the Messenger of Allah ﷺ, who pardoned them and let them go, though they had thrown stones and arrows into the camp of the Messenger of Allah ﷺ.
+
+
+        Then he called ''Umar ibn al-Khattab to send him to Mecca to convey from him to the nobles of Quraysh what he had come for. He said: "O Messenger of Allah, I fear Quraysh for myself. There is no one in Mecca of the Banu ''Adi to protect me, and Quraysh knows my enmity and my harshness toward them. But I will point you to a man who is stronger there than I: ''Uthman ibn ''Affan."'
+      id: 'Ibnu Ishaq berkata: sebagian ahli ilmu menceritakan kepadaku bahwa Rasulullah ﷺ memanggil Khirasy bin Umayyah al-Khuza''i dan mengutusnya kepada Quraisy di Makkah. Beliau menaikkannya ke atas unta miliknya yang bernama ats-Tsa''lab, untuk menyampaikan dari beliau kepada para pemuka mereka tujuan kedatangannya. Mereka memotong urat kaki unta Rasulullah ﷺ dan hendak membunuh orang itu. Ahabisy melindunginya, maka mereka melepaskannya hingga ia datang kepada Rasulullah ﷺ.
+
+
+        Ibnu Ishaq berkata, dengan sanadnya, dari Ibnu ''Abbas: Quraisy telah mengirim empat puluh atau lima puluh orang dari mereka dan memerintahkan mereka mengitari perkemahan Rasulullah ﷺ untuk menangkap seorang dari sahabat beliau. Mereka tertangkap dan dibawa kepada Rasulullah ﷺ, lalu beliau memaafkan mereka dan melepaskan mereka, padahal mereka telah melempari perkemahan Rasulullah ﷺ dengan batu dan anak panah.
+
+
+        Kemudian beliau memanggil ''Umar bin al-Khaththab untuk mengutusnya ke Makkah agar menyampaikan dari beliau kepada para pemuka Quraisy tujuan kedatangannya. Ia berkata: "Wahai Rasulullah, aku khawatir akan Quraisy terhadap diriku. Di Makkah tidak ada seorang pun dari Bani ''Adi yang melindungiku, dan Quraisy telah tahu permusuhanku dan kekerasanku terhadap mereka. Tetapi aku tunjukkan kepadamu orang yang lebih kuat di sana daripadaku: ''Utsman bin ''Affan."'
+  - kind: text
+    folded: false
+    page: 167
+    quran_refs: []
+    text_ar: 'فدعا رسول الله ﷺ عثمان بن عفان فبعثه الى أبى سفيان وأشراف قريش يخبرهم أنه لم يأت لحرب وإنما جاء زائرا لهذا البيت معظما لحرمته فخرج عثمان الى مكة فلقيه أبان بن سعيد بن العاص حين دخل مكة أو قبل أن يدخلها فحمله بين يديه ثم أجاره حتى بلغ رسالة رسول الله ﷺ فانطلق عثمان حتى أتى أبا سفيان وعظماء قريش فبلغهم عن رسول الله ﷺ ما أرسله به فقالوا لعثمان حين بلغ رسالة رسول الله ﷺ إن شئت أن تطوف بالبيت فطف. قال ما كنت لأفعل حتى يطوف به رسول الله ﷺ. واحتبسته قريش عندها فبلغ رسول الله ﷺ والمسلمين أن عثمان قد قتل. قال ابن إسحاق فحدثني عبد الله بن أبى بكر أن رسول الله ﷺ قال حين بلغه أن عثمان قد قتل: لا نبرح حتى نناجز القوم. ودعا رسول الله ﷺ الى البيعة وكانت بيعة الرضوان تحت الشجرة'
+    text:
+      fr: 'Le Messager d''Allah ﷺ appela ʿUthmān ibn ʿAffān et l''envoya à Abū Sufyān et aux notables de Quraysh, pour les informer qu''il n''était pas venu pour une guerre, mais seulement pour visiter cette Maison et magnifier son caractère sacré. ʿUthmān partit pour La Mecque. Abān ibn Saʿīd ibn al-ʿĀṣ le rencontra quand il entra à La Mecque, ou avant qu''il n''y entrât. Il le prit devant lui en selle, puis lui donna sa protection jusqu''à ce qu''il eût transmis le message du Messager d''Allah ﷺ. ʿUthmān alla trouver Abū Sufyān et les grands de Quraysh et leur transmit, de la part du Messager d''Allah ﷺ, ce pour quoi il l''avait envoyé. Quand ʿUthmān eut transmis le message du Messager d''Allah ﷺ, ils lui dirent : « Si tu veux tourner autour de la Maison, tourne. » Il dit : « Je ne le ferai pas avant que le Messager d''Allah ﷺ n''en ait fait le tour. » Quraysh le retint auprès d''elle, et il parvint au Messager d''Allah ﷺ et aux musulmans que ʿUthmān avait été tué.
+
+
+        Ibn Isḥāq dit : ʿAbd Allāh ibn Abī Bakr m''a rapporté que le Messager d''Allah ﷺ dit, quand il lui parvint que ʿUthmān avait été tué : « Nous ne partirons pas avant d''avoir affronté ces gens. » Et le Messager d''Allah ﷺ appela au serment. Ce fut le serment de l''agrément, sous l''arbre.'
+      en: 'The Messenger of Allah ﷺ called ''Uthman ibn ''Affan and sent him to Abu Sufyan and the nobles of Quraysh, to inform them that he had not come for war, but had only come to visit this House and honor its sanctity. ''Uthman went out to Mecca. Aban ibn Sa''id ibn al-''As met him when he entered Mecca, or before he entered it. He carried him in front of him, then gave him protection until he had conveyed the message of the Messenger of Allah ﷺ. ''Uthman went on until he came to Abu Sufyan and the great men of Quraysh and conveyed to them from the Messenger of Allah ﷺ what he had sent him with. They said to ''Uthman when he had conveyed the message of the Messenger of Allah ﷺ: "If you wish to go around the House, go around it." He said: "I would not do so until the Messenger of Allah ﷺ goes around it." Quraysh kept him with them, and it reached the Messenger of Allah ﷺ and the Muslims that ''Uthman had been killed.
+
+
+        Ibn Ishaq said: ''Abd Allah ibn Abi Bakr told me that the Messenger of Allah ﷺ said, when it reached him that ''Uthman had been killed: "We will not leave until we have fought these people." And the Messenger of Allah ﷺ called for the pledge. It was the pledge of good pleasure, under the tree.'
+      id: 'Rasulullah ﷺ memanggil ''Utsman bin ''Affan dan mengutusnya kepada Abu Sufyan dan para pemuka Quraisy, untuk memberitahu mereka bahwa beliau tidak datang untuk perang, tetapi hanya datang untuk mengunjungi Rumah ini dan mengagungkan kehormatannya. ''Utsman berangkat ke Makkah. Aban bin Sa''id bin al-''Ash menemuinya ketika ia masuk Makkah atau sebelum memasukinya. Ia menaikkannya di depannya, lalu memberinya perlindungan hingga ia menyampaikan pesan Rasulullah ﷺ. ''Utsman pergi hingga mendatangi Abu Sufyan dan para pembesar Quraisy dan menyampaikan kepada mereka dari Rasulullah ﷺ apa yang dengannya beliau mengutusnya. Mereka berkata kepada ''Utsman setelah ia menyampaikan pesan Rasulullah ﷺ: "Jika engkau mau thawaf di Baitullah, thawaflah." Ia berkata: "Aku tidak akan melakukannya hingga Rasulullah ﷺ thawaf di sana." Quraisy menahannya di tempat mereka, lalu sampailah kepada Rasulullah ﷺ dan kaum muslimin bahwa ''Utsman telah dibunuh.
+
+
+        Ibnu Ishaq berkata: ''Abdullah bin Abi Bakr menceritakan kepadaku bahwa Rasulullah ﷺ bersabda, ketika sampai kepadanya bahwa ''Utsman telah dibunuh: "Kita tidak akan pergi hingga kita memerangi kaum itu." Dan Rasulullah ﷺ menyeru untuk berbaiat. Itulah Baiat ar-Ridhwan di bawah pohon.'
+  - kind: text
+    folded: false
+    page: 168
+    quran_refs: []
+    text_ar: وكان الناس يقولون بايعهم رسول الله ﷺ على الموت وكان جابر بن عبد الله يقول ان رسول الله ﷺ لم يبايعنا على الموت ولكن بايعنا على أن لا نفر فبايع رسول الله ﷺ الناس ولم يتخلف عنه أحد من المسلمين حضرها إلا الجد بن قيس أخو بنى سلمة وكان جابر بن عبد الله يقول والله لكأنّي انظر اليه لاصقا بأبط ناقته قد ضبأ اليها يستتر من الناس. ثم أتى رسول الله ﷺ أن الّذي ذكر من أمر عثمان باطل. قال ابن هشام وذكر وكيع عن إسماعيل بن أبى خالد عن الشعبي أن أول من بايع رسول الله ﷺ بيعة الرضوان أبو سنان الأسدي. قال ابن هشام وحدثني من أثق به عمن حدثه باسناد له عن ابن أبى مليكة عن ابن عمر أن رسول الله ﷺ بايع لعثمان فضرب بإحدى يديه على الأخرى. وهذا الحديث الّذي ذكره ابن هشام بهذا الاسناد ضعيف لكنه ثابت في الصحيحين.
+    text:
+      fr: 'Les gens disaient : « Le Messager d''Allah ﷺ leur a fait prêter serment pour la mort. » Et Jābir ibn ʿAbd Allāh disait : « Le Messager d''Allah ﷺ ne nous a pas fait prêter serment pour la mort, mais il nous a fait prêter serment de ne pas fuir. » Le Messager d''Allah ﷺ reçut le serment des gens, et aucun des musulmans présents ne s''en abstint, sauf al-Jadd ibn Qays, frère des Banū Salima. Jābir ibn ʿAbd Allāh disait : « Par Allah, il me semble le voir, collé à l''aisselle de sa chamelle, blotti contre elle pour se cacher des gens. » Puis il parvint au Messager d''Allah ﷺ que ce qu''on avait dit de ʿUthmān était faux.
+
+
+        Ibn Hishām dit : Wakīʿ a mentionné, avec sa chaîne, d''ash-Shaʿbī, que le premier à prêter au Messager d''Allah ﷺ le serment de l''agrément fut Abū Sinān al-Asadī. Ibn Hishām dit, avec sa chaîne, d''Ibn ʿUmar : le Messager d''Allah ﷺ prêta serment pour ʿUthmān en frappant l''une de ses mains contre l''autre. Ce ḥadīth, qu''a mentionné Ibn Hishām avec cette chaîne, est faible ; mais il est établi dans les deux Ṣaḥīḥ.'
+      en: 'The people used to say: "The Messenger of Allah ﷺ took their pledge to die." And Jabir ibn ''Abd Allah used to say: "The Messenger of Allah ﷺ did not take our pledge to die, but he took our pledge that we would not flee." The Messenger of Allah ﷺ took the people''s pledge, and none of the Muslims present there held back from it except al-Jadd ibn Qays, a brother of the Banu Salima. Jabir ibn ''Abd Allah used to say: "By Allah, it is as if I see him clinging to the armpit of his she-camel, pressed against her, hiding from the people." Then it came to the Messenger of Allah ﷺ that what had been said about ''Uthman was false.
+
+
+        Ibn Hisham said: Waki'' mentioned, with his chain, from ash-Sha''bi, that the first to give the Messenger of Allah ﷺ the pledge of good pleasure was Abu Sinan al-Asadi. Ibn Hisham said, with his chain, from Ibn ''Umar: the Messenger of Allah ﷺ gave the pledge on behalf of ''Uthman and struck one of his hands upon the other. This hadith, which Ibn Hisham mentioned with this chain, is weak, but it is established in the two Sahihs.'
+      id: 'Orang-orang berkata: "Rasulullah ﷺ membaiat mereka untuk mati." Dan Jabir bin ''Abdullah berkata: "Rasulullah ﷺ tidak membaiat kami untuk mati, tetapi beliau membaiat kami untuk tidak lari." Rasulullah ﷺ membaiat orang-orang, dan tidak seorang pun dari kaum muslimin yang hadir di sana tertinggal darinya, kecuali al-Jadd bin Qais, saudara Bani Salimah. Jabir bin ''Abdullah berkata: "Demi Allah, seakan-akan aku melihatnya menempel pada ketiak unta betinanya, merapat kepadanya, bersembunyi dari orang-orang." Kemudian sampai kepada Rasulullah ﷺ bahwa apa yang disebutkan tentang ''Utsman itu tidak benar.
+
+
+        Ibnu Hisyam berkata: Waki'' menyebutkan, dengan sanadnya, dari asy-Sya''bi, bahwa orang pertama yang memberikan Baiat ar-Ridhwan kepada Rasulullah ﷺ adalah Abu Sinan al-Asadi. Ibnu Hisyam berkata, dengan sanadnya, dari Ibnu ''Umar: Rasulullah ﷺ berbaiat untuk ''Utsman dan menepukkan salah satu tangannya ke tangan yang lain. Hadits yang disebutkan Ibnu Hisyam dengan sanad ini dha''if, tetapi ia tsabit dalam kedua Shahih.'
+  quiz:
+  - block: 0
+    question:
+      ar: من أشار به عمر رسولا إلى مكة؟
+      fr: Qui ʿUmar proposa-t-il comme envoyé à La Mecque ?
+      en: Whom did 'Umar suggest as envoy to Mecca?
+      id: Siapa yang diusulkan 'Umar sebagai utusan ke Makkah?
+    options:
+      ar:
+      - عثمان بن عفان
+      - أبو بكر الصديق
+      - سعد بن أبي وقاص
+      - المغيرة بن شعبة
+      fr:
+      - ʿUthmān ibn ʿAffān
+      - Abū Bakr aṣ-Ṣiddīq
+      - Saʿd ibn Abī Waqqāṣ
+      - Al-Mughīra ibn Shuʿba
+      en:
+      - '''Uthman ibn ''Affan'
+      - Abu Bakr as-Siddiq
+      - Sa'd ibn Abi Waqqas
+      - Al-Mughira ibn Shu'ba
+      id:
+      - '''Utsman bin ''Affan'
+      - Abu Bakr ash-Shiddiq
+      - Sa'd bin Abi Waqqash
+      - Al-Mughirah bin Syu'bah
+  - block: 1
+    question:
+      ar: 'ماذا أجاب عثمان لما قيل له: طف بالبيت؟'
+      fr: Que répondit ʿUthmān quand on lui proposa de tourner autour de la Maison ?
+      en: What did 'Uthman answer when told he could go around the House?
+      id: Apa jawaban 'Utsman ketika dipersilakan thawaf di Baitullah?
+    options:
+      ar:
+      - لا أفعل حتى يطوف به رسول الله ﷺ
+      - طاف سبعا
+      - طلب أن يطوف ليلا
+      - قال إنه مريض
+      fr:
+      - Je ne le ferai pas avant le Messager d'Allah ﷺ
+      - Il en fit sept fois le tour
+      - Il demanda à le faire de nuit
+      - Il dit qu'il était malade
+      en:
+      - I will not do so until the Messenger of Allah ﷺ does
+      - He went around it seven times
+      - He asked to do it at night
+      - He said he was ill
+      id:
+      - Aku tidak akan melakukannya hingga Rasulullah ﷺ thawaf
+      - Ia thawaf tujuh kali
+      - Ia meminta thawaf pada malam hari
+      - Ia berkata bahwa ia sakit
+  - block: 2
+    question:
+      ar: على ماذا كانت البيعة عند جابر؟
+      fr: Sur quoi portait le serment, selon Jābir ?
+      en: What was the pledge upon, according to Jabir?
+      id: Atas apa baiat itu menurut Jabir?
+    options:
+      ar:
+      - على أن لا نفر
+      - على الموت
+      - على الصدقة
+      - على كتمان السر
+      fr:
+      - Ne pas fuir
+      - Mourir
+      - Donner l'aumône
+      - Garder le secret
+      en:
+      - Not to flee
+      - To die
+      - To give charity
+      - To keep the secret
+      id:
+      - Tidak lari
+      - Mati
+      - Bersedekah
+      - Menjaga rahasia
+- id: hudaybiya.05
+  title:
+    ar: كتاب الصلح
+    fr: Le traité avec Suhayl
+    en: The treaty with Suhayl
+    id: Perjanjian dengan Suhail
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 168
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: قال الزهري ثم بعثت قريش سهيل بن عمرو أخا بنى عامر بن لؤيّ الى رسول الله ﷺ وقالوا آت محمدا وصالحه ولا يكن في صلحه إلا أن يرجع عنا عامه هذا فو الله لا تتحدث العرب أنه دخلها عنوة أبدا. فأتاه سهيل بن عمرو فلما رآه رسول الله ﷺ مقبلا قال: قد أراد القوم الصلح حين بعثوا هذا الرجل. فلما انتهى سهل الى رسول الله ﷺ تكلم فأطال الكلام وتراجعا ثم جرى بينهما الصلح فلما التأم الأمر ولم يبق إلا الكتاب وثب عمر فأتى أبا بكر فقال يا أبا بكر أليس برسول الله؟ قال بلى. قال أولسنا بالمسلمين؟ قال بلى قال أو ليسوا بالمشركين؟ قال بلى. قال فعلام نعطي الدنية في ديننا قال ابو بكر يا عمر الزم غرزه فانى اشهد انه رسول الله قال عمر وانا اشهد انه رسول الله. ثم أتى رسول الله ﷺ فقال يا رسول الله ألست برسول الله قال بلى قال أو لسنا بالمسلمين قال بلى قال أو ليسوا بالمشركين قال بلى قال فعلام نعطي الدنية في ديننا قال انا عبد الله ورسوله لن أخالف أمره ولن يضيعني. وكان عمر رضي الله عنه يقول ما زلت أصوم وأتصدق وأصلي وأعتق من الّذي صنعت يومئذ مخافة كلامي الّذي تكلمته يومئذ حتى رجوت أن يكون خيرا.'
+    text:
+      fr: 'Ibn Isḥāq dit : az-Zuhrī dit : puis Quraysh envoya Suhayl ibn ʿAmr, frère des Banū ʿĀmir ibn Luʾayy, au Messager d''Allah ﷺ. Ils dirent : « Va trouver Muḥammad et fais la paix avec lui, et que dans sa paix il n''y ait autre chose que son retour loin de nous cette année. Par Allah, jamais les Arabes ne raconteront qu''il y est entré de force. » Suhayl ibn ʿAmr vint à lui. Quand le Messager d''Allah ﷺ le vit venir, il dit : « Ces gens veulent la paix, puisqu''ils ont envoyé cet homme. » Quand Suhayl [le texte porte « Sahl »] fut arrivé au Messager d''Allah ﷺ, il parla longuement, ils échangèrent leurs propos, puis la paix se conclut entre eux.
+
+
+        Quand l''affaire fut arrangée et qu''il ne restait que l''écrit, ʿUmar bondit et alla trouver Abū Bakr. Il dit : « Ô Abū Bakr, n''est-il pas le Messager d''Allah ? » Il dit : « Si. » Il dit : « Ne sommes-nous pas les musulmans ? » Il dit : « Si. » Il dit : « Ne sont-ils pas les polythéistes ? » Il dit : « Si. » Il dit : « Pourquoi donc accepterions-nous l''abaissement dans notre religion ? » Abū Bakr dit : « Ô ʿUmar, tiens-toi à son étrier, car j''atteste qu''il est le Messager d''Allah. » ʿUmar dit : « Et moi, j''atteste qu''il est le Messager d''Allah. »
+
+
+        Puis il alla trouver le Messager d''Allah ﷺ et dit : « Ô Messager d''Allah, n''es-tu pas le Messager d''Allah ? » Il dit : « Si. » Il dit : « Ne sommes-nous pas les musulmans ? » Il dit : « Si. » Il dit : « Ne sont-ils pas les polythéistes ? » Il dit : « Si. » Il dit : « Pourquoi donc accepterions-nous l''abaissement dans notre religion ? » Il dit : « Je suis le serviteur d''Allah et Son Messager. Je ne désobéirai pas à Son ordre, et Il ne me délaissera pas. »
+
+
+        ʿUmar, qu''Allah l''agrée, disait : « Je n''ai cessé de jeûner, de faire l''aumône, de prier et d''affranchir, à cause de ce que je fis ce jour-là, par crainte des paroles que j''avais dites ce jour-là, jusqu''à espérer que ce soit un bien. »'
+      en: 'Ibn Ishaq said: az-Zuhri said: then Quraysh sent Suhayl ibn ''Amr, a brother of the Banu ''Amir ibn Lu''ayy, to the Messenger of Allah ﷺ. They said: "Go to Muhammad and make peace with him, and let there be nothing in his peace except that he go back from us this year. By Allah, the Arabs shall never say that he entered it by force." Suhayl ibn ''Amr came to him. When the Messenger of Allah ﷺ saw him coming, he said: "The people want peace, since they have sent this man." When Suhayl [the text has "Sahl"] reached the Messenger of Allah ﷺ, he spoke at length, they went back and forth, then peace was made between them.
+
+
+        When the matter was settled and only the writing remained, ''Umar leapt up and went to Abu Bakr. He said: "O Abu Bakr, is he not the Messenger of Allah?" He said: "Yes indeed." He said: "Are we not the Muslims?" He said: "Yes indeed." He said: "Are they not the polytheists?" He said: "Yes indeed." He said: "Then why should we accept lowliness in our religion?" Abu Bakr said: "O ''Umar, hold fast to his stirrup, for I bear witness that he is the Messenger of Allah." ''Umar said: "And I bear witness that he is the Messenger of Allah."
+
+
+        Then he went to the Messenger of Allah ﷺ and said: "O Messenger of Allah, are you not the Messenger of Allah?" He said: "Yes indeed." He said: "Are we not the Muslims?" He said: "Yes indeed." He said: "Are they not the polytheists?" He said: "Yes indeed." He said: "Then why should we accept lowliness in our religion?" He said: "I am the servant of Allah and His Messenger. I will not go against His command, and He will not let me be lost."
+
+
+        ''Umar, may Allah be pleased with him, used to say: "I have not ceased to fast, give charity, pray and free slaves because of what I did that day, for fear of the words I spoke that day, until I hoped that it would be good."'
+      id: 'Ibnu Ishaq berkata: az-Zuhri berkata: kemudian Quraisy mengutus Suhail bin ''Amr, saudara Bani ''Amir bin Lu''ai, kepada Rasulullah ﷺ. Mereka berkata: "Datangilah Muhammad dan berdamailah dengannya, dan janganlah ada dalam perdamaiannya kecuali ia kembali dari kita tahun ini. Demi Allah, orang Arab tidak akan pernah membicarakan bahwa ia memasukinya secara paksa." Suhail bin ''Amr pun mendatangi beliau. Ketika Rasulullah ﷺ melihatnya datang, beliau bersabda: "Kaum itu menghendaki perdamaian, karena mereka mengutus orang ini." Ketika Suhail [teks memuat "Sahl"] sampai kepada Rasulullah ﷺ, ia berbicara panjang, keduanya bertukar pembicaraan, lalu terjadilah perdamaian di antara keduanya.
+
+
+        Ketika urusan telah disepakati dan yang tersisa hanya penulisan, ''Umar melompat dan mendatangi Abu Bakr. Ia berkata: "Wahai Abu Bakr, bukankah beliau Rasulullah?" Ia berkata: "Benar." Ia berkata: "Bukankah kita kaum muslimin?" Ia berkata: "Benar." Ia berkata: "Bukankah mereka orang-orang musyrik?" Ia berkata: "Benar." Ia berkata: "Lalu mengapa kita menerima kehinaan dalam agama kita?" Abu Bakr berkata: "Wahai ''Umar, peganglah sanggurdinya, karena aku bersaksi bahwa beliau Rasulullah." ''Umar berkata: "Dan aku bersaksi bahwa beliau Rasulullah."
+
+
+        Kemudian ia mendatangi Rasulullah ﷺ dan berkata: "Wahai Rasulullah, bukankah engkau Rasulullah?" Beliau bersabda: "Benar." Ia berkata: "Bukankah kita kaum muslimin?" Beliau bersabda: "Benar." Ia berkata: "Bukankah mereka orang-orang musyrik?" Beliau bersabda: "Benar." Ia berkata: "Lalu mengapa kita menerima kehinaan dalam agama kita?" Beliau bersabda: "Aku hamba Allah dan Rasul-Nya. Aku tidak akan menyelisihi perintah-Nya, dan Dia tidak akan menyia-nyiakanku."
+
+
+        ''Umar, semoga Allah meridainya, berkata: "Aku terus berpuasa, bersedekah, shalat dan memerdekakan budak karena apa yang kuperbuat hari itu, karena takut akan perkataan yang kuucapkan hari itu, hingga aku berharap itu menjadi kebaikan."'
+  - kind: text
+    folded: false
+    page: 168
+    quran_refs: []
+    text_ar: 'قال ثم دعا رسول الله ﷺ على بن ابى طالب رضي الله عنه فقال أكتب بسم الله الرحمن الرحيم قال فقال سهيل لا اعرف هذا ولكن اكتب باسمك اللهمّ قال فقال رسول الله ﷺ اكتب باسمك اللهمّ فكتبها ثم قال اكتب هذا ما صالح عليه محمد رسول الله سهيل بن عمرو. قال فقال سهيل: لو شهدت أنك رسول الله لم أقاتلك. ولكن أكتب اسمك واسم أبيك. قال فقال رسول الله ﷺ: اكتب هذا ما صالح عليه محمد بن عبد الله سهيل بن عمرو، اصطلحا على وضع الحرب عن الناس عشر سنين يأمن فيهن الناس ويكف بعضهم عن بعض على انه من أتى محمدا من قريش بغير اذن وليه رده عليهم ومن جاء قريشا ممن مع محمد لم يردوه عليه وإن بيننا عيبة مكفوفة وانه لا إسلال ولا أغلال وانه من أحب أن يدخل في عقد محمد وعهده دخل فيه ومن أحب أن يدخل في عقد قريش وعهدهم دخل فيه. فتواثبت خزاعة فقالوا نحن في عقد محمد وعهده وتواثبت بنو بكر فقالوا: نحن في عقد قريش وعهدهم، وانك ترجع عامك هذا فلا تدخل علينا مكة، وانه إذا كان عام قابل خرجنا عنك فدخلتها بأصحابك فأقمت بها ثلاثا معك سلاح الراكب السيوف في القرب لا تدخلها بغيرها.'
+    text:
+      fr: 'Il dit : puis le Messager d''Allah ﷺ appela ʿAlī ibn Abī Ṭālib, qu''Allah l''agrée, et dit : « Écris : Au nom d''Allah, le Tout Miséricordieux, le Très Miséricordieux. » Suhayl dit : « Je ne connais pas cela ; écris plutôt : En Ton nom, ô Allah. » Le Messager d''Allah ﷺ dit : « Écris : En Ton nom, ô Allah », et il l''écrivit. Puis il dit : « Écris : Voici ce sur quoi Muḥammad, le Messager d''Allah, a fait la paix avec Suhayl ibn ʿAmr. » Suhayl dit : « Si j''attestais que tu es le Messager d''Allah, je ne t''aurais pas combattu. Écris plutôt ton nom et le nom de ton père. »
+
+
+        Le Messager d''Allah ﷺ dit : « Écris : Voici ce sur quoi Muḥammad ibn ʿAbd Allāh a fait la paix avec Suhayl ibn ʿAmr. Ils sont convenus de déposer la guerre entre les gens pendant dix ans, durant lesquels les gens seront en sûreté et s''abstiendront les uns des autres. Quiconque de Quraysh viendra à Muḥammad sans la permission de son tuteur, il le leur rendra ; et quiconque de ceux qui sont avec Muḥammad viendra à Quraysh, ils ne le lui rendront pas. Il y a entre nous un coffre bien fermé ; ni vol ni trahison. Quiconque aime entrer dans le pacte et l''engagement de Muḥammad y entre, et quiconque aime entrer dans le pacte et l''engagement de Quraysh y entre. »
+
+
+        Les Khuzāʿa bondirent et dirent : « Nous sommes dans le pacte et l''engagement de Muḥammad. » Et les Banū Bakr bondirent et dirent : « Nous sommes dans le pacte et l''engagement de Quraysh. » « Tu t''en retournes cette année et tu n''entreras pas à La Mecque malgré nous. L''année prochaine, nous en sortirons devant toi, et tu y entreras avec tes compagnons. Tu y demeureras trois jours, avec l''arme du cavalier : les épées dans les fourreaux ; tu n''y entreras pas avec autre chose. »'
+      en: 'He said: then the Messenger of Allah ﷺ called ''Ali ibn Abi Talib, may Allah be pleased with him, and said: "Write: In the name of Allah, the Most Merciful, the Ever Merciful." Suhayl said: "I do not know this; write rather: In Your name, O Allah." The Messenger of Allah ﷺ said: "Write: In Your name, O Allah", and he wrote it. Then he said: "Write: This is what Muhammad, the Messenger of Allah, has made peace upon with Suhayl ibn ''Amr." Suhayl said: "If I bore witness that you are the Messenger of Allah, I would not have fought you. Write rather your name and your father''s name."
+
+
+        The Messenger of Allah ﷺ said: "Write: This is what Muhammad ibn ''Abd Allah has made peace upon with Suhayl ibn ''Amr. They have agreed to lay down war among the people for ten years, in which people shall be safe and hold back from one another. Whoever of Quraysh comes to Muhammad without the permission of his guardian, he shall return him to them; and whoever of those with Muhammad comes to Quraysh, they shall not return him to him. There is between us a well-fastened chest; there shall be neither theft nor treachery. Whoever likes to enter into the pact and covenant of Muhammad may enter into it, and whoever likes to enter into the pact and covenant of Quraysh may enter into it."
+
+
+        Khuza''a leapt up and said: "We are in the pact and covenant of Muhammad." And the Banu Bakr leapt up and said: "We are in the pact and covenant of Quraysh." "You shall go back this year of yours and not enter Mecca against us. When it is next year, we will go out from it before you, and you will enter it with your companions. You will stay in it three days, with you the weapon of the rider: the swords in their scabbards; you shall not enter it with anything else."'
+      id: 'Ia berkata: kemudian Rasulullah ﷺ memanggil ''Ali bin Abi Thalib, semoga Allah meridainya, dan bersabda: "Tulislah: Dengan nama Allah, Yang Maha Pengasih, Maha Penyayang." Suhail berkata: "Aku tidak mengenal ini; tulislah: Dengan nama-Mu, ya Allah." Rasulullah ﷺ bersabda: "Tulislah: Dengan nama-Mu, ya Allah", lalu ia menulisnya. Kemudian beliau bersabda: "Tulislah: Inilah perdamaian yang dibuat Muhammad, Rasulullah, dengan Suhail bin ''Amr." Suhail berkata: "Seandainya aku bersaksi bahwa engkau Rasulullah, aku tidak akan memerangimu. Tulislah namamu dan nama ayahmu."
+
+
+        Rasulullah ﷺ bersabda: "Tulislah: Inilah perdamaian yang dibuat Muhammad bin ''Abdullah dengan Suhail bin ''Amr. Keduanya bersepakat meletakkan perang dari orang-orang selama sepuluh tahun, yang di dalamnya orang-orang aman dan saling menahan diri satu sama lain. Siapa dari Quraisy yang datang kepada Muhammad tanpa izin walinya, ia mengembalikannya kepada mereka; dan siapa dari yang bersama Muhammad datang kepada Quraisy, mereka tidak mengembalikannya kepadanya. Di antara kita ada peti yang tertutup rapat; tidak ada pencurian dan tidak ada pengkhianatan. Siapa yang suka masuk ke dalam ikatan dan perjanjian Muhammad, ia boleh masuk ke dalamnya, dan siapa yang suka masuk ke dalam ikatan dan perjanjian Quraisy, ia boleh masuk ke dalamnya."
+
+
+        Khuza''ah melompat dan berkata: "Kami dalam ikatan dan perjanjian Muhammad." Dan Bani Bakr melompat dan berkata: "Kami dalam ikatan dan perjanjian Quraisy." "Engkau kembali tahunmu ini dan tidak memasuki Makkah terhadap kami. Jika tiba tahun depan, kami keluar darinya untukmu, lalu engkau memasukinya bersama para sahabatmu. Engkau tinggal di sana tiga hari dengan senjata penunggang: pedang-pedang di dalam sarungnya; engkau tidak memasukinya dengan selain itu."'
+  quiz:
+  - block: 1
+    question:
+      ar: كم سنة وضعت الحرب في الصلح؟
+      fr: Pour combien d'années la guerre fut-elle déposée ?
+      en: For how many years was war laid down?
+      id: Berapa tahun perang diletakkan dalam perdamaian itu?
+    options:
+      ar:
+      - عشر سنين
+      - سنتين
+      - خمس سنين
+      - مائة سنة
+      fr:
+      - Dix ans
+      - Deux ans
+      - Cinq ans
+      - Cent ans
+      en:
+      - Ten years
+      - Two years
+      - Five years
+      - A hundred years
+      id:
+      - Sepuluh tahun
+      - Dua tahun
+      - Lima tahun
+      - Seratus tahun
+  - block: 1
+    question:
+      ar: ماذا طلب سهيل أن يكتب بدل «محمد رسول الله»؟
+      fr: Que demanda Suhayl d'écrire au lieu de « Muḥammad, le Messager d'Allah » ?
+      en: What did Suhayl ask to be written instead of "Muhammad, the Messenger of Allah"?
+      id: Apa yang diminta Suhail untuk ditulis sebagai ganti "Muhammad, Rasulullah"?
+    options:
+      ar:
+      - اسمه واسم أبيه
+      - لقبه
+      - اسم قبيلته
+      - لا شيء
+      fr:
+      - Son nom et le nom de son père
+      - Son surnom
+      - Le nom de sa tribu
+      - Rien
+      en:
+      - His name and his father's name
+      - His nickname
+      - The name of his tribe
+      - Nothing
+      id:
+      - Namanya dan nama ayahnya
+      - Julukannya
+      - Nama kabilahnya
+      - Tidak ada
+  - block: 1
+    question:
+      ar: من دخل في عقد النبي ﷺ؟
+      fr: Qui entra dans le pacte du Prophète ﷺ ?
+      en: Who entered the pact of the Prophet ﷺ?
+      id: Siapa yang masuk dalam ikatan Nabi ﷺ?
+    options:
+      ar:
+      - خزاعة
+      - بنو بكر
+      - ثقيف
+      - غطفان
+      fr:
+      - Khuzāʿa
+      - Les Banū Bakr
+      - Thaqīf
+      - Ghaṭafān
+      en:
+      - Khuza'a
+      - The Banu Bakr
+      - Thaqif
+      - Ghatafan
+      id:
+      - Khuza'ah
+      - Bani Bakr
+      - Tsaqif
+      - Ghathafan
+- id: hudaybiya.06
+  title:
+    ar: أبو جندل ونحر الهدي
+    fr: Abū Jandal, puis les offrandes
+    en: Abu Jandal, then the offerings
+    id: Abu Jandal, lalu penyembelihan hadyu
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 169
+    quran_refs: []
+    text_ar: 'قال: فبينا رسول الله ﷺ يكتب الكتاب هو وسهيل بن عمرو إذ جاء أبو جندل بن سهيل بن عمرو يوسف في الحديد قد انفلت الى رسول الله ﷺ، وقد كان أصحاب رسول الله ﷺ قد خرجوا وهم لا يشكّون في الفتح لرؤيا رآها رسول الله ﷺ، فلما رأوا ما رأوا من الصلح والرجوع وما تحمل عليه رسول الله ﷺ في نفسه دخل على الناس من ذلك أمر عظيم حتى كادوا يهلكون، فلما رأى سهيل أبا جندل قام اليه فضرب وجهه وأخذ بتلبيبه وقال: يا محمد قد لجت القضية بيني وبينك قبل أن يأتيك هذا. قال: صدقت فجعل ينتره بتلبيبه ويجرّه يعنى يردّه الى قريش، وجعل أبو جندل يصرخ بأعلى صوته: يا معشر المسلمين أردّ الى المشركين يفتنوننى في ديني! فزاد ذلك الناس الى ما بهم. فقال رسول الله ﷺ «يا أبا جندل اصبروا احتسب، فان الله جاعل لك ولمن معك من المستضعفين فرجا ومخرجا. انّا قد عقدنا بيننا وبين القوم صلحا وأعطيناهم على ذلك وأعطونا عهد الله، وانّا لا نغدر بهم» قال: فوثب عمر ابن الخطاب مع أبى جندل يمشى الى جنبه ويقول: اصبر أبا جندل، فإنما هم المشركون وانما دم أحدهم دم كلب. قال: ويدنى قائم السيف منه. قال: يقول عمر: رجوت أن يأخذ السيف فيضرب أباه. قال: فضنّ الرجل بأبيه ونفذت القضية.'
+    text:
+      fr: 'Il dit : tandis que le Messager d''Allah ﷺ écrivait l''écrit avec Suhayl ibn ʿAmr, voilà qu''Abū Jandal, le fils de Suhayl ibn ʿAmr, arriva en traînant les pieds [le texte porte « yūsuf », lire : yarsufu] dans les fers ; il s''était échappé vers le Messager d''Allah ﷺ. Les compagnons du Messager d''Allah ﷺ étaient sortis sans douter de la conquête, à cause d''un songe qu''avait vu le Messager d''Allah ﷺ. Quand ils virent ce qu''ils virent de la paix, du retour et de ce que le Messager d''Allah ﷺ prenait sur lui-même, il entra de cela dans les gens une chose immense, au point qu''ils faillirent périr.
+
+
+        Quand Suhayl vit Abū Jandal, il se leva vers lui, le frappa au visage, le saisit par le col et dit : « Ô Muḥammad, l''affaire a été conclue entre toi et moi avant que celui-ci ne te vînt. » Il dit : « Tu dis vrai. » Il se mit à le tirer brutalement par le col et à le traîner, pour le ramener à Quraysh. Abū Jandal se mit à crier de toute sa voix : « Ô assemblée des musulmans, serai-je rendu aux polythéistes, qui m''éprouveront dans ma religion ? » Cela ajouta à ce que les gens avaient en eux.
+
+
+        Le Messager d''Allah ﷺ dit : « Ô Abū Jandal, patiente et attends ta récompense, car Allah te donnera, à toi et aux opprimés qui sont avec toi, un soulagement et une issue. Nous avons conclu une paix entre nous et ces gens, nous leur avons donné sur cela, et ils nous ont donné, l''engagement d''Allah, et nous ne les trahirons pas. »
+
+
+        Il dit : ʿUmar ibn al-Khaṭṭāb bondit avec Abū Jandal, marchant à son côté et disant : « Patiente, Abū Jandal ! Ce ne sont que des polythéistes, et le sang de l''un d''eux n''est que le sang d''un chien. » Il dit : et il approchait de lui la poignée de l''épée. ʿUmar disait : « J''espérais qu''il prendrait l''épée et en frapperait son père. » Il dit : l''homme épargna son père, et l''affaire fut exécutée.'
+      en: 'He said: while the Messenger of Allah ﷺ was writing the document with Suhayl ibn ''Amr, there came Abu Jandal, the son of Suhayl ibn ''Amr, shuffling [the text has "yusuf", read: yarsufu] in irons; he had escaped to the Messenger of Allah ﷺ. The companions of the Messenger of Allah ﷺ had gone out with no doubt of the conquest, because of a dream that the Messenger of Allah ﷺ had seen. When they saw what they saw of the peace, the going back and what the Messenger of Allah ﷺ was bearing within himself, there entered the people from that something tremendous, until they almost perished.
+
+
+        When Suhayl saw Abu Jandal, he got up to him, struck his face, seized him by the collar and said: "O Muhammad, the matter was concluded between me and you before this one came to you." He said: "You speak the truth." He began to pull him roughly by the collar and drag him, to return him to Quraysh. Abu Jandal began to cry at the top of his voice: "O assembly of Muslims, am I to be returned to the polytheists, who will try me in my religion?" That added to what the people had in them.
+
+
+        The Messenger of Allah ﷺ said: "O Abu Jandal, be patient and seek your reward, for Allah will make for you, and for the oppressed who are with you, relief and a way out. We have made a peace between us and these people, and we have given them upon that, and they have given us, the covenant of Allah, and we will not betray them."
+
+
+        He said: ''Umar ibn al-Khattab leapt up with Abu Jandal, walking by his side and saying: "Be patient, Abu Jandal! They are only polytheists, and the blood of one of them is only the blood of a dog." He said: and he was bringing the hilt of the sword near him. ''Umar would say: "I hoped that he would take the sword and strike his father with it." He said: the man spared his father, and the matter was carried through.'
+      id: 'Ia berkata: ketika Rasulullah ﷺ sedang menulis dokumen itu bersama Suhail bin ''Amr, tiba-tiba datanglah Abu Jandal, putra Suhail bin ''Amr, tertatih-tatih [teks memuat "yusuf", baca: yarsufu] dalam belenggu besi; ia telah meloloskan diri kepada Rasulullah ﷺ. Para sahabat Rasulullah ﷺ telah keluar tanpa meragukan kemenangan, karena mimpi yang dilihat Rasulullah ﷺ. Ketika mereka melihat apa yang mereka lihat berupa perdamaian, kepulangan dan apa yang ditanggung Rasulullah ﷺ dalam dirinya, masuklah ke dalam diri orang-orang dari hal itu suatu perkara besar, hingga hampir saja mereka binasa.
+
+
+        Ketika Suhail melihat Abu Jandal, ia bangkit kepadanya, memukul wajahnya, memegang kerahnya dan berkata: "Wahai Muhammad, perkara telah selesai antara aku dan engkau sebelum orang ini datang kepadamu." Beliau bersabda: "Engkau benar." Ia mulai menariknya dengan kasar pada kerahnya dan menyeretnya, untuk mengembalikannya kepada Quraisy. Abu Jandal mulai berteriak sekeras-kerasnya: "Wahai kaum muslimin, apakah aku dikembalikan kepada orang-orang musyrik yang akan mengujiku dalam agamaku?" Hal itu menambah apa yang ada pada orang-orang.
+
+
+        Rasulullah ﷺ bersabda: "Wahai Abu Jandal, bersabarlah dan harapkanlah pahala, karena Allah akan menjadikan bagimu dan bagi orang-orang tertindas yang bersamamu kelapangan dan jalan keluar. Kami telah mengikat perdamaian antara kami dan kaum itu, dan kami telah memberi mereka atas hal itu, dan mereka memberi kami, janji Allah, dan kami tidak akan mengkhianati mereka."
+
+
+        Ia berkata: ''Umar bin al-Khaththab melompat bersama Abu Jandal, berjalan di sampingnya dan berkata: "Bersabarlah, Abu Jandal! Mereka hanyalah orang-orang musyrik, dan darah seorang dari mereka hanyalah darah anjing." Ia berkata: dan ia mendekatkan gagang pedang kepadanya. ''Umar berkata: "Aku berharap ia mengambil pedang itu lalu memukul ayahnya." Ia berkata: orang itu merasa sayang kepada ayahnya, dan perkara itu pun terlaksana.'
+  - kind: text
+    folded: false
+    page: 169
+    quran_refs: []
+    text_ar: 'فلما فرغ رسول الله ﷺ من الكتاب أشهد على الصلح رجالا من المسلمين ورجالا من المشركين أبو بكر الصديق وعمر بن الخطاب وعبد الرحمن بن عوف وعبد الله بن سهيل بن عمرو وسعد بن أبى وقاص ومحمود بن مسلمة ومكرز بن حفص وهو يومئذ مشرك وعلى بن أبى طالب، وكتب وكان هو كاتب الصحيفة وكان رسول الله ﷺ مضطربا في الحل [حاشية: اى ضاربا خيامه خارج منطقة الحرم] وكان يصلى في الحرم، فلما فرغ من الصلح قام الى هديه فنحره، ثم جلس فحلق رأسه، وكان الّذي حلقه في ذلك اليوم خراش بن أمية بن الفضل الخزاعي، فلما رأى الناس أن رسول الله ﷺ قد نحر وحلق تواثبوا ينحرون ويحلقون. قال ابن إسحاق: وحدّثنى عبد الله بن أبى نجيح عن مجاهد عن ابن عباس قال: حلق رجال يوم الحديبيّة وقصّر آخرون، فقال رسول الله ﷺ «يرحم الله المحلقين» قالوا: والمقصرين يا رسول الله؟ قال: «يرحم الله المحلّقين» قالوا: والمقصّرين يا رسول الله؟ قال: يرحم الله المحلقين» قالوا والمقصرين يا رسول الله! قال «والمقصرين» قالوا: يا رسول الله فلم ظاهرت الترحيم للمحلقين دون المقصرين؟ قال: لم يشكوا. وقال عبد الله بن أبى نحيح: حدّثنى مجاهد عن ابن عباس أن رسول الله ﷺ أهدى عام الحديبيّة في هداياه جملا لأبي جهل في رأسه برة من فضة ليغيظ بذلك المشركين'
+    text:
+      fr: 'Quand le Messager d''Allah ﷺ eut fini l''écrit, il prit à témoin de la paix des hommes des musulmans et des hommes des polythéistes : Abū Bakr aṣ-Ṣiddīq, ʿUmar ibn al-Khaṭṭāb, ʿAbd ar-Raḥmān ibn ʿAwf, ʿAbd Allāh ibn Suhayl ibn ʿAmr, Saʿd ibn Abī Waqqāṣ, Maḥmūd ibn Maslama, Mikraz ibn Ḥafṣ, qui était alors polythéiste, et ʿAlī ibn Abī Ṭālib, qui l''écrivit : c''était lui le scribe du feuillet.
+
+
+        Le Messager d''Allah ﷺ campait hors du territoire sacré [note de l''édition : c''est-à-dire que ses tentes étaient dressées hors de la zone sacrée], et il priait dans le territoire sacré. Quand il eut fini avec la paix, il se leva vers ses offrandes et les sacrifia, puis il s''assit et se rasa la tête. Celui qui le rasa ce jour-là fut Khirāsh ibn Umayya ibn al-Faḍl al-Khuzāʿī. Quand les gens virent que le Messager d''Allah ﷺ avait sacrifié et s''était rasé, ils bondirent pour sacrifier et se raser.
+
+
+        Ibn Isḥāq dit : ʿAbd Allāh ibn Abī Najīḥ m''a rapporté, de Mujāhid, d''Ibn ʿAbbās : des hommes se rasèrent le jour d''al-Ḥudaybiya, et d''autres se coupèrent les cheveux. Le Messager d''Allah ﷺ dit : « Qu''Allah fasse miséricorde à ceux qui se rasent. » Ils dirent : « Et à ceux qui les coupent, ô Messager d''Allah ? » Il dit : « Qu''Allah fasse miséricorde à ceux qui se rasent. » Ils dirent : « Et à ceux qui les coupent, ô Messager d''Allah ? » Il dit : « Qu''Allah fasse miséricorde à ceux qui se rasent. » Ils dirent : « Et à ceux qui les coupent, ô Messager d''Allah ? » Il dit : « Et à ceux qui les coupent. » Ils dirent : « Ô Messager d''Allah, pourquoi as-tu insisté sur la miséricorde pour ceux qui se rasent, et non pour ceux qui les coupent ? » Il dit : « Ils n''ont pas douté. »
+
+
+        ʿAbd Allāh ibn Abī Najīḥ dit : Mujāhid m''a rapporté, d''Ibn ʿAbbās, que le Messager d''Allah ﷺ mena en offrande, l''année d''al-Ḥudaybiya, parmi ses bêtes, un chameau d''Abū Jahl, qui avait à la tête un anneau d''argent, pour irriter par là les polythéistes.'
+      en: 'When the Messenger of Allah ﷺ had finished the document, he called as witnesses to the peace men of the Muslims and men of the polytheists: Abu Bakr as-Siddiq, ''Umar ibn al-Khattab, ''Abd ar-Rahman ibn ''Awf, ''Abd Allah ibn Suhayl ibn ''Amr, Sa''d ibn Abi Waqqas, Mahmud ibn Maslama, Mikraz ibn Hafs, who was at that time a polytheist, and ''Ali ibn Abi Talib, who wrote it: he was the scribe of the sheet.
+
+
+        The Messenger of Allah ﷺ was encamped outside the sacred territory [note from the edition: that is, pitching his tents outside the area of the sanctuary], and he used to pray inside the sacred territory. When he had finished with the peace, he got up to his offerings and slaughtered them, then he sat down and shaved his head. The one who shaved him that day was Khirash ibn Umayya ibn al-Fadl al-Khuza''i. When the people saw that the Messenger of Allah ﷺ had slaughtered and shaved, they leapt up to slaughter and shave.
+
+
+        Ibn Ishaq said: ''Abd Allah ibn Abi Najih told me, from Mujahid, from Ibn ''Abbas: some men shaved on the day of al-Hudaybiya and others cut their hair short. The Messenger of Allah ﷺ said: "May Allah have mercy on those who shave." They said: "And those who cut short, O Messenger of Allah?" He said: "May Allah have mercy on those who shave." They said: "And those who cut short, O Messenger of Allah?" He said: "May Allah have mercy on those who shave." They said: "And those who cut short, O Messenger of Allah?" He said: "And those who cut short." They said: "O Messenger of Allah, why did you stress mercy for those who shave and not for those who cut short?" He said: "They did not doubt."
+
+
+        ''Abd Allah ibn Abi Najih said: Mujahid told me, from Ibn ''Abbas, that the Messenger of Allah ﷺ brought as an offering, in the year of al-Hudaybiya, among his offering animals, a camel of Abu Jahl''s with a silver ring on its head, to enrage the polytheists by that.'
+      id: 'Setelah Rasulullah ﷺ selesai dari dokumen itu, beliau menjadikan sebagai saksi atas perdamaian beberapa orang dari kaum muslimin dan beberapa orang dari kaum musyrik: Abu Bakr ash-Shiddiq, ''Umar bin al-Khaththab, ''Abdurrahman bin ''Auf, ''Abdullah bin Suhail bin ''Amr, Sa''d bin Abi Waqqash, Mahmud bin Maslamah, Mikraz bin Hafsh, yang ketika itu musyrik, dan ''Ali bin Abi Thalib, yang menulisnya: dialah penulis lembaran itu.
+
+
+        Rasulullah ﷺ berkemah di luar tanah haram [catatan edisi: yaitu mendirikan kemah-kemahnya di luar kawasan haram], dan beliau shalat di dalam tanah haram. Setelah selesai dari perdamaian, beliau bangkit menuju hewan hadyunya dan menyembelihnya, kemudian duduk dan mencukur kepalanya. Yang mencukurnya pada hari itu adalah Khirasy bin Umayyah bin al-Fadhl al-Khuza''i. Ketika orang-orang melihat bahwa Rasulullah ﷺ telah menyembelih dan bercukur, mereka melompat untuk menyembelih dan bercukur.
+
+
+        Ibnu Ishaq berkata: ''Abdullah bin Abi Najih menceritakan kepadaku, dari Mujahid, dari Ibnu ''Abbas: beberapa orang mencukur habis rambut mereka pada hari al-Hudaibiyah dan yang lain memendekkannya. Rasulullah ﷺ bersabda: "Semoga Allah merahmati orang-orang yang mencukur habis." Mereka berkata: "Dan yang memendekkan, wahai Rasulullah?" Beliau bersabda: "Semoga Allah merahmati orang-orang yang mencukur habis." Mereka berkata: "Dan yang memendekkan, wahai Rasulullah?" Beliau bersabda: "Semoga Allah merahmati orang-orang yang mencukur habis." Mereka berkata: "Dan yang memendekkan, wahai Rasulullah?" Beliau bersabda: "Dan yang memendekkan." Mereka berkata: "Wahai Rasulullah, mengapa engkau menekankan rahmat bagi yang mencukur habis dan bukan bagi yang memendekkan?" Beliau bersabda: "Mereka tidak ragu."
+
+
+        ''Abdullah bin Abi Najih berkata: Mujahid menceritakan kepadaku, dari Ibnu ''Abbas, bahwa Rasulullah ﷺ membawa sebagai hadyu, pada tahun al-Hudaibiyah, di antara hewan-hewan hadyunya, seekor unta milik Abu Jahl yang di kepalanya ada cincin dari perak, untuk membuat jengkel orang-orang musyrik dengan itu.'
+  - kind: hadith
+    folded: true
+    page: 170
+    quran_refs: []
+    text_ar: هذا سياق محمد بن إسحاق رحمه الله لهذه القصة، وفي سياق البخاري كما سيأتي مخالفة في بعض الأماكن لهذا السياق كما ستراها ان شاء الله وبه الثقة. ولنوردها بتمامها ونذكر في الأحاديث الصحاح والحسان ما فيه ...... ان شاء الله تعالى وعليه التكلان وهو المستعان
+    text:
+      fr: Ceci est la façon dont Muḥammad ibn Isḥāq, qu'Allah lui fasse miséricorde, expose cette histoire. Dans l'exposé d'al-Bukhārī, comme il viendra, il y a en quelques endroits des divergences avec celui-ci, comme tu les verras, si Allah le veut, et c'est en Lui qu'est la confiance. Rapportons-le tout entier, et mentionnons, dans les ḥadīths authentiques et bons, ce qu'il y a… [lacune dans l'édition], si Allah le Très-Haut le veut. C'est sur Lui qu'on s'appuie, et c'est Lui dont on demande l'aide.
+      en: This is how Muhammad ibn Ishaq, may Allah have mercy on him, sets out this story. In al-Bukhari's telling, as will come, there is in some places divergence from this one, as you will see, if Allah wills, and in Him is the trust. Let us give it in full, and mention, in the sound and good hadiths, what is in it... [gap in the edition], if Allah Most High wills. Upon Him is the reliance, and He is the one whose help is sought.
+      id: Inilah penuturan Muhammad bin Ishaq, semoga Allah merahmatinya, tentang kisah ini. Dalam penuturan al-Bukhari, sebagaimana akan datang, terdapat perbedaan di beberapa tempat dengan penuturan ini, sebagaimana akan engkau lihat, insya Allah, dan kepada-Nya kepercayaan. Hendaklah kita membawakannya secara lengkap dan menyebutkan dalam hadits-hadits shahih dan hasan apa yang ada padanya... [bagian kosong dalam edisi], jika Allah Ta'ala menghendaki. Kepada-Nya bersandar, dan Dialah yang dimohon pertolongan-Nya.
+  quiz:
+  - block: 0
+    question:
+      ar: من هو أبو جندل؟
+      fr: Qui était Abū Jandal ?
+      en: Who was Abu Jandal?
+      id: Siapakah Abu Jandal?
+    options:
+      ar:
+      - ابن سهيل بن عمرو
+      - ابن أبي سفيان
+      - أخو عثمان
+      - غلام خراش
+      fr:
+      - Le fils de Suhayl ibn ʿAmr
+      - Le fils d'Abū Sufyān
+      - Le frère de ʿUthmān
+      - Le serviteur de Khirāsh
+      en:
+      - The son of Suhayl ibn 'Amr
+      - The son of Abu Sufyan
+      - The brother of 'Uthman
+      - The servant of Khirash
+      id:
+      - Putra Suhail bin 'Amr
+      - Putra Abu Sufyan
+      - Saudara 'Utsman
+      - Pelayan Khirasy
+  - block: 0
+    question:
+      ar: لماذا لم يمسك النبي ﷺ أبا جندل عنده؟
+      fr: Pourquoi le Prophète ﷺ ne garda-t-il pas Abū Jandal ?
+      en: Why did the Prophet ﷺ not keep Abu Jandal with him?
+      id: Mengapa Nabi ﷺ tidak menahan Abu Jandal di sisinya?
+    options:
+      ar:
+      - لأنه أعطى القوم عهد الله ولا يغدر بهم
+      - لأنه لم يعرفه
+      - لأن أبا جندل أراد الرجوع
+      - لقلة الطعام
+      fr:
+      - Parce qu'il avait donné l'engagement d'Allah et ne trahirait pas
+      - Parce qu'il ne le connaissait pas
+      - Parce qu'Abū Jandal voulait rentrer
+      - Par manque de nourriture
+      en:
+      - Because he had given the covenant of Allah and would not betray
+      - Because he did not know him
+      - Because Abu Jandal wanted to go back
+      - For lack of food
+      id:
+      - Karena beliau telah memberi janji Allah dan tidak akan berkhianat
+      - Karena beliau tidak mengenalnya
+      - Karena Abu Jandal ingin pulang
+      - Karena kekurangan makanan
+  - block: 1
+    question:
+      ar: ماذا فعل النبي ﷺ بعد الصلح؟
+      fr: Que fit le Prophète ﷺ après la paix ?
+      en: What did the Prophet ﷺ do after the peace?
+      id: Apa yang dilakukan Nabi ﷺ setelah perdamaian?
+    options:
+      ar:
+      - نحر هديه وحلق رأسه
+      - دخل مكة
+      - قاتل خالدا
+      - أرسل إلى الشام
+      fr:
+      - Il sacrifia ses offrandes et se rasa la tête
+      - Il entra à La Mecque
+      - Il combattit Khālid
+      - Il envoya un message au Shām
+      en:
+      - He slaughtered his offerings and shaved his head
+      - He entered Mecca
+      - He fought Khalid
+      - He sent word to Sham
+      id:
+      - Beliau menyembelih hadyunya dan mencukur kepalanya
+      - Beliau memasuki Makkah
+      - Beliau memerangi Khalid
+      - Beliau mengirim utusan ke Syam
+- id: hudaybiya.07
+  title:
+    ar: الحديبية هي الفتح
+    fr: Al-Ḥudaybiya, une victoire
+    en: Al-Hudaybiya, a victory
+    id: Al-Hudaibiyah, sebuah kemenangan
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 170
+    quran_refs: []
+    text_ar: 'قال البخاري: حدّثنا خالد بن مخلد حدّثنا سليمان بن بلال حدّثنا صالح بن كيسان عن عبيد الله بن عبد الله عن زيد بن خالد قال: خرجنا مع رسول الله ﷺ عام الحديبيّة فأصابنا مطر ذات ليلة فصلى بنا رسول الله ﷺ الصبح، ثم أقبل علينا بوجهه فقال: أتدرون ماذا قال ربكم؟ فقلنا: الله ورسوله أعلم. فقال: قال الله تعالى: أصبح من عبادي مؤمن بى وكافر بى، فأما من قال مطرنا برحمة الله وبرزق الله وبفضل الله فهو مؤمن بى كافر بالكوكب، وأما من قال مطرنا بنجم كذا فهو مؤمن بالكوكب كافر بى. وهكذا رواه في غير موضع من صحيحه، ومسلم من طرق عن الزهري، وقد روى عن الزهري عن عبيد الله بن عبد الله عن أبى هريرة وقال البخاري حدّثنا عبيد الله بن موسى عن إسرائيل عن أبى إسحاق عن البراء قال: تعدّون الفتح فتح مكة وقد كان فتح مكة فتحا، ونحن نعد الفتح بيعة الرضوان يوم الحديبيّة، كنا مع النبي ﷺ أربع عشرة مائة والحديبيّة بئر فنزحناها فلم نترك فيها قطرة فبلغ ذلك النبي ﷺ فأتاها فجلس على شفيرها ثم دعا بإناء من ماء فتوضأ ثمّ مضمض ودعا ثم صبّه فيها فتركناها غير بعيد ثم انها أصدرتنا ما شئنا نحن وركابنا. انفرد به البخاري'
+    text:
+      fr: 'Al-Bukhārī dit, avec sa chaîne, de Zayd ibn Khālid : nous sortîmes avec le Messager d''Allah ﷺ l''année d''al-Ḥudaybiya, et une nuit la pluie nous atteignit. Le Messager d''Allah ﷺ dirigea pour nous la prière de l''aube, puis il tourna son visage vers nous et dit : « Savez-vous ce qu''a dit votre Seigneur ? » Nous dîmes : « Allah et Son Messager savent mieux. » Il dit : « Allah, le Très-Haut, a dit : Parmi Mes serviteurs, il en est ce matin qui croient en Moi et qui Me sont mécréants. Celui qui a dit : « Nous avons eu la pluie par la miséricorde d''Allah, par la subsistance d''Allah et par la grâce d''Allah », celui-là croit en Moi et ne croit pas à l''astre. Et celui qui a dit : « Nous avons eu la pluie par telle étoile », celui-là croit à l''astre et ne croit pas en Moi. » C''est ainsi qu''il l''a rapporté à plus d''un endroit de son Ṣaḥīḥ, et Muslim par plusieurs voies d''az-Zuhrī. On l''a aussi rapporté d''az-Zuhrī, avec sa chaîne, d''Abū Hurayra.
+
+
+        Al-Bukhārī dit, avec sa chaîne, d''al-Barāʾ : « Vous comptez comme la victoire la conquête de La Mecque. La conquête de La Mecque fut certes une victoire ; mais nous, nous comptons comme la victoire le serment de l''agrément, le jour d''al-Ḥudaybiya. Nous étions avec le Prophète ﷺ quatorze cents. Al-Ḥudaybiya est un puits ; nous l''épuisâmes sans y laisser une goutte. Cela parvint au Prophète ﷺ ; il y vint et s''assit sur son bord, puis il demanda un récipient d''eau. Il fit ses ablutions, puis se rinça la bouche, invoqua et y versa l''eau. Nous le laissâmes un peu, puis il nous abreuva tant que nous voulûmes, nous et nos montures. » Al-Bukhārī est seul à le rapporter.'
+      en: 'Al-Bukhari said, with his chain, from Zayd ibn Khalid: we went out with the Messenger of Allah ﷺ in the year of al-Hudaybiya, and one night rain fell on us. The Messenger of Allah ﷺ led us in the dawn prayer, then turned his face to us and said: "Do you know what your Lord has said?" We said: "Allah and His Messenger know best." He said: "Allah Most High said: Among My servants this morning are a believer in Me and a disbeliever in Me. As for the one who said: ''We were given rain by the mercy of Allah, by the provision of Allah and by the bounty of Allah'', he is a believer in Me, a disbeliever in the star. And as for the one who said: ''We were given rain by such and such a star'', he is a believer in the star, a disbeliever in Me." Thus did he report it in more than one place of his Sahih, and Muslim by several paths from az-Zuhri. It has also been reported from az-Zuhri, with his chain, from Abu Hurayra.
+
+
+        Al-Bukhari said, with his chain, from al-Bara'': "You count as the victory the conquest of Mecca. The conquest of Mecca was indeed a victory; but we count as the victory the pledge of good pleasure on the day of al-Hudaybiya. We were with the Prophet ﷺ fourteen hundred. Al-Hudaybiya is a well; we drained it and did not leave a drop in it. That reached the Prophet ﷺ; he came to it and sat on its edge, then he called for a vessel of water. He performed ablution, then rinsed his mouth, supplicated and poured it into it. We left it for a little while, then it gave us and our mounts all we wanted to drink." Al-Bukhari alone reported it.'
+      id: 'Al-Bukhari berkata, dengan sanadnya, dari Zaid bin Khalid: kami keluar bersama Rasulullah ﷺ pada tahun al-Hudaibiyah, dan pada suatu malam hujan menimpa kami. Rasulullah ﷺ mengimami kami shalat Subuh, kemudian menghadapkan wajahnya kepada kami dan bersabda: "Tahukah kalian apa yang difirmankan Tuhan kalian?" Kami berkata: "Allah dan Rasul-Nya lebih mengetahui." Beliau bersabda: "Allah Ta''ala berfirman: Di antara hamba-hamba-Ku pagi ini ada yang beriman kepada-Ku dan ada yang kafir kepada-Ku. Adapun yang berkata: ''Kami diberi hujan dengan rahmat Allah, dengan rezeki Allah dan dengan karunia Allah'', ia beriman kepada-Ku dan kafir kepada bintang. Dan adapun yang berkata: ''Kami diberi hujan oleh bintang anu'', ia beriman kepada bintang dan kafir kepada-Ku." Demikianlah ia meriwayatkannya di lebih dari satu tempat dalam Shahih-nya, dan Muslim melalui beberapa jalur dari az-Zuhri. Diriwayatkan pula dari az-Zuhri, dengan sanadnya, dari Abu Hurairah.
+
+
+        Al-Bukhari berkata, dengan sanadnya, dari al-Bara'': "Kalian menganggap kemenangan itu penaklukan Makkah. Penaklukan Makkah memang sebuah kemenangan; tetapi kami menganggap kemenangan itu Baiat ar-Ridhwan pada hari al-Hudaibiyah. Kami bersama Nabi ﷺ berjumlah seribu empat ratus. Al-Hudaibiyah adalah sebuah sumur; kami mengurasnya dan tidak menyisakan setetes pun di dalamnya. Hal itu sampai kepada Nabi ﷺ; beliau mendatanginya dan duduk di tepinya, lalu meminta sebuah bejana air. Beliau berwudu, lalu berkumur, berdoa dan menuangkannya ke dalamnya. Kami membiarkannya tidak lama, kemudian ia memuaskan minum kami dan tunggangan kami sesuka kami." Al-Bukhari sendirian meriwayatkannya.'
+  - kind: text
+    folded: false
+    page: 170
+    quran_refs:
+    - '48:27'
+    text_ar: 'وقال ابن إسحاق في قوله تعالى ﴿فَجَعَلَ مِنْ دُونِ ذلِكَ فَتْحاً قَرِيباً﴾: صلح الحديبيّة. قال الزهري: فما فتح في الإسلام فتح قبله كان أعظم منه، انما كان القتال حيث التقى الناس فلما كانت الهدنة ووضعت الحرب أوزارها وأمن الناس كلّم بعضهم بعضا والتقوا فتفاوضوا في الحديث والمنازعة فلم يكلّم أحد في الإسلام يعقل شيئا الا دخل فيه ولقد دخل في تينك السنتين مثل من كان دخل في الإسلام قبل ذلك أو أكثر. قال ابن هشام: والدليل على ما قاله الزهري أن رسول الله ﷺ خرج الى الحديبيّة في ألف وأربع مائة رجل في قول جابر، ثم خرج عام فتح مكة بعد ذلك بسنتين في عشرة آلاف'
+    text:
+      fr: 'Ibn Isḥāq dit, au sujet de Sa parole, le Très-Haut : {et Il a placé en deçà de cela une victoire proche} : c''est la paix d''al-Ḥudaybiya. Az-Zuhrī dit : aucune victoire avant elle, dans l''islam, ne fut plus grande qu''elle. Il n''y avait eu que le combat, partout où les gens se rencontraient. Quand il y eut la trêve, que la guerre déposa ses charges et que les gens furent en sûreté, ils se parlèrent les uns aux autres, se rencontrèrent et s''entretinrent dans les propos et la discussion. On ne parlait de l''islam à personne qui comprît quelque chose sans qu''il y entrât. Il entra, en ces deux années-là, autant de gens qu''il en était entré dans l''islam avant cela, ou davantage.
+
+
+        Ibn Hishām dit : la preuve de ce qu''a dit az-Zuhrī, c''est que le Messager d''Allah ﷺ sortit vers al-Ḥudaybiya avec mille quatre cents hommes, au dire de Jābir, puis qu''il sortit, l''année de la conquête de La Mecque, deux ans après cela, avec dix mille.'
+      en: 'Ibn Ishaq said, concerning His word, the Most High: {and He placed before that a near victory}: it is the peace of al-Hudaybiya. Az-Zuhri said: no victory won in Islam before it was greater than it. There had only been fighting wherever people met. When there was the truce, and war laid down its burdens, and people were safe, they spoke to one another, met and conversed in talk and discussion. No one who understood anything was spoken to about Islam but he entered it. There entered, in those two years, as many as had entered Islam before that, or more.
+
+
+        Ibn Hisham said: the proof of what az-Zuhri said is that the Messenger of Allah ﷺ went out to al-Hudaybiya with one thousand four hundred men, by the word of Jabir, then he went out in the year of the conquest of Mecca, two years after that, with ten thousand.'
+      id: 'Ibnu Ishaq berkata tentang firman-Nya Ta''ala: {dan Dia menjadikan sebelum itu kemenangan yang dekat}: itulah perdamaian al-Hudaibiyah. Az-Zuhri berkata: tidak ada kemenangan dalam Islam sebelumnya yang lebih besar darinya. Sebelumnya hanya ada peperangan di mana pun orang-orang bertemu. Ketika terjadi gencatan senjata, perang meletakkan beban-bebannya dan orang-orang merasa aman, mereka saling berbicara, bertemu dan berbincang dalam percakapan dan perdebatan. Tidak seorang pun yang memahami sesuatu diajak bicara tentang Islam melainkan ia memasukinya. Dalam dua tahun itu telah masuk sebanyak yang telah masuk Islam sebelum itu, atau lebih.
+
+
+        Ibnu Hisyam berkata: bukti atas apa yang dikatakan az-Zuhri ialah bahwa Rasulullah ﷺ keluar ke al-Hudaibiyah bersama seribu empat ratus orang, menurut perkataan Jabir, kemudian beliau keluar pada tahun penaklukan Makkah, dua tahun setelah itu, bersama sepuluh ribu orang.'
+  - kind: text
+    folded: false
+    page: 170
+    quran_refs: []
+    text_ar: 'وقال البخاري: حدّثنا يوسف بن عيسى حدثنا ابن فضيل حدثنا حصين عن سالم عن جابر قال: عطش الناس يوم الحديبيّة ورسول الله ﷺ بين يديه ركوة فتوضأ منها ثم أقبل الناس نحوه فقال رسول الله ﷺ: ما لكم؟ قالوا: يا رسول الله ليس عندنا ما نتوضأ به ولا ما نشرب الا ما في ركوتك. فوضع النبي ﷺ يده في الركوة فجعل الماء يفور من بين أصابعه كأمثال العيون. قال: فشربنا وتوضأنا. فقلنا لجابركم كنتم يومئذ؟ قال لو كنا مائة ألف لكفانا، كنا خمس عشرة مائة. وقد رواه البخاري أيضا ومسلم من طرق عن حصين عن سالم بن أبى الجعد عن جابر به'
+    text:
+      fr: 'Al-Bukhārī dit, avec sa chaîne, de Jābir : les gens eurent soif le jour d''al-Ḥudaybiya, et le Messager d''Allah ﷺ avait devant lui une petite outre. Il y fit ses ablutions, puis les gens s''avancèrent vers lui. Le Messager d''Allah ﷺ dit : « Qu''avez-vous ? » Ils dirent : « Ô Messager d''Allah, nous n''avons pas d''eau pour nos ablutions ni pour boire, sauf ce qui est dans ton outre. » Le Prophète ﷺ mit la main dans l''outre, et l''eau se mit à jaillir d''entre ses doigts comme des sources. Il dit : nous bûmes et fîmes nos ablutions. Nous dîmes à Jābir : « Combien étiez-vous ce jour-là ? » Il dit : « Si nous avions été cent mille, elle nous aurait suffi. Nous étions quinze cents. » Al-Bukhārī l''a aussi rapporté, ainsi que Muslim, par d''autres voies, de Jābir.'
+      en: 'Al-Bukhari said, with his chain, from Jabir: the people were thirsty on the day of al-Hudaybiya, and the Messenger of Allah ﷺ had a small water-skin before him. He performed ablution from it, then the people came toward him. The Messenger of Allah ﷺ said: "What is the matter with you?" They said: "O Messenger of Allah, we have nothing with which to perform ablution nor to drink except what is in your water-skin." The Prophet ﷺ put his hand in the water-skin, and the water began to gush from between his fingers like springs. He said: we drank and performed ablution. We said to Jabir: "How many were you that day?" He said: "Had we been a hundred thousand, it would have sufficed us. We were fifteen hundred." Al-Bukhari also reported it, as did Muslim, by other paths, from Jabir.'
+      id: 'Al-Bukhari berkata, dengan sanadnya, dari Jabir: orang-orang kehausan pada hari al-Hudaibiyah, dan di hadapan Rasulullah ﷺ ada sebuah kantong air kecil. Beliau berwudu darinya, lalu orang-orang datang menuju beliau. Rasulullah ﷺ bersabda: "Ada apa dengan kalian?" Mereka berkata: "Wahai Rasulullah, kami tidak punya air untuk berwudu maupun untuk minum kecuali yang ada dalam kantong airmu." Maka Nabi ﷺ meletakkan tangannya di dalam kantong itu, dan air mulai memancar dari sela-sela jarinya seperti mata air. Ia berkata: maka kami minum dan berwudu. Kami berkata kepada Jabir: "Berapa jumlah kalian hari itu?" Ia berkata: "Seandainya kami seratus ribu, tentu itu mencukupi kami. Kami seribu lima ratus." Al-Bukhari meriwayatkannya pula, demikian juga Muslim, melalui jalur-jalur lain, dari Jabir.'
+  quiz:
+  - block: 0
+    question:
+      ar: ما الذي كان البراء يعده الفتح؟
+      fr: Qu'est-ce qu'al-Barāʾ comptait comme la victoire ?
+      en: What did al-Bara' count as the victory?
+      id: Apa yang dianggap al-Bara' sebagai kemenangan?
+    options:
+      ar:
+      - بيعة الرضوان يوم الحديبية
+      - يوم بدر
+      - يوم الخندق
+      - فتح خيبر
+      fr:
+      - Le serment de l'agrément à al-Ḥudaybiya
+      - Le jour de Badr
+      - Le jour du Fossé
+      - La conquête de Khaybar
+      en:
+      - The pledge of good pleasure at al-Hudaybiya
+      - The day of Badr
+      - The day of the Trench
+      - The conquest of Khaybar
+      id:
+      - Baiat ar-Ridhwan di al-Hudaibiyah
+      - Hari Badar
+      - Hari Khandaq
+      - Penaklukan Khaibar
+  - block: 1
+    question:
+      ar: لماذا كان صلح الحديبية فتحا عظيما عند الزهري؟
+      fr: Pourquoi la paix d'al-Ḥudaybiya fut-elle une grande victoire selon az-Zuhrī ?
+      en: Why was the peace of al-Hudaybiya a great victory according to az-Zuhri?
+      id: Mengapa perdamaian al-Hudaibiyah kemenangan besar menurut az-Zuhri?
+    options:
+      ar:
+      - أمن الناس فتحدثوا ودخل كثير في الإسلام
+      - غنموا أموالا كثيرة
+      - أسروا سادة قريش
+      - دخلوا مكة في الحال
+      fr:
+      - En sûreté, les gens se parlèrent et beaucoup entrèrent dans l'islam
+      - On prit un grand butin
+      - On captura les chefs de Quraysh
+      - On entra aussitôt à La Mecque
+      en:
+      - In safety people talked and many entered Islam
+      - Great spoils were taken
+      - The chiefs of Quraysh were captured
+      - Mecca was entered at once
+      id:
+      - Dalam keadaan aman orang-orang berbincang dan banyak yang masuk Islam
+      - Didapat rampasan besar
+      - Para pemuka Quraisy ditawan
+      - Makkah langsung dimasuki
+  - block: 2
+    question:
+      ar: من أين فار الماء لما عطش الناس؟
+      fr: D'où l'eau jaillit-elle quand les gens eurent soif ?
+      en: From where did the water gush when the people were thirsty?
+      id: Dari mana air memancar ketika orang-orang kehausan?
+    options:
+      ar:
+      - من بين أصابع النبي ﷺ
+      - من صخرة
+      - من السماء
+      - من تحت الشجرة
+      fr:
+      - D'entre les doigts du Prophète ﷺ
+      - D'un rocher
+      - Du ciel
+      - De sous l'arbre
+      en:
+      - From between the fingers of the Prophet ﷺ
+      - From a rock
+      - From the sky
+      - From under the tree
+      id:
+      - Dari sela-sela jari Nabi ﷺ
+      - Dari batu
+      - Dari langit
+      - Dari bawah pohon
+- id: hudaybiya.08
+  title:
+    ar: أصحاب الشجرة
+    fr: Les gens de l'arbre
+    en: The people of the tree
+    id: Orang-orang pohon
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 171
+    quran_refs:
+    - 19:71
+    - 19:72
+    text_ar: 'وقال البخاري: حدّثنا الصلت بن محمد حدثنا يزيد بن زريع عن سعيد عن قتادة قلت لسعيد بن المسيب بلغني أن جابر بن عبد الله كان يقول: كانوا أربع عشرة مائة. فقال لي سعيد: حدثني جابر كانوا خمس عشرة مائة الذين بايعوا النبي ﷺ يوم الحديبيّة. تابعه أبو داود حدثنا قرّة عن قتادة. تفرد به البخاري ثم قال البخاري حدّثنا على بن عبد الله حدثنا سفيان قال عمرو سمعت جابرا قال: قال لنا رسول الله ﷺ يوم الحديبيّة «أنتم خير أهل الأرض» وكنا ألفا وأربعمائة ولو كنت أبصر اليوم لأريتكم مكان الشجرة. وقد روى البخاري أيضا ومسلم من طرق عن سفيان بن عيينة به. وهكذا رواه الليث بن سعد عن أبى الزبير عن جابر قال: إن عبدا لحاطب جاء يشكوه فقال يا رسول الله ليدخلن حاطب النار. فقال رسول الله ﷺ «كذبت لا يدخلها، شهد بدرا والحديبيّة» رواه مسلم. وعند مسلم أيضا من طرق ابن جريج أخبرنى أبو الزبير أنه سمع جابرا يقول أخبرتنى أم ميسر أنها سمعت رسول الله ﷺ يقول عند حفصة «لا يدخل أحد النار إن شاء الله من أصحاب الشجرة الذين بايعوا تحتها» فقالت حفصة: بلى يا رسول الله، فانتهرها، فقالت حفصة ﴿وَإِنْ مِنْكُمْ إِلاّ وارِدُها﴾ فقال رسول الله ﷺ قد قال تعالى ﴿ثُمَّ نُنَجِّي الَّذِينَ اِتَّقَوْا وَنَذَرُ الظّالِمِينَ فِيها جِثِيًّا﴾'
+    text:
+      fr: 'Al-Bukhārī dit, avec sa chaîne, de Qatāda : je dis à Saʿīd ibn al-Musayyib : « Il m''est parvenu que Jābir ibn ʿAbd Allāh disait : ils étaient quatorze cents. » Saʿīd me dit : « Jābir m''a rapporté que ceux qui prêtèrent serment au Prophète ﷺ le jour d''al-Ḥudaybiya étaient quinze cents. » Abū Dāwūd l''a appuyé, avec sa chaîne, de Qatāda. Al-Bukhārī est seul à le rapporter.
+
+
+        Puis al-Bukhārī dit, avec sa chaîne, de Jābir : le Messager d''Allah ﷺ nous dit, le jour d''al-Ḥudaybiya : « Vous êtes les meilleurs des gens de la terre. » Nous étions mille quatre cents. Et si je voyais encore aujourd''hui, je vous montrerais l''endroit de l''arbre. Al-Bukhārī l''a aussi rapporté, ainsi que Muslim, par plusieurs voies, de Sufyān ibn ʿUyayna.
+
+
+        C''est ainsi qu''al-Layth ibn Saʿd l''a rapporté, d''Abū az-Zubayr, de Jābir : un esclave de Ḥāṭib vint se plaindre de lui et dit : « Ô Messager d''Allah, Ḥāṭib entrera au Feu ! » Le Messager d''Allah ﷺ dit : « Tu mens ! Il n''y entrera pas ; il a assisté à Badr et à al-Ḥudaybiya. » Muslim l''a rapporté.
+
+
+        Chez Muslim aussi, avec sa chaîne, de Jābir : Umm Mubashshir [le texte porte « Umm Maysar »] m''a informé qu''elle entendit le Messager d''Allah ﷺ dire, chez Ḥafṣa : « N''entrera au Feu, si Allah le veut, aucun des gens de l''arbre, de ceux qui ont prêté serment sous lui. » Ḥafṣa dit : « Si, ô Messager d''Allah. » Il la réprimanda. Ḥafṣa dit : {Il n''est aucun de vous qui n''y arrive}. Le Messager d''Allah ﷺ dit : « Le Très-Haut a dit : {Puis Nous sauverons ceux qui ont craint, et Nous y laisserons les injustes à genoux}. »'
+      en: 'Al-Bukhari said, with his chain, from Qatada: I said to Sa''id ibn al-Musayyib: "It has reached me that Jabir ibn ''Abd Allah used to say: they were fourteen hundred." Sa''id said to me: "Jabir told me that those who gave the pledge to the Prophet ﷺ on the day of al-Hudaybiya were fifteen hundred." Abu Dawud corroborated him, with his chain, from Qatada. Al-Bukhari alone reported it.
+
+
+        Then al-Bukhari said, with his chain, from Jabir: the Messenger of Allah ﷺ said to us on the day of al-Hudaybiya: "You are the best of the people of the earth." We were one thousand four hundred. And if I could see today, I would show you the place of the tree. Al-Bukhari also reported it, as did Muslim, by several paths, from Sufyan ibn ''Uyayna.
+
+
+        Thus did al-Layth ibn Sa''d report it, from Abu az-Zubayr, from Jabir: a slave of Hatib''s came complaining of him and said: "O Messenger of Allah, Hatib will surely enter the Fire!" The Messenger of Allah ﷺ said: "You lie! He will not enter it; he was present at Badr and al-Hudaybiya." Muslim reported it.
+
+
+        Also in Muslim, with his chain, from Jabir: Umm Mubashshir [the text has "Umm Maysar"] informed me that she heard the Messenger of Allah ﷺ say at Hafsa''s: "None will enter the Fire, if Allah wills, of the people of the tree, those who gave the pledge under it." Hafsa said: "Yes they will, O Messenger of Allah." He rebuked her. Hafsa said: {There is none of you but will come to it}. The Messenger of Allah ﷺ said: "The Most High has said: {Then We will save those who feared, and leave the wrongdoers in it on their knees}."'
+      id: 'Al-Bukhari berkata, dengan sanadnya, dari Qatadah: aku berkata kepada Sa''id bin al-Musayyib: "Telah sampai kepadaku bahwa Jabir bin ''Abdullah berkata: mereka berjumlah seribu empat ratus." Sa''id berkata kepadaku: "Jabir menceritakan kepadaku bahwa yang berbaiat kepada Nabi ﷺ pada hari al-Hudaibiyah berjumlah seribu lima ratus." Abu Dawud menguatkannya, dengan sanadnya, dari Qatadah. Al-Bukhari sendirian meriwayatkannya.
+
+
+        Kemudian al-Bukhari berkata, dengan sanadnya, dari Jabir: Rasulullah ﷺ bersabda kepada kami pada hari al-Hudaibiyah: "Kalian sebaik-baik penduduk bumi." Kami berjumlah seribu empat ratus. Dan seandainya aku dapat melihat hari ini, tentu akan kutunjukkan kepada kalian tempat pohon itu. Al-Bukhari meriwayatkannya pula, demikian juga Muslim, melalui beberapa jalur, dari Sufyan bin ''Uyainah.
+
+
+        Demikianlah al-Laits bin Sa''d meriwayatkannya, dari Abu az-Zubair, dari Jabir: seorang budak milik Hathib datang mengadukannya dan berkata: "Wahai Rasulullah, Hathib pasti akan masuk neraka!" Rasulullah ﷺ bersabda: "Engkau dusta! Ia tidak akan memasukinya; ia telah ikut Badar dan al-Hudaibiyah." Muslim meriwayatkannya.
+
+
+        Pada Muslim juga, dengan sanadnya, dari Jabir: Ummu Mubasysyir [teks memuat "Ummu Maisar"] memberitahuku bahwa ia mendengar Rasulullah ﷺ bersabda di tempat Hafshah: "Tidak akan masuk neraka, insya Allah, seorang pun dari orang-orang pohon itu, yang berbaiat di bawahnya." Hafshah berkata: "Bahkan masuk, wahai Rasulullah." Beliau menghardiknya. Hafshah berkata: {Dan tidak ada seorang pun di antara kalian melainkan mendatanginya}. Rasulullah ﷺ bersabda: "Dia Ta''ala telah berfirman: {Kemudian Kami menyelamatkan orang-orang yang bertakwa dan Kami biarkan orang-orang zalim di dalamnya dalam keadaan berlutut}."'
+  - kind: hadith
+    folded: true
+    page: 171
+    quran_refs: []
+    text_ar: 'قال البخاري: وقال عبيد الله بن معاذ حدثنا أبى حدثنا شعبة عن عمرو بن مرّة حدثني عبد الله ابن أبى أو في قال: كان أصحاب الشجرة ألفا وثلاثمائة وكانت أسلم ثمن المهاجرين. تابعه محمد بن بشار حدثنا أبو داود حدثنا شعبة. هكذا رواه البخاري معلقا عن عبد الله. وقد رواه مسلم عن عبيد الله بن معاذ عن أبيه عن شعبة به. وعن محمد بن المثنى عن أبى داود عن إسحاق بن إبراهيم عن النضر بن شميل كلاهما عن شعبة به ثم قال البخاري: حدّثنا على بن عبد الله حدثنا سفيان عن الزهري عن عروة عن مروان والمسور بن مخرمة قالا: خرج النبي ﷺ عام الحديبيّة في بضع عشرة مائة من أصحابه فلما كان بذي الحليفة قلّد الهدى وأشعر وأحرم منها. تفرد به البخاري وسيأتي هذا السياق بتمامه والمقصود أن هذه الروايات كلها مخالفة لما ذهب اليه ابن إسحاق من أن أصحاب الحديبيّة كانوا سبع مائة، وهو والله أعلم انما قال ذلك تفقها من تلقاء نفسه من حيث ان البدن كنّ سبعين بدنة وكل منها عن عشرة على اختياره فيكون المهلون سبع مائة، ولا يلزم أن يهدى كلهم ولا أن يحرم كلهم أيضا، فقد ثبت أن رسول الله ﷺ بعث طائفة منهم فيهم أبو قتادة ولم يحرم أبو قتادة حتى قتل ذلك الحمار الوحشي فأكل منه هو وأصحابه وحملوا منه الى رسول الله ﷺ في أثناء الطريق فقال: هل منكم أحد أمره أن يحمل عليها أو أشار اليها؟ قالوا: لا. قال: فكلوا ما بقي من الحمار. وقد قال البخاري: حدّثنا شعبة بن الربيع حدثنا على بن المبارك عن يحيى عن عبد الله ابن أبى قتادة أن أباه حدثه قال: انطلقنا مع النبي ﷺ عام الحديبيّة فأحرم أصحابى ولم أحرم'
+    text:
+      fr: 'Al-Bukhārī dit, avec sa chaîne, de ʿAbd Allāh ibn Abī Awfā : « Les gens de l''arbre étaient mille trois cents, et les Aslam étaient le huitième des Émigrés. » Muḥammad ibn Bashshār l''a appuyé, avec sa chaîne, de Shuʿba. C''est ainsi que l''a rapporté al-Bukhārī, sans chaîne continue jusqu''à ʿAbd Allāh ; Muslim l''a rapporté, avec trois chaînes, de Shuʿba.
+
+
+        Puis al-Bukhārī dit, avec sa chaîne, de Marwān et d''al-Miswar ibn Makhrama : le Prophète ﷺ sortit, l''année d''al-Ḥudaybiya, avec mille et quelques centaines de ses compagnons. Quand il fut à Dhū al-Ḥulayfa, il mit des colliers aux offrandes, les marqua et se mit en état sacré à partir de là. Al-Bukhārī est seul à le rapporter, et cet exposé viendra tout entier.
+
+
+        Ce qu''on veut dire, c''est que tous ces récits s''opposent à l''avis d''Ibn Isḥāq, selon lequel les gens d''al-Ḥudaybiya étaient sept cents. Il n''a dit cela, et Allah sait mieux, que par déduction de sa propre part, en ce que les chameaux étaient soixante-dix, chacun valant pour dix, selon son choix, de sorte que ceux qui étaient en état sacré seraient sept cents. Or il ne s''ensuit pas qu''ils aient tous apporté une offrande, ni non plus qu''ils se soient tous mis en état sacré. Il est établi que le Messager d''Allah ﷺ envoya un groupe d''entre eux où se trouvait Abū Qatāda, et Abū Qatāda ne se mit pas en état sacré, si bien qu''il tua cet âne sauvage. Il en mangea, lui et ses compagnons, et ils en portèrent au Messager d''Allah ﷺ en chemin. Il dit : « Y a-t-il quelqu''un d''entre vous qui lui ait ordonné de fondre dessus ou qui le lui ait indiqué ? » Ils dirent : « Non. » Il dit : « Mangez donc ce qui reste de l''âne. »
+
+
+        Al-Bukhārī dit, avec sa chaîne, du fils d''Abū Qatāda : son père lui rapporta : « Nous partîmes avec le Prophète ﷺ l''année d''al-Ḥudaybiya ; mes compagnons se mirent en état sacré, et je ne m''y mis pas. »'
+      en: 'Al-Bukhari said, with his chain, from ''Abd Allah ibn Abi Awfa: "The people of the tree were one thousand three hundred, and Aslam were an eighth of the Emigrants." Muhammad ibn Bashshar corroborated him, with his chain, from Shu''ba. Thus did al-Bukhari report it, without a continuous chain, from ''Abd Allah; Muslim reported it, with three chains, from Shu''ba.
+
+
+        Then al-Bukhari said, with his chain, from Marwan and al-Miswar ibn Makhrama: the Prophet ﷺ went out in the year of al-Hudaybiya with some hundreds over a thousand of his companions. When he was at Dhu al-Hulayfa, he garlanded the offerings, marked them and entered the sacred state from there. Al-Bukhari alone reported it, and this telling will come in full.
+
+
+        The point is that all these reports go against the view of Ibn Ishaq that the people of al-Hudaybiya were seven hundred. He said that, and Allah knows best, only by an inference of his own, in that the camels were seventy, each of them for ten, by his choice, so that those in the sacred state would be seven hundred. But it does not follow that all of them brought an offering, nor that all of them entered the sacred state. It is established that the Messenger of Allah ﷺ sent a group of them among whom was Abu Qatada, and Abu Qatada did not enter the sacred state, so that he killed that wild ass. He ate of it, he and his companions, and they carried some of it to the Messenger of Allah ﷺ on the way. He said: "Is there any of you who ordered him to charge at it or pointed to it?" They said: "No." He said: "Then eat what remains of the ass."
+
+
+        Al-Bukhari said, with his chain, from the son of Abu Qatada: his father told him: "We set out with the Prophet ﷺ in the year of al-Hudaybiya; my companions entered the sacred state and I did not."'
+      id: 'Al-Bukhari berkata, dengan sanadnya, dari ''Abdullah bin Abi Aufa: "Orang-orang pohon itu berjumlah seribu tiga ratus, dan Aslam adalah seperdelapan Muhajirin." Muhammad bin Basysyar menguatkannya, dengan sanadnya, dari Syu''bah. Demikianlah al-Bukhari meriwayatkannya, tanpa sanad bersambung, dari ''Abdullah; Muslim meriwayatkannya, dengan tiga sanad, dari Syu''bah.
+
+
+        Kemudian al-Bukhari berkata, dengan sanadnya, dari Marwan dan al-Miswar bin Makhramah: Nabi ﷺ keluar pada tahun al-Hudaibiyah bersama seribu beberapa ratus orang sahabatnya. Ketika berada di Dzul Hulaifah, beliau mengalungi hewan hadyu, menandainya dan berihram dari sana. Al-Bukhari sendirian meriwayatkannya, dan penuturan ini akan datang secara lengkap.
+
+
+        Maksudnya, semua riwayat ini menyelisihi pendapat Ibnu Ishaq bahwa orang-orang al-Hudaibiyah berjumlah tujuh ratus. Ia mengatakan itu, dan Allah lebih mengetahui, hanya sebagai pemahaman dari dirinya sendiri, karena unta-unta itu berjumlah tujuh puluh dan setiap ekor untuk sepuluh orang, menurut pilihannya, sehingga yang berihram menjadi tujuh ratus. Padahal tidak harus semua mereka membawa hadyu, dan tidak harus pula semua mereka berihram. Telah tsabit bahwa Rasulullah ﷺ mengirim sekelompok dari mereka yang di antaranya Abu Qatadah, dan Abu Qatadah tidak berihram, hingga ia membunuh keledai liar itu. Ia memakannya bersama kawan-kawannya, dan mereka membawa sebagiannya kepada Rasulullah ﷺ di tengah perjalanan. Beliau bersabda: "Adakah seorang dari kalian yang menyuruhnya menyerang keledai itu atau menunjukkannya?" Mereka berkata: "Tidak." Beliau bersabda: "Maka makanlah yang tersisa dari keledai itu."
+
+
+        Al-Bukhari berkata, dengan sanadnya, dari putra Abu Qatadah: ayahnya menceritakan kepadanya: "Kami berangkat bersama Nabi ﷺ pada tahun al-Hudaibiyah; kawan-kawanku berihram dan aku tidak berihram."'
+  - kind: text
+    folded: false
+    page: 172
+    quran_refs: []
+    text_ar: 'وقال البخاري حدّثنا محمد بن رافع حدثنا شبابة بن سوّار الفزاري حدثنا شعبة عن قتادة عن سعيد بن المسيب عن أبيه قال: لقد رأيت الشجرة ثم أتيتها بعد فلم أعرفها. حدثنا موسى حدثنا أبو عوانة حدثنا طارق عن سعيد بن المسيب عن أبيه أنه كان فيمن بايع تحت الشجرة فرجعنا اليها العام المقبل فعميت علينا. وقال البخاري أيضا حدثنا محمود حدثنا عبيد الله عن إسرائيل عن طارق بن عبد الرحمن قال: انطلقت حاجا فمررت بقوم يصلون، فقلت ما هذا المسجد؟ قالوا: هذه الشجرة حيث بايع النبي ﷺ بيعة الرضوان، فأتيت سعيد بن المسيب فأخبرته فقال سعيد: حدثني أبى انه كان فيمن بايع رسول الله ﷺ تحت الشجرة، قال: فلما كان من العام المقبل نسيناها فلم نقدر عليها. ثم قال سعيد: إن أصحاب محمد لم يعلموها، وعلمتموها أنتم! فأنتم أعلم؟ ورواه البخاري ومسلم من حديث الثوري وأبى عوانة وشبابة عن طارق.'
+    text:
+      fr: 'Al-Bukhārī dit, avec sa chaîne, de Saʿīd ibn al-Musayyib, de son père : « J''ai vu l''arbre, puis j''y suis venu plus tard et je ne l''ai pas reconnu. » Et avec une autre chaîne, de Saʿīd ibn al-Musayyib, de son père, qu''il était de ceux qui prêtèrent serment sous l''arbre : « Nous y retournâmes l''année suivante, et il nous resta caché. »
+
+
+        Al-Bukhārī dit aussi, avec sa chaîne, de Ṭāriq ibn ʿAbd ar-Raḥmān : je partis pour le pèlerinage et je passai près de gens qui priaient. Je dis : « Quelle est cette mosquée ? » Ils dirent : « C''est l''arbre où le Prophète ﷺ reçut le serment de l''agrément. » J''allai trouver Saʿīd ibn al-Musayyib et l''en informai. Saʿīd dit : « Mon père m''a rapporté qu''il était de ceux qui prêtèrent serment au Messager d''Allah ﷺ sous l''arbre. Il dit : quand ce fut l''année suivante, nous l''avions oublié et nous ne pûmes le retrouver. » Puis Saʿīd dit : « Les compagnons de Muḥammad ne l''ont pas connu, et vous, vous l''avez connu ! Êtes-vous donc plus savants ? » Al-Bukhārī et Muslim l''ont rapporté, du ḥadīth d''ath-Thawrī, d''Abū ʿAwāna et de Shabāba, de Ṭāriq.'
+      en: 'Al-Bukhari said, with his chain, from Sa''id ibn al-Musayyib, from his father: "I saw the tree, then I came to it later and did not recognize it." And with another chain, from Sa''id ibn al-Musayyib, from his father, that he was among those who gave the pledge under the tree: "We returned to it the following year, and it was hidden from us."
+
+
+        Al-Bukhari also said, with his chain, from Tariq ibn ''Abd ar-Rahman: I set out for the pilgrimage and passed by some people praying. I said: "What is this mosque?" They said: "This is the tree where the Prophet ﷺ took the pledge of good pleasure." I went to Sa''id ibn al-Musayyib and informed him. Sa''id said: "My father told me that he was among those who gave the pledge to the Messenger of Allah ﷺ under the tree. He said: when it was the following year, we had forgotten it and were not able to find it." Then Sa''id said: "The companions of Muhammad did not know it, and you know it! Are you then more knowing?" Al-Bukhari and Muslim reported it, from the hadith of ath-Thawri, Abu ''Awana and Shababa, from Tariq.'
+      id: 'Al-Bukhari berkata, dengan sanadnya, dari Sa''id bin al-Musayyib, dari ayahnya: "Aku telah melihat pohon itu, kemudian aku mendatanginya setelah itu dan tidak mengenalinya." Dan dengan sanad lain, dari Sa''id bin al-Musayyib, dari ayahnya, bahwa ia termasuk yang berbaiat di bawah pohon: "Kami kembali ke sana tahun berikutnya, dan pohon itu tersamar bagi kami."
+
+
+        Al-Bukhari berkata pula, dengan sanadnya, dari Thariq bin ''Abdurrahman: aku berangkat haji dan melewati orang-orang yang sedang shalat. Aku berkata: "Masjid apa ini?" Mereka berkata: "Inilah pohon tempat Nabi ﷺ membaiat Baiat ar-Ridhwan." Aku mendatangi Sa''id bin al-Musayyib dan memberitahunya. Sa''id berkata: "Ayahku menceritakan kepadaku bahwa ia termasuk yang berbaiat kepada Rasulullah ﷺ di bawah pohon. Ia berkata: ketika tiba tahun berikutnya, kami telah lupa dan tidak dapat menemukannya." Kemudian Sa''id berkata: "Para sahabat Muhammad tidak mengetahuinya, sedangkan kalian mengetahuinya! Apakah kalian lebih tahu?" Al-Bukhari dan Muslim meriwayatkannya, dari hadits ats-Tsauri, Abu ''Awanah dan Syababah, dari Thariq.'
+  - kind: hadith
+    folded: true
+    page: 172
+    quran_refs: []
+    text_ar: 'وقال البخاري حدّثنا سعيد حدثني أخى عن سليمان عن عمرو بن يحيى عن عبّاد بن تميم قال: لما كان يوم الحرة والناس يبايعون لعبد الله بن حنظلة، فقال ابن زيد: على ما يبايع ابن حنظلة الناس؟ قيل له على الموت، فقال: لا أبايع على ذلك أحدا بعد رسول الله ﷺ، وكان شهد معه الحديبيّة. وقد رواه البخاري أيضا ومسلم من طرق عن عمرو بن يحيى به. وقال البخاري: حدثنا قتيبة ابن سعيد حدثنا حاتم عن يزيد بن أبى عبيد قلت لسلمة بن الأكوع: على أي شيء بايعتم رسول الله ﷺ يوم الحديبيّة؟ قال: على الموت. ورواه مسلم من حديث يزيد بن أبى عبيد. وفي صحيح مسلم عن سلمة أنه بايع ثلاث مرات في أوائل الناس ووسطهم وأواخرهم. وفي الصحيح عن معقل بن يسار أنه كان آخذا بأغصان الشجرة عن وجه رسول الله ﷺ وهو يبايع الناس، وكان أول من بايع رسول الله ﷺ يومئذ أبو سنان وهو وهب بن محصن أخو عكاشة بن محصن وقيل سنان بن أبى سنان'
+    text:
+      fr: 'Al-Bukhārī dit, avec sa chaîne, de ʿAbbād ibn Tamīm : quand ce fut le jour d''al-Ḥarra et que les gens prêtaient serment à ʿAbd Allāh ibn Ḥanẓala, Ibn Zayd dit : « Sur quoi Ibn Ḥanẓala reçoit-il le serment des gens ? » On lui dit : « Pour la mort. » Il dit : « Je ne prête serment pour cela à personne après le Messager d''Allah ﷺ. » Il avait assisté avec lui à al-Ḥudaybiya. Al-Bukhārī l''a aussi rapporté, ainsi que Muslim, par plusieurs voies, de ʿAmr ibn Yaḥyā.
+
+
+        Al-Bukhārī dit, avec sa chaîne, de Yazīd ibn Abī ʿUbayd : je dis à Salama ibn al-Akwaʿ : « Sur quoi avez-vous prêté serment au Messager d''Allah ﷺ le jour d''al-Ḥudaybiya ? » Il dit : « Pour la mort. » Muslim l''a rapporté, du ḥadīth de Yazīd ibn Abī ʿUbayd. Dans le Ṣaḥīḥ de Muslim, de Salama : il prêta serment trois fois, parmi les premiers des gens, au milieu d''eux et parmi les derniers. Dans le Ṣaḥīḥ, de Maʿqil ibn Yasār : il tenait les branches de l''arbre loin du visage du Messager d''Allah ﷺ pendant qu''il recevait le serment des gens. Le premier à prêter serment au Messager d''Allah ﷺ ce jour-là fut Abū Sinān, qui est Wahb ibn Miḥṣan, le frère de ʿUkkāsha ibn Miḥṣan ; on dit aussi Sinān ibn Abī Sinān.'
+      en: 'Al-Bukhari said, with his chain, from ''Abbad ibn Tamim: when it was the day of al-Harra and the people were giving their pledge to ''Abd Allah ibn Hanzala, Ibn Zayd said: "On what is Ibn Hanzala taking the people''s pledge?" It was said to him: "To die." He said: "I give no one a pledge to that after the Messenger of Allah ﷺ." He had been present with him at al-Hudaybiya. Al-Bukhari also reported it, as did Muslim, by several paths, from ''Amr ibn Yahya.
+
+
+        Al-Bukhari said, with his chain, from Yazid ibn Abi ''Ubayd: I said to Salama ibn al-Akwa'': "On what did you give your pledge to the Messenger of Allah ﷺ on the day of al-Hudaybiya?" He said: "To die." Muslim reported it, from the hadith of Yazid ibn Abi ''Ubayd. In the Sahih of Muslim, from Salama: he gave the pledge three times, among the first of the people, in the middle of them and among the last. In the Sahih, from Ma''qil ibn Yasar: he was holding the branches of the tree away from the face of the Messenger of Allah ﷺ while he was taking the people''s pledge. The first to give the pledge to the Messenger of Allah ﷺ that day was Abu Sinan, who is Wahb ibn Mihsan, the brother of ''Ukkasha ibn Mihsan; it is also said Sinan ibn Abi Sinan.'
+      id: 'Al-Bukhari berkata, dengan sanadnya, dari ''Abbad bin Tamim: ketika terjadi hari al-Harrah dan orang-orang berbaiat kepada ''Abdullah bin Hanzhalah, Ibnu Zaid berkata: "Atas apa Ibnu Hanzhalah membaiat orang-orang?" Dikatakan kepadanya: "Untuk mati." Ia berkata: "Aku tidak berbaiat atas hal itu kepada seorang pun setelah Rasulullah ﷺ." Ia telah ikut al-Hudaibiyah bersama beliau. Al-Bukhari meriwayatkannya pula, demikian juga Muslim, melalui beberapa jalur, dari ''Amr bin Yahya.
+
+
+        Al-Bukhari berkata, dengan sanadnya, dari Yazid bin Abi ''Ubaid: aku berkata kepada Salamah bin al-Akwa'': "Atas apa kalian berbaiat kepada Rasulullah ﷺ pada hari al-Hudaibiyah?" Ia berkata: "Untuk mati." Muslim meriwayatkannya, dari hadits Yazid bin Abi ''Ubaid. Dalam Shahih Muslim, dari Salamah: ia berbaiat tiga kali, di antara orang-orang pertama, di tengah mereka dan di antara yang terakhir. Dalam ash-Shahih, dari Ma''qil bin Yasar: ia memegangi dahan-dahan pohon itu dari wajah Rasulullah ﷺ ketika beliau membaiat orang-orang. Orang pertama yang berbaiat kepada Rasulullah ﷺ hari itu adalah Abu Sinan, yaitu Wahb bin Mihshan, saudara ''Ukkasyah bin Mihshan; dikatakan pula Sinan bin Abi Sinan.'
+  - kind: text
+    folded: false
+    page: 172
+    quran_refs: []
+    text_ar: 'وقال البخاري: حدّثنى شجاع بن الوليد سمع النّضر بن محمد حدثنا صخر بن الربيع عن نافع قال: إن الناس يتحدثون أن ابن عمر أسلم قبل عمر وليس كذلك، ولكن عمر يوم الحديبيّة أرسل عبد الله الى فرس له عند رجل من الأنصار أن يأتى به ليقاتل عليه، ورسول الله ﷺ يبايع عند الشجرة، وعمر لا يدرى بذلك، فبايعه عبد الله، فانطلق فذهب معه حتى بايع رسول الله ﷺ، وهي التي تحدّث الناس أن ابن عمر أسلم قبل عمر. وقال هشام بن عمّار حدثنا الوليد ابن مسلم حدثنا عمر بن محمد العمرى أخبرنى نافع عن ابن عمر أن الناس كانوا مع النبي ﷺ يوم الحديبيّة تفرقوا في ظلال الشجرة فإذا الناس محدقون بالنبيّ ﷺ فقال يا عبد الله انظر ما شأن الناس قد أحدقوا برسول الله ﷺ فوجدهم يبايعون فبايع ثم رجع الى عمر فخرج فبايع. تفرد به البخاري من هذين الوجهين'
+    text:
+      fr: 'Al-Bukhārī dit, avec sa chaîne, de Nāfiʿ : les gens racontent qu''Ibn ʿUmar embrassa l''islam avant ʿUmar, et il n''en est pas ainsi. Mais ʿUmar, le jour d''al-Ḥudaybiya, envoya ʿAbd Allāh vers un cheval à lui, qui était chez un homme des Anṣār, pour l''amener et combattre dessus. Le Messager d''Allah ﷺ recevait le serment près de l''arbre, et ʿUmar ne le savait pas. ʿAbd Allāh lui prêta serment, puis ʿUmar partit et alla avec lui, jusqu''à prêter serment au Messager d''Allah ﷺ. C''est de là que les gens racontent qu''Ibn ʿUmar embrassa l''islam avant ʿUmar.
+
+
+        Hishām ibn ʿAmmār dit, avec sa chaîne, d''Ibn ʿUmar : les gens qui étaient avec le Prophète ﷺ le jour d''al-Ḥudaybiya s''étaient dispersés à l''ombre des arbres. Voilà que les gens entouraient le Prophète ﷺ. Il dit : « Ô ʿAbd Allāh, regarde ce qu''ont les gens à entourer le Messager d''Allah ﷺ. » Il les trouva en train de prêter serment ; il prêta serment, puis revint à ʿUmar, qui sortit et prêta serment. Al-Bukhārī est seul à le rapporter par ces deux voies.'
+      en: 'Al-Bukhari said, with his chain, from Nafi'': people say that Ibn ''Umar embraced Islam before ''Umar, and it is not so. Rather, ''Umar on the day of al-Hudaybiya sent ''Abd Allah to a horse of his that was with a man of the Ansar, to bring it so that he might fight on it. The Messenger of Allah ﷺ was taking the pledge by the tree, and ''Umar did not know of that. ''Abd Allah gave him the pledge, then ''Umar set off and went with him, until he gave the pledge to the Messenger of Allah ﷺ. It is because of this that people say that Ibn ''Umar embraced Islam before ''Umar.
+
+
+        Hisham ibn ''Ammar said, with his chain, from Ibn ''Umar: the people who were with the Prophet ﷺ on the day of al-Hudaybiya had scattered in the shade of the trees. And there were the people surrounding the Prophet ﷺ. He said: "O ''Abd Allah, see what is the matter with the people, that they have surrounded the Messenger of Allah ﷺ." He found them giving the pledge; he gave the pledge, then went back to ''Umar, who went out and gave the pledge. Al-Bukhari alone reported it by these two paths.'
+      id: 'Al-Bukhari berkata, dengan sanadnya, dari Nafi'': orang-orang menceritakan bahwa Ibnu ''Umar masuk Islam sebelum ''Umar, padahal tidak demikian. Tetapi ''Umar, pada hari al-Hudaibiyah, mengutus ''Abdullah kepada seekor kuda miliknya yang ada pada seorang Anshar, untuk membawanya agar ia berperang di atasnya. Rasulullah ﷺ sedang membaiat di dekat pohon, dan ''Umar tidak mengetahuinya. ''Abdullah pun berbaiat kepada beliau, lalu ''Umar berangkat dan pergi bersamanya hingga berbaiat kepada Rasulullah ﷺ. Karena itulah orang-orang menceritakan bahwa Ibnu ''Umar masuk Islam sebelum ''Umar.
+
+
+        Hisyam bin ''Ammar berkata, dengan sanadnya, dari Ibnu ''Umar: orang-orang yang bersama Nabi ﷺ pada hari al-Hudaibiyah berpencar di naungan pepohonan. Tiba-tiba orang-orang mengelilingi Nabi ﷺ. Ia berkata: "Wahai ''Abdullah, lihatlah ada apa dengan orang-orang, mereka telah mengelilingi Rasulullah ﷺ." Ia mendapati mereka sedang berbaiat; maka ia berbaiat, kemudian kembali kepada ''Umar, lalu ''Umar keluar dan berbaiat. Al-Bukhari sendirian meriwayatkannya melalui dua jalur ini.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا قال النبي ﷺ لأهل الحديبية؟
+      fr: Que dit le Prophète ﷺ aux gens d'al-Ḥudaybiya ?
+      en: What did the Prophet ﷺ say to the people of al-Hudaybiya?
+      id: Apa sabda Nabi ﷺ kepada orang-orang al-Hudaibiyah?
+    options:
+      ar:
+      - أنتم خير أهل الأرض
+      - أنتم أكثر الناس
+      - أنتم آخر الناس
+      - أنتم ضيوف قريش
+      fr:
+      - Vous êtes les meilleurs des gens de la terre
+      - Vous êtes les plus nombreux
+      - Vous êtes les derniers des gens
+      - Vous êtes les hôtes de Quraysh
+      en:
+      - You are the best of the people of the earth
+      - You are the most numerous
+      - You are the last of people
+      - You are the guests of Quraysh
+      id:
+      - Kalian sebaik-baik penduduk bumi
+      - Kalian paling banyak
+      - Kalian orang-orang terakhir
+      - Kalian tamu Quraisy
+  - block: 2
+    question:
+      ar: ماذا قال والد سعيد بن المسيب عن الشجرة في العام التالي؟
+      fr: Que dit le père de Saʿīd ibn al-Musayyib de l'arbre, l'année suivante ?
+      en: What did the father of Sa'id ibn al-Musayyib say of the tree the next year?
+      id: Apa kata ayah Sa'id bin al-Musayyib tentang pohon itu tahun berikutnya?
+    options:
+      ar:
+      - نسيناها فلم نقدر عليها
+      - قطعها عمر
+      - بنينا عندها مسجدا
+      - صلينا تحتها
+      fr:
+      - Nous l'avions oublié et ne pûmes le retrouver
+      - ʿUmar l'avait coupé
+      - Nous y bâtîmes une mosquée
+      - Nous priâmes dessous
+      en:
+      - We had forgotten it and could not find it
+      - '''Umar had cut it down'
+      - We built a mosque there
+      - We prayed under it
+      id:
+      - Kami telah lupa dan tidak dapat menemukannya
+      - '''Umar telah menebangnya'
+      - Kami membangun masjid di sana
+      - Kami shalat di bawahnya
+  - block: 4
+    question:
+      ar: من بايع أولا يوم الحديبية، عمر أم ابنه عبد الله؟
+      fr: Qui prêta serment le premier à al-Ḥudaybiya, ʿUmar ou son fils ʿAbd Allāh ?
+      en: Who gave the pledge first at al-Hudaybiya, 'Umar or his son 'Abd Allah?
+      id: Siapa yang lebih dahulu berbaiat di al-Hudaibiyah, 'Umar atau putranya 'Abdullah?
+    options:
+      ar:
+      - ابنه عبد الله
+      - عمر
+      - بايعا معا
+      - لم يبايعا
+      fr:
+      - Son fils ʿAbd Allāh
+      - ʿUmar
+      - Tous deux ensemble
+      - Aucun des deux
+      en:
+      - His son 'Abd Allah
+      - '''Umar'
+      - Both together
+      - Neither of them
+      id:
+      - Putranya, 'Abdullah
+      - '''Umar'
+      - Keduanya bersama
+      - Tidak keduanya

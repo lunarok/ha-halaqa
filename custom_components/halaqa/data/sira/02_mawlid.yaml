@@ -1,0 +1,1652 @@
+format: halaqa-sira/1
+chapter:
+  id: mawlid
+  order: 2
+  title:
+    ar: مولده ﷺ
+    fr: Sa naissance ﷺ
+    en: His birth ﷺ
+    id: Kelahirannya ﷺ
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 2, p. 259-272, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: mawlid.01
+  title:
+    ar: يوم مولده ﷺ
+    fr: Le jour de sa naissance ﷺ
+    en: The day of his birth ﷺ
+    id: Hari kelahirannya ﷺ
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 259
+    quran_refs: []
+    text_ar: §باب مولد رسول الله ﷺ§ ولد صلوات الله عليه وسلامه يوم الاثنين. لما رواه مسلم في صحيحه من حديث غيلان بن جرير بن عبد الله بن معبد الزمانى عن أبى قتادة أن أعرابيا قال يا رسول الله، ما تقول في صوم يوم الاثنين فقال «ذاك يوم ولدت فيه وانزل على فيه».
+    text:
+      fr: 'Chapitre de la naissance du Messager d''Allah ﷺ
+
+
+        Il naquit, que les prières d''Allah et Son salut soient sur lui, un lundi. En effet, Muslim a rapporté dans son Ṣaḥīḥ, du hadith de Ghaylān ibn Jarīr ibn ʿAbd Allāh ibn Maʿbad az-Zimmānī, d''après Abū Qatāda, qu''un bédouin dit : « Ô Messager d''Allah, que dis-tu du jeûne du lundi ? » Il répondit : « C''est un jour où je suis né et où l''on a fait descendre sur moi [la révélation]. »'
+      en: 'Chapter of the birth of the Messenger of Allah ﷺ
+
+
+        He was born, may the prayers of Allah and His peace be upon him, on a Monday. For Muslim reported in his Sahih, from the hadith of Ghaylan ibn Jarir ibn ''Abdullah ibn Ma''bad az-Zimmani, from Abu Qatada, that a bedouin said: "O Messenger of Allah, what do you say about fasting on Monday?" He said: "That is a day on which I was born and on which [revelation] was sent down to me."'
+      id: 'Bab kelahiran Rasulullah ﷺ
+
+
+        Beliau lahir, semoga selawat dan salam Allah atasnya, pada hari Senin. Hal itu karena Muslim meriwayatkan dalam Shahih-nya, dari hadis Ghailan bin Jarir bin ''Abdullah bin Ma''bad az-Zimmani, dari Abu Qatadah, bahwa seorang badui berkata: "Wahai Rasulullah, apa pendapatmu tentang puasa hari Senin?" Beliau bersabda: "Itulah hari aku dilahirkan dan hari diturunkan [wahyu] kepadaku."'
+  - kind: text
+    folded: false
+    page: 259
+    quran_refs: []
+    text_ar: 'وقال الامام أحمد حدثنا موسى بن داود حدثنا ابن لهيعة عن خالد بن أبى عمران عن حنش الصنعاني عن ابن عباس قال: ولد رسول الله ﷺ يوم الاثنين، واستنبئ يوم الاثنين، وخرج مهاجرا من مكة الى المدينة يوم الاثنين، وقدم المدينة يوم الاثنين، وتوفى يوم الاثنين، ورفع الحجر الأسود يوم الاثنين.'
+    text:
+      fr: 'L''imam Aḥmad dit : Mūsā ibn Dāwūd nous a rapporté : Ibn Lahīʿa nous a rapporté, d''après Khālid ibn Abī ʿImrān, d''après Ḥanash aṣ-Ṣanʿānī, d''après Ibn ʿAbbās, qui dit : le Messager d''Allah ﷺ naquit un lundi, devint prophète un lundi, sortit de La Mecque pour émigrer à Médine un lundi, arriva à Médine un lundi, mourut un lundi, et c''est un lundi qu''il souleva la Pierre noire.'
+      en: 'Imam Ahmad said: Musa ibn Dawud narrated to us: Ibn Lahi''a narrated to us, from Khalid ibn Abi ''Imran, from Hanash as-San''ani, from Ibn ''Abbas, who said: the Messenger of Allah ﷺ was born on a Monday, was made a prophet on a Monday, left Mecca as an emigrant to Medina on a Monday, arrived in Medina on a Monday, died on a Monday, and lifted the Black Stone on a Monday.'
+      id: 'Imam Ahmad berkata: Musa bin Dawud menceritakan kepada kami: Ibnu Lahi''ah menceritakan kepada kami, dari Khalid bin Abi ''Imran, dari Hanasy ash-Shan''ani, dari Ibnu ''Abbas, ia berkata: Rasulullah ﷺ lahir pada hari Senin, diangkat menjadi nabi pada hari Senin, keluar berhijrah dari Makkah ke Madinah pada hari Senin, tiba di Madinah pada hari Senin, wafat pada hari Senin, dan mengangkat Hajar Aswad pada hari Senin.'
+  - kind: chain
+    folded: true
+    page: 260
+    quran_refs:
+    - '5:3'
+    - '5:3'
+    text_ar: تفرد به أحمد ورواه عمرو بن بكير عن ابن لهيعة وزاد نزلت سورة المائدة يوم الاثنين ﴿الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ﴾ وهكذا رواه بعضهم عن موسى بن داود به وزاد أيضا وكانت وقعة بدر يوم الاثنين. وممن قال هذا يزيد بن حبيب وهذا منكر جدا. قال ابن عساكر والمحفوظ ان بدرا ونزول ﴿الْيَوْمَ أَكْمَلْتُ لَكُمْ دِينَكُمْ﴾ يوم الجمعة وصدق ابن عساكر. وروى عبد الله بن عمر عن كريب عن ابن عباس ولد رسول الله ﷺ يوم الاثنين وتوفى يوم الاثنين. وهكذا روى من غير هذا الوجه عن ابن عباس انه ولد يوم الاثنين.
+    text:
+      fr: 'Aḥmad est seul à le rapporter. ʿAmr ibn Bukayr l''a rapporté d''Ibn Lahīʿa et ajoute : la sourate al-Māʾida descendit un lundi, « {Aujourd''hui J''ai rendu complète pour vous votre religion} ». Certains l''ont rapporté ainsi de Mūsā ibn Dāwūd et ajoutent aussi : la bataille de Badr eut lieu un lundi. Parmi ceux qui l''ont dit est Yazīd ibn Ḥabīb. Cela est très réprouvé. Ibn ʿAsākir dit : ce qui est conservé est que Badr et la descente de « {Aujourd''hui J''ai rendu complète pour vous votre religion} » eurent lieu un vendredi. Et Ibn ʿAsākir a dit vrai.
+
+
+        ʿAbd Allāh ibn ʿUmar a rapporté, avec sa chaîne, d''Ibn ʿAbbās : le Messager d''Allah ﷺ naquit un lundi et mourut un lundi. On a rapporté ainsi, par une autre voie, d''Ibn ʿAbbās, qu''il naquit un lundi.'
+      en: 'Ahmad alone reports it. ''Amr ibn Bukayr reported it from Ibn Lahi''a and adds: the sura al-Ma''ida came down on a Monday, "{Today I have made your religion complete for you}". Some reported it so from Musa ibn Dawud and add also: the battle of Badr was on a Monday. Among those who said this is Yazid ibn Habib. This is very objectionable. Ibn ''Asakir said: what is preserved is that Badr and the descent of "{Today I have made your religion complete for you}" were on a Friday. And Ibn ''Asakir spoke the truth.
+
+
+        ''Abdullah ibn ''Umar reported, with his chain, from Ibn ''Abbas: the Messenger of Allah ﷺ was born on a Monday and died on a Monday. It has been reported so, by another route, from Ibn ''Abbas, that he was born on a Monday.'
+      id: 'Hanya Ahmad yang meriwayatkannya. ''Amr bin Bukair meriwayatkannya dari Ibnu Lahi''ah dan menambahkan: surah al-Ma''idah turun pada hari Senin, "{Pada hari ini Aku telah melengkapkan bagi kalian agama kalian}". Sebagian orang meriwayatkannya demikian dari Musa bin Dawud dan juga menambahkan: perang Badar terjadi pada hari Senin. Di antara yang mengatakan ini adalah Yazid bin Habib. Ini sangat mungkar. Ibnu ''Asakir berkata: yang terpelihara adalah bahwa Badar dan turunnya "{Pada hari ini Aku telah melengkapkan bagi kalian agama kalian}" terjadi pada hari Jumat. Ibnu ''Asakir benar.
+
+
+        ''Abdullah bin ''Umar meriwayatkan, dengan sanadnya, dari Ibnu ''Abbas: Rasulullah ﷺ lahir pada hari Senin dan wafat pada hari Senin. Demikian diriwayatkan dari jalur lain dari Ibnu ''Abbas, bahwa beliau lahir pada hari Senin.'
+  - kind: text
+    folded: false
+    page: 260
+    quran_refs: []
+    text_ar: وهذا ما لا خلاف فيه انه ولد ﷺ يوم الاثنين.
+    text:
+      fr: 'Il n''y a pas de divergence à ce sujet : il naquit ﷺ un lundi.'
+      en: 'There is no disagreement about this: he was born ﷺ on a Monday.'
+      id: 'Tentang ini tidak ada perselisihan: beliau ﷺ lahir pada hari Senin.'
+  - kind: discussion
+    folded: true
+    page: 260
+    quran_refs: []
+    text_ar: وأبعد بل اخطأ من قال ولد يوم الجمعة لسبع عشرة خلت من ربيع الأول نقله الحافظ ابن دحية فيما قرأه في كتاب أعلام الروي باعلام الهدى لبعض الشيعة. ثم شرع ابن دحية في تضعيفه وهو جدير بالتضعيف إذ هو خلاف النص.
+    text:
+      fr: 'Il est loin du vrai, et même il se trompe, celui qui a dit : il naquit un vendredi, le dix-sept de rabīʿ al-awwal. Le ḥāfiẓ Ibn Diḥya l''a transmis, d''après ce qu''il a lu dans le livre Iʿlām ar-rāwī bi-aʿlām al-hudā, d''un auteur chiite. Puis Ibn Diḥya s''est mis à l''affaiblir, et cela mérite d''être affaibli, car c''est contraire au texte établi.'
+      en: 'He is far from the truth, indeed he is mistaken, who said: he was born on a Friday, on the seventeenth of Rabi'' al-Awwal. The hafiz Ibn Dihya transmitted it, from what he read in the book I''lam ar-rawi bi-a''lam al-huda, by a Shi''i author. Then Ibn Dihya set about weakening it, and it deserves to be weakened, for it is contrary to the established text.'
+      id: 'Jauh dari kebenaran, bahkan keliru, orang yang berkata: beliau lahir pada hari Jumat, tanggal tujuh belas Rabiulawal. Al-hafizh Ibnu Dihyah menukilnya dari apa yang ia baca dalam kitab I''lam ar-Rawi bi A''lam al-Huda karya seorang Syiah. Kemudian Ibnu Dihyah melemahkannya, dan itu memang layak dilemahkan, karena bertentangan dengan nas.'
+  - kind: text
+    folded: false
+    page: 260
+    quran_refs: []
+    text_ar: ثم الجمهور على أن ذلك كان في شهر ربيع الأول فقيل لليلتين خلتا منه قاله ابن عبد البر في الاستيعاب ورواه الواقدي عن أبى معشر نجيح بن عبد الرحمن المدني.
+    text:
+      fr: 'Ensuite, la majorité est d''avis que ce fut au mois de Rabīʿ al-awwal. On a dit : quand deux nuits en furent passées. Ibn ʿAbd al-Barr l''a dit dans al-Istīʿāb, et al-Wāqidī l''a rapporté d''après Abū Maʿshar Najīḥ ibn ʿAbd ar-Raḥmān al-Madanī.'
+      en: 'Next, the majority hold that it was in the month of Rabi'' al-awwal. It was said: when two nights of it had passed. Ibn ''Abd al-Barr said so in al-Isti''ab, and al-Waqidi reported it from Abu Ma''shar Najih ibn ''Abd ar-Rahman al-Madani.'
+      id: 'Kemudian, mayoritas berpendapat bahwa hal itu terjadi pada bulan Rabi''ul Awal. Dikatakan: setelah berlalu dua malam darinya. Ini dikatakan Ibnu ''Abdil Barr dalam al-Isti''ab, dan diriwayatkan al-Waqidi dari Abu Ma''syar Najih bin ''Abdurrahman al-Madani.'
+  - kind: variant
+    folded: true
+    page: 260
+    quran_refs: []
+    text_ar: وقيل لثمان خلون منه حكاه الحميدي عن ابن حزم. ورواه مالك وعقيل ويونس بن يزيد وغيرهم عن الزهري عن محمد بن جبير بن مطعم ونقل ابن عبد البر عن أصحاب التاريخ انهم صححوه وقطع به الحافظ الكبير محمد بن موسى الخوارزمي ورجحه الحافظ أبو الخطاب بن دحية في كتابه التنوير في مولد البشير النذير وقيل لعشر خلون منه نقله ابن دحية في كتابه ورواه ابن عساكر عن أبى جعفر الباقر ورواه مجالد عن الشعبي كما مر.
+    text:
+      fr: 'On a dit : le huit de ce mois. Al-Ḥumaydī l''a rapporté d''Ibn Ḥazm. Mālik, ʿUqayl, Yūnus ibn Yazīd et d''autres l''ont rapporté d''az-Zuhrī, de Muḥammad ibn Jubayr ibn Muṭʿim. Ibn ʿAbd al-Barr a transmis des auteurs d''histoire qu''ils l''ont tenu pour authentique ; le grand ḥāfiẓ Muḥammad ibn Mūsā al-Khwārizmī l''a affirmé avec certitude, et le ḥāfiẓ Abū al-Khaṭṭāb ibn Diḥya l''a jugé plus fondé dans son livre at-Tanwīr fī mawlid al-bashīr an-nadhīr.
+
+
+        On a dit : le dix de ce mois. Ibn Diḥya l''a transmis dans son livre, Ibn ʿAsākir l''a rapporté d''Abū Jaʿfar al-Bāqir, et Mujālid l''a rapporté d''ash-Shaʿbī, comme il a précédé.'
+      en: 'It was said: on the eighth of it. Al-Humaydi related it from Ibn Hazm. Malik, ''Uqayl, Yunus ibn Yazid and others reported it from az-Zuhri, from Muhammad ibn Jubayr ibn Mut''im. Ibn ''Abd al-Barr transmitted from the writers of history that they held it to be authentic; the great hafiz Muhammad ibn Musa al-Khwarizmi stated it with certainty, and the hafiz Abu al-Khattab ibn Dihya judged it the more likely in his book at-Tanwir fi mawlid al-bashir an-nadhir.
+
+
+        It was said: on the tenth of it. Ibn Dihya transmitted it in his book, Ibn ''Asakir reported it from Abu Ja''far al-Baqir, and Mujalid reported it from ash-Sha''bi, as has preceded.'
+      id: 'Dikatakan: tanggal delapan bulan itu. Al-Humaidi menuturkannya dari Ibnu Hazm. Malik, ''Uqail, Yunus bin Yazid dan lainnya meriwayatkannya dari az-Zuhri, dari Muhammad bin Jubair bin Muth''im. Ibnu ''Abdil Barr menukil dari para ahli sejarah bahwa mereka mensahihkannya; al-hafizh besar Muhammad bin Musa al-Khawarizmi memastikannya, dan al-hafizh Abu al-Khaththab bin Dihyah menguatkannya dalam kitabnya at-Tanwir fi Maulid al-Basyir an-Nadzir.
+
+
+        Dikatakan: tanggal sepuluh bulan itu. Ibnu Dihyah menukilnya dalam kitabnya, Ibnu ''Asakir meriwayatkannya dari Abu Ja''far al-Baqir, dan Mujalid meriwayatkannya dari asy-Sya''bi, seperti telah lalu.'
+  - kind: text
+    folded: false
+    page: 260
+    quran_refs: []
+    text_ar: 'وقيل لثنتى عشرة خلت منه نص عليه ابن إسحاق ورواه ابن أبى شيبة في مصنفه عن عفان عن سعيد بن مينا عن جابر وابن عباس انهما قالا: ولد رسول الله ﷺ عام الفيل يوم الاثنين الثامن عشر [حاشية: بهامش المصرية: قال مؤلفه: كذا رأيته الثامن عشر. وصوابه الثاني عشر.] من شهر ربيع الأول وفيه بعث وفيه عرج به الى السماء وفيه هاجر وفيه مات. وهذا هو المشهور عند الجمهور والله أعلم.'
+    text:
+      fr: 'Et l''on a dit : quand douze nuits en furent passées. Ibn Isḥāq l''a dit expressément. Ibn Abī Shayba l''a rapporté dans son Muṣannaf, d''après ʿAffān, d''après Saʿīd ibn Mīnā, d''après Jābir et Ibn ʿAbbās, qui dirent : le Messager d''Allah ﷺ naquit l''année de l''Éléphant, le lundi dix-huit [note de l''édition : dans la marge du manuscrit égyptien, l''auteur dit : « Je l''ai vu ainsi : dix-huit. Ce qui est juste, c''est douze. »] du mois de Rabīʿ al-awwal. C''est dans ce mois qu''il fut envoyé, dans ce mois qu''il fut élevé au ciel, dans ce mois qu''il émigra et dans ce mois qu''il mourut. C''est l''avis célèbre auprès de la majorité. Et Allah sait mieux.'
+      en: 'And it was said: when twelve nights of it had passed. Ibn Ishaq stated it plainly. Ibn Abi Shayba reported it in his Musannaf, from ''Affan, from Sa''id ibn Mina, from Jabir and Ibn ''Abbas, who both said: the Messenger of Allah ﷺ was born in the Year of the Elephant, on Monday the eighteenth [note of the edition: in the margin of the Egyptian manuscript, the author says: "I saw it so: the eighteenth. The correct reading is the twelfth."] of the month of Rabi'' al-awwal. In that month he was sent, in it he was raised to heaven, in it he emigrated and in it he died. This is the well-known view of the majority. And Allah knows best.'
+      id: 'Dan dikatakan: setelah berlalu dua belas malam darinya. Ibnu Ishaq menyatakannya dengan tegas. Ibnu Abi Syaibah meriwayatkannya dalam Mushannaf-nya, dari ''Affan, dari Sa''id bin Mina, dari Jabir dan Ibnu ''Abbas, keduanya berkata: Rasulullah ﷺ lahir pada Tahun Gajah, hari Senin tanggal delapan belas [catatan edisi: di pinggir naskah Mesir, penulisnya berkata: "Demikian aku melihatnya: kedelapan belas. Yang benar kedua belas."] bulan Rabi''ul Awal. Pada bulan itu beliau diutus, pada bulan itu beliau dinaikkan ke langit, pada bulan itu beliau berhijrah, dan pada bulan itu beliau wafat. Inilah pendapat yang masyhur pada mayoritas. Dan Allah lebih mengetahui.'
+  - kind: variant
+    folded: true
+    page: 260
+    quran_refs: []
+    text_ar: وقيل لسبعة عشر خلت منه كما نقله ابن دحية عن بعض الشيعة. وقيل لثمان بقين منه نقله ابن دحية من خط الوزير أبى رافع بن الحافظ أبى محمد بن حزم عن أبيه والصحيح عن ابن حزم الأول انه لثمان مضين منه كما نقله عنه الحميدي وهو اثبت. والقول الثاني انه ولد في رمضان نقله ابن عبد البر عن الزبير بن بكار وهو قول غريب جدا وكان مستنده انه عليه الصلاة والسلام أوحى اليه في رمضان بلا خلاف وذلك على رأس أربعين سنة من عمره فيكون مولده في رمضان وهذا فيه نظر والله اعلم. وقد روى خيثمة بن سليمان الحافظ عن خلف بن محمد كردوس الواسطي عن المعلى بن عبد الرحمن عن عبد الحميد بن جعفر عن الزهري عن عبيد الله بن عبد الله عن ابن عباس قال ولد رسول الله ﷺ يوم الاثنين في ربيع الأول وأنزلت عليه النبوة يوم الاثنين في أول شهر ربيع الأول وأنزلت عليه البقرة يوم الاثنين في ربيع الأول. وهذا غريب جدا رواه ابن عساكر.
+    text:
+      fr: 'On a dit : le dix-sept de ce mois, comme Ibn Diḥya l''a transmis d''un chiite. On a dit : quand il en restait huit nuits ; Ibn Diḥya l''a transmis de l''écriture du vizir Abū Rāfiʿ, fils du ḥāfiẓ Abū Muḥammad ibn Ḥazm, de son père. L''avis authentique d''Ibn Ḥazm est le premier, qu''il naquit quand huit nuits en étaient passées, comme al-Ḥumaydī l''a transmis de lui, et c''est le plus sûr.
+
+
+        Le second avis est qu''il naquit en Ramaḍān. Ibn ʿAbd al-Barr l''a transmis d''az-Zubayr ibn Bakkār. C''est un avis très étrange. Son appui est qu''il reçut la révélation, que la prière et la paix soient sur lui, en Ramaḍān, sans divergence, et cela au bout de quarante ans de sa vie, de sorte que sa naissance serait en Ramaḍān. Cela demande examen, et Allah sait mieux.
+
+
+        Le ḥāfiẓ Khaythama ibn Sulaymān a rapporté, avec sa chaîne, d''Ibn ʿAbbās : le Messager d''Allah ﷺ naquit un lundi de rabīʿ al-awwal, la prophétie lui fut descendue un lundi au début du mois de rabīʿ al-awwal, et al-Baqara lui fut descendue un lundi de rabīʿ al-awwal. C''est très étrange ; Ibn ʿAsākir l''a rapporté.'
+      en: 'It was said: on the seventeenth of it, as Ibn Dihya transmitted from a Shi''i. It was said: when eight nights of it remained; Ibn Dihya transmitted it from the handwriting of the vizier Abu Rafi'', son of the hafiz Abu Muhammad ibn Hazm, from his father. The authentic view from Ibn Hazm is the first, that it was when eight nights of it had passed, as al-Humaydi transmitted from him, and it is the surest.
+
+
+        The second view is that he was born in Ramadan. Ibn ''Abd al-Barr transmitted it from az-Zubayr ibn Bakkar. It is a very strange view. Its support is that he received the revelation, may prayer and peace be upon him, in Ramadan, without disagreement, and that was at the end of forty years of his life, so his birth would be in Ramadan. This calls for examination, and Allah knows best.
+
+
+        The hafiz Khaythama ibn Sulayman reported, with his chain, from Ibn ''Abbas: the Messenger of Allah ﷺ was born on a Monday in Rabi'' al-Awwal, prophethood was sent down upon him on a Monday at the beginning of the month of Rabi'' al-Awwal, and al-Baqara was sent down upon him on a Monday in Rabi'' al-Awwal. This is very strange; Ibn ''Asakir reported it.'
+      id: 'Dikatakan: tanggal tujuh belas bulan itu, seperti yang dinukil Ibnu Dihyah dari seorang Syiah. Dikatakan: ketika tersisa delapan malam darinya; Ibnu Dihyah menukilnya dari tulisan wazir Abu Rafi'', putra al-hafizh Abu Muhammad bin Hazm, dari ayahnya. Yang sahih dari Ibnu Hazm adalah yang pertama, yaitu ketika delapan malam darinya telah berlalu, seperti yang dinukil al-Humaidi darinya, dan itu yang paling kuat.
+
+
+        Pendapat kedua: beliau lahir pada bulan Ramadan. Ibnu ''Abdil Barr menukilnya dari az-Zubair bin Bakkar. Ini pendapat yang sangat gharib. Sandarannya adalah bahwa beliau, semoga selawat dan salam tercurah kepadanya, menerima wahyu pada bulan Ramadan tanpa perbedaan pendapat, dan itu di penghujung empat puluh tahun umurnya, sehingga kelahirannya pada bulan Ramadan. Ini perlu ditinjau, dan Allah lebih mengetahui.
+
+
+        Al-hafizh Khaitsamah bin Sulaiman meriwayatkan, dengan sanadnya, dari Ibnu ''Abbas: Rasulullah ﷺ lahir pada hari Senin di bulan Rabiulawal, kenabian diturunkan kepadanya pada hari Senin di awal bulan Rabiulawal, dan al-Baqarah diturunkan kepadanya pada hari Senin di bulan Rabiulawal. Ini sangat gharib; Ibnu ''Asakir meriwayatkannya.'
+  - kind: variant
+    folded: true
+    page: 261
+    quran_refs: []
+    text_ar: قال الزبير بن بكار حملت به أمه في أيام التشريق في شعب أبى طالب عند الجمرة الوسطى. وولد بمكة بالدار المعروفة بمحمد بن يوسف أخى الحجاج بن يوسف لثنتى عشرة ليلة خلت من شهر رمضان. ورواه الحافظ ابن عساكر من طريق محمد بن عثمان بن عقبة بن مكرم عن المسيب بن شريك عن شعيب بن شعيب عن أبيه عن جده قال حمل برسول الله ﷺ في يوم عاشوراء في المحرم وولد يوم الاثنين لثنتى عشرة ليلة خلت من شهر رمضان سنة ثلاث وعشرين من غزوة أصحاب الفيل. وذكر غيره ان الخيزران وهي أم هارون الرشيد لما حجت أمرت ببناء هذه الدار مسجدا. فهو يعرف بها اليوم. وذكر السهيليّ أن مولده عليه الصلاة والسلام كان في العشرين من نيسان. وهذا أعدل الزمان والفصول وذلك لسنة اثنتين وثمانين وثمانمائة لذي القرنين فيما ذكر أصحاب الزيج. وزعموا ان الطالع كان لعشرين درجة من الجدي وكان المشترى وزحل مقترنين في ثلاث درج من العقرب وهي درجة وسط السماء. وكان موافقا من البروج الحمل وكان ذلك عند طلوع القمر أول الليل نقله كله ابن دحية والله أعلم.
+    text:
+      fr: 'Az-Zubayr ibn Bakkār dit : sa mère le conçut pendant les jours de tashrīq, dans le ravin d''Abū Ṭālib, près de la stèle du milieu. Il naquit à la Mecque, dans la maison connue comme celle de Muḥammad ibn Yūsuf, frère d''al-Ḥajjāj ibn Yūsuf, le douze du mois de Ramaḍān. Le ḥāfiẓ Ibn ʿAsākir l''a rapporté, avec sa chaîne, de Shuʿayb ibn Shuʿayb, de son père, de son grand-père : le Messager d''Allah ﷺ fut conçu le jour de ʿĀshūrāʾ, en muḥarram, et naquit un lundi, le douze du mois de Ramaḍān, l''an vingt-trois après l''expédition des gens de l''Éléphant.
+
+
+        Un autre a mentionné qu''al-Khayzurān, la mère de Hārūn ar-Rashīd, ordonna, quand elle fit le pèlerinage, de faire de cette maison une mosquée ; elle est connue sous son nom aujourd''hui.
+
+
+        As-Suhaylī a mentionné que sa naissance, que la prière et la paix soient sur lui, eut lieu le vingt nīsān [avril], ce qui est le plus tempéré des temps et des saisons, en l''an huit cent quatre-vingt-deux de Dhū al-Qarnayn, selon ce qu''ont mentionné les auteurs de tables astronomiques. Ils ont prétendu que l''ascendant était au vingtième degré du Capricorne, que Jupiter et Saturne étaient en conjonction à trois degrés du Scorpion, qui est le degré du milieu du ciel, que cela correspondait, parmi les signes, au Bélier, et que c''était au lever de la lune, au début de la nuit. Ibn Diḥya a transmis tout cela, et Allah sait mieux.'
+      en: 'Az-Zubayr ibn Bakkar said: his mother conceived him during the days of tashriq, in the ravine of Abu Talib, near the middle pillar. He was born in Mecca, in the house known as that of Muhammad ibn Yusuf, brother of al-Hajjaj ibn Yusuf, on the twelfth of the month of Ramadan. The hafiz Ibn ''Asakir reported it, with his chain, from Shu''ayb ibn Shu''ayb, from his father, from his grandfather: the Messenger of Allah ﷺ was conceived on the day of ''Ashura'', in Muharram, and was born on a Monday, the twelfth of the month of Ramadan, in the year twenty-three after the expedition of the people of the Elephant.
+
+
+        Another mentioned that al-Khayzuran, the mother of Harun ar-Rashid, ordered when she made the pilgrimage that this house be built as a mosque; it is known by her name today.
+
+
+        As-Suhayli mentioned that his birth, may prayer and peace be upon him, was on the twentieth of Nisan [April], which is the most temperate of times and seasons, in the year eight hundred and eighty-two of Dhu al-Qarnayn, according to what the authors of astronomical tables mentioned. They claimed that the ascendant was at the twentieth degree of Capricorn, that Jupiter and Saturn were in conjunction at three degrees of Scorpio, which is the degree of the middle of the sky, that it corresponded, among the signs, to Aries, and that it was at the rising of the moon, at the beginning of the night. Ibn Dihya transmitted all of this, and Allah knows best.'
+      id: 'Az-Zubair bin Bakkar berkata: ibunya mengandungnya pada hari-hari tasyrik, di lembah Abu Thalib, dekat jumrah yang tengah. Beliau lahir di Makkah, di rumah yang dikenal sebagai rumah Muhammad bin Yusuf, saudara al-Hajjaj bin Yusuf, pada tanggal dua belas bulan Ramadan. Al-hafizh Ibnu ''Asakir meriwayatkannya, dengan sanadnya, dari Syu''aib bin Syu''aib, dari ayahnya, dari kakeknya: Rasulullah ﷺ dikandung pada hari Asyura, di bulan Muharam, dan lahir pada hari Senin, tanggal dua belas bulan Ramadan, tahun dua puluh tiga setelah penyerbuan pasukan gajah.
+
+
+        Yang lain menyebutkan bahwa al-Khaizuran, ibu Harun ar-Rasyid, ketika berhaji memerintahkan agar rumah ini dibangun menjadi masjid; hingga hari ini ia dikenal dengan namanya.
+
+
+        As-Suhaili menyebutkan bahwa kelahiran beliau, semoga selawat dan salam tercurah kepadanya, pada tanggal dua puluh Nisan [April], yaitu waktu dan musim yang paling seimbang, pada tahun delapan ratus delapan puluh dua Dzulqarnain, menurut yang disebutkan para penyusun tabel falak. Mereka menyatakan bahwa bintang yang terbit berada pada derajat kedua puluh Kaprikornus, bahwa Yupiter dan Saturnus berkonjungsi pada tiga derajat Skorpio, yaitu derajat tengah langit, bahwa itu bertepatan, di antara rasi-rasi, dengan Aries, dan bahwa itu terjadi saat bulan terbit di awal malam. Ibnu Dihyah menukil semua itu, dan Allah lebih mengetahui.'
+  quiz:
+  - block: 0
+    question:
+      ar: في أي يوم من الأسبوع ولد النبي ﷺ؟
+      fr: Quel jour de la semaine le Prophète ﷺ est-il né ?
+      en: On which day of the week was the Prophet ﷺ born?
+      id: Pada hari apa Nabi ﷺ lahir?
+    options:
+      ar:
+      - الاثنين
+      - الجمعة
+      - الخميس
+      - السبت
+      fr:
+      - Le lundi
+      - Le vendredi
+      - Le jeudi
+      - Le samedi
+      en:
+      - Monday
+      - Friday
+      - Thursday
+      - Saturday
+      id:
+      - Senin
+      - Jumat
+      - Kamis
+      - Sabtu
+  - block: 1
+    question:
+      ar: ماذا رفع النبي ﷺ يوم الاثنين في حديث ابن عباس؟
+      fr: Selon Ibn ʿAbbās, qu'est-ce que le Prophète ﷺ souleva un lundi ?
+      en: According to Ibn 'Abbas, what did the Prophet ﷺ lift on a Monday?
+      id: Menurut Ibnu 'Abbas, apa yang diangkat Nabi ﷺ pada hari Senin?
+    options:
+      ar:
+      - الحجر الأسود
+      - باب الكعبة
+      - راية قريش
+      - مقام إبراهيم
+      fr:
+      - La Pierre noire
+      - La porte de la Kaʿba
+      - L'étendard de Quraysh
+      - La station d'Ibrāhīm
+      en:
+      - The Black Stone
+      - The door of the Ka'ba
+      - The banner of Quraysh
+      - The station of Ibrahim
+      id:
+      - Hajar Aswad
+      - Pintu Ka'bah
+      - Panji Quraisy
+      - Maqam Ibrahim
+  - block: 5
+    question:
+      ar: في أي شهر ولد النبي ﷺ عند الجمهور؟
+      fr: En quel mois est né le Prophète ﷺ, selon la majorité ?
+      en: In which month was the Prophet ﷺ born, according to the majority?
+      id: Pada bulan apa Nabi ﷺ lahir menurut mayoritas?
+    options:
+      ar:
+      - ربيع الأول
+      - رمضان
+      - المحرم
+      - رجب
+      fr:
+      - Rabīʿ al-awwal
+      - Ramaḍān
+      - Muḥarram
+      - Rajab
+      en:
+      - Rabi' al-awwal
+      - Ramadan
+      - Muharram
+      - Rajab
+      id:
+      - Rabi'ul Awal
+      - Ramadan
+      - Muharam
+      - Rajab
+- id: mawlid.02
+  title:
+    ar: عام الفيل
+    fr: L'année de l'Éléphant
+    en: The Year of the Elephant
+    id: Tahun Gajah
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 261
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: وكان مولده عليه الصلاة والسلام عام الفيل وهذا هو المشهور عن الجمهور. قال إبراهيم بن المنذر الحزامي: وهو الّذي لا يشك فيه أحد من علمائنا انه عليه الصلاة والسلام ولد عام الفيل وبعث على رأس أربعين سنة من الفيل. وقد رواه البيهقي من حديث أبى إسحاق السبيعي عن سعيد بن جبير عن ابن عباس. قال: ولد رسول الله ﷺ عام الفيل'
+    text:
+      fr: 'Ibn Isḥāq dit : sa naissance, sur lui la prière et le salut, eut lieu l''année de l''Éléphant, et c''est l''avis célèbre de la majorité. Ibrāhīm ibn al-Mundhir al-Ḥizāmī dit : ce dont aucun de nos savants ne doute, c''est qu''il naquit, sur lui la prière et le salut, l''année de l''Éléphant, et qu''il fut envoyé quarante ans après l''Éléphant. Al-Bayhaqī l''a rapporté du hadith d''Abū Isḥāq as-Sabīʿī, d''après Saʿīd ibn Jubayr, d''après Ibn ʿAbbās, qui dit : le Messager d''Allah ﷺ naquit l''année de l''Éléphant.'
+      en: 'Ibn Ishaq said: his birth, upon him be prayer and peace, was in the Year of the Elephant, and this is the well-known view of the majority. Ibrahim ibn al-Mundhir al-Hizami said: what none of our scholars doubts is that he was born, upon him be prayer and peace, in the Year of the Elephant, and that he was sent forty years after the Elephant. Al-Bayhaqi reported it from the hadith of Abu Ishaq as-Sabi''i, from Sa''id ibn Jubayr, from Ibn ''Abbas, who said: the Messenger of Allah ﷺ was born in the Year of the Elephant.'
+      id: 'Ibnu Ishaq berkata: kelahirannya, semoga selawat dan salam atasnya, terjadi pada Tahun Gajah, dan inilah yang masyhur dari mayoritas. Ibrahim bin al-Mundzir al-Hizami berkata: yang tidak diragukan oleh seorang pun dari ulama kami adalah bahwa beliau, semoga selawat dan salam atasnya, lahir pada Tahun Gajah dan diutus empat puluh tahun setelah peristiwa Gajah. Al-Baihaqi meriwayatkannya dari hadis Abu Ishaq as-Sabi''i, dari Sa''id bin Jubair, dari Ibnu ''Abbas, ia berkata: Rasulullah ﷺ lahir pada Tahun Gajah.'
+  - kind: text
+    folded: false
+    page: 261
+    quran_refs: []
+    text_ar: 'وقال محمد بن إسحاق حدثني المطلب بن عبد الله بن قيس بن مخرمة عن أبيه عن جده قيس بن مخرمة قال ولدت انا ورسول الله ﷺ عام الفيل، كنا لدين. قال وسأل عثمان رضي الله عنه قباث بن أشيم أخا بنى يعمر بن ليث أنت أكبر أم رسول الله ﷺ؟ فقال: رسول الله ﷺ أكبر منى وانا أقدم منه في الميلاد. ورأيت خزق الفيل أخضر محيلا. ورواه الترمذي والحاكم من حديث محمد بن إسحاق به.'
+    text:
+      fr: 'Muḥammad ibn Isḥāq dit : al-Muṭṭalib ibn ʿAbd Allāh ibn Qays ibn Makhrama m''a rapporté, d''après son père, d''après son grand-père Qays ibn Makhrama, qui dit : je suis né, moi et le Messager d''Allah ﷺ, l''année de l''Éléphant ; nous étions du même âge. Il dit : ʿUthmān, qu''Allah l''agrée, demanda à Qubāth ibn Ashyam, des Banū Yaʿmar ibn Layth : « Es-tu plus grand, ou le Messager d''Allah ﷺ ? » Il répondit : « Le Messager d''Allah ﷺ est plus grand que moi, et je suis né avant lui. J''ai vu la fiente de l''éléphant, verte et altérée. » At-Tirmidhī et al-Ḥākim l''ont rapporté du hadith de Muḥammad ibn Isḥāq.'
+      en: 'Muhammad ibn Ishaq said: al-Muttalib ibn ''Abdullah ibn Qays ibn Makhrama narrated to me, from his father, from his grandfather Qays ibn Makhrama, who said: I was born, I and the Messenger of Allah ﷺ, in the Year of the Elephant; we were of one age. He said: ''Uthman, may Allah be pleased with him, asked Qubath ibn Ashyam, of the Banu Ya''mar ibn Layth: "Are you greater, or the Messenger of Allah ﷺ?" He said: "The Messenger of Allah ﷺ is greater than me, and I came before him in birth. I saw the elephant''s dung, green and altered." At-Tirmidhi and al-Hakim reported it from the hadith of Muhammad ibn Ishaq.'
+      id: 'Muhammad bin Ishaq berkata: al-Muththalib bin ''Abdullah bin Qais bin Makhramah menceritakan kepadaku, dari ayahnya, dari kakeknya, Qais bin Makhramah, ia berkata: aku dan Rasulullah ﷺ dilahirkan pada Tahun Gajah; kami sebaya. Ia berkata: ''Utsman radhiyallahu ''anhu bertanya kepada Qubats bin Asyyam, dari Bani Ya''mar bin Laits: "Engkau yang lebih besar atau Rasulullah ﷺ?" Ia menjawab: "Rasulullah ﷺ lebih besar dariku, dan aku lebih dahulu lahir daripada beliau. Aku melihat kotoran gajah itu, hijau dan telah berubah." At-Tirmidzi dan al-Hakim meriwayatkannya dari hadis Muhammad bin Ishaq.'
+  - kind: text
+    folded: false
+    page: 261
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق: وكان رسول الله ﷺ عام عكاظ ابن عشرين سنة. وقال ابن إسحاق: كان الفجار بعد الفيل بعشرين سنة. وكان بناء الكعبة بعد الفجار بخمسة عشر سنة، والمبعث بعد بنائها بخمس سنين.'
+    text:
+      fr: 'Ibn Isḥāq dit : le Messager d''Allah ﷺ avait vingt ans l''année de ʿUkāẓ.
+
+
+        Et Ibn Isḥāq dit : al-Fijār eut lieu vingt ans après l''Éléphant, la construction de la Kaʿba quinze ans après al-Fijār, et la mission prophétique cinq ans après sa construction.'
+      en: 'Ibn Ishaq said: the Messenger of Allah ﷺ was twenty years old in the year of ''Ukaz.
+
+
+        And Ibn Ishaq said: al-Fijar was twenty years after the Elephant, the building of the Ka''ba was fifteen years after al-Fijar, and the prophetic mission was five years after its building.'
+      id: 'Ibnu Ishaq berkata: Rasulullah ﷺ berumur dua puluh tahun pada tahun ''Ukazh.
+
+
+        Dan Ibnu Ishaq berkata: perang al-Fijar terjadi dua puluh tahun setelah peristiwa Gajah, pembangunan Ka''bah lima belas tahun setelah al-Fijar, dan pengutusan lima tahun setelah pembangunannya.'
+  - kind: variant
+    folded: true
+    page: 261
+    quran_refs: []
+    text_ar: 'وقال محمد بن جبير بن مطعم: كانت عكاظ بعد الفيل بخمس عشرة سنة، وبناء الكعبة بعد عكاظ بعشر سنين، والمبعث بعد بنائها بخمس عشرة سنة. وروى الحافظ البيهقي من حديث عبد العزيز بن أبى ثابت المديني حدثنا الزبير بن موسى عن أبى الحويرث قال سمعت عبد الملك بن مروان يقول لقباث بن أشيم الكناني ثم الليثي: يا قباث أنت أكبر أم رسول الله ﷺ؟ قال: رسول الله ﷺ أكبر منى، وانا أسن. ولد رسول الله ﷺ عام الفيل، ووقفت بى أمى على روث الفيل محيلا اعقله. وتنبأ رسول الله ﷺ على رأس أربعين سنة. وقال يعقوب بن سفيان حدثنا يحيى بن عبد الله بن بكير حدثنا نعيم يعنى ابن ميسرة - عن بعضهم عن سويد بن غفلة انه قال: انا لدة رسول الله ﷺ ولدت عام الفيل. قال البيهقي وقد روى عن سويد بن غفلة انه قال أنا أصغر من رسول الله ﷺ بسنتين. قال يعقوب وحدثنا إبراهيم بن المنذر حدثنا عبد العزيز بن ابى ثابت حدثني عبد الله بن عثمان بن ابى سليمان النوفلي عن أبيه عن محمد بن جبير بن مطعم. قال ولد رسول الله ﷺ عام الفيل، وكانت بعده عكاظ بخمس عشرة سنة، وبنى البيت على رأس خمس وعشرين سنة من الفيل، وتنبأ رسول الله ﷺ على رأس أربعين سنة من الفيل.'
+    text:
+      fr: 'Muḥammad ibn Jubayr ibn Muṭʿim dit : [la foire de] ʿUkāẓ eut lieu quinze ans après l''Éléphant, la construction de la Kaʿba dix ans après ʿUkāẓ, et la mission quinze ans après sa construction.
+
+
+        Le ḥāfiẓ al-Bayhaqī a rapporté, avec sa chaîne, d''Abū al-Ḥuwayrith : j''entendis ʿAbd al-Malik ibn Marwān dire à Qubāth ibn Ashyam al-Kinānī, puis al-Laythī : « Ô Qubāth, es-tu plus grand, ou le Messager d''Allah ﷺ ? » Il dit : « Le Messager d''Allah ﷺ est plus grand que moi, et je suis plus âgé. Le Messager d''Allah ﷺ naquit l''année de l''Éléphant, et ma mère s''arrêta avec moi devant les crottes de l''éléphant, vieilles d''un an, et je m''en souviens. Le Messager d''Allah ﷺ reçut la prophétie au bout de quarante ans. »
+
+
+        Yaʿqūb ibn Sufyān dit, avec sa chaîne, de Suwayd ibn Ghafala, qu''il dit : je suis de l''âge du Messager d''Allah ﷺ, je suis né l''année de l''Éléphant. Al-Bayhaqī dit : on a rapporté de Suwayd ibn Ghafala qu''il dit : je suis plus jeune que le Messager d''Allah ﷺ de deux ans. Yaʿqūb dit, avec une autre chaîne, de Muḥammad ibn Jubayr ibn Muṭʿim : le Messager d''Allah ﷺ naquit l''année de l''Éléphant ; ʿUkāẓ eut lieu quinze ans après ; la Maison fut construite au bout de vingt-cinq ans de l''Éléphant ; et le Messager d''Allah ﷺ reçut la prophétie au bout de quarante ans de l''Éléphant.'
+      en: 'Muhammad ibn Jubayr ibn Mut''im said: [the fair of] ''Ukaz was fifteen years after the Elephant, the building of the Ka''ba ten years after ''Ukaz, and the mission fifteen years after its building.
+
+
+        The hafiz al-Bayhaqi reported, with his chain, from Abu al-Huwayrith: I heard ''Abd al-Malik ibn Marwan say to Qubath ibn Ashyam al-Kinani, then al-Laythi: "O Qubath, are you greater, or the Messenger of Allah ﷺ?" He said: "The Messenger of Allah ﷺ is greater than I, and I am older. The Messenger of Allah ﷺ was born in the Year of the Elephant, and my mother stopped with me at the dung of the elephant, a year old, and I remember it. The Messenger of Allah ﷺ was given prophethood at the end of forty years."
+
+
+        Ya''qub ibn Sufyan said, with his chain, from Suwayd ibn Ghafala, that he said: I am of the age of the Messenger of Allah ﷺ, I was born in the Year of the Elephant. Al-Bayhaqi said: it has been reported from Suwayd ibn Ghafala that he said: I am younger than the Messenger of Allah ﷺ by two years. Ya''qub said, with another chain, from Muhammad ibn Jubayr ibn Mut''im: the Messenger of Allah ﷺ was born in the Year of the Elephant; ''Ukaz was fifteen years after it; the House was built at the end of twenty-five years from the Elephant; and the Messenger of Allah ﷺ was given prophethood at the end of forty years from the Elephant.'
+      id: 'Muhammad bin Jubair bin Muth''im berkata: [pasar] ''Ukazh terjadi lima belas tahun setelah peristiwa Gajah, pembangunan Ka''bah sepuluh tahun setelah ''Ukazh, dan pengutusan lima belas tahun setelah pembangunannya.
+
+
+        Al-hafizh al-Baihaqi meriwayatkan, dengan sanadnya, dari Abu al-Huwairits: aku mendengar ''Abdul Malik bin Marwan berkata kepada Qubats bin Asyyam al-Kinani, kemudian al-Laitsi: "Wahai Qubats, engkau yang lebih besar atau Rasulullah ﷺ?" Ia berkata: "Rasulullah ﷺ lebih besar daripada aku, dan aku lebih tua. Rasulullah ﷺ lahir pada tahun Gajah, dan ibuku berhenti bersamaku di kotoran gajah yang sudah berumur setahun, dan aku mengingatnya. Rasulullah ﷺ diangkat menjadi nabi di penghujung empat puluh tahun."
+
+
+        Ya''qub bin Sufyan berkata, dengan sanadnya, dari Suwaid bin Ghafalah, bahwa ia berkata: aku sebaya dengan Rasulullah ﷺ, aku lahir pada tahun Gajah. Al-Baihaqi berkata: diriwayatkan dari Suwaid bin Ghafalah bahwa ia berkata: aku lebih muda dua tahun daripada Rasulullah ﷺ. Ya''qub berkata, dengan sanad lain, dari Muhammad bin Jubair bin Muth''im: Rasulullah ﷺ lahir pada tahun Gajah; ''Ukazh terjadi lima belas tahun sesudahnya; Rumah itu dibangun di penghujung dua puluh lima tahun dari peristiwa Gajah; dan Rasulullah ﷺ diangkat menjadi nabi di penghujung empat puluh tahun dari peristiwa Gajah.'
+  - kind: text
+    folded: false
+    page: 262
+    quran_refs: []
+    text_ar: والمقصود أن رسول الله ﷺ ولد عام الفيل على قول الجمهور فقيل بعده بشهر، وقيل بأربعين يوما، وقيل بخمسين يوما - وهو أشهر -
+    text:
+      fr: 'Ce que l''on veut dire, c''est que le Messager d''Allah ﷺ naquit l''année de l''Éléphant, selon l''avis de la majorité. On a dit : un mois après, on a dit : quarante jours, et l''on a dit : cinquante jours, ce qui est le plus célèbre.'
+      en: 'The point is that the Messenger of Allah ﷺ was born in the Year of the Elephant, in the view of the majority. It was said: a month after it, it was said: forty days, and it was said: fifty days, which is the best known.'
+      id: 'Maksudnya, Rasulullah ﷺ lahir pada Tahun Gajah menurut pendapat mayoritas. Dikatakan: sebulan sesudahnya, dikatakan: empat puluh hari, dan dikatakan: lima puluh hari, dan ini yang lebih masyhur.'
+  - kind: variant
+    folded: true
+    page: 262
+    quran_refs: []
+    text_ar: 'وعن أبى جعفر الباقر كان قدوم الفيل للنصف من المحرم، ومولد رسول الله ﷺ بعده بخمس وخمسين ليلة، وقال آخرون بل كان عام الفيل قبل مولد رسول الله ﷺ بعشر سنين. قاله ابن أبزى. وقيل بثلاث وعشرين سنة رواه شعيب بن شعيب عن أبيه عن جده كما تقدم وقيل بعد الفيل بثلاثين سنة. قاله موسى بن عقبة عن الزهري رحمه الله. واختاره موسى بن عقبة أيضا رحمه الله. وقال أبو زكريا العجلاني: بعد الفيل بأربعين عاما، رواه ابن عساكر وهذا غريب جدا، واغرب منه ما قال خليفة بن خياط حدثني شعيب بن حبان عن عبد الواحد بن أبى عمرو عن الكلبي عن أبى صالح عن ابن عباس، قال: ولد رسول الله ﷺ قبل الفيل بخمس عشرة سنة وهذا حديث غريب ومنكر وضعيف أيضا،'
+    text:
+      fr: 'D''Abū Jaʿfar al-Bāqir : l''éléphant arriva au milieu de muḥarram, et la naissance du Messager d''Allah ﷺ eut lieu cinquante-cinq nuits après. D''autres ont dit : l''année de l''Éléphant était plutôt dix ans avant la naissance du Messager d''Allah ﷺ. Ibn Abzā l''a dit. On a dit : de vingt-trois ans ; Shuʿayb ibn Shuʿayb l''a rapporté de son père, de son grand-père, comme il a précédé. On a dit : trente ans après l''Éléphant ; Mūsā ibn ʿUqba l''a dit, d''az-Zuhrī, qu''Allah lui fasse miséricorde, et Mūsā ibn ʿUqba, qu''Allah lui fasse miséricorde, l''a choisi aussi. Abū Zakariyyā al-ʿAjlānī dit : quarante ans après l''Éléphant ; Ibn ʿAsākir l''a rapporté, et c''est très étrange. Plus étrange encore est ce qu''a dit Khalīfa ibn Khayyāṭ, avec sa chaîne, d''al-Kalbī, d''Abū Ṣāliḥ, d''Ibn ʿAbbās : le Messager d''Allah ﷺ naquit quinze ans avant l''Éléphant. C''est un hadith étrange, réprouvé et faible aussi.'
+      en: 'From Abu Ja''far al-Baqir: the coming of the elephant was in the middle of Muharram, and the birth of the Messenger of Allah ﷺ was fifty-five nights after it. Others said: rather, the Year of the Elephant was ten years before the birth of the Messenger of Allah ﷺ. Ibn Abza said it. It was said: by twenty-three years; Shu''ayb ibn Shu''ayb reported it from his father, from his grandfather, as has preceded. It was said: thirty years after the Elephant; Musa ibn ''Uqba said it, from az-Zuhri, may Allah have mercy on him, and Musa ibn ''Uqba, may Allah have mercy on him, also chose it. Abu Zakariyya al-''Ajlani said: forty years after the Elephant; Ibn ''Asakir reported it, and it is very strange. Stranger still is what Khalifa ibn Khayyat said, with his chain, from al-Kalbi, from Abu Salih, from Ibn ''Abbas: the Messenger of Allah ﷺ was born fifteen years before the Elephant. This is a strange hadith, objectionable and weak as well.'
+      id: 'Dari Abu Ja''far al-Baqir: kedatangan gajah terjadi pada pertengahan Muharam, dan kelahiran Rasulullah ﷺ lima puluh lima malam sesudahnya. Yang lain berkata: justru tahun Gajah terjadi sepuluh tahun sebelum kelahiran Rasulullah ﷺ. Ibnu Abza mengatakannya. Dikatakan: dua puluh tiga tahun; Syu''aib bin Syu''aib meriwayatkannya dari ayahnya, dari kakeknya, seperti telah lalu. Dikatakan: tiga puluh tahun setelah peristiwa Gajah; Musa bin ''Uqbah mengatakannya, dari az-Zuhri, semoga Allah merahmatinya, dan Musa bin ''Uqbah, semoga Allah merahmatinya, juga memilihnya. Abu Zakariyya al-''Ajlani berkata: empat puluh tahun setelah peristiwa Gajah; Ibnu ''Asakir meriwayatkannya, dan ini sangat gharib. Lebih gharib lagi adalah apa yang dikatakan Khalifah bin Khayyath, dengan sanadnya, dari al-Kalbi, dari Abu Shalih, dari Ibnu ''Abbas: Rasulullah ﷺ lahir lima belas tahun sebelum peristiwa Gajah. Ini hadis gharib, mungkar dan juga daif.'
+  - kind: text
+    folded: false
+    page: 262
+    quran_refs: []
+    text_ar: قال خليفة بن خياط والمجتمع عليه انه عليه السلام ولد عام الفيل.
+    text:
+      fr: 'Khalīfa ibn Khayyāṭ dit : ce sur quoi on s''accorde, c''est qu''il naquit, sur lui la paix, l''année de l''Éléphant.'
+      en: 'Khalifa ibn Khayyat said: what is agreed upon is that he was born, upon him be peace, in the Year of the Elephant.'
+      id: 'Khalifah bin Khayyath berkata: yang disepakati adalah bahwa beliau, ''alaihis salam, lahir pada Tahun Gajah.'
+  quiz:
+  - block: 0
+    question:
+      ar: في أي عام ولد النبي ﷺ؟
+      fr: En quelle année est né le Prophète ﷺ ?
+      en: In which year was the Prophet ﷺ born?
+      id: Pada tahun apa Nabi ﷺ lahir?
+    options:
+      ar:
+      - عام الفيل
+      - عام الحزن
+      - عام الفجار
+      - عام الفتح
+      fr:
+      - L'année de l'Éléphant
+      - L'année de la tristesse
+      - L'année d'al-Fijār
+      - L'année de la Conquête
+      en:
+      - The Year of the Elephant
+      - The Year of Sorrow
+      - The year of al-Fijar
+      - The year of the Conquest
+      id:
+      - Tahun Gajah
+      - Tahun Kesedihan
+      - Tahun al-Fijar
+      - Tahun Penaklukan
+  - block: 1
+    question:
+      ar: 'بم أجاب قباث حين سئل: أنت أكبر أم رسول الله ﷺ؟'
+      fr: Que répondit Qubāth quand on lui demanda qui était le plus grand ?
+      en: What did Qubath answer when asked who was greater?
+      id: Apa jawaban Qubats ketika ditanya siapa yang lebih besar?
+    options:
+      ar:
+      - رسول الله ﷺ أكبر مني وأنا أقدم منه في الميلاد
+      - أنا أكبر منه
+      - كنا في سن واحدة
+      - لا أدري
+      fr:
+      - Le Messager d'Allah ﷺ est plus grand que moi, et je suis né avant lui
+      - Je suis plus grand que lui
+      - Nous avions le même âge
+      - Je ne sais pas
+      en:
+      - The Messenger of Allah ﷺ is greater than me, and I was born before him
+      - I am greater than him
+      - We were the same age
+      - I do not know
+      id:
+      - Rasulullah ﷺ lebih besar dariku, dan aku lahir lebih dahulu
+      - Aku lebih besar darinya
+      - Kami sebaya
+      - Aku tidak tahu
+  - block: 4
+    question:
+      ar: كم يوما بعد الفيل كان مولده ﷺ على الأشهر؟
+      fr: Combien de jours après l'Éléphant naquit-il ﷺ, selon l'avis le plus célèbre ?
+      en: How many days after the Elephant was he ﷺ born, in the best-known view?
+      id: Berapa hari setelah peristiwa Gajah beliau ﷺ lahir menurut pendapat paling masyhur?
+    options:
+      ar:
+      - خمسون يوما
+      - أربعون يوما
+      - عشرة أيام
+      - مائة يوم
+      fr:
+      - Cinquante jours
+      - Quarante jours
+      - Dix jours
+      - Cent jours
+      en:
+      - Fifty days
+      - Forty days
+      - Ten days
+      - A hundred days
+      id:
+      - Lima puluh hari
+      - Empat puluh hari
+      - Sepuluh hari
+      - Seratus hari
+- id: mawlid.03
+  title:
+    ar: عبد الله وآمنة
+    fr: ʿAbd Allāh et Āmina
+    en: '''Abdullah and Amina'
+    id: '''Abdullah dan Aminah'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 262
+    quran_refs: []
+    text_ar: §صفة مولده الشريف عليه الصلاة والسلام§ قد تقدم ان عبد المطلب لما ذبح تلك الإبل المائة عن ولده عبد الله حين كان نذر ذبحه فسلمه الله تعالى لما كان قدر في الأزل من ظهور النبي الأمي ﷺ خاتم الرسل وسيد ولد آدم من صلبه، فذهب كما تقدم فزوجه أشرف عقيلة في قريش آمنة بنت وهب بن عبد مناف بن زهرة الزهرية، فحين دخل بها وافضى اليها حملت برسول الله ﷺ،
+    text:
+      fr: 'Comment eut lieu sa noble naissance, sur lui la prière et le salut
+
+
+        Il a été dit plus haut que ʿAbd al-Muṭṭalib égorgea ces cent chameaux à la place de son fils ʿAbd Allāh, lorsqu''il eut fait le vœu de l''immoler. Allah le Très-Haut le préserva, à cause de ce qu''Il avait décrété de toute éternité : que paraîtrait, issu de ses reins, le Prophète illettré ﷺ, sceau des messagers et maître des enfants d''Ādam. Puis, comme cela a précédé, il alla le marier à la plus noble des dames de Quraysh, Āmina bint Wahb ibn ʿAbd Manāf ibn Zuhra, az-Zuhriyya. Lorsqu''il fut entré chez elle et l''eut approchée, elle devint enceinte du Messager d''Allah ﷺ.'
+      en: 'How his noble birth took place, upon him be prayer and peace
+
+
+        It has gone before that ''Abd al-Muttalib slaughtered those hundred camels in place of his son ''Abdullah, when he had vowed to sacrifice him. Allah the Exalted kept him safe, because of what He had decreed from all eternity: that from his loins would appear the unlettered Prophet ﷺ, seal of the messengers and master of the children of Adam. Then, as has gone before, he went and married him to the noblest lady of Quraysh, Amina bint Wahb ibn ''Abd Manaf ibn Zuhra, az-Zuhriyya. When he went in to her and came to her, she conceived the Messenger of Allah ﷺ.'
+      id: 'Sifat kelahirannya yang mulia, semoga selawat dan salam atasnya
+
+
+        Telah lalu bahwa ''Abdul Muththalib menyembelih seratus unta itu sebagai ganti putranya, ''Abdullah, ketika ia telah bernazar untuk menyembelihnya. Allah Ta''ala menyelamatkannya karena apa yang telah Dia takdirkan sejak azali: akan tampilnya dari sulbinya Nabi yang ummi ﷺ, penutup para rasul dan pemimpin anak-anak Adam. Lalu, sebagaimana telah lalu, ia pergi dan menikahkannya dengan wanita Quraisy yang paling mulia, Aminah binti Wahb bin ''Abdu Manaf bin Zuhrah az-Zuhriyyah. Ketika ''Abdullah masuk kepadanya dan menggaulinya, ia mengandung Rasulullah ﷺ.'
+  - kind: text
+    folded: false
+    page: 262
+    quran_refs:
+    - 6:124
+    text_ar: 'وقد كانت أم قتال رقيقة بنت نوفل أخت ورقة بن نوفل توسمت ما كان بين عيني عبد الله قبل أن يجامع آمنة من النور، فودت أن يكون ذلك متصلا بها لما كانت تسمع من أخيها من البشارات بوجود محمد ﷺ، وانه قد أزف زمانه فعرضت نفسها عليه. قال بعضهم ليتزوجها وهو أظهر والله اعلم، فامتنع عليها فلما انتقل ذلك النور الباهر إلى آمنة بمواقعته إياها كأنه تندم على ما كانت عرضت عليه. فتعرض لها لتعاوده. فقالت لا حاجة لي فيك وتأسفت على ما فاتها من ذلك وأنشدت في ذلك ما قدمناه من الشعر الفصيح البليغ. وهذه الصيانة لعبد الله ليست له وإنما هي لرسول الله ﷺ، فإنه كما قال تعالى ﴿اللهُ أَعْلَمُ حَيْثُ يَجْعَلُ رِسالَتَهُ﴾ وقد تقدم الحديث المروي من طريق جيد أنه قال عليه الصلاة والسلام: «ولدت من نكاح لا من سفاح»'
+    text:
+      fr: 'Umm Qitāl Ruqayqa bint Nawfal, la sœur de Waraqa ibn Nawfal, avait remarqué la lumière qui se trouvait entre les yeux de ʿAbd Allāh avant qu''il ne s''unît à Āmina. Elle aurait voulu que cela lui revînt, à cause des bonnes annonces qu''elle entendait de son frère sur l''existence de Muḥammad ﷺ et sur l''approche de son temps. Elle s''offrit donc à lui. Certains ont dit : pour qu''il l''épousât, et c''est le plus évident, et Allah sait mieux. Il refusa. Lorsque cette lumière éclatante fut passée à Āmina par son union avec elle, il parut regretter ce que cette femme lui avait offert. Il se présenta à elle pour qu''elle le lui proposât de nouveau, mais elle dit : « Je n''ai plus besoin de toi. » Elle s''affligea de ce qui lui avait échappé et récita à ce sujet les vers éloquents que nous avons rapportés. Cette préservation de ʿAbd Allāh n''était pas pour lui, mais pour le Messager d''Allah ﷺ, car il en est comme l''a dit le Très-Haut : {Allah sait mieux où placer Son message} Il a déjà été cité le hadith rapporté par une bonne voie où il dit, sur lui la prière et le salut : « Je suis né d''un mariage, non d''une fornication. »'
+      en: 'Umm Qital Ruqayqa bint Nawfal, the sister of Waraqa ibn Nawfal, had noticed the light that was between the eyes of ''Abdullah before he came to Amina. She wished that it might be joined to her, because of the good news she used to hear from her brother about the coming of Muhammad ﷺ and that his time was near. So she offered herself to him. Some said: for him to marry her, and that is the clearest, and Allah knows best. He refused her. When that dazzling light had passed to Amina through his coming to her, he seemed to regret what the woman had offered him. He came before her so that she might offer it again, but she said: "I have no need of you." She grieved for what had escaped her and recited about it the eloquent verses we quoted before. This protection of ''Abdullah was not for him but for the Messenger of Allah ﷺ, for it is as the Exalted said: {Allah knows best where to place His message} The hadith reported by a good route has already been cited, in which he said, upon him be prayer and peace: "I was born of marriage, not of fornication."'
+      id: 'Ummu Qital Ruqaiqah binti Naufal, saudari Waraqah bin Naufal, telah melihat cahaya yang ada di antara kedua mata ''Abdullah sebelum ia menggauli Aminah. Ia ingin agar hal itu tersambung dengannya, karena kabar-kabar gembira yang ia dengar dari saudaranya tentang akan adanya Muhammad ﷺ dan bahwa masanya telah dekat. Maka ia menawarkan dirinya kepada ''Abdullah. Sebagian mengatakan: agar ''Abdullah menikahinya, dan ini yang lebih jelas, dan Allah lebih mengetahui. ''Abdullah menolaknya. Ketika cahaya yang gemilang itu telah berpindah kepada Aminah karena ia menggaulinya, ia seakan menyesali apa yang pernah ditawarkan perempuan itu. Ia menemuinya agar perempuan itu mengulangi tawarannya, tetapi perempuan itu berkata: "Aku tidak ada keperluan lagi denganmu." Ia bersedih atas apa yang luput darinya dan melantunkan tentang itu syair fasih yang telah kami kemukakan. Penjagaan terhadap ''Abdullah ini bukan untuknya, melainkan untuk Rasulullah ﷺ, sebab halnya seperti firman-Nya Ta''ala: {Allah lebih mengetahui di mana Dia menempatkan risalah-Nya} Telah lalu pula hadis yang diriwayatkan melalui jalur yang baik bahwa beliau, semoga selawat dan salam atasnya, bersabda: "Aku dilahirkan dari pernikahan, bukan dari perzinaan."'
+  - kind: text
+    folded: false
+    page: 263
+    quran_refs: []
+    text_ar: 'والمقصود أن أمه حين حملت به توفى أبوه عبد الله وهو حمل في بطن أمه على المشهور. قال محمد ابن سعد حدثنا محمد بن عمر - هو الواقدي - حدثنا موسى بن عبيدة اليزيدي. وحدثنا سعيد بن أبى زيد عن أيوب بن عبد الرحمن بن أبى صعصعة. قال: خرج عبد الله بن عبد المطلب إلى الشام إلى غزة في عير من عيرات قريش يحملونه تجارات، ففرغوا من تجاراتهم ثم انصرفوا فمروا بالمدينة وعبد الله ابن عبد المطلب يومئذ مريض، فقال أتخلف عند أخوالى بنى عدي بن النجار، فأقام عندهم مريضا شهرا ومضى أصحابه فقدموا مكة فسألهم عبد المطلب عن ابنه عبد الله فقالوا خلفناه عند أخواله بنى عدي بن النجار وهو مريض. فبعث اليه عبد المطلب أكبر ولده الحارث. فوجده قد توفى ودفن في دار النابغة فرجع إلى أبيه فأخبره، فوجد عليه عبد المطلب وإخوته وأخواته وجدا شديدا، ورسول الله ﷺ يومئذ حمل. ولعبد الله بن عبد المطلب يوم توفى خمس وعشرون سنة.'
+    text:
+      fr: 'Ce que l''on veut dire, c''est que, lorsque sa mère fut enceinte de lui, son père ʿAbd Allāh mourut alors qu''il était encore porté dans le ventre de sa mère, selon l''avis célèbre. Muḥammad ibn Saʿd dit : Muḥammad ibn ʿUmar, qui est al-Wāqidī, nous a rapporté : Mūsā ibn ʿUbayda al-Yazīdī nous a rapporté, et Saʿīd ibn Abī Zayd nous a rapporté, d''après Ayyūb ibn ʿAbd ar-Raḥmān ibn Abī Ṣaʿṣaʿa, qui dit : ʿAbd Allāh ibn ʿAbd al-Muṭṭalib partit au Shām, à Ghazza, dans l''une des caravanes de Quraysh qui portaient des marchandises. Ils achevèrent leur commerce, puis s''en retournèrent et passèrent par Médine. ʿAbd Allāh ibn ʿAbd al-Muṭṭalib était alors malade. Il dit : « Je reste chez mes oncles maternels, les Banū ʿAdī ibn an-Najjār. » Il demeura chez eux, malade, un mois. Ses compagnons continuèrent et arrivèrent à La Mecque. ʿAbd al-Muṭṭalib les interrogea sur son fils ʿAbd Allāh. Ils dirent : « Nous l''avons laissé chez ses oncles maternels, les Banū ʿAdī ibn an-Najjār, malade. » ʿAbd al-Muṭṭalib envoya vers lui l''aîné de ses enfants, al-Ḥārith, qui le trouva mort et enterré dans la maison d''an-Nābigha. Il revint vers son père et l''en informa. ʿAbd al-Muṭṭalib, ses frères et ses sœurs en éprouvèrent un vif chagrin. Le Messager d''Allah ﷺ était alors dans le ventre de sa mère. ʿAbd Allāh ibn ʿAbd al-Muṭṭalib avait vingt-cinq ans le jour où il mourut.'
+      en: 'The point is that when his mother was carrying him, his father ''Abdullah died while he was still a child in his mother''s womb, in the well-known view. Muhammad ibn Sa''d said: Muhammad ibn ''Umar, who is al-Waqidi, narrated to us: Musa ibn ''Ubayda al-Yazidi narrated to us, and Sa''id ibn Abi Zayd narrated to us, from Ayyub ibn ''Abd ar-Rahman ibn Abi Sa''sa''a, who said: ''Abdullah ibn ''Abd al-Muttalib went out to Sham, to Ghazza, in one of the caravans of Quraysh carrying goods. They finished their trading, then set off back and passed by Medina. ''Abdullah ibn ''Abd al-Muttalib was ill at that time. He said: "I will stay behind with my maternal uncles, the Banu ''Adi ibn an-Najjar." He stayed with them, ill, for a month. His companions went on and reached Mecca. ''Abd al-Muttalib asked them about his son ''Abdullah. They said: "We left him with his maternal uncles, the Banu ''Adi ibn an-Najjar, ill." ''Abd al-Muttalib sent to him his eldest son, al-Harith, who found that he had died and been buried in the house of an-Nabigha. He came back to his father and told him. ''Abd al-Muttalib and his brothers and sisters grieved for him deeply. The Messenger of Allah ﷺ was then in the womb. ''Abdullah ibn ''Abd al-Muttalib was twenty-five years old on the day he died.'
+      id: 'Maksudnya, ketika ibunya mengandungnya, ayahnya, ''Abdullah, wafat saat beliau masih janin dalam perut ibunya, menurut pendapat yang masyhur. Muhammad bin Sa''d berkata: Muhammad bin ''Umar, yaitu al-Waqidi, menceritakan kepada kami: Musa bin ''Ubaidah al-Yazidi menceritakan kepada kami, dan Sa''id bin Abi Zaid menceritakan kepada kami, dari Ayyub bin ''Abdurrahman bin Abi Sha''sha''ah, ia berkata: ''Abdullah bin ''Abdul Muththalib keluar ke Syam, ke Ghazzah, dalam salah satu kafilah Quraisy yang membawa barang dagangan. Mereka menyelesaikan dagangannya, lalu pulang dan melewati Madinah. ''Abdullah bin ''Abdul Muththalib saat itu sakit. Ia berkata: "Aku tinggal pada paman-pamanku dari pihak ibu, Bani ''Adi bin an-Najjar." Ia tinggal pada mereka dalam keadaan sakit selama sebulan. Teman-temannya terus berjalan hingga tiba di Makkah. ''Abdul Muththalib menanyai mereka tentang putranya, ''Abdullah. Mereka menjawab: "Kami meninggalkannya pada paman-pamannya, Bani ''Adi bin an-Najjar, dalam keadaan sakit." ''Abdul Muththalib mengutus kepadanya anak tertuanya, al-Harits, yang mendapatinya telah wafat dan dikuburkan di rumah an-Nabighah. Ia pulang kepada ayahnya dan memberitahukannya. ''Abdul Muththalib beserta saudara-saudara lelaki dan perempuannya sangat berduka. Rasulullah ﷺ saat itu masih dalam kandungan. ''Abdullah bin ''Abdul Muththalib berumur dua puluh lima tahun pada hari ia wafat.'
+  - kind: variant
+    folded: true
+    page: 263
+    quran_refs: []
+    text_ar: 'قال الواقدي: هذا هو أثبت الأقاويل في وفاة عبد الله وسنه عندنا. قال الواقدي: وحدثني معمر عن الزهري أن عبد المطلب بعث عبد الله الى المدينة يمتار لهم تمرا فمات. قال محمد بن سعد وقد انبأنا هشام بن محمد بن السائب الكلبي عن أبيه وعن عوانة بن الحكم. قالا: توفى عبد الله بن عبد المطلب بعد ما أتى على رسول الله ﷺ ثمانية وعشرين شهرا، وقيل سبعة أشهر. وقال محمد بن سعد: والأول أثبت أنه توفى ورسول الله ﷺ حمل. وقال الزبير بن بكار: حدثني محمد بن حسن عن عبد السلام عن ابن خربوذ. قال: توفى عبد الله بالمدينة ورسول الله ﷺ ابن شهرين، وماتت أمه وهو ابن أربع سنين، ومات جده وهو ابن ثمان سنين، فأوصى به إلى عمه أبى طالب.'
+    text:
+      fr: 'Al-Wāqidī dit : c''est là, chez nous, le plus sûr des propos sur la mort de ʿAbd Allāh et son âge. Al-Wāqidī dit, avec sa chaîne, d''az-Zuhrī : ʿAbd al-Muṭṭalib envoya ʿAbd Allāh à Médine pour leur rapporter une provision de dattes, et il mourut. Muḥammad ibn Saʿd dit, avec sa chaîne, de Muḥammad ibn as-Sāʾib al-Kalbī et de ʿAwāna ibn al-Ḥakam : ʿAbd Allāh ibn ʿAbd al-Muṭṭalib mourut quand vingt-huit mois avaient passé sur le Messager d''Allah ﷺ ; on a dit : sept mois. Muḥammad ibn Saʿd dit : le premier est plus sûr, à savoir qu''il mourut alors que le Messager d''Allah ﷺ était porté dans le ventre. Az-Zubayr ibn Bakkār dit, avec sa chaîne, d''Ibn Kharrabūdh : ʿAbd Allāh mourut à Médine quand le Messager d''Allah ﷺ avait deux mois ; sa mère mourut quand il avait quatre ans ; son grand-père mourut quand il avait huit ans, et le confia à son oncle Abū Ṭālib.'
+      en: 'Al-Waqidi said: this is, with us, the surest of the statements on the death of ''Abdullah and his age. Al-Waqidi said, with his chain, from az-Zuhri: ''Abd al-Muttalib sent ''Abdullah to Medina to fetch them a supply of dates, and he died. Muhammad ibn Sa''d said, with his chain, from Muhammad ibn as-Sa''ib al-Kalbi and from ''Awana ibn al-Hakam: ''Abdullah ibn ''Abd al-Muttalib died when twenty-eight months had passed over the Messenger of Allah ﷺ; it was said: seven months. Muhammad ibn Sa''d said: the first is surer, that he died while the Messenger of Allah ﷺ was in the womb. Az-Zubayr ibn Bakkar said, with his chain, from Ibn Kharrabudh: ''Abdullah died in Medina when the Messenger of Allah ﷺ was two months old; his mother died when he was four years old; his grandfather died when he was eight years old, and entrusted him to his uncle Abu Talib.'
+      id: 'Al-Waqidi berkata: inilah, menurut kami, pendapat yang paling kuat tentang wafatnya ''Abdullah dan umurnya. Al-Waqidi berkata, dengan sanadnya, dari az-Zuhri: ''Abdul Muththalib mengutus ''Abdullah ke Madinah untuk mengambilkan mereka perbekalan kurma, lalu ia wafat. Muhammad bin Sa''d berkata, dengan sanadnya, dari Muhammad bin as-Sa''ib al-Kalbi dan dari ''Awanah bin al-Hakam: ''Abdullah bin ''Abdul Muththalib wafat setelah dua puluh delapan bulan berlalu atas Rasulullah ﷺ; dikatakan: tujuh bulan. Muhammad bin Sa''d berkata: yang pertama lebih kuat, yaitu ia wafat ketika Rasulullah ﷺ masih dalam kandungan. Az-Zubair bin Bakkar berkata, dengan sanadnya, dari Ibnu Kharrabudz: ''Abdullah wafat di Madinah ketika Rasulullah ﷺ berumur dua bulan; ibunya wafat ketika beliau berumur empat tahun; kakeknya wafat ketika beliau berumur delapan tahun, dan mewasiatkannya kepada pamannya Abu Thalib.'
+  - kind: text
+    folded: false
+    page: 263
+    quran_refs: []
+    text_ar: والّذي رجحه الواقدي وكاتبه الحافظ محمد بن سعد أنه عليه الصلاة والسلام توفى أبوه وهو جنين في بطن أمه وهذا أبلغ اليتم وأعلى مراتبه.
+    text:
+      fr: Ce qu'al-Wāqidī et son secrétaire, al-Ḥāfiẓ Muḥammad ibn Saʿd, ont jugé le plus fort, c'est que son père mourut alors qu'il était, sur lui la prière et le salut, à naître, dans le ventre de sa mère. C'est la plus complète condition d'orphelin, et le plus haut de ses degrés.
+      en: What al-Waqidi and his scribe, al-Hafiz Muhammad ibn Sa'd, judged the strongest is that his father died while he was, upon him be prayer and peace, unborn in his mother's womb. That is the fullest orphanhood, and the highest of its degrees.
+      id: Yang dikuatkan al-Waqidi dan juru tulisnya, al-Hafizh Muhammad bin Sa'd, adalah bahwa ayahnya wafat ketika beliau, semoga selawat dan salam atasnya, masih janin dalam perut ibunya. Itulah keyatiman yang paling sempurna dan derajatnya yang tertinggi.
+  quiz:
+  - block: 0
+    question:
+      ar: من هي أم النبي ﷺ؟
+      fr: Qui est la mère du Prophète ﷺ ?
+      en: Who is the mother of the Prophet ﷺ?
+      id: Siapakah ibu Nabi ﷺ?
+    options:
+      ar:
+      - آمنة بنت وهب
+      - رقيقة بنت نوفل
+      - سلمى بنت عمرو
+      - عاتكة بنت مرة
+      fr:
+      - Āmina bint Wahb
+      - Ruqayqa bint Nawfal
+      - Salmā bint ʿAmr
+      - ʿĀtika bint Murra
+      en:
+      - Amina bint Wahb
+      - Ruqayqa bint Nawfal
+      - Salma bint 'Amr
+      - '''Atika bint Murra'
+      id:
+      - Aminah binti Wahb
+      - Ruqaiqah binti Naufal
+      - Salma binti 'Amr
+      - '''Atikah binti Murrah'
+  - block: 2
+    question:
+      ar: أين توفي عبد الله والد النبي ﷺ؟
+      fr: Où mourut ʿAbd Allāh, le père du Prophète ﷺ ?
+      en: Where did 'Abdullah, the father of the Prophet ﷺ, die?
+      id: Di mana 'Abdullah, ayah Nabi ﷺ, wafat?
+    options:
+      ar:
+      - بالمدينة
+      - بغزة
+      - بمكة
+      - باليمن
+      fr:
+      - À Médine
+      - À Ghazza
+      - À La Mecque
+      - Au Yémen
+      en:
+      - In Medina
+      - In Ghazza
+      - In Mecca
+      - In Yemen
+      id:
+      - Di Madinah
+      - Di Ghazzah
+      - Di Makkah
+      - Di Yaman
+  - block: 2
+    question:
+      ar: من بعث عبد المطلب ليسأل عن عبد الله؟
+      fr: Qui ʿAbd al-Muṭṭalib envoya-t-il auprès de ʿAbd Allāh malade ?
+      en: Whom did 'Abd al-Muttalib send to 'Abdullah when he was ill?
+      id: Siapa yang diutus 'Abdul Muththalib kepada 'Abdullah yang sakit?
+    options:
+      ar:
+      - ابنه الحارث
+      - ابنه أبا طالب
+      - ابنه حمزة
+      - أخاه نوفلا
+      fr:
+      - Son fils al-Ḥārith
+      - Son fils Abū Ṭālib
+      - Son fils Ḥamza
+      - Son frère Nawfal
+      en:
+      - His son al-Harith
+      - His son Abu Talib
+      - His son Hamza
+      - His brother Nawfal
+      id:
+      - Putranya, al-Harits
+      - Putranya, Abu Thalib
+      - Putranya, Hamzah
+      - Saudaranya, Naufal
+- id: mawlid.04
+  title:
+    ar: النور ليلة مولده ﷺ
+    fr: La lumière de sa naissance
+    en: The light at his birth
+    id: Cahaya saat kelahirannya
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 263
+    quran_refs: []
+    text_ar: 'وقد تقدم في الحديث «ورؤيا أمى الّذي رأت حين حمل بى كأنه خرج منها نور أضاءت له قصور الشام» وقال محمد بن إسحاق فكانت آمنة بنت وهب أم رسول الله ﷺ تحدث أنها أتيت حين حملت برسول الله ﷺ فقيل لها إنك قد حملت بسيد هذه الأمة، فإذا وقع إلى الأرض فقولي: أعيذه بالواحد، من شر كل حاسد، من كل بر عاهد [حاشية: كذا في الأصلين ولم نقف عليه ولم يظهر لنا معناه.] وكل عبد رائد، يذود عنى ذائد، فإنه عند الحميد الماجد، حتى أراه قد أتى المشاهد. وآية ذلك أنه يخرج معه نور يملأ قصور بصرى من أرض الشام، فإذا وقع فسميه محمدا. فان اسمه في التوراة احمد يحمده أهل السماء وأهل الأرض، واسمه في الإنجيل احمد يحمده أهل السماء وأهل الأرض، واسمه في القرآن محمد.'
+    text:
+      fr: 'Il a déjà été cité, dans le hadith : « … et la vision de ma mère, qui vit, lorsqu''elle me porta, comme si une lumière sortait d''elle, dont furent éclairés les palais du Shām. » Muḥammad ibn Isḥāq dit : Āmina bint Wahb, la mère du Messager d''Allah ﷺ, racontait qu''on vint à elle lorsqu''elle fut enceinte du Messager d''Allah ﷺ et qu''on lui dit : « Tu portes le maître de cette communauté. Lorsqu''il tombera sur la terre, dis : je le mets sous la protection de l''Unique, contre le mal de tout envieux, de tout pieux qui s''engage [note de l''édition : ainsi dans les deux manuscrits, sans que le sens en soit clair], et de tout serviteur qui va et vient. Qu''un défenseur le défende, car il est auprès du Digne de louange, du Glorieux, jusqu''à ce que je le voie parvenu aux lieux de rassemblement. Le signe en est que sortira avec lui une lumière qui emplira les palais de Buṣrā, en terre du Shām. Lorsqu''il sera né, nomme-le Muḥammad. Son nom, dans la Tawrāt, est Aḥmad : les habitants du ciel et les habitants de la terre le louent. Son nom, dans l''Injīl, est Aḥmad : les habitants du ciel et les habitants de la terre le louent. Et son nom, dans le Qurʾān, est Muḥammad. »'
+      en: 'It has already been cited, in the hadith: "... and the vision of my mother, who saw, when she carried me, as if a light came out of her by which the palaces of Sham were lit." Muhammad ibn Ishaq said: Amina bint Wahb, the mother of the Messenger of Allah ﷺ, used to tell that someone came to her when she was carrying the Messenger of Allah ﷺ and that she was told: "You are carrying the master of this community. When he falls to the earth, say: I place him under the protection of the One, from the evil of every envier, of every pious one who pledges [note of the edition: so in both manuscripts, and its meaning is not clear], and of every slave who comes and goes. May a defender defend him, for he is with the Praiseworthy, the Glorious, until I see him come to the places of gathering. The sign of it is that a light will come out with him that will fill the palaces of Busra, in the land of Sham. When he is born, name him Muhammad. His name in the Tawrat is Ahmad: the people of heaven and the people of earth praise him. His name in the Injil is Ahmad: the people of heaven and the people of earth praise him. And his name in the Qur''an is Muhammad."'
+      id: 'Telah lalu dalam hadis: "... dan penglihatan ibuku, yang melihat ketika mengandungku seakan keluar darinya cahaya yang menerangi istana-istana Syam." Muhammad bin Ishaq berkata: Aminah binti Wahb, ibu Rasulullah ﷺ, bercerita bahwa ia didatangi ketika mengandung Rasulullah ﷺ, lalu dikatakan kepadanya: "Engkau mengandung pemimpin umat ini. Apabila ia jatuh ke bumi, ucapkanlah: aku memohonkan perlindungan baginya kepada Yang Maha Esa dari kejahatan setiap pendengki, dari setiap orang baik yang berjanji [catatan edisi: demikian dalam kedua naskah, dan maknanya tidak jelas], dan setiap hamba yang datang pergi. Semoga seorang pembela membelanya, karena ia di sisi Yang Maha Terpuji, Mahamulia, hingga aku melihatnya mendatangi tempat-tempat berkumpul. Tandanya adalah keluarnya bersama dia cahaya yang memenuhi istana-istana Bushra di tanah Syam. Apabila ia lahir, namailah ia Muhammad. Namanya dalam Taurat adalah Ahmad: penghuni langit dan penghuni bumi memujinya. Namanya dalam Injil adalah Ahmad: penghuni langit dan penghuni bumi memujinya. Dan namanya dalam Al-Qur''an adalah Muhammad."'
+  - kind: text
+    folded: false
+    page: 264
+    quran_refs: []
+    text_ar: وهذا وذاك يقتضي أنها رأت حين حملت به عليه السلام كأنه خرج منها نور أضاءت له قصور الشام. ثم لما وضعته رأت عيانا تأويل ذلك كما رأته قبل ذلك هاهنا والله أعلم.
+    text:
+      fr: L'un et l'autre récits impliquent qu'elle vit, lorsqu'elle fut enceinte de lui, sur lui la paix, comme si une lumière sortait d'elle, dont furent éclairés les palais du Shām. Puis, lorsqu'elle le mit au monde, elle en vit de ses yeux la réalisation, comme elle l'avait vue auparavant. Et Allah sait mieux.
+      en: Both reports imply that she saw, when she was carrying him, upon him be peace, as if a light came out of her by which the palaces of Sham were lit. Then, when she gave birth to him, she saw its fulfilment with her own eyes, as she had seen it before. And Allah knows best.
+      id: Kedua riwayat itu menunjukkan bahwa ketika mengandungnya, 'alaihis salam, ia melihat seakan keluar darinya cahaya yang menerangi istana-istana Syam. Kemudian ketika melahirkannya, ia melihat dengan mata kepala kenyataan hal itu, sebagaimana yang ia lihat sebelumnya. Dan Allah lebih mengetahui.
+  - kind: chain
+    folded: true
+    page: 264
+    quran_refs: []
+    text_ar: 'وقال محمد بن سعد: أنبأنا محمد بن عمر - هو الواقدي - حدثنا محمد بن عبد الله بن مسلم عن الزهري. وقال الواقدي: حدثنا موسى بن عبدة عن أخيه ومحمد بن كعب القرظي. وحدثني عبد الله ابن جعفر الزهري عن عمته أم بكر بنت المسود عن أبيها. وحدثنا عبد الرحمن بن إبراهيم المزني وزياد ابن حشرج عن أبى وجزة. وحدثنا معمر عن أبى نجيح عن مجاهد. وحدثنا طلحة بن عمرو عن عطاء عن ابن عباس: دخل حديث بعضهم في حديث بعض.'
+    text:
+      fr: 'Muḥammad ibn Saʿd dit : Muḥammad ibn ʿUmar, qui est al-Wāqidī, nous a informés : Muḥammad ibn ʿAbd Allāh ibn Muslim nous a rapporté, d''après az-Zuhrī. Al-Wāqidī dit : Mūsā ibn ʿAbda nous a rapporté, d''après son frère et Muḥammad ibn Kaʿb al-Quraẓī. ʿAbd Allāh ibn Jaʿfar az-Zuhrī m''a rapporté, d''après sa tante paternelle Umm Bakr bint al-Musawwad, d''après son père. ʿAbd ar-Raḥmān ibn Ibrāhīm al-Muzanī et Ziyād ibn Ḥashraj nous ont rapporté, d''après Abū Wajza. Maʿmar nous a rapporté, d''après Abū Najīḥ, d''après Mujāhid. Ṭalḥa ibn ʿAmr nous a rapporté, d''après ʿAṭāʾ, d''après Ibn ʿAbbās. Le récit des uns est entré dans le récit des autres :'
+      en: 'Muhammad ibn Sa''d said: Muhammad ibn ''Umar, who is al-Waqidi, informed us: Muhammad ibn ''Abdullah ibn Muslim narrated to us, from az-Zuhri. Al-Waqidi said: Musa ibn ''Abda narrated to us, from his brother and Muhammad ibn Ka''b al-Qurazi. ''Abdullah ibn Ja''far az-Zuhri narrated to me, from his paternal aunt Umm Bakr bint al-Musawwad, from her father. ''Abd ar-Rahman ibn Ibrahim al-Muzani and Ziyad ibn Hashraj narrated to us, from Abu Wajza. Ma''mar narrated to us, from Abu Najih, from Mujahid. Talha ibn ''Amr narrated to us, from ''Ata'', from Ibn ''Abbas. The account of some has entered into the account of others:'
+      id: 'Muhammad bin Sa''d berkata: Muhammad bin ''Umar, yaitu al-Waqidi, mengabarkan kepada kami: Muhammad bin ''Abdullah bin Muslim menceritakan kepada kami, dari az-Zuhri. Al-Waqidi berkata: Musa bin ''Abdah menceritakan kepada kami, dari saudaranya dan Muhammad bin Ka''b al-Qurazhi. ''Abdullah bin Ja''far az-Zuhri menceritakan kepadaku, dari bibinya Ummu Bakr binti al-Musawwad, dari ayahnya. ''Abdurrahman bin Ibrahim al-Muzani dan Ziyad bin Hasyraj menceritakan kepada kami, dari Abu Wajzah. Ma''mar menceritakan kepada kami, dari Abu Najih, dari Mujahid. Thalhah bin ''Amr menceritakan kepada kami, dari ''Atha'', dari Ibnu ''Abbas. Riwayat sebagian mereka masuk ke dalam riwayat sebagian yang lain:'
+  - kind: text
+    folded: false
+    page: 264
+    quran_refs: []
+    text_ar: أن آمنة بنت وهب قالت لقد علقت به - تعنى رسول الله ﷺ فما وجدت له مشقة حتى وضعته، فلما فصل منى خرج معه نور أضاء له ما بين المشرق الى المغرب، ثم وقع الى الأرض معتمدا على يديه، ثم أخذ قبضة من التراب فقبضها ورفع رأسه الى السماء. وقال بعضهم وقع جاثيا على ركبتيه، وخرج معه نور أضاءت له قصور الشام وأسواقها حتى رئيت أعناق الإبل ببصرى، رافعا رأسه الى السماء.
+    text:
+      fr: 'Āmina bint Wahb dit : « Je l''ai porté (elle veut dire le Messager d''Allah ﷺ) et n''en ai éprouvé aucune peine jusqu''à ce que je le mette au monde. Lorsqu''il se sépara de moi, une lumière sortit avec lui, qui éclaira pour lui ce qui est entre l''orient et l''occident. Puis il tomba sur la terre en s''appuyant sur ses mains, prit une poignée de terre, la serra et leva la tête vers le ciel. » Certains d''entre eux ont dit : il tomba à genoux, et avec lui sortit une lumière dont furent éclairés les palais du Shām et ses marchés, au point que l''on vit les cous des chameaux à Buṣrā, et il levait la tête vers le ciel.'
+      en: 'Amina bint Wahb said: "I conceived him (she means the Messenger of Allah ﷺ) and felt no hardship from him until I gave birth to him. When he parted from me, a light came out with him that lit up for him all that is between the east and the west. Then he fell to the earth leaning on his hands, took a handful of soil, clasped it and raised his head to the sky." Some of them said: he fell kneeling, and with him came a light by which the palaces of Sham and its markets were lit, so that the necks of the camels at Busra were seen, and he was raising his head to the sky.'
+      id: 'Aminah binti Wahb berkata: "Aku mengandungnya (maksudnya Rasulullah ﷺ) dan tidak merasakan kesulitan karenanya sampai aku melahirkannya. Ketika ia terpisah dariku, keluar bersamanya cahaya yang menerangi baginya antara timur dan barat. Kemudian ia jatuh ke bumi bertumpu pada kedua tangannya, lalu mengambil segenggam tanah, menggenggamnya, dan mengangkat kepalanya ke langit." Sebagian mereka berkata: ia jatuh berlutut, dan keluar bersamanya cahaya yang menerangi istana-istana Syam dan pasar-pasarnya, sampai terlihat leher-leher unta di Bushra, sementara ia mengangkat kepalanya ke langit.'
+  - kind: chain
+    folded: true
+    page: 264
+    quran_refs: []
+    text_ar: وقال الحافظ أبو بكر البيهقي أنبأنا محمد بن عبد الله الحافظ أنبأنا محمد بن إسماعيل أنبأنا محمد بن إسحاق حدثنا يونس بن مبشر بن الحسن حدثنا يعقوب بن محمد الزهري حدثنا عبد العزيز بن عمران حدثنا عبد الله بن عثمان بن أبى سليمان ابن جبير بن مطعم عن أبيه عن ابن أبى سويد الثقفي عن عثمان بن أبى العاص
+    text:
+      fr: 'Al-Ḥāfiẓ Abū Bakr al-Bayhaqī dit : Muḥammad ibn ʿAbd Allāh al-Ḥāfiẓ nous a informés : Muḥammad ibn Ismāʿīl nous a informés : Muḥammad ibn Isḥāq nous a informés : Yūnus ibn Mubashshir ibn al-Ḥasan nous a rapporté : Yaʿqūb ibn Muḥammad az-Zuhrī nous a rapporté : ʿAbd al-ʿAzīz ibn ʿImrān nous a rapporté : ʿAbd Allāh ibn ʿUthmān ibn Abī Sulaymān ibn Jubayr ibn Muṭʿim nous a rapporté, d''après son père, d''après Ibn Abī Suwayd ath-Thaqafī, d''après ʿUthmān ibn Abī al-ʿĀṣ :'
+      en: 'Al-Hafiz Abu Bakr al-Bayhaqi said: Muhammad ibn ''Abdullah al-Hafiz informed us: Muhammad ibn Isma''il informed us: Muhammad ibn Ishaq informed us: Yunus ibn Mubashshir ibn al-Hasan narrated to us: Ya''qub ibn Muhammad az-Zuhri narrated to us: ''Abd al-''Aziz ibn ''Imran narrated to us: ''Abdullah ibn ''Uthman ibn Abi Sulayman ibn Jubayr ibn Mut''im narrated to us, from his father, from Ibn Abi Suwayd ath-Thaqafi, from ''Uthman ibn Abi al-''As:'
+      id: 'Al-Hafizh Abu Bakr al-Baihaqi berkata: Muhammad bin ''Abdullah al-Hafizh mengabarkan kepada kami: Muhammad bin Isma''il mengabarkan kepada kami: Muhammad bin Ishaq mengabarkan kepada kami: Yunus bin Mubasysyir bin al-Hasan menceritakan kepada kami: Ya''qub bin Muhammad az-Zuhri menceritakan kepada kami: ''Abdul ''Aziz bin ''Imran menceritakan kepada kami: ''Abdullah bin ''Utsman bin Abi Sulaiman bin Jubair bin Muth''im menceritakan kepada kami, dari ayahnya, dari Ibnu Abi Suwaid ats-Tsaqafi, dari ''Utsman bin Abil ''Ash:'
+  - kind: text
+    folded: false
+    page: 264
+    quran_refs: []
+    text_ar: حدثتني أمى أنها شهدت ولادة آمنة بنت وهب رسول الله ﷺ ليلة ولدته، قالت فما شيء أنظره في البيت إلا نور وإني انظر الى النجوم تدنو حتى إني لأقول ليقعن على. وذكر القاضي عياض عن الشفاء أم عبد الرحمن بن عوف أنها كانت قابلته وأنها أخبرت به حين سقط على يديها واستهل سمعت قائلا يقول يرحمك الله، وإنه سطع منه نور رئيت منه قصور الروم.
+    text:
+      fr: 'ma mère m''a rapporté qu''elle assista à l''accouchement d''Āmina bint Wahb, la nuit où elle mit au monde le Messager d''Allah ﷺ. Elle dit : « Je ne regardais rien dans la maison qui ne fût lumière, et je voyais les étoiles s''approcher au point que je disais : elles vont tomber sur moi. »
+
+
+        Al-Qāḍī ʿIyāḍ a mentionné, d''après ash-Shifāʾ, la mère de ʿAbd ar-Raḥmān ibn ʿAwf, qu''elle fut son accoucheuse, et qu''elle raconta que, lorsqu''il tomba dans ses mains et poussa son premier cri, elle entendit quelqu''un dire : « Qu''Allah te fasse miséricorde ! », et qu''une lumière jaillit de lui, par laquelle on vit les palais des Rūm.'
+      en: 'my mother told me that she was present when Amina bint Wahb gave birth to the Messenger of Allah ﷺ, on the night she bore him. She said: "I looked at nothing in the house but it was light, and I saw the stars draw near until I said: they are going to fall on me."
+
+
+        Al-Qadi ''Iyad mentioned, from ash-Shifa'', the mother of ''Abd ar-Rahman ibn ''Awf, that she was his midwife, and that she told that when he fell into her hands and gave his first cry, she heard someone say: "May Allah have mercy on you!", and that a light shone from him by which the palaces of the Rum were seen.'
+      id: 'ibuku menceritakan kepadaku bahwa ia menyaksikan kelahiran Rasulullah ﷺ dari Aminah binti Wahb pada malam ia melahirkannya. Ia berkata: "Tidak ada sesuatu pun yang kulihat di rumah itu melainkan cahaya, dan aku melihat bintang-bintang mendekat sampai aku berkata: pasti akan jatuh menimpaku."
+
+
+        Al-Qadhi ''Iyadh menyebutkan dari asy-Syifa'', ibu ''Abdurrahman bin ''Auf, bahwa ia adalah bidannya, dan bahwa ia menceritakan: ketika beliau jatuh ke kedua tangannya dan menangis pertama kali, ia mendengar seseorang berkata: "Semoga Allah merahmatimu!", dan memancar darinya cahaya yang dengannya terlihat istana-istana Rum.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا رأت آمنة حين حملت به ﷺ؟
+      fr: Que vit Āmina lorsqu'elle fut enceinte de lui ﷺ ?
+      en: What did Amina see when she was carrying him ﷺ?
+      id: Apa yang dilihat Aminah ketika mengandungnya ﷺ?
+    options:
+      ar:
+      - نورا أضاءت له قصور الشام
+      - نهرا يجري من مكة
+      - شجرة تبلغ السماء
+      - جيشا من الفرسان
+      fr:
+      - Une lumière qui éclaira les palais du Shām
+      - Un fleuve coulant de La Mecque
+      - Un arbre atteignant le ciel
+      - Une armée de cavaliers
+      en:
+      - A light by which the palaces of Sham were lit
+      - A river flowing from Mecca
+      - A tree reaching the sky
+      - An army of horsemen
+      id:
+      - Cahaya yang menerangi istana-istana Syam
+      - Sungai yang mengalir dari Makkah
+      - Pohon yang mencapai langit
+      - Pasukan berkuda
+  - block: 3
+    question:
+      ar: إلى أين رفع رأسه ﷺ حين ولد؟
+      fr: Vers quoi leva-t-il la tête ﷺ à sa naissance ?
+      en: To what did he ﷺ raise his head when he was born?
+      id: Ke mana beliau ﷺ mengangkat kepalanya ketika lahir?
+    options:
+      ar:
+      - إلى السماء
+      - إلى أمه
+      - إلى الكعبة
+      - إلى المشرق
+      fr:
+      - Vers le ciel
+      - Vers sa mère
+      - Vers la Kaʿba
+      - Vers l'orient
+      en:
+      - To the sky
+      - To his mother
+      - To the Ka'ba
+      - To the east
+      id:
+      - Ke langit
+      - Kepada ibunya
+      - Ke Ka'bah
+      - Ke timur
+  - block: 5
+    question:
+      ar: من كانت قابلته ﷺ كما ذكر القاضي عياض؟
+      fr: Qui fut son accoucheuse ﷺ, selon al-Qāḍī ʿIyāḍ ?
+      en: Who was his midwife ﷺ, according to al-Qadi 'Iyad?
+      id: Siapa bidannya ﷺ menurut al-Qadhi 'Iyadh?
+    options:
+      ar:
+      - الشفاء أم عبد الرحمن بن عوف
+      - أم عثمان بن أبي العاص
+      - حليمة
+      - رقيقة بنت نوفل
+      fr:
+      - Ash-Shifāʾ, mère de ʿAbd ar-Raḥmān ibn ʿAwf
+      - La mère de ʿUthmān ibn Abī al-ʿĀṣ
+      - Ḥalīma
+      - Ruqayqa bint Nawfal
+      en:
+      - Ash-Shifa', mother of 'Abd ar-Rahman ibn 'Awf
+      - The mother of 'Uthman ibn Abi al-'As
+      - Halima
+      - Ruqayqa bint Nawfal
+      id:
+      - Asy-Syifa', ibu 'Abdurrahman bin 'Auf
+      - Ibu 'Utsman bin Abil 'Ash
+      - Halimah
+      - Ruqaiqah binti Naufal
+- id: mawlid.05
+  title:
+    ar: تسميته محمدا ﷺ
+    fr: Il est nommé Muḥammad ﷺ
+    en: He is named Muhammad ﷺ
+    id: Beliau dinamai Muhammad ﷺ
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 264
+    quran_refs: []
+    text_ar: 'قال محمد بن إسحاق: فلما وضعته بعثت إلى عبد المطلب جاريتها - وقد هلك أبوه وهي حبلى ويقال إن عبد الله هلك والنبي ﷺ ابن ثمانية وعشرين شهرا فالله أعلم أي ذلك كان - فقالت قد ولد لك غلام فانظر اليه، فلما جاءها أخبرته وحدثته بما كانت رأت حين حملت به، وما قيل لها فيه، وما أمرت أن تسميه. فأخذه عبد المطلب فادخله على هبل في جوف الكعبة، فقام عبد المطلب يدعو ويشكر الله عز وجل ويقول: الحمد لله الّذي أعطانى / هذا الغلام الطيب الأردان قد ساد في المهد على الغلمان / أعيذه بالبيت ذي الأركان حتى يكون بلغة الفتيان / حتى أراه بالغ البنيان أعيذه من كل ذي شنئان / من حاسد مضطرب العنان ذي همّة ليس له عينان / حتى أراه رافع اللسان [حاشية: كذا في الأصلين. وفي السهيليّ: رافع السان: ولعلها: حتى أرى منه رفيع الشان.] أنت الّذي سميت في القرآن / في كتب ثابتة المثاني احمد مكتوب على اللسان'
+    text:
+      fr: 'Muḥammad ibn Isḥāq dit : lorsqu''elle l''eut mis au monde, elle envoya sa servante à ʿAbd al-Muṭṭalib. Son père était mort alors qu''elle était enceinte. On dit aussi que ʿAbd Allāh mourut quand le Prophète ﷺ avait vingt-huit mois, et Allah sait mieux ce qu''il en fut. Elle lui fit dire : « Un garçon t''est né, viens le voir. » Lorsqu''il fut venu auprès d''elle, elle l''informa et lui raconta ce qu''elle avait vu lorsqu''elle en était enceinte, ce qu''on lui avait dit à son sujet et le nom qu''on lui avait ordonné de lui donner. ʿAbd al-Muṭṭalib le prit et le fit entrer auprès de Hubal, à l''intérieur de la Kaʿba. Il se tint debout, invoquant et remerciant Allah, puissant et majestueux, et disant :
+
+
+        Louange à Allah, qui m''a donné / ce garçon au corps pur !
+
+
+        Au berceau, il est déjà le maître des garçons. / Je le mets sous la protection de la Maison aux piliers,
+
+
+        jusqu''à ce qu''il soit le soutien des jeunes hommes, / jusqu''à ce que je le voie pleinement bâti.
+
+
+        Je le protège de quiconque nourrit de la haine, / d''un envieux aux rênes agitées,
+
+
+        d''un ambitieux qui n''a pas d''yeux, / jusqu''à ce que je le voie élever la langue. [Note de l''édition : ainsi dans les deux manuscrits ; peut-être : « jusqu''à ce que je voie son rang élevé ».]
+
+
+        C''est toi qui as été nommé dans le Qurʾān, / dans des Livres aux répétitions fermes :
+
+
+        Aḥmad, écrit sur la langue.'
+      en: 'Muhammad ibn Ishaq said: when she had given birth to him she sent her servant girl to ''Abd al-Muttalib. His father had died while she was pregnant. It is also said that ''Abdullah died when the Prophet ﷺ was twenty-eight months old, and Allah knows best which it was. She sent word: "A boy has been born to you, come and look at him." When he came to her, she told him and spoke to him of what she had seen when she was carrying him, what had been said to her about him and what she had been ordered to name him. ''Abd al-Muttalib took him and brought him in to Hubal, inside the Ka''ba. He stood praying to Allah, mighty and majestic, and thanking Him, saying:
+
+
+        Praise be to Allah, who has given me / this boy, pure in body!
+
+
+        In the cradle he is already master of the boys. / I place him under the protection of the House with its pillars,
+
+
+        until he becomes the support of the young men, / until I see him fully grown.
+
+
+        I protect him from everyone who bears hatred, / from an envier with restless reins,
+
+
+        from an ambitious one who has no eyes, / until I see him raising the tongue. [Note of the edition: so in both manuscripts; perhaps: "until I see his rank raised".]
+
+
+        It is you who were named in the Qur''an, / in Books firm in their repeated verses:
+
+
+        Ahmad, written upon the tongue.'
+      id: 'Muhammad bin Ishaq berkata: setelah melahirkannya, ia mengutus budak perempuannya kepada ''Abdul Muththalib. Ayahnya telah wafat ketika ia hamil. Dikatakan pula bahwa ''Abdullah wafat ketika Nabi ﷺ berumur dua puluh delapan bulan, dan Allah lebih mengetahui mana yang terjadi. Ia menyampaikan: "Telah lahir seorang anak lelaki bagimu, maka lihatlah ia." Ketika ''Abdul Muththalib datang, ia memberitahunya dan menceritakan apa yang dilihatnya ketika mengandungnya, apa yang dikatakan kepadanya tentang anak itu, dan nama apa yang diperintahkan untuk diberikan. ''Abdul Muththalib mengambilnya dan membawanya masuk ke hadapan Hubal di dalam Ka''bah. Ia berdiri berdoa dan bersyukur kepada Allah ''azza wa jalla seraya berkata:
+
+
+        Segala puji bagi Allah yang memberiku / anak lelaki yang suci tubuhnya ini!
+
+
+        Di buaian ia telah memimpin anak-anak lelaki. / Aku melindungkannya dengan Rumah yang bertiang-tiang,
+
+
+        hingga ia menjadi penopang para pemuda, / hingga aku melihatnya sempurna bangunannya.
+
+
+        Aku melindungkannya dari setiap yang menyimpan kebencian, / dari pendengki yang goyah kendalinya,
+
+
+        dari orang berambisi yang tidak bermata, / hingga aku melihatnya mengangkat lisan. [Catatan edisi: demikian dalam kedua naskah; mungkin: "hingga aku melihat kedudukannya tinggi".]
+
+
+        Engkaulah yang dinamai dalam Al-Qur''an, / dalam kitab-kitab yang kokoh ayat-ayat berulangnya:
+
+
+        Ahmad, tertulis pada lisan.'
+  - kind: discussion
+    folded: true
+    page: 265
+    quran_refs: []
+    text_ar: 'وقال البيهقي: أنبأنا أبو عبد الله الحافظ أنا أبو بكر محمد بن احمد بن حاتم الدرابودى [حاشية: كذا في المصرية. وفي الحلبية: الدرايردى وفي المعجم دراورد، ودريرات.] - بمرو - حدثنا أبو عبد الله البوشنجي حدثنا أبو أيوب سليمان بن سلمة الخبائرى حدثنا يونس بن عطاء بن عثمان ابن ربيعة بن زياد بن الحارث الصدائى - بمصر - حدثنا الحكم بن أبان عن عكرمة عن ابن عباس عن أبيه العباس بن عبد المطلب رضي الله عنه. قال: ولد رسول الله ﷺ مختونا مسرورا، قال فأعجب جده عبد المطلب وحظي عنده. وقال: ليكونن لابني هذا شأن فكان له شأن. وهذا الحديث في صحته نظر وقد رواه الحافظ ابن عساكر من حديث سفيان بن محمد المصيصي عن هشيم عن يونس بن عبيد عن الحسن عن أنس. قال قال رسول الله ﷺ: من كرامتي على الله أنى ولدت مختونا ولم ير سوأتي أحد ثم أورده من طريق الحسن بن عرفة عن هشيم به. ثم أورده من طريق محمد بن محمد بن سليمان - هو الباغندي - حدثنا عبد الرحمن بن أيوب الحمصي حدثنا موسى بن أبى موسى المقدسي حدثني خالد بن سلمة عن نافع عن ابن عمر. قال: ولد رسول الله ﷺ مسرورا مختونا. وقال أبو نعيم: حدثنا أبو أحمد محمد بن احمد الغطريفى حدثنا الحسين بن أحمد بن عبد الله المالكي حدثنا سليمان بن سلمة الخبائرى حدثنا يونس بن عطاء حدثنا الحكم بن أبان حدثنا عكرمة عن ابن عباس عن أبيه العباس. قال: ولد رسول الله ﷺ مختونا مسرورا، فأعجب ذلك جده عبد المطلب وحظي عنده، وقال ليكونن لابني هذا شأن، فكان له شأن. وقد ادعى بعضهم صحته لما ورد له من الطرق حتى زعم بعضهم أنه متواتر وفي هذا كله نظر، ومعنى مختونا أي مقطوع الختان، ومسرورا أي مقطوع السرة من بطن أمه. وقد روى الحافظ ابن عساكر من طريق عبد الرحمن بن عيينة البصري حدثنا على بن محمد المدائني السلمي حدثنا سلمة بن محارب بن مسلم بن زياد عن أبيه عن أبى بكرة أن جبريل ختن النبي ﷺ حين طهر قلبه وهذا غريب جدا. وقد روى أن جده عبد المطلب ختنه وعمل له دعوة جمع قريشا عليها والله أعلم.'
+    text:
+      fr: 'Al-Bayhaqī dit, avec sa chaîne [note de l''édition sur le nom d''ad-Darābūdī : ainsi dans la copie égyptienne ; dans celle d''Alep : ad-Darāyrdī ; dans le Muʿjam : Darāward et Durayrāt], d''Ibn ʿAbbās, de son père al-ʿAbbās ibn ʿAbd al-Muṭṭalib, qu''Allah l''agrée : le Messager d''Allah ﷺ naquit circoncis, le cordon coupé. Son grand-père ʿAbd al-Muṭṭalib en fut émerveillé, le chérit et dit : « Ce fils à moi aura certes un grand destin. » Et il eut un grand destin. L''authenticité de ce hadith demande examen.
+
+
+        Le ḥāfiẓ Ibn ʿAsākir l''a rapporté, avec sa chaîne, d''Anas : le Messager d''Allah ﷺ dit : « De l''honneur que m''a fait Allah est que je naquis circoncis et que nul n''a vu ma nudité. » Puis il l''a cité par une autre voie, de Hushaym, puis par une autre, avec sa chaîne, d''Ibn ʿUmar : le Messager d''Allah ﷺ naquit le cordon coupé, circoncis. Abū Nuʿaym dit, avec sa chaîne, d''Ibn ʿAbbās, de son père al-ʿAbbās : le Messager d''Allah ﷺ naquit circoncis, le cordon coupé ; cela émerveilla son grand-père ʿAbd al-Muṭṭalib, qui le chérit et dit : « Ce fils à moi aura certes un grand destin. » Et il eut un grand destin.
+
+
+        Certains ont prétendu que cela est authentique, à cause des voies par lesquelles cela nous est venu, et l''un d''eux a même prétendu que c''est transmis par des voies multiples et sûres (mutawātir). Tout cela demande examen. « Circoncis » signifie : à la circoncision faite ; « masrūr » signifie : au cordon coupé, dès le ventre de sa mère.
+
+
+        Le ḥāfiẓ Ibn ʿAsākir a rapporté, avec sa chaîne, d''Abū Bakra, que Jibrīl circoncit le Prophète ﷺ quand il purifia son cœur ; c''est très étrange. On a rapporté aussi que son grand-père ʿAbd al-Muṭṭalib le circoncit et fit pour lui un repas auquel il réunit Quraysh. Et Allah sait mieux.'
+      en: 'Al-Bayhaqi said, with his chain [note from the edition on the name ad-Darabudi: so in the Egyptian copy; in that of Aleppo: ad-Darayrdi; in the Mu''jam: Daraward and Durayrat], from Ibn ''Abbas, from his father al-''Abbas ibn ''Abd al-Muttalib, may Allah be pleased with him: the Messenger of Allah ﷺ was born circumcised, with the cord cut. His grandfather ''Abd al-Muttalib marvelled at it, held him dear and said: "This son of mine shall surely have a great affair." And he had a great affair. The authenticity of this hadith calls for examination.
+
+
+        The hafiz Ibn ''Asakir reported it, with his chain, from Anas: the Messenger of Allah ﷺ said: "Of the honour Allah has given me is that I was born circumcised and that no one has seen my nakedness." Then he cited it by another route, from Hushaym, then by another, with his chain, from Ibn ''Umar: the Messenger of Allah ﷺ was born with the cord cut, circumcised. Abu Nu''aym said, with his chain, from Ibn ''Abbas, from his father al-''Abbas: the Messenger of Allah ﷺ was born circumcised, with the cord cut; that made his grandfather ''Abd al-Muttalib marvel, who held him dear and said: "This son of mine shall surely have a great affair." And he had a great affair.
+
+
+        Some have claimed that this is authentic, because of the routes by which it has come, and one of them even claimed that it is transmitted by many sure routes (mutawatir). All of this calls for examination. "Circumcised" means: with the circumcision cut; "masrur" means: with the cord cut, from his mother''s womb.
+
+
+        The hafiz Ibn ''Asakir reported, with his chain, from Abu Bakra, that Jibril circumcised the Prophet ﷺ when he purified his heart; this is very strange. It has also been reported that his grandfather ''Abd al-Muttalib circumcised him and made a feast for him to which he gathered Quraysh. And Allah knows best.'
+      id: 'Al-Baihaqi berkata, dengan sanadnya [catatan edisi tentang nama ad-Darabudi: demikian dalam naskah Mesir; dalam naskah Aleppo: ad-Darayrdi; dalam al-Mu''jam: Daraward dan Durairat], dari Ibnu ''Abbas, dari ayahnya al-''Abbas bin ''Abdul Muththalib, semoga Allah meridainya: Rasulullah ﷺ lahir dalam keadaan telah dikhitan dan terpotong tali pusarnya. Kakeknya ''Abdul Muththalib kagum, menyayanginya dan berkata: "Sungguh putraku ini akan memiliki perkara yang besar." Dan beliau memiliki perkara yang besar. Kesahihan hadis ini perlu ditinjau.
+
+
+        Al-hafizh Ibnu ''Asakir meriwayatkannya, dengan sanadnya, dari Anas: Rasulullah ﷺ bersabda: "Di antara kemuliaanku di sisi Allah adalah bahwa aku lahir dalam keadaan telah dikhitan dan tidak seorang pun melihat auratku." Kemudian ia menyebutkannya dari jalur lain, dari Husyaim, kemudian dari jalur lain, dengan sanadnya, dari Ibnu ''Umar: Rasulullah ﷺ lahir dalam keadaan terpotong tali pusarnya dan telah dikhitan. Abu Nu''aim berkata, dengan sanadnya, dari Ibnu ''Abbas, dari ayahnya al-''Abbas: Rasulullah ﷺ lahir dalam keadaan telah dikhitan dan terpotong tali pusarnya; hal itu membuat kakeknya ''Abdul Muththalib kagum, ia menyayanginya dan berkata: "Sungguh putraku ini akan memiliki perkara yang besar." Dan beliau memiliki perkara yang besar.
+
+
+        Sebagian orang mengklaim kesahihannya karena jalur-jalur yang menyampaikannya, bahkan sebagian mengklaim bahwa itu mutawatir. Semua ini perlu ditinjau. Makna "makhtun" adalah telah terpotong khitannya, dan "masrur" adalah telah terpotong tali pusarnya, sejak dari perut ibunya.
+
+
+        Al-hafizh Ibnu ''Asakir meriwayatkan, dengan sanadnya, dari Abu Bakrah, bahwa Jibril mengkhitan Nabi ﷺ ketika menyucikan hatinya; ini sangat gharib. Diriwayatkan pula bahwa kakeknya ''Abdul Muththalib mengkhitannya dan mengadakan jamuan untuknya yang mengumpulkan Quraisy. Dan Allah lebih mengetahui.'
+  - kind: chain
+    folded: true
+    page: 265
+    quran_refs: []
+    text_ar: 'وقال البيهقي: أنبأنا أبو عبد الله الحافظ أنبأنى محمد بن كامل القاضي - شفاها - أن محمد بن إسماعيل حدثه - يعنى السلمي - حدثنا أبو صالح عبد الله بن صالح حدثني معاوية بن صالح عن أبى الحكم التنوخي.'
+    text:
+      fr: 'Al-Bayhaqī dit : Abū ʿAbd Allāh al-Ḥāfiẓ nous a informés : Muḥammad ibn Kāmil al-Qāḍī m''a informé, de vive voix, que Muḥammad ibn Ismāʿīl, c''est-à-dire as-Sulamī, lui a rapporté : Abū Ṣāliḥ ʿAbd Allāh ibn Ṣāliḥ nous a rapporté : Muʿāwiya ibn Ṣāliḥ m''a rapporté, d''après Abū al-Ḥakam at-Tanūkhī.'
+      en: 'Al-Bayhaqi said: Abu ''Abdullah al-Hafiz informed us: Muhammad ibn Kamil al-Qadi informed me, by word of mouth, that Muhammad ibn Isma''il, that is as-Sulami, narrated to him: Abu Salih ''Abdullah ibn Salih narrated to us: Mu''awiya ibn Salih narrated to me, from Abu al-Hakam at-Tanukhi.'
+      id: 'Al-Baihaqi berkata: Abu ''Abdillah al-Hafizh mengabarkan kepada kami: Muhammad bin Kamil al-Qadhi mengabarkan kepadaku secara lisan bahwa Muhammad bin Isma''il, yaitu as-Sulami, menceritakan kepadanya: Abu Shalih ''Abdullah bin Shalih menceritakan kepada kami: Mu''awiyah bin Shalih menceritakan kepadaku, dari Abul Hakam at-Tanukhi.'
+  - kind: text
+    folded: false
+    page: 265
+    quran_refs: []
+    text_ar: 'قال: كان المولود إذا ولد في قريش دفعوه الى نسوة من قريش الى الصبح يكفأن عليه برمة، فلما ولد رسول الله ﷺ دفعه عبد المطلب الى نسوة فكفأن عليه برمة، فلما أصبحن أتين فوجدن البرمة قد انفلقت عنه باثنتين ووجدنه مفتوح العينين شاخصا ببصره الى السماء. فأتاهن عبد المطلب فقلن له ما رأينا مولودا مثله، وجدناه قد انفلقت عنه البرمة، ووجدناه مفتوحا عينيه شاخصا ببصره الى السماء. فقال احفظنه فانى أرجو أن يكون له شأن، أو أن يصيب خيرا،'
+    text:
+      fr: 'Il dit : lorsqu''un enfant naissait chez Quraysh, on le confiait jusqu''au matin à des femmes de Quraysh, qui renversaient sur lui une marmite de pierre. Lorsque le Messager d''Allah ﷺ naquit, ʿAbd al-Muṭṭalib le confia à des femmes, qui renversèrent sur lui une marmite. Au matin, elles vinrent et trouvèrent la marmite fendue en deux au-dessus de lui, et le trouvèrent les yeux ouverts, le regard fixé vers le ciel. ʿAbd al-Muṭṭalib vint à elles, et elles lui dirent : « Nous n''avons jamais vu de nouveau-né comme lui. Nous avons trouvé la marmite fendue au-dessus de lui, et nous l''avons trouvé les yeux ouverts, le regard fixé vers le ciel. » Il dit : « Gardez-le bien, car j''espère qu''il aura un grand destin, ou qu''il obtiendra un bien. »'
+      en: 'He said: when a child was born among Quraysh, they would give it until morning to some women of Quraysh, who would turn a stone pot over it. When the Messenger of Allah ﷺ was born, ''Abd al-Muttalib gave him to some women, and they turned a pot over him. In the morning they came and found that the pot had split in two above him, and they found him with his eyes open, gazing at the sky. ''Abd al-Muttalib came to them and they said to him: "We have never seen a newborn like him. We found the pot split above him, and we found him with his eyes open, gazing at the sky." He said: "Take good care of him, for I hope that he will have a great destiny, or that he will attain some good."'
+      id: 'Ia berkata: apabila seorang bayi lahir di kalangan Quraisy, mereka menyerahkannya sampai pagi kepada beberapa perempuan Quraisy yang menelungkupkan periuk batu di atasnya. Ketika Rasulullah ﷺ lahir, ''Abdul Muththalib menyerahkannya kepada beberapa perempuan, lalu mereka menelungkupkan periuk di atasnya. Pagi harinya mereka datang dan mendapati periuk itu telah terbelah dua di atasnya, dan mendapatinya dengan mata terbuka menatap ke langit. ''Abdul Muththalib mendatangi mereka, dan mereka berkata: "Kami tidak pernah melihat bayi seperti dia. Kami mendapati periuk terbelah di atasnya, dan kami mendapatinya dengan mata terbuka menatap ke langit." Ia berkata: "Jagalah ia, karena aku berharap ia akan mempunyai kedudukan besar, atau memperoleh kebaikan."'
+  - kind: text
+    folded: false
+    page: 266
+    quran_refs: []
+    text_ar: 'فلما كان اليوم السابع ذبح عنه ودعا له قريشا فلما أكلوا قالوا يا عبد المطلب أرأيت ابنك هذا الّذي أكرمتنا على وجهه ما سميته؟ قال سميته محمدا، قالوا فما رغبت به عن أسماء أهل بيته؟ قال أردت أن يحمده الله في السماء وخلقه في الأرض. قال أهل اللغة: كل جامع لصفات الخير يسمى محمدا كما قال بعضهم: إليك - أبيت اللعن - أعملت نافتى / الى الماجد القرم الكريم المحمد'
+    text:
+      fr: 'Le septième jour, il immola pour lui et invita Quraysh à son repas. Lorsqu''ils eurent mangé, ils dirent : « Ô ʿAbd al-Muṭṭalib, ce fils en l''honneur de qui tu nous as reçus, comment l''as-tu nommé ? » Il répondit : « Je l''ai nommé Muḥammad. » Ils dirent : « Qu''est-ce qui t''a détourné, pour lui, des noms des gens de ta maison ? » Il dit : « J''ai voulu qu''Allah le loue au ciel, et que Ses créatures le louent sur la terre. »
+
+
+        Les savants de la langue disent : quiconque réunit les qualités du bien est appelé muḥammad (« très loué »), comme l''a dit l''un d''eux :
+
+
+        Vers toi (puisses-tu refuser ce qui attire le blâme !) j''ai poussé ma chamelle, / vers le glorieux, le chef, le généreux, le très loué (muḥammad).'
+      en: 'On the seventh day he slaughtered for him and invited Quraysh. When they had eaten they said: "O ''Abd al-Muttalib, this son of yours in whose honour you received us, what have you named him?" He said: "I have named him Muhammad." They said: "What turned you away, for him, from the names of the people of your house?" He said: "I wanted Allah to praise him in heaven, and His creatures to praise him on earth."
+
+
+        The scholars of the language say: whoever gathers the qualities of good is called muhammad ("much praised"), as one of them said:
+
+
+        To you (may you shun what brings a curse!) I drove my she-camel, / to the glorious, the chief, the generous, the much praised (muhammad).'
+      id: 'Pada hari ketujuh ia menyembelih untuknya dan mengundang Quraisy. Setelah makan mereka berkata: "Wahai ''Abdul Muththalib, putramu ini, yang demi dia engkau memuliakan kami, engkau namai apa?" Ia menjawab: "Aku menamainya Muhammad." Mereka berkata: "Mengapa engkau tidak memakai nama-nama keluargamu untuknya?" Ia berkata: "Aku ingin Allah memujinya di langit dan makhluk-Nya memujinya di bumi."
+
+
+        Ahli bahasa berkata: setiap orang yang menghimpun sifat-sifat kebaikan disebut muhammad ("yang banyak dipuji"), sebagaimana dikatakan sebagian mereka:
+
+
+        Kepadamu (semoga engkau menjauhi laknat!) kupacu untaku, / kepada yang agung, sang pemuka, yang mulia, yang banyak dipuji (muhammad).'
+  - kind: text
+    folded: false
+    page: 266
+    quran_refs: []
+    text_ar: 'وقال بعض العلماء: ألهمهم الله عز وجل أن سموه محمدا لما فيه من الصفات الحميدة ليلتقى الاسم والفعل، ويتطابق الاسم والمسمى في الصورة والمعنى، كما قال عمه أبو طالب ويروى لحسان: وشق له من اسمه ليجله / فذو العرش محمود وهذا محمد وسنذكر أسماءه عليه الصلاة والسلام وشمائله وهي صفاته الظاهرة وأخلاقه الطاهرة ودلائل نبوته وفضائل منزلته في آخر السيرة إن شاء الله.'
+    text:
+      fr: 'Un savant a dit : Allah, puissant et majestueux, leur inspira de le nommer Muḥammad à cause des qualités louables qui sont en lui, afin que le nom et l''acte se rejoignent, et que le nom et celui qui le porte se correspondent dans la forme et dans le sens, comme l''a dit son oncle Abū Ṭālib, et ce vers est aussi attribué à Ḥassān :
+
+
+        Il a tiré pour lui, de Son nom, un nom, afin de l''honorer : / le Maître du Trône est Maḥmūd (Loué), et celui-ci est Muḥammad.
+
+
+        Nous mentionnerons ses noms, sur lui la prière et le salut, ses traits, c''est-à-dire ses qualités visibles et son caractère pur, les preuves de sa prophétie et les mérites de son rang à la fin de la Sīra, si Allah le veut.'
+      en: 'One of the scholars said: Allah, mighty and majestic, inspired them to name him Muhammad because of the praiseworthy qualities in him, so that the name and the deed should meet, and the name and the one named should match in form and in meaning, as his uncle Abu Talib said, and the verse is also attributed to Hassan:
+
+
+        He drew for him, from His own name, a name to honour him: / the Lord of the Throne is Mahmud (Praised), and this is Muhammad.
+
+
+        We shall mention his names, upon him be prayer and peace, his features, that is, his visible qualities and his pure character, the proofs of his prophethood and the merits of his rank at the end of the Sira, if Allah wills.'
+      id: 'Sebagian ulama berkata: Allah ''azza wa jalla mengilhami mereka untuk menamainya Muhammad karena sifat-sifat terpuji yang ada padanya, agar nama dan perbuatan bertemu, dan agar nama dan yang dinamai sesuai dalam bentuk dan makna, sebagaimana dikatakan pamannya, Abu Thalib, dan syair ini diriwayatkan pula sebagai milik Hassan:
+
+
+        Dia mengambilkan untuknya nama dari nama-Nya untuk memuliakannya: / Pemilik ''Arsy adalah Mahmud (Yang Terpuji), dan ini Muhammad.
+
+
+        Kami akan menyebutkan nama-namanya, semoga selawat dan salam atasnya, dan perangainya, yaitu sifat-sifat lahirnya dan akhlaknya yang suci, bukti-bukti kenabiannya, dan keutamaan kedudukannya di akhir sirah, insya Allah.'
+  - kind: hadith
+    folded: true
+    page: 266
+    quran_refs: []
+    text_ar: 'قال الحافظ أبو بكر البيهقي: أنبأنا أبو عبد الله الحافظ حدثنا أبو العباس محمد بن يعقوب حدثنا احمد ابن شيبان الرمليّ حدثنا احمد بن إبراهيم الحبلى حدثنا الهيثم بن جميل حدثنا زهير عن محارب بن دثار عن عمرو بن يثربى عن العباس بن عبد المطلب قال قلت: يا رسول الله! دعاني الى الدخول في دينك أمارة لنبوتك، رأيتك في المهد تناغى القمر وتشير اليه بإصبعك، فحيث أشرت اليه مال قال: «إني كنت أحدثه ويحدثني ويلهيني عن البكاء، واسمع وجبته حين يسجد تحت العرش». ثم قال تفرد به الليثي وهو مجهول.'
+    text:
+      fr: 'Al-Ḥāfiẓ Abū Bakr al-Bayhaqī dit : Abū ʿAbd Allāh al-Ḥāfiẓ nous a informés : Abū al-ʿAbbās Muḥammad ibn Yaʿqūb nous a rapporté : Aḥmad ibn Shaybān ar-Ramlī nous a rapporté : Aḥmad ibn Ibrāhīm al-Ḥublī nous a rapporté : al-Haytham ibn Jamīl nous a rapporté : Zuhayr nous a rapporté, d''après Muḥārib ibn Dithār, d''après ʿAmr ibn Yathribī, d''après al-ʿAbbās ibn ʿAbd al-Muṭṭalib, qui dit : je dis : « Ô Messager d''Allah ! Ce qui m''a appelé à entrer dans ta religion, c''est un signe de ta prophétie : je t''ai vu au berceau parler doucement à la lune et la montrer du doigt. Là où tu la montrais, elle s''inclinait. » Il dit : « Je lui parlais et elle me parlait, elle me distrayait des pleurs, et j''entendais le bruit de sa chute lorsqu''elle se prosterne sous le Trône. » Puis il dit : al-Laythī est seul à le rapporter, et il est inconnu.'
+      en: 'Al-Hafiz Abu Bakr al-Bayhaqi said: Abu ''Abdullah al-Hafiz informed us: Abu al-''Abbas Muhammad ibn Ya''qub narrated to us: Ahmad ibn Shayban ar-Ramli narrated to us: Ahmad ibn Ibrahim al-Hubli narrated to us: al-Haytham ibn Jamil narrated to us: Zuhayr narrated to us, from Muharib ibn Dithar, from ''Amr ibn Yathribi, from al-''Abbas ibn ''Abd al-Muttalib, who said: I said: "O Messenger of Allah! What called me to enter your religion was a sign of your prophethood: I saw you in the cradle speaking softly to the moon and pointing to it with your finger. Wherever you pointed, it leaned." He said: "I used to speak to it and it spoke to me and distracted me from crying, and I heard the sound of its fall when it prostrates beneath the Throne." Then he said: al-Laythi is alone in reporting it, and he is unknown.'
+      id: 'Al-Hafizh Abu Bakr al-Baihaqi berkata: Abu ''Abdillah al-Hafizh mengabarkan kepada kami: Abul ''Abbas Muhammad bin Ya''qub menceritakan kepada kami: Ahmad bin Syaiban ar-Ramli menceritakan kepada kami: Ahmad bin Ibrahim al-Hubli menceritakan kepada kami: al-Haitsam bin Jamil menceritakan kepada kami: Zuhair menceritakan kepada kami, dari Muharib bin Ditsar, dari ''Amr bin Yatsribi, dari al-''Abbas bin ''Abdul Muththalib, ia berkata: aku berkata: "Wahai Rasulullah! Yang mengajakku masuk ke dalam agamamu adalah satu tanda kenabianmu: aku melihatmu di buaian berbicara lembut dengan bulan dan menunjuk kepadanya dengan jarimu. Ke mana engkau menunjuk, ke sana ia condong." Beliau bersabda: "Aku berbicara dengannya dan ia berbicara denganku serta menghiburku dari tangis, dan aku mendengar bunyi jatuhnya ketika ia bersujud di bawah ''Arsy." Kemudian ia berkata: al-Laitsi sendirian meriwayatkannya, dan ia tidak dikenal.'
+  quiz:
+  - block: 0
+    question:
+      ar: أين أدخل عبد المطلب المولود ﷺ؟
+      fr: Où ʿAbd al-Muṭṭalib fit-il entrer le nouveau-né ﷺ ?
+      en: Where did 'Abd al-Muttalib take the newborn ﷺ?
+      id: Ke mana 'Abdul Muththalib membawa bayi itu ﷺ?
+    options:
+      ar:
+      - جوف الكعبة
+      - دار الندوة
+      - بئر زمزم
+      - جبل أبي قبيس
+      fr:
+      - À l'intérieur de la Kaʿba
+      - À la Maison du conseil
+      - Au puits de Zamzam
+      - Au mont Abū Qubays
+      en:
+      - Inside the Ka'ba
+      - To the House of Counsel
+      - To the well of Zamzam
+      - To Mount Abu Qubays
+      id:
+      - Ke dalam Ka'bah
+      - Ke Darun Nadwah
+      - Ke sumur Zamzam
+      - Ke gunung Abu Qubais
+  - block: 3
+    question:
+      ar: ماذا حدث للبرمة التي كفئت عليه ﷺ؟
+      fr: Qu'arriva-t-il à la marmite renversée sur lui ﷺ ?
+      en: What happened to the pot that was turned over him ﷺ?
+      id: Apa yang terjadi pada periuk yang ditelungkupkan di atasnya ﷺ?
+    options:
+      ar:
+      - انفلقت باثنتين
+      - امتلأت ماء
+      - طارت في السماء
+      - صارت ذهبا
+      fr:
+      - Elle se fendit en deux
+      - Elle se remplit d'eau
+      - Elle s'éleva dans le ciel
+      - Elle devint de l'or
+      en:
+      - It split in two
+      - It filled with water
+      - It rose into the sky
+      - It turned to gold
+      id:
+      - Terbelah dua
+      - Terisi air
+      - Terangkat ke langit
+      - Berubah menjadi emas
+  - block: 4
+    question:
+      ar: لماذا سماه عبد المطلب محمدا؟
+      fr: Pourquoi ʿAbd al-Muṭṭalib le nomma-t-il Muḥammad ?
+      en: Why did 'Abd al-Muttalib name him Muhammad?
+      id: Mengapa 'Abdul Muththalib menamainya Muhammad?
+    options:
+      ar:
+      - أراد أن يحمده الله في السماء وخلقه في الأرض
+      - لأنه اسم جده
+      - لأن قريشا طلبت ذلك
+      - لأنه ولد يوم الاثنين
+      fr:
+      - Pour qu'Allah le loue au ciel et Ses créatures sur la terre
+      - C'était le nom de son aïeul
+      - Quraysh le demanda
+      - Il était né un lundi
+      en:
+      - So that Allah would praise him in heaven and His creatures on earth
+      - It was his forefather's name
+      - Quraysh asked for it
+      - He was born on a Monday
+      id:
+      - Agar Allah memujinya di langit dan makhluk-Nya di bumi
+      - Itu nama kakeknya
+      - Quraisy memintanya
+      - Ia lahir hari Senin
+- id: mawlid.06
+  title:
+    ar: آيات ليلة مولده ﷺ
+    fr: Les signes de cette nuit
+    en: The signs of that night
+    id: Tanda-tanda malam itu
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 266
+    quran_refs: []
+    text_ar: '§فصل فيما وقع من الآيات ليلة مولده عليه الصلاة والسلام§ قد ذكرنا في باب هواتف الجان ما تقدم من خرور كثير من الأصنام ليلتئذ لوجوهها وسقوطها عن أماكنها، وما رآه النجاشي ملك الحبشة، وظهور النور معه حتى أضاءت له قصور الشام حين ولد، وما كان من سقوطه جاثيا رافعا رأسه الى السماء، وانفلاق تلك البرمة عن وجهه الكريم، وما شوهد من النور في المنزل الّذي ولد فيه ودنو النجوم منهم وغير ذلك. حكى السهيليّ عن تفسير بقي بن مخلد الحافظ أن إبليس رن أربع رنات: حين لعن، وحين أهبط، وحين ولد رسول الله ﷺ، وحين أنزلت الفاتحة.'
+    text:
+      fr: 'Section sur les signes survenus la nuit de sa naissance, sur lui la prière et le salut
+
+
+        Nous avons mentionné, dans le chapitre des voix des djinns, que beaucoup d''idoles, cette nuit-là, tombèrent sur leur face et s''abattirent de leur place, ce que vit an-Najāshī, roi d''al-Ḥabasha, l''apparition de la lumière avec lui, au point que les palais du Shām en furent éclairés lorsqu''il naquit, sa venue au monde à genoux, la tête levée vers le ciel, la marmite qui se fendit au-dessus de son noble visage, la lumière que l''on vit dans la demeure où il naquit, les étoiles qui s''approchèrent d''eux, et d''autres choses encore.
+
+
+        As-Suhaylī a rapporté, du commentaire de Baqī ibn Makhlad al-Ḥāfiẓ, qu''Iblīs poussa quatre cris de lamentation : lorsqu''il fut maudit, lorsqu''il fut précipité en bas, lorsque naquit le Messager d''Allah ﷺ et lorsque l''on fit descendre al-Fātiḥa.'
+      en: 'Section on the signs that occurred on the night of his birth, upon him be prayer and peace
+
+
+        We have mentioned, in the chapter on the voices of the jinn, that many idols fell on their faces that night and dropped from their places, what an-Najashi, king of al-Habasha, saw, the appearance of the light with him until the palaces of Sham were lit by it when he was born, his coming into the world kneeling with his head raised to the sky, the pot that split above his noble face, the light that was seen in the house where he was born, the stars that drew near to them, and other things.
+
+
+        As-Suhayli related, from the commentary of Baqi ibn Makhlad al-Hafiz, that Iblis wailed four times: when he was cursed, when he was cast down, when the Messenger of Allah ﷺ was born and when al-Fatiha was sent down.'
+      id: 'Pasal tentang tanda-tanda yang terjadi pada malam kelahirannya, semoga selawat dan salam atasnya
+
+
+        Telah kami sebutkan dalam bab suara-suara jin bahwa banyak berhala pada malam itu tersungkur pada wajahnya dan jatuh dari tempatnya, apa yang dilihat an-Najasyi, raja Habasyah, tampaknya cahaya bersamanya hingga menerangi istana-istana Syam ketika beliau lahir, jatuhnya beliau berlutut dengan kepala terangkat ke langit, terbelahnya periuk itu di atas wajahnya yang mulia, cahaya yang disaksikan di rumah tempat beliau lahir, mendekatnya bintang-bintang kepada mereka, dan lain-lain.
+
+
+        As-Suhaili menceritakan dari tafsir Baqi bin Makhlad al-Hafizh bahwa Iblis meratap empat kali: ketika dilaknat, ketika diturunkan, ketika Rasulullah ﷺ lahir, dan ketika al-Fatihah diturunkan.'
+  - kind: text
+    folded: false
+    page: 267
+    quran_refs: []
+    text_ar: 'قال محمد بن إسحاق: وكان هشام بن عروة يحدث عن أبيه عن عائشة قالت: كان يهودي قد سكن مكة يتجر بها فلما كانت الليلة التي ولد فيها رسول الله ﷺ قال في مجلس من قريش: يا معشر قريش هل ولد فيكم الليلة مولود؟ فقال القوم والله ما نعلمه فقال الله أكبر، أما إذا أخطأكم فلا بأس انظروا واحفظوا ما أقول لكم: ولد هذه الليلة نبي هذه الأمة الاخيرة، بين كتفيه علامة فيها شعرات متواترات كأنهن عرف فرس. لا يرضع ليلتين وذلك أن عفريتا من الجن ادخل إصبعه في فمه فمنعه الرضاع فتصدع القوم من مجلسهم وهم يتعجبون من قوله وحديثه فلما صاروا الى منازلهم أخبر كل إنسان منهم أهله فقالوا قد والله ولد لعبد الله بن عبد المطلب غلام سموه محمدا'
+    text:
+      fr: 'Muḥammad ibn Isḥāq dit : Hishām ibn ʿUrwa rapportait, d''après son père, d''après ʿĀʾisha, qui dit : un juif habitait La Mecque et y faisait du commerce. La nuit où naquit le Messager d''Allah ﷺ, il dit, dans une assemblée de Quraysh : « Ô gens de Quraysh, un enfant est-il né chez vous cette nuit ? » Les gens dirent : « Par Allah, nous ne le savons pas. » Il dit : « Allah est le plus grand ! S''il vous a échappé, ce n''est rien. Cherchez, et retenez ce que je vous dis : cette nuit est né le prophète de cette dernière communauté. Entre ses épaules est une marque où se trouvent des poils serrés, comme la crinière d''un cheval. Il ne tétera pas de deux nuits, parce qu''un ʿifrīt d''entre les djinns a mis son doigt dans sa bouche et l''a empêché de téter. » Les gens se séparèrent, étonnés de ses paroles. Rentrés chez eux, chacun en informa sa famille. On leur dit : « Par Allah, un garçon est né à ʿAbd Allāh ibn ʿAbd al-Muṭṭalib, et on l''a nommé Muḥammad. »'
+      en: 'Muhammad ibn Ishaq said: Hisham ibn ''Urwa used to narrate, from his father, from ''A''isha, who said: a Jew had settled in Mecca and traded there. On the night the Messenger of Allah ﷺ was born, he said in a gathering of Quraysh: "People of Quraysh, has a child been born among you tonight?" The people said: "By Allah, we do not know of one." He said: "Allah is greatest! If he has escaped you, no matter. Look, and remember what I tell you: this night the prophet of this last community has been born. Between his shoulders is a mark with thick hairs on it, like the mane of a horse. He will not suckle for two nights, because an ''ifrit of the jinn put his finger in his mouth and kept him from suckling." The people left their gathering, amazed at his words. When they came to their homes, each of them told his family. They said: "By Allah, a boy has been born to ''Abdullah ibn ''Abd al-Muttalib, and they have named him Muhammad."'
+      id: 'Muhammad bin Ishaq berkata: Hisyam bin ''Urwah biasa menceritakan, dari ayahnya, dari ''Aisyah, ia berkata: ada seorang Yahudi yang tinggal di Makkah dan berdagang di sana. Pada malam Rasulullah ﷺ dilahirkan, ia berkata di sebuah majelis Quraisy: "Wahai kaum Quraisy, adakah bayi yang lahir di antara kalian malam ini?" Mereka menjawab: "Demi Allah, kami tidak mengetahuinya." Ia berkata: "Allahu akbar! Jika ia luput dari kalian, tidak mengapa. Carilah, dan ingatlah apa yang kukatakan kepada kalian: malam ini telah lahir nabi umat yang terakhir ini. Di antara kedua pundaknya ada tanda dengan rambut-rambut yang lebat seperti surai kuda. Ia tidak menyusu selama dua malam, karena ada ifrit dari bangsa jin yang memasukkan jarinya ke mulutnya sehingga mencegahnya menyusu." Orang-orang bubar dari majelis itu dengan heran akan ucapannya. Ketika tiba di rumah masing-masing, setiap orang memberitahu keluarganya. Mereka berkata: "Demi Allah, telah lahir bagi ''Abdullah bin ''Abdul Muththalib seorang anak lelaki yang mereka namai Muhammad."'
+  - kind: text
+    folded: false
+    page: 267
+    quran_refs: []
+    text_ar: فالتقى القوم فقالوا هل سمعتم حديث اليهودي وهل بلغكم مولد هذا الغلام؟ فانطلقوا حتى جاءوا اليهودي فأخبروه الخبر. قال فاذهبوا معى حتى انظر اليه. فخرجوا به حتى أدخلوه على آمنة فقالوا اخرجى إلينا ابنك فأخرجته وكشفوا له عن ظهره. فرأى تلك الشامة. فوقع اليهودي مغشيا عليه. فلما أفاق قالوا له مالك ويلك؟ قال قد ذهبت والله النبوة من بنى إسرائيل، فرحتم بها يا معشر قريش. والله ليسطون بكم سطوة يخرج خبرها من المشرق والمغرب.
+    text:
+      fr: 'Les gens se retrouvèrent et dirent : « Avez-vous entendu ce qu''a dit le juif ? Avez-vous appris la naissance de ce garçon ? » Ils allèrent jusque chez le juif et l''informèrent de la nouvelle. Il dit : « Venez avec moi, que je le voie. » Ils sortirent avec lui et le firent entrer auprès d''Āmina. Ils dirent : « Montre-nous ton fils. » Elle le leur montra, et ils lui découvrirent le dos. Le juif vit cette marque et tomba évanoui. Lorsqu''il revint à lui, ils dirent : « Malheur à toi, qu''as-tu ? » Il dit : « Par Allah, la prophétie s''en est allée des Banū Isrāʾīl. Réjouissez-vous-en, ô gens de Quraysh ! Par Allah, il aura sur vous une puissance dont la nouvelle ira de l''orient à l''occident. »'
+      en: 'The people met and said: "Did you hear what the Jew said? Has news reached you of the birth of this boy?" They went to the Jew and told him the news. He said: "Come with me, so that I may look at him." They went out with him and brought him in to Amina. They said: "Bring your son out to us." She brought him out, and they uncovered his back for him. The Jew saw that mark and fell down in a faint. When he came round, they said: "Woe to you, what is wrong with you?" He said: "By Allah, prophethood has gone from the Banu Isra''il. Rejoice in it, people of Quraysh! By Allah, he will hold over you a power whose news will go out from the east and the west."'
+      id: 'Orang-orang itu bertemu lagi dan berkata: "Apakah kalian mendengar ucapan Yahudi itu? Sudahkah sampai kepada kalian berita kelahiran anak ini?" Mereka pergi hingga mendatangi Yahudi itu dan memberitahukan berita tersebut. Ia berkata: "Pergilah bersamaku agar aku melihatnya." Mereka keluar bersamanya dan membawanya masuk kepada Aminah. Mereka berkata: "Keluarkanlah putramu kepada kami." Ia mengeluarkannya, dan mereka menyingkap punggungnya. Yahudi itu melihat tanda tersebut lalu jatuh pingsan. Ketika siuman, mereka berkata: "Celaka engkau, ada apa denganmu?" Ia berkata: "Demi Allah, kenabian telah pergi dari Bani Israil. Bergembiralah kalian dengannya, wahai kaum Quraisy! Demi Allah, ia akan menguasai kalian dengan kekuasaan yang beritanya keluar dari timur dan barat."'
+  - kind: text
+    folded: false
+    page: 267
+    quran_refs: []
+    text_ar: 'وقال محمد بن إسحاق: حدثني صالح بن إبراهيم عن يحيى بن عبد الرحمن بن أسعد بن زرارة قال حدثني من شئت من رجال قومي ممن لا أتهم عن حسان بن ثابت. قال: إني لغلام يفعة ابن سبع سنين - أو ثمان سنين - أعقل ما رأيت وسمعت إذا بيهودي في يثرب يصرخ ذات غداة يا معشر يهود فاجتمعوا اليه - وأنا أسمع - فقالوا ويلك مالك؟ قال قد طلع نجم احمد الّذي يولد به في هذه الليلة.'
+    text:
+      fr: 'Muḥammad ibn Isḥāq dit : Ṣāliḥ ibn Ibrāhīm m''a rapporté, d''après Yaḥyā ibn ʿAbd ar-Raḥmān ibn Asʿad ibn Zurāra, qui dit : plus d''un homme de mon peuple, de ceux que je ne soupçonne pas, m''a rapporté, d''après Ḥassān ibn Thābit, qui dit : j''étais un garçon déjà grandi, de sept ans, ou de huit ans, et je comprenais ce que je voyais et entendais. Voilà qu''un matin, à Yathrib, un juif se mit à crier : « Ô gens des juifs ! » Ils se rassemblèrent autour de lui, tandis que j''écoutais, et dirent : « Malheur à toi, qu''as-tu ? » Il dit : « L''étoile d''Aḥmad s''est levée, celle sous laquelle il naît cette nuit. »'
+      en: 'Muhammad ibn Ishaq said: Salih ibn Ibrahim narrated to me, from Yahya ibn ''Abd ar-Rahman ibn As''ad ibn Zurara, who said: any number of men of my people, of those I do not suspect, narrated to me from Hassan ibn Thabit, who said: I was a well-grown boy of seven years, or eight years, and I understood what I saw and heard. One morning in Yathrib a Jew began to shout: "People of the Jews!" They gathered around him, while I listened, and said: "Woe to you, what is wrong with you?" He said: "The star of Ahmad has risen, under which he is born this night."'
+      id: 'Muhammad bin Ishaq berkata: Shalih bin Ibrahim menceritakan kepadaku, dari Yahya bin ''Abdurrahman bin As''ad bin Zurarah, ia berkata: beberapa orang lelaki kaumku yang tidak kuragukan menceritakan kepadaku dari Hassan bin Tsabit, ia berkata: aku seorang anak yang sudah agak besar, berumur tujuh atau delapan tahun, dan memahami apa yang kulihat dan kudengar. Tiba-tiba pada suatu pagi di Yatsrib seorang Yahudi berteriak: "Wahai kaum Yahudi!" Mereka berkumpul kepadanya, sementara aku mendengarkan, dan berkata: "Celaka engkau, ada apa denganmu?" Ia berkata: "Telah terbit bintang Ahmad, yang dengannya ia dilahirkan pada malam ini."'
+  - kind: israiliyyat
+    folded: true
+    page: 267
+    quran_refs: []
+    text_ar: 'وروى الحافظ أبو نعيم في كتاب دلائل النبوة من حديث أبى بكر بن عبد الله العامري عن سليمان بن سحيم وذريح بن عبد الرحمن كلاهما عن عبد الرحمن بن أبى سعيد عن أبيه قال سمعت أبى مالك بن سنان يقول جئت بنى عبد الأشهل يوما لا تحدث فيهم ونحن يومئذ في هدنة من الحرب، فسمعت يوشع اليهودي يقول: أظل خروج نبي يقال له أحمد يخرج من الحرم. فقال له خليفة بن ثعلبة الأشهلي - كالمستهزئ به ما صفته؟ فقال رجل ليس بالقصير ولا بالطويل في عينيه حمرة يلبس الشملة ويركب الحمار. سيفه على عاتقه وهذا البلد مهاجره. قال فرجعت الى قومي بنى خدرة وأنا يومئذ أتعجب مما يقول يوشع فاسمع رجلا منا يقول ويوشع يقول هذا وحده؟! كل يهود يثرب يقولون هذا. قال أبى مالك بن سنان فخرجت حتى جئت بنى قريظة فأجد جمعا فتذاكروا النبي ﷺ. فقال الزبير بن باطا: قد طلع الكوكب الأحمر الّذي لم يطلع إلا لخروج نبي أو ظهوره ولم يبق أحد إلا احمد وهذا مهاجره. قال أبو سعيد فلما قدم النبي ﷺ أخبره أبى هذا الخبر فقال رسول الله ﷺ: «لو أسلم الزبير لأسلم ذووه من رؤساء اليهود إنما هم له تبع» وقال أبو نعيم: حدثنا عمر بن محمد حدثنا إبراهيم بن السندي حدثنا النضر بن سلمة حدثنا إسماعيل بن قيس بن سليمان بن زيد بن ثابت عن أم سعد بنت سعد بن الربيع [حاشية: في المصرية: عن إبراهيم بن يحيى بن زيد بن ثابت. بدل عن أم سعد إلخ.] سمعت زيد بن ثابت يقول: كان أحبار يهود بنى قريظة والنضير يذكرون صفة النبي ﷺ فلما طلع الكوكب الأحمر أخبروا أنه نبي وأنه لا نبي بعده. واسمه احمد ومهاجره الى يثرب فلما قدم رسول الله ﷺ المدينة أنكروا وحسدوا وكفروا. وقد أورد هذه القصة الحافظ أبو نعيم في كتابه من طرق أخرى ولله الحمد. وقال أبو نعيم ومحمد بن حبان: حدثنا أبو بكر بن أبى عاصم حدثنا وهب بن بقية حدثنا خالد عن محمد بن عمرو عن أبى سلمة ويحيى بن عبد الرحمن بن حاطب عن أسامة بن زيد، قال قال زيد بن عمرو ابن نفيل قال لي حبر من أحبار الشام: قد خرج في بلدك نبي - أو هو خارج - قد خرج نجمه فارجع فصدقه واتبعه.'
+    text:
+      fr: 'Le ḥāfiẓ Abū Nuʿaym a rapporté, dans le livre des Preuves de la prophétie, avec sa chaîne, de ʿAbd ar-Raḥmān ibn Abī Saʿīd, de son père : j''entendis mon père, Mālik ibn Sinān, dire : je vins un jour chez les Banū ʿAbd al-Ashhal pour causer avec eux ; nous étions alors en trêve de guerre. J''entendis Yūshaʿ le juif dire : « L''heure est proche où sortira un prophète appelé Aḥmad ; il sortira du Sanctuaire. » Khalīfa ibn Thaʿlaba al-Ashhalī lui dit, comme pour se moquer de lui : « Quelle est sa description ? » Il dit : « Un homme ni petit ni grand, avec une rougeur dans les yeux, qui porte la shamla [manteau de laine] et monte l''âne. Son sabre est sur son épaule, et cette ville est le lieu de son émigration. » Il dit : je retournai vers les miens, les Banū Khudra, étonné ce jour-là de ce que disait Yūshaʿ, et j''entendis un homme d''entre nous dire : « Yūshaʿ est-il seul à le dire ? Tous les juifs de Yathrib le disent. » Mālik ibn Sinān dit : je sortis et vins chez les Banū Qurayẓa. J''y trouvai un groupe ; ils parlèrent du Prophète ﷺ. Az-Zubayr ibn Bāṭā dit : « L''astre rouge s''est levé, qui ne se lève que pour la sortie ou l''apparition d''un prophète. Il n''en reste aucun sauf Aḥmad, et cette ville est le lieu de son émigration. » Abū Saʿīd dit : quand le Prophète ﷺ arriva, mon père lui raconta cela, et le Messager d''Allah ﷺ dit : « Si az-Zubayr embrassait l''islam, ses proches parmi les chefs des juifs l''embrasseraient ; ils ne font que le suivre. »
+
+
+        Abū Nuʿaym dit, avec sa chaîne, d''Umm Saʿd bint Saʿd ibn ar-Rabīʿ [note de l''édition : dans la copie égyptienne, « d''Ibrāhīm ibn Yaḥyā ibn Zayd ibn Thābit », au lieu de « d''Umm Saʿd », etc.] : j''entendis Zayd ibn Thābit dire : les docteurs juifs des Banū Qurayẓa et an-Naḍīr mentionnaient la description du Prophète ﷺ. Quand l''astre rouge se leva, ils annoncèrent que c''était un prophète, qu''il n''y aurait pas de prophète après lui, que son nom était Aḥmad et que son émigration serait vers Yathrib. Quand le Messager d''Allah ﷺ arriva à Médine, ils nièrent, envièrent et mécrurent. Le ḥāfiẓ Abū Nuʿaym a cité cette histoire dans son livre par d''autres voies, louange à Allah.
+
+
+        Abū Nuʿaym et Muḥammad ibn Ḥibbān dirent, avec leur chaîne, d''Usāma ibn Zayd : Zayd ibn ʿAmr ibn Nufayl dit : un docteur d''entre les docteurs du Shām me dit : « Un prophète est sorti dans ton pays », ou « va sortir. Son étoile est sortie. Retourne donc, tiens-le pour véridique et suis-le. »'
+      en: 'The hafiz Abu Nu''aym reported, in the book of the Proofs of Prophethood, with his chain, from ''Abd ar-Rahman ibn Abi Sa''id, from his father: I heard my father, Malik ibn Sinan, say: one day I came to the Banu ''Abd al-Ashhal to talk with them; we were then in a truce from war. I heard Yusha'' the Jew say: "The time is near when a prophet will come forth called Ahmad; he will come forth from the Sanctuary." Khalifa ibn Tha''laba al-Ashhali said to him, as if mocking him: "What is his description?" He said: "A man neither short nor tall, with a redness in his eyes, who wears the shamla [woollen cloak] and rides the donkey. His sword is on his shoulder, and this town is the place of his emigration." He said: I went back to my people, the Banu Khudra, marvelling that day at what Yusha'' said, and I heard a man of ours say: "Is Yusha'' alone in saying this? All the Jews of Yathrib say it." Malik ibn Sinan said: I went out and came to the Banu Qurayza. I found a group there; they spoke of the Prophet ﷺ. Az-Zubayr ibn Bata said: "The red star has risen, which rises only for the coming forth or the appearance of a prophet. None remains but Ahmad, and this is the place of his emigration." Abu Sa''id said: when the Prophet ﷺ came, my father told him this, and the Messenger of Allah ﷺ said: "If az-Zubayr embraced Islam, those with him among the chiefs of the Jews would embrace it; they only follow him."
+
+
+        Abu Nu''aym said, with his chain, from Umm Sa''d bint Sa''d ibn ar-Rabi'' [note from the edition: in the Egyptian copy, "from Ibrahim ibn Yahya ibn Zayd ibn Thabit", in place of "from Umm Sa''d", etc.]: I heard Zayd ibn Thabit say: the Jewish rabbis of the Banu Qurayza and an-Nadir used to mention the description of the Prophet ﷺ. When the red star rose, they announced that he was a prophet, that there would be no prophet after him, that his name was Ahmad and that his emigration would be to Yathrib. When the Messenger of Allah ﷺ came to Medina, they denied, envied and disbelieved. The hafiz Abu Nu''aym cited this story in his book by other routes, praise be to Allah.
+
+
+        Abu Nu''aym and Muhammad ibn Hibban said, with their chain, from Usama ibn Zayd: Zayd ibn ''Amr ibn Nufayl said: a rabbi of the rabbis of Sham said to me: "A prophet has come forth in your land", or "is coming forth. His star has come forth. So go back, hold him truthful and follow him."'
+      id: 'Al-hafizh Abu Nu''aim meriwayatkan, dalam kitab Bukti-bukti Kenabian, dengan sanadnya, dari ''Abdurrahman bin Abi Sa''id, dari ayahnya: aku mendengar ayahku, Malik bin Sinan, berkata: suatu hari aku datang kepada Bani ''Abdul Asyhal untuk berbincang di tengah mereka; ketika itu kami dalam gencatan perang. Aku mendengar Yusya'', orang Yahudi, berkata: "Telah dekat keluarnya seorang nabi yang bernama Ahmad; ia keluar dari Tanah Haram." Khalifah bin Tsa''labah al-Asyhali berkata kepadanya, seakan mengejeknya: "Apa gambarannya?" Ia berkata: "Seorang laki-laki yang tidak pendek dan tidak tinggi, di kedua matanya ada warna merah, memakai syamlah [jubah wol] dan menunggang keledai. Pedangnya di atas bahunya, dan negeri ini tempat hijrahnya." Ia berkata: aku kembali kepada kaumku, Bani Khudrah, dan hari itu aku heran akan ucapan Yusya'', lalu aku mendengar seorang dari kami berkata: "Apakah hanya Yusya'' yang mengatakan ini? Semua orang Yahudi Yatsrib mengatakannya." Malik bin Sinan berkata: aku keluar hingga sampai di Bani Quraizhah. Aku mendapati sekelompok orang; mereka memperbincangkan Nabi ﷺ. Az-Zubair bin Batha berkata: "Telah terbit bintang merah yang tidak terbit kecuali karena keluarnya atau munculnya seorang nabi. Tidak tersisa seorang pun selain Ahmad, dan ini tempat hijrahnya." Abu Sa''id berkata: ketika Nabi ﷺ datang, ayahku memberitahukan kabar ini kepadanya, lalu Rasulullah ﷺ bersabda: "Seandainya az-Zubair masuk Islam, niscaya para pemuka Yahudi yang bersamanya masuk Islam; mereka hanyalah pengikutnya."
+
+
+        Abu Nu''aim berkata, dengan sanadnya, dari Umm Sa''d binti Sa''d bin ar-Rabi'' [catatan edisi: dalam naskah Mesir, "dari Ibrahim bin Yahya bin Zaid bin Tsabit", sebagai ganti "dari Umm Sa''d", dst.]: aku mendengar Zaid bin Tsabit berkata: para pendeta Yahudi Bani Quraizhah dan an-Nadhir biasa menyebutkan gambaran Nabi ﷺ. Ketika bintang merah terbit, mereka memberitahukan bahwa ia seorang nabi, bahwa tidak ada nabi sesudahnya, bahwa namanya Ahmad dan tempat hijrahnya Yatsrib. Ketika Rasulullah ﷺ tiba di Madinah, mereka mengingkari, dengki dan kufur. Al-hafizh Abu Nu''aim menyebutkan kisah ini dalam kitabnya dari jalur-jalur lain, segala puji bagi Allah.
+
+
+        Abu Nu''aim dan Muhammad bin Hibban berkata, dengan sanad mereka, dari Usamah bin Zaid: Zaid bin ''Amr bin Nufail berkata: seorang pendeta dari para pendeta Syam berkata kepadaku: "Telah keluar di negerimu seorang nabi", atau "ia akan keluar. Bintangnya telah keluar. Maka kembalilah, benarkanlah ia dan ikutilah ia."'
+  quiz:
+  - block: 0
+    question:
+      ar: كم مرة رن إبليس كما حكى السهيلي؟
+      fr: Combien de cris de lamentation Iblīs poussa-t-il, selon as-Suhaylī ?
+      en: How many times did Iblis wail, as as-Suhayli relates?
+      id: Berapa kali Iblis meratap menurut as-Suhaili?
+    options:
+      ar:
+      - أربع مرات
+      - مرة واحدة
+      - مرتين
+      - سبع مرات
+      fr:
+      - Quatre
+      - Un seul
+      - Deux
+      - Sept
+      en:
+      - Four
+      - Only one
+      - Two
+      - Seven
+      id:
+      - Empat kali
+      - Satu kali
+      - Dua kali
+      - Tujuh kali
+  - block: 1
+    question:
+      ar: أين كانت العلامة التي ذكرها اليهودي؟
+      fr: Où se trouvait la marque dont parla le juif de La Mecque ?
+      en: Where was the mark the Jew in Mecca spoke of?
+      id: Di mana tanda yang disebut orang Yahudi di Makkah itu?
+    options:
+      ar:
+      - بين كتفيه
+      - على جبينه
+      - في كفه
+      - على صدره
+      fr:
+      - Entre ses épaules
+      - Sur son front
+      - Dans sa paume
+      - Sur sa poitrine
+      en:
+      - Between his shoulders
+      - On his forehead
+      - In his palm
+      - On his chest
+      id:
+      - Di antara kedua pundaknya
+      - Di dahinya
+      - Di telapak tangannya
+      - Di dadanya
+  - block: 3
+    question:
+      ar: من الغلام الذي سمع صراخ اليهودي بيثرب؟
+      fr: Quel garçon entendit un juif crier à Yathrib ?
+      en: Which boy heard a Jew shouting in Yathrib?
+      id: Anak siapakah yang mendengar teriakan orang Yahudi di Yatsrib?
+    options:
+      ar:
+      - حسان بن ثابت
+      - العباس
+      - أنس بن مالك
+      - زيد بن ثابت
+      fr:
+      - Ḥassān ibn Thābit
+      - Al-ʿAbbās
+      - Anas ibn Mālik
+      - Zayd ibn Thābit
+      en:
+      - Hassan ibn Thabit
+      - Al-'Abbas
+      - Anas ibn Malik
+      - Zayd ibn Thabit
+      id:
+      - Hassan bin Tsabit
+      - Al-'Abbas
+      - Anas bin Malik
+      - Zaid bin Tsabit
+- id: mawlid.07
+  title:
+    ar: ارتجاس إيوان كسرى
+    fr: Le palais de Kisrā tremble
+    en: The palace of Kisra shakes
+    id: Istana Kisra berguncang
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 268
+    quran_refs: []
+    text_ar: '§ذكر ارتجاس الإيوان§ وسقوط الشرفات وخمود النيران ورؤيا الموبذان وغير ذلك من الدلالات قال الحافظ أبو بكر محمد بن جعفر بن سهل الخرائطى في كتاب هواتف الجان: حدثنا على بن حرب حدثنا أبو أيوب يعلى بن عمران - من آل جرير بن عبد الله البجلي - حدثني مخزوم بن هاني المخزومي عن أبيه - وأتت عليه خمسون ومائة سنة - قال: لما كانت الليلة التي ولد فيها رسول الله ﷺ ارتجس إيوان كسرى وسقطت منه أربع عشرة شرفة، وخمدت نار فارس، ولم تخمد قبل ذلك بألف عام، وغاضت بحيرة ساوة، ورأى الموبذان إبلا صعابا تقود خيلا عرابا قد قطعت دجلة وانتشرت في بلادهم، فلما أصبح كسرى أفزعه ذلك فتصبر عليه تشجعا، ثم رأى أنه لا يدخر ذلك عن مرازبته فجمعهم ولبس تاجه وجلس على سريره. ثم بعث اليهم فلما اجتمعوا عنده. قال: أتدرون فيم بعثت إليكم قالوا لا إلا أن يخبرنا الملك،'
+    text:
+      fr: 'Mention du tremblement du palais (al-Īwān), de la chute des créneaux, de l''extinction des feux, du songe du mobedh et d''autres signes
+
+
+        Al-Ḥāfiẓ Abū Bakr Muḥammad ibn Jaʿfar ibn Sahl al-Kharāʾiṭī dit, dans le livre des Voix des djinns : ʿAlī ibn Ḥarb nous a rapporté : Abū Ayyūb Yaʿlā ibn ʿImrān, de la famille de Jarīr ibn ʿAbd Allāh al-Bajalī, nous a rapporté : Makhzūm ibn Hānī al-Makhzūmī m''a rapporté, d''après son père, qui avait atteint cent cinquante ans, et qui dit : la nuit où naquit le Messager d''Allah ﷺ, le palais de Kisrā trembla et quatorze de ses créneaux tombèrent. Le feu de la Perse s''éteignit, alors qu''il ne s''était pas éteint depuis mille ans, et le lac de Sāwa se tarit. Le mobedh vit en songe des chameaux indociles menant des chevaux arabes, qui avaient traversé le Tigre et s''étaient répandus dans leur pays. Au matin, Kisrā fut effrayé de cela. Il s''efforça de patienter et de paraître courageux, puis il jugea qu''il ne devait pas le cacher à ses satrapes. Il les réunit, revêtit sa couronne et s''assit sur son trône. Lorsqu''ils furent rassemblés auprès de lui, il dit : « Savez-vous pourquoi je vous ai fait venir ? » Ils dirent : « Non, à moins que le roi ne nous en informe. »'
+      en: 'Mention of the shaking of the palace (al-Iwan), the fall of the battlements, the dying of the fires, the dream of the mobed and other signs
+
+
+        Al-Hafiz Abu Bakr Muhammad ibn Ja''far ibn Sahl al-Khara''iti said, in the book of the Voices of the jinn: ''Ali ibn Harb narrated to us: Abu Ayyub Ya''la ibn ''Imran, of the family of Jarir ibn ''Abdullah al-Bajali, narrated to us: Makhzum ibn Hani al-Makhzumi narrated to me, from his father, who had reached a hundred and fifty years, and who said: on the night the Messenger of Allah ﷺ was born, the palace of Kisra shook and fourteen of its battlements fell. The fire of Persia died out, though it had not died out for a thousand years before, and the lake of Sawa sank away. The mobed saw in a dream unruly camels leading Arab horses, which had crossed the Tigris and spread through their land. In the morning Kisra was alarmed by this. He tried to bear it and appear brave, then he thought that he should not keep it from his satraps. He gathered them, put on his crown and sat on his throne. When they were assembled before him, he said: "Do you know why I sent for you?" They said: "No, unless the king tells us."'
+      id: 'Penyebutan berguncangnya istana (al-Iwan), jatuhnya menara-menara kecilnya, padamnya api, mimpi sang mobed, dan tanda-tanda lainnya
+
+
+        Al-Hafizh Abu Bakr Muhammad bin Ja''far bin Sahl al-Khara''ithi berkata dalam kitab Suara-suara Jin: ''Ali bin Harb menceritakan kepada kami: Abu Ayyub Ya''la bin ''Imran, dari keluarga Jarir bin ''Abdullah al-Bajali, menceritakan kepada kami: Makhzum bin Hani al-Makhzumi menceritakan kepadaku, dari ayahnya, yang telah mencapai umur seratus lima puluh tahun, ia berkata: pada malam Rasulullah ﷺ dilahirkan, istana Kisra berguncang dan jatuh darinya empat belas menara kecil. Api Persia padam, padahal belum pernah padam sebelumnya selama seribu tahun, dan danau Sawah surut. Sang mobed bermimpi melihat unta-unta liar menggiring kuda-kuda Arab yang telah menyeberangi sungai Tigris dan menyebar di negeri mereka. Pagi harinya Kisra terkejut karena hal itu. Ia berusaha sabar dan tampak berani, lalu ia memandang bahwa ia tidak boleh menyembunyikannya dari para pembesarnya. Ia mengumpulkan mereka, memakai mahkotanya, dan duduk di singgasananya. Ketika mereka telah berkumpul di hadapannya, ia berkata: "Tahukah kalian mengapa aku memanggil kalian?" Mereka menjawab: "Tidak, kecuali jika raja memberitahu kami."'
+  - kind: text
+    folded: false
+    page: 268
+    quran_refs: []
+    text_ar: 'فبينما هم كذلك إذ ورد عليهم كتاب خمود النيران فازداد غما إلى غمه، ثم أخبرهم بما رأى وما هاله، فقال الموبذان وأنا - أصلح الله الملك - قد رأيت في هذه الليلة رؤيا ثم قص عليه رؤياه في الإبل، فقال أي شيء يكون هذا يا موبذان؟ قال حدث يكون في ناحية العرب - وكان أعلمهم من أنفسهم - فكتب عند ذلك: من كسرى ملك الملوك الى النعمان بن المنذر، أما بعد فوجه الىّ برجل عالم بما أريد أن أسأله عنه، فوجه اليه بعبد المسيح بن عمرو بن حيان بن نفيلة الغساني، فلما ورد عليه قال له: ألك علم بما أريد أن أسألك عنه؟ فقال لتخبرني أو ليسألنى الملك عما أحب، فان كان عندي منه علم وإلا أخبرته بمن يعلم. فأخبره بالذي وجه به اليه فيه. قال علم ذلك عند خال لي يسكن مشارف الشام يقال له سطيح، قال فائته فاسأله عما سألتك عنه ثم ائتني بتفسيره.'
+    text:
+      fr: 'Ils en étaient là quand leur parvint une lettre annonçant l''extinction des feux. Son souci s''en accrut encore. Il les informa alors de ce qu''il avait vu et de ce qui l''avait effrayé. Le mobedh dit : « Et moi, qu''Allah garde le roi, j''ai eu cette nuit un songe », et il lui raconta son songe des chameaux. Il dit : « Qu''est-ce que cela, ô mobedh ? » Il répondit, et c''était le plus savant d''entre eux : « Un événement qui viendra du côté des Arabes. » Kisrā écrivit alors : « De Kisrā, roi des rois, à an-Nuʿmān ibn al-Mundhir. Envoie-moi un homme qui sache ce que je veux lui demander. » Il lui envoya ʿAbd al-Masīḥ ibn ʿAmr ibn Ḥayyān ibn Nufayla al-Ghassānī. Lorsque celui-ci arriva, Kisrā lui dit : « Sais-tu ce que je veux te demander ? » Il répondit : « Que le roi m''informe, ou qu''il m''interroge sur ce qu''il désire. Si j''en ai connaissance, je répondrai ; sinon, je lui indiquerai qui le sait. » Il l''informa de ce pour quoi il l''avait fait venir. Il dit : « La science de cela est chez un oncle maternel à moi, qui habite les hauteurs du Shām et qu''on appelle Saṭīḥ. » Il dit : « Va le trouver, pose-lui la question que je t''ai posée, puis apporte-moi son interprétation. »'
+      en: 'While they were so, a letter reached them announcing that the fires had died out, and his distress grew greater still. Then he told them what he had seen and what had frightened him. The mobed said: "And I, may Allah keep the king well, had a dream this night", and he told him his dream of the camels. He said: "What can this be, O mobed?" He answered, and he was the most learned of them: "An event that will come from the side of the Arabs." Kisra then wrote: "From Kisra, king of kings, to an-Nu''man ibn al-Mundhir. Send me a man who knows what I want to ask him about." He sent him ''Abd al-Masih ibn ''Amr ibn Hayyan ibn Nufayla al-Ghassani. When he came to him, Kisra said: "Do you know what I want to ask you about?" He said: "Let the king tell me, or let him ask me what he likes. If I have knowledge of it, I shall answer; if not, I shall tell him who knows." He told him why he had sent for him. He said: "The knowledge of that is with a maternal uncle of mine who lives in the heights of Sham and is called Satih." He said: "Go to him, ask him what I asked you, then bring me his interpretation."'
+      id: 'Ketika mereka dalam keadaan demikian, datanglah surat yang mengabarkan padamnya api, maka bertambahlah kesedihannya. Kemudian ia memberitahu mereka apa yang ia lihat dan apa yang menakutkannya. Sang mobed berkata: "Aku pun, semoga Allah menjaga raja, bermimpi pada malam ini", lalu ia menceritakan mimpinya tentang unta-unta itu. Kisra berkata: "Apakah ini gerangan, wahai mobed?" Ia menjawab, dan ia yang paling berilmu di antara mereka: "Suatu peristiwa yang akan terjadi di pihak bangsa Arab." Saat itu Kisra menulis: "Dari Kisra, raja segala raja, kepada an-Nu''man bin al-Mundzir. Kirimkan kepadaku seorang lelaki yang mengetahui apa yang ingin kutanyakan." Ia mengirim ''Abdul Masih bin ''Amr bin Hayyan bin Nufailah al-Ghassani. Ketika ia tiba, Kisra berkata: "Apakah engkau tahu apa yang ingin kutanyakan kepadamu?" Ia menjawab: "Hendaklah raja memberitahuku, atau menanyaiku apa yang ia kehendaki. Jika aku mengetahuinya, akan kujawab; jika tidak, akan kuberitahukan siapa yang mengetahuinya." Kisra memberitahunya alasan ia dipanggil. Ia berkata: "Ilmu tentang itu ada pada pamanku dari pihak ibu yang tinggal di dataran tinggi Syam, namanya Sathih." Kisra berkata: "Datangilah ia, tanyakan apa yang kutanyakan kepadamu, lalu bawakan kepadaku tafsirannya."'
+  - kind: text
+    folded: false
+    page: 268
+    quran_refs: []
+    text_ar: 'فخرج عبد المسيح حتى انتهى إلى سطيح وقد أشفى على الضريح. فسلم عليه وكلمه فلم يرد اليه سطيح جوابا فأنشأ يقول:'
+    text:
+      fr: 'ʿAbd al-Masīḥ partit et arriva auprès de Saṭīḥ, alors que celui-ci était au bord de la tombe. Il le salua et lui parla, mais Saṭīḥ ne lui rendit pas de réponse. Il se mit donc à dire :'
+      en: '''Abd al-Masih set out and came to Satih, who was on the edge of the grave. He greeted him and spoke to him, but Satih gave him no answer. So he began to say:'
+      id: '''Abdul Masih berangkat hingga sampai kepada Sathih, yang sudah berada di ambang kubur. Ia mengucapkan salam dan berbicara kepadanya, tetapi Sathih tidak memberi jawaban. Maka ia mulai berkata:'
+  - kind: variant
+    folded: true
+    page: 269
+    quran_refs: []
+    text_ar: 'أصم أم يسمع غطريف اليمن / أم فاد فازلم به شأو العنن يا فأصل الخطة أعيت من ومن / أتاك شيخ الحي من آل سنن وأمه من آل ذئب بن حجن / أزرق نهم الناب صرار الاذن أبيض فضفاض الرداء والبدن / رسول قيل العجم يسرى للوسن يجوب بى الأرض علنداة شزن / لا يرهب الرعد ولا ريب الزمن ترفعني وجنا وتهوى بى وجن / حتى أتى عاري الجآجي والقطن تلفه في الريح بوغاء الدمن / كأنما حثحث من حضنى ثكن [حاشية: راجعنا كثيرا من مظان هذه القصة فوجدنا فيها اختلافا كبيرا بزيادة ونقص وقد اعتمدنا في تصحيحها على لسان العرب في مادة سطح ج ٢ ص ٣١٢.]'
+    text:
+      fr: 'Est-il sourd, ou entend-il, le noble chef du Yémen ? / Ou est-il mort, emporté par le terme qui survient ?
+
+
+        Ô toi qui tranches l''affaire qui a lassé tel et tel, / le vieillard de la tribu est venu à toi, de la famille de Sanan.
+
+
+        Sa mère est de la famille de Dhiʾb ibn Ḥajan. / Gris, aux crocs avides, à l''oreille dressée,
+
+
+        blanc, au manteau et au corps amples, / messager du prince des non-Arabes, il voyage la nuit pour un songe.
+
+
+        Une robuste chamelle, vive, me fait traverser la terre, / sans craindre le tonnerre ni les revers du temps.
+
+
+        Une terre dure m''élève, une terre dure me fait descendre, / jusqu''à arriver décharné du poitrail et des reins.
+
+
+        La poussière des vieux campements l''enveloppe dans le vent, / comme s''il avait été pressé depuis les deux flancs de Thakan. [Note de l''édition : nous avons consulté beaucoup des sources de cette histoire et y avons trouvé une grande divergence, en plus et en moins ; nous nous sommes appuyés, pour la corriger, sur le Lisān al-ʿArab, à la racine s-ṭ-ḥ, t. 2, p. 312.]'
+      en: 'Is he deaf, or does he hear, the noble chief of Yemen? / Or has he died, carried off by the term that comes?
+
+
+        O you who settle the matter that has wearied this one and that, / the elder of the tribe has come to you, of the family of Sanan.
+
+
+        His mother is of the family of Dhi''b ibn Hajan. / Grey, of eager fangs, of pricked ear,
+
+
+        white, ample of mantle and body, / messenger of the prince of the non-Arabs, he travels by night for a dream.
+
+
+        A sturdy she-camel, lively, carries me across the earth, / fearing neither the thunder nor the turns of time.
+
+
+        Hard ground lifts me and hard ground brings me down, / until arriving wasted of breast and loins.
+
+
+        The dust of old camps wraps him in the wind, / as if he had been urged on from the two flanks of Thakan. [Note from the edition: we consulted many of the sources of this story and found in them great difference, in addition and omission; we relied, to correct it, on the Lisan al-''Arab, at the root s-t-h, vol. 2, p. 312.]'
+      id: 'Tulikah, atau mendengarkah, pemimpin mulia Yaman? / Ataukah ia telah mati, dibawa ajal yang datang?
+
+
+        Wahai pemutus perkara yang telah melelahkan si ini dan si itu, / telah datang kepadamu tetua kabilah dari keluarga Sanan.
+
+
+        Ibunya dari keluarga Dzi''b bin Hajan. / Kelabu, bertaring rakus, bertelinga tegak,
+
+
+        putih, longgar mantel dan badannya, / utusan penguasa orang ajam, ia berjalan malam karena sebuah mimpi.
+
+
+        Unta betina yang kuat lagi lincah membawaku menjelajahi bumi, / tidak takut akan guntur dan tidak pula akan perubahan zaman.
+
+
+        Tanah keras mengangkatku dan tanah keras menurunkanku, / hingga tiba dalam keadaan kurus dada dan pinggangnya.
+
+
+        Debu bekas perkemahan membungkusnya di dalam angin, / seakan ia dipacu dari kedua sisi Tsakan. [Catatan edisi: kami telah merujuk banyak sumber kisah ini dan mendapati di dalamnya perbedaan besar, dengan tambahan dan pengurangan; dalam membetulkannya kami bersandar pada Lisan al-''Arab, pada akar kata s-th-h, jil. 2, hlm. 312.]'
+  - kind: text
+    folded: false
+    page: 269
+    quran_refs: []
+    text_ar: 'قال فلما سمع سطيح شعره رفع رأسه يقول: عبد المسيح، على جمل مشيح، أتى سطيح، وقد أوفى على الضريح، بعثك ملك بنى ساسان، لارتجاس الإيوان، وخمود النيران، ورؤيا الموبذان، رأى إبلا صعابا، تقود خيلا عرابا، قد قطعت دجلة، وانتشرت في بلادها، يا عبد المسيح إذا كثرت التلاوة، وظهر صاحب الهراوة، وفاض وادي السماوة، وغاضت بحيرة ساوة، وخمدت نار فارس، فليس الشام لسطيح شاما. يملك منهم ملوك وملكات، على عدد الشرفات وكلما هو آت آت. ثم قضى سطيح مكانه فنهض عبد المسيح إلى راحلته وهو يقول:'
+    text:
+      fr: 'Il dit : lorsque Saṭīḥ entendit ses vers, il leva la tête et dit : « ʿAbd al-Masīḥ, sur un chameau rapide, est venu à Saṭīḥ, déjà au bord de la tombe. Le roi des fils de Sāsān t''a envoyé pour le tremblement du palais, l''extinction des feux et le songe du mobedh : il a vu des chameaux indociles menant des chevaux arabes, qui avaient traversé le Tigre et s''étaient répandus dans leur pays. Ô ʿAbd al-Masīḥ, lorsque la récitation abondera, que paraîtra l''homme au bâton, que débordera la vallée d''as-Samāwa, que se tarira le lac de Sāwa et que s''éteindra le feu de la Perse, alors le Shām ne sera plus le Shām pour Saṭīḥ. Des rois et des reines régneront parmi eux, au nombre des créneaux, et tout ce qui doit venir viendra. » Puis Saṭīḥ mourut sur place. ʿAbd al-Masīḥ se leva vers sa monture en disant :'
+      en: 'He said: when Satih heard his verses, he raised his head, saying: "''Abd al-Masih, on a swift camel, has come to Satih, already at the edge of the grave. The king of the sons of Sasan has sent you because of the shaking of the palace, the dying of the fires and the dream of the mobed: he saw unruly camels leading Arab horses, which had crossed the Tigris and spread through their land. O ''Abd al-Masih, when recitation abounds, when the man with the staff appears, when the valley of as-Samawa overflows, when the lake of Sawa sinks away and the fire of Persia dies out, then Sham will no longer be Sham for Satih. Kings and queens will reign among them, as many as the battlements, and all that is to come will come." Then Satih died where he was. ''Abd al-Masih rose to his mount, saying:'
+      id: 'Ia berkata: ketika Sathih mendengar syairnya, ia mengangkat kepalanya seraya berkata: "''Abdul Masih, di atas unta yang cepat, telah datang kepada Sathih yang sudah di tepi kubur. Raja Bani Sasan mengutusmu karena berguncangnya istana, padamnya api, dan mimpi sang mobed: ia melihat unta-unta liar menggiring kuda-kuda Arab yang telah menyeberangi Tigris dan menyebar di negeri mereka. Wahai ''Abdul Masih, apabila tilawah telah banyak, pemilik tongkat telah muncul, lembah as-Samawah meluap, danau Sawah surut, dan api Persia padam, maka Syam bukan lagi Syam bagi Sathih. Akan berkuasa di antara mereka raja-raja dan ratu-ratu sebanyak menara-menara kecil itu, dan segala yang akan datang pasti datang." Kemudian Sathih wafat di tempatnya. ''Abdul Masih bangkit menuju tunggangannya seraya berkata:'
+  - kind: variant
+    folded: true
+    page: 269
+    quran_refs: []
+    text_ar: شمر فإنك ماضى العزم شمير / لا يفزعنك تفريق وتغيير إن يمس ملك بنى ساسان أفرطهم / فان ذا الدهر أطوار دهارير فربما ربما أضحوا بمنزلة / يخاف صولهم الأسد المهاصير منهم أخو الصرح بهرام وإخوته / والهرمزان وسابور وسابور والناس أولاد علات فمن علموا / أن قد أقل فمحقور ومهجور ورب قوم لهم صحبان ذي اذن / بدت تلهيهم فيه المزامير وهم بنو الام إما طن رأوا نشبا / فذاك بالغيب محفوظ ومنصور والخير والشر مقرونان في قرن / فالخير متبع والشر محذور
+    text:
+      fr: 'Hâte-toi, car tu es résolu et prompt ; / que ne t''effraient ni dispersion ni changement.
+
+
+        Si la royauté des fils de Sāsān les a délaissés, / ce temps n''est que phases et revers.
+
+
+        Souvent, souvent ils furent à un rang / où les lions qui broient craignaient leur assaut.
+
+
+        D''eux étaient l''homme du palais, Bahrām, et ses frères, / al-Hurmuzān, Sābūr et Sābūr.
+
+
+        Les gens sont fils d''un père et de mères diverses : celui dont ils savent / qu''il est devenu pauvre est méprisé et délaissé.
+
+
+        Et combien de gens avaient des compagnons à l''oreille attentive, / que les flûtes y divertissaient !
+
+
+        Ils sont fils d''une même mère s''ils voient quelque richesse : / celui-là, même absent, est gardé et secouru.
+
+
+        Le bien et le mal sont liés à une même corde : / le bien est suivi, et le mal est redouté.'
+      en: 'Make haste, for you are resolute and quick; / let neither scattering nor change frighten you.
+
+
+        If the kingship of the sons of Sasan has abandoned them, / this time is but phases and turns.
+
+
+        Often, often they were in a rank / where the crushing lions feared their onslaught.
+
+
+        Of them were the man of the palace, Bahram, and his brothers, / al-Hurmuzan, Sabur and Sabur.
+
+
+        People are sons of one father and various mothers: he whom they know / to have become poor is despised and forsaken.
+
+
+        And how many people had companions of attentive ear, / whom the flutes entertained there!
+
+
+        They are sons of one mother if they see some wealth: / that one, even absent, is guarded and helped.
+
+
+        Good and evil are tied with one rope: / good is followed, and evil is feared.'
+      id: 'Bersegeralah, karena engkau teguh tekad lagi sigap; / janganlah perpecahan dan perubahan menakutkanmu.
+
+
+        Jika kerajaan Bani Sasan telah meninggalkan mereka, / zaman ini hanyalah tahapan dan pergantian.
+
+
+        Kerap, kerap mereka berada di suatu kedudukan / yang serangannya ditakuti singa-singa penerkam.
+
+
+        Di antara mereka pemilik istana, Bahram, dan saudara-saudaranya, / al-Hurmuzan, Sabur dan Sabur.
+
+
+        Manusia adalah anak satu ayah dari ibu yang berlainan: siapa yang mereka ketahui / telah jatuh miskin, ia dihina dan ditinggalkan.
+
+
+        Dan betapa banyak kaum yang memiliki sahabat bertelinga penyimak, / yang di sana dihibur oleh seruling-seruling!
+
+
+        Mereka anak satu ibu jika melihat harta: / orang itu, walau tidak hadir, dijaga dan ditolong.
+
+
+        Kebaikan dan keburukan terikat pada satu tali: / kebaikan diikuti, dan keburukan ditakuti.'
+  - kind: text
+    folded: false
+    page: 269
+    quran_refs: []
+    text_ar: 'قال فلما قدم عبد المسيح على كسرى أخبره بما قال له سطيح، فقال كسرى إلى أن يملك منا أربعة عشر ملكا كانت أمور وأمور، فملك منهم عشرة في أربع سنين، وملك الباقون إلى خلافة عثمان رضي الله عنه. ورواه البيهقي من حديث عبد الرحمن بن محمد بن إدريس عن على بن حرب الموصلي بنحوه. قلت: كان آخر ملوكهم - الّذي سلب منه الملك يزدجرد بن شهريار بن أبرويز بن هرمز بن أنوشروان وهو الّذي انشق الإيوان في زمانه. وكان لاسلافه في الملك ثلاثة آلاف سنة ومائة وأربعة وستون سنة. وكان أول ملوكهم خيومرث بن أميم بن لاوذ بن سام بن نوح [حاشية: من هنا إلى قوله وقال أبو نعيم في صفحة ٢٧٢ مكتوب بحاشية الحلبية لم يرد في المصرية.].'
+    text:
+      fr: 'Il dit : lorsque ʿAbd al-Masīḥ arriva auprès de Kisrā, il l''informa de ce que Saṭīḥ lui avait dit. Kisrā dit : « D''ici que quatorze rois aient régné parmi nous, il se passera bien des choses ! » Dix d''entre eux régnèrent en quatre ans, et les autres régnèrent jusqu''au califat de ʿUthmān, qu''Allah l''agrée. Al-Bayhaqī l''a rapporté à peu près ainsi, du hadith de ʿAbd ar-Raḥmān ibn Muḥammad ibn Idrīs, d''après ʿAlī ibn Ḥarb al-Mawṣilī.
+
+
+        Je dis : le dernier de leurs rois, celui à qui la royauté fut arrachée, fut Yazdajird ibn Shahriyār ibn Abrawīz ibn Hurmuz ibn Anūshirwān, et c''est au temps de ce dernier que le palais se fendit. Ses ancêtres avaient régné trois mille cent soixante-quatre ans. Le premier de leurs rois fut Khayūmarth ibn Umaym ibn Lāwadh ibn Sām ibn Nūḥ. [Note de l''édition : d''ici jusqu''à « Abū Nuʿaym dit », à la page 272, le texte est écrit dans la marge du manuscrit d''Alep et manque dans celui d''Égypte.]'
+      en: 'He said: when ''Abd al-Masih came to Kisra, he told him what Satih had said to him. Kisra said: "By the time fourteen kings have reigned from among us, many things will have happened!" Ten of them reigned within four years, and the rest reigned until the caliphate of ''Uthman, may Allah be pleased with him. Al-Bayhaqi reported it much the same, from the hadith of ''Abd ar-Rahman ibn Muhammad ibn Idris, from ''Ali ibn Harb al-Mawsili.
+
+
+        I say: the last of their kings, from whom the kingship was taken, was Yazdajird ibn Shahriyar ibn Abrawiz ibn Hurmuz ibn Anushirwan, and it is in the time of the last named that the palace split. His forefathers had held the kingship for three thousand one hundred and sixty-four years. The first of their kings was Khayumarth ibn Umaym ibn Lawadh ibn Sam ibn Nuh. [Note of the edition: from here to "Abu Nu''aym said", on page 272, the text is written in the margin of the Aleppo manuscript and is missing from the Egyptian one.]'
+      id: 'Ia berkata: ketika ''Abdul Masih tiba pada Kisra, ia memberitahunya apa yang dikatakan Sathih. Kisra berkata: "Sampai empat belas raja berkuasa dari kalangan kami, akan terjadi banyak perkara!" Sepuluh dari mereka berkuasa dalam empat tahun, dan sisanya berkuasa sampai kekhalifahan ''Utsman radhiyallahu ''anhu. Al-Baihaqi meriwayatkannya serupa dengan itu dari hadis ''Abdurrahman bin Muhammad bin Idris, dari ''Ali bin Harb al-Maushili.
+
+
+        Aku berkata: raja terakhir mereka, yang kerajaan dirampas darinya, adalah Yazdajird bin Syahriyar bin Abrawiz bin Hurmuz bin Anusyirwan, dan pada masa yang disebut terakhir itulah istana tersebut terbelah. Leluhurnya telah memegang kerajaan selama tiga ribu seratus enam puluh empat tahun. Raja pertama mereka adalah Khayumarts bin Umaim bin Lawadz bin Sam bin Nuh. [Catatan edisi: dari sini sampai "Abu Nu''aim berkata" pada halaman 272, teksnya tertulis di pinggir naskah Aleppo dan tidak ada dalam naskah Mesir.]'
+  - kind: discussion
+    folded: true
+    page: 270
+    quran_refs: []
+    text_ar: 'أما سطيح هذا فقال الحافظ ابن عساكر في تاريخه هو الربيع بن ربيعة بن مسعود بن مازن بن ذئب ابن عدي بن مازن بن الأزد. ويقال الربيع بن مسعود وامه ردعا بنت سعد بن الحارث الحجورى وذكر غير ذلك في نسبه. قال وكان يسكن الجابية ثم روى عن أبى حاتم السجستاني قال سمعت المشيخة منهم أبو عبيدة وغيره قالوا وكان من بعد لقمان بن عاد. ولد في زمن سيل العرم وعاش إلى ملك ذي نواس وذلك نحو من ثلاثين قرنا وكان مسكنه البحرين وزعمت عبد القيس أنه منهم وتزعم الأزد أنه منهم وأكثر المحدثين يقولون هو من الأزد ولا ندري ممن هو غير أن ولده يقولون إنه من الأزد. وروى عن ابن عباس أنه قال: لم يكن شيء من بنى آدم يشبه سطيحا إنما كان لحما على وضم ليس فيه عظم ولا عصب إلا في رأسه وعينيه وكفيه وكان يطوى كما يطوى الثوب من رجليه إلى عنقه. ولم يكن فيه شيء يتحرك إلا لسانه. وقال غيره إنه كان إذا غضب انتفخ وجلس.'
+    text:
+      fr: 'Quant à ce Saṭīḥ, le ḥāfiẓ Ibn ʿAsākir dit dans son Histoire : c''est ar-Rabīʿ ibn Rabīʿa ibn Masʿūd ibn Māzin ibn Dhiʾb ibn ʿAdī ibn Māzin ibn al-Azd. On dit : ar-Rabīʿ ibn Masʿūd, et sa mère est Radʿā bint Saʿd ibn al-Ḥārith al-Ḥajūrī. On a mentionné autre chose sur sa généalogie. Il dit : il habitait al-Jābiya. Puis il a rapporté d''Abū Ḥātim as-Sijistānī : j''ai entendu les maîtres, dont Abū ʿUbayda et d''autres, dire : il vint après Luqmān ibn ʿĀd. Il naquit au temps du torrent d''al-ʿArim et vécut jusqu''au règne de Dhū Nuwās, soit environ trente générations. Il habitait al-Baḥrayn. Les ʿAbd al-Qays prétendirent qu''il était des leurs, et les Azd prétendent qu''il est des leurs. La plupart des rapporteurs disent qu''il est des Azd ; nous ne savons pas de qui il est, sauf que ses enfants disent qu''il est des Azd.
+
+
+        On a rapporté d''Ibn ʿAbbās qu''il dit : rien, parmi les fils d''Ādam, ne ressemblait à Saṭīḥ. Ce n''était que de la chair sur un étal, sans os ni nerf, sauf dans la tête, les yeux et les paumes. On le pliait comme on plie un vêtement, des pieds au cou. Rien ne bougeait en lui, sauf sa langue. Un autre a dit : quand il se mettait en colère, il se gonflait et s''asseyait.'
+      en: 'As for this Satih, the hafiz Ibn ''Asakir said in his History: he is ar-Rabi'' ibn Rabi''a ibn Mas''ud ibn Mazin ibn Dhi''b ibn ''Adi ibn Mazin ibn al-Azd. It is said: ar-Rabi'' ibn Mas''ud, and his mother is Rad''a bint Sa''d ibn al-Harith al-Hajuri. Other things have been mentioned about his lineage. He said: he used to live in al-Jabiya. Then he reported from Abu Hatim as-Sijistani: I heard the masters, among them Abu ''Ubayda and others, say: he came after Luqman ibn ''Ad. He was born in the time of the flood of al-''Arim and lived until the reign of Dhu Nuwas, that is, some thirty generations. His dwelling was al-Bahrayn. ''Abd al-Qays claimed that he was of them, and the Azd claim that he is of them. Most of the narrators say that he is of the Azd; we do not know of whom he is, except that his children say he is of the Azd.
+
+
+        It has been reported from Ibn ''Abbas that he said: nothing among the sons of Adam was like Satih. He was only flesh on a butcher''s block, with no bone or sinew, except in his head, his eyes and his palms. He used to be folded as a garment is folded, from his feet to his neck. Nothing in him moved but his tongue. Another said: when he became angry, he swelled up and sat.'
+      id: 'Adapun Sathih ini, al-hafizh Ibnu ''Asakir berkata dalam Tarikh-nya: ia adalah ar-Rabi'' bin Rabi''ah bin Mas''ud bin Mazin bin Dzi''b bin ''Adi bin Mazin bin al-Azd. Dikatakan pula: ar-Rabi'' bin Mas''ud, dan ibunya Rad''a binti Sa''d bin al-Harits al-Hajuri. Disebutkan pula selain itu tentang nasabnya. Ia berkata: ia tinggal di al-Jabiyah. Kemudian ia meriwayatkan dari Abu Hatim as-Sijistani: aku mendengar para guru, di antaranya Abu ''Ubaidah dan lainnya, berkata: ia hidup sesudah Luqman bin ''Ad. Ia lahir pada masa banjir al-''Arim dan hidup hingga masa kerajaan Dzu Nuwas, yaitu sekitar tiga puluh generasi. Tempat tinggalnya al-Bahrain. ''Abdul Qais mengaku bahwa ia dari mereka, dan al-Azd mengaku bahwa ia dari mereka. Kebanyakan perawi mengatakan ia dari al-Azd; kami tidak mengetahui dari siapa ia, hanya saja anak-anaknya mengatakan ia dari al-Azd.
+
+
+        Diriwayatkan dari Ibnu ''Abbas bahwa ia berkata: tidak ada sesuatu pun dari anak Adam yang menyerupai Sathih. Ia hanyalah daging di atas talenan, tanpa tulang dan urat, kecuali pada kepala, mata dan telapak tangannya. Ia dilipat seperti pakaian dilipat, dari kaki hingga lehernya. Tidak ada yang bergerak padanya selain lidahnya. Yang lain berkata: apabila marah, ia mengembung dan duduk.'
+  - kind: israiliyyat
+    folded: true
+    page: 270
+    quran_refs: []
+    text_ar: 'ثم ذكر ابن عباس أنه قدم مكة فتلقاه جماعة من رؤسائهم منهم عبد شمس وعبد مناف أبناء قصي فامتحنوه في أشياء فأجابهم فيها بالصدق، فسألوه عما يكون في آخر الزمان. فقال خذوا منى ومن الهام الله إياي: أنتم الآن يا معشر العرب في زمان الهرم سواء بصائركم وبصائر العجم، لا علم عندكم ولا فهم، وينشو من عقبكم ذوو فهم، يطلبون أنواع العلم فيكسرون الصنم، ويتبعون الردم، ويقتلون العجم، يطلبون الغنم. ثم قال والباقي الأبد، والبالغ الأمد ليخرجن من ذا البلد، نبي مهتد، يهدى الى الرشد، يرفض يغوث والفند، يبرأ عن عبادة الضدد، يعبد ربا انفرد، ثم يتوفاه الله بخير دار محمودا، من الأرض مفقودا، وفي السماء مشهودا، ثم يلي أمره الصديق إذا قضى صدق، وفي رد الحقوق لا خرق ولا نزق، ثم يلي أمره الحنيف، مجرب غطريف، قد أضاف المضيف، وأحكم التحنيف. ثم ذكر عثمان ومقتله وما يكون بعد ذلك من أيام بنى أمية ثم بنى العباس. وما بعد ذلك من الفتن والملاحم ساقه ابن عساكر بسنده عن ابن عباس بطوله.'
+    text:
+      fr: 'Puis Ibn ʿAbbās mentionna qu''il vint à la Mecque, et qu''un groupe de leurs chefs le reçut, dont ʿAbd Shams et ʿAbd Manāf, fils de Quṣayy. Ils le mirent à l''épreuve sur des choses, et il leur répondit avec vérité. Ils l''interrogèrent sur ce qui serait à la fin des temps. Il dit : « Prenez de moi, et de l''inspiration qu''Allah me donne : vous êtes à présent, ô assemblée des Arabes, au temps de la décrépitude ; vos esprits et ceux des non-Arabes se valent ; vous n''avez ni science ni compréhension. De votre descendance naîtront des gens de compréhension, qui rechercheront les sortes de science, briseront l''idole, suivront la digue, tueront les non-Arabes et rechercheront le butin. » Puis il dit : « Par Celui qui reste à jamais et dont la durée s''accomplit, il sortira certes de ce pays un prophète bien guidé, qui guide vers la droiture, rejette Yaghūth et le mensonge, se désavoue de l''adoration de l''adversaire et adore un Seigneur unique. Puis Allah le reprendra dans la meilleure demeure, loué, absent de la terre et témoin dans le ciel. Puis le Véridique (aṣ-Ṣiddīq) prendra son affaire : quand il juge, il dit vrai, et pour rendre les droits, il n''est ni maladroit ni emporté. Puis le Droit (al-ḥanīf) prendra son affaire, expérimenté, noble chef, qui aura reçu l''hôte et affermi la droiture. » Puis il mentionna ʿUthmān et son meurtre, ce qui serait ensuite des jours des Banū Umayya puis des Banū al-ʿAbbās, et ce qui viendrait après de troubles et de combats. Ibn ʿAsākir l''a cité en entier avec sa chaîne, d''Ibn ʿAbbās.'
+      en: 'Then Ibn ''Abbas mentioned that he came to Mecca, and a group of their chiefs met him, among them ''Abd Shams and ''Abd Manaf, sons of Qusayy. They tested him on some things, and he answered them on these with truth. They asked him about what would be at the end of time. He said: "Take from me, and from the inspiration that Allah gives me: you are now, O assembly of the Arabs, in the time of decrepitude; your insight and that of the non-Arabs are alike; you have neither knowledge nor understanding. From your offspring will arise people of understanding, who will seek the kinds of knowledge, break the idol, follow the barrier, kill the non-Arabs and seek the spoils." Then he said: "By the One who remains for ever and whose term is fulfilled, there will surely come forth from this land a rightly guided prophet, who guides to right conduct, rejects Yaghuth and falsehood, disowns the worship of the rival and worships one sole Lord. Then Allah will take him to the best abode, praised, absent from the earth and witnessed in the heaven. Then the Truthful (as-Siddiq) will take on his affair: when he judges he speaks the truth, and in giving back rights he is neither clumsy nor rash. Then the Upright (al-hanif) will take on his affair, experienced, a noble chief, who has received the guest and made uprightness firm." Then he mentioned ''Uthman and his killing, what would be after that of the days of the Banu Umayya and then the Banu al-''Abbas, and what would come after that of troubles and battles. Ibn ''Asakir cited it at length with his chain, from Ibn ''Abbas.'
+      id: 'Kemudian Ibnu ''Abbas menyebutkan bahwa ia datang ke Makkah, lalu disambut sekelompok pemuka mereka, di antaranya ''Abdu Syams dan ''Abdu Manaf, putra-putra Qushay. Mereka mengujinya tentang beberapa hal, dan ia menjawabnya dengan benar. Mereka bertanya kepadanya tentang apa yang akan terjadi di akhir zaman. Ia berkata: "Ambillah dariku, dan dari ilham Allah kepadaku: kalian sekarang, wahai bangsa Arab, berada di masa ketuaan; penglihatan hati kalian dan orang ajam sama saja; kalian tidak memiliki ilmu dan pemahaman. Dari keturunan kalian akan tumbuh orang-orang yang memiliki pemahaman, yang mencari macam-macam ilmu, memecahkan berhala, mengikuti bendungan, membunuh orang ajam dan mencari rampasan." Kemudian ia berkata: "Demi Yang Kekal selamanya dan Yang Mencapai batas, sungguh akan keluar dari negeri ini seorang nabi yang mendapat petunjuk, yang menunjukkan kepada kelurusan, menolak Yaghuts dan kebohongan, berlepas diri dari menyembah tandingan, dan menyembah Tuhan Yang Esa. Kemudian Allah mewafatkannya di negeri yang terbaik, terpuji, hilang dari bumi dan disaksikan di langit. Kemudian urusannya dipegang oleh ash-Shiddiq: apabila memutuskan ia benar, dan dalam mengembalikan hak ia tidak ceroboh dan tidak gegabah. Kemudian urusannya dipegang oleh yang lurus (al-hanif), berpengalaman, pemimpin yang mulia, yang telah menjamu tamu dan mengukuhkan kelurusan." Kemudian ia menyebutkan ''Utsman dan pembunuhannya, apa yang terjadi sesudah itu dari hari-hari Bani Umayyah kemudian Bani al-''Abbas, dan apa yang terjadi setelah itu berupa fitnah dan peperangan. Ibnu ''Asakir menyebutkannya secara panjang dengan sanadnya, dari Ibnu ''Abbas.'
+  - kind: israiliyyat
+    folded: true
+    page: 270
+    quran_refs: []
+    text_ar: 'وقد قدمنا قوله لربيعة بن نصر ملك اليمن حين أخبره برؤياه قبل أن يخبره بها ثم ما يكون في بلاد اليمن من الفتن وتغيير الدول حتى يعود إلى سيف بن ذي يزن فقال له: أفيدوم ذلك من سلطانه أم ينقطع؟ قال بل ينقطع. قال ومن يقطعه؟ قال نبي زكى يأتيه الوحي من قبل العلى قال وممن هذا النبي؟ قال من ولد غالب بن فهر بن مالك بن النضر يكون الملك في قومه الى آخر الدهر قال وهل للدهر من آخر؟ قال نعم، يوم يجمع فيه الأولون والآخرون، يسعد فيه المحسنون ويشقى فيه المسيئون. قال أحق ما تخبرني؟ قال نعم والشفق والغسق والقمر إذا اتسق إن ما أنبأتك عليه لحق. ووافقه على ذلك شق سواء بسواء بعبارة أخرى كما تقدم. ومن شعر سطيح قوله: عليكم بتقوى الله في السر والجهر / ولا تلبسوا صدق الأمانة بالغدر وكونوا لجار الجنب حصنا وجنة / إذا ما عرته النائبات من الدهر'
+    text:
+      fr: 'Nous avons présenté sa parole à Rabīʿa ibn Naṣr, roi du Yémen, quand il lui raconta son songe avant que l''autre ne le lui dît, puis ce qui serait au pays du Yémen de troubles et de changements de pouvoirs, jusqu''à ce qu''il revînt à Sayf ibn Dhī Yazan. Il lui dit : « Son pouvoir durera-t-il, ou sera-t-il coupé ? » Il dit : « Il sera coupé. » Il dit : « Et qui le coupera ? » Il dit : « Un prophète pur, à qui la révélation vient du Très-Haut. » Il dit : « Et de qui est ce prophète ? » Il dit : « De la descendance de Ghālib ibn Fihr ibn Mālik ibn an-Naḍr. La royauté sera dans son peuple jusqu''à la fin du temps. » Il dit : « Le temps a-t-il donc une fin ? » Il dit : « Oui, un jour où seront réunis les premiers et les derniers, où seront heureux ceux qui font le bien et malheureux ceux qui font le mal. » Il dit : « Est-ce vrai, ce dont tu m''informes ? » Il dit : « Oui, par le crépuscule, par l''obscurité et par la lune quand elle est pleine, ce que je t''ai annoncé est vrai. » Shiqq fut d''accord avec lui là-dessus, exactement, en d''autres termes, comme il a précédé.
+
+
+        Des vers de Saṭīḥ est sa parole :
+
+
+        Tenez-vous à la crainte d''Allah en secret et en public, / et ne revêtez pas de trahison la loyauté du dépôt.
+
+
+        Soyez pour le voisin étranger un fort et un bouclier, / quand l''assaillent les malheurs du temps.'
+      en: 'We have presented his word to Rabi''a ibn Nasr, king of Yemen, when he told him his dream before the other told it to him, then what would be in the land of Yemen of troubles and changes of powers, until it returned to Sayf ibn Dhi Yazan. He said to him: "Will his power last, or will it be cut off?" He said: "It will be cut off." He said: "And who will cut it off?" He said: "A pure prophet, to whom revelation comes from the Most High." He said: "And from whom is this prophet?" He said: "From the offspring of Ghalib ibn Fihr ibn Malik ibn an-Nadr. The kingship will be in his people until the end of time." He said: "Does time then have an end?" He said: "Yes, a day on which the first and the last will be gathered, on which those who do good will be happy and those who do evil will be wretched." He said: "Is what you tell me true?" He said: "Yes, by the twilight, the darkness and the moon when it is full, what I have announced to you is true." Shiqq agreed with him on this exactly, in other words, as has preceded.
+
+
+        Of the poetry of Satih is his word:
+
+
+        Hold to the fear of Allah in secret and in public, / and do not clothe the truth of trust with treachery.
+
+
+        Be for the stranger neighbour a fort and a shield, / when the misfortunes of time come upon him.'
+      id: 'Kami telah mengemukakan ucapannya kepada Rabi''ah bin Nashr, raja Yaman, ketika ia memberitahukan mimpinya sebelum raja itu menceritakannya, kemudian apa yang akan terjadi di negeri Yaman berupa fitnah dan pergantian kekuasaan, hingga kembali kepada Saif bin Dzi Yazan. Raja itu berkata kepadanya: "Apakah kekuasaannya akan kekal atau terputus?" Ia berkata: "Terputus." Raja berkata: "Siapa yang memutuskannya?" Ia berkata: "Seorang nabi yang suci, yang wahyu datang kepadanya dari Yang Mahatinggi." Raja berkata: "Dari siapa nabi ini?" Ia berkata: "Dari keturunan Ghalib bin Fihr bin Malik bin an-Nadhr. Kerajaan akan berada pada kaumnya hingga akhir masa." Raja berkata: "Apakah masa memiliki akhir?" Ia berkata: "Ya, suatu hari ketika orang-orang terdahulu dan kemudian dikumpulkan, orang-orang yang berbuat baik berbahagia dan orang-orang yang berbuat buruk celaka." Raja berkata: "Benarkah apa yang engkau beritahukan kepadaku?" Ia berkata: "Ya, demi senja, demi gelap malam dan demi bulan ketika purnama, sungguh apa yang kukabarkan kepadamu adalah benar." Syiqq sepakat dengannya dalam hal itu sepenuhnya, dengan ungkapan lain, seperti telah lalu.
+
+
+        Di antara syair Sathih adalah ucapannya:
+
+
+        Peganglah takwa kepada Allah dalam rahasia dan terang-terangan, / dan janganlah kalian selubungi kejujuran amanah dengan pengkhianatan.
+
+
+        Jadilah bagi tetangga yang asing benteng dan perisai, / apabila ia ditimpa musibah-musibah zaman.'
+  - kind: discussion
+    folded: true
+    page: 271
+    quran_refs: []
+    text_ar: 'وروى ذلك الحافظ ابن عساكر ثم أورد ذلك المعافى بن زكريا الجريريّ فقال: وأخبار سطيح كثيرة وقد جمعها غير واحد من أهل العلم. والمشهور أنه كان كاهنا وقد أخبر عن النبي ﷺ وعن نعته ومبعثه. وروى لنا باسناد الله به أعلم أن النبي ﷺ سئل عن سطيح فقال: «نبي ضيعه قومه». قلت: أما هذا الحديث فلا أصل له في شيء من كتب الإسلام المعهودة ولم أره باسناد أصلا. ويروى مثله في خبر خالد بن سنان العبسيّ ولا يصح أيضا وظاهر هذه العبارات تدل على علم جيد لسطيح وفيها روائح التصديق لكنه لم يدرك الإسلام كما قال الجريريّ. فإنه قد ذكرنا في هذا الأثر أنه قال لابن أخته: يا عبد المسيح إذا كثرت التلاوة، وظهر صاحب الهراوة، وفاض وادي السماوة وغاضت بحيرة ساوة، وخمدت نار فارس، فليس الشام لسطيح شاما يملك منهم ملوك وملكات، على عدد الشرفات وكل ما هو آت آت ثم قضى سطيح مكانه وكان ذلك بعد مولد رسول الله ﷺ بشهر - أو شية - أي أقل منه - وكانت وفاته بأطراف الشام مما يلي أرض العراق - فالله أعلم بأمره وما صار اليه. وذكر ابن طرار الحريري [حاشية: هكذا بالأصل ولعله المعافى بن زكريا الجريريّ] أنه عاش سبعمائة سنة. وقال غيره خمسمائة سنة، وقيل ثلاثمائة سنة فالله أعلم.'
+    text:
+      fr: 'Le ḥāfiẓ Ibn ʿAsākir a rapporté cela, puis al-Muʿāfā ibn Zakariyyā al-Jarīrī l''a cité et a dit : les récits sur Saṭīḥ sont nombreux, et plus d''un homme de science les a rassemblés. Ce qui est connu est qu''il était devin et qu''il informa du Prophète ﷺ, de sa description et de sa mission. On nous a rapporté, avec une chaîne qu''Allah connaît mieux, que le Prophète ﷺ fut interrogé sur Saṭīḥ et dit : « Un prophète que son peuple a perdu. »
+
+
+        Je dis : quant à ce hadith, il n''a aucune origine dans aucun des livres connus de l''islam, et je ne l''ai vu avec aucune chaîne. On en rapporte un pareil dans l''histoire de Khālid ibn Sinān al-ʿAbsī, et il n''est pas authentique non plus. L''apparence de ces propos indique chez Saṭīḥ une bonne science, et il s''y trouve comme un parfum de foi ; mais il n''atteignit pas l''islam, comme l''a dit al-Jarīrī. Car nous avons mentionné dans ce récit qu''il dit au fils de sa sœur : « Ô ʿAbd al-Masīḥ, quand la récitation abondera, que paraîtra l''homme au bâton, que débordera la vallée d''as-Samāwa, que se tarira le lac de Sāwa et que s''éteindra le feu de la Perse, le Shām ne sera plus le Shām pour Saṭīḥ. Des rois et des reines régneront parmi eux, au nombre des créneaux, et tout ce qui doit venir viendra. » Puis Saṭīḥ mourut sur place. C''était un mois après la naissance du Messager d''Allah ﷺ, ou un peu moins. Sa mort eut lieu aux confins du Shām, du côté de la terre d''Irak. Allah sait mieux son affaire et ce qu''il est devenu.
+
+
+        Ibn Ṭarrār al-Ḥarīrī [note de l''édition : ainsi dans l''original ; c''est peut-être al-Muʿāfā ibn Zakariyyā al-Jarīrī] a mentionné qu''il vécut sept cents ans. Un autre a dit cinq cents ans, et on a dit trois cents ans. Allah sait mieux.'
+      en: 'The hafiz Ibn ''Asakir reported this, then al-Mu''afa ibn Zakariyya al-Jariri cited it and said: the accounts of Satih are many, and more than one man of knowledge has collected them. What is known is that he was a soothsayer, and he told of the Prophet ﷺ, his description and his mission. It has been reported to us, with a chain of which Allah knows best, that the Prophet ﷺ was asked about Satih and said: "A prophet whose people lost him."
+
+
+        I say: as for this hadith, it has no origin in any of the known books of Islam, and I have not seen it with any chain at all. The like of it is reported in the story of Khalid ibn Sinan al-''Absi, and it is not authentic either. The outward sense of these words shows good knowledge in Satih, and there are in them scents of belief; but he did not reach Islam, as al-Jariri said. For we have mentioned in this account that he said to his sister''s son: "O ''Abd al-Masih, when recitation abounds, when the man with the staff appears, when the valley of as-Samawa overflows, when the lake of Sawa sinks away and the fire of Persia dies out, Sham will no longer be Sham for Satih. Kings and queens will reign among them, as many as the battlements, and all that is to come will come." Then Satih died where he was. That was a month after the birth of the Messenger of Allah ﷺ, or a little less. His death was at the edges of Sham, on the side of the land of Iraq. Allah knows best his affair and what became of him.
+
+
+        Ibn Tarrar al-Hariri [note from the edition: so in the original; perhaps it is al-Mu''afa ibn Zakariyya al-Jariri] mentioned that he lived seven hundred years. Another said five hundred years, and it was said three hundred years. Allah knows best.'
+      id: 'Al-hafizh Ibnu ''Asakir meriwayatkan itu, kemudian al-Mu''afa bin Zakariyya al-Jariri menyebutkannya dan berkata: kabar-kabar tentang Sathih banyak, dan lebih dari seorang ahli ilmu telah mengumpulkannya. Yang masyhur, ia seorang dukun, dan ia mengabarkan tentang Nabi ﷺ, gambarannya dan pengutusannya. Diriwayatkan kepada kami, dengan sanad yang Allah lebih mengetahuinya, bahwa Nabi ﷺ ditanya tentang Sathih lalu bersabda: "Seorang nabi yang disia-siakan kaumnya."
+
+
+        Aku katakan: adapun hadis ini, tidak ada asalnya dalam satu pun kitab Islam yang dikenal, dan aku sama sekali tidak melihatnya dengan sanad. Yang serupa diriwayatkan dalam kabar Khalid bin Sinan al-''Absi, dan itu juga tidak sahih. Lahir ungkapan-ungkapan ini menunjukkan ilmu yang baik pada Sathih, dan di dalamnya ada harum pembenaran; tetapi ia tidak mendapati Islam, seperti kata al-Jariri. Karena kami telah menyebutkan dalam riwayat ini bahwa ia berkata kepada putra saudarinya: "Wahai ''Abdul Masih, apabila tilawah telah banyak, pemilik tongkat telah muncul, lembah as-Samawah meluap, danau Sawah surut, dan api Persia padam, maka Syam bukan lagi Syam bagi Sathih. Akan berkuasa di antara mereka raja-raja dan ratu-ratu sebanyak menara-menara kecil itu, dan segala yang akan datang pasti datang." Kemudian Sathih wafat di tempatnya. Itu terjadi sebulan setelah kelahiran Rasulullah ﷺ, atau kurang sedikit. Wafatnya di pinggiran Syam yang berdekatan dengan tanah Irak. Allah lebih mengetahui perkaranya dan apa yang terjadi padanya.
+
+
+        Ibnu Tharrar al-Hariri [catatan edisi: demikian dalam naskah asli; barangkali ia al-Mu''afa bin Zakariyya al-Jariri] menyebutkan bahwa ia hidup tujuh ratus tahun. Yang lain berkata lima ratus tahun, dan dikatakan tiga ratus tahun. Allah lebih mengetahui.'
+  - kind: israiliyyat
+    folded: true
+    page: 271
+    quran_refs: []
+    text_ar: 'وقد روى ابن عساكر أن ملكا سأل سطيحا عن نسب غلام اختلف فيه فأخبره على الجلية في كلام طويل مليح فصيح. فقال له الملك يا سطيح ألا تخبرني عن علمك هذا؟ فقال إن علمي هذا ليس منى ولا بجزم ولا بظن ولكن أخذته عن أخ لي قد سمع الوحي بطور سيناء. فقال له أرأيت أخاك هذا الجنى أهو معك لا يفارقك، فقال انه ليزول حيث أزول، ولا أنطق إلا بما يقول. وتقدم أنه ولد هو وشق بن مصعب بن يشكر بن رهم بن بسر بن عقبة الكاهن الآخر ولدا في يوم واحد، فحملا إلى الكاهنة طريفة بنت الحسين الحميدية فتفلت في أفواههما فورثا منها الكهانة وماتت من يومها. وكان نصف إنسان ويقال إن خالد بن عبد الله القسري من سلالته، وقد مات شق قبل سطيح بدهر. وأما عبد المسيح بن عمرو بن قيس بن حيان بن نفيلة الغساني النصراني فكان من المعمرين وقد ترجمه الحافظ ابن عساكر في تاريخه وقال هو الّذي صالح خالد بن لوليد على [حاشية: كذا في الأصل بياض] .. وذكر له معه قصة طويلة وأنه أكل من يده سم ساعة فلم يصبه سوء لانه لما أخذه قال: بسم الله وبالله رب الأرض والسماء الّذي لا يضر مع اسمه أذى. ثم أكله فعلته غشية فضرب بيديه على صدره ثم عرق وأفاق رضي الله عنه وذكر لعبد المسيح أشعارا غير ما تقدم [حاشية: إلى سنا آخر الحاشية التي بالحلبية.]'
+    text:
+      fr: 'Ibn ʿAsākir a rapporté qu''un roi interrogea Saṭīḥ sur la filiation d''un garçon à propos duquel on divergeait. Il lui dit clairement la chose, en un long discours, beau et éloquent. Le roi lui dit : « Ô Saṭīḥ, ne m''informes-tu pas d''où te vient cette science ? » Il dit : « Cette science n''est pas de moi, ni par certitude ni par conjecture ; je l''ai prise d''un frère à moi qui a entendu la révélation au mont Sinaï. » Il lui dit : « Vois-tu, ce frère djinn, est-il avec toi sans te quitter ? » Il dit : « Il s''en va là où je m''en vais, et je ne prononce que ce qu''il dit. »
+
+
+        Il a précédé que lui et Shiqq ibn Muṣʿab ibn Yashkur ibn Ruhm ibn Busr ibn ʿUqba, l''autre devin, naquirent le même jour. On les porta à la devineresse Ṭarīfa bint al-Ḥusayn al-Ḥamīdiyya, qui cracha dans leurs bouches ; ils héritèrent d''elle la divination, et elle mourut le jour même. [Shiqq] était une moitié d''homme. On dit que Khālid ibn ʿAbd Allāh al-Qasrī est de sa descendance. Shiqq mourut longtemps avant Saṭīḥ.
+
+
+        Quant à ʿAbd al-Masīḥ ibn ʿAmr ibn Qays ibn Ḥayyān ibn Nufayla al-Ghassānī, le chrétien, il fut de ceux qui vécurent longtemps. Le ḥāfiẓ Ibn ʿAsākir lui a consacré une notice dans son Histoire et dit : c''est lui qui fit la paix avec Khālid ibn al-Walīd sur … [note de l''édition : ainsi dans l''original, un blanc]. Il mentionna de lui une longue histoire avec [Khālid] et qu''il mangea, de sa main, un poison foudroyant sans qu''un mal l''atteignît ; car en le prenant il dit : « Au nom d''Allah, et par Allah, Seigneur de la terre et du ciel, avec le nom duquel aucun mal ne nuit. » Puis il le mangea ; un évanouissement le prit, il se frappa la poitrine des mains, puis transpira et reprit ses sens, qu''Allah l''agrée. Il cita de ʿAbd al-Masīḥ des vers autres que ceux qui ont précédé. [Note de l''édition : ici finit la note marginale de la copie d''Alep.]'
+      en: 'Ibn ''Asakir reported that a king asked Satih about the parentage of a boy over whom there was disagreement. He told him the matter clearly, in long, fine and eloquent speech. The king said to him: "O Satih, will you not tell me of this knowledge of yours?" He said: "This knowledge of mine is not from me, neither by certainty nor by guess; I took it from a brother of mine who heard the revelation at Mount Sinai." He said to him: "Tell me, this brother of yours of the jinn, is he with you without leaving you?" He said: "He goes where I go, and I utter only what he says."
+
+
+        It has preceded that he and Shiqq ibn Mus''ab ibn Yashkur ibn Ruhm ibn Busr ibn ''Uqba, the other soothsayer, were born on the same day. They were carried to the soothsayer Tarifa bint al-Husayn al-Hamidiyya, who spat into their mouths; they inherited soothsaying from her, and she died that very day. [Shiqq] was half a man. It is said that Khalid ibn ''Abdullah al-Qasri is of his stock. Shiqq died a long time before Satih.
+
+
+        As for ''Abd al-Masih ibn ''Amr ibn Qays ibn Hayyan ibn Nufayla al-Ghassani, the Christian, he was one of the long-lived. The hafiz Ibn ''Asakir gave a notice of him in his History and said: it is he who made peace with Khalid ibn al-Walid on ... [note from the edition: so in the original, a blank]. He mentioned a long story of him with [Khalid] and that he ate from his hand an instant poison and no harm struck him; for when he took it he said: "In the name of Allah, and by Allah, Lord of the earth and the heaven, with whose name no hurt harms." Then he ate it; a faint came over him, he struck his chest with his hands, then sweated and recovered, may Allah be pleased with him. He cited verses of ''Abd al-Masih other than those that have preceded. [Note from the edition: here ends the marginal note of the Aleppo copy.]'
+      id: 'Ibnu ''Asakir meriwayatkan bahwa seorang raja bertanya kepada Sathih tentang nasab seorang anak yang diperselisihkan. Ia memberitahukannya dengan jelas dalam ucapan yang panjang, indah dan fasih. Raja itu berkata kepadanya: "Wahai Sathih, tidakkah engkau memberitahuku tentang ilmumu ini?" Ia berkata: "Ilmuku ini bukan dariku, bukan dengan kepastian dan bukan dengan dugaan; tetapi aku mengambilnya dari seorang saudaraku yang telah mendengar wahyu di Thur Sina." Raja berkata kepadanya: "Bagaimana menurutmu, apakah saudaramu dari jin ini bersamamu tanpa meninggalkanmu?" Ia berkata: "Ia pergi ke mana aku pergi, dan aku tidak berbicara kecuali dengan apa yang ia katakan."
+
+
+        Telah lalu bahwa ia dan Syiqq bin Mush''ab bin Yasykur bin Ruhm bin Busr bin ''Uqbah, dukun yang lain, lahir pada hari yang sama. Keduanya dibawa kepada dukun wanita Tharifah binti al-Husain al-Hamidiyyah, yang meludahi mulut keduanya; keduanya mewarisi perdukunan darinya, dan ia mati pada hari itu juga. [Syiqq] adalah separuh manusia. Dikatakan bahwa Khalid bin ''Abdullah al-Qasri termasuk keturunannya. Syiqq mati lama sebelum Sathih.
+
+
+        Adapun ''Abdul Masih bin ''Amr bin Qais bin Hayyan bin Nufailah al-Ghassani, orang Nasrani itu, ia termasuk orang yang berumur panjang. Al-hafizh Ibnu ''Asakir menulis biografinya dalam Tarikh-nya dan berkata: dialah yang berdamai dengan Khalid bin al-Walid atas ... [catatan edisi: demikian dalam naskah asli, ada yang kosong]. Ia menyebutkan kisah panjangnya bersama [Khalid] dan bahwa ia memakan racun yang mematikan seketika dari tangannya tanpa ditimpa keburukan; karena ketika mengambilnya ia berkata: "Dengan nama Allah, dan dengan Allah, Tuhan bumi dan langit, yang bersama nama-Nya tidak ada gangguan yang membahayakan." Kemudian ia memakannya; ia pingsan, memukul dadanya dengan kedua tangannya, kemudian berkeringat dan sadar, semoga Allah meridainya. Ia menyebutkan syair-syair ''Abdul Masih selain yang telah lalu. [Catatan edisi: di sini berakhir catatan pinggir naskah Aleppo.]'
+  - kind: israiliyyat
+    folded: true
+    page: 272
+    quran_refs: []
+    text_ar: 'وقال ابو نعيم: حدثنا محمد بن أحمد بن الحسن، حدثنا محمد بن عثمان بن أبى شيبة حدثنا عقبة بن مكرم حدثنا المسيب بن شريك حدثنا محمد بن شريك عن شعيب بن شعيب عن أبيه عن جده. قال: كان بمر الظهران راهب من الرهبان يدعى عيصا من أهل الشام وكان متخفرا بالعاص بن واثل وكان الله قد آتاه علما كثيرا وجعل فيه منافع كثيرة لأهل مكة من طيب ورفق وعلم. وكان يلزم صومعة له ويدخل مكة في كل سنة فيلقى الناس ويقول إنه يوشك ان يولد فيكم مولود يا أهل مكة يدين له العرب ويملك العجم هذا زمانه ومن أدركه واتبعه أصاب حاجته ومن أدركه فخالفه اخطأ حاجته وبالله ما تركت أرض الخمر والخمير والأمن ولا حللت بأرض الجوع والبؤس والخوف الا في طلبه وكان لا يولد بمكة مولود إلا يسأل عنه فيقول ما جاء بعد. فيقال له فصفه فيقول لا. ويكتم ذلك للذي قد علم انه لاق من قومه مخافة على نفسه ان يكون ذلك داعية الى ادنى ما يكون اليه من الأذى يوما.'
+    text:
+      fr: 'Abū Nuʿaym dit, avec sa chaîne, de Shuʿayb ibn Shuʿayb, de son père, de son grand-père : il y avait à Marr aẓ-Ẓahrān un moine appelé ʿĪṣā, des gens du Shām, sous la protection d''al-ʿĀṣ ibn Wāʾil. Allah lui avait donné beaucoup de science et y avait mis beaucoup d''avantages pour les gens de la Mecque : bonté, douceur et savoir. Il restait dans un ermitage à lui et entrait à la Mecque chaque année ; il rencontrait les gens et disait : « Bientôt naîtra parmi vous, ô gens de la Mecque, un enfant à qui les Arabes se soumettront et qui régnera sur les non-Arabes. Voici son temps. Qui l''atteint et le suit obtient ce dont il a besoin ; qui l''atteint et s''oppose à lui le manque. Par Allah, je n''ai quitté la terre du vin, du pain levé et de la sécurité et ne me suis établi sur la terre de la faim, de la misère et de la peur que pour le chercher. » Il ne naissait pas d''enfant à la Mecque sans qu''il s''en enquît, et il disait : « Il n''est pas encore venu. » On lui disait : « Décris-le donc », et il disait : « Non. » Il cachait cela à cause de ce qu''il savait que [l''enfant] subirait de son peuple, craignant pour lui que cela n''entraînât le moindre mal un jour.'
+      en: 'Abu Nu''aym said, with his chain, from Shu''ayb ibn Shu''ayb, from his father, from his grandfather: there was at Marr az-Zahran a monk called ''Isa, of the people of Sham, under the protection of al-''As ibn Wa''il. Allah had given him much knowledge and had put in it many benefits for the people of Mecca: goodness, gentleness and learning. He kept to a hermitage of his and entered Mecca every year; he would meet the people and say: "Soon there will be born among you, O people of Mecca, a child to whom the Arabs will submit and who will rule the non-Arabs. This is his time. Whoever reaches him and follows him attains his need; whoever reaches him and opposes him misses his need. By Allah, I did not leave the land of wine, leavened bread and safety and settle in the land of hunger, misery and fear except to seek him." No child was born in Mecca but he asked about it, and he would say: "He has not come yet." He would be told: "Then describe him," and he would say: "No." He kept that hidden because of what he knew that [the child] would meet from his people, fearing for him that this would bring upon him the least harm one day.'
+      id: 'Abu Nu''aim berkata, dengan sanadnya, dari Syu''aib bin Syu''aib, dari ayahnya, dari kakeknya: di Marr azh-Zhahran ada seorang rahib bernama ''Isha, dari penduduk Syam, di bawah perlindungan al-''Ash bin Wa''il. Allah telah memberinya ilmu yang banyak dan menjadikan di dalamnya banyak manfaat bagi penduduk Makkah: kebaikan, kelembutan dan pengetahuan. Ia menetap di pertapaannya dan memasuki Makkah setiap tahun; ia bertemu orang-orang dan berkata: "Sebentar lagi akan lahir di tengah kalian, wahai penduduk Makkah, seorang anak yang orang Arab tunduk kepadanya dan ia menguasai orang ajam. Inilah zamannya. Siapa yang mendapatinya dan mengikutinya memperoleh kebutuhannya; siapa yang mendapatinya lalu menyelisihinya luput dari kebutuhannya. Demi Allah, tidaklah aku meninggalkan negeri arak, roti beragi dan keamanan, dan menetap di negeri lapar, sengsara dan takut, kecuali untuk mencarinya." Tidak ada anak yang lahir di Makkah melainkan ia bertanya tentangnya, lalu ia berkata: "Ia belum datang." Dikatakan kepadanya: "Kalau begitu gambarkanlah ia," dan ia berkata: "Tidak." Ia menyembunyikan itu karena apa yang diketahuinya akan dialami [anak itu] dari kaumnya, khawatir atas dirinya bahwa itu suatu hari akan membawa gangguan sekecil apa pun kepadanya.'
+  - kind: israiliyyat
+    folded: true
+    page: 272
+    quran_refs: []
+    text_ar: 'ولما كان صبيحة اليوم الّذي ولد فيه رسول الله ﷺ خرج عبد الله بن عبد المطلب حتى أتى عيصا فوقف في أصل صومعته ثم نادى: يا عيصاه. فناداه من هذا؟ فقال انا عبد الله فأشرف عليه فقال كن أباه فقد ولد المولود الّذي كنت أحدثكم عنه يوم الاثنين ويبعث يوم الاثنين ويموت يوم الاثنين قال فإنه قد ولد لي مع الصبح مولود. قال فما سميته؟ قال محمدا قال والله لقد كنت اشتهى أن يكون هذا المولود فيكم أهل البيت لثلاث خصال نعرفه بها منها أن نجمه طلع البارحة وانه ولد اليوم وان اسمه محمد. انطلق اليه فان الّذي كنت أخبركم عنه ابنك. قال فما يدريك انه ابني ولعله أن يولد في هذا اليوم مولود غيره؟ قال قد وافق ابنك الاسم ولم يكن الله ليشبه علمه على العلماء فإنه حجة. وآية ذلك أنه الآن وجع فيشتكي أياما ثلاثة، فيظهر به الجوع ثلاثا ثم يعافى. فاحفظ لسانك فإنه لم يحسد أحد حسده قط ولم يبغ على أحد كما يبغى عليه. ان تعش حتى يبدو مقاله ثم يدعو لظهر لك من قومك ما لا تحتمله الا على صبر وعلى ذل فاحفظ لسانك ودار عنه قال فما عمره؟ قال ان طال عمره وان قصر لم يبلغ السبعين، يموت في وتر دونها من الستين في احدى وستين أو ثلاث وستين في أعمار جل أمته. قال وحمل برسول الله ﷺ في عاشر المحرم. وولد يوم الاثنين لثنتى عشرة خلت من رمضان سنة ثلاث وعشرين من غزوة أصحاب الفيل هكذا رواه أبو نعيم وفيه غرابة.'
+    text:
+      fr: 'Au matin du jour où naquit le Messager d''Allah ﷺ, ʿAbd Allāh ibn ʿAbd al-Muṭṭalib sortit et vint à ʿĪṣā. Il s''arrêta au pied de son ermitage et appela : « Ô ʿĪṣā ! » Il lui cria : « Qui est-ce ? » Il dit : « C''est moi, ʿAbd Allāh. » Il parut au-dessus de lui et dit : « Sois son père ! Il est né, l''enfant dont je vous parlais : un lundi il naît, un lundi il est envoyé, un lundi il meurt. » Il dit : « Un enfant m''est né avec l''aube. » Il dit : « Comment l''as-tu nommé ? » Il dit : « Muḥammad. » Il dit : « Par Allah, je désirais que cet enfant fût chez vous, gens de la Maison, pour trois traits par lesquels nous le reconnaissons : son étoile s''est levée hier soir, il est né aujourd''hui, et son nom est Muḥammad. Va vers lui, car celui dont je vous informais est ton fils. » Il dit : « Et comment sais-tu que c''est mon fils ? Peut-être naît-il en ce jour un autre enfant que lui. » Il dit : « Ton fils a répondu au nom, et Allah ne rendrait pas Sa science douteuse aux savants, car elle est une preuve. Le signe en est qu''il a mal à présent : il se plaindra trois jours, la faim paraîtra en lui trois jours, puis il guérira. Garde ta langue, car nul n''a jamais été envié comme il l''est, et on ne s''est emporté contre personne comme on s''emportera contre lui. Si tu vis jusqu''à ce que paraisse sa parole, puis qu''il appelle, il te viendra de ton peuple ce que tu ne supporteras qu''avec patience et humiliation. Garde donc ta langue et dissimule à son sujet. » Il dit : « Quelle sera sa vie ? » Il dit : « Que sa vie soit longue ou courte, il n''atteindra pas soixante-dix ans. Il mourra en un nombre impair en deçà, dans les soixante, à soixante et un ou soixante-trois ans, l''âge de la plupart de sa communauté. »
+
+
+        Il dit : le Messager d''Allah ﷺ fut conçu le dix de muḥarram et naquit un lundi, le douze de Ramaḍān, l''an vingt-trois après l''expédition des gens de l''Éléphant. Abū Nuʿaym l''a rapporté ainsi, et il y a là de l''étrange.'
+      en: 'On the morning of the day on which the Messenger of Allah ﷺ was born, ''Abdullah ibn ''Abd al-Muttalib went out and came to ''Isa. He stood at the foot of his hermitage and called: "O ''Isa!" He called to him: "Who is this?" He said: "I am ''Abdullah." He looked down upon him and said: "Be his father! The child I was telling you of has been born: on a Monday he is born, on a Monday he is sent, on a Monday he dies." He said: "A child was born to me with the dawn." He said: "What have you named him?" He said: "Muhammad." He said: "By Allah, I used to desire that this child be among you, people of the House, for three traits by which we know him: his star rose last night, he was born today, and his name is Muhammad. Go to him, for the one I was telling you of is your son." He said: "And how do you know that he is my son? Perhaps another child than he is being born on this day." He said: "Your son has matched the name, and Allah would not make His knowledge doubtful to the learned, for it is a proof. The sign of it is that he is in pain now: he will complain for three days, hunger will appear in him for three days, then he will be healed. Guard your tongue, for no one has ever been envied as he is, and no one has been wronged as he will be wronged. If you live until his word appears, and then he calls, there will come to you from your people what you will bear only with patience and humiliation. So guard your tongue and be discreet about him." He said: "What will his age be?" He said: "Whether his life be long or short, he will not reach seventy. He will die at an odd number below it, in the sixties, at sixty-one or sixty-three, the age of most of his community."
+
+
+        He said: the Messenger of Allah ﷺ was conceived on the tenth of Muharram and was born on a Monday, the twelfth of Ramadan, in the year twenty-three after the expedition of the people of the Elephant. Abu Nu''aym reported it so, and there is strangeness in it.'
+      id: 'Pada pagi hari ketika Rasulullah ﷺ lahir, ''Abdullah bin ''Abdul Muththalib keluar hingga sampai kepada ''Isha. Ia berdiri di kaki pertapaannya lalu memanggil: "Wahai ''Isha!" Ia menyahut: "Siapa ini?" Ia berkata: "Aku ''Abdullah." Ia menjenguknya dari atas dan berkata: "Jadilah ayahnya! Telah lahir anak yang dahulu kuceritakan kepada kalian: pada hari Senin ia lahir, pada hari Senin ia diutus, pada hari Senin ia wafat." Ia berkata: "Seorang anak telah lahir bagiku bersama fajar." Ia berkata: "Engkau menamainya apa?" Ia berkata: "Muhammad." Ia berkata: "Demi Allah, aku dahulu menginginkan agar anak ini ada pada kalian, ahli Rumah ini, karena tiga perkara yang dengannya kami mengenalnya: bintangnya terbit tadi malam, ia lahir hari ini, dan namanya Muhammad. Pergilah kepadanya, karena orang yang dahulu kuberitahukan kepada kalian adalah putramu." Ia berkata: "Dari mana engkau tahu bahwa ia putraku? Barangkali pada hari ini lahir anak lain selain dia." Ia berkata: "Putramu telah sesuai dengan nama itu, dan Allah tidak akan menyamarkan ilmu-Nya bagi para ulama, karena itu adalah hujah. Tandanya, ia sekarang sakit: ia akan mengeluh tiga hari, rasa lapar akan tampak padanya tiga hari, kemudian ia sembuh. Jagalah lidahmu, karena tidak seorang pun pernah didengki seperti ia didengki, dan tidak seorang pun dizalimi seperti ia akan dizalimi. Jika engkau hidup hingga tampak ucapannya, kemudian ia menyeru, akan tampak bagimu dari kaummu apa yang tidak akan kautanggung kecuali dengan sabar dan kehinaan. Maka jagalah lidahmu dan sembunyikanlah perkaranya." Ia berkata: "Berapa umurnya?" Ia berkata: "Panjang atau pendek umurnya, ia tidak akan mencapai tujuh puluh. Ia wafat pada bilangan ganjil di bawahnya, di enam puluhan, pada enam puluh satu atau enam puluh tiga, umur kebanyakan umatnya."
+
+
+        Ia berkata: Rasulullah ﷺ dikandung pada tanggal sepuluh Muharam dan lahir pada hari Senin, tanggal dua belas Ramadan, tahun dua puluh tiga setelah penyerbuan pasukan gajah. Demikian Abu Nu''aim meriwayatkannya, dan di dalamnya ada keanehan.'
+  quiz:
+  - block: 0
+    question:
+      ar: كم شرفة سقطت من إيوان كسرى؟
+      fr: Combien de créneaux tombèrent du palais de Kisrā ?
+      en: How many battlements fell from the palace of Kisra?
+      id: Berapa menara kecil yang jatuh dari istana Kisra?
+    options:
+      ar:
+      - أربع عشرة
+      - سبع
+      - أربعون
+      - مائة
+      fr:
+      - Quatorze
+      - Sept
+      - Quarante
+      - Cent
+      en:
+      - Fourteen
+      - Seven
+      - Forty
+      - A hundred
+      id:
+      - Empat belas
+      - Tujuh
+      - Empat puluh
+      - Seratus
+  - block: 0
+    question:
+      ar: ما الذي خمد تلك الليلة بعد ألف عام؟
+      fr: Qu'est-ce qui s'éteignit cette nuit-là, après mille ans ?
+      en: What died out that night after a thousand years?
+      id: Apa yang padam malam itu setelah seribu tahun?
+    options:
+      ar:
+      - نار فارس
+      - سراج الكعبة
+      - نار بصرى
+      - منارة الشام
+      fr:
+      - Le feu de la Perse
+      - La lampe de la Kaʿba
+      - Le feu de Buṣrā
+      - Le phare du Shām
+      en:
+      - The fire of Persia
+      - The lamp of the Ka'ba
+      - The fire of Busra
+      - The beacon of Sham
+      id:
+      - Api Persia
+      - Pelita Ka'bah
+      - Api Bushra
+      - Mercusuar Syam
+  - block: 1
+    question:
+      ar: إلى من ذهب عبد المسيح ليسأله؟
+      fr: Qui ʿAbd al-Masīḥ alla-t-il interroger ?
+      en: Whom did 'Abd al-Masih go to ask?
+      id: Kepada siapa 'Abdul Masih pergi bertanya?
+    options:
+      ar:
+      - سطيح
+      - النعمان بن المنذر
+      - بحيرى
+      - شق
+      fr:
+      - Saṭīḥ
+      - An-Nuʿmān ibn al-Mundhir
+      - Baḥīrā
+      - Shiqq
+      en:
+      - Satih
+      - An-Nu'man ibn al-Mundhir
+      - Bahira
+      - Shiqq
+      id:
+      - Sathih
+      - An-Nu'man bin al-Mundzir
+      - Bahira
+      - Syiqq

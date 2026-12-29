@@ -1,4 +1,7 @@
-"""WebSocket API of the Halaqa Anbiya card."""
+"""WebSocket API of the Halaqa Anbiya and Halaqa Sira cards.
+
+The commands are the same: ``module`` says which book is read.
+"""
 
 from __future__ import annotations
 
@@ -10,10 +13,12 @@ from homeassistant.config_entries import ConfigEntryState
 from homeassistant.core import HomeAssistant, callback
 from homeassistant.helpers import entity_registry as er
 
-from .anbiya import episode_id_of, episode_key
+from .anbiya import episode_id_of
 from .anbiya_coordinator import AnbiyaCoordinator, AnbiyaLearner
 from .anbiya_library import DEFAULT_LANGUAGE, LANGUAGES, Stories
-from .const import DOMAIN
+from .const import DOMAIN, MODULE_ANBIYA, STORY_MODULES
+
+_MODULE = {vol.Optional("module", default=MODULE_ANBIYA): vol.In(STORY_MODULES)}
 
 
 @callback
@@ -24,10 +29,10 @@ def async_setup_anbiya_websocket(hass: HomeAssistant) -> None:
     websocket_api.async_register_command(hass, ws_anbiya_mark)
 
 
-def _coordinator(hass: HomeAssistant) -> AnbiyaCoordinator | None:
+def _coordinator(hass: HomeAssistant, module: str) -> AnbiyaCoordinator | None:
     for entry in hass.config_entries.async_entries(DOMAIN):
         if entry.state is ConfigEntryState.LOADED:
-            return entry.runtime_data.anbiya
+            return getattr(entry.runtime_data, module)
     return None
 
 
@@ -63,7 +68,7 @@ def _learner_payload(hass: HomeAssistant, learner: AnbiyaLearner) -> dict[str, A
         "name": learner.name,
         "language": learner.language,
         "read_entity_id": er.async_get(hass).async_get_entity_id(
-            "sensor", DOMAIN, f"{learner.subentry_id}_anbiya_read"
+            "sensor", DOMAIN, f"{learner.subentry_id}_{learner.module}_read"
         ),
         "available": status is not None,
     }
@@ -84,6 +89,7 @@ def _learner_payload(hass: HomeAssistant, learner: AnbiyaLearner) -> dict[str, A
 @websocket_api.websocket_command(
     {
         vol.Required("type"): "halaqa/anbiya/status",
+        **_MODULE,
         vol.Optional("subentry_id"): str,
         vol.Optional("language"): vol.In(LANGUAGES),
     }
@@ -96,7 +102,7 @@ async def ws_anbiya_status(
 
     Without ``subentry_id``, the reader of the connected user.
     """
-    coordinator = _coordinator(hass)
+    coordinator = _coordinator(hass, msg["module"])
     if coordinator is None:
         connection.send_error(msg["id"], "not_loaded", "Halaqa is not set up")
         return
@@ -123,6 +129,7 @@ async def ws_anbiya_status(
 @websocket_api.websocket_command(
     {
         vol.Required("type"): "halaqa/anbiya/episode",
+        **_MODULE,
         vol.Required("episode"): str,
         vol.Optional("subentry_id"): str,
         vol.Optional("language"): vol.In(LANGUAGES),
@@ -133,7 +140,7 @@ async def ws_anbiya_episode(
     hass: HomeAssistant, connection: websocket_api.ActiveConnection, msg: dict
 ) -> None:
     """Return the whole text of an episode: Arabic, translation, sources."""
-    coordinator = _coordinator(hass)
+    coordinator = _coordinator(hass, msg["module"])
     if coordinator is None:
         connection.send_error(msg["id"], "not_loaded", "Halaqa is not set up")
         return
@@ -153,7 +160,7 @@ async def ws_anbiya_episode(
     connection.send_result(
         msg["id"],
         {
-            "key": episode_key(episode.id),
+            "key": learner.stories.key(episode.id),
             "language": language,
             "episode": episode.as_dict(language),
             "prophet": prophet.title_in(language) if prophet else None,
@@ -168,6 +175,7 @@ async def ws_anbiya_episode(
 @websocket_api.websocket_command(
     {
         vol.Required("type"): "halaqa/anbiya/mark",
+        **_MODULE,
         vol.Required("episode"): str,
         vol.Optional("read", default=True): bool,
         vol.Optional("subentry_id"): str,
@@ -178,7 +186,7 @@ async def ws_anbiya_mark(
     hass: HomeAssistant, connection: websocket_api.ActiveConnection, msg: dict
 ) -> None:
     """Mark an episode as read, or as not read."""
-    coordinator = _coordinator(hass)
+    coordinator = _coordinator(hass, msg["module"])
     if coordinator is None:
         connection.send_error(msg["id"], "not_loaded", "Halaqa is not set up")
         return

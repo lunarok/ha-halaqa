@@ -1,0 +1,1150 @@
+format: halaqa-sira/1
+chapter:
+  id: daws
+  order: 101
+  title:
+    ar: دوس والأشعريون ومراد وزبيد وكندة
+    fr: Daws, les Ashʿarites, Murād, Zubayd et Kinda
+    en: Daws, the Ash'aris, Murad, Zubayd and Kinda
+    id: Daus, kaum Asy'ari, Murad, Zubaid dan Kindah
+provenance:
+  text_ar:
+    source: Ibn Kathir, al-Bidaya wa-n-Nihaya, t. 5, p. 68-73, Le Caire 1351 H, transcription Wikisource arabe (dump du 01/12/2026)
+    url: https://ar.wikisource.org/wiki/البداية_والنهاية_(ط._السعادة)
+    license: CC-BY-SA-4.0
+  translations:
+    by: Claude (IA)
+    date: '2026-12-28'
+    license: CC-BY-SA-4.0
+episodes:
+- id: daws.01
+  title:
+    ar: اللهم أهد دوسا
+    fr: « Ô Allah, guide Daws »
+    en: '"O Allah, guide Daws"'
+    id: '"Ya Allah, berilah petunjuk kepada Daus"'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 68
+    quran_refs: []
+    text_ar: '§قصة دوس والطفيل بن عمرو§ قال البخاري رحمه الله: حدثنا أبو نعيم ثنا سفيان عن ابن ذكوان - هو عبد الله بن زياد - [حاشية: في التيمورية أبو الزناد وهو الصحيح كما في الخلاصة] عن عبد الرحمن الأعرج عن أبى هريرة قال: جاء الطفيل بن عمرو الى رسول الله ﷺ فقال إن دوسا قد هلكت وعصت وأبت فادع الله عليهم. فقال رسول الله ﷺ: «اللهمّ أهد دوسا وأت بهم». انفرد به البخاري من هذا الوجه ثم قال حدثنا محمد بن العلاء حدثنا أبو أسامة حدثنا إسماعيل عن قيس عن أبى هريرة قال لما قدمت على النبي ﷺ قلت في الطريق: يا ليلة من طولها وعنائها / على أنها من دارة الكفر نجت وأبق لي غلام في الطريق، فلما قدمت على النبي ﷺ وبايعته فبينا أنا عنده إذ طلع الغلام فقال لي النبي ﷺ: يا أبا هريرة هذا غلامك فقلت هو حر لوجه الله عز وجل فأعتقته انفرد به البخاري من حديث إسماعيل بن أبى خالد عن قيس بن أبى حازم وهذا الّذي ذكره البخاري من قدوم الطفيل بن عمرو فقد كان قبل الهجرة ثم إن قدر قدومه بعد الهجرة فقد كان قبل الفتح لأن دوسا قدموا ومعهم أبو هريرة وكان قدوم أبى هريرة ورسول الله ﷺ محاصر خيبر ثم ارتحل أبو هريرة حتى قدم على رسول الله ﷺ خيبر بعد الفتح فرضخ لهم شيئا من الغنيمة وقد قدمنا ذلك كله مطولا في مواضعه. قال البخاري رحمه الله.'
+    text:
+      fr: '§L''histoire de Daws et d''aṭ-Ṭufayl ibn ʿAmr§
+
+
+        Al-Bukhārī, qu''Allah lui fasse miséricorde, dit, avec sa chaîne, d''Ibn Dhakwān, qui est ʿAbd Allāh ibn Ziyād [note de l''édition : dans la Taymūriyya : Abū az-Zinād, et c''est le juste, comme dans al-Khulāṣa], d''Abū Hurayra : aṭ-Ṭufayl ibn ʿAmr vint au Messager d''Allah ﷺ et dit : « Daws a péri, a désobéi et a refusé. Invoque Allah contre eux. » Le Messager d''Allah ﷺ dit : « Ô Allah, guide Daws et amène-les. » Al-Bukhārī est seul à le rapporter par ce chemin.
+
+
+        Puis il dit, avec sa chaîne, d''Abū Hurayra : quand je venais au Prophète ﷺ, je dis en chemin :
+
+
+        Ô nuit, que tu fus longue et pénible ! / Pourtant, de la demeure de la mécréance, elle a délivré.
+
+
+        Un serviteur à moi s''enfuit en chemin. Quand je fus arrivé auprès du Prophète ﷺ et lui eus prêté allégeance, tandis que j''étais chez lui, le serviteur apparut. Le Prophète ﷺ me dit : « Ô Abū Hurayra, voici ton serviteur. » Je dis : « Il est libre, pour la face d''Allah, Puissant et Majestueux », et je l''affranchis. Al-Bukhārī est seul à le rapporter, du hadith d''Ismāʿīl ibn Abī Khālid, de Qays ibn Abī Ḥāzim.
+
+
+        Cette venue d''aṭ-Ṭufayl ibn ʿAmr, qu''al-Bukhārī a mentionnée, eut lieu avant l''Hégire. Et si l''on suppose qu''il vint après l''Hégire, ce fut avant la Conquête, car Daws arriva, Abū Hurayra avec eux, et l''arrivée d''Abū Hurayra eut lieu alors que le Messager d''Allah ﷺ assiégeait Khaybar. Puis Abū Hurayra repartit, jusqu''à arriver auprès du Messager d''Allah ﷺ à Khaybar, après la conquête, et il leur donna un peu du butin. Nous avons déjà mentionné tout cela au long, en ses endroits. Al-Bukhārī, qu''Allah lui fasse miséricorde, dit :'
+      en: '§The story of Daws and at-Tufayl ibn ''Amr§
+
+
+        Al-Bukhari, may Allah have mercy on him, said, with his chain, from Ibn Dhakwan, who is ''Abd Allah ibn Ziyad [note from the edition: in the Taymuriyya: Abu az-Zinad, and that is correct, as in al-Khulasa], from Abu Hurayra: at-Tufayl ibn ''Amr came to the Messenger of Allah ﷺ and said: "Daws has perished, disobeyed and refused. Invoke Allah against them." The Messenger of Allah ﷺ said: "O Allah, guide Daws and bring them." Al-Bukhari alone narrated it by this path.
+
+
+        Then he said, with his chain, from Abu Hurayra: when I was coming to the Prophet ﷺ, I said on the road:
+
+
+        O night, how long and toilsome you were! / Yet from the abode of disbelief it has delivered.
+
+
+        A servant of mine ran away on the road. When I had come to the Prophet ﷺ and pledged allegiance to him, while I was with him, the servant appeared. The Prophet ﷺ said to me: "O Abu Hurayra, this is your servant." I said: "He is free, for the face of Allah, Mighty and Majestic", and I set him free. Al-Bukhari alone narrated it, from the hadith of Isma''il ibn Abi Khalid, from Qays ibn Abi Hazim.
+
+
+        This coming of at-Tufayl ibn ''Amr that al-Bukhari mentioned was before the Hijra. And if it is supposed that he came after the Hijra, it was before the Conquest, for Daws came with Abu Hurayra among them, and Abu Hurayra''s coming was while the Messenger of Allah ﷺ was besieging Khaybar. Then Abu Hurayra set out until he came to the Messenger of Allah ﷺ at Khaybar after the conquest, and he gave them a little of the booty. We have already mentioned all of that at length in its places. Al-Bukhari, may Allah have mercy on him, said:'
+      id: '§Kisah Daus dan ath-Thufail bin ''Amr§
+
+
+        Al-Bukhari, semoga Allah merahmatinya, berkata, dengan sanadnya, dari Ibnu Dzakwan, yaitu ''Abdullah bin Ziyad [catatan edisi: dalam Taimuriyyah: Abuz Zinad, dan itulah yang benar, sebagaimana dalam al-Khulashah], dari Abu Hurairah: ath-Thufail bin ''Amr datang kepada Rasulullah ﷺ dan berkata: "Daus telah binasa, durhaka dan menolak. Doakanlah keburukan kepada Allah atas mereka." Rasulullah ﷺ berkata: "Ya Allah, berilah petunjuk kepada Daus dan datangkanlah mereka." Hanya al-Bukhari yang meriwayatkannya dari jalan ini.
+
+
+        Kemudian ia berkata, dengan sanadnya, dari Abu Hurairah: ketika aku datang kepada Nabi ﷺ, aku berkata di jalan:
+
+
+        Wahai malam, betapa panjang dan melelahkan! / Namun dari negeri kekafiran ia telah menyelamatkan.
+
+
+        Seorang budakku lari di jalan. Ketika aku telah tiba kepada Nabi ﷺ dan berbaiat kepadanya, saat aku di sisinya, budak itu muncul. Nabi ﷺ berkata kepadaku: "Wahai Abu Hurairah, ini budakmu." Aku berkata: "Ia merdeka demi wajah Allah ''Azza wa Jalla", dan aku memerdekakannya. Hanya al-Bukhari yang meriwayatkannya, dari hadis Isma''il bin Abi Khalid, dari Qais bin Abi Hazim.
+
+
+        Kedatangan ath-Thufail bin ''Amr yang disebutkan al-Bukhari ini terjadi sebelum Hijrah. Dan jika diandaikan ia datang sesudah Hijrah, itu sebelum Penaklukan, sebab Daus datang bersama Abu Hurairah, dan kedatangan Abu Hurairah terjadi ketika Rasulullah ﷺ mengepung Khaibar. Kemudian Abu Hurairah berangkat hingga tiba kepada Rasulullah ﷺ di Khaibar sesudah penaklukannya, dan beliau memberi mereka sedikit dari rampasan. Kami telah menyebutkan semua itu panjang lebar pada tempat-tempatnya. Al-Bukhari, semoga Allah merahmatinya, berkata:'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا طلب الطفيل من رسول الله ﷺ لدوس؟
+      fr: Que demanda aṭ-Ṭufayl au Messager d'Allah ﷺ au sujet de Daws ?
+      en: What did at-Tufayl ask of the Messenger of Allah ﷺ about Daws?
+      id: Apa yang diminta ath-Thufail kepada Rasulullah ﷺ tentang Daus?
+    options:
+      ar:
+      - أن يدعو عليهم
+      - أن يرسل إليهم جيشا
+      - أن يعطيهم مالا
+      - أن يكتب لهم أمانا
+      fr:
+      - D'invoquer Allah contre eux
+      - De leur envoyer une armée
+      - De leur donner des biens
+      - De leur écrire une sauvegarde
+      en:
+      - To invoke Allah against them
+      - To send an army to them
+      - To give them wealth
+      - To write them a safety
+      id:
+      - Mendoakan keburukan atas mereka
+      - Mengirim tentara kepada mereka
+      - Memberi mereka harta
+      - Menuliskan jaminan keamanan bagi mereka
+  - block: 0
+    question:
+      ar: بم دعا رسول الله ﷺ لدوس؟
+      fr: Quelle invocation fit le Messager d'Allah ﷺ pour Daws ?
+      en: What invocation did the Messenger of Allah ﷺ make for Daws?
+      id: Doa apa yang dipanjatkan Rasulullah ﷺ untuk Daus?
+    options:
+      ar:
+      - اللهم أهد دوسا وأت بهم
+      - اللهم اكفني دوسا
+      - اللهم أغن دوسا
+      - اللهم فرق دوسا
+      fr:
+      - « Ô Allah, guide Daws et amène-les. »
+      - « Ô Allah, délivre-moi de Daws. »
+      - « Ô Allah, enrichis Daws. »
+      - « Ô Allah, disperse Daws. »
+      en:
+      - '"O Allah, guide Daws and bring them."'
+      - '"O Allah, rid me of Daws."'
+      - '"O Allah, make Daws rich."'
+      - '"O Allah, scatter Daws."'
+      id:
+      - '"Ya Allah, berilah petunjuk kepada Daus dan datangkanlah mereka."'
+      - '"Ya Allah, cukupkanlah aku dari Daus."'
+      - '"Ya Allah, perkayalah Daus."'
+      - '"Ya Allah, cerai-beraikanlah Daus."'
+  - block: 0
+    question:
+      ar: ماذا فعل أبو هريرة لما طلع غلامه؟
+      fr: Que fit Abū Hurayra quand son serviteur apparut ?
+      en: What did Abu Hurayra do when his servant appeared?
+      id: Apa yang dilakukan Abu Hurairah ketika budaknya muncul?
+    options:
+      ar:
+      - أعتقه لوجه الله
+      - عاقبه على فراره
+      - باعه في السوق
+      - رده إلى قومه
+      fr:
+      - Il l'affranchit pour la face d'Allah
+      - Il le punit de sa fuite
+      - Il le vendit au marché
+      - Il le renvoya à son peuple
+      en:
+      - He set him free for the face of Allah
+      - He punished him for running away
+      - He sold him in the market
+      - He sent him back to his people
+      id:
+      - Ia memerdekakannya demi wajah Allah
+      - Ia menghukumnya karena lari
+      - Ia menjualnya di pasar
+      - Ia mengembalikannya kepada kaumnya
+- id: daws.02
+  title:
+    ar: الإيمان يمان
+    fr: « La foi est yéménite »
+    en: '"Faith is Yemeni"'
+    id: '"Iman itu Yaman"'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 69
+    quran_refs: []
+    text_ar: '§قدوم الأشعريين وأهل اليمن§ ثم روى من حديث شعبة عن سليمان بن مهران الأعمش عن ذكوان أبى صالح السمان عن أبى هريرة عن النبي ﷺ قال: «أتاكم أهل اليمن هم أرق أفئدة وألين قلوبا، الايمان يمان، والحكمة يمانية، والفخر والخيلاء في أصحاب الإبل، والسكينة والوقار في أهل الغنم» ورواه مسلم من حديث شعبة ثم رواه البخاري عن أبى اليمان عن شعيب عن أبى الزناد عن الأعرج عن أبى هريرة عن النبي ﷺ. قال: «أتاكم أهل اليمن أضعف قلوبا وأرق أفئدة. الفقه يمان، والحكمة يمانية». ثم روى عن إسماعيل عن سليمان عن ثور عن أبى المغيث عن أبى هريرة. أن رسول الله ﷺ قال: «الايمان يمان، والفتنة ها هنا ها هنا يطلع قرن الشيطان» ورواه مسلم عن شعيب عن الزهري عن سعيد بن المسيب عن أبى هريرة. ثم روى البخاري من حديث شعبة عن إسماعيل عن قيس عن أبى مسعود أن رسول الله ﷺ قال: «الايمان ها هنا وأشار بيده إلى اليمن، والجفاء وغلظ القلوب في الفدادين عند أصول أذناب الإبل من حيث يطلع قرنا الشيطان ربيعة ومضر) وهكذا رواه البخاري أيضا ومسلم من حديث إسماعيل بن أبى خالد عن قيس بن أبى حازم عن أبى مسعود عقبة ابن عمرو.'
+    text:
+      fr: '§L''arrivée des Ashʿarites et des gens du Yémen§
+
+
+        Puis il rapporta, avec sa chaîne, d''Abū Hurayra, du Prophète ﷺ : « Les gens du Yémen sont venus à vous. Ils ont le cœur plus tendre et l''âme plus douce. La foi est yéménite et la sagesse est yéménite. L''orgueil et la vanité sont chez les gens des chameaux, le calme et la dignité chez les gens des moutons. » Muslim l''a rapporté, du hadith de Shuʿba. Puis al-Bukhārī l''a rapporté, avec sa chaîne, d''Abū Hurayra, du Prophète ﷺ : « Les gens du Yémen sont venus à vous. Ils ont l''âme plus faible et le cœur plus tendre. La compréhension est yéménite et la sagesse est yéménite. »
+
+
+        Puis il rapporta, avec sa chaîne, d''Abū Hurayra : le Messager d''Allah ﷺ dit : « La foi est yéménite, et la discorde est ici, ici où se lève la corne de Satan. » Muslim l''a rapporté, avec sa chaîne, d''Abū Hurayra. Puis al-Bukhārī rapporta, avec sa chaîne, d''Abū Masʿūd : le Messager d''Allah ﷺ dit : « La foi est ici », et il montra de sa main le Yémen, « et la rudesse et la dureté des cœurs sont chez ceux qui crient derrière leurs bêtes, à la racine des queues des chameaux, là où se lèvent les deux cornes de Satan : Rabīʿa et Muḍar. » Ainsi l''ont rapporté aussi al-Bukhārī et Muslim, avec leur chaîne, d''Abū Masʿūd ʿUqba ibn ʿAmr.'
+      en: '§The coming of the Ash''aris and the people of Yemen§
+
+
+        Then he narrated, with his chain, from Abu Hurayra, from the Prophet ﷺ: "The people of Yemen have come to you. They are more tender of heart and softer of soul. Faith is Yemeni and wisdom is Yemeni. Pride and vanity are among the people of camels, calm and dignity among the people of sheep." Muslim narrated it, from the hadith of Shu''ba. Then al-Bukhari narrated it, with his chain, from Abu Hurayra, from the Prophet ﷺ: "The people of Yemen have come to you. They are weaker of soul and more tender of heart. Understanding is Yemeni and wisdom is Yemeni."
+
+
+        Then he narrated, with his chain, from Abu Hurayra: the Messenger of Allah ﷺ said: "Faith is Yemeni, and discord is here, here where the horn of Satan rises." Muslim narrated it, with his chain, from Abu Hurayra. Then al-Bukhari narrated, with his chain, from Abu Mas''ud: the Messenger of Allah ﷺ said: "Faith is here", and he pointed with his hand to Yemen, "and roughness and hardness of hearts are among those who shout behind their beasts, at the root of the tails of the camels, where the two horns of Satan rise: Rabi''a and Mudar." So al-Bukhari and Muslim also narrated it, with their chain, from Abu Mas''ud ''Uqba ibn ''Amr.'
+      id: '§Kedatangan kaum Asy''ari dan penduduk Yaman§
+
+
+        Kemudian ia meriwayatkan, dengan sanadnya, dari Abu Hurairah, dari Nabi ﷺ: "Telah datang kepada kalian penduduk Yaman. Mereka lebih halus hatinya dan lebih lembut jiwanya. Iman itu Yaman dan hikmah itu Yaman. Kesombongan dan keangkuhan ada pada pemilik unta, ketenangan dan kewibawaan ada pada pemilik kambing." Muslim meriwayatkannya dari hadis Syu''bah. Kemudian al-Bukhari meriwayatkannya, dengan sanadnya, dari Abu Hurairah, dari Nabi ﷺ: "Telah datang kepada kalian penduduk Yaman. Mereka lebih lemah jiwanya dan lebih halus hatinya. Pemahaman itu Yaman dan hikmah itu Yaman."
+
+
+        Kemudian ia meriwayatkan, dengan sanadnya, dari Abu Hurairah: Rasulullah ﷺ berkata: "Iman itu Yaman, dan fitnah di sini, di sini tempat terbit tanduk setan." Muslim meriwayatkannya, dengan sanadnya, dari Abu Hurairah. Kemudian al-Bukhari meriwayatkan, dengan sanadnya, dari Abu Mas''ud: Rasulullah ﷺ berkata: "Iman di sini", dan beliau menunjuk dengan tangannya ke arah Yaman, "sedangkan kekasaran dan kerasnya hati ada pada orang-orang yang berteriak di belakang ternaknya, di pangkal ekor unta, tempat terbit dua tanduk setan: Rabi''ah dan Mudhar." Demikian pula al-Bukhari dan Muslim meriwayatkannya, dengan sanad mereka, dari Abu Mas''ud ''Uqbah bin ''Amr.'
+  - kind: text
+    folded: false
+    page: 69
+    quran_refs: []
+    text_ar: 'ثم روى من حديث سفيان الثوري عن أبى صخرة جامع بن شداد ثنا صفوان بن محرز عن عمران بن حصين. قال: جاءت بنو تميم إلى رسول الله ﷺ فقال «ابشروا يا بنى تميم» فقالوا أما إذ بشرتنا فأعطنا فتغير وجه رسول الله ﷺ، فجاء ناس من أهل اليمن فقال: «أقبلوا البشرى إذ لم يقبلها بنو تميم» فقالوا قبلنا يا رسول الله. وقد رواه الترمذي والنسائي من حديث الثوري به وهذا كله مما يدل على فضل وفود أهل اليمن وليس فيه تعرض لوقت وفودهم، ووفد بنى تميم وإن كان متأخرا قدومهم لا يلزم من هذا أن يكون مقارنا لقدوم الأشعريين بل الأشعريين متقدم وفدهم على هذا فإنهم قدموا صحبة أبى موسى الأشعري في صحبة جعفر بن أبى طالب وأصحابه من المهاجرين الذين كانوا بالحبشة وذلك كله حين فتح رسول الله ﷺ خيبر كما قدمناه مبسوطا في موضعه، وتقدم قوله ﷺ: «والله ما أدرى بأيهما أسر أبقدوم جعفر أو بفتح خيبر» والله سبحانه وتعالى أعلم. قال البخاري:'
+    text:
+      fr: 'Puis il rapporta, avec sa chaîne, de ʿImrān ibn Ḥuṣayn : les Banū Tamīm vinrent au Messager d''Allah ﷺ. Il dit : « Réjouissez-vous de la bonne nouvelle, ô Banū Tamīm ! » Ils dirent : « Puisque tu nous as annoncé la bonne nouvelle, donne-nous donc. » Le visage du Messager d''Allah ﷺ s''altéra. Des gens du Yémen vinrent, et il dit : « Acceptez la bonne nouvelle, puisque les Banū Tamīm ne l''ont pas acceptée. » Ils dirent : « Nous acceptons, ô Messager d''Allah. » At-Tirmidhī et an-Nasāʾī l''ont rapporté, du hadith d''ath-Thawrī.
+
+
+        Tout cela indique le mérite de la venue des gens du Yémen, sans rien dire du moment de leur venue. Quant à la délégation des Banū Tamīm, même si leur arrivée fut tardive, il ne s''ensuit pas qu''elle fût contemporaine de l''arrivée des Ashʿarites. Au contraire, la délégation des Ashʿarites la précéda : ils arrivèrent en compagnie d''Abū Mūsā al-Ashʿarī, avec Jaʿfar ibn Abī Ṭālib et ses compagnons parmi les Émigrés qui étaient en Abyssinie. Tout cela eut lieu quand le Messager d''Allah ﷺ conquit Khaybar, comme nous l''avons exposé au long en son endroit. Et l''on a vu sa parole ﷺ : « Par Allah, je ne sais de quoi je me réjouis le plus, de l''arrivée de Jaʿfar ou de la conquête de Khaybar. » Allah, gloire à Lui, Très-Haut, sait mieux. Al-Bukhārī dit :'
+      en: 'Then he narrated, with his chain, from ''Imran ibn Husayn: the Banu Tamim came to the Messenger of Allah ﷺ. He said: "Rejoice at the good news, O Banu Tamim!" They said: "Since you have given us good news, then give to us." The face of the Messenger of Allah ﷺ changed. Some people of Yemen came, and he said: "Accept the good news, since the Banu Tamim have not accepted it." They said: "We accept, O Messenger of Allah." At-Tirmidhi and an-Nasa''i narrated it, from the hadith of ath-Thawri.
+
+
+        All of this shows the merit of the coming of the people of Yemen, without saying anything of the time of their coming. As for the delegation of the Banu Tamim, even if their coming was late, it does not follow that it was at the same time as the coming of the Ash''aris. Rather, the delegation of the Ash''aris was earlier than this: they came in the company of Abu Musa al-Ash''ari, with Ja''far ibn Abi Talib and his companions among the Emigrants who were in Abyssinia. All of that was when the Messenger of Allah ﷺ conquered Khaybar, as we set out at length in its place. And his words ﷺ have gone before: "By Allah, I do not know at which I rejoice more, the coming of Ja''far or the conquest of Khaybar." Allah, glory be to Him, Most High, knows best. Al-Bukhari said:'
+      id: 'Kemudian ia meriwayatkan, dengan sanadnya, dari ''Imran bin Hushain: Bani Tamim datang kepada Rasulullah ﷺ. Beliau berkata: "Bergembiralah dengan kabar baik, wahai Bani Tamim!" Mereka berkata: "Karena engkau telah memberi kami kabar gembira, berilah kami." Wajah Rasulullah ﷺ berubah. Datanglah orang-orang dari penduduk Yaman, dan beliau berkata: "Terimalah kabar gembira itu, karena Bani Tamim tidak menerimanya." Mereka berkata: "Kami menerimanya, wahai Rasulullah." At-Tirmidzi dan an-Nasa''i meriwayatkannya dari hadis ats-Tsauri.
+
+
+        Semua ini menunjukkan keutamaan kedatangan penduduk Yaman, tanpa menyinggung waktu kedatangan mereka. Adapun utusan Bani Tamim, meskipun kedatangan mereka belakangan, tidak berarti bersamaan dengan kedatangan kaum Asy''ari. Justru utusan kaum Asy''ari lebih dahulu daripada ini: mereka datang menyertai Abu Musa al-Asy''ari, bersama Ja''far bin Abi Thalib dan kawan-kawannya dari kaum Muhajirin yang berada di Habasyah. Semua itu ketika Rasulullah ﷺ menaklukkan Khaibar, sebagaimana telah kami uraikan pada tempatnya. Dan telah lalu ucapan beliau ﷺ: "Demi Allah, aku tidak tahu dengan yang mana aku lebih gembira, kedatangan Ja''far atau penaklukan Khaibar." Allah Subhanahu wa Ta''ala lebih mengetahui. Al-Bukhari berkata:'
+  quiz:
+  - block: 0
+    question:
+      ar: بم وصف النبي ﷺ أهل اليمن؟
+      fr: Comment le Prophète ﷺ décrivit-il les gens du Yémen ?
+      en: How did the Prophet ﷺ describe the people of Yemen?
+      id: Bagaimana Nabi ﷺ menggambarkan penduduk Yaman?
+    options:
+      ar:
+      - هم أرق أفئدة وألين قلوبا
+      - هم أكثر الناس مالا
+      - هم أشد الناس بأسا
+      - هم أفصح العرب
+      fr:
+      - Le cœur plus tendre et l'âme plus douce
+      - Les plus riches des gens
+      - Les plus rudes au combat
+      - Les plus éloquents des Arabes
+      en:
+      - More tender of heart and softer of soul
+      - The richest of people
+      - The fiercest in battle
+      - The most eloquent of the Arabs
+      id:
+      - Lebih halus hatinya dan lebih lembut jiwanya
+      - Orang yang paling kaya
+      - Yang paling keras dalam perang
+      - Yang paling fasih di antara orang Arab
+  - block: 1
+    question:
+      ar: ماذا قال وفد اليمن لما عرضت عليهم البشرى؟
+      fr: Que dirent les gens du Yémen quand la bonne nouvelle leur fut proposée ?
+      en: What did the people of Yemen say when the good news was offered to them?
+      id: Apa kata penduduk Yaman ketika kabar gembira ditawarkan kepada mereka?
+    options:
+      ar:
+      - قبلنا يا رسول الله
+      - بشرتنا فأعطنا
+      - نرجع إلى قومنا نسألهم
+      - أمهلنا ثلاثا
+      fr:
+      - « Nous acceptons, ô Messager d'Allah. »
+      - « Tu nous as annoncé la bonne nouvelle, donne-nous donc. »
+      - « Nous allons demander à notre peuple. »
+      - « Donne-nous trois jours. »
+      en:
+      - '"We accept, O Messenger of Allah."'
+      - '"You have given us good news, then give to us."'
+      - '"We will go and ask our people."'
+      - '"Give us three days."'
+      id:
+      - '"Kami menerimanya, wahai Rasulullah."'
+      - '"Engkau telah memberi kabar gembira, maka berilah kami."'
+      - '"Kami akan bertanya kepada kaum kami."'
+      - '"Beri kami waktu tiga hari."'
+  - block: 1
+    question:
+      ar: مع من قدم الأشعريون؟
+      fr: Avec qui arrivèrent les Ashʿarites ?
+      en: With whom did the Ash'aris come?
+      id: Bersama siapa kaum Asy'ari datang?
+    options:
+      ar:
+      - مع جعفر بن أبي طالب وأصحابه
+      - مع خالد بن الوليد
+      - مع وفد بني تميم
+      - مع الأشعث بن قيس
+      fr:
+      - Avec Jaʿfar ibn Abī Ṭālib et ses compagnons
+      - Avec Khālid ibn al-Walīd
+      - Avec la délégation des Banū Tamīm
+      - Avec al-Ashʿath ibn Qays
+      en:
+      - With Ja'far ibn Abi Talib and his companions
+      - With Khalid ibn al-Walid
+      - With the delegation of the Banu Tamim
+      - With al-Ash'ath ibn Qays
+      id:
+      - Bersama Ja'far bin Abi Thalib dan kawan-kawannya
+      - Bersama Khalid bin al-Walid
+      - Bersama utusan Bani Tamim
+      - Bersama al-Asy'ats bin Qais
+- id: daws.03
+  title:
+    ar: مال البحرين
+    fr: La promesse tenue par Abū Bakr
+    en: The promise kept by Abu Bakr
+    id: Janji yang ditepati Abu Bakar
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 69
+    quran_refs: []
+    text_ar: '§قصة عمان والبحرين§ حدثنا قتيبة بن سعيد ثنا سفيان سمع محمد بن المنكدر سمع جابر بن عبد الله يقول قال لي رسول الله ﷺ: «لو قد جاء مال البحرين لقد أعطيتك هكذا وهكذا وهكذا» ثلاثا فلم يقدم مال البحرين حتى قبض رسول الله ﷺ فلما قدم على أبى بكر أمر مناديا فنادى من كان له عند النبي ﷺ دين أو عدة فليأتني قال جابر فجئت أبا بكر فأخبرته أن رسول الله ﷺ قال: «لو قد جاء مال البحرين أعطيتك هكذا وهكذا ثلاثا» قال فأعرض عنى قال جابر فلقيت أبا بكر بعد ذلك فسألته فلم يعطني ثم أتيته فلم يعطني ثم أتيته الثالثة فلم يعطني فقلت له قد أتيتك فلم تعطني ثم أتيتك فلم تعطني فاما أن تعطني وإما أن تبخل عنى قال قلت تبخل عنى قال وأي داء أدوأ من البخل قالها ثلاثا ما منعتك من مرة إلا وأنا أريد أن أعطيك وهكذا رواه البخاري ها هنا وقد رواه مسلم عن عمرو الناقد عن سفيان بن عيينة به ثم قال البخاري بعده وعن عمرو عن محمد بن على سمعت جابر بن عبد الله يقول جئته فقال لي أبو بكر عدها فعددتها فوجدتها خمسمائة فقال خذ مثلها مرتين وقد رواه البخاري أيضا عن على بن المديني عن سفيان هو ابن عيينة عن عمرو بن دينار عن محمد بن على أبى جعفر الباقر عن جابر كروايته له عن قتيبة ورواه أيضا هو ومسلم من طرق أخر عن سفيان بن عيينة عن عمرو عن محمد بن على عن جابر بنحوه وفي رواية أخرى له أنه أمره فحثى بيديه من دراهم فعدها فإذا هي خمسمائة فأضعفها له مرتين يعنى فكان جملة ما أعطاه ألفا وخمسمائة درهم.'
+    text:
+      fr: '§L''histoire de ʿUmān et d''al-Baḥrayn§
+
+
+        Avec sa chaîne, de Jābir ibn ʿAbd Allāh : le Messager d''Allah ﷺ me dit : « Si les biens d''al-Baḥrayn étaient arrivés, je t''aurais donné tant, tant et tant », trois fois. Les biens d''al-Baḥrayn n''arrivèrent pas avant que le Messager d''Allah ﷺ ne mourût. Quand ils arrivèrent chez Abū Bakr, il ordonna à un crieur, qui cria : « Que quiconque a sur le Prophète ﷺ une dette ou une promesse vienne à moi. »
+
+
+        Jābir dit : je vins à Abū Bakr et l''informai que le Messager d''Allah ﷺ avait dit : « Si les biens d''al-Baḥrayn étaient arrivés, je t''aurais donné tant et tant », trois fois. Il se détourna de moi. Je rencontrai Abū Bakr après cela et lui demandai, et il ne me donna rien. Puis je vins à lui, et il ne me donna rien. Puis je vins à lui la troisième fois, et il ne me donna rien. Je lui dis : « Je suis venu à toi, et tu ne m''as rien donné ; puis je suis venu à toi, et tu ne m''as rien donné. Ou bien tu me donnes, ou bien tu es avare envers moi. » Il dit : « As-tu dit : tu es avare envers moi ? Et quel mal est pire que l''avarice ? » Il le dit trois fois. « Je ne t''ai pas refusé une seule fois sans vouloir te donner. » Ainsi al-Bukhārī l''a rapporté ici, et Muslim l''a rapporté, avec sa chaîne, de Sufyān ibn ʿUyayna.
+
+
+        Puis al-Bukhārī dit après cela, avec sa chaîne, de Jābir ibn ʿAbd Allāh : je vins à lui, et Abū Bakr me dit : « Compte-les. » Je les comptai et en trouvai cinq cents. Il dit : « Prends-en autant deux fois. » Al-Bukhārī l''a rapporté aussi, avec sa chaîne, de Jābir, comme sa version de Qutayba ; et lui et Muslim l''ont rapporté par d''autres voies, de Jābir, de façon semblable. Dans une autre version de lui : il lui ordonna, et il puisa des deux mains des dirhams, les compta, et il y en avait cinq cents. Il les lui doubla deux fois, c''est-à-dire que le total de ce qu''il lui donna fut de mille cinq cents dirhams.'
+      en: '§The story of ''Uman and al-Bahrayn§
+
+
+        With his chain, from Jabir ibn ''Abd Allah: the Messenger of Allah ﷺ said to me: "If the wealth of al-Bahrayn had come, I would have given you so much, so much and so much", three times. The wealth of al-Bahrayn did not come before the Messenger of Allah ﷺ died. When it came to Abu Bakr, he ordered a crier, who called: "Whoever has with the Prophet ﷺ a debt or a promise, let him come to me."
+
+
+        Jabir said: I came to Abu Bakr and told him that the Messenger of Allah ﷺ had said: "If the wealth of al-Bahrayn had come, I would have given you so much and so much", three times. He turned away from me. I met Abu Bakr after that and asked him, and he gave me nothing. Then I came to him, and he gave me nothing. Then I came to him the third time, and he gave me nothing. I said to him: "I came to you and you gave me nothing; then I came to you and you gave me nothing. Either you give to me, or you are miserly towards me." He said: "Did you say: you are miserly towards me? And what illness is worse than miserliness?" He said it three times. "I did not refuse you a single time but that I wanted to give to you." So al-Bukhari narrated it here, and Muslim narrated it, with his chain, from Sufyan ibn ''Uyayna.
+
+
+        Then al-Bukhari said after it, with his chain, from Jabir ibn ''Abd Allah: I came to him, and Abu Bakr said to me: "Count them." I counted them and found them five hundred. He said: "Take the like of them twice." Al-Bukhari also narrated it, with his chain, from Jabir, like his version from Qutayba; and he and Muslim narrated it by other ways, from Jabir, in a similar way. In another version of his: he ordered him, and he scooped dirhams with both hands, counted them, and they were five hundred. He doubled them for him twice, meaning that the total of what he gave him was one thousand five hundred dirhams.'
+      id: '§Kisah ''Uman dan al-Bahrain§
+
+
+        Dengan sanadnya, dari Jabir bin ''Abdullah: Rasulullah ﷺ berkata kepadaku: "Seandainya harta al-Bahrain telah datang, tentu kuberi engkau sekian, sekian dan sekian", tiga kali. Harta al-Bahrain tidak datang hingga Rasulullah ﷺ wafat. Ketika harta itu datang kepada Abu Bakar, ia memerintahkan seorang penyeru, yang menyerukan: "Siapa yang mempunyai piutang atau janji pada Nabi ﷺ, hendaklah mendatangiku."
+
+
+        Jabir berkata: aku mendatangi Abu Bakar dan mengabarkan kepadanya bahwa Rasulullah ﷺ berkata: "Seandainya harta al-Bahrain telah datang, tentu kuberi engkau sekian dan sekian", tiga kali. Ia berpaling dariku. Aku bertemu Abu Bakar sesudah itu dan meminta kepadanya, dan ia tidak memberiku. Kemudian aku mendatanginya, dan ia tidak memberiku. Kemudian aku mendatanginya yang ketiga kali, dan ia tidak memberiku. Aku berkata kepadanya: "Aku telah mendatangimu dan engkau tidak memberiku; kemudian aku mendatangimu dan engkau tidak memberiku. Engkau memberiku, atau engkau kikir kepadaku." Ia berkata: "Engkau berkata: engkau kikir kepadaku? Penyakit apa yang lebih buruk daripada kikir?" Ia mengucapkannya tiga kali. "Tidak sekali pun aku menolakmu melainkan aku ingin memberimu." Demikian al-Bukhari meriwayatkannya di sini, dan Muslim meriwayatkannya, dengan sanadnya, dari Sufyan bin ''Uyainah.
+
+
+        Kemudian al-Bukhari berkata sesudahnya, dengan sanadnya, dari Jabir bin ''Abdullah: aku mendatanginya, dan Abu Bakar berkata kepadaku: "Hitunglah." Aku menghitungnya dan mendapatinya lima ratus. Ia berkata: "Ambillah sebanyak itu dua kali lagi." Al-Bukhari juga meriwayatkannya, dengan sanadnya, dari Jabir, seperti riwayatnya dari Qutaibah; dan ia serta Muslim meriwayatkannya dari jalan-jalan lain, dari Jabir, dengan makna serupa. Dalam riwayat lain darinya: ia memerintahkannya, lalu ia menciduk dirham dengan kedua tangannya, menghitungnya, dan ternyata lima ratus. Ia melipatgandakannya dua kali, maksudnya jumlah yang ia berikan kepadanya seribu lima ratus dirham.'
+  quiz:
+  - block: 0
+    question:
+      ar: بم وعد رسول الله ﷺ جابرا؟
+      fr: Que promit le Messager d'Allah ﷺ à Jābir ?
+      en: What did the Messenger of Allah ﷺ promise Jabir?
+      id: Apa yang dijanjikan Rasulullah ﷺ kepada Jabir?
+    options:
+      ar:
+      - أن يعطيه من مال البحرين
+      - أن يوليه على البحرين
+      - أن يزوجه
+      - أن يعطيه أرضا بخيبر
+      fr:
+      - De lui donner des biens d'al-Baḥrayn
+      - De le nommer sur al-Baḥrayn
+      - De le marier
+      - De lui donner une terre à Khaybar
+      en:
+      - To give him of the wealth of al-Bahrayn
+      - To put him over al-Bahrayn
+      - To marry him
+      - To give him land at Khaybar
+      id:
+      - Memberinya dari harta al-Bahrain
+      - Mengangkatnya atas al-Bahrain
+      - Menikahkannya
+      - Memberinya tanah di Khaibar
+  - block: 0
+    question:
+      ar: ماذا قال أبو بكر عن البخل؟
+      fr: Que dit Abū Bakr de l'avarice ?
+      en: What did Abu Bakr say of miserliness?
+      id: Apa kata Abu Bakar tentang kikir?
+    options:
+      ar:
+      - وأي داء أدوأ من البخل
+      - البخل حزم
+      - البخل من الفقر
+      - لا يكون البخيل غنيا
+      fr:
+      - « Quel mal est pire que l'avarice ? »
+      - « L'avarice est prudence. »
+      - « L'avarice vient de la pauvreté. »
+      - « L'avare n'est jamais riche. »
+      en:
+      - '"What illness is worse than miserliness?"'
+      - '"Miserliness is prudence."'
+      - '"Miserliness comes from poverty."'
+      - '"The miser is never rich."'
+      id:
+      - '"Penyakit apa yang lebih buruk daripada kikir?"'
+      - '"Kikir itu kehati-hatian."'
+      - '"Kikir berasal dari kemiskinan."'
+      - '"Orang kikir tidak pernah kaya."'
+  - block: 0
+    question:
+      ar: كم أعطى أبو بكر جابرا في الجملة؟
+      fr: Combien Abū Bakr donna-t-il en tout à Jābir ?
+      en: How much did Abu Bakr give Jabir in all?
+      id: Berapa jumlah yang diberikan Abu Bakar kepada Jabir?
+    options:
+      ar:
+      - ألفا وخمسمائة درهم
+      - خمسمائة درهم
+      - ألف درهم
+      - ثلاثة آلاف درهم
+      fr:
+      - Mille cinq cents dirhams
+      - Cinq cents dirhams
+      - Mille dirhams
+      - Trois mille dirhams
+      en:
+      - One thousand five hundred dirhams
+      - Five hundred dirhams
+      - One thousand dirhams
+      - Three thousand dirhams
+      id:
+      - Seribu lima ratus dirham
+      - Lima ratus dirham
+      - Seribu dirham
+      - Tiga ribu dirham
+- id: daws.04
+  title:
+    ar: فروة بن مسيك المرادي
+    fr: Farwa ibn Musayk quitte les rois de Kinda
+    en: Farwa ibn Musayk leaves the kings of Kinda
+    id: Farwah bin Musaik meninggalkan raja-raja Kindah
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 70
+    quran_refs: []
+    text_ar: §وفود فروة بن مسيك المرادي أحد رؤساء قومه إلى رسول الله ﷺ§ قال ابن إسحاق وقدم فروة بن مسيك المرادي مفارقا لملوك كندة ومباعدا لهم إلي رسول الله ﷺ وقد كان بين قومه مراد وبين همدان وقعة قبيل الإسلام أصابت همدان من قومه حتى أثخنوهم وكان ذلك في يوم يقال له الردم وكان الّذي قاد همدان اليهم الأجدع بن مالك قال ابن هشام ويقال مالك بن خريم الهمدانيّ.
+    text:
+      fr: '§La venue de Farwa ibn Musayk al-Murādī, l''un des chefs de son peuple, auprès du Messager d''Allah ﷺ§
+
+
+        Ibn Isḥāq dit : Farwa ibn Musayk al-Murādī arriva auprès du Messager d''Allah ﷺ, se séparant des rois de Kinda et s''éloignant d''eux. Entre son peuple, Murād, et Hamdān, il y avait eu, peu avant l''islam, un combat où Hamdān avait atteint son peuple, jusqu''à les accabler. C''était un jour appelé ar-Radm. Celui qui mena Hamdān contre eux était al-Ajdaʿ ibn Mālik. Ibn Hishām dit : on dit aussi Mālik ibn Khuraym al-Hamdānī.'
+      en: '§The coming of Farwa ibn Musayk al-Muradi, one of the chiefs of his people, to the Messenger of Allah ﷺ§
+
+
+        Ibn Ishaq said: Farwa ibn Musayk al-Muradi came to the Messenger of Allah ﷺ, parting from the kings of Kinda and keeping away from them. Between his people, Murad, and Hamdan, there had been, shortly before Islam, a battle in which Hamdan struck his people until they overwhelmed them. That was on a day called ar-Radm. The one who led Hamdan against them was al-Ajda'' ibn Malik. Ibn Hisham said: it is also said Malik ibn Khuraym al-Hamdani.'
+      id: '§Kedatangan Farwah bin Musaik al-Muradi, salah seorang pemimpin kaumnya, kepada Rasulullah ﷺ§
+
+
+        Ibnu Ishaq berkata: Farwah bin Musaik al-Muradi datang kepada Rasulullah ﷺ, berpisah dari raja-raja Kindah dan menjauhi mereka. Antara kaumnya, Murad, dan Hamdan pernah terjadi, tidak lama sebelum Islam, pertempuran yang di dalamnya Hamdan menimpa kaumnya hingga melumpuhkan mereka. Itu pada hari yang disebut ar-Radm. Yang memimpin Hamdan melawan mereka ialah al-Ajda'' bin Malik. Ibnu Hisyam berkata: dikatakan pula Malik bin Khuraim al-Hamdani.'
+  - kind: text
+    folded: false
+    page: 70
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق فقال فروة بن مسيك في ذلك اليوم: مررن على لفات وهنّ خوص / ينازعن الأعنة ينتحينا فان نغلب فغلابون قدما / وإن نغلب فغير مغلبينا وما إن طبّنا جبن ولكن / منايانا وطعمة آخرينا كذاك الدهر دولته سجال / تكر صروفه حينا فحينا فبينا ما نسر به ونرضى / ولو لبست غضارته سنينا إذا انقلبت به كرات دهر / فألفى في الأولى غبطوا طحينا فمن يغبط بريب الدهر منهم / يجد ريب الزمان له خؤنا فلو خلد الملوك إذا خلدنا / ولو بقي الكرام إذا بقينا فأفنى ذلكم سروات قومي / كما أفنى القرون الأولينا'
+    text:
+      fr: 'Ibn Isḥāq dit : Farwa ibn Musayk dit sur ce jour :
+
+
+        Elles passèrent à Lifāt, les yeux creusés, / tirant sur les rênes, se jetant de côté.
+
+
+        Si nous vainquons, nous sommes vainqueurs de longue date, / et si l''on nous vainc, nous ne sommes pas de ceux qu''on vainc toujours.
+
+
+        La lâcheté n''est pas notre habitude, mais / c''était notre mort, et la pâture d''autres que nous.
+
+
+        Ainsi est le temps : sa fortune va et vient, / ses vicissitudes reviennent, un moment puis un moment.
+
+
+        Tandis qu''il nous réjouit et que nous en sommes contents, / eût-on porté sa douceur des années,
+
+
+        voici que les retours du temps le renversent, / et l''on trouve ceux qu''on enviait moulus en farine.
+
+
+        Qui d''entre eux est envié, sous les coups du temps, / trouvera que le sort du temps le trahit.
+
+
+        Si les rois duraient toujours, nous durerions toujours, / et si les nobles restaient, nous resterions.
+
+
+        Cela a fait périr les chefs de mon peuple, / comme cela a fait périr les premières générations.'
+      en: 'Ibn Ishaq said: Farwa ibn Musayk said of that day:
+
+
+        They passed by Lifat, sunken-eyed, / tugging at the reins, swerving aside.
+
+
+        If we overcome, we are overcomers of old, / and if we are overcome, we are not of those who are always overcome.
+
+
+        Cowardice is not our habit, but / it was our death, and the feeding of others than us.
+
+
+        Such is time: its fortune comes and goes, / its turns return, a while and then a while.
+
+
+        While it gladdens us and we are content with it, / though its ease be worn for years,
+
+
+        behold, the returns of time overturn it, / and those who were envied are found ground to flour.
+
+
+        Whoever of them is envied, under the blows of time, / will find the lot of time a traitor to him.
+
+
+        If kings lived forever, we would live forever, / and if the noble remained, we would remain.
+
+
+        That made the chiefs of my people perish, / as it made the first generations perish.'
+      id: 'Ibnu Ishaq berkata: Farwah bin Musaik berkata tentang hari itu:
+
+
+        Mereka melewati Lifat dengan mata cekung, / menarik-narik kekang, menyimpang ke samping.
+
+
+        Jika kami menang, kami pemenang sejak dahulu, / dan jika kami dikalahkan, kami bukan orang yang selalu dikalahkan.
+
+
+        Pengecut bukan kebiasaan kami, tetapi / itu ajal kami, dan santapan bagi selain kami.
+
+
+        Demikianlah zaman: gilirannya silih berganti, / perubahannya kembali, sesaat demi sesaat.
+
+
+        Ketika ia menggembirakan kita dan kita rida, / walau kenikmatannya dikenakan bertahun-tahun,
+
+
+        tiba-tiba putaran zaman membalikkannya, / dan orang yang dahulu dicemburui didapati telah menjadi tepung.
+
+
+        Siapa di antara mereka yang dicemburui, di bawah pukulan zaman, / akan mendapati nasib zaman mengkhianatinya.
+
+
+        Seandainya raja-raja kekal, tentu kami kekal, / dan seandainya orang-orang mulia tetap ada, tentu kami tetap ada.
+
+
+        Itulah yang membinasakan para pemuka kaumku, / sebagaimana ia membinasakan generasi-generasi terdahulu.'
+  - kind: text
+    folded: false
+    page: 70
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق ولما توجه فروة بن مسيك إلى رسول الله ﷺ مفارقا ملوك كندة قال: لما رأيت ملوك كندة أعرضت / كالرجل خان الرجل عرق نسائها قربت راحلتي أؤم محمدا / أرجو فواضلها وحسن ثرائها [حاشية: في التيمورية: (فواضله وحسن ثنائها).] قال فلما انتهى فروة إلى رسول الله ﷺ قال له: - فيما بلغني - يا فروة هل ساءك ما أصاب قومك يوم الردم. فقال: يا رسول الله من ذا الّذي يصيب قومه ما أصاب قومي يوم الردم لا يسوءه ذلك فقال له رسول الله ﷺ: «أما إن ذلك لم يزد قومك في الإسلام إلا خيرا» واستعمله على مراد وزبيد ومذحج كلها وبعث معه خالد بن سعيد بن العاص على الصدقة فكان معه في بلاده حتى توفى رسول الله ﷺ.'
+    text:
+      fr: 'Ibn Isḥāq dit : quand Farwa ibn Musayk partit vers le Messager d''Allah ﷺ, se séparant des rois de Kinda, il dit :
+
+
+        Quand je vis les rois de Kinda se détourner, / comme la jambe que trahit le nerf de sa hanche,
+
+
+        j''approchai ma monture, me dirigeant vers Muḥammad, / espérant ses faveurs et sa belle richesse. [note de l''édition : dans la Taymūriyya : « ses faveurs à lui et son bel éloge ».]
+
+
+        Il dit : quand Farwa arriva au Messager d''Allah ﷺ, il lui dit, d''après ce qui m''est parvenu : « Ô Farwa, ce qui a atteint ton peuple le jour d''ar-Radm t''a-t-il fait du mal ? » Il dit : « Ô Messager d''Allah, qui verrait son peuple atteint de ce qui a atteint mon peuple le jour d''ar-Radm sans que cela lui fasse du mal ? » Le Messager d''Allah ﷺ lui dit : « Cela n''a ajouté à ton peuple, dans l''islam, que du bien. » Il le préposa à Murād, Zubayd et Madhḥij tout entier, et envoya avec lui Khālid ibn Saʿīd ibn al-ʿĀṣ pour l''aumône. Il fut avec lui dans son pays, jusqu''à ce que mourût le Messager d''Allah ﷺ.'
+      en: 'Ibn Ishaq said: when Farwa ibn Musayk set out to the Messenger of Allah ﷺ, parting from the kings of Kinda, he said:
+
+
+        When I saw the kings of Kinda turn away, / like the leg betrayed by the nerve of its hip,
+
+
+        I brought up my mount, making for Muhammad, / hoping for its favors and its fine wealth. [note from the edition: in the Taymuriyya: "his favors and his fine praise".]
+
+
+        He said: when Farwa reached the Messenger of Allah ﷺ, he said to him, from what has reached me: "O Farwa, did what struck your people on the day of ar-Radm grieve you?" He said: "O Messenger of Allah, who would see his people struck by what struck my people on the day of ar-Radm without its grieving him?" The Messenger of Allah ﷺ said to him: "That has added to your people, in Islam, nothing but good." He put him over Murad, Zubayd and all of Madhhij, and sent with him Khalid ibn Sa''id ibn al-''As over the alms. He was with him in his land until the Messenger of Allah ﷺ died.'
+      id: 'Ibnu Ishaq berkata: ketika Farwah bin Musaik berangkat kepada Rasulullah ﷺ, berpisah dari raja-raja Kindah, ia berkata:
+
+
+        Ketika kulihat raja-raja Kindah berpaling, / seperti kaki yang dikhianati urat pinggulnya,
+
+
+        kudekatkan tungganganku menuju Muhammad, / mengharap karunianya dan kekayaannya yang baik. [catatan edisi: dalam Taimuriyyah: "karunia beliau dan pujian beliau yang baik".]
+
+
+        Ia berkata: ketika Farwah sampai kepada Rasulullah ﷺ, beliau berkata kepadanya, menurut yang sampai kepadaku: "Wahai Farwah, apakah yang menimpa kaummu pada hari ar-Radm menyusahkanmu?" Ia berkata: "Wahai Rasulullah, siapa yang kaumnya ditimpa apa yang menimpa kaumku pada hari ar-Radm lalu tidak susah karenanya?" Rasulullah ﷺ berkata kepadanya: "Sungguh hal itu tidak menambah bagi kaummu dalam Islam selain kebaikan." Beliau mengangkatnya atas Murad, Zubaid dan seluruh Madzhij, dan mengutus bersamanya Khalid bin Sa''id bin al-''Ash untuk sedekah. Ia bersamanya di negerinya hingga Rasulullah ﷺ wafat.'
+  quiz:
+  - block: 0
+    question:
+      ar: بين من كان يوم الردم؟
+      fr: Entre qui eut lieu le jour d'ar-Radm ?
+      en: Between whom was the day of ar-Radm?
+      id: Antara siapa hari ar-Radm terjadi?
+    options:
+      ar:
+      - بين مراد وهمدان
+      - بين كندة وقريش
+      - بين دوس وثقيف
+      - بين تميم وبكر
+      fr:
+      - Murād et Hamdān
+      - Kinda et Quraysh
+      - Daws et Thaqīf
+      - Tamīm et Bakr
+      en:
+      - Murad and Hamdan
+      - Kinda and Quraysh
+      - Daws and Thaqif
+      - Tamim and Bakr
+      id:
+      - Murad dan Hamdan
+      - Kindah dan Quraisy
+      - Daus dan Tsaqif
+      - Tamim dan Bakr
+  - block: 2
+    question:
+      ar: عمن انفصل فروة لما قصد النبي ﷺ؟
+      fr: De qui Farwa se sépara-t-il pour aller au Prophète ﷺ ?
+      en: From whom did Farwa part to go to the Prophet ﷺ?
+      id: Dari siapa Farwah berpisah untuk pergi kepada Nabi ﷺ?
+    options:
+      ar:
+      - ملوك كندة
+      - ملوك حمير
+      - قيصر
+      - النجاشي
+      fr:
+      - Des rois de Kinda
+      - Des rois de Ḥimyar
+      - De César
+      - Du Négus
+      en:
+      - The kings of Kinda
+      - The kings of Himyar
+      - Caesar
+      - The Negus
+      id:
+      - Raja-raja Kindah
+      - Raja-raja Himyar
+      - Kaisar
+      - Najasyi
+  - block: 2
+    question:
+      ar: على من استعمله رسول الله ﷺ؟
+      fr: Sur qui le Messager d'Allah ﷺ le préposa-t-il ?
+      en: Over whom did the Messenger of Allah ﷺ put him?
+      id: Atas siapa Rasulullah ﷺ mengangkatnya?
+    options:
+      ar:
+      - مراد وزبيد ومذحج كلها
+      - همدان وحدها
+      - كندة وحضرموت
+      - أهل نجران
+      fr:
+      - Murād, Zubayd et Madhḥij tout entier
+      - Hamdān seule
+      - Kinda et Ḥaḍramawt
+      - Les gens de Najrān
+      en:
+      - Murad, Zubayd and all of Madhhij
+      - Hamdan alone
+      - Kinda and Hadramawt
+      - The people of Najran
+      id:
+      - Murad, Zubaid dan seluruh Madzhij
+      - Hamdan saja
+      - Kindah dan Hadhramaut
+      - Penduduk Najran
+- id: daws.05
+  title:
+    ar: عمرو بن معديكرب
+    fr: ʿAmr ibn Maʿdīkarib
+    en: '''Amr ibn Ma''dikarib'
+    id: '''Amr bin Ma''dikarib'
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 71
+    quran_refs: []
+    text_ar: '§قدوم عمرو بن معديكرب في أناس من زبيد§ قال ابن إسحاق وقد كان عمرو بن معديكرب قال لقيس بن مكشوح المرادي حين انتهى اليهم أمر رسول الله ﷺ: يا قيس انك سيد قومك وقد ذكر لنا أن رجلا من قريش يقال له محمد قد خرج بالحجاز يقال انه نبي فانطلق بنا اليه حتى نعلم علمه فان كان نبيا كما تقول فإنه لن يخفى علينا إذا لقيناه اتبعناه وإن كان غير ذلك علمنا علمه فأبى عليه قيس ذلك وسفه رأيه، فركب عمرو بن معديكرب حتى قدم على رسول الله ﷺ فأسلم وصدقه وآمن به فلما بلغ ذلك قيس بن مكشوح أوعد عمرا وقال خالفني وترك امرئ ورائي. فقال عمرو بن معديكرب في ذلك:'
+    text:
+      fr: '§L''arrivée de ʿAmr ibn Maʿdīkarib avec des gens de Zubayd§
+
+
+        Ibn Isḥāq dit : ʿAmr ibn Maʿdīkarib avait dit à Qays ibn Makshūḥ al-Murādī, quand leur parvint l''affaire du Messager d''Allah ﷺ : « Ô Qays, tu es le maître de ton peuple. On nous a mentionné qu''un homme de Quraysh appelé Muḥammad est apparu dans le Ḥijāz, et l''on dit qu''il est prophète. Partons donc vers lui, pour savoir ce qu''il en est. S''il est prophète comme tu le dis, cela ne nous sera pas caché quand nous le rencontrerons, et nous le suivrons ; et s''il en est autrement, nous saurons ce qu''il en est. » Qays le lui refusa et jugea son avis insensé. ʿAmr ibn Maʿdīkarib monta donc, jusqu''à arriver auprès du Messager d''Allah ﷺ. Il embrassa l''islam, le tint pour véridique et crut en lui. Quand cela parvint à Qays ibn Makshūḥ, il menaça ʿAmr et dit : « Il m''a désobéi et a laissé mon ordre et mon avis [le texte porte « امرئ ورائي », lire : أمري ورأيي]. » ʿAmr ibn Maʿdīkarib dit là-dessus :'
+      en: '§The coming of ''Amr ibn Ma''dikarib with some people of Zubayd§
+
+
+        Ibn Ishaq said: ''Amr ibn Ma''dikarib had said to Qays ibn Makshuh al-Muradi when the matter of the Messenger of Allah ﷺ reached them: "O Qays, you are the master of your people. It has been mentioned to us that a man of Quraysh called Muhammad has come forth in the Hijaz, and it is said that he is a prophet. Let us go to him then, to know how it is with him. If he is a prophet as you say, it will not be hidden from us when we meet him, and we will follow him; and if it is otherwise, we shall know how it is with him." Qays refused him that and judged his opinion foolish. So ''Amr ibn Ma''dikarib rode until he came to the Messenger of Allah ﷺ. He embraced Islam, held him truthful and believed in him. When that reached Qays ibn Makshuh, he threatened ''Amr and said: "He has gone against me and left my command and my opinion [the text has "امرئ ورائي", read: أمري ورأيي]." ''Amr ibn Ma''dikarib said about that:'
+      id: '§Kedatangan ''Amr bin Ma''dikarib bersama orang-orang Zubaid§
+
+
+        Ibnu Ishaq berkata: ''Amr bin Ma''dikarib telah berkata kepada Qais bin Maksyuh al-Muradi ketika perkara Rasulullah ﷺ sampai kepada mereka: "Wahai Qais, engkau pemimpin kaummu. Telah disebutkan kepada kami bahwa seorang lelaki Quraisy bernama Muhammad telah muncul di Hijaz, dan dikatakan bahwa ia seorang nabi. Marilah kita berangkat kepadanya untuk mengetahui keadaannya. Jika ia seorang nabi seperti katamu, itu tidak akan tersembunyi bagi kita ketika bertemu dengannya, dan kita mengikutinya; dan jika bukan demikian, kita mengetahui keadaannya." Qais menolaknya dan menganggap bodoh pendapatnya. Maka ''Amr bin Ma''dikarib berkendara hingga tiba kepada Rasulullah ﷺ. Ia masuk Islam, membenarkannya dan beriman kepadanya. Ketika hal itu sampai kepada Qais bin Maksyuh, ia mengancam ''Amr dan berkata: "Ia menyelisihiku dan meninggalkan perintah dan pendapatku [teks memuat "امرئ ورائي", baca: أمري ورأيي]." ''Amr bin Ma''dikarib berkata tentang itu:'
+  - kind: variant
+    folded: true
+    page: 71
+    quran_refs: []
+    text_ar: أمرتك يوم ذي صنعاء / أمرا باديا رشده أمرتك باتقاء الله و / المعروف تتعده خرجت من المنى مثل / الحميّر غرّه وتده تمناني على فرس / عليه جالسا أسده عليّ مفاضة كالنهى / أخلص ماءه جدده ترد الرمح منثنى / السنان عوائرا قصده فلو لاقيتنى للقيت / ت ليثا فوقه لبده تلاقى شنبثا شثن / البراثن ناشرا كتده يسامى القرن ان قرن / تيممه فيعتضده فيأخذه فيرفعه / فيخفضه فيقتصده فيدمغه فيحطمه / فيخمضه فيزدرده ظلوم الشرك فيما / أحرزت أنيابه ويده
+    text:
+      fr: 'Je t''ai ordonné, le jour de Dhū Ṣanʿāʾ, / une chose dont la droiture était visible :
+
+
+        je t''ai ordonné la crainte d''Allah / et le convenable, que tu t''engages à tenir.
+
+
+        Tu es sorti de l''espoir, comme / l''ânon que son piquet a trompé.
+
+
+        Il m''a souhaité [de le rencontrer], sur un cheval / où siège son lion,
+
+
+        portant une [cotte] ample comme l''étang / dont un sol dur a purifié l''eau,
+
+
+        qui renvoie la lance, la pointe repliée, / ses éclats volant de côté.
+
+
+        Si tu m''avais rencontré, tu aurais rencontré / un lion, portant sa crinière,
+
+
+        tu rencontrerais un [fauve] tenace, aux griffes / rudes, le haut du dos dressé,
+
+
+        qui s''élève face à l''adversaire, si un adversaire / se dirige vers lui, et le saisit par le bras,
+
+
+        le prend, le soulève, / l''abaisse, l''abat,
+
+
+        lui fend le crâne, le brise, / le mâche [le texte porte « فيخمضه », lire : فيخضمه], l''avale,
+
+
+        injuste envers qui voudrait partager / ce qu''ont pris ses crocs et sa patte.'
+      en: 'I commanded you, on the day of Dhu San''a'', / a thing whose rightness was plain:
+
+
+        I commanded you the fear of Allah / and what is fitting, that you pledge yourself to it.
+
+
+        You came out of the hope like / the little ass whose peg deceived it.
+
+
+        He wished for me, upon a horse / on which sits its lion,
+
+
+        wearing an ample [coat of mail] like the pool / whose water a hard ground has made pure,
+
+
+        that turns back the lance with its point / bent, its splinters flying aside.
+
+
+        Had you met me, you would have met / a lion with his mane upon him,
+
+
+        you would meet a tenacious [beast], rough / of claw, its upper back raised,
+
+
+        that rises against the adversary, if an adversary / makes for it, and takes him by the arm,
+
+
+        seizes him, lifts him, / lowers him, breaks him,
+
+
+        cleaves his skull, crushes him, / chews him [the text has "فيخمضه", read: فيخضمه], swallows him,
+
+
+        unjust to any partner in what / its fangs and its paw have gained.'
+      id: 'Aku memerintahkan kepadamu pada hari Dzu Shan''a'' / suatu perkara yang jelas kelurusannya:
+
+
+        aku memerintahkan kepadamu ketakwaan kepada Allah / dan yang makruf, yang engkau janjikan.
+
+
+        Engkau keluar dari harapan seperti / keledai kecil yang diperdaya pasaknya.
+
+
+        Ia mengharapkanku di atas kuda / yang di atasnya duduk singanya,
+
+
+        memakai [zirah] longgar seperti telaga / yang airnya dimurnikan tanah keras,
+
+
+        yang mengembalikan tombak dengan bengkok / matanya, beterbangan pecahan-pecahannya.
+
+
+        Seandainya engkau menjumpaiku, tentu engkau menjumpai / singa yang di atasnya surainya,
+
+
+        engkau menjumpai [binatang] yang gigih, kasar / cakarnya, terangkat pundaknya,
+
+
+        yang menandingi lawan jika seorang lawan / menujunya, lalu mencekal lengannya,
+
+
+        mengambilnya, mengangkatnya, / menurunkannya, mematahkannya,
+
+
+        memecahkan kepalanya, menghancurkannya, / mengunyahnya [teks memuat "فيخمضه", baca: فيخضمه], menelannya,
+
+
+        zalim terhadap sekutu dalam apa / yang diperoleh taring-taring dan tangannya.'
+  - kind: hadith
+    folded: true
+    page: 72
+    quran_refs: []
+    text_ar: 'قال ابن إسحاق فأقام عمرو بن معديكرب في قومه من بنى زبيد وعليهم فروة بن مسيك فلما توفى رسول الله ﷺ ارتد عمرو بن معديكرب فيمن ارتد وهجا فروة بن مسيك فقال: وجدنا ملك فروة شر ملك / حمار ساف منخره بثفر وكنت إذا رأيت أبا عمير / ترى الحولاء من خبث وغدر'
+    text:
+      fr: 'Ibn Isḥāq dit : ʿAmr ibn Maʿdīkarib demeura parmi son peuple, des Banū Zubayd, que commandait Farwa ibn Musayk. Quand mourut le Messager d''Allah ﷺ, ʿAmr ibn Maʿdīkarib apostasia avec ceux qui apostasièrent, et il fit la satire de Farwa ibn Musayk en disant :
+
+
+        Nous avons trouvé le règne de Farwa le pire des règnes : / un âne qui de ses naseaux flaire une croupe.
+
+
+        Et quand je voyais Abū ʿUmayr, / tu voyais l''arrière-faix, de vilenie et de traîtrise.'
+      en: 'Ibn Ishaq said: ''Amr ibn Ma''dikarib stayed among his people, of the Banu Zubayd, over whom was Farwa ibn Musayk. When the Messenger of Allah ﷺ died, ''Amr ibn Ma''dikarib apostatized with those who apostatized, and he satirized Farwa ibn Musayk, saying:
+
+
+        We found Farwa''s rule the worst of rules: / a donkey sniffing with its nostrils at a rump.
+
+
+        And when I saw Abu ''Umayr, / you saw the afterbirth, from vileness and treachery.'
+      id: 'Ibnu Ishaq berkata: ''Amr bin Ma''dikarib tinggal di tengah kaumnya, dari Bani Zubaid, yang dipimpin Farwah bin Musaik. Ketika Rasulullah ﷺ wafat, ''Amr bin Ma''dikarib murtad bersama orang-orang yang murtad, dan ia mengejek Farwah bin Musaik dengan berkata:
+
+
+        Kami dapati kekuasaan Farwah seburuk-buruk kekuasaan: / keledai yang hidungnya mengendus pantat.
+
+
+        Dan bila aku melihat Abu ''Umair, / engkau melihat ari-ari, karena keji dan khianat.'
+  - kind: text
+    folded: false
+    page: 72
+    quran_refs: []
+    text_ar: 'قلت: ثم رجع إلى الإسلام وحسن إسلامه وشهد فتوحات كثيرة في أيام الصديق وعمر الفاروق رضي الله عنهما وكان من الشجعان المذكورين والابطال المشهورين والشعراء المجيدين توفى سنة احدى وعشرين بعد ما شهد فتح نهاوند وقيل بل شهد القادسية وقتل يومئذ. قال أبو عمر بن عبد البر وكان وفوده إلى رسول الله ﷺ سنة تسع وقيل سنة عشر فيما ذكره ابن إسحاق والواقدي. قلت: وفي كلام الشافعيّ ما يدل عليه فالله أعلم. قال يونس عن ابن إسحاق وقد قيل إن عمرو بن معديكرب لم يأت النبي ﷺ وقد قال في ذلك: إنني بالنبيّ موقنة نفسي / وإن لم أر النبي عيانا سيد العالمين طرا وأدنا / هم إلى الله حين بان مكانا جاء بالناموس من لدن الله و / كان الأمين فيه المعانا حكمة بعد حكمة وضياء / فاهتدينا بنورها من عمانا وركبنا السبيل حين ركبناه / جديدا بكر هنا ورضانا وعبدنا الإله حقا وكنا / للجهالات نعبد الاوثانا وائتلفنا به وكنّا عدوا / فرجعنا به معا إخوانا فعليه السلام والسلام منا / حيث كنا من البلاد وكانا إن نكن لم نر النبي فانّا / قد تبعنا سبيله إيمانا'
+    text:
+      fr: 'Je dis : puis il revint à l''islam, et son islam fut beau. Il fut présent à de nombreuses conquêtes, aux jours d''aṣ-Ṣiddīq et de ʿUmar al-Fārūq, qu''Allah les agrée. Il était des braves renommés, des héros célèbres et des excellents poètes. Il mourut en l''année vingt et un, après avoir été présent à la conquête de Nihāwand ; et l''on dit plutôt qu''il fut présent à al-Qādisiyya et tué ce jour-là. Abū ʿUmar ibn ʿAbd al-Barr dit : sa venue auprès du Messager d''Allah ﷺ eut lieu l''année neuf, et l''on dit l''année dix, d''après ce qu''ont mentionné Ibn Isḥāq et al-Wāqidī. Je dis : dans les propos d''ash-Shāfiʿī, il y a de quoi l''indiquer. Allah sait mieux. Yūnus dit, d''Ibn Isḥāq : on a dit que ʿAmr ibn Maʿdīkarib ne vint pas au Prophète ﷺ, et il dit là-dessus :
+
+
+        Mon âme est certaine du Prophète, / même si je n''ai pas vu le Prophète de mes yeux :
+
+
+        maître de tous les mondes, et le plus proche / d''eux d''Allah, quand sa place parut.
+
+
+        Il a apporté la Révélation de chez Allah, et / il y était l''homme de confiance, le secouru.
+
+
+        Sagesse après sagesse, et clarté : / sa lumière nous a guidés hors de notre aveuglement.
+
+
+        Nous avons pris la voie, quand nous l''avons prise, / neuve, de gré ou de force.
+
+
+        Nous avons adoré Dieu en vérité, alors que nous / adorions, par ignorance, les idoles.
+
+
+        Par lui nous nous sommes unis, étant ennemis, / et nous sommes, par lui, redevenus ensemble des frères.
+
+
+        Sur lui donc la paix, et la paix de notre part, / où que nous soyons dans les pays, et où qu''il soit.
+
+
+        Si nous n''avons pas vu le Prophète, nous / avons suivi sa voie, par la foi.'
+      en: 'I say: then he came back to Islam, and his Islam was good. He was present at many conquests in the days of as-Siddiq and ''Umar al-Faruq, may Allah be pleased with them. He was of the renowned brave, the famous heroes and the excellent poets. He died in the year twenty-one, after being present at the conquest of Nihawand; and it is said rather that he was present at al-Qadisiyya and was killed that day. Abu ''Umar ibn ''Abd al-Barr said: his coming to the Messenger of Allah ﷺ was in the year nine, and it is said the year ten, as Ibn Ishaq and al-Waqidi mentioned. I say: in the words of ash-Shafi''i there is what points to it. Allah knows best. Yunus said, from Ibn Ishaq: it has been said that ''Amr ibn Ma''dikarib did not come to the Prophet ﷺ, and he said about that:
+
+
+        My soul is certain of the Prophet, / though I have not seen the Prophet with my eyes:
+
+
+        master of all the worlds, and the nearest / of them to Allah, when his place appeared.
+
+
+        He brought the Revelation from Allah, and / in it he was the trustworthy one, the one helped.
+
+
+        Wisdom after wisdom, and brightness: / its light guided us out of our blindness.
+
+
+        We took the way, when we took it, / new, willing or unwilling.
+
+
+        We worshipped God in truth, when we / had worshipped, in ignorance, the idols.
+
+
+        By him we were united, having been enemies, / and by him we became brothers again together.
+
+
+        Upon him then be peace, and peace from us, / wherever we are in the lands, and wherever he is.
+
+
+        If we have not seen the Prophet, we / have followed his way, by faith.'
+      id: 'Aku berkata: kemudian ia kembali kepada Islam, dan baik keislamannya. Ia mengikuti banyak penaklukan pada masa ash-Shiddiq dan ''Umar al-Faruq, semoga Allah meridai keduanya. Ia termasuk pemberani yang ternama, pahlawan yang masyhur dan penyair yang unggul. Ia meninggal pada tahun dua puluh satu, sesudah mengikuti penaklukan Nihawand; dan dikatakan pula ia mengikuti al-Qadisiyah dan terbunuh pada hari itu. Abu ''Umar bin ''Abdil Barr berkata: kedatangannya kepada Rasulullah ﷺ pada tahun kesembilan, dan dikatakan tahun kesepuluh, menurut yang disebutkan Ibnu Ishaq dan al-Waqidi. Aku berkata: dalam ucapan asy-Syafi''i ada yang menunjukkannya. Allah lebih mengetahui. Yunus berkata, dari Ibnu Ishaq: dikatakan bahwa ''Amr bin Ma''dikarib tidak mendatangi Nabi ﷺ, dan ia berkata tentang itu:
+
+
+        Jiwaku yakin akan Nabi, / meskipun aku tidak melihat Nabi dengan mataku:
+
+
+        pemimpin seluruh alam, dan yang terdekat / di antara mereka kepada Allah, ketika kedudukannya tampak.
+
+
+        Ia membawa wahyu dari sisi Allah, dan / dialah yang tepercaya padanya, yang ditolong.
+
+
+        Hikmah demi hikmah, dan cahaya: / dengan sinarnya kami mendapat petunjuk dari kebutaan kami.
+
+
+        Kami menempuh jalan, ketika kami menempuhnya, / yang baru, dengan terpaksa maupun rela.
+
+
+        Kami menyembah Tuhan dengan sebenarnya, padahal dahulu / kami menyembah berhala karena kebodohan.
+
+
+        Dengannya kami bersatu, padahal dahulu bermusuhan, / dan dengannya kami kembali bersaudara.
+
+
+        Maka atasnyalah salam, dan salam dari kami, / di mana pun kami berada di negeri-negeri, dan di mana pun ia.
+
+
+        Jika kami tidak melihat Nabi, sungguh kami / telah mengikuti jalannya dengan iman.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا اقترح عمرو على قيس بن مكشوح؟
+      fr: Que proposa ʿAmr à Qays ibn Makshūḥ ?
+      en: What did 'Amr propose to Qays ibn Makshuh?
+      id: Apa usul 'Amr kepada Qais bin Maksyuh?
+    options:
+      ar:
+      - أن يذهبا إلى النبي ﷺ ليعلما أمره
+      - أن يغزوا قريشا
+      - أن يحالفا كندة
+      - أن يرحلا إلى الشام
+      fr:
+      - D'aller au Prophète ﷺ pour savoir ce qu'il en était
+      - D'attaquer Quraysh
+      - De s'allier à Kinda
+      - De partir au Shām
+      en:
+      - To go to the Prophet ﷺ to know how it was with him
+      - To raid Quraysh
+      - To ally with Kinda
+      - To leave for Syria
+      id:
+      - Pergi kepada Nabi ﷺ untuk mengetahui keadaannya
+      - Menyerang Quraisy
+      - Bersekutu dengan Kindah
+      - Pergi ke Syam
+  - block: 3
+    question:
+      ar: بم عرف عمرو بن معديكرب؟
+      fr: Pour quoi ʿAmr ibn Maʿdīkarib était-il connu ?
+      en: For what was 'Amr ibn Ma'dikarib known?
+      id: Dengan apa 'Amr bin Ma'dikarib dikenal?
+    options:
+      ar:
+      - بالشجاعة والشعر
+      - بالتجارة
+      - بعلم النسب
+      - بكثرة الإبل
+      fr:
+      - Pour sa bravoure et sa poésie
+      - Pour le commerce
+      - Pour la science des lignages
+      - Pour ses nombreux chameaux
+      en:
+      - For bravery and poetry
+      - For trade
+      - For knowledge of lineages
+      - For his many camels
+      id:
+      - Karena keberanian dan syairnya
+      - Karena perdagangan
+      - Karena ilmu nasab
+      - Karena banyak untanya
+  - block: 3
+    question:
+      ar: ماذا يقول عمرو في شعره عن النبي ﷺ؟
+      fr: Que dit ʿAmr du Prophète ﷺ dans son poème ?
+      en: What does 'Amr say of the Prophet ﷺ in his poem?
+      id: Apa kata 'Amr tentang Nabi ﷺ dalam syairnya?
+    options:
+      ar:
+      - نفسه موقنة به وإن لم يره
+      - رآه في المنام
+      - سمع خطبته بمكة
+      - صلى خلفه
+      fr:
+      - Son âme est certaine de lui, même sans l'avoir vu
+      - Il l'a vu en rêve
+      - Il a entendu son discours à La Mecque
+      - Il a prié derrière lui
+      en:
+      - His soul is certain of him though he has not seen him
+      - He saw him in a dream
+      - He heard his speech in Mecca
+      - He prayed behind him
+      id:
+      - Jiwanya yakin akan beliau meski tidak melihatnya
+      - Ia melihatnya dalam mimpi
+      - Ia mendengar khotbahnya di Makkah
+      - Ia shalat di belakangnya
+- id: daws.06
+  title:
+    ar: الأشعث بن قيس وكندة
+    fr: Al-Ashʿath ibn Qays et Kinda
+    en: Al-Ash'ath ibn Qays and Kinda
+    id: Al-Asy'ats bin Qais dan Kindah
+  validation:
+    ar: draft
+    fr: draft
+    en: draft
+    id: draft
+  blocks:
+  - kind: text
+    folded: false
+    page: 72
+    quran_refs: []
+    text_ar: '§قدوم الأشعث بن قيس في وفد كندة§ قال ابن إسحاق وقدم على رسول الله ﷺ الأشعث بن قيس في وفد كندة فحدثني الزهري أنه قدم في ثمانين راكبا من كندة فدخلوا على رسول الله ﷺ مسجده قد رجلوا جممهم وتكحلوا عليهم جبب الحبرة قد كففوها بالحرير فلما دخلوا على رسول الله ﷺ قال لهم: ألم تسلموا قالوا بلى! قال فما بال هذا الحرير في أعناقكم قال فشقوه منها فالقوه ثم قال له الأشعث بن قيس: يا رسول الله نحن بنو آكل المرار وأنت ابن آكل المرار قال فتبسم رسول الله ﷺ وقال ناسبوا بهذا النسب العباس بن عبد المطلب وربيعة بن الحارث وكانا تاجرين إذ أشاعا في العرب فسئلا ممن أنتما قالا نحن بنو آكل المرار يعنى ينسبان إلى كندة ليعزا في تلك البلاد لأن كندة كانوا ملوكا، فاعتقدت كندة أن قريشا منهم لقول عباس وربيعة نحن بنو آكل المرار وهو الحارث بن عمرو [حاشية: كذا في الأصلين الحلبية والمصرية وفي التيمورية خلاف كثير فليرجع اليه، وفي ابن هشام: الحارث بن عمرو بن حجر بن عمرو بن معاوية بن الحارث بن معاوية بن ثور إلى آخره.] بن معاوية ابن الحارث بن معاوية بن ثور بن مرتع بن معاوية بن كندى - ويقال ابن كندة - ثم قال رسول الله ﷺ لهم. «لا نحن بنو النضر بن كنانة لا نقفوا أمنا ولا ننتفى من أبينا». فقال لهم الأشعث بن قيس والله يا معشر كندة لا أسمع رجلا يقولها إلا ضربته ثمانين.'
+    text:
+      fr: '§L''arrivée d''al-Ashʿath ibn Qays dans la délégation de Kinda§
+
+
+        Ibn Isḥāq dit : al-Ashʿath ibn Qays arriva auprès du Messager d''Allah ﷺ dans la délégation de Kinda. Az-Zuhrī m''a rapporté qu''il arriva avec quatre-vingts cavaliers de Kinda. Ils entrèrent auprès du Messager d''Allah ﷺ dans sa mosquée, les cheveux peignés, les yeux enduits de khôl, portant des tuniques d''étoffe rayée qu''ils avaient bordées de soie. Quand ils entrèrent auprès du Messager d''Allah ﷺ, il leur dit : « N''avez-vous pas embrassé l''islam ? » Ils dirent : « Si ! » Il dit : « Qu''est-ce donc que cette soie à vos cous ? » Ils la déchirèrent et la jetèrent.
+
+
+        Puis al-Ashʿath ibn Qays lui dit : « Ô Messager d''Allah, nous sommes les fils d''Ākil al-Murār [le mangeur d''herbe amère], et tu es le fils d''Ākil al-Murār. » Le Messager d''Allah ﷺ sourit et dit : « Attribuez ce lignage à al-ʿAbbās ibn ʿAbd al-Muṭṭalib et à Rabīʿa ibn al-Ḥārith. » Ces deux-là étaient commerçants. Quand ils se répandaient parmi les Arabes et qu''on leur demandait d''où ils étaient, ils disaient : « Nous sommes les fils d''Ākil al-Murār », c''est-à-dire qu''ils se rattachaient à Kinda, pour être puissants dans ces pays, car Kinda étaient des rois. Kinda crut donc que Quraysh étaient des leurs, à cause de la parole d''al-ʿAbbās et de Rabīʿa : « Nous sommes les fils d''Ākil al-Murār. » C''est al-Ḥārith ibn ʿAmr [note de l''édition : ainsi dans les deux originaux, l''Alépine et l''Égyptienne ; il y a dans la Taymūriyya une grande divergence, qu''on s''y reporte ; et chez Ibn Hishām : al-Ḥārith ibn ʿAmr ibn Ḥujr ibn ʿAmr ibn Muʿāwiya ibn al-Ḥārith ibn Muʿāwiya ibn Thawr, jusqu''à la fin] ibn Muʿāwiya ibn al-Ḥārith ibn Muʿāwiya ibn Thawr ibn Murtiʿ ibn Muʿāwiya ibn Kindī, et l''on dit ibn Kinda. Puis le Messager d''Allah ﷺ leur dit : « Non. Nous sommes les fils d''an-Naḍr ibn Kināna. Nous ne suivons pas [le lignage de] notre mère et ne renions pas notre père. » Al-Ashʿath ibn Qays leur dit : « Par Allah, ô gens de Kinda, je n''entendrai pas un homme le dire sans lui donner quatre-vingts coups. »'
+      en: '§The coming of al-Ash''ath ibn Qays in the delegation of Kinda§
+
+
+        Ibn Ishaq said: al-Ash''ath ibn Qays came to the Messenger of Allah ﷺ in the delegation of Kinda. Az-Zuhri told me that he came with eighty riders of Kinda. They went in to the Messenger of Allah ﷺ in his mosque, their hair combed, their eyes lined with kohl, wearing tunics of striped cloth that they had edged with silk. When they went in to the Messenger of Allah ﷺ, he said to them: "Have you not embraced Islam?" They said: "Yes indeed!" He said: "What then is this silk at your necks?" They tore it off and threw it away.
+
+
+        Then al-Ash''ath ibn Qays said to him: "O Messenger of Allah, we are the sons of Akil al-Murar [the eater of bitter herb], and you are the son of Akil al-Murar." The Messenger of Allah ﷺ smiled and said: "Ascribe this lineage to al-''Abbas ibn ''Abd al-Muttalib and Rabi''a ibn al-Harith." These two were merchants. When they spread among the Arabs and were asked where they were from, they said: "We are the sons of Akil al-Murar", meaning that they linked themselves to Kinda, to be mighty in those lands, for Kinda were kings. So Kinda believed that Quraysh were of them, because of the words of al-''Abbas and Rabi''a: "We are the sons of Akil al-Murar." He is al-Harith ibn ''Amr [note from the edition: so in the two originals, the Aleppo copy and the Egyptian; in the Taymuriyya there is much divergence, let it be consulted; and in Ibn Hisham: al-Harith ibn ''Amr ibn Hujr ibn ''Amr ibn Mu''awiya ibn al-Harith ibn Mu''awiya ibn Thawr, to the end] ibn Mu''awiya ibn al-Harith ibn Mu''awiya ibn Thawr ibn Murti'' ibn Mu''awiya ibn Kindi, and it is said ibn Kinda. Then the Messenger of Allah ﷺ said to them: "No. We are the sons of an-Nadr ibn Kinana. We do not follow [the lineage of] our mother and do not disown our father." Al-Ash''ath ibn Qays said to them: "By Allah, O people of Kinda, I will not hear a man say it without giving him eighty strokes."'
+      id: '§Kedatangan al-Asy''ats bin Qais dalam utusan Kindah§
+
+
+        Ibnu Ishaq berkata: al-Asy''ats bin Qais datang kepada Rasulullah ﷺ dalam utusan Kindah. Az-Zuhri menceritakan kepadaku bahwa ia datang bersama delapan puluh pengendara dari Kindah. Mereka masuk kepada Rasulullah ﷺ di masjidnya, rambut mereka tersisir, mata mereka bercelak, mengenakan jubah kain bergaris yang mereka beri tepi sutra. Ketika mereka masuk kepada Rasulullah ﷺ, beliau berkata kepada mereka: "Bukankah kalian telah masuk Islam?" Mereka berkata: "Benar!" Beliau berkata: "Lalu mengapa ada sutra ini di leher kalian?" Mereka merobeknya dan membuangnya.
+
+
+        Kemudian al-Asy''ats bin Qais berkata kepadanya: "Wahai Rasulullah, kami putra-putra Akil al-Murar [pemakan rumput pahit], dan engkau putra Akil al-Murar." Rasulullah ﷺ tersenyum dan berkata: "Nisbatkanlah nasab ini kepada al-''Abbas bin ''Abdul Muththalib dan Rabi''ah bin al-Harits." Keduanya pedagang. Bila mereka menyebar di tengah orang Arab dan ditanya dari mana mereka, keduanya berkata: "Kami putra-putra Akil al-Murar", maksudnya menisbatkan diri kepada Kindah agar kuat di negeri-negeri itu, karena Kindah adalah raja-raja. Maka Kindah meyakini bahwa Quraisy dari mereka karena ucapan al-''Abbas dan Rabi''ah: "Kami putra-putra Akil al-Murar." Ia adalah al-Harits bin ''Amr [catatan edisi: demikian dalam kedua naskah asli, naskah Halab dan naskah Mesir; dalam Taimuriyyah ada banyak perbedaan, hendaklah dirujuk; dan pada Ibnu Hisyam: al-Harits bin ''Amr bin Hujr bin ''Amr bin Mu''awiyah bin al-Harits bin Mu''awiyah bin Tsaur, hingga akhirnya] bin Mu''awiyah bin al-Harits bin Mu''awiyah bin Tsaur bin Murti'' bin Mu''awiyah bin Kindi, dan dikatakan bin Kindah. Kemudian Rasulullah ﷺ berkata kepada mereka: "Tidak. Kami putra-putra an-Nadhr bin Kinanah. Kami tidak mengikuti [nasab] ibu kami dan tidak mengingkari ayah kami." Al-Asy''ats bin Qais berkata kepada mereka: "Demi Allah, wahai kaum Kindah, tidaklah kudengar seorang lelaki mengatakannya melainkan kupukul ia delapan puluh kali."'
+  - kind: hadith
+    folded: true
+    page: 73
+    quran_refs: []
+    text_ar: 'وقد روى هذا الحديث متصلا من وجه آخر فقال الامام احمد حدثنا بهز وعفان قالا حدثنا حماد بن سلمة حدثني عقيل بن طلحة وقال عفان في حديثه أنبأنا عقيل بن طلحة السلمي عن مسلم بن هيضم عن الأشعث بن قيس أنه قال أتيت رسول الله ﷺ في وفد كندة - قال عفان [حاشية: في الحلبية: عثمان، وفي التيمورية عفان وأحسبه: ابن مسلم بن عبد الله الأنصاري وهو من رواة حماد بن سلمة ومن شيوخ احمد والله أعلم.] - لا يرونى أفضلهم، قال قلت يا رسول الله: أنا ابن عمّ إنكم منا. قال فقال رسول الله ﷺ: «نحن بنو النضر بن كنانة لا نقفو أمنا ولا ننتفى من أبينا. قال وقال الأشعث فو الله لا أسمع أحدا نفى قريشا من النضر بن كنانة لا نقفو أمنا ولا ننتفى من أبينا. قال وقال الأشعث فو الله لا أسمع أحدا نفى قريشا من النضر بن كنانة الا جلدته الحد. وقد رواه ابن ماجة عن أبى بكر بن أبى شيبة عن يزيد بن هارون، وعن محمد بن يحيى عن سليمان ابن حرب. وعن هارون بن حيان عن عبد العزيز بن المغيرة ثلاثتهم عن حماد بن سلمة به نحوه.'
+    text:
+      fr: 'Ce hadith a été rapporté avec une chaîne continue par un autre chemin. L''imam Aḥmad dit, avec sa chaîne, d''al-Ashʿath ibn Qays : je vins au Messager d''Allah ﷺ dans la délégation de Kinda. ʿAffān [note de l''édition : dans l''Alépine : ʿUthmān, et dans la Taymūriyya : ʿAffān ; je pense que c''est Ibn Muslim ibn ʿAbd Allāh al-Anṣārī, qui est des rapporteurs de Ḥammād ibn Salama et des maîtres d''Aḥmad ; Allah sait mieux] dit : « Ils ne me voyaient pas comme le meilleur d''entre eux. » Je dis : « Ô Messager d''Allah, je suis un cousin : vous êtes des nôtres. » Le Messager d''Allah ﷺ dit : « Nous sommes les fils d''an-Naḍr ibn Kināna. Nous ne suivons pas [le lignage de] notre mère et ne renions pas notre père. » Al-Ashʿath dit : « Par Allah, je n''entendrai personne nier que Quraysh soient d''an-Naḍr ibn Kināna [la phrase est répétée dans le texte] sans lui donner les coups de la peine légale. » Ibn Māja l''a rapporté par trois voies, de Ḥammād ibn Salama, de façon semblable.'
+      en: 'This hadith has been narrated with a connected chain by another path. The imam Ahmad said, with his chain, from al-Ash''ath ibn Qays: I came to the Messenger of Allah ﷺ in the delegation of Kinda. ''Affan [note from the edition: in the Aleppo copy: ''Uthman, and in the Taymuriyya: ''Affan; I think he is Ibn Muslim ibn ''Abd Allah al-Ansari, who is of the narrators of Hammad ibn Salama and of the teachers of Ahmad; Allah knows best] said: "They did not see me as the best of them." I said: "O Messenger of Allah, I am a cousin: you are of us." The Messenger of Allah ﷺ said: "We are the sons of an-Nadr ibn Kinana. We do not follow [the lineage of] our mother and do not disown our father." Al-Ash''ath said: "By Allah, I will not hear anyone deny that Quraysh are of an-Nadr ibn Kinana [the sentence is repeated in the text] without giving him the lashes of the legal penalty." Ibn Maja narrated it by three ways, from Hammad ibn Salama, in a similar way.'
+      id: 'Hadis ini telah diriwayatkan dengan sanad bersambung dari jalan lain. Imam Ahmad berkata, dengan sanadnya, dari al-Asy''ats bin Qais: aku mendatangi Rasulullah ﷺ dalam utusan Kindah. ''Affan [catatan edisi: dalam naskah Halab: ''Utsman, dan dalam Taimuriyyah: ''Affan; kukira ia Ibnu Muslim bin ''Abdullah al-Anshari, yang termasuk perawi Hammad bin Salamah dan guru Ahmad; Allah lebih mengetahui] berkata: "Mereka tidak memandangku sebagai yang terbaik di antara mereka." Aku berkata: "Wahai Rasulullah, aku sepupu: kalian dari kami." Rasulullah ﷺ berkata: "Kami putra-putra an-Nadhr bin Kinanah. Kami tidak mengikuti [nasab] ibu kami dan tidak mengingkari ayah kami." Al-Asy''ats berkata: "Demi Allah, tidaklah kudengar seorang pun menafikan Quraisy dari an-Nadhr bin Kinanah [kalimat ini terulang dalam teks] melainkan kudera ia dengan hukuman had." Ibnu Majah meriwayatkannya dari tiga jalan, dari Hammad bin Salamah, dengan makna serupa.'
+  - kind: text
+    folded: false
+    page: 73
+    quran_refs: []
+    text_ar: 'وقال الامام احمد حدثنا سريج بن النعمان حدثنا هشيم أنبأنا مجالد عن الشعبي حدثنا الأشعث بن قيس. قال: قدمت على رسول الله ﷺ في وفد كندة فقال لي: هل لك من ولد؟ قلت غلام ولد لي في مخرجي إليك من ابنة جمد ولوددت أن مكانه شبع [حاشية: في الأصلين: ابنة حمد، سبع القوم والتصحيح من المسند.] القوم. قال لا تقولن ذلك فأن فيهم قرة عين وأجرا إذا قبضوا ثم ولئن قلت ذاك انهم لمجبنة محزنة انهم لمجبنة محزنة. تفرد به احمد وهو حديث حسن جيد الاسناد.'
+    text:
+      fr: 'L''imam Aḥmad dit, avec sa chaîne, d''al-Ashʿath ibn Qays : j''arrivai auprès du Messager d''Allah ﷺ dans la délégation de Kinda. Il me dit : « As-tu des enfants ? » Je dis : « Un garçon, qui m''est né quand je partais vers toi, de la fille de Jamd. J''aurais aimé qu''il y eût à sa place de quoi rassasier les gens [note de l''édition : dans les deux originaux : la fille de Ḥamd, « sept des gens » ; la correction vient du Musnad]. » Il dit : « Ne dis pas cela, car il y a en eux une fraîcheur des yeux, et une récompense quand ils sont repris. Et certes, si tu dis cela, ils sont cause de lâcheté et de tristesse, ils sont cause de lâcheté et de tristesse. » Aḥmad est seul à le rapporter, et c''est un hadith bon, à la chaîne excellente.'
+      en: 'The imam Ahmad said, with his chain, from al-Ash''ath ibn Qays: I came to the Messenger of Allah ﷺ in the delegation of Kinda. He said to me: "Have you children?" I said: "A boy, who was born to me as I was setting out to you, by the daughter of Jamd. I would have liked there to be in his place enough to fill the people [note from the edition: in the two originals: the daughter of Hamd, "seven of the people"; the correction is from the Musnad]." He said: "Do not say that, for in them there is a coolness of the eye, and a reward when they are taken. And indeed, if you say that, they are a cause of cowardice and sadness, they are a cause of cowardice and sadness." Ahmad alone narrated it, and it is a good hadith with an excellent chain.'
+      id: 'Imam Ahmad berkata, dengan sanadnya, dari al-Asy''ats bin Qais: aku datang kepada Rasulullah ﷺ dalam utusan Kindah. Beliau berkata kepadaku: "Apakah engkau punya anak?" Aku berkata: "Seorang anak lelaki yang lahir bagiku ketika aku berangkat kepadamu, dari putri Jamd. Aku ingin kiranya di tempatnya ada yang mengenyangkan orang-orang [catatan edisi: dalam kedua naskah asli: putri Hamd, "tujuh orang"; perbaikannya dari al-Musnad]." Beliau berkata: "Janganlah berkata demikian, sebab pada mereka ada penyejuk mata, dan pahala bila mereka diambil. Dan sungguh, jika engkau berkata demikian, mereka itu penyebab sifat pengecut dan kesedihan, mereka itu penyebab sifat pengecut dan kesedihan." Hanya Ahmad yang meriwayatkannya, dan ini hadis hasan dengan sanad yang bagus.'
+  quiz:
+  - block: 0
+    question:
+      ar: ماذا أنكر رسول الله ﷺ على وفد كندة؟
+      fr: Que reprocha le Messager d'Allah ﷺ à la délégation de Kinda ?
+      en: What did the Messenger of Allah ﷺ reproach the delegation of Kinda for?
+      id: Apa yang dicela Rasulullah ﷺ dari utusan Kindah?
+    options:
+      ar:
+      - الحرير في أعناقهم
+      - رفع أصواتهم
+      - كثرة عددهم
+      - تأخرهم عن القدوم
+      fr:
+      - La soie à leur cou
+      - Leurs voix élevées
+      - Leur grand nombre
+      - Leur retard à venir
+      en:
+      - The silk at their necks
+      - Their raised voices
+      - Their great number
+      - Their delay in coming
+      id:
+      - Sutra di leher mereka
+      - Suara mereka yang keras
+      - Banyaknya jumlah mereka
+      - Keterlambatan mereka datang
+  - block: 0
+    question:
+      ar: إلى من انتسب النبي ﷺ؟
+      fr: À qui le Prophète ﷺ rattacha-t-il son lignage ?
+      en: To whom did the Prophet ﷺ trace his lineage?
+      id: Kepada siapa Nabi ﷺ menisbatkan nasabnya?
+    options:
+      ar:
+      - النضر بن كنانة
+      - آكل المرار
+      - ثور بن مرتع
+      - همدان
+      fr:
+      - An-Naḍr ibn Kināna
+      - Ākil al-Murār
+      - Thawr ibn Murtiʿ
+      - Hamdān
+      en:
+      - An-Nadr ibn Kinana
+      - Akil al-Murar
+      - Thawr ibn Murti'
+      - Hamdan
+      id:
+      - An-Nadhr bin Kinanah
+      - Akil al-Murar
+      - Tsaur bin Murti'
+      - Hamdan
+  - block: 2
+    question:
+      ar: ماذا قال النبي ﷺ للأشعث عن الأولاد؟
+      fr: Que dit le Prophète ﷺ des enfants à al-Ashʿath ?
+      en: What did the Prophet ﷺ say of children to al-Ash'ath?
+      id: Apa kata Nabi ﷺ tentang anak-anak kepada al-Asy'ats?
+    options:
+      ar:
+      - فيهم قرة عين وأجر إذا قبضوا
+      - هم زينة القبيلة
+      - هم أعوان في الحرب
+      - هم رزق قليل
+      fr:
+      - Il y a en eux une fraîcheur des yeux, et une récompense quand ils sont repris
+      - Ils sont la parure de la tribu
+      - Ils aident à la guerre
+      - Ils sont une maigre subsistance
+      en:
+      - In them is a coolness of the eye, and a reward when they are taken
+      - They are the ornament of the tribe
+      - They help in war
+      - They are a small provision
+      id:
+      - Pada mereka ada penyejuk mata, dan pahala bila mereka diambil
+      - Mereka hiasan kabilah
+      - Mereka penolong dalam perang
+      - Mereka rezeki yang sedikit

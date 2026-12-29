@@ -12,12 +12,12 @@ from difflib import SequenceMatcher
 from typing import Any, Final
 
 from .const import (
-    MODULE_ANBIYA,
     MODULE_FIQH,
     MODULE_HADITH,
     MODULE_HIFZ,
     MODULE_KHATM,
     MODULE_NAMES,
+    STORY_MODULES,
 )
 from .source.base import Chapter
 
@@ -444,7 +444,7 @@ def progress_text(language: str, module: str, facts: Mapping[str, Any]) -> str:
             learned=facts["learned"],
             total=facts["total"],
         )
-    elif module == MODULE_ANBIYA:
+    elif module in STORY_MODULES:
         if facts.get("total") is None:
             return say(language, "anbiya_unavailable", title=title)
         head = say(
